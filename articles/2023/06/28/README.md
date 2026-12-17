@@ -1,6 +1,6 @@
 # 2023-06-28
 
-38 articles · [June 2023](../README.md)
+39 articles · [June 2023](../README.md)
 
 - [Letter: Politics resembles the 1960s, except the scandals](0773228f-1749-41a8-b70c-0df815af8a8f.md) · *ft*
 - [Letter: Trump’s circus highlights tricky task for his party](aed4c3e0-abdd-403b-9648-d116ba0c264f.md) · *ft*
@@ -39,4 +39,5 @@
 - [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](f6184c49-bfa3-4504-ab19-f65b61a8faf7.md) · *ft*
 - [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](f6da91c0-5856-4a02-8ed5-57a46fd7b5aa.md) · *ft*
 - [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](fa2e63b4-7ced-4a74-a6b9-94c0b5a78315.md) · *ft*
+- [FT Crossword: Number 17,455](46c03b1a-c90f-486a-928a-08224a5586b2.md) · *ft*
 - [Letter: Drinks levy could fund more free school meals](ed72aecb-5ed6-4d97-8a73-d341f14afe8a.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-05-08
 
-154 articles · [May 2023](../README.md)
+159 articles · [May 2023](../README.md)
 
 - [Letter: Follow il Duce’s example](f4feac90-6cc0-4274-9286-03cdc5e42d8b.md) · *ft*
 - [Letter: Tibet is right to challenge China’s sovereignty claim](8e2de0b9-5833-4dab-9e36-66279928a7a4.md) · *ft*
@@ -13,6 +13,7 @@
 - [Geography class: Will El Niño return for a heated-up 2023?](ac4d7441-4f6f-4201-b36e-a2da695f2875.md) · *ft*
 - [Negotiation in the age of the dual-career couple](161e9593-02cd-438d-a471-afea569c1f47.md) · *ft*
 - [Dignitas founder Ludwig Minelli: ‘We should have the freedom to choose how we die’](0f9616d6-b544-485d-b4f3-df5245b8b43d.md) · *ft*
+- [Letter: We never see Tesla chief as an industrial entrepreneur](57ac7479-0250-46a3-b5b6-f16c6f6befe1.md) · *gillian-tett*
 - [Letter: Chile-US tax treaty could boost key lithium projects](d1bba5d4-b8e8-4c8e-9ec7-ffe7f016d67a.md) · *ft*
 - [Letter: Brexiters’ dream of divergence from EU laws risks backfiring](aeae93d9-bcdd-4e8e-8d46-3dde2d6a6868.md) · *ft*
 - [Bluesky tries a new answer to the social network question](b3bf246f-af52-4dd4-b671-72061e4c53b4.md) · *technology*
@@ -42,6 +43,7 @@
 - [US debt ceiling deadline looms](f5fe2192-1d34-4e22-a5ce-f6e18066b9c2.md) · *technology*
 - [Wall Street subdued as US regional bank rally loses steam](6b68e3e3-5153-4d9e-95a1-2fd5d0b948b4.md) · *markets* (equities)
 - [EU steps up efforts to clamp down on Russia sanctions evasion](6df6495f-189d-41d9-aa70-c1364386dfce.md) · *technology*
+- [Visualising US bank failures](61e2ddc3-1277-4f4d-9452-339ba3566269.md) · *alphaville*
 - [Asset Management: Buffett’s successor steps into spotlight](b20e1f4f-1b35-40e1-943e-7d71628e2fbc.md) · *ft*
 - [Why Buffett prefers cash](7cd95541-2382-41ac-a251-00feed68f9d8.md) · *unhedged* (markets, equities)
 - [FTAV’s further reading](edbac91e-6363-442b-af5e-00bfb95a37c1.md) · *alphaville*
@@ -66,6 +68,7 @@
 - [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](262fe1b5-f4e4-4522-8a1b-a471b8986a4a.md) · *ft*
 - [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](28e7bd5e-7148-4aff-8d86-c8c5974d93a3.md) · *ft*
 - [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](3dd4d553-c61c-4cd5-9b0b-6ae67229f53d.md) · *ft*
+- [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](51864677-774a-4fdc-be76-1ebcc3dfb3a5.md) · *ft*
 - [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](60b0d9e4-3370-410b-a8d7-cccaf40e5cfe.md) · *ft*
 - [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](61fe32e7-6d27-471f-b05e-d88a1bb743d0.md) · *ft*
 - [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](6d98007a-9e44-4426-b5fe-548f8f147fc8.md) · *ft*
@@ -123,6 +126,7 @@
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](70496ad8-6189-4716-afc8-69a28fcca095.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](7241f64e-2ea0-4a45-bd63-848b1afdef8e.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](72ff4cae-56b8-4b52-a403-40a131352278.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](73005c1f-e19e-4307-a8d6-e6a16d5366e2.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](775b2d70-92c4-4625-aa00-b2d8b22a759f.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](79573c85-f48e-42cc-b008-d2efaaed0526.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](7f97b200-62f5-480e-9ffd-53e86a52eb99.md) · *ft*
@@ -147,6 +151,7 @@
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](fb761e61-d351-465f-82bd-257c62c42851.md) · *ft*
 - [FT Crossword: Number 17,410](2a3c968c-7a45-4e28-ac32-4249d0d7dada.md) · *ft*
 - [Letter: Make bosses grant put options to investors](a7006b69-4b64-4424-8d01-32315f02df80.md) · *ft*
+- [UK energy suppliers urged to renegotiate costly contracts with small businesses](621f4906-18d2-408c-9fdf-b667547be254.md) · *ft*
 - [UK inflation holds back demand as consumers spend more on less](d039cd37-6ed8-47f5-a94b-56cba7f10017.md) · *ft*
 - [Rishi Sunak to allow pharmacists to prescribe some drugs directly](eafd7469-a426-4fa1-bbec-ccb073b0ba10.md) · *ft*
 - [Chinese investment in Europe falls as watchdogs increase scrutiny](2abfba16-e76e-4667-980f-73aeb993b997.md) · *ft*

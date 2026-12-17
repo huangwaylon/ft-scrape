@@ -1,6 +1,6 @@
 # 2023-04-27
 
-105 articles · [April 2023](../README.md)
+107 articles · [April 2023](../README.md)
 
 - [Japanese ispace lander crashes on Moon](7ac77938-e06a-4272-82b7-268fc4169a15.md) · *ft*
 - [Why the Tories worry about Labour’s charm offensive with business](1a832679-26d0-4c09-9a06-198a05bfb50a.md) · *ft*
@@ -30,6 +30,7 @@
 - [CBI to be renamed as part of root and branch reform](6d792de4-3f97-4d54-8c32-8279bd0bd527.md) · *ft*
 - [The challenges for Bank of Japan governor Kazuo Ueda — in charts](712f8d8c-17d0-4f56-94f9-593a488f3f84.md) · *markets*
 - [The (significant) holes in the EU’s defence investment plans](d0e2d2fd-38c4-45e0-8128-4e9d7f1bc4e9.md) · *martin-wolf*
+- [Raise a glass to freedom . . . from debt restructurings](fc34471b-48ba-4825-a0f1-3dccabb1e855.md) · *alphaville* (markets)
 - [Horn of Africa drought made 100 times more likely by climate change, scientists report](b5a90d16-c053-4e24-b831-49e8cd59b2dd.md) · *ft*
 - [FTAV’s further reading](d64985dc-b7cd-478a-b1f6-d78659f2437a.md) · *alphaville*
 - [Where’s the credit crunch?](0165a23c-e3a5-4fff-8202-9415a12839e7.md) · *unhedged* (markets)
@@ -105,5 +106,6 @@
 - [Letter: The American president’s Irish identity is real to him](4306c0f4-2407-4c1b-8d27-4733ec13fa6a.md) · *ft*
 - [Letter: This ratio explains why EU banks are undervalued](d1a5d5f2-d390-4611-bcc5-18f3cf8b23bf.md) · *ft*
 - [FT Crossword: Number 17,399](3ee9a3d1-2946-4637-a68d-2a135d9a4b45.md) · *ft*
+- [BBC faces tough competition in digital marketplace, say MPs](43d5b5a8-cf6e-4d6f-81bd-48b0ce17162b.md) · *technology*
 - [Barclays Bank unveils stronger-than-expected profits](9c2c205b-b019-4068-b184-8a567d1bb000.md) · *ft*
 - [Concerns among BBC board add to pressure on Richard Sharp to resign as chair](da783118-13a9-4625-94b5-1ab5355bb386.md) · *ft*

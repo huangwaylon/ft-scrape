@@ -1,12 +1,13 @@
 # 2023-05-11
 
-157 articles · [May 2023](../README.md)
+163 articles · [May 2023](../README.md)
 
 - [The true price of a Japanese cinema ticket](92695269-212f-4c7e-9eba-1629b5faa968.md) · *ft*
 - [Satellites reveal record amounts of methane venting from Turkmenistan](adf7059f-1939-46f0-b894-232ff80c52b0.md) · *ft*
 - [War in Ukraine: economy and trade](70b2f434-9f4f-4ee2-b2cb-b4a2f3d1dee9.md) · *ft*
 - [War in Ukraine: geopolitics](a49065f3-26b6-45af-ad01-4d96a5c0b52b.md) · *ft*
 - [War in Ukraine: military strategies](7a67ae5c-774a-4e2f-9be0-38924f5557c2.md) · *ft*
+- [War in Ukraine: Putin’s motivations](0175b49b-86ae-4198-a53d-2ed5f7fa6419.md) · *ft*
 - [Trump calls for US debt default in absence of ‘massive’ spending cuts](b1104a3f-852f-4416-aa01-6e41f5acdc70.md) · *ft*
 - [Manhattanites bring their private school blood sport to Miami](97e31cbd-60da-4801-ac01-85e3d8708aa7.md) · *ft*
 - [Are private markets a route to higher returns?](4565656a-c8b9-4700-aa83-f6ac1b263f11.md) · *markets*
@@ -57,6 +58,7 @@
 - [Adidas to sell Yeezy shoes and donate some of the proceeds](3e151eaa-37f7-4018-b097-8581a266b674.md) · *ft*
 - [Grainger boosts dividend by 10% after surge in rental income](372743cd-b45c-4a55-9df5-a4be43d2c5fa.md) · *ft*
 - [Hollywood mogul pledges ‘all the resources’ Joe Biden needs to win in 2024](43bf35f8-e000-41a4-848e-272dd71f3930.md) · *ft*
+- [Don’t show off, don’t lecture: how to negotiate with someone more powerful](1f7463b4-8adb-4c44-8092-09165e83d3a2.md) · *ft*
 - [Koyn, London: ‘I blame Bobby De Niro’ – restaurant review](28c947af-f288-4884-9c00-901eabb720e9.md) · *ft*
 - [Why the Silver Shadow is still the coolest classic car in the world](196902f8-6b21-4c9e-b054-2dbfe917cf7c.md) · *ft*
 - [Plaid Cymru leader resigns after review into party’s toxic culture](1ea7e262-961e-4e92-a22d-3358d0a82056.md) · *ft*
@@ -84,6 +86,7 @@
 - [Germany sets stage for G7 clash with push to endorse gas](4ccf9261-a4ea-4331-910d-362ed3d73ea7.md) · *markets*
 - [Revolut hit by departures of CFO and UK banking chief](f27f6b80-d32d-4913-991d-c512f6e909c7.md) · *markets* (technology)
 - [The likely winners of the generative AI gold rush](0cbe91ec-0971-4ba6-bdf1-87855aedd34c.md) · *technology*
+- [There’s a new high flier at JPMorgan](21f1635e-d767-4375-b52b-39771f8cc8e8.md) · *alphaville*
 - [US risks falling behind Europe without crypto rules, warns SEC commissioner](8d41e244-5b7b-429d-9957-88db63f7bd39.md) · *markets*
 - [BBC review finds outgoing chair Richard Sharp breached code of practice](f8d2e932-62a4-4f49-9af6-b37717998d46.md) · *ft*
 - [UK participation in EU Horizon programme delayed over talks on costs](79e1c192-16b5-495d-985c-7e012c73b113.md) · *ft*
@@ -106,6 +109,7 @@
 - [Kevin McCarthy accuses White House of holding up debt ceiling deal](61eaccdf-97e5-4d83-be1e-e2943c2c3b59.md) · *markets*
 - [US fiscal alarm bells are drowning out a deeper problem](8f671cc5-2e9e-4ad5-ab0a-61b8f4048619.md) · *ft*
 - [Man Group: Grew must help hedgie grow](67ce7d53-cc35-4c74-a104-e78a9ab815d9.md) · *markets* (lex)
+- [The deflating credit bubble could hurt more than just the banks](1aa41d97-f8a7-46d5-be71-6ec0a0cc208f.md) · *markets* (gillian-tett)
 - [EU will miss its ‘green’ hydrogen targets, executives say](2c700128-9980-476e-904c-d0b78dd6b56a.md) · *ft*
 - [BoE insists it is still winning the fight to control inflation](56597f79-44e3-46ad-9916-2cfcd0bc6610.md) · *ft*
 - [US companies: China’s mystery shoppers spawn earnings upsets](4eeb151b-dc62-4b99-bf47-1df0564d1c23.md) · *markets* (equities, lex)
@@ -125,6 +129,7 @@
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](21b3a232-9614-4161-a2ff-da865abaf13b.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](282773d7-f872-4398-a5b7-e7eb5e2e07a7.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](299d470d-ef4a-4cf4-b341-5bd65fb6f2b4.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](2a0dd20c-dcaf-4716-902e-2c8171bbf130.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](2a89cc67-a4ab-4d35-8a33-8903c5b0ad32.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](38cb7c4a-26cf-4483-8147-091464f067c4.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](43c1c48c-ae73-47f8-a544-d71935f8ffd4.md) · *ft*
@@ -150,6 +155,7 @@
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](c1f28cef-66ff-4b27-9a37-3126070d29bc.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](d1237861-e397-44c9-91c5-e2767f07dce0.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](df5212fb-aec8-4a3d-9a55-d43833425e2d.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](e3c59716-e250-4287-ba9f-0c2d94558a62.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](ecef4df2-5712-4dd2-b2c8-b804824fa816.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](f8999557-24cc-467f-ae93-28f72b2d51c7.md) · *ft*
 - [Letter: Default will happen, only if Biden and Yellen let it](ae19248e-e63d-4845-9522-23c40a1c37fc.md) · *ft*

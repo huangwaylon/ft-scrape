@@ -1,6 +1,6 @@
 # 2023-05-14
 
-76 articles · [May 2023](../README.md)
+77 articles · [May 2023](../README.md)
 
 - [DMG Mori tracks use of its machine tool products to prevent military application](c47296e8-662a-4f21-bf1b-226b238717e7.md) · *ft*
 - [The unstoppable advance of the acronym](29c662fd-339d-41da-b4cc-9eecb81e79b5.md) · *ft*
@@ -32,6 +32,7 @@
 - [Biden official says border crossings down by half since Covid rule expired](19880c3d-1622-4bb5-8f51-831d8ea8ec69.md) · *ft*
 - [G7 leaders gather in Hiroshima](1abe7de7-d94c-414f-aeb9-e7c132fe4d93.md) · *ft*
 - [Thailand’s pro-democracy opposition leader seeks coalition talks after poll victory](70a51d5c-d13f-42de-afd5-0ef056b045fd.md) · *ft*
+- [Argentina plans emergency economic measures to avoid big devaluation](fca2505d-e489-4c79-87da-4b1185278c38.md) · *ft*
 - [German Greens suffer worst result in more than 20 years in regional poll](59228cc2-7561-43c8-8561-c63bfbfbd069.md) · *ft*
 - [EU under pressure to extend access to London clearing houses](8d1350b8-ac86-43f2-a63a-f893a487a6cb.md) · *markets*
 - [Suella Braverman to press ahead with UK pledge to curb migration](9281e715-54fb-4a8a-804d-421f3ef2822d.md) · *ft*

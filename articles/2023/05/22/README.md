@@ -1,6 +1,6 @@
 # 2023-05-22
 
-121 articles · [May 2023](../README.md)
+141 articles · [May 2023](../README.md)
 
 - [Correction: Executive Education methodology](6a878b1a-f2c6-4319-b2ec-0a1058fae4dd.md) · *ft*
 - [Letter: Virgil’s oft-quoted quip about Greeks and gifts](23e2fc5b-b1fc-4023-9138-065ebe7d8dc7.md) · *ft*
@@ -18,6 +18,9 @@
 - [Letter: McKenzie held his own — as a comic invention!](ebff688a-c305-4f53-805b-62acaf6ec759.md) · *ft*
 - [Letter: Case for increasing public debt is not supported by history](453556f0-d01d-4628-9639-b15163db47bf.md) · *ft*
 - [Scotland — the long way round](06947166-066c-457b-aed2-b790565ffafe.md) · *ft*
+- [Platonic TV review — can Seth Rogen and Rose Byrne just be friends?](b248219a-78e0-446f-870e-3e340954de51.md) · *ft*
+- [Best new thrillers — dog day afternoons and bohemian intrigue](f59b4ee8-38ef-41af-8313-ded7aad57fa3.md) · *ft*
+- [Napoli owner calls for Italian league to stream matches straight to fans](adfc2361-6897-4edd-ba23-4fd3f8f593ef.md) · *ft*
 - [A US foreign policy for the middle class](9e2e0cb5-5edb-4d4e-bbdb-da1b809b9bc7.md) · *ft*
 - [EU plans more joint purchasing after success of common gas scheme](3b65f66f-a19b-4284-abf7-5b52d96bab13.md) · *markets*
 - [In praise of the silver fox](3661ef76-9335-42cf-adb1-a14ebf772705.md) · *ft*
@@ -26,12 +29,17 @@
 - [You can’t pin workforce problems all on Gen Z](6ae01c4b-9d3c-4eba-ac0e-40b200e4200c.md) · *ft*
 - [Bank of England pins its hopes on falling inflation easing wage growth](219f0b1a-f3ed-43a7-a961-5bc780881a54.md) · *ft*
 - [The crackdown on risky chemicals that could derail the chip industry](76979768-59c0-436f-b731-40ba329a7544.md) · *technology*
+- [China bans Micron’s products from key infrastructure](02208341-344d-4861-be84-bbde91b8ea96.md) · *ft*
 - [Military briefing: how Russia is fortifying its frontline for Ukraine’s counteroffensive](7582506b-1337-4570-abcc-31f5f602bde7.md) · *ft*
 - [Why the wisdom of the market crowd beats AI](074a273a-07fa-4f45-b599-3218fd892047.md) · *markets* (technology)
+- [Natasha Lyonne stars as an amiable sleuth in Poker Face — TV review](0065bd14-0186-43fa-aa71-5326012422aa.md) · *ft*
 - [FTAV’s further reading](4663bd1f-3468-4afc-a0ec-e61c4162da65.md) · *alphaville*
+- [Banks must not be allowed to use financial exclusion as a route to profit](b3daadb3-4541-4b64-a007-855ffb4974a1.md) · *ft*
 - [Amnesty brands COP28 invitation to Bashar al-Assad as ‘sick joke’](84e304cf-6500-4b59-99aa-19f1f6855dcd.md) · *ft*
 - [China bans Micron’s products from key infrastructure](1f573651-bbed-4ff2-9c6d-926eaf01d8b8.md) · *ft*
+- [Zelenskyy wooed the G7 summit with a little help from his friends](cc459063-3c50-4556-b36e-8414621b4416.md) · *ft*
 - [Carl Icahn’s mea culpa](fc59af6d-4707-406e-bf16-09b499baa4e6.md) · *markets*
+- [Beware of European gloating over the US banking mess](a35f5243-0ac8-4787-aa74-15bf22374adc.md) · *alphaville*
 - [The Japan rally](4644303f-ec69-46eb-a3ac-df226f35b888.md) · *unhedged*
 - [Ryanair swings to profit on European travel rebound](f8795267-0c78-489f-8926-18d6f94aa16a.md) · *ft*
 - [UK government sells £1.26bn of NatWest shares](945dcf16-263f-41aa-bd3b-69af4097deef.md) · *ft*
@@ -48,17 +56,21 @@
 - [Ukraine feels the pressure of time and rising expectations](aed74996-7b87-4b47-a821-8daab5372c58.md) · *ft*
 - [G7 inches towards defence pact against trade coercion](a25bf18f-0715-4020-aca5-b3825683fb30.md) · *ft*
 - [Turn and face the ch-ch-ch-changes, European treasurers](949108c2-4a79-4407-900b-930d4297eac0.md) · *alphaville* (markets)
+- [JPMorgan plans ‘unmatched’ $15.7bn spending spree on new initiatives](bf33e311-c089-42ce-b2b0-85a5475ad571.md) · *ft*
 - [Ireland to label alcoholic drinks with detailed health warnings](3d7f5de5-6d51-4682-8c31-659376fd5602.md) · *ft*
 - [China/Micron: Beijing ban restricts chip options for local companies](03abf1b2-ba9d-4314-8e0d-0def47d70901.md) · *markets* (equities, lex, technology)
 - [Firebrand review — Alicia Vikander and Jude Law star in a fresh twist on Tudor history](3ed10f3c-0ef7-4be5-9e8b-f0babae1e373.md) · *ft*
 - [The Zone of Interest review — devastating portrait of the commandant of Auschwitz](2934bd7d-8dcc-41ca-8b77-878e68942cfa.md) · *ft*
+- [Killers of the Flower Moon review — Martin Scorsese’s epic of oil and murder is haunting](e0893bdd-9fb2-49f9-b9c1-6daabcb74b97.md) · *ft*
 - [Aviation will need €300bn for EU green hydrogen switch, study finds](1245bf5e-03be-4dd3-9326-5673d923d0bd.md) · *ft*
 - [The acid wit and magnificent prose of Martin Amis](c0df7ab3-8512-4241-8a14-89a787ffc1fb.md) · *ft*
 - [What we think about China](7c81a4e0-3c2a-4909-b167-138cdf5a13b7.md) · *ft*
 - [Hargreaves Lansdown sounds alarm over Lindsell Train’s risk management](8e95f499-8a2a-427f-b0fc-709b965dd228.md) · *markets*
+- [Greek PM paves way for second term by calling for new election](ec284a96-5ed6-47bb-a9f3-5c16805fdb09.md) · *ft*
 - [Mizuho agrees $550mn deal for boutique investment bank Greenhill](17daadd4-168d-4790-820a-70421a6ca4b8.md) · *ft*
 - [Cannes Film Festival 2023](7b00d714-cde2-4789-babf-197d7bfaf154.md) · *ft*
 - [Debt-laden French supermarket Casino faces fraught new chapter](8c4b0240-5127-466b-b929-b426cae53a42.md) · *ft*
+- [German prosecutors file charges over illegal spyware sale to Turkey](a50e34b2-7b41-41d7-a42b-0a69bbcf1b76.md) · *technology*
 - [DUP vows to extend Stormont boycott until Northern Ireland budget is boosted](1488bce3-7da9-4d16-b3f1-d4c465e218a5.md) · *ft*
 - [Europe must not forget about the single market](510ee7d7-a356-430a-989d-579ad309b751.md) · *ft*
 - [Glyndebourne’s Don Giovanni, review — singing redeems a remarkably vague staging](0ca77c3a-336a-4a54-8305-e82099ac317f.md) · *ft*
@@ -77,6 +89,7 @@
 - [Africa needs international help to avoid a lost decade](5fac406f-a4f1-493f-bac4-007bb12146e5.md) · *ft*
 - [Liberalism’s problems are problems of success](fa70972a-ca8a-41c3-a0aa-4231a0db381a.md) · *ft*
 - [It’s not just the equity market: insurance must be part of London’s competitiveness debate](a30afb7e-b27e-47e3-b7a5-8c8d518a879c.md) · *markets*
+- [Ford strikes lithium deals in bid to secure EV battery supplies](beda47bf-30df-490e-a797-c1ecac920e32.md) · *markets*
 - [Taking stock of the G7 Hiroshima summit](0d2c1fed-422f-4feb-83a5-ea0befef2854.md) · *ft-view*
 - [Prada ‘optimistic’ about Milan listing, heir of fashion group says](0a1c1bc4-95b2-449d-b3c9-dd210eeb179b.md) · *markets*
 - [EU parliament proposes to halve payouts from MEP pension fund](10a8129c-a998-4677-b719-9da6ef1f1950.md) · *ft*
@@ -85,7 +98,11 @@
 - [NHS junior doctors to strike for three days in June](585471ef-ca83-4d75-93ab-388229440817.md) · *ft*
 - [SVB’s new owner First Citizens sues HSBC over hiring of bankers](9f706e85-a46e-423e-80aa-ea8f128145f7.md) · *ft*
 - [TikTok sues Montana over first US state ban](0c4773e2-0a34-4fd4-846f-5c2c6f5de95a.md) · *technology*
+- [Joe Biden and Kevin McCarthy hold ‘productive’ debt ceiling talks but deal still elusive](f35c7eb3-0e51-4364-9f54-77ea68fe5556.md) · *ft*
 - [Hunt pushes for supermarkets to curb soaring prices](6c934fae-12b9-458b-a067-d5e510bdce35.md) · *ft*
+- [FirstFT: US debt deal remains elusive](b95f8db9-b30a-4b5e-abea-cf776ac4ecca.md) · *ft*
+- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](0373ceb7-61a5-4d37-b684-f6a9cfc9371d.md) · *ft*
+- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](0aff0262-b8b6-4e48-9c5c-ef1372a349ae.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](0e3a0260-79c6-4ef9-a0b8-07cc8a32460b.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](12e3f2bd-457d-4461-989c-445d97df7d96.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](14aa1e2f-537c-4f60-9dc8-5863ed2ca786.md) · *ft*
@@ -96,6 +113,7 @@
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](40fd32c5-0113-4b4a-906d-4f0f88cbf43b.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](44bf781f-16a2-4f46-b8a4-1664d577a6d2.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](4a6e794c-d082-4846-b84c-8c8f6282fce3.md) · *ft*
+- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](5ab09218-d189-45ae-a5ad-1acaf54d68ec.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](5f5eee0d-8322-40e6-9b11-ebf542a35c42.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](5fdaea86-07d8-4736-bb54-a00b9f3dbaf3.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](60bee3f9-7f4c-4526-bf1f-fc1038250ff0.md) · *ft*
@@ -103,6 +121,7 @@
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](6decbaf6-a856-43c7-a791-154ed465acc8.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](80a1b874-697e-4e60-b00f-86250b9fe689.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](80f6b2d7-1098-494c-b8e8-b439d0cc5151.md) · *ft*
+- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](836e5ff8-0845-4ecb-b2b1-18bf34204844.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](87cc09bb-d328-480e-aaeb-e3c34fa93fd8.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](88e27b0b-db6c-4814-9785-72c4f8e64d97.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](92d427f7-0deb-4691-beb1-ad1cebffc488.md) · *ft*
@@ -113,6 +132,7 @@
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](b8d7d2bf-c5fd-43a3-8e2b-a033cda9aef2.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](befc4a81-58f6-42d5-83d7-cc45f3d25644.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](bf6ab223-cc10-4c62-bcf1-00eb46b87066.md) · *ft*
+- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](c0335314-434f-4316-997f-040ef55f33d0.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](c776c042-c361-427f-9942-180da7dc79ea.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](c7993d3f-7ffe-4e24-ab7c-9595928418bb.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](f3108a4a-4740-4028-aa9d-a636e7dc5fb2.md) · *ft*

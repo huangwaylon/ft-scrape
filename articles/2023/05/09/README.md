@@ -1,6 +1,6 @@
 # 2023-05-09
 
-137 articles · [May 2023](../README.md)
+145 articles · [May 2023](../README.md)
 
 - [Can Volkswagen win back China?](afad4566-6404-483e-934f-c905507bf1d0.md) · *ft*
 - [Thai election pits Shinawatra dynasty against military rulers](01565e62-360a-47f9-910b-67055bf92c83.md) · *ft*
@@ -26,6 +26,7 @@
 - [Is commercial property the ‘next shoe to drop’?](731b91b5-8e25-4e2a-a38e-fd5d72262a70.md) · *ft*
 - [The ability to work from home does not just benefit the elite](44e81232-9b25-4f4a-91ab-4462978dc204.md) · *ft*
 - [Debt worries ripple through Milken’s dealmaking soirée](4fab0e76-5497-48b3-8938-cb792f4ee4db.md) · *markets*
+- [China’s local governments look to Middle Eastern funds for investment](f3d841cf-cc94-4d0c-bd88-69f0a8dde199.md) · *ft*
 - [Kemal Derviş, economist, 1949-2023](508fe67e-7bff-4a9f-8713-2bb9c8e681a7.md) · *ft*
 - [Jewellery to unblock your chakras](24c8312b-7c9e-46a7-b867-2ec622b4b689.md) · *ft*
 - [Hacking your bills](be0e9102-6828-41f0-8e8d-21d4971ce00c.md) · *ft*
@@ -69,6 +70,7 @@
 - [UK haulage industry forced to train army of homegrown drivers to cope with Brexit](13a0a9f5-5db6-488c-9860-18bd74fd2572.md) · *ft*
 - [Water companies to be fined for failing to monitor sewage spills from 2025](cfc33120-3c9d-4001-88b8-3005814828a2.md) · *ft*
 - [England’s water companies face day of reckoning](e5fb3f44-d28a-482e-ba68-9924ac32146d.md) · *ft*
+- [Erdoğan hands pay rise to 700,000 public workers ahead of Turkish vote](fe2b1ce3-f3f6-4bc8-8bca-f07e6fa914eb.md) · *ft*
 - [GB News broke broadcasting rules over Covid claims, regulator says](21b0e03f-f802-41dd-82ae-d2d2208b26bb.md) · *ft*
 - [UK ministers to bring forward bill stopping councils boycotting Israel](9ccb1ae3-0a22-4fec-97a4-2105fd956dc6.md) · *ft*
 - [Directors’ Deals: Gas firm’s co-founder is more liquid](57bde429-8b55-4446-ab00-c3b11e0e7e7e.md) · *ft*
@@ -94,9 +96,13 @@
 - [Why your skills matter more than your degree](daea5356-2c47-4861-a96b-fbcc1b1e5597.md) · *ft*
 - [Government adviser calls for Post Office board to resign](e1908730-4381-4222-ba61-5f8009bd4180.md) · *ft*
 - [Rivian stands by production outlook amid EV start-up jitters](40f39b4f-8c51-418b-8456-781b11ce516c.md) · *ft*
+- [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](047c7bc7-51c1-4235-b4ef-ef823fca9a65.md) · *ft*
+- [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](08496463-0a32-4b07-8a21-8676255abc74.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](10e1960a-1a94-4757-9bc4-a675d3790698.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](1dd203e8-6001-4a41-816a-7af476f44383.md) · *ft*
+- [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](2313f5c2-992c-42f2-b94a-440ae644e94a.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](255d1d06-195a-4a27-9262-c58fcdd5918b.md) · *ft*
+- [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](29e48f4d-53b0-4d26-81f9-fa3ae6772d3b.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](337d56f1-560d-4ec9-a3e9-86dd876a184e.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](3d00252f-4c50-4757-bc33-f56bc4520eaa.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](41cab4b5-de25-4053-8e28-dca462843761.md) · *ft*
@@ -129,8 +135,10 @@
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](ce0041b6-9132-45a2-8df8-1301f1aef74b.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](d13b21e7-7d32-48a4-96c7-70e388417619.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](d2071eb7-7968-4e52-8501-cf1c65143b0e.md) · *ft*
+- [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](db163e49-f107-462f-9a23-ce6fd3d7191a.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](e33b52b9-767e-45b6-9cf5-a840a6512b40.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](e7b868a2-0d7f-4e25-9ba7-0cf3c9e70f06.md) · *ft*
+- [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](f387d4ae-0305-404b-858a-50e9575256c5.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](f3ad4ec4-5974-4405-887f-5abd8ee70005.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](f4f12913-4d7f-44f1-84ab-0c2c2af28d75.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](fd63d725-6c95-4863-8b91-4c077a7e2154.md) · *ft*

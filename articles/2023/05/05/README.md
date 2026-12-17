@@ -1,6 +1,6 @@
 # 2023-05-05
 
-148 articles · [May 2023](../README.md)
+151 articles · [May 2023](../README.md)
 
 - [Conservatives suffer steep losses in English local elections](94dd3529-05f3-4c28-9503-9d67ffdb264a.md) · *ft*
 - [Bill Clinton saw Putin’s Ukraine campaign as ‘just a matter of time’ in 2011](404af8ef-d073-4edc-ab25-384442864342.md) · *ft*
@@ -18,6 +18,7 @@
 - [South Korea tightens grip on digital asset trading](6650332c-b050-41c6-95a3-42d9728b5bc9.md) · *markets*
 - [Why legal innovators want to chat about AI](1aad099d-3683-4992-9ab1-3cf331611468.md) · *technology*
 - [Turkey’s election rivals vie for swing city in Erdoğan’s toughest race](db5199e9-97b9-48d5-90c3-8bbd5a9c3fac.md) · *ft*
+- [Flood of bond sales pushes up UK borrowing costs](10e70f0b-d1fe-4bcc-ba78-8b1ad79ef567.md) · *markets*
 - [Chegg is a harbinger of AI’s disruptive force](b11a30be-0822-4dec-920a-f611a800830b.md) · *markets* (technology)
 - [Lawyers lead ‘war game’ drills to prepare clients for cyber attacks](e7a6bb5b-30f4-48ca-bf07-0e2286f51cfd.md) · *technology*
 - [‘There will be only one voice’: Hong Kong stifles its grassroots democracy](d329bad9-0a9a-4b9d-a936-f28c41801074.md) · *ft*
@@ -44,6 +45,7 @@
 - [Martin Parr on six living photographers whose work he loves](b7368200-18f7-4039-8167-0005ca20e61a.md) · *ft*
 - [What Rishi Sunak got wrong about maths](d1fa61be-7a83-47af-a0f1-7bcda2247bed.md) · *ft*
 - [Business of law: best practice in legal work](b164f6c2-3f75-44f8-b19e-be2b242e1c57.md) · *ft*
+- [The coronation highlights the changing legacy of British rule in Ireland](1006c49f-36b2-4a29-a4c3-68ab4cf15092.md) · *ft*
 - [Best of FT Money 2023: Short-term lets spoil the view in tourist hotspots](1fd8dd6b-6201-44fa-ba4c-053a976f40e7.md) · *ft*
 - [Boldness pays off for top legal practitioners](4d55215d-668b-4a50-8073-cf7b1ba08408.md) · *ft*
 - [German anxiety stoked by US group’s bid for family-owned Viessmann](2cc5d52b-1e27-4507-ba3a-863bf8b107ad.md) · *ft*
@@ -58,6 +60,7 @@
 - [Why Italy and France have fallen out over migration, again](6963f606-85b1-47c9-98af-d64aeb662126.md) · *ft*
 - [Wellcome Trust to triple size of Cambridge genome campus](b2d3f6a8-7e1f-48f3-a298-6588c56d91bc.md) · *ft*
 - [The slow-burn bank panic](616bd907-0292-4a52-a4e4-0267cb7def59.md) · *unhedged*
+- [FTAV’s further reading](154e5173-8219-469d-87a3-deafa3dcff8d.md) · *alphaville*
 - [Kayhan Kalhor and Toumani Diabaté: The Sky Is the Same Colour Everywhere — two virtuosos collaborate](4f0fc84a-db1d-441e-9bff-afa24cbe993f.md) · *ft*
 - [US banking crisis pushes gold close to all-time high](b28378f9-adbe-429c-ae16-f6919f96369c.md) · *markets*
 - [Akademie für Alte Musik Berlin: Coronation Anthems album review — lithe and fluent](798a08b5-d6f9-427f-884d-60b1d685bfbc.md) · *ft*

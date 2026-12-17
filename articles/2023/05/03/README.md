@@ -1,6 +1,6 @@
 # 2023-05-03
 
-169 articles · [May 2023](../README.md)
+173 articles · [May 2023](../README.md)
 
 - [European carmakers play catch-up in China with record investment](aa3472f2-c8d5-4a80-8a24-5b6b7c2fd7bc.md) · *ft*
 - [AI ‘Godfather’ warns of dangers as he quits Google](a3ee6f51-cdbd-46ef-a61b-71e7c5077051.md) · *ft*
@@ -89,6 +89,7 @@
 - [Is ‘greedflation’ on its way out?](57982ca5-c5da-4154-8524-e7ef7987d028.md) · *alphaville*
 - [Unilever shareholders reject pay plan in big blow to incoming chief](4c156239-27ef-4910-a4ef-6f969afde25d.md) · *ft*
 - [UK opens probe into $20bn bid by Adobe for Figma](9277dc72-0b64-47ca-a62f-a90f9a5086d8.md) · *technology*
+- [COP28 head at odds with climate leaders over future for fossil fuels](70d15858-102f-4d76-ac0b-c9fe283815a8.md) · *markets*
 - [Estée Lauder shares plunge after China slowdown hits sales](5e068376-49f5-4f20-b423-653656e8fd90.md) · *ft*
 - [US Treasury announces first buyback scheme in decades to boost liquidity](808f8b31-61ac-4f8b-aec1-744ea9b4b6b3.md) · *markets*
 - [Jair Bolsonaro’s home raided by police as part of vaccine probe](18501fcd-3192-46bc-8377-4784b911f23d.md) · *ft*
@@ -124,6 +125,9 @@
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](3c37bd80-4374-4b73-ba4f-5e4784a6cb77.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](425346e5-8cd5-4cec-8317-689508231939.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](4de70e0e-15d0-480f-8645-7a59104868d1.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](537629ee-5bc8-47f9-b01b-380445c0d90c.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](54030b22-f2f2-4ec3-a823-624cee8252f7.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](62eeab51-a884-409c-aee1-c24ba01d7e3d.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](667e3f73-eb64-4468-b711-3dafe08f4719.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](66a0fb41-d1cd-4df7-9269-5275a69605dc.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](67e4eb22-b4f0-48ee-91df-cb949ab6c3a6.md) · *ft*

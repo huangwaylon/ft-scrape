@@ -1,9 +1,10 @@
 # 2023-05-15
 
-148 articles · [May 2023](../README.md)
+155 articles · [May 2023](../README.md)
 
 - [Letter: Harmonising accounting practice can create discord](efa516b7-25ac-402b-b250-9864c2f8ea72.md) · *ft*
 - [Letter: On China, don’t elide trade with national security](74d941a9-b48b-46d7-ad67-f4764995ceea.md) · *ft*
+- [Letter: Inflation string theory](bfb841ce-2964-449c-8571-acf35844b5f4.md) · *ft*
 - [Chinese tech entrepreneurs go on global offensive](cbaef157-d914-402a-894d-90b24cc634ef.md) · *technology*
 - [Shares in Chinese state enterprises jump as investors seek high dividend yield](bcb144e4-646c-489a-ac43-557387bdf5d2.md) · *markets* (equities)
 - [Oneok to buy Magellan Midstream in $19bn US pipeline deal](b6c05360-354e-4800-9a3f-0f5a3b5bcc24.md) · *markets*
@@ -86,6 +87,7 @@
 - [Fincantieri: land war puts warship makers in the dock](e7bbd61c-af60-4674-8546-03c7542f2933.md) · *lex*
 - [Erdoğan’s political momentum puts Turkish democracy to the test](5d819ca2-9468-4591-b491-a0222a33ae25.md) · *ft*
 - [Top Deutsche banker praised ‘Trojan horse’ payments which led to internal investigation](7ec3f2da-f8fd-44e4-bf2a-708c5c2be702.md) · *ft*
+- [UK regulator blames supermarkets for higher petrol and diesel costs](546a6e5b-fc96-487d-aed9-a9ade44ec1c3.md) · *markets*
 - [The scandal of South Africa’s alleged arms to Russia](81295baf-fd12-41e3-a666-bd8d7d2bfa6f.md) · *ft-view*
 - [Downing Street refuses to say when Rishi Sunak will deliver migration pledge](c7873434-e931-4e20-b4ab-4bf9ff2c6d90.md) · *ft*
 - [Brussels praises resilience of EU economy](2b0db6d7-be18-4224-abef-299581e29b68.md) · *ft*
@@ -109,9 +111,14 @@
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](08902dce-6ace-405f-aef7-055ff0cb68f3.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](0abdbf92-289c-4820-911e-5a3e762137f7.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](0c44a7d2-2f6b-485b-ae25-6747724098ef.md) · *ft*
+- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](16ea8be7-4ce3-4ece-9976-ed3fcea6322f.md) · *ft*
+- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](197e0954-2626-4b41-aaeb-864ac9a99018.md) · *ft*
+- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](229c311e-df52-47c4-9c0c-d50a36966699.md) · *ft*
+- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](24e0434b-9ad7-4399-8110-67bdc619f0e8.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](258f6c54-8a3b-40f5-82b9-7f0c53a5514f.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](3491ce8c-b4ef-4218-8060-60bf03769a3d.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](3a3ea049-699f-4f92-8b5e-d0aba9023dce.md) · *ft*
+- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](45e5ee5e-fcc7-4eff-a9f9-2269d5434056.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](55bff1d3-3250-4466-9c98-6ab267d5b19c.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](6247421d-2450-4cfd-a9b1-74427500bc86.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](695ac9b1-18db-413a-b65e-ddfb2a79557a.md) · *ft*

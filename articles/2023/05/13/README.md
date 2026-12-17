@@ -1,6 +1,6 @@
 # 2023-05-13
 
-30 articles · [May 2023](../README.md)
+31 articles · [May 2023](../README.md)
 
 - [‘It puts us on the world stage’: Liverpool hopes for Eurovision economic boost](de0c0177-03ba-4faf-be1a-087803d68d1c.md) · *ft*
 - [Something for the weekend: the economics of Eurovision](a3acf701-fc50-48ed-b4ec-cb7f06400d92.md) · *ft*
@@ -24,6 +24,7 @@
 - [Modi’s BJP concedes crucial state election in rare poll setback](b24f425c-c73c-42a4-9288-65f4dc2f0be9.md) · *ft*
 - [Belarus caught in the crossfire](796ea054-0675-4f2a-a147-f62e5b2fd9a3.md) · *ft*
 - [Adani Group seeks to issue shares for first time since short selling attack](bf1232c1-1496-40d9-a6f6-b6d857033c3b.md) · *ft*
+- [Militants agree ceasefire with Israel to end five days of fighting](fc753e90-d0ba-42ab-8b4d-7b0bd7902ba1.md) · *ft*
 - [Investors predict ‘imminent’ US high-yield bond sell off](40228b9c-a579-4b83-8f50-1f28d859e1db.md) · *markets*
 - [Consumer goods groups face retailers’ resistance over higher prices](04e5c52e-b832-47cf-82bf-fb23f9881065.md) · *ft*
 - [US states’ social media laws to protect kids create challenges for platforms](1bd99ff1-c8c3-4f28-b011-e2f8aeaba833.md) · *technology*

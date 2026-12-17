@@ -1,46 +1,90 @@
 # 2023-06-01
 
-67 articles · [June 2023](../README.md)
+127 articles · [June 2023](../README.md)
 
+- [Korea Inc’s big battery bet on Indonesia at risk from US restrictions](bf026121-7d97-47d9-8729-a6f78779c40e.md) · *markets*
+- [AI pioneer warns of threat to humanity by AI](88a13c96-230f-4a8d-bf0b-9580d43d1bef.md) · *ft*
+- [The big question of how small chips can get](fbf52ede-e1a9-4797-9e52-3f80a7d855d9.md) · *technology*
+- [‘Faith in the Speaker’: Kevin McCarthy defies critics with US debt ceiling win](851fb2a0-c77c-44c8-ba11-e2c5ae3f2743.md) · *ft*
+- [French defence companies step up hiring as they grapple with labour shortage](29fae4d9-694e-48e8-a3e5-35db9fd25fa2.md) · *ft*
 - [My First Million: Joanna Jensen, founder of Childs Farm](fc58eb31-e0d5-45c6-84d9-355a4c43a5aa.md) · *ft*
 - [Is the Ukraine war reaching a turning point?](6255e6b4-a82e-4ba3-a954-238464192684.md) · *ft*
 - [Resilient US junk bond market baffles investors](2ed6fbda-760a-47ee-8b65-32849e44fa00.md) · *markets*
+- [The Comedy of Errors, Shakespeare’s Globe review — daft farce haunted by shadows](ea6c5cd5-4a40-47d7-9764-0cdea4337961.md) · *ft*
+- [Investors turn to AI-guided dealmaking to gain edge over rivals](b3f99975-1846-409b-b0fc-b220c37d51e8.md) · *technology*
 - [Ailing UK life sciences sector will need further treatment](aed6c929-6eeb-4f6d-bce7-d36445fc5ebf.md) · *ft*
 - [The ultimate Musk-have: satellite WiFi, naturally](21fc825f-2ef8-42ee-848d-65f6184b058b.md) · *technology*
 - [ETFs charge into collateralised loan obligations](a9967134-0128-4ecb-bc22-b726c74218a5.md) · *markets*
+- [The Late Americans by Brandon Taylor — friends, lovers and desperate ambition](57310f7f-b9b8-45c5-be72-b8d792813195.md) · *ft*
+- [Brussels plans four-year financial support for Ukraine](1cf8b9ed-6320-47c2-b87c-5508e9a7255f.md) · *ft*
+- [‘Everyone will get affected’: Tesla jolts EV charging industry](dcf7e0d7-ff93-4972-9adc-1144d436a504.md) · *ft*
+- [Canadian pension fund CDPQ puts brakes on China investment](95d6eb38-6add-4558-93e9-bdd00af24f5d.md) · *ft*
+- [Private wealth advisers call for tax loopholes to be closed](ae2e04a0-3189-4225-8d43-4b213e1ba583.md) · *ft*
 - [The institutional investors souring on China](19cde502-81bc-4a30-997a-51a1ccd492cd.md) · *ft*
+- [‘The garden of war’: horseback killers return to Darfur](85148528-e2dc-45d1-9463-4b65b7a1a115.md) · *ft*
+- [Throwaway Britain: what happens to our old tech?](5be1f17f-0242-4ee3-89fa-0c3f0aba01fa.md) · *technology*
 - [An island-hopping idyll in Sweden’s Bohuslän archipelago](b5b8a0d8-acee-4024-a118-102588afb9bd.md) · *ft*
 - [Financial coaching: bridging the advice gap or a new danger?](b781e34a-3a56-4bf8-b57d-94e8a203a2c8.md) · *markets*
 - [It’s time to reconsider the shirt collar](4cabaa41-493b-4403-83e9-157d9ea18d70.md) · *ft*
+- [Preparing for the next pandemic will take a global commitment](b498ab7e-46c5-4fbb-b052-898f30cf9915.md) · *ft*
+- [Insurer for English barristers paid £750,000 to own director to fight cases](0e284cb5-1016-4519-894b-a4546a559f4f.md) · *ft*
 - [Nigeria president’s move to end petrol subsidies sparks chaos](51318968-fc6c-476b-ae1a-9e87ffa037d3.md) · *markets*
 - [Is the Ukraine war reaching a turning point?](d5569452-92b6-4939-b0bc-62f44847cb8b.md) · *ft*
+- [The housing supply problem: Part Two](f7e4ead5-86e3-4af6-9301-e7883c464424.md) · *ft*
+- [The housing supply problem: Part Two](415e6695-bab9-470c-a6ca-add8914214ed.md) · *ft*
 - [US stocks hit 9-month high on optimism over debt ceiling deal](fb33b031-deb4-4cdd-8be5-c9a8f3e17103.md) · *markets* (equities)
+- [Why Moldova’s Europe summit will bring the continent under one roof](136eccad-1487-4949-9424-98a8e0356d26.md) · *ft*
 - [Anatomy of an AIG payday](5fa8e866-9af3-40ce-8798-143f27123dca.md) · *alphaville*
 - [Renewable energy drive to lift capacity by a third in 2023, IEA says](fc04e849-b389-4b13-b861-0bee42c56e9a.md) · *ft*
 - [FTAV’s further reading](26e8d3a3-34e7-43b2-9927-829047027d0f.md) · *alphaville*
 - [Big Tech, narrow market](96ed4ed3-77cd-4143-b6aa-f64efa222fe1.md) · *unhedged* (markets, equities, technology)
+- [Don’t stress about the trillion-dollar TGA rebuild](46fbe596-d3d8-4a49-9eb2-fde3274ed06b.md) · *alphaville* (markets)
 - [US defence chief warns incidents with China’s military could ‘spiral out of control’](c1a6f1fb-13f0-4104-9f43-156c4e31abea.md) · *ft*
+- [Taiwan’s supply chain centrality and Nvidia’s ‘rock star’ CEO](fa44ff74-4017-4c86-8442-5831f9c276cd.md) · *technology*
+- [Dr Martens shares tumble as bootmaker warns on margins](29c307bc-b597-4b9f-8e5c-eb1a7006e24b.md) · *markets*
+- [FirstFT quiz: the week in news](3733a13e-59f7-4a3b-a959-ac8916fc9051.md) · *ft*
 - [Zelenskyy pressures Nato over Ukraine’s bid to join alliance](0dbd02cd-8a7a-4071-8486-4f7387c198e5.md) · *ft*
 - [Beijing calls on Arm to intensify chip co-operation with Chinese companies](c72f4ebd-3b98-4677-b688-6631a6b1cb5a.md) · *technology*
+- [Brexit was built on two irreconcilable visions](dc8bc218-5f9d-48f3-b667-0fdfb47c7699.md) · *ft*
+- [UK house prices extend falls as mortgage repayments soar](23cf2c13-603e-454b-b2ae-74b4ba13fcc5.md) · *ft*
 - [Cousins by Aurora Venturini — cruelty and survival](1103cf89-36a9-4eb3-adf9-a3bc17bb5b72.md) · *ft*
 - [The big thing about tiny restaurants](3ed010ce-c129-4deb-82a1-0ba072b216ae.md) · *ft*
+- [Lasdun, London: excellent food, soul-nourishing architecture](d561a238-5775-4313-a204-20e4a1f424b0.md) · *ft*
 - [The feeling when your passion is also your job](145daff7-78c1-4efa-be1a-04f6c394e39f.md) · *ft*
 - [The case for ‘team transitory’ lives on](8009bc16-68a5-4d2b-bdfe-31c5b99ea0b8.md) · *ft*
+- [Andrew Scott: ‘We have to invest much more in our future selves’](e68d7647-d3c5-4eb8-b25f-404a11503330.md) · *ft*
+- [Labour suspends MP Geraint Davies over claims of ‘unacceptable’ behaviour](95482d28-1c2f-4fd8-88ab-337864aae0f5.md) · *ft*
 - [Jonny Greenwood and Dudu Tassa on their ‘love letter to Arabic music’](76e14a8e-18f2-4e41-a00a-b2a902ff3cfc.md) · *ft*
+- [Eye on Opec: what’s the cartel’s next move?](c10ea684-078c-4f2a-b44f-f68f7c738f34.md) · *markets*
 - [BHP to pay $280mn after underpaying 30,000 staff for years](846ff4a8-f5ab-4524-b8ba-3de88fa78881.md) · *ft*
 - [The world’s first meme bond (ish)?](81ab55b6-d1dd-4102-bedb-beb6fbccbe9f.md) · *alphaville* (markets)
+- [Expectations for Nigeria’s president are so low, all he has to do is beat them](997e09be-a8fe-445a-afa9-fe7018bdf819.md) · *ft*
 - [Watchdogs must ‘up their game’ to prevent future bank failures, says BIS](1c849c74-6c31-40f2-86cb-7bca7b2ad552.md) · *markets*
 - [China stocks: a strong Caisse for disinvestment](ae0a964d-6d69-4c8b-b6e1-37fe7d56fe8e.md) · *lex*
 - [Beware ‘death by GPT syndrome’](aa78650b-9738-4c71-a4e0-ae5e5c3a9e2d.md) · *technology*
 - [AB InBev: culture war triggers Bud flight from diverse stock](9bb00152-59a9-40f0-a197-75ec93413190.md) · *lex*
+- [How the US is deepening military alliances in China’s backyard](38c13dc2-c2bb-4f56-807a-554310fae483.md) · *ft*
+- [Meta unveils new virtual reality device ahead of Apple headset launch](f42fb901-b728-431a-99da-b881b15519c4.md) · *technology*
 - [EU regulators flag rising greenwashing practices by banks](5d236244-e073-412d-b981-0d2757f60b4b.md) · *markets*
+- [The C suite: tough economy turns CFOs into finance defectors](267c541b-4e5a-41a0-9bea-304de4f23c24.md) · *lex*
+- [Scandal-hit CBI to slash workforce as member exodus hits income](4d200aa3-f1ed-4fd7-9730-97e2bf5e7278.md) · *ft*
+- [Senegal opposition leader sentenced to prison despite rape acquittal](af1a7917-baa3-4bb3-aae4-a161fa7e294c.md) · *ft*
+- [Refugee children must be exempted from cruel and punitive ban](e35bbfd6-abfe-45f2-b14c-0bad290abe07.md) · *ft*
+- [House museums #19: Georgia O’Keeffe](8f0d6ce6-a8e8-4735-89a3-22ffdf6d81e8.md) · *ft*
 - [Reality film review — verbatim drama tells a momentous true story](5d41da39-4c08-4346-8425-30c92e13db98.md) · *ft*
+- [Amanda film review — Italian coming-of-age comedy oozes alienation](3bfc7935-037c-40d7-80c3-855cdd2606a0.md) · *ft*
 - [Chaumet pays homage to the pansy](dfcc6e02-c388-4007-a630-7e414ae4ce3d.md) · *ft*
 - [Guy Ritchie’s The Covenant is a sturdy war movie — review](1dc75b6a-2df8-4121-a1e6-9c913d6c6349.md) · *ft*
 - [Mad About the Boy: the Noël Coward story swooningly told — film review](5c8a4084-3a94-4f97-ad67-0da07db8ec11.md) · *ft*
+- [Culture of secrecy at top of government must change](0c66e5e4-63a6-46cd-a65c-19091cc11e9e.md) · *ft*
+- [US Senate races towards final vote on debt ceiling bill](66d7f0a3-b0dc-42cf-8d7c-af2276861334.md) · *ft*
 - [Polish government faces backlash over pro-Russian activities inquiry](2ea5ae71-9331-4b69-b9ea-ca612c754b3f.md) · *ft*
 - [PMI should forget wellness and focus on smokers who want to quit](cc3c6611-a632-426b-82ec-43cac3bd1ec6.md) · *ft*
+- [English universities face £125mn hit from pension change](e23f7b19-26e0-460d-b6a1-32a94774e855.md) · *ft*
+- [Casino chief questioned by police over financial manipulation and insider trading allegations](2b9bc663-fb8f-4402-8e1a-46701da5b9e5.md) · *ft*
+- [Culture wars test corporate America’s commitment to Pride month](467f96bc-3f05-48d5-8258-8ef466552c49.md) · *ft*
 - [Elon Musk’s SpaceX wins Pentagon contract for satellite in Ukraine](8503ed5a-5ca2-4d34-8c69-66ae92fa80dd.md) · *technology*
+- [Apple’s mixed reality headset is a hedge against disruption](9d0aa231-40fb-4d02-8e94-79930d30c133.md) · *technology*
 - [Joe Biden averts a disastrous default](2754b331-6495-4298-8312-b8335c0dca7b.md) · *ft-view*
 - [Dollar General shares plunge 20% after gloomy sales forecast](060033af-ad25-468e-a38e-6f6bdc5d563c.md) · *ft*
 - [‘Primate AI algorithm’ predicts genetic health risks](af659789-e14a-461d-9626-77f62a2bccd9.md) · *technology*
@@ -48,6 +92,11 @@
 - [US bankruptcies: Houston, we have a solution](fef10e50-020a-4625-90ff-59c28673344b.md) · *lex*
 - [Lula nominates personal lawyer to Brazil’s supreme court](675f4053-0c67-46d8-8c66-fd7e63529ce2.md) · *ft*
 - [ITV chief to be quizzed by MPs over Schofield safeguarding issues](15184830-2302-46ee-aab7-0c23918bf10f.md) · *ft*
+- [Dollar General: value chain’s woes undermine its defensive credentials](2208515f-a7d4-47b5-a07e-0a095413171f.md) · *lex*
+- [Sotheby’s buys New York landmark from Whitney in near $100mn deal](d6754fd2-505f-41d4-8e69-19263c0dfe75.md) · *ft*
+- [FirstFT: US Senate passes bill to end debt ceiling](c3b297c7-749a-41ed-801d-070c9f3be18e.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](034059ad-0528-4fce-90d6-15775185bb9b.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](12cd400c-e2b5-4665-b40a-d2b018f91fd7.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](2822af0a-2ac9-4f6a-966e-d3c3fb048211.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](2b7b7624-4751-4506-b3b1-44654e80095f.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](2cac8303-6a04-4a40-9120-b48955c6a73d.md) · *ft*
@@ -55,17 +104,28 @@
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](42bcd30d-7cab-45d2-bee0-8509bfb0701d.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](4f401049-3f50-4ee6-a171-aef107d9f957.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](4f505bf8-06cb-4c2e-8e3c-771c8f4addc6.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](64057743-0e24-43a4-891a-77834c968695.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](79f93a82-fff0-4587-aaaa-9395a2eff74d.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](8271a184-193d-428a-94d5-4fbc65e227b8.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](82f38a17-5040-4705-a3ce-43fee759ec0f.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](868f7c27-39b7-4b8b-a247-a1a53a49deac.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](88152026-7223-4766-932f-d3ee590cc7a3.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](883b5cd6-9731-431e-be91-735c5946e5bb.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](90862a7e-0d48-4ea5-8a14-cfc56c3fc4c5.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](95fb1ad1-0ef9-4c18-827d-b2c8ccdbbb50.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](9a72b63a-81f3-480d-8f39-60c51a44ce55.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](bc828619-69a4-43f6-904e-41228ad0b8b7.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](be347247-63b7-4aac-957f-04fe85385138.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](d141dd2f-ecac-4398-9fee-436018394a66.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](ece59762-a6f4-44e6-8858-90041f0958e6.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](f0cc8a58-da7d-4d39-9aa2-a870917e623a.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](f188be56-cf56-4bb4-b6e0-144208c2d608.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](fa767223-d90f-4838-b413-c68a53c9377d.md) · *ft*
 - [Letter: PwC’s tax division could learn from its audit unit](50002e6c-d2ca-4444-b7b9-828b42770ec7.md) · *ft*
 - [Letter: Modern tech allows us to embrace ancient politics](d41c4ab0-6604-423f-98b0-568b44b6247d.md) · *martin-wolf*
+- [Letter: How the EU can best serve platform workers](2588daae-fcd2-46b7-a9db-7cfa81635156.md) · *ft*
+- [Letter: Aznar put ‘hard-right’ policies centre stage](37a017df-0414-485a-ab39-78297b0666b6.md) · *ft*
 - [FT Crossword: Number 17,432](dcefc9be-d0b7-45f1-9f28-8d183bb3af32.md) · *ft*
 - [Saudi Arabia expands lithium processing to supply BMW](89b26197-87e9-4aa6-adde-797131af3d8a.md) · *markets*
+- [Correction: Wellcome Leap](0c56f237-46e1-4e22-bb7e-510222b2b680.md) · *ft*
+- [Cost of food continues to increase](a2b1abb5-0ef7-4db7-8512-413f6d50119d.md) · *ft*

@@ -1,30 +1,66 @@
 # 2023-06-15
 
-26 articles · [June 2023](../README.md)
+62 articles · [June 2023](../README.md)
 
+- [Australia recalibrates safeguard mechanism to hit carbon targets](e2e0feab-f6f6-417f-b208-eee5340ccb4e.md) · *ft*
+- [Panasonic makes the case for measuring ‘avoided emissions’](5546f016-2f19-4ff2-9362-05ba58d55392.md) · *ft*
 - [Fed skips an interest rate increase](2db09f3e-5789-4c09-9837-b23268d50c0f.md) · *ft*
+- [Inside the wild world of downhill skateboarding](546f9c22-1615-4dd0-b1d3-c2a2b8c33520.md) · *ft*
 - [The next big battleground for the CMA](759b0a6c-8f21-45db-9fcc-7ba9dec57326.md) · *ft*
 - [Europe pushes ahead with hydrogen pipelines to meet energy demand](69ee794c-cec2-4f8c-9ff6-9679aa8f8428.md) · *markets*
+- [China edges closer to embracing green hydrogen](596736ca-7b1b-4f9c-a490-4d7602d34de0.md) · *ft*
+- [How Ukraine’s fightback could change the world](898cc60d-0eb6-4fd5-b198-532d510f52be.md) · *ft*
+- [Russia moves to seize ‘naughty’ western companies](cd627211-68f6-4dfa-8a04-3344deee2e85.md) · *ft*
+- [China to deploy deposit insurance to repay victims of rural banking fraud](b3d883df-090f-4a51-99d9-3c07dcdc9826.md) · *ft*
 - [Jack Smith: the federal prosecutor taking on Donald Trump](7fb3fa61-42ec-4f5b-9eda-523dfb368e1e.md) · *ft*
 - [Aviation start-ups test potential of green hydrogen](aa1fb5bb-6393-427a-9450-4ea02f9969d8.md) · *ft*
 - [EU turns to Africa to build green hydrogen supply](e7f18e53-0509-47d1-a780-e06dcbbd5cf4.md) · *ft*
+- [Europe’s port cities ‘choking on toxic air’ from cruise ships](8727387d-590d-43bd-a305-b5ec208a4dfe.md) · *ft*
+- [Jay Powell struggles to explain ‘hawkish pause’ to sceptical economists](a449ce97-a99d-425b-953b-e01263a8c1b1.md) · *ft*
 - [Where’s the recession?](5ed1ff4e-a863-4384-b780-e7743cb9122e.md) · *markets*
+- [How Ukraine’s fightback could change the world](6e40c8dc-5ec8-465f-bd50-cc69403f5aa2.md) · *ft*
 - [Chinese economic data fuels gloom over recovery](7925920c-2f76-4452-ba26-b66d5bdefd51.md) · *ft*
+- [Boris Johnson condemned for lying to parliament](50a8b826-3a45-43ae-9bc4-b8cc9709c939.md) · *ft*
+- [Sunak’s biggest opponent has gone, but the fallout has blown his peace](7a04e4cc-e149-44dd-9baf-8d650887a74a.md) · *ft*
+- [US senators launch bill to seize and transfer Russian assets to Ukraine](9be008a7-fc90-491a-82e5-62b66f1351c5.md) · *ft*
+- [Siemens unveils big investments in China and Singapore factories](53d6729a-5a09-4fba-8281-3be6717ccbdd.md) · *technology*
+- [SSE/water batteries: incentives needed to end storage drought](ace7c5ab-cf5d-4954-83fe-f895810f7d5c.md) · *lex*
 - [Healing and transcendence with the Master Musicians of Joujouka](23deefdb-6828-47d2-9f27-0bc35d41b32e.md) · *ft*
 - [Actor Idris Elba to launch marketing agency](0a75144d-5083-4fbc-b8f9-41483dc38600.md) · *ft*
+- [WisdomTree board battle comes to a head](508f17e1-ff97-47ca-b5be-1c6134f19af4.md) · *markets*
 - [Danish design on show: Copenhagen festival mixes old and new](536d5ac5-8e15-437b-bae2-3a78465992ef.md) · *ft*
+- [UK accused of ‘sleep walking’ over developing green hydrogen](c182098d-9091-45dd-9367-57ea06ec317e.md) · *ft*
+- [The west must act now to break Russia’s nuclear fever](91c51eb9-65df-44f0-977d-db922c3e97e9.md) · *ft*
+- [No, current gilt yields don’t vindicate Liz Truss, please don’t make us explain this again](b14e08c0-d40d-429b-96a0-5e4240179bfc.md) · *alphaville* (markets)
 - [UK’s National Grid in talks with Drax to keep coal plant online](c0f267f8-a49f-4483-b73e-974c0fc6ec88.md) · *ft*
+- [What are your favourite books of 2023 so far?](b83cde2b-868a-43e7-9393-2dc6d11e4c29.md) · *ft*
+- [Informa: corporate schmoozing returns with a vengeance](e0aa0ed1-f581-4b5a-840d-ba95d37fc7f3.md) · *lex*
+- [Manufacturing faces decline unless UK adopts ‘defensive strategy’](d2beca5b-856d-4de9-849d-6782cde9bfc6.md) · *ft*
+- [Greatest Days film review — a Take That musical with no Take That](d36b9f26-eae3-4e2f-9c2e-624c7c852cc5.md) · *ft*
+- [Stars at Noon film review — sensual thriller with superior sex scenes](a6914465-2064-4063-a9dc-71e22f568506.md) · *ft*
 - [European gas prices double in 10 days as traders remain on the edge](9265b042-6b19-460a-b946-5dd53b406544.md) · *markets*
+- [Computer-driven trading firms fret over risks AI poses to their profits](72e59c68-157b-4621-b063-441ab41430b5.md) · *markets* (technology)
+- [‘Systemic’ procurement problems led to UK armoured vehicles fiasco](ddfdfb87-b651-4eb4-92b3-1fa3e88f420d.md) · *ft*
 - [A new threat to financial stability lurks in the cloud](0a20fe94-c128-4aad-a8a0-a0cb828c88f6.md) · *gillian-tett* (technology)
+- [The Bank of England’s persistent inflation problem](9c9256a7-e6a4-481f-9444-516fcbfd45af.md) · *ft-view*
+- [Revolut investor cuts book value by 40%](5adbb200-02bf-40d6-815c-c13a4a30b5c4.md) · *markets*
 - [Failed investments threaten ‘financial viability’ of UK council](337804e2-d410-4528-8e3d-04c065e87f8d.md) · *ft*
+- [Cava pops on debut as US restaurant chain tests appetite for IPOs](9b0357a5-cad1-451e-843c-481e0a5aeed3.md) · *markets* (equities)
 - [UN chief attacks oil and gas industry ‘planet wreckers’ over fossil fuel expansion](250781d1-4cd1-4dc1-a0cf-97433074305a.md) · *markets*
+- [Virgin Galactic set to start commercial space flights this month](dac5510a-d32d-4fe9-9319-3d582c9b7a2e.md) · *ft*
 - [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](0ae2a56f-9152-48cc-a961-490ce7b0cc19.md) · *ft*
 - [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](33d9c353-a851-4cc1-8fda-7d4f33516f9f.md) · *ft*
 - [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](3caf95c9-439e-4c50-91aa-3cd1f0c84b33.md) · *ft*
 - [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](500a6dab-f49e-4494-87cc-2b0a072efdd0.md) · *ft*
+- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](785546f0-4ed3-41a1-b11a-1dbaf58d96c3.md) · *ft*
 - [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](844087f5-48c5-4afa-882f-dc8401f51d59.md) · *ft*
 - [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](8bcf060d-c734-452c-bf0a-7f652da3069d.md) · *ft*
 - [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](913c3b2d-c4c9-471d-9448-565b7ec00a09.md) · *ft*
+- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](9d433509-1433-41df-94d3-d4fa398bb599.md) · *ft*
+- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](ce703bfe-d6c2-41d9-a12d-2869850f0795.md) · *ft*
 - [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](e6d1f751-16fe-45d4-b132-b84aa001d82a.md) · *ft*
+- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](e90f3f18-9c5d-402f-b8df-b472b35b0658.md) · *ft*
 - [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](f680e717-23e2-4f4d-acbf-991ef4178f71.md) · *ft*
 - [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](fc6fb7db-be5a-4ebd-9ed7-445643871f83.md) · *ft*
+- [BlackRock delves deeper into crypto with push for bitcoin ETF](49963916-572b-4591-8bb6-7efd06ec0961.md) · *markets*
+- [MPs warn against plans to scrap Office for Tax Simplification](dc5e1eab-5920-4577-8215-6381d46c87f4.md) · *ft*

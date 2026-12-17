@@ -1,37 +1,105 @@
 # 2023-06-05
 
-33 articles · [June 2023](../README.md)
+101 articles · [June 2023](../README.md)
 
+- [Letter: Social housing zones offer Labour a middle ground](f3234bc9-ad3a-4a8b-9440-395aa88bc259.md) · *ft*
 - [Rishi Sunak to lobby Joe Biden for UK ‘leadership’ role in AI development](7c30ea28-2895-44c2-9a2d-c31ea7fa27e7.md) · *technology*
+- [FT business books: what to read this month](cf25df4f-0d1e-4a44-807a-0e487f1f8a64.md) · *ft*
 - [Bank of England looks to broaden reform of deposit guarantee scheme](2f89f6d9-f9b2-4daa-83d8-1681277c18d4.md) · *markets*
 - [Anti-monarchist Graham Smith: The British royals are ‘tax-funded Kardashians’](87f8e0f3-c085-402f-96e6-97602b323f2a.md) · *ft*
+- [Economics class: Why Britain’s households should expect energy bills to remain high](73919e8f-cc10-41e9-88eb-6c89fbd42e57.md) · *ft*
+- [Letter: Change land use to lessen need for cars — even EVs](8cfb6fbe-5ffb-43b5-926e-addff05e1c03.md) · *ft*
+- [Letter: US freight rail remains on course as the safest in the world](5c198cb6-7db2-4067-94d8-127402795a60.md) · *ft*
+- [Philosophy class: Free and Equal — why John Rawls’s philosophy matters today](a43015a4-bb7b-4882-a2c5-7b191623e7af.md) · *ft*
+- [A daring high-wire act: Inside the Asda buyout](a6c6f29b-ac8a-4ce2-b8ac-a93d63160797.md) · *ft*
 - [The top art exhibitions in Europe and the US this summer](ba924d93-328a-4962-a734-25ca24f51643.md) · *ft*
+- [My search for the ‘perfect’ all-round swimsuit](42c0b458-593f-4dfc-8e8f-77a2469daad9.md) · *ft*
+- [Jeans and diamonds – the ultimate style flex](ea05bd71-2067-4b12-8597-28329aa84624.md) · *ft*
 - [A daring high-wire act: Inside the Asda buyout](40b2fff7-8743-40f3-b686-0650bb27dc29.md) · *ft*
+- [Genre round-up: the best new audio books](e932cfa0-ce00-4608-a3dc-d3107c9eadce.md) · *ft*
+- [A wild ride to South America’s northern tip](694feaeb-020f-43d5-9452-cff567835dec.md) · *ft*
 - [Artist Jann Haworth: ‘Sgt Pepper’s is just a record cover and I don’t think that’s very important’](fa100b51-fe9c-4119-9cb6-bc2d0b0f0704.md) · *ft*
 - [Pension funds recoiling from China, says Dutch asset manager](2bbb09be-9d72-4169-b0f8-cb7cc17938a1.md) · *markets*
+- [Investors brace for new law on sovereign debt workouts](fd5f128a-609c-4e3f-bde6-3432b412288a.md) · *markets*
+- [Why the AI boom is not a dotcom redux](c611bd56-2bef-4d25-971d-d9086a2c91a6.md) · *markets* (technology)
 - [Can UK pensions lifeboat come to rescue of equities?](9b130652-b4df-4bbd-8caf-75c2233eebcd.md) · *ft*
 - [Foot-dragging over central bank chief underscores Lebanon dysfunction](d755aba5-79ec-45b4-a050-5c7f87fad332.md) · *ft*
 - [The money behind the coming wave of climate litigation](055ef9f4-5fb7-4746-bebd-7bfa00b20c82.md) · *ft*
+- [Tory peer Tyrie pushes for reform of UK financial regulator](71cc4b77-4e58-40c6-923c-dfe54de36ce7.md) · *markets*
+- [Arctic chill: western nations fear China and Russia will exploit regional tensions](ef7d5f39-4a59-4774-888c-ade3c2354b63.md) · *ft*
+- [FTAV’s further reading](5d66d613-dd1e-4412-b81c-693974554f8e.md) · *alphaville*
 - [Asset Management: China cosies up to private equity](806d412f-e5be-491b-8bf0-c4051b9fee88.md) · *markets*
+- [Swedish streamer Viaplay ousts chief and issues profit warning](a899e14a-2961-4012-b657-69b961586f45.md) · *technology*
+- [Rishi Sunak’s US trip: PM to talk ties, AI and baseball](bac3258e-6051-4658-bdc4-8acfc9410242.md) · *ft*
 - [Ukrainian forces step up attacks on multiple Russian positions](e41768df-b66e-450e-9b13-6b0c254f5cb7.md) · *ft*
+- [A Maltese stew to hop to](db6cdafa-20cf-44bc-8d88-ae9e27a3326d.md) · *ft*
 - [WE Soda’s coming to London. Why?](dcf01679-bb09-4ca8-8b37-4acc6cd348bf.md) · *alphaville* (markets, equities)
+- [AI: open-source models imperil profits of big tech’s contenders](751927df-531c-437b-8566-5dd247f54a96.md) · *lex* (technology)
 - [Chess: your chance to enter the Winton British Solving Championship](908ead21-40bf-4ebb-bcfc-e9ba83728b1e.md) · *ft*
+- [How to make debt swaps and influence people](a2c75e31-5049-4fcb-81c1-2a36944917c7.md) · *ft*
+- [Hollywood actors seek new deal over use of AI ‘digital doubles’](ffa4e333-b691-4964-ada1-20bf6ce60396.md) · *technology*
 - [Global airline industry more than doubles its profit forecast](675a616f-7ca8-4ae7-8d0a-3c07cc8c6e44.md) · *ft*
 - [CBI president: the outcome of vote on our future is not a given](8e32bfb9-5bb6-4306-b943-587bd99e666d.md) · *ft*
 - [EU an economic superpower struggling to get its way](9f93f33e-a25c-4e7a-a4cd-8445c6ed4d8c.md) · *ft*
+- [How America is reshaping the global economy](c73fd7bc-b06f-42a9-bce1-040890566e73.md) · *ft*
+- [European agency aims to develop spacecraft to take astronauts to Moon](bced40b2-cca5-4183-b2c7-0d9c34b2c468.md) · *ft*
 - [Some Barclays analysts explain “why Hollywood writers misunderstand the role of AI in content creation”](0166bf6f-2189-4d3b-8cfc-40fe7294c6b6.md) · *alphaville* (technology)
 - [Where have all the Democrats gone?](73d8a652-faaf-468e-a455-4b9fe27779f0.md) · *ft*
+- [China’s troubles about debt](df485275-9c08-42bf-971a-6f76bd53b1b7.md) · *alphaville* (markets)
+- [The Royal Opera’s Il trovatore — fine singing but a silly staging](7519dda4-f3cb-4667-ab62-a51214ad3fdd.md) · *ft*
+- [Opec+: Russian output leaves hawkish Saudis isolated](8402c507-945f-46c8-b941-a61191ae9617.md) · *markets* (lex)
+- [British Airways, Boots and BBC among companies hit by cyber security attack](83ae048c-5607-49ae-8786-84f1b8d6cbd8.md) · *technology*
+- [Bank runs: rule changes ignore root cause of bank runs](c49ed91c-a498-4560-b5a4-0c78f5a3f52e.md) · *markets* (lex)
 - [Bridge: with no other suits played, six trump winners may bamboozle opponents](a0c72e97-98f2-441c-b39a-fd1c5c38b733.md) · *ft*
+- [Viaplay: Scandi noir fails to build a profits bridge](a148bade-3364-43ac-a450-39203919261d.md) · *lex* (technology)
+- [Albanian leader praises Sunak for shunning ‘crazy’ migration policies](da8780ca-7acf-4d93-8f8a-9e2d23708616.md) · *ft*
+- [UK aims to boost worker share ownership with overhaul of rules](a9972435-d33c-4a6b-bb1c-bb3078918135.md) · *ft*
+- [Marshall Wace picks KKR executive to run US business](810ce0b1-c583-49c3-a1b3-630a2cf4ba27.md) · *markets*
+- [Sunak doubles down on plan to house asylum seekers on barges](e1aeceff-8f81-4206-8a65-6ddacd54883d.md) · *ft*
+- [Ukraine needs long-term security guarantees](e00dd6e9-0ad2-4e2e-a9b0-9dff320caa4d.md) · *ft-view*
+- [The Idol TV review — HBO’s send-up of the music industry is sleazy and self-defeating](7c030ba4-a60b-41cb-b502-12c3a4e9fa12.md) · *ft*
+- [Crypto exchange Binance sued by SEC in latest blow from US regulators](78c6e3a6-4e3e-4374-9513-116f8b87c971.md) · *markets*
 - [FCA fines ED&F Man Capital Markets £17mn over its role in ‘cum-ex’ tax scandal](96b1ed6d-8455-49a1-9b46-898550422297.md) · *markets*
+- [Afghanistan’s food crisis could have been avoided](d29437f9-f60c-49c8-9bec-3d76abe66d92.md) · *ft*
 - [Keeping an eye on AI](e2980b91-7e8f-4648-96b9-4da6e394942a.md) · *ft*
+- [AI risks ‘substantial disruptions’ in job markets, warns IMF official](cea812fd-7f21-4904-a335-e0a7eeca7303.md) · *technology*
+- [UK banks fear rush to remortgage as lenders raise rates further](f321c2d5-5971-4824-9029-b42c0ed5a6ed.md) · *ft*
 - [Saudi Arabia passes four domestic football teams to sovereign fund](f222ec8a-7982-4a94-b3a0-06322b41765a.md) · *ft*
 - [Scotland’s recycling scheme at risk after UK opposition](5ef19036-a144-437c-97a9-d36f151fbc2a.md) · *ft*
+- [Safran in talks to acquire flight controls unit from Raytheon](c961c3b9-362f-40c7-b9c6-0a7e1079c402.md) · *ft*
 - [Apple unveils Vision Pro ‘mixed reality’ headset](80a19fc4-3f60-4d4a-8539-812ed561ed8b.md) · *technology*
+- [Rishi Sunak seeks to burnish UK’s global credentials on Washington trip](7c3382ea-d9a9-4a27-90db-449a4d332d80.md) · *technology*
+- [Apple: Vision Pro headset looks good but offers no new ideas for VR](efbaff77-6e6d-4e25-aa19-1347e682a94f.md) · *lex* (technology)
 - [FirstFT: Apple launches ‘mixed reality’ headset](332b87b0-e9fd-4911-ab1e-016c75a9283f.md) · *ft*
 - [Bored at work? How AI could come to the rescue](d148ba53-e5fd-44bf-bd7a-a39a21d91816.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](053be507-5f86-4311-a490-1a481dd25ba9.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](1734094b-952c-48f4-8d93-ae8d5f5ed6c9.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](3456776c-955f-4d15-b877-13dfda11be05.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](3a2a14cb-727f-47e5-95a2-8e3344cff228.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](432f2b10-5151-49f2-b963-9c17b2d6a3b1.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](4d35a2ec-4417-49d7-844c-8426470bcc13.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](5332eef2-7776-4b60-ac2b-5230bf718ba5.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](546ebd10-a454-473a-81c1-da6f8f33d02c.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](60382303-1ca2-4c33-b73b-4a71e78bfed3.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](655b422a-0352-4a92-9aab-159b155a0106.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](65b905b8-3f43-4b0a-b8bc-a490b49c0dc5.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](85c9e1c9-2b7d-467d-ab83-8e530572dd84.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](8eaec03d-9000-4485-bc2f-5591dce513bc.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](9f5b6b8a-569e-42db-9f5e-091ad76af3fa.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](c40b435d-256e-49c6-9666-abbef076b108.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](c5468e9b-da48-497c-9a6b-8b1c37ea430f.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](c6dbdd6f-cee7-457d-9134-ee5130b00cdc.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](c7c62b06-3a9e-47ae-9ce3-aeba7e2b5ee0.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](ca44eddd-a665-4e7c-b1d6-4c592032f4e4.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](d4a6476b-1cfd-4598-b873-bb4069007fb0.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](e61557e7-c977-4fdd-9a7f-f66ffd01ca41.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](ed126d85-e59d-4206-b46f-a66a0fc35401.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](f00b9ffd-1ef0-467c-a8d3-ac8ec0070e60.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](f469311e-be81-4cc2-ac3d-d6cbd120ceb2.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](fe69b1b6-954c-4fd9-adff-59c98296a534.md) · *ft*
+- [FT Crossword: Number 17,435](86e40a2a-b809-408a-8f67-6658e1c16496.md) · *ft*
+- [Curator’s pick: Pierre Bonnard at the National Gallery of Victoria, Melbourne](989793ca-3101-4b8c-afeb-324e1c064113.md) · *ft*
+- [Australia’s self-image shaken by disgraced war hero](76de0ae6-fc9d-4295-92ae-6e1879516d9b.md) · *ft*
+- [UK grocery spending soars as food prices rise](a12138d5-8b0e-4369-be25-4e6eebc48107.md) · *ft*
 - [Commercial broadcasters attack Ofcom advertising proposals](0b8bd981-5479-42d5-b834-48459d3d0db4.md) · *ft*
+- [Saudi Arabia slashes oil output to fix price](638190d4-9201-42cf-bb6c-a2adf4d38d5e.md) · *ft*

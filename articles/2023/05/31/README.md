@@ -1,22 +1,29 @@
 # 2023-05-31
 
-95 articles · [May 2023](../README.md)
+142 articles · [May 2023](../README.md)
 
 - [‘Succession’ reaches finale](ccbb50f4-3736-4408-a746-3a887befe59c.md) · *ft*
+- [Bitcoin: crypto backers hope scarcity can solve everything](22ec15e9-7e5e-420b-a109-3f480595d02b.md) · *markets* (lex)
 - [How Singapore Airlines soared while regional rival Cathay Pacific stalled](cdabc9f0-e4eb-4ce3-ba54-f0fd1ef8f6d1.md) · *ft*
+- [Letter: Tax incentives are the key to unlocking investment](1e7c28aa-85e5-4e3d-bb84-79dd1c6e311f.md) · *ft*
+- [Letter: US and China just view the world differently](14ddd3cc-df02-4ddb-90c6-79197b1c6b6c.md) · *ft*
 - [Letter: BoE has been too timid](cd9ea1c3-5e8a-4407-a2aa-7c4e53658cee.md) · *ft*
 - [Letter: Harris remains notable for her lack of distinction](46c59752-73a1-406a-804b-fe9875759aeb.md) · *ft*
+- [Letter: Pretoria’s neutrality over war will hurt economically](0bbc39a0-c497-4f79-8dd7-fd758695547d.md) · *ft*
 - [Letter: Prospects for citizens’ juries are debatable](2c73423e-22cb-4276-b14b-84cb287612f5.md) · *martin-wolf*
 - [Seoul retracts evacuation order after failed North Korean satellite launch](ba838cdf-a1df-451f-a153-5972050b3634.md) · *ft*
+- [Letter: Hydrogen is affordable](e7a17f18-ff65-4754-9a23-d349db5573ed.md) · *ft*
 - [Letter: Patients in clinical trials should get full disclosure](f94054c6-a006-4736-996e-cb9403ff0b74.md) · *ft*
 - [Letter: Summit offers unique chance to reverse injustices in Africa](8c5ce998-91ea-4e58-965d-be6f204f7fa3.md) · *ft*
 - [How do I leave academia and move into management consultancy?](4f7ded81-7bf0-4354-b02f-e1a37642335c.md) · *ft*
 - [Best Of: Inside Johnson & Johnson’s bankruptcy two-step](08388420-cf6d-47e1-bd22-7a2b1504aa89.md) · *ft*
 - [Wall Street gives crypto a chance](f089bd39-951d-4d05-9fc1-f32942cbf0ad.md) · *ft*
 - [Food and Drink mini-series: Tamar Adler on cooking leftovers](ab6dedb4-18bf-445e-8924-3710f2e67ddb.md) · *ft*
+- [Top Fed official sees no ‘compelling’ reason to wait for fresh rate rise](2f8b5d9a-1413-4583-b10e-c24ac869b552.md) · *ft*
 - [Artist Jacqueline Humphries: ‘They told me I had to stop painting’](5e0aa424-c630-41c5-9117-02b167defab9.md) · *ft*
 - [Wall Street gives crypto a chance](b6ae8e11-182c-4838-a5dd-594a424b9019.md) · *ft*
 - [Home truths — an Amy Hwang cartoon](9e1c6558-0036-4445-bd6b-dfe577da13f7.md) · *ft*
+- [Loan market braced for rush to Libor finish line](564a9c11-ffaf-484d-9176-20f5b962ee11.md) · *markets*
 - [Private equity keeps the party going in China](93570df8-9ee8-4a0e-b368-e6b8236ab664.md) · *markets*
 - [Should I use mediation for my divorce?](8d918c6d-3c4b-43bf-809b-262df23d8fe4.md) · *ft*
 - [Into the bunker: drone attacks bring war home to Russia](a5284f27-8af2-49d4-adad-b2795612c36b.md) · *ft*
@@ -24,45 +31,59 @@
 - [Dyson’s new wheeze? An air purification system you wear on your head](9abdb73b-0991-46ad-9922-05ea4597572a.md) · *technology*
 - [UK’s top private equity executives take home £2.7bn in carried interest](77879c77-5836-4a1b-897e-deadbd303979.md) · *markets*
 - [European leaders gather for security summit on Ukraine’s doorstep](271763ac-f15c-4116-a364-0863c8a552ab.md) · *ft*
+- [How HSBC’s China battle threatens to ‘heat right back up’](025305c1-a515-4f83-8f66-fc91a89e426e.md) · *ft*
 - [Best Of: Inside Johnson & Johnson’s bankruptcy two-step](aae0a7f0-ad08-437d-adba-3fa883b5be66.md) · *ft*
 - [Nato foreign ministers to debate Ukraine’s alliance accession](b1515b11-36be-415b-919a-5839677326dd.md) · *ft*
 - [US-China tensions have upended global order, Jamie Dimon warns](5f389a80-96f1-4979-8eeb-fe484dc10cad.md) · *ft*
+- [Discounters get discounted](0d8df4af-6965-4fb9-9c58-c8f949ee9ddb.md) · *unhedged* (markets)
+- [FTAV’s further reading](45e1f21c-59d8-4be7-9257-21073c382892.md) · *alphaville*
 - [Total and Belgian energy start-up plan US synthetic gas investment](2a61de09-7a2f-415b-8050-e402c58087b7.md) · *markets*
+- [iPhone maker Foxconn follows Nvidia with forecast for AI sales boost](52c535ad-1f29-4ac9-9ba4-84065efef442.md) · *technology*
 - [Suboptimus Prime](a47aa3a1-ce64-415d-a5b5-62236bc2e35b.md) · *alphaville* (markets)
 - [Prudential’s chief financial officer resigns after conduct probe](95302d34-a8c2-4ab3-9f27-44d56c83a22b.md) · *ft*
 - [Entain expects ‘substantial’ fine for misconduct at former Turkish betting business](2b4b5a38-25ec-4e14-bdb8-190f21e6e6c2.md) · *ft*
+- [Bank of Japan policy shift risks causing eurozone bond turmoil, warns ECB](699a8baf-d25c-4464-b8c2-db867394d1c8.md) · *markets*
 - [Probe into devolution’s poster child may cast long shadow over regional projects](acdf8162-5628-49ac-b8c8-965dc4d2beb3.md) · *ft*
 - [Bloomsbury sales hit record as readers opt for affordable entertainment](02c43e92-21c3-4614-ac15-c9edc910c39a.md) · *ft*
 - [CBI to recruit new president as part of governance overhaul](f02a6995-e275-4d19-bbf8-59182783a0e3.md) · *ft*
+- [Wall Street stocks fall as debt ceiling bill faces first test in Congress](01587255-4425-4dba-9ca0-4de4229e0148.md) · *markets* (equities)
 - [Boost for Europe’s EV makers after Portuguese lithium mine given environmental nod](134d5248-d001-44fe-9a67-0d01361c0da3.md) · *markets*
 - [Meet the woman dressing Gen Z](632436bf-52b5-4925-8527-8cd2bd982803.md) · *ft*
 - [Younger CEOs may be an answer to business uncertainty](9c4798d1-097c-488c-b1f8-275d19bd6a90.md) · *ft*
 - [Soda ash group aims to be ‘big fish’ in London with $7.5bn valuation target](7fd24e2d-b35e-4cbe-8b74-67eb31d74bd2.md) · *markets* (equities)
 - [Zero fear](1aaf852c-2e8d-4b13-878f-fe8789863e0e.md) · *alphaville* (markets)
+- [The coming crackdown on the ESG ratings industry](2284893d-dc6d-4681-8a12-fc08f9f94c1a.md) · *markets*
 - [Bruce Springsteen battles mortality in three-hour Edinburgh show](0f4de214-6ef7-4a27-bd28-4d99617327b8.md) · *ft*
 - [Game, set and almost match to Biden on the debt ceiling](1934ea96-99c6-4043-9343-af0f1ff4c0ef.md) · *ft*
 - [Erdoğan’s pre-election spending spree boosts Turkey’s economy](cdd95bad-8f38-402d-a636-4d27aa20b3cc.md) · *ft*
 - [V&A Photography Centre — from steamships to deepfake drag](1a2364d5-8981-40e7-a3fc-2bc922e2c63f.md) · *ft*
+- [Foxconn: party animal is latest tech group to become an AI lister](e950b1f5-f47c-4734-a747-d30badafba69.md) · *lex* (technology)
 - [The Lex Newsletter: Tokyo comes to Wall Street (again)](f26fbf9e-e5d9-410f-b827-223e6173f9b6.md) · *lex*
+- [Falling German and French inflation lifts hopes of an end to eurozone rate rises](1f94b722-05ad-4a65-9df2-05e690e9a3bf.md) · *ft*
 - [How to rethink climate change](eef80bc1-c09f-437f-84c7-6feb7a631ba9.md) · *ft*
+- [Peace edges closer in the troubled south Caucasus](0954bb08-c181-4989-b1b6-9df405d0cadd.md) · *ft*
 - [Drax faces formal investigation over wood pellets burnt for power](932d53fc-0a1c-4bda-a82a-a98dece2f956.md) · *ft*
+- [Train drivers in it for ‘long haul’, says UK rail union chief as new strikes start](0816fb6f-f1ca-43a0-81dc-33374fc76818.md) · *ft*
 - [How the Thatcherites lost their Brexit dream and their party](8ee72166-8b5d-4150-abb0-87d838f04dcb.md) · *ft*
 - [Goodbye Russia: Rachmaninoff in Exile — a lament for a lost homeland](b5dc90d2-e0aa-4dd9-82a5-1832cfae8bc8.md) · *ft*
 - [Long-term shift in government spending has cut UK inequality, study finds](89dea66d-6867-4dc1-a06c-c180fa851d1c.md) · *ft*
 - [Zimbabwe’s president sets general elections for August 23](2e74f608-8055-48f4-be93-1304041febde.md) · *ft*
 - [About that Dutch pension plan overhaul](9f30b12e-ede0-4883-bc30-d1ca99006daf.md) · *alphaville* (markets)
+- [Lansdowne to buy investment boutique in long-only push](78a5a3ea-657d-4070-8f9c-1cd1ae61103f.md) · *markets*
 - [WE Soda: IPO would help London’s dusty commodity franchise sparkle](bb24b217-d765-4dee-b711-e093a9ab94b3.md) · *markets* (lex)
 - [Hot property: five homes for sale in southern Spain](9c1537f4-0a03-43a0-a4e7-b8fec6689481.md) · *ft*
 - [US bank failures stretch deposit insurance fund](e795cc50-61e9-4ac4-8e04-0417c4ea2ca4.md) · *ft*
 - [Gilt trip – the best new bags, boots, belts and baubles](dec50188-fed4-4e0c-b9ac-cc64e3314b06.md) · *ft*
 - [Boom and bust is back, baby!](07149a13-2e82-42a7-8cd6-f018bdd0003d.md) · *alphaville* (markets)
 - [ESG: war in Ukraine leaves ethical investors sitting on defence](a7d73e99-e43b-4da8-b1d8-b1a5af3be20b.md) · *markets* (lex)
+- [Indonesia and Malaysia freeze trade talks with EU over palm oil](3cad4fab-cbdd-4ddb-a5a7-846c7de9c6e2.md) · *markets*
 - [Franklin Templeton to buy Putnam Investments for more than $1bn](2fc9820c-1f3b-450c-8b1e-0f5c9b25afdb.md) · *markets*
 - [The Gallows Pole, BBC2 review — a wily rogue is offered a shot at redemption](ce4f35f2-1718-4128-abd1-655fa33d750f.md) · *ft*
 - [Emmanuel Macron backs Nato membership ‘path’ for Ukraine](2cf5609d-3a2a-4177-8c3b-2336fc61cfa4.md) · *ft*
 - [Business and markets rattled by uncertainty in China](a2134900-4119-4660-8c12-a05e4c8146ec.md) · *ft*
 - [Sacklers/Purdue: judges do not want perfect to be enemy of good](8f795305-7e05-4977-aeeb-6af8fd705ece.md) · *lex*
 - [US House passes debt ceiling bill in crucial step to avert historic default](e7763cd8-60f1-4149-b9cd-48cedb7e6ca6.md) · *ft*
+- [China’s faltering outlook for growth](3356ace7-1006-4377-9673-6019d172e522.md) · *ft-view*
 - [Opec bans prominent media groups from Vienna meeting](5633157a-0b1f-4474-b02f-0ed7b7aca125.md) · *markets*
 - [Rishi Sunak touts leading role for Britain in AI regulation](6cc8a0f3-f2fc-4470-a881-8763451b47ea.md) · *technology*
 - [Boris Johnson hands over messages and diaries to government](46269085-ae66-43c6-9715-92275d134698.md) · *ft*
@@ -70,26 +91,52 @@
 - [Diddy-owned drinks company sues Diageo alleging racial discrimination](f346f7c8-429b-468f-8a00-a6f5c71585c8.md) · *ft*
 - [Critics underwhelmed by CBI’s ‘programme of change’](bc876415-c772-4215-affd-94d47a4820bf.md) · *ft*
 - [Exxon and Chevron shareholders cut support for climate resolutions](7faccadc-beef-4b10-be53-ae7aceaeafce.md) · *markets*
+- [What lies behind England’s mayoral development corporations](6e568685-4da3-42da-a1b1-627c26e7e354.md) · *ft*
 - [FirstFT: US House passes debt ceiling bill](1e40910b-7339-4d7f-8be5-aa951fa0ca18.md) · *gillian-tett*
 - [UK should boost alignment of rules with EU, says business commission](bb322035-5a28-45f4-8d29-ab969e4fd975.md) · *ft*
+- [Sunak to urge European leaders to tackle irregular migration](2ad751ad-bae5-4358-88b4-5b64029c241c.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](0773c7f8-7315-4cde-845f-ba8160f68c33.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](08a1ea96-d87e-47cd-95fe-88d7c5e1bb6b.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](13d89919-e51b-4818-b636-dcdc091039e1.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](1c2b8a30-8f9d-4026-825d-438f5cc83935.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](1d98dadc-61d9-4082-81fa-a082a7e8d069.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](28eb03c6-fd33-45e6-a9d1-6787ad0d9199.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](35047fb5-6171-4a8b-aca7-9e42548f8174.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](3dca9e9e-bddd-4098-b75c-8706565c00bd.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](4939b1a5-9c7c-40d5-a752-e75f1c36d13f.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](4f7a25be-ea51-4b54-b6a5-b566d9fce436.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](4fe2f6c2-842f-4e06-a9d4-966adee55c19.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](5cb2cb78-6aa4-4bc9-bec9-70e0b4d746e9.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](64acd479-7706-42d6-b485-5c8f0608c69b.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](73955e38-ddb5-4c09-a520-5063b699611e.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](7968a0ad-af20-44b6-b35a-2c5072ac47f6.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](7b9f56a2-813b-4da0-a96b-2532528f7216.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](89abb3c3-8726-418f-a855-efc6a1ba4c34.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](8e50b702-8faf-457a-abb9-2b4acb703201.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](91ec81b6-9b17-421a-91b7-40e3eb204e47.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](9560d5e5-91f6-420b-b032-81a83ceb8982.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](96e250da-4d4e-42e2-9166-b6f51ddccf55.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](9ad602df-cecb-4fb2-b67c-bb5ef0a93e65.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](9ec4c9e4-68f7-458a-a85f-5328e1866539.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](aa5f09e1-2c06-4018-98c4-9029c94a7267.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](b77354eb-f981-4f8f-acdf-40f7586b43c2.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](bea378a8-0358-42e1-a3f4-d3c0c1663050.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](c5b679f2-1d22-4b6b-aa97-22a17f05f86d.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](c6b62117-1c63-4df3-abc1-04f4764f274e.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](c8e0759a-a2a4-4d5c-892c-498b2b7bb68f.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](ca310709-13ca-4429-aab8-8f9ef0a556eb.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](d0c5d8a9-f84d-47e8-9e5b-7d58d6de93a0.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](d1c1638a-ed88-415a-9821-fea955f916b3.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](df02be23-0f68-454e-b34b-9cc907c6d778.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](e32330d4-a205-4bda-ba09-839c59b4b7f2.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](ecb2c5d2-ac88-447d-8766-579ec9179b3e.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](f0767048-fb1f-4f06-bd0f-7e6844053ea2.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](f333eeb5-a999-4b23-b47f-5693cdea28c8.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](f90413f4-daf7-47d7-b1cc-b0bd4558f229.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](fb0edbad-b529-48a4-a575-b3eddc72d5f7.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](fb4bb48f-7aa9-4831-b73a-31fcaf017936.md) · *ft*
 - [Indian start-up valuations are slashed by global investors](97b186e7-008c-4e2e-86a8-732985749845.md) · *technology*
+- [‘Ultimate decider’ on Jeffrey Epstein was JPMorgan’s ex-top lawyer, says Jamie Dimon](9cd93b9d-81f5-4f92-995d-988139420f7d.md) · *ft*
 - [FT Crossword: Number 17,431](922642d7-209c-4e50-8a2a-07d4a67c223f.md) · *ft*
 - [Letter: Franco-Sahelian relations were not so cosy after all](3a511600-3191-489a-a5a0-dc35514a82ed.md) · *ft*
 - [Entertainment group Oak View snaps up Royal Ascot caterer Rhubarb](021ee431-a4b9-4b7d-8459-69041e1888d9.md) · *ft*

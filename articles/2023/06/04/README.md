@@ -1,31 +1,68 @@
 # 2023-06-04
 
-27 articles · [June 2023](../README.md)
+64 articles · [June 2023](../README.md)
 
 - [Sony chief warns technical problems persist for cloud gaming](4b410761-78d8-4bec-a48b-79f1373d42e1.md) · *technology*
 - [Japan inflation will drive savers back to the stock market, says exchange chief](5e3c7ea7-2b4f-4da9-81ae-ab332affa5eb.md) · *markets* (equities)
 - [China set to account for less than half of US’s low-cost imports from Asia](ad0e35e2-caad-4908-bedf-3489a85ec239.md) · *ft*
+- [The dismal truth about email](48a97506-f502-4d17-8be2-6ee532236268.md) · *technology*
 - [Can a virtual PA turbocharge your career?](2fb73088-1809-43b9-9d35-e205976b72e9.md) · *ft*
 - [China rebukes west over military moves after close call in Taiwan Strait](d0309449-553c-4a01-9a82-92a8db22f86a.md) · *ft*
+- [Venezuela’s Maduro sidesteps US pressure to bask in regional limelight](df3ea5a2-743d-41bc-8670-2527d67f92a3.md) · *ft*
+- [‘This is not just channel Farage’: GB News boss positions his station as ‘mainstream’](49c8d091-2be3-4339-a041-05e9cb3865c8.md) · *ft*
+- [Boiler makers up in arms over UK heat pump targets](64198737-19f9-4c8f-b0a3-69d4448ca8ee.md) · *ft*
 - [Ukraine’s rapid reconstruction will be in Europe’s own interest](8d231ec5-85e4-45a2-bbe0-9114be993dfb.md) · *ft*
+- [Alexis Tsipras: Greece’s leftist firebrand runs out of steam](15cc0861-584e-4b9b-a3db-d4149c30aaca.md) · *ft*
 - [UK aerospace group seeks £30mn to develop hydrogen-powered aircraft](cd77aecd-da8a-4a34-b62c-080c36897971.md) · *ft*
+- [Asda’s owners recycle proceeds of earlier deal to fund EG takeover](6e61b472-755a-4dbd-a540-f0d7575c1248.md) · *markets*
+- [Orlen: is Poland’s energy giant a tool of the government?](9b032ccf-035c-44ec-888f-0b094b631f92.md) · *markets*
+- [AstraZeneca defies geopolitics to bet on China](4f9c5b6a-203a-49ed-8be7-2fd41de1fcd7.md) · *ft*
 - [UBS considers delaying results after Credit Suisse rescue deal](2ae3ca56-46c6-4606-b784-a22723511c17.md) · *ft*
 - [Best of the Balearics – new hotels to book now](556d429c-74ba-4f7a-8309-f741d7fff589.md) · *ft*
 - [FTNB Live! FT Weekend Fest in Washington DC](6fa834d7-424d-42bb-ba9e-494247cb7676.md) · *ft*
 - [Boris Johnson at risk of losing Covid inquiry legal funding, Whitehall warns](bb1764ca-293e-4484-9178-7a75cd03cb55.md) · *ft*
+- [Whales, London streets and one country’s landmarks - this weekend’s FT crosswords](d0d7fcfe-74fc-49ce-acca-b0226551d0ac.md) · *ft*
 - [Spending on oil and gas dividends hits 15-year high](f550aa32-d8cb-4825-bc96-b914bc4d2acf.md) · *ft*
+- [India blames train crash on signal failure as death toll nears 300](c4f7d877-2e6c-4587-b3c7-80459acf5cce.md) · *ft*
 - [A weekend in Florence with Pucci artistic director Camille Miceli](48707e00-8e78-431d-9cd6-c736eee12e58.md) · *ft*
+- [Will data hit investor hopes of a Chinese recovery?](42d804da-29f4-497a-8500-5ad8ffa85ebc.md) · *markets* (equities)
 - [US cancer drug shortage forces doctors to ration life-saving treatments](9225ccd6-df7f-4221-99eb-7ff7142e89f1.md) · *ft*
+- [Europe’s new success stories are built on high luxury, not high tech](7342ff23-eec8-4a87-818b-fec4fb35cbc3.md) · *ft*
+- [Turkey’s new finance minister pledges return to ‘rational’ economic policy](d992628b-76e7-4738-90fa-9b061b6d9221.md) · *ft*
 - [Saudi Arabia seeks to boost oil price with output cut of 1mn barrels a day](05d3a7b5-b9c9-43ec-ac53-f8b7b51cbbe2.md) · *markets*
+- [Polish opposition leads huge pro-democracy protests in Warsaw](5c6301be-bb5c-4ba6-a023-ea1d15dae2f7.md) · *ft*
+- [We need to keep CEOs away from AI regulation](5f8b74f7-68b1-4a6c-88bf-d0dd03579149.md) · *technology*
 - [The world’s trading system needs to ditch its paper trail](fd543197-ba17-4acb-b060-b4514231c0ba.md) · *ft*
 - [Hollywood directors avert strike after reaching contract deal with studios](87254bdd-2623-4753-8ef5-18eaae70865f.md) · *ft*
+- [Labour party lands new megadonor in £5mn boost for next UK election](103ec036-c3aa-424a-86f9-71292b334f05.md) · *ft*
+- [FirstFT: US banks sell property loans at discount in rush to cut exposure](930569d0-543d-43d5-a626-a0258972ee40.md) · *markets*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](09f50e0a-d090-4764-83bd-805712052243.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](0eacc02f-4930-43a0-8af5-e14d7379fc8b.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](162b0c78-ee3e-4851-9d53-7fb7ce2550a1.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](1ac8b173-1050-49eb-aa1f-8c8684ea251a.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](40207704-9a40-41dc-9e67-672c92363fcf.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](530f2a0b-db88-4d61-8f25-fdc0d3464562.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](7957984c-6b6e-46ab-8ab1-11b6d29df5bd.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](7b6e306d-88d6-4591-91b7-8be323bd9361.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](7e62b7a6-7a69-48cf-b84b-c6d7804242c1.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](7f5a81f4-c151-45b7-8817-9f735c88c5a3.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](816b0057-2515-4632-a72c-679d674d20b7.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](81bd8193-5973-4a0a-a701-8ec3f26ca7c6.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](86228266-708e-46f6-816a-b98575733cec.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](96685de2-d540-4365-aa4b-4a65254de637.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](9e6e39d6-5e91-49e7-bb6a-c0f33fe303ac.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](a98a39b6-2d71-4150-9443-d0350eb2be45.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](b522b47e-57da-411c-ba08-6b8d5b44cfb1.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](bb10eeff-98ef-40f9-a8ad-06a248fdc18c.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](c30c525b-6068-46e5-9692-c5a76451967a.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](c69ffabc-e8a3-467a-a901-ac197a5e8842.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](cbdc3b07-87e1-4d28-bc61-a188ade7aea3.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](cfe12636-b36b-4969-a252-31e7a0532587.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](d1d96a38-3a27-476a-a635-d37b2c9f01b2.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](d26586f3-1834-4c09-8ec5-7ef78015840a.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](db39b723-234c-47e6-bef3-719715ddae30.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](e04fe284-4fa6-455b-892a-4a69c4ab7c45.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](ed991097-334b-4fce-be88-283c8625667a.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](f51c4bb7-782c-49e8-9e33-da8a466a9bc8.md) · *ft*
+- [FT Crossword: Number 17,434](a38a8301-0253-44aa-873c-60fa422e93fa.md) · *ft*
 - [India’s booming young population will spur housing demand, says HDFC head](b380f48f-2e9a-4bcb-a372-8eb9b58ca290.md) · *ft*

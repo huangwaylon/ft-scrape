@@ -1,8 +1,9 @@
 # 2023-06-21
 
-33 articles · [June 2023](../README.md)
+37 articles · [June 2023](../README.md)
 
 - [Temperatures spike as seas warm up](dfe0d2a2-a3a3-4208-ac9e-969af7657ee2.md) · *ft*
+- [Mass UK house repossessions unlikely despite soaring mortgage rates](ac1808b6-33df-4f94-9ff2-2282f1c2bc1c.md) · *ft*
 - [The downfall of a UK hedge fund titan](2954af40-de3d-4bbe-a8fd-5706bd3eceeb.md) · *ft*
 - [Property-owning south Asian families face IHT challenges](4d3a67ff-af45-4089-933b-5ba8d86dfa84.md) · *ft*
 - [TikTok prepares ‘Project S’ plan to break into online shopping](d1163c7e-ae25-473c-abef-f3afccd1a5b5.md) · *technology*
@@ -16,6 +17,7 @@
 - [Pasta producers in hot water over soaring prices](e9870f4e-da53-45b1-92ae-82cdf17f5f95.md) · *ft*
 - [Best of: What’s the point of HR?](04c25361-018b-47be-af22-6d66ef314fde.md) · *ft*
 - [The downfall of a UK hedge fund titan](2e70c819-34af-405f-a1dd-cbd03409b3c7.md) · *ft*
+- [Is the yield curve lying?](aa775ede-ed46-4d23-91d7-8908bd7d687e.md) · *unhedged* (markets)
 - [Masayoshi Son is back and it’s beautiful](58c4b597-a580-4f08-bf0d-202b234f0b84.md) · *alphaville* (technology)
 - [Chinese luxury goods: the bear case](4bc4825c-ff8c-40ff-8dd5-f24edcd5df2b.md) · *alphaville*
 - [Why investors hate this bull market](b008b728-fc58-4461-83b7-b011311d9e96.md) · *ft*
@@ -26,6 +28,7 @@
 - [Volodymyr Zelenskyy pleads for ‘real’ reconstruction projects](e15e4bc0-c997-4eaa-8fb1-213fa66f9542.md) · *ft*
 - [Europe’s defence sector needs closer co-operation, says Saab boss](c2398b10-9b39-46f5-b15a-59a3519f919e.md) · *ft*
 - [Alfa Financial Software/EQT: six little tech companies could become five](b05da867-6e13-4cc9-9e60-60206830e1f8.md) · *markets* (lex, technology)
+- [UK ‘global outlier’ as inflation refuses to fall](da2ded05-40a2-4196-aced-b32bb4ae89fc.md) · *martin-wolf*
 - [Saving capitalism from the culture wars](2030c018-9668-4682-af37-1580cf09d960.md) · *markets* (ft-view)
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](022186d4-110f-4e51-ab78-87ccac6be817.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](5037d36d-ccfc-4139-8afb-cd01010f88bd.md) · *ft*
@@ -34,4 +37,5 @@
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](6c54fcec-701c-43f5-855f-1829a84480fc.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](8100200a-a071-4d82-a096-7e92efb22362.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](ba65001b-7a38-4c68-9d4d-504de8264259.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](e8ab66ae-f36a-4faf-919f-f38e80d5898f.md) · *ft*
 - [Letter: In the office is the new out of the office](1f8b006f-9673-407d-bcc4-7714b8e6fc9e.md) · *ft*

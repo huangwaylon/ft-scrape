@@ -1,6 +1,6 @@
 # 2023-05-02
 
-141 articles · [May 2023](../README.md)
+152 articles · [May 2023](../README.md)
 
 - [Tibet’s exiled government pushes China on sovereignty claims in bid for leverage](1268a5de-1344-419b-a893-6d9feecdcb5d.md) · *ft*
 - [Night School, Class 3: Big Tech vs the insurgents](7eb7b7c5-bba6-456e-835f-888039ad2e40.md) · *ft*
@@ -15,6 +15,7 @@
 - [Martin Wong at Berlin’s KW Institute review — Californian psychedelia meets Asian mysticism](f748ffa0-125b-414c-a8fd-6250b93cc2ba.md) · *ft*
 - [A cool, dry place: the best martinis in Manhattan](8ef56421-d42a-475d-a51d-35e6cb988f5b.md) · *ft*
 - [Jeb Bush’s private equity group held talks over selling NSO technology in US](b22379ac-8b8c-4479-bf09-38cf8db8b5d7.md) · *markets* (technology)
+- [Poland and Germany: the feud at the heart of Europe](81825290-29a2-48b2-8e69-73e897dafe9d.md) · *ft*
 - [Q1 US sustainable fund sector sales wounded by one ETF](f0ec12b5-a8df-40cc-b7f4-d8ed40d758a6.md) · *markets*
 - [UnitedHealthcare loses legal battle against KKR-owned doctors group](6263861f-b054-4c77-8240-64d13348d771.md) · *markets*
 - [How Jamie Dimon won the latest banking crisis](d749ece2-c414-4b10-99ab-055182ff6f20.md) · *ft*
@@ -25,6 +26,7 @@
 - [Jamie Dimon’s big win](a2bca1c4-8f9c-4583-9ecf-5870a3fc0867.md) · *ft*
 - [The collapse of First Republic Bank](7b6055c2-710b-4293-b511-147320f66e09.md) · *ft-view*
 - [Qantas appoints first female CEO as Alan Joyce steps down](e3685d90-f0c9-43e3-a34d-eb624f54b6e4.md) · *ft*
+- [What they don’t teach you about money](a9b6ae44-abe7-4605-88fe-ede6f90c8e76.md) · *ft*
 - [Reading the ‘Assessment of the European Central Bank’s Supervisory Review and Evaluation Process’ so you don’t have to](2b1b99d1-5810-43b1-9c3e-9e3659931641.md) · *alphaville* (markets)
 - [Why the EU’s Balkan peace deal needs action, not more talks](586b9155-5ef5-4e58-aa64-724d55087c7f.md) · *ft*
 - [HSBC announces $2bn share buyback as higher interest rates boost earnings](a486acf2-ee89-4b0b-8ef4-4cbefd309269.md) · *markets* (equities)
@@ -47,9 +49,11 @@
 - [A modern ancient Egyptian temple atop the Met Museum reflects on race, place and space](d3613dfb-991d-4b72-a606-264eb9900680.md) · *ft*
 - [Credit Suisse AT1 bondholders sue Swiss regulator in new lawsuit](2facda29-a68c-459e-b3a2-e797da37e9a9.md) · *markets*
 - [AI pioneer Geoffrey Hinton warns about growing risks as he quits Google](6eccea8b-6d81-45df-a922-574b3249e0d1.md) · *technology*
+- [At the Met Gala, an ode to Karl Lagerfeld — and his cat](9ea187e4-21f7-408b-b893-5f9d52114f84.md) · *ft*
 - [Things we loved at Milan Design Week](45d3596f-26fa-4fec-a55a-e22cac5a3173.md) · *ft*
 - [Rheinmetall backs down on Leopard 2 tank rights clash](26406a41-b577-43d2-8b05-8804a160fbaf.md) · *ft*
 - [Tech stocks: the missing data investors want to know](b8a1728c-9e57-453b-b97a-2b7dd7bbd5c8.md) · *lex* (technology)
+- [NHS pay deal wins backing of most staff representatives in England](a9b1a491-0e20-43f0-b6a4-36ac42a8295b.md) · *ft*
 - [COP28 head sets agenda for $100bn fund and push for ‘low-carbon’ tech](dba5ef5f-d90f-4bec-9448-064578d3c217.md) · *markets*
 - [Pfizer to start selling stake in Advil maker Haleon within months, says CFO](ec441144-52ae-4fa2-8a04-4238db0ee504.md) · *ft*
 - [HSBC/Ping An: shareholders should brush off break-up call for now](c8ae750a-81f0-496f-b784-8685a5f4b389.md) · *lex*
@@ -67,10 +71,14 @@
 - [Media lies threaten the truth and decency on which democracy depends](85c9beac-ece2-4bbf-90b0-082b0ff55718.md) · *martin-wolf*
 - [London Philharmonic Orchestra shows that the symphony is still in vibrant health — review](8400b6ae-2b1c-4038-b144-ff8ff66526be.md) · *ft*
 - [Breakin’ Convention review — hip-hop dance festival fields uncomplicated delights](927bfcf4-dc13-4be8-a0ce-14da50e50629.md) · *ft*
+- [Regulating AI will put companies and governments at loggerheads](7ef4811d-79bb-4b4f-b28f-b46430f0c9ff.md) · *technology*
+- [UK Covid catch-up scheme at risk over poor funding, say education groups](a7997c08-4b3e-4e00-8891-315ecbfecc22.md) · *ft*
 - [Israeli and Palestinian forces trade fire after Islamic Jihad member dies in custody](560dda9e-5f41-4229-938f-6f04504ae091.md) · *ft*
 - [Bridge: God save the king](88a8718a-5609-4f6c-a42b-35093d5734bc.md) · *ft*
 - [Forget bumper BP results: another North Sea storm is brewing](19ed2d1b-7eb6-4c15-bb9e-d3019a4176e1.md) · *markets*
+- [Ministers say Sue Gray refused to help inquiry into new role with Labour](a796a2c6-b917-4713-bea8-6c3e1a7bf31b.md) · *ft*
 - [First Republic/JPMorgan: small deal has big implications](917878b6-713a-4acb-aa71-2254819ae245.md) · *lex*
+- [UK university marking boycott causes more uncertainty for students](a1b7eceb-83bc-402d-8a5a-5f0f2d6597ac.md) · *ft*
 - [UK-listed Videndum issues profit warning as US screenwriters strike](acce45df-e18e-407d-8b3c-26629c5ac569.md) · *ft*
 - [Google draws backlash from Brazil with lobbying against ‘fake news’ bill](8a4bb131-e792-491d-a348-9dee4de41ce2.md) · *technology*
 - [UK Labour leader drops free tuition fees pledge ahead of local elections](8ad04755-1a50-43ee-aff0-a92b3c22b0a4.md) · *ft*
@@ -105,10 +113,12 @@
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](62a44923-4e5c-4539-b78c-22c5a31ede41.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](645aac62-834d-47fe-9438-0488e5c5287e.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](6e38268f-88e5-4ae3-9124-0a17f86c5f02.md) · *ft*
+- [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](79b0ed97-90c2-4f28-a587-ad879aeff2bf.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](7a93d10a-2fec-4841-9c2b-b406f2573bf6.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](804e7915-0354-4fc8-b6ff-b7c1fbd47b8a.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](830e1c61-18e9-4128-bbbf-aad6422a2357.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](87448c13-8553-44ad-9174-0942b4ecd565.md) · *ft*
+- [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](88278801-d91e-40ea-8f1b-b306afb770d5.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](8a490da3-43fc-48de-9ebc-20463253ffd3.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](8c11b14f-01e5-41fc-bfb0-b2784708b1ad.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](8ea21413-7105-4cc9-9c13-9064d2059873.md) · *ft*
@@ -140,6 +150,7 @@
 - [Letter: Size of my monthly credit card bill remains a mystery](00a15f38-04dc-4621-936c-f421aaa06331.md) · *ft*
 - [FT Crossword: Number 17,404](b43270fe-5c5e-402c-883f-cde7bb32fdb8.md) · *ft*
 - [Letter: If educators mistake terms, what hope for politicians?](0d1b6050-3bed-4111-bbd8-6f533e37daa8.md) · *ft*
+- [Letter: Here’s a simple proposal to avoid China-Taiwan war](a806a328-8fa0-46c3-95c5-6e2fd0f60013.md) · *ft*
 - [High IPO valuation for Arm would be a warning to investors](07ba197a-7953-4c08-a271-c1bf267ff533.md) · *technology*
 - [Third of UK over-65s ‘uncomfortable’ with online banking](226e4e59-aae1-44a2-b993-5abce3cfe410.md) · *markets*
 - [Starbucks still expects uncertainties in China’s recovery](f9983597-f497-470a-b895-d5f462e75913.md) · *ft*

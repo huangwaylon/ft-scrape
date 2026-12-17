@@ -1,6 +1,6 @@
 # 2023-04-24
 
-167 articles · [April 2023](../README.md)
+169 articles · [April 2023](../README.md)
 
 - [Correction: Blackstone](1d7e7eb6-220f-491d-890d-53e83cef5294.md) · *ft*
 - [Letter: The most persuasive case for upgrading our railways](b4bc817b-d4b1-499b-a758-f4a1f5d4faa9.md) · *ft*
@@ -16,6 +16,7 @@
 - [Psychological tests can help firms hire better — but accuracy is not guaranteed](d8094b4e-5535-45a5-b3e2-5677637b6d28.md) · *ft*
 - [Italian Design Brands bets on demand for €50,000 sofas](cb2a7564-e836-4bed-9cda-e7517fdcb6ff.md) · *ft*
 - [Liberal Democrats target southern Tory heartlands in England’s local elections](1b9378a2-c55d-40b5-872b-de736f9e3de5.md) · *ft*
+- [Letter: A chess fan ponders Carlsen’s next move](535968e0-015f-4907-a71a-2498f3e3b148.md) · *ft*
 - [Letter: Britain’s pensions still live with the Maxwell legacy](43aa8c8c-ce04-44b9-95c9-837424e64546.md) · *ft*
 - [Letter: Here’s the democratic key to the encryption backdoor](a76633a5-7200-40dc-9619-b8e443857a68.md) · *ft*
 - [Business class: Jaguar Land Rover pledges £15bn investment in electric vehicles](078e748a-2450-4090-aa4c-c3524df39539.md) · *ft*
@@ -137,6 +138,7 @@
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](711f6c2e-756d-4b46-9035-9c2510845480.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](716ea603-2b84-41ea-bfa1-6a5815016413.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](726f3a9f-a4dc-4a24-badb-5859c02d598a.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](73a91ec1-5b73-460d-82c1-4795a34f32f9.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](81b343f9-5f53-46ed-865d-fa2f0b4cd261.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](828da5d3-2dc8-4b6b-bd5e-d0e49c0fbff4.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](91f4a66a-c78c-4ecc-bf7e-cfb3b2866972.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-06-25
 
-18 articles · [June 2023](../README.md)
+20 articles · [June 2023](../README.md)
 
 - [Vietnam must take ‘aggressive’ action to meet growth goals, says finance minister](dafa8f95-b35e-4457-bd9c-13c01cec75ea.md) · *ft*
 - [End of the line? Italy’s fashion houses face succession dilemmas](b5484639-4d31-4dee-9071-f938aa110e5d.md) · *ft*
@@ -19,4 +19,6 @@
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](24111d1e-8751-4dc4-82ad-350ae514dc12.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](63f916ca-5c50-42ce-936a-ac2a0d541798.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](75f921f8-ca83-40fc-9b98-c48053744f48.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](90c53c23-b969-48e5-9d61-60f3a9583d7f.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](934ad8f4-63d1-4b73-a202-3e6e4e692f78.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](f9a196fa-9d0d-4281-8fff-54d9de270380.md) · *ft*

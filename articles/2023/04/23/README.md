@@ -1,6 +1,6 @@
 # 2023-04-23
 
-81 articles · [April 2023](../README.md)
+82 articles · [April 2023](../README.md)
 
 - [China urges jobless graduates to ‘roll up their sleeves’ and try manual work](b0a85810-e8a2-4868-a88a-3049d54d101b.md) · *ft*
 - [Shifting production from China is impossible, says shipping boss](ed7357fa-1da5-485c-ae59-ed21ab1e6e9d.md) · *ft*
@@ -50,6 +50,7 @@
 - [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](3fd08fd5-124a-4241-b253-d49a8887f44e.md) · *ft*
 - [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](4058527d-f83b-418d-9778-813306957dda.md) · *ft*
 - [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](457d3a4a-e01f-4d9a-9e7d-275cd9aff065.md) · *ft*
+- [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](5221268b-d548-469f-b62d-891ec8226a4c.md) · *ft*
 - [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](5e560470-30e0-4e9f-850d-cd7c80b3b54a.md) · *ft*
 - [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](61a266b6-0990-4558-8524-5022d9829748.md) · *ft*
 - [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](65df39a2-9d64-458b-9966-c8ef0060a8d4.md) · *ft*

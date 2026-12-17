@@ -1,46 +1,105 @@
 # 2023-06-14
 
-42 articles · [June 2023](../README.md)
+101 articles · [June 2023](../README.md)
 
 - [Letter: Don’t let private creditors free ride public debt relief](617c5467-e9eb-43fa-8248-1f96c01b2570.md) · *ft*
 - [Letter: Banks don’t deserve the greenwashing tag](be9d99ca-5307-4a58-adad-205b6659fe52.md) · *ft*
+- [Letter: Convenience is only treat some people can afford](43f05888-99d2-4cef-967d-cf80dfa96cf1.md) · *ft*
+- [How Donald Trump’s second arraignment unfolded: Motorcades and MAGA merch in Miami](1e19569c-9b1d-4c12-a953-4219e371b918.md) · *ft*
+- [Bangladeshi youth activists rally against carbon](17e5ca1f-0dbd-4870-97ba-6fa2548f980e.md) · *ft*
 - [A fashion odyssey in Hydra](e0a06d93-fe32-44af-b579-9a18bd7e7b3e.md) · *ft*
+- [Letter: EU-Tunisia aid offer shows the bloc’s penny-pinching](b5cbaef8-8113-4da7-a37c-48e0fe21a945.md) · *ft*
+- [Letter: On guns, Medicare for All and tax breaks for the rich](824b6482-8a7e-4d71-bb81-a31f4ea8bd0d.md) · *ft*
+- [Is Africa’s debt cycle unbreakable?](c08a0254-dcba-41b2-9ff8-8922d016c603.md) · *ft*
+- [Selling point — an Amy Hwang cartoon](a2e1e06e-85f2-4cae-847b-4b3309449069.md) · *ft*
 - [The European retail group still struggling to ditch its Russian owners](c667cc5d-a03c-4afb-a160-d4faf5d39d43.md) · *ft*
+- [Letter: Extending the liabilities’ time horizon is key to pensions reform](2dbd3f40-6f44-4a01-9170-5c430d74f113.md) · *martin-wolf*
+- [Lawyers keep an eye on copyright risk with generative AI](704d0bba-2653-4a27-bee1-ee45c6ed1080.md) · *technology*
 - [‘Perfumers are magicians’ — the secret duo behind luxury candles](1e2c5f81-ddda-42d9-a085-233af34a2c4c.md) · *ft*
 - [How migratory birds teach us to be better stewards of the Earth](08d6bf76-e87b-4cdf-9c7e-b19bf1f29ccb.md) · *ft*
+- [Investors face a stark choice: are they on the side of the US or of China?](34c0cb8b-7c4b-4e43-8433-b1983f095674.md) · *ft*
 - [Africa exerting ‘pressure’ on Putin over Ukraine, says Sierra Leone president](93563e03-0f36-4291-8169-eb42f89a47eb.md) · *ft*
 - [Vladimir Putin sides with Russia’s military in clash with Wagner](b9d91a08-0f89-4986-855b-42232c5291a6.md) · *ft*
 - [Fund managers snap up gilts as yields soar](77135f9d-acf6-456e-857d-c29bf870834f.md) · *markets*
 - [Le Maire pledges to put France’s finances back on track with spending cuts](a21119fd-8ca9-4858-8de0-fb41b39f9d9a.md) · *ft*
 - [Pure joy: the best of Brooklyn’s cool natural wine scene](b40d5343-4755-48bb-b432-672de1506432.md) · *ft*
+- [Europe’s patent courts gain sweeping overhaul](6175de42-dbe8-4927-9a68-fa9acdc0dc22.md) · *ft*
+- [Polish regulator set to clear Ukrainian group’s delisting from Warsaw exchange](d18c493c-1b5a-45ee-99bd-967f3f692e07.md) · *markets* (equities)
+- [The coming of age of the global space economy](8cbcd55d-5a57-4617-aaa8-1c080de6f8fc.md) · *technology*
 - [Inside Washington’s breathtaking home of aviation treasures](7e525f52-b13b-42f6-87ea-fc8afb923950.md) · *ft*
+- [Introducing Unhedged](4ce8748d-a608-4c94-bea3-8e2417055cdb.md) · *ft*
+- [Food delivery apps are getting lost in transit](bdcf5635-564f-4044-8f06-a3917515557c.md) · *technology*
+- [A tale of two hedge funds](7a59c4f4-8485-4dd8-9ee1-9a3f7cc168f8.md) · *ft*
+- [The housing supply problem: Part 4](6bcd05f6-f3f5-4e01-b699-a235fcb70c89.md) · *ft*
 - [Why Germany’s new security strategy matters for Europe’s defence](8fce763a-3c3d-4ff3-a349-88c9eaafd548.md) · *ft*
+- [US stocks edge higher in choppy trading as Federal Reserve pauses interest rate rises](391e605c-73de-42b0-8871-77690d67fe38.md) · *markets* (equities)
 - [Inflation’s descent will be hard, too](762cda63-5271-4925-b766-0fcaf47b081f.md) · *unhedged* (markets)
 - [UK economy returns to growth driven by consumer spending](25d2e558-e12c-4cc1-a8cb-e4d3c253be35.md) · *ft*
+- [Nato turns back to Jens Stoltenberg amid divisions over successor](06cecc4d-f24d-48f6-8051-10847f33206c.md) · *ft*
+- [Shell pledges to invest in new oil and gas production for years to come](a5d7b2e5-fe13-481d-88a4-de9e66171fad.md) · *markets*
+- [FTAV’s further reading](43517bce-43ce-42b4-aa85-5f21e7c81997.md) · *alphaville*
+- [Rishi Sunak will delay calling UK election for longer than you think](02716cb8-8707-44a2-8adf-087c332b7e28.md) · *ft*
+- [M&C Saatchi warns of tough trading](70387d07-94e2-4cd6-b537-ea8d95f31746.md) · *ft*
 - [Braised eggs with broad beans — a Honey & Co recipe](040f87ac-df4a-4679-94c4-952cd064446a.md) · *ft*
 - [EVs may become personal power plants for owners](96d7dee4-b25d-4125-bd65-9c9ed4c04e84.md) · *ft*
+- [A short guide to misinterpreting Fed dot plots](b8d42d6d-e2d6-41d5-a0e6-0262ff840c09.md) · *alphaville*
+- [The Lex Newsletter: Rishi Sunak should power up UK gigafactory plan](78367bcf-a531-498e-acec-f518438f31b8.md) · *lex*
+- [Secret Byrd, Brooklyn — a profound celebration of the Renaissance composer](77d3769a-85d8-4898-bc9b-baccdfd865de.md) · *ft*
 - [Johnson, Sturgeon, Corbyn and the price of radical certainty](5a49780a-af4b-4f26-b4f4-47b6a4082343.md) · *ft*
+- [Vodafone and CK Hutchison agree UK mobile merger](6057bb00-66ca-49cb-95fc-9ec3dc81367d.md) · *ft*
+- [Banks alarmed at threat of EU crackdown on cross-border access](339833e0-0646-4133-8466-cd4949650e54.md) · *markets*
 - [Harry Styles’ cricket skills outshine his singing at Wembley Stadium](d48cae0a-aa8b-4c1e-bd5c-8aa50c120c94.md) · *ft*
+- [Beyoncé blamed for stubbornly high Swedish inflation](abc431c4-426d-4a9f-9674-f437ed504eb7.md) · *ft*
 - [Number of Britons working in EU travel sector down more than two-thirds since Brexit](f930a3f4-804a-417c-8e8e-3b99a76e244b.md) · *ft*
+- [Northern Ireland struggles with fiscal crisis as politicians boycott executive](8a5a1d30-5021-4145-a2ca-52399afd6c6e.md) · *ft*
 - [Cormac McCarthy, writer, 1933-2023](9120c16b-5aaf-4ce7-ad6e-843bba55da83.md) · *ft*
+- [Patriots is a mighty tragedy about the battle for Russia — review](50c5318d-0e6a-4c88-afe9-0d91ce88276a.md) · *ft*
 - [Jo Farrell appointed Scotland’s first female police chief](96aba1e4-dd01-41b8-99fc-399326f8b752.md) · *ft*
 - [McKinsey checks in on for whom the bell tolls](74c8d068-2733-45d4-ad95-44417d4987ef.md) · *alphaville* (technology)
 - [Art Basel opens with $60mn Rothko, influx from Asia and ripening pears](4ccc0150-2c3c-4c8d-bbad-c4c4d5c3409f.md) · *ft*
+- [Rishi Sunak under pressure as HSBC raises mortgage rates for second time in week](7d319a85-cdef-4327-8eb8-74d0715af3f4.md) · *ft*
 - [Second activist investor reveals stake in gambling group 888](a25126e2-448c-41e6-9180-1489749fac89.md) · *ft*
 - [Casino: billionaire bust-up should retrieve more value for shareholders](388163a4-eb29-425b-8669-a3ad97b47198.md) · *markets* (equities, lex)
+- [Sterling hits 14-month high against dollar as market bets on higher UK rates](a44d8837-f7ce-40e8-9a66-65a17e23641c.md) · *markets*
 - [Are you doing hybrid wrong?](077ba8aa-9a04-4a65-8870-47c656501e04.md) · *ft*
 - [MPs question UK financial watchdog over its handling of Crispin Odey probe](e837bb62-8a62-4f6b-98b5-169914bbf509.md) · *markets*
+- [China steps up diplomacy with offer to mediate in Israeli-Palestinian conflict](85f59686-a5dd-4bdd-8c6d-857d6da3435a.md) · *ft*
 - [EU agrees trade deal with Kenya as Brussels aims to boost Africa ties](6c3c33f2-11f3-4e8c-8f9b-811fe7d84355.md) · *ft*
 - [Ryanair dismisses chief pilot over ‘unacceptable behaviour’](8e2d0f9d-2e4e-42d0-85df-ad245018f79b.md) · *ft*
 - [UK train drivers’ union secures new 6-month strike mandate](5de509dc-0e44-469c-bafb-f198a2fe715d.md) · *ft*
+- [VW group’s flagship brand targets €10bn cost cuts by 2026](21a9c4a0-bb60-4fe8-882e-eca825095f37.md) · *ft*
+- [HSBC agrees new terms for stalled sale of French banking unit](403b94c2-4dfe-4cff-adc2-933c3a74c5b3.md) · *ft*
 - [Bank of England to review use of economic forecasts](78fffc96-d856-4ad7-9531-95cd1ef6e1f9.md) · *ft*
 - [Rishi Sunak set to face prolonged run of by-elections](6f2579d5-52b2-48b9-ba2c-ab1ed0e112ae.md) · *ft*
 - [Boris Johnson found to have committed ‘multiple’ contempts of parliament](602315b0-2080-4eea-b6bd-5e9f16c2651c.md) · *ft*
+- [Time for a new economics metaphor](9244914f-5137-4f4e-9e62-af8205fe4e45.md) · *alphaville* (markets)
+- [Guatemala court convicts high-profile journalist of money laundering](9451cf2a-1da6-492b-b908-b73d7eaafde9.md) · *ft*
 - [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](1aa7ab77-f81d-4d30-ab4c-7b7df0a55df8.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](1b54fd82-5062-4994-a8f0-87bf71f92be7.md) · *ft*
 - [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](38f38833-59ab-4325-b79a-3df5a3af7327.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](40910780-5e64-4dc6-99ac-52ed9ae35add.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](53233125-df49-4218-8c52-c9f522008672.md) · *ft*
 - [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](5c9f438d-3795-44b3-b5aa-06864812fc28.md) · *ft*
 - [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](5d03fbdc-5231-4c15-80a1-e3da8e94d0fd.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](615c50c1-e6bc-42a2-924d-c8af36aecab6.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](6d9b1eb5-88ad-402b-95d0-8c9ba10dea82.md) · *ft*
 - [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](772f6638-84a3-4701-b88c-04b4d2e07235.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](7e5f1829-7070-40d6-b3c5-d30267a5a417.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](7f37a8b2-1ba5-40d0-aab6-7a85816a3352.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](8a9c6cb9-189b-4cc1-b491-eb7461a64908.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](8d809d4f-a3ec-40ef-970c-754fd47947cc.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](8ee30189-20a5-4eb0-85f0-6f195d690655.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](91096ed5-1aa6-41a8-b984-28c3605412e5.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](95f38367-10d7-4518-8d2f-315875546887.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](a874ee45-3847-4cce-a62c-0c662c371a47.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](b493c99d-7b05-4196-92a1-78145818ad8f.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](b8ddf4bd-6e99-4143-bc02-7455ebe9c40e.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](c1d96280-bbea-4ef1-a187-4259514ff492.md) · *ft*
 - [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](c35072ba-ccdf-4a01-a5f2-9d8e5f49619c.md) · *ft*
 - [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](ce8eddee-d70d-4325-8611-a0a7fb6a89e6.md) · *ft*
+- [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](e977f0d9-dade-48f4-9bfe-6a20725becfc.md) · *ft*
 - [Live news updates from June 15: Committee finds that Johnson misled MPs, Cava shares pop on IPO](edd7beb3-54f9-4432-9f5c-36882cf446e9.md) · *ft*
+- [Letter: How climate change and AI regulation are different](2b7556a3-72a8-46fb-8f21-60c138f1bcb0.md) · *ft*
+- [Letter: Real life’s unpredictability makes forecasting perilous](7a16c30e-1d77-4851-9023-7f2e23a865d3.md) · *ft*
+- [Letter: Game-playing is one way to revive accounting’s appeal](76267157-1e77-4495-b688-1abe8e793a82.md) · *ft*
+- [Citigroup job cuts set to hit 5,000 in first half of 2023](8ef60218-f813-4988-9b14-498b46f35c93.md) · *ft*

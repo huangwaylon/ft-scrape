@@ -1,6 +1,6 @@
 # 2023-05-12
 
-162 articles · [May 2023](../README.md)
+174 articles · [May 2023](../README.md)
 
 - [Letter: There are alternatives to ripping up the ocean floor](e2d3000f-f25c-43b8-b76d-72a52f49ec56.md) · *ft*
 - [Letter: Graduates should be delivered ‘industry-ready’](5a9cb1e4-70fc-4514-a0bc-a68f9a655433.md) · *ft*
@@ -23,6 +23,7 @@
 - [Kairos by Jenny Erpenbeck — German reunification through the lens of a love affair](1caed90f-cd9f-4d86-bcbd-88c63d542bca.md) · *ft*
 - [Europe needs more factories and fewer dependencies](7ff1123d-51b1-482c-ba86-b3a95a347df9.md) · *ft*
 - [Female Iranian artists offer subtle subversion](35f5866f-9825-4413-8445-961065d2a96f.md) · *ft*
+- [Postcard from Burgh Island: a slice of the 1930s, yours for £15mn](c52384c6-ff21-41e1-a763-8b7a7038eb7e.md) · *ft*
 - [Germany’s new chip factories: a bet on the future or waste of money?](512fda84-4317-4cca-951c-b80b58f4b530.md) · *technology*
 - [Levelling up push may hit investment returns, warns UK pension chief](09dcc68d-7777-4150-b0b3-698a868d9c65.md) · *markets*
 - [AI’s disruptive forces are rapidly reshaping the music industry](3ce7e46f-19e7-4178-bf51-047ae0d4d7d3.md) · *technology*
@@ -41,12 +42,14 @@
 - [Green party: a guide to Zürich’s flourishing plant-based dining scene](c4bc6023-48b5-4680-82df-ae4b16483dbe.md) · *ft*
 - [Silver Lake’s playbook attracts scrutiny in Europe](f12213f7-f5d1-439a-89bd-6c713934d94a.md) · *technology*
 - [The search for a better investment recipe](2a68c401-83f0-4a16-819a-fbd02624169d.md) · *markets* (equities)
+- [The six-billion-dollar man you've probably never heard of](e1e04d59-5de6-46bd-9daf-76d78f1821d5.md) · *alphaville* (markets)
 - [‘Stranded assets’: investors reckon with obsolete offices](b9fae82d-2612-4d24-971e-ef610d5c701a.md) · *markets*
 - [Schroders hits out at Silver Lake’s €2.6bn German tech deal](aed4b39d-3d30-4383-b015-22e86881d2ba.md) · *markets* (technology)
 - [One group of people can’t substitute their way out of inflation](5eb7b658-c0dd-4b5d-a97e-0031dcbaed17.md) · *ft*
 - [Asos: fast fashion groups fall out of fashion fast](32d0722a-3e52-4f41-8470-a2d9b9232b5c.md) · *ft*
 - [UBS prioritises Credit Suisse investment bank integration and cost cuts](8c3caa02-6d60-418e-855c-ed5c87a08c46.md) · *ft*
 - [Knowing What We Know — one mind’s account of how we store information](a520e523-8be3-4cbf-88c9-219d48952b4f.md) · *technology*
+- [EU plans Black Sea internet cable to reduce reliance on Russia](d07dbd19-5e8b-4543-85f6-bbf1a6a0858d.md) · *ft*
 - [The City needs to embrace risk](35a325cc-01fd-487f-89be-ed4c050bd97f.md) · *markets*
 - [Meet the government robot tracking Romanians’ concerns](4b54c74d-5df9-49e7-ad68-4301d5f7e4c8.md) · *technology*
 - [Alexi Lubomirski, the photographer who makes Hollywood look golden](467dd727-ba47-491e-9bb5-1ed2e3a64d21.md) · *ft*
@@ -99,9 +102,11 @@
 - [Ten Pound Poms, TV review — what to do when paradise is cockroach-infested?](71edc9b6-fdce-47ed-9b6e-f80e717183c3.md) · *ft*
 - [Gary Neville: ‘Manchester has achieved its success in spite of the government’](addee00d-0067-4b10-bb99-1d285574500e.md) · *ft*
 - [Horror maestro Ari Aster on new film Beau Is Afraid: ‘It’s possessed of a nightmare logic’](4ad83e42-42ad-4b64-9738-da577b0ca3db.md) · *ft*
+- [The thwarting of science will always be a human failing](dc64ab47-edb4-4977-a77d-2d84f81274c5.md) · *ft*
 - [House museums #16: Louis Armstrong](1e7d7024-2709-4af6-97a8-193d3a58e5fc.md) · *ft*
 - [China to send special envoy to seek ‘political settlement’ to Ukraine war](95efdce6-e2f5-4db1-92e6-72a5516497ad.md) · *ft*
 - [MyBnk calls for 30 hours a year of financial education in UK schools](c535ec69-7e21-43ca-aada-e2cd45ddd129.md) · *ft*
+- [The view from the crypto summit](c7c07975-ef08-4044-97af-6bcc3bc35487.md) · *markets*
 - [FT Weekend Quiz solutions](e3c471e4-caf7-4dbf-a428-fb43768bdbb3.md) · *ft*
 - [FT Weekend Quiz: radioactive isotopes, Ronald Reagan and Gary Larson](c76b64ed-5fc0-4858-822f-fd0fc91131fa.md) · *ft*
 - [Japan/cars: value of electric laggards races ahead of reality](d01b5b07-988c-4f9b-879e-e00e6e327d01.md) · *lex*
@@ -110,6 +115,7 @@
 - [Defined benefit pensions: not dead yet](026c16c4-fdcf-4da6-bb97-8e11fc87c8ea.md) · *ft*
 - [Grace Bumbry, opera singer, 1937-2023](7f3ad1bf-e493-46e8-94b3-27e42d867099.md) · *ft*
 - [The Pause — visualised](ab0dc9ec-728f-4bc7-a7ef-a076deddaf16.md) · *alphaville*
+- [The pendulum of immigration politics](e08dcddd-b808-480d-874a-70e50904bc0a.md) · *ft*
 - [Leading pensions client warns data for 470,000 members at risk from Capita hack](4922075a-851c-42e8-937c-2871c2074301.md) · *technology*
 - [The Stones and Brian Jones TV review — portrait of a vulnerable rock legend](7cdac63f-68f0-46bc-b655-47b2d4f4d402.md) · *ft*
 - [Regulator suspends fund manager Emerge Canada](17c13f02-25bd-49ae-a7d5-119ab6fe900d.md) · *markets* (equities)
@@ -125,6 +131,8 @@
 - [The Lex Newsletter: where are the City’s missing wheeler dealers?](77de20f3-44bf-4954-9d7c-d468b7c6fe00.md) · *lex*
 - [The world according to Kate Moss](de9a90e2-afa3-4547-be94-5f87d2221031.md) · *ft*
 - [Attainment gap should push schools up the election agenda](7a919c81-014c-4aaa-a67d-a74bc47aba36.md) · *ft*
+- [Tearsheets from a career in front of the camera](ea68ff1e-6783-4ab0-86ee-e0e8f364ca39.md) · *ft*
+- [A beautiful lieder recital from Renée Fleming and Evgeny Kissin — review](cfcf2d11-0715-411c-b283-4421ef404b90.md) · *ft*
 - [PwC wins High Court battle over Quindell leak allegations](50776c97-0246-43ae-85b5-3b2e6f1329bc.md) · *ft*
 - [Young piano star Yunchan Lim makes a ferocious New York Phil debut](d740f8b4-2068-4090-adaf-cfc2643a76e9.md) · *ft*
 - [Ukrainian counter-offensive takes shape with first gains around Bakhmut](321bae70-ebc8-4d58-8e63-f5f3178be6c3.md) · *ft*
@@ -135,6 +143,8 @@
 - [‘Spectacle of lies’: the blowback from CNN’s town hall with Donald Trump](e08448d8-7760-470d-9d82-2c5c44884963.md) · *ft*
 - [EU gas derivatives market becoming less transparent, watchdog warns](7bdca7fe-7ba2-40ba-bbac-144b9187799e.md) · *markets*
 - [Man charged for NYC subway killing that inflamed tensions in fearful city](a781c4f8-8782-4cb5-8489-f03612c1c368.md) · *ft*
+- [Directors’ Deals: AstraZeneca chair bets on upward momentum](e82ca397-194d-4019-8414-eb7d7e878ab7.md) · *markets* (equities)
+- [UK avoids recession but inflation fears linger](c34a7afb-b9d4-4e71-9556-54268e49e1c2.md) · *ft*
 - [Investors’ Chronicle: Vertu Motors, Compass Group, Treatt](e50fa338-d625-4c05-8c49-c2a2308dcdf7.md) · *ft*
 - [German coalition set for clash over curbing investments in China](8aec5c2d-ca67-46b1-80ab-33809f56a2f2.md) · *ft*
 - [Sunak sticks with five pledges despite local election losses](69c004fa-cbbf-4068-9319-3ce0f216683e.md) · *ft*
@@ -143,6 +153,7 @@
 - [‘Cultural sniffiness’ over profit is hurting NHS drug trials, Labour warns](801fa00e-335c-4b54-b507-4d4b497f73e0.md) · *ft*
 - [Pernod Ricard halts all drinks exports to Russia](13db0d1e-2834-489d-aaf9-4e156d341054.md) · *ft*
 - [Ukraine’s counteroffensive: the war reaches a ‘decisive moment’](b9d789b4-afa8-47ba-8f2c-605d36a49662.md) · *ft*
+- [Prince Harry accused of ‘highly publicised smearing’ in phone hacking trial](d350cadb-2073-400c-a2c3-0068a5e0f401.md) · *ft*
 - [Imran Khan, the Pakistani politician taking on the army](4a094cf1-e16c-49ec-bbe0-079a308f2561.md) · *ft*
 - [Investors should brace for US debt ceiling turbulence](0b405dd2-4a13-41af-852c-4ce618fa1b8c.md) · *markets*
 - [Letter: Back-to-nature holidays are not for everyone](b5114821-1e60-4849-a25e-128bf688e286.md) · *ft*
@@ -156,6 +167,7 @@
 - [Letter: A Welshman takes issue with coronation coverage](9ac5a5ba-50b3-462a-baaa-8238f7fa5043.md) · *ft*
 - [Letter: JPMorgan’s status today has echoes from the Depression](72b79f52-0f51-4854-bc6e-4a7e367d8d3d.md) · *ft*
 - [Labour party plans ‘right to switch off’ for out-of-hours workers](85771e1e-97fc-4b86-bd4f-37a10721d37e.md) · *ft*
+- [Linda Yaccarino: an advertising veteran enters the wild world of Musk’s Twitter](df736d6a-cc50-4ba4-a426-568a90c9cf4b.md) · *technology*
 - [New US solar tax credit rules will do little to break China dependence, experts warn](14fdf69a-48ca-4765-87c1-6426598af4bb.md) · *ft*
 - [Inflation and migration: Sunak’s problematic pledges](b6965212-028d-4174-9f9e-8d069a6cf98d.md) · *ft*
 - [The real special relationship](beff1831-8d56-4df5-bbd9-2585abe30fcb.md) · *ft*

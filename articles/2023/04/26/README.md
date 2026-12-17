@@ -1,6 +1,6 @@
 # 2023-04-26
 
-173 articles · [April 2023](../README.md)
+177 articles · [April 2023](../README.md)
 
 - [China’s ‘wolf warrior’ envoy threatens Xi Jinping’s plan to woo EU](bd4263fb-7fad-487c-9fd8-9c7807ada509.md) · *ft*
 - [Tucker Carlson fired from Fox News](5e84ddb3-436f-4d6b-9ff4-6b065182dad4.md) · *ft*
@@ -35,6 +35,7 @@
 - [Keep your friends close and private equity tycoons closer](0595a8ab-656c-49b5-be96-788897fb7337.md) · *markets*
 - [Japanese bid to make first commercial Moon landing ends in failure](905bd922-5a18-41f2-b94f-bef034c8a62b.md) · *ft*
 - [Tencent accelerates investment in overseas gaming studios](6921a1cc-9874-4258-8fe8-3d01f5648a1e.md) · *technology*
+- [Why the EU’s proposed new debt rules will disappoint German hawks](6bc5cb18-dcec-425e-99cd-6b218270d38d.md) · *ft*
 - [FTAV’s further reading](a4bed7c1-0fed-4cac-b9eb-dedc279f6c71.md) · *alphaville* (technology)
 - [One in five cars sold in 2023 will be electric, says International Energy Agency](3b2e3cef-cd9c-4044-b73f-5edef037f0fc.md) · *ft*
 - [First Republic’s dilemma](9c455a00-94d0-4335-8cc6-6bc6a18392f5.md) · *unhedged*
@@ -163,6 +164,8 @@
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](e907ef54-bc88-47ca-b4ec-4833874a209a.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](ed399898-0e62-4428-8351-2aff219d8c44.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](edae19cf-26bb-42a8-a909-5f863999d4c5.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](f29793d2-5853-427c-8981-952e2e2301d9.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](f7165294-8f43-4fd0-907a-e4ba844a386d.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](fc550f16-c6a6-443d-9d45-84b903e1fe35.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](fd1a730b-1207-43bf-850a-296dd40c1f45.md) · *ft*
 - [US House Republicans pass debt ceiling bill in victory for Speaker Kevin McCarthy](3e228eca-1c2e-450f-91f8-ecc8f4d553f1.md) · *ft*
@@ -171,6 +174,7 @@
 - [Letter: Fintech start-ups enjoy UK capital’s unique attractions](44579222-2b52-4b7f-b26a-bc6b50411fe2.md) · *ft*
 - [Coal demand dropped in Europe over winter despite energy crisis](8d950a81-22bb-4ac6-8878-98636c26de07.md) · *ft*
 - [Almost 40% of UK 35 to 44-year-olds borrow to make ends meet](63cef019-015b-4609-8225-3aa191ce1b2c.md) · *ft*
+- [Letter: University donations must be vetted for ‘social value’](82738f15-3c56-4437-8adb-7f6fd2dd19a1.md) · *ft*
 - [Letter: Groupthink was wrong on Vietnam and may be again](c024d158-077d-47ae-bf1e-66db46d55799.md) · *ft*
 - [Letter: How management became obsessed with hiring team players](fcceb92d-910c-457d-aa4c-0614021cdb32.md) · *ft*
 - [Fugees rapper convicted of lobbying for Malaysian financier Jho Low](fa1c3982-b8bf-43e4-b6e4-9e1a1956db96.md) · *ft*

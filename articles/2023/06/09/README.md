@@ -1,39 +1,111 @@
 # 2023-06-09
 
-35 articles · [June 2023](../README.md)
+107 articles · [June 2023](../README.md)
 
+- [Letter: A brilliant Banx cartoon!](22bbc63c-1728-43b7-b12c-8c94edf431cf.md) · *ft*
+- [Letter: Why the rich are noisier](48389b0e-c8ef-4c96-a6fc-109513d98bc3.md) · *ft*
+- [Letter: Private equity opacity remains hard nut to crack](6159098c-d0ce-43bd-b477-1bd1859901e7.md) · *ft*
 - [Letter: A mental health app is no match for human diagnosis](65856fb6-50aa-4652-bd70-4b6380e6e5c0.md) · *ft*
+- [Donald Trump faces bigger test of political strength in second indictment](cfa97407-cd04-4de9-add6-f3661d620ccf.md) · *ft*
+- [Letter: Nigeria’s election feels like déjà vu all over again](8dce54af-228d-468a-a6d3-0d7f1dbceff0.md) · *ft*
 - [Collector Irene Panagopoulos: ‘I feel a connection to the whole Mediterranean world’](b474d5a3-2287-4c28-9807-0f6af70391d9.md) · *ft*
+- [Canadian wildfire smoke jars New York with ‘movie of the future’](612be3ba-5b32-402b-8d12-e5fb2a835492.md) · *ft*
+- [Do political insiders have the power to thrill?](90a99a08-ac47-4e8c-97ff-9fef2d9e2528.md) · *ft*
 - [Europe’s art market faces chill wind blowing in from the US](92e91a5d-53d6-40e1-a5f4-6facdb12ffed.md) · *ft*
 - [Artist Sin Wai Kin: ‘Drag gave me the tools to separate what I wanted and what other people wanted’](c051f1ad-511e-4bc8-a274-d1caa0c59289.md) · *ft*
+- [Congress should stop trying to make crypto happen](3c84c0f1-ade5-49d9-bd81-a844cafec86d.md) · *markets*
+- [Confessions of a food award judge](89db8986-ca15-4754-befe-415cb6d9f62a.md) · *ft*
 - [Turin’s Pinacoteca Agnelli has become a world-class art space](38382947-f694-4f8e-ba83-df4d995d438d.md) · *ft*
 - [How US cities became one big parking lot](1153af17-0fdf-4be1-99d9-c7e09ab111b4.md) · *ft*
+- [How Dear England puts the physicality and psychology of football on stage](3afdda3c-4185-497c-b949-97065b7f3fe3.md) · *ft*
+- [Basel’s Schaulager celebrates 20 years of breaking the art-world mould](f7adad26-77b3-4e9e-bd65-39afbf398c7b.md) · *ft*
 - [Nvidia’s AI software tricked into leaking data](5aceb7a6-9d5a-4f1f-af3d-1ef0129b0934.md) · *technology*
 - [Leveraged and inverse ETFs are ‘like walking into a casino’](134d8d65-6c2d-4021-a22f-c87d57d5b018.md) · *markets* (equities)
 - [Norway seeks to open vast ocean area to deep-sea mining](44855d32-82c2-4f4c-b77c-1c21d3c1279f.md) · *markets*
+- [LetterOne chair Mervyn Davies receives bumper payout after Russian oligarchs’ exit](d4641ba3-74f9-4e48-916b-c76ad0afe846.md) · *ft*
+- [Ukrainians in flooded towns under Russian control plead for help](7e6d368a-22bc-4b92-a95f-402db61822d5.md) · *ft*
 - [Art Basel’s Parcours section turns churches, tunnels and roundabouts into galleries](451fff9e-dbe1-48cc-9445-4845634ed993.md) · *ft*
 - [Rishi Sunak comes to Washington](a2df005c-6ac0-48b4-b44b-40b3f58b422a.md) · *ft*
+- [FTAV’s further reading](1243692a-b4eb-4d4b-b9aa-d62eae0ea685.md) · *alphaville*
 - [Erdoğan taps former Goldman Sachs banker to head Turkey’s central bank](d900e2b2-50eb-48f1-a751-cf6e56509be5.md) · *ft*
+- [Huawei says sorry over private call to EU industry tsar](8df197d3-c089-45a9-8e09-5aceb58069e7.md) · *technology*
+- [Stress at the edges](f529e5fe-faed-42df-8d0b-0ea4ea37e8a4.md) · *unhedged* (markets)
+- [Hong Kong protest anthem tops iTunes chart after government seeks court ban](57deb52e-ba78-4190-86fe-db248f8ba0c8.md) · *ft*
+- [Handel: Serse by The English Concert review — as fresh today as at its premiere 300 years ago](7deb82f0-22a2-4fc3-b385-35da43bdd0b0.md) · *ft*
 - [Apache announces end to North Sea drilling hours after UK scales back windfall tax](7a8e73e2-de4c-4f11-985b-80a6c56d8ee5.md) · *markets*
+- [Our Planet II TV review — the breathtaking nature doc returns](108b6ff9-d4d5-443d-aa9f-1aea412f6cd2.md) · *ft*
+- [UBS finalises $10bn deal with Swiss government over Credit Suisse losses](24247bca-5447-43b4-a4be-61a4578a8073.md) · *ft*
+- [Edvard Munch’s retreat – a secret hideaway to scream about](de28f054-a766-43d2-9b84-41d3daccda0c.md) · *ft*
 - [Princess Ira von Fürstenberg talks taste](6c9c3123-ae17-404e-957f-b12c6e9883be.md) · *ft*
+- [Charlotte Molesworth’s cuttings edge](4ab4c61d-55f8-4bfc-98f2-dbfaa9144e84.md) · *ft*
+- [Labour waters down commitment to £28bn green plan](07523b2d-5d44-4015-8076-b0196c420ba8.md) · *ft*
 - [Janelle Monáe: The Age of Pleasure album review — maximalist yet underpowered](d518ce61-dfa7-4687-a4d3-bedb9ccf7159.md) · *ft*
 - [Amaarae exudes relaxed versatility in second album Fountain Baby](71944ccb-330c-4f10-9c60-fb6758b6597d.md) · *ft*
+- [Dismal sci-fi, by Goldman Sachs](19588812-5179-4caf-b406-c759460092a9.md) · *alphaville*
 - [CNN crisis shows the lucrative cable news era is drawing to a close](38fab414-ec62-4fe8-8080-f24869b1ae99.md) · *ft*
+- [English bubbly: toastier weather should cheer local wineries](e4166ccd-918c-4c52-9907-081fd989d7c8.md) · *ft*
+- [Check yourself — why I love madras cloth](d3336bb2-7013-4bcf-9d55-24fc0a912162.md) · *ft*
+- [House museums #20: Stephen Wright’s House of Dreams](263b48d4-1d96-48c2-a5b5-86d0b5ed43ec.md) · *ft*
+- [Buying into Comporta, bohemian enclave turned luxury hotspot](511127d9-8bbe-463e-8077-3137e9817dd3.md) · *ft*
+- [19 ways to get your wiggle on](12c91bed-28b5-4261-85c3-96d01dd710b8.md) · *ft*
+- [Inside a restoration: 13 tapestries, 72 metres and 24 years](505b9330-ccb7-4a28-82c1-921c989ede70.md) · *ft*
+- [Don’t blame us for AI’s threat to humanity, we’re just the technologists](1d9400b8-15e3-4279-a947-e68e7cd1f573.md) · *technology*
+- [How the Barclays lost The Telegraph](9ab92e92-73c3-4f5d-87d6-6e613c7d12db.md) · *ft*
 - [Best Interests TV review — heartbreaking choices in dramatic form](d541f322-8d62-4eb0-bd94-1258d36cdf16.md) · *ft*
+- [Art Nouveau’s golden hour: a year-long architecture festival in Brussels](14127af0-a593-4ff2-b6f4-32ce472e6238.md) · *ft*
 - [Regulators take aim at ‘lobby-tising’](9fedad82-7863-4ea8-be33-99360dc648b0.md) · *markets* (gillian-tett)
+- [Binance US to suspend dollar transactions after payment partners pause activity](74845235-1bb6-45a3-a291-26bbef5e3084.md) · *markets*
+- [HMRC to shut self assessment helpline over summer](9e944dae-9f26-4378-89e3-d32999794279.md) · *ft*
+- [Apple’s Vision Pro headset has made the metaverse feel outdated](58eb0586-8fd0-40eb-9b4e-2c2a3fb20877.md) · *technology*
+- [François Hollande: ‘Putin cannot be seduced. He respects force’](797390a5-aced-4c20-b6d7-6bd2a26f9e5a.md) · *ft*
 - [Food producers agree to cut prices in France after government pressure](f1678f64-2842-418d-b151-ac9f9909515e.md) · *ft*
 - [Gensler’s SEC drops the hammer on crypto](18f008ce-71f5-4d2a-8519-f2efcd8ceca4.md) · *markets*
+- [FT Weekend Quiz: rhythmic gymnastics, Marvin Lee Aday and Shaun of the Dead follow-up](9037215a-6b61-45f1-b55f-0525416086c2.md) · *ft*
+- [Podcast request: The cost of weddings crisis](1c11a00b-43ef-4190-9d9b-39a432e52b44.md) · *ft*
+- [Scor chair Denis Kessler dies, aged 71](dca1a74f-5e3e-40bd-abcb-9ef839e06a33.md) · *ft*
+- [Silicon Valley is quietly rolling over for Trump](227f20b5-a3af-4477-b06c-e365d1693af1.md) · *ft*
+- [FT Money’s guide to higher buy-to-let rates](e78f731c-81b6-45fd-ad0d-e8725a3a765d.md) · *ft*
+- [Neil Shen goes it alone in China after Sequoia split](179eb51a-70eb-4c79-9e74-befd0f5a02b7.md) · *technology*
+- [US publishes new details of Russia-Iran military drone co-operation](170bc451-252d-4acb-80ea-43c0a6e19fc8.md) · *technology*
 - [Contractors turn down work due to IR35 tax changes](99f14192-14db-4b76-bf42-07334a0d636d.md) · *ft*
 - [Ukraine’s dam explosion is a red line: Russia must feel the consequences](b4b2adda-f96e-434b-b1c6-e90043cf8d6c.md) · *ft*
+- [Mishcon settles ‘tainted funds’ claim for £5.5mn](2824f568-df8b-4cb1-b861-04e6ac7786e0.md) · *ft*
+- [Johnson quits parliament in protest at MPs’ ‘kangaroo court’](2fefbfbc-d0d1-4262-9922-e186d567f624.md) · *ft*
+- [My takeaways from the Chelsea Flower Show](64e6c46d-3216-4806-8604-4141b640f7d2.md) · *ft*
+- [Starling Bank: fintech flies too close to heat of reality](e3716bee-2739-43a6-8631-e52f2a04efdb.md) · *markets* (lex)
 - [JPMorgan’s Jamie Dimon sought for second interview in Jeffrey Epstein lawsuit](fd62842c-5a01-4c7f-9a39-bf0677fc3222.md) · *ft*
+- [Windfall tax: tinkering will not pour oil on troubled North Sea waters](efddd0dc-a328-477d-acbf-3576837f50c0.md) · *markets* (lex)
+- [Will generative AI boost productivity?](3b145574-760f-49fd-b42c-a2c4ae22101c.md) · *ft-view* (technology)
+- [UK musicians’ union clashes with record labels over 40% pay rise](0e5324a3-928f-4b27-aa57-f840dd31b7c6.md) · *ft*
 - [Investors’ Chronicle: Oxford Metrics, N Brown, Celadon Pharmaceuticals](65488817-5661-4d38-a8a2-a0ddace9fb30.md) · *ft*
 - [Directors’ Deals: Aston Martin shares head east](205d3e54-214b-4e44-8bfc-5fec1b133860.md) · *markets*
 - [An ageing society can’t turn its back on social care any longer](7e9c1d48-1e6b-4b90-9b5e-3421da97d8ff.md) · *ft*
 - [Kicking the Telegraph’s tyres](56f49968-8354-4663-88d5-a2c20f5c94b8.md) · *alphaville*
 - [Labour under pressure over plans for UK economy](7edfa2c9-dd91-409f-a299-1fe76d829fe4.md) · *ft*
+- [Donald Trump charged with 37 counts in classified documents case](4a7495ea-77e3-4be2-9378-6d6eeb5d4ebb.md) · *ft*
+- [Financier who used fraud proceeds to fund ‘lavish lifestyle’ sentenced to 14 years](52daff0b-d036-4920-b49f-a5117edaca2c.md) · *ft*
 - [Saudi Arabia’s billions are shaking up golf. What next?](dede3728-b146-4a51-a6c5-e82f901b6f57.md) · *ft*
+- [The cases against Donald Trump](0452cacc-26d4-409f-9ff6-cf5213c2987f.md) · *ft*
+- [UK tax agency asks people named in Pandora Papers to verify their affairs](3975c463-ce2b-4330-96f3-ed3d23520b3f.md) · *ft*
 - [General Atlantic says China remains strong bet despite US tensions](3d8e7d5c-5c06-4509-b2c6-391ebb1b7248.md) · *markets*
+- [Microsoft to move top AI experts from China to new lab in Canada](d21d2f85-7531-4536-bcce-8ca38620fe55.md) · *technology*
+- [Bull market in US stocks fails to lift investors’ mood](e0a3a81e-2420-458d-b41e-637b5210b44f.md) · *markets* (equities)
+- [Letter: Time to end easy comforts of the civil service career](913b24b2-dc23-4d28-ad70-1058bff36d3f.md) · *ft*
+- [Letter: Editor resists temptation to riff on Turner’s hit song](0744f0f2-6f1f-4df6-a84f-a448b30ab3a7.md) · *ft*
+- [Letter: What motivates the global south is really that simple](9c0dceb5-3380-4ee4-8c29-2d4faddfde51.md) · *ft*
 - [Letter: Facebook and Statoil, and their political rebranding](8c8b5d5a-2150-406b-b0b3-3728252c1837.md) · *ft*
 - [Letter: One fan’s verdict on Messi, the metaphysician](0b7c2525-607f-4318-8481-2bdcddf8b7f4.md) · *ft*
+- [Letter: The Soane and James, both ‘modern, but of their time’](201953c8-b5d6-4e2e-a386-aa923f687323.md) · *ft*
+- [Letter: Why developing countries are caught in a debt trap](16fc8c62-ec7f-4a32-b703-970e2e76314f.md) · *ft*
+- [Letter: French food reverence, but only up to a point](dbf87fa3-e01a-40f8-9542-47319cd77e92.md) · *ft*
+- [Letter: Did China’s top diplomat intend to put his foot in it?](659ba556-a3ba-4a06-830b-9399c2a12c3c.md) · *ft*
+- [Letter: The existential threat of new technology is just good marketing](efa84fc1-0461-4552-835c-6b5d8d56516e.md) · *ft*
+- [The pleasure and possibility of summer](476370f7-428a-46f3-be98-b80b60bf271c.md) · *ft*
+- [‘Mean Girls’ and modern times](1d0b118f-a5f5-40ae-aa4f-d6d4cdb9da6b.md) · *ft*
+- [Court blocks 3M strategy to halt earplug lawsuits through bankruptcy](2586f87b-72f3-4e9f-a82b-9e800001e1dc.md) · *ft*
 - [Sunak orders inquiry into hidden fees hitting consumers in pocket](25319d55-064f-4d7e-a9b2-e8d23237af43.md) · *ft*
+- [Luxury goods: Europe’s joke on the world](1b68b08c-01bd-487e-b5bc-18b0cfedd462.md) · *ft*
+- [Boris Johnson calls time on parliament ‘for now’ — and that spells trouble for Sunak](568010c2-a11e-498b-a934-e225e2d640aa.md) · *ft*
+- [FT Crossword: Polymath number 1234](438713df-e80e-4db9-8264-ff7434f62b95.md) · *ft*
 - [Match-fixing scandal echoes around China’s snooker halls](9282d8f4-dfe6-40fd-87c2-078a09a4fec2.md) · *ft*
+- [Rishi Sunak and the ‘real good’ special relationship](98c06310-43e1-4ca9-a105-ee1dde75d943.md) · *ft*

@@ -1,39 +1,91 @@
 # 2023-06-13
 
-35 articles · [June 2023](../README.md)
+87 articles · [June 2023](../README.md)
 
+- [Johnson resigns in wake of privileges committee's verdict](aa72cda2-5039-48a4-80b0-9d0e237ac91d.md) · *ft*
 - [Insight Partners cuts size of $20bn fund amid ‘great reset in tech’](cccc80cc-efe0-41c2-bf27-54c69bac28d4.md) · *technology*
 - [Letter: Investing in wellness apps carries responsibilities too](038d4d82-2203-4fba-8e4f-4a83a8aac206.md) · *ft*
+- [Letter: Reform to use of umbrella companies is long overdue](717db765-f56b-491e-9103-12dc888692f8.md) · *ft*
 - [Letter: I’m for digital tax returns, but not quarterly reporting](50784ca7-9fda-4f7a-bfa0-e4f6c8445f87.md) · *ft*
+- [Letter: Can being president count as ‘community service’!](5a180201-2dde-4c17-a89c-66f12cfc2878.md) · *ft*
+- [Letter: Polar competition is inevitable, conflict is not](db8adcb6-74fa-4e8f-8237-86d6ef198b5d.md) · *ft*
+- [Pedalling to inner peace in Patagonia](ae0e3124-b75c-40bb-aed4-74aa473039bf.md) · *ft*
 - [How an ISA millionaire chooses stocks](c8c4697f-72c0-4805-a939-02ee25d505ff.md) · *ft*
+- [Donald Trump ‘stokes fury and anger’ ahead of Miami court appearance](0788c2f6-bfdc-43fa-84ca-86c4e98d211c.md) · *ft*
+- [Investors need to drop recency bias](28e2450e-c09e-4504-b7d8-098a38a31ece.md) · *markets*
 - [FT readers: your favourite cultural highlights in Zürich](f92c2883-d337-4498-ad00-f1bd26f1438a.md) · *ft*
 - [Can I leave my estate directly to my grandchild?](cdc5b9fb-b8ad-4639-b6e6-a0b25fa96628.md) · *ft*
+- [Commerzbank aims for second share buyback after half-year results](1a78b460-a47b-4c1a-bf68-2e9c6b10cbcc.md) · *ft*
+- [ETF investors snap up tech, gold and Japan](35c399a2-2aea-4b95-a6f3-fce611153077.md) · *markets* (equities)
+- [The age-old question: how do governments pay for wars?](d2d64331-3023-488a-9430-16224d1acef0.md) · *ft*
+- [Mask of the Rose game review — dating and sleuthing in an atmospheric netherworld](73b09225-8645-4ce8-9bfc-5aa4a6816ed0.md) · *ft*
+- [The fallout from the FT’s Crispin Odey investigation](d2310ba2-2d78-424f-b847-e516cac782da.md) · *ft*
+- [Battery boss urges UK to close clean energy subsidies gap with EU and US](7cc781e9-ef3a-4864-8bec-8a5598dfb7c3.md) · *ft*
+- [Howard Lutnick tilts at Chicago’s flagship futures — again](2e149eca-ecdc-407d-932d-d2623d1833ef.md) · *markets*
+- [Donald Trump blasts ‘evil and heinous abuse of power’ after second indictment](10e8387d-ace2-4282-963f-091199c9b0d1.md) · *ft*
+- [Saudi Arabia spends billions in drive to dominate global games industry](f172f599-d5ef-430c-b036-e3932d04e888.md) · *technology*
+- [Demand for Europe factory space rises 29% amid ‘nearshoring’ rush](802bd45c-d420-418a-8ba4-db1e3f643d31.md) · *ft*
+- [Pace of US inflation eases to slowest in over two years](05863b29-2e0d-4082-a49e-da1ccef320c7.md) · *ft*
 - [Why ‘harvested by hand’ labels bother me](c43d172e-bf2e-4528-9f79-cba15055f58c.md) · *technology*
 - [The Crispin Odey investigation](bd80c0f9-ce89-4a38-94fa-f95fe5a217e7.md) · *ft*
+- [Big Four accounting firms urged to pay junior auditors more](f38ff331-18a6-4701-a87f-42561969a9f9.md) · *markets*
+- [How an Isa millionaire chooses stocks](4ad0ce2c-15e3-4a17-afcc-74269c23e1d5.md) · *ft*
 - [Normalisation, not recession](86685c80-ab4b-412d-a6b2-6a090307892b.md) · *unhedged*
+- [Is the rent still too damn high?](ecf44e57-bbb9-44f2-848e-eb9675ff56f1.md) · *alphaville*
+- [US stocks rise after weaker inflation bolsters Fed pause hopes](b5be414a-80a5-4cb0-a598-6205ef583d1d.md) · *markets* (equities)
 - [Rishi Sunak abandons pretence he and Boris Johnson agree](ce4bea44-42cb-4d03-a255-f43c7d1608d7.md) · *ft*
+- [Centrica chief warns bad debts will increase UK energy bills](1a39462b-b1fe-4f52-8e6c-8d28b5675160.md) · *markets*
+- [JPMorgan cuts ties with Odey Asset Management](133ff4b2-cad0-417e-b024-9f6985656c46.md) · *markets*
+- [Missiles hit Volodymyr Zelenskyy’s hometown as Russia outlines ‘sanitary zone’ plan](f223ae11-fa67-4964-978a-3e2e1ac1f76d.md) · *ft*
 - [Croatian government pressured Allianz over €500mn Sberbank deal](8b85cbc8-bf1a-49a2-a877-2a2ba3efdd08.md) · *ft*
 - [How did the Bank of England get its migration forecasts so wrong?](504e9db8-bc7c-4962-b515-7b42efdaeb6d.md) · *alphaville*
+- [Forza Italia struggles for survival after Silvio Berlusconi’s death](750c43db-2bcf-4a2c-baaf-a98d4432abc5.md) · *ft*
+- [Glyndebourne’s Dialogues des Carmélites review — shocking and musically thrilling](fb105ec9-cfd7-4535-ab9e-5213c2266857.md) · *ft*
 - [Bunge to buy Glencore-backed Viterra in $8.2bn agribusiness deal](c490741e-b6f7-4c8d-8e85-220275214969.md) · *markets*
+- [EY chief Carmine Di Sibio to retire after failure of split plan](07e12019-3be1-4f84-a167-665e945a7c87.md) · *ft*
 - [China rate cut signals possible stimulus for faltering economy](d4d318de-8606-4a5f-9b16-266698da217c.md) · *ft*
+- [European gas jump shows fight for LNG supply is not over](3d3f853d-c890-40f5-9e79-6fa8d8e21fda.md) · *markets*
 - [Banks’ AT1s: sweetening reheated coco market with higher yields](4aff513e-c24e-4860-a8f2-f2d9b522355e.md) · *markets* (equities, lex)
 - [Wayne McGregor’s new Royal Ballet work is energised by a terrific cast](46d66112-9394-409d-a372-d5a2b2ca617a.md) · *ft*
 - [‘Everyone is terrified’: Guatemalan journalist faces decades in prison](0e5e20f5-1cd8-4949-9949-555fa7127f48.md) · *ft*
+- [Hot property: five homes for sale in Santa Barbara County](2a42afd5-323a-4977-8dae-02933ae651b9.md) · *ft*
+- [Bank of England: soaring gilt yields sharpen focus on forecasting errors](53dbbb6c-9933-4b5d-8207-55fac13768b3.md) · *markets* (lex)
+- [Four-week-old AI start-up raises record €105mn in European push](cf939ea4-d96c-4908-896a-48a74381f251.md) · *technology*
 - [Developing countries have hit the financial rocks](3bd28362-c006-44c3-9f7f-a89a78452600.md) · *markets* (martin-wolf)
 - [Bunge/Viterra: workout leaves grain trader in shape to bulk up](b985cf5a-35a3-4ea4-8320-3fa0f324dc62.md) · *markets* (lex)
+- [An eyebrow-raising payout at LetterOne](acfa081e-243b-4049-9791-3f4ca3746335.md) · *markets* (ft-view)
+- [Kremlin unveils windfall tax to raise Rbs300bn from oligarchs](c6080d1e-d3c3-4b1d-b7f3-e3acff1876ca.md) · *ft*
 - [Microsoft/Activision: devil of a fight leaves duo on horns of a dilemma](aad0302a-445d-4690-8ed5-fa70ab99eef3.md) · *lex* (technology)
+- [Credit Suisse seeks to strike out Mozambique ‘tuna bonds’ case](d2c38494-b574-485b-9b6b-dad4e91c29b6.md) · *ft*
+- [Boris Johnson faces ‘damning’ report by MPs into his conduct](411a7729-5d25-4b86-be5b-ecdff75d25e9.md) · *ft*
 - [Where’s the recession?](18fac894-5bc2-4429-8594-2c5b6cba4f3b.md) · *markets* (equities)
 - [Where’s the recession?](a214ef89-b2ab-4049-aef4-96c84f744f7b.md) · *ft*
 - [How to be more productive at work](29ba2d31-0523-47e2-a030-8b99c626f0ef.md) · *ft*
+- [How to be more productive at work](463f8fe8-d89e-4710-8d7b-679a0df291c0.md) · *technology*
 - [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](068758da-2bae-45f2-bdc1-c3a9f6afe49e.md) · *ft*
 - [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](0b4c5fec-cc61-44df-9ad8-b92a89f91897.md) · *ft*
+- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](1cddc4de-8eca-4b08-96ec-0d7c56c5b5af.md) · *ft*
 - [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](24565133-4ec9-45cd-b9af-20fc3bf588b9.md) · *ft*
 - [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](2f6ca12c-b9a8-44cc-90fe-61820945a1c8.md) · *ft*
+- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](3bbc3547-8248-428c-8b04-692ec74f8c7a.md) · *ft*
+- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](43f5bc19-9820-46de-a070-d25801ea2334.md) · *ft*
 - [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](43fe2284-03f2-404e-8cf5-f4e79e8ed3fb.md) · *ft*
 - [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](447d47cd-b5f7-4859-8642-78bc4024fcaa.md) · *ft*
 - [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](47d5e822-5add-4cd7-9d64-be35e8ac8161.md) · *ft*
+- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](4aa3c627-0a47-42d6-93a9-882dca3a46c9.md) · *ft*
+- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](5301ed70-0e9a-49dc-bd4c-899e3ba23073.md) · *ft*
+- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](53f33543-e7d1-4c25-acfd-a932d2aeb036.md) · *ft*
+- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](5502057a-df90-4978-b293-b344f3807f82.md) · *ft*
+- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](55dd1b4e-26a5-4d38-a36a-4776913ce01e.md) · *ft*
+- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](578c9f33-32ff-4fe7-9530-985affc110ab.md) · *ft*
+- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](580566b0-e27e-4718-bd63-70ed78055a76.md) · *ft*
+- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](5f41ca81-dcdf-4d6b-a553-4bc10be858e6.md) · *ft*
+- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](60766119-f5d4-4b6e-b060-95e534f1ddda.md) · *ft*
+- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](7578be34-c95f-4731-ad4d-8e30c849836f.md) · *ft*
 - [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](9b791ea0-786e-47b5-84dd-cd4a7e239bc1.md) · *ft*
 - [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](a374fd42-9725-421e-81c3-6f2b9c37d971.md) · *ft*
+- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](a82e8689-49b1-4d56-bd66-aec5c38b44c0.md) · *ft*
 - [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](cffa066c-eb3d-4f75-8f16-53ff94a1d0fa.md) · *ft*
 - [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](de8a0ed0-531f-4042-ba0e-dd4a09285ebb.md) · *ft*
+- [FT Crossword: Number 17,442](37d848b0-a526-41de-a74c-170a05ea51b2.md) · *ft*
 - [Reddit: profits, not protests, will determine IPO success](0caeb57b-b428-4c7a-abcc-00d8bc304801.md) · *markets* (lex, technology)

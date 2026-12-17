@@ -1,13 +1,25 @@
 # 2023-06-03
 
-19 articles · [June 2023](../README.md)
+37 articles · [June 2023](../README.md)
 
+- [Somerset’s ‘smelly town’ sets its sights on UK’s biggest gigafactory for revival](f6101a96-d599-41c9-8883-059e3fcfb39d.md) · *ft*
 - [Train crash in India kills more than 260 people](f321b508-b37a-4c00-b994-f507113bad4a.md) · *ft*
+- [Martin Wolf on saving democratic capitalism: the ‘democratic recession’](6c5bd126-4f27-48ad-a85b-99283b03bb9e.md) · *martin-wolf*
+- [New York Philharmonic/van Zweden review — Julia Wolfe’s unEarth skirts pastiche with a worthy message](3c7a7cdf-666f-4576-96af-6db1c499d96a.md) · *ft*
+- [Harald zur Hausen, virologist, 1936-2023](eeb66a36-29e4-4a14-b7a4-0ca59214ad05.md) · *ft*
+- [Jamie Dimon’s Shanghai show points to broader chill in China](2b4412b0-ef56-42af-847c-ead3ffbff0ea.md) · *ft*
+- [Carbon counter: rooftop solar’s virtue is its main reward in cloudy UK](0a4e5778-9082-4dd7-af7b-1e527976377c.md) · *lex*
+- [Postcard from France: denim returns to Nîmes](635760d4-10d6-4c93-b29c-e515e4166c17.md) · *ft*
 - [Martin Wolf on saving democratic capitalism: the ‘democratic recession’](10151ecd-aa56-4ed0-aaf4-e7580b26e6bb.md) · *martin-wolf*
+- [Novelist Tan Twan Eng: ‘There are a number of people I have no desire to meet again’](3faceef6-4ca4-4ad6-ae05-e0e68234574b.md) · *ft*
+- [Justine Triet, a Palme d’Or winner facing the spotlight](9f2e8991-17f0-483e-acc0-0c7fef14ed9f.md) · *ft*
 - [Something for the weekend: a reporter on a mission](6f96fdf4-2aaf-4c31-95f2-8e7fb51037c1.md) · *ft*
 - [Cristiano Ronaldo vs Lionel Messi: who was the greatest footballer?](97de9fb9-34b8-4765-bb61-8992f05fcba1.md) · *ft*
+- [South Africa finds Pinot’s sweet spot](9cdda316-1ed6-4430-b3fa-abad01f02063.md) · *ft*
+- [Music markets are ‘glocalising’ — and the English-speaking world better get used to it](308407e3-26a2-4ae8-a64e-3e4cb7eee9ab.md) · *technology*
 - [Management 101: don’t drain a reservoir to find your phone](35a501b5-d8c5-4765-893d-c69128eebf21.md) · *ft*
 - [Cassandra Miller: ‘People only really write music for their friends, right?’](1fceba7d-fd08-4058-82b1-833fbfe90557.md) · *ft*
+- [US defence chief warns China against risky behaviour in Indo-Pacific](39b3bb7b-7d15-41fc-a62a-fde7876eda86.md) · *ft*
 - [Biodiversity rises up business risk agenda as species decline worsens](5c8c2aa5-8735-4123-8092-aca3fcda37a4.md) · *ft*
 - [Beachside bounty: everything you need for comfort and style](79c592b2-6e2e-4ce9-9b50-9f317a1a9ca3.md) · *ft*
 - [Not so far from the madding crowd: Dorset’s homebuying allure](e5f684f1-f1fc-4d53-87cb-f3d391bdf455.md) · *ft*
@@ -15,9 +27,15 @@
 - [HTSI editor’s letter: Lily Allen’s latest act](47cceb1b-cac0-482a-bbe2-d8e2f95af752.md) · *ft*
 - [Design pioneer Gaetano Pesce talks taste](f3ca07e2-4501-4ba7-8b68-75c832189470.md) · *ft*
 - [Conservatives scent victory in Spain](2fabdea1-745e-425b-9239-533252b01ae4.md) · *ft*
+- [Why there is no quick fix for airlines’ IT problems](dd7e8ced-be3c-4f67-8efa-8e19c7a6d172.md) · *ft*
 - [Why Britain’s households should expect energy bills to remain high](72d22af6-abf9-4c44-8a86-83b47b4edb1f.md) · *ft*
 - [AI ripe to shake up private banking, says Israeli entrepreneur](57de15ca-09e5-444b-937b-ac048c1cc791.md) · *technology*
+- [Hot jobs market piles pressure on Federal Reserve to raise rates later this summer](aa52cc6b-04b8-498c-b6ff-cfa9c78c258f.md) · *ft*
+- [Handful of tech stocks drive diverging measures of S&P 500 performance](6021d049-e437-4c3f-b899-2bff66ab5cae.md) · *markets* (equities)
+- [Virtual reality start-ups pin hopes on Apple to lure back funding](c0b4d04c-23c5-452e-88ca-9226bd37a732.md) · *technology*
 - [US and UAE endorse security partnership despite frustrations](62238b19-7afb-47eb-a752-e9cffae5809f.md) · *ft*
+- [Indonesia floats Ukraine peace plan, triggering sharp western criticism](bf2c9186-344a-4f3a-a66a-c61244199d82.md) · *ft*
 - [Nations split on how to cut plastic pollution after week of UN talks](f9959759-1167-4d0a-a065-be04d074abfd.md) · *ft*
+- [Three Israeli soldiers shot dead on Egyptian border](704087ee-7cac-4e18-bf2f-20f6995d424a.md) · *ft*
 - [Erdoğan signals economic shift for Turkey as he revamps cabinet](37c92689-5eb5-4fda-aa45-e6832536a169.md) · *ft*
 - [Sunday Number 6: World Puzzle](23d3903f-da9c-4428-9496-bb6cfec31426.md) · *ft*

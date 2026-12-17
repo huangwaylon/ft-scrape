@@ -1,8 +1,9 @@
 # 2023-05-04
 
-148 articles · [May 2023](../README.md)
+158 articles · [May 2023](../README.md)
 
 - [Hollywood writers strike](96feb779-17d2-46b4-a0d2-0d4bc44678f3.md) · *ft*
+- [Joe Biden set to nominate Philip Jefferson as Federal Reserve vice-chair](57c6e10d-5fbe-41b5-bf1e-33097936fd01.md) · *ft*
 - [Rishi Sunak and Keir Starmer go head to head in battle for local council seats](2b79aea6-afcc-46b6-8f3e-0f21cc7f0564.md) · *ft*
 - [Decline in US regional bank stocks weighs on Wall Street](b1193b30-78fa-451e-a991-a93abee7a4f2.md) · *markets* (equities)
 - [The unknown Indian company shipping millions of barrels of Russian oil](6f81585c-321a-41fb-bcdb-579e93381671.md) · *markets*
@@ -11,6 +12,8 @@
 - [Veteran of 1980s banks crisis hits out at sale of First Republic to JPMorgan](1f2edfeb-b8d9-40a4-9496-d51edf07dd27.md) · *ft*
 - [Swear to King Charles? So help me God](18d584f4-6c19-49c1-b55c-a3af9c4a1140.md) · *ft*
 - [Big investors call on companies to slash use of plastics](20461b08-76d4-4413-bebd-49b78c3f5de9.md) · *ft*
+- [Is Japan’s military fit for purpose?](2e8dd852-47d3-4276-aabb-21bccb31dff0.md) · *ft*
+- [EU centre-right joins backlash against bloc’s green agenda](38f5801e-a68c-4328-b467-a07ee7fbd94d.md) · *ft*
 - [Fed hints it might pause rate hikes](2decf70f-8050-42de-9e04-d481b463230b.md) · *ft*
 - [It is time to move to banking without subsidised deposits](7a2360ce-0a63-44f4-aaba-0469a7b5c744.md) · *markets*
 - [Sri Lanka’s farmers learn lessons from organic debacle](3c9094eb-12bb-4058-acea-35b0240fa665.md) · *ft*
@@ -36,7 +39,9 @@
 - [The Fed: no secrets, no promises](8b64f194-479e-4a56-96f9-572e3f9eb0d6.md) · *unhedged*
 - [FTAV’s further reading](a0f1ae79-6d82-49f1-bffc-1f8548be5d36.md) · *alphaville*
 - [Feel the farce with your very own R-Star Wars memorabilia](4fddeca8-6744-4f13-940a-3133423f4a56.md) · *alphaville*
+- [Shell announces $4bn share buyback as it posts record first-quarter profits](34175764-f7b3-432f-93ba-05cdd1b5bc19.md) · *markets*
 - [FirstFT quiz: the week in news](890629f3-6180-4531-a2a5-d670207ca87f.md) · *ft*
+- [Virgin Money profits dive after larger than expected jump in bad loan provisions](43fda144-f3fb-4164-a8c2-cb4b147a4bfe.md) · *ft*
 - [Maersk warns of ‘radically changed’ world as profits tumble](c9808a10-a9d9-45ee-ac80-3da93172f290.md) · *ft*
 - [ChatGPT ‘portfolio’ outperforms leading UK funds](c8de53ac-6978-4b88-b7ed-7cdbcbfebbbf.md) · *markets* (technology)
 - [Pinduoduo owner moves headquarters to Ireland amid US-China tensions](801ac5c4-9863-444e-986a-1e40280ea07f.md) · *technology*
@@ -67,6 +72,7 @@
 - [Nelson Peltz calls for new deposit insurance scheme after bank failures](14e29166-f18e-45cb-b395-e67fc12170dc.md) · *ft*
 - [Mercedes-Benz puts forward China pragmatist to chair supervisory board](020f4cb1-d70a-478a-b362-7a9e5f93243e.md) · *ft*
 - [Adani Group exits Myanmar with sale of port business](9e62df75-4b01-43f7-8001-cda6c2875ff0.md) · *ft*
+- [The Gospel According to the New World — an odyssey through colonialism, religion and race](5b00d51d-3384-4f5b-9970-4a610b52fe3d.md) · *ft*
 - [Bank of England looks to cut City wrongdoing penalties to incentivise co-operation](e73543fe-4766-41a0-863a-718006ec523e.md) · *markets*
 - [For Hongkongers in Britain, democracy is something to be worked at](4094e566-9c54-42ef-95ac-068e2f625985.md) · *ft*
 - [US authorities probe Goldman Sachs’ role in SVB collapse](4b4eb2ae-6858-4ea9-9151-b68d336b72e0.md) · *markets*
@@ -75,12 +81,15 @@
 - [UK financial regulator to overhaul whistleblowing policies](e8f5e203-aa7b-4a27-b987-2d2f37249e38.md) · *markets*
 - [Western Alliance shares recover after it denies report of potential sale](bf2bd5af-1e55-4be3-b29d-f5cae9533b29.md) · *ft*
 - [Chinese companies told to step up data checks on auditors](01463f53-73ce-4fbd-bc90-a439ddae638e.md) · *markets* (technology)
+- [The harm that sanctions do to the vulnerable](53940dae-0e00-4381-b2aa-fcab61c81b78.md) · *ft*
 - [UK mortgage approvals beat forecasts to hit five-month high](c5e2fbdb-50f5-4ba7-a978-b9fa2cef85fe.md) · *ft*
 - [Former German chancellor Gerhard Schröder has no right to Bundestag office, says court](4dd957dc-a91b-4a93-bc03-c0225408b250.md) · *ft*
 - [Britain needs more than a streamlined coronation](c23bb75f-1f9b-4c3f-a8a4-5ceb5a670067.md) · *ft*
 - [Hot property: five homes for sale in Lake Como](0e74ad56-2b43-4a1c-a741-2403f9a09e93.md) · *ft*
 - [Tatjana von Stein’s theatre of interiors](1c8b0040-efde-44d6-9177-98324fd0d391.md) · *ft*
 - [Harka film review — story of poverty and desperation from Tunisia](71abadfd-1b5b-4792-8e2e-85bae021f6a5.md) · *ft*
+- [The Blue Caftan film review — finely stitched story of illicit love in Morocco](53fc22f8-ec1a-4c9a-ab79-d52867269ba3.md) · *ft*
+- [I like Georgian furniture. So what about the clothes?](5aa7d563-d1b3-48c5-b884-024b92433573.md) · *ft*
 - [UK and EU finding more and more areas of mutual interest](1d99aa38-30da-4c1c-b3ab-284b95367ce8.md) · *ft*
 - [Guardians of the Galaxy Vol 3 film review — Marvel’s space misfits misfire](2f8e6cdf-854e-4d5c-8698-bdfac35443f6.md) · *ft*
 - [Pamfir film review — Ukrainian drama portrays a pre-invasion tinderbox](7c1ea2d5-4c42-4e32-b3b5-3a32057a0bef.md) · *ft*
@@ -100,6 +109,7 @@
 - [Oaktree Capital’s Howard Marks to undergo cancer treatment](6891fe1e-3feb-40f3-ba45-6f83326b5864.md) · *ft*
 - [What’s changed for regional banks this week?](8ec4ec6a-228f-4a54-91a3-c14920358c8d.md) · *alphaville*
 - [Capita warns some pensions data ‘likely’ to have been taken in cyber attack](baa794ff-90dc-4d6c-a930-64dae7391940.md) · *technology*
+- [Apple’s iPhone sales rebound after supply chain challenges](5ca639c5-f43c-401a-9fe4-bbea578105e8.md) · *technology*
 - [FirstFT: All eyes on US jobs data](b0e90687-4e43-46cd-a871-4d0d5c601bc2.md) · *gillian-tett*
 - [Hedge fund billionaire Louis Bacon awarded $203mn in defamation feud](290cff8c-25b8-4e54-b768-56932574c1e3.md) · *ft*
 - [Correction: Randy Fine](fc7a63cd-5699-4b86-86fd-c5b45bfadedf.md) · *ft*

@@ -1,11 +1,12 @@
 # 2023-04-25
 
-159 articles · [April 2023](../README.md)
+162 articles · [April 2023](../README.md)
 
 - [Cottage industry of Chinese scammers target TikTok](a6111b62-6589-44b7-ae6c-7a5f8daed82c.md) · *technology*
 - [Tesla: the problem is Musk’s multitasking, not his stake](94668154-35f9-459c-a054-34bded08f5dd.md) · *lex* (technology)
 - [Only 10 carmakers will survive global EV battle, says Tesla rival Xpeng](852fd11c-46dc-4d14-8254-37aa360470f7.md) · *ft*
 - [When to get a financial adviser, and how to choose the right one](d8c22664-ee3b-426a-89a6-83f53d3f9251.md) · *ft*
+- [The lap of international luxury: Pan Pacific London](7bda90a5-1ff3-4fb2-886c-c2a0607643e3.md) · *ft*
 - [Sudan crisis threatens to bring fresh turmoil to neighbouring Chad](5c8fb47d-1b14-444e-9c5d-caff50b48f30.md) · *ft*
 - [Why Europe’s stock markets are failing to challenge the US](790a5990-1d25-45c4-9267-466a92c52e02.md) · *markets* (equities)
 - [Sun Street Hotel: a cosy upscale getaway in London, EC2](bf7d6627-e17e-4a46-ade7-1cdd7eb97cce.md) · *ft*
@@ -30,6 +31,7 @@
 - [Best of both worlds: One Hundred Shoreditch, London E1](2e698445-ff53-4ce9-8129-3deb46695081.md) · *ft*
 - [Joe Biden prepares to take his case for a second term to US voters](b8a85f1f-d9f0-4884-95b9-28e9165fff6c.md) · *ft*
 - [UBS’s Credit Suisse challenge](e689abe1-451a-41b9-bfcf-61cf0f282e19.md) · *ft*
+- [The bonfire of the media vanities](6fdc2b2e-90cb-4bc3-a10c-938630d458f9.md) · *ft*
 - [Crack-Up Capitalism — is democracy in danger from free-market dogma?](d66f01fa-8d6a-4a69-b2a2-04798df4009b.md) · *ft*
 - [FT Globetrotter: the City of London’s hottest hotel openings](12820674-101c-4e46-b4e8-5e12e424c6e1.md) · *ft*
 - [When to get a financial adviser, and how to choose the right one](508025f9-c49b-4983-b4bc-74f116184fee.md) · *ft*
@@ -90,6 +92,7 @@
 - [UN refugee convention needs ‘refreshing’, says UK minister](29417920-85aa-4aa4-8361-13eb0e057931.md) · *ft*
 - [British industry in push to make carbon capture a reality](42bc6374-77fd-4b61-b366-d69bdb3cb593.md) · *ft*
 - [Nicola Sturgeon admits SNP crisis is her ‘worst nightmare’](5a8c2d83-24de-4c5b-be72-30742e9e3442.md) · *ft*
+- [Ministers pledge to make UK sewage spills target legally binding](7d24a02f-fcc8-4973-9aaa-def99adb4548.md) · *ft*
 - [Sharp sell-off in First Republic shares causes alarm in Washington](32439fdf-3215-4e9a-91fb-eb6b3e821451.md) · *ft*
 - [BoE independence not immune to ‘political vandals’, warns ex-chancellor](59e84d46-6f56-4b63-a60d-600449faa0ce.md) · *ft*
 - [Poland under fire for banning Ukrainian grain imports](1cb2a296-8103-4e65-aed9-14697af1ecd4.md) · *ft*
