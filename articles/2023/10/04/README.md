@@ -1,55 +1,86 @@
 # 2023-10-04
 
-119 articles · [October 2023](../README.md)
+169 articles · [October 2023](../README.md)
 
 - [PM Sunak expected to scrap HS2](8d44b1e8-fa28-4ec9-b49e-08b414f2fdcd.md) · *ft*
+- [Letter: Spare a thought for the Labour shadow chan­cel­lor](ed4329ac-00da-41af-98d5-a995b4028299.md) · *ft*
 - [Letter: Tak­ing a work­ing-class lens to inher­it­ance tax debate](83047542-4eac-4a61-9c4a-9e3c9d128b92.md) · *ft*
 - [Letter: West aligns with India’s cit­izenry, not with a party](8f196c24-1260-40a9-a78f-3c489e91f28d.md) · *ft*
 - [Letter: PPF pay­ment hol­i­day would be Trus­sian folly](7d97104e-4131-4d7c-b04f-ebb2b241c1db.md) · *ft*
 - [‘Now what?’: Kevin McCarthy’s historic downfall stuns Washington](840adb46-b259-4a07-8fe3-34dd5de8bd91.md) · *ft*
 - [McCarthy ousted as US House Speaker](237c16a1-3933-4460-bf8e-647baa0ee46e.md) · *ft*
+- [The ‘rabidly anti-HS2’ aide who has Rishi Sunak’s ear](6d381472-93a4-4138-96bb-d73a202c25dc.md) · *ft*
+- [Argentina’s $16bn saga with a US court](6a31a5c8-0802-4d83-a091-5cfe61d7e6fe.md) · *ft*
 - [Ethiopia’s plan to rebuild in the wake of a ‘brutal’ war](33a91728-c23f-4165-a659-1debb4dc506e.md) · *ft*
 - [Musician Don Letts: ‘It took a bloody long time for black British to mean something’](39a0aa81-2ced-41a2-b635-2c42cf4a8acf.md) · *ft*
+- [Customers’ credit scores hit by Barclays IT fault](19919daf-3f7b-41df-b608-731b2d868433.md) · *ft*
 - [Was this billionaire gambler taken for a ride?](aafe55fa-ad87-4213-b387-18db94155a4b.md) · *technology*
 - [At home with Frankel, the racehorse turned super-stud](c308f50a-7ad2-45b5-a939-b589fab896cd.md) · *ft*
 - [Airbnb boss lays foundation for longer-term rentals](4e353e02-c160-480c-a3ea-5fd324a4f850.md) · *technology*
+- [London Film Festival: 10 movies to watch](fe9f4780-4dae-4001-b8b4-e378c3e1ba8b.md) · *ft*
+- [Never a dull day — an Amy Hwang cartoon](95993abe-01fe-4397-a7f0-f1ceb29286d7.md) · *ft*
+- [EU estimates Ukraine entitled to €186bn after accession](a8834254-b8f9-4385-b043-04c2a7cd54c8.md) · *ft*
 - [Why investors should hold companies burning cash](2a646e0c-0e03-480f-9adc-eaefb829091e.md) · *equities*
+- [COP28 chief urges energy groups to prepare for fossil fuel ‘phase down’](1f37f3c8-862b-4bb3-86b4-9c06202c33bd.md) · *markets*
 - [Letter: Starmer’s schools pro­posal throws baby out with the bathwa­ter](90abb586-41f4-4fe9-ba2a-2a77595330d6.md) · *ft*
 - [FTAV’s further reading](74ca76a6-a82a-41b6-ab48-610e5baf1da3.md) · *alphaville*
+- [The Glutton by AK Blakemore — the man who ate everything](e8618074-3fbe-4a9d-bb4a-f9526cbf100b.md) · *ft*
 - [Where fashion is heading next](ab7b625f-38aa-4989-9c97-219debb6db84.md) · *ft*
+- [Ether futures ETFs fizzle on US debut](64249786-47e2-49db-989b-8870317d45b3.md) · *markets*
 - [It’s up to governments to declutter space](a6b4bdc6-6aad-4dce-8bcb-991aaba23332.md) · *ft*
+- [Germany becomes scapegoat in Poland’s bitter election campaign](5f4d93f8-9f2b-4b2c-bbb9-d50455370fcc.md) · *ft*
+- [The London office market is becoming harder work](3cb8d46f-76b0-457b-99da-27309874af31.md) · *ft*
 - [Premier League to revamp TV rights deal ahead of auction](ec1f4e0a-a11e-4eab-840d-dadcbb1d2bab.md) · *ft*
+- [Germany seeks ‘grand bargain’ with France over energy](8a57f1be-20cb-4632-aecd-1a68f5211057.md) · *ft*
 - [Blackstone funds legal action over soured Bain Capital deal](d390f4c7-6bf6-4111-9f1d-9c734ca07bbd.md) · *markets*
 - [Call for entries: Africa’s Fastest Growing Companies 2024](3c596610-7be2-4670-9284-f6ec89fd8365.md) · *markets* (technology)
 - [McCarthy ousted as US House speaker](35716e4c-ef04-40e1-b705-0c180ff20cb7.md) · *ft*
 - [Decades of disjointed government policy have eroded UK equity culture](4a7c7448-b143-4d92-8841-c840129f1eff.md) · *alphaville*
 - [US growth is good, but less good](571e345b-f774-484e-90f3-1a7efef45b8c.md) · *unhedged* (markets, equities)
+- [Bank of Japan buys $12.7bn of bonds as yields hit highest in a decade](8bad0833-c293-44e0-899b-dad537110a07.md) · *markets*
 - [Tesco raises annual profit forecast](c99ede48-f763-4a92-8113-5a3ee863ec13.md) · *ft*
+- [The Yeezy standard for accounting](8b094370-f7e7-492b-b56d-6c0096be7784.md) · *ft*
+- [Sunak’s ‘tough’ decisions are not all that tough](d9106c08-028b-4bd1-8614-901cd371df7f.md) · *ft*
+- [Capvision says ‘rectification’ complete after China crackdown](1cdc3117-88bf-466f-83d5-09dbe4c22587.md) · *ft*
+- [US to incentivise companies to report misdeeds at businesses they buy](debf32f3-b33e-469a-8c69-6ee4ba8794d1.md) · *markets*
 - [Northern leg of HS2 will be cancelled, Grant Shapps confirms](00612dd9-322e-4590-971f-b7d3869cf349.md) · *ft*
+- [A toxic mix: opioid victims’ $1bn hit from repeat pharma bankruptcy](35b6ea14-5d0f-4fbb-bec2-cc157cd0e7e6.md) · *ft*
 - [Vaccine-like drug to prevent HIV ‘could be ready early next decade’](44c691b4-0d57-40c7-bab7-d11b016d7afd.md) · *ft*
+- [Bed Bath & Beyond: a quick capital-structure primer for Apes](dc02968b-b05d-4ad8-9a8d-ec9197068c07.md) · *alphaville* (markets, equities)
 - [Grape and bean salad — a Honey & Co recipe](be00d824-48cf-4e63-83fd-11e5a151a2cb.md) · *ft*
 - [Permacrisis — Gordon Brown and Mohamed El-Erian’s blueprint for global governance](9bc534bc-2aa9-447a-944f-f3b3f1501151.md) · *ft*
 - [Studio Nicholson – the cult label quietly dressing everyone](bf0673b7-7c92-4af2-9319-ff4abfe4cc82.md) · *ft*
 - [Vancouver by bike: six easy-riding routes](34398b59-c5df-4b65-9907-379a8c55e90d.md) · *ft*
+- [Rishi Sunak’s first Tory conference speech as leader: as it happened](0782138a-27a4-49d3-a15a-b53e5872effd.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](0a2cde98-0c53-4524-993c-2845828501c6.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](15c4a320-2147-4cb2-994e-69de45bdb749.md) · *ft*
+- [Rishi Sunak’s first Tory conference speech as leader: as it happened](235aadb9-51a2-46ba-886c-a48f0d9481e0.md) · *ft*
+- [Rishi Sunak’s first Tory conference speech as leader: as it happened](24a84269-7a77-473a-988e-8855a8ca228a.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](307c097a-4b81-4287-bd83-7881022de8c5.md) · *ft*
+- [Rishi Sunak’s first Tory conference speech as leader: as it happened](42ae844c-e7a7-4a9a-bc0b-9a6801e0e0ff.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](4720a955-811b-40cf-a62e-785ca41b1f10.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](48425d33-8f3e-4275-9fb2-fcb223e6d180.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](559583ab-01af-4188-b769-c9231b823e0e.md) · *ft*
+- [Rishi Sunak’s first Tory conference speech as leader: as it happened](6323248b-f075-44d6-ae44-879b2ccdaa85.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](63c4c932-8899-4c9b-afc7-596e55b16e3b.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](69524ec1-deb3-46d7-a21e-de33c2f8ebc1.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](73712e75-5b97-4b33-85b7-8fc4b0b3a0ed.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](86398999-426e-41fd-a23d-76cbdc38c1fe.md) · *ft*
+- [Rishi Sunak’s first Tory conference speech as leader: as it happened](8aa25abb-86dc-488d-9dc9-077470c42cfb.md) · *ft*
+- [Rishi Sunak’s first Tory conference speech as leader: as it happened](8fa3bd3d-d77e-49c5-9a9b-3db4a6d343c4.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](956cdf25-ebab-4d37-8f91-1a5a01bf1bc1.md) · *ft*
+- [Rishi Sunak’s first Tory conference speech as leader: as it happened](a0edafc4-ec3e-479d-a9e9-63e9b95ab6a2.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](a16d70c6-2880-4d1b-8574-8b9a2c741d11.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](ad7e3e11-02cf-43cb-be48-5d503b658ace.md) · *ft*
+- [Rishi Sunak’s first Tory conference speech as leader: as it happened](b24c8ef2-3790-427d-920f-4d4dc6a89e46.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](b3d4d70b-3463-47cd-b106-543f36672463.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](bc57b7fd-2209-4774-b745-52e31a0cbd1b.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](c281eca4-29b7-4990-90da-48ec7380cd55.md) · *ft*
+- [Rishi Sunak’s first Tory conference speech as leader: as it happened](c687d4ed-7dfe-4743-a4e0-c6bcd8911a3a.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](c6e9a24c-2da4-4a34-a148-0f9377744ae0.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](d2f5b78e-405f-4057-bbb8-aba8375f1baf.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](d418e7ce-306f-419e-b39d-99cabe3bf933.md) · *ft*
+- [Rishi Sunak’s first Tory conference speech as leader: as it happened](d7274fc2-5ba5-45a4-a021-a3b1efdfcae1.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](dacfbd63-9320-46d5-9301-5da8ae873a80.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](dec352fc-9d90-4f90-b7e6-604d98d1be61.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](f2474831-463e-4c08-b9e5-4f3bbaae6e82.md) · *ft*
@@ -58,15 +89,22 @@
 - [Beckham — footballer and sex symbol keeps a clean sheet on Netflix](d2a6e2bf-afe9-4876-ba4b-5fa8598d6fdc.md) · *ft*
 - [Treasury yields fall back from 16-year high after weak US jobs data](1e7ad8e9-d037-413f-9723-b500540a267e.md) · *markets*
 - [UK services activity falls by less than previously estimated](d874794b-350f-4694-83e8-8773b3f802da.md) · *ft*
+- [Sultan al-Jaber: COP28 lightning rod confronts his critics](059f2501-1c7b-4e80-b375-873dea426aec.md) · *markets*
 - [Moderna reports trial success for dual Covid and flu vaccine](8fd9f7fa-c272-440e-9f27-8bdacc7afe5c.md) · *ft*
 - [Italians have embraced ‘fake English’](de903eec-430b-44d8-b219-2181c6b79504.md) · *ft*
 - [‘Quantum dot’ creators win Nobel Prize for chemistry](cd3c9314-61ff-44da-8b2e-beaeaba9e4b2.md) · *ft*
+- [Climate change leads homebuyers to seek a place not in the sun](d036caa2-2d9d-4704-b288-da15f2738e70.md) · *ft*
+- [The Lex Newsletter: Italian board votes deserve a slating](66ce2824-a90e-4f87-a9a0-f8673317fd8c.md) · *lex*
+- [Spain, Portugal and Morocco to host 2030 football World Cup](3fce1dce-1819-497c-9281-f81a8ac896aa.md) · *ft*
 - [Austria joins ‘co-ordinated’ border checks against illegal migrants](d5b9d7ed-c756-4697-87c7-b1b82d2ac0fc.md) · *ft*
 - [The return of American isolationism](b697b4c8-4406-43b3-b99e-f4eaa31818d4.md) · *ft*
 - [The bond vigilantes are back](d7ff1d2c-3f52-4dc9-87c4-d6c9d8587975.md) · *markets*
 - [SSE needs more wind to boost power output](a67e712b-6cca-448a-b5d2-ff5bf3ed3b39.md) · *ft*
+- [Rishi Sunak axes northern leg of HS2 in flurry of ‘radical’ decisions](92faf62a-9228-4965-86ab-c5edbfcbd1e0.md) · *ft*
+- [China lithium: falling prices do not mean falling margins](650dbca5-6539-4c04-a161-af799163afb1.md) · *markets* (lex)
 - [The violent past of the man behind Victoria plc’s troublesome subsidiary](48c4bdd6-ecb5-4b06-9a9d-796cd7f41e5d.md) · *alphaville*
 - [Sam Bankman-Fried sues US insurer over legal bills](7335b6ec-6488-4384-96d0-34da230e5ef0.md) · *markets*
+- [Pure Wit — Margaret Cavendish as protofeminist](b8bccc6f-7e6b-42c3-aef6-90556df08f90.md) · *ft*
 - [Superdry sells south Asian intellectual property in deal with India’s Reliance](0b641f39-26a9-481b-b62d-616de7f409cf.md) · *ft*
 - [Sunak’s strategy makes Starmer the real election issue](819182e1-59ea-4ffd-951e-ea99cc1a9e3d.md) · *ft*
 - [Premier League: broadcast auction rejig plays to a foreign crowd](3e5cd6a6-994a-4f58-8d1a-ab48996e2642.md) · *lex*
@@ -82,21 +120,28 @@
 - [UK financial regulator warns higher interest rates will hit private assets](deca217f-2c7c-4517-931f-1bc84c090445.md) · *markets*
 - [Praise your staff: it works wonders](ec17b4d7-e8b4-4837-9485-d6574d1c73e4.md) · *ft*
 - [Old Friends is a five-star celebration of Stephen Sondheim — review](b0a7407b-13c8-4ace-92c5-b5b740f96e83.md) · *ft*
+- [Mahabharata, Barbican review — Sanskrit epic made modern](12f472e0-7f57-407c-a8cd-108786a6390a.md) · *ft*
+- [Rishi Sunak plans to raise smoking age year-by-year](86d9c79f-6b08-498b-847b-9e23c09e6f61.md) · *ft*
 - [Azerbaijan snubs EU after Armenian enclave takeover](b597900c-50d3-4def-84b3-dab88e3c499a.md) · *ft*
+- [Can Rishi Sunak win the next election as the ‘change’ candidate?](ad259214-1f8a-4b22-a0d4-4855d85ab55f.md) · *ft*
 - [Deutsche Opera Berlin’s Il trittico is a crowd-pleasing mess](f73aa0d2-259c-4bb2-876e-1fa0c8e52413.md) · *ft*
 - [Sam Bankman-Fried painted by US as ‘cartoon villain’, his lawyer says](20b1b717-c1f0-486f-a072-0f574424f368.md) · *markets*
 - [Markets swayed by ‘higher for longer’ message on rates](11e84fed-d566-41c9-90c1-78eed752b0f0.md) · *markets*
 - [Rishi Sunak’s questionable new radicalism](0ba066fe-9246-4469-b3e3-540cb822b99c.md) · *ft-view*
+- [Treasuries: high yields leave banks twice bitten, investors thrice shy](47f66b34-b30e-4365-8421-7b9d3e3fdc13.md) · *markets* (lex)
 - [Carlsberg prepares for fight over Russian unit’s right to sell its brands](985b3b07-70e7-4da6-b735-7249e729a152.md) · *ft*
 - [Metro Bank in talks about urgent £600mn capital raise](3532195d-4153-4566-8fab-a719457ffff9.md) · *ft*
 - [UN calls for more scrutiny of food traders](0822bb1b-912f-47ff-8817-6809bfaf00ac.md) · *markets*
+- [Euston set for major housing project under new HS2 plans](44a302a3-1a19-4f81-9265-fe3edcaac7a8.md) · *ft*
 - [Senior Democrats warn Joe Biden on push to normalise Saudi-Israel relations](b0112f8c-b5a1-4112-99b5-cc82b730f542.md) · *ft*
 - [The HS2 rail line: what has been cut and what will replace it?](bf7c33c5-035e-4241-8c53-6d7e09f8b6bb.md) · *ft*
 - [Chile’s conservatives push ahead with rightwing constitution](c1fe4445-baff-470e-b637-ae55f0dd8f16.md) · *ft*
 - [Oil plunges $5 in biggest one-day drop in more than a year](0a275aa9-14de-4a88-b6d0-25589efe07dd.md) · *markets*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](51253c21-4cfb-4cac-af02-f43b81fada26.md) · *ft*
+- [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](59eef259-4696-4031-a439-ad0f98ba914c.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](60c40c2c-dc70-48dc-ad34-937353e9ab33.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](6196ff42-8e28-459c-8cc5-f3a9702be412.md) · *ft*
+- [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](670f128d-1750-4617-b398-95b7c09ca5e8.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](699ae5f5-9c4e-4107-8fd6-1fc52f4f9d52.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](6a8cc1ee-f148-4cb6-8e26-52faba232182.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](6fe57b9d-38b0-465e-b2fc-a7ee920b03cc.md) · *ft*
@@ -112,12 +157,17 @@
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](b702f416-aa2d-4ac5-a049-787deeea154d.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](b81e18b5-2824-459a-be69-cd37b0f4b7ec.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](bb705251-38a4-4edd-b6f2-0e749aac2ca4.md) · *ft*
+- [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](c03e8fd9-4676-4ded-a587-15cff9caa9a7.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](c666588c-fbb3-45a2-b6e4-f6baaff2aeef.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](d4ecd553-d1d0-4717-be4b-79a53945b810.md) · *ft*
+- [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](d7ad8369-8fde-407b-b4df-98fb1f00deec.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](e515f2ef-20bd-42f7-ba00-d725a7c684d0.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](ed7666f4-7b62-4fd5-8497-f73ed8bcf4e7.md) · *ft*
+- [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](fa6b3bf4-1c02-4a94-84ab-23304b865c1b.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](fc048d31-6342-409b-be3e-602dd7ce667f.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](fe3bcb6d-667e-4f9b-9167-64b2fc3bbf74.md) · *ft*
 - [Malaysia aims for chip comeback as Intel, Infineon and more pile in](56cd8f3d-acf6-4898-9895-bdb15da43f07.md) · *technology*
 - [FT Crossword: Number 17,540](9d89bf67-d61e-4021-82ce-e82b92ab4c4f.md) · *ft*
+- [China jitters turn private equity investors towards India and Indonesia](02c4eeaa-56eb-4ec7-81bc-ac1d9f6d0462.md) · *markets*
 - [Letter: What a Swedish bank does to sup­port women’s careers](82b8c177-2fbc-4f73-9909-5285a433a5f5.md) · *ft*
+- [Letter: EU single mar­ket — it’s the ‘bait on the polit­ical hook’](d2702782-6dce-4484-8539-d6481e32a305.md) · *ft*

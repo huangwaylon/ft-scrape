@@ -1,12 +1,13 @@
 # 2023-09-19
 
-145 articles · [September 2023](../README.md)
+154 articles · [September 2023](../README.md)
 
 - [Japanese boy band abuse scandal rocks entertainment industry](3cebc399-1868-4bae-a320-068bab981735.md) · *ft*
 - [Bonus Interview: Robyn Grew, Man Group CEO](7520ed09-ebd6-46b2-8bc1-1ffda237b2f2.md) · *ft*
 - [Can Keir Starmer reset Britain’s Brexit deal?](e7c1699d-f060-470a-9944-ed6f736bcf11.md) · *ft*
 - [Can AI help us speak to animals? Karen Bakker interview](36b9bc97-2336-4de9-8ecd-d7a9a0dde313.md) · *technology*
 - [FT Weekend Festival live: What next for UK property prices?](f2144905-03db-4146-b028-8859848eab9d.md) · *ft*
+- [Can AI help us speak to animals? Part one](da1d7398-551b-4204-a05d-19fc74bb5d91.md) · *technology*
 - [Alone on the high seas — two books on the allure of solitary sailing](769f779c-0bef-4535-9ad1-64eaf7cbdd11.md) · *ft*
 - [Jodie Ounsley, Gladiator: ‘When I say I’m deaf, people panic…’](617d47b5-606a-427e-94fd-d518eaf94e0c.md) · *ft*
 - [UK homelessness on the rise as rents soar](61fe370e-06ed-4b65-a87a-c9d6ee098db5.md) · *ft*
@@ -15,6 +16,7 @@
 - [My ideal day in Milan: Gildo Zegna](a1b5875a-bd9b-4a02-b647-85dc9924e3e8.md) · *ft*
 - [Iran nuclear crisis lingers for White House despite prisoner swap](b469749f-b0b3-47a8-b0ca-d0658aa76732.md) · *ft*
 - [Nour: Play With Your Food review — virtual nourishment for hungry eyes](2e55f0ed-f64e-4478-8317-809e34382c46.md) · *ft*
+- [Give retail investors fair access to stock research](0f5af15b-2c5c-4d64-8488-1b6f730806bc.md) · *markets* (equities)
 - [‘Enfeebled’ UN fights for relevance in divided world](ffa99120-8551-4c8c-b351-1f974ba269e3.md) · *ft*
 - [Nasdaq and NYSE fight closest listings contest in five years](3de08aac-e1fd-4f0f-b78f-0765405c255e.md) · *markets* (equities)
 - [What Bradley Cooper’s fake nose can teach us](feef4985-ebcf-459f-872e-2f98bacde3ac.md) · *ft*
@@ -26,6 +28,7 @@
 - [Companies that prosper in times of high inflation](c0cb5da7-fa21-44c9-9457-889a6023c1ae.md) · *ft*
 - [Poland’s ruling party under pressure over broadening visa scandal](8a780e82-f29a-400f-a778-aa0a2e478522.md) · *ft*
 - [Fund industry braced for SEC crackdown on deceptive product labels](0fe99f50-5a76-46e6-be59-e6d9ee0e3ce2.md) · *markets*
+- [Burberry bets on trenchcoats and Tube signs](1fd446ca-b1d2-42bd-9556-44d92bc5c4db.md) · *ft*
 - [Can AI help us speak to animals? Part two](3545c2e4-2645-48f7-b221-68c95ebaba2a.md) · *technology*
 - [Can Singapore remain Asia’s ‘safe haven’?](3636f89e-2ecb-4011-87ff-d347ac992a49.md) · *ft*
 - [AI: the answer to everyday finances?](59b1a3cf-aee0-42b0-85fb-1a00a9162696.md) · *markets* (technology)
@@ -36,8 +39,10 @@
 - [FTAV’s further reading](40f8bc5e-e36e-4869-8432-24ead9652460.md) · *alphaville*
 - [The arc of history, and markets](7a8b980d-eb01-401e-bb0b-2d3464b4084a.md) · *unhedged*
 - [Can AI help us speak to animals? Part one](418bca4c-8ee1-45c9-952b-cad33c4839a4.md) · *ft*
+- [Can AI help us speak to animals? Karen Bakker interview](2d20a9f6-99c2-45ce-96c8-7ebe4627383c.md) · *ft*
 - [B&Q owner Kingfisher cuts profit forecast](bb7b2033-d44b-42c4-ac45-b2ec9c670b10.md) · *ft*
 - [Treasury yields hit 16-year high ahead of Fed meeting](97e71294-7db0-4681-925b-e3d54a27db30.md) · *markets* (equities)
+- [Liz Truss ducks her thorniest problem in bid to stay relevant](30ecc52c-45f6-4a3d-a5b5-ca1397803789.md) · *ft*
 - [Central banks must keep interest rates high until inflation is tamed, says OECD](0ec6a670-f0e7-428d-a021-408d8344af3e.md) · *ft*
 - [ZIRP: good, actually!](77b98af7-4089-4d1e-9eb1-e42053813aa2.md) · *alphaville*
 - [EU-China fight further muddies Brussels ‘Green Deal’ agenda](7f3658a7-30c2-4857-a0c7-00c3d641978c.md) · *ft*
@@ -50,6 +55,7 @@
 - [FCA chief: Many questions remain around ‘debanking’](89610303-d115-42d5-b0d2-64dd98e5c4d7.md) · *ft*
 - [Mitt Romney, Rory Stewart and the tragedy of politics](511ea709-a921-4ec2-9a36-34fa1b0216e9.md) · *ft*
 - [Can a city really ‘die’?](3ecb0473-4032-43ed-a878-d5776e53c101.md) · *ft*
+- [UK regulator pledges to look more deeply into bank account closures](2f9e9a95-9dd8-4c78-8300-4f88f9a6eda6.md) · *markets*
 - [Canada’s claims over killing rile India and put Sikh separatism in spotlight](9e8fd604-88fb-42ca-80cc-7e3b3aadd560.md) · *ft*
 - [Russell Brand blocked from making money on YouTube following sexual allegations](921c9f3f-e966-499e-8041-51ca67519d3c.md) · *ft*
 - [The EU has a rogue state problem](0319bf9e-0feb-44a4-8724-1471b80f91ae.md) · *ft*
@@ -66,12 +72,14 @@
 - [Copper producer Aurubis sets out €185mn hit from suspected fraud](cf2ea8a1-a126-42ba-90d2-6205c5e07112.md) · *markets*
 - [FTX sues Sam Bankman-Fried’s parents over ‘misappropriated funds’](aaddc921-f2d4-43c7-8f1f-9330ea0da89b.md) · *markets*
 - [British Land: surprising resilience of retail parks offers bright spot](a0da042c-29cf-4952-b101-dd9c13b1add2.md) · *lex*
+- [DeepMind uses AI to predict harmful genetic mutations in humans](f8f5184c-0945-408d-8bcf-c101fa801dec.md) · *technology*
 - [Teenagers to benefit from workplace pension age changes](8f55e0e6-3649-4f43-8560-931ef64eae7b.md) · *ft*
 - [EU companies warn China on EV overcapacity](4e1b2cdb-3a67-4567-be9b-062e6af69ee9.md) · *ft*
 - [Azerbaijan launches ‘anti-terrorist’ operation in Nagorno-Karabakh](62d7923b-e68d-41ff-9ad6-428562389510.md) · *ft*
 - [Revolut granted extension on annual results for second consecutive year](6e698914-ddab-44d5-9e09-923167a1e245.md) · *markets*
 - [Can AI help us speak to animals?](869709c0-20fb-49f3-a99d-4ed9e28dd0ef.md) · *technology*
 - [Global debt pile hits record high of $307tn](d650865b-8ba1-4881-a1ed-d6e025459f09.md) · *markets*
+- [Oil: Saudi lollipop set to sweeten energy company valuations](15ed681e-71db-427f-b562-b8c48e1c9b43.md) · *markets* (lex)
 - [UK public inquiry calls for maximum 28 days for immigration detention](a0ce588f-9dff-47f7-aefe-729acefa16e3.md) · *ft*
 - [Google DeepMind: drug developers seek a structural advantage from AI](29f8616f-05ad-42b0-b954-ab81c017b03f.md) · *lex* (technology)
 - [Joe Biden urges world leaders to stop Ukraine from being ‘carved up’](8716f444-a7e9-4394-9c5c-b15fda5dcfd1.md) · *ft*
@@ -136,6 +144,7 @@
 - [Clearer communication is a workplace superpower](752d9aea-33ca-4f56-9f5c-d933d7ad955d.md) · *ft*
 - [Clearer communication is a workplace superpower](a05d3480-5b10-4c95-ab6b-5bf569c80d3d.md) · *ft*
 - [Letter: Forcing states to take sides only leads to frustration](cefd6688-9038-4a68-84cf-8ef42da02805.md) · *ft*
+- [FT Crossword: Number 17,527](2b3b6ed1-34df-4fa0-9bef-03b04728fe78.md) · *ft*
 - [Letter: New settlement rules leave FX desks with few options](4b86b8d1-d1f9-4956-a2ff-bd5976879cdc.md) · *ft*
 - [Letter: The Garrick’s women woes](fe57cb3d-a437-471f-9c73-e972ed23a897.md) · *ft*
 - [Letter: How happy hours hid bar trade’s dynamic pricing](d9e50442-75fe-47cc-9797-7346ae3f7c2c.md) · *ft*

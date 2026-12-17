@@ -1,6 +1,6 @@
 # 2023-08-19
 
-24 articles · [August 2023](../README.md)
+25 articles · [August 2023](../README.md)
 
 - [‘It boils down to money’: England and Spain prepare for Women’s World Cup face-off](dee2e564-de95-42ee-b18e-cd68b9648bf9.md) · *ft*
 - [A collective action problem is working to X’s benefit](7d65a0f9-9448-4c9c-a103-8b250d2c4ffd.md) · *technology*
@@ -20,6 +20,7 @@
 - [Why Europe is this year’s World Cup winner](51388d76-e92d-4ea0-a896-c74a83ecab9c.md) · *ft*
 - [Europe fights disinformation](66dca6bb-486d-42f3-868c-4cbc92fdb7c8.md) · *ft*
 - [Companies seek to spin off diversity campaign from crisis-hit CBI](15be8c97-e0c9-49cf-b2df-6ded6389288a.md) · *ft*
+- [Goldman Sachs CEO David Solomon retains board and investor backing amid internal backlash](75430c61-6629-408f-abf0-2f292c820129.md) · *ft*
 - [Cannabis group Curaleaf targets German windfall](9eab3125-8c7a-4e9c-8ef5-50fb8dae1965.md) · *ft*
 - [Silicon Valley start-ups revive listing plans as Arm reignites IPO market](4a305ad3-f91f-46ad-977f-830a2e1ee5af.md) · *markets* (technology)
 - [Private credit extracts tough terms from buyout shops lacking options](ef182e20-86bc-4330-9d9d-d69fffeafab1.md) · *markets*

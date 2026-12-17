@@ -1,7 +1,43 @@
 # 2023-10-23
 
-3 articles · [October 2023](../README.md)
+39 articles · [October 2023](../README.md)
 
+- [Letter: China, South Korea and the middle-income trap](5f248dc8-2dba-49eb-a04e-c9a99e58486c.md) · *martin-wolf*
+- [Letter: Shelving plans to improve corporate governance is wrong call](6ad69e93-af35-4c95-97aa-542f79a76cdd.md) · *ft*
+- [Why have ETFs not caught on in the UK?](a4ea0a4b-c639-4155-94e2-013d42b0af4f.md) · *markets*
+- [Genre round-up — the best new debut fiction](76d0d700-9ac9-46d5-b050-2b8d4f0b06f7.md) · *ft*
+- [Cryptocurrencies under renewed focus after Hamas attacks](2ce706c4-9c59-415c-9591-0e7d6502a08b.md) · *markets*
+- [The return of the rice crisis](416736ec-7960-496d-b6c8-fd7a2fd99668.md) · *markets*
+- [Will India’s rise above China mean higher ETF returns?](460ee3ca-9e54-4cec-9d0b-a9896c007bc9.md) · *markets* (equities)
+- [Investors snap up fixed income ETFs despite bond rout](7b2c6869-24ba-4b67-b7b0-ca0658cb1587.md) · *markets*
 - [FTAV’s further reading](c3ffda2d-1e46-4fb5-b190-1cb60198feea.md) · *alphaville*
 - [Don’t worry about money market funds](0190c478-bd01-40a6-8db8-4d21e037508b.md) · *alphaville*
+- [Day 17 of Israel conflict as it happened: Rates on hold as war prompts Bank of Israel to cut growth forecasts](69114242-f847-4374-bc2d-27f7aed8e984.md) · *ft*
+- [Interconnectors: why long-distance electricity makes sense](54344f52-e3c3-421a-a9e0-eaf0f77ce889.md) · *lex*
+- [Britain’s trillion pound shortcut to financial repression](2f5c35ef-a332-4532-95b0-4366d0321862.md) · *alphaville*
+- [Five stars for the visceral and thrilling Young Fathers — review](5e1b368f-9d72-4819-89e1-8d1438183b11.md) · *ft*
+- [EFG London Jazz Festival’s top 10 gigs to see, from Joshua Redman Group to Tyshawn Sorey Trio](c54b6103-19f0-4c30-bc74-6c7cdf46d626.md) · *ft*
+- [EU’s top diplomat urges ‘humanitarian pause’ in Israel-Hamas war](88dc6455-4be2-440a-91f2-f1a1d8a45243.md) · *ft*
+- [Western graphite producers’ shares soar after Beijing announces export curbs](7246e215-8fed-49ab-ab61-b2ce5d0427dd.md) · *markets* (equities)
+- [New leftist anti-immigration party to challenge Germany’s far right](b18d8fee-b622-4e09-8865-4b200a62436c.md) · *ft*
+- [The G20 must become leaner and meaner if it is to stay relevant](73592929-3222-448d-804b-387d3d40eb77.md) · *ft*
 - [Chevron/Hess: supermajor builds bulk for long game with $60bn buy](be6d23ea-4da7-410f-8339-f38c8c8854bc.md) · *lex*
+- [Five stars for Emerson String Quartet’s farewell concerts in New York](73952f24-d577-4376-a59f-86ac0127501e.md) · *ft*
+- [LFS: low-functioning statistics](77aab56f-1ce6-40ae-982b-55346b7dd530.md) · *alphaville*
+- [London tenants pay out 35% of income on rent](d0ce8049-a6db-4765-9e93-dee98910bfe1.md) · *ft*
+- [It is time we paid nature back](9b3a632a-0624-4f53-8cf3-2a1a372a596f.md) · *markets*
+- [Northvolt plans Stockholm listing for potential $20bn IPO](ca7a87b7-8f37-411e-851e-cb83750dba0f.md) · *markets*
+- [Giorgia Meloni’s eventful home life whips up a national family drama](7daa2983-aca9-4f81-a754-415d55676c4f.md) · *ft*
+- [Are wealthy UK trusts hoarding their charitable donations?](b3d6926c-fcc5-48d5-ad7d-bd9f6719687e.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](576cd4cb-72c2-4a4e-bd8e-64b914c4962b.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](631edacb-ba61-42ea-a725-3d6dc429f961.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](82a882d9-b7ec-4bed-b4eb-1f33c080c22c.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](85c476d6-fa9e-4c93-9aa6-4fce339a0483.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](8cb5bd3f-01f3-42d6-9578-9a9ea8808ef5.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](b13cc578-0f4e-49f4-9bb2-36625ab35b38.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](d608e385-21bb-4bc7-a69d-a1e19b172622.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](e2f78802-f83d-4c77-badc-d48fd532e963.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](eca65b47-7658-49dc-a492-067a44cb7d11.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](efda4cbf-7d29-4f57-affe-96d291fd2d74.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](fd37874f-f63e-4979-b2fd-a1d073df8b03.md) · *ft*
+- [UK ‘real living wage’ to jump to £12 an hour in 2024](54e113dc-fe5d-4761-ba49-337605b50ad3.md) · *ft*

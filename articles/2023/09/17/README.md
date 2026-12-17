@@ -1,6 +1,6 @@
 # 2023-09-17
 
-69 articles · [September 2023](../README.md)
+74 articles · [September 2023](../README.md)
 
 - [‘A shot across the bow’: how geopolitics threatens Apple’s dependence on China](558a1196-15ba-4869-9d69-6f5405e0a758.md) · *technology*
 - [Philosophy class: How tolerance makes nations vulnerable](35de8f0c-a118-4c96-98b0-599322b900e5.md) · *ft*
@@ -18,6 +18,7 @@
 - [Companies ease off on share buybacks as rising interest rates push up costs](f6f59092-7ff5-4095-ba25-084bcc298c24.md) · *markets* (equities)
 - [The murky world of online age certification raises privacy questions](3896db38-e7be-4679-9a40-caac9f7618ea.md) · *technology*
 - [Thales chief on the lookout for acquisitions](f63ff116-3ffa-4be8-b959-79bea6123f24.md) · *technology*
+- [The plight of the hidden carers in your workforce](0ae5da95-6869-419b-8f15-58056791b753.md) · *ft*
 - [BBC’s commercial arm to relaunch international news website](90fdc0f3-36f7-4de0-8103-b15bc57f6520.md) · *ft*
 - [US High School Economics class: ECB raises interest rates to all-time high](9b9ba975-2d90-4018-98da-f1beadb4fe56.md) · *ft*
 - [US High School Economics class: Can ‘high for longer’ substitute for rate rises?](6aa8b819-ca2c-4442-9ac2-597a361c6e01.md) · *ft*
@@ -45,6 +46,7 @@
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](12f05dad-b5a6-45da-a71c-d7b2c4c63eb4.md) · *ft*
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](27590d8c-a984-497f-afe7-f7adb882c75e.md) · *ft*
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](2a6845bd-6a74-4352-b72a-e5ea126d29bb.md) · *ft*
+- [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](2edaa08f-0754-4c67-86f8-f892a793402c.md) · *ft*
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](3b5304d9-0bb6-48df-9ded-d4f251c518b4.md) · *ft*
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](3eb7a899-59fa-4b83-8b35-d66fad41bf96.md) · *ft*
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](47ed75a8-a1db-416c-9a21-196ec3dd3c9a.md) · *ft*
@@ -59,6 +61,8 @@
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](8c927221-6e1d-40c4-b9d5-688c3611abbb.md) · *ft*
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](9111e688-faf4-4f2a-82aa-2318f63a8a79.md) · *ft*
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](a919d162-77e9-4c4d-8cf6-6fd99dd20e92.md) · *ft*
+- [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](ad33524f-91e1-49d6-a466-6567f61dd74a.md) · *ft*
+- [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](b374ee5c-0cdb-4fb7-9984-37014c13c042.md) · *ft*
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](bff6a56e-3f3b-4790-94d9-03601b533d9e.md) · *ft*
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](c1875481-1dde-4b7d-bed8-ae8ce770e725.md) · *ft*
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](cca66392-50aa-4436-8a2c-6f690b06508f.md) · *ft*
@@ -67,6 +71,7 @@
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](d67be3e0-efde-4424-b56a-68b8530503b5.md) · *ft*
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](e6783a85-c0e3-42c7-950b-a166a3b88ff6.md) · *ft*
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](e83529e3-e7be-4cc6-ad69-d28148f43e08.md) · *ft*
+- [Politics class: Lawsuit seeks to declare Donald Trump’s presidential bid unconstitutional](5bfe7ce9-29e8-457f-a87d-94826af69d26.md) · *ft*
 - [FT Crossword: Number 17,525](e4fddb5a-83c7-4e40-b433-e52d7b01e85a.md) · *ft*
 - [UK broadcasters develop free digital TV service to take on streaming](d187aad9-b33c-4fe1-bc7a-083b22bd706e.md) · *technology*
 - [NHS braced for unprecedented strikes as doctors in England walk out](6e942e35-4907-4538-a353-f70033bdedd9.md) · *ft*

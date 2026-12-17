@@ -1,10 +1,11 @@
 # 2023-09-07
 
-141 articles · [September 2023](../README.md)
+152 articles · [September 2023](../README.md)
 
 - [Former Proud Boys leader sentenced to longest prison term for US Capitol riot](2dff95f7-f3f9-4a7b-b463-fc1ca132639f.md) · *ft*
 - [Japan and South Korea’s rapprochement is shakier than it looks](73b274f9-3244-4cda-9228-326e04d14a1a.md) · *ft*
 - [Mexico’s Supreme Court enshrines abortion rights](db654047-1a4d-45da-8b18-8cac88d6ba3d.md) · *ft*
+- [US and European companies rush to issue debt before rate decisions](38bde058-31d0-4917-be39-6dcd65b0a881.md) · *markets*
 - [Why young business students want to go back to school](1a48d8f5-5ce2-4f96-8507-8b9b36a2f377.md) · *technology*
 - [New AI products focus legal minds on privacy — and costs](a7d13073-45fb-4acc-8927-800cf3193258.md) · *technology*
 - [Eight new fashion brands to know now](c812a719-5598-4f08-a959-026dd629858e.md) · *ft*
@@ -19,6 +20,7 @@
 - [Norway’s oil fund is sending a message to companies on AI](52df2867-c955-4389-84c6-33c091e9c1dd.md) · *technology*
 - [Investors ponder the ‘Japanification’ of China](96cd50df-d604-4d9c-8bd2-0b5fc2747b7a.md) · *ft*
 - [The $100tn path to net zero](7d343c46-a087-4b9c-9b7d-3459ffd55254.md) · *ft*
+- [No other investor has a life story quite as unbelievable as Li Lu](5308cd9f-037e-4524-a6d8-7388b3514199.md) · *ft*
 - [Japan’s ispace: the unruly start-up that shot for the Moon and missed](a891387a-278f-434b-9ff8-791495aaad78.md) · *technology*
 - [Current corporate bond investing defies the usual playbook](dea12167-8133-4495-a921-c791bba467d5.md) · *markets*
 - [The media litigator getting into the PR game](9ebf4861-dbec-4f1b-8501-9fc34f567544.md) · *ft*
@@ -59,6 +61,7 @@
 - [In green tech, overcapacity is a boon](ac0b6231-1b24-4e56-9e80-7cd346948e56.md) · *ft*
 - [We should pity (some of) the incels](4ab260b5-ce0b-4636-a819-4b10190290cb.md) · *ft*
 - [Deloitte extends Big Four lead with $65bn in annual revenue](c1543660-7ddc-49a5-977e-3ff89981e38e.md) · *ft*
+- [What you need to know today](334f1777-1b1e-42ba-a763-7c9a5d0bbf61.md) · *ft*
 - [Germany’s industrial gloom deepens as production falls](7ed06bf8-fe60-4127-b5fe-c8181a0ec8cb.md) · *ft*
 - [African leaders back global carbon tax to pay for green energy in poorer nations](5dccf6be-eeee-4fab-b536-dffa748cecd0.md) · *ft*
 - [Arctic drilling decision draws high drama over land that no one wants](6e538e38-9afc-4fed-a5d5-1f9be3c0c259.md) · *markets*
@@ -66,6 +69,7 @@
 - [At 89, Giorgio Armani is still running the show](93d43764-73b7-4a06-a501-4a2a5ffe056c.md) · *ft*
 - [UK businesses’ inflation and wage expectations ease in August](80e46fbf-a83d-4e0e-b3fd-882743dc1d06.md) · *ft*
 - [Melrose rules out more deals as founders step aside](3ac7fa07-0be4-4120-8303-34efa15f35b1.md) · *ft*
+- [Smurfit Kappa/WestRock: packaging combination should offer more than paper gains](5740e570-575c-4017-9c62-cbcc7a6b65b4.md) · *lex*
 - [Tech stocks: pegged on some metrics, prices have yet to peak](308541a8-5f14-42c8-9b7d-e314059dadb4.md) · *equities*
 - [Climate regulation is driving support for populism, says EU parliament chief](16f30328-8031-4486-b0bf-2a934e6e8b1b.md) · *ft*
 - [‘Edtech’ offers no escape from reality](e8136a05-c040-41ef-93cc-78fae1afee7a.md) · *ft*
@@ -78,6 +82,7 @@
 - [More Parisians make the Marseille connection](2d31e756-45c8-40e5-9f80-7bd7fe8d5bc1.md) · *ft*
 - [Vulnerabilities in the Treasuries market aren’t going away](e57db62f-8784-411f-9328-b9a6d7b8a8c0.md) · *markets* (gillian-tett)
 - [UK offshore wind development under threat as subsidy auction failure looms](4a330f9a-1263-4695-a5ac-0836b7dfde6c.md) · *ft*
+- [Former Sam Bankman-Fried lieutenant pleads guilty in FTX case](55ed6f79-80ea-4f21-b2cf-39c62e49b27d.md) · *markets*
 - [Russia/Ukraine: companies weigh investor disapproval with cost of exit](f55f5901-a485-4be7-97bc-4a65da173651.md) · *lex*
 - [Microsoft pledges legal protection for AI-generated copyright breaches](cd7f5391-bba5-4af1-8309-346eb2eafa02.md) · *technology*
 - [Negotiations between Russia and Ukraine would be a moral defeat](7d8ec0c7-a7ef-4310-88fa-be418e533f29.md) · *ft*
@@ -94,9 +99,13 @@
 - [Overstock.com: brand acquirer takes a bath — in name and numbers](e3683016-813c-42c3-b495-998d9e1d038f.md) · *lex*
 - [Labour raises £6.5mn from private donors in second quarter](b1ee72f2-edd2-4e41-a891-c89faadfac82.md) · *ft*
 - [The weight of the UK’s concrete crisis](ecb1c88a-081e-451e-9606-cbad5a2b084e.md) · *ft*
+- [Pinault’s Artémis to buy majority stake in Hollywood talent agency CAA](54da3c5b-01cb-48ee-8fa4-7a6f8b78fbb0.md) · *ft*
 - [Apple stock hit by China worries ahead of iPhone 15 launch](a4671dc9-ca76-4dfb-b52c-9f7ab14f735e.md) · *technology*
 - [How valuable is the UK’s AI industry? Here’s one way to not find out](eeaa57a3-19ed-45d9-8705-2517c81e60ba.md) · *alphaville* (technology)
+- [Big win for Big Crypto](4b416bb0-7cdd-4ce4-a410-114d43376db7.md) · *markets*
+- [Germany backs delay to EV tariffs in boost to Sunak](5376ce26-f5ec-4618-b3b1-a63d46df8824.md) · *ft*
 - [CBI in merger talks with Make UK](53f35e57-fee9-48d3-a671-34d5ad6e4a6f.md) · *ft*
+- [Former Trump adviser Peter Navarro convicted on contempt charges](45e41921-d3fb-431f-8824-a1dcf78d522b.md) · *ft*
 - [Big win for Big Crypto](19b9e3a6-43c5-4f26-924e-ad5307cdcf44.md) · *ft*
 - [Colombian ex-soldier pleads guilty to conspiring in Haiti president’s murder](81efac41-3c2e-4c1d-aa7a-db367a727f27.md) · *ft*
 - [FirstFT: Goldman Sachs plans more job cuts](a63b69fc-59a8-41d2-ba57-22c92e0ad842.md) · *ft*
@@ -114,6 +123,8 @@
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](0ef37d95-570d-4099-afa1-e4b04dfbe071.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](32c87c41-5295-4da1-925e-64420cb5d664.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](383039d3-4c77-41fe-82eb-ccdb584e3c9a.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](4fe896c8-2d48-4cfd-9d79-329707ef2241.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](6a6b0ede-c02e-40fa-9094-23bf4f498bab.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](6d417c0b-c756-4f45-bf8e-c5cd881eaad3.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](7011060c-d8c2-4d21-abb6-bfde46f0e32e.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](70503939-9ce9-4c2f-bdb5-5b3171a15510.md) · *ft*

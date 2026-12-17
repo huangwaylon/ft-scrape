@@ -1,6 +1,6 @@
 # 2023-09-08
 
-135 articles · [September 2023](../README.md)
+138 articles · [September 2023](../README.md)
 
 - [South Korean film industry rocked by box office fraud allegations](ea5925c8-04a3-4213-b013-4c5e5c9c4908.md) · *ft*
 - [Elite French business school uses football to break down barriers](f0edd3a4-8133-444f-aa59-a3ed2fa7a653.md) · *ft*
@@ -59,6 +59,7 @@
 - [Touch sensitive – autumn accessories to grab now](365460ad-b437-468f-9270-95c230f719cd.md) · *ft*
 - [Weight-loss jabs and other drugs to save me from myself](db4fae92-ebc3-46dd-adba-e13f552f1112.md) · *ft*
 - [Stirring stuff: coffee accessories that buzz](577aa7d8-e05e-43db-bf85-74d1e604c313.md) · *ft*
+- [How much for a good night’s sleep?](70a4f5b2-769e-48f2-bf4c-2baa1c7f346f.md) · *martin-wolf*
 - [The Secret Hours by Mick Herron — scheming and bungling before Slough House](6a871cf2-ce30-4123-a27d-6e9dac4324a4.md) · *ft*
 - [A Dictator Calls — what did Stalin really say on the phone?](fee81406-d54d-42fe-8bbf-71f98f010b49.md) · *ft*
 - [What you need to know today](3ab19aae-a547-4d07-a34a-ea6bdce1386c.md) · *ft*
@@ -76,6 +77,7 @@
 - [FT Weekend Quiz solutions](ca120c55-cec6-448e-bc1d-7bd6b115165a.md) · *ft*
 - [FT Weekend Quiz: Cough sweets, Sherlock Holmes and ‘The Boys of Summer’](09f4c4b6-3e99-498c-bb4e-dc5c77e879cc.md) · *ft*
 - [FT Weekend Magazine Crossword Number 656](43f7f675-b25a-47f2-979a-ebca89625c9e.md) · *ft*
+- [The big chip on Joe Biden’s shoulder](6fa56fff-e8ce-4907-beaf-6b96204f083d.md) · *ft*
 - [Extreme flooding caused by Storm Daniel devastates Greece](b46d34c0-fef8-45f2-8930-a01c10b4d13a.md) · *ft*
 - [UK offshore wind: auction failure strengthens hand of renewable energy industry](ef165cca-7b5d-4a60-8833-4b56fcdb844e.md) · *lex*
 - [UK competition watchdog upholds cut to Heathrow’s landing fees](b4665839-3d29-4567-b2f4-686a7390cc44.md) · *ft*
@@ -110,6 +112,7 @@
 - [Manifold sells before CRH listing switch to New York](ad2e73d9-f5d6-4eb8-b760-5ba313f13d55.md) · *ft*
 - [India faces uphill struggle as bridge-builder at G20](bc46dd2b-a364-47be-b02a-b14589f5b634.md) · *ft*
 - [Getir: down round highlights rapid delivery sector crash](1f3c4d26-7a32-4883-98c6-3b3f46f7f479.md) · *lex* (technology)
+- [FDIC acknowledges ‘too generous’ view of First Republic’s liquidity](6b285095-e0c5-4cd0-b38c-c70b3bfbc7de.md) · *markets*
 - [The G20 has flaws but the world still needs it](97067e9f-e2ce-49b4-a7e0-d1796f238f5b.md) · *ft-view*
 - [The incredible resilience of the music industry](b85ab5af-bd03-4da8-971a-316e7c7897dc.md) · *technology*
 - [UK ministers explore cutting working-age benefits in real terms](87954077-da72-4977-aed7-ac264dafe9af.md) · *ft*

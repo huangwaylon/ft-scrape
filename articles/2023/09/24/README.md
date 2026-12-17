@@ -1,8 +1,11 @@
 # 2023-09-24
 
-50 articles · [September 2023](../README.md)
+77 articles · [September 2023](../README.md)
 
+- [‘What adjectives describe Xi Jinping?’ China’s new English textbook asks](0fe35beb-cb08-482b-a1b2-23a1de93fa25.md) · *ft*
 - [‘Robots can help issue a fatwa’: Iran’s clerics look to harness AI](9c1c3fd3-4aea-40ab-977b-24fe5527300c.md) · *technology*
+- [Polish far-right party jostles for third-place powerbroker role](080a68c7-e4d2-4814-915b-6b19b62e9b08.md) · *ft*
+- [Paternity leave in finance: ‘The more men do it, the less of a big deal it becomes’](1d0357e5-6f44-47de-867a-9e6772a59da8.md) · *ft*
 - [The Voice: a vote on indigenous rights divides Australia](40a5689c-2f00-411d-9fb4-b228567c5c08.md) · *ft*
 - [Four extraordinary Latin and South American escapes](a3343e8a-34e1-4cc8-b18f-a068fcb837a5.md) · *ft*
 - [‘Dormant volcano’ returns to active duty to rescue Birmingham council](be4e44d7-b96c-4116-9fc2-8e426ad87bb2.md) · *ft*
@@ -12,24 +15,38 @@
 - [A ‘milestone’ moment: why economists think the global cycle of rate rises is over](18ccb74f-52c1-4d94-a7f1-5541b134d5c0.md) · *ft*
 - [Hedge funds rush to unwind bets against gilts](e97731b2-8c52-4088-bdd1-21e39d60697a.md) · *markets*
 - [£8bn needed to keep pace with demand for social care in England over next decade](849ef92f-3db5-407b-8299-c82a0ed3651d.md) · *ft*
+- [German fintech Solaris struggles to raise funds to execute major contract](e46b679e-06d3-409a-8a4b-f695c703c744.md) · *markets*
+- [English devolution ‘comes of age’ as Manchester takes on the buses](1aadd10b-39df-4e0f-a302-d5322dbb0a83.md) · *ft*
 - [Future of work: career planners should contemplate computers and care](37692e31-d566-4d68-bd7c-35d55d08d9b4.md) · *lex* (technology)
+- [Maximum Mexico: homeware in earthy tones and chunky forms](f76c0c19-b134-4858-9c98-acfdebf04249.md) · *ft*
+- [‘China’s World Bank’ plans to triple climate change lending by 2030](127e92aa-b247-4e6d-9dff-3e8dd642ae62.md) · *ft*
 - [The wage growth puzzle for central banks](49befe95-38b5-45c5-b7a3-fb964a10caa5.md) · *ft-view*
 - [Olaf Scholz accuses Poland of ‘waving through’ refugees as visa scandal deepens](8e4f6f41-29f1-4e4e-b704-dd1445904985.md) · *ft*
+- [How fast is eurozone inflation falling?](f6399c1f-5c0e-47fe-8a56-7138b9cb0099.md) · *markets* (equities)
+- [Glenn Youngkin is not running for president. Or is he?](b7da45ee-55f0-4a4a-b750-cba44dc8c390.md) · *ft*
 - [Rishi Sunak faces backlash over potential axing of HS2 northern leg](3a93aad8-f13b-47b3-9795-6e9b5ef622a4.md) · *ft*
 - [CBI secures short-term funding to plug financial shortfall](83861a92-c58b-4572-88d5-38ad7511a9fe.md) · *ft*
 - [Nasa spacecraft brings samples from asteroid to Earth](ec7f18d6-a7bb-4141-928f-06575535290b.md) · *ft*
 - [America’s mini economic miracle may be fleeting](4b45cdc3-baed-45ef-8957-399d097bb6a5.md) · *ft*
 - [Top EU energy official says US gas will be needed for decades](7e94bc82-c358-4a8c-b539-781d62dbc3c9.md) · *markets*
+- [Brazil’s conservative carnival tries to put on brave face in era of resurgent left](0aeb301f-c331-48fb-9b5d-40da512de504.md) · *ft*
 - [UK party conference season begins while Spain wrestles with coalition plans](78f853f6-5afe-4861-840f-7322b641aa0d.md) · *ft*
+- [Politics class: Sunak’s Conservatives are betting against the future](2bbcb0d9-5b98-428e-8b51-9da64b5032d3.md) · *ft*
 - [Siege of Serb monastery in Kosovo ends after militants withdraw](2a99e631-dc6e-4788-b1f0-d021c9694add.md) · *ft*
 - [UK army to provide back-up after police down weapons over murder charge](aa6b60bc-c054-43ba-8f37-c63c4805aa87.md) · *ft*
 - [Russia dodges G7 price cap sanctions on most of its oil exports](cad37c16-9cbd-473c-aa2f-102c21393d2e.md) · *markets*
 - [Lego ditches oil-free brick in sustainability setback](6cad1883-f87a-471d-9688-c1a3c5a0b7dc.md) · *ft*
+- [Investment in UK university spinouts falls after decade of growth](1c93efd5-f86a-49f3-8827-a446204da050.md) · *ft*
 - [Victoria plc’s audit nightmare](52ba07ba-fca4-40aa-aea7-756114e6da5a.md) · *alphaville*
+- [France to withdraw troops from Niger by end of year](0f5f4d2b-beef-49c4-b747-0f0307e68fd2.md) · *ft*
 - [Geography class: Earth outside ‘safe operating zone’ for humans in crucial areas, scientists find](87c9714f-98d7-4112-90ca-9c607fec3eba.md) · *ft*
 - [Business class: John Lewis warns of 2-year delay to turnaround plan](63b64ac4-9425-4992-8fb1-c4659f698e94.md) · *ft*
 - [FirstFT: Hollywood writers agree deal to end strike](72ae377d-8435-4d34-92b6-f55c47a662c4.md) · *ft*
+- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](0232f097-a570-440d-aed6-0f7d2c3d3e80.md) · *ft*
+- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](0d80429c-3d14-45b1-a257-710d720ac52b.md) · *ft*
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](0f3ee01b-b170-4379-978c-b011f25caafd.md) · *ft*
+- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](15907669-78b8-4beb-b43a-f6289801f1b3.md) · *ft*
+- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](1812bf72-f8f4-4880-af88-f3c0ff1306de.md) · *ft*
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](217aaaa5-010e-41bf-a7d0-c7259d084846.md) · *ft*
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](253d5f39-8ba7-479d-9ed3-281fde864a5b.md) · *ft*
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](2ecc94a5-a5fd-415c-8753-0cafeff6acbc.md) · *ft*
@@ -38,17 +55,27 @@
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](54624667-27eb-4bb3-9c16-9dd466bb61c4.md) · *ft*
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](7ffd4c16-1dfd-47ea-b66d-95c5e84062f1.md) · *ft*
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](8636c2a9-6304-4ea9-bec1-ee98f1d7c4ab.md) · *ft*
+- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](89213e36-a27b-4767-a4de-49f405fb418c.md) · *ft*
+- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](8d9c3a07-832a-4ebc-a48b-c944d1bdc93e.md) · *ft*
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](935ea892-2fdc-4b9d-ae4b-ea80788b42e5.md) · *ft*
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](9716a1e9-9228-4088-87a9-43cf1e0afec8.md) · *ft*
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](9bd732ce-9388-4683-9b2e-13c683e900c8.md) · *ft*
+- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](a5abc683-eda4-4105-9394-ea5f9c5ddbcb.md) · *ft*
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](b8cd6a63-7027-4445-a65f-c6baa309cc96.md) · *ft*
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](b95f03ef-f7cb-4392-a6a5-e37027a631ea.md) · *ft*
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](c6718a0b-8e3f-49a7-9aeb-2049aec7bdb4.md) · *ft*
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](ceb2b3c9-50f0-41ad-a312-d8e103e4acbe.md) · *ft*
+- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](eb9f3539-a9d2-41c7-b747-44bacfd3f11c.md) · *ft*
+- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](ec7ffbe0-9dd5-41b5-9d87-05e8f82296f2.md) · *ft*
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](ef8a1d1b-5f88-48d5-9e9d-d50956bc54bc.md) · *ft*
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](fdf5e918-25ed-4cad-8440-06d05e82d0d8.md) · *ft*
+- [Letter: An anti-corruption court cannot just serve the west](26961c50-91e6-4bdc-8f11-36b261fe230d.md) · *ft*
+- [FT Crossword: Number 17,531](4069588e-1a1b-4744-a312-92a66d6acd48.md) · *ft*
 - [Letter: Parochialism of politicians — yes, in Germany too](81ddf9df-6b66-40d8-8a07-84d8fafa4918.md) · *ft*
+- [Letter: The ‘myth’ of America’s deindustrialisation](ddb4f34a-52ba-4126-8e93-02426adf0129.md) · *ft*
+- [Letter: Sunak’s climate retreat has rightly been condemned](0ed7c16a-c6cc-4489-a26a-b64cbba7a8eb.md) · *ft*
 - [British Business Bank makes £135mn loss as tech valuations drop](d6b209f1-4a73-4a06-b2e7-f08593e371af.md) · *ft*
 - [Letter: HS2 is a solution in search of a problem](1c1d219d-2766-42e8-bcdd-d84d631d18b8.md) · *ft*
 - [Letter: Interpreting the Fed chair’s celestial navigation quip](545f23da-0105-4a33-9180-8cf20acf832a.md) · *ft*
+- [Letter: The EU is ‘partly’ responsible for Libya’s plight](3ad9eb61-7201-4bb3-8135-9009c506c840.md) · *ft*
 - [Correction: battle tank system](9d2230a8-7ba4-46c1-8cec-38204c76789f.md) · *ft*

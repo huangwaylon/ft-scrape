@@ -1,6 +1,67 @@
 # 2023-10-18
 
-2 articles · [October 2023](../README.md)
+63 articles · [October 2023](../README.md)
 
+- [What’s the point of meetings?](e97a13bb-c542-4a57-9282-62b043b6d5ee.md) · *ft*
+- [Hydrogen for UK home heating should be ruled out, says infrastructure adviser](caa5945b-5176-43f1-a538-820bb658b650.md) · *ft*
+- [Even the periodic table must bow to the reality of war](6b6b0afc-39b2-4955-af5a-d0ea6b4d8306.md) · *ft*
+- [‘Crack down on Binance’: Sam Bankman-Fried trial illuminates crypto rivalry](0350c0b7-f720-4a23-ad33-d8ef619cce95.md) · *markets*
+- [How will Egypt handle Gaza?](45fb0e62-bfee-42c7-a672-bc2802104212.md) · *ft*
+- [Flares are back, but I won’t be wearing them](6ab81ec1-2bef-40ca-b9e7-a253d61c3815.md) · *ft*
+- [ETFs viewed as large opportunity by 74% of US asset managers, poll says](755f4538-3400-47a3-9ba9-9cb062ff8810.md) · *markets*
+- [Less is more when it comes to strategic asset allocation](9135e43e-25c2-4ba5-9f77-6c25e29f743d.md) · *markets* (equities)
+- [Filmmaker Errol Morris on interviewing le Carré and Rumsfeld — but why he won’t touch Trump](8a048174-e10a-40c7-af6e-22db4f38b72d.md) · *ft*
+- [Robotics offers route for US manufacturing renaissance](1e28a54e-1b68-4638-9964-45d797f51468.md) · *technology*
+- [Rishi Sunak’s hopes of securing India trade deal this month appear to have faded](04f8804c-df94-4d09-97a2-b5db725b81fb.md) · *ft*
+- [Why the EU needs a common position on the Israel-Hamas war](b40dd311-4c23-4bc6-9b37-384023cdf07e.md) · *ft*
+- [Social platform X tests $1-a-year subscription model for new users](efa544e1-5b97-4011-b7c2-b75b7de9886b.md) · *technology*
+- [Five Eyes spy chiefs warn Silicon Valley over Chinese threat](0a37da0a-ad06-43d0-b069-bfafa0ff35a4.md) · *technology*
+- [UK inflation holds steady at 6.7% in September](5ecec5e2-6928-4fca-af19-51aea2ea443d.md) · *ft*
+- [Day 12 of Israel conflict as it happened: White House says Israel is ‘not responsible’ for Gaza hospital explosion](057292d2-419e-4ba1-a845-e4f4bdab7919.md) · *ft*
+- [Day 12 of Israel conflict as it happened: White House says Israel is ‘not responsible’ for Gaza hospital explosion](2b0f49e6-5284-44f7-8b0b-7d2e402aece7.md) · *ft*
+- [Day 12 of Israel conflict as it happened: White House says Israel is ‘not responsible’ for Gaza hospital explosion](7dca3684-c3bc-43b2-baab-036481a84476.md) · *ft*
+- [Day 12 of Israel conflict as it happened: White House says Israel is ‘not responsible’ for Gaza hospital explosion](ab2e4d6c-bcb8-417a-9925-1e18f6e486b8.md) · *ft*
+- [Day 12 of Israel conflict as it happened: White House says Israel is ‘not responsible’ for Gaza hospital explosion](e346b247-95c6-4fca-ab0f-cba99ec976f6.md) · *ft*
+- [Day 12 of Israel conflict as it happened: White House says Israel is ‘not responsible’ for Gaza hospital explosion](f4e4905a-1d84-46e4-babf-cf662c9a75fe.md) · *ft*
+- [Day 12 of Israel conflict as it happened: White House says Israel is ‘not responsible’ for Gaza hospital explosion](fbae99cd-d56e-4c2c-a4b7-9d02be0e48e9.md) · *ft*
+- [Bain Capital’s ambitions to create US-Japan chip champion in jeopardy](dd848487-4153-4e86-be5a-22332d247d60.md) · *markets* (technology)
+- [Lloyd’s finds major hack of a payments system could cost $3.5tn](f4f09c0d-19aa-41c4-ac72-5f3395118960.md) · *technology*
+- [Meatballs and okra in tomato sauce — a Honey & Co recipe](616ed8aa-0fdb-4099-b691-15b0523ab5f7.md) · *ft*
+- [AI chip start-ups: Nvidia is proving a difficult stone to dislodge](9a06ddb4-b5c0-406c-b397-5684ba999c4d.md) · *lex* (technology)
+- [BT to start selling fridges and coffee machines](b503c298-65db-4fd0-9244-d8eaa2a48167.md) · *technology*
+- [Cancelled: can liberal democracy survive the culture wars?](edafd949-ad32-41a3-a263-d789d0dce0f1.md) · *ft*
 - [The Lex Newsletter: China weighs up fast-food stocks vs pharma stocks](970c9819-9387-455d-a410-182c77b3bb50.md) · *equities*
+- [Adidas makes tracks in its post-Kanye recovery](50a77b63-28e0-4b0f-9fdc-58a3bd784063.md) · *ft*
+- [GMO seeds: Beijing’s approval sprouts new chapter for suppliers](01965c48-34cf-4634-b256-fdeb6b7e42a1.md) · *markets* (lex)
+- [US fintech Plaid hires first chief financial officer on road to potential IPO](e818d6aa-9a32-4874-8906-2388058843aa.md) · *markets* (technology)
 - [Cipriani: balancing a cocktail tray of exclusivity and growth](d5ce1440-a8d0-4539-9dd6-9d99d5ab0357.md) · *lex*
+- [Jim Jordan loses second vote for US House Speaker](03cd7560-f918-449a-beb8-209c24b2a71c.md) · *ft*
+- [British Museum to digitise records after theft of treasures](1924b364-cbc3-4fa5-a02c-ae51499ecd4a.md) · *ft*
+- [What will the London of the future look like?](90fb92f5-2cc9-4bcc-ba6a-202f8e68fde4.md) · *ft*
+- [Pension funds resist UK government push to invest £50bn in growth projects](c853d587-ac35-4766-a377-bef2831b5f97.md) · *markets*
+- [Premier League to test broadcaster appetite for football rights](f1e471e9-895c-44c9-9c67-cd6677fa4da3.md) · *ft*
+- [Gaza exposes deep challenges for hollowed-out Palestinian Authority](0d9ac915-f07f-4d7d-8c2d-cc08712685ec.md) · *ft*
+- [Tesla profits fall after price cuts and plant shutdowns](f1727de5-b3b0-439d-953f-c86d151b78af.md) · *ft*
+- [Universal Music sues Anthropic over AI-generated lyrics](0965d962-5c54-4fdc-aef8-18e4ef3b9df5.md) · *technology*
+- [Netflix shares jump after password crackdown boosts subscriptions](7844d60e-bdbb-4279-803f-ead6b0d4a753.md) · *technology*
+- [Letter: Flight rationing model for creative and fun travel!](20207e6e-2b3f-46c3-9c30-73b4dc256a00.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](02df5254-455a-47d6-a653-5e4ba54c8834.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](06069db9-2fa2-4c89-890a-89025fe68457.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](0ce64618-8ace-44ff-9c7c-803ea76cb8ac.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](1d5e348f-dbbf-4b73-bfc2-afcc8bfb3123.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](3467bb9d-b012-420e-b628-1ee3e3e18ffb.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](50bc6c09-f8b4-4261-ba05-c8cfa25371b1.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](67f2359e-2cbe-438a-a0f2-a8ab8396eed5.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](7a20da60-8a20-4308-bc91-26e8b7d58d21.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](84a79437-4709-4ba5-a5ef-f44f4f882a01.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](8b2305f4-d858-4918-be9c-5e0c0c30a765.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](a148f0ad-62f8-4d21-9684-76e7b584eaab.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](a8b3b277-c2e3-4818-b59b-1a031f133c35.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](cdc3320e-7d46-4674-bdd7-37732498159f.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](d4e8537a-fa6f-4e94-933e-2be645cd5f8f.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](d7c790b4-c70f-47e9-8071-a81a99065e3a.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](eb8cf500-0ad6-45a2-b149-6b78008fc2be.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](f042a044-026d-4cae-be54-6f63cd7f6763.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](f8aadb9d-1fa8-484e-8673-27697839c4cd.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](fde8a1b6-c6ae-44ba-8879-2dd40a88c0ca.md) · *ft*
+- [Letter: The missing piece in story of Caesar and the pirates](1aa695a3-94ac-406e-bdf5-fa39727e273b.md) · *ft*

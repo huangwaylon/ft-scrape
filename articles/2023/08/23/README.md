@@ -1,6 +1,6 @@
 # 2023-08-23
 
-146 articles · [August 2023](../README.md)
+149 articles · [August 2023](../README.md)
 
 - [Donald Trump ducks out of televised Republican Party presidential debate](31e1fd4b-ee7d-46df-a809-25f36f4494da.md) · *ft*
 - [Brazil’s congress approves looser spending rules in boost for Lula](2927921f-92bc-4975-bdbf-afda3f778966.md) · *ft*
@@ -37,8 +37,10 @@
 - [FTAV’s further reading](bf1d07ca-a3ac-4b49-bb69-04775504f581.md) · *alphaville*
 - [Unions’ warning to Wall Street](e156e04c-114c-4591-b728-7b9ef9e97a21.md) · *unhedged* (markets)
 - [Well I would ask 500 times](7f5ad5fc-527b-4d27-9e4b-676e81671f32.md) · *alphaville*
+- [Indian spacecraft makes historic landing at Moon’s South Pole](5e902150-7c28-4ab3-b6de-8a8191a6d147.md) · *ft*
 - [Sense of brighter outlook raises pressure for pre-election tax cuts](3036a7b7-d6b5-4335-ac94-dad8ecda7e92.md) · *ft*
 - [UK economic activity slides as interest rate rises hit demand](c39c0929-c6e6-4019-aab9-16e4d26125ca.md) · *ft*
+- [Why SoftBank hired an army of Arm underwriters](57d66990-5cac-40af-8cd1-0202b639777e.md) · *alphaville* (markets)
 - [US stocks rise and bond yields fall ahead of Jackson Hole conference](bc090fc2-d433-4c8b-a440-cca29f6f9c73.md) · *equities*
 - [Ofgem fines Morgan Stanley £5.4mn for WhatsApp violations](dc2d3440-4b06-4ae0-be39-bfeeb7836eb1.md) · *markets*
 - [Russia fires ‘General Armageddon’ in Wagner crackdown](6c38ad79-a1f0-4a8a-aeff-b7c796427006.md) · *ft*
@@ -85,6 +87,7 @@
 - [Foot Locker cuts outlook with warning on consumer spending and theft](316005a1-1796-43f2-9573-16a2cf478689.md) · *ft*
 - [Mallinckrodt: legal rejig may slash $1.1bn from opioid victims’ trust](2e562bd0-5365-42c8-9fb2-fe6d5a803b19.md) · *lex*
 - [On China’s property mess and its banks’ ‘impossible trinity’](f4382d3a-b423-4151-a204-8789960ff42a.md) · *alphaville*
+- [SNP appoints former comms chief as chief executive](62285b80-9ee5-40cc-adfd-8243cd668cea.md) · *ft*
 - [Republican candidates split over Donald Trump, abortion and Ukraine at debate](3a58cc7a-879a-4f50-9192-6bd81d83aa0e.md) · *ft*
 - [Wilko administrators warn of ‘likely’ job losses and store closures](43eddf02-613d-418e-ac8f-a07c87ef9ba4.md) · *ft*
 - [Rudy Giuliani surrenders to Georgia authorities in 2020 election case](73fcd7c6-2914-4c45-9f5d-4bc0d255f9b7.md) · *ft*

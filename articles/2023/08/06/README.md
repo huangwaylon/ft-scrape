@@ -1,6 +1,6 @@
 # 2023-08-06
 
-67 articles · [August 2023](../README.md)
+75 articles · [August 2023](../README.md)
 
 - [South Korean politician urges US to abandon China chip strategy](26770ab3-f71c-4f39-8569-273a12ffb7b0.md) · *technology*
 - [Chinese economists told not to be negative as rebound falters](b2e0ad77-3521-4da9-8120-1f0c1fdd98f8.md) · *ft*
@@ -10,18 +10,24 @@
 - [Four fantasy escapes in the UK](92a263bd-38b8-416f-81a8-b5e03ba91c4e.md) · *ft*
 - [Asian energy groups flock to London to set up LNG trading desks](f6019746-e7df-40da-ad88-53eff8d531c4.md) · *markets*
 - [Dubai property developer Damac to buy London office space for first time](cd7de228-3370-468f-8159-1e3f5348dd9a.md) · *ft*
+- [Miner Rio Tinto to test ‘new frontiers’ as copper age dawns](91c1ae9e-8150-4201-9952-f02efbd60693.md) · *markets*
+- [Japan’s elderly need protection from scammers — but not like this](ac676db7-af06-4d6a-a924-3a08d80b7d4d.md) · *ft*
 - [‘Arbitrary’ cladding rules leave residents in England’s low-rises with big bills](aa383900-a298-43b2-aaee-7fbec84dd2a2.md) · *ft*
 - [Human Rights Watch’s Tirana Hassan: ‘I had seen too many of my colleagues turn to alcohol’](3fe45ba2-c084-4231-b2ad-d8ff3e413439.md) · *ft*
 - [$700mn superyacht tied to Putin is being refitted while impounded](8b2061da-cbb7-43b9-87f5-64ef97c3e35c.md) · *ft*
+- [The ‘monumental consequences’ of Ukraine joining the EU](744078f2-0895-44d9-96f9-701c13403df0.md) · *ft*
 - [CEO height: the long and short of it](bb548d31-aa6b-4700-8c0c-3cc623b7376f.md) · *lex*
 - [Pakistan election set for delay as boundaries redrawn](0f302f03-aa82-44ea-a47a-6af016efffc9.md) · *ft*
 - [Philippines and US accuse China of illegally targeting supply ships](ade62991-09f9-492a-9b2c-778ca131e21b.md) · *ft*
 - [It is time to fix Britain’s broken tax system](ecaab228-0fe5-480c-a96c-648a3ee82459.md) · *ft-view*
 - [Argentina’s far-right libertarian wants tougher austerity to rebuild troubled economy](782197c9-35dd-42e4-96f3-910cf60e9ecf.md) · *ft*
+- [What Britain can learn from its polluted waterways](a8d74f6e-0b3a-4e83-9608-c9d7d97b35ca.md) · *ft*
 - [‘That doesn’t fly around here’: Trump’s rage falls flat in Pennsylvania](6bf3b352-bf7e-45d3-8abd-f45046d15173.md) · *ft*
 - [Did US inflation accelerate last month?](f746fa6b-3a61-4776-bc09-2655e8c8cc9f.md) · *ft*
 - [Only a cheaper rupee can spur Indian growth](c3a28628-5b92-4db7-a8c2-0f41bea05969.md) · *markets*
+- [City of London calls on Bank of England to delay bank capital rules until mid-2025](753f8aa6-9d6f-4846-a908-47313af402db.md) · *markets*
 - [Gas mogul who redrew energy map clings to Aspen ranch after loans come due](973a1436-1ab3-4adf-91c9-446abcaa9324.md) · *markets*
+- [US scientists repeat fusion power breakthrough](a9815bca-1b9d-4ba0-8d01-96ede77ba06a.md) · *ft*
 - [Chic buys with fringe benefits](c9b014bc-920a-4feb-b0bb-ff07ed7c0b6d.md) · *ft*
 - [UK businesses urge Rishi Sunak to reverse rise in visa fee for skilled workers](6705995a-e067-4117-92f1-0e6f802ea70b.md) · *ft*
 - [UK government split over listing Iran’s Revolutionary Guards as terrorists](82664a7c-d269-499d-8308-a4d541442180.md) · *ft*
@@ -29,6 +35,8 @@
 - [Donald Trump’s alleged efforts to overturn 2020 election ‘aspirational’, lawyer says](b7603d07-61b1-4e64-8eb8-ff9a69a10a60.md) · *ft*
 - [Welcome to a world where AI can value your home](568acac7-9a5a-4238-a605-1994fd0df785.md) · *technology*
 - [US and China inflation data and UK GDP figures due](65124458-b1fa-4a89-bdb3-a9d86a1cf864.md) · *ft*
+- [Slovenia asks for support from EU and Nato after devastating floods](4416ec33-2829-4672-bcb0-cd660c139820.md) · *ft*
+- [Junta supporters rally in Niger as Ecowas deadline looms](18f59c14-adf2-4c73-bd42-75df44323930.md) · *ft*
 - [Florida triggers school confusion over limits on teaching sexuality](54a38115-1307-47f3-a692-cba3da9c6f93.md) · *ft*
 - [European companies suffer €100bn hit from Russia operations](c4ea72b4-4b02-4ee9-b34c-0fac4a4033f5.md) · *markets*
 - [UK employers and landlords face big jump in ‘illegal migrant’ fines](fd22fdbf-b996-4b67-8646-3fb4695c3cd6.md) · *ft*

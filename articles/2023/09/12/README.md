@@ -1,6 +1,6 @@
 # 2023-09-12
 
-133 articles · [September 2023](../README.md)
+145 articles · [September 2023](../README.md)
 
 - [Vaccines rolled out for new Covid variant](debe2ef4-0571-4154-b8a8-4707229e2eb8.md) · *ft*
 - [US moves ahead with Iran prisoner swap and release of $6bn of frozen oil revenues](ec46ce21-99c6-4547-b4aa-2fc4bd3a3f11.md) · *markets*
@@ -37,6 +37,7 @@
 - [China’s navy starts largest-ever exercises in Pacific Ocean](88e2eeab-e464-4ec3-a17f-5417150c5350.md) · *ft*
 - [Money Clinic live: How to get a pay rise](6ac0b2f5-9040-497c-88c1-f3ca857a154a.md) · *ft*
 - [FTX update, Alameda P&L edition](2a4c6f2f-efdd-4487-b334-18532d908aff.md) · *alphaville*
+- [Metro Bank admits capital relief delayed](a84626c2-d912-4d05-b071-c38fd5310326.md) · *markets*
 - [My perfect weekend in Paris: Le Collectionist’s Max Aniort](d094e0e8-799b-4639-acfd-b0cf5ec88109.md) · *ft*
 - [Hip hop hurray – a musical movement hits 50](327f0312-590a-4f96-b6c9-b83990e82e04.md) · *ft*
 - [US stocks fall as oil price hits highest level this year](583a5854-d07d-4fe5-b6af-db49faea20ef.md) · *markets* (equities)
@@ -79,6 +80,7 @@
 - [We need the G20 — but what is it for?](53256c79-5d17-48f0-b604-80c28a2c1a48.md) · *martin-wolf*
 - [Republican House Speaker launches Biden impeachment inquiry](4060098c-f8f5-499d-bf75-9cc3d841b7a9.md) · *ft*
 - [UBS kick-starts Credit Suisse exit from Canary Wharf](4cf715ec-8260-4b1b-9a1f-95b4e9256891.md) · *ft*
+- [Soviet invasion of central Europe was a ‘mistake’, says Vladimir Putin](768a25fe-b171-4d1c-8283-5e225ee8572b.md) · *ft*
 - [Wells Fargo: asset cap lift will give valuation boost](4e3e0c3b-97ac-49ff-84c2-8bfd9402246f.md) · *lex*
 - [BP chief Bernard Looney resigns over past relationships with colleagues](b7b634e6-9fad-4c18-a66c-8050f1ed3565.md) · *markets*
 - [The ECB’s rate rise dilemma](ffee6c02-3701-4aaa-a857-674a95afed96.md) · *ft-view*
@@ -92,6 +94,7 @@
 - [Business class: When will the UK reach peak Aldi and Lidl?](8bdc0153-42ad-4c53-8f82-7b7bd10f2a73.md) · *ft*
 - [Birkenstock unveils IPO plans in latest sign of listings revival](9feb5677-ccff-4d2b-99b4-424b51e68648.md) · *markets*
 - [Working It live: How to make a mid-life career change](d45e9e82-56e3-4a6d-b768-4f44e93449bd.md) · *ft*
+- [Working It live: How to make a mid-life career change](a362b745-d8c5-45ac-b10c-a60ed07c8c21.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](053c70e1-552a-4363-88de-53a4a9d067ce.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](0b09d176-9d46-4f76-b067-494b03a192dd.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](143bb653-51ad-4d78-a35e-58afaa12376a.md) · *ft*
@@ -105,8 +108,16 @@
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](47378117-041a-4ab7-83b6-12e4c957ac7b.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](4a2dc2df-3ef7-4ab9-81e6-f4e97b61e60f.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](4c2d6012-5210-48d4-b40a-01a041ba4116.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](4f0cea92-faa0-4cc4-be44-a6d8de5b3050.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](4f90f121-6837-4c5a-ae84-bf3b384af8e6.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](52050fe9-e9c5-470f-b582-018063cea0a8.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](5214b550-27ef-424e-837b-388dc519d017.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](525aef06-d2cb-4a7a-9523-98d9a3dcda1b.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](6ae6b5ee-5472-481e-ad4f-6306fc0c84f9.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](729c8a1f-f35d-495f-96e7-8f9cd1a85cdf.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](7972470d-b1ea-45e0-afe1-0c1dcadbc055.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](7d814afd-f08a-4a8d-aff9-3e6a353040c6.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](859fa495-70d9-4c62-bcc9-d35113dcf2cf.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](87ce851c-1b22-47e8-8f34-68748920035d.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](8d0c8c31-3bb3-4bc0-bae7-76bd2a0130fe.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](956272a6-98da-4d9b-923c-0ef25bfd280b.md) · *ft*
@@ -122,6 +133,7 @@
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](e4c0fbf3-b7ae-4617-ba85-869acbf21836.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](f6603dbc-44f4-4ae3-a3fe-8c81d01313fa.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](f8ce781e-06c2-4a67-afa0-fd0e7912ba6b.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](feecee9d-5f3a-43ac-a9e8-9e3e3de9b05f.md) · *ft*
 - [Letter: How triple lock presents a ‘prisoner’s dilemma’](814be0a6-4f33-4252-b800-19517353d248.md) · *ft*
 - [Letter: What can happen if you let your mouse wander](ff6d5c32-c09d-4af1-bc2c-b32442246dc7.md) · *ft*
 - [FT Crossword: Number 17,521](2a111288-a981-4877-8fd2-71bd84518b1d.md) · *ft*

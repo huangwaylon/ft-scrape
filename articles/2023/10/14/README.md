@@ -1,6 +1,6 @@
 # 2023-10-14
 
-28 articles · [October 2023](../README.md)
+31 articles · [October 2023](../README.md)
 
 - [TikTok courier slashes $1bn Hong Kong IPO target on weak investor demand](34ea5376-442c-48d1-9d34-7900269e9541.md) · *markets*
 - [Metro’s woes bare how current bank rules can distort competition](e29f4c22-57a3-48c7-826e-210bfabf4334.md) · *markets*
@@ -9,6 +9,8 @@
 - [James Lee Byars, Milan exhibition review — outsize ambitions in gold and glass](75fbcbdf-361a-4f2a-8f90-c7173df93f30.md) · *ft*
 - [Inside the wild world of superyacht toys](895733f5-eabf-485b-95de-09f8365e0cc7.md) · *ft*
 - [Rishi Sunak’s rail plan is policy as performance art](21613d66-3c60-41a6-a2d9-fb814e99286e.md) · *ft*
+- [Israel prepares for ‘significant’ ground operations as Gazans stream south](eb4717fc-432e-4251-b778-7a365f8de825.md) · *ft*
+- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](01b28e49-e747-4567-afdb-4976cb2789ca.md) · *ft*
 - [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](07e5195e-a48b-4634-8ce3-2f1276ab600c.md) · *ft*
 - [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](20030cd6-9412-42aa-a873-d493b26daf3b.md) · *ft*
 - [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](38068d15-91c3-45b2-b2c0-49dbf956c6c6.md) · *ft*
@@ -28,5 +30,6 @@
 - [HTSI editor’s letter: the autumn 2023 interior design trends to know](cab8b3dd-c2fb-4b25-9757-d76d63416194.md) · *ft*
 - [New Zealand swings to the right in post-Ardern era](38697bd7-b486-42ab-9135-e619db7f1cfe.md) · *ft*
 - [US banks ponder end to bumper profits from higher interest rates](3ad02951-1696-485a-a74a-5bfde03cba2a.md) · *ft*
+- [How Brad Smith used Microsoft’s $1bn law and lobbying machine to win Activision battle](07c507bd-2ce7-4345-85bd-0c27f408afbe.md) · *technology*
 - [City minister presses UK regulator to show restraint on new crypto advertising rules](85f67df2-dd8b-49b7-9768-b93f7187ff74.md) · *markets*
 - [Jim Ratcliffe closes in on deal for Manchester United stake](627ef0c1-f78c-4b70-ab88-de5273572d42.md) · *ft*

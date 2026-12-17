@@ -1,6 +1,6 @@
 # 2023-09-14
 
-142 articles · [September 2023](../README.md)
+162 articles · [September 2023](../README.md)
 
 - [Thai voters complain of betrayal after Thaksin Shinawatra’s return](516e2ba6-1b23-4c4c-bdb8-524c7074266e.md) · *ft*
 - [Harry Styles was right about oversized collars](a75f6953-8320-40bc-ad61-b5bdc7fbccb4.md) · *ft*
@@ -11,7 +11,9 @@
 - [The bull case for bonds](10deb3ad-d67c-42d4-8d4d-1b73eefa094c.md) · *markets*
 - [Rise in fungal infections illustrates risks of antimicrobial resistance](65c36ed2-0fac-479b-9bad-73c471d3929a.md) · *ft*
 - [El Niño and a hotter, wetter climate aid spread of disease](50413e7e-4757-4380-b925-1d64e28fffd4.md) · *ft*
+- [In charts: Threat from infectious diseases eases across the world](113293b1-ac81-4dce-979c-b1d6d3302a11.md) · *ft*
 - [SoftBank’s Son faces fresh scrutiny over his visionary status](0646a142-0605-480a-adcd-90592078d5a7.md) · *technology*
+- [Government inaction over tax umbrellas drives avoidance schemes, experts say](f374477b-9935-494a-9641-fba0e74abd52.md) · *ft*
 - [We need transformational change to be ready for the next pandemic](5f292064-8645-4462-8581-fe16f2a2e58b.md) · *ft*
 - [Bans on disposable vapes would be an ill wind for tobacco companies](de7c1e9b-def7-4f7c-b452-ff79a66bd265.md) · *ft*
 - [Starfield video game review — a cosmic mystery with an entire universe to explore](be781872-fc80-44e5-afc6-61040eace805.md) · *ft*
@@ -27,9 +29,12 @@
 - [Al Gore blasts fossil fuel industry’s ‘capture’ of UN climate agenda](65423811-7c7e-4ae5-876d-ffbed29cefcf.md) · *markets*
 - [The microbiome: a benign infection to help keep disease at bay](00619403-fd1a-483b-b67a-ac84112553b2.md) · *ft*
 - [Wait goes on for effective long Covid treatments](24865d7d-d18d-4978-9dec-3da56a559f4e.md) · *ft*
+- [Chinese banks shun Beijing’s flagship property bailout fund](34032c82-979a-4fa2-b53c-0fb0f0f93cdc.md) · *ft*
 - [Post-Brexit Britain](2f740a22-809f-46fa-8255-702c2e65c9a9.md) · *ft*
 - [UK start-up Wayve unveils self-driving system that explains its actions](a5a5f2ea-e95f-4358-9f80-d10c5ed90453.md) · *technology*
 - [SoftBank’s go-to banker makes it Raine](a84e0db2-7543-4e69-be55-b02aec5aec91.md) · *ft*
+- [The ‘Global South’ is a pernicious term that needs to be retired](7f2e0026-56be-4f3d-857c-2ae3a297daab.md) · *ft*
+- [Maersk forms green methanol start-up in decarbonisation push](1e156b80-571d-475f-a477-d611ef8b82d6.md) · *ft*
 - [Post-Brexit Britain](8da41441-e3e2-4cb9-9971-984f97c2cd2e.md) · *ft*
 - [CEO exit throws wrench into BP](883daaa7-4c03-4b6a-8fd3-322a05e3d93b.md) · *ft*
 - [Spain bangs the drum for EU investment in Latin America](4b862614-6d12-468b-9ee2-24c4ec2cb770.md) · *ft*
@@ -45,6 +50,7 @@
 - [Euro slips to six-month low after European Central Bank raises interest rates](db66a738-728e-42d3-8c6d-de648e077b5d.md) · *markets* (equities)
 - [Apple’s China headache and Alibaba’s surprise shake-up](1ff2c0c6-dbdc-4be3-a46b-4575d9db11f3.md) · *technology*
 - [The post-Sunak Tory party belongs to the right](50e5836c-a853-4ec7-bc9a-494159dd4680.md) · *ft*
+- [US and Bahrain sign security deal as Washington seeks fresh Gulf ties](0bae8183-2663-49a6-acb7-eee1fbd6baac.md) · *ft*
 - [Lidl reports annual loss in UK despite sales rise as cost of expansion bites](4e1526e3-abb5-46c6-a809-0a97992b47bd.md) · *ft*
 - [What you need to know today](bc1bdce9-f3c2-4e05-bf24-bdbdea090830.md) · *ft*
 - [Hipgnosis sells $465mn of music to strengthen financial position](15eee7cd-1e2c-473a-9edd-808a9257e58e.md) · *markets*
@@ -55,15 +61,20 @@
 - [(Mis)remembering Chile’s military coup](f16b3624-d811-4479-8e90-8cf6cad1334c.md) · *ft*
 - [Britain’s dawning self-awareness](b294d9e6-6bd5-44b3-a77f-e58d8779b2d2.md) · *ft*
 - [Balearic homebuyers opt for Menorca’s quieter vibe](45d0e256-4581-4d8c-9221-f87200ef83d4.md) · *ft*
+- [Designers keep it ‘real’ on the New York runways](3970e5ee-f5db-412a-849b-8506a4e92028.md) · *ft*
 - [Cutting UK inflation won’t ease Conservative plight](11b78c7b-fb62-40db-bd2a-918970584c04.md) · *ft*
 - [Joe Biden is stuck on the gasoline price elevator](544ed2fe-0757-4436-8b68-1503b73a32e9.md) · *markets*
+- [Share price and revenues can double this decade, new Lazard chief tells staff](49e60241-994b-4698-9c1b-ae426935c3da.md) · *ft*
 - [First ETF zero-day options ETF launches in the US](23220e62-cba3-45c3-836f-03b845f76ae6.md) · *markets* (equities)
+- [Private capital sector too complacent about risks, says global regulatory body](346ab921-2a51-4a74-9ab4-25dcc5d60c16.md) · *markets*
 - [An homage to my father, Serge Gainsbourg](a28a3a05-9753-4283-a12d-e2d9c237bc59.md) · *ft*
 - [Abcam founder to vote against proposed $5.7bn acquisition by US Danaher](20c5e913-4a55-41a4-8893-4e4867aa6232.md) · *ft*
 - [Waiting lists for routine hospital care in England hit record of 7.7mn](fd585336-15a0-46d6-9631-07319ee604fe.md) · *ft*
 - [Defence tech start-up Helsing raises funds at €1.5bn valuation from Saab](98611826-4677-4b49-b36f-d4ebd73b4b25.md) · *technology*
+- [Clean data must be as much of a right as clean water](dd4d11e4-282a-46f9-9234-963374165fe5.md) · *technology*
 - [ECB raises interest rates to all-time high](646d95e6-330f-4784-af76-3cf07f25c06f.md) · *ft*
 - [Vladimir Putin ‘gratefully’ accepts Kim Jong Un invitation to North Korea](4f730f46-9e32-4ca1-9527-6f8def6e4330.md) · *ft*
+- [Shipping industry: risk of war has yet to be fully priced in](3b1f7908-21bf-4c68-8832-8579b22447cc.md) · *lex*
 - [HS2 route north of Birmingham in doubt as Sunak and Hunt explore more cost-cuts](72b47640-04ab-4646-9316-dba772b67470.md) · *ft*
 - [Scotland registers slowest population growth rate in UK](fb7c3526-b002-470c-8b62-0f5b07298bfe.md) · *ft*
 - [A fire in South Africa symbolises an entire system gone up in flames](5b8609ad-5044-4046-97f8-eb579e805c74.md) · *ft*
@@ -74,9 +85,14 @@
 - [Western security depends on rebuilding Morocco](94622649-97f4-4be0-ac04-c32da2b843a2.md) · *ft*
 - [Mounting instability in Northern Ireland drives call for reform of Good Friday Agreement](4bb65017-7e5f-448f-ba92-28c12ca380f4.md) · *ft*
 - [MGM hack followed failed bid to rig slot machines, ‘Scattered Spider’ group claims](a25d2897-b0ce-4ba7-92ed-ff5df09d1b47.md) · *technology*
+- [Hipgnosis has sold some songs to itself, and that’s not even the odd bit](b9ce0d69-4245-470d-8adb-3827a5217de4.md) · *alphaville*
+- [FirstFT quiz: the week in news](907533fd-0c49-41f6-be21-44dc3c144311.md) · *ft*
+- [Fifteen years after Lehman, we still need to fix financial supervision](a043be68-ab6a-467c-af74-0aec1347ddd9.md) · *markets* (gillian-tett)
+- [Income gap between Londoners and rest of UK hits record high](d62650a8-fe5b-4883-8936-42407ba0ad14.md) · *ft*
 - [The EU and China clash on electric vehicles](69f41881-8b9d-4ffb-b160-cca6ea2fd813.md) · *ft-view*
 - [A Haunting in Venice film review — Kenneth Branagh brings horror to Agatha Christie](11b59eb9-cf4f-42b1-bfd8-a5836d0a7c26.md) · *ft*
 - [Brother film review — brave but frustrating tale from Toronto’s mean streets](5dc59a9a-b92d-4610-bbf7-9e38006965d4.md) · *ft*
+- [Labour must take bold strides to deepen UK’s ties with EU](84913a04-c066-4e1d-83ac-73ce8c1ee83a.md) · *ft*
 - [Fremont film review — Afghan immigrant story with a wry, absurdist eye](fff07758-d297-4334-9c73-7a2a3f01ae88.md) · *ft*
 - [The Nettle Dress film review — slow cinema examines craft and time](07db645f-6e6f-4ac8-a09c-24aed75f6837.md) · *ft*
 - [France’s Apple spat risks spreading to other EU members](677aa19c-dce8-4109-b9ce-350025c16c83.md) · *technology*
@@ -95,10 +111,14 @@
 - [Three IPOs test the market](74d8b9d5-79b7-4309-b34e-7409cc6f54b0.md) · *markets*
 - [Blame game breaks out over delays to reforms of England rental market](d7d5cfb2-d392-48a1-99ea-3567c8f5e552.md) · *ft*
 - [Three IPOs test the market](b67a1caf-1d99-4001-a9e9-1482f5556b6f.md) · *ft*
+- [‘Defending the portfolio’: buyout firms borrow to prop up holdings](be9e095f-71b8-402f-a404-1172d6df1fb7.md) · *markets*
 - [Chinese defence minister under investigation by Beijing, US believes](d0fa10c5-303c-4129-8283-a147639f70b3.md) · *ft*
 - [Correction: Big Read](4cac42fa-0e30-4e53-8060-ca51d6e297c2.md) · *ft*
+- [Correction: Sberbank](079c86d8-26cd-4ab1-840a-157c3b7a651c.md) · *ft*
 - [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](0131397a-3c95-4293-8b55-43af0a66f1af.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](0e750935-a25a-4a88-a70c-e309449cf51c.md) · *ft*
 - [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](10c4d46c-dc49-4f68-9e8b-a03787b27082.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](111455b0-a8ac-46c8-98f7-cda94bef13a1.md) · *ft*
 - [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](133ceae0-abb1-41fa-b7e4-dec3d1252106.md) · *ft*
 - [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](2bc04a5e-e290-4e7f-bba4-53a756f45716.md) · *ft*
 - [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](3b14d25e-b208-426b-bbe7-b59607735583.md) · *ft*

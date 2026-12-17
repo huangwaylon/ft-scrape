@@ -1,32 +1,50 @@
 # 2023-09-27
 
-86 articles · [September 2023](../README.md)
+128 articles · [September 2023](../README.md)
 
 - [Hollywood writers reach deal to end strike](43416f88-c508-4466-b7f9-c5263f99025a.md) · *ft*
+- [What ‘peak oil’ will mean for China](6acfcbb4-0a29-4f4a-bf13-d0242072fdae.md) · *markets*
+- [Why are so many people retraining as psychotherapists?](154ee839-6899-4318-bb87-b07a5ee0af31.md) · *ft*
 - [McKinsey pays out another $230mn to settle opioid cases](df746e59-352b-47a0-9090-913ac2707b84.md) · *ft*
 - [The FTC is primed for Amazon](e1ea1138-6e3d-4e97-88cc-ca1504b3529f.md) · *ft*
 - [Best Of: Why Apple can’t leave China](a6341113-93b4-406b-92dd-324551f05f89.md) · *ft*
+- [German far-right party surges on immigrant ‘dystopia’](842e4c43-8973-4e7d-86b8-34ff55cb4830.md) · *ft*
+- [Dyson and the divide over working from home](5b28ac2d-942f-45fb-8f0f-2a648d7fb9c6.md) · *ft*
 - [Chinese battery groups invest in Morocco to serve western markets](9539f746-82bf-49db-ae87-237196a60c88.md) · *ft*
 - [ESG ETFs fail to shine over past 10 years](68c033be-542a-4d2e-ba72-e043946002b6.md) · *markets* (equities)
 - [Turkey’s finance minister says ‘challenging’ conditions will take time to turn around](c69b7401-6d71-43da-843b-e3c8ad43a20c.md) · *ft*
 - [On the ranch with Ralph Lauren](235e962c-4c0c-4348-ae44-fdcf7fa04ea5.md) · *ft*
 - [Olympique Lyonnais seeks to raise €300mn and sell assets in turnaround push](23d10633-b66b-4ea1-8001-cae3b62f81f6.md) · *ft*
+- [Should I have a survey on a flat with a 10-year guarantee?](aeb40df1-dbd5-4eb0-bf0e-71c6682c0f84.md) · *ft*
+- [Farming subsidies trigger row over future of British countryside](93b5c4b5-a94f-4796-b5fb-6f56757828ff.md) · *ft*
+- [Amazon’s most prominent antitrust critic makes her case](a7abb7ff-a0dc-4532-ad3e-aada25cc86ff.md) · *technology*
+- [The FTC is primed for Amazon](76a060c6-45a8-40a9-8254-c4b8c8630d4b.md) · *ft*
+- [This stylist wants you to work with what you already have](ff19ef5a-5f51-4520-8eac-eb64bc9fc8d1.md) · *ft*
 - [Space needs a sustainable insurance industry](d93f6044-73fd-41fe-a2e5-a57becc26eea.md) · *ft*
 - [Wishful thinking — an Amy Hwang cartoon](56f1ff30-4499-4d5f-86e3-ba6859ad7eca.md) · *ft*
 - [Horizon 22 trumps the Shard to become London’s highest viewpoint (and it’s free)](ada9c3f0-a271-4a85-b02d-119c397238ce.md) · *ft*
 - [Nikki Haley seeks breakout moment in second Republican debate](33ff4916-6a04-44f2-a285-480ce8086d2e.md) · *ft*
+- [How to rally support for Ukraine on bond markets](5d9789cd-174a-4c6a-bd82-8c6a68d1421e.md) · *markets*
+- [Amazon: Lina Khan’s ultimate test](93e50882-7b69-4168-b538-2909fe85b065.md) · *ft*
 - [Dispatches from Ukraine that show the big picture](af51942b-5b60-4006-b699-bde70a16f343.md) · *ft*
 - [JPMorgan’s decision to settle over Epstein was a long time coming](c9a4d2ca-9313-463c-ae99-19d178316f2a.md) · *ft*
 - [Why Linda Yaccarino took on the wildest job in Silicon Valley](18508c6f-c5f7-4e40-ad6f-ad46476d17bf.md) · *technology*
 - [US small-cap stocks wilt in the heat of higher interest rates](9de514d5-678b-4b52-91e1-86fd53794d13.md) · *markets* (equities)
+- [PwC Australia’s culture attacked in tax leak scandal report](95ea1144-f792-491e-a20c-12af9d9417b6.md) · *ft*
+- [Scotland recycling failure doubles National Investment Bank losses](bf7ae3a6-630d-4fd8-875d-91b73d6c0cf1.md) · *ft*
 - [Russia is increasingly using China’s currency to evade sanctions](f1347042-cb5c-40d8-ac81-5bbc85542abd.md) · *markets*
+- [Amazon & the FTC](d8ca5cf8-ce9f-424a-b25e-d112396a5cfe.md) · *unhedged* (markets)
 - [‘I am Marmite’: Tory mayoral hopeful tries to win over Londoners](5c4f376b-036f-40dd-9f03-415a29bda79d.md) · *ft*
+- [UK regulators approve plans for new Rosebank North Sea oilfield](a38d62d9-2da0-4af5-8372-b3d63da7b004.md) · *markets*
 - [US car dealer AutoNation sets up bidding war for Pendragon](bc753aa3-426e-4f62-bcf8-52932f533663.md) · *ft*
 - [FTAV’s further reading](f69f9c9c-4325-472d-8723-e6d333684495.md) · *alphaville*
 - [Will Lib Dems capitalise on spotlight come election time?](6c60c545-2617-415e-9682-b9455aed0d86.md) · *ft*
 - [Crude climbs above $96 a barrel on US stockpiles concern](a789507e-c540-4082-a8f0-c172325aa251.md) · *markets* (equities)
 - [Jailed oligarch accuses TPG of colluding with Kremlin to seize $14bn assets](73f8e43e-ba11-4240-b803-a3c5113240e2.md) · *markets*
 - [Russian frozen assets ‘ought to’ be used to rebuild Ukraine, says US special envoy](ebf425de-87be-4612-8a94-a7a66fe8351a.md) · *ft*
+- [The Postcard: mysterious message from a wartime past](015cb39d-e5d9-4be7-b3dd-d79c1027cc5d.md) · *ft*
+- [Brazil minister says oil and green ambitions are not contradictory](f13aef43-ca58-49d6-b825-891e54670910.md) · *markets*
+- [Spatchcock barbecued peri-peri chicken — a Ravinder Bhogal recipe](0f29b6c2-d7e4-425a-9f67-e6763f016a0b.md) · *ft*
 - [Cahokia Jazz — Francis Spufford’s thrilling leap into alternative history](c7e77e90-c410-45d5-9a0f-5ed850d41302.md) · *ft*
 - [How salt interiors became flavour of the month](b310e58c-dea9-43e9-a110-840fcf7c5dff.md) · *ft*
 - [UK regulator to launch review of private market valuations](ee008ac7-2f0f-4b65-a016-0e2ec00e8c26.md) · *markets*
@@ -35,27 +53,43 @@
 - [The Lex Newsletter: finally, final salary pensions weaken their grip](272b9173-dac8-4ecb-9a55-319980903ae9.md) · *lex*
 - [France unveils modest spending cuts for next year](c1ba2877-c5cd-47d6-bf64-9fa4a7185435.md) · *ft*
 - [My experience with LTCM points to a key lesson for investors](7d19ee97-14d0-4074-8ac6-d02eff998664.md) · *markets*
+- [Morrisons boss to be succeeded by former Carrefour chief](58044bac-6ac7-4cbf-9d27-c929c0a9d0a3.md) · *ft*
 - [GB News suspends Dan Wootton after Laurence Fox comments](5268a79b-464d-4846-84cf-6262d09a767a.md) · *ft*
 - [Altice looks to borrow for first time since co-founder’s arrest](0eb0d7fb-ad6b-4975-8fb0-1146c6002559.md) · *ft*
 - [North Korea returns detained US soldier Travis King](406a115a-9e62-4eb9-8f23-55fa0caf4b78.md) · *ft*
+- [Electric cars: rapid growth in sales hastens end of the ICE age](577a1e73-763e-472c-820b-199c8e5192ff.md) · *lex*
 - [Hotter weather boosts growth prospects for English winemaker Chapel Down](b6de6b3e-354f-4e49-8b04-33503d5e77e2.md) · *ft*
 - [Azerbaijan arrests Russian-Armenian billionaire fleeing Nagorno-Karabakh](0b269d95-e784-40f6-86f1-611a53330af2.md) · *ft*
 - [Director of troubled charities bank to head UK deposit protection scheme](c6cbf305-5d98-407f-9eb5-7fcbef597362.md) · *markets*
+- [Sri Lanka fails to reach agreement to unlock next IMF bailout tranche](9eec3437-7ec8-4f15-bce8-aa17a0032c35.md) · *ft*
 - [BT/Drahi: financially feasible does not mean politically advisable](2e8968ee-6b71-4dfa-a375-a83581617dc3.md) · *lex*
 - [Disarray of EU migration policy squeezes the space for rational debate](94755c91-f16b-4f92-a5d5-bc2d7ffd97a5.md) · *ft*
 - [Rosebank: dower of Scotland gives Ithaca a sails boost](dfa61beb-40b6-4eb7-a860-ff687a66a1cb.md) · *lex*
+- [Five stars for Andrew Scott in a stunning solo Vanya — review](dc43351e-d299-44c9-9938-5ad469fdb045.md) · *ft*
 - [New homes are part of Camden Town’s revamp](224c11c4-4038-41d5-9438-aa5019f3a53b.md) · *ft*
 - [UK savers continue to raid pensions as inflation takes its toll](1b678734-cbc2-47ec-990c-d5fb88c6a143.md) · *ft*
 - [Raye, Royal Albert Hall review — a resounding victory](8a6d3097-b98b-4afa-9154-30c1ca359494.md) · *ft*
 - [Indonesian ban on social media transactions deals TikTok major blow](e34dc5d1-6317-45b6-ab6a-4a76b61a1fca.md) · *technology*
+- [How ‘boomerang’ staff can fix your talent shortage 🪃](0d535c84-f47d-4a6c-a5c9-0460a373a973.md) · *ft*
+- [M&A/IPOs: lies, damn lies and private asset valuations](9fa12746-f50b-4bf6-9e96-519d1a73a5cb.md) · *markets* (equities, lex)
+- [Email is a tool that we just can’t quit](c1ba6b8d-eb85-4db8-9728-0cf4be1b65f2.md) · *technology*
 - [Portugal’s Gen-Z sues dozens of governments over climate change](4b75a0da-fe22-4b4f-954a-d9df73e32dcd.md) · *ft*
 - [Cryptocurrency exchange Binance to exit Russia](003180ec-01a5-4585-b1f3-44320fc89ddf.md) · *markets*
+- [A strategy for hard-pressed consultants](3fb52db0-15fe-491c-9bd8-b0132b686615.md) · *ft-view*
 - [Oilfield approval reignites debate over UK’s green transition](bce735c2-174a-43f4-aa4f-970ed095e5f6.md) · *markets*
 - [US real estate: Trump is not the only developer with hype expectations](53d57517-48a1-4453-93f1-1b4ac4a49f1c.md) · *lex*
+- [Glencore to stop funding New Caledonia nickel mine as Indonesian supply surges](ad1f0489-ad29-4e27-89b4-b5618581401a.md) · *markets*
+- [Francis Drake’s swashbuckling spirit lives on in Kyiv’s Black Sea battles](9c72135d-d12d-48f4-929d-716e37d7a1de.md) · *ft*
 - [Prescriptions surge for Novo Nordisk’s Ozempic and similar drugs](70462ca1-3c51-411c-9ff1-4656b75d1421.md) · *ft*
 - [UK wildlife continues long-term decline in diversity and abundance](890eaffa-d2be-44ee-b190-6984cf690b58.md) · *ft*
+- [Meta launches AI chatbots for Instagram, Facebook and WhatsApp](0e580626-2405-47c7-8c72-31d684b42773.md) · *technology*
+- [Fed’s ‘higher for longer’ message hits US stocks and bonds](42968686-926c-4a32-8868-494f891d0e26.md) · *markets*
+- [Italy raises budget deficit forecast amid mounting economic pressures](e2c0cf09-ad93-4aba-954d-e6e4971a59f1.md) · *ft*
+- [Labour says it will not strip private schools of charitable status](63e6a557-bf7b-4b31-8f37-c5e6bcf8e322.md) · *ft*
+- [Wells Fargo to pay $550mn for Neiman Marcus’s empty space at Hudson Yards](f516a70e-89d8-4b44-99e8-a59b6a4617ad.md) · *ft*
 - [FirstFT: Stocks and bonds on course for the worst month of 2023](c40863f5-ce0c-4106-9c23-c01c12b77e5b.md) · *ft*
 - [Correction: TSMC](31f41215-b8a7-46a3-b9c4-b9091913ba8d.md) · *ft*
+- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](06efc092-be59-4909-8958-cccf45fde798.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](16c14dee-3100-4b92-aef8-c7b168dbdc2f.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](24d2efa1-dc69-49cd-9e0c-55c42e74dc5a.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](25af5963-ef36-4e5d-999c-84651997cea5.md) · *ft*
@@ -66,21 +100,29 @@
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](64ff3ca2-b98c-400b-8966-64161af4b813.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](73f58ea6-a9f3-4695-8a7b-508bcbda1800.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](751ffcf3-3deb-4cb7-9ad3-06ab287f0b20.md) · *ft*
+- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](9153d235-b28c-43a7-9ffe-08d0c14546ce.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](95026aff-1b74-4a3c-b2b6-e5f99ddd204e.md) · *ft*
+- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](9c67f805-7873-4775-921f-09c33bff0ecc.md) · *ft*
+- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](9d05ff74-859c-4ac4-a692-19493ac71ece.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](9ed4f540-5356-4486-883e-b9dd981dd249.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](b683fa0d-7ca8-40c1-9216-9df7bb496350.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](ba78f8b2-6ae0-42ce-bc94-3505af970f7a.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](bb2edc02-3254-4efc-8ad3-81a4e5fe84c2.md) · *ft*
+- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](c31fede4-30ed-4fd8-8f2c-4b2606fdd286.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](cc70f576-f0a9-45db-931a-90dffbed3939.md) · *ft*
+- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](db6e003e-f785-447d-8783-0e5457e0d0f1.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](dd7fecbe-0958-45e8-b8d3-ee3ab2f3c620.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](df11d258-7324-48e7-9d9d-6e3d1eb6477b.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](e0891056-28e8-4c97-86cb-1f341c654332.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](e1520870-8c56-4466-8f1b-b1028dba48d6.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](e6ca6268-b1ec-4c36-98c1-a3ac58d488b3.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](ecd9a5cf-853d-42e8-90f1-2b0dd6bf9f32.md) · *ft*
+- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](f38e8840-aec6-483f-af8e-18925a9a5e42.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](f545e7c2-450c-4d02-a1a7-8d6e423f775e.md) · *ft*
 - [Letter: AI is another piece in the cyber attacker’s armoury](2f9079dc-8138-4553-9a69-3676d4791202.md) · *ft*
 - [Malaysia to double palm oil exports to China in effort to dodge EU restrictions](bb65d85b-a649-4fee-be1a-475c5ad9cce8.md) · *markets*
+- [Dealmaking languishes at decade low on private equity drought](5491578c-6f7f-4132-a103-740d6a11b234.md) · *markets*
+- [Spectator magazine reports fall in earnings ahead of auction](1d4ef122-1608-49b9-8aac-a7e525e0070a.md) · *ft*
 - [National Gas explores paying UK households to turn down heating](fb8a96d5-a66d-43a0-bc24-5ab1ed8962d3.md) · *ft*
 - [Liverpool has more stable jobs than other regions, research says](31c77c99-da00-405e-8306-3af3a7c17f51.md) · *ft*
 - [UK home sellers increase discounts to secure deals, Zoopla data shows](908b2173-f10f-4232-9338-e634b81e9736.md) · *ft*

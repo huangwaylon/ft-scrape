@@ -1,6 +1,6 @@
 # 2023-08-20
 
-70 articles · [August 2023](../README.md)
+75 articles · [August 2023](../README.md)
 
 - [Japan’s high standards of service face ‘shrinkflation’](2eb9182d-088c-4f00-ab47-192ae996602b.md) · *ft*
 - [India to expand digital payments with AI-powered voice transactions](a9a11275-a0f5-4f40-99e2-4c532afd77d4.md) · *markets* (technology)
@@ -15,6 +15,7 @@
 - [Italian rail group aims to launch high-speed links between European cities](7ccb3037-64f8-45f1-9368-cdc09bd33362.md) · *ft*
 - [‘The magician’: Riad Salameh and the plundering of Lebanon](8a5a27b9-2f08-415f-b1a3-4d9850fd7575.md) · *ft*
 - [US grows doubtful Ukraine counteroffensive can quickly succeed](4d40482a-f8c4-42b8-af60-2374f93070ca.md) · *ft*
+- [Ecuadoreans head to polls in election marked by violence](9119dd13-b4a7-499b-8677-2ff909838e2c.md) · *ft*
 - [Ivy League grads: the myth that ‘lax bros’ score big on Wall Street](9d5f8ef8-d785-440d-862a-0eb4c1f7a901.md) · *lex*
 - [An open and shut case: door handles](e517ae35-121b-49d2-8f8d-a42c9df33eff.md) · *ft*
 - [Britain needs a modern system of motoring taxes](312eab5f-be21-4a5b-a728-f37ec8d63326.md) · *ft-view*
@@ -29,6 +30,7 @@
 - [German minister proposes tougher rules on Chinese foreign direct investment](1f37a5f2-0aac-4940-8071-963e967496e4.md) · *ft*
 - [Russia files lawsuit against billionaire oligarch Andrey Melnichenko](185032e0-10aa-47ac-a95d-ba71d0e11331.md) · *ft*
 - [Pursuit of a modern-day US steel industry leader will test Biden’s trustbusters](c67c8045-9377-44b5-bf23-82e888c311f9.md) · *ft*
+- [Republican debate and a high-impact space race](93edcb9f-8eb7-4150-9620-add007a8a449.md) · *ft*
 - [Aviva chief calls for extension of cap on fire-safety costs to England’s low-rises](63fdd283-449d-4096-a376-cfbdfc940664.md) · *ft*
 - [Netherlands and Denmark confirm plans to provide Kyiv with first F-16s](7c8c3949-4013-4268-acfd-812c2b4e98e3.md) · *ft*
 - [China urges Brics to become geopolitical rival to G7](40f7cd4d-66f2-4e4d-876d-a0c7aa7097e1.md) · *ft*
@@ -44,6 +46,7 @@
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](3535e611-c240-42c1-ade0-04d5aae03967.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](3c459fa6-dfdd-40f7-ab3e-47d8a6838cbf.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](43b3ed28-61c3-44b0-a8cb-85219eba7846.md) · *ft*
+- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](453ce6fb-4a3e-49eb-904d-86499cf43e8f.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](5008843e-9208-4acc-9863-071eaa5f1d63.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](72586184-ed4d-4bf0-a4ee-2f56fb5daef7.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](7d48ce1a-4dee-4fdf-afa3-46aa9e84d8e5.md) · *ft*
@@ -67,8 +70,10 @@
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](eef0c769-f8d5-411c-8585-15e72a590534.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](f1bd294d-e7ec-468f-a2cd-19fb9c479309.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](f2ca9d66-63f3-4af0-b927-41910dca9cb5.md) · *ft*
+- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](fff6f398-ddf1-4a64-b80c-766066e29acd.md) · *ft*
 - [Letter: An old trick — but you can always use the phone](5491b224-80d8-49f8-ad26-7627d3d3484b.md) · *ft*
 - [Letter: It’s no surprise that ESG investment ratings unravel](e6338989-7295-4c9e-b08f-99ed19145004.md) · *ft*
 - [Letter: One advantage of gender labels on sports stories](f8bce685-bf6b-452b-be9f-9217f662d979.md) · *ft*
+- [FT Crossword: Number 17,500](128a9191-ea5c-4b55-b5ac-f7f3000010a4.md) · *ft*
 - [Letter: Van-Tam move should be welcomed, not criticised](ad704f81-197e-47c3-bf49-54c4a60afb9c.md) · *ft*
 - [Asking prices for UK homes suffer sharpest August drop since 2018](50ae6ad0-d8ac-4dbc-93f5-64703ad7471c.md) · *ft*

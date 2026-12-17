@@ -1,6 +1,6 @@
 # 2023-09-18
 
-154 articles · [September 2023](../README.md)
+171 articles · [September 2023](../README.md)
 
 - [Letter: Don’t dismiss biofuels in transition to electric cars](e18ea655-17bf-457c-9f16-06acf162caf8.md) · *ft*
 - [Letter: A cowardly escape that recalls ‘flight to Varennes’](7559abe7-aae8-43a2-a590-415987049092.md) · *ft*
@@ -28,11 +28,14 @@
 - [Billions of dollars in western profits trapped in Russia](fb0ab6e1-ab45-438e-b9a1-1bc352645647.md) · *ft*
 - [Rival banks unite to take on Big Tech](d6322590-0520-459b-93d8-1387f4c0f147.md) · *markets* (technology)
 - [India points the way to digital access across Africa](3c1504ef-96f7-4656-a5cf-d474123dc31e.md) · *markets* (technology)
+- [Chris Packham: Is It Time to Break the Law? review — debating desperate measures to raise the climate alarm](fc18bfc4-d7c9-47dc-99eb-6547a613fb5f.md) · *ft*
 - [Higher interest rates signal end of one-stop shop banks](1ad35d7d-041a-464c-adb5-cf19fe60a2c8.md) · *ft*
+- [A historic auto workers strike](86bd998f-421d-442f-9cda-22872f820710.md) · *ft*
 - [We’re back to a Big Six energy market. So now what?](85fa30b4-db95-4344-8a9a-677e456423c8.md) · *ft*
 - [Germany pushes to exempt SMEs from green reporting rules](4c533c07-a5ae-402d-8c1d-80c2ea416970.md) · *ft*
 - [NatWest to examine Irish unit over small business loans](fe69e324-4118-4e86-bf6d-181bda0e1cb7.md) · *markets*
 - [Heated debate — notable new books on climate and the environment](a4bf54d5-738a-436e-a71f-8446fe8ef2d9.md) · *ft*
+- [UBS sounds out investors over first AT1 sale since Credit Suisse rescue](c356ac07-86ba-4c0b-b73b-24fd5b7b33af.md) · *markets*
 - [Kering bets on Gucci shake-up to revive fortunes](a578066a-1547-4c30-9ef1-aaaf510d9264.md) · *ft*
 - [The Biden administration takes on the US drugs industry](7e45d513-017f-4e68-9b23-68b974a21f1c.md) · *ft*
 - [Bank of England refines its new competitiveness mandate](d618e1b5-85bd-4313-a4a0-8c350ed6c36d.md) · *markets*
@@ -44,11 +47,14 @@
 - [Russian rock star Boris Grebenshikov: ‘Millions are afraid to think, afraid to speak out’](ef51acbd-cbbc-45eb-80b6-f5794d7486be.md) · *ft*
 - [NHS managers need better regulation, not just more of it](e56f6eff-ef47-4eb4-8f17-b48b5ff3e4c8.md) · *ft*
 - [UK digital marketing firm Brainlabs to go head to head with larger rivals after fundraising](740d044c-b289-4828-967a-f10527229009.md) · *technology*
+- [The stakes of the US autoworker strike could not be higher](bda59c3b-3038-450d-a0e1-46cd2654a555.md) · *ft*
+- [A historic autoworkers strike](95415712-68b7-43a2-9951-19324fe16e37.md) · *ft*
 - [FTAV’s further reading](a2376030-69a9-4f48-bcdd-2890701f172e.md) · *alphaville*
 - [Private equity is in for rampant consolidation](3956a9f1-12ec-4970-a766-da26f5c95281.md) · *ft*
 - [The holy quest to agree on the EU’s new fiscal rules](338682f5-9b38-469b-9fff-ccc966f8f021.md) · *ft*
 - [Buybacks’ moment of truth](56695b96-edde-4117-83fd-a441e7aa7ee1.md) · *unhedged* (markets, equities)
 - [Three US growth ‘potholes’](9eb41321-9d3b-4765-87b8-b4dc1774b60b.md) · *alphaville*
+- [Iran releases prisoners in swap deal with US](ed47bab4-f154-46e9-9ed8-9880dbcb9abb.md) · *ft*
 - [US stocks edge up as oil rises and traders await central bank meetings](74508df9-9c18-4cca-af30-929af136a42c.md) · *markets* (equities)
 - [UK insurer Phoenix hails boost to retirement sector from high inflation](42372610-51e5-480e-90de-824411f5621e.md) · *ft*
 - [Labour’s fudging on HS2 tells us a lot about its election priorities](4d85068e-646d-43cf-8831-8aa6d1382614.md) · *martin-wolf*
@@ -61,6 +67,7 @@
 - [Power dining: the restaurants where deals are made in Milan](badd3a48-e9c5-45d6-8655-c3a1d83772b5.md) · *ft*
 - [Can the SDG goals still be saved?](32c5ff2c-cf76-48f1-9fd6-8b9e1ee82eb5.md) · *gillian-tett*
 - [China lifts temporary curbs on gold imports as renminbi recovers](b8406698-b98f-444b-b1a7-03c29f6f5779.md) · *markets*
+- [How to get started in competitive chess](c85cf40f-19de-4857-bb41-5ce51b9c25ca.md) · *ft*
 - [And the winner is . . .](2d3d0b04-e013-496c-9cac-cc348d14067a.md) · *alphaville*
 - [The real reasons for the west’s protectionism](0f37f540-b87b-4e95-9249-162d3fd54a1b.md) · *ft*
 - [Hedge fund bets could spark turmoil in US Treasuries, BIS warns](b51edf3e-3d2b-4963-9ae7-92bc69992e24.md) · *markets*
@@ -76,18 +83,23 @@
 - [Cristiano Ronaldo flies in to offer Iranians rare glimpse of football’s elite](4c246108-568f-4749-90a4-a6e447827007.md) · *ft*
 - [The future of Silicon Valley](8fc417de-6f55-4f14-be6c-025780375371.md) · *technology*
 - [Germany leads EU condemnation of Ukraine trade curbs](95065470-287c-47f5-aa57-3b6b93e6966c.md) · *ft*
+- [Fernando Haddad: Brazil’s plans to transform our green economy](fda15a48-b6ab-44fe-9bc0-1127feedaa80.md) · *ft*
 - [Sugababes push the nostalgia button at London’s O2 Arena — review](c7ccb0d9-9762-42b2-bc62-6063eb5b8c0f.md) · *ft*
 - [Tactics are shifting in the war on drugs](2dd8dfc0-64e2-4240-9126-0368c893a9e7.md) · *ft*
 - [S4 Capital: Sorrell’s tech fervour has its limits](26df567e-60ef-4426-8031-a1f2d00302bd.md) · *lex*
 - [Autocracy not reform remains Erdoğan’s recipe for Turkey](254dd275-666e-43f7-8fa0-181b0b2fd4b5.md) · *ft*
+- [Condé Nast picks Chioma Nnadi as new head of British Vogue](c7098f65-2069-4d90-b52f-cc62c4517f11.md) · *ft*
 - [Hungary raises fresh objections to Sweden’s Nato bid](ebb5522a-17a6-4e14-83ac-b913ad81214d.md) · *ft*
 - [UBS/AT1s: erasing the past will come at a price](f3dc5765-4f39-4200-9148-eb57e2a683d3.md) · *markets* (lex)
 - [Five stars for Das Floß der Medusa, Berlin — Henze’s oratorio staged with breathtaking skill](11c681cd-e3ac-4317-bd7f-e4485167583c.md) · *ft*
 - [Is L Cornelissen & Son the best art supply shop in the world?](0d4a2a73-e39f-42c9-9cf4-15b4c686b1b3.md) · *ft*
 - [German companies must cut exposure to China, warns Bundesbank](4b7ad09a-b05c-4651-b6ff-43a448a9bd76.md) · *ft*
 - [Israel files complaint after German ambassador attends judicial overhaul hearing](56186172-717b-4259-bec9-dd7211cb7943.md) · *ft*
+- [UK to appoint commissioners to run Birmingham city council](ce93b38d-7984-4d0f-af73-0ba9f5eae7a7.md) · *ft*
 - [Saudi Arabia’s energy minister says oil cuts not about ‘jacking up prices’](01208985-a79e-4837-b148-ef5f09afb99b.md) · *markets*
 - [Ukraine war and the west’s relations with China reshape global trade](6690df3b-f515-4955-8583-317f14a6ef14.md) · *martin-wolf*
+- [Assertive US unions pose a challenge for Joe Biden](9f9fe276-5c5b-4449-bc9c-1231ebf5745c.md) · *ft-view*
+- [Klaviyo: marketing appetite for IPOs](88cd2c50-0447-4ef3-931d-fbf527705cd1.md) · *markets* (lex, technology)
 - [Liz Truss makes defiant return to political fray](4119cd34-e0f6-4312-8788-a55e4564f54b.md) · *ft*
 - [Tory MPs warn UK government against killing off northern leg of HS2](afb86286-aa97-4238-9169-3f2a251c4a4c.md) · *ft*
 - [Private equity consolidation: mega manager may go the way of Big Tech](7330f7b2-847b-4e53-b7b9-5c6ba11b322e.md) · *markets* (lex)
@@ -96,15 +108,19 @@
 - [Bonus Interview: Robyn Grew, Man Group CEO](4f1b4712-0ca2-49fa-976f-731099a613a0.md) · *markets*
 - [UK regulator finds no evidence of politicians being ‘debanked’ over views](2e5481ab-808f-4c87-b52a-9424e5e9d48a.md) · *markets*
 - [Big Mamma restaurant group sells majority stake to private equity](8a807a50-139d-49ef-a1c4-dadb98c36248.md) · *markets*
+- [Lyft pays $10mn to settle probe into Carl Icahn’s stake sale ahead of IPO](d5069ca2-c746-4237-b25d-f765d788324b.md) · *markets* (technology)
 - [US unveils Atlantic co-operation pact](56706df4-f39b-4ab5-8acf-b252176d172d.md) · *ft*
+- [SoftBank leads Mapbox fundraising as it pushes into AI](ba8b07ee-5aaa-4b07-b4e0-aefbc648e281.md) · *technology*
 - [Former GCHQ chief joins security investment group Gallos as chair](a62d4195-9858-4d3a-8149-57eda009441a.md) · *technology*
 - [FirstFT: Rift between Canada and India deepens](6b139e32-ca08-4a54-bacc-4f1f7d253a24.md) · *ft*
 - [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](0798564d-0f00-43eb-b47b-98894ac2e37e.md) · *ft*
 - [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](08d51251-c34b-4fd3-ae8e-cb3295716f4a.md) · *ft*
+- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](0bba5f9e-6c27-4079-ad2c-f384c1a52aed.md) · *ft*
 - [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](1465a79b-098c-48a6-be29-a4fe8d5a03f7.md) · *ft*
 - [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](1b34cbb1-d318-4a53-8e63-9923eda5e478.md) · *ft*
 - [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](2a003c9a-a9a3-4520-a63f-c0909d13ecd5.md) · *ft*
 - [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](2b75de6f-2006-413f-a7bb-1a2042034f39.md) · *ft*
+- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](2ed1ce3b-c37c-4e0a-a224-132db29894ab.md) · *ft*
 - [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](328d17b1-b260-4b49-a543-446abe977cb7.md) · *ft*
 - [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](38081eb8-c0b1-4290-913f-e948e6ed387a.md) · *ft*
 - [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](3bf32d19-7e2c-432a-8763-fe81351b8657.md) · *ft*
@@ -140,6 +156,7 @@
 - [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](e9af1c82-08f8-410b-bc8b-e3e5fa94a5b3.md) · *ft*
 - [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](f4eff3df-d64e-465f-91f5-53893e1a5a57.md) · *ft*
 - [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](f5182303-7d75-44a3-b1d5-ad8ab10e3bdf.md) · *ft*
+- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](fd78c686-4940-4612-968d-eb7b02a75009.md) · *ft*
 - [Justin Trudeau and Narendra Modi rift deepens after claim over Sikh activist’s murder](eca1a914-33a0-498e-955f-09f1b2fe887c.md) · *ft*
 - [Instacart prices shares at $30 as IPO market warms up](401a825d-d1ef-46b8-b24a-b8445a5daf62.md) · *markets* (equities, technology)
 - [Letter: Precision medicine has different economics at play](0f092e74-b561-4a7e-9738-f6ebb51f5753.md) · *ft*

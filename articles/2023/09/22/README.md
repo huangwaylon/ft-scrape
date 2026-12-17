@@ -1,6 +1,6 @@
 # 2023-09-22
 
-117 articles · [September 2023](../README.md)
+148 articles · [September 2023](../README.md)
 
 - [Letter: It’s not enough for Starmer to dia­gnose Brexit prob­lem](1a3f5125-e066-44c2-9844-c0695ed18010.md) · *ft*
 - [Letter: Why plebis­cites in Don­bas and Crimea won’t work](e5a05617-87c1-4823-bdd1-a5680d6a3ef0.md) · *ft*
@@ -9,6 +9,7 @@
 - [Lawyers’ skills will remain in demand, at least for the short term](ae66a138-18ca-4140-96ad-3e89522de9b0.md) · *technology*
 - [Legal expertise is crucial to cutting through renewables deadlock](892f71b7-e62e-43a5-af86-8d843c42ff4f.md) · *ft*
 - [In-house lawyers buy into need for change](25e2e187-af38-40e7-84f4-1df9946e0c2d.md) · *technology*
+- [Legal advisers plug green power efforts](e209341b-00e4-43f3-88d2-226d6ec7d80a.md) · *ft*
 - [Law firms tackle hallucination hurdles to make AI a reality](1b4cb059-a4a7-424f-bc4d-96f32003543b.md) · *technology*
 - [Companies find carbon costing aids strategic planning](a4f5ecf2-9dc7-4dd1-ae87-38026f910510.md) · *ft*
 - [Improving energy efficiency top of the agenda in fight for net zero](66394b00-8467-48af-a273-b0383c5576eb.md) · *ft*
@@ -17,20 +18,27 @@
 - [How my allotment makes me a profit](23d02c25-f39c-402b-bcea-f59f3a2a3b25.md) · *ft*
 - [‘Thousands of people need help’: lawyers fight for refugees](722f8835-0c4c-4cf4-b35a-7349f53ea618.md) · *ft*
 - [Ministries hire in private counsel for affairs of state](f00885e3-3b06-4cbf-9759-b37b88178d9f.md) · *ft*
+- [Complex financial deals demand novel ideas and legal support](91a4770e-e50f-4c16-88af-70836e29d590.md) · *markets*
+- [Rubens & Women, Dulwich Picture Gallery — unexpectedly gripping portraits of friends and lovers](7b2e36d7-90c5-4928-8e4f-1bad715c6b2d.md) · *ft*
 - [Chinese investors rush into local government bonds as Beijing eases default fears](b4a712b6-f40c-45ca-956a-1c5a3c756d9a.md) · *markets*
 - [Metals industry grapples with fraud wave](00920f73-6650-42bd-b64d-f54b8c67a9b3.md) · *markets*
 - [True colours: how clothes became a political tool](5ae0823e-5549-496b-adb1-ccc04f4c3763.md) · *ft*
+- [How can we defuse the household debt time bomb?](ef45c047-9c21-4e1f-8f3d-1b2026080cc4.md) · *ft*
+- [Law firms push blockchain work in finance despite ‘cryptowinter’](1a2be4f0-f142-499b-aff0-d5b65c309d23.md) · *markets* (technology)
 - [Rollout of auto enrolled pensions for under-22s likely in 2025](90b18cb3-4e7f-4192-8116-121e65d0f3d0.md) · *ft*
+- [Offenbach: La Princesse de Trébizonde album review — a fluffy treat of an opera](1d0a5054-7808-4445-9ba5-6adab0f36bea.md) · *ft*
 - [How I spend it... three artists share their obsessions](7e136cb5-8efa-4db4-8bc0-3171856731ba.md) · *ft*
 - [Legal practitioners’ full breadth of expertise](e00191db-6883-45ab-a7d1-734e604af372.md) · *ft*
 - [PowerPoint is widely reviled. How did it triumph?](728cb9a0-aa62-4cdd-a16a-cf3c7cb78b17.md) · *technology*
 - [Generative AI: a legal revolution is coming — eventually](0f36eb4e-b90f-4ffe-befc-daf01829c182.md) · *ft*
 - [Standout examples of in-house lawyers’ work](5a3e4e8e-27ed-46e9-b9c3-acc4409007a3.md) · *ft*
+- [Kylie Minogue: Tension album review — Padam Padam sets unmatchable peak](e5f64734-dbf0-4e04-923c-24ac6fc2fb59.md) · *ft*
 - [Asynchrone: Plastic Bamboo album review — jazzy reworkings of Ryuichi Sakamoto’s music](aa405d7f-ddc8-493f-a362-42e046a8ee44.md) · *ft*
 - [Will oil price rally mean even higher air fares?](5d272c2a-da0e-41d6-a395-165aed7a154f.md) · *markets*
 - [Rupert Murdoch steps down](dd55d0dd-c499-489b-a56a-c25673837d96.md) · *ft*
 - [Lawyers face conflicting strategies for adopting AI](8dfad6b4-11e4-4724-bc6f-0a49e4b91ae9.md) · *technology*
 - [How Xi Jinping is taking control of China’s stock market](f9c864c1-6cd4-405e-aa4b-d0b5e2ec6535.md) · *markets* (equities)
+- [Human touch makes change happen in the legal sector](0a9ceff3-4b50-47dd-9e9b-d58b718862af.md) · *ft*
 - [Practice of law: best examples in legal work](e3806267-281d-47b0-9b6f-dbd20a1437c1.md) · *ft*
 - [Europe Innovative Lawyers Awards 2023: the winners](ef960d49-f08b-404c-8682-95a86d060094.md) · *ft*
 - [Still Up, Apple TV+ review — insomniac sitcom unlikely to keep viewers awake](3520a0fc-3706-4015-98c3-4f4b7c24d220.md) · *ft*
@@ -42,22 +50,30 @@
 - [How to pay for long-term old age care](2c13849f-d97b-4658-8da7-28e672856c3f.md) · *ft*
 - [It’s Always Sunny in Philadelphia returns for a 16th shot on Netflix](589fbfd8-0bc0-4b13-a6b1-8d6d8cae0247.md) · *ft*
 - [Are we destined for a zero-sum future?](980cbbe2-0f5d-4330-872d-c7a9d6a97bf6.md) · *ft*
+- [Bao’s Erchen Chang hosts a dinner party — recipes and tips](103e1dff-8db4-45a4-8f07-d6459032840c.md) · *ft*
+- [Securities lending earnings dwarf fees in some ETFs](199834e1-b6d8-4cb9-81ea-6b1af40e999e.md) · *markets*
+- [The decoy weapons leading Russian forces astray in Ukraine](b0581f55-a449-439c-a92f-1dfb1ca5a181.md) · *technology*
 - [How to host the perfect dinner party](259cdb11-1789-4d48-b0b4-3207958f3b95.md) · *ft*
 - [Rupert Murdoch steps down](c2695d40-dbf7-4c1b-85a3-1446bafa114b.md) · *ft*
 - [Dealmaking roars back with a Splunk](41a30739-cd96-4c60-babb-8e327afd1bb5.md) · *markets*
+- [Decarbonising small businesses: too much demand and not enough supply](fdadee4c-6dcd-4b12-a08c-93924da69253.md) · *ft*
 - [How to host the perfect dinner party](11f9ead5-2ffc-4c1c-94c2-1de858476d7d.md) · *ft*
 - [Yen tumbles after Bank of Japan maintains ultra-low interest rates](def7e6ce-5808-435e-b826-e67237a1b8cd.md) · *markets*
 - [Fact-checking some dull bits of Elon Musk’s biography](096d1fca-3ee4-4750-8069-9bded7540fab.md) · *alphaville* (technology)
+- [FTAV’s further reading](1b387c8f-2c7c-4b3d-96f3-7f7cc0a6187f.md) · *alphaville*
 - [Bad correlation is back](afc90e17-253d-49a7-bc39-dc5fbe31e648.md) · *unhedged* (markets)
 - [British retail sales rebound as shoppers return to high streets](fb8e363b-b68e-4205-ae5d-296e7e037961.md) · *ft*
+- [UK regulator provisionally approves Microsoft’s $75bn Activision deal](ae7a6f3f-a21a-47ac-a5e7-c6847c2b2197.md) · *technology*
 - [EU trade commissioner to seek relief from export barriers during China visit](20e60f3a-53eb-46aa-bd92-f1dff61ebd7b.md) · *ft*
 - [US stocks steady after worries over Fed interest rates spur sell-off](49494066-2bf8-460a-bad2-7ddee673bd90.md) · *markets* (equities)
 - [How fashion got stuck in the Waugh zone](a5400bc8-8d8e-4c88-80e9-fcac83063dc5.md) · *ft*
 - [Rishi Sunak’s worthy A-level reforms held back by fantasies on tax](9018226e-9932-4bb4-a602-3b0a67b0c516.md) · *martin-wolf*
 - [The best museum gift shops in the world](35ed22a5-f218-4f0e-bda0-af764acca02d.md) · *ft*
+- [An audience with Vanessa Redgrave](191e821e-a6ce-43c2-82ed-072a2065cc0d.md) · *ft*
 - [What happens when an arts icon dies?](b932214a-4a2a-4acf-aa61-580c7d7d960e.md) · *ft*
 - [FTAV’s Friday chart quiz](b02f8282-f430-4abe-9ad0-c737a858f4d4.md) · *alphaville*
 - [UK recession risk increases as services activity falls](9a2492c0-2ca1-40cb-ba77-ab4414e81e98.md) · *ft*
+- [Instacart IPO is latest stop on Fidji Simo’s Silicon Valley ascent](aca59c71-2759-48f8-89e6-4e71265687fc.md) · *markets* (technology)
 - [Shares in Dutch banks hit after lawmakers vote for higher tax](2af89945-ed4e-4fbb-993f-20a2116a087f.md) · *ft*
 - [JPMorgan adds India to pivotal bond index](e9ecf087-cac7-439a-9f42-c9d97c8c7e90.md) · *markets*
 - [My performance is way better than most hedge funds](6b3dcf97-8387-422f-99b2-af52dcd23631.md) · *markets*
@@ -66,14 +82,19 @@
 - [On the trail of London’s Modernist masterpieces](73f37a1f-665d-4b6f-bf59-55298d423012.md) · *ft*
 - [The British Ceramics Biennial — not just about pots](b16feb55-49c3-4ce9-9201-ab02dce4d2d1.md) · *ft*
 - [Homebuyers look beyond the ‘dreaming spires’ to Oxford’s east](99cefa2e-c800-4980-938a-5e78e3f3f969.md) · *ft*
+- [Michael Frayn: ‘We’re all trying to make sense of what we’re seeing’](8c01f24b-74cd-46ce-a769-b45e8122135b.md) · *ft*
+- [Canoes by Maylis de Kerangal — set adrift by loss](07377d6a-ff95-469f-9a04-672a8fdf0588.md) · *ft*
 - [Sunak spikes the punch at Climate Week](92235a9c-2233-4e0d-8d4e-9a0ea91e883d.md) · *gillian-tett*
 - [City Living Special](46617062-9493-4909-a974-ed1999981296.md) · *ft*
 - [Eurozone economic downturn looms as business orders fall](148adc6b-98f3-4655-a92b-913a232c9eef.md) · *ft*
+- [Italy’s budget plans boosted as 2021 economic growth figure is revised upwards](16b507c5-0e02-4ae7-b4a4-8abf286954b9.md) · *ft*
 - [The UK high street heist: how retailers are battling a crime wave](2b975c6a-7b47-4b22-a9ae-fe8b95d1875b.md) · *ft*
 - [Anna Wintour: ‘I just have to make sure things are being done right’](f07532e1-ffeb-473a-9b06-ffb24a6c66e7.md) · *ft*
+- [How ‘true believer’ Shawn Fain reignited pro-union fervour in Detroit](6a694fa9-20c5-4db7-ac43-d59ff28a6ac2.md) · *ft*
 - [John Fetterman, dress codes and American anarchy](cbd5962f-0527-460d-915f-cc07c470ed98.md) · *ft*
 - [Populism could derail the green transition](b9912ffe-08dd-4653-863c-21885d727d20.md) · *ft*
 - [Brokers > Dealers](707a7421-e4fd-4172-985b-3a5ac9c2059b.md) · *alphaville* (markets)
+- [FT Weekend Quiz: Chrysler Building, the solar system and Cleopatra](ba843bee-72e3-4367-b3cb-246009b9f18a.md) · *ft*
 - [FT Weekend Magazine Crossword Number 658](b7eb9c69-e3ae-4929-b016-bc4c44af0e75.md) · *ft*
 - [‘Sustainable’ debt pioneer ditches controversial ‘blue bond’ label](68bcb820-c4af-42b7-84b7-ca2682af60ad.md) · *markets*
 - [Amazon to join peers with ads on streaming services](d9ade42c-939d-4e9c-a55a-60c0fac7dc04.md) · *technology*
@@ -81,25 +102,32 @@
 - [Smartphones/China: homegrown rivals eye Apple’s market share](faf1e353-74be-4eb6-b4fc-43fa09f2a497.md) · *lex* (technology)
 - [HMRC boosts scrutiny of overseas accounts](69b297ae-7e64-4a6a-ac32-25afd699f158.md) · *ft*
 - [The slow, lingering death of the UN?](85fc76b2-ceb9-4417-90bb-95f3a61055eb.md) · *gillian-tett*
+- [Bold new programmes from Northern Ballet and English National Ballet — review](0aa60daa-40f9-4f06-a95e-5c7352f0cc5a.md) · *ft*
 - [Adevinta/Permira: low valuations in European classifieds catch private equity’s eye](8a4d8234-6173-46de-85fd-4d729ceb7e83.md) · *markets* (lex)
 - [US senator Robert Menendez indicted on federal bribery charges](0788201c-ec72-4ba2-810c-e77c34315295.md) · *ft*
 - [Is Rishi Sunak’s net zero U-turn a vote-winner?](f1f509f7-99a3-42d7-98a4-418f14c99b39.md) · *ft*
+- [Landlords welcome Sunak’s energy efficiency rule move](0b04d175-bbe7-4b61-afbf-ee6f37ec4455.md) · *ft*
 - [The Lex Newsletter: IPOs pop and drop](f29db698-1c69-4a03-b27f-f6c8d0a0bddd.md) · *lex*
 - [Microsoft/Activision: messy process yields a better outcome for consumers](00542059-09fc-4c83-8592-143e58592f40.md) · *lex* (technology)
 - [BuT wHO wILL bUy aLL ThE treASUrieS?!](8001a166-b02e-4d33-88a8-54a0553edf02.md) · *alphaville* (markets)
 - [Council of Europe urges UK to repeal parts of Troubles legacy law](f6cf77d0-b77a-46ca-afdd-9acc3aafaf2e.md) · *ft*
+- [US auto strike expands to 38 General Motors and Stellantis facilities](c0a9ace0-2a01-43e9-b13b-f3ce1195f99a.md) · *ft*
 - [A Flemish festival of flowers](9a4da0a0-c987-4b50-8d80-eeedf307c200.md) · *ft*
 - [The rise of the listening bar](7986510a-6300-419f-a090-bc0aa0459797.md) · *ft*
 - [Prada keeps up with the times and ahead of rivals at Milan Fashion Week](d5fca984-6c6b-4fee-84a2-d394e9c40b5f.md) · *ft*
 - [Marine Le Pen should stand trial for embezzling EU funds, prosecutors say](da82fa77-af72-40ac-aec6-a6c2af764438.md) · *ft*
+- [Crispin Odey faces first lawsuit over alleged sexual misconduct](acfd8141-ea81-43ca-9c72-e3010cf526f5.md) · *ft*
 - [Investors devour risky corporate debt in boost to LBO business](58618a73-7d37-43fc-87cc-6f21cb5d48c0.md) · *markets*
 - [Russian state TV promotes new Tucker Carlson show](5e204059-9455-4b77-a5f7-b5d7fd81e48f.md) · *ft*
+- [Investors’ Chronicle: Keystone Law, Kingfisher, Trustpilot](93ddd390-9356-4cb7-8292-b5d408d8158b.md) · *ft*
+- [Directors’ Deals: Fever-Tree director increases stake](0da0cfd2-eefd-481b-9e7a-16ff9c5fef54.md) · *markets*
 - [Starmer needs to untangle Labour’s intentions on Europe](8235babe-a620-4541-b33a-9b124ca2d9c3.md) · *ft*
 - [Central banks come close to calling time on tightening](5e06fc03-1ad8-43a2-bab4-3db2c0cdc847.md) · *ft*
 - [US dollar hits six-month high as markets accept new interest rate regime](fa4b83f9-9c41-49c7-b718-2de55802686d.md) · *markets*
 - [‘Armed groups, coca crops and death’: how prices crashed for cocaine’s raw material](42a86685-2790-4242-8ef7-c501c6871134.md) · *ft*
 - [The west’s Modi problem](aa431779-15d8-45d2-9b90-dfd326895339.md) · *ft*
 - [Is Rishi Sunak’s net zero U-turn a vote-winner?](2bfb9443-4527-473a-9109-15a4a0bd46ac.md) · *ft*
+- [Why Rishi Sunak thinks his net zero gamble will revive Tory prospects](ccdecf15-33a8-4493-86f2-20d3fc434df5.md) · *ft*
 - [Russia plans to increase spending by more than 25% next year](e0aa40c4-c185-4974-b35c-ca2decca1128.md) · *markets*
 - [Battle of the Kurz movies: is Austria’s ex-chancellor plotting a comeback?](a47113c1-c96d-4c50-8b35-21ea4a38479f.md) · *ft*
 - [Lachlan Murdoch: now the leading man in a long-running family drama](9aa9ef88-3cd3-425e-87d3-ea00eea4aaf5.md) · *ft*
@@ -111,6 +139,8 @@
 - [Letter: Why the leather industry is on a hiding to nothing](ac82d361-a838-4181-aa92-f8ecfcd8913e.md) · *ft*
 - [Letter: Lovers’ tiffs and guitar riffs](9b9cb25c-c546-4e09-a19f-e6c23db52b90.md) · *ft*
 - [Letter: My nagging doubts about Amy’s Yiddish nickname](966a6d78-3b82-4b7a-ad75-0f66db4bc666.md) · *ft*
+- [Correction: Zegna revenues](0d35b688-73d5-478e-a063-5bff06476b6d.md) · *ft*
+- [Correction: London Community Housing Fund](0519a800-6404-4e99-b672-a8eae7942b41.md) · *ft*
 - [Letter: Musk, the Fall of Rome and the usurpation of the state](94952fde-f72e-4884-9bbe-83600020306d.md) · *ft*
 - [What is it about men and the Roman empire?](bdbbcee8-07cd-40ee-980b-067d61f388d5.md) · *ft*
 - [When it’s time to dial down the volume](a829f45f-ca8c-4942-9dfb-29d727855ff5.md) · *ft*
@@ -118,4 +148,5 @@
 - [Giorgio Napolitano, former president of Italy, dies aged 98](be832306-43f4-47fa-b96e-00bd589077ea.md) · *ft*
 - [It’s big regulation szn](ba40d1e8-73bd-4c69-b532-0612bca77ff4.md) · *alphaville*
 - [FT Crossword: Polymath number 1,249](bd1e5b8c-e9fd-489e-a8f3-c94edd3faa2a.md) · *ft*
+- [FT Crossword: Number 17,530](78b54913-6321-4488-9df0-84dc0b9f17de.md) · *ft*
 - [Long-haul holiday costs fall for UK visitors](660dbe8b-4b26-4410-972b-bec4187be4d9.md) · *markets*

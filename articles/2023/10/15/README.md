@@ -1,20 +1,80 @@
 # 2023-10-15
 
-16 articles · [October 2023](../README.md)
+76 articles · [October 2023](../README.md)
 
+- [Crime wave in Ecuador a top concern as voters choose new president](e65e59c5-e882-4ec1-8d8c-f4f61f790636.md) · *ft*
 - [‘Mr Security’: Hamas war tarnishes Netanyahu’s image as Israel’s defender](2f826acb-c1d2-4144-a9cc-73d008a727a3.md) · *ft*
+- [EU delays approval of Novavax’s revised Covid jab](2e10b2ab-7d0c-48a3-b49b-8de8dc302c6d.md) · *ft*
+- [The house that Blue Mountain School built](94c86ac3-f173-44b8-9dc7-f6eaaf96ac54.md) · *ft*
+- [Israel-Hamas war sends jitters through neighbours’ debt markets](d9871d2e-97d8-48ad-948d-f9ed5247a067.md) · *markets*
+- [The overlooked genius behind the Black is Beautiful campaign](0e16d148-3ed6-4995-8d70-4889411d31a6.md) · *ft*
+- [The nuclear dispute driving a wedge between France and Germany](b1dbd7b4-d8b9-45eb-bd18-4976f7c9af5e.md) · *ft*
+- [Elon Musk’s X still needs the ‘legacy media’ he so resents](6a304136-5983-4e2c-99c0-02a8977d05e9.md) · *ft*
+- [Merck to open £1bn London research centre with plea for government support of industry](b0bbed9a-aaf7-4f95-8d59-96548c9c9a25.md) · *ft*
 - [Fears of wider Middle East conflict cast shadow over global economy](3c358b32-33ff-4118-841c-689c27a4dd89.md) · *ft*
+- [Gary Gensler urges regulators to tame AI risks to financial stability](8227636f-e819-443a-aeba-c8237f0ec1ac.md) · *markets* (technology)
 - [Workplace training: doubtful utility of bosses who’ve ‘been on a course’](aed17b7a-0117-4093-a16e-97dd7d8096b0.md) · *lex*
+- [House museums #38: Musée de la Vie romantique](4a774937-e50c-4434-b028-9ee146f7fc48.md) · *ft*
+- [Israel-Hamas war tests China’s Middle East ambitions](dbb1c37f-d261-4338-b585-04dfd93d9e55.md) · *ft*
+- [Flying is getting better and also harder](36f54cd7-a416-4efb-9977-b64abece6af9.md) · *ft*
 - [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](12569de7-5c76-461d-b874-972e122a8c5e.md) · *ft*
+- [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](14580970-59e3-4d4c-bd1a-3f13b45dbbb1.md) · *ft*
 - [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](16d8e136-30d6-47d1-8da3-369b21464e25.md) · *ft*
+- [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](1edd4d66-c80b-4e48-a05b-bae26db6bda0.md) · *ft*
+- [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](343ee421-9505-4537-ba34-450292b80d12.md) · *ft*
+- [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](43f6e09e-d290-4514-9605-d92f63ee5024.md) · *ft*
 - [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](5644eefe-4eb8-4191-abcb-7da97eadd914.md) · *ft*
 - [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](57f2a061-46de-43ee-9366-dcb6328d9c55.md) · *ft*
+- [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](5beb8649-50d2-4b05-8cbd-cc2212c57e21.md) · *ft*
+- [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](64084d05-3dd0-45d8-bb8a-24191c0f1362.md) · *ft*
+- [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](763c9084-1134-4777-9257-49f019538581.md) · *ft*
 - [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](8db0a86c-8ec1-48fb-bf1f-ee83269bb2d2.md) · *ft*
+- [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](9a2d438a-168a-4a5c-ac4b-a50fcb1cff3b.md) · *ft*
+- [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](9d2f45aa-d38e-4ad7-97b1-4dbd016f2d13.md) · *ft*
+- [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](aee8f182-fc9f-4247-ba45-2d132edcbfa2.md) · *ft*
+- [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](be09f0b7-5624-42ad-910e-aecd43796843.md) · *ft*
 - [Influencers and CEOs take their brands to LinkedIn](5302f80a-dc7f-47f5-9f97-2607a9758294.md) · *technology*
+- [Fashion hits the farmyard](0921112e-4ff6-431a-8830-0d5a1dd5730e.md) · *ft*
+- [Four fantasy island escapes](05dcbca2-8ed3-442f-9abd-5f19754d0559.md) · *ft*
+- [Did Israel bomb a civilian evacuation route in Gaza?](95c5fcf1-c756-415f-85b8-1e4bbff24736.md) · *ft*
+- [Western capitals urge restraint in private discussions with Israel](ace598c3-868d-4a05-ba09-022eb89b7b1d.md) · *ft*
+- [Israel-Hamas war unleashes wave of antisemitism in Europe](ed744535-d04f-4519-ac27-2be077cac912.md) · *ft*
+- [The strange death of corporate Britain](3ae7b956-6d57-432b-9ad9-268af53556e2.md) · *markets* (equities, martin-wolf)
+- [Geopolitical volatility returns to the financial markets](9152bc6f-1b8e-4edc-a071-9b274d8bbe45.md) · *markets* (ft-view)
+- [Israel faces a vicious underground battle against Hamas](0fda1689-3c5e-49c7-ac84-15c10008eca5.md) · *ft*
+- [Pilot project: airline captain turns entrepreneur](e96ab213-3b04-4847-85ac-6b3a013280db.md) · *technology*
 - [Executive MBA appeal widens despite funding and geopolitical tensions](94fb09b3-5025-4fe1-8bfe-c9b6d6f4282f.md) · *ft*
+- [Case study: how sharing risks can save lives](86acf796-3744-4924-9c78-57c291c2d833.md) · *ft*
+- [Big hitters: Executive MBA projects target social impact](1573d675-283b-4fa0-bc57-021028fe93f1.md) · *markets*
+- [What I learnt from my Executive MBA](9c1c2f43-f3b3-4e95-8682-754fcc11a85b.md) · *ft*
 - [More investors put their money where their vote is](a7069101-6e5d-4879-b43c-c7468bb70372.md) · *markets*
+- [FT Executive MBA Ranking 2023](50699d7a-31ea-4495-8775-c8763cfb3335.md) · *ft*
+- [Japan stock exchange adopts name and shame regime to boost corporate valuations](94dfe7fb-d244-4c26-809b-3d1ec213815d.md) · *markets* (equities)
+- [Trump’s former fixer in court, UK by-elections and Argentina goes to the polls](ad837d74-d691-467c-af74-421abd22178b.md) · *ft*
+- [Rishi Sunak faces by-elections test as MPs return to Westminster](9f811672-8739-48a2-9a36-2906f0489cb9.md) · *ft*
+- [Politics class: The cult of the gifted amateur lives on](1595ae41-26b3-4ba2-8ee9-186605a764ed.md) · *ft*
+- [‘Why has the world abandoned us?’ Palestinians in Gaza plead for humanitarian relief](6fbdcd03-3483-4107-ada9-a63a9c5e6806.md) · *ft*
 - [US High School Economics class: US inflation higher than expected in September](24ad0c24-678b-4897-8709-ddc7c4d5daf8.md) · *ft*
+- [US High School Economics class: Adapting to a higher-for-longer world](19d7a965-7646-42bc-95a7-d08532f34cf1.md) · *ft*
 - [SNP backs revised plan for Scottish independence referendum](57728890-9555-4bb5-b571-b9253a2d6d55.md) · *ft*
+- [US High School Economics class: Higher rates for longer are a good thing](1c9a0329-db8f-4cb3-b6d3-621e8ef20815.md) · *ft*
 - [Politics class: The ungovernable Republicans](952b9c30-a7cc-48c5-9d06-db81a04a57d9.md) · *ft*
+- [Economics class: The hard economic reality for anyone wanting to govern Britain](13a5f0ab-60a5-49bd-a6c2-f8660e889eec.md) · *ft*
+- [Republican chaos hampers US effort to send more aid to Israel and Ukraine](15ac82e9-eeab-4ec8-9988-69b279d710fe.md) · *ft*
 - [FT Crossword: Number 17,549](3ee26994-c7d5-435c-aeb1-75dc46e44d48.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](0a66086a-1412-46f1-8810-2a27b08b9c50.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](32c6fc3b-61f0-4dd3-8c66-7a59e3408fa9.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](3e137e01-b4f9-4086-aac6-325aa3e09666.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](5c74bf60-13b9-418b-9cb9-7b83451f6c6a.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](66c126ff-6054-4922-8560-41f7d6004b4e.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](6d215186-aa6c-42c4-b804-3f21fdbecd57.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](9e0eae88-fd56-464b-8471-6939e512d789.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](af5e12a9-7363-441a-8ffa-7cb38009a6c3.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](cea155a2-3b87-4043-b7a2-adfadab98d3e.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](e31a901a-382c-4c4f-86c1-a072337210f1.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](f694dc41-3cc8-4fb3-ac56-eaecb3e40fd0.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](f73a9a60-7225-424b-a115-ee079ca62833.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](f8049df3-1d84-4979-8fbd-8534dab5c9fe.md) · *ft*
+- [Shipping industry concern mounts over bullying and sexual harassment](16cb8261-9064-4e59-b869-c0b7c99ac8c3.md) · *ft*
+- [UK law firms concerned over costs as billable hours fall](e2b95be2-97bb-403f-a154-41b200b71ee2.md) · *ft*
 - [British prisoners face serving time abroad to ease pressure on jails](38f77e70-6cbf-4dd0-976c-4d2765038ea4.md) · *ft*

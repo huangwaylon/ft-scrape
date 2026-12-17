@@ -1,33 +1,56 @@
 # 2023-10-06
 
-62 articles · [October 2023](../README.md)
+106 articles · [October 2023](../README.md)
 
 - [Platforms race to take a slice of the vintage jewellery market](ea2fbd1b-a6df-40e4-82bb-c6dbbbf22c40.md) · *ft*
 - [Rexhep Rexhepi inaugurates Louis Vuitton’s watchmaker collaboration programme](f5385b19-adc8-4eb2-a16c-519305154c35.md) · *ft*
 - [Austy Lee’s multicultural jewellery draw a bigger crowd](66ed9848-13fa-4760-ba9e-04e6461453f0.md) · *ft*
+- [What does a sport ‘timing partner’ actually do?](4b135234-054c-4c86-879a-a2b7ad691371.md) · *ft*
+- [Fuli ramps up peridot mining operations](4dd96f87-2f9f-491f-b6df-998285099466.md) · *ft*
+- [Pininfarina accelerates into hybrid smartwatches](2acb537d-8f39-49fc-8c25-08da18b57334.md) · *technology*
+- [Deconstructed watch: Patek Philippe Sky Moon Tourbillon Ref 6002G-001](8c0a9448-0a54-4645-a699-89230d515888.md) · *ft*
 - [Why the Mughal aesthetic isn’t a thing of the past](8227ccc6-b9ba-4738-a4b8-604a1d9d1cd9.md) · *ft*
+- [Jewellery takes centre stage in museums across Asia](16220ff2-f927-4495-b0c5-ddcd49a8b48d.md) · *ft*
+- [Glasgow’s Argyll Arcade: ‘If you make it here, you can make it anywhere’](25b6912a-7830-4bc6-a3b1-09f8a2d7b7b5.md) · *ft*
 - [Hong Kong vies with Geneva for global top spot in vintage watch sales](f79931bd-bcca-4f1c-ad30-50d0a36691d6.md) · *ft*
+- [Japan seeks to resurrect junk bond market](1b2bfc57-ac1e-4d80-b2eb-a20a998082cb.md) · *markets*
 - [Letter: EU states need to accept Kosovo isn’t a Serb colony](9c7eaa85-d1dd-4b26-94a7-cfa51f04551c.md) · *ft*
 - [Letter: Remem­ber Brunel’s great rail­way was delayed too](b2df8e8f-c970-4a34-8cc4-4818093c1402.md) · *ft*
+- [Keir Starmer hails Rutherglen victory as sign Labour is heading for power](33bc5790-2b7b-4d2a-9749-64cd04cfc857.md) · *ft*
+- [Sunak’s tax freeze nets UK government £40bn bonus](0f5e301c-1196-4785-af2e-ee15260b187a.md) · *ft*
 - [‘Junk rally’ in Indian small-caps sparks fears of frothy valuations](86f2f419-b3ef-49a4-94c8-698aec96473d.md) · *equities*
 - [Romania threatens Black Sea gas project over Austria’s Schengen veto](c485abce-48ea-4b29-8c47-ba53b1a21c95.md) · *markets*
+- [Autumn’s menswear sets sail](5460184c-7c93-4bb3-914d-2c010a5a29fb.md) · *ft*
 - [Lessons for China from Japan’s lost decade](b7c7cede-333a-4c85-86c4-3c45e8e02d26.md) · *ft*
 - [Frieze Masters delves into the studios of Maggi Hambling and Mona Hatoum](50a1a9d8-1254-48a0-9dde-421a265b91c7.md) · *ft*
+- [The Tallis Scholars sound close to perfection in John Sheppard: Missa Cantate — album review](3eb305d5-eb21-4423-9972-45711265fc9f.md) · *ft*
+- [UK fintech: neobanks may end up blending in](1ae57e38-23a3-4b5f-b8f4-f8304437a7bb.md) · *markets*
+- [How long can the entrepreneurship boom last?](a9b68387-db34-4c69-85d8-1d28e9930adf.md) · *ft*
+- [Morgan Stanley plans first mutual fund to ETF conversions](6451e76f-84e7-4671-ac93-bbf140512f9d.md) · *markets*
 - [Irish rugby players chase glory as unofficial anthem divides fans](e48735a5-853d-46fa-a7e2-1710df4db279.md) · *ft*
 - [Metro Bank’s mad dash for cash](fa9ac010-b11f-4512-b70c-962235457bde.md) · *ft*
 - [Can artificial intelligence grow safely?](71bcf93e-0f4d-47ef-a6cf-d41892b34e25.md) · *ft*
 - [‘Non-fair’ Minor Attractions highlights London’s risk-taking galleries](86b5a78a-5828-4a3c-87cf-1cd7ba4c533c.md) · *ft*
 - [FTAV’s further reading](8139c165-2932-4275-b41e-aa88efc6618e.md) · *alphaville*
+- [New-generation Palestinian artists use birdsong and bonsai trees to cross boundaries](3b5cd816-5708-4a71-9552-082516d08f04.md) · *ft*
 - [The museum premium: why having a picture in an exhibition helps its price](a1066029-e631-4e1e-98d0-f03dfcedbc86.md) · *ft*
 - [Letter: Sunak’s cost ana­lysis ignores the wider bene­fits of HS2](fd7fe0bb-5fbe-49b4-bed7-7618348b3bcc.md) · *ft*
 - [Sufjan Stevens: Javelin album review — painful reality intrudes on intimate songs](90d5e930-a381-4786-9501-60e6ef9dd2dd.md) · *ft*
 - [US House Republicans fear loss of their ‘rainmaker’ Kevin McCarthy](55a3afbf-1d53-4cba-9a71-7b271df64d1c.md) · *ft*
+- [‘Mystique and provenance’: auction houses fight tooth and nail to secure high-profile collections](bd2c0bdd-6de3-41c7-bdc8-82bf62e5835e.md) · *ft*
+- [Onipa: Off the Grid album review — illustrious guests on a pan-African mixtape](5b4e8b48-e7df-44e1-af47-0cf827bfbc6c.md) · *ft*
 - [London’s art scene in buoyant mood as Frieze fairs return](d1db8b01-e237-4cf2-85f9-0899710d5db6.md) · *ft*
+- [Frieze at 20: how the fair revolutionised London’s art world](2837c293-7d72-452a-a06a-75b9f672276f.md) · *ft*
+- [Opening this weekend: the Swiss visitor centre that holds the secrets of the universe](1d64aa2a-8b45-471a-b4c8-b6ed138ed449.md) · *ft*
 - [Frieze Week in London 2023](bc4b6ba5-54df-4b2d-8817-98479fd6fe04.md) · *ft*
 - [Artist Amine El Gotaibi: ‘Africa has light inside. We have to trust in it’](d9da3079-2905-4830-a130-5d51986d4ec1.md) · *ft*
+- [Brian Eno: why I sculpt sound](1fe8939e-ae19-4794-ac89-b34aa4821375.md) · *ft*
+- [Best of FT Money 2023: Trump is right on asset prices](5ee4d2de-5b66-4425-8ece-250491724212.md) · *ft*
 - [Wolfgang Tillmans on his artist pick for Frieze London’s 20th anniversary](f5a1fce9-1ea6-4d93-aa3f-5b249fed2f7f.md) · *ft*
+- [How harpist Mary Lattimore went pop](0eeb2cd1-da24-4156-98a2-92745798d4e2.md) · *ft*
 - [Fumio Kishida calls on BlackRock and other funds to ‘invest’ in Japan’s future](80f114a8-a3cd-41fb-8e8e-5ad39925e223.md) · *markets* (equities)
 - [We have a ‘generational opportunity’ to stop using that phrase](4d95e938-da2c-4257-bc27-ccb83624d9b6.md) · *alphaville*
+- [Tensions simmer at European summits over migration](7276a7e8-a64d-45fa-905b-38f9e102258e.md) · *ft*
 - [Bank stocks’ problem isn’t just rates](5533bfa5-7c26-43f5-8885-594181412f91.md) · *unhedged* (markets)
 - [ExxonMobil in talks to buy US shale behemoth Pioneer](aaae6ac9-b72b-4582-8dc9-6cff12934e29.md) · *markets*
 - [UK house prices fall for sixth consecutive month](6f524897-a02d-428f-bfc4-119955f23f20.md) · *ft*
@@ -36,30 +59,51 @@
 - [US jobs growth surges past expectations with 336,000 new posts](abcb8825-d465-4a90-8edb-146afa1becc6.md) · *ft*
 - [Iranian women’s activist Narges Mohammadi wins Nobel Peace Prize](b5772321-af66-421a-bd2d-835d4a7ed2c3.md) · *ft*
 - [US regulator questions adequacy of testing on Philips’ sleep apnoea recall](b57ddd3d-7b3c-42d7-8d6a-385f384f30b9.md) · *ft*
+- [JD Wetherspoon posts first annual profit since pandemic](b20f762c-504c-40cb-910e-4762d8b5af47.md) · *ft*
+- [Way to grow: The Douglas](08903b35-91d8-4f18-8ffc-9351752a9715.md) · *ft*
+- [20 buys to help you find your zen](1d07e651-1112-4565-8e80-caa4a8f6086d.md) · *ft*
+- [Plush hour: Wedgewood Hotel & Spa](0ccaf00d-5504-4973-8e05-f850d6c47e21.md) · *ft*
 - [Star power: Rosewood Hotel Georgia](cf11646f-782d-4caf-8b7f-906e085dd63e.md) · *ft*
+- [Our insider guide to Vancouver’s best hotels](24c1d589-b868-4a6e-9eb1-78556507c743.md) · *ft*
+- [Born to rewild: am I cut out for a life devoted to biodiversity?](1da4b27f-1efc-47b6-83d3-f12cba662289.md) · *ft*
 - [Fire Weather by John Vaillant — on the frontline of climate catastrophe in Canada](6a142a94-b0a5-4f36-bf7c-83c14bf49474.md) · *markets*
 - [The alpha of ugliness](6e299bef-a475-4f6b-9430-d4a8c9772d44.md) · *alphaville* (markets)
+- [Diesel prices fall as Russia lifts ban on seaborne exports](3f20064e-f7b5-43a0-b664-f3051c7c4f6b.md) · *markets*
 - [Theatre director Lynette Linton: ‘You need to eat before you come, because we’re grilling’](c603afc3-bdb7-45ed-8a51-d215051779de.md) · *ft*
+- [Hipgnosis shareholders object to $440mn rights deal](2983b835-de18-4cae-a08e-fc91eb0b0e36.md) · *ft*
 - [Shadow chancellor Rachel Reeves: ‘It’s not government that creates jobs’](652d0a56-03b0-422a-a9c5-c0bf66db4e3c.md) · *ft*
 - [FT Weekend Quiz solutions](ae5884a5-1aff-4dfe-86e7-8a4ecb163932.md) · *ft*
 - [Crypto goes on trial alongside SBF](40bc152b-553f-4b42-b529-3c44cc3b8244.md) · *markets*
 - [FT Weekend Quiz: Sniff and Scurry, ‘Footloose’ and Kelis](2ae2e9c8-f50b-4d3f-a11b-8d0687df14da.md) · *ft*
+- [FTAV’s Friday chart quiz](977e019d-1642-47f5-acd2-c2e2212a4dcb.md) · *alphaville* (markets)
 - [The Hypochondriac at Sheffield Crucible can’t cure all of Molière’s ailments — review](98db8a5b-25f8-44d3-a995-044e224dec4f.md) · *ft*
+- [Moldova’s president says Wagner leader planned coup to remove her](1e317be3-1837-45da-beef-be0347937fd9.md) · *ft*
 - [Sunak and Starmer fight for the mantle of change](6d92b808-be23-4e91-8a95-edbddbd3d74d.md) · *ft*
+- [Ex-London Mining executives plead not guilty to corruption charges](91da2290-5502-4208-8190-c38ea26a1c1f.md) · *ft*
 - [Oxford vaccine developer criticises WHO’s mid-2024 target for malaria shot](f6300b31-72e8-49c7-a878-82ce017ef1ad.md) · *ft*
+- [English National Opera’s Iolanthe combines pantomime, satire and knockabout comedy — review](1e9e1c5a-6d60-40d6-ab17-7d61c88e0cac.md) · *ft*
 - [Metro Bank: challenger’s business case now looks licked](ba67093e-7208-491b-b669-def74b812e84.md) · *lex*
+- [Metro Bank bondholders offer lender £600mn capital package](14a86829-9c11-46b2-aff9-893693969672.md) · *ft*
 - [Adapting to a higher-for-longer world](782f76c8-361d-4b3d-a681-1121b47270a7.md) · *ft-view*
+- [A primer on Elon Musk’s latest dumb fight with the SEC](0d093357-c303-4937-88b5-0409cf365265.md) · *alphaville* (technology)
 - [The Lex Newsletter: Rishi Sunak and London’s failures of ambition](df5ba76b-11f1-481c-a999-451232db9116.md) · *lex*
 - [How Schonfeld fell into Millennium’s embrace](ce477f33-1296-48aa-8dbd-6be02c8df304.md) · *ft*
 - [R* Wars — A New Hope?](537061eb-153b-4caa-80ac-0f86955deb88.md) · *alphaville* (markets)
+- [Exxon/Pioneer: scaling up in the shale patch](78922896-8f2a-46ee-9f97-df9ac6b2fed3.md) · *markets* (lex)
+- [Labour buoyed by Rutherglen win but pollsters sound note of caution](00f4faef-cc8e-493d-a36e-132053210516.md) · *ft*
 - [My garden’s blue period](d9fc4cce-8f92-4fa5-9a86-64980fd84f20.md) · *ft*
 - [Stronger than expected jobs market raises fears of US interest rate rise](8ffe24a7-f1ac-45fa-9641-1fe2e5e083f9.md) · *ft*
+- [The ungovernable Republicans: ‘Their goal is chaos’](37ce99b5-8cf3-4301-946d-d346f2d57b16.md) · *ft*
 - [Donald Trump says Russia dossier caused ‘distress’ in London lawsuit](eba9f1b3-742c-4807-accb-ffb4b05cb64e.md) · *technology*
 - [EU to loosen new rules on EV sales in attempt to defuse row with UK](90509eeb-b1a5-44f1-b4bc-e1007229ec55.md) · *ft*
 - [How Metro Bank’s challenging week unfolded](750751bf-4fb3-4c9c-93d3-1bee2b0ca4dc.md) · *markets*
 - [Letter: The key to our fascination with Ancient Rome](8f828746-a42e-4eb5-99fd-eae33c3c3d68.md) · *ft*
+- [Letter: I’ll give full marks to Google Maps for effort](aa807254-bb65-46d4-b5b0-4ed3fd951061.md) · *ft*
+- [Letter: What one child’s birth means for Japanese society](507c5cb6-793a-4492-b86d-fedbd5755119.md) · *ft*
+- [Letter: Things to remember, when tree planting on uplands](5cc3c509-427e-4bd0-9c3e-c227a855ad69.md) · *ft*
 - [Letter: Not the Kremlin line, but an ordinary Russian’s view](7058c6a8-1351-4191-9e4a-e789aee4283c.md) · *ft*
 - [Letter: A fraud-busting university research unit already exists](efc86988-31f3-4c88-bb62-c33b7f05e04a.md) · *ft*
+- [Letter: Blind to the Venetian republic’s achievements](16223274-cd3b-4049-88a9-6b49b6b89829.md) · *martin-wolf*
 - [Letter: Deep-sea mining merely displaces the environmental crisis](d5d741b9-467d-4993-8dd2-87f862941f79.md) · *ft*
 - [The evil of banality](de6bc685-eedd-4a46-bd9b-5e6a607111c5.md) · *ft*
 - [CFPB looking at crypto platform hacks](7d37db4d-0af1-44da-8629-5b734f7eebe4.md) · *alphaville* (markets, technology)

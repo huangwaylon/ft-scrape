@@ -1,6 +1,6 @@
 # 2023-08-09
 
-139 articles · [August 2023](../README.md)
+143 articles · [August 2023](../README.md)
 
 - [Tories blame ‘lefty lawyers’ for immigration policy failure](942d1d5d-bc6a-4065-8266-29f326d1c39b.md) · *ft*
 - [TED talks cross free speech ‘red line’ in Xi Jinping’s China](054e6f1e-1399-4a9b-a3a7-8bb36f614b97.md) · *ft*
@@ -20,6 +20,7 @@
 - [Russia’s war on Ukraine holds still more pain for European business](29d1618e-b6da-45d0-a7cf-067735aca1d6.md) · *ft*
 - [Can I be a trustee if I’m the main beneficiary?](1b47bc6a-eb08-4745-8929-3a3cb3bcf6a3.md) · *ft*
 - [Why the West Village is best... again](3251c2fd-1007-496e-b876-88ef8149704f.md) · *ft*
+- [Gap doesn’t need to be more like Barbie. It needs to be like McDonald’s](ef78a0bb-8cef-4972-82c8-4eaeace74f26.md) · *ft*
 - [Cruel summer — an Amy Hwang cartoon](f66b9e13-4e56-4671-898f-cd582ba82128.md) · *ft*
 - [Abu Dhabi oil giant builds internal ‘investment bank’ to chase $50bn in global deals](f9f2676b-db78-4e7c-88d6-22e32c849687.md) · *markets*
 - [Italy joins wave of windfall taxes on banks across Europe](a1fb90a5-46e4-4a16-acc9-a1dbebebd3c7.md) · *ft*
@@ -42,6 +43,7 @@
 - [Holiday in Belgium, says Tui boss, after scorching summer](8c8f32c2-a165-4d24-b407-67d52ce4c16a.md) · *ft*
 - [Frantic battle for selection among wannabe MPs ramps up](bbe76105-95fe-42d7-8d95-2b15b8cd20c8.md) · *ft*
 - [US stocks slip as investors look to inflation data](84d11563-e245-485e-b058-0eb30e9ed897.md) · *markets* (equities)
+- [AstraZeneca signs vaccine deal with China’s CanSino](89a2e92b-6771-44fe-8958-b4b21f8bbe3d.md) · *ft*
 - [Northern Ireland police try to calm officers after huge data leak](339976ab-d333-4dcc-aedf-12d123d49349.md) · *technology*
 - [ECB finds its press conferences sway markets more than the Fed’s](f5e342e0-868c-4067-9c2b-64579913f7cf.md) · *ft*
 - [China learns the D-word](150c0c9c-6182-4dd8-b330-be66a11d4226.md) · *alphaville*
@@ -53,6 +55,7 @@
 - [Cathay Pacific on track to end three-year streak of annual losses](dc2ef07a-30de-4178-b215-fbc61ed4550c.md) · *ft*
 - [Can COP28 really try to ignore fossil fuels?](f107b6d2-d690-4bd5-9f5e-52f2c15b3e06.md) · *markets* (gillian-tett)
 - [World Bank freezes new lending to Uganda over LGBT+ crackdown](ef810757-6191-4d30-9977-57b44948b899.md) · *ft*
+- [Windfall taxes are a dangerous form of political meddling](7a77642d-dd5a-4564-8c08-72129866dfe1.md) · *ft*
 - [Starmer won’t give the Tories an opportunity — that’s their opportunity](c70a0522-aa06-4c47-81ee-95d01ab332f7.md) · *ft*
 - [Disney/Penn Entertainment: House of Mouse goes all-in on sports betting](299aacb4-b521-46d8-bcf1-56ccaec23c58.md) · *lex*
 - [Four large UK lenders announce mortgage rate cuts](03e039ad-93eb-48b3-82f5-fdb87268b75d.md) · *ft*
@@ -72,6 +75,7 @@
 - [If a country defaults and no one is around to notice it, does it matter?](95a129bd-c295-4107-bec5-e62a4fa28153.md) · *alphaville* (markets)
 - [Could loneliness explain why Trump won?](6bbabd62-a006-403d-ba8e-03ee6d3a46e3.md) · *gillian-tett*
 - [The Stirrings — a coming of age in the north](c6987b0a-ac03-4ac5-9f42-67c06cd06b49.md) · *ft*
+- [Soft commodities: orange juice gives a taste of coming volatility](9619df30-cdf7-49ee-abf3-6583f2b0bcf9.md) · *markets* (lex)
 - [Ljubljana feels the impact of overseas buyers](b09080f1-542f-4200-8a79-f9278bc3e573.md) · *ft*
 - [‘Five days? No way’: The great office stand-off](06f5706b-65da-4a3a-8de2-ac6295fbfe23.md) · *ft*
 - [A Section 28 musical and a ghostly sex farce at Edinburgh’s Traverse Theatre — review round-up](33ec298d-1e62-4c2a-b099-f81f1a1565d6.md) · *ft*

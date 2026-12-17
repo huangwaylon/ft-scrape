@@ -1,6 +1,6 @@
 # 2023-08-18
 
-124 articles · [August 2023](../README.md)
+127 articles · [August 2023](../README.md)
 
 - [England to face Spain in Women's World Cup final](f4734d8c-b35b-4c64-b12e-a8344435d99a.md) · *ft*
 - [Bitcoin shaken out of lull by SpaceX sale worries](062aab9a-c31d-4e87-b032-a0cdde0810d6.md) · *markets*
@@ -30,6 +30,7 @@
 - [Grab your popcorn: the Sculptor hedge fund saga continues](cdf78405-f73f-4c79-8d3e-efc423d0358d.md) · *ft*
 - [Bid for US Steel promises national security through consolidation](19ef2f73-8898-4999-a1f9-8c761f5ecaba.md) · *markets*
 - [Five new ways to support Ukraine](cfab0b7f-f891-4e19-ba95-c3876ece6c70.md) · *ft*
+- [Social media finfluencers embrace the rules to reach a new audience](fd8230d8-0680-48d8-99aa-fc2ae95f8ef2.md) · *ft*
 - [Introducing: The Russian Banker](9c487809-2ab4-49fd-907f-f2277965a412.md) · *technology*
 - [Japan’s core inflation slows as energy prices fall](29b9fd69-87c7-4797-9170-614603f55faa.md) · *ft*
 - [How pasta became political in Italy](e668042e-1e58-45cc-8793-8f273a037390.md) · *ft*
@@ -100,6 +101,7 @@
 - [Directors’ Deals: On the Beach founder buys in](bf33ef68-8a0f-4816-92af-70c76ec6d6d9.md) · *markets* (equities)
 - [One year on from Biden’s Inflation Reduction Act](edc8f101-b16a-455b-a67f-4fa593d0ec39.md) · *ft*
 - [Angela Rayner defends Labour party’s stance on workers’ rights](1b4d4493-d62c-4556-aa4f-f2b295aec979.md) · *ft*
+- [SoftBank deal with Vision Fund values Arm at $64bn ahead of IPO](cf3f028d-c747-4b25-82e6-9abbc26da5e0.md) · *markets* (technology)
 - [What can the UK do about its inflation problem?](23d87d51-0a9a-485b-bce2-d0ba3b77210c.md) · *ft*
 - [Hoteliers take to high seas and railroads in hunt for ultra-luxury travellers](41531c9e-9e7d-44ae-8be1-d131dc74f17b.md) · *ft*
 - [Inquiry launched into murder of seven babies at English hospital](c0033fb5-b1f4-44aa-aca5-28096fce9eb6.md) · *ft*
@@ -108,6 +110,7 @@
 - [The AI wave will only benefit smart stockpickers](7283d1b0-80b1-4fe7-b077-df28c5ca035e.md) · *markets* (equities, technology)
 - [Political violence in Ecuador damages socialists’ chances of regaining power](4761f282-92bb-4ea0-a114-689a57e19296.md) · *ft*
 - [Britain’s intergenerational unfairness: reality or myth?](2f4057cf-6d1a-492e-8af3-46a7b239a909.md) · *ft*
+- [Ecowas finalises plans for military intervention in Niger](bd5dff9a-47a6-4617-ba95-fd97cd5ceeae.md) · *ft*
 - [Letter: ‘Unprecedented’ lost its edge — through overuse!](b635ebed-5085-4878-a7a8-7fd0c2a8601a.md) · *ft*
 - [Letter: Did Russia’s priests have a part in Putin’s palimpsest?](d09a8e95-35a6-46da-a7a8-e8b92cd764e1.md) · *ft*
 - [Letter: Here’s a bit more to chew over in the obesity debate](4c993cc3-f2af-45ea-aff0-583ec3360981.md) · *ft*

@@ -1,7 +1,8 @@
 # 2023-09-01
 
-134 articles · [September 2023](../README.md)
+139 articles · [September 2023](../README.md)
 
+- [Irish manufacturers buck European trend with rise in activity](03cef5ac-dbf2-4d4a-8f37-e48dae091551.md) · *ft*
 - [Hurricane Idalia leaves Florida flooded](2ad38e5a-a231-481c-9e18-c46ca72d28a6.md) · *ft*
 - [iPhone billionaire shakes up Taiwan’s presidential election](5200aacf-45f0-4628-85c5-4c80036b728b.md) · *ft*
 - [Training ticks up as watchmakers look to plug skills gap](f3b4a2d8-2807-42e6-a6dc-345971cb2e57.md) · *ft*
@@ -55,6 +56,7 @@
 - [FTAV’s further reading](e5c86763-9b4b-41c7-ba1a-87ded2ad13d7.md) · *alphaville*
 - [UK house prices fall at fastest pace since 2009](001deea0-5273-4fb8-b90e-7e80b9c5ca1b.md) · *ft*
 - [Direct Line to spend £30mn on refunds after overcharging customers](3dd4acf7-f169-4e37-8ae7-168f1ccbecf1.md) · *markets*
+- [US stocks advance over course of week full of economic data](432a912e-b7bb-44f0-91d5-72ef7ce357b7.md) · *markets* (equities)
 - [A Sri Lankan debt twist](2f68ec92-0473-4ebf-bd1c-cd810732a857.md) · *alphaville* (markets)
 - [16 ways to nail studded style](7552f7e8-15f6-43f7-8acd-f6d68e6509ff.md) · *ft*
 - [Sofia Coppola can relate: an exclusive interview](ac67670e-f530-41b1-9283-0b495a5ef847.md) · *ft*
@@ -80,6 +82,7 @@
 - [Zelenskyy boasts of new long-range weapon days after strikes inside Russia](5e87cf08-2285-4297-bd3a-28f7b38753ed.md) · *ft*
 - [A momentous climate case could force countries to do more](9da70dde-5904-4469-90bf-1248e906b721.md) · *ft*
 - [Sony: more features for PlayStation are best bet for sales growth](5fa4b290-d395-4c41-90ca-7355f7fd8a2b.md) · *lex*
+- [Grayscale faces ETF war after winning bitcoin battle](5a90b1ab-e9fc-4620-aeb7-6d0095efca8f.md) · *markets*
 - [FT Weekend Quiz solutions](87aaf648-d733-4a47-902a-2bbb2ed8c84a.md) · *ft*
 - [FT Weekend Quiz: Queen, Mitford sisters and Wee Jock](f96f4014-5e22-402e-98d6-d288be602b89.md) · *ft*
 - [FT Weekend Magazine Crossword Number 655](7dfc8bed-9188-48c2-9c17-f4a183161f67.md) · *ft*
@@ -88,6 +91,7 @@
 - [Tokyo, Seoul and an unheralded diplomatic victory](aa0da42c-eea3-4462-8447-5fd85a6b7977.md) · *ft*
 - [Frasers/Boohoo: unloved British fashion group catches Ashley’s eye](6763ba0a-a9eb-4dfb-aaaf-0d112e350e09.md) · *lex*
 - [Making space for India](7e997c70-5797-482e-a1a9-177dd34b8e65.md) · *alphaville*
+- [PM rewards loyalists in mini-shuffle](44eb82c1-6077-4027-a1c6-9f0ba0519a92.md) · *ft*
 - [Walgreens Boots chief Rosalind Brewer steps down after latest profit forecast downgrade](246c0534-ac0d-413e-b2c0-1e03da6bfc47.md) · *ft*
 - [I’m a bond casualty but I won’t die](1af0e5e8-e50e-47d1-910c-b13fd1a5f7bd.md) · *markets*
 - [Amgen resolves US regulator’s challenge to $28bn Horizon deal](5024d79d-1a8d-4305-8d19-305aaaeaec55.md) · *ft*
@@ -119,6 +123,7 @@
 - [VinFast’s wild ride points to need for stock health warnings](5b8750d2-da8d-49c4-bde0-c3b89cf1d9a4.md) · *markets* (equities)
 - [The world will need to stop piggybacking on US pharma](0c20c518-60a8-4dd0-87be-f03adc8ec0e1.md) · *ft*
 - [Letter: Go Jancis](50f50bec-a67b-4b43-b7c8-c3fe3134cbbb.md) · *ft*
+- [Letter: For port decanters, height equals circumference](5a004e02-1c3e-4101-b807-0a0310eee662.md) · *ft*
 - [Letter: Injudicious juxtaposition](4316461c-3a32-4826-a7dc-e1e1d99c5c89.md) · *ft*
 - [Letter: Why Britain remains stuck in the slow lane](7fcfbdc6-3eda-40b9-b389-214eede8f9b9.md) · *ft*
 - [Letter: When rite is wrong](66c6be6d-65c9-4742-a928-7571e75b181e.md) · *ft*

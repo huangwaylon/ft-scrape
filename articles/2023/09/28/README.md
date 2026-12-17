@@ -1,30 +1,45 @@
 # 2023-09-28
 
-99 articles · [September 2023](../README.md)
+147 articles · [September 2023](../README.md)
 
 - [New gas and oilfield gets approval](748e5423-4168-4d8c-992f-de52f35aff2f.md) · *ft*
 - [China’s top developers lost close to $3bn due to weakened renminbi](3eb70da7-2362-428b-b5d2-923f0fab4529.md) · *markets*
+- [Absent Donald Trump draws fire from Republican rivals](b7bdde15-e47c-402a-865e-149e5b7000e5.md) · *ft*
 - [IBM’s former IT services group plans to separate its China business](b7ee6f8c-356f-44f9-8710-ec6ac7eabaa5.md) · *technology*
 - [Bidenomics and global trade](acee8321-5cc9-4551-943a-3aa0d992022f.md) · *ft*
 - [Christie’s to offer $65mn Monet never seen in public before](248356f2-559e-4880-8887-f01cb31989d5.md) · *ft*
 - [Steel traders raise alarm over imports by Tata Steel UK](84ca2f14-aeba-45aa-98b8-0353c013f9be.md) · *markets*
+- [Risks but potential rewards remain in private company investing](d51f3484-e33d-43ec-a6e0-ff0f98491403.md) · *markets* (equities)
 - [Adani switches UK auditor to firm with four partners](34be1253-dbab-4073-8d50-250c4c923ac7.md) · *ft*
+- [Will Heathrow’s third runway finally go ahead?](a8ca67d4-23e2-4a43-846b-12ea46c7c382.md) · *ft*
+- [England’s drinking water watchdog seeks powers to directly impose fines](f0e805e3-a316-478d-b43c-31c8cf68375c.md) · *ft*
 - [Jersey Shore mobilises against offshore wind power](6c554282-45a4-4e49-a9c5-477a880b1bfd.md) · *ft*
+- [The photographers exploring “the chemistry between humans and nature”](d1fd0202-bdac-4440-81c6-1d21717ecccc.md) · *ft*
+- [My First Million: Thom Elliot, co-founder, Pizza Pilgrims](0029a72f-cf02-4b23-b092-6e970ed3023c.md) · *ft*
+- [Is an M&A revival wishful thinking?](da5fff02-ebcc-442d-8176-ca09b42b5a46.md) · *markets*
+- [Obesity drugmaker’s expansion raises dominance worries for Denmark](c4e8a5e2-6be4-47dd-a995-ffe4eb0b05b7.md) · *ft*
+- [New York immigration crisis exposes tensions among Democrats](d5633f70-dfed-4e08-b971-705516da6b79.md) · *ft*
 - [Should I renovate my house?](b20204bb-6a5b-46bb-8f92-9c61c37f3e0a.md) · *ft*
 - [ECB ‘infinity team’ launches AI experiment to speed up basic tasks](58e4cafe-cb57-4bca-ad4f-b43a98d658df.md) · *technology*
+- [What does China ‘de-risking’ actually mean?](02e743fe-22d2-4789-a860-e29acdfcfd2a.md) · *ft*
 - [A power grab against private equity threatens the US economy](79117c1b-7a1f-411a-8472-d41f8539fad7.md) · *markets*
+- [Austin Osman Spare – occultist, avant-gardist and ‘Britain’s first pop artist’](f8ecb986-f1b5-4df0-9c59-0f2aa2b5fd9e.md) · *ft*
 - [Warlord’s iron grip on eastern Libya survives flood outrage](25885ca3-c2ea-4af4-a2c9-0707de1aad1e.md) · *ft*
 - [A trade reprieve won’t fix the EU’s failures on electric vehicles](ff845844-410d-4e0d-b0a2-72687a7fb275.md) · *ft*
+- [Video: Navigating a new era of cyber warfare](ead3796d-5d5d-4390-9e63-8f1597313935.md) · *technology*
 - [Sarah Lucas, Tate Britain review — smut and sensitivity side by side](8a4856de-f357-4eca-a763-4652eebd6c25.md) · *ft*
 - [Video: AI & cyber — threat or strategic opportunity?](0ccfe59a-983f-48fa-885f-0035491af8bf.md) · *technology*
+- [Bidenomics and global trade](cd6257be-0b8c-4499-84d8-73a987f9c3b4.md) · *ft*
 - [What does China ‘de-risking’ actually mean?](aee1c125-8114-4ec2-9295-b565f8552ed9.md) · *ft*
 - [South-east Asian conglomerates’ returns fall at end of ‘golden age’](c74a8331-60af-4d61-86c3-e0c3cb2ea00d.md) · *ft*
 - [Why Berlin can sway the balance on EU migration crisis rules](67f0a6e5-5fd2-4c85-af37-951fd4b28da8.md) · *ft*
 - [Business braced for red tape from EU carbon border tax](77694fd0-f0d4-4d96-856f-e0998beb59d9.md) · *ft*
+- [The small-cap blues](e68965ca-249a-4761-badf-1c5b2da9bb94.md) · *unhedged* (markets, equities, technology)
 - [OpenAI and Jony Ive in talks to raise $1bn from SoftBank for AI device venture](4c64ffc1-f57b-4e22-a4a5-f9f90a7419b7.md) · *technology*
 - [Taiwan unveils first locally built submarine in pushback against China](90e61099-4c36-428f-b1c6-3d302ae95638.md) · *technology*
 - [China’s EV makers look west as Huawei puts in overtime](1727b85a-b4d8-4669-9e36-8cc45e09a5c1.md) · *technology*
 - [Sunak’s attempted reset is all pain, no gain](799df8f1-d1e4-44b4-939b-1a292c340d6d.md) · *ft*
+- [Rising headwinds threaten US economy’s resilience](dec92561-c4b9-4432-8e59-b4c793484121.md) · *ft*
 - [US stocks rally as oil price retreats from recent high](ef361aa4-cb62-4512-85ae-9eceff9fe894.md) · *markets* (equities)
 - [FTAV’s further reading](edbb1451-9f7e-404d-89cd-192ce346ea50.md) · *alphaville*
 - [Master chess style in 23 moves](858c4d14-93a5-4d37-bb94-fa4632a57bea.md) · *ft*
@@ -33,17 +48,24 @@
 - [Nagorno-Karabakh republic will ‘cease to exist’ from January, says its leader](ed4f7b35-af91-4ac7-b0b3-55604a2edb7a.md) · *ft*
 - [William Hill owner warns on profits following ‘customer friendly’ sports results](966bb395-bda3-4f5a-850d-5ec88264b9b8.md) · *ft*
 - [Burkina Faso’s ruling junta claims it thwarted attempted coup](7b9f13cf-65cf-4262-8853-047fdc10b4ea.md) · *ft*
+- [Non-European companies need not fear the EU’s new carbon border tax](00a3da6c-1a86-415a-8057-2f9e83865794.md) · *ft*
 - [Sony: with game over for Ryan, PlayStation needs new ringmaster](470f44e2-3690-48fb-b7c0-654d6a46654a.md) · *lex* (technology)
+- [The National’s Scottish galleries reopen with light and space but need to tell a better story](8c2767bf-bd58-459e-8996-667b1f7e0998.md) · *ft*
 - [China picks former governor for finance ministry in Xi economic team shake-up](ab8363cf-452e-4c35-9c0b-cd3623a26c00.md) · *ft*
 - [BBC overhauls social media rules for presenters after Gary Lineker row](9e845190-ab1d-400b-8860-2fd81c530494.md) · *technology*
 - [European bond market hit by Italy’s plans for higher borrowing](b956c3cb-fd81-43a6-a0e3-3ebf4ec1bd8b.md) · *markets*
 - [In Paris, Saint Laurent pares back as Balmain ups the flourishes](b918ef97-6dde-4467-b554-5c30b17fcc97.md) · *ft*
 - [The promise — and peril — of generative AI](e6a391c7-bfd2-4eb1-82e5-6bc4eac9b131.md) · *technology*
+- [US warns green transition raises ‘complex’ China security concerns](c3ff5a5b-e410-4b99-b35d-cb5b8058e781.md) · *markets*
 - [Housebuilding in England jumps as developers seek to avoid new energy rules](3d538fe7-b8df-46e3-b263-4b3ba600398d.md) · *ft*
+- [South Africans’ support for Russia is rooted in misplaced nostalgia](a1dbb29c-583a-4868-b2b5-2742dc95ad22.md) · *ft*
+- [US private equity firm takes stake in Liverpool Football Club](a9aa5775-1b61-450e-bb89-cb510cb348d9.md) · *markets*
 - [German inflation falls to two-year low](58d6d841-cab3-40e9-b69e-5ac60899f9e4.md) · *ft*
 - [Evergrande chair put under ‘mandatory measures’ on suspicion of crimes](582e10a1-6e3a-489c-b03d-1f3b8cfbf0ba.md) · *ft*
 - [Bank of England plans permanent lending facility for non-banks](7eb30ea9-3f5b-444f-845b-25c6b5d43126.md) · *markets*
 - [Illegal migration wave raises tensions ahead of Slovak elections](18504c61-4878-46c3-aa99-de00b63fb932.md) · *ft*
+- [Abu Dhabi group IHC sells out of two Adani companies](c7da0eab-660b-444d-aa05-64bb65acb78c.md) · *ft*
+- [Germany backs down on human rights demands in EU migration rules](c8426674-e6e4-4d86-a83c-f2ba61921057.md) · *ft*
 - [Thousands of Apple customers complain latest iPhone models are overheating](78eb7e9a-6197-4b7c-903a-0be00741b5f6.md) · *technology*
 - [Northvolt to build battery gigafactory in Canada](3e44d905-26aa-4355-a9c8-8cf1dce09805.md) · *ft*
 - [UK fined by European Court of Justice in precedent-setting case](cc7f950f-5877-4b6f-9243-c6f93209dede.md) · *ft*
@@ -51,24 +73,33 @@
 - [Hot property: five homes for sale in Cape Town](f535cd65-b312-4624-84b4-b5a568da24f1.md) · *ft*
 - [Black Sabbath: The Ballet tests mettle of dancers in Birmingham — review](7c43dd34-4a58-431d-af25-a427b7c78054.md) · *ft*
 - [Babcock: defence contractor emerges from the depths](05f24555-68fd-4556-a173-15c4e63a66cc.md) · *lex*
+- [The Wonderful Story of Henry Sugar film review — fun-size Wes Anderson yarn provides exquisite rush](e6827b57-20a7-4ae8-8006-eaa644bd2f2b.md) · *ft*
 - [Fair Play film review — erotic thriller trades on forbidden lust at a hedge fund](57ebfd1a-5ca9-418e-a612-e8a21a599855.md) · *ft*
 - [Why the Lib Dem’s Ed Davey doesn’t use the B-word](02aecb74-df48-4b3a-a966-542f8f70866b.md) · *ft*
 - [Return of the Caesars: the making of emperors and dictators](b869362f-952a-42cf-9d2b-f97300d235b7.md) · *martin-wolf*
 - [The Old Oak film review — Ken Loach’s urgent picture of economic distress and xenophobia](cdd4bdad-45ba-428e-ae2f-40a69a70d703.md) · *ft*
 - [Moody’s warns of ‘systemic risk’ from leveraged lending market](8371909f-1d3e-43ed-8b45-81f9b3e55473.md) · *markets*
 - [AMS Osram: rights issue offers to light the end of the tunnel](c2783394-9bf1-4f70-b667-5546c80242af.md) · *lex*
+- [Ofcom defends itself as complaints about GB News show grow](f04b2343-4057-475e-9241-2751c4733896.md) · *ft*
 - [Will Britons accept burying nuclear waste in their backyard?](29961733-a72c-406c-8884-4091c0dfd828.md) · *ft*
+- [Portugal puts national airline TAP up for sale](86f27ed7-8e1e-49d5-bf47-401f918cdcd9.md) · *ft*
 - [How Ajay Banga can ‘stretch’ the World Bank’s balance sheet](18eaad92-ae2d-4b72-ba40-e8d85e8f18b9.md) · *gillian-tett*
 - [From black to red zero in Germany? Don’t bank on it](c3eb09ca-4722-4378-9df9-cd0bb7d3b402.md) · *markets*
 - [UK ringfencing: circular thinking only pays lip service to deregulation](f9a658a2-3290-4e8d-a689-fa50bf5808da.md) · *lex*
 - [Rishi Sunak to tout pro-car agenda in Tory conference pitch to voters](c09f7bca-ed99-4e8c-9a7e-7229023293cd.md) · *ft*
 - [Accenture: IT consultancy can weather spending slowdown](11e19f56-121f-4cd6-bcd8-1b0e1334efba.md) · *lex* (technology)
 - [For business, breaking up with China is hard to do](e0aea9c5-9610-44cb-8968-6ba81ec56828.md) · *ft-view*
+- [Bain hires former UK minister Gerry Grimstone for Saudi project](ebceb973-4ab6-4305-912a-6040ee4f13d6.md) · *ft*
 - [Fed weighed removing SVB CEO from supervisor’s board before collapse](9825fd4e-7a1e-46b9-b48c-7ee74d12c28a.md) · *markets*
 - [Former Goldman and Blackstone employee charged with insider trading](98e632de-410b-4dae-9330-975f35dde959.md) · *markets*
+- [Sweden turns to military to help police combat gang crime](6b470a3a-178b-4f9a-95af-2d4a59b4c982.md) · *ft*
+- [ESPN nears broadcast deal with Tiger Woods’ golf league](8e259d66-1265-460f-b5f6-b48a074ab9b1.md) · *technology*
 - [How high, and for how long?](d7efffbf-3a51-49db-809c-58866ef41c4b.md) · *markets* (equities, technology)
 - [US accuses China of launching global information war](6512ea12-185c-43e6-9d9f-ed1af793e58f.md) · *ft*
 - [How high, and for how long?](ff82c91b-67e6-430e-88cd-01c2b5d573d5.md) · *ft*
+- [Tesla’s black workers faced widespread racism, US agency alleges](e2804670-6436-48fb-8fd0-c9da5599e90b.md) · *ft*
+- [FirstFT: Global financial watchdog to probe hedge fund borrowing](10dc7690-4a2c-4233-a90d-f1224d56e9f7.md) · *martin-wolf*
+- [China looks to relax cross-border data security controls](b1f9a792-1abe-4ca1-9818-b2b8ad266029.md) · *technology*
 - [Letter: Drill down for the real cost of the UK oilfield approval](24348388-6ee2-4a5c-b872-3cc7b1587595.md) · *ft*
 - [Letter: Some realpolitik is what the conflict needs now](5918cf33-a912-43e4-8988-05e76aa601f4.md) · *ft*
 - [Letter: Let’s use Russia’s assets to buy off Russian troops](0c49654e-2986-4f30-a77b-a50f08f8c727.md) · *gillian-tett*
@@ -81,23 +112,40 @@
 - [Letter: Britain should heed China’s English language lessons](74a92dcc-f0e0-4bc3-b903-645bfaf97927.md) · *ft*
 - [Letter: Making a bad impression](5c88b8b0-608b-4e7e-b4b7-96ccdffd2b11.md) · *ft*
 - [Letter: In an age of greenwashing, appropriate fund names matter](d186dc43-866e-4d08-82a3-e960c9260249.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](08cd1e75-2eba-407a-aa35-14c9c236928d.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](0f0fc498-caec-4248-9d7b-8e834b1851d3.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](12bec9c7-4da7-4e87-8c14-b35067c83a0a.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](1c0d41ef-f55d-4da6-a646-31936878ec84.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](1c8d6700-dd80-4556-9ad6-ca2e3bc472bb.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](1decfccf-7b28-4b1f-ab23-fc6b80b0eb85.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](2121dbdd-534c-4b89-b409-d198ec16f550.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](2902af94-c2a4-43b7-87b2-09cbb28bc908.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](2e2bb2ae-160c-4801-a537-eefa3575da2e.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](2ee8b574-ecea-4b19-ab4b-d1c230606540.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](323e0670-ff7d-4781-b45c-521da043e9a9.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](34ad4276-b820-4e66-8e9c-dc3a685c721e.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](3854e24a-3653-430d-a537-1e37654dadbd.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](39e8a491-2a05-4470-a1dc-330a4041c1a0.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](3ef3599a-c261-4509-9afc-889d3a56b2dd.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](4908e75e-2e6d-46c0-8bd4-8d05a49b9b7a.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](553a3074-68c7-4a36-a18f-59d8fd82b677.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](56c15fee-66d3-45e1-b703-37ccc56e80c2.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](5946b3c3-5896-4196-bf05-58ce41c2dac5.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](6c568006-1bc6-40db-83ed-507e56ae0882.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](8352d50b-3171-4e31-b88e-7227675535d5.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](840233b3-e801-41c6-9591-6ed696af0c46.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](888569de-2bc1-4092-9926-4ea5bf99e721.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](8d9af0ab-71e5-4470-804d-a8ce6b1e64f4.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](93424aed-4649-413e-a1b7-b39c8c6df2f5.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](a608659d-d9af-4fd6-9eb5-267191c8ff9b.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](a6dee120-ef90-4e0e-9e92-4366b5b532bc.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](ad57b0ec-d41a-45e9-bb9e-1c3ee17ceff5.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](b2d91d5e-cb78-420b-a042-dbf01ee11640.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](bb3d44b1-4b1d-4b95-a301-e3b5c6795447.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](bf743e6f-a73d-48d2-81c3-053d4ef74f81.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](c6f36952-0f36-4e95-96fb-3f609f554c33.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](d1989b06-7225-4dbf-9ea8-4a5bed193ff6.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](eb1a8526-499b-4d2e-bafe-3174d703a100.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](ee6893bc-9850-4339-a525-06ce58e682ba.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](f6f4cb40-8862-47e3-9cfa-6d383136c295.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](fe4b6432-6c92-4395-814f-784452f8c4a5.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-09-15
 
-129 articles · [September 2023](../README.md)
+132 articles · [September 2023](../README.md)
 
 - [Taiwan opposition candidate to push US for clarity on defence commitments](4df769a4-f5b3-4fd6-bc5d-9001132c2def.md) · *ft*
 - [CAA’s top team eyes over $200mn payout in Pinault deal](a28fcb5e-5c25-466a-ba39-d4b36c98a22f.md) · *markets*
@@ -11,6 +11,7 @@
 - [Corinne Bailey Rae opens a new chapter with Black Rainbows — album review](764707da-cf09-424e-a71e-de163e7e1e6f.md) · *ft*
 - [GameStop: from YouTube to Wall Street to Hollywood in Dumb Money](3d677a95-a40e-4223-a888-d6e621b3321c.md) · *ft*
 - [The Two-Parent Privilege — we need to talk about kids with single parents](14b0873e-c7cf-4927-aebe-71d562645bd4.md) · *ft*
+- [Newly listed Arm faces its next challenge: jump-starting growth](0c802a5d-cd01-40f8-b209-7b9347c1634d.md) · *markets* (technology)
 - [The art of making good mistakes](611e8222-ccd3-41e5-af50-02dfca6415d8.md) · *ft*
 - [Mitski: The Land Is Inhospitable and So Are We album review — richly sonorous mysteries](e59e8890-34bb-4a3a-b389-9e0b69f530ab.md) · *ft*
 - [Daniel Lee — can lightning strike twice for Burberry’s star designer?](159a111a-860d-4fe0-a6d3-3fb62e61057f.md) · *ft*
@@ -48,6 +49,7 @@
 - [Copper as lifeline and as investment](d84e7f77-3d37-4112-a391-ca97ca31917f.md) · *unhedged* (markets)
 - [The financial replication crisis revisited](04894c59-ff73-4253-9812-00fefbf822aa.md) · *alphaville* (markets)
 - [Cayman Islands to open Singapore office to lure Asia’s wealthy](a8569842-e1d1-46d6-915e-5f0705634a4f.md) · *markets*
+- [Starmer prioritises control over unrealistic aim of ‘stopping the boats’](015b1861-c3d9-426f-9f01-338ff8f48839.md) · *ft*
 - [Men’s style goes back to school this autumn](349a53d7-e721-4ed4-9ae7-837383e34cd2.md) · *ft*
 - [Why menswear needs Martine Rose](db11c231-6ff9-484e-8c5d-747a525b5363.md) · *ft*
 - [Miami firm 777 Partners agrees to buy Everton Football Club](a79678b5-dfac-4fe9-9fd0-3a408ca6b2fc.md) · *ft*
@@ -78,6 +80,7 @@
 - [FT Weekend Magazine Crossword Number 657](480b3fcc-b0b4-4e88-957d-92fe915bb7b3.md) · *ft*
 - [Warhammer retailer’s ‘healthy growth’ sends shares up sharply](fd06a040-ea5e-4f60-9052-281497f8fa2f.md) · *technology*
 - [MGM and Caesars employees’ logins ‘hacked and traded’ on cybercriminal forums](3428d3b3-7283-4650-bd5d-2120b52f70cd.md) · *technology*
+- [UK train drivers announce strikes targeting Conservative party conference](12372689-0bb8-4585-bbbb-e895b821e419.md) · *ft*
 - [Boards tighten the rules on executives’ office romances](7cc0c279-4432-4a26-87ff-6497c1528ebd.md) · *ft*
 - [Dominic Raab and other Tory MPs prepare for life after parliament](97164016-9f18-4139-8acf-867ff6a52234.md) · *ft*
 - [Marcelo Claure’s Latin America fund makes first investment](1ba07cd2-5938-4a2b-bf21-61fd4178efb9.md) · *technology*

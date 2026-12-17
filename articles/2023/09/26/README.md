@@ -1,6 +1,6 @@
 # 2023-09-26
 
-86 articles · [September 2023](../README.md)
+105 articles · [September 2023](../README.md)
 
 - [How TSMC’s chip plant is shaking up Japan](09f0ae79-8935-4070-ab52-dc828b770dce.md) · *technology*
 - [Letter: Reminder why UK needs an industrial strategy](4db3e876-3dde-43f5-a4a4-1425d0e2b4f8.md) · *ft*
@@ -8,21 +8,26 @@
 - [Letter: Sunak should add public speaking and Eton ‘oiling’](56d91619-61ef-4dee-bbdc-474bcf038d7d.md) · *ft*
 - [Letter: Biden has to communicate stimulus counterfactuals](fdd413a2-98fb-43a3-8b6f-332a6e3b3f79.md) · *ft*
 - [Letter: China catch-up unlikely to stop any time soon](038d5f66-5bd0-4977-81f8-998d775428a0.md) · *martin-wolf*
+- [Government looks to scrap HS2 link to Manchester](efa93a0b-2f17-40c7-a4b6-8c5252ad8daf.md) · *ft*
 - [Hong Kong fraud probe tests city’s pro-crypto stance](74a88386-189f-44f3-b173-a77c97b2943c.md) · *markets*
 - [Indonesia vows to sue UK over Airbus corruption probe settlement](dc0720ec-b381-4f5b-8bba-44fb09408522.md) · *ft*
 - [#MeToo’s mark on industry](18ca3e1b-df43-4e91-91c2-519901df4cdc.md) · *ft*
 - [The calculations behind Rishi Sunak’s potential inheritance tax shake-up](3996c757-3395-413c-a490-3af257cab18f.md) · *ft*
 - [Victoria’s Secret returns to TV — but its challenges are bigger than branding](5d40d725-24ea-480f-8c9c-05d281006e79.md) · *ft*
 - [The best pubs (and a wine bar) in London’s West End](a8bf4371-4f09-4ec6-b7ec-556d343f367a.md) · *ft*
+- [This Is New York review — exhibition captures the city’s unique joy, terror and exhilaration](0f7b0a94-029b-4d67-8542-03b4c4762744.md) · *ft*
 - [Streaming will transform video games just like Netflix changed TV, says Ubisoft](71858db3-b1b1-4b53-b25b-3f2402a2fbf9.md) · *technology*
 - [Net zero was never going to be an easy win for workers](9471cb3a-39ec-49d3-893d-967e234932bc.md) · *ft*
 - [Poland’s lurch to the right ahead of elections unsettles Brussels](7bf2544e-e6fa-4289-86d5-b3595519b658.md) · *ft*
 - [Joe Biden and Donald Trump plan rival Michigan trips in scrap for union votes](fb7f6cf7-0344-44ed-b69d-8169fac6dfe9.md) · *ft*
+- [‘We were betrayed’: Armenians on the run after Azerbaijan’s blitz attack](2b58293b-6a81-45a2-9271-9b197f4c6655.md) · *ft*
 - [Dad died nearly a year ago: I'm still grappling with his personal finances](b8b03bf0-3e5e-4ec7-ae00-f56100c5a2f4.md) · *ft*
 - [South Korea optimistic of inclusion in key world bond index](9e31a111-5186-4532-a970-029cf34dc2b7.md) · *markets*
 - [#MeToo’s mark on industry](a64c991f-0b64-4880-a754-b10eb45a1f85.md) · *ft*
+- [Can Jane Fraser save Citigroup and herself?](1a5951ee-dbd6-4ac7-8249-ed8a9d706339.md) · *ft*
 - [Who’s afraid of the Treasury basis trade?](c7c93595-6cd1-4714-9ad5-01aa47b1bf5d.md) · *alphaville* (markets)
 - [Germany drops stricter energy savings requirements for houses](5a8f5da1-b201-46d8-8aa3-289f29527af8.md) · *ft*
+- [Anti-ESG investing](0caf08cd-88d8-4c17-b694-b5ed757b0b47.md) · *unhedged* (markets)
 - [Water companies in England and Wales told to cut £114mn off bills](c6444117-69fb-42d4-b44c-aacab19c6348.md) · *ft*
 - [FTAV’s further reading](df5c89f0-b543-4ec4-9b39-d3705e78f9e6.md) · *alphaville*
 - [Ed Davey’s defeat on conference floor crushes Liberal Democrat hopes of abandoning housing target](58a0d149-dd54-4925-b8e1-9d0e2764e98e.md) · *ft*
@@ -35,6 +40,7 @@
 - [What the world should expect from a second Trump term](3b15d02c-9835-481d-8ee7-b1ebcebe23e6.md) · *ft*
 - [Sterling heads for worst month since Liz Truss’s mini-Budget](84140712-8532-44cb-b4e0-b3f4a1f7c270.md) · *markets*
 - [Block: merchant payments innovator struggles to defend home turf](f4f2a002-6dcc-4b67-bb9b-470c64b1aa5e.md) · *markets* (lex, technology)
+- [Fact-checking Liz Truss’s debt interest claims](126d75b7-46a4-4c77-8210-35da3348527d.md) · *alphaville*
 - [Japan gaming: Capcom brings street fighting spirit to mobile games](90fc6ca1-bf41-4033-81eb-3192a44d4b89.md) · *lex* (technology)
 - [EU in talks with Moderna over new vaccine supply deal](1c493474-dde1-4441-87c3-01e136c1bbd4.md) · *ft*
 - [London policing crisis stoked by rejection of ‘mutual aid’ by other forces](ca426149-11b1-4bfa-9d85-6a8eaa860ecd.md) · *ft*
@@ -43,25 +49,31 @@
 - [Former Wirecard executive linked to alleged Russian spying ring](25058ffb-3408-429b-ab8c-582bd49531ef.md) · *ft*
 - [When economists tackle happiness](bf373031-e196-406e-be61-905eabf01d15.md) · *alphaville*
 - [Chase UK to ban cryptocurrency purchases over fraud fears](e02ffd47-18a9-4017-b6fc-2ea388f85f2a.md) · *markets*
+- [Lib Dems set out plans to speed up cancer treatment in England](00bbe6b3-08d9-4264-b379-7ad3cf4aaab9.md) · *ft*
 - [Smiths Group: energy transition should help UK conglomerate to shine](e85eab91-b580-42af-87b5-1c70cc7c3137.md) · *lex*
 - [When an auction hunter becomes an auction seller](aed0c99c-7f29-4a45-a57f-276edb8e1d07.md) · *ft*
+- [Wine’s war on terroir](04335c16-8641-4345-8225-5853e157985a.md) · *ft*
 - [Amazon using monopoly power to hurt consumers, rivals and sellers, FTC claims](5b27f142-613f-437c-890d-7abe1be6d819.md) · *technology*
 - [Greece to integrate irregular migrants amid labour shortage](1f2c3997-a783-4d7f-9823-4043720e9708.md) · *ft*
 - [Diesel/Russia: oil sanctions help tighten supply for industrial fuel](b12dd4b4-2da8-404c-9262-290e1d89cbf4.md) · *markets* (lex)
 - [Saudi official meets Palestinians as diplomats step up talks on regional accord](89fdec50-886b-40bc-8357-f2751d77eb05.md) · *ft*
+- [‘Inverse vaccines’ could turn autoimmune treatment upside down](1cf78ad3-5d01-46c5-966c-f5ff34c995ff.md) · *ft*
 - [Disney/Comcast: tug of war for Hulu ropes in House of Mouse](ed84b390-909f-4115-a01f-79a7d0b4b509.md) · *lex*
 - [European carmakers risk missing out on critical minerals, Australia warns](cf455166-1a5e-40b5-8f04-04a8900996bc.md) · *markets*
+- [Joe Biden joins striking autoworkers on Michigan picket line](f91ae5b7-6d4f-4cb4-875e-f173da7d02c9.md) · *ft*
 - [Nigeria’s Senate confirms new central bank governor amid currency rout](78326dcf-f393-4607-8573-9845db052cf0.md) · *markets*
 - [Greater Manchester mayor proposes compromise on HS2 rail line](a419da7c-7cc0-437b-a9e8-33e065d0a50a.md) · *ft*
 - [Developer halts onshore wind farm due to rising costs and windfall tax](bb76a4c0-0b5d-4b18-8387-2143e4f1e064.md) · *ft*
 - [Wells Fargo and Centerbridge team up on $5bn private credit fund](280f25aa-8f1b-4aac-a30c-0df81810028a.md) · *markets*
 - [The strong US dollar gets stronger](aa5ab07f-8272-4802-8625-79c6e4d01bdf.md) · *ft*
 - [How Venezuela lost Citgo](6f0f7b92-e6dc-45d1-b065-58acf314e8a9.md) · *alphaville* (markets)
+- [Donald Trump committed ‘repeated’ fraud by inflating real estate value, New York judge rules](14be758b-b730-4981-807c-64a434978e37.md) · *ft*
 - [Correction: Has­bro](55c73e92-7265-4e7e-9ecb-d045218478d8.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](034dfd9c-3d69-48a9-84c2-15b2a2f79ca9.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](05fc08bb-73c2-4b92-ac8b-35d9b1cdc9b6.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](0608e47f-33d5-46d1-8bc2-4fb1b27f4ece.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](0614e183-f39e-4f20-ad16-a8f15ba7468b.md) · *ft*
+- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](13598b42-0046-41e9-90ea-f844eb614084.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](1a9be7c5-a9a9-4901-8cd1-1205058f9c90.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](291189e1-0b13-430e-b5c2-39c8a4cc0af0.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](2afaf331-001c-47df-ba7a-17fe4d4b8fa1.md) · *ft*
@@ -69,11 +81,15 @@
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](3cb844ae-4537-40ad-8df8-ec041f9cdfa0.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](4e50da0d-f79d-420e-91c6-fa8c48e0f604.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](53fc72d3-c2a0-46d2-af58-32b95fb1763b.md) · *ft*
+- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](63003b0e-9e5e-49ba-a132-eddc3da2ec23.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](79aa402c-c640-4888-a911-5252c2936b57.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](7a1ec482-89bb-43ec-95df-b3ea8cdb7057.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](85cec879-ec12-4b9d-9816-a00e945d9beb.md) · *ft*
+- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](89f21759-a06a-4d9f-8af5-46211cc71847.md) · *ft*
+- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](8d6e5062-f03b-445f-bcf5-4c8d2572cb79.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](962fd502-1fc2-4a6b-94eb-5efc2e89d952.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](9f55e567-032e-4c46-8c15-293c1feb529a.md) · *ft*
+- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](a491d0f7-2bdc-405a-b7e4-97819d5cf984.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](b114a691-d667-433d-931f-41d7acd9f6c5.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](cec36d7d-ddb0-4261-ab9b-65617e202f56.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](d425ceac-c1a9-4992-a10b-1ca7cdec92d0.md) · *ft*
@@ -82,9 +98,12 @@
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](f3ee45bd-d866-49d2-8a76-b1f9da5fced0.md) · *ft*
 - [Letter: How UK students can be assured of value for money](cfc7d3bb-19a1-48e6-abd9-5e4e11e2bf19.md) · *ft*
 - [Letter: China ‘de-risking’ in turn risks a wider global divide](0adfcc81-48b8-4edf-afba-bc46dc4797fc.md) · *ft*
+- [Letter: Osborne pigeons are coming home to roost](ed5de765-246d-4a31-b455-aa1f92cfcd05.md) · *ft*
 - [Letter: If I understand Sunak’s EV policy correctly . . .](a60e9849-3d39-4d31-9ae8-ab164ecdfd19.md) · *ft*
 - [FT Crossword: Number 17,533](68ba27dd-31b8-4b9e-8e88-985ea1bce9be.md) · *ft*
 - [Australian vineyards struggle to stay afloat amid wine glut](90e63dc8-8d97-4b08-9299-f6457f41352b.md) · *ft*
 - [Scrapping UK inheritance tax hands £1mn to richest 1%, finds IFS](88dd6f98-2d08-43dd-bfe9-5fb2bb1c9727.md) · *ft*
+- [Letter: EU single market is a project Adam Smith would understand](10f8a1d1-2486-4559-82a8-6bf323857f69.md) · *ft*
+- [Letter: London Fashion Week’s harmless bit of fun](6e8abd05-d219-4fe9-a523-f21a679bf11a.md) · *ft*
 - [Letter: Oil and gas demand ‘will be massive for decades’](0657564e-f48a-4297-a06b-c240dd701c4d.md) · *ft*
 - [US autoworkers strike: when will dealerships run out of cars to sell?](4da6406a-c888-49c1-b07f-daa6b9797193.md) · *ft*

@@ -1,8 +1,10 @@
 # 2023-08-21
 
-118 articles · [August 2023](../README.md)
+123 articles · [August 2023](../README.md)
 
+- [Letter: Bosses must embrace their climate-conscious staff](43259f37-1968-4868-99e7-e73387d4addb.md) · *ft*
 - [Letter: Why Europe’s democratic deficit myth lives on in UK](285195bb-08bf-4878-9b41-16132b225dc1.md) · *ft*
+- [Letter: Milei offers Argentines orthodoxy on the economy](0486ddd2-3460-44bf-976d-ed6ed15d2031.md) · *ft*
 - [Investor Boaz Weinstein leading rival bid for hedge fund Sculptor](4b5f24b4-8485-4022-bb61-65d3589780b6.md) · *ft*
 - [Relevent Sports, the billionaire’s media group selling football to America](18f1a34b-22e4-4ee1-b522-403eeec073a7.md) · *ft*
 - [Ukraine war thrusts fertiliser minerals to centre of food security debate](638d6913-fec9-490f-90b0-5e6d3269d093.md) · *markets*
@@ -38,6 +40,7 @@
 - [FTAV’s further reading](3d204be1-0985-494f-998a-c8503132d4cc.md) · *alphaville*
 - [China’s confidence deficit](5100279b-d063-4f31-aa9d-f36e5de99c47.md) · *unhedged*
 - [Beware, a 2023 Spac oddity](0ee1ae81-b457-4127-ab43-fecc245672d5.md) · *alphaville* (markets, equities)
+- [Crest Nicholson warns on profits as interest rates deter homebuyers](1365c69d-6c46-4482-8e95-073b3fc1e0d6.md) · *ft*
 - [Australian prime minister Anthony Albanese arranged PwC internship for his son](ee94feb7-b8e9-46be-9841-9abf7a22bd68.md) · *ft*
 - [Football fandom doesn’t come naturally to politicians](848c065f-2421-4bf5-9d7d-863ab98535ad.md) · *ft*
 - [US Treasury yields hit 16-year high on fears over interest rate outlook](1ed06fa6-8e4a-4dc8-876b-9e0c4b12cc48.md) · *markets* (equities)
@@ -46,6 +49,7 @@
 - [European gas prices rise on growing prospect of Australian LNG strike](3422e61b-2869-44b2-8cc4-f26cf45dbe46.md) · *markets*
 - [How my AI friend ‘Pearl’ helps me manage my diabetes](2dee3eb0-5e7e-465e-b8c0-595647125d7f.md) · *technology*
 - [High spirits: Toronto’s best rooftop bars](ba66759e-6414-416a-96e3-22b506678246.md) · *ft*
+- [Mukesh Ambani’s $19bn financial services company makes weak Indian market debut](279f36f1-3076-4e1d-b09a-36436ad12a8f.md) · *markets*
 - [China hits the east Asian demographic wall](8206671b-acae-47a3-94df-dfacc94b9c6c.md) · *ft*
 - [The unlikely eco-warriors of US courtrooms](2ddab604-b47d-41db-bbd2-9d364787c25d.md) · *ft*
 - [Why China remains hungry for AI chips despite US restrictions](47f7aefc-3ec0-4f66-80a1-24dcc551a845.md) · *technology*
@@ -62,6 +66,7 @@
 - [Stormzy, All Points East review — London rapper delights with singalongs and soul-searching](f9ed9b09-faf8-4194-9999-c1363c85c363.md) · *ft*
 - [The Yellow Wallpaper, Copenhagen review — unsettling new opera takes on motherhood and mania](8ec2593b-6db3-4cba-9bb5-13458e3d7fbe.md) · *ft*
 - [Can King’s Cross provide a template for UK regeneration?](7421db66-3b79-451d-91f3-ed7e8462fdf5.md) · *ft*
+- [San Francisco: office vacancy rates track crime hotspots](3c930583-b0d8-4254-a0ba-96c2a5fca01a.md) · *lex*
 - [Piaggio/Colaninnos: Vespa is likely target for buyout sting operation](2334ecae-19e5-476c-821a-f6d2ab0b9302.md) · *lex*
 - [Why Treasuries have been clobbered lately](b6e99863-cdd3-4b63-af08-2e7f9afdcec8.md) · *alphaville*
 - [Endgame, BBC Proms review — György Kurtág turns Samuel Beckett’s absurdist play into a haunting opera](4265bf06-fa3e-4096-98e7-183906be30a3.md) · *ft*
