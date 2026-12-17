@@ -2243,5 +2243,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "83cd8f09-9775-43af-9fce-d1703a22faf0": {
+    "firstSeen": "2026-12-17T22:14:58.227Z",
+    "feed": "home",
+    "title": "New York passes bill targeting Amazon delivery model",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e1ec8814-a5fd-4137-a4f8-8ed94122995c": {
+    "firstSeen": "2026-12-17T22:14:58.227Z",
+    "feed": "world",
+    "title": "FirstFT: Nasdaq soars as AI optimism returns",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
