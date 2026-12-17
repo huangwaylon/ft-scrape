@@ -1,6 +1,6 @@
 # 2023-06-17
 
-20 articles · [June 2023](../README.md)
+23 articles · [June 2023](../README.md)
 
 - [Calls for reform of UK abortion laws after woman jailed for late termination](b41f74a8-026d-412e-9ebc-1e406fbaf699.md) · *ft*
 - [Martin Wolf on saving democratic capitalism: Hillary Clinton](def64183-2881-4242-abd8-c546883bcf1e.md) · *martin-wolf*
@@ -15,9 +15,12 @@
 - [House museums #21: Handel Hendrix House](248398c2-cda8-4361-abfb-a5df5dc16844.md) · *ft*
 - [Parallel lines: designs of a different stripe](35171b05-7e68-45da-aaba-5218f61c9b54.md) · *ft*
 - [Switzerland passes law to cut carbon emissions after fractious referendum](66d6de29-e8cf-4d4a-ab36-7a754a92bc1b.md) · *ft*
+- [Labour lifts its boycott of crisis-hit CBI](4f03c13e-2d86-4d97-bc6e-c03ef2605021.md) · *ft*
 - [Drugmaker warns US data rules threaten access to Alzheimer’s treatment](8596a170-bad1-4e32-b11b-37e1b1daa4ab.md) · *ft*
 - [UN climate summit female delegates reveal bullying and harassment](0ff09ae9-276e-4fc7-b90c-df27c5bc975e.md) · *ft*
 - [‘The settlers are strong and we are weak’: West Bank Palestinians lose hope as violence escalates](588dd08f-e0f9-4cf8-8b12-ad169bad8f7d.md) · *ft*
+- [Rebels accused of killing dozens of school children in Uganda](d4992bf1-e747-4879-853a-506117ad68c8.md) · *ft*
+- [Defaults raise alarm over stability of San Francisco’s commercial property](d0c0fd7b-e2fc-4da3-a698-4b959efa1bfd.md) · *ft*
 - [Frontier markets forecast to thrive as investors avoid US-China rivalry](92e256e1-928a-4b73-ad8d-c0f312d97a1d.md) · *ft*
 - [Reddit stands firm in clash with users as blackout on forums escalates](1d432529-0839-4f73-a1a7-6a8d4497799b.md) · *technology*
 - [Antony Blinken meets China’s foreign minister in Beijing in bid to reboot relations](749da706-9eaf-4a74-880b-dcc62f436dc9.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-06-11
 
-80 articles · [June 2023](../README.md)
+88 articles · [June 2023](../README.md)
 
 - [Foreign banks left out of initial public offerings in China](07a3cfba-33ef-4268-a880-6241e1f791af.md) · *markets*
 - [Surge in STIs in England sparks anxiety over reproductive health](4a6145f7-3514-4e45-a05c-d1409aafdac7.md) · *ft*
@@ -8,6 +8,7 @@
 - [German finance minister rules out extra funds for Intel chip plant](7663d813-504e-4ec7-84e8-ad9e272389f5.md) · *technology*
 - [Four new wellness retreats, from cycle to psychedelic](e7053521-b4b8-4533-8d00-82498c09d0da.md) · *ft*
 - [Behind the scenes: who are the FT’s crossword compilers?](1b7d9276-4908-44f4-b064-a6fe5a48a8e0.md) · *ft*
+- [Italy’s labour shortage puts post-pandemic recovery at risk](f40ca85f-d6d0-4ab3-8eb2-e7265d87e049.md) · *ft*
 - [Fintech founder Hayes Barnard: half the organisation thought ‘this guy’s out of his mind’](1bb5ba07-96dc-45c3-837d-751f9321be8a.md) · *ft*
 - [Big Tech is doing small talk no favours](efe6f570-e725-4966-8cf3-59572b640a61.md) · *ft*
 - [Business schools make progress on gender balance](82661a6b-d32d-44df-99ea-1d3b18316c34.md) · *ft*
@@ -18,6 +19,7 @@
 - [Will US inflation strengthen the case for a Fed pause?](4e95156c-ea56-4a3f-ae44-8459105024dc.md) · *markets*
 - [US air taxi chief says European regulation ‘not good for business’](9ebbe19a-ac66-4485-bfb2-a9dc777799be.md) · *ft*
 - [Reforming the UK’s failing pensions system is a priority](84a1b1d1-3ebe-4693-a051-69c432720dff.md) · *markets* (martin-wolf)
+- [Five stars for The Weeknd at Etihad Stadium, Manchester — a singer at the peak of his powers](c6aeead9-f39c-4d92-b1f9-7d455fa0c216.md) · *ft*
 - [Bringing GP services into the fold would finally complete the NHS](8de41b21-1bc1-478d-ad1d-0f010eeb37af.md) · *ft*
 - [UN climate summit organisers wage public relations battle](7b17bc43-f303-4039-a8d5-7e9825604a46.md) · *ft*
 - [Ukraine claims to have breached Russian defences in south-east](a09be8b3-0841-4155-a26d-ef126d80986a.md) · *ft*
@@ -26,6 +28,7 @@
 - [Sturgeon arrested in probe into SNP finances](749be75c-0879-4fff-a849-c3e63885986a.md) · *ft*
 - [European football has become a status competition between Gulf monarchies](7b673df9-86a9-4ffa-a0eb-3cca10be5c03.md) · *ft*
 - [George Soros hands over OSF leadership to his son](d8d489b3-f5a5-4d2e-8713-2968b044635e.md) · *ft*
+- [Republicans jump to Trump’s defence as charges add volatility to election](9ed23841-f6d8-4f1e-a831-9c9ff7211a40.md) · *ft*
 - [EU offers Tunisia over €1bn to stem migration](82d6fc8c-ee95-456a-a4e1-8c2808922da3.md) · *ft*
 - [Donald Trump’s mounting legal jeopardy](927ab0de-902a-4007-8f34-f6bf7e0310b5.md) · *ft-view*
 - [Schools boost efforts to encourage entrepreneurial mindset in finance](0b0f9b16-9773-4e0f-8b7a-074c5498fc67.md) · *markets* (technology)
@@ -49,13 +52,17 @@
 - [Letter: Wessex Water’s structure — ‘simple and transparent’](dec9a82d-1f3e-42e4-9211-0c4ae92f1679.md) · *ft*
 - [Letter: An affront to the Indian scientists who went before](625951e9-f05c-488e-bd99-3226fca3bff6.md) · *ft*
 - [Letter: How Hume’s model defined gold standard era](313e5c7d-9ddc-4653-a06b-58fbd8357681.md) · *ft*
+- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](01efcef4-ac78-490e-8a78-ff3efc04bb66.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](099c21c6-f273-4cde-b9aa-b7f0eddae23f.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](12b0e08d-05ad-4bba-b61f-177f2d044781.md) · *ft*
+- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](132eac71-2d8f-4251-8ba8-5a653c779d20.md) · *ft*
+- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](1ef725a1-328f-4a01-a6a0-4795bbb37460.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](1fdb7c6d-3f7f-4d7b-bd6d-5432b497e329.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](37ce4d98-6613-4bce-a830-99f85fffa632.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](3ea2efc6-8364-429f-ae3b-c867caf35dc0.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](41d960ab-9712-4925-9cab-d380a4231138.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](42295caf-5623-4801-94af-002fe725d1a3.md) · *ft*
+- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](4b6bb9be-4689-4c12-922d-d41faba91d5f.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](4ef7aacd-e0fa-4d3d-97f4-c758019cafe1.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](56ec039f-acec-4301-9eee-8bf7955032e8.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](5ad35ad9-0e94-42fa-92c1-0bcee301ffd4.md) · *ft*
@@ -64,6 +71,7 @@
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](6bd68cf0-7053-40d0-afd9-80cebce8ab51.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](74557ab8-82c6-45bf-acfb-f7c849b3953b.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](7f255d0c-a340-4bb3-a95e-d61fa2e7dca0.md) · *ft*
+- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](849c30ad-f5d5-41e2-b175-3fbfdfa8b2e4.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](8fb07c77-7ac1-4dcf-b998-14786127ff60.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](a163abe4-58d3-4a7d-bb41-f51ca33be816.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](aed44243-c7d8-4109-b727-97681fa78fa9.md) · *ft*

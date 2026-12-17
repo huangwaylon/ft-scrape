@@ -1,28 +1,66 @@
 # 2023-07-18
 
-30 articles · [July 2023](../README.md)
+71 articles · [July 2023](../README.md)
 
 - [Petro courts foreign investors to fulfil Colombia’s ‘potential’ beyond oil](fe2113c1-a128-49a4-b4fc-8282e66aee67.md) · *ft*
+- [China and Russia step up military co-operation on Japan’s doorstep](3a6f7efe-b064-45a7-8125-259a51df8a20.md) · *ft*
+- [Some people need to be nudged into saving](4a57959d-646e-441e-817a-aa6ede5382e1.md) · *ft*
 - [What can I do to protect my digital files after death?](7869f8ba-61e3-4ee1-b960-d2f8e15f46e6.md) · *technology*
 - [Buyout groups raise debt against portfolios to return cash as dealmaking slows](f23d9cd9-2650-4943-a9ac-eb262414e772.md) · *markets* (equities)
 - [Accounting firms accused of missing climate risks in company audits](befa329f-43bb-42fb-baeb-e0ae22d68acf.md) · *ft*
 - [FT readers: culture and sights in Copenhagen — your tips](847a0f5d-7184-4d71-aa2e-ba9a117d6e34.md) · *ft*
 - [The looming financial crisis at UK universities](0aca64a4-5ddc-43f8-9bba-fc5d5aa9311d.md) · *ft*
+- [Thames Water’s biggest investor cut value of its stake by 28%](fe683ac8-28b4-4094-a00e-e318ccf03b75.md) · *ft*
 - [Rio Tinto chief says west sees need to match China to secure resources](ab48f275-9d69-4e93-aaed-347cfb4fa447.md) · *markets*
 - [Armenia: on the new silk road for goods to sanctions-hit Russia](0fc846f7-aac8-4a34-a7dd-3b0615bce983.md) · *ft*
+- [China’s economic slump](2b1a29c0-0cb9-4d85-9f43-ccb0568e1352.md) · *ft*
 - [Am I paying too much for insurance?](d9b0de7b-ba82-45b7-8447-987d869397d5.md) · *ft*
+- [Am I paying too much for insurance?](0af8c803-fc7b-458c-b22d-c3e886298be7.md) · *ft*
 - [Chinese developer Evergrande reveals $81bn loss from property crisis](df24ce99-99c9-48da-8f00-4436fa7866ff.md) · *ft*
+- [Why Colombia’s president prefers China’s cash over EU economics](df29b609-78e0-46d5-9c84-6f30b6325c77.md) · *ft*
+- [Potemkin rate increases](461911c7-a628-42cb-9d28-7400fefb0c1c.md) · *unhedged* (markets)
 - [Australian state pulls plug on 2026 Commonwealth Games](9e975766-fa32-4fc1-a01b-896669e38073.md) · *ft*
 - [UK’s illegal migration bill ‘sets a worrying precedent’, UN warns](d5b6bc22-7a80-4424-8e99-7b60b4bac930.md) · *ft*
+- [FTAV’s further reading](2c3ac981-5901-4b1e-9a13-7904dac11206.md) · *alphaville*
+- [Stocks rise on robust US bank earnings and ECB rates signal](d3e0d59b-d715-4f89-947a-d0e55a22eda4.md) · *markets* (equities)
+- [Reeves rallies a fractious Labour party caught in its first test](700c8910-87f2-4ad9-a36b-97e5836b425c.md) · *ft*
+- [Novartis plans $15bn buyback after failing to find deals](38d97ff2-b8ac-46a5-a949-6741d013b1a5.md) · *ft*
+- [Saudi Arabia agrees deal to buy Turkish drones](23691b9d-b395-4333-84c0-f09a24e12a27.md) · *ft*
+- [Clean hydrogen projects need cash to lift off](1d4e5402-a4af-4b0d-a478-293b96bc0f55.md) · *ft*
+- [Populism has given the elites more power than ever](1f11bab6-1f21-49ce-9925-cf34df09e2eb.md) · *ft*
 - [Gautam Adani pledges to expand empire in defiance of short-seller attack](7b5485d2-9691-4d68-8ff4-be60185b394a.md) · *ft*
 - [Evergrande: crash-test dummy points to bond pile-up ahead](8cdebc55-bfe9-4447-a6e6-0eb9884e4ff1.md) · *lex*
+- [Banks defend speed at which they offer better deals to savers](569b7f05-4b86-4167-b0c5-985602ee05da.md) · *markets*
+- [Why United Airlines’ huge bet on Newark airport is not paying off](23078c3e-bc4e-4a22-9463-c3e9e7cd4ba0.md) · *ft*
+- [Charles Schwab shares soar as deposit flight slows](25a739c2-52b9-475e-a908-77ec33294b19.md) · *ft*
+- [Pret A Manger returns to profit for first time since 2018](4c65b342-efd3-40a2-9ce0-670b2e5624f6.md) · *ft*
 - [US investment group GQG backs Indian yogi-fronted food business](b1779a03-0a62-49e5-8b62-51c7cb57d601.md) · *ft*
+- [Direct to consumer: Oddity is an exception to the Allbirds lesson](037e93d5-70e2-4dc1-89a8-5e07a2690f04.md) · *markets* (technology)
+- [EU carbon credits: when supplies are short, positions should be long](e4d0a22c-1ab7-4d9c-951f-00dda2cee202.md) · *lex*
+- [Global antitrust needs police as well as guard dogs](3b86fbd5-3f2b-45ee-af1c-b88e8fbb4c45.md) · *technology*
 - [Microsoft to charge $30 per month for generative AI features](a0bc149f-404b-45c3-836c-2297035526c9.md) · *technology*
+- [Alzheimer’s drugs: new medicines bring new hope to dementia battle](1a641322-7c14-44fb-b236-c8699ace8aa5.md) · *lex*
+- [Western leaders are making a sensible bet on India](c9de715e-2e29-4a7f-880b-1509c04bf11b.md) · *martin-wolf*
+- [Christian McBride’s trio at Wigmore Hall — three strong personalities play as one](187f1626-a154-476f-b67a-8e1520bf59b1.md) · *ft*
 - [India ‘hopeful’ on G-20 economic agenda despite Ukraine war rift](b6fc7902-6b12-41d1-89de-e92f316f3e26.md) · *ft*
+- [Tesla robotaxis are worth $700bn, or $870bn, or zero](1e24011c-9865-491d-8a0a-7e6c434180d1.md) · *alphaville*
+- [Jan Marsalek sends unsolicited letter to judges in Wirecard trial](13fbc475-b574-4c21-aa32-24746fe41ce6.md) · *ft*
 - [Whitehall to launch digital and data secondments to lure tech specialists](112620bf-9548-4c60-9d89-b0846e7184a9.md) · *technology*
 - [EU and Latin America fail to agree stance on Ukraine war](8312ab1d-78cc-4215-a2ed-808b81023b3f.md) · *ft*
+- [Russia threatened to ‘declare war’ over enforcing Putin arrest warrant](1c8a6b2d-a190-46ec-90ad-fa3410998ae1.md) · *ft*
 - [Kremlin oligarchs eye Carlsberg assets as Kadyrov ally takes over Danone unit](d5234953-cddf-4b64-8a55-dc749843ab5c.md) · *ft*
 - [FirstFT: Wall Street divided over how bad Goldman’s results will be](0dce8e7c-3f16-46d1-a6bc-dd41e5b147fe.md) · *ft*
+- [Why are sexual harassment and assault still happening at work?](30d7995e-20b9-4226-8228-9e72a65205cc.md) · *ft*
+- [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](1ac7dcc6-acec-426c-a798-4e59562a72da.md) · *ft*
+- [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](34b76395-e1ca-4942-a50c-f9c46efaabed.md) · *ft*
+- [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](52145782-c2c6-43f9-9859-81c9d9c2af97.md) · *ft*
+- [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](5798f6f3-8876-494e-ab6b-9ca20dbcabd0.md) · *ft*
+- [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](5acfaf99-46d1-461b-b08a-eccc36c4780b.md) · *ft*
+- [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](5bdee38f-037c-4c15-9009-2e4c829c08a2.md) · *ft*
+- [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](5eb3b787-810b-4d8e-b3a1-c2bc04864c49.md) · *ft*
+- [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](82907b3c-8dbc-4a34-8682-5884588e8803.md) · *ft*
+- [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](8a64e07a-ed37-42d0-9485-229c48aa5502.md) · *ft*
+- [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](8ddbdfbe-64a1-4116-acf6-628525baae5f.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](9f56f2d8-f4de-4667-a7ae-b1e939f78d8b.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](c42ae092-e9f0-44d3-a4e5-377041f4893b.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](d1778da0-2788-4b7c-a807-a1f2d6b73360.md) · *ft*
@@ -31,4 +69,7 @@
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](e496fb80-8066-4480-abaa-4e044cb0abf2.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](e8a449d9-dd2c-406a-ac25-a594bd5194e6.md) · *ft*
 - [Price of UK car insurance accelerates to all-time high](aa77705b-9d4b-41a5-a167-768d5f0a40d4.md) · *ft*
+- [UK-listed company profit warnings rise for seventh consecutive quarter](44fbb18b-762c-4878-95ec-995da0cc02a7.md) · *ft*
+- [Farage rounds on Coutts over account closure](32caf9bc-baf6-4e35-a0ee-8ef1da8ed5cf.md) · *ft*
+- [Letter: Market ecosystem will benefit from more data](6e20d9bc-2abc-476a-87ca-f8c0059764be.md) · *ft*
 - [Letter: Renewed ties to Horizon would bolster UK science](12b554ba-5734-4ac7-a383-c34a85d68669.md) · *ft*

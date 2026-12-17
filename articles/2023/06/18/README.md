@@ -1,6 +1,6 @@
 # 2023-06-18
 
-71 articles · [June 2023](../README.md)
+82 articles · [June 2023](../README.md)
 
 - [Investors sour on Beijing’s bid to boost state-owned enterprises](8e585e43-5451-49c8-ba06-d9177d2971e5.md) · *markets* (equities)
 - [Post-Brexit grants mired in red tape and uncertainty, warn local leaders](92c36e45-15fc-4f19-b05d-3e1816fc601c.md) · *ft*
@@ -8,6 +8,7 @@
 - [AI shakes up way we work in three key industries](b34ef958-df28-41a1-b30f-dfaf46ff2a80.md) · *technology*
 - [OpenAI’s Mira Murati: the woman charged with pushing generative AI into the real world](73f9686e-12cd-47bc-aa6e-52054708b3b3.md) · *technology*
 - [The murky world of the job reference](b4e67c1c-a137-482e-a2a3-351ba406e4fd.md) · *ft*
+- [Barclays faces trial over Dutch landlord derivatives losses](66713ccc-408d-4622-94ca-12fc2e8381d6.md) · *markets*
 - [Airlines consolidate and relaunch to reshape Latin America’s skies](9968a67c-815c-4fde-8a05-436b8f1a411a.md) · *ft*
 - [America is telling a very different story about trade](e4e87c54-8265-4f04-ac67-d9cebbc54507.md) · *ft*
 - [New Bayer chief plans a radically different style to cut bureaucracy](1d0112ad-b523-4b78-aaa3-586b1f05ccb6.md) · *ft*
@@ -28,6 +29,8 @@
 - [Ukraine steps up strikes deep into Russian-occupied regions](d4878302-4cc2-474a-b587-972693e3636b.md) · *ft*
 - [Direct support for UK households ruled out as mortgage rates soar](b2c468ce-c544-4104-8d92-df27f017ef43.md) · *ft*
 - [UK clean power targets are unfeasible, experts warn](cd177c4b-6724-4194-879e-c27b88449e71.md) · *ft*
+- [Terror attack on Vienna pride parade thwarted by Austria’s intelligence agency](4fd671dc-9aee-4709-b081-059b0051640d.md) · *ft*
+- [Intel to spend $25bn on Israel chip plant upgrade, says Netanyahu](42a032e8-a40d-46f7-b969-f0be200eceef.md) · *technology*
 - [Fidelity pushes into European corporate lending as banks retreat](97daa07c-d4d6-470c-9588-02365fea7870.md) · *markets*
 - [Italy strips China’s Sinochem of its influence as Pirelli’s largest investor](d69554c0-0252-4ef1-81a4-c3699ead4a54.md) · *ft*
 - [Benjamin Netanyahu pledges to restart Israel’s judicial overhaul](df2768bb-8230-4388-b0db-b1ed95f30cb2.md) · *ft*
@@ -65,11 +68,19 @@
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](94602055-6f0d-40e9-886f-3867d8d9c5a4.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](963867a6-8d5f-4f87-8eba-461ec54f67dc.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](ad29f304-2d91-4211-b99a-6ca011c85932.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](adfcdb3d-404f-415e-aca1-bf00889240f8.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](b7f82858-1f07-441c-8340-b73b0ba10554.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](b980c6b2-8326-4406-9e05-c781ad5a6c17.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](ca68093f-e2e8-40e5-8af6-52eea40e2fda.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](cf33f2ec-6290-49ca-83af-0c4d5c2b2b42.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](cf5578af-03f2-4474-bce2-f7a3cb7accd6.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](e328e4f8-3f2b-4498-9804-4617d1f8d9eb.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](e71d8c71-0fcf-4279-b932-155a980c3d7e.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](ec87531f-f616-4cfe-86ee-f29e5f496d6d.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](f35a618d-4cc1-4209-9554-971ac22614b1.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](f6e72355-e790-4223-bbed-fe994c974e80.md) · *ft*
 - [Thailand’s moment of truth: Pita’s struggle for new regime continues](fff53142-f594-4fe2-bc75-cd518fc295d0.md) · *ft*
 - [Martin Wolf on saving democratic capitalism: Hillary Clinton](2ab551d4-5dc5-41e5-ada6-6ead3bbe3535.md) · *martin-wolf*
 - [FT Crossword: Number 17,446](a66dfd8d-eb7a-4b11-b680-cadbee3a0847.md) · *ft*
+- [UK house asking prices weaken as mortgage increases dent confidence](1e32b465-afc5-4c13-a652-809ff8685359.md) · *ft*
 - [UK’s first deep geothermal energy project for 37 years switched on](774c05ac-373d-45dc-bcaa-8377ddacb58f.md) · *ft*

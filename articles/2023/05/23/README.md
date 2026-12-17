@@ -1,11 +1,12 @@
 # 2023-05-23
 
-155 articles · [May 2023](../README.md)
+158 articles · [May 2023](../README.md)
 
 - [China’s fishing fleet embroiled in rising tensions with US](5b3cc3a1-0c42-4679-81ca-be0ca7f448d1.md) · *ft*
 - [China widens foreign access to swaps after $130bn bond sell-off](060aa815-b047-4ec8-9e21-eb28df91160e.md) · *markets*
 - [UK businesses in China call for regulatory clarity](5ccf5560-671d-4beb-8c59-c560b986581e.md) · *ft*
 - [Letter: Argentina has one last shot to rescue its economy](a7f333b6-cd5a-4051-9c5b-39d0109c3d55.md) · *ft*
+- [Letter: Next generation’s challenge is to value natural capital](e8c9bc54-6a5e-4a47-ac1f-64daffa82139.md) · *ft*
 - [Letter: UK and EU take welcome step to restore trust](3d6c0460-7217-4e44-a097-09d16c9e873b.md) · *ft*
 - [Banking, tech and telecoms groups combine to gather intelligence on scammers](68a13465-3d4e-4ae9-a2ef-7bf23f88761c.md) · *technology*
 - [What should I do with my cash savings?](93b25c38-e7f0-42c0-95c2-e6f66f0ee580.md) · *ft*
@@ -84,6 +85,7 @@
 - [Diamonds: war, not sanctions, has cut prices for Russian gems](24cf360f-1be2-42d5-9872-a24c1214e35b.md) · *lex*
 - [Gillian Anderson wants us to find her G Spot](7d6f03aa-e345-46be-bc15-188bf4be2bbe.md) · *ft*
 - [Rishi Sunak pledges UK’s long-term support for Ukraine](57ee0384-c431-42bf-a119-2c8cd05e436b.md) · *ft*
+- [Wagamama owner suffers shareholder revolt over pay and appointments](d946cde1-d33a-477a-86c3-c221ed0e8bc3.md) · *ft*
 - [The G7 must accept that it cannot run the world](c8cf024d-87b7-4e18-8fa2-1b8a3f3fbba1.md) · *martin-wolf*
 - [Property tech: home-flipping is out, mortgage services are in](6b643292-4d9e-45fe-bc91-de56ae374d79.md) · *lex*
 - [São Paulo’s levels of urban misery feel higher than ever](b96955d2-40c4-43d5-8665-8e818c8d5d88.md) · *ft*
@@ -152,6 +154,7 @@
 - [FT Crossword: Number 17,423](d1f20316-61ee-4955-bef3-3f77fe1ad1af.md) · *ft*
 - [UK company directors face tougher conduct regime](d614e24b-0e69-48a6-b8a7-e5873bd9eaa3.md) · *markets*
 - [UK set to lose solar investment after developer criticises lack of incentives](03e2e207-3245-4b2d-92b9-340ba1a468f6.md) · *ft*
+- [Homeworking risks holding back London’s economy, report finds](da48f957-51e1-4657-b7bd-3d161e46b86a.md) · *ft*
 - [China is an increasingly hostile place for foreign consultancies](a4db534a-4bb5-4e08-8f83-470d91bd71bb.md) · *ft*
 - [Dividends from largest companies hit record $326bn in first quarter](3b298b5d-4e9d-467e-bfce-42b78168d9aa.md) · *markets* (equities)
 - [Letter: Rolls-Royce needs more engineers — on its board!](1d382150-1c25-41f9-b73b-6ac73e5a5619.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-06-04
 
-74 articles · [June 2023](../README.md)
+79 articles · [June 2023](../README.md)
 
 - [Sony chief warns technical problems persist for cloud gaming](4b410761-78d8-4bec-a48b-79f1373d42e1.md) · *technology*
 - [Adani and Total bet on India’s LNG recovery](b759618d-5803-4527-95a2-546469ed9f8a.md) · *ft*
@@ -27,6 +27,8 @@
 - [Spending on oil and gas dividends hits 15-year high](f550aa32-d8cb-4825-bc96-b914bc4d2acf.md) · *ft*
 - [India blames train crash on signal failure as death toll nears 300](c4f7d877-2e6c-4587-b3c7-80459acf5cce.md) · *ft*
 - [A weekend in Florence with Pucci artistic director Camille Miceli](48707e00-8e78-431d-9cd6-c736eee12e58.md) · *ft*
+- [How to make Britain’s pensions assets work harder](e56525a8-875f-42b4-a257-2a619863e49a.md) · *markets* (ft-view)
+- [Ron DeSantis works to soften his image on the campaign trail](e82b11d2-cbaa-4301-b317-35c2ff4cc5f0.md) · *ft*
 - [Will data hit investor hopes of a Chinese recovery?](42d804da-29f4-497a-8500-5ad8ffa85ebc.md) · *markets* (equities)
 - [US cancer drug shortage forces doctors to ration life-saving treatments](9225ccd6-df7f-4221-99eb-7ff7142e89f1.md) · *ft*
 - [Siemens and Microsoft give last-minute backing to CBI](6396feff-dea9-4cf8-a330-65742ef678ce.md) · *ft*
@@ -40,15 +42,18 @@
 - [Hollywood directors avert strike after reaching contract deal with studios](87254bdd-2623-4753-8ef5-18eaae70865f.md) · *ft*
 - [Labour party lands new megadonor in £5mn boost for next UK election](103ec036-c3aa-424a-86f9-71292b334f05.md) · *ft*
 - [FirstFT: US banks sell property loans at discount in rush to cut exposure](930569d0-543d-43d5-a626-a0258972ee40.md) · *markets*
+- [British Chambers of Commerce creates business council to rival troubled CBI](d5092dfb-d0c7-49f3-9978-564de97114a1.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](09f50e0a-d090-4764-83bd-805712052243.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](0eacc02f-4930-43a0-8af5-e14d7379fc8b.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](11e17d33-8a1c-42ba-acef-a1c4358f4b9f.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](162b0c78-ee3e-4851-9d53-7fb7ce2550a1.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](1ac8b173-1050-49eb-aa1f-8c8684ea251a.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](22878677-b405-46f6-a126-df70b2068145.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](40207704-9a40-41dc-9e67-672c92363fcf.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](530f2a0b-db88-4d61-8f25-fdc0d3464562.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](55d2346f-33fe-4498-b8bc-bc153a2cacda.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](55e0331a-6967-4b64-bda7-d4e13e62d4c1.md) · *ft*
+- [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](5c03743e-c121-43b2-9cfb-aa6b13e25912.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](5db4228f-6e0d-4403-a0a3-3d1df127f1f8.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](6a6114d8-c9eb-4419-87f0-4fb8e7cb15a2.md) · *ft*
 - [Live news updates from June 5: SEC sues Binance, Saudi Arabia cuts oil production](7957984c-6b6e-46ab-8ab1-11b6d29df5bd.md) · *ft*

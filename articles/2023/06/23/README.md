@@ -1,49 +1,75 @@
 # 2023-06-23
 
-71 articles · [June 2023](../README.md)
+109 articles · [June 2023](../README.md)
 
 - [China’s anxious parents turn to tutoring black market after Xi Jinping’s crackdown](a23cdb7b-8bda-402a-af4e-04f06f93e264.md) · *ft*
+- [Letter: Let’s take the politics out of housebuilding](c01a600c-b494-40f3-bf0e-7c28ea22af53.md) · *ft*
+- [Letter: India’s architecture was a statement of British intent](90f42105-6218-45ea-954d-8e9314d9c63f.md) · *ft*
+- [Sing it loud: Britain’s grassroots music scene is under threat](de087be9-3d11-451f-ad3b-32bf73492f30.md) · *ft*
 - [Don’t run away and buy a vineyard](07fca889-a219-47fe-89f6-588c66cc98a7.md) · *ft*
 - [Guatemala gears up for tainted presidential vote](7f87b81b-8bad-416d-b61e-0ce37b601561.md) · *ft*
+- [Central banks’ battle with inflation enters new phase of ‘pain’](d5edc601-bcc5-4810-bb57-130382f42113.md) · *ft*
 - [Is a healthy retirement only for the rich?](4de0ac9e-0cf1-41f1-86da-4d2737cc5939.md) · *ft*
+- [Best summer books of 2023: Sport](a5c076cb-8a22-4782-b415-13be362ae40a.md) · *ft*
 - [The shipping rivals plotting divergent courses on global trade](c29a373e-4c31-4f48-ac7c-221f1d0652a7.md) · *ft*
 - [Actor Mei Mac: ‘We are pointing at stereotypes and going: isn’t this ridiculous?’](97a45711-2a86-4e12-b43c-22aec3ff71a4.md) · *ft*
 - [Rome vs Riyadh: Meloni and Prince Mohammed battle over World Expo 2030](8b831917-d601-44c5-9d72-e721feba939e.md) · *ft*
+- [Time to look for a wealth manager?](c67add57-e9a6-4282-addf-941fb22d1679.md) · *ft*
 - [Eddie Wu prepares to run Alibaba empire built with mentor Jack Ma](4e6421bd-eae0-4dc8-a101-da16118590c1.md) · *technology*
+- [Meet the Indian wrestlers taking on Modi’s establishment](72297f41-0d0b-4519-bccc-07f35f9e8295.md) · *ft*
 - [US-listed ETFs enjoy $40bn bonanza in just one week](c04cdcc7-8e53-4dac-9e8c-e9bb1928fd3d.md) · *markets*
 - [San Francisco’s woes and wealth draw 2024 presidential contenders](0ad42fab-bc07-4f1d-bf50-c82e52942643.md) · *technology*
+- [PGA Tour rushes to contain fallout from golf tie-up with Saudi sovereign wealth fund](34b23a1c-09d4-4133-b2ac-1daf20492064.md) · *ft*
 - [The UK’s ‘mortgage bomb’](00f5dc61-4f40-4acf-a3bb-f7fc36b05208.md) · *ft*
+- [FT Money guide: How to boost your portfolio income](255cc25f-e6b2-4221-83c4-642b5f806ab8.md) · *markets* (equities)
 - [Best summer books of 2023: Money](9023ee22-74ae-4f3c-975f-573922b19d4d.md) · *ft*
 - [Is it even possible to prepare for a pandemic?](14324ba2-ae25-4435-b07c-7aad3c49fe23.md) · *ft*
 - [Is Lazard a relic of a bygone banking age?](85a3a384-1f14-4046-a92b-9dcb50341955.md) · *markets*
+- [How the Zara juggernaut crashed the wedding party](430dc3fd-6f89-4972-a70e-e34f34e7519d.md) · *ft*
 - [Investor scepticism remains after Turkey’s ‘baby step’ towards ending crisis](5416dbd8-749a-467e-9dd3-9c294061ff4f.md) · *ft*
 - [City of London to speed up process to convert unused offices](128d7bbd-ad19-484c-a690-0994afbb0554.md) · *ft*
+- [Investors at risk in absence of adequate US crypto regulatory regime](fa6f17e9-48cb-4846-8214-e7a95ed0a3f7.md) · *markets*
 - [EU plans to relax GMO restrictions to help farmers adapt to climate change](5c799bc0-8196-466e-b969-4082e917dbe6.md) · *ft*
 - [NS&I Premium Bonds rates increase](f375fab9-7612-4de7-b178-1063a9fae67d.md) · *ft*
+- [The best books of 2023 so far — picked by FT readers](c7290af8-b3f6-4be4-9a14-7a5da2c09256.md) · *ft*
 - [Best summer books of 2023: Critics’ picks](3c087e77-afb5-4230-b6ed-9a25eb359f80.md) · *martin-wolf*
 - [Don’t run away and buy a vineyard](7534a8dd-567c-4f5a-b0ea-102fbf91f0d6.md) · *ft*
+- [KKR’s €22.5bn Telecom Italia offer gets tested](43f9c6a6-5b05-4d88-bedb-57d3cedb1a52.md) · *markets*
 - [Turkey calls an end to Erdoğan’s economic experiments](80d2abc7-ca18-46e2-80fd-7337d35efdb3.md) · *ft*
 - [FTAV’s further reading](41d236f3-4b45-4b4b-b7c2-86daf9cc8fe3.md) · *alphaville*
 - [The fading liquidity boom](dede3bf3-5ed4-4ccd-8bdf-192b03784d45.md) · *unhedged* (markets, equities)
+- [Italian oil major Eni buys Neptune Energy for $4.9bn](d30040ec-e9dc-4845-8fd2-27c5f903204f.md) · *markets*
 - [Orrin Evans: The Red Door album review — acoustic jazz with a twist](f24d8739-647a-4fc0-8d0d-581f23df7f4c.md) · *ft*
 - [UK services sector price rises deliver blow to BoE inflation plans](bd91bbe4-2c0f-4508-b655-c7d15902d19c.md) · *ft*
+- [GSK reaches first legal settlement over heartburn medicine Zantac](dbcb1b8f-ae5b-4387-8fc1-0402cee4c01f.md) · *ft*
 - [I’m a Virgo, Amazon review — surreal life and times of a 13ft tall teenager](785de4c4-9ec0-49bb-9b83-019c362fc605.md) · *ft*
 - [Geese: 3D Country album review — torch-bearers of New York rock return](1b32cf10-e1e1-453b-a356-98b5609c6fa0.md) · *ft*
 - [UK banks agree to 12-month delay on home repossessions](a54ee69f-4618-4cf4-8356-66b37d15cee9.md) · *ft*
 - [Siemens Energy shares plunge after wind turbine problems deepen](865aca83-4d3a-4710-a7d9-ba17aeddae26.md) · *ft*
 - [Idris Elba plays a business-class hero in airborne thriller Hijack — review](d920ef4d-9b19-445c-b3bc-a4b8c151926f.md) · *ft*
 - [The boats made by Vikings and sailed by royals](78ab8ee7-8d4c-4e99-ad8c-a38f212eb095.md) · *ft*
+- [Ever tougher for Tories and Bank of England to avoid public blame in meme age](c00ae5e9-8c35-408d-b559-ead77bde76d2.md) · *ft*
 - [Global stocks cap worst week since March as data fuels recession fear](25178f12-98e6-4e8d-afa2-89be21996aaf.md) · *markets* (equities)
 - [UK services sector slows as businesses raise prices](24307ae6-e5c9-4d1e-a973-58f945774097.md) · *ft*
+- [Raj Shah: Only a new public-private alliance can fund energy transition](a13fe2fe-6000-48b8-a9c4-24c88489cd92.md) · *ft*
 - [Best summer books of 2023: Science fiction](9f228494-ca4c-44d9-b24e-8ca4105b4727.md) · *ft*
 - [Why boomers must give Glastonbury back to the young](47fc7728-abe5-41f5-b7ce-5ff9351cfcdc.md) · *ft*
+- [If the UK doesn’t play the strategic policy game, of course it will lose](d50a50e8-c8bb-4c75-9381-4c90ba67b326.md) · *ft*
+- [Best of FT Money 2023: What to say about house prices at a dinner party](2a42bcf8-1ad4-4860-9035-923383100058.md) · *ft*
+- [Is the ‘low-maintenance’ garden a myth?](7c69dfb7-0ceb-4504-b0e5-840b254a8b6f.md) · *ft*
 - [Best summer books of 2023: Poetry](6ed43af2-315e-4012-9b61-b799adae380c.md) · *ft*
 - [Grotto chic: the designers creating interiors with shells](73c1cb41-ffba-4a65-8c4e-e9f2bd1dc752.md) · *ft*
+- [Kenyan leader says World Bank and IMF are ‘hostage’ to rich nations](df7f68b1-8362-4895-9d24-c8483a9c2ee5.md) · *ft*
 - [Eurozone economy has slowed sharply, business survey shows](b81f87e9-bede-4409-8c07-7bd5add0d17c.md) · *ft*
 - [Don’t ‘pooh-pooh’ climate finance, IMF chief warns in Paris](08895776-62ed-448d-a749-f372a539359f.md) · *markets*
+- [German house prices fall by record 6.8% as higher mortgage costs deter buyers](ce4a62c7-9b0c-4cb0-b48d-d7cfb38ea580.md) · *ft*
+- [Advertisers should beware being too creative with AI](1bbdf744-b0c5-4d8d-8c1e-f7cd95ad5658.md) · *technology*
 - [Royal Ascot looks to a future without Queen Elizabeth](7f18444d-5e71-4711-b8b3-740c220dbbfc.md) · *ft*
 - [Financial ‘meme-lord’ Litquidity: ‘The market is beyond satire. You can’t make it up’](822e9ab7-3351-4833-a8fc-5436d898c627.md) · *ft*
 - [SNB/Credit Suisse: Swiss central bank hints at higher capital requirements](83ade380-64bb-474e-886f-8c0156288072.md) · *lex*
+- [FT Weekend Quiz solutions](480db975-70e6-44ce-a236-0fd3f181ca4e.md) · *ft*
+- [Cryptofinance: Coinbase invokes national security concerns in SEC fight](120423c5-1b68-46c8-93bd-357adc8f07f8.md) · *markets*
+- [FT Weekend Quiz: Proust, Cary Grant and ‘Diff’rent Strokes’](5770ac4a-cd2f-48c4-8d03-a500099e91a0.md) · *ft*
 - [FT Weekend Magazine Crossword Number 645](23831891-8574-4f93-ab3e-6022d3b6ff85.md) · *ft*
 - [Best summer books of 2023: from our own stable](b6fb146f-2da5-43c6-95d1-e27ee82257f5.md) · *martin-wolf*
 - [Prepare for the Biden impeachment circus](acab15dd-5d6b-4014-a601-1baa50d1e85e.md) · *ft*
@@ -52,24 +78,36 @@
 - [Inflation pain: who will UK voters blame?](c8222b43-1490-40dd-bbf5-a12ecc636f4b.md) · *ft*
 - [The Franco–German marriage sucks](043654b4-b5c1-4770-9d6d-6194336608a5.md) · *alphaville*
 - [Romania’s top electricity producer to go public in €2bn IPO](26515879-1cc1-4117-a95f-e58596ffb1fd.md) · *markets* (equities)
+- [The Lex Newsletter: like and subscribe!](9d405c75-2439-4241-9919-e7e83f57b51f.md) · *lex*
 - [Coming soon: Peak social media](085d42be-2bc2-49f3-9c50-1c4e19b7b268.md) · *technology*
 - [EU pressured to recognise aluminium as ‘strategic’ raw material](e1ee11c4-e3f5-4590-aef7-24108a7621d7.md) · *markets*
+- [Humza Yousaf to set out new Scottish independence strategy](3942b97a-9b39-473f-a056-e9113b8fbc18.md) · *ft*
 - [East Ruston in full bloom after 50 years](d1b11c67-2c33-4c26-acef-ab613306be93.md) · *ft*
 - [Frasers’ shopping spree: Mike Ashley-owned empire snaps up stakes](6c481bbd-460b-4c09-a5c3-fdaf45bdc0b1.md) · *ft*
 - [Heathrow summer strike threat lifted as improved pay deal agreed](25465023-fe8e-4a91-bbcd-91699b460abf.md) · *ft*
 - [Introducing the ‘TSwift Lift’](d8c59264-7090-4bde-bd71-10c65a9c2821.md) · *alphaville*
 - [Janet Yellen defends dollar as Brics nations debate reserve status](fa0bf3a7-e56a-4268-bc63-a87d5d242b18.md) · *markets*
+- [Moody’s warns of ‘serious challenge’ to $1.4tn private credit market](de6eb245-80ff-4f9c-b2ed-7a415538512b.md) · *markets*
+- [San Antonio Spurs look to French basketball sensation Wemby to revive fortunes](710795c7-1307-4160-b3fe-012b4222840c.md) · *ft*
+- [Hunter Biden: the president’s son in Republican crosshairs](97faea5b-d640-4a5a-8fde-f6b55ad449d0.md) · *ft*
 - [It is time for the UK to think like an emerging market](4cf73b89-51eb-4144-a0e4-b6f08ecaee5c.md) · *ft*
 - [Investors’ Chronicle: Halma, Berkeley Group, IG Design](a317a77d-b91e-49aa-a560-2f2c3b3215ff.md) · *ft*
 - [A first step in repairing US-China ties](b8d044db-fade-4106-b707-11ddff596018.md) · *ft-view*
+- [CarMax: good defensive driving does not mean investors should hop in](7a1a5ee3-1958-41ff-a240-a8d576b621fb.md) · *lex*
 - [New Hunter owner to tap brand’s British roots to give sales some welly](3b492c62-d300-4aad-9b57-c4bddfdd220c.md) · *ft*
 - [Hunt aims to channel more pension investments into UK companies](8639ccab-ec49-4cd4-a01b-06b87bd9e485.md) · *ft*
+- [How India is slowly moving into the American orbit](174a1073-a67f-4ccf-b274-c147517e2749.md) · *ft*
+- [Britain is falling behind when it comes to the misuse of NDAs](204a48e6-21c4-441a-bb6f-3fcd36f6bb6a.md) · *ft*
 - [Inflation pain: who will UK voters blame?](742996b2-c6b7-4918-aad3-5e89e55da9f4.md) · *ft*
 - [Scrapping ‘non-dom’ tax perk would net £3.6bn a year for UK, says study](2159ed6b-972f-47ab-98dc-c9e2a2b1889a.md) · *ft*
 - [EU braves climate storms by wading into geo-engineering debate](8196059a-ecdf-4615-9f5d-ed1d4ab70cbd.md) · *ft*
+- [Correction: Drug-induced abortion](2f9d3c16-4976-4035-bf50-3cce1346b508.md) · *ft*
 - [Letter: Imperial China’s grand historian has final word](2b048a19-ec5b-4148-8928-16adc4e82999.md) · *ft*
 - [Letter: Is Johnson farce really our equivalent of Watergate?](f799fdd2-b0f7-4b4e-a8f7-fb37e3949e5e.md) · *ft*
 - [Letter: Woke is useful shorthand for our social contagion](4d8b02e2-0633-4c46-8871-9df31dbb675e.md) · *ft*
+- [Letter: Remember, not all CEOs have an old-boy network](24450433-e405-4136-914d-d155d72e942a.md) · *ft*
 - [Letter: Try this financialisation thought experiment](5e04a32c-7a87-4b69-8c6e-6f47c46a79ac.md) · *gillian-tett*
 - [Letter: Will AI run out of control is the wrong question](fa80e9a9-2228-4bf7-841d-46fc1c29264d.md) · *ft*
+- [Letter: Yearning for the globalised world of Zweig’s memoir](3fa795c3-cc30-4b04-8ef9-dc9b613bab15.md) · *ft*
 - [Letter: An employment lawyer’s take on the Odey abuse story](319068d8-c1f8-4251-be1e-5c937b5dcbf4.md) · *ft*
+- [FT Crossword: Number 17,451](212ac569-e956-4d08-9329-8b782d9fadf6.md) · *ft*

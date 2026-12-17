@@ -1,6 +1,6 @@
 # 2023-05-25
 
-149 articles · [May 2023](../README.md)
+157 articles · [May 2023](../README.md)
 
 - [Boris Johnson accused of more parties during Covid](d72204a4-ae7a-4970-836b-005efa448804.md) · *ft*
 - [Wanted: in-house legal leaders who can interpret world events](100af542-9dec-4433-8a60-9f35e26753fa.md) · *ft*
@@ -39,6 +39,7 @@
 - [‘The world is not just China and the US’: luxury industry confident despite headwinds](834baf73-4d74-436d-bb37-bbba89ebed30.md) · *ft*
 - [Why we should not be so anxious about anxiety](cee8e505-3a17-41d4-903b-72a762b634ff.md) · *ft*
 - [Modi’s moment in the spotlight](c546c655-feb8-4959-a166-d16a12737d3e.md) · *ft*
+- [Wall Street stocks led higher by Nvidia’s blowout results](4d44ec91-2e16-4649-92a4-15669469767f.md) · *markets* (equities)
 - [Tech funds: Cathie Wood can’t fight the Fed](049a9fa3-a3f1-4080-b4be-ced45299cb33.md) · *markets* (lex, technology)
 - [Europe wrestles with rebuilding Ukraine while war rages on](ac676dcd-510b-4228-bed8-dc5e9f238972.md) · *technology*
 - [Solar power investment to exceed oil for first time, says IEA chief](990d3ce2-cdc1-4496-ac34-9ba20e0dcaa4.md) · *markets*
@@ -66,8 +67,10 @@
 - [The Loewe Foundation Prize takes craft to a new level — but is it art?](11dd7201-0a3b-4a51-8a30-2aac2ff7e78d.md) · *ft*
 - [Nvidia races towards $1tn club as AI frenzy drives chip stocks higher](b074781a-683f-4b20-8c70-33bb71399d94.md) · *technology*
 - [Ofgem wants your energy supplier to make more money (update)](7f558f17-eec3-4cef-8fed-22f60f04d4c2.md) · *alphaville*
+- [VW’s hippie classic reborn, electrified — and yours for the weekend](583a4079-517f-4e94-b978-5fcf91fdf03f.md) · *ft*
 - [Live from ‘clean energy Coachella’](3b8a07ef-d758-448f-8cf3-a816faa4a678.md) · *ft*
 - [Seven & i/ValueAct: Japan flips ‘closed’ sign towards activist](017b9828-7a0c-414b-aefe-a849e9bc4a29.md) · *lex*
+- [Bank of Japan’s Kazuo Ueda warns of policy risks as prices and wages rise](62f4e38c-6603-4b15-8507-e4528a0d53a9.md) · *ft*
 - [Regulating artificial intelligence is a 4D challenge](57bc42f7-2b44-49e9-9df1-4facddd43e3d.md) · *technology*
 - [Investors are so horny for AI that they’ve invested $175mn in OpenAI’s VC fund](addb6645-e517-4c44-82d4-213d66d21a0c.md) · *alphaville* (technology)
 - [Chanel sees ‘softening in the US’ as China bounces back](09aa775a-4647-44d8-b818-877bfc17ff97.md) · *ft*
@@ -107,6 +110,7 @@
 - [French judges step up investigation into Channel migrant deaths in 2021](b6101e72-6a2e-4818-90d9-6c16034a94a5.md) · *ft*
 - [Ministers look at reshaping pensions lifeboat fund to give boost to business](52bdcb51-7d3d-4e3c-99a1-10c21e8b1a9b.md) · *ft*
 - [JPMorgan to cut 1,000 First Republic employees](935fa23a-c295-4ba0-abd5-63fcf9649609.md) · *ft*
+- [US debt ceiling talks progress as deadline approaches](3ffeea42-d5ed-45d9-add8-7cccfcd86a55.md) · *ft*
 - [FirstFT: Corporate bankruptcies rise as US credit squeeze tightens](388ec818-549f-4e53-bfe5-fa8889406c1f.md) · *markets*
 - [No ‘magic wand’ for financial pressures, Hunt tells pharma groups](8bdea0bd-6cea-47fb-9c5f-8becf456d32b.md) · *ft*
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](048422ae-e8e2-489f-aaf4-8f9edb3fb33b.md) · *ft*
@@ -116,9 +120,13 @@
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](29cbd6cb-1d60-489c-9884-53f6c70295d7.md) · *ft*
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](2fc5952d-12f6-4031-8d74-385eb71c773a.md) · *ft*
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](31ce62a4-a730-4457-b4e2-7e98affe0113.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](3947af95-1b8d-402a-b47a-0448b2c43100.md) · *ft*
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](4e697b76-3197-4ba6-b359-b11318c9454c.md) · *ft*
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](518f0417-83d4-4c74-91a5-f3d30df330a2.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](659bee81-cfbb-4d20-a5b5-7c0478da6bc9.md) · *ft*
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](69b1673b-8226-4ab6-aba8-1eed328ac7dd.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](6fc4cbab-8d5d-44de-93da-f167c4f5128f.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](6ffded48-0d63-43e1-96ef-1a18841a6f72.md) · *ft*
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](720791b5-d687-4e05-9cd7-30266aa81e3e.md) · *ft*
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](7444b0bf-7374-44ce-a805-48b328947e07.md) · *ft*
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](78dc99cd-26ce-4cad-bf39-c5a8ac3aa32a.md) · *ft*

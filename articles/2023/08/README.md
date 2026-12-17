@@ -1,6 +1,6 @@
 # August 2023
 
-22 articles · [2023](../README.md) · [manifest.jsonl](manifest.jsonl)
+136 articles · [2023](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -16,7 +16,13 @@
 | [2023-08-17](17/) | 1 |
 | [2023-08-16](16/) | 3 |
 | [2023-08-14](14/) | 1 |
+| [2023-08-07](07/) | 13 |
+| [2023-08-06](06/) | 13 |
+| [2023-08-04](04/) | 29 |
+| [2023-08-03](03/) | 17 |
+| [2023-08-02](02/) | 27 |
+| [2023-08-01](01/) | 15 |
 
-**By section** (an article can be in several): equities 8 · lex 7 · alphaville 4 · unhedged 2 · ft-view 1
+**By section** (an article can be in several): (none) 91 · markets 11 · equities 11 · lex 9 · technology 8 · alphaville 7 · unhedged 3 · ft-view 3
 
-**By source**: listing 22
+**By source**: sweep 114 · listing 22

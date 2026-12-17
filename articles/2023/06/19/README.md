@@ -1,12 +1,14 @@
 # 2023-06-19
 
-116 articles · [June 2023](../README.md)
+133 articles · [June 2023](../README.md)
 
 - [Letter: Johnson’s intervention and Sir Evelyn’s forewarning](2115af26-93d0-4064-93f9-61dea0dc0b6b.md) · *ft*
 - [Letter: India’s present-day leaders should study this emperor](7a208884-9e09-4b5a-a558-a73f13ee921d.md) · *ft*
+- [Letter: Poland’s middle income trap is of its own making](db128e5f-7458-4bff-b38d-a71d3ee3515a.md) · *ft*
 - [China’s university entrance exam promotes Xi Jinping’s cult of personality](4570ab74-f5d8-4d00-9732-b91f29962155.md) · *ft*
 - [Letter: Why policy spillovers are Fed’s moral responsibility](b401bfdb-71ab-4b28-a17c-835f7f66e464.md) · *ft*
 - [Letter: Let’s focus on the future — the £1tn of DC pensions](98dfa3cb-9b64-48c1-b588-d52834115128.md) · *martin-wolf*
+- [Financial disputes regulator plays down impact of new UK consumer protection](e8c10215-ee61-4382-8a0e-df8ef873dc6d.md) · *markets*
 - [Letter: Time to get behind UAE and its COP28 presidency](c52d1e19-5b70-4078-86c5-2fa9efdc32b3.md) · *ft*
 - [Letter: North Macedonia: the case for EU membership](4b10016b-ff69-4829-adff-b0f61a90403c.md) · *ft*
 - [Martin Wolf on saving democratic capitalism: epilogue](699e2412-2a45-4869-a308-867755060d88.md) · *martin-wolf*
@@ -36,6 +38,7 @@
 - [FTAV’s further reading](6ba7959f-d4b8-4ad5-b5e0-c14ebe0bc2fc.md) · *alphaville*
 - [Letter: Wage inflation has uncomfortable echoes of ‘winter of discontent’](061e96ed-2b24-4164-a748-6b33dc4b2efe.md) · *ft*
 - [Xi Jinping sees ‘progress’ in China-US ties at meeting with Antony Blinken](900dcadf-3029-4528-87a3-63c21ec3a21d.md) · *ft*
+- [Australia launches constitutional referendum on indigenous recognition](e6fec43f-a79a-4661-ae07-4c36c16b6a3e.md) · *ft*
 - [European stocks fall as healthcare and basic resources weigh on indices](e4050281-6988-44c3-91a1-049fad335665.md) · *markets* (equities)
 - [Defeat looms for Rishi Sunak as perfect Liberal Democrat by-election opportunity opens](9c42b212-70e3-4f80-9c58-4a3bd69441fc.md) · *ft*
 - [Two-year UK mortgage rate rises above 6%](a059277c-a78b-4531-b6bb-d99912974f8c.md) · *ft*
@@ -56,8 +59,11 @@
 - [The humble awning is ready for its time in the sun](9b2b6e80-d079-4724-abad-96cbaca01162.md) · *ft*
 - [Norway will not ‘shy away’ from green transition dilemmas, says PM](4f23b1d7-8b8b-4b1b-90cd-37c949e12117.md) · *ft*
 - [Israeli raid on West Bank city sparks intense battle with Palestinian militants](3950b52f-c3f9-4b8f-848b-eb20fe7621fb.md) · *ft*
+- [The New Right is on a roll in Europe](edc9d6d9-653b-4b44-9f89-aa90859d1b43.md) · *ft*
 - [Irish neutrality no longer adds up](619652eb-6ae1-428d-ba75-532d3809d32e.md) · *ft*
+- [BoE: plagued by gilt](b556a91b-99a1-48f9-b3c3-b0e1c0731859.md) · *alphaville* (markets)
 - [Other big UK business lobby groups refuse to attend meetings with CBI](19493bee-fb2d-49a3-bc01-89e859b2a4b6.md) · *ft*
+- [Christopher Wheeldon’s well-rounded Cinderella returns to the Royal Albert Hall](bc87109d-19ef-4aa8-a8e8-86e461d85a3e.md) · *ft*
 - [Chess: Magnus Carlsen campaigns to cement his legend](61de0346-e283-4604-aec2-45f7884dff05.md) · *ft*
 - [Amazon, Hilton and Starbucks to hire thousands of refugees across Europe](5742a29f-0c8e-44ab-aa5e-a90cbb56593f.md) · *ft*
 - [UK imposes sanctions on Syrian and Congolese officials accused of sexual violence](db7c82cc-a48e-4751-b862-96c9abf0669b.md) · *ft*
@@ -70,19 +76,25 @@
 - [AstraZeneca/China: break-up deal would reflect necessity not choice](92092f54-62e0-4c32-82a8-c11bffe43d56.md) · *lex*
 - [Scottish government sets out plan for written constitution](0df5ac71-4dc8-4d94-b0a6-a13c9313652a.md) · *ft*
 - [UK focused too much on flu preparedness, Cameron tells Covid inquiry](1ff02f4f-8c70-4268-85b0-a1e099521d3e.md) · *ft*
+- [Alexei Navalny calls on Russians to back new anti-war campaign](f71d7aee-3cb0-4bc5-acc6-451af616eb0e.md) · *ft*
 - [The great British mortgage squeeze](03835827-a804-41b2-95db-1b4bfa77218d.md) · *ft-view*
 - [Politicians wrestle with the reality of going green](944a4329-909f-49e0-aef5-20ef09cd29ca.md) · *ft*
 - [Inside the great stand-off between French activists and oil investors](3d59f07c-aafa-437f-abac-057f7913ef44.md) · *markets*
 - [UK and Pakistani businessmen aboard missing Titanic submersible](7c254f9c-0c5d-4694-92f6-c5407ca94c47.md) · *ft*
 - [UK military is struggling to recruit tech experts, says report](e8d0000b-6be8-4f2f-b7bc-20a76ab82dcd.md) · *technology*
+- [Johnson partygate report approved as Sunak criticised for missing debate](da105db1-2b2e-4429-8c04-d0755bcf9f10.md) · *ft*
 - [Marsh sued for $143mn over Greensill insurance](e844ade1-9f97-433f-bffb-d4bd36b497b4.md) · *ft*
 - [Budapest denies consular access to Ukrainian war prisoners](cc46cbb1-613f-4ddc-ad2b-5eb7bb05e1c5.md) · *ft*
 - [UK warned against being ‘overly reliant’ on Chinese EV batteries](9ce55666-91d6-4bb0-9fdf-4de7a8bedc43.md) · *ft*
 - [EU ministers deadlocked on reforms to electricity market](6e7e99ef-05dc-4a08-9ffc-7eb901ce0986.md) · *ft*
 - [UBS faces hit of hundreds of millions of dollars over Credit Suisse’s Archegos failings](a25bc840-c640-4cd3-bd45-4aeb2186ad08.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](0089aed1-3ba6-41dc-a9ca-bdf98638afc9.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](026d128a-a4d9-4cfa-83ac-28be83587f3a.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](0c4c1c46-b549-45d1-b631-5529c4b680f4.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](1c510f69-ca68-4711-95ab-d7461266f894.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](23e3ed88-e867-43b4-ab7d-f648e37fbf87.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](29964d65-cc6b-4d61-86e0-c226233c8672.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](3245e3f0-3423-45ca-b395-6351c35cc904.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](35ffbb68-111b-446a-ae35-cbaaf323ac9b.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](3f0b6792-12d2-4892-97d2-6e4808dc167a.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](45ef4431-4bee-4190-bdd0-1578da2ee331.md) · *ft*
@@ -116,5 +128,10 @@
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](eeca4ebe-358a-4045-813e-bdbc37e6bf13.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](eed3c0ea-83b9-4e58-8548-503d1d602d02.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](f7b55848-2bc7-4850-be8f-8d3130d739ba.md) · *ft*
+- [Jeffrey Epstein claimed to have set up meetings with senior UK ministers](2710193e-0188-4269-ba56-166c6effa234.md) · *ft*
+- [FT Crossword: Number 17,447](f83af7e0-521f-42aa-a29a-ee9fc71b3d6e.md) · *ft*
+- [Letter: Have boards been too busy box ticking to spot abuse?](bdeec43a-2192-4a20-aaef-642d706cf8b4.md) · *ft*
 - [Letter: Oil and gas job creation is benchmark for clean tech](9f60a5e8-5685-4b9a-bb2f-9862aeea30a6.md) · *ft*
+- [Letter: Britons ought to look themselves in the mirror](e4512480-e610-43c1-9fde-8ddd093498e5.md) · *ft*
+- [Letter: EU and UK must resolve their differences over Horizon Europe](f2774d9a-d9f4-49ab-998f-c28a78cdff91.md) · *ft*
 - [Partygate report finds PM Johnson deliberately misled parliament](581e28f5-8377-4f26-9650-190c7062803f.md) · *ft*

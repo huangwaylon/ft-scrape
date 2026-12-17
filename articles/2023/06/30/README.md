@@ -1,25 +1,36 @@
 # 2023-06-30
 
-61 articles · [June 2023](../README.md)
+103 articles · [June 2023](../README.md)
 
+- [Japan looks to expand diplomatic corps in overseas charm offensive](50dd3cee-042c-4917-9dd0-43982ce80400.md) · *ft*
 - [Foreign investors pile into Japan’s stock rally](f62c0d54-9060-4289-9a6d-83fc28655b4a.md) · *markets* (equities)
 - [Letter: Italy’s luxury industry need not fall out of fashion](28c86f7c-1126-4433-863e-a241ba1b5f5a.md) · *ft*
 - [Letter: EU rules have to keep up with gene-editing tech](fff61442-9b67-4e17-b95a-03d6ad07b716.md) · *ft*
 - [Letter: Biden should revisit the motivations behind US foreign policy](e744a782-f89e-41dc-87c5-7b1c5cef23ed.md) · *martin-wolf*
 - [The evolution of the little black dress](320595f6-481b-4751-ac7c-6eacfdd51c49.md) · *ft*
+- [How the Thames Water-gate burst](00f47591-7643-4663-85ac-9c7ee56671e2.md) · *ft*
 - [What is the life expectancy of the NHS?](d4b25d7f-2b2b-49cc-a890-ac6d5a61d1f9.md) · *ft*
 - [Sotheby’s Klimt gives London sales a record-breaking boost](e0ae1bfe-8e1d-475e-8e42-e528f44f5d10.md) · *ft*
+- [Why do some UK cities punch below their weight?](518dd3ba-a52a-41ac-aab6-8f011a6f9717.md) · *ft*
 - [Cartier’s London Crash slams back into town](31ce2a8a-1fea-457d-9cde-a503590dd3a1.md) · *ft*
 - [The case for why investors should diversify with CTAs](48f375b2-cae5-49b8-ad19-0f3ea61a28e6.md) · *markets*
 - [Billionaires want to save the world. What’s so wrong with that?](f5fa7da8-f3de-4930-a460-631e353ef683.md) · *ft*
+- [Retail bond investors chase corporate issues](0f37aa0b-a502-47bb-9042-e1e47c34bee5.md) · *markets*
+- [Accounting firms question the partnership model](d25aa3e8-1735-4160-97b3-c42f0bc281f3.md) · *ft*
+- [The Thames Water debt debacle](d69b7601-42a4-40ce-8cfd-b880fd1af572.md) · *ft*
 - [European companies sound alarm over draft AI law](9b72a5f4-a6d8-41aa-95b8-c75f0bc92465.md) · *technology*
+- [The 2024 elections will come under attack. We should get ready](a64ddc63-49dd-40c6-899d-22d80ce09235.md) · *ft*
+- [The high rise and fall of Canary Wharf](1b096269-635a-46e8-b5b1-662d3d678b40.md) · *ft*
 - [Bankers’ fees plunge to near-decade low owing to deal drought](2444354f-20d1-404d-a1dd-b94f2a02a662.md) · *markets*
 - [African Head Charge: A Trip to Bolgatanga album review — sounds of rural Ghana](e38e5028-a570-44a7-b3e7-13c329bb0117.md) · *ft*
+- [Yellowface by Rebecca F Kuang — a savage and compelling satire](f3c435f9-83fc-4df0-825f-675175fc94b2.md) · *ft*
 - [Cancelled flights upset US travellers promised a smoother summer](3b8ce4dd-c74c-4d71-83d0-07df94bd8185.md) · *ft*
+- [Investors’ use of Fed overnight facility falls to lowest in a year](3b6bb3af-5568-4a72-86d9-833cad01a071.md) · *markets*
 - [Corporate diversity in the crosshairs after US Supreme Court ruling](ec147f73-e5b6-4470-b133-d983febcb333.md) · *ft*
 - [Best of FT Money 2023: How to pay for private healthcare](b7e9d38a-2e3d-4acf-aa4d-f91936cc60b1.md) · *ft*
 - [Pressure from ETFs forecast to lead to more active fund fee cuts](ad8eaf8b-6e58-4421-a3ee-87773f8900c4.md) · *markets*
 - [Trade-off between EV sales and EU relations leaves carmakers in a fog](a3776e06-42b1-48ed-b0e8-75bac95ec276.md) · *ft*
+- [Why we should read translated novels, with author Georgi Gospodinov](02de4562-0e42-4b95-8216-bf0cc7388ef5.md) · *ft*
 - [The Thames Water debt debacle](fdf90839-baad-40fe-af00-37ccb53c8d4a.md) · *ft*
 - [Japanese yen falls to 7-month low against dollar](bb909743-6419-40c2-9c83-9ba7d8ba720f.md) · *markets*
 - [EU enlargement on the menu as leaders meet at breakfast](3fec63bc-7ab8-4f8d-a9c8-884502ace4d7.md) · *ft*
@@ -28,38 +39,69 @@
 - [Why we should read translated novels, with author Georgi Gospodinov](0e941251-69b6-43aa-830d-1eaf92aa97e6.md) · *ft*
 - [French riots plunge Emmanuel Macron into fresh crisis](a98ccbdb-b098-4190-84df-450f33bc5503.md) · *ft*
 - [Heathrow appoints Copenhagen airport boss as new chief](e1b6091a-ed74-48b6-928a-7555ee942a02.md) · *ft*
+- [Whoops! Foxconn might have accidentally bought an automaker](46fdc691-f219-4e26-ba26-9ccfd0f4cfd2.md) · *alphaville*
+- [The eternal joy of Sylvanian Families](13de390f-ac10-4663-a566-88504e98455d.md) · *ft*
 - [About Thyme – the home that became a masterclass in Cotswolds living](26b7174a-0885-4343-b898-d57e9930788f.md) · *ft*
+- [Rwanda plan flaws are not separate from moral argument against it](4c8d9f6d-338d-443b-b2e0-acdc6775cbbd.md) · *ft*
 - [Nasdaq records best start to year in four decades](8402f4e6-d68c-4ee6-9f82-18b5a2388e6f.md) · *markets* (equities)
+- [Tory minister Zac Goldsmith quits after MPs’ partygate rebuke](405730c8-3754-415f-9cb4-62e3ac88b11f.md) · *ft*
 - [Glencore chief says European investors too focused on ESG](263b0ae0-225c-43ee-86c5-f537e2562dc1.md) · *markets*
+- [Eurozone inflation falls to 5.5%](26dd530b-1e33-488d-9619-e53e6f0b6262.md) · *ft*
+- [Bob Dylan: Shadow Kingdom album review — old songs beckon with new charms](fdff2af7-ee9a-4572-a159-a1e032fe5d61.md) · *ft*
+- [An encounter with the world’s most expensive grape](5fa5cab3-fc1c-45ad-ae45-d6c4de4b1786.md) · *ft*
 - [Austria declines to attend Opec conference over media ban](60fefe73-5fab-4ce7-8c15-aea8dcef655f.md) · *markets*
+- [The thing about crypto ownership](ac4e6f81-73da-4e5d-895c-2b8346098e81.md) · *markets*
+- [Academics fire carbon ‘arbitrage’ warning](20c3fc71-d44a-411b-9c93-02195041d2b7.md) · *markets*
+- [US election 2024: who are the Republican presidential candidates?](c0ac9d59-2285-4efc-b786-355a10ff3661.md) · *ft*
 - [Ryan Reynolds stars in role of investor with savvy eye for sports](efe48dfc-c1a3-4631-a5d5-5e83fe33e04b.md) · *ft*
 - [“I was a 40 year old making coffee on Wall Street”](7fc53c5f-2bc7-4107-9e45-b64ddb4c4fac.md) · *alphaville* (markets)
 - [FT Weekend Quiz solutions](b03bc17c-8b40-4b76-9cb8-68e8a2cd30c1.md) · *ft*
+- [Cryptofinance: A stake in Coinbase’s future](7ea4fca0-dec9-455a-8ce2-d7e6b1b56ba2.md) · *markets*
 - [FT Weekend Quiz: Arthur Miller, Nobel Peace Prize and The British Gazette](80e49c21-fb62-4909-a433-056de179dde7.md) · *ft*
 - [FT Weekend Magazine Crossword Number 646](78751605-8197-45b4-946e-6e82b053af96.md) · *ft*
+- [Cyril Ramaphosa cleared of wrongdoing over Phala Phala theft](1906af29-2691-423d-be8c-4e99195d9a11.md) · *ft*
 - [Apple closes above $3tn valuation as shares hit record high](c3ad748f-c910-4a3c-8026-32890a6f3061.md) · *markets* (equities, technology)
 - [HSBC accused of siding with China in tussle over pension funds](8e293ff2-25c7-4f78-8e6d-0e6d3eaa8686.md) · *ft*
 - [The crisis facing the UK water industry](83da28bc-b41f-4963-aee8-41c7554e2e12.md) · *ft*
 - [Champion, BBC1 review — rap battles at gigs, family battles at home](0bf8e52d-1a50-480c-919a-0be95b18f594.md) · *ft*
+- [HMRC criticised over year-long tax probe delay](cc180503-d561-4989-97d6-4bcb9ba3b3c0.md) · *ft*
 - [Thames Water shareholder shows support for troubled company](ae961402-464c-4e7e-958d-f85f0f4d7dca.md) · *ft*
+- [Britain must break out of its doom loop](aa3bb4ab-d0e4-4af3-9730-b99373e57d37.md) · *ft*
 - [The Lex Newsletter: Thames Water and other sniff test flunkers](c29d8de4-7ea8-4555-a599-144202319ca3.md) · *lex*
+- [Dozens of ASML shipments to China face tougher export curbs](9fb9e9cf-4550-4f0a-b690-c783a0387636.md) · *technology*
+- [Volkswagen/Tesla: plugging the gap in electric vehicle charger standards](ed543f13-c64b-4d61-a5fd-1dc31dc373cd.md) · *lex*
+- [Chinese tech group joins the battle on falling birth rate](541008b7-4294-485b-a56d-3e4a9d34c198.md) · *technology*
+- [Austrian authorities seize vast terror arsenal from cell of neo-Nazis](08a681cf-86be-41ee-bff7-11985dd064b5.md) · *ft*
+- [The looming US student loan repayment shock in charts](d477c03d-0904-4435-9b32-f57ad8a9694f.md) · *alphaville*
 - [Auditors flag issue with Scottish National party’s accounts](ef889c5c-f3c6-4a73-b057-a17258c1315b.md) · *ft*
+- [Riots underscore depth of France’s social tensions](c1326aa2-63bd-4f87-907d-a3eddfc4a5cc.md) · *ft*
 - [Investors’ Chronicle: Wise, Carnival, Polar Capital](d0eb4738-d9b3-45e0-bbc4-1dae08b9bf9e.md) · *markets* (equities)
 - [Directors’ Deals: Chief executive sells a bit of Bytes](b32cb269-734d-4f9c-9341-338a1a2aaa05.md) · *technology*
+- [Double dose of inflation news cheers investors](a9a4cf7a-85a8-49fd-acab-f7f117699ece.md) · *ft*
+- [Nike: sales stumble in North America as competition intensifies](ac562c94-9ede-443f-89dd-76bbaba904bc.md) · *lex*
+- [Austerity is back, and this time it’s monetary](b70b7a8f-cc1a-4be9-b51a-866f5d0dab23.md) · *ft*
 - [Can China’s charm offensive with business ease US tensions?](8a4c09b6-8b34-47f9-a68f-13d1ed765689.md) · *ft*
+- [England’s ill-fated experiment with privatising water](fec133e3-f818-4a3c-8f96-079c0649bbe8.md) · *markets* (equities, ft-view)
 - [Putin seeks to show Russian elite he is ‘strong emperor’](a1273fa4-70e7-4ade-9728-92fb155535a2.md) · *ft*
 - [YouTube cracks down on North Korean vloggers presenting regime’s ‘likeable’ face](4dfe496d-0560-4623-9a60-63dbf30fe4b1.md) · *technology*
 - [Cash is no longer trash for investors](cc23ca01-59d6-4fa5-8ec9-fe5710140725.md) · *markets* (equities)
+- [Poland fears Wagner in Belarus could spark migration crisis](4ee8d1eb-2836-4e23-aaac-422a8dc06ddb.md) · *ft*
 - [Letter: Home truths about the capital’s unaffordability](cef7a298-1e3d-449d-b4c7-748f51448873.md) · *ft*
 - [Letter: Regulators must wake up and tackle sexual abuse](53cbb5f4-2f68-4e29-a49b-175d196c3ca4.md) · *ft*
+- [Letter: Risking death at the ends of the earth costs us all](08ca594c-0d21-4b9b-a722-a200e72b3b4f.md) · *ft*
+- [Letter: Hanks’ volleyball friend is excellent metaphor for AI](19874e39-8a7b-49cc-9566-d58f2f622f6e.md) · *ft*
 - [Letter: Why it is time for a gear change in how we calculate inflation](b68bfacf-fe42-4016-b27b-8c462d624490.md) · *ft*
 - [Thames Water travails threaten to plunge privatised sector into crisis](49fd1b0e-734b-4b96-98bc-57ca23001ea0.md) · *ft*
+- [US listings market starts to emerge from long downturn](c141cbf0-e477-4d83-9c0e-acd883aa805f.md) · *markets* (equities)
 - [Fox pays $12mn to settle harassment claims from former Tucker Carlson producer](9fe7b8a3-884c-40da-9aca-d1d237fd5a33.md) · *ft*
 - [Finding wisdom in the depths](20fa4c77-3353-4ecd-ba3b-5db94d036235.md) · *ft*
 - [How British liberals turned American](91fd3bec-fe56-4d7c-b9d9-24cff86848a5.md) · *ft*
 - [I wanted to love driverless taxis, but then my ride took a sinister turn](9fcb17bb-3957-415a-9beb-75a38adaee1a.md) · *technology*
+- [Politics class: Biden touts ‘Bidenomics’ as antidote to failed trickle-down policies](b281d91e-ea75-437e-8f3b-c918bad29675.md) · *ft*
 - [Largest US banks boost dividends after passing stress tests](c6e4f2c1-6760-44d0-a96f-4790896e57e8.md) · *markets* (equities)
+- [Economics class video: Why did Carlyle’s CEO resign?](93d4ab0c-af3e-4321-ad8c-8ba3d5f8fe9d.md) · *ft*
 - [Buyout groups weigh bids for majority stake in FIS-owned Worldpay](655c1205-9a58-4de9-abce-f61146150b5d.md) · *markets* (technology)
 - [FT Crossword: Polymath number 1,237](a490d87d-8d76-4778-98b5-8d8b34ef7708.md) · *ft*
+- [FT Crossword: Number 17,457](e12ec1d0-b37c-47f0-a497-0cf774bd109f.md) · *ft*
 - [US state department faults Biden and Trump for chaotic Afghan pullout](a7389f3a-ed14-405d-bc76-115c65994612.md) · *ft*
 - [De Beers and Botswana strike deal on diamond sales after tense talks](8fb84cd3-ccf5-4f71-8e9d-e6a6d15e87b3.md) · *ft*

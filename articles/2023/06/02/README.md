@@ -1,6 +1,6 @@
 # 2023-06-02
 
-123 articles · [June 2023](../README.md)
+128 articles · [June 2023](../README.md)
 
 - [CrowdStrike: slowing growth makes for cyber insecurity](4e26f902-5df2-42e7-82fe-c023d2258c44.md) · *lex* (technology)
 - [Letter: Irish won’t easily give up their military neutrality](612b8870-4764-44f6-8d7b-83b62e70271d.md) · *ft*
@@ -9,6 +9,7 @@
 - [Brussels urges UK to join trade pact to ease risk of post-Brexit car tariffs](465b8ee1-7d32-4c62-bbbc-de6a3ed9d185.md) · *ft*
 - [US Senate passes bill to end debt ceiling stand-off and avoid default](6263e3eb-e831-4042-bd50-50c78a2f991e.md) · *ft*
 - [The gangs risking their lives for copper in South Africa](60e8c530-4598-4b7c-aeec-2c24445f551f.md) · *ft*
+- [Will ChatGPT be Homer Simpson’s salvation?](74c63f77-f543-4be0-9cd9-2f5f40ba6f17.md) · *technology*
 - [One Fine Day by Ian Marchant — meet the ancestor](735fd7ba-03de-4a8f-afe0-0fbb1fab732d.md) · *ft*
 - [Why private capital flows in the EU remain sluggish](d459d462-43b8-4ef5-b1ba-72be1d4eab31.md) · *markets*
 - [‘Stream’ and ‘Torch’: the Gazprom-backed militias fighting in Ukraine](4dd0aa0a-4b37-4082-8db0-0b969c539677.md) · *ft*
@@ -30,6 +31,7 @@
 - [What did the fight over the US debt ceiling cost?](38c76540-e7ed-4b96-8ef1-3aa7b14f6c76.md) · *ft*
 - [Hongkongers struggle to have voice heard on Tiananmen Square anniversary](2f4ae970-739c-4742-aea3-1653bbec1b65.md) · *ft*
 - [Australia’s biggest pension fund freezes new business with PwC over tax scandal](fc5d712f-a0d7-41b9-971f-b6fb8e937605.md) · *ft*
+- [EU states to back rules to make asset freezes easier](62d21a4b-12f2-4488-abcb-8c39ff5e189a.md) · *ft*
 - [The gangs risking their lives for copper in South Africa](f670d233-6639-4f4c-a331-e65c8d9898e7.md) · *ft*
 - [The creeping equitisation of credit trading](feb28ac2-960a-4013-88b7-18409445babd.md) · *alphaville* (markets)
 - [FTAV’s further reading](699b91ea-e7af-471e-9423-eebf70faac46.md) · *alphaville*
@@ -67,6 +69,7 @@
 - [Boris Johnson to give unredacted WhatsApp messages directly to Covid inquiry](17cf233b-b629-47cf-a3b4-215d5bd03b35.md) · *ft*
 - [Nine die in Senegal clashes after opposition leader jailed for two years](b6d419f9-6bda-4577-a7e9-73f22542c1c7.md) · *ft*
 - [Sci-fi writer Ted Chiang: ‘The machines we have now are not conscious’](c1f6d948-3dde-405f-924c-09cc0dcf8c84.md) · *technology*
+- [UK’s biggest rail union says it will not ‘disarm’ for pay talks](6914d612-6377-49aa-b05e-ecaaf85b8641.md) · *ft*
 - [Sam Bankman-Fried’s lawyers pin hopes on The Bahamas](df3e6a05-0d43-4ee6-83ad-5481761ee03c.md) · *markets*
 - [FT Weekend Quiz solutions](e10cd0ea-e72d-46a5-803b-d0c8c20221c4.md) · *ft*
 - [Elon Musk and Jamie Dimon lead corporate charge to Beijing as ties with US fray](eb360b0d-c76f-4304-a2f2-3cf693a1123c.md) · *ft*
@@ -76,6 +79,7 @@
 - [UK expats hit by mortgage drought](1e78fce5-8ad1-4791-8ce0-cd3d3d7c0115.md) · *ft*
 - [Can Franklin buy its way to survival in the asset management thunderdome?](a4600cc3-29e3-4076-bc6e-5aa4fc5d1300.md) · *alphaville*
 - [The west should pay heed to Ajay Banga](fef1340a-959a-4e8d-9cad-89cc0390b893.md) · *ft*
+- [Facebook to block news for some users in Canada](65ae7aef-7dce-4e61-bf6d-f498bd298527.md) · *technology*
 - [New York rewrites the rules on sovereign debt restructurings](213aa90a-3eba-4451-a509-b9d17e1d56c8.md) · *alphaville* (markets)
 - [CIA chief made secret trip to China in bid to thaw relations](5fdfed4f-7270-455f-ac33-fedbef887423.md) · *ft*
 - [Rishi Sunak warned not to enter car ‘subsidy race’ with US and EU](b25774aa-99dc-4458-beb6-6a68a8c3794d.md) · *ft*
@@ -88,6 +92,7 @@
 - [The Boris Johnson WhatsApp psychodrama](e73110bc-b072-4a3f-a573-15fffb696c4a.md) · *ft*
 - [UK offers £1,500 payment to civil servants in bid to end strikes](19662cc7-bf2a-40f5-8b80-bd41e1f0e165.md) · *ft*
 - [Every big business needs its own Chief Political Officer](c0a9ede9-b724-47cc-a469-1407f1d19dd1.md) · *ft*
+- [Summer of loveliness: bedding plants that promise masses of blooms](f8c28787-867f-42c1-a782-b31e18904f17.md) · *ft*
 - [ITV chief faces unwelcome distraction with Phillip Schofield scandal](16f6ffaa-e39c-42b2-8489-c8f32b161ec5.md) · *ft*
 - [EU relaxes antitrust guidelines on green initiatives](97fbacfa-cc95-47ac-874e-75cb79ec6c7d.md) · *ft*
 - [The American luxury lifestyle brand storming the Cotswolds](cc26441b-2727-437f-99d0-951817ecb513.md) · *ft*

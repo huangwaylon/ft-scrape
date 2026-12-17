@@ -1,21 +1,31 @@
 # 2023-07-24
 
-26 articles · [July 2023](../README.md)
+39 articles · [July 2023](../README.md)
 
 - [Letter: Race to zero must be fair for other countries too](7a4dc8f3-c0ff-4bd7-a51a-1b3c19ce352c.md) · *martin-wolf*
 - [Letter: Nanny state claims ignore hypocrisy over corporates](f1d33144-b134-41a0-85bf-e54b9e0a41a8.md) · *ft*
+- [Letter: University degrees are devalued in minimum-wage job market](7d3d45d1-d1bd-44ea-b0d2-cf1368f34b40.md) · *ft*
 - [Federal Reserve to signal it is not done yet on interest rate rises](337b80f1-a52b-4a27-bd68-76ac7029292f.md) · *ft*
 - [Mediobanca makes bet on London with start-up venture](2c3f1f1e-6525-4ac5-bdcd-8b023acc2f27.md) · *technology*
 - [The UK and EU are discovering a post-divorce harmony on regulation](8ef7c2c6-7eaa-4e30-bf27-49995ec48829.md) · *ft*
+- [Thaddaeus Ropac interview — from baffled boy to global gallerist](442b3e9a-bc79-4a7e-838d-7e5b04a2e757.md) · *ft*
+- [US junk loan market hit with flurry of credit rating downgrades](53070419-cbfb-4f83-91b3-07f7460b5417.md) · *markets*
 - [Regional CDU leader calls for Germany to restrict right to asylum](af6def2d-c876-45fa-938d-c4fbf9603263.md) · *ft*
 - [FTAV’s further reading](b582e39e-9894-411d-8771-e7ed4b762e43.md) · *alphaville*
+- [Julius Baer pulls in more than $10bn after Credit Suisse collapse](c95123b3-41b0-405d-8edc-369ee5fd7ba1.md) · *ft*
+- [Bain Capital buys Gautam Adani’s stake in shadow bank](4ff28639-3db2-4401-a8c2-20e52e1cbd4f.md) · *ft*
+- [Labour’s Uxbridge defeat draws political strategy into spotlight for Keir Starmer](223c9e8e-889d-429d-9f6c-ef655826e495.md) · *ft*
 - [Atelier Vime’s Provençal shop returns for a sublime seasonal outing](f1689036-132c-42fd-b658-0527c87e16ef.md) · *ft*
 - [The women who make the watch industry tick](ab17285c-a03b-4fd2-afba-b696c60c864d.md) · *ft*
+- [Vodafone revenues boosted by price rises as turnaround continues](66ab0212-409f-41ba-9350-1cb09e2cd158.md) · *ft*
 - [Pulp at Latitude Festival, Suffolk — triumph of pop’s outsiders](7fd3d193-9acc-4b71-98e3-29cc5072366d.md) · *ft*
 - [Fans show Harley-Davidson has not quite run out of gas](6329a050-e3ab-4fd3-b770-9ed56c14bdb7.md) · *ft*
 - [Memo to Sadiq Khan: here’s how to redesign Ulez](c476db8d-ab81-4936-855c-89033d60abc2.md) · *ft*
 - [SoftwareOne/Bain: board hostility remains bane of bidder’s life](476354ed-cf98-47db-bd8f-45d273338af5.md) · *lex* (technology)
+- [Hedge fund Sculptor agrees $639mn takeover by Rithm Capital](3ba552e6-541a-4f18-9898-5062578f9736.md) · *ft*
 - [Credit Suisse fined $388mn over Archegos collapse](bee46da8-6677-4ecd-9e27-9a3760737d9f.md) · *markets*
+- [UK and eurozone economic slowdown highlighted by survey data](63ee0593-d750-4522-98ad-ca5751a57159.md) · *ft*
+- [Biden administration sues Texas over floating border barrier](203b9962-b0f7-4979-b81d-660fdc56ab75.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](084ce306-c606-4aac-bad7-771b293e4fc2.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](107a58bd-7ae8-4e3a-ae5b-9fae8627e45e.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](2470f655-ff93-4a75-88f6-34c2edbb0623.md) · *ft*
@@ -25,6 +35,9 @@
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](7d6bc7fd-107d-4de2-9338-781a1cc868c6.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](a65d6951-3257-4fec-9796-8c6f0199ecf3.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](aae9d804-3fd0-4350-a35a-747da4ac92c6.md) · *ft*
+- [Letter: Coutts affair demonstrates you can’t bank on ESG](3b8cd4ee-a198-48f7-a09d-4da2ae0b55d6.md) · *ft*
+- [London’s top earners enjoy strongest UK pay growth since start of pandemic](62bc5935-0207-42c3-81ae-296d9c7b484f.md) · *ft*
 - [Bank of Japan must respond to increasingly sticky inflation](9d27719e-2802-413a-b6b7-ba8644de6d8f.md) · *ft*
+- [Radiographers in England to strike as data shows scale of disruption](34828ca2-32bf-455f-9c00-9749e87e1260.md) · *ft*
 - [Letter: Plastic producers should fund recycling schemes](ad9c651f-3b9f-423f-b1ba-f3588f3f0ffc.md) · *ft*
 - [US regulator reports rising number of flawed audits](0b83aafa-bf98-4ccc-b4c6-3fb0b7fd2412.md) · *markets*

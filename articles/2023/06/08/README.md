@@ -1,12 +1,13 @@
 # 2023-06-08
 
-126 articles · [June 2023](../README.md)
+146 articles · [June 2023](../README.md)
 
 - [Letter: A US debt deal deserving of scorn not celebration](1a50d658-a2b0-4a6f-88b8-4fc05e67c339.md) · *ft*
 - [Tokyo could win ‘not China’ global hub status — but it must want it](e52ef882-50cc-472d-b55e-db461dc4fc8f.md) · *ft*
 - [Letter: Is this the best the CBI can come up with?](4221c67c-1e2c-4021-9f91-24d5bb782edd.md) · *ft*
 - [New weight-loss drug launched by NHS](c37d323a-dd06-484f-ac24-9208c130e21b.md) · *ft*
 - [US to link up with Taiwan and Japan drone fleets to share real-time data](bde0db76-a7f8-4ecd-b5d5-03de0b5a8659.md) · *technology*
+- [Will AI seal the deal for commercial contracts?](50207a1b-8285-4735-8530-5669f91a5133.md) · *technology*
 - [C3.ai: not every AI company is a growth stock](88106387-e2fc-4a1e-83a9-a20b98db9bf2.md) · *lex* (technology)
 - [Grand Seiko’s rock star of watchmaking](e0c64155-7c1e-4637-ab26-21894b1d89ff.md) · *ft*
 - [Letter: Ryder Cup is one winner from the Saudi golf merger](1b4c73bf-bc12-4ac8-b7aa-946d65ee8e9b.md) · *ft*
@@ -16,12 +17,16 @@
 - [How golf’s warring factions finally swung a peace deal](bff52d93-c629-4114-9c61-6d20ac17f0f8.md) · *ft*
 - [David Lammy on Britain’s place in the world](bad1b50d-c399-4a2b-9e3e-dab4e8d699ff.md) · *ft*
 - [The housing supply problem: Part 3](142defa5-424c-47c6-8c97-ceeffed082de.md) · *ft*
+- [The US trade pledge to the Indo-Pacific is empty](42a87796-8228-445b-8ad5-63a5c35d5144.md) · *ft*
+- [Baby bust: Italy faces a ‘demographic winter’](44ccfd0c-b2bc-4912-bc90-26c6c95a9ba0.md) · *ft*
 - [Letter: Open source is better model for AI than Google’s cloud provider](e5d47c4d-103d-41ad-8d24-01ad1ffd1ab0.md) · *ft*
 - [White Cube joins march to Seoul](8996f25f-a89b-4c35-b740-5d481e3e6821.md) · *ft*
 - [ECB flags stark economic risks from biodiversity loss](d83602d0-1296-4928-b58a-21cf2a6d2a0f.md) · *ft*
+- [Viewed from Kyiv, Europe’s strengths and weaknesses are painfully visible](480d29a3-41e9-489e-ad12-371057102ace.md) · *ft*
 - [BT Pension Scheme seeks to invest in private credit sector](d28ce3b9-f830-46a6-9ece-9f5f4e933c56.md) · *markets*
 - [Betting scandal deals blow to Brazilian football’s development](d8e6e28a-247b-4d6e-8177-61cf56a3c309.md) · *technology*
 - [British insurance salesman kept North Korea’s fleet ‘afloat’](275b4e60-950e-42e1-ac12-916f051bfd9c.md) · *ft*
+- [Climate graphic of the week: the fast-shrinking carbon budget](5ef31328-2855-4637-9045-318267cc999c.md) · *ft*
 - [How Crispin Odey evaded sexual assault allegations for decades](e5d14398-e866-44b3-8ecb-4e6371167c6d.md) · *ft*
 - [Putin has revived the EU’s dreams of enlargement](ef6d8575-149a-4f9f-a450-30e7da9d706b.md) · *ft*
 - [The Invention of Essex — developed but not tamed](ec7160cc-613a-4383-a811-ca399ec77c1f.md) · *ft*
@@ -29,6 +34,7 @@
 - [Investors pull back support for green and social measures amid US political pressure](28ea4f17-8a0b-4f82-b2e1-c10949a65250.md) · *markets*
 - [EU pharma and banking laws get stuck in translation](024e7faa-28dc-4332-b6ae-9e60f7daf4e2.md) · *markets*
 - [Shadowlands of empire: central Europe’s nervous east-west gaze](bb9fbe29-00bc-47bf-946b-456ab77e3fa1.md) · *ft*
+- [Actor Daniel Rigby: ‘You just want to throw your hands in the air and say, “This is ludicrous!”’](3db1d7dc-8c22-4b81-a1e5-c34fedbf1065.md) · *ft*
 - [Spoiler or no spoiler? It’s a tangled etiquette](563797a7-b78c-4eee-af92-2b458864070f.md) · *ft*
 - [David Lammy on Britain’s place in the world](923db4cf-0c9c-4511-8e76-a329ff5dfda7.md) · *ft*
 - [The housing supply problem: Part 3](79cb4838-c184-42d8-bbde-050fc817228c.md) · *ft*
@@ -39,17 +45,22 @@
 - [BlackRock grows private credit business with Kreos acquisition](cb47f61b-6c6c-45bd-9cd0-df344e7aa73f.md) · *markets* (technology)
 - [Go Woking, go broking?](05856037-ea52-42ed-bfca-19eb42a3fc9f.md) · *alphaville*
 - [I Am Homeless If This Is Not My Home — Lorrie Moore’s humour with gravity](c61b5829-5117-4867-b7d5-4354b55af03d.md) · *ft*
+- [Chinese banks slash deposit rates in bid to boost sluggish growth](5d207650-bf7a-4f1a-93f3-6fc88f4d1b7a.md) · *ft*
 - [FTAV’s further reading](e4744b44-8630-4219-be01-976e3f7625d2.md) · *alphaville*
+- [Panasonic’s gigafactory expansion and south-east Asia’s funding chill](6615ff0e-9fa0-40f9-8563-108425253f5e.md) · *technology*
 - [Rebel investors reject GAM takeover and call for board shake-up](57377764-036a-42ae-8a60-67f00e545b0e.md) · *markets*
 - [Tech gains and rise in jobless claims lift US stocks](e02ecc49-4a97-47f6-8a7b-5bef1c71e55d.md) · *markets* (equities)
 - [Undecided voters muddy Labour prospects as it surveys UK’s bleak economic terrain](5bcd80bf-9b1a-41b8-9e32-e46d353dadcc.md) · *ft*
 - [Egypt-born billionaire Mohamed Mansour tops UK political donations](fd7df5c0-9d13-4fff-be49-cf1404b02717.md) · *ft*
+- [Housebuilder Crest Nicholson warns about impact of inflation on sector](a960f583-621c-409e-bfc3-47719a46d33e.md) · *ft*
 - [Corralling Moscow’s foreign wealth](b433c29b-2882-4c9e-8ab4-680e86db1d72.md) · *ft*
 - [CRH shareholders approve listing switch from London to New York](90a9e46e-ce6d-4787-b933-adfc27b94792.md) · *ft*
 - [Brazil divided over oil drilling proposal off Amazon delta](800693a0-fc52-408e-83bd-0b8e63f38b3a.md) · *markets*
 - [‘Woke’ and other bogus political terms, decoded](557981cd-2a00-4c27-a63b-50904528e9a9.md) · *ft*
+- [Adobe chief warns competition watchdogs against stifling innovation](344e4fbb-c739-4084-9be9-930adcd7e0ea.md) · *technology*
 - [Eurozone economy shrinks for two consecutive quarters](8549bcb6-4247-43ee-b37e-16eecec5dfdc.md) · *ft*
 - [Losses on meat alternatives leave investors with sour aftertaste](f92a8bfe-9ec1-4423-a05a-e2f0d9047f03.md) · *markets* (equities)
+- [Singer-songwriter King Krule: ‘I find a lot of empowerment in despair’](6fc3ee65-c8b3-4a57-9a0c-2d7a90fbd646.md) · *ft*
 - [Nearly ‘impossible’ to manufacture batteries without China](65367e07-3c4c-4a5f-a260-28f5f09904ee.md) · *ft*
 - [Brussels takes legal action against Warsaw’s ‘Lex Tusk’](9d205c6e-7976-40c0-b644-a2482f98bf5e.md) · *ft*
 - [Wall Street has a new favourite phrase and it’s utterly nauseating](f9696b26-e322-40b9-ba5c-af726a55879c.md) · *alphaville* (technology)
@@ -58,6 +69,7 @@
 - [Evroc/cloud computing: challenger aims to break US dominance in big data](b3e5f193-c577-4c2b-9ae7-c80b039da753.md) · *lex* (technology)
 - [Four children and two adults wounded in knife attack in France](1f42550d-306b-4f0f-84a5-69020d12c75c.md) · *ft*
 - [UK imposes new sanctions on Belarus for its role in Ukraine war](38b7e9dd-28b8-4da9-b842-5c49017e1d7f.md) · *ft*
+- [Waits for hospital treatment in England hit record high](4a2f4e9b-99be-4ffb-b146-9951e0e46516.md) · *ft*
 - [Mohamed Mansour: the tycoon behind the Tories’ biggest donation in decades](1ace56ca-e3af-4171-b601-4f68c7ef7c8c.md) · *ft*
 - [FCA investigates Odey Asset Management](f5a4ccf8-07d6-42d9-b6a3-1ac82231aec8.md) · *markets*
 - [A global satellite blackout is a real threat — can hackers help?](d5df1e81-f126-4a48-9a42-5b4aca842dcb.md) · *technology*
@@ -67,15 +79,19 @@
 - [Ukraine sends western tanks into battle as counter-offensive gets under way](9b282d67-bb71-45ae-8fc0-d7870a5c9069.md) · *ft*
 - [UK banks must pass on interest rate rises to savers, say MPs](1202268c-a9d9-4ff2-8f1f-23e93f486260.md) · *ft*
 - [Smoke pall spreads from Canadian wildfires](e3e6b5aa-f5e8-4d62-867e-91c43ac31b5a.md) · *ft*
+- [Kika/Leiner files for bankruptcy days after René Benko sold it](af86e17d-644b-48f2-aae1-404954dc5987.md) · *ft*
 - [Homebuyers feel the lure of Leeds, Yorkshire’s unofficial ‘city of culture’](49ae3ea1-1cda-4031-8ba2-29a4638e8537.md) · *ft*
+- [Tombées du Camion celebrates the strange beauty of forgotten things](4ffb96ab-cde1-43cb-8ce3-e28969ae761f.md) · *ft*
 - [Flamin’ Hot review — Eva Longoria directs a spicy rags to riches tale](5ee760a8-6404-402c-b46d-e27b46cd61fd.md) · *ft*
 - [My Imaginary Country review — Chilean convulsions greet a director returning from exile](fc6eece2-20a9-4fdd-9806-31f81ff58344.md) · *ft*
 - [Medusa Deluxe review — a whodunnit amid the hair-dos](fa82f26b-fd24-40de-9851-056668692c8a.md) · *ft*
 - [Chevalier review — Bridgerton meets the French Revolution in a tale of race, love and music](35a3a392-f372-4c6f-8f1d-04a639667609.md) · *ft*
 - [Labour must be bolder on Brexit](c70f6147-05e6-4592-9b69-ece1ee171492.md) · *ft*
+- [Introducing Unhedged](470e4f2a-4a93-45f7-a0d7-337c40ba68c5.md) · *ft*
 - [FirstFT quiz: the week in news](e3d42f11-61dc-4358-9fdf-0b6f46815a27.md) · *ft*
 - [Labour’s quietly radical programme](8f8a470b-a942-4b3e-817b-e3b415c73565.md) · *ft-view*
 - [Investors must beware deepfake market manipulation](7b352945-9295-42f5-a5d1-a01edf48ba51.md) · *markets* (gillian-tett, technology)
+- [AI revives moribund software stocks](70941913-0461-4f20-8bb0-2714db7363a9.md) · *markets* (equities, technology)
 - [Traders raise bets on higher US interest rates](e0fe17e2-c026-49dd-98c4-bf4b5c792344.md) · *markets*
 - [Antony Blinken says normalising Saudi-Israel relations is US ‘priority’](fb679138-d009-4f69-8a98-3555c22ad72f.md) · *ft*
 - [Carvana: shaky ride reaches a smoother patch](cba549aa-575a-4f98-b8ee-0ee6957229fe.md) · *lex*
@@ -85,6 +101,7 @@
 - [Levelling-up benefits of civil service shift from London questioned](84b81dab-991e-4734-8624-a9574ac03854.md) · *ft*
 - [Debt-laden French supermarket Casino ends deal talks with Teract](8816e6da-10f5-41a9-8812-36e5ca2e6977.md) · *ft*
 - [Ivan Glasenberg nears deal to buy elite cycling brand Pinarello](43ab9fde-8725-40d8-9e9a-e922447c1be6.md) · *ft*
+- [Joe Biden and Rishi Sunak unveil ‘Atlantic declaration’ to strengthen economic ties](8f1667f8-f17b-4a56-82af-97fd812c4fe6.md) · *ft*
 - [Boris Johnson studies MPs’ report into partygate allegations](8f899642-faba-4ad5-98ef-0cf9b80feee2.md) · *ft*
 - [UK set to introduce floor for oil and gas windfall tax](f69e5069-1a00-42c1-8219-84ccd5cbbfd9.md) · *markets*
 - [EU ministers clinch deal on migration reform](89ddf6d4-1c50-4538-8da5-7d957c172edc.md) · *ft*
@@ -98,12 +115,14 @@
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](129585e8-bb6a-4d8c-bcbd-2e28baaa53ab.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](29490071-880b-41d3-8eb2-e8525fd40bb2.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](2f4ef409-2965-4ec0-8ddd-6f32c02a3ddf.md) · *ft*
+- [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](2f7f1c8c-2d41-48bc-8e1f-c198f5d3798f.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](3456d41d-3fe7-4f58-858d-0cc804008011.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](3e3dc34c-13e5-404f-83bb-98e5838baf99.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](3fffbc53-788f-4990-ac7c-7cbf61694de4.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](4cc1681b-a71e-4a61-b4da-bc14283dfa32.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](5085ca50-9171-4d00-b52e-73a0b5d05220.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](5f0b8fe2-48b6-4418-8f51-43fe8d574dd9.md) · *ft*
+- [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](718e9ca6-6479-4240-9512-b26de3a86107.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](7b58a891-65a1-4a38-8614-9b7ad80bcbfe.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](8a9cc96a-c91e-4b13-9e25-66b4b7ea5c2c.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](8ad64910-8dfd-4699-9d47-1da94c94699c.md) · *ft*
@@ -128,3 +147,4 @@
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](f70ba105-db72-4659-afe4-c59c039957ee.md) · *ft*
 - [FT Crossword: Number 17,438](61587f18-c250-4112-b14d-a3e0d08db0d2.md) · *ft*
 - [Canadian wildfires cause record pollution across North America](ce6bd717-340e-413e-886b-fdb7d85358b3.md) · *ft*
+- [Donald Trump says he has been indicted on federal charges in documents probe](6752d6ae-4a56-4fe7-8c5b-e50f4390dd0d.md) · *ft*

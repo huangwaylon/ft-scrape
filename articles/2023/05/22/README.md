@@ -1,12 +1,14 @@
 # 2023-05-22
 
-146 articles · [May 2023](../README.md)
+157 articles · [May 2023](../README.md)
 
+- [Correction: Irish neutrality](d3c80e6d-4ad8-4b42-9641-2876b3657251.md) · *ft*
 - [Correction: Executive Education methodology](6a878b1a-f2c6-4319-b2ec-0a1058fae4dd.md) · *ft*
 - [Letter: Virgil’s oft-quoted quip about Greeks and gifts](23e2fc5b-b1fc-4023-9138-065ebe7d8dc7.md) · *ft*
 - [Letter: Levelling-up bill needs a plan for young people](45ca45f9-fe74-493e-91a4-33801a4c4d14.md) · *ft*
 - [Letter: Chicken and egg question for Marxist-run economy](73debea6-7876-47d6-8510-87e6da621c15.md) · *ft*
 - [Global investment banks’ profits drop in China](0889ab6e-e1f1-4db5-9ba6-4e4722f786c3.md) · *ft*
+- [Politics class: US-style conservatism offers only a dead end for British Tories](bf5bcd92-946b-43c7-afd6-fd2da780b8bd.md) · *ft*
 - [Geography class: ‘New town’ offers vision of how to breathe life back into ailing UK high streets](5f207771-9682-4b85-9eee-5a9220f0aeb3.md) · *ft*
 - [Germany’s tangled relationship with Russia](3ee19f1d-b743-4bab-be99-7bff690e97d5.md) · *ft*
 - [Take the plunge: eight of the UK’s most magical tidal pools](5986408d-6f35-4fec-ba8a-9bf61b0a5735.md) · *ft*
@@ -42,6 +44,7 @@
 - [Carl Icahn’s mea culpa](fc59af6d-4707-406e-bf16-09b499baa4e6.md) · *markets*
 - [Beware of European gloating over the US banking mess](a35f5243-0ac8-4787-aa74-15bf22374adc.md) · *alphaville*
 - [The Japan rally](4644303f-ec69-46eb-a3ac-df226f35b888.md) · *unhedged*
+- [JPMorgan’s US debt default Q&A](e4639f71-b69f-4d99-867d-dffd1733779d.md) · *alphaville* (markets)
 - [Ryanair swings to profit on European travel rebound](f8795267-0c78-489f-8926-18d6f94aa16a.md) · *ft*
 - [UK government sells £1.26bn of NatWest shares](945dcf16-263f-41aa-bd3b-69af4097deef.md) · *ft*
 - [Flaring tensions over G7 and Micron show limits to US-China reset](76c7d489-ca32-4f9c-b0c2-d89c24d8e223.md) · *ft*
@@ -51,6 +54,8 @@
 - [Facebook owner Meta hit with record €1.2bn fine over EU-US data transfers](d1607121-0a2e-4b74-b690-d368d0c290e8.md) · *technology*
 - [Tinariwen: Amatssou review — an angry album full of betrayal](0d8d7586-1e14-4caa-ac35-db44f48c40bb.md) · *ft*
 - [India pulls highest-denomination notes from circulation](45281776-6501-43de-87b1-af1e72ab3225.md) · *markets*
+- [Are these the best old-school sandwiches in London?](c36e3db3-4565-4981-b9ef-071ce8e57dc7.md) · *ft*
+- [Macau casinos mount comeback as mass-market players return](c10bfe8f-bfb8-4418-a5fd-3837a8ddf2bd.md) · *ft*
 - [Credit Suisse privately challenged Finma’s AT1 writedown](fbf3f385-1c4a-48fc-a7a0-d7ae998637dd.md) · *markets*
 - [South Korea signals its chipmakers can fill gap after China’s ban on Micron](93ba7f32-35df-4b5f-a14f-263b26b1f854.md) · *technology*
 - [Insurers told to up their game on race](8ccd5499-d6bd-4f1d-86d0-1288a19e8c41.md) · *markets*
@@ -59,6 +64,7 @@
 - [Turn and face the ch-ch-ch-changes, European treasurers](949108c2-4a79-4407-900b-930d4297eac0.md) · *alphaville* (markets)
 - [JPMorgan plans ‘unmatched’ $15.7bn spending spree on new initiatives](bf33e311-c089-42ce-b2b0-85a5475ad571.md) · *ft*
 - [Ireland to label alcoholic drinks with detailed health warnings](3d7f5de5-6d51-4682-8c31-659376fd5602.md) · *ft*
+- [Fortress boss sees distressed debt boom as SoftBank sells group to Mubadala](eac90994-2d34-4086-89a3-a4bb5c29c508.md) · *markets*
 - [China/Micron: Beijing ban restricts chip options for local companies](03abf1b2-ba9d-4314-8e0d-0def47d70901.md) · *markets* (equities, lex, technology)
 - [Firebrand review — Alicia Vikander and Jude Law star in a fresh twist on Tudor history](3ed10f3c-0ef7-4be5-9e8b-f0babae1e373.md) · *ft*
 - [The Zone of Interest review — devastating portrait of the commandant of Auschwitz](2934bd7d-8dcc-41ca-8b77-878e68942cfa.md) · *ft*
@@ -72,6 +78,7 @@
 - [Greek PM paves way for second term by calling for new election](ec284a96-5ed6-47bb-a9f3-5c16805fdb09.md) · *ft*
 - [Mizuho agrees $550mn deal for boutique investment bank Greenhill](17daadd4-168d-4790-820a-70421a6ca4b8.md) · *ft*
 - [Cannes Film Festival 2023](7b00d714-cde2-4789-babf-197d7bfaf154.md) · *ft*
+- [Post-Brexit UK investments drive FDI in Germany to record level](d88ad354-9c4e-41a4-a439-06513ece665f.md) · *ft*
 - [Debt-laden French supermarket Casino faces fraught new chapter](8c4b0240-5127-466b-b929-b426cae53a42.md) · *ft*
 - [German prosecutors file charges over illegal spyware sale to Turkey](a50e34b2-7b41-41d7-a42b-0a69bbcf1b76.md) · *technology*
 - [DUP vows to extend Stormont boycott until Northern Ireland budget is boosted](1488bce3-7da9-4d16-b3f1-d4c465e218a5.md) · *ft*
@@ -91,12 +98,14 @@
 - [Republican Tim Scott officially joins 2024 presidential race](fb99e464-a725-4be4-8c21-f32eb99e80af.md) · *ft*
 - [Africa needs international help to avoid a lost decade](5fac406f-a4f1-493f-bac4-007bb12146e5.md) · *ft*
 - [Liberalism’s problems are problems of success](fa70972a-ca8a-41c3-a0aa-4231a0db381a.md) · *ft*
+- [China strikes back against US](d84728b9-744c-42b8-ac34-844c4e71def2.md) · *ft*
 - [It’s not just the equity market: insurance must be part of London’s competitiveness debate](a30afb7e-b27e-47e3-b7a5-8c8d518a879c.md) · *markets*
 - [Ford strikes lithium deals in bid to secure EV battery supplies](beda47bf-30df-490e-a797-c1ecac920e32.md) · *markets*
 - [Taking stock of the G7 Hiroshima summit](0d2c1fed-422f-4feb-83a5-ea0befef2854.md) · *ft-view*
 - [Prada ‘optimistic’ about Milan listing, heir of fashion group says](0a1c1bc4-95b2-449d-b3c9-dd210eeb179b.md) · *markets*
 - [EU parliament proposes to halve payouts from MEP pension fund](10a8129c-a998-4677-b719-9da6ef1f1950.md) · *ft*
 - [Yield on Greece sovereign debt falls to lowest level against Italy for 24 years](dec9b458-73ab-4921-8cbd-a952c054f5d3.md) · *markets*
+- [UK forex boss convicted after masterminding multimillion pound ‘Ponzi-style’ scheme](c4253cf9-5baa-44b9-a1d1-aecdae9d4c8e.md) · *ft*
 - [Labour willing to force pension plans to invest in £50bn ‘growth fund’](03593281-2a22-4e9a-919b-cc346384e455.md) · *markets*
 - [NHS junior doctors to strike for three days in June](585471ef-ca83-4d75-93ab-388229440817.md) · *ft*
 - [SVB’s new owner First Citizens sues HSBC over hiring of bankers](9f706e85-a46e-423e-80aa-ea8f128145f7.md) · *ft*
@@ -143,8 +152,10 @@
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](fe066658-5b12-4938-9eda-2fb786fc2aff.md) · *ft*
 - [Letter: A veritable acronym soup](4e6b27b4-d951-4c75-9fee-a002ac31d13d.md) · *ft*
 - [Letter: Russian oil shipments are accident waiting to happen](224773bd-2edd-4554-8ff9-7d3e285be394.md) · *ft*
+- [Letter: Fed and Treasury have the tools to avoid debt default](bdf9800e-edbe-4336-b568-35ec721d6b93.md) · *ft*
 - [Letter: South Africa is ignoring its lodestar, siding with Putin](312033b0-77fa-47e9-a7d8-0ed6d5e65cab.md) · *ft*
 - [Letter: Act on the science or give green light to developers?](1022d1be-20c3-47f0-9290-4b6b5611cb97.md) · *ft*
 - [FT Crossword: Number 17,422](4e345b48-7f71-45ff-81f0-cbcc122a46c1.md) · *ft*
+- [Letter: Pensions — right on some things, wrong on others](c8cd44a4-be5e-4864-90a1-ed802d89d878.md) · *ft*
 - [Britons among most gloomy on inflation prospects](9a58092a-5ba1-4a44-93b9-4f78da1da7fb.md) · *ft*
 - [Suella Braverman under fire for handling of speeding offence](c83113cb-4bf2-4a86-9a13-2b9c5ef3ee5e.md) · *ft*

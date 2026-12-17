@@ -1,6 +1,6 @@
 # 2023-05-28
 
-44 articles · [May 2023](../README.md)
+45 articles · [May 2023](../README.md)
 
 - [Saudi Arabia in talks to join China-based ‘Brics bank’](45abe561-a6cc-4058-b0a1-ecdc46a2d839.md) · *ft*
 - [White House reaches deal with Republicans to avert US debt default](0c90fee8-880e-4d0e-9ea9-4c3838c56462.md) · *ft*
@@ -15,6 +15,7 @@
 - [Saudi crown prince turns to ‘state capitalism’ after change in the guard](321d6bb1-0eca-466a-a16d-6b9109bba077.md) · *ft*
 - [Canada’s big banks log 13-fold rise in loan loss provisions](f32d0f08-b99b-4544-baf2-1dde22025d5b.md) · *ft*
 - [AI boom drives gains for chip stocks](fdd5303c-cdf4-434d-99b3-9ccdc84912d1.md) · *markets* (equities, technology)
+- [Verso Wealth hires new chief ahead of acquisition spree](067d1f86-9eab-43f5-8305-6c0bf8a7eddd.md) · *ft*
 - [UK mid-market dining chains fight for survival after Covid and cost of living woes](90806de6-122f-4068-a885-a7f200fe9308.md) · *ft*
 - [Erdoğan extends rule into third decade with Turkish election victory](6b950ee5-974d-41e6-ba65-11b98a594607.md) · *ft*
 - [US debt crisis: Joe Biden gets the deal done but at a cost](12ff8ac9-579a-44ab-a2e9-95093ecc5921.md) · *ft*

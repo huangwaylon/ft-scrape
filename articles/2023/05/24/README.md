@@ -1,6 +1,6 @@
 # 2023-05-24
 
-148 articles · [May 2023](../README.md)
+150 articles · [May 2023](../README.md)
 
 - [Samsung faces threat of first-ever strike amid chip slump](eb3ff076-f098-40a2-9a0e-6b1a03db4970.md) · *technology*
 - [Dominic Raab announces he will resign from politics at the next election](f5d6c404-55a6-4bb5-840e-fde18ab1aa1f.md) · *ft*
@@ -27,6 +27,7 @@
 - [Paris Olympics organisers hit back at critics over ticket prices](e69bf189-2156-4af4-a239-620cbe527709.md) · *ft*
 - [Pollution from antibiotic factories highlighted as public health risk](630e26c6-31db-42a0-89ac-66f96ecbbbb6.md) · *ft*
 - [South Korea asset manager blames BNP AM joint venture for slow ETF start](96cff6b6-1d1d-4346-9ffc-305589e6219b.md) · *markets*
+- [Siemens chief vows to ‘defend and expand’ market share in China](e985f675-88e5-4bd5-9a44-7228a7525b39.md) · *technology*
 - [A new gold rush](c7d842e4-0a6b-4f55-a957-4ca5eb860dae.md) · *markets*
 - [Does anyone want a digital euro?](c39b0da8-568a-4a0a-a41e-2ae26ff58eda.md) · *markets*
 - [A new gold rush](97392021-b743-4d85-a3ea-e549949c9fea.md) · *ft*
@@ -66,6 +67,7 @@
 - [Bridge: At duplicate, balance contract security with aspiration for maximum tricks](361c199a-eb75-413f-9d1b-31dc448e51da.md) · *ft*
 - [Personal computers: tablets should finally take over from notebooks](7c4b6413-6512-4e86-94a3-9583f5464b0c.md) · *lex* (technology)
 - [London rent rises outpace record UK increase in April](44ff4b31-962c-4a1c-947c-dde3e0da879c.md) · *ft*
+- [Credit Suisse withdraws attempt to protect staff bonuses](e7a2582f-77b5-4e14-9113-e474b2e84a53.md) · *ft*
 - [Meet the pizza-loving diplomat behind Antigua News’s big Credit Suisse scoop](94430e6b-711a-4307-9344-300835529c2b.md) · *alphaville*
 - [Great Portland Estates to increase rent on top-tier offices](d2603f5e-d346-49c1-bbf1-5d518b65aeda.md) · *ft*
 - [Russia claims it ‘fully liquidated’ pro-Kyiv militias who crossed border](175720c7-9312-4a56-964a-d20f8ec5377a.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-06-01
 
-140 articles · [June 2023](../README.md)
+142 articles · [June 2023](../README.md)
 
 - [Korea Inc’s big battery bet on Indonesia at risk from US restrictions](bf026121-7d97-47d9-8729-a6f78779c40e.md) · *markets*
 - [AI pioneer warns of threat to humanity by AI](88a13c96-230f-4a8d-bf0b-9580d43d1bef.md) · *ft*
@@ -117,8 +117,10 @@
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](4f401049-3f50-4ee6-a171-aef107d9f957.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](4f505bf8-06cb-4c2e-8e3c-771c8f4addc6.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](64057743-0e24-43a4-891a-77834c968695.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](7009e67a-8f16-45d1-8f34-9e4efd3ffa9d.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](762c9c63-5c75-44f8-9a0e-26439ee6635b.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](79f93a82-fff0-4587-aaaa-9395a2eff74d.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](7b591e12-33ec-4081-9641-1b4012b2faaf.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](8271a184-193d-428a-94d5-4fbc65e227b8.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](82f38a17-5040-4705-a3ce-43fee759ec0f.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](868f7c27-39b7-4b8b-a247-a1a53a49deac.md) · *ft*

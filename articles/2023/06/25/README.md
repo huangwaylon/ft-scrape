@@ -1,13 +1,16 @@
 # 2023-06-25
 
-54 articles · [June 2023](../README.md)
+86 articles · [June 2023](../README.md)
 
 - [Vietnam must take ‘aggressive’ action to meet growth goals, says finance minister](dafa8f95-b35e-4457-bd9c-13c01cec75ea.md) · *ft*
+- [Office oversharing — it’s a TMI SOS](d2a3e4d5-f9e2-426c-9c20-d5cd149137ec.md) · *ft*
 - [End of the line? Italy’s fashion houses face succession dilemmas](b5484639-4d31-4dee-9071-f938aa110e5d.md) · *ft*
 - [Financial storm bears down on US commercial real estate](658d937f-f804-4656-a9d8-428b9c2c917d.md) · *ft*
 - [TikTok turns to south-east Asia to drive growth](ea2a08db-9592-47b8-8968-7ebc06713f17.md) · *technology*
 - [Is Masayoshi Son’s turn as inventor-in-chief really good for SoftBank?](ff587459-df44-4a82-b769-c59211fda0b9.md) · *technology*
 - [Motor insurers endure worst underwriting conditions in a decade](99928b77-57ec-44ae-b0c8-c67bf42ca3d2.md) · *ft*
+- [Oil and gas majors step up efforts to diversify into lithium](7616a9f4-e0db-4d61-b189-9e81ddd8137b.md) · *markets*
+- [Most of the world’s workers are ‘quiet quitters’](20f50964-9ed6-4c88-87bf-5f1b94574825.md) · *ft*
 - [Is the UK finally getting over the great Brexit schism?](061b8f90-b0c6-47cf-8fa8-c7536360360c.md) · *ft*
 - [Europe’s bank resolution authority seeks ‘firepower’ to deal with collapsed lenders](25c680cd-6850-4a34-b009-fb98ec76a46d.md) · *markets*
 - [Leading companies call for tougher EU truck emission standards](534ba366-d409-44fc-8e2f-ec2396b5a0d0.md) · *ft*
@@ -22,37 +25,66 @@
 - [Tap-screen tipping: awkwardly, it is here to stay](391cf46e-68c7-43f1-8865-c977d1c8723c.md) · *lex*
 - [Military briefing: Will the Wagner insurrection affect the Ukraine war?](3526c430-9317-4a8a-81de-f3179c75c180.md) · *ft*
 - [Kyriakos Mitsotakis wins by a landslide in Greek elections](f98cc7de-3dff-4f83-877d-94ec81bf5133.md) · *ft*
+- [Cut public spending or boost taxes to help tackle inflation, says BIS](774e7da2-8a90-46d0-9f2b-9fbaffb59868.md) · *ft*
 - [China plays down impact of Russia’s aborted rebellion on bilateral ties](c770a16e-0823-4206-8b23-f8bebfa5e6cb.md) · *ft*
 - [How hot is eurozone inflation?](1d721a66-7658-4bb2-930d-caf2ca018e7f.md) · *ft*
 - [Elite law firms flock to dealmaking Saudi Arabia amid global M&A drought](61f90ae3-ba6f-489e-8b6b-75062f5174ac.md) · *ft*
 - [BNY Mellon pushes ahead with diversity funds despite ‘anti-woke’ backlash](93723aeb-4fb3-48a0-9a5a-541d2a9c32ef.md) · *markets*
 - [The Bank of England must have the courage of its convictions](83026a79-2ac9-40e8-94e7-efee443e8d8d.md) · *martin-wolf*
+- [Ageing executives should ‘move out of the way’, says endowment boss](e7e1fc10-115b-4fff-94f1-607cbb0818c9.md) · *ft*
+- [Rishi Sunak defends possible curbs on UK public sector pay](e37c45c0-2a68-44ff-8457-b32d862c1011.md) · *ft*
 - [Turkey unwinds measures designed to increase lira holdings](7baa9a6e-a09c-4a33-be67-8492905be3e9.md) · *markets*
 - [Glastonbury Festival — Arctic Monkeys find their voice but Lana Del Rey is silenced](1b5e6804-ef4a-4ac4-b639-253cc10185e6.md) · *ft*
+- [Vladimir Putin is reaping the fruits of his own misjudgments](ba7e3867-f31f-47eb-b73f-45fc55b5aafb.md) · *ft-view*
 - [Wagner troops withdraw as Russian uprising leaves Vladimir Putin weakened](3b999265-6576-4430-91b1-8cc369c6719b.md) · *ft*
 - [‘Get out of our way’: how Prigozhin’s march on Moscow failed](2cbc1abf-f818-4c5c-aed8-3256a1d775a2.md) · *ft*
 - [Scottish independence reset undermined by confusion over SNP strategy](8b5c4b4c-0baa-4bb4-9bdd-abcf0336713d.md) · *ft*
+- [French Sunday newspaper on strike over hiring of rightwing editor](469df726-0131-4476-a702-7967ea2d8e9e.md) · *ft*
 - [The Putin system is crumbling](4ff25918-11a4-4c2e-973c-64432dc03ebe.md) · *ft*
+- [Biden rolls out infrastructure plan and Fed publishes stress test results](ddf7e748-ae87-4b9e-89e5-378b2e4bf3c2.md) · *ft*
 - [‘A huge humiliation’: failed Russian putsch exposes deep flaws in Putin’s regime](2e934172-884a-4aa7-a7a2-38c61038a603.md) · *ft*
 - [Fearful Tory MPs go absent from Commons in bid to protect marginals](2b7b1de9-5a94-4c3a-a79d-6feccd6ecf66.md) · *ft*
+- [FirstFT: Putin backs his defence minister](26ce50ab-c0fd-457b-8b6f-3e242293c960.md) · *ft*
 - [Economics class video: Are high petrol prices killing the American dream?](c4b65c63-c0a1-426c-8a25-c60190066450.md) · *ft*
 - [Philosophy class: Study reveals scale of ‘science scam’ in academic publishing](586be10e-3892-490b-9722-5edf55c1ca28.md) · *ft*
 - [Politics class: Determined Sunak unlikely to follow Pedro Sánchez’s snap election gamble](9bb20a16-6fed-4219-aef0-47af8b269690.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](0367c097-8358-423e-bcdf-02d283c4006e.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](0e1fe101-24c2-4243-8b41-52f8a8249e6f.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](0eccc709-e915-4e40-81a2-b3ab588a423b.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](0fc4c16e-d874-4f5e-9f4c-6be56c977239.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](10b8c84d-bd0f-44d5-9760-1a32bc7f0e58.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](2363dda9-1838-4945-a23e-f2507276e6f8.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](24111d1e-8751-4dc4-82ad-350ae514dc12.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](2c65d85f-02a6-4c18-adbf-0f4244dea250.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](2e9de60e-3bc7-48dc-9e03-ea6ec2e8f593.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](32a18e13-b891-4821-8e63-8ae9d836ef5b.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](3ebf68e2-2af2-4c03-9437-f1021eed42c9.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](3f53863b-f5fc-4bf6-8c6e-d2e6611051ac.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](40273711-2806-4076-8320-5d4f7b579816.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](421d7df8-06bc-444f-a1df-34e4d05195bf.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](56ad8ad7-ef9e-47e6-90bc-22b7ea72ef27.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](57881633-c624-4b6b-b349-bd44b78fb242.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](5924db68-7c05-4107-a1a2-de6b4535fd5d.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](63f916ca-5c50-42ce-936a-ac2a0d541798.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](72e4f03e-7136-46c2-9cc0-d6d22c29d804.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](73966078-aeca-4b52-8906-5217ff0194ef.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](756cadde-e972-425e-aca2-32b2cc45453c.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](75f921f8-ca83-40fc-9b98-c48053744f48.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](761ef329-9c8d-4037-8afe-05753df6fde2.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](7a3b64aa-1690-41a9-8f8b-f2013ec56955.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](857a36a2-06b2-46d4-ab29-ff851416059c.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](8bcffd70-0127-44d5-a34c-72538ed8e78c.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](90c53c23-b969-48e5-9d61-60f3a9583d7f.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](934ad8f4-63d1-4b73-a202-3e6e4e692f78.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](9962a0c4-d87a-4893-ad7f-eee3c70698c9.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](9e7f523d-4782-4051-839b-31752620640e.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](a0cadeb2-37a9-4199-8350-45a11b23071f.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](a3b79ac1-d84e-479a-bd5e-d6f3ed587568.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](a7537a5a-6804-4264-b7f9-db12c9d44df4.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](b903b9a7-6665-4d80-a682-d086d5a12ae9.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](ba3fd4ca-f4a9-41db-b9bd-2cd0a0fcb46c.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](bd955be5-9800-468a-9d31-f1a8b8062a3e.md) · *ft*
+- [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](c1545a30-eb5f-41cb-9f6c-77f93721d60c.md) · *ft*
 - [News updates from June 26: Prigozhin denies trying to unseat Russian government, Putin breaks silence after end of uprising](f9a196fa-9d0d-4281-8fff-54d9de270380.md) · *ft*
 - [FT Crossword: Number 17,452](aa7df155-fcb7-4477-b011-ef39c472b43c.md) · *ft*
 - [NHS performs less well than international peers, research shows](0b73a259-fdb3-42bb-8a5b-bc7c586a8415.md) · *ft*

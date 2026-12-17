@@ -1,9 +1,10 @@
 # 2023-06-09
 
-147 articles · [June 2023](../README.md)
+151 articles · [June 2023](../README.md)
 
 - [Letter: Attacking dams is banned under Geneva Conventions](dc7864c0-87ef-4e98-a31a-5aa617ede089.md) · *ft*
 - [Letter: A brilliant Banx cartoon!](22bbc63c-1728-43b7-b12c-8c94edf431cf.md) · *ft*
+- [China-linked businesses and investors seek comeback in India](9613b27a-29f2-457d-8082-bcd086212673.md) · *technology*
 - [Letter: Why the rich are noisier](48389b0e-c8ef-4c96-a6fc-109513d98bc3.md) · *ft*
 - [Letter: Private equity opacity remains hard nut to crack](6159098c-d0ce-43bd-b477-1bd1859901e7.md) · *ft*
 - [Letter: A mental health app is no match for human diagnosis](65856fb6-50aa-4652-bd70-4b6380e6e5c0.md) · *ft*
@@ -104,6 +105,7 @@
 - [Johnson quits parliament in protest at MPs’ ‘kangaroo court’](2fefbfbc-d0d1-4262-9922-e186d567f624.md) · *ft*
 - [A whisky distiller’s guide to the West Highlands](ac466e4e-43a6-4e19-9f44-9d566d3b3702.md) · *ft*
 - [My takeaways from the Chelsea Flower Show](64e6c46d-3216-4806-8604-4141b640f7d2.md) · *ft*
+- [How stubborn inflation has undermined the UK housing market](a087ec45-7032-4c33-a3fb-5f120e222d0e.md) · *ft*
 - [Starling Bank: fintech flies too close to heat of reality](e3716bee-2739-43a6-8631-e52f2a04efdb.md) · *markets* (lex)
 - [JPMorgan’s Jamie Dimon sought for second interview in Jeffrey Epstein lawsuit](fd62842c-5a01-4c7f-9a39-bf0677fc3222.md) · *ft*
 - [Windfall tax: tinkering will not pour oil on troubled North Sea waters](efddd0dc-a328-477d-acbf-3576837f50c0.md) · *markets* (lex)
@@ -129,6 +131,7 @@
 - [Students manage funds to learn on the job](8cd02f04-f0bd-4764-aa17-14c81db0bc01.md) · *markets*
 - [Microsoft to move top AI experts from China to new lab in Canada](d21d2f85-7531-4536-bcce-8ca38620fe55.md) · *technology*
 - [Bull market in US stocks fails to lift investors’ mood](e0a3a81e-2420-458d-b41e-637b5210b44f.md) · *markets* (equities)
+- [Letter: Moldova’s president proves an antidote for pessimism](97184628-dc55-4c2b-a90a-a987bf1237d8.md) · *ft*
 - [Letter: Time to end easy comforts of the civil service career](913b24b2-dc23-4d28-ad70-1058bff36d3f.md) · *ft*
 - [Letter: Editor resists temptation to riff on Turner’s hit song](0744f0f2-6f1f-4df6-a84f-a448b30ab3a7.md) · *ft*
 - [Letter: What motivates the global south is really that simple](9c0dceb5-3380-4ee4-8c29-2d4faddfde51.md) · *ft*
@@ -147,5 +150,6 @@
 - [Boris Johnson calls time on parliament ‘for now’ — and that spells trouble for Sunak](568010c2-a11e-498b-a934-e225e2d640aa.md) · *ft*
 - [Car and battery makers to miss out on benefits from Atlantic declaration](d609e040-7fe7-4285-9b21-4e71f730ec4a.md) · *ft*
 - [FT Crossword: Polymath number 1234](438713df-e80e-4db9-8264-ff7434f62b95.md) · *ft*
+- [FT Crossword: Number 17,439](7dc86494-1ce7-4fd3-9c13-13e6e6e70277.md) · *ft*
 - [Match-fixing scandal echoes around China’s snooker halls](9282d8f4-dfe6-40fd-87c2-078a09a4fec2.md) · *ft*
 - [Rishi Sunak and the ‘real good’ special relationship](98c06310-43e1-4ca9-a105-ee1dde75d943.md) · *ft*

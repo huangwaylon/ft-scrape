@@ -1,17 +1,21 @@
 # 2023-06-05
 
-135 articles · [June 2023](../README.md)
+150 articles · [June 2023](../README.md)
 
+- [Letter: China is becoming more hostile to foreign groups](00fae2c2-0dff-42c3-9416-19bd95257d04.md) · *ft*
 - [Letter: It wouldn’t do any harm to ask AI to be nice](642918fb-e2aa-4a95-bd91-6cafccf43e12.md) · *ft*
 - [Letter: Bankruptcy court played its part in opioid case](6ed1154b-a3b6-4763-8cc5-e2fba10e73c9.md) · *ft*
 - [Letter: Credit Suisse story shows dangers of social media](20bd39e3-872b-4665-ad6b-22d7e0b1180a.md) · *ft*
 - [Letter: Social housing zones offer Labour a middle ground](f3234bc9-ad3a-4a8b-9440-395aa88bc259.md) · *ft*
 - [US stocks subdued as traders weigh Apple launch and policy outlook](398b73b0-3d09-48d4-8dcc-62ece5432e5e.md) · *markets* (equities)
+- [Politics class: How the Thatcherites lost their Brexit dream and their party](178553c6-698e-4115-9ee5-b932bdfc3019.md) · *ft*
+- [Legal backlash threatens Humza Yousaf’s Scottish rape trial reforms](47cc8c1b-cca3-423b-96a9-e54e26c3a072.md) · *ft*
 - [Rishi Sunak to lobby Joe Biden for UK ‘leadership’ role in AI development](7c30ea28-2895-44c2-9a2d-c31ea7fa27e7.md) · *technology*
 - [FT business books: what to read this month](cf25df4f-0d1e-4a44-807a-0e487f1f8a64.md) · *ft*
 - [Bank of England looks to broaden reform of deposit guarantee scheme](2f89f6d9-f9b2-4daa-83d8-1681277c18d4.md) · *markets*
 - [Anti-monarchist Graham Smith: The British royals are ‘tax-funded Kardashians’](87f8e0f3-c085-402f-96e6-97602b323f2a.md) · *ft*
 - [Economics class: Why Britain’s households should expect energy bills to remain high](73919e8f-cc10-41e9-88eb-6c89fbd42e57.md) · *ft*
+- [IB TOK class: Gillian Anderson wants us to find her G Spot](3aa8df34-7024-41fe-8fca-3d570aad22e6.md) · *ft*
 - [Letter: Perfect storm brewing for commercial real estate](78fbfa9c-9634-4694-a812-662b2a423246.md) · *ft*
 - [Letter: Change land use to lessen need for cars — even EVs](8cfb6fbe-5ffb-43b5-926e-addff05e1c03.md) · *ft*
 - [Letter: US freight rail remains on course as the safest in the world](5c198cb6-7db2-4067-94d8-127402795a60.md) · *ft*
@@ -24,6 +28,7 @@
 - [What the debt ceiling debate missed](8eaf3ded-5100-48dc-8162-d51c6b3b9b99.md) · *ft*
 - [Genre round-up: the best new audio books](e932cfa0-ce00-4608-a3dc-d3107c9eadce.md) · *ft*
 - [A wild ride to South America’s northern tip](694feaeb-020f-43d5-9452-cff567835dec.md) · *ft*
+- [Axa to buy French film studio in €150mn deal](3adb06db-f9ee-4a05-917c-d1de27e6c201.md) · *ft*
 - [Con-artist podcast Filthy Ritual tells jaw-dropping tales — review](58dbd5cc-a7c4-49e0-b259-e3a7349888a9.md) · *ft*
 - [New World Bank chief under pressure as ‘Bridgetown initiative’ seeks $100bn](1b91a6ce-a71c-4f69-ac56-7192bef60b27.md) · *ft*
 - [Artist Jann Haworth: ‘Sgt Pepper’s is just a record cover and I don’t think that’s very important’](fa100b51-fe9c-4119-9cb6-bc2d0b0f0704.md) · *ft*
@@ -35,11 +40,14 @@
 - [Mexican mining industry under threat from sweeping new regulations](5424e057-e0bf-42eb-907e-af63683452a9.md) · *markets*
 - [Why the AI boom is not a dotcom redux](c611bd56-2bef-4d25-971d-d9086a2c91a6.md) · *markets* (technology)
 - [Can UK pensions lifeboat come to rescue of equities?](9b130652-b4df-4bbd-8caf-75c2233eebcd.md) · *ft*
+- [US banks prepare for losses in rush for commercial property exit](3e905e3c-697c-4109-bd9a-605e75a0cfa4.md) · *ft*
 - [Foot-dragging over central bank chief underscores Lebanon dysfunction](d755aba5-79ec-45b4-a050-5c7f87fad332.md) · *ft*
 - [The money behind the coming wave of climate litigation](055ef9f4-5fb7-4746-bebd-7bfa00b20c82.md) · *ft*
 - [Tory peer Tyrie pushes for reform of UK financial regulator](71cc4b77-4e58-40c6-923c-dfe54de36ce7.md) · *markets*
+- [Apple to offer vision of mixed-reality future beyond the smartphone](16587e1e-294a-4cf2-96d5-27a10df50a2e.md) · *technology*
 - [Arctic chill: western nations fear China and Russia will exploit regional tensions](ef7d5f39-4a59-4774-888c-ade3c2354b63.md) · *ft*
 - [FTAV’s further reading](5d66d613-dd1e-4412-b81c-693974554f8e.md) · *alphaville*
+- [How crises, inflation and borrowing blew a hole in the EU budget](497ddaaf-592b-400e-86f0-5155fecf8f0e.md) · *ft*
 - [Asset Management: China cosies up to private equity](806d412f-e5be-491b-8bf0-c4051b9fee88.md) · *markets*
 - [Mexico’s ruling party wins critical regional election](5d1e64f7-e039-4102-8837-71ad6d460da1.md) · *ft*
 - [The debt markets see no evil](27cbf1df-81d0-4e53-b4e5-9c782866bca0.md) · *unhedged* (markets)
@@ -83,6 +91,7 @@
 - [FCA fines ED&F Man Capital Markets £17mn over its role in ‘cum-ex’ tax scandal](96b1ed6d-8455-49a1-9b46-898550422297.md) · *markets*
 - [Afghanistan’s food crisis could have been avoided](d29437f9-f60c-49c8-9bec-3d76abe66d92.md) · *ft*
 - [Keeping an eye on AI](e2980b91-7e8f-4648-96b9-4da6e394942a.md) · *ft*
+- [Austrian centre-left reverses result of leadership contest after misreading spreadsheet](57acfb54-6a62-46d6-b930-87b19c2ab2d3.md) · *ft*
 - [AI risks ‘substantial disruptions’ in job markets, warns IMF official](cea812fd-7f21-4904-a335-e0a7eeca7303.md) · *technology*
 - [Commercial real estate: honeypot is not a pitfall trap for every lender](4449a677-35fc-409e-8bcf-95d86c5ebdc2.md) · *lex*
 - [UK banks fear rush to remortgage as lenders raise rates further](f321c2d5-5971-4824-9029-b42c0ed5a6ed.md) · *ft*
@@ -100,14 +109,20 @@
 - [Bored at work? How AI could come to the rescue](d148ba53-e5fd-44bf-bd7a-a39a21d91816.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](053be507-5f86-4311-a490-1a481dd25ba9.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](1734094b-952c-48f4-8d93-ae8d5f5ed6c9.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](2faafe9b-06ef-4515-b411-dc1308f5751a.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](3456776c-955f-4d15-b877-13dfda11be05.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](3a2a14cb-727f-47e5-95a2-8e3344cff228.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](432f2b10-5151-49f2-b963-9c17b2d6a3b1.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](46c415fa-040e-4720-90ff-bc07637a5f21.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](4d35a2ec-4417-49d7-844c-8426470bcc13.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](4fd7ab22-3b31-41c3-b615-8e67e11280dd.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](5332eef2-7776-4b60-ac2b-5230bf718ba5.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](546ebd10-a454-473a-81c1-da6f8f33d02c.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](591679a1-6668-4b29-b6ad-cac35a22235e.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](5a21cad9-abf5-48fc-948c-560587859b1d.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](5ca777c5-69ca-4cc5-81b3-e0b4fa878e00.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](60382303-1ca2-4c33-b73b-4a71e78bfed3.md) · *ft*
+- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](63def51e-a232-4136-8431-2a54bb012d64.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](655b422a-0352-4a92-9aab-159b155a0106.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](65b905b8-3f43-4b0a-b8bc-a490b49c0dc5.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](764f857d-d902-400d-b3a1-dd48bf5f685a.md) · *ft*

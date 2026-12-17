@@ -1,6 +1,6 @@
 # 2023-06-16
 
-123 articles · [June 2023](../README.md)
+128 articles · [June 2023](../README.md)
 
 - [Partygate report finds Johnson deliberately lied](4b7fe76a-d3e9-4775-a13b-eb8b7cd47fdf.md) · *ft*
 - [Three Arrows Capital’s NFT collection sold for almost $11mn at auction](9f6afce5-3a69-4f17-83e1-96ab1e9818c9.md) · *markets*
@@ -23,6 +23,7 @@
 - [London’s summer art scene](aefc68a8-0837-466c-bb93-1ae27b60854c.md) · *ft*
 - [I don’t own green funds because I want to live](9bc1861d-8226-4793-94cb-ddfcb3f36332.md) · *markets*
 - [Pipeline boss says US green energy shift will need more natural gas as a ‘back-up’](f80e5bb7-407b-42e9-931e-46ecec78f506.md) · *markets*
+- [Stanley and Josh Kroenke, global sports tycoons on a winning run](026a4f78-711c-4432-b269-3ebb7561b527.md) · *ft*
 - [Artist Carrie Mae Weems: ‘I want to invite you in’](70fb34fb-ede1-4e0c-85de-70f9587fdd3d.md) · *ft*
 - [French AI fundraising sensation shows Europe’s got talent](7109ee54-65bd-46de-9366-05219a6b328e.md) · *technology*
 - [Aidan Gomez: AI threat to human existence is ‘absurd’ distraction from real risks](732fc372-67ea-4684-9ab7-6b6f3cdfd736.md) · *technology*
@@ -38,6 +39,7 @@
 - [Colombia’s ‘nannygate’ affair roils leftist government](d6279834-4ed6-4f78-b9ac-c969369a0321.md) · *ft*
 - [Central banks all over the place](98f4f1bb-15dc-4b15-b868-1412429f18c1.md) · *ft*
 - [Who’s taking over Silvio Berlusconi’s €4bn empire?](85d8d4bb-664a-4597-a6ab-1c3f1eea56b4.md) · *ft*
+- [Why China’s economic recovery is hanging in the balance](0ae934ac-29c6-4ac0-aea2-a33e9388f47e.md) · *ft*
 - [A16z in the UK: a marriage of cryptovenience?](07b1df3d-7321-4d90-b79c-9719522fa876.md) · *alphaville* (markets)
 - [Alogte Oho and His Sounds of Joy: O Yinne! review — funky Ghanaian gospel](5775bce8-895f-4395-ab0a-20d0c921c05b.md) · *ft*
 - [How the EU’s budget woes spoilt von der Leyen’s ‘sovereignty fund’](679f324e-ae10-4c2a-8ac2-a27de41ae513.md) · *ft*
@@ -61,6 +63,7 @@
 - [Escape to northern France — wild beauty and historic charm](b5e2be83-6f1e-49bb-a15c-2b5ccb8873e4.md) · *ft*
 - [Statues, saunas and padel courts: trophy assets for the garden](811c9657-56e2-47b3-bf3a-1df7a05ec450.md) · *ft*
 - [The Imposters — Covid conundrums](31b337d2-84aa-45c6-b852-3c3c7c4de372.md) · *ft*
+- [I’m watching a great new TV show. But I can’t talk about it](2e8a6c91-ec79-47f3-aeca-6fed3e0b4b4f.md) · *ft*
 - [Queens of the Stone Age: In Times New Roman . . . swagger, ambition and crashing riffs](bd1e674c-9cd1-4a44-bc8a-fe31959f185a.md) · *ft*
 - [ECB split over whether to keep raising interest rates after summer](b38bc9c4-6417-4285-b614-e9aaf77b98c3.md) · *ft*
 - [Boris Johnson urges allies not to oppose damning report into his conduct](47a496ff-ee02-4e09-9ce1-6133a1fa1c07.md) · *ft*
@@ -92,6 +95,8 @@
 - [Binance under investigation in France for alleged illegal practices](22be8c3d-8bae-4edf-ac3f-915794662f2c.md) · *markets*
 - [ECB warns Brussels against windfall levy on frozen Russian assets](4e6499e0-33db-423a-a74b-528118792d22.md) · *ft*
 - [Michael Jordan agrees to sell majority stake in NBA’s Charlotte Hornets](f4d7202e-7229-4d9d-a647-7dd9a672dbbe.md) · *ft*
+- [The wide-ranging lessons of the Crispin Odey affair](10643e78-464b-4bc9-acc1-a20d006e2cb2.md) · *ft-view*
+- [The Lex Newsletter: Reddit and the API apocalypse](23661034-a3e6-4ba0-89b6-b5f9a3adbd76.md) · *lex*
 - [Updating UK abortion laws risks a backwards step for women’s rights](9cc4e217-196b-41c1-8918-0c1dad3d5122.md) · *ft*
 - [Anger mounts over Greek response to migrant boat before disaster](a8bb36e5-5be5-40a4-acdc-16446dedc298.md) · *ft*
 - [A paper trail is a pillar of democracy, as Trump and Johnson have discovered](4ea53e4f-e841-41d5-97ad-3adcdcabde51.md) · *ft*

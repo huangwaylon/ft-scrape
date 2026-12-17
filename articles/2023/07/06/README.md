@@ -1,41 +1,127 @@
 # 2023-07-06
 
-37 articles · [July 2023](../README.md)
+123 articles · [July 2023](../README.md)
 
+- [It’s long past time for Australia’s first peoples to have a Voice](af6afe82-d7f4-4d18-a7a9-fb0f5bc78fe6.md) · *ft*
+- [LNG ‘inequality’ bites as Europe takes supply from Asia](d71def1b-6bdf-4375-81d9-7a1853a9a291.md) · *markets*
+- [Meta says 30mn people have signed up to Twitter competitor Threads](63b27e71-c568-49d4-9a03-aa48f8397a27.md) · *technology*
+- [Will Toyota’s solid-state battery win bring back the magic?](ef48c3ec-6063-4aac-aa67-e0a6f66603ad.md) · *ft*
+- [Letter: England’s private utilities struggle to pass l’eau bar](bb80b727-ed4d-4cf9-ac70-a1bdc0b5da51.md) · *ft*
+- [Letter: Dismissing Biden ignores historic shifts under way](ac4dd199-d8bc-4f80-9c66-7d48daad71e2.md) · *gillian-tett*
+- [Letter: Tweaks to inflation target now would smack of opportunism](a6cbb98e-e890-4cfd-9a86-2f5ddc30811f.md) · *ft*
+- [ESG investment returns face a slowdown](f3d9f74e-df3d-4ec5-b3ae-04746c4bdde7.md) · *markets* (equities)
+- [Researchers’ recipe for cutting restaurant food waste](da40e5fa-086e-4eef-b8bd-b2625f7f6c0b.md) · *ft*
 - [Why business school sustainability research needs a reality check](0fb2ea5c-d913-4076-ad12-028b0ca51086.md) · *ft*
+- [Business school research round-up: sustainability](279362ad-9a11-4ee3-b201-2e53bcad660d.md) · *markets*
+- [Academics and executives join forces on sustainability research](18fb3798-ec7c-4238-8d41-85d0fadf81e9.md) · *ft*
+- [Generative AI pioneers line up on legal tech](47b2ae8a-f83f-4a76-afb6-6b91abfbc17d.md) · *technology*
+- [The (carbon) price of progress on climate change](2b398265-dd84-44bf-ac91-5a96b826e981.md) · *ft*
 - [Why management research needs a radical rethink](0500d456-6c2d-4bc9-af85-e4be5c9ae5d1.md) · *ft*
+- [Can big fish lead the way on ocean sustainability?](1cd29db0-93a9-45ea-96ff-f59df76cbe41.md) · *ft*
+- [The hunt for technologies to disrupt carbon](cbb0595e-2907-46dc-9ef1-c10609c3bcac.md) · *ft*
+- [Business school sustainability research: What is read most?](2e41801e-ccd7-49dc-861d-d03d9ed8fdaa.md) · *markets*
 - [Russia deploys ‘Albatross’ made in Iran-backed drone factory](3135edf7-2b80-4df4-9923-b96382d2fee5.md) · *technology*
+- [Amanda Staveley and Greek shipping tycoon in legal battle over disputed loan](b613a920-927d-4853-baf2-fbfcd6d74e81.md) · *ft*
+- [The UK needs to lead in securities tokenisation](4465f9b8-3124-42ca-b413-f44fcbfb0574.md) · *markets*
 - [UK has made dumb mess of £13.5bn smart meter scheme](70ff2d39-6a95-4bc2-9b5a-9436884e9da7.md) · *ft*
+- [After the World Cup: what next for Qatar?](14dcfc23-217c-4f22-a046-1f91b2d5f40c.md) · *ft*
+- [How three amateurs cracked a 445-year-old code to reveal Mary Queen of Scots’ secrets](bb1fe5d4-6059-4a98-8a6d-19a0009e6693.md) · *ft*
 - [De-risking trade with China is intrinsically political](82986f25-87b2-4768-b812-0054bdd39490.md) · *ft*
+- [UK office leases shorten and vacancies rates soar as workers stay at home](5cc8ae2e-765c-43be-9f84-9426408e9609.md) · *ft*
+- [Fidelity aims to convert $13.2bn in mutual funds to ETFs](fc30e3f8-3e47-441e-8987-d1169fd70802.md) · *markets*
 - [Protecting elephants in the Congo River Basin](01dd3d43-676a-43ac-9241-e51471f0964e.md) · *ft*
 - [Soaring demand helps Dubai top list for luxury property transactions](0fe34bc0-a6ce-4e39-af1d-7ffb4da9b8fe.md) · *ft*
+- [‘Where is the justice?’: French rioters jailed in fast-track trials](db4a087f-5992-425c-bbe6-e0413e84ae21.md) · *ft*
 - [Cream of the crop: where to enjoy strawberry season in London](4fd707ad-4508-4b6e-a5e2-8dfb33f168fe.md) · *ft*
+- [Serb hardliners make a comeback in northern Kosovo](b26410ff-043d-4d87-b902-86edcc133458.md) · *ft*
+- [How much should we fear artificial intelligence?](ba7face5-6a5e-4517-ab97-ba453383db76.md) · *ft*
+- [The transatlantic design duo making furniture for the stars](d481ffc2-2058-48a7-93a2-2b435009d07f.md) · *ft*
 - [The struggle to get Eurostar back on track](63bcf717-fe29-4f91-82b2-7177561550fb.md) · *ft*
+- [Protecting elephants in the Congo River Basin](942df384-27ef-4e7f-99df-b786270a9d5e.md) · *markets*
 - [How much should we fear artificial intelligence?](6e775538-00a0-450e-8bba-33e1c13ebc6b.md) · *technology*
+- [Stocks and bonds sink as investors brace for further Federal Reserve tightening](41c3dd45-b950-420b-90ae-f9d0920352b7.md) · *markets* (equities)
+- [Why the EU wants to create a European metaverse](626dd909-4d44-4a76-8389-b0b031ca45e8.md) · *technology*
 - [China's export curbs and Asian chipmakers' green dilemma](101076e0-b4d1-4979-8eb1-f3a322799ec6.md) · *technology*
+- [Legislative lull ahead of election run-up suits Starmer, not Sunak](50789739-bb70-47d1-b081-d01137a5f2ef.md) · *ft*
+- [Volodymyr Zelenskyy vows strong response to Russian strike on Lviv](678f2d39-7076-4750-acce-e5466e9a34b9.md) · *ft*
 - [UK regulator calls out BDO and Mazars for ‘unacceptable’ shortcomings](0e6e71cc-025e-4c9c-a137-2e81d5cd0167.md) · *markets*
 - [Yevgeny Prigozhin has been in Russia, says Alexander Lukashenko](7a9e498c-ebed-46d0-8cd9-9565c3e7ab11.md) · *ft*
+- [Buffett’s derivatives bonanza doesn’t prove that Taleb is wrong](f6524f65-188e-4d21-a943-18f9c6a61b8d.md) · *alphaville* (markets, equities)
 - [The Pelican, London: utterly lovely gastropubbery — review](0c607ece-ad51-4c0d-a79d-e44ff2a4c50d.md) · *ft*
 - [Hope for the Parisian suburbs](c4b957cb-afac-4fef-a43c-e3c31c8afe7f.md) · *ft*
+- [After the Funeral by Tessa Hadley — captivating stories](661bb52f-4b95-4029-9c26-88bac39c2ea0.md) · *ft*
+- [Ordinary Human Failings — no ordinary novel](39d6c405-7ff9-4b31-add9-89b0e9e2e0c9.md) · *ft*
+- [US utilities defend gas stoves to head off electrification threat](aece8bad-a4cf-462c-b2b3-5df10c7548a4.md) · *markets*
+- [What if there is nothing central banks can do about inflation?](5fdb1180-142e-4b0e-b4ae-b068f2b3cf00.md) · *ft*
 - [20 high-summer dining terraces to love in London](fee24e6f-17c9-4759-9b2e-b576a01bc7d1.md) · *ft*
+- [‘Green nationalism’ endangers the global energy transition](17808f45-adb9-4006-8d1a-dce1822add1e.md) · *ft*
+- [Darrel Ellis, Bronx Museum review — a rebel genius revived](e2309b5b-fbdf-4d2e-a194-dc282c5bb055.md) · *ft*
+- [Man Group moves into private credit with US fund Varagon purchase](f45889c2-d971-488c-9681-f70cc0e21290.md) · *markets*
+- [FIS sells majority stake in Worldpay to buyout group at $18.5bn valuation](b133fa58-5ef2-4cc4-972b-8271f749779e.md) · *markets*
+- [Five stars for Picture a day like this, George Benjamin’s beguiling, unsettling new opera](b792e969-cc54-4595-a8d9-69f3e16de6c5.md) · *ft*
 - [The ‘unfashionable’ antique furniture that can cost less than a flat-pack](07202ad8-ee5e-4648-92b3-34a4ed6c90ef.md) · *ft*
+- [Meta’s Threads is a throwback to the giddy early days of Twitter](ae7dd329-990a-41e0-8e3c-2dc54b443b78.md) · *technology*
+- [Louis Vuitton redesigns Tambour watch after shift to boutique horology model](45bf9f6b-71dc-4c98-834d-5d0ce5bf831b.md) · *ft*
+- [European tech investors need to up their ambitions](a493868f-75f2-4032-85ec-adb367a743f9.md) · *markets* (technology)
 - [Xpeng/EVs: JPMorgan defies army of short sellers](6d53ac30-abc3-4a0d-b24d-7e38e5912c9f.md) · *lex*
+- [German manufacturing orders surge as industry warned of weak demand outlook](9db0f372-8494-4ba5-8b3a-2e9e66e4c49d.md) · *ft*
+- [Ministers, your central bank needs you!](39a4e12d-404f-4e4b-b344-a219ae98a68f.md) · *ft*
+- [Tom Hayes wins right to appeal Libor conviction for a second time](8ad9ff51-cd0c-46ba-a67d-0235563cc750.md) · *markets*
 - [Generali snaps up Conning to create one of Europe’s largest asset managers](36e98dea-8788-4ce5-8061-d99e4c6a713f.md) · *ft*
+- [The private credit ‘golden moment’](42297b43-7918-4734-b6d5-623c6d6fa00f.md) · *alphaville* (markets)
+- [UK government loses legal challenge over Boris Johnson’s WhatsApp messages](208263bf-b6bb-4ea6-8e6b-ee2e522ac786.md) · *ft*
+- [UK chiefs pay: investors are too strict about restricted stock](cb6d2cb9-458d-4115-a006-760b965b7cfa.md) · *lex*
+- [London’s Gatwick airport submits plans to increase capacity by 60%](d2660188-5c66-4ded-9e9a-bc4ec071b9bc.md) · *ft*
+- [Currys: dual cyclone sucks for high street sales vacuum gleaner](74d4cea2-9d84-4eca-a66d-3d14e2dc86cc.md) · *lex*
+- [US borrowing costs hit 16-year high as markets unsettled by jobs data](89dbb567-2333-4c64-9061-9c58dfd4027c.md) · *markets* (equities)
+- [Artisanal mining: the struggle to clean up a murky industry](5135f8c0-de3f-4c84-afbb-6660ddbcb5d7.md) · *markets*
+- [Volodymyr Zelenskyy seeks more military aid on Bulgaria visit](7f5642c0-0df5-48f1-ae51-7dbd641eb1ad.md) · *ft*
+- [Hot property: five homes for sale in Northern Ireland](e4e9c80b-4701-47f8-8fbc-cb2e00b0a25a.md) · *ft*
+- [Saudi Arabia’s Uber problem is of the government’s own making](3884e207-1260-4b19-9a21-4f88d39eb7d0.md) · *technology*
+- [A question of trust](a07b6f96-a200-4173-bb1a-9f12a1abaa89.md) · *ft*
+- [Shabu film review — irrepressible portrait of a natural teen showman](f414b6d8-7d12-4730-b640-989d61a73734.md) · *ft*
 - [Elemental film review — Pixar romance mixes fire and water and fizzles](a0b26686-e081-4a9c-bb20-7a82defd7334.md) · *ft*
 - [Wham! film review — larky Netflix documentary plays mostly the hits](81a92e55-8b95-4378-8940-a42199c536f6.md) · *ft*
 - [How American consumers lost their optimism](11d327e3-ac47-437f-86ea-488192cd9661.md) · *gillian-tett*
 - [Taxi for another London IPO pls](3b8ed8f1-4b82-4815-af03-e8e8e7081949.md) · *alphaville* (markets)
+- [Threads vs Twitter: newcomer will struggle to reel in its rival](f9c60f77-59e6-478a-87e4-cf0dbe08bc56.md) · *technology*
+- [How to green global shipping](a1bb33ad-de7d-4e79-a3a8-51474807f08d.md) · *ft-view*
 - [Turkish and Swedish leaders to meet next week in Nato membership push](a900a471-7f08-4eab-b557-e9dec7e82591.md) · *ft*
+- [FCA tells UK banks to make faster progress improving rates for savers](d6131661-70d3-4942-bfbc-edaf261d7632.md) · *markets*
+- [UBS shakes up Middle East wealth management team](1a2ae69a-ae30-4b5f-b2f0-d8d00a5c139a.md) · *ft*
+- [RMT announce fresh strikes on London Underground in late July](ab0d4cd6-6839-4e58-bcf6-5909e44c2068.md) · *ft*
+- [Capita’s own pension scheme suffered data breach in March hack](52130b83-6ad7-474c-aaf7-88a549dc85e3.md) · *technology*
 - [Harry Markowitz found a free lunch in finance](e60c9aa2-0cbe-445d-9eb7-51a6894b04a1.md) · *markets*
 - [US regulators approve first drug to slow progression of Alzheimer’s](4fcebf1e-cf95-42d9-90d9-c251de7585bc.md) · *ft*
 - [Harry Markowitz found a free lunch in finance](26b094d4-f2e2-49b2-b8c7-6c7c70a75888.md) · *ft*
+- [FirstFT: Six more women say Crispin Odey harassed or assaulted them](24417391-05c8-46ff-8396-38229ef370be.md) · *markets*
+- [Twitter threatens trade secrets lawsuit over Meta’s Threads app](73c32acc-597e-47ee-9745-e7cfa80fbcdf.md) · *technology*
+- [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](13c9c7f2-7584-4fff-b1ce-598f2af3ea9c.md) · *ft*
+- [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](1a593a78-2c60-4657-86f0-a3148a8d4aa7.md) · *ft*
 - [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](23e28cce-b054-46d2-b4ba-3a7d9a9773a8.md) · *ft*
 - [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](3084a75e-0bc7-4c0c-80d8-d00afdd612d1.md) · *ft*
+- [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](393d03f5-6d32-48ef-b105-a5a53ba36ac7.md) · *ft*
+- [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](56157d69-13d1-4e1f-bc5b-4c327d264958.md) · *ft*
+- [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](5cd7ed09-eaa8-470f-9f5d-3a5a1dbc85ce.md) · *ft*
 - [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](73f8775c-1cc3-4e1a-aba2-836a5cddc421.md) · *ft*
 - [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](7c4bee21-02af-407c-a195-a4f51d8967d0.md) · *ft*
+- [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](7d807838-c61d-4448-88e0-4498136a147f.md) · *ft*
 - [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](88fab521-b0b4-441f-b302-ecc252a517ef.md) · *ft*
+- [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](8b574a6d-14f3-4638-8848-3c56d6f10d91.md) · *ft*
+- [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](903f917e-43c5-4d7a-906b-3e1ee65b9bbc.md) · *ft*
+- [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](9192cb71-fe88-48e0-be6a-85fd22969ed3.md) · *ft*
 - [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](9aade245-ab06-4bf1-965d-cc64f27c2107.md) · *ft*
 - [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](a6024311-80dd-4871-81e3-ab3f3060b422.md) · *ft*
+- [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](a7df3352-b31a-4017-b38b-af183e8d5c95.md) · *ft*
+- [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](b1f99c04-4555-4caf-ac9d-154ecf6f9b82.md) · *ft*
 - [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](d8868033-5235-4110-92e2-796c661e2a98.md) · *ft*
+- [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](da57be4f-ba7e-44ce-9b2d-a7e387240467.md) · *ft*
+- [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](f5e9b784-406e-4e04-a45c-22911f8c4322.md) · *ft*
+- [Live news updates from July 7: US to supply cluster bombs to Ukraine, Ant Group fined $1bn](fa78d764-b9b4-4125-bbbe-51df26c122ad.md) · *ft*
+- [Letter: Nixon’s translator took the diplomatic approach](a94bde68-6b40-4ad2-a042-d2e83eba460d.md) · *ft*
 - [FT Crossword: Number 17,462](4a13bf72-b9c3-4b57-b66b-12108c7d4af1.md) · *ft*
+- [UK government faces fresh legal action over its climate strategy](12ff7f09-7b86-4b80-8192-823cba03a668.md) · *ft*
+- [Decision to delay HS2’s London terminus will cost at least £200mn](cc9ea74e-d19d-42e4-b5c4-5dd5c1571e94.md) · *ft*
+- [Letter: Blame Taylor Swift ticket sales if it’s a cruel summer](f140f3eb-9fa2-4c6c-9115-8f79627146ea.md) · *ft*
 - [Letter: Inflation figures that seem like political calculations](5af4f4d5-f2cd-4c01-b60a-201fad48db06.md) · *ft*
+- [Letter: Why bringing Ukraine into Nato is likely to drag out fighting](31e42e9c-0f1b-41ba-a117-d3e23f015a64.md) · *ft*

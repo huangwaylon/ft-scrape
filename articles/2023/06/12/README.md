@@ -1,6 +1,6 @@
 # 2023-06-12
 
-121 articles · [June 2023](../README.md)
+132 articles · [June 2023](../README.md)
 
 - [AI ‘euphoria’ and EV bets drive South Korea market rally](4d00d49d-8738-4032-9431-24a2590400ac.md) · *markets* (equities, technology)
 - [Philosophy class: The threat and promise of artificial intelligence](866d351a-e7c4-44ec-ad4e-9721bd034b05.md) · *martin-wolf*
@@ -11,6 +11,7 @@
 - [Letter: Global energy investment race is far from decided](a4a89e61-0da4-4dd9-97c3-b13dc1359584.md) · *ft*
 - [Letter: UK watchdog’s tough stance on Big Tech should reassure MPs](68907a3c-a82a-407b-ace5-8ef53ac48a16.md) · *ft*
 - [Scotland’s Sturgeon arrested](fe60dc48-3091-4ff6-9f76-1ee6acb689a3.md) · *ft*
+- [Introducing Unhedged](7826b37e-3999-4ad5-86d8-9a845432af7f.md) · *ft*
 - [Big Pharma dealmaking recovers with $85bn M&A splurge](e03d746c-e74c-4e95-8d12-d1edef2880d7.md) · *ft*
 - [Argentina turns to IMF in last-ditch bid to stave off devaluation](920c16cc-3d5a-4d8b-a265-acd064d4133d.md) · *markets*
 - [Dressing like a picnic blanket is frivolous but fun](3eed3810-ea45-437d-a9bf-c28fcb61554e.md) · *ft*
@@ -18,6 +19,7 @@
 - [The best way to see Venice? As captain of your own ship](d77b7f50-8f58-4661-b1d5-08090dd8a769.md) · *ft*
 - [The framing of the Fed call on rates is too narrow](b5128074-a56e-4577-926e-4af92ad7ce04.md) · *markets*
 - [The CBI may need to break up to survive](cfda5dc0-6e9c-47a1-917d-9074b3f34f56.md) · *ft*
+- [What made you think housebuilders want to build houses?](2e17974f-3337-4326-8f62-3521e1ae7666.md) · *ft*
 - [Podcast review — Intersections: Detroit is a portrait of a resilient city](17c35784-5266-494e-8741-c157fb74af51.md) · *ft*
 - [Lex Greensill faces Swiss criminal case alongside ex-Credit Suisse bankers](4df002e4-3d8f-4e7b-b67c-fd2ae44d91d4.md) · *ft*
 - [Opioid victims fear the pain of junior creditor status at Mallinckrodt](a5810a4d-0fe6-418c-970e-7d5acf744af9.md) · *markets*
@@ -27,6 +29,7 @@
 - [Bank fraud trial tests Ukraine’s efforts to curb corruption](e5fbac2e-f298-4d92-bc97-639bbe8af135.md) · *ft*
 - [Dutch government to screen Chinese tech students on security risks](8609b715-aa2b-41b3-a0db-d0269bb6bd25.md) · *technology*
 - [UK Covid inquiry to launch amid continuing row over evidence](9600dbc8-fa77-491d-97a6-6315d7d7d6f4.md) · *ft*
+- [The best new books on economics](50ad0bfd-82c1-44cd-b529-13ce918ba930.md) · *ft*
 - [CSOP AM ETF aims to profit from shift away from China factories](7963afc2-113f-43c4-9e2a-65d6aff0479d.md) · *markets*
 - [Companies rethink consultants as they fret about economic outlook](550db2ea-c732-400d-b2de-3be2cb98e1b8.md) · *ft*
 - [Scotland’s Sturgeon arrested](076fee0a-b24f-481d-bac3-f2eb675884b6.md) · *ft*
@@ -44,6 +47,8 @@
 - [Could rum become as collectable as whisky?](91f1d9b4-fd69-4a27-a45d-cfa016a6975c.md) · *ft*
 - [Rishi Sunak and Boris Johnson in war of words over honours list](bb72be88-6ff1-4ec6-9bed-262b870d7135.md) · *ft*
 - [‘It’s all about the curves’: a 1960s vision of a domestic utopia](6d70d7e0-620e-458d-8aec-f8ae98e7b1a2.md) · *ft*
+- [Calpers plans multibillion-dollar push into venture capital](86b49e10-3dd2-4427-b70b-993bad47b061.md) · *markets*
+- [UK sportswear group Frasers buys stake in AO World](0472fa58-e12b-4991-8784-048720ed6043.md) · *ft*
 - [Meredith Whitney returns: ‘There will be many fewer banks’](2e7e50a2-42f1-44e0-b903-d786d932de5c.md) · *ft*
 - [Pimp your pantry: how to contain kitchen chaos](a82b1863-9def-4d8b-84ca-51584a5f2b19.md) · *ft*
 - [London office shake-up as working from home reshapes market](365d49eb-702e-4b1b-aeca-414b1a153e55.md) · *ft*
@@ -58,6 +63,7 @@
 - [Chess: test your skills on three classic endgames](e53b3b89-8c7d-41cc-ae5c-726b0502192d.md) · *ft*
 - [Nasdaq to buy Adenza for $10.5bn in US exchange operator’s biggest deal](bf188909-6577-404b-89c2-79a8261e2e0e.md) · *technology*
 - [Silvio Berlusconi, Italian prime minister, 1936-2023](c7b33882-b611-4620-9b8a-c833dbedfe60.md) · *ft*
+- [Lessons from past crises could help stave off a commercial property crash](7f157d15-9bc2-41c9-bde4-7c8eb95026c8.md) · *markets*
 - [What went wrong at CNN?](aca9553d-25da-4253-8982-ef0e2e2cfd87.md) · *ft*
 - [Humza Yousaf rejects calls to suspend Nicola Sturgeon from SNP](2b0fec7d-eda0-47a9-bc89-05c57e09b35e.md) · *ft*
 - [EU deal paves way for gig economy workers to receive greater protection](5fb16bfc-b901-408e-8eb0-5dae951044e8.md) · *ft*
@@ -99,6 +105,7 @@
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](26dbc28e-afa2-41ad-8fe7-9cbf95ed5159.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](26ef0d2c-951a-43c7-8923-c81da4b49660.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](303bae47-21da-4634-b489-f479348f68de.md) · *ft*
+- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](36b46f9d-bfde-474c-84e1-69e094f8afb1.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](382b13fa-4fa4-4633-8dfd-9ccf85cef1b2.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](3e677e1f-9cb0-45d1-a1d2-6d8cf6e1fb25.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](3f16ba91-8574-4a6c-803b-429ba3a26372.md) · *ft*
@@ -106,18 +113,22 @@
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](596f8009-7c1d-41d2-9c94-a7c07e8fd0d2.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](694c090a-5d4d-49c5-90c1-aa16572e939f.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](6b07965c-8c5d-43af-ad75-d89639ab6fd8.md) · *ft*
+- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](6e990025-071a-4eb9-a9c2-9a2fdb71e450.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](7152a029-3dc4-4c8e-9895-10de83b1cbe1.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](730208af-6627-4e25-9b45-750f8c0c63cd.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](73211de4-847b-4310-a262-46770d63a76a.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](77262716-bfd5-49a6-9df5-9fc94b8685fa.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](7caa4bb8-9cea-4391-a70e-5626c99f8842.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](8b0ed29f-f0c0-4dad-82ed-29e1c6b0d8fa.md) · *ft*
+- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](8c44e201-e1de-40e7-b382-0525eba897a4.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](927b2e1e-8143-47c7-943b-7b8f283e8816.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](946d7c61-212f-4318-b380-8c219ec27da7.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](b5824405-fba4-4eeb-9ef0-ef37a8270099.md) · *ft*
+- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](b8219d69-049c-4eb9-8b39-0e18e3ba57a7.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](ba5faca7-73d8-42e0-9908-1b11fa78a75c.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](babe504a-9286-44e9-9f4d-e043e5215a76.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](c163120d-4040-496e-9bcb-781ad76b747f.md) · *ft*
+- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](c267b45a-b1f2-43f0-bf23-74756cfe0c4e.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](cd2d358a-9bfe-4da2-8cae-c33a2b25c538.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](de996ea7-d1da-43d6-9d61-c639ecc88875.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](e1ab419d-56c5-4035-bd5a-17e7985ec6be.md) · *ft*

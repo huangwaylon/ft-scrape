@@ -1,9 +1,10 @@
 # 2023-05-30
 
-139 articles · [May 2023](../README.md)
+145 articles · [May 2023](../README.md)
 
 - [The billionaire whose electrode empire powers China’s EV dominance](33918e1f-4fb8-496c-bdc4-e1f34fae9377.md) · *ft*
 - [German start-up wins initial funding for revolutionary fusion energy machine](c777f0db-1a4b-4ced-b02a-c27178032a50.md) · *technology*
+- [Pest control groups prepare for mosquito boom in rich countries as planet warms](19e95809-96fa-4324-8280-6fd9546ed8ad.md) · *ft*
 - [NHS productivity lags as recruitment fails to keep pace with demand](69ffd8e2-eb4a-4c01-98cb-436dbc8ddc5b.md) · *ft*
 - [Edtech groups insist AI is friend not foe despite warnings](cbd885c3-bda6-459f-8014-f76474bad8a9.md) · *technology*
 - [Wall Street banks re-enter junk debt market](904cbcc9-3658-4b07-b96e-82e7f62fe647.md) · *markets*
@@ -42,11 +43,14 @@
 - [Investment masterclass: Should women plan differently for their retirement?](8de8f280-bd94-4c22-8da1-2795568e4bd1.md) · *ft*
 - [Our Lives in Their Portfolios — owners in the shadows](7da72f9c-978b-41e7-8e4b-478818f7456f.md) · *ft*
 - [Why Spain’s snap election imperils EU lawmaking marathon](4654f7d9-6d0d-42e0-b1ea-27ecfd377ddf.md) · *technology*
+- [Citigroup: cheap or hopeless?](4ac37992-c906-4183-993e-3f507f0af962.md) · *unhedged* (markets)
 - [Goldman Sachs’s China dealmaker stops tapping US investors](9ff6d864-e5c1-4889-bc56-3d375849fcdb.md) · *markets*
 - [US stocks wobble as investors focus on debt ceiling bill](30f4e4e1-b2fb-4234-94ca-01b34b2e2652.md) · *markets* (equities)
 - [FTAV’s further reading](d9d38cb3-a82f-40dc-9ee1-38d85fc4fe92.md) · *alphaville*
 - [Asda chair defends £2.3bn deal for UK operations of sister group EG](9b894a2a-ea82-4a41-8a01-17bb0d079a9c.md) · *ft*
 - [What a debt ceiling deal means for the US economy](07db5bc0-ca8f-420c-b5c4-9a4f5400ed1c.md) · *alphaville*
+- [Vladimir Putin vows retaliation for drone attack on Moscow](cdde0e44-0e90-41c0-a3be-e5f6849b706b.md) · *ft*
+- [Labour stores up trouble over its plans to curb immigration](4b6f281e-9b57-409e-a0fa-3fc3e7cbcea3.md) · *ft*
 - [Unfortunate declarer stymied by key defensive plays not found elsewhere](87523740-b1d8-464a-a2a7-0d2281fad422.md) · *ft*
 - [Meet the ‘super-facialist’ worth travelling to Paris for](e077dd30-ccc6-4361-9b2c-4f07aa7ce623.md) · *ft*
 - [Inflation in Spain falls more than expected to 2.9%](91aacfda-34ec-4ee5-befb-78bca4e5326e.md) · *ft*
@@ -97,6 +101,7 @@
 - [FirstFT: US debt ceiling deal heads towards first House vote](0ad48d03-6f33-44f4-bf69-4b2c611fe715.md) · *ft*
 - [The post pandemic workplace: what to wear?](6f8ca910-488b-4bdc-b26c-20664a110d46.md) · *ft*
 - [The post pandemic workplace: what to wear?](1a0ad5eb-ad30-4999-a4fa-8c2e3b5b27f0.md) · *ft*
+- [Pentagon accuses Chinese fighter jet of ‘aggressive’ action near US plane](c8b9d754-a782-4f98-8944-881573c606a8.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](0b601ddb-c04a-47a9-aad3-d2719d97336a.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](1be2bfd7-eaf9-43a2-9c70-b0c60a6127f8.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](216749b1-fae1-47e4-b621-560ec755fd02.md) · *ft*
@@ -126,6 +131,7 @@
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](985a3f8e-0427-4276-a316-17e4285c3ae7.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](a17ccd00-a405-44e9-846d-220229786055.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](b24a8726-0ad1-4a2f-aebd-77160b5da6b3.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](bb41d896-c91a-49ec-9ca3-b38a9daaa023.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](bd0f7f99-d482-4a75-aad1-5f835efe017f.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](bd2cdc80-fd8f-42ba-90b8-8a8c1fd5c977.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](c70b2d4e-ef8c-4d96-89dc-e307ee800d8f.md) · *ft*

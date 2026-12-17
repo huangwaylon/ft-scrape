@@ -1,6 +1,6 @@
 # 2023-06-06
 
-132 articles · [June 2023](../README.md)
+143 articles · [June 2023](../README.md)
 
 - [Letter: Deliberative democracy keeps politicians grounded](4a16f553-a8a5-4605-b977-af6a3988deca.md) · *martin-wolf*
 - [Letter: Irish assembly was fine, as long as it backed abortion](a2d993f3-38b1-42ff-9df3-c21e0080f379.md) · *martin-wolf*
@@ -10,6 +10,7 @@
 - [Letter: The milestones on the road to decarbonisation](0ac5de3e-cb31-43b0-b927-41fc417d510c.md) · *ft*
 - [Letter: Kyiv should test western support with bond issue](393cc76b-a422-4247-98f3-9aedfa55fe29.md) · *ft*
 - [Letter: Bagehot had much to say on the caution of bankers](1bc0dbfe-b634-4878-b654-5f5452523d73.md) · *ft*
+- [India’s surging rail investment fails to avert disaster](5f43408b-4a03-4745-a729-c3812c59ddbc.md) · *ft*
 - [What’s the best sunscreen?](7f4556aa-163b-448b-aed5-e10ef4e017d6.md) · *ft*
 - [Letter: Ageing, the workplace and that Joan Collins quip](28144240-c42a-4a0d-84ba-a7c8d377cdb4.md) · *ft*
 - [Letter: US intervention was Credit Suisse’s dagger to the heart](b4830c4e-85a2-4d88-a0c7-460517c34367.md) · *ft*
@@ -28,6 +29,7 @@
 - [The Starmer Project: Labour’s surprisingly bold economic agenda](fbc55e2c-6757-4270-af87-88fd39425cb9.md) · *ft*
 - [How a £5bn Manchester United takeover could be clinched](7295202e-15e1-498b-a043-cb84e396c9ca.md) · *ft*
 - [Unaoil founder negotiated bribes, US prosecutors say](a2b8e437-2260-4570-8b13-77febc479954.md) · *ft*
+- [SEC sues world’s largest crypto exchange](483eecc0-9055-46bb-b9a5-64baaa9a0424.md) · *ft*
 - [Labour donor to challenge UK tax authority over private equity payouts](1a5832c7-7a11-4d8a-a24e-bc4bd75d37ee.md) · *markets*
 - [Hong Kong insurer AIA invests $200mn into impact funds](b5dc6f0e-9484-4ebc-b027-e80cc1c9c712.md) · *markets*
 - [Activists clash with leading German chemical group over board vote](c9272020-d6f1-4b55-b491-e96e70a76dc2.md) · *ft*
@@ -41,6 +43,7 @@
 - [Floods hit Ukraine after Kakhovka dam breached](10ba2659-3204-4fde-b407-6904a408c931.md) · *ft*
 - [Hands on with Apple’s Vision Pro: bringing the metaverse to life](794292d8-759f-491a-9776-98fb687c45cc.md) · *technology*
 - [Labour’s green revolution plan may stretch its economic promises](3363b689-7c6d-4434-a6e3-377b7e2e768d.md) · *ft*
+- [Wall Street stocks edge higher led by financials](5f3c4e5a-ba9b-4a88-bf81-e11976006f10.md) · *markets* (equities)
 - [Chipmaker TSMC defends overseas expansion plans](3d74abd1-fbea-4953-a044-6e605807dbc7.md) · *technology*
 - [Is it a light red or a dark rosé?](e59e5163-c3b9-4982-ba77-cb0a276fc60e.md) · *ft*
 - [The Happy Couple — marriage without the complications](0d0a6b8f-2307-446d-8f00-f15f4f873cde.md) · *ft*
@@ -64,6 +67,7 @@
 - [UK defence group Chemring reports order surge driven by Ukraine war](4e664289-482b-4e8c-a782-d36f098f92d4.md) · *ft*
 - [Does owning a home really make you vote Conservative?](5050067e-1b0d-4b1b-94cb-e641ef7fc493.md) · *ft*
 - [Saudi Arabia to spend billions on shock merger of PGA Tour and LIV Golf](9f3f69d0-056a-4411-af3c-c5a8ca662059.md) · *ft*
+- [Merck accuses US of ‘extortion’ in lawsuit against drug price controls](58590e3e-229d-49ac-9ed4-f2a7f7055c1a.md) · *ft*
 - [Swedish property: rescue merger is best option for SBB](cab3acac-6f96-41d1-86ad-f0007803c461.md) · *lex*
 - [In light of SEC suing Coinbase and Binance, some memorable crypto press releases](ddfb8c33-4d2e-4f1b-a1f8-2586cc9b53b6.md) · *alphaville* (markets, technology)
 - [CBI wins vote of confidence after claims of misconduct](80319ff7-168a-4942-9c9c-7d06e5786609.md) · *ft*
@@ -71,6 +75,7 @@
 - [Private equity: tax reform is a job for MPs, not campaigners](ec828e7e-dd88-4e78-b0a9-7d6cad4335b6.md) · *markets* (lex)
 - [Men, where to find the perfect T-shirt](9bd8fc29-e303-49bc-a1d4-5a92f250313f.md) · *ft*
 - [Chemring: new capacity investment will deliver bang for the buck](a227a560-af33-4820-9adc-0690acbacde7.md) · *lex*
+- [Luxury marketing group The Independents raises $400mn for expansion](5dd68b81-4b5d-4a5b-bb33-43b461cb51bf.md) · *markets*
 - [Shares in fintech Tingo slump after Hindenburg takes short position](10522395-70c5-49ee-aa8f-34247ddf0e88.md) · *markets*
 - [Minister says will not be swayed by ‘political persuasions’ for next BBC chair](d5f503c1-a53e-4b17-821a-459c718ad1b6.md) · *technology*
 - [US-bound Air India passengers face tense wait after landing in Russia](5cf56129-73fa-44ea-994a-1cffcc43b2bc.md) · *ft*
@@ -85,16 +90,20 @@
 - [UK ‘failed to comply’ with post-Brexit deal on EU citizens’ status, says watchdog](3818b33f-7598-4059-8027-a3f4007544ad.md) · *ft*
 - [Investor group including Kenny Alexander takes punt on 888](bb0a3713-2539-414d-a084-2cd33ad2809c.md) · *ft*
 - [UK Covid inquiry accuses officials of dragging their feet with evidence](7cc29565-b910-47f2-b302-dfd4ee141406.md) · *ft*
+- [Lloyds threatens to push Telegraph owner into receivership](6522ee84-9ac0-4ac5-9833-e4339ff9b407.md) · *ft*
 - [Ofgem to be legally obliged to push for ‘net zero’](35fb0801-a618-42d4-8538-ec3c44a06ff7.md) · *ft*
 - [UK port accuses Ben Houchen of wasting public funds in legal action](6c8240f4-292d-479b-a11f-227736ca0073.md) · *ft*
 - [UK to strip Chinese surveillance cameras from sensitive government sites](740516c0-96f3-4a5e-aae8-25a63b914428.md) · *technology*
 - [FirstFT: US government debt ‘flood’ to put pressure on banks](d837b4c3-bdc3-4a34-b687-956bd0d7124b.md) · *martin-wolf*
+- [Rishi Sunak seeks to forge an ‘economic alliance’ with Joe Biden](469134c9-3f2b-4518-9614-8f8de907159b.md) · *ft*
 - [Jab for obese adults set to become easier to obtain through NHS](9673b7a2-d1ee-43c2-9b2a-8e58771b0d86.md) · *ft*
 - [Bored at work? How AI could come to the rescue](15093108-b6c1-447a-8bec-5ab7ba3ec014.md) · *technology*
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](063053c3-8e79-49cf-94b0-9348945b595f.md) · *ft*
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](1349d3df-8bde-4152-8b40-9ee27e1a214e.md) · *ft*
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](1a9346f6-41c7-4706-8ca1-0a19ef9b2d07.md) · *ft*
+- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](1c4e701e-2ed8-4431-a94a-8179023d7637.md) · *ft*
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](1d75506f-dd9b-485d-a1d4-8e3e41bb5bd4.md) · *ft*
+- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](21e3f3c9-db29-44c2-98df-66f7c1fe711e.md) · *ft*
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](2558eeab-77c2-4748-b4bc-f1fae6d5ed39.md) · *ft*
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](28dcd0d2-f9c9-4b65-8f0c-30fdd615f668.md) · *ft*
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](30fa9acd-a97e-4aa0-8f95-3d54376843af.md) · *ft*
@@ -125,6 +134,8 @@
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](d072c170-2b41-4a4d-b6e1-96f78a7fe728.md) · *ft*
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](d2126e42-4236-4583-8be8-4df99f772b5c.md) · *ft*
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](d5610045-5fe5-4ffc-b8f2-95ac9bac1b5c.md) · *ft*
+- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](d77b8e7c-d7f5-4fc6-ae1c-f08275fc69be.md) · *ft*
+- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](de3da19b-87ba-45cf-aabd-9dd46b9109b2.md) · *ft*
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](e991c29d-2989-4d6a-8d8c-ede2d17bcf0e.md) · *ft*
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](f154fd0d-d430-40d6-a2ee-417a4622a68f.md) · *ft*
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](f265f965-6c5e-44bb-b33f-24c32046f3f1.md) · *ft*

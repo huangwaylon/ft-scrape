@@ -1,28 +1,62 @@
 # 2023-07-20
 
-24 articles · [July 2023](../README.md)
+58 articles · [July 2023](../README.md)
 
+- [BASF China executive leads race for top job after rival’s sudden departure](8bf5793e-abee-4d0c-93be-b17d99798403.md) · *ft*
+- [What is artificial intelligence and how does it work?](bde93e43-7ad6-4abf-9c00-8955c6a9e343.md) · *technology*
 - [‘A jigsaw without the picture’: Ireland to excavate 796 baby remains](d09bdc06-cfd7-4cfa-9a44-e34a3d6f82b8.md) · *ft*
+- [The FT AI glossary](c0c8d205-e158-409e-963c-a3ac821cd7ba.md) · *technology*
+- [Which business tasks can AI take on? And which can it not?](82ec7d58-113d-4e74-9093-a928084fa242.md) · *technology*
+- [Military briefing: the mines stalling Ukraine’s advance](bbff1949-4f06-43ad-9691-7c124edbd004.md) · *technology*
+- [How a squad of MAGA warriors flush with cash turned on each other](7d0a7dfb-c0a3-4b55-b1ac-3e6cbf1f84b8.md) · *ft*
+- [Spain’s lurch to the right](a27ae706-7873-4596-b677-8d3278ebb790.md) · *ft*
 - [How will global warming affect the crops that we grow?](e758a83b-efa0-4203-8305-7d71ad17e2e0.md) · *ft*
+- [Internet ratings get only three stars from me](313519de-f496-4a35-99b3-0cf66f9cca80.md) · *technology*
 - [Microsoft takes merger arbs for a ride](ecb92414-0034-4191-8498-ad0e3ca32c97.md) · *technology*
 - [England’s apprentices deserve training, not jobs pushing drinks trolleys](4f84995e-a408-4a1f-b432-5b2e040449b7.md) · *ft*
 - [What are the risks of using AI in business?](4ded4c1d-5e99-42bf-9aa8-ea6e634aa060.md) · *technology*
+- [Zimbabwe election offers regime a last chance to end financial isolation](95e57851-102c-41d2-b420-a253fff55811.md) · *ft*
+- [Signs of a UK inflation cool-down](3610f3af-cb33-4442-95af-885166668933.md) · *ft*
 - [Suddenly, everyone loves the rally](383f54b4-0cde-4272-a37d-8af41e686efc.md) · *unhedged* (markets, equities)
+- [New-look Art Basel team finds Miami director](ec17d020-55fe-4900-a5bc-3b9bb1ca5279.md) · *ft*
 - [Jan Marsalek claims third-party business survived Wirecard collapse](49bbaddd-771b-433e-b3d4-ba1beaa50d72.md) · *ft*
+- [Federal Reserve launches real-time payments system in first big upgrade since 1970s](dcc83529-5659-4d96-8ddf-83351b060e18.md) · *markets*
+- [It may not feel like it, but the planet has many reasons to be cheerful](56322962-fd09-467a-8395-61ae1b41813e.md) · *ft*
 - [TSMC warns over deepening slump in chipmaking sector](f433971d-fd8e-4ed3-91e9-e25a96284ea0.md) · *technology*
+- [Can clean energy investment outlive Joe Biden’s IRA?](ddfe547d-7207-45ad-860f-f4e225542d43.md) · *markets*
 - [Turkey lifts rates for second consecutive month](51fa3ea7-e549-4c3d-9cd0-83483acdb36e.md) · *ft*
 - [Goldman’s artificial unintelligence](382f8e26-cb16-4d9a-a7d0-bcf10936be70.md) · *alphaville* (technology)
+- [‘Freedom conservatism’ is much ado about nothing](c9695ddf-0fa7-4e08-9064-bed84344c886.md) · *ft*
+- [M&S attacks ‘pathetic’ decision to block redevelopment of Oxford Street site](bc98048b-b422-4fb3-abf3-769c2949c9ef.md) · *ft*
+- [They Cloned Tyrone film review — conspiracy comedy makes paranoia great again](54c2865c-d5a3-4636-b647-9b335fc2b9b8.md) · *ft*
+- [Frans Timmermans plots return to Dutch politics](30f6062b-7b90-42d8-8f96-7c192beab364.md) · *ft*
 - [When US safety nets undercut the financial system](54bceca8-72a0-41a6-98a4-6434fb0caea6.md) · *markets* (gillian-tett)
 - [NatWest chief apologises to Nigel Farage over Coutts bank account closure](1f36570f-186d-409f-b825-f52ec13479e9.md) · *ft*
 - [Blackstone: seeking out the next trillion dollars](d2e21486-1e57-4ff1-8072-edb44e061be6.md) · *markets* (lex)
 - [UK removes sanctions against Russian oligarch Oleg Tinkov](fe6ab027-fb19-4593-9ef1-bb751aeeb14b.md) · *ft*
+- [UK set to push back new recycling scheme amid industry concerns](c7b38af4-e6bb-44a8-802b-10622e44c649.md) · *ft*
 - [United to reduce flights at Newark airport after recent disruptions](27902b76-9cd3-47b9-9b4b-99e034c4138f.md) · *ft*
+- [The private credit boom](c8baf2ff-7052-49f5-91d7-55d34ac2688c.md) · *markets*
 - [FirstFT: Tesla and Netflix lead tech sell-off](4ae74277-6176-488c-995d-b92e96d3737f.md) · *gillian-tett*
+- [Shares of Trump Spac soar after deal to settle SEC fraud charges](cf805f04-8af5-4797-8214-841319d0acb2.md) · *markets* (technology)
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](0b52925d-2863-4670-bbdc-c2c6e894cabf.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](14af4a85-e56b-4e6c-8f6f-b5abd4eaec17.md) · *ft*
+- [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](1cb9a853-fdad-4f31-9dd6-572c52fb887f.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](21b08493-81c2-4b03-ae23-09f23b096e6c.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](37e6f1a1-89c6-4129-a490-3fd2a342685f.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](4ac755a2-3384-4b54-9a8e-688b5a5ed695.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](8655a9f3-fa24-4c3c-8680-be48ab14a18f.md) · *ft*
+- [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](b743fb4d-8988-4576-b536-b93423978536.md) · *ft*
+- [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](bc67c85f-3903-4475-87ad-7fabf2f6b3d0.md) · *ft*
+- [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](c545bce5-d4aa-4948-b769-78bf1bbe8547.md) · *ft*
+- [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](db6c43a2-6a44-455a-bbd5-c56f6a733345.md) · *ft*
+- [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](dc1917b7-57e2-494c-b740-3d2951429fc6.md) · *ft*
+- [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](de7436d2-52d0-48cc-873d-c3d4cf0379d2.md) · *ft*
+- [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](e69ece27-b8d5-4d20-bbf6-4454ed2cc124.md) · *ft*
+- [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](e93674ba-6c67-400b-bead-b08a31c6ba62.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](f246355a-1e04-4248-8676-948c0b5abf63.md) · *ft*
+- [Letter: Workers and caregivers are not valued properly](b0e20d5a-30ea-48b0-8995-0c818544cd2b.md) · *ft*
 - [Letter: Commodity trader who suffered collateral damage](3d567839-aa55-4d7f-8d14-2c2e52acf7fa.md) · *ft*
+- [FT Crossword: Number 17,474](93f83c3f-b33f-4cd2-9206-8e8e2e6cf444.md) · *ft*
+- [Tories urge Sunak to water down green pledges after by-election carnage](06f38536-e399-4bc9-ae05-e6f0005b1d66.md) · *ft*
+- [Washington Commanders’ owner fined $60mn by NFL over harassment and misconduct claims](f7d1a453-4f9a-4ab3-8eb4-ddf362e9ec2b.md) · *ft*

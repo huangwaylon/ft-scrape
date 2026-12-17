@@ -1,6 +1,6 @@
 # 2023-05-31
 
-150 articles · [May 2023](../README.md)
+163 articles · [May 2023](../README.md)
 
 - [‘Succession’ reaches finale](ccbb50f4-3736-4408-a746-3a887befe59c.md) · *ft*
 - [Bitcoin: crypto backers hope scarcity can solve everything](22ec15e9-7e5e-420b-a109-3f480595d02b.md) · *markets* (lex)
@@ -27,7 +27,10 @@
 - [Loan market braced for rush to Libor finish line](564a9c11-ffaf-484d-9176-20f5b962ee11.md) · *markets*
 - [Private equity keeps the party going in China](93570df8-9ee8-4a0e-b368-e6b8236ab664.md) · *markets*
 - [Should I use mediation for my divorce?](8d918c6d-3c4b-43bf-809b-262df23d8fe4.md) · *ft*
+- [Labour to ban former ministers from lobbying for 5 years](9f6717a7-6c30-4bac-b619-f2e480adaa77.md) · *ft*
 - [Into the bunker: drone attacks bring war home to Russia](a5284f27-8af2-49d4-adad-b2795612c36b.md) · *ft*
+- [Big Swiss — a laugh-out-loud send-up of New York hipsters](f89bac32-93fe-4fe4-abcf-4a3f2244fb53.md) · *ft*
+- [Don’t let AI fall into the climate trap](a04a0b31-365b-429f-afed-1bf9393f22ae.md) · *technology*
 - [Wall Street prepares to take on established crypto companies](870bef48-9bec-4408-8601-d97c5603a76b.md) · *markets*
 - [Dyson’s new wheeze? An air purification system you wear on your head](9abdb73b-0991-46ad-9922-05ea4597572a.md) · *technology*
 - [UK’s top private equity executives take home £2.7bn in carried interest](77879c77-5836-4a1b-897e-deadbd303979.md) · *markets*
@@ -46,17 +49,22 @@
 - [Entain expects ‘substantial’ fine for misconduct at former Turkish betting business](2b4b5a38-25ec-4e14-bdb8-190f21e6e6c2.md) · *ft*
 - [Bank of Japan policy shift risks causing eurozone bond turmoil, warns ECB](699a8baf-d25c-4464-b8c2-db867394d1c8.md) · *markets*
 - [Probe into devolution’s poster child may cast long shadow over regional projects](acdf8162-5628-49ac-b8c8-965dc4d2beb3.md) · *ft*
+- [The idiocy of food price controls — uncut](a73e8b07-59de-4c00-9c9d-6a82f8da8f11.md) · *alphaville*
 - [Bloomsbury sales hit record as readers opt for affordable entertainment](02c43e92-21c3-4614-ac15-c9edc910c39a.md) · *ft*
 - [CBI to recruit new president as part of governance overhaul](f02a6995-e275-4d19-bbf8-59182783a0e3.md) · *ft*
 - [Wall Street stocks fall as debt ceiling bill faces first test in Congress](01587255-4425-4dba-9ca0-4de4229e0148.md) · *markets* (equities)
 - [Boost for Europe’s EV makers after Portuguese lithium mine given environmental nod](134d5248-d001-44fe-9a67-0d01361c0da3.md) · *markets*
+- [Blackened pork tenderloin with cherry tarragon sauce — a Honey & Co recipe](e6a9cb95-d1f1-4443-9a8e-3c3e796dc850.md) · *ft*
+- [‘People rot from the inside out’: lethal xylazine deepens the US drug crisis](e73a5438-0213-4d59-9987-eee4a4127c71.md) · *ft*
 - [Meet the woman dressing Gen Z](632436bf-52b5-4925-8527-8cd2bd982803.md) · *ft*
 - [Younger CEOs may be an answer to business uncertainty](9c4798d1-097c-488c-b1f8-275d19bd6a90.md) · *ft*
 - [Soda ash group aims to be ‘big fish’ in London with $7.5bn valuation target](7fd24e2d-b35e-4cbe-8b74-67eb31d74bd2.md) · *markets* (equities)
 - [Zero fear](1aaf852c-2e8d-4b13-878f-fe8789863e0e.md) · *alphaville* (markets)
 - [The coming crackdown on the ESG ratings industry](2284893d-dc6d-4681-8a12-fc08f9f94c1a.md) · *markets*
+- [Monzo increases bad loan provisions after buy now, pay later push](cd83f0e2-d748-4f48-8adf-661dd2f2ed96.md) · *markets*
 - [Bruce Springsteen battles mortality in three-hour Edinburgh show](0f4de214-6ef7-4a27-bd28-4d99617327b8.md) · *ft*
 - [Game, set and almost match to Biden on the debt ceiling](1934ea96-99c6-4043-9343-af0f1ff4c0ef.md) · *ft*
+- [Brussels to extend EU single market benefits to western Balkans](ae7f5bf4-a0ff-4a6d-8ab0-126419dac538.md) · *ft*
 - [Erdoğan’s pre-election spending spree boosts Turkey’s economy](cdd95bad-8f38-402d-a636-4d27aa20b3cc.md) · *ft*
 - [V&A Photography Centre — from steamships to deepfake drag](1a2364d5-8981-40e7-a3fc-2bc922e2c63f.md) · *ft*
 - [Foxconn: party animal is latest tech group to become an AI lister](e950b1f5-f47c-4734-a747-d30badafba69.md) · *lex* (technology)
@@ -74,9 +82,12 @@
 - [About that Dutch pension plan overhaul](9f30b12e-ede0-4883-bc30-d1ca99006daf.md) · *alphaville* (markets)
 - [Lansdowne to buy investment boutique in long-only push](78a5a3ea-657d-4070-8f9c-1cd1ae61103f.md) · *markets*
 - [WE Soda: IPO would help London’s dusty commodity franchise sparkle](bb24b217-d765-4dee-b711-e093a9ab94b3.md) · *markets* (lex)
+- [Trump or not, US meltdown could be inevitable](b812c789-8347-46cd-b3f3-8d865ae829dc.md) · *gillian-tett*
+- [Earth past its safe limits for humans, scientists say](b59f9fea-500c-43c0-9b70-f0f7e866fd0e.md) · *ft*
 - [Hot property: five homes for sale in southern Spain](9c1537f4-0a03-43a0-a4e7-b8fec6689481.md) · *ft*
 - [US bank failures stretch deposit insurance fund](e795cc50-61e9-4ac4-8e04-0417c4ea2ca4.md) · *ft*
 - [Gilt trip – the best new bags, boots, belts and baubles](dec50188-fed4-4e0c-b9ac-cc64e3314b06.md) · *ft*
+- [What’s the problem with men?](cd2a8967-e9ba-48ce-91ed-131e1809bed5.md) · *ft*
 - [Boom and bust is back, baby!](07149a13-2e82-42a7-8cd6-f018bdd0003d.md) · *alphaville* (markets)
 - [ESG: war in Ukraine leaves ethical investors sitting on defence](a7d73e99-e43b-4da8-b1d8-b1a5af3be20b.md) · *markets* (lex)
 - [Indonesia and Malaysia freeze trade talks with EU over palm oil](3cad4fab-cbdd-4ddb-a5a7-846c7de9c6e2.md) · *markets*
@@ -90,6 +101,7 @@
 - [Opec bans prominent media groups from Vienna meeting](5633157a-0b1f-4474-b02f-0ed7b7aca125.md) · *markets*
 - [Rishi Sunak touts leading role for Britain in AI regulation](6cc8a0f3-f2fc-4470-a881-8763451b47ea.md) · *technology*
 - [Boris Johnson hands over messages and diaries to government](46269085-ae66-43c6-9715-92275d134698.md) · *ft*
+- [‘Plan B’ needed on Russia sanctions, says top Lloyd’s marine insurance figure](bc9979f2-b878-4a77-a46d-991c0eb48fd5.md) · *ft*
 - [Three accused of harassing Chinese dissident stand trial in ‘Fox Hunt’ case](1dbaaeae-1a59-4a71-ba5a-98b0ba536ae2.md) · *ft*
 - [Diddy-owned drinks company sues Diageo alleging racial discrimination](f346f7c8-429b-468f-8a00-a6f5c71585c8.md) · *ft*
 - [Critics underwhelmed by CBI’s ‘programme of change’](bc876415-c772-4215-affd-94d47a4820bf.md) · *ft*
@@ -148,6 +160,7 @@
 - [FT Crossword: Number 17,431](922642d7-209c-4e50-8a2a-07d4a67c223f.md) · *ft*
 - [Letter: Franco-Sahelian relations were not so cosy after all](3a511600-3191-489a-a5a0-dc35514a82ed.md) · *ft*
 - [Entertainment group Oak View snaps up Royal Ascot caterer Rhubarb](021ee431-a4b9-4b7d-8459-69041e1888d9.md) · *ft*
+- [The joke can be on Hong Kong comedians if they cross the line](e19ad962-29a4-4119-b807-a25639ca5491.md) · *ft*
 - [China’s weak recovery is turning off foreign investors](031001b1-2f5b-4a8d-b19e-589d205d568a.md) · *ft*
 - [Letter: Skills sharing would help NHS to be fit for purpose](c0ecfada-75a0-49c9-b311-d263dccd5536.md) · *ft*
 - [Letter: Cheney had a point when he downplayed US deficits](375c886b-0df1-4d42-a0b1-504be03304f6.md) · *ft*

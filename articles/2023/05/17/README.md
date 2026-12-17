@@ -1,6 +1,6 @@
 # 2023-05-17
 
-158 articles · [May 2023](../README.md)
+159 articles · [May 2023](../README.md)
 
 - [South Korea gets tough on tech leaks to China](9e72a96f-5d92-460f-a154-0715c343e7c9.md) · *technology*
 - [Populist rightwingers hold conference in Westminster](e10bafc3-795c-490b-9147-e33c27fb2c37.md) · *ft*
@@ -64,6 +64,7 @@
 - [Turkish election irregularities did not affect overall results, admits opposition](7051e46f-5744-40aa-85af-d54b0d0878f1.md) · *ft*
 - [Rising tide for $1bn water start-up](9c302655-5529-47a2-ba6b-fcf296eb5327.md) · *markets* (technology)
 - [Kunstenfestivaldesarts, Brussels dance review — queer identities and wild bodies](e75c3ace-e8e3-4b48-ab5e-a0d573f0132d.md) · *ft*
+- [Yanis Varoufakis is back — and he has a plan](f3f12866-8476-4367-a74f-e5039f39c16c.md) · *ft*
 - [Purplebricks sells itself for £1 as plan to upend estate agents falls flat](3c4159de-87c2-4ebe-88da-7ea54369c3b0.md) · *ft*
 - [Germany’s economy minister sacks close aide in nepotism scandal](f42e5fea-2f3e-471c-93f7-f2b824c9352a.md) · *ft*
 - [The Lex Newsletter: Hiroshi Mikitani should admit Rakuten Mobile has flopped](7bfdfe01-680f-4667-830c-d6f1d57bcbcf.md) · *lex* (technology)

@@ -1,15 +1,19 @@
 # 2023-06-15
 
-125 articles · [June 2023](../README.md)
+149 articles · [June 2023](../README.md)
 
 - [Australia recalibrates safeguard mechanism to hit carbon targets](e2e0feab-f6f6-417f-b208-eee5340ccb4e.md) · *ft*
 - [India’s infrastructure boom poses steel and cement emissions challenge](9e0c0b34-f1c8-4c07-8940-d33833c29ff7.md) · *ft*
+- [Singapore pushes to become carbon market hub](1b1af3cc-6081-4d4f-b4b4-63940ff9482f.md) · *ft*
 - [Chipmakers race to curb emissions as demand surges](5880d4aa-a88a-4514-afcd-798e8f29e9ff.md) · *technology*
 - [Panasonic makes the case for measuring ‘avoided emissions’](5546f016-2f19-4ff2-9362-05ba58d55392.md) · *ft*
+- [Australia rolls back consultants’ influence after PwC tax leaks scandal](de9ff338-a916-4275-95a3-2a27b3d23ec6.md) · *ft*
 - [Ex-President Trump indicted for illegally retaining defence documents](af533bd7-e52c-49b5-8895-d6ccf71aec39.md) · *ft*
+- [HSBC and Standard Chartered pressed by Hong Kong regulator to take on crypto clients](da31d2d6-e547-43b0-821d-a235097ef9c9.md) · *markets*
 - [India’s Manipur state riven by ethnic violence](63ca3e23-f0ea-413a-bd3d-55f5f160e7a0.md) · *ft*
 - [US stocks rise while Europe’s dips after ECB lifts interest rates](c22e14a3-6dbd-4646-af3f-7a7b8474f2be.md) · *markets* (equities)
 - [Moto heaven in Tuscany](3af2b938-de1f-48a5-a36e-365ddc37052c.md) · *ft*
+- [Fed skips an interest rate increase](c9df291e-da2d-45a0-921d-09d0901cae30.md) · *ft*
 - [Fed skips an interest rate increase](2db09f3e-5789-4c09-9837-b23268d50c0f.md) · *ft*
 - [High rates might soon prove to be an aberration](dd4c0e82-cfbe-4698-8dde-a77be339d7bd.md) · *markets*
 - [Inside the wild world of downhill skateboarding](546f9c22-1615-4dd0-b1d3-c2a2b8c33520.md) · *ft*
@@ -21,20 +25,31 @@
 - [How Ukraine’s fightback could change the world](898cc60d-0eb6-4fd5-b198-532d510f52be.md) · *ft*
 - [Russia moves to seize ‘naughty’ western companies](cd627211-68f6-4dfa-8a04-3344deee2e85.md) · *ft*
 - [China to deploy deposit insurance to repay victims of rural banking fraud](b3d883df-090f-4a51-99d9-3c07dcdc9826.md) · *ft*
+- [Hundreds of World Bank climate projects have no direct connection to climate, research finds](ba416b81-afa2-41be-aa3b-e86b8b3136e0.md) · *ft*
 - [Is Japan’s stock finally on the rise again?](e390f850-9816-4883-a747-46f8f123da49.md) · *markets* (equities)
 - [Jack Smith: the federal prosecutor taking on Donald Trump](7fb3fa61-42ec-4f5b-9eda-523dfb368e1e.md) · *ft*
 - [Aviation start-ups test potential of green hydrogen](aa1fb5bb-6393-427a-9450-4ea02f9969d8.md) · *ft*
+- [TA Associates bucks private equity trend with $16.5bn fundraising](f8d85b29-ac1c-4317-a30b-7a86516d1aa3.md) · *markets*
 - [Be Mine — Richard Ford’s farewell to his four-decade protagonist](4377f214-236d-48ea-ab8d-80c5163fbba4.md) · *ft*
 - [EU turns to Africa to build green hydrogen supply](e7f18e53-0509-47d1-a780-e06dcbbd5cf4.md) · *ft*
 - [Europe’s port cities ‘choking on toxic air’ from cruise ships](8727387d-590d-43bd-a305-b5ec208a4dfe.md) · *ft*
+- [Backing for hydrogen projects lifts investor confidence](2606a725-afc2-419c-b134-6f53a7caf65c.md) · *markets*
 - [Jay Powell struggles to explain ‘hawkish pause’ to sceptical economists](a449ce97-a99d-425b-953b-e01263a8c1b1.md) · *ft*
+- [Paris Air Show to spotlight aircraft order rush, emissions targets and rising defence budgets](d51d91c6-16cc-451c-a7a9-047b0c488fc5.md) · *ft*
 - [The seven companies driving the US stock market rally](b5281dfd-54a1-42fa-b01d-88b3aa8f3272.md) · *markets* (equities)
+- [UK weighs up hydrogen’s potential for heating homes](c636ee52-893f-4848-beab-2d5e174ffe89.md) · *markets*
+- [Why are some of us suffering from lockdown amnesia?](be70b24e-8ca0-4681-a23b-0c59c69a2616.md) · *ft*
 - [Why geopolitical tensions don’t threaten a fresh surge in inflation](a0f5a61d-a5ac-4cac-abab-33f650ce6818.md) · *ft*
 - [Where’s the recession?](5ed1ff4e-a863-4384-b780-e7743cb9122e.md) · *markets*
 - [How Ukraine’s fightback could change the world](6e40c8dc-5ec8-465f-bd50-cc69403f5aa2.md) · *ft*
+- [US west coast ports deal eases strike fears after White House intervention](f1d67f3e-cfa5-4ddf-874c-b5a78569770a.md) · *ft*
+- [Can the EU cut its greenhouse gas emissions by 95 per cent?](fe55d7ae-5420-498d-9d39-107b7ff3fa51.md) · *technology*
 - [Chinese economic data fuels gloom over recovery](7925920c-2f76-4452-ba26-b66d5bdefd51.md) · *ft*
+- [Jay Powell’s conversion](29588817-b299-45f5-9560-0ead451d7e2f.md) · *unhedged* (markets)
 - [FTAV's further reading](25e036fe-b6d9-4e06-a9c0-4e43cd8aa740.md) · *alphaville*
 - [Toyota bets on solid-state as CATL eyes Thailand](09e23ac9-f73a-4104-aa2e-33ea48eba67a.md) · *technology*
+- [IMF criticises Pakistan budget as pressure mounts for bailout package](b7d34e80-9ab8-4030-bfdb-2287b98e719a.md) · *ft*
+- [Odey Asset Management to be broken up](3256ba64-437f-4484-8012-1776194cfe23.md) · *markets*
 - [Nissan’s internal leadership clash forces top executive’s exit](7b9d1713-029b-4f77-bf5e-9ba2c529f856.md) · *ft*
 - [Boris Johnson condemned for lying to parliament](50a8b826-3a45-43ae-9bc4-b8cc9709c939.md) · *ft*
 - [Sunak’s biggest opponent has gone, but the fallout has blown his peace](7a04e4cc-e149-44dd-9baf-8d650887a74a.md) · *ft*
@@ -42,6 +57,7 @@
 - [Hundreds of migrants still missing after boat capsizes off Greek coast](3db43dc6-d634-44e4-bbaf-4fd894a539ec.md) · *ft*
 - [US senators launch bill to seize and transfer Russian assets to Ukraine](9be008a7-fc90-491a-82e5-62b66f1351c5.md) · *ft*
 - [UK pub chain Fuller’s fills staffing gaps by hiring over-50s](93f4e4e7-da2b-44f1-8193-2d3fded7820d.md) · *ft*
+- [Fiscal policy is about to change beyond recognition](bf203390-ba1b-4211-a21b-4bd8253879c7.md) · *ft*
 - [Siemens unveils big investments in China and Singapore factories](53d6729a-5a09-4fba-8281-3be6717ccbdd.md) · *technology*
 - [What elite American universities can learn from Oxbridge](69b3e146-c392-4386-9878-34a209277b88.md) · *ft*
 - [Nvidia’s rivals struggle to gain ground in generative AI chip war](052e9375-b828-4d5c-aca8-d16c8926017c.md) · *markets* (technology)
@@ -57,6 +73,7 @@
 - [WisdomTree board battle comes to a head](508f17e1-ff97-47ca-b5be-1c6134f19af4.md) · *markets*
 - [Can carbon markets accelerate progress towards net zero?](5349cb46-4c33-4a2e-840a-b8fc94de7254.md) · *ft*
 - [Danish design on show: Copenhagen festival mixes old and new](536d5ac5-8e15-437b-bae2-3a78465992ef.md) · *ft*
+- [Generative AI is disrupting its own investment case](00f517b8-41e9-4405-9320-e0b19ac65e6b.md) · *markets* (technology)
 - [Bank of England warns against reliance on reinsurers for corporate pension deals](11d6a0c2-a7b2-427b-8db7-8f3dae3dfd29.md) · *ft*
 - [Who’s afraid of the gilt market?](d71d0f43-c5a0-4945-b6c9-ef3dce7f806a.md) · *markets*
 - [Sunshine and sales at Art Basel](fae4dfbc-59e4-4511-881f-0e6af7d084d0.md) · *ft*
@@ -69,10 +86,14 @@
 - [What are your favourite books of 2023 so far?](b83cde2b-868a-43e7-9393-2dc6d11e4c29.md) · *ft*
 - [Has Rishi Sunak seen the back of Boris Johnson?](b7176f37-6a6c-48ac-a9ec-719aebaa55c2.md) · *ft*
 - [Informa: corporate schmoozing returns with a vengeance](e0aa0ed1-f581-4b5a-840d-ba95d37fc7f3.md) · *lex*
+- [Polish banks face billions of additional losses after ECJ ruling on Swiss franc loans](c141a1df-9925-4d33-a3eb-794f636feb42.md) · *markets*
 - [25 buys for happy campers](df8ad755-24fb-4e5a-a688-c53a8d0d6a76.md) · *ft*
 - [Manufacturing faces decline unless UK adopts ‘defensive strategy’](d2beca5b-856d-4de9-849d-6782cde9bfc6.md) · *ft*
 - [Greatest Days film review — a Take That musical with no Take That](d36b9f26-eae3-4e2f-9c2e-624c7c852cc5.md) · *ft*
+- [Extraction 2 film review — Chris Hemsworth serves up second helping of bloody mayhem](dd8da133-99c8-4a51-a6dd-a42ae1d82f53.md) · *ft*
 - [Stars at Noon film review — sensual thriller with superior sex scenes](a6914465-2064-4063-a9dc-71e22f568506.md) · *ft*
+- [The Flash film review — shaky $200mn superhero movie needs saving](e4bb59bc-cf32-4b71-8306-e136c92d4070.md) · *ft*
+- [FirstFT quiz: the week in news](3710e8cb-6e48-4a5f-acb4-e772f2373a1d.md) · *ft*
 - [European gas prices double in 10 days as traders remain on the edge](9265b042-6b19-460a-b946-5dd53b406544.md) · *markets*
 - [Computer-driven trading firms fret over risks AI poses to their profits](72e59c68-157b-4621-b063-441ab41430b5.md) · *markets* (technology)
 - [‘Systemic’ procurement problems led to UK armoured vehicles fiasco](ddfdfb87-b651-4eb4-92b3-1fa3e88f420d.md) · *ft*
@@ -85,6 +106,7 @@
 - [Failed investments threaten ‘financial viability’ of UK council](337804e2-d410-4528-8e3d-04c065e87f8d.md) · *ft*
 - [Bullish valuation and poor economy blamed for WE Soda’s pulled IPO](f660b49e-5b01-4aaa-8712-b595758deafa.md) · *markets*
 - [US oil services: consolidation means more pricing power](686c75e0-f46e-4282-b29c-9875da99b463.md) · *markets* (lex)
+- [Hacker gang Clop deploys extortion tactics against global companies](c1db9c5c-cdf1-48bc-8e6b-2c2444b66dc9.md) · *technology*
 - [Cava pops on debut as US restaurant chain tests appetite for IPOs](9b0357a5-cad1-451e-843c-481e0a5aeed3.md) · *markets* (equities)
 - [Two of UK’s biggest lenders to raise mortgage rates](2f4f8243-520b-427b-a311-aca6b3773496.md) · *ft*
 - [UN chief attacks oil and gas industry ‘planet wreckers’ over fossil fuel expansion](250781d1-4cd1-4dc1-a0cf-97433074305a.md) · *markets*
@@ -92,7 +114,9 @@
 - [Is crypto a security, bro?](647ae1fb-8482-4d38-8878-cf013d14a3c2.md) · *markets*
 - [Virgin Galactic set to start commercial space flights this month](dac5510a-d32d-4fe9-9319-3d582c9b7a2e.md) · *ft*
 - [FirstFT: Wall Street job cuts set to surpass 11,000 this year](896149a2-e64d-4d00-a5da-e93fa29b82a0.md) · *ft*
+- [US bank regulator begins $460mn sale of SVB’s German assets](ed947272-71ea-4ed3-996d-b107aad605d6.md) · *ft*
 - [Is crypto a security, bro?](a80005e6-07a7-4dae-ac34-5c1d98f6d4a4.md) · *ft*
+- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](05276428-fa85-41fb-87c0-0edc6c32ab85.md) · *ft*
 - [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](0ae2a56f-9152-48cc-a961-490ce7b0cc19.md) · *ft*
 - [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](33d9c353-a851-4cc1-8fda-7d4f33516f9f.md) · *ft*
 - [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](3caf95c9-439e-4c50-91aa-3cd1f0c84b33.md) · *ft*

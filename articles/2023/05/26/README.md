@@ -1,14 +1,16 @@
 # 2023-05-26
 
-123 articles · [May 2023](../README.md)
+130 articles · [May 2023](../README.md)
 
 - [Correction: German exports to China](76d72696-6d2b-4391-b652-0c05e3f77434.md) · *ft*
 - [Letter: Digitising patient records would help ailing NHS](98a2afc8-0571-4163-9f09-1b7f688d1801.md) · *ft*
+- [Letter: Harris will hang on in the hope of becoming Potus](44972438-43f4-4fcd-a21a-702fd949693b.md) · *ft*
 - [Letter: Managers must not overlook the benefits of homeworking](25088cab-6378-43a2-9498-f47e6301c378.md) · *ft*
 - [UK failure to create post-Brexit chemical regulations risks ‘irreparable damage’](2d58ee8e-ee7d-4a05-be86-fab1c5665d74.md) · *ft*
 - [US and China address trade tensions in rare high-level Washington meeting](fd43bb75-cc29-4ba1-9cab-9c0f5dfdb6bb.md) · *ft*
 - [Nvidia closes in on the trillion dollar club](ffa46d44-2f10-4577-b61b-127b33b8e12a.md) · *ft*
 - [SNP accused of ‘moving the goalposts’ over independence campaign funds](159dbe73-bd4e-4251-bac8-05bf141f14bd.md) · *ft*
+- [Employers see the positive side of ADHD and autism](5148bf49-f3eb-4bd4-acb3-7e338deed82c.md) · *ft*
 - [UK regulator probes sustainable loans market](f368121a-8de9-490c-98a5-1635a8a6b81b.md) · *ft*
 - [Watch Us Dance by Leïla Slimani — family arabesques](3252b619-8593-4bf0-85d0-df2f3722d543.md) · *ft*
 - [The International Booker winners making Bulgaria proud](fda1e637-8dac-49fc-88d0-bd14e1e84b1e.md) · *ft*
@@ -43,6 +45,7 @@
 - [Maryland TV review — siblings struggle with secrets and lies](54b1aa74-5287-498e-bc6c-5df527991d3a.md) · *ft*
 - [UK retail sales grew more than expected in April](31298d90-4988-41bf-8d88-b0c73ad21ea5.md) · *ft*
 - [FTAV’s further reading](c1af98e2-b609-4349-91ad-5135e80e6717.md) · *alphaville*
+- [Polish composer Grażyna Bacewicz captured in a high-energy album — review](66294fdc-b2c5-4861-ae44-56630209bdeb.md) · *ft*
 - [Klarna’s losses halve as Swedish fintech predicts return to profit](2e59f478-7c14-4a70-869b-e6db08512a3c.md) · *markets* (technology)
 - [Credit Suisse ordered to pay $926mn to former prime minister of Georgia](37ff6921-b0a9-471c-846c-af39c7c2e9e7.md) · *ft*
 - [What’s going on with US car insurance?](91342a20-2125-4530-9ccb-52b3efd03078.md) · *alphaville*
@@ -69,6 +72,7 @@
 - [Lazard appoints Peter Orszag as chief executive](9fda031a-26b5-45c6-a4ef-85eda799d862.md) · *ft*
 - [Homes on screen: how scouts find the perfect film locations](327f3ee4-d3d4-44d3-8027-9b4db7eb512f.md) · *ft*
 - [Fertile ground for corporate biodiversity goals](d72f66ca-ceff-476d-ae16-ac3cc3fda561.md) · *markets* (gillian-tett)
+- [The price of flying will keep rising, even on Ryanair](68944cfe-d364-4bb8-8d0b-c5f399091572.md) · *ft*
 - [GCHQ’s Jeremy Fleming: ‘Xi doesn’t want to see Putin humiliated’](7979924f-dfa3-4da2-adda-23c1dceda41c.md) · *ft*
 - [Brussels and Pfizer agree deal to cut supply of Covid vaccines](eb4fe823-66bd-4e1a-8b96-13b8f8c3dce9.md) · *ft*
 - [Crypto’s dark role in the US opioid epidemic](1ba78149-2e45-4c6b-9780-b3ebc2c18e3c.md) · *markets*
@@ -90,6 +94,7 @@
 - [Sanctions-hit Russian oligarch wins rare legal battle over property searches](25685bfd-c8d2-441c-b0d5-7b04377cd856.md) · *ft*
 - [US debt ceiling deadline pushed back as talks continue](9038ed1b-ecd8-46f9-adb0-06416e10add1.md) · *ft*
 - [Battle of the budgets: Coventry and Luton vie for English Premier League prize](90f47cea-6261-4511-8764-c9220da947c6.md) · *ft*
+- [Energy stocks: first, select your shade of green](4bb95938-5bed-405e-8f00-9ba210ec0e05.md) · *ft*
 - [My personal Chelsea Flower Show gold](58360f3b-14a4-4434-9a0c-6f3f80eaca95.md) · *ft*
 - [Jamie Dimon gathers business elite in Shanghai amid China-US tensions](5a64ddc1-6e1a-4875-90c8-765b70738daa.md) · *ft*
 - [The Old Oak review — Ken Loach returns to Cannes with combative refugee drama](4c854cb2-7e79-4400-9bec-f169103fc386.md) · *ft*
@@ -114,12 +119,14 @@
 - [Letter: Manufacturers’ needs are overlooked by Tories](0e16f339-c7cb-45e0-afd4-e0ceab51fb7a.md) · *ft*
 - [Letter: Native dishes are thrown into a global melting pot](8b85cb6d-b339-4fdf-b8dc-6da7398a85cd.md) · *ft*
 - [Letter: Why blame the consumer for Big Oil’s creations?](c94d977e-86a4-405e-8fbd-e7d50c80dfc6.md) · *ft*
+- [Letter: There are ways and means to restore communities](5d7f2475-ddd9-4b8e-b868-79ed8bb3cb28.md) · *ft*
 - [A stylist, yes, but Martin Amis was also right on the money](295c3e9e-0b9a-4c60-bc97-c50fb6567b62.md) · *ft*
 - [The futile pursuit of good taste](cf5bffbb-c55e-4263-9994-fb523dca851d.md) · *ft*
 - [Carl Icahn, a star corporate raider brought down to earth](58526a63-0a4a-4690-8fd5-968b5b8d7253.md) · *ft*
 - [The world wobbles; the luxury industry strides on](9f26466b-faee-44e7-bead-849da5cb6cd1.md) · *ft*
 - [Letter: Sun rises for Japanese stockpickers as yen fades](54082fe4-12eb-40ed-88bb-a5e0cfc5e1f1.md) · *ft*
 - [Letter: Final frontier tourism plunges to new lows](d2d25ebe-120c-4e3a-8a5a-2ac6f691ee5f.md) · *ft*
+- [Letter: Toyota needs to change gear on hydrogen strategy](6edc2d49-5c13-4973-8fe4-84a93735939c.md) · *ft*
 - [Letter: Global south takes divergent path from great western powers](b023386c-4bf0-4ed2-89bd-151ec72ae1d9.md) · *ft*
 - [Rishi Sunak’s immigration conundrum](e866acb8-c257-4d4b-8320-5c9cc12790fc.md) · *ft*
 - [FT Crossword: Polymath number 1232](9ddd6ae4-4cc5-4497-a3db-a46dbf61d846.md) · *ft*
