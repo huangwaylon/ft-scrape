@@ -1,8 +1,27 @@
 # 2026-12-17
 
-4 articles · [December 2026](../README.md)
+23 articles · [December 2026](../README.md)
 
 - [Blair fumed after being told bombing Taliban would not be legal, papers show](afd50009-4667-4838-a794-ed05ac4176c0.md) · *world*
 - [Anthropic data centre partner pays steep borrowing cost on $5bn debt sale](6fbf3c08-04f2-4a45-9553-7e4ffdb92c02.md) · *home*
 - [Engineering nature China-style](28ebc3ff-3ac8-452a-9825-90651757c501.md) · *home*
 - [Japan interest rates could climb above 2% next year, economists say](cb076129-462c-45b9-b0a0-23aa34c68b5c.md) · *home*
+- [Alleged conman inserts himself in US-Iran talks](c8cde89e-f71f-4977-a57d-5034ad9bf52b.md) · *world*
+- [Spain, Vox and the rise of the European right](fdeae5f1-f422-4d14-aceb-488b516c2634.md) · *world*
+- [France’s economic woes deepen ahead of uncertain presidential election](ecc6c0b0-adfa-4df7-9a6f-2a48f7b89ad3.md) · *world*
+- [Adyen is fintech’s answer to the luxury ‘dupe’ trend](4d775c22-bf77-4dc3-a53a-e5d28714ce05.md) · *world*
+- [‘Not for the faint-hearted’: What happens when Apollo buys your airline](e4417947-dc10-4fb5-9375-2734f1d5021c.md) · *world*
+- [Sergey Brin’s remaking of Google](7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0.md) · *home*
+- [CVC sues rival investors alleging they seized UK outdoor furniture business](e8e3d5df-382c-49fb-ae63-527f7b757499.md) · *home*
+- [Europe’s electricity problem](708be6a3-58b1-4b3c-b916-686a50d47f50.md) · *world*
+- [The ghosts of corrections past](4ee03488-a81c-4dad-91e3-bf3e5d8b79a3.md) · *home*
+- [BP just made itself a more attractive takeover target](582fcaaa-c875-46a4-bd55-05f9d0c257d3.md) · *companies*
+- [US and UK banks enjoy $2.2tn boost from watered-down capital rules](ac36022c-be20-4b5e-943e-bae562df7d25.md) · *home*
+- [Can Nvidia remain the central bank of AI?](c414dcd8-6714-4ddd-94d1-30a7db3d9157.md) · *world*
+- [Gulf states seek their own paths out of Iran crosshairs](e58d95df-6c8e-401b-bfba-a960f5e6dcec.md) · *home*
+- [Donald Trump steps up pressure campaign on Cuba](33eb6ca4-d230-4c15-bc47-e25d391b43e2.md) · *home*
+- [Think the unthinkable and nationalise AI](caba8381-995f-4172-9af9-b5953913eb25.md) · *home*
+- [Friedrich Merz’s reforms stall after far-right regional victory](be832267-3437-45e5-989a-a3804206a05c.md) · *world*
+- [Setback for new data centres and power plants as UK grid connections delayed](265a0e68-8330-4d88-839a-99dd73fff373.md) · *world*
+- [The biggest London takeover in a decade?](b0c4b9a6-fd5a-45d7-9542-1eed9b113e85.md) · *world*
+- [Patrick Drahi gives up control of Optimum in $25bn debt restructuring](8405a94f-2308-46b1-a83f-68e268962931.md) · *world*

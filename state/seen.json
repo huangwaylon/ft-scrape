@@ -1691,5 +1691,157 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "ac36022c-be20-4b5e-943e-bae562df7d25": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "home",
+    "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "home",
+    "title": "Sergey Brin’s remaking of Google",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "4ee03488-a81c-4dad-91e3-bf3e5d8b79a3": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "home",
+    "title": "The ghosts of corrections past",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "caba8381-995f-4172-9af9-b5953913eb25": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "home",
+    "title": "Think the unthinkable and nationalise AI",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e58d95df-6c8e-401b-bfba-a960f5e6dcec": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "home",
+    "title": "Gulf states seek their own paths out of Iran crosshairs",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e8e3d5df-382c-49fb-ae63-527f7b757499": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "home",
+    "title": "CVC sues rival investors alleging they seized UK outdoor furniture business",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "33eb6ca4-d230-4c15-bc47-e25d391b43e2": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "home",
+    "title": "Trump steps up pressure campaign on Cuba",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "8405a94f-2308-46b1-a83f-68e268962931": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "world",
+    "title": "Drahi gives up control of Optimum in $25bn debt restructuring",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b0c4b9a6-fd5a-45d7-9542-1eed9b113e85": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "world",
+    "title": "The biggest London takeover in a decade?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "265a0e68-8330-4d88-839a-99dd73fff373": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "world",
+    "title": "Setback for new data centres and power plants as UK grid connections delayed",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "be832267-3437-45e5-989a-a3804206a05c": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "world",
+    "title": "Friedrich Merz’s reforms stall after far-right regional victory",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "c414dcd8-6714-4ddd-94d1-30a7db3d9157": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "world",
+    "title": "Can Nvidia remain the central bank of AI?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "708be6a3-58b1-4b3c-b916-686a50d47f50": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "world",
+    "title": "Europe’s electricity problem",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e4417947-dc10-4fb5-9375-2734f1d5021c": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "world",
+    "title": "‘Not for the faint-hearted’: What happens when Apollo buys your airline",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "4d775c22-bf77-4dc3-a53a-e5d28714ce05": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "world",
+    "title": "Adyen is fintech’s answer to the luxury ‘dupe’ trend",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "ecc6c0b0-adfa-4df7-9a6f-2a48f7b89ad3": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "world",
+    "title": "France’s economic woes deepen ahead of uncertain presidential election",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "c8cde89e-f71f-4977-a57d-5034ad9bf52b": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "world",
+    "title": "Alleged conman inserts himself in US-Iran talks",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "fdeae5f1-f422-4d14-aceb-488b516c2634": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "world",
+    "title": "Spain, Vox and the rise of the European right",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "582fcaaa-c875-46a4-bd55-05f9d0c257d3": {
+    "firstSeen": "2026-12-17T05:34:52.468Z",
+    "feed": "companies",
+    "title": "BP just made itself a more attractive takeover target",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
