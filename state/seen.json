@@ -1915,5 +1915,29 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "b236bcdf-80b3-4f05-9e0c-9e54a0e0f125": {
+    "firstSeen": "2026-12-17T10:35:10.512Z",
+    "feed": "home",
+    "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea": {
+    "firstSeen": "2026-12-17T10:35:10.512Z",
+    "feed": "home",
+    "title": "China signals extension of US trade war truce",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "a0dec830-1937-40f0-8519-c58402c6bdfd": {
+    "firstSeen": "2026-12-17T10:35:10.512Z",
+    "feed": "home",
+    "title": "Philippine vice-president Sara Duterte convicted in impeachment trial",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

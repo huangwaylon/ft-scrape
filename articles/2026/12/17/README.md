@@ -1,6 +1,6 @@
 # 2026-12-17
 
-32 articles · [December 2026](../README.md)
+35 articles · [December 2026](../README.md)
 
 - [Blair fumed after being told bombing Taliban would not be legal, papers show](afd50009-4667-4838-a794-ed05ac4176c0.md) · *world*
 - [Anthropic data centre partner pays steep borrowing cost on $5bn debt sale](6fbf3c08-04f2-4a45-9553-7e4ffdb92c02.md) · *home*
@@ -34,3 +34,6 @@
 - [Poundland bought out of administration in rescue deal](288408b6-8bec-4e3c-8063-f727bb3b0fdf.md) · *companies*
 - [Tech’s AI rollercoaster set to ride into 2027](fabfd11a-fb87-42d1-b28f-1fe9158394fa.md) · *companies*
 - [BBC funding row is a product of Keir Starmer’s wasted years](6255b8df-ff80-474a-94d7-c616bc00bc0b.md) · *opinion*
+- [Philippine vice-president Sara Duterte convicted in Senate impeachment trial](a0dec830-1937-40f0-8519-c58402c6bdfd.md) · *home*
+- [Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case](b236bcdf-80b3-4f05-9e0c-9e54a0e0f125.md) · *home*
+- [China signals extension of US trade war truce](3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea.md) · *home*
