@@ -2147,5 +2147,45 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "66596aa5-e3c7-4975-89ef-816f8d5bacee": {
+    "firstSeen": "2026-12-17T17:14:31.002Z",
+    "feed": "home",
+    "title": "Palace seeks assurances over Burnham plan to replace House of Lords",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "32254b5b-fd87-4578-a5ed-f9bc2f54007a": {
+    "firstSeen": "2026-12-17T17:14:31.002Z",
+    "feed": "world",
+    "title": "Burnham’s plea for time and tax rises",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "a60a1c7e-c2a6-42b6-a387-1f593c899748": {
+    "firstSeen": "2026-12-17T17:14:31.002Z",
+    "feed": "world",
+    "title": "UK rail fare reform risks ‘serious overcrowding’ on trains, warn experts",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e6350631-da3e-48c3-acf8-701787fb7be1": {
+    "firstSeen": "2026-12-17T17:14:31.002Z",
+    "feed": "world",
+    "title": "US passes bill to ban Chinese cars",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "f52c7fca-9a64-40e5-a237-71c60d5e36ba": {
+    "firstSeen": "2026-12-17T17:14:31.002Z",
+    "feed": "companies",
+    "title": "AI’s next frontier is the factory floor",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

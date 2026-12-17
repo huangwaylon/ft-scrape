@@ -1,6 +1,6 @@
 # 2026-12-17
 
-61 articles · [December 2026](../README.md)
+66 articles · [December 2026](../README.md)
 
 - [Blair fumed after being told bombing Taliban would not be legal, papers show](afd50009-4667-4838-a794-ed05ac4176c0.md) · *world*
 - [Anthropic data centre partner pays steep borrowing cost on $5bn debt sale](6fbf3c08-04f2-4a45-9553-7e4ffdb92c02.md) · *home*
@@ -61,5 +61,10 @@
 - [Alleged conman inserts himself into US-Iran talks](e44f611b-d37f-4a7d-be80-e13a223b8f09.md) · *world*
 - [Accenture revenues boosted by surge in cyber attacks](2258c8e5-acc1-43cb-8792-c5692f715272.md) · *companies*
 - [New Israeli government presses ahead with air strikes and settlements](d24b3dab-4e81-4000-acb9-06745fdebfae.md) · *world*
+- [Palace seeks assurances over Andy Burnham’s plan to replace House of Lords](66596aa5-e3c7-4975-89ef-816f8d5bacee.md) · *home*
 - [Nasdaq soars as traders pivot back into AI stocks in late-year rally](ad0b0a5c-df5c-404d-94d9-3af2a0d99584.md) · *world*
 - [House votes to override Trump’s veto of Epstein bill](0deb55ce-39e2-401a-a71e-8ff22cd3678c.md) · *world*
+- [US passes bill to ban Chinese cars](e6350631-da3e-48c3-acf8-701787fb7be1.md) · *world*
+- [UK rail fare reform risks ‘serious overcrowding’ on trains, warn experts](a60a1c7e-c2a6-42b6-a387-1f593c899748.md) · *world*
+- [Burnham’s plea for time and tax rises](32254b5b-fd87-4578-a5ed-f9bc2f54007a.md) · *world*
+- [AI’s next frontier is the factory floor](f52c7fca-9a64-40e5-a237-71c60d5e36ba.md) · *companies*
