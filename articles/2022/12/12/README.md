@@ -1,6 +1,6 @@
 # 2022-12-12
 
-132 articles · [December 2022](../README.md)
+156 articles · [December 2022](../README.md)
 
 - [A trade unionist’s take on the US working class](c7ec7dab-3219-432a-9608-ea285e01c15f.md) · *ft*
 - [FT Crossword: Number 17,275](dce467d3-bc94-4142-bd29-2146d4be47a7.md) · *ft*
@@ -29,6 +29,7 @@
 - [Decoupling spells an end to corporate opacity](a7bccbb8-45df-4571-9798-337f8c0ebfaa.md) · *technology*
 - [Le Pupille TV review — Disney stocking-filler set in an oppressive religious orphanage](4b6bd760-4b38-41bd-8887-9ceeb23f5372.md) · *ft*
 - [Credit Suisse First Boston 2.0: what could possibly go right?](279d0818-9f8b-4488-828f-811a38f996bf.md) · *ft*
+- [An ode to the churro, Madrid’s favourite snack . . .](7eb1f477-c994-454e-8dba-a47cf83d1f01.md) · *ft*
 - [Can India build a military strong enough to deter China?](333aa07e-93ff-4e97-95c4-548bdccb5661.md) · *ft*
 - [Where There’s a Will, There’s a Wake — podcast about death could be livelier](e778e0f5-7ba4-4c16-acd4-2267a05083ba.md) · *ft*
 - [Australian ETF market is maturing despite ‘gimmicks’, study says](b005c404-b7e3-4ea4-9806-e0d49070034d.md) · *markets*
@@ -39,6 +40,7 @@
 - [Into the bankingverse with Nvidia](d40a0676-89c7-48d4-832c-b68c52ed68c1.md) · *alphaville*
 - [Next year’s unpleasant choices confronting the Fed](fe04f000-434b-4fe3-874d-9ae6822c4224.md) · *markets*
 - [Spyware maker NSO hopes for a comeback](099da5e6-cd0e-42fa-b1c6-ad2faa0a50b0.md) · *markets* (equities)
+- [China warned to accelerate approval of updated jabs to tackle Covid ‘tsunami’](72a2202e-d6a8-4380-8a0a-e537678aaed0.md) · *ft*
 - [Asset Management: Norwegian oil fund turns more aggressive on ESG](6e0a2ad3-38e2-40ed-8516-2e2432d81350.md) · *markets*
 - [EU-Qatar corruption scandal: big, but not surprising](035ef1e2-fe42-474e-8676-c50422ff5e88.md) · *ft*
 - [Value investing is a very long game](ca02bd9c-ace3-4d42-925d-b3df1cb9478e.md) · *unhedged*
@@ -49,6 +51,8 @@
 - [South Korea’s hunt for crypto fugitive Do Kwon leads to Serbia](4b0a1d1f-f6f2-4879-a9a3-e45174a63f27.md) · *markets*
 - [Microsoft to take 4% stake in London Stock Exchange Group](2e613f60-fc0d-48dc-a0ef-b9a7fff06363.md) · *technology*
 - [Metro Bank fined £10mn by UK regulator for misleading investors](871866a4-08a2-4aa5-8cf7-5b668d51bcb1.md) · *markets*
+- [EU to name sanctions envoy to enforce curbs on Russia](5c423057-61ee-4e64-ae7c-45e4daacfdc1.md) · *ft*
+- [The spectre of Trussonomics is not going away](6c57b13b-c1ca-4afd-9b53-d42f73cbaf1d.md) · *ft*
 - [US stocks rise ahead of central bank interest rate decisions](59909b34-1728-426c-a98a-4c549a054196.md) · *markets* (equities)
 - [Shipping line Maersk appoints new chief to deal with ‘challenging outlook’](c71493fe-90a7-4fff-a601-08e53ae84fe9.md) · *ft*
 - [Has the index effect evaporated?](4b467f6c-5a33-4f4a-8676-a135e64d947a.md) · *alphaville* (markets, equities)
@@ -63,6 +67,7 @@
 - [Amgen to buy Horizon Therapeutics for $28.3bn](a3b44f32-7183-4257-ad3c-8e60fb9dc3d9.md) · *ft*
 - [Geely/luxury EVs: Zeekr sub-brand should find US investor appetite](eb3cac7b-bef5-4c43-bca1-0c14219b3d09.md) · *lex*
 - [The ‘shadow boxer on the street corner’](07bc1b87-10b3-42a3-a4ec-c81d30c500f8.md) · *ft*
+- [BlackRock’s Larry Fink under fire](4171aa06-0b26-45f0-b79c-4217c1adf685.md) · *markets* (gillian-tett)
 - [Bridgewater’s Ray Dalio invests in submarines for the ultra-rich](7cf54315-e549-456c-b3c9-611d80b280a9.md) · *ft*
 - [WTO judgment no one wanted to happen](04b2cf59-7781-40f1-8987-f22b2284b5cd.md) · *ft*
 - [ECB warns of higher loan losses and funding squeeze for eurozone banks](19a20e7d-2ca8-43b5-8ef1-e02f9df4818a.md) · *ft*
@@ -72,10 +77,12 @@
 - [Thoma Bravo continues tech deal spree with $8bn Coupa Software buyout](ff46476f-8eb3-46ae-b021-2a380984d6cc.md) · *markets* (technology)
 - [Novozymes/Chr Hansen: flavour saver deal is not a great bake](4ff4b0e6-6c12-4ade-8a1c-fe9ecd8cacb8.md) · *lex*
 - [UK building materials provider Jewson to be sold by French owner](3abf0349-5880-4a0b-9444-82d3ee422b51.md) · *ft*
+- [Metro Bank: regulator brings challenger bank to heel](a239a8bf-0206-4518-b52c-968df57bccfb.md) · *lex*
 - [Microsoft/LSEG: tech giants scramble to tie in data-rich stock exchanges](366c75fc-3aab-4008-b2b8-05c333db6927.md) · *lex* (technology)
 - [Impossible choice after impossible choice leads to homelessness](1770a012-c163-46a9-92f3-efb24c0be082.md) · *ft*
 - [MPs criticise UK government for weak enforcement of sanctions regime](2d9b41a9-c125-43fd-9037-1d471dcc0304.md) · *ft*
 - [The west should not walk into Beijing’s Taiwan trap on chips](2408b289-dbf4-40db-87db-eb272aef68b9.md) · *technology*
+- [Forgetting the secrets of ancient crops could threaten our health](5f0c304f-914f-48db-9329-799ad226545d.md) · *markets*
 - [News Corp appoints Emma Tucker as Wall Street Journal editor](d24003a9-a5cf-42a5-a21f-637efdd98d51.md) · *ft*
 - [A brief-ish history of crypto audits](d04a50e1-cffd-4712-827a-f554a43d39c5.md) · *alphaville* (markets)
 - [Indian and Chinese troops clash on disputed border](0626bb44-86ad-43ac-a3f2-53f6badf1285.md) · *ft*
@@ -85,6 +92,7 @@
 - [Amgen/Horizon: swoop on rare disease specialist will push up debt load](cfdde718-d5db-4e9c-be67-0638291efd1f.md) · *lex*
 - [Attempt to avert nurses’ strike fails after Barclay refuses to discuss pay](1184930f-8b5d-4c29-80bc-756123846df0.md) · *ft*
 - [Northern Ireland’s nurses strike as pay lags behind rest of the UK](3da1c80b-9e69-4695-8a4a-f436ede0d563.md) · *ft*
+- [You’ll own nothing (besides luxury goods) and be happy](7353bbef-87c5-47ca-9469-1f5a94cb7613.md) · *alphaville*
 - [The EU needs to clean up its own act](24e5e7e4-4ddb-468a-9c73-77a9cff873d4.md) · *ft-view*
 - [UK ‘foreign influence’ register criticised by City group](943a2767-998e-4350-aa56-e0929c680d4a.md) · *ft*
 - [Kwarteng brushed aside warnings about ‘mini’ Budget, say Treasury officials](b75f3df7-f421-4259-a89c-1fdf33c638e1.md) · *ft*
@@ -100,13 +108,20 @@
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](21135380-5221-4b63-a69c-e49db7d94b7b.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](25011df1-21ef-4253-940b-fd2b92354ffb.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](2809f054-34d5-46ad-94f9-3e3b9ad14078.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](2d258d24-5d20-4698-8390-17482d9bd892.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](3376070f-a68f-43d5-bee2-95900e1ed522.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](3446835f-957a-4619-9f7a-2532630f7ca3.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](39e3303f-9a25-4e51-93c0-843056733e12.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](3b054fe1-818e-40af-9b40-64c11ae5a7d4.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](3b1a6abe-0c51-4486-9b3b-9ad01a55f1c0.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](3e5308bd-521c-4cc0-a0a2-e6ce329e8710.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](414b5551-cb9d-48b8-90ec-432f4b0755d7.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](46959ee6-1e4f-4e9d-94a8-9559d5c4e7fb.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](4cf8ffd1-ab09-49f4-90fd-9a15f3486658.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](4e0f5455-efa6-4889-b3d5-d8ef0657d800.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](4f1d445a-3b8a-49c6-8ff3-ef4e68c91e9f.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](55d21427-4453-488b-95c2-f9442ed32e0b.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](5787e209-e249-4b86-a79e-e486dff25b84.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](578b82bf-2ec1-42a4-b32f-6019b8f3d2cb.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](59699c1a-2ab6-4ccb-b3a6-0ff266640f13.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](5d276171-2b4d-4d62-a382-822752549564.md) · *ft*
@@ -116,21 +131,30 @@
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](6a60f987-355c-475e-a929-0b0f90ab550a.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](7358e328-d912-4cc6-9fd2-ffc4cb83c65b.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](795ae5b0-0384-40c9-8a2f-09cdb554897a.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](7db46578-4a27-42f7-8f01-1affe4fec8d8.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](8081f265-842f-4de2-b29c-f69929feaf71.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](81ec54c5-14e6-4560-bed9-d8231f5c6738.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](8c286985-9428-4284-9a41-eddc114d43de.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](8d8e77cd-9119-4466-8594-bba32373b9d9.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](8eeb1e43-d888-400f-b812-a589b32acf31.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](96571cec-d051-4c1e-a2da-420013a410f2.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](96d778f8-c27b-49a1-9ed7-c3f917fa548f.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](9bcb6c77-f1a4-4ac3-b319-8f325b10d565.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](a29c73c9-a1b5-40d2-b252-71848be5540f.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](a389687d-a5e6-4ed8-8476-3f98a70437ce.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](ae70abbe-9184-4ed0-965f-218c8f7ffe73.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](b067206e-6ee8-4ce2-89e5-594f7da2bb78.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](b313af76-84ad-44b6-81e9-af5109c19b13.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](bb84ebe3-5a11-47af-8f40-419eb9e3a777.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](beabae67-787e-49be-80ca-4555e0cd8ce0.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](bfea72a8-1892-44f2-96e1-d697bb012a6f.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](c1994598-d1de-4585-9fda-a51dfd65dfe2.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](d21483f2-54d2-48d3-b87c-5a521a8454bb.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](d735ce10-5cb6-46a3-8214-8d99f1634626.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](e0a15bbd-2eda-4558-9d2b-5bb2886791ed.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](e25d604b-9b99-4e7f-b0ca-a72e02647591.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](ea492c03-a668-40e5-a54a-f2658579f693.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](efc915e3-d519-4a08-9ee2-5e28d1212009.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](f4d9fa20-d42e-4d96-a4ef-cf826f98e61e.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](fa2e952f-ccfd-4b29-8d9d-e55e40e577ac.md) · *ft*
 - [EU agrees to unlock €18bn Ukraine aid package as Hungary drops veto](b4c40932-163a-485a-8fff-4ad35d0d1a82.md) · *ft*

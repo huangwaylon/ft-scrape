@@ -1,11 +1,13 @@
 # 2022-12-15
 
-114 articles · [December 2022](../README.md)
+133 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,278](187e14d7-54e2-4546-a002-56c10020d629.md) · *ft*
 - [Talk of army being called in as nurses go on strike for fair pay](32629f05-a654-4ed7-a832-ba78a48d3091.md) · *ft*
+- [Crypto hangover hits Hong Kong](38cd0fdc-beb0-47dd-a9ef-712435efa645.md) · *markets*
 - [Chinese insurers pull coronavirus coverage as cases mount](7b965b03-c473-47b8-87f9-941ee056ddab.md) · *ft*
 - [Letter: Castillo’s ousting is opportunity for Peru to make a fresh start](a4f60cdc-79eb-4f3c-b74c-8c80aeebd33e.md) · *ft*
+- [Who is going to pay for Japan’s military build-up?](f3c457e5-82ee-462f-b8f3-c701a8e4840e.md) · *ft*
 - [New Zealand economy expands at twice expected pace](b217ce95-8ee0-4fe9-a9b5-8615086535f6.md) · *ft*
 - [This Nimby charter isn’t only a problem in housing](f5a9cc61-ecdc-44c6-a8c3-0be92440342f.md) · *ft*
 - [Warm banks help thousands survive cold snap as UK fuel poverty soars](6a7be4e3-d35f-419d-9dc4-2cab788fc06e.md) · *ft*
@@ -23,19 +25,26 @@
 - [Be more Michelle](f93588d3-a0ab-486e-85f2-a04e31cc2b98.md) · *ft*
 - [France under pressure to tighten crypto-friendly regulations](188231ef-e2d4-4b1a-8457-24b8b3103def.md) · *markets*
 - [‘Glittering smokescreen’ of auction highs masks a nervous market](5cc5e24b-1e1f-496b-92ff-8751ec237c60.md) · *ft*
+- [‘The novelty has worn off’: Leo Varadkar’s challenging second term](1f971553-c67a-468b-9ff1-71b3e730ce45.md) · *ft*
 - [Battersea Power Station gets its first hotel](7b3a2c94-36ff-4f26-a238-2028e1731a51.md) · *ft*
+- [FT business books: what to read in the New Year](b47c143f-0aeb-4c82-8c18-ad86d13ee0b3.md) · *ft*
+- [Elon Musk’s lib-trolling is backfiring](13a16b73-eda1-41a4-8497-85b3464e3233.md) · *technology*
 - [Oscar de la Renta is done ‘keeping up with the Joneses’](b530d95d-2494-4e3d-afd1-ed92463810aa.md) · *ft*
 - [What do you think about high childcare costs? FT readers respond](6031c52d-221b-43e8-b1b5-908d190faa1c.md) · *ft*
 - [Fall of the house of Sergei Leontiev](60f608b5-ef23-40b2-a931-2eb5d8faf099.md) · *ft*
 - [Sheila Bair: ‘I feel for the regulators. You’re damned if you do and you’re damned if you don’t’](56d3cd48-0cf7-44aa-9464-356e22b1065e.md) · *markets*
+- [Qatar’s soft power play](43832508-d3ff-400b-a51f-3ba8c65d562a.md) · *ft*
 - [Letter: A soldier recalls his relief as Ike ended Korean war](25d05fc1-9017-4339-aa93-a72c52b6da4a.md) · *ft*
 - [Fed enters a new phase](fafde5fc-acbd-43e2-be24-2b27ab18f165.md) · *ft*
 - [Beijing urged to roll out Covid boosters to avoid 1mn deaths](5bc62132-e17f-4b36-aad1-c68c0eff20a5.md) · *ft*
 - [EU leaders to debate response to US stimulus](cc0b5606-0269-49b2-a15d-3b464a39932b.md) · *ft*
+- [Markets don’t believe Jay Powell](c16c5aa6-bbaf-4c55-a33e-83d49b1831d6.md) · *unhedged*
 - [Rio Tinto reluctantly hunts for deals as mining industry consolidates](fb0ef893-da01-4fe9-906a-36ff272cce78.md) · *markets*
 - [Northvolt’s new chair urges Europe to follow US lead on battery subsidies](4e39bb68-58bb-465d-b11c-4b426640409c.md) · *ft*
 - [Inside Samsung’s Fold 4 and Japan’s hopes for IBM](847c35ba-cdff-4a1d-a8f2-5f878fdb0c86.md) · *ft*
 - [Elon Musk offloads another $3.6bn of Tesla stock](d6177c0a-b2a7-4de2-ac18-1a6126054666.md) · *technology*
+- [Further reading](623d43d5-ae9d-4df5-ad1e-a6cc8e18b7c2.md) · *alphaville*
+- [Petrobras defends decarbonisation strategy as political pressure rises](3b0f9feb-80c2-4a4d-889e-35126a582a19.md) · *markets*
 - [Global stocks knocked after central banks push interest rates higher](5c12545c-44b1-472a-8139-3863887ff6c6.md) · *markets* (equities)
 - [UK refugee policy has so many holes it frustrates both sides of political spectrum](bb1a7b72-7821-43a4-96f1-9c9a175df741.md) · *ft*
 - [CAT got the cream](0258ee16-d123-47c2-b679-f16d5dd618c6.md) · *alphaville* (markets)
@@ -47,22 +56,27 @@
 - [Grant Wahl, the pioneering journalist who got it right on Qatar](fed6b727-421c-4704-ab60-1787e7875818.md) · *ft*
 - [The Seaside Boarding House, Dorset: ‘navigate there at full speed’](909a1cb5-77da-4f17-b473-b1ad66f9413a.md) · *ft*
 - [Currys cuts profit guidance as slowdown in Nordic markets takes toll](70ae5d39-0e78-470b-a940-a621138d7804.md) · *ft*
+- [When period dramas go punk — from Caravaggio to Corsage](88cc820c-0312-4437-8b94-c3ead030278c.md) · *ft*
 - [Wasted natural gas may hold the secret to solving the energy crisis](d1783b25-eb30-4ce0-bb90-64192da91639.md) · *markets*
 - [Chemring: UK defence company has advanced far enough](668a5ef9-2ae0-4ac3-bc81-c5326eb05f29.md) · *lex*
 - [Philosophy for life](951b18a5-e62b-4067-92a4-2e1a30a1dade.md) · *ft*
 - [Bank of England raises interest rates to 3.5%](f8c52506-f76b-4bb0-99fa-c92ae83236e5.md) · *ft*
 - [Swiss central bank lifts interest rate by 50 basis points](c8c5f57c-d0e3-428d-96fd-b9087e22ab78.md) · *markets*
 - [The buffalo and the tortoise: the two faces of South Africa’s uncertain future](a17870c4-00f1-4aaa-aa60-982b0ebaa6f3.md) · *ft*
+- [Qatar spent £190,000 on trips for British MPs over past five years](dedf649d-00b2-4874-8445-c8613824c780.md) · *ft*
 - [Saving Trinity College’s Old Library](306a8ebf-4d8d-4d01-8224-42a5141eabe8.md) · *ft*
 - [European parliament to ban all unofficial ‘friendship groups’](76a9eca0-700e-48b6-b3ae-e44dcd06455c.md) · *ft*
 - [ECB raises rates to 2% and warns of more increases to come](c76d26a3-b103-49a3-92fe-ff50f8c9ac72.md) · *ft*
 - [China/US blacklist: chip designer Cambricon becomes tech war casualty](aa6c9b26-153a-4c94-a500-e5e7b9a1a159.md) · *lex* (technology)
 - [US adds 36 Chinese companies to trade blacklist](2ddb2288-6bae-4672-8bf6-e51d79ca29c3.md) · *technology*
+- [We need to talk about the CFTC](066a5e46-380c-4f51-b02c-4276d9a869a1.md) · *alphaville* (markets)
+- [Central banks should beware the dangers of over-tightening](78472051-e2f3-4341-9eb5-7a43ce194236.md) · *ft*
 - [Crunch time for TikTok in the US](340e56e4-9db0-4399-b691-41f52decc71e.md) · *technology*
 - [Peter Thiel brands US midterms a ‘depressing disaster’ for Republicans](b6e883cb-6923-4bf4-a884-6de2ae167fcd.md) · *ft*
 - [Currys: impairment confirms costly Dixons deal](0183487b-29f1-42a9-b8d5-8d6e28881387.md) · *lex*
 - [Potentially toxic air pollution hazard identified on London Underground](ea29ae8b-4f0c-4faa-91e1-61f076055ec4.md) · *ft*
 - [Lord David Ivor Young, businessman and politician, 1932-2022](5bbe02d5-c15b-443c-8e4c-71ca82266823.md) · *ft*
+- [Last-minute beauty gifts that look thoughtful](42fa8541-2419-47c8-b96f-74a1c96b1768.md) · *ft*
 - [Homecoming — prescriptions for a post-globalisation economy](2738868e-7457-4985-9721-dd914fdf475f.md) · *ft*
 - [German anti-money laundering chief resigns amid row over backlog](93873543-e6ca-44eb-b64e-c33f857c6c59.md) · *ft*
 - [Silence on biodiversity is deadly](d24a44c2-79d9-47d7-914c-ee86cde89710.md) · *gillian-tett*
@@ -76,7 +90,9 @@
 - [UK issues ‘serious shortage’ protocol for penicillin](10688692-57c5-4c84-a333-789df699be6e.md) · *ft*
 - [Windfall tax pushes Harbour Energy to snub North Sea licensing round](1a219f8c-5b23-497f-8db6-5fda92caacbd.md) · *markets*
 - [Tesla/Twitter: damage ripples across the Musk multiverse](eebe35a5-a780-4dd2-9915-c14e845ecaea.md) · *lex* (technology)
+- [The shock of returning to the London rental market](64cac89f-b45c-484c-bbf4-925df67ae77e.md) · *ft*
 - [Erdoğan’s autocratic turn](4d2b37cd-a50a-43e2-aff1-5ff4a53015a6.md) · *ft-view*
+- [Video games: industry slowdown does not mean game over](9d32aec4-5d0c-4f17-99b5-8a77c315fba9.md) · *lex* (technology)
 - [Scotland top-rate tax rises widen gap with rest of UK](0d33fa48-30ce-42a1-bab3-d8d707aa643c.md) · *ft*
 - [US hits Russian oligarch Vladimir Potanin with sanctions](e2d063a9-313f-4584-b205-7a2283f13eb5.md) · *markets*
 - [ICE warns it may pull gas market from EU over Brussels price cap](f32d077f-7aa9-403c-b51d-6aa8d8b02e19.md) · *markets*
@@ -89,14 +105,17 @@
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](08011cb9-6eb0-4064-9e1f-e77e012f74f7.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](11bd45ee-b7ca-425e-8a68-cd8de9753569.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](2efb129e-f4b7-4fcf-8fac-3d4f822dfd64.md) · *ft*
+- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](3dec6929-e08e-4e85-8fee-41f73d659819.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](49d66711-c25c-4329-9d7b-adb170431b18.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](4e25b507-ecc8-48d8-9097-b6597aaa46d8.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](51da89e0-5600-4b33-9f39-761ff17e35a9.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](524cc13a-6e7d-435d-a6d4-00bbddb9719b.md) · *ft*
+- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](57f3be62-bb63-405b-a3c5-1fafae10f362.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](5990732c-29bc-4d52-b91c-d32fca378e08.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](757e8fcc-fbfc-484d-b050-ca2223aa1972.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](7cc95593-de8b-4e38-bab1-80ab4670f931.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](842c39f6-eeec-4584-b339-170042013b05.md) · *ft*
+- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](8852f38d-b092-45a9-9584-c52d2b3ae0db.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](8caed55c-45fc-4ba7-aff7-569b34864477.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](98ad066d-8703-4f77-b9d0-5ee34cab8f18.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](9bde8b35-aba8-4f95-a408-9a3789efd889.md) · *ft*

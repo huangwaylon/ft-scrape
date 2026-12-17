@@ -1,6 +1,6 @@
 # 2022-12-05
 
-137 articles · [December 2022](../README.md)
+140 articles · [December 2022](../README.md)
 
 - [Letter: For years workplaces have been constantly evolving](8970c6d8-1376-4bc9-ad2a-7183e109e8bc.md) · *ft*
 - [FT Crossword: Number 17,269](c7ffb9fc-2dc5-4450-b572-e9c0f09d4f97.md) · *ft*
@@ -20,6 +20,7 @@
 - [Lifting the lid on Delaware — corporate America’s tax haven](6b28d569-cdb4-4f9f-865b-0b6346912cbb.md) · *ft*
 - [Asset managers pour money into tech platforms to take on BlackRock](5b941017-a3ab-43b1-b1b9-23bccd8ef9b1.md) · *markets* (technology)
 - [Salehe Bembury is the sneaker-whisperer](cc94f2ba-c7fd-4ee3-b83d-f10ab47d2f00.md) · *ft*
+- [Letter: Cows cause climate change but it’s not their fault](02c04de0-6ad9-4d18-8058-5b645eee0d54.md) · *ft*
 - [Letter: Fowler and Lady Susan’s unfortunate question](eb407e69-dcf3-4f94-8790-cd0e1324c957.md) · *ft*
 - [The struggle is real for investors in the high-rate era](c89ce0a5-825f-4416-95d5-6597816a4cdb.md) · *markets*
 - [Cheap loans set to give young Greeks a shot at a home of their own](a098a165-2c33-4e13-abe0-12c26ba39901.md) · *ft*
@@ -39,6 +40,7 @@
 - [Best new audio books — classics reinvented and reimagined](c1ced3e6-88bf-4415-b876-ca426aad2f64.md) · *ft*
 - [Court ruling paves way for sale of Gupta’s Belgian steel plants](6fdce128-de66-40f8-b713-e53d0b1d9fcf.md) · *ft*
 - [Financial instability: the hunt for the next market fracture](7f651e23-d545-404f-a137-4f92b6486870.md) · *markets*
+- [There is no alternative to alternative assets](07324c3d-d7a5-4ef4-a724-33ce4625f67f.md) · *markets* (equities)
 - [Spiracle is turning niche literary fiction into audiobooks](0e3b598e-ce49-4b3a-8a54-2acbc2916277.md) · *technology*
 - [Canada to send more warships through Taiwan Strait in signal to China](b19721e8-7bfc-44f2-9f72-971a63d2bfac.md) · *ft*
 - [Four days work for five days pay: rethinking our working hours](76e0355d-a53d-40d8-9d9b-2a78bb43ec70.md) · *ft*
@@ -126,6 +128,7 @@
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](a565297a-f054-4fb7-82ce-a7891416ac74.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](a9d7b5d3-a90e-4295-8ac0-c5764ccf4aac.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](b41d2368-ce9b-4b2a-9712-ae68ca4e20de.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](b7c48c86-aa28-4885-b817-4beced063324.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](b8db018c-c857-4760-a1cb-13ac1a1e5a81.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](cc6f1c69-f152-4017-b921-18ea74236b41.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](ccd50711-77fa-4447-b2a9-9f44bbd03581.md) · *ft*

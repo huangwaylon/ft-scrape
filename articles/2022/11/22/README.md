@@ -1,6 +1,6 @@
 # 2022-11-22
 
-171 articles · [November 2022](../README.md)
+175 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,258](f454113f-7eb7-40ab-91da-659d78ee3a4f.md) · *ft*
 - [Letter: No publicly traded entity could operate as FTX did](bd85d487-3ac5-407a-a612-b4dd36ea7980.md) · *ft*
@@ -126,6 +126,7 @@
 - [Rishi Sunak delays critical vote on UK planning reforms](b872acaa-3df4-4f78-81ba-e6605a4d687e.md) · *ft*
 - [US Supreme Court clears way for lawmakers to access Donald Trump tax records](2d519e95-eedd-42bc-bda1-f982dd52fe71.md) · *ft*
 - [Billionaire Barry Silbert seeks to reassure investors in his crypto conglomerate](49b899a9-53fa-444f-8a69-9d513cfe1b89.md) · *markets*
+- [FirstFT: Bankman-Fried’s ‘personal fiefdom’](f9709306-8265-402a-84c4-68a147a0ee51.md) · *martin-wolf*
 - [Glazers weigh up Manchester United sale](0c9a11dc-1414-496a-bff6-ca7bd22e0240.md) · *ft*
 - [Labour plans to shake up UK by extending devolution](4cbeeb1e-29b4-4294-af15-23ec4a7d4f8a.md) · *ft*
 - [Goldman Sachs to pay $4mn penalty over ESG fund claims](0e2b6e41-4113-437f-824b-80d7acd29579.md) · *markets*
@@ -168,8 +169,11 @@
 - [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](ac807361-4670-4726-8c92-3e7ad8bd96c0.md) · *ft*
 - [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](bb1153cb-55fe-41d1-b948-4bb4f2895c92.md) · *ft*
 - [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](c25d1391-fd9f-408c-ad86-45108b6bce8a.md) · *ft*
+- [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](c6f3be64-9474-4e0b-904e-1daafe4fc00a.md) · *ft*
 - [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](c91008f4-5927-452c-81a3-4a5088236313.md) · *ft*
 - [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](d50376e2-0d5d-4815-8d6a-fed7ee29b431.md) · *ft*
 - [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](da1221e4-3839-4e07-8334-20bae484ad04.md) · *ft*
+- [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](df48dad1-f3d5-44a2-ad70-ef66fee0f514.md) · *ft*
 - [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](e3adb215-870d-4f77-9ae4-0cfa16d6d78e.md) · *ft*
 - [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](f6678009-a368-4fa2-8d1f-e5cbd66aa160.md) · *ft*
+- [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](fe0b1c17-534b-4037-abbb-23cab9b80e57.md) · *ft*

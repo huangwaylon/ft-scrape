@@ -1,8 +1,9 @@
 # 2022-11-25
 
-145 articles · [November 2022](../README.md)
+148 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,261](de96263b-992f-4b8d-becc-0be782a3d496.md) · *ft*
+- [Letter: What if Fifa were regulated by the UN?](08af5182-cf89-4b10-a543-11ede678b4e6.md) · *ft*
 - [Letter: Hype obscures blockchain technology’s lack of success](378314ca-6190-4841-96d1-f81ca4754a89.md) · *ft*
 - [Letter: Only central banks can take on card companies](6dfb41d2-e05f-48b3-a8ad-b94080314b62.md) · *ft*
 - [Letter: Heat pumps, not log burners, are the way to go](f140768a-9d07-4908-957c-90bfb7f905e8.md) · *ft*
@@ -80,12 +81,14 @@
 - [Collector Pedro Barbosa: ‘People are really going to regret turning to digital’](13328f31-8d0e-4d75-964b-452c62b3a346.md) · *ft*
 - [Time to start betting on a nuclear renaissance?](b9821a79-3036-43d1-8be8-8910d02bb71d.md) · *markets*
 - [FT Weekend Quiz solutions](5518100d-4b4b-4d73-a90b-e7ea259b9c8c.md) · *ft*
+- [Artist Karen Lamassonne: ‘Often what’s just outside the square is the really interesting thing’](447aeb09-4737-40d4-b9f0-cc2a886b64a5.md) · *ft*
 - [Gallerist Nicola Vassell considers the Caribbean context](8c39b8a5-c3ea-4038-9063-ca0fc0336d50.md) · *ft*
 - [The Design Miami fair is maximalist, colourful — and provocative](993645c5-c0af-4f90-9b66-7aa67434ac32.md) · *ft*
 - [FT Weekend Quiz: Alan Paton’s novel, Marlboro and the flag of Saudi Arabia](84d9f3b5-1f09-4b99-a1c6-da4dbe245983.md) · *ft*
 - [FT Weekend Magazine Crossword Number 616](8cc4d6aa-afd8-4cc9-925c-1151b23bb445.md) · *ft*
 - [‘Big Bang 2’ reforms expose the City’s weaknesses](470c0cda-3d94-49c7-b5db-6b26cefd05fc.md) · *markets* (equities)
 - [Tesla/China: recalls draw attention at a risky time](586d74c0-e675-4f69-a66d-bf6664116db4.md) · *lex* (technology)
+- [H2O faces record €75mn fine and investment ban for chief](041946c4-aac5-4d5a-bf0b-68f2596401dc.md) · *markets*
 - [Investor Howard Marks: ‘The short run is by far the least important thing’](a2d6df4e-5b24-4268-b770-6c514ac378de.md) · *ft*
 - [Extreme-right leader Itamar Ben-Gvir to take key Israeli security role](16fabc3a-298e-4e2b-8b49-9f56ca55e2ab.md) · *ft*
 - [Regulators can’t keep turning a blind eye to crypto craziness](9e25a3e9-d48d-4e6a-b1c0-5b1f103aca5e.md) · *markets*

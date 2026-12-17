@@ -1,14 +1,17 @@
 # 2022-12-04
 
-71 articles · [December 2022](../README.md)
+82 articles · [December 2022](../README.md)
 
 - [Is Fomo the new greed when it comes to investing?](39e7b887-54d2-4007-9180-24366c83561d.md) · *markets* (technology)
 - [Posco chief warns strong dollar is dragging down profits](b4573496-baaf-4592-b9b5-de194a629f84.md) · *markets*
 - [New destinations for ski nirvana](c4013137-f5ab-4e4a-bcf9-e023fc88845a.md) · *ft*
+- [Workplace wellbeing: how to make it better — and what makes it worse](c8c3ea99-8832-42b1-8069-5d19397c753d.md) · *ft*
 - [UK companies prepare for battle with investors over executive pay](a9e06f16-53a6-4d90-9e88-bc8119e0308d.md) · *markets*
 - [Europe can withstand risk to winter energy supplies, says French grid chief](bc0d0011-4c9f-4379-99b0-c80751d3f984.md) · *ft*
+- [‘We kind of lost track’: how Sam Bankman-Fried blurred lines between FTX and Alameda](a1df1d73-9932-4d1b-b63a-c0c82241a236.md) · *markets*
 - [Eurozone bank lending predicted to fall for first time since 2014](d046c6d9-777b-4674-a0fe-eed317e5493b.md) · *ft*
 - [The 4-day week: does it actually work?](3ff0cc71-6cb1-42bf-8271-bcc32dcfa63b.md) · *ft*
+- [Giorgia Meloni pushes back on Italy’s shift into digital payments age](f088dbe6-f78a-40b6-b8db-492c1d94c893.md) · *markets* (technology)
 - [Investors bet on interest rate cuts in 2023 despite Fed signals](aafa4892-b2cc-433d-a3a3-f09b1aba297a.md) · *ft*
 - [The unexpected perils of sabbatical leave](02f62c5c-86ce-44ed-ab64-2cc170d587cc.md) · *ft*
 - [PwC targets rival EY in bid to expand partnership](3ba90e83-dc59-4bdc-919c-ae5293653aab.md) · *ft*
@@ -16,7 +19,9 @@
 - [Chinese cities ease Covid restrictions following nationwide protests](bfbc7afb-3994-4e4c-b649-ca791675b296.md) · *ft*
 - [US college football: big money game is now beyond a jock](accfe50d-da93-4185-bb1b-ce1c2fa61d8f.md) · *lex*
 - [UK Brexit opportunities fund rebadged existing schemes](807d45c5-1bcd-412c-895b-707353cfae6a.md) · *ft*
+- [Brazilian mine to begin lithium production in 2023 as demand soars](82d4c6af-b426-4c92-b7dd-05845cdd1382.md) · *markets*
 - [Disney battles to preserve the powers of its kingdom in Florida](80eb174d-e5f1-42fa-b92e-ba44465b4ab6.md) · *ft*
+- [UK supplier calls for energy cap extension as fuel costs threaten recovery](f2cb1746-142a-4172-987b-d2cdbdb20bc1.md) · *ft*
 - [The easy money era is over but world leaders have not got the memo](5c251c78-a4b0-4afd-ba6e-1f36c412e279.md) · *ft*
 - [Opec+ says it is ready to adjust oil output as Russia embargo looms](269a0036-c01e-464d-856d-ef5ec682a651.md) · *markets*
 - [Europe should not protest too much on energy](311e5dac-e605-465a-a7b1-c7a03d98e1c2.md) · *ft*
@@ -25,6 +30,7 @@
 - [Kyiv and Baltics hit out at Emmanuel Macron’s stance on Russia](d170a8f9-2392-49f8-a59c-14a7dba18c68.md) · *ft*
 - [Keir Starmer must plot a bold route back to Europe for Britain](29f5dd76-28fd-40e6-9934-ea5f70483a9c.md) · *ft*
 - [Iran signals end to morality police responsible for upholding Islamic dress code](166eaabc-e2a4-4c57-95d9-514442a4dc09.md) · *ft*
+- [What will Chinese trade data tell us about the economy?](f2c47cf6-c515-4655-aacf-e4ba30d1b105.md) · *markets*
 - [English councils struggle to maintain Ukraine refugee scheme as war drags on](6259c13c-24f8-4df7-a0ac-2ffca9c0aa35.md) · *ft*
 - [Graduate’s MBA journey from pharmacy to VC](3ce1f706-cc91-4c5b-b147-8202f2e4d6c9.md) · *ft*
 - [European Business Schools ranking: profiles](c46aae24-7a5f-419e-b8f9-84543223a7f0.md) · *ft*
@@ -33,12 +39,16 @@
 - [Business students share experiences and tips](67b41b45-f78b-4921-b333-cfaaf42ab334.md) · *ft*
 - [The apps making business more social](531f9a20-82f9-4184-ad66-4c2a1c3dad10.md) · *technology*
 - [FT European Business Schools Ranking 2022: tough times](2c2e5de7-231c-44d6-9d8e-9b37095ae279.md) · *ft*
+- [Tough lessons for business school deans](f9271188-dd38-4035-8da2-8bbce77f5234.md) · *ft*
+- [Business student mobility, in charts](6a98cd4d-2334-48e2-a6d4-876d8e841c72.md) · *ft*
 - [European Business School Ranking: innovation shines through gloom](99bf0028-c585-4068-8df9-0a211ce004df.md) · *ft*
 - [New week, ‘new stage’](1d7faa7f-b3d4-4809-b996-5915cf931447.md) · *ft*
 - [UK rail strikes set to go ahead after RMT rejects pay offer](941c260a-adee-45e2-bb26-795f23a4789a.md) · *ft*
 - [FirstFT: China relaxes restrictions](c19d4aca-9fbd-45fa-b96d-d061a5620608.md) · *ft*
 - [Sky News head steps down as traditional TV contends with decline](3f2b2967-afac-43b3-a6fa-4946cc5d7e2f.md) · *ft*
 - [Labour to set out plans for devolving UK economic powers](b3351cb1-85f5-4f5c-9e5a-e946507dbad1.md) · *ft*
+- [World Cup: Ruthless England get job done against Senegal](734184d8-1fc1-4aac-9ac2-c5ebed38b27d.md) · *ft*
+- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](0d2d0c0c-a863-4db0-bb93-3eb715340f99.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](18e17478-819b-4719-99ea-99f9391b925d.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](26df28bd-9424-4bd2-bbd5-7c6ac649eeb4.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](31ec037d-314a-45f8-b24d-1004f327f6c9.md) · *ft*
@@ -53,6 +63,7 @@
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](7b662069-a8cd-4637-b9fd-15694d31e463.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](8520312f-6503-4777-bb5d-6c3b7433154f.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](8561b161-5152-41e0-b551-2405b10375bb.md) · *ft*
+- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](8a0e76bc-6e45-450d-b6ab-9f3404830900.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](90709e2f-af31-461f-8b14-c048f60d5492.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](9249a4c7-0cfc-4f99-941a-75557337c29e.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](97bef71f-4fad-427c-b784-f1da086273ee.md) · *ft*

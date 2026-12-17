@@ -1,24 +1,65 @@
 # 2023-01-08
 
-20 articles · [January 2023](../README.md)
+61 articles · [January 2023](../README.md)
 
+- [Casino mecca Macau gambles on becoming a global tourist attraction](c997ce4b-f818-40ed-a0c5-752f32799a9c.md) · *ft*
+- [Japan’s reckoning with religious threats, real and imagined](adbb7357-bd37-480c-8dbd-fa75db0b6ba3.md) · *ft*
+- [Alphabet’s Verily seeks to eradicate dengue in Singapore](9ee5a38f-9f5e-4434-89ec-309f6d2513ca.md) · *ft*
+- [India’s central bank governor warns of South Asian debt distress](b79862c2-b206-4499-a9d1-56bbbff66f12.md) · *markets*
+- [North Korea’s evolving nuclear threat: too great to deter?](3c350cc2-0711-456c-a649-311eb57b0d03.md) · *ft*
+- [EBA’s José Manuel Campa: ‘We are here to help solve problems’](a214e876-cef2-42b4-9030-709eee3e5157.md) · *ft*
 - [The UAE business that went from obscurity to a $240bn valuation in 3 years](3690cc04-ff12-42f5-aa8d-26b5c185e99d.md) · *ft*
+- [Hargreaves Lansdown’s billionaire founder calls for ‘huge’ cost cuts](79d9be35-a52e-4dda-be53-be12ae9490fd.md) · *markets*
 - [Inspirational living is all Greek to me](238bae78-6706-4218-8f16-38846dcdb83a.md) · *ft*
 - [Jannis Kounellis’s Arte Povera turned coal, steel and fire into fine art](0646662f-32e3-459a-b1ce-75f4926fcc3e.md) · *ft*
 - [‘It’s our job to bring light’: how Ukraine’s engineers are fighting to maintain the power grid](0fe4b288-9fb7-4000-bb57-3e9c57b02d1d.md) · *ft*
+- [Mexico resists EU pressure to approve trade deal after legal changes](c692fc26-602c-4318-a299-8fadc973b482.md) · *ft*
+- [How much of a threat is Reform UK to the Tories?](9c931c8b-646c-4b5d-bfa4-69e4cadf97da.md) · *ft*
 - [Adventures to get the pulse racing](07dc2946-e6a9-4c14-b57f-6e7615bcf9af.md) · *ft*
 - [How to gear up for a winter hike](1860064d-216c-4205-b790-eb66ce555fd0.md) · *ft*
+- [Joe Biden heads to front line of US border crisis with trip to El Paso](f4324c0b-006d-49b3-856d-a449362c0768.md) · *ft*
+- [London Olympics failed to deliver increase in sport participation](59a6b15d-02f2-40fd-b1a1-3f6722c197f2.md) · *ft*
+- [Thousands cross Hong Kong-China border as Covid restrictions end](f5573bed-1d2c-41f2-99a8-a71a1543c201.md) · *ft*
 - [Four healing hotels for 2023](8c664463-cd13-420d-b3a4-89ff8e18f298.md) · *ft*
+- [First lesson: learning the value of maths](b1505c8f-4c3c-4879-95ba-49ef5dcba451.md) · *ft-view*
 - [Monetary independence is overrated, and the euro is riding high](0ab15f24-d491-4016-9b16-24540471e1d7.md) · *markets*
+- [Maduro strengthens his hand as Venezuela’s opposition government crumbles](30e166e3-bdcd-4c62-9a62-59154a722a20.md) · *ft*
+- [‘Mortgage lottery’ to test finances of UK’s middle earners](7d1a2096-a8b8-4a1f-b564-a7f1eef31178.md) · *ft*
+- [Missiles and air strikes hit Ukraine targets as Orthodox Christmas ends](40b485c4-4198-44c4-8758-3dbb6994d7fa.md) · *ft*
+- [Health unions warn Sunak of fresh strikes unless this year’s pay offer boosted](147a3e72-0590-4d21-87d7-ae9e7c38dabb.md) · *ft*
 - [Will data reveal US inflation has cooled again?](c9b92a28-87e5-4f59-b96d-81df91586eee.md) · *ft*
 - [US regulatory action on the tech sector may come too late — or not at all](3892776e-ec6f-4551-947f-5aafd01e41b6.md) · *technology*
+- [Netanyahu defends judiciary reforms in Israel after protests](f8d84969-c087-42d9-8a2d-4604d4379093.md) · *ft*
 - [Hyper-efficiency is bad business](121357f6-d9f2-4262-accd-82f5c406052c.md) · *ft*
 - [Sweden warns it cannot meet Turkey’s demands for backing Nato bid](9df4147d-beae-4479-b0f4-a13f6acea251.md) · *ft*
 - [Heralding a new normality](262d63d9-6d8c-43e1-ad55-ba6e2e234361.md) · *ft*
 - [Speaker Kevin McCarthy faces tough first week seeking to unify Republicans](add12da0-2e7b-441f-bafb-18fc1576586d.md) · *ft*
+- [Avatar ticket sales breathe life into Disney’s blockbuster machine](6adeae16-aa02-41d3-ba69-23da918205bd.md) · *ft*
+- [Brazil police arrest 300 after pro-Jair Bolsonaro rioters storm Congress](313d1eff-0ca0-4a32-9371-a583a17373a2.md) · *ft*
+- [US military deepens ties with Japan and Philippines to prepare for China threat](bf5362de-60a6-4181-8c2a-56b50be61383.md) · *ft*
+- [FirstFT: Bolsonaro supporters storm parliament complex](0d1f6700-30ba-4183-89bb-579aa6ae668e.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](002faafb-e741-4251-85b2-485b88987c38.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](09328758-c53c-4013-971b-267df08263d8.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](1320b2be-5493-4734-bd75-c4a0e5c567fa.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](17b158fc-2127-4d64-81d9-1ef93edbef5c.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](26dc907d-7ac7-4beb-897d-dab64ac8b662.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](283feedf-ae75-47b6-b57c-6390d9b52db0.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](2a779fc5-d043-4de3-a0d4-c68f190e5bf5.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](2e2c3988-77ce-4218-a150-81e0183fb060.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](3bf1fbec-3b44-4f38-b565-c39cb5e9674b.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](423f0731-dfae-42ec-93c8-efd4b650a9a6.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](44c0dc90-5591-4780-854d-7838d124e5cb.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](4f2b6b05-45ba-46c4-ad11-60b061cb40dc.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](528cc938-3b35-4870-b1cb-6ea3c1189e71.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](5f5981c6-8ec4-4241-9abf-2bd9fcfcc4b8.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](60844972-f97a-40d0-bac2-4a28b1cc9799.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](6feda5da-bac6-4e29-bb4e-d9678ad6721d.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](7d556eea-0f5b-40aa-bc79-17796720e435.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](a48cad89-4d64-4042-b24b-6f648c687b9a.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](b065dfea-01a2-4d5b-86ba-4b3bdd6c3ab9.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](e0fb58a1-4f24-46b5-8710-43f5ebd9765c.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](e919d350-ef5e-4e35-85fb-e842f5660bcb.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](f904fefd-8684-4ae9-8b84-7236aaced8a0.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](fc25efe2-c476-4c5c-8c5a-28ef0c4f7ba7.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](ff3c3857-6fe5-485d-93b6-50e637683c2e.md) · *ft*
+- [Geography class: Scientists study how wavy jet stream plus ‘extra warmth’ fuels extreme weather](f69db276-30a2-43ce-8f28-103d37e9b4c1.md) · *ft*

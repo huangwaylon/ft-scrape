@@ -1,6 +1,6 @@
 # 2022-11-30
 
-161 articles · [November 2022](../README.md)
+167 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,265](2edce1bf-ca8e-46f3-9fb1-1db261ed89e4.md) · *ft*
 - [Letter: Ministers would do well to recall Hezza’s red tape quip](ef7c10e2-fb24-493f-ab6b-8ba390cccc51.md) · *martin-wolf*
@@ -50,6 +50,7 @@
 - [‘No going back’ to oil and gas despite new UK exploration licences](5b9aa529-c321-4085-923b-77f00d4406cf.md) · *markets*
 - [Franco-German fighter jet project still faces turbulence](ea65e8b5-9b27-4af3-be0a-b697cf13690b.md) · *ft*
 - [US House passes bill to halt rail strike threat](066ca9f0-02d2-417d-8e1d-5e04c191bb9c.md) · *ft*
+- [Why has Europe struggled to agree on an energy price cap?](b1d649a2-fa37-45fd-bad2-30a4086a0516.md) · *markets*
 - [Best Of: Why VC funding is drying up](c3a84af9-e97f-40b5-882a-95d7dff3eb35.md) · *markets* (technology)
 - [Private equity’s mystery boxes](bd5d53a4-c4ab-45fd-93b8-919a3cf9f7e4.md) · *markets*
 - [Tidjane Thiam has ‘no schadenfreude’ about Credit Suisse](cfbf465e-8fa9-4814-a6dc-5e7517feba10.md) · *ft*
@@ -62,6 +63,7 @@
 - [Investment trust Chrysalis revamps fee structure after scrutiny over bosses’ payouts](6a742ff1-35d9-4565-9e7d-9f41b7411019.md) · *markets* (technology)
 - [Neural stonks predictions](76e5a4b0-90d0-45ee-88f3-c819a1ea6ee7.md) · *alphaville* (markets, technology)
 - [Bank of England backs strict adoption of global bank capital rules](98882508-7de9-476e-becd-5c9697870770.md) · *markets*
+- [Japan and UK warn of ‘sharp destabilisation’ in security environment](b46c4b40-cc05-44af-b36a-e253b0cf415b.md) · *ft*
 - [Further reading](c53c6dd8-12d5-4dd6-aee9-6a91cda760c1.md) · *alphaville*
 - [Klarna aims to return to monthly profitability in 2023 as losses double](444e9971-16f0-48ba-b4b6-ad970cc116c1.md) · *ft*
 - [Jiang Zemin, president who ruled China after Tiananmen massacre, dies at 96](a7ddbb43-7121-401f-bce1-b159bcb3e465.md) · *ft*
@@ -88,6 +90,7 @@
 - [Jiang Zemin, influential president of China, 1926-2022](0bdd3235-16d0-44d1-9ed5-4d37abfc5d73.md) · *ft*
 - [American Midnight — a dark and overlooked period of US history](61a319b2-4930-4f1e-b048-ec4647b7c173.md) · *ft*
 - [Brexit and the economy: the hit has been ‘substantially negative’](e39d0315-fd5b-47c8-8560-04bb786f2c13.md) · *ft*
+- [Casino: there is only so much of itself indebted French grocer can sell](bbf54eaa-f5b5-48b7-bc25-a7e483848ad9.md) · *lex*
 - [Nato debates measures to confront ‘challenge’ from China](6df14a27-4d0e-49ba-98eb-d9e7b3997486.md) · *ft*
 - [Mulberry warns rich shoppers shunning London for Europe](25d26176-91a2-418c-8979-8ec045dda08e.md) · *ft*
 - [Chinese property developers plan private placements after ban lifted](9827f8d4-4cf8-4238-9441-55410091571a.md) · *ft*
@@ -116,6 +119,7 @@
 - [Fall in eurozone inflation fuels growing optimism](29880492-426b-43ff-a0ba-1141f97a898d.md) · *ft*
 - [Twitter/Apple: dangerous spat should prompt erratic billionaire to cut debt](bac27e24-dfc1-4502-8d96-3181b217c040.md) · *lex* (technology)
 - [Eurostar strike adds to pre-Christmas rail disruption](2df0136f-c2af-4404-8c22-441669b28e48.md) · *ft*
+- [Investors, keep faith even in the darkest times](c54b905f-7568-4c1c-b8f2-e32907fc9503.md) · *ft*
 - [Jay Powell signals Federal Reserve will slow pace of rate rises next month](194285f8-a3a3-48ad-8a00-0b1423c974c4.md) · *ft*
 - [EU crypto framework under scrutiny by policymakers after FTX collapse](37fcdc87-dd01-4ba6-a40e-eb2603820f62.md) · *markets*
 - [The uncomfortable two-way trade in making money from homelessness](95e67c38-0091-4a4c-a7e0-1e52336a6d1d.md) · *alphaville*
@@ -159,6 +163,8 @@
 - [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](c91a3ae8-cdec-4fe5-9fe4-0d07e57e36b4.md) · *ft*
 - [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](ca1bd500-d001-4a9b-afb7-c2f9fae9d241.md) · *ft*
 - [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](cbd65f2f-7ba2-42fd-b1c3-f9facca16972.md) · *ft*
+- [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](cc554418-2bba-47bf-b9df-0d3d2802a586.md) · *ft*
+- [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](cd32a26a-1d90-45c2-95ec-a7f483a659cd.md) · *ft*
 - [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](d1b3e965-7412-4eef-b306-c22b3c2ddfcb.md) · *ft*
 - [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](d941a4a1-f766-4d70-a044-a0c509610fe2.md) · *ft*
 - [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](f488a365-2014-4696-8447-e5259c715151.md) · *ft*

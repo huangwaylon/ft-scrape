@@ -1,16 +1,56 @@
 # 2023-01-15
 
-12 articles · [January 2023](../README.md)
+52 articles · [January 2023](../README.md)
 
+- [Politics class: How much of a threat is Reform UK to the Tories?](4f2eb5c4-5907-4d5f-bdf3-7418135e093d.md) · *ft*
+- [AutoStore rolls out new sales plan as economic growth slows](30abceda-0d28-4dfa-b412-d180bb8dc940.md) · *technology*
+- [Wanted: older workers for flexible and desirable jobs](45f0e652-26b4-4b3a-9beb-4b3530bdf4c6.md) · *ft*
+- [Colombia’s $20bn takeover battle turns ugly after year-long fight](d55cd7be-7b0b-4032-874e-b52f5837d411.md) · *ft*
 - [US stockpiles natural gas as warm winter temperatures cut demand](8a5c1860-1d77-43ae-b1e5-148f72367f7d.md) · *markets*
+- [War in Tigray may have killed 600,000 people, peace mediator says](2f385e95-0899-403a-9e3b-ed8c24adf4e7.md) · *ft*
+- [EU parliament vows more ethics reforms after ‘historic corruption’](41243f82-093d-44f3-b201-a5655e4aa4ca.md) · *ft*
 - [Social media platforms brace for hit to user numbers from age checks](9909d944-2b18-4077-bd91-afff28a5a1e3.md) · *technology*
+- [Five more feel-good destinations for 2023](8f562aa7-a683-4dc0-89d2-7036e0a6d072.md) · *ft*
+- [Western nations urged to subsidise emissions-free aircraft](0795c6a5-546a-46ff-9421-49db1751e027.md) · *ft*
+- [The lure of Singapore: Chinese flock to ‘Asia’s Switzerland’](62845c24-1e45-483c-95d1-b2c5d4c07337.md) · *ft*
 - [The high-stakes business of managing brand ‘Me’](20872a34-48df-4775-9020-6b8b967bd4be.md) · *ft*
+- [Russian fertiliser export revenue surged 70% in 2022 as prices jumped](c10bcdb9-d01d-4a01-a4a1-38736e263a1e.md) · *markets*
 - [London’s top law firms lure staff to offices with yoga and beekeeping](95da048a-270f-4dad-8ae9-bba1339a0e79.md) · *ft*
 - [‘We are not revolutionaries’: Business warms to Labour-led Westminster council](f13ccc68-9873-41b1-9c49-1a010684cd41.md) · *ft*
+- [Energy crisis roils Kepco and local debt market](2b7367b9-fc33-4ca1-81d5-25e96e694903.md) · *markets*
+- [Pay resentment: a little knowledge is an expensive thing](99216757-5b87-429b-9a8d-eee185ccc275.md) · *lex*
+- [Bond traders set to test Bank of Japan ahead of key policy decision](80b1246c-afb0-4460-bd5c-37ad19a7858c.md) · *markets*
+- [Enron, Madoff and now FTX: New York’s Belfer family strike out again](2c70076a-3c59-4183-b4c6-79fb202a8b98.md) · *ft*
+- [Sweden is navigating an international identity crisis](15a1c4a2-6154-4c8a-90f0-eafa636f78b5.md) · *ft*
+- [Bark with bite: cork furniture and accessories](b30ec940-9011-45c7-b9b0-712dc241f815.md) · *ft*
+- [At least 68 people killed in Nepal plane crash](ae05d219-d919-4625-85bc-d8bb415bf1f5.md) · *ft*
+- [Risky US corporate bonds rebound strongly as inflation threat recedes](957bd3b2-7fea-4103-99fa-755cb049781f.md) · *markets*
+- [How to solve the problem of university strikes](00b40eff-5659-4a44-8dcc-9cfe81508cea.md) · *ft*
+- [Will UK inflation data show the BoE’s strategy is paying off?](43cac47c-ac13-40f8-8ec0-5995adac5d92.md) · *markets*
+- [Peru declares state of emergency in Lima after deadly protests](178ed206-971c-4e77-9d0e-6aee188a4e60.md) · *ft*
+- [Commercial construction groups charge highest rates in two decades](9bd2d29b-f109-4cb9-9c4a-d7a0c9db315c.md) · *ft*
+- [Health unions in England warn of more strikes unless pay offer improves](0e6cdf54-0046-456b-a0ef-dc71c8ddba13.md) · *ft*
+- [Matalan lenders to take ownership of group](6227c85d-7101-49b0-8b5d-4b82c2a14213.md) · *ft*
+- [Just another blue Monday](07f4302d-70f1-4ef8-8b0b-d3375121dcca.md) · *martin-wolf*
 - [UK and EU to hold fresh Northern Ireland protocol talks after progress on data](b41209e4-8e71-426d-a1d5-1f70af89b9ee.md) · *ft*
+- [Top global companies write down billions as deals make way for gloom](c6af3d0f-39b0-4552-9149-750ac5b2fd4a.md) · *ft*
+- [Economics class: Copper rallies on hopes of China economic rebound](f2b4c826-8852-4a8b-abad-88ca3f8cfc10.md) · *ft*
+- [Business class: Apple hires workers in India as it looks to open first flagship stores](d28d8284-e54e-4c54-9640-33e12023bd93.md) · *ft*
+- [Rishi Sunak set to block Scottish transgender bill using constitutional ‘nuclear option’](2ed3ca52-6ab2-4119-a9d1-8f6b05405ac1.md) · *ft*
+- [UK to tighten anti-protest measures, despite criticism from rights groups](57730f56-6966-4c35-8d32-67a52f5efe6e.md) · *ft*
 - [Geography class — Climate graphic of the week: ‘alarming’ trends revealed in weather reports](1a11fe01-987d-4897-a99b-dd7c025ab28a.md) · *ft*
+- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](074b9972-ea50-4800-901c-ff89b5aeefae.md) · *ft*
 - [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](085aeac0-01a6-4a52-8ef0-f7ef6dee4a5d.md) · *ft*
+- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](153ad79a-e12f-4189-b034-2a18f7dca00b.md) · *ft*
 - [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](2cce37be-c9de-46d3-ab5b-af0b0e059d13.md) · *ft*
+- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](2eae6a64-9615-4f33-aaf3-7256d5cb8a04.md) · *ft*
+- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](343fcd10-3f9b-4167-a4fe-8338c029a074.md) · *ft*
 - [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](3d858288-cbaf-40b9-aca6-bee7d2b89d0b.md) · *ft*
 - [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](461880b6-0eb4-4aa8-bfa6-3a085c7f8da7.md) · *ft*
 - [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](72dec023-11bc-4542-9a06-eb31ab892c77.md) · *ft*
+- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](ace203f0-cc4c-4b16-b798-9d7297a0e8d6.md) · *ft*
+- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](c80d1325-0ae4-4e16-a89c-9e72f9a6d41d.md) · *ft*
+- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](dd345444-7ee5-4e06-beee-77809c57c147.md) · *ft*
+- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](fb9c1598-2618-461b-8f0f-a3c5ae9a6efc.md) · *ft*
+- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](ff7d86d4-bc84-4481-9e68-fede211e793f.md) · *ft*
+- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](ff8798eb-9e32-4300-a738-962c263851da.md) · *ft*

@@ -1,11 +1,12 @@
 # 2022-11-19
 
-41 articles · [November 2022](../README.md)
+44 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,256](78a29302-15d9-4745-a85e-5a8ec765bcec.md) · *ft*
 - [FT Crossword: Polymath number 1205](1543888a-49ae-45d9-a9d6-01ad1cfe5d80.md) · *ft*
 - [Japan seeks wealthier western tourists to address China deficit](51e2bd4d-1fb2-4b7a-b50d-1bdc523334df.md) · *ft*
 - [‘I want to be doing this when I’m 80’ — BrewDog chief James Watt](c9ff18e2-73a1-427a-97a6-eb72552926c9.md) · *ft*
+- [China recruits villagers to restore Foxconn’s iPhone production after staff exodus](60d2f7cf-a236-4315-9c07-18356a0ea66a.md) · *technology*
 - [My brilliant year: seven reasons why I fell in love with Madrid](b1ee6ddc-d69c-46ac-bc10-ff726b1cd694.md) · *ft*
 - [Something for the weekend: Win a signed copy of Money Men!](af687df5-5e10-4968-8899-0a3b05cbbc48.md) · *ft*
 - [Votes for rent as Autumn Statement squeezes younger workers](15cef7b9-31c5-4aa0-8faf-f760fba26f04.md) · *ft*
@@ -37,8 +38,10 @@
 - [India’s Reliance has ruthless Retail ambitions](8ea40bfa-dfe9-4513-877a-884777438940.md) · *ft*
 - [European World Cup teams to defy Fifa with rainbow armbands](e620c549-558b-425e-a9d1-fe83376362fb.md) · *ft*
 - [New FTX chief says crypto group will pursue reorganisation or sale](ecc6f488-f17d-4e0d-ab38-984d3e3ef5d5.md) · *markets*
+- [UK salons and spas warn of closures as energy costs surge](dfcbf491-75d4-41fa-9967-d7dda1ffecd0.md) · *ft*
 - [Livent warns of lithium roadblock to rollout of electric cars](511e45e0-fd87-4197-b690-a03597d62768.md) · *markets*
 - [Global warming target dispute leaves UN climate deal in the balance](1ee87171-e9b3-44af-81df-babacdd90b89.md) · *ft*
+- [UK National Lottery winner Allwyn buys rival Camelot](cc305d2a-475a-45b9-9e21-3a8d0d6b958d.md) · *ft*
 - [The COP jamboree desperately needs a reboot](1d340415-1d33-4656-87d6-dfcfaaa15712.md) · *ft*
 - [Labour is committed to maintaining financial stability](8e665812-0dfd-47c1-8ba7-f6181f9ee855.md) · *ft*
 - [BP praises Biden climate law while expanding US shale operations](e6dd54fe-bf24-403d-a909-db4981da3eae.md) · *markets*

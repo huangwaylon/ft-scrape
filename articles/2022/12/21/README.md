@@ -1,24 +1,30 @@
 # 2022-12-21
 
-90 articles · [December 2022](../README.md)
+118 articles · [December 2022](../README.md)
 
 - [Letter: Independent pay review boards are anything but](e5a11ff0-b130-4b1b-93bb-1da9a1177c72.md) · *ft*
 - [FT Crossword: Number 17,283](fa8f394f-1b63-4032-8767-fc8c5a559cc0.md) · *ft*
+- [Letter: ChatGPT’s limitations and why journalism will live on](1d15ca85-d6c5-49b3-98c1-3e983ed6142c.md) · *ft*
+- [Letter: What the ‘lived experience director’ job says of NHS](7a29eee5-977a-463b-b3cb-95ad01bcbcae.md) · *ft*
 - [Letter: Nurses were paid less then, society looked after them](d65bb53d-178c-4eba-8e1b-0a778e04d572.md) · *ft*
 - [Imran Khan pushes for early elections as Pakistan’s economy stumbles](274aaa6b-073b-4e35-9983-64ce16e185aa.md) · *ft*
 - [Zero-Covid leaves China’s hospitals ill-prepared for exit wave](da04f60e-e898-4186-b675-a2f2412e099b.md) · *ft*
 - [Ministers accused of wasting taxpayers’ money on UK property estate](4d30a982-0626-48d7-9a2f-c5d9d48a8239.md) · *ft*
+- [US House committee votes to release Donald Trump’s tax records](bafd577e-43ac-4690-8b53-3dc8e8751a26.md) · *ft*
 - [Letter: A Russian’s personal view of the sanctions regime](a17a7172-74c9-4b1d-8efd-9e937fdde36a.md) · *ft*
+- [Letter: A generous offer of Covid drugs can reset China ties](15183fa4-04d3-4728-966d-3c15ad9dc0f3.md) · *ft*
 - [US targets China’s potential chip stars with new restrictions](0693edbb-d3d5-4e15-9c33-08f82e6460bc.md) · *technology*
 - [Peru advances plan to move up elections to allay political crisis](1886ddf6-49b7-4a2a-8a0c-d535838d24fa.md) · *ft*
 - [2023 destined to be hotter than 2022 says Met Office](b4efcf42-d52c-4adb-b302-0a32291b4074.md) · *ft*
 - [Letter: Not much has changed in 50 years on the railways](c97bd24d-ef3b-48f2-b514-112107518dc6.md) · *ft*
 - [Letter: In Oslo, some migrants are better treated than others](155e3179-a648-461c-a63b-7f77251a9d8f.md) · *ft*
 - [Letter: Healthcare must embrace gene therapy to catch up with science](37fc033b-62cf-4cd2-8bd1-8c6e082584f0.md) · *ft*
+- [UK military morale hit as ministers increasingly turn to army to fill civilian roles](2794133a-a3fc-4656-afd8-619901091d33.md) · *ft*
 - [The long, long reach of the UK’s national security laws](f3c4c25d-bbf9-422a-b0aa-97070b0b0c88.md) · *ft*
 - [12 extraordinary interiors we loved this year](65214dfe-9f01-4100-9c88-ccc3e8cf5b98.md) · *ft*
 - [Bank of Japan stuns markets](2e369f3d-f0ba-46e9-882a-2acb134c230f.md) · *ft*
 - [State Street’s departing fund chief warns about consolidation trend](18d37c4f-0e7f-4d84-945b-4ed2efa1e70f.md) · *markets*
+- [US Congress prepares to push through $1.7tn spending bill](29bb08c5-dff9-4590-8cdb-00386fad9c91.md) · *ft*
 - [EU energy regulator casts doubt on bloc’s ‘untested’ new gas price cap](7b6a9450-c121-4860-aff9-1e80b5372d00.md) · *markets*
 - [FTX clients to vie for priority payouts in US bankruptcy case](a87860bf-a8bf-4669-a152-de465c83a19c.md) · *markets*
 - [Art Gallery of New South Wales’s new building is a Sydney landmark](1e4518a1-a10c-4d12-8d7a-5da73d0f5062.md) · *ft*
@@ -37,6 +43,7 @@
 - [Bank of Japan stuns markets](1ab1652a-ae72-4a18-8ee0-aca3f307fc2a.md) · *ft*
 - [UK public sector borrowing hits record November high](a6bf7893-30a1-48aa-8772-58be1495bdc0.md) · *ft*
 - [Further reading](f4c460a3-1bdf-41cd-b496-2e132c6d9314.md) · *alphaville*
+- [Nike boosts global sportswear sector with upbeat forecast](5bd98ddd-d141-403d-99f3-9eaeda5817d4.md) · *ft*
 - [History suggests Rishi Sunak will be defeated over NHS strikes](552116b4-0ecd-47d3-8012-4e3776f70e93.md) · *ft*
 - [Global stocks rise as markets digest Bank of Japan policy change](6b54f9a2-0f8f-4f25-892c-b9ee81cf5773.md) · *markets* (equities)
 - [Return of the quant](747911fc-1d60-423f-a685-725c36d0e774.md) · *alphaville* (markets)
@@ -48,18 +55,25 @@
 - [The meaning of Ron DeSantis](068faf68-55b7-4a5c-a144-12503fe34e02.md) · *ft*
 - [US bitcoin miner Core Scientific files for bankruptcy](61a25fc6-75d9-4299-a524-548146caa1ff.md) · *markets*
 - [Elon Musk blames cost cuts at Twitter on ‘$3bn negative cash flow’](3ec97c05-eaea-4c7f-bdf4-50547fff3c19.md) · *technology*
+- [Japanese bonds sustain fresh blow in test of central bank’s low-rate resolve](24d725ac-d143-4605-abe6-80ce73c4b3e6.md) · *markets*
 - [China’s fiscal deficit hits record as Covid and property slump take toll](a1ed0fa4-bd8b-4c3f-9a54-b386d4fe0e14.md) · *ft*
+- [HSBC’s oil-rig shaped financing hole](4f4032f4-5e0e-4952-a6b3-070a888fbe3e.md) · *markets*
 - [Whitney Houston costume designer: ‘She wore really awesome streetwear’](dc08c6e7-1417-4801-a72b-78a5ef384b03.md) · *ft*
 - [Space: the final frontier of TV misanthropy](a2bdf3b2-9488-4f65-a007-d788f35e1a61.md) · *ft*
 - [South Korea’s Mirae builds up in European ETF industry](c3c4243a-61e4-4d81-a2a7-4cc1e2ae2698.md) · *markets*
 - [Other democracies should beware taking pleasure in the UK’s travails](ed0ed53b-d5eb-4407-a828-93d9d1d82147.md) · *ft*
+- [Guardian hit by suspected ransomware attack](b583795e-1ee6-44f7-bcdc-9c1aa038a500.md) · *technology*
 - [How expensive is Christmas this year?](00ac23c4-965f-46b4-a168-f5939d9a7daf.md) · *ft*
+- [Messi and his squad’s victory cannot dispel Argentina’s travails](1f355e46-2ea4-42ff-8478-7c91544a0630.md) · *ft*
 - [Exam cheating at audit firms uncovered by UK accounting regulator](4c49d3f4-c17e-449f-a8d8-0e799540053c.md) · *ft*
+- [The yen is the least of corporate Japan’s worries](87364b9a-7e6a-4648-9225-e71523d1aa98.md) · *ft*
 - [The Lex Newsletter: watchdogs will intensify attack on Wall Street in 2023](4d1f7db7-37f3-4465-afc7-c88a44a47cab.md) · *markets* (lex, technology)
 - [Elon Musk/Twitter: messy finances raise prospect of bankruptcy](59649af9-2538-4121-af3c-f35b337522c4.md) · *lex* (technology)
 - [Chief witness in Wirecard trial denies deleting data before talking to police](af0f20a7-8a57-4516-9d2e-46b9af6c88e5.md) · *ft*
 - [He is one of Russia’s most esteemed musicians. Why he left](5ec2c45b-d048-480e-b10b-de822d97ca8c.md) · *gillian-tett*
 - [Military briefing: What difference will US Patriots make to Ukraine’s defence?](051ac9dd-346e-43ff-83fc-e3921defb253.md) · *ft*
+- [Uniper bailout: Germany pays the price of parting from Putin](8f064d07-f690-45a2-a5e8-f5085e89280a.md) · *lex*
+- [Russia’s resources for Ukraine war are unlimited despite ‘issues’, says Vladimir Putin](26fd0fc1-6ffe-49c3-aba2-97063222334d.md) · *ft*
 - [Boxes of delight](069ea0c3-2384-4ced-a601-9d0269997530.md) · *ft*
 - [Brussels to question ex-commissioner over Qatar scandal](23f27ce6-b12e-4426-aea7-36c1b58cee76.md) · *ft*
 - [Why managers should encourage ‘career cushioning’](6186b7e8-259b-4fa3-9190-5541e4be9964.md) · *ft*
@@ -71,12 +85,20 @@
 - [Invasion, inflation and stagnation: 2022 in review](20cb0811-ec1a-4e3b-b411-1f1630d63663.md) · *martin-wolf*
 - [UK acted unlawfully over post-Brexit EU settlement scheme, court rules](c38e9a7e-df92-45d1-9bde-9520272b8291.md) · *ft*
 - [Nike: inventory pile remains tough obstacle](6509c854-37f1-43e1-983c-0d07e1555345.md) · *lex*
+- [Volodymyr Zelenskyy caps US trip with plea to Congress](649a2fe5-aedf-44c9-9e5d-6a573a6ea3e6.md) · *ft*
 - [Warning of UK Christmas airport disruption as strikes escalate](33410c25-dc57-4df5-af55-60adef5a27fe.md) · *ft*
 - [3M: industrial titan is defined by its mounting legacy liabilities](48199474-054e-43e3-967a-3074723e2c35.md) · *lex*
+- [UK accelerates work on alternative to EU research programme](fbf71ef1-9b57-42bb-8771-61d50532bb0c.md) · *ft*
+- [Cathie Wood’s Ark sheds almost $50bn in assets since 2021 peak](be321ad8-295e-4e29-9760-6a150ee4d3e0.md) · *markets* (equities)
+- [UK businesses struggle to trade with EU two years after Brexit deal](9d170855-ed29-49a5-8457-12e093c1dce2.md) · *ft*
 - [Correction: UN COP15 biodiversity summit](f7e2e1ba-8dcd-4522-82db-832671a03d22.md) · *ft*
+- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](007404f8-91a5-4cbf-8daa-cdba31417b09.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](12c8ef0e-a7c0-49e0-9045-dfd1cd7b6b2e.md) · *ft*
+- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](1ee8ed7e-f72c-470e-af81-72c207af3dfb.md) · *ft*
+- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](295123f2-f46c-4c44-91a2-c3387a644a2e.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](3de4d2c5-047e-4379-b56a-38ea73cbd955.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](4063b3e3-a50a-460a-9833-1b9a2800c1e7.md) · *ft*
+- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](532f0f80-554b-4eb8-b59a-3ce47227d517.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](5805dff3-4466-48cf-9f80-b33ed5991a32.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](5e263aa3-db43-432d-aa76-7472dea09521.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](66cd21aa-0feb-4f5b-8755-fcd7e5e2d7c2.md) · *ft*
@@ -84,11 +106,17 @@
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](6c401562-890b-45fe-980f-a9053ae96ee9.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](848d2a00-454c-4e19-a081-fc8fd8e2f666.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](84d83415-0944-4606-a714-c6487ea649cd.md) · *ft*
+- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](8c5e62b2-dc54-43c3-842e-7d6954a33c9a.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](8f3a9d10-09a4-48ac-abcb-622b4cb16850.md) · *ft*
+- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](95685512-0514-4749-bfb7-21cc96c4e8e5.md) · *ft*
+- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](968e7018-0dc0-497f-9da5-971d149216a1.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](9b099cb7-80ed-482c-9012-784857bfb216.md) · *ft*
+- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](aed4e83a-dfc5-4688-a95d-48ac0231712b.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](bee24337-feb4-47ce-9dfe-fd378b8b7b43.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](c02e7949-5309-415e-9989-3ec12c6fbc6b.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](cf43f6d6-ebdb-4cfd-afea-9de38e1efdbe.md) · *ft*
+- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](cf8ad975-7771-4d3c-a0be-3ca163f6abd2.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](db1f2206-4332-4ff9-abbe-694e64a0e978.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](e37eb3a0-b867-4648-9aab-f89e34556be2.md) · *ft*
+- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](ee4ddb46-c00f-486a-9fda-015094d237a5.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](f0aa4e6e-946b-49db-8c74-21cbc10205a4.md) · *ft*

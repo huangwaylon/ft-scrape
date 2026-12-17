@@ -1,21 +1,74 @@
 # 2023-01-16
 
-17 articles · [January 2023](../README.md)
+70 articles · [January 2023](../README.md)
 
+- [FT Crossword: Number 17,306](c196aef3-9da7-4488-acfd-d25766e142ae.md) · *ft*
+- [Taiwan presidential contender sparks US concerns over China tensions](073c1abc-b230-48df-986e-42002b817e6a.md) · *ft*
+- [Hong Kong’s financial hub is at a crossroads](77b7e834-8780-4be0-9e8a-ad9961b7be5f.md) · *ft*
+- [Letter: Austrians face a dilemma familiar to US Republicans](04a1de31-3953-47d8-9afd-9a73f74de0ab.md) · *ft*
+- [Letter: At least the incoming FCA chair looks like a good bet](ae240e93-c6ff-4e6c-a39b-d0e765ec3bd2.md) · *ft*
+- [China’s fourth-quarter and full-year GDP: five things to watch](6f846156-5c78-4655-81dd-55e2100680de.md) · *ft*
+- [Letter: Why hypothecating tax revenues for the NHS made no sense](fc020018-a616-40b5-9488-f468575ae983.md) · *ft*
+- [Teaching award: a toolkit for change](91f6cda6-55cb-4bce-8dac-7476343dea5e.md) · *ft*
+- [Nurturing a better world through business education](f5dd2dca-7cd5-4992-a149-e46dbc3cc73a.md) · *ft*
 - [What difference does it make? The art of quantifying research impact](1c6cd228-f0c5-4011-9fec-84a224c1c099.md) · *markets*
+- [Academic research award: tipping point for action](679f19bd-92eb-475c-9eb2-7dbc9b82846e.md) · *ft*
+- [Buy now, pay later demand soars among all age groups in the UK](524a7e1e-4ff0-48d6-b9b1-973a9dd4e8d9.md) · *ft*
+- [Bayer shifts pharma focus away from ‘innovation unfriendly’ Europe](f2f7ee6f-0d81-419a-b8e8-da2d3919cf47.md) · *ft*
+- [CEOs beware: cost-cutting isn’t the same as growth](4524bfc3-7ec8-4f33-aec4-6f27a5dd6688.md) · *markets*
+- [Russia’s energy weapon fails to fire as required](ea48a356-9e8d-4dfe-b3f1-10ee5b7fd9a4.md) · *markets*
+- [The Man In The Gray Flannel Suit lives on](6e0254c3-84e4-4914-ba09-94c41fcf2f49.md) · *ft*
 - [Ebrahim Raisi avoids blame as Iran’s pro-democracy forces direct anger elsewhere](665a501e-6c5c-489a-9505-9758a294b9ba.md) · *ft*
+- [The FT heads to Davos](9a2cb789-2e74-4285-88ee-605f1d701d76.md) · *ft*
+- [The US and the Holocaust, BBC4 review — harrowing account of national shame](aee1c724-5e81-4440-9547-3e1c74283690.md) · *ft*
 - [What the end of the US shale revolution would mean for the world](60747b3b-e6ea-47c0-938d-af515816d0f1.md) · *markets*
 - [Asset Management: BlackRock sends a shiver through the funds industry](377b6094-4880-4897-bd7c-18049449e95b.md) · *markets*
 - [Further reading](2b58d959-f2f6-47df-847f-d813df56630d.md) · *alphaville*
+- [Didi resumes new customer sign-ups as China eases tech crackdown](ed76d578-4b73-45af-bf32-bc48029493d9.md) · *technology*
+- [Hydrogen equipment maker ITM Power issues third profit warning in 8 months](275e0814-113b-4eff-b3d8-473a7ba21ba9.md) · *ft*
 - [Giorgio Morandi, Estorick Collection review — still lifes unfold unreal universes](1253ee11-0537-4f8b-a556-797e738fb438.md) · *ft*
+- [Janet Yellen to visit African countries as US steps up overtures to continent](23d66a41-e9ed-44d0-967f-279fee36dba7.md) · *ft*
+- [Across the Andes on Explora’s new off-road adventure](9822c153-60da-468b-ba50-2651d3486940.md) · *ft*
 - [Trust hangs in the balance as Davos 2023 kicks off](1efdd75b-27a1-4b5a-8b40-00c9384ac0df.md) · *markets* (gillian-tett)
 - [Crypto loans: Winklevoss product exemplified unregulated risks](36b9c735-faf8-47b9-858f-1cd5378b2636.md) · *markets* (lex)
 - [Tiger Global’s hot potato trade](36edfc1e-be4f-43ed-a2e5-0b86e69f5985.md) · *alphaville*
 - [ForFarmers/Boparan: birds of a feather scare rivals together](7de42181-f68d-4bd2-9f84-11a67c4ca51b.md) · *markets* (lex)
+- [Lina Khan’s new line in the sand](73ebe2d3-cfc1-4196-81d8-6a06c98ce1c6.md) · *ft*
+- [Those tokens are up to something](50e19e04-2de5-473d-8681-8d867c1f431d.md) · *alphaville* (markets)
 - [Hyperactive abroad, Emmanuel Macron is struggling at home](47d060bd-7782-48b6-86ef-47bc9da9520f.md) · *ft*
 - [Boards behaving badly should watch out](18fc93dc-93ad-44c7-b503-8ecc562905c5.md) · *markets*
+- [Scientists unveil laser beam to deflect lightning strikes](ca60f7b4-82d0-4ffb-ba7f-c6780758b56c.md) · *ft*
+- [Big Four accountants in Spain probed over long hours](01004a13-6f7e-44da-9823-3851af6d76fe.md) · *ft*
+- [In praise of book clubs — and how to do them well](919a7e33-f646-437a-9b8c-16a021c3a1bb.md) · *ft*
+- [Fortnum & Mason back in profit as customers return to stores](1214d8fe-0105-464a-abae-f1c48f3185ef.md) · *ft*
+- [There is no path to lasting Russian victory](42367891-bde7-4770-95f4-460d0762215b.md) · *ft*
+- [European investigators arrive in Beirut for corruption probe](ec15f700-f984-4d75-b52d-ede571f2330f.md) · *ft*
+- [Central banks have varying roles in climate change](30da304d-5a82-439c-b767-3ed6dec6f8c0.md) · *markets* (ft-view)
+- [UK retailers buoyant despite cost of living crisis](480d37ed-5d9b-41c0-a1fc-875ac1be4944.md) · *ft*
+- [UK government’s anti-strike bill trashes civil liberties, says Labour](b4440533-9a0b-4693-bf86-8ec960cf4bf4.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](0583b21e-32f3-4891-ab9d-fbfbcc89c3f5.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](0defe034-d23c-4ecb-96bc-dd8949711f60.md) · *ft*
 - [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](259a7e8b-75a6-405a-9985-e29c54ecaffd.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](28d8b07c-acb2-4d11-bdd6-8ce657a60025.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](2c99c70c-d764-4236-a2bd-519e77035e83.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](2ca8b62a-5fcc-4000-823c-0be028df5e4f.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](31d3e6ee-5e76-4c28-be80-5f9f2bc20030.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](4767eeed-763e-41f4-8d4a-97760f40ead4.md) · *ft*
 - [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](500a76fb-d83c-4566-8a1b-5c2c3c755057.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](60663403-291d-482a-bf38-958854cb5144.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](6d41c69a-d6a8-4b0c-9938-d536dc4f4532.md) · *ft*
 - [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](739b59b0-077d-4d15-a9aa-75591802d510.md) · *ft*
 - [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](90cc0393-c191-4b81-b0af-94e39a540b26.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](91068017-722a-40bb-8be5-fb4fa81f999e.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](99e7a505-9f3b-4370-9f2b-de30d95b623f.md) · *ft*
 - [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](a7a4d9c0-9620-4407-9043-e0e9694b271a.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](c66a10a6-f7c7-4a3f-bd3e-4273e1f26572.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](c949f686-1e6f-4577-aba6-4c7ef984d410.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](d51b81b5-2e61-4015-b7ef-0a9c009be50f.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](daaea109-9af9-4c81-838f-c75128715e37.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](db4205be-8b53-446d-b470-070ac28eaef5.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](df211bd0-89ce-4c41-814c-98be1e169fbf.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](f1840299-1768-4167-a3c1-f7205a02a7f9.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](f732bd11-6ad1-4f50-aea2-376f69f20fe1.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](f86f6f90-d6db-49e6-a860-4dbba1bc8e08.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](fe40862f-01fb-420f-a359-22470e94e75b.md) · *ft*

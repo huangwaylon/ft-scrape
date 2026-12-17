@@ -1,6 +1,6 @@
 # 2022-12-01
 
-153 articles · [December 2022](../README.md)
+163 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,266](d10a94c9-c783-47e2-b2b5-aa8b94928a6c.md) · *ft*
 - [Letter: Don’t deny us the pleasure of pointing out your errors](03b2467b-0475-4d8e-a02a-0f441b8c3b89.md) · *ft*
@@ -11,6 +11,7 @@
 - [Sam Bankman-Fried says he ‘never tried to commit fraud’ at FTX](2abfb546-cd8f-4945-89f8-218607ac2768.md) · *markets*
 - [Government launches home insulation grant scheme](ab5aea54-86b8-4351-9a69-980361ec195b.md) · *ft*
 - [Trump tax returns made accessible to Democratic-led panel after legal row](a7ceaa47-a7c9-4225-b1bd-ee78411045a7.md) · *ft*
+- [Elon Musk appears to reconcile with Apple after Twitter tirade](d691b35e-04e2-45eb-a3f0-1a69ea50cd40.md) · *technology*
 - [Emmanuel Macron says US climate law risks ‘fragmenting the west’](a1a03af2-831a-433c-8984-b99c84018a13.md) · *ft*
 - [Chinese students and young workers look to Hong Kong for a better future](821fe8c9-a1d5-45b3-af57-2cc9726fdc79.md) · *ft*
 - [Narendra Modi trots out nationalist rhetoric ahead of high-stakes Gujarat election](99e82662-06ba-4b15-bc36-8aa6f8c54ef7.md) · *ft*
@@ -19,12 +20,14 @@
 - [Student housing is the bubble that won’t burst](2001e357-067d-4ad3-a32e-0d451ffaa0eb.md) · *markets*
 - [By teaching our children why water beats soda, we all benefit](1d02101d-e27c-4531-9440-160e23f2b98a.md) · *ft*
 - [Our man in Brussels goes to business school](8619167e-42a0-4cc4-88d6-559d5151cce6.md) · *ft*
+- [At home with graffiti legend Mr A](e1461cea-6b8b-4200-b92f-cf95fa742e97.md) · *ft*
 - [Jody Williams and Rita Sodi focus on foodie gifts — ‘because that’s where our head is at’](a6e2e168-b7c0-4d7b-b26a-4a496f7a08a8.md) · *ft*
 - [Influence Empire — can Tencent negotiate China’s shifting political winds?](880cc1ea-febd-45f1-a982-16fc0c22e8be.md) · *technology*
 - [Hillary Taymour gives practical gifts with a sustainable focus](72846a13-49c1-41e6-8429-9782448d3f68.md) · *ft*
 - [Tata Harper adores cashmere at Christmas — and big social gatherings](d222a9e4-673b-4076-9ab1-a69779281471.md) · *ft*
 - [Emerging market stocks and bonds stage powerful rebound rally](a81fb8d6-3aae-4206-ab6f-81fd07fd6b01.md) · *markets* (equities)
 - [Der fliegende Holländer, Komische Oper — Wagner meets Pirates of the Caribbean](3db8e564-422d-4087-9b64-e276dc4bdff7.md) · *ft*
+- [Steven Bartlett: ‘Nice guys don’t actually finish last’](c1744190-4b24-4c94-90a2-c310d219a048.md) · *ft*
 - [Buoyant mood and million-dollar sales at Art Basel Miami Beach](02fc35fa-d88f-4c00-9e3e-1aadc66ec99d.md) · *ft*
 - [Investors need a different playbook for 2023](725a23b8-eeab-4b96-a53e-2fede690d18d.md) · *markets* (equities)
 - [Mexico bill threatens independence of electoral oversight, warns official](dd2454a9-67fa-4ff2-bf4d-09ab72863881.md) · *ft*
@@ -45,9 +48,11 @@
 - [Festive investment trust bargains for all the family](a1f8e41e-483a-491b-abeb-aa95a2925bbe.md) · *markets*
 - [Lukoil resumes talks with US buyout group to sell Italian refinery](30a358b3-54f4-419e-ba5b-d41123464469.md) · *markets*
 - [Asos loosens performance targets for annual executive bonus](272be16f-5c5b-4862-80ee-de63fcbb4fff.md) · *ft*
+- [World Cup briefing: Socceroos bounce into next round after shock win](d442ff81-1438-4804-9b4a-9d0995b9ba4b.md) · *ft*
 - [Holiday gift guide 2022](1f5ed13d-a38e-4602-af42-24b59a0fcf27.md) · *ft*
 - [China protests test the limits of Xi Jinping’s authority](2caa99dd-462c-45bc-be10-45a3ac8f7d5a.md) · *ft*
 - [The FT’s 25 most influential women of 2022](8428d275-a9ba-46e7-9c39-78b847c5cef7.md) · *gillian-tett*
+- [The green tech tussle where America has cash and Europe has rules](dfa92f90-543a-4e1b-bc6a-8dd9c01b0d37.md) · *ft*
 - [India’s plan to take on China as south Asia’s favourite lender](67abce3d-7313-4788-8649-abb9343a2ebc.md) · *ft*
 - [Fed hints at less aggressive rate increase](1a501e24-c5f2-4158-b3e0-f4e4f4992e0c.md) · *markets*
 - [China protests test the limits of Xi Jinping’s authority](9c58d693-f39c-460c-aa46-9b1c40d125a0.md) · *ft*
@@ -64,6 +69,7 @@
 - [European Council chief stresses ‘right to peaceful assembly’ in talks with Xi](e8054971-5060-405b-a6a8-e3ce65420245.md) · *ft*
 - [Ever more diverse country makes for a dynamic political divide](e77b921b-4872-472f-ae2f-27720fde3cf4.md) · *ft*
 - [China’s superapps and media mourn Jiang Zemin with black and white tribute](75f32283-cf68-4edb-a6a2-2a9cb0a61af6.md) · *ft*
+- [Ford invests £150mn in Liverpool plant in electric car parts expansion](9fbd7d3e-fba6-4855-870f-c3feedb24cdb.md) · *ft*
 - [Peel Hunt profits wiped out after equity market slump](1b6e0ff5-5a51-4cbd-a805-217f220eea65.md) · *markets* (equities)
 - [What energy crisis? European industry is showing its adaptability](e0525ee1-4053-4b4e-b579-e2fded8822b7.md) · *ft*
 - [The Great Wall (Of Indifference)](a3831ca5-1ae8-4751-b995-8f1fbf1224cc.md) · *alphaville* (markets, equities)
@@ -81,12 +87,14 @@
 - [Brexit: the next phase](af1c47b9-44d0-4b54-a7fb-6609f5e305f3.md) · *ft*
 - [Eurozone labour market defies gloom with biggest jobless fall for a year](b8ec02af-6337-48cb-aad1-42b57b13d879.md) · *ft*
 - [All those 2023 economics and markets outlooks, distilled](2f469f27-1daa-410b-8e83-7eb8ddb3abc6.md) · *alphaville*
+- [Next buys Joules out of administration for £34mn](ff294222-3838-4b43-93dd-4019f6b443f2.md) · *ft*
 - [UK regulator to investigate mobile and broadband price rises](b6bb3c67-f622-41f3-9f4a-f6781f3337ac.md) · *ft*
 - [Blackpink review — all-conquering K-pop girl group captivate London’s O2 Arena](cf4cb42b-3192-4d8a-b839-2cbc04316684.md) · *ft*
 - [Lynch/Oz film review — how the Wizard inspired the film-maker](4d9514f8-bd6c-496c-bcdb-0fcdb12e20e0.md) · *ft*
 - [Three Minutes: A Lengthening film review — moving memories of prewar Poland](37c821bd-88d8-4a61-8917-c6c92f0499e3.md) · *ft*
 - [The Dardenne brothers return to form with searing film Tori and Lokita](949c3ba1-0281-45d3-a1b5-763c261f6fa1.md) · *ft*
 - [White Noise review — Noah Baumbach adapts Don DeLillo’s unfilmable novel](0d2b9787-efb4-4fac-bc0f-0c7615eed4cc.md) · *ft*
+- [Denmark: central bank warns on rising loan losses](bdd6b929-d905-4d33-bcd7-1cd4f09c2f4e.md) · *lex*
 - [Hot property: five homes for sale in Brighton](0df7dbfc-213f-4210-af4f-6081f07f5a0e.md) · *ft*
 - [Blackstone limits withdrawals at $125bn property fund as investors rush to exit](e1ddc6f0-eb0a-4d52-8971-b1d9c2cb5c02.md) · *markets*
 - [UK inflation expectations have eased, business survey finds](70afbaf9-a665-45bc-a3fa-25c9ddaaf852.md) · *ft*
@@ -96,6 +104,8 @@
 - [Surrender: 40 Songs, One Story — Bono’s heartfelt but wordy memoir](7b2139ad-5032-40c2-8c1d-1492336497b4.md) · *ft*
 - [EU looks to exclude banks and funds from sustainability rules](c196ce1a-59b8-4423-b48e-36943b8f0502.md) · *markets*
 - [Moron Risk Premium is canon, kind of](482fa9ee-105d-4a94-859e-9ba315589c0d.md) · *alphaville*
+- [Lloyds pension plan sold billions of assets during gilts crisis](c6408f41-c4ba-46b0-acb3-b7d2c43d48ef.md) · *markets*
+- [Musk’s experiment in chaos management at Twitter 2.0](e79218ca-95ef-4b4a-a38a-dca0feffb3cc.md) · *technology*
 - [‘We can’t take energy security for granted’: UK races to boost gas storage capacity](be46ebd6-2f23-4464-8e22-ab4666b1f7a0.md) · *markets*
 - [World Cup: Ghana-Uruguay grudge match shows attraction of the villain](5ae6f149-3ea3-4760-aea1-09bedde907bb.md) · *ft*
 - [Brussels seeks deal on $60 global price cap for Russian oil](5cf3f32b-7af1-4773-81ba-d2ecdd2849d1.md) · *markets*

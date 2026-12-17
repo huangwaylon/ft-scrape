@@ -1,6 +1,6 @@
 # 2022-12-23
 
-79 articles · [December 2022](../README.md)
+88 articles · [December 2022](../README.md)
 
 - [Letter: Central banks have just two key variables to watch](c8176e38-e71d-4079-bcdc-fc903298aa2b.md) · *ft*
 - [Letter: Promising an industrial strategy is the easy part](6c618a06-f54a-48ae-a75f-46690982488e.md) · *ft*
@@ -13,17 +13,22 @@
 - [Letter: Put Le Carré down, this FT report is more gripping](c2750397-c180-4cb6-afec-b6f7e9d957e1.md) · *ft*
 - [Letter: Financial services has an issue when it comes to diversity](b581f294-d30a-4312-bd19-88bde586b777.md) · *ft*
 - [UK braced for fresh series of strikes in new year](f5123b82-84a5-4af4-93e9-420803b8128f.md) · *ft*
+- [‘There will still be a global trade’: AP Møller-Maersk chief bows out after 40-year voyage](875fba0e-b877-4766-9473-24c86f00f06f.md) · *ft*
 - [Pipe or cable? Companies split on best way to transport European energy](d21e39ff-0ded-4efc-b723-b85edb416532.md) · *markets*
 - [January 6 committee declares Donald Trump ‘central cause’ of Capitol attack](1bbc60ed-20df-4e06-b436-8b8fe93da8c5.md) · *ft*
 - [Bankman-Fried’s $250mn bail](b3af5caa-a618-42f0-847f-5bf6cde37bc1.md) · *ft*
 - [Fear, misfortune and Kanye West: how Adidas lost its lustre](eec3746b-11de-476b-a609-1d135992ba47.md) · *ft*
 - [Big investors warm to bonds after historic 2022 sell-off boosts yields](974e805d-0163-40f7-8068-17473bed3af2.md) · *markets*
 - [Year in a word: Woman, Life, Freedom](af12eed9-782f-41dd-919d-24ca334c409d.md) · *ft*
+- [The year in fashion — controversies, acquisitions and new creative directions](5845e48a-019f-4029-a140-78f580199ed8.md) · *ft*
 - [Ukraine and Poland forge ‘special relationship’ as war brings neighbours closer](1ec29234-e210-4548-a6e0-9d3f5a960da5.md) · *ft*
 - [Meta and Alphabet lose dominance over US digital ads market](4ff64604-a421-422c-9239-0ca8e5133042.md) · *technology*
+- [Five financial new year resolutions for 2023](3c730328-40bd-4c8f-9194-f41f161ca803.md) · *ft*
 - [M&S and Waitrose fight it out for the shopping baskets of middle England](e11bc02e-970a-4736-8bc7-d26f9f75787b.md) · *ft*
 - [Amazon’s ‘The Rig’ shows how TV drama is waking up to the climate crisis](e9bd8276-a37c-4f26-ae92-23dabb868ba7.md) · *ft*
+- [Lucy Kellaway’s lessons on life from moving to the North East](55f6cd8f-a61b-425e-b3d8-069c6e8f37fb.md) · *ft*
 - [Investing in 2023: Equities still offer value in tough times](7ef7ce23-0ece-4235-bede-9c35eb1143ee.md) · *ft*
+- [I tried to buy a Rolex and fell into a grey market for luxe watches](a7cbc3b7-f3b3-445c-bf64-51cedd5e9a29.md) · *ft*
 - [An arms race on industrial policy is the last thing Europe needs](c609f8c6-9484-4c1f-945d-5dc5b208e615.md) · *ft*
 - [Britain’s winter of discontent is the inevitable result of austerity](b2154c20-c9d0-4209-9a47-95d114d31f2b.md) · *ft*
 - [‘We have no beds, we have no oxygen’: Covid overwhelms Beijing’s hospitals](18f5d2f4-8695-499c-be37-1d5eb8f81329.md) · *ft*
@@ -35,9 +40,11 @@
 - [Year in a word 2022](7df706a5-9172-45b3-a7eb-7a9255990d2a.md) · *ft*
 - [Cathay Pacific faces cabin crew industrial action over Christmas](85216a25-4859-43f8-9e3b-db0698c1b7fb.md) · *ft*
 - [Village of the Sun: First Light album review — electronica meets spiritual jazz](6c28bc4f-2a8f-4bb7-8542-f766beb4a428.md) · *ft*
+- [LPO captures MacMillan’s Christmas Oratorio in its full glory — album review](3d51fdf5-4d6f-4eff-aebe-43482e12ec45.md) · *ft*
 - [The new trend for bare-root plants](5fddce5d-42a6-4880-a075-c6173f7b8ca4.md) · *ft*
 - [US urges China to be transparent about growing Covid outbreak](e3239778-6df9-4103-85c1-9d8f1b8df844.md) · *ft*
 - [What I got wrong in 2022: The sequel](3d83b7df-c575-461d-a44d-faa99df0d775.md) · *ft*
+- [FTX US auditor Armanino defends work for failed crypto exchange](42087255-92ad-45b7-b5ad-3b8457e0c1f8.md) · *markets*
 - [‘Philosopher Kings’ by Brandon Taylor](a2ad9701-3903-4fa8-ad88-c0d91a647086.md) · *ft*
 - [Three Xiaomi executives to step down as smartphone demand weakens](7d3467a9-07d3-446a-880d-4bb326fb1b37.md) · *technology*
 - [Wall Street inches higher on back of economic data as holiday looms](42bd1b1e-4653-4664-b2aa-7186f08cb0f8.md) · *markets* (equities)
@@ -49,6 +56,7 @@
 - [FT Weekend Quiz solutions](ef6cf340-49c7-43d0-980d-c77cfe45287c.md) · *ft*
 - [FT Weekend Quiz: Ernst Blofeld, Dr Edward Fitzgerald and Suzanne Collins](919bbad3-9626-4e56-92d5-cd5002e8ff24.md) · *ft*
 - [FT Weekend Magazine Crossword Number 620](1d42d2cd-1fe7-46cc-8378-11adaf3944e2.md) · *ft*
+- [Meta agrees to pay $725mn to settle Cambridge Analytica case](52cebe72-1894-4679-ac51-47d48171f6f6.md) · *technology*
 - [The FT Weekend quiz of the year](7c81377f-8d32-45e6-afbc-841170e05e43.md) · *ft*
 - [Ukraine’s Olena Zelenska: ‘We need to use every opportunity to be heard’](010bae4d-1af7-4c4a-80b1-67e48905addb.md) · *ft*
 - [The Alphaville seasonal placeholder](6bb0bb71-515b-489c-b370-eb3d356d8173.md) · *alphaville*
@@ -66,6 +74,7 @@
 - [NFL/streaming: YouTube wants to be the only thing you watch](f5437d18-58d2-4ef2-a780-cb30167ea075.md) · *lex* (technology)
 - [Treason, Netflix review — the spy who should have stayed out in the cold](10740681-57af-423b-a29a-4e9c70166044.md) · *ft*
 - [England men’s cricketers deliver miracle end to year full of weirdness](775eb1d4-6301-49d3-8c5c-a4661d2acd36.md) · *ft*
+- [Gunman kills three in attack on Kurdish centre in Paris](4124c6ca-b8ee-4cd4-8f0b-11f49b5d685c.md) · *ft*
 - [Drinks groups seek government intervention as glass recycling bills spiral](73239526-3815-4abe-9417-542bcaa244e0.md) · *ft*
 - [James Cameron, the sea-loving director with an eye for detail](0c727808-8400-456e-9a30-5b28d1b616ac.md) · *ft*
 - [Coronavirus infections rise in England for fourth week](e091594b-548b-48be-81d3-6c3c49341d94.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-12-13
 
-123 articles · [December 2022](../README.md)
+150 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,276](6b4ba986-9ac0-4d49-918a-2a0315477c07.md) · *ft*
 - [100,000 newborn babies set to have their DNA fully decoded](4792c3b1-c57c-49d5-a027-03bcfe65220e.md) · *ft*
@@ -12,12 +12,18 @@
 - [Letter: 2016 and All That](9a34242c-2020-4f06-9422-64cca5b925e1.md) · *ft*
 - [Letter: Covid lesson for China is you pay now or pay later](dc224a38-1ba5-4d00-a1e5-76c54d052c97.md) · *ft*
 - [Letter: AI tools like ChatGPT turn the information world on its head](5cf52a00-1a5f-4c2e-b626-7d4caee5c176.md) · *ft*
+- [China hits back at US chip sanctions with WTO dispute](4eaedee4-5267-4e3a-b9da-5d2bb6f356ee.md) · *technology*
 - [China sought reopening advice from Hong Kong before zero-Covid protests](f08ae17b-bb04-45d8-8437-1c21a3b47a21.md) · *ft*
 - [Amazon delays graduate hiring as part of cost-cutting efforts](18cb9a29-4366-46f8-898b-afe18f612c0f.md) · *technology*
+- [Twitter disbands safety council in wake of member resignations](dc0ef014-d375-49bf-ab82-bef3af601b4b.md) · *technology*
 - [Energy crisis threatens reversal of French market reforms](73b2635c-500b-4f67-a13f-ddf20bcf8221.md) · *ft*
+- [Single-use plastic cutlery and plates face ban in England](2eebc4ee-4577-4f75-9fe7-1221446c5a47.md) · *ft*
 - [The dreaded ‘dunkelflaute’ is no reason to slow UK’s energy push](93d61f33-b1f9-4791-a9f8-37d826bd68af.md) · *ft*
+- [How to get party-ready skin in an instant](9b427024-9e62-4072-9952-8ce4edd656bb.md) · *ft*
+- [The crypto winter: will my investments ever recover?](cd48a2fd-ccc1-4a51-a1a4-59e90d5ee2c6.md) · *ft*
 - [Sam Bankman-Fried arrested in Bahamas](97715426-f7a8-4609-81d2-7654f527d408.md) · *ft*
 - [European wind turbine manufacturers face tough 2023](24367f1e-db33-4eda-8f72-d668be4bb000.md) · *ft*
+- [JPMorgan to give $1.7bn in active ETFs a passive makeover](4231ba07-8bcb-41b7-9ed2-5f398d0bbfd5.md) · *markets*
 - [Widow challenges pension contributions clawback](509472a3-9831-423b-b7ba-2b6591f9d647.md) · *ft*
 - [Farewell to Fenwick’s New Bond Street flagship](09372505-89c9-4e66-811c-f5f430868bdf.md) · *ft*
 - [US consumer price inflation eased more than expected in November](d03d6abe-b305-4e45-b528-01f93671b4be.md) · *ft*
@@ -26,18 +32,24 @@
 - [Six days of travel disruption start in the UK](5ff59daf-5640-4670-8a2d-e5303a5899d5.md) · *ft*
 - [Absence abroad by Liberia president George Weah attracts criticism](a1fdd68f-0307-4f3d-a8f0-98d829cb2c4e.md) · *ft*
 - [The global microchip race: Europe’s bid to catch up](b31e27fd-0781-4ffd-bb69-9af985abff41.md) · *technology*
+- [‘Just another cheque’: Saudi National Bank’s move into Credit Suisse](53380353-4c4b-4179-a7d5-ad3de07dcaac.md) · *ft*
+- [Ukraine war leaves Germany’s ruling coalition in ‘permanent crisis mode’](3e916827-b044-4ef1-a1ef-dc596800db59.md) · *ft*
+- [Letter: Here are three ways a UK government can raise tax](4da7c828-11cd-49c8-9643-4647822561c0.md) · *ft*
+- [Military briefing: escalating air war depletes Ukraine’s weapons stockpile](fbd6dc6e-4a41-4bfa-977b-8c3ef4482dcc.md) · *ft*
 - [Dealmakers go holiday shopping](6738e44a-bc25-4643-93d4-7d4086ce038f.md) · *ft*
 - [Ask not for whom the bell tolls, Kanye — it tolls for Ye](6afc875f-424d-4f7b-a201-f6b6aee50eee.md) · *ft*
 - [Global economy enters new phase as pace of interest rate rises slows](ac621c8b-74b5-441f-a7f5-b733687210ac.md) · *ft*
 - [Lars Windhorst offered La Perla role to H2O chief’s wife](c755099b-413c-4eb5-acb5-dfaa22e8f9ef.md) · *markets*
 - [Checkout.com slashes internal valuation to $11bn](5cd75473-4e18-45d6-9edb-8abc0c09f735.md) · *markets* (technology)
 - [Is becoming a ‘prompt engineer’ the way to save your job from AI?](0deda1e7-4fbf-46bc-8eee-c2049d783259.md) · *technology*
+- [Brokers braced for big overhaul of US stock trading rules](66bb47cb-ab02-4764-90da-6cbc05c53672.md) · *markets* (equities)
 - [Desperate online sellers feel the pain of closing the deal](3c99443c-72eb-47fb-993e-3e4e948f8f0f.md) · *ft*
 - [Letter: Look, Kane’s Comet!](d4b0b150-db19-4b9d-9c33-3da96d307d59.md) · *ft*
 - [Five splurgeworthy London spa treatments to gift this season](19c22587-c18f-483a-97f4-c766a3c99805.md) · *ft*
 - [Apollo defends push to retail investors amid Blackstone storm](2084e80d-8bac-4c3a-89d5-0c3eace67e32.md) · *markets*
 - [Sam Bankman-Fried arrested in Bahamas](81b9a61f-797a-45f2-8553-199a56fded50.md) · *ft*
 - [The crypto winter: will my investments ever recover?](92743ab8-71e5-4a26-b344-d85f4f8b9f76.md) · *ft*
+- [Hungary unblocks EU stalemate](2523dda2-c2f3-47ce-b754-e5b61bbf7571.md) · *ft*
 - [Pharma and funeral stocks rally as investors ride China’s Covid exit wave](6803ebd2-e185-4088-9ac7-21a24b4e4d0a.md) · *markets* (equities)
 - [UK private sector wage growth accelerates](2d05cfb9-a39e-4acc-afd2-bb5e8ef2ac46.md) · *ft*
 - [Further reading](bcaebb94-2308-4429-8e28-7f2e3a1b7136.md) · *alphaville*
@@ -50,14 +62,19 @@
 - [Canary Wharf plans tower block laboratory as office demand sinks](0c9dd8d0-6e4e-4411-8095-0dfa8b9dbce4.md) · *ft*
 - [Two Q&As on how to regulate crypto](ded77f60-25ec-408c-b2f9-745aba3622b6.md) · *alphaville* (markets)
 - [XX factor: meet the designers reclaiming the curve](b7db7365-9e94-411a-83fb-67c5b02999f2.md) · *ft*
+- [Bank of England warns Sunak over City deregulation drive](e61c4fe8-1daa-40ab-a75b-7e6085062ea8.md) · *markets*
 - [United orders 100 Boeing wide-body jets in boost for US plane maker](8db13d6b-c58a-49e7-9901-be3cbc270fcb.md) · *ft*
 - [Gold Fields chief steps down after Yamana takeover failure](73260f82-bd59-4e06-8fd7-45454501bed2.md) · *markets*
+- [SBF charged with “orchestrating a massive, years-long fraud”](a6f85410-83fe-4d97-8343-8496b54e6060.md) · *alphaville* (technology)
 - [Sam Bankman-Fried charged in one of ‘biggest financial frauds’ in US history](b62a2e86-ee61-4c4e-8ce3-418ae216d8a7.md) · *markets* (technology)
 - [Rarity of the German coup plot is a triumph of democracy](31bf15d5-ae09-4d78-b2a3-3e4e5c03ff94.md) · *ft*
 - [Men’s formalwear is becoming jazzier off the red carpet, too](a2273f83-13de-42cd-aab0-1221eee10fdf.md) · *ft*
 - [New handheld consoles are turning gamers into hardware agnostics](1b1b4249-bfcd-4d99-83ef-652f849efc68.md) · *technology*
+- [Moderna’s mRNA cancer vaccine shows promise in early trial](455ef4e3-b870-4baa-9b05-977329e24356.md) · *ft*
 - [Christian Marclay, Centre Pompidou review — how to remix modern life into engrossing art](c6d0e680-f53d-40b5-a72c-8a2a40e6b5eb.md) · *ft*
 - [Contract bridge: Identify and use all means to isolate threatening opponent](71e06bf3-653a-4645-ae1b-452b048a907f.md) · *ft*
+- [Russian fertiliser billionaire pushes for ammonia exports](c617b4a1-3750-47cc-b4e6-fa963b572f1b.md) · *ft*
+- [Staff shortages hitting education in England, says Ofsted](e7f6300c-1b8d-41c6-ab01-7debbb728cfe.md) · *ft*
 - [KPMG full-year revenues rise 8% to almost $35bn](bea69f5d-7105-411d-985f-378eab49333f.md) · *ft*
 - [Resist calls for new visa routes for migrant workers, advisory body urges UK](64f821eb-cf7f-4f58-92e5-7aadc3320046.md) · *ft*
 - [The White Lotus’s subversive game](803266e5-40c5-44d2-b493-c56fe872eb72.md) · *ft*
@@ -71,7 +88,9 @@
 - [Insurance dispute blocking oil tankers in Turkish waters resolved](dfe37d21-6462-43ae-8e3d-1263c0d82604.md) · *markets*
 - [And here’s SBF’s criminal indictment in full](b3d3da64-3560-4eda-ba99-991d0ecff794.md) · *alphaville*
 - [Defaults on US junk loans expected to climb as rate rises squeeze earnings](82d13161-f7b2-4dbc-acac-93c619a947c5.md) · *markets*
+- [EU plans world’s first carbon border tax despite trade dispute fears](51e6bd85-dbb2-4071-b635-8ab9bd2ab95b.md) · *ft*
 - [FTX’s predictable failings show the need for crypto regulation](0ea1eb28-7f70-4b50-a50b-bac3ea8151a4.md) · *markets*
+- [Gold Fields/mining M&A: right deal at wrong price points to gold rebound](953dd40e-aee7-4d77-89f6-3ec47a63035e.md) · *markets* (lex)
 - [A sea change is under way in markets](1590f756-dfeb-4a30-b5e3-2f404e54312a.md) · *markets* (equities)
 - [Diesel: EU ban on Russian imports will keep black stuff scarce](2e5e89c1-2b15-49a5-a0aa-197913af7365.md) · *markets* (lex)
 - [NS&I boosts premium bond prizes and raises rates](8898a2d1-ecd0-44c4-8392-e7a357cf6286.md) · *ft*
@@ -86,6 +105,7 @@
 - [Sam Bankman-Fried: fraud charges tarnish whole crypto sector](06442f3a-9b64-4dfe-a048-3479d69a2dd2.md) · *markets* (lex)
 - [A milestone for fusion power](b08a1524-b554-43f9-b428-6180cee5aea1.md) · *ft-view*
 - [Citadel founder Ken Griffin sues US tax agency over leak of records](cd3f5f82-e5ce-4e60-9859-10e599f9cedb.md) · *ft*
+- [Sunak toughens curbs on migrants coming to Britain in small boats](dc6a1f6c-5d59-4f13-b674-965518681d7b.md) · *ft*
 - [Qatar wooed EU lawmakers ahead of football World Cup](71ada9f4-3948-416a-9f74-47ff21bfa35c.md) · *ft*
 - [Binance suffers $1bn outflow in one day as crypto jitters spread](6a97f9ac-0a50-483f-91fd-89af973bcd79.md) · *markets*
 - [UK proposes ‘hydrogen ready’ boilers in homes from 2026](18a427c5-bfc2-4f78-8c10-5287e5127248.md) · *markets*
@@ -96,11 +116,18 @@
 - [FirstFT: One of the ‘biggest financial frauds’ in US history](bd5671a6-66f8-4c2d-9644-1580d4e6e79f.md) · *martin-wolf*
 - [Badenoch refuses to set deadline for India trade deal](6c37d90c-e826-4294-86ed-5997e0724790.md) · *ft*
 - [The best business books to read now](56a2f9ba-4800-4f09-8d69-850757fd71e5.md) · *ft*
+- [The best business books to read now](2a0a5b1b-eb15-4d59-86d0-da77846c94f3.md) · *ft*
+- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](02879483-47f4-4ced-8b0e-e88432144c97.md) · *ft*
+- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](08650a03-2a2f-4c8b-9709-6ee26275cd89.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](0e0162b4-9835-4c02-b4f6-d81509a35516.md) · *ft*
+- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](1619b495-317b-4225-8a0e-9184b5f90afe.md) · *ft*
+- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](186dfc99-0381-4716-8b0a-059bf9c65af0.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](24b0bc55-3b87-4ffc-8c5a-17b7116263f9.md) · *ft*
+- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](25b9fb04-1574-4286-b5a4-64acb51df1ba.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](2b2aeab5-c5e2-4a0b-bd44-955e7e49a616.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](327b778d-7fa8-4fa7-95e4-e6fba3866d86.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](32c16d7c-f7fd-4c3d-925d-432423700983.md) · *ft*
+- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](37392049-f523-40d8-9603-efdd76ca8eb3.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](38b86fb6-9ca3-49e8-a442-c4e9fb5c933f.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](472a2b00-2ef0-4fd5-b52f-fe25fd6d3200.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](4f890671-cc75-4ad7-99b3-7c8297a974d6.md) · *ft*

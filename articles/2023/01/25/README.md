@@ -1,0 +1,44 @@
+# 2023-01-25
+
+40 articles · [January 2023](../README.md)
+
+- [Ukraine seeks Leopard 2 tanks in face of German resistance](66edc833-b44e-4cbf-a450-1f6fa893a77c.md) · *ft*
+- [Kepco debt crisis exposes South Korean vulnerabilities](3533347c-cd50-4e42-bd15-e48173b003d7.md) · *ft*
+- [China’s palace politics: Xi Jinping loyalists compete for power](f1ddaaa1-7077-4e0a-bdc4-55205e4d2657.md) · *ft*
+- [Are we really making headway in holding corporate villains to account?](28a8a1bc-6bf9-44f6-868c-1aaeab823b82.md) · *markets* (technology)
+- [How do I frame my career break in interviews?](2241a770-0f52-4f68-bb93-c0b2b95cc1af.md) · *ft*
+- [West grapples with dilemma over Iran nuclear talks](99a1ab77-a44d-418d-b5fa-24d9746b5f27.md) · *ft*
+- [Passive US funds poised to overtake active, ISS says](bac54be7-55af-4a61-bbe6-5171d29fcb42.md) · *markets*
+- [Delaying tactics — an Amy Hwang cartoon](0cb9b7e8-7689-4858-b6cd-73f7fcec2073.md) · *ft*
+- [Crypto miners seek financial lifeline with intense battle for bitcoins](c328ec23-83d9-4751-b397-4e634f725781.md) · *markets*
+- [How a prestigious Wall Street law firm got caught up in FTX’s chaos](9d3345fb-cf19-4c4e-ac26-582dc0b6f741.md) · *markets*
+- [Australian battery company signals plan to bid for Britishvolt](48b29ff1-6cf7-4dce-a8db-b3d65af90f9d.md) · *ft*
+- [EasyJet forecasts return to profit as travel industry weathers economic downturn](cb72e67d-f7e7-4267-bfd9-555a006503fd.md) · *ft*
+- [Off-exchange traded funds](3fa3fea7-5c9a-4115-98eb-33521d43971e.md) · *alphaville* (markets, equities)
+- [Liz Truss to join Tory rightwing clamour for immediate tax cuts](21217971-a3c0-4d9a-946e-f6a5ee39d8b5.md) · *ft*
+- [Polymetal prepares to shift listing from London to Kazakhstan](98686967-d0a9-4a42-b2a7-2ea13d734f9d.md) · *ft*
+- [Careless conservatism is killing Sunak’s effort to save his party](26a61fa5-c0bc-42c8-9420-870bf71e209c.md) · *ft*
+- [Will Leopard 2 tanks actually boost Ukraine’s battlefield chances?](7a545cda-3dd8-408d-b676-0977d0b204db.md) · *ft*
+- [FCA launches insider dealing case against former Janus Henderson analyst](23bc8479-540a-41cb-bca4-a6465646d4ce.md) · *markets*
+- [Apollo and Marcelo Claure in talks over buyout of LatAm telecom Millicom](539c7594-33f3-4f1f-96ef-59295eb44cf3.md) · *markets*
+- [India raises $1bn from maiden green bond sale](381068de-9fe2-425a-a6ca-c59cd8acc522.md) · *markets*
+- [US CDs/T-bills: glowing up in an era of higher rates](ecbb0df1-31e9-41af-9a0f-73bf8c908b39.md) · *markets* (lex)
+- [Lael Brainard among contenders to be top White House economist](14f0545c-c79c-4c40-b6ff-902d8d8b3018.md) · *ft*
+- [New York Stock Exchange blames manual error for Tuesday trading glitch](76b63f3f-24f7-4c10-9bac-b1e20185f775.md) · *markets* (equities)
+- [What I learnt from talking to Google about chatbots](480ba8a0-8e04-404d-9dce-419e961aa9c1.md) · *gillian-tett* (technology)
+- [Schools should teach curiosity, not careerism](1c3c5f21-6826-46c8-997a-7c9a586fc6a2.md) · *ft*
+- [UK to make ‘failure to prevent fraud’ a criminal offence](b8dff949-b18b-4172-9370-362ff7ea687f.md) · *ft*
+- [Tesla shares jump after Elon Musk signals ‘potential’ for 2mn car sales this year](391d5450-fbd6-4a12-951e-61a376113014.md) · *ft*
+- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](1d319f92-6072-4dd2-8f87-ab8e9702e2dc.md) · *ft*
+- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](568c3c81-96d0-4dac-9f90-57d5a8f05cab.md) · *ft*
+- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](5df6dbe4-cff5-408c-8fc5-93fe897a4582.md) · *ft*
+- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](5e75375f-6375-4a23-9ae6-72df0a1bb16b.md) · *ft*
+- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](617372da-11bb-4008-acae-23278b6dcb09.md) · *ft*
+- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](6675765c-13cf-4363-9edb-b6081964314a.md) · *ft*
+- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](6c6b4060-2835-469e-b3c1-aa506a7aa198.md) · *ft*
+- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](8661b768-d8b9-4b5e-ae08-764cad7828cb.md) · *ft*
+- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](abf44607-1c1e-443a-9e9a-74e76ed898b2.md) · *ft*
+- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](bea5e9ed-5a3c-44d0-a49d-1666f323e33a.md) · *ft*
+- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](d43534a6-5676-40d5-a4ca-27ff06f8a1e8.md) · *ft*
+- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](dd0e0d27-df66-46fe-9305-8ad45f9877f5.md) · *ft*
+- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](e68d659e-42e8-4402-875b-5b4fd36bd597.md) · *ft*

@@ -1,8 +1,9 @@
 # 2022-12-30
 
-87 articles · [December 2022](../README.md)
+93 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,292](ff3431a5-df2a-46b1-94ff-f75214ca8c42.md) · *ft*
+- [Blair government explored plans to ‘break’ Opec to lower oil prices, papers reveal](d5986848-400b-4932-a556-3a502aeb6975.md) · *ft*
 - [Blair intervened in US-China spy plane dispute](b189e247-e72f-49fb-9804-044cc0c7db4a.md) · *ft*
 - [Blair argued Putin deserved a seat at the ‘top table’](9d0937c4-7e75-417e-8128-604ca2d7d3bc.md) · *ft*
 - [Covid and crackdowns muffle China’s live music scene](1a819bd2-bc85-4c50-aa93-1d2e25cd0879.md) · *ft*
@@ -30,6 +31,7 @@
 - [Republicans set to take House majority amid acrimony and scandal](17bcabce-aaa4-4245-b645-f39472fa61cd.md) · *ft*
 - [Wealth managers grapple with one of their worst years in a century](b9464ea6-6506-49a6-8ea9-42a36708554e.md) · *markets*
 - [China steps up Covid variant monitoring as countries impose entry curbs](e9d2c4ee-5f41-458f-9980-77a27f3bd093.md) · *ft*
+- [Concerto Italiano play boldly in Monteverdi: Seventh Book of Madrigals — album review](7193e2ed-0d7d-494d-946c-a6fde46de6ce.md) · *ft*
 - [Pentangle’s changing line-up captured on Through the Ages: 1984-1995 — album review](3ec44a9c-4504-424a-8bbc-9c0afbf8d560.md) · *ft*
 - [Myanmar sentences Aung San Suu Kyi to 7 years in final corruption convictions](6fc7f2e1-7882-474e-8768-b80162c0d3df.md) · *ft*
 - [Bank of Japan makes unscheduled bond purchases for third straight day](e6013acc-e17c-468f-a5b7-012f22525b24.md) · *markets*
@@ -37,9 +39,11 @@
 - [HTSI’s 12 top picks from a year in travel](2500af2d-7240-4644-b30f-0c3eb7e4bab1.md) · *ft*
 - [Lou Reed: Words & Music, May 1965 album review — an intriguing time capsule](93305e21-4436-4808-a39a-8f70986657dd.md) · *ft*
 - [UK house prices fall for longest period since financial crisis](44210928-8b62-486b-975d-1831e01b30d4.md) · *ft*
+- [UK fashion designer Vivienne Westwood dies aged 81](df927780-b9e2-4690-af7a-a64142c50093.md) · *ft*
 - [Huawei declares it is ‘business as usual’ despite US curbs](f449eeed-b415-45bc-ac83-2c1aa3868ce8.md) · *technology*
 - [Stock and bond markets shed more than $30tn in ‘brutal’ 2022](87ed8ea6-4913-4452-9135-498040ad338f.md) · *markets* (equities)
 - [A new era: the end of cheap money](6d312b6c-9f74-4816-ad7e-7e797c5e0f6b.md) · *markets* (ft-view)
+- [Avalon — Nell Zink’s sly, subversive boy-meets-girl story](f2e45268-d5ca-4189-a81f-432f7529760a.md) · *ft*
 - [Lessons from Vienna: a housing success story 100 years in the making](05719602-89c6-4bbc-9bbe-5842fd0c3693.md) · *ft*
 - [CEO resolutions: ways for GSK’s Walmsley to warm up investors](0b806af5-3fd9-456b-8f68-a8385bd5b662.md) · *lex*
 - [Year in a word: Dobbs](39de7fd9-3aee-43e6-9a13-e28da6f679b8.md) · *ft*
@@ -58,8 +62,10 @@
 - [Has the tide turned for Europe’s banks?](ae0335a9-4b22-42e9-9ca8-d3099eaae58c.md) · *ft*
 - [Donald Trump’s tax returns released to public in blow to re-election bid](37ff17eb-3c03-4eed-b0d1-2e16074788a6.md) · *ft*
 - [Vivienne Westwood, fashion designer, 1941-2022](81a97fa9-d20f-4216-8ada-4542ef5cf0e8.md) · *ft*
+- [England in grip of ‘twindemic’ of flu and Covid, warns top doctor](fec134a9-45fe-4dbe-8ac1-06127a856504.md) · *ft*
 - [Vladimir Putin and Xi Jinping vow to deepen bilateral ties](62295273-adb0-4e8f-b5cf-16d31a5b7a0f.md) · *ft*
 - [Vitol sells stake in Russian Arctic development](ca914f69-1937-4291-8716-5ea178c7bb84.md) · *markets*
+- [‘Truss in Boots’, a panto for our times](f8114285-20b6-4b85-b711-9ff111a598fc.md) · *ft*
 - [CEO resolutions: TSMC’s Wei cannot afford to relax after record year](70c4b379-6562-4c77-b89c-69c6de5f4ddc.md) · *lex* (technology)
 - [Europe’s energy sacrifices: the winter test of resolve](6e08003e-5de0-4707-93c3-43b64480443e.md) · *ft*
 - [Brazilians unite in grief following death of football icon Pelé](4e6bffa7-5da4-4ba8-94ed-6984f006379e.md) · *ft*

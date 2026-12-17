@@ -1,9 +1,10 @@
 # 2022-12-08
 
-129 articles · [December 2022](../README.md)
+138 articles · [December 2022](../README.md)
 
 - [Letter: Why Ukraine should be wary of negotiations](fbf93cd2-d947-4856-b4c8-5a13a7b31256.md) · *ft*
 - [FT Crossword: Number 17,272](043b0535-d484-4bc0-9f9c-fa164a399cd2.md) · *ft*
+- [Letter: Zahawi’s comments show an ignorance of history](e20aaaac-bee8-4c81-a493-f6e50a003fc2.md) · *ft*
 - [Letter: Britain derives its freedom from English common law](7d1c6020-c162-4d53-8569-a3be3bcd0652.md) · *ft*
 - [Letter: Ghana’s plan to swap gold for oil has implications for the dollar](403e39de-dace-4266-a525-5a36185faa82.md) · *ft*
 - [Fosun-owned Lanvin’s future hangs by a thread](fd6ec3b0-95ef-4bd4-bca7-0605dcd4aa30.md) · *ft*
@@ -25,10 +26,12 @@
 - [The secret lives of MI6’s top female spies](741772c0-ee76-4d3d-bfcd-4fabc1fb405d.md) · *ft*
 - [ANC grassroots back South Africa’s Ramaphosa — for now](0eed14f9-fa45-4cc5-bc95-17d2c4efffec.md) · *ft*
 - [Monte dei Paschi: how far did Italy go to draw a line under its troubled bank?](f808de16-ae3f-499c-8927-702355287c50.md) · *ft*
+- [Council reviewed £202mn ‘loan to THG’ but lent to ecommerce group’s founder instead](dc9cc06f-367a-4bb1-9c98-4e2baff5ed69.md) · *ft*
 - [UK businesses turn to employee-ownership at record rates](27e25bf9-e1a0-445d-aa90-339eacb0c686.md) · *ft*
 - [Heavy selling of European equity ETFs reverses 2021 inflows](7b783262-2f4f-4260-9ca9-37ea0a12a776.md) · *markets* (equities)
 - [World Cup 2022 in charts: how football is changing](a7c29bcc-3ce3-4825-953e-b3232db83e5a.md) · *ft*
 - [Auction sales slide in Hong Kong](7b55f8a4-871f-4497-a801-b033e2966ffa.md) · *ft*
+- [Is there no shame anymore?](d146bc7d-b3b4-4074-8235-b228ae194d85.md) · *markets*
 - [Political turmoil in Peru](536f3a88-73a4-4a11-a21d-762588b55d04.md) · *ft*
 - [BT pension scheme warns it may need ‘support’ from company](087f551a-793b-4b20-8f8d-5b49a3b2e5d2.md) · *markets*
 - [Bluebell puts a target on Larry Fink’s back](60a13400-2f1f-45ad-b1ed-19e4442515c1.md) · *ft*
@@ -36,6 +39,7 @@
 - [How threatened is Australia by the rise of China?](c00b0fb1-b8e8-4c9a-a01f-635444e81d4f.md) · *ft*
 - [Hungary challenges EU to a game of chicken, again](05d0c1e5-1e53-4d8c-9867-9a7fd2760392.md) · *ft*
 - [Unions’ inflation warning?](96a5dba9-da0b-4af9-a7cc-94636ad98698.md) · *unhedged*
+- [Beijing running out of fever medication as Covid outbreak spreads](b44b2a11-9a8e-4676-9fce-ed2d33dc502a.md) · *ft*
 - [Global regulator calls for ‘urgent action’ on clearing houses and insurers](ffc51ab8-5503-4d25-864c-b82bbe2eb1a8.md) · *markets*
 - [Trafigura’s shareholders and top traders to split $1.7bn in payouts](198febe1-08ec-4a63-8b8d-11793464ebfd.md) · *markets*
 - [Further reading](cf676008-d77b-4f6a-93d7-e5466d724754.md) · *alphaville*
@@ -57,6 +61,7 @@
 - [Xi Jinping hails ‘new era’ in China-Saudi Arabia relations](a3ad8e0c-d8e5-4fb3-b3af-39320ecf6b0d.md) · *ft*
 - [Russia frees US basketball star Brittney Griner in prisoner swap for arms dealer](a018bf5c-bd75-4f2f-97aa-a03fbedfdd23.md) · *ft*
 - [Neuralgia clashes with exceptionalism in Northern Ireland](8e158e6f-4209-424f-9381-4e3a4eec434b.md) · *ft*
+- [ExxonMobil announces $50bn buyback despite political backlash](cd0c06c6-45f0-4b40-b206-47284176ed48.md) · *markets* (equities)
 - [Little America Season 2 review — idiosyncratic stories of immigrant life](681d117f-b8c7-4d2f-a38c-4e94864abf70.md) · *ft*
 - [Hipgnosis sticks to song catalogue valuation as shares slide](060b53d5-8977-4fbf-8b7a-51c253135f8d.md) · *ft*
 - [In celebration of David Gardner](06e3db0f-af19-45da-96ad-256875872c41.md) · *martin-wolf*
@@ -73,6 +78,7 @@
 - [Shell’s energy supply arm sought £1.2bn of support from parent](d049da26-2f2c-4f05-bf15-6a643c6da9ac.md) · *ft*
 - [FirstFT quiz: the week in news](8e3b9cda-8812-4dca-8507-1ee710b67c35.md) · *ft*
 - [Wild — the wayward life of Peter Beard](62aec136-61df-42a2-b7f8-2423e7ab9b62.md) · *ft*
+- [Numis/Peel Hunt: brokers try to look on the bright side of deal freeze](cc35417a-9e28-4c3c-991e-ac071c81325f.md) · *lex*
 - [14 festive London terraces and bars](c8b4fade-cfdd-4a92-bebe-e7b0f37da48f.md) · *ft*
 - [UK risks being squeezed in a protectionist world](efcb5a53-5835-41e0-92fc-01229d7abafc.md) · *ft*
 - [Light needs shedding on the dollar swaps black hole](4d6a65f6-3616-4d00-b00e-b842351b95dd.md) · *markets* (gillian-tett)
@@ -89,6 +95,7 @@
 - [Peru’s ousted president appears in court after being charged with rebellion](2057b224-7f84-4fd3-a0ad-9cd022f143f7.md) · *ft*
 - [Reports on alleged corruption in Unite union handed over to police](9abfd8a8-30bf-4087-b264-c70f91f68fc3.md) · *ft*
 - [Inquiry hears of postmaster compensation struggles](98a5c7e2-ffa7-4e04-a508-662970c3d280.md) · *ft*
+- [FTC sues to block Microsoft’s $75bn acquisition of Activision Blizzard](c5a15ebc-4e4f-41b2-bcbe-9b8705cf8c37.md) · *technology*
 - [Numis warns of bonus hit as equity market activity dries up](5d356383-bfe4-4955-92e2-60f9dfa2e381.md) · *markets*
 - [UK ministers blamed for blocking possible rail strikes deal](f181e88b-777e-4285-902c-55f925213fd8.md) · *ft*
 - [Lula appoints Workers’ party loyalist as Brazil’s new finance minister](fae91099-70eb-4300-84af-de6c19f1f028.md) · *ft*
@@ -124,7 +131,9 @@
 - [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](cf2b02ef-65d9-407b-bfd7-b0427ce75ca3.md) · *ft*
 - [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](d1d7d9af-8874-429e-b3f5-da5d808d6d0f.md) · *ft*
 - [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](d2fa3442-80d3-4ffa-a84b-36d89565cb19.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](dc155039-4978-4b70-8a43-094fb7c973f9.md) · *ft*
 - [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](dd52bdb4-efdc-4e62-9611-92755647f254.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](df6000e8-72d3-48fc-941c-6bb6f50f39ee.md) · *ft*
 - [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](e246e3e6-b21e-4eb2-b518-aa1584ef15b3.md) · *ft*
 - [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](e3e9550c-38e7-45e9-b91a-06fd03a2d743.md) · *ft*
 - [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](e861c73f-5e88-4233-9343-edfbff317099.md) · *ft*

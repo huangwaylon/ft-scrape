@@ -1,6 +1,6 @@
 # 2022-11-23
 
-132 articles · [November 2022](../README.md)
+144 articles · [November 2022](../README.md)
 
 - [Letter: And pheasant is more Christmassy than turkey](92263daf-0ee1-4656-a957-52f1eaf0643c.md) · *ft*
 - [FT Crossword: Number 17,259](4fc4eae6-d416-464d-8676-bddc0a830de0.md) · *ft*
@@ -21,11 +21,13 @@
 - [World Cup briefing: Humbled Lionel Messi a mixed blessing for Qatar](71dec833-2a27-4cc4-9a30-3c191964211a.md) · *ft*
 - [Is it time to take the annuities gamble?](51a674a5-231e-4afd-967d-1de5b27200cd.md) · *ft*
 - [‘Playing the long game’: Nancy Pelosi’s heir apparent Hakeem Jeffries set to make history](847819e3-43d0-4ac0-9063-af402fa42ca8.md) · *ft*
+- [Commercial property values tumble as spooked lenders retreat](e0baea21-158d-402f-8ddc-70a7216f01c0.md) · *ft*
 - [‘I did have a big ego’: John Mack reflects on a life spent on Wall Street](7896b7b6-95b8-4ca1-8445-f5cfec478e65.md) · *ft*
 - [Emerging markets ride out the financial squeeze](d3990fd7-c9f7-494f-9b68-3e7902df15e1.md) · *markets*
 - [Qatar’s bet on the World Cup](23223dba-9747-4b99-ad88-0c5d4c9f2597.md) · *ft*
 - [Advertisers binge on online video](1edc5629-482e-4050-a821-e3322d17b266.md) · *technology*
 - [Upsurge in violence heightens anxiety over stability of West Bank](b0846cd9-9a1a-4d6a-8e87-1470ed0eba0a.md) · *ft*
+- [Shift from active to passive funds is accelerating, JPMorgan says](f7ca9643-ed82-4993-9aa8-9c7617b33009.md) · *markets*
 - [Mortgage rates on five-year fixes tip below 6 per cent](14c8a26a-bdb8-47e0-a394-d812f78129e4.md) · *ft*
 - [Best books of 2022: Economics](634c1974-bc76-4f56-9548-274816dcc638.md) · *martin-wolf*
 - [VCTs: Would you back start-ups for a tax break?](d032d8c7-0e0b-452d-9ffa-5f068c363c3d.md) · *ft*
@@ -34,6 +36,7 @@
 - [‘Immunity debt’ is a misguided and dangerous concept](0640004d-cc15-481e-90ce-572328305798.md) · *ft*
 - [Openreach cutbacks hit expansion of UK ultrafast fibre network](9da0a07c-e1ad-4c96-9fd2-dc926bc505fd.md) · *ft*
 - [Qatar’s $200bn bet on the World Cup](61621741-86fb-4ede-8e83-4aa4c7ba59a2.md) · *ft*
+- [Orpea debt crisis a cautionary tale for the overambitious](d49e0f70-df72-45da-b8c8-26ce9e299a4d.md) · *ft*
 - [Has relying on tech made us more stupid?](f9e3e5c8-e634-4c63-aaf3-6d16987278e7.md) · *technology*
 - [The state might be encroaching too far on European banks](627f409a-bf61-4290-9573-fd6bcebc6fc6.md) · *markets*
 - [Qatar’s bet on the World Cup](58ca3213-1255-4279-a24f-7044365b6e40.md) · *ft*
@@ -41,9 +44,11 @@
 - [Regrets from a Spac disaster](9f641e7d-7225-4f24-a1b5-76768bad625e.md) · *technology*
 - [Travel mini-series: Nomadic Matt’s travel hacks](f24ab0ea-5f15-4dcb-8a0a-7e805dd64f8b.md) · *ft*
 - [Travel mini-series: Nomadic Matt’s travel hacks](73be74bc-4772-43f3-a72f-cebbb8a8ae86.md) · *ft*
+- [EU tells capitals to pace their spending during energy crisis](fe99c6b4-d99d-481f-a39d-6981b2e17e0b.md) · *markets* (martin-wolf)
 - [‘We’ve totally confused residents’: China’s Covid policy flip-flop stokes frustration](a0e3d8ea-be6c-4c84-b8f9-4ac81dff5fa5.md) · *ft*
 - [Is Disney cheap?](5424b364-eb89-4693-a032-f89ab21003b1.md) · *unhedged* (markets, technology)
 - [Credit Suisse forecasts $1.6bn loss as wealthy clients withdraw funds](b55174ee-540a-4c60-8474-40c560b123fa.md) · *ft*
+- [Further reading](f39a4e2c-dd82-4edc-b758-66e5d3f0a892.md) · *alphaville*
 - [New Zealand institutes record rate increase to tame inflation](d066db96-e0f5-4f7a-9d56-bdbf1ac6b6a8.md) · *ft*
 - [Apple iPhone factory workers clash with police in China](e917d76a-62af-4cfc-95d1-aec67cde4e84.md) · *technology*
 - [Currency maker De La Rue warns on profits after restructuring charges](43ffbe17-7882-40a3-b8a3-d523c87bbd14.md) · *ft*
@@ -53,6 +58,7 @@
 - [China’s state banks seek to boost property sector with $30bn in credit lines](b6060a87-1175-4dad-9dde-4788ab44694e.md) · *ft*
 - [Saudi Arabia in talks to deposit $5bn into Turkey’s central bank](ae8531c7-6a13-49a5-b24d-d9b05614f4bb.md) · *ft*
 - [Labour’s tougher line on immigration comes at a cost](77fb06b9-6693-445e-a03f-6b5926a116d0.md) · *ft*
+- [FT Money’s guide to ‘fiscal drag’](ec1c0981-4f06-4457-9e0d-71b2c4e2e44b.md) · *ft*
 - [Turkey/Egypt: Gulf funding is a warning to investors to steer clear](53f08ca6-7132-4ac3-bacf-745aa818e556.md) · *lex*
 - [Scotland needs go-ahead from London for independence vote, UK court rules](ad1905c7-25e1-47f8-a830-09d8414699e9.md) · *ft*
 - [UK manufacturer Johnson Matthey to axe 15% of senior management](e70da08a-16c2-4caa-96b6-0d10c6471d30.md) · *ft*
@@ -62,6 +68,7 @@
 - [Pope Francis sets off a contest over the future of the Catholic Church](85571270-f834-4733-ad58-230588cc274f.md) · *ft*
 - [Eurozone business activity contracts for fifth consecutive month](7d1cb8f4-a7fc-472b-80c1-25bb2e8c10be.md) · *ft*
 - [UK economic activity shrinks as recession fears mount](65cd5dda-a5ea-411a-b0ef-08caee388b47.md) · *ft*
+- [The true Brexit divide is now between pragmatists and zealots](fcb15834-ee4d-41fe-9642-89aa17e3f388.md) · *ft*
 - [Méret Oppenheim at MoMA review — provocative but patchy show for Swiss surrealist](5cf1bf70-1e79-4a7d-9255-2bbab911c07d.md) · *ft*
 - [Asset managers’ ‘dirty bets’ on coal](cc38b06f-dfde-4da1-8e19-1f1b3932532c.md) · *markets*
 - [Swaths of Ukraine left without power after heavy Russian missile attacks](7744b452-6eab-43d7-ae5f-231e4fc1cfbf.md) · *ft*
@@ -104,7 +111,12 @@
 - [How to disagree with your boss](972045ab-1717-4592-adb4-df0bd2045fc7.md) · *ft*
 - [Kering to replace creative director Alessandro Michele at Gucci](bdc6ad9b-242a-471a-b023-221dedaf716d.md) · *ft*
 - [UK business and unions demand scrapping of planned bonfire of EU rules](b894b195-6adc-48eb-80c3-efe7f818d452.md) · *markets*
+- [FirstFT: Most Fed officials back slower rate rises ‘soon’](4e7fd382-dd71-4de6-ad7d-570bbea9957c.md) · *gillian-tett*
+- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](015c7209-7528-47e4-9231-31322b0b7150.md) · *ft*
+- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](0238de06-eace-472c-9d53-c859892da456.md) · *ft*
+- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](0ad43128-49ff-4e45-885d-8bfd5ee8b328.md) · *ft*
 - [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](0ccde31d-16f5-4abf-b887-3837eae36501.md) · *ft*
+- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](25e4541f-b345-4eda-a9e0-6d3e70bae4b7.md) · *ft*
 - [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](30869d8e-18eb-414a-8536-db7e87a6b055.md) · *ft*
 - [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](380ecef2-11cb-4292-a668-e19fbd20b0b4.md) · *ft*
 - [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](3915139e-e0d4-4cab-a90b-f9d32d3cff18.md) · *ft*

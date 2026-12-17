@@ -1,6 +1,6 @@
 # 2022-12-20
 
-100 articles · [December 2022](../README.md)
+117 articles · [December 2022](../README.md)
 
 - [An epicurean tour of Hong Kong with Rosewood Hotel Group’s Ivan Suardi](81ce5b35-1fc4-4593-89f8-6971d397d10e.md) · *ft*
 - [FT Crossword: Number 17,282](b8db7a3d-cec9-464e-9cee-cf0b63f1ac81.md) · *ft*
@@ -9,6 +9,7 @@
 - [India chases dividend from China trade tensions](7eec8333-a842-4aac-b95d-d39aebeb8ee5.md) · *ft*
 - [UK labour shortages are ‘shape of things to come’, lords warn](2b8604d4-44d7-4842-bd81-19554283bb69.md) · *ft*
 - [Letter: Why Indonesia’s new law jars with its syncretic Islam](fc9fca8d-1760-4feb-8504-2e5b8fa18305.md) · *ft*
+- [Letter: Look beyond the domain of exchanges for crypto’s real promise](948d8998-3752-40c8-9338-c0eba8222b06.md) · *ft*
 - [Deal cut at COP15 to protect wildlife](8fd558ad-a0f0-4d36-8200-7c5320b746b4.md) · *ft*
 - [Harvey Weinstein convicted of rape in Los Angeles trial](12a54b4b-b7e5-4de6-8a5e-554f6ff7065c.md) · *ft*
 - [Pat Cullen: the union chief leading Britain’s striking nurses](ffc45a5e-2893-40d5-bd59-5d208ead41dc.md) · *ft*
@@ -24,7 +25,9 @@
 - [Collector David Lewis: ‘All great works of art are connected’](844ef5e2-052f-4039-b93c-7e589a9bb4eb.md) · *ft*
 - [Special prosecutor faces new pressures to charge Donald Trump](12b724fa-6901-4390-b031-3d9a32fad8d9.md) · *ft*
 - [Stylish Zauberflöte returns to London’s Royal Opera House](4dde60e4-a78d-43d3-9bd5-36b7af2d4a76.md) · *ft*
+- [Genesis failure would land owner with $350mn payout to financier Todd Boehly](9d81e865-140a-40c7-8b62-599d5b58f0f4.md) · *markets*
 - [Bitter medicine: private equity moves into hospital ERs](5673a288-f55b-4cfd-aa76-0ebb30b029a6.md) · *markets*
+- [Silicon Valley start-ups race for debt deals in funding crunch](d12a4baa-53c6-4256-b125-d25622f9555f.md) · *markets* (technology)
 - [Has the pendulum really swung from capital to labour?](30bfcfdd-c555-4c8b-94ba-97047c56ef5c.md) · *ft*
 - [‘Paris Agreement for nature’ raises biodiversity hopes and doubts](5edf7c0b-f399-4d85-8c89-324e8caae2a0.md) · *ft*
 - [Best pop albums of 2022](d7862c60-4f4d-402b-9c58-22b44702acc0.md) · *ft*
@@ -35,12 +38,17 @@
 - [Best of: Money Clinic meets Joe Lycett](450e881b-3b21-4beb-9b05-fafa0aef18a3.md) · *ft*
 - [Mission possible: How the EU gas price cap finally came about](da14e563-73f6-498d-8528-b04963aa8b48.md) · *ft*
 - [What a new normal of higher inflation means for investors](6ec6f4c3-950b-439e-8361-0e22d92a17d6.md) · *markets* (equities)
+- [The year ahead](bc767358-d9f1-494e-b83c-c18730a01b4f.md) · *unhedged*
 - [“Downshift” or speed trap?](52987c8a-4a09-4cf3-a11e-154ce16b3751.md) · *alphaville*
+- [China’s media promise ‘normalcy by spring’ as Covid sweeps country](9939220e-0d2c-4d43-8d62-03c7905e0123.md) · *ft*
 - [FTX seeks to claw back Sam Bankman-Fried’s political donations](f3ce4177-470e-408d-9c6b-7bafe6927927.md) · *markets* (technology)
+- [Elon Musk’s Twitter is ‘stirring up’ digital polarisation, says Bill Gates](8759f405-62df-4df5-a024-c45bdb1a3622.md) · *technology*
 - [Further reading](e58f71af-b909-49da-ab4e-980e847ac788.md) · *alphaville*
+- [Hong Kong and mainland China to expand Stock Connect scheme](8983e7fe-3e88-4fc1-9e13-46add87ff9c2.md) · *markets* (equities)
 - [Global bond markets take hit after Bank of Japan’s shock policy move](b8ac0044-a2d2-4c82-92bc-c52ab0b216cf.md) · *markets*
 - [UK cites security risk as it orders sale of Russian-backed broadband provider](aec80a30-a5ae-43dd-abff-c8b10fb6d46c.md) · *ft*
 - [10 coffee-table books to give a culture lover](05c90f26-6f44-4577-8152-757675f5aff3.md) · *ft*
+- [BoJ: Kuroda ducks hawkish yen support with yield tweak](8f0cdfca-3937-48db-9b3e-26b6ffca9c07.md) · *markets* (lex)
 - [America’s Nakamura defeats world No1 Carlsen in online speed epic](e784edc1-1610-42c3-8cec-d19c5e505be5.md) · *ft*
 - [Mercuria to become biggest shareholder in key UK gas producer](6acbf2e0-9cf3-48e3-b00f-5bbe56873c8d.md) · *markets*
 - [Vardy v Rooney: A Courtroom Drama — Michael Sheen brings bravado to Wagatha Christie story](51c7bf16-7ecc-4a16-b25c-2de95303578c.md) · *ft*
@@ -52,6 +60,7 @@
 - [Strikes are an inevitability not an aberration](d6ea7015-fb6f-4d2c-ad01-3c5f5285f877.md) · *ft*
 - [Pandemic accelerates eurozone consumers’ move from cash](06b96fad-28d0-45e9-b8d2-bc74c1b5c532.md) · *ft*
 - [Union chief resigns in EU-Qatar bribery scandal](50390b9e-3ac5-4898-a5a2-f2f9062bd174.md) · *ft*
+- [Health chiefs warn of risk to patient safety during ambulance strike](f2d60473-2551-46cd-b70f-cd5f4254811a.md) · *ft*
 - [The west’s axis of prudence risks a Kremlin victory by default in Ukraine](7ae8433c-c8c3-4e34-b555-9c1548bcd4cb.md) · *ft*
 - [Brenntag/Univar: customers may vote against deal with their feet](970ae384-1e90-471e-b58c-dd3914e389ff.md) · *lex*
 - [Wells Fargo to pay $3.7bn over loan violations](05ed84a3-af5e-4e8f-9b41-35ec5eed647e.md) · *markets*
@@ -62,14 +71,18 @@
 - [Rheinmetall: Puma row shows arms makers are not the cat’s pyjamas](6bd1337c-0260-4716-85fd-8025c74b1639.md) · *lex*
 - [Bank of Japan move to loosen yield cap hands a win to bond bears](1fb65afc-4189-48ee-b8bd-081e94b52171.md) · *markets*
 - [Terry Hall, singer, 1959-2022](b6e7d43d-24db-492f-9618-f575e105f180.md) · *ft*
+- [Business calls for simplification of UK tax rules for cross-border workers](bb64e724-4ac3-494f-80a1-e850e8553f2c.md) · *ft*
 - [3M to end ‘forever chemicals’ production as pressure builds](7d95cdd3-601c-4026-a2bd-0df1a303424f.md) · *ft*
+- [Jeremy Hunt delays new energy support package for UK business](c2416b88-4eb0-4ca6-bf58-12a33a246c0e.md) · *ft*
 - [Now is the time to boost financial literacy](0679f4d3-111f-4ffd-9938-ce0c1fb3ccb1.md) · *ft-view*
 - [UK strikes: are pay review bodies fit for purpose?](0953587e-6a20-40d4-8459-d4d7a2aa4d27.md) · *ft*
 - [Musk/Twitter: bizarre equity offering provides vibes in place of value](5d592131-def3-4727-8fd6-6a71673cdaa3.md) · *lex* (technology)
 - [Vladimir Putin warns war in Ukraine becoming ‘extremely complicated’](b7815d37-97e4-4658-bed4-402b4811f012.md) · *ft*
 - [Sixth Street leads $2.3bn debt package for Maxar Technologies buyout](ed52e08c-5ec1-4252-b6c1-07dc80049ffb.md) · *markets*
 - [FirstFT: Mr Zelenskyy goes to Washington](c115318f-6c11-457d-9c38-1abfbccd9c79.md) · *martin-wolf*
+- [Mat Ishbia agrees $4bn deal for NBA’s Phoenix Suns and WNBA’s Mercury](6fbd327e-ba8e-4536-8aa4-38be4a305df6.md) · *ft*
 - [Volodymyr Zelenskyy to meet Joe Biden in Washington as fresh US aid granted](e106d68d-0a79-4338-9343-955d8badbdf4.md) · *ft*
+- [Correction: Credit Suisse](ba6c68da-8e50-4e39-89fd-0d96d2fd5204.md) · *ft*
 - [Office life: tales from the Christmas party dance floor](5f9c090a-fd02-474e-977c-a7dc023986f6.md) · *ft*
 - [Office life: tales from the Christmas party dance floor](d568a94e-a12c-44e5-b870-963bb65445f5.md) · *ft*
 - [Asian airlines rush to restore routes as air travel recovers from Covid](6f06ebc1-74eb-412e-a20d-eb8c75072ed7.md) · *ft*
@@ -80,12 +93,16 @@
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](1875351a-187c-47d8-b911-37d4d730cc5c.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](2b9a8765-3d0c-413a-973b-3a1fa12025ce.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](4b97203c-1c11-4356-9ea6-136c9702bca5.md) · *ft*
+- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](4e03338b-c0c6-42da-a84f-38b2c60b8965.md) · *ft*
+- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](4eaaff20-7fd8-457e-8f6e-a5b07ce1c9b5.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](50deb860-ac95-47f6-b7ec-f5ccf67bd756.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](51a2c9e5-a318-440d-b443-bc35213f96d4.md) · *ft*
+- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](55e923a7-4c64-412c-833b-ae13ac4219e1.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](741ec879-f2d3-44f1-85bc-f816992515f7.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](783df22c-b156-4367-86a0-5f053c9f8727.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](7bbd1c88-13eb-4582-bd04-fd65423a053c.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](7bc0e77f-776c-49bf-b883-22ea0c1d0fcf.md) · *ft*
+- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](7c0a42fc-0658-438b-b4f4-872d3a2c5ec7.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](86b00090-64fa-4b77-9c12-d45e7b1a726d.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](914e762c-74de-43aa-8259-78018727a1ff.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](94a0214a-05b0-438d-a850-1875a21ea46f.md) · *ft*

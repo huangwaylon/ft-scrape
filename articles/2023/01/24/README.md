@@ -1,0 +1,55 @@
+# 2023-01-24
+
+51 articles · [January 2023](../README.md)
+
+- [Letter: Retaining care workers has benefits across the NHS](3df1dfe0-5592-46de-b0b3-0d33acfdbcd0.md) · *ft*
+- [RSM International boss says she is open to merger talks with rivals](84b94d28-6117-451c-ba28-6495b27da377.md) · *ft*
+- [China property bonds rebound on support measures from Beijing](b331944c-642c-41d7-885b-7e3b047c9f9c.md) · *markets*
+- [China’s record $2.6tn rise in savings fuels ‘revenge spending’ hopes](2c066d1c-11a8-455a-8a9f-31f3d3d46b99.md) · *ft*
+- [Bank of Japan eases bond market strains with loans to banks](3c340d1d-998d-4978-b885-cea80ac59f81.md) · *markets*
+- [Wintershall’s empty bank accounts expose plight of western companies still in Russia](3f98d24b-8ed5-4c26-94e3-36c75354cf89.md) · *markets*
+- [What makes Japanese eyewear so good?](8cff31c9-e020-4821-8ac8-924afe9ecbf6.md) · *ft*
+- [BlackRock’s iShares regains pole position from rival Vanguard](c5a4c73e-e522-4a47-88eb-da5915f1fe77.md) · *markets* (equities)
+- [Trouser design would benefit from more open discussion of the crotch](2bfedfdc-ae98-4b85-90c4-5d90a0a03b74.md) · *ft*
+- [How to research your next investment](b9a7dbb8-e5ed-447e-87ba-6cb65d10b5ba.md) · *markets*
+- [Who really pays for your rewards?](0b3349c2-0019-43c3-85ec-fbc6bcbf86b5.md) · *alphaville*
+- [Britain is losing its chance to become a life sciences superpower](70e1733d-ecd9-4c8e-bd6a-54b31377ede3.md) · *ft*
+- [EU debt suffers under competition with sovereign borrowers](9ca73db9-9773-483b-b4bc-e4e2c7646726.md) · *markets*
+- [A Space for the Unbound game review — teen romance that blurs fantasy and reality](74911867-1472-4ddd-966a-9aa9fecd1160.md) · *ft*
+- [US court reins in the questioning of the intent of corporate lawyers](2f89a22a-d471-4b68-81c0-7da0e0b968e1.md) · *ft*
+- [Brussels takes aim at crypto in sweeping new banking overhaul](39ede227-fe67-421a-81d6-60f3d745c6ca.md) · *markets*
+- [Further reading](2a62c24e-ebcd-45f1-a2de-f15ddd93e386.md) · *alphaville*
+- [UK public sector borrowing more than doubles in December](0cdfb47a-4b18-4229-9fda-ca64e042405c.md) · *ft*
+- [Swatch expects bumper sales as China emerges from Covid curbs](74a707f2-9478-45c0-8014-823104d37021.md) · *ft*
+- [Eurozone activity unexpectedly grows for first time since June](5b6de537-f3ec-41a1-9024-3a614b379c2c.md) · *ft*
+- [UK business confidence hits two-year low as recession fears mount](12abedb8-05f3-4ea8-9596-36c9aa52745b.md) · *ft*
+- [Cruise booking recovery gives Saga a boost](bcc832f2-7f57-4b5f-ab82-0ff7ed93eb8d.md) · *ft*
+- [But what about my garden leave?](4dbe4c46-647f-4019-b0c7-b8c8a752501c.md) · *alphaville*
+- [US and Germany prepare to send tanks to Ukraine](2c813a5f-a08c-451b-bae8-e734a2b04500.md) · *ft*
+- [The west will rue its embrace of protectionism](192e63a5-ba8f-4b42-9438-357e20a7327e.md) · *ft*
+- [Dai Nippon Printing: Elliott’s value swoop relies on greater foil theory](aa8e67c5-ff35-4dcf-896f-f76c0a4da669.md) · *lex*
+- [Greece must show robust data matters and stop persecuting Georgiou](1c1fa1bc-a620-4b5e-9495-6fde0417b7bc.md) · *ft*
+- [Capricorn Energy directors quit en masse in victory for activist](aeeef369-4d6a-47d3-8bc6-641fc9d37862.md) · *markets*
+- [Capricorn/Palliser: cash worth more to market than oil explorers are](16993091-8869-408d-8c44-cd7c3e87e63b.md) · *lex*
+- [Rogers, Parker, Sanders & Yeoh, Vortex Jazz Club review — exceptional improvising](95b55ca3-9bd6-4c7e-8a55-652996e1ca4d.md) · *ft*
+- [The Games We Play review — Gandini Juggling show could do with more balls and fewer concepts](5f53d64d-72ba-4a5a-9b8d-44d25b35df62.md) · *ft*
+- [Oilfield services groups cheer ‘structural upcycle’ after highly profitable year](5c5c88cc-6584-4086-9b80-212dd4b4ec35.md) · *markets*
+- [UK competition watchdog to ease rules on climate change action](6513ae6f-2347-409c-9be1-eee673d9447f.md) · *markets*
+- [Fire and rehire should be ‘absolute last resort’, UK warns](b45cb3d9-923d-477f-b44d-5f21724fac3c.md) · *ft*
+- [UK forced to reconsider £1.4bn English Channel electricity cable project](6fe6ee17-18d7-43e2-a3fc-a7e377218bb9.md) · *ft*
+- [3M to cut 2,500 manufacturing jobs as consumer demand slows](2fea9586-4a35-454e-aa8d-1859a06ed7fb.md) · *ft*
+- [Raytheon: rocket science easier than financial clarity](32efa867-9ce4-4d3f-9c6c-0544de5ad081.md) · *lex*
+- [US sues Google over its digital ad ‘dominance’](3036ca89-50b3-46c7-8c54-fc2b24afe48b.md) · *technology*
+- [FirstFT: US and Germany to send tanks to Ukraine](852f2c14-7165-4f00-9985-fffae247a8af.md) · *martin-wolf*
+- [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](03901fd1-8fc9-4a5b-9c34-5bbee25b4966.md) · *ft*
+- [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](1323e0a1-e903-4f54-89d4-176a48ad8384.md) · *ft*
+- [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](1378e3f6-0432-4b35-95f1-071fee2916de.md) · *ft*
+- [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](1744fd00-2d38-42d3-991e-f41243cfbd01.md) · *ft*
+- [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](322e6554-f152-4b6b-b95a-6380e52efcfb.md) · *ft*
+- [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](577a5365-9425-4458-9ef4-9bb550b51f56.md) · *ft*
+- [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](6ffce409-5963-4e07-9eda-c45c33529cd5.md) · *ft*
+- [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](762724fd-985c-4adc-9b3d-9c814699f093.md) · *ft*
+- [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](925ff366-c485-434c-9368-676f0a39e187.md) · *ft*
+- [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](b0b36e8b-fa2a-4b16-a63f-3a982969545f.md) · *ft*
+- [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](ef1b9de0-8b16-4681-9b73-58044b4be3a6.md) · *ft*
+- [The truth about ‘entitled millennials’](0e63a919-0d8b-4aa4-9ec4-00b852e4e043.md) · *ft*

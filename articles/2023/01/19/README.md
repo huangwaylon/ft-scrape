@@ -1,22 +1,78 @@
 # 2023-01-19
 
-18 articles · [January 2023](../README.md)
+74 articles · [January 2023](../README.md)
 
+- [Confidence among UK SMEs drops sharply as government cuts back support](47a860b1-f488-4cd6-aef7-9b5f938f7f47.md) · *ft*
+- [World Economic Forum feels effects of global warming](67b2fffd-0a0f-49f7-be3e-ec89f37ddc74.md) · *ft*
+- [US investors balance ‘Fomo’ and geopolitics in China](72f786ec-012e-420e-a424-e84425d9c8a4.md) · *markets* (equities)
 - [Letter: History is not on Russia’s side in the Ukraine war](9cfd1be3-91d8-4943-b2fd-739750b0c90d.md) · *ft*
+- [Correction: US high-yield bonds and Treasuries](3640e27d-6e32-4929-955d-18f64b17d1d8.md) · *ft*
+- [Jacinda Ardern to stand down as New Zealand’s prime minister](43b9e5b5-89a7-4866-826e-15db5d5d8084.md) · *ft*
+- [Ferdinand Marcos Jr says Taiwan tensions ‘very, very worrisome’ for Philippines](52bf52a2-c8da-4a0f-9930-9b909201516a.md) · *ft*
+- [US tech jobs: dismissals do not reverse pandemic-era expansions](be0b50bc-1410-45ab-a55d-0960d83bcbf9.md) · *lex* (technology)
+- [Dissecting the big bad Japanese bond bid](2dd8314c-14e7-4d08-9ad1-03fdd68d5139.md) · *alphaville* (markets)
 - [Laura Poitras on Nan Goldin and their film taking on the opioid crisis](ca34bd07-9276-4e6b-af5e-8a3d3e084dc5.md) · *ft*
+- [‘Passion economy’ platforms cut costs in tech downturn](99452cdd-5532-4c6a-85e6-733c2fde3e9c.md) · *technology*
 - [After years of false dawns, can Britain realise its nuclear ambitions?](c4c481d3-99e0-4c2f-8d4e-96b4c9a3bd59.md) · *ft*
 - [Global anti-money laundering fines surge 50%](7a4821e6-96f1-475c-ae55-6401e402061f.md) · *ft*
+- [US expected to hit debt ceiling](371700f8-53b2-49e8-96e0-501c7de9135b.md) · *ft*
 - [BHP says China to ‘stabilise’ commodity demand in 2023](ad1ccc86-31d6-4c02-a936-2611bd63019b.md) · *ft*
 - [Scholz refuses to budge on Ukraine tanks despite Davos demands](f5af6f1a-6041-4a1d-919e-20c41413fd07.md) · *ft*
 - [Further reading](fc6f276f-1f08-4fd1-802b-c93cf18c7da2.md) · *alphaville*
+- [US stocks fall as investors assess rate rise outlook](3b3b96a1-ca05-4287-bce1-481eedc51530.md) · *markets* (equities)
+- [Sunak dare not be seen at Davos](83db4668-e9ef-4a94-a976-1eb1dbcdbb68.md) · *ft*
+- [Bank of Japan 2 — Markets 1](b3f03537-3817-4b51-bba3-a9c0e166ead9.md) · *martin-wolf*
 - [The marvel of mochaware](ae04a6c9-92ed-4d45-8af5-361ae18a7173.md) · *ft*
+- [Yes, there’s a polycrisis. Could there be poly-innovation too?](1c33c6b5-810e-4141-bdb9-0d6b5ebd77f9.md) · *technology*
 - [Christie’s tests the Old Masters market with no-reserve sale](7d76f5ab-248c-4001-8b71-30f9be144747.md) · *ft*
+- [A plan to keep oil and gas dealmakers honest](ba646487-7a24-459d-9569-2c7b2adbc76d.md) · *markets*
+- [Robert Wun finally steps into the spotlight](1d2e2a42-2b3f-429d-9c2e-904a8cd34ee6.md) · *ft*
+- [Norway’s oil fund sends a warning shot to ESG laggards](401def66-77e2-4396-bbe9-54b0bccbea4c.md) · *markets*
+- [King Charles hands over wind farm profits for ‘wider public good’](181186b1-7cdd-4805-8659-9eba9ee92c8b.md) · *ft*
+- [Central bankers pledge to ‘stay the course’ on high interest rates](cf43669d-95b7-4b69-8ed2-c4b683eb7e94.md) · *ft*
+- [The challenge for Europe’s green tech spending splurge](674a9d68-5d95-4c63-8a79-fc8d59da61a1.md) · *ft*
+- [Scotland calls on London to remove block on transgender bill](00dbc053-4637-49bc-9539-d5f35cc600c2.md) · *ft*
 - [Super passive goes ballistic; active is atrocious](aa3f3570-e691-49a9-8ccb-17d00749ede2.md) · *alphaville* (markets)
 - [Google Translate for the zoo? How humans might talk to animals](dc3be736-f506-47f3-bb16-6cb22bc5df3a.md) · *technology*
+- [Jackson Wang and China’s quest for a global pop idol](1df7a8c0-7ba3-4474-958d-c2f03097f2e5.md) · *ft*
+- [We, the people, are to blame for Britain’s economic woes](2f835691-2824-4f79-8ba0-7969674cdcbd.md) · *ft*
+- [Mirror of Our Sorrows by Pierre Lemaitre — the spoils of war](4197cc9f-1d0f-4763-a8f9-716b08ce413f.md) · *ft*
+- [EY could have stopped Wirecard fraud earlier, says judge](ad928460-dce7-42d9-8752-c63c77bd62da.md) · *ft*
+- [BBC chair calls on UK government to take over funding for World Service](89499d08-be51-4bca-8ec7-14286135e3d9.md) · *ft*
+- [Amid a housing market slowdown, has Battersea still got the power?](298b5ede-d0cd-4fde-8d19-78b8016baaaf.md) · *ft*
+- [Harbour Energy: UK windfall tax has unintended consequences](730ce96f-70e1-4490-a84f-df280d9f9ccc.md) · *markets* (lex)
+- [Saudi-backed LIV Golf to air on CW Network](344f347f-180a-402f-8802-2c4700c8659c.md) · *ft*
 - [Dreaming Walls — ethereal film documents New York’s fabled Chelsea Hotel](673e8b86-04b4-4c24-9a71-4479be360183.md) · *ft*
+- [Babylon film review — Brad Pitt and Margot Robbie star in ambitious ode to Hollywood](5675cd94-8e9e-410b-956d-6b16e95ab891.md) · *ft*
+- [Holy Spider film review — portrait of state-sanctioned misogyny](2e308568-64d8-464a-a71e-90036363284a.md) · *ft*
+- [Bank of Dave film review — brash, feelgood affair](8f16c317-898a-422b-a72e-8140f39b21cd.md) · *ft*
+- [The post-Brexit labour shortfall](600d3306-583c-4f05-88f9-58d1476bb660.md) · *ft*
+- [Falling energy prices offer ‘easier path’ out of inflation crisis, says Bank of England](b28eacca-87cb-41ba-9055-12fbe6a12358.md) · *ft*
+- [Beijing’s top economic adviser tells Davos CEOs ‘China is back’](48586b89-bf99-42dc-8e81-c8cf5646760c.md) · *ft*
+- [Investors look for bottom of tech sector downturn](28f7e49f-09b3-407f-82f8-56683f5d0663.md) · *technology*
+- [Brazil’s Americanas files for bankruptcy after $3.8bn accounting scandal](44b018a1-866b-4510-94b6-00ead40bb2ac.md) · *ft*
+- [Space funding plunges 58% from record year as investors shun risk](b8b6c8c4-79cd-4f4b-81ef-f1574b54cb44.md) · *ft*
 - [UK train companies offer RMT union higher pay in drive to end strikes](7f034984-f707-4c40-95ef-bb5f690c1430.md) · *ft*
+- [Anglo-US group completes test flight of propeller aircraft powered by hydrogen](397fa8e8-a23c-41c5-92f4-50af3b230615.md) · *ft*
 - [The battle over European drug pricing](fe8e3e11-5f08-46be-8061-7d76674e0a60.md) · *ft-view*
+- [Ikea boss says Brexit has caused ‘chaos’](9d7936e2-ad2d-43e9-9d5b-bb51888782df.md) · *ft*
+- [Sunak defends UK levelling-up funding despite claims of unfairness](45cdbf60-26c3-420e-b1ad-fa4529f9d346.md) · *ft*
+- [FirstFT quiz: the week in news](10582ce5-7f71-46e0-bd76-6752320682f1.md) · *ft*
 - [JPMorgan rules out more special pay awards for CEO Jamie Dimon](d790a405-5fbe-43ab-95ce-1fba8e261604.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](11d45ae3-672e-47fc-a9a7-a56be52b8a16.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](1879bc60-2a6f-4989-80aa-70872ff9780e.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](23d69adc-f6a1-4d16-8d8e-d4c31431fc55.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](32d98611-707e-400f-b92e-688fb63eedde.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](37cdc3e1-f72c-4cdb-9b80-ea9b378eb4f8.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](39dfdfcb-6099-47ee-9289-7da0c67af13d.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](3cc560c3-41bb-489b-ad40-6ca806dc334e.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](5f955b0b-5699-4bd2-9dce-df24da983954.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](91ae7ddf-d913-4b89-ab71-45772128515b.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](9765fde9-e88d-47f9-8859-95dadd7953e5.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](99bf8ad6-1121-4e23-a2b2-47ee2d800b3a.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](b1c94783-4faf-40c1-ac41-55890007b148.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](bf07a9fc-87be-4123-a06a-b6a8422919ab.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](c2995130-0a29-4945-bd78-b617c63b7324.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](ca690958-dbc0-4f63-bafe-c20407c0e887.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](ed7676c4-41e7-42b9-b849-70f120a7dc2b.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](f6e9023d-e5aa-45db-9dbe-654b00eb3f4c.md) · *ft*

@@ -1,32 +1,114 @@
 # 2023-01-12
 
-28 articles · [January 2023](../README.md)
+110 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,303](cc158777-c7b6-4cce-9b6f-8b66055958b5.md) · *ft*
+- [Letter: US voters have had enough of Republican histrionics](396f146c-762f-4620-ac11-9181fd4c0e73.md) · *ft*
 - [Letter: Developing countries need a new economic model for global aid](6eb3a187-a7ff-46b8-8508-c9f0a9398b97.md) · *ft*
 - [Letter: Why Sunak’s maths plan just doesn’t add up](494a4a1a-a695-4d29-93c4-379f94788c8f.md) · *ft*
+- [HMRC heightens focus on professional enablers of tax fraud, says top official](2f89d48e-872c-46e0-96ba-4bb7c6bd8cc1.md) · *ft*
+- [UK doctors call for simplification of visa rules to stem GP shortage](20bd809d-e9cb-44af-a9db-14969f918c4a.md) · *ft*
+- [Floods devastate swaths of California](c7ea2ee8-dbba-4f33-b00e-cc04e10c4cda.md) · *ft*
+- [Assassination attempt underscores criminal hold over South Africa’s Eskom](f9b9b804-176f-48e5-9be9-7856a4209605.md) · *ft*
+- [Riots add to investors’ fears over Brazilian politics](ebfa2685-48df-45df-af52-cffb872cb00b.md) · *markets* (equities)
+- [Tala Madani: Biscuits review — paintings of sharp scatological satire](bdffc81b-df36-4579-8c7d-a82dc56dbbe9.md) · *ft*
+- [Tidal plans to convert separately managed account into an ETF](52c869d2-7eb8-4f13-ac84-912157787d47.md) · *markets*
+- [Welcome to Chippendales: a tale of sex, striptease and murder — TV review](421c8908-5e7d-44ce-b53c-9166c8b7410e.md) · *ft*
+- [Worst winter in a decade as tens of thousands of US flights cancelled](1ad21d14-bfd2-4cb5-8296-123573d9e49f.md) · *ft*
 - [EU draws up plans to stockpile scarce medicines](40de511f-7203-4d60-b33d-695d2360e349.md) · *ft*
+- [Brazil’s political crisis gives Lula chance to solidify his support](4c87a33c-f1ac-4d0d-9cd2-fd5c9901bda5.md) · *ft*
 - [How to crack the new workwear code](b246a9e9-799e-4a2a-a313-ea5a7ac25efc.md) · *ft*
 - [FTX’s bankruptcy case: missing money and mystery creditors](de9988ed-b1af-4084-99a1-239f09a90e4f.md) · *ft*
 - [Sotheby’s gains Richter, London loses Masterpiece fair](cf8d7fc9-550c-43cd-94c7-e48465df5da6.md) · *ft*
+- [Moscow’s military reshuffle](0f4401b5-05bb-4d60-87bb-f9340696bbf7.md) · *ft*
+- [Sentenced to 140 words a day in Sam Steiner’s drama](0504b377-6d7c-4c5c-bab6-855775e7700d.md) · *ft*
+- [Trade sometimes needs American weapons more than European values](ae202a68-d8ac-42a3-ac0b-98e1d0353ed9.md) · *ft*
 - [Four art exhibitions to fire up winter](62adf915-a68c-4ca0-bfbf-7619b621d14a.md) · *ft*
 - [Saudi Aramco bets on being the last oil major standing](513b770b-836b-472b-a058-3e4a95437c69.md) · *markets*
+- [Robert Habeck was Germany’s most popular politician. Then he took office](2f481fec-c694-4d9c-a6a8-989e9f3c50c7.md) · *ft*
+- [How Sweden’s liberals were left holding the EU state aid bonanza baby](95a071e3-4b8b-402f-be07-1511340b2724.md) · *ft*
+- [The uneasy US housing stalemate](ec6d673f-2c49-4ec6-ae72-6ab2e5e1f865.md) · *alphaville*
+- [Japan, inflated](d1c0f553-3988-4cca-bc2f-bff2248683a8.md) · *unhedged*
+- [A PlayStation on wheels and China’s battle of the platforms](56c0ec88-e797-4fe6-a750-7882b87f1907.md) · *technology*
 - [Centrica forecasts near eightfold rise in earnings after energy prices soar](2a1c0de7-d2e0-44aa-8265-bc3bafb1e354.md) · *markets*
+- [TSMC gives cautious outlook despite strong earnings](077f9665-4fd1-4c3e-aae6-b3fe4071e503.md) · *technology*
 - [Sunak and Starmer are scarred from their defeats by populists](9c849696-95b8-4427-bbd6-893fd0467880.md) · *ft*
 - [Nigeria’s $53bn wayward means](39a7f29c-3c5b-449d-8eb7-b26cf842748d.md) · *alphaville*
+- [Ambulance and A&E waiting times hit new high in England](1eb9c356-3b93-4efd-a7f9-e461e8c3ee69.md) · *ft*
+- [Reasons for confidence in the euro](13b2ceaf-944d-414b-8d0c-cc0307f089d6.md) · *markets*
 - [My Father’s House by Joseph O’Connor — rebel with a cause](b34f89e2-5365-4cb8-a1b2-07cce4d9b1c6.md) · *ft*
+- [Restaurant review: St John, Marylebone — ‘breathtaking’](1cfd67e0-0cfb-4de8-999f-f7aaad8a9fbb.md) · *ft*
+- [How the right tore themselves apart](0ddd5fda-f20c-446e-a7b0-649a90431941.md) · *ft*
+- [Halfords warns on profits after staff shortages take toll](57a5d341-11e1-41a1-be2f-f7dce47416f1.md) · *ft*
+- [BYD aims to become India’s second-largest electric-car maker](07af69d2-a685-4ec0-b8e1-7f5b362627bb.md) · *ft*
+- [The oil lobby’s 2023 priorities](d42d4f7b-1179-4a27-bf96-68469adba6f2.md) · *markets*
+- [Flying car, anyone?](87b1ee8b-e856-40a5-aa57-62340ff3d8c8.md) · *technology*
+- [The fight for Disney: Magic Kingdom prepares for battle with Nelson Peltz](109d2cc7-f3e0-496d-a400-6d2b8230bca3.md) · *ft*
+- [Virgin Orbit pledges to return for new UK satellite launch](250b6742-a0a6-4a96-bca6-d7a61883a975.md) · *ft*
+- [Hot property: five homes for sale in the Swiss Alps](2dd1e813-92d9-4bf5-8c04-e0dfc626437c.md) · *ft*
+- [DCG’s crypto broker Genesis owes creditors more than $3bn](eb22bfab-ef05-48ce-83de-ebb904a35dca.md) · *markets*
+- [F@*$#*!](17eb1466-6659-42af-be24-e27d3ac69aa8.md) · *alphaville*
 - [M&S clothing sales hit Christmas high after years of pain](aca7d3c5-4a67-4f77-8aca-a55d16157214.md) · *ft*
+- [Welsh government to propose £1,000 payment to NHS staff](1caf2688-d45e-4ae2-b8d3-b00f24649ff2.md) · *ft*
 - [Quantum computing is harder than herding kittens](79054c7b-9c25-49e7-9301-baf59bb011d1.md) · *technology*
+- [Ubisoft: pirate game is a dragging anchor for Assassin’s Creed group](58e30abf-7ebd-417d-9e7b-732699500dbe.md) · *lex* (technology)
+- [Katya Kabanova, Barbican — Simon Rattle elicits majestic playing from the London Symphony Orchestra](094ed1f4-87f3-4bb8-a5d3-dd468f3f4c2a.md) · *ft*
 - [The age of energy abundance could be closer than we think](c703262e-5d46-47d5-a4ae-f27934ce3ec2.md) · *ft*
+- [FirstFT quiz: the week in news](3dc9e8f9-25e5-4aca-9037-890efddf590f.md) · *ft*
+- [US pressures Serbia and Kosovo in effort to stop ‘violence metastasising’](404b3e47-b9fe-4b52-926d-10ad8244e02e.md) · *ft*
+- [The Estate film review — black comedy bungles promising premise](d83220c1-6eb8-4b18-8c94-5fe717b96ddd.md) · *ft*
 - [Tár — Cate Blanchett is wildly magnetic in a film of rare greatness](aef5ae0a-a2de-425e-93b0-41eb1d70cc82.md) · *ft*
+- [Taiwan must not suffer the same fate as Ukraine](187c3c2f-97b2-4abe-982e-8dfba86cecec.md) · *ft*
 - [Half of green claims used to sell products in EU are misleading, Brussels finds](5dde3181-3112-4280-8357-9b7881b7ae4c.md) · *ft*
+- [Sweden discovers biggest rare earths deposit in EU](78706a10-7ea6-445e-835c-ad8dd51b6a34.md) · *markets*
 - [Jeff Beck, rock guitarist, 1944-2023](a4eb0cef-e7cd-47c7-a470-f14351479992.md) · *ft*
+- [The best body serums](4aaeea95-c53a-464d-ae1d-287be4e82059.md) · *ft*
 - [Brexit ‘freedoms’ bill is an accident waiting to happen](47dd0054-7355-4afe-9599-e657931e4d32.md) · *ft*
+- [Apple’s supply chain bet](1297b0b8-7932-427c-accc-e4f4b63a4b55.md) · *technology*
+- [The problem with CEOs and second-hand pessimism](558e8a3b-bbac-4696-80e8-2ccb56c97bdb.md) · *gillian-tett*
+- [UK retail: barring humbug, Christmas sales have gloomier tale to tell](f1aaacce-c32a-47bd-a01c-856c291863c2.md) · *lex*
+- [Madrid region steps up Spanish tax war with new investor incentives](13658cb7-6575-4d50-ad25-b83961e3ff49.md) · *ft*
 - [New policy idea: give older workers money. Because why not?](d3a4be80-6261-46f2-8820-b3114242de91.md) · *alphaville*
+- [Wales first minister defends raising council tax for second homeowners](c7a795c3-fc46-443d-92d6-f6ee5ea78ec8.md) · *ft*
+- [Baillie Gifford admits ‘humbling year’ after $14bn loss on Tesla and Shopify](022d521a-945f-417c-8439-ec4ee6570b49.md) · *markets*
+- [Royal Mail hit by ransomware attack by prolific hacker gang](2ab26050-6b17-4b10-96d1-faeb664f4501.md) · *technology*
+- [SBF is a blogger now](018fbacb-ba86-47e3-9733-500ee341f8ce.md) · *alphaville*
+- [Starmer offers Sunak ‘political cover’ to clinch EU deal on Northern Ireland](20d11f7f-1f5d-48dc-a47d-dd459f45deb1.md) · *ft*
 - [Former LGBT+ adviser warns Sunak against blocking Scottish gender bill](d94c8848-148e-4e74-a18d-627d6787bb3f.md) · *ft*
 - [Walt Disney/Trian: Nelson Peltz’s proxy fight will be affinity war against Bob Iger](2a635d82-d841-4cb8-a60c-a8c9aa77ccdd.md) · *lex*
+- [Net-zero tsar urges ‘step change’ in UK approach to meeting climate targets](3e708179-f8a8-481a-857d-421589c59bcc.md) · *ft*
+- [Carlyle sounds out Wall Street bankers over chief executive role](d6ee7fa8-763d-4b6c-b5e2-7d320870352a.md) · *markets*
+- [FirstFT: Biden faces probe over handling of files](2e4dd528-491f-4269-981e-1478cec465a1.md) · *ft*
 - [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](05b59ed4-df93-4133-83d1-8b46a250de42.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](07245c46-597d-41f4-b79c-46a8ea8b1184.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](0deb9a7b-a171-4b83-8cee-8648b65486e3.md) · *ft*
 - [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](0e370ee6-c9ed-459f-a3c6-5809eec55ae4.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](0f57a8e5-5662-42a8-88c6-810b12cc7321.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](11a1bf1c-810a-4d0c-a5c7-8ce3a9a863f3.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](1594b1a4-9864-46c9-adb9-bc573a914ddd.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](219cc68d-39b1-4b64-8a34-ab52bb2ddf55.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](292a40d1-39c2-42bb-8b33-e0298c6f2338.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](2eeb2132-c39f-481f-b80a-0db0fb32bf1a.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](3b3855ca-7536-4141-8dde-d8e53ce44635.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](45ba1a06-6ba0-4e1a-b662-23f244b1619c.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](56740a07-8220-4330-a7c0-cdb0592ab540.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](5cdf9643-0ed0-446c-8970-698c1b1fe251.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](637a2833-b0c8-495d-bf50-45950475f146.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](6ddba7e5-d278-4d9b-84d9-ba90f1ee4100.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](84b5bcad-b352-462e-bc4a-c9fab292ddc7.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](87e2db14-bd89-4765-bb2d-0e856bdd1968.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](8ed24d8f-dd6b-4619-9de3-68aca2ca3a33.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](92d84d70-4a42-40b7-90ee-0968d342ed6e.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](a0100f65-340c-4063-9263-83d55d985121.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](ae6c2a34-d259-409a-bdea-2d963553d5d5.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](afe3d912-4e65-4d93-990d-430b13881324.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](b8854f0c-e381-4275-946b-f392ee359972.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](bc045f6e-35d3-4d67-8da6-0c4851c77529.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](c6eac550-6cec-4ed6-b1b5-cd22188be18c.md) · *ft*
 - [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](cef71023-414d-46ba-933d-d13e71dc32d5.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](e389549e-85f0-45b6-ae5c-098a058359ed.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](e3c7bf76-a016-4c52-a2f2-99681ea0af49.md) · *ft*
 - [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](e776d548-5d4b-4a81-9f03-330bdaafc99b.md) · *ft*
 - [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](e89ef49c-60c2-43d2-b295-9353fd9153b7.md) · *ft*
+- [Brazil seeks to tackle deficit with ambitious economic programme](1b297b16-5b19-4cb5-b0fd-de77f6f1f1a5.md) · *ft*
+- [Correction: Ahmedabad](4db60982-2aa1-438d-a4c8-6a61b64e918f.md) · *ft*

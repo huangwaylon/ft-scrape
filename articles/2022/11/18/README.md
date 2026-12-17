@@ -1,6 +1,6 @@
 # 2022-11-18
 
-148 articles · [November 2022](../README.md)
+151 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,255](517052a3-b34d-49a5-94a7-322baebe6940.md) · *ft*
 - [Letter: Art vandalism is odd way to defend a common future](9a08b6c2-50dd-45a3-a68c-4721d45f3886.md) · *ft*
@@ -9,6 +9,7 @@
 - [‘We’re not ready’: threat of Covid exit wave stymies China’s reopening](392a603d-5f6f-4270-bec2-41e5da69cc67.md) · *ft*
 - [‘A remarkable job’: how Russia and China buckled in the face of a united G20](44647086-b594-4553-9fd4-0476e877a04a.md) · *ft*
 - [Chancellor Hunt unveils austerity plans with tax rises and public spending cuts](aeee9497-d01b-4656-9e58-e49febbbc8fc.md) · *ft*
+- [Letter: A Datawatch chart FT readers are sure to notice](bff97cd9-18ae-4138-acea-24128ccf4055.md) · *ft*
 - [Letter: Negotiations at COP27 ignore conflict sensitivity](afb599e8-2304-4929-901d-169b61ebf864.md) · *ft*
 - [Letter: Paper preference can mark you out in the digital world](689652c5-9b32-44c6-8a1d-30ea1f006c6a.md) · *gillian-tett*
 - [More Twitter employees exit after Elon Musk’s ‘hardcore’ deadline](e0bcd69c-e010-4dfa-8599-e17469c69c5f.md) · *technology*
@@ -127,6 +128,7 @@
 - [Hunt acknowledges Brexit effect on UK trade but says barriers can be lifted](9c288c28-835c-4bcc-96c7-b9b120205927.md) · *ft*
 - [Tory MPs hit out at Hunt’s tax rises](efeba04f-2f9f-43ca-b2ec-fc25a63217b1.md) · *ft*
 - [FTX: inside the crypto exchange that ‘accidentally’ lost $8bn](913ff750-d1f4-486a-9801-e05be20041c1.md) · *markets* (technology)
+- [Garland appoints special counsel to oversee investigations into Trump](bb6afedd-9b34-4709-adec-ad7391a5aa53.md) · *ft*
 - [Gay dating app Grindr soars on stock market debut](9221eb2b-83d6-4a9e-bde6-5581ed2b21d1.md) · *markets* (equities, technology)
 - [UK government under fire over ‘inexplicable’ Bulb decision](c26cad7f-92b8-4335-a4eb-7dd4ec65af23.md) · *ft*
 - [European fighter jet project moves into next phase](f6a2028f-2001-440f-91db-9e13dcdb8127.md) · *ft*
@@ -146,6 +148,7 @@
 - [Letter: I feel another T-shirt slogan coming on](170d5bce-29ef-42d4-8494-462fc4165c11.md) · *ft*
 - [A vainglorious takeover of an Icelandic fishery](bf647461-d07b-42b0-92bd-f9270da88d7e.md) · *ft*
 - [Letter: A victory lap for the Blue Team, not an objective analysis](b5f397ba-23c5-47ca-8f9e-3bb9de5d4a43.md) · *ft*
+- [When we listen, we learn](bd47bb30-a7e2-49ff-8f80-c6b461f40f20.md) · *ft*
 - [Letter from Belgrade](d9e9419d-b4ef-4530-8c45-01fe16fe67d3.md) · *ft*
 - [How the humanities lost their prestige](9e28bef9-39a2-4f44-9494-8610d7dd6a7c.md) · *ft*
 - [In the Bunker: Boris Johnson’s last stand](e6d6c253-45a1-4c53-9621-405e2e1507e6.md) · *ft*

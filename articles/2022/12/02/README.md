@@ -1,6 +1,6 @@
 # 2022-12-02
 
-135 articles · [December 2022](../README.md)
+137 articles · [December 2022](../README.md)
 
 - [Buckingham Palace aide resigns following racist incident](cdcf76de-a86f-40d6-aa90-43dbde6faa70.md) · *ft*
 - [FT Crossword: Number 17,267](e2e537ac-8f25-4f34-9587-5376872ff64b.md) · *ft*
@@ -13,6 +13,7 @@
 - [Letter: New hospitals are part of productivity virtuous circle](4565ad7a-02a3-4d65-a8f5-a838ad211e71.md) · *ft*
 - [Letter: Fate of Russia’s T-bills are not a factor — apparently](3f80f282-a671-4e0c-92d2-080234f22ec8.md) · *ft*
 - [Letter: Proof ‘magic money tree’ economics is alive and well](f4ce5058-be36-435e-9281-b7fe9a5044bd.md) · *ft*
+- [Letter: How policymakers avoid a ‘cascade of tipping points’](0472dc81-2b47-46bb-9f07-fd747796e4bf.md) · *martin-wolf*
 - [Crypto exchange AAX’s freeze on withdrawals sparks desperate search for funds](7f115a0e-65dd-4644-a002-15720232935f.md) · *markets*
 - [The false promises of a bank ringfencing boom](88c848fc-a865-4bdd-bbac-a536dd41241b.md) · *markets*
 - [Gold still adds a little lustre to a very well-diversified portfolio](3e3ebe8f-9593-44e7-bca9-cdac0f6284ba.md) · *markets*
@@ -73,6 +74,7 @@
 - [Wodehouse lightens the woes](02c71b3d-8569-4045-9364-6bd01ad9f232.md) · *ft*
 - [The remarkable life of Sir Terence Conran reflected in 392 auction lots](320a14b2-1ccc-40ac-98d9-b4b0a5f6e5b2.md) · *ft*
 - [Animal Life — a search for light in a long, dark Icelandic winter](5e4a1062-dac6-4248-8717-ff1d1a1b330a.md) · *ft*
+- [Sajid Javid held talks with Pimco about career after politics](cb04f098-442f-4bb1-b661-e35f69af2a56.md) · *ft*
 - [Investors launch new initiative to target the ‘S’ in ESG](c2a24202-d4ff-4ada-8bec-42a9c413453f.md) · *markets*
 - [International Film Festival of India ranges from noisy bravado to quiet delights](3f9aaad1-f0bf-4f93-ab96-20f9c1364175.md) · *ft*
 - [How to restore a house to imperfection](b5246ffb-28a6-467b-98aa-a0812fc38ff5.md) · *ft*

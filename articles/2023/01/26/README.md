@@ -1,0 +1,50 @@
+# 2023-01-26
+
+46 articles · [January 2023](../README.md)
+
+- [FT Crossword: Number 17,315](457ba7f5-c633-4349-a883-5fb98d92fccb.md) · *ft*
+- [British car production falls to lowest level since 1950s](97eacb37-58e7-4b9a-ab1e-b1ba2ba9c427.md) · *ft*
+- [Super-luxe buys with the feelgood factor](6bf8f144-fce8-4f70-b655-6df3612d7b8f.md) · *ft*
+- [CBDCs are set to transform how payments are made](c5042679-d4d5-4fcc-9e01-7781c339a7f7.md) · *markets*
+- [‘They need the parts’: Aircraft shortage fuels boom for repair shops](ca25c9af-f8a1-4ee4-b2ef-fbeb54a84589.md) · *ft*
+- [DWS unveils ETFs targeting UN sustainable development goals](4c5cd7b3-86dd-4327-901d-5713d0f4aa40.md) · *markets*
+- [Lack of clinical academics threatens NHS research and teaching, say peers](b5b9fe7f-7169-4ae6-a97b-cd98fe346ffe.md) · *ft*
+- [George Takei stars in Allegiance, a gripping musical about Japanese internment — review](4d4189c5-a533-4667-a3d2-46686bc88c5e.md) · *ft*
+- [Five stars for The Fabelmans — Spielberg’s Oscar-nominated memoir of his youth](6d0643a7-991d-4981-84c0-8f20a74c499d.md) · *ft*
+- [US economy beats expectations with 2.9% growth](fbba8bba-b96b-498e-884c-fdd7be1b102f.md) · *ft*
+- [Philippines caught in the line of fire](2b5be916-4fc2-43cf-9ea9-a532c7a2ce6d.md) · *ft*
+- [Philippines caught in the line of fire](c53267fd-75af-4471-9d17-463222caa131.md) · *ft*
+- [The magic of an SDR-denominated bond](60a9e577-0bd3-4898-ac18-6ea9ff3573dd.md) · *alphaville* (markets)
+- [Philippines records strongest economic growth in more than 40 years](bae5919d-f8eb-4b40-87b4-9f8e769615d2.md) · *ft*
+- [Kyiv rocked by explosions as Russian barrage targets cities across Ukraine](715854a4-eebe-4249-8c39-d0e9229c100a.md) · *ft*
+- [The North Circular’s Ace Cafe is destination dining for the authentic British fry-up — restaurant review](a20e0a48-4d3a-4351-bfad-46a7d2111011.md) · *ft*
+- [Diageo shares fall as US sales growth slows](0018079e-24e1-41fd-a387-eebe1771d178.md) · *ft*
+- [Europe cannot afford to engage in tit-for-tat with the US](0bf3708d-20fe-4700-8702-bd0f6ef5591e.md) · *ft*
+- [Big Oil’s cash bonanza](2840f454-6203-4c92-882b-d9a0637c61cb.md) · *markets*
+- [Blackstone faces $5bn of withdrawal requests from more property funds](c29db9cd-f534-4728-b050-3c8f97f53ad7.md) · *markets*
+- [Wizz Air losses narrow as ticket prices rise](bd369337-8d6f-4a92-b474-55367a85d1af.md) · *ft*
+- [Smartphones: better kit could depress long-term growth](49892685-47fb-425f-8b4b-99d84065cf6a.md) · *lex* (technology)
+- [Royal Mail takes £200mn hit from postal strikes](8c68dc3d-c28b-48ca-92b9-6c0b6b907fdd.md) · *ft*
+- [Party City: volatile helium costs forces retailer to rethink its business](520865c5-86f9-465b-9632-bd2a94a2e7d5.md) · *markets* (lex)
+- [Shell reviews UK and EU household energy supply businesses](d06c0b3d-1af2-4a96-b607-f5c9db92b76d.md) · *ft*
+- [Asda puts 300 jobs at risk and 4,000 face pay cuts](b087d1f2-e04f-415e-a62f-6a40046893dd.md) · *ft*
+- [Plane film review — Gerard Butler flies out of a storm and into disaster](20de0324-73cf-4ec4-969d-2129fd0b6ca0.md) · *ft*
+- [How the new fund leaves universities feeling short-changed](4a1faf26-0a6e-4b8d-b167-c5aae528eb60.md) · *ft*
+- [US designates Wagner a ‘transnational criminal organisation’](99ac07c6-7b1e-4e27-a18f-bf80fc502cec.md) · *ft*
+- [Vanguard’s net inflows fall by half to $151bn](9051a45f-c7f4-411f-bc12-aaea4bc21920.md) · *markets*
+- [Russia bans largest independent news website Meduza](bae1d751-f032-4662-a346-873c91740472.md) · *technology*
+- [At haute couture, everything’s a circus](3e89e0ac-872f-42bc-acab-e278e0192658.md) · *ft*
+- [Bye-bye massages and free food: Big Tech cuts back perks](c00d4d0c-48c6-4e94-a35c-8421c8ce4367.md) · *technology*
+- [Worsening VAT registration cliff edge prompts calls for UK reform](618bfe59-a1f9-4fc1-b128-acb564eacfe3.md) · *ft*
+- [FirstFT: US economy surprises](c6670a50-1579-471f-a4a2-9314ed01afb1.md) · *gillian-tett*
+- [Bed Bath & Beyond says it received default notice from JPMorgan](9d44cb8c-f296-4a63-8ad7-5352689c24d9.md) · *ft*
+- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](215d7710-1b9f-42f0-9b2b-d0ef89308df3.md) · *ft*
+- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](31eef610-73d5-4986-96e2-ae66841dd6a2.md) · *ft*
+- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](3b10c8d2-e133-4635-801b-69257f3bb63b.md) · *ft*
+- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](457fc151-b90b-42ad-8c19-2a0853f21a37.md) · *ft*
+- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](5beba556-1de5-4a2c-94da-2f9091fa90d1.md) · *ft*
+- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](5bfcf860-04a2-44c1-98b5-4d7f5bc3da69.md) · *ft*
+- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](969af95b-c5fe-4ebc-8ea0-a6168c75cfad.md) · *ft*
+- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](b7dddcd1-38dc-4914-aac3-68ab62e2d6a1.md) · *ft*
+- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](bffdb002-7ebb-4935-87f6-21b5a001cced.md) · *ft*
+- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](e79a7f6e-7c95-47b3-99f6-67944e3e30d6.md) · *ft*

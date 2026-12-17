@@ -1,45 +1,107 @@
 # 2023-01-04
 
-41 articles · [January 2023](../README.md)
+103 articles · [January 2023](../README.md)
 
+- [Letter: Some facts omitted in tale of Dostoyevskian intrigue](d6b81ca2-c3c0-4066-89fa-a41b755dfd09.md) · *ft*
+- [Letter: The divergence in UK life expectancy is disturbing](0991b66e-aa8f-434d-80cb-db9bd1f0c2a2.md) · *ft*
 - [FT Crossword: Number 17,296](332fe654-15ce-465c-8084-859fb17c6fb9.md) · *ft*
+- [Letter: Enabling grid connections for electric vehicles is key](c35dcd48-8591-42c6-9ce5-3db67a705b00.md) · *ft*
+- [Letter: Of late, Beijing has been good at halting growth](23e63b19-16c4-4b7e-b7e5-6aa87f700088.md) · *ft*
 - [Letter: China’s decoupling could be to the west’s benefit](4e96e980-5666-4cfc-ae92-afc391e10a78.md) · *ft*
+- [Letter: Your rail analysis suffers from leaves on the tracks](1fa9be78-28bc-4441-a115-415bf96ab58b.md) · *ft*
 - [UK food inflation hits 13.3%, retail sector data find](8f626f16-0cd3-4149-b776-0b59e3c39653.md) · *ft*
+- [Letter: Why Amazon’s advertising revenue is not what it seems](e1969f6e-85ce-42aa-9149-ca21a8a895ad.md) · *ft*
 - [China ESG reckoning looms for investors](55058f28-8c47-40c8-9919-8ded9daa53e9.md) · *markets* (equities, technology)
+- [Pakistan taps Chinese credit for railway upgrade despite debt crisis](44c26d5c-97d2-4181-b5a4-9ef66ce776db.md) · *ft*
 - [US regulator moves to expand access to abortion pills](140fe35c-6585-4292-ad3e-3f3d3318a703.md) · *ft*
+- [UK universities turn to philanthropy to bolster finances](97363e76-6500-4427-af7d-f97e0b5d9fe7.md) · *ft*
 - [UK rail chaos increases demand for cars](1dc7bceb-682c-4565-bfd4-f0ac51d77b0c.md) · *ft*
 - [Do you need the C-suite check-up?](534b130e-4744-4895-a52d-088a40eb1c38.md) · *ft*
+- [Japan’s nuclear restart hit by engineer and manufacturing capacity shortages](e179ece0-6e0b-4ce7-98b5-30ae01d41501.md) · *ft*
+- [What we can learn from 300-year-old bubbles](40796ac2-8a9e-44d7-81b5-fae0b9b764d4.md) · *ft*
+- [Frozen Head is an improbably jolly podcast about death and cryonics](e012efd4-3f43-4fcf-8d0b-ab1646bd0893.md) · *ft*
+- [Chip designer Arm targets car market for growth](a09c4500-27ae-42d7-8b3f-e6d13f1b3f3b.md) · *technology*
+- [FTX failure forces rethink on global sports sponsorship](c75c82ad-9fab-491a-b876-d1ed5b546131.md) · *markets*
+- [We may be entering Covid’s least predictable year yet](75148fa6-689b-4a97-b4e2-7991cef81ded.md) · *ft*
 - [Israel’s rightward shift stokes alarm over threat to West Bank stability](3d1939bb-8ebf-4421-afeb-0242809b191e.md) · *ft*
+- [This UK steel bailout requires a hands-on approach](82b32e00-d95b-4546-8acd-80c97be5dd34.md) · *markets*
 - [If These Walls Could Sing review — charming history of Abbey Road Studios](a0622230-b7c5-4675-a9bb-d1459908ad55.md) · *ft*
 - [Why a Tamil classic makes a perfect start to 2023](a2596ae4-1a04-49d3-a024-6c9eef7ef529.md) · *ft*
+- [Hollywood executives brace for ‘year of turmoil’ in 2023](f1eeafee-fb4a-42b1-9c6c-ed67a2ca15ab.md) · *technology*
 - [The new Gulf sovereign wealth fund boom](33a985a5-6955-4f44-869f-82e82e620581.md) · *ft*
 - [‘Invulnerable’ MEPs set to test EU’s bid to raise ethical standards](5ba1c9b8-617c-4288-ad9a-74f67810f9f0.md) · *ft*
 - [Apple and Tesla start 2023 on the wrong foot](a1a118ac-d49b-4182-929a-51b8942122b2.md) · *ft*
+- [Private markets are not a crisis risk](c7baab2f-1c99-4511-98d8-65ab42f70116.md) · *unhedged* (markets)
+- [Further reading](dea5c5ba-5bdb-4833-b6a2-4f1160939866.md) · *alphaville*
 - [Cash is not the only answer to our crumbling NHS](737298b2-1e85-475a-ad5d-225339de91ac.md) · *ft*
+- [British household energy bills likely to be lower after warm weather](6d21f023-54c4-47cb-8608-1689fde2d05a.md) · *ft*
+- [UK mortgage approvals fall to lowest level since June 2020](bca1da1b-a2c2-4d4e-bcf7-8736373e22a4.md) · *ft*
+- [Saunas — so hot right now](c5d07500-7cbb-4b13-8bb4-81113adfb901.md) · *ft*
 - [Boris Johnson is the itch Tories must stop scratching](0da32a8c-b065-4b97-8a71-7e48bf49175e.md) · *ft*
+- [ESG themes to watch in 2023](e8b319c4-5231-426a-95dc-310053e41db1.md) · *markets* (gillian-tett)
+- [About that $4bn BREIT deal](e6e9a2d9-aa93-4c52-9c17-2e70aaa540f7.md) · *alphaville*
+- [Resurgent Chinese travel would reset the country’s global image](9a42ce32-3c54-4b9e-a0b0-91236cd69e31.md) · *ft*
 - [Indian tribunal rejects Google attempt to block $162mn antitrust fine](9bc1c138-94d5-4bb8-bac4-8b8459f8f00f.md) · *technology*
+- [Discount retailer Wilko secures fresh funding after pandemic hit](1c2b7f90-8421-4d66-956e-8634c64ad098.md) · *ft*
+- [Ant: digital renminbi poses big risk to payments business](cb237f77-9590-406c-9c9f-10d9137f066c.md) · *markets* (lex, technology)
+- [Chinese battery makers strengthen grip on global supply](0d2553ad-e512-4979-af1b-39d08397de82.md) · *ft*
+- [Buy-to-let/Paragon: soaring inflation may catch lenders out](b6412bea-7b37-4a35-aa60-e4b2dd01bf00.md) · *lex*
+- [Salesforce to cut 10% of staff as it reverses pandemic hiring spree](98f8b375-0b8c-428a-bbf4-f281704ad1de.md) · *technology*
+- [Rishi Sunak promises action on UK growth and NHS waiting lists](a9e78359-1be0-40c5-822f-86b73c485376.md) · *ft*
 - [House at impasse as McCarthy fails to clinch Speaker post after six ballots](8db7bcf4-0012-4586-a818-3bce9d3aedf5.md) · *ft*
+- [Ukraine’s state ballet sends defiant message with lively Giselle — review](7205e4b8-ce98-4d3d-97ff-2e89182702d2.md) · *ft*
+- [Sainsbury’s raises hourly pay to £11](1b98805a-7eaa-48c8-9239-f06850c43b16.md) · *ft*
+- [Olaf Scholz under pressure over ‘embarrassing’ defence minister](2941dc8d-4b01-4260-9463-6ec4c499d252.md) · *ft*
 - [UK supermarkets: taking an inflationary bullet for Team GB](356507a7-0f5b-42c3-8df2-1cf925566f20.md) · *lex*
+- [Italy, India, and the bumpy road to cashless payments](dc6bda1c-61ad-4d0d-aebb-571adcb37811.md) · *markets*
+- [Kaleidoscope, Netflix — heist series makes the viewer choose](30da167e-8f2a-4797-a842-dec2a673be79.md) · *ft*
+- [Seven scents to make you happy](fcf9b2e9-e08a-4a52-bdf2-ecc7ddd5c467.md) · *ft*
+- [Coinbase reaches $100mn settlement with US regulators](d2567991-aeea-4945-b331-439a2a44d827.md) · *markets* (technology)
 - [BlackRock extends block on UK property fund redemptions](38e2fbc8-7f02-40fa-94eb-3cd553c989f1.md) · *markets*
 - [Meta fined almost €400mn over EU privacy rule violations](5f8240af-865a-4cf6-8a5a-4d6cf1d5fcb1.md) · *technology*
 - [China has under-represented its number of Covid deaths, says WHO](6e45f53b-d9f2-452e-b4ad-e3a2c82a3aa5.md) · *ft*
+- [China and Philippines vow to handle maritime tensions with ‘friendly consultations’](e54a08d3-f3c5-4cf7-bcff-d153a0ad8b1c.md) · *ft*
 - [Gas and oil prices sink on back of warm weather and economic worries](c12ba784-4afa-4685-af75-6135b95da923.md) · *markets*
+- [Contract bridge: Awareness of card position demands attempt at simple endplay](9d65442a-4737-4e80-8a27-3a2a38642bce.md) · *ft*
+- [Pharmacists in UK and US report shortage of cold and flu medicines](7f3ff5c0-a09e-40ce-91bd-721215bd0c70.md) · *ft*
 - [Brazil’s Lula can only succeed through pragmatism](1bf90c4b-f20a-4370-b824-3c246f854dea.md) · *ft-view*
+- [Cloud/Salesforce: secular growth will dispel cyclical thunder heads](c489f6ad-a385-44a8-bc1c-4a13e226cf57.md) · *lex* (technology)
+- [Tesla’s Springfield Gorge trajectory](328caf09-a50f-4f98-bada-7ba9fe757211.md) · *alphaville*
+- [UK taxpayers face losses from fraud and error in Covid support claims](dbcd532f-fe7e-4601-bef1-09c8040be209.md) · *ft*
+- [Fed wants ‘more evidence’ of easing inflation and backs fresh rate rises](f2a12a8a-fa88-4b02-abe0-647664dfe038.md) · *ft*
+- [England’s teachers warn extra funding needed to make maths compulsory until 18](c4da5db4-82d0-46a0-bf6e-52739cf84287.md) · *ft*
+- [Sunak outlines two-part plan for his premiership](e1891e7a-dd33-44ea-a172-04f2378554d1.md) · *ft*
 - [Ryanair forecasts take flight after bumper holiday season](d9dd2f2f-928a-4458-a919-e62200b1574b.md) · *ft*
+- [France to send ‘tank killer’ armoured vehicles to Ukraine](df87839b-a7cc-445e-9672-1a225b7b8148.md) · *ft*
 - [FirstFT: US inflation has not ‘turned the corner yet’](0df12329-60e6-447e-9da6-708416848905.md) · *ft*
+- [Kevin McCarthy and the crisis of Republican governance](68d9db00-d047-44c1-a0b2-d538163da03d.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](000f8f40-30d4-4cf5-9e1b-bddc38cb7022.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](01edb105-43fa-4433-96f7-ea0d001c46a2.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](02e5f477-7e22-4805-bff5-c0f7dc7d0f9a.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](036af4bc-85a8-42fa-86d9-97f4ddce8a8a.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](1a519c34-5acc-422f-a354-3419eeb76b89.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](29f1e4e9-862f-4456-93a6-1c2b2b43665c.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](3e8b03d8-3b43-498f-9ce8-f083e6fa3a35.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](48cce2e0-60ed-47da-b3d2-70d8a4d27413.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](4bdbe429-91f4-4593-8f61-627cf56cf7c7.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](58648514-f8f9-411c-9896-a778c4573ba6.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](6ee954d6-0df9-4aad-ab75-f7241cf81723.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](749805f5-9f6e-403f-8d60-bf9417e1d429.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](77014fec-3fba-4d07-9908-7bed46532b1e.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](78bb165e-03a7-47e9-b19b-3555ecc9ddb0.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](9f1bfcac-54b8-499e-b9d6-2221479dc00a.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](ad200279-b67e-46ea-b87a-e56559504394.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](b3d909e5-70b3-4c47-8d53-b43d14a5f4e0.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](b68d2926-e6bb-4b9c-b220-369aba8c9aa4.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](b74c0609-46bc-481f-8611-f8aa4865f4d9.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](b847ce47-52fb-4166-9adc-3e3e9bb0511e.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](c49e7553-c25b-43b8-b7c6-b45957c4cd5c.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](c7794f79-9aa5-4c15-a532-9e1e5cfd08e1.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](d186e9c8-319f-43a1-99e6-d9bd32a93147.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](d3ea6145-5caa-457a-99f6-5ad6c4c8e5b4.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](e160541c-5c7d-41af-a663-e56221990f4d.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](e71496a1-179d-4512-a2a7-ddee4a063e9e.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](fd4f0cb3-0439-4ce4-b557-bca468c703ef.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](ff61e9ca-6592-4748-b15a-6d536bab3075.md) · *ft*
+- [China EV makers worried by end of subsidies and chip crunch](dd4349b1-b9a3-49c7-bbb8-f5f442b0a111.md) · *ft*
 - [PPE Medpro gave ‘invalid’ accreditation for gowns, UK government claims](7a2093f8-55f8-400f-9176-2225b9193e05.md) · *ft*

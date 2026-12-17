@@ -1,6 +1,6 @@
 # 2022-12-26
 
-23 articles · [December 2022](../README.md)
+25 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,288](afe89444-b145-4ec7-a2c4-f04910310ec0.md) · *ft*
 - [Mainland Chinese vaccine tourists flock to Macau for mRNA Covid jabs](d89551a9-4f7e-434f-94d8-05c3dc93da81.md) · *ft*
@@ -20,8 +20,10 @@
 - [Cyber attacks set to become ‘uninsurable’, says Zurich chief](63ea94fa-c6fc-449f-b2b8-ea29cc83637d.md) · *technology*
 - [Carbon credit groups seek to expand investor appeal](10988960-465a-4e8e-a7c9-a0687a1abf8f.md) · *ft*
 - [Saudi Arabia celebrates step change in Christmas festivities](d50988b0-f9b6-4f0c-8ae4-52c91ea79cb2.md) · *ft*
+- [Prominent Algerian journalist Ihsane El-Kadi arrested](39506837-a4d6-443b-87c9-05bcb629ec0f.md) · *ft*
 - [US airline passengers hit by more chaos after deadly snowstorm](f2962ed8-fb9c-4c86-97aa-7704c704a053.md) · *ft*
 - [‘My best discovery of 2022’ by the HTSI Aesthetes](6958d8f0-9659-4688-8eff-437bf69e0ba4.md) · *ft*
 - [UK shoppers return to Boxing Day sales but spending expected to be down](6485908f-c8b9-4d6f-a6cb-54371e0cbcb1.md) · *ft*
+- [China scraps inbound quarantine rules in decisive break with zero-Covid regime](eb8530d3-414f-4e65-8ce5-09fba3dbee14.md) · *ft*
 - [FirstFT: New York snowstorm death toll rises](c36b1347-28f9-45b7-91c1-2b65c1c8f01d.md) · *ft*
 - [Apple to start making MacBooks in Vietnam by mid-2023](575009cf-450b-4dfd-ad41-ea913dfaa23e.md) · *technology*

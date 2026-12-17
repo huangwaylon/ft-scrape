@@ -1,6 +1,6 @@
 # 2022-11-28
 
-168 articles · [November 2022](../README.md)
+171 articles · [November 2022](../README.md)
 
 - [Letter: Southern Water ‘among the best in the industry’](a9b01e43-9620-41cf-8ef0-5385a0f97e4a.md) · *ft*
 - [Letter: Mundane reason agents are hard to track down](cfdfad4c-f3a8-4d8e-a68e-e9b6c3152811.md) · *ft*
@@ -159,12 +159,15 @@
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](aad14285-ee86-431d-a653-73fdd7b9acd2.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](aecc352b-fc66-4899-a96b-cbebf109e47f.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](b2ffb3e9-5856-4468-8755-7d38bd2d1dba.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](bfd70331-946d-40c0-a046-109cfd99a73b.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](c1e19fc8-a3b9-4215-a6f0-87ba1ec7407b.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](c2a8275f-6f54-453c-a141-fb945d01a713.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](c2d1d802-0ff7-47bb-8138-2574ae925fc9.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](c5914f71-0d11-4e72-8200-e63238d85677.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](c5afed6a-87ea-48cc-9915-f12390441f00.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](dd7bb85c-4a0d-4b70-935f-a0b99377b49f.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](e1fee518-a241-463e-a960-3a5b87f808b6.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](edb8a083-3d78-489f-ae7f-59016befeb41.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](f2213580-052f-46c7-825d-65ee7e49537e.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](f39ed428-99b0-4dcb-910b-6e13004e313c.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](f4de199c-9b5b-4d97-8020-d746208b46b4.md) · *ft*

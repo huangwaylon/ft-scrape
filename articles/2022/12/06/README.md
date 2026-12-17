@@ -1,6 +1,6 @@
 # 2022-12-06
 
-159 articles · [December 2022](../README.md)
+166 articles · [December 2022](../README.md)
 
 - [Investors need to adapt to the new multipolar world](eb438152-c9bd-467b-b468-6a103aa4216c.md) · *markets* (equities)
 - [FT Crossword: Number 17,270](3ddc7149-efa3-4023-a128-5172ead54514.md) · *ft*
@@ -33,6 +33,7 @@
 - [The lawyers ready to face an uncertain world](40b6f8b4-3326-4659-88b6-2c935ef87152.md) · *ft*
 - [Legal leaders for an era of change](a1a9251e-1331-4c70-9168-c93ba8bdedf0.md) · *ft*
 - [Goldman thinks good news is good news again](5768ff9a-2513-4ac2-9a72-7cfe37b57600.md) · *alphaville*
+- [North America Innovative Lawyers Awards 2022: the winners](baf5d644-99a1-4776-8bbf-f66d2390d4cd.md) · *ft*
 - [Winter power collapse forces legal action in Lone Star State](779520fb-74f6-434a-957a-919652c19e1b.md) · *ft*
 - [Why I’m hooked on the ‘Super Mario’ trailer](2ae038a5-e091-4bc0-b881-b34840794bf7.md) · *technology*
 - [Political ‘firestorm’ spurs demand for all-in-one employment law services](214c1d5d-c6bc-4a32-b574-f663c83dfc8b.md) · *ft*
@@ -75,10 +76,12 @@
 - [Louis Vuitton is still dotty about Yayoi Kusama](198207f2-5f5e-441c-b033-7deee8a28feb.md) · *ft*
 - [Meta told to overhaul moderation system for high-profile users such as Donald Trump](73d865e2-68fc-4309-af7f-b44048800d5a.md) · *technology*
 - [US bank Silvergate defends ties to Sam Bankman-Fried’s crypto groups](38ac9101-4642-4acf-92ba-3f7580987deb.md) · *markets*
+- [Great tech for greener living](b3907a59-2561-45c0-bff3-d8c658406bb0.md) · *ft*
 - [The (American) age of ETFs](05a72205-cbfd-4925-bd28-9a2750a52ab2.md) · *alphaville* (markets)
 - [Washington’s reassurance to Rome raises survival hopes for Italy’s biggest refinery](0db899ad-1d7e-43be-bacd-7f6b2f0a1d4f.md) · *markets*
 - [Russian airfield near Ukraine border hit in drone attack, say regional authorities](eed7d82e-f42c-4708-a48a-39caab48943e.md) · *ft*
 - [Marston’s pubs enjoy World Cup boost](8f5a0623-89b6-4281-b998-249296d3a661.md) · *ft*
+- [The year Europe’s innocent worldview fell apart](b2741a76-3cc6-4092-95bb-33b055a63036.md) · *ft*
 - [Is Boris Johnson really the emissary that blockchain needs right now?](9643a519-e61f-4cba-aef5-5d7a3add20cb.md) · *markets*
 - [Why shoot baddies when you could tend crops?](e3a2e9d4-319f-49b7-8a20-ea8da9d4d422.md) · *technology*
 - [What happens when TV intellectuals are given free rein](a405f37f-c35f-4ca4-9b54-23da45ded403.md) · *ft*
@@ -115,7 +118,9 @@
 - [Airbus cuts full-year delivery target amid supply chain woes](c90ce514-dd6c-4024-b1dd-7070e99a2173.md) · *ft*
 - [NRG/Vivint: pricey smart home acquisition is not so smart](73a0b70a-9d32-47fc-9cbb-fc48f44d274c.md) · *lex*
 - [The humbling of Cyril Ramaphosa](cbd24abc-9c53-48cc-b45a-69f65ec4a697.md) · *ft-view*
+- [US bank executives wary on global economic outlook](ad41cce7-6e28-403b-a66a-674ee6e5be25.md) · *ft*
 - [UK financial regulators warned to improve transparency](195094b5-750f-4a73-bb4c-9b64224864ad.md) · *markets*
+- [Sunak moves to lift de facto ban on onshore wind farms in England](c50610e9-0f69-4967-9045-f988750b4e9d.md) · *ft*
 - [Rishi Sunak under pressure to accelerate anti-strike legislation](e8abe985-c454-4b26-8838-ffe1ecc9bbaf.md) · *ft*
 - [Signature says it is ‘not just a crypto bank’ as it sheds deposits](616a6900-43bc-4fa7-bde1-543ae799adfb.md) · *markets*
 - [Trump Organization convicted of tax fraud in Manhattan trial](b6f6dee4-7869-4324-8a19-604bf506fc83.md) · *ft*
@@ -147,6 +152,7 @@
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](8b3ef793-9f4f-4f90-8765-4bd358700a54.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](94572ddc-9eb7-45ba-bc3b-482605c0c4ee.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](a5ddeb40-07ad-4f10-87fe-2fc8a4890813.md) · *ft*
+- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](aff1019c-323d-411a-a806-b151ff9b8ad5.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](b49430d3-0e02-4c9e-bad3-962fd8feea76.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](bcb54445-7689-4d59-a681-929d04c4f629.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](c0f2fcc1-00e9-4368-9316-7c0ff66e53dc.md) · *ft*
@@ -155,6 +161,7 @@
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](d72fd52d-e066-4f2a-8153-2db8f320bfca.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](d83b0586-a4f8-4f57-a75a-d57eaef99e03.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](e0d716ca-c7a3-45aa-beff-336d2cade94a.md) · *ft*
+- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](e2268d36-078d-4fea-ab61-faaa9227e2c9.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](e2cefecc-e677-46f8-9d69-975203a7a555.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](e3c00fb4-ff1a-4688-9fa0-11c80e9afe92.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](ec6936f4-427d-4192-b291-9e8909a4c48b.md) · *ft*

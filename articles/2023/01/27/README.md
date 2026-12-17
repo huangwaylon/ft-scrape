@@ -1,0 +1,55 @@
+# 2023-01-27
+
+51 articles · [January 2023](../README.md)
+
+- [Letter: Plaudits for a heartening defence of capitalism](43000874-a66c-47b9-a978-24f3f2540988.md) · *martin-wolf*
+- [Tanks to be sent to Ukraine](a7caede5-f81e-4615-a185-0f0313a9fec4.md) · *ft*
+- [Adani to launch key share sale in face of fraud allegations](c9414be5-37d5-4414-80c3-88d5f9b94c1e.md) · *ft*
+- [Letter: Verbs to avoid — plunge, plummet and brace](ed190533-989a-4dd9-b0ee-83fd750c95d1.md) · *ft*
+- [Letter: What my history teacher said about the US republic](3f76832e-d686-48a9-b397-37745e70921b.md) · *martin-wolf*
+- [Letter: When a Chanel bag no longer feels shameful](1b4a147b-001a-4e7f-ae3a-f6cc9989e503.md) · *ft*
+- [Brands weigh cost against popularity of watch fairs](2d7e1c45-c26c-40f6-abfc-7bb9f48911f4.md) · *ft*
+- [Finematter digital certificates smooth way for circular jewellery economy](c5763ff7-0652-4e8f-bd2d-6fa584aa85cb.md) · *markets* (technology)
+- [Nigeria’s $11bn court challenge](6b4cc196-515a-4efd-a71f-a2504d6a5ce1.md) · *ft*
+- [Brussels looks at EU-wide ban on inducements for financial advisers](f0084eb7-065f-4318-a597-0ab3ad0a01bb.md) · *markets*
+- [What Lego can teach us about saving the planet](cc6131db-115b-49de-bc37-d0fda7efb6e2.md) · *ft*
+- [Tullow Oil: the end of an era for exploration and production](6031d060-cd0a-454b-ac64-406fa4b7a669.md) · *markets*
+- [Is this the start of a great buy-to-let sell-off?](64a0086c-7c8e-4eca-a259-3fafa0b3e5a6.md) · *ft*
+- [How London’s property market became an inheritocracy](fd29c715-8d12-459c-980e-11b58a4a374c.md) · *ft*
+- [Israeli tech sector warns of economic hit from Netanyahu’s hardline policies](c9a3fe9c-8fda-4be5-b440-957a2dd5cd5f.md) · *technology*
+- [The 60-year, 4,000-mile journey home of Lumumba’s tooth](eca1ba35-aa02-4c5c-b5fa-d93f36ed7c0d.md) · *ft*
+- [Investment regime shift brings turbulence but also offers returns](c0f93793-a157-401d-bf94-0808ce312ed2.md) · *markets* (equities)
+- [Further reading](7edc63dd-9070-46fb-8d5d-a63aafe47c14.md) · *alphaville*
+- [Adani sell-off hits $52bn after short seller targets group](5c0b6174-e66d-4fa5-89a5-6da1d69abdb2.md) · *markets* (equities)
+- [Direct Line chief executive steps down after profit warnings](96c89852-b70b-400b-adad-ab2616dcd142.md) · *ft*
+- [Demand for mourning flowers rises in Covid-hit Chinese province](f47a9fb9-06fb-4f7e-941f-0f71365e0209.md) · *ft*
+- [South Korea’s pension fund forecast to run out in 2055 as demographic crisis hits](e365b51b-abb1-4470-88b8-8fcd91522b92.md) · *ft*
+- [Mad about mimosa](7dd5b850-fcfb-4114-b265-a25598ccfaa2.md) · *ft*
+- [Nuria Val is on the frontline of the plant-based beauty movement](f455fcad-8cbe-4939-8c90-d724340342ca.md) · *ft*
+- [Apparently, crypto vending machines are a priority](556c9de2-a466-4fb8-af71-2cdaade418a2.md) · *alphaville* (markets)
+- [‘It felt like there were no places to live’: Copenhagen’s rental jam](c1abd6a0-08fb-4813-9940-4de49869a50f.md) · *ft*
+- [Create a freestyle kitchen with freestanding units](e77b23cf-6ddd-4972-ab44-a9df7daba11e.md) · *ft*
+- [Hot property: five homes for sale in Boston](3ed9a72e-8389-4f29-b67e-25128624f350.md) · *ft*
+- [Is crypto really riskier than climate change?](47fbd706-968e-4c66-9b50-eb631f24a557.md) · *markets* (gillian-tett)
+- [Russian radio host Alexei Venediktov: ‘We didn’t hear the sound of army boots marching’](88763367-d15b-4a52-8933-806a71f6ea56.md) · *ft*
+- [Big Tech got the pandemic wrong but one company emerged on top](ffa12ac9-cad4-481a-ade7-e43fc708141b.md) · *technology*
+- [Perella Weinberg suspends London-based banker after insider trading probe](f4c907a5-871f-4b98-9e8e-90a60f97ad3e.md) · *markets*
+- [Salesforce appoints new directors in response to activist criticism](d785a66b-253f-44f7-876c-a0d22c97171b.md) · *technology*
+- [Shrinking review — makers of Ted Lasso return with feel-good comedy](d1d2f073-6135-4a51-a988-b4746efcd6f8.md) · *ft*
+- [Anatomy of a scandal: why Zelenskyy launched a corruption crackdown in Ukraine](80a0a3e0-e9e4-45bc-b601-615a676e2637.md) · *ft*
+- [Sainsbury’s/Bestway: stake deal may herald further collaboration](5ec6d0c1-2126-4664-888d-ee58321017c5.md) · *lex*
+- [Directors’ Deals: Share purchases give N Brown a boost](78215a48-a9a5-47c2-bd61-6262ac23fdb7.md) · *markets* (equities)
+- [Correction: Retail investors’ holdings](69bc410a-39d8-4b7f-bf01-a8a4aae735cb.md) · *ft*
+- [Smart money is still wary of the equity rally](c218f765-3dca-457a-8ed2-5817fb9603c8.md) · *markets* (equities)
+- [Uruguay tries to steal the show as a South American film hub](0c59e485-3105-4652-b830-59d5cbf37408.md) · *ft*
+- [Letter: That takes the biscuit!](3346731a-740f-485e-a687-d5c1dfb198c5.md) · *ft*
+- [Letter: Don’t blame podcasts for our book reading failings](1dd341cf-40be-4fe9-9410-fbfbc2e5b1ad.md) · *ft*
+- [Letter: Cities grow organically, with people their lifeblood](b841887d-af1f-4d71-872d-d72eff2a2269.md) · *ft*
+- [Something for the weekend: Quiz time!](9ba29711-9155-4adc-9a41-e4d15585f234.md) · *ft*
+- [Letter: Having an economist as a landlord has its advantages](00a4cc66-3e9a-4380-b7f3-e1d1258798b4.md) · *ft*
+- [Letter: Any debt ceiling solution is likely to be just as silly](1e5caa29-3825-4940-97a5-a579e0197198.md) · *ft*
+- [BBC chair in the spotlight over Boris Johnson loan row](2c492290-61f6-4dc2-acae-84bd01f7be62.md) · *ft*
+- [How (not) to fund the arts](fe4a4cbc-5c10-4213-ae28-b1ab21981c93.md) · *ft*
+- [Jerusalem hit by second shooting after synagogue attack leaves 7 dead](8ab5b001-6604-4a83-9fdb-1c49ee884bd5.md) · *ft*
+- [A legal victory over Google could yet dent Big Tech’s armour](75c28321-4334-4581-a6fc-50b6319dfc38.md) · *technology*
+- [Beijing’s new infrastructure binds Hong Kong to mainland](f691dbb1-386b-4a1c-ba9b-38c0797c84dd.md) · *ft*

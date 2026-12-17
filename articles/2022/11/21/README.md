@@ -1,6 +1,6 @@
 # 2022-11-21
 
-160 articles · [November 2022](../README.md)
+161 articles · [November 2022](../README.md)
 
 - [Letter: An apocalyptic prediction of an uninhabitable world](dc6e1dd8-4a23-48be-b616-56a96cfd70ca.md) · *ft*
 - [Letter: Sustainability, governance and corporate behaviour](c35caeb6-c160-4945-b613-448d4cedb196.md) · *ft*
@@ -117,6 +117,7 @@
 - [Europe’s gas traders and exchanges warn of futures cap risks](a72a7c1c-f59f-439d-b219-1d13403bfe23.md) · *markets*
 - [Can the UK improve its Brexit deal?](96bca126-1889-470c-9e99-96ec88cf8be7.md) · *ft*
 - [FirstFT: Bob Chapek’s rocky final days at Disney](aab0f0d8-16f1-4ee8-b4d5-5dd8b39471a5.md) · *ft*
+- [Penguin Random House’s $2.2bn deal for Simon & Schuster collapses](63f14a36-fb9b-400a-a7c9-e69290c58669.md) · *ft*
 - [Starmer warns businesses of end to ‘low pay and cheap labour’](3539c845-1ee4-4aae-8c2f-b0e693751f23.md) · *ft*
 - [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](007cc8b0-f23a-4950-8535-455a09d1bd81.md) · *ft*
 - [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](04ac18b9-1ed6-45e8-b0e7-2cd97ff1e8a1.md) · *ft*

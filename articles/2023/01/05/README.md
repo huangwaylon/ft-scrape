@@ -1,17 +1,24 @@
 # 2023-01-05
 
-80 articles · [January 2023](../README.md)
+121 articles · [January 2023](../README.md)
 
 - [NHS in terminal crisis](f15af642-b604-4783-a276-ddd01be3733a.md) · *ft*
 - [Letter: The LDI debacle recalls dark days in US markets](53a1d242-f2fb-4732-bcd9-f69bdd6ea805.md) · *ft*
 - [Letter: The laws of business go right back to Babylon](00be6051-e6d4-4717-a41a-7e3248dc59dd.md) · *ft*
+- [Letter: Time and motion is wrong metric for why rail prevails](896e80c6-956a-49f6-8757-784669149820.md) · *ft*
+- [Emi Eu of STPI is a hometown hero in Singapore](d011da7e-343e-4b11-b274-8a3b0cbab3cb.md) · *ft*
 - [Artist Liu Kuo-Sung on his 70-year career marrying east and west](e5f7772c-5873-4ecf-87d8-0dd153390c54.md) · *ft*
 - [New Art SG fair reinforces Singapore’s growing art-world influence](fcf0f351-8493-43f0-8771-037ef60e147e.md) · *ft*
 - [Art in South-east Asia](24c00746-b3d3-4448-b2dc-efdd41673516.md) · *ft*
+- [Gallerist Richard Koh: ‘Younger buyers are coming in — the idea of collecting is different’](31da4f37-60b7-4fbd-9b89-4ee6b7b36626.md) · *ft*
 - [‘Museums aren’t the be-all’: inside Singapore’s independent art scene](483da502-ccf0-4eb7-b51b-82e0399097a7.md) · *ft*
 - [Artist Mit Jai Inn: ‘My work is a process, a living condition, not painting’](8074bcf3-81de-4b94-8854-ca36ec01d5bf.md) · *ft*
+- [UK needs ‘war effort’ to cut energy bills and carbon emissions, say MPs](3fa3951b-0e7c-4258-b9b3-5fd2ecff7f5e.md) · *ft*
 - [UK sales of electric cars overtake diesel for first time](5e0379d4-c8fd-4961-8c63-b8ddd2844a90.md) · *ft*
+- [Taliban’s move to block women aid workers disrupts and divides NGOs](6bdffb37-b0e8-4fba-8e18-e9e93eb23cc7.md) · *ft*
 - [Chinese researchers claim to find way to break encryption using quantum computers](b15680c0-cf31-448d-9eb6-b30426c29b8b.md) · *technology*
+- [Amazon plans to cut 18,000 jobs to rein in costs](0371225d-3131-4937-8af2-03582ca5e44d.md) · *technology*
+- [Glencore shareholders demand more clarity on coal plans](ba8d8d18-d44f-4600-9ef3-27813b849f2f.md) · *markets*
 - [Windfall levy shouldn’t blow UK’s green ambitions off course](6c952368-b51f-40eb-8293-243b75f8e1c8.md) · *ft*
 - [Can awe change the way we see the world?](181bddaa-54c9-493c-92b5-29b7b88a23df.md) · *ft*
 - [Godot at 70: waiting for Beckett’s classic to evolve](2ceb1529-9d35-4975-8317-ba045ba00425.md) · *ft*
@@ -19,56 +26,90 @@
 - [‘Shadow economy’ drives record jump in Spain’s tax revenue](8fc83eba-d947-4926-9b9c-d0d97581334d.md) · *ft*
 - [The stealth smartwatch – and other stress-busting gadgets](989eb25b-4e06-4f0f-a215-236dea93be7a.md) · *technology*
 - [Investors should act as if the Fed put is no longer in place](129d0317-e99c-4d45-bc7a-59627115c391.md) · *markets*
+- [Chicago’s Cboe profits from year of stock market volatility](170d75f3-d354-43d7-9a05-1f6b9579e3ec.md) · *markets*
 - [FT Money’s guide to making the most of an annual report](c3330451-1134-442d-acc7-24e666389b5b.md) · *ft*
 - [Will I have to pay tax on my Welsh properties?](880433fc-1cfe-472f-8777-9b6c3a73a32d.md) · *ft*
 - [The UK’s dream of becoming a ‘science superpower’](a8b2c939-88da-45ca-a74e-9f49bb8c8c1c.md) · *technology*
 - [Volcano hopping in Central America](211176ad-1bf1-4dc6-b24b-ad35ff238a25.md) · *ft*
 - [London’s post-lockdown recovery in offices and hotels trailed European rivals](d824bed0-3d43-4b4a-94ce-025fa7260ce3.md) · *ft*
 - [The great meeting bloat deserves this Shopify purge](1e7d4c15-6626-4a2f-b5c5-e8681d3ff982.md) · *ft*
+- [What next for Putin’s Russia?](168b2960-4cb8-4389-bd91-0355b25c29d1.md) · *ft*
 - [Global regulators to step up scrutiny of risks outside banking system](1a75dee8-ffe1-402b-a890-5c9e84798d85.md) · *markets*
 - [All Sorts of Lives — Katherine Mansfield through her stories](a92ecd8f-1544-47b5-b282-fe8df8681b63.md) · *ft*
 - [How serious is the threat of new Covid-19 variants?](7623c671-6fc7-4e95-a177-594467a5d65e.md) · *ft*
+- [What next for Putin’s Russia?](b2c66a7d-ff28-4179-a75a-829b13f8a80f.md) · *ft*
 - [Falling inflation in Europe](2015b207-2c3a-4754-b1b0-84038759efa1.md) · *ft*
 - [The winners of FT Alphaville’s MOTY](89745b48-78ba-4fc0-bbd3-721f45ff2c20.md) · *alphaville*
 - [Borrell heads to Morocco as EU graft allegations swirl](adcaa15a-ebb8-4213-84ac-f50239f0bd13.md) · *ft*
 - [Tesla shares are no longer insane](f6b5d047-c3d3-4dc7-a4cf-403a480be5fb.md) · *unhedged* (markets)
+- [Next boosts profit guidance after beating Christmas forecasts](323cf044-822f-4477-bb9e-43e5731141ef.md) · *ft*
+- [B&M upgrades forecast after strong December](3cfc0060-b6ca-46ff-b445-0105115788dd.md) · *ft*
 - [Further reading](d4ad9747-6608-4cd7-b107-b19e678fe177.md) · *alphaville*
 - [Sun setting on SPY supremacy](22d3770e-38af-4ecc-9d5a-f565dc88beaf.md) · *alphaville* (markets)
+- [Sunak’s achievable pledges may not be enough to turn the tide by 2024](77dc687b-3895-4884-9e79-72736456e569.md) · *ft*
 - [Global negative-yielding debt wiped out by Japan policy shift](35779b15-ca04-441a-bc3f-507b030ed45f.md) · *markets*
 - [UK boosts payments for farmers after low uptake of post-Brexit scheme](dd755088-cbd1-49fe-97e8-4ce733444ec1.md) · *ft*
 - [When wage inflation is good for you](e7d9dec4-ac74-4696-89c1-21d0d04746b0.md) · *ft*
+- [Why you should be sipping a sea buckthorn](0f563f6a-5b34-44b3-8d3c-d86a0660f0f3.md) · *ft*
 - [Pope Francis presides over funeral for ‘taboo-breaking’ predecessor](f1e12b55-fb2e-4612-9dee-ccaeb1e66b33.md) · *ft*
 - [Saltie Girl, London: seafood with grace and transatlantic flair — restaurant review](a69b14d9-2fec-4c33-82c3-15cd9adb9e03.md) · *ft*
 - [What does it mean to ‘make’ something nowadays?](ec1b0b83-6fcc-4dbb-93ee-41513532fa34.md) · *ft*
 - [OK commuter? Sales slow in Beaconsfield](8f968167-bf1f-45f3-8bf8-f4272328bd7f.md) · *ft*
 - [China and Hong Kong to reopen border as Beijing drops zero-Covid curbs](62f3e313-73b9-4852-8a39-c4717566021f.md) · *ft*
 - [End of the sub-zero bond yield era](b9748a4e-cefd-4b61-a8fb-9d405b62b020.md) · *alphaville* (markets)
+- [OK, 2022 was a disaster for Tesla. What next?](ac5da588-445c-4ce4-b5cf-4caa731fa7bb.md) · *alphaville* (markets, equities)
+- [UK television production companies warn on Channel 4 reforms](feae2d9f-d870-4e63-9f67-6d056235fc1c.md) · *ft*
+- [US and Germany to send armoured fighting vehicles to Ukraine](216fecbc-31be-454b-bec3-9fa253580b15.md) · *ft*
+- [Keir Starmer to review Labour pledge to abolish university tuition fees](1bafcd0f-628e-46bb-b9ae-3a84f3f1e94f.md) · *ft*
 - [SEC intervenes on Binance US bid to buy assets of bankrupt crypto lender](db3dcbe4-e55d-46f4-945f-4ff6bcefc722.md) · *markets*
 - [The natural gas war premium is gone](1c303348-7a02-474e-8ae9-7985a16377c5.md) · *markets*
 - [Equinor and RWE to build hydrogen-ready power plants](e047ef5c-6a9a-46fe-98e4-84093dfb5b54.md) · *markets*
 - [In (partial) defence of Silicon Valley](ae6575ea-2af4-4557-bce2-f924dca7d676.md) · *technology*
+- [Israel’s new government proposes sweeping powers over judiciary](fc0b878e-e6ca-421f-a61a-52e56e6f2621.md) · *ft*
 - [Luxshare/Apple: Chinese AirPods maker trades up to premium iPhones](0cb73e8b-1b4b-4010-8805-615f15984228.md) · *lex* (technology)
+- [UK businesses cut investment as interest rates rise, BoE survey finds](da203e04-4d97-4d35-92b6-22ff00900aa6.md) · *ft*
 - [Chinese carmaker BYD unveils luxury models in global expansion drive](828449b3-b3d6-4c18-85e7-c5a346833846.md) · *ft*
+- [Silvergate shares tumble as crypto bank reveals $8.1bn fall in deposits](69cd8629-278d-4cd5-a3e7-96d2f6c85f34.md) · *markets*
 - [Kevin McCarthy’s fight to become House Speaker drags into fourth day](611d7653-4e03-4b6d-8bbb-1050efcee191.md) · *ft*
 - [American green subsidies change the investment landscape](ea92a443-ece8-4ef7-8809-a53a22f85567.md) · *ft*
+- [China’s housing market teeters between boom and bust](b9f17616-3654-4a04-a778-e7fa66d8a898.md) · *ft*
 - [Air travellers in Europe face more ‘major’ disruption this year](1b4b11cb-5a5a-4508-b177-435a0b43065c.md) · *ft*
 - [UK plans ‘minimum service levels’ for eight sectors under anti-strike law](075c845e-00da-4ce3-8ce6-1437c4397e96.md) · *ft*
+- [The surprising Covid legacy for America’s homeschoolers](0a77bfd8-87ae-448a-b5e4-b8133b0891f4.md) · *ft*
 - [The Strange Survival of Liberal Britain — the pre-first world war age of anxiety](03a7d2cb-4284-4c8e-bc7a-3bff58dabc4c.md) · *ft*
 - [First Abu Dhabi Bank backs away from Standard Chartered bid](88d2aef8-d706-4c53-bc75-5689ad8e9b7f.md) · *ft*
+- [Hot property: five homes for sale with ‘wellness’ features](ed113a46-8a63-4be0-9734-c02eff6a03ea.md) · *ft*
 - [European gas: weathering the coming storm](8b410d45-7dd3-4a56-a83c-8cec4bd41d6f.md) · *lex*
+- [Celsius founder Mashinsky sued for fraud by New York attorney-general](73f60c89-a876-46c0-a2fb-ce7f0b605b19.md) · *markets*
+- [18 ways to style it at the gym](caa83774-5691-4610-9be0-61c5c4ea5b71.md) · *ft*
 - [US to expel more migrants as Joe Biden tries to curb border crossings](1d15ab47-eeca-4b6a-96a4-4cf373821cb3.md) · *ft*
+- [Till film review — meticulous account of a 1950s racist murder](630142ce-a617-4ee9-bab1-54e277fbd26f.md) · *ft*
 - [‘Social tariff’ needed in Britain as high energy bills set to endure](72cd7111-8306-4840-92af-7bd4b6f99b1c.md) · *ft*
+- [A Man Called Otto film review — Tom Hanks gets ratty in confused black comedy](0e10ea74-48ac-4217-b858-27d27cb1d30e.md) · *ft*
 - [An encouraging start to the year](ff488ad8-03d3-4a4c-b471-100a1d98130e.md) · *ft*
+- [Conductor Edward Gardner: ‘We are being asked to widen what we give audiences’](28735b96-e45c-4225-9d50-ebe23ced2137.md) · *ft*
 - [Turkish court freezes opposition party’s campaign funds ahead of elections](1a8f2959-e7f8-4518-a2cf-4c43c7e06a13.md) · *ft*
+- [Fay Weldon: ‘It seems important that you should risk not being liked’](bdc41dfc-9944-437b-bd6d-c31c2847c9fe.md) · *ft*
 - [J&J/Kenvue: IPO will test investor appetite](4a898c79-7a2f-4270-abaa-9d3dcb5079c8.md) · *markets* (lex)
+- [Deal on NI protocol is needed to heal UK-Germany ties, says Berlin](f2dea27d-22fa-4efb-9097-34315d8e82c3.md) · *ft*
 - [SEC says ex-BlackRock manager did not disclose conflict of interest with film studio](8cb4a05b-2fc2-4b51-a492-ae7ae34e6a1e.md) · *markets*
 - [FirstFT quiz: the week in news](ad543083-1bc6-43f6-8f23-2992fb702033.md) · *ft*
 - [FirstFT: Historic deadlock](f615f418-d00a-4dd2-89b2-96ba65e2362a.md) · *ft*
+- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](1c790ee0-dd39-4de1-bd5a-68c5de9a4e0d.md) · *ft*
+- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](23ec44b1-62fa-4e1c-aee7-94ec0ed728dd.md) · *ft*
+- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](2a5e40f1-3d45-4fe8-b118-b1964bd6630d.md) · *ft*
+- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](30e9f386-c204-4651-9a8a-fb684a5000d8.md) · *ft*
 - [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](329fe54b-044b-4ed6-8db9-53616e1b10b3.md) · *ft*
+- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](3894e464-59a3-43f3-aa66-f6bc219f5d2d.md) · *ft*
+- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](38e48fd4-f760-4dc5-af61-220f3cb4ec0e.md) · *ft*
+- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](43f5f9f5-0b0f-47b8-a34e-6a58e6f466a6.md) · *ft*
 - [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](4b652f4a-3f69-4a70-bc21-ee2c126a1e62.md) · *ft*
 - [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](4f3279ea-91ef-4890-a3f3-b74ef944fc15.md) · *ft*
 - [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](5487aee2-9c2d-4a51-8eca-0919e99dd2d4.md) · *ft*
+- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](6194d4cb-1359-40d8-9645-15369969fcf5.md) · *ft*
+- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](6b74166a-5416-45d3-93c8-40409da86180.md) · *ft*
 - [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](7b98b6ef-ed12-4a5d-8779-003446b261c7.md) · *ft*
+- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](7eb15a96-7435-467a-a421-f417d1794bce.md) · *ft*
 - [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](80e5a3ef-324c-48aa-b2fc-0acae1ae5900.md) · *ft*
 - [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](89dbcbb4-149e-4088-823a-1bd5d38c3a11.md) · *ft*
 - [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](91384a23-e5a9-48a4-abf6-6ede95827118.md) · *ft*
