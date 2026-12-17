@@ -1,6 +1,6 @@
 # 2023-07-12
 
-168 articles · [July 2023](../README.md)
+169 articles · [July 2023](../README.md)
 
 - [Japanese banks accused of ‘gender-washing’ over women in management](242e0c98-c160-4bf2-9a8a-6c529ce73aae.md) · *ft*
 - [Letter: UK climate aid pledge is vital for world’s vulnerable](3157fe07-dac9-4931-9fa4-2b63f2f27cc2.md) · *ft*
@@ -151,6 +151,7 @@
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](d7da197f-1e24-40a5-9a9d-16651aabe6a2.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](dbdea7bf-9668-4a48-b133-698ed65d6be9.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](e2c16817-3bde-49ed-8930-f1e98c69e99e.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](e3d39b5e-8d35-45c7-9541-a046dfd5d69b.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](e55e673b-b357-41fd-8bdf-e79962036b3f.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](e654d522-f901-4818-9e29-1ec0f135eb86.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](ec60f8a5-956d-40cd-84fc-c240075313a5.md) · *ft*

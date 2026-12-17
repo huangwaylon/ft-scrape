@@ -1,44 +1,75 @@
 # 2023-08-17
 
-56 articles · [August 2023](../README.md)
+89 articles · [August 2023](../README.md)
 
+- [Bibby Stockholm barge evacuated due to health risks](777173f1-2b64-462e-ba14-83c947e01dad.md) · *ft*
 - [Global investors dump Chinese securities as state support hopes fade](5b4e0042-49c0-463c-b679-e97de96de12d.md) · *markets* (equities)
+- [Invisible Lines — the hidden borders that really divide the world](5b023331-a68e-4ad8-8390-032c39c753cf.md) · *ft*
+- [Cyber security researchers become target of criminal hackers](88560ffa-bb5f-428a-894e-d791a0ee342c.md) · *technology*
 - [Iran grapples with unintended consequences of ultra-cheap petrol](455db440-8e84-46ed-8abb-3a55f62ccd5a.md) · *markets*
+- [US homebuilders defy interest rate rise as Buffett buys in](97b99f56-de1c-40b9-a4b7-7bf5aba3102e.md) · *markets* (equities)
 - [Mainland investors help ETFs grab record share of Hong Kong trading](3940a37c-bf83-422a-a311-7f4f16eb9596.md) · *markets*
 - [We should examine why investors are betting on the sure things](fdc9e08b-4af3-4a5f-8e73-f3ce1357e200.md) · *markets* (equities)
 - [Scandal-hit children’s care homes up for sale by private equity owner](f8e0b493-020d-426f-b60f-64443e47878a.md) · *markets*
+- [Battery material groups expect use of solid-state technology to accelerate before 2030](dcfaeb86-0de1-4d94-a98d-e02dfde95c81.md) · *markets*
 - [EY warns UK staff over pay as it trims jobs](4cb67fd6-e92d-4417-83cb-465afc6bccc5.md) · *ft*
+- [Wirecard’s byzantine fraud grips courts in Munich and Singapore](5da6f661-aebe-408f-b961-6c8ad08e9526.md) · *ft*
 - [Turmoil at Zhongzhi sparks alarm over China’s $3tn shadow finance sector](d150a3c9-4d0b-4d46-b856-153a253d9dbc.md) · *ft*
 - [Military briefing: Russia hunts Ukraine’s western missile stocks](e6406478-5b30-4178-b118-4790797d8446.md) · *technology*
+- [Sanctions, global terror and the drugs trade](43161a45-1fcf-48cb-a549-4f52e937e947.md) · *ft*
+- [Introducing: The Russian Banker](0f20c855-15ed-4660-91a6-e3df61bbc4a6.md) · *ft*
 - [New pain for China’s property sector](d22fc816-3545-4d12-bcf9-2c4f6e3de1f6.md) · *ft*
 - [Treasury yields near 16-year high as bond market shifts from low-rate era](1b6e5631-ae66-462a-a6db-a44174ed76ac.md) · *markets* (equities)
+- [Venture capital funds are mostly just wasting their time and your money](2099d3c1-65ba-4c20-a50c-f730fd258f42.md) · *alphaville* (markets, equities)
 - [An ode to the pool: writers on their favourite swimming spots](8a52fadb-bdf9-4f30-a4b9-7ff31cc26c6b.md) · *ft*
 - [BDCs vs the credit cycle](5d889658-67b9-4543-adbe-275a422f535c.md) · *unhedged* (markets)
+- [FTAV’s further reading](1a4eeace-5474-42b1-bed7-de019e1f332a.md) · *alphaville*
 - [BAE to buy Ball’s aerospace business for $5.6bn](5b10cebc-b66a-471a-861a-af87bc8c1afb.md) · *ft*
+- [China’s high hopes for AI and Vietnam’s new net clampdown](f54cb581-89d6-4423-8a78-da220ad7537d.md) · *technology*
+- [Payments group Adyen’s shares plunge almost 40% after profits disappoint](53b5099c-4f59-499e-9713-09c04a452c18.md) · *markets* (technology)
+- [Why Rishi Sunak’s silly inflation target matters](8b0ee199-7c3e-4102-8479-0deb1e28dcc1.md) · *ft*
 - [Dan Och is not done with Jimmy Levin yet](a35c1cfe-0411-4c87-bc5c-a87e4124d847.md) · *alphaville* (markets)
+- [Debt overhang economics with Chinese characteristics](f3476ac1-825d-45ee-8e58-281f921f2c78.md) · *ft*
+- [Paris embraces see-through clothes](687e1c00-5898-422d-a1e3-f8dca3391a03.md) · *ft*
+- [La Chassagnette, Arles: ‘It felt deracinated’ — restaurant review](3d0c6bad-d190-4378-a71e-e3287dce923d.md) · *ft*
+- [Summer shirts for the iron-averse](7d99029b-e271-41fb-b42d-e0368a2aca7b.md) · *ft*
+- [‘I’m looking for fewer ways to be traceable, not more’](764c50c5-3bb6-47e6-9d5b-8846bc2b5514.md) · *technology*
 - [China smartphones: demand for long life handsets shrinks the market](49eeec13-9abf-4a91-9627-8d328597ecce.md) · *lex* (technology)
+- [Retelling the brutal story of Aldo Moro — a moderate in a time of extremism](14a36dec-3ac4-4ff6-8ebd-8dbb0dd2e722.md) · *ft*
 - [The impact of the Inflation Reduction Act, one year on](6f83ed81-28a5-46e9-98c4-a2bcf3d5b9fc.md) · *markets*
+- [The EU is doing more — lots more](f0866993-c91e-4c66-bfe3-0d4cb5dd8c7f.md) · *ft*
 - [The dangerous role of America’s weird lenders-of-next-to-last resort](1ca4240b-e1c3-44ec-9033-f9217ddd4fae.md) · *alphaville* (markets)
 - [The sceptical case on generative AI](ed323f48-fe86-4d22-8151-eed15581c337.md) · *technology*
 - [A Bird in Winter — political intrigue and personal dilemmas](1ab9ebfa-c9d7-452c-8607-d97e90ba4247.md) · *ft*
 - [The perils of long-term forecasts — GMO edition](d119e20b-599b-49de-bb85-8f34a6f678dd.md) · *alphaville* (markets, equities)
 - [Top Google AI experts pick Japan to set up on their own](1f0cee71-2a44-4080-8c79-b037243ac6f5.md) · *technology*
 - [Adyen: minted US payments groups outstrip Dutch hopeful](325ac930-51b1-48bc-b1b2-08d7b594c44c.md) · *markets* (lex, technology)
+- [Falling birth rate highlights UK’s demographic challenges](378253f2-a7a6-4c2d-a9e9-aa228f6ad547.md) · *ft*
 - [BAE/Ball Aerospace: shooting for the stars with $5.6bn US space takeover](03300989-6708-4798-a2b7-9baef62bcd37.md) · *lex*
 - [FirstFT quiz: the week in news](1c00d6d1-249e-4bda-ba52-5ef3fc5049b6.md) · *ft*
+- [Hydrogen equipment maker ITM hails ‘tangible progress’ on recovery](a019b40d-614f-4ede-8d12-bcc557356b99.md) · *ft*
+- [Hot property: five homes for sale in Malibu, California](70643870-7d59-4703-b850-b0b33e844236.md) · *ft*
+- [Incredible But True film review — mini masterpiece of French comic surrealism](661e1ae6-be19-49c4-ac07-754c0549ce17.md) · *ft*
+- [Strays film review — the dog movie goes gross-out with Will Ferrell and Jamie Foxx](a2d4b228-d94c-4e4f-9909-500c952b741d.md) · *ft*
+- [Technology stocks suffer as real yields hit 14-year high](364907e7-5449-4078-833c-a9ec5c0ffd9c.md) · *markets* (technology)
 - [EU importers face low fine for failing to report emissions in trial phase](9f9e4cdd-a9f5-4d81-b722-82cc3f74e214.md) · *ft*
+- [The nuclear industry needs to show it can deliver](2b5e0a50-dcf7-4932-a293-6fa82cebc027.md) · *ft-view*
 - [Hawaiian Electric/wildfires: old business models are no longer viable](dce5c8b1-0429-4b80-a7aa-ba2c7e0418f2.md) · *lex*
 - [UK taxes: give us your views](d266dd69-c680-40e8-a96e-b1a875522dbd.md) · *ft*
 - [What does the CDS market have in common with a toddler?](3c5fd59b-cfa6-47b6-b819-f77d6742b93f.md) · *alphaville* (markets)
 - [Disney’s Tragic Kingdom](0eba88f9-ca4f-4edc-82b1-c7a152966f4d.md) · *ft*
 - [Labour rows back on workers’ rights to blunt Tory ‘anti-business’ claims](30a8a3f1-c5ad-4b85-bb48-7b7de05470f4.md) · *ft*
+- [Disney’s Tragic Kingdom](6f51457d-c943-485e-ab75-a08f47cada1a.md) · *ft*
 - [Introducing: The Russian Banker](f0b70578-a34e-4916-af61-ce24d5a65306.md) · *ft*
+- [Give public and business cash services within 3 miles or be fined, UK banks told](0d561374-7ac7-487d-b1eb-9d4284acd68b.md) · *ft*
+- [Cornwall council to allow pubs to open early for World Cup final](9d4a894c-882e-4aed-aea4-14af8b8d5de3.md) · *ft*
 - [FirstFT: China steps up defence of renminbi](e37b1813-d2c1-420f-9eb0-ab2a2550be91.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](05f9b749-947a-4e5d-83eb-78182716f72b.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](0772f44e-0962-4b28-a8c8-091c5cd94b3a.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](0efc4936-9fe8-4e22-89c0-500c3516c0de.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](1921eec3-0cc6-455f-b5bc-a50b7157a364.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](20c29eb8-1e72-4ddf-a6a4-51f7457251da.md) · *ft*
+- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](2c55e70b-957b-47be-953d-d5c311de871d.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](38790e7f-41df-4c8e-9311-67584f26cd25.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](50196c6b-2cb0-4e99-a6b2-cf7960b47380.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](7360e791-6f4c-448f-8b05-ccd4a88f299e.md) · *ft*
@@ -49,6 +80,7 @@
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](8cabaea4-a0fd-479f-9a2e-44310b48fa3c.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](9a1b749a-64bf-4113-9028-c04f97f4ca00.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](9ce7b9be-0a52-4c37-968c-ecfedf921774.md) · *ft*
+- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](a6196453-7d6d-4107-9ff7-fe2ff9d6026c.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](b8ed09a5-758e-4394-837b-1d7f9c859975.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](d2468584-f12a-470b-9ad7-f0f4f54b2eec.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](d26e3070-5702-49af-97e7-322ec259836e.md) · *ft*
@@ -56,5 +88,6 @@
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](d6d9dbb6-19c7-4f8f-a1f5-51bc3b05cc7f.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](e2a5b2d4-7131-43b2-81a4-458cdceb38a2.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](f0f9916c-380b-473b-8e6c-80bef1408232.md) · *ft*
+- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](ff696fbb-44a7-4f51-b479-2eb24460ad50.md) · *ft*
 - [Letter: Let’s make Big Pharma share knowhow next time](c5badf4f-c709-4a36-b962-935cf45c3f1f.md) · *ft*
 - [Saudi Arabia and UAE race to buy computer chips](b33c7e2a-6d16-407f-956f-01f248ff8dfe.md) · *technology*

@@ -1,6 +1,6 @@
 # 2023-08-02
 
-112 articles · [August 2023](../README.md)
+136 articles · [August 2023](../README.md)
 
 - [Elon Musk renames Twitter 'X'](e4fae240-7da3-4508-aff6-62791cbc9d14.md) · *ft*
 - [Donald Trump bets indictments will keep propelling his White House bid](72c93926-e72f-4e06-a19d-035cc7294191.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: Italian banks no longer conform to old narratives](2ed1c8cf-8eab-43f6-91da-18cd846f866b.md) · *ft*
 - [Letter: Credit scores are symptomatic of parasitism](09aaab6a-5916-44a0-998f-c0af11488c35.md) · *ft*
 - [UK in danger of falling behind on 5G, analysts warn](095e76a1-6ffd-4962-99e6-33268eebcda9.md) · *technology*
+- [India’s fantasy sports sector fears new tax will kill real-money games](dbf1e757-333a-43bb-a030-10c90a343e07.md) · *technology*
 - [Trump prosecutor takes his biggest swing yet with 2020 election case](8c720527-1f83-4b9b-af99-8cd711d35b0b.md) · *ft*
 - [Institutional investors take to the pitch](c29a460b-5f5d-42e8-977a-92f2aaa0859d.md) · *markets*
 - [Trump indicted over attempt to overturn 2020 election](ff8206eb-ca7c-4f29-a3e5-5fcc1dacb292.md) · *ft*
@@ -37,9 +38,11 @@
 - [Trump and American democracy’s time of trial](2cd01552-7ff0-43a8-bfdc-199847e3068c.md) · *ft*
 - [FTAV’s further reading](a28958ba-303e-4547-9694-ac33a99b7868.md) · *alphaville*
 - [Russia launches drone strike on Odesa port and grain silos](25c8cf50-209d-4db4-af0a-b4b9f8f7d750.md) · *ft*
+- [Taylor Wimpey signals tripling of buyers for mortgages longer than 36 years](e92e1c70-f1bf-4ba9-a570-263a84f93f15.md) · *ft*
 - [Latin America’s central banks declare victory in war on inflation](29371345-70a9-4885-8db4-2a9b2f097beb.md) · *ft*
 - [Panadol maker Haleon boosted by higher prices as it raises forecasts](3f11a9d5-3422-4d14-9c66-5df2e9338cf8.md) · *ft*
 - [The Fitch fallout](d28df49a-7d0b-43bb-8ef0-ae6c25f192c9.md) · *alphaville* (markets, equities)
+- [Carlyle profits hit by slowdown in dealmaking](774ab4dd-4293-47d8-9d03-336881084c12.md) · *markets*
 - [Retiring CEOs: how to avoid the pitfalls of leaving the top job](4fd15614-07cd-49ef-9ceb-3d94fa232603.md) · *ft*
 - [Piedmontese peppers — a Rowley Leigh recipe](18527746-4e48-472e-b612-cb21b3ad8a7f.md) · *ft*
 - [China proposes tighter limits on children’s use of tech](cdfa0c0b-75e2-4f89-84b0-9cb7b930a5a3.md) · *technology*
@@ -56,9 +59,12 @@
 - [Al Murray stars in The Crown Jewels, a comedy that lacks sparkle — review](2c65608a-447c-426a-af3f-97f422f0a7e9.md) · *ft*
 - [Taylor Wimpey: rising rates have not cancelled out home-buyer demand](946cc73a-7dc5-42cb-aba2-8ccca32f91fc.md) · *lex*
 - [Hopin: crash landing for Europe’s highest-flying Covid unicorn](3b4481b4-d5ca-4abc-a1a6-878c133f52a5.md) · *alphaville* (technology)
+- [Brits keep washing machines in the kitchen. Americans don’t. Who’s right?](7eaf3c33-a7d4-44ce-b459-084b170c800a.md) · *gillian-tett*
 - [Attacks force Dublin to confront its problems](fef4e6cf-430d-4ed3-a568-cee376aa0790.md) · *ft*
+- [Lib Dems target more than a dozen English seats at next general election](948908d5-8c1f-4096-ab56-b6c53af78a52.md) · *ft*
 - [An insider’s guide to Lugano](2ee9edb5-0765-4158-9b8f-40d46a8fc365.md) · *ft*
 - [Meta in rift with human rights groups over moderation](14256d04-32ab-40c1-b160-7b2842ff8966.md) · *technology*
+- [Why class still proves an obstacle to careers](639e8c37-154e-4c6b-b83a-8f3ad8ddaadf.md) · *ft*
 - [About that Treasury ‘tsunami’ . . .](7117feb2-879a-4997-9c4b-f0bcd93bfea9.md) · *alphaville* (markets)
 - [GAM makes last-ditch effort to win support for Liontrust rescue deal](24aba564-97a5-4541-9614-7543379e3d1f.md) · *markets*
 - [BAE Systems: forecasts rise alongside geopolitical tensions](31f7ef89-0d9c-4590-a306-fd8cdf92f78f.md) · *lex*
@@ -68,34 +74,50 @@
 - [Michael Klein: Spac sponsor backs English compounder](75e790dc-941e-4c62-8cc7-d021d84442a1.md) · *lex*
 - [Russian attacks increase pressure on global food prices](40a9ec17-68bb-43e0-99e2-811ec422cd65.md) · *ft*
 - [UK government to give private companies bigger role in health diagnostics](8a149387-cf94-4720-85d6-9d1cb69418ec.md) · *ft*
+- [Wizz Air investors approve chief executive’s bonus package extension plan](c29911e9-87a6-4dec-8bba-89ff75ac9a1f.md) · *ft*
+- [UK tax authorities pursue Uber in widening VAT dispute](f7aa6bcf-14b1-4427-b12a-6baf40f7c97f.md) · *technology*
 - [UK ‘absolutely committed’ to net zero, says Shapps](94188a6b-6db7-4725-9380-fb7a5d58d125.md) · *markets*
 - [Canadian prime minister Justin Trudeau to separate from his wife](ba93db00-f7e4-4351-8a3c-90fa0d5b872f.md) · *ft*
 - [Donald Trump’s co-conspirators: indictment puts focus on 2020 inner circle](0afdd5c6-272c-4537-9d9b-2c54db8067ee.md) · *ft*
 - [Post-Brexit UK border food checks delayed again on inflation fears](d0673acb-eb87-4548-b90f-009be5ab14c3.md) · *ft*
+- [Brookfield and Sequoia offshoot launch fund to target cut-priced start-ups](7bfe593f-078e-4278-ad19-d737f0aed694.md) · *markets* (technology)
 - [Lawsuit alleges blockbuster weight-loss drugs cause ‘stomach paralysis’](0f0d222c-3b73-41d7-9f3b-e17879930691.md) · *ft*
 - [FirstFT: Goldman exodus as top executives head for the exit](7c4ae9e7-304e-4394-bed8-0ca289ed153f.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](1123d6f7-7960-42e9-80c4-1039fb55c968.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](1dfc14e2-3997-479b-afb7-50defe90ffea.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](208c5904-c4f9-45e9-a0e9-974540cc083b.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](2e38b575-af77-4e8c-a400-280992ed83fa.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](32e0bd8a-47b7-4d0c-b7a8-3770cedcee63.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](33dc5464-f394-46a0-951d-c08b0fa08435.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](35dafb11-052c-4b4b-914d-d4706dd10e1f.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](385a7bd9-f8a0-4d63-b107-e8918b93ca96.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](3d6a4a07-72ea-4fb4-8a3f-e8f379ee220c.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](42805387-39cc-4df9-9871-d1238f8a83ea.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](43d051cb-5a85-4b92-ba71-a66f0435cb23.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](47d8d5d1-884d-4f87-bd76-5f2d37d1c8bd.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](4c12facb-bcff-4bb2-8be1-b674c3174098.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](4e1ede93-760f-4c09-a8a0-e35cecf9e068.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](4f3d6cd8-fc3d-41fc-9e68-e981bde6d0cb.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](58104560-8567-4d29-990d-f58556f167d0.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](650cbd19-f41e-415d-b88d-be7dc5c707e6.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](69e94203-8e70-48be-8139-a8c9e59e0346.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](6dcd0a64-c4ad-4e22-a52b-4387ca76e09e.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](6fd94500-98e6-4927-a3f1-09f14592f568.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](76658116-b3a8-4301-9145-c9f7fd0a78e2.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](76d0c40a-42e7-47d9-8b44-89b1da8468fe.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](784f23ca-9a1b-4982-8aa6-e60066e8ce19.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](799a79eb-0bd5-4df4-8071-4034b078798d.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](7c707d53-07e0-418a-a9ac-f10b44540e86.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](7cdd1b2c-d61b-45c6-9889-f88d8efd5ab0.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](7d2b029d-7332-462f-a6fa-ec91e2a25126.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](7f312bfb-3754-4ec6-a5b2-dbc65c40d973.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](84332eff-07b7-4a93-bcb3-eb94f4e9a302.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](859d532e-adaa-46b1-8224-60a4d8446cc8.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](87c8660c-4b5e-48bc-9731-397001400316.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](89f73e20-a3e3-4012-a5e8-96a36d72dbf7.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](8c706a65-2ff5-4a92-80f2-9f2d97c6fa6d.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](97a2d940-4fd6-40ba-aa2f-b0e768394eb3.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](984aee04-3a0b-4491-bcc8-812a446eeab2.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](a02ca0b5-5f30-4cd8-a23d-8291fe2b2046.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](a22249c0-91b8-43b0-8523-3a08f55c386b.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](a227aaff-55d3-4868-a2ca-ba5c8c32153b.md) · *ft*
@@ -112,5 +134,7 @@
 - [FT Crossword: Number 17,485](85015cb2-f0b5-41f1-87a5-0bdce8935b57.md) · *ft*
 - [Letter: Pension fund fees must be reasonable and clear](2ab4b78f-87be-4227-a107-2a222fe03391.md) · *ft*
 - [Drone attacks, AI and Russian threat to energy among main risks to UK](0a3c2abe-78fa-4d47-a0a8-963aa68f9e68.md) · *technology*
+- [Smart-toilet market will be a measure of China’s economic resilience](deaca939-deb4-4498-83c2-26c5507cf574.md) · *ft*
 - [Letter: Bank account closures hurt in a cashless world](950983bc-30da-4cf9-bd6d-2b97767c1e37.md) · *ft*
+- [Letter: China may exploit gap for affordable electric cars](b554ed72-66be-4e74-9089-aa31be3506f4.md) · *ft*
 - [US orders partial evacuation of embassy in Niger after coup](2ca516b0-027f-4feb-96da-ec3a9b8493eb.md) · *ft*

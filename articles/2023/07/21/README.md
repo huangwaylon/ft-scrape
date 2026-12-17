@@ -1,6 +1,6 @@
 # 2023-07-21
 
-114 articles · [July 2023](../README.md)
+130 articles · [July 2023](../README.md)
 
 - [FTX sues Sam Bankman-Fried and former associates seeking more than $1bn](4f1ff39b-e522-43f4-bf7a-c7c99c3faa11.md) · *markets*
 - [Letter: EU energy treaty does more harm than good](d9c488f9-059c-4b39-9004-291174004691.md) · *ft*
@@ -12,6 +12,7 @@
 - [Leaner times will test employers’ commitment to worker wellbeing](48a923a6-9c1f-473c-b5f3-87874e75ef2d.md) · *ft*
 - [Alexa Chung: what Jane Birkin and her style meant to me](19cd3940-e7e6-4622-9343-555f0cb2b77c.md) · *ft*
 - [Poker is booming again. What’s different this time?](fd3b2b6b-27b7-4518-9629-7e8a1894126b.md) · *ft*
+- [Manuel Valera: Vessel album review — a solid set with atmospheric themes](6a2d4c15-4c3d-4733-8a56-c0b925470103.md) · *ft*
 - [MEP identified as Qatargate suspect last year yet to be questioned](b0df5039-5e58-402d-97fb-71f264fca2e0.md) · *ft*
 - [Rebuild or renovate: the embodied carbon conundrum](a1db9e87-18b8-4f60-95b9-94f3121282ff.md) · *ft*
 - [Author Lorrie Moore on her first novel in 14 years](e4502ee9-6aea-4cbf-aee0-40121d1664ce.md) · *ft*
@@ -28,21 +29,26 @@
 - [Bombs, car chases and ‘free money’: Dutch gangs blow up German cash machines](5a03b08d-dc7e-4115-b6aa-139e1ec39b99.md) · *ft*
 - [Expanding private markets are redefining their public counterparts](89308f78-f8e8-403e-ab4b-a7df17accb56.md) · *markets*
 - [Trapped or nationalised: walls close in on western businesses in Russia](c6108c1a-97dc-4469-aeb3-8b81ab52aaa9.md) · *ft*
+- [The return of the scrunchie…](83c0091c-351c-425f-ab73-9905398b9686.md) · *ft*
 - [Manchester Collective: Neon album review — dreamy and alluring](9cac23a4-86c2-4450-a54e-0bbc0a2cafc5.md) · *ft*
 - [How I learnt to live with shyness](8b9f34c3-7a41-4038-a1c4-4a9585866632.md) · *ft*
 - [The Trackers — Charles Frazier’s mystery of drifters and grifters](71d951f9-ec8d-4af9-afd3-22f6fb904190.md) · *ft*
 - [Treatments for Alzheimer’s, finally](49ab3e87-aefd-43bf-9e64-dc34daffa559.md) · *ft*
 - [Treatments for Alzheimer’s, finally](24507305-a4a7-4705-9b8c-51db13a2cef2.md) · *ft*
+- [Author Lorrie Moore on her first novel in 14 years](a9046d29-43d5-4a53-ab5b-952d8f0831bc.md) · *ft*
 - [Ovo Group investors raise stake after ‘challenging’ year for energy supplier](ccddb13c-a69f-4c95-aae8-528d018737fe.md) · *ft*
 - [Why Sánchez’ election gamble hinges on getting out the beach vote](eee5e7d2-bf81-4fab-9957-4567d7aaa323.md) · *ft*
 - [Private credit’s special sauce](e4242184-5c38-4659-9b74-593463c05a1b.md) · *unhedged* (markets)
+- [Japan’s inflation outpaces US price rises for first time in 8 years](8d20355f-ddb9-4d11-afe1-7d5456cb2f86.md) · *ft*
 - [UK public borrowing falls unexpectedly as tax receipts grow](9ca920da-fe50-45a3-9b03-12c557bc8170.md) · *ft*
 - [Special Ops: Lioness TV review — CIA thriller on Paramount+ fails its mission](1f4a6294-06e8-43b8-8c3e-6a6ef7d16ac9.md) · *ft*
+- [Indian ban on rice exports stokes fears of global food inflation](93538b51-90b8-478d-9b5f-ab228f31f65c.md) · *markets*
 - [FTAV’s further reading](7ed1300a-c4b6-43bc-a347-5d012c7495f5.md) · *alphaville*
 - [Five solo adventures for mind, body and soul](0cf38955-6ca7-4cc5-ac03-7b8fcc001aa2.md) · *ft*
 - [A jewellery duo’s guide to Menorca](611de125-470a-44e4-9437-f4142666bc87.md) · *ft*
 - [Relying on wedge issues like Ulez won’t save Tories from wipeout](2290aad6-748a-4675-a43c-715c95957cc6.md) · *ft*
 - [US stocks muted as Federal Reserve meeting and wave of corporate earnings loom](b8424551-656f-45a1-9b6f-7566735fc19e.md) · *markets* (equities)
+- [Cinemas hope for ‘Barbenheimer’ box office boom](590eb1fd-c0a9-4c13-bbcf-6ab3831a3152.md) · *ft*
 - [Dear Nigel Farage, you can keep your Coutts account](35eeb3f9-12e1-44e2-a092-3ba618837e2e.md) · *ft*
 - [Tech companies make AI safety and transparency pledges at White House](49ddbbc8-ec8b-4c42-bb7b-3bc65e0b192c.md) · *technology*
 - [Mahalia chooses quality songcraft over flashy moves in IRL — album review](1b29c684-6438-4527-b44b-60052e16310e.md) · *ft*
@@ -50,11 +56,14 @@
 - [small caged mammal](a5eb83c0-92f1-42a5-bea0-ac8d20d039a3.md) · *alphaville*
 - [THG sells two lossmaking businesses as ecommerce group slims down](850c8321-d31f-4563-a4a7-4251100a1c64.md) · *ft*
 - [Government plans to scrap income tax benefits for inherited pensions](4083b1ba-7b12-455e-a695-0b3ac08530ae.md) · *ft*
+- [The Robert Jenrick guide to interior design](5e215f54-b804-453b-9501-4182a5b46be9.md) · *ft*
 - [Stained glass, an overlooked medium cast in a new light](1f55430b-4c74-4130-94a3-2b93bcf38104.md) · *ft*
 - [Consumers face rising borrowing costs as interest-free deals shrink](408473d3-3e52-4b05-891c-6e2f0eceb55d.md) · *ft*
 - [Tories look for lessons from parliamentary by-election losses](acbb4992-197e-4d08-8172-5d7cc4e29eea.md) · *ft*
+- [The Case for Good Jobs — why it pays to offer employees meaningful work](92630a20-fb2e-43d1-85a1-dba73f70dfa3.md) · *ft*
 - [McDonald’s overhauls UK complaints procedures after sexual assault and bullying claims](b488b4e7-ab8e-4207-a1ab-f59dcdc8d2d0.md) · *ft*
 - [Why investors are calling DIBs on a new kind of bond](12754e96-4c0f-45fd-bde7-32a5f77cd9c6.md) · *ft*
+- [Cruise liner supplier halts sales of deficient fire-resistant panels](a661fba3-a6e0-4368-9d22-3e257b870497.md) · *ft*
 - [Director Christopher Nolan: ‘Oppenheimer is absolutely a cautionary tale’](e47df8a6-21fa-4d8c-9817-351f1a438aef.md) · *ft*
 - [Zelenskyy fires Ukraine’s envoy to UK and minister quits in shake-up](173cc9a3-7ce2-4d3f-b0da-72cfd454f878.md) · *ft*
 - [Is the US trying to kill crypto’s decentralised finance?](195d87e5-7a7a-4188-bb5f-fcfa77565000.md) · *markets*
@@ -67,8 +76,11 @@
 - [America’s identity crisis](20d6424a-a297-44a0-9a1e-bc38509aa62c.md) · *ft*
 - [Safran to buy Collins flight controls unit for $1.8bn](4936eede-11ae-4903-9c7b-01a3d29a9138.md) · *ft*
 - [Is it worth recruiting AI as a spy?](c6db50c0-1a94-4f2f-b9cd-7c580ce44bc1.md) · *technology*
+- [Coutts: the king’s bank at the centre of a free-speech storm](822701da-38cf-4e2b-8609-f9054c871a24.md) · *markets*
 - [Unions call off London Underground strikes after ‘intense’ talks](dee67222-812e-4abc-ad38-985d177fb888.md) · *ft*
 - [Messaging: WhatsApp’s business case could lift wider sector](73f1ebfe-dd9f-4ef1-a775-2998f0cea6a8.md) · *lex* (technology)
+- [Russia arrests pro-war Kremlin critic Igor Girkin on extremism charge](ac38478b-6e14-406f-8ee4-e13967333720.md) · *ft*
+- [EU hard-right leaders back Spain’s Vox to increase sway in Brussels](ad62fa41-24fd-4040-9d2b-8a13598e9a3b.md) · *ft*
 - [The humbling of Casino chief Jean-Charles Naouri](1a756a06-86f1-4a26-a476-5b28fbcb6b17.md) · *ft*
 - [NatWest/Farage: banks cannot choose customers for their politics](08a78a85-9496-43b0-b527-ff78b688c730.md) · *lex*
 - [UK inflation data could portend a soft landing ahead](d28c206d-b8b7-4bc3-8769-db9f856288e7.md) · *ft*
@@ -84,9 +96,11 @@
 - [By-elections special: Tories face double blow, but avoid 3-0 drubbing](3e245a89-3ee0-4019-8736-6e9c5f4ed333.md) · *ft*
 - [FTX’s Bankman-Fried accused of leaking former associate’s private messages](b40a3b92-8402-48d0-9ba7-1e9e48637375.md) · *ft*
 - [FT Weekend: a weekly digest of the best in life, arts and culture](9e235274-fda1-4172-9bf1-c6873f998794.md) · *ft*
+- [Nigel Farage demands records of NatWest’s Alison Rose over Coutts account closure](5f211a28-5f2c-4ea7-81cc-945a34b8d5fd.md) · *ft*
 - [Investors’ Chronicle: Cohort, Ocado, Brickability](42918963-a97f-4020-80da-bb66efc1bf5e.md) · *markets* (equities)
 - [Directors’ Deals: Loungers chair cashes in chips](5e521cd8-17a4-4fce-9a6c-d9ece2fa3b56.md) · *markets*
 - [Red hot today, turning green tomorrow](4f6d448a-dce8-4101-8faa-1facadc2e36c.md) · *ft*
+- [Russian billionaire calls for ‘cowards’ in Moscow elite to oppose invasion](8b856201-3ae3-4fab-b631-c6ecde67b5df.md) · *ft*
 - [UK Covid inquiry set to obtain Boris Johnson’s WhatsApp messages](ad330b0b-2608-4219-bc5d-65c5e0811d03.md) · *ft*
 - [Sadiq Khan defends bigger low-emission zone in London](812e26bc-69b3-452a-9948-ef1405785a29.md) · *ft*
 - [The unravelling of Britain’s Conservatives](da4a366c-734a-4d1f-bd3e-2aec94373d60.md) · *ft-view*
@@ -105,6 +119,8 @@
 - [Letter: Pensioners deserve an explanation from Hunt](294c0657-b08d-41a6-849d-ed45fb39593d.md) · *ft*
 - [Letter: Developing countries need help with mineral deals](facf432b-fe43-49c9-9dcf-fe1d9d4eb3f3.md) · *ft*
 - [Letter: ‘Cool’ burns may hold key to dealing with wildfires](0dbfe3f8-5def-4ee9-bcb6-d8053f7bb202.md) · *ft*
+- [Letter: Human ingenuity and market forces can help rescue Gaia](6bed561a-a4ed-44c5-9c0f-abfe194f80b1.md) · *ft*
+- [Ready for the Hot Tourist Summer?](68d48be3-9daf-42b5-b972-93871ff75e7d.md) · *ft*
 - [China cannot allow jobless young to ‘lie flat’](bcfb650a-e9ab-427d-baac-e22a06547e29.md) · *ft*
 - [The radicalism of having a good time](f406635c-254e-4d30-b9f4-0ba2ed8f93b2.md) · *ft*
 - [Israel defence minister steps back into dispute over judicial overhaul](4a68738f-ef23-4abc-9e78-f5881c81022d.md) · *ft*

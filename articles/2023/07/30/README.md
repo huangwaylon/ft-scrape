@@ -1,7 +1,10 @@
 # 2023-07-30
 
-71 articles · [July 2023](../README.md)
+77 articles · [July 2023](../README.md)
 
+- [India’s food price inflation raises risks for Narendra Modi’s government](1b7db70e-7bcf-4a71-8d90-b4d38a3c2780.md) · *markets*
+- [China closes research publication gap with the US](5e56b8d5-baae-40eb-a1e1-53e44f0249f5.md) · *ft*
+- [Oil majors to face energy transition scrutiny as war profit boost fades](925fe330-c6b9-4c7f-9b97-7d4d70edc5fd.md) · *markets*
 - [Sky wins court order to block illegal streaming of hit shows and football](ed022ce0-521a-465f-86b8-b7ea2c403407.md) · *technology*
 - [Working from home is full of surprises](fe33dcac-8771-4d11-bad2-6938a38f515b.md) · *ft*
 - [Can Starling Bank make tech its business?](aee8bef3-3069-425f-a322-72e7cad6fda3.md) · *markets* (technology)
@@ -12,7 +15,10 @@
 - [Putin is looking for a bigger war, not an off-ramp, in Ukraine](861a8955-924e-4d3e-8c59-73a13403e191.md) · *ft*
 - [Luxury sector slows after ‘bonkers’ post-pandemic spending spree](ace8104d-ae80-4969-949b-62d301239d29.md) · *ft*
 - [High exposure to lead hits children’s ability to learn, says report](18bdb66d-862a-4069-b313-fdf08ed6a0cc.md) · *ft*
+- [Rouble-Tether crypto trading surged as Wagner rebellion erupted](741f67e2-ff00-4395-98bb-608083ce3432.md) · *markets*
 - [Will there be enough cables for the clean energy transition?](c88c0c6d-c4b2-4c16-9b51-7b8beed88d75.md) · *ft*
+- [France’s Eramet blames lack of EU funds for deeper partnership with Chinese](5a9b2b3a-5c31-4d38-b88e-95b3305ae3b6.md) · *markets*
+- [Five new ways to see Africa](35462a28-3402-426b-9bd3-8afeeca4affc.md) · *ft*
 - [House of Lords speaker calls for better vetting of prospective peers](b235f5e8-7513-4965-96a8-5a9bc89b7a82.md) · *ft*
 - [Hearing loss: AI devices should pass cool aid test](a80c2faa-964a-4838-862c-bcda84035607.md) · *lex* (technology)
 - [Drones strike towers in Moscow’s business district](92e8a313-4b11-4141-bb31-4509819e72e1.md) · *technology*

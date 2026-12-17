@@ -1,6 +1,6 @@
 # 2023-07-22
 
-33 articles · [July 2023](../README.md)
+35 articles · [July 2023](../README.md)
 
 - [Six of the best summer boating adventures](7b6c993b-5118-410d-90e4-21eb5ea9343c.md) · *ft*
 - [Tracy Chevalier’s Fantasy Dinner: the novelist meets her characters](199e9c1b-650c-470c-9528-d20abcc949fa.md) · *ft*
@@ -18,6 +18,7 @@
 - [Actor Andi Osho: ‘I don’t just jump to conclusions, I pole-vault’](ac73818d-a46d-45ee-9e91-1c9b2b6db29e.md) · *ft*
 - [Rome diary: handling a heatwave, Delhi style](f7152c88-5912-4c68-b45c-5244fc341aa3.md) · *ft*
 - [Everyone needs educating in the fight over university degrees](a7064002-9d70-4d0f-947b-70191f2e7671.md) · *ft*
+- [Peak social media: The debate over young users’ mental health](a53a51bf-58b9-4674-b520-86027f29cb2b.md) · *ft*
 - [A boat to stop the boats? Bibby Stockholm and the battle over asylum](ed6d313c-81f0-418e-89bd-c15c8c87761d.md) · *ft*
 - [Ukraine’s live music scene and the acts keeping it alive](277d7f39-cd47-499e-9c31-c47459939079.md) · *ft*
 - [Something for the weekend: time for an adventure](248be5ca-5266-4dbe-9a15-843bc4d37c65.md) · *ft*
@@ -26,6 +27,7 @@
 - [Miami emerges as the sports capital of the world](57ba062d-393c-4245-a9ed-c949625b93b5.md) · *ft*
 - [Lars Windhorst discloses multimillion loss on sale of Hertha Berlin football club](60d28cb2-bcd7-4351-8bf4-443d321d129e.md) · *markets*
 - [Fortress Europe is hungry for overseas workers](2a6a1d76-6a5a-4f8d-a89e-eeebd92c4875.md) · *ft*
+- [London ‘stands ready’ to host Commonwealth Games for £500mn](a3bece76-0f3e-43a7-b4d6-f885ccc9ade7.md) · *ft*
 - [US-Israel tensions underline White House unease at Netanyahu’s policies](f8a7b4ed-b2d8-45f9-ad14-35dade593b2b.md) · *ft*
 - [Jeremy King plots third course following Wolseley drama](14531cbe-09ea-4159-ba13-9934d058d8f9.md) · *ft*
 - [Swiss government planned to install Sergio Ermotti as Credit Suisse chair](db0299fc-0634-463f-abfd-8cbf88b759c8.md) · *ft*

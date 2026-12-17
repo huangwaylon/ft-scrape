@@ -1,37 +1,98 @@
 # 2023-09-07
 
-33 articles · [September 2023](../README.md)
+94 articles · [September 2023](../README.md)
 
+- [Former Proud Boys leader sentenced to longest prison term for US Capitol riot](2dff95f7-f3f9-4a7b-b463-fc1ca132639f.md) · *ft*
+- [Mexico’s Supreme Court enshrines abortion rights](db654047-1a4d-45da-8b18-8cac88d6ba3d.md) · *ft*
 - [Why young business students want to go back to school](1a48d8f5-5ce2-4f96-8507-8b9b36a2f377.md) · *technology*
+- [The nuclear and biological weapons threat](f94cc995-3459-4885-be5a-d610b7e36bf5.md) · *ft*
+- [European Investment Bank must take more risk, says Margrethe Vestager](6921f231-b707-4280-ae6a-d1af1a513cba.md) · *ft*
+- [The Lovers, Sky Atlantic review — romcom has dark humour and a tender heart](96a94b25-d607-4da1-93ff-5925e9c672d0.md) · *ft*
+- [Former Google AI expert raises $100mn for biotech start-up](dd557790-a39b-4fd1-8f18-c73532a61b3e.md) · *technology*
+- [Norway’s oil fund is sending a message to companies on AI](52df2867-c955-4389-84c6-33c091e9c1dd.md) · *technology*
 - [Investors ponder the ‘Japanification’ of China](96cd50df-d604-4d9c-8bd2-0b5fc2747b7a.md) · *ft*
+- [The $100tn path to net zero](7d343c46-a087-4b9c-9b7d-3459ffd55254.md) · *ft*
+- [Japan’s ispace: the unruly start-up that shot for the Moon and missed](a891387a-278f-434b-9ff8-791495aaad78.md) · *technology*
+- [The media litigator getting into the PR game](9ebf4861-dbec-4f1b-8501-9fc34f567544.md) · *ft*
+- [Doppelganger — Naomi Klein follows her double down the rabbit hole](efabb94e-fc17-47c8-8d32-b343fcdc9b99.md) · *ft*
 - [Where is the next African coup?](90a13db1-bf7d-4694-807a-b489f8a43ef0.md) · *ft*
+- [EU pushes back on ‘too big to care’ tech companies](f2ad40fb-52d7-4fe9-bcb7-33876132cdb7.md) · *ft*
 - [KPMG halves pay for US partners on gardening leave amid poaching war](6b0a1b1c-1c18-4129-9272-ae57c017fea7.md) · *ft*
 - [The nuclear and biological weapons threat](af097860-0ed9-4079-84ab-46cf14a2a157.md) · *ft*
 - [The Return of Big Government](7bc22ae3-4879-4002-840f-80c7e9e6043f.md) · *ft*
 - [China stirs hope in property market with latest stimulus plan](976b551c-d275-4e42-9a0f-8cef99e645aa.md) · *ft*
+- [China’s renminbi hits 16-year low after exports tumble in August](91b7b634-9f63-4f5b-9cd4-3b838b9b51e7.md) · *markets*
+- [When SoftBank is selling, why are you buying?](db42248a-939b-4b83-b5f7-2de21e8ed5be.md) · *alphaville* (markets, technology)
+- [European parliament faces tight vote on corruption reforms](fdce0cb2-0a6d-4ba1-8a05-a4d5136ee2ea.md) · *markets*
 - [South Korea launches samurai bond in Japan as bilateral relations improve](a685b9bb-19f1-4806-83c5-538f5814f275.md) · *markets*
 - [WeWork, too big to fail](9c284c8a-f893-463a-97cb-ce1af1a7f49b.md) · *unhedged*
+- [UK house prices fall for fifth consecutive month](30e950ad-6bfd-4d48-9f09-824c7b4cbe1b.md) · *ft*
 - [A shadow over Vietnam and AI constraints in China](1e320268-d378-4d44-a30a-a0b89368e3b0.md) · *technology*
+- [Banks and investors step up opposition to EU derivatives plans](756a9494-2819-4e68-a8e0-467eba3adcc5.md) · *markets*
+- [Nasdaq dragged lower as Apple’s 2-day valuation wipeout nears $200bn](bab2945f-b684-431b-86a1-a4d5ed0d2c11.md) · *markets* (equities)
+- [Understatement is getting Rishi Sunak nowhere](5320d378-0a0b-4ac5-944b-14a9d29e0d97.md) · *ft*
+- [Weather disasters in Europe to push up insurance prices, warns Lloyd’s of London chief](c6f2b354-8d55-4f06-86b2-93e5db2be920.md) · *ft*
+- [Direct Line agrees £520mn sale of brokered commercial insurance unit](641bddf2-9613-4bcc-b381-0c7635d490ba.md) · *ft*
+- [Autumn fashion – with feeling](90697798-5083-4582-8936-c8d61f9275c2.md) · *ft*
+- [Tencent declares AI ‘war’ on Chinese rivals](a8915f13-dd30-43ef-8fbe-155148f49674.md) · *technology*
+- [There’s a crisis looming in food photography. Your phone is to blame](e8de172a-c54c-4827-898f-270fb2a0cfc3.md) · *ft*
+- [Citigroup seeks deal for small-bank platform after loan requests top $1bn](d2bc7ae8-685b-4a39-8916-a6e2933498ee.md) · *ft*
 - [In green tech, overcapacity is a boon](ac0b6231-1b24-4e56-9e80-7cd346948e56.md) · *ft*
 - [We should pity (some of) the incels](4ab260b5-ce0b-4636-a819-4b10190290cb.md) · *ft*
+- [Deloitte extends Big Four lead with $65bn in annual revenue](c1543660-7ddc-49a5-977e-3ff89981e38e.md) · *ft*
+- [Germany’s industrial gloom deepens as production falls](7ed06bf8-fe60-4127-b5fe-c8181a0ec8cb.md) · *ft*
+- [African leaders back global carbon tax to pay for green energy in poorer nations](5dccf6be-eeee-4fab-b536-dffa748cecd0.md) · *ft*
+- [Arctic drilling decision draws high drama over land that no one wants](6e538e38-9afc-4fed-a5d5-1f9be3c0c259.md) · *markets*
+- [The great Chinese flow reversal](74361917-ae03-436d-9d1f-87fa2e239f47.md) · *alphaville*
+- [UK businesses’ inflation and wage expectations ease in August](80e46fbf-a83d-4e0e-b3fd-882743dc1d06.md) · *ft*
+- [Melrose rules out more deals as founders step aside](3ac7fa07-0be4-4120-8303-34efa15f35b1.md) · *ft*
 - [Tech stocks: pegged on some metrics, prices have yet to peak](308541a8-5f14-42c8-9b7d-e314059dadb4.md) · *equities*
 - [Daily Mail in talks over Qatari funding for Telegraph bid](71807a85-9ac1-47d8-ba9b-8e6c1fc9603e.md) · *ft*
+- [Carlyle explores £1bn sale of UK video games maker Jagex](fbd6537c-ece4-493a-9d23-33e428282e05.md) · *markets* (technology)
 - [Lloyd’s of London: charging a premium for climate risks](5608c58d-b465-4882-9422-abff4d4bac18.md) · *lex*
+- [Siouxsie Sioux returns with dark grooves but undimmed charisma — live review](f5e5ab14-dc98-4b35-89f7-a15748591be6.md) · *ft*
+- [More Parisians make the Marseille connection](2d31e756-45c8-40e5-9f80-7bd7fe8d5bc1.md) · *ft*
 - [Vulnerabilities in the Treasuries market aren’t going away](e57db62f-8784-411f-9328-b9a6d7b8a8c0.md) · *markets* (gillian-tett)
 - [UK offshore wind development under threat as subsidy auction failure looms](4a330f9a-1263-4695-a5ac-0836b7dfde6c.md) · *ft*
+- [Russia/Ukraine: companies weigh investor disapproval with cost of exit](f55f5901-a485-4be7-97bc-4a65da173651.md) · *lex*
+- [Negotiations between Russia and Ukraine would be a moral defeat](7d8ec0c7-a7ef-4310-88fa-be418e533f29.md) · *ft*
+- [Britain remains in a Brexit cul-de-sac](4455784d-37aa-465e-b72b-10a54c548616.md) · *ft*
+- [Man on the Run film review — documentary delves into the murky story of Jho Low](71aa7045-9de1-4e8f-8405-30d9a58eb239.md) · *ft*
+- [City of London calls for public-private partnership to grow sectors](044ae15d-7358-4400-be04-e2ead5f55a54.md) · *markets*
 - [Britain’s crumbling public buildings](27c3943b-5100-4810-ab44-b3e26ce3a58c.md) · *ft-view*
+- [Owner of ship seized carrying Iranian oil pleads guilty in US court](0441b637-15e7-4cec-8fd0-84c86ea1d529.md) · *markets*
+- [Overstock.com: brand acquirer takes a bath — in name and numbers](e3683016-813c-42c3-b495-998d9e1d038f.md) · *lex*
+- [Labour raises £6.5mn from private donors in second quarter](b1ee72f2-edd2-4e41-a891-c89faadfac82.md) · *ft*
+- [The weight of the UK’s concrete crisis](ecb1c88a-081e-451e-9606-cbad5a2b084e.md) · *ft*
+- [How valuable is the UK’s AI industry? Here’s one way to not find out](eeaa57a3-19ed-45d9-8705-2517c81e60ba.md) · *alphaville* (technology)
 - [CBI in merger talks with Make UK](53f35e57-fee9-48d3-a671-34d5ad6e4a6f.md) · *ft*
 - [Big win for Big Crypto](19b9e3a6-43c5-4f26-924e-ad5307cdcf44.md) · *ft*
+- [Colombian ex-soldier pleads guilty to conspiring in Haiti president’s murder](81efac41-3c2e-4c1d-aa7a-db367a727f27.md) · *ft*
 - [FirstFT: Goldman Sachs plans more job cuts](a63b69fc-59a8-41d2-ba57-22c92e0ad842.md) · *ft*
+- [UK to urge India to ‘call out’ Russia over Ukraine war](51c9c000-1034-40c3-899e-70db260c66d4.md) · *ft*
 - [Letter: Lords reform — the babies and bathwater argument](25b4b381-cd0e-4e9c-b9a2-c9d988d27aca.md) · *ft*
+- [FT Crossword: Number 17,517](d0869f1a-5cb5-4f99-8bfa-f38221613956.md) · *ft*
 - [Letter: A word-perfect analysis of Tory failure and sleaze](aecc32db-bdb8-415a-80b4-727e099ed272.md) · *ft*
 - [Letter: How has marriage morphed into this?](78b88832-9c70-4022-824b-d67011eb5984.md) · *ft*
 - [Letter: Getting the most out of large language model AI](cc4fead5-6f97-4c38-90de-30a2d20aa473.md) · *ft*
 - [Letter: Transparency is ‘hallmark’ of Singapore’s government](58b4aeae-9b65-4e18-8c9f-467d379c516c.md) · *ft*
 - [Letter: West must set conditions for Niger to receive aid](34b290c2-5811-4a53-a5b6-2bf28bba2a91.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](0ec6c4ad-b67d-4654-830f-537c7c99ff12.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](0ef37d95-570d-4099-afa1-e4b04dfbe071.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](383039d3-4c77-41fe-82eb-ccdb584e3c9a.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](7011060c-d8c2-4d21-abb6-bfde46f0e32e.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](70503939-9ce9-4c2f-bdb5-5b3171a15510.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](7ea59da5-8d1f-494d-a32d-62d97fde2f09.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](883fbffa-0699-49da-80e3-187b7c9db522.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](910d1288-631e-4003-8154-c0101554e4c0.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](9158edc0-a208-4eff-83d1-3b707309ceec.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](97d411e8-9385-4c1c-8b1a-befa4b708021.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](99f3c822-cec7-4122-8062-57b39fd2cfe1.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](c0aff944-4b0a-4778-a915-bdb3d257279a.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](ca29ed60-cac6-4617-9d29-ffd70dca2a79.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](d4227c64-7182-4d15-ae53-975f09b1c309.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](d8344dc0-3a7b-4f26-a9b2-828a8b2f4ecd.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](e4cb3336-7cb5-4a52-9060-872f47a5d775.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](f360d87a-3628-416b-bf96-c8bab66f0575.md) · *ft*
 - [Letter: Why Brown commission report merits attention](1d0246ee-8d51-473a-b80b-87435fb10814.md) · *ft*
+- [Letter: Mass recycling of fabrics is how fashion cleans up its act](5ab69297-561c-415f-be4c-558c8f6d9db2.md) · *ft*

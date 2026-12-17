@@ -1,6 +1,6 @@
 # 2023-07-23
 
-73 articles · [July 2023](../README.md)
+76 articles · [July 2023](../README.md)
 
 - [Modi crackdown leaves top Indian think-tank struggling](ee2b8b03-315b-4074-acac-173b8c2e7124.md) · *ft*
 - [Central banks must not be blind to the threats posed by CBDCs](53b48346-1802-4164-bbdc-ccdc034fa9ec.md) · *markets*
@@ -43,7 +43,10 @@
 - [Sunak tilts housing drive to inner cities to meet 1mn new homes pledge](62d2b839-23eb-4a77-adf8-6f6aabcb4e6d.md) · *ft*
 - [Chevron waives retirement age for chief and reports strong oil earnings](db5f161c-c2f6-47f1-82f5-c577898bf723.md) · *markets*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](02949231-3ff6-49f0-bd23-06028e08d4ba.md) · *ft*
+- [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](02ea76dd-bda5-488f-879e-ee7b6e7ea105.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](033a8a54-49c2-4ec3-be9d-841ed4a22c2a.md) · *ft*
+- [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](0fee54c4-c045-483f-93d1-6c7e740a3ace.md) · *ft*
+- [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](138ddeed-cc74-495d-80a0-f26fdefa9a03.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](2d69e42d-3017-4aec-8adc-fbdc61256d4a.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](47830499-3975-4de4-986b-586781fd3772.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](4e9679e9-2c3a-4e7c-b9b9-c274c21bb319.md) · *ft*

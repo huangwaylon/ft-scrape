@@ -1,6 +1,6 @@
 # 2023-08-13
 
-52 articles · [August 2023](../README.md)
+56 articles · [August 2023](../README.md)
 
 - [China and Japan pass by on the stairs of inflation](217ca778-a02f-4225-94ef-9eb914eeca7f.md) · *ft*
 - [Hong Kong’s corporate lawyers test boundaries as Beijing’s influence grows](45b304bd-9b12-4fd4-8def-0b9813f08f46.md) · *ft*
@@ -27,9 +27,11 @@
 - [What India needs is more cricket and less Bollywood](bb671712-c8e8-45cd-86dc-a5d4e675004b.md) · *ft*
 - [Ukraine’s civilian death toll mounts as Russia strikes Kherson](a6910b36-8122-4803-b7bc-40e477c5d5b0.md) · *ft*
 - [Saudi Arabia appoints first envoy to Palestinians](927187f1-ae36-482f-8591-a12e3c12c879.md) · *ft*
+- [Daily Mail owner confirms interest in Telegraph auction](32a9b62d-ca57-45f8-b124-459b0dc05f66.md) · *ft*
 - [No, there isn’t a ‘democratic deficit’ in the EU](7935e208-62b2-4b2e-8e0c-4f5e11aa430d.md) · *ft*
 - [Inflation in focus as UK and China data lands](7ffa1290-fb75-4e9f-8e85-1618c3cd5c1f.md) · *ft*
 - [UK universities and unions urged to negotiate as strikes hit students](e77bb2c8-8d9b-48f8-8573-5e47e7009118.md) · *ft*
+- [US Steel rejects $7.3bn acquisition bid from rival Cleveland-Cliffs](f5eeefcc-f982-4fbc-93f9-24a752e5b08c.md) · *ft*
 - [Hunter Biden’s lawyer says it is ‘not inevitable’ his case will go to trial](a001ce04-2213-4801-85d4-21576a50c2cd.md) · *ft*
 - [FirstFT: Argentina’s presidential election plunged into uncertainty](72011f00-0498-424d-8554-33d49aee702c.md) · *ft*
 - [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](0240814b-9113-4f97-b648-e773ee692fea.md) · *ft*
@@ -41,6 +43,7 @@
 - [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](5cdd5afb-6e0f-4bf9-a4fa-48e78c3e7b5c.md) · *ft*
 - [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](5cfa81a7-1882-49c8-96eb-abc69a9f6b2c.md) · *ft*
 - [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](6bd00cc4-6f2c-43ce-8a4a-7e1cd3fd7a58.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](7f126e35-4c3a-44e3-9679-d4794e0935ce.md) · *ft*
 - [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](7fb868e4-5c65-428c-9d8c-366f52aed967.md) · *ft*
 - [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](94519574-b502-4f15-bba7-476a0486ef44.md) · *ft*
 - [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](a3158cee-600b-4462-b156-a7ae97973ae8.md) · *ft*
@@ -51,6 +54,7 @@
 - [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](d205ce1b-8c80-4b50-90ec-5647fdcbfa9f.md) · *ft*
 - [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](e4ab091f-e570-4a3c-972c-03210d184e2f.md) · *ft*
 - [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](e9306ea4-e967-4fbf-b083-3fe94e4088e1.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](f3ee3c5e-6f20-4481-a255-4e12c0b2ff83.md) · *ft*
 - [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](ffb1eff8-f97c-4c11-bd35-edf9880e0c2e.md) · *ft*
 - [FT Crossword: Number 17,494](3d2af1a0-d9dd-41de-bb58-df72b3af27db.md) · *ft*
 - [UK employers increasingly resort to bidding wars to retain staff, says survey](0acbbb04-b2a5-4c2c-bfbb-339baef124e1.md) · *ft*

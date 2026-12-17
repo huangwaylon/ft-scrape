@@ -1,6 +1,6 @@
 # 2023-06-28
 
-165 articles · [June 2023](../README.md)
+168 articles · [June 2023](../README.md)
 
 - [India gears up for multibillion-dollar battery subsidies](d6f827e8-6f4e-4d2d-9f79-57540717d9f6.md) · *ft*
 - [China’s $7tn energy overhaul sparks battery ‘gold rush’](42627028-5425-4fea-9872-b25023c9f3cb.md) · *markets*
@@ -56,6 +56,7 @@
 - [Menopause in the workplace: breaking taboos](730dc8c5-1ac0-4aba-af21-1ac074540c3f.md) · *ft*
 - [Boohoo raises ‘serious concerns’ about Revolution Beauty board](a4bd1075-e53b-4617-9efd-5f7079e6cb20.md) · *ft*
 - [Wall Street shares waver as central bankers warn of more rate rises](120163b4-5bf3-4a84-b4d9-5872effa5b94.md) · *markets* (equities)
+- [Prince William’s latest campaign may invite awkwardness with politicians](95b75d30-46c0-460b-b88b-c55fa9a049db.md) · *ft*
 - [UK government looks at nationalising Thames Water as crisis deepens](deaf19d6-8da1-4241-a1e6-2635535de88e.md) · *ft*
 - [The case for a digital euro](52c5f8e3-c2bf-4450-a1bf-fe3fa7060404.md) · *markets*
 - [A quick guide to Thames Water’s serpentine capital structure](ee57540b-072c-488e-9eae-8cc11886e2c4.md) · *alphaville*
@@ -163,7 +164,9 @@
 - [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](fa2e63b4-7ced-4a74-a6b9-94c0b5a78315.md) · *ft*
 - [Letter: Workers pay the price for the mistakes of others](18d731a9-71d2-4c0d-a597-f2870ae77713.md) · *ft*
 - [FT Crossword: Number 17,455](46c03b1a-c90f-486a-928a-08224a5586b2.md) · *ft*
+- [Letter: Why getting it wrong is not a flaw of forecasting](87123b46-ea2b-4c23-9a00-09466ca4c150.md) · *ft*
 - [Wind farms drive 42% surge in Crown Estate’s property profits](2856b979-bbd9-4cd3-a796-44d76b85448e.md) · *ft*
 - [Letter: No call for inspectors when it comes to disease](e7796501-41ed-4426-b3e1-f8785b8ea0c1.md) · *ft*
 - [Letter: Drinks levy could fund more free school meals](ed72aecb-5ed6-4d97-8a73-d341f14afe8a.md) · *ft*
+- [Letter: Climate loans add to burden of poorer nations](87c1a23f-5d2c-4249-9298-315d4e6350c4.md) · *ft*
 - [Linda Yaccarino’s vision for Twitter 2.0 emerges](5a792427-5ca0-48f8-a459-c704036d1d35.md) · *technology*

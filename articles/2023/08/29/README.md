@@ -1,10 +1,11 @@
 # 2023-08-29
 
-71 articles · [August 2023](../README.md)
+109 articles · [August 2023](../README.md)
 
 - [Trial dates set for Trump in election interference charges](b885513a-a5ed-4106-b4f0-8eba83805d56.md) · *ft*
 - [Can China arrest the renminbi’s slide?](f93c31c6-0d7c-410e-8365-923524d0df1c.md) · *markets*
 - [Mayor Sadiq Khan drops plan for zero emissions zone in central London](d373d159-7a96-427a-9d97-14542eac8527.md) · *ft*
+- [Will lower carbon and energy prices help UK industry bridge divide with EU?](28b5ac3b-e416-423a-8449-8320d7e79154.md) · *ft*
 - [An unlikely alliance in Brazil](1630184a-a5cf-4af2-b240-cf0f77667771.md) · *ft*
 - [Trailblazers: a video series](b4b55b56-c92b-4d95-985a-ba9a5f6155c8.md) · *ft*
 - [Big US city downtowns ‘stuck’ behind smaller rivals in pandemic recovery](35933da1-0df7-479d-b223-53a3b0ae59fb.md) · *ft*
@@ -15,61 +16,98 @@
 - [Network Rail refuses bonuses for staff who went on strike](58d4b7e8-9b4d-46c5-8f0b-15b97b9de0be.md) · *ft*
 - [El Niño’s storm clouds gather over global food prices](d4b17ae2-7e03-41c0-b574-92e6ee8058db.md) · *markets*
 - [Cinematic stereotypes loom as power shifts from the west](66af6476-d97a-4054-a406-14931a6cba6c.md) · *ft*
+- [Lula nears pact with Brazilian rightwingers to boost passage of agenda](1bfd6bcb-3b0a-4d6b-bb84-d544ed188f5d.md) · *ft*
 - [Goldman Sachs takes another step back from consumer banking](d1859bcf-1c64-4d06-bfed-4de2334518a3.md) · *ft*
 - [Angela Hui: The best food writing is ‘diverse, engaging and unexpected’](f4886ff8-2cef-44ce-b8b1-4402ba7c1f9d.md) · *ft*
+- [Polish official calls out Joe Biden on Ukraine grain promise](2aec31e9-4b52-4a9f-89d4-797c514fad6b.md) · *ft*
 - [EU’s €86bn budget battle casts shadow over Ukraine funding](870922b9-fb37-4907-b806-89e034924d3f.md) · *ft*
 - [An unlikely alliance in Brazil](3eab0b32-8197-4532-b479-28b561ba263e.md) · *ft*
+- [High hopes, rocky realities: Europe’s new banks struggle to grow up](a71140e3-f3e9-492d-9012-c5d578215944.md) · *markets*
 - [The print, power and politics of Mandy El-Sayegh](f55da28d-4bbb-4432-953a-19b9d3a0f16d.md) · *ft*
 - [Nomura AM to launch Japan’s first active ETFs](b4d727ea-9b5b-404d-b961-f42c20b50244.md) · *markets*
 - [FTAV’s further reading](ddff5270-d63f-4345-8e1c-3add270ecaea.md) · *alphaville*
 - [The quest to live to 140](e1f2113e-edcf-457d-ac45-f5366aee3818.md) · *ft*
+- [Extreme renting: limits on rents leave Berlin’s new tenants vying for homes](39c443c8-5761-4c3b-9bd7-21842447283a.md) · *ft*
+- [Investment masterclass: Are bonds back?](f10b33aa-e6b4-4e96-a9a5-f9171aab35b5.md) · *ft*
 - [Investment masterclass: Are bonds back?](93e228b2-dd03-4e49-933d-d088fa1cdcf9.md) · *ft*
 - [The loan with the 545% interest rate](c784aee2-cd60-4fd6-9fbb-c865bf3f7850.md) · *unhedged*
 - [Country Garden asks for more time to repay renminbi bond](d42d9d87-1687-4e13-b5ff-a12f075e7b9a.md) · *markets*
+- [People are still working from home. Does it matter?](3ea0fae8-f72d-4abd-9754-a04d40c65e0f.md) · *alphaville*
 - [UBS settles Credit Suisse lawsuit against popular Zurich finance blog](f182fa97-ae41-4caf-bb17-10f582c5567c.md) · *ft*
+- [US stocks and Treasuries rally after weak jobs data](4ba2816a-10ee-46a0-a900-42bd34933470.md) · *markets* (equities)
 - [Struggling GAM’s board to step down after failure of Liontrust deal](b32197e0-2d3e-4891-8289-31f0b3382508.md) · *markets*
+- [Bridge: Avoid risk, identify logical line — then pursue it](bb7960ea-a39f-44e8-bffc-8888acc0913f.md) · *ft*
 - [Before the Light Fades — Natasha Walter’s passionate and moving portrait of her mother](674439ca-6151-400f-bd46-0fcef77a7483.md) · *ft*
 - [UK government announces fifth delay to post-Brexit border controls for food](7ae83ce4-69a5-4483-98d8-9b98ee01c39e.md) · *ft*
 - [The rule of law is in more trouble than democracy](ecbd1d55-ce7a-488a-bb39-e039a40dfbd7.md) · *ft*
 - [German wages rise at record pace in second quarter](7a235c3f-272c-4eec-9785-778a43abeb2f.md) · *ft*
+- [Carlsen and Niemann resolve cheating claim dispute that divided chess](f4af13ac-b999-4037-82da-9ee20ac1ed8e.md) · *ft*
+- [UK foreign secretary hits back at Tory critics of China policy](02ba955d-5bf8-424c-8bad-c0218baf5c31.md) · *ft*
 - [3M agrees historic $6bn settlement over combat earplug lawsuits](7e7a0ea6-986c-44ce-ad35-e427def71a6a.md) · *ft*
+- [Hashdex aims for first US spot bitcoin approval with novel filing](1d25ed73-f161-48b2-8b44-1922e1e1e29c.md) · *markets*
+- [Green groups lambast plan to boost housebuilding by ditching English waterway protections](ef593856-f957-4c0e-be46-2ada0bc83a4e.md) · *ft*
 - [The five global economic shifts happening now](85c4bd8d-84a2-4008-b86a-946c14706b2e.md) · *ft*
+- [UPS/FedEx: picking a delivery hero is a wager on wages](529e4144-3500-4139-859d-0bc9943cb278.md) · *lex*
 - [US targets 10 drugs for pricing negotiations in crackdown on costs](fa9b0422-6f93-4703-9358-6396660f63b6.md) · *ft*
 - [The big potato payday](66dcf40d-5d1c-4f8a-8135-30960a5bd598.md) · *alphaville*
 - [XFT index: it’s the quiet ones you gotta watch](addffd2a-fef8-46f3-bec4-e7cd41edd849.md) · *markets* (equities, lex)
 - [GAM: Niel’s pitch invasion forces Liontrust out of takeover deal](cd6803b5-689e-4804-b1e1-eab3360ab5c2.md) · *markets* (lex)
+- [Hot property: five homes for sale in wine country](2269f05c-cb8d-479b-adca-614245f8545b.md) · *ft*
+- [Iván Fischer conducts the Royal Concertgebouw in a spectacular Berlin concert — review](20dbacb8-3824-4b49-ab4d-a339edbbe348.md) · *ft*
 - [Seán O’Casey’s Dublin Trilogy at the Abbey Theatre — bracingly caustic](85e38d8d-eede-4822-a558-758e006e050b.md) · *ft*
+- [Sea of Stars review — RPG that flaunts its retro roots even while subverting them](ea61dbb1-bbf2-4b6b-b121-869514246af9.md) · *ft*
 - [Grayscale scores big court win against SEC over bitcoin ETF](e16e12e6-f43d-4b4d-acf5-6174d31e7909.md) · *markets*
 - [The best sakes to buy in 2023](ee2fb19e-d104-4d2b-ad83-d74a9f05682f.md) · *ft*
+- [What makes a £450 fragrance?](0a1a6236-2c94-46a7-849d-f79bd2f4b883.md) · *ft*
 - [US job openings fall to lowest level in over 2 years](dba6d3e8-374d-4e8b-a041-079cc670665f.md) · *ft*
 - [UK lags behind peer countries in discharging hospital patients, study finds](4e353638-2be7-48b6-aa89-cdf7a11a032b.md) · *ft*
+- [German coalition agrees €7bn corporate tax relief package](5ba2ec62-39aa-46b6-bfbd-bc1ea3e65167.md) · *ft*
 - [Lessons from a reflective Jackson Hole](181e128c-0891-43ec-a0d7-aa767ff72b42.md) · *ft-view*
 - [Visitors to France to spend record sum in boon for tourism industry](c4e1fb6a-e8fb-48c5-848a-bd2033f10e07.md) · *ft*
 - [US drug prices: Medicare curbs may be more show than tell](5b14dc0d-9595-4b17-aa86-51f6b4192938.md) · *lex*
 - [Vladimir Putin absent from Yevgeny Prigozhin’s private funeral](6a78a29a-7fc9-42f1-8679-85bcb198cb6f.md) · *ft*
+- [3M/Aearo: high rates prompt farewell to arms from tort claimants](955d5d04-8423-44b8-8064-785d71dfb488.md) · *lex*
+- [Wilko bidder M2 criticises administrators PwC](1e504dc4-8557-4a6c-919b-1717efac11fc.md) · *ft*
 - [Zimbabwe opposition urges African neighbours to back election rerun](7f03569d-18f2-42ac-88b0-d3481ebf3abf.md) · *ft*
 - [The SEC failed to prove that dog wags tail, court rules](594153e1-e441-49b0-8fa2-dd6a8a68e52d.md) · *alphaville* (markets)
+- [The central bankers’ rodeo](44191661-733e-4eee-9ae2-5054aec4a20b.md) · *markets*
+- [Goldman Sachs bought UK and US companies using Chinese state funds](792fae47-8e2f-4363-99e9-176b33ccc09a.md) · *markets*
 - [The central bankers’ rodeo](4c64b617-90b9-4c11-9a50-0a3e509dbfd7.md) · *ft*
+- [FirstFT: Goldman Sachs tapped Chinese state money to buy western companies](a940f22f-a79d-4165-9ca2-f15ec218c3b5.md) · *ft*
 - [Are Fridays dead?](5f23aacc-ed89-4554-bd2d-717193e58178.md) · *ft*
 - [Global automakers see chance to turn India into an export hub](ddaabe87-9933-4472-af82-4000ea0c0fe9.md) · *ft*
+- [Are Fridays dead?](29d72744-8411-43f0-8dff-4b9a3ca90478.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](00dcfae7-ca5c-496e-999d-15a68c84e41e.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](0907de2f-c52e-4abc-bbbc-1027a78660a2.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](0bc35736-913a-4f05-8c9d-8bd4dc276884.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](0f64f47f-80d4-4aaa-b16f-c3fa7604283c.md) · *ft*
+- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](11cc0a09-4442-4dd9-926f-207f6ae5782d.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](1347d437-8ba0-4105-ae1f-7817935f94d4.md) · *ft*
+- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](1a6e19e6-d3e6-47d4-a5aa-76a96a0475ed.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](271ce2bd-e2e8-496e-9c8f-32f6b5c5b1c7.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](3be908b9-1c87-4793-9d40-ba282d2de6be.md) · *ft*
+- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](4c8d9cad-3c4c-4bcc-a2d8-15ee9cca86db.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](50b9b728-abee-4026-95aa-1b849f1e6a45.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](5386e369-3e1e-416b-bdb1-a3117b570de2.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](613fc1f5-3c51-4be0-831d-7ab906f6e449.md) · *ft*
+- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](72d83d53-64bf-4f84-9e15-1bc011a2b3d3.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](7842eeae-11f1-4f23-9863-1cf3a4395953.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](82d47233-58ee-4204-b8d6-50447a929063.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](9884b948-91f6-4f25-b4fa-46e3db686a35.md) · *ft*
+- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](98dc1b48-e3c3-47c7-8234-98f27b44317f.md) · *ft*
+- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](9f1c7523-3ff6-4b63-9846-47d2ffda650b.md) · *ft*
+- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](a3fc97cb-6156-422c-a51a-752a151dfcf6.md) · *ft*
+- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](a8d68d5b-3619-45d1-858e-60d5047a73a7.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](b7558de0-9abb-45d1-8b7b-8e2b735f8231.md) · *ft*
+- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](c798ed33-0f82-4085-9231-0d312360f90a.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](e4616e4d-4adf-49b3-9164-f2e5367a8891.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](ea54bb10-5b00-475c-8ee5-809e6d7ad0c7.md) · *ft*
+- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](f58255e8-9d9f-4cf1-b3d9-e4a8867793da.md) · *ft*
+- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](f77adcc7-dc66-4ed6-a8af-b4be4a00d612.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](f9591221-054d-4f0d-97b0-8c29a5af9d8e.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](fc4298fc-770c-4997-be6a-22bd716498c0.md) · *ft*
 - [FT Crossword: Number 17,509](865422cf-57c3-471f-b6bc-81b2a019653e.md) · *ft*
+- [One in 11 workers in England will be employed in NHS by 2036, IFS calculates](b85c54d4-1fb4-431d-9523-dacfe877901e.md) · *ft*
 - [British policy on China lacks clarity and coherence, say MPs](9304e774-2774-4a87-9c97-be5b13b06a33.md) · *ft*
 - [UK house sales set for slowest year since 2012, says Zoopla](ec4d1bb5-7a94-451c-bf12-02e97394146d.md) · *ft*
+- [Major Indian companies push for climate action in letter to G20](1939a788-0823-4ba3-8e0d-71b939564d56.md) · *ft*

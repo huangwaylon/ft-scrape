@@ -1,6 +1,6 @@
 # 2023-06-29
 
-165 articles · [June 2023](../README.md)
+167 articles · [June 2023](../README.md)
 
 - [Thames Water faces financial collapse](07a5b801-9b99-436b-9f7b-5eb9a206275d.md) · *ft*
 - [Microsoft and Activision CEOs fight for their $75bn deal in court hearing](4cd369a0-49c5-4b7c-bd4a-05e547deb4b3.md) · *technology*
@@ -138,7 +138,9 @@
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](7e42ed5a-4839-4189-b6bf-485a28eb84ae.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](86acce7d-2f23-429e-9a90-72a0cb65e37e.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](871cf5e5-3d65-4140-a214-0c3aca8d1f0d.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](9c44169c-6959-4dea-b855-0d8e5c6ba702.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](9d6cb67b-294d-458b-b8c5-f7b8fd8ac43c.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](9d99a666-2459-43dd-862a-98864bd041af.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](aa9e4f14-83b0-4812-8a5c-c520e6e3dc41.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](b070cf9e-c83f-472c-869b-9c0dea8406c5.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](b34e1c34-8767-4feb-950f-907ddbe75627.md) · *ft*

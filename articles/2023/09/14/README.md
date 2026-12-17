@@ -1,6 +1,63 @@
 # 2023-09-14
 
-2 articles · [September 2023](../README.md)
+59 articles · [September 2023](../README.md)
 
+- [Thai voters complain of betrayal after Thaksin Shinawatra’s return](516e2ba6-1b23-4c4c-bdb8-524c7074266e.md) · *ft*
+- [Private funds prepare to spend billions on compliance after SEC rule](6d39f967-e141-418c-aef0-76bb337c64ba.md) · *markets*
+- [Slovak election risks weakening west’s support for Ukraine](0626c6f4-b436-4a6e-885b-42703eb815ff.md) · *ft*
+- [The bull case for bonds](10deb3ad-d67c-42d4-8d4d-1b73eefa094c.md) · *markets*
+- [Rise in fungal infections illustrates risks of antimicrobial resistance](65c36ed2-0fac-479b-9bad-73c471d3929a.md) · *ft*
+- [El Niño and a hotter, wetter climate aid spread of disease](50413e7e-4757-4380-b925-1d64e28fffd4.md) · *ft*
+- [Bans on disposable vapes would be an ill wind for tobacco companies](de7c1e9b-def7-4f7c-b452-ff79a66bd265.md) · *ft*
+- [Starfield video game review — a cosmic mystery with an entire universe to explore](be781872-fc80-44e5-afc6-61040eace805.md) · *ft*
+- [Joe Biden campaign launches new push to revive poll numbers](cc294503-6c8f-479a-a998-1282994554e1.md) · *ft*
+- [Lessons not learnt from Covid-19](22ddcaab-e5ec-4362-b21c-e88008674a01.md) · *ft*
+- [After $16bn judgment, Burford’s next battle will be making Argentina pay](1abd35df-1efd-4c61-b983-b5a580e44b3a.md) · *markets*
+- [Wait goes on for effective long Covid treatments](24865d7d-d18d-4978-9dec-3da56a559f4e.md) · *ft*
+- [UK start-up Wayve unveils self-driving system that explains its actions](a5a5f2ea-e95f-4358-9f80-d10c5ed90453.md) · *technology*
+- [Spain bangs the drum for EU investment in Latin America](4b862614-6d12-468b-9ee2-24c4ec2cb770.md) · *ft*
+- [A whiff of bad inflation news](34ab22cb-f46b-4674-bbf8-86650a7bad2d.md) · *unhedged* (markets)
+- [FTAV’s further reading](fecfe8d2-286c-48fd-8371-e5fd51852528.md) · *alphaville*
 - [Masa Son — IPO hero](73132b2b-0e38-40f2-b184-a390800b643f.md) · *alphaville*
+- [Apple’s China headache and Alibaba’s surprise shake-up](1ff2c0c6-dbdc-4be3-a46b-4575d9db11f3.md) · *technology*
+- [Hipgnosis sells $465mn of music to strengthen financial position](15eee7cd-1e2c-473a-9edd-808a9257e58e.md) · *markets*
+- [Autumn menswear in the City of Light](ea794f63-fc29-4069-a032-0c0fb2f4822b.md) · *ft*
+- [Libya flood victims buried in mass graves as anger builds over failed defences](6d7484a3-bb7a-4669-8ba3-540d314d94cd.md) · *ft*
+- [(Mis)remembering Chile’s military coup](f16b3624-d811-4479-8e90-8cf6cad1334c.md) · *ft*
+- [Abcam founder to vote against proposed $5.7bn acquisition by US Danaher](20c5e913-4a55-41a4-8893-4e4867aa6232.md) · *ft*
+- [Waiting lists for routine hospital care in England hit record of 7.7mn](fd585336-15a0-46d6-9631-07319ee604fe.md) · *ft*
+- [A fire in South Africa symbolises an entire system gone up in flames](5b8609ad-5044-4046-97f8-eb579e805c74.md) · *ft*
+- [Trainline: ticket group should continue to benefit from UK rail chaos](e2a74f1d-fde3-4bbd-84d5-e955761362cf.md) · *lex*
+- [A Haunting in Venice film review — Kenneth Branagh brings horror to Agatha Christie](11b59eb9-cf4f-42b1-bfd8-a5836d0a7c26.md) · *ft*
+- [Brother film review — brave but frustrating tale from Toronto’s mean streets](5dc59a9a-b92d-4610-bbf7-9e38006965d4.md) · *ft*
+- [Fremont film review — Afghan immigrant story with a wry, absurdist eye](fff07758-d297-4334-9c73-7a2a3f01ae88.md) · *ft*
+- [Arm shares jump by 25% on first day of trading](651d4970-ef7b-46a0-a68f-c7b4b0ca888f.md) · *markets* (equities, technology)
 - [AMC Entertainment: Cinema chain’s latest carnival act is Taylor Swift](b71d3c14-c889-48a5-b40c-bb694c805697.md) · *lex*
+- [BP chair rules himself out as next chief executive](992252d3-768d-4a0a-8b29-da875e4ed8ae.md) · *ft*
+- [MGM: casino hack shows investors need to think more about cyber security risks](35e132a8-9139-4fdb-957d-6f389dfb598c.md) · *lex* (technology)
+- [UK regulator curbs misleading promotions of lifetime mortgages](2aa11b90-11a6-4b9e-bdd8-86a321cf76ad.md) · *markets*
+- [Nasa signals turn to data-driven approach in search for UFOs](40000993-f5c8-4249-9d85-a7d4ebad2c1d.md) · *technology*
+- [Hunter Biden indicted on federal gun charges](509e6809-d20a-4389-b2f5-3e100584c352.md) · *ft*
+- [Three IPOs test the market](74d8b9d5-79b7-4309-b34e-7409cc6f54b0.md) · *markets*
+- [Blame game breaks out over delays to reforms of England rental market](d7d5cfb2-d392-48a1-99ea-3567c8f5e552.md) · *ft*
+- [Chinese defence minister under investigation by Beijing, US believes](d0fa10c5-303c-4129-8283-a147639f70b3.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](0131397a-3c95-4293-8b55-43af0a66f1af.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](439aeab3-e5ae-47ce-9dda-555df53b28aa.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](593c2d0c-9005-4090-88f7-48316f56e18a.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](594553ef-531b-4735-a290-28b7681f2318.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](5a2831c7-1157-49f4-a211-058697347fdf.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](75dd61af-b2dd-48d5-a803-57a7d79b7154.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](75fdcc20-0b2b-43be-823d-4ddcade4cbe3.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](84098c71-d2d6-482e-a23f-f9ee177059e7.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](94cdba2e-6270-4450-93a3-18d07cc3ee5b.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](a3a33dfe-8c46-4148-9bb3-3024b48fe3e9.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](af84ddbc-f57b-4675-b441-9727dd34334d.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](b064aef8-725c-4655-b0d7-91d069426706.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](b7b5925d-aba2-4c10-946e-15bb8c1bfce7.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](c4001e36-7422-4c79-ab6c-e1c05e5902d4.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](d500abe0-4efa-4a2b-8348-c0eeb80c94c4.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](da802f31-c140-49bf-90de-2470688a4238.md) · *ft*
+- [TSMC bets on silicon photonics to enable more powerful ChatGPT](4e37f5b1-1364-4e35-a7bd-decb190e1bd3.md) · *technology*
+- [Letter: Reason for Trump’s appeal is his outspoken bigotry](080bab4f-9fd4-4a9c-bc91-9f0e033acf0d.md) · *ft*
+- [FT Crossword: Number 17,523](de7bfaa4-0650-42e1-996b-e6ea90c720b0.md) · *ft*
+- [Letter: Rejoining Horizon puts Britain back in the global R&D race](6314ba59-e71e-4ae2-9d70-d30ffd8686af.md) · *ft*

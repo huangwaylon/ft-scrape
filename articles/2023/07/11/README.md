@@ -1,6 +1,6 @@
 # 2023-07-11
 
-144 articles · [July 2023](../README.md)
+148 articles · [July 2023](../README.md)
 
 - [China to lay down AI rules with emphasis on content control](1938b7b6-baf9-46bb-9eb7-70e9d32f4af0.md) · *technology*
 - [Hong Kong’s crypto grey zones lure Chinese visitors](a0606828-9097-4d06-abd4-09059d96a1f2.md) · *markets*
@@ -29,9 +29,11 @@
 - [Peak social media: The debate over young users’ mental health](5d5098cc-a738-437c-8b12-f682763991e3.md) · *technology*
 - [Peak social media: The debate over young users’ mental health](f4a53858-25f9-41f1-b887-c470162e369d.md) · *ft*
 - [Nato torn over Ukraine’s membership bid](6a939430-492c-4daf-9fe0-94da9972e637.md) · *ft*
+- [Higher investment in critical minerals boosts chances of meeting climate targets](c51d4601-e2ec-40d2-93d7-fcd7d7ab1310.md) · *markets*
 - [Bargain-basement Britain](6b828faa-aba1-43cc-9073-c139c5c0f9f9.md) · *alphaville* (markets, equities)
 - [Why Erdogan’s move to reheat EU accession is a challenge to Brussels](81cbc278-d2a9-423f-a94c-fd00faa69623.md) · *ft*
 - [Investment masterclass: Four ways to beat the market](dd68c985-e058-48f1-a6ea-4cb064ccc315.md) · *ft*
+- [The magnificent seven, revisited](be7479a4-df89-424e-b3fe-0b6411637a16.md) · *unhedged* (markets, equities, technology)
 - [Protests erupt in Israel over plan to limit top court’s powers](19754ab1-b34f-4c35-a7ac-31c382c52db7.md) · *ft*
 - [UK pay grows faster than expected](2b6328a4-1cbf-432a-ae4f-e53284982b97.md) · *ft*
 - [US says it ‘intends to move forward’ with transfer of F-16 jets to Turkey](cd8e7cc1-30c8-4b53-a605-8524d5815156.md) · *ft*
@@ -66,11 +68,13 @@
 - [UK hydrogen heating trial ditched over residents’ concerns](f33c6c03-16c4-4b81-b5f7-1814c10aaba4.md) · *ft*
 - [EU set to clear Broadcom’s $69bn acquisition of VMware](8b2eca3b-8ad5-4c29-a4d7-72a3df9ee6bd.md) · *technology*
 - [Apple/China: tech trade war has not halted a deepening relationship](37169503-308e-41df-ad03-c46f876c8c8e.md) · *lex* (technology)
+- [Nuclear fission start-up backed by Sam Altman to go public](cd5998af-e064-4007-a5cb-2e83d779ca5e.md) · *technology*
 - [Russian ex-submarine commander shot dead on morning run](8022bce7-071d-4b1b-9fe7-717f539ba7b5.md) · *ft*
 - [Kingspan: the heat has escaped from long-term growth strategy](8bee9b16-7dc8-474d-9433-e6dee8b86342.md) · *lex*
 - [Sweden poised to strengthen Nato’s northern defences](4cff8111-cd18-49cb-b9a6-9935d88b73ff.md) · *ft*
 - [Bank of America to pay $250mn for overdraft and credit card abuse](2f649f9a-eb08-4213-8cc1-97afacc83869.md) · *markets*
 - [Scientists close to proving Earth has entered man-made Anthropocene era](3f3452fe-d094-4915-8512-49a92dba1a50.md) · *ft*
+- [Time for some Agency in central bank modelling](cab24e5e-20e8-4756-9992-a34e716f3365.md) · *alphaville*
 - [Australia-EU trade deal stalls over meat quotas](f9542f78-beaa-4f00-a161-bd85fdf65d82.md) · *ft*
 - [Harvard withdraws papers in dishonesty expert scandal](64f76797-d390-45fd-b00f-2cab6412bdcb.md) · *ft*
 - [Nuclear power Spac: Sam Altman, AI king, seeks to split atoms](dfa90dec-3c94-49fd-abf4-539e8e21e2d7.md) · *lex*

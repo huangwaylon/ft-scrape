@@ -1,8 +1,72 @@
 # 2023-09-11
 
-4 articles · [September 2023](../README.md)
+68 articles · [September 2023](../README.md)
 
+- [Correction: Inceptive](f7be6578-6b70-4964-8267-d8f3416e0491.md) · *ft*
+- [Letter: Personalised mental health treatment is the way to go](1de9c7f2-ce25-4e7c-b447-7415c9fb1e8a.md) · *ft*
+- [Letter: Beijing ‘cares deeply about overseas Chinese students’](ca4f6145-37da-4ca9-ae52-146c9ce15779.md) · *ft*
+- [Letter: For Wadhwani’s idea to work it needs a risk model](ff146431-6170-4b1e-8c4d-925c836c448e.md) · *ft*
+- [The secret to good management? Paying attention](2089bb46-a48b-4edb-9554-a1f468203f87.md) · *ft*
+- [Letter: Construction is an area for energy saving Europe is overlooking](cdc8f99c-9552-490d-b1a0-52f68e26a772.md) · *ft*
+- [Bonus: Arm’s race to IPO](db55d0f0-9062-4ddd-a513-c7c9711cc344.md) · *markets* (technology)
+- [India shines at G20 summit](38ba03e2-03bc-46f4-b2cc-dd837ea3f276.md) · *ft*
+- [The Other Black Girl — workplace satire-cum-thriller sends up a pale, stale world](f20ab9d0-d816-4284-9e2f-0f45d57ed6cd.md) · *ft*
+- [Accelerators switch on to cleantech opportunities](241f68b8-91d7-4486-87a7-571b40ef56e1.md) · *technology*
+- [The Dictionary People — a homage to the eclectic lexicographers of the OED](11f9f30c-577e-40bc-b5a9-5c85bd318aea.md) · *ft*
+- [Venezuelan bonds rally as investors bet on detente with Washington](6e5077bc-b069-4fdb-bdb8-75509c8a5348.md) · *markets*
+- [How Byredo’s Ben Gorham joined forces with skincare guru Susanne Kaufmann](20b19297-4e0c-40e9-a33c-c361425f3553.md) · *ft*
+- [‘Culture war’ threatens to undermine green energy transition](008104e8-6112-46e9-aac9-8745af02bb49.md) · *markets*
+- [Google prepares for biggest US antitrust showdown since Microsoft](1c6cb5e8-11b1-4d9e-b22f-39d5e18dd229.md) · *technology*
+- [Artist Julianknxx: ‘There’s a release and relief when people sing together’](b8c4bd8c-46d4-4454-9d16-23654239348a.md) · *ft*
+- [European managers relocate staff to meet impending T+1 rules](1c9b94dd-c3f6-4109-8058-b7e883727c7d.md) · *markets*
+- [US law firm Paul Weiss mounts further raid on rival Kirkland](09a8a911-e406-441f-85af-25d1539cdc1b.md) · *ft*
+- [Markets watch: the magic of Zürich’s food, flower, flea and antique stalls](41dab6cb-9ed9-4c25-b14a-229d7adc5aec.md) · *ft*
+- [India shines at G20 summit](c742224a-a110-415a-b5c9-bf5f6e397e47.md) · *ft*
+- [Bumper profits for credit hedge funds](c4259f67-9b8d-4fa1-872f-872cd6c6f25d.md) · *markets*
+- [Housing will keep the Fed honest](1343cebf-dd98-41bd-826c-cfef4b04889e.md) · *unhedged*
+- [Big tech stocks lead Wall Street stocks higher](4e9f630d-df7c-448f-ba2a-eaddc0e3b611.md) · *markets* (equities)
 - [UK housebuilder Vistry to return £1bn to investors and shift focus](50f1fe3f-335f-4216-9fa2-addfca81f2d7.md) · *ft*
+- [China issues strong warning against bets on renminbi depreciation](badf9bd8-c6ac-47c9-a2be-1dd9084e6ba0.md) · *markets*
+- [Last Night of the Proms review — Marin Alsop and superhero music cap successful season](fa524997-29b0-4643-8aef-ee6d682b8cd4.md) · *ft*
+- [Former Bank of Ireland chief leaves Credit Suisse](064740bb-4a17-4117-ac27-ec9fe21b64a1.md) · *ft*
+- [What you need to know today](27a0d846-2f29-419c-b196-a059fce1e66c.md) · *ft*
+- [‘Completely destroyed’: Morocco’s mountain villages count human cost of earthquake](c5faa685-d17c-4831-bbaa-ef7269a73f03.md) · *ft*
+- [Experts say Mexico cash injection is not enough to fix Pemex](70c73d90-60b6-4597-aa0b-a3b8937a8244.md) · *markets*
 - [Forecasting inflation with AI](4621996c-7a4a-496e-974c-b145bbd8c587.md) · *alphaville*
+- [Sweden to boost defence spending next year by almost 30%](d1afa268-a59b-4299-9b27-b8d716819417.md) · *ft*
+- [Sberbank: bank’s strong numbers point to weakness of sanctions](381e259c-8574-4cd8-a04a-0fdec6aaad28.md) · *lex*
+- [Ransomware thrives as cyber security remains lax, says UK report](0d1d3b49-4eb9-42b4-89b3-e4c828014ccd.md) · *technology*
+- [Fortescue: brown companies suffer from green fatigue](187f5a50-ddcf-46b9-a1b5-7f80ab70cc64.md) · *lex*
+- [Strong demand pushes Arm to close IPO order book early](3bc383db-a0c2-4e30-81c4-d09a185605c2.md) · *markets* (technology)
+- [How I fell for a social media scam](36d9263b-c492-445a-b7ca-da0595e07d57.md) · *ft*
+- [Ukraine is not letting the war stop its anti-corruption efforts](28445b97-da6b-4f35-9449-5b18df38d858.md) · *ft*
+- [Qualcomm strikes new Apple deal on 5G chips](7b080b34-e551-4b17-a132-efdecfd12d4c.md) · *technology*
+- [The unbearable tightness of BoE’ing](b4adf2df-573d-4c28-8e54-47c567fea4a6.md) · *alphaville*
+- [UK interest rates should rise further, says Bank of England official](03faa151-2d82-4171-9192-b8fc7db4b717.md) · *ft*
+- [And the winner is . . .](28f7ab50-55bd-4e36-8091-cef4048f5a96.md) · *alphaville*
+- [Morocco gives no response to French offer to join quake rescue efforts](2b9f1545-82b9-4b78-867a-279365843072.md) · *ft*
 - [JM Smucker: Hostess not the mostest despite Twinkies brand nostalgia](c051d632-aae7-4765-b551-a16ac390c948.md) · *lex*
 - [Britain’s failed offshore wind auction](be6c1348-1df0-438d-ae88-da19783bf3b5.md) · *ft-view*
+- [Walt Disney and Charter settle dispute that blacked out TV programming](c27299d6-b6b6-463c-9f85-80bbe66b4a84.md) · *technology*
+- [UK to welcome 200 companies to Northern Ireland](c850ceaa-cb78-416b-aeb5-91e4ecd0c097.md) · *ft*
+- [Jamie Dimon warns investors over bank stocks if US capital rules enacted](ccd0f68c-2543-4e02-bbbc-0101d04609e1.md) · *markets*
+- [Libya flooding leaves hundreds feared dead](a05f7b93-7a67-4c76-adac-288f7874c4a1.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](06652813-a7e7-4152-8759-62f9fb465648.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](27838938-8c90-4322-9468-506de0f600e1.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](28111a86-9a30-4167-a934-e8e1659e2de0.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](3ddd6570-7e45-424a-b501-ee4367653a50.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](50dc9d41-fce8-4a51-9d35-a3aaca2b5293.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](50e6cadb-7709-493d-9103-58092ff120bf.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](55d8fd03-3321-4b95-9df2-656bce1f75f8.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](6222df0a-c9de-4542-9f69-19e965bef32d.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](79c24e61-2b01-4acf-962f-47e5fae18a47.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](a1e40ab1-4d98-40ea-b363-1bedb109a096.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](ae0096ff-7d40-4d53-bfc2-e5644ea0b99e.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](b8b30d79-7944-493b-9bc7-7fe53eaa19e0.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](bc5e4b23-66d1-4f11-8741-1b800f1b1c89.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](e7504053-2108-40d8-a898-3cda891140ac.md) · *ft*
+- [Letter: Public tends to be more sceptical than forecasters](ccbaef6c-e275-46f8-a224-11c0cafabd5f.md) · *ft*
+- [FT Crossword: Number 17,520](2053e663-5cdb-4fa5-b585-f91c00c368fa.md) · *ft*
+- [Letter: This water option merits Singapore-on-Thames tag](8a27c08f-5a84-46da-9b1c-d0410b072e17.md) · *ft*
+- [UK youth face being worse off than parents, says social mobility chief](202abd76-2378-4032-b905-864de3aa26e4.md) · *ft*
+- [Colombia’s coca production at all-time high, UN says](a40fc567-18bd-4c45-b484-52f717125438.md) · *ft*

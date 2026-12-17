@@ -1,17 +1,23 @@
 # 2023-08-25
 
-72 articles · [August 2023](../README.md)
+95 articles · [August 2023](../README.md)
 
+- [Thaksin Shinawatra’s party seals ‘Faustian’ pact with Thai military](b274f311-89fa-405d-9ffc-7f15ca56cdd1.md) · *ft*
 - [How a Mexican beer became the US best-seller](0f746f09-a082-422e-9845-0f2a6e4b860b.md) · *ft*
 - [Oki: Live at Café Oto album review — hypnotic folk music from northern Japan](07a608cc-a7c2-4fa1-a295-b796b8e1aae5.md) · *ft*
 - [What can a virtual village made up of AI chatbots tell us about human interaction?](1119f535-f0ec-4326-b5b7-058cd64cf8d8.md) · *technology*
 - [UK approach on crypto promotion sets a dangerous precedent](219d0da2-25df-437c-a17e-f0a2d2b89852.md) · *markets*
+- [Lex Greensill’s family backs sustainable coconut waste start-up](4db7cb8c-3ed6-4e75-9328-ba2822992608.md) · *ft*
 - [Time to boost retail access to gilts](bbf9a7a9-4b96-4416-a62d-643eeebd7322.md) · *markets*
 - [Hedge fund trend followers endure tough year after banner 2022](d2d35511-c64f-4bf0-814a-f1ae17ad838e.md) · *markets*
 - [Victoria Monét: Jaguar II album review — golden-age R&B meets classic disco](51049899-cec2-4e54-8eb2-56c22331df29.md) · *ft*
+- [Credit ratings: time for downgrades for lenders, property and the US](3f3f7323-3ffc-478d-8bd5-854bd6957b26.md) · *markets*
 - [If the UK stock market is cheap, why doesn’t it go up?](726a6188-f04c-40e4-b7d1-a055d75e772c.md) · *markets* (equities)
 - [The Wren, The Wren by Anne Enright — vivid, voluble and deeply gratifying](d7ea48e6-82e6-4308-a915-54f00eb2033e.md) · *ft*
+- [Massenet: Ariane presents a vivid operatic spectacle — album review](db2049ea-0cc2-4f31-aa5c-b17e559e0007.md) · *ft*
 - [Is this the best service station in Britain?](9fac00ff-67cc-4cfe-8061-c6fdcb8c59f5.md) · *ft*
+- [Putin breaks his silence on Prigozhin](bd1ab53b-4486-4ef3-bbad-e97b03083c75.md) · *ft*
+- [Saudi Arabia’s football spending spree is a gift to Fifa](2eb04f95-0d29-4ac2-b167-4e7b782f36e8.md) · *ft*
 - [The pleasures of bilingual reading](91ce3a09-dd17-4363-9b2f-dc48e5061910.md) · *ft*
 - [Maluma: Don Juan album review — a dance-floor lothario back to his old tricks](954c7fb0-edf3-4acb-9405-b64859f23b81.md) · *ft*
 - [Jeremy Grantham’s GMO enters ETF space for the first time](aac8db2b-3e9f-4042-8172-94635b391e5a.md) · *markets*
@@ -29,9 +35,13 @@
 - [Ofgem announces new British energy cap of £1,923](e6c149c9-50fb-4ace-ab1e-f1f64f87bdc1.md) · *ft*
 - [Heineken exits Russia at a loss of €300mn](31fe848b-1b66-4dce-8a9b-72f6dbf4af38.md) · *ft*
 - [Check mate: the reinvention of checkerboard design](7e3c4b47-8925-4b28-b4e7-3fc793f257d6.md) · *ft*
+- [UK sobers up to flaws of algorithms in policy](816a8b46-114c-4a64-9142-1c8c39650cba.md) · *ft*
 - [Inside the wild saunas of Britain](23abfd90-c822-4d58-ae93-e243559ef3b6.md) · *ft*
+- [Treasury yields and dollar rise after Jay Powell warns on inflation](cf8f65d8-7613-4751-a598-0c517917f67b.md) · *markets* (equities)
 - [How to Build a Boat — a boy, two teachers and a lesson in humanity](e412afee-f28a-4a57-bbe8-498bcf24edef.md) · *ft*
+- [Lifescapes by Ann Wroe — seeking the essence of our being](9699107a-9311-4225-b504-cc1dd9e87076.md) · *ft*
 - [China hopes expanded Brics will turn world upside down](4ff06aa6-b1bf-4e08-9b8d-aa42ee240c95.md) · *ft*
+- [Hester Peirce, Republican thorn in the SEC’s side](febdabfb-e453-4502-8ef8-9cfa03b90d98.md) · *markets*
 - [Love is in the air but birds are often unfaithful partners](1d4e6e50-a329-4938-85a2-2e418699e2ac.md) · *ft*
 - [Contemporary embroidery with surprising conceptual heft](b9f0947f-4156-4c77-af48-11faca35ca40.md) · *ft*
 - [How to build a biodegradable house](afef59a5-12c7-4195-aa13-792b03e061f7.md) · *ft*
@@ -51,6 +61,7 @@
 - [Prominent members of Turkey’s Sabancı family injured in boat accident](78f1a63f-9a6c-4ce0-8961-79c799d74105.md) · *ft*
 - [Alphaville’s new Friday quiz](8fbe01d4-0e5f-4740-82f1-0c58a991bec3.md) · *alphaville*
 - [Could a reshuffle revitalise Sunak’s government?](a7f711c6-2fb3-4d0a-843b-036c3b26284a.md) · *ft*
+- [Former Co-op Bank boss Paul Flowers faces fraud charge](1b346832-64b4-43be-8f9f-065dd697482b.md) · *ft*
 - [AstraZeneca sues US government over drug price reforms](1be1ec43-7464-4cab-998f-06db633e2b87.md) · *ft*
 - [Nicolas Sarkozy to stand trial over Muammer Gaddafi funding](014ef4ba-89f8-4c09-a1a9-7b2b8ef31675.md) · *ft*
 - [Jay Powell warns inflation ‘too high’ in Jackson Hole speech](a1506faf-ced9-4be7-b2f7-2f4c12375786.md) · *ft*
@@ -60,17 +71,29 @@
 - [The Brics countries send out invitations](9c656714-5714-403a-a7f1-5f633129bc3c.md) · *ft-view*
 - [Loans are still not securities, court says](1367eef6-8c33-4eff-90b8-5768c60e82df.md) · *alphaville* (markets)
 - [UK housebuilders feel the strain from higher interest rates](6844d3f9-31aa-4990-af89-f668569b6e2d.md) · *ft*
+- [High hopes over Arm’s relisting may clash with reality](5e81d463-8b33-4dbc-8255-11009d817287.md) · *markets* (technology)
+- [Oliver Anthony, overnight music star and conservative hero](85cea457-523d-4983-8f3c-4adcb8fe5fbb.md) · *ft*
+- [Brics revamp presents challenge to leading role of G7](b70170db-d314-43dc-b521-70d08d3fe2ed.md) · *ft*
 - [Zillow: tiny down payment mortgages open the door to problems](667282f9-743e-40b1-9d76-7c344894e823.md) · *lex*
 - [Labour urges probe into shortlisting of Boris Johnson relative for British Council job](a79756ed-f8dc-47fa-bd1c-3da7930965b3.md) · *ft*
 - [UN warns banks that fund Saudi Aramco about possible human rights breach](bacb921e-042c-44db-8291-84169a43473d.md) · *markets*
 - [Could a reshuffle revitalise Sunak’s government?](5623a458-767d-4300-8b5f-40ae65f3f487.md) · *ft*
 - [Xi Jinping dominates Brics summit as leaders endorse Beijing-led expansion](e2b79e25-3f60-4b26-8727-ec4b0a94ae97.md) · *ft*
+- [Rishi Sunak decides against attending UN General Assembly](8dca9c9a-578a-4fd8-82ee-2d4d96200923.md) · *ft*
 - [US grocery delivery company Instacart files for IPO](afcf4a41-ac6a-4ced-9b6d-e8c388628a58.md) · *markets* (technology)
 - [Letter: Mistaking Parmesan’s many-layered identities](5aa57152-bb95-4215-a01d-4cd8717368d1.md) · *ft*
 - [Letter: Right to repair would have a definite downside](3a3f1055-f9f3-4610-b08e-463509ed1142.md) · *ft*
+- [Letter: Britain’s role in the war — as told to Kyrgyz children!](7e8cd613-b542-4ff0-bf28-7fd750829a09.md) · *ft*
 - [Letter: Remember Don Juan’s take on moral relativism](046198ee-45f7-40d4-9735-26eefb1768ee.md) · *ft*
 - [Letter: Is the arts world facing new bout of anti-capitalism?](583d09b4-ba89-4c17-9040-cfec8145b184.md) · *ft*
+- [Letter: The Science Museum’s philanthropy hypocrisy](fdca09f8-104a-45d4-a0b5-de9c272934cf.md) · *ft*
 - [Letter: Managing religion’s decline is now a self-defeating doom loop](8eda7be0-3002-45e5-bcb1-00d4cb172775.md) · *ft*
 - [Parents burn ‘decolonial’ school textbooks in Mexico culture war](69bf7312-c593-4b76-8b62-a29fd2c5346b.md) · *ft*
+- [Synthetic diamond sales sparkle but oversupply delivers ice burn](c10ff7de-cb56-4eb7-83ae-02f341eb58a3.md) · *ft*
+- [Jeremy Hunt to target mental illness at work as UK benefits bill mounts](de311d82-c993-4dfc-8f9e-e50cb1f8720e.md) · *ft*
+- [Christine Lagarde warns of long-term inflation risks after global economic upheaval](0c371a17-1747-4b57-af0f-67997f773c1a.md) · *ft*
 - [The truth about emotional intelligence](979ed5fc-cad3-480c-8e3b-3a9fe53a278f.md) · *ft*
 - [Let the dance go on](dd83e517-b453-4799-9472-f94076d8ecd3.md) · *ft*
+- [FT Crossword: Polymath number 1,245](635fe6d0-381e-4eee-80eb-016cd7149a89.md) · *ft*
+- [FT Crossword: Number 17,506](7dd2e29d-1dea-461c-8f87-fe410a8243be.md) · *ft*
+- [The challenges of growing clematis](4a2684e5-a46e-4865-9ccc-ee67170130d2.md) · *ft*

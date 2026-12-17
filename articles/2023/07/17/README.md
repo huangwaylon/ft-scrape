@@ -1,6 +1,6 @@
 # 2023-07-17
 
-138 articles · [July 2023](../README.md)
+148 articles · [July 2023](../README.md)
 
 - [Correction: Elon Musk’s China trip](a834a15e-bd5b-49da-ae19-6f7ff0710d6d.md) · *ft*
 - [Letter: An AI in play can keep the doctor’s mistakes away](29e10b2f-dfab-4f27-8a34-f7a9c7920ae0.md) · *ft*
@@ -22,9 +22,12 @@
 - [Sudan’s descent into violence poses new threat to volatile Sahel region](3486161a-2fb4-4cf8-ae34-8772961b37eb.md) · *ft*
 - [Herzog & de Meuron at the Royal Academy — never mind the buildings, here’s the process](a25b42ab-b5a0-411f-a9bd-8fad16effad3.md) · *ft*
 - [The best new books on climate and the environment](ec117457-954c-4c47-9231-054ed7b81f01.md) · *ft*
+- [There’s a silver lining for students in the US Supreme Court rulings](8ecfbca4-c0e7-4cbf-a3d6-1cbf61ea1325.md) · *ft*
+- [Argentina’s wily economy minister tries to defy electoral odds](c58df63d-1e1e-4d09-9609-3a5dbe825d92.md) · *ft*
 - [Typo leaks millions of US military emails to Mali web operator](ab62af67-ed2a-42d0-87eb-c762ac163cf0.md) · *technology*
 - [Fifteen-Love, Amazon Prime Video review — tennis drama racks up faults](6233e77d-1018-411f-9f41-272db2cd40b1.md) · *ft*
 - [Transatlantic inflation gap set to hit highest level in decades](e1289d64-e939-406a-932c-a8c2780f9bec.md) · *ft*
+- [Why Vodafone’s megamerger could have a 3.9% problem](a6326b41-7967-46a6-b3fe-bae93fbcb86b.md) · *ft*
 - [EU pushes other polluting nations to cut emissions faster](af4f09bc-5125-4a2f-88be-4604d459ee9f.md) · *ft*
 - [Does Xi Jinping need a plan B for China’s economy?](00636375-7d47-40ec-9a18-598e3d7faae9.md) · *ft*
 - [Haiti political deadlock slows push for international force to battle gangs](63f8107f-4a21-430b-aa5f-fa7f3b242f48.md) · *ft*
@@ -33,6 +36,8 @@
 - [Earth, BBC2 — sit down and observe 4.5bn years of history](da07077f-b55d-43db-b605-2d8c63af5c4d.md) · *ft*
 - [Why it’s dangerous to assume banks are profiteering](2e55fbb9-1148-4a18-9bf7-25b0a087d2bd.md) · *ft*
 - [Market maker Citadel set to accelerate credit trading transformation](9a45f0f3-b2b6-4c94-a453-519d7252d4b5.md) · *markets*
+- [UK pension reform push relies on a big bet](ed4d0611-4d2c-405d-98cb-b71352f0d2f5.md) · *markets*
+- [Ukraine’s urgent need for supplies lays bare Europe’s defence industry](ea1acc89-f463-4328-82af-b0a720bd2f9c.md) · *ft*
 - [Has the minibar finally found its mojo?](cbe40db1-c056-4bcd-8637-85a0a418c754.md) · *ft*
 - [Can Tories prevent a massive defeat?](59aaaf0a-0197-4fe8-9ce9-941b545ab19c.md) · *ft*
 - [Can Tories prevent a massive defeat?](181b4967-ef20-4aa2-b3a4-7a2e2da5d063.md) · *ft*
@@ -111,12 +116,17 @@
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](69827b97-b36c-4008-b8d4-08759f884093.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](75442185-1679-4a5e-aa03-a377935265cc.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](7563f7b3-e26e-4e74-9113-be84434776a8.md) · *ft*
+- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](75e741db-455b-4415-b372-8d7e11286f55.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](7784d58f-74b8-4abc-83f2-7e8bfa59f040.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](7a9153aa-c4e2-45aa-9101-2dd795a4bfb4.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](7c3d9dc1-5b84-42fd-b2d7-e274230aca82.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](7e4650df-4968-48b8-bd46-96e8115f3acd.md) · *ft*
+- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](81e19347-6d00-4a0b-88eb-0ac61fa17eaa.md) · *ft*
+- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](83bec717-3d54-4d95-8ccc-3597e1849dab.md) · *ft*
+- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](9c614737-e675-481a-af86-d1503b25faa9.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](a539214f-d89f-4e26-b7cd-3574f8c414a5.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](ad17d108-9ce5-49bb-b5fb-481fea06cdc6.md) · *ft*
+- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](b0de6109-c988-460a-be45-c972e56deee7.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](b3b12c39-8c20-486b-897c-1b322b1d5ed7.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](c4e59317-5077-4f7a-8b3b-442adc4f15aa.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](c92e00a7-449d-4d81-9c16-4b1e4ab3831a.md) · *ft*

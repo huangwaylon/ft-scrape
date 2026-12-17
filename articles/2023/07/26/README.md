@@ -1,14 +1,18 @@
 # 2023-07-26
 
-140 articles · [July 2023](../README.md)
+165 articles · [July 2023](../README.md)
 
 - [Investment banks warn investors of potential BoJ surprise](5fe6f3a2-4bc5-4ecc-aea3-1ebc3d081c78.md) · *markets*
 - [NatWest chief executive Alison Rose steps down after Nigel Farage row](24982b65-3403-47c2-b062-7a596a737a49.md) · *ft*
+- [Letter: Israeli government fails to find judicial balance](4b32ef24-482e-4c26-a839-7503a7cdc2bb.md) · *ft*
 - [Letter: Ivy League endowments underpin vital research](d3d8d6a6-e628-4ce5-be43-37b9fdbb2d4a.md) · *ft*
+- [Letter: West must support green ways of accessing critical minerals](6785932e-0efd-4328-b931-799768475836.md) · *ft*
+- [How do I create a cohesive team and eradicate toxic behaviour?](78a9021f-3b53-40cd-a51b-39047c943709.md) · *ft*
 - [Sadiq Khan calls on UK government for extra Ulez funding](d138e675-4c47-42f7-b621-24f163fe5d52.md) · *ft*
 - [A different way to understand the US economy](506d7d91-f353-4374-9cae-10bed650c33e.md) · *markets*
 - [FT Edit Presents: Can an English Chef become a pizza master?](d7a518fa-9d22-4d05-961f-29bcd991ff12.md) · *ft*
 - [Should I pass my rental properties to my children?](8a11e7e4-dd44-4332-8f38-420244a574bb.md) · *ft*
+- [Apple’s Vision Pro headset attracts investors back to lacklustre sector](83f53d0b-43a6-4005-a89a-633f5770b126.md) · *technology*
 - [Russia hits out at west for pressing African leaders to miss St Petersburg summit](49454808-7f14-41ec-8a28-7d6983d94bc9.md) · *ft*
 - [Turkish economy past ‘the worst’, says Erdoğan business ally](0ff66e30-e0a7-4eae-ba16-3647f68f18cd.md) · *ft*
 - [Qatar sovereign fund seeks stake in Mukesh Ambani’s retail arm](9b4171f9-fb9e-48cb-a41b-bde17aa27fbb.md) · *ft*
@@ -20,9 +24,11 @@
 - [You’re never alone with a book](310e6994-bb99-4299-99a7-b598d9324d60.md) · *ft*
 - [A glimmer of hope for the global economy](6e1a6def-c914-4453-9e8d-91b27dc2465f.md) · *ft*
 - [M&S has a point: blocking redevelopment on Oxford Street is anti-business](ec29fff6-a1a8-4096-a7d8-9dddf24e1f98.md) · *ft*
+- [Investors shun US consumer stocks over recession fears](a2eeae68-66d5-4e47-8403-7bfa75b3d799.md) · *markets* (equities)
 - [Working harder, hardly working — an Amy Hwang cartoon](1aabbcc9-d533-4ef1-8cc1-193259b93fa1.md) · *ft*
 - [Six of the best carbon road bikes](b5a52c0d-0ede-401e-a890-dc7ab8565867.md) · *ft*
 - [Annual reports are fast becoming political treatises](b69dbcff-50f7-4ded-87ef-869ff8ed66f5.md) · *ft*
+- [Adam Selipsky: There will not be one generative AI model to rule them all](5ffa06fa-28f8-47b2-b0c5-f46c1b14d5cd.md) · *technology*
 - [Green retrofitting can be cheaper and less disruptive than replacement](b0190e90-a94e-41f8-a45f-fcfd997be821.md) · *ft*
 - [British dithering over Horizon puts its science community in peril](c15c9e52-7c14-4478-b231-96113beb77b3.md) · *ft*
 - [How big is the risk of nuclear disaster at Ukraine’s Zaporizhzhia plant?](8ae75f53-9b38-49eb-ae03-3edfe99df9b3.md) · *ft*
@@ -31,7 +37,9 @@
 - [The Republicans in Iowa: can anyone really catch Trump?](6554e3d6-66d7-443a-bd2e-b552f76f29bb.md) · *ft*
 - [A different way to understand the US economy](6639e511-8ec2-4f3d-b51f-71da5e81255c.md) · *ft*
 - [Putin’s war spiel fails to drum up interest from Africa’s leaders](10d931ac-c472-4bc2-9669-610795352b39.md) · *ft*
+- [You don’t remember rising rates](7ea1b585-ec5a-48f7-a366-71cdcb68f2bf.md) · *unhedged* (markets)
 - [Taiwan’s military practises repelling Chinese attack on airport](b922ab28-61e8-4102-9113-83dabe621264.md) · *ft*
+- [Deutsche Bank braced for rise in bad loans](78f2ef35-2401-494e-9204-4520c7ce5487.md) · *ft*
 - [DWS closes in on settlement over greenwashing scandal](38be4231-21cf-46e3-8b6a-88a4e923f01c.md) · *ft*
 - [India ‘open’ to Chinese investment despite tensions with Beijing, official says](1d4fa5a4-71b6-49f6-a262-ed6599e2dc14.md) · *technology*
 - [Rolls-Royce shares surge after upgrade in profit forecast](f1808caf-773a-4982-8e0c-d9cf53a5fcad.md) · *ft*
@@ -39,13 +47,16 @@
 - [Nissan and Renault reboot alliance after China ‘wake-up call’](99c25502-52e1-4fa1-b470-2f5f9c823bf6.md) · *ft*
 - [Matt Moulding’s THG buys business newspaper City AM](01e35904-5cc5-4b26-bee2-bd3bea731d53.md) · *ft*
 - [GSK raises forecasts after strong sales in vaccines and HIV business](bf5a1acd-c44c-465a-ac04-59ffda16ccf9.md) · *ft*
+- [FTAV’s further reading](9f3150df-8e3b-4a92-80bf-a591f4d526db.md) · *alphaville*
 - [The catastrophic fall of David Cameron’s liberal faction](1775eba6-d6af-45c2-811e-85f654fc6aba.md) · *ft*
 - [US stocks little-changed after Federal Reserve interest rate decision](fdc1b18f-217c-4aed-b482-05e93cc1d21d.md) · *markets* (equities)
 - [Aston Martin losses narrow on sales boost](381da970-1a93-4842-8637-919ab7e2a22c.md) · *ft*
+- [Reckitt sales volumes fall as customers tighten belts](639b37ab-ea1b-48dc-9a7c-0b27a10e76ef.md) · *ft*
 - [Park life and quiet luxury in New York’s Carnegie Hill](750ae118-7b19-4bc7-a80a-d9353a54c6bc.md) · *ft*
 - [EU launches inquiry into handling of migrant disaster off Greek coast](bc245fa6-911d-4ecd-ad2b-27e0d9634e87.md) · *ft*
 - [Truculent UK entrepreneur uses freesheet to pursue his own agendas](918049f5-a737-4fdb-afb3-b2d9879ea641.md) · *alphaville*
 - [Junior doctors in England to strike for four days in August](d56c1edd-d25a-447b-98d8-e93c3d72a550.md) · *ft*
+- [Raspberry vanilla fridge cake — a Honey & Co Recipe](6f0bea91-e63b-42d3-a04b-9e90244fabdf.md) · *ft*
 - [Lula brings retro playbook to a modern Brazil](ea462dc4-f220-4d10-8261-ddc57e10261a.md) · *ft*
 - [Top tech companies form group seeking to control AI](709f4375-83bf-4037-878d-964d1ead8858.md) · *technology*
 - [Volodymyr Zelenskyy warns Ukraine officials over corruption after two arrests](4efba087-3fea-4caf-810c-b3cc4fead02a.md) · *ft*
@@ -58,9 +69,12 @@
 - [FT Money guide: Greek wildfires and your holiday rights](ea2bdae6-1a6e-44e8-b492-77832ade965d.md) · *ft*
 - [The Lex Newsletter: tech’s magnificent seven ride to the rescue](1c9d2dab-4aa5-43d3-a8a8-77e9657c774e.md) · *markets* (equities, lex, technology)
 - [HSBC becomes first big UK lender to cut mortgage rates](fa5de502-b878-4a7c-a8e8-2ca1a2a9a605.md) · *ft*
+- [The Conservative war on Big Everything](649c92b4-db9e-47b5-9773-cd5df1f70fd1.md) · *ft*
 - [Director Nicole Holofcener: ‘If you didn’t like my movie, why wouldn’t you lie a little better?’](34147baf-21db-4729-94eb-50803f864438.md) · *ft*
 - [The best new summer beauty products, tried and tested](6f30fcc5-1fbb-4b75-bf39-d740946c1705.md) · *ft*
+- [China insists diplomacy ‘orderly’ after foreign minister’s shock removal](47572573-7125-4017-8890-bdd7fd0e0bd2.md) · *ft*
 - [NatWest/Alison Rose: culture wars come to the City](a5a9362f-ccb7-478f-8302-5ceba50d7153.md) · *lex*
+- [NatWest fails to stem Farage pressure as shareholders turn against board](6ce25027-e002-4191-9931-8c7eec341a43.md) · *ft*
 - [NatWest’s ‘sure touch’ chief Alison Rose forced to quit over Farage error](ab67f596-963d-438f-a099-3cdee11db3ec.md) · *ft*
 - [Are syndicated loans securities? And why does it matter?](e595749c-e186-4045-83c4-912dc0cf6938.md) · *alphaville*
 - [Amazon offers concessions over third-party sales to appease UK antitrust watchdog](a651b31e-9a74-4184-a4d8-e8580e2e069f.md) · *technology*
@@ -68,7 +82,9 @@
 - [Rolls-Royce: new captain plots course to higher profits](88daa7be-6f27-462c-b716-462d972e675f.md) · *lex*
 - [To tackle inequality, start with cities](129bafc0-d1a3-4953-8c63-98e0e9a77b8b.md) · *ft*
 - [Stellantis to deepen cost cuts to fend off Chinese carmakers’ ‘invasion’ in Europe](3f2cf9fd-00e3-46f6-b82a-5b2a7c6e1962.md) · *ft*
+- [Deutsche Bank: persistently low valuation must frustrate shareholders](3b9240e2-f2aa-4a68-a2a6-ad4915c20b50.md) · *lex*
 - [The sight of leopards roaming cities is in our past — and future](c8f434ba-7477-4e72-aaf8-da7a64ee0ed6.md) · *ft*
+- [Is the US still capable of science moonshots?](7f044dca-2c3d-4cc4-a48d-91f704717486.md) · *gillian-tett*
 - [Higher mortgage costs threaten surge of UK buy-to-let property sales](ca25a8e8-a8fd-4c0d-bcf7-3b8660a05191.md) · *ft*
 - [UK banks agree to overhaul rules on account closures after Nigel Farage row](57db714e-e81c-489d-8117-32395581aea1.md) · *ft*
 - [Chinese electric-car shares boosted by Volkswagen investment in Xpeng](f82f5f17-b4f8-4fb4-b0ec-a655b048ee75.md) · *ft*
@@ -80,6 +96,7 @@
 - [NatWest’s mishandling of the Farage farrago](b41c0209-d7f1-4680-8c32-4fd81583eb86.md) · *ft-view*
 - [Poland takes Germany to task over transport of ‘illegal’ waste](f212bc3e-4442-457d-b7da-0c8e2a5a253e.md) · *ft*
 - [Bayreuth’s Parsifal — the staging is a train-wreck, the singing superb](7eec905b-d596-4647-8b7e-5079e55f6bc2.md) · *ft*
+- [BlackRock strikes joint venture with Mukesh Ambani’s financial unit](676a7ead-0f1c-498a-b3f2-26d09c1634a3.md) · *markets*
 - [Mattel hails ‘Barbie’ movie success as ‘showcase’ for more brand tie-ups](f3c9582e-4368-4803-8c34-0ff0cbae8e6b.md) · *ft*
 - [Why investors are cashing in on women’s sport](a7a70dc7-e3b9-4c94-8659-3afa3efd72e0.md) · *ft*
 - [British banks’ torrid summer continues](eda9c727-ba74-4311-991a-040644e11ff3.md) · *ft*
@@ -87,6 +104,7 @@
 - [Rishi Sunak defends UK’s delay on infected blood scandal compensation](73a192f8-ee10-4806-8db2-114d6a926a40.md) · *ft*
 - [Hunter Biden’s plea deal unravels after surprise move from judge](530fa973-34a5-44da-9213-1d5090376061.md) · *ft*
 - [Nato steps up Black Sea patrols to counter Russian threats to ports and ships](42b661fb-59b3-495a-afd0-4daa1cad7ce9.md) · *markets*
+- [How Nigel Farage forced out NatWest chief](664c1603-7e3e-40cf-b87f-29b7dcf37d8c.md) · *ft*
 - [Regulator toughens rules on British energy suppliers’ finances](b5dfea32-4ce1-4280-af35-25fe63e6ba0c.md) · *markets*
 - [Britons owe record £5.76bn in inheritance tax](0739cbcb-2e0f-4465-9669-df88e5ddaa63.md) · *ft*
 - [Kwasi Kwarteng had clear warning of strain facing UK economy before mini-Budget](355fb096-c088-48b9-a1e3-0aec5a1f3952.md) · *ft*
@@ -113,20 +131,26 @@
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](35576377-d1ed-4408-b0c6-bcebfccf6b90.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](429b7bef-3e72-4e6f-bcbf-fab432fb359b.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](489ab533-1b50-4c46-83ba-6d3141004caa.md) · *ft*
+- [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](4dc756f4-0c25-4121-bd4d-16f63379d6bf.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](52b5399d-c83d-4f44-a163-9f22f0481196.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](565fd105-4115-47cb-9618-9b199e9b1662.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](5be81809-2d3c-4cd3-a1cd-47bd7500644d.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](5c152744-351e-4782-a627-5d61a3da6e84.md) · *ft*
+- [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](6d7c95ef-50af-4faa-a58b-58f84b40906d.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](6ffc72c8-5640-41b6-95ff-753789c82bec.md) · *ft*
+- [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](7294413d-085f-48a5-93f8-972806361145.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](76980a8e-9e3b-4ca3-b207-66737a2676cd.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](7c8fcabf-4669-4510-b12e-2bd0bd7398ba.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](8dccd2a3-c262-4f68-bb4f-def2cb46e01b.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](9b2e322f-1ccc-4390-a705-d2b0bdc4da13.md) · *ft*
+- [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](af561819-8708-4613-8833-6d23161ee710.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](b1a60eac-4a24-4645-9f55-f98389479f1d.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](b76c7ed6-5614-4452-bbc0-20160fb0c1de.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](c024393c-a52e-4346-97d0-c673d7c3b86b.md) · *ft*
+- [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](c094dadb-e0d9-4bb7-a8b1-0b0036a2fa4b.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](cd339a84-3fe0-4627-bfa2-21d6f7bdfe28.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](d1d127d9-d226-41c0-91f2-6511bcff7702.md) · *ft*
+- [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](d96fd8f1-7087-4936-9e48-1b56045ef8b3.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](dd6835b6-ef4a-4347-8407-f811bc1b33f1.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](e13e4d3c-0016-495b-ba83-d06fe9f60f43.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](e3f8dca2-b9ca-40ea-8b22-2d8cba1990e1.md) · *ft*
@@ -142,3 +166,4 @@
 - [UK’s record heatwave will be seen as ‘cool’ by 2100, Met Office warns](229db11e-4b02-4f99-9272-595962fc6742.md) · *ft*
 - [Letter: Energy efficiency methods should not be overlooked](e2590df6-7219-49fc-8887-db482d1aed39.md) · *ft*
 - [Letter: Investors were badly misled on interest rates](28cba6ac-2ee5-4983-a8f7-5c662b61cef1.md) · *ft*
+- [Letter: Government strategy must progress beyond tired phrases](6b27b2bc-f1a7-4cf0-8fae-15d71d1b3b31.md) · *ft*

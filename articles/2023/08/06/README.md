@@ -1,6 +1,6 @@
 # 2023-08-06
 
-58 articles · [August 2023](../README.md)
+61 articles · [August 2023](../README.md)
 
 - [South Korean politician urges US to abandon China chip strategy](26770ab3-f71c-4f39-8569-273a12ffb7b0.md) · *technology*
 - [Chinese economists told not to be negative as rebound falters](b2e0ad77-3521-4da9-8120-1f0c1fdd98f8.md) · *ft*
@@ -26,6 +26,7 @@
 - [US and China inflation data and UK GDP figures due](65124458-b1fa-4a89-bdb3-a9d86a1cf864.md) · *ft*
 - [Florida triggers school confusion over limits on teaching sexuality](54a38115-1307-47f3-a692-cba3da9c6f93.md) · *ft*
 - [European companies suffer €100bn hit from Russia operations](c4ea72b4-4b02-4ee9-b34c-0fac4a4033f5.md) · *markets*
+- [FirstFT: Private equity groups offer sweeteners to secure investor backing](3c5ca648-b838-4d67-8612-aaa10c801629.md) · *markets*
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](0cef0016-9f9f-4100-bdd3-bbb0f0189755.md) · *ft*
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](280eb79f-39a3-4eec-a017-e2fce33f629c.md) · *ft*
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](2fa13394-a309-4d62-ab65-fbcf41b7bd27.md) · *ft*
@@ -43,6 +44,7 @@
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](85c6cd81-f23f-4e92-9bb7-6a8d4afe0b70.md) · *ft*
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](98493c00-c104-489f-a2a5-211c2f142db0.md) · *ft*
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](a469db1d-3911-40cd-88d6-6eb8ee00306b.md) · *ft*
+- [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](a565bea8-a0aa-4435-bdaa-f4ff104ca116.md) · *ft*
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](ab1f7c3d-db11-4fb5-bc00-1e9ba98aa6a1.md) · *ft*
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](b2bccb29-9676-4de4-852b-73259d408b4f.md) · *ft*
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](b31a74f0-3dff-4f02-b805-8a38db3f7e8c.md) · *ft*
@@ -54,6 +56,7 @@
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](e562bcd3-e992-4b74-9f9f-83f7fbd00ff8.md) · *ft*
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](ec7bfd23-3d6c-4752-a798-af096555f3e6.md) · *ft*
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](ee58f961-8ba5-4f89-85bc-24419ba97a79.md) · *ft*
+- [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](ef9a6bc8-37e6-42de-82b5-6d1eee7212e7.md) · *ft*
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](f7326f83-46ad-47c9-85d1-d9932358b9bc.md) · *ft*
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](fb62edad-8221-45b5-bc5d-14a7facdc9d8.md) · *ft*
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](fbb24161-4649-453b-87f3-f3220b3837f5.md) · *ft*

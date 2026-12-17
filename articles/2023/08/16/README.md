@@ -1,15 +1,18 @@
 # 2023-08-16
 
-78 articles · [August 2023](../README.md)
+103 articles · [August 2023](../README.md)
 
 - [Community sits at the heart of city cycling initiative in Brazil’s Fortaleza](868fc635-c83a-4e97-a5bf-dfeec5e8815c.md) · *ft*
 - [The controversy around share buybacks](dfb6e5a4-b873-4962-8f6e-544fd5efa0dd.md) · *equities*
 - [Greensill charged ‘excessive’ fee to arrange NHS project financing](9e58011b-dbe6-4ac3-8d8a-7654c45e35c8.md) · *ft*
 - [Norway oil fund chief attacks UK backlash against green measures](4e93c3fa-936e-45d8-9f23-5f5aef07223f.md) · *ft*
+- [Christian Petzold: ‘Cinema desires the end of the world — there is fascism in this’](f45e5d4c-6a0d-4c82-8c2a-a6f1664bbbad.md) · *ft*
 - [My First Million: Aron Gelbard, co-founder of Bloom & Wild](68cb9c92-cd9b-417e-95d5-2d0dfd7d6ee4.md) · *ft*
 - [US asks Iran to stop selling drones to Russia](c237c531-a51e-4205-a934-0a13e0a50482.md) · *ft*
 - [Holiday dreams — an Amy Hwang cartoon](e99175a0-f19d-4413-8d47-ec76aa257277.md) · *ft*
 - [The Wide World — a sweeping saga of family fortunes and ill-gotten gains](7382e3ee-8a71-4f51-a2f1-b6cd8769113c.md) · *ft*
+- [A year of the Inflation Reduction Act](130d603d-05e2-410e-9d9f-0bef879df771.md) · *ft*
+- [‘Little Italy’: tourists flock to Albania’s low-cost resorts](99082349-3ede-4170-8f6d-3d67ab7f860b.md) · *ft*
 - [US green technology investment leaves Europe in the shade](33ebbb0e-c7fb-448b-84b8-3c6cdfb05be4.md) · *ft*
 - [The scourge of climate doomism](60f6e94a-eb3b-4a3e-9ef6-273262967121.md) · *ft*
 - [How to spend it in . . . Batroun, north Lebanon](6a1b15c4-dae3-4ec6-8338-c51511dc9439.md) · *ft*
@@ -19,6 +22,7 @@
 - [Why Buffett likes homebuilders](4b30a535-9458-4e97-a763-b637c26693af.md) · *unhedged*
 - [FTAV’s further reading](7398bc28-eab9-4615-8df6-3146560da050.md) · *alphaville*
 - [UK inflation slows to 6.8% in July as energy prices fall](49fe9a67-a50c-459e-8777-81accd371c57.md) · *ft*
+- [Carlsberg ‘shocked’ at seizure of Russian subsidiary](ceb08a80-3b88-4f28-b8bb-7bce67743a84.md) · *ft*
 - [Pratt & Whitney/RTX: engine recall puts cash flow into reverse thrust](092f9baf-fddd-42b5-8895-30ee8605c22b.md) · *lex*
 - [Rishi Sunak’s solutionism approach to small boats hits a wall](4c09b9ef-d6d9-4654-8f2e-7e443c7349a4.md) · *ft*
 - [More than 4mn Sudanese displaced by ‘senseless’ war, says UN](b84f8c65-74f0-44bc-8066-e9f1191a5703.md) · *ft*
@@ -42,8 +46,11 @@
 - [Tencent sales squeezed by slowdown in domestic gaming](1d032f2d-85a4-42f1-adeb-ecca9ec91398.md) · *technology*
 - [Vladimir Putin plans meeting on Russian currency controls after rouble’s slide](52e2cfc3-1157-424d-bf08-1b9544c99803.md) · *markets*
 - [Ukraine defies Russian threat as container ship leaves Odesa](3fbb9cc8-3805-4591-9694-5c45cfd8c51b.md) · *markets*
+- [George Soros foundations to scale back activity in Europe](becd140f-1a54-42af-846a-9f56f98cb0b5.md) · *ft*
+- [UK rents rise at record pace as house price growth slows](b8d029a5-337d-46c3-806d-d06a5e10749c.md) · *ft*
 - [Admiral: insurer fires starting gun on price recovery](dda9313c-11d4-4578-a2e2-812c84301a31.md) · *lex*
 - [British neglect risks Northern Ireland’s future](484d2d57-37e8-477f-a9cd-859af7224758.md) · *ft*
+- [The Effect review — Lucy Prebble’s drug trial drama benefits from new treatment](49d01172-eff3-41f8-bcc3-4ef5038fa1ce.md) · *ft*
 - [The public can’t cope with our dank memes, says FCA](a09215c3-88e6-4446-8527-5cecbbe8f220.md) · *alphaville* (markets)
 - [Germany’s cabinet approves plan for ‘controlled legalisation’ of cannabis](0a5eaa6f-7fb9-43b1-a4fb-e8125e7d224e.md) · *ft*
 - [Transplanted pig kidneys provide ‘life-sustaining’ functions in human for first time](79a3d940-48c1-4d11-a115-b63fe95d2543.md) · *ft*
@@ -58,25 +65,43 @@
 - [The US and Iran look for de-escalation](12a725cb-ee9a-469a-b20e-a0c3556e7056.md) · *ft-view*
 - [A mind-infecting virus: the dark dreams of QAnon](de905d13-23d4-4f13-a12d-c66cade6c5aa.md) · *ft*
 - [UK to host AI safety summit at start of November](1d3043db-b68d-496e-8fda-4654f8af15bc.md) · *technology*
+- [Coinbase secures approval to offer crypto futures to US retail investors](48759411-fdd9-42a9-847e-5160c351376c.md) · *markets*
 - [UK headline inflation eases but core pressures remain](4acfb210-93fb-4958-a328-e4501fb7dae2.md) · *ft*
 - [Target: profit gain is no salve for US spending shift](05bb7e9c-aa8b-434a-8360-411db71c0841.md) · *lex*
 - [UK arrests part of wider western moves to disrupt Russian spy networks](62670504-b37f-48e7-b493-3ead28986dd4.md) · *technology*
 - [Argentina’s Milei aims to balance budget within months, adviser says](d0219348-8990-484a-a4c8-dbd5923cb4fd.md) · *ft*
+- [Federal Reserve signals more scepticism over need for further rate rises](580e0e3d-d6a1-4d2d-b23e-1524a3cfc4da.md) · *ft*
+- [Daniel Och attacks sale of Sculptor hedge fund to Rithm](d608357b-8fc8-42f4-b4b9-ec40f52dcd84.md) · *ft*
+- [US, Japan and South Korea to deepen security ties to deter China](1817f3e4-9da7-4336-867a-8746899985fd.md) · *ft*
 - [FirstFT: Big Four accounting firm EY rebuffs TPG deal proposal](436d7fa4-a431-475f-8b11-599dfcbf4075.md) · *ft*
 - [Nigeria’s president appoints new cabinet](7e2a960b-7475-4f87-97af-3316cf478e89.md) · *ft*
+- [Northern Ireland police make arrest after data leak of officers’ details](14a0e910-ea15-482a-adb7-6ae3b8eb0aa1.md) · *ft*
 - [Anti-binge-drinking app shown to help students cut down on alcohol](700ac2a8-3be3-49b0-9835-19574ac9f17c.md) · *ft*
+- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](11f8a021-cb0d-4c32-ac84-45aff05975b8.md) · *ft*
 - [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](121ab561-0436-4f18-8884-b2e532b95ac4.md) · *ft*
+- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](137e830a-3a6e-42d5-bf55-936282a581a4.md) · *ft*
 - [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](20c1e460-ce31-4f4d-8e62-d599f079d7f0.md) · *ft*
+- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](213742b7-4c36-4b2e-8aeb-308abb23db25.md) · *ft*
+- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](2388c82e-37f0-4a4d-88d1-6a33b6f8959c.md) · *ft*
+- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](24308903-4951-407c-b9d9-04c02f8f7f76.md) · *ft*
 - [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](3753a53b-1420-416e-b5fb-f1b476402784.md) · *ft*
 - [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](49c8bd07-ee7d-4d17-a457-51f99b60594d.md) · *ft*
 - [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](5b026aae-d0bf-4880-9dae-50bfba5939de.md) · *ft*
+- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](6016083b-e8a0-4baa-9f9b-da9a43da67ec.md) · *ft*
 - [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](64e3c1f1-1742-4a71-a8ed-9ebe36663c07.md) · *ft*
 - [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](8d2a941f-a4da-4f10-929b-ca3a09e894a5.md) · *ft*
 - [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](913dcfeb-9bec-4469-8cf9-a6e295264fb6.md) · *ft*
+- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](9555baf3-861b-4414-a61c-790a532881b7.md) · *ft*
 - [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](b05b57c8-1bf1-40ad-911f-3d010d10ef1b.md) · *ft*
+- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](b8eabd60-1841-4a0f-a8c0-6b144b898d61.md) · *ft*
+- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](ba2cfa5d-2a39-4be8-8490-4be1264ee197.md) · *ft*
 - [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](d453844d-594e-41f1-be34-196981f5cd23.md) · *ft*
 - [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](d66c31dc-179e-4fd8-bec3-4701256f3d7c.md) · *ft*
+- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](decbe6f8-79f5-4c2e-8c05-a4aae4500c6f.md) · *ft*
+- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](ed9cc04a-f2cc-41fe-8c93-1e5de515e1e6.md) · *ft*
 - [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](fdb1ada2-0475-493a-a779-b94fe5cccf19.md) · *ft*
 - [Letter: It raises the question — who are banks there to serve?](7b1a2297-25dd-46a3-9f34-6961abaff172.md) · *ft*
+- [FT Crossword: Number 17,497](c3ad0a65-f8b6-4030-9e53-e92ab7f4ea4a.md) · *ft*
 - [Letter: When de Gaulle’s mastery of language let him down](e5cf0eea-0888-4379-9495-ca81de8e131a.md) · *ft*
 - [Letter: Biden wants to avoid Hillary Clinton’s mistake](dc0fb5bf-6f1b-49d9-bccc-0f3e91ba48a2.md) · *gillian-tett*
+- [Letter: Broadcasters are proving resilient and popular](26c739e6-12ff-47f3-82c9-985e350eb1f2.md) · *ft*

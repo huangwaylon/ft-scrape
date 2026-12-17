@@ -1,15 +1,19 @@
 # 2023-08-20
 
-47 articles · [August 2023](../README.md)
+62 articles · [August 2023](../README.md)
 
+- [Japan’s high standards of service face ‘shrinkflation’](2eb9182d-088c-4f00-ab47-192ae996602b.md) · *ft*
 - [India to expand digital payments with AI-powered voice transactions](a9a11275-a0f5-4f40-99e2-4c532afd77d4.md) · *markets* (technology)
 - [China set to cut lending rates as economic recovery drags](423ad0aa-9a47-4a02-a383-15f57e8bf3c4.md) · *ft*
 - [‘We’re in the lap of the gods’: UK farmers contend with extreme weather](d68521e7-5800-4145-85b2-864d2ec6d496.md) · *ft*
 - [Ethiopia seeks help to find $20bn for post-conflict reconstruction](cdd73748-58f3-41d4-add1-cd563372c6de.md) · *ft*
+- [The hell of other people in the office](25bf3855-3d28-47bf-af73-120dd3a58829.md) · *ft*
 - [Can Germany fix its economy?](28d22761-d81f-4402-bd56-7329fd6d18b0.md) · *ft*
 - [Gold miner Polymetal lines up buyers for its Russian assets](5a8ed4a7-2bad-4948-a56b-355c61a93a8b.md) · *ft*
+- [Booking.com’s Glenn Fogel: ‘Every day we have to fight for customers’](48c23844-9595-4132-a7cb-a5fa891f7f44.md) · *ft*
 - [Italian rail group aims to launch high-speed links between European cities](7ccb3037-64f8-45f1-9368-cdc09bd33362.md) · *ft*
 - [‘The magician’: Riad Salameh and the plundering of Lebanon](8a5a27b9-2f08-415f-b1a3-4d9850fd7575.md) · *ft*
+- [US grows doubtful Ukraine counteroffensive can quickly succeed](4d40482a-f8c4-42b8-af60-2374f93070ca.md) · *ft*
 - [Ivy League grads: the myth that ‘lax bros’ score big on Wall Street](9d5f8ef8-d785-440d-862a-0eb4c1f7a901.md) · *lex*
 - [An open and shut case: door handles](e517ae35-121b-49d2-8f8d-a42c9df33eff.md) · *ft*
 - [Britain needs a modern system of motoring taxes](312eab5f-be21-4a5b-a728-f37ec8d63326.md) · *ft-view*
@@ -17,7 +21,9 @@
 - [Turkey backs away from foreign currency protected savings accounts](bf08b99b-3481-4023-a6c8-693d1bb98ea8.md) · *markets*
 - [Democracies will languish without structural economic reforms](c9134922-81ab-4d16-abc0-6a5b145e4cc5.md) · *ft*
 - [What will Jay Powell say about the Federal Reserve’s next moves?](2f749c8a-702b-47e5-985b-23b969e956ca.md) · *markets*
+- [Spain beat England 1-0 to become Women’s World Cup champions](1a42acf8-3572-49f5-851f-391c1376f928.md) · *ft*
 - [Russia’s first post-Soviet Moon mission ends in space crash](754b5894-e8f3-4f20-b29f-99e85e2c6d7c.md) · *ft*
+- [German minister proposes tougher rules on Chinese foreign direct investment](1f37a5f2-0aac-4940-8071-963e967496e4.md) · *ft*
 - [Russia files lawsuit against billionaire oligarch Andrey Melnichenko](185032e0-10aa-47ac-a95d-ba71d0e11331.md) · *ft*
 - [Pursuit of a modern-day US steel industry leader will test Biden’s trustbusters](c67c8045-9377-44b5-bf23-82e888c311f9.md) · *ft*
 - [Netherlands and Denmark confirm plans to provide Kyiv with first F-16s](7c8c3949-4013-4268-acfd-812c2b4e98e3.md) · *ft*
@@ -26,14 +32,21 @@
 - [Donald Trump says he will not appear in Republican primary debates](598f408e-107e-4df5-b144-8460648801b1.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](0d1c9279-58f4-441c-b17a-0988d5a6d310.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](210d1d6e-b68e-4802-bb7e-4ceef65e67f3.md) · *ft*
+- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](274a55a8-513c-44c9-bb1b-1f69179a769a.md) · *ft*
+- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](2d933322-b764-4356-bc07-014c9343e3a0.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](2e968d0c-4ae2-47cd-80a0-d2371fd17450.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](3516b6fe-54d7-4b6f-b81f-84edd8f46563.md) · *ft*
+- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](3535e611-c240-42c1-ade0-04d5aae03967.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](3c459fa6-dfdd-40f7-ab3e-47d8a6838cbf.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](43b3ed28-61c3-44b0-a8cb-85219eba7846.md) · *ft*
+- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](5008843e-9208-4acc-9863-071eaa5f1d63.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](72586184-ed4d-4bf0-a4ee-2f56fb5daef7.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](7d48ce1a-4dee-4fdf-afa3-46aa9e84d8e5.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](8cfd17dc-6476-472a-bb51-ebca20ec58cb.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](8da24307-a245-4063-945a-efb2352d35b3.md) · *ft*
+- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](8f36dbdd-3b1a-463f-8902-19a3e80ebeca.md) · *ft*
+- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](99041f2d-f9ff-4fdf-8f1c-60bf309ba185.md) · *ft*
+- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](a63df4be-2422-450c-bfa0-e727dfe0f0ab.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](b052e001-5379-4424-ae0f-d9ddbfae1c31.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](b48dbcfa-85de-4ebf-856c-d8d53a9bdf90.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](b6314194-0ca7-45ed-bddc-b908ca5385b0.md) · *ft*
@@ -42,10 +55,12 @@
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](e8de726c-1293-4972-88d4-e7fc4ebfdbc7.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](e9c0fc74-0530-495b-86db-3c192b1628fc.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](ec8c7a13-4e46-4cf9-a704-ccb7be9ba05f.md) · *ft*
+- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](eda8afae-71f9-46cb-98f2-7c20a472ec8e.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](eef0c769-f8d5-411c-8585-15e72a590534.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](f1bd294d-e7ec-468f-a2cd-19fb9c479309.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](f2ca9d66-63f3-4af0-b927-41910dca9cb5.md) · *ft*
 - [Letter: An old trick — but you can always use the phone](5491b224-80d8-49f8-ad26-7627d3d3484b.md) · *ft*
 - [Letter: It’s no surprise that ESG investment ratings unravel](e6338989-7295-4c9e-b08f-99ed19145004.md) · *ft*
 - [Letter: One advantage of gender labels on sports stories](f8bce685-bf6b-452b-be9f-9217f662d979.md) · *ft*
+- [Letter: Van-Tam move should be welcomed, not criticised](ad704f81-197e-47c3-bf49-54c4a60afb9c.md) · *ft*
 - [Asking prices for UK homes suffer sharpest August drop since 2018](50ae6ad0-d8ac-4dbc-93f5-64703ad7471c.md) · *ft*

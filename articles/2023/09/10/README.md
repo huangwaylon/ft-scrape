@@ -1,16 +1,62 @@
 # 2023-09-10
 
-12 articles · [September 2023](../README.md)
+58 articles · [September 2023](../README.md)
 
+- [Four new hotel spas to splash out on](9b5cc56f-9091-40ce-9389-51485d9cca3e.md) · *ft*
+- [Deadly Johannesburg fire exposes post-apartheid South Africa’s systemic failures](b2a6ebca-5f54-4e16-8e92-e4d621504ac3.md) · *ft*
+- [Look out when the B-team is left in charge](268505e4-4751-4683-af7b-b0662b3c6a7e.md) · *ft*
+- [Deep divide over Pinochet coup pushes Chile’s polarisation to extremes](757c6d01-7dfd-41c0-8804-feb2415c3fe4.md) · *ft*
+- [Mizuho seeks to break curse over foreign forays on Wall Street](03875c28-b3f5-4ca8-aa4d-9551b98e6554.md) · *ft*
+- [Employers and staff seek truce on office working](e5969903-3b7b-4dcb-8219-15be3acad01f.md) · *ft*
 - [Top German defence official vows to speed up procurement in response to Ukraine war](82db7d15-e5b6-4d33-99a1-25cbf0e8dfe6.md) · *ft*
 - [How British chicken got caught in the country’s economic storm](534bbf26-13da-4515-b30f-9e1a8c4e7c9e.md) · *ft*
+- [Beko owner warns on risk of China dumping goods as domestic demand slows](f67516dc-d91c-44c8-915a-36cc6fc90790.md) · *ft*
 - [UAE boosts trade with Iran after eased restrictions on business activity](17dd5d96-d8d5-4f1c-887c-e322d9931855.md) · *ft*
+- [Credit hedge funds profit as companies face soaring borrowing costs](f155ca39-4df2-428e-9cbc-f1d37e3b1e6d.md) · *markets*
+- [Tourism: cruises remain in control despite local laments](a53e97da-7721-4cd0-a1af-60430fc1cb95.md) · *lex*
+- [Vietnam and US upgrade relations in move to counter China](19b2f8f4-830a-469d-b633-226e2bb1a9d1.md) · *ft*
+- [The EU’s transformations will reshape its ‘British question’ too](694dacaa-b6c4-4a7f-8337-8cc0338cc069.md) · *ft*
+- [An interventionist SEC risks a courtroom backlash](630a9923-6d63-4cf4-af0d-9668d2404bcb.md) · *markets* (ft-view)
+- [China accused of interfering in UK ‘parliamentary democracy’](a3b91122-3881-4a15-8f13-cb21efae8df4.md) · *ft*
+- [When economic data is uncertain, official statisticians should say so](f7c6f438-07a7-4a3b-b26c-159f0b35c794.md) · *ft*
 - [Have we reached peak pessimism on China?](7beb34d5-5437-43b7-a114-3836be0d2fc5.md) · *ft*
+- [Influx of Russian fraudsters gives Turkish cyber crime hub new lease of life](d5ba3c90-c2f2-4d4e-9cf0-b929930ad8f7.md) · *technology*
 - [Biden edges closer to decision on supplying Ukraine with long-range missiles](2ad293cd-9d4d-4262-bde4-37e98f1f9c5a.md) · *ft*
+- [G20 ‘missing in action’ on fossil fuels even as it boosts green energy goals](e4bf14b8-44ff-4719-aa39-c7a943159bc0.md) · *markets*
+- [America’s New Right is moving beyond Reaganism](ec084628-12ca-429a-b5c3-37a5f29a4eda.md) · *ft*
+- [Climate graphic of the week: Flash floods on dry ground around the world follow record heatwaves](eac80a7c-0959-491e-bb63-938c1abcbd1a.md) · *ft*
+- [A northern English town looks to BAE Systems to help it ‘level up’](d0b1bbaf-528b-4ab8-9125-d3752745b4ce.md) · *ft*
 - [Rescuers dig for survivors after Morocco earthquake](697a4949-da3b-4f0e-b191-8cee9c8d762d.md) · *ft*
+- [TRG in ‘advanced’ talks about Frankie & Benny’s sale](f0bc6705-7dff-4ae9-938e-fb7ac0de3146.md) · *ft*
+- [Driving diversity amid adversity](f6c5c959-56f0-49db-846b-5abf03fe4fa2.md) · *ft*
+- [The Cems and Qtem masters in management](4aad2653-f14b-4f05-b01c-2dd9e740a611.md) · *ft*
+- [Career goals: a professional footballer trains for after the game](ece5af3b-84ed-462e-aa67-8c02a5934da9.md) · *ft*
 - [Can the ‘European’ masters in management go global?](24789bfc-8c84-4358-ae3e-8d0e78dc01e0.md) · *ft*
 - [Teaching case: Digging into the ethics of cobalt mining](81ab1d09-68b0-43c1-9155-5f1394ec73c5.md) · *markets*
+- [How the masters in management brand is building abroad](b1d7c4eb-e77f-40b2-a5cf-c46d9cfa4d46.md) · *ft*
+- [What a masters in management did for me](dfde8dc0-125e-481a-88f2-dc3a0e896851.md) · *ft*
+- [FT Masters in Management Ranking 2023](8de53dac-6f55-40b0-8285-ed99d6032c6c.md) · *ft*
+- [A testing week for Apple and ECB rate-setters](a8513593-bf0a-4fbe-82e7-cba9e3ea19e5.md) · *ft*
+- [Janet Yellen denies G20 weakened statement on Ukraine at New Delhi summit](7fe3cc8c-6e58-4c6c-a3d5-ed3593d07d3f.md) · *ft*
+- [PwC to curtail consulting work for US audit clients to reduce conflict risk](a17644d8-bbef-4cca-bcb4-06ed14e59180.md) · *ft*
+- [US High School Economics class: How the UK’s radical data revisions shattered its economic narrative](235a9287-ae83-4c9b-a1ee-0c661d341147.md) · *ft*
+- [Israel delegation visits Saudi Arabia as Unesco meeting observers](602883f4-70f7-4e9c-8d2a-4a00bb91d99d.md) · *ft*
+- [Sunak refuses pensions ‘triple lock’ commitment for Tory manifesto](68ae10df-4dcc-4b47-ae7f-e3eb19007b6c.md) · *ft*
+- [Economics class: UK wages: which sectors are driving up pay?](ebe16070-a8ed-4963-a84e-4eaac175193b.md) · *ft*
 - [Politics class: Keir Starmer hands Blairite MPs key roles in Labour reshuffle](6a96bc5c-263f-4857-bbc1-562181db8f75.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](0a040169-6e58-4886-9453-9cdd27de41a2.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](12d58db9-9d0f-4487-ac7a-23a1c18088fb.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](1e12cec9-47cc-4bc5-ab78-51173b3f027a.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](1f748274-e29b-4429-bcd7-175a73fc4c81.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](22f4b38f-781f-4e7e-a3e5-50fbeb890371.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](3c5a8d24-e395-4233-afda-5a0f02f4eeaa.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](761820e9-0af7-4912-8408-95fcb903651e.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](897e2c66-540d-4612-96fd-9cba58eb8c7a.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](89c83a20-639c-4305-85d3-092b2e151cba.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](9b58a75a-4a04-4eb7-93ed-80bacbb38fd4.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](9f0382f4-001e-4ede-adb0-0326d6c9f026.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](b6d22697-40dd-46e7-bc07-e6c9caafb21e.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](f1168acf-bc02-479f-8bdf-2aaa4945b18d.md) · *ft*
+- [EU and UK to unveil €1bn in N Ireland funding to boost reconciliation](d09a1a94-dfbe-4237-88b3-103219cf2f4b.md) · *ft*
 - [Islamic scholars rule on how to make lab-grown meat halal](2f58f99e-5494-458a-9d71-8e6518012e56.md) · *ft*
+- [Lagging school spending for north of England poses risk to economy, study warns](8361a6b9-3e17-4844-acd3-6d21dd428e25.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-07-09
 
-69 articles · [July 2023](../README.md)
+71 articles · [July 2023](../README.md)
 
 - [South Korean motor lubricant exports to Russia surge after oil majors retreat](50558284-7a62-40ed-8332-4c74454313a8.md) · *markets*
 - [Byju’s taught a lesson by investors unhappy with online learning group](aa65d352-287b-4ac3-b7f7-833ecf7ecb0e.md) · *technology*
@@ -52,9 +52,11 @@
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](46b04574-faca-4c33-b034-6a193f743f32.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](5980fcc5-9104-4802-829d-8557b68d1487.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](5ec2443a-f774-4181-85d0-72fc2951d4fa.md) · *ft*
+- [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](64876751-8e2a-40ba-abd2-5fb39f28a1ec.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](69dc7230-701e-4307-bc23-4c3589a7c031.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](6d7792c3-df7e-4943-982c-a1a07ac08025.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](6db8e62e-b895-4a35-ada5-fd0e8833576b.md) · *ft*
+- [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](6fb3f513-8300-4c79-b8e3-1c038ed4ac6e.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](712e3fea-46e7-411e-9403-d1cfe60c0f65.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](7e15f252-5cf5-4ca1-8b81-b5e6ed45ca0a.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](84dcc3af-36e0-4167-8efb-5701c134b195.md) · *ft*

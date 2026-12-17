@@ -1,6 +1,6 @@
 # 2023-07-03
 
-136 articles · [July 2023](../README.md)
+142 articles · [July 2023](../README.md)
 
 - [Janet Yellen to visit China in new US push to ease tensions](c35346dc-985b-42bf-bab3-363d7f880783.md) · *ft*
 - [Correction: Global liquidity](685f8f94-7adb-44e0-91f7-2100670dca2e.md) · *ft*
@@ -22,6 +22,7 @@
 - [Letter: The west should reflect on China’s example on solar](8cb3b719-6d35-491e-98e6-29467d1e81ea.md) · *ft*
 - [Letter: Simple case for digital euro masks its danger](1bf02318-0ecb-479e-8a71-a5f21d81928a.md) · *ft*
 - [How to make business school sustainability research matter](3183fe13-b5bb-4b26-ad53-46224f5f7159.md) · *ft*
+- [Pickleball is taking off — and fashion brands are cottoning on](2c28aa5b-92a9-4bde-9bd8-9e832ea6e352.md) · *ft*
 - [How a Swedish start-up reignited the search for an Alzheimer’s drug](28bd7d74-75c9-48d6-8505-717e9f56ca98.md) · *ft*
 - [Water has a private equity, not a private ownership, issue](ba0bc8df-e760-4cee-b291-21708be28c6f.md) · *ft*
 - [A defining moment for central banking](4b2063a4-0e43-4552-ba1f-6ab3f259e203.md) · *ft*
@@ -29,11 +30,13 @@
 - [EU considers Russian bank concession to safeguard Black Sea grain deal](d3e5c2df-3ba2-4420-a115-e437214ad509.md) · *ft*
 - [EU rail industry warns over proposed ban on ‘forever chemicals’](45381491-eb51-4da8-8b36-d48e68a1054c.md) · *ft*
 - [BlackRock fires opening salvo in US buffered ETF price war](ed3cd1bf-76d1-44f1-9637-14a976be05cb.md) · *markets*
+- [Italian leader Meloni ‘cancelling lives’ in crackdown on same-sex parenting](042b63c3-06fe-4ca9-84a6-e83fd1d41b45.md) · *ft*
 - [Wimbledon 2023: the favourites, the ones to watch and the new faces](31b15b10-4275-4fbd-b1d7-4e3ed4c1c7a2.md) · *ft*
 - [David Bowie, Ziggy Stardust and me](778a58e5-84f2-4b96-81fd-cb435adf7dff.md) · *ft*
 - [Into The Dirt is a fascinating study of a corporate spy — podcast review](b1c71b86-5c5a-4e90-90e3-a0df4e2952e4.md) · *ft*
 - [Ukraine urges US to follow EU’s four-year funding pledge](828ed815-acd1-409b-86f1-adc179fea203.md) · *ft*
 - [There is more to life and death than GDP](13c66ea6-df56-4bb1-8b53-c45a7a94429d.md) · *ft*
+- [Introducing the best fridge in the world...](1530704a-9d26-4695-944f-ff91ec1873ab.md) · *technology*
 - [Millions of US borrowers brace for the return of student debt payments](59c166e0-cb72-48cc-b2f9-504178b83886.md) · *ft*
 - [Netflix to revamp advertising strategy to lure brands and boost revenues](dc79eecf-ed3c-486a-8b89-60c67b6ff10a.md) · *technology*
 - [Apple forced to make major cuts to Vision Pro headset production plans](b6f06bde-17b0-4886-b465-b561212c96a9.md) · *technology*
@@ -56,9 +59,11 @@
 - [Blue Origin looks to expand beyond US with international launch site](886d8638-8f38-404f-882c-50e358c5509c.md) · *technology*
 - [Asda and Morrisons increasing fuel margins for UK consumers, watchdog says](75634a94-7993-4919-8128-1428e575f529.md) · *markets*
 - [How the C-suite can defend democracy](e91f987f-e136-46c2-8b47-c9bc48bd4441.md) · *markets* (gillian-tett)
+- [US electric truck start-up Nikola set for showdown with convicted founder](25645aec-d8f8-4d83-ab4d-30e4aab42c2c.md) · *technology*
 - [Western allies are hedging against Donald Trump](7a8e3267-caa4-4eea-9476-67563d44c39d.md) · *ft*
 - [Inside the $10tn ETF industry](bdfb0b20-2bbd-4576-81d3-4878e174a29a.md) · *alphaville* (markets)
 - [Speculators raise bullish bets on sterling to highest level since 2014](fb248179-73aa-4d34-bc38-a7c088dbaf94.md) · *markets*
+- [Transatlantic impasse over turning steel green](060cb0b2-fa30-40e7-acfd-b497b9773d8b.md) · *ft*
 - [Saudi Arabia and Russia announce new oil production cuts](f421ca30-a55b-45ec-98d6-66c6a8cc3b41.md) · *markets*
 - [Asian centres: India reshores stock index with aim of outflanking rivals](b7b6fadc-6772-4960-942f-9c70d2197f56.md) · *lex*
 - [Eurovita/Cinven: flop raises concerns on buyout push into insurance](66c5cc61-fc37-4625-88b1-d1c0bea14101.md) · *markets* (lex)
@@ -91,6 +96,7 @@
 - [NHS doctors union steps up calls for arbitration on pay dispute](4b0d2252-fd83-4be8-a5e6-85da03324135.md) · *ft*
 - [City AM put up for sale after 17 years](e2bfa1ae-523d-4551-881b-9df1e04ef9f4.md) · *ft*
 - [The global stock market rally isn’t as narrow as you think](06a485d9-c880-4097-bb99-02ab98697d1a.md) · *alphaville* (markets, equities)
+- [US rail operator claims Virgin Group faced ‘brand catastrophe’ during pandemic](1f315992-e51c-4c25-b2e2-ad6e6c952944.md) · *ft*
 - [UK temperature record for June throws spotlight on government](eaad8a22-7354-4990-9b2d-5e60cc61fe11.md) · *ft*
 - [Lawyers working on UK asylum removal orders could receive extra fees](f5aa0555-02dd-4a0b-89e9-3f9d1fc4f683.md) · *ft*
 - [Harvard’s legacy admissions targeted after race-based criteria ruling](6045f442-640d-45d5-9cb8-dab7f3bee405.md) · *ft*

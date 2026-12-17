@@ -1,6 +1,6 @@
 # 2023-07-15
 
-33 articles · [July 2023](../README.md)
+34 articles · [July 2023](../README.md)
 
 - [Elon Musk claims more trust can be put in his xAI than OpenAI and Google](731f04f1-38d1-4baa-bbc1-98916c7cc6f1.md) · *technology*
 - [Peak social media: The ads machine](3d83bc0c-e6f7-4792-84ba-c48fabe77c49.md) · *ft*
@@ -27,6 +27,7 @@
 - [Composer Jonathan Dove: ‘You can’t help what you want to hear’](c1a2045d-85ee-44e5-9a01-96c5167d125b.md) · *ft*
 - [The Columbia Business School professor who revolutionised golf analytics](b4c35b22-a964-473f-bc0f-524f27d008ca.md) · *technology*
 - [Climate graphic of the week: Global warming is supercharging weather events, say scientists](bbc0256a-f151-44c2-9bc9-ef8f280a70b9.md) · *ft*
+- [Puttin’ on the spritz: accessories for outdoor drinks parties](9e3a6331-df54-4d79-9005-a6c81d6375de.md) · *ft*
 - [Ukraine is doing Nato’s job for it](7f5b42e3-024c-4b1b-a98a-e1e884341b30.md) · *ft*
 - [Qatar’s bold bet on US sport](9feb5741-865d-4362-a5e9-d492e6e2fa64.md) · *ft*
 - [Clouds gather over support for Ukraine](a8781174-f1ef-4ef4-a79f-a43eb8e9b869.md) · *ft*

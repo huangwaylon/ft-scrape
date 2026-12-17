@@ -1,8 +1,9 @@
 # 2023-07-28
 
-107 articles · [July 2023](../README.md)
+113 articles · [July 2023](../README.md)
 
 - [Saudi Arabia makes mining bet with stake in Vale’s base metals division](54a60c6c-869e-454e-a6e2-7b6da11e6b20.md) · *ft*
+- [Japan ‘gravely concerned’ by China and Russia’s military co-operation](26988e7a-7c51-4c01-b200-62ade4775a0a.md) · *ft*
 - [Bank of Japan monetary policy tweak sends bond yields to 9-year high](52a72eab-2bbf-4ca1-8851-11333307d9bd.md) · *markets*
 - [Letter: Netanyahu is being held captive by extremists](7fd6cf62-b931-479d-82b9-acd10a27d0b3.md) · *ft*
 - [Letter: Deterrence tactics drive tensions in Taiwan Strait](1c24643c-c8aa-44fa-a33a-9be96236b1a6.md) · *ft*
@@ -19,6 +20,7 @@
 - [JPMorgan, Jeffrey Epstein and ‘the favour’: extent of ties detailed in new court filings](d816db02-8044-4597-802b-699c34ce30ab.md) · *ft*
 - [Sweden braces for backlash after Koran protests](efabb55a-7a53-486e-b5c2-f8a2efe79389.md) · *ft*
 - [Brussels plans ‘foreign influence’ clampdown on lobbying groups](091b2736-323c-4772-99b4-9c4bf4b64604.md) · *markets*
+- [Rich People’s Problems: Is sports coaching worth the money?](30908cb6-d8d7-416b-be22-2a6815549c05.md) · *ft*
 - [I went to work on an NHS Liver Wing. The reality was far weirder than I imagined](6c4338bd-c638-4e88-8f49-7c649f8f21a5.md) · *ft*
 - [Backgammon’s AI super-brain is for sale](4c01969d-4d79-4feb-8e4f-bfa9833ddfea.md) · *technology*
 - [Central banks leave investors in the dark as they near peak rates](b346fe4d-e10f-4e53-a6c5-c96c1675f009.md) · *ft*
@@ -50,6 +52,7 @@
 - [London’s Ulez expansion can go ahead, High Court rules](859810d9-e099-47f3-be49-f913f5f09f42.md) · *ft*
 - [Beijing pushes for Hong Kong’s leader to attend Apec summit in US](57a3cba9-4faf-4a89-8c50-0bfc07c847fa.md) · *ft*
 - [China accused of using ‘wrecking tactics’ at climate talks](3c8bab17-5719-4174-9a96-3cf04ef0b968.md) · *ft*
+- [Padel power: players and investors flock to tennis’s upstart rival](b6b08841-3169-4ebc-91ef-f419019fb0cf.md) · *ft*
 - [Corvids: smarter than the average chatbot?](588c08aa-10f2-4cc6-bf66-818362439a3a.md) · *ft*
 - [We regret to say that this column has been delayed by rain](e3746ec3-c350-4f15-a351-4ee810196186.md) · *ft*
 - [Joni Mitchell makes a gleeful comeback in At Newport — album review](e34a2321-fc2b-4ad4-955f-a03f2048d01f.md) · *ft*
@@ -62,6 +65,7 @@
 - [National Express owner plans to launch Eurostar rival](aafcf10b-a4b1-42a4-95b7-df2e76775d76.md) · *ft*
 - [Hermès bucks US luxury slowdown as sales soar 22%](89e36d0e-d31d-4b1f-b6bd-01d49aeb32ed.md) · *ft*
 - [Historian Tim Snyder: ‘Our misreading of Russia is deep. Very deep’](9a23b1a7-da4e-466b-99f4-9f7f369fe128.md) · *ft*
+- [Worldcoin Foundation swims against the crypto tide](22421d87-451a-4ce3-80cb-8948ed56be62.md) · *markets* (technology)
 - [Good Omens Season 2 — Michael Sheen and David Tennant deepen their cosmic bond](0764cccb-54d3-4184-8b2c-e444a9144387.md) · *ft*
 - [The boom in Seoul’s corporate museums](cda69737-f1a2-4896-88a8-befda2e5c7c1.md) · *ft*
 - [FT Weekend Quiz solutions](7f534e56-1128-4832-9928-3c04fadaa749.md) · *ft*
@@ -74,6 +78,7 @@
 - [The ticking clock for America’s legacy admissions](14dfa56e-0946-4517-ad96-1907f6bcfd48.md) · *martin-wolf* (gillian-tett)
 - [Ben Bernanke to lead Bank of England review into forecasting](ccdfef02-015b-4080-8b5a-3b92ae5dd17d.md) · *ft*
 - [UK pledges £600mn to boost social care services ahead of winter](01ba0579-2a00-4bc4-a2da-fc526e547343.md) · *ft*
+- [Niger coup leader declares himself country’s new president](f3cfd0d7-84fc-4773-b681-67bdac7d997f.md) · *ft*
 - [Falling mortgage rates usher borrowers towards shorter-term deals](4ef23eb8-faee-45d3-8ad9-4b8b26dcbe10.md) · *ft*
 - [NatWest/Nigel Farage: state exit would lower political sensitivity](ba5e9dff-fe29-4dbe-8a77-3b2310208ce8.md) · *lex*
 - [The Lex Newsletter: how Farage’s barrage routed the NatWoke Bank](e0329350-832f-4bba-8f33-ae5214a47acd.md) · *lex*
@@ -106,6 +111,7 @@
 - [Don’t annex the X!](5cd2cb19-ef19-4e28-9148-eb6051e612b7.md) · *technology*
 - [Battle over investment platform fees intensifies](e732c638-60d3-4347-9ebf-6144997f500b.md) · *markets*
 - [An inquiry into Macron Derangement Syndrome](84e0e9ca-a708-44a4-98a6-246c7cc00db5.md) · *ft*
+- [The end of the green consensus?](2a029930-0885-42c9-bd93-5f59176e6cd1.md) · *ft*
 - [FT Crossword: Polymath number 1,241](5a18b5b0-839d-456f-b929-efd7bcf3a350.md) · *ft*
 - [FT Crossword: Number 17,481](24e18a82-3cb0-49c0-9132-8ed2cf86f1af.md) · *ft*
 - [US to provide Taiwan with weapons from its stockpiles for first time](de4ca834-1635-4a49-bb11-dfe45fa3bcb2.md) · *ft*

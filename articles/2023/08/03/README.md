@@ -1,20 +1,25 @@
 # 2023-08-03
 
-112 articles · [August 2023](../README.md)
+139 articles · [August 2023](../README.md)
 
 - [Donald Trump indicted for attempting to overthrow 2020 election](a9bd0aec-df39-4a0f-b1ce-e28e3c661c86.md) · *ft*
 - [Indian opposition corners Narendra Modi on Manipur violence as fears of wider unrest grow](64018b44-677a-4e7b-a5c3-3eee6af483ec.md) · *ft*
+- [Bank of England raises interest rates by 0.25 percentage points](a9e551a6-20d5-45f9-9c68-e98dc44436c0.md) · *ft*
 - [Will Donald Trump end up in prison or the White House?](21f0d15b-1ee5-4fcd-b71d-95f9060662ad.md) · *ft*
 - [TCW agrees deal to buy Engine No. 1’s ETF business](73ca905c-42bc-4057-84aa-f8bb00a3f487.md) · *markets*
 - [Ousmane Sembène: ‘the father of African cinema’](c983d8dd-465d-4627-8900-333058e95160.md) · *ft*
 - [The Future Future by Adam Thirlwell — from Hispaniola to the Moon](ccf0dbd7-6a63-42c0-8434-19b1e8023a98.md) · *ft*
 - [Van Cleef goes on the Grand Tour](b4124ca7-a502-40ef-8f04-989ccbf697e9.md) · *ft*
 - [Lawyers warn of ‘massive’ test for attorney-client privilege](691ca70f-0bef-4bde-9379-cd98673457eb.md) · *ft*
+- [Will Donald Trump end up in prison or the White House?](0c571024-6e5b-487a-8575-31c2b593646e.md) · *ft*
+- [How bonds ate the entire financial system](5631cc22-a04d-405c-9154-e307f938f8f3.md) · *markets*
+- [Listening to investment’s old bears can have grisly consequences](9d95b54e-ced0-461f-b237-056aeb42cadd.md) · *markets* (equities)
 - [US seeks to set aside convictions in KPMG audit scandal](d61e3a06-3bf0-48e2-97f6-736bbe9ecb80.md) · *markets*
 - [Do you have a plan for your retirement money?](38b4e1ce-582f-4fee-b6f2-8127ecfd9d5d.md) · *ft*
 - [Miu Miu’s very good year](f98bf365-2e4c-448b-85bf-7f2a8164ae7f.md) · *ft*
 - [Goldman Sachs hit by senior departures as lower pay and overhaul take toll](fc36dc01-2299-40f8-a00c-3288fac1d37c.md) · *ft*
 - [Varadkar says Ireland must ‘do more’ to monitor Russian naval threat](bfb26fd9-c1f5-49af-af97-f70351b20451.md) · *ft*
+- [Gang crackdown bolsters El Salvador leader’s re-election bid](cdc3e257-558a-4dd0-8066-0039493ff73a.md) · *ft*
 - [UK chip sector cannot ‘recreate Taiwan in south Wales’, says tech minister](7bb96cc9-eabe-43d8-a552-2107354c3ea0.md) · *technology*
 - [UK and EU divide opens up on dealmaking regulation](c89fc1b9-5b1b-4f1c-9906-7f0e322fb3ac.md) · *markets*
 - [Advertising has reached a new low in the age of podcasts](d92e3403-079e-4d29-a813-d0868c5de592.md) · *technology*
@@ -25,6 +30,7 @@
 - [National champions now dominate in banking](d1cac5f8-933f-42e3-9fe1-4c7ac562fc1a.md) · *markets* (equities)
 - [Investors turn gloomy over Europe’s economic outlook](86e81a5b-b946-4e1f-b7a0-aa23efb6323c.md) · *markets* (equities)
 - [Inside EY’s brewing succession battle](91991872-a1eb-48c5-93e8-159fe103b796.md) · *markets*
+- [Crypto got Rakoff’d](5e5a3c4a-7508-4db8-ab23-1ff17c87c880.md) · *alphaville* (markets)
 - [Higher yields threaten the equity rally](645907db-e304-4dd8-966b-576aa3bc8108.md) · *unhedged* (markets)
 - [FTAV’s further reading](d948a97e-2d29-4d99-ab97-f75fd5db9b19.md) · *alphaville*
 - [AB InBev reports steep drop in Bud Light sales after trans backlash](e77c3c2a-7fc6-4b96-8f74-cd7542fbb93a.md) · *ft*
@@ -32,6 +38,7 @@
 - [Adidas pledges to donate €110mn to charity from Yeezy sale](e8e5d8d8-f2c5-4990-bbc8-fd43e966413c.md) · *ft*
 - [SocGen beats profit expectations despite rate rise cap in France](0b8318f5-f4e8-4831-922d-632591fa6a10.md) · *ft*
 - [NFL star Tom Brady takes stake in Birmingham City football club](c10bace2-1327-456e-8098-33573dc298cd.md) · *ft*
+- [Treasury yields surge after US steps up plans to borrow more money](416e15b5-5ec7-465a-9cc9-f701a2422daf.md) · *markets* (equities)
 - [After divorce with EU, UK’s future involves getting closer](19544b54-1c99-4e84-b1f5-4c0675b087e8.md) · *ft*
 - [Gautam Adani’s Ambuja Cements buys Sanghi Industries in $600mn deal](13b7724a-59c2-4e49-8ed9-17b857cea3a7.md) · *ft*
 - [Climate activists arrested after scaling Rishi Sunak’s roof in North Sea oil protest](bdbfd127-1f20-47c3-b8fe-d93d3659b2fd.md) · *markets*
@@ -44,7 +51,9 @@
 - [Zelda and Super Mario Bros Movie push Nintendo to blowout results](bbf23093-d388-4c4d-ba4e-170273991f59.md) · *technology*
 - [Turkey’s inflation rate jumps to almost 50%](2128b96c-2696-4df6-8d7f-0c625a7b2497.md) · *markets*
 - [Open Up — Thomas Morris’s surreal short stories of men on the edge](f7520dfd-d69a-4f05-bfbe-e6dbb5055753.md) · *ft*
+- [A ‘revival’ in US nuclear industry’s fortunes?](3b04129a-5ad8-4724-a219-fa2878c84ca0.md) · *ft*
 - [The Lost Flowers of Alice Hart TV review — gripping tale that resists sensationalism](7216168f-0521-4c5a-8ff9-dd4db5e75be1.md) · *ft*
+- [You don’t become a science superpower without taking care of the basics](248f24e3-e29f-4a9d-a738-8d43184b517a.md) · *technology*
 - [Lufthansa posts record profits as ticket prices soar](479f6335-58a0-4cfd-beb9-333b6672f28e.md) · *ft*
 - [Rolls-Royce profits surge on global travel rebound](4ee987b0-8c07-4eaa-9da3-7d076cbe197c.md) · *ft*
 - [Infineon spends extra €5bn on Malaysia plant in bet on electric vehicles](e987dd0f-6076-4c0e-9650-a59bf2d9a254.md) · *technology*
@@ -56,6 +65,7 @@
 - [There is political logic to Fitch’s downgrading of US debt](b50c561f-3339-4857-ac4a-6d6e5fec6587.md) · *markets* (gillian-tett)
 - [Wizz Air chief hails ‘capitalist spirit’ behind £100mn bonus package extension](7cfb20d3-7d44-49be-8b81-effedb460c43.md) · *ft*
 - [UK discount retailer Wilko on the brink of collapse](9bbb9317-fe3c-4efa-8680-022c2e73132c.md) · *ft*
+- [Warner Bros Discovery saves $100mn as Hollywood strikes keep costs down](1d5b12bf-cea1-4825-9894-c38de6b25f18.md) · *ft*
 - [Hot property: five homes for sale in the French Alps](55743bae-af29-46fa-8238-945a6b6a4ea2.md) · *ft*
 - [FirstFT quiz: the week in news](226ce19f-0268-4838-b910-2914a1d42e71.md) · *ft*
 - [Novo Nordisk/obesity drugs: bullish forecasts will override side effect fears](dd5a091a-f22b-4540-8923-56e4274c149f.md) · *lex*
@@ -71,18 +81,24 @@
 - [The Bank of England walks a tightrope](e1ee9b5a-8dd0-4caa-bb62-7c8aff20d5f8.md) · *ft-view*
 - [Apollo chief warns private equity industry ‘in retreat’ as rates rise](7d24db29-9046-42d3-a221-efb9e54db702.md) · *markets*
 - [London Stock Exchange Group teams up with Microsoft to develop AI models](e380f4a7-1144-428e-9dfc-b541ae23c21a.md) · *technology*
+- [GSK to cease direct business in Nigeria amid economic pressure](769dbf88-b150-4f92-b8c6-a18f5a2f4eed.md) · *ft*
 - [Warner Bros: embattled Zaslav needs a script doctor](afd4fca7-784c-4a52-bb64-dbc52cb49693.md) · *lex*
+- [The US insurance storm continues](03898937-d958-446c-9c1f-fc3305e3b8ba.md) · *alphaville*
 - [ICE/LSEG: New York’s strength gives London the delta blues](665bb508-b45e-465d-a359-33645fb2b9a5.md) · *lex*
 - [Bacteria in mosquito guts trialled as weapon against malaria](c4db7776-e776-4717-bf9d-7792d5ff0ad0.md) · *ft*
 - [New superconductor frenzy seems too super to be true](3e76f8a1-cc4a-4794-82eb-49b31a3c1e2b.md) · *ft*
 - [Fine banks that blacklist customers for political views, says UK chancellor](827bb98f-8f35-4001-877d-aff261be3b5a.md) · *markets*
 - [White House urged to limit US investment in Chinese stocks and bonds](cd6bbac2-4561-4f00-83a8-4b80068e1073.md) · *ft*
+- [Andrew Bailey’s medicine finally appears to be working](90fd4a17-cd4c-48ca-abc7-8d2b4619f8c7.md) · *ft*
 - [Uber finally delivers](a0d10c90-fd01-49dd-9fba-7c432813415c.md) · *ft*
 - [US sailors charged with passing military secrets to China](e4c30175-5fba-448b-95d2-892110509221.md) · *technology*
 - [Uber finally delivers](1a666962-f2e9-43a4-9cb7-96fe6862f529.md) · *ft*
+- [Rishi Sunak’s dash for oil and gas](92b2d7a8-e1da-44b7-8bab-1e30cb401f06.md) · *ft*
 - [Amazon’s online sales lift earnings and send shares higher](56e2950a-d8c7-46ff-aa36-3d2587424cc4.md) · *technology*
 - [Apple profits rise as services arm surpasses 1bn users](17d63b45-6005-499d-96ba-d141f732436c.md) · *technology*
 - [Sadiq Khan widens London car scrappage scheme but stands by Ulez](13376007-1fcc-4f23-bfe8-552a9205e5ee.md) · *ft*
+- [FirstFT: Apple and Amazon results highlight contrasting fortunes](f36bec7b-67d3-48e3-ae55-5b55f41264bc.md) · *gillian-tett*
+- [Tiger Global builds big Apollo stake in shift from tech bets](6e784dd1-09e1-4c02-9a27-786ea836e206.md) · *markets*
 - [Correction: Meta’s Trusted Partner Program](9abb074a-86e8-4125-bed6-be0dfcfb7848.md) · *ft*
 - [FT Crossword: Number 17,486](36afc648-5465-4f73-bc4c-53a7223d1825.md) · *ft*
 - [Letter: What is the true cost of the latest travel boom?](de685203-ef1f-4f28-9bba-ba3e36113c29.md) · *ft*
@@ -99,17 +115,28 @@
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](21a3e4b4-8800-47bd-9369-f55dd5d6938a.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](27651810-1d78-45b8-a271-4b5296f8242e.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](311d131d-27e1-4a38-90d5-a6a217fbeb8f.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](337a22a3-55fe-422c-86bb-0ad6cc353dca.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](3ba9e036-65d4-4e5b-9580-40252d8e310a.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](4092da63-7256-439b-88aa-707b987e40c4.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](471ec0aa-f2e7-41fc-8967-f5f4f23811fb.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](5340fb04-00e3-4d64-adc0-3b1844591d05.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](60580b6f-3ddd-4e6e-af9b-ecff204a3edc.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](6d7a40bf-c8bf-4410-9fd3-fd974eb678c2.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](86e75982-9cec-4626-8c7d-49d8f8c237c7.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](89dfdaa6-eea4-49bb-ae1d-fcfda2dd5cbd.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](8d1a0dfb-4402-423e-8e92-67a91682fdad.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](90bb433d-b743-43bf-acc6-d1d5e8075eee.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](95afc3aa-78ee-4991-bbb2-471a145741c0.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](96a09972-0688-4ca7-93c4-459eb42d1f72.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](a796de5a-9111-4a3a-b93a-2f2f39992bab.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](a842692d-c648-4327-8523-18c08afc8c98.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](ac4951ac-b1dc-4335-99fb-2bf7b5babe3f.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](af26b938-f27c-487c-b1f5-5fbdc1a7fde6.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](b073a38a-c7ea-4139-8295-3c4d0042bfa7.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](c28b6fe1-0135-4102-8bff-9e11aaa65eaa.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](df43390a-4c75-408b-a1a2-c512059c9cc0.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](f4f4ac78-3340-46df-af91-85c10a732f0e.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](f5711b56-e82e-441f-9e0c-41fa13cf603d.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](fc73f25a-7ecd-4092-98c1-76acc3257faa.md) · *ft*
 - [KKR in talks to buy publisher Simon & Schuster for more than $1.6bn](8caf5427-c383-44ca-8330-50caab7280d5.md) · *ft*
 - [Rishi Sunak’s dash for oil and gas](f7d5c73d-4268-4c48-b8d4-2b34c591e6a1.md) · *ft*

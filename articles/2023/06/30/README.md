@@ -1,6 +1,6 @@
 # 2023-06-30
 
-144 articles · [June 2023](../README.md)
+147 articles · [June 2023](../README.md)
 
 - [Japan looks to expand diplomatic corps in overseas charm offensive](50dd3cee-042c-4917-9dd0-43982ce80400.md) · *ft*
 - [Foreign investors pile into Japan’s stock rally](f62c0d54-9060-4289-9a6d-83fc28655b4a.md) · *markets* (equities)
@@ -26,6 +26,7 @@
 - [European companies sound alarm over draft AI law](9b72a5f4-a6d8-41aa-95b8-c75f0bc92465.md) · *technology*
 - [The 2024 elections will come under attack. We should get ready](a64ddc63-49dd-40c6-899d-22d80ce09235.md) · *ft*
 - [Alexander Lukashenko: from Putin’s puppet to Prigozhin’s saviour](ac912b30-379c-4a9c-9cce-6260b9d08038.md) · *ft*
+- [How Wagner’s march of fury brought the war home](a3b577e2-b441-474a-992c-47cdf96060f6.md) · *ft*
 - [The high rise and fall of Canary Wharf](1b096269-635a-46e8-b5b1-662d3d678b40.md) · *ft*
 - [Bankers’ fees plunge to near-decade low owing to deal drought](2444354f-20d1-404d-a1dd-b94f2a02a662.md) · *markets*
 - [African Head Charge: A Trip to Bolgatanga album review — sounds of rural Ghana](e38e5028-a570-44a7-b3e7-13c329bb0117.md) · *ft*
@@ -70,6 +71,7 @@
 - [Academics fire carbon ‘arbitrage’ warning](20c3fc71-d44a-411b-9c93-02195041d2b7.md) · *markets*
 - [US election 2024: who are the Republican presidential candidates?](c0ac9d59-2285-4efc-b786-355a10ff3661.md) · *ft*
 - [Ryan Reynolds stars in role of investor with savvy eye for sports](efe48dfc-c1a3-4631-a5d5-5e83fe33e04b.md) · *ft*
+- [Wagner is the monstrous legacy of a Russian mercenary tradition](9c827614-aefd-4021-8320-28bed0d94fd7.md) · *ft*
 - [Republican candidate Chris Christie: ‘Trump wants to be Putin in America’](8e70ab9b-a0e9-459f-b6e5-7fe0975791d3.md) · *ft*
 - [“I was a 40 year old making coffee on Wall Street”](7fc53c5f-2bc7-4107-9e45-b64ddb4c4fac.md) · *alphaville* (markets)
 - [FT Weekend Quiz solutions](b03bc17c-8b40-4b76-9cb8-68e8a2cd30c1.md) · *ft*
@@ -96,6 +98,7 @@
 - [Chinese tech group joins the battle on falling birth rate](541008b7-4294-485b-a56d-3e4a9d34c198.md) · *technology*
 - [UK housing: higher interest rates support demand for rental property](f7afbeeb-6d01-42b0-b3a7-c69e06f0d62a.md) · *lex*
 - [Austrian authorities seize vast terror arsenal from cell of neo-Nazis](08a681cf-86be-41ee-bff7-11985dd064b5.md) · *ft*
+- [Will Jeremy Hunt’s cost of living ‘action plan’ rescue UK consumers?](911aed5d-0036-4a62-bc08-a5e583b2b28c.md) · *ft*
 - [The looming US student loan repayment shock in charts](d477c03d-0904-4435-9b32-f57ad8a9694f.md) · *alphaville*
 - [Green shoots after Greece’s devastating 2021 fires](3776b59c-f2d1-40c2-8901-ebc9472c6d68.md) · *ft*
 - [Brazilian court votes to bar Bolsonaro from political office until 2030](433b599a-441a-49a3-900d-b7fa680d930f.md) · *ft*

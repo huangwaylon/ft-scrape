@@ -1,6 +1,6 @@
 # 2023-07-02
 
-69 articles · [July 2023](../README.md)
+71 articles · [July 2023](../README.md)
 
 - [Musk ignites backlash with move to limit number of Twitter posts users can view](1789b1bd-ff60-4608-a62b-890c1c8409d5.md) · *technology*
 - [‘We like Ikea, but it’s not working for us’: how Jesper Brodin dealt with unhappy customers](72b409ee-cec3-45d6-9e2e-453d72d11987.md) · *ft*
@@ -34,6 +34,7 @@
 - [Tesla delivers record number of cars as price cut pays off for Musk](537d10f8-83e7-4af9-b083-336720b7cced.md) · *technology*
 - [Police killing of teenager reopens old wounds for France’s minorities](0ea2827f-3643-4587-8738-6737f4dd4fb1.md) · *ft*
 - [FirstFT: Apple forced to slash Vision Pro headset production target](c4550f86-4a95-4240-9422-85e4b4f800a3.md) · *ft*
+- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](04357712-aaae-46c2-8e6f-810beb423c6f.md) · *ft*
 - [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](16167ce5-ef45-4503-aa44-288abad71f31.md) · *ft*
 - [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](1c17a2d5-0862-4fab-980c-24011a3816b9.md) · *ft*
 - [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](32090f0e-472f-462f-9f4e-d7fb02f23ef0.md) · *ft*
@@ -67,6 +68,7 @@
 - [Japan’s food producers aim to cultivate a taste for fake fish](63397cbb-7943-46cd-a66d-590fb186e4e0.md) · *ft*
 - [Japan Inc must do more to reduce greenwashing risks](9c02baa2-447d-4742-beb9-8c83bc3ecc88.md) · *markets*
 - [Companies tap Niigata prefecture’s traditional sustainability](eff320bf-0d26-43d6-8a81-65282e4935ce.md) · *ft*
+- [Colourful facade hides flaws in Japan’s ‘green’ waste policy](f0075618-6121-4d25-83cb-9c03334babef.md) · *ft*
 - [Japanese business urged to act on ‘sustainable capitalism’ pledge](4daa6375-a6d7-4bfc-ac12-07e11c95b096.md) · *ft*
 - [Care homes in Japan use big data to boost caregivers and lighten workloads](e0bef42f-ee00-4ad7-8604-ae672251e8d5.md) · *technology*
 - [Japanese industry steps up ammonia push in efforts to cut CO₂](0ac4ef6e-0012-4f69-b242-36439f387b55.md) · *ft*

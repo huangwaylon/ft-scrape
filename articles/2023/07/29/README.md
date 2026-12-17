@@ -1,6 +1,6 @@
 # 2023-07-29
 
-20 articles · [July 2023](../README.md)
+28 articles · [July 2023](../README.md)
 
 - [Chinese feminists flock to see ‘Barbie’](f3eaa24f-cd66-476f-815f-6d0536b34d62.md) · *ft*
 - [‘Preoccupied by survival’: funding crisis threatens future of Edinburgh Festival](d4374ed7-0e57-4f77-b3ee-f6912cc11e20.md) · *ft*
@@ -11,10 +11,18 @@
 - [Patio picks — add pizzazz to your outdoor space](6382fd4e-fe01-43a5-972a-da3d0d5fdf14.md) · *ft*
 - [Inès de la Fressange: ‘Sleep eight hours a day and everything will be fine’](5878af56-8059-4c18-8fb9-d86bf6caa3de.md) · *ft*
 - [Tom Lake by Ann Patchett — in praise of the smallness of life](14299591-3ff7-4d08-9e86-e56a9b738150.md) · *ft*
+- [Eight winning wine bags](204dad80-8a8f-47a1-b496-eeb8bee17b46.md) · *ft*
 - [George Alagiah, journalist and broadcaster, 1955-2023](7667d410-4e8f-42e6-a11e-cabf64ffd740.md) · *ft*
+- [Something for the weekend: Learnings from our dear readers](3a42b6c0-f9d3-4b75-9a45-27d9639aa6cc.md) · *ft*
+- [The climate crisis requires a wartime footing](65279aaa-79cb-4747-873d-6f9426314463.md) · *ft*
 - [Food, the Edinburgh show cooking up thought-provoking comedy](84c6ebd6-958a-49eb-8492-2bf1db655d4e.md) · *ft*
 - [A summer garden special](d6deeb8f-5823-4803-8ee9-80ae42c686e7.md) · *ft*
+- [Peak social media: The power of influencers](7f467a0a-bd19-4a36-b50d-b356ba68237a.md) · *ft*
+- [House museums #27: La Maison Jean Cocteau, Milly-la-Forêt](e7685b42-10f1-44d2-96e6-54657921354c.md) · *ft*
+- [How Joe Lewis transformed Tottenham Hotspur](7a383e5f-3544-4faf-9795-e4cc9e72df29.md) · *ft*
+- [Heavy credit-card users are key in the Fed’s inflation battle](bd4cf409-d4c2-4455-933c-e9d1c50ee5b6.md) · *ft*
 - [A victory for common sense in Spain](29e42d8b-be6a-4790-8fc5-ee1a69e07719.md) · *ft*
+- [Hizbollah’s new tactics spook Israel on Blue Line border with Lebanon](49caf073-ce92-4240-b11e-b8d5d22d0a70.md) · *ft*
 - [Why Rajiv Jain is betting on an Indian yoga televangelist](3cc4827b-3c05-4205-b073-0d91e1cb7b38.md) · *ft*
 - [Bosch boss urges Europe to be more competitive and worry less about China](c925029f-6f56-42e5-b940-6f323beaf5e1.md) · *ft*
 - [Mitch McConnell’s ‘sandbag’ moment stokes anxiety over US gerontocracy](e699e290-4596-4d23-b50d-57b3ecc39f8b.md) · *ft*

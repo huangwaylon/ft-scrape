@@ -1,6 +1,6 @@
 # 2023-06-27
 
-141 articles · [June 2023](../README.md)
+142 articles · [June 2023](../README.md)
 
 - [Labour covertly met US Democrats during Sunak’s Washington visit](5af11638-2189-4f25-8333-a3360d348725.md) · *ft*
 - [Peak social media: Trouble at Twitter](c0593485-77b7-41c8-8e0b-bb6f91d29e1c.md) · *technology*
@@ -117,6 +117,7 @@
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](76d6f28b-2c4d-4938-9a6b-b5e447ae7bf3.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](7a53be4a-87c1-409e-866a-b0d341bd4b16.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](876c9d92-ee07-4c8b-97de-1a3c5e21c102.md) · *ft*
+- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](90556718-3834-4b98-beaf-a4c0474226d8.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](92671e2a-7b7f-4c53-b255-898dce9752cc.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](986898f9-bd91-4338-89f1-ab6ed21f2d4b.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](99163671-9818-401b-b531-8a417788f3ad.md) · *ft*

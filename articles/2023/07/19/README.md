@@ -1,6 +1,6 @@
 # 2023-07-19
 
-154 articles · [July 2023](../README.md)
+158 articles · [July 2023](../README.md)
 
 - [Screen Actors Guild on strike for better deal with fat-cat studios](a8549fcd-3349-47d3-bde0-56db9584620f.md) · *ft*
 - [Cambodia’s leader Hun Sen lays ground to pass power to his son](03c8ff80-4295-445b-9b4d-129231970d0c.md) · *ft*
@@ -16,6 +16,7 @@
 - [Munitions put into focus as stockpiles dwindle](370771ac-ab9f-4161-8c8d-bf5e87870b00.md) · *ft*
 - [Climate action in an era of great power competition](a0860eb7-c58e-435d-8a02-7dd738e65a0e.md) · *ft*
 - [China wins advantage with art of surprise](a39b9dbf-decc-4e63-9929-628c75519058.md) · *ft*
+- [Dutch emissions laws stall €10bn of green investment at Europe’s biggest port](cc024ad9-f9ab-46f8-a212-a5a23b531c0e.md) · *ft*
 - [Commercial rollout of Women’s World Cup criticised as missed opportunity](06696a73-4eef-4af6-84df-5c0bf839c186.md) · *ft*
 - [How Dubai became ‘the new Geneva’ for Russian oil trade](7ac92047-b306-49d0-9811-ddde5c916dd6.md) · *markets*
 - [Why computer-made data is being used to train AI models](053ee253-820e-453a-a1d5-0f24985258de.md) · *technology*
@@ -29,6 +30,7 @@
 - [US gains as Russia ‘loses energy battle’](ce0a9ec8-8ce4-48c4-b473-54ae1131ea3b.md) · *markets*
 - [Russia targets western companies](79ebfcab-7258-409f-b63a-47436867de08.md) · *markets*
 - [Russia targets western companies](4abb5313-0e32-49b2-8c3b-ee74eb2a4fed.md) · *ft*
+- [Macquarie’s grip on global infrastructure](c5b92d03-1853-498a-8417-56d8b4ae1a7b.md) · *ft*
 - [How the EU agreed sanctions on Belarus to unlock a migration deal](c689f64c-4cfb-4926-98ec-e25cbf0f936e.md) · *ft*
 - [The appeal of longer bonds](fabfe229-d51f-4a4b-b7c1-abbe09060ac7.md) · *unhedged* (markets)
 - [UK inflation falls more than expected to 7.9% in June](bbdbc52f-a5ba-40ae-a6d7-6cd503f03ebd.md) · *ft*
@@ -56,6 +58,7 @@
 - [Shein/Temu: ultra-fast fashion lacks durability for investors too](a14e7327-c22c-4266-894c-b1a35de905d3.md) · *lex*
 - [UK universities set to secure big cut in pensions bill](c9ee4a1d-9474-4214-a5a9-911e7ac91cfd.md) · *ft*
 - [Rishi Sunak pledges crackdown on bank ‘blacklisting’ amid Farage Coutts furore](5b49a0bc-3f12-4cc4-bfe1-72372d57abfd.md) · *markets*
+- [Daniel Křetínský’s Casino bet: can the French retailer be revived?](e09c5fb9-88ff-4f1f-92ff-25f9f61cb50a.md) · *ft*
 - [The SEC needs to get philosophical](df615515-39c8-430b-ac37-00aa16dece6a.md) · *alphaville* (markets)
 - [Cuckoo brings the kitchen sink drama into the age of mobile phones — review](518d6470-2bcd-4cef-8990-f5e6194afc3f.md) · *ft*
 - [Miss Saigon — Sheffield Crucible revives a problematic musical](e7961637-330c-4068-b8b1-765708b5e7e1.md) · *ft*
@@ -94,6 +97,7 @@
 - [Scotland’s police chief defends conduct of SNP investigation](c4024698-37fd-45b9-86da-f8a759c5eb01.md) · *ft*
 - [JPMorgan bets on top-selling Miami condo project as other lenders pull back](cba2f06b-050f-4b7a-b322-fd2b865a1f54.md) · *ft*
 - [Asda owners rapped by MPs over reluctance to open up on fuel prices and jobs](360958ec-f005-4f36-9d87-5a10a485d4c8.md) · *ft*
+- [UAE and Turkey sign multibillion-dollar agreements](63c1282c-ccc1-43d6-b4bf-240b11255676.md) · *ft*
 - [UK car industry hopes £4bn Tata gigafactory electrifies the sector](1d7f8964-161c-494c-8ae7-fe068118aa84.md) · *ft*
 - [China warns of retaliation to US curbs on investment and chips](ad1350b9-0e4b-40a4-bb70-4c236e513e7a.md) · *ft*
 - [Stanford University president resigns over research failures](349c9990-2a93-4405-b9de-17bcd9906944.md) · *ft*

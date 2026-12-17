@@ -1,49 +1,79 @@
 # 2023-08-30
 
-72 articles · [August 2023](../README.md)
+116 articles · [August 2023](../README.md)
 
 - [Letter: Luxembourg leprechauns and the US tooth fairy](2a949236-d229-4264-b8a1-2d3f4b1d50fd.md) · *ft*
 - [Letter: Does Nietzsche also help explain concept of woke?](bc0c834a-04d9-4be5-83d7-29970a0935f7.md) · *ft*
 - [Letter: How Lee Kuan Yew broke the link with Britain](09e2e395-5bb6-4d74-9fe5-92ac63705cab.md) · *ft*
+- [Letter: Amazonian activist’s cri de coeur for Brazil’s lost forests](bc239e1e-9eb9-4186-ba05-88e42880efc0.md) · *ft*
+- [India’s communications ‘backdoor’ attracts surveillance companies](adf1cbae-4217-4d7d-9271-8bec41a56fb4.md) · *technology*
 - [China’s corruption crackdown rips through healthcare sector](149949f0-ef7a-475d-9a1c-e44104d7a0e4.md) · *ft*
+- [Call of the wild: philanthropists seek to regenerate and preserve neglected lands](2bd1c567-b664-47e5-b74f-129f436aad9e.md) · *ft*
+- [New neutrino research may help answer the question of our existence](84f49595-9a22-4e7f-b2b5-1de3a519120f.md) · *ft*
+- [Wind power industry faces size problem as blades get longer than football pitches](565c21bf-25a0-4fc6-9f47-c7483671d43a.md) · *ft*
 - [Why Europe can’t quit Russian energy](28c08a5a-7c97-403d-bcf2-61320a166e43.md) · *ft*
 - [What are the complications of buying a house with a friend?](24f53698-0698-4c02-9266-51ed8274d8f2.md) · *ft*
 - [UK tax change has a knock-on effect on gifts to charities abroad](6006c6e1-5033-43d9-b2c5-ad906118e830.md) · *ft*
+- [How to shop for second-hand clothes](dc2e0a46-7542-4167-b2d3-3c2723b669f8.md) · *ft*
 - [Henry Holland: “I’ve always done more than one thing at once”](62f2f4c5-c462-4103-9ec3-06d63c83229d.md) · *ft*
 - [Latin America’s foreign investment boom defies political turmoil](6a3f0ce5-9988-417b-af35-3a0766050fe3.md) · *ft*
 - [UK to retain Brussels-derived law protecting equal pay](292f6094-7657-41f4-9a4a-56608928f472.md) · *ft*
+- [Why autumn is the time to visit Switzerland](f47fafd0-079d-4bc9-bbf5-19e55d5649ad.md) · *ft*
 - [FTAV’s further reading](569957dc-2622-4711-86a0-5e1e793e8277.md) · *alphaville*
 - [Colm Kelleher was always meant to become Europe’s most powerful banker](c4ca9ee1-f727-495b-9e05-00d6ebd82f4f.md) · *ft*
 - [Out-of-fashion statements — an Amy Hwang cartoon](80c8afd5-2c57-49d6-b0c6-0615eca01fab.md) · *ft*
+- [Aluminium price slump ‘nearing a bottom’ as clean energy demand rises](b8f11ff3-a587-4c6a-b234-320ab2b89823.md) · *markets*
+- [Space odysseys — trips to discover the cosmos](fb7bd571-38a4-43d5-95c5-dcbaf58da487.md) · *ft*
+- [Russia still has options to sustain its creaking war economy](cf4a2579-82b4-4c98-ad2d-881db1d88a00.md) · *ft*
+- [Energy fears spur German industrials to seek investments abroad](d9606bf0-a0e1-454c-aaf3-0a32617d7e9a.md) · *ft*
+- [Will Italy squander its €200bn opportunity?](37f968ec-1b5d-4d97-a42f-c4b9324a7428.md) · *ft*
 - [Crypto vs SEC: What Grayscale’s court victory means for bitcoin ETFs](c862dd6c-6d9f-4565-ae40-1869b00e6e48.md) · *markets*
 - [Why bigger pension funds are better for the UK](2bea3268-c73d-45a9-b7b0-cd5c33229466.md) · *markets*
+- [Amazon threatened with legal action over sales of ‘unapproved’ drugs](bdef6019-e2bd-4480-8021-acade5b43748.md) · *technology*
 - [The Russian Banker, Part 1: The Raid](88a0364b-9740-4265-8d16-4b782e16f8ee.md) · *ft*
 - [Inside Goldman Sachs’ private equity partnership with China](0d9afc5a-d1c6-4300-bbfb-8c5053cd6796.md) · *markets*
 - [Saudi Arabia makes first move in mixed martial arts by taking stake in league](015461d5-87aa-488b-a2a8-f00026fbc8c0.md) · *ft*
 - [Why Europe can’t quit Russian energy](673ef546-5bf3-40d2-b61e-1d9c9abaff72.md) · *ft*
 - [Why the EU’s new climate commissioner faces a parliamentary grilling](2dcf8834-eabd-434d-8fe2-bcf9d6472aac.md) · *ft*
+- [The Russian Banker, Part 1: The Raid](a0d31d65-632b-48c6-b26f-1592c103db74.md) · *ft*
+- [Australia sets date for ‘once in a generation’ vote on indigenous recognition](94cc23e2-1991-4973-808d-9b1f56730d23.md) · *ft*
 - [Prudential chief Anil Wadhwani plans to reduce reliance on Hong Kong and China](fd9e31a3-3745-4eb5-8091-8a181136d6c8.md) · *ft*
+- [Military leaders seize power in oil-rich Gabon](599c360e-8173-4565-9fa7-5a5b31966ce4.md) · *ft*
 - [Japanese department store workers to stage first strike since 1950s](d66b05c3-d75b-470d-8bc7-7a739ced3f9d.md) · *ft*
+- [Lego suffers steepest fall in profits in almost two decades](5ba82c19-f6f3-4751-b86d-498b71415bfa.md) · *ft*
 - [Ukraine launches biggest drone attack yet inside Russian territory](3cf2c4cb-804d-4e2f-891d-c200ca988cdd.md) · *technology*
 - [Direct Line appoints Aviva’s Adam Winslow as chief](d82d1985-c9e4-451d-b9a7-8ddf7ac91b41.md) · *ft*
 - [James Cleverly’s pragmatic China stance clashes with Tory hawks](03f27bc8-91e2-40ec-bcd1-17162c88b021.md) · *ft*
+- [Sticky inflation in Germany and Spain lifts investor bets on ECB rate rise](7c369903-0be6-4f13-938a-0d53b9dbb5af.md) · *ft*
 - [UK mortgage approvals fall more than expected amid high borrowing costs](a77e0bd9-e57f-438b-8c66-9871ffc3cd7d.md) · *ft*
 - [What you need to know today](6bba1443-b768-4a09-b468-b44dd54b6906.md) · *ft*
 - [Behind the Money Podcast: The Russian Banker](78366816-41a2-4028-b72e-6ade5108256f.md) · *ft*
 - [A Supreme threat](a67a3205-a2a5-4ee1-8e38-31d8e0d62bc4.md) · *alphaville* (markets)
+- [The City of the Living — a murder that shocked Rome](eff8c641-0ceb-4ba5-b6cc-2725265bb0cb.md) · *ft*
+- [Boiled plums with plum jelly — a Honey & Co recipe](517b726e-fbc2-4d80-a8ff-05c2bf01d9dd.md) · *ft*
 - [Rejoining the EU remains a very distant dream](13677eec-5326-4b94-9637-5545cea55f53.md) · *ft*
 - [Activist investors propose candidate to become GAM chief](eb9e5a6f-c210-40f8-a5b4-e6791211d99b.md) · *markets*
+- [Mongolia’s rocky road to prosperity](b3769e8d-3bfa-490c-b478-ffd3ffd6ddb7.md) · *ft*
 - [What does ‘transition finance’ actually mean?](281b2e16-d46d-4997-aa96-521be8ff3599.md) · *markets*
 - [Who gets to keep the castle?](c692f680-5e65-4e64-b2d8-b3d504c045e8.md) · *ft*
+- [The Lex Newsletter: generating use cases for generative AI](69906dda-d1a6-448c-a7b0-91dc262f7688.md) · *lex* (technology)
+- [UAE launches Arabic large language model in Gulf push into generative AI](ab36d481-9e7c-4d18-855d-7d313db0db0d.md) · *technology*
+- [Prudential: AIA’s strength leaves Wadhwani as the wannabe](d4d42430-9784-4808-b036-ff83af6f18f8.md) · *lex*
 - [German TV boss attacks ‘ideological’ plan to curb junk food ads](6c3d2c73-2e12-48b7-9b29-42a551d5c40a.md) · *ft*
 - [Superdry shares suspended after retailer misses accounts deadline](937adde0-639f-405c-8c4d-52188c5b29dd.md) · *ft*
 - [CNN names former BBC and New York Times head Mark Thompson as chief](922d751b-e868-4735-bf55-ed77fe90bc12.md) · *ft*
+- [Germany accused of ‘ignoring emergency’ by rejecting energy subsidies for industry](29bd0cb0-2590-49f6-8d6b-86488b17344c.md) · *ft*
 - [UK air traffic control outage caused by unusual flight plan data](9fe22207-5867-4c4f-972b-620cdab10790.md) · *ft*
+- [Ørsted: energy group struggles to divine which way wind’s blowing](05d1af09-3b9e-464d-9c45-09fafa2f8e9f.md) · *lex*
 - [UK makes inquiry into serial killer Lucy Letby statutory](21548b16-33fc-4845-8688-6a163e1be809.md) · *ft*
 - [US commerce secretary hails ‘new approach’ to handling China business frictions](218290aa-83a2-4ebc-938e-e9108a2a1a44.md) · *ft*
+- [The Underworld at the National Theatre, London — a potent retelling of ancient stories](1d15bb00-4d52-4a3f-bca9-bb872b8f38b4.md) · *ft*
 - [A Mirror at the Almeida Theatre, London — ingenious drama explores art in a police state](4c191834-8263-4b66-950d-5f0259d4bbc0.md) · *ft*
 - [Long Covid and learning from past trauma](5f547155-787c-4c60-966d-50b48d908a2a.md) · *gillian-tett*
+- [UK air traffic control outage ‘unacceptable’, says Gatwick chief](b47d0e9a-df85-41f7-a2cc-447cb8a1ff56.md) · *ft*
+- [England brings forward Covid booster vaccinations to counter new sub-variant](dc1fb763-ae72-40b1-9de9-35e0ffb37e79.md) · *ft*
 - [Cleverly seeks to repair British relations with China](75450c59-6ce0-4a17-a237-9218e7520084.md) · *ft*
+- [How to manage ‘middlescence’](7be86030-1993-44c6-b3fe-50abc109020e.md) · *ft*
 - [An insider’s guide to Maine](441ce9a8-bed2-4364-a5bb-12c0cfcb0a37.md) · *ft*
 - [Goldman/CIC: east-west tensions turn woo to rue](0f880e4f-9340-4f5f-8700-811665974bf5.md) · *lex*
 - [Bonfire of the groceries](73875ad1-9a18-44da-be54-6dbbfec3583c.md) · *alphaville* (technology)
@@ -51,12 +81,15 @@
 - [FDIC: pricey deposits make bond ballast acceptable cargo for banks](68102551-bab3-4480-afe5-d8317549b56b.md) · *markets* (lex)
 - [In search of a British China strategy](9aaae219-6046-4c66-93e7-38c12073400c.md) · *ft-view*
 - [Inflation threat persists as German prices rise 6.4%](2faf0c31-8035-4cd4-a984-dde354d546c7.md) · *ft*
+- [Marks and Spencer to return to FTSE 100 after 4-year absence](ab123179-b6ce-4270-a300-62ef9837a530.md) · *markets* (equities)
 - [US senator Mitch McConnell freezes for second time in press conference](37eceb53-cb75-4c78-82b2-e014beb60755.md) · *ft*
 - [UK government seeks expanded use of AI-based facial recognition by police](858981e5-41e1-47f1-9187-009ad660bbbd.md) · *technology*
 - [FirstFT: UBS reports record results](71f6a631-86c8-4505-85c1-c56287a20586.md) · *ft*
 - [India’s rice export ban brings chaos to Thai market](0536bc19-f655-4f8f-b625-8b002167e337.md) · *markets*
 - [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](3875163a-efa1-43c6-8270-4bb33e64c5f2.md) · *ft*
+- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](5182051d-9719-497e-a409-c6193b4df8ce.md) · *ft*
 - [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](5b776584-38a3-4874-bb42-04a3abf7b336.md) · *ft*
+- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](5f3948e6-efdf-4feb-a209-1efcf188dcb8.md) · *ft*
 - [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](67b01183-89b7-4066-b070-f0363e0d0b19.md) · *ft*
 - [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](6d0b88f6-bbb3-4554-9314-95194fa6943d.md) · *ft*
 - [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](6d9ba886-1543-4d31-b343-c9a262f82a96.md) · *ft*
@@ -64,13 +97,24 @@
 - [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](7d8fda9b-f139-468a-8f1c-3e051eab1f7c.md) · *ft*
 - [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](80a58b19-e17a-416f-b8f7-e86719ef1ae2.md) · *ft*
 - [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](82b905c2-4206-4485-8e12-3ccd3e999fc9.md) · *ft*
+- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](8b974062-5163-4e2c-9425-041a94bc3b66.md) · *ft*
+- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](911bfbd9-7587-463a-9e1a-b6ba80ffc960.md) · *ft*
+- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](9b86974d-c79e-4b71-a8ec-7a5bfce83284.md) · *ft*
+- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](9f0fbfdb-8777-4a2f-bea4-aec768081a66.md) · *ft*
 - [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](a29ae2ae-101e-4e1e-b375-aa8e08cab79d.md) · *ft*
+- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](a3651768-7643-4f9d-8942-48deafdeafd2.md) · *ft*
+- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](a3717f0d-a1c8-4596-9925-9cf38b8f6bdc.md) · *ft*
 - [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](b646ab68-e679-44c0-b537-9bb7251caff2.md) · *ft*
 - [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](bc27be2d-98b8-47ba-9e3d-35320278cff4.md) · *ft*
 - [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](c72969c2-6122-41fa-869a-b06c4907b49d.md) · *ft*
+- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](c8715553-4daa-4ca8-9123-f103090d3071.md) · *ft*
 - [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](d130d285-a17d-4b4e-a4c3-bf588d2eebc3.md) · *ft*
+- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](d6a52588-8b2d-486c-a75a-c28c9c3899b5.md) · *ft*
+- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](e61fdb75-b3a6-4d01-b272-7a22a2d24484.md) · *ft*
 - [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](f0afdb56-538a-4441-9828-ec03a2be45c6.md) · *ft*
+- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](ffecbb24-6b8d-4ed3-85a3-eb7b799a2451.md) · *ft*
 - [Letter: World in 2023 depends on behavioural science](ac558d03-8750-4a91-b970-0e84ec1c811b.md) · *ft*
 - [FT Crossword: Number 17,510](8c7d24b3-86a1-41c9-aa2c-a1291b6b3e6e.md) · *ft*
 - [Secret paper trail reveals hidden Adani investors](8d46b435-9725-46d4-80be-2cb3e276c4c9.md) · *ft*
 - [Letter: UK foreign secretary must speak up for Uyghurs](d5283891-b380-4e9d-82bf-b7f5ed9bafe4.md) · *ft*
+- [Letter: Therapy is no cure for a society in crisis](5af67a5e-f83a-41e0-bdbb-2559b6117339.md) · *ft*

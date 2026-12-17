@@ -1,6 +1,6 @@
 # 2023-07-20
 
-153 articles · [July 2023](../README.md)
+157 articles · [July 2023](../README.md)
 
 - [Slight slowdown in UK inflation](984ef0dd-65dc-4e49-8b94-a865e1a6e68b.md) · *ft*
 - [Foreign investors sidestep China in rush into Asian stocks](8a3764af-e7f2-45a5-bcd4-83da598987c0.md) · *markets* (equities)
@@ -57,6 +57,7 @@
 - [New-look Art Basel team finds Miami director](ec17d020-55fe-4900-a5bc-3b9bb1ca5279.md) · *ft*
 - [Jan Marsalek claims third-party business survived Wirecard collapse](49bbaddd-771b-433e-b3d4-ba1beaa50d72.md) · *ft*
 - [Premier Foods says no more price rises planned this year](aac3b761-2074-49fa-9f16-200d5148a7b0.md) · *ft*
+- [UK’s green halo fades under Sunak leadership](951f5ce8-fa32-4cda-8865-3440c7b3d214.md) · *ft*
 - [Federal Reserve launches real-time payments system in first big upgrade since 1970s](dcc83529-5659-4d96-8ddf-83351b060e18.md) · *markets*
 - [Why the best restaurants are all diners at heart](99086671-fc8d-4005-bf13-55d9081c1c1d.md) · *ft*
 - [It may not feel like it, but the planet has many reasons to be cheerful](56322962-fd09-467a-8395-61ae1b41813e.md) · *ft*
@@ -130,8 +131,10 @@
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](7870b6d7-9107-4a94-bd87-1baa58b6bb7e.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](78f78ee6-0bea-4b02-9cc3-48925412d417.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](823919f2-1d1b-466b-9671-b1cfbdb89984.md) · *ft*
+- [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](850660f3-9b42-465f-ad91-0cc113c673a7.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](8655a9f3-fa24-4c3c-8680-be48ab14a18f.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](9b306cd7-32cc-4f19-b897-6c445743d57e.md) · *ft*
+- [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](a3b9cf8d-484d-4a70-98f9-a5b864f1aa36.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](b0bf7cb9-9786-418c-aaaf-836782dc0666.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](b70da919-ad63-4372-9cb2-2f2b3d8333b6.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](b743fb4d-8988-4576-b536-b93423978536.md) · *ft*
@@ -143,6 +146,7 @@
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](db6c43a2-6a44-455a-bbd5-c56f6a733345.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](dc1917b7-57e2-494c-b740-3d2951429fc6.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](de7436d2-52d0-48cc-873d-c3d4cf0379d2.md) · *ft*
+- [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](e44cc760-8511-4bd9-b468-2d7c31f73ab5.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](e69ece27-b8d5-4d20-bbf6-4454ed2cc124.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](e93674ba-6c67-400b-bead-b08a31c6ba62.md) · *ft*
 - [Live news updates from July 21: Tech firms make AI safety pledge, Japan inflation hits 3.3%](f09002ab-199c-4a35-8197-582fe8c2f729.md) · *ft*

@@ -1,29 +1,47 @@
 # 2023-08-24
 
-69 articles · [August 2023](../README.md)
+107 articles · [August 2023](../README.md)
 
 - [India's Chandrayaan-3 probe lands near lunar South Pole](81aa5992-677a-497f-bab3-151c58b43d10.md) · *ft*
+- [The local government debt that threatens China’s economy](e8cb37b6-df30-4729-8509-8fc4d482d287.md) · *ft*
+- [US agrees to sell military aircraft tracking system to Taiwan](365518c2-440b-4f63-9874-617cb6a9caf5.md) · *ft*
 - [Wagner group’s Prigozhin presumed dead](812fab85-356c-441e-9786-fd7ef860bf1a.md) · *markets*
+- [Extreme renting: Santorini’s teachers forced to rough it in Airbnb haven](c0f7b507-04b0-4858-8524-44b1491b4017.md) · *ft*
+- [Packing light? Not for me, thanks](622a8872-0c76-4ec8-9ee3-eb18db11c7de.md) · *ft*
 - [How do I become a Master of Wine?](bad75369-e81a-462e-ad29-4487608a1520.md) · *ft*
+- [How to talk to a sommelier](4b62fe8a-98a0-40d7-a6a6-ddb2a0cd2425.md) · *ft*
 - [How to start a wine cellar](b77a4cca-198f-4adb-b24b-6482af868055.md) · *ft*
 - [How I learnt about wine](8af52c99-3d6e-4859-acda-9a28e03952af.md) · *ft*
+- [Ceramics handmade in a Maltese palazzo](cf4e0bc9-880b-4ce3-bfe0-8d415e171ef4.md) · *ft*
 - [‘Inflation tapeworm’ makes companies more susceptible to shocks](d449dd5c-e1e2-47db-a5d2-619ff4abccec.md) · *markets*
 - [UK to confirm further delay to post-Brexit border controls](1ad722d9-38ff-41f5-ab53-2cb8daa66526.md) · *ft*
 - [Turkey leads London and Milan in 2023 IPO race](b9660c3a-b218-4320-b5ea-377a0214f1f9.md) · *markets* (equities)
+- [How to open a bottle of wine without a corkscrew](e20f8bed-f787-4420-85af-b13a45a99279.md) · *ft*
 - [The Brics don’t stack up as a committee to run the world](dc227378-6e08-46bd-abc0-77344b1cac28.md) · *ft*
 - [Italy is flying in the wrong direction with price cap plans](83f46a6d-3c0d-4e60-8516-8b895b943296.md) · *ft*
 - [The west is suffering from a crisis of courage](cfb58582-2afb-4f5c-99ad-583684a32027.md) · *ft*
 - [Downfall of once-mighty Gars fund offers investors lessons](9c8765c1-3848-4db2-b056-340849fa49d9.md) · *markets*
 - [Blackstone revives retail buyout fund launch after redemption turmoil](b9a26f53-d545-4846-8576-7d6d3734210a.md) · *markets*
+- [How to examine an old bottle of wine](926a9085-1969-42cd-958c-4d8d8c5b0213.md) · *ft*
+- [What wine should I bring to a divorce party?](5d5659cd-af3d-4f1d-9f3b-b58a60551383.md) · *ft*
 - [Wagner group’s Prigozhin presumed dead](7670cfbc-67a5-4eee-9624-8f9b73daee2b.md) · *ft*
+- [Better (IPO) late than never?](81ec97bb-f7e2-4b6f-a430-6a764df185d4.md) · *markets*
 - [A Republican debate that will change nothing](cbbbfda1-6118-482e-b40d-2dbfb83fd823.md) · *ft*
+- [FTAV’s further reading](1f3d5ad5-b7fe-4f2b-9ba3-3e273d62aab7.md) · *alphaville*
 - [Private credit’s safety blanket](aed8e8dd-a9b4-4383-b551-f557fc7d03ba.md) · *unhedged* (markets)
+- [The ‘Problem of Twelve’ — redux](847dbd13-4cd8-46e2-903a-659b61348641.md) · *alphaville* (markets)
 - [GAM starts funding talks with investors after Liontrust bid fails](effe4365-4d26-430e-b734-55894fb9f1ce.md) · *markets*
 - [Intel’s packaging plans and a giant step for India](176b8471-6b95-4f32-bf75-b3dc60e75ef5.md) · *technology*
 - [Rishi Sunak risks election hopes if governing takes a back seat](3e11174d-4065-4a86-a058-64c98c9dab59.md) · *ft*
+- [Brics leaders invite 6 nations including Saudis and Iran to join bloc](30f96f4c-e5a6-452c-a283-265c558b0cf2.md) · *ft*
 - [US stocks drop after Federal Reserve official warns more rate rises may be needed](b9de9935-41fa-4c7d-a903-bb942249d2ef.md) · *markets* (equities)
+- [Letter: Economics seen through both ends of the telescope](2b7bce55-79d5-4f1e-ae87-e2752f71c1b6.md) · *ft*
 - [The Loom of Time — Robert D Kaplan on the reshaping of the Middle East](bcc0c075-5b02-4370-8d18-ae780c560c62.md) · *ft*
+- [The Wolf Hunt — fear and parenting in Silicon Valley](0777b7a3-16b1-430e-9717-3605910a7e12.md) · *ft*
+- [Bradley Cooper’s fake nose and the art of movie prosthetics](3a606396-3928-4930-903f-492e9fb811a3.md) · *ft*
+- [Qatar combines rival tours in fast-growing sport of padel](11f49a7f-4026-406a-ba57-ff16250a7756.md) · *ft*
 - [European gas price tumbles as fears of Australian LNG strike subside](c26ac720-7987-48f0-8d33-e8487eecc47f.md) · *markets*
+- [Coca-Cola/CCEP: roll-up of Asian bottlers clinks along](47ecf2cb-1f44-4a0c-aff8-ec6556a9a065.md) · *lex*
 - [Women are driving the US labour market](9e0437d3-61c6-4aac-9edd-ac6c1bf66fdf.md) · *ft*
 - [Zimbabwe election marred by delays and vote-rigging accusations](51c6cd1c-25bf-4120-94ea-6839292f60d7.md) · *ft*
 - [I want my salt back](465cea17-56b9-4c29-8c5e-56983c852c48.md) · *ft*
@@ -31,35 +49,54 @@
 - [Rishi Sunak failed to correctly declare wife’s stake in company, says watchdog](c262c21e-2a4a-42f4-a4c3-2b281906dac5.md) · *ft*
 - [After Prigozhin, Putin reigns supreme](0960e71a-cbe7-47e5-b57a-3460036ab766.md) · *ft*
 - [Estonian PM Kaja Kallas urged to clarify husband’s Russian business ties](821a1f35-a6d0-4a8b-9928-1d325376988c.md) · *ft*
+- [China capitalises on US sanctions in fight to dethrone dollar](3888bdba-d0d6-49a1-9e78-4d07ce458f42.md) · *markets*
+- [Yevgeny Prigozhin crash was not caused by surface-to-air missile, says US](af341ede-933c-4bbc-b804-3ecbe5a66827.md) · *ft*
+- [Turkey raises interest rates as it steps up decisive shift in economic policy](5e5cc4e2-61bf-475c-bdaf-43a32fdaf459.md) · *markets*
 - [US graduates struggle to find work despite tight labour market](1b2d2134-613c-4a5b-8d03-821ee80fe0e8.md) · *ft*
 - [Harbour Energy to increase UK oil investments ahead of election](c3598452-5466-497c-8b7c-c626210a57ed.md) · *markets*
 - [FTX turns to Mike Novogratz’s Galaxy Digital to sell crypto tokens](9f5dbe31-9f78-45a9-8aaa-0253bbc9fdde.md) · *markets*
+- [Across the multimanagerverse](2ef1ea38-6342-4c6f-95d5-60931f1c0eec.md) · *alphaville* (markets)
+- [The damning verdict of viewers on US cable TV](299a7544-e1b7-4c11-a3a5-53aff763bcb1.md) · *ft*
 - [Life Is a Dream, Edinburgh — rare revival of Spanish classic is exhilaratingly weird](e6f67826-dd6e-40b5-9de4-3f3ea997bfda.md) · *ft*
 - [Dutch government nominates foreign minister as EU commissioner](b30f6544-846e-4b7d-aaeb-f117a4e4c9ce.md) · *ft*
+- [How the west should navigate a fast-changing world](7b447cd3-ca1e-4f5e-8419-c80463df4ce3.md) · *ft*
 - [FirstFT quiz: the week in news](ecefbaef-0ce3-4e91-b815-77c82e821016.md) · *ft*
 - [Afire film review — a brittle comedy of manners set on Germany’s Baltic coast](87484ff4-7310-42fe-9c6a-7fdb246f3178.md) · *ft*
 - [Scrapper film review — British debut of trauma and father-daughter tenderness](1d976146-85a9-409a-ab07-e3dfeb4ab324.md) · *ft*
+- [Mob Land film review — sheriff John Travolta is outshone by bad guy Stephen Dorff](cea51dd2-7cb3-4b04-bd7c-deba7c3e7969.md) · *ft*
 - [Norway has a chance to transform climate finance](c4bf95e2-6868-448d-bfca-5871dd2fb492.md) · *markets*
 - [Senior Fed official warns US interest rates may need to rise again](c57045b3-78c6-4892-a276-6e77391724fc.md) · *ft*
 - [Lazard chair in Sweden charged with aggravated bribery](91a37365-88ac-405e-8b15-1fc3eeed44b7.md) · *ft*
+- [Odey Asset Management abandons Mayfair headquarters](1243cf0a-6b60-458c-8cda-a2f026157351.md) · *markets*
+- [The end of Prigozhin](8885962e-dc0b-4da2-ad1b-507cc1b32547.md) · *ft*
 - [The uses — and the limits — of ‘nudge’ economics](afadead4-d2a7-439b-b12c-83558dfa5c05.md) · *ft-view*
 - [EU interest in UK wanes as commissioner goes green](d0e4c5c0-46c8-4ea3-9b68-d31acde14081.md) · *ft*
 - [End of family ownership looms for sandwich maker Subway after $9bn deal](d266a9aa-055a-4faf-8daa-a8629bae8361.md) · *markets*
 - [Donald Trump surrenders to Georgia authorities in 2020 election case](13a89363-849a-444a-b0c9-0e7010e307df.md) · *ft*
 - [Serious Fraud Office drops ENRC case after 10-year investigation](729a899e-c97c-4d42-bb31-9cd29b57a9ee.md) · *ft*
+- [Wagner mastermind dies in crash alongside Yevgeny Prigozhin](6c425b88-507d-42eb-8a78-0a724338aff4.md) · *ft*
 - [US to start training Ukrainian pilots on F-16 fighter jets](5612181f-2b9d-4b43-99ce-ccced1f5d085.md) · *ft*
+- [It’s tough out there for Goldman Sachs](4dd3f490-cab6-41d0-92f4-e03caab99a3c.md) · *ft*
 - [It’s tough out there for Goldman Sachs](871e0158-7531-44ae-91e8-92c4f7ff5855.md) · *ft*
+- [Head of Mexico’s agency for finding missing people resigns](000c3541-2355-4025-af53-681333818b84.md) · *ft*
+- [FirstFT: Trump surrenders to authorities in Georgia](168acd83-1761-4850-a02c-03420f5d7927.md) · *ft*
+- [Correction: Asa Hutchinson](15307807-06c8-45d0-aba4-006540c96d12.md) · *ft*
 - [Letter: A race Washington and its allies cannot afford to lose](9b74b849-df20-4166-8ac0-0f729a97a106.md) · *ft*
+- [Letter: Montreal Carbon Pledge’s unintended consequences](5b1218d1-20bc-43ad-a355-c869a035d284.md) · *ft*
+- [Letter: To have and to hold](99d14c54-3cf4-4bea-bb74-01d6ec195dde.md) · *ft*
 - [UK consumer confidence starts to recover as cost of living crisis eases](f9de146e-97ae-4926-a835-f5b78d814bbb.md) · *ft*
 - [Letter: Canadians should heed Santayana’s history lesson](03714a8e-bf38-48ce-aa37-f2ebc092744f.md) · *ft*
+- [Letter: A plan for Crimea perhaps, but not for the Donbas](411b6833-b9ec-40eb-9b70-7af7a968bf25.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](0ccec216-dfe4-4b19-9443-eba07a778df0.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](11c2432e-5c6e-4a41-91d8-1e806d213ce2.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](17ec1cf4-1b64-4d40-8f14-60bd9cdf95d2.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](2cca27ea-ce2e-4552-8a5b-61a06eb8b40d.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](31d8fafd-bea1-4ffa-af64-754e90718dd5.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](374a1208-8a9d-46e8-a915-78b1524e1359.md) · *ft*
+- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](4f8cefa0-46a8-4545-b0e7-5bd901770815.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](6dfd9676-9f1f-4c81-8817-4a914af14eef.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](80bbdefa-fec4-44af-b3e9-7ee67376d4b2.md) · *ft*
+- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](8199956d-5013-4ed7-bc02-6aecf722e0b0.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](81cafac4-d4c9-4284-aced-9880e58a0224.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](8756a1d9-4fbd-4304-8c0c-220b7aed0a20.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](94886a57-51b0-4353-b2cb-5c45e3b57f9a.md) · *ft*
@@ -67,6 +104,7 @@
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](96d41c79-aef1-489b-af80-a96dcb90ee37.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](aa4fc4a5-7d50-4ed5-9a90-5e1f3c8084a9.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](d124d828-99d8-4a71-be98-6484b0c33ce4.md) · *ft*
+- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](dc82c204-6541-41b0-ab67-ad08329d1a74.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](e7963c70-dec1-4171-83fc-40d949b407e1.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](f7c12989-b624-40f0-b061-cef2c81a54b2.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](feea9250-ab19-47d8-abc3-e287ae642442.md) · *ft*

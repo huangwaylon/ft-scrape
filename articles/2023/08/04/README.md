@@ -1,11 +1,14 @@
 # 2023-08-04
 
-71 articles · [August 2023](../README.md)
+104 articles · [August 2023](../README.md)
 
 - [China crams for World Bank business survey](741542f0-080c-454d-a8a9-9af594acde28.md) · *ft*
+- [Letter: Graphene holds key to better carbon capture](6f6e808d-fe51-4038-8963-cd0497ca7f57.md) · *ft*
 - [Letter: Solar sites can support climate goals while protecting nature](18ca607c-2d8e-4f9e-b0a3-796c70a1ef56.md) · *ft*
 - [Bank of England continues interest rate rise campaign](0ae5d05a-dcc6-4efc-b414-1200482e2779.md) · *ft*
+- [Saudi-hosted conference seeks to build support for Ukrainian peace plan](a25dba2a-35b2-4985-b521-386cb5fd1f83.md) · *ft*
 - [Global X files for ETF that combines bitcoin futures and T-bills](e2ab0609-dc28-49d9-9ac1-40de8add036c.md) · *markets*
+- [What David Byrne wants from Imelda Marcos](affeea99-3b87-4049-b7ae-97098ba5cb10.md) · *ft*
 - [Ett Hem, Stockholm’s most sought-after hotel, just got even better](d06ec14e-d604-41a5-9941-f36483b00f02.md) · *ft*
 - [Hedge funds lose $6bn betting against cruise lines and hotels](4ed9e3ae-3608-47da-b56b-48ed82fbeddc.md) · *ft*
 - [Rhiannon Giddens: busting genres across the American songbook](34683d73-0cee-4ce7-8e24-3f5342952221.md) · *ft*
@@ -21,31 +24,46 @@
 - [Are US stocks bulls right to be so optimistic?](e017d85f-63b7-48ac-abe6-e67ec2f1e884.md) · *markets* (equities)
 - [Goldman Sachs: is there anybody out there?](f60c38ae-347c-4dfe-9a95-35c28f94ac56.md) · *markets*
 - [Savers sell investments to meet rising mortgage costs](3d4db560-82f8-4d2b-94c8-9ff1fd186470.md) · *markets*
+- [The inconvenient truth about productivity](6a31ebcc-4f13-485d-91cc-f25d0e589598.md) · *ft*
+- [Bank of England continues interest rate rise campaign](c166d88b-5c6a-4fb4-b463-3cbd5a45921d.md) · *ft*
 - [Diageo vs Diddy spat exposes risks of celebrity deals](744971bc-ca32-4222-afc3-c2fbe560c2bc.md) · *ft*
 - [UK estate agents build up lettings as homes sales boom ends](58bf249d-8829-4d96-94be-9c8747add2a2.md) · *ft*
 - [US jobs growth slowed more than forecast in July](fcd23319-b801-4889-93a5-15ab77d24435.md) · *ft*
 - [David Byrne on Talking Heads and ‘Here Lies Love’](b568ea3d-1b60-4332-b6d9-bc82fb6a8208.md) · *ft*
+- [Chinese deal activity in US slumps to lowest level in 17 years](42db9ff5-1589-416e-8337-601772af44c4.md) · *ft*
 - [David Byrne on Talking Heads and ‘Here Lies Love’](03122b64-bdee-4af9-8198-cccf7e2a6897.md) · *ft*
 - [FTAV’s further reading](cd91fc1d-ea97-45a8-8d21-7008a3b75160.md) · *alphaville*
 - [Amazon vs Apple](851b8692-3e38-4b6c-830b-dc8ac9d2cb98.md) · *unhedged* (markets, equities, technology)
 - [Australian regulator blocks ANZ bank’s $3.2bn Suncorp takeover](0b2d2e88-148b-4c06-9629-f9cb1efa3860.md) · *ft*
+- [Looking for trouble in Treasuries](9fe06e81-826c-4f75-b1da-05cdca77d6e1.md) · *alphaville* (markets)
+- [WPP cuts revenue forecast as US tech spending slows](53bf079b-1a91-455b-9e46-6ecc7e7c3ed1.md) · *technology*
 - [US stocks fall after weaker than expected jobs data and Apple earnings](7ed83e02-a9f8-4f29-8396-bfccf6545164.md) · *markets* (equities)
 - [Maersk forecasts long and deep contraction in global trade](2e47fcb8-0260-46de-a49d-a2fbe06666c9.md) · *ft*
+- [Li Galli: ‘The most magical place in the Mediterranean’](bae7b4a1-36dd-47d5-88de-b88b8c2f12f8.md) · *ft*
+- [Arnold Schwarzenegger: ‘I’m not the sort of person who looks back’](cd4e5054-9e0a-4993-a73c-cc10aec554ef.md) · *ft*
 - [Climate targets lie in the dust unless construction can tap young talent](1e66d2c0-d8b5-491c-9806-a2613876a1f3.md) · *ft*
+- [Ukraine attacks Russian naval vessel in first threat to oil infrastructure](fbd3c163-6e7b-40ab-a693-dba500c82d9e.md) · *markets* (technology)
 - [Graduation days are all about the parents, stupid](2d311463-af70-4b27-8504-720a124e3731.md) · *ft*
 - [Rock/reggae outfit Skindred sound like they’re having a blast on Smile — album review](31153380-aae5-4d03-824d-7fa96dd1cd40.md) · *ft*
+- [Tyla Yaweh searches for a summer hit with Heart Full of Rage 2 — album review](60b20b42-4ed8-4028-b8da-efb96cdca29a.md) · *ft*
 - [Reinventing Utopia: self-created communities for the digital age](def2b5cb-d0e1-4005-96c5-d8fe0d1613b8.md) · *technology*
 - [More is more with cluttercore decor](68d56744-32bb-437a-b256-d06975e02797.md) · *ft*
+- [FT Weekend Quiz: August Wilhelmj, world’s oldest currency and Noël Coward](7bb74a44-9d87-4623-bb61-b97d1e7b970a.md) · *ft*
 - [FT Weekend Quiz solutions](c90f49e5-746b-45f7-b3be-f25184347cd4.md) · *ft*
+- [The evolution of original sin](ae4db21e-d2a0-458f-a096-96b5d2d19af0.md) · *alphaville* (markets)
 - [Hong Kong: cheaper homes show city is Central no more](aa1efccd-56f5-491f-afc1-28e5190aed04.md) · *lex*
+- [Big Plastic’s pivot to offsets](5a78ce66-6fa6-4e1b-8d41-031fd8785f82.md) · *gillian-tett*
 - [Two ITV shows ask the same question: what happened to Melissa Caddick?](d81f3711-e85f-41cc-ac88-d38ccc664b39.md) · *ft*
 - [Writer Joyce Carol Oates: ‘So much of life is accidental’](f8854bba-6c82-405f-8d7f-8d22dd9c20f9.md) · *ft*
+- [Housebuilders: rate rises hit profits like a ton of bricks](57da3d83-7b12-4587-a6f0-efad8b41ce00.md) · *ft*
 - [In praise of the boring chief executive](03519587-fddb-43f7-855a-122c34435f5b.md) · *technology*
 - [Coinbase chief says US exit ‘not in the realm of possibility’](e9728b47-dab4-4f82-8fd5-2e883a983b99.md) · *markets*
 - [FT Weekend Magazine Crossword Number 651](02aae711-6087-4f88-8e3e-59e6b73c4408.md) · *ft*
 - [Stakes are high as Ukraine’s offensive starts to secure a military advantage](8e831ab5-c99f-4b59-9b9b-125697f86cf4.md) · *technology*
+- [Apple: follow the R&D money to where devices giant is headed](d1684049-b90c-4c8a-a222-5ff40a0bea20.md) · *lex* (technology)
 - [UK housebuilding activity falls sharply in July](3cda12bf-2123-43fb-8860-31516d355a4c.md) · *ft*
 - [Icahn Enterprises halves dividend after short seller attack](10ea4a4b-a635-4351-9ee3-ff2bc6acb515.md) · *ft*
+- [Should Biden pardon Trump?](bf164b1e-3d75-4b92-a010-b49924c7464d.md) · *ft*
 - [How to manage the green backlash](043c65bc-3462-4991-a72e-21337fa4dbec.md) · *ft-view*
 - [Creative industries warn IP rights under threat by hunt for ‘Brexit dividends’](01136721-8dc7-41dc-b6e1-e6abf1d898ed.md) · *ft*
 - [India’s Supreme Court suspends conviction against Rahul Gandhi](9b491acd-e346-4e00-b790-c387707a0073.md) · *ft*
@@ -54,22 +72,37 @@
 - [Niger capital gripped by uncertainty as invasion deadline draws closer](b6e6bdf8-a370-4fc6-9193-7a4de30afcc2.md) · *ft*
 - [The Donald Trump show: will the chaos help or hinder?](3e0bfaf4-1226-4c9e-ada9-cf4a7c40df1f.md) · *ft*
 - [UK law firms threaten to halt work on asylum cases without higher pay offer](c903e5fb-1800-4578-ba57-c52969308294.md) · *ft*
+- [US and China to open communication lines after diplomatic push bears fruit](524fdff1-a3f1-406f-9bcf-f3af606df52e.md) · *ft*
 - [A walk on Wildside, a gardener’s heaven in Devon](a7ea9c02-ba2f-4779-8dbf-597b15e4ae4d.md) · *ft*
 - [The ‘Dukes of Hazzard’ landing](0547ad7e-f4cf-4aa4-8a91-bb6edbcb5ac6.md) · *alphaville*
+- [Interest rate rises are ‘working’, says Bank of England economist](48d0be76-0a59-4d21-b80d-f98b21b7e146.md) · *ft*
+- [Investors’ Chronicle: Keller Group, Travis Perkins, HSBC](3bac10f3-0c45-4cd8-b9e0-0b77a273f073.md) · *ft*
 - [The fight for the right to repair](c6d49f42-23ec-4711-aefc-fbdcb2f77d85.md) · *technology*
 - [Directors’ Deals: Qinetiq chief secures £1mn from share sale](1ad55abd-4afb-4608-ac2e-b8bca6ac5963.md) · *markets* (equities)
+- [KKR/Simon & Schuster: buyout group can build book value affordably](89aaa3ff-b62d-45a0-b4c5-14867f188af8.md) · *lex*
 - [British Airways and union agree 13% pay rise for 24,000 staff](05ad4936-16ed-4c3f-a6fc-a3d1af7dec6d.md) · *ft*
+- [Russian opposition leader Alexei Navalny jailed for further 19 years](4eb4d0eb-94b6-4212-9964-c87410be573a.md) · *ft*
+- [A slowdown in US jobs growth suggests success for Fed policy](ada5e725-1138-43e8-b8cc-7e9ee3154e0e.md) · *ft*
+- [Saudi football scores with €430mn summer spending spree](a7d278e3-6f4d-4e3c-8418-dba8c2ea6b2d.md) · *ft*
+- [Colombia’s leftist government rattled by campaign finance probe](99b315e2-676e-48f8-88b4-c7c43c3fa721.md) · *ft*
 - [Lenders cut mortgage rates despite latest BoE rate rise](7a53151e-92db-4468-b572-e13c71e7cf3e.md) · *ft*
 - [Five factors that signal headwinds for long-term investors](ca319114-986c-4f62-8f24-cb74969209e4.md) · *markets*
 - [‘A soft landing is still a landing’: stock pullback clouds market optimism](7de2427f-8890-49f5-94b1-0287fc31d549.md) · *markets* (equities)
 - [UK charity lender amasses steep paper losses on bond portfolio](28309e06-1d6a-4db8-afc6-03fcdc5de79f.md) · *ft*
 - [Chinese-owned battery group involved in Tata UK gigafactory](ce2bb0fb-a84d-4ff2-b29f-75538be45a3b.md) · *ft*
 - [Google to face trial in US search monopoly case next month](80ff4425-76f8-49b3-bac9-76d7cc2d4c2b.md) · *technology*
+- [Letter: Bank accounts are as vital for life as water and gas](cb7f4590-e4b1-4149-b4ba-954e5932fd99.md) · *ft*
 - [Letter: Technological tools will enable energy transition](9df5999c-690b-4894-8568-025476f747e6.md) · *ft*
+- [Letter: Farage may lead financial crusade for Muslims too](c99b2464-c1d0-42d2-a5fb-15895f36ba1e.md) · *ft*
+- [Letter: Sustainable alternative to GDP is urgently needed](78c17a87-3614-4619-843a-66b7e2f26c84.md) · *ft*
 - [Letter: Watching the birth of a star on stage was thrilling](86e973bb-44d7-4f98-93fe-a38f02f0e60f.md) · *ft*
+- [Letter: US public education fails poor children of all races](3ce85162-dd29-4384-bb55-aaf67d1b669e.md) · *gillian-tett*
 - [Letter: O’Connor’s death reminds us of clerical abuse issue](b8bc705e-23cf-4ee1-a49d-4f3234467599.md) · *ft*
 - [Letter: Even Barbie needs an effective brand strategy](f535ff5b-1512-4310-9f2c-22bebb5e1c0b.md) · *ft*
 - [Letter: New-builds can compete with retrofit homes in carbon stakes](3819070f-26f7-4381-9814-af97acc89ac6.md) · *ft*
+- [Chelsea owners hold talks with Ares over raising funds](769dcf89-8702-4e1c-8c76-8b2668ff85d5.md) · *ft*
 - [How Burgundy explains life](bcc9aeb9-edba-4c99-acbc-aafa8b04115f.md) · *ft*
 - [We’re all part of life’s great orchestra](67f3be04-89f1-4188-ab66-ba661fe616fb.md) · *ft*
 - [FT Crossword: Polymath number 1,242](29c4745f-df6d-4a3c-bd06-018feb7b75a5.md) · *ft*
+- [FT Crossword: Number 17,487](524c567d-2e31-4e3d-b5e2-ca94b027f151.md) · *ft*
+- [‘Absentee MP’ Nadine Dorries faces move to force her out](5e1438cf-4623-4045-af7c-a47b28b3790d.md) · *ft*

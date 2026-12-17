@@ -1,6 +1,6 @@
 # 2023-05-19
 
-145 articles · [May 2023](../README.md)
+146 articles · [May 2023](../README.md)
 
 - [Letter: It’s well to recall why US set up deposit insurance](b21e4c04-fd6d-48d9-bf40-96a99399a342.md) · *ft*
 - [Letter: Ofgem’s mission is mutually reinforcing](c37f9246-0db5-4b23-850c-2420d6547c45.md) · *ft*
@@ -100,6 +100,7 @@
 - [This year’s Venice Architecture Biennale is brave, baffling, stimulating and essential](07014793-4753-40c5-8369-29db16295d75.md) · *ft*
 - [Germany’s Dax stock market powers to record high](83a5bc5d-9478-4d59-87eb-2a7c10ec52fa.md) · *markets* (equities)
 - [MBA 101: Your guide to getting into business school](8705c13d-438a-4097-8caa-478aae8cc218.md) · *ft*
+- [Trade Secrets: understanding globalisation](afd22163-6e03-407c-a3b2-6e48693185ec.md) · *ft*
 - [The Lex Newsletter: uncanny reality in start-up land](906d015c-8499-4944-8926-ebbd8192dec8.md) · *lex*
 - [Chelsea Flower Show preview: dinners, deals and delphiniums](fb465c6d-b893-4b6f-b076-658cedc73c08.md) · *ft*
 - [Indian market regulator has ‘hit a wall’ in Adani probe](5f9e844a-771f-4c65-beb2-ed2964bee6c9.md) · *ft*

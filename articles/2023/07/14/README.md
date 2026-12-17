@@ -1,6 +1,6 @@
 # 2023-07-14
 
-144 articles · [July 2023](../README.md)
+147 articles · [July 2023](../README.md)
 
 - [Letter: Pleas for pay restraint don’t add up for bosses](ce897fab-de0e-4946-80e9-01a909064bfd.md) · *ft*
 - [Letter: EU’s claim energy treaty favours fossil fuels needs a reality check](2ebd6173-ee85-464a-af12-cd6fe610fefa.md) · *ft*
@@ -57,6 +57,7 @@
 - [What does your beach towel say about you?](0ae2fa64-59d3-42f0-b3d7-f4b6087d8b35.md) · *ft*
 - [What to bring on a summer city break](8478d1d5-d6b1-4ef5-af53-cc6f2cd56e8d.md) · *ft*
 - [The cuts from 2010 are no longer politically viable](300c73b7-d7ab-400a-95e0-79787822dc77.md) · *ft*
+- [How to pack to hike the Spanish coast](21d6188f-9fc6-42e2-861c-76dbc0ac982a.md) · *ft*
 - [Mitsubishi suspends China production as car sales plunge](a4d5c3de-0b0e-42b5-b30f-c53d719af81e.md) · *ft*
 - [Burberry revenue growth weighed down by falling Americas sales](bf875477-ce3d-4a1c-b02e-96b3d3ead299.md) · *ft*
 - [The genius of Joseph Heller’s Catch-22](3c12974f-7fcc-464d-8aa6-f911b3cf5ad7.md) · *ft*
@@ -122,6 +123,7 @@
 - [AI worries spread from UN and OECD to Hollywood](ff29c447-4f9b-4a6b-b009-c224d0eee139.md) · *ft*
 - [William Hill owner warns of UK licence risk from new shareholder](00cebcde-71aa-4635-8ca7-b83b22608c4c.md) · *ft*
 - [UK regulators open door to quick Microsoft-Activision deal](613c6f84-2b04-43ea-8208-219f1a914632.md) · *technology*
+- [Emirates Gold suspended from UAE and UK bullion markets](065f07bc-586a-4ea9-81d6-8f0ab1228f11.md) · *markets*
 - [The BBC’s never-ending crisis](34c31089-2267-42b6-a88b-ec93f6842d00.md) · *ft*
 - [Admit it, markets are in a sweet spot](3a4a274d-3b4e-4241-931e-f78a4fc63e9f.md) · *markets*
 - [Ons Jabeur, the Tunisian tennis star seeking Wimbledon glory](d2461d63-17cd-4c07-a0ac-2e80980e4c7e.md) · *ft*
@@ -135,6 +137,7 @@
 - [Letter: Children’s speech struggle is potential catastrophe](956de136-ebd3-4b91-822e-82ba79df9ae2.md) · *ft*
 - [Letter: Oracy’s role has greater benefits than talking well](a2118dce-6219-4e32-a8a3-8ef824278ab7.md) · *ft*
 - [Letter: Time for a break from remote destinations?](19804c5d-7df7-467e-88d8-61b1c589c105.md) · *ft*
+- [Letter: Knowledge may be power but energy definitely isn’t](0331e301-d986-423b-9683-1565b2b602e3.md) · *ft*
 - [Letter: How the wording of oral questions speaks volumes](171d13c2-b401-4df1-aca6-deaffc9246cc.md) · *ft*
 - [Letter: Wealthy flyers can pick up the bill for their emissions](8f557668-5340-4c21-8307-84c76bddc8cc.md) · *ft*
 - [Letter: Pollution from airlines begins on the road](70793ed4-14ee-45ae-a33d-ab29d170471c.md) · *ft*

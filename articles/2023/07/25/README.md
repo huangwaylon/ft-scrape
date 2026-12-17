@@ -1,6 +1,6 @@
 # 2023-07-25
 
-144 articles · [July 2023](../README.md)
+159 articles · [July 2023](../README.md)
 
 - [Disappearance of Xi favourite Qin Gang adds to confusion on Chinese diplomacy](c1163579-643f-4eb3-a01e-3268ef316b40.md) · *ft*
 - [‘Dangerous’ UK politics has deterred government from tackling climate change](2492207f-c305-4087-bdbe-8866358cd9f2.md) · *ft*
@@ -23,6 +23,7 @@
 - [Visual feasts: five of London’s best gallery restaurants](414bf12e-f0a3-447d-9e96-91eece06ec16.md) · *ft*
 - [Novartis boss warns US drug pricing reform poses risk to public health](46584130-85df-4e63-b197-3ea26bab6809.md) · *ft*
 - [Sam Altman’s vision for AI puts him on collision course with regulators](1d1cb2b3-391c-4dc8-ba5b-fedd379b7fb0.md) · *markets* (technology)
+- [Globalisation is not to blame for Britain’s insecurity problem](ba1991a6-bfc7-4bd6-af06-f670ca5742fc.md) · *ft*
 - [Nazi-era bombs on Baltic seabed threaten wind farms, says EU official](1769ac48-6344-4eb6-884f-dee7096ef2e5.md) · *ft*
 - [Henry VIII at Bard SummerScape — an engrossing new production of Saint-Saëns’ operatic rarity](a86f7afd-e8d5-43f8-9c0b-6b2fde3da515.md) · *ft*
 - [Economists counter market bets of soft landing](eb29c338-a2e4-4d7d-a0e9-21d9209261c2.md) · *ft*
@@ -34,9 +35,12 @@
 - [S&P 500 hits highest level in more than a year ahead of Federal Reserve meeting](3798901f-e821-407e-9710-d89e473b0d2b.md) · *markets* (equities)
 - [Peak social media: Building better platforms](02a1c5c8-bb67-429b-a131-21276a0a6e21.md) · *ft*
 - [Investment masterclass: WTF are ETFs?](11e9395e-e998-46eb-bd48-6ff5c4d7482b.md) · *ft*
+- [Poland demands import ban on Ukrainian strawberries](9b1b9424-ddd9-41d8-a4b9-032ff45f56e2.md) · *ft*
+- [Two tests for private credit](f68b5b9a-9d52-4ce9-8c53-43310571b4c2.md) · *unhedged* (markets)
 - [FTAV’s further reading](44fc0411-f5c7-432c-9390-665ff5957d70.md) · *alphaville*
 - [Mirror and Express publisher blames digital revenue drop on Facebook move](077e64c5-ed2c-47a4-9dff-2d2a48d6c90d.md) · *technology*
 - [European and North American heatwaves ‘virtually impossible’ without climate change](6d8e01c7-2705-498c-86f4-520badb23b6e.md) · *ft*
+- [Unilever says inflation has peaked as sales growth accelerates](a850f263-5bc6-4d37-9846-746eb5666f5c.md) · *ft*
 - [Virgin Media O2 to axe 2,000 jobs in UK](9146b851-5602-49a5-a905-838321e59e7c.md) · *ft*
 - [Drawing battle lines with Labour over green policies is risky strategy](c1493fc1-2f63-4c38-b821-a06583cdb8d5.md) · *ft*
 - [High Caucasus by Tom Parfitt — Russia’s haunted hinterland](3d4c7897-0c79-4555-9649-de5c0bca6201.md) · *ft*
@@ -48,6 +52,7 @@
 - [China replaces missing foreign minister Qin Gang](d62638a8-1bf6-47f8-9b41-9af25d70220b.md) · *ft*
 - [UN inspectors find mines at Russian-occupied nuclear plant in Ukraine](23ff34e9-18e0-4f3a-98a2-efeaf7bee9d4.md) · *ft*
 - [Dozens die in Algerian wildfires as temperatures soar towards 50C](40ff9f55-cf18-4440-a8d2-002e0bd8ff98.md) · *ft*
+- [ECB under pressure to signal end of interest rate rises after fall in loan demand](8b5d4b4b-a940-4dbd-87e3-d6f12b88aba0.md) · *ft*
 - [Spotify hit by cost of unwinding aggressive podcast push](4236943a-f5b5-41b8-84bc-03d2d6e00352.md) · *technology*
 - [IMF upgrades forecasts but warns global economy ‘not out of the woods’](9daaadfe-9b03-4f10-8b4d-47d165b3d84d.md) · *ft*
 - [Jonathan Dove’s Itch at Opera Holland Park is a rollicking story — review](0abca41f-aad0-43b4-a581-a423a51571b3.md) · *ft*
@@ -59,6 +64,7 @@
 - [Monsanto: Anderson must uproot Bayer’s perennial problem](61a3b59d-4cd3-42d6-856e-4b133b9455c5.md) · *lex*
 - [3x Tesla ETP fails to deliver promised returns in June](d96911e1-c7d5-4261-8ef9-a5614f117110.md) · *markets* (equities)
 - [Global warming threatens collapse of Atlantic currents this century, new study finds](41efe7f2-5bd5-48fc-96e8-7275f08180fd.md) · *ft*
+- [Modi’s India is moving in an illiberal direction](bf591089-6e9d-4cf9-ac80-8c63e3b12f42.md) · *martin-wolf*
 - [Gilts: linkers are stinkers for the cash-strapped UK](d1bd7536-04cb-4108-b978-56cd58f65e37.md) · *markets* (lex)
 - [England over-50s retain European title, but US are favourites for world crown](fbe70115-2edd-4713-a13e-62fe657f7a8b.md) · *ft*
 - [EssilorLuxottica to move into hearing aids after buying Israeli start-up](423cf1d4-eab4-45ff-91b8-aa0b8001d768.md) · *ft*
@@ -103,18 +109,26 @@
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](4c37c203-1c75-417f-878f-9d47cf1818d0.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](53e69ad4-23ba-4a4e-82ef-df05a6904af4.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](57a6a74f-5be2-48f7-bb23-d870d02a1e47.md) · *ft*
+- [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](58aa743f-2527-4517-9501-fad4e64a1543.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](5cad620a-2f9e-48cb-89a4-0365c8b1d878.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](5e830ecd-490a-4a44-9caa-59b48219a69f.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](5ebb57bc-098b-427c-8d93-f2040782bade.md) · *ft*
+- [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](62b98be5-9fa9-4651-aa7f-7fffe8ad6551.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](64a1b7cc-25fb-4435-a47d-3afd349a8286.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](66da3ede-1641-433a-8ee2-6d477795eaaa.md) · *ft*
+- [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](6f5dc5ee-3db7-4128-9225-df05f18ec1a6.md) · *ft*
+- [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](79c141cc-7825-421d-87f5-09830aa77701.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](7bcb9a71-b22d-4990-9d9d-94fc636393aa.md) · *ft*
+- [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](7bce6781-bc2f-42d6-9b25-178b2767a98e.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](7f3ae605-bb72-4989-8854-0a80cd1ed188.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](80ecd53c-45e0-4bf2-bf49-2cae2811d1d3.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](85892dc8-d525-4686-9aa2-8d34255e8217.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](89357c70-bc93-40f9-bbd0-d24b0ef4e008.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](894e4acf-7a0d-4e26-b5f1-58819739fcef.md) · *ft*
+- [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](94e6ba62-7709-42ea-a276-9a7c4a5ae5b2.md) · *ft*
+- [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](9837d7fd-53b7-4277-9fa6-2d0da4a4f52c.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](a97a6d14-9e20-4742-bf74-d22d35cb2a79.md) · *ft*
+- [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](aa5bf2b8-2221-4adc-9155-4f76d4bc9e2f.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](aca90b4c-58f5-4c7a-acd7-dc33b29458b1.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](aea52981-098e-4ff1-b1b2-297476b50659.md) · *ft*
 - [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](b6b7f52b-a2d2-42d0-81af-fb346cf0ff69.md) · *ft*
@@ -138,6 +152,7 @@
 - [Best of: Imposter syndrome: turning self-doubt into a positive](68fff872-e086-493b-ac7f-c229239baad9.md) · *ft*
 - [UK billionaire Joe Lewis appears in US court on insider trading charges](7da5d7e5-2c4d-4619-9c81-294d9a634ac4.md) · *markets*
 - [FT Crossword: Number 17,478](5ed72362-946a-4c2e-835b-99bf6103dc4b.md) · *ft*
+- [Failures by UK tax agency leave £1.7bn dormant in Child Trust Funds, say MPs](900ab2b3-e1cd-4db9-8544-a1690bb495ee.md) · *ft*
 - [Scrutiny of UK tax relief system is ‘inadequate’, say MPs](f88e0921-7585-4351-bed7-8bf9e34c6eab.md) · *ft*
 - [UK government taken to task for ‘underplaying’ Wagner’s activities](1a9572ac-5f25-4b29-937a-e5600e4bb147.md) · *ft*
 - [Ron DeSantis sacks staffer who shared video with Nazi symbol](3e77da15-dcb0-4f22-b72a-ae394480f1bf.md) · *ft*

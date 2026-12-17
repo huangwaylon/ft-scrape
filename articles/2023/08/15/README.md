@@ -1,6 +1,6 @@
 # 2023-08-15
 
-81 articles · [August 2023](../README.md)
+100 articles · [August 2023](../README.md)
 
 - [Traders are not pricing in a policy of benign neglect on US inflation](ac8300ce-9456-44c9-a763-42dd65df0e0a.md) · *ft*
 - [Donald Trump and 18 others charged in 2020 Georgia election interference case](7fa26c57-db05-4875-b676-2fc404cff3de.md) · *ft*
@@ -15,8 +15,11 @@
 - [Europe’s airlines clash with Italian premier over planned fare cap](198b898a-f50f-4fb1-8e94-aa278a3fa4a1.md) · *ft*
 - [Great American road trip hits speed bump in shortage of EV chargers](8a8284f2-46c7-48cd-92a4-8509ed10a060.md) · *ft*
 - [Surge in ETF closures and fall in launches hits European market](c3e35e6d-9c2f-4c31-a052-9b22c82f8775.md) · *markets*
+- [‘People feel let down by Russia’: disputed Caucasus enclave choked by blockade](d5488713-bd05-4895-abc3-e936a42664ba.md) · *ft*
+- [How the lives — and sexual freedoms — of Genghis Khan’s Mongolians helped shape a civilisation](8fd040d0-2cf0-4ca2-bdca-8c93795928a4.md) · *gillian-tett*
 - [Which vitamin C beauty products are best?](6103c2f5-22b9-4299-97e5-37796289deb9.md) · *ft*
 - [Court date completes suspended Nigerian bank chief’s fall from grace](dd3b9b4d-e76c-4152-973e-61d728414fff.md) · *markets*
+- [China is becoming more trouble than it’s worth for US investment banks](d9d1a06f-ce4e-4853-a426-71d9d5b1171f.md) · *ft*
 - [Has Binance blown its chance to rule the crypto markets?](34863476-19d6-4317-a075-46d35cfb4444.md) · *markets*
 - [This English village shows how a pylon backlash threatens the green energy shift](f216dcfb-6e95-4e01-ab89-b5f6f331c8d2.md) · *ft*
 - [Brics creator slams ‘ridiculous’ idea for common currency](d8347bd0-cc4f-4c3b-9225-0ccd272330a6.md) · *markets*
@@ -30,10 +33,13 @@
 - [Departing L&G chief urges UK to ‘reverse’ trend of underinvestment](a80c1f4f-9328-461d-852e-f36acf547b7d.md) · *ft*
 - [US Treasury yields hit highest level this year after strong retail sales data](a2d5463a-f140-4e13-bfe2-3607dd2149c4.md) · *markets* (equities)
 - [Russia raises interest rates to halt collapse in rouble](641585f7-38fc-4d58-88aa-4b34a51e20af.md) · *markets*
+- [Gabon finalises first debt-for-nature swap in Africa](23c1c1ce-59ef-4fee-8b86-fed2c3e5f3b1.md) · *markets*
 - [Not all asset managers can handle the responsibility of direct lending](36f88b9e-0022-4b50-8ba5-3dea0b44adb9.md) · *markets*
 - [Germany’s foreign minister cancels Australia trip after plane ‘debacle’](81c3f7a3-ca5c-4ff6-85c0-b1dc6b68ace4.md) · *ft*
+- [How the Bank of England can start to solve its prediction puzzle](7d5f5347-8f06-49cb-bd3b-599dc97618a7.md) · *alphaville*
 - [Why industrial gas demand has failed to recover](047e6a9a-56c9-4360-9d1e-7de2f6651657.md) · *markets*
 - [The time for instituting a new global corruption court is now](d37b8de0-20c8-4d43-b2bf-7d91627b6ec9.md) · *ft*
+- [PayPal: M&A plans will be hampered by weak share price](a34b125c-c043-4430-9772-a9981bff3c2f.md) · *markets* (lex, technology)
 - [A Botswana safari by bike](255bad92-62ac-40aa-ac2d-11c983158777.md) · *ft*
 - [How to get industrial policy right — and wrong](cf959d07-33d6-48ca-8882-a649f3c3f5dc.md) · *ft*
 - [Carlsberg raises forecast on ‘solid’ performance](20212fe1-2e6b-4088-8e70-4f98a5662d54.md) · *ft*
@@ -54,9 +60,12 @@
 - [UK lenders bet on inflation falling with mortgage rate cuts](2fb780cc-e0af-46a6-9eee-3e0d6635895f.md) · *ft*
 - [Northern Ireland terror anniversary overshadowed by fear over police data leak](87e4c7de-c0c7-48b4-8605-307cbf065b5b.md) · *ft*
 - [UK to fall behind in growth of low-carbon power output, study finds](4a6cb931-efd9-4f05-a301-93419ca5a966.md) · *ft*
+- [US housebuilders/Home Depot: property paralysis creates haves and have nots](ff922c7c-ca98-4fa8-bab8-3aa3efa46617.md) · *lex*
 - [TPG approaches EY about buying stake in consulting arm](b12f8d4f-0cd6-4745-88dc-3a7c99a05a71.md) · *markets*
 - [Joe Biden to visit Hawaii amid criticism of wildfire response](0a5cbda6-e13b-452b-9ca1-ed58758d6cc4.md) · *ft*
 - [Apollo calls off Yellow bankruptcy manoeuvres with $500mn loan sale](447083ab-cb10-492f-975f-d45f6740943c.md) · *markets*
+- [Money Clinic introduces Unhedged: China slows down](5c27f398-4c08-44e0-8a25-3b6ec05618fa.md) · *ft*
+- [China slows down](aae60ca1-bd79-4d57-83c8-cc21f304356c.md) · *ft*
 - [British army’s £3.2bn battlefield radio ‘next procurement disaster’, MPs warn](e2b9443f-7ef9-46ee-bdb7-2abc092a5907.md) · *technology*
 - [China slows down](7d4c5505-1525-42b6-a7d2-061a85d6712a.md) · *ft*
 - [Why diversity strategies fail – and how to fix them](966fe2ee-31d5-400b-956d-108766ba86c2.md) · *ft*
@@ -70,12 +79,22 @@
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](50c2136c-0070-4b23-8ee4-e3ddb025c077.md) · *ft*
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](5638c0ca-c50d-4e1b-852f-b7753a569d2b.md) · *ft*
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](5737ff9d-dd75-4fa2-b153-60f542d92208.md) · *ft*
+- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](5968b1ae-724d-406e-99ce-d6aafebaea7e.md) · *ft*
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](5ffcc623-580f-47b9-a82d-61b402015bc5.md) · *ft*
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](7171309c-b318-4a9b-98b7-6844c6093062.md) · *ft*
+- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](7831541a-188a-4abb-87d9-78acdbcb7289.md) · *ft*
+- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](b04de8e8-7f9a-4733-a981-35741d10353b.md) · *ft*
+- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](b0a9c9f1-3209-4e77-8217-da1bb65127ec.md) · *ft*
+- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](cdc8e5d8-046b-4aa8-9585-4072a7fe8099.md) · *ft*
+- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](d0fe4251-a006-4940-b714-474ff370bbfc.md) · *ft*
+- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](db2f9c5e-be5a-4dcf-b378-ffc76c5734c4.md) · *ft*
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](db67969c-32f6-4542-bc52-0276dad15043.md) · *ft*
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](de8c9ada-332c-488c-9803-19563f55d4af.md) · *ft*
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](e384e63d-5751-487c-a78e-287969f2cb5d.md) · *ft*
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](e85494c1-1cd1-47e2-8d95-a1312368efd2.md) · *ft*
+- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](f3fd8e3b-72b8-4330-be40-91f1403db181.md) · *ft*
+- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](fa8a7847-9e94-492f-9b3c-960aa686ecdc.md) · *ft*
+- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](fd18d965-576f-4e19-9e13-caebf93ef5ac.md) · *ft*
 - [FT Crossword: Number 17,496](3b48d5ab-51c0-415b-8d63-bdadb315ab0d.md) · *ft*
 - [Letter: Column articulates what we all experience every day](f02c6ed1-3677-476d-ab28-09a95ad64c2b.md) · *ft*
 - [Letter: Putin’s approach is more like Hitler than de Gaulle](a6b4d504-8d31-4e4e-a8ba-98d533888bbb.md) · *ft*
