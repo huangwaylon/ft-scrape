@@ -1,23 +1,32 @@
 # 2023-06-07
 
-28 articles · [June 2023](../README.md)
+37 articles · [June 2023](../README.md)
 
+- [Letter: Fed should look at profit margins as inflation source](7c287c77-4794-4f52-916b-c9fb570d98fb.md) · *ft*
 - [Letter: How public sector schemes can invest in start-ups](f50cc24c-63fe-4604-af95-d26dd608831e.md) · *ft*
 - [Letter: Pension Protection Fund must be left to do its job](25014c0e-65f1-481c-a74b-83f02e3f4f65.md) · *ft*
 - [Artist Larry Achiampong: ‘Video games are just like a piece of literature’](bf6bd6e8-6b0f-43cc-80ca-5276becf730d.md) · *ft*
+- [Don’t let America’s ‘war on woke’ kill off climate collaboration](0b809918-b489-4ed5-8224-0ccdbb674296.md) · *markets*
 - [Turkey needs a significant adjustment in the lira](3d85c99a-080b-463f-9abc-4a1310433590.md) · *markets*
 - [Sequoia Capital to spin off its China business](0114aabb-5da3-4e56-bffd-8fea34d602a3.md) · *ft*
 - [Libor’s long goodbye](5b203cdf-e798-4856-949a-d78c13688e49.md) · *ft*
 - [Europeans view EU more positively than their home countries](88eb0aa3-5e1c-467e-a591-9e0f89e85d1d.md) · *ft*
 - [UK house prices record first annual fall since December 2012](5d2b9983-2f4c-4a1b-a781-5ca3ceed06f1.md) · *ft*
 - [How many banks does it take to float an ash maker?](1bea38c0-3b1a-441b-8631-f186a54f5674.md) · *alphaville* (markets)
+- [Sleeping on Islands — Andrew Motion reflects on a life in poetry](7c4b633e-8ed5-4795-ba36-b746c4713b07.md) · *ft*
 - [Slutty Vegan’s secret sauce brings fresh spin to plant-based burgers](af29250f-4eae-46a7-9b1e-197fb488edad.md) · *markets* (gillian-tett)
+- [The paranoid style in American politics](2c0d5ce2-c8bc-42a5-829b-f6a15162bb21.md) · *ft*
 - [Zara owner Inditex boosted by strong sales of summer clothes](77b1b9b8-00d9-4922-b627-678a174569de.md) · *ft*
 - [Chris Licht out as CNN chief after series of stumbles](553f92d1-0fe8-4678-965a-02c89f43185c.md) · *ft*
 - [Harbour/Talos: oil explorer should prospect for new mooring](97489d81-d108-4d58-bbe2-1feb162f41b9.md) · *markets* (lex)
+- [Roger Waters in fightback mode at London’s O2 Arena — review](140cc3d7-0a3e-4bba-9c72-38fb498f58e2.md) · *ft*
+- [Qataris make final bid in battle for Manchester United](473249df-2c14-4311-ae09-d815b311e867.md) · *ft*
+- [Five gadgets for the connected home](6fd3c9b5-1107-4dc7-8d91-7ccb02ffeffe.md) · *technology*
 - [Get rid of the managers](4677cb9d-5ae8-4264-afdc-69f25529e521.md) · *ft*
 - [Hot property: five homes for sale in Liguria, Italy](5fa4e8e8-a168-4c32-9ae7-89d628fad505.md) · *ft*
+- [Scotland delays recycling scheme to late 2025 after London spat](82c33dc7-1bf5-493b-af07-3e1de75fb308.md) · *ft*
 - [Dam disaster complicates Ukraine’s counteroffensive](3921ff58-9d38-42a4-9ad9-5540ba5b5450.md) · *ft-view*
+- [Banks/US Treasuries: banks still fighting money market funds for supremacy](1ad7cd05-2c12-41af-b5d7-52e4aa6d2bf7.md) · *markets* (lex)
 - [Ivan Menezes, businessman, 1959-2023](fc97656b-22a4-4c4d-9174-cc42fe814852.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](09afdd35-73a4-4ec8-b6fb-8b9c401ef959.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](59a2fa10-f472-4b7c-a1a2-7376f4a22911.md) · *ft*

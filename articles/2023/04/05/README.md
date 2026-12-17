@@ -1,6 +1,6 @@
 # 2023-04-05
 
-169 articles · [April 2023](../README.md)
+170 articles · [April 2023](../README.md)
 
 - [Letter: Looking at wrong culprit for financial market woes](d7e51b36-956f-4a80-9f43-cf017418aade.md) · *ft*
 - [Letter: China memory-chip maker’s property play](f031c592-bc05-43f2-9d76-cd70801389d7.md) · *ft*
@@ -155,6 +155,7 @@
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](d1202908-45bf-4c28-beba-454fe4badeb4.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](d21f8f74-3fb6-4dd8-b0e0-d0f865569b04.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](d35a9406-3fd1-4e4c-a66d-babd34810fe6.md) · *ft*
+- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](d641b483-1374-4da8-8b44-108e7b332654.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](d74ff206-d58f-471c-a4cc-c09a8683ee2e.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](e8cf0a61-66b8-4a86-b0cb-03d31e77e207.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](e915b3ee-6278-46bf-8454-a70497ce5e0f.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-04-14
 
-134 articles · [April 2023](../README.md)
+140 articles · [April 2023](../README.md)
 
 - [India’s opposition calls for probe into fall in Gandhi YouTube views](0b1f361f-1404-4525-b941-3e152be7343e.md) · *technology*
 - [Boeing warns of delays to 737 Max deliveries over production issue](2d5d8b71-471a-46e0-98c1-4b4d152aeec9.md) · *ft*
@@ -23,6 +23,7 @@
 - [Everyone hates offices — I want to buy them](e3e56013-6e6e-4df7-a61b-e769c81bf6c8.md) · *markets*
 - [Top Charles Schwab investor sold entire stake amid banking turmoil](059e8214-0b38-44d6-8c76-23aaed2bbd4e.md) · *ft*
 - [Keeping up with Kim Kardashian’s forest garden](1a48f36e-7d3f-4cb9-8c22-e93291a06769.md) · *ft*
+- [Tigers, turtles and tea: a boat trip down the Brahmaputra](199b5652-964c-457b-ad39-6393fe146f94.md) · *ft*
 - [Asda price: how buyers bagged a £6.8bn supermarket chain for £200mn](d6f59905-449d-45d4-bbba-ed49f111620d.md) · *ft*
 - [Can Intel become the chip champion the US needs?](8fd0bb2b-429d-4699-a6d4-aac20e01641f.md) · *technology*
 - [IHG: listing questions keep Holiday Inn owner occupied](c78a5945-0204-4a1d-8f51-0dec7330c0cf.md) · *ft*
@@ -45,6 +46,7 @@
 - [Feist: Multitudes album review — songs of strangeness and ecstasy](6030667a-2269-43c5-8038-b660425f8578.md) · *ft*
 - [German foreign minister warns China on Taiwan](ee68c647-0cb7-4924-99f9-d2b5f25a8870.md) · *ft*
 - [Transatlantic — new Netflix series paints wartime escapades with unexpected glamour](159d14f8-bbd5-47d6-a8f2-bc86d5f5104b.md) · *ft*
+- [Bernstein’s little black book](01a06ad6-dee0-4dde-afa9-e844575a74c8.md) · *alphaville*
 - [Dechra Pharmaceuticals shares soar as PE firm targets petcare boom](ef7de40e-e1fc-47a7-8a95-78f8606225c6.md) · *markets*
 - [Lyra, Channel 4 review — an elegiac reflection on journalist Lyra McKee](bcfa1c6b-9cd4-45fd-96ae-a769b6ba3371.md) · *ft*
 - [Suella Braverman’s route to power is blocked by an uncomfortable truth](7975c904-1fcf-49fc-a19a-85761f57ba17.md) · *ft*
@@ -84,6 +86,7 @@
 - [Is the $12tn private market the ‘next shoe to drop’?](28fa833c-3d4a-47ec-b7d9-e4e56f97867d.md) · *alphaville* (markets)
 - [HSBC warns rate rises may scupper sale of French retail unit to Cerberus](1b7df76e-1117-4873-aad7-775d56092b5b.md) · *ft*
 - [Lufax: Hong Kong listing lowers risks](36325d62-69d0-4c20-b784-f3b4bfb4105a.md) · *markets* (lex)
+- [Negative campaigning drags politics down to the gutter](0039d172-aa59-4b3b-bcc0-dcc5e2c47881.md) · *ft*
 - [Air Guardsman charged over US classified document leak](4c724d50-a942-4242-b08c-cccf83ac6bee.md) · *ft*
 - [Juice spacecraft begins eight-year voyage to Jupiter after successful launch](1021dec1-83ca-4390-aa9f-a043c70e3184.md) · *ft*
 - [BlackRock is ‘in the game’](cb7099b7-d2e7-4651-83ef-6320c444ed1e.md) · *alphaville* (markets)
@@ -107,6 +110,7 @@
 - [Nurses’ rejection of pay offer leaves UK government strategy in disarray](9c8e065d-65e4-4eb3-8b88-b9efa2be8fc0.md) · *ft*
 - [Even the safest mortgage bonds could see SVB fallout](6a04cc92-eab6-4676-91d5-45b539bf13f4.md) · *alphaville*
 - [The week Macron’s grand diplomatic project floundered](a54ce654-e3f7-403c-8603-cce9efa5c03f.md) · *ft*
+- [Scoreboard: A guide to the business of sport](087b03d1-f960-4e0c-aa7f-0e43d1fed50f.md) · *ft*
 - [The Climate Graphic Explained: the most topical climate data of the week](8efa6637-dd00-498b-8cbf-52cd65c0ab95.md) · *ft*
 - [Jack Teixeira, the airman accused of spilling US intelligence secrets](9cf962c0-0ca6-4703-bf9e-4e32a9104064.md) · *ft*
 - [Police seizure of motor home symbolises bumpy start for Scotland’s first minister](1d089207-994d-482f-9daa-f213bf6241c7.md) · *ft*
@@ -128,8 +132,10 @@
 - [Letter: Remember animal rights in race for a winning edge](fc114695-3a4c-4034-bb66-ecac632e0c63.md) · *ft*
 - [Letter: Why N Ireland conflict had an international solution](210245e4-31a4-42f2-8226-049e8419ac85.md) · *ft*
 - [Letter: It’s no wonder men feel threatened in today’s battle of the sexes](5b8f7253-4362-448d-ab77-d161b831b422.md) · *ft*
+- [Correction: table of AI data consumption](005ef62d-d9ff-4820-a360-d7c69241c4f0.md) · *ft*
 - [Arsenal and Labour: lessons from two revolutions](1bf2be4e-e333-49ce-8db6-ebb5b45ab7e5.md) · *ft*
 - [How nerds (almost) took over the world](bc02491f-a879-4981-913c-b4a6ee1ca877.md) · *ft*
+- [The west is in the grip of a decoupling delusion](050576db-2320-402d-bdac-4b241fdc411d.md) · *ft*
 - [After the Tupperware party](f343978c-c2ce-4dcc-9fe0-53cb02abdc52.md) · *ft*
 - [US Supreme Court puts abortion pill restrictions on temporary hold](896c582b-55e7-4c9b-94d2-c0a1b5dea4a8.md) · *ft*
 - [FT Crossword: Polymath number 1226](b759ed04-6f2a-477f-a508-7cde1d66aead.md) · *ft*

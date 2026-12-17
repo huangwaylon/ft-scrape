@@ -1,6 +1,6 @@
 # 2023-04-25
 
-153 articles · [April 2023](../README.md)
+159 articles · [April 2023](../README.md)
 
 - [Cottage industry of Chinese scammers target TikTok](a6111b62-6589-44b7-ae6c-7a5f8daed82c.md) · *technology*
 - [Tesla: the problem is Musk’s multitasking, not his stake](94668154-35f9-459c-a054-34bded08f5dd.md) · *lex* (technology)
@@ -79,6 +79,7 @@
 - [Druckenmiller takes aim at dollar in sole conviction trade](b74b0563-ee34-4cc6-b31e-c95f1598eecc.md) · *markets*
 - [Brussels set to rebuff German calls for tougher debt-reduction targets](286a3ec3-b647-4ff2-b665-211ddb155d4b.md) · *ft*
 - [GM teams with Samsung on $3bn EV battery plant in the US](c4dd239d-36fa-401a-a50e-d1e8ff30884a.md) · *ft*
+- [South Africa backtracks on pulling out of International Criminal Court after Putin warrant](7f985165-7d39-4dc5-be9a-da4a0ac29366.md) · *ft*
 - [US earnings: strong profits will reignite ‘greedflation’ debate](ee80a1ae-cc90-45dd-91c9-fa924a26b559.md) · *lex*
 - [BAT pays $635mn penalty over North Korea sanctions breaches](96ac47d9-3891-43b8-bca7-b8eaf0907dd3.md) · *ft*
 - [Switzerland indicts ex-PetroSaudi executives over 1MDB fraud](23f4cde5-00be-460e-ad7f-2a061a41e03b.md) · *ft*
@@ -89,6 +90,8 @@
 - [UN refugee convention needs ‘refreshing’, says UK minister](29417920-85aa-4aa4-8361-13eb0e057931.md) · *ft*
 - [British industry in push to make carbon capture a reality](42bc6374-77fd-4b61-b366-d69bdb3cb593.md) · *ft*
 - [Nicola Sturgeon admits SNP crisis is her ‘worst nightmare’](5a8c2d83-24de-4c5b-be72-30742e9e3442.md) · *ft*
+- [Sharp sell-off in First Republic shares causes alarm in Washington](32439fdf-3215-4e9a-91fb-eb6b3e821451.md) · *ft*
+- [BoE independence not immune to ‘political vandals’, warns ex-chancellor](59e84d46-6f56-4b63-a60d-600449faa0ce.md) · *ft*
 - [Poland under fire for banning Ukrainian grain imports](1cb2a296-8103-4e65-aed9-14697af1ecd4.md) · *ft*
 - [Binance US walks away from proposed $1bn deal for Voyager Digital assets](a3f966de-4236-4e35-bec9-74df630cc53a.md) · *markets*
 - [Senior Citi banker departs after report of Jeffrey Epstein meetings](19c5537d-d21c-48b0-8272-81b529df6304.md) · *ft*
@@ -107,9 +110,12 @@
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](1641c2dc-c4a8-4395-97af-df068f7fa562.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](1f734397-3005-40e7-b340-64bd423fefc7.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](1fa37350-6006-4123-8153-ee4d960eae3a.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](2744e0c4-a2d5-4ede-81a7-815eb0b4d2e1.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](2875c78c-e6f6-4fc4-bf0e-b2103502c031.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](3ddeba27-6538-400a-b40d-9d173b17b8b8.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](453d2b57-42b4-47c9-9701-39968262d171.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](4ae3d101-3343-448b-8107-5396cdff45b5.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](53f1748b-735d-4fd8-acc9-919db84d759f.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](563aa2ec-5c23-4821-b8b3-adc9494c8044.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](567fe2a4-44f0-4dd5-99f3-75caaede445c.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](59fc585f-b9ef-46f3-8685-e66087ee1c8f.md) · *ft*

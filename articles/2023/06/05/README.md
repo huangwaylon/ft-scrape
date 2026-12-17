@@ -1,6 +1,6 @@
 # 2023-06-05
 
-32 articles · [June 2023](../README.md)
+33 articles · [June 2023](../README.md)
 
 - [Rishi Sunak to lobby Joe Biden for UK ‘leadership’ role in AI development](7c30ea28-2895-44c2-9a2d-c31ea7fa27e7.md) · *technology*
 - [Bank of England looks to broaden reform of deposit guarantee scheme](2f89f6d9-f9b2-4daa-83d8-1681277c18d4.md) · *markets*
@@ -11,6 +11,7 @@
 - [Pension funds recoiling from China, says Dutch asset manager](2bbb09be-9d72-4169-b0f8-cb7cc17938a1.md) · *markets*
 - [Can UK pensions lifeboat come to rescue of equities?](9b130652-b4df-4bbd-8caf-75c2233eebcd.md) · *ft*
 - [Foot-dragging over central bank chief underscores Lebanon dysfunction](d755aba5-79ec-45b4-a050-5c7f87fad332.md) · *ft*
+- [The money behind the coming wave of climate litigation](055ef9f4-5fb7-4746-bebd-7bfa00b20c82.md) · *ft*
 - [Asset Management: China cosies up to private equity](806d412f-e5be-491b-8bf0-c4051b9fee88.md) · *markets*
 - [Ukrainian forces step up attacks on multiple Russian positions](e41768df-b66e-450e-9b13-6b0c254f5cb7.md) · *ft*
 - [WE Soda’s coming to London. Why?](dcf01679-bb09-4ca8-8b37-4acc6cd348bf.md) · *alphaville* (markets, equities)

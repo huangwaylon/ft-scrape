@@ -1,20 +1,23 @@
 # 2023-05-10
 
-117 articles · [May 2023](../README.md)
+153 articles · [May 2023](../README.md)
 
 - [Letter: Britain’s privatisation debate comes full circle](c8380f03-7f1f-4899-9ba9-9f2ab2494009.md) · *ft*
 - [Letter: In touchscreen age, physios and eye experts are king](8aca6283-c026-46fc-9f14-92708df30553.md) · *ft*
+- [Letter: Here’s my tip sheet to be a successful schmoozer](94f2af83-3909-45cc-b940-70bbddd28948.md) · *ft*
 - [Met Police commissioner expresses 'regrets' at arrests of protesters during Coronation](bdae5281-3bf2-4d3a-a5c4-7b5bf12cc422.md) · *ft*
 - [Chinese chipmaker plans listing after clearing US export controls](bea78fe8-e2ae-4fe9-9a0e-4f6dafa3d91f.md) · *technology*
 - [Letter: European issuers can have the best of both worlds](16462c84-e1c1-47b0-b8f1-e786c945bc66.md) · *ft*
 - [Letter: Eliciting questions in class from unexpected quarters](a6ff3c1e-4e98-4eee-b46c-58c84b42ddb2.md) · *ft*
 - [Letter: Banknotes have characteristics a digital euro can never acquire](f4c2d814-7576-4069-a393-25e2e8c0c03b.md) · *ft*
+- [British energy suppliers have ‘moral responsibility’ to help businesses, says Andy Street](76e9728d-2d5b-4cd8-b5b4-511ee40f73a9.md) · *ft*
 - [Can Intel bounce back?](273dcc18-051d-4fb8-9f97-44ad14794103.md) · *technology*
 - [Jack Dorsey’s Bluesky takes on Twitter](e12c2c0b-aa3a-401f-9c36-72af4767f6ec.md) · *technology*
 - [Sudan conflict delivers fresh blow to China’s African lending strategy](bda84300-5f77-4b69-9540-7c6f1f28c8ee.md) · *markets*
 - [Does it pay for British executives to move to the US?](b09eff84-42ed-4e0b-9a9c-5b657ba10b2c.md) · *ft*
 - [Critics lament Brussels’ decision to rule out full ban on kickbacks](3fc0874a-d28c-4150-8a0e-7393929289f1.md) · *markets*
 - [Uber launches flight bookings in UK travel ‘super app’ push](0acdb9bd-2ec9-4050-891a-e5d6b60d1d94.md) · *technology*
+- [City lobby groups warn UK Treasury on crypto plans](bb7df9d9-31bb-4b06-8478-749a37342532.md) · *markets*
 - [Tefaf New York finds its niche in 20th-century art](c87a07ae-eed7-4baa-9bc9-df8bfb1eacd0.md) · *ft*
 - [How we can avoid a third phase of banking turmoil](831c4c7b-c202-4baf-b099-b188e60bd84b.md) · *markets*
 - [32 things Kate Moss can’t live without](844316a6-a29a-4d9d-a7c7-945273048d7f.md) · *ft*
@@ -23,31 +26,43 @@
 - [Onassis Foundation’s quest to spread the words of CP Cavafy](a6ffa125-e6a5-4357-85b7-9181e1a82ff4.md) · *ft*
 - [FT readers: where to eat and drink in Zürich](ab589f90-e96e-46d0-8093-8a3834614ce7.md) · *ft*
 - [How (not) to talk about AI with your shareholders](58025835-97b2-477e-8dec-80452e4fdafe.md) · *alphaville* (technology)
+- [Sculpture makes a comeback at the Independent Art Fair](641eeb8d-1326-4b78-bf0f-26b009d8971b.md) · *ft*
 - [Ukraine war puts spotlight on tech-led defence companies](984a32f3-02b4-4128-9716-e5774116f602.md) · *technology*
 - [We need to examine the beliefs of today’s tech luminaries](edc30352-05fb-4fd8-a503-20b50ce014ab.md) · *technology*
 - [Saudi-backed group explores launch of English news channel to rival Al Jazeera](2c6f8228-5bcb-46dc-a817-0990727b7d35.md) · *technology*
 - [US banks generated record $80bn first-quarter profits despite turmoil](972f5fb5-f464-4da4-aabd-7fa221db3f73.md) · *ft*
 - [Deconstructing the brewing US real estate crisis](295d4b7b-b283-47d7-8fd6-02c68ceccd07.md) · *ft*
+- [Jack Dorsey’s Bluesky takes on Twitter](0473efc1-ddec-42a1-a396-f3eda5f281b6.md) · *ft*
 - [Narendra Modi battles to retain India’s prized southern tech hub in local poll](cbf9e64d-bfab-4c66-996d-5f345f747fc9.md) · *ft*
 - [FTAV’s further reading](33f81523-18a3-47b1-939e-44492ab40a49.md) · *alphaville*
 - [Germany’s Scholz pushes for progress on EU asylum reforms](bd124f25-a024-4f93-b19b-3c1b4d6f07fb.md) · *ft*
+- [Why homebuilders have rallied](2f0053eb-e1de-4623-9786-7043679672d2.md) · *unhedged* (markets)
 - [Capita says cyber attack will cost it up to £20mn](20aa4844-2ebe-44dc-9550-7d950150e784.md) · *technology*
+- [Dr Oil’s pessimistic mood](bc22107c-c8ae-4171-a6c2-e23e585db290.md) · *alphaville* (markets)
 - [National Express to change name to Mobico](60e37d01-814a-43d6-9a17-10d60c1b22eb.md) · *ft*
 - [London mayor calls for urgent review into Met police coronation arrests](b77740c7-6869-4d8f-a9ea-8aa2402524da.md) · *ft*
 - [US Treasuries and tech stocks rally after inflation dips](625af04f-7be3-409d-841a-7ea4f6ae8c1d.md) · *markets* (equities)
 - [US inflation eases to 4.9% in April as Fed tightening takes effect](38c56ada-dba3-425b-9d5e-5494d12a3877.md) · *ft*
+- [Big law firms fall out of fashion with idealistic Generation Z](c4c8a5fb-bee7-4e9a-81da-cb6255285619.md) · *ft*
 - [Eggpocalypse Now](dd87eafd-afda-47dc-a17d-591dbcb2a89d.md) · *alphaville*
+- [Virgin Atlantic forecasts delayed return to profitability as costs rise](4a6a6d92-c011-48a8-95aa-9b278b035003.md) · *ft*
 - [Latin America is beating the world at wasting opportunities](fed9e922-7f80-4555-ab89-35c936085009.md) · *ft*
 - [Venture capital in the climate spotlight](a9fc8789-39ed-4abd-ab8f-2740ecb43707.md) · *markets*
+- [Toyota plans big electric vehicle push in China](0b765def-ee95-4dc0-8271-8e7e6e6290bf.md) · *ft*
 - [Chicken and freekeh tray bake – a Honey & Co recipe](3c782de7-7aa7-4fd9-821a-2742441176d5.md) · *ft*
+- [Dissecting the US Public Debt Clause](5d4ea806-09bc-494e-926a-d1c2e5fc8b93.md) · *alphaville*
 - [Australian lithium producer Allkem strikes merger deal with US rival Livent](0e0bca44-6d4c-449c-aa2b-d67b45cc2b71.md) · *markets*
 - [Bulgaria pins hopes on EU commissioner to break political deadlock](f2708b18-0458-431c-bd9e-7dfa24638cd7.md) · *ft*
 - [Singapore: foreign billionaires drive record profits for banks](9a5b3f6a-c40b-4793-91ce-9fcddc7e5823.md) · *lex*
 - [Singapore banks post record profit but mega-rich reluctant to invest](18b92a93-76e9-4e54-bcb7-98dd2ff5c483.md) · *ft*
+- [First Citizens makes huge gain on Silicon Valley Bank deal](2df4cea1-1c0c-48b3-8969-95198d497ea4.md) · *ft*
+- [Brussels backtracks on financial advice inducement ban](0a4ab8d2-7223-4e7a-a5d3-397a9f20079f.md) · *markets*
 - [Mirror accused of ordering ‘unlawful activities’, High Court hears](792da29b-36dc-4e22-bb30-b7b1b8b090ca.md) · *ft*
 - [US-style conservatism offers only a dead end for British Tories](e11ad051-f05b-4b2c-9274-05234128ebc8.md) · *ft*
 - [Glass Lewis backs Carl Icahn’s push to oust Illumina’s chief and chair](bfb160b6-ab43-4597-b0be-5c5eebb9a58f.md) · *ft*
+- [Ryanair wins EU court case against Lufthansa’s pandemic aid](5235010c-65df-44fb-b2ae-d8294402f670.md) · *ft*
 - [Catering group Compass cashes in on UK’s high food inflation](90d8167d-db4f-49a3-9a01-4b6ac5d68839.md) · *ft*
+- [John Lewis chair Sharon White wins confidence vote despite losses](bebc2e1d-1adf-407d-ab95-0267e85cc663.md) · *ft*
 - [Lenny Henry shines in the wonderful, shocking Windrush drama August in England](cd89a510-7524-471f-aa1e-8c9c106b272c.md) · *ft*
 - [The west must learn from its mistakes if it wants to shape the new world order](a1714294-aec7-4314-8987-0e37a535fe69.md) · *ft*
 - [Brookfield predicts consolidation in asset management amid downturn](1506633c-35ef-4591-a2cf-230829b76466.md) · *markets*
@@ -57,13 +72,18 @@
 - [City regulator pledges ‘robust action’ to enforce new UK consumer protections](2639ca82-cded-4fb7-823b-dd2ad5e9e80f.md) · *markets*
 - [UK migration bill ‘morally unacceptable’, says archbishop](8ce930f6-52ba-46df-90d9-f366e5a98635.md) · *ft*
 - [UK pulls back on plan to revoke all EU regulations](77770fdb-a6c6-4ce1-80fa-8e669da33641.md) · *ft*
+- [Iranian artist Golnaz Fathi: ‘You can understand everything I wasn’t able to say’](0c4cde35-c6af-4bc5-afe9-4eeb651350c4.md) · *ft*
 - [I stand with the protesters in Berkeley’s battle of the books](661eae5e-bc2e-4cf9-97b9-bfb3424b48da.md) · *gillian-tett*
 - [Expanded ‘pan-genome’ database aims to improve treatment of diseases](3b34fe2f-1f4a-44d2-b8c2-9d53845d1725.md) · *ft*
 - [Melrose calls time on life as a turnround specialist](aa81981b-628b-44ce-9972-b5c1744f49d1.md) · *ft*
 - [Siemens Healthineers: the robotic doctor won’t see you now](a1441a91-ba74-4ed8-8286-75fe9e287114.md) · *lex* (technology)
 - [Eskom chief visits China as South Africa seeks to shore up ailing power monopoly](b85ff3e1-389e-4625-b04a-39995fe111b1.md) · *ft*
+- [AI/publishers: the best defence will be attack](ff319062-e4c8-4ff4-bfb7-738f1e424a2e.md) · *lex* (technology)
 - [Why bad managers depress output — as well as their staff](4cd32315-a3e4-4768-9f31-fa3e7466f728.md) · *ft*
 - [KPMG and PwC faulted by US regulator over Chinese audits](7bdb6f2a-6180-4286-9f83-a214d37a1d2e.md) · *markets*
+- [German MPs grill Robert Habeck over nepotism scandal involving aide](de8d4fd7-0b97-463d-977a-f406e925d5d9.md) · *ft*
+- [Protecting deposits in the era of digital bank runs](1ad92297-83c6-4d81-a81e-5c51e53c98fc.md) · *markets* (ft-view)
+- [High stakes for China in crackdown on foreign business](74e60f98-45f3-4ae2-81e5-0e533d26e449.md) · *martin-wolf*
 - [AI has potential to be ‘destructive’ to journalism, media tycoon Barry Diller warns](3f63dd42-35e2-4f77-b966-2e7e2a1951d2.md) · *technology*
 - [Jai Paul at London’s Here Outernet — the man behind the pop myth](4404d7fb-1a0f-4aa6-a64a-266354960a63.md) · *ft*
 - [Companies warn UK government on post-Brexit food labelling](4d836e54-7017-4472-bd50-33561dc7ced1.md) · *ft*
@@ -71,20 +91,29 @@
 - [The government should raise the stakes when it comes to gambling](b7f32c9c-cbb5-4e7d-a14e-429bd0f0cd74.md) · *ft*
 - [Google unveils AI-powered search engine to rival Microsoft’s Bing](97515324-b75a-4c2c-b3d7-fef1f6e51efe.md) · *technology*
 - [US media: NYT’s sporting bet raises subscriptions pricing questions](5dac1069-dd8f-4d74-a8b0-643c340c8089.md) · *lex*
+- [Wise chief Kristo Käärmann to take three-month sabbatical](f7ad4329-cd62-4d5c-bf3e-4fc4f3282326.md) · *markets*
 - [Ukraine claims successful counterattack close to Bakhmut](4523e976-ef68-413e-bd2a-f258b040b96f.md) · *ft*
+- [EU goods worth at least $1bn vanish in Russia ‘ghost trade’](76fc91b2-3494-4022-83d0-9d6647b38e3d.md) · *ft*
+- [UK plans curbs on visas for overseas students’ family members](bb687cc0-5743-48f4-b751-edac3cfdeeb8.md) · *ft*
 - [Disney reduces streaming losses as subscription fees rise](c60bd60b-2a81-43fb-8452-fe3002e5c4cb.md) · *technology*
+- [US transfers seized assets from sanctions-hit oligarch to send to Ukraine](ef3501bf-c498-4597-bec3-c284daf9ac2b.md) · *ft*
 - [Top proxy adviser performs rare U-turn over Jamie Dimon’s pay](1fff04d8-3a35-4980-9941-c06d80af3727.md) · *ft*
 - [FirstFT: Trump turns up heat over US debt ceiling](d5e77ca9-6535-4035-aceb-0355e7e23412.md) · *ft*
 - [China pours cold water on bilateral meeting with US defence secretary](ce3ab449-d57e-486a-8041-5bb873974847.md) · *ft*
+- [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](0137ad13-366c-4bb0-8e20-390d8ebebcf2.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](02121a09-396c-4ef6-8497-522b74904ea5.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](0648189d-1e58-4f33-91b0-564da7cb5b27.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](0e0d3df3-ea38-4156-a905-8abd2d8e5c2e.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](0fb5be50-8d99-4b79-9bff-873345384986.md) · *ft*
+- [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](1ab92086-b86b-4567-ae03-b4191b7f3b81.md) · *ft*
+- [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](21f12eed-ef5f-4d9b-9cc0-4728f3c75771.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](23975c4d-b43e-4b91-a954-3cdf304c78cf.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](25363b50-b819-4b51-961c-8478ad8d3a6a.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](2adbbaec-3506-4fd2-b54e-a63a793085b0.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](2d0a8b68-0382-4aeb-87b0-0a73ae923d3e.md) · *ft*
+- [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](2ddd0d72-65d5-40f8-9709-e0eb79a69bcb.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](30eb9e3c-4662-4221-9482-81378286ffb8.md) · *ft*
+- [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](326a690c-f2b4-4332-91ab-b38e2660301e.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](3bf016bb-6a3f-4a5f-9c98-da24abb51287.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](447996af-4db6-4321-852c-8326ab9fd6dd.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](458db2a7-1295-48d6-adce-c43942de9534.md) · *ft*
@@ -98,7 +127,9 @@
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](65cbfb32-45aa-4381-ab38-cd95860d888d.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](685f3bc8-7fed-445e-891b-74cd9be7ced8.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](6aa53697-1363-48e1-b809-bff0e61c3dff.md) · *ft*
+- [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](6df42bf5-2afb-4d0b-9a01-e1adda6fb41c.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](7a67fe7f-be53-44ef-81bf-bef29738148d.md) · *ft*
+- [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](7d82fa98-146c-4689-8d87-09320075ba52.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](8a635dbf-4478-4371-8177-65a93b5955de.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](9752e43f-c842-4461-96c1-3fbe7a0db02e.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](a9330870-e722-4cee-9810-20deefee9a9d.md) · *ft*
@@ -114,8 +145,13 @@
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](d5637a2e-3284-4fb1-af7d-763a3aba3cfe.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](d9e00673-0f47-44db-8535-0b54f797696a.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](e14a6494-69fe-42c6-bf2b-520b8ae60ead.md) · *ft*
+- [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](e75b6b94-40f4-410b-9446-8e3727664acc.md) · *ft*
+- [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](eb369ca3-8da4-4dca-a69b-76ec254e86ff.md) · *ft*
 - [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](ecb9201a-b0ed-4ea2-9268-188705abb7ea.md) · *ft*
+- [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](f00a067e-c45b-4965-b50f-14ac7e98141d.md) · *ft*
+- [Live news updates from May 11: Bank of England raises interest rates, US says South Africa supplied arms to Russia](fab17801-2e2d-4c02-9fbe-7fdc46cd03c9.md) · *ft*
 - [FT Crossword: Number 17,412](8363274e-5db6-49f0-8acc-db1c2951ab40.md) · *ft*
 - [Letter: Electricity tariff reform can protect poorer households](595e1679-5749-49c3-870a-056ee0620aad.md) · *ft*
+- [One-fifth of UK businesses hit by fraud, Home Office survey shows](c249a73e-5c84-4135-81ff-8c3563ff71ee.md) · *ft*
 - [Letter: How to keep this Byrd song in the repertoire](30172697-a8ed-4f7c-9e52-0fb1797340a5.md) · *ft*
 - [Letter: The UK’s blood-scandal families deserve full compensation](3463a63d-bfab-4c54-8aa8-66d159e66f1d.md) · *ft*

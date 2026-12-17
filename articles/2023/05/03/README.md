@@ -1,10 +1,11 @@
 # 2023-05-03
 
-153 articles · [May 2023](../README.md)
+169 articles · [May 2023](../README.md)
 
 - [European carmakers play catch-up in China with record investment](aa3472f2-c8d5-4a80-8a24-5b6b7c2fd7bc.md) · *ft*
 - [AI ‘Godfather’ warns of dangers as he quits Google](a3ee6f51-cdbd-46ef-a61b-71e7c5077051.md) · *ft*
 - [‘We have survived’: China’s Huawei goes local in response to US sanctions](32f40217-dc3e-4e02-9433-0c20ae3d7d79.md) · *technology*
+- [Letter: Why no oil company boss will heed this FT leader](400bf733-ceb9-488c-bb51-01dc70e63820.md) · *ft*
 - [Letter: Hybrid solutions not single technology are way to go](14d32ec8-8145-414b-a55e-81f9db8cc7ce.md) · *ft*
 - [Letter: Time to scrap FRS17 measurement of pension scheme deficits](2caf742f-2100-46e6-b036-b60cd9b00b43.md) · *ft*
 - [US stocks slip after Fed chair dims hopes for interest rate cuts](ca876068-270d-40bd-8cda-add83bf321ce.md) · *markets* (equities)
@@ -29,6 +30,7 @@
 - [The early, early bird — an Amy Hwang cartoon](346f2660-4de7-4c8d-8cc7-311112ba4c03.md) · *ft*
 - [Bramble: The Mountain King and the new wave of folk horror games](37be2b74-8601-4456-97a8-63fdaa2aa42c.md) · *ft*
 - [DWS partners with Galaxy Digital to develop crypto ETPs](f931dcfd-bcfe-4da1-b272-d896664015f1.md) · *markets*
+- [Federal Reserve implements quarter-point rate rise and signals potential pause](1cf3225c-f3cf-46c1-aaa6-44501f7f5617.md) · *ft*
 - [Refurbished iPhones boost Apple’s share of Indian market](7ffc9881-7414-4b04-9687-9f95dbb3948e.md) · *technology*
 - [US regional bank stocks still under pressure](fcb5adc1-17f7-4662-9639-765e2657d2b3.md) · *ft*
 - [What the EU learned from panic-buying Covid vaccines](cd98dd19-273d-45fc-9249-115579c0e9bf.md) · *ft*
@@ -37,21 +39,26 @@
 - [Bank runs are different now](4777c0c6-406f-4c41-98a2-1e03ab76ce23.md) · *unhedged*
 - [How EY’s Project Everest collapsed](4987c318-ea81-407f-a7c1-3f4d40f65a95.md) · *ft*
 - [Apple is a Chinese company](bf8e3846-2421-4f91-becf-2dfe39ec9941.md) · *alphaville* (technology)
+- [UK media group Reach blames Facebook changes for sales decline](3a9b752b-d3b6-4813-acdb-10bd3c106f60.md) · *technology*
 - [Gird your loins for the FT Alphaville pub quiz](59bbb2c6-e4f7-4464-a235-c102cc206511.md) · *alphaville*
 - [US investor interest in China cools as political tensions grow](7610d2e1-1e98-4774-a8e6-10847d7f4f21.md) · *markets* (equities)
 - [Keir Starmer U-turns on pledge to abolish university tuition fees](410a5b9d-1e95-4800-9d99-eae194529f9b.md) · *ft*
 - [Luxury car demand boosts profitability at Porsche and Aston Martin](111e5d15-8ceb-470d-9586-f99c28e7323c.md) · *ft*
 - [Russian military ship spotted near Nord Stream pipelines days before blasts](09fa38a4-afaa-4d2b-98af-0cb4a4bd53b9.md) · *ft*
+- [Lottomatica shares tumble on Milan debut](129cc7b0-d4d9-488d-88b2-589692defe63.md) · *markets*
 - [Lloyds quarterly profits jump even as loan loss provision climbs](abcd20b6-0a07-4a82-b57b-85b2719a2024.md) · *ft*
 - [How to build a Chinese noodle soup — a Fuchsia Dunlop recipe](7f0f19e5-a984-4340-b274-e6c856a0f41b.md) · *ft*
 - [Washington signals support for South Korean chipmakers in US battle with China](ec1d488e-ae3b-43d5-9231-a751db775f50.md) · *technology*
 - [Central banks bow to the inevitability of digital currencies](fd8f979e-e4a2-4752-9400-951e4c969578.md) · *markets*
+- [Volodymyr Zelenskyy visits Finland for summit with Nordic leaders](1a078f53-a1a1-47a2-9dc3-2bdc3f508a08.md) · *ft*
 - [Scottish National party appoints auditors ahead of May deadline](e5c4e0b5-2088-4a1c-867f-b7744d7ea944.md) · *ft*
 - [Her parents survived prison and separation to flee Iran. Her art tells their story](65670476-ba0a-4f08-afd1-ab1d9a69d600.md) · *ft*
 - [An investor wake-up call on artificial intelligence](f0b04f43-8e75-4745-b1db-530959dfab06.md) · *gillian-tett* (technology)
 - [Price of cheddar, milk and eggs soars above UK headline inflation](ce8406ba-b107-4e4a-b115-6fd6d265dd3a.md) · *ft*
+- [Rage is no substitute for political strategy](1703485a-fb15-47fe-8bf4-67470442e969.md) · *ft*
 - [The Lex Newsletter: Italy puts a new spin on national security](7fdd6f5f-2bc7-4f4e-a452-b9bb4412f50f.md) · *lex*
 - [America’s anything-goes Supreme Court](f2a34faa-9ef7-4e11-9ea1-ef65e6c1d4ae.md) · *ft*
+- [Russia and Ukraine step up air strikes ahead of expected counter-offensive](07f0692c-ee5c-4db6-ae51-6cb3f5e56b4b.md) · *ft*
 - [How to keep fresh when camping](cdce1434-630d-4cee-a8d2-256ac5f2b785.md) · *ft*
 - [Police arrest 150 in global crackdown on Italian mafia group](6e0dc2ae-f998-4314-8763-f5de2ce1be45.md) · *ft*
 - [Listings overhaul must stop London’s sucking sound getting louder](6ac06232-8602-41bb-badd-a97fe41144d5.md) · *markets* (equities)
@@ -62,6 +69,7 @@
 - [UniCredit’s Orcel plays down talk of BPM deal as profits hit a record](dae3d5a1-3fbf-4db2-bb86-e886d230ce0b.md) · *markets* (equities)
 - [FCA contacts Capita’s clients over cyber attack](9a6c1e80-6302-4749-8841-3c5971d5d1cd.md) · *technology*
 - [Iran seizes second oil tanker in a week as tensions with US increase](1f086f6d-5902-4ba2-baeb-243bd66669eb.md) · *markets*
+- [Richard Burton and John Gielgud’s dramatic encounter brilliantly portrayed in The Motive and the Cue](1c349215-b65a-451d-acfe-52b876344547.md) · *ft*
 - [Thailand: auto hub history provides head start in race to electric](5302fc81-a11b-4c3e-871a-c2aa293ae84d.md) · *lex*
 - [LSE chief calls for higher UK executive pay to retain listings](596e3474-51a0-4dc1-b865-929658ec74d5.md) · *ft*
 - [Brussels backs use of EU budget to fund arms factories](56adcea4-2538-4ef3-9fde-f80edf6ca4a0.md) · *ft*
@@ -77,15 +85,20 @@
 - [UK’s new fraud strategy too weak to tackle soaring crime, say experts](76b66e7d-94f3-42d8-9749-f0839e9a6edd.md) · *markets* (technology)
 - [The best security tech for home and away](e667b0b8-f86b-446c-87df-10b72ef3913d.md) · *technology*
 - [Why billionaire succession is so hard](e5b7c544-0d9f-44d4-b211-8632513e482c.md) · *ft*
+- [Sudan conflict risks exploding into ‘all-out war’, UN warns](8e75f2b9-aa67-40a7-bbaa-25d34954b9de.md) · *ft*
+- [Is ‘greedflation’ on its way out?](57982ca5-c5da-4154-8524-e7ef7987d028.md) · *alphaville*
 - [Unilever shareholders reject pay plan in big blow to incoming chief](4c156239-27ef-4910-a4ef-6f969afde25d.md) · *ft*
 - [UK opens probe into $20bn bid by Adobe for Figma](9277dc72-0b64-47ca-a62f-a90f9a5086d8.md) · *technology*
+- [Estée Lauder shares plunge after China slowdown hits sales](5e068376-49f5-4f20-b423-653656e8fd90.md) · *ft*
 - [US Treasury announces first buyback scheme in decades to boost liquidity](808f8b31-61ac-4f8b-aec1-744ea9b4b6b3.md) · *markets*
 - [Jair Bolsonaro’s home raided by police as part of vaccine probe](18501fcd-3192-46bc-8377-4784b911f23d.md) · *ft*
 - [Rapid growth of AI spurs calls for greater regulation](076da9e9-5dd9-4906-83cf-46fd99b2e9ca.md) · *ft*
 - [Top WHO Covid investigator fired for sexual misconduct](0b630a0b-861e-435b-a7d0-6a67937b87ef.md) · *ft*
 - [Britain should beware mixed messages on tech](edb1c633-e646-4687-8896-78390e9bdd3a.md) · *ft-view* (technology)
 - [Jamie Dimon sees wealth management opportunity in First Republic deal](67b09f81-c06f-4369-ac46-d89229857804.md) · *ft*
+- [US regional banks: jumpy sellers should signal caution for central bank](50708de9-a187-428d-95de-fa2256a45019.md) · *lex*
 - [UK investors sound alarm over London exchange rule changes](21d26570-5a0a-408f-9689-980ced746d81.md) · *markets* (equities)
+- [Sue Gray should be able to take up Labour role before election, say vetting body insiders](5d1d53a8-36aa-4218-b02b-4b6dbc08fca8.md) · *ft*
 - [Jim Cramer: luxury stockpicker](0bba8214-dfe2-4d26-ab22-af0f99379aee.md) · *alphaville*
 - [FTC seeks to ban Meta from monetising children’s data](05eeb0f8-d5b4-4c8c-bd98-7d843bbd4f53.md) · *technology*
 - [Airbus warns that supply chain crisis could last until 2024](9f12db31-742d-4fdd-b208-43d684e10211.md) · *ft*
@@ -106,6 +119,7 @@
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](1d12fcca-c4cc-49f3-8115-acfe454d5c6e.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](2f7d3453-e937-4e7c-a06a-6eadd4660868.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](3003ace6-2353-4484-89df-3ec498677613.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](3897884a-c77c-4b4e-81ee-b4a9c1867eac.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](3ad99b99-a131-4d19-b8a2-aa491472550d.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](3c37bd80-4374-4b73-ba4f-5e4784a6cb77.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](425346e5-8cd5-4cec-8317-689508231939.md) · *ft*
@@ -152,6 +166,8 @@
 - [Chinese airlines will be allowed to expand their flights to the US](1816dd3b-daab-4f27-acc2-41c0ab626f03.md) · *ft*
 - [Letter: Often it’s the correct skills but wrong personality fit](03208a5e-c4ca-4db0-9db9-d64e86261b15.md) · *ft*
 - [FT Crossword: Number 17,405](82155d83-19e6-41c4-88e5-b358dd09a0b3.md) · *ft*
+- [RAC warns of diesel profiteering in UK despite wholesale price drop](6240eb34-b040-4066-8857-c99b2a490fe4.md) · *markets*
+- [Letter: Carlson was popular; but ethical, moral or needed?](3b493431-30de-42c5-90b2-8c35cdc972cd.md) · *ft*
 - [Letter: UK requires ID cards and electronic voting machines](59328114-7b74-4799-adf9-33a3e3f6ef52.md) · *ft*
 - [Letter: Here’s a pay-for-performance scheme for bank executives](69d6fdcf-0f51-4bc7-ad98-95016b7b0023.md) · *ft*
 - [Buyer plans to make Jeffrey Epstein’s infamous islands a luxury resort](169c876a-63f8-43d9-b412-d191dc2959f7.md) · *ft*

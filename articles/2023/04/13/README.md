@@ -1,10 +1,11 @@
 # 2023-04-13
 
-137 articles · [April 2023](../README.md)
+145 articles · [April 2023](../README.md)
 
 - [China’s war games in Taiwan hone military strengths but reveal restraint](c3f4a4dd-7df3-4299-a5f4-d875b69eb574.md) · *ft*
 - [Hydrogen and heat pump info wars risk reinforcing status quo](b9706a0c-46cb-41b0-8b6b-cb4361b74a9d.md) · *markets*
 - [UK’s goods exports lowest in G7 following Brexit, study finds](fd35fe46-7438-400f-b792-8d33226dca0d.md) · *ft*
+- [The Africa connection: five names leading the design diaspora](d2fca012-bdeb-4cb0-8894-b10f46314a19.md) · *ft*
 - [St James’s Place poaches LGIM fund head as chief investment officer](f098c212-cc1c-4636-bcf7-6f564457ad98.md) · *markets*
 - [Macron’s flawed diplomacy in China](f9618fb8-95d9-4c75-93a9-9cca8f8759d0.md) · *ft*
 - [From cycle-powered lights to recycled sets: how theatre is going green](092d930e-2fd3-4041-984a-f103c78902e3.md) · *ft*
@@ -17,13 +18,16 @@
 - [We must slow down the race to God-like AI](03895dc4-a3b7-481e-95cc-336a524f2ac2.md) · *technology*
 - [Flows into ETFs treble in March as investors seek safety](405d13f2-b2f9-44ee-b4b8-d3f26f5d46bb.md) · *markets* (equities)
 - [High-stakes Fox defamation trial begins with search for unbiased jury](3dcf18d3-8d2c-4482-9277-3f1a687a0964.md) · *ft*
+- [Joe Biden’s stimulus package can give a jolt to British investors](cb2f063d-ba8c-4a9e-bdc4-cb4336e10601.md) · *markets* (equities)
 - [SEC’s reforms to mutual funds will hurt investors](8e8f1fe2-ea29-4e8e-91b2-f58bd563ebd5.md) · *markets*
 - [CEOs are underplaying chances of attack on Taiwan, warns US lawmaker](bef03703-4419-464f-92d4-032641e91732.md) · *ft*
+- [Turmoil over Macron’s Taiwan remarks exposes EU divisions on China](e86b5479-d77f-4e73-a346-2713d47fda6d.md) · *ft*
 - [How China changed the game for countries in default](19add278-aa83-45f8-a84f-12750f32258f.md) · *markets*
 - [Commercial real estate is bruised but not broken](c8b75241-6e46-40fd-967d-557f3cbeb62a.md) · *ft*
 - [‘As a young woman from County Durham, I was underestimated’](845908b8-52d3-4cdb-84de-1b3805495baa.md) · *ft*
 - [Investors shun riskier US corporate debt as recession fears loom](abf6b2ff-6abe-416e-8479-d89216cc5f09.md) · *markets*
 - [Emerging markets debt crunch](39ad1793-8454-476a-b9c2-9dcf339f4f52.md) · *ft*
+- [Italian bonds shrug off higher rates to eclipse other big debt markets](d58cdd3b-9dfd-4c4f-96be-058a52b9dc0d.md) · *markets*
 - [Macron’s flawed diplomacy in China](e419801c-9fce-46b1-ae21-1787b44596c2.md) · *ft*
 - [Emerging markets debt crunch](a05e60e1-be0f-475e-958a-e2ecd5acb3f3.md) · *ft*
 - [The men trading their Rolexes for plastic sports watches](afc566af-4592-4dd8-9685-413635926805.md) · *ft*
@@ -43,6 +47,7 @@
 - [Russia’s chip deals and Alibaba’s new era](a44121de-11f3-41ec-bf58-1e5a3fc5d06c.md) · *technology*
 - [Russia ordered by court to pay Ukraine $5bn for Crimea energy assets](0d6e414e-470d-4ee3-ba2c-c409ffa5ea09.md) · *markets*
 - [The EU must be more ambitious in its response to climate change](59389c67-23ba-4083-85a3-696a1b5731f3.md) · *gillian-tett*
+- [UK lenders report rise in household and company defaults](aa09b5b9-f88a-4ffc-8a1c-826970dfbc73.md) · *ft*
 - [Avant-garde style – that’s unnervingly seductive](c47216f7-990c-4947-8a87-608cf33df502.md) · *ft*
 - [What the mainstream media gets right](74d5682a-5203-48df-8535-880d27bf7284.md) · *ft*
 - [Zapote, London: a modern Mexican muddle — restaurant review](0f64fa4b-e587-4633-b3c4-5579e3d4aef0.md) · *ft*
@@ -100,6 +105,9 @@
 - [FirstFT: US debt ceiling impasse pushes price of insuring against default to 11-year high](1138cda7-d825-47af-87a5-16109127ca56.md) · *markets* (gillian-tett)
 - [Indonesia’s GoTo far from profitability one year after listing](98315d97-7981-4d99-aba7-bf758db0b470.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](023c62a9-e7fa-423c-b3c5-b1c405d805cb.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](081b8374-fd8a-431d-a300-a7ecbf84b31d.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](0ef2fc6a-5fc3-409d-9a2c-9ab565b61aa3.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](0efd9b19-f28e-404d-9db4-9c1cf73b8e3b.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](1801a1cb-1705-400d-b400-21b5cd73eb5a.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](1949b282-e87a-4fc7-a32f-9ce1df45bd5e.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](27c52b35-8b8a-480c-827e-b4058d1fdee5.md) · *ft*

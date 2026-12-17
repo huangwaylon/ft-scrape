@@ -1,6 +1,6 @@
 # 2023-04-17
 
-158 articles · [April 2023](../README.md)
+160 articles · [April 2023](../README.md)
 
 - [China starts ‘surgical’ retaliation against foreign companies after US-led tech blockade](fc2038d2-3e25-4a3f-b8ca-0ceb5532a1f3.md) · *ft*
 - [Letter: Memo to IMF: you need to get out more](8bf612ac-dd7a-47b0-9ba4-3d992e2d5ebe.md) · *gillian-tett*
@@ -125,6 +125,7 @@
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](41c749dd-a8e6-4954-aa6b-a3f87da96cd2.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](429becca-9dcf-4f4a-bc78-ebb55d424e92.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](42d117b9-43e4-43d2-a570-ee7c6d3dc109.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](50910dfe-6a1c-46ca-befc-b395ed6771d5.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](546d545f-6a70-4d39-982f-8d9965e4cfe0.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](657ae178-7602-4d72-92f5-8900e6471014.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](67f57deb-3823-4573-8e75-001539fcf93d.md) · *ft*
@@ -146,6 +147,7 @@
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](c8361314-5e1f-44e6-a7aa-6ebf814d306b.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](d6be884e-01dc-4858-992b-bfdd5ce6f18b.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](e7ece635-13cd-46b1-8990-a660bfa04602.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](f127b272-e735-43a5-be34-fbfa53a2a54b.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](f3e34c8b-0ce0-420e-8d89-37cbda27e742.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](f74c2072-1010-45f4-a470-91c2ecf991d2.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](fa11a6a3-a2e0-4bd1-9f43-efdfb84526f0.md) · *ft*

@@ -1,11 +1,12 @@
 # 2023-04-27
 
-100 articles · [April 2023](../README.md)
+105 articles · [April 2023](../README.md)
 
 - [Japanese ispace lander crashes on Moon](7ac77938-e06a-4272-82b7-268fc4169a15.md) · *ft*
 - [Why the Tories worry about Labour’s charm offensive with business](1a832679-26d0-4c09-9a06-198a05bfb50a.md) · *ft*
 - [Is Turkey about to see the end of the Erdoğan era?](3cca0514-12e9-464f-81a6-ed42a289765b.md) · *ft*
 - [The Magic Kingdom goes to war](03cd97f8-7755-47b2-8b53-3c6c312b22fc.md) · *ft*
+- [US companies in distress turn to debt exchanges to dodge bankruptcy](0bae034a-2d6f-4f9b-99d0-10c20ba2018e.md) · *markets*
 - [Talcum powder cancer claims target J&J’s new consumer carve-out](6bee5715-363a-4b22-9bca-9bb885257ea1.md) · *markets*
 - [Investors defy Goldman, Wells Fargo and BofA in vote for climate plans](8318f146-a41c-49f8-94df-811799b0c60f.md) · *markets*
 - [US growth slowed sharply in first quarter as Fed pushed rates higher](3f222f39-f40d-4a6f-92c8-a74a022e11e3.md) · *ft*
@@ -17,6 +18,7 @@
 - [The 20 best bakeries in the UK](73538f88-ed3c-440f-80dd-cf3b789daeb3.md) · *ft*
 - [Taiwan must ‘compensate Paraguay’ to keep it from China’s embrace](d583975b-1a2b-43ea-905b-0509adba4631.md) · *ft*
 - [Ramaphosa’s ICC gaffe underscores S African quandary over Putin invite](f5bc2e65-30f2-4e57-96b7-1ee14d14492c.md) · *ft*
+- [Fertiliser manufacturers strive to curb greenhouse gas emissions](29878cd4-3b5a-4d92-a304-349f24fb11ed.md) · *ft*
 - [Investors should be wary of US small-cap stocks](28b47031-44bb-44e1-acb6-67142c4fb3e9.md) · *markets* (equities)
 - [Premium chocolate venture brings benefits to DRC’s cacao farmers](a239d1af-f4a4-46ca-b1ea-08491457b8cb.md) · *markets*
 - [Dancing at Lughnasa — a beautiful new staging of Brian Friel’s play at the National Theatre](c32be340-83fa-4361-b0c9-3715603b8792.md) · *ft*
@@ -35,11 +37,13 @@
 - [Deutsche Bank says it was hit by a ‘speculative attack’ during turmoil](c01ae94c-8d4c-4028-88b4-bb354ca64bdb.md) · *ft*
 - [Barclays’ profits jump 27% in first quarter](fc500fc9-87e6-4573-a9bb-368a8e1ddfdb.md) · *ft*
 - [Microsoft trims hardware output, India seeks new investors](9f37cf2b-b901-4aff-b0ff-5a7f23621ca3.md) · *technology*
+- [Queen Charlotte TV review — glossy Bridgerton spin-off tackles race and mental illness](78b9cdc7-dade-435d-98bd-2710ea1f9c4f.md) · *ft*
 - [Investors including Xavier Niel buy stake in GAM](a2120b15-54cf-495b-81f5-7fa3e45ef16e.md) · *markets*
 - [Tucker Carlson launches tirade against US media after Fox exit](52651552-c4a2-43da-86d0-d2dfb75fe663.md) · *ft*
 - [Singapore doubles property stamp duty for foreigners to 60%](00a4c68b-ed4f-4154-b56b-e70705d17042.md) · *ft*
 - [UK sets out biggest shake-up of gambling industry since 2005](2e9baa4d-6d90-43bc-8bfb-66c1644e433a.md) · *ft*
 - [Sunak’s small-state aims cannot keep up with the march of society](8f573029-c1fb-4a53-a0a8-0c1dc4d9992e.md) · *martin-wolf*
+- [TotalEnergies to sell Canadian oil sands operations to Suncor for $4bn](164bea74-276f-4401-b283-194900e378dc.md) · *markets*
 - [AstraZeneca hunts for more China deals after signing partnerships](bbd528e9-610d-432e-9fd6-3157ca850992.md) · *ft*
 - [Big Tech gains fuel best day for US stocks since January](e56ec148-c69b-47d9-b4c6-1ce9c2ef9c24.md) · *markets* (equities)
 - [Unilever chief says group is not ‘profiteering’ from inflation](e3b2e724-6624-4a6f-8b80-9d5f6a0bb070.md) · *ft*
@@ -54,6 +58,7 @@
 - [Corporate raiding returns dissected](4f42021a-0fb5-48ba-a4f7-6117c35db846.md) · *alphaville*
 - [Dispatch from Kyiv: spring returns to Ukraine’s economy](7c919e06-c801-4aa7-99cb-10a9391ad77a.md) · *ft*
 - [South Korea ponders the high cost of being America’s friend](d5a05da6-860e-44d9-a42a-99f57ad190e2.md) · *technology*
+- [The energy transition’s big problem](ab72c37d-71c8-4b47-8119-ebe9c7d161fe.md) · *markets*
 - [Erdoğan forced to cancel events after falling ill weeks before Turkish vote](1811da03-74ca-4dde-9bcc-158c0b4534ed.md) · *ft*
 - [Goldman Sachs loses taste for China’s cheese lollipops](fa9558ff-0828-45c4-b546-12035e3b6eea.md) · *ft*
 - [European commercial real estate dealmaking falls to 11-year low](16bf0b7a-8628-436a-a549-9abed859609e.md) · *ft*

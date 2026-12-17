@@ -1,6 +1,6 @@
 # 2023-05-02
 
-129 articles · [May 2023](../README.md)
+141 articles · [May 2023](../README.md)
 
 - [Tibet’s exiled government pushes China on sovereignty claims in bid for leverage](1268a5de-1344-419b-a893-6d9feecdcb5d.md) · *ft*
 - [Night School, Class 3: Big Tech vs the insurgents](7eb7b7c5-bba6-456e-835f-888039ad2e40.md) · *ft*
@@ -11,9 +11,11 @@
 - [Jamie Dimon’s big win](005398b6-74a0-4b70-9e7b-795a3cb786df.md) · *ft*
 - [People are numb to big numbers](1a19fcb9-fe64-4371-8922-02e1a8d768e8.md) · *ft*
 - [China dominates global IPO market as Wall Street fails to rebound](e5a43d1d-b62c-4428-b16f-c1fe6b4fb9d9.md) · *markets* (equities)
+- [Jack Dorsey’s Bluesky emerges as latest challenger to Elon Musk’s Twitter](4205dfd0-c02c-4591-b7c3-0076dcc654fa.md) · *technology*
 - [Martin Wong at Berlin’s KW Institute review — Californian psychedelia meets Asian mysticism](f748ffa0-125b-414c-a8fd-6250b93cc2ba.md) · *ft*
 - [A cool, dry place: the best martinis in Manhattan](8ef56421-d42a-475d-a51d-35e6cb988f5b.md) · *ft*
 - [Jeb Bush’s private equity group held talks over selling NSO technology in US](b22379ac-8b8c-4479-bf09-38cf8db8b5d7.md) · *markets* (technology)
+- [Q1 US sustainable fund sector sales wounded by one ETF](f0ec12b5-a8df-40cc-b7f4-d8ed40d758a6.md) · *markets*
 - [UnitedHealthcare loses legal battle against KKR-owned doctors group](6263861f-b054-4c77-8240-64d13348d771.md) · *markets*
 - [How Jamie Dimon won the latest banking crisis](d749ece2-c414-4b10-99ab-055182ff6f20.md) · *ft*
 - [Slowing demand for fuel adds to fears of looming US recession](0557acef-29fe-4354-8ac0-df5890787454.md) · *markets*
@@ -41,6 +43,7 @@
 - [Analysts expect smaller ECB rate rises despite uptick in inflation](088716c0-cbbf-415d-82fb-8ea4ed972354.md) · *ft*
 - [Birchers — cabals, conspiracies and the group that paved the way for Trump](5247f68e-33a2-43ef-848e-56bca6294693.md) · *ft*
 - [Education companies’ shares fall sharply after warning over ChatGPT](0db12614-324c-483c-b31c-2255e8562910.md) · *technology*
+- [America’s cleantech lender-in-chief has a ‘ridiculously good rate of return’](de7f6587-3399-46f4-a1ff-399a777f57de.md) · *markets*
 - [A modern ancient Egyptian temple atop the Met Museum reflects on race, place and space](d3613dfb-991d-4b72-a606-264eb9900680.md) · *ft*
 - [Credit Suisse AT1 bondholders sue Swiss regulator in new lawsuit](2facda29-a68c-459e-b3a2-e797da37e9a9.md) · *markets*
 - [AI pioneer Geoffrey Hinton warns about growing risks as he quits Google](6eccea8b-6d81-45df-a922-574b3249e0d1.md) · *technology*
@@ -52,6 +55,7 @@
 - [HSBC/Ping An: shareholders should brush off break-up call for now](c8ae750a-81f0-496f-b784-8685a5f4b389.md) · *lex*
 - [French unions keep up pressure on Emmanuel Macron over pensions](6e12c93d-7c25-4ee9-ace7-ef749752517a.md) · *ft*
 - [ECB cannot afford to be complacent about European banks](d0ca757d-c7fe-48db-8385-bb1c7fba072f.md) · *ft*
+- [Uber reports rosier outlook amid surge in demand](44c9e26b-db3a-45b2-961c-67fd3d04ff32.md) · *technology*
 - [Icahn group’s shares tumble after attack by short seller Hindenburg](08310b11-5f44-48e2-b0da-f706f38df961.md) · *markets*
 - [First Republic rescue fails to arrest slide in US regional bank shares](32342f88-2d24-4198-90f1-89eb23bd1def.md) · *ft*
 - [M&A bankers: deal drought makes cost increases tough to justify](1387628e-b5a4-4324-9ade-3d3653342bc4.md) · *lex*
@@ -70,6 +74,7 @@
 - [UK-listed Videndum issues profit warning as US screenwriters strike](acce45df-e18e-407d-8b3c-26629c5ac569.md) · *ft*
 - [Google draws backlash from Brazil with lobbying against ‘fake news’ bill](8a4bb131-e792-491d-a348-9dee4de41ce2.md) · *technology*
 - [UK Labour leader drops free tuition fees pledge ahead of local elections](8ad04755-1a50-43ee-aff0-a92b3c22b0a4.md) · *ft*
+- [Indian airline Go First files for bankruptcy blaming US engine maker](42de2bdf-6442-43d1-bdbb-a5ea1a5dfad7.md) · *ft*
 - [Co-founders of Google DeepMind and LinkedIn launch chatbot](08b40743-16d8-4113-8258-147bf9dbce94.md) · *technology*
 - [Generative AI start-up Cohere in talks for $250mn in fresh funding](84bfc44e-d1f3-4b83-9986-ed0d958b5f4c.md) · *technology*
 - [FirstFT: US investors shun Chinese stocks](8942e9c0-d9ab-4fea-ab22-9c04130d0e99.md) · *martin-wolf*
@@ -80,11 +85,14 @@
 - [Pakistan eyes economic relief from Russian oil imports due in May](da3cb887-3c0b-400d-8aad-986a59f652c2.md) · *markets*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](073ae25f-f0c7-4550-a9c6-6d9e970f8a24.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](0a6f0393-b7e1-4625-beef-757884c71760.md) · *ft*
+- [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](10e07e25-4991-48de-a1ca-55f74c2597a2.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](140d518d-e256-487e-872f-e4ddfcdb2fa8.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](1a90cdbc-9e70-4846-80aa-629b71238a93.md) · *ft*
+- [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](1fa795b4-379d-4e79-bd6d-50118c68119f.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](293a3dfd-d5f2-4a76-948c-ff818a81221e.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](2f1c99c5-6719-4cf8-a29b-54d41d03f36c.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](37e68e7e-c8f7-465d-8ba4-40814c35a692.md) · *ft*
+- [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](3a2c8c4e-c991-4e3f-9f31-c908f0020624.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](3a95182a-91d1-49bb-8b86-50261c0148d1.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](44005812-5100-4578-b340-d15bcfaee1fa.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](47e7963d-7f1e-42b2-bd31-22fb8d446cd3.md) · *ft*
@@ -99,12 +107,15 @@
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](6e38268f-88e5-4ae3-9124-0a17f86c5f02.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](7a93d10a-2fec-4841-9c2b-b406f2573bf6.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](804e7915-0354-4fc8-b6ff-b7c1fbd47b8a.md) · *ft*
+- [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](830e1c61-18e9-4128-bbbf-aad6422a2357.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](87448c13-8553-44ad-9174-0942b4ecd565.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](8a490da3-43fc-48de-9ebc-20463253ffd3.md) · *ft*
+- [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](8c11b14f-01e5-41fc-bfb0-b2784708b1ad.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](8ea21413-7105-4cc9-9c13-9064d2059873.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](978a0c2a-2242-4158-8c27-fb90832cd272.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](a8c1f634-3c7a-4bfb-9941-e565388e8717.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](a8f97960-327f-4031-9da9-18621db71b93.md) · *ft*
+- [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](abb3fc29-82fb-4038-8bad-34dcc4cd1fc8.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](ad45ef11-0475-4cd5-b9ef-926a5a5734ba.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](b7a1c220-506e-4811-826d-889d4ab40343.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](c41859ac-b643-4f80-a17c-2c41eb872c1f.md) · *ft*
@@ -119,6 +130,7 @@
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](e74d8677-7843-4905-9eec-76680e0b3b1e.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](e902b3ea-d10f-484d-bce1-d99b8c25e951.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](e90a0954-91b8-4876-a668-bdecac6f76d8.md) · *ft*
+- [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](e99a43d4-3a9b-4b5a-948f-107cf9ff3024.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](eeb8a2d8-da9c-4951-ae4c-bc43fb0f8056.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](f7a8dc55-42fe-4c7d-9df1-9e040de869bb.md) · *ft*
 - [Live news updates from May 3: Fed raises rates 25bps, Russia accuses Ukraine of Putin assassination attempt](fa3ebb57-789e-4ce8-afb3-6ec509bb227b.md) · *ft*

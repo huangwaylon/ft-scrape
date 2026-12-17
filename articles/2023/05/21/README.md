@@ -1,29 +1,40 @@
 # 2023-05-21
 
-36 articles · [May 2023](../README.md)
+66 articles · [May 2023](../README.md)
 
 - [Jamie Dimon turns tide of criticism over JPMorgan’s big spending plans](5e919805-414e-401e-a40d-82d31e7e9d6b.md) · *ft*
 - [Warsaw seeks to win back farmers after Ukrainian grain fiasco](a5826534-3805-42d0-a2b6-9e40aa5e3190.md) · *ft*
 - [Four stunning summer escapes by the sea](25d9b009-738d-4c0e-a4b0-fa58c108bb04.md) · *ft*
+- [Ryanair’s O’Leary pledges growth push by stealing European market share](23a6430b-787e-41c2-a610-0427f751bcd2.md) · *ft*
+- [Life in the age of mass lay-offs](5cb79020-4c9a-4719-a15d-cf1b008f5820.md) · *ft*
+- [UK net migration has more than doubled from pre-Brexit levels, figures set to show](d06d83e6-15db-4f47-a080-a8d4d2c2e6e8.md) · *ft*
+- [‘We need to put a brake on’: Iran’s hijab turmoil unsettles religious conservatives](bdad666e-d57d-4174-8522-1fa0a7493f0e.md) · *ft*
 - [Niger president defends French involvement in Sahel region](605566e8-4542-426a-af90-f5ceb8d6d7e7.md) · *ft*
 - [Europe’s politicians impose price caps to address soaring food costs](133ca49d-b25a-47ee-9bfa-d8c2f62a5f3b.md) · *ft*
+- [New Rolls-Royce chief says one of group’s key units had been ‘grossly mismanaged’](3436ab7e-728f-4ca0-9cde-d51ab2c4b90e.md) · *ft*
 - [Workcations: good for leisure stocks — if employers tolerate absences](ec248b58-5fed-4670-a31e-0da69f1441b2.md) · *lex*
 - [Putin claims capture of Bakhmut as Ukraine insists battle ‘not over’](5950d5d5-26b4-4b8b-a4c6-9dfbd62e9a99.md) · *ft*
 - [G7 disappoints on climate progress without deadlines on gas and coal use](18ae7257-dd02-4965-9de9-faec5e339be2.md) · *markets*
 - [Milk mark-ups hit 30-year high at UK retailers](5319ac37-6863-40c4-8a08-184048c32198.md) · *ft*
 - [Zelenskyy seeks to win over Brazil and India at G7 summit](3a6bba72-11f5-489d-8ce7-bde33c8f413a.md) · *ft*
 - [Rishi Sunak to consult ethics adviser over Suella Braverman speeding claims](9c48ba44-dde7-454f-8229-62464fe3eae4.md) · *ft*
+- [Is China’s economic rebound sustainable?](1af9e72d-7838-42a9-b219-89fe16894f8f.md) · *markets*
 - [The American way of making crosswords](89173b90-c744-4041-bc70-5a51d6ea1d6a.md) · *ft*
+- [‘Unstoppable’ Manchester City capture England’s Premier League crown](ddd7732f-5359-4fc3-877f-1d73b1cfd082.md) · *ft*
 - [Greek prime minister Kyriakos Mitsotakis routs rivals in parliamentary election](3813adf2-8531-47f8-b7b9-7a5e465167d3.md) · *ft*
 - [The UK and European electric vehicle trade](523a2be7-41fa-40ce-a8f3-105875d590f3.md) · *ft-view*
 - [Doom-mongers are wrong to underestimate the European economy](5ed77bad-82bd-4896-b914-e2ef73ca3a88.md) · *ft*
+- [‘Boomy’ talk about the Chinese economy is a charade](26f82e8f-654f-4bb5-b1a2-1256f7d5f46d.md) · *ft*
 - [Martin Amis, writer, 1949-2023](e812152d-bea9-43d7-a3fa-553daf26e331.md) · *ft*
+- [On America’s ramshackle railroads, Republicans concede the limits of the market](61bd0ba2-ac63-44c9-ad98-393e6d8355a6.md) · *ft*
 - [China bans Micron’s products from key infrastructure over security risk](e6a8e034-cbc2-4267-9b41-b7670db7d130.md) · *technology*
 - [Sinn Féin cements place as Northern Ireland’s largest party](c9098f9f-9718-4136-afcd-8a69100ac950.md) · *ft*
 - [How Volodymyr Zelenskyy upstaged G7 summit to confront Ukraine doubters](c35023a2-b68e-449c-b60f-4a593cc067dc.md) · *ft*
 - [Joe Biden expects imminent ‘thaw’ in China relations](251f5e02-e375-44ed-af72-2eeae375b0cd.md) · *ft*
 - [British gardeners warned new border checks will cut choice and raise costs](8b51b53d-fec5-47c3-9d33-e5383fa950de.md) · *ft*
 - [The ‘barbarians at the business school gates’](a0720295-4b12-4aee-ba07-4c5f1263f7d0.md) · *technology*
+- [Learning leadership from the inside out](f4711df0-1b01-4d1e-a29a-ce660de489eb.md) · *ft*
+- [FT Executive Education Rankings 2023: Europe on top](fcbf2328-86e9-47ea-8b49-aba158cffbe9.md) · *ft*
 - [What can a Buddhist monk tell us about business?](b272977c-0865-4eca-9d04-8e721080e91f.md) · *ft*
 - [Executive Education 2023: what’s in the report](c30e2ba1-81e5-4960-ae81-4cb913f4a92a.md) · *ft*
 - [FT Executive Education 2023: Top 50 combined ranking](2d1e2e8f-66e3-4db8-b655-9b43d7f423c4.md) · *ft*
@@ -31,10 +42,29 @@
 - [US companies pull forward bond deals amid debt ceiling nerves](61d6e053-9880-4392-b2db-f1fa53a0a6a4.md) · *markets*
 - [European asset managers take on McDonald’s over antibiotics](b8f67acb-e38e-46e4-9dba-9022caa00763.md) · *markets*
 - [Keir Starmer promises Labour will get the NHS ‘back on its feet’](0ae51cab-ccc6-4163-b8d6-a572f81de641.md) · *ft*
+- [FirstFT: Legal firms Allen & Overy and Shearman & Sterling plan to merge](14a3d6cc-18cb-4bb9-9d8f-2c77882dd178.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](01209634-7dc9-41b9-a85f-a11de2c7747a.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](02bf40f8-c08d-4fb2-8b01-84b87dcf9bc7.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](05eb3210-6987-4fa8-8a74-ba8b232b45a2.md) · *ft*
 - [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](33627bbf-98c1-4945-8c38-e60f38339ce7.md) · *ft*
 - [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](38055021-c9a9-4a04-9362-1b88cbfd20e0.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](3c09266a-b149-4796-ba64-784c88991346.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](3fae89cb-e631-4174-85db-a1f9301ac569.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](3fe73713-bd04-4bd9-bac2-7f7398fafff2.md) · *ft*
 - [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](54e10e33-3db6-4ac0-a43e-736d68f2c15c.md) · *ft*
 - [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](54f17cb9-ddc9-42ad-a95f-848ab9153226.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](5f012a70-79e1-4a1e-94f7-d43030ed03a7.md) · *ft*
 - [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](610e0134-31ee-40d7-a9f4-b386e4b336ed.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](6879fad8-65c1-45b7-9728-6b778ef8f406.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](7b3bbb6d-04b4-41ba-b29e-9e5b51640e5f.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](815d62d0-1210-4f37-9dad-f998f9e34c07.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](86ba8821-3db0-47e4-a03b-5b2749b5d6b9.md) · *ft*
 - [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](91f0b2b0-ea39-4f53-803b-c6c1ef7b567d.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](948f71e7-22c3-4cd6-bf45-ef89875e4acd.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](a1f65a4b-da98-44b3-a69f-ee7a3164d3f5.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](a2fbab14-73dd-4387-a1fa-7dff41c85ba1.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](c305bd78-b00e-4121-9ce7-c47a2dfdbd38.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](c574ae78-a28a-4196-be2f-21df28603a25.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](ccb22cc8-9a49-476a-8e0b-ccff64746e78.md) · *ft*
+- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](d1973812-86d5-4a3b-922f-3e28d14ef9de.md) · *ft*
 - [College leaders in England sound alarm on T-levels](018c0950-f634-4e3d-baf9-e3bf3818cde9.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-05-01
 
-138 articles · [May 2023](../README.md)
+144 articles · [May 2023](../README.md)
 
 - [Letter: Has Yellen inadvertently encouraged Beijing hawks?](dd66a99a-e9d9-443d-bd61-22c5c5d210bf.md) · *ft*
 - [Letter: It’s time we spoke about those NHS staff pensions](cc596893-852f-47fc-a37d-98545fb45567.md) · *ft*
@@ -18,6 +18,7 @@
 - [UK government to water down fraud proposals for tech groups](6da65e87-e7ab-483c-ac10-5afe8b16340e.md) · *markets* (technology)
 - [UK employers push to cut pension scheme payments after rates windfall](dca602c5-b447-4087-a524-59dcc0797c09.md) · *ft*
 - [First Republic in limbo](ac3776cd-7bbc-4c42-a168-eac03445d93f.md) · *ft*
+- [Moderna co-founder calls on US politicians and judges to stop questioning science](d3bd8e9a-3c6e-4477-a29a-4a33be662300.md) · *ft*
 - [A horticulturist’s green-fingered guide to New York](a17d6c08-6b2f-40eb-8e88-45840b9b7fc2.md) · *ft*
 - [The best new sci-fi: action-packed plots and pure ‘nerdstalgia’](0ca60cb5-3de3-4382-941f-1c05312b4356.md) · *ft*
 - [‘Sport can unite us’: Northern Irish stadium looks to Euro 2028](2c21a4e5-603b-4a06-b663-d18aa39f8974.md) · *ft*
@@ -27,6 +28,7 @@
 - [Total’s chief tells investors European listing to blame for oil group’s trading discount](5de5be09-347e-4624-be4b-efe9a951b8b9.md) · *markets* (equities)
 - [Labour has leverage to carry out private equity tax reform](65a72a73-cba8-420b-9401-12aa1265e626.md) · *markets*
 - [Getir in talks to take over German grocery app rival Flink](23858b1a-b105-416d-859b-be3f95cd4290.md) · *technology*
+- [The ECB’s inflation dilemma: can Lagarde silence her critics again?](8b54c759-ff4a-4f08-a182-c999b6344a52.md) · *ft*
 - [Brazilian rapper Emicida brings his laidback songs to London’s Barbican](90cf310c-dab5-41bf-9d03-cf77238709e0.md) · *ft*
 - [Maurice Béjart triple bill, Paris Opera Ballet review — choreographer’s works make welcome return](bafb8674-d73f-4c33-a4c4-bab0b063ddb5.md) · *ft*
 - [China’s local governments stuck with bill for neighbourhood surveillance](9faca4c4-1424-4f3a-a6c5-ae5b01040aed.md) · *ft*
@@ -60,6 +62,8 @@
 - [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](4ef47094-3db5-48a1-a3ac-ad2f1c2afc04.md) · *ft*
 - [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](840a834d-58d4-4c82-807d-41c3f6cc028b.md) · *ft*
 - [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](96d7f9bc-7b10-4e51-826b-14255f1f946b.md) · *ft*
+- [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](9d226a64-8dda-4e35-8765-85d775ab3ae7.md) · *ft*
+- [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](9fbfd54c-c071-418a-9a01-9e60961889e2.md) · *ft*
 - [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](a46fdc97-84da-4db4-a866-9e6be617c559.md) · *ft*
 - [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](bcd593e9-7625-4634-9a48-0dc030f4d4c5.md) · *ft*
 - [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](cc481ad3-7e77-4183-98e4-864211771a0e.md) · *ft*
@@ -103,7 +107,9 @@
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](272761ae-4197-47cb-ab00-468c957b1e2f.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](2985c1b1-7f05-429f-b9de-1ac37fbfc7a8.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](29fd2414-8066-466c-9dc3-06d4fa157e40.md) · *ft*
+- [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](2d2250aa-a3fa-415d-9b2d-a22fae763387.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](3815e842-aff8-42b6-818a-ee5c8dc253db.md) · *ft*
+- [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](3a5a5563-fe79-471b-89e6-c15ddbd00461.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](3a6d251d-aaf5-42ef-8024-a61539351722.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](3d538f27-a28a-42d3-ba16-d83aa2654b1e.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](3e8f22bd-24c2-4573-ac7e-c0f3958b7c49.md) · *ft*

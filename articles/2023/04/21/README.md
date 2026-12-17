@@ -1,6 +1,6 @@
 # 2023-04-21
 
-171 articles · [April 2023](../README.md)
+173 articles · [April 2023](../README.md)
 
 - [Chinese publishers ditch US books as geopolitical tensions mount](8194d0ce-2410-40bc-8a98-89cfe7dbcf72.md) · *ft*
 - [Letter: The satirical headline that greeted Obama’s election](d784c0e0-9a28-46d5-8787-bd093f20e86a.md) · *ft*
@@ -92,6 +92,7 @@
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](7c170f60-7186-4a59-8d96-eb371a5d8e4b.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](894cbc1c-17bc-437c-9bc1-fbd4c4d2bc18.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](8d10ea96-2b47-4c8c-b1f1-cce942bf43d7.md) · *ft*
+- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](a2c5d517-b580-4f04-8086-195a5d284e6d.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](a505ea60-62dc-49df-97f0-390cdcc4a589.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](a5c6df6a-60dd-41db-b995-c16fb42bca37.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](aa3c0751-f9ab-4063-bf65-c2fd9f3ca343.md) · *ft*
@@ -108,6 +109,7 @@
 - [Coinbase considers US future as crackdown rolls on](4ab352b5-5152-424a-80e4-ab3f3a995415.md) · *markets*
 - [FT Weekend Quiz solutions](c7a7c95c-5a01-4e35-964c-19911eeb33c2.md) · *ft*
 - [Norman Keevil: Super shareholder blocking Glencore’s bid to create mining giant](05a79f72-ba51-43cc-af6b-87f3bf928d4e.md) · *ft*
+- [FT Weekend Quiz: King’s Bench, Salt-N-Pepa and New Jersey](be2651fe-18e7-4d46-86f1-9983b05aa7c1.md) · *ft*
 - [UK economic activity picks up at swiftest rate in a year](fa9651d2-1289-4c42-9c06-7ba405901b8d.md) · *ft*
 - [FT Weekend Magazine Crossword Number 636](3ec38219-e29a-4d8c-8f56-1ac1ebdc3e98.md) · *ft*
 - [Russia accidentally bombs own city near Ukrainian border](9012a73d-3cdb-4ce8-9aea-3ca4af64fc13.md) · *ft*

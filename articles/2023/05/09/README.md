@@ -1,6 +1,6 @@
 # 2023-05-09
 
-116 articles · [May 2023](../README.md)
+137 articles · [May 2023](../README.md)
 
 - [Can Volkswagen win back China?](afad4566-6404-483e-934f-c905507bf1d0.md) · *ft*
 - [Thai election pits Shinawatra dynasty against military rulers](01565e62-360a-47f9-910b-67055bf92c83.md) · *ft*
@@ -8,7 +8,9 @@
 - [JPMorgan claims Jes Staley thwarted efforts to sever ties with Jeffrey Epstein](4fbd7271-2c08-49d9-99f0-ce26b4ea9a4a.md) · *ft*
 - [New wave of strikes set to disrupt UK rail services](fe2df6ec-cd97-4744-a17b-17f35b44a49f.md) · *ft*
 - [US firm aims to cut investors in on $1.2tn diamond market](1d779dde-7ff3-472d-9d44-5942010aeea3.md) · *markets*
+- [Bank of England set to raise interest rates to highest level since 2008](984bf7bb-8782-402f-bf4a-70ff90fbaf70.md) · *ft*
 - [US lenders warned that commercial property is ‘next shoe to drop’](a77695ac-a516-4654-8e0f-5aeb4f4fff71.md) · *markets*
+- [Sand shortages push up cost of jam jars and fracking](da751338-81a8-45c6-bf2e-acd97980145a.md) · *markets*
 - [Barclays’ cull of 21 ETNs puts structure on shaky ground in US](67b76f8b-663b-4d05-ac20-68327142cb87.md) · *markets*
 - [Men have lost the art of dressing up to go ‘out out’](e15e4c49-0d2c-466a-a13d-dc2cc59586e3.md) · *ft*
 - [Global task force established to tackle online sports piracy](e5cee07d-dbc2-4223-9933-af9e326880f7.md) · *technology*
@@ -26,6 +28,7 @@
 - [Debt worries ripple through Milken’s dealmaking soirée](4fab0e76-5497-48b3-8938-cb792f4ee4db.md) · *markets*
 - [Kemal Derviş, economist, 1949-2023](508fe67e-7bff-4a9f-8713-2bb9c8e681a7.md) · *ft*
 - [Jewellery to unblock your chakras](24c8312b-7c9e-46a7-b867-2ec622b4b689.md) · *ft*
+- [Hacking your bills](be0e9102-6828-41f0-8e8d-21d4971ce00c.md) · *ft*
 - [Is commercial property the ‘next shoe to drop’?](f814cb7d-87a1-40b0-b1a3-bebe28f71dda.md) · *ft*
 - [Night School, Class 4: ESG reshapes the boardroom](3eabb5a4-dfa2-48be-8439-82a0496bdc7b.md) · *gillian-tett*
 - [FTAV’s further reading](3e351f54-fbf8-4bf4-b606-8b166db26134.md) · *alphaville*
@@ -38,6 +41,7 @@
 - [China’s imports fall in April as clouds gather for economic outlook](0e8a463e-1471-4d5d-b4c5-9994b9eee106.md) · *ft*
 - [Glencore plans Europe’s biggest electric car battery recycling plant](ab593cac-5f7e-4b70-904d-94cc0251aaeb.md) · *markets*
 - [Saudi Aramco plans performance-linked dividends despite drop in profits](42b7f432-59f2-406d-83a5-f08d99081603.md) · *markets*
+- [China expels Canadian diplomat in retaliatory move as tensions deepen](c4e81bca-837e-4e49-b033-53b52d9355f2.md) · *ft*
 - [No good options left for Rishi Sunak](1fce5582-413e-402a-8b79-bf5e181afab1.md) · *ft*
 - [Militant commanders reportedly killed in Israeli strikes on Gaza](edcb3945-8c45-4c34-8c0d-e4b3be777806.md) · *ft*
 - [Deloitte under investigation by UK regulator over Joules audit](86e7d370-21b1-4464-9d0f-fbf92b559a4d.md) · *markets*
@@ -46,12 +50,15 @@
 - [Joe Biden urges Republicans to drop default threat in debt ceiling talks](974627a2-2815-42c1-b1a1-a56067856c76.md) · *markets*
 - [Direct Line warns of fresh pressure on earnings from inflation](ac79e473-62d0-4042-b05f-9eea6e106070.md) · *ft*
 - [Research unbundling in the Age Of Content](52f7c6e7-43a7-4427-9cc6-e11b141ecc77.md) · *alphaville* (markets)
+- [Congress must act to protect smaller banks from investor nerves](caae5e89-4f6f-4ec8-94c7-0c15ed4592fa.md) · *markets*
+- [Imran Khan arrested by Pakistan anti-corruption force](df03e73c-f791-4239-860e-f8aea1dc32a0.md) · *ft*
 - [Chess: New world champion Ding takes on elite in first test](0d823a1e-8161-48af-bca7-034ae001c24a.md) · *ft*
 - [Vladimir Putin defiant over Ukraine war at modest Victory Day parade](81faf99f-f1d9-435d-933b-e4a129bc027b.md) · *ft*
 - [The west’s handling of the pandemic beat its own expectations](e446eeff-4a57-4be0-836b-8a4fb51f7160.md) · *ft*
 - [In search of the ‘village of the elephants’, deep in the central African rainforest](efe20f8e-c826-4f19-850d-a393686366ca.md) · *ft*
 - [Weak Chinese demand pushes iron ore prices to five-month low](54e4bb3c-caf1-4da2-843e-6f18f54050d2.md) · *markets*
 - [LinkedIn China: exit saves owner Microsoft political grief](54615909-9a8a-4a07-98f4-74dc60b0e390.md) · *lex* (technology)
+- [Welcome to Substack, Zoltan](d19a6246-c2ee-4286-92dd-e111f97b0816.md) · *alphaville*
 - [A walloping set from impish Italian rockers Måneskin at London’s O2 Arena — review](afe530c3-46ff-4357-8aab-74cf0d9bc31e.md) · *ft*
 - [Ryanair to buy up to $40bn worth of Boeing aircraft and create 10,000 jobs](0f7482c0-c4a5-48b7-8cd8-c21437686f8c.md) · *ft*
 - [Activision Blizzard hires legal heavyweight to fight UK’s block of Microsoft deal](209f948f-9101-4977-a4c5-16c77d1ca07c.md) · *technology*
@@ -60,6 +67,7 @@
 - [The threat and promise of artificial intelligence](41fd34b2-89ee-4b21-ac0a-9b15560ef37c.md) · *martin-wolf* (technology)
 - [Direct Line: new chief executive must repair dented car insurer](a5cb43d3-e872-4e3c-a637-ef612dcd21bf.md) · *lex*
 - [UK haulage industry forced to train army of homegrown drivers to cope with Brexit](13a0a9f5-5db6-488c-9860-18bd74fd2572.md) · *ft*
+- [Water companies to be fined for failing to monitor sewage spills from 2025](cfc33120-3c9d-4001-88b8-3005814828a2.md) · *ft*
 - [England’s water companies face day of reckoning](e5fb3f44-d28a-482e-ba68-9924ac32146d.md) · *ft*
 - [GB News broke broadcasting rules over Covid claims, regulator says](21b0e03f-f802-41dd-82ae-d2d2208b26bb.md) · *ft*
 - [UK ministers to bring forward bill stopping councils boycotting Israel](9ccb1ae3-0a22-4fec-97a4-2105fd956dc6.md) · *ft*
@@ -69,9 +77,12 @@
 - [Tempur: restless manufacturer hops bravely into bed with Mattress Firm](aa0ea9af-cb44-4141-a483-6d3974831b2e.md) · *lex*
 - [Apollo: alternative credit group must dispel fears of an ‘annuities run’](6d6d9a5e-b055-4fa9-a8da-cc0e775e79f2.md) · *markets* (lex)
 - [Tesco chair John Allan and CBI’s law firm in war of words over misconduct allegations](865bd66f-9378-4119-a784-1c4d502a36fc.md) · *ft*
+- [China’s raids on foreign firms hurt its own interests](f956ab7c-7980-44e4-b2b4-5f101398e2b3.md) · *ft-view*
 - [Indonesia emerges as world’s second-largest cobalt producer](aae97af3-02ac-4723-a6fd-dbb0e5de55ff.md) · *markets*
+- [London mayor demands review of Met police coronation arrests](fedcd393-bb25-497a-b30c-1595e39056f8.md) · *ft*
 - [US says it disrupted malware used by Russian spies to steal documents](47118f1b-1caf-4f18-b092-80da2c2db1bb.md) · *technology*
 - [Canadian-led consortium plans to bid for Teck Resources’ coal business](9b3c9df8-6f65-4ff2-af38-44146fd5c5dd.md) · *markets*
+- [Donald Trump ordered to pay writer $5mn in sexual abuse lawsuit](933d458d-104d-4286-862d-888a55ad0ae6.md) · *ft*
 - [Sunak suffers setback after missing target on cutting NHS waiting lists](0e7cacb0-534b-437f-8feb-520943599e29.md) · *ft*
 - [High-spending holidaymakers fill airlines’ first-class and business seats](6bd19362-f890-4370-af84-f3130e505e1c.md) · *ft*
 - [Colombia doubles down on shift away from oil and mining](d489c7d6-0813-460a-adde-f7c458be510a.md) · *ft*
@@ -81,16 +92,21 @@
 - [Tucker Carlson plans to relaunch show on Twitter after Fox dismissal](fc9d5479-3652-48e3-9d23-c7a649ba4608.md) · *technology*
 - [Why your skills matter more than your degree](1a04f0ef-c4dd-49fc-ad13-cbb61106982c.md) · *technology*
 - [Why your skills matter more than your degree](daea5356-2c47-4861-a96b-fbcc1b1e5597.md) · *ft*
+- [Government adviser calls for Post Office board to resign](e1908730-4381-4222-ba61-5f8009bd4180.md) · *ft*
 - [Rivian stands by production outlook amid EV start-up jitters](40f39b4f-8c51-418b-8456-781b11ce516c.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](10e1960a-1a94-4757-9bc4-a675d3790698.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](1dd203e8-6001-4a41-816a-7af476f44383.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](255d1d06-195a-4a27-9262-c58fcdd5918b.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](337d56f1-560d-4ec9-a3e9-86dd876a184e.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](3d00252f-4c50-4757-bc33-f56bc4520eaa.md) · *ft*
+- [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](41cab4b5-de25-4053-8e28-dca462843761.md) · *ft*
+- [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](4ea53121-5bc9-48cd-8936-05ab29088fe4.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](5687594f-d9e0-48fb-8765-b20a8453d3cd.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](5746118e-76a5-4681-9d43-38068d16899f.md) · *ft*
+- [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](598b4ecb-bd99-4bba-8892-92e0d66c2328.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](5b321b91-a90f-41a8-bda3-2476d73a6cc2.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](69d6b080-fe48-49ac-aa34-2dbd52e3e1e5.md) · *ft*
+- [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](744ca97b-b54a-4c54-94ae-9032040a34c1.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](7686a809-ff42-4d5a-bd28-c886f0383c52.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](7782d0e7-c8f8-467b-8aa2-abe3f0200e50.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](78c715c1-658e-490a-8f3e-ab273073e337.md) · *ft*
@@ -106,9 +122,14 @@
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](b118b9be-a250-483b-90b7-15e0ec21b478.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](b3b2531b-5fad-4671-88b5-64de7c3cc9d2.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](b518b835-f58b-4cc8-b589-8160280dea26.md) · *ft*
+- [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](b5354b48-15e0-43fb-87ab-0064d51c8d88.md) · *ft*
+- [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](be9ece4e-c327-461f-b436-ff903943473c.md) · *ft*
+- [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](c7e4b614-1aca-4c66-925b-0f89e4194b8f.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](ca5225a8-7cf4-4be8-bda5-ff898b55f95c.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](ce0041b6-9132-45a2-8df8-1301f1aef74b.md) · *ft*
+- [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](d13b21e7-7d32-48a4-96c7-70e388417619.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](d2071eb7-7968-4e52-8501-cf1c65143b0e.md) · *ft*
+- [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](e33b52b9-767e-45b6-9cf5-a840a6512b40.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](e7b868a2-0d7f-4e25-9ba7-0cf3c9e70f06.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](f3ad4ec4-5974-4405-887f-5abd8ee70005.md) · *ft*
 - [Live news updates from May 10: US inflation eases, Ukraine claims counterattack close to Bakhmut](f4f12913-4d7f-44f1-84ab-0c2c2af28d75.md) · *ft*

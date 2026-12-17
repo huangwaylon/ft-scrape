@@ -1,28 +1,116 @@
 # 2023-05-24
 
-24 articles · [May 2023](../README.md)
+112 articles · [May 2023](../README.md)
 
+- [Samsung faces threat of first-ever strike amid chip slump](eb3ff076-f098-40a2-9a0e-6b1a03db4970.md) · *technology*
+- [Dominic Raab announces he will resign from politics at the next election](f5d6c404-55a6-4bb5-840e-fde18ab1aa1f.md) · *ft*
+- [EU sticks with post-Brexit clearing trade deadline despite objections](b46783af-f360-44de-afa0-a0d62cae1687.md) · *markets*
+- [UK oil and gas workers remain sceptical of ‘green jobs’ revolution](44e3c864-3ad0-4297-94f9-6a07e29c1145.md) · *markets*
+- [A biker’s tour through hidden Vietnam](4dda9b09-b6fc-4da7-bc9c-8c6bd65e1264.md) · *ft*
 - [Spotlight turns to coal at Glencore as pressure mounts on climate plans](3ef4a51e-f209-4fd5-9084-f029723bae3c.md) · *markets*
+- [Labour rights — an Amy Hwang cartoon](48c3bb8e-be31-4fbc-bb89-e47b80236cd7.md) · *ft*
+- [US regional banks swap $220bn in deposits to soothe insurance nerves](5ff8b990-ae08-4cd3-976d-d37a9035d38e.md) · *ft*
+- [The new gold boom: how long can it last?](2b31029a-2fed-4e22-89a5-45f881c401b0.md) · *markets*
+- [Everyone’s pouring money into private credit](49587ef6-901e-4e0a-ab25-43c1677b143c.md) · *ft*
 - [Investing in AI — hype and hope](08d45b0a-3d8f-43a8-bf46-5e2ffb7185e1.md) · *markets* (technology)
+- [Happy staff often make for satisfied shareholders, study finds](b97bc980-8bc2-412a-b429-a2e836b17cf4.md) · *ft*
+- [Chip wars with China risk ‘enormous damage’ to US tech, says Nvidia chief](ffbb39a8-2eb5-4239-a70e-2e73b9d15f3e.md) · *technology*
+- [UK fund giant L&G bets on Ecuador’s Galápagos debt experiment](e895761d-63c6-44e7-84d8-ca6dd89a6a20.md) · *markets*
+- [The Economic Government of the World — an end to globalisation?](56e83591-bb57-4014-aa70-e200ba398551.md) · *ft*
 - [Investors bet Fed will keep interest rates higher for longer](002edc0f-44be-43c5-9b52-99e1ae234a6b.md) · *ft*
+- [Hylton Nel, Charleston — pioneer potter who still crosses boundaries](59f076c1-caca-4350-bd74-37f063d928c8.md) · *ft*
 - [Paris Olympics organisers hit back at critics over ticket prices](e69bf189-2156-4af4-a239-620cbe527709.md) · *ft*
+- [South Korea asset manager blames BNP AM joint venture for slow ETF start](96cff6b6-1d1d-4346-9ffc-305589e6219b.md) · *markets*
+- [A new gold rush](c7d842e4-0a6b-4f55-a957-4ca5eb860dae.md) · *markets*
 - [Does anyone want a digital euro?](c39b0da8-568a-4a0a-a41e-2ae26ff58eda.md) · *markets*
+- [A new gold rush](97392021-b743-4d85-a3ea-e549949c9fea.md) · *ft*
 - [US debt ceiling fears knock stock and bond markets](89a3069d-f9ab-4c50-9be1-9494ffac668e.md) · *markets* (equities)
+- [FTAV’s further reading](5a32e872-d9e4-451d-aadc-69f5bca6c0e5.md) · *alphaville*
+- [Why the EU’s plan to protect key industries spooks free traders](4b9de125-c608-403e-99e9-687b19f178c2.md) · *martin-wolf*
+- [After the debt ceiling deal](54389e5d-7881-49f7-9c0d-f35781fe8485.md) · *unhedged* (markets)
 - [A beginner’s guide to getting away with accounting fraud, part two](46803403-2888-459b-80f7-81e57fbd6cfb.md) · *alphaville*
+- [Does anyone want a digital euro?](aa108857-4976-4e65-bcc4-6640fbb36654.md) · *ft*
+- [Marks and Spencer lifts sales as turnround strategy bears fruit](f509948f-0a78-4f08-9d3b-e968ab725a77.md) · *ft*
+- [Five banks broke competition law over gilts, UK watchdog provisionally finds](3ead7180-fffd-4caa-b48f-0f767522d802.md) · *markets*
 - [Embracer’s shares plummet after $2bn partnership deal evaporates](d4452cb1-c046-4181-9e2c-f1e8e6373285.md) · *technology*
+- [Ofcom allows BT’s Openreach to lower prices despite fierce pushback](c3b9f5e8-a67d-40ac-bf99-fa13cfbbebc7.md) · *ft*
+- [Partygate and a government crackdown on overseas students: old stories return anew](fe560c7d-04bc-4e24-aaa8-dcd866df895d.md) · *ft*
+- [The Chinese youth unemployment phenomenon](420b28b6-6db9-475d-b3c3-b5685516a06f.md) · *alphaville*
+- [Rishi Sunak decides not to launch ethics investigation into Suella Braverman](bc8c4b2a-8151-4f70-8090-6867c1dbe3b9.md) · *ft*
 - [The perfect menu for your first summer meal outdoors — Ravinder Bhogal recipes](3cb3ceb5-806b-4a5d-b6e1-703ba364e3d2.md) · *ft*
+- [South Korea warns US could ‘overburden’ its chipmakers with China limits](5602cb1e-0dcd-4c7f-bed4-d6a9a5887d00.md) · *technology*
+- [Pray for gilt traders](147e650e-90e4-4017-9c83-75f53feb484d.md) · *alphaville* (markets)
+- [We can’t wait for consensus on climate rules, EU finance head says](cdf80cc6-ed02-4086-bead-067effaa8200.md) · *markets*
 - [Australian government refers PwC tax leaks scandal to police](ca2dd8fc-b3a4-43fd-a474-d600f4498687.md) · *ft*
 - [Israeli budget agreed after Netanyahu secures coalition support](3c87f3ff-d1d5-4bff-8727-e89eb16cf26c.md) · *ft*
+- [Van Gogh’s Cypresses, Metropolitan Museum — the perfectionist behind the wild genius](3b85c7dd-8fac-470e-8617-4540fc078370.md) · *ft*
+- [The Lex Newsletter: Hydropower — it never rains but it pours](9013bbc9-3d21-4bda-a2e3-2ed884e209c7.md) · *lex* (martin-wolf)
+- [Aviva’s private health cover sales jump 25% as NHS struggles with backlog](cc23bc47-84b3-4ff1-b81f-3a137e699f76.md) · *ft*
+- [SSE increases multibillion-pound investment drive in clean energy](704ff066-3bbb-46e0-a08e-60a253cc7ae0.md) · *ft*
 - [Don’t treat crypto like gambling — even if it is largely pointless](5f2737fc-3470-4436-8ddb-9d44d93a656c.md) · *markets*
+- [Citigroup abandons long-planned sale of Banamex to pursue IPO](fcbf0737-acf8-470c-9e9c-d8eae4a8e996.md) · *markets*
+- [Is the UK once again the ‘sick man’ of Europe?](508dee91-f42f-4662-892c-bb7219f02401.md) · *ft*
+- [Tate Britain’s rehang puts politics before art](d4913a2f-a669-421a-ab84-0fefc27fdb12.md) · *ft*
+- [Bridge: At duplicate, balance contract security with aspiration for maximum tricks](361c199a-eb75-413f-9d1b-31dc448e51da.md) · *ft*
+- [London rent rises outpace record UK increase in April](44ff4b31-962c-4a1c-947c-dde3e0da879c.md) · *ft*
+- [Meet the pizza-loving diplomat behind Antigua News’s big Credit Suisse scoop](94430e6b-711a-4307-9344-300835529c2b.md) · *alphaville*
 - [Television can’t get enough of real-life court cases](58e35095-e120-4aa0-ad74-7bc845e28745.md) · *ft*
+- [Ruth Wilson’s stunning 24-hour performance in The Second Woman — review](700a7d5b-fd67-4998-9467-def85edb6dd5.md) · *ft*
+- [Chief learning officers’ insights sought](14609654-d670-4d37-8181-cf50823dcbd1.md) · *ft*
+- [AI-based ‘digital bridge’ enables paraplegic patient to walk](c58b3254-4fe4-4c89-b425-e933f73ef2c3.md) · *technology*
+- [We should all be worried about the ‘financialisation’ of our world](2672c4a8-7076-49be-94e3-532c847c0f6b.md) · *gillian-tett*
+- [‘Passing the debt ceiling is like passing a kidney stone’](dc4fd704-e577-4741-a7ae-ec7950c9ad55.md) · *alphaville*
 - [Traders predict more trouble ahead for UK bond market](04b15997-c4a3-4ad1-9244-db0fbb68b537.md) · *markets*
 - [European governments need to start taking defence innovation seriously](2bb42436-c85f-42b9-a945-9cd0464a9c37.md) · *technology*
+- [Infant formula producers probed by FTC over bids for government contracts](13f389c6-38c3-4581-8ce1-b94dc07abd6b.md) · *ft*
 - [Five gadgets to help you get crafty](1b9ecdd3-bef6-4fd8-b61d-c917a793b7a7.md) · *technology*
+- [Driven to distraction: the curse of meetings and smartphones](e5d0affe-7f29-4725-9e14-f8ea587edb8b.md) · *ft*
+- [Newcastle United eye shirt deal with Saudi events company](3d1cb8ab-56e6-473f-96ca-a183fd111451.md) · *ft*
+- [Lidl pay boost underlines UK wage growth pressures](ab75f606-668e-4d7a-91bd-9cbfd2baa2a4.md) · *ft*
+- [Markets get the jitters as UK inflation proves stickier than expected](abc452d4-a06c-4140-888a-cd1454c311c5.md) · *ft*
 - [The Bank of England needs to improve its communication on inflation](d49fadcd-baab-407a-9cfb-a3ac94cb55c0.md) · *ft*
+- [As jobless men flee abroad, Albanian women embrace new freedoms](d1d9d3d2-cd9b-485f-a108-68b65576c638.md) · *ft*
 - [Investors can play their part in the war on superbugs](158aa07a-ff5a-4bd0-8248-3b4fa86492c8.md) · *ft-view*
+- [Executive pay: new formulas could fuel confusion](a2e3a931-f469-4e87-8f6b-5b0a4ace40c3.md) · *lex*
+- [Federal Reserve officials were ‘less certain’ about need for more interest rate rises](77fe7369-e8b3-4f2a-9550-bfb1c9fd2dd0.md) · *ft*
+- [Tata boss to meet Sunak for talks expected to secure UK battery plant for JLR](95cfea00-a5ad-4096-9892-8702d8a674c7.md) · *ft*
 - [Germany’s Bundesliga shows red card to private equity money](d20e04ea-411a-48ab-84e3-fa2295844b22.md) · *markets*
+- [Covid inquiry orders full disclosure of Boris Johnson’s diaries](8cf5440b-2f9c-48b6-adf9-6414b4a05453.md) · *ft*
+- [Labour to tackle immigration by ending foreign workers’ lower pay](f211a628-68f8-42a9-8a07-9b847a5d7d7b.md) · *ft*
+- [EU discusses plan to send profits from €196.6bn of frozen Russian assets to Ukraine](68af1b50-2088-4128-a2fd-f35cde914eaf.md) · *markets*
 - [Nvidia expects revenue boom as AI drives chip demand](6b03dee3-ea79-48dd-b1eb-3df4f029d806.md) · *technology*
+- [FirstFT: Nvidia shares set to surge as AI demand helps chipmaker raise forecasts](f09f9c37-aa75-4f1d-bbb6-90cf773b46e7.md) · *ft*
+- [Chinese companies switch auditors to avoid US delisting risk](450b9fbc-9c10-48ee-b951-0af5a6409255.md) · *markets*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](0cbe8dcf-3808-4a91-b2d1-7236f8d3402c.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](12d7142b-cb95-47c6-be7e-7e5233f862c6.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](1e5a3117-a112-49fa-8f6a-964e39f0dcdd.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](2906cc9e-b147-43ba-8e23-c2b3788bcf1a.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](36ad273b-067d-4fdc-b527-57ed5b9a12de.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](489bae4f-31be-4b13-81ff-9d13e18a1f31.md) · *ft*
 - [Live news updates from May 25: Germany enters recession, US GDP revised upwards](545640b8-4681-4bb8-8abb-0b2cdb8f6bb9.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](5cc86559-935d-47bd-b1de-e9568072137f.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](6ba2ee5e-716a-4dfb-bfa2-57562f79e347.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](7b3b113d-5c2e-4f11-84cb-a2a4ecc2eb1a.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](855cbc78-903a-4230-850c-93a376948f06.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](895324d6-a679-4aee-b597-221081968b93.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](8b35738e-1830-47e3-b515-4e5832e8e30b.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](92e5eb25-b9b7-4950-8004-05fac197e2f3.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](9d27462c-3e5c-40d7-b110-efa850832e7a.md) · *ft*
 - [Live news updates from May 25: Germany enters recession, US GDP revised upwards](c70fe791-a37b-4152-a2ea-a9ca73ac2d06.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](d77d0daf-9fda-4741-bd90-7b44bdace695.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](d82a05fb-fe16-4942-afce-d4932a87fcec.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](e0a9b20e-db13-45dc-9e2f-ead3b9c1e8c3.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](e570cd6c-5211-4dae-a2fc-cf490a8fc470.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](e90e8f3b-35bc-4c31-805b-8cf62c759766.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](ea5a59a2-1ffd-49f7-a877-4bc7d3caa944.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](f005ece6-7f8d-4c87-9c9d-90cecad90447.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](f2a6ccdb-5e96-4484-889a-edd9090943f6.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](f307b7cf-cf17-4a10-b6eb-e8f6f46df01b.md) · *ft*
+- [Live news updates from May 25: Germany enters recession, US GDP revised upwards](f5e12205-e363-48c4-9746-f9bb1e551975.md) · *ft*
 - [Live news updates from May 25: Germany enters recession, US GDP revised upwards](fd443923-52b7-4ed7-8e2b-8ce20563c8c6.md) · *ft*
+- [FT Crossword: Number 17,424](835dc032-231c-47ce-853a-2927061a0595.md) · *ft*
+- [Letter: Fine the water bosses what they take out in bonuses](df801447-e13c-4657-92dd-f6c07bc44003.md) · *ft*
 - [UK to announce funding boost for life sciences](63c94dcf-e9cf-4fc8-aa56-9d32b249de63.md) · *ft*
+- [Letter: German pension funds prefer the old reliables](5eadfb61-6783-4d6e-9a75-b0d3889b358d.md) · *ft*
+- [Letter: Pollution-free flying is no longer a pipe dream](fa3db544-519f-4af2-a5fa-71282bb5e364.md) · *ft*
+- [Letter: Danger of growing use of biometric data is staring us in the face](426d55bb-c075-4b5d-8440-850a919d9e9e.md) · *ft*

@@ -1,7 +1,8 @@
 # 2023-05-11
 
-132 articles · [May 2023](../README.md)
+157 articles · [May 2023](../README.md)
 
+- [The true price of a Japanese cinema ticket](92695269-212f-4c7e-9eba-1629b5faa968.md) · *ft*
 - [Satellites reveal record amounts of methane venting from Turkmenistan](adf7059f-1939-46f0-b894-232ff80c52b0.md) · *ft*
 - [War in Ukraine: economy and trade](70b2f434-9f4f-4ee2-b2cb-b4a2f3d1dee9.md) · *ft*
 - [War in Ukraine: geopolitics](a49065f3-26b6-45af-ad01-4d96a5c0b52b.md) · *ft*
@@ -11,6 +12,7 @@
 - [Are private markets a route to higher returns?](4565656a-c8b9-4700-aa83-f6ac1b263f11.md) · *markets*
 - [Start-ups see sustainable future in seaweed farming](6393b50a-e01b-4376-bc73-b5900bdebfa6.md) · *ft*
 - [Swedish real estate sector rattled as refinancing worries surface](97b03a7e-a70f-48a2-b048-332b53edccf3.md) · *ft*
+- [American mockery of Britain masks a deeper insecurity](e898397a-4d56-44b5-a7bf-689e881ddc56.md) · *ft*
 - [China makes a show of corporate raiding](aeaa4467-dd98-4152-9eb8-4b21076d2005.md) · *ft*
 - [US and Mexico braced for border ‘chaos’ with end of Title 42 migration rule](24edec7c-acc6-4132-84be-e9ec9feee357.md) · *ft*
 - [Portrait of a park: Zürich’s groundbreaking vertical garden, MFO-Park](582cf0ba-7564-467e-8515-4fed5acdc0fe.md) · *ft*
@@ -18,18 +20,22 @@
 - [Italy to hold talks with China about exiting Belt and Road Initiative](5666fcde-2a5d-4af0-927c-ab971517554d.md) · *ft*
 - [Corporate bond ETFs return to favour](c43d9aec-f7dc-4157-8567-9afe4ffb3de0.md) · *markets* (equities)
 - [Europe’s energy majors have a black box problem](6e45306d-17cd-4f60-b62d-b6f147df9612.md) · *markets*
+- [Icahn says a ‘blitzkrieg’ hit him](4247d7a9-66c2-42cc-8f9e-ba79187620dc.md) · *ft*
 - [There is nothing typical for stocks when the Fed stops raising rates](31671580-7d4b-4002-bc09-b19c5a6ae2d7.md) · *markets* (equities)
 - [Shortage of young accountants leads BDO USA to double offshore workforce](5e2a3d0d-57cf-4e9a-a8ea-d3877e124037.md) · *ft*
 - [AI and space technology boost smallholders’ access to finance](59a98dec-f960-4b29-9686-1563442ad055.md) · *markets* (technology)
 - [How can I prove my husband is downplaying his investments?](9dbbf264-ca8d-487d-8e29-dfab3d536b64.md) · *markets*
 - [Palo Alto — the California enclave where it all went wrong?](a9ec0d6f-122b-4430-b0ac-4849e6c31666.md) · *technology*
+- [The G7 struggles to find unity over China’s economic bullying](3cb5d246-caa1-4702-9914-b4b9b9313db3.md) · *ft*
 - [Waning of the Melrose model is the end of an era for London](55abd967-8e38-4f11-b2c5-55693f259eae.md) · *ft*
 - [Return of the 100% mortgage brings a mixed response](2ae32dbc-d7af-4614-88e9-e5bc1fa5e036.md) · *ft*
 - [Venus Williams and a group of artists rally to save Nina Simone’s home](320cc76b-4167-4b1f-9adb-e0ba018950b1.md) · *ft*
 - [Blackstone in talks with US regional banks over lending partnerships](e1b35dcd-345e-4f38-9dbe-c6977a7179ef.md) · *markets*
+- [Rocketman at 50](fbc732e3-4afa-4400-988a-f5c8ff4cf5b8.md) · *ft*
 - [An absorbing performance from guitarist Marc Ribot at Café Oto, London — review](6d2ba63f-fbfb-4d99-a93e-70f30ff8f9fe.md) · *ft*
 - [Putin’s historical magical mystery tour](ae357c58-166c-43f8-8105-0366c6593c95.md) · *ft*
 - [China makes a show of corporate raiding](7436fc74-4a89-47ca-9529-629963a5824a.md) · *ft*
+- [Putin’s historical magical mystery tour](655cd9ef-82a9-4b94-b5ae-921c66cf0bb0.md) · *ft*
 - [Life inside the South African gangs risking everything for copper](19973223-cda7-43c0-8ba5-ddd329fc9ff9.md) · *markets*
 - [Gautam Adani retreats after short-seller attack](938b1eae-fc95-4534-b042-ea2851a6c2da.md) · *ft*
 - [FTAV’s further reading](326405ff-b35b-45cb-aa63-8ef70a716bd4.md) · *alphaville*
@@ -39,12 +45,14 @@
 - [Man Group names Robyn Grew as chief executive](8fc1ce78-69be-472f-bfd9-d01923ed03bf.md) · *ft*
 - [Vodafone’s largest shareholder e& to take board seat as ties deepen](45914e93-69ff-4daa-85fa-e6f76c4ff9a0.md) · *ft*
 - [ITV warns of further drop in advertising revenues](295cd38b-1e0b-4f0b-a7df-393ef6a6a880.md) · *ft*
+- [TransPennine Express stripped of contract after months of poor service](9a96e328-28d5-4da6-878f-025c28edadaf.md) · *ft*
 - [China under scrutiny and a message from Omaha](5d965540-4cb7-4aa1-8967-711388676d8d.md) · *technology*
 - [US sees hope for Sudan humanitarian ceasefire](3236897d-8938-4964-bb99-9ed1f828f197.md) · *ft*
 - [US default would make Cyclone Roller Coaster ‘look like a kiddie ride’](12aebec5-a9b0-4c22-92fd-fbaa699763d1.md) · *alphaville* (markets)
 - [US stocks mixed amid fresh regional banking concerns](d0d51274-cd18-418d-8fe8-54c96c171b49.md) · *markets* (equities)
 - [Badenoch’s leadership prospects in balance as bonfire of EU laws scrapped](b2361f40-c130-4292-b4df-d2f5085b6960.md) · *ft*
 - [SoftBank Vision funds post record $39bn annual loss](1dd470c2-be80-4887-83cc-87be93100a12.md) · *technology*
+- [Biden takes aim at power plant emissions after earlier rules blocked](f0fd25cd-e5db-45ce-8769-ee3c0187c7ad.md) · *ft*
 - [An important update on Icahn’s perpetual dividend . . .](6f2454cf-56d6-43fe-bffe-c7b8957d92b7.md) · *alphaville*
 - [Adidas to sell Yeezy shoes and donate some of the proceeds](3e151eaa-37f7-4018-b097-8581a266b674.md) · *ft*
 - [Grainger boosts dividend by 10% after surge in rental income](372743cd-b45c-4a55-9df5-a4be43d2c5fa.md) · *ft*
@@ -55,10 +63,12 @@
 - [Ukraine’s animal spirits vs missile attacks, 1-0](1f7b228e-7f64-4e46-8168-bd8f8ffa2d90.md) · *ft*
 - [Sharp writedown blasts hole in Foxconn profits](e24d42da-1fa8-4c60-98ec-ed9fc3d42ad9.md) · *technology*
 - [ISDA* happening!](9dbf7022-dce5-4f9f-a77e-2a22cdf8b4d1.md) · *alphaville*
+- [Actor Ruth Wilson on her marathon 24-hour performance in The Second Woman](7e160c15-2f3a-4f4a-aa46-8d940b0ee46e.md) · *ft*
 - [UK delivers cruise missiles to Ukraine ahead of counter-offensive](5acad585-3ea0-4873-b11a-fd6855ba6979.md) · *ft*
 - [BP chief: Fossil fuels have done ‘enormous good’](c87cc623-0fb2-4481-be1f-59afddd10684.md) · *markets*
 - [Alexander the Great’s cultural legacy richly explored in Naples exhibition](50e07155-cc38-4c0f-ac71-4a06a7108393.md) · *ft*
 - [BNP Paribas to stop funding new gas projects as litigation risk mounts](bba0a68c-7431-43db-9f38-43c5d947347f.md) · *markets*
+- [Bank of England raises interest rate to 4.5% and warns of delay to hitting inflation target](f9f9c58d-3ab4-4736-a5eb-fa709a4d3924.md) · *ft*
 - [MPs extend campaign over low savings rates](eab98f6c-e8b4-4bf1-afea-f4c4ef630475.md) · *ft*
 - [Study reveals scale of ‘science scam’ in academic publishing](76abf920-effb-4d66-8fb2-3ff842150297.md) · *ft*
 - [EU lawmakers agree tough measures over use of AI](da597e19-4d63-4d4d-b7d1-c3405302a1e3.md) · *technology*
@@ -76,45 +86,59 @@
 - [The likely winners of the generative AI gold rush](0cbe91ec-0971-4ba6-bdf1-87855aedd34c.md) · *technology*
 - [US risks falling behind Europe without crypto rules, warns SEC commissioner](8d41e244-5b7b-429d-9957-88db63f7bd39.md) · *markets*
 - [BBC review finds outgoing chair Richard Sharp breached code of practice](f8d2e932-62a4-4f49-9af6-b37717998d46.md) · *ft*
+- [UK participation in EU Horizon programme delayed over talks on costs](79e1c192-16b5-495d-985c-7e012c73b113.md) · *ft*
 - [US urges ‘co-ordinated action’ by G7 against China’s use of economic coercion](e7f5e8a1-f84e-4697-a80c-e6bd13b615b4.md) · *ft*
 - [US accuses South Africa of supplying arms to Russia](7ad94426-aafc-4f04-99d7-05f6d5e6f71d.md) · *ft*
 - [Airtel Africa: weak oil creates cheap telecoms play on Nigeria](fa327901-7a34-4b2e-805e-d103f25ff692.md) · *lex*
 - [FDIC to hit biggest US banks with $16bn bill for SVB clean-up](c55c06f9-5de1-49e5-a9c5-770a885dab67.md) · *markets*
+- [FirstFT quiz: the week in news](1dd85445-8edf-4475-af3b-dba84ee16d11.md) · *ft*
 - [JPMorgan’s Jamie Dimon calls for SEC probe into bets against bank stocks](c916dcec-7c7d-43ae-9467-ab938fee3c68.md) · *markets*
 - [US and China hold talks on global security in effort to defuse tensions](f544c19a-bf89-4e09-8a42-f385a77dbc8e.md) · *ft*
 - [Ferry cross the Mersey: homebuyers choose Liverpool’s waterfront](d24cc1d7-f712-469c-a0e0-f127daa33946.md) · *ft*
 - [Babylon shareholders wiped out in restructuring deal](ce42bcb7-d9ee-4667-910a-b6c7a419449b.md) · *technology*
+- [Dead Shot film review — brutal tale of Troubles vengeance](f6b5f1e3-7c4a-4c68-a6be-84ae161f6767.md) · *ft*
 - [Still: A Michael J Fox Movie flows with fluid ease through the actor’s life](19beee61-93ae-44d7-a12a-255f3cccaca5.md) · *ft*
 - [Plan 75 film review — low-key sci-fi offers Japan’s elderly an early exit](a0b77b27-10fe-4bac-8a1b-1bb1e70269aa.md) · *ft*
 - [UK’s move to row back on madcap retained EU law bill is welcome](da34386e-b007-43e0-851c-f0c452b9ad0b.md) · *ft*
 - [The Eight Mountains film review — wise and patient story of friendship in the Italian Alps](332805d1-4d27-40a6-b98b-f963134a8057.md) · *ft*
 - [Mpox is no longer a global health emergency, says WHO](ce2c4ad2-d806-4d26-b86d-bcbb7fe6edba.md) · *ft*
 - [Rolls-Royce boss forced to defend ‘burning platform’ comment at AGM](2518eba3-b1f2-47dd-8fc6-744678d01f88.md) · *ft*
+- [Kevin McCarthy accuses White House of holding up debt ceiling deal](61eaccdf-97e5-4d83-be1e-e2943c2c3b59.md) · *markets*
+- [US fiscal alarm bells are drowning out a deeper problem](8f671cc5-2e9e-4ad5-ab0a-61b8f4048619.md) · *ft*
 - [Man Group: Grew must help hedgie grow](67ce7d53-cc35-4c74-a104-e78a9ab815d9.md) · *markets* (lex)
 - [EU will miss its ‘green’ hydrogen targets, executives say](2c700128-9980-476e-904c-d0b78dd6b56a.md) · *ft*
 - [BoE insists it is still winning the fight to control inflation](56597f79-44e3-46ad-9916-2cfcd0bc6610.md) · *ft*
 - [US companies: China’s mystery shoppers spawn earnings upsets](4eeb151b-dc62-4b99-bf47-1df0564d1c23.md) · *markets* (equities, lex)
+- [Pakistan’s supreme court declares Imran Khan arrest illegal](309557e7-cf80-43a8-a951-72863bd78435.md) · *ft*
 - [Tory MPs criticise Kemi Badenoch for climbdown over EU law bill](77932f8b-4464-43a0-92e7-835b18925b63.md) · *ft*
 - [The lurking danger of a Trump return](bfbcbb96-bc43-4e27-aaa5-04ae49fbe959.md) · *ft-view*
 - [Devolution deal for England’s regions is at risk, warn MPs](87a53add-98d4-4b58-8326-62ef0665b31c.md) · *ft*
+- [Fresh misconduct claims hit Labour as shadow minister reported to police](80cb1c0d-00eb-478f-9e71-45b4889f7fd1.md) · *ft*
 - [Italy’s authorities refrain from capping the price of pasta](871247c6-23cb-4583-b1fc-21a588a59486.md) · *markets*
 - [Elon Musk names Linda Yaccarino as new Twitter chief](edfead7f-27b5-441b-8971-8a161bad4830.md) · *technology*
 - [FirstFT: PwC flies top executives to Australia to contain spiralling leak scandal](f2edf4f4-ec24-4023-bae4-3a2ee647db27.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](00e2f97d-a44f-4d5a-a63c-01f286263015.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](02ac2e00-ea16-4eaa-9f28-5262d9dbfc01.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](09180e5a-58a5-4ea8-b4c0-7912cf3b2dc5.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](0d9c4e04-9ad0-4903-a87d-a4fa3138d6d6.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](0ef47680-3229-41ad-a67b-af4f08350e5e.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](21b3a232-9614-4161-a2ff-da865abaf13b.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](282773d7-f872-4398-a5b7-e7eb5e2e07a7.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](299d470d-ef4a-4cf4-b341-5bd65fb6f2b4.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](2a89cc67-a4ab-4d35-8a33-8903c5b0ad32.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](38cb7c4a-26cf-4483-8147-091464f067c4.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](43c1c48c-ae73-47f8-a544-d71935f8ffd4.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](5b1aaa76-4c31-4a70-940c-e6c28db88e7e.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](635031bb-8744-4e4f-b0a8-cff11fa81ec1.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](64512981-66d5-4fef-8830-37228aec7a75.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](6453ec6b-c4bb-4c68-9f1d-7484cd3b58ad.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](6932cf9a-a114-4b04-b64c-b2dc420e5960.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](69b41ee8-898c-444c-9d42-13f0f5b375c5.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](6d789075-4aa5-4169-bf1a-4b678bfd62dd.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](7505573d-ee49-449a-a8a0-28558b4ceef3.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](7ee84460-b041-422b-9e8c-f9b4cf59ef47.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](89408c45-5aec-4b87-ac94-e89ca12e759d.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](98de90bb-bfc4-47bd-b9c8-015d002220a1.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](9cef38c9-9b21-4a13-8535-3f1bd3e9dd16.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](a2b41afe-b850-4b90-8f78-8c427b1e8e6c.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](af19ec4f-fb62-40ee-a097-d27cd5ab6c69.md) · *ft*
@@ -127,6 +151,7 @@
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](d1237861-e397-44c9-91c5-e2767f07dce0.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](df5212fb-aec8-4a3d-9a55-d43833425e2d.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](ecef4df2-5712-4dd2-b2c8-b804824fa816.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](f8999557-24cc-467f-ae93-28f72b2d51c7.md) · *ft*
 - [Letter: Default will happen, only if Biden and Yellen let it](ae19248e-e63d-4845-9522-23c40a1c37fc.md) · *ft*
 - [FT Crossword: Number 17,413](34df90e8-0845-4282-a76b-201a19af996a.md) · *ft*
 - [Letter: Making sense of migrant statistics needs context](d6fb78b1-9286-4881-9e20-2942ebeb7902.md) · *ft*

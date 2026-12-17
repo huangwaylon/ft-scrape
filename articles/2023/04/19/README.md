@@ -1,8 +1,9 @@
 # 2023-04-19
 
-134 articles · [April 2023](../README.md)
+152 articles · [April 2023](../README.md)
 
 - [Letter: Five QE questions for the Bank of England sceptics](0c663793-fb6f-4619-a72d-07696653bfa9.md) · *ft*
+- [Letter: NHS backlog cure — shared doctor appointments](56b811cb-4eee-4611-b7e5-848ad4c69bfd.md) · *ft*
 - [Just Stop Oil protester disrupts snooker at Crucible Theatre](0729962b-8dc2-49b3-ad7d-0aedd1ada147.md) · *ft*
 - [Letter: Macron’s China trip was to deepen, not de-risk ties](5f65db9c-fccd-45a1-b596-de6f9d2b7b96.md) · *ft*
 - [Letter: Oxbridge’s glittering prizes and the PPE conundrum](afa648db-7820-4104-9d8a-82acc6469828.md) · *ft*
@@ -15,6 +16,7 @@
 - [The TikTok divide](f8c27645-1e1a-4453-a867-ba4e8c2f6a69.md) · *ft*
 - [Dissenting politicians join young activists to oppose TikTok bans](211a8577-a0b2-442b-b149-867f16cb528b.md) · *technology*
 - [Podcaster Jon Ronson on his adventures in extremism and the absurd](c90e5058-3dab-4ffa-a26a-ab6b9c37f905.md) · *ft*
+- [The homecoming — an Amy Hwang cartoon](cf3f2cf7-99c9-44ba-bf29-3ed5f4d9227b.md) · *ft*
 - [The Pentagon leak: how a low-ranked 21-year-old accessed top US secrets](fc72d277-7fa8-4b29-9231-4feb34f43b0c.md) · *ft*
 - [Asia asset managers lag behind on ESG risks, says WWF](cf7411e8-3e5c-468e-9b49-847f60933d3a.md) · *markets*
 - [Alternative realities: caring for people with dementia](3adfe40c-a804-4c52-847a-52c0e6f17260.md) · *ft*
@@ -23,6 +25,7 @@
 - [Travel boom helps European airlines defy economic gloom](c9a0fdc2-55e9-4a9b-a488-3ab10dcfe76f.md) · *ft*
 - [Military briefing: Ukraine pleads for missiles as air defence stocks run low](9e68f9d6-0c0e-4d71-adc0-9a95fc57ad4d.md) · *ft*
 - [Italy hopes for EU concession on biofuels](99458dad-2ed6-4bc8-9458-f160da59f471.md) · *markets*
+- [The abortion pill case is a disaster for innovation everywhere](a072eb4d-76c5-4d88-b638-e129d92720da.md) · *ft*
 - [America’s dollar stores get a makeover for the age of inflation](32c7a2b9-0e0b-46e5-9777-891e6d82df4c.md) · *ft*
 - [Beijing’s rise leaves Paris Club of creditors struggling to find forum](6681e843-d0bb-4031-9ee6-43c2af4d2204.md) · *markets*
 - [Automated stress detection might not be the office panacea it appears to be](ca4359c8-0ce2-417a-8d9c-52360cf5397f.md) · *technology*
@@ -30,6 +33,7 @@
 - [Risk of regional powers picking sides raises stakes in battle for Sudan](228f929d-a73f-4bb3-83b0-70707ee48348.md) · *ft*
 - [Britain’s ‘capitalism without capital’: the pension funds that shun risk](03280cd7-8013-4212-a98e-e0c35194d009.md) · *markets*
 - [Introducing Behind the Money: Night School](9ef4b117-a4e5-44da-a734-bac40bfc006c.md) · *ft*
+- [The race for bank deposits](01ca8f43-e44b-42c6-b3a0-ef4c490384a3.md) · *ft*
 - [‘Population anxiety’ fuelling harmful fertility policies, says UN](5fa982c0-7524-4d1d-9e7c-0e9778a42b77.md) · *ft*
 - [Warsaw ghetto commemoration seeks to overcome post-Holocaust politics](470c1f2a-4d6f-4a5a-95f3-abf87f575af8.md) · *ft*
 - [Why Apple can’t leave China](c48a06e5-6a34-4f55-9316-2122f12a97fc.md) · *ft*
@@ -41,24 +45,29 @@
 - [Ukraine and baseball put Japan’s Fumio Kishida back in the game](489750cc-85c6-4499-b7b3-72610c45112f.md) · *ft*
 - [Double-digit UK inflation offers little hope for end to cost of living crisis](e1978f6e-3051-443b-8681-f6d84e4362b6.md) · *ft*
 - [FTAV’s further reading](fbc75f45-fc0f-40a6-bffe-e9ad1649bda8.md) · *alphaville*
+- [Glencore says it is willing to improve $23bn bid for Teck Resources](136b516c-3cda-46f8-9d8b-b3e06aea05bf.md) · *ft*
 - [Wall Street stocks finish flat as investors assess US earnings](89da1e8f-6054-424e-a729-8abd3822b01f.md) · *markets* (equities)
 - [North Korea claims success in building first spy satellite](e1330221-35e4-4773-9345-247f744b0981.md) · *technology*
 - [Japan’s SMFG resumes AT1 bond sales in first big issuance since Credit Suisse wipeout](2e7b7482-6734-46c8-a024-8ea60d424e0f.md) · *markets*
 - [SNP revelations also expose those who sat idly by](3c711d43-e7ec-40b1-9186-0c8b44151de4.md) · *ft*
 - [India to overtake China as world’s most populous country this year](82bf9d2a-95da-4ff7-abfc-8316073a274f.md) · *ft*
 - [The remaster of plaster](9072a7b3-1a40-471d-b458-c068300f0a73.md) · *ft*
+- [Just Eat Takeaway announces €150mn share buyback as orders fall](3f5d6761-7bda-453f-b98b-c32cc85d1e78.md) · *markets* (equities)
 - [Invisible apple and poppy seed cakes — a Honey & Co recipe](fa696688-9f4b-4717-9683-0f7dc9824624.md) · *ft*
 - [Shares in China metals miner CMOC surge as Congo impasse clears](3d33eed1-4358-40ed-a399-58480bbb7601.md) · *markets*
 - [The taxman cometh](ff6a4e58-2d13-4452-8c09-72dd1e50d269.md) · *markets*
 - [Dollar :-(](72c27c26-f1d6-4a4b-be50-d6bf70c3546f.md) · *alphaville* (markets)
 - [CBI and ousted director-general in war of words over his dismissal](aecd2fb1-86f7-4d25-ac15-92c42dfa4096.md) · *ft*
 - [Britain’s tiny Tea Party casts a big shadow](2a8a0254-7bb4-4245-9ab1-77e0a082bdd3.md) · *ft*
+- [The new Washington consensus](42922712-cd33-4de0-8763-1cc271331a32.md) · *ft*
 - [Germany to bolster army with upgrade of 143 Puma infantry fighting vehicles](4486c9f4-e801-4c61-82e4-ff959dd56f79.md) · *technology*
 - [The Lex Newsletter: Beijing’s dreams of a global investment bank get a wake-up call](c65084aa-fc48-40d3-a3d6-ead1cfbdc35d.md) · *markets* (lex)
+- [Sam Smith brings a glitzy Eurovision of hell to the O2 Arena — review](2c916fb9-dcd6-4b7a-a02b-0d17a8dad980.md) · *ft*
 - [Morgan Stanley chief warns investment banking may not recover until next year](a78b6851-7ce8-4cd8-8431-7a04882ddca4.md) · *ft*
 - [Google to open up app payments after UK watchdog probe](45ff9420-71c7-4995-8340-1da37c533c36.md) · *technology*
 - [Lidl wins battle with Tesco over Clubcard logo](8e71eee3-677f-4e4f-870d-fefa589ff185.md) · *ft*
 - [Mega-banks in small states spell danger](76dd2968-9e03-4151-bad9-62624e9fc779.md) · *ft*
+- [Grand Delusion — America’s imposition on incompatible Middle East realities](31955e08-101d-4e82-adad-b8f69b27abbe.md) · *ft*
 - [Jaguar Land Rover pledges £15bn investment in electric vehicles](0b6d287d-8266-46fa-b82b-b63ea61da5b1.md) · *ft*
 - [Heineken: despite price rises, European consumers belly up to the bar](7509261c-fc5b-4a38-ba4f-e663cf9aead8.md) · *lex*
 - [Credit Suisse files London High Court claim against SoftBank in $440mn dispute](133b2455-e09f-4ab6-9178-334be8e1ae06.md) · *ft*
@@ -67,17 +76,21 @@
 - [Fisking Moulding’s fulmination](a8e26f86-c877-43f9-8dc1-02c9448af909.md) · *alphaville*
 - [All quiet on the Western Alliance front?](e64048bb-3f59-46fe-b82a-fe9cdb626f42.md) · *alphaville*
 - [Heathrow airport and airlines launch rival appeals over landing fee ruling](d19c578f-ccd7-484f-98c6-68e47b5d4819.md) · *ft*
+- [Jo Malone on the ‘glorious sensory overload’ of Dubai](3bd3f0a0-4eb0-48ae-9ee9-982e2f29478a.md) · *ft*
 - [Pension schemes to target BP’s Lund over backtrack on climate pledges](02fa7231-78c3-47d7-973c-8e9b936b91ee.md) · *markets*
 - [UniCredit/BPM: a tempting morsel for another day](d0ad5283-b68c-471a-8ab9-5f4ccee590d3.md) · *lex*
 - [Germany to ban new gas and oil heating from next year](fbb800a9-5c6e-4781-943b-a6235f4149c9.md) · *ft*
 - [Why GCHQ’s first female director matters](f0c310dd-c565-4c03-b8c6-02535875b581.md) · *ft*
+- [HSBC hits back at top investor’s bid to split bank](2adc3259-71dc-45c8-ae78-eeadb614fa98.md) · *ft*
 - [Stability in Northern Ireland will lead to US investment, says envoy](17c4437d-d407-4488-9d0c-cfcec7f6110e.md) · *ft*
 - [Threats to the dollar’s dominance are overblown](0ab31d6c-7b08-4af7-acee-c27d8496e909.md) · *markets* (ft-view)
 - [India to overtake China in the population race](15e01d29-c3a3-4eb3-b509-1845646da452.md) · *ft*
 - [EU gas usage falls 18% after price shock caused by Russian supply cuts](a4d4e1ce-5444-42c7-bda6-6fda77cc2fe7.md) · *markets*
 - [Fox/Dominion: wise bet on live programming suddenly looks less so](1140ff75-0356-4d96-be79-f8f649f76150.md) · *lex*
+- [New South African party hopes to capitalise on discontent with ANC](a14b6cc9-a709-4b0f-a027-6839fb7505bd.md) · *ft*
 - [Stubborn UK inflation rate is forecast to lose energy in months ahead](ea066246-98de-41c6-b1aa-0259744a6120.md) · *ft*
 - [Morgan Stanley: time to rethink that wealth manager premium](b063e3cc-51a8-4029-b182-ba041764ef11.md) · *lex*
+- [Snap rolls out AI chatbot and augmented reality services](875d577a-c8e4-46ac-84e4-e66bb638b020.md) · *technology*
 - [Deposit rebound at Western Alliance brightens US regional bank outlook](de93e78d-3d7e-44d9-8886-3bb0473945d4.md) · *ft*
 - [UK pension funds urge Hunt not to force them to invest in riskier assets](2b1a4e9f-f639-416f-92e8-4d69921813d1.md) · *markets*
 - [SNP treasurer ‘stepping back’ amid probe into party finances](be176f71-aa52-461d-a2a0-90b79352f605.md) · *ft*
@@ -85,6 +98,8 @@
 - [Rishi Sunak to decide whether to fire UK deputy prime minister Dominic Raab](ec89937f-334f-4c40-99df-db947196b4ab.md) · *ft*
 - [US Supreme Court leaves abortion pill ruling on hold](d20d1c88-c15d-44ab-af25-f32b8d094dc5.md) · *ft*
 - [EU prepares emergency curbs on grain imports from Ukraine](bfd41b2b-ac1b-45d7-b6b4-19da0c615f9d.md) · *ft*
+- [Elon Musk signals willingness to sacrifice Tesla margins for market share](94f6a47c-42ad-4749-8e31-8d568270cf57.md) · *ft*
+- [Nestlé investors warn of ‘systemic risks’ from unhealthy foods](0d5c7c7f-821c-4e63-8a55-46f9edbbc4f0.md) · *ft*
 - [Sunak did not register details of some of wife’s company holdings](a93dcb4c-9f77-4406-bbf4-28b2daedd073.md) · *ft*
 - [Kevin McCarthy sets out Republican demands for averting debt ceiling crisis](5a60eab9-de78-47c4-a736-8ea52e391170.md) · *ft*
 - [FirstFT: Pressure on US regional banks eases](2101d5b6-d4dc-404a-93c5-d2b1af8df0e5.md) · *technology*
@@ -117,12 +132,14 @@
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](90640022-ba6a-4796-9625-97907e469906.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](92898260-f011-4c17-8448-12aefaf47a37.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](92c47243-db4f-4a36-9c55-1fb1c206e3f1.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](93b8d4fa-60c6-4fad-adc8-368095128ca0.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](9bf07597-a719-4de4-b169-7b1ece0b8221.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](9f600d64-ff85-4f17-be90-ee7b76d6b05f.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](a2868c1a-c335-43aa-b3f5-e325b00f7ede.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](a6fc7e85-94ef-4572-95b9-de99192614eb.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](a792cb8a-761b-499f-a912-91c8dc8f64b4.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](a96a034b-6eb3-4993-9cc8-571bbe57797e.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](b9511869-1b62-46cc-99dc-dfa2b34434fa.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](cdaba229-81f7-4a6f-b9cc-19b40492e6ff.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](ce020fb6-9c99-47f6-9023-1e94d5453be1.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](e7430323-2342-4b8d-a5ea-b91b24e4b0bd.md) · *ft*
@@ -136,3 +153,4 @@
 - [An overdue reckoning for Macau’s casinos](36bf62a6-523d-492c-b734-e4b15145b140.md) · *ft*
 - [Letter: Germany’s ‘progressive’ approach to drug policy](7040d3da-1808-457c-b334-554846a1b36d.md) · *ft*
 - [Letter: For Syrians, Ukraine war is worst kind of déjà vu](17ddba7c-3db8-413a-9c01-f3c1cb0f2b00.md) · *ft*
+- [Letter: China’s BRI merely mimics the 19th-century British playbook](344c4307-433c-4497-ab2c-67aabf422698.md) · *ft*

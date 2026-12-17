@@ -1,37 +1,84 @@
 # 2023-05-30
 
-33 articles · [May 2023](../README.md)
+80 articles · [May 2023](../README.md)
 
 - [German start-up wins initial funding for revolutionary fusion energy machine](c777f0db-1a4b-4ced-b02a-c27178032a50.md) · *technology*
 - [NHS productivity lags as recruitment fails to keep pace with demand](69ffd8e2-eb4a-4c01-98cb-436dbc8ddc5b.md) · *ft*
+- [Edtech groups insist AI is friend not foe despite warnings](cbd885c3-bda6-459f-8014-f76474bad8a9.md) · *technology*
 - [‘Degrowth’ starts to move in from Europe’s policy fringes](e2f96618-081f-41de-b7a0-a682017c8d11.md) · *ft*
+- [Companies and conservationists call for better offset models](356701e9-0298-4dd3-9bb0-052945a30670.md) · *ft*
 - [Insurance industry turmoil over climate alliance exodus](1dd66ce1-a720-4c56-96d9-8d47f07f376f.md) · *ft*
+- [Cryptocurrency market struggles with transparency](85184cf9-79d2-4080-b817-4ea6f0cc9846.md) · *markets*
 - [Military briefing: Ukraine’s daring ‘shaping operations’ stretch Russian defences](dfa2b8a4-4747-4eaa-8de6-dd238e45000e.md) · *ft*
 - [Concrete caves and extravagant butterflies in the American Museum of Natural History’s extension](53ea5386-3f3f-4f88-83ef-cf8dfaae2161.md) · *ft*
 - [Hôtel Rochechouart: art de vivre in Montmartre](50e8a5de-daea-4c94-a220-b409fa0f844c.md) · *ft*
+- [Le Pigalle: party time in the quartier of cool](81e08621-995a-4f09-960e-4e7bd9cb2a08.md) · *ft*
+- [Pavillon Faubourg Saint-Germain: a love letter to literary Paris](41cbd983-5796-4d7b-8bbf-6fdb2250b486.md) · *ft*
 - [Ageing populations hit government credit ratings](6fdab340-ddfc-490c-8ae0-efb31d4b730b.md) · *ft*
+- [Ford faces uphill journey in convincing investors of new vision](0be08d04-da85-4ecf-8765-6069610a0566.md) · *ft*
 - [Philip Morris on path to becoming an ESG stock, says chief executive](99901b48-8c58-407d-af90-5fab9a883ae0.md) · *markets*
 - [Investment masterclass: Should women plan differently for their retirement?](d39639a0-96dd-4a68-b0ba-47d54073a9b4.md) · *ft*
+- [Our Lives in Their Portfolios — owners in the shadows](7da72f9c-978b-41e7-8e4b-478818f7456f.md) · *ft*
+- [Why Spain’s snap election imperils EU lawmaking marathon](4654f7d9-6d0d-42e0-b1ea-27ecfd377ddf.md) · *technology*
 - [Goldman Sachs’s China dealmaker stops tapping US investors](9ff6d864-e5c1-4889-bc56-3d375849fcdb.md) · *markets*
+- [FTAV’s further reading](d9d38cb3-a82f-40dc-9ee1-38d85fc4fe92.md) · *alphaville*
+- [Asda chair defends £2.3bn deal for UK operations of sister group EG](9b894a2a-ea82-4a41-8a01-17bb0d079a9c.md) · *ft*
+- [Unfortunate declarer stymied by key defensive plays not found elsewhere](87523740-b1d8-464a-a2a7-0d2281fad422.md) · *ft*
 - [Meet the ‘super-facialist’ worth travelling to Paris for](e077dd30-ccc6-4361-9b2c-4f07aa7ce623.md) · *ft*
 - [Inflation in Spain falls more than expected to 2.9%](91aacfda-34ec-4ee5-befb-78bca4e5326e.md) · *ft*
 - [China sends first civilian into orbit as Xi Jinping pursues ‘eternal dream’](59743621-d461-4787-956f-80f1b4f8ce5f.md) · *ft*
+- [Chinese jet: Airbus orders will divert to homegrown ‘patriot express’](ae2f4c13-a576-47ed-aaa0-fe98b568cfe3.md) · *lex*
+- [The supply chain demons have been (mostly) banished](7420e762-6922-467a-a1b5-fde0384529ee.md) · *alphaville*
 - [Close to Vermeer, BBC4 — behind the scenes of a landmark show](7e735fbf-78f5-4cd7-bf68-5b0b27b7b350.md) · *ft*
 - [Aliza Nisenbaum, Queens Museum — paintings that pay attention](e8dd7743-f123-46f7-8a20-79be89efb225.md) · *ft*
 - [Don’t underestimate Europe’s northern debt exposure](c1bda8ce-ddcc-4645-acb7-fbbe1915a67f.md) · *alphaville*
+- [Why DeSantis is losing Republicans to Trump](f0cf9c81-a9df-44c6-b702-1b13120d5a05.md) · *ft*
 - [Old industrial cities can be central to America’s economic future](3de3033d-2f0a-45fa-b250-70290976315b.md) · *ft*
 - [Boris Johnson allies challenge UK government claims on Covid messages](f58c654b-73b0-4305-b6b7-9a7a6ac87d54.md) · *ft*
+- [AI executives warn its threat to humanity rivals ‘pandemics and nuclear war’](084d5627-5193-4bdc-892e-ebf9e30b7ea3.md) · *technology*
 - [Nvidia hits $1tn market cap as chipmaker rides AI wave](fd317e1b-0440-4840-bc0a-0aa35c776ffd.md) · *markets* (equities, technology)
+- [Jazz musicians give black lives a voice at Ronnie Scott’s](a185f3a2-5078-4b7c-b54c-e6bcd772a6a8.md) · *ft*
+- [Mercedes chief hits out at EU tariffs set to penalise carmakers](161f26d3-1604-4855-92de-2029b58d096b.md) · *ft*
+- [UK has no plans to strike US trade deal during Rishi Sunak visit to Washington](1fd173a6-8718-4798-b692-685801ec1604.md) · *ft*
+- [Rise of the tech giants exposes the problem of index distortions](e0176208-fa3e-453c-8a9d-0bca61af9cdf.md) · *markets* (equities, technology)
 - [Ask a Stylist: how to dress for transitional weather](5b6156f7-d7ba-45dd-a7e7-7f171cde7792.md) · *ft*
+- [Housebuilders: Labour hope value curb is a castle made of sand](b18331a7-a819-4e45-84ed-f503aff940a0.md) · *lex*
+- [Purdue Pharma allowed to shield Sackler owners from opioid lawsuits](823612fb-a365-4ffe-90b2-772435bf1d9b.md) · *ft*
 - [Fixing Britain’s broken housing market](6bb4fa70-7410-481f-813e-9cff2c7bb6c9.md) · *ft-view*
+- [US restricts co-operation with Kosovo after ethnic tensions flare up](38d5d36a-7d2f-4163-95e3-2a15c6d4a36f.md) · *ft*
 - [The NYC CRE bloodbath](94ecacff-218d-4f1c-b2bc-a9569eceefde.md) · *alphaville*
+- [How reliable are the UK’s migration statistics?](41a07d42-2518-4ec9-9220-943268c93bb5.md) · *ft*
+- [Vox’s role as kingmaker takes centre stage in Spain](9ac7444e-04c4-4d6a-bca6-66dd82055284.md) · *ft*
 - [Teesside mayor struck secret deal to transfer Hartlepool property](e0d60020-3016-4b41-8eb3-539bb3fbb5bc.md) · *ft*
+- [West steps up pressure on Turkey to admit Sweden into Nato](2954fa63-4590-4570-96e6-962c85957904.md) · *ft*
+- [Goldman Sachs weighs fresh job cuts as dealmaking drought persists](61e5e9ab-2ba2-4942-bd74-2c22890f4d68.md) · *ft*
+- [Dutch senators approve pensions overhaul](74a8e602-b4a8-4762-938b-ae318932028f.md) · *markets*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](1be2bfd7-eaf9-43a2-9c70-b0c60a6127f8.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](216749b1-fae1-47e4-b621-560ec755fd02.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](29ff61cb-c613-4443-a93f-d3a63d04cc37.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](405d6c9f-f495-46e9-9903-71839ff27f88.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](5bfeb4bf-3fd3-422b-86d1-2dfe2f8c57c6.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](5c312590-707e-4ae7-96a6-e3c9389e8afa.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](6053b2f2-9ae2-430e-a99c-573285eedad4.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](6f6008b3-f2eb-4113-b5c8-cf3627686872.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](7e14b9f8-d2bf-4c79-afbc-1b77ea32fa47.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](7e55ccec-25ba-4f91-9028-013ba6a07ca8.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](809b79db-4eda-4da6-904a-442a5d39d065.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](9046af9e-c99a-4649-8874-a94411d0f249.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](93cf4e5c-e100-4f6e-aa33-2f4ce42e4700.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](985a3f8e-0427-4276-a316-17e4285c3ae7.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](a17ccd00-a405-44e9-846d-220229786055.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](b24a8726-0ad1-4a2f-aebd-77160b5da6b3.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](bd0f7f99-d482-4a75-aad1-5f835efe017f.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](bd2cdc80-fd8f-42ba-90b8-8a8c1fd5c977.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](c70b2d4e-ef8c-4d96-89dc-e307ee800d8f.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](cdc619ba-d6b0-43f1-aaaf-0c18f64df749.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](ce09d593-e56c-4f37-a36e-2674f322919f.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](db1eae98-c685-4050-84d8-958312b9c4ba.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](dda93602-a088-4e70-b31a-cc87785902e7.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](e736d969-71fb-410d-9239-2011136bf06d.md) · *ft*
+- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](eeb8e41a-aa64-451d-a418-1bdb579e1352.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](f024d487-7cd3-4bf6-b989-6a6216f918ac.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](f05f4597-5244-4799-aa12-9d4bdb56ea61.md) · *ft*
+- [FT Crossword: Number 17,430](34925e33-fa11-436f-b06a-fac2b2bb9cb6.md) · *ft*
+- [Activist shareholders threaten Japan’s AGM season](1e05e8f2-83c6-4a7f-a28c-a9ca055604cf.md) · *ft*

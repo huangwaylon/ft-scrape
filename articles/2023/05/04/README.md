@@ -1,7 +1,8 @@
 # 2023-05-04
 
-130 articles · [May 2023](../README.md)
+148 articles · [May 2023](../README.md)
 
+- [Hollywood writers strike](96feb779-17d2-46b4-a0d2-0d4bc44678f3.md) · *ft*
 - [Rishi Sunak and Keir Starmer go head to head in battle for local council seats](2b79aea6-afcc-46b6-8f3e-0f21cc7f0564.md) · *ft*
 - [Decline in US regional bank stocks weighs on Wall Street](b1193b30-78fa-451e-a991-a93abee7a4f2.md) · *markets* (equities)
 - [The unknown Indian company shipping millions of barrels of Russian oil](6f81585c-321a-41fb-bcdb-579e93381671.md) · *markets*
@@ -10,6 +11,7 @@
 - [Veteran of 1980s banks crisis hits out at sale of First Republic to JPMorgan](1f2edfeb-b8d9-40a4-9496-d51edf07dd27.md) · *ft*
 - [Swear to King Charles? So help me God](18d584f4-6c19-49c1-b55c-a3af9c4a1140.md) · *ft*
 - [Big investors call on companies to slash use of plastics](20461b08-76d4-4413-bebd-49b78c3f5de9.md) · *ft*
+- [Fed hints it might pause rate hikes](2decf70f-8050-42de-9e04-d481b463230b.md) · *ft*
 - [It is time to move to banking without subsidised deposits](7a2360ce-0a63-44f4-aaba-0469a7b5c744.md) · *markets*
 - [Sri Lanka’s farmers learn lessons from organic debacle](3c9094eb-12bb-4058-acea-35b0240fa665.md) · *ft*
 - [13 lessons from a climate change diplomat with months left to live](5d307386-8896-4fcc-a9fe-b10678775e10.md) · *ft*
@@ -43,8 +45,10 @@
 - [Tech executives meet senior US officials for ‘frank discussion’ of AI risks](d6dc488c-a01c-4115-91cb-479e4b4c7932.md) · *technology*
 - [US rejects Kremlin claims it was behind drone attack](34fe3efd-9951-48c2-8051-e4af7705c1c2.md) · *technology*
 - [We have gone back to bailing out the banks](65d1576b-5931-4a79-958f-1fffc1156b66.md) · *ft*
+- [Law firms embrace the efficiencies of artificial intelligence](9b1b1c5d-f382-484f-961a-b45ae0526675.md) · *technology*
 - [Cities are back. Here’s how to make them work better](940244d7-a45a-4a02-8075-fd6c6536d83f.md) · *ft*
 - [The Guest — a transgressive woman in a transactional relationship](3c348119-0802-4426-8a87-9d647b596225.md) · *ft*
+- [Sotheby’s launches digital-art marketplace in teeth of NFT collapse](9b1ca585-682d-4910-b643-cccdb295ef33.md) · *ft*
 - [Nessa, London: ‘It feels a bit like the future’ — restaurant review](71ce69d7-69ec-4e04-827f-a3a5ddadaa0b.md) · *ft*
 - [The crowning of King Charles: a new start for the British monarchy?](0b4f111e-d79a-408d-a48a-21395d2680ad.md) · *ft*
 - [Carlyle’s new boss attracted to role because of valuation gap with rivals](a9ed9f67-c21d-4cf5-8825-a9e8b9bf6f82.md) · *markets*
@@ -82,6 +86,7 @@
 - [Pamfir film review — Ukrainian drama portrays a pre-invasion tinderbox](7c1ea2d5-4c42-4e32-b3b5-3a32057a0bef.md) · *ft*
 - [How a rescue turned to regret in Bed Bath & Beyond’s bankruptcy](187ceeda-9a60-4160-82a2-2329b204fecf.md) · *ft*
 - [Virgin Money: conservative loan provisioning highlights risks](c6d445e5-de22-47af-92fa-04f5b0c86f5c.md) · *lex*
+- [Investors are waking up to America’s debt dysfunction](24085743-7cec-41a8-8d97-7d9e05a75df6.md) · *markets* (gillian-tett)
 - [Judge investigating Lebanon’s central bank chief is ousted from office](281825db-e048-4c42-84c1-a4b5d18e1ff5.md) · *ft*
 - [What could usefully happen in the UK’s ‘big tent’ conversation on pay](f9cd01bd-89d1-4d54-9e73-cb575d22b5b0.md) · *markets*
 - [The rate raising cycle is moving into its final stages](e1577b0f-6d91-49bb-8aaf-3df375703c25.md) · *ft-view*
@@ -91,24 +96,33 @@
 - [RMT votes to extend strike action in dispute with UK train operators](0562a312-5cc7-4603-a4f4-26099d4d6aa3.md) · *ft*
 - [Ed Sheeran wins ‘Let’s Get It On’ copyright infringement trial](02cb9be3-3335-4cad-841a-de89b9fe9cbb.md) · *ft*
 - [Gove to speed up housing reforms to help tenants and leaseholders](e70070fd-f6bb-4739-b6c7-f429899f4fec.md) · *ft*
+- [US banks under fresh pressure as Nelson Peltz calls for Washington to stem crisis](8deef6d8-5c3d-4b4c-807b-dbef65e09583.md) · *markets*
 - [Oaktree Capital’s Howard Marks to undergo cancer treatment](6891fe1e-3feb-40f3-ba45-6f83326b5864.md) · *ft*
 - [What’s changed for regional banks this week?](8ec4ec6a-228f-4a54-91a3-c14920358c8d.md) · *alphaville*
 - [Capita warns some pensions data ‘likely’ to have been taken in cyber attack](baa794ff-90dc-4d6c-a930-64dae7391940.md) · *technology*
 - [FirstFT: All eyes on US jobs data](b0e90687-4e43-46cd-a871-4d0d5c601bc2.md) · *gillian-tett*
+- [Hedge fund billionaire Louis Bacon awarded $203mn in defamation feud](290cff8c-25b8-4e54-b768-56932574c1e3.md) · *ft*
 - [Correction: Randy Fine](fc7a63cd-5699-4b86-86fd-c5b45bfadedf.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](030fd015-4cc9-4267-83a3-8d969a8ddf7c.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](066d37c4-26b2-4fbd-9d9e-06cf2bee9af2.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](19ae84d2-8bf4-4550-b968-34b720237d27.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](1a13c65c-8bd7-4592-a34e-cb6b9ff9e356.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](1bd11649-c21f-4b6e-8355-33c670908615.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](1c3852b2-16a7-4cd1-9a5e-8ae23dab1886.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](1ff45039-9095-4ab5-9792-33166134f1e5.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](2212a14c-ef73-4756-b910-e3cf0ea39b03.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](2abd7cd8-579d-4a29-bd92-8740af5b7df5.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](2c8abaa9-ca0a-46e1-aada-1de2f43ea127.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](311f9334-cd20-48fe-b499-9a60049c1137.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](3ad6bf3f-a114-479c-bd5c-47bfb2b541a3.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](3e792460-c2de-4b28-80d3-5759e8b1dc6a.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](447149d8-c795-430a-8e4a-e055fa96eb77.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](4cbc5326-8a27-42f9-8544-db82d6794691.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](5a03f56b-88eb-4153-9deb-3ed08e8d1eb6.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](673f1c36-b3cb-4035-8d66-a537f98efeb0.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](67a3d1fb-1081-4484-9039-c0812703f495.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](6a53e4ea-c64f-4d14-852e-783e09e26dd8.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](7151194a-7aed-4345-8766-48a40ad87bea.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](7b88fa56-7978-4dfd-91a6-fd6a6c33acaa.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](a0fb6a57-f258-4430-b418-9e77d4d64039.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](af7a786b-94d5-471a-ba3a-9949b70024d8.md) · *ft*
@@ -119,7 +133,11 @@
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](c5cc396a-9f0a-487d-b016-6a953216f607.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](c905c94b-4953-431b-9a84-e3658c454ff7.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](d06f3650-43ce-4e56-b303-e606920b281e.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](d437f28f-1519-4fd7-a80f-032862579c06.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](d4fe2bdf-68cf-4703-a18b-54cc819b6000.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](dabd70e6-e74d-4560-88b5-5f4a4761359c.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](e1709f50-38e4-472b-9be8-583b5d4f3031.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](e762424d-0557-4e6f-a4dd-75cb4a00eace.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](f6dc85d1-f359-4ed6-8ca6-3a57906a0d08.md) · *ft*
 - [FT Crossword: Number 17,406](1b5abbff-4e10-4ad4-9e49-0d7920347fc3.md) · *ft*
 - [Letter: Billions become trillions](9767f382-1f92-4374-b266-846403628ddd.md) · *ft*

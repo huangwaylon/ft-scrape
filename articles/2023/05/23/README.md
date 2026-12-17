@@ -1,40 +1,123 @@
 # 2023-05-23
 
-36 articles · [May 2023](../README.md)
+119 articles · [May 2023](../README.md)
 
 - [China’s fishing fleet embroiled in rising tensions with US](5b3cc3a1-0c42-4679-81ca-be0ca7f448d1.md) · *ft*
+- [UK businesses in China call for regulatory clarity](5ccf5560-671d-4beb-8c59-c560b986581e.md) · *ft*
+- [Letter: Argentina has one last shot to rescue its economy](a7f333b6-cd5a-4051-9c5b-39d0109c3d55.md) · *ft*
+- [Letter: UK and EU take welcome step to restore trust](3d6c0460-7217-4e44-a097-09d16c9e873b.md) · *ft*
 - [Banking, tech and telecoms groups combine to gather intelligence on scammers](68a13465-3d4e-4ae9-a2ef-7bf23f88761c.md) · *technology*
+- [What should I do with my cash savings?](93b25c38-e7f0-42c0-95c2-e6f66f0ee580.md) · *ft*
+- [Adani tries to win back investors](0b03da18-7b85-45d1-91f1-038d874e3316.md) · *ft*
 - [Nasty surprises lurk for the ill-advised superyacht buyer](3d8f0cc6-3ee0-4f84-bf47-fa2c3a35c1a2.md) · *ft*
+- [Private equity groups sell stakes at discount on expectations valuations will stay low](449f4927-cd9d-4220-959e-0d8c2607aa23.md) · *markets* (equities)
 - [US Congress: how investment funds became the new insider trading risk](e3ed73d1-c97c-41c6-9993-6c1023da418c.md) · *ft*
+- [Asian institutions join global swing to active ETFs](31c8ef9c-1193-4e47-ae6a-2a950dddb7c6.md) · *markets* (equities)
+- [Employers must do more to keep menopausal women in the workforce](00ccb2f2-8ce1-4923-95d5-5f879e284e42.md) · *ft*
+- [No reservations: how to get more from eating out](61101477-7d63-45d1-a6dd-4307cc67e456.md) · *ft*
+- [Global container production falls as demand for goods sinks](2c3747de-7827-471e-99a0-af554cb3b4e8.md) · *ft*
+- [A new womenswear line that will make you want to party](96bf06b4-f0b5-41be-bcbf-d2a25afe9715.md) · *ft*
 - [Hungary accelerates talks with EU to unlock billions in funding](b15cc542-807b-4dd8-abae-a72ed2ef3fbf.md) · *ft*
+- [The intoxicating aroma of tuberose](0603cf03-34bc-4fb8-8a3c-681f85c5e2e0.md) · *ft*
 - [China fears Japan’s chipmaking curbs go further than US restrictions](aad4f7b3-0a0f-46ca-9449-14fedce0e730.md) · *technology*
 - [BAT investors call on tobacco group’s new chief to restart share buybacks](2a7f6175-5061-401c-adc8-1ea60241d775.md) · *markets* (equities)
+- [Google CEO: Building AI responsibly is the only race that really matters](8be1a975-e5e0-417d-af51-78af17ef4b79.md) · *technology*
 - [Big investors rush into bonds after ‘cataclysmic’ year](a629bfc7-3743-4bf2-bc01-0c74bdb95e3c.md) · *markets*
+- [US pilots shun promotion to captain’s chair over quality-of-life concerns](b3e3b340-ae9f-4ac6-bc6c-f2367608530b.md) · *ft*
 - [Navigating work as a blind person](a25aaab3-f10f-47fd-bbcf-582e28b128a5.md) · *ft*
+- [Boeing CEO warns climate-friendly biofuels will ‘never achieve the price of jet fuel’](42099d27-3095-4e10-ba94-a3d33f9ff35a.md) · *ft*
 - [Wonder Boy — the rapid rise and tragic fall of Tony Hsieh](9b061f22-5d5b-4e7d-9723-dc33074f72f0.md) · *ft*
+- [TikTok reshapes ecommerce unit in bid to crack western markets](a4802a59-7f81-4395-87f1-8211b87b2cc1.md) · *technology*
+- [Adani tries to win back investors](4886e554-f0e0-4248-9908-ed58f395f266.md) · *ft*
+- [Greenhill and Lazard: investment banking pioneers at a crossroads](e79d347d-ef66-4cc5-b3ad-5f0a80f321f0.md) · *ft*
+- [‘Hope gives us agency, optimism and the motivation to act’](403ee1d0-a87b-4311-8a94-48bb82240abe.md) · *ft*
+- [What should I do with my cash savings?](aad44355-b9d8-4cd0-b66a-beb789675a4e.md) · *ft*
+- [EU fight with Apple over €14.3bn tax payments comes to a head](6d1e670c-1cf0-4eb5-9a39-fde796ea4015.md) · *technology*
+- [Making US stocks cheap](86e10b0c-d7e7-49a1-973d-dba4aa6c4846.md) · *unhedged* (markets, equities)
+- [UK public borrowing rises on social security and interest payments](45f74e57-7ec7-453e-8cde-d044a9051519.md) · *ft*
+- [T-bill debt ceiling watch](d6f7564a-2b45-45d6-ba07-a7d84ef4715b.md) · *alphaville* (markets)
+- [FT readers: the best breakfasts — and coffee — in Melbourne](62e45854-7cdd-4cb3-bd0b-5fcd9f3801f7.md) · *ft*
+- [Patrick Drahi’s Altice lifts stake in BT to almost 25%](c8391f19-cd33-43a5-b68b-3f3987f82cf4.md) · *ft*
 - [US stocks stumble as debt ceiling talks hang over markets](9c91cb71-cd32-4073-bc43-b328c3fd36b3.md) · *markets* (equities)
+- [Reduced immigration demands do not align with realities of low funding](9b0e22e7-e507-4298-b22d-83dd9410a692.md) · *ft*
 - [IMF says it no longer expects UK recession this year](26ac0f8b-90d2-4096-b196-4aa638b0462e.md) · *ft*
+- [R Star Star Wars: The Phantom Menace](77b9ca0b-a4fe-4f89-9374-d5b6994e1a87.md) · *alphaville* (markets)
 - [Mutual funds hold key to a genuine capital union in Europe](59fee07d-775a-40f9-acd3-dcaa56cf5609.md) · *ft*
+- [Wozzeck, Royal Opera House review — blood-red moon rises over a very modern tragedy](6d19aae9-4d32-43ca-940e-0a16bd409d8b.md) · *ft*
+- [The polo shirt that took over the world](7617a11e-4ac9-4c79-bdc5-0916022aabdb.md) · *ft*
+- [UK bureaucracy holding back renewable investments, Abu Dhabi power boss says](9fa441fa-69f6-4809-af85-6b1457d7eb96.md) · *ft*
 - [Ofwat probes South West Water over leakage data](34482bcd-7deb-4670-af92-f7eedd6716a1.md) · *ft*
+- [Bulgaria breaks political deadlock with proposed power-sharing deal](298fb6e6-40bc-4769-b04b-88dbff3971f4.md) · *ft*
+- [UK power group Drax in US push to take advantage of green tax credits](22c3bfd4-4cc1-44e6-a7e9-c29f199b3f9f.md) · *ft*
+- [Allen & Overy closes in on American dream with $3.4bn Shearman deal](821c2465-b454-4116-8362-41b8b3f5776c.md) · *ft*
+- [GAM fund managers publicly back Liontrust takeover](91f2ce01-3e4a-4819-bbce-9373f3e60a59.md) · *markets*
+- [Five stars for Die Zauberflöte, Metropolitan Opera, New York — dazzling new production gets metatheatrical](85e9e4c6-e195-455d-bd7a-a96f023383d9.md) · *ft*
+- [Home secretary to stop overseas students bringing family to UK](9271fcba-f1a5-47ec-b48a-a49a2d3f94d2.md) · *ft*
+- [Bank of England admits ‘very big lessons to learn’ over failure to forecast rise in inflation](b972f5e3-4f03-4986-890d-5443878424ac.md) · *ft*
 - [The battle for succession](5be4e2ea-def2-4f4b-b929-65e9dc275901.md) · *ft*
+- [In defence of the sellside analyst](2c13a170-cc72-46ee-8049-774801867db4.md) · *markets*
+- [AI start-up Anthropic raises $450mn from Google and Spark Capital](d25cc130-2b8e-4863-b435-586f2d2236d1.md) · *technology*
+- [German coalition in crisis over plans to ban gas boilers](84280de0-58b2-4137-8504-2ef49678ff33.md) · *ft*
 - [Microsoft launches generative AI tools for developers](b9bb533e-d2cb-492f-89b9-69b26e64ad3a.md) · *technology*
 - [BT: dealmaker Drahi’s unlikely reinvention as yield investor](d392bddf-8009-48fb-b1b5-c401d3b33408.md) · *lex*
 - [Apple expands US chip sourcing with multibillion-dollar Broadcom deal](b1e2c71c-9d70-4d80-b958-90e696c3a756.md) · *technology*
 - [Diamonds: war, not sanctions, has cut prices for Russian gems](24cf360f-1be2-42d5-9872-a24c1214e35b.md) · *lex*
+- [Gillian Anderson wants us to find her G Spot](7d6f03aa-e345-46be-bc15-188bf4be2bbe.md) · *ft*
+- [Rishi Sunak pledges UK’s long-term support for Ukraine](57ee0384-c431-42bf-a119-2c8cd05e436b.md) · *ft*
+- [Property tech: home-flipping is out, mortgage services are in](6b643292-4d9e-45fe-bc91-de56ae374d79.md) · *lex*
 - [São Paulo’s levels of urban misery feel higher than ever](b96955d2-40c4-43d5-8665-8e818c8d5d88.md) · *ft*
 - [Yelp: struggling listings group should review options that include cash sale](a6eaa4a9-827a-4c81-a5fb-0c7a32c524bf.md) · *lex*
+- [Copper price slides as global demand drops sharply](479c524f-c5ea-45a2-8bc3-c66eaf4f83a5.md) · *markets*
+- [Pets pollute as much as private jets, executive says](d5845324-8355-4509-b90e-2b2d0681da7b.md) · *ft*
+- [Spain’s football league seeks changes to law after racism backlash](aaddefbf-f351-4eb6-935a-58fff7faace3.md) · *ft*
+- [Boris Johnson referred to police over further potential Covid breaches](06c28974-8b37-4da9-8f46-73de9cf6d9b3.md) · *ft*
+- [Ron DeSantis to announce US presidential run on Elon Musk’s Twitter](e47cd8c8-900a-4ad5-ae67-80bf6cec72c9.md) · *ft*
 - [US and EU lawmakers call for UAE to remove Jaber from UN climate role](34fb5016-d9f4-4d4d-9bb4-174bfcadbe77.md) · *markets*
+- [Georgi Gospodinov’s comedy novel ‘Time Shelter’ wins International Booker prize](b5a46eb6-9969-4cad-ae41-30a831562408.md) · *ft*
+- [Rachel Reeves embraces ‘Bidenomics’ as blueprint for a Labour government](87b8e568-70e5-410b-8ded-6cfafb9dcd29.md) · *ft*
+- [FirstFT: Ron DeSantis to launch presidential campaign on Twitter](c7f04394-ba09-4e9f-aa0f-7d1fccab7a67.md) · *martin-wolf*
 - [Giphy/Meta: the cost of doing business overseas keeps rising](38f1bf1c-2fd2-4419-b1e9-368203a44424.md) · *lex* (technology)
 - [Why back to the office mandates aren’t working](565adc40-f3a0-4117-8e9c-b5fd75305ee7.md) · *ft*
+- [Philippine Stock Exchange pushes short selling to lure hedge funds](51b26277-4887-4192-a19c-02fce8ee966a.md) · *ft*
+- [Why back to the office mandates aren’t working](b35e3643-de04-4a0e-ae4a-c0f2db6b5e27.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](06e8e725-b321-48fe-b1f3-4041c2a6e9b8.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](11684119-ed54-4456-a17a-4c2796f8ed2f.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](260e397f-4209-4f9b-a56f-1de87fa674c6.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](2c32359e-67f4-45fc-90d8-a91161050489.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](2fa43880-363d-4172-b420-713a511286b3.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](2fb845a8-9ce7-4503-abc1-757e47035bb1.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](32be1d9a-097c-41fd-8cfe-7f70c06e135a.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](400a9aa9-192c-44f1-83e7-5a9cc35b014d.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](58814cae-d59d-4db1-9640-8d956af8073e.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](5a0bf7ec-2fea-451c-894a-fd7e7cf08127.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](5b04388e-a667-4e57-892b-01266d9a0492.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](60aa10d9-e768-4d3e-8fc6-8f56c132bb6b.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](62df7509-5cdc-4b73-aded-7ff315c6dd47.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](653c3cce-9b37-4d55-b67d-c63683d1da60.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](6c859d35-81b8-49aa-b9ec-3c49de6936f9.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](71bb8140-92d4-43b0-aa58-0ceabeeb931b.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](758bc21e-0129-477d-875c-e033f3db2c18.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](7ab31152-eb45-4965-8b27-ee8d3899a81c.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](7c1cf8a8-7686-47e2-b406-246aca26d02d.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](7c762c96-6579-4f1c-b3ef-3e07ecf60766.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](95afe1e9-c1eb-40b4-ae89-57380041527d.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](97433ff7-291d-45fa-ad57-e8eb55c8a8d4.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](9c00e95a-b47c-4ef3-9912-cc398931903d.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](af2cfaa5-cb47-47a2-9b4d-aa1fef6d3998.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](b0a1614f-235c-476d-a287-948753a90aeb.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](b8f9b7d7-8ea3-404f-8298-136dd2995008.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](be437cd8-d279-491e-a678-130b1982d4e4.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](c6d359ef-fa2e-4e1f-80ae-0300771e21ad.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](c9acd252-2c7a-4c45-905a-2877009f3b05.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](d1381f7d-f8a6-47c1-b295-36235ea438a9.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](d1dc5edd-57a9-4779-a89b-f8295c933ed6.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](dae22fda-c71b-42fb-b60d-cda0f34a9c71.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](f44bf7f4-b59f-49e3-8b83-cca0579113d7.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](f95cd82f-157a-4fbb-bbc2-c2416e89400d.md) · *ft*
+- [FT Crossword: Number 17,423](d1f20316-61ee-4955-bef3-3f77fe1ad1af.md) · *ft*
 - [UK company directors face tougher conduct regime](d614e24b-0e69-48a6-b8a7-e5873bd9eaa3.md) · *markets*
+- [UK set to lose solar investment after developer criticises lack of incentives](03e2e207-3245-4b2d-92b9-340ba1a468f6.md) · *ft*
 - [China is an increasingly hostile place for foreign consultancies](a4db534a-4bb5-4e08-8f83-470d91bd71bb.md) · *ft*
 - [Dividends from largest companies hit record $326bn in first quarter](3b298b5d-4e9d-467e-bfce-42b78168d9aa.md) · *markets* (equities)
+- [Letter: Rolls-Royce needs more engineers — on its board!](1d382150-1c25-41f9-b73b-6ac73e5a5619.md) · *ft*
+- [Letter: Let’s hit the brakes on vehicle tariffs between Britain and the EU](47fae15b-6e15-4ee5-81ab-4420ecc42ad8.md) · *ft*

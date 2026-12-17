@@ -1,35 +1,108 @@
 # 2023-05-25
 
-31 articles · [May 2023](../README.md)
+104 articles · [May 2023](../README.md)
 
 - [Boris Johnson accused of more parties during Covid](d72204a4-ae7a-4970-836b-005efa448804.md) · *ft*
+- [UK crypto fraud losses jump 40%](88602223-004b-4e27-b9eb-c45e1f850f9f.md) · *markets*
+- [Pakistan pins hopes on Chinese help in debt crunch](46a8e11b-6c03-44cf-8c00-ad0eb55ac1a7.md) · *markets*
+- [The housing supply problem: Part I](5ae44762-5f4f-4120-9a9a-31dbb2989d21.md) · *ft*
+- [An Uneasy Inheritance — Polly Toynbee’s memoir of her family and other radicals](fe76e36f-1faf-412a-9d8d-0e98a9556497.md) · *ft*
+- [Italy keeps tight grip on boards at state-owned companies](196d19a5-a419-42e3-badc-1af6e482e49f.md) · *ft*
+- [Erdoğan’s monetary misadventures are pushing Turkey off course](1275bbfd-4421-43de-b78d-7f88e056c091.md) · *markets*
+- [Modi’s moment in the spotlight](d52388fd-d523-450a-8c86-c968e1b78353.md) · *ft*
 - [Africa’s IT and fintech sectors sustain drive to digitalisation](043d1f25-17ff-4fa7-b119-4ab7c49c7a0a.md) · *markets* (technology)
 - [What do castaways actually eat?](f179f4e2-7b60-46e4-89fd-649d27309784.md) · *ft*
 - [Studious investors stand to benefit from opportunities in Africa](84618c83-428a-448c-ae32-8e09911bb2a8.md) · *markets*
+- [Rich People’s Problems: Should I cut back on my holiday spending?](3e81d51c-74f0-4695-96c0-6854128076aa.md) · *ft*
+- [Off-grid solar offers light — and some hope](a5576085-d43c-46a0-a940-650c555dba56.md) · *ft*
 - [The race to replace Morgan Stanley’s James Gorman](9745a180-d177-436f-ad36-b3029487ffd4.md) · *ft*
+- [The housing supply problem: Part I](282c93d1-1d96-4655-8fb8-44dad6de8c00.md) · *ft*
 - [Can Morgan Stanley pull off a bloodless succession?](07db07a5-b18a-46db-915b-0a35819086d4.md) · *ft*
 - [Kensington & Chelsea pension fund bets big on property](d8d04a81-e56f-4dde-be59-79f3799f0f66.md) · *ft*
 - [AI is an opportunity for creative industries, says Bertelsmann boss](1a02c92c-b5e6-454d-a303-44b7db04e306.md) · *technology*
+- [Arm cuts back on ‘blue sky’ research to streamline ahead of IPO](60c023d5-78d1-45eb-ad18-28894e2ab72d.md) · *technology*
+- [Art market boom hits the buffers](9b238140-fa32-4748-b4bf-b2144a656057.md) · *ft*
+- [Power of Siberia: China keeps Putin waiting on gas pipeline](541f8bcb-118a-419e-869f-3273fcc9ce92.md) · *markets*
+- [How much cash should you have in your rainy day fund?](760a685f-ff53-425a-8acc-e736ea03220a.md) · *ft*
 - [The fall of Vice: private equity’s ill-fated bet on media’s future](b8010767-8fe8-4ec0-aa40-676440b90f8d.md) · *ft*
+- [What would you do for a pair of trainers?](583c693b-251c-474b-a054-abef27b8b4a2.md) · *ft*
+- [A quirky bag captures the spirit of summer](8dd2aaa3-1df3-4294-8e48-2609bad1ead4.md) · *ft*
+- [‘The world is not just China and the US’: luxury industry confident despite headwinds](834baf73-4d74-436d-bb37-bbba89ebed30.md) · *ft*
+- [Why we should not be so anxious about anxiety](cee8e505-3a17-41d4-903b-72a762b634ff.md) · *ft*
+- [Tech funds: Cathie Wood can’t fight the Fed](049a9fa3-a3f1-4080-b4be-ced45299cb33.md) · *markets* (lex, technology)
 - [Solar power investment to exceed oil for first time, says IEA chief](990d3ce2-cdc1-4496-ac34-9ba20e0dcaa4.md) · *markets*
+- [Energy bills unlikely to hit pre-crisis levels for 2 years, Britain’s regulator warns](07614727-bb28-4106-92fd-b0f7afec0c14.md) · *ft*
+- [FTAV’s further reading](8d54e352-5ff3-49c8-a65f-ff29cab5aca2.md) · *alphaville*
+- [PSA: no one should care about the US credit rating](5aec6147-f65f-4a54-b948-84dac54e0491.md) · *alphaville* (markets)
+- [Anne Boden to step down as Starling chief to avoid potential conflict of interest](df388938-2b3f-4b1f-8cc9-cb38f9648cdd.md) · *markets*
+- [Apollo co-founder Leon Black wins dismissal of sexual assault lawsuit](8b946c7e-b893-46d4-acb2-48637dbf21d2.md) · *markets*
+- [UK net immigration hits record high of 606,000](674525e8-ce3e-42aa-b5d1-36260d17179a.md) · *ft*
+- [Saudi Arabia and Canada agree to restore full diplomatic relations](ae341edd-f96e-4406-90a4-ebf5f4a57ba6.md) · *ft*
 - [Rishi Sunak is doomed either way on immigration](2a3c3dd3-96ba-42fb-8f5d-accf17488852.md) · *ft*
+- [OpenAI: profits cap will no longer fit as capital surges in](f83ae19f-aa24-4679-8566-c782ed6c1ffa.md) · *lex* (technology)
+- [OpenAI warns over split with Europe as regulation advances](5814b408-8111-49a9-8885-8a8434022352.md) · *technology*
 - [The other economic security threat from China](99ca31f3-4bdc-44bf-9eb8-505ae92b91c2.md) · *ft*
+- [Kevin McCarthy’s big test: keeping Republicans unified in debt ceiling battle](4fa21cf1-9193-42e6-b7c5-720b419e5eb5.md) · *ft*
+- [The stark ‘de-risking’ choice facing economies](8f6afed5-1e74-4bad-bec2-fb3bb4e08a41.md) · *markets*
+- [We need to talk about picnics](e78572e7-0848-4444-be66-b04b21a33b77.md) · *ft*
+- [24 buys to cultivate garden style](e2dccf41-a36c-4c8d-a2c2-fcd51b582424.md) · *ft*
+- [Nvidia races towards $1tn club as AI frenzy drives chip stocks higher](b074781a-683f-4b20-8c70-33bb71399d94.md) · *technology*
+- [Ofgem wants your energy supplier to make more money (update)](7f558f17-eec3-4cef-8fed-22f60f04d4c2.md) · *alphaville*
 - [Live from ‘clean energy Coachella’](3b8a07ef-d758-448f-8cf3-a816faa4a678.md) · *ft*
+- [Seven & i/ValueAct: Japan flips ‘closed’ sign towards activist](017b9828-7a0c-414b-aefe-a849e9bc4a29.md) · *lex*
 - [Regulating artificial intelligence is a 4D challenge](57bc42f7-2b44-49e9-9df1-4facddd43e3d.md) · *technology*
 - [Investors are so horny for AI that they’ve invested $175mn in OpenAI’s VC fund](addb6645-e517-4c44-82d4-213d66d21a0c.md) · *alphaville* (technology)
 - [Chanel sees ‘softening in the US’ as China bounces back](09aa775a-4647-44d8-b818-877bfc17ff97.md) · *ft*
+- [Rwandan genocide fugitive arrested in South Africa](90b5d499-ab54-44b7-8d30-bda1fa8d3883.md) · *ft*
+- [Whips by Cleo Watson — a Westminster ‘bodice-ripper’](def2247c-02fa-4de2-9142-244de9a975f7.md) · *ft*
 - [Qinetiq on hunt for acquisitions as orders at record on global tensions](b69f3b6f-f1c7-44a1-973f-780782112cfa.md) · *technology*
+- [Changing pensions regulations will not boost UK business investment](1a1c3a11-28e6-458c-8dab-f95a4a8e13bb.md) · *markets*
+- [UK retail investors piling into gilts, says AJ Bell](8b34f1a3-8bf8-488f-b3ca-7858d5d8aa01.md) · *markets*
+- [EU gas demand expected to fall by more than Russian imports in 2023](1fa46ca8-524a-49ad-9b94-e52f4dbce698.md) · *ft*
+- [UK seeks to revive post-Brexit trade links with Latin America](d228e049-043f-41b3-a6dc-319723b0b282.md) · *ft*
+- [FirstFT quiz: the week in news](11c41776-cf6d-41e8-9b40-45e4bf7e532b.md) · *ft*
 - [R-star rises again](6e12f4f4-1e59-4f77-a4af-f1f8bcfa9bc9.md) · *alphaville*
+- [Hurvin Anderson’s guide to Cambridge](a1701a9a-3c10-4119-887d-bea20e59d495.md) · *ft*
+- [A Crack in the Mountain review — eye-opening documentary about an epic cave system](bc5e1455-dea9-4e9d-a4c1-cc38a032feb1.md) · *ft*
+- [Sisu film review — hardcore resistance in wartime Lapland](6f82f1f9-3ba9-49c9-a336-b1d49df07498.md) · *ft*
+- [The Tories are out of touch with voters when it comes to immigration](fd051c54-b639-4cf0-83d8-2fc489d0fa4c.md) · *ft*
 - [Business should stop griping about ‘comply or explain’](d1bd37cc-e71c-493d-bc12-e1ce0e8989fd.md) · *ft*
+- [Cannes film reviews: Anatomy of a Fall, May December, Asteroid City, Perfect Days](ddda7167-d61c-492c-9250-28b671ce8877.md) · *ft*
+- [Scotland’s police chief admits force is ‘institutionally racist and discriminatory’](7df40496-b963-4f99-a091-8733249e79ab.md) · *ft*
+- [Nvidia: thanks to AI, the chips are up for CEO Jensen Huang](1260e98c-3744-47a9-ad69-ca7940b2eb57.md) · *lex* (technology)
+- [Lloyd’s and five big insurers quit sector’s net-zero initiative](4940831b-72ec-459d-aaee-0d86fb7593df.md) · *ft*
+- [Illumina chair ousted in proxy battle with Carl Icahn](aed429c4-59a6-48f6-a343-389e8acddaa6.md) · *ft*
+- [Belgium releases all but one ‘Qatargate’ suspect](f3b7756a-6f8a-4a99-aa0f-6d6d632f2a60.md) · *ft*
+- [Tina Turner, singer, 1939-2023](e3692a6e-4481-47d6-a641-316920143b07.md) · *ft*
+- [UK decision to bill EU nationals sparks tension with Brussels](75eb922e-21dc-4396-a311-59641d1f54cf.md) · *ft*
 - [Ministers look at reshaping pensions lifeboat fund to give boost to business](52bdcb51-7d3d-4e3c-99a1-10c21e8b1a9b.md) · *ft*
+- [JPMorgan to cut 1,000 First Republic employees](935fa23a-c295-4ba0-abd5-63fcf9649609.md) · *ft*
+- [FirstFT: Corporate bankruptcies rise as US credit squeeze tightens](388ec818-549f-4e53-bfe5-fa8889406c1f.md) · *markets*
+- [No ‘magic wand’ for financial pressures, Hunt tells pharma groups](8bdea0bd-6cea-47fb-9c5f-8becf456d32b.md) · *ft*
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](048422ae-e8e2-489f-aaf4-8f9edb3fb33b.md) · *ft*
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](0ace1930-68a4-4fd7-8e7b-a0dd33005b80.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](0cd64caf-340c-4ae5-8d21-c945afb84fcc.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](250fad92-07e8-4f36-ae11-e2ea7e34a7f9.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](2fc5952d-12f6-4031-8d74-385eb71c773a.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](31ce62a4-a730-4457-b4e2-7e98affe0113.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](518f0417-83d4-4c74-91a5-f3d30df330a2.md) · *ft*
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](69b1673b-8226-4ab6-aba8-1eed328ac7dd.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](720791b5-d687-4e05-9cd7-30266aa81e3e.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](7444b0bf-7374-44ce-a805-48b328947e07.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](78dc99cd-26ce-4cad-bf39-c5a8ac3aa32a.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](827fb6bc-1161-455c-8d5d-43a041c2c93e.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](893c49e8-ee35-412b-83a9-fc81867acf4e.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](8af8a6cb-104a-48cd-8096-f546f6d7d762.md) · *ft*
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](9983d137-c27b-4499-a4ae-100cea319130.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](9d4b2101-d0a7-4b9c-8055-48fd0dc98d6b.md) · *ft*
+- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](a522c834-87c5-4fef-89d0-ab605aae4fb9.md) · *ft*
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](b1831902-11ea-4a99-8f28-ad5bd3fdb6c3.md) · *ft*
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](cbce7d39-00ac-4310-8277-41b6a46a4221.md) · *ft*
 - [Letter: Speedy resolution](1bc433df-dd40-4a3c-bd30-552827160a9f.md) · *ft*
 - [Letter: Taipei and Beijing are imagining the worst](0f66d587-0388-49fe-a2d2-68e223cf0caa.md) · *ft*
+- [Letter: Another Asian economy facing protectionist woes](f484f892-d9d9-4eb1-965b-6e9aa187cfd6.md) · *ft*
 - [Letter: It is unfair to demonise China over Taiwan](d78a3d87-5fbc-47b2-afbc-e7a90a755a48.md) · *ft*
+- [Letter: Lack of debate on bloc’s new members is worrying](dd68386b-80b3-40fd-bc75-f478a4216edd.md) · *ft*
 - [China’s car market has become a Darwinian battleground](71518a60-da74-4ec0-a659-543b121353a0.md) · *ft*
 - [Tesla to open its fast-charging stations to Ford drivers](e820a633-6028-4bcf-910b-974e143cbc31.md) · *ft*
+- [Tina Turner, ‘Queen of Rock and Roll’, dies](ab3dd020-560f-4500-ae81-7106ac2944ac.md) · *ft*

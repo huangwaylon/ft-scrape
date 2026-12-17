@@ -1,6 +1,6 @@
 # 2023-06-06
 
-28 articles · [June 2023](../README.md)
+29 articles · [June 2023](../README.md)
 
 - [Letter: Kyiv should test western support with bond issue](393cc76b-a422-4247-98f3-9aedfa55fe29.md) · *ft*
 - [Letter: Ageing, the workplace and that Joan Collins quip](28144240-c42a-4a0d-84ba-a7c8d377cdb4.md) · *ft*
@@ -27,6 +27,7 @@
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](bebc5f8b-c263-4988-b60d-825af8b8a55e.md) · *ft*
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](e991c29d-2989-4d6a-8d8c-ede2d17bcf0e.md) · *ft*
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](f154fd0d-d430-40d6-a2ee-417a4622a68f.md) · *ft*
+- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](f265f965-6c5e-44bb-b33f-24c32046f3f1.md) · *ft*
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](f38c9d49-cc5f-458f-8c4e-db14e45f784d.md) · *ft*
 - [Japan’s supply chain predicament](83dbb48f-5989-4f69-a790-9d344760e6e7.md) · *ft*
 - [Morgan Stanley’s M&A chair Rob Kindler joins law firm Paul Weiss](038a2903-03de-4e93-afc9-54c9f5cdacf7.md) · *ft*

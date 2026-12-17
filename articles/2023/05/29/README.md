@@ -1,12 +1,22 @@
 # 2023-05-29
 
-28 articles · [May 2023](../README.md)
+63 articles · [May 2023](../README.md)
 
 - [‘Confidence is a big problem’: China’s economic recovery loses steam](e2aaaa56-5dee-41be-9ed4-181496de6bf3.md) · *ft*
+- [Letter: Water suppliers should go with the flow on new tech](a47ecdb9-948f-4535-9b71-ab080acad092.md) · *martin-wolf*
+- [Letter: Public debate on Brexit required to reveal its flaws](e8535382-d4c0-4e96-ae38-94774ebe8fa8.md) · *ft*
 - [Letter: Digital currency plans only add to confusion](773a3ca5-317c-4b36-9273-27c8f7c1ef42.md) · *ft*
+- [ByteDance and CNPC take over Hong Kong offices vacated by foreign companies](0c9d6fe0-96b4-43c9-9924-5ab11a4facab.md) · *ft*
+- [Letter: Facts point to France’s benevolence in the Sahel](0bc8f67d-23c0-4350-b9f5-033a2f91e56d.md) · *ft*
+- [Be subtle. We mustn’t overplay the woman thing](ef4cee4b-5883-403b-8f25-70c732ba1c17.md) · *ft*
 - [‘We are all thinking about how to contribute’: Hongkongers boost Britain’s suburbs](9089a988-2467-46a5-91cf-59738e019b8a.md) · *ft*
+- [ETF share of US market turnover jumps to a record 31%](86b40fb7-39d0-4f2a-a651-5f71b8b98190.md) · *markets* (equities)
 - [Economy and insecurity top agenda for Nigeria’s new president](ef16b792-8438-44cf-b36b-dd3e05e50086.md) · *ft*
+- [Goodbye, Dr Banda — what Malawi teaches the western world](73daa363-5e4e-4c7a-a857-0ab77c3040d7.md) · *ft*
+- [Brussels proposes tough targets for live trading database operators](73780844-fc6f-4948-b56f-4e533af98960.md) · *markets* (equities)
 - [‘Everyone has the right to completely log off’: what bosses think about the right to disconnect](1fda875c-5840-4ceb-b1e4-6a71b1f30461.md) · *ft*
+- [The best summer road cycling gear](ce78b41c-01f4-4cf6-8da5-14b10eda6776.md) · *ft*
+- [Commercial property’s big reset will present opportunities](801501bb-7389-4f4c-a1ef-6aa67da1c292.md) · *markets*
 - [The treasures of Mallorca’s Tramuntana mountains](a37ae42e-ba04-4138-9a00-5f99860b888f.md) · *ft*
 - [White House Plumbers TV review — screwball and screw-ups aplenty](2887384f-8023-427f-8b86-f348ef32eae0.md) · *ft*
 - [Artist Sarah Sze: ‘My goal is to create something you’ve never seen before’](af2193a5-8f67-40f9-94d4-672cd21c00b9.md) · *ft*
@@ -14,19 +24,44 @@
 - [Martin Wolf on saving democratic capitalism](9331d94d-b006-4277-86a7-2ef36392f157.md) · *martin-wolf*
 - [PwC suspends 9 partners over Australian tax leak scandal](358c5012-512c-4007-9f85-a664c6b6ec23.md) · *ft*
 - [An anxious future for Turkey’s economy and democracy](632f4eef-e50a-43d0-8375-8afdb8a7cd7e.md) · *ft-view*
+- [China developers: the main quake is over but the aftershocks are not](1dd14046-2164-4cf4-8b9f-06c2eaabfe61.md) · *lex*
+- [FTAV’s further reading](1f84bd4a-0ed2-4082-9de1-aaa5ffa00369.md) · *alphaville*
 - [Succession finale review — one last twist of the knife](88fc328b-b62a-4236-8f6a-6e11c44080d5.md) · *ft*
 - [Spain’s PM Pedro Sánchez calls snap election after regional defeats](c9480e75-7acd-49a6-a97e-9af830ad4853.md) · *ft*
+- [Japan threatens to shoot down any North Korean missile that enters its territory](e4a1d0f0-084f-438a-bf21-05ed73131c7b.md) · *ft*
+- [What is in the US debt ceiling deal?](078914f2-9559-4c81-8e6d-fb68b595736b.md) · *ft*
+- [Democrats and Republicans confident they can pass deal to avert US default](6a74e4b3-2476-4b71-b964-29299ae32aaa.md) · *ft*
+- [De-risking trade with China is a risky business](1caf3dd9-1097-4de2-9b57-80b70e465154.md) · *technology*
+- [Thyssenkrupp: hydrogen kit maker steals a march on challengers](5602ac14-461b-4f78-89d6-1ec52952a52b.md) · *lex*
 - [We need to build a new business case for nature](f1aaba0f-64f0-4528-86d0-8d6513d88e4e.md) · *ft*
 - [The power of jade](2c01c71d-cb08-4417-92e5-8b47d8c9ff42.md) · *ft*
+- [Cabinet Office in stand-off with Covid inquiry over Boris Johnson messages](2f4f128d-edb9-4a66-9e3f-ae4b85ef51c3.md) · *ft*
 - [FirstFT: Business leaders search for alternatives to Donald Trump and Ron DeSantis](b3347bd8-49cc-4d7a-9efd-215ff430fe1a.md) · *ft*
+- [Chinese companies still keen on US but face higher hurdles](2eb9798a-3a5f-45c0-9785-3b48c96df7d0.md) · *ft*
+- [Letter: Musk has the right to remain silent too](a793c286-1bff-4070-b765-084662990093.md) · *ft*
 - [UK shop price inflation rises to record high, industry data shows](e217b6db-b34f-4b57-b673-bf84adb5263a.md) · *ft*
 - [Letter: Fear-mongering over AI won’t get us very far](a3f8e660-cc52-4400-ba6c-22ee51dd1aae.md) · *ft*
 - [Letter: Central bankers forget that we are only human](2611a3dd-d4b9-464d-bb23-fb3126e8e7b5.md) · *ft*
+- [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](019c0875-441b-403a-ae5d-a470d6e229b4.md) · *ft*
 - [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](0f2f1947-37b7-4229-95c8-259ab3967e41.md) · *ft*
+- [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](1e3e3bbd-f629-4954-8bf5-a13ab19974fd.md) · *ft*
+- [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](258f4813-4c5b-4976-af6c-e679b8fcc95c.md) · *ft*
 - [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](2d40ce1b-6bcf-410c-b0c1-427f18065555.md) · *ft*
+- [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](2e00dd9a-9167-4d6f-9de0-c5b2056e4834.md) · *ft*
+- [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](479f3b8f-9c20-47bc-83db-c67c0c22f75e.md) · *ft*
+- [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](5cbae4b0-8138-42c1-93e7-253ee2df0eaa.md) · *ft*
+- [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](5ed2931b-7bb5-44f2-b08e-432ec2597c79.md) · *ft*
+- [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](620a181a-8eb5-4f64-b652-7ffa05ff0155.md) · *ft*
+- [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](9bd5853b-4caa-4bb2-b963-86b1333e84d1.md) · *ft*
+- [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](b36d3491-e5ad-43d0-8487-0d8898aff38a.md) · *ft*
+- [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](b3a0ae5e-ff9b-48e9-aeee-5b980789f420.md) · *ft*
+- [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](c127ca1b-8fec-4266-9cb7-5a5417fecdba.md) · *ft*
 - [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](caf2d33a-f91f-4ad8-997e-7f3e5ce989ff.md) · *ft*
 - [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](cf9d4ee9-72f3-4438-a1e1-51ee3d1ee6d0.md) · *ft*
+- [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](d693f944-ad26-44e1-83b0-90fed60c4515.md) · *ft*
 - [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](d69a94cb-310f-4a57-99ec-1332db9f93a0.md) · *ft*
+- [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](ea667d46-aeab-4420-9dfd-e36006f05d4a.md) · *ft*
 - [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](ed904ef7-65a2-4181-9db3-a730e5e4196b.md) · *ft*
 - [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](f3ea778f-b808-495b-87ef-834104fafdaa.md) · *ft*
 - [Live news updates from May 30: Republicans pledge to torpedo debt ceiling deal, Nvidia touches $1tn market cap](f6f60062-bcb2-4c96-a624-a5c555127cfc.md) · *ft*
+- [President Biden reaches bipartisan deal to extend debt ceiling](bba846fc-0688-42bd-857b-e9e094f03b1e.md) · *ft*

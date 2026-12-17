@@ -1,13 +1,18 @@
 # 2023-06-08
 
-29 articles · [June 2023](../README.md)
+42 articles · [June 2023](../README.md)
 
+- [Letter: Is this the best the CBI can come up with?](4221c67c-1e2c-4021-9f91-24d5bb782edd.md) · *ft*
+- [New weight-loss drug launched by NHS](c37d323a-dd06-484f-ac24-9208c130e21b.md) · *ft*
+- [US to link up with Taiwan and Japan drone fleets to share real-time data](bde0db76-a7f8-4ecd-b5d5-03de0b5a8659.md) · *technology*
 - [C3.ai: not every AI company is a growth stock](88106387-e2fc-4a1e-83a9-a20b98db9bf2.md) · *lex* (technology)
 - [Grand Seiko’s rock star of watchmaking](e0c64155-7c1e-4637-ab26-21894b1d89ff.md) · *ft*
 - [‘I compare it with Chernobyl’: Ukrainians confront consequences of dam disaster](ec137ff1-3aab-4190-83e9-3cb733710096.md) · *ft*
+- [How golf’s warring factions finally swung a peace deal](bff52d93-c629-4114-9c61-6d20ac17f0f8.md) · *ft*
 - [David Lammy on Britain’s place in the world](bad1b50d-c399-4a2b-9e3e-dab4e8d699ff.md) · *ft*
 - [Betting scandal deals blow to Brazilian football’s development](d8e6e28a-247b-4d6e-8177-61cf56a3c309.md) · *technology*
 - [Out of luck: the bleak economic outlook that Starmer would face](e910f8e4-013f-4efb-87a1-770354341d37.md) · *ft*
+- [Investors pull back support for green and social measures amid US political pressure](28ea4f17-8a0b-4f82-b2e1-c10949a65250.md) · *markets*
 - [Shadowlands of empire: central Europe’s nervous east-west gaze](bb9fbe29-00bc-47bf-946b-456ab77e3fa1.md) · *ft*
 - [The housing supply problem: Part 3](79cb4838-c184-42d8-bbde-050fc817228c.md) · *ft*
 - [EU ministers desperately seek deal on migration reforms](28c96126-2e93-4946-ad00-1e21da3f0bab.md) · *ft*
@@ -16,12 +21,19 @@
 - [CRH shareholders approve listing switch from London to New York](90a9e46e-ce6d-4787-b933-adfc27b94792.md) · *ft*
 - [Brazil divided over oil drilling proposal off Amazon delta](800693a0-fc52-408e-83bd-0b8e63f38b3a.md) · *markets*
 - [Eurozone economy shrinks for two consecutive quarters](8549bcb6-4247-43ee-b37e-16eecec5dfdc.md) · *ft*
+- [Nearly ‘impossible’ to manufacture batteries without China](65367e07-3c4c-4a5f-a260-28f5f09904ee.md) · *ft*
+- [Brussels takes legal action against Warsaw’s ‘Lex Tusk’](9d205c6e-7976-40c0-b644-a2482f98bf5e.md) · *ft*
 - [Wall Street has a new favourite phrase and it’s utterly nauseating](f9696b26-e322-40b9-ba5c-af726a55879c.md) · *alphaville* (technology)
+- [Four children and two adults wounded in knife attack in France](1f42550d-306b-4f0f-84a5-69020d12c75c.md) · *ft*
 - [EU court overturns Barcelona’s limits on ride-hailing groups](5b16090e-f9ca-48ed-bb92-d37dd0cb4d24.md) · *technology*
+- [Investors must beware deepfake market manipulation](7b352945-9295-42f5-a5d1-a01edf48ba51.md) · *markets* (gillian-tett, technology)
+- [Traders raise bets on higher US interest rates](e0fe17e2-c026-49dd-98c4-bf4b5c792344.md) · *markets*
 - [Poland deports Russian defector who claimed to be former spycatcher](a40c7ce4-2aac-4540-8942-9828f6e43be0.md) · *ft*
 - [Signet Jewelers cuts outlook amid drop in demand for engagement rings](bc4c280c-1018-4c4b-8234-ed2abe41efdf.md) · *ft*
 - [Levelling-up benefits of civil service shift from London questioned](84b81dab-991e-4734-8624-a9574ac03854.md) · *ft*
 - [Debt-laden French supermarket Casino ends deal talks with Teract](8816e6da-10f5-41a9-8812-36e5ca2e6977.md) · *ft*
+- [Ivan Glasenberg nears deal to buy elite cycling brand Pinarello](43ab9fde-8725-40d8-9e9a-e922447c1be6.md) · *ft*
+- [FirstFT: Trump says he has been indicted on criminal charges over handling of documents](5d8d1f01-63ea-4b70-96b9-e90b4130e99d.md) · *gillian-tett*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](3e3dc34c-13e5-404f-83bb-98e5838baf99.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](3fffbc53-788f-4990-ac7c-7cbf61694de4.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](5085ca50-9171-4d00-b52e-73a0b5d05220.md) · *ft*
@@ -31,3 +43,4 @@
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](d131aedc-6c6a-4bc1-82ab-5f664ad8fc4f.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](f2d8d3ac-8a9d-4276-bd17-d9ef1f5e671a.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](f70ba105-db72-4659-afe4-c59c039957ee.md) · *ft*
+- [FT Crossword: Number 17,438](61587f18-c250-4112-b14d-a3e0d08db0d2.md) · *ft*

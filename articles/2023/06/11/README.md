@@ -1,6 +1,6 @@
 # 2023-06-11
 
-20 articles · [June 2023](../README.md)
+22 articles · [June 2023](../README.md)
 
 - [Foreign banks left out of initial public offerings in China](07a3cfba-33ef-4268-a880-6241e1f791af.md) · *markets*
 - [Big Tech is doing small talk no favours](efe6f570-e725-4966-8cf3-59572b640a61.md) · *ft*
@@ -16,6 +16,8 @@
 - [Correction: Doug Leone](52f949b5-14b8-4c56-a0e5-01ffe1e5a8aa.md) · *ft*
 - [Andreessen Horowitz to open London crypto office in first push overseas](9c45bef1-3496-4218-9dd3-e9922a55fdee.md) · *markets* (technology)
 - [Letter: Wessex Water’s structure — ‘simple and transparent’](dec9a82d-1f3e-42e4-9211-0c4ae92f1679.md) · *ft*
+- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](37ce4d98-6613-4bce-a830-99f85fffa632.md) · *ft*
+- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](698482f5-c887-4190-840c-3bd0681f3cb1.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](74557ab8-82c6-45bf-acfb-f7c849b3953b.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](aed44243-c7d8-4109-b727-97681fa78fa9.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](b9eade33-4ccf-457b-96ba-fa6389ddfc1a.md) · *ft*
