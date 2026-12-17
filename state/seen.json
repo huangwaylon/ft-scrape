@@ -2115,5 +2115,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "0deb55ce-39e2-401a-a71e-8ff22cd3678c": {
+    "firstSeen": "2026-12-17T16:14:24.744Z",
+    "feed": "world",
+    "title": "House votes to override Trump’s veto of Epstein bill",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "ad0b0a5c-df5c-404d-94d9-3af2a0d99584": {
+    "firstSeen": "2026-12-17T16:14:24.744Z",
+    "feed": "world",
+    "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d24b3dab-4e81-4000-acb9-06745fdebfae": {
+    "firstSeen": "2026-12-17T16:14:24.744Z",
+    "feed": "world",
+    "title": "New Israeli government presses ahead with air strikes and settlements",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "2258c8e5-acc1-43cb-8792-c5692f715272": {
+    "firstSeen": "2026-12-17T16:14:24.744Z",
+    "feed": "companies",
+    "title": "Accenture revenues boosted by surge in cyber attacks",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
