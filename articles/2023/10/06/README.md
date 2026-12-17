@@ -1,6 +1,6 @@
 # 2023-10-06
 
-148 articles · [October 2023](../README.md)
+156 articles · [October 2023](../README.md)
 
 - [Platforms race to take a slice of the vintage jewellery market](ea2fbd1b-a6df-40e4-82bb-c6dbbbf22c40.md) · *ft*
 - [Jacqueline Rabun: ‘It took me years to develop my design language’](886664e2-efc4-491e-b5a2-db18c03d0471.md) · *ft*
@@ -25,6 +25,7 @@
 - [Keir Starmer hails Rutherglen victory as sign Labour is heading for power](33bc5790-2b7b-4d2a-9749-64cd04cfc857.md) · *ft*
 - [Sunak’s tax freeze nets UK government £40bn bonus](0f5e301c-1196-4785-af2e-ee15260b187a.md) · *ft*
 - [‘Junk rally’ in Indian small-caps sparks fears of frothy valuations](86f2f419-b3ef-49a4-94c8-698aec96473d.md) · *equities*
+- [How harpist Mary Lattimore went pop](eba118bd-3835-4e69-b65c-8a8028e890ff.md) · *ft*
 - [Romania threatens Black Sea gas project over Austria’s Schengen veto](c485abce-48ea-4b29-8c47-ba53b1a21c95.md) · *markets*
 - [Autumn’s menswear sets sail](5460184c-7c93-4bb3-914d-2c010a5a29fb.md) · *ft*
 - [Lessons for China from Japan’s lost decade](b7c7cede-333a-4c85-86c4-3c45e8e02d26.md) · *ft*
@@ -40,6 +41,7 @@
 - [Can Taylor Swift and Beyoncé save the year for cinemas?](016ee511-f27e-498b-b5bf-716cdb2ff9a4.md) · *ft*
 - [Can artificial intelligence grow safely?](71bcf93e-0f4d-47ef-a6cf-d41892b34e25.md) · *ft*
 - [‘Non-fair’ Minor Attractions highlights London’s risk-taking galleries](86b5a78a-5828-4a3c-87cf-1cd7ba4c533c.md) · *ft*
+- [Why is bra-friendly fashion so hard to find?](fb6dc619-8473-4c3c-ae41-2ba9081e8d81.md) · *ft*
 - [FTAV’s further reading](8139c165-2932-4275-b41e-aa88efc6618e.md) · *alphaville*
 - [‘Ego and identity’: why a courtroom attack on Donald Trump’s wealth touched a nerve](ca954eae-7029-4b48-98d4-b9adcfcd2f8f.md) · *ft*
 - [New-generation Palestinian artists use birdsong and bonsai trees to cross boundaries](3b5cd816-5708-4a71-9552-082516d08f04.md) · *ft*
@@ -49,6 +51,7 @@
 - [Sufjan Stevens: Javelin album review — painful reality intrudes on intimate songs](90d5e930-a381-4786-9501-60e6ef9dd2dd.md) · *ft*
 - [US House Republicans fear loss of their ‘rainmaker’ Kevin McCarthy](55a3afbf-1d53-4cba-9a71-7b271df64d1c.md) · *ft*
 - [‘Mystique and provenance’: auction houses fight tooth and nail to secure high-profile collections](bd2c0bdd-6de3-41c7-bdc8-82bf62e5835e.md) · *ft*
+- [Indigenous Australians tell their own stories in the Karrabing Film Collective](048a8ae4-c313-459d-a5cd-dad8e54f5327.md) · *ft*
 - [Onipa: Off the Grid album review — illustrious guests on a pan-African mixtape](5b4e8b48-e7df-44e1-af47-0cf827bfbc6c.md) · *ft*
 - [London’s art scene in buoyant mood as Frieze fairs return](d1db8b01-e237-4cf2-85f9-0899710d5db6.md) · *ft*
 - [Frieze at 20: how the fair revolutionised London’s art world](2837c293-7d72-452a-a06a-75b9f672276f.md) · *ft*
@@ -90,6 +93,7 @@
 - [Star power: Rosewood Hotel Georgia](cf11646f-782d-4caf-8b7f-906e085dd63e.md) · *ft*
 - [Our insider guide to Vancouver’s best hotels](24c1d589-b868-4a6e-9eb1-78556507c743.md) · *ft*
 - [How the Domino refinery went from sugar to skyscrapers](271fdec8-a8dc-443b-8b2c-aa002fa72fe8.md) · *ft*
+- [The ancient art of suminagashi in contemporary home furnishings](f49288c3-c9e3-4390-82c7-ddaa54b36124.md) · *ft*
 - [House museums #37: Farleys House, home of Roland Penrose and Lee Miller](821f0e7e-0cea-4b93-940c-28547587d756.md) · *ft*
 - [Born to rewild: am I cut out for a life devoted to biodiversity?](1da4b27f-1efc-47b6-83d3-f12cba662289.md) · *ft*
 - [Fire Weather by John Vaillant — on the frontline of climate catastrophe in Canada](6a142a94-b0a5-4f36-bf7c-83c14bf49474.md) · *markets*
@@ -126,6 +130,7 @@
 - [Exxon/Pioneer: scaling up in the shale patch](78922896-8f2a-46ee-9f97-df9ac6b2fed3.md) · *markets* (lex)
 - [Ministers alter pitch to drivers after overstating London penalty appeals](7e85607c-722c-4841-b4c2-c62be670a02d.md) · *ft*
 - [London’s High Court throws out case against Spain’s ex-king Juan Carlos](e7e4ea06-0536-42c4-9ac3-0de8fe8966e7.md) · *ft*
+- [FTX co-founder says Sam Bankman-Fried firm was ‘taking customers’ money’ for years](eb7ddc92-e006-4a19-97dc-3216323c1072.md) · *markets*
 - [Labour buoyed by Rutherglen win but pollsters sound note of caution](00f4faef-cc8e-493d-a36e-132053210516.md) · *ft*
 - [My garden’s blue period](d9fc4cce-8f92-4fa5-9a86-64980fd84f20.md) · *ft*
 - [Stronger than expected jobs market raises fears of US interest rate rise](8ffe24a7-f1ac-45fa-9641-1fe2e5e083f9.md) · *ft*
@@ -134,7 +139,9 @@
 - [EU to loosen new rules on EV sales in attempt to defuse row with UK](90509eeb-b1a5-44f1-b4bc-e1007229ec55.md) · *ft*
 - [How Metro Bank’s challenging week unfolded](750751bf-4fb3-4c9c-93d3-1bee2b0ca4dc.md) · *markets*
 - [Katalin Karikó: the tenacious force behind the Covid vaccine](c6748805-b4a5-45cd-b0bd-b471a53c2cad.md) · *ft*
+- [Mincing machine of the bond markets has spread the pain wide](eb1985e3-e413-44a4-834e-dab00c26ba70.md) · *markets*
 - [GM agrees to put EV battery plants under labour contract, union says](22d1d408-2f60-4ee5-bc56-50db503c420a.md) · *ft*
+- [Streamers and studios resurrect retro moneymaking ideas](fff2d064-3241-4b61-a16e-6bc773f3a6b8.md) · *technology*
 - [Huge US government borrowing adds to bond market pain](87169599-3354-42e4-aac0-e38bbefbc9ba.md) · *markets*
 - [Letter: The key to our fascination with Ancient Rome](8f828746-a42e-4eb5-99fd-eae33c3c3d68.md) · *ft*
 - [Letter: I’ll give full marks to Google Maps for effort](aa807254-bb65-46d4-b5b0-4ed3fd951061.md) · *ft*
@@ -149,4 +156,5 @@
 - [Does my bum look visible in this?](bbcc9404-d2eb-4c38-8858-18a5f4099240.md) · *ft*
 - [EU considers anti-subsidy probe into Chinese wind turbines](eb76fce3-e237-4c72-9b64-17d894e301ea.md) · *ft*
 - [CFPB looking at crypto platform hacks](7d37db4d-0af1-44da-8629-5b734f7eebe4.md) · *alphaville* (markets, technology)
+- [FT Crossword: Number 17,542](01f5819f-743b-4af6-bcf4-08db8bdf6b9c.md) · *ft*
 - [FT Crossword: Polymath number 1,251](6107427b-0dc7-4e75-9417-3b58a47b0791.md) · *ft*

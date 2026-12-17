@@ -1,6 +1,6 @@
 # 2023-09-15
 
-136 articles · [September 2023](../README.md)
+137 articles · [September 2023](../README.md)
 
 - [Taiwan opposition candidate to push US for clarity on defence commitments](4df769a4-f5b3-4fd6-bc5d-9001132c2def.md) · *ft*
 - [CAA’s top team eyes over $200mn payout in Pinault deal](a28fcb5e-5c25-466a-ba39-d4b36c98a22f.md) · *markets*
@@ -72,6 +72,7 @@
 - [Ambiguous Dance Company’s Rhythm of Human — virtuosity and physical comedy](8b3fc1f6-bfce-463e-8569-2a6be1cc5d41.md) · *ft*
 - [‘There’s a rumbling now’: CEOs get into the business of tackling extremism](54db5414-24f5-4b5b-b7f6-a221ce2cec3e.md) · *ft*
 - [Apple bows to pressure from France with iPhone 12 software update](fc3751f2-5e76-48e5-a9e4-bff1ffa9443a.md) · *technology*
+- [Conflicts of interest rattle Norway’s political class](ffab683d-ce82-47bc-87e3-a5080503f961.md) · *ft*
 - [Our Greek summer holiday — by train](96fe557b-185c-4cd9-aba8-1657b66fe5bb.md) · *ft*
 - [Public confidence in Bank of England’s inflation strategy hits record low](f70dc1b8-97ed-4522-9da8-718a7c5127ae.md) · *ft*
 - [Birkenstock should not get too fashionable for comfort](4e73f973-1033-4b8d-b3a8-5f56af721fed.md) · *markets*

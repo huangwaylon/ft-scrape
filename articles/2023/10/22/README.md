@@ -1,41 +1,70 @@
 # 2023-10-22
 
-46 articles · [October 2023](../README.md)
+79 articles · [October 2023](../README.md)
 
+- [US High School Economics class: How can we defuse the household debt time bomb?](98c6024d-b95e-4e38-af65-b24be4abac4d.md) · *ft*
 - [US High School Economics class: Late payments rise on US loans tied to inflated pandemic credit scores](f0e10c69-e9cc-469e-a947-7df74c8a221f.md) · *ft*
+- [US High School Economics class: Consumers cut back on credit cards as repayment charges hit record high](e47a7695-52fb-478a-9acb-6d095e6decf6.md) · *ft*
 - [US High School Economics class: How is the US economy managing to power ahead of Europe?](a3f7ddd4-57a8-43c9-851d-1fbf8c2872ae.md) · *ft*
 - [US High School Economics class: Bets against shekel heap pressure on Israeli central bank](97943fb1-8344-4ecf-9bb2-06c637ca05dd.md) · *ft*
 - [Economics class: Millions of UK families could face cuts to value of their benefits next year](6ded3de7-1476-4c1a-b68e-1ed64f65afa5.md) · *ft*
+- [Politics class: SNP backs revised plan for Scottish independence referendum](0239ca1a-103e-4222-a05b-0ad6b71372dc.md) · *ft*
+- [Beijing reviews wine tariffs ahead of Australian prime minister visit](56e7c983-7c5a-448b-b7e2-d7bc67e567f5.md) · *ft*
+- [Ukrainians fear loss of support as global gaze shifts to Israel-Hamas war](d6145249-6589-45dd-bf8f-7ba7f3cb664b.md) · *ft*
 - [Private equity firms face worst year for exiting investments in a decade](cf590028-d15c-4782-be2b-131fe08d703c.md) · *markets*
+- [Will Revolut ever get a British banking licence?](6d2eef34-d414-49c7-8557-c43a3d9ab803.md) · *markets* (technology)
 - [Investors say Scotland would pay a premium on bond sales](d20bad1c-8cb6-491f-b895-3881a357b9b5.md) · *markets*
 - [UK infrastructure has deteriorated in last 10 years, manufacturers warn](d348bebe-4fa4-4bf4-bbf6-72dab6d0f8fd.md) · *ft*
+- [Narcissism of small differences delays accord on EU fiscal rules](18df3cee-3ad3-4b8d-9631-04b7ffa06cfc.md) · *ft*
 - [Europe at risk from Israel-Hamas war, warns Dutch justice minister](6573a820-582c-42b5-80c1-cf0ba1caed1f.md) · *ft*
 - [Lack of port infrastructure threatens Scotland’s offshore wind boom](aff4d90e-91a8-43cb-987b-e237a87b08e5.md) · *ft*
+- [Business in a bind over messaging on Israel-Hamas war](80bd2644-b810-4d6e-8a9c-d4a08432d9e4.md) · *ft*
+- [Argentines vote in pivotal election as economy crumples](d8fef42e-1d27-43f3-8be3-0f2d726ad01e.md) · *ft*
 - [Lloyd’s of London warns insurers climate-related pain is still to come](44cc0731-e863-468a-a6b7-f55e4d28e90d.md) · *ft*
 - [US signals intention to engage with Niger junta](766bbc4a-170f-4b98-a712-fc70745ce076.md) · *ft*
 - [Benjamin Netanyahu won’t say sorry](32c75cfc-d94f-4fa1-a2ed-b91f8ba90296.md) · *ft*
+- [Why expenses are a fraught form of fraud](c395f65d-908f-4101-94d5-210a877053d5.md) · *ft*
+- [Investors demand highest premium in years to hold risky European debt](6ccf50b5-c210-406d-b795-0c3705b32d2c.md) · *markets*
+- [Ten years of China’s Belt and Road: what has $1tn achieved?](83501dd5-fe6d-4169-9d83-28a8cf46e681.md) · *ft*
 - [EU considers price cap extension to avert winter gas crisis](726a03af-9993-4fc9-bbb3-cfee4e7245b0.md) · *markets*
 - [Attractive CEOs: handsome is as handsome does](449b451d-3dd6-4859-a9ca-27f6539a03f4.md) · *lex*
+- [Saving Atos: Jean-Pierre Mustier handed one of France’s messiest rescue missions](f89768b9-a3e1-47c5-a5f2-0af4886db691.md) · *technology*
 - [China launches investigation into iPhone maker Foxconn, says state media](e6abcb86-1c80-4914-ae54-c7df94d7a9e0.md) · *technology*
 - [Diplomacy faces four tough challenges on Israel and Gaza](6e028726-39bf-4e5d-a940-4ac0305fe17c.md) · *ft*
 - [Rooms to dine for](af9cc799-aaab-4c97-b1d5-f399c903e656.md) · *ft*
+- [Belgian justice minister resigns over failure to extradite Brussels gunman](49147e1e-158b-488f-b37c-14c71894a5ad.md) · *ft*
 - [How will the ECB respond to bond market turmoil?](9e3d4aa3-54ed-4852-84ef-0011d02a5fa7.md) · *ft*
 - [Jeremy Hunt looks to extend help for first-time homebuyers](bac16aef-47e7-4bbc-85cd-4d1ceebd1059.md) · *ft*
 - [Big companies defy expectations to become even bigger](0ddb8e87-feed-4506-a682-4af1386532bc.md) · *markets*
+- [Ark finds silver lining in massive ETF losses: years of tax benefits](d3c44129-fd4c-45ff-ba4c-21c366279357.md) · *markets*
 - [Scottish ‘kilts’ could be a financial innovation too far](47b61a97-ea4c-42f7-b6ab-509b7acc4ef1.md) · *markets* (ft-view)
+- [Executive at WPP-owned agency detained in China over bribery claims](e8f56fe1-7cf3-401a-a6e7-2c9982f0776b.md) · *ft*
+- [Iran journalists on Mahsa Amini case jailed for ‘US collaboration’](6fdb27f9-f429-4c0b-9add-b706f004cb1b.md) · *ft*
+- [I read Andreessen’s ‘techno-optimist manifesto’ so you don’t have to](7eeb105d-7d79-4a59-89be-e18cd47be68f.md) · *markets* (technology)
+- [Earnings season peaks while ECB and Israel set interest rates](e4c08da0-aefd-4ca2-8be0-a4be8b5b44d1.md) · *ft*
 - [Rightwing populists perform strongly in Swiss parliamentary elections](546f4872-0862-4a06-bd9a-d4dc8cf68419.md) · *ft*
 - [Israelis queue to buy guns in aftermath of Hamas attacks](08abac9a-5d5e-4a35-9ea8-64b0b6a5fd64.md) · *ft*
 - [Gaza consumed by hunt for water](22e939a4-f62c-4e49-bce0-79dd08901f98.md) · *ft*
 - [South Korean Christians turn to AI for prayer](9aeb482d-f781-45c0-896f-38fdcc912139.md) · *technology*
+- [Former UK prime ministers back cross-party approach to regional mayors](69570200-37da-4b10-9c3c-384b37c1027f.md) · *ft*
+- [FirstFT: American troops at risk across Middle East, US warns](09c81710-218d-4357-8477-cb0bbca52fa8.md) · *ft*
 - [FT Crossword: Number 17,555](cde71659-33dd-4c8d-b865-cb8465baa034.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](02269d95-7700-4d9c-85d1-ed10a21d7468.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](04d07c78-fdee-46b0-8a93-c12297a92506.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](07ebd555-07b8-447e-bdcc-536b51958d4f.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](0b9e183d-07a0-43a9-8787-418766ec2450.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](0bfc46e5-8e01-4bb0-b6c4-6ce014857749.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](0c32f210-4b51-48ee-a2f7-b34cca6d3684.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](2717c0fa-8d27-4d27-b18a-ccfdeda8fd9e.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](2ce9e992-a1b4-4124-a828-bc99f9bdeed1.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](34f38345-0257-4ac2-851e-83ac5a87cfa8.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](3bcdd787-1f5e-43dd-8cad-ace1c86ccd06.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](53f66866-a16a-4987-9ed1-5470f10ca5be.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](5ed03814-b9ea-4a10-bd41-456cef033df1.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](61460396-7b61-45c6-8c03-1e34cc0a49f7.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](67cf41b5-6734-4dbf-9d5c-0dc6fcc57a7a.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](82a49038-f43e-4800-bae7-5733656ce7e7.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](86e1c56b-e330-496f-a820-d1e5aa69c1e8.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](88b59c2a-0218-4fb7-b68e-5d199b811e37.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](8cb77174-094f-450d-a2ae-41c2ef043701.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](91c7e079-a104-4717-b796-64c87e2ab206.md) · *ft*
@@ -46,5 +75,9 @@
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](c6f2dc17-5893-46a3-999b-41b8203a0608.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](c71d8635-c987-4575-ba60-c707648e7315.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](d1c79f54-4f4c-4fa1-8b71-7f18b409968d.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](d4aea24b-095c-420b-ba09-74d61bcd16a6.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](e9fd66f6-6e7b-4374-b84a-77ffa89d8547.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](f48c1b14-eda1-41fd-82e6-53577042c8fc.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](f74c2920-3b6b-431b-93a5-99220a2aead7.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](fcefc6b7-6591-48e9-80b2-3e81f096abc1.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](fe2a2305-8412-498d-9ae9-61fbaf56d4ea.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-09-20
 
-181 articles · [September 2023](../README.md)
+184 articles · [September 2023](../README.md)
 
 - [Indian growth attracts global investment banks despite low fees](d4fe93db-8a6c-402e-bf30-382d0ca9fb4b.md) · *ft*
 - [Can I start a business when I have MS?](6332c939-1dd0-47b7-a2ca-07aa206c9040.md) · *ft*
@@ -13,6 +13,7 @@
 - [The billionaire who backs Argentina’s Javier Milei — but not dollarisation](2cc06399-8214-4a49-a195-4b5be3d32752.md) · *ft*
 - [How can I stop my son investing his inheritance in crypto?](a02dc87c-3120-40d5-9d77-4207fa4253b8.md) · *ft*
 - [The sensational Sarah Lucas](15fac45e-3007-4862-bc2c-2430a055d3d2.md) · *ft*
+- [Federal Reserve signals fresh rate rise this year and fewer cuts in 2024](600bcde1-f335-4b37-af93-52fe54bddf4a.md) · *ft*
 - [UK robotic surgery group raises $165mn](455283ef-f8a2-4ea1-aec1-0a583365fb26.md) · *technology*
 - [Ron DeSantis leads charge to pry Texas oil donors from Trump](10233c54-e405-4775-852f-b6606884f948.md) · *markets*
 - [Artist Zak Ové on his totem pole-cum-space rocket for Frieze Sculpture](456be08b-115b-459d-9c10-447f43567c65.md) · *ft*
@@ -28,6 +29,7 @@
 - [London Fashion Week hits the ‘wearable but interesting’ sweet spot](fc95bec5-09b2-4a83-9df9-a3e2ee6eb24a.md) · *ft*
 - [Oil prices are not a barrel of fun](33211527-33aa-4c1f-be1a-56133d9994d8.md) · *markets*
 - [The push to dominate the battery supply chain](2015ae0d-6162-46eb-9ab8-ab79554eb89c.md) · *ft*
+- [Oil prices are not a barrel of fun](66601bba-7e84-44f4-a06c-3fcd65fa8ed0.md) · *ft*
 - [The push to dominate the battery supply chain](21522768-0e70-451a-aeae-eb683f957e3f.md) · *ft*
 - [Can hot IPOs revive the market?](fb8c5eda-b589-48ee-a4fc-3b735971de75.md) · *markets*
 - [Diamond industry slams looming sanctions on Russian gems](b6f7265c-894e-4130-a7b1-c7080b6230be.md) · *ft*
@@ -146,6 +148,7 @@
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](06b73f79-d069-47ea-83a7-dd9cd5e76b4d.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](09fd6a10-b403-42ef-a56a-415aeb30464e.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](0fdc5398-ffad-41cf-8015-5e4fc3cd5904.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](11142943-b5aa-4d11-b828-65db9d577286.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](13018957-12b7-463b-a4b7-db7ec30d32b4.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](14140252-6047-494f-8a33-2a8b3872b562.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](1aa345ab-b9d2-461d-b3d5-76f10d75244b.md) · *ft*

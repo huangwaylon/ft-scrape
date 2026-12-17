@@ -1,11 +1,13 @@
 # 2023-10-24
 
-64 articles · [October 2023](../README.md)
+96 articles · [October 2023](../README.md)
 
 - [Dealmakers see Chevron-Hess tie-up as the start of oil ‘arms race’](42751474-ea28-4bc2-838b-50d564b93189.md) · *markets*
+- [Crypto fraud grows globally](257cb131-a3dd-4baf-bc8d-74c0003c3e96.md) · *ft*
 - [Hong Kong developer declares end of ‘golden era’ for housing profits](ad4f17a9-9418-457a-9fa3-9f0ec582fde6.md) · *ft*
 - [Rishi Sunak faces intractable problems on first anniversary as prime minister](9dc8c8b0-6e93-44b9-b303-d2ac82113c08.md) · *ft*
 - [High achievers seek high-octane thrills outside the boardroom](bdbcf99a-5df6-4ac4-9e7a-abef2ad729e3.md) · *ft*
+- [Exploring beauty’s biotech frontier](1a7a2dc5-d705-4b2b-a3fd-2fda4d8ec202.md) · *ft*
 - [Investment masterclass: Deborah Meaden on her life in business](e3edb235-75d5-4748-a89a-c7aa91fb8ce4.md) · *ft*
 - [Northern Ireland steps up its pitch for investment](6b2ae009-8b46-4a4b-b1b9-ba4ac18258ec.md) · *ft*
 - [Gunvor chief looks to keep control in family after end of Adnoc talks](da73cfc1-0e51-4c4f-84bb-cd23cf02bfb1.md) · *markets*
@@ -14,55 +16,85 @@
 - [Rishi Sunak needs policy solutions, not political strategies](56df0e87-3122-4145-8ad5-80de4770d6a3.md) · *ft*
 - [IEA warns energy companies against banking on strong oil demand](6ba4c6a2-4a7f-469d-bae3-64bb82eef490.md) · *markets*
 - [‘Magnificent Seven’ tech stocks drive US equity domination to new highs](7a93eaa5-1b28-4729-9db7-61ea91c01f43.md) · *equities*
+- [The region at the heart of Germany’s economic stagnation](2cabc86d-abc1-4d48-93d5-4ff1bdb3f422.md) · *ft*
 - [Lebanon on edge over threat from Israel-Hamas conflict](3b060e46-efd3-4b78-927c-3c8d695cb95f.md) · *ft*
+- [Parlez-vous Parisian? How to speak like a local in the French capital](db9ee538-f844-4d4a-95eb-5429593bea3c.md) · *ft*
 - [Why Chevron is inking the biggest deal in its history](1478498e-8e70-44c5-87a5-5b56896f9452.md) · *markets*
+- [Apple’s ‘carbon neutral’ claims come under scrutiny](90392004-97e0-4444-a5cd-82220fe52510.md) · *technology*
 - [US chip curbs stymie efforts by China surveillance group to diversify](36f7261a-f338-44bb-a47f-cdc4c794465a.md) · *technology*
 - [Novo Nordisk and Eli Lilly hoover up smaller obesity drug groups](245234b1-6bcc-4322-9bb2-14c60cb54a88.md) · *ft*
+- [Ukraine’s race to build its own arms industry](69cf1288-0156-4b8f-a770-cacb05988596.md) · *technology*
+- [Commenting on Israel-Hamas is tricky for businesses](78c85123-054c-43f8-a983-a55adf45e1a6.md) · *ft*
 - [Bupa faces UK doctors’ rebellion over private healthcare fees](0c15b7d8-fd19-4180-aea4-8d571e43969a.md) · *ft*
+- [Commenting on Israel-Hamas is tricky for businesses](59f02d96-32a3-4ba4-8b23-fd3194641636.md) · *ft*
+- [Why the EU is moving to endorse a ‘humanitarian pause’ in Gaza](df475405-8263-4dcb-a37d-c98a5765b200.md) · *ft*
 - [RICO for all!](d6ee2504-7165-40ad-892b-3fff798f1b53.md) · *alphaville*
 - [Investment masterclass: Deborah Meaden on her life in business](5ae30ec6-0969-4dcf-9dcf-8e4e5c088ba6.md) · *ft*
+- [Hong Kong universities under pressure as academics head for exits](1b9de404-d8c3-4cf9-bdec-cc4349140e11.md) · *ft*
 - [FTAV’s further reading](79a53175-3694-4d04-9b3a-417de8ce5dce.md) · *alphaville*
 - [Hermès sales growth slows in third quarter](436f6317-7f20-481d-bfdf-cdaf2c23aea7.md) · *ft*
+- [UK's job figures 'deeply flawed', warn analysts](73a78a45-1549-49d7-8ad5-99cb2077b70b.md) · *ft*
+- [Barclays shares drop on falling profits and gloomy outlook](7f894e37-7001-4a9d-87e4-90d30d1bdd34.md) · *ft*
 - [Pharmaceutical industry close to deal with UK on drug pricing, says Novartis](a601c9c7-efa6-45d6-9726-3313c68008b8.md) · *ft*
 - [UniCredit to set aside €1.1bn to avoid paying one-off windfall tax](ffa8eb80-8335-4e1f-b228-d728666951e3.md) · *ft*
+- [Rishi Sunak has failed to restore faith in Tories](2ee8d91e-2968-4a8b-a4bf-3db45a9f9bd0.md) · *ft*
+- [CAB Payments shares tumble 72% three months after London IPO](02d078f3-9bc4-43b2-9e81-31ecefcc027e.md) · *markets*
+- [British cargo ship Verity sinks after North Sea collision](ddb32b4f-a36d-4bb7-8b56-746809891605.md) · *ft*
 - [UN chief denounces ‘clear violations’ of international law in Gaza](61c23c82-4eaf-499b-8989-ecdebb86c839.md) · *ft*
+- [The cult of EDC (Everyday Carry)](248d12b0-900c-416d-84f3-a3606badb766.md) · *technology*
 - [Four months in the life of a London IPO](cebfbdfe-efe1-4949-a2e1-5a8542e2b688.md) · *alphaville* (markets, equities)
 - [UK business activity contracts for third consecutive month](456b390d-fb5b-4217-896e-aba7c6a5f5ad.md) · *ft*
 - [Former Credit Suisse executive Francesca McDonagh to join fund group](4ae29e9b-bbb6-4bef-a4e6-f8e604111cee.md) · *ft*
+- [Italian furniture group to buy UK sofa retailer ScS in £100mn deal](6b2a8d1a-e706-4823-ada0-b86a999b597d.md) · *ft*
+- [Don’t flatter the west’s enemies as an ‘axis’](1a8b3817-931e-45a9-ac34-e466a18b486a.md) · *ft*
 - [Barkley L Hendricks, Frick Collection review — a superstar of portraiture finally gets his due](74d9220a-e11b-49af-8847-dce65b68975a.md) · *ft*
 - [The Possessed — Witold Gombrowicz’s seriously good comic novel](deb049e3-25d6-4590-af56-e62650fb5bab.md) · *ft*
 - [Coups make a comeback in Africa](7e23e5c2-1ef6-4f0b-ac2a-5c6aae5dd99a.md) · *ft*
 - [Eurozone economy’s outlook worsens, shows business survey](7d6015f9-3282-42a6-a3a9-192ec68458a0.md) · *ft*
 - [Max Corden, economist, 1927-2023](ab1fcf08-bd37-495c-ba0b-b2d30cb2ac4e.md) · *ft*
 - [The top 10 inflation crimes and misdemeanours](44ab1630-bac8-46eb-af1d-5b722512ebae.md) · *ft*
+- [Nidec/EVs: fast and furious trends put motor maker in a spin](1a7b76f7-0f26-41cd-a4bb-e5dd5aff0c1a.md) · *lex*
 - [Revisiting private equity valuations](2820b695-d43b-40ea-af6e-5ee506137bc3.md) · *alphaville* (markets)
 - [Israeli-Palestinian history is scarred by tragedy](39115a45-cae8-4558-bc14-0b2e533c1a81.md) · *ft*
 - [Bitcoin rises to 17-month high as ETF optimism soars](f21e1844-9bad-45a8-a9b8-13a2a1dd20e5.md) · *markets*
 - [Unlisted shares: buyout groups offer public investors a toehold](8fdc6fc3-c315-4144-9ce3-c8aeafd2e324.md) · *markets* (lex)
+- [Ahdaf Soueif: A shared humanity is the only way forward](1df6c896-ed09-4b6d-9e5a-5c10015fbe1d.md) · *ft*
+- [Republicans select fourth Speaker nominee after Trump torpedoes Emmer bid](7030511c-f2bb-46e2-876d-3c2c4840ae27.md) · *ft*
 - [Digga D breaks ground with Royal Albert Hall show — review](b0d25892-4e8c-453d-83d8-dde10fe1591f.md) · *ft*
+- [The Limit, Linbury Theatre review — dance drama adapts a play about words](8f56a1c0-2f26-4371-a064-994a19fc12bc.md) · *ft*
 - [La traviata, ENO review — strong voices redeem simplistic production](b088cb4a-9a54-445b-b367-7258249d0cd8.md) · *ft*
 - [‘I went through hell,’ says 85-year-old Israeli hostage freed by Hamas](beaa80e2-aa2c-4b3e-bbc5-259a72f679eb.md) · *ft*
 - [Migrant hotels are closing but is the UK’s asylum backlog really coming down?](ac0b9531-6d23-48bf-b6de-e118198060f9.md) · *ft*
+- [China removes defence minister two months after disappearance](2608c117-98e1-4b07-8a92-dd8a5251cbb8.md) · *ft*
+- [Hot property: five homes for sale on the Canary Islands](3627477f-a22b-4cfd-afe8-d5416208a172.md) · *ft*
 - [UniCredit/Barclays: investors discount boom as bad omen](91697b58-1b8b-4f14-a62c-66c1b6c8857d.md) · *lex*
 - [Coca-Cola plays down weight-loss drug fears as it raises revenue forecast](b76c20b1-bcdf-4b33-ad50-157cf6e929ab.md) · *ft*
+- [An insider’s guide to Seoul](03e9e04d-3dfb-431d-80f3-10064840e933.md) · *ft*
 - [Coups make a comeback in Africa](f77e4610-f5d5-4836-abcd-4f271d1210d1.md) · *ft*
+- [James Blunt’s heartfelt clichés are easy on the ear in Who We Used to Be — album review](33600083-aadc-4e70-a49d-fd48a45ca5f4.md) · *ft*
 - [Take-offs and landings](df7b131a-b2e3-4228-b179-389fde74988c.md) · *alphaville*
 - [Politics poses the biggest threat to economic growth in China](5c88b523-9312-4057-948b-0f0ac625725d.md) · *martin-wolf*
 - [Fears grow that Israel has ‘no plan’ agreed for postwar Gaza](75d27680-cdaa-46f7-b810-10b594bb0ad2.md) · *ft*
+- [The race to be last man standing in Big Oil](02fb0da4-a834-4ac5-80f0-a0107596bd37.md) · *markets* (ft-view)
 - [GE/Culp: fan boy picked a ride with plenty of lift](9cd97afd-debb-49d0-be22-2dbe7d4578b1.md) · *lex*
 - [‘Davos in the Desert’ gathering steers clear of Israel-Hamas conflict](ccbeee7e-fc40-4052-a24f-73f90aece8fc.md) · *ft*
 - [US states accuse Meta of ‘manipulative’ practices towards young users](78c46a01-30b2-40e1-a8c9-a920b7d7d5d1.md) · *technology*
 - [Michael Cohen tells court he ‘reverse engineered’ Donald Trump’s financial statements](ec620259-bb13-41f4-bc88-b0e3501c83a8.md) · *ft*
 - [GM’s Cruise driverless vehicles banned from California roads](c9ee60ca-852f-4186-bfef-261560ab7b47.md) · *technology*
 - [Is China a bargain right now?](8f942583-67fc-4b02-b548-8f3583321e5b.md) · *markets* (equities)
+- [Is China a bargain right now?](3b3b54eb-466c-4efc-81b2-1e9c9d9a8d35.md) · *ft*
 - [Microsoft’s edge in AI pays off while Google tries to catch up in the cloud](b20f9491-34b5-409c-b084-68169be6638c.md) · *technology*
+- [Alphabet revenue beats forecasts despite softer than expected cloud growth](d56ff64b-03f6-4e2c-ae99-a33273e434e2.md) · *technology*
+- [FirstFT: US moves to deter Iran ahead of Israel’s ground offensive in Gaza](c8de57e1-3e30-4c18-962a-11eb2b48d808.md) · *ft*
 - [Are tattoos acceptable at work?](6ac91c7b-e6a6-4e7c-b764-b4750666621a.md) · *ft*
 - [Are tattoos acceptable at work?](72da1e5c-9c9a-4416-afff-27ac3388532c.md) · *ft*
 - [Letter: Retired accountant on why inheritance tax is unfair](a03454b6-9d78-41bf-8df3-32170848c9f9.md) · *ft*
+- [Letter: Penpusher crossword plea](109ebc9d-f856-4a2b-bc0b-b55e4444a3b8.md) · *ft*
 - [FT Crossword: Number 17,557](50354cd2-372b-41f5-89d7-b46aa66f975c.md) · *ft*
 - [Letter: Hidden handbrakes make climate progress hard work](3cabfdb2-c083-40b9-837b-56f316408ced.md) · *ft*
 - [Letter: Poles apart on a Europe under German leadership](5689e1e5-97d7-49d0-bb7d-dab07f47f0db.md) · *ft*
 - [Patients in England face ‘postcode lottery’ over ambulance services, say MPs](2efbc2ce-0261-4761-8434-1288c1f35cb0.md) · *ft*
 - [Push payment fraud cases jump 22%](1884aa46-c9a2-4dcb-9565-d6e743434d19.md) · *technology*
 - [Letter: Shakespeare, Freud and the EU fiscal rules debate](8c242bce-eee0-4916-8cb1-00f2c504df27.md) · *ft*
+- [Letter: Hope is no strategy where inflation’s concerned](1eccb0ff-b20b-4cab-a8d6-0440c834d6d6.md) · *ft*
 - [Letter: Why UK workplaces are rife with accidental managers](4d2d058d-eb66-47c2-8a2e-427d39be6a2b.md) · *ft*

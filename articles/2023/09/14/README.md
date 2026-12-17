@@ -1,6 +1,6 @@
 # 2023-09-14
 
-169 articles · [September 2023](../README.md)
+170 articles · [September 2023](../README.md)
 
 - [Thai voters complain of betrayal after Thaksin Shinawatra’s return](516e2ba6-1b23-4c4c-bdb8-524c7074266e.md) · *ft*
 - [Harry Styles was right about oversized collars](a75f6953-8320-40bc-ad61-b5bdc7fbccb4.md) · *ft*
@@ -158,6 +158,7 @@
 - [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](da802f31-c140-49bf-90de-2470688a4238.md) · *ft*
 - [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](db2b781b-f45a-405c-8b8e-698d603d9483.md) · *ft*
 - [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](dcad543e-f97a-4f46-b350-c07ed895058f.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](e4bca369-a943-4964-ad49-91d7848f312a.md) · *ft*
 - [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](ebef843b-4d99-431a-b626-3a6996200130.md) · *ft*
 - [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](faacb306-c3a6-4632-a94a-1db163efcf53.md) · *ft*
 - [Correction: UK mortgages](41e24d09-bb67-40c8-88a4-dce02e37e46f.md) · *ft*

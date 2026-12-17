@@ -1,6 +1,6 @@
 # 2023-10-21
 
-25 articles · [October 2023](../README.md)
+26 articles · [October 2023](../README.md)
 
 - [Planet Earth III — David Attenborough reminds us of the world’s beauty](baac62d6-6a28-4c8c-8f14-a173b8378c53.md) · *ft*
 - [Armour in parliament, bridge bales: some ancient laws aren’t going anywhere](94d68ed9-1921-40a1-b678-238b0a15a6e9.md) · *ft*
@@ -9,6 +9,7 @@
 - [Overheard in the newsroom: the stories you might have missed](c9ff7f02-e931-4ac9-b51c-a67dafb11601.md) · *ft*
 - [Some sanity is returning to bond markets](aa92d184-f5cb-4d45-b0e4-ad0e8137ecb5.md) · *markets*
 - [Giselle Khoury, journalist, 1961-2023](43b80164-b1f7-4b79-843f-71bb172f11dc.md) · *ft*
+- [Why is the Israel-Gaza dispute so intractable?](e0638e80-2863-44c9-b6a2-ab7cdf630f48.md) · *ft*
 - [The artistic enigma of the tree](862b1cee-696e-443e-8eb1-d53e21adac8c.md) · *ft*
 - [The good EV guide](4858be36-bda9-445d-b4d5-97444178afef.md) · *ft*
 - [Novelist Mariana Enríquez on Alessandra Sanguinetti’s ‘brutal, beautiful’ photographs](02bfdcce-0df4-473e-a3bc-7b8ec842bb71.md) · *ft*

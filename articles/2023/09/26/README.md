@@ -1,6 +1,6 @@
 # 2023-09-26
 
-125 articles · [September 2023](../README.md)
+126 articles · [September 2023](../README.md)
 
 - [How TSMC’s chip plant is shaking up Japan](09f0ae79-8935-4070-ab52-dc828b770dce.md) · *technology*
 - [Letter: Reminder why UK needs an industrial strategy](4db3e876-3dde-43f5-a4a4-1425d0e2b4f8.md) · *ft*
@@ -101,6 +101,7 @@
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](63003b0e-9e5e-49ba-a132-eddc3da2ec23.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](79aa402c-c640-4888-a911-5252c2936b57.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](7a1ec482-89bb-43ec-95df-b3ea8cdb7057.md) · *ft*
+- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](7f7c567d-9ecc-41fe-8d0c-c340927dca17.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](85cec879-ec12-4b9d-9816-a00e945d9beb.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](89f21759-a06a-4d9f-8af5-46211cc71847.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](8d6e5062-f03b-445f-bcf5-4c8d2572cb79.md) · *ft*

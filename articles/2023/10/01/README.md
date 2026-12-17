@@ -1,6 +1,6 @@
 # 2023-10-01
 
-91 articles · [October 2023](../README.md)
+99 articles · [October 2023](../README.md)
 
 - [Artificial sweeteners: the health controversy that will not go away](7d40bdcc-34b5-44c3-bf46-612ab47979e3.md) · *ft*
 - [Women’s golf tour explores capital-raising in bid to boost sport’s profile](a51a9016-325a-4380-ab08-ea6515758407.md) · *ft*
@@ -8,6 +8,7 @@
 - [New Brexit border checks to cost business £330mn a year](015e1f25-0725-49f1-9a7d-bf9ec0dc4678.md) · *ft*
 - [Germany is failing to protect power groups from cyber attacks, warns Eon boss](86c67471-52ae-40ff-b99b-b0c13b52c524.md) · *technology*
 - [UK exporters face hefty EU carbon tax bill after Sunak weakens climate policies](53e91aab-3290-4eb8-944d-19b9ee915baa.md) · *ft*
+- [EU payment rules shake-up will prompt price rises, retailers warn](fa693594-6763-4cc6-9fe9-4b1a8ab34536.md) · *ft*
 - [Georgia’s reluctance to move against Russian agent tests its allegiance to west](8d7656ec-bf28-48a4-9508-6739b5bf1bb5.md) · *ft*
 - [Turkey calls on Sweden to take more ‘concrete measures’ before joining Nato](8a61e886-b1c0-490b-a737-f5c841504a82.md) · *ft*
 - [Maybe politics should be more mindful](83a47cc0-9ccd-438a-a8bc-f1b71509f053.md) · *ft*
@@ -17,9 +18,12 @@
 - [Four unmissable meals – with hotels attached](6bb81159-f114-4acb-a44c-1ed6f57dc446.md) · *ft*
 - [Octopus Energy: the UK start-up outgrowing its roots](9aef2708-4893-417d-ab65-d82d60961c19.md) · *ft*
 - [The ghastly modern office needs a reboot](3b91c7db-7cd8-42d9-8ec2-a916e05354e5.md) · *ft*
+- [Robert Fico wins Slovakia election with anti-Ukraine stance](9de49e7a-d830-4d5d-8615-2c00ba6f8552.md) · *ft*
+- [Bangladesh pushes back at US over visa curbs ahead of election](394fc6f4-e828-49c6-bb15-8a48683bed76.md) · *ft*
 - [Recycling: plastics are a bottle neck in the war on waste](d09f7369-e1d8-45e8-8e2a-8d9e166fc987.md) · *lex*
 - [Turkey detains 20 people linked to Kurdish militants over Ankara bombing](7304daf0-047c-482d-8916-18cba5541802.md) · *ft*
 - [A remembrance of Diet Cokes past](1e7b30e8-9c35-4613-b425-ba64789f88b4.md) · *ft*
+- [It is right to shed light on opaque private capital markets](0320bb84-c12b-44ef-be9f-56c0fb8c247f.md) · *markets* (ft-view)
 - [Rishi Sunak will not commit to tax cuts as fractious Tory conference starts](a9e94896-c504-4f73-bf4e-e539d95ba870.md) · *ft*
 - [Russia and North Korea are baring their teeth](8b14a460-4224-4922-a52f-7400edc2739a.md) · *ft*
 - [Germany must invest to neutralise the far-right threat](ff6f9bbe-d50f-413d-8287-51f3fe070142.md) · *ft*
@@ -28,8 +32,10 @@
 - [Is the US jobs market slowing?](44365acc-6199-4d2d-aedb-cc6f41aad834.md) · *ft*
 - [Some Republican donors worry legal troubles will win nomination for Donald Trump](03f885a1-412c-41af-afa8-8eafa7a2e86f.md) · *ft*
 - [Saudi Arabia predicts budget deficit as it funnels money into gigaprojects](0d29cb87-2685-49fa-a38a-979aea2c59d8.md) · *ft*
+- [Republican hardliner moves to oust Kevin McCarthy over deal to avert shutdown](23b73371-e719-42fe-80fa-558970bf8882.md) · *ft*
 - [UK retailers demand protection from shoplifting surge](7b04083d-1e67-44c6-ba81-7b60cdfb7d81.md) · *ft*
 - [Global lessons from inflation’s rise above the UK target](224ab833-5f23-4169-82ec-99f29e22a3d0.md) · *martin-wolf*
+- [BAE Systems wins £3.95bn contract for Aukus nuclear submarines](415c5a76-cdf6-47a9-b98f-3bedcc150481.md) · *ft*
 - [Corporate fraud cases, election speeches and jobs data](0a89363c-d6ce-46bf-b011-a3275396cba7.md) · *ft*
 - [Poland opposition takes to streets as hard-fought election looms](a823f9e2-ee20-4c1f-8e7e-40076ab09131.md) · *ft*
 - [Joe Biden seeks to reassure Ukraine as war aid becomes US political battleground](9f6a2eff-fe6c-49c5-bf40-eba30b36c64c.md) · *ft*
@@ -47,6 +53,7 @@
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](1903de36-6bb2-4f26-b647-87f294f25086.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](1ae9cafd-4352-44c3-a532-98e750f3d694.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](1ec6fe98-9134-480b-93a0-b41acf24acab.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](25f04b9f-2fa9-440f-bcc6-50d5785b158d.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](264559e7-9275-4c03-a2da-1a73c6fe628f.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](28928e9a-559d-4325-9924-38d91169d5e7.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](2e13b6bf-0c4b-49ab-94b4-680ae87d5819.md) · *ft*
@@ -87,6 +94,7 @@
 - [FT Crossword: Number 17,537](2843ebc9-4bcb-4a86-82d1-afc1bab0fee4.md) · *ft*
 - [Overseas real estate buyers identify Japan as an opportunity](2a7b1b4e-f714-49c8-a537-18ac5f765aa7.md) · *ft*
 - [Yen tumbles and shares soar as Japan inflation begins to bite](20babfca-7bf7-44b1-9b6e-2fd69dcfe85f.md) · *markets*
+- [Japan government pension acts on population strain](2aaf07fd-3f53-4376-9d8c-7322ba2e3203.md) · *markets*
 - [Sun rises on resurgent Japanese art market](868832ce-dd06-4f87-8d02-d9f431273351.md) · *ft*
 - [It’s time for Japanese equities to leave the doldrums](02473f16-cdb9-423c-8762-0b512ca8191b.md) · *markets* (equities)
 - [Japan government sweeteners aim to attract investors](8dfb9f1a-2509-48c9-9c83-fe09488579ea.md) · *markets*

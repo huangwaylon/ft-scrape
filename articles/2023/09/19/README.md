@@ -1,6 +1,6 @@
 # 2023-09-19
 
-155 articles · [September 2023](../README.md)
+156 articles · [September 2023](../README.md)
 
 - [Japanese boy band abuse scandal rocks entertainment industry](3cebc399-1868-4bae-a320-068bab981735.md) · *ft*
 - [Bonus Interview: Robyn Grew, Man Group CEO](7520ed09-ebd6-46b2-8bc1-1ffda237b2f2.md) · *ft*
@@ -109,6 +109,7 @@
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](40f9a228-aa0f-45cd-af20-b7dad035dc84.md) · *ft*
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](4542b463-5daa-47f7-9203-2f819ab7c171.md) · *ft*
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](4fa40d2b-987c-491d-a093-9a711afec59d.md) · *ft*
+- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](55004031-3ccc-436f-897a-1be3709b615d.md) · *ft*
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](5a09fd4e-be1f-4c86-b9b5-232d809a107a.md) · *ft*
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](5a9a0663-08b5-40a5-a8b2-a0b8f7fc4ce1.md) · *ft*
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](70c0712a-5fac-4f75-bfab-a76184847f98.md) · *ft*

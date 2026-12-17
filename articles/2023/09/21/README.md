@@ -1,6 +1,6 @@
 # 2023-09-21
 
-191 articles · [September 2023](../README.md)
+193 articles · [September 2023](../README.md)
 
 - [Rishi Sunak announces U-turn on green policies](cccacf08-b378-48c0-9059-3e33b4586888.md) · *ft*
 - [Foreign investors still shunning China despite signs of upturn](0b8373a9-3f0e-41c4-9a5d-c816d0c8f9f9.md) · *markets* (equities)
@@ -46,6 +46,7 @@
 - [Interest rates as it happened: UK and Switzerland surprise investors](0e47b2c3-9d9e-441d-8695-aa007e413066.md) · *ft*
 - [Interest rates as it happened: UK and Switzerland surprise investors](10ffef00-333c-4737-a1c6-0257f85ece60.md) · *ft*
 - [Interest rates as it happened: UK and Switzerland surprise investors](12c8af0b-569a-4f71-b7eb-a3f508fdd98b.md) · *ft*
+- [Interest rates as it happened: UK and Switzerland surprise investors](12f1aae6-0288-40cd-ae03-f8f6562024de.md) · *ft*
 - [Interest rates as it happened: UK and Switzerland surprise investors](17d1f4ee-8803-4b24-a657-83556793bc3a.md) · *ft*
 - [Interest rates as it happened: UK and Switzerland surprise investors](1d37bcbf-46be-4328-99ea-32712e4af479.md) · *ft*
 - [Interest rates as it happened: UK and Switzerland surprise investors](1ee077a3-12e0-41a8-bfa6-3b711c309e26.md) · *ft*
@@ -96,6 +97,7 @@
 - [Should you buy the iPhone 15 Pro Max?](b079a26b-a651-461c-bd94-af67cc5abf2c.md) · *technology*
 - [EU envoy decries ‘highest deficit in history’ ahead of China trade talks](60b305f7-96ba-49c2-9c82-38e40593234a.md) · *ft*
 - [Bank of England holds interest rates at 5.25%](fe9a5705-f3f4-4a00-b1bd-43adc0384286.md) · *ft*
+- [Frasers tries to pull Morgan Stanley boss into margin call legal fight](11ae0e16-c3fc-45b0-bcc4-676d03617bc8.md) · *ft*
 - [A dealmaking denouement is under way for the decline of TV](f3c15d38-759a-4a74-9816-93c6c09d6624.md) · *technology*
 - [FT Business Book of the Year 2023 — the shortlist](dd1a09b3-de24-4b16-a3c1-c6f9ca85dcf2.md) · *ft*
 - [Tech remains central in ‘hot peace’ between China and US](4dda44db-1795-4c1c-8e77-bd7fcaba3a71.md) · *technology*

@@ -1,6 +1,70 @@
 # 2023-11-06
 
-2 articles · [November 2023](../README.md)
+66 articles · [November 2023](../README.md)
 
+- [Toyota takes on Tesla’s gigacasting in battle for carmaking’s future](08048b42-ce72-4b64-9e0e-d15fbc98a9da.md) · *technology*
+- [Letter: Let’s needle the professor on his cavalier claims](68e1a5f3-6451-4e53-99f9-e01906b57c60.md) · *ft*
+- [Letter: Law firm gender progress is not quite what it seems](8ccf36c4-43af-45fd-9861-05222521ff08.md) · *ft*
+- [Flights tracking North Korean sanctions busters anger China](ca62d7f6-0042-43a7-8f01-e81c6d2dc800.md) · *ft*
+- [Letter: Headline shocker](0345fd7d-78c7-4ee0-aa98-1d36fb2aefc3.md) · *ft*
+- [Letter: In Modi’s India, we see the peaceful transfer of power](9c7ea82e-386f-4318-a54a-6f21ffb1f752.md) · *ft*
+- [Crackdown on illegal mining forces Indonesia to import nickel ore](557478a8-0ec5-4495-9102-fb8781ba7451.md) · *markets*
+- [Letter: ESG critique and The Boss’s onstage patter](d6280cb7-1382-4fc3-9551-60b19b8a9d65.md) · *ft*
+- [Letter: UK sick pay regime is no longer fit for purpose](39f18e7c-c10a-41e3-93bd-c50cf9ed3c50.md) · *ft*
+- [Philosopher Susan Neiman: ‘I hate the words pro-Israel and pro-Palestinian. I’m pro-peace’](8840d3d8-151f-4f2e-a831-2857c3515c41.md) · *ft*
+- [Business class: The dangers of succeeding a star CEO](b29c7d89-2265-44d3-8313-e89803c5de83.md) · *ft*
+- [South Korea bans short selling until 2024](d70585d4-295e-4484-94db-49cc7efb9635.md) · *markets* (equities)
+- [Private equity wrestles with higher interest rates](707ab95c-9420-4160-b901-793fe337d87a.md) · *markets*
+- [Clara Pensions takes over Sears scheme in first UK ‘superfund’ deal](5cc40e5d-34a7-4867-9724-663a6099e20d.md) · *ft*
+- [Shakespeare: Rise of a Genius — star-studded BBC documentary traces the life of the Bard](85abab0b-b214-469b-b4ba-ebc5b29ef86c.md) · *ft*
+- [Greensill misled German regulator on insurance deal, IAG claims](ea522eef-ae80-4b32-a7dd-12df22e98d5e.md) · *markets*
+- [Noteworthy new books on climate and the environment](59c4a150-1b31-4a60-8383-33456e44ba22.md) · *ft*
+- [French justice minister on trial over alleged abuse of office](66985281-f5ce-4f35-a82a-1f2adde524ad.md) · *ft*
+- [The big central banks need to use their time outs wisely](2139751e-9d2c-48d2-a8ba-fe5f667b95d8.md) · *ft*
+- [‘Higher for longer’ fears fade at first sign of a slowdown](995c8f6a-9af0-4027-bcac-ec76523ec6a6.md) · *markets*
+- [Money market funds spring a leak after year of record inflows](9353d4d8-9b91-41c4-8e60-00082190022a.md) · *markets*
+- [Uncut gems: are they worth the gamble?](03d84a2d-dc81-461a-94d1-63325bec68c6.md) · *ft*
+- [Mortgage-backed securities market waits for interest rate clouds to lift](6ea23cc9-bd3b-49e2-9f25-4734b0daa6f9.md) · *markets*
+- [Oversupply of US debt leaves few takers for Treasuries](7dada684-a6cd-413b-9adb-477b34a7a9f6.md) · *markets*
+- [Can corporate America cope with its vast debt pile?](eca88341-4d17-4147-94c5-19d9bc873937.md) · *markets*
+- [Software companies line up for share of generative AI spoils](d32ae3c2-b30e-46cb-b1ab-ccdf39107b2c.md) · *technology*
+- [Athens is crowded. Where else should you go?](5aa68d95-17a7-4d41-9dd0-ee4eb2ab3e34.md) · *ft*
+- [The case for optimism](b015e904-d4a8-4809-b91b-80b355286990.md) · *unhedged*
+- [FTAV’s further reading](cb662d7c-2379-4e08-ac3f-ef5899438811.md) · *alphaville*
 - [We’ve made some new T-shirts and stickers](01c04754-092b-4378-8edc-c0ca692b422f.md) · *alphaville*
+- [Janet Yellen to meet China’s vice-premier ahead of Biden-Xi summit](644875ac-754c-4a97-9b1c-603ee6a7bd8b.md) · *ft*
+- [Lidl owner co-leads $500mn deal to fuel German AI start-up](cf3a1cd8-64ef-4002-add6-3342ba9facff.md) · *technology*
+- [Fifteen-minute cities are about convenience, not conspiracy](a6f50b7c-f78f-469d-b3f2-c6f505edaa9c.md) · *ft*
+- [From the US to Ukraine, the Gaza war will change the world](917a006d-db2c-45ce-a0dd-cd92749fe7b6.md) · *ft*
+- [The Chemical Brothers deliver a euphoric experience for their followers — review](501c4dff-47de-42c0-9ec8-0cfdd154ce91.md) · *ft*
+- [Chess: Adams and Nunn score golden England double in world senior championships](05edf661-814d-4ffe-a2fc-ae9882828a55.md) · *ft*
+- [7 Deaths of Maria Callas review — Marina Abramović’s innovative work comes to London](929d9e85-4651-442e-b379-181bbd584a20.md) · *ft*
+- [Taming the Treasury basis trade](6a752818-3f05-45da-a6f9-c752710d0a9f.md) · *alphaville* (markets)
+- [Choose your own recovery](be3f4201-c0d7-40ea-b97b-10cbd81086b6.md) · *ft*
+- [UK sets out proposals to bring stablecoins into real economy](b9c86a3c-109f-48e3-91cb-4f8769ecccd3.md) · *markets*
+- [UK watchdog apologises to ex-NatWest chief for misleading impression on Farage probe](04798e4f-c96c-4d4a-9135-c31d0409da6e.md) · *ft*
+- [British Steel to shut blast furnaces putting 2,000 jobs at risk](1d6bb8ed-754e-4243-97a3-9b818566d81c.md) · *markets*
+- [WeWork: boxed-in flexible space group seeks new lease of life](93f1e2d5-4e5f-4a78-9f1f-331f5a8aa3cc.md) · *lex* (technology)
+- [The return of sexy underwear](7a09088d-a8a5-4690-a605-12a96af3cf5d.md) · *ft*
+- [Joe Biden presses Netanyahu for ‘tactical pause’ in Israel-Hamas war](70d009d9-1bd3-4013-8772-cdc4f5b4bf50.md) · *ft*
+- [Klarna studies ‘eventual IPO’ after first profit in 4 years](dc1f07a9-406f-460e-b5a4-a08efaf3d4ef.md) · *markets* (technology)
 - [An amnesty for Catalan secessionists is a gamble worth taking](4e8a587b-5ffd-4328-9cdb-7ed84fb61b86.md) · *ft-view*
+- [France, Germany and Italy boost funding for Ariane 6 rocket programme](55619674-9ca3-478f-9c5a-d3a7525ccac7.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](11b19c36-089c-4fe6-8ed8-cbae78bee6f7.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](2f83461b-57cf-4089-8aa7-19a434d382c9.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](3528c1e1-42a2-4fa3-87f7-6d40b736ae85.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](47a61f5e-c8f5-46fb-b044-1044960c6e21.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](5a2ac190-34ce-4293-8836-8c431922d499.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](7fcd5581-426c-4d7f-b33c-ef6e1366a965.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](816cccae-1ad3-4c1c-a05e-9d371369f011.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](82a2bf6f-1695-4fb7-82f8-505c8600d984.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](8b2d15e0-278b-4ac7-a76f-162516653f9b.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](9b0227a3-a0f6-47d4-a66d-6f995e8189c1.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](9f1149f5-2557-4ea1-8687-e68bf481eae3.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](b2576bf5-360c-4ef4-b0e3-710cb0824dad.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](b2645cf6-eae8-4230-b71c-db3dbd4bf5fe.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](bd877591-d531-4668-9c0b-d71676332899.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](db742c5c-fedb-4a47-b20c-5765b8a28750.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](ee099b9e-c7bd-40fc-aa9e-49c5f9104823.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](ee113c4b-d986-4133-b42d-780f5b496d9a.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](f5a9fc1f-a566-4d28-ad00-000606bbf616.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-10-13
 
-160 articles · [October 2023](../README.md)
+169 articles · [October 2023](../README.md)
 
 - [US says it can deny Iran access to $6bn in funds held in Qatar](2f1f2716-0904-44c1-bbf9-e2331867e848.md) · *ft*
 - [AI forces a rethink on executive MBA teaching](c5877029-6463-4eba-92c1-8b5b3fd028e6.md) · *technology*
@@ -35,6 +35,7 @@
 - [Cash is for emergencies not portfolios](a3964288-dc1b-4528-98fc-9003d00a56bd.md) · *markets*
 - [Sanjeev Gupta’s Romanian steelworks hit with insolvency claims](d6867d85-8eb1-4dc9-b12f-3ca0eb21e973.md) · *ft*
 - [‘As big as Saudi Arabia’: the Permian oilman who sold Pioneer to Exxon](ac41fd5b-dcd8-4a12-8c81-f10df7cc4c8a.md) · *markets*
+- [Why we can’t quit email, even though we all hate it](622f7d2b-3e3f-42ff-b6e2-6c4a5f55b453.md) · *ft*
 - [John Scofield: Uncle John’s Band album review — flowing modernism](9eca4aaf-210b-46df-9f96-fbb86d6714d9.md) · *ft*
 - [Copy trading: a road to riches or risk?](beac06bd-61d2-4326-89f7-59a1689132a0.md) · *markets*
 - [Seventeen hours of terror: how Hamas invaded one Israeli community](209de510-e4d7-44c1-8bb1-b086af6a1f8a.md) · *ft*
@@ -69,10 +70,13 @@
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](322eb256-d4f5-4c43-b965-07700088b51c.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](39d1ba55-b8fd-4377-aff2-1bd69f9b666f.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](3a703b9b-b839-496f-994c-0e7c35a8d60b.md) · *ft*
+- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](41d56b77-88bd-4328-9535-fd8a5477da53.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](49bb7be9-d27e-43fa-9ce7-4fab87bc917a.md) · *ft*
+- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](6771002d-873b-4caf-ac99-0b35fa7f5f6a.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](6b61b32b-8e70-442e-8fc0-3eb47ebfe857.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](6f3c8754-7b0e-40dd-a3a8-0ec696d86bcf.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](754b8435-605a-40ae-8f1f-e673a411fb8f.md) · *ft*
+- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](75528cf0-4661-4c32-ad04-dbddea31ef1c.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](7a084087-e6d1-4953-9aaa-1822514b1ab3.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](7fe609b3-d6c8-4dee-9853-d5ea6a94556b.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](8996a727-e761-43ee-a128-820b2425fe4f.md) · *ft*
@@ -106,6 +110,7 @@
 - [Alone by Daniel Schreiber — seeking seclusion](55e876a1-5d46-4f2d-a004-4a78b325cc0a.md) · *ft*
 - [It’s all ‘change’ for Rishi Sunak and me](82075a25-1563-4f48-81ac-6c90a73b3ae7.md) · *ft*
 - [The return of the unfitted kitchen](5955ed88-0cf8-4c58-b999-a09ae968a69b.md) · *ft*
+- [‘Most cherished friend’: UK unearths messages from Staley to Epstein](7b9505ac-94c3-4688-a84d-cbecbf4f1f3b.md) · *ft*
 - [Why the watch world is dialling it back](0b45d3e2-fb9c-494a-86ac-4c5b696ea60e.md) · *ft*
 - [Fossil fuel companies among winners of $7bn in US green funding](890ad100-e16a-410e-a2d6-7a0af99963bd.md) · *markets*
 - [FTAV’s Friday perp quiz](16e474e1-cbc0-4780-b80a-31cce7a96484.md) · *alphaville*
@@ -115,10 +120,12 @@
 - [Jeremy Hunt warns of tough decisions on UK deficit as interest costs rise](4c173b78-8498-4608-a584-97e5e6288d5c.md) · *ft*
 - [Teacher killed in knife attack at school in northern France](57675e2d-33bd-4127-922f-a14eed7a837e.md) · *ft*
 - [Filmmaker Agnieszka Holland: ‘It’s possible to commit the worst crimes and never pay’](8586d37e-164d-4e42-b6e6-7abdff4199bb.md) · *ft*
+- [JPMorgan profits jump 35% on interest rate windfall](4985d4de-0098-42eb-9dc2-6057cfbc18bb.md) · *ft*
 - [Miles from Gaza, fear and death stalk the West Bank](c08ebf53-909b-4b21-86fb-18976b678f6d.md) · *ft*
 - [FT Weekend Quiz solutions](775dc12e-cab4-477c-9a74-e28958dd9680.md) · *ft*
 - [FT Weekend Quiz: Aesop’s fables, Maggie Smith and TS Eliot](e40a67ce-935b-4b77-bc43-cd77b62c3494.md) · *ft*
 - [FT Weekend Magazine Crossword Number 661](007a2e6a-e9c9-468a-be11-1df323d6561d.md) · *ft*
+- [UK regulator hits Equifax with £11mn fine over cyber breach](7fb9ff02-a8ae-49c4-a5c1-dac1ee9bdf44.md) · *markets* (technology)
 - [Citi profits edge higher despite worries over consumer finances](1d847027-d6d5-4a22-88b5-85eefb23a23b.md) · *ft*
 - [China: consumer confidence crisis will have far-reaching effects](bae8f56b-d2f2-489f-b0cb-8ccc384c40d2.md) · *lex*
 - [Scotland’s first minister criticises Israeli blockade of Gaza](5a2f186f-f6e2-46f0-8cc6-153ce8a22215.md) · *ft*
@@ -153,6 +160,7 @@
 - [Israel at war: an explosive moment in the Middle East](22c402fc-4c79-4b5f-8002-d46605bc4f0f.md) · *ft-view*
 - [‘The worst day’: Israeli warning triggers Palestinian exodus from north Gaza](eb4f634e-9ab1-444a-99f8-6f82a996fbc0.md) · *ft*
 - [Military briefing: the shape of a Gaza invasion](8cd7120e-42d5-47f0-a6fe-e997d9375701.md) · *technology*
+- [Israel’s week of infamy: ‘We don’t yet know where it will end’](74e6ba45-a4c1-4a5b-9b91-d9a314c9b7b0.md) · *ft*
 - [Stockpickers hold out hope that the tide is turning in their favour](24f7d777-6319-4826-83fa-03b75dccb9da.md) · *markets*
 - [Israel-Hamas war overshadows Labour conference](9cad5414-6bb4-466b-9fe6-22cec47cd055.md) · *ft*
 - [Letter: Thomas Mann’s warning echoes for Germans today](d882227d-5720-431e-8aec-84dabfbcf679.md) · *ft*
@@ -160,5 +168,6 @@
 - [Letter: Crypto huckster’s altruism is no match for a Nobel laureate’s](373fa79a-0243-48bc-851c-a1442eaa1366.md) · *ft*
 - [How Hackney became a diamond](ef4fc765-b437-471c-8d2e-7dba3ad0be82.md) · *ft*
 - [Serge Gainsbourg, David Beckham and the secrets of eternal style](0c6afba4-51a8-4f09-80f5-77f8873e5435.md) · *ft*
+- [Learning to draw, and the art of seeing better](5541b198-12c3-4e78-aedf-0f8107e3ea3a.md) · *ft*
 - [FT Crossword: Number 17,548](1aac3878-4d75-4013-b83f-acb98f222c4c.md) · *ft*
 - [FT Crossword: Polymath number 1,252](a348d0be-3005-4149-9a87-1b6410c61b4c.md) · *ft*

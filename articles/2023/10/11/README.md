@@ -1,10 +1,11 @@
 # 2023-10-11
 
-163 articles · [October 2023](../README.md)
+175 articles · [October 2023](../README.md)
 
 - [Bedbug infestation coming from France](16fe714e-5e0b-460f-9be0-8fea9986c331.md) · *ft*
 - [Why China ‘de-risking’ brings its own business risks](64a7169a-dc52-4709-9b11-52eb24f1dab6.md) · *ft*
 - [FTC versus Amazon](16f56b30-3dbb-418b-b8f9-1c0b5f398a8e.md) · *technology*
+- [Beyond the Door of No Return by David Diop — ghosts of history](f3b9b32a-bdcc-40da-acb7-533dee144e0d.md) · *ft*
 - [The whisky macs: Stella and Mary McCartney hit the bar(ware)](88246e0c-130a-492f-a4da-95c631022786.md) · *ft*
 - [Private equity groups face investor scrutiny over tactics for returning capital](a8a7f384-00ac-4cdf-9a54-c8fbc6b9db3d.md) · *markets*
 - [The vicious 20-year feud at the centre of Poland’s election](685608a1-7503-48c2-88b7-ddbadc5bea25.md) · *ft*
@@ -84,8 +85,10 @@
 - [Can private equity meet public responsibilities?](3d78e733-3c2c-4c60-b63c-c961d7a89c0f.md) · *markets*
 - [Ukraine accuses 2 brothers of helping Russia attack their hometown](1808c4e7-7af2-4eaf-84af-3478f2bf95ed.md) · *ft*
 - [Moldova calls Russia a ‘security threat’ for first time](502ccca5-fcfd-4997-b03b-61b9e7552612.md) · *ft*
+- [World-first trial of gene therapy to cure form of deafness begins](fc34dbe1-db03-4dd7-91a2-3cc3a367aa01.md) · *ft*
 - [Labour cuts back £28bn green investment pledge again](ff8229de-4b40-41c8-96d3-b0bc38ef8aca.md) · *ft*
 - [France’s Total signs 27-year LNG deal with Qatar](f322e8d4-17f0-475b-a942-d670c33f5df3.md) · *markets*
+- [Forget the glitter — Starmer offers hope as a mechanic, not a magician](b7cb8209-5177-4ef2-aa5c-852fdcdfec5d.md) · *ft*
 - [Rolling Stones sparkle again in new album Hackney Diamonds — review](b0e28441-fe6a-4198-a63b-003fb1e2256b.md) · *ft*
 - [Metro Bank bondholders give approval to refinancing deal](e4309f51-800b-4730-ae41-3f6991da6f18.md) · *markets*
 - [Germany calls for more immigrants to fix its shrinking economy](de913edd-71d1-4a36-b897-091125596952.md) · *ft*
@@ -108,7 +111,9 @@
 - [Walgreens: new CEO may decide Boots was made for hawking](86f4599d-7ff5-43ee-bebc-ccbf585495a8.md) · *lex*
 - [Global regulators scramble to address threat of fake news](f95c78a3-2089-4fb4-aac5-dd00c0289128.md) · *martin-wolf* (technology)
 - [The alarming rise of Germany’s far right](e9dbadce-263b-4508-889c-529be188c926.md) · *ft-view*
+- [Exxon/Pioneer: rising interest rates and nervous investors force shale consolidation](f4371b07-e0c4-42bd-ac1c-db9f0e648663.md) · *markets* (lex)
 - [European companies halt IPO plans on concerns over market conditions](8ddfd5a1-4c7c-4427-9666-24d2befedfc2.md) · *markets* (equities)
+- [Robert Fico signs deal to return as Slovakia’s prime minister](f0771b88-584a-41d4-affa-4fcd827cf824.md) · *ft*
 - [Russian émigrés to Israel don’t look back despite war with Hamas](0dd5fe49-3f71-4a70-8b7c-a66f7f01ee68.md) · *ft*
 - [Birkenstock shares slip 13% on first day of trading](ff947780-c76a-40e6-8db9-662ded7af92b.md) · *markets* (equities)
 - [Caroline Ellison says she felt ‘relief’ after FTX fraud was exposed](7e081a58-7982-4509-80f1-4d790760150d.md) · *markets*
@@ -124,6 +129,7 @@
 - [Overseas hiring props up England’s social care sector, data shows](a3caaac8-0375-4f09-9724-d2a3c5c840bb.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](0314030b-38a6-455f-9b85-dc6e7fd75277.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](113c1405-990f-4e54-b6ea-5879605da6f9.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](13730388-bd8e-4fdf-a8c2-40c94810c52b.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](1f9e9d4d-6e3d-4d34-9cfd-cb59e28cecc5.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](20414be5-f152-4faf-a6b1-ffbc730d74db.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](22ff4b92-4e91-462d-99ac-c03fa389e9ab.md) · *ft*
@@ -142,10 +148,13 @@
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](7dfff00c-b65a-40d0-9d26-dd0b91666176.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](7fe2c96d-c210-4635-95f5-030f64def1b6.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](827b41b0-d18b-48ee-bf14-c76c4a732d1f.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](865fc26f-b3ec-4e0a-8d6d-013a2dd814a9.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](91ef06c5-0daf-4b87-b89c-e2fa3ecf2f2e.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](9240719d-666d-47cb-a057-dc97a19838d2.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](94008e79-a80a-4ac7-9009-e5f0174d2fbc.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](9aebf31b-aec2-47a7-af56-d4bade23a846.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](9b3d3790-c138-4fcc-8cb7-087dcb9c4e9b.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](9cdaf8ff-578e-448e-87cb-b580b1e3f152.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](a10a74c2-333c-434d-afc2-91aba9572bd0.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](a5e24a2a-211d-4c28-b87a-b063b7228225.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](a819e740-1d04-497f-b83a-6cb62866716d.md) · *ft*
@@ -154,11 +163,14 @@
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](aea1094a-7286-4b51-b4c3-fce3f682253b.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](b2c332cc-5da3-47b5-80c4-5d06c9804efa.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](baa8f7c2-9be9-47b7-afd7-1e4504aa71ae.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](bf65c874-d0f4-4cb9-bdae-d446ee8a2e31.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](c868987a-2d37-401d-9e1d-c78114d0e26e.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](ce3770b0-0c53-4fcb-b6c3-d1ba7abe48f8.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](d6ae3ede-d635-4de8-b567-a93196f68968.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](e9d6a01c-37e3-4747-83d4-1173ae032753.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](ed01d90d-184c-40a8-855a-3f9641695820.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](f187af25-e459-4baa-8b7c-26973df6cf8b.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](f268389c-49ad-48f5-be7e-fcb6049e6045.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](f57e7f1b-0931-4bf4-91c7-6bdaac26e7ee.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](f95fbf42-8488-452a-b91f-3459aa5e6f02.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](fb79e5b1-645a-44c7-a4aa-c0928a4c6d8c.md) · *ft*

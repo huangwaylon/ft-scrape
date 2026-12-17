@@ -1,5 +1,58 @@
 # 2023-11-09
 
-1 articles · [November 2023](../README.md)
+54 articles · [November 2023](../README.md)
 
+- [New UK online harms rules must work in concert with EU](9cfeb2f0-f233-4a59-bc70-191d3804c02e.md) · *technology*
+- [Letter: It’s not Orbán I think of, but Ger­many in 1933](c23d8909-a61d-422b-9459-8e1f9e6ab4d8.md) · *martin-wolf*
+- [Letter: Impact of ‘Bidenomics’ may outlive the president](3a8a1807-4ae7-45e0-a035-ff6fb4f86bb5.md) · *ft*
+- [Letter: ‘There is nothing hazy’ about Telecom Italia’s deal](3fb04a35-ee48-4bb1-bcb6-618560760478.md) · *ft*
+- [Letter: Europe needs to redefine what it stands for](904b94a4-848a-46ce-aaa9-a947d18deeca.md) · *ft*
+- [Approval for Eli Lilly obesity drug sets up rival to Wegovy](66af86f2-547f-483e-adea-506373e00917.md) · *ft*
+- [Martha Stewart backs India outsourcing as companies rethink China supply chains](57bb34f0-611f-4b55-985f-6bd0fc169950.md) · *ft*
+- [Chinese phonemakers Oppo and Transsion seek growth in south-east Asia](fb9a99c3-e2f7-4863-a69b-5672ff880105.md) · *technology*
+- [China’s economy falls back into deflation in blow to recovery](4671126e-9d0a-433b-948e-4c5631ab3b7c.md) · *ft*
+- [Who will run Gaza once the war is over?](9930a85d-e775-4fe1-8f05-22f70f4045ea.md) · *ft*
+- [Arm wrestles with bad first quarter as a public company](dc989651-826a-42e9-a23b-bec38f3a210c.md) · *ft*
+- [SEC faces fierce pushback on plan to police AI investment advice](766fdb7c-a0b4-40d1-bfbc-35111cdd3436.md) · *markets* (technology)
+- [DraftKings discussed bid for William Hill owner 888](39b57820-1eba-45f6-8bb5-c750a8acbd6a.md) · *technology*
+- [North Carolina governor tells Joe Biden’s Democratic critics to ‘get on board’](db694453-f1c7-4076-8b5c-2784bbc05e97.md) · *ft*
+- [Brits ❤️ WFH](34ef068f-8596-4a65-816a-d9ce7316d2a2.md) · *alphaville*
+- [Yawning ESG trust discounts offer opportunities, say analysts](c1fae27a-3e28-4a9d-91cc-74cb3dbc43c0.md) · *markets*
+- [John Akomfrah on exploring colonialism, migration and globalism through ‘bricolage’](e35e6ba5-85f0-40ec-84c0-1d695250cd17.md) · *ft*
+- [The Fund — blowing apart the mystique of Ray Dalio’s Bridgewater](2db7ca87-4b96-486c-9ae2-210064625f97.md) · *ft*
+- [Algorithms are deciding who gets organ transplants. Are their decisions fair?](5125c83a-b82b-40c5-8b35-99579e087951.md) · *ft*
+- [Inflexion sells Chambers and Partners in £400mn plus deal](91a8e177-fb91-4a39-aa9c-226ae2a759a1.md) · *markets*
+- [Suella Braverman’s job on the line after defying Sunak with controversial article](71df0f40-2bd8-4493-9852-01f37a8fe0a6.md) · *ft*
+- [SoftBank posts unexpected $6.2bn loss after WeWork bankruptcy](5888542d-c9e8-4f16-9da5-6beaf43ad629.md) · *technology*
 - [Is Pepsi punting on US rates falling?](035aa74c-5913-4fb3-834f-ee69cbe85b98.md) · *alphaville*
+- [AstraZeneca signs deal for oral obesity drug and lifts profit outlook](c96bafc8-0ba9-4a24-9239-c5d5ee0d5051.md) · *ft*
+- [Apple dealt blow at top EU court over €14.3bn tax bill in Ireland](db2e63a1-9972-444f-9ae3-70bec32b020b.md) · *technology*
+- [UBS issues $3.5bn Dory bond](144ca5a9-112d-4b65-b921-d15ad8716395.md) · *alphaville* (markets)
+- [SoftBank: Son has sold struggling group’s safety net](122887ac-ea94-43af-a061-0709ce3ee30b.md) · *lex* (technology)
+- [Allen & Overy data hit by hackers in ransomware attack](b25135cf-d2be-4ab2-a78b-48709de23cd6.md) · *technology*
+- [UK government failing to track social care plans, spending watchdog finds](f95b2be7-9951-45f9-a438-91e5a3ebb1d5.md) · *ft*
+- [ECB makes case for keeping balance sheet big](ce2bb90a-4a90-45c6-82d9-b746a8ed7660.md) · *markets*
+- [Is this bond bear market really worse than the 1970s?](06f851b4-5d16-4ba3-a4f3-3f18092af443.md) · *alphaville* (markets)
+- [Germany agrees tax subsidies for industry worth up to €28bn by 2028](5471a272-11d9-4907-8319-2e191eca7b4c.md) · *ft*
+- [To fix towns, politicians must not forget about cities](7e8b05cf-feb1-477b-9f14-0a0438b1da3c.md) · *ft*
+- [After WeWork, the office is dead — long live the office](09bd5a30-7c56-4568-a6af-3251fd62878c.md) · *gillian-tett*
+- [Cargo ship hit in Ukrainian port during Russian missile strike](0b08fad0-3c0e-4374-889b-ae78e1d3c5d6.md) · *ft*
+- [‘She’s toast’: Suella Braverman dares Rishi Sunak with provocative rhetoric](db4fa469-2791-466d-95a0-41e7eef9508d.md) · *ft*
+- [Ransomware attack on ICBC disrupts trades in US Treasury market](8dd2446b-c8da-4854-9edc-bf841069ccb8.md) · *markets* (technology)
+- [Jay Powell warns Federal Reserve against risk of being ‘misled’ in inflation fight](d8dd09b1-4375-4b7e-b81d-39ddc38c49b1.md) · *ft*
+- [Correction: Valeriy Zaluzhnyi](f73b5b3b-1458-4b7f-ada9-2927bbd09723.md) · *ft*
+- [US actors agree deal to end Hollywood strike](d9f556f8-4f23-448c-8574-8b13312ed2eb.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](033784df-c776-40c5-a28d-9df7ccfb2358.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](05ebaeb0-10c6-4ef1-83f2-4649f9d6924a.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](0b02dbbb-b069-4bdf-b7a0-49ecd4d83f5c.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](1cfebd1b-c3d5-4be4-bb7d-9fcf615182ec.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](1f9851fb-2117-49e5-b9bb-3287e4a65201.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](40e154e2-c5b8-47a5-81fd-e5aa3047b5b4.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](67cf1977-01ba-4c03-b766-4c88caaebe03.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](7ddca4bc-1f78-4cbf-be03-286a2b8d3ffa.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](80b94eed-dc45-4d4e-b72d-8f948b457c0e.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](87d1250e-95f1-4729-9d15-b1cbba96cb3f.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](b70acda7-6192-44bb-bb8a-08460e19585c.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](b954d10b-d6cc-4bba-a876-c811aac3507e.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](df7793ed-1265-48be-b010-e7af009fa5eb.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](dfa850b7-0c9d-47a2-b3e8-c9f5128a4012.md) · *ft*

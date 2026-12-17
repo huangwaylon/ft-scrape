@@ -1,6 +1,6 @@
 # 2023-10-07
 
-29 articles · [October 2023](../README.md)
+31 articles · [October 2023](../README.md)
 
 - [John Lewis seeks to woo Middle England after Sharon White quits](5c8eaecc-6ebe-47da-a264-d88d3e7706a3.md) · *ft*
 - [Rachel Reeves to pledge new lock on Labour green fund investment](a61262c6-a342-4a1c-96cd-414e447f6924.md) · *ft*
@@ -12,6 +12,7 @@
 - [Bedbug horror: coming to a cinema near you](7e6c8466-42ca-4da7-8918-759ee94676fc.md) · *ft*
 - [Why do top chefs eat so badly?](d9f0873f-a237-4b6d-8024-d54e2a66b7c7.md) · *ft*
 - [Artist Kerry James Marshall: ‘Pictures don’t do anything. People do things’](4206d89e-6213-4471-80e9-5fb0dd724834.md) · *ft*
+- [Is it selfish to run a marathon?](6d040bf2-5b1a-4878-871d-b46eb1651ebe.md) · *ft*
 - [Overheard in the newsroom: trouble on the right](fc065337-fe94-4e55-9600-861068dab7cb.md) · *ft*
 - [UK investors retreat from fixed income and bond funds](f7d916bd-8c3d-4f58-b539-e48759780037.md) · *markets*
 - [Netanyahu says Israel is at war after hundreds die in Hamas attacks](312a0db6-c7bb-46bc-9ac5-fd09ebb3fd29.md) · *ft*
@@ -31,3 +32,4 @@
 - [Timeline: The Arab Israeli conflict](87d922b1-08ab-4f81-9768-cc7878a17ac4.md) · *ft*
 - [Six suspects in murder of Ecuador presidential candidate killed in prison](f37c7de1-2014-469d-9f9a-8cab861a12a5.md) · *ft*
 - [The day that stunned Israel: attacks shake faith in intelligence services](575cfb86-3a96-42b2-9af6-e9ae2a011f18.md) · *ft*
+- [Sunday Number 18: World Puzzle](2c749656-faaa-4085-9737-fcdee2c129b0.md) · *ft*

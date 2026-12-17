@@ -1,5 +1,64 @@
 # 2023-11-13
 
-1 articles · [November 2023](../README.md)
+60 articles · [November 2023](../README.md)
 
+- [Letter: It’s an issue when quantum does room temperature AI](c441b976-974c-4e32-95a6-b7e748cd6c73.md) · *ft*
+- [Letter: What I dislike about PowerPoint presentations](0ab0fbd3-b837-4cc8-9d1b-5b0621b27f1a.md) · *ft*
+- [Letter: America’s cattle ranchers will need a just transition](bb68b419-3567-45b5-90b2-74635457b92a.md) · *ft*
+- [Letter: Bankman-Fried and the Benthamite moral code](095d5b02-cda8-429c-bf6b-2f82863abc56.md) · *ft*
+- [Economics class: Local leaders seek to reverse 40 years of UK bus privatisation](e4589602-bda9-4051-8ea0-3950d3a7ae58.md) · *ft*
+- [Geography class: To fix towns, politicians must not forget about cities](a67f950f-f3ce-4454-b0cc-96d97ee1cd43.md) · *ft*
+- [Freedom means fighting for airlines’ right to price gouge their passengers](fb5bf405-27e7-452c-9056-dee3bd922a22.md) · *ft*
+- [Comfort cooking with vegetables, with Hetty McKinnon](1fd8a35a-b33a-4048-ae00-037af4256915.md) · *ft*
+- [Xi and Biden to try to ease tensions as Taiwan looms over US-China talks](908acb66-7e74-4f22-bfae-c842a44b668a.md) · *ft*
+- [Peak lapels aren’t just for gangsters](f5a5cba4-5d60-4a4d-97ff-c3fa6c473f67.md) · *ft*
+- [Seven of chef Paul Ainsworth’s top London restaurants](e8a31920-e3bc-453d-b508-e86e793d3c9d.md) · *ft*
+- [Small packages are causing big problems in the US](1fe394c6-6fe4-4093-aa68-1a4d251f1666.md) · *technology*
+- [Introducing: Life and Art, from FT Weekend](cad968fc-35db-49b5-9cf0-293853b0983c.md) · *ft*
+- [The hack that halted the US Treasury market](9edbf8b4-b301-4bd6-b33f-1e0ed9117dd9.md) · *markets* (technology)
 - [The Bank of England can’t afford to sound soft on sterling](b17a5783-311b-4e30-83bd-90f916e87a16.md) · *alphaville*
+- [Why the delay to the EU’s next package of Russia sanctions?](92e99d05-4854-4086-881c-f593a656304e.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](898fc3c1-f797-4251-8674-de6d4c23cec5.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](9dd2f2ce-0718-4311-9924-2ecc8635e42c.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](9fcfac6d-7832-4000-9668-3af712bd2367.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](c2808bea-d4fb-4bcd-be3c-aaf6e5451970.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](c549575a-e0b2-4ace-8e97-cb9951b1f7e3.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](c866aeb0-2495-44e8-bc8f-e5e806c7be1d.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](d5083bdc-0673-47c5-8918-0bba66814e18.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](ddb329cf-7b53-4785-9df3-d45460a34111.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](e29e1431-5da0-48ae-893c-75d91f5bceb9.md) · *ft*
+- [Goldman Sachs: Everything Is Awesome](8a9bd1e9-459f-4acd-b4e8-db42682152d6.md) · *alphaville*
+- [London Spac ditches attempt to raise funds for insurance deal](b51c58fd-83d8-463b-b24b-37e8ceb80dda.md) · *markets*
+- [Battery recyclers set to take centre stage](adffdc8e-278b-4bad-8b04-849cfb25872d.md) · *markets*
+- [And the winner is . . .](cce71653-07fd-4621-8493-141c27bad78e.md) · *alphaville*
+- [Exxon to begin producing lithium to feed surging battery demand](03094aeb-ac3e-4634-bf6f-22579f74faa0.md) · *markets*
+- [German car parts supplier Continental to cut thousands of jobs](6ea45f17-9049-41c8-87cc-0350088136e3.md) · *ft*
+- [General Atlantic takes controlling stake in Joe & the Juice](af63cf37-048d-4d8b-bb79-5b4c8d7c960c.md) · *markets*
+- [Sunak reshuffle shows a government running on empty](c15f954f-1bf3-4f37-ab95-83e102cfd315.md) · *ft*
+- [British Land: rejection of Meta stand-in marks an inflection point](8860e476-67d9-43f7-9805-afd63b8124fa.md) · *lex*
+- [They loved the restaurant so much they made a baby](6c0be7e4-40e9-4cd2-901b-66db77763360.md) · *ft*
+- [Labour vows pensions review in effort to boost funding for UK growth](d284c826-3740-4cd7-a0d7-151736997316.md) · *ft*
+- [US meat producers: record beef prices stick a fork in profits](aeed266a-af56-4fcb-94d2-9da692fd4d17.md) · *markets* (lex)
+- [Maryanne Trump Barry, sister of Donald Trump, dies at 86](dc028ed5-a890-480a-a99a-3a5464f30fc1.md) · *ft*
+- [US Supreme Court adopts ethics code after disclosure controversies](10ee2adc-ee83-4f7c-b66a-79a509a1faa7.md) · *ft*
+- [FDIC boss grilled after ‘horrendous’ harassment revelations](f24bc993-f799-4c9b-a3a9-8d334e32211a.md) · *markets*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](00084cd4-064d-41cc-8e08-0ed2da9ec7d2.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](000b0faa-0ae8-4204-9074-ad4bbe27f0a7.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](06dfa25d-85f9-446c-8bde-6b768d0e7886.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](07c420f1-a183-4380-9cbd-5d29a33cc6db.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](2eff6412-a74e-42f1-8cc3-1a6df4bd23b0.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](42bab2b4-17ab-4ff7-ab6d-d5e46fac654e.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](82603bb1-3da6-4dc8-8347-5b236830cebb.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](9321b208-6b72-4a80-a215-bf8939c0350c.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](b098b8a2-c162-4c18-af04-a362ffee89e7.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](b522ef0d-f449-4b5b-ba88-f9d23dd777cd.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](bb5f9fdf-0caf-4b97-a3e3-599dd15f1231.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](cba6d373-0874-4362-b296-316b51b38540.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](d6ad5b0a-c18f-4288-bbe7-06d642b0eb42.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](d6be680c-5043-4f19-ae9e-2809395454a2.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](da321bca-4983-48be-b3e8-6faa234057f4.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](daa0c72a-5141-46e2-9a8c-2aec79366213.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](ea9e63cc-a354-4918-b9dc-346c91c7b56c.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](edcb9da7-bf71-4658-b5d9-5690aad75c8f.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](f95e7290-1f60-4c39-a540-0ad0d67dad5f.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](fb980a3a-dbb6-48fd-ade5-cea69ac75139.md) · *ft*

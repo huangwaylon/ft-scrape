@@ -1,8 +1,9 @@
 # 2023-09-30
 
-42 articles · [September 2023](../README.md)
+43 articles · [September 2023](../README.md)
 
 - [New EU trade rules could snarl Northern Ireland supply chains, companies warn](5feb3913-96e0-4b07-b4fa-4137af4eacdc.md) · *ft*
+- [Rishi Sunak to seek conference reset with restive party and sceptical public](ec4f0151-5d08-4257-9989-b4cc3a98d9c4.md) · *ft*
 - [Overheard in the newsroom: what next for X?](9da94a84-7833-4978-8f1f-a71c273a4e20.md) · *ft*
 - [Short cuts: raclette-rafting in Switzerland and a smart new resort on the edge of the Sahara](358fa171-405f-4e94-96b7-e97bdaf1064b.md) · *ft*
 - [Nuclear energy: UK to test investors’ appetite](d3b6ca64-f93f-464f-96ab-ec479e7a933e.md) · *lex*

@@ -1,14 +1,17 @@
 # 2023-10-16
 
-142 articles · [October 2023](../README.md)
+190 articles · [October 2023](../README.md)
 
 - [Letter: Water industry headlines, an awkward balancing act](80a102b2-1edb-44e8-8a7b-7c4265dcd7ce.md) · *ft*
+- [Letter: Property investments leave insurers doubly exposed](9597c8ca-77b2-40a0-8330-8bd3df43a67a.md) · *ft*
 - [Letter: What Hillsborough and the blood scandal do share](47f8d12b-e47a-44e9-af42-05d6d331bf8d.md) · *ft*
 - [Letter: Don’t scapegoat Irish data centres for the power crisis](ea83fc32-411e-4b7c-9d0b-c3da1d1966ea.md) · *ft*
 - [Letter: US antitrust and the moral justification for capitalism](ad6a7509-3b1f-4b48-9917-24fc97bdedd3.md) · *ft*
+- [Letter: It’s wrong to say Sunak is first ethnic minority PM](00a32c67-e5b6-470f-a2d5-e53236a1675f.md) · *ft*
 - [Ecuador elects centre-right business heir Daniel Noboa as president](f4c3f997-2c4c-44f3-b656-57af3a5ac308.md) · *ft*
 - [Letter: Ecclestone settlement: will it put wind in HMRC sails?](3ece0192-3b9f-4f7c-96ee-4a444ab5d0c7.md) · *ft*
 - [It’s time we stopped talking about retirement](41b153a9-b32e-44aa-bc36-6a0f1f9d7439.md) · *ft*
+- [Cash buyers keep top end of London’s property market ‘robust’](8be7d62d-1c00-40ff-9741-e2f3724cb5e5.md) · *ft*
 - [Ex-Tory adviser to devise plan for UK business ‘partnership’ with future Labour government](de44d3cb-5940-4bc8-b435-389f4afd5331.md) · *ft*
 - [How a couple lost a fortune in an alleged Swiss banking fraud](3b1de7dc-368f-4864-bb73-cf4308a61899.md) · *ft*
 - [Thomas Heatherwick: ‘The look of modern buildings is a catastrophe’](414cc50a-2f1d-429b-bba6-675056fc5166.md) · *ft*
@@ -16,8 +19,13 @@
 - [Letter: Israel cannot risk being seen as cavalier about Palestinian lives](f0b7a87a-0b35-4f0b-8195-80319957569e.md) · *ft*
 - [Bonus: Michael Lewis on FTX & Sam Bankman-Fried](c19e04de-3ac6-411c-ad60-a3cf90486aaf.md) · *markets*
 - [Israel prepares to invade Gaza](dc395403-c652-4055-9512-1913d95d78b3.md) · *ft*
+- [‘I can’t just sit and do nothing’: Israeli society mobilises after Hamas attack](99380621-1d09-4520-b32e-4aad2dad4de4.md) · *ft*
+- [Meet 5K Records — the driving force behind a new blend of African and western music styles](c01380af-ab47-4476-834a-8f6cebb0231a.md) · *ft*
 - [Six years after Carillion, UK audit reform is still circling the drain](e93fa5ea-6dc9-4536-adda-79fbf4f67a0e.md) · *ft*
 - [JC Flowers warns of systemic risk as insurers binge on private credit investments](e63357a9-d0fd-4747-8901-d640092b5658.md) · *markets*
+- [Lego: can the brick behemoth rival Disney?](4e212970-273d-44b7-a004-10b0dd550d1c.md) · *ft*
+- [Five designers who traded fashion for art careers](50a94b1e-9b41-4f7c-8dde-c7946b4d03de.md) · *ft*
+- [Predictions that weight-loss drugs will dampen appetite hard to swallow for snacks makers](a6715596-eba5-43cd-a1cf-1efe929ed06b.md) · *ft*
 - [Rome’s Palazzo Ripetta: a heavenly stay](ddec9bc0-6e35-4782-801f-43d2621980a1.md) · *ft*
 - [Maalot Roma: access all arias](2747fdb8-8598-4a42-a73b-50cd161b8440.md) · *ft*
 - [Gaza war highlights Iran’s links with region’s militant groups](f19e053f-1259-4852-8f12-f339b90ee1b8.md) · *ft*
@@ -25,13 +33,18 @@
 - [Private capital can ease squeeze on Generation Rent](35c8a56d-a377-4f77-ac05-4d7e8043732e.md) · *ft*
 - [Chinese boycott beauty products after Fukushima water discharge](431d1797-dc13-4212-b7c4-f531e06c82fb.md) · *ft*
 - [Bond market rout supports ECB pause, says Spanish central bank chief](d3bbc987-2495-406b-9339-bf55d64e752f.md) · *markets*
+- [Citibank analyst dismissed for lying about meals expenses claim under €100 limit](a7934111-fd57-4bbd-bd39-6c295236175d.md) · *ft*
 - [Paul Marshall, the hedge fund boss readying a bid for The Telegraph](2ff101b2-7ea7-4dd3-8801-57594bfac3be.md) · *ft*
+- [Israel prepares to invade Gaza](6f5305fa-4203-4b7f-bb13-49777e5bde79.md) · *ft*
+- [Stock lending weakens BoJ’s ETF buying programme, BIS paper claims](a7ba7f34-82ef-404b-a346-168084c9693c.md) · *markets* (equities)
 - [Beauty is in the Street — the birth of Europe’s postwar counterculture](27aa8e40-81c8-4ccf-9d67-08486f6cca5b.md) · *ft*
 - [Return to form: W Rome](c29a4380-9e90-4ed5-9594-b2add8e0f44b.md) · *ft*
 - [Israel conflict lets loose a deluge of falsehoods on social media](01650afb-dab4-4668-b16a-6add6ade0c04.md) · *technology*
 - [Call for Entries: Asia-Pacific Climate Leaders 2024](704e582d-61bb-473a-9410-01516329e634.md) · *ft*
 - [‘Barefoot luxury in heels’: Six Senses Rome](bd66a841-6b6d-4712-b54a-046c102388cb.md) · *ft*
+- [The Rome Edition: Ian Schrager hits the Eternal City](4ce8f732-afb8-4612-8e43-beb04c84afaa.md) · *ft*
 - [Housing remains America’s biggest supply chain problem](fa086de5-dc67-4548-b0bb-68ea9b14a68d.md) · *ft*
+- [Fit for an emperor: Bulgari Hotel Roma](753e94f4-34cf-4356-9b7d-9c84ff9ff6c0.md) · *ft*
 - [The best new hotels in Rome](bd6d65d1-df2e-44e2-93f1-93b69ffd5a4f.md) · *ft*
 - [FTAV’s further reading](c0dd59bb-19f3-40bd-aaf3-36270756b470.md) · *alphaville*
 - [Asset Management: Paul Marshall readies Telegraph bid](eb14199e-a2e9-4f64-b36c-f9274adbf0a9.md) · *markets*
@@ -40,24 +53,36 @@
 - [Joe Biden to visit Israel as push to open Gaza crossing falters](3fa65622-f4ea-433c-8008-06743f4e7086.md) · *ft*
 - [Qatar brokers deal to return Ukrainian children taken by Russia](4739c7d1-d43d-4ec5-909d-9559ded0c662.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](3e337b63-2aae-4d23-9006-6c1d11725c7c.md) · *ft*
+- [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](3f341bc0-8d61-446d-86dd-3812770968fc.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](418289f8-1b21-4a87-b8ba-c6a522e9c7f8.md) · *ft*
+- [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](4be8f60a-c352-4a79-b0bf-5779db353bf4.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](4dc8dc9e-019e-4699-938c-442361adf0a6.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](59cc23cf-dc2a-44cf-a13a-df51a706c6c1.md) · *ft*
+- [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](5ac61eaa-ecc0-4ba2-99c8-cfa00e6e5ad7.md) · *ft*
+- [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](5bb91366-e9f3-4cf5-9d3a-9d48464b6eb1.md) · *ft*
+- [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](5f80b5db-e965-4c30-baf4-38c5c2e724c0.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](63361a14-d809-4b67-bd1a-1f65a4253c18.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](6849b99e-c08f-40e9-8e46-b3fe4778db84.md) · *ft*
+- [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](69a58955-284a-43db-8a63-460feb3017c8.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](6b2128e2-5054-46cc-8af6-b74557d4a9ba.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](6b2d7c28-a7d3-46ad-bba9-784643634edb.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](6bcf6c2d-a147-452d-8084-420e567263b6.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](730a00fc-62e9-4762-b370-ebb34289a496.md) · *ft*
+- [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](8163fc58-7b88-4248-916b-cc1d2aa817fa.md) · *ft*
+- [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](8376c8bc-4ce4-433b-912c-337bf2ca66e6.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](8bef141f-5ede-4c34-ac8a-b7b2e76fc9c7.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](a90c78a2-5c2c-4139-b624-e26ec97d3005.md) · *ft*
+- [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](b990788b-8db0-4fb0-9536-b045c0dbeb32.md) · *ft*
+- [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](bbae1746-6828-4b42-954f-584e39c4312a.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](e0473093-281b-4fe6-9587-e83fd7aafb1d.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](e61bb8ad-cc2f-4fc5-bf5d-fb257de04f85.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](ed4acb3d-55a6-4b08-9a48-847dec73f0d4.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](eff18204-3c56-4005-8027-bd7f1956f913.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](f58a8e13-5a79-47a2-a445-391981ec2e90.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](f6055c4a-d7a3-4aa7-850e-1bb7717279bd.md) · *ft*
+- [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](f8c32ff8-ca31-4b4d-b8f9-a7a004663f8d.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](fa1b5b13-179d-4c7a-87c4-1abb851d5cf5.md) · *ft*
+- [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](fa4d19d7-bfb2-4c08-b5aa-cef3ece5c6f7.md) · *ft*
 - [Hipgnosis scraps dividend after hit to US music royalties](13017880-877a-4535-87cd-b5b04ee65b9a.md) · *ft*
 - [Humza Yousaf rides high despite misstep on Scottish independence strategy](fd69538d-a038-4343-af3b-7ad76b9d7ddf.md) · *ft*
 - [Poland’s democratic health appears better than many feared](306a2335-f3bf-411f-a7cd-d3285047bfad.md) · *ft*
@@ -65,10 +90,13 @@
 - [Taylor Swift owns the big screen with impressive concert film The Eras Tour](a67a4c5e-3cb2-4081-b643-7e3db895a31a.md) · *ft*
 - [Airlines hit out over Dutch plan to phase out EU fossil fuel subsidies](8545fed7-fcb1-4544-94d1-10f9d88e5890.md) · *ft*
 - [Argentina must rethink China relationship, says presidential candidate Patricia Bullrich](6aaa091d-8031-493a-9655-9b16bc7aee35.md) · *markets*
+- [Would you eat a cricket crisp?](b5c099ad-88f3-4104-94c1-fde6f8c8c078.md) · *ft*
 - [Trump’s ‘personal grievance’ with Netanyahu gives opening to Biden](49204a03-22d0-4c71-98be-520d698df8ee.md) · *ft*
 - [Five green tees with unlikely ingredients](854fc420-a3a5-420a-aa9b-c26ed0f404d4.md) · *ft*
 - [Fall in US inflation not just a blip, says Fed official Austan Goolsbee](c59d1a0c-9cda-4749-9c5b-dd7691b46f0a.md) · *ft*
 - [The Britannias — a nation seen through its islands](0999922e-05c8-4ae5-9b0a-285cac2ed190.md) · *ft*
+- [General Catalyst in German VC tie-up as part of European tech push](6bc919bc-096b-4ab4-a0fe-b9d6af9199d0.md) · *technology*
+- [The Royal Opera’s Rigoletto — a popular favourite returns to the London stage](fa3229a3-c8cf-4966-8427-5b421efb20a4.md) · *ft*
 - [Six BBC reporters taken off air as probe launched over pro-Palestine tweets](c998bfa4-ad8e-4c61-9117-61a57aa9a92a.md) · *ft*
 - [Polish markets soar as polls point to Tusk victory](2499d85f-4b29-419d-8e51-1b637c4b810e.md) · *markets* (equities)
 - [BioNTech writes down €900mn on Covid-19 vaccines](777c63f9-807a-412b-93b4-8ec164a8e77f.md) · *ft*
@@ -79,30 +107,42 @@
 - [All the leaves are brown — is it climate change’s fault?](a4e65122-7185-4e4f-9e4b-bd2583b84455.md) · *ft*
 - [J&T Global Express: courier’s downsized Hong Kong listing sets the tone](20060d64-171f-4590-a7e7-37a6bdd7b2ec.md) · *markets* (equities, lex)
 - [Dividends are Hipgnosis’s latest self-inflicted catastrophe](e8f9bfb2-934b-436f-8b95-9f0517ba8625.md) · *alphaville*
+- [Do not underestimate the ‘mega-Brussels effect’ of EU-US co-ordination](9173e128-b702-43cc-8c63-552a1dad4ac3.md) · *markets*
 - [Italy unveils €24bn in tax cuts and pay rises to spur faltering growth](beb57f30-0499-4f8e-aaaf-60ede4f7e527.md) · *ft*
+- [Companies face intensifying scrutiny over greenwashing](81c0fe03-6569-422c-bda9-82f5a9631c57.md) · *markets*
 - [‘We have to get aid in, there’s no plan B’: UN warns on Gaza siege](4fca3110-4c1c-4548-8538-1cd591361b20.md) · *ft*
 - [Madonna at the O2 Arena, London — an action-packed remix of her hits](433ac1cc-13b5-4520-9e5d-74c215b0ec77.md) · *ft*
 - [JPMorgan and Citi expect euro to fall to parity with US dollar](47cff62a-29d1-4975-8ad8-22f2869f4725.md) · *markets*
 - [Lloyds pushes on with Telegraph auction despite new Barclay offer](4039dbc2-3a34-4c9d-bbea-00048c9191d1.md) · *ft*
+- [Class and the City](8e540dae-53d3-4361-b41f-6bdb41e9b7ec.md) · *ft*
 - [Gina Rinehart/Liontown: dabble trouble as Albemarle quits bid](71ce3e74-1884-459c-bbf7-fcc6404732fb.md) · *markets* (lex)
 - [Hipgnosis: continuation vote should be turned into protest](fed8cbc1-af58-4ee3-adb5-124eb998b242.md) · *lex*
 - [UK delays publication of workforce data, raising concerns about accuracy](b014dd25-645f-41d4-bdd5-5197a73f4d10.md) · *ft*
+- [UK government shelves stricter company disclosure rules](98ed368c-4240-419a-8038-0f69b0ea606c.md) · *ft*
+- [Fight to launch spot bitcoin ETF in the US passes another hurdle](f83d49a7-a08c-47e9-8a58-25a17ca0d9a4.md) · *markets*
 - [Pam Tanowitz’s Song of Songs at the Barbican — elegant and deeply felt](48dc15ed-33ea-4b1a-b852-306d8b046657.md) · *ft*
+- [Gaza water supplies dwindle as Israel lays siege to strip](79fb29e1-3867-4f6d-853d-dffa02f38c81.md) · *ft*
 - [Minister apologises to schools in England for funding error](865e0373-8ced-45c8-bfbb-11d07e871ca7.md) · *ft*
 - [Global economy faces new age of volatility](e8d192d9-e927-4958-97a4-e3ad4e927e27.md) · *martin-wolf*
 - [Amazon water levels hit record lows as drought worsens in rainforest](74d703f8-d0bb-4c93-bdbf-bc029a3ab8e6.md) · *ft*
 - [Donald Trump ally Jim Jordan vies for votes in House Speaker bid](4c4bf189-c265-4f8d-8ff3-9cde6dae85d2.md) · *ft*
+- [The path to liberal democracy reopens in Poland](685747f0-dffd-4335-b1bc-83a9f8fbc87b.md) · *ft-view*
 - [Charles Schwab: the fog is lifting on deposit outflows but not on earnings](27881bd2-2fb2-45e4-8c44-f62194fbaa7f.md) · *lex*
+- [FTX deputy says he confronted boss on missing customer billions](1a674907-6f7d-4efb-8a47-bc35e344d8a4.md) · *markets*
 - [Judge places gag order on Donald Trump in federal election case](704cec32-885f-4f0f-88e0-ec094679f222.md) · *ft*
 - [Criminals in England convicted of less serious offences will avoid prison](00818efc-d516-43b2-ba31-99560af4aa80.md) · *ft*
+- [Joe Biden and Donald Trump leap ahead of presidential rivals in fundraising race](66e11729-0f36-4a39-8389-5613e11ba836.md) · *ft*
+- [Suspected Brussels gunman shot dead by police after killing 2](4f2438a2-e4b6-4030-aa99-f82cf129f312.md) · *ft*
 - [FirstFT: Joe Biden to visit Israel in show of solidarity](33e699fe-299b-4e89-af94-b5950eb0ceb0.md) · *markets*
 - [Rolls-Royce to cut up to 2,500 jobs in bid to streamline group](5d20eb51-d23b-4f72-8a45-48aa88955f4e.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](003ba20d-bef3-4338-bdb3-f0f55677f687.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](0bb034f0-a695-467b-b087-53f8bb27c826.md) · *ft*
+- [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](0dd5d80c-d25f-4457-a000-bcbd37e7bd02.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](119fda22-42c3-4633-8525-c6fa0d746f30.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](1cafb1ab-2346-49f4-a6e1-4423bcda7127.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](1ce79560-2ca8-4101-8a9a-92ceca52ce98.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](1dd4d657-4092-4b58-828d-e08e34c7ba07.md) · *ft*
+- [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](2234d9b8-a65e-49b1-bf11-094eb88fbba3.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](2b59dbbd-7fe4-423a-a8f5-e07e2e1cfd2a.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](2d9cd218-9969-4b19-b8c0-b3d8b1fb6850.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](2f5da5ac-1ee0-41e1-9b75-d545b2eccea0.md) · *ft*
@@ -127,20 +167,28 @@
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](96b7751c-aa19-4f0c-a66c-0c1b70c962fa.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](9f429f6b-5c3e-4df3-a4bb-e3ac510004ab.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](a2d8c2a7-74d7-47c0-9f98-96c8c79a602e.md) · *ft*
+- [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](a5310d89-b95a-4cfb-bfdd-3098ce5abd06.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](ac1c913a-34c0-4c1c-9579-08844712c23f.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](ad6ccf14-4d4b-4903-859f-2b8bd82051b7.md) · *ft*
+- [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](b31b88f0-5a09-44b5-a717-ce3d636dd30f.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](c56a707b-60b6-4882-a927-b7330ae759b7.md) · *ft*
+- [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](c7b75bca-b105-4f8a-8d75-d2b5046718e4.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](ca314ef2-3421-4af6-9f4f-a493f769f57f.md) · *ft*
+- [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](cd0cddfa-eff3-43ad-bd2e-083ba170643b.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](dc306421-e5d4-43e9-a9a5-2702fbfb0de4.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](ec3844df-d901-4b78-a4f5-8b3f50a45d08.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](f4201372-43ac-4748-b03b-f0524a3468fa.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](f6c24b4a-7c2f-45e0-96b6-19c88a744ca5.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](f7bdcc2f-7c5d-403f-aec2-3c4510424b83.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](fca61a48-ea01-4d6b-93d0-0518f45d7607.md) · *ft*
+- [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](fddb69a2-4e08-4a7c-9a87-53a9fe86e8a9.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](fdf62aaa-c189-4455-b597-65a1d4601aa7.md) · *ft*
 - [Letter: Writing personal cheques shows skin in the game](557df97e-b1b5-4467-b8c7-e6e51eeea5bb.md) · *ft*
+- [Letter: Time-saving argument for HS2 is outdated](20faace4-c90e-4b93-96d6-06ef6f152dfd.md) · *ft*
 - [FT Crossword: Number 17,550](2f7402b6-7f7e-4575-8baa-6ef95c61f32e.md) · *ft*
 - [Letter: Here’s the Posh and Becks case for the Manchester leg](23723ca9-e3d7-47ab-8958-0675df89b892.md) · *ft*
 - [Letter: Software sector is in good position to reassure the public on AI](28b9f8d5-e54c-4ca4-abbf-2653e3ce77ac.md) · *ft*
 - [Official queried Palantir getting UK contract without competition, watchdog finds](49de4d4d-5ac7-4f86-ac9e-17785be0aad9.md) · *ft*
 - [Rising UK interest payments leave little room for tax cuts, says think-tank](2b5ca172-c90b-4597-a3a0-af1366831cd1.md) · *ft*
+- [Israel prepares for ground offensive as Gaza runs out of food and water](e593b090-8680-4ab1-bffd-79ab3f7e7258.md) · *ft*
+- [Goldman chief David Solomon calls time on high-profile DJ gigs](d11601b5-fba1-4603-acad-eb2ee587a8e3.md) · *ft*
