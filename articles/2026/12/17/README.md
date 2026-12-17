@@ -1,6 +1,6 @@
 # 2026-12-17
 
-35 articles · [December 2026](../README.md)
+39 articles · [December 2026](../README.md)
 
 - [Blair fumed after being told bombing Taliban would not be legal, papers show](afd50009-4667-4838-a794-ed05ac4176c0.md) · *world*
 - [Anthropic data centre partner pays steep borrowing cost on $5bn debt sale](6fbf3c08-04f2-4a45-9553-7e4ffdb92c02.md) · *home*
@@ -37,3 +37,7 @@
 - [Philippine vice-president Sara Duterte convicted in Senate impeachment trial](a0dec830-1937-40f0-8519-c58402c6bdfd.md) · *home*
 - [Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case](b236bcdf-80b3-4f05-9e0c-9e54a0e0f125.md) · *home*
 - [China signals extension of US trade war truce](3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea.md) · *home*
+- [EU fines TikTok almost €2bn for being too addictive](cdc92a44-2db5-48e3-963c-b3421eb0bb69.md) · *home*
+- [‘It was an apocalypse’: how a Serbian arms factory exploded](34e6a049-fb49-4da2-8106-f8fcebd855e6.md) · *world*
+- [Chinese non-exceptionalism](ee0138ed-5246-4cab-9e71-d727df3e227b.md) · *world*
+- [Bank of England holds rates steady at 4%](dfed6b96-75fa-4269-a9f5-87b4fc890cfb.md) · *world*

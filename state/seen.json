@@ -1939,5 +1939,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "cdc92a44-2db5-48e3-963c-b3421eb0bb69": {
+    "firstSeen": "2026-12-17T12:14:17.905Z",
+    "feed": "home",
+    "title": "EU fines TikTok almost €2bn for being too addictive",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "dfed6b96-75fa-4269-a9f5-87b4fc890cfb": {
+    "firstSeen": "2026-12-17T12:14:17.905Z",
+    "feed": "world",
+    "title": "Bank of England holds rates steady at 4%",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "ee0138ed-5246-4cab-9e71-d727df3e227b": {
+    "firstSeen": "2026-12-17T12:14:17.905Z",
+    "feed": "world",
+    "title": "Chinese non-exceptionalism",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "34e6a049-fb49-4da2-8106-f8fcebd855e6": {
+    "firstSeen": "2026-12-17T12:14:17.905Z",
+    "feed": "world",
+    "title": "‘It was an apocalypse’: how a Serbian arms factory exploded",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
