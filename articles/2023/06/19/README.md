@@ -1,6 +1,6 @@
 # 2023-06-19
 
-133 articles · [June 2023](../README.md)
+136 articles · [June 2023](../README.md)
 
 - [Letter: Johnson’s intervention and Sir Evelyn’s forewarning](2115af26-93d0-4064-93f9-61dea0dc0b6b.md) · *ft*
 - [Letter: India’s present-day leaders should study this emperor](7a208884-9e09-4b5a-a558-a73f13ee921d.md) · *ft*
@@ -52,6 +52,7 @@
 - [Socotra: rediscovering the ‘island abode of bliss’](37c1ce68-ea4e-4c97-978e-531c11bbbfb6.md) · *ft*
 - [Ukraine makes hard pitch for green reconstruction cash](435a7e86-f144-45d7-827c-79177ae9495c.md) · *markets*
 - [US homebuilders: new construction a rare bright spot in real estate gloom](af5f9490-660e-4eed-b17a-f8395902fee6.md) · *lex*
+- [PwC and KPMG drawn deeper into Brazilian retailer’s accounting scandal](faac43f2-7b74-45de-b7c9-53add63a28e5.md) · *ft*
 - [EU energy ministers lash out at Polish effort to extend coal subsidies](ae78c716-81cc-4350-865c-0c32cf9e3494.md) · *ft*
 - [How green trade regulations help the strong and punish the weak](28b99d14-6c2b-4575-bf88-9ce1a55dcf82.md) · *ft*
 - [Europe has fallen behind America and the gap is growing](80ace07f-3acb-40cb-9960-8bb4a44fd8d9.md) · *ft*
@@ -88,10 +89,12 @@
 - [UK warned against being ‘overly reliant’ on Chinese EV batteries](9ce55666-91d6-4bb0-9fdf-4de7a8bedc43.md) · *ft*
 - [EU ministers deadlocked on reforms to electricity market](6e7e99ef-05dc-4a08-9ffc-7eb901ce0986.md) · *ft*
 - [UBS faces hit of hundreds of millions of dollars over Credit Suisse’s Archegos failings](a25bc840-c640-4cd3-bd45-4aeb2186ad08.md) · *ft*
+- [FirstFT: Abu Dhabi’s sovereign wealth fund held detailed talks to buy Lazard](0bc2e838-f67b-4368-ab38-df4850fa341c.md) · *martin-wolf*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](0089aed1-3ba6-41dc-a9ca-bdf98638afc9.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](026d128a-a4d9-4cfa-83ac-28be83587f3a.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](0c4c1c46-b549-45d1-b631-5529c4b680f4.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](1c510f69-ca68-4711-95ab-d7461266f894.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](20bb44d8-2cab-43f2-966d-f474c9bceeac.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](23e3ed88-e867-43b4-ab7d-f648e37fbf87.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](29964d65-cc6b-4d61-86e0-c226233c8672.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](3245e3f0-3423-45ca-b395-6351c35cc904.md) · *ft*

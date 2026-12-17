@@ -1,6 +1,6 @@
 # 2023-07-05
 
-131 articles · [July 2023](../README.md)
+153 articles · [July 2023](../README.md)
 
 - [China’s efforts to understand Europe remain a work in progress](2069b8a8-77a0-4616-95a8-c9dc3dcfb79f.md) · *ft*
 - [China gets a new central bank chief as economy struggles for lift-off](1c23353c-bda7-4ab5-b02a-e9bff11768ca.md) · *ft*
@@ -29,11 +29,13 @@
 - [CFA exams: candidates calculate net present hassle outweighs career yield](254276ae-9125-4221-aa3f-180db222802a.md) · *lex*
 - [Eurostar in recovery: is there light at the end of the tunnel?](a34d2fbd-15b8-428c-9070-b953e05cb0fd.md) · *ft*
 - [Best Of: Tracking the mysterious rise of a UAE company](8efe5c6c-64d3-41de-acce-95ea557fdb64.md) · *ft*
+- [Emmanuel Macron walks tightrope with French police after teenager’s death](e675a529-25ea-4827-a91d-defb5ca99ed4.md) · *ft*
 - [‘This is different’: Jenin raid marks escalation in Israeli-Palestinian conflict](4c540c22-6691-438b-92e5-a5b5d9761205.md) · *ft*
 - [Existential recovery — an Amy Hwang cartoon](7b080b73-7484-417c-998e-d262e1b9728d.md) · *ft*
 - [Warnings on sweeteners may leave a bitter taste](afb6fb86-44ef-4665-b116-4fc2f1538aea.md) · *ft*
 - [First service: where to watch the tennis in style](876e0514-548e-4fd6-ba87-87b20641a87d.md) · *ft*
 - [The carmaker from Vietnam looking to take on Tesla](aa6e4e83-792b-44cb-b41b-70f67a7784db.md) · *markets*
+- [untitled f*ck m*ss s**gon play review — dynamite show blowing up Asian stereotypes](eeda7e8a-5a5f-4a4d-8486-2445b4f03bd4.md) · *ft*
 - [Let’s kill off the City’s old-fashioned paper fetish once and for all](380f4a57-9432-4e8d-8810-cad64c85d893.md) · *markets*
 - [Thames Water investor USS pension fund to be quizzed by watchdog over stake](3f475309-c2e5-4056-a029-dfc9c6cc8133.md) · *ft*
 - [No supermarkets, no sunbeds: Santorini’s wild neighbour](332d57e3-c971-41fc-aad8-a867b646d0b5.md) · *ft*
@@ -61,8 +63,10 @@
 - [Exploiting the wonderfully weird overnight drift of stocks](5a7e021e-1910-4ba5-8eae-0bd178eabe1b.md) · *alphaville* (markets, equities)
 - [David Adjaye steps back from roles over sexual misconduct allegations](a5c9180e-a58b-4176-9978-e2851cec7c0f.md) · *ft*
 - [Jacobus Vrel emerges from Vermeer’s shadow at Fondation Custodia — review](c86ba4d5-429e-4225-b3ce-a44c3d350081.md) · *ft*
+- [Trash talk: US recycling set to surge](0e63053b-0026-4ab3-b3d5-cbaa7c8bdaef.md) · *markets*
 - [US biotech Moderna strikes deal to develop mRNA drugs in China](a9e9bc51-34a9-455c-a7ae-7b9f8c4cb15a.md) · *ft*
 - [The Lex Newsletter: rare earth dearth will hurt US and China](889d1cf9-84b4-4b83-8a65-df2b5dc97c5c.md) · *markets* (lex, technology)
+- [Eurozone producer prices fall into negative territory for first time since 2020](1406fee1-4a74-424e-9869-17dcd6d5a0e8.md) · *ft*
 - [Saudi Arabia set to launch multibillion-dollar sports investment group](3a051752-f024-4a63-b314-c407cf1bce15.md) · *ft*
 - [EU set to make textile industry pay for waste](6b3a4ff0-c433-4a1c-9239-c22c4c1dfec6.md) · *ft*
 - [The moral bankruptcy of Ivy League America](955ab1bb-f3d6-48a6-bba4-3c59fa5e47bd.md) · *ft*
@@ -75,6 +79,7 @@
 - [Fast fashion: EU recycling plan unravels on thorny externalities](336487b2-78eb-4e18-b1a4-a1df401fab98.md) · *lex*
 - [Finding meaning in the Fed’s new financial index](b4ae5c43-32f0-4549-ae62-bd0a8640dfac.md) · *alphaville* (markets)
 - [A Strange Loop is a dazzlingly clever multi-layered musical — review](93d2651a-d28d-41e5-afe3-c6fa6fd29b10.md) · *ft*
+- [We must avoid the evils of social media with AI](030b5d29-cb51-438e-bc73-94c8197b25fd.md) · *gillian-tett* (technology)
 - [The UK’s convenient silence on Rwanda](6da56e7f-0d01-4883-bca7-050c0aae6e02.md) · *ft*
 - [Video of emaciated Mikheil Saakashvili prompts stand-off between Georgia and Ukraine](64dca9f4-f656-4483-ac96-d27f72a6f4d6.md) · *ft*
 - [Germany pledges return to ‘fiscal normality’ as of next year](68e439ba-5b63-4553-9e27-f17f75433e8a.md) · *ft*
@@ -83,6 +88,7 @@
 - [Are these the best scallops on earth?](f775feed-6aa0-4224-a3bb-a5678822b070.md) · *ft*
 - [Don’t turn your job into “productivity theatre”](f3659c23-2588-42fb-afbf-1eff9bb69a88.md) · *ft*
 - [Former Met Police chief appointed head of UK’s Serious Fraud Office](414ed316-db0f-4b19-8775-97d09e941c72.md) · *ft*
+- [Bad blood as England and Australia spar over ‘spirit of cricket’](11308dc5-2440-4488-8818-73f4b8ab4bd6.md) · *ft*
 - [British banks stand accused of profiteering at savers’ expense](cc4c5a1c-a530-4f88-be84-3262723a63e9.md) · *ft-view*
 - [Key measure of eurozone inflation turns negative](b4b0d184-6f84-499a-b2dd-225a0715e1f5.md) · *martin-wolf*
 - [Brussels to stick with plan for post-Brexit tariffs on UK EV imports from 2024](71fab292-2944-4521-a4db-7a1390903325.md) · *ft*
@@ -96,22 +102,34 @@
 - [Labour sets out reform of early-years education to break ‘class ceiling’](44d4b4ba-7b77-41fb-a354-0f2f84475b7d.md) · *ft*
 - [FirstFT: Meta launches Twitter rival Threads](9c95168b-b874-458a-a60c-73257b825dbe.md) · *ft*
 - [Diddy claims Diageo dismissed his vodka as black brand with hip hop ties](f876799f-a673-4dbc-9ef2-5637438abd28.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](062b469a-9ec3-46c0-88b7-9e53c9021ed0.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](0ae00199-f249-4d29-b088-d6279247d5b1.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](10c23567-a5fe-45ed-a322-3d52898a5583.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](12883a78-2118-4623-8e69-fffc6670c237.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](1369ca54-7f68-4a5e-a4c1-6ac25b101c23.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](1a6817bf-0a7e-40b3-8ded-115c59ddcba5.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](1b6c8807-315c-4073-9dbb-7014adf54d19.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](1b9aa172-c297-4e1b-a032-ab796bbca049.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](214033f1-b0dd-4b65-8512-7940650e6bd7.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](248ad48c-eff0-407d-9c30-4aa0dc0080d9.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](26a1d54f-3d55-45eb-b23f-b4624ca9358b.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](320081a1-151d-4754-b693-a9666b12d991.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](32f63791-452f-4121-838c-8bfdd0b79d17.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](335acef6-259e-4d9c-b8ea-24d7d7d249c3.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](3d805025-b7df-446a-b7ab-b8b67a633d93.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](40f84d63-dc3b-464c-9479-4f98c90e3082.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](47565e2a-2713-41b5-841f-bb7ed34dbab4.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](539e5e34-610a-42a7-8892-a61300bdb651.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](53b8070b-c5dd-41f3-a047-6a7f06d6d178.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](60c1a31b-10f8-4021-8a1b-236482b3beaa.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](6b9255eb-ba65-42c3-873f-69f7b183e369.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](77aa5ac9-e19b-47fa-9767-a19af296f777.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](7875c032-536f-4f4c-b94a-54b3734d7838.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](7b602026-d176-4dee-b32c-824ad3f34c18.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](7ba7b12f-a9d2-4a27-9cce-916aa9123069.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](85e00cc4-b376-4e68-847c-9b74d439728b.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](8758029e-f580-4cae-90c0-4b077a864bab.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](88ccf8c5-2150-4166-a5af-1b65546c6f8c.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](9acd2dc9-8887-4bc3-82cb-6b9af2124378.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](9c017756-60fa-41ef-8f18-f26b8c184efd.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](9da3d109-1fdb-41d6-8986-21a4d43e5fed.md) · *ft*
@@ -120,11 +138,15 @@
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](b1a96dae-557c-425c-9678-c5a3026bd5a9.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](b7720621-737d-494f-9651-5f01f6555336.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](ba8f1857-5fea-4a41-935e-b38f033d6a84.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](c89186ac-8c08-4b06-8ad4-191651457747.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](d5799d94-326c-4eec-aa8a-4d0b8846d85e.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](df347cad-3ab7-428d-80af-743469e32e93.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](df6a07d9-ce76-4d0d-993c-b49a86974046.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](e503eb00-21e5-42d8-aa2e-9dacafdf5a3e.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](e53cf37f-208a-40c8-9a7c-145bb324e837.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](e7c75011-9331-447f-b92e-645df4f7ce04.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](ebb93e40-d63f-4b76-9e1b-75d94f463e43.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](eed5b81d-28ff-41f1-9455-2447bb725a9d.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](f8b08a18-69f5-408f-8954-47ab3dcf107f.md) · *ft*
 - [FT Crossword: Number 17,461](d325a404-baed-44ef-a295-491cb71c0776.md) · *ft*
 - [Letter: Thames Water should not drain taxpayers’ money](87f4f4fc-a730-4313-9ce4-48539b88fda3.md) · *ft*

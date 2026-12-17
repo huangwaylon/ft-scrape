@@ -1,70 +1,142 @@
 # 2023-07-19
 
-66 articles · [July 2023](../README.md)
+138 articles · [July 2023](../README.md)
 
+- [Screen Actors Guild on strike for better deal with fat-cat studios](a8549fcd-3349-47d3-bde0-56db9584620f.md) · *ft*
+- [Cambodia’s leader Hun Sen lays ground to pass power to his son](03c8ff80-4295-445b-9b4d-129231970d0c.md) · *ft*
+- [Letter: A great way to engineer new domestic capital](fced3915-c75a-4615-9507-b70f412af4b6.md) · *ft*
+- [Letter: AI’s use in medicine poses dilemma over who is the ‘expert’](b8a2cbcd-db2b-4c9f-a7f2-d024d6674444.md) · *ft*
 - [Crafting the future: involving young people in urban design](2e521612-4395-44cc-9858-e06b1bb6595b.md) · *ft*
 - [Rishi Sunak to push back decision on UK rejoining Horizon until after summer](88618dcc-bdef-49e6-84dd-ec78539540d9.md) · *ft*
+- [What to read this summer? Ask an Aesthete](200e1f77-db1c-486d-bedf-ff9117405544.md) · *ft*
 - [A Thread of Violence — an Irish socialite’s incomprehensible crimes](6b5bac20-d726-4e41-82fe-c19c62de1ef9.md) · *ft*
 - [The EU is doubled up over riddle of Russia’s euro assets](3c070940-d3bd-45ec-9349-f0eabac563b8.md) · *markets* (equities)
 - [US banks under pressure as corporate depositors demand higher rates](796b0fbd-502c-43b5-94a9-ad4f7ac0428b.md) · *ft*
 - [The fossil fuel industry will not lead us out of the climate crisis](47388003-3a32-4d34-a3d9-9106e19f3603.md) · *markets*
 - [Munitions put into focus as stockpiles dwindle](370771ac-ab9f-4161-8c8d-bf5e87870b00.md) · *ft*
+- [Climate action in an era of great power competition](a0860eb7-c58e-435d-8a02-7dd738e65a0e.md) · *ft*
 - [China wins advantage with art of surprise](a39b9dbf-decc-4e63-9929-628c75519058.md) · *ft*
 - [Commercial rollout of Women’s World Cup criticised as missed opportunity](06696a73-4eef-4af6-84df-5c0bf839c186.md) · *ft*
 - [How Dubai became ‘the new Geneva’ for Russian oil trade](7ac92047-b306-49d0-9811-ddde5c916dd6.md) · *markets*
 - [Why computer-made data is being used to train AI models](053ee253-820e-453a-a1d5-0f24985258de.md) · *technology*
 - [Blackstone’s march to $1tn marred by trouble at flagship property fund](7c715f65-243f-4296-8c98-ec36fe10db35.md) · *ft*
+- [Several injured in Kenya as protesters clash with security forces](1c6782fd-bc8b-4341-9112-e39e719e0836.md) · *ft*
+- [The view from Taiwan: looking back at the films of Edward Yang](34e0a9f9-b62e-40a0-8135-be54b56bd0d9.md) · *ft*
+- [Brussels should ignore industry bellyaching about food health ratings](2981a16e-532a-469e-bb73-68e172f4f403.md) · *ft*
 - [‘Spain first’: Vox party on brink of sharing power](0e684253-278e-4d15-8a89-22f7a94fb617.md) · *ft*
 - [Macquarie’s grip on global infrastructure](6c1e4168-ce3b-4a53-b8f9-bec49f37a14a.md) · *ft*
+- [US gains as Russia ‘loses energy battle’](ce0a9ec8-8ce4-48c4-b473-54ae1131ea3b.md) · *markets*
 - [Russia targets western companies](79ebfcab-7258-409f-b63a-47436867de08.md) · *markets*
 - [Russia targets western companies](4abb5313-0e32-49b2-8c3b-ee74eb2a4fed.md) · *ft*
+- [How the EU agreed sanctions on Belarus to unlock a migration deal](c689f64c-4cfb-4926-98ec-e25cbf0f936e.md) · *ft*
+- [The appeal of longer bonds](fabfe229-d51f-4a4b-b7c1-abbe09060ac7.md) · *unhedged* (markets)
 - [UK inflation falls more than expected to 7.9% in June](bbdbc52f-a5ba-40ae-a6d7-6cd503f03ebd.md) · *ft*
 - [Indian opposition parties join forces to take on Narendra Modi](1d90cd75-561e-4cfe-a82a-472413c6c6a8.md) · *ft*
 - [UK government pays £500mn in subsidies for Tata battery plant](53934b88-942e-40ea-866c-84af805c2faf.md) · *ft*
+- [FTAV’s further reading](6fa23cf9-aa2e-48ea-9bdb-f76a39d56763.md) · *alphaville*
 - [US economist withdraws from EU post after political storm](4747c78d-89d4-4166-add3-5733015c0200.md) · *ft*
+- [Keir Starmer bets on growth](2d539100-9c6d-46e0-be68-959054d94bd6.md) · *martin-wolf*
+- [New US antitrust guidance puts private equity and tech deals in focus](8b4907ba-742c-4dfb-9dd0-0a5925f4856c.md) · *ft*
+- [Chinese fast-fashion rivals Temu and Shein take ‘war’ for US to court](c1ff4f17-03ed-408b-8cb7-07a429d6399d.md) · *ft*
 - [MI6 head calls on Russians to spy for UK](8ce2c5f6-5abe-4ce4-8da3-71a6e4a4fba5.md) · *technology*
+- [The west must prepare for Vladimir Putin to weaponise energy again](8bff8ed4-7fa6-460b-b394-2d752121b293.md) · *markets*
+- [How to cook with lettuce — a Fuchsia Dunlop recipe](1cfbee9f-b92a-444e-a468-aaeea3f0e605.md) · *ft*
 - [Clifford Chance rules out merger as revenues top £2bn for first time](2095a49e-8705-4b13-b20b-e961ee6d4970.md) · *ft*
+- [Thai election winner blocked from premiership](f46c3ce1-3faa-43f4-911b-5c436f5c5ff7.md) · *ft*
 - [How I made my perfect office](9d5ec6e8-8c5f-424d-bd13-b9b38135ee98.md) · *ft*
 - [UK property stocks drive FTSE 100 rally after inflation falls](3d82b418-272b-4ee4-9317-7634f75a23a5.md) · *markets* (equities)
+- [What does biodiversity sound like?](027a43e5-8b7c-4d43-9e54-3ade76c33091.md) · *markets*
 - [This is nuts, when’s the crash?](901377dd-6666-4cef-b3fc-3bbd15150875.md) · *alphaville*
 - [Vladimir Putin to skip summit in South Africa after arrest warrant](06106c7a-354b-4c51-9d17-4d4dcad06bcf.md) · *ft*
 - [The Lex Newsletter: AMC’s ‘Barbenheimer’ blockbuster dreamland](deea1cb0-cdec-4b41-bb84-aaa9f993d480.md) · *markets* (equities, lex)
 - [There is no low-tax option at the next UK election](22e4336e-2c3e-47be-8707-284536188f49.md) · *ft*
+- [Shein/Temu: ultra-fast fashion lacks durability for investors too](a14e7327-c22c-4266-894c-b1a35de905d3.md) · *lex*
+- [UK universities set to secure big cut in pensions bill](c9ee4a1d-9474-4214-a5a9-911e7ac91cfd.md) · *ft*
+- [Rishi Sunak pledges crackdown on bank ‘blacklisting’ amid Farage Coutts furore](5b49a0bc-3f12-4cc4-bfe1-72372d57abfd.md) · *markets*
+- [The SEC needs to get philosophical](df615515-39c8-430b-ac37-00aa16dece6a.md) · *alphaville* (markets)
 - [Cuckoo brings the kitchen sink drama into the age of mobile phones — review](518d6470-2bcd-4cef-8990-f5e6194afc3f.md) · *ft*
 - [Miss Saigon — Sheffield Crucible revives a problematic musical](e7961637-330c-4068-b8b1-765708b5e7e1.md) · *ft*
+- [Washington presses Taiwan presidential frontrunner on White House comments](ff4b4d70-0e81-4229-bd7f-3224ed538428.md) · *ft*
 - [Microsoft and Activision Blizzard extend deadline for $75bn merger](6d49584c-aff9-479a-bf52-d48ddcdc3d18.md) · *technology*
+- [Are pricey T-shirts worth the premium?](1019e01b-f7fe-4d72-bdf7-4d1a67f75e9c.md) · *ft*
 - [The Millionaires’ Factory — the rise and rise of Macquarie](c0f09972-0341-49f2-8d63-595f9c7bdca4.md) · *ft*
+- [Tesla chair Robyn Denholm joins Australian AI healthcare start-up](b4170e35-8f59-4bac-8e08-76d9e434a54e.md) · *technology*
 - [Met Police vows to stamp out corruption after Daniel Morgan apology](2e956224-c903-4760-abcb-dc79cf10de6c.md) · *ft*
 - [Danone/Carlsberg: expropriation escalates Russia’s war on business](40feb4f6-ef2f-491a-93d7-188d560c4b42.md) · *lex*
+- [Extend ban on Ukrainian grain, say five EU states](439ba7c7-06fd-4185-894f-858cc0765988.md) · *markets*
+- [Wagner group has relocated to Belarus ‘for some time’, Yevgeny Prigozhin says](e2bcd477-c262-4a1c-b7b4-7fd95135e847.md) · *ft*
+- [UK rents reach record high as mortgage rate rises hit housing market](a9ee2ca6-e4d7-45ca-a81b-5cd7264ebda8.md) · *ft*
+- [Surging prices hit a sticky wicket in St John’s Wood](cb0c88e8-f753-4cca-a9be-e50765336fb2.md) · *ft*
+- [Is the US sleepwalking into Trump take two?](78c836cf-9b98-48ee-bb99-50217e357e15.md) · *gillian-tett*
+- [Could the UK inflation crisis be at a turning point?](5e02e7a0-a206-43dd-9731-34a177c4db40.md) · *ft*
 - [ASML: backlog will help chip kit kingpin weather east-west fight](8ef866d8-08af-432b-aa4f-f85a60ccfeb7.md) · *lex* (technology)
+- [Tata/JLR: battery gigafactory is a pricey trophy UK cannot do without](4583a7f7-ba53-40af-a814-5e903596180c.md) · *lex*
+- [The global order of digital empires is only just holding together](919c778e-55ba-4bfc-af39-aa110fdb3810.md) · *technology*
+- [Nasdaq halts plans for crypto custody service](e7c3fa57-f12d-43f1-94e4-3dcc535fbc06.md) · *markets*
+- [Rishi Sunak apologises for past ban on LGBT+ people serving in UK military](99cb1820-0b32-4740-a2b6-ef3784f424f0.md) · *ft*
+- [Oppenheimer film review — Christopher Nolan delivers the bomb but can’t crack the man](26c1acc2-bc4d-4449-82a4-38f026f2e1a0.md) · *ft*
 - [How to avoid a corporate scandal](822cc0dc-12da-4a5e-8580-5e3b257a1ea8.md) · *ft*
 - [Kemi Badenoch: UK government can’t pick winners but it can help the car industry succeed](7d1c21d3-3ed4-4b60-9fa4-68d9f6936d69.md) · *ft*
+- [UK battles to reverse EU endorsement of ‘Islas Malvinas’ name](68c0efff-31bc-4dd3-81ae-226f9e970733.md) · *ft*
 - [Tories select candidate to fight London mayoral election](ce580297-4fb3-45fd-a411-2ef551399380.md) · *ft*
+- [No, private credit markets aren’t really that big](f00e322a-0174-4526-ba93-5f25be2b27f9.md) · *alphaville* (markets)
 - [Lula holds up EU trade deal in bid to protect Brazil’s domestic industry](cb089f64-4c17-4a10-a57d-49c4ba27fede.md) · *ft*
+- [US and China agree to revive climate discussions](8f3e3982-fbd6-4112-af5f-74e86ece0bf3.md) · *ft*
+- [Goldman Sachs: pull back on owning a consumer lending business](16ea218f-9034-4dfb-af08-6d7bc912aeea.md) · *lex*
+- [Double dollop of good news for Rishi Sunak](f5c3f3ad-898e-41b4-a5e2-a4f163d93559.md) · *ft*
+- [Perlman replaces Geithner as president in Warburg Pincus succession plan](40189195-09f4-48b4-a8be-2e975ef29e39.md) · *markets*
+- [Rules around high-risk UK bank customers exposed by Nigel Farage’s spat with Coutts](f6148a3d-b7f6-45af-a372-4b7ccb2ae2b2.md) · *markets*
+- [Extreme summer heat will become the new normal](c1974455-e018-4b63-817d-c38c9704cb1d.md) · *ft-view*
+- [Meta unfriends the news industry in growing rift with publishers](8ebb8854-426b-46f8-9c5c-b8f988c298f7.md) · *technology*
+- [JPMorgan bets on top-selling Miami condo project as other lenders pull back](cba2f06b-050f-4b7a-b322-fd2b865a1f54.md) · *ft*
+- [Asda owners rapped by MPs over reluctance to open up on fuel prices and jobs](360958ec-f005-4f36-9d87-5a10a485d4c8.md) · *ft*
+- [UK car industry hopes £4bn Tata gigafactory electrifies the sector](1d7f8964-161c-494c-8ae7-fe068118aa84.md) · *ft*
+- [China warns of retaliation to US curbs on investment and chips](ad1350b9-0e4b-40a4-bb70-4c236e513e7a.md) · *ft*
 - [Stanford University president resigns over research failures](349c9990-2a93-4405-b9de-17bcd9906944.md) · *ft*
+- [FirstFT: Biggest US banks spend more than $1bn on severance costs](9eb5843d-1584-48d2-b3b5-06222e12f03e.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](1156111a-4a77-40cd-9338-bd853e8956fb.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](1a75f2f2-981f-4445-903b-049e82320c71.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](1bbc3fb9-8c58-47ce-b81b-413d4dd419d2.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](1d2969e7-c0cb-44d0-b897-2f94e7b4e08a.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](202008f7-a306-4a9f-a675-0567b56ed2d8.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](246f1521-4295-466c-b3f1-977fced1c7be.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](259fe641-6d6d-4a79-80a1-57efc7161910.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](2cb49580-b605-4faa-9e4d-7d87dd329bbf.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](34050b44-0fcb-4765-8955-730df74748b1.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](3dafe55b-8dc2-4d48-b2e5-ccbdf9b14f08.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](3ee07df8-7fd7-407c-a9bc-7d5747df72ac.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](3f319609-8bf0-4c51-8357-aa2fa04c1b01.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](4a9df0bd-df9d-45a7-b407-428ca8b64e7f.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](4b9aec6b-dd82-4b91-a6e2-4df8d6e6bf17.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](5a13defb-55db-4298-b9c9-fb033f9cdb6d.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](5f4a41d5-f769-44b4-be91-60dccfdd8c32.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](6fdc6010-d07f-452b-8543-3c0fd432c532.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](772af3b2-9df3-4ce0-90b1-7bef9e92ea15.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](7926252e-5462-4838-947e-1526fcf86c76.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](7e2c1a2c-9608-46c6-a069-ccc93724d6d8.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](7eabc86b-5476-4abd-94fa-480ce6f21c12.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](85c211b4-1bac-4e77-85a2-93b68b526e77.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](86f45c60-a561-417a-b8cc-a5ff31e79206.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](9a5be911-cb96-4533-acc4-cf48ba349816.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](9d08134b-76fd-41c0-8270-3427f38031f2.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](b01c2a02-7d5c-4d29-93fa-61e27773f96c.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](b5057626-bf3f-419c-aa9a-1cbb54dff83f.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](c6619836-7c5e-4063-ad91-d8272b50a53c.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](cd00db62-3afc-4814-a3f9-38936336cca5.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](dc18c061-7fbf-48ea-9681-1054cede7f03.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](de61de59-d1de-430b-8acc-b931d1950b9a.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](e13fb599-4cea-4ddc-ae45-c0fb02e63b59.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](e5420152-bc04-438e-83fd-64e03e1ad277.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](efa82e18-f6a3-458b-9515-85516eb3d618.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](f398341d-b48a-4de7-a37c-dce01147892a.md) · *ft*
+- [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](f3d51e21-cff5-4744-97b4-1fdefa2b6056.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](f4d06faf-e778-41d0-b1f6-5ee1908de136.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](fa809aa4-7133-46cc-9789-42a2d7e7743b.md) · *ft*
 - [Live news updates from July 20: Netflix and Tesla tumble, EU prepares €20bn weapons fund for Ukraine](fb851dfa-ff55-4b63-a795-7d0a0ef0db34.md) · *ft*
+- [FT Crossword: Number 17,473](ba64bf1b-510d-4886-8ba1-aa4efa8ab9e1.md) · *ft*
+- [Young adults in the UK rely on social media to access news, regulator finds](22ac0052-2fc1-4b7f-b5b9-ee77230791bf.md) · *technology*
 - [Myths are clouding the reality of our sustainable energy future](44230108-d980-446a-b5ca-81b175f8b47d.md) · *markets*
+- [Letter: ‘Finfluencers’ should be careful about their claims](d0c70e65-feee-49d1-beac-6199724e8838.md) · *ft*
 - [Letter: Journalistic confusion over a very famous car brand](f60f721b-808a-48f2-bf17-d4e1c546fab0.md) · *ft*
 - [Letter: BBC might be better financed by subscription](07d3d1ac-ceb2-4736-846b-b404d6e84b0f.md) · *ft*
 - [Letter: It would be smart to set realistic expectations on energy meters](08a6f0df-8cbf-4f5e-bb62-e7b5b42bc980.md) · *ft*

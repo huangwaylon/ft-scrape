@@ -1,8 +1,9 @@
 # 2023-07-03
 
-114 articles · [July 2023](../README.md)
+130 articles · [July 2023](../README.md)
 
 - [Janet Yellen to visit China in new US push to ease tensions](c35346dc-985b-42bf-bab3-363d7f880783.md) · *ft*
+- [Correction: Global liquidity](685f8f94-7adb-44e0-91f7-2100670dca2e.md) · *ft*
 - [Letter: Climate adaptation is no job for private investors](b3c490d0-824c-4467-8722-abc935e2ad67.md) · *martin-wolf*
 - [Letter: Swiss neutral stance edges into ‘free-rider’ territory](c2bce846-0256-45e5-895d-990b1f61ab66.md) · *ft*
 - [Letter: Supreme Court to blame for capitalism culture war](871047ec-673b-4265-a9d8-8f9a436507bf.md) · *ft*
@@ -18,11 +19,13 @@
 - [The art of portraying power, wealth and entitlement](5df46569-ed16-4478-9452-2944fc4448ba.md) · *ft*
 - [Summer in the City? Internships in the age of hybrid work](b19797c9-b33a-41f7-953d-551ab393699d.md) · *ft*
 - [Letter: Chinese long-termism? It was lost in translation](01e1f68e-8303-4a63-9d01-586a2a7c281d.md) · *ft*
+- [Letter: The west should reflect on China’s example on solar](8cb3b719-6d35-491e-98e6-29467d1e81ea.md) · *ft*
 - [Letter: Simple case for digital euro masks its danger](1bf02318-0ecb-479e-8a71-a5f21d81928a.md) · *ft*
 - [How to make business school sustainability research matter](3183fe13-b5bb-4b26-ad53-46224f5f7159.md) · *ft*
 - [How a Swedish start-up reignited the search for an Alzheimer’s drug](28bd7d74-75c9-48d6-8505-717e9f56ca98.md) · *ft*
 - [Water has a private equity, not a private ownership, issue](ba0bc8df-e760-4cee-b291-21708be28c6f.md) · *ft*
 - [A defining moment for central banking](4b2063a4-0e43-4552-ba1f-6ab3f259e203.md) · *ft*
+- [Best new sci-fi books — supernatural Shakespeare and paranormal sleuths](a6d5d3f1-9c5a-4428-9c7c-eeac8d15569e.md) · *ft*
 - [EU considers Russian bank concession to safeguard Black Sea grain deal](d3e5c2df-3ba2-4420-a115-e437214ad509.md) · *ft*
 - [BlackRock fires opening salvo in US buffered ETF price war](ed3cd1bf-76d1-44f1-9637-14a976be05cb.md) · *markets*
 - [Wimbledon 2023: the favourites, the ones to watch and the new faces](31b15b10-4275-4fbd-b1d7-4e3ed4c1c7a2.md) · *ft*
@@ -32,10 +35,14 @@
 - [There is more to life and death than GDP](13c66ea6-df56-4bb1-8b53-c45a7a94429d.md) · *ft*
 - [Millions of US borrowers brace for the return of student debt payments](59c166e0-cb72-48cc-b2f9-504178b83886.md) · *ft*
 - [Netflix to revamp advertising strategy to lure brands and boost revenues](dc79eecf-ed3c-486a-8b89-60c67b6ff10a.md) · *technology*
+- [Apple forced to make major cuts to Vision Pro headset production plans](b6f06bde-17b0-4886-b465-b561212c96a9.md) · *technology*
+- [France’s George Floyd moment](a8780bf6-5032-4abc-8462-f7f72dbc61ef.md) · *markets*
 - [France’s George Floyd moment](f7aeb74a-6878-4eda-a89d-9797cbb73d89.md) · *ft*
 - [Asset Management: Pimco prepares for ‘harder landing’](6b5478da-ecf1-4aef-ab3b-9759bd1b42df.md) · *markets*
 - [What the French riots mean for the Franco-German relationship](ecd14e9f-3309-4c0c-b710-39f4b411f482.md) · *ft*
+- [Pakistan’s businesses urge more help for crisis-hit economy after IMF deal](94a24282-d262-45c2-8676-389e61334956.md) · *ft*
 - [Wall Street stocks edge higher as Tesla boosts tech shares](692df981-146a-46d8-8502-978826914103.md) · *markets* (equities)
+- [French unrest eases after six nights of protests](93c648ee-3c9f-4720-a744-60974c52fde3.md) · *ft*
 - [Beware a Chinese ‘dollar avalanche’](7172d136-dd14-404a-8a5c-92125af2b24e.md) · *alphaville* (markets)
 - [AstraZeneca shares fall after cancer drug trial disappoints investors](5eb6f262-4841-4f77-bed9-bd80269a08a4.md) · *ft*
 - [Israel launches largest military assault in West Bank in years](ff0405ec-cbbb-4a1a-bab7-ca57ffe43d96.md) · *ft*
@@ -56,7 +63,9 @@
 - [Central banks shouldn’t relax about R-star just yet](c25c999f-2e15-4644-a822-aab4eae429be.md) · *ft*
 - [Turkey’s trade deficit falls 35% in sign of cooling economy](c8ad5d7f-13b6-419c-952e-591f21cc0d5c.md) · *markets*
 - [Guns N’ Roses prove their mettle with three-hour Hyde Park concert — review](1e4fa55b-f644-460a-aafa-be5100734b66.md) · *ft*
+- [Is Washington prepared for a post-Putin Russia?](acc367b5-21ee-46f1-92f6-505c5c768aeb.md) · *ft*
 - [UK to investigate banks blacklisting accounts over political views](d2ed7a13-8bcf-4ea0-9115-1a3916c75745.md) · *ft*
+- [From psychedelic soul to jazz improv, Love Supreme festival sweeps across genres — review](5246709e-81b8-4a67-814b-b910021835c1.md) · *ft*
 - [Partygate official Sue Gray committed ‘prima facie’ breach of Whitehall code](232d9656-ce68-45a5-bc22-ab2e7a236972.md) · *ft*
 - [Malteries Soufflet/UMG: French bidder exploits Aussie’s malt faults](ecc83b5c-9e63-4565-a59e-8a9f6493d5ee.md) · *lex*
 - [Ministers pick headhunters to kick off BBC chair search](59864193-59a1-4b2a-9653-19c093dd5a87.md) · *ft*
@@ -68,6 +77,7 @@
 - [India’s richest man launches $12 internet-connected phone](565cfeca-277c-4ca8-a21f-32b594073e55.md) · *technology*
 - [Labour vows to eliminate use of abusive lawsuits by oligarchs](2e21186b-d1ad-4dd0-a16d-4414aeb6f705.md) · *ft*
 - [China imposes export curbs on chipmaking metals](6dca353c-70d8-4d38-a368-b342a6450d95.md) · *markets* (technology)
+- [Shares in electric vehicle makers Rivian and Tesla surge after strong volume data](038248da-b13f-4d8a-96f2-04589405174b.md) · *markets* (equities)
 - [Apologising for slavery is a start, but it’s not nearly enough](0206d219-b399-4011-8d77-745e7d4bc9cf.md) · *ft*
 - [Former Carillion finance chief barred from UK boards for 11 years](46da8fec-de95-4d5e-8475-954106725d49.md) · *markets*
 - [US M&A: demand for more form-filling smacks of overkill](5e046349-03ab-49ef-bec9-d50b1cea941f.md) · *markets* (lex)
@@ -86,19 +96,24 @@
 - [Macky Sall says he will not run for third term as Senegal president](d4b04f7d-d0ee-4dc7-ad0a-910d7c82abe7.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](05baf4c2-8fa5-48f2-8ffa-be1636f2b00b.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](0a2b4026-530e-4d96-9424-226db8209ded.md) · *ft*
+- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](0e03b4ba-803b-496b-9ff8-460566010ffd.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](1c87a525-84e0-4a0f-a4c0-0c444d391022.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](2d62b2f0-b670-49f9-bde5-74cacef58d3a.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](3bb35e93-894a-4eda-be3e-101180d390f1.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](417e533e-3e81-476b-a6ad-40e76e380c93.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](49010b24-0fb9-42d6-b16a-2ba971cc6c32.md) · *ft*
+- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](504b0df5-22f9-4484-8703-d462932565bc.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](573a8996-327c-4c9d-adc9-429c3e37fc37.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](6096ae05-677e-4dcc-96aa-ff740c7ad2f4.md) · *ft*
+- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](6302d838-f436-4811-9d38-80a6cf86c387.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](68c160d9-1cc0-47a8-bbef-82783d7e651d.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](6b00b3be-3aa9-49e5-ba13-51ef05ddbed5.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](6cc9d365-0258-41d5-bdd8-8382315cd182.md) · *ft*
+- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](89f56801-b226-400d-a2e2-0afc30a56e89.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](a025a7a3-804c-4864-a081-a095c5355586.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](a6b2d117-2ded-46a5-9a8f-7a697edd9819.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](a7eecdb0-9309-492d-a691-0bbd34421241.md) · *ft*
+- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](b3f1658b-5801-478a-9fe3-dbe7ac299b3f.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](b6cb506c-42d7-4f94-bdda-aa8543f5f0af.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](c028efeb-c95a-4a7a-85a4-d5692dbd4904.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](c1a6c104-bfa0-44a3-99d1-5b54c642e803.md) · *ft*
@@ -111,6 +126,7 @@
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](ff678b8e-2eb9-4fba-bbf0-fc09e102bb89.md) · *ft*
 - [FT Crossword: Number 17,459](aaed32fb-0714-40b1-90f1-bc282d001737.md) · *ft*
 - [Ofgem tells energy suppliers to put financial stability before dividends](b374063d-5775-4f9c-9781-54adde29100a.md) · *ft*
+- [Backlash over labour reforms tests India’s manufacturing ambitions](6c78d1d4-9120-4335-a0f6-0950ba3920a0.md) · *ft*
 - [Letter: Wishful thinkers risk missing Putin’s next move](cd97fe3f-df02-4118-8c2e-d3736b4399ae.md) · *ft*
 - [Letter: Steps in a new direction for the gentlemen’s club](d6634bf4-367d-45f6-8759-88fc563c3c82.md) · *ft*
 - [Letter: ‘Nanny state’ fears are hobbling Britain’s health](caf4012d-2d22-4f29-bfbd-69ba09062134.md) · *ft*

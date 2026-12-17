@@ -1,8 +1,9 @@
 # 2023-06-08
 
-146 articles · [June 2023](../README.md)
+152 articles · [June 2023](../README.md)
 
 - [Letter: A US debt deal deserving of scorn not celebration](1a50d658-a2b0-4a6f-88b8-4fc05e67c339.md) · *ft*
+- [Letter: Pandemic prevention is what WHO must focus on](5be3bb24-7ff3-44fc-8138-e6567509b778.md) · *ft*
 - [Tokyo could win ‘not China’ global hub status — but it must want it](e52ef882-50cc-472d-b55e-db461dc4fc8f.md) · *ft*
 - [Letter: Is this the best the CBI can come up with?](4221c67c-1e2c-4021-9f91-24d5bb782edd.md) · *ft*
 - [New weight-loss drug launched by NHS](c37d323a-dd06-484f-ac24-9208c130e21b.md) · *ft*
@@ -15,6 +16,7 @@
 - [How to sell your business . . . and retire](a83eeec7-2544-440c-a468-6609d8e2b47d.md) · *ft*
 - [How CNN’s CEO lost the confidence of staff and his ‘hands-on’ boss](e757a6d0-2e88-49c5-a19f-d8652bb5f0f9.md) · *ft*
 - [How golf’s warring factions finally swung a peace deal](bff52d93-c629-4114-9c61-6d20ac17f0f8.md) · *ft*
+- [How buying my first bespoke suit helped me through a life crisis](4f696030-f4f3-4856-91d8-d9f9ce726556.md) · *ft*
 - [David Lammy on Britain’s place in the world](bad1b50d-c399-4a2b-9e3e-dab4e8d699ff.md) · *ft*
 - [The housing supply problem: Part 3](142defa5-424c-47c6-8c97-ceeffed082de.md) · *ft*
 - [The US trade pledge to the Indo-Pacific is empty](42a87796-8228-445b-8ad5-63a5c35d5144.md) · *ft*
@@ -55,6 +57,7 @@
 - [Housebuilder Crest Nicholson warns about impact of inflation on sector](a960f583-621c-409e-bfc3-47719a46d33e.md) · *ft*
 - [Corralling Moscow’s foreign wealth](b433c29b-2882-4c9e-8ab4-680e86db1d72.md) · *ft*
 - [CRH shareholders approve listing switch from London to New York](90a9e46e-ce6d-4787-b933-adfc27b94792.md) · *ft*
+- [My quest to find the oldest bit of steak in Basque Country](643a196f-0f5f-4353-8cae-7a9eec11a166.md) · *ft*
 - [Brazil divided over oil drilling proposal off Amazon delta](800693a0-fc52-408e-83bd-0b8e63f38b3a.md) · *markets*
 - [‘Woke’ and other bogus political terms, decoded](557981cd-2a00-4c27-a63b-50904528e9a9.md) · *ft*
 - [Adobe chief warns competition watchdogs against stifling innovation](344e4fbb-c739-4084-9be9-930adcd7e0ea.md) · *technology*
@@ -73,7 +76,10 @@
 - [Mohamed Mansour: the tycoon behind the Tories’ biggest donation in decades](1ace56ca-e3af-4171-b601-4f68c7ef7c8c.md) · *ft*
 - [FCA investigates Odey Asset Management](f5a4ccf8-07d6-42d9-b6a3-1ac82231aec8.md) · *markets*
 - [A global satellite blackout is a real threat — can hackers help?](d5df1e81-f126-4a48-9a42-5b4aca842dcb.md) · *technology*
+- [European ombudsman: Qatargate exposed a weak ethical culture — this must change](5efbaf18-e0ef-41bc-acd6-fcce83909683.md) · *ft*
 - [Wizz Air expects return to profit after putting fuel hedging fiasco behind it](031b7dd5-93df-402b-8af7-c24030d0c343.md) · *ft*
+- [FirstGroup shares rally on buoyant bus and rail boost results](48e3127b-bb11-4488-8a85-b2e2707b2279.md) · *ft*
+- [Telegraph Media Group: trophy status could trump fundamental value](76ca8eb1-fb33-4bf9-9ee2-240e75281fcc.md) · *lex*
 - [FirstGroup: new controller drives improvement](d2bf411e-2fdb-4c69-bcf2-0cd7306b189a.md) · *lex*
 - [EU court overturns Barcelona’s limits on ride-hailing groups](5b16090e-f9ca-48ed-bb92-d37dd0cb4d24.md) · *technology*
 - [Ukraine sends western tanks into battle as counter-offensive gets under way](9b282d67-bb71-45ae-8fc0-d7870a5c9069.md) · *ft*

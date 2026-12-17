@@ -1,0 +1,53 @@
+# 2023-08-13
+
+49 articles · [August 2023](../README.md)
+
+- [China and Japan pass by on the stairs of inflation](217ca778-a02f-4225-94ef-9eb914eeca7f.md) · *ft*
+- [Hong Kong’s corporate lawyers test boundaries as Beijing’s influence grows](45b304bd-9b12-4fd4-8def-0b9813f08f46.md) · *ft*
+- [How to manage the climate-conscious worker](9d96cd10-b39d-4dd4-904d-2817fc8a43c1.md) · *ft*
+- [Meta’s Twitter rival Threads unravels](330d8771-7b0e-40e3-8574-b5b6921a4486.md) · *technology*
+- [Private equity groups bet on UK healthcare as NHS waiting lists grow](94184d66-517b-4893-8e06-df16efd135b3.md) · *markets*
+- [Zambia’s plan to dig its way out of debt with a copper revival](a578165b-2096-4117-b649-aeb2cdc715f3.md) · *markets*
+- [Pawnbroking demand hits ‘record levels’ in UK](d4062163-04cf-43d3-84ea-22b50db9765f.md) · *ft*
+- [Europe’s thriving businesses face mounting windfall tax hit](c16fdb5d-ec8a-44bd-a482-ff9c50719c3c.md) · *ft*
+- [ICE’s $12bn mortgage tech deal builds heft in US home loans](77b76ea8-7a79-49bf-b9a9-126042160673.md) · *markets* (technology)
+- [Eli Lilly achieves hard-won success with Alzheimer’s and obesity drugs](7381859b-d5c3-4349-887d-2f3f010aea55.md) · *ft*
+- [Victorian sewers not to blame for England’s pollution, research shows](e298ca8d-ab02-4e1a-bae1-452004905cc6.md) · *ft*
+- [Credit Suisse retail investors plan lawsuit challenging UBS takeover](ea095a8a-075c-4a55-b240-cdf30eef765d.md) · *ft*
+- [The perils of impenetrable gibberish](1de9429e-981a-433e-a054-67a870c15b06.md) · *ft*
+- [Multinationals turn to generative AI to manage supply chains](b7fafed2-9d00-49b0-a281-c1002b139865.md) · *technology*
+- [Korea battery materials maker onshores China supply chain to win US subsidies](336af055-ed42-45a4-8670-eeec29dced38.md) · *markets*
+- [Phones: dumb handsets outsmart high-tech alternatives](17ebfb78-5590-49d7-9b2c-ac33ab8d54a3.md) · *lex* (technology)
+- [Deloitte resigns from Adani Ports as auditor](5b0cafdb-52ec-404e-9efc-a9630acc9315.md) · *ft*
+- [Britain’s corporation tax system needs a long-term fix](03a0a7d5-b72d-4621-8467-862e99fee7e8.md) · *ft-view*
+- [Deadliest US wildfires in a century claim 93 lives in Hawaii](cf68fa51-a5d3-45a3-880e-6ddb25d6bfdb.md) · *ft*
+- [The impoverished choice of mayor facing Londoners](e1487634-70bb-4369-8404-0d68e8847900.md) · *ft*
+- [How far will UK inflation fall?](27cc8aa7-687b-444e-81e3-00c58e83a802.md) · *ft*
+- [What India needs is more cricket and less Bollywood](bb671712-c8e8-45cd-86dc-a5d4e675004b.md) · *ft*
+- [Ukraine’s civilian death toll mounts as Russia strikes Kherson](a6910b36-8122-4803-b7bc-40e477c5d5b0.md) · *ft*
+- [Saudi Arabia appoints first envoy to Palestinians](927187f1-ae36-482f-8591-a12e3c12c879.md) · *ft*
+- [No, there isn’t a ‘democratic deficit’ in the EU](7935e208-62b2-4b2e-8e0c-4f5e11aa430d.md) · *ft*
+- [Inflation in focus as UK and China data lands](7ffa1290-fb75-4e9f-8e85-1618c3cd5c1f.md) · *ft*
+- [UK universities and unions urged to negotiate as strikes hit students](e77bb2c8-8d9b-48f8-8573-5e47e7009118.md) · *ft*
+- [Hunter Biden’s lawyer says it is ‘not inevitable’ his case will go to trial](a001ce04-2213-4801-85d4-21576a50c2cd.md) · *ft*
+- [FirstFT: Argentina’s presidential election plunged into uncertainty](72011f00-0498-424d-8554-33d49aee702c.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](0240814b-9113-4f97-b648-e773ee692fea.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](154edfa1-34f1-4a12-aae8-bffa1dfc66d5.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](1ccf6391-467f-49ec-aa63-3bc71af8dc4e.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](2701a91a-df96-4534-b38b-92a39e2a2312.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](48530e62-c7cd-4f87-bb60-834f024097c9.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](4dd4a3b6-890d-492a-923f-13236eb894bb.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](5cfa81a7-1882-49c8-96eb-abc69a9f6b2c.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](6bd00cc4-6f2c-43ce-8a4a-7e1cd3fd7a58.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](7fb868e4-5c65-428c-9d8c-366f52aed967.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](94519574-b502-4f15-bba7-476a0486ef44.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](a3158cee-600b-4462-b156-a7ae97973ae8.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](b42ba97f-b16a-4778-b4ed-7318605d38da.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](ba60cafb-1172-41c2-8e16-9cc09eefaf52.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](cb9df04c-4bc0-47e2-8af9-eb1b3655f397.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](d205ce1b-8c80-4b50-90ec-5647fdcbfa9f.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](e4ab091f-e570-4a3c-972c-03210d184e2f.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](e9306ea4-e967-4fbf-b083-3fe94e4088e1.md) · *ft*
+- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](ffb1eff8-f97c-4c11-bd35-edf9880e0c2e.md) · *ft*
+- [FT Crossword: Number 17,494](3d2af1a0-d9dd-41de-bb58-df72b3af27db.md) · *ft*
+- [UK employers increasingly resort to bidding wars to retain staff, says survey](0acbbb04-b2a5-4c2c-bfbb-339baef124e1.md) · *ft*

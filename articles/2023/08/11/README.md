@@ -1,0 +1,77 @@
+# 2023-08-11
+
+73 articles · [August 2023](../README.md)
+
+- [China pushes to dominate trading in clean energy metals](dcec0b54-d198-42d5-877e-466e751d4287.md) · *markets*
+- [Storm clouds gather over Xi Jinping’s political beach retreat](521482b8-f0b5-471c-8d88-cd097153b89a.md) · *ft*
+- [Jenny Lewis walks us through her new album](f6bb8adf-64f4-477c-8318-232fc805331f.md) · *ft*
+- [French statistics office sinks myth of a cruise ship’s economic rescue](38af0d28-3fac-4820-8271-1ebc9de70f71.md) · *ft*
+- [Shadows at Noon — Joya Chatterji exposes the beating heart of south Asia](a1567043-0b7a-4d01-8de7-751f9ec865ba.md) · *ft*
+- [Camp! — a snappy guide to an all-conquering aesthetic](d33fa331-fdf2-4609-8267-2c16b0ecc5c2.md) · *ft*
+- [Race to refit Britain’s rented homes loses momentum](a7f3e6b3-6cf8-42a8-9ce1-b558ce44f940.md) · *ft*
+- [Postcard from Madrid: on August nights, it’s party time](97d667a8-df4a-4c36-b5e6-a52e722ce38d.md) · *ft*
+- [House museums #29: Sigmund Freud](e465d85d-ae17-4845-932f-2409afbbbf1e.md) · *ft*
+- [Ukrainian government bonds surge as Kyiv’s cash pile climbs](9af1bef9-18cc-4fb0-9c50-f1dd6b83f340.md) · *markets*
+- [‘This isn’t fun!’ — when holiday dreams turn to nightmares](22bcbabb-16b3-408d-a684-da9b48bbdb9b.md) · *martin-wolf*
+- [Police officers charged over death of man in France riots](d0623a00-99b3-44bd-b88b-6ce0b7593348.md) · *ft*
+- [UBS starts process of killing off Credit Suisse brand](c76c0dea-09e5-4117-9702-f2520282d6ca.md) · *ft*
+- [Loan fee fraud hits families as cost of living bites](fcd87842-548e-48a6-9e62-e9203987e5f9.md) · *ft*
+- [Chief of UK charities lender defends approach to falling bond valuations](7d7f463c-129e-4a39-97df-b5fd9b4d8291.md) · *ft*
+- [Is Britain really as poor as Mississippi?](e5c741a7-befa-4d49-a819-f1b0510a9802.md) · *ft*
+- [Military briefing: Ukraine forces probe Russian defences across Dnipro river](9c031276-0990-4586-9c60-5f538eb16e4f.md) · *ft*
+- [California clears way for driverless taxis in San Francisco](a8de16bd-ffd0-41a8-b4af-f9b69fb4e304.md) · *technology*
+- [US inflation is still on the right track](28e0964e-f2f8-448d-9c37-82b2fdbbc703.md) · *ft*
+- [FTAV’s further reading](c7940d32-51f6-4e07-b066-462fc6b45d08.md) · *alphaville*
+- [Jenny Lewis walks us through her new album](6c8f3557-224a-4fdf-acfb-592af9721918.md) · *ft*
+- [UK economy gathers pace in second quarter](60a26084-17ca-455e-bb0b-3206e721ece9.md) · *ft*
+- [The fast and furious battle to bag a Toyota Supra](fba7fb82-fcc5-4b5f-9af7-05fc253f87a6.md) · *ft*
+- [Four great camping adventures](17458617-cd8d-4f5e-8658-ff24efbbfe21.md) · *ft*
+- [Public Image Limited: End of World album review — conflicted yet strangely beautiful](8d86c1a9-c914-46e1-8736-d55f3d4b9f5e.md) · *ft*
+- [Jungle: Volcano album review — a solid summer soundtrack](97ac8fe8-8aee-481c-8644-142f676dcbad.md) · *ft*
+- [Poland’s ruling party attacks Donald Tusk as German ‘embed’](302984e9-a762-453c-8a97-8c0ad661810d.md) · *ft*
+- [Pimco flickers back to life](fd4e1eed-ddd1-4287-8717-d8766d29484b.md) · *alphaville* (markets)
+- [Fayne by Ann-Marie MacDonald — wonderfully Gothic](3929c922-4180-4c9b-bca3-d93d59be9933.md) · *ft*
+- [Trump case shows America needs some special verdict options](12254c1d-3bc6-42fd-834d-51edecb8d615.md) · *ft*
+- [The draw of alternative international schools](b6077200-ca54-46c1-8c3a-2e93195b28ca.md) · *ft*
+- [Soft commodities: orange juice squeezed by extreme weather](ee5ecb03-452f-4aa8-b756-36532d690250.md) · *markets*
+- [You can’t blow a bubble with bullshit](3e98295b-7263-48b7-9314-7c49fee1f700.md) · *alphaville*
+- [Billions, Season 7 — leaps of financial fantasy saved by a superb cast](a92fb957-360c-4703-a999-64ee1454fcfb.md) · *ft*
+- [Chelsea owners hope summer reset has put club back on track](4ff2735e-a860-4829-8055-1ce38c1ddf22.md) · *ft*
+- [Italy signs deal with KKR to take 20% stake in Telecom Italia’s landline grid](680cccea-219a-45be-be79-93528c133ec2.md) · *ft*
+- [PayPal’s crypto gamble](f8f56ef0-45e5-4737-8d40-e46b56344030.md) · *markets*
+- [FT Weekend Quiz solutions](a6e38534-ca03-42da-8b21-5ed8ebfa8767.md) · *ft*
+- [FT Weekend Quiz: Stephen Fry, Betfair and EastEnders](ee20309c-9e44-4243-9d1b-eedf237738b4.md) · *ft*
+- [FT Weekend Magazine Crossword Number 652](3208f383-5b58-44d7-bcdb-6a8181690670.md) · *ft*
+- [Global oil demand hits record and may rise further, says International Energy Agency](69f9c007-153a-4e73-97ba-e384cc70b8e5.md) · *markets*
+- [Asylum seekers evacuated from UK barge over legionnaires’ disease fears](dd8469d3-2119-4b11-94f8-431287d286fa.md) · *ft*
+- [UBS: cloudbusting Colm waives state aid as sop for Swiss bank absorption](2e584dfb-8bb1-4811-86f5-81b498c30dbf.md) · *lex*
+- [Why isn’t everyone talking about Niger?](fcbbd647-9f8d-4d04-af34-6390f012bb90.md) · *ft*
+- [Evening Standard takes Lebedev loans to keep afloat](5fb1ead2-ecc2-4c72-9b24-13f144c88d0a.md) · *ft*
+- [The flowers that are raining champions of Britain’s wet summer](26b6a212-a659-4480-a748-951b47e3f1ff.md) · *ft*
+- [President’s hostage misery brings home personal cost of Niger coup](adf05109-fded-4c50-8381-a17189462faa.md) · *ft*
+- [Investors brace for turbulence as Fed balance sheet shrinks by $1tn](62451148-cad1-4caa-bac6-7d78648889d6.md) · *markets*
+- [Brazil unveils $76bn public spending spree](25f409dd-13fe-4e9c-a189-384de0cdb09c.md) · *ft*
+- [UK asked to obtain assurances from UAE over right to protest at COP28](9e736585-f20d-482a-9cb3-3575741b4c6e.md) · *ft*
+- [Weight-loss drugs: will health systems and insurers pay for ‘skinny jabs’?](81ca6f61-b945-4975-95ff-23ad0a4d8faa.md) · *ft*
+- [Retail investors help lift Warren Buffett’s Berkshire Hathaway to new heights](e7ff9e85-7472-40d8-a62f-72cff843883f.md) · *markets* (equities)
+- [Directors’ Deals: Segro chair increases his stake](997808ab-8226-45b2-9262-5b2933f4c476.md) · *markets* (equities)
+- [Sarina Wiegman: a cool-headed coach with World Cup glory in her sights](dc1c861b-0220-46e3-8278-dac83d80df34.md) · *ft*
+- [Investors’ Chronicle: Hill & Smith, IWG, Glencore](587c9b8c-a77d-4f73-8d66-7473add24190.md) · *ft*
+- [‘Who the F is Jenny Lewis?’](12695d22-fc85-48df-848c-00ca4802f79f.md) · *ft*
+- [UK economy more resilient than expected](bf110aa4-5580-49b8-a9a8-ce570d3136f7.md) · *ft*
+- [St James’s Place fares badly in Spot the Dog funds league](8830c0aa-ea38-4f16-9292-855ab64a89e2.md) · *markets*
+- [Owner of UK holiday resorts Center Parcs races to seal sale](da416bd3-6aa1-47f4-80fb-33725d77074c.md) · *markets*
+- [Long-awaited auditor report slams governance at Lebanon central bank](ec36be3a-1db1-422b-a5ec-b64bb6e17f50.md) · *ft*
+- [DUP urges recall of UK parliament over Northern Ireland police data leak](fc6fbb6d-47e7-43e0-aefc-790fd82700ab.md) · *ft*
+- [Business travel recovery stalls as companies seek to cut costs and emissions](ea564d48-6dfd-4c7f-b28b-c2028bbc2fe8.md) · *ft*
+- [Credit default swaps are so back](e5f64cf4-7f63-4455-96bb-e7132e0e8a32.md) · *alphaville* (markets)
+- [Bonds are no longer the safe option](91f39150-9abe-4257-8d52-17520d35e534.md) · *markets*
+- [Letter: How feminists regard malfunctioning appliances](b3a236e5-5539-4c39-b3ad-1696d9e5dae9.md) · *ft*
+- [Letter: It’s de rigueur in French gardens where we live](ed6ec095-cba9-4451-975e-e46130691c8c.md) · *ft*
+- [Letter: A seriously misleading account of Israel’s founding](483ee693-5d42-4f40-8415-8a36809617d0.md) · *ft*
+- [Letter: Mary Queen of Scots’ code had been cracked before](b3704abb-7297-4fe9-8f75-d5a9d9b311ba.md) · *ft*
+- [Letter: So much more than an essay on Burgundy](84cf2f62-abab-4e89-850e-b9e34201cc25.md) · *ft*
+- [Letter: Learning the lessons of Versailles is the key to Europe’s security](e829a61a-1b28-4e02-b4ff-db5920ac449c.md) · *ft*
+- [BDO partners in line for windfall after $1.3bn debt deal with Apollo Global Management](78f60830-57a2-4671-b3dd-d3c3fed8c24f.md) · *markets*
+- [Top Fox lawyer and Lachlan Murdoch confidant Viet Dinh to resign](54329ae5-ca6f-4c4a-a5f4-74ea6cc044fe.md) · *ft*
+- [FT Crossword: Number 17,493](431d89fe-a3b2-44d7-b1b1-915bebb509a2.md) · *ft*

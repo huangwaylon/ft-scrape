@@ -1,6 +1,6 @@
 # 2023-06-29
 
-134 articles · [June 2023](../README.md)
+165 articles · [June 2023](../README.md)
 
 - [Thames Water faces financial collapse](07a5b801-9b99-436b-9f7b-5eb9a206275d.md) · *ft*
 - [Microsoft and Activision CEOs fight for their $75bn deal in court hearing](4cd369a0-49c5-4b7c-bd4a-05e547deb4b3.md) · *technology*
@@ -8,12 +8,16 @@
 - [Has the Wagner revolt fatally undermined Putin?](a53725c5-b5ff-4db7-8b11-8cd2b37b6e86.md) · *ft*
 - [UK braced for Nimby wars over clean energy infrastructure](757684e6-630c-4be4-9836-5d328849e80e.md) · *ft*
 - [Evelyn Hofer, Photographers’ Gallery review — elegant and incisive photos of cities and citizens](0da90e8f-a224-4f81-81a1-aa3f04e97a1d.md) · *ft*
+- [Advertising industry seeks refunds over YouTube skippable ads](93b4041c-9840-4257-8598-9103420011c0.md) · *technology*
 - [The Chinese carmakers planning to shake up the European market](fddc1c5b-7494-4f0c-94cd-0409d7e9df70.md) · *ft*
 - [Joyous 42nd Street rides a wave of dazzling hoofing](e8abf537-c006-462c-97b4-a24db483a239.md) · *ft*
 - [Meet the ‘fifth member’ of Depeche Mode](1882ae26-1f5c-477f-9653-8d49634a06cf.md) · *ft*
 - [How the US and Europe can beat China’s Belt and Road](2a0814cb-afdd-4c9a-8f5e-09f07ceb3d64.md) · *ft*
 - [EU should not ‘lower the bar’ to take in Ukraine, says Denmark](3374e390-29ea-4cf0-9a03-c168d1b5614a.md) · *ft*
 - [How will UBS strip back Credit Suisse’s investment bank?](0d37a6df-68cb-4541-9e9e-aa20c574fa85.md) · *ft*
+- [FTSE 100 falls flat as UK misses global stock rally](c49a03d9-8c8f-420d-b2e3-2de23ab579a0.md) · *markets* (equities)
+- [Shed no tears over the travails of London’s equity market](a1ca1966-2970-492a-84cb-63d4839b6128.md) · *ft*
+- [The Librarianist by Patrick deWitt — ageing playfully](f65d5344-40dd-4f16-a8fe-feade7ac3b36.md) · *ft*
 - [Venezuela’s opposition frontrunner warns of further turmoil](28d1ced0-81bf-40ca-be8b-2ca2a42c3a13.md) · *ft*
 - [Two North Korean defectors: a tale of secrets, lies and love](39caf1c0-de91-4859-ba7b-0c0488095182.md) · *ft*
 - [The irresistible comedic value of Trump](68892c3d-f839-425e-842d-6da860483998.md) · *ft*
@@ -27,6 +31,7 @@
 - [Bank of America nurses $100bn paper loss after big bet in bond market](df4f343c-5666-43a2-ba01-ef315bfb119a.md) · *markets*
 - [Colombian tycoon and Abu Dhabi’s Sheikh Tahnoon seek global reach for Nutresa](b8b5e2de-24ac-4a3c-b77f-3016ba193c9f.md) · *ft*
 - [Airlines may be reaching the limits of passenger tolerance for high fares](2352bd19-98ed-4cee-9611-125ecf61ed00.md) · *markets*
+- [Silver Lake’s quest for ‘big all-in bets’](c75d09ac-d8fe-4729-85fd-19a25004eef7.md) · *markets*
 - [Banks try to avoid ending up like SVB](050afa89-0538-4e00-b340-eb928930387d.md) · *markets*
 - [Has the Wagner revolt fatally undermined Putin?](64b9fbcb-ae72-450b-b83b-b09c09262fae.md) · *ft*
 - [FTAV’s further reading](8155ded6-a643-4b8a-b3b8-34e979c451c4.md) · *alphaville*
@@ -53,19 +58,25 @@
 - [Russia detains ‘General Armageddon’ in crackdown on pro-Wagner elites](e937199c-a5c1-45d9-85bc-85cf75a3528d.md) · *ft*
 - [German inflation surges more than expected to 6.8%](1ca945fd-dbc9-400f-a753-a1653c235e91.md) · *ft*
 - [Casino shares tumble on debt-to-equity conversion plan](79991675-7de3-4de3-8f63-d5dfdfa001f4.md) · *markets* (equities)
+- [Move over, DM and EM. Here come GI, BM, SCH, SBS, NRW and SC](c30a35ae-8016-496f-944d-68bbad762c64.md) · *alphaville*
 - [China’s military set-up is designed to foil any would-be Prigozhin](2ccbe7d4-f72b-420e-9886-c44b76b62882.md) · *ft*
+- [Hot property: five homes for sale on the Spanish Costa Brava](8eecd189-133f-4196-ac90-2d317ecce034.md) · *ft*
 - [UK regulator to crack down on electricity generators making ‘excessive profits’](fa17f1dd-892e-40a4-872c-c585b866a0c9.md) · *ft*
 - [Peru makes teachers comfortable about money before teaching the kids](445fa45a-7029-4e02-904a-c65756be1dfc.md) · *ft*
+- [The energy transition will be volatile](86d71297-3f34-48f3-8f3f-28b7e8be03c6.md) · *markets*
 - [Renault delays EV business listing as it raises profit guidance](cce37017-8b24-4e4d-8202-1887c6e8257e.md) · *ft*
 - [Indiana Jones and the Dial of Destiny raids the old IP with big-budget chutzpah — review](d66d4a0e-8daf-4c64-9ef8-55981054211c.md) · *ft*
 - [Cornelia Parker on art and the environment: ‘We have to act in every way we can’](d8860266-39bf-4d34-bbe5-c9e314878968.md) · *ft*
+- [Thames Water appoints Adrian Montague as chair](dd5ef3a4-3866-4b6c-abea-b4fe6f2e1f18.md) · *ft*
 - [La Syndicaliste film review — Isabelle Huppert turns activist in stark tale of injustice](08e957ce-8fcc-46cd-a287-26d8ed0d1f4b.md) · *ft*
+- [Hello, Bookstore film review — sugary portrait of one man and his bookshop](c8406ccf-a34c-4029-8af6-5086f1f7d352.md) · *ft*
 - [Z Generation — Russia’s brainwashed youth](1a38676a-8375-4e99-ad4f-0df7693d2609.md) · *ft*
 - [Mother and Son film review — Ivorian immigrant story of immense tenderness](39d5e983-fd73-4865-99e2-c0da0e1d84bf.md) · *ft*
 - [Hard-pressed UK households withdraw record amount from banks](51e3db61-6f4d-4f99-8aae-3652718b5fd3.md) · *ft*
 - [Israeli PM Benjamin Netanyahu’s coalition dismayed by judicial overhaul concession](d56cf4b2-baee-4fab-9203-6e9493270a86.md) · *ft*
 - [Ramzan Kadyrov’s ‘TikTok battalion’ seeks to replace Wagner in Ukraine](70ac6446-e166-4091-b30a-9182d6bae1be.md) · *ft*
 - [Prime time for the midlife crisis](1859658c-e743-4189-895f-051ce79fb3cd.md) · *ft*
+- [Yorkshire Water raises £500mn from shareholders to shore up finances](84f3b655-8650-41cb-a7b2-9ea825a6eef6.md) · *ft*
 - [Buyout funds/AI: robotic word nerds may make LPs better investors](ac07e1c8-7af0-4be8-a3c8-589b83cbad2f.md) · *markets* (lex, technology)
 - [Many Things Under a Rock — octopus legends and lore](7b565b43-bd0f-4c72-a65d-54d4ba80a923.md) · *ft*
 - [Splash, splash, water company crash?](7106d3b3-a1c7-482c-85a8-75862807b3a7.md) · *alphaville*
@@ -97,30 +108,49 @@
 - [Italian researchers die in hybrid car experiment](4314fd29-12d3-4168-945b-562ddbb60d83.md) · *ft*
 - [Audi chief ousted after German carmaker lags behind rivals](23fbfb63-a4d7-40fa-81cd-16390a0eddee.md) · *ft*
 - [Jefferies: chlorophyll thrills cost a lot of lettuce on Wall Street](36482933-de33-4c31-9f4d-cc642d4d44ed.md) · *lex*
+- [BofA: when plentiful deposits are not a nice problem to have](f21fa12e-686c-4d6a-9ffe-e923bc73f84b.md) · *markets* (lex)
 - [Three men charged with insider trading related to Trump media Spac](98408a49-9d58-40cc-be97-67ac5220a127.md) · *markets* (technology)
 - [Nigel Farage says he is being driven from UK by pro-Remain banks](7d20f7d7-bc89-4349-8a57-6916e8f4c75d.md) · *ft*
 - [Will empty offices hurt the US economy?](39d6ca7c-81c1-4cf5-882e-d6ffc10ec1d0.md) · *ft*
 - [ECB hawks take aggressive stance on rates after UK inflation wake-up call](92448a30-3740-4ebd-98a9-27757fb3ced0.md) · *ft*
 - [Will empty offices hurt the US economy?](5d440f82-6f23-4b14-958f-304a597e680f.md) · *ft*
 - [NHS aims to double training places for doctors and nurses](8803e035-9b51-40ff-8697-d84e1c487ad7.md) · *ft*
+- [FirstFT: Bankers’ fees plunge to near-decade low](89e4ce80-36d6-4998-9f34-42e0f8808722.md) · *gillian-tett*
 - [US special envoy for Iran on leave amid security clearance review](cd531293-da82-4050-8a3a-18a79eca58d4.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](017d651c-dd1d-4b47-acd3-4b78f3ff4fe4.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](02d0cc7b-e2b3-44b3-a3f8-310821314cba.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](06c38f02-d81e-40e2-a8df-9c97b975ec93.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](125c3b39-07d1-476a-9914-0abaae8c8db2.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](126f205a-825d-4fff-bd57-d96bab87eea5.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](21b2caef-ad82-41b1-abff-620dff94ffc9.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](245df0b4-cb12-48a3-8f85-392e6c7dc0a6.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](2bf8c526-b495-428d-93c9-82f39f95785f.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](30a86e1f-5f26-4e3e-895f-ab514f134ee9.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](38718486-8490-4c93-b044-6147490ce1d9.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](39d205f6-998b-4c48-b51d-d2bc7dc29f5c.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](3ae41d97-02ea-485d-86ac-49d6e7b8fc5a.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](408929ea-e6f9-4f2e-a53e-18bed8780498.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](447b9adf-2746-4bd7-a3fd-e3991279f0a3.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](54a87e10-1664-4840-ba3a-2f84feb70edc.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](5d70a05c-a0b7-4ac7-8a40-3ea38536d523.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](5fd41e6c-deb9-4fbe-8310-037081ce8f25.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](700b74c8-ef54-4e1c-abb1-2ffbcddd0a55.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](7e42ed5a-4839-4189-b6bf-485a28eb84ae.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](86acce7d-2f23-429e-9a90-72a0cb65e37e.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](871cf5e5-3d65-4140-a214-0c3aca8d1f0d.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](9d6cb67b-294d-458b-b8c5-f7b8fd8ac43c.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](aa9e4f14-83b0-4812-8a5c-c520e6e3dc41.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](b070cf9e-c83f-472c-869b-9c0dea8406c5.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](b34e1c34-8767-4feb-950f-907ddbe75627.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](b403482a-e2d0-4af4-9362-09b928c28214.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](bd413cc4-e187-4757-96be-83ac8922840c.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](c2659a20-73d4-4f51-97d3-1f3d15aa2f9a.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](c8eaae4d-ce5a-4f1f-b0ee-b0a3a242c723.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](cadc7099-cceb-4bfd-b38a-d936d2275d4e.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](ce4a9788-120a-4721-918d-125244bca4e3.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](cfec05ab-26f9-46cd-bdbf-868d266ef399.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](da5078a6-502d-416b-b9e1-d21df44317c3.md) · *ft*
+- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](ddd2388c-cb32-42a9-b74e-4973cf3cee5c.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](e1db02e9-f3f4-4d9a-8ede-bb1c7ba8b689.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](e8ad9d78-a8cd-49b9-b09e-58b983edc071.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](ecf1b607-6e7c-4277-a9f7-7e4e0e53fc1a.md) · *ft*
@@ -135,4 +165,5 @@
 - [Letter: IMF revelation provides opportunity to reimagine](3638ac43-f6a9-41ae-83c3-7b1c2a652f27.md) · *ft*
 - [Letter: Carbon tax can only work if proceeds are split fairly](ea9e99eb-084f-40ee-b667-a63274930c16.md) · *ft*
 - [Letter: Misuse of ‘shipper’ will cause a sea of uncertainty](f60b51cd-df0d-448f-b64f-6b52734ae425.md) · *ft*
+- [Waste reduction plans in England ‘do not exist’, watchdog warns](95e297ae-cfe5-40b8-8d9e-92308e2d8bf6.md) · *ft*
 - [Overhaul of courts in England and Wales beset by problems, say MPs](7aa3b0b4-b7b6-4fcf-85be-a1a22c62de58.md) · *ft*

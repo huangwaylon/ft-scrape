@@ -1,23 +1,58 @@
 # 2023-07-16
 
-19 articles · [July 2023](../README.md)
+54 articles · [July 2023](../README.md)
 
+- [Hong Kong’s leader casts a wide net in hunt for pro-democracy ‘street rats’](5808b46b-3200-41bd-b6ad-24dfdae65294.md) · *ft*
+- [LinkedIn’s Ryan Roslansky: ‘You can only learn how to be a CEO by being a CEO’](e0f37885-8c8b-495b-85f0-007ac0776010.md) · *technology*
+- [‘Catastrophic’ outlook for German construction adds to Olaf Scholz’s woes](a859ecc4-4d9a-4a5a-b0c0-3c4fb1390298.md) · *ft*
 - [UBS hands EY one of biggest audit deals in global banking](494b574c-9973-4861-a68e-2acb67df7599.md) · *ft*
 - [Lights, camera, industrial action: Hollywood’s biggest strike in 60 years](b6df46b0-4d62-4c18-b7f6-0c32f9a03809.md) · *ft*
+- [Adam Posen: ‘Russia and North Korea worked hard to be self-sufficient, it has not turned out well for them’](f3df35bf-87e3-4174-b385-54b6886f806a.md) · *ft*
 - [EU struggles to reboot neglected Latin America relations](24e2eb44-1757-49d3-af18-c75f00cf908c.md) · *ft*
+- [FTSE 100 companies cut back charity spending, research shows](42ceb3b5-e5b3-4194-8720-5f634e8ce9a8.md) · *ft*
+- [The battle over M&S Oxford Street and construction’s carbon footprint](881d861b-0760-4a1c-a014-8e2023b61e58.md) · *ft*
+- [Italy set for record temperatures as southern Europe bakes in heatwave](fa7c0541-7062-40b3-9650-4b147fbe67a6.md) · *ft*
 - [Lina Khan’s FTC should aim for evolution, not revolution](9f311f1d-d781-41a2-a389-760d9e7cd04d.md) · *ft-view* (technology)
+- [The EU should aim for its own Belt and Road](ea111ba0-9660-42a3-86ad-3134362c703a.md) · *ft*
 - [EU must boost funding in race for green transition, Paolo Gentiloni warns](67d905e2-7a68-4f96-8312-862ea71eb18a.md) · *ft*
+- [Singer and actor Jane Birkin dies at 76](b7387776-0fbb-41c0-9316-76d27bb67098.md) · *ft*
+- [Putting asylum seekers on barges is an idea that should be consigned to history](b3ccd726-fcb5-435a-9fe2-4c79c17f950c.md) · *ft*
+- [Moscow seizes Russian subsidiaries of Danone and Carlsberg’s Baltika](95530b86-dd98-4f26-b115-3f6e8cca6ce5.md) · *ft*
+- [Křetínský set to win battle for Casino after rivals drop out](040bac91-0653-4196-8938-116eaca2e583.md) · *ft*
+- [Alcaraz snatches Wimbledon crown from record-chasing Djokovic](924b8d13-e74c-46fa-b363-2ce4fa79a55a.md) · *ft*
+- [Tunisia agrees deal with EU to tackle Mediterranean migration routes](215ba9f7-ffb3-48d1-9cbd-7a9e96c0cffe.md) · *ft*
+- [Fundraising triggers fresh questions over DeSantis campaign](56f60d13-2549-4938-b220-d47db6dd5d8c.md) · *ft*
 - [FirstFT: China’s economy loses momentum](427ffc58-dc52-4f6d-a832-dd189fe0283e.md) · *ft*
+- [Rishi Sunak announces crackdown on ‘poor quality’ university courses](b287c857-a4e0-4cb1-ab62-eebf91bf20bd.md) · *ft*
+- [NHS consultants in England step up their plans for strikes](a2d435e6-72c3-4ba3-87a6-e0076cbb5340.md) · *ft*
 - [Tory pledge to build 40 new hospitals will fail, says report](c8c75537-b32d-4113-91c2-e9e2fa86ccd5.md) · *ft*
 - [Interest rate rises drive biggest postwar fall in UK household wealth](dc08f54b-7851-4447-a266-09b9e62af695.md) · *ft*
+- [Over 25% of European financial services board members hold 4 or more posts](365cf3ac-6230-45a8-87a6-39c8dff69364.md) · *ft*
 - [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](082fe8cd-9c64-43d9-b734-0f3569475248.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](176f630f-c751-4e5c-8003-38d134392fc4.md) · *ft*
 - [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](1ff22a1f-fa59-42a4-9c3e-38cda9b95b44.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](296197e4-7f84-4267-9a74-f80a1db51b49.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](31f2ddd8-e8c4-4744-8833-f1d877eba8e4.md) · *ft*
 - [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](3abe31fd-49dd-4848-8b0d-d0c58f4c6fbf.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](3b0849d1-cc3e-439b-89a1-a8a6ff53851b.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](47ec0318-3816-44e7-aaef-8ccbcfefee19.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](4efddb55-010e-4e91-92ad-61afd54abd68.md) · *ft*
 - [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](5bde1522-49fa-4398-a80a-d1da2d64601e.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](5d7dd35a-2560-45ac-94c1-0ca8614c7841.md) · *ft*
 - [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](6b7206b8-d2fa-4add-bbf0-0d3243b4f72c.md) · *ft*
 - [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](739f764e-a289-4f4d-8fc8-25cac74b903a.md) · *ft*
 - [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](7b10b5d2-bcfc-4b0c-89e4-d2461349f6a6.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](96b3f876-3897-483f-9d52-9d76e961b4fa.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](a08d53da-6fd2-4b9c-8f03-3f4fb5e85b34.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](ac499208-c86c-45e1-8f04-807698dc6a92.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](b5a5fcb7-aea6-47e7-8704-c1a6e7f701a8.md) · *ft*
 - [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](bd4c61e0-a686-4dcd-aa7b-53f46dd7cfec.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](c6416f4e-d477-4446-b2e9-a307dbc24f9a.md) · *ft*
 - [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](c762f033-13cd-46d8-ac5d-d5b59791b99d.md) · *ft*
 - [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](d2bd5d2b-6e59-496c-995b-7920ebc9c0a2.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](d47f5676-2c9c-4cca-9c4c-88c79fe06e61.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](df911352-a71c-4c45-9a24-ddd15dcb9d1b.md) · *ft*
 - [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](e921fdeb-0317-413e-8ecc-070de181984f.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](ea84735d-acc7-4fcd-b61d-bd6abae2f347.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](f084474f-d117-4685-87cf-75122a4ee3a3.md) · *ft*
+- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](f3f8fb74-9299-4ac3-8716-5b131566db6a.md) · *ft*

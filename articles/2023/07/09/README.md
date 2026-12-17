@@ -1,9 +1,13 @@
 # 2023-07-09
 
-52 articles · [July 2023](../README.md)
+64 articles · [July 2023](../README.md)
 
+- [South Korean motor lubricant exports to Russia surge after oil majors retreat](50558284-7a62-40ed-8332-4c74454313a8.md) · *markets*
 - [Byju’s taught a lesson by investors unhappy with online learning group](aa65d352-287b-4ac3-b7f7-833ecf7ecb0e.md) · *technology*
 - [Iranians turn to small acts of defiance to keep protest flame burning](781ba88a-10a7-4fc5-875e-1c710041a851.md) · *ft*
+- [Is the eurozone’s jobs market as strong as rate-setters think?](a03df4ea-43a3-4512-9d50-4abfcb769afa.md) · *ft*
+- [New York City pension boss shuns stocks as interest rates rise](92c60639-ceed-42a4-96af-749b3940a9d1.md) · *markets* (equities)
+- [The march of the mash-up enters increasingly bizarre territory](11dee7f4-f01f-4665-85dc-0cdceedfe8a0.md) · *ft*
 - [Deep-sea mining tussle pits France and Germany against China](545da351-bd86-4145-9269-44857b89650e.md) · *ft*
 - [Revolut’s US payment flaws allowed thieves to steal $20mn](0025347f-6e0c-4dbd-9762-e4eec0431050.md) · *markets* (technology)
 - [The pension deal bonanza remaking the UK’s retirement sector](a70953c6-85a6-4175-8fb2-4cdd726d48cb.md) · *markets*
@@ -16,9 +20,12 @@
 - [Aluminium companies complain about EU carbon border tax loophole](8c048807-bd2a-4ec9-97e3-e1acc7fe4553.md) · *markets*
 - [Germany’s chemical groups look outside Europe to build new plants](06acbc5f-7a57-48b5-b486-1fd63dd306fd.md) · *ft*
 - [Planned power reforms set to redraw map for British electricity bills](32c41861-6a99-4757-ad2a-e89f94b8dde3.md) · *ft*
+- [Grass roots: a slice of history at the Wimbledon Lawn Tennis Museum](752b015c-4d98-4f19-b8ef-e5e82bfcda83.md) · *ft*
 - [Five Nordic summer getaways](232727a4-0eb3-44a0-addc-995e3a92df60.md) · *ft*
+- [Most white Americans do not think their ethnicity affects their success](293de8ad-6470-4800-9fd5-30c4cd343a84.md) · *ft*
 - [US controls on investment will not harm China, Yellen tells Beijing](29fc010c-13db-4489-8101-259fc69955c9.md) · *ft*
 - [Marriage: wedding industry jilted by couples who say ‘I don’t’](64b2c375-9eda-443e-a26d-189c4b5d9793.md) · *lex*
+- [Buyout group Francisco Partners to acquire Macrobond for almost €700mn](6283eb05-f081-4103-a86b-bca862574af3.md) · *markets*
 - [Vietnam’s economic moment has arrived](fa1db5ce-8f65-4b28-ab6d-b78730f98195.md) · *ft-view*
 - [Will US inflation fall further?](550daa57-a7be-46ca-8fa7-a93a55239833.md) · *markets*
 - [Labour’s plan will not transform Britain’s poor economic prospects](51868f10-523a-4992-8491-4c513f08a359.md) · *martin-wolf*
@@ -26,6 +33,7 @@
 - [Rachel Reeves wants more women in top economic roles](2e1c5636-a626-4c13-a524-fbadd7f6f46c.md) · *ft*
 - [Stick or twist? Conservative Supreme Court justices have a choice](399d8b83-1c95-4ede-80f9-fbc656ff26fc.md) · *ft*
 - [Russia accuses Ukraine and Turkey of flouting prisoner exchange deal](51d51067-08df-4f5c-ae79-294302670282.md) · *ft*
+- [Jeremy Hunt says online bank Monzo rejected his account application](91f4e6fb-1ddd-4dd4-a0b9-1fa8b988658a.md) · *ft*
 - [BT begins planning for Philip Jansen’s exit](77f5a1a4-6bfe-4b5f-b075-32b37ad4aab2.md) · *ft*
 - [Governments are waking up to biosecurity risks — but we must act fast](01d411ec-41be-4192-b6b5-550684c91849.md) · *technology*
 - [US and Germany resist pressure to advance Ukraine’s Nato bid](277fa5db-4113-4d5b-a5b6-f8f9adf90cdf.md) · *ft*
@@ -43,12 +51,16 @@
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](6d7792c3-df7e-4943-982c-a1a07ac08025.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](6db8e62e-b895-4a35-ada5-fd0e8833576b.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](712e3fea-46e7-411e-9403-d1cfe60c0f65.md) · *ft*
+- [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](7e15f252-5cf5-4ca1-8b81-b5e6ed45ca0a.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](84dcc3af-36e0-4167-8efb-5701c134b195.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](94709e32-da87-43b3-9300-cdb035e2136b.md) · *ft*
+- [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](a7389f54-c179-4390-84b1-92993c0da8be.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](b3716b70-a6c5-4e8c-9309-1394e760e85b.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](b547fb37-c421-419a-825e-069f01cc9a12.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](b75eb65f-1647-4fbd-80c4-054cff3c05f2.md) · *ft*
+- [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](c6389da7-74a0-435e-a2b5-e5744f4a65ca.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](cd397d51-d17b-44f4-9ca9-3d68de9a2dce.md) · *ft*
+- [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](dd71073c-ca23-4d9d-9e42-2f8a62843e07.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](dff399b5-cfd4-4c98-81a4-53a12bf7d8ce.md) · *ft*
 - [Live news updates from July 10: Erdoğan to support Sweden’s Nato bid, Chinese PPI slumps](f29fbbf2-5c94-41b1-a0bf-784850d89e85.md) · *ft*
 - [FT Crossword: Number 17,464](166dc5b3-0e78-400a-8787-f1484b5c2114.md) · *ft*

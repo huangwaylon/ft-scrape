@@ -1,6 +1,6 @@
 # 2023-07-02
 
-61 articles · [July 2023](../README.md)
+68 articles · [July 2023](../README.md)
 
 - [Musk ignites backlash with move to limit number of Twitter posts users can view](1789b1bd-ff60-4608-a62b-890c1c8409d5.md) · *technology*
 - [‘We like Ikea, but it’s not working for us’: how Jesper Brodin dealt with unhappy customers](72b409ee-cec3-45d6-9e2e-453d72d11987.md) · *ft*
@@ -8,18 +8,23 @@
 - [Brazilian brokerage XP looks to life after the lockdown bull market](a15d87ab-eaf5-43bf-87a1-6897ae31d396.md) · *markets*
 - [Move over millennials, perennials are on the march](80d00eb3-973b-44a8-acce-b4f7f98cf32a.md) · *ft*
 - [Here’s a tale of economic ‘resilience’ — but it’s not the one you think](b7ad1107-07c2-4b40-b26d-35509938d2bd.md) · *ft*
+- [Jeff Blau rejects ‘office is dead’ claims by betting billions on new towers](96b069a9-a11d-44d1-b39c-6409574809ef.md) · *ft*
 - [Ireland and Luxembourg step up calls for tougher shadow banking rules](2d4386f6-a857-4ee0-90dd-b1e878f53352.md) · *markets*
 - [Five Italian hotspots to book now](bddc2a21-5fea-4944-a8af-9d1513d6261d.md) · *ft*
 - [Lessons from the Thames Water debacle](8282fb5c-fd4f-45f6-bd14-126e7154a1f5.md) · *ft*
+- [Greenhill boss set for $78mn payout in sale to Mizuho](6de142a4-2e4c-4c15-a0b2-32546877434f.md) · *ft*
 - [Latest criminal case against Istanbul mayor is ‘baseless’, lawyer says](79db6f41-1a27-498c-8f62-ab4a46b25e47.md) · *ft*
 - [Belarus: an ever growing dependency on Russia](6364a92e-0939-4cbe-9a4b-f7e05d80e2c2.md) · *ft*
 - [US private equity faces extra scrutiny under new merger review rules](8ebb0ade-0672-4196-878b-960aa6195b24.md) · *markets*
+- [Bond fund giant Pimco prepares for ‘harder landing’ for global economy](c407fdb0-12cc-41cc-a732-554393011f40.md) · *markets*
 - [Poppy production almost disappears from Afghanistan’s Helmand province](6d0c5f28-effb-4ef4-9b5c-0cbd353ea474.md) · *ft*
 - [US incomes: American way of thrive triggers sticker shock](3f941f18-8e40-42b3-821d-359f3ef1c1d2.md) · *lex*
 - [China urges developing countries to oppose ‘unrealistic’ shipping levy](f36fc4ac-9e5f-4750-9982-263595a523f7.md) · *ft*
 - [Emmanuel Macron meets ministers to thrash out response to unrest](bf6dcd20-6e41-4f33-aa33-7c4ab8a7419f.md) · *ft*
 - [Is the US labour market cooling?](1dedff72-992f-4f05-9e5b-6a609f136972.md) · *markets*
+- [The EU must realise that economic security begins at home](e6acb82f-290b-4e29-8916-6c67333934c0.md) · *ft*
 - [Spanish election favourite Alberto Núñez Feijóo vows to overhaul windfall tax](eec6af15-69a9-4738-a158-16fa56ece697.md) · *ft*
+- [US universities must find new ways to promote inclusion](aa906eef-84b6-4c2f-a913-d41a2c054b59.md) · *ft-view*
 - [Call for UK to use co-investment with pension funds to drive backing for riskier assets](c8f605ac-0c3c-4df0-821e-cafa244babc3.md) · *markets*
 - [Barclays seeks to end relationship as Odey Asset Management’s corporate bank](40ccd7d8-72db-4a67-9890-d82f6cbba4e9.md) · *markets*
 - [UK’s mortgage relief measures risk a financial shortfall in later life](6ca570fc-0a7f-44dd-99e0-829f345e263a.md) · *ft*
@@ -46,6 +51,7 @@
 - [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](80b25219-e0ea-46c2-83b7-94f195d86e2f.md) · *ft*
 - [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](9b2db5b9-36f8-4a21-92f0-aa89f4624e23.md) · *ft*
 - [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](9d229703-9ff3-467f-8deb-21b9524617af.md) · *ft*
+- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](9ef682b6-9131-436c-8139-dd3f13d6e048.md) · *ft*
 - [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](9fce2d99-a20b-4edc-a202-eccf90b70884.md) · *ft*
 - [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](aba29438-ce30-483e-8ec6-c982c40b3122.md) · *ft*
 - [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](b367a35b-fdb5-4c61-bb41-003957eccfc6.md) · *ft*
@@ -56,6 +62,7 @@
 - [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](e4f4fdc2-df1c-4803-84d3-9aedd642efe8.md) · *ft*
 - [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](f3ace9b8-eae9-4348-bd6e-faec618d5ef4.md) · *ft*
 - [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](fe64b646-053c-4bb0-bd8f-8ac9156fed92.md) · *ft*
+- [FT Crossword: Number 17,458](d1b74d6a-6e63-4eb0-98a0-e122f14ec5cc.md) · *ft*
 - [Japan’s food producers aim to cultivate a taste for fake fish](63397cbb-7943-46cd-a66d-590fb186e4e0.md) · *ft*
 - [Japan Inc must do more to reduce greenwashing risks](9c02baa2-447d-4742-beb9-8c83bc3ecc88.md) · *markets*
 - [Companies tap Niigata prefecture’s traditional sustainability](eff320bf-0d26-43d6-8a81-65282e4935ce.md) · *ft*

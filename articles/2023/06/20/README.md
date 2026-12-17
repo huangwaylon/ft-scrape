@@ -1,6 +1,6 @@
 # 2023-06-20
 
-130 articles · [June 2023](../README.md)
+141 articles · [June 2023](../README.md)
 
 - [China’s ‘trinket town’ at heart of push for renminbi trade](8a884315-9340-4633-ad0c-fa27141c2570.md) · *markets*
 - [Will a Bank of England rate rise be enough to calm UK markets?](e82b72f5-7540-4733-8875-146d778b7adb.md) · *ft*
@@ -10,6 +10,7 @@
 - [Pharrell Williams on his Louis Vuitton debut: ‘This is not a gig. This is a dream’](133eff27-ad33-4a5e-8b0b-002c25a4e734.md) · *ft*
 - [A summer beauty special](fbf54ed1-9bdc-429a-bac7-104a1e7b3a59.md) · *ft*
 - [US and China meet in an attempt to ease tensions](b6fe533b-cc7f-421a-ad0e-965662f30f5c.md) · *ft*
+- [Brussels urges EU member states to toughen measures against China](39244495-bc34-461b-a0c8-9896832d50cd.md) · *ft*
 - [Can Iran’s march to nuclear statehood be halted?](63e3c340-0876-4146-abe5-be8599b4553c.md) · *ft*
 - [Qatar strikes second big LNG supply deal with China](4a647749-c88e-4819-9d06-f4cb30579be5.md) · *markets*
 - [Active management is no ‘sham’](d953e35a-8a59-448c-90a9-6a5b9b9eaa1c.md) · *markets* (equities)
@@ -32,6 +33,7 @@
 - [China cuts benchmark lending rates as policy easing picks up](bd5ed59e-11f0-409f-ae51-c97c1f5eacbe.md) · *ft*
 - [Why the EU’s economic security strategy pulls its punches](0ae53b07-a51a-4ba6-9a74-ce0d72ec5995.md) · *ft*
 - [RIP bear market?](e9d828b2-f749-4d08-bb41-b4536e1d4635.md) · *unhedged* (markets, equities)
+- [FTAV’s further reading](16ee55f2-a54a-4793-a5b8-0beb9d1bed6c.md) · *alphaville*
 - [Alibaba replaces longtime chief Daniel Zhang in management shake-up](a3832a26-2750-4026-b048-7c0ba757cd15.md) · *technology*
 - [US stocks close lower on worries over further interest rate rises](33238ea5-c14b-49aa-931a-1431aec3db12.md) · *markets* (equities)
 - [Labour’s risky pledge on UK planning reform has some Tories calling folly](e47ca374-0f0f-41dd-a267-3d79d93eb464.md) · *ft*
@@ -53,9 +55,13 @@
 - [Fall in gas prices widens LNG market](4d026c25-029c-4b93-92ea-53fee8c75fb2.md) · *markets*
 - [Missing Titanic tourist submersible has about 40 hours of oxygen left](aa2fa7b9-936f-4a10-b811-ff128331b1c8.md) · *ft*
 - [Lagos makes a haunting, brutal subject in MoMA’s photography show](b899578f-5c98-44f4-ada0-8b613846cfda.md) · *ft*
+- [France probes alleged corruption in Paris Olympics contracts](2fe815d9-c161-4703-bcfe-9c0bce949fb5.md) · *ft*
 - [Stop trying to rationalise western populism](790038fb-5e80-4fc0-a264-f4ef88c046a7.md) · *ft*
+- [Revolution Beauty threatens to sue co-founder and former chief](09e2b4fa-4feb-425f-b4c6-e14bc6441ec4.md) · *ft*
 - [Russian drone strikes target Kyiv and western city of Lviv](bd0a01db-4359-4400-8cb3-f479659cfbe0.md) · *ft*
 - [Cruelty does not bring order when it comes to refugee policy](35326258-3506-461c-b8a5-207594f6ed16.md) · *ft*
+- [Desperately seeking soft landing](76ff8941-939d-4ecc-bc65-12a9d9b02f1d.md) · *alphaville*
+- [EU states resist Brussels over €66bn budget top-up](6ceb4632-93da-4fad-948e-b4ea83a90754.md) · *ft*
 - [How the bond market is driving up UK mortgage rates](a11ca42c-aa69-470a-9351-a2db3542f57a.md) · *markets*
 - [Best summer books of 2023: Classical music](75cb45b3-d7e9-4052-b08d-cda53be2278f.md) · *ft*
 - [Lookers/AAG: North American buyer to inject some oomph into UK car market](423efed3-fa13-4de6-aaaf-bf3c42e9f770.md) · *lex*
@@ -67,6 +73,7 @@
 - [Peter Gabriel, O2 Arena review — prog-rock grandee is a thoughtful showman](888582e4-8ec9-47dd-b162-13be10e9b997.md) · *ft*
 - [Osborne insists austerity prepared UK well for pandemic](05808970-09a0-4f86-af23-4f05db627742.md) · *ft*
 - [Telecom Italia: Italian saga series finale at risk from cornered Vivendi](9b0bca75-255d-4a92-a50f-4e36a7d10b91.md) · *lex*
+- [The green transition won’t happen without financing for developing countries](770aadbb-1583-40ae-b072-9ef44c27cc15.md) · *martin-wolf*
 - [Hot property: five homes for sale on the coast](609c02d5-4902-4e44-9dd8-97e613aed3cb.md) · *ft*
 - [‘Qatargate’ judge steps aside after conflict of interest allegations](a5a7e309-a68e-4cba-8095-3e3724032e6e.md) · *ft*
 - [Brussels says no new money available for EU nature reforms](a324c572-956c-45ee-9919-f89a987a8283.md) · *ft*
@@ -99,12 +106,15 @@
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](2c0b4f9b-1a4f-439e-97c1-cba8e9bfd1d4.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](35a934b9-eb40-4126-9f49-229a41641cdf.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](4867ffa3-135a-45bf-87f5-fe5a108e45fe.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](520baae9-d24c-4757-a008-3012d776c018.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](54f95da7-ff99-4b7b-b44d-cb98a2a532e1.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](578a5cfc-0fc6-48c0-b591-d109ade72576.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](5d158c87-1e28-40ba-aedd-ed3dd417f039.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](6b32057b-f8e9-4f0e-a7a2-56985faea8d9.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](7de38dae-90a2-406e-afd4-f6c33e32507a.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](88f39ae7-e25c-4362-a88c-ce1317f65664.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](909e01bf-32e4-4501-bb14-56af19e8b517.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](9c4ba4b9-de7f-45ee-b070-1a1fff87cb9f.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](a15abc40-2d2a-44df-8ced-a1a33e261015.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](b11a8f48-33be-4bee-828b-8f1d1f21bbf8.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](b4777911-3cc9-476c-b204-b67184732b5d.md) · *ft*
@@ -122,6 +132,7 @@
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](e654b68d-06aa-4ca7-ae05-a1c74167f8c8.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](ed2411e8-c9ae-4342-9af3-ab49dd68ad59.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](f298a785-9b7f-4efe-b005-bcd9c1f323c1.md) · *ft*
+- [Letter: How to sustain American hegemony in Eurasia](39c4409d-648f-4ace-813a-12c862514f5c.md) · *martin-wolf*
 - [Letter: It’s a ‘green light’ from Brussels on antitrust rules](188df01c-d28c-4d3b-ab56-f130f5de1cae.md) · *ft*
 - [Letter: Recalling chancellors and attempts at witty analogy](f3f6557f-3350-4803-bafc-43aa932acdf7.md) · *ft*
 - [Letter: Talk of a Cern for AI is just rhetoric — don’t be fooled](d964a9a0-b1d3-401e-9331-e88594489738.md) · *ft*

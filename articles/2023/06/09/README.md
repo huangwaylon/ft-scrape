@@ -1,8 +1,9 @@
 # 2023-06-09
 
-151 articles · [June 2023](../README.md)
+156 articles · [June 2023](../README.md)
 
 - [Letter: Attacking dams is banned under Geneva Conventions](dc7864c0-87ef-4e98-a31a-5aa617ede089.md) · *ft*
+- [Letter: Here’s a technology that can end EV charging woes](5e542b64-f2e0-4b41-9d15-47c7af33c33d.md) · *ft*
 - [Letter: A brilliant Banx cartoon!](22bbc63c-1728-43b7-b12c-8c94edf431cf.md) · *ft*
 - [China-linked businesses and investors seek comeback in India](9613b27a-29f2-457d-8082-bcd086212673.md) · *technology*
 - [Letter: Why the rich are noisier](48389b0e-c8ef-4c96-a6fc-109513d98bc3.md) · *ft*
@@ -11,11 +12,13 @@
 - [Donald Trump faces bigger test of political strength in second indictment](cfa97407-cd04-4de9-add6-f3661d620ccf.md) · *ft*
 - [Letter: Female trailblazer recalls life as an LSE stockjobber](c9b68ef5-6532-4691-9de1-8a38f69af758.md) · *ft*
 - [Letter: Nigeria’s election feels like déjà vu all over again](8dce54af-228d-468a-a6d3-0d7f1dbceff0.md) · *ft*
+- [The UK companies acting like the police](846f1f86-e9db-46d3-b73d-6aa4b3b9e453.md) · *ft*
 - [Research advises caution over fund managers who switch firms](8c160353-3859-46cd-9b3d-f510604c9059.md) · *markets*
 - [Collector Irene Panagopoulos: ‘I feel a connection to the whole Mediterranean world’](b474d5a3-2287-4c28-9807-0f6af70391d9.md) · *ft*
 - [Hélène Leloup, pioneering dealer in African art, is selling prize pieces](c054717b-4a09-4692-96dc-0407cfac82ee.md) · *ft*
 - [Canadian wildfire smoke jars New York with ‘movie of the future’](612be3ba-5b32-402b-8d12-e5fb2a835492.md) · *ft*
 - [Beethoven’s Assassins by Andrew Crumey — everything goes](fe44bfc9-c7b5-423e-b00e-2bfec8b99157.md) · *ft*
+- [Spending a penny? It’s a question of convenience](8615f352-ec8f-4ce3-bab6-aa43c16bc1bd.md) · *ft*
 - [Do political insiders have the power to thrill?](90a99a08-ac47-4e8c-97ff-9fef2d9e2528.md) · *ft*
 - [Europe’s art market faces chill wind blowing in from the US](92e91a5d-53d6-40e1-a5f4-6facdb12ffed.md) · *ft*
 - [Artist Sin Wai Kin: ‘Drag gave me the tools to separate what I wanted and what other people wanted’](c051f1ad-511e-4bc8-a274-d1caa0c59289.md) · *ft*
@@ -30,6 +33,7 @@
 - [Basel’s Schaulager celebrates 20 years of breaking the art-world mould](f7adad26-77b3-4e9e-bd65-39afbf398c7b.md) · *ft*
 - [Nvidia’s AI software tricked into leaking data](5aceb7a6-9d5a-4f1f-af3d-1ef0129b0934.md) · *technology*
 - [The Pirelli boss taking on China’s Communist party](c4e0b1a3-e313-4f16-8979-e7fa5c56a30b.md) · *ft*
+- [Germany warns of stalemate on EU fiscal rules reform](80292dc0-e538-48ef-a282-2c16686533b7.md) · *ft*
 - [Leveraged and inverse ETFs are ‘like walking into a casino’](134d8d65-6c2d-4021-a22f-c87d57d5b018.md) · *markets* (equities)
 - [What an amusement park can teach us about central banks](b52a4aac-2e1f-46ce-a8ea-0441e1cfb9a5.md) · *ft*
 - [Letter: The reforms the World Bank needs to make it more effective](a9c0f525-7d43-447d-8c9d-768cee65aa90.md) · *ft*
@@ -111,6 +115,7 @@
 - [Windfall tax: tinkering will not pour oil on troubled North Sea waters](efddd0dc-a328-477d-acbf-3576837f50c0.md) · *markets* (lex)
 - [Will generative AI boost productivity?](3b145574-760f-49fd-b42c-a2c4ae22101c.md) · *ft-view* (technology)
 - [UK musicians’ union clashes with record labels over 40% pay rise](0e5324a3-928f-4b27-aa57-f840dd31b7c6.md) · *ft*
+- [Rishi Sunak and the 'real good' special relationship](50e0b2f5-7613-4caa-a805-e026d687f518.md) · *ft*
 - [Investors’ Chronicle: Oxford Metrics, N Brown, Celadon Pharmaceuticals](65488817-5661-4d38-a8a2-a0ddace9fb30.md) · *ft*
 - [Directors’ Deals: Aston Martin shares head east](205d3e54-214b-4e44-8bfc-5fec1b133860.md) · *markets*
 - [An ageing society can’t turn its back on social care any longer](7e9c1d48-1e6b-4b90-9b5e-3421da97d8ff.md) · *ft*

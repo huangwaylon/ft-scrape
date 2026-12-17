@@ -1,14 +1,16 @@
 # 2023-06-26
 
-131 articles · [June 2023](../README.md)
+150 articles · [June 2023](../README.md)
 
 - [Letter: Civil war in the Tory party? Now there’s an idea](58475727-9380-4905-9102-5a46f6a26117.md) · *ft*
 - [Letter: This is not to dismiss ESG’s importance, but . . .](54f2d160-8339-4aec-9565-4528b1a611c1.md) · *ft*
 - [Letter: Hybrids: a distraction on road to full electrification](c2e02aca-c361-45eb-a501-1a3cbe6e273d.md) · *ft*
 - [Letter: Planetary stress will be mainstream economics](28594620-9938-435d-8079-811690ec0177.md) · *ft*
+- [Letter: Three more considerations in the big state debate](dd9afabf-e64d-49e8-bc4c-cebbaa06eb53.md) · *ft*
 - [Letter: House of Lords report on BoE looks prescient now](c028fa18-a61c-4707-b9f4-a2069004761f.md) · *ft*
 - [Letter: Please don’t tax those doing closed loop recycling](05b7932e-cfb4-4c24-971a-e91f72d441c9.md) · *ft*
 - [Saudi Arabia sends top delegation to China’s ‘Summer Davos’](9392ce6c-e96f-4456-8232-5cc2bc0d7cff.md) · *ft*
+- [China’s biggest IPO in years poses $9bn question for western banks](d9eea5f1-688d-4d10-9080-c8ebb9845a2f.md) · *markets*
 - [Global stocks weaken and crude gains after revolt in Russia](b184ce59-7753-495e-8b7c-dbc8b0f53cde.md) · *markets* (equities)
 - [Shortage of HGV mechanics threatens UK supply chains, warns sector](a4e70530-4d6f-48cd-ab80-70f2915e2246.md) · *ft*
 - [Letter: Titan sub disaster coverage struck me as excessive](f3cc9c9f-3a9b-4969-9efa-823d7e17d5c9.md) · *ft*
@@ -21,6 +23,7 @@
 - [Scientists and industry leaders warn UK and EU over Horizon delays](e6c41217-71b1-4936-bdf9-619b26dce02d.md) · *ft*
 - [Genre round-up — the best new debut fiction](6bab9008-137a-4208-9324-e33d1811b26c.md) · *ft*
 - [The foods we hate](8900108d-be70-4a4f-bc12-97b4288faeab.md) · *ft*
+- [Ardian raises $20bn to buy stakes in buyout funds](f7c7abbc-9a26-4df8-a4f3-c86e63b09564.md) · *markets*
 - [Germany pushes back against EU plan to raid frozen Russian assets](1d54ceae-c41e-41e8-b7f0-790fd148880f.md) · *ft*
 - [The EU needs to move faster on valuing nature](5ec8a56b-4362-4368-890c-69c6f6910571.md) · *markets*
 - [Investors still need to adjust to a world of higher interest rates](d3311abc-c8aa-4d3d-a78a-d332180ccde4.md) · *ft*
@@ -35,6 +38,8 @@
 - [The celebrity podcast reaches its nadir with The Anna Delvey show — review](31deca47-4c52-427b-b457-5e46a239f052.md) · *ft*
 - [FTAV’s further reading](41438a6a-fc2c-4ef0-8324-b09dacdb63c1.md) · *alphaville*
 - [Investors grapple with rising rates](53cc7e16-162b-42d3-9606-05f87920ec6b.md) · *markets*
+- [Why the Prigozhin insurrection has left Europe desperate for answers](ed78bb49-beb5-44fa-8083-ace038d91377.md) · *ft*
+- [Japan jitters](78d4804d-1470-4376-972e-624ff122991c.md) · *unhedged* (markets, equities)
 - [Ryan Reynolds and RedBird Capital to invest in Alpine F1 team](d975140a-4629-42d9-b2bb-3ffafaa75579.md) · *ft*
 - [Japan steps into chip supply chain with $6.4bn JSR deal](f3451ba6-deea-4d13-a611-c59eef0315a9.md) · *technology*
 - [Wagner Group leader Yevgeny Prigozhin still faces charges, says Russian state media](38ffbf18-9640-4694-9ebd-08f1bdb04de1.md) · *ft*
@@ -43,12 +48,14 @@
 - [Renminbi drops to seven-month low against dollar over economic worries](bc1b3695-b832-4d99-8712-fc9b53984acb.md) · *markets*
 - [Primark owner raises profit outlook on strong demand and higher prices](1f9e6797-ee94-4f94-80ce-b53929fd60d3.md) · *ft*
 - [HSBC set to move global HQ from Canary Wharf to central London](e230a7de-ee30-4c19-8658-028cb2640fa5.md) · *ft*
+- [Labour’s hard task of pledging both radical change and safe steering of economy](f8676c53-e4fc-45ad-a972-331ece769719.md) · *ft*
 - [Silicon Valley chiefs urge Pentagon procurement overhaul](45da39f2-4e05-46f1-96f4-813fbba79b16.md) · *technology*
 - [Some notes on the Russian coup that wasn’t](3fc5ac8d-9081-4d60-84f3-9521044b9258.md) · *alphaville* (markets)
 - [The global industrial arms race is just what we need](45f57bc8-d2b2-4a23-88aa-b04d290b54a8.md) · *ft*
 - [Biotech begins human trials of drug designed by artificial intelligence](82071cf2-f0da-432b-b815-606d602871fc.md) · *technology*
 - [Saving Face is a witty dance-drama of sex and misery in the workplace — review](1eefd0b4-5999-4ba8-94ea-6dcc1e9da713.md) · *ft*
 - [A long-awaited release from Emmanuel Faber’s ISSB](a47da25a-266c-41b7-b2ae-0c6196338671.md) · *markets*
+- [Uganda shows LGBT+ people face growing danger globally](ce7ef7b2-ceff-4743-ab61-27adf81ab101.md) · *ft*
 - [Global Chess League starts in style, but China’s world champion is absent](90f42c39-a6a9-44cb-9c02-daf9fc9ef38a.md) · *ft*
 - [UK lithium group warns it could go bust without £10mn cash injection](0d3413cf-b8f8-40d7-8437-c012ef3de6c9.md) · *markets*
 - [Canary Wharf vs City: property’s mood music is increasingly off-quay](5b4e099c-4489-4750-9760-d47b22393a5d.md) · *lex*
@@ -57,12 +64,15 @@
 - [Intel’s meaningless margin chart](a7fc2199-c8b7-46a0-b873-f87d11f91b39.md) · *alphaville* (technology)
 - [Guatemala heads for centre-left run-off as anger grows over corruption](632a22f5-f23d-4ea1-bc20-58189083df90.md) · *ft*
 - [The blossoming US-Indian romance](39680f32-a599-4133-984e-c9d18ad172ff.md) · *ft*
+- [Agnelli-backed fund increases Ocado stake](e9f2b5a3-8fc3-4987-9358-06bc47d60223.md) · *ft*
+- [Defence stocks fall after aborted uprising in Russia](ede7f80e-6e84-40fe-8ae7-131b6cc6884f.md) · *markets* (equities)
 - [Glastonbury’s final day brings sense of an ending as Elton John bows out](a9b13f61-9d16-4486-9128-a086a70b2f9b.md) · *ft*
 - [Mutiny in Russia blurs the line between patriots and traitors](1dd20204-7185-49bb-a6cf-d22a5918c9ff.md) · *ft*
 - [Germany plans ‘permanent’ force in Lithuania to strengthen Nato’s eastern flank](78f80ec0-6df8-4f8a-902d-f319afb9fe90.md) · *ft*
 - [Ukraine/Russia: EU should shun rough justice in reparations](5f2ce70a-5f8a-448b-96af-7b080d61f505.md) · *lex*
 - [Vladimir Putin accuses Wagner mutiny leaders of betraying Russia](3bc853e9-30c4-47a8-9d0a-9f9f5b384447.md) · *ft*
 - [‘Traitors must be shot’: Vladimir Putin’s truce with Wagner teeters on edge](8c247cb9-c14b-4fd6-94d6-300655c35c1e.md) · *ft*
+- [Defence stocks: coup attempt does not change the calculus](e2aa3da3-95e4-4305-be00-a7f386f6b5f0.md) · *lex*
 - [Five AI gadgets making the most of machine learning](7ac91591-3817-41ba-ad93-8c29bc55c3fa.md) · *technology*
 - [Hollywood producer says champagne gifts for Netanyahu may have been ‘excessive’](bff3dff1-921e-4e0f-b08c-ec3f326ef63c.md) · *ft*
 - [Young V&A opens with children in the driving seat](4dce1b31-8504-4f27-b3bd-58b06d21c165.md) · *ft*
@@ -71,6 +81,7 @@
 - [SES-imagotag/Gotham: racy pricing helps short seller inflict shelf harm](56a87dd3-9989-4eb6-885e-721ad1940a35.md) · *lex* (technology)
 - [Goldman Sachs to name former trading boss Tom Montag for board seat](7c2a6851-c97b-43c3-9db3-21379029f53b.md) · *ft*
 - [Rail operators draw up plans to close most ticket offices in England](5a5bfe22-224b-4a9a-8e8c-f77a41d24e93.md) · *ft*
+- [Russian coup attempt brings new urgency to sanctions debate](ff4530ee-c372-44f5-b0fc-f83e71fc6c41.md) · *martin-wolf*
 - [Alexander Lukashenko deal increases Russian ‘threat’ to European neighbours](831896d9-667a-4a17-904f-422c3f93c25a.md) · *ft*
 - [Helping poorer countries fund the climate transition](8d78488a-ac4b-4986-899f-60348b0dee0c.md) · *markets* (ft-view)
 - [KPMG to axe 5% of US workforce as demand for services slows](16b839ce-8d00-4181-ad41-1be87c8dcc78.md) · *ft*
@@ -83,16 +94,22 @@
 - [Cost of Rwanda deportations put at about £170,000 per person](2a510246-495c-49e8-a064-07871122db6f.md) · *ft*
 - [Pickleball pandemonium](649cad48-43cb-4206-9a6e-91307335fb69.md) · *alphaville*
 - [FirstFT: China’s premier criticises west’s de-risking drive](e67124d9-fb6a-49b8-87a8-1bde6add00d5.md) · *ft*
+- [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](146be567-1747-4be8-ae16-916dd7d15e0f.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](14c65cbe-dfba-424a-af91-7145cd8c5651.md) · *ft*
+- [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](180e8605-bbe6-4926-aa7a-eab016add5ea.md) · *ft*
+- [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](1f332afa-00ed-4a67-86ca-31b2a8ce5047.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](2911b6f5-ed76-4f09-aeeb-ed6957c10254.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](2ade0920-f99e-421d-a8cc-bebf6ec9889e.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](2c5f50b2-a886-4992-949f-d7da0cffa68f.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](2ed100ac-f894-4a92-be6b-89b40279cf62.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](3c4e82cc-2ef6-47eb-9d69-0239e5a1a32a.md) · *ft*
+- [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](420fba5c-994b-4f90-b012-2bbfbd4e15f1.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](47dc69ea-f64e-4d4c-8852-802a8e493b63.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](485ae324-57e8-4705-8803-31439338853f.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](4e3a1de3-d7de-4d09-9b74-3823d03ff8bc.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](5203512b-b199-4727-ac54-0d4d2cbc5d8b.md) · *ft*
+- [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](5bb56c58-c1cf-4e4b-a862-e86b5800464e.md) · *ft*
+- [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](5bd553d0-ffb7-48e3-9bf1-f4805d178b68.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](62d85688-6782-4e97-a176-a673fd3c9e12.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](6de24026-1bea-46f2-ad97-41ec2cf5351b.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](72ea7a92-664d-44da-843b-ff467c9e6311.md) · *ft*
@@ -129,7 +146,9 @@
 - [FT Crossword: Number 17,453](0ed0d5a2-0855-4342-81ab-630528be8128.md) · *ft*
 - [Letter: BoE needs a data deep dive](8271b84d-ca11-4510-bfdb-b37adc7bea02.md) · *ft*
 - [Hong Kong’s crypto push puts HSBC and StanChart in a bind](b7d54c86-333b-4bbb-b4b6-c040062b1a6d.md) · *markets*
+- [Racism and sexism ‘widespread’ in English cricket, report finds](f6f0cf76-4a36-44a4-89f9-20065f889869.md) · *ft*
 - [UK shop price inflation eased in June, industry figures show](b50ff63c-2aad-4b17-aa3d-80cdf87ccda7.md) · *ft*
 - [Letter: Lack of port checks allows tech junk to go to waste](96be7294-04a9-44df-ac04-6d42129b2094.md) · *ft*
+- [Letter: Why US should take pride in Brazil’s democratic vote](d7dbe4f1-92da-4752-a949-848c0a86dce2.md) · *ft*
 - [Letter: Unified agenda can draw out more cash for developing nations](38ac47d1-6ea9-4f42-bf8a-959c040ee505.md) · *martin-wolf*
 - [Ecommerce: TikTok’s high views are no match for Amazon’s logistics](c5f0fa8a-ce24-4885-aab3-22d3ef5ced5f.md) · *lex* (technology)

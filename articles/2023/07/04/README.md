@@ -1,27 +1,37 @@
 # 2023-07-04
 
-107 articles · [July 2023](../README.md)
+135 articles · [July 2023](../README.md)
 
+- [Trump Media merger partner reveals $18mn preliminary settlement with SEC](84ff4069-623d-41e2-99d2-08f3c0724c8d.md) · *markets* (technology)
 - [What equity markets got wrong about China](ad08c5d0-3842-4593-b2d5-c300efec86b7.md) · *markets* (equities)
 - [Meta poised to launch rival to Twitter](23991fcc-7458-436b-8986-5b4bdfd65092.md) · *technology*
+- [‘People are nervous’: Taiwan’s wealthy shelter money overseas in fear of China conflict](075b4caf-fa5b-4ec0-a66a-c769612e5e65.md) · *ft*
 - [Rating the ESG rating agencies](e9eaa11a-31e0-4f60-9a65-b6883546e8da.md) · *markets*
 - [Councils in England and Wales face £2bn shortfall as inflation bites](79493b8d-a3d1-4771-9b08-4e93279a14a2.md) · *ft*
 - [A deep look inside the Congo River Basin](0798fc03-cbe9-4d1f-956b-f4c56eeb4ef9.md) · *ft*
 - [Should you top up your National Insurance?](2df97326-6760-44c3-b1e7-e26ab8ace02c.md) · *ft*
+- [Peak social media: The ads machine](2d6055f0-b37c-4c71-9192-c5152170dfa6.md) · *technology*
 - [Call for entries: FT Tech Champions 2023](f3bc8380-0380-4f2b-bd1a-31a3e1b301d7.md) · *technology*
 - [France’s policing needs profound and immediate reform](68865ad6-40f2-47c5-9877-3a0638cd6b2f.md) · *ft*
+- [Chris Rokos reaches settlement with Deloitte over £40mn tax bill](5ad5f84b-3bca-4765-a9ef-affa30c81cb1.md) · *ft*
 - [Iran’s protesters are in retreat, but for how long?](e1fe40ca-f119-493c-8389-e56a229fbe71.md) · *ft*
 - [Yahoo plots return to public markets](5c8c15ea-e495-4ab4-b535-e0ceef5030dd.md) · *technology*
+- [Venture capital funds cool on plant-based meat start-ups](b868021a-0ee7-4681-b9aa-b1adb57f43fa.md) · *ft*
 - [Macron’s wooing of bankers risks adding to societal tensions](0c037510-a096-412d-b6ef-fb034933dfd5.md) · *ft*
+- [Illumina faces record fine over purchase of Grail without EU approval](1855b5a1-e4bc-4685-ae2d-0c32520da94b.md) · *ft*
 - [Why are interest rate rises not taming inflation?](3e46ef18-1c75-4fc3-81fa-37fc580659c1.md) · *ft*
+- [Financial models on climate risk ‘implausible’, say actuaries](a5027391-41a4-4e21-a72d-f8189d6a7b71.md) · *markets*
 - [Six best films of 2023 so far](e7a4af8a-1fbf-4fe6-a6bc-b98ad9372654.md) · *ft*
 - [Brian Winterflood, champion of small listed companies, 1937-2023](1781f20e-d73f-48fb-8313-6d5905ac14f2.md) · *markets* (equities)
+- [The power of head-to-toe red](1439f292-aebc-4d39-adf4-e02e7d43e8c0.md) · *ft*
+- [Switzerland questions oil trader over sidestep of Russian sanctions](ddbd705a-3744-45ef-a154-27d7f7be7e7f.md) · *markets*
 - [SW19 calling: my annual pilgrimage to Wimbledon](25459396-8a30-4e94-a349-48c95d96d586.md) · *ft*
 - [Sir David Adjaye: the celebrated architect accused of sexual misconduct](1a03a13c-a0b3-41c9-9a7b-702719ac6d58.md) · *ft*
 - [Around the world in 20 scents](73f8f13e-e5c5-4675-9f56-ede1f6c217a3.md) · *ft*
 - [Talent agency UTA plans push into sports as UK becomes focal point](cba17016-61a4-4270-b4db-ac4f5a5f8169.md) · *ft*
 - [Marine Le Pen seizes on French riots in push to outflank Emmanuel Macron](e532f14e-84df-45f0-9ee7-42570a3019f2.md) · *ft*
 - [Protests against warehouse projects rise as demand for storage space rebounds](b1f46792-5bca-405b-a166-22ceea8622d0.md) · *ft*
+- [European and Chinese energy groups race to lock in LNG shipments from US](4c6c49e2-acdc-4c0d-84d2-8461d903b0e4.md) · *markets*
 - [Turning Over the Pebbles — Mike Brearley on life, leadership and cricket as chess](a63ffe18-4d72-4797-a655-d8bbf14f466f.md) · *ft*
 - [The latest obstacle to private equity dealmaking](bbaa49b3-df13-4d36-9072-40b51f8f7b17.md) · *markets*
 - [A deep look inside the Congo River Basin](9406f2e9-bf39-4473-a8a0-b2b8004680f2.md) · *ft*
@@ -37,11 +47,15 @@
 - [Tories want lower migration while skipping the unsayable on taxes](bfa1f9f1-413c-4357-8d6a-340bd3b94071.md) · *ft*
 - [European stocks edge higher as investors return to property shares](04e008d8-3ef2-4500-be27-66633e6387e8.md) · *markets* (equities)
 - [Average 5-year fixed UK mortgage tops 6% as savings rates lag behind](6958e5be-c197-470d-bda2-131c80fc1e05.md) · *ft*
+- [Japan gets UN nuclear watchdog’s approval to discharge water from Fukushima disaster](e5ac3483-cd26-4764-999e-76e5386890d8.md) · *ft*
 - [Outsider threatens to shake up Mexico’s presidential race](5dbbe48e-3fa6-440d-820d-94cf036d8f75.md) · *ft*
+- [Behind the wheel of the electric Rolls-Royce Spectre](1f26a0cd-4beb-4e9e-ae64-1560d9477f26.md) · *ft*
 - [Facebook suffers fresh setback after EU ruling on use of personal data](1e6587a7-4fb4-449f-8424-29a819b3ae3b.md) · *technology*
 - [Accor: post-Covid uplift gives Ibis a chance to soar](0276384a-f2cf-43b7-9218-86379ee8f9db.md) · *lex*
+- [Why Labour might yet fall short of victory](f8d6d5b6-e2f2-4c06-a30e-c607d25f154f.md) · *ft*
 - [China’s curb on metal exports reverberates across chip sector](2fa865a7-176f-4292-8842-38bb6470d732.md) · *technology*
 - [Bridge: When problems abound, seek any possible winning solution](64cda106-e872-498c-87dc-9fd7ab9cc211.md) · *ft*
+- [US and UK condemn Hong Kong bounties for exiled political dissidents](afa283f7-a7ea-4593-8d26-a73195d8879d.md) · *ft*
 - [Opec is pushing oil uphill](a75492c8-0c88-40a0-96b0-eb5f64897626.md) · *markets*
 - [Nato extends Jens Stoltenberg’s term as secretary-general](0170bd09-76df-4c0e-96e9-5d9f94b99e2b.md) · *ft*
 - [Nigel Farage downgraded from Coutts to NatWest](e81766f7-304a-40b5-bbe2-db1569c8ad65.md) · *ft*
@@ -54,24 +68,36 @@
 - [Guatemala’s democracy ‘at risk’ after court delays vote results](0574ff7a-69c8-4c9b-a206-e1042d51aca0.md) · *ft*
 - [Flicking through the Binancial Times](af72b15b-191e-4ba6-84d7-fd76c488befc.md) · *alphaville* (markets)
 - [Five stars for a magical Midsummer Night’s Dream at Glyndebourne — review](02f0f297-232c-42b9-a30f-0081977ee496.md) · *ft*
+- [Mavis Staples, Union Chapel review — a singer channelling the Holy Spirit and a whole lot more](9f2a16a6-eac2-4da4-8180-04b3659cb0c0.md) · *ft*
+- [Inflation’s return changes the world](4c4133be-531f-49eb-90ab-fb9293727326.md) · *martin-wolf*
+- [Nectar: cost crisis helps J Sainsbury hive off more data](be1331bf-f782-41ba-ada8-ae93dd981b21.md) · *lex*
 - [Economics class: Thames Water crisis](7696faea-f033-478a-a7e6-da01bd4ac5e1.md) · *ft*
 - [Airbus moves ahead with UK lightweight wing programme](9b5c7c12-3b2b-48d2-b39d-1579240ef6f5.md) · *ft*
+- [UK banks/FCA: slowing beta is already keeping the alpha at bay](7fafeba7-872c-4af1-9a6a-a6ae2e05bedf.md) · *markets* (lex)
+- [Orkney backs freedom bid after being ‘held down’ by Scotland and UK](80fe636e-b141-4bd8-93ba-ea21dd9a1efc.md) · *ft*
 - [French businesses start rebuilding after riot ‘nightmare’](468501f8-fbd2-442f-ba92-b4f329e9184f.md) · *ft*
 - [Cape Cod’s short-term rental market cools as summer arrives](10668de6-a853-47db-b9aa-415dbb9e92b7.md) · *ft*
+- [London’s clean air zone should not be expanded, High Court told](5768d2e2-055e-4000-9103-81cf14f5cbc3.md) · *ft*
+- [Start-ups: smart clothes have been wearing experience for investors](49c5e927-55e5-44ec-88ee-3fe715db2597.md) · *lex* (technology)
 - [Adapting the NHS to the needs of a new era](76cb032d-fe25-4e68-8dce-42e00a047dae.md) · *ft-view*
+- [Russia has lost half its combat capability in Ukraine, says UK armed forces chief](8cd1c388-6fb9-497b-a8a9-14b6ea21ede2.md) · *ft*
 - [Met Police to reopen ‘partygate’ probe into 2020 Christmas event](2c86b602-7f01-4e14-abb9-4899bb775788.md) · *ft*
 - [Sunak admits UK inflation proving ‘more persistent’ than expected](a23272e7-99de-488c-a63c-0897eb13097f.md) · *ft*
 - [Thames Water faces resistance in £1bn investor cash call, says Ofwat chief](9e683dd7-fe88-403b-89a3-af8e87e2a7ae.md) · *ft*
 - [Investors spend $200mn on ‘worthless’ Bed Bath & Beyond shares](2f3cfaac-6641-4d66-b143-a5ae1b1e4e50.md) · *markets* (equities)
 - [Bank of England considers forcing foreign banks to replace branches with subsidiaries](c0fb6b80-0688-4dfa-bba9-087cc3df5e97.md) · *markets*
 - [FirstFT: China warns Russia on using nuclear weapons](61262024-4260-4beb-ac7e-0fabda52c145.md) · *ft*
+- [Men, are you lonely? How your workplace could help](ef0612d0-8cbd-470b-824a-a4738b0619a2.md) · *ft*
 - [Men, are you lonely? How your workplace could help](affc3e55-d9d9-47dd-bd35-41df2eb7d804.md) · *ft*
 - [Judge curbs US officials’ liaisons with social media groups](59d197c8-5a5b-43d0-a7ac-10f9f7307e23.md) · *technology*
+- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](0933f166-445b-4f11-a250-294b637a58a6.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](115d9617-8db5-4b49-a970-9f780af29ae3.md) · *ft*
+- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](18c1bc9c-5671-4d83-8460-cb9f2d192afd.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](2d24d6dc-a4cb-4bd4-836b-28d577044a89.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](30758f24-f70c-487e-a723-3c36f271c763.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](3250171e-cc73-43a3-a783-445f1cf0674a.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](38a3936a-a97f-4fdb-b7c4-c61aff9fb231.md) · *ft*
+- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](4324d326-1a23-4721-80a7-4d230ffb2023.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](47290a5b-a23a-444e-ba06-d35bff9998b9.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](47d6453d-920b-4eb0-8437-02eb85bec82c.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](481eb768-fd10-4edd-a69d-1c8041e56f9c.md) · *ft*
@@ -102,8 +128,10 @@
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](ec3feea9-ccaf-4a8b-a851-660a183104b4.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](f551f443-f057-4bd0-a240-fbaff04fec8f.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](fa7583ab-1d96-4001-bfc1-c66edd8da926.md) · *ft*
+- [Letter: Banks must use data to help vulnerable customers](1edaaa9d-ce3e-4fc8-91f6-a6db16b9b26d.md) · *ft*
 - [Letter: True historic shifts achieve more than Bidenomics](738de31d-6fcb-4ecf-809c-28954903f20b.md) · *gillian-tett*
 - [Letter: No, Mr Bond. Nowadays, I expect you to not get high](0aebed60-7bc5-4b48-ade4-844f1971f22d.md) · *ft*
+- [Letter: Did Lincoln read ’em and weep with laughter?](b47589d5-b412-4a3e-97cb-fcacf1b0bb7a.md) · *ft*
 - [FT Crossword: Number 17,460](f82e004f-b4df-4045-9f46-1bec6c517174.md) · *ft*
 - [Letter: Why good foreign policy should begin at home](db725a5a-e514-4713-851d-5b8ed5444c01.md) · *martin-wolf*
 - [Letter: Slowdown on net zero is at odds with UK’s stance](632d650e-02af-49ba-aeca-4a00e0abad52.md) · *ft*

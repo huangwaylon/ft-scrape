@@ -1,0 +1,53 @@
+# 2023-08-08
+
+49 articles · [August 2023](../README.md)
+
+- [Varadkar says UK reluctant to co-operate on Northern Ireland political crisis](73c414d2-ba4f-45aa-9823-afe6fa97e940.md) · *ft*
+- [CBDCs invite risk of global financial fragmentation](688e48d6-0c8f-413f-be53-b343baa16648.md) · *markets*
+- [Provider of anti-woke ETFs closes funds because of low inflows](2ca351bf-98ba-46f1-a526-b053464a2078.md) · *markets*
+- [Antarctica’s ‘staggering’ exposure to climate change worsens global threat](5e76a2ec-f610-4772-9df9-c68530c1429e.md) · *ft*
+- [Bob Iger’s Disney comeback hampered by TV woes and box office flops](4630ad12-6e4a-447f-9dce-ede3dc673f67.md) · *ft*
+- [Chinese exports suffer worst fall since start of pandemic](6318c973-1ff7-44b6-9f4b-177e0706f1e2.md) · *ft*
+- [Glencore profits halve as commodity prices retreat](69aa01fe-98ef-4cd7-a77d-0ac38f4d89d0.md) · *markets*
+- [Italy hits banks with surprise windfall tax](2cd7ca9c-eb98-444a-9bec-7341492f79fd.md) · *ft*
+- [Abrdn hit by larger than expected outflows in ‘challenging’ environment](879f9be7-d365-4da8-9e46-09f692dc3dea.md) · *ft*
+- [US bank stocks fall after Moody’s cuts ratings on several midsized lenders](db294c43-a7a4-47b5-9b5d-341166702b20.md) · *markets* (equities)
+- [It’s time to revive a ‘government of all the talents’](db4cef8a-a9c3-410d-b88f-6bee7966f318.md) · *ft*
+- [China’s Country Garden misses bond payments as turmoil grips property sector](93601476-0c7a-452a-af33-6cc0153acac7.md) · *ft*
+- [Pump prices complicate road to the White House](fb6ec39f-6e42-4b4d-a377-49c5de99c889.md) · *markets*
+- [Hopes of turning Cambridge into ‘science capital of Europe’ collide with reality](f7599464-c564-47f2-b700-c796dfd38ff3.md) · *ft*
+- [Cornish Lithium secures investment from UK Infrastructure Bank](c9e6bfa5-7462-4f36-b828-df890d47fedc.md) · *markets*
+- [The curious case of SBB’s earnings double take](bec77229-9057-45d4-8ea9-b5516fc885c1.md) · *alphaville*
+- [TSMC to build €10bn chip plant in Germany](ee01aae1-06ee-43f6-ad14-caacdffab93e.md) · *technology*
+- [Goldman Sachs’ John Rogers steps down as chief of staff](d0c7b349-51ab-449e-a36e-0525ab9b107f.md) · *ft*
+- [Bridge: Simple, but pragmatic, thinking brings home game contract](a1283c6f-e883-4037-b680-870690162e99.md) · *ft*
+- [Altice: pressure mounts for Drahi to sell BT investment](353900d3-58c0-483a-be6d-bf226164c5a6.md) · *lex*
+- [Shrek the Musical at Manchester Opera House — fairytale sinks into the swamp](e2c9b384-ee09-44ae-89fe-04894552d1a2.md) · *ft*
+- [Eli Lilly/Novo: come for the weight loss, stay for other health benefits](b6a91043-9c36-4b6f-b12c-fb3e5838fa7e.md) · *lex*
+- [UK watchdog probes ‘debanking’ and links to customers’ politics](b8f0de13-5323-4cdf-af44-b028b13cc657.md) · *markets*
+- [Ron DeSantis replaces campaign chief in bid to reboot White House run](fbadea56-efce-4214-a136-833c265c81a7.md) · *ft*
+- [How bonds make — and break — nations](1416e34b-aa6f-438e-be80-93a3c411d925.md) · *markets*
+- [Germany offers to extend Patriot missile deployment to Poland](3742213f-795a-43ed-941f-54478eaf2c07.md) · *ft*
+- [FirstFT: Universal Music and Google in talks over AI music service](160fb91a-7d0a-4fb0-8840-a0183b66e90a.md) · *ft*
+- [Nobody wants to WeWork these days](536ac30b-a399-4cf1-92a0-5412107250c3.md) · *alphaville* (markets)
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](03ef1212-3477-45cb-a3f9-3551a4f3e9f1.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](0d4799e4-0d10-4d76-ad9c-d934378b1981.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](2d980ff2-f1e9-4734-b934-a9a2081e4982.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](3b6886e1-5a49-498f-81cd-f337df2c516b.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](4171e55a-b808-4682-869d-b09c1e51c70e.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](53a4e132-9b30-4dee-980b-9733c07ccc8f.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](58410705-3643-457c-a2ab-b6f6f6dfdce0.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](652402d4-7445-45fb-8708-37ed3a18def3.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](6568b4ba-b79a-432b-a3f8-cf69f2b3a061.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](67c16b7b-24fc-4a74-b386-f91e0036efcb.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](b811bbe6-14e1-4df9-9714-1323dfe877dc.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](bd8850e2-1970-45d1-8402-5083a6c96152.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](c4ee1d17-b222-4d2e-b3d3-73640676d329.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](c50ef7ae-e260-47e1-919a-3335fdb18cb9.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](c7ffb9af-b6fe-4dc2-b7f0-100bbc3f4ada.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](d8ba89fd-7393-424f-9a47-bc5743c4054b.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](e95ff5bd-aad5-49a4-9b0e-cedf0bb89ae6.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](f0d9592c-2fe8-473e-8584-06d7b4225427.md) · *ft*
+- [Letter: Water reckoning awaits mining’s energy transition](e16fc7cf-6f9b-481e-b024-79c835ea2797.md) · *ft*
+- [FT Crossword: Number 17,490](e5fc2081-841c-4c7c-aad0-21bd25996d7f.md) · *ft*
+- [Letter: Retiring executives should take up not-for-profit roles](d8d8309b-5a4a-4a2c-9a85-9f80fb46b37e.md) · *ft*

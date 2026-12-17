@@ -1,8 +1,9 @@
 # 2023-06-23
 
-109 articles · [June 2023](../README.md)
+127 articles · [June 2023](../README.md)
 
 - [China’s anxious parents turn to tutoring black market after Xi Jinping’s crackdown](a23cdb7b-8bda-402a-af4e-04f06f93e264.md) · *ft*
+- [Letter: Can monetary policy work in a fixed-rate world?](4889eec9-6612-482a-896e-684390b087b0.md) · *ft*
 - [Letter: Let’s take the politics out of housebuilding](c01a600c-b494-40f3-bf0e-7c28ea22af53.md) · *ft*
 - [Letter: India’s architecture was a statement of British intent](90f42105-6218-45ea-954d-8e9314d9c63f.md) · *ft*
 - [Sing it loud: Britain’s grassroots music scene is under threat](de087be9-3d11-451f-ad3b-32bf73492f30.md) · *ft*
@@ -24,6 +25,7 @@
 - [FT Money guide: How to boost your portfolio income](255cc25f-e6b2-4221-83c4-642b5f806ab8.md) · *markets* (equities)
 - [Best summer books of 2023: Money](9023ee22-74ae-4f3c-975f-573922b19d4d.md) · *ft*
 - [Is it even possible to prepare for a pandemic?](14324ba2-ae25-4435-b07c-7aad3c49fe23.md) · *ft*
+- [Art to save the planet: the #CreateCOP prize returns](5092daaf-ad10-47a4-934d-0c1c822ffa22.md) · *ft*
 - [Is Lazard a relic of a bygone banking age?](85a3a384-1f14-4046-a92b-9dcb50341955.md) · *markets*
 - [How the Zara juggernaut crashed the wedding party](430dc3fd-6f89-4972-a70e-e34f34e7519d.md) · *ft*
 - [Investor scepticism remains after Turkey’s ‘baby step’ towards ending crisis](5416dbd8-749a-467e-9dd3-9c294061ff4f.md) · *ft*
@@ -31,13 +33,16 @@
 - [Investors at risk in absence of adequate US crypto regulatory regime](fa6f17e9-48cb-4846-8214-e7a95ed0a3f7.md) · *markets*
 - [EU plans to relax GMO restrictions to help farmers adapt to climate change](5c799bc0-8196-466e-b969-4082e917dbe6.md) · *ft*
 - [NS&I Premium Bonds rates increase](f375fab9-7612-4de7-b178-1063a9fae67d.md) · *ft*
+- [Banks must play fair as mortgage rates rise](81493833-ee73-4893-83ff-8e56b528fcaa.md) · *ft*
 - [The best books of 2023 so far — picked by FT readers](c7290af8-b3f6-4be4-9a14-7a5da2c09256.md) · *ft*
 - [Best summer books of 2023: Critics’ picks](3c087e77-afb5-4230-b6ed-9a25eb359f80.md) · *martin-wolf*
+- [The UK’s ‘mortgage bomb’](6bdb5b4f-ddfd-4a30-bba9-ba1bb251f3e7.md) · *ft*
 - [Don’t run away and buy a vineyard](7534a8dd-567c-4f5a-b0ea-102fbf91f0d6.md) · *ft*
 - [KKR’s €22.5bn Telecom Italia offer gets tested](43f9c6a6-5b05-4d88-bedb-57d3cedb1a52.md) · *markets*
 - [Turkey calls an end to Erdoğan’s economic experiments](80d2abc7-ca18-46e2-80fd-7337d35efdb3.md) · *ft*
 - [FTAV’s further reading](41d236f3-4b45-4b4b-b7c2-86daf9cc8fe3.md) · *alphaville*
 - [The fading liquidity boom](dede3bf3-5ed4-4ccd-8bdf-192b03784d45.md) · *unhedged* (markets, equities)
+- [Wynton Marsalis: Symphony No 4, ‘The Jungle’ album review — irrepressible energy](c6e740f0-ef71-48ee-b199-3dc215bf686b.md) · *ft*
 - [Italian oil major Eni buys Neptune Energy for $4.9bn](d30040ec-e9dc-4845-8fd2-27c5f903204f.md) · *markets*
 - [Orrin Evans: The Red Door album review — acoustic jazz with a twist](f24d8739-647a-4fc0-8d0d-581f23df7f4c.md) · *ft*
 - [UK services sector price rises deliver blow to BoE inflation plans](bd91bbe4-2c0f-4508-b655-c7d15902d19c.md) · *ft*
@@ -55,6 +60,7 @@
 - [Best summer books of 2023: Science fiction](9f228494-ca4c-44d9-b24e-8ca4105b4727.md) · *ft*
 - [Why boomers must give Glastonbury back to the young](47fc7728-abe5-41f5-b7ce-5ff9351cfcdc.md) · *ft*
 - [If the UK doesn’t play the strategic policy game, of course it will lose](d50a50e8-c8bb-4c75-9381-4c90ba67b326.md) · *ft*
+- [Coloured concrete that breaks the mould](b554e0dd-5920-4eeb-b71f-6c6f7a8523cf.md) · *ft*
 - [Best of FT Money 2023: What to say about house prices at a dinner party](2a42bcf8-1ad4-4860-9035-923383100058.md) · *ft*
 - [Is the ‘low-maintenance’ garden a myth?](7c69dfb7-0ceb-4504-b0e5-840b254a8b6f.md) · *ft*
 - [Best summer books of 2023: Poetry](6ed43af2-315e-4012-9b61-b799adae380c.md) · *ft*
@@ -67,6 +73,7 @@
 - [Royal Ascot looks to a future without Queen Elizabeth](7f18444d-5e71-4711-b8b3-740c220dbbfc.md) · *ft*
 - [Financial ‘meme-lord’ Litquidity: ‘The market is beyond satire. You can’t make it up’](822e9ab7-3351-4833-a8fc-5436d898c627.md) · *ft*
 - [SNB/Credit Suisse: Swiss central bank hints at higher capital requirements](83ade380-64bb-474e-886f-8c0156288072.md) · *lex*
+- [Some companies have rather a lot of debt and this might be a problem](8a74ff8a-619c-4778-8ba5-606335b92c54.md) · *alphaville* (markets, equities)
 - [FT Weekend Quiz solutions](480db975-70e6-44ce-a236-0fd3f181ca4e.md) · *ft*
 - [Cryptofinance: Coinbase invokes national security concerns in SEC fight](120423c5-1b68-46c8-93bd-357adc8f07f8.md) · *markets*
 - [FT Weekend Quiz: Proust, Cary Grant and ‘Diff’rent Strokes’](5770ac4a-cd2f-48c4-8d03-a500099e91a0.md) · *ft*
@@ -77,14 +84,17 @@
 - [Bank of England governor’s plea for wage restraint cuts little ice with workers](0ae7fe47-779b-44c3-846c-b17b0231dd17.md) · *ft*
 - [Inflation pain: who will UK voters blame?](c8222b43-1490-40dd-bbf5-a12ecc636f4b.md) · *ft*
 - [The Franco–German marriage sucks](043654b4-b5c1-4770-9d6d-6194336608a5.md) · *alphaville*
+- [Siemens Energy: hurricane warning highlights industry-wide headwinds](45fd67b5-849e-42d1-889c-3d27f1b9afef.md) · *lex*
 - [Romania’s top electricity producer to go public in €2bn IPO](26515879-1cc1-4117-a95f-e58596ffb1fd.md) · *markets* (equities)
 - [The Lex Newsletter: like and subscribe!](9d405c75-2439-4241-9919-e7e83f57b51f.md) · *lex*
 - [Coming soon: Peak social media](085d42be-2bc2-49f3-9c50-1c4e19b7b268.md) · *technology*
 - [EU pressured to recognise aluminium as ‘strategic’ raw material](e1ee11c4-e3f5-4590-aef7-24108a7621d7.md) · *markets*
 - [Humza Yousaf to set out new Scottish independence strategy](3942b97a-9b39-473f-a056-e9113b8fbc18.md) · *ft*
+- [Carlsberg reaches deal to sell Russian business](85be4c75-996a-46ef-833a-67ef18fbbda6.md) · *ft*
 - [East Ruston in full bloom after 50 years](d1b11c67-2c33-4c26-acef-ab613306be93.md) · *ft*
 - [Frasers’ shopping spree: Mike Ashley-owned empire snaps up stakes](6c481bbd-460b-4c09-a5c3-fdaf45bdc0b1.md) · *ft*
 - [Heathrow summer strike threat lifted as improved pay deal agreed](25465023-fe8e-4a91-bbcd-91699b460abf.md) · *ft*
+- [Investors bet UK interest rates will soar to 25-year high](4835300a-d5ba-48bd-8e9e-d90d14f77b27.md) · *markets*
 - [Introducing the ‘TSwift Lift’](d8c59264-7090-4bde-bd71-10c65a9c2821.md) · *alphaville*
 - [Janet Yellen defends dollar as Brics nations debate reserve status](fa0bf3a7-e56a-4268-bc63-a87d5d242b18.md) · *markets*
 - [Moody’s warns of ‘serious challenge’ to $1.4tn private credit market](de6eb245-80ff-4f9c-b2ed-7a415538512b.md) · *markets*
@@ -93,10 +103,14 @@
 - [It is time for the UK to think like an emerging market](4cf73b89-51eb-4144-a0e4-b6f08ecaee5c.md) · *ft*
 - [Investors’ Chronicle: Halma, Berkeley Group, IG Design](a317a77d-b91e-49aa-a560-2f2c3b3215ff.md) · *ft*
 - [A first step in repairing US-China ties](b8d044db-fade-4106-b707-11ddff596018.md) · *ft-view*
+- [Growth in business activity slows as central banks battle inflation](74a04d0d-43eb-4d65-9777-446fc0458ee7.md) · *ft*
 - [CarMax: good defensive driving does not mean investors should hop in](7a1a5ee3-1958-41ff-a240-a8d576b621fb.md) · *lex*
 - [New Hunter owner to tap brand’s British roots to give sales some welly](3b492c62-d300-4aad-9b57-c4bddfdd220c.md) · *ft*
+- [US brings first charges against Chinese entities over fentanyl ‘precursors’](4c8ef2fb-685c-4ada-8687-1f84e6cc4a5c.md) · *ft*
+- [Russia accuses Wagner mercenary group leader of plotting ‘armed uprising’](56d4abbf-e6cd-484b-bd13-a071f52edc53.md) · *ft*
 - [Hunt aims to channel more pension investments into UK companies](8639ccab-ec49-4cd4-a01b-06b87bd9e485.md) · *ft*
 - [How India is slowly moving into the American orbit](174a1073-a67f-4ccf-b274-c147517e2749.md) · *ft*
+- [Taxi test for bonds signals end of the ‘Tina’ era](eb9169ac-4792-459f-b152-f7e277add7f5.md) · *markets* (equities)
 - [Britain is falling behind when it comes to the misuse of NDAs](204a48e6-21c4-441a-bb6f-3fcd36f6bb6a.md) · *ft*
 - [Inflation pain: who will UK voters blame?](742996b2-c6b7-4918-aad3-5e89e55da9f4.md) · *ft*
 - [Scrapping ‘non-dom’ tax perk would net £3.6bn a year for UK, says study](2159ed6b-972f-47ab-98dc-c9e2a2b1889a.md) · *ft*
@@ -105,9 +119,13 @@
 - [Letter: Imperial China’s grand historian has final word](2b048a19-ec5b-4148-8928-16adc4e82999.md) · *ft*
 - [Letter: Is Johnson farce really our equivalent of Watergate?](f799fdd2-b0f7-4b4e-a8f7-fb37e3949e5e.md) · *ft*
 - [Letter: Woke is useful shorthand for our social contagion](4d8b02e2-0633-4c46-8871-9df31dbb675e.md) · *ft*
+- [Letter: Productivity curve will soon be more ‘S’ than ‘J’](373f2c7e-8840-4836-bd70-0b3da52ed38c.md) · *ft*
 - [Letter: Remember, not all CEOs have an old-boy network](24450433-e405-4136-914d-d155d72e942a.md) · *ft*
 - [Letter: Try this financialisation thought experiment](5e04a32c-7a87-4b69-8c6e-6f47c46a79ac.md) · *gillian-tett*
 - [Letter: Will AI run out of control is the wrong question](fa80e9a9-2228-4bf7-841d-46fc1c29264d.md) · *ft*
 - [Letter: Yearning for the globalised world of Zweig’s memoir](3fa795c3-cc30-4b04-8ef9-dc9b613bab15.md) · *ft*
 - [Letter: An employment lawyer’s take on the Odey abuse story](319068d8-c1f8-4251-be1e-5c937b5dcbf4.md) · *ft*
+- [Boehringer Ingelheim enters obesity drug race](d3f5e936-05af-4775-8247-cff1c007ba45.md) · *ft*
+- [Mali voters pass constitutional reform to enable return to democracy](55959c20-8f2b-4473-86e7-d04c3d7e1795.md) · *ft*
 - [FT Crossword: Number 17,451](212ac569-e956-4d08-9329-8b782d9fadf6.md) · *ft*
+- [FT Crossword: Polymath number 1,236](4c482094-b6cc-4383-8aa2-677260ff07a8.md) · *ft*

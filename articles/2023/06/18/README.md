@@ -1,6 +1,6 @@
 # 2023-06-18
 
-82 articles · [June 2023](../README.md)
+92 articles · [June 2023](../README.md)
 
 - [Investors sour on Beijing’s bid to boost state-owned enterprises](8e585e43-5451-49c8-ba06-d9177d2971e5.md) · *markets* (equities)
 - [Post-Brexit grants mired in red tape and uncertainty, warn local leaders](92c36e45-15fc-4f19-b05d-3e1816fc601c.md) · *ft*
@@ -8,6 +8,9 @@
 - [AI shakes up way we work in three key industries](b34ef958-df28-41a1-b30f-dfaf46ff2a80.md) · *technology*
 - [OpenAI’s Mira Murati: the woman charged with pushing generative AI into the real world](73f9686e-12cd-47bc-aa6e-52054708b3b3.md) · *technology*
 - [The murky world of the job reference](b4e67c1c-a137-482e-a2a3-351ba406e4fd.md) · *ft*
+- [Shell chief sets ‘ruthless’ new course to catch up with US rivals](93b5b140-0303-4b60-8c6f-c7d0d055dd30.md) · *markets*
+- [Rome seeks to ban Italians from having babies via surrogacy abroad](779f1492-b561-4afd-a747-d8819bbb4021.md) · *ft*
+- [Insurance prices will keep rising for ‘a couple of years at least’](4e71926e-d28a-448f-bfb8-e81e909ca7ec.md) · *ft*
 - [Barclays faces trial over Dutch landlord derivatives losses](66713ccc-408d-4622-94ca-12fc2e8381d6.md) · *markets*
 - [Airlines consolidate and relaunch to reshape Latin America’s skies](9968a67c-815c-4fde-8a05-436b8f1a411a.md) · *ft*
 - [America is telling a very different story about trade](e4e87c54-8265-4f04-ac67-d9cebbc54507.md) · *ft*
@@ -23,10 +26,12 @@
 - [Washington’s embrace of Modi carries a price](910d0e5a-0691-445f-a045-325469a1d21c.md) · *ft*
 - [Junior auditors: give them a pay rise](7e6a208c-8815-404b-81ca-a919ffe25a31.md) · *lex*
 - [Rishi Sunak faces fourth by-election after suspended Tory MP quits](c7b0b1d1-7a49-4ddd-af67-31cf4d625b7c.md) · *ft*
+- [Germany’s economic model needs updating](1bd66689-e584-48cf-a4cf-361d23b64b3f.md) · *ft-view*
 - [GM tries to catch Tesla by following its supply chain playbook](8e9b17d3-5e1c-4aad-9e28-e6b96648dd7b.md) · *ft*
 - [Will the US Treasury yield curve invert further?](a8e23f9b-3f71-4dae-ad33-2791d83261eb.md) · *markets*
 - [Lords must hold UK to its international obligations to refugees](285b3bb9-9428-45c3-ac1f-ef747a51208a.md) · *ft*
 - [Ukraine steps up strikes deep into Russian-occupied regions](d4878302-4cc2-474a-b587-972693e3636b.md) · *ft*
+- [Ørsted warns about rising costs of UK wind development](4621f549-85dc-4731-b3ad-6d76969c31d4.md) · *ft*
 - [Direct support for UK households ruled out as mortgage rates soar](b2c468ce-c544-4104-8d92-df27f017ef43.md) · *ft*
 - [UK clean power targets are unfeasible, experts warn](cd177c4b-6724-4194-879e-c27b88449e71.md) · *ft*
 - [Terror attack on Vienna pride parade thwarted by Austria’s intelligence agency](4fd671dc-9aee-4709-b081-059b0051640d.md) · *ft*
@@ -36,10 +41,13 @@
 - [Benjamin Netanyahu pledges to restart Israel’s judicial overhaul](df2768bb-8230-4388-b0db-b1ed95f30cb2.md) · *ft*
 - [Billionaires find big wins in big government](f3c32240-49b5-4308-8044-df2ab384edee.md) · *ft*
 - [Unpeeling the secret of the stylish, sustainable dive suit](aecfc61d-f126-4943-aefb-41b744ca47d6.md) · *ft*
+- [Jeremy Hunt tells ministers to quicken adoption of AI to boost economy](626b16e9-22b2-42fa-9e54-f1b1f249ce66.md) · *technology*
 - [Go big or go where? The new political dilemma](bac1b1ed-0aa8-4c0a-baab-efaadc2133c3.md) · *ft*
 - [SVB Financial to sell investment banking unit to management team](23078bb8-d7a1-4be0-bfb4-69292aaeeea5.md) · *ft*
+- [Week Ahead: Li visits Europe while Modi flies to Washington](04340fec-3b77-41c8-9289-939c6eccc43e.md) · *ft*
 - [Chelsea FC’s £2.3bn Ukraine fund delayed by dispute over where it is spent](f5092573-8c68-4064-bd4f-dc539dd4292c.md) · *ft*
 - [Elemental’s poor sales add to fears that Disney’s Pixar has lost its touch](ef569855-d3ec-4952-a2ba-9c6df701498b.md) · *ft*
+- [How Hong Kong’s multinationals and global funds are preparing for the worst](05bc9bd6-2eb3-4f3a-9c66-b1c8f391fc62.md) · *ft*
 - [AstraZeneca drafts plan to spin off China business amid tensions](d195f3d0-0101-414e-b190-9691e6c5661d.md) · *ft*
 - [India’s power minister accuses west of hypocrisy over energy transition](d27c3b26-275e-45c0-95fd-af64169e500d.md) · *ft*
 - [Geography class: First days of June bring record heat](ae27d6bf-8758-41b5-a371-1b16b5a36f58.md) · *ft*
@@ -79,8 +87,10 @@
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](ec87531f-f616-4cfe-86ee-f29e5f496d6d.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](f35a618d-4cc1-4209-9554-971ac22614b1.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](f6e72355-e790-4223-bbed-fe994c974e80.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](ff238a9d-d4d4-4600-9c6a-1dbfdadb2136.md) · *ft*
 - [Thailand’s moment of truth: Pita’s struggle for new regime continues](fff53142-f594-4fe2-bc75-cd518fc295d0.md) · *ft*
 - [Martin Wolf on saving democratic capitalism: Hillary Clinton](2ab551d4-5dc5-41e5-ada6-6ead3bbe3535.md) · *martin-wolf*
 - [FT Crossword: Number 17,446](a66dfd8d-eb7a-4b11-b680-cadbee3a0847.md) · *ft*
 - [UK house asking prices weaken as mortgage increases dent confidence](1e32b465-afc5-4c13-a652-809ff8685359.md) · *ft*
+- [Asian emerging markets will benefit from shift beyond China](82481837-b04c-409e-9d7d-69bbc7306fce.md) · *markets* (equities)
 - [UK’s first deep geothermal energy project for 37 years switched on](774c05ac-373d-45dc-bcaa-8377ddacb58f.md) · *ft*

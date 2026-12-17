@@ -1,16 +1,20 @@
 # 2023-06-24
 
-71 articles · [June 2023](../README.md)
+101 articles · [June 2023](../README.md)
 
 - [British MPs warn Israel anti-boycott law could also stifle criticism of China](c6a9855b-1817-4b71-ba24-a4db5b4c923d.md) · *ft*
+- [Best summer books of 2023: Children’s books](29c5b4df-0c27-455e-8307-a35cc2a46b6e.md) · *ft*
 - [Could you pass a test on Asia?](2be2dcd6-e036-4d30-b7ad-af7e6b3b6d81.md) · *ft*
 - [Best summer books of 2023: Young adult](2d138b98-d605-4fec-a203-9e3fbbd2d449.md) · *ft*
+- [The power play of dressing for a portrait](515d6685-7748-4f1a-9bab-9461ecfec4d4.md) · *ft*
 - [Can an English chef win the Pizza World Championship?](f6f220e7-3692-4147-ae64-774606c74e4a.md) · *ft*
 - [How to join gilts buyers as yields grow](5cac00d1-4fc5-4437-9b82-e723a6f11c88.md) · *markets*
 - [Andrew Motion: ‘What would I have done differently? Too many things to mention’](df0aa13a-fc76-4819-a18f-ede66206e923.md) · *ft*
+- [Best summer books of 2023: Architecture and design](30d38ea6-2f03-43c3-8203-b5c64b795e16.md) · *ft*
 - [Best summer books of 2023: History](66dba563-320e-42f8-a35b-82e60c994141.md) · *martin-wolf*
 - [Churchill, the BBC and the battle for impartiality](11988222-47e7-4002-ba34-d0b91a0370a4.md) · *ft*
 - [The Marvelification of man](61db2a50-7874-4e81-88fd-a5829e24977e.md) · *ft*
+- [The Norwegian island at the end of the road](31ccf1f3-4436-4dbd-9b52-b59571c1e952.md) · *ft*
 - [Donald Triplett, first person diagnosed with autism, 1933-2023](daf304d3-c515-4353-a540-a91816d854b4.md) · *ft*
 - [Hybrid working: reshaping local high streets](4190349a-cce6-47a5-aaf1-551889b79fbf.md) · *lex*
 - [Extreme tourism: ‘If it was safe, that’s not an adventure’](aece0bb8-0e0d-4b31-a1e1-00a92d135902.md) · *ft*
@@ -25,6 +29,7 @@
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](0b3df75a-4fc6-44bd-bc17-7610c34688b4.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](0ea75aeb-cbdd-4d58-842e-ceb7418c6195.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](1857b1d1-08ed-42c1-99a3-be5ea98f557a.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](19319693-41da-43f4-a335-7b375a74a4df.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](194c9c8c-1772-4c0b-bb3f-cfac5bbd0403.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](1bcd6e91-6a58-4310-a4d1-639cb2db5e15.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](204022e5-afa1-4ae2-9d62-8d765debd789.md) · *ft*
@@ -34,27 +39,46 @@
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](30c98080-5447-45f5-9d99-07b06ce43764.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](35b1f728-e305-41d9-8dbf-5685f0b9f5d5.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](3a42ed9e-a54e-4edd-af69-6733a83e35b5.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](4a2236a4-a56f-4adb-813d-d46a30677cbb.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](4de00086-2328-4a54-9128-918b961c337a.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](4e9760b6-50ca-4c4c-90ad-bff0e5483625.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](55415284-34aa-4251-bcda-ab949b1c313c.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](5f689282-5482-468c-8a19-e813d36f96f7.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](65f57de6-3faa-4e21-a804-631e9354e415.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](665e48b4-e6ab-4d01-93be-8a7ed21fc791.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](7043b8fe-3d36-45ac-aa45-be8e12f16b1f.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](7825b23f-3e4e-451a-a17e-cdda46ac5e91.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](7de26a03-8c42-444f-85fa-c53642cec96d.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](806a0e37-2e33-4b32-95d0-27b391e972fb.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](89a38265-2576-42ff-8fff-a19b22ab4cdf.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](8accd996-50c4-4f9f-b3c8-5955a5f49a2e.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](8c4b22cf-21d4-4ad2-b9a2-a8d7a970dbc6.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](8ce00642-82df-455f-893c-001b36a45d8a.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](8d30c590-3695-4031-9f4d-111b5a1ba132.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](8e64c226-0b3d-40cb-baf4-68a72de8968a.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](91d92eb9-ba54-4e6c-babc-e8f11eac4777.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](96c9e62e-7cb7-4cc2-8e17-a4f4c54bac5a.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](9cd09366-25db-4057-a41d-0ea04b659d97.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](a34f77d1-d09e-4766-ba6f-14eba486e54b.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](a678eafc-4740-40ce-b27f-2160cf044470.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](a9f33b3f-8eac-4c4d-873d-e1eed4d4cfb6.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](aa5e200f-af26-41d9-abcc-1bd9bf8239a9.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](afe02cd3-667f-458f-a4dd-52a3a5133bb8.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](b1a442f9-ecc7-4f6d-abd9-7210324f012d.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](b333eb6c-3cc0-4b16-a194-baf23e8b8eb5.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](be0adaea-b792-44aa-a866-1dee58b2ea42.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](c06bcc9b-1aa4-4395-b263-08c2365137be.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](c1314b9f-084b-44ec-ba21-abc32de3f536.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](c30af908-3a91-443b-bbe7-75d6250c481c.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](c36de117-37a9-4b57-bc93-8bae184df53a.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](c62329e0-3e3d-475d-99a6-7c7adcd5e3f4.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](c8c5dd79-1723-4784-bd78-0a0f5204ca6e.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](cc48cb25-2d6e-4e1a-bfd9-9e7b299cf953.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](dd2fc098-c894-4f07-9211-bbe5b88b5e98.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](de614507-7598-4d33-9000-a658af8b1bda.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](e04c723b-54b5-4174-8406-b849826f77f0.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](e123e2f4-7dd9-4ec1-b020-d2380363faa9.md) · *ft*
+- [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](e5d60873-da90-4116-a3f7-fe859734f2ca.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](ebafb9b0-0866-449c-8f53-d04f163ea994.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](f415e3ea-f5c1-4e2e-a5eb-4c79097edeb0.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](f506b627-84cb-486a-8ea6-ed122eae40f4.md) · *ft*
@@ -64,12 +88,18 @@
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](fddae2c9-2724-4b39-911d-99a9b6ada09f.md) · *ft*
 - [Russia uprising updates from June 24: Wagner agrees deal to end armed uprising, Warlord Prigozhin to leave Russia for Belarus](fe22b66c-4413-4a5c-9325-0fd196add14d.md) · *ft*
 - [Saudi Arabia threatens to disrupt the football hierarchy](2901822c-7d32-4a20-95f2-97b043375a5d.md) · *ft*
+- [US Supreme Court’s abortion ruling remains a ‘live wire’ a year on](5bce3b97-9687-4f99-94b1-589cc2fad9b5.md) · *ft*
 - [Ukraine’s missing Marshall Plan](c4210eb7-ac46-4f37-a4be-4e23ed2064ab.md) · *ft*
 - [Argentina’s Peronists unite behind economy minister in hopes of winning October election](9967ee24-506f-495c-bd57-aa26c2e8bf02.md) · *ft*
 - [Advertising groups look to their own creative transformations at Cannes](c54b9f39-c9bf-4f0e-a905-a51fa27b90e3.md) · *technology*
 - [Climate graphic of the week: record low Antarctic sea ice levels worry scientists](cfc47c64-ba61-47bd-87f9-ecae5fe1181e.md) · *ft*
 - [Vladimir Putin has created his own worst nightmare](0501c55c-ec0a-4d65-84b0-5a3975029ef6.md) · *ft*
+- [‘He went nuts’: how Putin’s caterer served a dish of high treason](6f520bca-ad52-479b-9fd5-c1e36e69e88e.md) · *ft*
 - [Men’s tennis tour in talks with Saudi wealth fund about joint investments](4a85f095-13d3-49ef-bf57-e1fcfa17946b.md) · *ft*
 - [Retail investors snap up gilts as yields surge ahead of UK savings rates](2d628040-516a-4b61-9dfb-630059a50d99.md) · *markets*
+- [China’s premier avoids ‘factional confrontation’ with Europe on maiden trip](5cb629ca-f3e3-4e71-9307-514a2e9d1347.md) · *ft*
+- [Yevgeny Prigozhin: the warlord who launched Russia’s uprising](34715f7b-1392-4062-b910-e8fd0800103c.md) · *ft*
+- [Scotland leader says poll victory will provide mandate to negotiate independence](3c0ef3c4-0334-4a30-9bf8-ab98eaeb0a04.md) · *ft*
+- [Australian police raid Britishvolt owner over suspected tax fraud](b622a203-b3f8-45ec-9f8f-83406dd55a12.md) · *ft*
 - [Warlord Yevgeny Prigozhin to leave Russia as part of deal to end insurrection](eb029083-ff02-4a8a-87ab-7813e5c01f11.md) · *ft*
 - [Sunday Number 8: News Puzzle](b238fd67-aed5-44e0-8293-c6017ec937f2.md) · *ft*

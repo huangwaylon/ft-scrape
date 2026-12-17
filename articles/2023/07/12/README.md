@@ -1,54 +1,87 @@
 # 2023-07-12
 
-93 articles · [July 2023](../README.md)
+156 articles · [July 2023](../README.md)
 
 - [Japanese banks accused of ‘gender-washing’ over women in management](242e0c98-c160-4bf2-9a8a-6c529ce73aae.md) · *ft*
 - [Letter: UK climate aid pledge is vital for world’s vulnerable](3157fe07-dac9-4931-9fa4-2b63f2f27cc2.md) · *ft*
 - [Letter: How New York bypassed America’s parking sprawl](65f26d44-e005-4b3f-b51c-362157865d31.md) · *ft*
 - [Letter: Kyiv’s Russian speakers are no less patriotic](2a8451e9-7380-4ca2-903f-b5dcb26e9252.md) · *ft*
+- [FT business books: what to read this month](059df6df-fdda-42f9-ab03-742cb2c2724b.md) · *ft*
 - [Julie Charlestein: ‘Nepotism isn’t a good or a bad thing in a family business. It’s simply a fact’](953be1b8-714a-4716-85c3-951fd9bb966a.md) · *ft*
+- [Is it worth doing a PhD when an academic career is not the goal?](199d70aa-3090-4c6f-9dd5-0b4940e54234.md) · *ft*
+- [Assured Guaranty has more than $10bn exposure to troubled UK water companies](a103f9fe-33e2-4cea-b330-c6ee46bb06ac.md) · *ft*
 - [Frances Haugen’s lessons as a Facebook whistleblower](31808bd7-ec99-4279-a3bf-d0811f38efc9.md) · *technology*
+- [The future of UK pensions: delayed and confused](b7a3fa29-9ce1-4cf9-b123-c91b709250b9.md) · *ft*
 - [‘We must tighten our belts’: Kenya searches for cash to meet debt bills](2c1af8a8-387b-448b-888b-e1ec438700f6.md) · *markets*
 - [Greater China investors join global migration to ETFs](2816b394-a364-4eb3-ac53-b10644ab6041.md) · *markets*
+- [Gap in borrowing costs between developed and emerging markets at 16-year low](ad6f08d3-f5cc-4a5d-90a3-5c9676d1aee9.md) · *markets*
 - [Neurocracy and when Wikipedia leads to murder](001e2bab-0aff-49f9-a105-23279118a627.md) · *ft*
 - [Wine investors wary of full-bodied prices for star 2022 vintage](8b222817-6867-4d4f-81f9-7e6aacdb204c.md) · *ft*
 - [Court ruling changes the game for Microsoft’s $75bn Activision deal](ea080348-349b-4fb2-a18d-3ba35fafddd8.md) · *technology*
+- [DHL invests €500mn in Latin America as clients expand supply chains beyond China](cd1bdaf3-bae9-489a-b0f3-9e271f309a9c.md) · *ft*
+- [Corporate Japan back in the hunt for US deals](1838df73-fb9e-41fc-85d0-5132c44277a3.md) · *ft*
 - [Under-21s targeted by money launderers, warns UK fraud agency](a49c366c-3bc5-4bbf-a22c-ac41e6e0c423.md) · *technology*
 - [Can I use a post-nup to ringfence my inheritance?](04aa16ff-0dbc-40b2-8296-3750c21efd3c.md) · *ft*
 - [A big win for Microsoft’s Activision deal](576d972c-ca85-47c8-bff8-97bcea6cb71d.md) · *ft*
 - [The lost artworks of Les Lalanne](fc01e6ca-4de7-4358-90c1-fbc0a2888464.md) · *ft*
+- [JPMorgan hires dozens of bankers to serve start-ups and capitalise on SVB collapse](7dd55051-604a-4582-b9d9-d798694db1d2.md) · *technology*
 - [Deep-sea mining is a watery wild west](14cf08b0-f645-4030-8fe9-370d46a75558.md) · *ft*
 - [Erdoğan looks west as Turkish economy stutters](35ec5338-fb09-44f9-a8d7-c52b146b5474.md) · *ft*
+- [Infrastructure investment trusts: a long-term bet](6803b991-fdfa-4003-852b-3b2e77df9be2.md) · *markets*
 - [The new era of big government: Biden rewrites the rules of economic policy](1c6be863-e147-4799-a650-fe3569549295.md) · *ft*
+- [FTAV’s further reading](2db2c078-0128-40f7-9a44-1e91be6aa5cd.md) · *alphaville*
 - [Cruisin’ for happiness — an Amy Hwang cartoon](04744a8a-e745-42f3-8971-30afc73fb5fb.md) · *ft*
 - [Kudos to Ken, the real style star of Barbie](5ebe441e-31e0-40a8-ab5e-98325a808121.md) · *ft*
+- [Hipgnosis investors urge sale of music catalogues to shore up stock](48720235-1836-485d-9d66-369816aedcbb.md) · *ft*
+- [Microsoft races for UK compromise to seal Activision deal](288a2ea1-9361-4d02-8395-0a1a641fe2f6.md) · *technology*
+- [US inflation slows to 3% as interest rate rises bite](c86136db-17be-487d-aa8f-642b4b81aa1f.md) · *ft*
 - [A big win for Microsoft’s Activision deal](30b459db-42fb-46fe-af8d-632ba472f062.md) · *ft*
+- [US carmakers face a union looking for its ‘defining moment’](b790a849-7144-4490-9f92-4dae96d8f17f.md) · *ft*
+- [Nvidia in talks to be an anchor investor in Arm IPO](4522250e-7f70-4c60-9aad-1c49f42fa47e.md) · *markets* (technology)
+- [The Bear actor Ebon Moss-Bachrach: ‘It was hot. There were real knives, real flames’](acf0d60a-060f-47e3-82d7-604e9264186d.md) · *ft*
+- [US consumers trim back-to-school budgets as inflation bites](d280cd07-8a7d-44af-8201-6989746b011a.md) · *ft*
 - [Frances Haugen’s lessons as a Facebook whistleblower](74c44491-51d2-480c-bcd6-a3933f052089.md) · *ft*
 - [EU parliament faces crunch vote on nature protection rules](1b39daa2-45c7-4038-a514-4f2a50d603c2.md) · *martin-wolf*
 - [Ferdinand Marcos Jr defies sceptics in Philippines but economic challenges persist](8b6162cb-79a5-4ec0-b02c-51bfeadb0f7a.md) · *ft*
+- [Bank capital is not a magic risk cure](7d9986dd-a455-429b-a702-24601764f1ef.md) · *unhedged* (markets)
+- [North Korea launches long-range missile that flies 1,000km towards Japan](3c599bbd-9084-4d53-aa3e-c0df59c42fc2.md) · *ft*
 - [UK estate agent Winkworth warns on profits as housing market cools](1b36b548-a3aa-456b-9c03-ac5e94a5e027.md) · *ft*
 - [Ban on national digital taxes extended to buy time for OECD deal](244429fb-fe2c-41e5-afcc-882ea9a399d4.md) · *ft*
 - [G7 unveils long-term security commitments for Ukraine](361bc95f-4198-4f4c-969e-35c4a4e9aee8.md) · *ft*
+- [Funding public sector pay rises means trade-offs Tories cannot stomach](28847e0f-3ba0-4535-8928-b3576d659bb4.md) · *martin-wolf*
 - [Yen rallies on bets BoJ will tweak yield curve controls](a6f7d06e-ae0d-40b6-a3f5-ffe48a1e03d9.md) · *markets*
 - [Microsoft/Sony: US defeat may force PlayStation into a costly retreat](6f2e696b-3ded-4f4b-8fe4-041d0636bba6.md) · *lex* (technology)
 - [US faces economic hit as student loan debt payments resume](1f89c314-c7c6-4ccc-b427-a697bbc93b12.md) · *ft*
+- [Higher England and Wales water bills risk ‘crisis’ for households](fb27dc56-73cf-4765-81a5-8a2aa6eae055.md) · *ft*
+- [Chicken, shallot, cashew and mango salad — a Honey & Co Recipe](50f8f790-7712-4375-ba23-ff7cce54449f.md) · *ft*
 - [The rise of the relay marathon](46043e93-ed12-4be1-bb3d-f233890c548d.md) · *ft*
 - [BoE says one of the biggest risks to UK financial stability lurks in the US](15bf1f42-7df2-4f7d-b53d-f8d9f329b35b.md) · *alphaville* (markets)
 - [UAE to set out vision for UN climate summit](954a55e9-8a58-4a9b-9bed-d8d25d98dec0.md) · *ft*
 - [What you need to know about the critical minerals race](2903e664-5ebf-4d8d-952c-e4aa3f1b31c2.md) · *markets*
 - [Czech author Milan Kundera dies aged 94](a64ebdf7-e553-49eb-9ba0-b8072d49c29d.md) · *ft*
 - [The great Ron DeSantis campaign train wreck](966af78d-2294-4156-b8b3-fa363b466b13.md) · *ft*
+- [Illumina hit with record €432mn fine for ignoring EU concerns over Grail deal](d5a9d069-99b9-4680-8c15-bddf7665e26b.md) · *ft*
 - [Robotaxis: cost per mile calculations could drive plans off course](59961412-2914-4502-945c-b3824c31b7c6.md) · *lex*
 - [Channel 4 boss says BBC facing a ‘very difficult situation’](11abf4ab-2969-4baf-a1e8-39fd277a37d3.md) · *ft*
 - [The Lex Newsletter: winter ended, the energy supply crisis did not](d18e7dad-2aa1-4b7a-830a-21936d140157.md) · *markets* (lex)
 - [The Conservative crisis of capitalism](2c103989-6883-4b34-9b47-560779e6bc4c.md) · *ft*
+- [Microsoft-Activision ruling represents setback for FTC chair Lina Khan](f89422da-a3b2-4534-9ce3-e90dd5648d27.md) · *technology*
+- [Microsoft and Activision exploring changes to $75bn deal, says UK regulator](e00d9878-a116-4d5b-ac37-20ac3c643b12.md) · *technology*
+- [The trouble with imaginary zombies](df454927-0c5a-476d-88c5-691884f20f2d.md) · *alphaville*
+- [Thames Water boss defends record when running regulator Ofwat](a3b2173b-3fe0-45e7-8ad9-93d023a4a365.md) · *ft*
 - [The Five Valleys offer buyers an arty alternative to the north Cotswolds](785d434a-4181-4863-be0d-c0b4dc5c9d25.md) · *ft*
 - [Forget annual inflation — price levels are what really matters to consumers](017e87e2-1b43-4719-b887-708a2b460268.md) · *alphaville*
 - [Five stars for Crazy for You — a daft, dizzying musical that revels in the joy of theatre](32615161-9300-4a53-9ab7-0953383e9037.md) · *ft*
 - [Aix Festival review: The Faggots and Their Friends Between Revolutions — smiley and simplistic](a9d78605-1abc-42c1-a79b-d65ed4d6d52a.md) · *ft*
+- [Climate change: Axa casts reinsurer adrift on rising flood of claims](ef6fa469-f504-44ce-98f1-612d724ee423.md) · *lex*
+- [An American marine does battle in cyberspace](abbd2f72-1fbd-413e-8f02-4a64c35b57b1.md) · *gillian-tett* (technology)
 - [Milan Kundera, author, 1929-2023](a04837ec-1d74-468a-8c82-ee4593b71880.md) · *ft*
+- [Hipgnosis: discordant feedback gives Merck a tough gig](4a07977f-c0ab-42b5-84b0-ca222fc2664f.md) · *lex*
 - [Egypt announces $1.9bn sale of state assets](986f2f92-3aac-4b3f-a748-e515a0127ef1.md) · *markets*
+- [Plight of Romania’s ‘horror’ care homes recalls orphanages scandal](9d759726-3996-4c46-92a0-ebc6cb801d96.md) · *ft*
 - [All hail older workers](21d39004-bedf-4aa7-8b7e-db0fb500c53e.md) · *ft*
+- [Budding bond kings self-sabotage with their fees](ed30659e-678b-401e-a387-9f37184ba4fe.md) · *alphaville* (markets)
+- [‘We’re not Amazon’: tensions with Ukraine surface at Nato summit](dc658252-6acd-44fc-8e0c-51a284009762.md) · *ft*
 - [CBI boss attends first event with minister since misconduct scandal](e4c3d89c-f1ef-47c7-a819-e3a557ecf058.md) · *ft*
 - [Wagner fighters start handing over their weapons](800a20aa-f205-4d49-bb25-c709653efa87.md) · *ft*
 - [BP to make €6.8bn investment in German offshore wind power](3edf4db4-1f88-4d74-abea-c6ed9abc895b.md) · *markets*
@@ -57,14 +90,23 @@
 - [Record olive oil prices keep climbing after Spanish drought](5f0b2e0b-8100-42d0-9a87-fef4a57addeb.md) · *markets*
 - [We don’t need new ‘neurorights’ — we need to know the existing law](e8fcb5f2-94a2-4b2f-94f5-bc6e27d7c136.md) · *technology*
 - [US inflation falls as Fed rate rises bear fruit](7e5ffb8d-8a89-459d-a498-a600f3353691.md) · *martin-wolf*
+- [Huw Edwards named as presenter at centre of BBC scandal](7b15a361-ef13-47cc-a6f7-c2c66169c7b7.md) · *ft*
 - [Easing inflation lifts hopes of a breather in US rate rises](3ae09f62-0399-4ba6-aeee-db71d554c740.md) · *ft*
+- [Staff shortages at Europe’s air traffic control blamed for ‘unacceptable’ travel disruption](bc2bb03b-f046-47bb-90af-28aa57ea6e84.md) · *ft*
+- [The EU is late to rediscover Latin America](e7e0cda4-90bb-4ba8-b3da-a7fa3fa9056c.md) · *ft-view*
 - [Inflation: the good, the bad and the ugly](87e59222-502e-4006-8847-6aba23d9db96.md) · *alphaville*
+- [Indebted financier Lars Windhorst denies living ‘billionaire lifestyle’](c0aabc06-5c9d-4f32-ac10-9af49e11695e.md) · *ft*
+- [Elon Musk launches xAI in challenge to dominance of ChatGPT owner](19cce4b5-b2dd-4c1e-a109-b500e504dbb6.md) · *technology*
 - [Citizens Advice accuses Ofgem of failing to act in consumers’ interests](61abb64b-c29a-41b7-8846-84430f699bcb.md) · *markets*
 - [Rishi Sunak poised to back 6% pay rise for public sector workers](2c54891e-db8e-4b51-ab38-0160f47de263.md) · *ft*
 - [Lebanon central bank deputy calls for urgent replacement of departing governor](ab997335-fee3-4ffa-9634-e9589135d01d.md) · *ft*
+- [US money market funds face fees to deter a ‘dash for cash’ repeat](a0c7848e-45ff-442a-b84a-47403f01df67.md) · *markets*
 - [Metals tycoon Gupta says Trafigura ‘devised’ $590mn nickel fraud scheme](5fb5da13-4727-496b-afc1-3a6c57fb65f3.md) · *markets*
 - [FirstFT: Elon Musk and Mark Zuckerberg launch rival AI platforms](178eac20-f409-4ad4-9428-8b7649c71362.md) · *ft*
 - [AI-driven neurotechnology ‘on steroids’ needs regulation, says Unesco](48afd321-5323-449c-aacf-7562f38b2799.md) · *technology*
+- [Disney gives CEO Bob Iger two extra years to find another successor](663947eb-3f02-4408-b768-8042275a3ed6.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](06770b23-109c-4235-bd79-f04201f9a6f7.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](1bc6281c-c79c-4dcc-b94e-6fc3b93ef3f1.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](283d4890-400c-4882-8500-f7562c2a2459.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](28d0cb88-04a4-4220-85e2-af0546a56817.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](28e10ee6-454c-41e5-8b31-693245f20fdf.md) · *ft*
@@ -73,25 +115,46 @@
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](2f8eaa1c-7e96-46d4-bed7-e60020485f9f.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](435c2a95-73dd-4fc0-ab57-67e7d1e2bff1.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](45f513ec-9d13-4ecd-ae71-5829f224cabe.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](51a71856-58cd-479a-91ed-50f19cf8cdf1.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](5fb1c0dd-20d9-4112-82f8-9f2094886e17.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](6246c34f-4951-49aa-9de8-8288e6804b0a.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](676b4c6f-2f80-4da0-9265-84c6003fbe4e.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](6cba24cb-d615-47df-b81b-fe20a081a1a2.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](76570585-7e79-406d-a540-b1cb3f2ad363.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](780908ce-8e4f-46bc-97fe-cc687655103b.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](7871b5dd-8ee8-41a6-bdd8-4ca17ff690a3.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](7882cc6f-04b0-4739-85bc-4b8bc6e6451c.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](7c02db03-a3ca-4e1d-bd0a-3adcde2cc444.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](7e3f84bb-d41f-4f4d-b75f-9a35355fa53d.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](8baad9a3-c13c-4514-8a2b-b04a034d77ff.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](959fe712-d4ca-43d2-90a2-6d9dac54cd42.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](9d7ccea3-7f09-4cf1-abac-38b477628450.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](a1a46f62-2bb7-43e2-af5d-cbba95e80b56.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](af121f94-d791-4f15-bb82-a0481abebe92.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](b04fafd3-7c74-4862-bfdd-4aa56e164715.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](bb0df02a-2b40-404a-8f55-452d2674a49c.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](be1f0462-3961-407b-9c42-4c20f9dc1711.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](c3743e50-e071-41eb-bb1b-c227336817bf.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](c903a6d8-e059-4501-8db7-ea3ccf956a2d.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](d159e17a-c71c-465a-a6d2-c9858f2f33d0.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](d2377101-6811-4db3-bb95-adca3aec962d.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](d7da197f-1e24-40a5-9a9d-16651aabe6a2.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](dbdea7bf-9668-4a48-b133-698ed65d6be9.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](e2c16817-3bde-49ed-8930-f1e98c69e99e.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](e55e673b-b357-41fd-8bdf-e79962036b3f.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](e654d522-f901-4818-9e29-1ec0f135eb86.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](ec60f8a5-956d-40cd-84fc-c240075313a5.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](eec1d271-b479-4928-870d-3a6a895cffde.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](f23241ab-ee35-407c-ba54-b97ab82c525e.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](f95dd532-37a7-4427-8085-e9d24a3e92c9.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](fc8ba46d-bcf3-430c-bc07-dc33c6165e3a.md) · *ft*
 - [FT Crossword: Number 17,467](a7eae17c-8453-48cc-9464-17f6c7f11155.md) · *ft*
 - [Letter: Labour for a day, but party in the evening](49490e02-2c92-4926-adf3-fe0eb29c8c97.md) · *ft*
+- [UK must increase flood defence spending, insurance scheme chair urges](acc5c9f4-eadc-4e2d-9f68-d83303f85b70.md) · *ft*
 - [UK women’s football needs ‘strategic’ investor to sustain growth](970d46e5-f5c6-4d6a-a032-2d10a5ec1f3f.md) · *ft*
 - [UK estate agents gloomiest since 2009 as mortgage rates bite](7dafa589-91e0-4126-924c-ea9aa0af408a.md) · *ft*
 - [Junior doctors in England start five-day strike with pay talks deadlocked](134c7f39-a7ea-41c5-b155-5cb2a7201650.md) · *ft*
 - [Letter: City’s unicorn obsession](498bab8d-fdf5-4f58-b2e0-18f40f823feb.md) · *ft*
+- [Letter: Anti-money laundering glitches need ironing out](a669eec8-dd24-47b0-a633-d5754f291b5e.md) · *ft*
 - [Letter: Action on energy and finance are vital to success at COP28](07c19641-7214-4000-84a4-6bf0194505f6.md) · *martin-wolf*
 - [Correction: Martin Wolf’s column](9c81588d-5e97-48db-9302-4a610f9eb9f2.md) · *martin-wolf*

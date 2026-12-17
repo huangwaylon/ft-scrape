@@ -1,6 +1,6 @@
 # 2023-06-27
 
-116 articles · [June 2023](../README.md)
+134 articles · [June 2023](../README.md)
 
 - [Labour covertly met US Democrats during Sunak’s Washington visit](5af11638-2189-4f25-8333-a3360d348725.md) · *ft*
 - [Peak social media: Trouble at Twitter](c0593485-77b7-41c8-8e0b-bb6f91d29e1c.md) · *technology*
@@ -18,6 +18,7 @@
 - [SEC advisory group calls for leveraged ETFs name change](3e81d4f7-8f94-4c73-a7db-1d7c22166a74.md) · *markets*
 - [Vitol and Gunvor help keep Russian refined oil flowing, data shows](ba9754e3-6f4e-4455-b6be-c6c6edf6b853.md) · *markets*
 - [Wagner head downplays attack on Russia](a67b3d8f-238a-47c2-9664-ab5acfe3e434.md) · *ft*
+- [Ask a Stylist: can I wear shorts to work?](3b56c0d7-4d71-48ff-bdb3-e34024968aa8.md) · *ft*
 - [HSBC exit a sign of Canary Wharf’s post-pandemic woes](a54a00b3-cb5b-44d6-a36c-68253d72d7d0.md) · *ft*
 - [Why higher rates risk reigniting intergenerational conflict](4ec2ec87-5f7e-48b2-94b6-e616da36cf88.md) · *ft*
 - [US corporate jet spending jumps as executives keep pandemic-era perks](7523ae93-9667-4eca-a08c-ac9b022b167c.md) · *ft*
@@ -32,6 +33,7 @@
 - [Landmark EU digital rules face first legal challenge](82eb9efe-097c-463d-a833-4d9497bcd50e.md) · *technology*
 - [Mortgage help: your questions answered](51eae9f8-cd77-4b25-8c13-14447fe1d5ba.md) · *ft*
 - [Why Germany’s far right sees local election victory as the first of many](f8ce48b9-c528-4423-9538-588b612ec9d3.md) · *ft*
+- [Why markets have ignored Russia](154a4235-b13e-47be-86d6-9d01564574a3.md) · *unhedged*
 - [Superforecasting with AI promises the best of all future worlds](16c8ac53-9241-43aa-a780-92f5ddb1ce34.md) · *alphaville* (technology)
 - [Tropical forest loss increased by 10% in 2022](1ad02550-f5db-4ba1-a401-23066a1dd0a1.md) · *ft*
 - [China’s premier criticises west’s de-risking drive at ‘Summer Davos’](f57b8408-20c9-4e54-802f-0f5cc03f94d9.md) · *ft*
@@ -46,15 +48,18 @@
 - [Vladimir Putin says Wagner paramilitaries paid billions by Russian state](44947c05-5217-4593-86d7-1ea52dcbafb9.md) · *ft*
 - [US hits at Israel’s plans for more settler homes in West Bank](5e9b14d0-ff1b-429a-823b-e0daf5cdea72.md) · *ft*
 - [Russia and its propagandists strive for normality after Wagner uprising](a6fb9f42-f17b-4d1f-9298-6eb0eed35e86.md) · *ft*
+- [Critics of Egypt’s regime given rare platform ahead of elections](08d9226b-a5dc-4082-b28d-cdb39000cdcc.md) · *ft*
 - [Brookfield offers to buy insurer American Equity for $4.3bn](9c900671-6400-4314-864f-5e00a0dd69b8.md) · *ft*
 - [The myth of autocratic competence takes another hit](1c39013b-cc92-41bc-af08-7f518a966f90.md) · *ft*
 - [ECB must persist with high rates to ward off wage-price spiral, says Christine Lagarde](a3dda9bd-4dbd-401c-a9f3-894fe72be8f7.md) · *ft*
 - [Declarer: play off other cards before deciding on best play in key suit](a9782a83-c456-4697-a8b3-4f3d08c5ea14.md) · *ft*
 - [Ebony G Patterson uncovers the nightmare within the garden](90a11d92-9c9a-4449-b7ff-3acf2f5d9852.md) · *ft*
+- [Prigozhin’s ‘coup’ failed to wake oil market bears](404afb39-ad22-4bb1-bb08-8ed75cf66441.md) · *markets*
 - [US dollar to maintain dominance over next decade, say central banks](a395a35d-3a3e-4523-90d2-40ff50fec899.md) · *markets*
 - [‘Entrenched inflation’ drives 4mn Nigerians into poverty, says World Bank](ff36f6c5-d4af-4786-b1b3-d0e60e37b669.md) · *ft*
 - [Yen slide fuels speculation over government intervention](604394e0-99cc-456d-bc8b-9e88466e3afc.md) · *markets* (equities)
 - [UK rejects claim that EU science programme talks are foundering](98d8db32-a063-446e-a2b1-ee811d9356e9.md) · *ft*
+- [Matt Hancock says UK pandemic planning was skewed towards disaster clear-up](6b15e3c2-fb1e-434a-98d3-305e805e7c4b.md) · *ft*
 - [At Paris men’s fashion week, clothes that make you think](31e3e687-4dea-47d5-b1a7-0c245bb5a265.md) · *ft*
 - [Tories will not probe allegations against London mayoral candidate](54ca894a-e7ef-4499-ada8-815688d52d65.md) · *ft*
 - [Jeremy Hunt to discuss cost of living crisis with regulators](b89d5c87-f586-48dc-9158-3e8dfa059c48.md) · *ft*
@@ -63,8 +68,10 @@
 - [Putting the BS into UBS](75a79018-5409-4ad1-a299-2114cc86b948.md) · *alphaville*
 - [Silk: A History in Three Metamorphoses — of silkworms and spider webs](f9262d97-fd42-4977-95df-2df38e23947a.md) · *ft*
 - [Renault/Ampere: corporate giants cut loose their energy transition lifeboats](7dc0cd87-4198-432f-a7d0-4c2692086cd0.md) · *markets* (lex)
+- [CAB Payments targets £850mn valuation in rare bright spot for European IPOs](231d33a9-e953-48b0-8c9a-4a3ce731ad85.md) · *markets* (equities)
 - [Thames Water chief in sudden departure amid struggle with £14bn debt pile](08f85b60-7a32-400a-aa91-033890fd0be2.md) · *ft*
 - [Luxury treehouses with grown-up appeal](28c26c7e-1907-4dbe-b5b0-1ff7c66c5a5a.md) · *ft*
+- [US Supreme Court affirms state courts’ authority over election rules](36331675-4f94-4c1a-b5a6-63a0a2878db5.md) · *ft*
 - [Europe IPOs: debutantes need discounts to catch a ride](b5bd0794-5783-4183-a2bc-7bccb7917485.md) · *markets* (equities, lex)
 - [Kering/Creed: posh perfume buy embraces luxury gap doctrine](ceb92c27-30de-481a-a94a-3d816f199ea2.md) · *lex*
 - [It’s cocktail hour – so put a flower in it](71446998-b2a9-4bde-a581-b3d10e85d075.md) · *ft*
@@ -76,12 +83,15 @@
 - [Sam Bankman-Fried fails to dismiss criminal charges related to FTX](935ec2fc-ce52-424c-a615-a7d49c26c397.md) · *ft*
 - [Odey Asset Management in talks with SW Mitchell over Oliver Kelton’s funds](0f4b199c-a6a2-4919-844a-6fb498862117.md) · *markets*
 - [ECB’s Fabio Panetta to become head of Italy’s central bank](c13567ba-82a1-44d0-a454-d253a13af096.md) · *ft*
+- [Bio secures second term as Sierra Leone leader](5a3aa4c8-5eb8-46fc-a01c-2bc4310ddfeb.md) · *ft*
 - [Diageo parts ways with Diddy following racial discrimination claim](ba601d4d-ff2a-4765-ab35-510acca58ea3.md) · *ft*
 - [Does Japan’s stock market rally have legs?](64eafaa2-6224-4eaf-8f9a-5db95ef0c76f.md) · *ft*
 - [Nikki Haley says Trump lacked ‘moral clarity’ in dealings with China’s Xi](5f182460-69ab-4343-9b9b-9c2f56209ba8.md) · *ft*
+- [Does Japan’s stock market rally have legs?](373b0d49-c451-48e5-85b3-5d565b00606d.md) · *ft*
 - [Ivanka Trump cut loose from Trump Organization fraud lawsuit](63496374-4fa6-4097-814c-0991da2ba159.md) · *ft*
 - [Boots and Walgreens to close 450 branches across UK and US](e9f8236e-cd00-40ca-87c2-3210a3301b57.md) · *ft*
 - [Menopause in the workplace: breaking taboos](64d722dc-c25e-4da7-bda4-250b061209e7.md) · *ft*
+- [ASML says decoupling chip supply chain is practically impossible](317be8b3-48d9-411e-b763-261a179c9d0d.md) · *technology*
 - [FirstFT: Biden’s push to promote economic successes](1835b957-6854-4435-8b02-f0cc49e8a5a2.md) · *martin-wolf*
 - [Correction: British Retail Consortium](7ef016d4-9582-4910-9c55-f9f4d81a6e7a.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](06cddcca-a1a9-451a-b990-5f3e2b0a388a.md) · *ft*
@@ -103,17 +113,25 @@
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](92671e2a-7b7f-4c53-b255-898dce9752cc.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](986898f9-bd91-4338-89f1-ab6ed21f2d4b.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](99163671-9818-401b-b531-8a417788f3ad.md) · *ft*
+- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](a1a97845-084a-4895-b0f4-e13f8cb2a7bf.md) · *ft*
+- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](a487f98c-2fe3-423c-8743-3590420ff467.md) · *ft*
+- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](a657386f-3904-4e41-a9c6-083ba32e5d40.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](af034586-a3be-48e5-a303-4da8fe5e4f0e.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](cd72e829-1bf3-4716-9550-f00fc16f89e3.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](d557ca25-bee9-4816-9f90-783c51b9af00.md) · *ft*
+- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](d647baf9-7bc1-4056-8893-45d44e5ec226.md) · *ft*
+- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](d8801174-f3b9-456a-ab0b-52f83ba09998.md) · *ft*
+- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](db045c14-e65b-48bd-9c3d-ae2f80bad4ab.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](ddbead94-3349-4358-9be4-379b3fe59242.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](deefcf10-c56e-41b3-9693-242fd2a847e3.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](e87c2779-259a-4f94-8ff5-d9dba192977c.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](f36b0a92-a66f-445f-a72b-b7a383904fdf.md) · *ft*
+- [Letter: Open data can halt threat to ESG research freedom](2ebca647-3721-4b9d-932b-52a3d828505f.md) · *ft*
 - [Letter: Indian curbs on media started long before Modi](ea796ec6-49f4-48cc-9a63-019499a1dfce.md) · *ft*
 - [Letter: Who incurs pension risk?](dd9434e2-7b32-47a2-9f0d-61c62eca5766.md) · *ft*
 - [Letter: An embarrassment, but Putin’s fate is not certain](1a0744a7-772e-4dc0-8f01-904539bc585d.md) · *ft*
 - [FT Crossword: Number 17,454](ceeed7f8-30a4-49d8-8883-20853905fc02.md) · *ft*
+- [Letter: Britain’s Horizon position remains a sticking plaster](16867c84-f081-440d-9e64-a0313584fabe.md) · *ft*
 - [Letter: Dismissal of AI fears could force some backpedalling](bf018ca2-4b6b-4b3d-831e-8de9f1836ac5.md) · *ft*
 - [Price discounts jump as rising mortgage costs ‘spook’ UK housebuyers](8d83fed2-7afe-4cd4-ae73-c256f9d68baa.md) · *ft*
 - [One in 10 pupils taught in English schools that need rebuilding, says watchdog](8cfff409-251f-4bab-b820-2940cfe28afb.md) · *ft*

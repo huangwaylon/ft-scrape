@@ -1,6 +1,6 @@
 # 2023-05-22
 
-157 articles · [May 2023](../README.md)
+158 articles · [May 2023](../README.md)
 
 - [Correction: Irish neutrality](d3c80e6d-4ad8-4b42-9641-2876b3657251.md) · *ft*
 - [Correction: Executive Education methodology](6a878b1a-f2c6-4319-b2ec-0a1058fae4dd.md) · *ft*
@@ -148,6 +148,7 @@
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](c0335314-434f-4316-997f-040ef55f33d0.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](c776c042-c361-427f-9942-180da7dc79ea.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](c7993d3f-7ffe-4e24-ab7c-9595928418bb.md) · *ft*
+- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](e3dd70a3-ab8a-406e-aad5-32c95894facb.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](f3108a4a-4740-4028-aa9d-a636e7dc5fb2.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](fe066658-5b12-4938-9eda-2fb786fc2aff.md) · *ft*
 - [Letter: A veritable acronym soup](4e6b27b4-d951-4c75-9fee-a002ac31d13d.md) · *ft*
