@@ -1,12 +1,13 @@
 # 2023-11-02
 
-79 articles · [November 2023](../README.md)
+101 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,564](f79133d6-bd8e-43d7-909b-244bc67dfd8f.md) · *ft*
 - [Letter: Shadow chan­cel­lor’s claims make mind boggle](c77182d6-f317-43d3-b6d6-999fa12aba29.md) · *ft*
 - [Trump fined for criticising court officials](65dad7cc-d718-48ed-8fba-e4336753b76b.md) · *ft*
 - [UK housebuilding at its weakest since start of pandemic, say surveyors](813f596c-1a94-48ca-8699-00730928f3b5.md) · *ft*
 - [The breakdown of China’s social contract](d7b9db0a-9275-48ad-be3a-99afcc6bbf4c.md) · *ft*
+- [Costs of US chip curbs force China’s YMTC into major fundraising round](4dcaaf91-d77f-4c70-97bf-69ba6a4e94f9.md) · *technology*
 - [Should investors be spooked by Tokyo’s Halloween?](7c73278a-7ede-4f1d-915e-ebcc65a2d45e.md) · *ft*
 - [The battle for EV batteries in US speeds up](1bb208cd-b48f-4baf-9480-3e389545c29a.md) · *ft*
 - [The battle for EV batteries in US speeds up](8e3ee2c8-1bb0-4a59-bf4b-3f30e40670a5.md) · *ft*
@@ -16,21 +17,32 @@
 - [State Street Global Advisors slashes fees on flagship European ETF](30ed5350-fb57-4e45-ba0b-6cb453377f62.md) · *markets*
 - [Why are my insurance costs rising — and what can I do?](7eba14e2-9231-4cc9-b1bd-87723de8886d.md) · *ft*
 - [‘It’s really flourishing’: Glasgow draws graduates back to the city](274dd780-f63d-4a75-8ceb-40e1449a6d46.md) · *ft*
+- [Rolling with the Biden punch on managed trade](ee66681b-5c01-42ad-b5cc-11e2092eecc7.md) · *ft*
+- [A brush with inspiration at an Italian painting school](5a8ca46c-cf17-4126-bea1-4ccf96916cc0.md) · *ft*
 - [The coming shift in European stocks](30d17c2d-2255-4541-b111-ed21ba4a5e68.md) · *equities*
 - [The new question for the Federal Reserve: how long to keep rates high](23631672-d20a-4c3d-b8aa-509f8da8e021.md) · *ft*
 - [Republicans are misremembering their record of ‘fiscal discipline’](e6b45762-deca-48cb-85f1-858ce7d68c6b.md) · *ft*
 - [Ukraine braced for attacks on its power grid as winter draws in](aea600e6-2c19-42ab-ad13-5c6507c00579.md) · *ft*
 - [Will Goldman Sachs’s big bet on wealth management work?](98dd33bc-4984-4878-ab99-6614e014f8bf.md) · *ft*
+- [Jennifer Harris: ‘Everything costs something in foreign policy terms. There are no free lunches here either’](f52fb843-e419-4cd9-8e2d-b7485c5cda7d.md) · *ft*
+- [Why people can’t agree on where interest rates are going](3c206a67-cd31-4828-94ba-549410d066e4.md) · *ft*
 - [The life-changing art of making facial prosthetics](a36bc9ed-f475-4ca8-9c87-3fa2d109f16f.md) · *technology*
 - [West Bank Palestinians live in fear of settler attacks](99f940b3-7210-4f37-b178-c8646db00010.md) · *ft*
 - [Lloyds rebuffs Barclay family’s latest £1bn attempt to regain Telegraph](fa336412-ad3a-4b3e-bef1-894c08413573.md) · *ft*
 - [The reawakening of Whiteley’s](1a1b1dea-7843-4593-b293-e77d04078e8b.md) · *ft*
+- [BlackRock study finds gender-balanced companies outperform peers](f8b902b9-ca9a-42db-a3cd-97fe2cc13863.md) · *markets*
 - [Japan’s PM Fumio Kishida bets on $113bn stimulus to tackle inflation pain](0f1deddc-0862-45d1-b754-d594c79d5f18.md) · *ft*
 - [The Fed won’t rely on the market](c5a46c1c-839a-479e-bb16-8868bc1b4f00.md) · *unhedged*
+- [FTAV’s further reading](fafcc136-74b2-4cda-8976-1d0aa25ca24e.md) · *alphaville*
 - [Why Ursula von der Leyen needs the Balkans to believe in EU membership](1a3d54b3-c152-4513-bc15-ec90653b7eab.md) · *ft*
+- [BYD gains ground and the US races for AI rules](4aac87a3-822c-4bdc-88bf-39dd87de6c6d.md) · *technology*
+- [Shell boss to focus on shareholder returns as he shuns megadeals](33d85337-9ea5-4303-a9ce-7278770d5c0a.md) · *markets* (equities)
 - [Novo Nordisk’s sales of weight loss drugs soar](2c816484-ba1f-4d83-a1c6-eb4a4689a535.md) · *ft*
 - [Media today stops politicians facing both ways on divisive issues](d8839899-6732-42bf-acb2-7ba5de1f0fd3.md) · *ft*
 - [Revolut names new UK boss as it waits for British banking licence](c49e88d9-3633-4021-91ab-259cebb40575.md) · *markets*
+- [Developing countries need up to $387bn a year to adapt to extreme weather, says UN](d61425c5-0707-40bf-964b-4725a123d355.md) · *ft*
+- [Collectors adopt a more cautious approach](5ef0e672-7a79-4abd-a06f-2faea3003e0a.md) · *ft*
+- [How Lithuanians are preparing to stop Putin](d8c14f56-6f4d-430e-9d68-269202c21d84.md) · *ft*
 - [Frenchette, New York: ‘I was looked after in a way I’m unused to in the UK’ — review](5c7e927a-f145-4ab9-ad64-5f6bfb5a5848.md) · *ft*
 - [Volcanic by John Brewer — Vesuvius and its many visitors](16060fa1-4512-476f-909a-b9083283467b.md) · *ft*
 - [What the US got right that Europe did not](7240265e-0157-428b-9c47-fb07c360dfc2.md) · *martin-wolf*
@@ -38,22 +50,28 @@
 - [Moderna shares hit by quarterly loss and waning Covid vaccine demand](e580fad1-29c0-4bbd-8e79-d7298d4da49e.md) · *ft*
 - [Sainsbury’s says annual profit will hit upper end of forecast](d364f625-ff4a-4147-8b31-f4bdec39d2d5.md) · *ft*
 - [Deckers Outdoor: lace affair leaves sole mate well-heeled](042ac987-efa9-41e1-bc94-b929e616f563.md) · *lex*
+- [Stocks rally and bond yields tumble as investors trim interest rate outlook](3dd4ed1c-3586-4ac7-81f9-16fa1daa7dc9.md) · *markets* (equities)
+- [Venezuelan opposition leader vows to contest election despite ban](d79927fa-5d71-465e-a4bc-eb869018d83c.md) · *ft*
 - [Van Gogh’s final flourish — an unforgettable exhibition in Paris](28a3bd28-d847-41e9-90be-a13a59ad5cfe.md) · *ft*
 - [Germany bans Hamas-linked groups](59777e39-06bf-431f-9078-10d46c00c28a.md) · *ft*
 - [BT warns over broadband customer losses as competition hots up](bb8488ad-ef87-4190-9609-4b88b1e4df20.md) · *ft*
 - [JLR sees improved profitability on rebound in Range Rover output](c12888a2-dcd5-4ab9-abf6-70a245bf7ee6.md) · *ft*
+- [Bridge: To succeed, the positions of missing ace and queen must be identified](557118e6-6498-419e-acf4-77814dc7fcd5.md) · *ft*
 - [Former FCA boss warns of risks to investors from UK plan to regulate crypto](723b5753-06e1-4cd8-a629-dd795f9068f2.md) · *markets*
 - [Strong demand for first-class air travel lifts Lufthansa](cc5188fd-e90c-4019-841f-8ae35bd4f09d.md) · *ft*
+- [Why is it so hard to work out how much money Taylor Swift is making?](630a62f2-7117-43e5-89a3-3e16e73c99b6.md) · *alphaville*
 - [Ferrari hybrid sales overtake traditional models](9a9fb4a2-602e-42b9-911f-4588fa00ed61.md) · *ft*
 - [Greensill insurer IAG turns fire on rivals in battle over investor losses](f68f9ffa-b942-4ffe-8f1e-3750361c3ab0.md) · *ft*
 - [FirstFT quiz: the week in news](17e3ba3b-52cc-4a06-8788-a31f66d655f6.md) · *ft*
 - [India must avoid squandering its economic potential](91d10258-42c5-4f5e-b69a-8df9b4fa466a.md) · *ft*
 - [Ørsted troubles mount as S&P threatens credit-rating downgrade](3b094219-4a83-4b91-9488-614bae441f99.md) · *ft*
+- [Meet Sandra Hüller, star of two of the year’s best films: ‘Anatomy of a Fall’ and ‘The Zone of Interest’](14e11af2-8f3a-4a34-9c8f-da99629d4848.md) · *ft*
 - [UK supermarkets: market share gains invite ‘Tescopoly’ comparison](3aa87882-0b57-4f46-9496-d469290ca88c.md) · *lex*
 - [Ex-Lionsgate UK boss to channel $150mn into British film and TV](2651310d-fdc0-4276-a4a2-6d7e0a91f734.md) · *ft*
 - [Israeli cabinet clashes over payments to Palestinian Authority](b1a67af2-8562-46f3-aa53-4469011f5b7c.md) · *ft*
 - [Cedar Fair/Six Flags: rollercoaster groups huddle ahead of trouble](6c3fc7e6-b314-450c-82a8-84e6bebf01f4.md) · *lex*
 - [How can blockchain platforms make currency trading cheaper?](10d1d7ed-6ae2-457a-a901-ff1937ec0f8f.md) · *markets*
+- [Statistics agency steps up efforts to improve key UK jobs data](4550419e-26b8-4044-8981-9dceab426419.md) · *ft*
 - [A museum director’s guide to Shanghai](0458a686-38ee-4fe0-bca6-aed9b4499c31.md) · *ft*
 - [Fingernails film review — Jessie Buckley and Riz Ahmed star in romcom with a sci-fi twist](6ffbf676-4255-481b-84e3-0c78b9a1229d.md) · *ft*
 - [Rustin film review — focus on a forgotten civil rights activist](38e76aea-f839-4ee1-b104-cd383e84f10c.md) · *ft*
@@ -61,16 +79,20 @@
 - [How to Have Sex film review — from dayglo hedonism to dark night of the soul](118efeb9-8ce8-4d43-9551-1c3ea0b8577f.md) · *ft*
 - [SMEs feel the squeeze from Brexit](acde022a-556b-434c-85f7-1d0af7361db2.md) · *ft*
 - [Technip Energies defends Moscow exit as it insists it complied with sanctions](c7dd8c3d-736d-4731-9fda-e9a81f3e5856.md) · *markets*
+- [Step aside world, the US wants to write the AI rules](e605dc93-545e-4fe8-b9cf-7cd5a88b49ed.md) · *technology*
 - [New Atos investor calls for review of asset sale to Daniel Křetínský](1b1675ef-1704-46cb-8d54-949cd47367e0.md) · *ft*
 - [Atos/Křetínský: Dan with a plan sustains a mauling](8c340a20-f476-470c-a60d-8620f4ffec0a.md) · *lex* (technology)
 - [Amazon earned $1bn from secret pricing algorithm, FTC alleges](4007b106-0748-4417-81d8-6bdc61800ffe.md) · *technology*
 - [Tens of thousands of Afghans flee Pakistan amid crackdown on migrants](407e5657-cd52-47db-843b-ff4b0dc79d93.md) · *ft*
 - [Smart rats show human-like powers of imagination in neural research](5374e443-6523-49be-bc55-61febb9a92e9.md) · *technology*
+- [Corporate bond trading enters the 20th century](dcad0646-757e-4c4a-b336-4e12adc8bcfd.md) · *alphaville* (markets)
 - [Eric Trump spars with lawyer in New York attorney-general’s fraud case](d258f418-d03e-4653-8029-04f57123834b.md) · *ft*
 - [US targets China, Turkey and UAE in latest Russia sanctions](d5cf8b2f-27f0-42ee-b22b-695eca7122e1.md) · *ft*
+- [Britain’s unreliable labour market data](f69f9a1a-71e4-4c00-8228-6ed9f76c26a9.md) · *ft-view*
 - [AI companies agree to government tests on their technology to assess national security risks](8bfaa500-feee-477b-bea3-84d0ff82a0de.md) · *technology*
 - [Sam Bankman-Fried takes the stand](3510d1fd-c48e-4ed9-bcc6-94e2e6886cd0.md) · *markets*
 - [Andrew Bailey vows to hold the line on inflation in face of sickly UK outlook](2a135678-57dc-400f-8e84-85eb09579368.md) · *ft*
+- [Australia seeks reset with Xi Jinping while balancing ties with US](3fd85427-a3ab-4960-80d7-4497e2d7c5f7.md) · *ft*
 - [Apple fails to dispel worries over hardware outlook and China sales](6d19ef61-8d1d-4afc-832a-b2d3524d665c.md) · *technology*
 - [Sam Bankman-Fried takes the stand](2db1d8a3-7e88-40d4-a80d-418dbe9cb629.md) · *ft*
 - [What the end of Japan’s yield curve control experiment means for markets](d3a2dcf2-042b-4df3-b263-7785d3cb70e8.md) · *markets*

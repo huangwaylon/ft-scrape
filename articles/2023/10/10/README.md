@@ -1,6 +1,6 @@
 # 2023-10-10
 
-166 articles · [October 2023](../README.md)
+171 articles · [October 2023](../README.md)
 
 - [Saudi-China collaboration raises concerns about access to AI chips](2a636cee-b0d2-45c2-a815-11ca32371763.md) · *technology*
 - [South Korean regulators vow to curb ‘theme stocks’ craze](f6244268-a99d-4f63-bbff-a9683bc0ca82.md) · *markets* (equities)
@@ -56,6 +56,8 @@
 - [Day four of Israel conflict as it happened: Israeli army fires back following ‘launches’ from Syria](ae453957-7697-433f-b3c8-421e930f2b27.md) · *ft*
 - [Day four of Israel conflict as it happened: Israeli army fires back following ‘launches’ from Syria](ae8115e0-5fa7-4412-8541-cc9ca80ecfd5.md) · *ft*
 - [Day four of Israel conflict as it happened: Israeli army fires back following ‘launches’ from Syria](c1b080cd-5e51-4ec5-958f-9c2434f7f6f3.md) · *ft*
+- [Day four of Israel conflict as it happened: Israeli army fires back following ‘launches’ from Syria](f2aecc58-5184-4ef8-ab88-fbfb2437f5b0.md) · *ft*
+- [Day four of Israel conflict as it happened: Israeli army fires back following ‘launches’ from Syria](f347bd36-da1e-4e85-b549-ebf6ea5061a0.md) · *ft*
 - [Day four of Israel conflict as it happened: Israeli army fires back following ‘launches’ from Syria](f7bc7756-1d97-4cb2-906c-40a7d8fd5b38.md) · *ft*
 - [FTAV’s further reading](741304f5-21d8-406e-9949-94031f14d77e.md) · *alphaville*
 - [IMF urges central banks to remain firm on inflation](acff8ce0-61f3-4ddd-9dde-61a933ee70c6.md) · *ft*
@@ -131,12 +133,14 @@
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](05ef2d8c-f6c3-41b0-ada3-7791b24d8447.md) · *ft*
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](0cb08848-4f5e-427d-9c6c-5c6882ca0045.md) · *ft*
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](1a6dd274-09a3-4dd9-a62e-f2de72b54ac0.md) · *ft*
+- [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](239bf5e8-340c-41d2-b4ca-be02f9e4fde3.md) · *ft*
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](3aae902c-a6c7-458c-99a0-9901a30f6905.md) · *ft*
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](3bbccb9e-70c2-4ac4-9f4b-727436c19272.md) · *ft*
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](3f50baa0-de1c-4e93-bbaa-e8fdb2378c15.md) · *ft*
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](402beb54-3697-4528-ac8c-4286dd881180.md) · *ft*
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](46c4ed97-c1cf-4e7d-a2ee-cd1fdcd446a4.md) · *ft*
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](4abd2797-2be0-4321-87a7-d0571a98f145.md) · *ft*
+- [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](4b4da7b9-0433-4bd7-a7ae-6d2a77fb7d06.md) · *ft*
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](50a3791f-0804-4b5b-952a-b29b81744f71.md) · *ft*
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](52f06cee-055c-45ef-8e5a-a59ba01ef6a9.md) · *ft*
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](55c5d7aa-ca34-4f94-b53e-91e60aef7a6b.md) · *ft*
@@ -161,6 +165,7 @@
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](c33c9af8-df95-4441-87d2-6737e7de7f14.md) · *ft*
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](c451b197-4549-4e0e-818a-091de6cf6b2f.md) · *ft*
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](cc2f06ad-ba22-4c03-b1a6-26c5d09bf7d6.md) · *ft*
+- [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](d019eb9c-11cd-4ce2-9212-40e591f70e58.md) · *ft*
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](e220367d-a7e3-48cf-9ed1-79d6084b19a7.md) · *ft*
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](fa1baa20-7134-472b-aa26-8e56af0cf421.md) · *ft*
 - [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](fd385866-0902-4850-b0eb-eae75af2c96d.md) · *ft*

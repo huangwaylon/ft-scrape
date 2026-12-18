@@ -1,6 +1,6 @@
 # 2023-10-31
 
-94 articles · [October 2023](../README.md)
+135 articles · [October 2023](../README.md)
 
 - [Correction: Blackstone](e7bb7b63-9aba-4781-93d1-bacff0e2732e.md) · *ft*
 - [Letter: This lib­rary books returns policy deserves atten­tion](49fc4afe-57e9-4eeb-a952-e1a3a280ce76.md) · *ft*
@@ -9,14 +9,20 @@
 - [Frequent ‘buy now, pay later’ users more likely to be in financial straits](c3273136-20fd-4b49-ab31-105fcac7d917.md) · *markets*
 - [UK shop price inflation falls to lowest level in more than a year, data shows](9001a37d-a981-47f2-acad-d5fe679f31fd.md) · *ft*
 - [Letter: EU approach to land­ing slots will not foster air­line com­pet­i­tion](3b4a108a-9907-4cf5-919b-b296127c27c1.md) · *ft*
+- [Halloween 2023 delivers its seasonal horrors](984c8a9e-6dc9-4953-8b8f-a12eb73cfa64.md) · *ft*
 - [Sunday Number 20: News Puzzle](3abbf067-a32c-4e66-aac7-d88c429e2823.md) · *ft*
+- [From Brooklyn to Albany, the Hudson eyes a commercial revival](66e98265-5c8c-462e-8221-8e16cc9ff3b4.md) · *ft*
 - [UK government outlay on temps and consultants jumps over five years](cfa1cf85-b7ed-400b-8970-b3914c768bac.md) · *ft*
+- [Israel pushes deeper into Gaza](7ecc4798-e92a-40fa-97e7-afe13bb918df.md) · *ft*
 - [Coming soon: Superintelligent AI](3576b24f-d9ef-42ca-9662-0a0dd02850d9.md) · *technology*
 - [Credit scores: when a small debt becomes a big problem](a66883cd-9cb3-4df2-8349-c8fcac069acc.md) · *ft*
 - [Family Meal — a sensual immersion in loss, grief, food and sex](c3990ec2-a1f6-4146-8a21-c4fe87513d0b.md) · *ft*
 - [Russia tightens capital controls on western companies](e0216489-a57d-46d2-90b9-b2e26b0a9973.md) · *markets*
+- [The world needs a better cross-border payments network](811a0638-7873-4e68-8658-295ff2ade8a0.md) · *markets*
 - [The struggles of the offshore wind industry](00e8af58-f2b4-4d91-9c6e-bd2045c22c20.md) · *ft*
 - [Beko owner warns of ‘very tough’ 2024 for Europe’s home appliance market](256a6a6c-e355-44d3-b8b7-a6cc90996d3a.md) · *ft*
+- [Taiwan rules on dividend ETFs will not deter investors, experts say](5283ca0d-350b-442a-bd8f-c546b4ac601f.md) · *markets*
+- [The roadblock to a $69bn mega-deal](b54b2b2b-5724-4acc-b591-95bb3cd5d57e.md) · *ft*
 - [Military briefing: How Hamas fights](913d366e-0ace-4463-a004-d293aa49c673.md) · *technology*
 - [Supercharged Tesla and Nvidia bets sold through single-stock ETFs](33400344-89f3-4a99-89be-b112041e5afe.md) · *markets* (equities)
 - [What antisemitic attacks in Dagestan say about Vladimir Putin’s Russia](3da1eb7b-318c-41f2-8ec3-07e19bdcbb59.md) · *ft*
@@ -24,15 +30,20 @@
 - [The only wine is Essex](25be1d6e-8556-4f12-9879-dece4a19746a.md) · *ft*
 - [Boom time for the $110bn a year industry keeping airlines flying](a195230f-5632-4cac-9e04-adb0051002f3.md) · *ft*
 - [We might be surprised by our reactions to generative AI](bcce0a15-9e16-4f6d-ac45-9a69700cbc8f.md) · *technology*
+- [Five of Vancouver’s best ‘sea to sky’ adventures](245b7bea-457b-4a98-932d-fa39fe863dc8.md) · *ft*
 - [China leads record central bank gold buying in first nine months of year](abc39431-1755-4906-b11e-ee9e53baadfe.md) · *markets*
 - [Why the EU and US are still arguing over Biden’s $369bn green subsidies](8549fc40-74d8-44d7-971e-42f33e32acd7.md) · *ft*
 - [Samsung foresees end of punishing memory chip slump in 2024](27ae2cf3-9671-46bf-b84f-a2bf634c534d.md) · *technology*
+- [BoJ sets stage for end of bond yield controls](cead9f9c-89ba-4da9-856b-6e8e9aa7473d.md) · *markets*
 - [The mystery of Disney](9d2d41a5-4e2a-47be-92d3-5b60a0483815.md) · *unhedged* (markets, equities)
 - [Israel hits Gaza refugee camp in strike against Hamas commander](f91e6d02-cc71-4f0a-8f4d-abf335dd91fd.md) · *ft*
 - [Vodafone to sell Spanish business to Zegona for up to €5bn](117a9620-f105-490d-b96e-5bd2f06c1670.md) · *ft*
 - [FTAV’s further reading](541aabc1-c6a2-4ea8-9220-be7a01414c7f.md) · *alphaville*
+- [BP boss dismisses speculation energy major faces takeover threat](412a5b32-e320-4f64-bd20-1aff294a9715.md) · *markets*
 - [Nobody puts bonds in a corner](eea75938-91e8-4308-96d9-e688c8f88fee.md) · *alphaville*
+- [Covid inquiry won’t topple the Boris Johnson myth](ffc6ad8f-117c-4825-a37b-c77282d32719.md) · *ft*
 - [Bitcoin: trial of SBF is no match for ETF enthusiasm](abd4283d-ee7d-41a2-9426-42b9d3e129cd.md) · *markets* (lex)
+- [Government orders U-turn on rail ticket office closures in England](cf8133d0-8578-49e7-9850-4fe82fc39958.md) · *ft*
 - [Fifa names Saudi Arabia as sole bidder for 2034 football World Cup](10be1cb5-8ed1-4a11-9ad2-adb46a3bd3ed.md) · *ft*
 - [US carworker strikes cost Stellantis €3bn in lost revenues](0ece1bec-578c-4d40-a420-8c8a4650fed0.md) · *ft*
 - [Eurozone inflation falls more than expected to 2.9%](03ac15ba-76f7-4e31-b835-f9c6e5e9402e.md) · *ft*
@@ -41,38 +52,60 @@
 - [Giorgio Armani on the joys of unisex](877f990a-62ff-4788-8808-9df96cba401d.md) · *ft*
 - [UK hit by ‘widespread failure’ in Covid-19 response, inquiry hears](de6c2cd8-e367-4c04-aa85-2803d2c485fc.md) · *ft*
 - [Madrid considers Telefónica stake as Saudi group builds holding](84226c55-2c92-49d8-afca-037397bff7fe.md) · *ft*
+- [Blackstone sells stake in €4bn Spanish hotel chain to GIC](e85d4f49-0ce5-4d37-902d-eaa49c58791c.md) · *markets*
+- [New listing flops drain optimism for IPO market revival](f25f42ba-c5ad-4dd7-8436-938a0de76d21.md) · *markets* (equities)
+- [Judy Chicago, New Museum review — feminist artist finally takes her deserved place in the modern canon](e6a63b61-b8be-453d-8e7b-d766c296eb0f.md) · *ft*
+- [Company insolvencies in England and Wales at highest level since 2009](9a6a0001-cadc-4506-bfab-cc2ce7bab4a7.md) · *ft*
 - [Chess: World elite battle rising stars in Isle of Man](f593d89b-7468-4a6c-8851-99063daaae02.md) · *ft*
 - [Central banks hold interest rates at a scary time](e0ce9161-a970-480b-b6d9-39ea8217fec4.md) · *ft*
+- [Europe is still the soft underbelly of the west](608dfa9b-35c7-4d12-a347-d799da993399.md) · *ft*
 - [Orbital — astronauts with a god’s-eye view of Earth](9a2f266d-7a08-4e6f-a653-cef9218f630e.md) · *ft*
+- [US strikes four African countries off preferential trade list](9a88e62c-a8c4-4371-8ca0-3bf0e21e9fb1.md) · *ft*
+- [Odey Asset Management to close after sexual assault allegations against founder](432dbfef-71fd-471e-9e05-a81b1a46f3a6.md) · *markets*
 - [Five stars for Staatsoper Hamburg’s thrilling, disturbing Salome — review](767ede9d-2ebf-4e48-9371-c26adc32e361.md) · *ft*
 - [How to fix London’s markets (if you get a chance, no worries if not)](aefee063-2b93-47c4-9c40-88e8aafea742.md) · *alphaville* (markets)
 - [South Africa’s victorious rugby team lifts a troubled nation](a177cd89-43aa-4b5f-b1b9-64ff78796753.md) · *ft*
 - [Police shoot veiled woman in Paris train station](66c4afd3-a10c-47cb-a6d4-12c037bed1db.md) · *ft*
 - [Brian Eno and Baltic Sea Philharmonic review — beauty and consolation](df2848d8-f30e-43c0-ac3e-9051ddd9a8a2.md) · *ft*
 - [Donald Trump lender Axos hits back against short sellers](b24bbdce-58d2-4656-92e5-36a1deb34067.md) · *ft*
+- [Vodafone: mobile operator says goodbye to its pain in Spain](42b1e0a4-5809-446e-b34f-05df882a8f29.md) · *lex*
 - [Toyota to invest a further $8bn in North Carolina battery plant](f853edac-d7bb-4fcc-bcee-4cba1c256b9e.md) · *ft*
 - [There can be no AI regulation without corporate transparency](c325fcdd-ab29-4cd3-9a74-6cc52b28ff5f.md) · *technology*
 - [Germany’s liberals under pressure to pull out of ruling coalition](02820600-bd80-4627-a3b9-355b7f6478e4.md) · *ft*
 - [English councils warn of soaring cost of preventing homelessness](585d6ff3-416d-46da-9dac-32d0172f3809.md) · *ft*
 - [BP: troubled waters mask strong position in oil production](bdf231b0-75e9-4eac-b703-6f65dca3e182.md) · *markets* (lex)
+- [Twenty-Seven Perspectives at Sadler’s Wells — a dance to the music of deconstruction](b005c4a4-ba2c-4de9-8e77-52bcccb3bd51.md) · *ft*
 - [AB InBev: buybacks are a stronger signal than advertising noise](c1871b45-4f08-4d3a-8574-261171cffd24.md) · *markets* (equities, lex)
+- [The economic consequences of the Israel-Hamas war](effaa755-3379-42f5-8d54-91ca66c1a0a7.md) · *markets* (martin-wolf)
 - [Yen under renewed pressure following BoJ policy tweak](68689510-c413-45ea-91c4-f28cc5f47c4b.md) · *markets*
 - [Lee McQueen’s Sarabande artists spread their wings](abb70b5e-baf2-43a0-95f9-bf31bd56dc7e.md) · *ft*
 - [Bankruptcy: grave-dancing bankers and lawyers gird for fee bonanza](dc27d294-5865-4e9f-8125-279c7a746ce9.md) · *lex*
+- [China signals tighter Communist party control of financial sector](7b174dfd-2417-4a46-8481-f6255348e2a2.md) · *ft*
 - [Carlsberg CEO warns of weak sentiment and blasts Moscow for seizure of subsidiary](094741e0-a3c9-4ef2-9880-b89a5c31036e.md) · *ft*
 - [FBI says Hamas attack on Israel inspiring ‘new level’ of terror threat against US](e1758abc-df4c-49d4-ad4f-3f7b5f143305.md) · *ft*
 - [Glimmers of hope in tackling dementia](95291045-e65d-43e8-8a82-d435ee99682d.md) · *ft-view*
 - [Satellite images reveal Israeli forces’ path into Gaza](0e1fb7a1-8547-48d0-b4d6-bd30f566a8a7.md) · *technology*
 - [Why so down, S&P 500?](9c15039d-dc3e-4bdf-bcd7-70df56dda664.md) · *markets* (equities)
+- [MHI plans global defence sales push after Japan expands military budget](5216d83a-1590-4eac-8fee-5104959ad004.md) · *ft*
 - [US real estate agents liable for $1.8bn over broker fees on home purchases](1bf18bda-952a-4bfc-b945-16da7a119357.md) · *markets*
 - [How Scandinavia cracked the productivity puzzle](79db999c-aac7-42b9-90bf-ff5e7180d2d6.md) · *ft*
 - [US media veterans back new trading firm with financial news arm](8550d1fe-569b-479c-b5b3-622716eda167.md) · *ft*
 - [How Scandinavia cracked the productivity puzzle](a99b2ac5-a086-49ac-bc14-75ee76792d76.md) · *ft*
+- [Billion-dollar airport whets Cambodia’s appetite for Chinese investment](ee671247-88c3-4d59-a8fc-8f8afb088b8e.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](0529b718-5c63-40de-bb6c-f1f148538fda.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](0b58c867-a6d8-45fa-b5fa-7fcef0ac03a1.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](1aa1ce0f-8837-40bb-babd-200e702b19ac.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](1dd6f7d1-4e05-4083-af36-7b791c2c94db.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](2717789e-61ee-4c4b-9c09-7effc9dc03ff.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](36d03dd6-c53f-4314-97d7-54915842cbbe.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](3ab54477-42a3-4258-8405-9a4991f12ac9.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](3fb791d2-15fb-48a9-80b2-b296e942dba6.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](4ae5251c-7af4-4330-b768-3930d22e2c59.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](4c0ae9f7-2bcb-45c1-b37b-86240b2b463c.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](4f7ffd75-27d7-4915-bcd3-85c62fc6223e.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](502983c2-da72-4ec2-aa7e-53f7a419a1f2.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](54bc3a31-6854-46eb-9f1b-5d8af75bb813.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](54cb1cc2-f468-41bc-ac37-832dbd5af54c.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](553dae0b-3e6c-481b-bc7d-965631fcffe6.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](6a747736-0cd0-4379-9025-9d6dd47b3ffc.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](6c826b79-a58a-48da-b34e-73ea65e5c688.md) · *ft*
@@ -84,6 +117,7 @@
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](8fc088fc-89ce-4295-a37c-45bfee10ccf5.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](93d0036e-7086-4855-8cee-c0cfcd19cff0.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](98012cd7-d09a-43cf-968e-1310e843769a.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](9a668ffb-0956-4f7a-8821-15a0d75a245a.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](9d2b418c-0949-4b43-8bfd-967e8f8102a7.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](a53be929-5a93-4f1f-a092-738ba92e0dc1.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](a67dbb7d-f81b-4beb-bae2-dd6bc04f7b97.md) · *ft*
@@ -91,8 +125,15 @@
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](b610bf3c-9226-4092-948d-a121b7f8d47d.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](b9512754-3e05-4c00-81b9-09ff55738ef3.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](c00725e1-ca2f-46a9-bfeb-79e1c4c68f2d.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](c1c13f3b-cc3c-4837-b3d9-c4e27ad7b79d.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](c79339a7-1116-45f5-9f3e-51a7b6ed2b9c.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](c8e60eeb-6e25-471b-a82b-f469dc34bbf0.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](cb19ed27-69c0-4c2e-b06c-a5626a3477ff.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](d154ab1d-5fba-4ff5-b95e-5d440c4b9a13.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](d1ccc558-7b0a-4550-9f31-fa13d4e84559.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](d210a41b-7e3a-4ed1-a092-9eed0c7f9845.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](db19854c-ae29-4278-9ef2-bc4155c5ed94.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](e1b5de05-a221-4737-b738-1061de03baed.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](f04bdc46-1fcb-4e6d-bb40-e1c3799d433a.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](f522c9f8-03f5-4b6c-b203-17f9f5547d5c.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](fcf1d767-290b-4276-b1af-0e8d6645fa0d.md) · *ft*

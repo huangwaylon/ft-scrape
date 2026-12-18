@@ -1,61 +1,89 @@
 # 2023-10-29
 
-57 articles · [October 2023](../README.md)
+85 articles · [October 2023](../README.md)
 
 - [Sunday Number 19: US Puzzle](f93224fe-23b5-41a6-bb08-dfaa706de823.md) · *ft*
 - [Stellantis and autoworker union reach tentative deal to end strike](4430b7ba-d004-482d-a2a1-e7c6a532881d.md) · *ft*
 - [Louis Vuitton juggles volume and value as luxury boom ebbs](dac89fe5-ea26-4c1b-a774-d39cc660b493.md) · *ft*
 - [Eskom chief says South Africa must keep some ageing power plants open](218ecb14-bd1b-41b5-8c1f-d455ea7d34aa.md) · *ft*
+- [Norsk Hydro warns flood of Chinese electric vehicles threatens aluminium demand in Europe](d3539fdc-3430-4137-adce-85f90e32fafe.md) · *markets*
 - [Electoral bonds are a threat to Indian democracy](521b4fb2-6f9f-48ae-8884-d4c0170609fe.md) · *ft*
 - [Seven buzzy new city escapes](9f56d6b7-77a3-49da-85d5-413137702a20.md) · *ft*
 - [Investor frenzy will overvalue AI tech start-ups, says early OpenAI backer](84ac1771-9a0b-4275-936e-eb01f939bcfa.md) · *technology*
+- [Roundabout row piles pressure on Tory mayor over conduct](f29d18c0-9ad1-4568-a569-00f89b1805ee.md) · *ft*
+- [China suffers plunging foreign direct investment amid geopolitical tensions](56294843-7eff-4b83-9fa2-c46fb4ac1278.md) · *ft*
+- [Brexit negotiator Maroš Šefčovič: ‘We are also ready to listen’](7e8620f9-53a7-4bc4-831b-0c47a3a1eaa6.md) · *ft*
 - [‘We need a decarbonisation strategy’: climate shift threatens UK oil refineries](224f8811-1b3f-42b1-b47e-25e878b86297.md) · *markets*
+- [On the waterfront in Tetiaroa](f4bab620-0cd7-44dc-8bcb-172fd6291c9b.md) · *ft*
 - [UK culture secretary seeks to strengthen BBC governance](ea489960-7f0e-416f-a2af-eb2e85349e08.md) · *ft*
 - [Edtech group Byju’s faces shrinking empire with creditors at the gates](850a98a4-1361-4391-ace2-3edb58cb86cd.md) · *technology*
+- [‘A limit on our capacity’: housing crisis leaves Ireland struggling to support Ukraine refugees](88ea6e77-b18e-4388-8280-ccc1ae2ffde6.md) · *ft*
+- [Performance reviews are awful yet unstoppable](d94c4b29-fb76-4985-ba48-26d63cf821b3.md) · *ft*
+- [Military briefing: Israel’s devastating bombing campaign in Gaza](8a56b2bf-8af7-4c87-9012-31882e7d7d59.md) · *ft*
 - [UK home insurance prices set to jump after dire year for underwriters](29383691-2cf4-4006-9bae-8bdc07c64eca.md) · *ft*
 - [Defined Contribution pensions: the lifestyle you ordered is currently out of stock](648295a3-06f9-4250-96cb-7288dd97f171.md) · *markets* (lex)
 - [Well stocked: how to keep order in the kitchen](64234127-0a08-4fc0-b671-ea1b89d21dab.md) · *ft*
 - [Will Bangladesh come to regret its dash for gas?](3ca20f13-7582-4a7b-85a6-3eed0b6cf476.md) · *markets*
 - [Property developer Evergrande faces winding-up petition in Hong Kong](2a6d1251-e4b1-435a-808e-0299155e0269.md) · *ft*
 - [Surging US mortgage rates halt rally in homebuilder stocks](0dd08fe9-072d-44c5-ac7b-9320a4d8d7b8.md) · *markets* (equities)
+- [‘The next domino to fall’: Donald Trump increasingly hemmed in by plea deals](3c7a5dad-6a3b-45b3-9fda-aaf042921665.md) · *ft*
 - [EU and UK seek ban on subsidies for foreign fossil fuel projects](b4d0e4be-aa81-4345-a004-b76cafc5129e.md) · *markets*
 - [Israeli forces expand Gaza ground operations in push to destroy Hamas](fb7f089f-9056-43fe-b8b5-4b4cd9b55162.md) · *ft*
 - [Governments need to become more productive](01cd8915-0fff-48b3-b927-135a63714e89.md) · *ft-view* (technology)
 - [What will the Fed say about the outlook for interest rates?](75311fe1-613c-4582-8954-f0b4f47dea38.md) · *ft*
 - [Regional policy must be at the heart of any sensible strategy for growth](1a63a523-c963-471e-b13e-60655c89170f.md) · *martin-wolf*
 - [In defence of the Gen Z challenge to the ‘work ethic’](c2b4c93b-dd26-4fdb-b271-3fb7ef8e9120.md) · *ft*
+- [‘People are really fearful’: suspicion stalks Israel’s mixed communities](c86952f5-6178-414a-8762-45ac82177f2b.md) · *ft*
 - [Benjamin Netanyahu apologises for criticising Israel’s security services](725ec69a-2e19-4002-aa73-62156d4cfe3f.md) · *ft*
 - [UK insurance brokers back move to cut costs for leaseholders](88e6e7b7-1c29-42e7-b6bc-9ea05fac9f85.md) · *ft*
 - [Aid warehouses looted by thousands of ‘desperate’ Gazans](140deece-ad29-4e7f-8077-a7648e28e077.md) · *ft*
+- [Ken Griffin and Eric Schmidt invest $10mn each in UK genetics database](20badecd-0e25-4526-8b8e-6870a566163e.md) · *ft*
 - [AI policymaking must include business leaders](1c685d20-5f84-4bd0-aa39-346cfcd83db7.md) · *technology*
+- [Elon Musk’s offer to provide Starlink to Gaza aid groups angers Israel](4ef62bc6-0076-43a3-bbac-99b2c0640424.md) · *ft*
+- [‘Jewel in the crown’: Chevron follows Exxon to Guyana’s oil riches](46af09ca-90e2-4d96-b35d-4434ebd93750.md) · *markets*
+- [Fed and BoE set interest rates and oil majors report](f08c9ba5-7426-4143-91a4-79cd9624004e.md) · *ft*
 - [Politics class: Labour lets itself dream of power after by-election triumphs](269e2c89-7251-496c-9418-517f74a0bc42.md) · *ft*
 - [Business class: The return of the rice crisis](6c1433cd-382d-4b2a-b67f-1edd82dd5c11.md) · *ft*
+- [Geography class: Gaza — the history of an embattled territory](bd6774a0-7ebc-4822-bd51-f449e97b9e9f.md) · *ft*
 - [China tech IPOs decline as regulators turn tough on start-ups](6d6515b1-051a-40ac-b8e9-d9729241f589.md) · *markets* (equities, technology)
 - [The tactics behind Israel’s ground offensive](92a31b6e-a5b7-4533-96ed-89d14e6c2b14.md) · *ft*
 - [FirstFT: Israel expands offensive to target West Bank](9256ead6-6a3f-4639-8cce-6ea0fc428aed.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](00534ab4-d6ec-4c99-b439-961282a16d59.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](01369f8f-6a31-4aef-a774-3bb305832f3b.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](06d527bd-e7d2-403f-a14c-06bdc13c98b9.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](09c46bef-6bc2-4bc3-b6f8-e6da92fce308.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](0dde5a79-6e97-493d-a2fb-d6398f6597f5.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](14b4e5d5-740e-478c-8df4-c95445bff43d.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](17a3664c-0b28-4d09-99cd-a1da6b5ff04a.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](1bebf0e3-4016-4455-9bc4-627b96740e01.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](216c175f-b7f3-4831-b22f-d6ffd77c5d87.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](2506e686-6e69-4fab-8182-1ce8f601a32f.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](3ff4bdb0-0757-41dc-954f-79316d3550c6.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](4dbf0898-4ae3-4d08-b1d0-2e513b8785ba.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](4ec55da0-a518-4804-bb84-b7d9db93840f.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](592e0693-2cfb-4244-8cd0-0e038180af63.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](7ff7d210-3956-48b0-bca3-b097502c16e6.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](8259fe4c-35ee-4cc7-b712-2887216896fe.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](90c5ef80-8062-4505-8ccb-069707aa4bb9.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](917f5521-7e3c-4268-aa94-d50d0812b36a.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](91bd4cdc-5716-4f53-970a-2a4df665d2b8.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](93c05557-e675-432e-b252-ec159b0606d6.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](9d713456-3468-4bfa-b8e2-6a23285e3389.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](a3cdff51-09df-4426-b73c-550bc33036e8.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](a5148239-eded-41e6-92ff-6b0cf85b6a33.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](a94fcfe2-9c77-4694-815b-cec40452486d.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](ac7d1d6b-2678-4655-81b2-1880e9618a4b.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](b2eb304b-fd49-4088-93a4-88f1bf814d42.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](bdb86bee-21c5-4fed-83e5-900ade391931.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](c08572d3-a86d-42f0-a574-deb6f0df397c.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](c8aee92c-5898-46a2-a78f-d43e37c55252.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](c8cd2b6b-dae5-4425-8d1b-7150475eb1ef.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](ca7474ce-6f66-487d-aa8b-edb13bbcabf6.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](cbddc86c-9257-49fa-9ab7-51719ec2fe50.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](cc4d45d9-da1e-4e98-8257-50bec9420f99.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](d7cf61de-9625-4166-9c85-a7684163d4c8.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](dcce0107-6cb0-44ac-a06c-7cfb12826eb0.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](df84ebfd-83c6-4d3e-9ee9-767a3d4b4daa.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](e0f2dcae-c965-4b98-a4a5-c8e92973ae6b.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](eb259b09-fe41-4b0b-9f06-7552231afe02.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](f3812f91-6f6e-45e5-b400-b496f7df8a17.md) · *ft*

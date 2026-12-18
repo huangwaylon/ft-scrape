@@ -1,52 +1,93 @@
 # 2023-11-10
 
-49 articles · [November 2023](../README.md)
+90 articles · [November 2023](../README.md)
 
 - [Letter: Don’t let hydrogen distract us from better alternatives](c543c402-080b-429d-b98f-11a18f41cb7d.md) · *ft*
 - [FT Crossword: Number 17,571](ffaa4e0f-0ba4-4626-9837-21a6a5bead6c.md) · *ft*
 - [Letter: Businesses say ‘give us self-policing over red tape’](ced5a4cf-1685-40fb-9c81-e97cc1b29404.md) · *ft*
 - [UK is a ‘leading enabler’ of central Asian kleptocracies, say MPs](e10f9c19-2e85-4355-a15c-155d983b0b78.md) · *ft*
 - [New Lord Mayor of London vows to reach out to Europe](cb8b0d89-f72f-48e7-8a09-00656ad4b022.md) · *ft*
+- [Letter: Time Spain considered a full-fledged federal system](2c7d22f8-7c78-4df4-bd80-004d035fcbe1.md) · *ft*
 - [Letter: EU needs to rediscover the vim and vigour of its 1992 project](b8816c66-5b1e-4225-81d2-fbafec38a415.md) · *ft*
+- [Demand for global flights falls after Hamas attack on Israel](59457f5a-c618-44de-893f-0e36cc3fa980.md) · *ft*
 - [Hong Kong tests China’s tolerance with Asia’s first Gay Games](04e78551-ea29-48f2-a3f4-f854e28d2f21.md) · *ft*
 - [UK’s flagship vocational qualification failing to attract students, colleges say](02dd57c0-9ca4-4973-a30c-39d8cb03dcb0.md) · *ft*
 - [Coming soon: Superintelligent AI](a923d838-a5a6-4c65-9eec-94d6cd0fcc2a.md) · *ft*
 - [Vestas: the wind turns for turbine manufacturer](9989f8a4-e8b0-44b1-9313-6cef1cab4c86.md) · *ft*
 - [Luxury ecommerce groups lose their sparkle after top labels play digital catch-up](28cc91c3-a87c-4149-ad15-8e8df4284e49.md) · *ft*
 - [Robbie Williams, Netflix review — the polished inside story of the megastar](b023e5dd-8f33-4855-8cfd-eb48ee9f127d.md) · *ft*
+- [Exxon and Chevron deals point to Big Oil’s needed shift](1a513172-967e-4e5a-a590-c5cb2e3ea46e.md) · *markets*
 - [The luxury wreath that lasts forever](0003df8c-6edb-41eb-a3bc-5740cb81d922.md) · *ft*
+- [Russia adds more than 3tn roubles to its budget](04bd3730-e8b4-40da-bc10-131843534504.md) · *ft*
 - [Scottish Chamber Orchestra delivers a bracing recording of two Mendelssohn symphonies — review](e3347a6a-ab18-425c-8a7b-afee4e14fdd1.md) · *ft*
 - [Israelis grapple with the collective trauma of October 7](41b4f29a-f4d1-4a4d-8f66-f8e06cbf5745.md) · *ft*
+- [The secretive Texas oil groups that are prime targets in M&A race](56fb38de-5729-431d-86ab-a76920df6387.md) · *markets*
 - [Investors pull record sums from corporate bond ETFs as lending rates soar](b4997b4d-2b9c-4957-a654-13e16d94f4dc.md) · *markets* (equities)
+- [Investment trusts: a sector under siege](a1a0b2fb-ca95-422c-99d1-9f78ed07ecb3.md) · *markets*
 - [Prediction markets can tell the future. Why is the US so afraid of them?](9108f393-6a45-41a3-bd76-20581b19288e.md) · *ft*
+- [‘There’s no TV screen keeping you safe’ — Stranger Things and horror on the stage](6fbfb6f6-49c0-4468-b85e-35855f7da3ad.md) · *ft*
 - [How the race to host the EU’s latest quango got tied up in high politics](12ae5b8c-9c2e-4c09-9e40-45cd12f829f3.md) · *ft*
+- [China’s biggest chipmaker warns geopolitics is stoking global glut](30e61fb3-ac48-4ece-94fb-af0c3763d99c.md) · *technology*
+- [UK economy stagnates as high borrowing costs hit activity](612f774d-2d60-4bd3-adb0-ecd1f53fa953.md) · *ft*
+- [Chase and Status return to floor-quaking drum-and-bass in 2 Ruff Vol 1 — album review](7796593c-08ac-485c-afe9-a45ac2c283bb.md) · *ft*
+- [Richemont’s profits disappoint in latest sign of luxury industry slowdown](2699f3c0-78b4-4f73-880e-629375282f73.md) · *ft*
+- [Diageo warns of hit to profits from slowdown in Latin America and Caribbean](054efdd1-3dc6-46d4-90b4-f21428960031.md) · *ft*
 - [Australia offers Tuvalu residents climate change visas](c728cdf9-cfc0-4c4c-a900-5d8b4f61fcee.md) · *ft*
 - [16 presents for gardeners and nature lovers](2e86ea96-c710-43ca-b35f-f4cf7e3bd1dc.md) · *ft*
 - [Great gift ideas for gourmets](1ffcec52-2bc2-4fc2-8fcf-42794f3dc0ff.md) · *ft*
 - [Party looks to shine in](32eabd39-c522-4837-a0cf-e73ecc396879.md) · *ft*
 - [At home with the Flakks, on the fjords of western Norway](628163e3-8cbf-4d55-b889-31d53173a620.md) · *ft*
+- [What to buy a beauty addict – as chosen by an expert](65e285a3-3ce2-4b19-b22f-20f1b334539d.md) · *ft*
 - [18 fabulous family-friendly presents](d2525762-69a8-4324-9ff3-44c81bf47747.md) · *ft*
 - [HTSI’s holiday gift guide 2023](1a5e5a74-6439-461d-bedd-3709a0ac2c49.md) · *ft*
 - [A night at the museum](c2e800d3-b80b-465c-a0b9-557749dddb62.md) · *ft*
+- [What to give the host with the most](ac0e62ff-de09-47ec-8987-d4bb4b480abd.md) · *ft*
+- [16 buys for stylish guys this Christmas](a1012bd2-1880-4b5d-a7e5-21c9e910255e.md) · *ft*
 - [PinkPantheress: Heaven Knows album review — conversational songs keep us listening](0ab6e365-c02b-4951-ad22-3aba29db3bfa.md) · *ft*
 - [Verneri Pohjola: Monkey Mind album review — acoustic jazz meets EDM](64910fb5-3d22-4664-95a3-1fe37b14ba57.md) · *ft*
 - [Emma Stone and Nathan Fielder play cringy influencers in tricksy satire The Curse — review](b4f47a2e-ce16-4259-a360-9fb7491b003a.md) · *ft*
 - [House museums #42: Museo Fortuny](f5318ab9-953d-498e-98ad-67e9d5352f7e.md) · *ft*
+- [Christmas comes under threat from the Christmas ad](201e876f-a9b0-4214-a530-224529c6f9e2.md) · *ft*
+- [How to make your winter garden glow](6188f1ac-7ce8-4060-9813-b2239889170c.md) · *ft*
+- [David Tolley: WeWork’s answer to Adam Neumann’s flamboyant legacy](8712ebe2-7a01-49b9-a16c-915d965adfae.md) · *ft*
 - [Swedish property group SBB faces debt demand from US hedge fund](023d01d8-9652-458a-969f-c57e0ef5005b.md) · *markets*
 - [Antony Blinken says too many Palestinians are being killed in Israel-Hamas war](13c2d6b5-5246-4b88-a78c-431d27bef77c.md) · *ft*
+- [FT Weekend Quiz solutions](a11a2fb5-b79d-496b-9fae-98664ff389ac.md) · *ft*
 - [FT Weekend Magazine Crossword Number 665](d834398b-aa31-4b5d-b27f-650235c51e04.md) · *ft*
+- [Prince Harry can take Daily Mail phone hacking claims to trial, High Court rules](002f0ba5-890c-473e-bb63-29f9821404fc.md) · *ft*
+- [Chef Michel Roux Jr: ‘Day one of my life, I was in the kitchen’](77270dac-136f-49ae-b40c-a6241797372d.md) · *ft*
+- [Joe Biden to press Xi Jinping on reopening military communications at San Francisco summit](820e66cc-fc8a-4ca9-811d-66cf2c6f0439.md) · *ft*
+- [UK opens the stablecoin door](48422256-379d-4545-8c29-8e9431ec2e49.md) · *markets*
 - [What’s Suella Braverman’s game plan?](f8336443-407d-44cc-b8bb-86760a07d47e.md) · *ft*
+- [The dumb censure of Rashida Tlaib](a91807d5-d63e-4e11-aad4-4c7baddc17e2.md) · *ft*
+- [ICBC/ransomware: China’s cyber security industry moves out of the shadows](14a809a5-092e-4e99-90b0-be6fca44e3a9.md) · *lex* (technology)
+- [FTAV’s Friday chart quiz](86f67bab-8a03-479e-bdab-589a06dc9d3d.md) · *alphaville*
+- [Diageo: a wobbly start bodes poorly for drinks boss](24b23a4b-a8f1-40d6-9fa0-f80367dbb703.md) · *lex*
+- [Babcock wins £750mn UK submarine maintenance contract](08b45455-6417-406b-952e-e73d89d4397e.md) · *ft*
 - [Whitehall woes laid bare by Covid spats pose a serious challenge](52451462-63dd-4fbd-aa54-b48995ae5ee7.md) · *ft*
+- [The Lex Newsletter: workplaces in Hell](b735d371-77e9-4395-923b-9b41b4d27c9a.md) · *lex*
+- [Zambia debt deal hits fresh hurdle over official sector concerns](b808eaaa-f13e-461e-ac17-d9fa6ba163e0.md) · *markets*
+- [BalletBoyz’ England on Fire is chaotic but intermittently beguiling — review](1bd56176-9844-419f-92ee-d675069cf277.md) · *ft*
 - [A mid-November bouquet](daf6396b-f2dc-496a-b3d5-3c02672e8c1b.md) · *ft*
 - [Italy launches antitrust probe over alleged wine bottle cartel](7b8b92e8-11ac-4f87-a56a-7ecece4a98be.md) · *ft*
+- [‘Tragicomic’: Nadine Dorries’s potboiler book highlights Tory disunity](56897692-0394-4537-b082-814f0b1f2779.md) · *ft*
 - [Hollywood snaps back into action after actors reach deal to end strikes](5a180579-a811-4100-8eeb-861591a5af12.md) · *technology*
+- [Directors’ Deals: Bosses get the bug for Rentokil shares](09acc568-f3b2-4175-8a9f-4ff3764fc6cc.md) · *ft*
+- [Stagnation nation: UK economy flatlines](7b87f89c-ab4c-418a-a590-b64ae4b64023.md) · *gillian-tett*
+- [WeLurk around offices with abandoned leases](531222d1-f657-425e-82a9-e56af9cd8177.md) · *alphaville*
+- [Met warned to ignore political pressure in policing pro-Palestine march](8cc3d196-e9a9-49cb-9e40-6f36e881a1bd.md) · *ft*
+- [Ady Barkan, American healthcare activist, 1983-2023](088a5b91-ad93-4052-95b1-0d222e9dea3f.md) · *ft*
 - [The perils of Citi’s prolonged restructuring](270dffef-876b-4384-ae82-c35e455069e1.md) · *ft*
 - [EY aims to shake up US audit business after ‘unacceptable’ number of flaws](10f30eb4-188e-4ca0-b218-d1579b3754fd.md) · *markets*
 - [Letter: Time Lords and Terminators](c6c46f19-35e6-4b98-a76b-969a80c99f42.md) · *ft*
+- [Letter: Affordable opera for the shires — an outlandish idea!](6f8c0ac6-e726-42ea-aff4-acf9ba688acf.md) · *ft*
+- [Letter: Eisenhower’s tough love for Israel is worth recalling](473466df-e9a0-44c6-b6e0-8e10245ab661.md) · *ft*
+- [Letter: With Lagarde’s reveal, the scales fall from her eyes](2a76e596-c0aa-4611-aa50-9ff377284315.md) · *ft*
 - [Letter: Please put statisticians in charge of data for the next crisis](a06f9031-a957-4aba-b024-5a5c55ef924b.md) · *ft*
 - [Treasury ministers boost hopes for business tax cuts at Autumn Statement](1edb6835-5fab-4933-b5fa-2e1caa814053.md) · *ft*
 - [Market skittishness complicates central banks’ interest rate plans](9c132bd8-a8ea-44da-8fc9-ad3fc3d66a1b.md) · *markets*
 - [Veteran investor Mark Mobius to step back from eponymous asset manager](42ee9e50-82c7-4578-bae0-285846c733d3.md) · *markets*
+- [Putting out the Middle East fires, a teaspoon at a time](81aedd9c-03d2-4d35-a041-c05fd2ff66ce.md) · *ft*
 - [How common are you?](4820cb71-9183-42e4-bc54-eed409bae93c.md) · *ft*
 - [The art that resets and restores us](c2fc8d55-ade2-44f5-b300-bd244ae89da6.md) · *ft*
 - [Moody’s lowers outlook on US debt to ‘negative’](226b4ebc-f405-4e03-8b40-44cd9fbb69d0.md) · *markets*

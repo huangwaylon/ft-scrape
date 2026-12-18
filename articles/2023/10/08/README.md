@@ -1,6 +1,6 @@
 # 2023-10-08
 
-122 articles · [October 2023](../README.md)
+125 articles · [October 2023](../README.md)
 
 - [China price pressure offers hope of Christmas cheer for western shoppers](c1283697-d71b-4809-a03f-d5f3618d6138.md) · *ft*
 - [India must not let conglomerates ‘define its destiny’, warns banker Uday Kotak](518e516a-df00-47fd-b7b3-183599c47485.md) · *ft*
@@ -25,7 +25,9 @@
 - [Day two of the attack on Israel: as it happened](16ebd54f-a040-4e14-8b36-a97d6c55fb92.md) · *ft*
 - [Day two of the attack on Israel: as it happened](1a7fe626-3845-43b4-8c77-67e39137ff6c.md) · *ft*
 - [Day two of the attack on Israel: as it happened](1e62aa40-04d1-4e09-b91a-0104749930aa.md) · *ft*
+- [Day two of the attack on Israel: as it happened](1f90eeff-3d39-42ec-b58a-0071a30d4a92.md) · *ft*
 - [Day two of the attack on Israel: as it happened](28c4fdec-1964-4df0-b72e-2006e69d7be1.md) · *ft*
+- [Day two of the attack on Israel: as it happened](2adf3cec-3c7a-470a-a23a-44a5e1a0649e.md) · *ft*
 - [Day two of the attack on Israel: as it happened](3ad98acf-75f8-4b7f-9d15-551f82c857e0.md) · *ft*
 - [Day two of the attack on Israel: as it happened](497757b3-70c4-4276-9a9c-cb639bc40f89.md) · *ft*
 - [Day two of the attack on Israel: as it happened](5398048f-6e18-487d-b2a4-b906c7d25899.md) · *ft*
@@ -58,6 +60,7 @@
 - [Day two of the attack on Israel: as it happened](fa10ac94-8b38-46a8-9c99-21275b396e2c.md) · *ft*
 - [Day two of the attack on Israel: as it happened](fca0b8d9-b332-4641-917a-efc4a340047e.md) · *ft*
 - [Hundreds killed as Afghanistan reels from 6.3 magnitude earthquake](d6ace5cf-03b2-4d68-9a55-51b57346ea97.md) · *ft*
+- [Keir Starmer sets out plan to tackle NHS backlog](300451f6-4dee-4afb-af5c-3c58a502b9b0.md) · *ft*
 - [FT readers: you and Vancouver’s great outdoors](536a81f5-0d68-4de5-8b00-496f274cd422.md) · *ft*
 - [NatWest and Lloyds among rivals weighing bids for parts of Metro Bank](fe6f375e-c52f-496f-90dd-9c34e64cb581.md) · *ft*
 - [Two Israeli tourists killed in Egypt shooting attack](6ed733f0-6a83-4979-914d-38419ef7b352.md) · *ft*

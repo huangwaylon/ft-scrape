@@ -1,37 +1,75 @@
 # 2023-11-05
 
-33 articles · [November 2023](../README.md)
+71 articles · [November 2023](../README.md)
 
+- [Sunday Number 21: World Puzzle](a913f01e-ae94-43c9-a97e-788ea5fc694f.md) · *ft*
+- [Turkey’s opposition ousts longtime leader after general election defeat](eb6e8736-b6d9-4b24-b280-eef85cb4ebc3.md) · *ft*
+- [Japan’s scallop industry seeks safe harbour from China ban](59b1adf3-e503-4a11-85d3-671de481c71f.md) · *ft*
 - [‘People are frustrated’: Gaza war opens rift among US Democrats](01b34010-0569-4b6b-90c4-e2d437c2d035.md) · *ft*
 - [Shipowners urged to protect vessels against electric-car fires](e3e72d21-3292-4b0c-b498-66ea15ae95d8.md) · *ft*
 - [EU farmers should pay for their carbon emissions, says Denmark](0fa6edec-267f-4652-8bc5-486d60e4049e.md) · *ft*
+- [Tech giants pour billions into cloud capacity in AI push](f01529ad-88ca-456e-ad41-d6b7d449a409.md) · *technology*
 - [Simon Costin: ‘I can look out of the window and see another country’](83002abe-0d2a-425c-9ebb-53fe8948c69a.md) · *ft*
 - [Shell boss backs ‘leaner’ operation in defending renewables strategy shift](37f2f393-4542-43b3-971d-75fe1acbfd97.md) · *markets*
 - [‘I just lost the fear’: why more older people are founding start-ups](f3eb0533-8916-42f7-a659-d84dc16f07b1.md) · *ft*
+- [Top US gas producer says pipeline fights endanger industrial world](8984f473-21d9-41a9-8b0c-16b169d9c557.md) · *markets*
 - [City of London seeks to redefine itself as dining destination](c1237cd5-5dfc-4f5f-b550-e38c653f5f26.md) · *ft*
+- [The west must not prevaricate when it comes to seizing Russian reserves](42f1669f-15a4-4d02-869b-1561115c12d9.md) · *markets*
+- [Antony Blinken tells Mahmoud Abbas that PA could play ‘central role’ in Gaza](8dd73aa0-7a37-48ee-bbf2-855e43808a14.md) · *ft*
+- [Elon Musk releases new AI chatbot ‘Grok’ in bid to take on ChatGPT](093cda92-91d8-49ff-8475-4f66ccff137b.md) · *technology*
 - [The great American spending spree](4fe7a7cc-aabb-4fff-9780-528509b095d0.md) · *ft-view*
 - [Will consumer sentiment in the eurozone remain bearish?](794fb2f5-df9c-4046-8e17-87f692e3dcea.md) · *ft*
 - [British Jews ‘fearful’ after Hamas attack on Israel, warns UK deputy PM](81e48dab-1a60-4448-b64e-eb05549d4d09.md) · *ft*
+- [Russia’s approach to Israel reveals problems in the Kremlin](48b6cca2-6976-4d62-a98b-c1221eddc119.md) · *ft*
+- [US asset managers launch new round of job cuts as investors seek safety](ad93c178-cf15-4f30-a1ec-84ff4f12a9fa.md) · *markets*
 - [Annual revenue from music copyright climbs to $41.5bn](ff370cd2-1f4c-4935-92b1-da33eadb7485.md) · *technology*
+- [UN climate fund battle looms over US stance on financing](7af619df-7ab6-4a99-8191-2cad0faa09b1.md) · *ft*
+- [A first for King Charles while Trump takes the stand](7d07c4a7-b8fe-4650-ac44-b446a29a912e.md) · *ft*
+- [Suella Braverman’s plan to ban rough sleeper tents will cause deaths, UK charities warn](65ff8f6f-fa79-4e5c-9770-0dcb17ed595a.md) · *ft*
 - [Consulting firms freeze US starting salaries in bid to shore up profit](9e3da189-90d9-45e7-ad91-40cca03bc3d9.md) · *ft*
 - [‘Dead man walking’: How Yahya Sinwar deceived Israel for decades](de78c7a0-f8f0-403e-b0db-eb86d6e76919.md) · *ft*
+- [FirstFT: Consulting firms freeze starter salaries](011364f3-ed94-467d-bc9e-4fa2cadf25bd.md) · *ft*
+- [Rishi Sunak to unveil North Sea annual oil and gas licensing bill](0d647ba7-7cc2-4e34-beb4-85ec33e14122.md) · *markets*
+- [Telecom Italia’s KKR deal sparks threat of legal action by Vivendi](da531328-174d-49b8-997e-9f3850a21825.md) · *ft*
+- [Novo Nordisk warns EU that new rules will push it to expand faster in US](add3a6b5-3519-4c9a-8ad8-12e091a5ddee.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](05e8a501-451c-4318-b506-606cb404bc4a.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](1ab34be5-80be-446a-af15-ae8840eb497b.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](216cc1df-a2dc-46f9-af4f-3678db482b2b.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](27675ab7-d985-4810-8e88-3e08e97ba5d2.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](2c370ac4-0191-476d-b626-b684dbdd56f9.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](2cf10aaa-b880-429e-8e83-0b2fdb5410bd.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](2d8687c9-c469-4f2c-99eb-965a2a07708c.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](35eb9382-1d34-4127-8fb0-3b011b71a6d8.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](3991b588-a714-42a6-913f-d0426654798f.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](457934a8-779b-4bbb-a164-ba219977bd35.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](47811ee4-632f-46aa-a75d-3d108dd4d693.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](4c0d9138-8ad4-46b3-8001-c08b735f1c77.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](4fc855b0-0aa9-4eca-9356-f3101467b4ed.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](534418b2-949e-4e26-a68a-af0de0868ec4.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](5ae74713-15c4-4e8a-946c-27efd201dacd.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](69ca6773-d0ce-4420-b864-00c3202c0d1b.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](70dd968a-d6d6-4606-8033-cee34a6bfbdb.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](7487fd6c-63d4-4c80-b42c-f5c1fbe57b32.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](7b5a1480-2fbd-43f5-9fdd-1b00ea099ba5.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](81c4e691-e8d1-4d43-9eb5-d0222d573cdf.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](828d90e0-18e9-4252-8b3c-f27c94c1cc97.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](89febbfe-3d94-4d82-a57a-5c92c99d652f.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](923a6bcd-b7ce-4ebb-b052-e3bc965538f2.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](9e343752-2e1a-4552-83aa-c65eedb17436.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](a33ae115-6739-4349-ae06-8ec6c4a4bea7.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](a5986095-6b53-4b6c-b63f-d86121b91fd4.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](a5c302da-6aac-429a-bf89-983f85920a44.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](a921c0a2-009a-4825-98b2-2ec74413e851.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](afae9bf3-005c-4b7d-a64c-92c6e78ed1df.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](b0b1111a-fde8-46e8-b330-e5262b82c8a8.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](b25ed466-c4f9-48c9-82bc-c76fae765f2c.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](c02de87c-2ad6-4f4b-b2bc-3318926e7ad1.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](c260ae70-c3a4-4940-babd-467608655bb7.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](cc33d6b4-ec70-49b8-a51c-64b6107c8977.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](d4111a45-e49b-4964-b899-b2f616ae5156.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](d5231630-61e7-4443-b630-e1256ee10c17.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](d7cf9836-a872-4682-ab53-4389dcf8629d.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](e0961441-b1c4-4357-8bcd-a00b5e63ff8a.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](e639ad28-cc00-42d9-bbb5-95e9f9f14d99.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](ec5024d4-ac7e-431a-b6f5-900d0b6c0959.md) · *ft*
+- [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](f7e4abfe-47fc-44fc-8e3b-f3bec31f3dfe.md) · *ft*

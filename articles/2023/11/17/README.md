@@ -1,5 +1,65 @@
 # 2023-11-17
 
-1 articles · [November 2023](../README.md)
+61 articles · [November 2023](../README.md)
 
+- [Letter: Bet­ter account­ing can help pub­lic fin­ances add up](259e2246-9d26-4d67-b573-f5a3cc489d69.md) · *ft*
+- [FT Crossword: Number 17,577](443534b8-eb6c-4c41-98e4-59f4281f4831.md) · *ft*
+- [Letter: What changed first, prices or the money sup­ply?](3a418ed8-1705-4a79-a973-a0be9b13eb6e.md) · *ft*
+- [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](00bc890b-7eb6-4deb-8994-9911bbe43446.md) · *ft*
+- [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](1aeeee7c-06be-481d-b3cc-d1f4b8cf4bff.md) · *ft*
+- [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](1e6a9910-8d15-487c-bd88-b56a37f1c893.md) · *ft*
+- [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](2751840e-a222-489e-a00c-f66122904a72.md) · *ft*
+- [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](42e09306-20b2-4a29-9dd3-9cf38fcebac0.md) · *ft*
+- [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](59c72750-3cbb-4001-90fa-add28b959405.md) · *ft*
+- [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](69d0071b-2154-4236-b424-fdb9f43f210a.md) · *ft*
+- [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](8194e0cd-5b0b-4135-aa70-244dd8c079b2.md) · *ft*
+- [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](8e19e223-526a-489d-b2ad-8973ec03e01e.md) · *ft*
+- [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](9fba2c64-c4ee-4936-9e51-6f9cab6db373.md) · *ft*
+- [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](abe524ef-26c8-4c13-8032-49150af3942e.md) · *ft*
+- [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](b0f4e0a6-0a79-4756-80d0-5beaafb1df68.md) · *ft*
+- [Javier Milei’s party alleges voter fraud ahead of Argentine presidential poll](30d7654a-dd0e-470d-8320-bc6158ca77da.md) · *ft*
+- [Demand for new styles spurs creativity of men’s jewellers](11c5c324-1c85-47ed-ab8f-676578186db2.md) · *ft*
+- [Deconstructed watch: Andersen Genève Tempus Terrae](0692f9c5-3e4c-4bb2-80ba-c196ec85ce5d.md) · *ft*
+- [My Favourite Pieces: Alan Bloore on his passion for Panerai](a6c16004-9870-45a6-804c-d6c9fdfefe11.md) · *ft*
+- [Leica trains its lens on luxury watch market](253e0425-1f6a-4423-aa38-8ee1e2f650df.md) · *ft*
+- [Jewellers not out of the frame during Hollywood strikes](501e8e2d-c390-4e2e-ba31-bb99ebe52641.md) · *ft*
+- [Kale and Brussels sprout Caesar with cranberries and panettone croutons — a Ravinder Bhogal recipe](382d4a83-82e1-4afa-b9b1-eac697c73f16.md) · *ft*
+- [Realtor reckoning: US brokers fear for their $100bn commission pool](1a3938de-d61d-4729-8a33-ae62f6e21ddb.md) · *ft*
+- [Lucidvox: That’s What Remained album review — Russian post-punks explore a darker sound](fa6e44e2-d4f1-4893-8c45-d1dc8785b250.md) · *ft*
+- [Low-income borrowers hit hardest by Bank of England rate rises](608f4ad7-e14f-4dce-8c13-7aec766bd842.md) · *ft*
+- [Gossip and great food: A Christmas potluck party with nine top chefs](f4c0d44a-a7ef-45e8-8ac6-36752a1869e7.md) · *ft*
+- [Danny Brown: Quaranta album review — antic rapper reflects on his rise and fall](076bb9ed-512e-4741-b450-89e46d152057.md) · *ft*
+- [Convicted mining tycoon Beny Steinmetz linked to Italy’s largest oil refinery](3b9ebf6a-5dfb-4b0a-980e-696872208bea.md) · *markets*
+- [The Redditch factory with links to Russia](5f0ca7d7-0ae3-4c43-8bcc-23662607509f.md) · *ft*
+- [The ‘greedflation’ question: what have we learnt?](be35d554-b52f-4675-aced-be53ba07da32.md) · *ft*
+- [A Wall Street disaster’s final chapter](f65d8090-5001-45f0-b58a-aca252703fc1.md) · *markets*
+- [Bertrand Chamayou: Letter(s) to Erik Satie album review — dreamy and hypnotic](2ddaf612-154f-4ccc-95f1-e5c588e71379.md) · *ft*
+- [Killer Mike, rap’s compassionate capitalist: ‘I’m not a millionaire to make you feel bad’](3a166754-6ab2-4c78-8317-1e1b594a07d4.md) · *ft*
+- [Thousands of parents penalised over child benefit tax trap](93258d2b-7d22-4e18-a23b-835e12c49b15.md) · *ft*
+- [Transcript: Culture chat — the unknowable Dolly Parton](4eac69b1-197f-4b80-a9ae-ed80851ba5dd.md) · *ft*
+- [Goldman Sachs Japan president departs in shake-up](5999418d-132e-4077-8c79-a063402e864a.md) · *ft*
+- [Tories’ dream of a 1983 Geoffrey Howe giveaway jars with reality](149c2c50-a954-49c2-b362-024b72d7f54e.md) · *ft*
+- [Laos unleashed](8bd1bb31-d7e0-4cb7-9c03-ef6d141a0f5a.md) · *ft*
+- [The very stealthy success of The Row](37a13d71-f247-47ba-b1b7-907ce825a70f.md) · *ft*
+- [Volvo shares sink after Geely cuts stake](70a851dd-737c-4d25-8113-e7cfe998a12d.md) · *ft*
+- [Intel: plan for home-made chips is far from oven-ready](f3aec399-88b7-4670-8d1e-f1c0e3bcb3a5.md) · *lex* (technology)
+- [Artist Betye Saar: ‘We’ll work our magic on it’](bc466bf6-ada7-406b-8235-ec27a7c3ce34.md) · *ft*
+- [Is a roll-up the answer to the renewable energy stock rout?](9a3c9e30-fe1e-48bd-8d2e-30ad213198fe.md) · *ft*
+- [FT Weekend Magazine Crossword Number 666](09a33183-e20b-498e-b4b5-8facb6b7d8f8.md) · *ft*
+- [UK regulator finds NMC Health committed market abuse over $4bn debt misstatement](89a9991e-7ad5-4a64-9738-361a878224a3.md) · *markets*
+- [Manchester City’s bonuses beat those on Wall Street](3c102988-6cf5-4577-997d-ec51756f92ce.md) · *ft*
+- [Panasonic: betting on batteries over car displays will pay off](bee49e99-21c8-4131-9a47-c8fcd7fe7c4d.md) · *lex* (technology)
+- [LSE Group chief says higher US stock market valuations ‘a myth’](fbb087f6-1e61-45a3-bc51-548a095da0bf.md) · *markets* (equities)
+- [Who wins in the battle between nation states and Big Tech?](4d18d7eb-ce97-4121-abd8-64e3bee958db.md) · *technology*
+- [Bundesbank looks to aid savers by cutting lenders’ interest payments](613dc842-1b53-49e5-921a-d1eb5e46931f.md) · *ft*
+- [Ukraine claims significant advance in counteroffensive against Russia](1b9dd94a-e569-492d-8d09-5f9861947dbb.md) · *ft*
+- [FTAV’s Friday chart quiz](fa01a212-0306-4193-9e46-3c2b95af2d28.md) · *alphaville*
 - [The Lex Newsletter: are we nearly there yet?](ffeb8634-12cb-4308-b26c-6c44c8e32405.md) · *lex*
+- [Investors’ Chronicle: Experian, Imperial Brands, British Land](153de752-c64a-48b1-a2b1-8f3fdbc0942c.md) · *ft*
+- [UK chancellor warns of inflation risks as calls mount for tax cuts](93166b1f-7449-4c6c-bd00-6b81395ba478.md) · *ft*
+- [Opec+ weighs further oil production cuts as anger mounts over Gaza](b2828be2-a3a7-4b3f-bb50-d816ee7162ca.md) · *markets*
+- [Letter: Merci! Praise for your lessons in Parisian lingo](c025d552-5ee8-4506-8bb5-06758090ca8b.md) · *ft*
+- [Letter: If at first you don’t succeed, fail in style](3fddd52c-e68c-4a91-9ce7-147ba945ae56.md) · *ft*
+- [Israel raises $6bn in borrowing bonanza to fund war against Hamas](90cb26d2-fff5-43d7-a847-d61a751478fa.md) · *markets*
+- [Investment arm of UK international development to focus on poorest countries](b94ca781-2d17-43cb-be97-5023b5ed4701.md) · *ft*
+- [Muzak is getting an AI upgrade. This time, let’s try to appreciate it more](08e44831-fbfc-441b-9826-93c9efac152d.md) · *ft*

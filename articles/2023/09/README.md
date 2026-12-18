@@ -1,13 +1,13 @@
 # September 2023
 
-3792 articles · [2023](../README.md) · [manifest.jsonl](manifest.jsonl)
+3803 articles · [2023](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
 | [2023-09-30](30/) | 43 |
-| [2023-09-29](29/) | 139 |
-| [2023-09-28](28/) | 161 |
-| [2023-09-27](27/) | 143 |
+| [2023-09-29](29/) | 145 |
+| [2023-09-28](28/) | 165 |
+| [2023-09-27](27/) | 144 |
 | [2023-09-26](26/) | 126 |
 | [2023-09-25](25/) | 136 |
 | [2023-09-24](24/) | 94 |
@@ -35,6 +35,6 @@
 | [2023-09-02](02/) | 39 |
 | [2023-09-01](01/) | 145 |
 
-**By section** (an article can be in several): (none) 2893 · markets 486 · technology 254 · lex 113 · alphaville 103 · equities 88 · martin-wolf 25 · ft-view 25 · gillian-tett 24 · unhedged 18
+**By section** (an article can be in several): (none) 2903 · markets 486 · technology 255 · lex 113 · alphaville 103 · equities 88 · martin-wolf 25 · ft-view 25 · gillian-tett 24 · unhedged 18
 
-**By source**: sweep 3749 · listing 43
+**By source**: sweep 3760 · listing 43

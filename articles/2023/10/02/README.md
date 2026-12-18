@@ -1,6 +1,6 @@
 # 2023-10-02
 
-150 articles · [October 2023](../README.md)
+153 articles · [October 2023](../README.md)
 
 - [Letter: Tucker Carlson didn’t ‘leave Fox’ — he was fired](70c9d470-4e36-448c-a65b-e71af7cf8772.md) · *ft*
 - [Letter: No cure for nuisance calls if they come from abroad](fd749c51-007a-4792-a071-3543e3d85a4a.md) · *ft*
@@ -138,15 +138,18 @@
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](c01c67a1-be40-40fa-a3f6-34e936493420.md) · *ft*
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](c925d6db-6382-4442-b5d4-4099b3ab9e51.md) · *ft*
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](cf897151-7c62-4393-902c-8940e7bae01f.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](d860ef09-5dd6-4910-b47f-92d30eb64d7a.md) · *ft*
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](db0d43d3-d838-461a-ba14-69e0ea7b8170.md) · *ft*
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](dbc118ae-4d1b-494e-8bdf-4e375a694f4d.md) · *ft*
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](dcc4c87a-89d2-473d-be08-c6dc4aecaabe.md) · *ft*
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](dd69c438-d6d5-4d0b-a52a-f2d26a7881a9.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](defffbac-9feb-43a5-b496-a0feec5ffa31.md) · *ft*
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](e74f191c-3541-4328-bc17-640cc30c8d1d.md) · *ft*
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](ef0c3a92-72d6-4ee1-98ac-852fd3611f1e.md) · *ft*
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](effdb734-f8ad-4425-b1be-6c57d9f19fde.md) · *ft*
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](f16b3ae6-d358-4848-ac61-9e9192bc64ca.md) · *ft*
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](f4a289ba-6246-4c4b-b0f3-72d0e9f77be3.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](fc42312f-735b-4a3d-aa9a-75ecc2bda708.md) · *ft*
 - [FT Crossword: Number 17,538](0068687f-1483-4211-9a5a-1993ba2385eb.md) · *ft*
 - [Letter: Why debt reduc­tion will entail many leaps of faith](3a47b053-6140-4920-a651-64443f3b4338.md) · *ft*
 - [UK retail inflation falls to lowest level in a year, industry data shows](5c7bf572-c135-4793-8690-5ed7834a85a8.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-10-24
 
-96 articles · [October 2023](../README.md)
+102 articles · [October 2023](../README.md)
 
 - [Dealmakers see Chevron-Hess tie-up as the start of oil ‘arms race’](42751474-ea28-4bc2-838b-50d564b93189.md) · *markets*
 - [Crypto fraud grows globally](257cb131-a3dd-4baf-bc8d-74c0003c3e96.md) · *ft*
@@ -16,6 +16,7 @@
 - [Rishi Sunak needs policy solutions, not political strategies](56df0e87-3122-4145-8ad5-80de4770d6a3.md) · *ft*
 - [IEA warns energy companies against banking on strong oil demand](6ba4c6a2-4a7f-469d-bae3-64bb82eef490.md) · *markets*
 - [‘Magnificent Seven’ tech stocks drive US equity domination to new highs](7a93eaa5-1b28-4729-9db7-61ea91c01f43.md) · *equities*
+- [The best lipsticks for autumn](d69ac13e-77d7-491b-82ee-ea312e3ae165.md) · *ft*
 - [The region at the heart of Germany’s economic stagnation](2cabc86d-abc1-4d48-93d5-4ff1bdb3f422.md) · *ft*
 - [Lebanon on edge over threat from Israel-Hamas conflict](3b060e46-efd3-4b78-927c-3c8d695cb95f.md) · *ft*
 - [Parlez-vous Parisian? How to speak like a local in the French capital](db9ee538-f844-4d4a-95eb-5429593bea3c.md) · *ft*
@@ -39,12 +40,14 @@
 - [UniCredit to set aside €1.1bn to avoid paying one-off windfall tax](ffa8eb80-8335-4e1f-b228-d728666951e3.md) · *ft*
 - [Rishi Sunak has failed to restore faith in Tories](2ee8d91e-2968-4a8b-a4bf-3db45a9f9bd0.md) · *ft*
 - [CAB Payments shares tumble 72% three months after London IPO](02d078f3-9bc4-43b2-9e81-31ecefcc027e.md) · *markets*
+- [Taiwan presidential frontrunner blasts China over Foxconn probe](0b3542e1-0a3c-4793-be9e-6702e5d30490.md) · *ft*
 - [British cargo ship Verity sinks after North Sea collision](ddb32b4f-a36d-4bb7-8b56-746809891605.md) · *ft*
 - [UN chief denounces ‘clear violations’ of international law in Gaza](61c23c82-4eaf-499b-8989-ecdebb86c839.md) · *ft*
 - [The cult of EDC (Everyday Carry)](248d12b0-900c-416d-84f3-a3606badb766.md) · *technology*
 - [Four months in the life of a London IPO](cebfbdfe-efe1-4949-a2e1-5a8542e2b688.md) · *alphaville* (markets, equities)
 - [UK business activity contracts for third consecutive month](456b390d-fb5b-4217-896e-aba7c6a5f5ad.md) · *ft*
 - [Former Credit Suisse executive Francesca McDonagh to join fund group](4ae29e9b-bbb6-4bef-a4e6-f8e604111cee.md) · *ft*
+- [GM says strike has cost $800mn as 5,000 more workers walk out](8cf3c5ea-a9f0-4537-9ed4-2e0c8fa703dd.md) · *ft*
 - [Italian furniture group to buy UK sofa retailer ScS in £100mn deal](6b2a8d1a-e706-4823-ada0-b86a999b597d.md) · *ft*
 - [Don’t flatter the west’s enemies as an ‘axis’](1a8b3817-931e-45a9-ac34-e466a18b486a.md) · *ft*
 - [Barkley L Hendricks, Frick Collection review — a superstar of portraiture finally gets his due](74d9220a-e11b-49af-8847-dce65b68975a.md) · *ft*
@@ -79,9 +82,12 @@
 - [GE/Culp: fan boy picked a ride with plenty of lift](9cd97afd-debb-49d0-be22-2dbe7d4578b1.md) · *lex*
 - [‘Davos in the Desert’ gathering steers clear of Israel-Hamas conflict](ccbeee7e-fc40-4052-a24f-73f90aece8fc.md) · *ft*
 - [US states accuse Meta of ‘manipulative’ practices towards young users](78c46a01-30b2-40e1-a8c9-a920b7d7d5d1.md) · *technology*
+- [Warning of risks to tourism on island of Ireland from new UK travel scheme](08f5abfa-e7d6-438e-8721-d9a08f933208.md) · *ft*
 - [Michael Cohen tells court he ‘reverse engineered’ Donald Trump’s financial statements](ec620259-bb13-41f4-bc88-b0e3501c83a8.md) · *ft*
+- [Kering sales slump casts doubt over Gucci reboot](e6d63009-2d2d-496b-9ae6-58c59e62650b.md) · *ft*
 - [GM’s Cruise driverless vehicles banned from California roads](c9ee60ca-852f-4186-bfef-261560ab7b47.md) · *technology*
 - [Is China a bargain right now?](8f942583-67fc-4b02-b548-8f3583321e5b.md) · *markets* (equities)
+- [MPs’ pension fund shuns UK equities](93c3eae3-a1a3-4ff0-8ffe-16fe9a47ca6c.md) · *ft*
 - [Is China a bargain right now?](3b3b54eb-466c-4efc-81b2-1e9c9d9a8d35.md) · *ft*
 - [Microsoft’s edge in AI pays off while Google tries to catch up in the cloud](b20f9491-34b5-409c-b084-68169be6638c.md) · *technology*
 - [Alphabet revenue beats forecasts despite softer than expected cloud growth](d56ff64b-03f6-4e2c-ae99-a33273e434e2.md) · *technology*

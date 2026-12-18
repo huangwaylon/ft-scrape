@@ -1,6 +1,6 @@
 # 2023-10-13
 
-169 articles · [October 2023](../README.md)
+180 articles · [October 2023](../README.md)
 
 - [US says it can deny Iran access to $6bn in funds held in Qatar](2f1f2716-0904-44c1-bbf9-e2331867e848.md) · *ft*
 - [AI forces a rethink on executive MBA teaching](c5877029-6463-4eba-92c1-8b5b3fd028e6.md) · *technology*
@@ -15,6 +15,7 @@
 - [UK lacks attractive infrastructure projects, says major investor](56f0894e-f3bf-40e6-96e4-9063be7b5501.md) · *markets*
 - [Younger savers have had enough of their pension providers](82774872-43d8-4b3e-a721-a9657e6bfcce.md) · *ft*
 - [Art Basel’s Paris edition returns as the city’s market grows](6cd4424e-a530-4217-a0d8-314ca9bb7e40.md) · *ft*
+- [Artist Lili Reynaud-Dewar: ‘I think we attribute too much power to art’](a4487be0-5adc-4b30-80c9-cd4eb2034199.md) · *ft*
 - [Britain has one of the worst obesity rates in Europe. Why?](03fa7f4e-f50a-4876-9ea8-9852929f9c12.md) · *ft*
 - [Paris+ par Art Basel 2023](b592e2aa-4745-46ce-a202-36e8bf66b0e4.md) · *ft*
 - [Design Miami makes its Paris debut, with help from Brexit](412d4a9f-c98c-4654-9977-f2dd97e06c90.md) · *ft*
@@ -29,6 +30,7 @@
 - [Central Asia in the spotlight at Asia Now fair](29a4d888-8c4f-4b8f-be4e-0bcb18026535.md) · *ft*
 - [Nicholas Crafts, economic historian, 1949-2023](3350ff4c-8678-41e1-9400-0c8a89605f14.md) · *ft*
 - [Private credit funds step in for companies facing mountains of debt](7c4a994b-024e-4e6e-992c-7409de8943ed.md) · *markets*
+- [What to see around town during Paris+ par Art Basel](a1e79a37-2604-424b-a969-bc7460877dfd.md) · *ft*
 - [Amber, the precious material that creates caskets and sea monsters](efc8da9d-afae-4011-b0b9-63f771a6a60e.md) · *ft*
 - [Broadridge Financial’s proxy ‘monopoly’ faces challenge from start-ups](d2064cbc-11ee-4c21-aff9-4d91450f76fc.md) · *markets*
 - [Paris+ par Art Basel 2023: what you need to know](864fe178-97ee-476f-a911-fb041f90fdd8.md) · *ft*
@@ -55,6 +57,7 @@
 - [The best food writing is personal](d0a403c0-c095-4c12-bf1c-9b452b5c72c0.md) · *ft*
 - [New Zealand poised for first post-Jacinda Ardern poll](1012438f-785a-4859-af23-632b565c2e5c.md) · *ft*
 - [Government scandals reinvigorate opposition ahead of Polish elections](38b541d8-a12d-4bdc-ae78-62fb13fa51a6.md) · *ft*
+- [Rishi Sunak’s net zero rollback risks raising household bills, warns climate adviser](8f17b50b-8d8f-46b4-bfd6-624a90fccd2d.md) · *ft*
 - [Residents flee Gaza City as Israel tells 1.1mn to leave](8ea2374e-c21c-4232-bc69-615e36b26caa.md) · *ft*
 - [A scary, but noisy, inflation report](bc64f0f1-5b06-406e-9d56-c1d5504b7c7d.md) · *unhedged* (markets)
 - [FTAV’s further reading](37d07641-474e-423b-a986-0bbe84ad49db.md) · *alphaville*
@@ -63,6 +66,7 @@
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](08286721-3391-49dc-bb4b-90809b202e96.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](1bc6112d-602c-445a-bf94-02795495e0fd.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](1f87fc11-360c-439c-af9f-3097af0fb90b.md) · *ft*
+- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](245fbe71-d830-49d8-b062-0ba6b3a6c217.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](26b01b87-789a-478a-89d7-db95050a17f6.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](28cf927a-93ed-45c0-becb-6abe038e9731.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](2bdbf4b1-6ac7-47de-a28c-e958ff97375f.md) · *ft*
@@ -80,6 +84,7 @@
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](7a084087-e6d1-4953-9aaa-1822514b1ab3.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](7fe609b3-d6c8-4dee-9853-d5ea6a94556b.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](8996a727-e761-43ee-a128-820b2425fe4f.md) · *ft*
+- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](8a97df79-c58a-45eb-b70e-79594ecb3028.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](8f817820-581c-425c-a6be-676afc78498f.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](912ee88c-d34c-46b9-a9bb-e5e80d7622ef.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](932717bf-6fc5-4fb9-ac3f-8d9c50f25b2d.md) · *ft*
@@ -122,6 +127,7 @@
 - [Filmmaker Agnieszka Holland: ‘It’s possible to commit the worst crimes and never pay’](8586d37e-164d-4e42-b6e6-7abdff4199bb.md) · *ft*
 - [JPMorgan profits jump 35% on interest rate windfall](4985d4de-0098-42eb-9dc2-6057cfbc18bb.md) · *ft*
 - [Miles from Gaza, fear and death stalk the West Bank](c08ebf53-909b-4b21-86fb-18976b678f6d.md) · *ft*
+- [BlackRock profits jump in volatile quarter despite long-term outflows](3aa089a6-076c-490d-9a3d-fbb8dc2e9f0b.md) · *markets*
 - [FT Weekend Quiz solutions](775dc12e-cab4-477c-9a74-e28958dd9680.md) · *ft*
 - [FT Weekend Quiz: Aesop’s fables, Maggie Smith and TS Eliot](e40a67ce-935b-4b77-bc43-cd77b62c3494.md) · *ft*
 - [FT Weekend Magazine Crossword Number 661](007a2e6a-e9c9-468a-be11-1df323d6561d.md) · *ft*
@@ -146,6 +152,7 @@
 - [Europe’s biggest online bingo site says 250 jobs are at risk](5c5a07b4-004e-47cb-8df7-8cd681e95e75.md) · *ft*
 - [The Lex Newsletter: how many jobs is too many?](090e8ded-396c-47b9-ba20-0e307bb7dcf7.md) · *lex*
 - [Oil jumps above $90 on concerns over escalation in Israel-Hamas war](92a5ebdb-fb8a-45bf-98bd-3491af114e3e.md) · *markets*
+- [SEC to require short selling data after softening proposed rule](821d2c77-c6c6-4481-9f84-d7be4cbca1b9.md) · *markets* (equities)
 - [How the UK taxman finally caught up with Bernie Ecclestone](c0a47777-acd1-458b-a600-f2de24c48e98.md) · *ft*
 - [Simon Schama: Let us be, to grieve, rage, weep](95fc03c2-f11f-4c22-8a38-3e32046c5c78.md) · *ft*
 - [A ‘Japanistic’ garden off the coast of Maine](774dfe9b-e425-43ce-aa57-11c6a502ac45.md) · *ft*
@@ -153,6 +160,7 @@
 - [PwC’s US boss to quit as race to lead Big Four firm accelerates](6b6a0356-b29f-494e-a59f-2bfe03a988da.md) · *ft*
 - [US House Republicans push Donald Trump ally Jim Jordan forward for Speaker](c20bd0a0-6a7c-401b-984f-443c7273d40e.md) · *ft*
 - [LVMH is suffering a vibe shift in the luxury business](bd2f79a1-8fe8-426d-b0dd-ddf4edbbabea.md) · *ft*
+- [Investors’ Chronicle: YouGov, Netcall, Hotel Chocolat](9657b1d2-5918-423c-8158-d1ecab9f4898.md) · *ft*
 - [Directors’ Deals: Aston Martin chair increases stake](038ed9a3-70c8-4c2f-95bd-81cba3e27451.md) · *ft*
 - [US banks: bigger is still better for now](c9d96458-f484-466f-be79-84df5b834275.md) · *lex*
 - [Global policymakers grapple with stickier than expected inflation](aeb8cbd6-d5e8-4155-8c49-b09d56d42c44.md) · *gillian-tett*
@@ -160,12 +168,15 @@
 - [Israel at war: an explosive moment in the Middle East](22c402fc-4c79-4b5f-8002-d46605bc4f0f.md) · *ft-view*
 - [‘The worst day’: Israeli warning triggers Palestinian exodus from north Gaza](eb4f634e-9ab1-444a-99f8-6f82a996fbc0.md) · *ft*
 - [Military briefing: the shape of a Gaza invasion](8cd7120e-42d5-47f0-a6fe-e997d9375701.md) · *technology*
+- [Met Police impose 24 fines over Tories’ London mayoral campaign party](91bbca87-e05b-4a84-8e4e-dcada275ce00.md) · *ft*
 - [Israel’s week of infamy: ‘We don’t yet know where it will end’](74e6ba45-a4c1-4a5b-9b91-d9a314c9b7b0.md) · *ft*
 - [Stockpickers hold out hope that the tide is turning in their favour](24f7d777-6319-4826-83fa-03b75dccb9da.md) · *markets*
 - [Israel-Hamas war overshadows Labour conference](9cad5414-6bb4-466b-9fe6-22cec47cd055.md) · *ft*
 - [Letter: Thomas Mann’s warning echoes for Germans today](d882227d-5720-431e-8aec-84dabfbcf679.md) · *ft*
+- [Letter: Running in the footsteps of Pheidippides](9511bc7a-1f5e-4f37-8ab4-27ae07fad575.md) · *ft*
 - [Letter: Taking selfies can ruin the enjoyment of gallery goers](176d051b-faea-473b-8477-03aa84e5ef3a.md) · *ft*
 - [Letter: Crypto huckster’s altruism is no match for a Nobel laureate’s](373fa79a-0243-48bc-851c-a1442eaa1366.md) · *ft*
+- [Top US bankruptcy judge steps aside from big cases amid investigation](8052f24a-2ad1-4d0c-82ce-b1d88dcc2e86.md) · *ft*
 - [How Hackney became a diamond](ef4fc765-b437-471c-8d2e-7dba3ad0be82.md) · *ft*
 - [Serge Gainsbourg, David Beckham and the secrets of eternal style](0c6afba4-51a8-4f09-80f5-77f8873e5435.md) · *ft*
 - [Learning to draw, and the art of seeing better](5541b198-12c3-4e78-aedf-0f8107e3ea3a.md) · *ft*

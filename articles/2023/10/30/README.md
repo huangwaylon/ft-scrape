@@ -1,21 +1,27 @@
 # 2023-10-30
 
-105 articles · [October 2023](../README.md)
+157 articles · [October 2023](../README.md)
 
 - [FT Crossword: Number 17,561](3f34b73a-2e24-4f01-ae91-4c004e957047.md) · *ft*
+- [UK declares support for moratorium on deep-sea mining](f0076755-171a-449c-a828-8e97222af6a1.md) · *markets*
 - [Letter: Scots bonds should carry caveat emptor disclaimer](d2922aa2-fddf-48ba-b21e-4fde80d1d129.md) · *ft*
 - [Letter: Fed feels it can cut inflation without a recession — how?](dc4885a8-ca5e-46a2-bf2f-31b861468059.md) · *ft*
 - [Letter: Britain’s equity market ills have one ready remedy](8d1810d1-6700-4d9b-99c1-384d1058f301.md) · *martin-wolf*
+- [Malaysia’s Petronas to invest $1.6bn in Indian green ammonia](c5005502-3850-4866-a597-4447f29cb5b5.md) · *ft*
 - [Bank of Japan under pressure from weak yen and soaring yields](8168a759-e33d-4033-b6b9-f47e13feb01d.md) · *markets*
 - [Colombia’s leftist president dealt blow in local elections](dc29e796-484f-4921-bd5f-ddea85b4a201.md) · *ft*
 - [Letter: Caution is the watchword before investing in Japan](dc5c107f-24fd-4f1d-b12e-143fa8237d85.md) · *ft*
 - [Letter: Labour’s ‘copy and paste’ shadow chancellor](8963b73b-b31e-42ed-b3e1-31165263a8e6.md) · *ft*
+- [Letter: It is never too late to do the right thing and stop the war](0f91aec2-72cd-4b83-8917-c94312042c44.md) · *ft*
+- [BoE expected to leave rates unchanged as inflation remains strong](2b0dcf95-b4ee-4eee-ad39-a7f5f3fbed3e.md) · *ft*
+- [The return of the rice crisis](c915946a-421d-458f-8890-2b4c726d5ebf.md) · *markets* (equities)
 - [The return of the rice crisis](52250f31-fd53-424c-b296-7a18beff2c6b.md) · *ft*
 - [Black Fell combines gaming and opera to compelling effect](b1db91f9-851e-404d-8bae-3b8c53e2e555.md) · *ft*
 - [When Coldplay’s bassist met a punk jeweller at the airport…](e4eba4fb-f5d5-4a5d-8885-0f1705f277a1.md) · *ft*
 - [FTAV’s further reading](f4a6ae36-09d4-41cf-a55c-c440ef72ca5e.md) · *alphaville*
 - [Best new crime books — thrills and mystery from Grisham, Galbraith and more](96bbb69f-c9ed-4656-9fa8-0a70426dcded.md) · *ft*
 - [Insurer body plans infrastructure fund for climate-hit economies](c9e22cd4-22a7-4916-9e02-4facd31670e2.md) · *ft*
+- [All the Light We Cannot See review — trite second-world-war saga on Netflix](5836a1a2-d799-418c-8f98-2e57e87861bc.md) · *ft*
 - [Russia’s new offensive zeroes in on eastern Ukrainian city](b889e297-2408-4842-b8d9-bb09ff519d5f.md) · *ft*
 - [It’s time to tackle Europe’s economic and monetary slippage](12e09916-67bc-4f9b-8202-3435dfb0f19b.md) · *ft*
 - [Success of a Goldman alumnus highlights the bank’s talent challenges](a30cffc7-b46e-443a-a5e7-221584ddb4ca.md) · *ft*
@@ -25,37 +31,65 @@
 - [Sex party planner Killing Kittens predicts profitable exit for UK government](bffed8ae-ab16-4dcb-b53a-6e2712d4c76e.md) · *technology*
 - [UK summit on AI ‘squeezing out’ workers, say labour groups](07669dbf-a2b5-4472-943f-6ee1ba5a8336.md) · *technology*
 - [Forget Dieselgate — a bigger emissions problem hides in plain sight](5a282b2e-1d75-4ed4-a69e-289d858eb6ee.md) · *ft*
+- [How to make free trade fairer](b17a9ea0-a5ef-46af-adcb-1be69b88a66e.md) · *ft*
+- [Ghost Story podcast review — addictive tale of murder and haunting](fbdbb8b9-db44-42cb-b895-b9c58e77457c.md) · *ft*
 - [Hostage talks with Hamas ‘ongoing’ despite Israeli incursion](fccefe3b-fb0d-4004-8867-4f52f5ab6382.md) · *ft*
+- [What is behind the unexpected decline in dementia?](184f6e81-d9ce-4a14-84f0-5190ea36e798.md) · *ft*
 - [Europe’s top banking supervisor says fragmenting market raises risks](a8d19bfc-9ce3-432b-baa5-f749f3f23ddd.md) · *markets*
 - [Hidden depths: a guide to Milan’s most inventive interiors](e253c718-1d03-4042-8b7f-095ac15560f4.md) · *ft*
+- [HSBC chief says worst is over for China real estate](9e51d7bb-8574-4202-9be3-40204bbfc770.md) · *ft*
 - [EU seeks Ukrainian grain for Egypt as part of Cairo support deal](69a5533e-8b0a-4053-921a-482403d6cf9d.md) · *markets*
 - [Can Cathie Wood’s Ark crack Europe?](80673bae-fdb9-46b3-b494-3dc74e17720d.md) · *markets*
+- [The unappeasable market](1515af32-6cec-4fd9-bc2c-4530d644bde5.md) · *unhedged* (markets)
 - [China pledges to renew military dialogue with US while criticising meddling](11b7f3ab-282e-484a-b2d5-1a535006a322.md) · *ft*
+- [BlackRock warns investor disdain for mining threatens green transition](12b3a717-8d54-4542-8d5e-8124568f6974.md) · *markets*
 - [Australia and EU fail to reach free trade deal](b0c4d5af-bedb-4f8e-b241-ce60c55b6f07.md) · *ft*
+- [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](043b5c00-b65f-413e-b4ef-f5dba608792e.md) · *ft*
+- [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](0b03e773-bc4f-4d07-82ce-9b00cccf3013.md) · *ft*
+- [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](1567a6d3-21b6-48e2-97e9-c8d9b58aa255.md) · *ft*
 - [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](22ed677a-32ad-485a-85a9-5c17f4a46adb.md) · *ft*
+- [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](4036da8e-1cdf-4525-88a2-b439f90eedb7.md) · *ft*
 - [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](6dfe2655-8b40-43a4-979a-bdb4cab1f5b9.md) · *ft*
 - [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](91e5a448-6f92-474d-91cf-121a18c518b4.md) · *ft*
 - [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](936a1baa-c481-4905-80db-e9d65f2d25be.md) · *ft*
 - [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](94d5019f-5446-4431-bae1-2822717db2da.md) · *ft*
+- [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](a5fbeff6-7ef5-4cd0-9fc3-90b1c66a57cb.md) · *ft*
 - [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](c4d77a9d-9c46-4397-8abf-a2ab85333e7d.md) · *ft*
+- [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](ca47e1bd-23a4-4dd4-8d5a-a75856ba799b.md) · *ft*
 - [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](d0c0e238-c532-4d48-9b26-7dfdc70ca233.md) · *ft*
+- [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](d1e902bf-9187-413d-bd7e-baa1f060d8ae.md) · *ft*
 - [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](e002a315-891b-4140-b154-e2b5cdb4a8fd.md) · *ft*
+- [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](e76c23ca-2104-407d-b139-c94ed3dfe8cd.md) · *ft*
+- [Fast-fashion group Shein buys UK brand Missguided](12dcdc5e-37ce-4d49-bced-3c5ce82ba52e.md) · *ft*
 - [Joe Biden moves to compel tech groups to share AI safety test results](3c6fb9ef-4185-4157-943c-5142ab4dc2f7.md) · *technology*
 - [Keir Starmer can’t avoid changing position on Gaza, but the path is fraught with difficulty](fe536704-8e01-4f35-9b25-e040764dbb6e.md) · *ft*
 - [‘Range of uncertainties’ faces Federal Reserve at rate-setting meeting](5ad7f7fe-51c6-451e-b939-797a5f6fdfa4.md) · *ft*
+- [UK mortgage approvals sink to lowest level since January](c236a787-b799-44f6-9a22-a8dd90fb09d6.md) · *ft*
+- [‘We’ve missed earnings forecasts lol’](9381c4ed-ba66-4b57-98f8-546f71245d2d.md) · *alphaville* (technology)
+- [Allen & Overy sells legal tech unit to private equity groups](26f4ff68-922f-4fa7-ab67-c261c082a904.md) · *markets*
+- [The 15 dreamiest homes on earth](3bc01f86-ad16-4901-8782-42a91f9a72ea.md) · *ft*
+- [America, Iran and the threat of a wider war in the Middle East](217c6229-dca0-4120-8d19-c51cd3fd252d.md) · *ft*
+- [ArcelorMittal agrees to transfer its Kazakhstan operations to government](2f52fd93-876a-4a72-9ac5-689848db3ea0.md) · *markets*
 - [Germany arrests far-right politician for possession of Nazi material](c13e3376-15b2-41a1-8adb-8bf229b28f1c.md) · *ft*
 - [Lessons from the desert for green investors](66cd9ba1-56d6-4143-9d4d-cd4942011fd8.md) · *markets*
 - [US-China tech trade wars reveal vulnerabilities on both sides](0b43bf8d-e13b-4603-80c9-d2cddf920770.md) · *ft*
 - [EU gives Ghana 100 military vehicles seized from Libya-bound ship](c1589c8c-9d3f-4ce8-ad13-96ab223a8252.md) · *ft*
+- [Biden joins the AI regulation party](1b091f47-200e-4f00-a20a-0a18245683a7.md) · *technology*
+- [Deutsche Bank to axe almost half of Postbank branches](478adb1b-e96c-4c6e-b5a1-7fb1f633fb0c.md) · *ft*
 - [Oil prices could hit $150 if Israel-Hamas conflict intensifies, World Bank warns](7fe07a25-9a76-4777-9178-c6756bb04c2f.md) · *markets*
+- [PwC picks Mohamed Kande as global chair](d4d0bd07-2153-4a3c-98eb-d7425dafc509.md) · *ft*
 - [UK pushes ahead with plans to regulate crypto market](97919ef3-5bc9-46c1-b4ac-6b9ccdb9370c.md) · *markets*
 - [Should citizens decide how to spend public money?](0695cb98-c5ee-4b3d-9717-fab2d5789a7d.md) · *ft*
+- [Fifa bans former Spanish football boss Luis Rubiales for three years](21f65512-ed14-4148-9f4f-2ad2c64665bb.md) · *ft*
+- [US carworkers suspend strike after reaching tentative deal with GM](c3e74d61-50a8-42d6-9fbb-8c5b4f5c7956.md) · *ft*
 - [Western Digital to split in two after abandoning merger talks with Kioxia](bb19fd75-987b-4a83-8c7d-d681ae8a85a4.md) · *technology*
 - [Frasers/Missguided: canny retail groups put fashion IP on their shopping lists](ca6aedd1-ba91-400f-858c-dce518363638.md) · *lex*
 - [A History of Women in 101 Objects — a rich and subversive look at the world away from men](60a59605-736d-4df8-b4c5-0d6f62eb1032.md) · *ft*
 - [Phoebe Philo, cult designer, returns on her own terms](5ea319b7-e292-4098-aca6-715057647d84.md) · *ft*
+- [Wintershall Dea warns of European complacency on energy](da0e6d0a-f19b-4932-9eff-21633ecf73e2.md) · *markets*
 - [Unicaja: the bank should squeeze its balance sheet, not just its customers](73d9829f-5520-40eb-a7a0-51b4f1b45229.md) · *lex*
 - [An intense, jittery set from James Francies at Ronnie Scott’s, London — review](92048eb2-720b-4008-92e4-eaf1003a333a.md) · *ft*
+- [Violent and sensual: ‘L’amore dei tre re’ returns to La Scala after 70 years — review](de613b10-d81c-4b80-929f-76994cbb5e7b.md) · *ft*
 - [Israeli gas: political tensions threaten the country’s growth ambitions](0188209c-594a-45d6-959c-26a3568db7e1.md) · *markets* (lex)
 - [How to put the art in smart](83ac4622-3ae5-4579-8ba5-5455858fe31f.md) · *technology*
 - [And the winner is . . .](ce9cd7f8-00e9-4e61-813f-040cf1698ec4.md) · *alphaville*
@@ -63,13 +97,18 @@
 - [McDonald’s: clever pricing should keep fast-food chain in its salad days](c9c593dd-3e54-4e5b-86dd-e2d0f71f2b78.md) · *lex*
 - [Sundar Pichai acknowledges Google search default deals were ‘very valuable’](cdff2254-15f1-4682-80fd-726ab4d25258.md) · *markets* (technology)
 - [Israel’s Netanyahu lobbied EU to pressure Egypt into accepting Gaza refugees](75971d8b-e2fd-4275-8747-0bd443673483.md) · *ft*
+- [Divisions over AI bubble up ahead of UK summit](94ab4a88-efad-404a-bd57-7c00812f700c.md) · *martin-wolf*
+- [Sam Bankman-Fried grilled over what he told the public about FTX and Alameda](fd359709-655a-4666-a6d8-a6b8a6d00682.md) · *markets*
 - [Venezuela court suspends results of opposition’s primary election](111953ed-d838-4f16-ad71-9f5fc31ef7aa.md) · *ft*
 - [‘Other leaders are corrupt’: Li Keqiang mourning poses challenge for Beijing](fb38c49e-620f-440a-abde-77146391f773.md) · *ft*
 - [FirstFT: Counting the cost of the US car strikes](1bdf4e59-6656-4fd4-aa04-0dcc3a9d87ac.md) · *martin-wolf*
 - [Russian oligarch Alexei Kuzmichev held by French police](f7dcb199-adbd-4150-8e52-23928d93a421.md) · *ft*
+- [Malaysia plans to accelerate its EV and chip sectors as supply chains shift](901e3189-038a-4a6a-8284-070d5c1288b9.md) · *ft*
+- [It’s all about Fiscal this week](cc597ab3-eec3-494b-a890-ba6024f1ebec.md) · *alphaville* (markets)
 - [Correction: Building insurance commissions](807a031d-fd44-4cb7-af48-128f61a6c356.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](08467e97-66a6-4b9d-903f-7a1c80d3ef8b.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](0fd4d2bc-edf6-450a-a006-5f38997f0353.md) · *ft*
+- [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](10b87f58-3e40-431e-896b-ae62f3a5a68e.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](15ce6364-3fc7-477d-bb0f-9c5e9bf5b299.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](1ddb4613-8d15-40fc-ad2a-aac78b2fc131.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](2019d7b7-847a-4a31-9099-345530c7e0a5.md) · *ft*
@@ -78,31 +117,44 @@
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](2749ad3e-e6cc-4885-8b4d-01734b303b32.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](2de77013-46d5-4900-a391-b0fb5c944d85.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](2e5ff0a5-e812-428a-b74d-9431d05ae651.md) · *ft*
+- [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](40c10cf3-bbed-445e-af89-71a0defca694.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](475d0e98-5384-47cb-b31a-5f94ed69a9ef.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](49c65bd3-d173-4e21-8f2b-9dd6836b4337.md) · *ft*
+- [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](5bd848dd-4e52-44ca-a929-6d237a91ba75.md) · *ft*
+- [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](6096e55d-73b9-4250-b0cb-cb5d1006c339.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](6e0cee21-ea28-4e97-b567-d3c0c29c8229.md) · *ft*
+- [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](6f5c873c-a839-49e7-9bbd-565b0552916c.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](71a04890-c15f-4162-ac20-8adec5e4a415.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](797d90ac-d78d-4182-a61c-d57ea377ad64.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](7d21d52e-c726-4119-93d1-3b306294fd72.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](7f269140-9c71-4b04-8236-df96c2e5645b.md) · *ft*
+- [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](7fc8a7a2-505e-4492-b2d8-001f7f09bdf9.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](835e2ddf-0bb4-45e5-95af-c68a4b96c249.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](869f1ec6-62f5-48bd-93ba-b641d2e2ac55.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](8788eee0-281b-4103-8adb-e3888ddbe3ff.md) · *ft*
+- [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](87b1ae3d-ff5d-4683-b4ef-607fc388eda6.md) · *ft*
+- [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](8c0c0dec-81a4-4112-b473-f802e199937d.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](908a8e6e-02d1-4d07-baf6-bf1002aa2aba.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](9914c21b-868f-459f-9c6b-9e0a720d8bd7.md) · *ft*
+- [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](9afa5e4b-8bbb-41bd-a189-cbb1b421bf98.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](9cb95c55-325d-4270-a3c0-e5e6f494f53a.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](9f67466d-fe3c-4f26-8420-ce2a83ce15dd.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](a1618b46-10a5-44e9-a77c-392de1598fb2.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](a3bf141f-5c0b-45a8-8309-461da7b9e87b.md) · *ft*
+- [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](a6baab71-6de8-4db2-9039-04e668ab9ca3.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](a76523bf-5d57-404f-ac0d-c868684eb6ed.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](b00ddad2-df79-465f-864b-b491d6f4ee69.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](bbe037dc-971d-48cd-a485-131b8a8cf134.md) · *ft*
+- [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](bc98b798-15b6-4ba9-aa5e-cf69acc4b8e5.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](be5f4a8d-63ad-47f5-8a90-a108399b5b50.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](bfafb14d-ab39-420e-8bea-1874fe769627.md) · *ft*
+- [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](bff91eec-e931-482a-b2fe-5a19afd85dec.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](cd0a169c-43c4-491a-86a1-685fcd57a230.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](d139631b-f2d0-450b-8b3c-13a092daec5d.md) · *ft*
+- [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](d53e91c9-8394-448a-b0a2-7a7d13f201c9.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](d81fc567-dd97-4751-a3d5-3b0a25524767.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](e2f8ce7e-b72f-4146-9e19-0ef224578264.md) · *ft*
+- [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](e91656ca-381d-4584-9f93-8197e3b18c93.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](f02aca3d-7eca-4244-9f75-15fadbb12069.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](f8311ed2-7f68-4678-8527-798a00930ae7.md) · *ft*
 - [News updates from October 31: Israeli air strikes hit Gaza refugee camp, Blinken to travel to Israel again](f9bb4ad1-b9c5-4621-955e-c5f0f4496e5d.md) · *ft*

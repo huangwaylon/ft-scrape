@@ -1,6 +1,6 @@
 # 2023-10-28
 
-48 articles · [October 2023](../README.md)
+61 articles · [October 2023](../README.md)
 
 - [US urges Beijing to temper Iran’s response to Israel-Hamas war](badc81e7-e804-4de2-86f4-d737bb6744d7.md) · *ft*
 - [How Thai workers became integral to Israel’s economy](9ddbdee8-c566-47b1-b514-b3ad6c45f641.md) · *ft*
@@ -18,34 +18,47 @@
 - [Let animal spirits haunt your Halloween stories](a93c6cf8-a981-42cf-81e4-bd9a5a208314.md) · *ft*
 - [Britain’s graduates are being short-changed while America’s are rich](570d23b3-d286-4cb9-a319-b49cc4056f52.md) · *ft*
 - [Overheard in the courtroom: all eyes on Sam Bankman-Fried](16a6397a-a1ec-4bb8-a582-b2dac5aa2722.md) · *ft*
+- [House museums #40: Kettle’s Yard](9099b43a-9269-4bee-bd2e-cfc191e86980.md) · *ft*
 - [Rugby World Cup’s push for growth](006b73a9-5eaa-4d2f-8b01-73a72175ce9a.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](15ba1cd8-7654-443c-a639-1e7840724f3f.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](47fe9481-9ab6-473e-a3ef-aae8ff77145a.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](4833a693-ee3f-464f-a9ac-f1a46716b37f.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](52aa90b1-80aa-441d-ae13-6fa68dfcd13e.md) · *ft*
+- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](567a4ffe-4e56-43b5-8308-dca715f91ee5.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](5eaad775-7ff6-4c5d-af50-b59f9230dbee.md) · *ft*
+- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](61f938d8-2838-43ac-897b-5ea72b5c7038.md) · *ft*
+- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](62c96efd-f7f9-43b3-8bef-706ae7785f77.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](8711164d-d29f-4ede-99ca-49dea5a78404.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](91c5088e-2ed6-4e0a-802b-676d96b58c06.md) · *ft*
+- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](95c74b7f-adbc-4a1a-a067-a1f871ad081e.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](9a93d252-9c49-43e0-8614-d22f3905b7d5.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](a385a4fd-b443-473b-b3a8-706b302e69a7.md) · *ft*
+- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](a7be8957-2808-4fa0-8e60-29787675f754.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](a8a7417f-eb01-46ca-8e4d-f45fa78f7e13.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](b13abfd4-eb42-4ddf-b8a3-1db7401c1df7.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](b44c4269-c156-4bcc-9271-7c25082e6046.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](b4d004f9-dc3d-497f-8de8-2ece0fe47199.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](ca2970e7-3570-47ba-acec-0199164989f9.md) · *ft*
+- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](ca65a2f0-f3a1-430d-acfc-51c7890158a6.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](caf49575-92a3-49df-9c20-2bbcaaab6713.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](ce8bf0a8-9684-4b43-aabb-b6f19192eccc.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](df049841-a81b-4d90-b153-cd061c9c1ffb.md) · *ft*
+- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](e14ed91f-6cb4-44b4-b3ed-274dfac0edd5.md) · *ft*
+- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](e80926ed-28ea-45c0-a670-3490f493c818.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](edd36aca-638e-4b15-bc6f-57a9792ae911.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](eef09c73-3f8c-4ac8-935d-2e2b0db4da63.md) · *ft*
+- [Israeli forces hold part of northern Gaza for second night](244ac777-e713-4b97-9a0f-7c0ecdee3e86.md) · *ft*
 - [HTSI editor’s letter: autumn travel special](f26baa66-3d32-4346-a113-d05073f96205.md) · *ft*
 - [War exposes cracks in European foreign policy](ba564832-8999-4a4a-9e08-743898ca4e60.md) · *ft*
 - [Rugby to court investors after overhaul of international game](cc60d9a8-313d-4a1a-9094-88b03cd2ac8e.md) · *ft*
 - [Tech leaders call for tax relief boost ahead of Autumn Statement](d7c4d428-6c9f-4653-8cca-36c2b3da6ab4.md) · *technology*
 - [Six spooktacular Halloween charts](03c96c8e-596e-4a1e-a7b0-001815284c99.md) · *alphaville*
+- [Teenager who breached hijab rules on Tehran metro dies in coma](d5b9b887-5c8f-4680-81bc-6bb86838b4c2.md) · *ft*
 - [‘The early adopters have adopted’: US carmakers slow their EV growth plans](80d79220-612f-4c01-93b7-1d1a846e4b6d.md) · *ft*
 - [Questions over fundraising dog new US House Speaker](c66c494f-3ac8-43b5-a815-1afedf944d26.md) · *ft*
 - [Israel’s move into Gaza marks dangerous new phase in war](e0687713-0fba-4660-bdcb-25c7af374aae.md) · *ft*
+- [Airline chiefs press Gatwick airport to improve performance](982ed5e5-84b0-48a0-9e4c-b27b2767a84f.md) · *ft*
+- [High-end buggy brand Uppababy explores sale](d62336be-bef0-45f8-b0de-2f96bf06f787.md) · *ft*
 - [Gaza endures heaviest bombardment since start of war](6e06b2fc-e3f3-47de-9396-82dc4afa3688.md) · *ft*
 - [Mediobanca CEO scores victory in power struggle with top investors](eda395f7-83ce-41ea-a448-8f8fdc2dbcba.md) · *ft*
 - [Why Rimowa decided to go shell for leather](087a8b66-5e28-4f41-9588-9093d57b5ec4.md) · *ft*

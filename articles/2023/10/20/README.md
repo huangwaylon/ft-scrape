@@ -1,8 +1,9 @@
 # 2023-10-20
 
-148 articles · [October 2023](../README.md)
+156 articles · [October 2023](../README.md)
 
 - [Joe Biden urges Congress to provide new funds for Israel and Ukraine](b203de84-7a1c-4e1b-844a-740742751c83.md) · *ft*
+- [Keir Starmer seeks to ‘follow in footsteps’ of Tony Blair after by-election victories](dbc198bd-70b9-44ae-bd99-7ba1c66e1657.md) · *ft*
 - [Peru’s megaport aims to reshape region’s maritime traffic](fd79b514-968e-4191-b984-cd0147292f5e.md) · *ft*
 - [How a unique recipe took Peru to the top table of global cuisine](3ac93ed0-0a05-4a36-9a7a-dbc55d85ae26.md) · *ft*
 - [Peru’s pro-market farming policies bear fruit](414dc061-ff3a-4aa7-962b-ed86a9299ccc.md) · *ft*
@@ -67,6 +68,8 @@
 - [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](c20081ad-6591-4f1f-852f-dca3b84f8955.md) · *ft*
 - [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](c490a846-d917-43ca-bf04-0df719b15219.md) · *ft*
 - [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](d1c1bd2f-1864-4234-8f41-d9de1cb3b2c2.md) · *ft*
+- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](da665da3-4361-4e16-b4e5-04b1edbc26d0.md) · *ft*
+- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](eaebf98f-22b6-47c9-9bb7-861cf4b48130.md) · *ft*
 - [UK government borrowing was lower than forecast in September](04025c7b-6a47-4845-b36c-c61988a639f8.md) · *ft*
 - [Telegraph and Spectator put up for sale](e4d50a28-3228-4623-a4a6-3143baa638de.md) · *ft*
 - [Historic by-elections and the curious case of Tamworth](71d1d0b8-a134-4d83-8de6-8b6d197abb1c.md) · *ft*
@@ -102,8 +105,10 @@
 - [London retirement community wins UK’s Stirling Prize](b5b25348-6a70-4896-83f4-d63653b5d70c.md) · *ft*
 - [Adani secures $3.5bn refinancing from global banks](2afeb7cf-0d6a-4efb-94fa-4d1ceacd7d20.md) · *ft*
 - [Anya Hindmarch takes back control of luxury brand as turnaround picks up pace](73bb1b20-1917-4ff2-9aa5-1d24bee6d5ad.md) · *ft*
+- [The agonised American Jewish debate](c11db85b-123b-42cb-9ac7-35eb56e28548.md) · *ft*
 - [How to read FT Alphaville for free](b6cdf8d1-7435-460b-9a68-df456a143ce5.md) · *alphaville*
 - [St James’s Place: exit fees are on the way out, what should customers do?](87aff192-94d7-4634-8cb4-813c0f2f8309.md) · *markets*
+- [The Israel-Hamas war has held up a mirror to European powerlessness](e8ff6181-dcb5-4271-a6a1-de2db1055b01.md) · *ft*
 - [Republican disarray deepens as House members axe Jordan’s Speaker bid](cf1c242c-94be-45ed-a334-c81685274427.md) · *ft*
 - [Niche luxury: less bling can mean ka-ching for top brands](b1253a63-ac94-4a0d-9374-d163c141ef08.md) · *lex*
 - [Avanti to cut services on some of UK’s busiest intercity routes before Christmas](300768a4-19dc-4b93-9c25-a96dd89e9731.md) · *ft*
@@ -114,6 +119,7 @@
 - [Labour’s historic by-election wins](f83884bc-46cf-46a3-8afa-2299083b4fd6.md) · *ft*
 - [Tulips great and small](0a70b110-0c1b-4e0e-b329-0871f67703dc.md) · *ft*
 - [UK university staff vote to end acrimonious pension dispute](4f54383c-d1f7-40f0-8453-784aaf7eae5a.md) · *ft*
+- [Lotus EV unit warns of China risks ahead of Spac listing](d4614bb0-08fc-4e78-8f35-b3cc9c8b3056.md) · *markets*
 - [Joe Biden asks divided Congress to pass $106bn in aid for Israel and Ukraine](be2eeb38-0879-44f4-8929-c816f57864a7.md) · *ft*
 - [Biden’s vast diplomatic challenge in the Middle East](ea65484f-81e9-4d26-ac6b-846a9b5d7685.md) · *ft*
 - [Labour lets itself dream of power after by-election triumphs](bcce13c4-863e-4f72-9ae6-563391be68c5.md) · *ft*
@@ -145,7 +151,9 @@
 - [Letter: Middle East recalls that old military maxim](38c09af5-524e-4198-9cc3-ee5de8e59c2d.md) · *ft*
 - [Letter: Zen and the art of product juxtaposition](9b05be50-f90a-4d92-85db-aa8a526e6be9.md) · *ft*
 - [Letter: Preserving wild nature is not just about the picturesque](501d1a2e-b238-47bb-b136-e960be7418c7.md) · *ft*
+- [Financiers stick to ‘Davos in the Desert’ plans despite Middle East war](e4294f4e-df50-4afd-951b-b69bd34e8b9c.md) · *markets*
 - [The humbling of the maths snobs](fd0bf457-f20b-4121-bcae-145df24c8d1c.md) · *ft*
+- [Why I believe in Taylor Swift](c8a62fea-5dba-4029-9998-8f5086134c1f.md) · *ft*
 - [Let’s pause for breath and consider our shared humanity](8e1099d1-0d09-43e3-80a9-0068e62ab00d.md) · *ft*
 - [Federal Reserve warns of growing geopolitical risks to global financial system](2a17e75b-d892-4459-a42f-6005c48cccfc.md) · *ft*
 - [FT Crossword: Polymath number 1,253](8f3d1abc-2500-4208-aae2-d1da92932de7.md) · *ft*

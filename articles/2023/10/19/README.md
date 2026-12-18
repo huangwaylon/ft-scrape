@@ -1,15 +1,18 @@
 # 2023-10-19
 
-157 articles · [October 2023](../README.md)
+180 articles · [October 2023](../README.md)
 
+- [UK government admits prisons are full](4efec30a-e416-4bd8-a361-482ea2281ff7.md) · *ft*
 - [US eases sanctions on Venezuela following election deal](32145f15-3eb0-4b91-b0b5-5e3951e336bc.md) · *markets*
 - [UK mobile and broadband bills set to rise 9% in 2024, warns Citizens Advice](0ad85f49-3071-47fa-aba9-48b1530b8b4b.md) · *ft*
 - [‘Inhumane’: chief inspector describes chaos in English prisons](244de68b-213b-441e-a9a5-c258b420b4a2.md) · *ft*
 - [The world’s best repair shops](f937e683-827c-488e-86f4-63d95e9f3bda.md) · *ft*
+- [Biden urges Israel to take caution](a8802f84-5083-48fa-811d-b48698fb93ac.md) · *ft*
 - [Breeding programmes offer pathway to low-methane livestock](f8794569-361a-47d6-ac0d-e5499203cfd2.md) · *ft*
 - [UK poised to establish global advisory group on AI](700dd87c-d040-4215-9d1e-d36ba42c7655.md) · *technology*
 - [Mustafa Suleyman and Eric Schmidt: We need an AI equivalent of the IPCC](d84e91d0-ac74-4946-a21f-5f82eb4f1d2d.md) · *technology*
 - [‘Precision fermentation’ start-ups pursue palm oil alternatives](cfe2070f-c8f2-4145-9944-b72d6c7fa8ae.md) · *markets*
+- [Back to the analogue age: the SEC’s threat to fund management](4d7c62ca-b561-490f-8cca-7b5418e59fe7.md) · *markets* (technology)
 - [Liberia’s presidential race set for second round](1958a8c3-0425-42e2-aa8b-d8521261addf.md) · *ft*
 - [Tech turkeys and picking AI winners](bfac5201-a8b9-4a5e-815c-e00098fe8c6b.md) · *markets* (equities, technology)
 - [Bodies TV review — Netflix jams four police dramas into one time-hopping series](d1067fc4-2848-4bf7-a979-1e1bdaa4f169.md) · *ft*
@@ -19,8 +22,10 @@
 - [In charts: how chicken went from luxury to staple](3802180c-a60d-4de9-9449-ac3943637892.md) · *ft*
 - [Stubborn UK inflation puts Bank of England in a bind](454f9df5-b411-429d-bc5d-68dddbaf0bde.md) · *ft*
 - [Climate change forces Italy’s farmers to focus on water](10477104-2cee-4772-9dde-31280778304e.md) · *ft*
+- [Italian coalition members risk another clash with investors](5b5c0a6b-5d5b-43d1-8abd-39121ad55533.md) · *markets*
 - [The UK should be watchful of private credit risk for insurers](fd51a5af-d184-486a-b879-c52deccfe676.md) · *markets*
 - [Biden urges Israel to take caution](583c4613-5b2f-45b1-9d81-446e9302c83b.md) · *ft*
+- [Why CVC is going public now](a10c1953-c8cd-4e21-8173-8b106856c785.md) · *markets*
 - [The second battle for Kharkiv: Ukrainian city goes underground to defy Russian missiles](c1719b5c-c30f-4415-a2dd-dc0b4025886b.md) · *ft*
 - [Israel-Hamas war hits close to home for Europe’s Muslims](45fb692e-39b7-4bfa-bbc7-c791236feb8c.md) · *ft*
 - [Bets against shekel heap pressure on Israeli central bank](dfbcb4d3-bbf9-42f1-9303-f92b01536855.md) · *markets*
@@ -51,13 +56,18 @@
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](7964d075-0739-4d54-b1f8-93fccb6d243d.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](7ef37d93-deea-41c8-83b2-62b0d8d49dc6.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](802c4ed1-0320-47c6-91a8-2f81e00ec45b.md) · *ft*
+- [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](8037ee36-44f5-4167-8bb5-68b1e4eb0e1a.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](846e0671-658d-4d84-bcec-6e9a0e6e2bf8.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](8623acf2-ab3d-4374-87db-f1c918f250e4.md) · *ft*
+- [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](98b4ae46-35fe-423e-9441-81c867e0e8c5.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](9e0df639-caba-4192-a5c0-2006d18ca36b.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](a500640e-b8ec-406a-94c3-566f3d27390d.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](aad3236e-6244-4377-98ac-ca2323f728d8.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](d88612e5-d226-4647-a302-2204f9073f81.md) · *ft*
+- [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](dc55ddc9-aee9-4282-a5b3-701081ec80fa.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](e4b3f297-2cf5-4216-b5ae-8d6f73c207dc.md) · *ft*
+- [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](eaef9e8c-88e9-4d54-adf0-67c009112467.md) · *ft*
+- [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](ebb5457e-9f46-4fbf-aed1-be07a04754a9.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](ef714f88-a285-474c-8790-b376af25e116.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](fc5a71e3-97e4-4dcd-9d96-1c4a508dc4c1.md) · *ft*
 - [Beijing weighs delaying approval of $69bn Broadcom-VMware deal](b23d2a9f-d873-43e4-9032-632d4e9d438c.md) · *technology*
@@ -71,14 +81,20 @@
 - [Skimming, scanning, scrolling — the age of deep reading is over](421210aa-8a29-416a-8f52-f5510c30582f.md) · *ft*
 - [Liberal democracy strikes back in Poland](815d68f5-509e-41e2-81b3-a0f57fd3d42b.md) · *ft*
 - [Military briefing: Battle for Mosul points to IDF’s ‘fiendish’ task in Gaza](32bc687b-1385-401b-a60a-7320848ceb16.md) · *ft*
+- [Moscow detains US journalist amid crackdown on independent reporting](d005114e-c155-4925-99d0-045e326d84f5.md) · *ft*
+- [Hot property: five homes for sale in Chicago](e4a94fbe-f00b-49e1-a003-0cc39a9ed796.md) · *ft*
 - [US bankruptcy judge approved potential $750 hourly legal fee for girlfriend](b400e1a8-6f12-46db-acf8-326267379a57.md) · *ft*
+- [Labour business day sells out in hours as executives woo Keir Starmer](59ba7ad2-abc4-43fa-903c-1e86f90e0fac.md) · *ft*
 - [Blackstone warns of looming hit to consumers from surge in bond yields](45788346-0a08-4deb-b69f-51250b31b086.md) · *markets*
 - [The Matrix rebooted with dance to dazzling but empty effect in Free Your Mind — review](de7a08b4-2f82-497d-9aea-b6f7eca7733d.md) · *ft*
 - [Hollywood turns inward](3312bd87-0362-430f-be4e-502737bca34d.md) · *technology*
 - [Let Us Descend by Jesmyn Ward — to hell and back](3605b85f-6865-4fa1-b284-59b5f038ecd2.md) · *ft*
 - [Emily Wilson’s Iliad — a man’s world no longer](bc816102-93c3-4bd3-914b-8f00b3097dbc.md) · *ft*
+- [Jim Ratcliffe and the uphill task to transform Manchester United](80c1e6a8-4ce9-4016-8fc1-96dcc51f1a4b.md) · *ft*
 - [The VC industry needs to rip up the playbook and start again](25dfb910-b40c-4fa0-b7cc-74c23e336768.md) · *technology*
 - [Pentagon accuses China of accelerating nuclear build-up](b6f4fa27-fdbd-415e-81d6-a325eff52adf.md) · *ft*
+- [Speedy sales at Paris+ fair include Rauschenberg but $40mn Rothko still unsold](ea5988a9-dcf2-4abf-b86c-c8149f0856cd.md) · *ft*
+- [Venezuelan bond prices soar after US lifts trading ban](85b92d32-63e1-4d5f-9ac1-6c313eb79735.md) · *markets*
 - [LSEG: volatility helps hoard work pay off for data aggregator](3087b989-d02b-471e-8df1-84b1fa45d47b.md) · *lex*
 - [Rentokil Initial: valuation gap with US peers will be a tricky bug to squash](0fbd63a3-7739-452a-bd96-a3657f34c4ba.md) · *lex*
 - [EU carmaker subsidy deal with US at risk over mine inspections](cafeaa7c-f7ae-4171-a074-94b0c475e876.md) · *markets*
@@ -105,12 +121,14 @@
 - [UK anti-extremism tsar calls for Iran’s Revolutionary Guards to be listed as terrorists](33249026-efba-463b-9198-9140ead6257c.md) · *ft*
 - [Netflix: revenue boost from password crackdown unlikely to spawn a sequel](76e1e255-5c0c-4ab1-9e5b-fdd9bb67ec8d.md) · *lex* (technology)
 - [Can weight-loss drugs save the aviation industry (some money)?](1a54f48d-dd59-4827-bc26-9712a1cb85ef.md) · *alphaville*
+- [Blackstone: the second trillion is always the hardest](9b68d6f9-97d3-4391-b4c9-fc73861c0c3b.md) · *markets* (lex)
 - [Canada withdraws dozens of diplomats from India in dispute over murder of Sikh leader](c4b76cb3-aecb-466c-a998-ee8eb5fee867.md) · *ft*
 - [Tech stocks: 13F disclosures unlock sector secrets](e920b4e9-1bea-47c6-8451-f282a9fc025e.md) · *markets* (lex, technology)
 - [FTX trial update](339ebe0f-e8dc-4007-8207-dd0f979c2c5b.md) · *markets*
 - [ChatGPT parent OpenAI seeks $86bn valuation](e4ab95c9-5b45-4996-a69e-46075d6428e5.md) · *technology*
 - [FTX boss sought ‘legal justifications’ for diverted billions, court told](df9aa325-6a3b-453d-a718-8380e4a3b6d7.md) · *markets*
 - [FTX trial update](f2f1f80e-a547-4515-b1aa-cda538d1b560.md) · *ft*
+- [US warship shoots down missiles fired by Iranian-backed rebels](8ede99da-c296-4648-a2a6-9e9c07dd1e3d.md) · *technology*
 - [FirstFT: Biden seeks new funds for Israel and Ukraine from Congress](8fe5e3ea-d081-4109-846d-a97a2cb53ae7.md) · *gillian-tett*
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](0d230e31-a123-4d43-ba09-760171e33cbe.md) · *ft*
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](0fe13e52-9035-4b73-9f07-63d1290125ad.md) · *ft*
@@ -130,6 +148,7 @@
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](4f332c7a-1217-45ce-aeb0-a4e46f633694.md) · *ft*
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](5bbe0afd-72d2-43ca-b96e-51bbaab818c5.md) · *ft*
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](6c7463db-8b55-4b02-8cea-6196443883e2.md) · *ft*
+- [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](6deb92e7-9932-4e20-be34-7a65f544cd0f.md) · *ft*
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](7d9db5fb-33fe-4db2-95ea-4bfe2faeb1fd.md) · *ft*
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](853ffe0e-db2c-41e7-8aa3-a65baef68bd6.md) · *ft*
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](8b823a4c-b20b-49d6-8cb9-31627b9e6579.md) · *ft*
@@ -141,10 +160,14 @@
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](c82552e3-35c5-45a1-b560-5504e230ce57.md) · *ft*
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](cf398608-2764-4bcc-badb-fd2aa9240606.md) · *ft*
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](d457d53d-0900-45a7-b044-36d05ae798d7.md) · *ft*
+- [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](d6bfb840-8bd0-481a-8458-bd788732a44b.md) · *ft*
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](d95ad0ff-7262-477a-9103-f55c34d65691.md) · *ft*
+- [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](e16233d4-9b18-4a15-8dea-73f59e646942.md) · *ft*
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](e324dff4-c40d-4cb8-af67-7601046593bb.md) · *ft*
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](e3b04caa-65f9-4c02-bac0-683b0686af62.md) · *ft*
+- [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](e8bcec50-2837-4f89-af9e-8876498308a6.md) · *ft*
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](eba0eba5-c503-4a7c-85a9-07a16f2d37ad.md) · *ft*
+- [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](ef995b1f-5958-40d6-9e41-585a5a096c5d.md) · *ft*
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](f6081a71-2a10-4aa4-bf31-23e579fa1ce6.md) · *ft*
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](f83b8f70-132c-493e-9770-9a359407635a.md) · *ft*
 - [News updates from October 20: Biden asks Congress for $100bn security package, 30-year gilts hit quarter-century high](fd071a67-c8c0-41b0-ab0c-1a45b843c8da.md) · *ft*

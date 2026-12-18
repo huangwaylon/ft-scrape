@@ -1,8 +1,9 @@
 # 2023-10-21
 
-26 articles · [October 2023](../README.md)
+30 articles · [October 2023](../README.md)
 
 - [Planet Earth III — David Attenborough reminds us of the world’s beauty](baac62d6-6a28-4c8c-8f14-a173b8378c53.md) · *ft*
+- [Beverley Knight: ‘Communicating through song — it’s the greatest feeling ever’](09cd8754-3cdb-4e13-ab5c-21ca5d28e916.md) · *ft*
 - [Armour in parliament, bridge bales: some ancient laws aren’t going anywhere](94d68ed9-1921-40a1-b678-238b0a15a6e9.md) · *ft*
 - [Food waste: a technology worth serving up to investors](4fe1c9b4-d503-4376-8eb1-bd8dbcab2627.md) · *lex*
 - [On the hunt for Australia’s bargain bottles](46dfb8d4-cfc5-4050-8902-c7b2a5969c82.md) · *ft*
@@ -21,7 +22,10 @@
 - [Ratcliffe to the rescue at Manchester United?](c680ccad-5054-433c-80b9-aea9e01fd710.md) · *ft*
 - [Small aid convoy reaches Gaza after Hamas releases two hostages](5027f41d-90e6-4481-a386-0fde2cdffa63.md) · *ft*
 - [HTSI editor’s letter: new conscious attitudes](066987de-e7e6-491a-b7d6-990cbab74199.md) · *technology*
+- [Dismantling illiberalism in Poland](4a968e80-f9f8-4e26-bea4-2c14ced02e89.md) · *ft*
 - [Climate fund talks collapse as rich and developing countries clash](20356e04-4fcf-4034-9bcc-5b998e8caf15.md) · *ft*
+- [Britain’s proposed regulation of Big Tech must not be weakened, US economist warns](70a1b05c-7bb1-4c95-93a8-7febbff36f5b.md) · *markets* (technology)
+- [Gold rallies as geopolitical turmoil overshadows rising bond yields](d78f31ea-b909-44d9-ac71-8ae1eb6ca977.md) · *markets*
 - [UK Treasury set for £100mn windfall from nationalised banks’ pension funds](958b42eb-f728-41d8-8bc1-a83fc5f0651b.md) · *ft*
 - [Brazil is taking worrying steps away from clean politics](6bb7c8a7-1375-479f-89d9-048da59f5dec.md) · *ft*
 - [Dame Sharon White describes ‘difficult week’ after decision to leave John Lewis and Waitrose](ce775915-36f2-4dbd-9539-e9452365136b.md) · *ft*

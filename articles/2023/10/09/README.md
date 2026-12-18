@@ -1,6 +1,6 @@
 # 2023-10-09
 
-187 articles · [October 2023](../README.md)
+189 articles · [October 2023](../README.md)
 
 - [Hong Kong developers hit by Federal Reserve’s ‘higher for longer’ interest rates](ff85795c-bd02-4303-8a2a-5b87e876e8a7.md) · *ft*
 - [ExxonMobil’s head of shale arrested for alleged sexual assault](df2dd633-c771-4e1c-99b3-315470de9841.md) · *markets*
@@ -46,6 +46,7 @@
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](152ba1f0-9647-4322-bb51-661a6b00f58e.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](19fa0b33-d1e1-4711-b83a-37e80c3b3c52.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](2a377caf-9a2d-46f2-9d3f-a1d128d9a9da.md) · *ft*
+- [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](2bcc6f36-10a2-4a6a-b31e-31a7a42dba7c.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](2ee6a601-67cd-437e-a306-ffe1f95d4f85.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](37ffd43f-625c-443f-bc00-f9e3e83ca5e8.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](3c56e2aa-9db0-4078-be6e-5136472e289e.md) · *ft*
@@ -183,6 +184,7 @@
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](db41f5f8-eb13-4975-8eeb-528b463c95e7.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](e5e3b66b-e1c3-4dae-acb2-848ec3e0155c.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](eb2f9dd8-f795-4d64-bf95-ddc2058ab20b.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](f53fcc45-95e9-4e15-a93b-693b772e90f7.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](f9e0ac6d-ae94-445c-8d66-f61d7eb5d87b.md) · *ft*
 - [Why attracting BlackRock’s Larry Fink is not enough for Japan](4285160f-a3b2-4edd-ba44-ac7a1b00227d.md) · *markets* (equities)
 - [Letter: Why India’s green energy transition is a success story](39213698-7fb9-4f85-9053-f62059a61b67.md) · *ft*

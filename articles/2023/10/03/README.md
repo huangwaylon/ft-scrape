@@ -1,6 +1,6 @@
 # 2023-10-03
 
-143 articles · [October 2023](../README.md)
+145 articles · [October 2023](../README.md)
 
 - [Matt Gaetz moves to oust Kevin McCarthy as House Speaker](889bd312-ee44-435d-b450-f26e2e91ae85.md) · *ft*
 - [Letter: Don’t pen­al­ise poorer states for cli­mate crisis they didn’t cause](108bedc8-ea15-4130-9e28-f36d8a468a8c.md) · *ft*
@@ -10,6 +10,7 @@
 - [Covid-19 vaccine winners suffer reversal of fortune](efeabfcf-4810-4d50-9442-212ab39f3a4a.md) · *ft*
 - [Secretive billionaire Harald McPike sues over collapse of Spac deal](9c4c39a4-bea3-45cf-aaf3-b8e13d05e481.md) · *ft*
 - [US raises concern with Peru over Chinese control of infrastructure](2c77be69-60d7-4d5c-a0c6-c7978bde3888.md) · *ft*
+- [David Bowie — six songs that shook the world of music](fb27a6bb-8515-4a4f-9782-620fd0b2a415.md) · *ft*
 - [Lloyds Bank teams up with BlackRock to offer ETF ‘quicklist’](0b4a35e7-e8ca-4f4a-9288-aaf50ceb190c.md) · *markets*
 - [ESG ratings: whose interests do they serve?](fbe10867-fea1-4887-b404-9f9e301e102e.md) · *markets*
 - [Siemens’ US chief urges strong message to voters on Biden subsidies](797eb586-ad86-4ecd-a9a7-fadc418342f2.md) · *ft*
@@ -55,6 +56,7 @@
 - [European house prices log first annual fall since 2014](cca5ae89-272d-4fe0-8df5-2f94227790a3.md) · *ft*
 - [Nuñez and Muntagirov thrill in the Royal Ballet’s Don Quixote — review](cea1e44c-90f3-40d7-bf1e-8b73e6d05bad.md) · *ft*
 - [European venture capital firm Atomico raises $1.1bn to defy tech slowdown](c03919e6-bfde-4342-a702-1cdfb366b6ff.md) · *markets* (technology)
+- [Sri Lanka’s US cavalry is here](db52815c-f2de-4f03-8be1-34ce31ab64b7.md) · *alphaville*
 - [Portugal to scrap ‘fiscal injustice’ of tax breaks for foreign residents](5ea5c082-b32c-403d-8462-cd471a997c21.md) · *ft*
 - [The FT Alphaville Pub Quiz is back](841f0792-d72c-45b2-aafe-c878ec90b831.md) · *alphaville*
 - [UK rail passengers face disruption as drivers go on strike](d00a9f8a-6d94-4d2c-9f53-b3cf8bdd9b76.md) · *ft*

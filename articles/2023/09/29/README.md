@@ -1,6 +1,6 @@
 # 2023-09-29
 
-139 articles · [September 2023](../README.md)
+145 articles · [September 2023](../README.md)
 
 - [South Korean minister says China must push Pyongyang to curb nuclear plans](2e5f9c78-ae3e-450b-b7ce-76bd6e9f03d6.md) · *ft*
 - [Chinese high-end EV brand Zeekr expands into Middle East](e9c2a943-6ba2-457c-a7ab-aa52729421e6.md) · *markets*
@@ -16,6 +16,7 @@
 - [Should I invest in UK student property?](4b9ee387-9c6b-4a91-96ec-eac95568199b.md) · *ft*
 - [Resin adds a sculptural mystery to design](bbf1193a-1a52-4fb9-9557-7b0323fa2bae.md) · *ft*
 - [Tech IPOs lose their shimmer](907ffbc3-de6b-41c4-9380-66ee142d90d7.md) · *ft*
+- [In Canada’s distant north, a lonely camp offers a taste of the high Arctic](7fa60d8c-ee30-4120-8b15-9811df735020.md) · *ft*
 - [Designer Max Lamb: ‘Touch, touch, touch’](616b92de-6f14-4d72-8714-65b0b95f1f4d.md) · *ft*
 - [Sometimes, a random solution is best](61f67834-c228-44bb-b1e9-9a60d6b57d27.md) · *ft*
 - [Jorja Smith finds a way forward with Falling or Flying — album review](ee6ddbfe-b227-468b-94dd-6d460e8fd489.md) · *ft*
@@ -33,6 +34,7 @@
 - [PAD London 2023](eb4bfea3-3e85-4ed0-ac4d-85750d39ed83.md) · *ft*
 - [Investing for income in the ‘new normal’](b931aa15-02b7-4db0-9853-5f5778ed858d.md) · *markets* (equities)
 - [How to make Isas even nicer](e0f8f23e-36ac-4b8e-877b-5bd1ec26fca2.md) · *ft*
+- [Travel sector braces for difficult winter as summer boom fades](6b985bc8-c580-490d-b73a-28995e460b35.md) · *ft*
 - [Kenneth Grange: ‘The government once had ideas about how to use design’](2afa4913-7dfc-47ba-87d8-b035ec351b8f.md) · *ft*
 - [Extremely Online — attention-deficit disorder](9b6ea377-64db-4c45-a062-5c9198288728.md) · *ft*
 - [How UK inheritance tax compares internationally](a35486a5-95d2-4720-a97a-058e173fb7fc.md) · *ft*
@@ -58,6 +60,7 @@
 - [The robo chef is back – and this time it’s cooking](fa707da3-8861-4480-afcc-83500c4f9dbf.md) · *technology*
 - [Albania untamed](2e6ea521-91da-44e1-b090-7a4ee87d0635.md) · *ft*
 - [Artist Ludovic Nkoth takes on Le Corbusier](9a506fdf-f296-40b1-b49a-c44eea33efea.md) · *ft*
+- [Credit Suisse warns of $2.2bn loss as UBS plans to end Apollo deal](8cbd6d39-f74a-4b4c-bebe-427d42e22007.md) · *ft*
 - [Will Sunak’s ‘plan for motorists’ cut through to local votes?](a6e5875f-666b-46d3-9cc6-b0e78302994d.md) · *ft*
 - [US stocks notch quarterly drop against backdrop of Treasury sell-off](754a8093-a4f2-4f1b-b786-998cb2ea2c7a.md) · *markets* (equities)
 - [Eurozone inflation hits 2-year low as US price pressures ease](37b13644-5ed9-4caa-83a4-4f3094125d8e.md) · *markets*
@@ -77,6 +80,7 @@
 - [In search of James Baldwin’s lost house](76d36136-91d7-4d77-b908-86231867068f.md) · *ft*
 - [Frans Hals at the National Gallery — a superb, swaggering show](d51f6dc5-fe6b-4356-a1c7-f69901d8f3d7.md) · *ft*
 - [Pendragon: what should investors make of the three-way M&A pile-up?](f78aed4d-8698-463d-a863-bfa96cef444b.md) · *ft*
+- [Putin appoints Wagner commander to lead Ukraine militia ops](79705c11-74ff-44f7-86b5-650d6d0a8cdb.md) · *ft*
 - [Tech entrepreneur Niklas Zennström: ‘Let’s break the Silicon Valley monopoly’](104bc361-050a-43be-bc67-e8cf72d79734.md) · *technology*
 - [The increasing absurdity of staying in Russia](7ec7731d-194a-4615-994a-b1dde6060122.md) · *ft*
 - [Labour beats Tories in conference battle to lure business exhibitors](5a2da013-2a2a-4ab8-b8d1-1ab2fdcc6297.md) · *ft*
@@ -90,6 +94,7 @@
 - [The price of shoplifting is getting dangerously high](63125c46-15e0-4d5c-bc51-50de8bbf1bf5.md) · *ft*
 - [Bring on the TikTok Biden . . .](7af12933-26ac-41d0-8465-5e806068c16b.md) · *gillian-tett*
 - [US senator Dianne Feinstein dies, aged 90](9d1e6a21-d7eb-4959-b3c1-c15aed431713.md) · *ft*
+- [Sunak and Starmer flip-flop on policies](89362794-c68b-48b0-8d7b-38885111002d.md) · *ft*
 - [Paris prosecutors probe Bernard Arnault deals with Russian businessman](75c450d6-1572-4548-9d17-6957948d4757.md) · *ft*
 - [Le Monde independence in sight as Xavier Niel’s plan progresses](3fb0513a-1dcb-4ab2-937a-6b369ad84b6d.md) · *ft*
 - [Five stars for PJ Harvey, tackling the big themes at London’s Roundhouse — review](517414a3-ce0a-43ae-88aa-3fc84374fd08.md) · *ft*
@@ -110,6 +115,7 @@
 - [Nike: going the distance](e207db5a-3186-42cc-8f6a-87cab80b83be.md) · *lex*
 - [What do Sunak’s Conservatives stand for now?](3dd924e5-4832-40d9-87b8-6b00203ba20e.md) · *ft*
 - [Directors’ Deals: Mike Ashley explores his options](8b8023b0-f96e-4589-8ac7-12de7b7b4bad.md) · *ft*
+- [Investors’ Chronicle: Next 15, Phoenix Group, Card Factory](81d5fa75-2eca-419f-99fe-81e298a938aa.md) · *ft*
 - [Carbon offsets: giving sustainable forestry a green light](a0feac71-7c5f-45f0-8260-3c6319637f6d.md) · *ft*
 - [Investors welcome more signs of inflation easing in US and eurozone](3499aa6a-573e-4d26-85e6-d66e56b48033.md) · *ft*
 - [In the US, workers’ rights are moving to centre stage](7f3e3c7d-fc19-4acc-9a25-3df47045bf8b.md) · *ft*

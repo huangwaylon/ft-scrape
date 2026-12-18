@@ -1,24 +1,95 @@
 # 2023-11-15
 
-20 articles · [November 2023](../README.md)
+91 articles · [November 2023](../README.md)
 
+- [Letter: England’s towns need tailor-made solutions](76905724-d6c5-4739-8e97-cce901e3e3b7.md) · *ft*
+- [Letter: Here’s a specific proposal to ease the housing crisis](a2b582e8-26b6-41aa-9d5e-3fa25a646c0d.md) · *ft*
+- [Japan needs stronger whistleblower protections](dfb80e3f-70c3-444f-9e59-c797ae73b4c2.md) · *ft*
 - [Napoleon film review — Ridley Scott’s lairy epic of military genius and rapid-fire sex](5ad1f71c-0047-4e65-807f-3012f25da8d1.md) · *ft*
 - [Letter: Draghi’s vision of the EU is why Brexiters wanted out](347ecf83-e481-4af6-a58f-246aab64d247.md) · *ft*
 - [Letter: US financial sanctions risk fuelling de-dollarisation trends](558b8cfc-aaf9-4181-8aa2-9c32aba847f8.md) · *ft*
+- [Labour warns against watering down of UK’s takeover screening powers](e7e27e5e-d8e4-48ec-81a5-54b219d1f696.md) · *ft*
+- [‘Zelda’ film tests Nintendo’s ability to tap intellectual property trove](e9f773df-e5ed-430d-8da2-d731fd108f64.md) · *technology*
+- [Volcanic eruption warning for Iceland](360dfdae-6ade-40f5-bd2e-3b772aa96f07.md) · *ft*
+- [Hedge funds Millennium and Schonfeld call off partnership talks](a2a81319-cbf3-4023-b27b-0b49a5cb7659.md) · *markets*
+- [Waiting for Godot, New York review — role-reversal gives fresh edge to Modernist masterpiece](4c99b702-8468-4f4f-97ff-9dc0311aa726.md) · *ft*
+- [Japan’s economy contracts as weak consumption undercuts recovery](1de56ce6-1e70-4598-84d1-24dd94c179f6.md) · *ft*
+- [Warren Buffett’s Berkshire Hathaway cashes in on blue-chip US stocks](3f57d48b-1ca3-4d32-8823-1adc144971fb.md) · *ft*
+- [Citigroup reboots](492c245d-4f35-4870-b251-2dfe6b32bee0.md) · *ft*
+- [Who is watching the watchdog when it comes to FDIC behaviour?](df26949b-15c0-4de9-aa28-4e9ccee91218.md) · *markets*
+- [Airfinity gives decision makers big picture on health](f7b3f9ff-b57a-4fcd-8dd7-83301b1908b9.md) · *ft*
+- [Best books of 2023 — Health & wellness](8e6286e6-622d-4e3d-8321-3bd2bee36592.md) · *ft*
+- [WorldRemit taps into demand for easier international money transfers](31c63eeb-f4b5-4279-b3cd-aadd67cf9b1e.md) · *markets* (technology)
 - [Sylvera aims to bring more rigour to carbon offset market](43e32615-5681-417f-b513-7dd08532a670.md) · *ft*
+- [Elliott’s top London trader leaves hedge fund](aacb4e6f-a43c-4245-a93f-328390ad0eaa.md) · *ft*
 - [Windracers’ long-distance drones ready to deliver aid to conflict zones](257d9764-f8af-406f-85af-e1b88cc48096.md) · *technology*
+- [The 2020 legal baggage awaiting Lachlan Murdoch at Fox](e13a0081-538a-4cdf-966d-1a20da47605f.md) · *ft*
+- [Emboldened Israeli settlers seek to tighten grip on West Bank](9aca29b4-afa2-496c-a21f-4249201536db.md) · *ft*
+- [Leonard Bernstein’s daughters on the biopic Maestro: ‘Take it from us, it is uncanny’](93e9c85d-934a-47f4-a396-4dc7706bab37.md) · *ft*
 - [Aston Martin, Formula One and the $135mn question](5406db27-eeeb-4136-b0ca-dddcad73972b.md) · *ft*
+- [Denmark could block Russian oil tankers from reaching markets](6409ed38-73f4-46b3-b0f1-649c5e5b79db.md) · *markets*
+- [The UK’s 19 cosiest winter restaurants — according to FT writers](11306874-8ca8-4f43-8e44-a45837d6f33b.md) · *ft*
 - [US federal pension fund to exclude Hong Kong and China investments](6e5d00ec-de0d-4c57-82ea-4b2846ef8004.md) · *equities*
+- [FTAV’s further reading](c34ffb2f-8b0e-484e-8772-e8a14cc4507d.md) · *alphaville*
+- [FirstFT: Biden’s Indo-Pacific economic strategy derailed](dfb012bf-2477-42a2-997f-3c4ef6991eb6.md) · *ft*
 - [A near-perfect inflation report](d7d75e8a-d66c-4544-9fd2-f443cf0237c6.md) · *unhedged*
 - [Transcript: Citigroup reboots](363b17e9-36d1-4448-a66c-c5cf9102b2db.md) · *ft*
+- [Reforming America’s lenders of second-to-last resort](8919735f-12d3-4ae0-9248-727215e3f24e.md) · *alphaville* (markets)
 - [Alstom pursues asset sales after warning on cash flow](4ea66322-60d3-41a3-afef-ff352c117bee.md) · *ft*
+- [Siemens Energy to restructure wind turbine business after steep losses](b5d0069e-2ba5-49e2-b39f-e94133b05fd7.md) · *ft*
+- [Devon Turnbull, fashion’s go-to sound guy](ec69d4db-a001-453b-a4b8-ee2821f22ca6.md) · *ft*
+- [Suella Braverman sinks as Tory right torchbearer, while Priti Patel rises](8214c3a8-af03-4d80-913f-662511d9952e.md) · *ft*
+- [Ukraine reaches deal with insurers for grain shipments](1b29860d-763d-4157-a816-4eacb868ef23.md) · *markets*
+- [Joe Biden and Xi Jinping meet in effort to stabilise relations](6a9cf310-8270-4cfd-b294-d327d86c59ed.md) · *ft*
+- [Rise in French unemployment delivers setback for Emmanuel Macron](790d64a6-d8ea-4343-8ae7-f2e6c916fe67.md) · *ft*
+- [Sunak pledges to change the law after Supreme Court rules against Rwanda policy](2ff756e4-9719-44f6-b4db-1955ae90ac64.md) · *ft*
+- [Renault chief urges European investors to back its EV IPO](614ccba6-b2e1-4530-a915-f79a923a42d4.md) · *markets*
+- [Ethiopia’s only foreign-owned finance group withdraws citing FX constraints](95b97c87-1194-496d-9055-4ed8270fda88.md) · *ft*
 - [How far can Mexico’s labour rights push go?](2592110e-0246-46a1-a9a3-e3351e0202b6.md) · *ft*
+- [Best books of 2023 — Pop music](73f353b6-5ff4-497e-b3d7-234ca92ff01b.md) · *ft*
 - [Best books of 2023 — Fiction in translation](4a3eaaac-0fe8-4f47-a2e4-c68c1f6ba24b.md) · *ft*
+- [Should I stick with corporate law or switch to something more fulfilling?](413ebae1-00ee-4e60-b6ed-0274c0864da1.md) · *ft*
+- [Portugal’s central bank chief cleared of wrongdoing by ethics committee](8193b4e9-68a1-4a1a-a6cc-a2f70eb4f7ed.md) · *ft*
+- [Max Beckmann at New York’s Neue Galerie — an unflinching virtuoso of pain](31620d29-548e-48da-990e-160e39b50c09.md) · *ft*
+- [Generative AI: hype not hyperintelligence is lifting values](26d9f37b-bf22-4662-9fc8-1a1ae50011f3.md) · *lex* (technology)
+- [The Lex Newsletter: threat of junk inspires no funk for Italy](212d52af-4b1f-471d-a55e-c81021396506.md) · *markets* (lex)
+- [UK house prices suffer first annual fall since 2012](ee94fced-670e-43e9-9ed5-10c7ab600e9b.md) · *ft*
 - [Asia banks: peak rates mean Japan lenders are dancing on the ceiling](7379b8a0-8a30-4782-92c0-67b5262cc940.md) · *lex*
+- [Global food price inflation set to fall in 2024, says Rabobank](b72581de-1701-4e4f-9350-3cb3c1cc159b.md) · *markets*
+- [Sunak, a ‘Brexity Cameron’, has handed his enemies a sword](01cf1ce0-8f1e-4456-8d9b-de1348883726.md) · *ft*
+- [UK households still under pressure despite lowest inflation in 2 years](99e37b2b-e69c-4275-9045-69486a351d48.md) · *ft*
+- [EU rules on methane leaks to hit oil and gas importers](d69e274f-d3f0-40b2-ac3e-79b4bc6c264c.md) · *markets*
+- [Cost of HS2 rail link jumps by £3bn in a month](57be32da-4ade-4b14-82ec-7fc58f878831.md) · *ft*
+- [SoftBank accused of ‘destroying’ social media app to protect reputation](f38da8fd-f22d-4c28-92cd-197bd51e6d67.md) · *technology*
+- [EFG London Jazz Festival review — supercharged performance from Cory Henry](8756fd02-a6b8-4559-9dce-6fe9b661e73e.md) · *ft*
 - [Joe Biden under pressure to rein in Israel’s military campaign within ‘weeks’](25f65806-3739-4c5d-af86-d4517b4e0d4d.md) · *ft*
 - [UK FDI: concierge service vs $1.2tn US aid package](5a1133d2-79e2-438a-aaf3-93b258106c39.md) · *lex*
+- [Manchester City: club’s finances look better in black than red](46d2091e-17f1-4088-831c-e3757c8197ea.md) · *lex*
 - [American Arcadia game review — Mario meets The Truman Show in gratifying platform adventure](1b320957-5fa2-4678-9672-533cc000df7c.md) · *ft*
+- [Hot property: five homes for sale in the Aosta Valley](da16a992-a9aa-4c40-b0d8-6729a4bd8dd0.md) · *ft*
+- [Your wellbeing plans don’t work](c8c38409-6e52-4f99-a48a-2b9f7001d132.md) · *ft*
 - [Accounting firms hit with record US fines over audit failures](25a65a49-4b94-4a80-82d8-435616a78f27.md) · *markets*
+- [EY picks Janet Truncale as the first woman to lead a Big Four firm](0213a7c4-1a0c-4bb7-9851-eb2dd8a93b86.md) · *ft*
+- [Starmer suffers major rebellion over Israel-Hamas war](6bad5cc7-e5fe-4b7b-8e27-6b560b8d0790.md) · *ft*
 - [We won’t tackle the climate crisis unless we transform the financing](7b509fb6-4616-4461-b94f-b2332bc28c76.md) · *ft*
 - [Former Nikola boss should not get prison time for fraud, his lawyers argue](0445aa57-6ab1-4d5c-9ee2-9487ec3bc042.md) · *ft*
 - [US retail sales fall less than expected in sign of consumer resilience](63cfd71f-a93c-4771-a4f7-3ddaa02ea775.md) · *ft*
+- [New York sues PepsiCo over plastic pollution](b1457d6f-aaca-49cc-8675-520b6a1166b4.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](005afdf6-c026-4f1c-a513-25f29cd25ae9.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](02bf674d-ac39-4cb9-8645-274744eb81d9.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](056cd458-ac0f-49e0-8ffb-b6ed2b6d0ad4.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](0ecd791d-b2a7-462b-a8f9-fb7f51fe96e8.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](195d7f20-c412-483c-94fb-03ab8f910620.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](6a5f57ee-d0a8-4ffc-a329-1e76dd08a366.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](7d390558-c989-484e-8b74-edc57a3a7b33.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](829fa80f-3f86-4227-8beb-b21b585d862d.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](a3a8c491-2745-4372-b843-8948efce8c60.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](a4f61ecd-a130-4af9-963d-ab3da8d3b5e2.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](afce12ec-57ad-4b8b-8231-bfb8b2aa7c84.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](b18244b9-454a-4f3e-9a60-54d2655c256f.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](bbce0583-196a-441d-bb83-491278346668.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](bcad3fd6-0eb0-48a4-baa4-617c36bb0a83.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](c9664631-fc88-4cb0-9837-1a6500304b00.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](d9ffac33-e698-437a-a5bb-71a28502558e.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](f96de11e-5fe6-4c81-90e7-9b340a78c5ad.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](ffe0df2c-5782-4b26-ae0c-c058ed7c83aa.md) · *ft*

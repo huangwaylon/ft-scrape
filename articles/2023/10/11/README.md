@@ -1,16 +1,19 @@
 # 2023-10-11
 
-175 articles · [October 2023](../README.md)
+187 articles · [October 2023](../README.md)
 
 - [Bedbug infestation coming from France](16fe714e-5e0b-460f-9be0-8fea9986c331.md) · *ft*
 - [Why China ‘de-risking’ brings its own business risks](64a7169a-dc52-4709-9b11-52eb24f1dab6.md) · *ft*
 - [FTC versus Amazon](16f56b30-3dbb-418b-b8f9-1c0b5f398a8e.md) · *technology*
 - [Beyond the Door of No Return by David Diop — ghosts of history](f3b9b32a-bdcc-40da-acb7-533dee144e0d.md) · *ft*
 - [The whisky macs: Stella and Mary McCartney hit the bar(ware)](88246e0c-130a-492f-a4da-95c631022786.md) · *ft*
+- [Ruth Asawa, Whitney Museum review — exhilarating drawings which help us to see better](4e2ce0fe-b659-431b-a255-6127cc859e3c.md) · *ft*
 - [Private equity groups face investor scrutiny over tactics for returning capital](a8a7f384-00ac-4cdf-9a54-c8fbc6b9db3d.md) · *markets*
+- [British-made women’s suits that won’t break the bank](d317fa13-0dcb-4cdb-81bc-a2db590ef6b9.md) · *ft*
 - [The vicious 20-year feud at the centre of Poland’s election](685608a1-7503-48c2-88b7-ddbadc5bea25.md) · *ft*
 - [Czech minister warns over attacks by newspaper co-owned by Daniel Křetínský](b677fe0e-fc2a-44e0-ae0b-98ab9aebae14.md) · *markets*
 - [European investors count the cost of US ‘meme stock’ clean-up](6ba290ac-570c-4b57-b913-ddf12caa45fc.md) · *markets*
+- [ESG’s . . . OK](d1c119f0-cca1-4565-9fa1-236a51067a03.md) · *alphaville* (markets)
 - [Lloyd's poised to resist calls for direct compensation over slavery role](62c129e5-a2ae-4f53-9e2e-3185615c2003.md) · *ft*
 - [The Fed tool that is having a powerful impact](2aec0f75-2658-4db3-86af-a755df9545c7.md) · *ft*
 - [Snail mail — an Amy Hwang cartoon](738a7749-7ae4-4a0b-8c9e-aad83cdf9780.md) · *ft*
@@ -33,13 +36,16 @@
 - [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](028646a2-bb18-4f7c-ad04-67f8046fde57.md) · *ft*
 - [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](07d574db-7e89-4516-9904-2afb5f77342b.md) · *ft*
 - [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](09b85cba-9adf-407f-9e4e-0ace398a660d.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](13ac4adf-8aaf-480f-a85f-63cb7f41d933.md) · *ft*
 - [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](152e37ca-42e0-4254-8236-b89e5abc915b.md) · *ft*
 - [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](2146bf63-c328-4343-baa9-9f0939be52fe.md) · *ft*
 - [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](220da186-c68f-4859-a8f5-131443c063a7.md) · *ft*
 - [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](23a7395e-8740-41a5-b85f-68f92927c14a.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](2855a558-31fb-44a1-9f23-9bc4fb0b68b1.md) · *ft*
 - [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](2b5ea455-d6ce-40e2-bccc-833dfaaf0713.md) · *ft*
 - [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](2e5d6d05-ddfd-4b4f-b7c6-0b416e8cf4e6.md) · *ft*
 - [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](2f3717df-30f2-4372-a033-9a807b7f18ed.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](4dac7ac7-da48-484f-9f34-63b9ebf728a8.md) · *ft*
 - [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](54551dd9-d1f1-4eb6-bd03-5d755eec5650.md) · *ft*
 - [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](5e98091e-d880-4e17-804d-c894b7bf70c9.md) · *ft*
 - [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](5ea63d74-75c5-4a4a-88c7-35d3ee5cef99.md) · *ft*
@@ -69,6 +75,7 @@
 - [Volodymyr Zelenskyy seeks to shore up Ukraine support amid Israel-Hamas war](152e66c7-6738-444d-af60-cfbfa39cfa17.md) · *ft*
 - [SOMA’s new supremo says QT is going swell](da1baeb1-6f63-408a-aef9-0c174b358972.md) · *alphaville*
 - [OECD agrees global treaty targeting tax from digital giants](2219e65d-19a6-4da3-a5d0-192300775e64.md) · *technology*
+- [US agencies broaden crackdown on ‘junk fees’](1b15d781-102d-4b94-85b4-8017383c621f.md) · *ft*
 - [Baked tuna and olive empanadas — a Ravinder Bhogal recipe](a15639d9-f7fb-4031-8994-a5230203e62f.md) · *ft*
 - [The insurance world is flirting with its climate doom loop](a35dfd84-6ba4-4a2f-8b88-90576f51ec34.md) · *ft*
 - [ExxonMobil agrees to buy shale group Pioneer in $59.5bn deal](60295c70-a6a8-4e72-8597-4ce75d5b7c40.md) · *markets*
@@ -87,10 +94,13 @@
 - [Moldova calls Russia a ‘security threat’ for first time](502ccca5-fcfd-4997-b03b-61b9e7552612.md) · *ft*
 - [World-first trial of gene therapy to cure form of deafness begins](fc34dbe1-db03-4dd7-91a2-3cc3a367aa01.md) · *ft*
 - [Labour cuts back £28bn green investment pledge again](ff8229de-4b40-41c8-96d3-b0bc38ef8aca.md) · *ft*
+- [UK regulator censures London Capital & Finance over minibond promotion](0adde524-435b-4811-89aa-027aa78f35d0.md) · *markets*
 - [France’s Total signs 27-year LNG deal with Qatar](f322e8d4-17f0-475b-a942-d670c33f5df3.md) · *markets*
 - [Forget the glitter — Starmer offers hope as a mechanic, not a magician](b7cb8209-5177-4ef2-aa5c-852fdcdfec5d.md) · *ft*
 - [Rolling Stones sparkle again in new album Hackney Diamonds — review](b0e28441-fe6a-4198-a63b-003fb1e2256b.md) · *ft*
 - [Metro Bank bondholders give approval to refinancing deal](e4309f51-800b-4730-ae41-3f6991da6f18.md) · *markets*
+- [Egypt claims it warned Israel that Gaza could ‘explode’ before Hamas assault](2e5fbd71-4188-49e7-a404-0ce3c1eb3d0d.md) · *ft*
+- [US backs plans to help Ukraine with profits from Russia’s frozen assets](2fe44c1c-2f42-4231-aa64-cdaa0bd61d31.md) · *ft*
 - [Germany calls for more immigrants to fix its shrinking economy](de913edd-71d1-4a36-b897-091125596952.md) · *ft*
 - [Shooting Hedda Gabler — gripping film-industry update of Ibsen’s classic](b6255104-e2f2-403f-aa96-3a777122c94e.md) · *ft*
 - [Nasa to launch first mission to metal-rich asteroid](b69666d5-652a-4a70-ac11-9065b351527b.md) · *ft*
@@ -109,6 +119,7 @@
 - [Police Federation chief attacks UK government over pay settlement](78026730-2a02-483b-b93c-3f3db497b9e6.md) · *ft*
 - [Israel and Gaza at war](924aa94b-a27f-4706-b837-be8cb3dfe5a8.md) · *ft*
 - [Walgreens: new CEO may decide Boots was made for hawking](86f4599d-7ff5-43ee-bebc-ccbf585495a8.md) · *lex*
+- [India has embraced WhatsApp, but Meta now needs to make it pay](421f3766-656d-4890-8963-1851132be5e9.md) · *technology*
 - [Global regulators scramble to address threat of fake news](f95c78a3-2089-4fb4-aac5-dd00c0289128.md) · *martin-wolf* (technology)
 - [The alarming rise of Germany’s far right](e9dbadce-263b-4508-889c-529be188c926.md) · *ft-view*
 - [Exxon/Pioneer: rising interest rates and nervous investors force shale consolidation](f4371b07-e0c4-42bd-ac1c-db9f0e648663.md) · *markets* (lex)
@@ -126,6 +137,7 @@
 - [Goldman Sachs sues Malaysia over 1MDB settlement](b6f26a5e-152e-4c92-8ac5-061ff5d56a57.md) · *ft*
 - [FT Crossword: Number 17,546](459100f7-1dc3-46af-a3fd-ba7ee84a7968.md) · *ft*
 - [Letter: Praise for a champion of sustainable agriculture](9d23944b-d2ca-4497-a46c-e636cd679a9e.md) · *ft*
+- [More surveyors report falling UK house prices than at any time since 2009](2c5bcba8-ea8f-4b36-b33d-824e52304d2d.md) · *ft*
 - [Overseas hiring props up England’s social care sector, data shows](a3caaac8-0375-4f09-9724-d2a3c5c840bb.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](0314030b-38a6-455f-9b85-dc6e7fd75277.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](113c1405-990f-4e54-b6ea-5879605da6f9.md) · *ft*

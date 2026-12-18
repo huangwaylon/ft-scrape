@@ -1,6 +1,6 @@
 # 2023-09-28
 
-161 articles · [September 2023](../README.md)
+165 articles · [September 2023](../README.md)
 
 - [New gas and oilfield gets approval](748e5423-4168-4d8c-992f-de52f35aff2f.md) · *ft*
 - [China’s top developers lost close to $3bn due to weakened renminbi](3eb70da7-2362-428b-b5d2-923f0fab4529.md) · *markets*
@@ -94,6 +94,7 @@
 - [AMS Osram: rights issue offers to light the end of the tunnel](c2783394-9bf1-4f70-b667-5546c80242af.md) · *lex*
 - [Ofcom defends itself as complaints about GB News show grow](f04b2343-4057-475e-9241-2751c4733896.md) · *ft*
 - [Will Britons accept burying nuclear waste in their backyard?](29961733-a72c-406c-8884-4091c0dfd828.md) · *ft*
+- [The AI rush for the iPhone moment](8695868c-bd11-4d10-9508-4273dbfcccea.md) · *technology*
 - [Portugal puts national airline TAP up for sale](86f27ed7-8e1e-49d5-bf47-401f918cdcd9.md) · *ft*
 - [How Ajay Banga can ‘stretch’ the World Bank’s balance sheet](18eaad92-ae2d-4b72-ba40-e8d85e8f18b9.md) · *gillian-tett*
 - [From black to red zero in Germany? Don’t bank on it](c3eb09ca-4722-4378-9df9-cd0bb7d3b402.md) · *markets*
@@ -145,7 +146,10 @@
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](553a3074-68c7-4a36-a18f-59d8fd82b677.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](56c15fee-66d3-45e1-b703-37ccc56e80c2.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](5946b3c3-5896-4196-bf05-58ce41c2dac5.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](683374d3-1694-47bc-9ebe-fe028ac12a9b.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](68fd281b-c5c0-4f24-8b51-867882b7a3b1.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](6c568006-1bc6-40db-83ed-507e56ae0882.md) · *ft*
+- [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](6d79ff91-67df-4882-ae85-5957276f4c9f.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](8352d50b-3171-4e31-b88e-7227675535d5.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](840233b3-e801-41c6-9591-6ed696af0c46.md) · *ft*
 - [News updates from September 29: BP’s top US executive to leave, Eurozone inflation falls](888569de-2bc1-4092-9926-4ea5bf99e721.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-10-05
 
-167 articles · [October 2023](../README.md)
+169 articles · [October 2023](../README.md)
 
 - [NHS doctors strike as many leave the UK to work elsewhere](b8b2af5a-a13d-482e-8ce6-59cf7ba8107a.md) · *ft*
 - [Letter: Retired dip­lo­mat’s take on loss of Armenian enclave](89b6689f-fca3-4db7-af9c-307a6afcd3af.md) · *ft*
@@ -87,6 +87,7 @@
 - [Russia targets eastern Ukrainian village in year’s deadliest attack](4030ea59-3aa1-4ba3-83de-3dbb96af77c3.md) · *ft*
 - [VinFast loses more than $1.4bn despite rising revenues](9deb0d58-e38f-4211-9ec7-6a4e407c221f.md) · *ft*
 - [Breaking US profits](5bf6f928-4bdf-4499-8cce-47266287b9bf.md) · *alphaville* (markets, equities)
+- [Momentum builds for Saudi Arabia’s bid to host football World Cup](fff1f53f-f48f-4461-aecd-d06dfdede5be.md) · *ft*
 - [Five lessons from today’s bond market turmoil](c20abded-db9c-4fb1-89d4-1db045d88578.md) · *markets* (equities, gillian-tett)
 - [Broken ‘guardrails’ for AI systems lead to push for new safety measures](f23e59a2-4cad-43a5-aed9-3aea6426d0f2.md) · *technology*
 - [The Conservative party’s uneasy truce with Brussels](202ebcbd-7878-494c-aa9a-68f476933bb9.md) · *ft*
@@ -160,6 +161,7 @@
 - [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](e196dcf1-19ff-4c8e-8975-a79a1b136214.md) · *ft*
 - [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](ee9cb27e-26f5-48da-8c51-1e619061b2e9.md) · *ft*
 - [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](f6ea7a0d-1b41-49b8-bdd1-5d8e866728fa.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](fcfb9e34-c0cc-456c-bcfe-306558ae11e4.md) · *ft*
 - [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](fcff29e0-2d56-4411-ac03-4fce2146259d.md) · *ft*
 - [FT Crossword: Number 17,541](57de5a4e-4052-435b-91a9-21630310b93e.md) · *ft*
 - [Letter: Cor­por­ate invest­ig­at­ors provide invalu­able ser­vice](3124f667-797e-4b5d-936c-9e3a1d1238f6.md) · *ft*

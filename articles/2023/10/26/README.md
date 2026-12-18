@@ -1,12 +1,16 @@
 # 2023-10-26
 
-135 articles · [October 2023](../README.md)
+193 articles · [October 2023](../README.md)
 
+- [Japan prays for a solid-state battery miracle](ffc78e5d-eb8d-442c-bc5e-d2f029951165.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](031f9619-418d-47b4-84d0-78fcacfde31a.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](07540b7f-48c1-4093-8692-7fa5cf2e54a7.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](1205fdef-4c71-489f-9352-4f61e9ce22ed.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](13617b9b-c745-430c-ab59-f9dde309b9cf.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](185cbdb3-91a2-423e-a9cd-848f0422c9a7.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](1ba7908f-387a-4235-ad0d-e0d95269dc14.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](297dade0-7752-4108-af42-d564d12757cc.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](2c8893e2-0251-4183-8913-56b1762ef749.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](340944e3-1a82-4d7e-81b7-1ed372b0aa25.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](378a7f6f-ab39-43b5-b71d-0ad8f4162d2a.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](38585e1f-79ed-49d3-bf3d-9d9735c0805d.md) · *ft*
@@ -20,11 +24,19 @@
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](49e7798e-e7a2-42fa-9c5e-f260233c3bb1.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](4d8b6086-6279-4764-9df6-b327e6796df9.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](5705b215-d734-4a0e-b33a-245f58f24776.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](5846945e-a2de-46c8-9e73-6ffd5d4ff2cf.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](5c1547c7-adfc-47cd-8922-ca22a83c6d10.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](5fbc2704-5b89-4347-8a98-3752ff31ab9a.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](60c1cd7c-3113-4156-b8d8-7dc8cf6a111f.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](6f753f73-4908-4750-82dd-daf861c0f9e2.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](798090f9-00f8-46c1-98ed-5f9f665ea056.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](9a61f845-13ca-4b61-be22-21e2d66412a3.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](9dcd2fcf-b6c4-4689-a987-0af61e9a88d7.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](a1c25c5e-5c75-40de-ba88-2fbc90539a24.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](ae970332-932e-40fd-acb1-576d86be0aa7.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](af769380-09fd-4ce6-982e-bd849abf173f.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](c2124bba-e6d8-49b0-88b2-5bb56bf70c11.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](cb069c9c-34a1-44f6-aad9-72214ab204cc.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](cbc0c8e4-96f8-4712-a963-ecfd23f3deb7.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](cbe50a8d-048f-4fd9-9e72-86e1e95e0617.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](cf2d7e40-6a8f-44aa-a44e-3ca92763b523.md) · *ft*
@@ -32,30 +44,40 @@
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](d3b53159-3c65-45d8-a016-bef5423c4853.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](d7c2a45e-ec35-4d9d-9faf-4df016dde437.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](e53aacc7-2b16-48f7-8cca-7741828034eb.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](e65d4921-6789-4fb2-b5de-9725181446f0.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](e7d4bfd3-ee54-4a7b-8669-f81ce3f6e245.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](e9ab0f7e-73bf-4cdd-a184-8eeb081f1f08.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](eda603ab-28f0-4b1e-982c-170a953e1d9c.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](edec2a2c-3e56-4515-a710-20a9bea772e4.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](f0cba53e-d1c8-40ae-b9dc-16c482992995.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](f2d3b91d-7119-4324-9ff0-bd333a44999d.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](f57819e5-fa25-4668-9787-441862422d41.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](f5ac9839-b5e5-4795-97f5-4b25e18a9dc2.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](f7084bdf-c18c-4214-9bef-786ab9e83488.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](f73e115f-dd03-4fa5-8358-fe00fe2fedeb.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](f925c861-8ba5-43ab-9460-d8849889746e.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](fcfa9133-6f1d-49cd-938b-040c97c72b05.md) · *ft*
 - [Xi Jinping tightens financial sector control as new super-regulator takes shape](14d601cb-2121-48a2-a47a-6244257f538c.md) · *markets*
+- [Simplicity is key to avoiding a gap in investment returns](80a2d6c4-8855-42e9-b11d-a9acce206d64.md) · *markets*
 - [On the trail of the Underground Railroad](ba09be77-1e52-436a-ab94-74afe0d02306.md) · *ft*
 - [Stellantis to invest €1.5bn for 20% stake in Chinese EV maker Leapmotor](e9071987-4931-4a4f-bcc7-a975a285ecf9.md) · *ft*
 - [US House Speaker: Fourth time's the charm](bac185a0-f9ca-4ce5-ad9d-baa7a3491352.md) · *ft*
 - [Bodies pile up in Gaza as grieving relatives struggle to bury the dead](a3fded7d-7b91-4733-9e28-e3eb84026554.md) · *ft*
+- [UAE’s IHC signals interest in Zambian copper mine](70551b68-b964-4306-96f4-c4cdf7e1c9cb.md) · *markets*
 - [Why ditching hydrogen heating for homes makes sense](d3e9e01a-4546-46b5-b212-ee6beaeb69b5.md) · *ft*
+- [The billionaires and the bank: the tussle at the top of Mediobanca](e02bd6d6-0e9e-468b-bdbb-e43883972d3e.md) · *ft*
 - [The west appeased Putin once. They’ll do it again](c2fb8b38-5d3f-4229-8729-6b8098d096fd.md) · *ft*
+- [Cities: Skylines II game review — ambitious build-your-own-metropolis sequel](3a1a3385-b278-4b85-afbf-4435e77dd6f8.md) · *ft*
 - [Rationing access to apprenticeships is increasing the UK’s skills deficit](11c6befe-ea75-4b1f-ba3d-1488879174d5.md) · *ft*
 - [Nervous art market waits on make-or-break New York sales](c440c0ea-9b05-4fb3-8e42-abac35783544.md) · *ft*
+- [Can America’s south-east unseat Detroit as ‘Motown’ of the EV age?](e2f4d394-64b4-4790-8ccd-6bbd1c7b7f13.md) · *ft*
 - [Qatar’s super-fixer role in Israel-Hamas war brings praise and scrutiny](12954a13-7f92-4a6e-bfc9-35c59eb18027.md) · *ft*
 - [Safety testing group UL Solutions plans one of largest IPOs of the year](01a35be5-c987-4535-a6d6-f62f6ceef8a1.md) · *markets* (equities)
 - [Toxic — Sarah Ditum reframes a decade of vicious misogyny](fe213c38-dbfa-4e05-81a8-79980a0ae59e.md) · *ft*
 - [The Women Who Made Modern Economics by Rachel Reeves — credit where it’s due?](e3270587-3b6a-4aac-85fa-e616e38e425a.md) · *ft*
 - [New book from UK shadow chancellor Rachel Reeves lifts from Wikipedia](e4c190b0-cc4e-4dc4-945b-9f680ce1c67f.md) · *ft*
 - [White Holes — Carlo Rovelli takes us on a flight into space and time](a7f6453b-243e-4138-b31f-c8ec81fc8836.md) · *ft*
+- [Will generative AI transform business?](647fdf88-d757-45e4-a640-9654673b7ece.md) · *technology*
 - [US House Speaker: Fourth time’s the charm](aaaa64c2-7027-49e1-b8b6-eefe89bc855f.md) · *ft*
 - [Military briefing: the medics battling on Ukraine’s ‘second frontline’](0f168ef9-d8a8-47c4-8883-017936cd0f2f.md) · *ft*
 - [The relaunch of Kamala Harris](bd2e9ac8-185c-414d-b5e3-bbb3049e22e7.md) · *ft*
@@ -64,29 +86,43 @@
 - [EU squabbles over ‘pause’ in Gaza conflict in bid to supply aid](bc54ea44-fb2d-44b2-b6a1-541bd7eb9db0.md) · *ft*
 - [Nomura overhauls China joint venture as losses mount](2f82117a-6402-4ffe-8e20-584e74d81a85.md) · *ft*
 - [Top-heavy markets are normal](d104e35a-7ff0-4df0-94ba-930ca53cad55.md) · *unhedged* (markets, equities, technology)
+- [Standard Chartered shares tumble after China exposure hits profits](225b3b31-9264-412a-bad4-011b5a4ed7a4.md) · *ft*
 - [Chipmaker SK Hynix says it opposes merger between Kioxia and Western Digital](af2f79cf-5a55-48f5-aad1-72b6dd6729b6.md) · *technology*
 - [Morgan Stanley makes its choice: how Ted Pick won the CEO succession race](c985151e-1897-4825-aa3c-d4c617351700.md) · *ft*
+- [WPP issues second profit warning as tech clients retrench](288981ae-31d1-42fb-9251-ce6c926503fe.md) · *ft*
+- [Bloomsbury chief warns of AI threat to publishing](66c76cbb-a42c-4d4f-bfbf-4ab90f020c78.md) · *technology*
+- [UK air traffic controller can raise airline fees by 26%, says regulator](dbd67b15-3719-4c2d-a625-bc5112ff0340.md) · *ft*
 - [Double dipping: not just for crudités](840361cb-a0bb-48c8-afe3-f1c214d11cc8.md) · *alphaville*
 - [Casino slashes profit forecast after French market disappoints](a50c2a34-9cb0-44b5-8106-b240ff044d65.md) · *ft*
+- [Israel carries out ‘targeted raid’ against Hamas in Gaza](81858568-33f1-460d-b840-08141a4483f4.md) · *technology*
 - [Tech tensions and costlier iPhones](35dff9df-81d0-4549-9143-ca54cf3b6780.md) · *technology*
 - [Unilever’s new chief says corporate purpose can be ‘unwelcome distraction’](72ea5061-914a-4bfc-874f-94163bb10c2f.md) · *ft*
 - [Labour’s electoral prospects run into danger over Israel-Hamas war](33d0805e-4d03-483e-b48b-ac24fe2e956b.md) · *ft*
 - [BNP Paribas shares fall after trading revenues disappoint](11429104-b531-4adb-a69e-f8e51a03e51e.md) · *ft*
 - [Zambia’s byzantine restructuring ordeal is almost over](f2af8a39-4d9b-418d-82f3-4dec0ba01f46.md) · *alphaville* (markets)
 - [Switzerland revises election results after counting error](9b2265e6-2d4e-4b10-8309-0a905d72f5cc.md) · *ft*
+- [The rise of the super high-waisted trouser](7c5f04c5-af5b-471f-9291-e3b562e9a235.md) · *ft*
+- [Record sea temperatures push marine life into danger zone](16015e4c-0331-4184-a891-7826d65ad7d3.md) · *ft*
+- [The Bull: ‘Food that can make you sit up and howl’](a27c5d5c-aa81-41dd-8880-01d1da16b741.md) · *ft*
+- [Mercedes warns ‘brutal’ price war in electric vehicles has hurt profits](874fa714-1c10-4d9f-b044-218fc2622e3d.md) · *ft*
 - [Euroclear earns €3bn from Russian assets frozen by west](88ff88c4-6efe-40b7-b635-80eb6bd73c2c.md) · *markets* (equities)
 - [The pressures and pitfalls of attributing blame for atrocities](0d2b4ebc-aedc-44d6-ad91-cbcc82874e0e.md) · *ft*
 - [Mark Rothko, Fondation Louis Vuitton — a retrospective full of surprises](dc66222e-5004-4fd4-b7c0-e10ebbdf07dd.md) · *ft*
 - [Zambia reaches deal for debt relief on $4bn owed to bondholders](24f46dbd-58a2-474e-badc-6156509bf42f.md) · *markets*
+- [Hipgnosis shareholders vote against continuation of UK-listed music investment trust](71e2c7fc-805e-4f45-acb8-76317d0a1009.md) · *ft*
 - [Paul Auster’s Baumgartner — in the shadow of death](d89d90d0-c036-4667-b0b4-f51def8bd30e.md) · *ft*
 - [Time to get serious about the dangers of quantum computing](9ac38cf4-874e-4842-8be9-8fac2a3e898d.md) · *technology*
+- [ECB holds key interest rate at 4%](56477a7a-ac0a-454c-b690-1fb5738a7f69.md) · *ft*
 - [Turkey raises interest rates for fifth time in as many months](d4a3111e-2f1f-4e1a-90a5-7b430daa7b76.md) · *ft*
 - [Rishi Sunak says he will ‘not rush to regulate’ AI](509012f9-4e08-414c-a97f-dd733b9de6ef.md) · *technology*
+- [Slovakia and Hungary threaten to break EU unity on Ukraine military aid](4dc3cea9-447d-488c-9b39-9f12356e6809.md) · *ft*
+- [Siemens Energy: turbine trouble pops the renewables bubble](7dc6baff-ea24-47f5-8a3a-ea5e6ade54f1.md) · *lex*
 - [Sodexo: voucher split is no meal ticket for investors](3ed64587-b1a4-463b-a17b-6015e0b74237.md) · *lex*
 - [Rishi Sunak set to put crime and energy at heart of King’s Speech](01fdfa60-eafe-475c-95a3-7d0c4848e646.md) · *ft*
 - [Join the jet set with these 26 buys](d71f08c1-425f-49b4-b366-c9dfb3b9fe71.md) · *ft*
 - [Cat Person film review — poised performances in a short-story adaptation](2e21aab1-e217-4e25-a013-d7ab227e0f3b.md) · *ft*
 - [Beyond Utopia film review — stark documentary follows North Korean defectors](a9c5828f-c5b5-465e-9fde-e4a081fe1502.md) · *ft*
+- [Krone Säumerei: haute cuisine in the high mountains](7715c8a1-0d78-4288-a8cf-14eb32a45b16.md) · *ft*
 - [Doctor Jekyll review — Hammer Films comes back from the dead with gothic yarn](32f94bfa-2419-4e0f-9292-daabb44509f6.md) · *ft*
 - [The Killer film review — popcorn revenge yarn with dashes of classic David Fincher](35fab8b2-0379-4fc5-b175-420974bb5bfc.md) · *ft*
 - [The elephants in the room at the NI investment summit](7162a470-b271-4c2b-9064-d915366785cf.md) · *ft*
@@ -95,28 +131,45 @@
 - [Good robots must not be made to learn from bad human habits](03a2e26c-d501-4686-8d15-c26b34f329ff.md) · *gillian-tett* (technology)
 - [A power vacuum raises conflict risks in the Caucasus](6131e5e1-44c6-42da-99bb-32878e91fb78.md) · *ft-view*
 - [Israel’s war cabinet: the men planning next move against Hamas](eebddeb0-9745-45ae-a7fb-55f574bb45b1.md) · *ft*
+- [Government clamps down on English councils considering four-day week](614fbb19-984d-4685-b882-4ecadc17b3f3.md) · *ft*
 - [Bond markets are doing the Fed’s work](d5644952-aa79-48d8-abd0-32686b18d354.md) · *alphaville* (markets)
 - [Conservative MP arrested on suspicion of rape](cef020da-f071-4312-8c59-52ad7989e76a.md) · *ft*
 - [A massive GDP number](04c2ebc9-e25c-4a2b-9ceb-435c48675faf.md) · *ft*
 - [‘Like it was with Jack Ma’: China puts world’s biggest Apple supplier in its crosshairs](47903211-8fbe-49ac-8f15-c3d9aa098397.md) · *ft*
 - [A massive GDP number](c1121faf-0a40-4ccd-802c-5c1e9c9d827a.md) · *ft*
+- [Qatar sentences 8 Indians to death on charges of spying for Israel](c1649e9e-ec0f-4a1b-b4c2-acddf5c0b0bc.md) · *ft*
 - [Amazon reports robust sales while cloud growth remains steady](a7de8729-2c0d-4b05-8cbf-b2bf2e731502.md) · *technology*
+- [FirstFT: US strikes Iran-linked targets in Syria](9eb75471-d1b1-4910-a3d2-fe72aeda30e8.md) · *martin-wolf* (gillian-tett)
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](0238b6c3-62bc-4cb2-81aa-d4156dcfd485.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](03766d1a-7aed-4a39-afcf-16c8b9829fb4.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](05103053-32d3-41f2-868e-1ae624b80804.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](0e1a936a-512b-47ab-b34e-d5eb43f0ef9c.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](0fce63dd-66a6-487c-b3d3-4b7442b4c596.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](120c7701-3514-4e73-b92f-174a2c4057b6.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](16452577-d5c6-4b4a-bc5f-58c48e66aa62.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](20e9cff8-0a70-46bf-9a38-93e7760a65db.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](263f4431-f798-40ae-a671-208494c7b0ad.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](2da5379e-b7bd-433f-ba41-fa150bde2776.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](3a79d8da-c786-4ebb-9fd0-eb51de488583.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](3c80afb3-cd79-4c1a-883a-1107cc1726d6.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](400ce5f4-2d1c-48d7-9c05-5128268f372e.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](4273b61a-6dc2-46fa-b4dd-822b7e53f4f5.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](46ae9489-1fce-4d85-bc34-91679c09630a.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](47994830-8437-4c7b-b070-f8b57ed7d7e3.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](4a2ed660-e824-4489-9514-c48dc7c34745.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](4d000773-08cd-49d3-8c96-ae1b3c82bb43.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](4d4eb9cd-a4fc-4028-8a6c-21a0c97970e1.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](534f9ef7-43da-4636-8e1f-d0a8a5226e88.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](56410a8a-0a78-4682-959f-e5c61ae6d742.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](56e9e6e5-52b6-4bb5-8c20-316ad451ceb5.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](5757b27e-e0f2-465f-91bb-0f088d60e29c.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](5d3bee8b-27e7-4542-a31a-4d0bcf03e1d4.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](7abdeb38-023d-4eab-999c-f65906584b98.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](80564499-b523-46c8-86db-e95b72c8fd5a.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](8711c1cc-0aa3-441c-91d6-2e27904ced2d.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](88768e74-ee41-4bf5-9c83-02c4267592af.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](9a420275-5110-46bf-a5e7-fa6db649aca6.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](a36ef493-818a-4af9-83f1-55067420fa72.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](ae26ad01-cf70-4a8c-a3a2-55dc99d60b42.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](aeb55ec3-edfb-4bee-8688-3e0ac2762575.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](b08d1150-a10a-4058-a463-0e932bc41953.md) · *ft*
@@ -129,11 +182,16 @@
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](dedbf3b0-b948-4607-9dc7-262197ad2a5c.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](f2ef86fd-8fbc-4e4f-b592-cedb2614e222.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](f93c358b-0796-46fe-8909-d311b5fee87f.md) · *ft*
+- [Ford says UAW strike cut $1.3bn from operating earnings](eae2607a-c05d-42cb-be41-f62dfb08b34d.md) · *ft*
 - [Letter: Why people speak up for the Palestinians](bc42312c-fcbb-4acb-9237-cf80f2972838.md) · *ft*
 - [Letter: Republican dysfunction on display in Speaker saga](1857fac9-caa4-4457-9749-70eb820ad9e2.md) · *ft*
+- [FT Crossword: Number 17,559](d7b6d63b-7d4e-4c97-9eee-7be647bc810c.md) · *ft*
 - [Letter: Remember, diversity is so much more than skin deep](b05a52a7-5750-4cbb-a490-61da2e708c20.md) · *ft*
 - [Letter: Tame choice of dog names for an Argentine eccentric](bad71d77-28f0-49c7-8f55-a8a9da980131.md) · *ft*
 - [Letter: Three cheers for a daring financial column](0668be9f-ef9f-4dba-aef8-4a90455635f5.md) · *ft*
 - [Letter: Alas, wiser coun­sels look unlikely to pre­vail in Israel](06a41cf3-0f12-48de-a7bf-742e9fa593bc.md) · *ft*
 - [MPs cast fresh doubt on Home Office asylum reforms](0775cba3-539d-4a7e-a477-520904e35dab.md) · *ft*
+- [EY payouts hit by higher costs and rising number of UK partners](667b43b3-1753-4163-88f8-fc05ce3034e4.md) · *ft*
 - [Letter: Here’s a non-allowable expenses claims hat tip](24a73841-3741-4d09-8066-76a1226a1634.md) · *ft*
+- [Letter: Presidential battle suggests Peronism’s enduring allure](5c041267-8613-4b1d-9707-5c950d65710d.md) · *ft*
+- [Letter: Setting rules for AI must avoid regulatory capture by Big Tech](6a1f796b-1602-4b07-88cd-4aa408cf069a.md) · *ft*

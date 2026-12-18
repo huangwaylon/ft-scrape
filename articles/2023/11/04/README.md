@@ -1,8 +1,9 @@
 # 2023-11-04
 
-13 articles · [November 2023](../README.md)
+14 articles · [November 2023](../README.md)
 
 - [Turmoil lies ahead for the pensions lifetime allowance](8cec4301-d452-4b1a-a771-9dc25f8f6f00.md) · *ft*
+- [HTSI autumn property special](064efddc-b247-4aee-af81-cb5c456e685d.md) · *ft*
 - [Square Mile: edgier tenants sought for new skyscrapers](c46dca11-e3e2-45bb-94bb-89dddd5a7078.md) · *lex*
 - [Carla Bley, jazz composer and pianist, 1936-2023](bb86becf-a724-4d08-b195-efb325f20940.md) · *ft*
 - [America is discovering the limits of its leverage on Israel](5ed9e51d-98fd-45a6-8e88-d812c7395951.md) · *ft*

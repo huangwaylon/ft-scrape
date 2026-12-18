@@ -1,7 +1,54 @@
 # 2023-11-16
 
-3 articles · [November 2023](../README.md)
+50 articles · [November 2023](../README.md)
 
+- [Letter: Aptly named indeed!](73fdbcd1-a319-45a0-bcab-ad79635d6bb9.md) · *ft*
+- [Letter: Chan­cel­lor should uprate bene­fits this year too](0199563e-8184-44ab-a85c-d6ce596bd379.md) · *ft*
+- [Global banks criticise South Korean short selling ban as ‘phantom farce’](1dd9b025-9007-401e-9010-ebc083e67a38.md) · *markets*
+- [What is the point of an expo in today’s world?](78bbc6fb-06d8-4c65-b5a2-a978bab59cc6.md) · *ft*
 - [Driverless cars/Cruise: robotaxi rollout is stop, start, stop](05a206bb-b776-48f9-a1cc-eca588ed9aad.md) · *lex*
+- [Sunak grapples with ruling on flagship asylum plan](370efddc-1efb-4032-972c-7cbac7fb7620.md) · *ft*
+- [Lise Klaveness fights the lonely fight to change world football](c5559706-1e18-4ac5-a611-3b18c68df1f4.md) · *ft*
+- [Central banks’ trillion-dollar problem](98cfe9c2-d7de-4825-8d8c-508b309c142f.md) · *markets*
+- [Best books of 2023 — Science](03cccd68-3eb7-4ea2-bbde-dfc567ecdf4b.md) · *ft*
+- [Norway’s Telenor tops telecoms diversity table](f5fd04c6-2d5c-4058-b5a0-1c2dce0cae30.md) · *ft*
+- [UK lender Nationwide moves with the diversity times](1d91f080-1c8a-49da-8f5c-49dcdda64e82.md) · *ft*
+- [Swindon’s investment challenge: former boom town seeks to revive its fortunes](1d24743e-3ea3-4b64-977e-ccbb2d3dbcc3.md) · *ft*
+- [What to give the kids in your life](228052c6-4b6d-44b7-92e9-7e0f10ec291a.md) · *ft*
+- [The FT Magazine Holiday Gift Guide 2023](792e28a0-b8c1-4d73-8496-b66dc4480282.md) · *ft*
+- [Monets and a Ferrari race for the top spot in New York sales](18c2c301-7697-433b-b3fa-802b935decef.md) · *ft*
+- [‘Dark green’ Article 9 fund upgrade fails to materialise](aaa36fa8-bd14-46a1-8012-5a111a0fceff.md) · *markets*
+- [Blackstone borrows to boost lending power of $52bn credit fund](32dbf11f-0254-496c-8c77-c813987febeb.md) · *markets*
+- [The US-China currency wars are in an unstable lull](309e09ad-4edf-4913-9720-c0f2a14717c0.md) · *markets*
+- [Transcript: Sunak grapples with ruling on flagship asylum plan](f9ba1963-b34c-41b5-80d1-88c93cee5745.md) · *ft*
+- [Horology in the UK](174af886-442e-4aad-b263-f0e5e48d7349.md) · *ft*
 - [FTAV’s further reading](4263528f-ee1e-417c-a303-fdf0463688ca.md) · *alphaville*
+- [Siemens warns on slowing sales growth even as it as delivers record profits](64fd1212-15db-4cfd-9351-c78a82035cf9.md) · *ft*
+- [Royal Mail owner blames widening losses on April pay deal and strikes](ea8174f0-485a-492c-95cc-e4fa9870eeba.md) · *ft*
+- [Burberry warns profits ‘unlikely’ to meet annual forecasts](61f4041b-7bad-47eb-bd4d-05f41f3f5871.md) · *ft*
+- [Inside Huawei’s Mate 60 and a high-tech take on lunch](7b9f1fa4-c1ea-45b5-b8f5-068bdb6637c4.md) · *technology*
+- [Trevor Milton’s smol bean legal defence](f173c76f-b8a7-4f07-8f41-26cb0a53ab1d.md) · *alphaville*
+- [Spain PM Pedro Sánchez wins second term as amnesty uproar grows](bff2ffeb-f17b-421a-acd0-4d3895a0ce6b.md) · *ft*
+- [Setbacks for both Rishi Sunak and Keir Starmer may store up trouble](e5dcc402-0a36-4d51-9389-ee6d84fe213a.md) · *ft*
+- [UK vows Rwanda asylum plan can be compatible with international law](f86fd1c1-44ca-459e-93b2-0ce5ae9e068f.md) · *ft*
+- [The Dutch are piloting a saner European right](411050a7-0a60-4d8e-b4c9-395815b66caf.md) · *ft*
+- [‘Greedflation’ revisited](917c053b-4ad3-4354-90e8-93121a9af2b5.md) · *alphaville* (markets)
+- [Can the UN broker the first-ever binding plastic pollution agreement?](ede0698a-f205-4b68-8aff-f90a10a1cccc.md) · *ft*
+- [How to keep the lid on the Pandora’s box of open AI](b62a32c9-a068-40c4-8612-9da8cffb396c.md) · *technology*
+- [There is no perfect time for civil service reform — so let’s do it now](4863d080-7dae-42dd-b415-13063a2d8a45.md) · *ft*
+- [America should aim for competitive coexistence with China](00d06e5c-7bb0-460e-904e-942498bcccb4.md) · *ft*
+- [Finland to close four border crossings with Russia over migration influx](c31519ea-d994-4599-aaed-797709ed410f.md) · *ft*
+- [‘It feels like sorcery’: Florian Gadsby, potter and social media sensation](9666ed1a-a9a4-4d86-af5b-8fa33c2868f9.md) · *ft*
+- [Saltburn film review — Emerald Fennell’s class comedy is Highsmith without the wit](d8a2f980-0b76-4f9e-ba83-c0ddd97ba0f2.md) · *ft*
+- [Do not discount the chance of a Trump return](04af82d3-3f21-452b-ae62-86bd8f07e506.md) · *gillian-tett*
+- [Burberry: turnaround play requires a rain check](b117aa9d-ad67-467d-bfe0-1b42900ac06a.md) · *lex*
+- [An insider’s guide to Delhi](2e9ce3fe-911a-4cf5-a2c0-8592d8d76d58.md) · *ft*
+- [The UK must take a less zero-sum approach to the EU](434acb23-b4b1-4112-8959-797cdcd6e2b4.md) · *ft*
+- [UK will refrain from regulating AI ‘in the short term’](ecef269b-be57-4a52-8743-70da5b8d9a65.md) · *technology*
+- [A Fox test case looms for US media regulators](0f84dcb2-46a9-461b-81d9-ddade519c452.md) · *ft*
+- [Topgolf Callaway: bold attempt at reinvention sends company off course](0cd86c6b-86de-4bc1-8989-220556fe97ac.md) · *lex*
+- [Jeremy Hunt explores cutting inheritance tax and business levies](db3e2de2-b8f2-4476-a6de-819011cc730a.md) · *ft*
+- [Oil falls to lowest level since July ahead of Opec+ meeting](47223166-55ba-4438-a45f-0455bcbea27e.md) · *markets*
 - [Companies’ confusing cash hoards](4d782ed1-5a1d-4576-9abe-c7b6d05bdc19.md) · *alphaville*
+- [Apple moves to simplify messaging between iPhones and Androids](cbcfe16c-9958-42ce-b2d7-1b9bd61eb60f.md) · *technology*
+- [FirstFT: Iran told US it did not want Israel-Hamas war to escalate](33203144-a406-42cd-ade0-f6e4de592704.md) · *gillian-tett*

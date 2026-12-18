@@ -1,6 +1,6 @@
 # 2023-10-12
 
-206 articles · [October 2023](../README.md)
+207 articles · [October 2023](../README.md)
 
 - [Nasa reveals asteroid dust from Osiris-Rex mission](66308cb4-4e35-4d65-ae3d-e28de8986e4d.md) · *ft*
 - [Neil Shen plots global expansion for Sequoia’s China spin-off](6e3b6905-0b0f-4215-80a4-4082cb899966.md) · *technology*
@@ -191,6 +191,7 @@
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](916392af-ce12-47c4-bb2e-9cc96241f58a.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](928f2754-3a22-45c9-aba4-dd52c58c9a10.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](9304e405-d84c-4667-bb5d-551e743c4e19.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](9614d267-a22f-4070-99a3-71c6bbc30ee1.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](a22be231-b5e7-4b40-8e93-a0c91137631c.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](b5079a47-db73-4965-9bc7-b8b6f04df5bd.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](c08d330c-1226-48b5-93c7-cc8ada90b1a1.md) · *ft*

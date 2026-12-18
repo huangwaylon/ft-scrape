@@ -1,31 +1,53 @@
 # 2023-11-12
 
-27 articles · [November 2023](../README.md)
+49 articles · [November 2023](../README.md)
 
 - [South Korea shoots for the stars in Asia’s space race](f686254c-c501-4123-a59b-344a099746ae.md) · *technology*
+- [Tech start-ups race to make EV battery recycling sustainable](804d63d2-0b6b-4b1b-a81c-f5eeab82a2bf.md) · *markets* (technology)
+- [Sudan war escalates as paramilitary forces aim for complete control of Darfur](8855cfed-f02e-4e26-abba-12de5e84117a.md) · *ft*
 - [Wendel seeks further private equity deals after IK partners investment](0fc7f24d-bd19-42dd-99a8-ecb27adef564.md) · *markets*
 - [‘A normal guy’: Argentina’s radical Milei struggles to rebrand for run-off vote](ee798a4c-f688-4c35-9580-630238c83499.md) · *ft*
 - [Kotak Mahindra Bank’s Uday Kotak: ‘It is better to be stupid now than sorry later’](b455b8ed-c86d-4000-8b43-9336ae1ba60c.md) · *ft*
+- [The fraught politics of the office whipround](3b97c8e3-204a-4d01-929b-c27075b38777.md) · *technology*
+- [US seeks to thwart Russia’s ambition to become a major LNG exporter](68190f21-d8b0-4b52-992d-37f620b4fb3a.md) · *markets*
+- [Four fantasy winter getaways](63d4af30-4e6d-4676-ab59-f7347cce93f4.md) · *ft*
 - [German homebuilding collapse threatens wider economic damage](b60fa38a-9cca-4170-a9f7-a0826b9ca74b.md) · *ft*
+- [Alstom: the French train giant battling to stay on the rails](bc874ab9-68b1-41c2-ad18-c0086b1dc43c.md) · *ft*
 - [‘Walking to an unknown fate’: Gaza war reopens old wounds for Lebanon’s Palestinians](f3d2b3dc-cc1b-4f85-85ad-6fad54d4e4ba.md) · *ft*
+- [US childcare: baby steps would unlock output gains](73ff950f-5326-4cdd-b510-72c18770fd37.md) · *lex*
+- [Third-party candidates pose new threat to Biden re-election bid](212c5b12-ec60-42c6-9fcf-04058a143be0.md) · *ft*
+- [Tensions rise between Downing Street and Suella Braverman](10acc6ca-0725-48b0-b8df-4d6e9e947e97.md) · *ft*
 - [Beijing’s data and spy laws threaten to spur decoupling with Europe, says business group](93bbc4ee-41ee-4552-9da0-d2cffaae0528.md) · *technology*
 - [Pakistan’s expulsion order deepens the Afghan crisis](827815dd-3d5e-4b7f-87f2-363f70fdca2d.md) · *ft-view*
 - [Ofcom chair calls for review of ‘regressive’ BBC licence fee](8531391a-9a87-45a7-90d2-216bdc4047f6.md) · *ft*
 - [Will US inflation signal a need for further rate rises?](0786de5a-ea74-4568-bec7-c2f5fffff3cb.md) · *markets*
+- [US offshore wind goals will be missed, say parts manufacturers](87be9193-f110-48d8-8ebd-fa166ab6e489.md) · *ft*
+- [Free speech can’t flourish online](8fde56b7-2515-441a-9472-30c8aedcc200.md) · *technology*
 - [Iceland declares state of emergency as it braces for volcanic eruption](71f3e333-850a-478d-9f17-4664813443de.md) · *ft*
 - [COP28 faces a giant communication challenge](92f461ba-2d3a-4757-bf9d-8b4e0ab5a54e.md) · *ft*
 - [Mass protests over amnesty deal in Spain as hard-right condemns ‘coup’](520695fb-2440-4a67-add7-7bc2ed6c93e4.md) · *ft*
+- [Biden and Xi set to meet, Sunak to lay out foreign policy goals](842ab160-74b5-4cf2-ab01-ce97a5396eac.md) · *ft*
 - [Portugal’s central bank chief faces ethics review after being proposed as PM](b1a58ef3-fe41-4ff7-a41e-6bd5f3064008.md) · *ft*
+- [UK to pare back new takeover screening powers, says deputy PM](41ce15f7-316e-4273-acf8-9e0872c13d96.md) · *markets*
+- [FirstFT: Only 14% of US voters say Biden has made them better off](3a803776-084c-403a-b9fd-7269d9e6f8dd.md) · *martin-wolf*
+- [Rishi Sunak set to reach target of halving inflation](b2657b3f-2015-4d8b-a63b-1ae6c91d1df0.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](03c12a06-a5f6-4d49-bda8-d8e304ffb4de.md) · *ft*
+- [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](08465ef6-c495-4503-879e-8d0a3627a574.md) · *ft*
+- [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](0a0241bd-4828-4676-b6ce-98579bca3cb9.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](0ac1fa1e-a0a8-4bed-a631-36d2acf9ef6a.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](0b73e62d-ab55-4290-b994-70194244490f.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](143f8227-ac02-4da5-a66e-e3ba104e6560.md) · *ft*
+- [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](326a7c8c-b009-4ecb-b8fc-0bc3a5b9efc6.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](54c50942-bddd-4e88-9e8e-9888a37138cc.md) · *ft*
+- [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](5e208f54-dd1a-45e6-ae5f-d822abe9a9a1.md) · *ft*
+- [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](5e46e89e-d377-44f0-97cc-c9b432a57af6.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](6738ec02-c2f0-47ad-aaac-41c7ff2b47f3.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](7570a210-dd07-47d3-9d88-d529fd86a7b5.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](83d19ff0-6da2-4166-825b-ddacc918bb0e.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](95735262-7bea-4b89-9898-f651c3f9c08f.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](9ce7b889-ca9e-4193-8f83-f4a14aabca0f.md) · *ft*
+- [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](bac1c1c0-39fc-4f2c-94b5-5488152229bd.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](cbc97618-47f1-4ffb-8489-be669d607bd2.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](dafb0c16-d77e-4a3f-8918-7a8f95593371.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](e59ba313-c15f-45d2-9eee-2fde456855c7.md) · *ft*
+- [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](f9176111-d50b-4fe7-9b45-cbf7cb54b2f1.md) · *ft*

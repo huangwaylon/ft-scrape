@@ -1,6 +1,6 @@
 # 2023-10-04
 
-200 articles · [October 2023](../README.md)
+202 articles · [October 2023](../README.md)
 
 - [PM Sunak expected to scrap HS2](8d44b1e8-fa28-4ec9-b49e-08b414f2fdcd.md) · *ft*
 - [Letter: Spare a thought for the Labour shadow chan­cel­lor](ed4329ac-00da-41af-98d5-a995b4028299.md) · *ft*
@@ -194,7 +194,9 @@
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](e22c3150-1a6e-4df7-b0d6-e888b561dd85.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](e515f2ef-20bd-42f7-ba00-d725a7c684d0.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](ed7666f4-7b62-4fd5-8497-f73ed8bcf4e7.md) · *ft*
+- [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](f68d9149-486e-44f2-ade3-cb3db2ace4ab.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](fa6b3bf4-1c02-4a94-84ab-23304b865c1b.md) · *ft*
+- [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](fad1603f-2135-48fe-92e0-0269866defa7.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](fc048d31-6342-409b-be3e-602dd7ce667f.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](fe3bcb6d-667e-4f9b-9167-64b2fc3bbf74.md) · *ft*
 - [Malaysia aims for chip comeback as Intel, Infineon and more pile in](56cd8f3d-acf6-4898-9895-bdb15da43f07.md) · *technology*
