@@ -1,13 +1,51 @@
 # 2025-04-28
 
-9 articles · [April 2025](../README.md)
+47 articles · [April 2025](../README.md)
 
+- [Letter: Not all billionaires wear Loro Piana](562b16da-6add-49c3-b0ec-ea1b1979fe78.md) · *ft*
+- [Letter: Investing: oil or tobacco?](e5499e4a-c55a-4bfa-a4e8-3a70efa133de.md) · *ft*
+- [Letter: Harvard student on how conservatives are sidelined](d87f6698-a500-4496-a7fa-b408f17fa9cf.md) · *ft*
+- [Letter: Cities need to design urban space with children in mind](ba804298-ec40-4849-bc7f-2c62b57c681d.md) · *ft*
+- [China and South Korea extend battery battle from EVs to grid storage](a36beb4e-a7a2-48f1-a8e2-b9d6955ceafd.md) · *technology*
+- [Trump steps up criticism of Putin over continuing attacks on Ukraine](0f74bb5b-11d0-4495-b9a6-c96f8611dac5.md) · *ft*
+- [In charts: How Britain’s banking revolution failed](7c5eca5d-fcf2-413d-9b2c-d5f745c05f31.md) · *markets*
+- [The elusive Ukraine peace deal](a064d425-6bac-4725-9ecf-58a208f527a3.md) · *ft*
+- [UK-EU May summit could lay ground for review of post-Brexit deal, says German ambassador](f3da328a-4b71-471f-9db6-c4e308dc8542.md) · *ft*
+- [Goldman Sachs-backed start-up to buy UK sound studio in bet on AI music-making](647b6d5b-42f2-4c79-bd99-5dee805b58e9.md) · *technology*
+- [Best new audio books — from sibling grief to an idealistic Irishman](a71fbe4b-46fc-48b5-808f-1861c03c5af6.md) · *ft*
+- [Londoners reflect on the view from their homes in new podcast Windows — review](03280363-c2c1-4c86-b3e8-851ab4ec98cc.md) · *ft*
+- [Berlin faces EU test over German electricity market break-up](06926906-6c3a-450a-8656-ec2016cca96e.md) · *ft*
 - [In tough times, good policy becomes even more important](5c905b91-6a21-45d1-8962-14cf2847e084.md) · *martin-wolf*
+- [Transcript: Should we be optimistic about the US economy? With Michael Strain](b710b581-75d8-4729-b0e0-19d02a75d86a.md) · *ft*
 - [Japan shares surge after Toyota spurs hopes for wider corporate shake-up](c9c0a771-fed5-4fda-8770-1cc51419c280.md) · *equities*
 - [FTAV’s further reading](68104ec2-397a-4038-bae3-f9f24479b14d.md) · *alphaville*
+- [Could EU methane emission rules hamper a gas deal with Trump?](e3c53757-be2e-4b82-b8c6-bd190d7da020.md) · *markets*
 - [The US economy: suspended animation](765c9cae-a6b1-4637-b414-660167de6fb0.md) · *unhedged*
+- [Friedrich Merz picks Eon energy executive as Germany’s economy minister](fcf3e54c-0c69-44a1-95f7-bb72841942ef.md) · *ft*
+- [Germany’s Merck to buy US biotech SpringWorks for $3.9bn](940a9556-4875-40cb-ab19-26069b6afd8e.md) · *ft*
+- [Airbus deal with supplier Spirit raises fears for 2,500 jobs in Belfast](287c1bb6-e40e-4604-ae1f-d04497a7ff96.md) · *ft*
+- [Why you cannot govern by the polls](c003e0c1-75c1-45a6-9726-86fe6ef05bcc.md) · *ft*
 - [The Proxies 2024: Where are they now?](378f2175-c261-4c27-9e4b-7435f3289e1b.md) · *alphaville*
+- [Five gadgets to cut the stress out of parenting](9a63aa08-4d9b-404b-85b5-553356db05c4.md) · *ft*
+- [US and Ukraine inch closer to signing minerals deal](fd812d3e-4fac-486c-9bc0-a23b8a6eb8cd.md) · *ft*
+- [Canadian election count under way as polls close](bef8f66e-b377-41b9-8617-5ffe4bb98af7.md) · *ft*
+- [Making sense of a rough quarter for ESG funds](142eb9ee-7b20-4308-9d13-38613af58ea1.md) · *markets*
 - [And the FTAV charts quiz winner isn’t . . .](1ab3cafd-3fdc-49e6-86dc-74921c19c5ec.md) · *alphaville*
 - [Good bank M&A needs no compromise — Danish or otherwise](1457738e-ada2-4821-9d7f-78f1935434cd.md) · *lex*
+- [Spain declares state of emergency in the wake of huge power outage](d790af03-8681-432d-88c8-ed7e980fcf85.md) · *ft*
+- [The rise of the panicans](cdf073f1-2e4d-4366-95fe-d1831bc40cfe.md) · *ft*
+- [Europe’s battery makers seek a different growth path after Northvolt’s collapse](af5284d2-c749-44fb-8ad9-b89901c94dd4.md) · *ft*
+- [Ping An-backed lender calls in EY to reaudit accounts after ousting PwC](411b385b-7e1f-419a-b3c7-f3a3c4f66d50.md) · *ft*
+- [Big Oil braced for worst year since pandemic as bumper profits recede](692ba45e-6dd9-425c-b03d-a41175c0f343.md) · *markets*
+- [Syria’s defence ministry opens applications for Assad-era troops](3203a039-1d94-485d-8ddd-3661b202723f.md) · *ft*
+- [Edward Gardner conducts a gripping Mahler’s Eighth Symphony — review](d15a2007-fa0a-41c0-958d-e06c694b24bd.md) · *ft*
+- [M&S cyber crisis wipes almost £700mn off retailer’s valuation](1d46953a-5f2d-4395-85b9-af337a4747db.md) · *technology*
+- [From presidents to hillbillies, Northern Ireland wants more recognition in the US](4e0fe472-c2ff-41d0-b951-6dbd9f4a13aa.md) · *ft*
 - [GE’s ascent vindicates Immelt, if only by accident](de501ae7-b105-49f5-92e4-107890c1a95f.md) · *lex*
+- [Europe fears Trump preparing to walk away from Ukraine talks](2f7af030-7466-4c10-9c7c-a7ceaa03a70a.md) · *ft*
 - [Trump’s 100 days of chaos](503666ca-803b-4cf5-b62c-66a5f2d021ec.md) · *ft-view*
+- [Peter Harf to retire from JAB after overseeing $50bn-plus deal spree](f351a672-6fb9-4c82-b06f-7121ba0ab96f.md) · *ft*
+- [Pirelli strips China’s Sinochem of control in attempt to avert exclusion by Trump in US](d9805000-fb2c-4fe4-a67f-6a9ba5d0c614.md) · *ft*
+- [FirstFT: Mark Carney’s Liberals win crucial Canadian vote](7b75529d-4bf5-4d19-a71f-ea9769e14a65.md) · *ft*
+- [Big oil braces for a rough year](a3eecf57-3ca4-4799-ba28-a36a5b49468c.md) · *markets*
+- [Scientists urge Trump administration to fight threat of bird flu pandemic](6152e13c-bec7-4719-8a10-91f5f49fbdb6.md) · *ft*

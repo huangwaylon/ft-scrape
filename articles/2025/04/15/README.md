@@ -1,16 +1,63 @@
 # 2025-04-15
 
-12 articles · [April 2025](../README.md)
+59 articles · [April 2025](../README.md)
 
+- [Letter: Graduate visa scheme is vital for British economy](155d4661-bb57-4364-a28e-53e34eceb5e2.md) · *ft*
+- [Letter: Here’s a book every farmer should read](b64786ab-6bb4-448a-b0f5-1b3db33b514a.md) · *ft*
+- [Trump wavers on smartphone tariffs](e3a97e66-1d1c-438c-8bab-d218e04dc7c2.md) · *ft*
+- [Google’s Elizabeth Reid: ‘Human curiosity is boundless and people ask a lot of questions’](decc6853-4fff-448c-b1c3-be8824ab511f.md) · *technology*
+- [Business school teaching case study: how can managers navigate the changing mood on DEI policies?](d1a2503f-5e4d-40a5-bcfc-825103e34af8.md) · *ft*
+- [Coming soon: The future weapons of war](5392e292-3ed4-4e5a-b902-20b1cf0e1599.md) · *technology*
+- [Diamond industry in crisis as Trump tariffs rock market](be55a294-f0f9-4a18-8b32-6d4a18f466d1.md) · *ft*
+- [What can workers do if they’re fired by AI?](6ca668c6-60a8-4215-857b-491e74f9599a.md) · *technology*
+- [Artist Thomas Schütte: ‘It’s those with no emotions who are really in trouble’](f704d0dc-cdc5-4dd4-bb07-4750e7d83d1d.md) · *ft*
+- [Bad Influence: The Dark Side of Kidfluencing TV review — Netflix documentary explores the murky world of internet child stars](153f4a8b-7a26-4dff-83b2-01cb84b19920.md) · *ft*
+- [Carlsberg chief says there will be ‘no winners’ from US tariffs](1e87da18-1c8e-4049-a2bd-6b3db9de6841.md) · *ft*
+- [‘This is what victory looks like’: inside Israel’s aggressive new security plan](ac0753b4-cd3d-4267-a67f-c9c57a5c7825.md) · *ft*
+- [CNN’s Mark Thompson: ‘Our entire industry is going through a revolution’](4439712e-5de0-496a-b3b6-b865844190f6.md) · *technology*
+- [Top Donald Trump official tells Europe to choose between US or Chinese communications tech](0a086fc2-1955-4ded-8558-6f9f85a0679d.md) · *technology*
+- [Do we have the humanity to meet the Sudan crisis?](b5a9e901-fabc-48d8-b1e2-f1579f1ce030.md) · *ft*
 - [British Steel needs a forever subsidy](ffad3df5-1fcb-4857-a5ad-e7a8a4559659.md) · *lex*
 - [How Wall Street got Donald Trump wrong](e0b28b01-3cdb-4c64-be28-93f51b4a21e6.md) · *equities*
+- [How to enjoy the water in Miami without setting foot on South Beach](0977f489-b1ec-40f9-b3f1-e2fb42f51378.md) · *ft*
+- [The best new suncare products](b57812e1-7fb2-4de8-beae-35aad1c49794.md) · *ft*
+- [Transcript: How Argentina pulled off its latest IMF deal](43e314d2-94ed-42b1-a1f0-2c5caa7e827b.md) · *ft*
+- [Why Serbia’s EU ambitions are on the line as Vučić weighs up Putin invite](c06dcd52-3fee-475b-b145-b92ac3514e9f.md) · *ft*
+- [In charts: US faster economic indicators take a turn for the worse](443f55c2-cb91-4e4d-93aa-239ef8b38638.md) · *ft*
+- [Trade, tech and Treasuries: China holds cards in US tariff stand-off](7c0d1b6d-41bd-4bc4-9450-4c0f08484956.md) · *ft*
 - [FTAV’s further reading](04141235-4c75-44b7-8949-d5eae9e7419d.md) · *alphaville*
 - [A Chips Act cautionary tale](4aac09f9-19df-401a-9ab3-ef14a47bb6d2.md) · *unhedged*
+- [Carmaker shares jump after Donald Trump signals ‘help’ for industry](64057513-dde1-4e66-b4e2-a0fffde54f24.md) · *ft*
+- [UK jobs market weakens as economy faces tariff hit](78096424-8d40-420d-83c3-089d305dd259.md) · *ft*
+- [Weakening UK labour market will pose no obstacle to a May cut](c9488799-689c-412f-bc28-88adcb664049.md) · *ft*
+- [Advertisers cut back on heavy spending due to US tariff uncertainty, says Publicis](9398abe7-43ce-498c-b9f9-312fcc920520.md) · *ft*
+- [Banknote maker De la Rue agrees £263mn takeover by US buyout group Atlas](b9f2560c-e5fa-4594-90c4-229fd47382f7.md) · *ft*
 - [Once more, why is ‘insider betting’ a thing?](1f1a500b-74dc-462c-afe4-0eb93dd3ada0.md) · *alphaville*
+- [Tulipieres for spring: still groundbreaking](e6ead292-3363-4b4f-a4c5-a240498947f1.md) · *ft*
+- [Hermès overtakes LVMH for luxury’s top spot after weak sales spark sell-off](5866d223-db0f-4ae3-b6f3-9c549b7211e3.md) · *ft*
+- [Playfight — a cracking depiction of what it means to be a young woman today](c2053ed7-b08b-4883-8356-2c8c353155a1.md) · *ft*
+- [Canadian oil producers see opportunity in Donald Trump’s trade war](db02cf8a-bc02-4da2-9dc7-45f030b4dba8.md) · *markets*
+- [Trump is halfway to making America a police state](4c4b0f14-3e85-4436-94de-204d3f518f3c.md) · *ft*
 - [Off-the-run credit liquidity is the worst since March 2020](ef86ccae-bcbf-4975-bb23-d1a39b7523df.md) · *alphaville*
+- [Decline of the UK steel industry in four charts](2cc59824-4166-4993-9e7c-b446668ec986.md) · *ft*
+- [Wall Street banks reap $37bn from Trump trading boom](d535bf1a-0bb3-4cfd-9f45-22ec805ae13b.md) · *ft*
 - [What rhymes with ‘fresco’ and possibly skewed Britain’s employment data?](e418573a-cfd3-4a38-b7c7-444c38b493b2.md) · *alphaville*
+- [Wall Street sours on Donald Trump](05bac608-5dd4-4f77-b6c0-6cc0f04b0623.md) · *ft*
 - [Dollar bearishness reaches highest level since 2006, says survey](67d49ead-211a-4860-ab62-83b59f70db04.md) · *equities*
+- [US envoy calls for Iran to ‘eliminate’ nuclear programme](5fa3707d-7952-464f-a67c-37ddfc061ed5.md) · *ft*
 - [Wall Street isn’t pricing in recession risk](64b72391-ccaa-487b-9593-acab2106aa4f.md) · *equities*
+- [Grant Thornton UK partners paid £682,000 as Cinven completes buyout](827eb41e-e76d-433c-858d-e3285f5f73c3.md) · *markets*
+- [Bonuses surge for top traders at EU investment firms after cap is lifted](48b26db0-99d7-4ee5-9ceb-e7154a1fd067.md) · *ft*
+- [Activist Elliott takes $1.5bn stake in Hewlett Packard Enterprise](d4e54024-aebb-45e1-8b16-f6de2db20d12.md) · *technology*
+- [Blackstone joins Vanguard to expand into individuals’ portfolios](e339a732-02a3-4808-b8b0-77e75e07cc75.md) · *markets*
+- [Donald Trump has given BYD the edge over Tesla](7a65a578-044a-44bf-802e-84379a77f806.md) · *ft*
 - [Luxury waits for the US kitten-heeled mule to drop](d73bfb43-9169-4e1b-bcfb-a799e2666bad.md) · *lex*
+- [Government Cheese TV review — Wes Anderson meets the Coen brothers in tongue-in-cheek morality tale](de9373a8-1b75-475f-bbef-56acc409aa63.md) · *ft*
+- [Reform UK targets Labour voters ahead of local elections](bb62ef9f-ebaf-4006-9c43-b0050dc7d39d.md) · *ft*
 - [The economic consequences of a mad king](a3e6174c-25e9-4428-9109-16e37319e9e2.md) · *martin-wolf*
 - [The UK government needs a proper plan for steel](7a9f14e0-37ac-44c0-874f-a73c16a6f515.md) · *ft-view*
+- [Johnson & Johnson warns pharma tariffs could cause drug shortages](3d1cebdd-3670-4e8d-9bfc-2a6398ede14b.md) · *ft*
+- [Donald Trump threatens to scrap Harvard’s tax-exempt status](f7208a56-7870-4df9-b357-3533d8ddbc96.md) · *ft*
+- [Mali threatens to seize Barrick Gold’s assets, company says](ac809397-f757-421f-9755-06a2fca62267.md) · *markets*
+- [Will China back down?](54e384ec-ccea-4ca8-be30-bf0cca36be4f.md) · *markets*
+- [Venture Global debt deal wakes US junk bond market from tariff slumber](fcb101b7-6c45-4afa-a1d5-9ab4b4921dec.md) · *markets*

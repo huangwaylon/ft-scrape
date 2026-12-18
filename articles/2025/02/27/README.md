@@ -1,7 +1,8 @@
 # 2025-02-27
 
-107 articles · [February 2025](../README.md)
+143 articles · [February 2025](../README.md)
 
+- [FT Crossword: Number 17,986](debf7bed-d23b-403d-b197-67300c2c0eab.md) · *ft*
 - [Letter: Jefferson Caesarean adage recast for the age of Musk](7fd0f150-3d16-47fd-a80e-d3c70263f9b5.md) · *ft*
 - [Finding a way to restore trust in Britain’s water industry](84c2c248-89e4-4c24-8df5-88bdde933474.md) · *ft*
 - [Gap between prices of UK flats and houses ‘widest in 30 years’](377c17e3-af15-4d9e-b2f1-0df7c6210cc7.md) · *ft*
@@ -14,26 +15,38 @@
 - [Ukraine weathers new geopolitical climate](8793e218-9dc4-43a8-8183-e2a092bbb5ff.md) · *ft*
 - [The medical bills hurting China’s economy](fc4b0780-982a-45ef-acb6-54311f9d73aa.md) · *ft*
 - [Top UK pension fund pulls £28bn from State Street over ESG retreat](541c715b-d518-49c3-9838-1cf8d3fb73e5.md) · *markets*
+- [The Violet Hour — glamour, greed and art world scheming](3d3cb76e-0ddb-43fc-ac80-e635071fe4a6.md) · *ft*
 - [Berkshire Hathaway liquidates holdings in S&P 500 ETFs](7ec39633-fa6d-463f-871c-4a05fd86d306.md) · *equities*
 - [Opportunities for macro hedge funds are best for many years](3e8c0acf-3b7e-4cc7-ac3b-91c4c44e7924.md) · *markets* (equities)
 - [FTAV’s further reading](f8486e69-3946-47e9-a78f-736b66c8ef2d.md) · *alphaville*
+- [Steak mousse and a vibrating sofa: Japan shows the way for baby boomers](f50f6e56-245b-456b-b552-2d077c24d11a.md) · *ft*
 - [Israelis fear for fate of remaining hostages as Hamas truce runs out](af694c06-1dba-49da-b67d-f4bc4ace2f80.md) · *ft*
 - [European football club takeovers halve in a year](04de285d-fc55-436c-9062-f254ec29fb77.md) · *ft*
+- [Donald Trump revives Canada’s Liberals in electoral turnaround](0c55ffe3-bdf1-4e6a-97a2-35c4d9403489.md) · *ft*
 - [Jes Staley’s risky bid to clear his name over Epstein](a065789b-90fe-4ada-9fe4-fac4fc698e37.md) · *markets*
 - [Lloyds Bank overstated interest-bearing deposits to BoE by £44bn](eb58c00e-f4cd-463d-b4fc-29fc4d0b2489.md) · *markets*
 - [Why is America still building houses in climate danger zones?](f8c00c80-1c41-4796-8f74-9d6f8f87a713.md) · *ft*
+- [UK government insists consultancy spending cuts ‘on track’](8bcd44f4-d0ee-44bc-854a-ac92f9767571.md) · *ft*
+- [‘Variety of work’ draws mid-career movers into consulting](96214aa3-80e8-4008-9c51-c63f1971087e.md) · *ft*
 - [China puts brakes on US stock listings for homegrown companies](a5640320-7ed3-47c5-b9a1-2c0d600170be.md) · *equities*
 - [These kids want to sell you a second-hand Rolex](aed92de4-cbf4-4ac9-a8a2-6f2cecbc030a.md) · *ft*
+- [Wave of regulation drives demand for sustainability advice](3bc008ff-cf3d-4bd7-8052-e1beeabca002.md) · *markets*
+- [New hope for new towns, but who will pay for UK’s housing plans?](b381bc41-ec6d-4900-8b5c-7cdb10c20852.md) · *ft*
+- [UK’s Serious Fraud Office scraps move to Canary Wharf](29fcf28a-f2f9-4ee4-a241-5a3d5452d486.md) · *ft*
 - [The options to fund European defence](5fcaf248-56fc-4247-b82d-1450da2ebe7b.md) · *ft*
 - [Argentina’s chainsaw reformer is more orthodox than he looks](55147028-8e1d-4ff3-8e74-c91fba28a440.md) · *ft*
+- [Green energy gets switched off as power systems fail to keep up](7939a2e2-5344-4afd-8c43-98df11d4cb18.md) · *ft*
 - [Europe’s Leading Start-up Hubs 2025: interactive ranking](39afcd07-6cbb-48b1-9300-8f93e047b45d.md) · *ft*
 - [Rebuilding after a disaster is a time to tell new stories](f28972e8-6701-4756-b345-a65c8d6b025f.md) · *ft*
+- [Transcript: Ukraine weathers new geopolitical climate](02ec1072-4e44-4cf0-b7e6-e5238fad4044.md) · *ft*
 - [‘Hiring is back on’ for UK consulting](c921dee7-6ecd-4a80-90f6-7cc4a5a4a988.md) · *technology*
+- [Restructuring activity rises as companies feel the squeeze](857846eb-edb0-4ea4-8483-eca6d59611e8.md) · *ft*
 - [Great rail journeys: last call for the slow train across Tanzania](6b0f4386-8c0a-4f5c-a439-9e7e4800d5e2.md) · *ft*
 - [The Kremlin’s Goldman man](46f26ebc-eec8-4419-8756-55eb5d5d2046.md) · *ft*
 - [Samkelo depended on USAID-backed drugs to stay alive. Then came Trump’s order](533bc63c-f374-4ea0-a46a-5af76bff849b.md) · *ft*
 - [Transcript: The medical bills hurting China’s economy](16981b8e-1ef2-406c-8f65-8e43c228e101.md) · *ft*
 - [Hong Kong stock exchange posts record profits after China stimulus](b535a54f-8c23-463b-937d-d3f73ab2a3c0.md) · *equities*
+- [What Donald Trump’s closer ties to Russia mean for China](29e007bb-436b-4078-8303-48cc486aeb3e.md) · *ft*
 - [Why the EU is reaching out to India in search of new friends](97eefe5b-24f8-4a30-9b2e-e89ef6e606e3.md) · *ft*
 - [Norway’s sovereign wealth fund should be open to everyone](fb0cbfd1-5028-4982-8fd6-906307e90780.md) · *alphaville*
 - [Indonesia set to lift iPhone ban after deal with Apple on local investment](a3973e0a-5900-4fe2-8bcc-6c44c1bf3f39.md) · *technology*
@@ -42,36 +55,49 @@
 - [Steady easing will continue at the ECB](c528f8be-135f-417a-9e81-b5f688b4e6f4.md) · *ft*
 - [Engie warns US that tariffs and tax uncertainty threaten investment](f89d5813-906b-4b19-8dfc-876958caf079.md) · *ft*
 - [Metro Bank swings back to profit in second half](60cfc61d-1c63-4469-8d04-aef416bf84b4.md) · *ft*
+- [St James’s Place swings to profit after strategy overhaul](2e06c899-dce2-45d0-a3dc-399202a1b062.md) · *ft*
+- [Jupiter outflows balloon to £10bn following star stockpicker’s exit](bfefd979-eec5-47ac-8f26-b9febee6dbd4.md) · *markets*
 - [European stocks fall after Donald Trump’s tariff warning](02479458-3dee-49fe-b25d-78dd9f01f049.md) · *equities*
+- [TikTok seeks a deal and China brings a chip ‘shock’](a93a861e-4eb6-4919-bb6a-19263a128558.md) · *technology*
+- [The obstacles preventing NHS England from slimming down](08b99a12-4ee2-4d55-b58d-3b441c99c552.md) · *ft*
 - [UK delays final approval for second runway at Gatwick pending changes to plan](27983d44-519b-4d58-95eb-92424da90bcf.md) · *ft*
 - [Aviva profits rise 20% after jump in premium income](1872051b-8062-473d-a1fb-527df9f9d14c.md) · *ft*
 - [Man Group shares rise after profits increase](caa2127f-de05-407d-aca4-b81efbd75da1.md) · *ft*
 - [Eating out is a form of cosplay, and not just at The Yellow Bittern](f391babc-fe4c-42fa-b767-b8f229f921ed.md) · *ft*
 - [A poet’s guide to New Orleans, by Cleo Wade](431a521e-0939-4eb0-a601-a84e6bcf7266.md) · *ft*
 - [Is it the end for hanging out?](47a871b0-a370-4166-b86a-81309da2e871.md) · *ft*
+- [BP’s chief aims to more than double market value to $200bn](a4c0ea75-a148-4859-aa42-f5d2c58621ba.md) · *markets*
+- [Visa grants to live in UK drop while asylum applications hit record high](4d67343c-ecb8-4d1f-a2b3-50b344f820e7.md) · *ft*
 - [Austrian centrist parties agree to form government without far right](8a512398-f1a0-4b8d-af54-0599225d7845.md) · *ft*
+- [Gene Hackman, actor, 1930-2025](0cee0e54-11fd-468b-99f7-4eea832efa96.md) · *ft*
 - [UK banks risk an outbreak of boardroom exuberance](876e4d80-f21b-4e27-9ba9-68a1f82a0771.md) · *ft*
 - [US LNG industry faces obstacles despite Trump’s backing](95f70871-0adf-4164-949f-79f92dedc3a1.md) · *markets*
 - [Can Starmer rise to meet his Bismarck moment?](00a48a8a-f8a9-4eeb-82e3-e1d20bddca4e.md) · *ft*
 - [English football ‘paralysed’ by prospect of regulator, warns Crystal Palace chair](cea97a21-9bae-47cf-beb6-df6da6657da9.md) · *markets*
 - [Jailed MP Mike Amesbury freed after sentence suspended](85e1b781-c553-490f-bb6c-91c1e7a7fe1a.md) · *ft*
+- [Stripe bounces back to $90bn-plus valuation after surge in AI demand](ba8c698b-3d47-405e-ae21-7a1f2bd796a1.md) · *technology*
 - [What future for aid and development? With Minouche Shafik](eadac80e-e7b9-444e-984d-a25215af15aa.md) · *ft*
 - [Help is coming in the AI copyright wars](b98979ba-6ae7-4490-97a9-127381440b1f.md) · *technology*
 - [January minutes reveal growing ECB caution](bc56b54e-5da7-40b6-a7db-33b73618cc77.md) · *ft*
 - [US to raise tariffs on China and push ahead with Canada and Mexico levies](8c633f79-2cc3-4bb6-a4a8-6c73e460a5e3.md) · *martin-wolf*
+- [US to axe grants to 10,000 aid organisations](f005e9cc-2364-4127-94c5-5155899cae6e.md) · *ft*
 - [UK competition regulator will review fewer global deals, says boss](0665a08b-971b-480b-bc2f-4b36fcfe0733.md) · *ft*
 - [Oil major Eni opts for carbon capture and data centres in boost to transition strategy](06fefe46-29de-40e5-8119-2c7b6f930270.md) · *markets*
 - [Il trovatore, Royal Opera House review — radiant voices rescue an ill-judged production](330aedf8-34ce-4906-b871-3ed6a06da29a.md) · *ft*
 - [Commercial landlord Landsec pivots to residential property](93e796f5-9ddc-4a6b-a21f-529a27f23e66.md) · *ft*
+- [Women’s education is essential to defeating extremism in Africa](3489e159-fcef-4dc1-9f90-e52f4b13034b.md) · *ft*
+- [Dream Count — Chimamanda Ngozi Adichie’s novel of female solidarity](4c30aa30-d9b6-4ad1-89de-8f68c8122358.md) · *ft*
 - [The Last Showgirl film review — Pamela Anderson finds new moves as a veteran Vegas dancer](50f0d486-f239-4e79-8776-50a91d847d0d.md) · *ft*
 - [Vladimir Putin hopeful after US talks on Ukraine ceasefire](9373ca1c-649b-4b62-94e4-68e1b3f5b320.md) · *ft*
 - [Salad-serving super-stocks attempt to prolong their shelf life](83996edc-1d44-4a89-97f4-c8bc60f6bc49.md) · *lex*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](0f92517a-91d4-44f9-9d8a-cdc64fd4c3e7.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](17f7bb9b-8743-43b5-a559-fd98fd669680.md) · *ft*
+- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](22180f2e-f083-41fa-b47d-0b86b786f8fb.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](24743ac6-62c2-4d3d-a067-72c2a76967f0.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](3557d4a6-7567-4a4b-86e7-a5b5f2f52850.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](356f96d6-bb04-44a2-b964-b96fd064c956.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](3afe8b19-6615-41d0-8bb7-88e12f80299f.md) · *ft*
+- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](3e753dba-39fb-44b1-9ff0-1e058036cfe6.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](47aa2bfc-0938-4b83-88b3-d58241e61424.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](53bf9803-fffc-4c57-ae97-ba6810315b08.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](5fa6eec2-2b22-4572-a91b-b116446d3df1.md) · *ft*
@@ -82,14 +108,21 @@
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](998399b4-f456-48fd-a79c-52929e03f62d.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](9c3cdea7-72c7-4009-8930-97d6b037afbf.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](a0fd1c8c-648c-4040-bb42-409301eb1d9c.md) · *ft*
+- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](a20f2f13-5578-48d1-ad9b-74e0c496e49e.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](a56d1e25-547a-4aaf-8802-aa31a31bdf1f.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](aeef9d76-6590-4e08-96e6-bed0a65a336f.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](b7646574-20ee-4c4b-8ae2-83deeb1a56f8.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](be7691ad-bd14-4e1e-9396-8bbdc87d85b5.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](c50137ef-581e-4bcd-ac6f-52d66625ac14.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](c76188ec-5976-4517-a7a5-208bfbd12bb0.md) · *ft*
+- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](cd370911-390d-481a-a46f-1724c5978086.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](d0769282-9e84-416e-9fad-6dc3f2e90b29.md) · *ft*
+- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](d1c77a90-9ed3-4423-ac25-efd0e4c3f6ac.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](dfc11f32-92f8-47e8-ac7c-516913a651eb.md) · *ft*
+- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](e4f377a1-dec5-4ff6-bbfc-7e51d494f768.md) · *ft*
+- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](f465043e-0ec6-4516-9ea3-ada04e6a7e67.md) · *ft*
+- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](ff4d79d4-a40c-4a3d-afeb-478038710311.md) · *ft*
+- [G20 finance chiefs fail to agree joint communique after trade and climate clashes](9c6e46c8-4571-4747-83cf-2937f3173f08.md) · *ft*
 - [Ernest Cole: Lost and Found film review — inspiring portrait of a forgotten photographer](0b8d1c07-3f55-4a03-90f9-8d15d55328cf.md) · *ft*
 - [The Summer with Carmen film review — Greek comedy of sun, sex and screenwriting](3ccecd68-db2c-40d7-870a-934a29742ccd.md) · *ft*
 - [Superboys of Malegaon film review — warm-hearted Indian love letter to the movies](9fa8f221-68a4-4e65-a8ea-7355fc5a5103.md) · *ft*
@@ -100,11 +133,14 @@
 - [BP goes back to petroleum](c7fab097-ecb7-469a-86cd-37fca4ca8e2a.md) · *ft-view*
 - [Sharp rise in UK young people not in work, education or training](17db8693-3649-4268-a1d2-ddd4eda5f395.md) · *ft*
 - [One Hyde Park residents sue over ‘corrosion’](5cb67970-c5b3-4fcd-89c0-b4093948e9bf.md) · *ft*
+- [Microsoft urges Donald Trump to rethink AI chip export controls](c61203aa-bd1a-47cd-9c14-a2e9894f37ea.md) · *technology*
 - [OpenAI reveals GPT-4.5 amid flurry of new AI model releases](117ec9b2-745d-4c37-bfc4-6e545a7d3ac1.md) · *technology*
 - [How the Tate brothers won US backing for their release](52a17ca9-c253-4e92-852a-a8cb8592cb16.md) · *ft*
 - [The beatings will continue until markets improve](b8918017-2fbc-47c5-bd71-51373c3f9336.md) · *ft*
 - [Bangladesh student protesters form new party in political shake-up](d18f5b8a-c0e7-4de4-90b6-58e39817a128.md) · *ft*
 - [Wall Street stocks steady at end of volatile month despite Trump tariff threats](9e8a76d8-6aaf-4c04-9c70-0b19c31c6547.md) · *equities*
+- [Mexico extradites wanted drug lord to US in attempt to ward off tariffs](8f568e3c-860e-4267-93fe-238c93bb17de.md) · *ft*
+- [Transcript: The beatings will continue until markets improve](7de8735a-8d6d-4341-ace6-39578e32eb52.md) · *ft*
 - [FirstFT: Donald Trump says UK could be spared tariffs](4d4bfa27-b704-488b-be34-6d5ecf74fc06.md) · *gillian-tett*
 - [US and UK in talks on trade deal that could spare Britain from tariffs](9ecb43b3-4579-44df-bb9a-a27f35cc3e75.md) · *ft*
 - [Data centre operator CoreWeave lays groundwork for IPO](579176c5-a769-4102-8010-3965c4b717a7.md) · *markets* (technology)

@@ -1,16 +1,94 @@
 # 2025-04-30
 
-12 articles · [April 2025](../README.md)
+90 articles · [April 2025](../README.md)
 
+- [Letter: Diplomacy’s success must be judged by crises averted](529329f4-2d2a-4bc5-9f67-566f03d4abe7.md) · *ft*
+- [Letter: Thought experiment: what if no one buys a new car?](c8604991-ec74-41b7-b9b7-c09c0396a2f9.md) · *ft*
+- [Letter: Sorry JD, but the Church never privileged self-love](3265c0a7-0865-4bbe-8ca6-00f72db6c7d2.md) · *ft*
+- [Letter: Merchant ship subsidies aren’t how America will rule the waves](cf573f2e-4630-4818-bbeb-73309cafb362.md) · *ft*
+- [Letter: How AI is overcoming Europe’s language barriers](f0e70d7a-5639-4978-b77f-fb9365aa909c.md) · *ft*
+- [Letter: Knickers in a twist](99cce58a-fc94-4995-839b-336e7f63230c.md) · *ft*
+- [Letter: A window exists to end the bloodshed in Ukraine](080ab4b5-62e2-41d7-acc4-18be98586c29.md) · *ft*
+- [Letter: A signature achievement](8bfe26f6-f863-4838-b173-fc64e18bb046.md) · *martin-wolf*
+- [Mark Carney wins Canadian election on anti-Trump ticket](8672ad80-8bda-40a7-93b5-2c380c3aa2b7.md) · *ft*
+- [China’s manufacturing activity shrinks as US tariffs take effect](3f81cec8-6d0c-4a11-97d3-2cbe78a5e284.md) · *ft*
+- [Transcript: Has Goldman Sachs already chosen its next CEO?](f766d8b1-1401-47ed-9c40-c81db79df0c3.md) · *ft*
+- [Japanese investors hope for a corporate shake-up](55bcb1cb-d30f-4bac-ae90-534802135848.md) · *ft*
+- [Has Goldman Sachs already chosen its next CEO?](c0ddea0e-77e1-428e-990b-b840fa6fd83c.md) · *ft*
+- [In climate science, the US is now a rogue state](9ac531e7-332d-44c6-9cdf-6b6cd94601b3.md) · *ft*
+- [Transcript: Japanese investors hope for a corporate shake-up](2ac5681f-f5d7-4f90-a00d-2f4eb569ab71.md) · *ft*
+- [Broken Justice](a6da1c90-829d-43bf-a7cf-784aaf1548f5.md) · *ft*
+- [Sister Europe by Nell Zink — an eccentric night in Berlin](c8a316ea-1808-4d39-830c-388e02da04c3.md) · *ft*
 - [A show of hands: Let’s hear it for the annual general meeting](e89248bb-3755-4d74-a378-4e9cfcb011d5.md) · *lex*
+- [‘Millions of flies in the evidence room’: inside Belgium’s rotting Justice Palace](0b72735a-b587-4dd3-a1ac-2805c89f5d2f.md) · *ft*
+- [Elon Musk faces new court battle with unhappy shareholders](b220b36e-998b-405e-adfc-e17d3fbb847c.md) · *technology*
+- [Can I recover money from a collapsed supplier?](41c6c62e-fc6e-4117-9feb-c4ea6aafa114.md) · *ft*
+- [Commodities and shipping groups ask lawyers for sanctions advice on return to Russia](6c6404ae-d142-4124-9127-bcd3d46a2c3b.md) · *ft*
+- [India’s Modi hails ‘new energy’ in push for Latin American minerals](0bf2494f-42fd-49d7-9f64-a54ea9b45fe7.md) · *markets*
+- [KKR says Europe enjoying ‘renaissance’ after Trump unleashes tariffs](3e2601b2-a17a-4fbb-87d8-b40262bfaed6.md) · *markets*
+- [Lib Dems seek to inflict fresh losses on Conservatives in southern England](8089072a-ad30-40fa-bde6-3cec96315112.md) · *ft*
+- [London’s new Dungeons & Dragons tavern — and why fantasy role-play is on a roll](55fb1253-2cc5-4df0-8e49-c9359b96b47a.md) · *technology*
+- [Trade hub Singapore votes in shadow of Donald Trump’s tariff war](30d87645-e85d-4b25-9c9f-cdf33b1fc95e.md) · *ft*
+- [A food tour of Flushing, Queens, America’s biggest Chinatown](6c231714-8b17-4dcd-ac5f-6170b87f27a3.md) · *ft*
+- [The centrists battling to stop Romania’s far-right surge](e2e29649-7bf9-48b7-9057-c0e5971d1c51.md) · *ft*
+- [Welcome to ‘peak bloom’ — the country house market where ‘the garden is the clincher’](1f345f65-2b9e-4d3a-aba8-a31a72bbc6df.md) · *ft*
+- [JPMorgan chief Jamie Dimon backs Rachel Reeves’ ‘pro-growth agenda’](95ab6195-1b97-4a9c-b5ad-828441f2e8d1.md) · *ft*
+- [Big Law’s big merger test](4dfdda2f-54b8-479a-b597-1d01cc8cbbe4.md) · *ft*
+- [How Tesla, Mercedes-Benz and a mattress maker turned Trump tariffs into a sales pitch](fdaafc6d-1709-4483-aafe-f5c6fb99926d.md) · *ft*
+- [Mark Carney prepares for talks with Donald Trump after Canada poll win](781597f0-c1d2-4547-8c1f-d1ba25e8804d.md) · *ft*
 - [FTAV’s further reading](e63536b6-da59-41c1-80fb-338b64e212f8.md) · *alphaville*
+- [Samsung warns US tariffs will dent memory chip and smartphone sales](4c2382ab-b824-42ec-ae24-d3620072bf9f.md) · *technology*
 - [The signal from stock/bond correlation](70c71d99-472f-4467-8fa5-2f4f8315b196.md) · *unhedged*
+- [UBS, Barclays and SocGen reap trading windfall from market turmoil](089be1ce-e2ea-4540-8ed4-05362f0cad58.md) · *markets*
 - [Oil’s gone weird](e35c2b2f-8393-46b5-a28f-8bd5978b0eae.md) · *alphaville*
+- [Equinor weighs suing Trump administration over ‘unlawful’ halt to wind project](15557ca9-8531-4e03-8d74-9ef3166aeaac.md) · *ft*
 - [Demand for Chinese stocks lifts Hong Kong exchange’s profits](4e87cdce-3b35-435f-9c63-390e8d453bd4.md) · *equities*
+- [Microsoft vows to protect European operations from Donald Trump](66708fed-ec05-42a6-ab30-dadbb3fecaf3.md) · *technology*
+- [Doncaster mayoral race tested by voter frustration](1652bbf1-055b-4aef-93d4-52bc858979dc.md) · *ft*
+- [GSK turns to AI to offset potential US tariff hit](d8958a0f-0016-47ab-9282-fed70432b398.md) · *technology*
+- [Aston Martin limits luxury car imports to the US to offset tariffs](6c276ad8-bd49-44f0-9e6d-8f5de2c0166d.md) · *ft*
+- [Vietnam hails ‘victory of justice’ as it marks 50 years since end of war](4f63c71e-e039-4794-b1b5-6d4ddaa9bbcb.md) · *ft*
+- [Corporate America must stand up to Trump on US innovation](f143805b-513c-4ade-942f-1f6ba7af036a.md) · *ft*
+- [Meet your new investment banker: an AI chatbot](045dac3f-eb78-469d-a3ef-3495aefa6e8f.md) · *technology*
+- [Michael Swaine: ‘What I learnt from mending strangers’ clothes’](11836e67-f20f-4fa6-8fc5-489c5a9bf8c5.md) · *ft*
+- [Israel launches air strike in Syria as sectarian clashes erupt](bb587304-de8f-4d1c-b103-3f45f09be891.md) · *ft*
 - [Why bank notes are the best worst investment around](9d1a8225-39a5-42e6-a94a-3f4009f6665c.md) · *lex*
+- [Social Democrat Lars Klingbeil to become Germany’s next finance minister](573e9d6a-1a28-478b-8ef2-35e0dd161e97.md) · *ft*
+- [UK and India locked in final stages of trade talks](a07d310e-0b87-4443-bcd4-c64b97bf0e3a.md) · *ft*
+- [Eurozone economic growth does little to change ECB’s outlook](01f174bd-0dc9-4a08-b02c-0ceaa5d72696.md) · *ft*
 - [The DoJ’s axles of evil](e287468e-331c-4d8f-95d1-45beca52df0c.md) · *alphaville*
+- [Heading to Frieze New York? Here are three of the buzziest galleries to know](3d829258-a8a3-4995-9f70-9c9b19db53ae.md) · *ft*
+- [Like — how a tech start-up’s virtual button changed the world](45ff730c-827e-4e80-8c9f-9f473ddd0e4b.md) · *technology*
+- [The case for ‘greening’ sovereign debt relief](98bfb674-03d9-4b1f-9e02-024aedd2b208.md) · *markets*
+- [Turkey arrests Istanbul municipal employees in widening crackdown](10070978-1634-4c6f-b50e-7846ab335c67.md) · *ft*
+- [Airlines warn of weakening demand for US travel among European tourists](5d71ee72-95c7-4137-ae90-4e0fb92a6dfe.md) · *ft*
+- [US and Ukraine sign natural resources deal](1ae70f6c-6651-46e4-bc14-cfd6befc1474.md) · *ft*
+- [Sasha Waltz offers a dance response to a minimalist masterpiece](0d4a617a-94bf-4ea8-9ade-987d3910ca3b.md) · *ft*
+- [US economy contracts at 0.3% rate as Trump’s tariffs prompt import surge](104ece93-c362-4d78-aaf9-ace4e314ec0c.md) · *ft*
+- [Iran executes alleged Mossad spy as concern grows over Israeli sabotage](99226436-42ae-47bd-911f-2faa66529b72.md) · *ft*
 - [Swap spreads: Reloaded?](3cf558fd-1f26-4d33-af91-446faf25cba8.md) · *alphaville*
+- [US economy stalls in first quarter with few implications for Fed](13671e29-4017-4059-b714-f54a99b775a6.md) · *ft*
 - [Barclays’ UK rebalancing act looks wobbly](2587fd3c-9035-4280-99a8-c15d94cd5a1e.md) · *lex*
 - [S&P 500 closes higher as investors shrug off disappointing US data](5a71b6dd-abb6-4888-8387-3e6747ca479e.md) · *equities*
+- [What the US stands to lose from a dented dollar](8742b522-eee2-4a04-9409-3e2d41933591.md) · *markets*
+- [March PCE offers little to suggest the Fed needs to cut rates](a8dc555a-8e82-427c-beb1-238e3396be05.md) · *ft*
+- [Donald Trump endorses New York archbishop for next pope](cc8eb28e-b0e4-4a06-a8f9-b0bdb6e64464.md) · *ft*
+- [Bridge: Single-minded bidding requires excellent hand reading to succeed](c837b722-aa5e-4552-9098-30c3692cf86c.md) · *ft*
+- [The Met makes Salome shock again by grounding it in childhood abuse — review](fe1c433f-2786-4c16-b3e3-61e386182235.md) · *ft*
+- [15 ways to spend it in May](3e5e9894-b6c1-418a-b9e4-9b5ad6d13a3f.md) · *ft*
 - [The Iberian blackout is a wake-up call](49df0517-707e-4fdd-a5ac-dea2feae8d2d.md) · *ft-view*
+- [Rachel Reeves under investigation by parliamentary watchdog](9d1f65c0-009a-42e7-84e8-32c298c99c37.md) · *ft*
+- [BoE watchdog tells banks and insurers to fix climate risk ‘gaps’](74c87a85-d808-46e8-9bcf-d0028b2afde9.md) · *markets*
 - [Newly restructured THG ditches Williams Racing while keeping a shuttered hotel](b398cd24-eb08-4941-b09b-5a7029ac0dad.md) · *alphaville*
+- [Keir Starmer resists pressure to give MPs a vote on any US-UK trade deal](faea56e7-9b8c-4d69-96db-b6ffd890597e.md) · *ft*
+- [FCA calls on Big Tech to do more to tackle growing ‘finfluencer’ problem](acec7be6-e4a8-4c58-8b99-842d600a82f5.md) · *markets* (technology)
+- [Trump energy plan has caused 20,000 US job losses, says climate group](e2ce917d-dbe9-4a8d-8610-2be255d2ff88.md) · *ft*
+- [Airbus chief warns there will be ‘only losers’ from prolonged trade war](24418ded-35a7-410a-91bf-48119e932e2f.md) · *ft*
+- [Greensill Capital administrator sues founder Lex Greensill](838c172b-374c-4add-9e4d-3997069c75f8.md) · *ft*
+- [Ex-Janus Henderson analyst quizzed over money to trainer in insider trading trial](033aff72-456a-4b22-8907-aa7b5c42d42e.md) · *ft*
+- [Microsoft shares jump after strong AI demand lifts cloud unit](9443ca4b-09c1-4f21-ba71-3953b3e0a714.md) · *technology*
+- [Meta beats expectations and boosts spending as it shrugs off tariff impact](7f820200-1e50-4eee-af6f-111ba59589c5.md) · *technology*
+- [US urges India and Pakistan to de-escalate tensions](3a872cd2-466e-4fc3-a312-87609c22724f.md) · *ft*
+- [FirstFT: US and Ukraine sign natural resources deal after weeks of fraught talks](c5d547f1-7bba-4c11-9b82-ac36ef9b9f96.md) · *ft*
+- [Spain’s antitrust watchdog approves BBVA’s €11bn hostile bid for Sabadell](d4cfbb78-ddfd-4f8e-a50e-06f565a39b7f.md) · *ft*
+- [FT Crossword: Number 18,041](592c3887-de15-4f4a-a3e0-8e53f5ff11fa.md) · *ft*

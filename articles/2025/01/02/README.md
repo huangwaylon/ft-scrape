@@ -1,8 +1,9 @@
 # 2025-01-02
 
-86 articles · [January 2025](../README.md)
+87 articles · [January 2025](../README.md)
 
 - [Letter: Plain language plea](0f4146ac-79ef-49aa-ac41-734557ab3eb9.md) · *ft*
+- [FT Crossword: Number 17,938](05ca450a-878f-46ef-b68b-26ccee9d8627.md) · *ft*
 - [Letter: What Musk is up to is more than election interference](5182e028-14ad-412a-babd-7e151b0e66fe.md) · *ft*
 - [Letter: Collapse of London flat building ‘virtually assured’](3046be38-110e-4edb-8e79-5600ab8cdf05.md) · *ft*
 - [Letter: Case for the prosecution. What about the defence?](e04082e0-a02d-4f3a-83df-b942e82f4718.md) · *ft*

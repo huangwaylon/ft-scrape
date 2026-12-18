@@ -1,6 +1,6 @@
 # 2024-12-09
 
-182 articles · [December 2024](../README.md)
+183 articles · [December 2024](../README.md)
 
 - [FT Crossword: Number 17,915](e4c2fb59-1ab2-4f3c-86a2-bcfe84582464.md) · *ft*
 - [Demand for staff sinks to four-year low in UK, survey shows](0f43441d-3f39-4a17-9ace-6b494ab1c80e.md) · *ft*
@@ -85,6 +85,7 @@
 - [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](f4d152ec-a6d8-45ee-b7fa-c7c8e09c7148.md) · *ft*
 - [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](f8caecb1-1d1d-4254-99ea-31dfff1fab41.md) · *ft*
 - [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](fcebe84c-51d7-49af-bebe-dc58d5cc94ee.md) · *ft*
+- [Civil service reform must tackle pay and promotion](31a74851-daa2-4873-9a88-97377f06f30c.md) · *ft*
 - [Ex-HSBC banker Nuno Matos takes top job at ANZ](07a45329-c8b5-4cf3-b2c6-0a1dab2b3649.md) · *ft*
 - [Even slower for even longer](0ae75183-a85f-471c-bdcd-27a6f09976f6.md) · *alphaville*
 - [How Russia-backed influencers meddled in Romania’s vote](4b00e7ec-2c79-4313-b012-4f09f436f3ed.md) · *technology*

@@ -1,12 +1,16 @@
 # 2025-02-09
 
-43 articles · [February 2025](../README.md)
+48 articles · [February 2025](../README.md)
 
 - [Sunday Number 79: US Puzzle](42b242e8-c87b-4385-a830-2c2ed8a9cb54.md) · *ft*
+- [Do interns get the credit they deserve?](999385f8-a719-4a56-99b8-d259c48063cd.md) · *technology*
+- [US endowments join crypto rush by building bitcoin portfolios](cb9511a5-5df7-4ba7-974a-2f00d9d2128c.md) · *markets*
 - [Austrian prosecutors accuse René Benko of embezzling tens of millions](e4e00c9b-4a64-4f3d-a55e-1b8979f817ba.md) · *ft*
 - [This season, let your silhouette speak for you](d5d2e994-28a0-4a59-9924-6194e745e04a.md) · *ft*
 - [Reeves urged to resist City pressure to curb UK tax breaks for cash Isas](1dd9cf0b-f3dd-4df6-a5f1-a844f2ffa3b3.md) · *ft*
+- [The best Grenfell memorial would be ensuring it never happens again](094b5f37-7e67-459a-aeeb-87269331fc76.md) · *ft*
 - [Post Office tussles with UK government over ‘drip feed’ funding](e756be82-41c9-4518-bb70-83fc88d486ba.md) · *ft*
+- [I Walk on Guilded Splinters — Dr John’s track sounded like nothing else](78fb6d8f-d8bd-4dd1-84d5-14b7f88b680b.md) · *ft*
 - [ITV investors back a potential deal involving UK broadcaster’s studio arm](d13184db-9fd5-43d0-8883-1bbe8c7305ed.md) · *technology*
 - [UK property yields little cheer for landlords](5062594a-9f9f-462e-a1e4-d1fe448a7ae4.md) · *lex*
 - [US and China teeter on edge of trade war as tariff deadline looms](23ed9a9d-5902-4eac-b9af-ebc88dab9563.md) · *ft*
@@ -33,6 +37,7 @@
 - [Donald Trump vows to cut billions of dollars from US defence spending](5800607b-f1fd-48a6-b90c-c79b25552e75.md) · *ft*
 - [China’s US tariffs become a reality](207ededc-2e7f-42aa-9ca6-327be560632e.md) · *ft*
 - [Business school professors’ picks](420846e5-a000-4e3c-9e74-90b93274b7ec.md) · *ft*
+- [Politics class: Elections watchdog warns UK rules are ‘out of date’ and ‘inconsistent’](c9e9bb0e-e0e0-4821-aed1-07c91c9ef5c9.md) · *ft*
 - [Economics class: UK plans possible retaliation if Trump puts tariffs on British goods](d13e3268-4249-4f4c-8a13-4d14a9c40e61.md) · *ft*
 - [China imposes retaliatory tariffs on $14bn worth of US goods](5260a94a-df1e-4c4c-8fa9-afc80506b360.md) · *ft*
 - [Donald Trump to impose 25% tariffs on steel and aluminium imports](54810a2c-1db7-488b-ab38-7d00c2dcf016.md) · *markets*

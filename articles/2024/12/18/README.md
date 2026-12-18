@@ -1,6 +1,6 @@
 # 2024-12-18
 
-140 articles · [December 2024](../README.md)
+141 articles · [December 2024](../README.md)
 
 - [Brexit hit to UK trade less than predicted, says study](2a5e02bf-0f06-4fd8-abd7-742257c0acde.md) · *ft*
 - [Letter: Why should public sector enjoy unfunded pensions?](3ba90b54-3c13-4236-b1b5-199bf9f2d188.md) · *ft*
@@ -52,6 +52,7 @@
 - [UK inflation rise in November supports Bank of England’s gradual rate cuts](8f3532cc-e279-4a08-836c-ce5eb6bf3444.md) · *ft*
 - [Never ever make predictions](3e928a47-a6f0-4e0a-9bb4-3e7dbc749ece.md) · *alphaville*
 - [What I got wrong in 2024](809cc569-e68a-42a2-b4ee-a57f25b60da3.md) · *ft*
+- [Zizzi and Ask Italian owner says growth will come from its cheaper brands](a7692db7-6476-4b01-a1e5-3e4a82e41714.md) · *ft*
 - [Far-right Israeli minister attacks Gaza ceasefire proposal as ‘surrender deal’](db4598b7-5220-4b8b-b765-5021d33d89e2.md) · *ft*
 - [Starmer deal over Chagos Islands in turmoil after Mauritius reopens talks](3d5b0bb8-063a-4dd5-bde2-b6443d8bbe74.md) · *ft*
 - [Land Securities’ latest shopping centre bet is not an obvious bargain](90daa221-aabf-4a73-bd3f-dfd444a648bb.md) · *lex*

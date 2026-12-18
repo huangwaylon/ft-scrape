@@ -1,6 +1,6 @@
 # 2025-01-21
 
-138 articles · [January 2025](../README.md)
+141 articles · [January 2025](../README.md)
 
 - [Letter: Too much Musk meddling](b41cbad0-baac-4c36-be2c-32bf1f30db4e.md) · *ft*
 - [Donald and Melania Trump market their own memecoins shortly before inauguration](51505152-9f0b-4bf6-83dd-8dc49bb2f47b.md) · *ft*
@@ -41,6 +41,7 @@
 - [Bridgewater founder Ray Dalio warns of UK ‘debt death spiral’](deabeaac-db7c-46fe-a037-a75698a7e982.md) · *markets*
 - [Anatomy of a jobs promise](2f25065d-3eeb-49f6-a5eb-8d22ed4697a5.md) · *technology*
 - [Legal AI is reaching deep into the workplace](bdc2250f-fbd9-4c4a-98cf-42e389e5b6c0.md) · *technology*
+- [Saudi wealth fund ramps up efforts to tap ETF investors](371777d0-1426-48ea-986f-a919f16af726.md) · *markets*
 - [The inauguration, brought to you by Tesla and Amazon Prime](f8a7b2ec-9f37-4451-aba8-fcf12ffd4b6d.md) · *technology*
 - [Transcript: Apple is accused of profiting from ‘blood minerals’](ee07a4d3-a44d-4f66-b181-b8417b7ef11e.md) · *ft*
 - [Panama begins audit of Hong Kong company in nod to Donald Trump](da60bd73-db10-49eb-81fd-270308dbe9c0.md) · *ft*
@@ -94,6 +95,7 @@
 - [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](abc8f42a-9580-46e9-95a6-13e00315f035.md) · *ft*
 - [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](af266c88-3eb8-4152-8ca3-a5fc472e6c33.md) · *ft*
 - [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](b8eaa0be-e06a-42c2-8206-03e3a31f9d38.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](c5a90b34-28ae-469b-a762-cd00644bf669.md) · *ft*
 - [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](c8f5d077-3462-4ddf-bb8a-acefc90ac6de.md) · *ft*
 - [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](d91e7ece-214c-4358-8712-1d27aa70ae55.md) · *ft*
 - [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](dd6d7313-640e-48a4-8a29-7e6b19b19dbe.md) · *ft*
@@ -119,6 +121,7 @@
 - [Goldman Sachs taps new generation to lead key Wall Street units](d78e6750-fa9f-4c3f-a862-01811c1a08b2.md) · *ft*
 - [The field is now wide open to Trump](a805d20e-1c82-4bd6-b4ea-58049774aa0f.md) · *ft*
 - [Prince Harry in settlement talks with Rupert Murdoch’s News Group Newspapers](7ecb8e6c-bd1c-4184-8e7b-e6bfd468f9c9.md) · *ft*
+- [UK to launch digital driving licences to boost growth](89934e0b-486d-4fa7-943b-4218916f30e0.md) · *technology*
 - [Dovish risks growing for the ECB](9f130b10-3e72-4f2f-80a4-dc8abd152c93.md) · *ft*
 - [Israeli military chief resigns](02805084-7ec2-46fb-9ebd-a0c318b43b84.md) · *ft*
 - [Trump’s second coming and the world](86c5adf3-0178-423b-9d00-2af9aaec14a8.md) · *martin-wolf*

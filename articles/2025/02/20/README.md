@@ -1,18 +1,25 @@
 # 2025-02-20
 
-70 articles · [February 2025](../README.md)
+98 articles · [February 2025](../README.md)
 
+- [Letter: Cost of engin­eer­ing degree puts uni­versit­ies in a bind](c6e46945-a72f-497d-8243-63300495b20c.md) · *ft*
 - [FT Crossword: Number 17,980](176f349c-2127-4c3e-8587-0ec768be8134.md) · *ft*
 - [Letter: A way to mitigate those runaway junk food prices](f3917f98-22d1-482e-a6a7-c02aed624717.md) · *ft*
 - [UK energy network owners made billions in excess returns, says watchdog](68f8f011-d615-41fb-8ad8-65aa9b49b9ef.md) · *ft*
 - [Letter: Biden’s oligarchs warning had echo of earlier times](9b807e7d-f469-4ed5-add6-f99ffb9c712e.md) · *ft*
 - [Letter: The best companies don’t need attendance policies](222448eb-ce1b-4686-9640-4d3cb8351518.md) · *ft*
+- [US congressional committee warns on new Chinese embassy in London](70151e6c-bd34-4830-a558-bb7de2f296e6.md) · *ft*
 - [Hong Kong’s low-tax appeal threatened by property slowdown](fdd5d865-08e6-4d65-b670-a816d8b97173.md) · *ft*
 - [Struggling Chinese builder Vanke turns to state managers to ‘stop the decline’](f9d35d4d-a4cc-42cf-a5c6-a51977c28ca3.md) · *ft*
 - [Australia to pump $1.5bn into Gupta steelworks after taking control](4cfcfd1c-f789-43d8-95e7-180d86cc6975.md) · *ft*
+- [Manufacturing on the ballot in Germany](a2a3a99a-7406-4210-8c71-24e436aed2aa.md) · *ft*
+- [Chinese components in ‘smart’ devices pose sabotage threat to UK, MP warns](518e6b5d-068a-4375-a625-87d8c5b422a1.md) · *technology*
+- [Age discrimination payouts are getting bigger](f3ef9453-8247-4d20-9a64-c86b8bccc369.md) · *ft*
 - [CEOs’ forced smiles show the limits of AI-driven investing](1d9db48f-d6c7-44dc-9cd6-7d8c752f695c.md) · *lex*
+- [British Business Bank told to refocus lending on government’s priority sectors](1c118efb-8ea4-49fc-86a5-9be18ce8df46.md) · *ft*
 - [Say it with cauliflowers . . .](4590da31-d60d-4f93-bd56-9ba8d2676cb8.md) · *ft*
 - [Clerics’ rule change threatens to throw Islamic debt market into turmoil](b7f86e28-bada-4e24-ad12-057c6be6c9a4.md) · *markets*
+- [Stand-off between airlines and oil groups threatens net zero flying](7c91dce9-f1d3-4edc-9161-00e7962ca19b.md) · *markets*
 - [Andrea Orcel says Ukraine breakthrough could unlock sale of UniCredit’s Russia unit](15e9e87e-e290-40f1-8539-5f5b06da905b.md) · *ft*
 - [Innovations expected to turbo-charge crypto ETF industry](0e039fbc-a19d-4c51-9c4d-f3df956f6447.md) · *markets*
 - [The Banksy market peaked — but there’s a reason his prices are still riding high](0ad0cdfa-652a-426c-b877-f09460e9bcf0.md) · *ft*
@@ -21,10 +28,14 @@
 - [Halfdan Ullmann Tøndel on film, family and stepping out of his grandfather’s shadow](21b5303b-c51f-4cb9-a797-1e941d17abb4.md) · *ft*
 - [An action plan for the ECB](86b00510-b19a-47aa-83c4-39e86017e415.md) · *markets*
 - [Defence is the greatest public benefit of all](e0bd86f9-fd4a-4802-8199-44daaa97d13a.md) · *ft*
+- [Accel’s Harry Nelis: ‘Many entrepreneurs realise Europe is a great place to start a business’](3a578807-c7f0-4e06-82db-35232d401a1e.md) · *technology*
 - [Your Life Is Manufactured — the genius and perils of supply chains](a804d09a-d966-4161-ae04-578c0b144e93.md) · *ft*
 - [Transcript: Manufacturing on the ballot in Germany](17dc99f8-b3a6-4ce5-8d4a-7359d25e170a.md) · *ft*
 - [Russia’s executions of Ukrainian prisoners point to systematic policy](d73113b4-f58a-442e-ae10-a74973ebc49f.md) · *ft*
 - [Politico’s owner praises JD Vance for his ‘inspiring message’ in Munich](cb1cc264-84b9-40da-a484-ff897cd386e4.md) · *ft*
+- [Barbarians at the pipes](4495fe9c-354c-45b2-9870-1f6843dfe4f4.md) · *markets*
+- [Do not let Great British Railways crush competition](77ba9836-37ea-49c9-b79f-ea5746a5bde0.md) · *ft*
+- [Transcript: Transatlantic alliance in danger](9247323a-a538-453d-90df-f587c955cf58.md) · *ft*
 - [Markets decline on US interest rate concerns](02da1551-1862-450b-9548-d7d53b5f130a.md) · *equities*
 - [Can the EU sanctions regime hold up without the US?](9418ac49-9ad8-4274-8bd7-0ed7dc9c1ba6.md) · *ft*
 - [The Chinese market’s second wind](3fc1911d-330f-49e1-ba50-14317156699c.md) · *unhedged*
@@ -33,31 +44,46 @@
 - [Mercedes-Benz warns 2025 profits will be ‘significantly’ lower](4d9b4ef8-f709-450a-9b81-8b1cbc9bff8a.md) · *ft*
 - [Lloyds sets aside another £700mn after car finance probe](6cc01fb6-06b3-445e-8189-194c5b3d4446.md) · *ft*
 - [ASE expands in Malaysia and Huawei rolls out a $3,000 phone](00db5792-2843-467b-8072-e6674ca64ea1.md) · *technology*
+- [Anglo American writes down De Beers value by $2.9bn](a9450d69-ed33-4077-9c62-b6adabbbe62d.md) · *ft*
+- [Israel accuses Hamas of violating ceasefire by substituting hostage’s body](0b89196b-6341-4f6e-a9c5-b6a53ab9d83e.md) · *ft*
 - [In Europe’s crisis Starmer and Badenoch should learn from Sunak](152f2e7d-30c9-4b34-9c08-0a44114b5c9d.md) · *ft*
 - [DeepSeek will not hit demand for data centres, says kit supplier](ce2eacb6-553c-496b-9866-f122c2b342b4.md) · *technology*
 - [Nigel Farage relinquishes ownership of Reform UK](527b7c74-3989-4723-85d1-81ac691b706a.md) · *ft*
+- [European Central Bank’s annual loss hits record €7.9bn](4b920122-e342-472b-ba89-3a2ef9ee0325.md) · *ft*
 - [Astral Cafe: London cabbies’ best kept secret](962e5d12-9f8c-4fc6-93a2-cd058cf47a3b.md) · *ft*
 - [Goodbye to the good guy](a3b6e6c1-831f-45bc-8565-81193ce07f5a.md) · *ft*
 - [Myths of Europe’s overregulation](1d059c5a-56ab-4dc2-a022-03c63708322e.md) · *ft*
 - [European stocks outpace Wall Street since Donald Trump took office](3436a0b9-fbb0-44be-af15-681318415a5d.md) · *equities*
 - [‘It smells of blood and barrel bombs’: Syrians start trying to rebuild](2686ce33-1785-4e02-80c9-ac0a5deafddc.md) · *ft*
 - [Britain should beware the cult of deregulation](679cd2e9-4603-4895-81eb-afa142cdbee1.md) · *ft*
+- [Centrica in talks with UK government over backing for Rough gas storage site](e2f6a7ee-2f52-41db-abbf-3b92161af004.md) · *markets*
 - [Hot property: five Manhattan apartments for $5mn or less](27d1da1a-6a5b-4e71-a62d-4dd38f8792f2.md) · *ft*
+- [How the US can win the AI race without driving up energy costs](08649356-c064-4703-8897-ef55bba10357.md) · *markets*
 - [I’m Still Here film review — Oscar-nominated portrait of Brazil has darkly good timing](fb162c08-fe6e-4e4c-b607-63727a9d5c03.md) · *ft*
 - [Alternative data: Superforecasters continue to beat the market](b214eb6d-4827-40b6-a096-8cc9de1acb7c.md) · *ft*
 - [Walmart points to ‘uncertain time’ with warning of weaker sales growth](808ebc53-b25a-49c5-9bea-adb19707f2a0.md) · *ft*
 - [Much Ado About Nothing review — Hayley Atwell and Tom Hiddleston are glorious](9f767a15-8d37-4bc3-bbf3-9417d8e9ad45.md) · *ft*
 - [Alibaba shares jump 14% after pledge to invest ‘aggressively’ in AI](c5d1522a-5ed2-47ff-9f33-34c7823f271a.md) · *technology*
 - [Russia asked US for Nato withdrawal from eastern Europe, says Romania](ac1dcb02-4c5f-4a36-935a-f7ef0a934c7b.md) · *ft*
+- [The Maga-fied right is missing Britain’s real crisis](344ed2ff-19ce-40c5-86df-7530f8766ea7.md) · *ft*
 - [US objects to phrase ‘Russian aggression’ in G7 statement on Ukraine](73809e7a-a772-403a-8755-41a329d6a45d.md) · *ft*
+- [Ukrainians rigged Russian drone pilot goggles with explosives, officials say](f30a9f94-5360-40e1-b131-bf07cec66b04.md) · *technology*
 - [Renault will not rule out Russia return, CEO says](7f3d6ab0-e6f2-4af1-95fb-dc3206ed931b.md) · *ft*
+- [What might an optimistic investor buy in the UK?](7521c5d2-9579-4e7f-96d1-f297200085bc.md) · *ft*
+- [Donald Trump rushes to meet Vladimir Putin’s demands on Ukraine](ac58c5aa-fe0d-499a-bcbc-4b1d020019e3.md) · *ft*
+- [The South — family tensions in rural Malaysia](2b5dd520-a400-4b25-b943-43b628feb5c3.md) · *ft*
 - [Pandemic homeworking gave cover for insider-trading scheme, court told](bdda414f-2acc-4794-9a62-a390e777c472.md) · *markets*
+- [Patience pays off in quantum computing](63cf560a-69f3-42c2-82c3-7e8d97282716.md) · *technology*
 - [What is fiduciary duty anyway?](e3326b79-528e-4c73-8256-f2e4ebb89174.md) · *alphaville*
+- [Amazon MGM to take over creative direction of James Bond franchise](710d106b-fa32-45e6-b893-39aef4ff1594.md) · *ft*
+- [Baltic self-sufficiency is a warning for Washington](d72e37c7-8597-4807-879c-dca1074924cb.md) · *ft*
 - [Figures in Extinction review — life, the universe and everything](bd37f6aa-bb37-4aeb-a13b-cb385b28e0c8.md) · *ft*
 - [FT quiz: the week in news](0d4e4c45-7922-4676-98c8-cafe16bab35b.md) · *ft*
 - [The Monkey film review — a murderous toy goes on the rampage in Stephen King adaptation](4237ee49-b8d6-4355-b59d-709fadf77416.md) · *ft*
 - [I Am Martin Parr review — a jolly film about an inscrutable subject](bcb3cf7d-f6c9-4744-bd86-29ff1266596c.md) · *ft*
 - [September Says — Ariane Labed’s directing debut is an unsettling portrait of sibling trauma](be37575c-530c-4c1a-b88c-ca34418fd127.md) · *ft*
+- [Eugene Onegin, La Scala review — a thrilling staging for fractured times](4817c3c5-5152-460e-b422-1d940e4055ae.md) · *ft*
+- [The NHS has a junior doctor problem](e4b364c3-6a20-42ee-a9a5-ab9eea441c87.md) · *ft*
 - [Wood Group finds bad M&A also comes in small packages](7eb65877-619c-4568-8766-056f8454b759.md) · *lex*
 - [EU claims ‘positive momentum’ in trade talks with US](42288a4a-c70b-40e1-85f7-fb3ad8a0b531.md) · *ft*
 - [Germany’s chance for a revival](2c629a9f-8f29-45df-a009-917c9ecec798.md) · *ft-view*
@@ -69,6 +95,8 @@
 - [Is the IPO market broken?](166f733b-6fa1-4c37-9896-bdcc37dc0b00.md) · *markets*
 - [CDC vaccine panel delayed after Robert F Kennedy assumes top US health job](44f65471-f01b-43d3-af22-d00a23db1fa8.md) · *ft*
 - [UK scopes plan to grant banks access to welfare claimants’ accounts](d9435e43-d09c-4de9-a372-689091dfc7ef.md) · *ft*
+- [FirstFT: Ceasefire under threat after Hamas accused of violation](bce18acc-70f7-4899-b47e-703ea8a18b41.md) · *ft*
+- [Meta slashes staff stock awards as group embarks on AI spending drive](67a4c030-a7f6-47af-bab0-a998f0a09506.md) · *technology*
 - [Transcript: Is the IPO market broken?](189fc48a-5861-47b4-afa4-f6270aa5a26f.md) · *ft*
 - [Trump labels Volodymyr Zelenskyy ‘a dictator’](a7c4b753-08ff-466d-babf-42d25dd1e26d.md) · *ft*
 - [Israel blames Palestinian militants for Tel Aviv bus bombs](fd06f58b-7257-4712-9f1a-934f566f4ba4.md) · *ft*

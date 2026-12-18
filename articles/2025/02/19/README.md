@@ -1,6 +1,6 @@
 # 2025-02-19
 
-68 articles · [February 2025](../README.md)
+87 articles · [February 2025](../README.md)
 
 - [FT Crossword: Number 17,979](c27d916a-06a5-45ba-a838-515d7c9d9265.md) · *ft*
 - [The emerging winners in Asia amid the trade wars](d93310b5-91eb-4d76-8450-c82627261338.md) · *ft*
@@ -8,37 +8,49 @@
 - [Brazil charges former president Jair Bolsonaro over alleged coup plot](17e35e21-7383-49dd-9d13-a702cbc0ad7b.md) · *ft*
 - [Australia seizes Gupta steelworks over ‘irredeemable’ financial problems](556dfff3-4434-4939-8a7c-2236d6216c57.md) · *ft*
 - [The story behind DeepSeek’s breakthrough](837a9ac7-be8b-476f-bf66-f03443caef11.md) · *ft*
+- [The copycat brands that are replacing Ozempic in Russia](d939392a-173f-4976-9a6b-660a3425d3b2.md) · *ft*
 - [Innovation and the cult of the firestarter](0979fe9f-50ff-45b4-8acb-9e35b873654f.md) · *ft*
 - [BP investors call for vote on any rowback on climate goals](64109565-db98-4e33-b935-21d8cf574f27.md) · *markets*
+- [Science suggests we should stop using ‘bird brain’ as a barb](61950379-f7d0-45c9-9903-9e38903b8a42.md) · *ft*
 - [Sharjah Biennial shines a light on the global south](3f2475bb-5fce-45ad-8c84-b79ef415c362.md) · *ft*
+- [Keir Starmer prepares to seek approval from Donald Trump for Chagos Islands deal](43d5860d-6ff4-489a-998c-b05c34ee4e71.md) · *ft*
 - [Sam Fender: People Watching album review — stadium-ready anthems](ad2a6977-f6d9-484a-bc06-d62eb16b5c16.md) · *ft*
 - [Top sustainable fuel producer to cut spending and jobs after disastrous year](69311f82-99aa-40dc-8935-50bbf0044eea.md) · *ft*
+- [Donald Trump’s late-night posts send currency traders to Asian markets](f24122a5-7cac-4fff-a057-5cdceadee947.md) · *markets*
 - [Great rail journeys: Amtrak’s new 47-hour Chicago-Miami sleeper](88a3ffd4-d5cd-4aee-aaa0-4efab27056a0.md) · *ft*
 - [Senior Republicans seeking to tear up IRA enjoy $130bn investment spree](e627f043-9c95-4a7b-8a65-8d55630ec864.md) · *ft*
 - [Tom Burke is taking the lead](c21e7623-e7e2-440c-b57a-5613f904d085.md) · *ft*
 - [Can I sell my ailing father’s Spanish home?](cabac91a-3ab0-4bd4-9855-2f677f7d0f02.md) · *ft*
+- [UK medical students flock to Bulgaria amid scarcity of college places back home](cbd2205f-de65-4eed-aa67-68bfba55bd22.md) · *ft*
 - [KKR stumbles in Italy](103f0065-9d4d-4d59-a63e-1103a90b6e52.md) · *markets*
 - [The water industry’s big problem? Toxic levels of complexity](ecbe252a-fdf8-4782-b7e4-4d8cd34fdfde.md) · *lex*
 - [German trains are less punctual than Britain’s ‘broken’ railways](d3b6e6b5-eddb-4230-b866-932d284cef9c.md) · *ft*
 - [How Europe can defend itself without US help](beb38eb8-408c-4cdb-8086-77545d52099f.md) · *ft*
 - [Transcript: Why Trump wants Ukraine’s minerals](39849674-b97b-4183-a6c4-01acb8dcf755.md) · *ft*
 - [Maria Callas and Paris: a love story](8e35f2ce-9331-4026-968c-246daf6b79ec.md) · *ft*
+- [Nation at a crossroads: a reading guide to the 2025 German election](5adb0ab9-6908-4fae-97b1-11bf4f0e5c78.md) · *ft*
 - [Downside risks for the Fed in charts](d280647a-0d13-4663-a3d6-31eee16eba93.md) · *ft*
+- [Why Belgium is open to putting boots on the ground in Ukraine](f4bde773-0c34-49d9-bc94-48b19bd36b53.md) · *ft*
 - [How to fix Europe’s securitisation market](f01d18c6-16dd-41be-9b89-4465f01a47d6.md) · *alphaville*
 - [The trouble with IPOs](8c10966e-f7cb-4793-a7e5-7e8ff59a8909.md) · *unhedged*
 - [UK inflation rises to 10-month high of 3% in January](e492e8d8-031f-4e93-bce9-667a2af521bd.md) · *ft*
+- [Chinese warships sail within 150 nautical miles of Sydney](fda734fc-6023-4ad9-b3ae-33234ee40505.md) · *ft*
 - [Glencore reviews London listing as miners sour on UK market](f4fe59c4-0c05-4adb-af28-6ff3dbfe628a.md) · *equities*
 - [Win or Lose TV review — Pixar hits a home run with whimsical softball series](6dd73d54-53a4-4c15-afeb-874c16c54235.md) · *ft*
 - [EU agrees new Russia sanctions in the face of US push to end Ukraine war](8735a325-2071-410a-9372-3362008965da.md) · *markets*
+- [UK CPI jumps to 3%](ea6f5c15-01fc-48e5-b950-e7f41e483f4e.md) · *ft*
 - [China’s holdings of US Treasuries fall to lowest level since 2009](73aef243-0518-42b5-b732-2e64ace3994c.md) · *markets*
 - [FTAV’s further reading](44660571-ec2e-40ac-8c93-e49d5ebda759.md) · *alphaville*
 - [Environment far outweighs genetics in predicting longevity, study finds](5b5ed942-ff10-4fb9-adf7-f8f1e7d9a478.md) · *ft*
 - [UK to cut securities settlement time in 2027](867e8304-2652-42d2-8243-6acdb9307576.md) · *equities*
 - [Russia Starts Here — ordinary lives on the edge of Putin’s empire](c11a117d-590b-4469-9e0b-9d48a4ccd561.md) · *ft*
+- [Europe’s dependence on US tech is a critical weakness](30d6f79f-d1ee-49dc-bff5-719f18c1a9e5.md) · *technology*
 - [Nuclear reactor groups raise $1.5bn amid race to power AI boom](2d84198e-7eeb-4154-bbf2-9a469b0cc700.md) · *ft*
 - [ECB’s Schnabel calls for debate on ‘halt’ to rate cuts](5b6c9dda-cf93-4994-8f04-13c70b54d52f.md) · *ft*
 - [What are the UK’s options for funding a bigger military budget?](664b284e-08c8-4201-bd42-7e961e24d210.md) · *ft*
+- [Honey & Co: three perfect pasta recipes, and not one from Italy](6816499f-fb82-42e0-b3d8-fa231b535dd3.md) · *ft*
 - [Prada Marfa is 20. It’s never gone out of fashion](23cd59a0-7f96-4379-81e2-a1ce210eb31b.md) · *ft*
+- [Transcript of FT interview with Isabel Schnabel](de73d44e-e65d-42a5-b22a-ea54ec49f7c7.md) · *ft*
 - [Bridge: before playing to first trick, assess situation, and form some kind of plan](b2f36e5d-6674-4fb8-adad-967657988521.md) · *ft*
 - [British country attire is in fashion — but does it beat the real thing?](baa9f97b-9ccd-4dbd-a753-d7f2128ed3ec.md) · *ft*
 - [Show Don’t Tell — more brilliant short stories from Curtis Sittenfeld](3981626c-2bca-4f2e-9130-c6a0ada350b3.md) · *ft*
@@ -47,8 +59,11 @@
 - [London registers zero house price growth for 2024](25be65d3-df52-4bf4-9749-b98b05672530.md) · *ft*
 - [Marbella 2.0: beyond the bling?](d995c73b-58a7-4ff6-b34f-d94e707dbd4f.md) · *ft*
 - [EU considers tapping €93bn in unspent Covid recovery funds for defence](f28bede4-0794-44c1-a216-9deccac44460.md) · *ft*
+- [Who will now stabilise the world economy?](fa493a30-f0d7-4ce2-8d7f-84c2c4d41463.md) · *ft*
 - [EU cracks down on fast fashion and food waste](044a6437-6534-457b-a3bf-7022b7770cf7.md) · *ft*
 - [The quiet queen of American finance](f28dad59-3dd8-43a7-924a-30f9968363bd.md) · *alphaville*
+- [Google builds AI ‘co-scientist’ tool to speed up research](6e53cc55-9031-4ba4-9e7c-e5e9c02b3203.md) · *technology*
+- [Donald Trump calls Volodymyr Zelenskyy a ‘dictator’ as US rift with Ukraine deepens](dc981cd9-857d-4af0-a9f1-a01ce6242471.md) · *ft*
 - [Melrose founders’ Rosebank in talks to buy US engineering group for $2bn](badc4daf-1766-4d49-9875-b3722c660ceb.md) · *markets*
 - [South Africa’s budget postponed for first time after cabinet rift](2bee1229-cf0b-4557-8fe4-614b342e3593.md) · *ft*
 - [Luke Thallon is an exceptional Hamlet in the RSC’s scintillating staging — review](641c689a-419f-45b8-a802-57742d910bf3.md) · *ft*
@@ -56,6 +71,7 @@
 - [Britain’s productivity puzzle is turning into a crisis](24b73c01-2a5a-4eb8-acc4-e2e53bda33e9.md) · *ft*
 - [Microsoft claims quantum breakthrough after 20-year pursuit of elusive particle](a60f44f5-81ca-4e66-8193-64c956b09820.md) · *technology*
 - [It is bulldozers at dawn in the acquisitive world of equipment rental](c40ea755-7623-408f-a840-f367c0eb62de.md) · *lex*
+- [Ichiko Aoba: Luminescent Creatures album review — spectral music for a sci-fi future](ffc872d5-6eea-42c2-a1b0-2d822300e404.md) · *ft*
 - [Les Siècles bring lightness and sparkle to Stravinsky’s Le Rossignol — album review](cac6012d-6f4a-4cbc-855d-32bb9d1570b6.md) · *ft*
 - [GM battery guru says carmaker can cut Tesla’s market share without government aid](ced78ce6-238f-493b-b042-20b4415aae42.md) · *ft*
 - [The many faces of Mike Marino](79d19fc3-9608-421a-ba6e-e3ab67e3b881.md) · *ft*
@@ -64,9 +80,12 @@
 - [No one likes a robo-gatecrasher in the meeting](105e3d5c-03a4-4e9a-9987-68de27118613.md) · *ft*
 - [Miners’ hunt for new listing venues is as old as the hills](28c256b9-7e81-4296-9047-58207a9f1bd9.md) · *lex*
 - [Who will build Britain?](28858916-ff4f-4cce-b49d-b6ea109f1548.md) · *ft-view*
+- [Rural England considers redrawing the map](ad98ee2c-78cc-4e58-b11a-09d2f86e12e9.md) · *ft*
+- [Trump administration moves to halt New York congestion scheme](cd79948f-2ec3-4d30-9733-032cef4d16b3.md) · *ft*
 - [France and UK plan air power-backed ‘reassurance force’ in postwar Ukraine](6dc1a080-babf-445a-9409-f18a835eabdc.md) · *ft*
 - [Keir Starmer expresses support for Zelenskyy after Donald Trump criticism](f578bd42-5eb0-400f-83fa-0ffd6bb8ca7a.md) · *ft*
 - [Federal Reserve officials seek ‘further progress’ on inflation before cutting rates](a6124e21-636f-4cd0-b089-ae4f084e19b2.md) · *ft*
 - [Donald Trump designates Mexican drug cartels as terrorist groups](ecf6cb9c-36d8-4ad4-9778-b13ef7a20a11.md) · *ft*
 - [January’s FOMC minutes confirm holding pattern stance on rates](6136bdf0-18b7-4533-884d-a6d69921cefe.md) · *ft*
+- [Rio Tinto urges shareholders to reject proposal to drop London listing](30b5af78-e8dc-412c-be04-556eb4b497ef.md) · *markets*
 - [FirstFT: Trump pushes for more control of independent regulators](6e2271f2-eccf-4546-9fc6-dfda4d7bab86.md) · *ft*

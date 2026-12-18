@@ -1,8 +1,9 @@
 # 2025-02-01
 
-45 articles · [February 2025](../README.md)
+52 articles · [February 2025](../README.md)
 
 - [FT Crossword: Number 17,964](b0bd1eef-f0b8-4243-8744-31e5231cc212.md) · *ft*
+- [FT Crossword: Polymath number 1,320](1f34f8d1-84ed-439c-b5a1-5355d426831f.md) · *ft*
 - [UK pensions tax changes to bring in ‘more than £40bn’ before 2045](6608ece0-7522-4f36-b1f0-d1ff66c269c3.md) · *ft*
 - [DeepSeek will not derail Wall Street’s tech rally, say fund managers](265ac5a6-531f-4647-be62-8b9c3d74ca54.md) · *equities*
 - [Swamp Notes: Trump redefines America’s global role](e8562c5c-2035-433e-9be6-d54da124df1d.md) · *ft*
@@ -24,12 +25,16 @@
 - [Trump wants to make architecture beautiful again — there’s just one problem](880e26c9-5bc3-4601-9240-2be4e86e5562.md) · *ft*
 - [First, there was Malbec — but Argentine wine has so much more to offer](49e45e2a-ac03-460d-9feb-e9c8188e88ca.md) · *ft*
 - [Confessions of the world’s most elite sober coach](edeb157b-f543-4af4-8532-4bd30f249dac.md) · *ft*
+- [Retirees can struggle to shift the ‘saver mindset’](48e4d229-4ee5-4aac-9bb1-70d700f11e66.md) · *ft*
 - [In search of life’s compass](c6c9baa2-c8eb-42ce-a536-79dc68667bbd.md) · *ft*
 - [The revenge of the Mediterranean](7613b33f-f09e-4fad-a8c1-39dd11b662a9.md) · *ft*
 - [Defined benefit pension reform ‘unlikely to be silver bullet’ say trustees](c4df1f70-dd8d-4876-aa35-5d189657be66.md) · *ft*
 - [Transcript: Swamp Notes — Trump redefines America’s global role](da789366-aef4-433b-9436-3bb442475dc8.md) · *ft*
+- [In the Albuquerque Foundation, a family estate becomes a ceramics mecca](6e5647df-2274-4dfb-a470-4c9b55750e08.md) · *ft*
+- [Have we hit peak tech bro?](cd2966ed-c458-4485-87a8-a483b79b8457.md) · *technology*
 - [Donald Trump’s China claims roil Panama as Marco Rubio visits](e4e3f8ea-f5de-4225-bfe1-fa1fae48f9c9.md) · *ft*
 - [Where ‘woke’ went wrong](5ba3c3a8-8ccb-414e-b299-41f5b0e29021.md) · *ft*
+- [How technology is reshaping human experience](0459f18d-66ef-4fdb-a47b-2165005cbab4.md) · *ft*
 - [Hamas frees three Israeli hostages in Gaza as fragile ceasefire holds](364fcc22-f92e-4b3d-ba54-ce85f4c90fb0.md) · *ft*
 - [The Ambanis sweep into English cricket](268dffa4-5345-4cd1-877e-dd9cdc2292ac.md) · *ft*
 - [Narendra Modi’s government rolls out tax cuts to stimulate slowing growth](1d76cc7f-0f84-4dbb-9c17-0ecd29eb6340.md) · *ft*
@@ -37,12 +42,14 @@
 - [Ukraine peace hopes rest on fragile foundations](9d3497eb-ca0e-4abd-b4d2-41b1732998ab.md) · *ft*
 - [UK to rely on skewed US trade figures to skirt Trump tariffs](b7c434eb-e634-44a7-9997-4781196f6638.md) · *ft*
 - [Private equity group CVC overhauls US unit after underperforming deals](edd50270-cc4d-4a6a-955c-c8c3b3bfe654.md) · *markets*
+- [Temu, Shein and Amazon to be liable in EU for ‘unsafe’ or ‘illegal’ goods](0b2b5c80-40f8-4ec9-bc91-2b4abbb88893.md) · *technology*
 - [Syria’s new Islamist president consolidates power](ab8c8732-a213-4613-aab7-c704aae94a91.md) · *ft*
 - [IB Geography class. The baby gap: why governments can’t pay their way to higher birth rates](095fa578-38ad-4b83-849a-41071dcd376d.md) · *ft*
 - [Economics class: Rice price rise pushes Japan to tap strategic reserves](b948ff09-53d4-494d-8419-cdf854443f00.md) · *ft*
 - [Economics class: The rising cost of a caffeine fix](32633b51-2889-4f43-9aaa-4e099eaf815b.md) · *ft*
 - [Economics class: Falling birth rates raise prospect of sharp decline in living standards](3bdae7d0-1712-4746-97f6-58ceb42914c8.md) · *ft*
 - [Psychology class: New UK children’s hospital seeks to combat stigma around mental illness](071a5838-93af-483b-b6f0-a9a48e184dae.md) · *ft*
+- [Politics class: Labour is facing two ways on growth](a1256982-d39a-4d17-960b-7911291e0d02.md) · *ft*
 - [US High School Economics class: Gold stockpiling in New York leads to London shortage](7a2e5d5b-ac1c-458e-9f26-5d670f1bfbe9.md) · *ft*
 - [US High School Economics class: Tech stocks slump as China’s DeepSeek stokes fears over AI spending](ef913645-3474-419f-92b4-cec5f14567c3.md) · *ft*
 - [Donald Trump hits Canada, Mexico and China with steep tariffs](b9101226-edc1-4cde-93ec-186bc95021d7.md) · *ft*

@@ -1,6 +1,43 @@
 # 2025-04-05
 
-2 articles · [April 2025](../README.md)
+39 articles · [April 2025](../README.md)
 
+- [FT Crossword: Number 18,018](cf1cd0fd-3e7e-4339-b423-d2026dfc1ddf.md) · *ft*
+- [Letter: The disappearing FTs of Richmond-upon-Thames](1344f506-f757-48fb-a2ba-3940657e7f48.md) · *ft*
+- [Letter: What we do know about the causes of British growth](3d4f192f-b2ac-4dc1-93fe-733f9f1e58f8.md) · *ft*
+- [Letter: Japan’s safety deposit box theft couldn’t happen in UK](ff3cc612-6874-45ad-97be-8ffe9d20b1fa.md) · *ft*
+- [Letter: Don’t overlook Milton’s role in the history of free expression](f440ffe8-9b72-4dbb-8b2c-61d694bb380a.md) · *ft*
+- [Swamp Notes: The costs of Trump’s tariffs](452e44d3-08c3-4e87-963c-6fe501ca1d7f.md) · *ft*
+- [Direct economics — the great Maga experiment](5d5be168-ada4-4fc2-a213-374334888514.md) · *ft*
+- [Giant fart monsters and other oddities from the Toy Fair](6f67c59a-49d5-418a-8209-13ef173d2be3.md) · *ft*
+- [Krystian Zimerman’s Brahms: Piano Quartets Nos 2 and 3 album review — lucid and clear](7e5d1d84-4e14-45dc-8dc9-17b063676e0f.md) · *ft*
+- [House & Home Country Living Special](1a716991-62fb-45b7-ab62-a6e065d13b8c.md) · *ft*
+- [When the Going Was Good by Graydon Carter — excesses, expenses and the glory days of New York’s mag men](51651288-a5b3-4141-a736-270575329ccd.md) · *ft*
+- [Markets should be wary of an SEC exodus](da8dae11-d210-4ad5-9745-f74a2851ff67.md) · *ft*
+- [Symbol of renewal, antidote to bleak news — spring is just a beginning](aaf300eb-3da3-40b8-8554-8b1e82f7b655.md) · *ft*
 - [Mortgage payment shock adds to strain on UK consumers](88e11381-b6ea-4e52-b4da-579d10f7379d.md) · *lex*
+- [Why Canada needs Vancouver Pizza](dca736f4-a052-47d5-9941-831ca50d3365.md) · *ft*
+- [Kyiv probes leak of US minerals deal with polygraph tests](9f750cdc-b50d-4232-9bd5-21ca7408639c.md) · *ft*
+- [US vacation hotspots brace for slump as angry Canadians cancel trips](54a3a339-e8fb-4aa3-af98-e25c13cf503b.md) · *ft*
+- [Why is California’s Zinfandel so under-appreciated?](55600b4d-b972-4724-8ade-99ca4b75404d.md) · *ft*
+- [Youssou N’Dour: Éclairer Le Monde album review — a shining return to form](0d5460e1-1017-4f6c-a997-63f5287ba7f0.md) · *ft*
+- [Sotheby’s offers to value cash-strapped councils’ art collections](05532d24-a928-46cd-8eff-89a60189f5ff.md) · *ft*
+- [Elif Shafak on why Turkey’s youth-led protests offer hope](8978c8b1-5bee-4398-a8fa-60403367b7d0.md) · *ft*
+- [In charts: winners and losers from Trump’s new tariffs](78c4bf13-cd45-456d-8ebe-4336e03f1a3a.md) · *ft*
+- [Are restaurant reservation apps worth it?](3d5daf14-90cd-4385-8951-d15f46fac2b7.md) · *ft*
+- [The National Gallery’s rehang is a fine achievement — proof that it is a sanctuary of beauty](9258f2f2-dc68-4941-ab98-a535a7ecbbf3.md) · *ft*
+- [How The Last of Us broke the video game adaptation curse — and why Season 2 is more fraught](f853f4a7-141d-4375-a3c3-0e3a303ed001.md) · *ft*
+- [Black Mirror star Paul Giamatti: ‘AI is creepy and scary, but it’s inevitable’](bd479cd8-2af2-479c-b509-70b06e4f9c47.md) · *ft*
 - [How investors can respond to Trump’s tariffs turmoil](334c8f15-4ba4-423e-ad62-63c0e18f7940.md) · *equities*
+- [Transcript: Swamp Notes — The costs of Trump’s tariffs](3ce04bfc-07d2-4dec-b66b-c0a206a83f12.md) · *ft*
+- [The Pennine Way, Britain’s pioneering national trail, celebrates 60 years of adventure](fd87f076-70d2-4e23-9fd1-fd3478c0eac0.md) · *ft*
+- [Laura Burlington: ‘I don’t want people to feel nervous about what fork to use’](d9bef676-3093-4b72-857c-fdd827b2460c.md) · *ft*
+- [How Gatsby foretold Trump’s America](dd6f1a32-398e-47f2-85a3-41120c952554.md) · *ft*
+- [Sport doubles down on globalisation](f31944b3-1148-4cfe-b70d-5e2db45cc759.md) · *ft*
+- [HTSI editor’s letter: the beauty and brutality of the Boat Race](4e97dec7-9a79-4719-912e-67aa51ef9a0f.md) · *ft*
+- [Marine Le Pen — to ban or not to ban?](b5f1503d-cd20-4ec4-8551-404f66bc8136.md) · *ft*
+- [Jes Staley awaits judgment in courtroom battle over ‘Uncle Jeffrey’ Epstein](f5e23b51-05ae-45e2-b300-0794d5c3b04f.md) · *markets*
+- [Tariff deals with foreign governments not a priority for Donald Trump, say US officials](b00ca913-80d2-4572-a78d-e8f123ec717f.md) · *ft*
+- [Corporate America fears wrath of Trump as it mulls tariffs response](ce9559c0-039a-4e83-98dc-a087be8051ba.md) · *markets*
+- [Tens of thousands join protests against Donald Trump and Elon Musk](4041b210-0f4a-4726-a964-6b17cfe1a6f4.md) · *ft*
+- [Sunday Number 87: World Puzzle](35430d06-6a1b-42eb-a8f1-7b5cc38e620c.md) · *ft*

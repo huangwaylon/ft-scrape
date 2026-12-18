@@ -1,6 +1,6 @@
 # 2024-12-28
 
-21 articles · [December 2024](../README.md)
+22 articles · [December 2024](../README.md)
 
 - [FT Crossword: Polymath number 1,315](2f73e062-1aeb-44fb-9f37-6d07e4b8d28f.md) · *ft*
 - [FT Crossword: Number 17,933](87ce0fa3-416a-49b5-ae01-31c206144320.md) · *ft*
@@ -20,6 +20,7 @@
 - [The age of de-extinction: should we bring back the woolly mammoth?](0e2749a6-10b4-4292-bd46-a9c0bcd4a7c9.md) · *ft*
 - [Social media, brain rot and the slow death of reading](fe9963aa-f4fd-4839-8732-5df7bc4317bb.md) · *technology*
 - [Honey & Co’s best chips and dips recipes for party season](67e80559-5c71-44ce-9b50-88bac13fa44e.md) · *ft*
+- [From Sophocles to Sarah Kane: theatre and dance to look forward to in 2025](8139bd24-2174-48c4-a952-6c3c5e36d019.md) · *ft*
 - [What to read in 2025](bc3a278b-f677-4f0c-8d38-72a24e656e04.md) · *ft*
 - [Israeli raid knocks out last hospital in northern Gaza](cf010631-a7c3-4698-8f88-4b9fe1dec06c.md) · *ft*
 - [Vladimir Putin apologises to Azerbaijan for Kazakhstan air crash](d85f3f2d-9e9d-4d92-a851-64480e56a248.md) · *ft*

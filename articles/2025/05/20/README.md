@@ -1,15 +1,48 @@
 # 2025-05-20
 
-11 articles · [May 2025](../README.md)
+44 articles · [May 2025](../README.md)
 
+- [​Equinor to resume $5bn Empire Wind project after Trump administration reversal](25295441-69cc-47db-beea-5b32e849c7c9.md) · *ft*
+- [Letter: Flying off the shelf?](8593a4c7-4b31-49d3-ae20-1bacfa2c5889.md) · *ft*
+- [Letter: Ofwat calls for competition on infrastructure projects](525412aa-536c-441e-b6f0-b1db8d59b35a.md) · *ft*
+- [Turkey’s Çelebi sues Indian government over security clearance cancellation](9537c282-b9b9-44bf-8c60-2b41913e71bf.md) · *ft*
 - [Chinese battery maker CATL surges 16% in biggest listing of 2025](cdbc7899-f1a1-4b39-ad7b-a508a6ab3d65.md) · *equities*
+- [Business school teaching case study: who pays for cutting carbon out of making cement?](6aa51978-a5c0-47b2-b0d0-823e77255c29.md) · *ft*
+- [Transcript: How should central banks respond to US tariffs?](0c09a1b0-e33b-49f2-940a-54ecd617a689.md) · *martin-wolf*
+- [EU commissioner warns against funnelling farm funds to defence](1dd3d859-04bb-4d25-a1ba-75e690657173.md) · *ft*
+- [Are female experts more credible?](eda35285-a9ca-4b16-8b79-d1947bc8f19a.md) · *ft*
 - [Polish stocks enjoy big rally as investors seek havens from trade war](cabce129-e695-4fbb-b816-c01227edbe35.md) · *equities*
+- [Three elections, one message: Europe’s Maga populists are on the rise](d74e82f9-d3c1-4828-ad63-1fd3fa118a45.md) · *ft*
+- [Rachel Jones – art-world Road Runner](8f8b7220-8d39-4856-b491-d794dbe354ff.md) · *ft*
 - [Deepfake equity analysts hint at future of finance](989139fe-7530-42d5-9f85-918d13bf2ed2.md) · *lex*
+- [Howard Lutnick bequeaths Spac-fuelled empire](7ba199e8-9d30-4660-9aa6-2cd5ce2cc2e8.md) · *markets*
+- [Nippon Steel lifts US Steel investment pledge to $11bn in push to secure deal](21af4fb6-be96-45e2-99eb-003493c3bf0b.md) · *markets*
+- [Patient data could power the NHS. Much of it is still stuck on paper](63a99def-87ae-4c66-bf21-b80029677612.md) · *technology*
+- [Transcript: A warning shot to the Treasuries market](4930edbc-4c79-43f8-929d-f4a8f45aa667.md) · *ft*
 - [Treasury jitters and banking regulation](ad33f146-fec6-4d6b-ac6b-58517f192488.md) · *unhedged*
 - [Understanding the methodology behind Moody’s US downgrade](44fdf19d-cfdd-443a-99d3-841993f46ebe.md) · *alphaville*
 - [FTAV’s further reading](7aa4cfa5-97fe-45d3-92fa-e9f78202b30f.md) · *alphaville*
+- [China’s Xi Jinping steps up calls for industrial self-sufficiency amid trade war](7485a549-4648-4c1b-885a-07b9616cf589.md) · *ft*
+- [Japan’s long-term borrowing costs hit record high on demand fears](791cbe4c-2ab5-46e3-9a23-492e86edebcb.md) · *markets*
+- [Qatar denies its offer of $400mn jet to Donald Trump is bribery](19d79d6c-6eee-4548-bac7-395caa7b8e47.md) · *ft*
 - [SEC commissioner Crenshaw rips the agency’s ‘regulatory Jenga’](c57c06f8-a6b8-4293-8c6f-33cd06a2f4b5.md) · *alphaville*
+- [Le Grand Café: inside the hottest new brasserie in Paris](2e7a3496-bfef-436d-80bb-22b258fc3149.md) · *ft*
+- [Vodafone pledges £1.3bn UK network investment this year](ab9cfde6-7892-47d0-bd46-4f904b71c442.md) · *ft*
+- [Transcript of Soumaya Keynes interview with Swati Dhingra](a1ff29f5-a246-4c9f-9896-411880510438.md) · *martin-wolf*
+- [Maga world’s new split: Bannon vs plutocrats](66855f9b-5eed-4d14-a5a0-a08f139ec132.md) · *ft*
+- [Iran leader says he does not expect results from US talks](652001ef-30f7-4110-940d-7d2331f6ba10.md) · *ft*
+- [Greggs boosted by warm weather and viral TikTok campaign, chief says](3149458f-7b96-44ba-8a71-623becf756e2.md) · *ft*
+- [Bank of England tightens rules for foreign banks with high-value deposits](9e7236ab-7b2a-46d5-bb73-f4a33b55c437.md) · *markets*
+- [EU to impose €2 tax on low-cost items in blow to Temu and Shein](102e18d7-d06b-4405-a347-97bb3c37318b.md) · *ft*
+- [Turkey detains Istanbul officials in escalating crackdown](909f8d0d-75a1-4a4f-b3a5-3e53290797f5.md) · *ft*
+- [Bank of Japan on hold until tariff and trade outlook becomes clearer](489ea4f8-7348-4be2-ab0b-fc6e46065185.md) · *ft*
 - [Being bad at football COULD save Man United £726mn](96800939-eaa7-4d9c-b7b8-1c656fa10165.md) · *alphaville*
 - [Trump’s assault on the global dollar](d9656820-0b3e-46e7-97c9-b6684d558776.md) · *martin-wolf*
+- [Bridge: Simple interpretation of auction leads to excellent slam](69ee8bc2-1960-451d-a7ec-1d3666f80621.md) · *ft*
 - [23andMe sale grafts a happy ending on to a glum tale](0c688f2f-5724-441b-b6f4-6ba98ec0d827.md) · *lex*
+- [Chanel profits drop sharply as luxury downturn bites](316e61ab-c1c0-438f-862b-34118c85b637.md) · *ft*
+- [Chinese direct investment in Europe rises for first time in seven years](11123691-ff13-4e72-b926-6a2a9fd83d25.md) · *ft*
 - [Vladimir Putin’s manipulation of Donald Trump](b8b26d2e-bbe6-43fd-ad3b-a49641b9150a.md) · *ft-view*
+- [The microcap explosion](308d9061-142e-414f-96f4-5594c3a78d67.md) · *markets*
+- [Banu Mushtaq and Deepa Bhasthi win the International Booker Prize for fiction in translation](8640e5d3-d5d3-40ee-801a-ffc4c170d538.md) · *ft*
+- [FT Crossword: Number 18,059](38a2fe35-067c-437e-bab8-2632c2ebaf7d.md) · *ft*

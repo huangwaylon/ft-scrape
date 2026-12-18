@@ -1,6 +1,6 @@
 # 2025-01-17
 
-150 articles · [January 2025](../README.md)
+151 articles · [January 2025](../README.md)
 
 - [Letter: Done well, AI could be a boon for UK productivity](f2c5ded4-4ff4-40c4-b5f8-6b3886c9d620.md) · *ft*
 - [FT Crossword: Number 17,951](8682262c-1778-42e6-88ea-101f2b07266b.md) · *ft*
@@ -116,6 +116,7 @@
 - [Goldman Sachs hands chief David Solomon $80mn retention award](81c7cd95-43d7-4118-aa75-909a0744dfc3.md) · *ft*
 - [Simón Bolívar Symphony Orchestra review — rip-roaring encores prove players still have star quality](b5ef7cca-e574-41bd-a409-d6fb4c5ac92f.md) · *ft*
 - [Reader callout: what’s wrong with the London stock market?](891b91e5-72bf-463c-8207-b861f244b8de.md) · *equities*
+- [EU and Mexico seal trade deal ahead of Donald Trump’s return](f4dabbf4-46de-4ffb-b27c-fc2b72f485aa.md) · *ft*
 - [TikTok says it will ‘go dark’ without US government action](edddf2ea-7894-43c3-8cc3-b9a34a3070b9.md) · *technology*
 - [Buffett-chasing tycoons will need to prove their own mythology](48fa9c22-942c-43e9-b428-ccb1d9650bd4.md) · *lex*
 - [Biggest US banks notch up $142bn in profits in blockbuster 2024](039cc914-a9a7-43de-906b-49317355b486.md) · *markets*

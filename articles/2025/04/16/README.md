@@ -1,13 +1,56 @@
 # 2025-04-16
 
-9 articles · [April 2025](../README.md)
+52 articles · [April 2025](../README.md)
 
+- [Letter: Too much Trump? Try this](0a04e5d1-40ef-43de-82b5-759f0dcc81f5.md) · *ft*
+- [Letter: A rearmament bank can be a ‘net plus’ for Europe](3b3d2867-6664-4640-9e41-3223bffc26a6.md) · *ft*
+- [Letter: China is merely doing what EU and US once did](4b1c061d-69bd-473d-856a-207245a73676.md) · *ft*
+- [Letter: ‘Huge mistakes’ in Labour’s Budget should be called out](4545ec51-165c-4056-910a-4a754cbb7c3e.md) · *martin-wolf*
+- [Donald Trump threatens to hit critical minerals with tariffs](7ac046c1-0a6a-40db-970c-579070c7a55a.md) · *markets*
+- [India bets on ‘frugal innovation’ to catch up in global AI race](75add375-5854-4fe3-a155-854d6c6f98ba.md) · *technology*
+- [Members of UK’s largest Jewish body condemn Israel’s offensive in Gaza](a97ae643-059d-4665-b8c7-0ef590533f87.md) · *ft*
+- [India’s middle-class debt crisis](9221dc85-6990-4e25-b8c8-714e1061d054.md) · *markets*
+- [How oil major TotalEnergies avoided a green energy U-turn](a56a5841-8840-4560-84d9-9ad57123c9a3.md) · *markets*
+- [Belgium scrambles to reach Nato defence spending goal](7d9f8bed-6315-4826-afbb-4d868a0209d3.md) · *ft*
+- [Private equity goes ‘risk off’ as it pauses dealmaking](881caf17-b629-4eaa-817d-016c50409e24.md) · *markets*
+- [Brick shortage threatens to stall UK housebuilding — is wood the answer?](29d81d8e-9299-4af2-9ca9-3d499eb2d13d.md) · *ft*
+- [Jemima Kelly: ‘Don’t judge me, I’m a Gemini’](21cee1cd-cbef-452f-be43-606d5a27d14e.md) · *ft*
+- [Can I contest my share of our late mother’s estate?](1af80603-a926-4e69-85bc-55ab38cd2c27.md) · *ft*
+- [Why everyone hates dynamic pricing](202bb768-667a-4f6e-ac71-ba22f9d091b8.md) · *ft*
+- [New-style nuclear bunkers that are ‘more like a suite in Claridge’s’](f2ff9ff0-e529-4560-a922-0a64618d90b0.md) · *ft*
+- [Network Rail paid almost £1mn to lobbyists who arranged meetings with top Labour figures](ebce163f-a3bc-4ea4-9d8c-c1af34644c64.md) · *ft*
 - [Pay more tax? That is not in US companies’ D&A](be3ae668-3e31-4f0a-8727-03294a600d7c.md) · *lex*
+- [The Ideological Brain — what drives us to political extremes?](098e1e80-6df7-4025-8ebe-cb2e9a6558e7.md) · *ft*
+- [Why Turkey’s democratic future matters for the world](4bf40350-ea4f-4b24-b8a1-c85d9277e6cc.md) · *ft*
 - [FTAV’s further reading](fb5973a4-6df6-463f-9096-aee1d5b17626.md) · *alphaville*
 - [Emerging markets’ unexpected outperformance after “liberation day”](daa23e26-5ea0-4820-ad0c-07fff3600b1b.md) · *unhedged*
+- [UK inflation falls more than expected to 2.6% in March](0cbfa533-5d86-4cc0-8b4f-3dc8a56ce469.md) · *ft*
+- [ASML’s chipmaking machine orders disappoint amid tariff uncertainty](cdafc1df-7a35-4b42-b94d-b4f0132c0be1.md) · *technology*
+- [Lower than expected March UK inflation backs May interest rate cut](03e903a5-597a-460a-ae4f-0d6c0379ca18.md) · *ft*
 - [AI hype is drowning in slopaganda](24218775-57b1-4e9f-ba64-266a3239cf27.md) · *alphaville*
+- [EU warns over unsafe cosmetics imported from China](261f3376-6d2b-443c-9cfb-d848c3de347a.md) · *ft*
+- [The US is moving towards even looser fiscal policy](b6cfabd7-da17-42c6-9f76-9eeaea1066ec.md) · *ft*
+- [South Africa’s new US envoy brushes off past criticism of ‘racist’ Donald Trump](dc94d734-05f3-4f49-adc8-dd81ad61e9c3.md) · *ft*
+- [Donald Trump’s gift to globalisation](9fd495b7-39fb-4359-944c-ecaf8967c058.md) · *ft*
 - [A mini-gold rush brews three miles below sea level](88f82730-021c-4f01-9d21-6dc98d541f7d.md) · *lex*
+- [Far-right activist Tommy Robinson loses appeal against prison sentence](515137f3-aac0-46d5-9889-6ac2ced78471.md) · *ft*
+- [Lyft buys European taxi app FreeNow in €175mn deal](9993b8c7-4c31-445b-a4db-af54451d4ca0.md) · *technology*
+- [Gavin Newsom says California to sue over Trump tariffs](6482ed5e-8d9a-4a76-b62e-d9fa908458dc.md) · *ft*
+- [US lifts sanctions against Hungarian PM’s ‘eminence grise’](f43a25a3-dee6-4e4d-8d90-154a71ae1fc9.md) · *ft*
+- [British Steel’s Chinese owner says UK government must ‘respect’ its rights](5f78bebf-4f89-4c15-9aa1-0946043aa6a8.md) · *ft*
 - [Japan hosts unlikely winners of the global AI boom](6321624c-69b2-4819-bcad-23b0b288dd48.md) · *lex*
+- [The ghosts of ‘poor India’ are back on film](e19bc85e-5db8-4e33-acc3-2686b92926db.md) · *ft*
 - [Tech stocks sink after Nvidia reveals hit from US curbs on sales to China](0e18bb8e-30cd-448d-99cb-98b266753391.md) · *equities*
 - [Chinese ‘teaspresso’ chain Chagee jumps on Wall Street debut](e5ef8452-d371-4be2-bc1b-d8cb87ca1ddc.md) · *equities*
+- [#1 Happy Family USA TV review — a chaotic animated comedy about post-9/11 paranoia](2e4e7940-53e5-4ecc-bc2d-cfab6b11852a.md) · *ft*
+- [Calling all biscuit lovers: this Tuscan cantucci tour is for you](2cdf87d7-1c69-4643-a734-2f51457e0fd9.md) · *ft*
+- [Are your team ‘playing you’?](82b1f6e9-996d-4d9c-ab4b-3e44cb5dd7b9.md) · *ft*
+- [Nvidia blindsided by Trump’s curbs in multibillion-dollar blow to China sales](7935826a-ba3b-4f6b-a64d-b8167d5dc38e.md) · *technology*
 - [Asia’s straining middle class](79247770-e10c-4866-9cbd-ba23a8032758.md) · *ft-view*
+- [Gerry Cardinale’s RedBird evaluating takeover of UK’s Telegraph newspaper](be4ad336-4e4c-4334-93f5-a1b9d4f117e0.md) · *markets*
+- [Hawkish Jay Powell indicates again that tariffs justify Fed caution for now](8ff34acc-36ce-4427-bf51-02786fd6edde.md) · *ft*
+- [US House panel probes whether DeepSeek used restricted Nvidia chips](04512d41-70a7-4b53-8b50-0c9d28c7b80e.md) · *markets* (technology)
+- [Trump administration halts Equinor’s $5bn New York energy project](3e444c3a-b0ab-4062-8510-1e6a40411551.md) · *ft*
+- [UK tests microwave weapon to disable drone swarms](41703199-201e-4702-b34a-a0a633cdfcf5.md) · *technology*
+- [Astronomers claim strongest evidence yet of extraterrestrial life](01423933-0ce3-4c07-a66c-06f383201ade.md) · *ft*
+- [Can Harvard hold out against Donald Trump?](c89d1bb6-0812-4f8f-bf33-600d845790b9.md) · *ft*

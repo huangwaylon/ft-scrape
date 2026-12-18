@@ -1,6 +1,6 @@
 # 2025-02-04
 
-90 articles · [February 2025](../README.md)
+105 articles · [February 2025](../README.md)
 
 - [FT Crossword: Number 17,966](0a7e82c3-b6c4-4070-8a29-663f24fe50f6.md) · *ft*
 - [Trump imposes his promised tariffs](1b72e5a9-1b9f-4d79-a353-7ed89cbfaa7f.md) · *ft*
@@ -26,15 +26,19 @@
 - [The star of Joanna Hogg’s latest film? A Miu Miu handbag](4f5dfe21-7cf4-4df2-b02b-52b3b6fb115c.md) · *ft*
 - [The House of Kushner](28b79cff-e549-4c30-baea-316fe94f9c81.md) · *markets*
 - [My Rome, by Galleria Borghese director Francesca Cappelletti](b23df718-9c9f-4ad1-89b9-5716a51c5139.md) · *ft*
+- [China, Europe and UK should form climate coalition apart from US, energy expert says](f78c43c0-851f-4a66-a2c6-8ccf8b1b9ffd.md) · *ft*
+- [Tax lawyers working ‘flat out’ for non-doms who choose not to leave UK](741edbc8-871e-4fc1-9723-cd610e9c54ab.md) · *ft*
 - [Goldman moves into active fixed income ETFs in Europe](8a8462e1-529d-41f1-846b-390fd1846b74.md) · *markets*
 - [Citi bucks back-to-office trend and embraces hybrid working](12b94232-8d89-4f81-8ac8-df97c9c90106.md) · *ft*
 - [What to do when the computer says no](7b2c8c25-0453-4334-a4d9-c569dc4c8393.md) · *technology*
 - [What should my son do with his Child Trust Fund savings?](5ea737f2-6042-41db-85c2-90de4153bc09.md) · *markets*
 - [Cuts to maths are a national miscalculation](4ed64525-95b4-41d6-a7eb-b3295ebf4a77.md) · *ft*
+- [How to dial down ‘masculine energy’ in your workwear](fa780ceb-9ca3-48b7-b902-589fe10cf6fa.md) · *ft*
 - [EU pushes ahead with enforcing AI Act despite Donald Trump warnings](b4e10389-1a66-4c3e-922e-a4d74b616ec6.md) · *technology*
 - [Transcript: Commercial real estate crawls back](35d009b2-fae9-47ef-9532-88eadcd7d46a.md) · *ft*
 - [Rachel Reeves faces mounting fiscal pressure as watchdog prepares forecast](61cba18c-6632-4fbf-940f-fa0f9174b755.md) · *ft*
 - [‘Global south’ concept fuels unrealistic aspirations](098c9a5b-95a6-4843-929d-dd029aeee835.md) · *markets*
+- [China hits back with limited response to Donald Trump’s tariffs](5653e2d6-2316-4316-9a7c-72cf4f7d86e5.md) · *ft*
 - [Transcript: Tech in 2025 — The EU vs Big Tech](8b43a2ae-fc02-4bfd-bfc2-15b05918f692.md) · *ft*
 - [Global car industry faces anxious wait on US tariffs](85b2847a-9ad0-4373-a3d2-76e55063fbe1.md) · *ft*
 - [El Salvador offers to house US prisoners in its jails](7e12ac82-3b7d-4935-9b04-0c06fdd2bcb2.md) · *ft*
@@ -46,14 +50,21 @@
 - [Publicis chief says new business helped it overtake advertising rivals](457f8887-9009-4916-a57c-d6d132775fa4.md) · *ft*
 - [Diageo scraps growth target as US tariff threat clouds outlook](7e7f2f1b-6d21-4929-85bf-4e5fc6ac30f0.md) · *ft*
 - [Trade war or shade war?](bdedb191-a5c0-45c1-8717-30d85d7dcbf2.md) · *unhedged*
+- [Former Nato chief Jens Stoltenberg to become Norway’s finance minister](9f1e2735-697b-46ef-9a59-7b6f7c3449ec.md) · *ft*
 - [Housebuilder Crest Nicholson issues going concern warning after ‘very tough’ year](302f26c0-2934-4ce9-812b-cd54af6e22af.md) · *ft*
+- [Standard Chartered appoints new chair as bank navigates US-China tensions](4743fc02-beb7-47cd-8448-65457906d4e7.md) · *ft*
+- [Labour’s parallels with Margaret Thatcher may be more than just rhetoric](1450a72c-7328-4359-872b-9b954421e2fe.md) · *ft*
+- [Play On! gives a Duke Ellington-infused twist to Twelfth Night](c1267137-6a83-44ad-b62a-5639f3f72bd6.md) · *ft*
 - [My life in horrible haircuts](5c976c10-bb4a-4b57-80b1-3e21dfbab00b.md) · *ft*
 - [EU ‘cannot lie down’ against threat of Trump trade war, Finnish central banker warns](dc222523-db25-4904-a083-4b60aa3f6d9a.md) · *ft*
+- [Itsu’s self-service lesson for retailers on what robots do best](152526f4-3592-4f7f-90b2-481f1efe4249.md) · *ft*
 - [Bridge: If alternatives exist, refuse line that commits you to single opportunity](e1cea848-72a6-422a-90bd-623ad253bbaf.md) · *ft*
+- [Amundi ‘in the market’ for more deals, says chief](72bdae34-5c8c-4e8d-9fa2-76e62fe41e60.md) · *markets*
 - [Keir Starmer will ‘fight’ to restore closer EU ties, says UK’s Brussels minister](797d5ad3-3663-4551-8e98-0115219c401a.md) · *ft*
 - [Rise in UK economic inactivity since Covid is genuine, says ONS chief](c3ef9911-7991-4712-adbe-639beaf958e2.md) · *ft*
 - [Hot property: five fisherman’s cottages](9ab977cb-4f2e-4b03-8900-2fa5e7c822a2.md) · *ft*
 - [The investment trends shaping the global energy transition](f83a0b51-c08e-42ef-b74c-668ac228b6c9.md) · *markets*
+- [Perfection by Vincenzo Latronico — a mirror on millennial life](c48f603b-f8af-4232-ba6f-a1e2c8fa9263.md) · *ft*
 - [While Democrats sleep](b1ef1e7c-45fc-4d1e-a10d-df4e9e06d934.md) · *ft*
 - [Anthropic: ‘Please don’t use AI’](9b1e6af4-94f2-41c6-bb91-96a74b9b2da1.md) · *alphaville*
 - [Trump’s big tariffs and small ambitions](c2e48c17-e3a1-4967-b421-a7d857ae1b7b.md) · *martin-wolf*
@@ -75,12 +86,16 @@
 - [Elections watchdog warns UK rules are ‘out of date’ and ‘inconsistent’](3ed02541-5557-4910-95cd-b1a54afbf3c5.md) · *ft*
 - [Record temperatures highlight ‘Faustian bargain’, says leading scientist](6589205c-b865-447d-bbc9-437b4806b59f.md) · *ft*
 - [UK watchdog drops probe into whether children can access OnlyFans](3a28c19f-6c80-4bff-9711-d8f126912c8b.md) · *technology*
+- [Second Best theatre review — Asa Butterfield makes an assured stage debut in this one-man show](17004e52-45ca-48af-a50a-d041e8fb7831.md) · *ft*
 - [The Weeknd: Hurry Up Tomorrow review — Abel Tesfaye bids farewell to his alter-ego](1394ea06-1d4f-42ea-baeb-e27afa6900a1.md) · *ft*
 - [Trump’s controversial cabinet picks look set for Senate confirmation](1a0409d0-3d40-437e-ac1b-da093c3e1a34.md) · *ft*
+- [Apollo chief predicts wave of asset partnerships will shake up Wall Street](76340525-9877-4c8a-b059-a30719bff5d8.md) · *markets*
 - [Ferrari to unveil its first EV this year as it reports strong rise in profits](56b3684c-d926-461c-9ac2-97d8af75ea69.md) · *ft*
 - [USAID and the wilful sabotage of American soft power](d2a9ba8e-81ce-4d0e-8adf-d5c15b7897b1.md) · *ft-view*
+- [Spotify reports first annual profit as premium subscriber numbers surge](8d469cb9-7dec-418b-ae32-d850797cff35.md) · *technology*
 - [Microsoft poaches DeepMind staff behind AI podcasting feature](51bb0496-59ab-4a75-a410-14c097104594.md) · *technology*
 - [Labour MPs set up group to focus on threat posed by Reform UK](ffdee55d-1cd6-422a-a119-9277c57f6d51.md) · *ft*
+- [US national security adviser to discuss Chagos Islands deal with UK counterpart](399f0353-6d8c-4ca2-83b9-a908e8bda303.md) · *ft*
 - [Government to spend extra £250mn on flood defences in England](4d8a6f0e-860a-462d-9aa5-332fd6b6878f.md) · *ft*
 - [What’s next for Trump’s tariffs?](d85db88b-0a54-4758-87d8-32a1160797d7.md) · *markets*
 - [FBI agents sue Trump administration to block naming of investigators](5b342702-7540-48e7-a535-6da6bf411fbf.md) · *ft*

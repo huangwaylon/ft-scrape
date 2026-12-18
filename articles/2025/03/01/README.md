@@ -1,19 +1,26 @@
 # 2025-03-01
 
-28 articles · [March 2025](../README.md)
+39 articles · [March 2025](../README.md)
 
+- [FT Crossword: Polymath number 1,324](36b837d2-e45b-4966-8202-d39bc8e51516.md) · *ft*
+- [New York migrant shelter targeted by Trump officials to shut in blow to Pakistan](5bc631b7-0953-4d21-bdd2-b9515e35cfbb.md) · *ft*
+- [Military delegates lose sway at China’s signature political gathering](d9e16a83-13bb-42fa-b1f6-a2778bf35660.md) · *ft*
 - [Swamp Notes: Trump vs the press](3acb5317-4713-4104-b6ca-6ba7ff4c96a4.md) · *ft*
 - [How left-handed diners judge restaurants differently](2dc10d57-9f89-4d0e-bd17-3f885a4fe797.md) · *ft*
 - [Copper waiting to leave warehouses hits highest level since 2021](4ff09de4-713c-473f-8487-b299c49def6e.md) · *markets*
 - [Ugly shoes can keep hitting their stride](a193e580-5ed8-4348-a09c-38f06f95e3a9.md) · *lex*
 - [Why no one knows how ‘The Little Mermaid’ ends](385c2fb5-9aa9-43d1-afbf-bd61c2ec8331.md) · *ft*
+- [Transcript: Swamp Notes — Trump vs the press](a06d710a-181f-4399-ae01-005c3df4832d.md) · *ft*
 - [What makes a Spanish wine clubbable](91c0edd7-03f6-41bc-94bf-4ce3aad969b4.md) · *ft*
 - [The Netflix tycoon, his private resort — and the future of skiing](044ae5a8-35be-4af8-b03d-39552ff8a5a8.md) · *ft*
 - [‘I’ve expanded through profits. I never had a bank loan’](744ca3e7-da81-4b8e-89dc-767b7f1d6885.md) · *ft*
 - [America, through European eyes](553a87a7-1a19-4343-a15c-25cc81a6668b.md) · *ft*
 - [The Challenges of Democracy — tyranny of the majority](d3218730-20c7-46c9-bc5b-09a43744518d.md) · *ft*
+- [How France got America right in the end](4a03cc8f-3964-49b0-ae64-8a351d74c82d.md) · *ft*
 - [Real men wear leggings — just ask Lewis Hamilton](c5430910-68c9-449a-95b1-fbe8de4f83c1.md) · *ft*
+- [Loïc Prigent on two decades of chronicling fashion: ‘It’s humanity that we relate to’](1334c078-949a-49ac-ba17-7a20378418f4.md) · *ft*
 - [Council pension ‘pools’ in England and Wales reject government push to merge](51aa8e18-a490-4a94-adf1-c22d5ea378f5.md) · *markets*
+- [Low-key Oscars season hits small business in ‘traumatised’ LA](18db980a-85ed-4806-a2bd-6f5a11486915.md) · *ft*
 - [Time to deploy AI robots to rethink annual reports](c41b372c-946d-47ea-9fbd-bd11a19d6828.md) · *technology*
 - [Fleabag and Baby Reindeer producer Francesca Moody: ‘The best way to tell a story first is theatre’](d37bbb73-3702-4fcd-84bb-2f3cba1b0c5a.md) · *ft*
 - [Pierce Brosnan has got a licence to kiln](1bc4e17d-8ebb-4705-949b-7f2b53150214.md) · *ft*
@@ -23,10 +30,14 @@
 - [James Bond, the British spy under US ownership](ae9bd1e3-9d55-4a22-ba03-c5d6b799d4b5.md) · *ft*
 - [Erdoğan makes risky bet on peace with Kurds](32cec660-6a33-4d08-b7ea-0877042bdbdb.md) · *ft*
 - [UK small caps ‘most unloved’ stocks in the world](5aaebd9d-ff5e-4400-aa27-e0cfed28cb77.md) · *equities*
+- [Football’s search for solutions](6f33b698-ae25-4449-b01e-b7136cb14912.md) · *ft*
 - [HTSI editor’s letter: how to perk it, from perfect caffeine stops to short, short showers](1765337f-df91-4741-9f5b-045d56fab1d8.md) · *ft*
 - [The political centre cracks in Germany](67b539eb-005b-4863-b6cb-528d680be5de.md) · *ft*
+- [Das politische Zentrum in Deutschland bröckelt](68d9b542-500c-4919-9483-934f1939ee88.md) · *ft*
 - [At Milan Fashion Week, Versace goes bling and baroque](e7b5c7c8-4e6a-47e8-9752-1abcd07b9fab.md) · *ft*
+- [Trump-Zelenskyy clash leaves Ukrainians reeling](42219802-6d86-4a78-a4b8-e3cb72afd251.md) · *ft*
 - [‘Slowly then suddenly’: Wood Group’s slide from North Sea champion to struggles with debt](8251d50b-e96c-49a3-a371-dd151ea83a95.md) · *markets*
 - [UK’s AI plans pose ‘existential threat’ to film studios, warns Bridget Jones producer](987cd00e-5685-4471-9b3a-c0fa847cb883.md) · *ft*
 - [Dynasty behind US egg giant looks to cash in as profits soar amid bird flu](ef12d393-8a2a-44d2-b5d9-f143369d6697.md) · *ft*
 - [Starmer to warn Zelenskyy peace with Russia means mending ties with Trump](6e66a69f-3590-46b6-b2b5-e3c2b41c15a5.md) · *ft*
+- [Trump orders probe into alleged dumping of lumber in US market](b79c8f83-c0e1-4fbd-bf67-f826e642946e.md) · *markets*

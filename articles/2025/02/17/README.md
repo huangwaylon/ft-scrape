@@ -1,19 +1,24 @@
 # 2025-02-17
 
-70 articles · [February 2025](../README.md)
+89 articles · [February 2025](../README.md)
 
+- [FT Crossword: Number 17,977](0b28d8f8-067e-4ea1-8caa-108e4efd3eeb.md) · *ft*
 - [Letter: That joke about Onassis and Mrs Khrushchev](bc854a9e-2627-4d85-ad89-05f99779094f.md) · *ft*
 - [Letter: You have all my sympathy, Zuck](1d0db955-2676-49fd-9c54-a97aa7492d28.md) · *ft*
 - [Letter: How English councils fill those proverbial potholes](1b1d96ad-0594-4b6e-9d77-d7f61517597f.md) · *ft*
 - [Quarter of UK employers plan to cut jobs before tax rises bite, survey finds](95b33f6b-9e5f-41fe-9dcc-bb43ecab6107.md) · *ft*
 - [Australian regulator warns private funds not to resist new oversight powers](45821f55-8013-43bc-a963-9b5204371da4.md) · *markets*
+- [School geography class: 10 days with the US Coast Guard on the new Arctic front lines](a964dec6-1273-486b-b977-251b3f1ac65d.md) · *ft*
 - [School economics class: How boxed in is Rachel Reeves by UK’s fiscal outlook?](722e5b99-14e4-4263-a30a-3b3e3c5ef357.md) · *ft*
 - [School politics class: What if Donald Trump calls the courts’ bluff?](90f79aa5-4b23-415a-9241-9332f143fad6.md) · *ft*
 - [School philosophy class: The lawyer at the heart of the ferocious debate over assisted dying](f602043e-132b-49e2-8ab8-4b046f122289.md) · *ft*
 - [Letter: EU must not buy into this false fertiliser narrative](47e0711e-b04d-4c0f-ae61-a3bb7da0a370.md) · *ft*
 - [Letter: Trump ‘simply said what everyone has long known’](e7c9b5c2-3b43-4e3c-bc26-78d06d7fd02f.md) · *ft*
+- [Letter: Grenfell Tower fire tragedy has broader lesson about regulation](2c2db60a-c6ba-48bd-9842-622c2454eb95.md) · *ft*
 - [School IB Geography class: Cities harness nature in the fight against flooding](aeb652a4-9e9a-44fa-9d67-5df33f655ba3.md) · *ft*
+- [The human resources reckoning](fddaa145-af5f-4dd2-9647-0e4b32040a95.md) · *ft*
 - [Xi Jinping meets China’s business titans including Alibaba’s Jack Ma](ac8da614-6bd4-4328-a522-a1712986d73f.md) · *technology*
+- [Bain concedes to KKR in $4bn fight for Japan’s Fuji Soft](44d10eea-e55f-4b90-aa64-1e86971339fb.md) · *markets* (technology)
 - [Transcript: Say hello to the Magnificent 47](9cef893c-f306-40b2-afe1-6fa5110e1935.md) · *ft*
 - [Say hello to the Magnificent 47](2a05ef81-e6df-44ef-98b7-39f688f2e5ee.md) · *ft*
 - [Trade isn’t all about Trump](5b50af30-ff54-47bf-a2f9-c8f118361fcd.md) · *ft*
@@ -28,27 +33,35 @@
 - [‘Out on a limb’: UK fiscal watchdog’s productivity forecasts under fire](78411bc5-7d90-41c0-91d5-c8f449f52c00.md) · *ft*
 - [From nuclear power revival to a cleaner China — notable new books on the environment](577b891d-8a58-4568-9888-1e38e28c90d1.md) · *ft*
 - [Gen Z has turned against taking middle management roles](4fc00d4f-06bf-4b3e-95a3-41db3e9001fd.md) · *ft*
+- [China’s unspoken question: who will succeed Xi Jinping?](4569ad76-f3e0-4fd9-8f6b-468f91ce32b3.md) · *ft*
 - [Before we build 1.5mn homes, we need to take a long hard look at what we already have](a01ca2e7-fe93-43b0-9c8f-f268804a1ee7.md) · *ft*
 - [Ethiopia bond investors accuse IMF over debt relief](40c35ffd-fa86-445f-9c4c-dc434b61de25.md) · *markets*
 - [Confessions of the Slutty Cheff](a972f0dd-9195-4455-8cce-d392f87bcbc3.md) · *ft*
+- [ETFs jump to two-thirds of all Taiwan fund assets](68b8fcab-0ce2-44f6-a047-36058a08c08c.md) · *markets*
 - [Treasury seeks clarity on cost of Thames Water renationalisation](669d941e-7de2-4086-b2aa-c441adcc906d.md) · *ft*
 - [US and European energy groups at risk from uranium supply crunch](d0faf091-50b4-4878-ae08-ea6dc07db993.md) · *markets*
+- [Iceland chair and Labour backer gives Starmer government ‘6 out of 10’](5a060316-e86c-4b5b-a791-df4503d30d19.md) · *ft*
+- [From Ground Zero: the Gazan film made amid bombs, blackouts and bereavement](7e575b59-d127-4caa-9d67-4704ae023e84.md) · *ft*
 - [Obsessed with: offal — five London restaurants that get to the heart of it](c47ad7e2-562b-4d26-93e8-5ce5e2ba3600.md) · *ft*
 - [Finnish president warns Europe faces new Yalta or Helsinki moment](306303a0-6a1a-4ec2-859d-a94b130e74eb.md) · *martin-wolf*
 - [Inside Elliott’s latest campaign](cb232974-4d03-4db3-b482-ff3c9f437afb.md) · *markets*
 - [FTAV’s further reading](6264b005-0b53-462b-a0a5-192b63c0ee19.md) · *alphaville*
 - [European defence shares surge as investors bet on higher spending](df8096b2-755e-4e91-a81b-35f87bd5ab78.md) · *equities*
+- [Strong fourth-quarter GDP growth supports case for more BoJ rate rises](6bfd71e8-90f9-47ec-a9ae-de57c5252022.md) · *ft*
 - [Buyout firm EQT names Per Franzén chief executive](f31cf93e-3f01-461b-9195-a57c9fa4d214.md) · *markets*
 - [Keir Starmer’s most consequential moves yet](52a6a76f-89d0-4bce-bece-0be1bc32d3bf.md) · *ft*
 - [Meta’s brave new horizons](df26fc4c-5488-4994-b2b8-be4bfbda2724.md) · *alphaville*
 - [Majority of Americans believe foreign aid ‘wasted on corruption’, survey finds](c92c76d1-02cc-45fb-99a0-9935ae04046a.md) · *ft*
 - [US companies falling behind on loans at fastest pace in almost a decade](3a9f63e8-82e7-4a68-8146-c35fff1bce7d.md) · *markets*
 - [Which Chinese EV should you buy?](f63ae0c7-4cde-4139-bcfa-20bceb956558.md) · *technology*
+- [Tesla braces for delay to China licence as Trump trade tensions mount](b7867bf0-4a8f-4f60-90c5-f961e5bfea12.md) · *technology*
+- [Volodymyr Zelenskyy ‘will not recognise’ US-Russia talks that exclude Ukraine](b2db1ab0-ab47-4cfc-ae9b-271d2a63692a.md) · *ft*
 - [UniCredit threatens to walk away from Banco BPM deal](bfbbb381-1274-47dd-85be-0667446cef53.md) · *ft*
 - [US judges are the last line of resistance against Donald Trump](339418e7-405a-4028-a998-4faa622d6b23.md) · *ft*
 - [How Trump’s war on DEI is changing corporate culture](f4615bfd-b3dd-4d12-9e5c-55bbd8bc6bd9.md) · *ft*
 - [Vance’s real warning to Europe](11f121f9-391c-4597-93f7-f12894e1b79d.md) · *ft*
 - [Foxconn buckles up for the electric vehicle great race](5d271df4-08fd-4fde-8319-42e58a7b54b1.md) · *lex*
+- [Financial literacy class: Would you bring up your salary on a first date?](15b9954d-77cb-4e30-9f0b-95f27c9864e4.md) · *ft*
 - [Stephen Mangan and Nicola Walker open up their marriage in polyamory play Unicorn](fd791d5c-ff72-489a-8be5-91956845f6b3.md) · *ft*
 - [Trump’s risible ‘reciprocal’ tariffs](dff04f67-f959-4c7a-bfcd-58fbb54bfbee.md) · *ft*
 - [Financial literacy class. No degree, no problem: US employers look beyond college credentials](11fe9b05-57e2-4c91-97ed-bccdc3d9188b.md) · *ft*
@@ -59,10 +72,16 @@
 - [US High School Economics class: US economy created 143,000 jobs in January](50b935ab-bd96-454d-9ebc-e4cb3ebed319.md) · *ft*
 - [Will crypto trigger the next financial meltdown?](252dc1a9-1ea6-420d-ad19-db7a15c85564.md) · *ft*
 - [Saudi Arabia strikes $1bn deal with Leonard Blavatnik’s sports streaming business](8a2cb0fc-84a5-4d42-9f85-73226ef4bf2d.md) · *ft*
+- [Diet Coke is a symbol of modern office culture](12afc90d-b8e2-4d71-a3c3-8bb48377abb3.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](c08e0f0b-3fbd-4e05-aa3b-039072444ac3.md) · *alphaville*
+- [Carrion Crow — a visceral tale of a woman subjected to gothic cruelty](6622c7d4-7e11-4c43-b8ad-336fd3cab474.md) · *ft*
 - [Israeli troops to keep control of 5 ‘strategic’ locations inside Lebanon](0d02a3b8-561b-4b83-b3fd-96cc61f66da4.md) · *ft*
+- [Kemi Badenoch likens Conservatives to Trump’s Maga movement](54e43437-5a1d-41a9-9ec8-707d3993d2a8.md) · *ft*
+- [The real Russian economy. With Sergei Guriev](c68d5c8a-cd5b-460a-be05-58c24cd9070e.md) · *ft*
 - [European countries clash over sending troops to Ukraine](0deac72a-b6bb-40be-baf6-6eee081cf18e.md) · *ft*
 - [Chase UK tops latest banking customer satisfaction survey](bd7d806c-5028-4a93-a04b-81c72af6bb95.md) · *markets*
+- [UK Supreme Court rejects chancellor’s attempt to intervene in car finance litigation](5ef72221-6d7f-4b94-9da2-55c01f74206d.md) · *ft*
+- [Protections afforded to refugees benefit us all](78e15440-4e74-415a-afc9-0885488852ed.md) · *ft*
 - [Pina Bausch’s ‘Vollmond’ has the recipe for a terrific show: just add water](bee60132-362f-47be-bfa6-5eda0fc36a97.md) · *ft*
 - [Trump’s reckless experiment with financial deregulation](f2a27405-d177-4140-ad2c-e91d61c393fd.md) · *ft-view*
 - [Delaware lawmakers propose new bill to stem corporate defections](82e970d5-ea60-4932-81b5-2b6d5c28b86b.md) · *ft*

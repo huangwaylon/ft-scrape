@@ -1,6 +1,6 @@
 # 2025-01-10
 
-135 articles · [January 2025](../README.md)
+138 articles · [January 2025](../README.md)
 
 - [Letter: Singh’s record does not fit easy left-right pigeonholing](6eb92930-2095-47ae-8b8c-cba1a57b72d2.md) · *martin-wolf*
 - [Letter: ECB is right to take heart from recent inflation data](634955f2-d219-43fa-8ece-85af719e9976.md) · *ft*
@@ -76,6 +76,7 @@
 - [How California wildfires are hitting the state’s housing market](4774a61a-dc93-473c-9327-383a44785b6d.md) · *ft*
 - [FT Weekend Quiz solutions](5f047491-9f84-4304-810b-3460627ccb86.md) · *ft*
 - [The international schools adding heat to the property map](fc2b9ae6-ea04-40c4-a081-8490015b2dff.md) · *ft*
+- [Bahrain’s Pearling Path: a surprising, stunning gem of urban architecture](e5cf3a2b-5458-49f5-b6e8-6192dea73f56.md) · *ft*
 - [FT Weekend Magazine Crossword Number 724](5c7d9b9d-cc75-4b83-84ac-449a349c1cb6.md) · *ft*
 - [Devastation and subrogation](d0c58ae7-d505-48cb-a496-18ee36ad5219.md) · *alphaville*
 - [Vladimir Putin is ready for summit with Donald Trump, says Kremlin](f85a62b5-3627-44f5-9368-ef5ad779a44a.md) · *ft*
@@ -101,9 +102,11 @@
 - [Putting some perspective on Britain’s bad markets week](7c41dc11-8227-404d-8629-ae7dca82d0b8.md) · *alphaville*
 - [Brompton chief warns axing tariffs on Chinese bicycles could ‘kill’ business](3d09f9a5-71b2-4dd5-9869-615b957ee92c.md) · *ft*
 - [Donald Trump’s envoy pushes for Gaza ceasefire before inauguration](1781d594-e94c-416a-9b7a-b3eb630fb6b3.md) · *ft*
+- [Close bonds](b3557d14-d7f9-4021-9365-c5059e9b995c.md) · *ft*
 - [Greenland wants to be independent, not American or Danish, says premier](fe42761e-0bc8-4166-a2dc-25faffc8ea49.md) · *ft*
 - [Nat Rothschild commits to Windhorst ‘partnership’ despite lawsuit](d7469cfa-3dd7-4123-ab70-6ce265d622e2.md) · *ft*
 - [Helicopter group Leonardo sued for £2.2bn over Thai billionaire’s death](7fd57a89-73a7-46f6-9465-5708a4f8d8ac.md) · *ft*
+- [A sunlit winter planted hope and despair in Van Gogh’s Provençal gardens](e6635613-bbe6-4df6-83f6-b84533925ab4.md) · *ft*
 - [Former WWE boss Vince McMahon pays $1.7mn to settle SEC hush money charges](2cff61a3-94e9-4821-a6bb-1d81441d8999.md) · *ft*
 - [Titanique theatre review — a deliriously silly musical spoof](830ada62-4b39-4921-83c2-6823c6cbc492.md) · *ft*
 - [Playing Nice TV review — James Norton stars in baby-swap melodrama](b7a2eaf6-f647-41d4-ace4-ff14a77adca1.md) · *ft*

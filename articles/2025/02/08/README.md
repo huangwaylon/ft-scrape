@@ -1,6 +1,6 @@
 # 2025-02-08
 
-42 articles · [February 2025](../README.md)
+46 articles · [February 2025](../README.md)
 
 - [FT Crossword: Polymath number 1,321](504c5225-422c-4c02-855d-9cfd1d9b3d36.md) · *ft*
 - [FT Crossword: Number 17,970](6a07652b-bbce-4a39-89fa-59ac480fc3ce.md) · *ft*
@@ -9,6 +9,7 @@
 - [The HTSI SS25 style special](e6b50ab2-4a32-4299-9086-54aa29c5cb64.md) · *ft*
 - [Tech vs finance: the social wars](caee37a1-cc84-408e-bfa7-b4f30790a29d.md) · *technology*
 - [Scottish cat flap pits SNP against pet power](bf06ca6c-4909-4db2-b735-5e140fec2fbf.md) · *ft*
+- [New era for English cricket as blind auctions attract global capital](ad8c1f35-8847-4d4d-8491-b8e2d215eeff.md) · *ft*
 - [Mexico tries to tame ‘monster’ cartels to please Donald Trump](ad53b687-f344-4240-b669-5bc249821553.md) · *ft*
 - [Europe’s biggest vet group considers London listing](e362b07c-7f48-44bd-beb0-ad20fdee2338.md) · *markets*
 - [The perils of running a cute Italian restaurant on Valentine’s Day](bda5cb4e-51d0-4a3c-aaed-821257aa83d5.md) · *ft*
@@ -18,6 +19,7 @@
 - [What is to become of the Great British Garden Centre?](4986c7f3-8999-4456-a8d8-04aae1ca913e.md) · *ft*
 - [Why Noah Davis is the greatest American figurative painter of his generation](7b966254-652d-48ce-822b-7f0dfb056a02.md) · *ft*
 - [The Aga Khan IV, spiritual leader and entrepreneur, 1936-2025](56d5e4a2-d115-4f74-96e1-cc4170827b50.md) · *ft*
+- [Transcript: Swamp Notes — How far can Doge go?](7184e8a4-7db6-4c3f-aadb-8a6b7aa6b694.md) · *ft*
 - [The real threat to American prosperity](4e3f1731-3d63-4b31-88ce-c3f5157d8170.md) · *ft*
 - [Oscar nominees Fernanda Torres and Walter Salles on Brazil’s 1970s junta and ‘resistance through affection’](e202043c-c8e6-40e7-bfe3-2aa618de64fe.md) · *ft*
 - [Arctic Supremacy](d2e507d5-638e-46a3-9977-f87f6d71b125.md) · *ft*
@@ -40,7 +42,9 @@
 - [Mobile operators look to satellite technology to end ‘not spot’ plague](50a57312-77c9-4210-87b1-fc47adc66b91.md) · *technology*
 - [Federal judge blocks Elon Musk’s access to US Treasury data](33fc209e-761a-42b5-99ac-b6ed131452c5.md) · *technology*
 - [Europe’s emboldened far right lauds Trump at Madrid rally](ffb098ed-60da-4015-b58d-543941c30e1b.md) · *ft*
+- [Lebanon forms new cabinet after three-year hiatus](7b959dfb-2c2a-47eb-8e5f-d377d7ba3c19.md) · *ft*
 - [Canada’s trade minister visits Brussels in bid to boost mutual commerce](bcf6153b-e5e8-4180-b338-793e13520a60.md) · *ft*
 - [Trump has not decided whether to back UK’s Chagos Islands deal](b865a55c-3ced-4c01-a3da-751b0f7a4ced.md) · *ft*
+- [Second Labour MP apologises over WhatsApp messages](b67dd0fb-08a7-4582-81cc-2b1cac782656.md) · *ft*
 - [Activist hedge fund Elliott builds stake in struggling BP](0fe68734-0a90-4824-ba84-8a3cd39a0bc3.md) · *markets*
 - [Scientists warn Trump’s $4bn funding cuts will harm US medical research](028b2df3-2120-490c-a6a4-8af571305507.md) · *ft*

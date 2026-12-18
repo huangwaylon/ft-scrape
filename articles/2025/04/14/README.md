@@ -1,16 +1,75 @@
 # 2025-04-14
 
-12 articles · [April 2025](../README.md)
+71 articles · [April 2025](../README.md)
 
+- [Letter: Older adults are key if we want economic growth](64e26394-9a4d-4592-a837-58ba536f5816.md) · *ft*
+- [Letter: Flexibility, not hygiene, is why I stick with a top sheet](acfee285-6c57-421c-87c6-5cb2c110292d.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](022563dd-a2d6-40c1-96e9-65c5af3b1a74.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](16d928ff-3398-48dc-93e4-a7f7f183b01b.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](30d66397-c276-4bd0-8199-89d4f61cfda7.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](44c64825-26b1-468c-9861-dbec8d4787bf.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](5478a751-507f-4307-965c-b7079f5855ba.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](5cd168e5-44aa-45d8-9556-fe192402120a.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](5fd5a3ab-ac26-4f3a-8d55-945e469e5cfb.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](6130ccc6-b9fc-45bd-bc76-04cf49fafc62.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](63cc787b-fc00-4ce1-b1f8-036896489a7a.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](67cfacf4-0fab-4032-b933-168bdd4e90b8.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](84cbbc46-6ef7-4a5b-a88a-446a89b7c96a.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](9a989a6e-c4e3-457f-8bbb-2fb2337abc2d.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](aea71c35-8628-4f11-935f-7e322e51a747.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](cad89946-81fc-4f71-b8a8-791c6797c508.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](ce919171-2252-4aee-87c3-c8d9d8d4eaa7.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](d6bb84ef-15ad-4cfe-a302-d3de4dbe5a89.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](dbe65b8c-bc8c-4537-876e-6df6bf01ba67.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](dc38a7c7-2a01-4c37-8c8c-9ecee052804c.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](e61ede3a-f195-4cc0-b788-510ac24e1305.md) · *ft*
+- [Xi Jinping warns ‘no winners’ from Trump trade war as he heads to Vietnam](8e88512b-f4e6-4d6b-bbdf-243183b7c61f.md) · *ft*
+- [Japanese companies struggle to meet quotas for disabled workers](ab0763d9-bc3c-4a31-ad84-b400b2f936c1.md) · *ft*
+- [Beyond BP: John Browne on the oil company’s green U-turn](4ed1c4a7-97f3-4c93-bbea-d35dcdc2b16a.md) · *markets*
+- [The squeeze for UK graduate posts hits disabled jobseekers hard](b929cdfc-f37e-4cb4-be40-4cca1e9c3414.md) · *ft*
+- [Navigating public transport and infrastructure to work](ebdf55f4-61b8-45ed-8534-866541f29360.md) · *ft*
+- [Transcript: Martin Wolf talks to Mervyn King — why central banks got inflation wrong](416bbe8c-b3eb-44fe-b201-e8e0672abc33.md) · *martin-wolf*
+- [Is it glass half-full or half-empty for US banks?](2dff791a-01cb-4398-aba2-806424c6d511.md) · *ft*
+- [Meghan, Duchess of Sussex dials up the psychobabble in her new podcast — review](0ea80fd0-1c6b-40bc-a5ef-d95a50ef2cd2.md) · *ft*
+- [Topgolf founders tap investors for high-tech version of game of pool](9df701f0-2214-4fc1-972d-6400fda8a4b8.md) · *technology*
+- [Corporate whistleblowing in the UK needs a shake-up](8dae5f0d-f481-4561-87b0-62066a4beaff.md) · *markets*
+- [UK lenders fret over risk-transfer market after BoE warning](61c56050-cf99-4b66-bcb2-884b74e4eadd.md) · *markets*
+- [My search for a vintage leather jacket](7e11899f-b2e7-413d-bca4-71cbf551982e.md) · *ft*
 - [Global turmoil makes Britain’s productivity predicament even worse](7c0c1127-23f5-435c-88de-67efadaa715d.md) · *martin-wolf*
 - [Why traders — and Trump — should thank the SEC](eb0846f3-ee46-46b8-9d91-6f515ef2a943.md) · *equities*
+- [UK and EU close ranks on defence amid Trump turmoil](34ccf1d2-40e4-41fa-a21a-c3015979dd58.md) · *ft*
+- [We Are Ona are hosting the hottest dinner parties in town. And everyone’s invited](29abe94f-df28-49f0-bed6-24400dbf1bff.md) · *ft*
+- [Italy’s biggest refinery in crisis three years after sale by Russia’s Lukoil](a79f499b-6ffb-4cee-a286-183eb55a447f.md) · *markets*
+- [KKR names former US general David Petraeus chair of Mideast business](260d8d0b-c202-4732-8025-4aeda2739cc4.md) · *markets*
+- [How India’s middle-class debt crisis is threatening growth](8f278011-bb0a-4ef3-a4da-8ce063f5bd64.md) · *ft*
+- [‘We’ve been living in hell’: Russian locals accuse authorities of neglect during Ukrainian occupation](4cc62700-00a8-44aa-a36b-85eda15d9404.md) · *ft*
+- [Can Mark Carney stand up to Donald Trump?](5bdb5140-0266-4d71-b8c9-d19e484a21b3.md) · *ft*
+- [Transcript: Is it glass half-full or half-empty for US banks?](54297e10-064b-428c-b6a4-e3e1f11355bb.md) · *ft*
+- [Letter: Sudan Lancaster House conference must focus on what works](45dbc49e-a00e-4bf5-babb-9b898e51d041.md) · *ft*
 - [Even Cathie Wood thinks the US is entering a recession](daef6c44-cb2a-4d83-828e-863dc50ca26f.md) · *alphaville*
+- [Top pension funds cool on US](00ed82ae-5f5b-45b1-bd7a-01d138d93ba6.md) · *markets*
 - [FTAV’s further reading](af9e5020-73d9-4c65-ad97-545b2dd95420.md) · *alphaville*
 - [The tariff crisis is not existential](096c48e9-a449-44d7-a280-bf9b5d25b211.md) · *unhedged*
 - [Global stocks lifted by US reprieve for Donald Trump’s tech tariffs](3013af31-4c62-460b-86b5-f56530986d67.md) · *equities*
+- [Belgian insurer Ageas agrees £1.3bn deal for UK’s Esure](d79ed545-24ad-49f0-85f6-418a9d9d2b00.md) · *markets*
+- [China says ‘sky won’t fall’ as exports surge ahead of Donald Trump’s tariffs](4507c87d-aeb6-49b3-8bc8-5ce64bfa8ad1.md) · *ft*
+- [Intel sells Altera chip unit to PE group Silver Lake](be5d1b15-6aa7-4189-a27b-5c3a9b15f0d8.md) · *markets* (technology)
+- [Five eye-popping gadgets for the home](c1d43018-2b9b-42ff-beb7-e451f3a1ff8e.md) · *technology*
+- [Sony makes ‘tough decision’ to raise PlayStation 5 prices in Europe and UK](c2a079a0-b57b-43b3-b03c-9dead6ced62c.md) · *technology*
+- [Warfare film review — tightly focused Iraq occupation drama ignores the wider picture](e9e9250d-405e-4f34-96e7-4862d906a350.md) · *ft*
+- [Former Tory MP Craig Williams charged over election betting scandal](ac23d9dd-c92b-4efb-a28e-51b2c77f2af3.md) · *ft*
+- [Neil Woodford plots comeback with new investment service ‘W4.0’](05d8f9a4-8160-44b0-b305-d9b2c97fa091.md) · *markets*
+- [Britain should embrace European and other middle powers](b6b7895f-0627-45d1-b5c3-b4e62bb3c7df.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](d8a50c1d-c279-404f-a6dc-ad9b71ebc4de.md) · *alphaville*
+- [Trump, Truss and the ‘moron premium’](7ccfa198-3eaa-4ae2-9ce6-2a21bbfe4558.md) · *ft*
+- [Donald Trump again blames Ukraine for starting war with Russia](edb590a4-f1b5-4b22-b41a-2dff90ee08c9.md) · *ft*
+- [NY Fed’s survey shows stable long-run inflation expectations](9f578c53-443f-4065-9a6f-8a7aafef2efc.md) · *ft*
+- [Chess: world No 1 Carlsen adds another triumph in Paris Freestyle final](45040762-5feb-40b6-a152-c26dec30db10.md) · *ft*
 - [Wall Street trading giants try not to feel the noise](5d6aee6c-04dc-4f3f-a4a6-96eb385485c7.md) · *equities*
 - [Dark days for the less-mighty dollar](f9025965-cc93-420b-9259-eef25e1f3178.md) · *alphaville*
 - [Leda Braga’s Systematica suffers as Trump’s trade war hits quant hedge funds](62f838e3-3224-4a6d-9945-c04b480c9de5.md) · *equities*
 - [The narrow window for a nuclear deal with Iran](5ba45dac-6cde-43f7-9646-85b77974e40d.md) · *ft-view*
+- [El Salvador’s Bukele refuses to repatriate man wrongly deported from US](dd9467c5-b4c4-48e6-acf0-7f74277ad263.md) · *ft*
 - [US government debt steadies after week of brutal selling](59187230-9b77-4ac6-977d-bc1f608347eb.md) · *equities*
+- [FT Crossword: Number 18,026](4feca048-9633-4c03-bbea-841332da6758.md) · *ft*
+- [UK consumers plan to ‘buy British’ as Trump’s trade war bites, survey shows](7c3fdb48-93d9-44b4-80f2-2c317333d5a5.md) · *ft*

@@ -1,8 +1,52 @@
 # 2025-05-10
 
-4 articles · [May 2025](../README.md)
+48 articles · [May 2025](../README.md)
 
+- [Letter: Aberdonian greens](64fee05e-b091-4fe4-a3b3-16c3d9ea6d66.md) · *ft*
+- [Letter: Earthquakes are rare and thus hard to learn from](f0afe0ad-636d-4988-83f0-e6cc730d7e0c.md) · *ft*
+- [Letter: Fifteen-Love!](ea2e0b53-cd5a-4956-9e52-0854e7602606.md) · *ft*
+- [Letter: The Sex Pistols anthem stirred similar controversy](69fb043b-15cb-4d55-a2dd-a37d015b3eea.md) · *ft*
+- [Letter: Dutch tax tool offers chance to reverse-engineer reform](7c48242d-c6fa-4016-92e6-1f9e78d38f67.md) · *ft*
+- [ECB’s Schnabel says higher prices from tariffs could limit rate cuts](0094a3b3-ad2b-4f0b-9185-3aa0024a5eca.md) · *markets*
+- [Pakistan launches military retaliation against India](ebad770b-b290-4c4f-88e3-a1effdd0c50e.md) · *ft*
 - [Selling of dollar assets signals start of longer-term shift, warn investors](4d7892b3-ec07-4ae9-ae93-dcd34ad42c5b.md) · *equities*
+- [Swamp Notes: Trump takes on higher ed](193f0223-ef6d-445c-a590-30c99a40d37a.md) · *ft*
+- [Is there life beyond The Sims, 25 years on?](989cdb19-b86c-46de-bca7-0024eae62719.md) · *ft*
 - [St James’s Place’s rapid recovery shows the value of aspiration](f2e828be-686f-460f-b8b2-82f455f4de1a.md) · *lex*
+- [My life as a Soviet food spy](43fa219b-3082-4ec8-b308-802d1bf1a0f5.md) · *ft*
+- [The V&A’s search for unity in diversity](9ee9ecc9-01b8-4a4d-b0e8-57d855296c87.md) · *ft*
+- [The consequences of plundering resources from the ground](b480ce9c-f699-4d93-ada7-dae883146a86.md) · *ft*
+- [Does my personality look big in this?](eedcd281-4a86-4281-ae68-df810bd8d97a.md) · *ft*
+- [A wonderfully (and infuriatingly) Parisian restaurant — Jay Rayner reviews Bistrot Paul Bert](1a687a8a-b83f-4b74-9fc6-da0bbc5c392a.md) · *ft*
+- [Gourmet buffet cars, no designated driver — the joys of adult Interrail](de4226b8-8aa7-4ae4-b067-4385a37eb2f5.md) · *ft*
+- [George Simion, Romania’s ultranationalist president in waiting](a8c6d2b6-e5c4-474c-a594-557e82f2ef1c.md) · *ft*
+- [After my father’s death, I came face to face with grief in a painter’s studio](08448100-e402-4423-bb44-8557ec8d79a5.md) · *ft*
+- [France grapples with MeToo legacy ahead of Gérard Depardieu verdict](a7171006-ddc8-4eae-a2fb-0204e8fc3d36.md) · *ft*
+- [Photo London at 10](4a26bcec-ca4d-4141-86f5-df0b4d29ce49.md) · *ft*
+- [The dark world of Tania Franco Klein](90e92440-b65c-4f25-a678-4e952ee64e2b.md) · *ft*
+- [How Trump weaponises uncertainty](f22c96ac-ed0e-4cda-b531-20f1168c7554.md) · *ft*
+- [Biotech billionaire Christian Angermayer: ‘Psychedelics can take away the fear’](a0d949a0-548c-4ba4-8645-0b3d87e9dc14.md) · *ft*
+- [Baklava plagiarism row cooks up a storm](8fc43dcb-c61c-4099-99ce-d01fee409d57.md) · *ft*
+- [Why travel didn’t bring the world together](33e907bd-d6a9-43a2-9d96-c7709fea3a47.md) · *ft*
+- [How a little-known French literary critic became a bellwether for the US right](d3328872-a826-4dcf-ba51-3f8ddcf9e8ff.md) · *ft*
+- [Inside the world’s only museum of forbidden books](8f73d2a4-38fe-43ed-a4ac-83951e72d64f.md) · *ft*
+- [Charmaine Toh’s new take on the Tate](e9dc5b6b-5f78-4def-abd1-f02fe222992f.md) · *ft*
+- [Charity pioneers nature therapy as cost-effective approach to mental illness](a30e242b-c8a4-431a-8076-b9ce7aa18c3f.md) · *ft*
+- [The Hell’s Kitchen room that monitors every subway train in New York](c4b37b1d-fef2-4e09-80ae-a6aeb0e18a78.md) · *ft*
+- [The rise of EV salary sacrifice: is it right for you?](2d36f6f5-d1c6-4c76-92e8-06b5825914f6.md) · *ft*
+- [‘Once spring hits, we take our clothes off’ – musician Yukimi Nagano’s Gothenburg](99568b21-4031-46cc-9039-5f1bd99f15bf.md) · *ft*
+- [Sybil Shainwald, lawyer and women’s health activist, 1928-2025](7e928a0e-2d6b-427e-9a35-b4aeb1740757.md) · *ft*
+- [Eileen Perrier’s portraits of Black Britain](8bf28f8c-5b6c-403c-b631-10f11dfe2d05.md) · *ft*
+- [My week with ‘the Janeites’](99d685c8-1dd5-4017-9568-9b9929a29688.md) · *ft*
+- [Transcript: Swamp Notes — Trump takes on higher ed](74f6dc18-153c-42c9-9e8f-eeac1b0b5292.md) · *ft*
+- [Guggenheim’s Mark Walter builds a sporting empire](0da29481-e57e-4434-ae6a-b6db801cd1b2.md) · *ft*
+- [‘It’s just crazy’: Donald Trump’s push to make Hollywood great again](d922c15a-aa52-48fb-ba7d-7a0cfe3cd855.md) · *ft*
+- [House & Home Wellbeing and Active Living Special](985c0ce3-5f09-4e84-974c-414146f44ad9.md) · *ft*
 - [Things go from bad to worse at Kohl’s](54510217-113b-412e-925c-b783882dc0be.md) · *alphaville*
+- [HTSI editor’s letter: a toast to Sting and Trudie](5faccf98-44af-4622-83da-552c6f624379.md) · *ft*
 - [Rachel Reeves prepares to launch Isa review](2b0a4b5c-3d0b-4a08-84ce-e52236b5c120.md) · *equities*
+- [China and US kick off high-stakes trade talks in Geneva](7b6c2d7b-6d35-433d-8ade-b5b53befed6d.md) · *ft*
+- [US military leaders wade into fight over tax breaks for critical minerals](32112662-6ffa-4b16-ab0f-24430200b3f6.md) · *markets*
+- [Scotch makers toast UK trade deal with India](d2be0b21-4758-48d2-bba5-1e6f78f6b59c.md) · *ft*
+- [Transatlantic antitrust ties fray as US and EU regulators squabble](43491c6d-c6d7-40ae-827b-2fcd61b7ab89.md) · *technology*
+- [India and Pakistan’s fragile ceasefire holds after alleged breaches](559ec37b-f048-4e4c-88f7-a5d6bc086632.md) · *ft*

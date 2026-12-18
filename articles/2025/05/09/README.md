@@ -1,18 +1,88 @@
 # 2025-05-09
 
-14 articles · [May 2025](../README.md)
+84 articles · [May 2025](../README.md)
 
+- [Letter: Employers can’t object if job applicants also use AI](0b6a5e8a-4507-4592-9b6f-9d9732843155.md) · *ft*
+- [Letter: No good bringing a wet noodle to a knife fight](d7885573-e93d-41fc-b214-87a2819bc58a.md) · *ft*
+- [Letter: It’s much like the Nixon shock of half a century ago](2c614742-b2c8-4b95-89f3-72593fbe83c1.md) · *ft*
+- [Macquarie warns of ‘intense pressure’ on global trade](4d8caeee-b74f-4264-bc0c-54b5be9bb963.md) · *markets*
+- [Osaka Expo puts spotlight on gender equality](5e66285b-c14c-47d4-8f0a-89047aa88fb8.md) · *ft*
+- [Supersized jewellery factory opening signals more support for ‘Made in Italy’](29f19e97-7e89-464e-87fd-a67a51e2db92.md) · *ft*
+- [Join the hue: buyers chase the ‘hidden treasure’ alexandrite](1eadf783-921a-47c3-8b8c-df2ed5fd2aca.md) · *ft*
+- [Tudor’s CEO: ‘We decided to put some money on the table’](c655429d-dcb8-4e7a-b72e-50deca72d40e.md) · *ft*
+- [Asian investors fear more volatility after ‘extraordinary’ currencies moves](eef6e98a-88d8-4d04-bace-a7c7a962e22a.md) · *markets*
+- [Annie Warburton: ‘How can Goldsmiths’ Company be good ancestors to the future?’](c7c553d3-4e39-46ac-92c1-662da37c8371.md) · *ft*
+- [My Favourite Pieces: Dirk Schrijvers’ shot in the arm for young jewellers](81532092-d6c1-46ef-9b7e-680a4ab67903.md) · *ft*
+- [Soaring gold prices test mettle of luxury watch brands](c20d9f71-2a4c-487b-ae52-73cd8e94af2d.md) · *markets*
+- [Race for space watches heats up](49fcffda-793e-4c15-a061-2dc961533b77.md) · *ft*
 - [Welcome to the new age of geoeconomics](daf5ce11-c95b-4964-8df1-7463f0f9a81b.md) · *gillian-tett*
+- [Mid-tier law firms increase bonuses for juniors working long hours](e493376a-cfd5-4bd8-bd7e-54f821e5f8e8.md) · *ft*
+- [A lot of companies need to spend a lot of money on themselves](a47fd92c-cf31-4ec8-95df-90e200e556fb.md) · *ft*
 - [Pain trades are inevitable](b78c38ed-bfae-4cf6-a1c6-3fbd04d51382.md) · *equities*
+- [BP rivals run the numbers on takeover of struggling oil major](dd448d2b-4adc-4b1d-8c10-36b840831004.md) · *markets*
+- [The zero‑sum mindset is no mystery](ce35964f-6019-4f65-959c-4ae1419b6995.md) · *ft*
 - [Pension funds should invest more in UK equities, investors tell ministers](661565f9-7dfb-4dff-8f2e-7bf6bd440d9a.md) · *equities*
+- [Until the Democrats are trusted on the economy, they won’t win again](27dff182-c4bf-46a3-b50a-06053bae4f41.md) · *ft*
+- [Substack gets ‘Trump bump’ as subscriptions soar](abc0371c-e5ef-4d72-ada6-bf10df9cc18a.md) · *technology*
+- [Postcard from Tokyo: the romance of heavy industry by night](9cd4b1b2-0616-4a2b-bb3a-16ab3676f3f4.md) · *ft*
 - [Big Tech covets an old-world status symbol: long-term debt](b8bbde6c-0147-4c59-a270-f1355e9d25b0.md) · *lex*
+- [Power prices surge in Portugal as it suspends Spain link after blackout](3875c630-215b-490b-a0a8-c6bcf3cfedc6.md) · *ft*
+- [Military briefing: India and Pakistan test red lines of nuclear rivalry](bd1691da-4e0c-49e8-a112-7f9cec7df162.md) · *ft*
+- [‘Lawfare’ in Spain: the cases against the Sánchez family](ac63b1ca-a37c-4d97-a7d0-7251eb6709e9.md) · *ft*
+- [Are you falling foul of IHT gifting rules?](0378caed-f32d-4f66-89b3-3519fbd482c3.md) · *ft*
+- [Milken’s behind-closed-doors tension](91f9ea77-e80b-4060-9d22-c419ec9f8342.md) · *ft*
+- [US pushes financial regulators to backtrack on climate risk project](c6dca292-ebc0-40a9-93d5-477e3b05e8b3.md) · *markets*
+- [Letter: Reeves needs more than Wall Street cheerleading](4bd27fcd-a401-40be-9d89-265b8979e6d1.md) · *ft*
+- [Letter: VE Day had different resonance for those behind Iron Curtain](13c58035-f903-43e0-97f6-cc68aae5a386.md) · *ft*
+- [EU backs Ukraine war crimes tribunal in riposte to Putin’s war parade](cb419871-07af-495d-ab23-09e4ba0d8ad1.md) · *ft*
 - [FTAV’s further reading](c80d6c35-e913-44db-889a-ed380eecb929.md) · *alphaville*
 - [How Berkshire has changed](ffb69238-0fc4-4c75-a62a-9a86b79a2520.md) · *unhedged*
 - [The periodic US default freak-out has started early](0705aa9d-bfa4-4814-ad7a-66bbc64d1b8b.md) · *alphaville*
+- [Switzerland is primed for the return of negative rates. Will the ECB follow?](165fe073-53f0-4e94-8ddd-3663f7ebd99e.md) · *markets*
+- [Slowing wage growth supports case for BoJ cautiousness](af945169-4483-4771-a219-f5053b31f2a8.md) · *ft*
+- [At home in Italy with Sting and Trudie](6189db21-ea11-4dec-9919-f5eb855da9cf.md) · *ft*
 - [German stocks hit record high as trade optimism buoys markets](db1ee4ee-4d58-4a0a-bdd3-42c3fd90fa2e.md) · *equities*
 - [A Chinese jacket maker is now the world’s biggest company, according to Bloomberg](bf5fd95f-115a-4770-820e-4ead24eb05ab.md) · *alphaville*
+- [US opens foreign investments ‘fast track’ days before Donald Trump Gulf trip](8a0b5ab7-127c-45af-831b-74dfd4d92bbb.md) · *ft*
+- [Ask Shrimsley: Do I tell my friends I voted Reform?](3a88aca1-f303-4051-a4f8-9faf3dd1201f.md) · *ft*
+- [20 ways to dress like an action hero](665d7958-6f1c-41a3-91d2-4f06dae4cdbf.md) · *ft*
+- [Ukraine accuses Hungary of espionage and plots for incursion](27358707-9cfe-4922-a3a1-85d8a07b37bd.md) · *ft*
 - [FTAV’s Friday charts quiz](eae8cb63-61f4-479f-a227-a66254cbc238.md) · *alphaville*
+- [Big US gambling groups take another hit as punters win](b169a6b0-4f9c-486a-8b63-1bc7c32c0af6.md) · *ft*
+- [Binary Puzzle Number 57](2b3e5a29-1c10-42dc-be30-c46e252372ca.md) · *ft*
+- [CoreWeave seeks new $1.5bn debt deal after downsized IPO](453c47ae-997a-458d-9343-aa84370a2925.md) · *markets* (technology)
+- [A New New Me by Helen Oyeyemi — no safety in numbers](24fc1515-c529-4d84-a41e-a226bc0b0e2e.md) · *ft*
+- [Profit vs humanity: AI’s corporate governance debate](78139990-33f3-428b-a07c-422e3dd1b702.md) · *technology*
+- [The rural estates harnessing the wellbeing pound — and paying it forward](ba2c3d35-7428-4e3b-9630-468498cdbbca.md) · *ft*
+- [Sweden’s national security adviser resigns after hours on the job](a8d40b98-0ee5-45b0-9982-0865671daeda.md) · *ft*
+- [Sondheim’s musical Here We Are is a bonkers, sometimes brilliant, final work — review](2f5e3b84-6067-4637-a233-e28accc6dfac.md) · *ft*
+- [UN officials fear funding cuts if they do not join US-led Gaza aid plan](f9d23764-152f-4434-a4bd-48ab0264ad09.md) · *ft*
+- [UK statistics chief Ian Diamond quits](dc983ef0-5509-48d4-91a2-c5876fd9c771.md) · *ft*
+- [Donald Trump says 80% tariff on China ‘seems right’ ahead of trade talks](382e2156-4e82-4f58-86a0-71a512060d64.md) · *ft*
+- [The FT crossword blog: a goldmine for words and phrases](6879db17-a662-4a65-8ddc-5b332c289c89.md) · *ft*
+- [FT Weekend Quiz: William Burroughs’ novel, Katharine Graham and Lenox Avenue](b510d7a5-86eb-4e82-a4da-454426c7b29a.md) · *ft*
+- [FT Weekend Quiz solutions](711a780f-f2ce-48d6-a5a6-4b4721de4074.md) · *ft*
+- [FT Weekend Magazine Crossword Number 741](0f2608bc-af10-44a3-8832-f69b7572e06c.md) · *ft*
+- [Sanjeev Gupta’s commodities trading firm to appoint administrators](e3c6c602-6589-4a4f-b97a-e0d48edf5c08.md) · *markets*
+- [Free FT reader event: Building a financial plan](b7e2db41-5d4e-47dd-a5cc-bb81af475a30.md) · *ft*
+- [Diamonds to detergent: weary consumers brace for more price rises](438b9899-f430-4004-ab16-e11ef25f1f56.md) · *ft*
+- [Reckitt’s plan to sell Air Wick unit at risk of collapse](cec57de5-5dbf-47c3-b648-bbcea075e654.md) · *markets*
 - [United Airlines is rising above Newark chaos](aa722500-c74d-4ac1-9ca4-2ec34ab69d9c.md) · *lex*
+- [Santander rejected £11bn bid from NatWest for UK unit](56458448-fed2-47d1-b157-58cc73d24aca.md) · *ft*
+- [UK and Switzerland open way for direct rail link](93695cc6-9e86-4719-856f-f76c1270de78.md) · *ft*
 - [Weaker economy increases lure of the ‘unsubscribe’ button](d34014ef-a412-490a-83b1-9a45c843dfa8.md) · *lex*
+- [Royal Navy head stepped back after probe into relationship with subordinate](95a4f254-356b-4855-89d9-781eac2cf941.md) · *ft*
+- [Entrepreneurs left in limbo by UK-US trade deal](35e0eea8-7224-4253-93c1-39779264f987.md) · *ft*
+- [David Souter, former US Supreme Court justice, dies aged 85](e4b065c1-bc49-4779-994c-493f7cbe330e.md) · *ft*
+- [Eight must-book tickets for the 2025 BBC Proms](04eba1ce-7720-41e3-b889-d5fc6eebc0c7.md) · *ft*
+- [Brace for disorder as the great power shifts begin](e45091ae-31c7-46b2-95bb-b8197655cd33.md) · *ft*
 - [It was remarkably resilient repo wot won it](75b698bf-31ee-42af-8347-0a74b774e72c.md) · *alphaville*
 - [Tariffs won’t make Hollywood great again](9aefdcfd-37ed-44d0-8ca6-c70cad71d6e6.md) · *ft-view*
+- [The mass delusion of Buffett worship](c858c453-bf69-4184-bcdf-2432601a3914.md) · *ft*
+- [An American pope for the global south](0efff958-7ebb-4260-bc3e-a1885d7b724b.md) · *ft*
+- [Donald Trump signals openness to cutting China tariffs ahead of Geneva talks](7dfe0b0c-aeca-470b-908a-114ae6da51ed.md) · *ft*
+- [The unanswered questions over Donald Trump’s trade deal with Britain](61122669-3a01-419a-b32f-e9babb722cf9.md) · *ft*
+- [UK hits key figures in Russian oil trade with sanctions](29ea334e-3b90-46c9-a4e9-3044d4df40c7.md) · *markets*
+- [Ukraine and allies ready for ‘unconditional ceasefire’ as leaders visit Kyiv](fee55ebc-bea3-49b3-942e-e954df9eed76.md) · *ft*
+- [FT Crossword: Number 18,050](561375e3-8c5e-4f07-be71-6362628858d8.md) · *ft*
+- [Elton John and Dua Lipa urge Starmer to back UK artists in AI copyright row](5a6601f7-a9c9-4f3b-a205-b4f8fe3e688d.md) · *technology*

@@ -1,18 +1,21 @@
 # 2025-03-03
 
-74 articles · [March 2025](../README.md)
+92 articles · [March 2025](../README.md)
 
 - [FT Crossword: Number 17,989](dd1913f8-533c-47de-b443-ab4ae2b8bd0f.md) · *ft*
 - [Toughen UK worker rights bill to curb ‘rogue employers’, MPs say](ae619f4c-597e-49ed-9124-6421525a5b4b.md) · *ft*
 - [Delivery groups rush to open parcel lockers as demand surges](e896727f-0a20-4256-83d8-c46fc3535771.md) · *ft*
+- [Letter: North-South divide](435b4f75-046b-43a1-9eec-754289fb8098.md) · *ft*
 - [Letter: End-to-end encryption — but to what end?](70c72707-0f1f-48dd-be41-3f144c6b7b3c.md) · *ft*
 - [Letter: Having Irish passport was no help to this UK tourist](dd97f65f-cf88-4d25-b206-aee333318f43.md) · *ft*
+- [Letter: How Indonesia’s nickel boom avoids Opec curse](e5ceff1a-395f-488c-945e-dc2223c1570b.md) · *ft*
 - [Letter: America’s history in Europe ‘stood on its head’](5cfbae38-c5ea-46cb-9139-547093dee263.md) · *ft*
 - [Letter: EDF and its ‘acoustic fish deterrent’ commitments](0e7f2de1-a6ab-4538-93a2-59ebf4a02813.md) · *ft*
 - [Letter: Aid community must manage the shift from soft to hard power](81ac866a-c810-4424-8905-e8f79355ba7f.md) · *martin-wolf*
 - [Football’s man in the middle: the Premier League CEO on keeping the peace](ade619c9-7191-4fe2-8ae9-e14992ccc4b9.md) · *ft*
 - [7-Eleven owner set to replace its leader with first foreign chief](8bf24d3a-0fc6-4f18-b334-73a2c405b7f4.md) · *ft*
 - [Europe takes the lead on Ukraine peace deal](896decb1-2f19-4d00-89db-0e8f8ead2a25.md) · *ft*
+- [Cost of HS2 ‘bat tunnel’ 20% higher than previously thought](81008bda-b6d1-4870-b43a-aa308485f313.md) · *ft*
 - [MPs underline risks of toxic lead paint in English homes](f1a50491-9e69-4f89-b5b8-6ff3da53e838.md) · *ft*
 - [How Donald Trump’s tariffs threaten an iconic US pick-up truck](fb55f297-7e29-4215-a67f-4217e1a026d6.md) · *ft*
 - [EU to extend relaxed subsidy regime for energy](ba08708e-36d7-4097-86ae-b86fc0ed553a.md) · *ft*
@@ -24,6 +27,8 @@
 - [How Renaissance Siena changed art history forever](248a39bd-a4e2-41d8-973e-81796b4d3f51.md) · *ft*
 - [How big is the stock market’s America bubble?](80d0ca38-7b15-4432-891d-d9b1d5b080ca.md) · *equities*
 - [How to respond to the realities of a more dangerous world](fded65a7-92e7-4a60-af48-02d33ef53ccb.md) · *martin-wolf*
+- [Is giving old reactors new life the future of nuclear energy?](91784663-eba2-48e6-a0a3-47e04774c5c0.md) · *ft*
+- [Drugmakers prepare to sue EU over tax to pay for wastewater clean-up](8589fa20-3bf5-4704-b47b-489f1f1eeb30.md) · *ft*
 - [The look of Italian fashion now](825c3ca8-1d12-4a07-91d1-96575bbff965.md) · *ft*
 - [Six suspenseful new thrillers — from wartime Whitehall to present-day Washington and Kyiv](ce925a51-9e37-41aa-ae4b-150521b21ec0.md) · *ft*
 - [Monica Lewinsky takes back her own story in arresting podcast Reclaiming — review](ef7ae052-b624-4f6a-8051-f11b0c6e9807.md) · *ft*
@@ -32,6 +37,8 @@
 - [Transcript: Europe takes the lead on Ukraine peace deal](475c8b63-5656-4196-8868-06cf0bfe49b9.md) · *ft*
 - [China’s $1 bubble tea chain soars 43% in Hong Kong debut](c20bc216-1d95-4df2-a787-407d2b5d47fc.md) · *markets*
 - [‘Anora’ triumphs with 5 Oscar wins including Best Picture](5d75ed67-889f-49d6-b961-b3d9a4ad9169.md) · *ft*
+- [Monetary Policy Radar preview: European Central Bank’s March meeting](b7a5f523-3761-465a-aebb-ae6318264f2d.md) · *ft*
+- [Europe juggles protecting Ukraine with rebuilding its own defences](efba8fc4-3e35-4a2c-b0aa-387b2f342f57.md) · *martin-wolf*
 - [We did a fancy exhibition of charts. Here’s how to get your hands on one of them](ff3c7c59-779d-4aec-9c49-840853cdb433.md) · *alphaville*
 - [Innovations may be a costly trap](7847b48d-5c1e-4f4a-a87c-6fc7a9e2ba06.md) · *markets*
 - [It’s not all Trump’s fault](3b4b9657-ba96-4692-a8f2-8d40d39065d3.md) · *unhedged*
@@ -41,6 +48,7 @@
 - [UK distances itself from Emmanuel Macron’s Ukraine ceasefire proposal](0176c657-ce1a-4e48-94e2-c40a737a94cd.md) · *ft*
 - [Keir Starmer needs to come clean on domestic and foreign policy costs](73a2be56-3423-4152-bd45-6487f242af43.md) · *ft*
 - [Kremlin says western unity is falling apart after Oval Office row](8604ecd8-84ed-4469-b329-5707b0977a6c.md) · *ft*
+- [Guggenheim and Legendary billionaires create $40bn pot to make AI bets](9f670b45-5aeb-4513-92ea-61e27248a968.md) · *technology*
 - [Oscars actors embrace ‘method dressing’ with daring looks](26a803dc-3064-49bc-9d88-93dca1797470.md) · *ft*
 - [Eurozone inflation falls to 2.4% as underlying price pressures ease](d6bc5fdd-8b80-4255-91ff-c375d7498189.md) · *ft*
 - [Banking’s critical functions are vanishing into the cloud](7de594be-605c-407e-bf63-fb119d2513bc.md) · *alphaville*
@@ -48,15 +56,23 @@
 - [Latin America recognises the familiar ‘caudillo’ in Donald Trump](3faad037-f267-46ea-b33b-10d20fb20061.md) · *ft*
 - [February inflation data offers little support for Eurozone hawks](3233d686-4c53-43c1-bc74-424d1a7b293d.md) · *ft*
 - [Europe has bought Zelenskyy some time](2e908d56-603b-4e60-b70c-7d2d5bda8ec5.md) · *ft*
+- [Peter Thiel-backed fintech Ramp nearly doubles valuation to $13bn](458a96ba-e022-4b06-b028-b4bc41a969b6.md) · *markets* (technology)
+- [Jonathan Haidt: Parents are coming for the social media companies](7adb7ba1-03cb-4cb8-af88-ede25ce9cd43.md) · *markets*
 - [Turkish inflation falls below 40% to set up further rate cuts](0c94d876-2b5e-4531-9626-2cee404debb7.md) · *ft*
+- [Top US grocers announce CEO exits on same day in wake of failed merger](abfc0163-bdfe-4351-bd8a-4e5229781971.md) · *ft*
 - [Portfolio trading — now also A Thing in European bonds](ef21c9a1-ae27-4ba3-82a9-16be19a774b0.md) · *alphaville*
+- [Donald Trump’s tariffs loom suddenly through the fog of trade war](f4bc9582-327e-4bdf-9681-4e0f22628eec.md) · *ft*
 - [Private equity needs a new IPO playbook](424d1eee-80da-4b26-818f-7ea32256d680.md) · *equities*
 - [At least two dead after car driven into crowd in German city of Mannheim](41df7776-603a-4a1a-b5ac-b561bc597e74.md) · *ft*
+- [Chess: Memories of world champion Boris Spassky (1937-2025)](451eb878-52d0-4043-9489-0ffb75627b71.md) · *ft*
 - [Snowy Day and Other Stories — surveillance and paranoia in South Korea](25de7706-4f11-4ff4-8eab-a1b142e46672.md) · *ft*
+- [EU eases emissions rules on petrol cars to help industry](4a57211a-b8fa-408d-b222-0e35d0e75f36.md) · *ft*
 - [What next for Ukraine?](89859469-4b81-4f22-a397-d7a8cd31bd42.md) · *ft*
 - [Investors should be wary of analyst ratings](4f281dc1-9314-44ab-b916-6684c947c4fe.md) · *markets*
 - [Chief of Microsoft-backed UK tech unicorn Builder.ai steps down](f8882c90-ef69-4a62-aecf-9d3725aca6b3.md) · *technology*
+- [TSMC unveils $100bn US chip investment](bec74539-098a-48dd-b0e6-7c33f9d5835e.md) · *technology*
 - [Martin Wolf talks to Adair Turner: Can the world decarbonise fast enough?](16521e57-a860-45b4-8bff-cbf9e6f4c29b.md) · *martin-wolf*
+- [Get Millie Black TV review — Kingston-set police thriller is an intricate human drama](1b02c0f6-1e29-4a27-b786-7092f1ef988b.md) · *ft*
 - [Wood Group taps Rothschild for refinancing talks](177da3f2-4d77-41aa-bea6-d51296bb1f88.md) · *markets*
 - [And the FTAV charts quiz winner is . . .](52fecb55-45ab-4b57-8c10-2e1140febeaa.md) · *alphaville*
 - [Cal-Maine Foods’ revamp could give M&A bidders free range](f319c73b-b8cc-4da2-bd56-d8dbd64bf58b.md) · *lex*
@@ -70,9 +86,11 @@
 - [Bayer’s turnaround man faces ‘crucial’ 12 months at ailing conglomerate](534a70d5-1c64-4644-b25c-5b70187c5f9f.md) · *ft*
 - [US manufacturers report fall in orders as growth expectations tumble](9c728717-54da-4d29-a338-59c0ceacd840.md) · *ft*
 - [Europe must be prepared for Trump to walk away](6a706a9f-30b8-413c-a1fd-86579475f54a.md) · *ft-view*
+- [Donald Trump renews attacks on Volodymyr Zelenskyy over US backing against Russia](33dee92b-f6cb-4239-b287-573902a15b24.md) · *ft*
 - [Donald Trump confirms he will impose 25% tariffs on Mexico and Canada on Tuesday](46b775e8-9f29-4a56-ae50-757b4c751fa9.md) · *equities*
 - [Americans apply for UK citizenship in record numbers](e20a2ea0-0fa0-4b6c-a487-05030f4a4c93.md) · *ft*
 - [Europeans move towards seizing €200bn of Russian assets](6536f4c4-42ce-4d8e-a063-5b7f708e7303.md) · *ft*
 - [FTSE UK indices to include shares priced in foreign currencies](01531353-ae96-437b-928c-e74e82d1413d.md) · *equities*
+- [Oil prices fall after Opec+ confirms crude production increase](d10a6888-f917-46cf-834b-20f67a5c60c3.md) · *markets*
 - [FirstFT: Trump tariffs hit global stock markets](9e51fa40-46f2-468b-a849-4431f964c5e8.md) · *ft*
 - [Trump still attacking Zelensky following weekend meeting squabble](c6289b0e-e7d9-4a0a-a007-431fc0d44062.md) · *ft*

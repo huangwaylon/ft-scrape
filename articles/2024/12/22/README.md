@@ -1,6 +1,6 @@
 # 2024-12-22
 
-68 articles · [December 2024](../README.md)
+70 articles · [December 2024](../README.md)
 
 - [Sunday Number 72: News Puzzle](cb95ea28-09d1-4d4c-8016-4f9e194f32d3.md) · *ft*
 - [Australia’s social media ban for under-16s faces fake ID problems](d9ec13e2-4501-40ec-99fc-994ea07684ca.md) · *technology*
@@ -16,10 +16,12 @@
 - [Trump and the power of Mar-a-Lago](b7f29a6e-4db8-4e08-a1a5-092ffb2fec37.md) · *ft*
 - [Donald Trump’s transition team seeks to pull US out of WHO ‘on day one’](e6061ed5-2703-4b8a-9948-a557aaaf52c2.md) · *ft*
 - [Lessons from a cultish London bakery](73682eef-dd4e-4131-91b8-7a8c18b1d599.md) · *ft*
+- [German election 2025: What are the main campaign pledges?](2e47f386-f702-42dd-ac9f-2ff3cbbfbe2c.md) · *ft*
 - [Accounting firms fear discrimination claims under US licence reform plan](fe2b6605-798f-4720-85b1-930d70acaa72.md) · *ft*
 - [How the US can overcome China’s gallium ban](85c875f7-f7c7-41d6-b635-fd7a51074a34.md) · *lex*
 - [Google’s push to re-establish lead in AI boosts investor confidence](3a3f8c9f-90fd-4e2f-94c4-b9977438e911.md) · *technology*
 - [We Three Kings — popular carol has been subject to mischievous variations](e7a31a82-6507-48b2-9a8e-812435851845.md) · *ft*
+- [Year in a word: Incumbent](c1dae441-db8f-42de-b2ad-7b9550ff5664.md) · *ft*
 - [Pubs embrace festive boost ahead of tough new year](822f803b-7a43-4d91-9ecb-5a3d22978559.md) · *ft*
 - [Sweden criticises China for refusing full access to vessel suspected of Baltic Sea cable sabotage](9094dcc4-b0f8-4191-b6f6-d1196a5f2822.md) · *ft*
 - [How to solve the mental health crisis in the workplace](cf0a5290-df33-4532-8844-afaf3727608a.md) · *ft-view*

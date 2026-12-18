@@ -1,34 +1,52 @@
 # 2025-03-09
 
-30 articles · [March 2025](../README.md)
+48 articles · [March 2025](../README.md)
 
 - [Sunday Number 83: World Puzzle](07950ebb-8eaa-4adc-9f6f-a310cccc1473.md) · *ft*
+- [Bridgestone and Michelin test advances in puncture-free tyres](3afcfe83-c5c0-4db3-b781-a0ef2d8d8f89.md) · *ft*
 - [Businesses bemoan Indian ‘tax terrorism’ and red tape](ac3e2fd0-4697-48b4-9bf7-6c2d7d02247e.md) · *ft*
 - [Umbrella — Rihanna had to fight hard for her 2007 hit](501d2efb-660a-4732-904f-de9de0a14ec6.md) · *ft*
 - [La DoubleJ and Mother want to boost your mood](e5a5f665-ce68-4ae7-834f-9eb768eb4779.md) · *ft*
 - [Greggs is no longer on such a roll](d6520f74-0ee5-4e13-8498-f5389dab3896.md) · *lex*
+- [European telcos find growth elsewhere as Brussels mulls deregulation](f508d783-8f18-4f56-b041-e6493283be3d.md) · *ft*
+- [Berlin’s about-turn can get Europe more bang for the buck](792ae6c9-57dd-45f8-b84d-a68b02d4edf7.md) · *ft*
 - [World’s biggest miners cut back on exploration investment](7e3eec00-d140-45ef-aa08-41983ca0d793.md) · *markets*
+- [Hikma races to launch generic versions of blockbuster obesity drugs](3f03b203-72a8-4921-9ecc-0c9ea9ec0f62.md) · *ft*
+- [Son of Brazil’s indicted ex-president Bolsonaro lobbies Trump camp](577d44af-c3b2-4741-9eba-b348e0fc4ea6.md) · *ft*
 - [US law firms’ London expansion drives record number of job moves](8333eb69-e81b-4086-9faf-7cf31e483dc8.md) · *ft*
+- [Renato de Albuquerque on collecting Chinese ceramics — and his quest for the perfect pair of eagles](475a7f28-31de-4479-b081-a02281b03c43.md) · *ft*
 - [Can upmarket British fund boutique Ruffer recover its allure?](9e13958f-f990-45f2-9d14-81debf687812.md) · *markets*
+- [The Gulf state purging tens of thousands of its citizens](03f51141-ddde-439e-ba57-e82f5ffb2696.md) · *ft*
 - [Martin Gilbert rules out selling Revolut stock as he backs share-buying fund](b6fbb0b6-e55c-4a45-8187-5c4266e5e192.md) · *markets* (technology)
+- [Qatar Airways’ breakneck growth will slow after next big plane order, says CEO](ed886915-7548-4856-bb95-3fead41f2190.md) · *ft*
 - [Can the US switch off Europe’s weapons?](1503a69e-13e4-4ee8-9d05-b9ce1f7cc89e.md) · *ft*
 - [US makes fresh push for World Bank to back nuclear power](e5e497a3-0c61-46a2-9a50-91757e7f1a61.md) · *ft*
+- [Saudi Arabia lifted a ban on cinemas. Now it just needs people to turn up](beb49621-c8d9-475a-aeea-2a820a0d5b2f.md) · *ft*
 - [Sadiq Khan backs plan for new basketball stadium for London Lions](c8c6011a-24f0-4d04-bf7a-19ded92bbec9.md) · *ft*
+- [New UK planning rules aim to halve approval time for major projects](aa3aa798-3f81-49cc-a32e-9988da74480f.md) · *ft*
 - [Virgin Group looks to raise £700mn to fund Eurostar rival](22405cfe-ce14-4c16-b989-02d8018193ca.md) · *ft*
+- [The crafted home: woven willow lampshades with theatrical pedigree](c19308b1-bbd2-42dd-99c0-0e408defe54d.md) · *ft*
 - [How to read Jay Rayner’s FT restaurant reviews free for 30 days](e184e9a4-d653-41ff-9fd5-c9ddc0064e00.md) · *ft*
 - [Chinese investors privately take stakes in Elon Musk’s companies](66857e1e-a217-4ddd-8332-d9f0f75aa459.md) · *technology*
+- [Canada to choose new leader to face Donald Trump in trade war with US](1d2038a1-0415-4b86-a1e2-a0126bbbc094.md) · *ft*
 - [Japan seeks tariff reprieve after Donald Trump questions long-standing defence pact](cc44d549-8c7d-4dbd-9eb7-3afce77210ea.md) · *ft*
+- [US lumber prices slide on Trump’s Canadian tariffs delay](a6f3148d-8c69-40a8-a694-8f26d77730ab.md) · *markets*
 - [US condemns Syria violence after hundreds killed in sectarian clashes](e702c71d-a56a-4eda-baad-3800c6ac2a76.md) · *ft*
 - [How to cut Britain’s rising welfare bill](cd3624c3-bc14-4727-84d9-6e02a8514063.md) · *ft-view*
 - [Is euro-dollar parity now off the cards?](b326d617-f1b7-47f9-b469-eb9ef7aeb268.md) · *markets*
+- [The US economy is heading for recession](078780dd-16e0-45e4-b281-c70d59cc07ee.md) · *ft*
 - [Ukraine loses ground in Kursk as US cuts off support](05130a07-44c3-4b47-87e0-036fe645b1ff.md) · *ft*
+- [Israel to resume Hamas talks for first time since Donald Trump took office](336c35d3-cb4c-428c-bdde-e75dcd7b4802.md) · *ft*
 - [Only 36 companies account for half of global emissions, report estimates](7ba9da9c-2bba-4c0d-8ea0-ba907325a611.md) · *markets*
 - [School economics class: How to cut Britain’s rising welfare bill](5b66c1d9-5122-4d0d-9c9f-694eb828f3e8.md) · *ft*
 - [Trump does not rule out recession as he rejects business fears over tariffs](d7d2f3f4-d681-4a3a-974c-ff2885e98663.md) · *ft*
+- [Bain and WPP to break up research company Kantar](99788b93-37bb-46db-b874-6473ca32ac1a.md) · *markets* (technology)
 - [China returns fire in Donald Trump’s trade war](0d99c888-d7a2-4c0c-9efb-0114a48825b9.md) · *ft*
 - [Romania bans far-right frontrunner from presidential election](dad829ce-3988-430b-b009-88a727a4d28d.md) · *ft*
+- [Ukraine seeks to persuade US to resume aid in high-stakes talks](842692b9-ffa3-422d-9343-0d7cd0b2392d.md) · *ft*
 - [AI frenzy leads US venture capital to biggest splurge in three years](321cd530-477d-45b5-80f6-16404b7201fb.md) · *technology*
 - [FirstFT: ‘Canada will never ever be part of America’](a1219e3e-9549-4a4d-80d6-781085659dac.md) · *ft*
 - [Mark Carney to replace Justin Trudeau as Canada’s prime minister](df86ab14-5b02-4992-9afc-c694be0b7fb0.md) · *ft*
 - [Can Mark Carney win an election in Canada and a trade war with the US?](a4519010-7ef7-469c-a194-cc6bfbc6fceb.md) · *ft*
 - [Two-thirds of arms imports to Nato countries in Europe come from US](d3214157-639b-4743-ab29-9af662d47ec5.md) · *ft*
+- [Business school professors’ picks](084d0e62-b87b-44dc-90a9-b16cf463aea1.md) · *ft*

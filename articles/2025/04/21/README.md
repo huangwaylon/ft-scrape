@@ -1,11 +1,49 @@
 # 2025-04-21
 
-7 articles · [April 2025](../README.md)
+45 articles · [April 2025](../README.md)
 
+- [Letter: A title for the docudrama?](92634e45-69cc-4cbf-9b9e-804b847b7d35.md) · *ft*
+- [Letter: Why Britain has one of the world’s top fiscal watchdogs](59a695b5-0af9-408c-b764-0826429019fa.md) · *ft*
+- [Letter: PFIs will make British Steel look like a sideshow](a5b7fee0-b951-4aef-a881-390d32b897de.md) · *ft*
+- [Western carmakers plot China comeback with local knowhow](4171d7fe-6843-4ce1-8600-2023dfdc5718.md) · *ft*
+- [Business school professors’ picks](a936b5d4-8c5b-44b1-8240-868c97a5c1f0.md) · *ft*
+- [Show some respect. No more checking texts in important meetings — like mine](bdce5792-2457-4101-9ffa-aa0fa5ed26b1.md) · *ft*
+- [Donald Trump’s inaugural committee raised record-breaking $240mn](7b0e136a-e3f6-4943-83c5-6b6efce4db26.md) · *ft*
 - [Martin Wolf talks to David Autor: could AI be a bigger threat to US jobs than China?](d7de33f3-2692-43ab-b0c5-d455b9d09e4d.md) · *martin-wolf*
+- [How tariffs are affecting luxury goods](d8d65670-2cce-4d54-a005-58953dcb5b48.md) · *ft*
+- [European telecom groups line up deals in hope of looser merger rules](0834f6ec-5343-4ed4-8715-df1d130a07d8.md) · *ft*
 - [Halfords’ hard pedalling could steer it towards a takeover](53331b09-8d75-4cff-8d57-f6145bf28253.md) · *lex*
+- [‘I Humbly Beg Your Speedy Answer’ — the agony aunt’s origin story](ef65caaf-0ad8-47be-89e8-eb1afe1b6d84.md) · *ft*
+- [The Swiss Alps ski village that is luring nervous Americans](c3dba7e4-244b-4ff8-aa3a-8783d6a01f7e.md) · *ft*
+- [Saudi businesses turn to solar power as kingdom cuts energy subsidies](f6dc634b-6ad8-4011-999a-a3d966542446.md) · *ft*
+- [Read my tulips: how to make them bloom year after year](269c2343-8567-43f7-9547-034e058e0967.md) · *ft*
+- [The pluses and pitfalls of US bank deregulation](d03e35ba-a245-412e-9458-f685a56c7147.md) · *ft*
+- [Veteran NHS manager to head Department of Health in Whitehall shake-up](e062f578-eadd-4ccc-8028-3b1e945e2332.md) · *ft*
+- [Crypto casino takings top $80bn as gamblers bypass blocks](66f879c6-e51c-4e9d-91ba-b15eecac45c1.md) · *markets*
+- [US tariffs on pharmaceuticals risk shortages of lower-cost generic drugs](b5ed8bf5-fdd2-462b-a92c-96f0d985a685.md) · *ft*
+- [Swiss private bank EFG courts wealthy Asian clients in London](52f861e3-f1bc-46a0-ac7c-c2419cbc183b.md) · *ft*
 - [India’s retail stock investors keep faith despite foreign outflows](25cac131-16f5-4819-aa79-ca2ea51d31cc.md) · *equities*
+- [What will an emboldened Netanyahu do next?](f7f43ca2-f3f2-4159-bf64-b49f64eb8199.md) · *ft*
+- [I’ve changed my life with a bespoke VW Transporter](6138bcb5-21cf-4398-b902-53f8ae21e0ae.md) · *ft*
+- [US and Philippine forces to conduct ‘full battle test’ in South China Sea](c680b509-1f3a-4725-a883-52e4e23b8fa7.md) · *ft*
+- [Transcript: How tariffs are affecting luxury goods](c0c1215a-116d-4afd-8432-d4cccc53f544.md) · *ft*
+- [Letter: All comes out in The Wash](dcd338c2-b39c-4285-884c-666bc5e32857.md) · *ft*
+- [Letter: Europe’s Treasury bonds give it real leverage](a462bc05-1292-4367-8410-d48dfc7157ce.md) · *ft*
+- [Beijing warns countries not to act against China in trade deals with US](d3b4ec1b-671f-4287-8cf4-4d10028ccdbb.md) · *ft*
 - [US stocks and dollar sink as Donald Trump renews attacks on Fed chair Jay Powell](1cd3d21c-a3eb-43a4-b174-cbab1304b282.md) · *equities*
+- [China pulls back from US private equity investments](478c1c64-8923-4ec2-858d-670b30ae44f9.md) · *markets*
+- [Pope Francis, reformer of modern Catholicism, 1936-2025](424ee29b-4715-4fb9-abdb-c7754d835adc.md) · *ft*
 - [Harvard faces an existential test of its financial brainpower](ba40ae96-2687-4d81-a4b9-27d45cca2ae2.md) · *lex*
+- [Fall in UK company pension contributions sparks calls for review](64cb7627-5052-480e-9ece-ddc304f81ec7.md) · *ft*
+- [China’s CATL says it has overtaken BYD on 5-minute EV charging time](b4c868aa-28e7-4f35-8357-88e59a4fa9c2.md) · *ft*
+- [Trump, Vance and the attack on American universities](c46e83ef-9d4a-41b6-951c-1789905db534.md) · *ft*
+- [Will the World Bank’s climate push survive Trump?](b600d65d-7a53-405e-b58e-4abb6b888239.md) · *ft*
+- [Britain to boost explosives production to cut reliance on imports](02cd0dba-870a-47ea-ab19-8c760b18bd0e.md) · *ft*
+- [White House stands behind Pete Hegseth over new Signal chat allegations](9851c63e-9f41-4774-a37c-2c8c8bd0c62e.md) · *ft*
+- [Israeli intelligence chief says Benjamin Netanyahu told him to defy top court](2e72ba5b-aad9-4ab2-a968-1d9bafcaadd0.md) · *ft*
 - [Pope Francis taught the virtue of self-aware leadership](0592d70b-ec67-4467-85f3-4db614d54ac1.md) · *lex*
+- [Who could be the next pope?](ce3b3792-6b22-4aed-896f-c0bd71fb314b.md) · *ft*
 - [The legacy of a compassionate reformist pope](840c9096-8890-44e6-9e6c-769dca291851.md) · *ft-view*
+- [FTC sues Uber over ‘deceptive’ subscription service](85380603-f547-4732-91d4-df09e49f6085.md) · *markets* (technology)
+- [FirstFT: Gold hits new record as Trump renews attacks on Fed chair](a2b4e73c-b745-4a81-bf7d-8e1a148c5538.md) · *ft*
+- [Nomura to buy Macquarie asset management units in its biggest deal since Lehman](e5c4e302-abc3-4a05-9903-e70aa9681319.md) · *ft*

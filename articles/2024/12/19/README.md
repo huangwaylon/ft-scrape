@@ -1,6 +1,6 @@
 # 2024-12-19
 
-146 articles · [December 2024](../README.md)
+147 articles · [December 2024](../README.md)
 
 - [Trump threatening more tariffs](340e4573-010b-4f12-b24d-ddd94d70a764.md) · *ft*
 - [Donald Trump’s tariff threat adds to fears over China growth](5e5aaef6-1f40-40ea-9cc9-1a4d0088101a.md) · *ft*
@@ -97,6 +97,7 @@
 - [Big bets on AI point to venture capital industry’s shift](509feb0e-1fe3-4838-818c-cb33b49008bc.md) · *markets* (technology)
 - [Why UK water regulator’s decision on bills is set to stoke turmoil](921610e9-0604-4ab4-9ac3-cc8ee9292789.md) · *ft*
 - [Sudan’s unfolding humanitarian crisis](dedeedba-9a56-463d-a998-b853f928abfd.md) · *ft-view*
+- [Luigi Mangione faces federal murder charge in UnitedHealthcare killing](56d2507a-2131-44b8-bef8-893b48906f02.md) · *ft*
 - [Thérèse Coffey and Rachel Maclean in line for peerages](b5a19dab-be1d-4037-b586-bdae592c6876.md) · *ft*
 - [US government shutdown looms after House rejects Donald Trump-backed funding bill](c42ec427-307a-4fe2-a4b7-9a1fce2de30a.md) · *ft*
 - [Renewed inflation fears stalk central bankers as markets shudder](d59cef91-b3a8-49fe-ab89-51e213fa0cd8.md) · *ft*

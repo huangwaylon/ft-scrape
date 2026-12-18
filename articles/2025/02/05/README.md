@@ -1,15 +1,19 @@
 # 2025-02-05
 
-97 articles · [February 2025](../README.md)
+110 articles · [February 2025](../README.md)
 
 - [Letter: Your photograph of a Jeep Rubicon got me thinking](761d3af7-b972-49a8-91c4-263083086f5a.md) · *ft*
 - [Letter: Maths is key in the race to create artificial intelligence](00c035fc-2b74-41ee-ad41-8b04c08b3b22.md) · *ft*
 - [FT Crossword: Number 17,967](57a04159-2f96-4ac7-967a-fe6bc380e469.md) · *ft*
 - [Letter: Did this bizarre 1872 novel prefigure AI and crypto?](4f370020-2773-4a38-b3fe-b4bf73a77eaf.md) · *martin-wolf*
 - [Letter: Here’s how to overhaul frequent flyer programmes](518b4c00-4251-4545-a3b3-a8ad703b29eb.md) · *ft*
+- [Letter: Equivalence can be a quick win in Britain’s EU reset](1ab42a47-64aa-41b3-85b5-0cae5d818cfe.md) · *ft*
 - [Letter: America First could be an opening for global south](56c1d5bd-42be-4a90-92ea-b0171ae59f4a.md) · *ft*
+- [Donald Trump says US will ‘take over’ Gaza Strip](21579349-163f-4337-8e47-1ca8e1bb9741.md) · *ft*
 - [Letter: Today’s weather — you’ll never see its like again](58e3797c-1113-4b99-bce6-f7c985de5d89.md) · *ft*
+- [Letter: Lagarde and von der Leyen were depressing reading](1987ba8b-63cd-4ca5-9f2e-4a5d44a93062.md) · *ft*
 - [Letter: Companies with a dominant shareholder have a mixed record](efa128ba-c0a1-4fe0-a1d9-76a6c212d88e.md) · *ft*
+- [‘When you’re the pot of gold, tariffs are very good’: Donald Trump unleashes 72 hours of trade chaos](7da5d310-917f-4ac5-b1cd-99d9beab9239.md) · *ft*
 - [US Treasury moves to quell fears of Elon Musk taking over payments system](bb4090b8-f837-4642-89df-06494d8523d6.md) · *ft*
 - [Aga Khan, philanthropist and leader of Ismaili Muslims, dies aged 88](096d51f6-fd87-4b41-9197-768d3c4abf00.md) · *ft*
 - [Nissan’s board rejects $58bn merger with Honda](85008f9a-b8ed-4600-ae8e-4dd8659d7a65.md) · *technology*
@@ -25,6 +29,7 @@
 - [The post-pandemic investment cycle: winners and losers](444ab175-e474-4dc8-b27f-9a1a123b69d0.md) · *ft*
 - [European airlines push back hydrogen ambitions](54934cb4-4fdc-43af-bc68-5ea12f78bf27.md) · *ft*
 - [EU prepares to hit Big Tech in retaliation for Donald Trump’s tariffs](7303e57e-67ca-477a-8d00-8d5213f7120c.md) · *ft*
+- [Abrdn and JPMorgan move to bolster European active ETF suites](1eea3f26-0d56-4834-9024-c1438ead8bb8.md) · *markets*
 - [Ukrainians in Britain weigh up their future as visas expire](77957353-3b80-49b6-9f20-d29b3605049d.md) · *ft*
 - [Rebuilding a wardrobe: what if you had to start again?](c2da5e7e-3965-4819-abee-f78632eb68ef.md) · *ft*
 - [The country that emigration left behind](4f6f0d6a-80e1-405a-82d9-eaae0c83202d.md) · *ft*
@@ -42,6 +47,7 @@
 - [Netflix bets on live sport in next big battle for subscribers](e6357280-4fd4-4f15-b44b-e3279904c5b1.md) · *technology*
 - [Five bars for a quiet midweek drink in the City of London](ffb311c3-7004-4a7b-b8d1-f138e89a237e.md) · *ft*
 - [Transcript: Why Big Oil is resisting Trump’s call to ‘drill, baby, drill’](0dd25bf4-cdec-444f-a078-6d9b70ed5bb4.md) · *ft*
+- [Toyota raises profit forecast and aims to double down on China](b91cb6a7-d24f-4b71-8de4-58124465f592.md) · *ft*
 - [USAID staff placed on leave and ordered home from overseas posts](a45b1a6a-15a6-4ee0-b2ce-8607c8c046da.md) · *ft*
 - [State capture by South Africans: a comparative history](6f23ae9a-95de-4609-b833-39614cafb6ae.md) · *alphaville*
 - [How the EU’s united front against Trump’s tariff threat could crack](49e27a15-c6e3-483a-92a5-28ff05b5dd06.md) · *ft*
@@ -61,6 +67,8 @@
 - [Recipe: Feta and winter greens in a (very easy) free-form pie](2cc8ea1e-17a6-48db-b318-5649bb42ecda.md) · *ft*
 - [How to make glitter eyeshadow look chic](7858416f-239d-44c3-9b76-9639f386b28a.md) · *ft*
 - [Europe’s illiberal strongmen sit on volcanoes of public discontent](c1945e82-4ec0-467f-8451-5d9ce7abda4e.md) · *ft*
+- [‘Inconvenience regretted’ as Mumbai tries to monsoon-proof its roads](32e1875a-23d8-48d2-b5c5-ef535b5e6dd2.md) · *ft*
+- [Donald Trump calls for ‘nuclear peace agreement’ with Iran](5ded3656-2455-49ff-9663-a43dbe8d1064.md) · *ft*
 - [The deceptively negotiable Donald Trump](f0d86285-e98e-4aee-8179-7edb6e3499ae.md) · *ft*
 - [Disney boosted by strong showing at holiday box office](3cb1f3eb-3122-4be8-a998-fc2104e085c8.md) · *technology*
 - [Uber shares fall as strong dollar hits bookings outlook](936767e2-1c6b-428f-b137-ad1b1809df81.md) · *technology*
@@ -68,6 +76,7 @@
 - [Legal sector pro bono work comes under strain](24352628-e687-4f4f-8330-e9b85e6a5b9f.md) · *ft*
 - [Benjamin Netanyahu vows to restart war in Gaza](a8ec7bd0-5e0b-4b64-b12b-bc7abb711509.md) · *ft*
 - [What would be in the MAGA Fund?](18c06f51-5162-4cf1-8301-c5b85b4a0aab.md) · *alphaville*
+- [The Boy from the Sea — myths and masculinity on Ireland’s west coast](9df52cd7-f2fd-409e-ae3f-cec30225f779.md) · *ft*
 - [KKR-backed Cotiviti nears deal for rival healthcare data group Edifecs](26398eb5-3306-4512-a3ed-820f5d10d140.md) · *markets*
 - [Labour reinstates four rebel MPs after seven-month suspension](8b31ff0d-77ff-49d8-b256-95a82df91971.md) · *ft*
 - [EU probes Shein over consumer protection](067ba5bb-4da3-42fc-a57b-9dd27a8f9255.md) · *ft*
@@ -76,6 +85,8 @@
 - [Japan’s lenders have turned the corner](b494e819-9e60-4150-acd6-38e8d63f12ea.md) · *lex*
 - [Javier Milei to follow Donald Trump’s lead and pull Argentina out of WHO](05605adc-b972-444d-8848-f1b0bb7bfae4.md) · *ft*
 - [British Airways backtracks on overhaul of frequent flyer club perks](38d43adb-808b-4cf9-90d6-b1385e6a6df5.md) · *ft*
+- [South-east Asia calculates its next move as US and China face off](a86cf0f1-bc81-41cc-9811-e0778006f513.md) · *technology*
+- [Wall Street quizzes US companies over tariff risks](3847def5-9c3b-4a1f-96db-caad010faa49.md) · *ft*
 - [Donald Trump’s Gaza plan resurrects grandiose Middle East playbook](aeb13d56-967c-47a3-b66d-20af60e69590.md) · *ft*
 - [Schubert and Kurtág: Lines of Life album review — wisps of lyrical beauty](f791fa7c-b579-4d56-9bcb-325253a26645.md) · *ft*
 - [Piers Faccini and Ballaké Sissoko contemplate migration in Our Calling — album review](7c8960fb-4523-4c96-ab1b-11f7d84e81f6.md) · *ft*
@@ -88,10 +99,12 @@
 - [Trump doubles down on his reckless plan for Gaza](1caaae1e-6d63-4536-918c-a108935a402a.md) · *ft-view*
 - [UK says Mauritian premier gave ‘inaccurate’ account of Chagos Islands deal](dd0b174c-b624-4b70-a483-45d0c3d34ec1.md) · *ft*
 - [Colombian President Gustavo Petro claims cocaine is no worse than whisky](7e343bd6-8a4b-41c3-8933-07aa030dd3b7.md) · *ft*
+- [Starmer wants contentious North Sea oil and gas fields to go ahead](f4c09a5a-a389-4ded-b44c-ab22af45d7ab.md) · *markets*
 - [UK anti-terror scheme criticised over handling of Southport child killer](72ec615c-9b7f-4280-954b-6022754c7202.md) · *ft*
 - [World’s biggest offshore wind developer Ørsted slashes investment by 25%](d5a56e8d-e64b-4190-8a85-ba980ae16ed7.md) · *markets*
 - [Wall Street banks offload $5.5bn in debt linked to Elon Musk’s takeover of Twitter](b3ad580a-3927-453b-81ba-632bd923b552.md) · *technology*
 - [Top Federal Reserve official says it would be ‘mistake’ to ignore Donald Trump’s tariffs](d29ce1f6-d915-45f2-a546-846f4d10bf6e.md) · *ft*
+- [White House insists Donald Trump has ‘not committed’ to sending US troops to Gaza](ce8aeb82-8923-4e2e-844e-b06a4cf24454.md) · *ft*
 - [Hongkongers in UK struggle to make skills pay in jobs market](a7105cf7-df92-4cd1-92d9-7bc09cdc7704.md) · *ft*
 - [Krispy Kreme owner JAB to buy Elliott-backed insurer Prosperity Life](752a179c-4ad5-41ac-b281-1b7eb5c3eb76.md) · *markets*
 - [FirstFT: Banks offload Twitter debt](fd47a16b-369e-4879-bcf9-ef3942cc3b05.md) · *ft*

@@ -1,9 +1,10 @@
 # 2025-01-14
 
-104 articles · [January 2025](../README.md)
+107 articles · [January 2025](../README.md)
 
 - [Letter: Singh showed reform was possible without autocracy](5370d610-6c98-4f54-8063-e9ae6b1b585c.md) · *martin-wolf*
 - [FT Crossword: Number 17,948](d14d6df0-1028-4cb0-b860-5dc1b68033a3.md) · *ft*
+- [Letter: More accountable national government is new big idea](4c697bdb-7a04-481c-bc5e-487123e37fc8.md) · *ft*
 - [Pain is coming for emerging markets from a Trump trade war](93741af5-3f31-4136-9e9b-3da34a659db5.md) · *equities*
 - [MI5 pushed to list FBI director J Edgar Hoover as ‘honorary knight’](d046ec74-4b49-4941-b663-a3b184dfac0e.md) · *ft*
 - [Letter: Boost for growth worth less than a takeaway coffee](0ef39bc7-a29d-432f-b71b-c3a99739d082.md) · *ft*
@@ -93,9 +94,11 @@
 - [The shadowy war on subsea cables and pipelines](b7e6b481-9202-4343-ae03-b563d06433e1.md) · *ft-view*
 - [England’s council debt threatens local government overhaul](f44edf44-43c4-49cc-b6f0-962eda73a0e5.md) · *ft*
 - [Top BlackRock executive Mark Wiedman to depart](1ffa5aed-d033-489c-8b16-b63cecfc29c9.md) · *markets*
+- [UK to wait for Donald Trump’s approval before signing Chagos deal](2a9ed94d-e163-404c-9ac3-c772961b6477.md) · *ft*
 - [‘Dry hurricane’ fans devastating Los Angeles fires](ed22ac7a-c3f4-450d-9850-819a9c71b7df.md) · *ft*
 - [Transcript: What are UK bonds thinking?](24c48306-c545-4e11-86cd-ec83c476a741.md) · *ft*
 - [What are UK bonds thinking?](a0c5e572-8aca-4507-9f87-b6ca6322538b.md) · *markets*
+- [South Korea’s President Yoon Suk Yeol arrested after stand-off with police](cca6a403-9fc8-4153-a8f0-b5557fdafc40.md) · *ft*
 - [FirstFT: Germany’s economy contracts for second straight year](e755e592-1a1f-4e02-9347-93b3aa5c0705.md) · *equities*
 - [Javier Milei extends bet on Argentina’s unorthodox currency policy](3a92d395-f4d7-4efc-bc00-1e21e3525069.md) · *markets*
 - [The science of better workplace conversations](9aa39c75-4551-4e91-97c8-9c283e9795d3.md) · *ft*

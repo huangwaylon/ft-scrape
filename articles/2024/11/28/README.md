@@ -1,6 +1,6 @@
 # 2024-11-28
 
-116 articles · [November 2024](../README.md)
+117 articles · [November 2024](../README.md)
 
 - [FT Crossword: Number 17,906](44da3e51-3c33-49a2-85d0-75e1084e8dfb.md) · *ft*
 - [Regulation and ‘poor alignment’ are stymying health innovation, says report](b4dd8b0a-5328-454b-8657-769b02852dee.md) · *technology*
@@ -114,6 +114,7 @@
 - [Qatar wealth fund to take stake in Audi Formula One team](735c3eef-5e88-4185-864c-96480baeb584.md) · *ft*
 - [Slovakia’s central bank governor given reprieve in corruption case](6e5dbfd2-a34a-409f-9a66-9f143364e47b.md) · *ft*
 - [Angola removes sanctioned Alrosa from its diamond mines ahead of US visit](ec29437d-67b2-49a5-a22c-60cca7fd2544.md) · *markets*
+- [Assisted dying: The vote](3a7375a9-e3d0-4145-900c-b617abded2e9.md) · *ft*
 - [FirstFT: Trump’s cabinet picks engender conflict of interest concerns](dc1cb15b-b714-40ae-9029-7aef37f687a1.md) · *ft*
 - [Best of: the world’s greatest stocks](bac5636c-0b38-4600-93d3-466f9305cd13.md) · *markets*
 - [UK transport secretary Louise Haigh admits historic offence over phone claim](90b0b088-e2ac-4d83-89c4-814f6cbad805.md) · *ft*

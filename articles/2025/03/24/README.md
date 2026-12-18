@@ -1,33 +1,75 @@
 # 2025-03-24
 
-29 articles · [March 2025](../README.md)
+71 articles · [March 2025](../README.md)
 
+- [FT Crossword: Number 18,007](aa4fb67b-488a-4122-9d4b-dd1f55dcc761.md) · *ft*
 - [Paul Weiss chair says Trump executive order could have destroyed law firm](38b6fe6c-2fbd-4785-a0c6-e6ada60a2ff2.md) · *ft*
+- [Letter: Tariff wars, not tennis](cf1978d5-97c0-425f-8b8e-8d5235c9e271.md) · *ft*
+- [Letter: Why America did not back TanZam rail project](31f7593b-4934-447b-91a2-d53fc6ac504c.md) · *ft*
+- [Letter: FCA has rolled over in face House of Lords criticism](61e4ab5e-1fc3-49df-a5fc-f1dbe4576aa3.md) · *ft*
+- [Letter: Reeves and Labour should recall Geoffrey Howe’s quip](d2f9eabb-177e-42b1-8b16-71431de70195.md) · *ft*
+- [Malaysia to crack down on Nvidia chip flows under US pressure](d0267fb8-36b2-41dc-9c0c-d493976812c7.md) · *technology*
 - [School economics class: VR headsets and pulled pork join UK inflation basket](be85d34f-7d5d-4c0d-bef4-5101331b6349.md) · *ft*
+- [What to wear at international art fairs](910b21f0-8839-4b11-94b4-846a5b8035c4.md) · *ft*
 - [Letter: Capitol Hill passivity has Roman precedent](294123ba-5544-4200-af22-ce4af25ed580.md) · *ft*
 - [Letter: The last time Hayes lit up the headlines](d428def3-f3a1-4430-ad6a-fd27aa1208c6.md) · *ft*
+- [Business school professors’ picks](44cee561-fa57-4956-9c69-9a91843e8cc7.md) · *ft*
 - [Volume control](256bc166-7325-4162-a365-a300a7ded633.md) · *ft*
+- [The colour revolution of the autochrome](3eaf5549-5b08-41eb-946b-421721736ff8.md) · *ft*
+- [Turning round Rolls-Royce: ‘If you don’t score quickly, you lose people’](2995b431-496f-4497-b280-5604f753226c.md) · *ft*
 - [The style trends to know for spring/summer 2025](0b025035-6151-442b-a0c1-842f5e571258.md) · *ft*
+- [Rei Kawakubo: tale of the unexpected](5b62b43e-e4f2-42ca-943a-bfd2b06870c3.md) · *ft*
+- [Foreign investors feel the pinch of US stock slump](c8c0136e-c3fa-450b-b2df-d4e8361f1495.md) · *markets*
+- [New poll shows risks for Keir Starmer over spending choices](1581a348-41b4-4a01-b900-b7310522794e.md) · *technology*
+- [Prices slide as India unwinds ban on rice exports](c696580f-26e5-4360-937e-4b8375dc9ad6.md) · *markets*
 - [Filmmaker Joshua Oppenheimer on making a post-apocalyptic musical: ‘It’s much bigger than climate change’](a0a44924-8281-4bcd-a624-1d1459fd23ec.md) · *ft*
+- [Pensions risk: the downside of weight-loss drugs](a3f3b468-5c69-48c8-ac7f-38d18dae02c4.md) · *ft*
 - [The end of American exceptionalism goes way beyond Trump](dd751b97-7485-4457-aaae-c632062f0976.md) · *equities*
 - [FTAV’s further reading](e0139157-6fb1-4687-bb81-b9910b272f78.md) · *alphaville*
+- [The rise of Eurozone bond yields outside Germany is unwarranted](0573f612-7780-4d41-a038-6c6abf8dd3aa.md) · *markets*
 - [The best new debut novels — tales of love, monstrous felines and a bog body](b69061a8-d9d8-4f57-9649-03855a8273a4.md) · *ft*
+- [Hot property: five ranches in the US](68cd09bc-8b2c-4426-8828-72628eebbdd8.md) · *ft*
+- [Snitch City — a podcast that unveils the secret life of police informants](3716d1e6-6b2d-4edf-9eea-b7c92cf49950.md) · *ft*
+- [New Hakluyt head vows to keep British advisory firm independent](b951a435-64de-46b8-8171-1125d1366d15.md) · *ft*
+- [Transcript: Foreign investors feel the pinch of US stock slump](36a637f7-45e0-4b29-a472-c14db20fa7a3.md) · *ft*
 - [Threat of state-sponsored cyber attacks could make UK terror insurer ‘obsolete’, warns Pool Re chief](31f8bcbf-16e5-46e7-9d01-2548ed130519.md) · *technology*
 - [Vancouver getaway: a weekend of wine-tasting by e-bike](0c9e7cb1-7a24-46f4-bc95-0ed03b6deeff.md) · *ft*
+- [Ukraine urges EU to renew duty-free trade deal](c04a6c5a-6775-456f-8ef4-dcc087f669a8.md) · *ft*
 - [Trade war risks curbing access to key green tech, Brazil climate chief warns](dcbe86fc-45a9-4f86-8b64-7d15ad445174.md) · *ft*
+- [HANetf unveils Europe-focused defence ETF](8b88326e-916c-432a-a674-cbcb70f142af.md) · *markets*
+- [Could Germany’s fiscal reform change the Eurozone neutral rate?](9c270765-2cc5-4be6-9ba8-97789a829109.md) · *ft*
+- [Why US-Russia Black Sea talks are making Europe nervous](73b6915c-5c19-42a7-b39d-2b81519e1c8f.md) · *ft*
 - [Unfreezing Russian investors](a8fac829-b9ae-44f7-b4cf-29a3ebd315e2.md) · *equities*
+- [23andMe files for bankruptcy protection as CEO steps down](fcf419cf-b0ff-4f24-98d1-eb904457e24a.md) · *technology*
 - [Private equity’s struggles](23eee6a2-f3c5-474e-a42b-f1cc86134f91.md) · *unhedged*
+- [US activist Elliott takes 5% stake in RWE](54ed72e8-9272-4e88-9fdd-5ee5e6fbfcc2.md) · *markets*
+- [Martin Sorrell warns tariff uncertainty will deepen ad sector woes in 2025](faa2d73a-1789-4625-9053-38b3e2d72e7d.md) · *ft*
 - [It’s an economic miracle!](a6737e49-9833-4220-9bd8-f949cef5134d.md) · *alphaville*
+- [Keir Starmer’s Trump act is politically damaging but necessary](54326953-9839-4792-9f36-15c376fba991.md) · *ft*
 - [SAP leapfrogs Novo Nordisk to become Europe’s most valuable company](8dc078c3-c0ad-464f-9d67-59257de9761b.md) · *equities*
 - [UK services growth offers respite for Rachel Reeves ahead of Spring Statement](f315864b-b19f-403f-8031-aab9c3475f28.md) · *ft*
+- [Silver Lake and Davidson Kempner face off over ecommerce start-up](6481bf6c-d707-4cac-ac34-31f9497af3a3.md) · *markets*
 - [Which funds have incinerated the most value over the past decade?](6352e57a-ee26-4efb-a4f0-2ee223762999.md) · *alphaville*
+- [Cartier’s Panthère: the big beast at the heart of its new show](c6bc3672-6941-4918-a63c-84914b8323ff.md) · *ft*
+- [House affordability in England and Wales returns to pre-pandemic levels](1e6bb9d3-2a96-4a28-be02-4aaea9e47a9f.md) · *ft*
 - [Better regulation depends on quality as well as quantity](d4563457-730d-4389-9b65-d5eb410f4736.md) · *markets*
+- [Austria says it has uncovered Russian plot linked to Wirecard’s Marsalek](cd157bc6-b42f-494d-a72a-130d6ccbcdc6.md) · *ft*
+- [A modest win for sustainable investors at Coca-Cola](22609b64-20d5-478e-a405-6a6364ab2fae.md) · *markets*
+- [BYD’s annual sales top $100bn for first time](dc59b0e4-c118-4095-9c79-afaeab069dee.md) · *ft*
 - [Bank of England dilutes stress test scenario for lenders](61d441b1-85d9-493c-80c7-eb2f43892ada.md) · *ft*
+- [The usual disarray precedes Donald Trump’s tariff Liberation Day](49c150e6-773a-4a65-9a31-36d215adbd5e.md) · *ft*
+- [BBC2’s new chess programme awaits verdict from viewers](26978102-2883-4c23-9367-b363bd21e844.md) · *ft*
 - [And the FTAV charts quiz winner is…](95484743-9d75-4a24-bf46-68c6bbafc078.md) · *alphaville*
 - [Will Trump make ships great again?](da357db5-77a0-4194-8bfd-05c4a60620ea.md) · *ft*
 - [Klarna’s ‘smoooth’ outlook is starting to look bumpy](4ce99705-7ee6-4db6-ac15-e3774a75df4d.md) · *lex*
+- [Donald Trump to hit countries that buy Venezuelan oil with 25% tariff](a37a5d0c-4d51-49ff-a939-4f71dd095b3a.md) · *markets*
 - [US stocks climb on hopes for less aggressive tariffs](111c1585-7f3a-4c4f-bca4-05acaafd2b73.md) · *equities*
 - [RWE’s brush with activism could prove short and sweet](f0fd23f7-f806-454e-adac-651e8e84b109.md) · *lex*
+- [Jack Whitten at MoMA: a restless voyage between colour and darkness](13386a05-8abe-42a4-963b-f280c0557e8b.md) · *ft*
+- [Business school teaching case study: Is quality healthcare possible under private equity ownership?](2803bda9-8d18-4343-a3a0-95261a44d40a.md) · *ft*
 - [Trump’s flawed plan to bring business to America](e0528203-1929-4a90-9acc-f57e4ca578bc.md) · *ft-view*
+- [Israel readies plans for occupation of Gaza](40127b12-62e4-4f3f-8723-d1821332b0d6.md) · *ft*
 - [Building companies huddle up to counter US housing chill](12a08d53-00e3-4873-8100-54b66ff44391.md) · *lex*
+- [China explores services subsidy to boost weak domestic demand](2bb951f5-1845-4e12-a562-a7414d2de5be.md) · *ft*
+- [FirstFT: What we learnt from the Yemen security breach](7843271f-3181-4931-b09f-8ba349d37ed5.md) · *ft*
 - [Elite US law firms brace for more retaliation from Donald Trump](b4018fb0-8d52-46b4-984b-f776dfed3615.md) · *ft*

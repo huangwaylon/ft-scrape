@@ -1,6 +1,6 @@
 # 2024-12-12
 
-146 articles · [December 2024](../README.md)
+147 articles · [December 2024](../README.md)
 
 - [FT Crossword: Number 17,918](45120bf7-7075-46f9-864a-52592e9821c8.md) · *ft*
 - [Letter: Green guilt breeds work colleague intransigence](91c7d1b6-feb7-4ba2-bb0b-ad16c4b47e51.md) · *ft*
@@ -132,6 +132,7 @@
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](897932b0-7ee1-4c0c-b958-9b64586df47e.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](8ca1da72-5794-46c7-bdda-6fa5cb90d7a5.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](9147c682-5239-4bde-bfac-825f013935b7.md) · *ft*
+- [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](968281ed-ccc1-4f00-a77b-44f8aa99212d.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](96970fcd-545e-41fd-8bb9-b5099298feb3.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](9bb90ded-652a-4a4b-a0ad-1ec918bbc1ad.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](b1b18f9c-697b-466b-8578-0dcf45958e64.md) · *ft*

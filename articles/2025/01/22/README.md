@@ -1,9 +1,10 @@
 # 2025-01-22
 
-118 articles · [January 2025](../README.md)
+123 articles · [January 2025](../README.md)
 
 - [Letter: Time for Europe and UK to reassess their alliances](3f694f26-2463-4de1-8019-2b09e8b642c5.md) · *ft*
 - [FT Crossword: Number 17,955](51d03cf0-15ab-4aba-b930-3a452f8e9c7f.md) · *ft*
+- [Letter: Brussels probe is key test for social media platforms](615b3573-4790-47c8-88da-50276485d4dc.md) · *ft*
 - [Letter: Reinsurers didn’t see the 2008 crash coming either](d63794c2-578d-4b86-b74a-09406b64f0e0.md) · *ft*
 - [Letter: Amazon could try a more ‘pedestrian’ AI strategy](d2ddd42c-5116-4c69-b776-2e4d880902e4.md) · *ft*
 - [Letter: Get ahead by avoiding a return-to-office obsession](eadc79b5-1bda-49ca-b9ec-dca75649ae34.md) · *ft*
@@ -27,6 +28,7 @@
 - [Business school instant case: the diamond disrupters](074ba8e0-5535-47a4-a34b-e48fc7f10d1c.md) · *ft*
 - [Corruption trial of Chicago’s ‘Velvet Hammer’ draws to dramatic close](214bf628-07dc-4195-8154-bce0b93e2542.md) · *ft*
 - [The market is wrong about US rates under Donald Trump in 2025](c349d8bf-658f-4bb5-bc61-3fef9d97869a.md) · *markets*
+- [Best feet forward](fe16cf43-7d33-4655-855b-d46127f4da28.md) · *ft*
 - [Turning dreams into reality](767f0d8a-9584-42c2-a160-3564eef8039b.md) · *ft*
 - [The quest to create European corporate champions](87be2259-5e0e-4dce-a667-c9e7e26aff76.md) · *ft*
 - [Luxury brands look to US consumers to drive recovery](8960e34b-1377-4c4c-8f94-0c1b14274b31.md) · *ft*
@@ -68,6 +70,7 @@
 - [FTAV’s further reading](2783685a-daf6-43b2-9508-4b3a37295b7a.md) · *alphaville*
 - [Australia says ‘overseas actors’ may be funding wave of antisemitic attacks](109394da-a11c-4a00-a609-ba5bbacf6f99.md) · *ft*
 - [Alphaville LLC wishes you to know that Extel voting is now open](4162c5ae-ba77-42d9-b913-6bbe60d9a8bc.md) · *alphaville*
+- [TikTok owner asks Chinese staff in Singapore to pay taxes to Beijing](f37e4adc-7238-4929-a089-9560cfdcbef8.md) · *technology*
 - [US equities gain as tech stocks add to Trump bump](dcdd9bab-2a79-48db-83f6-e8920cab5fd6.md) · *equities*
 - [A smart play for UK’s ‘open for business’ agenda](8c6872c1-eae9-494c-9a00-1fd0ae41020e.md) · *markets* (technology)
 - [Donald Trump pardons founder of Silk Road drugs website](4ce961c6-1fe3-4ab0-b2b7-3d2e8b4cdcb7.md) · *markets*
@@ -91,11 +94,13 @@
 - [FCA calls for politicians to define acceptable level of consumer harm](5362bdb8-8154-40b9-b761-ef2fab11b1e8.md) · *markets*
 - [Art Deco at 100: love it or loathe it?](0503c7c8-cabd-4838-b9c5-29a00f316977.md) · *ft*
 - [Bridge: At Duplicate, scores for alternative contracts may influence play](52d25324-b13f-44e0-a3f9-f651b79e381f.md) · *ft*
+- [Millionaires in Dubai make everyone else feel poor](a6319d09-9691-43c2-854c-9e709722bfb6.md) · *ft*
 - [LNG exporter Venture Global slashes IPO valuation target by $45bn](fb06e65c-50c8-4e07-a52e-79c9b4ff102d.md) · *markets*
 - [Russian spy ship found ‘gathering intelligence’ in UK waters](8f0306f8-e006-4015-a52e-57df16743bd3.md) · *ft*
 - [Lacoste to make ‘aggressive’ push into lucrative US sportswear market](b1f4b44c-9406-407a-bbc0-a1ebdf768016.md) · *ft*
 - [Ousting of CMA chair prompts warnings of interference in UK regulation](976ca0e3-b47b-44c4-9583-a3fcdd713283.md) · *markets*
 - [Record cocoa prices prompt buyers to delay orders, says Swiss chocolate maker](a08997cf-8e19-41e5-af4f-ef1e3ebdb236.md) · *markets*
+- [BoE likely to cut 5 times in 2025](9dd2d21a-5fd4-4f1d-87aa-f8f189fa40a0.md) · *ft*
 - [On fiscal policy Rachel Reeves must show, not tell](0266c1f4-5757-4077-875a-1b7536c15d4a.md) · *markets*
 - [Top auction houses courted the crypto crew — is it enough to save them?](100fe736-df81-4991-bb02-4ef67ff6b29c.md) · *markets*
 - [Trainline shares hit by UK plans for state-backed rival](6a893268-6e8a-42ac-92f6-c6896ef40899.md) · *ft*

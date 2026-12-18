@@ -1,22 +1,112 @@
 # 2025-04-07
 
-18 articles · [April 2025](../README.md)
+108 articles · [April 2025](../README.md)
 
+- [School psychology class: Why hasn’t AI taken your job yet?](4a588921-c8ca-47db-9efd-520a1c4d2dc9.md) · *ft*
+- [Letter: Special exhibitions are the lifeblood of small museums](62e18a63-57e8-4f8b-89b5-83125323fc4a.md) · *ft*
+- [Letter: The ‘first best’ policy for an overvalued dollar](c489b232-285e-414a-9fd8-ad7d72f98754.md) · *gillian-tett*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](06c20ba3-d2c5-4da8-8704-efa3df9d3994.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](0f0e03a9-d557-4228-8160-9f63af087c7d.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](1a0d1013-78f4-428e-8398-307f98db8bfb.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](1bbd601f-9624-4a7f-a05a-955549908039.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](1dd79e48-8cc8-43ca-864a-f1f94bb08b09.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](1f0b7183-6a54-479a-9d34-cff9b39c7c11.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](28639d74-6e11-4c79-a0e2-d4fc710979b5.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](2934768b-9be4-41b8-aeb7-689279113492.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](3ecd4e33-5cbc-4172-948f-fd03515bb4ee.md) · *ft*
 - [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](44ea27d8-f166-41e5-b347-dbd39dc9b7de.md) · *equities*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](4f44e985-5e2f-4a0c-b48e-6bf712f77f5a.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](674349f4-2409-45f5-8b7c-a3a0dbab83eb.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](6b888997-4089-4e55-8abd-1d23179cfbba.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](7110c27c-4b02-4c5d-83dd-cf3892dcb2ea.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](79ccc0a0-1521-459c-9114-5797d8ac0bfa.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](8389d80d-cbab-41d0-85fe-74c0c758775e.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](90920a21-0607-47d6-9da4-fa8b59fe31a0.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](93c56ff0-f0a7-4bf6-a4cd-1fd9ae488910.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](9bd5b0ea-bd55-4c9c-887a-113b1338178e.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](9d898226-5480-4084-9cc9-76f123d3b481.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](9db1e64a-da54-40f1-9d2b-cbc2ad970649.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](a400b4e7-4f96-488e-b198-c64907eb98ec.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](b2084812-f1a6-4053-8367-fda25d17771a.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](b91b5412-6d3a-4502-aa85-a9987528ca1d.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](bf93aae8-8bf4-4ba2-8e41-e2e9db7a2c1a.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](c0c4262a-8053-45aa-bb20-0797d1a835a0.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](c2425508-1cde-41a9-9bd9-5d7eca9ad9a2.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](c433046f-fbbd-4f6d-a653-3dd63a102451.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](cb2268dc-ca0b-433b-a930-76a40000a921.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](ce4f3532-5c50-4e9b-b2cd-2104c2cb1712.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](d155da7d-3fb5-4eec-b9bf-d92b2b9f9ccb.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](d214b3ad-26e0-48b8-8983-ec804cb96369.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](d5cb3642-e225-45f7-b70e-38ae5b1db296.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](dcc7ec1a-d930-4ea7-9bf0-c05453930f56.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](e2e7e2b0-708a-4065-981c-26577ecd95e2.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](e5be511e-d81b-4ee3-a221-6f7d62b1884e.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](e8611190-bfc5-4f94-a075-5a441eab3358.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](ebf86be4-7f4d-4b78-948e-b5602fe62314.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](f65cafbe-0d8c-4a73-ae38-f7e49fe85fcc.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](f86dab3c-af25-49bf-a14d-a1564176ba81.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](f8942718-93c6-4b9b-a308-7c2c7a2511fe.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](fa6edbb8-cb5a-43ee-b501-daf37867ec7d.md) · *ft*
+- [Letter: Formula more like an 8-year-old’s homework](992a6f66-eff0-4221-9bcb-77c0254dde19.md) · *ft*
+- [US High School Economics class: Japan struggles to adapt to an era of rising prices](42b3214c-6ee2-42e0-8982-1f2971c616ef.md) · *ft*
+- [US High School Economics class: The money menders of Gaza](c7688071-c071-4adc-ba8d-46ffd21fd3b1.md) · *ft*
+- [Virgin Atlantic’s Shai Weiss: ‘In aviation, you need to be paranoid’](6bab180c-f76c-40a3-b04c-c93008591cc9.md) · *ft*
+- [Letter: Disruption by design](695ddd2d-26fb-4815-8e1d-549e52a01192.md) · *ft*
+- [Crises threaten ‘beginning of the end’ for Serbian president](94f85f55-827b-42c7-a6d5-b0b302efd89f.md) · *ft*
+- [FTSE 100 companies push to boost executive pay and fast-track reviews](d715e7e3-882b-4d53-8413-e66bd89ac120.md) · *ft*
+- [Sky reiterates commitment to CityFibre deal in boost to £1.5bn fundraising](9650f770-0931-4953-8990-ca1a546b4c13.md) · *ft*
 - [Defence sector laggards are still waiting to be called up](f74b7dcf-6ed6-4c7a-954b-149780cbcd21.md) · *lex*
+- [Tether considers US-only stablecoin as Trump loosens crypto rules](1b3cccad-ad33-4dd9-b2b6-1514f80e39ad.md) · *markets*
+- [The problem with Amy Sherald’s portraits? They look bored stiff](2779dc15-9f58-4699-9a22-473c8d9cb86a.md) · *ft*
+- [Universal closes in on deal to build ‘Project Nectarine’ UK theme park](5eb3b18c-d961-45b3-bbdf-30db2588676f.md) · *ft*
+- [The brains behind the hype at Hyundai](0b0c66d6-1d1a-468f-bb17-9544141aaa62.md) · *ft*
+- [From shrinking humans to giant robots — the best new sci-fi books](f1efeed1-0621-44f2-9eff-5a086d4683eb.md) · *technology*
+- [High-risk UK science agency seeks to boost healthy life and tackle bio threats](6591c052-a33f-4386-9975-7ff4b6bafaec.md) · *technology*
+- [My top 10: Enuma Okoro’s picks from Frankfurt’s Städel Museum](22f3178c-087d-4f63-9e06-e8b76b7d1284.md) · *ft*
+- [Postcard from London: a high-speed tour of the Thames](61bc189e-fee2-4201-a01d-bcfefd509d71.md) · *ft*
+- [Reunion TV review — BBC drama about a deaf ex-con is a powerful revenge tragedy](7ca205ed-829c-427e-a076-c4cd8b504f5c.md) · *ft*
+- [Why the US mortgage market is addicted to big government](472f1aeb-0f69-4c23-b705-467b40637caa.md) · *markets*
+- [China reserves firepower for trade battle with Donald Trump](1898c2a1-bf46-46a7-97e6-d51cb6c73c02.md) · *ft*
+- [The Golden Toilet Heist is a rather jolly true crime podcast — review](1f558721-23f5-4743-99fb-474ba66a9aa3.md) · *ft*
+- [How to restore trust in doctors in an age of misinformation](2c38694e-f83a-43a4-b41a-a51137e59d52.md) · *ft*
+- [Donald Trump’s tariff blitz sparks turmoil for green energy sector](c1826ded-9f9b-4ab2-91d9-0fa157ef939c.md) · *ft*
+- [Woodside sells $5.7bn stake in Louisiana LNG to Stonepeak](c832da21-c744-495d-8be3-d6e9da3b085b.md) · *markets*
 - [Goldman Sachs sees US recession if full tariffs go into effect](b33323ee-af23-4289-9dec-2a78ad7630b7.md) · *alphaville*
 - [Where the Bank of England’s QE programme went wrong](45a441c9-26e0-4de3-b985-faafc5968a49.md) · *alphaville*
 - [Hedge funds hit with steep margin calls](2e88e9ef-5026-44e3-89f9-c7a09ae7eefe.md) · *equities*
+- [How the EU could boost its defence capabilities with an arms-buyers’ club](6e85fffd-cf94-4188-9e73-b81041921494.md) · *ft*
 - [Solving for three variables with markets in chaos](ce09bfcc-f84e-4c26-b1c4-616fc23daacb.md) · *unhedged*
 - [The weekend Trump’s tariff threats became real for global investors](fffa7082-7723-48f8-a0cc-b21dfdc59cc4.md) · *equities*
 - [FTAV’s further reading](353753fb-3f64-40ff-b9a4-dffa2f95aefa.md) · *alphaville*
 - [So much winning — in 15 charts](b418d001-b1cf-4f0e-93f0-50470f40e97a.md) · *alphaville*
+- [Oil drops further as fears of global recession rise](0ecfd40e-f73c-4cb2-b7e4-ca2f2a6c7c12.md) · *markets*
 - [Donald Trump threatens extra 50% tariff on China in day of wild market swings](5fba64df-8e03-4890-bc56-bdfc47f3083f.md) · *equities*
 - [And the FTAV chart-quiz winner is . . .](a9f30c0c-85df-4589-b4f9-0c690ce3972a.md) · *alphaville*
+- [Room on the Sea by André Aciman — a witty and moreish romcom](9b4c1310-6708-4e34-8fc2-86a8b6a75fcd.md) · *ft*
+- [Companies get creative in finding ways to limit impact of Trump’s tariffs](95f24517-baf6-412d-8c68-6695fa55933d.md) · *ft*
+- [Markets could get a lot worse — and quickly](c2b4129c-d58c-4c9e-9aee-6f2e10c25785.md) · *markets*
+- [EU drops bourbon, wine and dairy products from tariffs list against US](180063de-15a8-4077-8daf-a6a591e117ec.md) · *ft*
+- [The dark days after the tariff apocalypse](3a6c0561-0628-43e4-86f0-bd3db881667b.md) · *ft*
+- [UK government attempt to keep Apple challenge private rejected](2f65bc21-c99e-4c0d-bdba-51eba8ec7ef3.md) · *technology*
+- [Reader callout: Is the tariff turmoil affecting your retirement plans?](c3eca616-d334-499d-bfdd-d61d556b843e.md) · *ft*
+- [Andrew Bailey given top financial stability role as tariffs create turmoil](54887394-5d7b-4e3b-b0f2-dfa950a87405.md) · *ft*
+- [Are we finally seeing the fall of Elon Musk?](936726db-f099-44fc-ba9d-b4c7244d88e5.md) · *ft*
+- [How we made it: ‘Bonkers’ weather trends in March](c117fd39-b1ab-41b8-89d4-6e1130a39014.md) · *technology*
 - [In the pet economy, not everyone is fetching more sales](7d0a2f62-c39e-42bf-aa85-eac6677d1999.md) · *lex*
+- [Starmer vows not to raise taxes despite Trump’s tariffs](44b213cc-9941-46e6-8627-1b3d2024ac5d.md) · *ft*
+- [Israel widens air strikes against neighbours in escalating campaign](01947779-e9dc-40eb-ab0c-f9af9236c07f.md) · *ft*
 - [Jamie Dimon delivers a masterclass in managing up](e2762d0c-1025-4fc2-a91d-d13a22a8dc06.md) · *lex*
 - [A market rout made in the White House](ac8ab2d9-7b78-4e9e-ba6c-97477e0c88ba.md) · *equities*
+- [Former Janus Henderson analyst denies cash bundles were from insider trading](7054da5f-2adb-4fa3-8020-1cd4c37d79bf.md) · *ft*
+- [Bill Ackman’s main fund drops 15% this year as trade war hits holdings](9848881d-a8fa-4ed7-8e3d-756c96865d19.md) · *ft*
+- [Donald Trump’s tariffs will fix a broken system](f313eea9-bd4f-4866-8123-a850938163be.md) · *ft*
+- [Billionaire financiers lambast Donald Trump’s tariffs](56b9c745-22f7-4494-b790-37be4c61f6ae.md) · *ft*
 - [Did an anonymous X account send markets reeling today?](901a7a75-2f68-4abd-9ec2-246a3d9b3105.md) · *alphaville*
 - [BlackRock’s Larry Fink warns US economy is ‘weakening as we speak’](e443bca7-ce7e-4295-aeaa-f9f29a37b294.md) · *equities*
+- [Diageo swaps Cîroc vodka for LeBron James-backed tequila brand](895292a5-ef3e-4066-a21f-b04b8da5f5b1.md) · *ft*
 - [US stocks end slightly lower after day of turbulence on Wall Street](874728d0-d469-40ca-bae3-773dbef24c56.md) · *equities*
+- [Donald Trump announces ‘very high level’ talks with Iran](5b5947a4-21a6-4aec-acb1-0bc7a866f15d.md) · *ft*
+- [FirstFT: China vows ‘fight to the end’ after Trump’s extra 50% tariff threat](264c2b98-6717-43c9-a0d9-99f0fdb64e39.md) · *ft*
 - [US government debt sells off as hedge funds cut down on risk](623971a1-cd93-43c2-ad8d-ba8815339a24.md) · *equities*
+- [FT Crossword: Number 18,020](c30ca2cf-d40f-445c-bedc-645a25c7dec1.md) · *ft*
+- [BoE asks banks whether clients have funding problems after Trump-induced market rout](d8762d56-1eb5-42bf-831b-ad902ec024cf.md) · *ft*

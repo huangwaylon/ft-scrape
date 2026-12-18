@@ -1,18 +1,43 @@
 # 2025-05-21
 
-14 articles · [May 2025](../README.md)
+39 articles · [May 2025](../README.md)
 
+- [Letter: Splitting the role of the national statistician would be a mistake](ebd62e8c-da6e-4383-87ee-41b92f79e40f.md) · *ft*
+- [CATL’s IPO pops in Hong Kong](01997cf6-4516-4007-9918-e044ef293813.md) · *ft*
+- [How Trump’s tariffs threaten Ireland’s pharma fortune](2bc00c4d-4c9c-46c1-87d5-eb285ccb9af6.md) · *ft*
 - [Novo Nordisk joins finance’s great one-hit wonders](51a96598-4a58-4ec7-85f9-164440434405.md) · *lex*
 - [Robinhood takes aim at UK investment platforms with no-fee Isa](a8f40f60-3849-4f8a-975a-c8417c681987.md) · *equities*
 - [Investors flock to equity funds that exclude US after Donald Trump’s return to power](5df3b5ca-d199-4490-a6eb-4a32e37fbf17.md) · *equities*
+- [The ‘megafarm’ that is part of the UK’s agricultural future](3a1a6fc5-f887-4120-a613-f8f92d7366af.md) · *ft*
+- [Total’s risky bet on a natural gas megaproject in southern Africa](c0629936-79c8-4528-9b00-7456d042b6c9.md) · *markets*
+- [A frequent flyer’s guide to the world’s finest airport lounges](00927bb8-db69-40bf-bc65-36dd708c04d5.md) · *ft*
+- [Can a trophy ease Jim Ratcliffe’s Manchester United woes?](416da336-bc8e-427d-a72b-f29f5c253fe4.md) · *markets*
 - [Taiwan’s huge ETF industry is in an FX pickle](3fc2aefb-4a9a-466b-bdfb-bfdbcd174fb1.md) · *alphaville*
 - [FTAV’s further reading](a6ec922a-d25d-485d-bc74-00e92d4d8b8b.md) · *alphaville*
 - [What to buy if AI is transformative](8ee89ec8-078d-427c-80b3-c121c87c5852.md) · *unhedged*
+- [M&S blames ‘human error’ for cyber attack that will hit profit by £300mn](fa80b540-c836-4c45-a77f-38aa1693c656.md) · *technology*
+- [Strong UK inflation in April was mostly due to one-off effects](2ce8bab4-fa60-4d56-a441-3c3e76016eef.md) · *ft*
+- [Pakistan military warns India is ‘playing with fire’ in Kashmir conflict](0deebe52-2fed-4d73-b1a6-691a3f746467.md) · *ft*
 - [Bloomberg Terminal outage support thread](81673e5e-7393-44ef-8ede-28e4b92f19be.md) · *alphaville*
+- [EU industry chief pushes ‘buy European’ in response to Donald Trump](cd3b82a6-49dd-431e-98aa-91ce46d2aa2c.md) · *ft*
 - [Shorting is hot again](deecb2a2-04a3-40cf-b835-577b2879d719.md) · *alphaville*
+- [Keir Starmer makes U-turn on winter fuel payments](9761affa-6c67-4396-baa7-35424051865f.md) · *ft*
+- [Ministers should do more to support UK-owned IP, says Channel 4 boss](e8bd4df3-789f-47c7-8372-bf0a0e14ecb9.md) · *ft*
 - [China’s developers at risk as young home buyers walk away](004a9e76-5c1f-4b78-b223-ef324bce81a2.md) · *lex*
+- [Wild camping on Dartmoor is legal, rules UK Supreme Court](78c9c272-2dd6-48ca-b396-f7efb8635cc2.md) · *ft*
+- [Daniel Loeb’s Third Point Investors in deal to create London-listed insurer](61ee9bbf-5200-48e8-9a00-200bf3c84627.md) · *ft*
+- [Banks’ links to private credit could pose systemic risk, says Boston Fed](01f36959-2813-4633-bb68-32287c01fdca.md) · *markets*
 - [Trump’s bill is big, but not beautiful](09082cc6-69f0-4831-be59-b66d6235a68b.md) · *ft-view*
+- [Shucked is a supremely silly musical comedy with a rich crop of corn-based gags — review](fa6c0020-0110-4621-9e86-b1a746efebbe.md) · *ft*
+- [Feel it’s all pointless? You’re not alone](1782c421-48a4-4476-8c3e-9a46dce3e868.md) · *ft*
 - [Is the Bank of England’s inflation survey really tricksy, or are we stupid, or is it both?](cc5231eb-510b-478a-8469-1c6401765e1b.md) · *alphaville*
+- [OpenAI to buy Jony Ive’s io for $6.4bn in hardware push](8ac40343-2fd1-4035-9664-47c77017d0d3.md) · *technology*
+- [Marsh McLennan settles $143mn lawsuit over role in Greensill collapse](eb81ca78-7cb0-4713-9db0-6b6e3229ce03.md) · *ft*
 - [M&S hack attack will have tech firms ringing up the profits](a47dc006-c4f3-442f-8ab8-88633582958b.md) · *lex*
 - [Target’s retail woes make it prime activist bait](52b78db2-7914-4bcd-8d0d-8fc2c979c476.md) · *lex*
+- [Donald Trump attacks South Africa’s Ramaphosa over alleged targeting of white farmers](6ffa1af5-c778-4125-957a-3d89706acda2.md) · *ft*
+- [Rachel Reeves faces questions over political judgment after winter fuel U-turn](0b593691-6f40-4c04-b2f5-d31a602f021d.md) · *ft*
+- [CoreWeave raises $2bn in junk bond offering](8c67598e-d778-4327-b41f-b26f8f01ef69.md) · *markets* (technology)
 - [US government bonds drop as worries over Trump’s tax bill flare up](c2dd8918-d6c1-4c60-b0d8-4959e287b11a.md) · *equities*
+- [Netanyahu says Israel probably killed Hamas chief as it intensifies Gaza offensive](3a231f5a-9377-4b3d-841d-cde3c3e5660f.md) · *ft*
+- [FT Crossword: Number 18,060](7ff5b098-82f8-4a44-b3f2-b3bab992fd17.md) · *ft*

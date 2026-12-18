@@ -1,8 +1,9 @@
 # 2025-02-15
 
-36 articles · [February 2025](../README.md)
+40 articles · [February 2025](../README.md)
 
 - [Mini Crossword Number 45](2c3c9c2f-deec-4269-be9f-2b076113b8c4.md) · *ft*
+- [Binary Puzzle Number 45](30f019ac-d1a7-4e09-9a64-e5d51d5c24d2.md) · *ft*
 - [Uber accuses DoorDash of anti-competitive practices in lawsuit](d5e23326-ac35-482a-b96f-a93c0d84a85d.md) · *technology*
 - [Spotify to launch new premium service aimed at music ‘superfans’](425cbc57-fa9f-4f51-84ee-1ba57c50a15e.md) · *technology*
 - [What eggflation teaches us about must-have goods](5da718ff-4932-42b7-97ae-ad2785000760.md) · *lex*
@@ -24,6 +25,7 @@
 - [Claire Tabouret designed Notre-Dame’s new stained-glass windows — now they are dividing France](241e1ecd-5b90-42f6-b790-0961978af04b.md) · *ft*
 - [Another blow for bordeaux: most 2021 reds are acidic and overpriced](e405a23b-0ed8-47f1-8231-6947647086ab.md) · *ft*
 - [Goya to Impressionism — a stunning show at London’s Courtauld Gallery](336450d3-628b-4dd2-8ab1-260f6e7694d7.md) · *ft*
+- [How to understand Elon Musk](cc1b184c-897c-4cb5-bad2-57b46dfec494.md) · *technology*
 - [The Midas touch: 4,000 years of getting it wrong about gold](16d13b98-b1e7-4454-87c9-6f9060723f58.md) · *ft*
 - [Cardinal chic – shop the Conclave look](834e5055-7abb-4682-811d-94786344678e.md) · *ft*
 - [Transcript: Swamp Notes — Trump ices Europe out of Ukraine peace plan](56679adc-b4d6-4e57-b2d0-df0678b81e72.md) · *ft*
@@ -36,5 +38,7 @@
 - [Match enlists AI to nudge men into better behaviour on dating apps](4e39d08b-41ef-41ea-abc0-952d06324484.md) · *technology*
 - [‘Braintainment’ boom sees BC Partners aim to sell puzzle-setting big shot](73006f51-7341-451f-84d3-bfc809e17dbe.md) · *markets* (technology)
 - [The 5 hectic weeks that will define Thames Water’s future](d4ceb307-486f-4f7a-891a-e45f8324445c.md) · *ft*
+- [US demands Europe sets out arms and troops support for postwar Ukraine](1924c2b3-4d14-46d6-84d1-b47073b6f55b.md) · *ft*
+- [Family of British couple detained in Iran call for their ‘safe return’](abf0cea0-54c6-47a9-921c-ed52e1df1f37.md) · *ft*
 - [Marco Rubio speaks with Sergei Lavrov ahead of US-Russia talks next week](25c3bcf6-9da7-4c46-9054-d4a0778356c3.md) · *ft*
 - [Protesters target Tesla showrooms over Elon Musk’s cost-cutting](69129b95-d8f9-4dc9-87fb-5d5a7892d320.md) · *ft*

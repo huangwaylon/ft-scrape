@@ -1,11 +1,14 @@
 # 2025-02-14
 
-105 articles · [February 2025](../README.md)
+138 articles · [February 2025](../README.md)
 
 - [FT Crossword: Number 17,975](b93bf245-e78b-4e38-83aa-a5a7af3d8c65.md) · *ft*
 - [HSBC to unveil $1.5bn savings as restructuring by new CEO kicks in](f650420d-b4a5-4442-8693-b02d096281c1.md) · *ft*
 - [Number of UK first-time buyers rose by 20% in 2024](7f464a11-e7b5-4b25-b1d8-74c0bdab0a4e.md) · *ft*
+- [Europe must respond to Trump ‘electroshock’, says Macron](1ee43b51-9d3a-47d2-adf6-3315c38e1c38.md) · *ft*
+- [Trump capitulates to Russia over peace in Ukraine](b9c44fa0-b238-46ae-8490-a7be129f2fab.md) · *ft*
 - [Letter: Washington’s aid move is blow to media everywhere](3cae016a-3913-4e22-b6df-3ce35bec8532.md) · *ft*
+- [Letter: Doing my bit for climate feels like drop in the ocean](ff8745b4-8ec4-4171-bea1-8e7fb733201b.md) · *ft*
 - [Letter: Why Fed should not have to intervene on inflation](8a69a53c-8424-4341-ae2d-b744bfc9322f.md) · *ft*
 - [Letter: A critique of how English football is financed](fdccb1c3-211c-4246-a89e-b7571a89d3a3.md) · *ft*
 - [Letter: What Huxley said on drugs and ‘the urge to escape’](a43e9627-0fdc-4854-91db-269c34a963f6.md) · *ft*
@@ -13,15 +16,20 @@
 - [TikTok returns to US app stores](38b4a518-707c-44d6-806d-466f90c7df44.md) · *technology*
 - [Donald Trump unveils ‘reciprocal’ tariff plan to hit trade partners](3cc5ecae-0a51-422c-b617-17030b96e506.md) · *technology*
 - [China’s marriage problem: fewer young people, and fewer weddings](52ac60e3-acb5-4ac7-a355-9a8212d0a7f0.md) · *ft*
+- [Has meme-stock kid Robinhood grown up?](ba885859-aa47-4f07-8621-98bd0d8638f8.md) · *ft*
+- [Hedge fund Elliott shakes BP from its strategic slump](21f2839f-9ecd-4de2-abc3-2b1f0b46135e.md) · *markets*
+- [What would you pay to mend a broken heart?](303ff3b0-d32a-4896-98f1-519315e30b09.md) · *ft*
 - [Europe works with Arab states on alternative to Donald Trump’s Gaza plan](4191e62a-5daf-472a-89cb-796540a2a7df.md) · *ft*
 - [French ‘Pirates’ strike at Europe’s football elite](9dbe5a12-39e2-4d68-84d5-bc1f35f3464b.md) · *ft*
 - [Laila Gohar hosts a bean party to set the pulse racing](c12e2647-324c-4503-a035-ed5d8cc9b8c3.md) · *ft*
 - [EU scales back tech rules to boost AI investment, says digital chief](fde53886-4295-4066-a704-b8cf5f388800.md) · *technology*
+- [The tequila party’s over for Mexico’s agave farmers](be3f48a5-d5d7-40af-a9e7-3ebff98741b3.md) · *ft*
 - [Shein IPO plans hit by Trump’s low-cost parcels crackdown](a83455b4-2f97-41b5-9b88-74526bd80f63.md) · *markets*
 - [How to create a romantic garden? Ask Jo Thompson](c8e76415-880e-4c47-b756-6eb7dfd5cea9.md) · *ft*
 - [AppLovin’s super-rally will be bittersweet for KKR](2766405e-1460-4e60-a7b1-35fd6dc09ec2.md) · *lex*
 - [The mounting risks to US exceptionalism](1529da3b-24fa-4728-ae1a-180df1782c7a.md) · *ft*
 - [Terrified of the future? These biohacking artists dream of something better](2030f606-5f2d-4048-be2b-5b8d064f949d.md) · *ft*
+- [Cocoa stockpiles plunge to record low](e2ae7ccd-8c09-4155-b3c7-9a667b6d3d52.md) · *markets*
 - [Frieze LA 2025](601725f8-dd35-49a1-a6b2-ee172cb5bee9.md) · *ft*
 - [Transcript: Has meme-stock kid Robinhood grown up?](e4f60fa2-2e64-4d14-bc5e-39a217f5ab13.md) · *ft*
 - [Israel, Gaza and the uneasy debate about the war and its victims](b1ca3863-6228-45c2-93cc-4d1a6322f550.md) · *ft*
@@ -30,18 +38,27 @@
 - [Pirates of the ‘Gulf of America’](b00e9d9e-a373-4d82-adff-e6f798051259.md) · *markets*
 - [China explores relaxing rules to allow multi-asset ETFs](eb71f9da-c28e-4018-bb3c-3a914cf93c20.md) · *markets*
 - [FTAV’s further reading](3f0ec425-1f4d-45ea-8ee4-f00d5c983b86.md) · *alphaville*
+- [Trump’s trade tariffs hit Europe as it reels from his Ukraine deal with Putin](0ec8a7cf-28c9-44c0-8b8d-9ab390cebcbc.md) · *ft*
 - [Is there a war discount in Europe?](49d5a903-aa1d-4e90-9757-08ac24bc74bf.md) · *unhedged* (markets, equities)
+- [Taiwan pledges to boost US investment after Donald Trump’s tariff threat](bdb5381f-786e-404b-9b24-8735bdc95265.md) · *technology*
 - [Thames Water appeals to competition regulator over cap on customer bills](7581798e-c911-45c6-93be-8710407c2596.md) · *ft*
+- [NatWest profits rise as it nears full private ownership](8b971e16-7cea-4c76-b254-8405c47cb94b.md) · *ft*
 - [Hermès breaches €300bn market valuation as it outperforms rivals](23239c9c-f680-4097-919e-5ff671b63776.md) · *ft*
+- [Debt brake reform hinges on Germany’s small parties](16e6db0d-d268-4ce3-967d-bfab0a2e520f.md) · *ft*
 - [Ukraine accuses Russia of drone attack on Chernobyl nuclear plant](9605ca05-a82c-4f22-bf7b-def949c31772.md) · *ft*
 - [One area where Labour can do more with less money](84834cf6-5169-4ca9-bccf-878f9e1e6639.md) · *ft*
+- [How to become a racing driver – and not break the bank](039708b1-f325-484c-b98d-09bd8f8903bb.md) · *ft*
+- [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](01bff94b-3781-42d0-850a-472cd73933d5.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](023c048b-f590-408a-8692-82be612bb304.md) · *ft*
+- [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](07556f45-6a55-4e57-91c2-719c7afba19a.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](10928ea6-f8bd-444d-9544-d9f958696c83.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](2284c430-f4aa-499c-bca5-bfa9bf045fab.md) · *ft*
+- [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](26ecad95-b9f5-4b17-9641-9b4ed7552e45.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](316b010e-eb2d-4a8e-b97e-b103d2e2fdb1.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](32415b0c-c8a9-41ed-8949-c2f62bb1fa8d.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](34c73e41-6b67-4ed3-9dc3-3ffd15309cf9.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](3ab11c20-b97f-4e84-92d7-4860ae31373c.md) · *ft*
+- [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](3af08b74-9432-4183-8e95-a1dc7dd16bbb.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](501d3656-5bd6-4d7c-961c-10090c61731d.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](5383a15e-8e00-4a1f-83ea-c1a3b66c1cf6.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](5629970b-133c-429d-bfaf-986b1e86fce5.md) · *ft*
@@ -49,6 +66,8 @@
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](6c58183f-75f3-4130-9aa3-e2039a888d51.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](6f9e084e-719c-439f-b483-88b6f2d2d5b1.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](70b65a98-3850-4688-8af6-9c118be1a7ba.md) · *ft*
+- [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](769f0b38-1cfe-4c90-a4b2-d2dcfb4a1b0a.md) · *ft*
+- [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](a374497a-6945-496e-8c54-2906c2d03a33.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](b85aab37-02bb-4b8f-aad8-9ae01ac9536d.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](c4e2c79a-02bf-4a39-a56d-49bdac20e3b6.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](c9e3e4dd-012a-4d9c-841c-61d719036963.md) · *ft*
@@ -58,6 +77,7 @@
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](e3349adc-f1fc-41d2-b8ed-b625273906a8.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](e44d065b-92d3-4374-8d57-0d2bb8885d43.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](e5d910b0-4a75-4a35-a30b-67a02f44f5cf.md) · *ft*
+- [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](ea92cd1f-e990-473b-a733-5c45cade32a9.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](ecab49d7-03d7-4200-bd47-68e8af04e3dd.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](fb1580c2-5de9-4fbc-b845-df290454ff83.md) · *ft*
 - [Munich Security Conference as it happened: JD Vance says he fears Europe’s ‘threat from within’](ff8a230e-8e6c-4c77-afb0-c60806a9b75b.md) · *ft*
@@ -65,21 +85,28 @@
 - [John Wood Group aims to accelerate asset sales to raise up to $200mn](c6fca4b0-2cb8-4928-b6fd-757dca92d0f7.md) · *ft*
 - [Ask Shrimsley: Help, I’m trapped by Martin Lewis!](f47aedd4-7ec2-4056-a494-5774fa138d91.md) · *ft*
 - [The spoons, shrooms and mud ceramics of Nicholas Bijan Pourfard](63cfe3c1-d25c-4370-ac72-382303f5ab97.md) · *ft*
+- [A feast for readers: why a good anthology is a gateway to great writing](3b92bd94-1e52-45a8-8bd7-ed0db495fc73.md) · *ft*
 - [Deviants — a multigenerational study of identity and desire in India](83aaf6ec-8ed2-4757-9e3c-7e6e11489070.md) · *ft*
 - [Investing in bank shares is not for the faint-hearted](be8485d4-5bd0-4e38-a52b-d6b72bb0d719.md) · *equities*
 - [Make currency boring again](aecd7bde-d3b9-4820-9268-7bea8acd4a8b.md) · *alphaville*
 - [FT Weekend Quiz solutions](b5af7661-e5e5-439d-b560-e80dff585c2c.md) · *ft*
+- [Six essential exhibitions to see in Los Angeles during Frieze Week](578b772b-37d7-45a7-a972-c586e00bf745.md) · *ft*
 - [FT Weekend Quiz: Tommy Robinson, Quercus and Peter Griffin](234b2325-05fb-4f3e-b5b4-47d46c83ebb4.md) · *ft*
 - [Adani paid £4mn to sponsor green energy wing of London’s Science Museum](631b3059-0737-42c2-a7ce-077384ba0c64.md) · *ft*
+- [Steven Knight on his Victorian boxing series A Thousand Blows: ‘The crux of this show is survival’](98196e2e-c744-4b54-a2b4-f232eeca0c4e.md) · *ft*
+- [What next for Europe’s second homes market?](630d8afe-5e9f-40c8-a083-f2dade168d38.md) · *ft*
+- [FT Weekend Magazine Crossword Number 729](1f04edee-4745-421c-8529-e8804f6d68ca.md) · *ft*
 - [Syria flies in fresh banknotes from Russia as cash crunch hits economy](20ae87d5-d7a3-4b98-9fba-c8d88401f0cb.md) · *ft*
 - [Immunologist Yasmine Belkaid: ‘Science is in danger’](d632bca9-6e2e-4caa-9668-791f5544b44e.md) · *ft*
 - [£276bn held in UK bank accounts that pay no interest](78e93590-2f73-4602-86aa-2fbce4c84ad2.md) · *ft*
 - [‘Road map’ of how cancers spread offers hope for new treatments](47816a9f-c974-4b37-9d28-4bf777a2d765.md) · *technology*
+- [Return-to-office mandates cause logistics chaos](07d52b23-3a3b-4f22-aafc-20a0a9ec522b.md) · *ft*
 - [Glencore held talks over sale of multibillion-dollar African copper mines](eb7a0c36-b7b1-4ae3-9e07-418eb5fe7745.md) · *markets*
 - [FTAV’s Friday charts quiz](b5cf5adf-2276-4422-b62b-9365c4eed866.md) · *alphaville*
 - [Trumpflation is just beginning](61ae57ad-6ad2-4727-9849-9beca273c0d8.md) · *ft*
 - [EU to ease fiscal rules to boost defence spending](0680ac8d-6dd0-41c9-a9cc-fc551c27b852.md) · *ft*
 - [France’s Safran calls for European governments to buy from local defence groups](4f71754a-ea64-445b-83a3-8ec8dccbdeff.md) · *ft*
+- [Amazon accused by Italy of evading €1.2bn in VAT payments](bba0bd6b-f43d-4280-b4df-9cefe5af9523.md) · *technology*
 - [The right to die: who should have the final say?](b819e84a-5219-447e-a5ee-feaa84921673.md) · *ft*
 - [JD Vance hits out at Europe’s ‘threat from within’](b91bb954-8786-49c8-b237-e47d860f844d.md) · *ft*
 - [Bank results poke a hole through UK economic clouds](702c67a8-4ea1-4506-9885-efd24af25808.md) · *lex*
@@ -91,19 +118,25 @@
 - [BlackRock awards Larry Fink carried interest incentive for first time](6ed42ef7-57dd-42b9-8970-57708a728971.md) · *markets*
 - [‘Commissioner’ plan for oversight of panel on assisted dying criticised](aa4dfc8f-9962-46bc-b2b6-74d5f334fc97.md) · *ft*
 - [Business school teaching case study: how does Temu respond to tariff threats?](fe3aaa6a-c81a-44a2-bf01-6da57fef2eaf.md) · *ft*
+- [Forget the US — Europe has successfully put tariffs on itself](13a830ce-071a-477f-864c-e499ce9e6065.md) · *ft*
 - [Rachel Reeves leaves door open to raising UK taxes next month](68c63bbb-7ff7-46c8-8be2-40149fcf79ea.md) · *ft*
+- [Out for a penny](739a9384-91f6-4395-97d0-6d1793d0bdc7.md) · *ft*
 - [DR Congo urges NBA to cut Rwanda ties](795fe037-66b4-443b-a1fb-86e021e6aec3.md) · *ft*
 - [Ukraine peace dividend spurs Europe’s stock rally](04810b97-950e-4013-8040-12e692e18457.md) · *equities*
 - [Smaller countries learn to hedge their bets in the age of Trump](2d30ba8e-40e9-4387-864f-a81f77386a2d.md) · *gillian-tett*
 - [Sullivan Fortner: Southern Nights album review — New Orleans pianist in bold and free-flowing form](261faba5-1e2b-4b7b-9854-4eced7879cfc.md) · *ft*
 - [Is corporate America already souring on Trump?](a7c9376b-4cb2-4cf2-a665-66f75b72f4c2.md) · *markets*
 - [Why would DOGE kill the CFPB?](41a8fc3c-e58f-4528-bd30-fe91ffa82020.md) · *alphaville*
+- [Transcript: The right to die — who should have the final say?](8c0c4a8c-9928-40d5-8e5c-90f053cda98e.md) · *ft*
 - [Hedge funds push UK watchdog for a post-Brexit cut in reporting rules](d7fab9d1-6ca9-4075-b51d-1446bbaf45b6.md) · *markets*
 - [Letter: Icebreaker indeed!](561d6e80-4b94-4a53-9235-e7d8207f62b1.md) · *ft*
 - [Letter: Yes, there’s someone else out there who collects CDs](d738f20b-22de-45b0-b203-e7ad03b05c8a.md) · *ft*
+- [Keir Starmer chooses AI security over ‘woke’ safety concerns to align with Donald Trump](2fef46bf-b924-4636-890e-a1caae147e40.md) · *technology*
 - [Letter: Mexico’s fentanyl business is both serious and absurd](f36d42d4-98be-4b3e-8441-7d8a49122ed6.md) · *ft*
+- [Letter: Ofsted’s colour-coded scorecard is full of flaws](609994c0-bfc7-4e01-8dd5-05b9250476ef.md) · *ft*
 - [Letter: Meditate and solve the west’s epistemological woes](b9f3dc87-3f78-42e3-bc40-640942b8cbe2.md) · *gillian-tett*
 - [Letter: A squandered inheritance? It didn’t hurt Henry James](4c0ab108-7df0-47a2-b430-48b0e147da6a.md) · *ft*
 - [Letter: Fascists’ Venn diagram?](1e9333ae-05f4-4ac4-99de-f1f5228f5ffe.md) · *ft*
 - [Letter: Correct song provenance of Bowie’s Ziggy sign-off](5468d0b3-b990-46e0-ac4c-91d88dd4b664.md) · *ft*
 - [Letter: Britain’s big debt to the built heritage listing system](7ce78c42-09aa-4fee-84d4-3f2cd65db7ef.md) · *ft*
+- [Warren Buffett’s Berkshire Hathaway slashes stakes in Bank of America and Citi](b7337851-75da-4257-a3f5-0e9d62ab4bc6.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-10-22
 
-154 articles · [October 2024](../README.md)
+155 articles · [October 2024](../README.md)
 
 - [Letter: Pushing the boundaries is how to reap benefits of AI](0984fd17-20d6-4b2d-9151-2fe5dd912e97.md) · *ft*
 - [Letter: Perhaps this is why British politicians fear an EU reset](a23f0c8b-3855-4a6f-a8ca-2095f01ccb3a.md) · *ft*
@@ -103,6 +103,7 @@
 - [FirstFT: Shares in McDonald’s plunge on links to E. coli outbreak](84d9d80e-4936-498c-b73f-33b5cb3d6faf.md) · *martin-wolf*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](05e702c5-4d96-42e5-87de-470ca1e47b72.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](0d0790c4-8633-4560-b557-8d64fbb21cfe.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](12005e4b-5ca4-4646-9b58-a87ec571f3dc.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](24887750-e201-4dda-8836-19aa1fa8b9f5.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](2e0297c5-76f5-418f-b43f-8aa5cfe78831.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](309887ab-c277-44dc-9f21-60be81b008d1.md) · *ft*

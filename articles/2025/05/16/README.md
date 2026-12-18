@@ -1,16 +1,52 @@
 # 2025-05-16
 
-12 articles · [May 2025](../README.md)
+48 articles · [May 2025](../README.md)
 
+- [Putin fails to attend peace talks in Turkey](dd3d3231-9ff8-421f-ace3-dd3b1cdc1244.md) · *ft*
+- [Pro bono lawyers look to AI to offset funding cuts to aid](1fe18586-16c4-4eb5-89cf-41afdf16cf85.md) · *technology*
+- [Practice of law: case studies](1a77da7c-798b-4cb0-b3ad-453bba907336.md) · *ft*
+- [In-house legal advisers flex to cope with new risk](ef4a10c9-30ba-41ec-b6bc-b957ec7e50c7.md) · *ft*
+- [Letter: The European public wants less, not more, EU](770ff0bb-6ac6-443f-981b-67877e428dfc.md) · *ft*
+- [Letter: Recycling of excess global savings is just not working](898bc47e-259e-4579-921a-430059bebbdb.md) · *martin-wolf*
+- [Can Bill Ackman create a Berkshire Hathaway rival?](ee3a8bc9-c765-4c86-ade2-c631e9d6e7c4.md) · *ft*
+- [AI chatbots do battle over human memories](e771b524-af46-4b24-a0a0-b8f6fb351a95.md) · *technology*
 - [Oil sanctions could undercut US power](41ab1389-b477-41fb-97a3-1e82f0ddb580.md) · *gillian-tett*
+- [Denim doyen Tim Kaeding: ‘Who wants to move to Ojai?’](fef40be4-128d-4b50-a648-5a1150a65cc7.md) · *ft*
 - [Trump made me a hundred grand](88eeee0b-71c4-4aca-886e-2cad112623c7.md) · *equities*
 - [Are American assets great again? Not so fast](4f96fb7e-69f7-4e60-a822-503f28894c79.md) · *equities*
+- [Letter: The issues that will decide the Ivory Coast election](223895cc-509d-4a94-b19e-793af0029140.md) · *ft*
 - [Britain’s quantitative tightening will hurt us for a long, long time](0d0f6afd-c093-4b7d-abd0-9dd2a3eca29d.md) · *alphaville*
+- [French media billionaire predicts transformational M&A across TV and gaming](0ce1babd-59ac-455c-967d-91814616a6ff.md) · *ft*
 - [Has gold peaked?](95777607-4a1d-4ec9-8d8b-8b94ad6f977d.md) · *unhedged*
+- [OpenAI to join US-UAE plan to build vast data centre in Abu Dhabi](4708c7a6-a26f-45a9-9a4f-25a9af4167df.md) · *technology*
 - [FTAV’s further reading](172c017b-a9b6-4b0a-a658-069e28db32ee.md) · *alphaville*
+- [Starmer’s immigration speech fits with Labour tradition, but so does losing](778f32cb-faf7-488c-97d4-0c6ce667d712.md) · *ft*
+- [Cartier owner Richemont rules out big price rises despite US tariff impact](76a6847c-dac1-47f0-8a5c-ca5aaa474de0.md) · *ft*
+- [Ukraine and Russia fail to achieve breakthrough in first peace talks for 3 years](e6551657-78ae-4dcd-98ac-ee8653ab7c38.md) · *ft*
+- [EU moves to settle Microsoft Teams antitrust case](3c6548b1-97b6-4891-acae-75b776ef2cb3.md) · *technology*
+- [Israel escalates Gaza strikes as it steps up pressure on ceasefire talks](7e1f1c96-f68e-4f4f-ad78-b2f02b25ecf0.md) · *ft*
 - [FTAV’s Friday charts quiz](73724eda-867f-4b6f-b604-2bb54271ebd8.md) · *alphaville*
+- [Mini Crossword Number 58](d6c2f3e2-5360-452c-bef9-532e58faafcf.md) · *ft*
+- [Can Crystal Palace complete the journey from near-ruin to FA cup winners?](22de16b2-2487-403e-a9e0-56d31ff534c6.md) · *ft*
+- [Binary Puzzle Number 58](82c6a5dd-e59e-4c67-ba9c-052684653913.md) · *ft*
+- [Word Circle Number 58](002e824a-aead-4b95-82f0-5e448f54d552.md) · *ft*
+- [Anne Serre’s A Leopard-Skin Hat — a metafictional study of an intense friendship](1639d351-b0c9-4c1c-8ba8-2b1bab763855.md) · *ft*
+- [Why the Chelsea Flower Show can’t quit peat](8f97230a-ea34-42c2-9456-ac2299289cae.md) · *ft*
 - [You didn’t have to wear a white shirt and chinos to win our pub quiz, but it didn’t hurt. How would YOU have fared?](1847f56c-2496-49de-8702-fd69ff76a1c2.md) · *alphaville*
+- [Ex-BGC tax adviser jailed for failing to repay group after fraud](c022f364-b193-4b7c-ad06-83e3f2cce310.md) · *ft*
+- [Keir Starmer’s popularity sinks to record low in poll](659406e7-552c-4e10-83a0-0adebb5ad838.md) · *ft*
+- [Spectrum broadband owner Charter agrees $34.5bn cable tie-up with Cox](6d96fce1-8425-4071-b7d5-51a974f6df54.md) · *ft*
 - [Airbnb’s new ‘Hairbnb’ strategy is not going to cut it](6eb221a6-fb1e-491e-bdcc-6bf939f87e61.md) · *lex*
+- [US consumer sentiment sinks to second-lowest level on record](47e081c2-49ef-48fe-9b30-02a020944138.md) · *ft*
+- [What Democrats can learn from Trump’s approach to the Middle East](38c70d15-62f4-49b4-840d-154ba415f97a.md) · *ft*
+- [Chelsea Flower Show 2025 highlights — from a five-decade veteran attendee](a34cf9fb-d961-41e9-871a-8dba16a30a03.md) · *ft*
 - [Jumbo diplomatic gifting](47313872-66c5-49f0-ac10-1fb3add49a3a.md) · *ft-view*
 - [Ofwat’s new water plan stores up a reservoir of trouble](f1487952-7aa9-486d-bd81-c66cec97e023.md) · *lex*
+- [China suspends chicken imports from Brazil due to detection of bird flu](0f88b3f0-4348-4370-abfb-1934050ca733.md) · *markets*
 - [The secret of a defensible market position? Look for a moat](c958cab9-a7d5-4c18-8b53-eb43d72290d3.md) · *equities*
+- [London council acted ‘irrationally’ over approval of summer festivals, High Court rules](e9389e54-3dd2-460a-a9de-895e05664a10.md) · *ft*
+- [Federal Reserve to slash staff by 10% over several years](927ba69e-3037-4e0f-b9a6-1eeaac8b03b7.md) · *ft*
+- [Cannes: Eddington film review — Joaquin Phoenix turns sheriff in gory allegory for what’s eating America](c03d937b-e559-47d3-8851-4ac7539b2797.md) · *ft*
+- [Flatter or confront? How world leaders are dealing with Trump](c7a267a8-a66c-4fe3-aca8-e22422edc034.md) · *ft*
+- [Keir Starmer considers partial retreat on winter fuel cuts](6f7a7808-a264-48cc-9042-3c74dbe26ad4.md) · *ft*
+- [UK rich explore ‘10 years out, 9 years in’ to escape inheritance tax net](2d32480f-f286-475e-bcb1-f71b87e8c812.md) · *ft*

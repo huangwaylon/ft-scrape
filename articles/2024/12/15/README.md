@@ -1,6 +1,6 @@
 # 2024-12-15
 
-89 articles · [December 2024](../README.md)
+90 articles · [December 2024](../README.md)
 
 - [Sunday Number 71: World Puzzle](907c2217-5897-4e2e-a399-6e6e63126688.md) · *ft*
 - [ABC News to pay $15mn to settle defamation suit with Donald Trump](e4c53b2c-a06e-4b62-81b2-e422c2efcb66.md) · *ft*
@@ -16,6 +16,7 @@
 - [China’s ecommerce merchants set up shop in Russia’s online marketplaces](e16fad4d-06d7-49c2-af8e-e61111f59ff7.md) · *ft*
 - [Veterans of Arab uprisings warn Syrians of perils ahead](667c8e08-50ce-425c-a478-85973c439d80.md) · *ft*
 - [EV charging operators warn shifting rule changes put UK investment at risk](6c608da4-a11b-4413-bea2-c022143d4e14.md) · *ft*
+- [People Get Ready — Curtis Mayfield’s track became a civil rights anthem](5bf4e16e-2748-45cb-a8d6-0e7dbab08d1e.md) · *ft*
 - [China’s ‘loyal wingman’ drones open new front in military competition with US](5687a223-6115-4cbc-86d2-2e17aaa54dc1.md) · *technology*
 - [Prison operators offer ex-convicts jobs to tackle ‘revolving door’ of reoffending](fe9d5bac-1414-4997-98b1-8b3c511494c6.md) · *ft*
 - [Relax Syria sanctions to bring in western oil operators, Gulfsands boss says](b486b140-f39c-4b21-8979-90897723d9d7.md) · *markets*

@@ -1,7 +1,8 @@
 # 2025-01-25
 
-50 articles · [January 2025](../README.md)
+55 articles · [January 2025](../README.md)
 
+- [FT Crossword: Number 17,958](83994eed-12a8-4c0f-b8c8-f62db7f55548.md) · *ft*
 - [Idris Elba: Our Knife Crime Crisis TV review — BBC doc examines youth violence in the UK](ca9d9525-9593-43e3-9c20-b69c83987d8d.md) · *ft*
 - [FT Crossword: Polymath number 1,319](ac480551-ea2c-4985-9b48-8202e9b4f0cd.md) · *ft*
 - [3.4mn tax returns still to be filed as deadline looms](43e33c48-f401-4480-8003-31c661b11cda.md) · *ft*
@@ -27,10 +28,12 @@
 - [Crypto is celebrating but Trump’s boosterism could end badly](8d302c79-8912-4f8e-bb1a-eea77ea0d99e.md) · *markets*
 - [The rise of plant poaching: how a craze for succulents is driving a new illegal trade](13af6c1a-9854-4420-9c15-673895c2ded3.md) · *ft*
 - [Left-wing, angry, and fictitious: Fake harassment claim shakes German Greens](724de31e-69ce-4807-aae1-1a4564c95c92.md) · *ft*
+- [‘Northern Lights’ at Fondation Beyeler — a stirring show of winter landscapes](bb046430-8b53-44f1-ae33-a2a09fe98fee.md) · *ft*
 - [The anti-Shein manifesto — my quest to buy better, buy less](aff9cb4b-dc28-44ad-b192-4f5acde03cd6.md) · *ft*
 - [The Southport case puts our definition of terrorism on trial](91fc342d-7ccb-4613-b786-90bb4e20484e.md) · *ft*
 - [The waning of active funds is drying up the IPO market](99d4c530-3223-4407-b9dd-22e64d02cb54.md) · *markets* (equities)
 - [Living the New York dream?](b76cd423-0925-4616-91c5-adc61671283d.md) · *ft*
+- [Drugmakers warn NHS clawback tax is putting UK at a disadvantage](3a9f44c7-995d-4b94-98cf-b157db73cbd6.md) · *ft*
 - [Chimney sweeps and mouse men should stigmatise the rest of us](59c79772-d956-4fc7-a0a0-1b16273188b5.md) · *ft*
 - [Introducing the wine professionals who will help rebuild Ukraine](a705d8e7-91b9-4b83-b0d8-8e71303b3ad7.md) · *ft*
 - [Bafta-nominated actor Marianne Jean-Baptiste: ‘I prefer the roles out on the margins’](135e8e14-97f3-4202-9290-1da15e1a24af.md) · *ft*
@@ -44,6 +47,7 @@
 - [HTSI editor’s letter: farewell to dry January](0a3bb3e9-6831-44a1-8a17-9d707d8343de.md) · *ft*
 - [Mistrust, grumpiness and political deadlock in France](0a87bcb2-6f65-4bc6-8172-febf9f4c205f.md) · *ft*
 - [WHSmith in talks to sell its UK high street shops](77b74660-8862-4886-9bec-919221262c01.md) · *ft*
+- [Kristi Noem confirmed at homeland security as Trump begins border crackdown](93c75b87-3919-49a9-8048-deca30e358b7.md) · *ft*
 - [US officials push to exempt Ukraine from Rubio’s foreign aid freeze](e122fb95-ae23-4c82-80c8-c8904724131e.md) · *ft*
 - [IB TOK class. Inner worlds: a journey through the work of 13 photographers](411901ca-9735-402c-bcaa-db41bddd4569.md) · *ft*
 - [Politics class: America enters the second age of Trump](c979fbee-af1f-4d7f-987d-5f2ff0348113.md) · *ft*
@@ -52,3 +56,4 @@
 - [CIA says Covid-19 probably leaked from Chinese laboratory](9880273c-8517-4502-abf0-e667319ea6bd.md) · *ft*
 - [Geography class: Greenland plunged into geopolitical storm](04563dc2-eb41-4f86-a934-d8d9a264b25f.md) · *ft*
 - [Geography class: China’s emissions peak in sight as solar and electric cars boom](a0dbc662-695f-4e20-be58-b8451dded516.md) · *ft*
+- [Geography class: How the west should re-engage with the global south](e9656b30-b34b-4a34-aed9-16c408bb809d.md) · *ft*

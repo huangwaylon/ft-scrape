@@ -1,6 +1,6 @@
 # 2025-01-16
 
-147 articles · [January 2025](../README.md)
+152 articles · [January 2025](../README.md)
 
 - [Letter: ‘Otiose’ letter that perfectly makes the professor’s point](d2633352-181c-46eb-bed4-af7fe51746bb.md) · *ft*
 - [FT Crossword: Number 17,950](be60825e-31a4-4383-8724-3c16087c1566.md) · *ft*
@@ -9,6 +9,7 @@
 - [UK house prices and property sales to rise in 2025, estate agents say](a3685bae-87df-4dcd-9777-780824c06804.md) · *ft*
 - [Letter: Case for a wealth fund to pool offshore wind receipts](1b4f1515-9aed-494e-adc6-1140e715a4c9.md) · *ft*
 - [Letter: X is already a big enough platform for Thiel, surely?](b3634f43-6c18-442c-b4bc-a3a968ba398b.md) · *ft*
+- [Letter: Why America’s embrace of goat recipes is an encouraging sign](43bffb14-b7c7-470d-9cb1-fa4855638a1b.md) · *ft*
 - [Nato announces mission to protect undersea cables in Baltic Sea](a07778e8-0101-4951-9347-3cd6bff7a775.md) · *ft*
 - [An anti-Japan tirade takes the US back in time](43c8832c-8200-4264-bc87-af4477131dbc.md) · *ft*
 - [Joe Biden says ‘oligarchy’ emerging in US in final White House address](262f2980-a380-45b0-bcaf-1d7d68918831.md) · *technology*
@@ -20,10 +21,12 @@
 - [Israel and Hamas agree to ceasefire](8570acfc-6d4e-4c67-9ffc-b0d045cd11e3.md) · *ft*
 - [Citigroup racks up £1bn bill for Canary Wharf tower refit](89737101-d2de-4c56-9340-e0ee8297cd34.md) · *ft*
 - [Ardian raises largest fund to take advantage of PE exit drought](915e5503-546c-4689-9241-33b4a3f5912c.md) · *markets*
+- [The key to dealing with Trump is for Europe not to play the victim](44b230e0-47bb-4c9c-88d9-29aa334f68dd.md) · *ft*
 - [What Asia’s top art collectors are buying — and why](6fb7f921-db5c-4990-89f8-3789a3f7e324.md) · *ft*
 - [Keir Starmer says UK will play ‘full part’ in guaranteeing Ukrainian security](3fc6a380-962e-4958-a185-4749597a998a.md) · *ft*
 - [Governments are changing in Serco’s key markets. So is its CEO](55289c1e-ea2a-4f26-b405-1e0bf8ffe4ab.md) · *ft*
 - [Guy Taplin: ‘I never think of myself as an artist. I just make these wooden birds’](1e2d06fe-1d55-400f-87f6-783866c08d5f.md) · *ft*
+- [Music as Medicine by Daniel Levitin — how sound can alleviate and palliate](9ed4dede-c736-4b87-8374-8da4f848c25d.md) · *ft*
 - [Five great fitness gadgets for 2025](a41d418b-8906-4363-a4a3-09c5eb773faa.md) · *technology*
 - [Has China already reached peak oil?](341f0aaa-7173-454c-89fd-103287625d38.md) · *markets*
 - [TikTok’s rivals can expect revenue and user gains if US bans app](82ad95cb-6b7b-454d-abde-e594ae4924bb.md) · *technology*
@@ -74,6 +77,7 @@
 - [What is the future of the corporate HQ?](3db51ec0-4c69-4bff-ae23-33e932deee86.md) · *ft*
 - [What do bond yields mean for equity investors?](86385452-6aab-4dcc-b2a5-46af2b9df582.md) · *equities*
 - [The Hohenzollerns and the Nazis — how Germany’s royal family collaborated with the Third Reich](285cc20d-e5a9-4722-b8f0-bc10b35c9e5f.md) · *ft*
+- [Bank of America profits boosted by loan growth and robust trading](17988702-92f7-4c21-af6f-4bcf7ac22ff2.md) · *ft*
 - [Retail trading platform eToro files for US IPO and chases $5bn valuation](0c492c61-a2ba-4314-b970-8753e34647bb.md) · *markets*
 - [Ask not what your government can do for you](ecf1786a-a2ec-46a8-a221-ee5635fb7b4e.md) · *ft*
 - [TSMC can weather geopolitical tensions](1fbd32ab-f90d-4604-9568-48afc87a8271.md) · *lex*
@@ -104,6 +108,7 @@
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](529479c2-da0b-46c5-996d-f1785d57aa2d.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](5e1ce731-22eb-4f69-ada7-237d1451f974.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](669d6443-45c9-420c-9b6f-e6bd7872f0bd.md) · *ft*
+- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](7921dafc-1a47-4f5f-95e5-b7224e662588.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](7de9f241-6cf1-40f1-aa55-0be1e4a745eb.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](82693214-02f0-4918-9a86-0f6e1140ace7.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](a03f8f5e-fba9-4ac5-91d9-9dfc6e8b3020.md) · *ft*

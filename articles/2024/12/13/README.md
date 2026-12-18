@@ -1,6 +1,6 @@
 # 2024-12-13
 
-137 articles · [December 2024](../README.md)
+138 articles · [December 2024](../README.md)
 
 - [FT Crossword: Number 17,919](f4e6f959-4054-45cc-bc1a-0ebbbe259c18.md) · *ft*
 - [Retro sofas were in and Christmas cards out in 2024, says John Lewis](ecc26446-5647-41b7-9662-fcbe175d68a4.md) · *ft*
@@ -133,6 +133,7 @@
 - [Letter: What UK doesn’t need is a new round of benefit cuts](3c1cf82d-e9fa-476a-9d37-8d25850f868f.md) · *ft*
 - [Letter: Recalling Keynes’ uncanny record as a stock picker](c9bc5270-576c-48ff-b215-8237165c6d52.md) · *ft*
 - [Letter: Why we should stick with stakeholder capitalism](d521e879-8556-41f9-8c74-76c22d3902b6.md) · *ft*
+- [Letter: Reading habits of a British PoW on the Burma railway](d09d2f47-2170-472c-b5d9-6c144312dbed.md) · *ft*
 - [Letter: World would be a better place with more Merkels](f48322c6-69ed-469d-b9b1-ba33fa2bd00a.md) · *ft*
 - [Letter: Argentina’s creditors should resist Milei’s charm offensive](d31ee1e7-ca1a-4a33-9ad8-0e45bc1f66f4.md) · *ft*
 - [Correction: Madison Marsh](1973aadc-338c-48a3-a84e-befab5a33e1a.md) · *ft*

@@ -1,9 +1,10 @@
 # 2025-01-19
 
-44 articles · [January 2025](../README.md)
+45 articles · [January 2025](../README.md)
 
 - [Sunday Number 76: US Puzzle](3dc64af2-84e5-4526-8f3d-64113f136288.md) · *ft*
 - [Yoon Suk Yeol supporters storm Seoul courthouse after judge extends detention](ab2a046d-caaf-403a-8f55-14b83bf3c44e.md) · *ft*
+- [TikTok goes dark across US](877e18ec-23d4-483c-91ad-300e63e0d2d6.md) · *technology*
 - [Citigroup faces €59mn lawsuit over abandoned property IPO](59d91633-eac1-4b75-bfe2-2f1024386edc.md) · *markets*
 - [Riyadh’s property boom puts home ownership beyond reach of many Saudis](4cc29603-ec42-4a09-84e0-cc2b1a9aaf7b.md) · *ft*
 - [Kiss — how Prince gave his 1986 hit away](0d8b5f80-4654-4a1c-b3fc-abb67d7a4932.md) · *ft*

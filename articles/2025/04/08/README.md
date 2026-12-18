@@ -1,22 +1,155 @@
 # 2025-04-08
 
-18 articles · [April 2025](../README.md)
+151 articles · [April 2025](../README.md)
 
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](1c3942b9-3948-4db7-9197-3298da92567c.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](201f5ac1-ba05-40b3-a4f1-6901edfeda76.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](2cf72450-9623-470b-8748-0b37fdf664d8.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](32407cf5-edad-4b21-9a62-8eadc41afca0.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](4ba309b1-7ccf-4253-ba55-6de78d998498.md) · *ft*
 - [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](50a3e1f6-5c10-4fe9-b2b8-4659f6f26aee.md) · *equities*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](520120a4-3e36-410b-8538-6d65a09bbd10.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](58926025-2cdf-46ea-a4e5-f72e2b5c347f.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](5bf76218-7681-4d86-9ceb-15e1fbab915f.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](5d9b6431-8d2f-468b-8984-dcf4d2a2e6c3.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](634a3739-09a8-45d3-b026-ee04621e98cb.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](6445c82e-99b1-460c-aca9-f61a673d2124.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](691b7e09-d58e-4a11-a0b0-697c0281e215.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](6b68411d-0231-4a09-b37a-7a60812dd037.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](8937de20-b311-42e1-8e1a-0dd246cbbf21.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](8d1f74c1-dd7f-4805-9bb0-1e6b9fbdade2.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](9275e8a4-ac2a-4e0b-bc3f-95fdb3cdacf2.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](9aa0c2d6-df82-4178-9182-36300e3cc59c.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](a9b48b44-e8e1-4a58-983d-869af594a186.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](ac33e358-2caf-4214-ae54-7f4a02c56c65.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](b4496ed8-235e-4923-8d37-079eebe83ea7.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](bbae668c-3162-41ee-a052-ea6fac9e6fa9.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](c4d397b3-bf5a-4807-946e-61db4c18e370.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](c8c02b3f-f3a6-4210-b2b9-bcb0f6e6cfc7.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](d7f70c13-367a-42cc-b094-73921321ca2e.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](dc732813-b82c-4c6c-98f9-0d7505afae35.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](dee76aeb-e99a-4282-beba-9cb7e9b7e10e.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](df54ae59-c781-4555-bbdf-f4f30a18c078.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](e16b8ac1-8001-4bbc-934d-58169a23e047.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](e52480a7-ac51-4210-8bdc-6d648ab8f05d.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](f0b63c3b-44f7-45e0-998d-2566d4fcbfc9.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](f0bb3989-772c-4c36-893f-7a528b664bb7.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](f47a9cbb-aba6-4b82-bb21-9d9266b1c7a5.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](f5202862-d9c7-4e6c-a7be-11e604ecd7a4.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](f65c64ce-bdc3-484b-8e17-6a341ef5bcf7.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](f88870d8-e982-41de-b378-487454b89770.md) · *ft*
+- [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](fb411bdb-a86f-4b66-b7d5-430ecf3fd4a8.md) · *ft*
+- [Letter: Some good feedback on the British Business Bank](9575cb81-01c6-416b-a487-3d4490b58d6b.md) · *ft*
+- [Letter: An engineering student’s brain drain warning](f0d42c0b-903e-4be7-b3a4-933a8d55c647.md) · *ft*
+- [Letter: Robert Kennedy’s GNP speech was far from ‘silly’](36d87a9d-3c05-477d-8e5f-f0adc497bb72.md) · *ft*
+- [Letter: Trump forgets McKinley saw error of his ways](56b511ad-1736-43ec-8ed9-f63171a81d2a.md) · *ft*
+- [Markets tumble as Trump compares tariffs to medicine](0566f564-3cae-41e4-9e26-4a8abe976119.md) · *ft*
+- [US Supreme Court allows Donald Trump to use centuries-old law for deportations](885f5c86-0b44-4fae-be46-df2e62b50e3f.md) · *ft*
+- [Singapore warns end of free trade era ‘very hostile’ for small nations](31dc3980-ef69-4046-a255-f9d6b67a36a2.md) · *ft*
 - [India's tech stocks take a beating](bad3cbbe-a6a2-4037-93fe-88417c332501.md) · *equities*
+- [Arctic sea ice hits record March low as global powers eye shipping routes](f8083632-e6bc-45f5-8032-0ee60e263cf6.md) · *ft*
 - [Donald Trump to proceed with extra 50% tariff on China as trade war escalates](f91a45e4-5daf-4891-95d8-9771ee3e035d.md) · *equities*
+- [Former Google chief Eric Schmidt buys £42mn London mansion](634e7274-4873-4fb7-bd43-9b170f85a955.md) · *ft*
+- [Mexico looks to step up fracking in face of Donald Trump threat](919e54fe-bed3-462a-b54b-9a935b95aba7.md) · *markets*
+- [Transcript: Companies look for US tariff workarounds](257abd53-3e8d-443c-a5cf-7981b581fb91.md) · *ft*
+- [Prices for used Teslas drop in US and Britain](07f90b17-6348-40f0-bd45-15e48b82b827.md) · *ft*
+- [An ‘ugly chic’ alternative to the ballet flat](dff86f00-d06b-427d-8711-f7e33120cc84.md) · *ft*
+- [Children of Radium — Joe Dunthorne’s family memoir balances trust and doubt](2e7f37d3-413b-4f9f-9483-777cbc7fc02e.md) · *ft*
+- [George Clooney offers a warning from the past in Good Night, and Good Luck — theatre review](3c1d1afa-9822-4d16-b1c2-1ea50824383d.md) · *ft*
+- [China puts pressure on western producers of electric car battery materials](07e965dc-250e-42e9-8e00-40be35be5deb.md) · *ft*
+- [Ecuador’s deadly crime wave threatens to bring down president](191ca1e6-9d0e-4e26-aaf2-a40841176512.md) · *ft*
+- [Hot property: five thatched homes for sale](07e5f7e0-47d8-4eae-b5f3-1d4e96327b39.md) · *ft*
+- [Wall Street traders poised to bail out bankers in first-quarter results](181f58d6-14b3-4c06-aaf1-47ca9756faf4.md) · *ft*
+- [Can companies exploit differences between Donald Trump’s tariff rates?](2184c2d7-9aca-4371-b4a1-773320eeb059.md) · *ft*
+- [Nearly half of English councils cut family support spending last year, data show](6a66abb6-ac00-4378-ae6c-2070e70a46a8.md) · *ft*
+- [The hopeful tariff endgame isn’t so hopeful](91879b7b-c492-4329-a412-ab597ca96b04.md) · *ft*
 - [Masters of the Universe survey Trump’s train wreck](a04df5f5-18f3-4c20-b60a-014e887e4a94.md) · *equities*
+- [Universities should not be greedy with technology spin-offs](11cfc58a-a223-47db-bc68-42c8ba4a8b74.md) · *technology*
+- [Can Nintendo’s Switch 2 revive a stagnant gaming industry?](316d582f-6d7a-4432-a702-be3de4a70c7d.md) · *technology*
 - [Japan secures priority tariff negotiations with Donald Trump](849a4845-f05a-41d1-87fb-05b7c130e117.md) · *equities*
 - [FTAV’s further reading](e896fd6f-1071-4eff-87ac-4d5b1ac91272.md) · *alphaville*
 - [EU recalibrates response to US tariffs after ‘black day’ for markets](006f198d-84d7-48c6-b5c7-2020f551a1cb.md) · *equities*
+- [China offers first hint of devaluation with weak renminbi fix](815a43ed-746e-4ae1-bf38-9ffc3598dc69.md) · *markets*
 - [When to buy the dip](e21f97b1-cd31-4eb3-b016-2c4c8336946e.md) · *unhedged*
 - [It’s possible that Pink broke UK hotel inflation. Has the ONS fixed it?](9d10ed1d-f325-4b4e-88c4-8f67c51d9f5e.md) · *alphaville*
+- [Magritte takes Picasso’s crown — seven lessons from a tough year for the art market](07d122a1-3ee2-4cb0-af97-22ea8d870213.md) · *ft*
+- [‘Unite the right’ ideas put to town hall test](99a5b5da-9c25-4754-bd90-a24133421ae0.md) · *ft*
+- [Porsche sales drop despite jump in US demand](632a8ed3-400c-4e6a-a10a-581d472e1660.md) · *ft*
+- [Philip Green fails in attempt to challenge UK parliamentary privilege](3475332b-2ba5-4584-95c1-faba61dac30f.md) · *ft*
+- [Volodymyr Zelenskyy says Chinese men fighting for Russia captured in Ukraine](930cd517-9e18-4f51-8394-f90955500f49.md) · *ft*
+- [Take a bite of this season’s high jewellery](1ff71b56-d37b-4acd-9b7e-c5d3518db310.md) · *ft*
+- [Italian state train operator joins challenge to Eurostar monopoly](2a0f946f-cab1-43e5-8156-cbd856ff7825.md) · *ft*
+- [Turkey sees opportunity in tariff turmoil, finance minister says](247051bf-1bca-490f-a371-50d668f9ade1.md) · *ft*
+- [EU calls for ‘negotiated resolution’ with China in face of US tariffs](c02d38c8-4a25-43b2-8ebd-a8a0d836ad23.md) · *ft*
+- [How should the Fed respond to Trump’s tariffs?](dd01a505-9e91-4226-81cc-4b0a01146c7a.md) · *gillian-tett*
+- [The US may be reversing course on child labour](e341fdac-80a6-4a19-ba46-741bd0e4efaa.md) · *ft*
+- [Bain Capital clinches $2.6bn deal to buy Blackstone-backed HealthEdge](111dc9d7-9c55-4d75-8cde-94c4dd4433ed.md) · *markets* (technology)
+- [Debt default insurance costs soar as investors flee Europe’s car industry](094ce5bd-35bc-45aa-aae3-d063b0133cfe.md) · *ft*
 - [Avoiding Kindleberger’s Trap](67616e19-9827-47d7-a4e0-ccaf344b7f57.md) · *alphaville*
+- [US to move its troops out of Polish logistics hub for Ukraine](509ead41-341c-4935-92c1-fc506250c47c.md) · *ft*
 - [Exchanges could provide haven in wild markets](bad648c6-7778-4142-bbcc-302a332e4cef.md) · *equities*
+- [Revolut fined €3.5mn over money laundering control failures](412abace-dab7-4499-8d72-a7a907d0904a.md) · *markets*
 - [The S&P 500’s latest ‘Black Monday’ in one chart](1475e079-cef9-4f21-9bed-b17364667cb0.md) · *alphaville*
 - [Chinese banks are feeling the strain](954135ee-f280-49d7-a7af-d5d34dbe22ac.md) · *lex*
+- [Brussels eyes fresh retaliation as it struggles to counter Trump tariffs](8499e3f4-e708-4c00-87ac-b144e899e430.md) · *ft*
+- [NHS redundancy payouts in England could cost £1bn, says Streeting](ce6d72cd-85df-4d5d-a3ea-b6d6d70b0abe.md) · *ft*
+- [Q&A: How has Trump changed the world order?](06424e30-346c-47bc-a930-0ba41f540a56.md) · *ft*
 - [Investors lose $25bn in leveraged ETFs in sector’s biggest meltdown](a368f1e1-da1f-4988-8c76-e814c4fe20c9.md) · *equities*
 - [Trump’s tariffs will damage the world](d96d4a44-2b75-4222-b77a-afe72c1b9174.md) · *martin-wolf*
 - [The Treasury basis trade rears its head again](1df217c4-2732-41d5-89a2-9f51fbd45e7e.md) · *alphaville*
+- [Small Boat by Vincent Delecroix — a powerful reimagining of a migrant tragedy](138d033d-741f-42e8-8b44-ce830f7e6c6b.md) · *ft*
+- [Are you sipping soju, South Korea’s favourite spirit?](81ab9492-c2aa-4dee-91e1-04b442185622.md) · *ft*
+- [Elon Musk slams Donald Trump’s trade tsar in sign of rift over US tariffs](a86385b3-4479-41f1-84a1-0c9af42c78b6.md) · *ft*
+- [UK considers nationalising British Steel](bcbaedc7-9707-4e1d-b5a5-aa1d9642e808.md) · *markets*
 - [Trump’s self-defeating tariffs on south-east Asia](c592bf92-7da3-408a-904d-72d5c8f26f52.md) · *ft-view*
+- [UK financial watchdog cuts fees for first time in more than a decade](169f93cf-c562-4224-989a-185882ef25f0.md) · *markets*
+- [International Booker Prize 2025 — the shortlisted titles reviewed](57dadaba-b1b5-4f51-9c27-ba5a93a15583.md) · *ft*
+- [Surveying the wreckage](83729f44-baf5-46df-a377-5b1f0902453b.md) · *ft*
+- [Trump’s justice department to scale back enforcement of crypto cases](870396ee-b3b4-4d5f-a856-93b1ec456fdb.md) · *markets*
+- [Largest US egg seller reports soaring profits amid price-fixing inquiry](b05d9645-8e1b-4f3b-b5da-a853bd51e00d.md) · *markets*
+- [US Treasuries drop for second straight day after weak demand at $58bn auction](af048c03-e180-49d1-916e-a946ebcb4697.md) · *markets*
+- [FT Crossword: Number 18,021](b72903f0-a1fa-43c1-9a2a-b2a2e89d2a2f.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](05c28309-4df3-4098-af77-eec942b2bb5f.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](0c43935d-fa33-40f5-9488-5dd0b17e26b0.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](0cca68dd-6fd7-46eb-83b2-6b7cb572d46b.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](13f1c8f3-e66b-4ffd-8055-2dea1e2338a3.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](1bc50513-9a95-4137-b6b7-791cea732b0b.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](1de75eed-2f26-4c6d-8ec2-b2ff571060a1.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](2130c801-5e75-45b1-ac2e-7e7c1f7b51d7.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](2614e5dc-61f9-4c56-a54c-19281127fe1f.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](2dcd9e8c-0f0a-4f3f-8c31-ec41399f3955.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](37811884-07fa-45aa-9615-2e69311eae3e.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](3e7f8836-c891-48c0-83bc-b0d7f2d0cee0.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](435ba066-0073-4c61-a38b-be04d052ea10.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](4b27a453-b5df-4b91-97f8-934873dc6bab.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](55497022-a714-4de4-abb8-5770f1c440e3.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](5662cf8c-0f8d-4377-a490-d8747288c7fa.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](5b2e2388-4f4c-4808-bd99-2d1428d34c41.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](5be3e80e-adfe-4b1b-9772-4b3b919955f4.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](60fa376e-2f31-47d7-be5b-013216133c19.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](633d26b4-fc33-4e08-8b88-53e17f29b075.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](66a6ce76-a66b-4d01-ba99-0200378232ca.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](69fd93db-3dcd-477d-919f-bb886ed91a62.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](75ea104e-7c07-4a70-aa8f-be9eb4190f15.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](7633260b-f470-4a2b-b373-6380cd2a29c9.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](78f581cc-5f7f-4351-9cce-24ff38b6734f.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](7d1d02b5-4f96-4f34-81cf-11c0badacaf8.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](7ff3faa1-532b-4e3d-970a-ac07cdb66f6a.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](84e0b682-3903-4bd7-b883-8dfb99d3735b.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](873bb609-cd82-4cf6-bcba-d8b593073c42.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](9f7ff8fb-c18e-41fc-a17f-695fde9b9da2.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](a25b2899-a1fb-4fc5-8e96-b80a4094ab52.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](a2f305b4-dbf7-40b2-959a-807fcf071bef.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](b5b25b45-5272-4887-be09-9ce6b6e64637.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](bcde38de-62d0-4d90-8096-a929e4a156d7.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](cd10ae2b-3361-480b-a1c3-67f8a3689a64.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](d662f401-43f3-43a2-96e0-cd52429ffce3.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](f0a518ae-6b1b-47cf-b38b-d16eb767de44.md) · *ft*
 - [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](f3e0ee58-47a0-41c4-b021-ed19d27da6e7.md) · *equities*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](f8263f05-e8c6-4c86-9f19-f500541fda8f.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](f98a77e6-2ead-4f46-bae8-7b5e25ac3069.md) · *ft*
+- [Trump tariffs day 6 as it happened: US stocks soar as Washington pauses most tariffs; China hits US with retaliatory tariff of 50%](ffc578b2-18cb-4189-8a04-f31e4a0030a8.md) · *ft*
+- [Many NHS staff struggle to use electronic records effectively, report finds](086dee7e-efb1-4926-9da0-1f70210a5627.md) · *ft*
+- [Donald Trump defies market tumult as tariffs take effect](81cbdcdf-aafa-411e-8458-4af2b2b186d0.md) · *markets*
+- [US revokes more than 500 foreign student visas](391209ea-5400-4afd-91af-ecc5526351a8.md) · *ft*
+- [Donald Trump revokes licences for BP and Shell projects in Venezuelan waters](9fae64f6-7f0f-4f50-aedb-d4fa21f39502.md) · *markets*

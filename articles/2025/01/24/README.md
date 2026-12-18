@@ -1,8 +1,9 @@
 # 2025-01-24
 
-137 articles · [January 2025](../README.md)
+147 articles · [January 2025](../README.md)
 
 - [Letter: Macroeconomic policy is unsuited to UK’s needs](feee8718-db0a-4b9d-85ad-847584d16588.md) · *ft*
+- [Letter: How the FCA can support government growth goals](11c880d9-63ea-4c7e-8ba4-37ee9cbc489b.md) · *ft*
 - [Trump pardons January 6 rioters](dc74abde-9c2f-4395-9150-b97a34ff730d.md) · *ft*
 - [Letter: Another great social scientist died last month](ee274dfd-1062-4fe0-a758-5a000a38cd23.md) · *ft*
 - [FT Crossword: Number 17,957](5a826be4-1bbf-4435-978a-e906a54a3428.md) · *ft*
@@ -10,6 +11,7 @@
 - [Letter: Airports are a good place to track infectious diseases](5a2453cc-79b3-4441-ba50-f3d90a69880a.md) · *ft*
 - [Fuchsia Dunlop’s culinary guide to Lunar New Year](3e022a0b-b3f2-4ca8-a8f4-9767e20a28a9.md) · *ft*
 - [UK consumer confidence falls sharply in January](ba073d77-5300-41cb-b7f9-1317c27c3b85.md) · *ft*
+- [Letter: Greek words and children’s nursery rhymes](cfe7b1b4-57aa-4e32-922c-78d0beb2855a.md) · *ft*
 - [Letter: Awkward ambassador pick that had a happy ending](b474c59f-b861-4748-b7cd-ae7c9c784346.md) · *ft*
 - [Letter: War on drugs is the 21st century’s big challenge](0c5fdb68-33b5-4b11-a5d7-6e0fa3430d6d.md) · *ft*
 - [Profits at Indian banks dented as RBI curbs retail loans](9a825e8d-b84d-4efd-8af4-16a927f55792.md) · *ft*
@@ -26,9 +28,11 @@
 - [F1 deal puts Tag Heuer on track for watchmaking big league](716b10f9-8a8f-4228-8e11-f3266439a9e7.md) · *ft*
 - [Illusion jewellery makes a big impression on price-savvy buyers](cfd08bb2-148d-4f6a-bf74-b8ac3459b4d2.md) · *ft*
 - [My Favourite Pieces: Owain Wyn Evans’ self-expression through brooches](b63b9c9c-09d9-4333-884f-a7fd793a9f18.md) · *ft*
+- [Mid-level jewellers shift upmarket as clients demand exclusivity](7683bf71-fb0f-4f86-b666-037679211773.md) · *ft*
 - [Time+Tide targets New York retail space to push watch microbrands](09c30051-2586-42e4-b9f2-518400f57eb8.md) · *ft*
 - [Tiffany resets watch ambitions with high-end jewellery focus](81737294-487e-4e3d-a2cd-0eacd38d79d5.md) · *ft*
 - [Paris’s Rue de la Paix enjoys a high jewellery renaissance](1d34c1b7-4226-4f6a-b5ad-e6bd064e5490.md) · *ft*
+- [Luxury brands urge return of UK tax-free tourist shopping](f77c8470-d4ac-4f6e-8a13-6ed81f9d5c5b.md) · *ft*
 - [Hublot without the hubris: Julien Tornare’s plan to reboot the watchmaker](3b30e4ce-5c2e-4faf-a22d-4fab5a0a8204.md) · *ft*
 - [Hard stones’ earthy qualities offer rich seam for fine jewellers](25847250-377a-4afb-bec6-46a9666660b5.md) · *ft*
 - [Roaring ’20s return as jewellers reimagine art deco](9c0e9a9a-c340-438c-9c00-7acca2fa0eaa.md) · *ft*
@@ -67,21 +71,25 @@
 - [How Hungary keeps holding the EU sanctions against Russia hostage](038ef122-8e0f-44b7-bfe8-4bde5000b121.md) · *ft*
 - [What’s wrong with Apple now?](d0d79fd6-b2a9-4fad-a6b7-971ad3c52583.md) · *unhedged* (markets, equities, technology)
 - [Monte dei Paschi launches €13bn takeover offer for Mediobanca](386441d4-8c2b-4790-b1d7-7220e8ea1646.md) · *ft*
+- [Burberry shares jump 15% on better than expected festive sales](e76477d1-10ca-4b68-8c87-c013fd5dd372.md) · *ft*
 - [FTAV’s further reading](7938990b-d2be-4c73-b8b5-3c36e67b01ee.md) · *alphaville*
 - [Bank of Japan raises policy rate to 0.5% and signals further increases](43ebeba5-cc53-477a-887f-a007e14f194b.md) · *ft*
 - [How to buy an Andalusian horse](3c24bc1d-1e5a-4f77-85ba-d3782cc120dd.md) · *ft*
 - [30 of the UK’s cosiest pubs](785fe51b-0080-4e30-b209-6b0de3377d5b.md) · *ft*
 - [Southport and the ‘lone wolf’ policy conundrum](cf2f01b0-c8e7-4b40-9c03-3cee23e2c502.md) · *ft*
 - [Dollar falls after Donald Trump hints at softer stance on China tariffs](59eb6186-7c61-433d-991a-46946e0e9dea.md) · *markets*
+- [UK businesses cut jobs at fastest pace since 2009 bar the pandemic, survey finds](fac2efcf-ac9c-4625-8ff6-0d9fdf4ca8a9.md) · *ft*
 - [Blackstone nears deal to take full control of UK railway arches](1dc2b201-19ab-4e5e-8120-3266076f614f.md) · *markets*
 - [Reader callout: do you plan to retire abroad?](a0d9ad3d-3e9a-4edb-b418-b2246b054332.md) · *ft*
 - [Israeli ban on UNRWA could ‘sabotage’ Gaza ceasefire, says agency chief](7ee84b43-eeec-4a1a-b14d-2f51008ac7c5.md) · *ft*
 - [South Africa in emergency talks to save ‘critical’ steel plants](1624444e-24b1-4cda-9617-d9cb636edd6d.md) · *ft*
+- [Ask Shrimsley: should I shed my inhibitions?](3261cf8e-0490-49e2-ac33-edaafb88a530.md) · *ft*
 - [Novo Nordisk shares jump up on latest weight-loss drug trial results](986f61c8-d569-4d11-94ef-01a2f16a6865.md) · *ft*
 - [Five ways to fix the knowledge crisis in the age of Trump](b4de95a2-c0da-4de8-8ad4-097f0d045633.md) · *gillian-tett*
 - [FTAV’s Friday charts quiz](0c5ea65f-16c1-44fc-940c-98ad256c4027.md) · *alphaville*
 - [Trump gives Chinese equities a breather](152b9d13-69cc-47e7-af09-354da951e16d.md) · *equities*
 - [FT Weekend Quiz solutions](ebd8326d-4566-4c75-b41e-9e42f58939bc.md) · *ft*
+- [‘Will I be caught in a 76% inheritance tax trap?’](ca4ffbeb-7437-4cbf-97d4-96633615e75c.md) · *ft*
 - [FT Weekend Quiz: Charles Dickens, Wings and the Bolsheviks](e7bb3526-a834-40ca-920a-be46b0e450ee.md) · *ft*
 - [What’s behind financiers’ ‘blind spot’ on coal](810ef183-8e87-47b7-b681-094da58657fa.md) · *markets*
 - [Why do people stay put when climate change jeopardises their homes?](4697b647-6524-4e4a-aef7-50c1bda21ab3.md) · *ft*
@@ -133,6 +141,8 @@
 - [Letter: Lacemaking recollections of a Bond Street apprentice](8714cdbb-40f7-42a7-8853-cfb93274f34c.md) · *ft*
 - [Letter: But plaudits for providing a platform for such views](6267c4f2-15e3-42c8-95d7-298287867411.md) · *ft*
 - [Letter: Here’s the problem with Thiel’s ‘truth’](a0a235d8-79c6-41e8-98d4-448d4f27cfe1.md) · *ft*
+- [Letter: US president’s takeover talk was learnt from Putin](54dbf3d3-d1bb-455f-81fb-8f1912347cb0.md) · *ft*
+- [Letter: Big Mac automation kills the customer experience](5806ef6a-bce7-4d6f-b948-78ef3bddb292.md) · *ft*
 - [Letter: Donald Scissorhands](59bc2460-7baa-4ca3-bafc-0624d37caf7b.md) · *ft*
 - [Letter: Why Japan recalls the hermit kingdom of Tokugawa shogunate](29d79f2a-517b-4d0a-a8e0-92a517fabe44.md) · *ft*
 - [Reeves to go ‘further and faster’ for growth after recent turmoil](46fd1083-d5e5-4392-82b8-f61559898ff5.md) · *ft*

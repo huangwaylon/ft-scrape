@@ -1,27 +1,75 @@
 # 2025-03-25
 
-23 articles · [March 2025](../README.md)
+71 articles · [March 2025](../README.md)
 
+- [FT Crossword: Number 18,008](78e32384-33ff-4de3-a713-7b73cdd0db56.md) · *ft*
+- [Letter: Like that first shot in the war of independence](3cb1473d-b2b0-47cc-b937-5125b7fcc0b4.md) · *ft*
+- [‘Boost’ of £2bn for affordable homes marks a reduction, industry says](c4a305b7-468e-469f-830c-1cf0ae590216.md) · *ft*
 - [Letter: Munger’s ebitda expletive](d9fefccf-29dd-4fcb-ae35-ea7cc57b69a8.md) · *ft*
 - [Letter: How Carter’s initiative set Ireland on a road to peace](b159afa9-3865-4a42-9536-c9f98d7e14af.md) · *ft*
+- [Letter: Aid crisis means donors will have to boost tax capacity building](e1d8525e-1ed2-488d-9fa2-5c7219e91c28.md) · *ft*
+- [Heathrow boss sleeps as his airport shut down by electrical substation fire](74ef86a8-b3f7-40ed-927c-fd1250edfa1a.md) · *ft*
+- [Chinese AI start-ups overhaul business models after DeepSeek’s success](c19f3988-45d7-4a81-854d-9ba0d71812fe.md) · *technology*
+- [Volkswagen’s $1.4bn tax bill in India](6ec91d4a-2f37-4a01-9132-6c7ae5b06d5d.md) · *technology*
+- [Transcript: How big a fiscal hole is the British government in? With Paul Johnson](73393e4e-4dda-4be2-80ad-7c2fcceafd84.md) · *ft*
+- [Are Musk’s ties jeopardising Starlink?](8e5ed92e-7365-4d23-8926-cbe0a1faa2fd.md) · *ft*
+- [How will Manchester United pay for its £2bn ‘New Trafford’ stadium?](6c59464a-95a3-43df-bed8-8833a890fe8d.md) · *ft*
+- [British Airways tries to regain its halo with a new first-class seat](9d580bef-1984-4b93-86a0-df30f72b2573.md) · *ft*
 - [Retail traders plough $67bn into US stocks while investment giants flee](39a6c6c4-a2f5-4ce5-96bb-0c542f6521da.md) · *equities*
+- [Rolls-Royce warns UK risks losing out in small nuclear reactor race](47891c05-ad3c-4e2e-8b98-b5987e193795.md) · *ft*
+- [UK’s Motability to crack down on misuse of motoring scheme for disabled people](daaa20ce-0df0-4d9a-833b-8bc4eb69228d.md) · *ft*
+- [Keen to try exosomes? Read this first](30caaab6-6d06-4fdf-9ef7-084994682c59.md) · *ft*
+- [Liverpool and the Unmaking of Britain — lessons from a radical city](7ec5f562-26d8-4d31-9835-434bedb45999.md) · *ft*
+- [Ethereum faces ‘midlife crisis’ as rivals play catch-up](9ae2b40b-c8cc-4baf-8392-1b4a2470e5e5.md) · *markets*
 - [A white-collar world without juniors?](8e730692-fd9c-45b1-84dc-7ea16429c5c6.md) · *technology*
 - [Brazil’s Jair Bolsonaro calls for foreign help in overture to Donald Trump](33942404-fb3c-44b9-8e57-96fee814774d.md) · *ft*
+- [Why one burning substation grounded Heathrow for a day](4f9f2ac9-7e09-42e1-b4fe-8eb97ad75ef6.md) · *ft*
+- [US farmers express dismay over proposal for levies on China-built ships](ce2ab53b-77ea-44b2-ba13-fcdb9d4eb8e0.md) · *markets*
 - [‘More brutal than buying it’: bewilderment over Donald Trump’s Greenland obsession turns to fear](079aacd1-9486-4dcd-a63a-0f09ad667049.md) · *ft*
+- [Reeves’ gloomy Spring Statement to set stage for autumn austerity](f4ad8f18-84a8-4cf2-ae25-c4ab5c6f3004.md) · *ft*
+- [France and UK now leaders of hard power in Europe, says Czech PM](a5c29c7c-4fb0-471a-8b75-89e9625dcd27.md) · *ft*
+- [China is suffering its own ‘China shock’](7640fe64-006a-4d46-9564-cbb2bd89ebd4.md) · *technology*
+- [Big Law’s ‘existential crisis’](82950c04-bc38-47cb-a962-4a556a188a6d.md) · *ft*
 - [FTAV’s further reading](21a95ca5-7335-4b3b-b82e-ded0529ac0d2.md) · *alphaville*
+- [Fed still on course for two cuts in 2025 but hawkish risks are high](42eb3c1b-3f15-40c4-b31b-f202f1fb886d.md) · *ft*
 - [‘Globalisation as we knew it’ may be over, says HSBC chair Mark Tucker](ce7d678a-2499-4867-b152-2c3470c44c84.md) · *ft*
 - [Is financial arbitrage broken?](a6483f3b-1bd6-4611-ad35-2d7f556e349d.md) · *alphaville*
 - [Cheap oil is not the Trump administration’s top energy priority](463c7199-e074-4eb1-b57e-1e5d4185f8d8.md) · *unhedged*
+- [Chinese developer Sunac unveils unprecedented second restructuring](e60f636d-5393-4251-8de2-75387b1410d0.md) · *ft*
+- [Shell slashes costs in ‘relentless’ drive to close valuation gap with US rivals](0181b247-0c76-4fbb-b882-696086bc0b2f.md) · *markets*
+- [Tesla sales fall sharply in Europe despite upswing in electric vehicle market](8c903471-7b1b-48d1-99db-10ee186455cd.md) · *ft*
+- [PwC fined £2.9mn for audit failures at Sanjeev Gupta’s former bank](f383148f-43b7-48f5-b710-78b70fc80ef0.md) · *markets*
+- [Blackstone raises bid for Warehouse Reit as property dealmaking heats up](6ac5a7ee-c5c4-454e-bc9b-c256238619e2.md) · *markets*
+- [Ministers give green light to £10bn Lower Thames Crossing](92b98c54-56de-46f1-a762-7a4a49d6c446.md) · *ft*
+- [EU lawmakers warn against ‘dangerous’ moves to water down AI rules](9051af42-ce3f-4de1-9e68-4e0c1d1de5b5.md) · *technology*
+- [Australia unveils unexpected tax cuts in pre-election budget](5b05afa7-3cb5-474e-8a71-4526b49ca5a5.md) · *ft*
+- [Donald Trump considers two-step tariff regime on April 2](114ceb19-86ef-43a0-9f45-7d45300c3ffd.md) · *ft*
+- [Tom Hayes asks UK Supreme Court to overturn Libor-rigging conviction](fe48e89a-1395-4487-83f1-c45bbf3fa647.md) · *markets*
 - [Rachel Reeves criticised by fellow minister over ‘freebie’ tickets](62c97f63-9cf7-4fbc-a130-acbbe9ef4dfc.md) · *ft*
 - [Transatlantic Drift — the great dance music mash-up](d6e960d4-e0d1-43fd-b48a-e07b3a1b1b12.md) · *ft*
 - [Trump puts Venezuelan oil importers in tariff crosshairs](1ae38694-4fc8-4ee5-ae65-501c089c0cad.md) · *markets*
+- [Europe can’t repeat its mistakes in Turkey](b2b9d867-fc13-4d30-bc54-4f8f9084bd41.md) · *ft*
+- [Turkey seeks to calm investors after market turmoil](ac435d80-b66f-4427-be36-0988258e14f9.md) · *ft*
+- [Synthesia offers shares to actors who help create its AI models](222111f4-6789-4e95-9603-2104eaab7051.md) · *technology*
+- [Ticketmaster under fire from UK watchdog over Oasis ticket pricing](9b871fb1-41a0-4e72-8e14-587f8d3b1bac.md) · *ft*
+- [Copper to hit $12,000 this year, say major trading groups](e4f4a52c-9449-4b2a-887d-540e37f7b9bc.md) · *markets*
 - [Trumponomics is putting lipstick on a policy pig](81a226ce-0a93-4d0f-8fb8-c31817955f9e.md) · *martin-wolf*
+- [The secondary ‘tariff man’ cometh](714d6b9b-7b05-45eb-92f3-84afe7012eee.md) · *markets*
 - [How 23andMe’s gene-testing dream turned recessive](31249f14-7c6e-4f06-b9c0-6ef372228af8.md) · *lex*
 - [Filling in that Tesla ‘crack’](d2711678-af23-4b71-852b-1ef2e932e14b.md) · *alphaville*
 - [StubHub IPO channels Taylor Swift, but not her star power](72fa1904-59f4-475c-a0eb-38576987522d.md) · *lex*
+- [Crypto group backed by Donald Trump to launch stablecoin](5f3aa931-52dd-4de1-a125-7f50c908b636.md) · *markets*
 - [Laila Gohar’s night at the Egyptian Museum](3ea9a48c-993c-437e-b4f4-186caaaebb82.md) · *ft*
 - [Shell proves it’s the best of a not-so-slick bunch](132e5240-b4ec-4f11-881d-5f18b09b59f6.md) · *equities*
+- [Probe finds ‘credible evidence’ of harassment by suspended Reform MP](5e00f782-bd5b-439a-a465-99b7bbaee0a8.md) · *ft*
+- [Governments should nationalise smelters to compete with China, says Trafigura](0ea9d85d-1954-4e56-80a7-3f6a73c51352.md) · *markets*
+- [Standard Chartered fails to narrow £1.5bn lawsuit over Iran sanction breaches](c3c0209c-e647-4f26-bac0-cc16ad1cd1be.md) · *markets*
+- [England’s university regulator issues record fine in Sussex free speech case](d39f0db7-877a-4cf3-8c12-dd5581eecd0b.md) · *ft*
 - [The amateurism of the Trump White House](7d06370a-4b93-4184-85f0-60532919d7d4.md) · *ft-view*
 - [Anatomy of a Chinese pump and dump](829e668b-d7d7-4ee6-a8fc-3d1be6593b0c.md) · *alphaville*
+- [Mystery employer’s late disclosure raises doubts about UK wage data](df48a835-bab5-47e9-841f-a05072e1bdbf.md) · *ft*
+- [FirstFT: White House targets Jenner & Block in assault on law firms](dde0e61e-0b3c-4abc-9c4c-48a7fa5a35f4.md) · *martin-wolf*
 - [US proposes new critical minerals deal to Ukraine, says Zelenskyy](aeb03da5-f8cf-4741-ad7e-ba388ff8380a.md) · *ft*
+- [Correction: Chapman Taylor](2324216a-bd5b-48dd-ad0a-4048349bf3b7.md) · *ft*
 - [US judge orders Boeing to defend fraud charges in court](6b694ef5-1961-4cc3-beb7-c689012e277d.md) · *ft*
+- [Delaware set to soften governance laws on threat of corporate exodus](29ae4126-7263-47e7-bd2e-c79ad41d930d.md) · *ft*

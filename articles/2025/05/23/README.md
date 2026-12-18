@@ -1,14 +1,44 @@
 # 2025-05-23
 
-10 articles · [May 2025](../README.md)
+40 articles · [May 2025](../README.md)
 
+- [China vies for lead in the race to self-driving vehicles](41bac535-9237-444b-ba56-a9cf38c11b3f.md) · *technology*
+- [Rule changes tempt mainstream carmakers back to F1](6c169634-80c4-4899-990b-e6aedc3adf11.md) · *ft*
+- [Letter: One year on from the Baillie Gifford arts sponsorship boycott](dd9281ab-2b34-4f19-85d1-ef5fd84a941b.md) · *ft*
+- [US applications for British citizenship hit record high after Trump win](83fd1107-86ce-4acf-a791-03037c80cbb4.md) · *ft*
+- [Investors shift away from US bond market on fears over Donald Trump’s policies](47267a76-feb1-46a7-97af-0c1584d20b45.md) · *markets*
 - [Brazilian brothers await crunch vote on US listing for meatpacker JBS](f61d7c8f-b43e-430d-a9fd-283fa8fa19ce.md) · *equities*
+- [The great Syrian gold hunt](4fbf28cb-ffa5-49ca-9973-f6677d8f1f4f.md) · *markets*
+- [Generative AI models are skilled in the art of bullshit](55c08fc8-2f0b-4233-b1c6-c1e19d99990f.md) · *technology*
+- [We are flying blind on disease surveillance](96ccc55c-fad9-425c-8e0a-d24ed4415832.md) · *technology*
+- [How the US plans to break China’s stranglehold on lithium](ab1f74c5-4b07-465f-aa1f-3bf89418ba87.md) · *markets*
+- [Stockpickers: Rising number of cyber attacks poses challenge for investors](5a577869-00f8-4a82-95d4-c7f737d3d73f.md) · *technology*
+- [US hands victory to China in gutting green energy tax breaks, IRA architect says](fe1c3f3d-5e7d-448f-8368-a7c886a81375.md) · *ft*
+- [Why Freshfields stood up to Donald Trump](86a9dc14-49d8-47df-a0ea-cb90c26544e7.md) · *ft*
+- [Reform UK promises North Sea licences for taxpayer stakes in oil projects](c174eef2-4da3-48dd-9c39-cb31ff0428ed.md) · *markets*
+- [US-China trade war is pushing Asian nations to pick sides, ministers warn](583f9db3-5a48-43c7-83e9-76c29a42cad3.md) · *ft*
 - [Solar market shifts in Europe could give the industry a break](5f83760f-5da8-474c-81db-0c0dc3c6c8aa.md) · *lex*
 - [The uncertainty of measuring trade uncertainty](8bfd0666-814c-4e7e-8502-ff1120f1d7ac.md) · *alphaville*
 - [FTAV’s further reading](2eb67c23-7839-40ab-990c-de54a13fbb4c.md) · *alphaville*
 - [What retailers are telling us](b13c2e89-0366-4b0c-b81e-c6c3cfe5aaeb.md) · *unhedged*
+- [Japan inflation climbs at fastest rate in more than 2 years](f3ebf58c-3c2c-4eb6-884b-7f3d5d021e8b.md) · *markets*
+- [The Bear’s Ebon Moss-Bachrach is this year’s big Thing](71bb40b7-22ad-40c5-8fc6-79d2511cd217.md) · *ft*
+- [Labour’s agenda on criminal justice stands apart from the policy fog](bb9bbbf2-f4d4-448d-aaee-1d15726386f5.md) · *ft*
+- [UK private sector productivity drops below pre-Covid levels](c045713c-ab8c-44df-adb0-c7fffa05cfb9.md) · *ft*
 - [FTAV’s Friday charts quiz](65ce447e-ec25-4651-8482-69a927a46a41.md) · *alphaville*
+- [Der Rosenkavalier, Paris review — boisterous boos but there’s genius at work here](32fb4f92-754e-4784-ab3c-75caf3980fd4.md) · *ft*
+- [AJ Bell chief hits out at plans to cut cash Isa allowance](926a8c8a-8df8-4894-a1a9-be5d2dc5aec5.md) · *ft*
 - [The delusion of private equity IRRs](538099f5-9c73-42b4-982f-68754b54da42.md) · *alphaville*
 - [Steroids and ’shrooms offer a bet on human enhancement](e3480213-e445-4148-9acc-3cd7ddbfd27c.md) · *lex*
+- [Booz Allen axes 2,500 jobs as Trump’s spending cuts hit earnings](e48b5810-2027-4948-b1f6-5abb5a90cd9d.md) · *ft*
+- [Harvard wins order blocking Trump’s international student ban](bdf1ad72-8040-4cc3-9adc-6ee2ab09ee86.md) · *ft*
+- [America cannot afford to sweep Biden’s blunders under the carpet](84b772fb-b4cf-44f2-bfb5-f71f5a99d26e.md) · *ft*
 - [OnlyFans has a shot at ditching its not-safe-for-finance image](011962e4-ef7f-4ce3-988f-0a7befcc0fa1.md) · *lex*
+- [Rayner vs the UK Treasury: the ‘chaotic bunfight’ to secure cash for vital services](865d781b-2814-4854-ae7f-b3f486989653.md) · *ft*
+- [Israel’s reinvasion of Gaza is a strategic disaster](9c7b18fc-0285-46a3-b438-25f30f1fcb17.md) · *ft*
 - [The great AI jobs disruption is under way](cb9ea970-e6de-4daf-aa9e-7a48d5e648c3.md) · *ft-view*
+- [Can Google still dominate search in the age of AI chatbots?](dec83193-c787-4301-8098-4277fdd0e5af.md) · *technology*
+- [Lone coder cracks 50-year puzzle to find Boggle’s top-scoring board](0ab64ced-1ed1-466d-acd3-78510d10c3a1.md) · *ft*
+- [Brazilian photographer Sebastião Salgado dies at 81](b3f95e52-384d-43e0-b340-6fe27f4ed4e8.md) · *ft*
+- [FT Crossword: Number 18,063](cb7f8cd5-c8f5-4b35-8e54-d351be936809.md) · *ft*
+- [FT Crossword: Polymath number 1,336](df457074-9a56-4665-be78-39e6b0dca6a2.md) · *ft*

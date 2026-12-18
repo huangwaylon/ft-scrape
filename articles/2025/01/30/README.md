@@ -1,13 +1,15 @@
 # 2025-01-30
 
-107 articles · [January 2025](../README.md)
+119 articles · [January 2025](../README.md)
 
 - [Letter: Hanoverian not Victorian](ae430415-9553-4dda-b744-aec7cacb826a.md) · *ft*
 - [Letter: FT paperweight](4064e706-66e3-4253-93b3-d7f119c93258.md) · *martin-wolf*
+- [Letter: Watershed moment for the future of business](0fe927cd-83fe-4250-937b-6563e0ee01a2.md) · *ft*
 - [FT Crossword: Number 17,962](7cfe2c39-952a-4265-b84d-6a3b9cdc610c.md) · *ft*
 - [Investors choose flats and hotels over offices as property deals return](5c5c59ba-434f-469a-9e1f-f35660e7a07d.md) · *ft*
 - [German companies are risking a ‘lose-lose’ decoupling with China](f61d6b7b-0250-4edf-aac1-ba0ca18545cd.md) · *ft*
 - [Household water bills in England and Wales to rise by average of 26% this year](f2495ee8-8c7c-4d51-bfab-5068b263de88.md) · *ft*
+- [Shoplifting in the UK hit £2.2bn last year, survey shows](24806037-af41-49ec-ada7-adcb691c00e8.md) · *ft*
 - [Car production at UK plants falls below 1mn vehicles](262056ee-2c44-42c3-890b-c0354149aa8d.md) · *ft*
 - [Letter: In Trump era, politics is a game two can play](1fe759ee-8d9e-46bf-bb28-6fc6ec3bb03d.md) · *ft*
 - [Letter: A song to please everyone](053ecfa3-4053-4be8-b984-cbbf5d944a6a.md) · *ft*
@@ -19,13 +21,17 @@
 - [Meta sticks with big bet on AI even after DeepSeek shook markets](9b317713-c7c9-4f19-954f-f5e17ce1514d.md) · *technology*
 - [India’s Narendra Modi faces tough budget challenge as economy slows](47fb4c5e-718c-403a-908c-bb490d1516ce.md) · *ft*
 - [Tesla results disappoint but Musk touts coming robots and ‘cybercabs’](bd9bf576-73bd-470b-acf2-87100e48ece9.md) · *technology*
+- [No survivors found after mid-air collision over Washington](b38c55a4-6820-4848-ab20-19a4e42e8edd.md) · *ft*
 - [Bangladesh students win a chance for change](46c77787-6f22-4625-bf62-1df5d1f7e122.md) · *ft*
 - [The Fed ignores Trump’s calls to cut rates](815aa6c1-78b0-42b3-8157-3dc93e746fb9.md) · *ft*
 - [Donald Trump wiped out dozens of Joe Biden’s climate initiatives in first-week blitz](c76943c6-38e5-46e7-9a8b-58ab638ed04f.md) · *markets*
 - [Louis Vuitton chief on F1 tie-up: ‘Sport is part of the culture, the life of young people’](80a4eaff-1ccf-4c0f-9104-655060cb0f69.md) · *ft*
+- [The Gorgeous Inertia of the Earth — layers of a life](2cbfad7a-55a7-497f-9835-342514748620.md) · *ft*
+- [Scotland bets on supply chain growth with subsea cable investment](8ce06f13-c09c-42b4-ba65-d29d4983d60d.md) · *ft*
 - [Robot beauticians touch down in California](f98d6b2a-a804-4f89-96d8-90a1533cda1d.md) · *technology*
 - [TotalEnergies failed to convince Joe Biden’s team to back $20bn African project](025849c8-a928-4dbc-9f25-b5c8c9caf1cd.md) · *ft*
 - [EU debates return to Russian gas as part of Ukraine peace deal](a19aa690-fb54-41ea-9885-10972b11ab24.md) · *markets*
+- [From turmoil to turnaround: Stellantis reboots to thrive in Donald Trump’s America](54c1e058-35cf-484d-abc4-433c1997d8d3.md) · *ft*
 - [Donald Trump’s plan for space lasers to destroy nuclear weapons](62c01967-0100-46ee-9f4f-e9af467d7604.md) · *technology*
 - [Inside Trump’s first strikes at Biden’s climate legacy](2fd3279a-eed7-4a31-9942-19051a98fb68.md) · *ft*
 - [Has Europe’s great hope for AI missed its moment?](fa8bad75-dc55-47d9-9eb4-79ac94e54d82.md) · *technology*
@@ -36,11 +42,13 @@
 - [David Lynch’s interiors will haunt us forever](5b27a235-af19-4784-bd36-34ad1f8152c2.md) · *ft*
 - [Lessons from my investing career](715edd5c-1b95-4e5d-9919-11c0e16536ce.md) · *markets*
 - [Hedge funds take Miami Beach](3d29eae7-dbd9-40c4-b799-5e98a3c9971f.md) · *ft*
+- [Transcript: Tech in 2025 — China’s AI ‘Sputnik moment’](7b69ca53-79fe-43e6-9305-498d07318993.md) · *ft*
 - [Why the EU’s competitiveness plan is still a work in progress](f66bb7f8-aed4-4686-a269-a473fcfa7fc7.md) · *ft*
 - [Monetary policy is a sideshow now](9eba03c5-ee95-43c3-9ea1-749b6153dff2.md) · *unhedged*
 - [DeepSeek’s deep impact and Australia’s mineral conundrum](53341925-b8a8-4ef9-be5e-4dbf06f341c0.md) · *markets* (technology)
 - [Deutsche Bank chief says ‘nothing is off limits’ as profits plunge](ef25b018-c2d5-470c-a7af-1d5e2bea5407.md) · *ft*
 - [Hamas frees 3 Israelis and 5 Thais in largest hostage release](5fb87520-47e1-4e3f-a66e-d7b8550b8fd1.md) · *ft*
+- [Shell chief says green energy businesses must start delivering returns](5de61414-9692-4f64-8464-3e8bbd9e6ff7.md) · *markets*
 - [UK regulator proposes easing obligations on Royal Mail](faad4e8f-ce14-4960-9f2c-ef69fd268fc9.md) · *ft*
 - [Mo season 2 review — Palestinian’s perilous search for US asylum fuels Netflix comedy](455b1202-660d-47ff-87a1-275d5585de27.md) · *ft*
 - [FTAV’s further reading](d877d2b0-ad2e-4f3b-a063-6e12cd7b704d.md) · *alphaville*
@@ -80,12 +88,16 @@
 - [ECB delivers quarter-point cut and little change in tone](7244105e-dfd9-497b-a4c8-177f3c409f99.md) · *ft*
 - [McKinsey considers sale of in-house asset manager after years of controversy](8050dc39-8444-4811-be37-8750141b4d46.md) · *markets*
 - [Fearless and Free by Josephine Baker — dancer, actor, singer, spy](ebcc5f68-dbd5-40be-9ff4-e132db9117e3.md) · *ft*
+- [Crackdown on rogue university operators in England aims to cut loan fraud](f7ff474c-4934-47c2-bcde-2effb9ffe0d4.md) · *ft*
 - [Old-style pensions ‘gold’ isn’t easily mined. Starmer is right to try](fcc3ba2e-7c5d-4c22-8d79-e601dd003e02.md) · *lex*
+- [Court rules Sanjeev Gupta owes $53mn to rival steelmakers](aca064f0-494a-4770-b88c-6cec2a4cef45.md) · *ft*
 - [Sweden probes ‘foreign power’ link in death of anti-Islam activist](f1a36c36-3d22-4208-bb34-3b141fa9ac9e.md) · *ft*
+- [Afghan women need the world’s help](fe9485df-67c0-43ab-8652-7b2777bf144e.md) · *ft*
 - [FT quiz: the week in news](894c43cf-225b-4cfc-9acb-2396ab7325e5.md) · *ft*
 - [Companion film review — sex-bot turns on male owner in visceral comedy](e63cbed7-4110-43af-ad0f-17d54fee7d91.md) · *ft*
 - [The Dreamery, where grape meets gelato](8caf3cb4-9962-4d1f-bd40-b216ead59113.md) · *ft*
 - [You’re Cordially Invited film review — Will Ferrell and Reese Witherspoon spar in wedding disaster comedy](365d0b3d-180d-42e1-ba32-07fdf2788ae8.md) · *ft*
+- [Saturday Night film review — nostalgia trip to birth of TV comedy forgets the funny](3cc40a77-a066-405c-85a5-0323fa93a360.md) · *ft*
 - [The contradictions at the heart of Rachel Reeves’ growth plan](72c1cf51-3c27-4f00-840b-1734c00316ff.md) · *ft*
 - [Tiffany releases its ‘gravity defying’ diamond](bcb3ebf6-1051-4e25-88ee-7f95f2faf398.md) · *ft*
 - [Trump should call on Opec in his bid to negotiate with Putin](6f1d118e-4211-4be9-b295-13f88a8fbaaa.md) · *markets*

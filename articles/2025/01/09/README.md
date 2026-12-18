@@ -1,6 +1,6 @@
 # 2025-01-09
 
-154 articles · [January 2025](../README.md)
+158 articles · [January 2025](../README.md)
 
 - [Letter: State has a legitimate role in public sector pensions](78fd22f1-d3f9-462d-a748-ff163f675abd.md) · *ft*
 - [Letter: Pensioner special pleading on stamp duty? Sorry, no!](ec697234-03f0-40fb-924d-503e71a60724.md) · *ft*
@@ -58,6 +58,8 @@
 - [China steps up defence of renminbi against Wall Street bets](215e505e-3e46-4fbc-9cf6-a9ba0a95afeb.md) · *markets*
 - [Catastrophes cost world $320bn in 2024, reinsurer reports](76d1e4b6-ac70-47c0-82c0-76faca1c22e7.md) · *ft*
 - [American Primeval review — Old West saga is a darker alternative to Yellowstone](81a3c20d-d86e-4cb6-b391-769ae48a2c59.md) · *ft*
+- [7-Eleven owner’s sharp profit fall adds to takeover pressure](942fd4eb-11ad-40c4-a303-db40ac03dc88.md) · *ft*
+- [The key question underlying Badenoch’s call for grooming gangs probe](1f9043a0-a9f3-4a28-bc02-9faaaedfc7ad.md) · *ft*
 - [KKR grandee donates to Friedrich Merz’s CDU ahead of German polls](5ebe9ab7-1bc1-41d1-b76c-82fa64652c45.md) · *ft*
 - [Attack on Chad presidential palace kills 19 after China minister visits](f45fe726-ced0-4d5a-85ec-54494f7852a4.md) · *ft*
 - [Greggs shares drop on sales slowdown](0d5c8955-4d77-45bd-be2c-ac05aba6422b.md) · *ft*
@@ -84,6 +86,8 @@
 - [Insurers brace for losses of up to $20bn from California wildfires](db2cfe84-74e7-4c94-bab4-f2ef51564b84.md) · *ft*
 - [The sterling sell-off will continue until morale improves](c0bfd6dd-ab9e-481c-ac55-9dccf7e01d08.md) · *alphaville*
 - [English counties weigh election delay to pursue devolution plan](ada5f870-a278-4d46-bbbc-098f4f46c1e7.md) · *ft*
+- [Lebanon elects army chief Joseph Aoun as president following two-year deadlock](0c87c885-6d47-4914-b855-7cf57def590e.md) · *ft*
+- [Donald Trump pushes back Ukraine war deadline in sign of support for Kyiv](989dc02e-2a13-4c21-8ad0-0b32e098c410.md) · *ft*
 - [China’s bond market is screaming deflation](b0ec93c0-06ae-4fd5-8f8a-a36fbe1a6314.md) · *alphaville*
 - [Donald Trump’s territorial wishlist](45b57d27-a8c7-471c-a278-de70da2ad2f7.md) · *ft*
 - [‘Superintelligence’ will take time to generate super returns](557479b5-2513-441d-85c4-8acbc398e4b4.md) · *technology*

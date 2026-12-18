@@ -1,6 +1,6 @@
 # June 2025
 
-251 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
+429 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -24,17 +24,17 @@
 | [2025-06-13](13/) | 13 |
 | [2025-06-12](12/) | 14 |
 | [2025-06-11](11/) | 11 |
-| [2025-06-10](10/) | 11 |
-| [2025-06-09](09/) | 11 |
-| [2025-06-08](08/) | 1 |
-| [2025-06-07](07/) | 2 |
-| [2025-06-06](06/) | 15 |
-| [2025-06-05](05/) | 8 |
-| [2025-06-04](04/) | 7 |
-| [2025-06-03](03/) | 12 |
-| [2025-06-02](02/) | 7 |
-| [2025-06-01](01/) | 3 |
+| [2025-06-10](10/) | 12 |
+| [2025-06-09](09/) | 39 |
+| [2025-06-08](08/) | 17 |
+| [2025-06-07](07/) | 14 |
+| [2025-06-06](06/) | 36 |
+| [2025-06-05](05/) | 30 |
+| [2025-06-04](04/) | 27 |
+| [2025-06-03](03/) | 34 |
+| [2025-06-02](02/) | 26 |
+| [2025-06-01](01/) | 20 |
 
-**By section** (an article can be in several): alphaville 83 · lex 57 · equities 51 · ft-view 23 · unhedged 20 · martin-wolf 12 · gillian-tett 5
+**By section** (an article can be in several): (none) 124 · alphaville 83 · lex 57 · equities 52 · markets 30 · technology 23 · ft-view 23 · unhedged 20 · martin-wolf 14 · gillian-tett 5
 
-**By source**: listing 251
+**By source**: listing 251 · sweep 178

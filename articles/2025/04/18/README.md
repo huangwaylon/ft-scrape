@@ -1,13 +1,46 @@
 # 2025-04-18
 
-9 articles · [April 2025](../README.md)
+42 articles · [April 2025](../README.md)
 
+- [Trump administration set to impose steep fees on Chinese ships docked in US ports](8ef4d944-c19d-49bb-89f7-78d9dddc0c06.md) · *ft*
+- [‘A law unto itself’: India’s tax service targets multinationals](984a5c9a-27c1-42f0-9c72-208f08b2023d.md) · *ft*
+- [US rare earth champion faces trade war test after tariffs halt China sales](0ef4a333-245b-4f42-a026-e72dcd9240db.md) · *markets*
+- [Donald Trump’s tariffs unravel US supply chains at China’s export showcase](3834cf86-23c3-4858-94b9-74c10fdf3af9.md) · *ft*
+- [Japan and the US talk tariffs](9ceb980c-a8fb-46ae-ae44-a5cc5ca0432a.md) · *ft*
+- [Fund for struggling biotechs takes aim at ‘tragedy’ for shareholders](18e54de9-63ba-41c0-8797-317acd9dd8a3.md) · *markets*
+- [Is there such a thing as a British video game?](0fcfe6d1-0226-4d2f-8d4c-505e91298d9d.md) · *ft*
 - [Finding ‘cockroach stocks’ amid the economic mire](cd2aa892-acde-4c56-8da4-3f95fa156b3c.md) · *equities*
+- [Non-doms quit London private members’ clubs to avoid UK tax links](f771cf7e-3bfb-41e8-91f3-5edeae37fd1b.md) · *ft*
+- [Transcript: Japan and the US talk tariffs](dcf721cf-206c-450f-af9a-382a210996d6.md) · *ft*
 - [Blue Whale fund dumps Meta and Microsoft stakes](4049c101-65f4-4cf5-a045-78b3b7e67131.md) · *equities*
 - [Ackman bets on a U-turn at Hertz](809430be-6c5a-4aba-8199-c71d098d0cbd.md) · *lex*
+- [How I’m staying calm when markets are uncertain](abaa3222-8585-49db-9771-868c7368f8f8.md) · *markets*
+- [The value of institutional memory](29df737f-8e7e-47c1-a490-dfc6a6ce05c2.md) · *ft*
+- [Postcard from Australia: a Tasmanian ‘safari’ on the Swan River](51361fac-2db9-4e6e-9a42-969c0b38db72.md) · *ft*
 - [Tariffs ignore the reality of global tech supply chains](6a377484-c081-4a30-bb13-c49da555d3bf.md) · *gillian-tett*
+- [Raiffeisen halts sale of Russia unit amid US thaw](8b5c05b5-c6bf-4e11-9be1-e28f576b472a.md) · *ft*
+- [The problem with wealth taxes](fc33d8f9-3f85-4b13-ab51-f671b203b3da.md) · *ft*
+- [GTCR’s $24bn reasons to be happy](d11c3dc6-28e8-414d-b92a-a0e3cf15085f.md) · *ft*
+- [China stops buying liquefied natural gas from the US](a6ad1627-3481-455e-ade8-65c595c1d3e5.md) · *markets*
 - [FTAV’s further reading](564e0a15-c2ef-4216-8db6-20cb80d4d0b7.md) · *alphaville*
 - [Does the market need to be concerned about AI adoption?](3c3977cd-e503-4d71-aa3b-7b2f23591d55.md) · *unhedged*
+- [Dollar sell-off is a further concern for the Federal Reserve](1f365989-c726-4376-a521-6f4263531514.md) · *markets*
+- [How to get fit in 12 weeks (or less)](3453e91e-0e34-4b72-9841-e10091b42964.md) · *ft*
+- [The elopement diaries – meet the couples who did the big day their way](8bf8a5b8-a1d7-48ac-a06f-7f2fe89e64f1.md) · *ft*
 - [Gillian Tett: ‘Why I wore white to my wedding’](b8570954-fa6e-44ae-8199-f0bc0e04e11f.md) · *gillian-tett*
+- [Donald Trump will abandon Ukraine peace talks ‘in days’ without progress, warns Rubio](7e00003a-ade9-4262-a517-8f5900483010.md) · *ft*
+- [Ask Shrimsley: Can I follow Katy Perry into space?](b27dc976-73dc-40bb-9124-4718dde5fc77.md) · *ft*
+- [Can New York’s property revival survive tariff turmoil?](33b8a1d6-118a-4df4-aee4-54037de4dc88.md) · *ft*
+- [OpenAI and start-ups race to generate code and transform software industry](8069b127-8589-4f06-9c38-8e0216c6fd9c.md) · *technology*
+- [German finance minister Jörg Kukies: ‘We’re all affected’](6584e4ba-4a0d-47be-a956-5b7068786b36.md) · *ft*
+- [Placate or retaliate? Starmer and Carney are both right on Trump](c68b0da1-9dd2-4a9f-b526-01db7728e014.md) · *ft*
+- [FT Weekend Magazine Crossword Number 738](69953b62-01d9-45a1-85e2-58c14e2ecacd.md) · *ft*
+- [Lang Lang offers core classics with a showman’s edge at the Barbican](8a89483e-a988-48d2-b7e4-c5858ed0bf0b.md) · *ft*
+- [‘We had to buy them’: old emails haunt Mark Zuckerberg in high-stakes trial](931337f6-6fad-40b0-a8a5-2fb78ba4976a.md) · *technology*
 - [Harvard’s bold stand against Trump’s bullying](3ab956e1-459b-486e-8992-c18df4227f8f.md) · *ft-view*
+- [Directors’ Deals: Safestore chief puts money in storage](18d9ee66-2473-49ce-9e1d-01b16c57d951.md) · *ft*
+- [Capital One’s $35.5bn takeover of Discover Financial approved by US](7af3e2d0-d040-4b8e-ab7e-795b9f58d8a8.md) · *ft*
+- [UK says transfer of deep-sea mining permits could prompt security review](10d62290-efd0-4acb-86ae-5cdc4c41c0aa.md) · *markets*
 - [Wall Street slashes stock market forecasts amid Trump tariff fears](3996c9d4-774f-4d48-affa-9a2fb121c20f.md) · *equities*
+- [The Rachman Review: Iran’s nuclear talks could reshape the Middle East](dd424f43-2853-41ea-8cdb-598988166453.md) · *ft*
+- [FT Crossword: Polymath number 1,331](40840f75-eb26-44c1-9a59-6bf0c33488e2.md) · *ft*

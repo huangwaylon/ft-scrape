@@ -1,20 +1,24 @@
 # 2025-02-18
 
-76 articles · [February 2025](../README.md)
+92 articles · [February 2025](../README.md)
 
 - [FT Crossword: Number 17,978](7a680ef1-3711-4775-8d0b-f62953ed5eba.md) · *ft*
 - [Honda open to resuming Nissan talks if Japanese rival’s chief Makoto Uchida leaves](bddf8c35-5594-49f1-9855-674ba449514b.md) · *ft*
+- [Ministers set to dump ‘prison works’ mantra in England and Wales](033a4fa5-b61b-4ef8-b023-e427cd700e37.md) · *ft*
 - [NHS training bottleneck leaves doctors in limbo](ddb51e41-8b24-4174-b58b-f57bce3ae8a3.md) · *ft*
 - [BHP cuts dividend to 8-year low as Chinese demand weakens](9567a952-5d59-4ac0-b216-285ae49bfc1b.md) · *markets*
 - [Indian stocks lose steam](b8bc03d4-583f-4c21-bdf8-9198131ca621.md) · *equities*
+- [Australia cuts interest rates for first time since 2020 as election looms](5da0b966-c3ee-4dd0-a999-3b95028fd98d.md) · *ft*
 - [China pumps the brakes on Tesla’s autonomous cars](33f8c7d3-e7c0-46a9-bf98-e58690ce15b2.md) · *markets*
 - [Making money from AI: After DeepSeek](acf80f73-0171-4bc2-8692-4e538aadb845.md) · *technology*
 - [Goldman launches high-yield active ETFs in Europe](78ed5cc5-bb74-4bec-ba1f-9d35cc4d4391.md) · *markets*
 - [Inside a professional chef’s perfect home kitchen](0b0401ae-d593-47a5-9f45-a84d1db40298.md) · *ft*
 - [OpenAI seeks new powers to fend off hostile takeover from Elon Musk](5af7279f-5996-46f8-a7b9-f35d966880a0.md) · *technology*
+- [Paul Weiss’s legal raid on London is a boost for the City](479cd494-81cc-422b-96db-fee4edc4579d.md) · *ft*
 - [Deutsche Bank went on hiring spree while failing to deliver on costs](25eeb0d5-4b7d-4bc0-a62c-fd2c9cf57a02.md) · *ft*
 - [Union boss vows to challenge Royal Mail reform plans](e9ab2773-f88f-4b63-a384-af0795b093da.md) · *ft*
 - [HMRC ditches crackdown on private equity tax](971f552a-c566-4735-b7aa-1505f09ee151.md) · *ft*
+- [US-Russia talks spark European fears of Ukraine settlement on Putin’s terms](d1afce58-6174-46c8-8853-7f1d9a05b5a6.md) · *ft*
 - [Transcript: China pumps the brakes on Tesla’s autonomous cars](31851126-370f-4434-a0e8-904bd869bcf3.md) · *ft*
 - [How European defence companies can rise to the challenge](c58b0049-a40a-42be-a062-dafff292b517.md) · *lex*
 - [Avowed — a game that shows we are in a golden era for fantasy RPGs](ea804fe6-ba6b-4d5e-a02f-2ccd8b412422.md) · *technology*
@@ -23,22 +27,26 @@
 - [A set-jetter’s guide to: The White Lotus 3](b107832e-2eee-490d-8e2a-1b7292f6ad0d.md) · *ft*
 - [Luxury brand upheaval exposes revolving door of high-end fashion](b9e85519-15a8-4749-b725-7fab2d14a56a.md) · *ft*
 - [National Portrait Gallery’s The Face — a reminder of what fashion magazines once were](93ac57e0-8096-4e41-b88b-b0bc093b9d91.md) · *ft*
+- [Blame bad laws on an excess of coyness](85bb9a47-d2e2-4886-8a8b-e4f7db1c6425.md) · *ft*
 - [The Ukrainian mineral riches in Donald Trump’s sights](6c9d0cee-43cf-47ee-8bb6-8e6a16fbd968.md) · *markets*
 - [Rachel Reeves to order audit of UK’s 130 regulators in bid to cut red tape](f82f9645-97b1-4cae-b9cc-f0369ed665cc.md) · *markets*
 - [Drake responds to Super Bowl mauling with $ome $exy $ongs 4 U — album review](0c81ad0c-e438-4e63-968c-be16625ffc2c.md) · *ft*
 - [Herc gatecrashes United Rentals’ H&E takeover with $5.3bn bid](1e2ded90-4a51-4ffd-86ce-91d59cfd0059.md) · *ft*
+- [My life as Novak Djokovic’s doppelganger](7dad4ddc-1abc-4af2-b165-b5ce056d9467.md) · *ft*
 - [JPMorgan’s ‘huge mistake’ has its day in court](45e1a354-c539-40a5-8f06-24ed25bcd5a5.md) · *ft*
 - [Running clubs: Hong Kong’s hottest new social scene](a5cc281c-a11a-4313-8a30-7e07ea110c48.md) · *ft*
 - [Don’t dismiss Donald Trump’s idea of a Maga SWF](de289862-d5eb-4376-9c4a-d6e08b6b324b.md) · *markets*
 - [Modi-Trump energy pledge signals bonanza for US gas exporters](e029e3aa-120f-49d6-951f-ad51e7a1a533.md) · *markets*
 - [Correction: Schneider Electric](6e16a57e-bf0a-4ee8-9d57-c5099a2d5233.md) · *ft*
 - [Letter: I’d love to know what the other type of crypto is](b322fdc1-cdfd-4145-969a-535649478fe0.md) · *ft*
+- [Letter: Scrapping cash Isas is a flawed idea](f9e3a90c-dcb2-4aba-8635-335e4016a688.md) · *ft*
 - [Letter: Handed to Putin on a plate](cb4bdebf-821c-474c-a972-41f1c78ce17e.md) · *ft*
 - [Transcript: The real Russian economy. With Sergei Guriev](4de96c7c-4cc1-46ac-a0ad-355d6b21765b.md) · *ft*
 - [Transcript: Making money from AI — After DeepSeek](b1e6d069-001f-4b7f-b69b-84b073157c77.md) · *ft*
 - [Why putting boots on the ground in Ukraine still divides Europe](ddc8c606-db80-4f21-a3af-1fcc6061a1dd.md) · *ft*
 - [Musk and markets: why Doge is not cutting through](16a44284-21b8-4d45-9e9f-9579cdc80072.md) · *unhedged*
 - [FTAV’s further reading](9f2d38e3-5783-43f6-966c-0fe4205d1a47.md) · *alphaville*
+- [Firm UK labour market bolsters case for a March hold](367854a5-83bd-4f60-9119-1d3d27213279.md) · *ft*
 - [Anglo American sells nickel business for up to $500mn](5eca24b3-6a7c-481e-83ed-2c5902b1f6f0.md) · *markets*
 - [Peter Navarro: a loyal general returns to wage Donald Trump’s trade wars](4135f673-d3a8-4d78-9f81-81107cb7dd32.md) · *ft*
 - [Thames Water £3bn rescue loan gets High Court approval](b6bb1eb3-f4f3-4a8b-94fa-00ebf7f25d28.md) · *ft*
@@ -59,10 +67,12 @@
 - [Lady chief justice condemns Starmer and Badenoch over immigration comments](b2417b3e-db9d-4b7a-85c0-bba121c2c38e.md) · *ft*
 - [Summer of Fire and Blood — the ‘giant trauma’ at the centre of the Reformation](718319b7-b051-4e8e-a7cb-e22ff7f74a40.md) · *ft*
 - [Kissin and friends review — an all-star recital of Shostakovich’s final works](71b281d4-6002-41a5-8881-b1cbc6bca9ad.md) · *ft*
+- [US and Russia hold talks to end war in Ukraine](50262bd8-bf61-4dc1-b0be-39d3159cd90a.md) · *ft*
 - [Vanguard triumphs over State Street to take largest ETF crown](641e9fd7-c989-4831-917b-23b3250be7db.md) · *equities*
 - [Russian ship under sanctions over North Korea arms sails for Europe](3e9aca73-a968-4ed7-91f7-b80f0c3f4608.md) · *ft*
 - [In defence of the state](6a4dbf64-6752-4f9c-8fc2-08a67a66c3f1.md) · *martin-wolf*
 - [Europe needs big defence players to catch up with US, says Belgian minister](1b601d1c-1af1-4f50-aed2-a3e7d17c354a.md) · *ft*
+- [UK Treasury rejects farmers’ inheritance tax compromise](4e3e0383-d5cf-412b-892a-b32daffae4ac.md) · *ft*
 - [Saudi Arabia’s PIF seeks to evict Benko family from Innsbruck mansion](d310b527-168a-4261-8cb9-548b38cf0a18.md) · *ft*
 - [My Marseille, by Jonathan Meades](45237c3b-3f55-4ab8-991c-d8ac74741756.md) · *ft*
 - [Weinstein’s Saba Capital is shaking up UK investment trusts (except one)](b8f94676-f450-4d63-b22c-873b1b157dbd.md) · *alphaville*
@@ -70,11 +80,17 @@
 - [Philippines ‘deeply disturbed’ by incident over shoal disputed by China](ac6711c1-0ad7-4418-bd68-8067cea23faf.md) · *ft*
 - [Europe and the crumbling Atlantic alliance](2be871f2-f7c0-48ae-a39a-822207a3cb88.md) · *ft-view*
 - [Angola’s sanctions debt mystery — solved?](5b3f046d-3d96-466f-a4c6-5c8227770e3c.md) · *alphaville*
+- [AstraZeneca hit with US class action lawsuit over China regulatory probes](10795e9d-131a-47ba-9cce-b379f3abe8eb.md) · *ft*
 - [Former OpenAI technology chief Mira Murati launches rival start-up](669dd6dd-68fc-4110-875d-af679f6f5c58.md) · *technology*
+- [UK watchdog changes tack and provisionally approves $570mn travel deal](dfe6386d-0e2c-4c48-9898-08370381bf2b.md) · *markets*
 - [Pros and cons of a US sovereign wealth fund](0460c360-6175-4d7f-8af0-a570b8db3d9a.md) · *ft*
+- [FirstFT: Jair Bolsonaro charged with leading coup plot](cf5b13e4-0271-4540-beaa-ded9fc24b7c4.md) · *martin-wolf*
 - [BlackRock and Vanguard halt meetings with companies after SEC cracks down on ESG](533f9322-f098-4b82-823f-a7a8ef9350f1.md) · *markets*
+- [Richard II theatre review: an eloquent staging of Shakespeare’s grand study of power](90249360-03b8-43bb-81ff-aac3bcb1aec6.md) · *ft*
 - [Donald Trump signals Ukraine to blame for war](2506b4ae-52f3-4adb-9dd2-7f07a153316d.md) · *ft*
 - [Letter: Kissinger’s oft-quoted line has poignant echoes today](bf7fccd4-5ea8-4857-8f5b-f58db2a9032e.md) · *ft*
 - [Letter: Thucydides and his Melian Dialogue — an explainer](53ccbf75-9496-448c-9ec1-455ec2992fe4.md) · *ft*
+- [Letter: Regulation could be Brexit opportunity for UK fintech](254ce821-0d5c-4355-bcc2-cebfb9a42ca7.md) · *ft*
 - [Letter: Shared audit gives listed companies real choice](0a76bb46-cb35-4b65-b4fd-2af0c7909a3a.md) · *ft*
 - [Letter: A climate challenge for Britain’s fashion buyers](c860c7a0-a3b6-48bb-8209-bdfcf259dc7d.md) · *ft*
+- [Letter: Ukraine requires a pan-European arms manufacturer](8c31955b-9c27-4cc1-80eb-2cd036e00935.md) · *ft*

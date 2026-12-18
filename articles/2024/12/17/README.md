@@ -1,11 +1,12 @@
 # 2024-12-17
 
-136 articles · [December 2024](../README.md)
+138 articles · [December 2024](../README.md)
 
 - [FT Crossword: Number 17,922](3977dbd3-e1ef-42bc-9381-958addcf4085.md) · *ft*
 - [Letter: Drugs, yes, education, no](caa40609-b3b4-4c11-932b-ae4582004501.md) · *ft*
 - [Letter: Left-field productivity play](3cc40abf-47c4-4981-8a47-11c6b7bc5b27.md) · *ft*
 - [Letter: It’s futile to bemoan loss of the rules-based order](d6ed25ef-36f2-4db0-9ab1-7a2d63777bbe.md) · *ft*
+- [Former Tory minister Greg Clark joins Labour’s industrial strategy council](3f934940-7a1e-4970-8d7c-2555b6e10073.md) · *ft*
 - [Flooding risk will affect 1 in 4 English properties by mid-century, says report](64e788c6-5dd7-472d-ae14-26653de2b847.md) · *ft*
 - [Water customers in England in line for higher compensation payouts](b0ef559c-12fe-4feb-83d7-360166402208.md) · *ft*
 - [Letter: Self-justification of veteran senator is hard to fathom](1dc56674-d082-4fe3-99a4-47036b19ae9e.md) · *ft*
@@ -56,6 +57,7 @@
 - [Skilled migrants contribute more to public finances than working Britons, report finds](a9665565-eebd-47cd-bad0-57c61eed9ab3.md) · *ft*
 - [CEOs are not footballers](e843073b-3d47-4177-a979-8a40e9bf5cd2.md) · *ft*
 - [Little Shop of Horrors review — musical about a carnivorous plant struggles to thrive](056aeaf4-0ea2-4211-b6ac-ed88f9b5f5ed.md) · *ft*
+- [Europe’s demand for Chinese tech transfers beats tariffs](4b1b7270-4725-4c88-814a-6fa85045f558.md) · *ft*
 - [Private companies to skip market abuse rules in share sales, says FCA](9f78e507-ea9c-40e2-97a1-e1dec217ed5e.md) · *equities*
 - [What might a future with abundant energy look like?](381ea152-7281-429c-b457-5519404082cf.md) · *ft*
 - [Investors on alert for ructions in US funding market](6b7d4f7e-30ff-4230-a05d-d175f4428261.md) · *markets*

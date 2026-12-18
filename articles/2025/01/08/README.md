@@ -1,6 +1,6 @@
 # 2025-01-08
 
-147 articles · [January 2025](../README.md)
+148 articles · [January 2025](../README.md)
 
 - [Letter: Why do you see so few American cars in Europe?](daf001d5-1414-42f8-83f8-1c22a76793b2.md) · *ft*
 - [FT Crossword: Number 17,943](9a3a5d86-b2a9-49ca-bbf0-03c94e083e59.md) · *ft*
@@ -112,6 +112,7 @@
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](157ed7c6-6f6f-49ec-85fd-9f2841347ea6.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](1bd0c32f-0ae6-4ef4-bcb3-1adbe397aab5.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](1f2d4ae5-543e-4183-a810-a737cbfe511e.md) · *ft*
+- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](206ca2c4-8053-4af9-9a72-3547b013c900.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](23daa2d7-de8c-4d5d-82d5-e5689ff7af5a.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](27b28ac4-e5db-4195-ad0b-1f482efbd15b.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](36c4ae6b-71da-4599-967e-4c4ac1d8f752.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-01-11
 
-38 articles · [January 2025](../README.md)
+39 articles · [January 2025](../README.md)
 
 - [FT Crossword: Number 17,946](d2fb5cf5-4ae6-4a72-a28b-24f91f6b0284.md) · *ft*
 - [FT Crossword: Polymath number 1,317](e676a32c-aa9b-4ff6-8c32-f6582840329e.md) · *ft*
@@ -35,6 +35,7 @@
 - [David Lodge, novelist and academic, 1935-2025](4fcc5902-a085-45e0-bf21-72e0628ad914.md) · *ft*
 - [50 holidays to take in 2025](d13bbab2-4896-4631-8f82-2c552bf59f92.md) · *ft*
 - [Tiger and Rory reinvent golf](70832ab3-4d25-4d98-b563-6e5347f8f505.md) · *ft*
+- [Asylum ruling against Greece exposes Europe’s migrants dilemma](db24a774-8c97-4db2-8ac4-a31173d1236e.md) · *ft*
 - [Reeves insists she will act to meet ‘non-negotiable’ fiscal rules](ef1baafc-6374-476f-b9e9-caa7ec037534.md) · *ft*
 - [Uranium prices hit record as thirsty AI data centres add to market squeeze](8182ae01-c512-451d-b9a6-64023cac7467.md) · *markets*
 - [Co-leader of Germany’s far-right AfD calls for mass deportations](c6dcf0a5-82ca-4bf1-a233-e36f7a5b4741.md) · *ft*

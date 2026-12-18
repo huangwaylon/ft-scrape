@@ -1,6 +1,47 @@
 # 2025-05-03
 
-2 articles · [May 2025](../README.md)
+43 articles · [May 2025](../README.md)
 
+- [Letter: Probing the depths of human desire by the sea](f7686eef-8fea-4366-9202-4727369af666.md) · *ft*
+- [Letter: Political interference is hurting the ‘golden goose’](cdc0061f-d0ab-40e3-8734-90382603927a.md) · *ft*
+- [Letter: Winner-take-all attitude lives on outside the office](a000f145-a69f-4872-9d47-f55395e3e786.md) · *ft*
+- [Letter: Hirschman offered other pertinent observations](55747e32-45e6-4ba7-9d30-09fe3aa2dad3.md) · *gillian-tett*
+- [Letter: Facts feed the imagination and then the stomach](bbba4f9c-9faa-47ac-94cd-d388ca776c05.md) · *ft*
+- [Letter: Charts took the guesswork out of organisations](4b89c6b2-b4da-44b9-aff1-de213cde2438.md) · *ft*
+- [Swamp Notes: The conservative view on tariffs now](123d48e8-0302-4ecf-a417-081e85fcfe46.md) · *ft*
+- [Introducing Phoebe Philo’s HTSI guest edit](336119eb-837f-494d-9266-4855570cd953.md) · *ft*
 - [Private equity’s bind should prompt an investor rethink](f8ea5636-25c8-482f-b183-88aba8bdd3d6.md) · *equities*
+- [‘There is such a thing as too casual’](5a74640c-7938-4f44-8914-e75fdcd7fd2f.md) · *ft*
+- [Israeli proposal to control aid inside Gaza sparks backlash](8a6ea592-50ec-45e0-a093-10a62735664e.md) · *ft*
+- [Wanted: a mean liberal](35331161-6cdd-47fd-a8ef-f5db8ac6ca2f.md) · *ft*
+- [How I taught an AI to think like a painter](e35a96bd-8986-4b7b-9c37-0f102e00aab0.md) · *technology*
+- [An ill wind blows for school recorder playing](870d5cbc-f10f-4266-a31e-d12a0c610236.md) · *ft*
+- [Postcard from Madrid: lunch at the world’s oldest restaurant](b5be4d44-d253-4d17-92df-df351c75fdc6.md) · *ft*
+- [The downsizers sharing a slice of their Maryland wonderland](f47c1b02-0e33-4b32-9cd4-8f533065b722.md) · *ft*
+- [Hiroshige’s British Museum premiere — these Japanese prints are magical](e24bfcb4-2496-4dca-b97f-353a3f0f9cb0.md) · *ft*
+- [Who still goes to WeightWatchers? A dispatch from the community centre](fa8d75e0-8d0a-4e3e-94e9-a21afb972db3.md) · *ft*
+- [A troubling documentary looks for new angles on Leni Riefenstahl](3ba99478-52e1-4e27-9a58-9eb35d4f598d.md) · *ft*
+- [Yuja Wang is delightfully playful in Shostakovich: Piano Concertos — album review](c4956894-5f5c-4bef-af0b-1d66c2c64583.md) · *ft*
+- [Tate Modern changed the way we see art — for good and for ill](1689a45e-2c48-47cb-a14e-f1522b9f379e.md) · *ft*
+- [Femi Kuti supercharges old songs in Journey Through Life — album review](92e65afb-2ab8-42be-a52c-5d7bd52c0018.md) · *ft*
+- [Next German government calls for an end to ‘Tofu-mania’](679d98b1-289a-4e1a-803c-17967120b187.md) · *ft*
+- [What Pope Francis saw in Caravaggio](ecbd3f7f-0566-4814-a63f-24b5535f66e6.md) · *ft*
+- [UK to launch scheme to recruit global research talent after Trump crackdown](d1ce6077-fabc-4fc0-b6a4-53bd9fbccbaa.md) · *ft*
+- [What must Ukraine give up for peace?](5977ef68-b50e-401c-b0fb-25a365009a98.md) · *ft*
 - [Your pushy AI intern is ready for a promotion](bd5f2713-9af1-4306-b4d4-0320da9e878b.md) · *lex*
+- [In praise of the Malteser – from diet snack to superhero](47ae2bb6-a1a9-4144-ba36-d5d35d9cab1a.md) · *ft*
+- [Killer fungi to spread as climate heats up](506f5a03-8520-40e1-aee3-a6e6427f68c0.md) · *ft*
+- [China, Russia and the remaking of the Eurasian supercontinent](47d62156-75e8-4d7e-bc6c-9f6d66043c30.md) · *ft*
+- [Can Belgian wine become as famous as Belgian beer?](7b41c924-0188-4d72-b457-766847df5af6.md) · *ft*
+- [Thirty-six is the new 60](f4337fcd-4e9a-4db2-849a-789daa5b92a6.md) · *ft*
+- [Kevin Farrell, the cardinal running the papal conclave](e6756bc8-b11d-4646-8ec2-4464906684ba.md) · *ft*
+- [Inside the Large Hadron Collider for smashing bugs](ccbbcb4a-992f-426b-ae63-97f2770b1655.md) · *ft*
+- [Bordeaux wine producers slash prices as wealthy collectors stay away](31b19d0b-2eb8-406c-ae6a-aa284caacd50.md) · *ft*
+- [Reeves’ pension overhaul smacks of ‘desperation’, says shadow chancellor](878e6c59-d61f-4823-a76c-74a8e9bab0d7.md) · *markets*
+- [Six shows to see in New York during Frieze Week](6ff63511-5391-4d06-bb54-f8ca5d40856c.md) · *ft*
+- [Geneva fights to remain ‘kitchen’ of world diplomacy as Trump cuts bite](329f84b7-8f38-42f5-8918-5f74308c6263.md) · *ft*
+- [Albanese’s Labor wins landslide victory in Australian election](0bd1f759-1193-4d61-a636-2f669a81f83b.md) · *ft*
+- [Oil price slumps after Opec+ expands production](7e4a73da-f409-4d65-89cc-2528ebd35e56.md) · *markets*
+- [Labour and Tories hunt for a way to counter Farage’s Reform](197d3cf6-8719-49dd-b3b4-63fa41382d65.md) · *ft*
+- [Warren Buffett sells stocks for 10th quarter in a row](abf10a12-4bdc-4f58-aed1-9a445cae166b.md) · *ft*
+- [Law firms face backlash over deals with Trump as judge blocks Perkins Coie order](d5375d80-45c0-403d-8e42-dfdd4c7e8bcd.md) · *ft*

@@ -1,11 +1,12 @@
 # 2025-01-15
 
-137 articles · [January 2025](../README.md)
+139 articles · [January 2025](../README.md)
 
 - [Letter: Praise for a columnist who digs behind the headlines](bfa2d9b5-950c-4922-b665-51d9a1a6d631.md) · *ft*
 - [Letter: Remember, bosses come in all shapes and sizes](7888716a-d248-47b6-aeaf-3b15f1736d39.md) · *ft*
 - [Letter: British business naivety on China is nothing new](a78d6240-89ec-4c7d-9d6c-2a78ffdba59d.md) · *ft*
 - [Letter: School boards exacerbate America’s literacy crisis](b2e2d5f0-5f84-4eac-9c20-d2116d114adb.md) · *ft*
+- [FT Crossword: Number 17,949](3575e95d-bd60-494f-8fbd-3d537e7616f8.md) · *ft*
 - [Letter: Fat tails, black swans and election deepfakes](cb9151dc-a7b1-4370-937b-9c96f5650149.md) · *ft*
 - [Letter: Singing from same hymn sheet Greenland-style](9d6f3338-f9f6-4f6e-8dfe-c442d07f0c6a.md) · *ft*
 - [Letter: It’s akin to asking Salvation Army for weapons tips](8a6ac225-ba3e-4c53-a8bc-cdf3fcf9b2bf.md) · *ft*
@@ -22,6 +23,7 @@
 - [Jonathan Ruffer fails to beat cash after bet on US market crash](be93f90e-138e-454c-a0c6-9b8ebc01c072.md) · *markets* (equities)
 - [The sheer brilliance of net curtains](1e2f82aa-b123-4195-b5ec-b7294b2836dc.md) · *ft*
 - [Investors pour billions into S&P equal weight fund as tech fears rise](47e6a03d-b4b8-4193-9994-da67a0eb75b3.md) · *equities*
+- [Observer newspaper deal attracts government scrutiny](20e27181-9aab-4843-87a1-56c554e88294.md) · *ft*
 - [British activist investor seeks to disrupt Singapore’s Great Eastern takeover](83234e63-336a-4815-9194-984cec2615dd.md) · *markets*
 - [The Taiwan Story by Kerry Brown — the case for stalemate](f79a3338-2bcf-4331-b3c8-fcd1146fed40.md) · *ft*
 - [Trump’s pick for justice department to face scrutiny on vow to prosecute his opponents](651a2162-c5f1-4d62-a5f7-5b1d4625ada2.md) · *ft*

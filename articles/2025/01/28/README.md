@@ -1,13 +1,15 @@
 # 2025-01-28
 
-111 articles · [January 2025](../README.md)
+123 articles · [January 2025](../README.md)
 
 - [FT Crossword: Number 17,960](88e7d6d2-e24e-485a-bc7d-d7496ce5f791.md) · *ft*
 - [UK to give businesses greater access to pension scheme surpluses](3457e261-ab2e-45e7-a416-f9c1df1c08b9.md) · *ft*
 - [UK-listed companies divert cash from dividends to buybacks](2fbaeaeb-7baa-479e-bc32-741e98257a8a.md) · *markets* (equities)
 - [Meta to put its faith in community notes](3b93948c-b95f-46d0-b841-530c797cf617.md) · *ft*
 - [Rental prices outside London fall for first time since pandemic, data shows](fac17559-63cf-4825-83da-c0f7f9b03fc9.md) · *ft*
+- [Letter: The employment rights bill is good for businesses](94430f99-6d77-427e-8100-2d58a44cb764.md) · *ft*
 - [Letter: Drug demand among the professional classes is key](8cb59db4-668b-49b7-b7f6-1f1466a636c4.md) · *ft*
+- [Letter: EV benefits have to be clear, and not just for the early adopters](0265589a-3f11-4d6e-b7f6-a216f432939b.md) · *ft*
 - [India's banking sector slump](1fbfc66b-72fc-4bb1-9007-121e6df0e8df.md) · *ft*
 - [US chipmaker Nvidia rebounds after historic tumble](bff03ccb-2655-41cc-8301-bd02d493e0ef.md) · *equities*
 - [German demand soars for Russian LNG via European ports](81f60240-9f01-4dd8-85b0-1fec654a5257.md) · *markets*
@@ -16,6 +18,7 @@
 - [Scottish state bank risks missing 2030 investment target](cb204434-be2d-46b8-bbd8-491aec4e2fd0.md) · *ft*
 - [UK financial watchdog will not issue WhatsApp rules to banks, says head](d46d1242-b2c2-4dec-ae2a-e7044b4c03be.md) · *markets*
 - [Acronyms are the EU’s 25th language](1827fca9-256b-4095-a9d9-aabff05b471e.md) · *ft*
+- [Pottering in a Venice garden with Titian](52b6096a-45b8-43f8-b67f-a84df8bf7614.md) · *ft*
 - [German fintech N26 hails momentum after easing of customer growth cap](2d1aa5c1-bf1a-4db0-98fc-83108390d99a.md) · *markets*
 - [Indonesia tests global carbon credits market linked to energy projects](68c82f0a-4588-4d8a-9171-d31954620688.md) · *ft*
 - [Ikea looks to expand second-hand marketplace across Europe](e2b9cb56-b03c-4966-9869-f7082b8de143.md) · *ft*
@@ -25,6 +28,7 @@
 - [Three things the CMA will do differently from now on](0ce8ae22-33d5-4bf3-b776-ea670127d97b.md) · *ft*
 - [OpenAI’s Sam Altman vows ‘better models’ as China’s DeepSeek disrupts global race](b98e4903-ac05-4462-8ad1-eda619b6a9c4.md) · *technology*
 - [German leftist leader vows to block higher defence spending](309a792b-bc58-43e0-a792-83ff50287e25.md) · *ft*
+- [Can self-driving cars save us from ourselves?](f2eaa452-4772-4929-9317-69bc7b53ff2c.md) · *technology*
 - [Giorgia Meloni makes fresh push to detain migrants in Albania](11d126eb-c478-4763-9bb5-b05443a1e0fb.md) · *ft*
 - [Keir Starmer looks to link UK and EU emission trading schemes](f03d0e82-4527-4a2e-8df8-e744f6238952.md) · *ft*
 - [Riding wild on a horseback safari in Zambia](3b9b9daf-320d-4568-9cdd-4102eb38c497.md) · *ft*
@@ -32,6 +36,8 @@
 - [Middle East becomes fastest-growing renewables market outside China](f3c69a7d-0db1-4882-8d35-02ec4c57ea53.md) · *markets*
 - [UK competition agency will make ‘rapid decisions’, new chair says](7ddd46da-c6c3-4651-b979-39c3e11adce2.md) · *ft*
 - [Extreme violence is impossible to understand but we must try](3445b327-a3d7-47ed-87f3-6a872a4f2ee6.md) · *ft*
+- [Global hotel chains bet on cheaper end of market as Chinese economy slows](a9d6e211-c8d0-4f5a-9d4d-2138a7c833e8.md) · *ft*
+- [Pirates, wolf howls and roller-skates: New York’s reimagined tiki bars](3061d6c0-786f-4f29-b308-709524a7a179.md) · *ft*
 - [EU and Nato take vow of silence on Greenland](dbb70dc0-0038-4b40-9f5f-f56a867b5eaf.md) · *ft*
 - [What the movies get wrong about architecture](5d3d11af-c96b-4bae-82ee-bce27d079a5b.md) · *ft*
 - [Transcript: Tech in 2025 — All hail the AI revolution](c04739a3-fe6c-406f-9daa-a1fd3c13da92.md) · *ft*
@@ -39,6 +45,7 @@
 - [How Pakistan’s military is taking over its economy](f3dae073-c158-43e2-a8c6-628acc46a868.md) · *ft*
 - [Why Nvidia investors are spooked by Chinese AI upstart DeepSeek](ee83c24c-9099-42a4-85c9-165e7af35105.md) · *equities*
 - [Last men standing: the short sellers who remain after Hindenburg’s exit](6ed22d3a-f70b-431c-9de6-40ed163307e2.md) · *ft*
+- [DeepSeek’s reckoning for Wall Street](775bfd5a-3213-4e9c-a5e6-5b1e45e74d90.md) · *technology*
 - [Wall Street’s AI ‘bubble’ echoes dotcom excesses, Ray Dalio warns](eef8dbc9-bd04-4502-bdc2-1092aa4251b2.md) · *equities*
 - [Is India the new old China yet?](ff2fafa8-b285-4d18-9775-1ce039dd26de.md) · *alphaville* (markets)
 - [Human traders are valuable, actually!](500e5fc9-18b8-4751-b2e8-39fbd34a9a88.md) · *alphaville* (markets)
@@ -67,27 +74,32 @@
 - [UK law firm suspends trading after management disputes](24b2a995-7eb1-4a22-9d65-be5e77a1aad6.md) · *equities*
 - [The City Changes Its Face — Eimear McBride at the pinnacle of her craft](3da95506-2f64-498f-a8eb-668560a08611.md) · *ft*
 - [‘Sometimes I fantasise about climbing back down a rung or two of the property ladder’](9e5a6dd9-3a9e-4b20-911b-8bd4610be1e8.md) · *ft*
+- [Mauritania’s bid to become an African energy hub](3023e44a-ed57-4efb-91c6-cb202e5a72e2.md) · *markets*
 - [‘Brasil! Brasil!’ at the Royal Academy — it feels like summer in this sumptuous show](66655a6b-178d-4f63-ada1-d14e3b4afecf.md) · *ft*
 - [The promise and peril of an offshore digital (government) dollar](c219acec-8e30-4495-863f-5d60cca90715.md) · *alphaville*
 - [US nuclear fusion start-up backed by Sam Altman and Peter Thiel secures $425mn](b146c6f4-2045-4b7a-a444-94bdd8bbfe2d.md) · *technology*
 - [Trump and the Dr Strangelove experiment](c10c0f3a-bf03-4f5b-8975-426cc37200cc.md) · *ft*
 - [Boeing reports second-biggest annual loss after tough 2024](87a6e184-7077-420e-8179-d5bf885a407e.md) · *ft*
 - [The impotence of Trump’s words](ee531d77-982c-455a-8e78-c2a1783d2b69.md) · *ft*
+- [Microsoft stifling competition in cloud services market, finds UK regulator](866f33ef-cbb9-4cab-a420-9360d2d9d02d.md) · *markets* (technology)
 - [JPMorgan in talks to lease Credit Suisse’s Canary Wharf building](fcc61be5-d798-4d3f-8dd7-8d2dd5e2235e.md) · *ft*
 - [Will the US working class pay the price for ‘America First’ policies?](cad08dc0-737b-4da3-948d-7f265f479615.md) · *ft*
 - [Donald Trump pressures Egypt and Jordan to accept Gaza ‘clean out’ plan](45aeb5db-d1e3-46f5-bee6-029a30e19bf6.md) · *ft*
 - [US life insurer Brighthouse Financial seeks to sell itself](e34131a9-ade9-4819-985c-839b0ef8597c.md) · *markets*
+- [Ukraine arms procurement feud risks eroding western trust, G7 warns](7dd17d91-1d25-4565-8bbc-f4ace8a61369.md) · *ft*
 - [France deepens probe into Binance over alleged money laundering](04e477e9-c162-4f99-80e3-241367540620.md) · *markets*
 - [Elon Musk clashed with Nicolai Tangen over Norway oil fund’s vote against Tesla pay](e1c41093-461a-453a-9199-389ab2da7a69.md) · *ft*
 - [London lawyers for Wagner founder Prigozhin to face no action](571b734e-c178-497e-8509-7674db04b59c.md) · *ft*
 - [Bank of England is squeezing small banks too hard](f8eb1bef-0cf5-4f12-8abf-ffb5118c2631.md) · *lex*
 - [Mediobanca rejects Monte dei Paschi’s takeover bid](d69490ef-f09d-4e20-a803-1c9f23dd0377.md) · *ft*
+- [Diageo sells Guinness Ghana after denying whole brand for sale](e0be3ac5-0855-4b01-ab5a-cf29242ed02d.md) · *ft*
 - [Santander’s UK chair William Vereker resigns after rift with Ana Botín](22bee4e9-d1ec-41fa-8059-f95b5fe7c3cb.md) · *ft*
 - [Boom Supersonic jet breaks sound barrier to open way for new ‘Concorde’](5fb9b549-5059-4329-bbb2-0a5657bdeb3e.md) · *ft*
 - [LVMH sales growth raises hope for end to luxury downturn](705fe67c-650a-4070-aa56-ec3e10222ca6.md) · *ft*
 - [Tech for tidy freaks – five gadgets for a spotless home](775725ac-88ec-4ea7-8a38-bad90b992ca6.md) · *technology*
 - [Giorgia Meloni under investigation by Rome prosecutors over release of Libyan warlord](8e33f6b5-e912-41bf-b5de-d05185116d2b.md) · *ft*
 - [The Stone of Madness review — stealth game with unlikely origins](62cab2f9-7f2e-47df-b4a2-ed10c59e3642.md) · *ft*
+- [Golden Goose stake sale values luxury sports shoe group at €2.2bn](a11ca478-cb8b-4843-9c9a-03ac6ce41dfe.md) · *markets*
 - [Israeli military to hold on to Syrian territory indefinitely](72cd43bc-d786-445c-b9f5-aaa495256810.md) · *ft*
 - [Broad selling in Nvidia rout was ‘irrational’, Howard Marks says](cfcbb196-f236-4910-afa3-1f4b74e62574.md) · *equities*
 - [Tech in 2025: China’s AI ‘Sputnik moment’](757950e1-a81d-4c66-983e-1cf333262d66.md) · *technology*

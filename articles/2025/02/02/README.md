@@ -1,10 +1,12 @@
 # 2025-02-02
 
-43 articles · [February 2025](../README.md)
+47 articles · [February 2025](../README.md)
 
+- [Sunday Number 78: World Puzzle](019fb414-32c7-4265-af39-e8b824af4eff.md) · *ft*
 - [Trump tariffs spark panic and anger in Canada and Mexico](4a09c580-055b-4252-9994-8961bcba53e9.md) · *ft*
 - [‘This Town Ain’t Big Enough for Both of Us’ — the 1974 track that turned Sparks into a sensation](f9b91d01-3740-4209-ac9c-b8c86806dc97.md) · *ft*
 - [Sonos sounds warning note over software-isation of everything](18359d8d-654a-453c-b8c7-60323dc85226.md) · *lex*
+- [What will be the impact of a North American trade war?](5a262286-e53b-44d7-a99f-5dd26c1fb1e3.md) · *markets*
 - [DeepSeek’s success will undermine the US-China tech war](3549cc33-e04d-41da-8c58-525d5bb2ba4c.md) · *technology*
 - [Sanctioned Russian billionaire files London bankruptcy petition against former associate](206b8fd5-6613-4180-b050-27b0784020ab.md) · *ft*
 - [China’s migrant dorm entrepreneur bets on demand for cheaper housing](47b4e2af-e1f9-442c-b811-937446231602.md) · *ft*
@@ -16,6 +18,7 @@
 - [The ‘David and Goliath’ fight over China’s London mega-embassy](5445c6b2-39e7-4668-ba42-58d1923ba869.md) · *ft*
 - [The modern tapestries weaving new worlds](b8b05174-f5b3-4dcf-8401-69f551d53f49.md) · *ft*
 - [Latin America’s biggest airline targets lift from region’s growth](1f7697f4-8b77-493c-a6a4-64c797977b39.md) · *ft*
+- [India turns to private sector for rocket launches](9481e0eb-51ac-41a5-91c9-4852cbd4c414.md) · *technology*
 - [India set for blockbuster IPO year despite slowing economic growth](a5ee412f-34ca-430b-b294-39afb8ffba12.md) · *equities*
 - [The Baby Gap](a74d6ad0-a78b-4e2d-aeae-d1f4454a7392.md) · *ft*
 - [Welcome to the ‘mask-off’ era](7c825624-8afc-4581-85d9-4f524fcb047a.md) · *ft*
@@ -34,6 +37,7 @@
 - [EU to ‘respond firmly’ if Trump imposes tariffs](71f21eec-1687-4336-91c7-10ad7056b0da.md) · *ft*
 - [Oil demand to remain at current levels until at least 2040, Vitol says](17a0149a-542a-4e6d-8e40-e1b2b798e301.md) · *markets*
 - [The absurdity of Donald Trump’s trade war](069a3af8-261b-4848-b19b-4fe82d324c64.md) · *ft-view*
+- [Donald Trump faces backlash from business as tariffs ignite inflation fears](3cc26cc1-57e7-44d0-8c09-6c5dec30cc75.md) · *markets*
 - [Elon Musk vows to cancel grants after gaining access to US Treasury payment system](27ba0a6a-0d9b-4e08-8329-730b581c0481.md) · *ft*
 - [White House and EU talk peace and defence](0e815005-271a-48d2-8b90-2b60aa14d54c.md) · *ft*
 - [Secretary of state Marco Rubio becomes acting director of US aid agency](e95a1a1b-32f1-430c-89eb-799f9fd05af0.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-01-05
 
-86 articles · [January 2025](../README.md)
+89 articles · [January 2025](../README.md)
 
 - [Sunday Number 74: World Puzzle](2dda1935-f9bd-4124-a3a6-b3071249e837.md) · *ft*
 - [Tech groups to pay premium for energy for Malaysia data centres, says minister](14d77d11-847e-4950-ab67-67a02e5324db.md) · *technology*
@@ -69,12 +69,14 @@
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](4ecc228b-62c0-49f6-825d-8b3fdd9f921e.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](5079839e-0a55-47f0-8fcd-f6e6ccc9900b.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](562cb1f2-88ce-41fa-9ab8-7db5789c5d0c.md) · *ft*
+- [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](5fe13c48-e936-43d0-89e9-6818715090b8.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](77b03f85-65f8-4dea-bdb8-df0b72e56809.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](7a003ed5-f979-48cd-9c4d-4b8b2cb95101.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](7f311147-6000-4dd3-a29b-a405933b7719.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](815f7fcc-f538-4b8c-ba71-4b59c36b8e02.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](87ba6ce5-f123-41c0-b7fd-bb55d1a3e47b.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](89850cc9-b061-49e1-8409-4680ac2c7842.md) · *ft*
+- [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](8cd1d9f5-1fb2-4223-be5b-04b95ced73f9.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](a163eb8a-d0a4-4180-a5f7-49e575285b13.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](a3eee085-3a93-453a-b137-1d356c57f839.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](a3f16cdf-7f45-42c3-807b-c73c3b5d99be.md) · *ft*
@@ -87,4 +89,5 @@
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](cf69449c-5a5d-473c-aa79-2f60e2a31b9e.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](d4ace34b-42ee-4008-ae47-8438eded1a6d.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](ede677ef-5733-4854-b205-9c618410d303.md) · *ft*
+- [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](f89d01eb-5241-4333-8293-59f4d7488204.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](f9f2b13b-94c5-4e63-b057-4dd782deefcc.md) · *ft*

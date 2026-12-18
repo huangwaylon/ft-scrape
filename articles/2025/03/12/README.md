@@ -1,38 +1,55 @@
 # 2025-03-12
 
-76 articles · [March 2025](../README.md)
+110 articles · [March 2025](../README.md)
 
 - [Letter: US federal staff used to be economy’s shock absorbers](103b2f55-b943-4df4-8543-c40f5d503ca9.md) · *ft*
+- [Letter: Chance for Europe to show it can speak with one voice](8005e1cc-6d0a-43fa-b058-af25aeaa17fc.md) · *ft*
+- [Letter: Gavi’s aid model may soon turn heads in Silicon Valley](c0c744ee-1053-4aa1-9c78-a0ba07f2b288.md) · *ft*
 - [FT Crossword: Number 17,997](38c8cc87-b898-4c58-aa53-b9c779363bf5.md) · *ft*
 - [Letter: There’s just one O in Ottawa](3f23b33e-7778-4ad6-97fd-0a9f55252c19.md) · *ft*
 - [Letter: Let’s have league tables to judge council performance](81d687ec-3502-4876-9e14-6e5e5dc39735.md) · *ft*
 - [UK growth push held back by poor Whitehall co-ordination, watchdog finds](c14b3c5e-8f6b-4143-bf99-894d638d59f5.md) · *ft*
+- [Letter: China gig workers and the government’s invisible hand](7a222b4f-6651-4a3c-b288-76f826496003.md) · *ft*
 - [Letter: How minerals deal could be less predatory than feared](85cc8f32-5c6f-48e7-b339-f3ce1e2a9c88.md) · *ft*
 - [Transcript: The case for China](f93a405f-eb55-44cc-9b37-2724ecd2e673.md) · *ft*
+- [Donald Trump to slash workforce at US education department](8fe0e781-fd41-492f-a81e-1109f8776cf0.md) · *ft*
 - [School geography class: Why is America still building houses in climate danger zones?](03affd0e-85c4-49b6-b714-ddbbb05869cc.md) · *ft*
 - [School IB DP economics class: China hits US farm goods with tariffs as trade war escalates](f844e070-5f1c-4d58-a2ee-733fb39a6e19.md) · *ft*
+- [Inside an investment banking battle royale](8392b1d0-f2f7-4331-9f7c-d5dd28f46c91.md) · *ft*
 - [Spotify says it paid $10bn in royalties last year amid artist criticism](3824c37d-1c16-4da2-809c-c683790ed114.md) · *technology*
 - [Sony and Nintendo play the long game over Trump tariffs](9adacbc9-b1fe-4f1b-b7c7-df2764c82ad6.md) · *lex*
 - [EU and Canada retaliate after Donald Trump’s metals tariffs take effect](69f582a6-3cec-4858-b115-3a24329102b4.md) · *markets*
+- [Nissan pushes CEO out](b10c0339-a639-44b6-a9fb-3b088f884920.md) · *markets*
+- [It is time to abolish daylight saving](0e8002b1-14c5-4947-811a-67996b998dd3.md) · *ft*
 - [First NHS vape clinic treating addicts as young as 11](9eeca2c8-d2ab-4a0c-92bb-d35221d43b23.md) · *ft*
 - [Certainty is now a scarcity in markets](c4c3eb94-494b-4009-87b0-5a75c1d642e5.md) · *equities*
+- [Is Europe losing its nerve on the green transition?](e5a0bd67-0325-4a03-b004-5e2d870cbd2e.md) · *ft*
+- [Sweden to expand arms and space capabilities without US](a7c2d1f1-5efc-4457-b36d-5e081c9adf4c.md) · *ft*
 - [Scotland’s last oil refinery needs up to £13bn for green transition, finds study](6c50be94-000c-4a73-b2e7-2906957a012b.md) · *markets*
 - [Japan struggles to adapt to an era of rising prices](d67e7746-e3a6-47a0-9dd4-737586a952df.md) · *ft*
+- [European tech founders join forces to invest in young entrepreneurs](75877f48-e5f2-4955-bdcb-b1dc6e076fdb.md) · *technology*
 - [Blackstone ditches Hipgnosis brand and renames $3bn music business ‘Recognition’](e56a1bf5-e4d7-4977-813f-94787c856836.md) · *markets*
 - [Capital Group wades into active ETF model portfolio market](24c97cb5-db53-4de3-afe3-485b4902efdc.md) · *equities*
+- [Careless People — the jaw-dropping account of Sarah Wynn-Williams’ time at Facebook](51d5ed0b-fff4-4c54-bd74-db570bae2fed.md) · *technology*
 - [‘We have to rebuild our country’: Donald Trump and his team pursue economic shock therapy](40ab6b86-7c26-4579-bde3-ebed640fa04f.md) · *markets*
 - [Transcript: Nissan pushes CEO out](af3b34c3-7539-42b0-9ee3-4c8ebb24d890.md) · *ft*
+- [Who wants to buy a Tesla?](bd5252d8-7220-43eb-b64f-52a7db6b7e8a.md) · *markets*
 - [Dubai’s property market is thriving — and its neighbours are taking notes](2c851d35-8875-4f38-953e-048fd7eed3b5.md) · *ft*
 - [Transcript: Inside an investment banking battle royale](751e04f0-50ec-420e-beed-37b54f8140c0.md) · *ft*
 - [Palantir’s Alex Karp takes on critics as he cashes in on surging shares](64a2345e-3961-4d5d-ae04-82d933fa5a2c.md) · *technology*
+- [The US CEO thrust into Japan’s biggest takeover battle](e20b33db-e4de-435a-b24a-b1b817ef7fe7.md) · *ft*
 - [The railway that China hopes will take on the US in Africa](23e56860-7115-41c1-b5a7-93420e52c8b8.md) · *ft*
 - [PwC cuts record number of UK partners and halts tech apprenticeship scheme](dee26dbe-8436-4f34-83eb-91cb18bf988d.md) · *ft*
 - [Farewell Mister Haffmann theatre review — Nazi occupation play mixes comedy and dread](b1e3e767-f914-44fe-bcb6-6e3a6e8ffca8.md) · *ft*
 - [Lagos business etiquette: the dos and don’ts](1e818200-b7ec-44e4-b90e-b955116463e9.md) · *ft*
+- [Donald Trump Jr: championing the Maga economy](cae2d6dc-36b6-4e26-9ab9-aab179121573.md) · *ft*
+- [The gap-year tour offering the keys to Venice’s cultural riches](aaab3062-43c1-48c6-a500-7727fb3b3ddc.md) · *ft*
+- [I tried glass skin and became a living doll](a462d4d7-e4cb-47c5-aef8-a87e5dd30486.md) · *ft*
 - [Rising tail risks in monetary policy forecasts](d3eaf30f-2273-40ea-8bb2-038b123cc058.md) · *ft*
 - [FTAV’s further reading](4a9aece5-54d0-4924-95c0-03506ca04cb3.md) · *alphaville*
 - [Why Poland is still pushing for more EU-wide defence funding ideas](97e1d8ed-8fd6-4919-99d4-9ddf1a47f623.md) · *martin-wolf*
 - [The gloopening](d6c37c45-e30a-4c8b-9bc7-425c7baf612a.md) · *alphaville*
+- [Pakistan rescues hostages seized from train by Balochistan separatists](16f7f947-1e96-4206-9844-891378adc683.md) · *ft*
 - [Uncertainty, a slowdown, or more](8cb7d324-8f29-4f45-bda4-31b68100a5f6.md) · *unhedged*
 - [Greenland party favouring gradual independence wins election](d0c96260-a5d1-42a1-b13f-735a9e1ab68f.md) · *ft*
 - [Northvolt files for bankruptcy in Sweden](21dbc9fa-2503-4a1d-a14c-7ac2b6f44303.md) · *ft*
@@ -45,25 +62,40 @@
 - [Puma shares tumble 23% as group blames trade disputes for sales slowdown](81cbc598-17d8-4c9e-bef5-de481c08e487.md) · *ft*
 - [Captain of container ship in North Sea collision is Russian, owner says](4047e468-90e3-4573-b405-dc8d8a8869da.md) · *ft*
 - [Amazon, Google and Meta support tripling of nuclear capacity by 2050](ac89bb72-9d9f-4510-82a5-9240afe79695.md) · *technology*
+- [Trump’s Big Law crackdown sends chill through legal industry](456d1783-5086-4880-87cf-1f6fb7c3da40.md) · *ft*
 - [Elon Musk gets telecom tycoons’ double backing for Starlink in India](0b903867-a9f6-4e8c-9003-021bf2c7ca42.md) · *ft*
+- [Inditex shares slide as slowing sales growth alarms investors](d36c0aac-8132-436d-bf9b-d4d0a142a534.md) · *ft*
 - [Indonesia’s GoTo makes first profit and remains open to Grab merger](1888016c-e2a1-4d92-aca4-9fe9a1ab38f4.md) · *markets* (technology)
 - [Stranded astronauts’ rescue mission lays bare Boeing’s struggles in space](4d30a745-2417-43d6-a371-ca0642c08379.md) · *ft*
+- [How weird is your coffee order?](b3cbc924-6f2d-41f9-ab7e-792183dfd375.md) · *ft*
+- [Vladimir Putin visits Kursk as Russia pushes back Ukrainian troops in captured region](714458d4-94c3-4640-8852-8f5b6752b71c.md) · *ft*
 - [Recession will not make Trump change course](dd77e62e-ac1f-4c00-a911-1646fac4967a.md) · *ft*
+- [Claudia Roden and her grandson cook duck for dinner — with recipes](c05ad49c-d920-4439-94cc-ea8617f9b782.md) · *ft*
+- [When is it ethical to invest in weapons?](67f90fd0-5260-4153-8b75-60ae9f5dc585.md) · *ft*
 - [Saudi-owned Scopely buys Pokémon Go in $3.5bn gaming deal](761bf407-2ef1-4aad-97e4-76d0916de057.md) · *technology*
 - [The Net Zero Banking Alliance is worth saving](29084f27-0d33-4a16-9ebb-750ff968eb57.md) · *ft*
+- [UK watchdogs scrap diversity and inclusion rules for financial firms](84c5c6b8-95a5-4680-b047-04d95ff37825.md) · *markets*
 - [The curious cachet of the steampunk kitchen](3fc16e76-384e-4f78-b129-8904f7cdff7d.md) · *ft*
 - [US inflation fell more than expected to 2.8% in February](6d7c6915-4ceb-43fc-9896-590036b12a87.md) · *ft*
 - [Winners and losers from the Wall Street sell-off](874958e0-1e1c-4b5e-905e-6786b61674ff.md) · *equities*
+- [Barrick Gold must pay Ian Hannam’s firm $2mn in deal dispute](0261c0c2-c2ca-4828-ac27-325434dd21fa.md) · *markets*
 - [Debenhams is back, but it is still boo hoo to UK homegrown fast fashion](b3efb8ef-6d23-40df-8cd2-a78732693c8c.md) · *lex*
 - [US consumer price inflation below expectations in February](d37216c3-b7ab-43a8-aabc-c67293e60579.md) · *ft*
 - [Hedge funds slash bets as Trump’s trade war causes ‘a lot of pain’](a642cc9d-5c7c-4254-b6c1-be0bdc6fb4f1.md) · *equities*
 - [Mar-a-Lago Accord, Schmar-a-Lago Accord](c5b1c6b3-85a7-4e99-bcac-3d331f03640b.md) · *alphaville*
 - [Google DeepMind unveils new AI models in race to make robots useful](f0b1dff8-8936-4e05-9e0f-b1bbbb40dc02.md) · *technology*
+- [Romanian far right in disarray after ban on Călin Georgescu](995ebfd2-6b08-4e40-b238-67160298a341.md) · *ft*
 - [Can Ukraine and Russia reach a lasting peace?](ffc912f7-0699-479f-b079-9d9d9f9152b5.md) · *ft*
+- [Pilgrims in Mecca search for a moment of peace](215106d6-56d5-4cdf-b825-da2afbc43191.md) · *ft*
+- [India approves legislation to boost oil and gas exploration](98cf762e-6b72-4976-8681-cd2e3d2cdb92.md) · *markets*
 - [D-Wave claims to have reached ‘quantum supremacy’ after costly 25-year pursuit](984205be-ab3a-4bd1-8a8d-9b00bf8ad8b0.md) · *technology*
+- [Keir Starmer turns to N Ireland peace broker in quest for US backstop in Ukraine](748a9e01-e8c1-4bcf-b271-e47c001dcdae.md) · *ft*
+- [Abu Dhabi’s MGX to invest $2bn in crypto exchange Binance](f02c59cb-a7e6-4ce2-9091-cd844d60d000.md) · *markets*
 - [Beyond album review — evocative orchestral scores by Adès, Aucoin, Dove & Muhly](fd2e5860-3a04-416c-a20e-fdb0628d5506.md) · *ft*
+- [Steven Wilson: The Overview album review — a prog-rock journey into outer space](88515f78-9f98-4f50-952e-0b267d98ea7c.md) · *ft*
 - [Can reading poems make you a better leader?](198519e2-b048-46e9-b79b-038a2bc5aeca.md) · *ft*
 - [Rocket’s Redfin super app punt looks less than stellar](895a9b92-b978-45ee-8ae7-4e7e77c7614a.md) · *lex* (technology)
+- [Simpson Thacher fined £362,000 over anti-money laundering failures](3d07739e-be35-4be5-bf28-68859909fcf6.md) · *ft*
 - [Blackstone and Goldman Sachs CEOs see upsides to Donald Trump’s policies](6edbca60-25e4-4c4b-bb53-8715fa2decd0.md) · *ft*
 - [Northvolt’s fate teaches Europe a lesson: stick to what you are good at](70bb107b-ba69-4be6-9502-125f81e2afdd.md) · *lex*
 - [The ‘critical minerals’ rush could result in a resource war](b3709429-a99b-4105-afa5-001d08a3fd80.md) · *markets*
@@ -71,9 +103,11 @@
 - [US communications regulator to create council to counter China technology threats](0deedda7-55de-481e-b3ab-1d645ee27365.md) · *technology*
 - [Elon Musk’s cuts fail to stop US federal spending hitting new record](6d938875-d9c8-47b1-9116-eef577d2cb98.md) · *ft*
 - [Harold Hamm’s Continental Resources expands into Turkey to develop oil reserves](c89ee0e8-a8f6-452a-acfc-6c1a0a6208a4.md) · *markets*
+- [Bond market strains intensify for Reeves as investors await OBR’s verdict](1f4accdd-ab28-4193-84a7-4446c61a1a16.md) · *markets*
 - [Eggciting news](6550a08a-28b9-4a30-a79f-00ceb8b4eb07.md) · *alphaville*
 - [Intel shares soar after troubled chipmaker appoints Lip-Bu Tan as CEO](8d6f15c1-6744-4f6c-b39e-ebd6868ad575.md) · *technology*
 - [Donald Trump taps Michelle Bowman as Fed vice-chair for supervision](6c81a131-b786-4f28-8abd-63e71284c5bd.md) · *markets*
+- [Schools business class resources](f9e87bab-b7c7-4cf9-9f78-8c7da63540c8.md) · *ft*
 - [Schools geography class resources](eeb1f18c-4a8f-476f-8add-36c593e5db74.md) · *ft*
 - [Poland charges Belarusian with sabotage on behalf of Russia](c96c054b-07b7-4104-b3a0-cb01b869fbc8.md) · *ft*
 - [Starmer to target ‘cottage industry of blockers’ in overhaul of regulators](a6455191-7735-4ebe-a391-be9599c2c522.md) · *ft*

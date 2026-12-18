@@ -1,9 +1,10 @@
 # 2025-06-10
 
-11 articles · [June 2025](../README.md)
+12 articles · [June 2025](../README.md)
 
 - [Australia moves to speed up IPO process to counter listings slump](4891ca45-a1fd-457a-93b8-aba6e05bea7a.md) · *equities*
 - [Even with low oil prices, Opec could come out on top](dd89fe18-f64f-4086-aee0-98a3d1861935.md) · *lex*
+- [UK families ‘seize moment’ to buy exclusive London homes as non-doms retreat](076c40fa-f090-4063-b6d7-550dbb4b40cb.md) · *ft*
 - [Bitcoin-buying companies](b5238dec-9a7e-462b-8119-7d580926bd63.md) · *unhedged*
 - [FTAV’s further reading](6f35de51-49cd-4f64-a008-4e0b3ad9c232.md) · *alphaville*
 - [How to bet on the Trump-Musk relationship](51492849-df0d-48ac-af99-dec9bb5cf7ba.md) · *lex*

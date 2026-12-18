@@ -1,7 +1,8 @@
 # 2025-03-08
 
-24 articles · [March 2025](../README.md)
+40 articles · [March 2025](../README.md)
 
+- [FT Crossword: Polymath number 1,325](0076aece-0699-4741-a1a7-a9401279d5a8.md) · *ft*
 - [US in exploratory talks with DR Congo over mineral deal](3f638e29-4790-4a10-b5b7-a79f9ef55491.md) · *ft*
 - [School politics class: US Supreme Court upholds order forcing foreign aid payments](fa2c2bb5-4dd8-4510-b795-a7024751fb03.md) · *ft*
 - [China hits Canada with retaliatory tariffs on agricultural goods](edddcd3b-4fd2-414a-981f-463ac7f08f7c.md) · *ft*
@@ -10,19 +11,34 @@
 - [What makes a good self-help book?](448d5ba1-2a70-46d8-a5d8-18ec6721e625.md) · *ft*
 - [For luxury goods empires, more is still more](beab5e68-b81e-4590-9235-6077b3f54dcd.md) · *lex*
 - [Want to boost UK’s investment culture? Exempt stocks-and-shares Isas from IHT](54d1caf2-2ab7-4792-bd16-fdbdb47c76c0.md) · *ft*
+- [Postcard from Switzerland: the lure of the ghost resort](b8abef2c-5af1-4f59-a9e3-5f30419cc338.md) · *ft*
+- [Tiles that are too good to be left in the bathroom](22678694-f7da-4d01-963d-20a7c7ee988c.md) · *ft*
 - [Heathrow looks at building shorter third runway in bid to cut costs](f5acd732-a918-4a02-8e22-a4100a05b0d8.md) · *ft*
 - [Anselm Kiefer and Van Gogh — an audacious pairing that pays off](314eb065-5578-4d0c-9517-eb310a69a682.md) · *ft*
+- [Wealth managers dump investment trust shares](fd886bd9-cc8b-4bd1-aed7-9eb5e5cfc979.md) · *markets*
 - [The pandemic that didn’t change the world](c0734fa8-9b29-4f8e-848d-589dc92edbb8.md) · *ft*
+- [Monopoly without the money? There’s an app for that](2711f657-e492-457b-8e4d-39e7a96ff119.md) · *ft*
 - [Want to feel good about the wine world? Go to Manchester](18758b5f-d8b8-4ff3-a102-7bfd0d15b14e.md) · *ft*
 - [How to stop the fruitless search for welfare savings](a9aef1a5-835e-41f5-9a45-564d3d57c3ee.md) · *ft*
+- [Transcript: Swamp Notes — Trump’s transatlantic divorce](02fd5a3a-511f-4e7e-9cb3-55efa3631366.md) · *ft*
+- [A war photographer — but not like you’ve ever seen](788240c6-8b32-4a4e-80e5-0be0e9f071ed.md) · *ft*
 - [Trump and the end of American soft power](63df699a-efdb-4613-b070-80a763ec024e.md) · *ft*
 - [Sophie Calle’s sleepers: a lyrical study in the art of slumber](d2963319-4af5-41c2-b997-204ff4001ddf.md) · *ft*
+- [Novelist Natasha Brown: there’s ‘debate about what’s universal and what’s niche’](08f66336-421f-4caf-854f-3f0c81b78a0a.md) · *ft*
+- [Can Germany spend its way out of industrial decline?](006db78c-a6cc-424e-bc67-d2a43a681a74.md) · *ft*
+- [How a coffee snob fell in love with cheap bodega coffee](28b85ce5-da7d-449f-b8b0-906e5f966370.md) · *ft*
 - [Live and let spy? The changing worlds of Smiley and Bond](c896c62b-de57-4de5-8c5d-9daafdb2e145.md) · *ft*
 - [Alessandro Michele: ‘Valentino doesn’t have the attitude to be big’](7b3f4fc7-34e1-4a8a-981f-79c805f867e2.md) · *ft*
+- [How a random chess variant won over the world’s best players](24561f88-bc6f-46c5-b44d-e1eba1e02363.md) · *ft*
 - [Hedge fund leverage is rising as a concern for regulators](c7cd717d-28dd-42e5-8d6d-c838ba53eea5.md) · *markets*
 - [Is this dotcom bust 2.0?](533cb7b7-19fe-41a2-9985-bb48b18cd66e.md) · *equities*
 - [UFC’s reverse takeover of boxing](e9a4d7a7-8267-49a3-879d-7d36e76d0e68.md) · *ft*
+- [EG Group exploring sale of European units ahead of US IPO](866c57f3-c537-49c1-a82f-7e1004d42194.md) · *ft*
 - [Where to find the antiques of the future](f438c7b3-e437-42ea-992f-8bc94ddd51ca.md) · *ft*
 - [Business school group scraps diversity and equity targets](55517f63-c3a4-408d-84f1-cb6d670aa7ed.md) · *ft*
 - [Sony Music says over 75,000 items removed in battle against AI deepfakes](c5334762-dcd2-4820-9a75-534a13b6fb59.md) · *technology*
+- [‘Game changer’: German spending plans lift bond market’s growth forecasts](f54f6eb2-5858-443b-9c07-1ddeb22f126b.md) · *markets*
+- [Big banks play catch-up with fintech start-ups in deferred payments](7e7ba266-cc70-49e6-acde-dd873b81a399.md) · *markets*
 - [Retail’s last barbarian: the private equity group about to play hardball with Boots](ad6c1a4d-563b-4b76-a196-d7c6cc45d6aa.md) · *markets*
+- [No European defence without Germany](1930ae76-c728-436a-82d9-dd1731a6b678.md) · *ft*
+- [School IB geography class: China adviser pushes for lower marriage age to boost births](5e0dc0c9-60a1-4164-a227-3f0b7e1c8001.md) · *ft*

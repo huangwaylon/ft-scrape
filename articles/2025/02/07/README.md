@@ -1,9 +1,10 @@
 # 2025-02-07
 
-122 articles · [February 2025](../README.md)
+133 articles · [February 2025](../README.md)
 
 - [FT Crossword: Number 17,969](eb7d82a8-4b24-44c3-8e25-7cf2b1f08945.md) · *ft*
 - [Letter: Canadians’ conundrum](8bc2b2ba-92de-4311-8fbc-8983adab3267.md) · *ft*
+- [Letter: On-street charging is not most pressing EV issue](6954ae1d-6b18-45d3-9bc1-a4f3f57aad1d.md) · *ft*
 - [Letter: US president’s federal workforce offer is risky](c9d3cec7-8647-497a-ac86-8eeb968b39f0.md) · *ft*
 - [Letter: Pakistan army’s ‘takeover of the economy’ explained](cdfe1704-db92-488e-b5e2-c9d2bb159f27.md) · *ft*
 - [Letter: When extra runways and growth just don’t add up](a3d20855-f0aa-41ee-8711-dbe77231cc48.md) · *ft*
@@ -13,6 +14,7 @@
 - [Donald Trump imposes sanctions on ICC officials in new executive order](59a0c990-762d-474f-beb3-7136202ab971.md) · *ft*
 - [PGA Tour says Donald Trump has brought it closer to golf deal with Saudi fund](2f019238-89c6-499e-aefc-0e685fb7d380.md) · *ft*
 - [Electric-truck maker Nikola considering financial restructuring](f940f80b-40d0-4c96-9fca-54ac43b714c0.md) · *ft*
+- [Japan’s PM prepares for unexpected at Donald Trump summit](c9fd3489-9029-4d8b-87cc-750ffe3218c0.md) · *ft*
 - [Shein returns to India](e50624cc-3820-4d6c-aaf0-0b5a0773ffca.md) · *ft*
 - [Judge pauses Donald Trump’s efforts to put thousands of USAID workers on leave](92c8514d-1075-4d70-8210-72526dabb675.md) · *ft*
 - [How to trade the trade war](99d72bf1-9837-4ec2-b566-457eaba2970d.md) · *ft*
@@ -23,7 +25,9 @@
 - [Meet the modern masters of minimalism](a32395a5-22f7-4e80-b57d-a5ec6d2640cf.md) · *ft*
 - [Gold glitters as the unimaginable becomes imaginable](f6459ed1-8a65-4d89-8bd8-40e8546912f0.md) · *gillian-tett*
 - [German ‘debt brake’ reform may rattle global bond markets](b0b7195c-21ca-4c70-b024-a4fa71c3ebf8.md) · *markets*
+- [Investors fret over Eutelsat and SES finances as Starlink threat looms](a5cfd3b1-2013-40b9-adac-ea05688af050.md) · *markets* (technology)
 - [The Big Question: should weight-loss injections face tougher restrictions?](b9892513-636b-418e-b8d5-bc2df30bb41b.md) · *ft*
+- [The case for ‘late bloomers’](f86c1e0f-73ab-46ef-b612-6b43ae9ba7bc.md) · *ft*
 - [Super Bowl to showcase unlikely revival of 30-second TV advert](f00f1c8a-d15c-4bc8-a8e9-3985af539c29.md) · *technology*
 - [The big challenge for Europe’s investment banks: pick a lane](d9c7d204-2b3e-49d4-af8d-3cfaf14e2463.md) · *lex*
 - [Donald Trump’s memecoin copycats spark fears for investors](831919a9-47b0-4ac3-bcdd-5154c27d9f9c.md) · *markets*
@@ -32,6 +36,7 @@
 - [SoftBank’s Masayoshi Son and OpenAI’s Sam Altman bet on AI — and each other](fc57feea-db72-4e86-b3ce-8956b3d739e3.md) · *technology*
 - [How flawed data is leaving the UK in the dark](dd5515cc-e628-4e17-a4fd-1a10cc9f81e4.md) · *ft*
 - [From A-list to Bas-relief: the return of the mid-century wonder wall](c91d9ee8-1712-45bc-8e59-337499b39c6c.md) · *ft*
+- [The inside story of Britain’s failure to clinch £450mn AstraZeneca deal](ffa44bea-e5f4-403e-af62-5ccab9abbcfc.md) · *ft*
 - [How to retire and not run out of money](db205747-3c30-493f-996b-da9f1cef3b95.md) · *ft*
 - [How investors can harness Trump-induced volatility](25193997-02cd-4463-bf3d-0dba031b1584.md) · *equities*
 - [Inside Marrakech’s oasis for African art](969d3de4-69e9-44ed-974c-812d7d334fba.md) · *ft*
@@ -43,6 +48,7 @@
 - [Chantal Akerman: why the late, great filmmaker is having a moment](79eefd8e-c3a2-4224-bbde-df3759fef301.md) · *ft*
 - [SoftBank’s AI bromance](f6733ac5-8555-4d9d-baa2-35a2e2b7ef39.md) · *ft*
 - [US farmers ‘prepare for the worst’ in new Trump trade war](bed728f5-e832-4c1d-8c1f-791b574ccb4c.md) · *ft*
+- [US dealmaking suffers worst start to a year in a decade amid Trump volatility](c9a3106b-0801-450a-8b26-0b3a3b45c297.md) · *markets*
 - [Transcript: How to trade the trade war](8fa76051-5906-4d0d-8919-e88275bacef7.md) · *ft*
 - [Big Tech lines up over $300bn in AI spending for 2025](634b7ec5-10c3-44d3-ae49-2a5b9ad566fa.md) · *technology*
 - [Tariffs are the next hurdle to the ECB’s economic recovery plan](54eba709-0b90-48dd-b825-2df2548c1e08.md) · *ft*
@@ -75,6 +81,7 @@
 - [How to dismantle the UK’s regulatory Tower of Babel](6eae90d5-5518-45d7-8822-74bf35dbb76d.md) · *ft*
 - [Accenture ditches diversity and inclusion goals](0c0c720f-4292-403b-b4e4-f3c83e58596b.md) · *ft*
 - [FT Weekend Quiz: autoimmune disease, Shaka and brimstone](f053891a-ea79-42d4-8015-be278460dd32.md) · *ft*
+- [FT Weekend Quiz solutions](e078ca30-55d8-42ce-9617-1e904a931b6e.md) · *ft*
 - [Wealthy backers plan basketball shake-up with upstart rival to NBA](ff7622b1-3fc3-432b-a815-9b64761b0cbe.md) · *ft*
 - [Why the EU’s competitiveness push could be good news for the green agenda](7be67276-3755-4cdd-b72e-ffa1e5daf531.md) · *ft*
 - [The crafted home: ceramic and blown-glass lights inspired by seeds, buds and sealife](55270f1b-be23-4f8e-9076-3faabfdad430.md) · *ft*
@@ -84,6 +91,7 @@
 - [Remembering the ‘left tail’](db1520e9-6399-4d4d-801a-b1a511e65e92.md) · *alphaville* (markets, equities)
 - [Chess grandmaster Hans Niemann: ‘I’m a soldier at war’](b7ecb246-75e2-4c90-91ba-311ff02a4679.md) · *ft*
 - [Formidable singers stir up drama in La Scala’s Die Walküre — review](4d67d32f-ba54-4341-8107-9c1ff352d706.md) · *ft*
+- [UK statistics agency to scrap one of main household surveys](8973afdb-df7c-4682-b104-f3d58f199978.md) · *ft*
 - [US economy created 143,000 jobs in January](d5448c63-b1f8-4713-a049-1e516d220597.md) · *ft*
 - [Hedge fund’s campaign a wake-up call for ‘complacent’ investment trusts](b75a8a3a-8ad6-4e18-83ff-788306d80641.md) · *markets*
 - [Worthwhile Canadian leadership election](b0312dd6-0bc0-4b60-b15b-85ca2a7deab1.md) · *ft*
@@ -93,6 +101,7 @@
 - [Gilt rally offers partial reprieve for Rachel Reeves](0eade7d4-b907-42c1-95c9-a26c8957cf2b.md) · *markets*
 - [Mixed payrolls data, but labour market is still tight](c3c5f049-fa96-4609-85e0-3b4442ed432b.md) · *ft*
 - [UK orders Apple to give it access to encrypted cloud data](57b391a0-c531-4cde-a5e9-c5d60b21a161.md) · *technology*
+- [It was a US Treasury triumph at the FT Alphaville Pub Quiz in Washington DC](f23c331a-e4ab-4dfe-b419-443bf11a79a4.md) · *alphaville*
 - [Trump and Reform: Is US-style populism set to sweep the UK?](f5c387ae-dfb1-4a87-ba32-51b1ab42e843.md) · *ft*
 - [Shrinking to greatness never goes out of style](1f943961-6353-450e-ab62-35528a23c14e.md) · *lex*
 - [Noisy signal](fe0d9293-14a2-4a0e-b6a6-200899a0a209.md) · *gillian-tett*
@@ -112,7 +121,9 @@
 - [Managing uncertainty in the Trump age](8f85a5da-411b-449e-a174-30fd0c946c99.md) · *ft-view*
 - [Bill Ackman takes $2.3bn stake in Uber](9b345b81-9615-49a4-876c-98e43dbfedfd.md) · *technology*
 - [Starmer tells ministers to push ‘further and faster’ for growth after grim economic forecasts](8226d6a5-50b7-4ce6-a98d-32ab626243a2.md) · *ft*
+- [Can anyone stop Elon Musk’s hostile takeover of the US government?](6296f907-019e-451d-85c1-0fb334f0e5f2.md) · *ft*
 - [Donald Trump vs the media: US president wages war on the fourth estate](e9dabfc9-ffb3-4527-89e0-ca3c19405052.md) · *ft*
+- [Correction: Tower Bridge](d4f34d4f-f307-4f64-bc97-a50565ba5aa8.md) · *ft*
 - [Letter: A White House wedding](a88cf27c-34a7-4688-aab5-cde0b7baa0ab.md) · *ft*
 - [Letter: Why Faithfull’s forgotten film has a place in history](23721189-e38e-4c83-9694-41fa293223ec.md) · *ft*
 - [Letter: Feeding soil not plants is idea going back centuries](ae514237-1cd7-41fa-954f-fa5cb3ca2ea7.md) · *ft*

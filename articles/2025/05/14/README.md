@@ -1,15 +1,79 @@
 # 2025-05-14
 
-11 articles · [May 2025](../README.md)
+75 articles · [May 2025](../README.md)
 
+- [Letter: It is wrong to downgrade Basel’s role in climate risk](f5d55610-7798-48bb-ab34-2f92f85de15d.md) · *ft*
+- [Letter: Forging a cross-border water agreement is tricky](00afa8bc-91ef-4768-95b3-0ccf279dada4.md) · *ft*
+- [Letter: Debunking the ‘Guinness is good for you’ myth](88e76d12-c4bd-4483-a391-44fc96e779d7.md) · *ft*
+- [Letter: LatAm-China ties grow, regardless of Washington](cb6a4b85-10ad-4c39-a845-0b27b7f3c952.md) · *ft*
+- [Trump keen to accept new Air Force One as gift from Qatar](c25e8a93-57a8-446e-b5db-e35fc174213b.md) · *ft*
+- [GE Vernova tries to shake its parent’s problems](78e2d335-a767-4dc1-bb98-29b1a655b0c1.md) · *ft*
+- [Millions face collections on student loans after Trump policy shift](0ae46934-ea09-4dc9-bab4-4aa945542ff4.md) · *ft*
+- [The Market for Skill — when trainees were the engine of the economy](ff772147-cd9c-43e2-91ee-ccf23d703f98.md) · *ft*
+- [US explores Latin American troop deployment to Haiti to fight gangs](d34b1310-56b0-4f74-8d61-05ed525b39e1.md) · *ft*
+- [Should I move in with my new partner before I’m divorced?](972eb2c0-648d-45d7-bbf9-13bad443562e.md) · *ft*
+- [EU set to impose much higher tariffs on Ukrainian imports](87330ba3-d6fe-4532-a98e-697911877815.md) · *ft*
+- [Super-prime and the rise of ‘try before you buy’](8c7cd52d-58ef-421c-b0d8-04c4a0d8eca0.md) · *ft*
+- [Why are the world’s cities sinking?](fc93b7c1-edf8-4b8a-8ba8-246c1cb3cbd4.md) · *ft*
+- [There won't be another Buffett because no one will have his advantages](8c020559-c679-4775-ab95-80ce4707b79e.md) · *markets*
+- [How milk got its mojo back](bd2e955a-bc55-428a-af9d-547445fb6a78.md) · *ft*
+- [Leaders should do more to be likeable](6f11c3d7-abf9-491f-b793-a4d5d8356007.md) · *ft*
+- [M&S cyber insurance payout to be worth up to £100mn](723b6195-1ce7-4b5f-94f5-729e9152c578.md) · *technology*
+- [Tesla board explores new pay deal for Elon Musk](5be5cc0f-883c-4448-8d82-068c9453475e.md) · *ft*
+- [My top 10: Jan Dalley’s guide to Hong Kong’s M+ Museum](09dde214-35b4-4c11-a8e0-4cc1ffe78c56.md) · *ft*
+- [Transcript: GE Vernova tries to shake its parent’s problems](e6c4f2b4-a5c5-4069-97af-bfecb336785b.md) · *ft*
+- [Military briefing: How Turkey became vital to European security](1de61da8-2481-4371-a0cd-b24ffba8b210.md) · *technology*
+- [Inside Moët Hennessy’s crisis](d55af0c4-10db-4bb1-99ce-7660fdb6219c.md) · *ft*
+- [If the US wants more rare earths, it needs to tackle refining](df62a6ca-cfa2-4f37-8213-82b03ba61fee.md) · *markets*
+- [Transcript: UnitedHealth’s big shake-up](4741bf4c-1e4f-4749-8450-57e42a25d96d.md) · *ft*
+- [The Alfriston: a fresh start for a historic South Downs hotel](250a2953-9969-4764-8a35-6b00b609f29d.md) · *ft*
+- [After the Nazis stole our family chocolate factory](a6322dda-3084-488e-891f-b269518c7b60.md) · *ft*
+- [New perspectives on the human body in a Venice exhibition — review](07ccf0eb-4d21-4126-953a-fa1b6967207e.md) · *ft*
+- [The ranking: Africa's Fastest-Growing Companies 2025](1cae5285-ed13-47f4-ab24-81f58b535c07.md) · *ft*
+- [Inside the Trump administration’s quiet shift on Ukraine](9a75a55d-21d4-460a-bb50-5b4fe9c000a1.md) · *ft*
+- [Transcript: Not-so-bad news is the new good news](899d626d-395f-46f9-bee8-e3f0b81fe333.md) · *ft*
 - [FTAV’s further reading](9adfca76-28dd-46a6-ae14-2fbf28b37e0e.md) · *alphaville*
 - [On inflation, no bad news is good news](19c2bab0-95fc-4a29-962b-b3e46509450c.md) · *unhedged*
 - [Squaring Circle](269a9260-7445-4b44-9b84-82dcdfc3c92e.md) · *alphaville*
+- [Novo Nordisk partners with US biotech to boost pipeline of new obesity drugs](ee6cff85-24bf-42fd-a58a-9f484cc3a713.md) · *ft*
+- [Denmark looks at lifting 40-year ban on nuclear power](787cb60e-c2f8-4728-a099-d0e3ba3dbe39.md) · *ft*
+- [Tesla supplier Panasonic pressed to step up deliveries of US-made batteries](c48044ae-a151-4edc-88a0-b70f061a7eee.md) · *ft*
+- [Stay cool in sharp summer tailoring](ef8c3f80-ca71-4c80-8406-e8b56a7963e3.md) · *ft*
+- [DHL teams up with private equity-owned Evri to set sights on UK parcel market](6e678a68-39e2-42be-8c50-97c2cad1f30e.md) · *ft*
+- [What ‘good value’ means when it comes to clothes](6f814b8a-877c-4cea-9c31-5623f3a99ca4.md) · *ft*
+- [Ringfencing is bad for UK banks and customers](662103c1-3d47-4076-a868-e371a7a58996.md) · *markets*
 - [Wall Street’s sudden rebound catches investors ‘offside’](e50eae58-6586-45db-a7ec-445644b390ab.md) · *equities*
+- [Rupert Lowe will not face charges over Reform UK bullying claims](9907cf67-537c-4c7e-9e82-fe56cbafa282.md) · *ft*
 - [Japan’s hotel boom faces reality check](84a00084-3d83-40c4-bf6f-984f73884808.md) · *lex*
 - [Taiwan’s double, double toil and trouble](d71c34a0-4ded-4cba-be1c-82384915a8fd.md) · *alphaville*
+- [Backlash: The Murder of George Floyd TV review — tracing the transatlantic spread of Black Lives Matter](654613bc-19bc-4602-998e-de3129de86ad.md) · *ft*
+- [Labour has given up its growth mission](c1d346f1-3f8e-4e97-85cc-17afa95d4141.md) · *ft*
+- [White smoke for the White Sox](98455d56-2d53-408d-bd31-551efa7719e4.md) · *ft*
+- [1536 is a cracking new play about turmoil in Tudor England — review](6c0f5b9e-a8f8-4383-a3ff-300ac32b18c2.md) · *ft*
+- [Viktor Orbán’s backing of Romanian nationalist riles Hungarian voters](541bc981-b5cf-418a-8011-f520e292b3d9.md) · *ft*
+- [Bank of London probed by regulators as EY flags uncertainty over future](022e82ec-29e4-4493-81f5-5ca39ea57cd9.md) · *markets*
+- [Bank of America executive appointed to senior UK Treasury role](54fb61fd-4661-419b-b273-7b07391780c0.md) · *ft*
+- [Germany accuses three Ukrainians in exploding parcel plot ‘linked to Russia’](ca2a32e2-9a72-4e5e-8920-0a4a2e604982.md) · *ft*
+- [Foreign states to be allowed to take 15% stake in UK newspapers](30e10b98-1958-449d-86b5-284a05c7c1dc.md) · *ft*
+- [How EV subsidies are taking the UK back to the 1970s](22d9d5a8-30fd-424e-9630-5dac1e868a8a.md) · *ft*
+- [Western carmakers risk wipeout in China, warns Jeep owner Stellantis](e9d2d0b6-c659-4102-af07-b4c6c3b67a74.md) · *ft*
+- [Toy group VTech to move production out of China despite tariff reprieve](b30f3034-be82-405b-a91f-06ff8ccc405b.md) · *ft*
+- [BBC aims to double global reach of World Service to 1bn people](c68bccc5-2a27-4472-a827-2dfc39e3c92c.md) · *ft*
 - [Why the new Burberry is worth checking out](e4ac27b8-8f7d-4eb6-8a2c-697d477e2663.md) · *lex*
 - [Elliott’s hardball tactics at Phillips 66 should pay off](1d95c007-ab6c-426d-ac71-71e67a428646.md) · *lex*
+- [Tidy! Inside Cardigan’s food revolution](21e18300-1aee-4c22-939d-bdfda18e4784.md) · *ft*
+- [Are the agents coming for your job?](15312fbd-acfd-46d8-8040-f36c6d33de18.md) · *ft*
+- [Downfall in Davos: Klaus Schwab fights for legacy after WEF whistleblower claims](011d575b-d594-4c96-a0bd-21e57d682a78.md) · *ft*
+- [UK police hold Starmer arson attack suspect for extra 36 hours](108be37c-b6d4-4694-9da5-45fa9a4f25ae.md) · *ft*
 - [Europe needs smart rearmament](38feb53c-4dea-4fbe-a325-13516cafde37.md) · *ft-view*
 - [Britain’s post-Trussmatic stress](927c23e3-86fc-4f91-9c8c-89811650ed0a.md) · *alphaville*
+- [Some prisoners in England who breach release terms face short return to jail](c45c1ffc-a5e9-4607-a572-2ba72a265c9e.md) · *ft*
 - [Trading platform eToro surges on New York debut after upsized offering](450d4835-e1ce-485b-bd2a-d37d4ef4188e.md) · *equities*
+- [Plans to reset UK-EU relations hit trouble over fishing rights and youth mobility](b377d11a-c6cd-4b33-84d3-8cf00b447e08.md) · *ft*
+- [Mission: Impossible — The Final Reckoning film review — a flat finale for Tom Cruise’s all-conquering franchise](654673bf-45cf-41d5-9a93-b8969826085b.md) · *ft*
+- [Brookfield nears €800mn deal for European hostel chain Generator Group](5f612547-b8c3-478c-a9f2-a6bb5057c7d1.md) · *markets*
+- [Javier Milei tightens Argentina’s immigration rules in nod to Donald Trump](456de4a6-4ed0-456c-8f61-ba17ab68f891.md) · *ft*
+- [Correction: Gaza aid programme](dab49681-8295-4cd7-b735-ebcfa73c25b1.md) · *ft*
+- [FT Crossword: Number 18,054](52c1ce4d-3532-498f-ba9b-0a0f81c85857.md) · *ft*
+- [The Bombing of Pan Am 103 TV review — BBC-Netflix drama retraces the Lockerbie investigation](15e0315c-6c4c-4502-9b00-fe7396f9218e.md) · *ft*
+- [Mike Lynch’s sunken yacht had ‘vulnerabilities’, UK probe finds](ccf8e0fb-9246-4b28-82a4-acbaf96f9826.md) · *ft*

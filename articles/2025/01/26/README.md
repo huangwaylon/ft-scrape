@@ -1,11 +1,13 @@
 # 2025-01-26
 
-34 articles · [January 2025](../README.md)
+39 articles · [January 2025](../README.md)
 
 - [Sunday Number 77: News Puzzle](1179086b-9e8d-48d0-acd7-1f1208bcaa22.md) · *ft*
+- [Junior London lawyers flock to private equity roles as public markets struggle](9f5a19be-c2c0-4bcd-bcb1-902d55b4f1d4.md) · *markets*
 - [Mustt Mustt — Nusrat Fateh Ali Khan brought devotional music to a global audience](8fab4cc9-85c5-490a-8fac-e09734ba3ff1.md) · *ft*
 - [Bangladesh hires Big Four audit firms to review ‘robbed’ banks](c23a477e-5821-4a64-aeb1-0db02bdce9d2.md) · *ft*
 - [The Maga vision of corporate life will struggle](f139d0dd-4ea6-48e9-8065-0337f0150592.md) · *ft*
+- [Competition or growth? It’s better to have both](d6cd798d-b9d6-474a-9153-0d13ecffe591.md) · *lex*
 - [Insurers in court battle with UK businesses over Covid furlough scheme](933137c3-9948-49b1-af8a-256045339cb0.md) · *ft*
 - [Harland & Wolff takeover raises fears over payments to suppliers](d11a64f5-70d4-4bb6-add7-a986745fb743.md) · *ft*
 - [‘Grossly irresponsible’: health experts urge US to control bird flu](8eb284d4-d853-4a0a-a8c0-5173d1a6d666.md) · *ft*
@@ -18,10 +20,12 @@
 - [Trying to write a novel? A Marrakech ‘book camp’ might unlock your literary skills](c11dfc01-c77a-4e8d-a8bb-eb3a56197f7a.md) · *ft*
 - [Lessons from ancient India on post-conflict reconstruction](62fc4b16-85b3-4d3c-b898-7604833aba24.md) · *ft*
 - [Japanese investors dump Eurozone bonds at fastest pace in a decade](7f6b6ed7-7c55-4a41-a068-67131922363c.md) · *markets*
+- [Trump and Starmer agree to ‘meet soon’, says Downing Street](ed30f4b2-65db-4b0f-aa75-af345c1de6d0.md) · *ft*
 - [Lina Khan warns of ‘catastrophic consequences’ if Trump gives free hand to private equity](ed2ad30a-1e24-4f78-9f1d-4cfc8c170cba.md) · *markets*
 - [Donald Trump ridicules Denmark and insists US will take Greenland](a935f6dc-d915-4faf-93ef-280200374ce1.md) · *ft*
 - [Trump proposes ‘clean out’ of Gaza population](8f532d01-a8cc-49e3-b1db-31e3da8d3771.md) · *ft*
 - [UAE’s nuclear company seeks to capitalise on AI-induced energy demand in US](f949780a-3eb2-44f2-9db1-f69ce16161b7.md) · *ft*
+- [Brazilian airline merger would boost aviation sector, says Azul boss](53220372-a15a-4174-bb8b-e5c927dd079e.md) · *ft*
 - [Climate graphic of the week: Wild January weather assails the US](d5bc13b8-409b-419e-81b5-46d6a3ff642d.md) · *ft*
 - [Will the Federal Reserve respond to Donald Trump’s call on interest rates?](d7aef477-a312-4e55-8db7-06cc1ba3cf32.md) · *ft*
 - [Europe should stop panicking and seize the opportunities Trump offers](05a41924-b5be-41dd-aaae-89121b4ac146.md) · *ft*
@@ -36,3 +40,4 @@
 - [Brussels under pressure to curb green agenda in response to Trump](da348979-0261-4468-ba93-d6164fb1865b.md) · *markets*
 - [FirstFT: Success of Chinese rival to ChatGPT triggers global stock market sell-off](6b284150-0d16-4505-b6b5-dacd09ea8974.md) · *ft*
 - [Financial literacy class: US credit card defaults jump to highest level since 2010](294e778e-de70-4e92-8428-796a6e0c9641.md) · *ft*
+- [Financial literacy class: What are banks doing with your financial data?](3347af83-4169-4ac5-b272-3ae807bc037b.md) · *ft*

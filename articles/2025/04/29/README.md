@@ -1,18 +1,77 @@
 # 2025-04-29
 
-14 articles · [April 2025](../README.md)
+73 articles · [April 2025](../README.md)
 
+- [Transcript: Big Oil braces for a rough year](f3172e6e-dc04-4400-8f47-7692df129980.md) · *ft*
+- [The world comes to terms with Donald Trump’s first 100 days](674437a6-2b20-4419-b93d-79ba26c89698.md) · *ft*
+- [Letter: Green retreat is failure of fiduciary responsibility](3b756a1e-ec6e-4dda-a299-83f71b313634.md) · *ft*
+- [Indonesia raises mining levies in blow to nickel producers](c15a1fce-900c-4d0e-8c52-e86b0330988b.md) · *markets*
+- [Letter: Comment reveals loveless thinking Francis spurned](299be016-8dd1-42f8-8a4f-53214f6a605d.md) · *ft*
+- [Letter: What makes human accountants valuable is analytical thinking](fbe06609-bac5-47f9-af54-62cd7f400e6b.md) · *ft*
+- [Correction: Spanish residency for cash scheme](3f8321ba-14f1-41a2-9c72-2d8cb643a0fd.md) · *ft*
+- [Mark Carney’s Liberals win pivotal Canadian election](5f9a2aa2-00c8-437c-bfc7-43d1f5416b45.md) · *ft*
+- [Chinese carmakers reset European ambitions as EU tariffs bite](be43c0f3-faaa-4930-ab50-637898bee28f.md) · *ft*
+- [Future weapons: Battlefield AI](a2030edd-db25-451a-8a52-af8822199679.md) · *technology*
+- [Wealth manager Stanhope Capital plans Saudi expansion](a6fd0e50-759c-45a1-8cd0-ce4a1290e756.md) · *ft*
+- [‘Core’ GDP is the signal among all the noise](58576abe-18b0-4216-940c-6e6f6c8bda60.md) · *ft*
+- [US declaration of world trade war tests resolve of WTO members](ecfaf8bf-2d96-4f80-a4cb-c97f33ef5434.md) · *ft*
+- [MPs urge Rachel Reeves to extend paternity leave](5c4a863c-a326-4232-96c3-da3c28db3508.md) · *ft*
+- [Macquarie ‘very proud’ of Thames Water ownership](e23d289f-82a7-4703-bfab-9a366134d291.md) · *ft*
+- [A&O Shearman wrestles with Donald Trump and culture one year post-merger](53bfe9b6-b301-48e9-8745-bf1b577e6766.md) · *ft*
+- [How Apollo escaped Germany’s private equity trap](2c454ef4-e01d-4398-8915-9dc1ccc612b1.md) · *markets*
+- [Eight excellent concealers that do more than cover up](3462bf28-b4e8-41d7-92b3-0d9a650b9ab1.md) · *ft*
+- [Trump’s tariff thunderbolt strikes a world with proven resilience](00bc4c14-7579-4e85-995e-110dffce8597.md) · *ft*
 - [Mediobanca’s ‘mini-UBS’ defence gives it a fighting chance](172a3227-1246-4822-8f7e-0d5eebff17ab.md) · *lex*
+- [The real lessons from the Plaza and Louvre accords](78b42ffc-5be1-4b38-8711-0cce728c8516.md) · *markets*
+- [Ministers threaten new pensions law if funds fail to fulfil UK investment pledge](c4e04b84-f135-4021-8a5a-6723b339165d.md) · *markets*
+- [Spring at Santorini’s cliffside haven — Canaves Ena](50a11c72-b41d-40d8-afd6-3f253110545a.md) · *ft*
+- [A $5,000 baby bonus won’t raise birth rates](6d8fbce8-a70b-4fd6-a4e9-cba97805196d.md) · *ft*
+- [Inside the gardens that made Cecil Beaton’s art flourish](cdef90fa-d580-4d75-a6da-1daf255371f5.md) · *ft*
+- [‘Amplified levels of uncertainty’: Trump tariffs compound Scotch sellers’ troubles](a75e2db2-882e-447c-8b9e-1de0d7128b54.md) · *ft*
+- [China’s copper supplies set to run out as US tariffs bite, says Mercuria](72da3728-906c-4124-8700-841adbe61f18.md) · *markets*
 - [Washington DC like a local: where FT journalists eat, drink, explore and escape](c289d8f2-6b90-4b72-a3c6-711f32f6aa27.md) · *gillian-tett*
+- [KKR and Capital Group seek to lure investors to private markets with new funds](f9698096-5edc-4445-be77-d9dcfff31926.md) · *markets*
+- [How Donald Trump’s honeymoon turned sour so quickly](b973af75-01e7-4aef-a800-c86cd0604298.md) · *ft*
 - [There’s still ‘A Better Way’ (than tariffs)](2ba5c683-89ac-4b05-b2b6-11b90624365c.md) · *alphaville*
+- [Protests, power cuts and floods cloud the EPP’s party in Spain](eec86c35-d310-471f-afe6-3fd10abd141c.md) · *ft*
 - [Has sentiment bottomed out?](2f0ae48a-c731-4af0-8265-62a50cb6993b.md) · *unhedged*
+- [Porsche and Volvo Cars profits sink as industry reels from Trump tariffs](46d8744d-5fee-4fc2-b9e4-c6aa7ed29b65.md) · *ft*
 - [FTAV’s further reading](c3ebefea-cdbe-4f3c-bef6-acfbddf07e11.md) · *alphaville*
+- [AstraZeneca ‘committed’ to US manufacturing as profits rise](b29430f1-3ad1-477f-946d-73f9168fa67c.md) · *ft*
 - [If food delivery is a feast, Deliveroo is the amuse bouche](9ebf2982-1fed-49c9-9804-35e147e51cb5.md) · *lex*
+- [Canada’s Mark Carney prepares to take on Trump after ‘American betrayal’](b4d4e25e-24b3-475a-b127-5ca7ddcdc68c.md) · *ft*
+- [Israeli intelligence chief announces resignation after spat with Benjamin Netanyahu](00cb91d2-6401-4db1-b17a-a8d7c12c0155.md) · *ft*
+- [Entain installs interim boss Stella David as permanent CEO](10eeae6b-59ce-41ef-ab46-fce00bbc32d3.md) · *ft*
+- [Europe can find strength in its solitude](ebdb8de9-5203-4212-afca-2c3d5c3e8210.md) · *ft*
+- [Mark Carney: democracy’s unTrump](f063d7df-3b55-460b-8a69-2d9393e2c166.md) · *ft*
+- [Pemex suppliers face ‘critical moment’ as Mexican oil group’s bills go unpaid](a3a4d61a-9545-4a27-b25f-cf785cddcae2.md) · *markets*
+- [Q&A: How should central banks navigate the new world order?](84c38d12-f634-4a53-97ba-687950937647.md) · *ft*
+- [Kevin Warsh delivers Fed a blast of cold heir](cb2b42c7-df6a-4dac-8bd8-2597a352feb5.md) · *ft*
+- [ECB staff say bank promotes wrong people, survey finds](f8262cc9-ce2b-4922-97ea-bcf5267deb93.md) · *ft*
 - [Barclays invites you to discuss economics while doing tequila shots](0820dadd-6349-4d96-94df-a26638f88271.md) · *alphaville*
+- [What does shipping data say about US-China trade disruption?](2f256ffc-d28c-4a0a-af58-92a0906ee44b.md) · *ft*
 - [Donald Trump’s first 100 days mark worst for US stock market since Gerald Ford](21ff41b7-b4eb-4a51-8f8d-bfd83acf6372.md) · *equities*
+- [UPS to cut 20,000 jobs as it prepares to halve Amazon shipments](48e9837e-7898-48db-b1c0-e09edfd6382e.md) · *ft*
 - [Elliott’s activist bet on BP goes from slick to slippery](1a5252c7-202c-49a4-9e60-e61874bf4a4c.md) · *lex*
 - [Germany’s corporate cheer defies the gloomy zeitgeist](cc1f210a-1eac-4eb1-9e9a-721493617105.md) · *lex*
+- [White House lashes out at ‘hostile and political act by Amazon’](a06e80e7-97d0-4f29-9153-1e4219a88713.md) · *technology*
+- [Stale Jolts data unlikely to sway Fed hold in May](a34431f5-8d2a-4aeb-a95d-4d6d5078a6b0.md) · *ft*
 - [The UK’s inflation figures were wrong and now we just have to live with that](61164629-9b9a-472b-aaae-9d850da1291e.md) · *alphaville*
+- [Thunderbolts* film review — Florence Pugh is the real marvel in MCU’s latest](040021fa-1537-4724-8097-711af679ee9d.md) · *ft*
+- [How we made it: sudden flips in temperature](d99ce893-cb18-4f2a-bb0c-d701e89f72ce.md) · *ft*
 - [Why the US will lose against China](75f358e2-1802-4c7f-9b74-9c42af2bdeb4.md) · *martin-wolf*
+- [How did Spain’s electricity grid collapse?](e922cda3-801d-40df-8455-5d3aeae34288.md) · *ft*
 - [The improbable triumph of Canada’s Mark Carney](48b4f17f-11fc-4134-b6b3-eb5c0453416f.md) · *ft-view*
+- [Mexico reaches deal with US in water dispute](28c0795a-0638-4c9b-b92f-115d05b91d7c.md) · *ft*
+- [UK took control of British Steel before assessing cost to taxpayers, letters show](46f8fa6d-fe9d-485d-9612-0e9a88cde429.md) · *markets*
+- [Donald Trump softens car tariffs as he visits industrial heartland in Michigan](3177101b-a6dc-4c7d-96ca-15b11356e8d8.md) · *ft*
+- [Bad shipping news](86852684-fbc9-4dc5-a861-bc0ab317cd99.md) · *markets*
+- [Starbucks shares slide as investors question cost of turnaround plan](fc867e34-ae2a-4f29-874d-4d47d2162869.md) · *ft*
+- [FirstFT: Trump softens car tariffs after industry lobbying](c0e8553b-a55d-46f2-a098-b40127cb8d74.md) · *martin-wolf*
+- [Trump Media auditor says it was wrongly booted from US accountancy group](9b26a1c8-b953-43b6-8885-6133b31f6a6a.md) · *technology*
+- [FT Crossword: Number 18,040](a14060d0-782a-4d1d-a3f6-4aa2dadc7317.md) · *ft*
+- [Ikea aims to lure city dwellers with store on London’s Oxford Street](b642ab95-b895-4f74-aa7d-f28106f82879.md) · *ft*
+- [Ewan McGregor struggles to animate My Master Builder — theatre review](a19b1a9f-57b0-41d3-8789-77ee935c91ee.md) · *ft*
 - [Private acquisitions strip more than $1tn from European equity markets in a decade](15aa0ba7-e06c-4dd6-a7f5-cbd33dcdccac.md) · *equities*
+- [UK preparations for flooding and extreme weather ‘inadequate’, says adviser](9af67d0a-129b-4e2c-8675-656538a33925.md) · *ft*
+- [Top Trump adviser struggles to soothe investors in talks after market tumult](a815323b-ae2b-4586-aec2-39dec35726f0.md) · *ft*

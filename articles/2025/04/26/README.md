@@ -1,7 +1,42 @@
 # 2025-04-26
 
-3 articles · [April 2025](../README.md)
+38 articles · [April 2025](../README.md)
 
+- [Letter: Sequels and franchises, still the film business holy grail](bd51feca-e581-4711-971f-f87bd4a47e36.md) · *ft*
+- [Letter: Oh for a ‘Great Game’ guide for our Afghan deployment](6c4e2b45-862b-4360-8345-cae22f9c8fbc.md) · *ft*
+- [Trump’s gripe over car ‘bowling-ball test’ dents Japan’s trade hopes](b545d7cf-f5a1-4fae-8ff8-5fec262e91bc.md) · *ft*
+- [Boeing’s return flight highlights America Inc’s exposure to China](6df594e8-92c7-4e11-a796-43e67dc7debc.md) · *ft*
+- [Grief, anger and a tourist exodus follow mass slaughter in Kashmir](14f792d4-5807-419f-be9f-5680771b0a18.md) · *ft*
+- [Swamp Notes: Trump’s ‘you break it, you buy it’ moment](50e39dbf-8471-4d91-b46a-8d079cd3dbee.md) · *ft*
+- [The battle for the Catholic Church’s future will not be over doctrine](57dc3191-2a54-4156-b8d4-d5f965cb387d.md) · *ft*
+- [Charles Rouse: Two Is One album review — sumptuous and beguiling](0c2eeb8f-4b1c-4dea-89dc-62fee3196462.md) · *ft*
+- [Talia Byre is redefining the City look for women](3fc5a7d9-5f7f-4c79-91f6-39a5e0f08b5f.md) · *ft*
+- [Is my pool really the problem?](083ef589-02a0-487e-8d84-89363f93f5f7.md) · *ft*
 - [The UK’s wine tax is a hangover for sellers](3c76d70f-43e4-4f41-8dd9-526cb34e1098.md) · *lex*
+- [Before It All Goes Dark — Jake Heggie’s opera about Nazi-looted art gets its first recording](ed23170c-1991-4a1f-b830-8cdb4366f6d7.md) · *ft*
+- [Take heart, quiet majority. ‘Headphone dodgers’ can be silenced](7c96fc22-0494-41c5-b06a-475e65e65919.md) · *ft*
+- [Papers and Paints, the thinking man’s paint shop](60849e4b-284f-4b14-a10d-24e16e845801.md) · *ft*
+- [‘Fluent Korean cooking with a French twang’ — Jay Rayner reviews Calong](b731492b-a29d-46b3-8e6d-96b1987f0af8.md) · *ft*
+- [The Name of the Rose’s thorny journey from novel to grand opera](03aa2394-e545-488e-8814-eec9f9899463.md) · *ft*
+- [When is a natural disaster human-made?](45dcd28f-80d6-4d09-9a3b-51d461a879ca.md) · *ft*
+- [The post-Covid world is only just becoming clear](df3c62ea-2939-4ba7-a6f8-f346012676e7.md) · *ft*
+- [Is phantom crying real?](7571cadc-6133-4b18-8bd6-9bd732770408.md) · *ft*
+- [Frank Lloyd Wright thought it was a ‘curse’ — but there’s nothing more American than a porch](cc5c8b3a-30f5-46bb-94a0-32c6422d2eae.md) · *ft*
+- [Simon Schama: Trump’s war on knowledge](2619bc3d-d3f5-4819-9125-09f8097deaf6.md) · *ft*
 - [Investors bank on Bessent to tame the drunken dragon](896c9053-d7ae-426b-a533-12a1d20c978d.md) · *gillian-tett*
+- [Where the west still wins](e6a03819-c6ff-4b5d-9777-610c3e8c1b6e.md) · *ft*
+- [Barbarians at the sluice gate: KKR’s Thames Water quest](8e03d9b0-33f8-4544-9fef-2dcf8658d2bb.md) · *markets*
+- [Why our planet (and not just its people) should have legal rights](9fb7e995-eba8-43ae-ab95-f85cfda0d126.md) · *ft*
+- [Climate graphic of the week: Sudden flips from hot to cold temperature come with climate change, says study](3d7340bc-2900-49d5-b261-e442fa642e08.md) · *ft*
+- [Make America Pregnant Again](41109168-c3ee-45da-a514-eaee721fbb54.md) · *ft*
+- [The haunting of West Chapple Farm](55cd9cc1-fe20-4c78-a6d4-a4926c16519c.md) · *ft*
+- [UK entrepreneurs sound alarm over tariffs hit to small businesses](177a7529-2f4a-494d-aa39-692adf0d4a68.md) · *ft*
+- [China seizes disputed reef in the South China Sea](ae6acb23-7b09-4783-8ebb-9e88b5126361.md) · *ft*
+- [Virginia Giuffre, who accused Jeffrey Epstein and Prince Andrew, dies](b34140fa-bdeb-44a6-a4b1-31b96c199e8a.md) · *ft*
+- [HTSI editor’s letter: in praise of the tenacious creative](a2e9e1dc-66aa-4aac-9033-e396901bfce3.md) · *ft*
+- [Republicans plan to scrap US audit regulator](d8a02822-b2a5-492e-b5fd-a229b7e64a66.md) · *markets*
+- [Saudi Aramco steps up e-fuel investment to prolong combustion engine era](070f551d-eba4-4372-bd3e-96612ee4cc40.md) · *markets*
+- [Airbus closes in on Spirit deal](a9a9a5a0-2818-4dac-bc8d-8206071edd2c.md) · *ft*
+- [DeepMind UK staff seek to unionise and challenge defence deals and Israel links](4e497a91-670a-4f69-be4a-18e247daba3e.md) · *technology*
 - [US stocks underperform rest of world by widest margin since 1993](f3a7d677-bdf1-4a85-8ae3-aaea668d8c07.md) · *equities*
+- [Kremlin claims to have pushed Ukraine out of Kursk as Trump criticises Putin](71072add-748b-435e-ad77-8ceefe3af144.md) · *ft*

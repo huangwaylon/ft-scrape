@@ -1,9 +1,10 @@
 # 2025-01-23
 
-109 articles · [January 2025](../README.md)
+115 articles · [January 2025](../README.md)
 
 - [Letter: Here’s a different reading of Draghi’s merger views](9fd1912e-fb43-42ff-9b7a-f641abcb2243.md) · *ft*
 - [FT Crossword: Number 17,956](1e0901f4-98de-4b03-906b-97ef2d48f46c.md) · *ft*
+- [Letter: A US leader who does God after all](73917fdb-0052-4e4e-ab95-7a318dda802c.md) · *ft*
 - [Hydrogen still holds promise as a fuel](21bb34b5-d6cc-4c83-81d5-8bfaee2bd18c.md) · *ft*
 - [Letter: Don’t forget Ireland has had two female presidents](ba4d4093-d2a7-408d-942b-d8bdf2b3541c.md) · *ft*
 - [Letter: Control of AI data must remain in British hands](e593721e-ba35-4856-a5e3-2ba8c5d225f7.md) · *ft*
@@ -14,6 +15,7 @@
 - [Musician Leon Bridges: ‘There’s a specific Texas pride in Fort Worth’](63076689-7ddc-4eaa-84e4-b37eb6689457.md) · *ft*
 - [EU plans subsidy for electric vehicle sales to counter China](b950086b-8671-47c2-9f8b-e546debd346b.md) · *ft*
 - [LNG tankers change course to Europe as gas storage levels drop](36707962-a09f-426a-bd56-a18363b35a4b.md) · *markets*
+- [Elon Musk warned Reform UK donation might be difficult after joining Trump administration](634e821e-6381-417d-9b98-f1a3903a48a2.md) · *ft*
 - [Davos hits ‘peak pessimism’ on Europe as US exuberance rises](7071e5cb-b9ad-490e-8702-44e9434aab1f.md) · *ft*
 - [WPP goes for US expansion having ‘looked at’ New York listing](e7e20d9b-caf2-453e-8a9c-89f245ce57ca.md) · *ft*
 - [Federal Reserve to keep rates on hold for ‘foreseeable future’, Pimco says](740b34da-a02c-4b63-9b3a-1b4069bf6ab2.md) · *markets*
@@ -30,6 +32,7 @@
 - [Donald Trump’s Mexico tariffs would shift plants to Asia, warns car parts maker](e10058e3-ffbb-4a24-9201-63e1c239ac7a.md) · *ft*
 - [Eagles, flags and a thumbs-up: what Trump’s White House website tells us](e9220dae-f39d-4da9-a194-6856569d7373.md) · *ft*
 - [How to stop Donald Trump exporting trade wars](f05d8f52-7131-4cc8-bd8e-9b875b04a14f.md) · *ft*
+- [Will Europe put ‘boots on the ground’ in Ukraine?](609cfeac-1af4-4f40-a634-74d6c12e60b8.md) · *ft*
 - [Perella Weinberg’s blood feud goes to court](41d3cfe5-bc5d-41d9-ae2d-6fe2d992fe5a.md) · *ft*
 - [An e-bike adventure through Armenia](b1ba77bd-829a-44f5-a210-bd44214a8f34.md) · *ft*
 - [Transcript: Finland's president on Europe in a Trumpian world](ae4987e4-3a58-4269-90f0-e98115a7bd0c.md) · *ft*
@@ -70,6 +73,7 @@
 - [Fed will remain cautious, with two cuts still pencilled in for 2025](521492cc-366a-486e-8bff-8d8611b8fc3f.md) · *ft*
 - [Rachel Reeves to soften UK non-dom tax reforms](d0799d9b-a6fe-4c24-a0a1-f9c9df428269.md) · *ft*
 - [American Airlines shares erase 2025 gains on weaker guidance than rivals](05fb4f12-a2f8-431f-b7e4-8f4ff4ecf7be.md) · *ft*
+- [German election frontrunner warns of ‘great risk’ for companies investing in China](65bf800b-545a-42b3-bbd3-64bb1f0f3372.md) · *ft*
 - [The Brutalist film review — Oscar frontrunner is a flawed paean to perfectionism](ba3a6e13-9139-4afe-8e15-1b9abbc6ed64.md) · *ft*
 - [Hungary will welcome Benjamin Netanyahu despite ICC warrant, minister says](2bff4493-e8b1-46fc-afd7-8af360ae6a16.md) · *ft*
 - [Will Trump’s fight against the ‘deep state’ upend government?](b19db761-b85f-43c9-8486-ef7eccac5b79.md) · *martin-wolf*
@@ -97,6 +101,7 @@
 - [There’s still time to sign up for our Washington DC pub quiz!](b539939a-44e1-4b79-bb9d-0aabb825638e.md) · *alphaville*
 - [Purdue and Sackler family agree to $7.4bn opioid settlement with US states](aefb2258-7871-439e-b23f-03d2753be7b2.md) · *ft*
 - [How you can help the humanitarian effort in Gaza](69ae9988-928c-46fa-8808-623d4cbafa07.md) · *ft*
+- [Javier Milei eyes exit from Paris climate deal](4957bc54-5b7b-496d-8c98-ba42ff508e85.md) · *ft*
 - [Israel and Lebanon in talks to extend Hizbollah ceasefire](2059612d-3eac-4d1f-bfb2-64b9ab750acd.md) · *ft*
 - [Barclays plans overhaul of CEO CS Venkatakrishnan’s pay](ca73d1c7-cef7-44aa-8670-29f12ef2e755.md) · *ft*
 - [UK approaches potential administrators for Thames Water](23bd3059-c569-4d05-9f1e-32cebbd03fa6.md) · *ft*
@@ -104,6 +109,7 @@
 - [Judge halts Donald Trump’s effort to end US citizenship at birth](98681156-9d52-4221-9342-f0c37329e790.md) · *ft*
 - [‘Right thinking but a difficult position’: global investors’ verdict on Rachel Reeves at Davos](23d2d067-d00d-42d9-b5ef-f46586d87bf2.md) · *markets*
 - [Ed Miliband says he will not resign over Heathrow’s third runway](fb8cea6e-60ee-4683-9320-e81016d59be8.md) · *ft*
+- [Decoding Trumponomics](90a0c321-3cb1-412c-b755-1a8718b298d1.md) · *markets*
 - [FirstFT: US oil output growth to slow despite Trump’s ‘drill, baby, drill’ plan](05cf69f5-0105-482d-aa93-19fab086559a.md) · *ft*
 - [Boeing books charges and warns on revenue and profit](85261228-d603-4fa4-a5c1-b9f9a0324b95.md) · *ft*
 - [Transcript: Decoding Trumponomics](df65b3ad-c590-49d4-a0e9-ccb08791de31.md) · *ft*

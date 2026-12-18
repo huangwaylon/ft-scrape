@@ -1,10 +1,11 @@
 # 2025-01-31
 
-115 articles · [January 2025](../README.md)
+124 articles · [January 2025](../README.md)
 
 - [FT Crossword: Number 17,963](7cfb146e-98e7-4b4c-9fcc-ebadd05cf086.md) · *ft*
 - [Organic compounds discovered in Nasa soil samples from asteroid Bennu](5c5e0181-3012-474d-b9e1-16b4d397b974.md) · *ft*
 - [Letter: Any role with the word ‘non’ is surely problematic](e100b206-a4e9-4472-a88a-1a119ff2c757.md) · *ft*
+- [Letter: Enjoyable serendipity](514cc539-c1e9-47b9-a04b-a6e8c8b800db.md) · *ft*
 - [Letter: A history of discriminatory targeting of US companies](d3cc0cad-c13a-4dd6-99b2-9131d1ad73ae.md) · *ft*
 - [Letter: World of profitable exits and killer acquisitions](4ac9638d-0436-478f-b8a4-859af8c4e18a.md) · *ft*
 - [Letter: How global demography resembles a Ponzi scheme](6b25051a-c40c-49aa-9d99-22d5c6fb2ee5.md) · *ft*
@@ -30,6 +31,7 @@
 - [Iran’s censor-defying filmmakers: ‘If it means going to prison, I will accept it’](ac4353e9-ce0c-40e8-b473-f4f081517671.md) · *ft*
 - [Is Wall Street ready to stay up all night?](f711e768-5655-4c98-93bc-c83a8eab6c20.md) · *equities*
 - [Hong Kong to open door to first single-stock leveraged ETFs in Asia](f03181cf-402d-4ce0-a56a-609551d65419.md) · *equities*
+- [Luxury slowdown? Not at haute couture](5eb455b2-ad51-4a41-8b80-93f7c61c5e1b.md) · *ft*
 - [A young couple paid for a luxury maternity home. Then it suddenly closed](445239cb-0f82-4056-9499-db95a6ce4622.md) · *ft*
 - [Would you leave your children out of your will?](e263c674-ab41-4743-bbd3-1718aeeea79b.md) · *ft*
 - [Trump’s border crackdown traps migrants in Mexico](5cc17b79-d946-4c36-a095-e4dd0f5ae8ff.md) · *ft*
@@ -54,6 +56,7 @@
 - [Rice price rise pushes Japan to tap strategic reserves](8c138c17-c099-4829-aa7c-03b07a4eeab3.md) · *markets*
 - [Source Code by Bill Gates — a life in computers](69ca6048-4fa1-4bd4-844d-aac25d80e9f8.md) · *ft*
 - [The big haul](81e57399-e985-4148-b5bf-8bfbdc35e4d9.md) · *alphaville*
+- [Ask Shrimsley: should I still be afraid of the dentist?](ec3f1e1a-aae2-4561-a330-c2dde5b5ca95.md) · *ft*
 - [How to spend it in February](7e91c735-3174-4310-a4ed-3f82c18cd075.md) · *ft*
 - [Chevron seeks to protect Venezuelan business scrutinised by White House](61c83b8f-6c6f-4200-b389-f186f0a69c75.md) · *markets*
 - [What might explain Tesla’s night moves?](9cc311b7-676b-4539-a682-b3533a76b0fc.md) · *alphaville*
@@ -71,6 +74,7 @@
 - [German defence groups turn to car supplier layoffs to meet soaring demand](e990155b-29ac-4cf3-87cf-6924e1a24c8a.md) · *ft*
 - [John Lewis Partnership warns staff on annual profit target](b0a3beea-c7bd-49d8-9075-460fd4e3a0c5.md) · *ft*
 - [How Taiwan became a quiet bond market superpower](972c543a-eb8d-4f31-8407-418d7b70e7da.md) · *alphaville*
+- [HarbourVest investment trust agrees shake-up after activist’s complaints](fff089c7-a055-4e75-b357-e4256fc54160.md) · *markets*
 - [Trafigura’s former chief operating officer sentenced to 32 months in jail](968564ef-7ca8-4a24-9a57-306826941365.md) · *markets*
 - [Russian LNG group lobbies EU think-tanks against tighter sanctions](3c7a1fa2-44da-451d-9615-36ad04a0cde3.md) · *markets*
 - [AstraZeneca ditches plan to build £450mn UK vaccine plant](289dbaa2-f452-4aef-995c-bdbd5a79eea7.md) · *ft*
@@ -78,18 +82,23 @@
 - [Liang Wenfeng, the DeepSeek founder panicking the tech world](b3668e7f-ab8d-473a-9358-12421382cca9.md) · *technology*
 - [Poland arrests former justice minister in deepening political row](1e37a26b-11ea-4328-becb-5cf533cd2b97.md) · *ft*
 - [US PCE inflation higher than expected in December](c628691e-e1e0-4ac8-bac0-5eb7c6cb83cd.md) · *ft*
+- [Growth – and damn the consequences?](0a1294e0-aaf2-4e60-977a-fdad593aa84b.md) · *ft*
 - [ECB will not fully tame inflation this year, fear European consumers](afcb8ab0-e372-43c7-9fe9-34d7216a26d4.md) · *ft*
 - [Lagarde and Von der Leyen: Europe has got the message on change](fba6b27a-3a72-4451-8c75-ea8533c62681.md) · *markets*
 - [Nvidia boss Jensen Huang meets Donald Trump at White House](65e9c766-9ff7-4ff8-bff1-2c1c05c9d802.md) · *technology*
 - [UK regulator to ease retail investor access to corporate bond market](692a461b-f38a-4abf-b891-ebad7851c846.md) · *markets*
+- [Market talk](9270909d-de85-4dd6-bd03-9f96f6b07aec.md) · *ft*
 - [Indonesia casts doubt on Paris climate accord after Donald Trump’s exit](41d8a4f7-4e4c-4131-9dd8-e2530d3210b6.md) · *ft*
 - [Ofsted to press ahead with ‘Nando’s-style’ scorecard for schools](32e4c590-1a84-470b-a8b8-0b2ff172f3fd.md) · *ft*
 - [Private equity has something troubled insurers want: cash](1634f382-be31-4e1a-abab-e5500b724d7a.md) · *lex*
 - [Putin allows Goldman Sachs to quit Russia](264f199b-dcb9-4497-8ef1-849770ec6b6b.md) · *ft*
 - [The expert guide to keeping your orchids alive and thriving](3d0b2c85-f79f-42ef-9cb2-b1296b5c4557.md) · *ft*
+- [Annoushka Ducas’s ski guide to Saint-Martin-de-Belleville](b75ff7cb-0730-427c-91be-baba7272a212.md) · *ft*
+- [Warner Bros strikes $1bn deal for music catalogue including theme from ‘Friends’](63c203cf-d335-4915-9557-caad84723027.md) · *ft*
 - [Marianne Faithfull, singer and actress, 1946-2025](68195002-a833-4027-a98b-afde1b31ad2b.md) · *ft*
 - [Top JPMorgan trading executive jumps to hedge fund Rokos](4a959301-efcc-4db9-84f0-3a8c2b5d129a.md) · *ft*
 - [Venezuela releases US prisoners and agrees to take deportees](a8064a2f-140d-4a66-9459-4c1df5da0026.md) · *ft*
+- [German parliament rejects Friedrich Merz’s migration bill backed by far right](2cc87e93-68aa-4068-a6dc-0a68e6e711b1.md) · *ft*
 - [Britain must decide if it is to remain a serious player on defence](74ea2a31-c023-4aa8-a103-e42dae3528d5.md) · *ft*
 - [Stockpickers: Drinks groups ring the changes to match changing tastes](ab9c520b-ce79-4135-ae8e-b5ced96c0af6.md) · *ft*
 - [Musk is right — US government badly needs a digital makeover](f9754b26-25fc-4403-8d42-3b12e82cd20f.md) · *gillian-tett*

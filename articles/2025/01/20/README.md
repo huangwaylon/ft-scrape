@@ -1,6 +1,6 @@
 # 2025-01-20
 
-238 articles · [January 2025](../README.md)
+244 articles · [January 2025](../README.md)
 
 - [FT Cryptic Crossword: Number 17,953](bdc92d75-62b2-4cb1-86e1-d6f848413357.md) · *ft*
 - [Faster UK growth tied to boosting export services in South East, data shows](46839ef4-d621-4330-8150-d1ba9cee5808.md) · *ft*
@@ -106,6 +106,7 @@
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](56eb0df4-f993-43f6-a0bd-b0a9868591ec.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](57bbda67-6149-4d92-80c4-4a4d6795caf5.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](5ac827ad-583b-4abe-8613-41873ee85354.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](5b17379a-3512-4d30-a233-68c35f4ae35b.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](5ce66a21-628e-4e5e-a22e-07785951f850.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](5dd2c80a-66b4-4433-ad6a-7a9de96a07c0.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](5ebcc107-2a24-4e78-9228-3aa1bfa070cf.md) · *ft*
@@ -113,6 +114,7 @@
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](60304bee-391e-45e4-9375-7a90a635f10e.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](60d7eab8-7908-46a3-8cf7-66832e5f0d5d.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](6247f5ee-6621-4173-a92c-a68a5679f403.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](6381afeb-be78-4566-ac9c-f60ea1f4a7da.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](673dc0a0-4f3a-4489-9c19-f1316e749579.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](67c806a1-1738-4ae9-9cf7-843a4cb9284a.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](6959246d-fb76-43f9-bcb0-f94eafa1d355.md) · *ft*
@@ -121,6 +123,7 @@
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](74db1921-5631-4f33-bb7f-708cc1d895c9.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](75237350-0c1d-4d96-88e0-62dc65aac38b.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](777c1a38-8354-45cd-8b65-66c09cdaeb7e.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](7858bb7c-7068-42c6-8d24-c64a3426375d.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](7dc43a6c-3a8f-4160-a1c8-ce0d2599c681.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](7f2661b5-fd45-45c8-998d-903afc26ed2f.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](80e1df40-a2c3-4e9f-a0dc-c63da58d2bcb.md) · *ft*
@@ -134,6 +137,7 @@
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](8ce8ae41-8634-48d4-b52d-92a6196c436b.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](8d27a046-0969-4db6-9d9c-6da89eb5bfb4.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](8d78e03a-fef6-4c8f-899c-83399771bd11.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](935bdb6e-5df0-4069-9d6d-fe132437b954.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](96d59874-d096-4825-b809-a8d9ee5c3f0d.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](96e015b7-3abc-40a8-a471-7dcf44a4d153.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](9723d0f0-62c3-4aef-ad9e-a2313bc9744d.md) · *ft*
@@ -197,7 +201,9 @@
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](ea8a2c72-09ff-410f-a4e9-3ffcae4390c9.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](edcf1ea0-a632-4b5b-94cc-37dd4177a114.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](ee1b52dd-c34c-4b99-95ad-73c0a8b771ee.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](f072f15c-62cb-4f6d-a428-48217cebd8e8.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](f1b5de91-0c21-45e0-bc17-7be93addb088.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](f7f7af35-35f8-4175-a31f-68c562fd99c1.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](f9f6aeb8-6dc2-422d-95ce-9e14387c0d11.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](fbfeb21e-464e-42db-ad52-99af0fa4a095.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](fd075bac-08ea-4d6b-92b9-6db25d1290f7.md) · *ft*

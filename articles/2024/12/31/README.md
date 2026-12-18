@@ -1,6 +1,6 @@
 # 2024-12-31
 
-55 articles · [December 2024](../README.md)
+56 articles · [December 2024](../README.md)
 
 - [FT Crossword: Number 17,936](b957bb29-e0de-4ef5-a387-fdda9d41682a.md) · *ft*
 - [Cabinet warned Tony Blair against free movement of new EU citizens from Poland](2bb1963b-c293-416c-9158-7df1e9fdc36d.md) · *ft*
@@ -21,6 +21,7 @@
 - [Seven great travel destinations for 2025](e8cefb6b-d3a4-410e-a3b1-7b268debcf7a.md) · *ft*
 - [Japan active funds, like global peers, underperform passive rivals](42a88f5b-1e23-4bb7-9dd1-a93031443a48.md) · *markets*
 - [Could 2025 be the year when Europe surprises investors positively?](ca5f3234-110c-4d75-bc0a-800ec9312d3b.md) · *markets*
+- [Simon Schama’s Story of Us — a love letter to postwar British culture](348cb9b7-bccc-4224-83e7-9d51436055fc.md) · *ft*
 - [Year in a word: Tariff](eb5b121f-c9a5-41a3-bf37-49f6dd298eaa.md) · *ft*
 - [Who killed the rave? Late-night dancing falls into global decline](2138e940-0c81-44b0-87a7-325f278413e1.md) · *ft*
 - [Eurozone growth threatened by global trade war, economists warn](99cd4b17-3a2c-4eb2-a245-f313e0cb6ec5.md) · *ft*

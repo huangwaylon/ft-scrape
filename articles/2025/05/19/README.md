@@ -1,14 +1,61 @@
 # 2025-05-19
 
-10 articles · [May 2025](../README.md)
+57 articles · [May 2025](../README.md)
 
+- [Correction: Amazon](17347272-b231-4151-bce1-e10806437be6.md) · *ft*
+- [Letter: Vineless in Belgium](5d3a5e8f-9b9b-492a-a9e9-0aef0545f88f.md) · *ft*
+- [Ivy League endowments sell private equity stakes amid buyout downturn](b2093365-f19a-4c3e-ac90-5ce70099be37.md) · *markets*
+- [Stricter US border controls prompt business travel rethink](41e1e8db-bf4d-435f-ae63-085f8cd28797.md) · *ft*
+- [Trump administration to roll back banking rules](9389be2b-dec5-4f62-a3a9-5076ab676e47.md) · *ft*
+- [Are Big Oil companies prepared for a prolonged market downturn?](1fb2a6c5-e735-4d9c-8d14-b8d410af28d9.md) · *markets*
+- [Five of the best new cameras](76fcecdf-301e-4d80-ad14-3197387c3f72.md) · *technology*
+- [Clay time: Simon Kuper’s ultimate guide to Roland-Garros](9728724a-cc52-49fb-a5b5-cb5971d7afa2.md) · *ft*
+- [Activist takes on Swatch maverick as Omega empire falters](f3ca259a-56ff-47d9-8c1b-1ff22243ecd7.md) · *ft*
+- [Germany drops opposition to nuclear power in rapprochement with France](e99efa2b-338a-4065-89c6-0683d5759ed7.md) · *ft*
 - [Bond vigilantes give retail banks an unlikely leg-up](83e29b0e-6bca-40d8-aede-662dc0818f1f.md) · *lex*
+- [Climate disasters are raising the risk of US home repossessions, warns research group](c1d1ee7f-f34a-490d-bbd6-95b895ffd33e.md) · *ft*
+- [Private capital: growth opportunity or minefield?](89bee79d-cbe6-4c20-94f6-5189daa940e5.md) · *markets*
+- [Letter: The current account: about more than container ships](33f63649-c5d9-4b6e-a87d-256910e615a5.md) · *martin-wolf*
 - [Gauging Reform UK’s pension power](4922d15c-7176-479a-987a-f8d412f24b42.md) · *alphaville*
 - [Breaking down the US and Chinese markets’ recoveries](a70ecb29-0b39-4f36-bee3-bf9fd4711865.md) · *unhedged*
+- [A new FT ‘macro mood’ index captures the global economy](6d7917d7-3355-4a23-a53b-3db0d236a8b3.md) · *markets*
 - [US borrowing costs climb after Moody’s downgrade](c1f34949-86fc-4e70-90c9-4e2e49ed2a29.md) · *equities*
+- [UK and EU agree post-Brexit reset at showpiece summit](78f17b34-996d-4003-b031-4800f4e16918.md) · *ft*
+- [Ryanair hit by lower ticket prices and Boeing delivery delays](2bb14573-2afb-4eff-b649-0656b00939d6.md) · *ft*
 - [FTAV’s further reading](56aed5a4-8ee7-4eb5-b797-a6cf1466b585.md) · *alphaville*
+- [Diageo plans big asset sales as industry grapples with lower demand](7f75344b-4182-4d82-aed6-48e5c74fabcc.md) · *ft*
+- [Labour’s EU deal eases trade barriers, but minimises any political pain](bd075428-7db2-4319-90dd-ea4e95170083.md) · *ft*
+- [Indian academic arrested over criticism of conflict with Pakistan](f65479c9-e6aa-4c54-911d-2e4d8970c925.md) · *ft*
+- [EU cuts growth outlook as tariffs fuel uncertainty](fd16af35-3a19-4ea0-964b-8b3b1af16196.md) · *ft*
+- [Cannes: Die, My Love film review — Jennifer Lawrence is terrifyingly good as a new mother on the edge](8fdc78d8-218d-4332-b0b4-bc6520935894.md) · *ft*
+- [And just like that… Carrie’s Jimmy Choos are back in stock](02e5a560-3d97-4e37-96d9-9cff7bb6855d.md) · *ft*
+- [Javier Milei’s plan to free $270bn cash stuffed under Argentine mattresses](a8b3c85b-6275-44d8-97ca-18131d38b42f.md) · *markets*
+- [Gary Lineker to leave BBC without payout this weekend](df07e66d-3813-42ad-a684-594f67c6f885.md) · *ft*
+- [Do you let your dog sleep on the bed?](f6c92333-51ca-4ad4-a270-34205897506d.md) · *ft*
 - [Why credit ratings do (kinda) matter](c29eab9c-0935-4d74-a728-7939f21e27ed.md) · *alphaville*
+- [Benjamin Netanyahu says Israel plans to take over all of Gaza](8f1f3372-ecfc-46ed-9003-14b240613388.md) · *ft*
+- [Starmer hopes to banish ‘battles of the past’ with EU reset deal](d4eb444f-d867-40db-8f1c-5469b958be85.md) · *ft*
+- [Bank of England explores ways to loosen ringfencing rules for UK banks](3c492e65-a2da-4ca9-8863-543b8508b577.md) · *markets*
+- [Cannes: Nouvelle Vague film review — giddy homage to Godard the great disrupter](73cdd608-1b2d-441d-87e9-328ef1020f71.md) · *ft*
+- [Klarna’s losses widen after more consumers fail to repay loans](6c4bf393-c80b-42b7-993a-35270143f688.md) · *ft*
+- [Putin thinks that time is on his side](146ead75-587e-4aec-bf54-04d4ae3861d8.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](24fbd626-8300-47a6-af23-cb292700e82c.md) · *alphaville*
+- [How will Trump’s trade deals reshape the world?](218123f5-8eb0-472a-9183-aca7599c1095.md) · *martin-wolf*
 - [‘Buy now, pay later’ rules will help rather than hinder big lenders](4c04be69-2dcf-4124-a5a5-3e1e4d6f9283.md) · *lex*
 - [The biggest US merger of 2025 also looks like an IPO](656a2255-d97c-4fcd-9bbc-ecd6105ef47a.md) · *lex*
+- [Howard Lutnick sells $361mn stakes to comply with US government rules](19ab40f2-e6c8-4882-b909-d8a9b3139da5.md) · *ft*
+- [23andMe sold out of bankruptcy to Regeneron](362bcad4-8f4a-42b4-ab86-38821d74352f.md) · *technology*
+- [Glyndebourne’s Parsifal is musically enthralling — review](e9d7fa98-8538-4b9e-a9f8-21aa6155fefa.md) · *ft*
+- [Output in UK energy-intensive industries hits 35-year low](a4301149-af90-4dc8-a4dc-250a98da509d.md) · *ft*
+- [Third man arrested over suspected arson attacks on Keir Starmer’s London home](34d074c4-0a39-4d52-90ae-590972f32bb6.md) · *ft*
+- [Cannes: The Chronology of Water film review — Imogen Poots shines in Kristen Stewart’s directorial debut](d39107ea-b20b-4dd6-9705-8c87f5ca87f0.md) · *ft*
+- [CBS News CEO quits as owner Paramount navigates lawsuit with Donald Trump](c4f24bc8-239f-45ec-8f5e-4f41c6bac73f.md) · *ft*
+- [Balenciaga appoints ex-Valentino designer as creative director](b91d6bb9-b40a-46c1-81af-5b4a22b248c3.md) · *ft*
+- [Rio Tinto strikes near $1bn deal in Chilean lithium project](6d80ee56-f4c0-4061-bf24-9cba2d51e300.md) · *markets*
 - [A first step towards rebuilding UK-EU ties](04bf9ddc-1abf-4641-a4e3-f9b5f2689ebb.md) · *ft-view*
+- [Gaza’s children don’t deserve to starve](49805dd8-abb8-49b3-9781-1f992fff895c.md) · *ft*
+- [How should central banks respond to US tariffs?](b6a0a26b-2bc9-4029-8435-d11e16a37530.md) · *ft*
+- [Capital funding for universities in England to be cut](ec744435-ae1e-43b4-9474-37aa27d74f00.md) · *ft*
+- [Maruti Suzuki looks to India’s ‘next billion’ car buyers](8c2fa896-c2b1-46a4-bc2e-6f60afdeb82b.md) · *ft*
+- [FirstFT: Chinese battery maker CATL surges 16% in biggest listing of 2025](9c38791a-bdc7-46e3-b02d-992bc72d4b40.md) · *ft*
+- [Plans for 12 new towns in England to cost up to £48bn, report says](a59ae6bb-3b1d-48f7-ad8c-3d73ebe2fe0f.md) · *ft*

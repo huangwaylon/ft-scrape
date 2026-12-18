@@ -1,7 +1,8 @@
 # 2025-02-23
 
-66 articles · [February 2025](../README.md)
+91 articles · [February 2025](../README.md)
 
+- [Sunday Number 81: Numbers Puzzle](bf63552c-46cc-4cbb-bc42-44da0d23ad04.md) · *ft*
 - [China government spending on citizens lags behind economic peers](75f97747-53f4-4447-8c14-8a078bdc8750.md) · *ft*
 - [Singapore fund managers face lengthy licence wait amid surge in applications](94624817-84e4-439a-8fe7-60938945daf4.md) · *markets*
 - [Oil traders steer away from long-term tanker charters amid Trump uncertainty](39f58320-cc6a-402c-bd3b-37a5e9348672.md) · *markets*
@@ -11,48 +12,67 @@
 - [VC backed by Cambridge university launches £100mn start-up fund](9f8357fa-760b-4786-99a7-4be41a51310f.md) · *ft*
 - [Tech’s grocery bros gear up to take on the supermarkets](3620e978-85f0-47f3-8733-9418a1fdbf06.md) · *lex*
 - [Pollution from Big Tech’s data centre boom costs US public health $5.4bn](d595d5f6-79d1-47eb-b690-8597f09b39e7.md) · *technology*
+- [Alternative for Germany set to make gains as Germany goes to the polls](b8e85994-1601-44bc-bd34-d094e8572415.md) · *ft*
 - [Assassins’ bullets rip through golden elite of Tashkent](022330ee-6e3b-47d0-95f4-cfb37e4f56b9.md) · *ft*
 - [Crypto companies boost sports spending after getting Trump bump](a96da257-66bd-4016-bc49-62589c4631f9.md) · *markets*
 - [When we politicise everything we make society stupider](2a2877b4-a953-468f-afe3-fc6f03d31dcf.md) · *ft*
 - [UK companies pay less than half of fines issued for filing accounts late](988dc5fe-f68d-48ef-b1b9-e33130a48842.md) · *ft*
 - [UK steelmakers face £150mn annual bill from carbon charges, industry warns](314066f9-3aa3-4de3-ac24-ab0dd5c2f34e.md) · *markets*
 - [Who’s afraid of the big, bad sabbatical?](eb990a75-69f4-4aaf-ba6e-702051be2405.md) · *ft*
+- [Trade-promoting UK departments face ‘up to 40%’ staff cuts, warn insiders](be7be221-9dd3-47e8-ba1b-0760db6bc935.md) · *ft*
 - [Here Comes the Sun — George Harrison’s track lit up The Beatles’ Abbey Road album](8c1a08bb-fe45-4c06-8e29-06658c739208.md) · *ft*
 - [Investors told of golden age of US-Saudi co-operation at Miami conference](efebab84-c33f-466f-9e70-9d54f0c432cf.md) · *ft*
+- [Companies are increasingly concerned about Trump trade risk](d4d1fa3a-d5ff-4a87-85cd-04dc204844de.md) · *ft*
+- [BMW pauses £600mn investment plan to produce electric Minis in Oxford](b04ab5f7-807b-47c5-a01c-455aa5d36a57.md) · *ft*
 - [China’s private sector needs more than warm words](f4707dd8-e608-4a95-b576-a3ccd87a6cac.md) · *ft-view*
 - [Is the Federal Reserve’s preferred measure of inflation set to fall?](2a85a487-c881-4f9f-b287-87617b6673d3.md) · *equities*
 - [Keir Starmer sets out ‘largest package of sanctions’ against Russia](6fa3b770-ce48-4d9d-bc7d-f26ca9a9f60d.md) · *ft*
 - [US signals it will maintain military presence in Poland](8802d61e-2ec5-4f0f-a190-1f7edfde2aa7.md) · *ft*
 - [West Bank residents cannot return to cleared camps, says Israeli defence minister](8e2b53ab-1de1-466e-b759-501cc8a0ce58.md) · *ft*
 - [Business school professors’ picks](4501a396-b068-402a-bdf6-c95bdd246a0a.md) · *ft*
+- [US High School Economics class. ‘No signs of slowing’: US egg prices soar as avian flu rips across farms](d8dedc3f-a43d-47e2-8f07-6df4e13aa9ef.md) · *ft*
 - [Volodymyr Zelenskyy offers to step down in exchange for peace and Ukraine’s Nato membership](19d4bef2-51db-4f9a-b9d3-f8dd56468e90.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](092fe9aa-7973-40f4-bfe3-70eccc18924b.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](0caf2ae1-fb6f-4cdd-82ea-013487360bb5.md) · *ft*
+- [German election as it happened: Friedrich Merz set to become chancellor](0e46a1e9-aa62-4308-9526-9d484231aa53.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](124f25af-10cb-4e26-baff-a2f752860c96.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](1427f928-3cbe-4cac-983d-12d81607428b.md) · *ft*
+- [German election as it happened: Friedrich Merz set to become chancellor](16df3759-062a-4676-891f-f98c11f9cc8e.md) · *ft*
+- [German election as it happened: Friedrich Merz set to become chancellor](19fa2f71-f7fe-4d47-8d77-462b88157163.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](213ec883-fe8b-4486-be77-8551600cf6ec.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](21ffe2a0-14e8-40c3-b066-d87f85746c99.md) · *ft*
+- [German election as it happened: Friedrich Merz set to become chancellor](25c29a2a-0f3c-4739-bfa9-c5f30c0a3997.md) · *ft*
+- [German election as it happened: Friedrich Merz set to become chancellor](2a41ac5d-8af5-401d-bd5b-4acd5ab115ef.md) · *ft*
+- [German election as it happened: Friedrich Merz set to become chancellor](2ccc90ee-5b42-4da9-afad-c586dea24b3e.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](3beadbaf-9629-4036-99e5-92202850120d.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](40db92f6-b4f7-43b8-bb6b-eda961fa1e1f.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](41d7e395-899a-45cd-bf89-fe658ca86e5d.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](48787e24-6dc8-41cb-9dc0-8778a66e1f92.md) · *ft*
+- [German election as it happened: Friedrich Merz set to become chancellor](493a3e9c-ccab-471c-8392-0141feed510c.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](49b732b4-0be9-4e40-8c53-b50ad1481a93.md) · *ft*
+- [German election as it happened: Friedrich Merz set to become chancellor](4c2ea82f-d775-4fc8-bfd2-dd8aa60b88f0.md) · *ft*
+- [German election as it happened: Friedrich Merz set to become chancellor](56dfc894-f0ef-4bb4-a8f4-caa0b7c05cdc.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](57f12910-b197-43b4-9a42-4c965138e321.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](6124af90-1fd0-4701-8bab-c566db73425f.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](63aa2880-44e6-4691-84b7-93860a410a20.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](6b3a1f96-bcf0-4ce5-bdac-1c3c3cf07af6.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](6d1a3913-9427-40b0-b6bc-24020f061f46.md) · *ft*
+- [German election as it happened: Friedrich Merz set to become chancellor](7817c4d8-8a9a-43ec-867d-eac811119da6.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](7c5fa974-7f64-4130-9d20-fa93e37cdfaf.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](7cf2a218-6e34-4b4c-a263-f9cd56e8807f.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](7d677e54-f7df-481a-b250-d12143111462.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](83192fa3-8c46-4f6a-ae2b-34cdf857b394.md) · *ft*
+- [German election as it happened: Friedrich Merz set to become chancellor](847bfea3-fa1e-43dd-854c-8264e8cb6996.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](8f1928d3-b6c8-405b-9c62-8298b988a277.md) · *ft*
+- [German election as it happened: Friedrich Merz set to become chancellor](a0615918-71b6-432e-b589-318224daefca.md) · *ft*
+- [German election as it happened: Friedrich Merz set to become chancellor](a38a24da-6129-4726-8e43-97aa8fcdcf8f.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](a3e0e892-f688-4c5c-b723-fdd451a52656.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](a5581ad6-c74f-49ce-a076-4894dcae7a62.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](ac4bc15b-84b1-4e56-b0dd-ca6f670ebb55.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](b2724032-a4ab-47c5-983b-8a9fd7a3e8d4.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](b60db188-2b58-42eb-8bb2-5ca97ff5e0b6.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](baf94924-b967-4e34-9e74-89776bf9481f.md) · *ft*
+- [German election as it happened: Friedrich Merz set to become chancellor](c9331772-76f1-4189-b7a9-925a0027b3c1.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](cb8df8c7-1db1-4584-83f2-48edbcb64abb.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](e245a1dc-8070-4674-9778-8064bae4cbda.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](efabfc7a-c8fc-45cc-9b34-58a3090a4f6a.md) · *ft*
@@ -62,9 +82,14 @@
 - [Europe should be flattered by Maga’s attacks](86ecbc4a-c9f7-464f-8cb4-7781fad1e0f4.md) · *technology*
 - [Huge crowds mourn Hizbollah’s Nasrallah at Beirut funeral](22a4a676-8cb2-4649-a453-e2da72873182.md) · *ft*
 - [Ukraine’s uncertain future on the third anniversary of Russia’s invasion](3acf0284-b982-4cf3-b123-6ccecdbc37ba.md) · *ft*
+- [School geography class: Donald Trump signals Ukraine to blame for war](09aa24ce-6e2e-4831-bab1-d3af73db2bc5.md) · *ft*
 - [US High School Economics class. ‘No signs of slowing’: US egg prices soar as avian flu rips across farms](3436409e-5d0a-400d-84b5-7afdcb12ef5e.md) · *ft*
 - [US High School Economics class. ‘The Opec of nickel’: Indonesia’s control of a critical metal](bd680581-3db8-4d4f-b2a4-ffb98df8bb5e.md) · *ft*
 - [US High School Economics class: US inflation unexpectedly increases to 3% in January](e412a37d-f6df-42ed-aaf9-80d97c24b073.md) · *ft*
+- [School philosophy class: Young people are hanging out less — it may be harming their mental health](5abb68c6-63f2-4bb4-aad1-a2d8fd4a42bd.md) · *ft*
 - [School politics class: Lady chief justice condemns Starmer and Badenoch over immigration comments](f10eb2e1-7826-4824-8af8-893b2af3a51d.md) · *ft*
+- [Germany’s election winner pledges ‘independence from US’](a87d5ebd-1dd9-44ad-a88d-693136a6cfb1.md) · *ft*
+- [FirstFT: Germany’s Friedrich Merz pledges ‘independence from US’](807f7c6e-f5ed-42cb-8308-25d4137983d6.md) · *ft*
 - [UK and India relaunch trade talks in bid to boost investment opportunities](34340b1c-d32a-4821-85a6-2f188176cc79.md) · *ft*
+- [Cometh the hour, cometh eventually Friedrich Merz](17125a77-af46-41f9-8f8d-0555161efd05.md) · *ft*
 - [UK develops AI CV-writing tool for jobseekers](a84b2d7e-6bbf-43e1-b044-087a5cf59291.md) · *technology*

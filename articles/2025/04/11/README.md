@@ -1,17 +1,92 @@
 # 2025-04-11
 
-13 articles · [April 2025](../README.md)
+88 articles · [April 2025](../README.md)
 
+- [Letter: Hank Paulson’s stab at mortgage reform recalled](26eb509b-282a-49fe-b0a5-ce306ac0a446.md) · *ft*
+- [Letter: Volatility driving margin calls across the board](4488ea34-4bc7-45a1-9a69-6a1015b62bdd.md) · *ft*
+- [Letter: When panic is the appropriate reaction](e825f525-e83b-44db-b084-b963f4afbc05.md) · *ft*
 - [Asia’s emerging nations squeezed by Trump tariffs and China’s retaliation](d0863255-5e89-448d-b334-0b0300afd604.md) · *equities*
+- [Letter: To call America’s bluff, let’s pursue free trade without it](00445b8c-f9d4-4b5f-8ba7-38cd06782c62.md) · *ft*
+- [Letter: De-Ba’athification, stateside](c00e182a-09be-4eba-9018-145393fe7eaf.md) · *ft*
+- [US government fails to comply with court order on wrongly deported migrant](2466c0d1-8da5-4cf6-957f-acbea63c7377.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](18498722-0755-45ea-94f8-4220bc3bc9ff.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](2b8c085b-753f-4804-847b-e14998065061.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](2de9d97c-b984-497f-b8ec-00cf3b2c474e.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](2f41f2cc-5052-4110-9476-f0ca7a8ec50f.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](4f94d729-5d93-4d9b-87da-c660bc1255bf.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](5eb9ada9-846c-4be6-800b-f8545088ffbd.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](6066679e-a69c-44d0-bd88-810d9d66b8b7.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](68cfcedf-27b3-419b-93b2-b05076c17145.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](751302f3-c16e-4475-85f8-b4d14bb1845b.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](7c37076f-af80-4f2b-9ce0-9ae328b35922.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](7ccf578c-25fb-40f7-b4b7-4402d1828fe5.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](a53aef8c-4ba0-456a-94bd-8889b6c40680.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](bd64fe21-d10f-4637-b464-8ce423fa7b7a.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](be50b52e-25c5-4e64-8bb6-978ff9f444eb.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](c58030f7-a804-4b6e-89c4-4d8f868875fb.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](d6c4eb1d-b555-4952-8593-fe0d8b671d94.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](d7e6ca83-111b-4231-8079-aa4954b55d48.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](f17596d6-2631-4a81-a26a-8bcf5dd66f95.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](f6dc8867-2ad3-4537-ae3c-389bfe934f56.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](fc115518-d3fb-4340-a34d-1f7346f59a5a.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](fe60ec43-02e5-4d5d-9434-f49b66a21107.md) · *ft*
+- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](feb34294-9b69-4046-84f6-721aaa6886af.md) · *ft*
+- [Transcript: The real cost of a trade war](860abb8d-5592-4431-b1cd-4eda054e8063.md) · *ft*
+- [Pentagon cuts $4bn in contracts with Deloitte, Accenture and Booz Allen](029d1847-655f-4056-b75b-82bfe455c566.md) · *ft*
+- [Uncertainty reigns in US markets](ce2d6952-7e7b-4712-a044-04bcc9bca124.md) · *ft*
 - [How chaotic markets could help Trump balance trade](2b3bb258-1866-4834-ada0-fcc6bca8ac93.md) · *equities*
+- [US consumers warned of higher prices from tariffs within weeks](64cf25eb-adeb-4073-a43b-a8bed475c0f5.md) · *ft*
+- [The US would be better off without the global dollar](a3fb6b82-4a51-4a5c-b831-f755518f5863.md) · *markets*
+- [The Big Question: is ‘biohacking’ the secret of eternal life?](46d56221-f718-4873-ba52-3e424a786905.md) · *ft*
+- [Trump tests the American attitude to pain](53def934-017d-4e59-a14c-6a22f0bb84ec.md) · *gillian-tett*
+- [OpenAI slashes AI model safety testing time](8253b66e-ade7-4d1f-993b-2d0779c7e7d8.md) · *technology*
+- [£4 espresso tests consumer patience, Lavazza warns](4eaeab5d-d523-4d69-8c08-bae68184ec60.md) · *markets*
+- [Renault emerges as winner in Trump tariff chaos](692c60b6-b243-440c-b7d1-96ff6c7d3300.md) · *ft*
+- [Monetary Policy Radar preview: ECB’s April meeting](0787919b-f1a8-4691-b9fd-c6b4fdd3387f.md) · *ft*
 - [FTAV’s further reading](78549139-dd68-46b8-9e74-fce89c0320bf.md) · *alphaville*
 - [The Trump tariff crisis is not over yet](9e3b416e-7306-457b-8303-aea4c3c81155.md) · *unhedged*
+- [UK economy surpasses expectations to grow 0.5% in February](1dac9a41-2276-4d9f-8aaf-af5c8ffeaf29.md) · *ft*
+- [Swiss drugmaker Novartis to invest $23bn in US manufacturing and R&D](a46eff5f-7cf5-4a34-8e82-bc13ce3223cc.md) · *ft*
+- [Bon Iver: Sable, Fable album review — Justin Vernon sings songs of saccharine ambivalence](abde5253-ebf0-41d7-9161-41415676413a.md) · *ft*
+- [State Street’s £333mn City office deal paves way for Canary Wharf exit](1a0f1cd5-ac7e-46d6-b38a-e94882d88cb1.md) · *ft*
+- [China increases retaliatory tariffs on US imports to 125%](706b6281-1077-40b8-ad40-e11ee0f55f92.md) · *ft*
+- [Labour’s trade and tariff balancing act](b58491aa-ab5b-4154-9964-e7f01f47223e.md) · *ft*
+- [Felix Conran’s Japanese forest home](70488b9b-7e91-4893-a053-8fd9ebdfddb9.md) · *ft*
+- [Inside Japan’s most beautiful bathhouses](085fa1cb-458b-4086-a1f4-dc11514d1e22.md) · *ft*
+- [US fires Greenland base commander after JD Vance visit](7e4427e8-b30c-4245-b524-e268c8004f42.md) · *ft*
+- [Two council pension ‘pools’ forced to merge as UK ratchets up overhaul](184d3036-748b-43b1-8a59-5b6911547d90.md) · *ft*
 - [The optimal way to bail out breaking Treasury basis trades](7a2b9d5c-03b0-491d-bf21-bac944004c3b.md) · *alphaville*
+- [Ask Shrimsley: How can I learn from Trump’s trade war?](97447f66-9de1-4d1b-96ef-66563f5e182b.md) · *ft*
 - [Are equities ‘always’ better in the long term?](f933341f-69b0-46a4-84e8-73e57cecb49a.md) · *equities*
 - [FTAV’s Friday charts quiz](a5a75cf7-4e40-4726-a75c-5349ae5970ea.md) · *alphaville*
+- [JPMorgan chief Jamie Dimon warns of ‘considerable turbulence’ in US economy](47a04b49-1ee2-4954-a48f-5d61cbc237dd.md) · *ft*
+- [Binary Puzzle Number 53](b7a7d0a7-bcd7-4c4f-8c3f-93851ee23058.md) · *ft*
+- [Word Circle Number 53](1eb770ee-968a-4de0-b504-b99aafc92741.md) · *ft*
+- [What Trump’s tariffs mean for green energy investors](6bd46ef6-a24c-4458-875a-1f1f39784758.md) · *ft*
+- [FT Weekend Magazine Crossword Number 737](2a4372f3-0ec4-4db7-b619-9151c2da3d11.md) · *ft*
+- [Theresa May: ‘Keep calm and keep talking to Trump’](f2ba59e5-a80f-4af8-83d1-5cd08f8e5901.md) · *ft*
+- [Markets or Trump: who’s in charge?](30ca012e-0636-4fc6-a05f-bdb6fcf1b023.md) · *markets*
+- [FT Weekend Quiz: Sarah Waters, Eduardo Saverin and Othello](a5ec4681-6773-4b68-8b66-21e0bfa96f6b.md) · *ft*
 - [Donald Trump has added a political risk premium to US assets](fbe7ea0b-9738-4a34-b983-61747cef41e5.md) · *equities*
+- [Five stars for English National Ballet’s Forsythe Programme — review](8ce54580-4c74-4e4e-9419-7923fea54c32.md) · *ft*
+- [Democrats are taking the wrong lessons from Trump’s tariff chaos](422600d4-1f6f-4412-aafe-ccf61a890b9b.md) · *martin-wolf*
+- [Ex-Russian politician jailed for 40 months in UK sanctions case](b9f08540-8775-4f37-a522-957ad0d28869.md) · *ft*
+- [Keir Starmer vows to pass emergency law ‘in one day’ to save British Steel’s Scunthorpe site](ba2dde93-8dd2-462f-bde3-6cb9e2d38bf8.md) · *ft*
+- [BP faces shareholder backlash over U-turn on green strategy](4dcb19c9-4c98-4564-a65d-efed7ff26472.md) · *markets*
 - [The ’Spoons in our stats](c9cbdfe9-add8-478e-8c0c-185a4c1049fb.md) · *alphaville*
+- [Trump tariffs could push US inflation to 4% this year, warns top Fed official](05fa8ad1-4810-4c4f-b120-999e1275eeae.md) · *ft*
 - [Profit from podcasts? A reviving industry is all ears](ecbbe38b-2730-4f86-8f80-115b1742142c.md) · *lex*
+- [US household long-run inflation expectations continue to rise](70adaf55-52ed-4bd5-b20d-b4867a42fa39.md) · *ft*
 - [What China should do next](84006701-e6c6-4a54-b426-67f88698e88f.md) · *ft-view*
+- [Nintendo plays it safe with Switch 2 — but Mario Kart gets a radical makeover](f79e3d39-7aec-4076-841d-fd895c352852.md) · *technology*
+- [‘Everyone was surprised’: Rachel Reeves looks to nurture GDP green shoots](881dae00-5c80-4637-95dd-ff697ec2db79.md) · *ft*
+- [Germany warns against EU hitting Big Tech in retaliation to Trump tariffs](a0c081a7-b230-429a-8a3c-92bcfd32ff2d.md) · *ft*
+- [Federal Reserve ‘absolutely’ ready to help stabilise market if needed, top official says](0273371d-b90c-43e4-845a-e51982dd4fdf.md) · *markets*
+- [Stockpickers: Geographic exposure puts Hilton Foods on the menu](3fabd96d-79e4-4c53-90da-c55d05e12c4b.md) · *ft*
 - [‘This is not normal’](399b4cd6-e0f7-4ba3-8df0-3ff8a3abb6d7.md) · *alphaville*
+- [The dollar system has always been vulnerable to presidential whim](f661d997-cb79-479d-8c9c-3f12a9581ae1.md) · *markets*
 - [Wall Street stocks end turbulent week with late rally](dab51405-e29e-4f6c-88b6-76f05f3967b2.md) · *equities*
+- [Transcript: Markets or Trump — who’s in charge?](33d1fd3a-3943-478a-90c3-8b881c515d48.md) · *ft*
+- [FCA probes banks on bereavement and power of attorney policies](a08244a1-cb8a-4179-9c25-0721f7b9bbd5.md) · *ft*
+- [FT Crossword: Polymath number 1,330](02c89f04-a598-43e7-b565-64469e6d6c83.md) · *ft*
+- [FT Crossword: Number 18,024](f78c0cc7-da7c-418f-b648-101e7245def7.md) · *ft*

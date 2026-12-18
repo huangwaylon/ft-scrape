@@ -1,11 +1,45 @@
 # 2025-03-30
 
-7 articles · [March 2025](../README.md)
+41 articles · [March 2025](../README.md)
 
+- [Sunday Number 86: News Puzzle](5d272d7b-7e68-431e-99c9-eaeec929fc95.md) · *ft*
+- [Syria swears in new government months after Assad was deposed](c9b02b91-42b2-4236-87da-4bbd26447ce3.md) · *ft*
+- [Roadrunner — Jonathan Richman’s drive-by 1970s classic is still motoring](50a1bc49-881c-4711-8852-f8bf26c00b91.md) · *ft*
+- [Maersk warns shipping carbon trading plan would encourage LNG use](4c9a39c0-c01e-478c-b208-5277960f0768.md) · *markets*
+- [Why Riley’s Fish Shop is catch of the day](fa3ea7fc-5100-47f4-b0a1-e9302e40886c.md) · *ft*
+- [Norway urged to drop ‘crazy’ ban on investment in defence companies](12dd811a-b8d1-4c57-bab9-a863896af3e4.md) · *ft*
+- [Brands spend nominal sums on X ads to keep Elon Musk happy](8d3e4dba-1246-482d-9aaa-d970d2cb0a94.md) · *technology*
+- [Smiths expands US manufacturing of chip testers, after trade restrictions](5795c872-a30b-4b62-a10b-7975126fc224.md) · *technology*
+- [Autocrats behaving badly: Donald Trump emboldens global strongmen](15cc7dc7-c78a-42c8-b166-29755836335a.md) · *ft*
 - [Ukraine ceasefire to increase Russian threat in Baltic region, ministers warn](9b509d8c-3d59-401e-a57c-e689934ce0bf.md) · *ft*
+- [Meet the LinkedIn superusers](9c019fc6-5fbf-4f0b-a06b-14a92a3484bd.md) · *technology*
+- [England’s road building and repair budget cut by 5%](05002b9c-6e42-4ad6-bc2a-fd7724910a51.md) · *ft*
+- [The deep eccentricity of Donald Trump](ea9ada67-7985-4354-b8c9-d7a0c63dec2b.md) · *ft*
+- [Only 0.6% of offshore debt recovered from China’s property developers](6732951f-2b57-4922-bd74-cdb5213b7517.md) · *markets*
+- [The crafted home: faithful and fantastical takes on heritage oak joinery](f8a03a32-46a6-4046-8e10-1f9147eb561d.md) · *ft*
+- [It’s a WhatsApp world at work now](5c160cf1-0a1a-4a9c-b386-4142880de1d5.md) · *technology*
+- [Who wants a Fabergé zoo? Prices start at £10k](4ca24902-e71e-45ee-bd4a-ead4278e36c6.md) · *ft*
+- [How to keep sick people in employment](d324df03-de57-4816-b675-50478649787d.md) · *ft*
+- [Russia’s war economy fuels rustbelt revival](559ca59f-7fdc-4c47-8e87-edb562acdc7b.md) · *ft*
 - [Air travel is ready for the wheelie-suitcase surcharge](5568e4fc-228b-45a8-a656-a2063579ed48.md) · *lex*
+- [Dutch pensions to invest €100bn in risky assets boosting Europe’s defence efforts](9aa53288-d650-44dc-8ba0-88d5641720eb.md) · *markets*
+- [Earthquake deepens crisis in Myanmar as aid effort intensifies](7628f6ef-f596-4b30-8750-4859c2f31a43.md) · *ft*
+- [Sanctions hurt EU more than Vladimir Putin, says senior German politician](4f72c44e-86d9-44e2-bb32-6d000287fba3.md) · *ft*
 - [The use and abuse of investment bank bonuses](a17bab3c-4fe5-4f56-9a00-38f85f7e6a2a.md) · *ft-view*
+- [Banks ask UK Supreme Court to reverse landmark car finance ruling](6b65e10a-5694-44cc-8b1d-68d55a948b94.md) · *ft*
+- [Viktor Orbán to host Benjamin Netanyahu in defiance of ICC arrest order](656eab7f-95ff-43e7-8000-72d30bca2637.md) · *ft*
+- [Will Trump’s tariff ‘liberation day’ rock markets?](01ac8e02-8310-469a-b07c-57e6226cd90d.md) · *markets*
 - [Globalisation will triumph over Donald Trump](1efd0fd7-89a0-4b1e-8b3a-349b10e6e166.md) · *ft*
 - [It’s time for the EU to solve its Orbán problem](136b7b18-f75a-435e-9887-c57ab6c4a766.md) · *ft*
+- [Isar declares rocket launch a success despite crash on first attempt to reach orbit](454deeaf-0037-472f-8675-0cac6f632e34.md) · *ft*
+- [‘I still have nightmares’: the tourists shackled and jailed for weeks at US borders](2197a2dd-9e22-4d9f-b963-9535104002a8.md) · *ft*
+- [Top US law firms balk at backing Perkins’ challenge to Donald Trump sanctions](494a061a-ddc5-43cd-a855-7ced75447cc2.md) · *ft*
+- [Beijing launches $72bn capital injections at biggest banks](d19d9b56-8765-4feb-8460-b0cb0ed5eb89.md) · *ft*
+- [Trump revokes permits for oil companies in Venezuela to pressure Maduro](25b22ba5-7c15-4625-a889-145a50b8d7d2.md) · *markets*
 - [Nations braced for Donald Trump’s ‘liberation day’ levies](0b5a8827-dfd9-4391-89ab-28b96e0a5e96.md) · *ft*
+- [Volvo Cars brings back former boss to provide ‘steady hand’](b5d107ec-8e63-4ef0-929c-b10bcb50a100.md) · *ft*
+- [Trump says he is ‘not joking’ about seeking a third term in office](89ae223d-ec50-437d-a70e-b844716bbb58.md) · *ft*
+- [Axe oil and gas windfall tax before 2030, urges task force](8b3218e1-1801-42b6-9035-c3ba5aded876.md) · *markets*
 - [FirstFT: Markets tumble ahead of ‘liberation day’ tariffs](3e42cde3-c444-449e-8ee2-f664370a4e07.md) · *ft*
+- [UK cladding fund fix would enable 90,000 affordable homes, councils say](66e5478a-8e90-4366-a264-37860ab431e9.md) · *ft*
+- [UK tech scheme includes AI tool to mark homework as ministers weigh selling data](85d8b8cc-878c-4e72-a9a8-8a3b31a5d670.md) · *technology*

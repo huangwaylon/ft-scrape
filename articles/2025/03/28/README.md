@@ -1,30 +1,101 @@
 # 2025-03-28
 
-26 articles · [March 2025](../README.md)
+97 articles · [March 2025](../README.md)
 
+- [FT Crossword: Number 18,011](3962829a-7a56-408a-bdac-44842bd94e84.md) · *ft*
+- [Australia’s Anthony Albanese calls May 3 election in battle for second term](299f2d4b-0bcc-46fd-9a4d-f90b02e44de6.md) · *ft*
+- [Letter: What a good addition to the magazine’s menu](34f5f969-dd9e-42eb-bf38-df289d435537.md) · *ft*
+- [Letter: What is unfair, indefensible and unsustainable](0844706e-683f-45db-8833-33a8f3e5d95d.md) · *ft*
+- [Letter: Justification for car levies is ‘a nonsense’ — on wheels!](1235dd56-288f-422b-af63-5347c77cdddb.md) · *ft*
+- [Donald Trump targets law firm WilmerHale in latest executive order](00b63a04-c78d-4a01-8aae-9550032ac0d8.md) · *ft*
+- [OBR halves UK growth forecast to 1%](58ae71f1-1df8-4f58-ba04-723c3e014eb5.md) · *ft*
+- [India scraps ‘Google tax’ to mollify Donald Trump as tariffs loom](ce91a139-0f85-4a5b-b0db-43599d2a1aa0.md) · *ft*
+- [Mario enters trade wars as Nintendo readies Switch 2 launch](a781c853-3fed-4dfc-b940-4137546180de.md) · *technology*
 - [CoreWeave fails IPO ‘hair test’](b25127c4-fdae-4cf4-be6a-9922b70b6b16.md) · *lex*
+- [Letter: Demise of hotshot genetics start-up entirely predictable](04f9004c-181e-480e-91b2-6e422ae18cc9.md) · *ft*
+- [Letter: Work just isn’t an option for many disabled people](a7899cee-5d9e-4f7f-a151-c1c44d245ab4.md) · *ft*
+- [Letter: Making US shipbuilding great again is futile and costly exercise](2fca826a-83d2-4bf7-b122-e769283615dc.md) · *ft*
+- [Foreign investors wary of Turkey despite $25bn lira intervention](ffb003be-afd1-4070-aa22-eee2588af510.md) · *markets*
 - [China gives IPOs the green light](4ee33e7d-5da6-4953-8963-005da102038f.md) · *markets*
+- [Should I help my daughter pay for her son’s school fees?](77c7cf19-3abc-4dac-9d66-df71509837b9.md) · *ft*
+- [Blackstone buys stake in UK airports group for £235mn](0c6b8f06-288f-4c97-b08e-f42f7ba12ce9.md) · *markets*
 - [‘Worse than a tariff’: Canadians boycott American booze](adaa8ffe-349d-45d9-b976-fa8439828532.md) · *ft*
 - [Why I want US shares to leap like Nureyev once more](796233e3-7811-48ea-ba40-79ff4707c400.md) · *equities*
+- [Hotori, London: Jay Rayner’s new favourite yakitori restaurant](f8303154-b83c-49cf-9aa5-ef0e4eb8cc99.md) · *ft*
+- [The Convoy — a survivor relives Rwanda’s genocide](82f2a2fd-1eb1-4299-a908-696ed2360bf6.md) · *ft*
+- [Elon Musk is wrong about GDP](8d53ff25-ad2f-402b-b51a-585bbbf2b89e.md) · *ft*
 - [Can the NHS do away with ‘winter pressures’?](669ea16c-687c-4313-b161-b46fa242826b.md) · *ft*
+- [Why hasn’t AI taken your job yet?](471b5eba-2a71-4650-a019-e8d4065b78a0.md) · *technology*
+- [Gulf petrostate Kuwait tries to kick-start diversification from oil](5474653f-d48b-4199-a695-f39df1a8f368.md) · *markets*
+- [Reform UK figures plan Maga-style think-tank to build policy and attract US donors](ecb81e0e-11f6-469b-86ef-8e29996b9019.md) · *ft*
 - [Has Warren Buffett’s ‘big’ mistake finally turned the corner?](6dbdec34-b2f8-4e9c-8b31-ac008211d4cd.md) · *ft*
 - [Singapore’s UOBAM set to enter Taiwan active ETF market](be549d56-5cdc-4a5f-a990-374e35c265b0.md) · *markets*
+- [EU set to limit Apple and Meta fines to avoid ire of Donald Trump](c3933e2f-787e-453b-82eb-a981ddd48a31.md) · *technology*
+- [Transcript: China gives IPOs the green light](524c7e90-383d-4fd6-91d0-b98f426403ea.md) · *ft*
+- [Gucci’s silk square gets an arty glow-up](1e8012d7-bbe2-4940-92b3-4c0b522c6547.md) · *ft*
+- [How Europe can make it easier for start-ups to scale](21db8861-f56a-4846-8bf8-4d42f322f378.md) · *technology*
+- [Heathrow boss warns airlines risk having to pay £1bn for better power system](7b15905f-157d-4acf-99c3-fd18466f3285.md) · *ft*
 - [The Trump plan for oil](c5a61c75-3ec4-45d6-aa83-e22604dedb61.md) · *gillian-tett*
+- [Active ETFs: a lifeline for Europe’s struggling asset managers?](6d694ab9-fd4a-48c3-9ae2-51396ec9d017.md) · *markets*
+- [JD Vance aims to be America’s antagonist](fc14658f-faaf-44f0-bd2a-216732316913.md) · *ft*
 - [China’s Xi Jinping tells top global CEOs to use their influence to defend trade](63c1ca09-9505-4086-9bbe-1b3642838605.md) · *ft*
 - [FTAV’s further reading](50e2f182-4f4e-4b6e-8e94-3bc430522f59.md) · *alphaville*
+- [Tariff caution unlikely to keep Bank of Japan on hold for long](3adf78a3-82c4-4dd1-af05-c92be1e6fcd9.md) · *ft*
 - [Valuing CoreWeave](4b91918f-a8e0-4b02-a732-f98cd9689997.md) · *unhedged*
+- [Transcript: What does CoreWeave’s IPO say about the market?](7139e03b-6a29-41c0-938a-7eb41e4e168b.md) · *ft*
+- [British retail sales outstrip forecasts to rise 1% in February](d60399c9-0290-49e0-8389-1c294afe3d0b.md) · *ft*
+- [WHSmith name to vanish from UK high streets as it rebrands to TG Jones in £76mn deal](b3d022ba-8704-4cee-a1c8-8a168155ac29.md) · *ft*
+- [Powerful earthquake strikes central Myanmar](d2c4b833-366f-4eed-9100-b06ec39f6f4a.md) · *ft*
 - [MobLand TV review — Tom Hardy is fixer to Pierce Brosnan’s crime boss in gangs-and-geezers thriller](f5111105-f019-4b64-bbbc-d909f7bb9e3b.md) · *ft*
+- [Nikola’s Trevor Milton pardoned by Donald Trump](bc59392e-ac59-47cf-9685-dbb79da55c6b.md) · *ft*
+- [BoJ summary of opinions shows broad support for further rate rises](82488736-15b5-4e78-a01f-4d04e2e236eb.md) · *ft*
 - [Public markets risk becoming a dumping ground for bad companies](11d04b02-081e-4df8-a7ff-22dc240c1ab4.md) · *alphaville*
 - [Welcome to Patti Smith’s antique book club](5f9e1573-8031-41ca-b858-6c20d3b019ca.md) · *ft*
 - [What does TGJones mean?](ca32d9f4-6aed-4840-bac5-85dfa97cba66.md) · *alphaville*
+- [Who will the force be with in May?](d54f31e6-bb56-4902-9dcb-24aa94fb1ae6.md) · *ft*
 - [Senior aide of Keir Starmer to stand down](cdcb73c3-0b22-4442-9efb-6cfbcc62dcc8.md) · *ft*
+- [Emmanuel Macron’s top adviser to take senior role at Société Générale](be5bd355-8fc8-4b73-8ca6-2541ac8c5c87.md) · *ft*
+- [Clues on News and one to chew on a cashew](5729545f-e6f6-4703-96fc-17f43f1010c9.md) · *ft*
+- [How sherry got chic again](a7e2accb-1daa-49fa-a74c-cd0d3ecf38ef.md) · *ft*
+- [Ask Green: Where do you go when you’re lonely?](33f011ec-83e0-49bb-a0d3-a2ea3e76cc26.md) · *ft*
+- [Israel scraps system protecting aid workers in Gaza, agencies say](da74e7a4-3d24-426a-b053-1bdb48a6f7a3.md) · *ft*
+- [Taiwan accuses Chinese chipmakers of illegally poaching engineers](18c51b12-cb53-4ce8-a36e-a6caf274b618.md) · *technology*
+- [Binary Puzzle Number 51](3ad5dc85-8160-411e-9b01-109c4b6902e6.md) · *ft*
+- [The inbetweeners: what to plant to span waning winter and surging spring](e1c59b3c-9b96-4933-ba63-1d06af201cb4.md) · *ft*
 - [Mini Crossword Number 51](8e0f58a7-3860-4d27-b097-9b72a25e16ad.md) · *ft*
+- [ESG investors’ dilemma over bombs and bullets](f0bddcc0-2a99-4153-8510-613efc243d9d.md) · *markets*
+- [FT Weekend Magazine Crossword Number 735](ac38a3b4-8df1-4eb4-8804-62b67c1a7822.md) · *ft*
 - [‘It’s not the parents’ fault’: digital rights campaigner Beeban Kidron](aa55f073-c05c-458b-9a1f-d27bc64f7f5d.md) · *technology*
+- [Thames Water’s finance chief to stand down](fe1b455d-5e47-406f-ac08-778f28c9b506.md) · *ft*
+- [EU regulator declines approval for Eli Lilly’s new Alzheimer’s drug](cd789ebb-a638-470e-95b2-c7b0feadbc43.md) · *ft*
+- [Do AI companies really care about safety?](36b522d4-7ea2-42bc-8573-84f68c3a4323.md) · *technology*
 - [Doom, gloom and not much headroom: Spring Statement](1d64ff6a-1812-45ea-9983-46365866c226.md) · *ft*
+- [Former mayor of Liverpool in court over corruption investigation](beb66106-8a71-4b81-97aa-2cc46435bb7c.md) · *ft*
+- [Rachel Reeves’ Isa reforms must be designed with Gen Z in mind](c23a68f5-e1b0-4a3d-8dc3-ac61a9c58ce2.md) · *markets*
+- [US stocks tumble as consumer gloom raises stagflation fears](d237ebc2-adf0-46a4-8c89-7597e59ba4ee.md) · *ft*
+- [Judges block Trump’s executive orders against two US law firms](55847bc4-8060-426e-8a16-b17962bbd0f6.md) · *ft*
+- [Israel strikes Beirut for first time since November ceasefire](c322ce25-c99d-4fd9-af37-aa2513b23adf.md) · *ft*
 - [Sympathy for the sovereign credit analyst](20683486-d437-4f27-bba0-a87b52cbe139.md) · *alphaville*
+- [Bernard Arnault’s son Frédéric switches roles amid family reshuffle at LVMH](3ae97d1b-59c7-4838-92ac-fd84039fb90c.md) · *ft*
+- [Top art galleries fined for money-laundering failures](97cfdeb8-929a-4b53-9281-9f01798b3b17.md) · *ft*
 - [It’s finally time for joined-up European markets](527eed80-4052-4da7-8d03-7af5444f5033.md) · *lex*
+- [Aid’s grim counter-revolution will prove self-defeating](25190d08-d156-48f5-b0bd-d7a4be17c11e.md) · *ft*
+- [Galaxy Digital pays $200mn to settle luna crypto-trading probe](d433db80-b24f-490b-9b35-995827af3823.md) · *markets*
 - [FTAV’s Friday charts quiz](0df369f4-6a3a-4fe0-90f2-89a0fb378e96.md) · *alphaville*
 - [Breast-pump maker Elvie bought by US rival that sued ‘femtech’ pioneer](159ea9d5-b54f-410b-bde4-a73451fa97d9.md) · *technology*
 - [The UK high street is no match for WHSmith’s wanderlust](9b705e32-bb3b-43a8-bf8c-385e6681cf3c.md) · *lex*
 - [CoreWeave treads water in market debut after downsized IPO](b1e962a8-ec26-41f8-a491-ad127349c1b4.md) · *equities*
+- [UK carmakers back Keir Starmer’s no-tariff approach to Donald Trump](8da598c1-29c5-49d4-be75-99f9a0e44cf4.md) · *ft*
+- [US throws lifeline to Serbia over oil sanctions](e80b481a-14ea-4588-b482-cae5e5916395.md) · *ft*
+- [Science and tech groups lead campaign to revive Oxford rail link](1d645404-3d7e-4714-bc9c-f2220efcc9ef.md) · *ft*
+- [Directors’ Deals: Phoenix executive reduces stake](ddaf6d80-347e-4ef9-8bc2-24b299c4c301.md) · *ft*
+- [Stockpickers: DIY chains in need of repairs as they pin their hopes on tradespeople](61d21889-a0fd-48c3-9f57-62ead8cbc352.md) · *ft*
 - [The perils of capitulating to Donald Trump](e39a9ab2-7abf-43b6-b47f-c682ab083813.md) · *ft-view*
+- [Donald Trump says US must gain control of Greenland](d6954f86-9e82-4505-b1c3-151aa8c6057f.md) · *ft*
+- [Zelenskyy says Europeans agree to deepen intelligence ties with Kyiv](e361be6d-f7d0-431a-b935-ae7d598686ac.md) · *ft*
+- [British Steel’s Chinese owner pushed for £1bn state support for Scunthorpe plant](e4212f12-b53e-46f8-b41e-ee01d454a2f7.md) · *markets*
+- [Donald Trump and Mark Carney hold talks over US-Canada trade war tensions](b5b2ec75-c40e-497f-8db3-ba793f22505a.md) · *ft*
+- [Transcript: Doom, gloom and not much headroom — Spring Statement](017af330-78e2-4928-bff2-1d37dac27fa5.md) · *ft*
+- [Reeves’ drive for security leaves Labour beset by uncertainty](48b5e3cb-a7a7-4576-be2a-1ceeb5d2a904.md) · *ft*
+- [US tells European companies to comply with Donald Trump’s anti-diversity order](02ed56af-7595-4cb3-a138-f1b703ffde84.md) · *ft*
+- [Charlie Javice convicted of defrauding JPMorgan in sale of fintech start-up](50e36742-8d9b-4ef5-97d8-65ad349b7dec.md) · *markets*

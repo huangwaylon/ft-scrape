@@ -1,12 +1,12 @@
 # November 2024
 
-4067 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
+4069 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
 | [2024-11-30](30/) | 48 |
 | [2024-11-29](29/) | 145 |
-| [2024-11-28](28/) | 116 |
+| [2024-11-28](28/) | 117 |
 | [2024-11-27](27/) | 145 |
 | [2024-11-26](26/) | 159 |
 | [2024-11-25](25/) | 207 |
@@ -16,7 +16,7 @@
 | [2024-11-21](21/) | 151 |
 | [2024-11-20](20/) | 179 |
 | [2024-11-19](19/) | 174 |
-| [2024-11-18](18/) | 182 |
+| [2024-11-18](18/) | 183 |
 | [2024-11-17](17/) | 48 |
 | [2024-11-16](16/) | 52 |
 | [2024-11-15](15/) | 143 |
@@ -35,6 +35,6 @@
 | [2024-11-02](02/) | 50 |
 | [2024-11-01](01/) | 115 |
 
-**By section** (an article can be in several): (none) 3320 · markets 318 · technology 162 · alphaville 82 · lex 71 · equities 65 · martin-wolf 31 · ft-view 25 · unhedged 15 · gillian-tett 8
+**By section** (an article can be in several): (none) 3322 · markets 318 · technology 162 · alphaville 82 · lex 71 · equities 65 · martin-wolf 31 · ft-view 25 · unhedged 15 · gillian-tett 8
 
-**By source**: sweep 3824 · listing 243
+**By source**: sweep 3826 · listing 243

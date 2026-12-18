@@ -1,6 +1,6 @@
 # 2024-12-26
 
-49 articles · [December 2024](../README.md)
+50 articles · [December 2024](../README.md)
 
 - [FT Crossword: Number 17,931](860eb54d-52ae-4292-98ca-6acedd3c803b.md) · *ft*
 - [Number of Londoners moving out of UK capital falls to lowest since 2013](ab7ca00f-d8f0-4143-a802-78630090097b.md) · *ft*
@@ -40,6 +40,7 @@
 - [Russia accused of shooting down Azerbaijan passenger plane](d8acfb6d-6987-4243-8c31-4a81a9a46a41.md) · *ft*
 - [A long nightmare of repression awaits Ukraine’s occupied lands](ddd518b0-6e96-4551-8ca3-8c8af4adf6e3.md) · *ft*
 - [British music’s star still shines amid the economic gloom](5000bfc6-7e11-4cf0-8019-2bf8a93596ea.md) · *ft*
+- [Turkey cuts interest rates for first time in 22 months with jumbo reduction](a7fd45d4-d142-4161-a614-1b850c7f009b.md) · *ft*
 - [FirstFT quiz: the year in news](bdcd911c-a17e-41be-bfde-e94699530985.md) · *ft*
 - [Syrian police killed in violent clashes with Assad loyalists](77159ae3-5bd9-4c2a-bb30-ec777bef2aa9.md) · *ft*
 - [India’s former prime minister Manmohan Singh dies](66ad6592-3764-443e-9298-e3fa30218e2d.md) · *ft*

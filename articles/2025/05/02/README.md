@@ -1,21 +1,132 @@
 # 2025-05-02
 
-17 articles · [May 2025](../README.md)
+128 articles · [May 2025](../README.md)
 
+- [Letter: Fear and faith in high office can be a big deal](1205ab64-baf1-48e0-bdac-f054fab1c288.md) · *ft*
+- [Letter: Clouded thinking on business class passengers](f7b2eae3-faf6-4a6c-9be1-2b7553934717.md) · *ft*
+- [Letter: Age of tariffs prompts rethink on foreign aid](6ec85de7-be87-48ab-a7bc-5807308a226e.md) · *ft*
+- [Letter: How not to oil the cogs](5f805175-b412-48c1-b9e0-f58c99808bdd.md) · *gillian-tett*
+- [Letter: Proper use of AI can speed up access to justice](213c4141-2ccb-40e1-8772-ed5f767d894f.md) · *ft*
+- [Letter: Harvard’s sanctimony is to blame, not Trump](cea899fd-944e-4cad-a7c9-194eaecfd548.md) · *ft*
+- [Letter: British managers must stop kicking the can down the road](f70e94ae-d04d-494b-99c8-6ce54636f929.md) · *ft*
+- [US and Ukraine sign minerals deal](59bc5eee-53c7-4b5d-97db-df7dff6bf2f7.md) · *ft*
+- [Judge allows Elon Musk’s lawsuit against OpenAI to move forward](a57fc9e7-d4b8-4a14-aa5d-331fd7935f89.md) · *technology*
+- [Nigel Farage’s Reform UK hammers Tories and Labour in local election rout](9b498cb3-b6ea-457c-9c48-3fa1ca0af030.md) · *ft*
+- [Australia’s voters go to the polls](ee760d1c-e21d-4523-8283-549bbac3925e.md) · *ft*
+- [Frieze New York 2025](56ed2307-cd67-4559-9c65-7e1ab94577bb.md) · *ft*
+- [Tony Blair sought to advise Brazilian climate summit despite net zero criticisms](dc29b490-2c72-4af1-884d-c9c7f4d9136b.md) · *ft*
 - [Get ready for a corporate rush for cash](564ab812-4950-4997-86aa-1f6b66d9114e.md) · *gillian-tett*
 - [The rise of deepfake scams — and how not to fall for one](fcbdc88f-bbfd-4338-915a-9ef7970b2123.md) · *martin-wolf*
+- [Remembering history in Trump’s America](dd707af0-c01c-494e-85c2-83fab1761b27.md) · *ft*
+- [Danielle Brathwaite-Shirley: ‘America is the only place where my art has been censored’](74e57f25-c2ff-4e98-b756-2d8257dddd7d.md) · *ft*
+- [Why the dandy is central to the history of Black male style](43c035a4-2741-4abb-a121-6914d98aa49e.md) · *ft*
+- [How a remote Highland road went viral](b48070d9-fc63-49d3-89bb-a1cfbb117b11.md) · *ft*
 - [Investing is a long-term game, but hours can matter too](f576193e-09e4-405a-8b24-86a7272d2c4b.md) · *equities*
+- [Inside the pope’s pocketbook](f8a7393c-c65e-40e3-b8ff-50b9631625c9.md) · *ft*
+- [How the UK tax code got in such a mess](f08b64b9-bf90-401d-b657-95c2d079d476.md) · *ft*
+- [Allegro Pastel — Leif Randt’s brilliant distillation of millennial precarity](d9972509-4e20-42b2-9c36-093fb998b912.md) · *ft*
 - [Why the dollar doom is overdone](6274a96c-f11d-49a0-aac8-25371376e67d.md) · *equities*
+- [Microsoft wins Big Tech’s first earnings battle since Donald Trump’s tariffs](6ed1f0ed-935a-4bd2-9c54-e340651b0b28.md) · *technology*
+- [Transcript: Australia’s voters go to the polls](9071adeb-f553-4977-a739-00eb1ea8f276.md) · *ft*
 - [FTAV’s further reading](65c291a1-8ce2-4e51-b240-31a3536ef33f.md) · *alphaville*
+- [Transcript: GDP goes negative](6a5fb114-1d9e-4633-8bb6-2372c1574a17.md) · *ft*
+- [Standard Chartered’s profits rise 10% as wealth management business booms](309c84d4-57d6-4aa1-8dab-eb84824ea5f0.md) · *ft*
 - [Saylor’s bitcoin juggernaut engineers another $21bn](d5baa057-a93c-4f8a-a9b3-624611b9bd13.md) · *alphaville*
 - [Taco trade theory and the US market’s surprise comeback](e81ae481-fbb6-47e7-bd6b-c7d76ca5ab69.md) · *unhedged*
+- [Increasing reliance on complex technology leaves banks vulnerable](c148d46f-8c6f-487e-b8d7-8e7b9eddc324.md) · *technology*
+- [Trump’s market mayhem threatens to upend world order](1604ccb5-f762-4d20-87b9-91f0b82f87a5.md) · *markets*
+- [Trump will stress test the financial system to the max](8d4973fa-9947-4dd5-9302-a67db24a5b93.md) · *markets*
+- [Is ‘hidden leverage’ an accident waiting to happen?](d218b00a-d37e-4dc2-a4b5-ba0eedcdbf33.md) · *markets*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](0255d840-7359-4c9a-be9b-73dfcc0f7ea4.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](040fffa7-de5e-4f79-9b02-278cc847cbf0.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](0995ffa4-8325-4682-b014-f072d6e99c13.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](0c93fbb5-21ee-4518-983d-869801714658.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](130f19e1-5d29-4597-a856-3ca196746d92.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](2d6c5213-8a1d-46d2-9758-5f0a6c7252ff.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](2e412e38-0c4c-4311-b07d-ad74c11c1af3.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](30f06591-9b66-41e1-8dc2-f5685ed04b50.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](32157568-eb66-4e8a-9a81-e09da31bdfca.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](3bbf6404-71aa-4f8a-8d99-aee29ebfde3b.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](3f12f5a6-17af-4e0a-b8f6-3299827267eb.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](4947eb24-934a-4148-b89d-cebb9fdcf215.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](4cf03eaf-0c91-4908-aa3f-4a906fcd4db1.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](4f45a9b2-5962-4125-8583-3cf48798876b.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](530aae09-aed8-4baf-87d2-a2feb6ef9464.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](5d194695-f0b0-4b88-bcb7-ee1dd3333fe1.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](64faed39-0557-4c91-b8ed-9414a3c9feae.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](69e4166a-1d92-46bd-974f-40750d22a872.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](70b0250a-220c-405d-809b-1fc9c6ff091f.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](787abed8-4451-4464-b3cc-b151987e0a06.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](8282e831-e11e-43e2-8e71-ca5d409ca7c1.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](846c2f5d-aac1-4619-a563-731e3ec83b94.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](87b7ff7b-7e1f-4561-b040-d72cc9629982.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](8df8d960-8f04-423f-868f-452bf8989f19.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](8e86f3d6-0117-483e-85d7-bdb71847d0fe.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](986b8234-169a-4ee8-a469-0e0d9826a6c7.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](a6c8d4c4-00b6-4c3f-9025-25ce886633b7.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](aab2f742-aa39-4695-a7f0-97fc3dbc0b62.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](b4e439df-52a5-4fa5-83f6-0cd303769269.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](bff0bba3-c70d-4d99-8f77-57700efbe84e.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](c395d89e-bae2-4a4f-bd79-f75c32ec2f36.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](cdcbc49f-de27-4a23-853a-1dab51dbbeb8.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](d0448477-8d11-4c44-922d-d340524b77ae.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](d5147f11-b033-41e9-aae6-759f5c7b225f.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](da10ab14-d2c6-4f3f-8129-363d7137ca04.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](e6b00f1d-8827-43e0-8440-549b31725716.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](f94521d1-15e9-424d-b584-5f8f122fc6a8.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](fea72fd9-ddcd-43f6-b2b4-903c737ba805.md) · *ft*
 - [Shell says it would rather buy back its own shares than bid for BP](84ebe432-ad5d-49d2-b44a-9395487616fb.md) · *equities*
+- [Nigel Farage shakes British politics with election gains](59d13a6a-af51-4abf-8116-2e8f163a92a8.md) · *ft*
+- [Anthony Albanese urges Australians to vote for continuity in poll overshadowed by Trump](29e2448b-372b-40ea-b036-e6be7579f99a.md) · *ft*
 - [Global markets rally as Beijing considers US trade talks](a20582c0-a355-4ea6-9ff7-b398aa2f852e.md) · *equities*
+- [Andrea Fraser: ‘I’m always trying to figure out how to fit in’](d4d61963-6251-4479-99a2-7448c709c0d5.md) · *ft*
+- [Trump strips public media outlets of federal funds, escalating attacks on press](732e319f-774f-4a6d-9748-a738d3f10906.md) · *ft*
+- [19 buys to care for your clothes](61f61a98-539a-40e2-984b-64a4edd08f7a.md) · *ft*
+- [Eurozone inflation stays above expectations at 2.2%](614a7882-edfb-4dd8-b6e3-fe238e390da4.md) · *ft*
+- [Ask Shrimsley: Would I be better off speaking to a chatbot?](8194231c-ae37-4be1-99d0-35e333b59b53.md) · *technology*
+- [The Warrior: Rafael Nadal and His Kingdom of Clay — the making of a tennis great](4e7fcb82-ade8-4ad6-b2a2-3a39ce303eee.md) · *ft*
+- [German intelligence agency labels AfD as rightwing extremist](c7382107-cc4e-4d6a-8982-a69f8ea1dace.md) · *ft*
+- [Rebound in services inflation will not alter ECB’s dovish stance](5cdea107-5725-4c73-b3c4-e2c83ff8e1b9.md) · *ft*
+- [Word Circle Number 56](58fff411-df44-4e69-aea7-1b0547c9b9c4.md) · *ft*
+- [‘Ukrainians are resilient — we believe in our culture’: the Kyiv gallery that became a bomb shelter](43f07e9f-2d1f-4080-be19-172546044d72.md) · *ft*
+- [Royal Opera’s new Die Walküre deftly untangles Wagner’s epic — review](a5770587-20e6-4335-9a0e-eccea7663cba.md) · *ft*
+- [Binary Puzzle Number 56](48603a44-4c55-40ab-afe2-8425b5f24767.md) · *ft*
+- [Chevron and Exxon profits drop as Trump trade war hits oil](06e61c34-fd12-4aa3-a583-6ab9243ff18b.md) · *markets*
 - [Hedge funds > private equity](9777f1b2-fc62-4f62-aad0-f0e3022a22f3.md) · *alphaville*
+- [Temu abandons Chinese imports to US as tariffs force overhaul](d36b6be9-dc75-4d55-b9e3-1ec151252dd4.md) · *ft*
+- [Far-left leader Jean-Luc Mélenchon: ‘I am perfectly adapted to France’](c933ac81-262e-4f5b-ae29-60327e08b793.md) · *ft*
+- [UK partially broke rules by closing waters to EU sand eel fishing, says tribunal](9ce702ad-05ea-4edf-9228-be63915d9487.md) · *ft*
+- [Soaring gold price tempts customers to cash in coins and old jewellery](2edb0254-89c6-4fae-b4b6-6d065fa92041.md) · *markets*
+- [FT Weekend Magazine Crossword Number 740](61c568b8-c43a-44bd-9db0-a19cbe15947e.md) · *ft*
+- [‘Grand Theft Auto VI’ launch delayed until 2026 in blow to games industry](06852410-cf31-4f11-b76b-4a33c8e338d6.md) · *technology*
 - [FTAV’s Friday charts quiz](46be5fe6-3191-4242-b1d8-659f3d33b3a0.md) · *alphaville*
 - [US stocks wipe out steep losses that followed Trump’s ‘liberation day’](5ab8bce3-e3d9-48b8-a3a3-d8a563447ca8.md) · *equities*
+- [Consumer groups welcome crackdown on vets’ charges](6bba2c2b-b887-497e-a773-f224f5550d83.md) · *ft*
+- [Donald Trump says he will revoke Harvard’s tax-exempt status](444bcba0-a3b7-4a98-8986-7ad1b0ed8dfe.md) · *ft*
+- [Robust US payrolls ease Fed stagnation concerns for now](d9965cf1-35d7-4616-b21f-4bfaaefaa236.md) · *ft*
 - [McDonald’s troubles suggest US consumers are in a pickle](7876d083-f672-4d0e-874d-9a721b8d8ddb.md) · *lex*
+- [New rules result in near absence of ‘sustainable’ passive funds](04dbd5cd-1f00-4e7c-b2d2-92e02f926cc5.md) · *markets*
+- [KPMG resigns as auditor to scandal-hit P&O Ferries](c8b55b78-93f6-4114-a48e-12a7ba7d40f6.md) · *ft*
+- [How can we choose the best pathway through retirement?](7cff150d-3391-4a7e-9b18-7c23794f519a.md) · *ft*
 - [The bright line between public and private markets is fading fast](afd350c7-7ee0-41d9-83b5-f962490d303f.md) · *lex*
+- [Reader callout: have you had enough of the UK?](2612c12e-e05f-4f30-92c0-cba89e45cefd.md) · *ft*
+- [UK retailers under attack: why hackers hit household names](5444d2e4-e258-45d2-8ca9-7927e502e3b9.md) · *technology*
+- [Stockpickers: How cash reserves provide valuable insights into a company’s strengths](745d83ae-d368-4edd-97bf-a4ef8c60779a.md) · *ft*
+- [Pining for colour in the garden? It’s time to go a-Maying](fff3f9b9-f32d-464a-9b12-b9349bf1046a.md) · *ft*
 - [Uh-oh, the Taiwanese dollar is having a mad one](88e0c39f-3411-483a-afc2-233f18e555d4.md) · *alphaville*
+- [Anger in Uganda after leader’s son claims he abducted rival’s bodyguard](d241a29d-def8-4840-9b84-ddd7c40e332b.md) · *ft*
 - [How much exposure to US stocks is too much?](66f99788-2226-4d76-9dd0-f8f4d667276e.md) · *equities*
+- [Directors’ Deals: New RWS chief buys in after profit warning](7d624221-63a2-4666-92f4-8d501ce515f0.md) · *technology*
 - [An unwelcome surge of rightwing populism in Britain](dd6dff7d-c2c4-49ec-a11e-eb9e2130ccbb.md) · *ft-view*
+- [Donald Trump calls for $163bn in cuts to ‘woke’ and ‘wasteful’ federal spending](f4a8d03d-911c-4dca-8d6c-be42541ba8e2.md) · *ft*
+- [French football league settles rights dispute with DAZN](9b8f5f4d-3b94-4533-b639-e233c6a01aa3.md) · *ft*
+- [‘Apocalyptic’: Tory wipeout as Nigel Farage storms English councils](20598c6b-3884-4f31-a874-e5a3a827cc4d.md) · *ft*
+- [Nigel Farage claims transformation of British politics as Reform makes major gains](db93435f-2d41-4abc-b84d-5d7fa9bb9b45.md) · *ft*
+- [Europe’s first grid crisis may not be its last](3b807eff-fdaf-49f6-9611-00c4ff992a43.md) · *ft*
+- [US to demand Google break up its online advertising business](c0a32e81-e80a-45b9-a58a-411cd0da591e.md) · *technology*
+- [Dubai attracts Swiss family offices tired of tax and regulation](749e44fd-ff0d-45ff-9e08-427fb59639ca.md) · *ft*
+- [UK military prevented from flying drones over soldiers’ heads](d4580725-fa69-44f3-87e9-fe33741ad35c.md) · *technology*
+- [US lawmakers urge SEC to delist Alibaba and Chinese companies](8d87d093-3fad-4ee0-af16-2f1e835ef286.md) · *markets* (technology)
+- [Transcript: Local elections special — end of the two-party duopoly?](02a06002-d769-478f-8ac9-6c2fb0dd4640.md) · *ft*
+- [FT Crossword: Number 18,044](8c184aa5-890b-48a4-956c-0858437b5024.md) · *ft*
+- [FT Crossword: Polymath number 1,333](459875f4-58a4-4b49-ad95-d8a5053e0784.md) · *ft*

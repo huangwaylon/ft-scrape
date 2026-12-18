@@ -1,14 +1,66 @@
 # 2025-04-10
 
-10 articles · [April 2025](../README.md)
+62 articles · [April 2025](../README.md)
 
+- [Letter: Will EU put restrictions on holders of US Treasuries?](2d1bb0a4-f5a9-4772-b654-cbba1ae7bc7c.md) · *ft*
+- [How to celebrate the world as it falls apart](66bd61dd-edc8-4f6c-9367-665ccb46c7e6.md) · *ft*
+- [Letter: Fair and logical way to fight restaurant ‘no shows’](bbc38316-8b3e-4aab-bc3d-e3cff343ab0d.md) · *ft*
+- [Letter: WHO and traditional Chinese medicine](2eecd47c-afdf-4725-a5fc-e9326e4782fa.md) · *ft*
+- [Business fears caused by uncertainty in wake of Trump tariffs](d64b50a2-dd62-4914-b548-2d45c1b3eeef.md) · *ft*
 - [China musters ‘national team’ to fight on front line in trade war](35a27906-703c-44f1-962d-aa2bf3b1c973.md) · *equities*
+- [Trump’s tariff reversal](85dc45c3-e211-4023-b5f4-a9677cbad04e.md) · *ft*
+- [The end of globalisation as we know it](f88ed810-01fe-4ed4-8a67-80e7d6dd9422.md) · *ft*
+- [Sky to bring hit US series ‘Saturday Night Live’ to the UK](354cbcd5-87df-42fd-852b-26847e22a75e.md) · *ft*
+- [US shale sector in peril as oil price plunge rattles drillers](cd7c043a-1983-4106-b4f9-13d66f951faf.md) · *markets*
+- [Lloyd’s of London is Britain’s strangest success](dbe6f282-1924-449b-b4b3-f8bcdf0c3431.md) · *ft*
+- [All aboard for Dropcity, a new design hub in Milan’s old railway arches](72589dd9-cea4-4020-a7b4-17d6be3926e3.md) · *ft*
+- [‘All kinds of scavengers’: Russia speeds up asset grab](51f31a69-cbdb-4efe-96c2-409fcbe0b24a.md) · *ft*
+- [What does Trump’s tariff pause mean for global trade?](60fb095e-0961-4117-ae28-8bf6fe16240a.md) · *ft*
+- [UN trade chief asks US to rethink tariffs on poorest nations](a8437461-6f79-48c2-8547-39bdeb935e6d.md) · *ft*
 - [Private equity is more stuck than ever — and secondaries will benefit](35b0c461-cf6d-49f0-a541-b798415c0c5b.md) · *lex*
+- [The rule change that could blow open US law](8efd4534-2569-4c96-a1a4-3982007da62d.md) · *ft*
+- [Austria takes step to block family reunification for migrants](46a2ba89-41c6-40ab-b1e0-54b7572f85be.md) · *ft*
+- [Do these trousers make me look fascist?](4d3b5ed6-6919-47b4-a816-eaf64b453812.md) · *ft*
+- [Studio Electrophonique by Jamie Taylor — an insanely detailed pop history](4402ef91-f7eb-4f7e-890a-a3272d457914.md) · *ft*
+- [Catch ’em all! How Pokémon cards came to fetch millions](60e82746-be71-4957-990d-87202153958f.md) · *ft*
+- [Musk’s Doge fired self-drive car safety experts at agency that regulates Tesla](ede5b41d-4b97-494f-b8ce-4f13b11f9ad1.md) · *technology*
+- [US bike prices will rise ‘up to 50%’ as China trade war escalates](abf6a4a7-17e9-4983-b301-b3f4ae7d21c4.md) · *ft*
+- [‘Coalition of the willing’ meets at Nato — without the US](2b24a8f1-1c94-4332-8636-e18949c3c41c.md) · *ft*
 - [Markets 1, Trump 0](c521be94-81b4-4807-94ba-9f0fa422eb6d.md) · *unhedged*
+- [Tesco warns of dip in profit as price competition heats up](184bc332-def6-43b9-845c-2920c4286b90.md) · *ft*
+- [Black Mirror season 7 review — tech-sceptic satire gets nostalgic in uneven new outing](4ae51f2f-37cd-43d0-aa59-2be2bccbc042.md) · *ft*
+- [Tech suppliers in turmoil and Foxconn brings EV ambitions to Japan](34e1efa8-bcd3-47f6-9004-1d2906bc658c.md) · *technology*
+- [Treasury reappoints Nikhil Rathi as head of UK financial watchdog](c9b95502-8756-40e7-bbbc-b4822e8b50a2.md) · *markets*
+- [What do young Britons really think?](b8af8ff0-0016-4487-8892-2424d474935c.md) · *ft*
+- [Fashion looks east, with spring’s most evocative styles](8c831a86-097e-4410-96a3-f4c204fa3dd8.md) · *ft*
+- [A new who’s who of the global elites](ff0af5e7-60eb-4cc9-aebd-da6fbc94f8c8.md) · *ft*
+- [UK statistics agency plans to replace faulty jobs data in 2026](8e012fb0-811b-43fb-916e-8b620247e3ff.md) · *ft*
+- [The Return film review — Juliette Binoche and Ralph Fiennes crackle with emotion in grand Odyssey tale](d3d0bc32-515e-4045-acfb-d86edc43fc37.md) · *ft*
+- [Ministers to provide auditors to English councils in push to clear backlog](3b56256a-e8a8-41ae-80e9-bde3768beba7.md) · *ft*
+- [Bank of England drops sale of long-dated bonds amid market turmoil](2eb7b05b-a2e2-410f-b2e6-451e2d25e808.md) · *markets*
+- [Barclays joins other lenders to cut mortgage rate below 4%](10ab2d4a-87ed-43fc-b4d7-a4aae3dd6de4.md) · *ft*
+- [US and Russia exchange two more prisoners](46b9e1e6-6a18-4a68-afba-c29537343653.md) · *ft*
+- [If Trump is trying to suppress China, he’s going about it all wrong](258326fb-39c1-4ae5-a79c-270cdbef4a23.md) · *technology*
 - [A Treasury market meltdown postmortem](af032e00-982c-4507-8ae7-5acbedbc1b30.md) · *alphaville*
+- [Walmart falls back on familiar playbook to combat Trump’s tariffs](8815b91b-980a-4005-851d-9c7f7f5983a1.md) · *ft*
+- [Chinese renminbi hits 18-year low as it becomes trade war flashpoint](eeae389b-c27c-4fa8-8c39-bed60161fcd7.md) · *markets*
 - [Airline stocks get a nasty dose of wind shear](c7d13af2-2bd0-4404-ad63-2ac7331bdae2.md) · *lex*
+- [Michael Gove to receive peerage in Rishi Sunak’s resignation honours](b541b63d-fdc0-4042-ba2e-e5ee89dac9c0.md) · *ft*
+- [The Lives of the Caesars — Tom Holland translates Suetonius’s gossip-filled biographies](d9dcbfa6-ed7f-4baa-b6cc-b05396eb2a95.md) · *ft*
+- [FT quiz: the week in news](0dd56001-b947-490f-a0ee-a91139b7fa00.md) · *ft*
 - [China’s markets become a key gauge of tariff damage](5bd0e402-d77e-4e89-9e95-e2a295463d22.md) · *equities*
+- [Holy Cow film review — French cheesemaking drama is the good stuff](1c2239cf-ae43-4259-aadf-fbb2c399386f.md) · *ft*
 - [Investors in Trump’s America can no longer see around corners](818f6c94-2b24-429e-8971-82bc0114f994.md) · *equities*
+- [Israel and Turkey begin talks to avoid conflict in Syria](5fe34023-a81f-4f1a-baf5-4059b69121c9.md) · *ft*
+- [Silicon Valley stands to lose from a trade war](1d764f8c-87d1-4dc6-bac2-20e676256ca7.md) · *technology*
 - [Donald Trump bends to the power of the markets](0ceca1e0-8cf1-4c2d-8199-f32c87c38c88.md) · *ft-view*
+- [Kylian Mbappé sues Paris Saint-Germain over €55mn in ‘unpaid wages’](3b5a502c-eace-4802-8db6-b6356b370793.md) · *ft*
+- [Birmingham’s bin worker strike highlights gap between rich and poor](d337197c-9551-427c-9b58-476a59816053.md) · *ft*
+- [US ambassador to Ukraine to leave her post](aecd2792-6306-458e-a266-a9028428118e.md) · *ft*
+- [The real cost of a trade war](27b6d8ca-c9dc-47cf-91b9-9b00fccbe015.md) · *ft*
+- [EU could tax Big Tech if Trump trade talks fail, says von der Leyen](fba18bd9-46f9-4736-89f3-976afe3abf7a.md) · *ft*
 - [Dollar and Treasuries sell off as Donald Trump’s China tariffs spook investors](4dff2bf4-fa89-4dc9-bfb5-3eb99be03435.md) · *equities*
+- [FirstFT: Sell-off resumes as China retaliates to Trump’s latest tariff rise](fc1ffbb2-c3b0-448e-a6ed-241271eb797e.md) · *gillian-tett*
 - [US risky debt funds hit by historic outflows as Donald Trump’s tariffs shake markets](b7c14ea6-9df6-47ce-9068-ad15542a813f.md) · *equities*
+- [FT Crossword: Number 18,023](2c8e06e5-6576-48f5-a7f7-5f86f336f97c.md) · *ft*
+- [Clarification: Wimbledon Centre Court debentures](75377648-4237-4dd6-9c34-b09e96eb8648.md) · *ft*

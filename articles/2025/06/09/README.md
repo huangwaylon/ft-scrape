@@ -1,15 +1,43 @@
 # 2025-06-09
 
-11 articles · [June 2025](../README.md)
+39 articles · [June 2025](../README.md)
 
+- [Hong Kong rate slump is a warning light for global markets](6393d83d-67cb-4c79-9fbb-9d30d587ee9f.md) · *markets*
+- [Letter: Section 899 was designed to boost tax sovereignty](f7c013a2-d75a-4a14-81bb-c88b148c8827.md) · *ft*
+- [Letter: Biology and AI converge to create a revolution](6e575444-15ef-4b03-8980-0a5f715ed145.md) · *ft*
+- [Letter: Canada should stay out of Golden Dome arms race](56aca5a4-a54c-4882-9501-106861430530.md) · *ft*
+- [Letter: It’s time forever chemicals were consigned to history](5ae75e0b-3fa5-4651-805f-cec0ad6f33fe.md) · *ft*
+- [Disrupted or displaced? How AI is shaking up jobs](5009fd1e-85db-433f-aa2b-55d9b88b6481.md) · *technology*
+- [Who gets to be Italian?](24dd63cc-544f-4011-ba8a-e08b04c7b9c6.md) · *markets*
+- [Coming soon: The rise and fall of Trump’s tech bros](f2d0c35f-dae1-474b-85e2-2e038899a42e.md) · *technology*
+- [Brazil plans panda bond as Lula looks to bolster ties with China](a550c4d6-a5fe-47c3-b09b-ca827b021332.md) · *markets*
 - [British pension policy is finally stepping in the right direction](34d454ea-f4b8-4e49-8532-b9e666e5d396.md) · *martin-wolf*
+- [David Attenborough Ocean film captivates young viewers](5c8e8700-4460-4f63-bc52-434d84225ee8.md) · *ft*
+- [Syria to reconnect to global economy after 14 years as pariah state](75a1148f-81d0-4736-b156-888f6cf0db2f.md) · *markets*
 - [Norway’s oil fund calls for urgent reform of European capital markets](4ad33d63-c518-4d1b-9c67-7bf4e45b45cf.md) · *equities*
+- [Why are the UK’s industrial electricity prices so high?](f3bcd4a4-0a5f-4fc1-ad8a-cf2530e6001a.md) · *ft*
+- [How Russia’s grinding advance complicates Ukraine peace push](1f6f1b42-f3ed-46f9-8bc8-a5072c2e72e6.md) · *ft*
 - [Oh no they’ve posted about quantitative tightening again](6eb96f64-9b3f-40b1-9105-5ef082700356.md) · *alphaville*
 - [FTAV’s further reading](98aa2694-22ac-438b-919a-466da20d7a8e.md) · *alphaville*
 - [Tesla after Trump](15f54ac7-1ac3-4b0c-9067-2335b5950fec.md) · *unhedged*
+- [Israeli navy intercepts Gaza aid boat and detains Greta Thunberg](16a400e0-7ff1-476e-a7d2-e69fd29f7a05.md) · *ft*
+- [Starbucks to cut prices in China](8b2ea9e2-3299-49c6-8b09-6deeaf878f58.md) · *ft*
+- [From finance minister to fugitive: the targets of Ghana’s anti-corruption drive](01a7b7f4-b697-407f-bd64-6694f23a4168.md) · *ft*
+- [How Kelly Ortberg is piloting Boeing from crisis to cash](dbb134f6-3f7a-468f-a8fc-3c36fe429ff1.md) · *ft*
 - [Japanese hotel group plans to buy $5bn of bitcoin](9114a31b-4d64-498a-b4fb-fbd23422dbdb.md) · *equities*
+- [Nvidia chief says UK lacks digital infrastructure as Keir Starmer pledges £1bn for AI](cc04adfb-81b2-477f-b85c-ce042e8f83a8.md) · *technology*
 - [And the FTAV chart quiz winner is . . .](f4f0641e-71f5-48d0-95aa-9b1da2416dc0.md) · *alphaville*
+- [Advent swoops for London-listed Spectris in £4.4bn deal](44a2aa92-521f-4684-a0f7-6ca1ecb97b66.md) · *markets* (technology)
 - [Spies, spinners, solicitors: Builder.ai’s ‘perfectly normal’ creditor list in full](16ee837a-1d89-448b-8a33-9741025334d6.md) · *alphaville*
+- [Italy’s citizenship referendum fails after voters heed Giorgia Meloni call for boycott](434eadd2-21bc-4ca2-9b04-a246fc229d6b.md) · *ft*
+- [Trump is provoking LA to fire up his base](b68cdc78-1243-4906-bfec-3fd1e87735cc.md) · *ft*
+- [Mark Carney says Canada to hit Nato spending target this year](c0a1906a-7a54-4c63-a0b0-5781b9a4e945.md) · *ft*
 - [WPP is an accidental advert for AI industry disruption](6328bdb9-a88d-4805-ae8d-e55fb3d16621.md) · *lex*
+- [Activist hedge fund builds stake in Ozempic-maker Novo Nordisk](d8ae2ef0-6165-4cb9-8eab-d28efa95b00f.md) · *ft*
 - [Warner Bros break-up leaves shareholders in the cheap seats](67a6ad4b-1e4d-4b1f-aac6-936d13a1a1a9.md) · *lex*
+- [Spain’s attorney-general targeted by judge in media leak probe](d51c1ca6-8e35-4eda-8949-af38c2f8b5ff.md) · *ft*
 - [Trump’s show of force in Los Angeles](4166c03f-ade1-4345-a695-6f5ad3261587.md) · *ft-view*
+- [Britain could have its own committee to save the world if it wanted](d7d40359-9ddd-4533-9530-044522b4a26d.md) · *ft*
+- [Main distributor to Amazon’s Whole Foods hit by cyber attack](5b11eb25-b50f-4de7-af89-a14ea3625982.md) · *technology*
+- [OpenAI expects subscription revenue to nearly double to $10bn](1ffc5fe7-6872-42a0-8b98-dc685f9c33c6.md) · *technology*
+- [Robert Kennedy fires members of panel overseeing US vaccine policy](ac991d13-a3c5-4cc3-b66f-1a848b52ac0d.md) · *equities*

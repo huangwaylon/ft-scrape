@@ -1,6 +1,6 @@
 # 2024-11-18
 
-182 articles · [November 2024](../README.md)
+183 articles · [November 2024](../README.md)
 
 - [Letter: Debate creates a paradigm shift in medical ethics](0ca16b78-c096-4dbe-b208-04bd7afabc8d.md) · *ft*
 - [Letter: The limits non-execs face with a charismatic founder](78d37dbf-715a-4d66-8676-20e30cadcac8.md) · *ft*
@@ -147,6 +147,7 @@
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](357f70c2-7b66-4ab3-bce4-5b1723a06f21.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](371eb626-de44-411f-96bd-ff558a9801eb.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](3f5eb040-25f1-4df5-a9de-e5641c0f5c4e.md) · *ft*
+- [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](414de591-14b2-49d6-9f4f-cf68a706e3f3.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](42a9a6a4-1011-432e-8b3d-529c793b064f.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](4318294b-e643-4071-b5cd-1667cde76d2d.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](46ecc9cd-6792-4c00-bbf1-2708fc7cf4b3.md) · *ft*

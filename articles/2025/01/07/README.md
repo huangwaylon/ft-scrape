@@ -1,7 +1,8 @@
 # 2025-01-07
 
-125 articles · [January 2025](../README.md)
+131 articles · [January 2025](../README.md)
 
+- [Letter: Israel’s war with Hamas fuels a cycle of retribution and revenge](fa5fe07c-d3bf-4f39-8af1-17c097844c7b.md) · *ft*
 - [FT Crossword: Number 17,942](464775b2-eab8-4e1a-b928-13ca4c6e1dfd.md) · *ft*
 - [‘Sandwich carers’ suffer long mental health toll, study finds](cd6221b8-d658-45ea-ab6d-2a4ab28ffd4c.md) · *ft*
 - [UK retail sales growth ‘minimal’ in final quarter of 2024, data shows](506d9be8-19e9-4c85-8436-cb3bc4891abc.md) · *ft*
@@ -49,6 +50,7 @@
 - [UK house prices dipped in December, says Halifax](c793ab5f-627e-4eae-8147-609403fa636f.md) · *ft*
 - [UK long-term borrowing costs hit highest level since 1998](6b9daf91-1968-4d14-8de0-7857229ef688.md) · *markets*
 - [UK minister accuses Musk of endangering her life](0949466b-85a6-4f33-8e5d-5ef3a6c59b9a.md) · *ft*
+- [Protecting culture should be a UN goal — and a human one](9b43dab6-9403-4541-b499-6151ce7e805b.md) · *ft*
 - [The best ski resort dining rooms](c323ea54-6bbb-477d-871b-f8fab2219dd7.md) · *ft*
 - [Trump’s second term: what will it mean for America and the world?](4d9396e4-cb4b-4937-baa3-97fce6f5cb94.md) · *ft*
 - [The US stock market has never been more concentrated. Does it matter?](1211fb52-2c80-4d82-ac70-c0761242ff9e.md) · *alphaville*
@@ -59,6 +61,7 @@
 - [The Sound of Utopia — how Stalin waged war on musicians](d1a260ac-1dbc-4e4f-b475-6b23604c6167.md) · *ft*
 - [Five questions looming over the energy sector in 2025](da2823b9-6106-4c2d-bcd8-319a5d607acf.md) · *markets*
 - [Jean-Marie Le Pen dies at 96](ccdec7f3-d5d4-4164-bd37-fa88fc8b5033.md) · *ft*
+- [Jean-Marie Le Pen, French far-right politician, 1928-2025](da4f0d7d-3bcd-4bde-af16-56b592cc1d82.md) · *ft*
 - [Musk’s war on America’s allies](ff7b1061-633a-46d2-9927-06845d51b7fb.md) · *ft*
 - [Divergence: the balance sheets edition](939ea03e-c78a-428e-8e26-91cc757060b7.md) · *ft*
 - [Giorgia Meloni in hot water over government talks with Elon Musk’s SpaceX](7f2f676a-e0d6-4dc4-a391-1f563c1d588d.md) · *ft*
@@ -85,6 +88,7 @@
 - [Grooming gangs scandal: what has the UK government done so far?](3c276d59-f6c6-4476-941e-003de72c501d.md) · *ft*
 - [Fujitsu’s UK goodwill wiped out in wake of Post Office scandal](73678067-0c1e-476e-824c-1d6d6e420af9.md) · *technology*
 - [US imposes sanctions on Viktor Orbán’s chief of staff for alleged corruption](d43181bb-ca62-4510-927c-72430b0b0acd.md) · *ft*
+- [Herpes virus and head injuries linked to Alzheimer’s, mini-brain study finds](4d2b7a67-0541-4fc2-8105-11ba69a0cb96.md) · *technology*
 - [AI start-up Anthropic closes in on $60bn valuation](6f786914-734f-4b4e-b757-ab56d0db65b2.md) · *technology*
 - [The year ahead: tariffs, taxes and Trump](42b72bbb-cb0a-47dc-ac59-bcc04a219371.md) · *ft*
 - [Transcript: The year ahead — tariffs, taxes and Trump](715f64e2-ebec-473e-9fe1-739489c26001.md) · *ft*
@@ -96,6 +100,7 @@
 - [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](37abe95d-d733-4778-bfc7-b31294555d42.md) · *ft*
 - [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](3b310591-4248-4f13-9227-8207fc1d923c.md) · *ft*
 - [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](46cdb55a-d248-4d3d-90cf-8f18bd19ee8b.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](4d6ea3b1-f9b5-4c4a-99b8-c247290fe906.md) · *ft*
 - [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](57b93ab2-01d1-4bd1-93ce-f26255bd7b97.md) · *ft*
 - [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](62f727c7-0850-4bb3-83bd-c08d74221f1d.md) · *ft*
 - [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](6e3208ac-4db0-42f5-a7c1-a8d23d9234c7.md) · *ft*
@@ -113,6 +118,7 @@
 - [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](ad184564-73c8-4309-ab03-ecbc56f92db8.md) · *ft*
 - [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](afc37aa8-85b0-469f-b545-e4ceb51ea563.md) · *ft*
 - [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](b7589e82-17ba-476f-9157-1a29c727845d.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](bbddc894-4b2c-480e-9b24-c587b459b00a.md) · *ft*
 - [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](c3eedced-bfec-4314-90bc-a24a7c008000.md) · *ft*
 - [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](cbc3e42e-8554-4140-b29f-dbb5e980006a.md) · *ft*
 - [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](d001ccce-01f2-45a0-8444-b8883e03df22.md) · *ft*

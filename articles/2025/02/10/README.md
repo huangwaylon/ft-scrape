@@ -1,12 +1,13 @@
 # 2025-02-10
 
-89 articles · [February 2025](../README.md)
+101 articles · [February 2025](../README.md)
 
 - [FT Crossword: Number 17,971](a7c99046-2977-4f26-9502-896217f088f8.md) · *ft*
 - [Ministers claim success in crackdown on illegal working in Britain](67c40f6c-aa1e-4710-b29d-a945c0cc5653.md) · *ft*
 - [UK recruiters highlight toughest conditions in jobs market since Covid](a1b92253-5abc-424f-a53a-eb0f5a070e42.md) · *ft*
 - [Poor customer service hitting trust in UK tax authority](93d55bfd-263f-4f73-ae9c-c68258cca2f4.md) · *ft*
 - [Letter: Smart regulation should follow what has worked](f488adfc-679b-4c51-ab4e-3ad5bd72197e.md) · *ft*
+- [Letter: The law is unfairly rigged against North Sea groups](30ba9f0c-ff6d-4eec-9fc3-b485c89cc8f7.md) · *ft*
 - [Letter: Don’t be fooled by EU’s simplification revolution](83a1d846-ee2e-4208-b079-c01f0aeaed95.md) · *ft*
 - [Letter: Big Oil footing climate bill is no longer a pipe dream](6c124e4b-8b56-49a8-9e76-71a2399ed7b9.md) · *ft*
 - [Letter: Questions for Reeves on her third runway plans](d9d4682d-a0ae-4b7f-87d1-a50a54be0530.md) · *ft*
@@ -23,6 +24,7 @@
 - [Cook Islands’ ‘strategic’ deal with China angers New Zealand](c74fb66e-b9e7-4063-91d3-d4795a6d6187.md) · *ft*
 - [The carnivore strikes back](3b6d91e6-e409-4ed7-b4ae-a523986b119a.md) · *ft*
 - [Tokyo Metro chief signals more fare increases after 28-year freeze](868409aa-c85f-4c35-a949-2a4abd1df25b.md) · *ft*
+- [Luxembourg launches fund domicile fightback against Ireland](09650a3a-c3ef-4676-941f-4a896c66724b.md) · *markets*
 - [Why speculators are still running wild when money is no longer free](ec452f8e-f2ad-4c98-a150-9eff84b0c692.md) · *equities*
 - [Fake furs that are plastic-free](c338663a-5bf3-44d8-aa9c-eccf64d95fe0.md) · *ft*
 - [Russia’s fears over ex-Soviet nations laid bare in leaked paper](2bb87769-805a-4270-bab2-2382e0b84cec.md) · *ft*
@@ -30,10 +32,13 @@
 - [Chinese chip champion’s ‘snowballing’ growth threatens Korean dominance](b6f89d2b-5fe2-4a8f-a7cc-c75989e27544.md) · *technology*
 - [Photographer Arlene Gottfried: moments that reveal the life of a city](f9ce74d0-c15a-4aec-b537-d0d6060942ee.md) · *ft*
 - [UK lacks coherent rural policy, says environment committee chair](a753d6c4-939e-4995-950c-07eb7a80f88f.md) · *ft*
+- [How Hizbollah is using cash and WhatsApp groups to shore up power](6f67322f-bd89-4e50-873c-b8ed576cbd4d.md) · *ft*
 - [EU watchdog warns of resistance to Brussels’ bid to slash red tape](e9af68f2-2981-47a2-808d-49edf46e2db0.md) · *markets*
+- [Transcript: US dealmaking slides in 2025](7d585b70-d577-4c7a-90c5-b8c7597e73a9.md) · *ft*
 - [BCG expands London office in bet on in-person working](6a591aa7-f1c7-4ed0-8e8a-62df9360fbcc.md) · *ft*
 - [Kering investors brace for more bad news after Gucci creative chief’s exit](6e10aa60-467f-4044-8073-b787d615a179.md) · *ft*
 - [The courts stand between Musk and a Treasury takeover](f89aa067-0988-4b12-a66a-a1b192e0b207.md) · *technology*
+- [The economic costs of trade policy uncertainty](920e4a48-5d32-41d4-8f07-c35e3df1049a.md) · *ft*
 - [The Copernic Affair podcast review — in search of the truth behind a Paris bombing](a94343fd-a06c-4459-9fcd-5b1fd359a1b0.md) · *ft*
 - [Can the nuclear industry find a better way to build?](5e563e3f-575d-4a90-bd46-4d0a3083f707.md) · *ft*
 - [Russell Vought: the man on a ‘divine mission’ to traumatise US bureaucrats](2a41b1bd-dd63-4c48-933f-b3000e30e17a.md) · *ft*
@@ -56,11 +61,14 @@
 - [European gas prices hit two-year high as cold weather boosts demand](0d474498-4d9b-4c1b-8502-71248c720c04.md) · *markets*
 - [Diary of a garden rescue: Patrick Grant builds the Rolls-Royce of bird boxes](ae56feec-cde1-4936-82cb-b592298407ba.md) · *ft*
 - [A case study in the rollercoaster trajectory of clean tech](4c7fc708-73f0-476d-827d-d6276a0ca6ff.md) · *markets*
+- [McDonald’s reports sales growth in fourth quarter as Gaza boycott eases](dca80488-751a-45c6-9370-3c8e6ac438cd.md) · *ft*
 - [And the FTAV watch-chart quiz winner is . . .](21db2c56-6b4b-4c3c-94a4-36896609de32.md) · *alphaville*
 - [Iran’s president calls for unity against Donald Trump](9880e80b-e18b-4f5a-a85a-5f7960ccface.md) · *ft*
 - [What happened when Donald Trump imposed steel tariffs in 2018](c41c54d0-f2b1-4450-9b94-b6a3db8e6cc9.md) · *markets*
+- [Trump, Putin, Xi and the new age of empire](8d1afb00-57ee-4b59-abe3-df0ff18084fb.md) · *ft*
 - [Marsalek confidant describes friendship with ‘socially awkward’ Wirecard executive](6bb550d0-5345-4399-aecc-3e4965059da4.md) · *ft*
 - [Is this the best dance piece on the planet?](bf577eaa-7de9-41ad-9111-90cfc5e8dd61.md) · *ft*
+- [EU ponders how to respond to a fresh Trump onslaught](6e02a3dc-1248-4705-a25e-70405f4e859b.md) · *ft*
 - [UK banks to detail IT failures after Barclays outage](17a7ee17-3e72-46e1-8930-6f11fdc3558f.md) · *ft*
 - [Romanian President Klaus Iohannis resigns ahead of election rerun](37049b6d-06d5-40a5-b7e7-734d0664cf47.md) · *ft*
 - [Deutsche Bank fined €10mn by Spanish regulator over forex mis-selling](ec6833b1-ae87-47ff-9ffe-e5cc3dbc293f.md) · *markets*
@@ -75,6 +83,7 @@
 - [Iceland bid to join EU should not be driven by Donald Trump fears, says PM](a39b613b-4dbc-4a96-997a-89ca160a183b.md) · *ft*
 - [US metals prices soar to big premiums ahead of Donald Trump’s tariffs](9d48a9d1-d699-4dbb-9978-77b81157db20.md) · *markets*
 - [Fox in deal to buy podcast producer Red Seat](4b985553-cca9-450f-8902-5a42c168d404.md) · *ft*
+- [Donald Trump warns ‘all’ Israeli hostages must be released by Saturday](1cac9115-f43c-44a2-9840-a89e4529b00f.md) · *ft*
 - [The growing problem of child homelessness in the US](c95893f4-1d7c-473a-a5fe-17b49acd56f1.md) · *ft*
 - [Risk the era of 1.5C of global warming is here sooner than expected, studies find](240a0043-343f-46bb-85ad-d24b44d54db4.md) · *ft*
 - [The assault on USAID is a wake-up call for the rest of the world](ed29f87a-91c2-49a0-a69b-942821bd178b.md) · *ft*
@@ -88,6 +97,9 @@
 - [Asil Nadir, Polly Peck founder and fraudster, 1941-2025](62dc0756-30a6-4c7e-8a2b-caa96e435680.md) · *ft*
 - [Christie’s plan for AI art auction sparks backlash from artists](e8c7b729-f87a-408c-a2be-76f8da489ba2.md) · *technology*
 - [Kemi Badenoch has until May 2026 to revive Tory fortunes, say her frontbenchers](617888cf-878c-41fa-889f-e19704ffb5b2.md) · *ft*
+- [Elon Musk-led consortium offers $100bn to take control of OpenAI](3a673ed2-26d5-47af-9028-8af7d742c2e7.md) · *technology*
 - [FirstFT: Trump orders pause on enforcing ban against bribing foreign officials](8b403f22-76a0-4e5a-a02a-91930a791ec2.md) · *ft*
 - [Correction: Canada-US trade](5f6114f4-c87c-4e5d-acb6-b15027a130d5.md) · *ft*
 - [Correction: January temperature](a2afe8b0-7f75-4e6b-a67a-0a15e4d09659.md) · *ft*
+- [Donald Trump to hit US steel and aluminium imports with 25% tariffs](12b16867-4e0e-4534-8a00-922665e680aa.md) · *markets*
+- [Donald Trump to halt enforcement of law banning bribery of foreign officials](f880bfc3-6069-427b-9873-51255d4e0b8c.md) · *markets*
