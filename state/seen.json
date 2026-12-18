@@ -2451,5 +2451,109 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "76befb67-a397-42d6-925e-700a8690a5d0": {
+    "firstSeen": "2026-12-18T06:14:56.581Z",
+    "feed": "home",
+    "title": "The fragmenting world order",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "77c7bd5a-745a-4287-9e54-62a29fc6422f": {
+    "firstSeen": "2026-12-18T06:14:56.581Z",
+    "feed": "home",
+    "title": "Why the world should hope for a ‘Goldilocks’ AI scare",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "ad7dc5fd-38ea-4d88-b4f8-d14a4e3a38ac": {
+    "firstSeen": "2026-12-18T06:14:56.581Z",
+    "feed": "home",
+    "title": "Young people’s mental health is improving — why?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "a27f4008-2ba1-46a5-b9ba-357cf8f35d94": {
+    "firstSeen": "2026-12-18T06:14:56.581Z",
+    "feed": "home",
+    "title": "France set to adopt budget after Lecornu proposes more generous pensions",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "477b6ef2-2cef-41b4-97bf-412c18f935e6": {
+    "firstSeen": "2026-12-18T06:14:56.581Z",
+    "feed": "world",
+    "title": "Italy’s stance on climate reforms may risk EU budget talks, Sweden warns",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "6445b1d2-e407-4046-a041-971e9bfd5d6a": {
+    "firstSeen": "2026-12-18T06:14:56.581Z",
+    "feed": "world",
+    "title": "Andy Burnham joins the ‘shoot-for-the-stars’ club",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "dff0ff5b-b3d4-4e4a-8aaa-b961c20a4b65": {
+    "firstSeen": "2026-12-18T06:14:56.581Z",
+    "feed": "world",
+    "title": "German states weigh ban on far-right AfD",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "f69aa407-4797-4e67-9143-47ade47a6c57": {
+    "firstSeen": "2026-12-18T06:14:56.581Z",
+    "feed": "world",
+    "title": "The Iranian port city on the front line of the war",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "89faeeab-5355-493b-875b-7a87ef727f7a": {
+    "firstSeen": "2026-12-18T06:14:56.581Z",
+    "feed": "world",
+    "title": "London’s best new restaurants of 2026",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "65975ddb-d1e3-4793-b190-9b1b9c5dfd93": {
+    "firstSeen": "2026-12-18T06:14:56.581Z",
+    "feed": "world",
+    "title": "The twin trials dragging down a political dynasty",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "2427d882-a192-47e1-87e0-8da450b3a1a4": {
+    "firstSeen": "2026-12-18T06:14:56.581Z",
+    "feed": "technology",
+    "title": "AI: The CEO View",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "dcb290fc-52ab-4d78-a2e1-208afb701672": {
+    "firstSeen": "2026-12-18T06:14:56.581Z",
+    "feed": "technology",
+    "title": "Do dead robots bounce?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d536595b-6c91-42fd-9195-4c5347b15bc5": {
+    "firstSeen": "2026-12-18T06:14:56.581Z",
+    "feed": "opinion",
+    "title": "Chrysanthemums have a bright new future",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

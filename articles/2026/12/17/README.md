@@ -1,6 +1,6 @@
 # 2026-12-17
 
-76 articles · [December 2026](../README.md)
+77 articles · [December 2026](../README.md)
 
 - [Blair fumed after being told bombing Taliban would not be legal, papers show](afd50009-4667-4838-a794-ed05ac4176c0.md) · *world*
 - [Anthropic data centre partner pays steep borrowing cost on $5bn debt sale](6fbf3c08-04f2-4a45-9553-7e4ffdb92c02.md) · *home*
@@ -75,6 +75,7 @@
 - [Peers lash out at Burnham’s plans to abolish House of Lords](d79b867f-7b10-4684-8163-ba284c293fc7.md) · *world*
 - [Two top Perella Weinberg rainmakers set to depart for rival Evercore](df2d51c3-8037-406d-bfb7-0e2219fe1088.md) · *home*
 - [Cash App owner Block pays nearly $1bn to settle US money laundering probe](74f7270a-95e7-4d3d-ab95-21d0ec741f4c.md) · *home*
+- [Do dead robots bounce?](dcb290fc-52ab-4d78-a2e1-208afb701672.md) · *technology*
 - [New York passes bill targeting Amazon delivery model](83cd8f09-9775-43af-9fce-d1703a22faf0.md) · *home*
 - [FirstFT: Nasdaq soars as AI optimism returns](e1ec8814-a5fd-4137-a4f8-8ed94122995c.md) · *world*
 - [Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly](32172922-e667-4fcc-ba46-e50267fcc7f7.md) · *companies*
