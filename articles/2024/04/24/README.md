@@ -1,6 +1,6 @@
 # 2024-04-24
 
-168 articles · [April 2024](../README.md)
+176 articles · [April 2024](../README.md)
 
 - [Transcript: When loyal workers are bad for business](632d2549-5500-4189-b9f4-7f313126d766.md) · *ft*
 - [Correction: Silverstripe](f6a4db42-6480-4b30-b0f1-515ac47aeaa7.md) · *ft*
@@ -25,6 +25,7 @@
 - [Diamond market shows serious cracks from man-made stones](b976ef65-f984-4b1f-a890-fc415a75226b.md) · *lex*
 - [Pressure grows to reform cohabiting couples’ rights](2e962a3c-ff1f-41db-88a2-76a7dfcdb2ff.md) · *ft*
 - [The young South Africans rethinking Nelson Mandela’s legacy](2bfe3bf9-8666-43f9-9f5c-ed3d8bc64560.md) · *ft*
+- [Beware the pragmatism of the nonchalant ‘hot earthers’](f8a3030b-ff86-4903-820f-c7ff32df5826.md) · *ft*
 - [Your Absence Is Darkness — a rich mosaic of Icelandic storytelling](ed39e35b-c0c7-4944-ac3c-daaef1eb9933.md) · *ft*
 - [Russian troop arrival spells end for US military presence in Niger](c2970e46-76ea-47f2-a25d-ae1d246ef157.md) · *ft*
 - [Walton Ford, Morgan Library — review: roars and whispers from the finest living painter of animals](af823260-d003-402a-b195-c1cf9c43f2ec.md) · *ft*
@@ -95,6 +96,8 @@
 - [Spanish PM considers quitting as wife faces corruption investigation](0844ee97-9e73-4e8f-850a-9b24dea9c9f7.md) · *ft*
 - [Sunak pledge to boost defence spending raises prospect of cuts elsewhere](9c157204-f4ab-4103-8476-be0e83de3efe.md) · *ft*
 - [Chinese woman charged in UK with criminal possession of crypto](67824c3f-8031-4f04-bfd4-92282f9e99e2.md) · *markets*
+- [Anti-doping body faces calls for review over Chinese swimmers](046d21e2-0f2f-4fc8-bf40-62e4a1284650.md) · *ft*
+- [US secretly shipped long-range missiles to Ukraine](fa50b132-ac92-4fc9-9bae-8127a92eb09c.md) · *technology*
 - [Biden campaign will continue to use TikTok despite divest-or-ban law](fdf5ddac-36a2-4bc1-bc46-051aabbc38a0.md) · *technology*
 - [Concord tops Blackstone in bidding war for Hipgnosis](adf5654b-4bff-4d9e-a12c-0f0173191e94.md) · *markets*
 - [Columbia University’s ‘Gaza encampment’ becomes centre of US stand-off](40323594-873a-409f-8ad9-f4dabb0f5196.md) · *ft*
@@ -103,12 +106,16 @@
 - [Labour pledges to fully renationalise rail network](779799d4-72f0-4527-bbb3-a50aee1af064.md) · *ft*
 - [McKinsey faces US criminal investigation over opioid industry work](d88492df-238d-4ff1-b8a4-1b4c9b117c6c.md) · *ft*
 - [FirstFT: BHP proposes all-stock takeover of Anglo American](a6ca6455-cac0-4dd6-aa89-eed5d4986194.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](06a69e9b-d405-43d3-94ed-92f9d8f58669.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](1010cf95-0191-4e77-8cfc-a913f943f4a6.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](113d5d75-b945-48f8-b081-230417825a48.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](1147c8ee-a76e-4bea-abab-0b4866b8250a.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](12f366bc-b3d7-4df0-9ed8-31fe8bf921e4.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](15957176-2922-4e34-b324-32df9c067464.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](17930b64-039a-40a3-aa43-1c529d7227cb.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](1d08acc7-8153-4b23-bc19-71f862426dd7.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](2ea4811f-7a23-4dbe-8fac-eff29347815c.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](35918790-fde9-4e1c-8882-0358f65d58a9.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](35f42914-1fea-40c6-a045-e54629f1daf3.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](3922320e-d917-4c5e-9a10-44d195ce297e.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](3a892148-fee0-4dc5-9462-1af1af335c89.md) · *ft*
@@ -157,6 +164,7 @@
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](e121e3ef-f692-4796-bca5-7c2f2065623d.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](e34ef6a8-bcd8-48bc-9308-2cf3aa55d21d.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](ed1c926e-6c2c-4f5b-a0fb-6a2a57b516e8.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](ed2e99a3-53f8-4dd4-8866-ccde7f6e14dc.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](ee58e123-2977-4fba-ab49-fef887f119eb.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](f142c03c-61a6-43b1-a399-18b57fabe37e.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](f81a1527-3ec6-472b-93f4-17ade0a59d73.md) · *ft*

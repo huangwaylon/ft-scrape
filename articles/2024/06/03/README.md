@@ -1,10 +1,18 @@
 # 2024-06-03
 
-80 articles · [June 2024](../README.md)
+123 articles · [June 2024](../README.md)
 
 - [Correction: West Street Loan Part­ners V](f7d39949-c57b-4378-9aa0-8be2433611ef.md) · *ft*
+- [Letter: Positive impact investment — it’s not all about ESG](05bb3454-4f9d-4253-8e46-9ced6f09afe3.md) · *ft*
+- [Politics class: This will be the UK’s first post-TV election](2b6be8a2-b187-4a4b-a563-0290dc927648.md) · *ft*
+- [Letter: International lawfare is a stick the west can wield](6527cf65-1ef3-4fbf-812f-27b22619516a.md) · *ft*
 - [Letter: Teachers need financial education, not just children](06c60c37-a0de-4c72-acce-c1e979aab0c3.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](0092a9b3-096e-4f87-b5d7-d775033a62f2.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](02518814-ff99-4b31-9f6e-f3b5497b53d5.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](0d60b938-e28c-45a4-91b4-9931a8de3b50.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](0f5b86dc-712c-4e55-92d9-af3ad2086d11.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](10d60aa2-2ae6-4625-a5f5-f453ef75c94f.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](115862b6-1210-4293-836a-a7e78d928295.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](196cea01-6f17-49b3-a6c3-2a97a77a1692.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](236aa32c-381b-4e38-be51-b2c8485a7c44.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](24ddde70-bc60-441d-933c-dbf9e08bd480.md) · *ft*
@@ -13,27 +21,35 @@
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](36b487c9-7ee9-468c-8d8c-0d6482d3dbca.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](37a677fa-d319-43af-83fa-747cfab5fe63.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](3a71a323-d2b5-48bb-abe1-32efeb84772f.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](3d6cc45c-5c46-4d63-9491-be64595b8645.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](41defa45-3760-4a70-b361-f47945adf7f6.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](42cf5edd-0a7b-46e9-8328-946e331b7f07.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](46bd5db8-f51e-4520-b89c-5e013e4435ca.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](5c87d28c-3176-47a6-a960-080eed803748.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](5f1fc636-169a-431f-adda-a44cd4729637.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](65c3620a-62e3-4a26-b078-534fe0e4ffba.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](6ffd13af-9732-4789-8b3c-ca6e52000160.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](6fff0792-b0f2-43d2-b146-68782100d995.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](8135e5cd-a9b6-472a-9be6-8d0baadc0470.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](87012877-3059-4554-9078-1ea8645e6921.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](8f889037-b7f9-434e-857b-b191550cc78b.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](a2ee3c04-c0ed-4aa8-8206-9df62c2d2a76.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](d8b82cdf-8005-40b2-9b4e-2a0853d5db76.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](e65b8237-bd21-4d84-aec9-dd60d0da882a.md) · *ft*
 - [Investors revive enthusiasm for European tech start-ups](ad922bba-78c1-4310-847a-49f344a5ee7f.md) · *technology*
 - [Letter: Creditor protection rights: Adam Smith’s version](96b4ed3c-dfc8-43b9-a98c-0c8eff0c3c64.md) · *ft*
+- [Letter: Why Ukrainian technology should be first brick in ‘drone wall’](312527ac-c4fb-4361-8521-6d765a7347c0.md) · *ft*
+- [Electoral Dysfunction podcast review — female politicos get a voice as UK election nears](3e5b093a-235b-480f-9315-3dfb94738743.md) · *ft*
 - [More than 29,000 Covid fines issued in England and Wales](2d17bf50-40b4-416e-bf5e-f5be59608c4a.md) · *ft*
 - [Call for entries: Europe’s Leading Start-Up Hubs 2025](1ca4f7c6-746f-4758-baa8-26442e3a473b.md) · *ft*
+- [Fresh calls for action on IHT breaks after 68 estates shelter £1.8bn in assets](637c1151-04c5-49d6-9d76-ed1f8cdf9435.md) · *markets* (equities)
 - [Tech and generational changes increase urgency of upskilling](c8d27903-119b-4456-9694-8781fd6fe46f.md) · *technology*
 - [Argentina’s Milei turns to an ‘anti-Milei’ to save his project](f6d55896-c923-4cf2-8d8f-10f36e6144ae.md) · *ft*
 - [Transcript: Are we getting inflation right?](f1ecfb6f-cab5-444a-90f2-f99b67073f3f.md) · *ft*
 - [Transcript: Russia-China pipeline deal stalls](ee1fc0d4-ddc2-4197-8967-83fc8a8fee7e.md) · *ft*
 - [Fed official says interest rates should stay on hold for ‘extended’ time](cbb9b949-1262-4d72-9ee7-6035c3e022d2.md) · *ft*
 - [Is the London market regaining its fundraising mojo?](e5bd53c8-90cf-4653-82ed-067daf8d946d.md) · *equities*
+- [Hell yes, sign Labour’s business letter](17aaa01f-3db3-43c7-ab8d-aaeb23545fdb.md) · *ft*
 - [Employers look to rip the ‘paper ceiling’ for non-graduates](d76a953d-685a-434a-8acb-36589fac2478.md) · *ft*
 - [Cool kit for outdoor dining](4dd53f15-06d9-46c9-8e7a-896b9cd2f7c1.md) · *technology*
 - [Case study: joining up skills and health support in Wales](97d632ed-7f81-4a4e-b6a2-54e0543049e6.md) · *ft*
@@ -41,33 +57,57 @@
 - [Why the EU and Japan are uniting against Chinese competition](d4a52137-8e86-444b-a316-317ea170c65e.md) · *ft*
 - [Indian markets hit record highs as exit polls forecast Modi victory](a40b8675-28f7-442f-888b-8358192a1326.md) · *markets* (equities)
 - [The US consumer might finally be pulling back](a016238c-ccc1-4e7f-924c-320d4e5dcc71.md) · *unhedged*
+- [Beijing says MI6 recruited couple employed by Chinese state agency](d773a604-4cab-48c9-898b-d92f06f3b595.md) · *ft*
 - [FTAV’s further reading](742b23eb-2837-4c30-a3af-0f9dee43927f.md) · *alphaville*
+- [Mexico election winner Claudia Sheinbaum vows continuity as investors fret](530cb4eb-fedc-44e4-afd4-a75084b2297a.md) · *ft*
+- [GSK shares tumble after Delaware court ruling on Zantac](e7c6c7ad-55d0-409e-9466-6f0da3152c44.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](1db23382-b2e7-459f-8835-f6aebbf0d5ba.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](258b77ee-ae12-4674-a5b8-4e5b6b3a9c73.md) · *ft*
+- [Day 12 of the UK electoral campaign: as it happened](2ac98893-dd6c-4a93-af20-34a0a266a286.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](31fd3aec-964d-4ec6-88e1-4dfd7eed6212.md) · *ft*
+- [Day 12 of the UK electoral campaign: as it happened](52cd6ea9-d3fc-463e-ba15-75d010df1e47.md) · *ft*
+- [Day 12 of the UK electoral campaign: as it happened](7ac02b07-a2d2-4206-86d6-efa5c4315066.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](a42b51d5-a4e9-4803-a792-2fcee08f9765.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](c92a1e85-aa1a-4920-835d-6ce72860e6b7.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](d5c74a47-e1e0-40e7-92d0-5cbb310c2d0b.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](d8aa0366-0215-46a8-9fb4-fc333b8291cb.md) · *ft*
+- [Day 12 of the UK electoral campaign: as it happened](e2c7abd5-2897-488c-90ca-7c81f6e01ab7.md) · *ft*
+- [Day 12 of the UK electoral campaign: as it happened](e6276c1b-c867-4bb5-9000-7dfcb7344563.md) · *ft*
 - [Australia orders Chinese-linked funds to sell rare-earth stakes in ‘national interest’](55cdd514-05c3-41ae-9bca-4f97affa3804.md) · *markets*
+- [La Niña switch expected to fuel extreme weather later this year](4e7359f0-f9bc-4830-bc2f-72955cdef6d7.md) · *ft*
+- [Digital bank Monzo reports first annual profit](844e75a2-8ab5-479f-ad35-cd4c73152344.md) · *markets*
 - [Transcript: Why we love women’s basketball](e51669d7-9681-49b9-887e-4b5681333532.md) · *ft*
+- [And the winner is…](3feb48a7-645b-43ff-bd46-5a99bbddf222.md) · *alphaville*
 - [A ‘goldilocks’ moment is approaching for Italian bank deals](c1b5202d-ef9e-4484-8209-267c40a0c2c3.md) · *lex*
 - [ANC begins coalition talks as Ramaphosa eyes South Africa unity government](6890618e-7618-4223-96cb-8096911fa67a.md) · *ft*
+- [Chess: World champion Ding Liren loses four in a row in Norway](5c06f08b-3236-44bb-9714-4e79d06e2342.md) · *ft*
 - [Who will de-risk US farming’s green tech breakthrough?](f1565ad4-b049-4311-8680-e437b47b98ce.md) · *ft*
+- [Beijing returns fire against Washington and Brussels](529bb768-6b82-4579-b8ce-f2ca7131d903.md) · *ft*
+- [Inside London’s WOW!house 2024](26b23fd8-4ab2-4dc2-80db-162b39a7035d.md) · *ft*
 - [Toyota’s safety scandal will dent its hybrid renaissance](828110d5-056d-4bad-9d6a-1b9cca1a5ba3.md) · *lex*
 - [Turkish inflation hits 75% but minister says worst is over](74cddf36-36fa-4df9-b720-7b3cafd5e82b.md) · *ft*
 - [GSK’s old foe, uncertainty, comes back to haunt it](69f3dbd9-8b03-4afc-b335-46626b838ac7.md) · *lex*
 - [M&S chief awarded £4.7mn pay package amid retailer’s turnaround](20185cd5-c1de-46b0-b3dd-ac51260ae38f.md) · *ft*
 - [British universities are in a global competition — government must step up](371122db-c169-4fa3-90a4-ff4c12dc6141.md) · *ft*
+- [NYSE cancels erroneous trades of Berkshire Hathaway and other stocks after glitch](034ee1bf-6363-4058-9851-ff406c9e7ae4.md) · *markets* (equities)
 - [Labour seeks to win over disaffected voters in Glasgow’s wealthy suburbs](e039034b-1c06-4051-9311-83f9dcbbb19a.md) · *ft*
+- [Lost Boys and Fairies, BBC1 TV review — a poignant portrait of queer adoption](e29031e3-5d69-431c-9562-f5b646dc8ab2.md) · *ft*
 - [Slovakia’s government is doubling down despite assassination attempt](cf422c44-283b-4825-b2c1-bc68b53f36f0.md) · *ft*
+- [Dozens of candidates register to stand in Iran’s presidential election](5fbd12f7-5d4f-46b1-b1ee-5c844e63d851.md) · *ft*
 - [Benjamin Netanyahu’s coalition slides into infighting over ceasefire plan](c3847778-23b0-4743-afb4-a1999f8d7318.md) · *ft*
+- [Tories promise to introduce an annual cap on migration](61021729-4c9d-4979-ae69-65c4e725540d.md) · *ft*
+- [FirstFT: Biden to unveil tighter border restrictions](71f2709e-b7b7-4585-8f0c-cda858123a66.md) · *ft*
 - [Standard Chartered’s Iran transactions subject of new whistleblower claims](419cb7fa-1959-41fd-ab6c-82640ad45ec7.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](178ab74c-7bf5-47ff-a4ba-53c350f76299.md) · *ft*
+- [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](4616ee13-e68c-406f-9111-86f118c2fe22.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](4a90a66c-4187-4bcc-a6b5-18dd00b577b0.md) · *ft*
+- [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](5e523155-9d40-4005-9710-01a2f3ac412c.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](5fa44a4c-e3a8-404c-8a8b-fcf35b9719b0.md) · *ft*
+- [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](67278a00-fc75-44bf-86fa-3edae874c603.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](6f6a1d45-40cd-417e-a119-75b832c330e7.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](7ad53b83-ff57-4ef6-8b07-f0cd5c82edf6.md) · *ft*
+- [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](87900407-80b5-40c6-8ac6-cea39fe25ebe.md) · *ft*
+- [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](8cf04bf8-cf1a-4adc-b51a-aebcade513f1.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](9578b2ac-24bc-4731-b5fd-ed74c8dbadf7.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](97e91775-3d86-4b32-a625-82cb852ca883.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](a83354a5-67a7-4dcf-8f20-887c0e3ae75e.md) · *ft*
@@ -75,10 +115,13 @@
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](cd7482d1-2e80-47e1-9fbc-dd7697807854.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](d22f57ea-7ae6-4ae2-ab09-cf99088b3790.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](e01a04c6-75e6-4f58-850e-d42c3ee8ed76.md) · *ft*
+- [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](e5d52afc-9574-4e83-9d5d-ead2efb384f4.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](f11ced18-18e8-412b-80b5-8f0d4db55ced.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](f3386bb8-2938-4364-a021-59d3d94b6372.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](f6404098-fdb9-4c4b-8f00-0d29a1591330.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](fe191bd4-7a24-47c7-9345-c528709630e9.md) · *ft*
+- [Letter: Tor­nado-hit Louisi­ana NGO in cli­mate plea](03dafb32-ceef-4ed0-94f0-6a7caea0576b.md) · *ft*
 - [FT Crossword: Number 17,753](fb0f60b4-f2da-43db-ae84-c91284ddedc0.md) · *ft*
+- [China’s expat gap problem](dfd5c399-976f-4f0b-8a1b-fbac495100b6.md) · *ft*
 - [Letter: Flawed thinking blinds investors to dangers of a Trump victory](7478e031-5dd2-4e98-b638-25002c7603e5.md) · *ft*
 - [Demand for private healthcare hits record high in UK](a4f07a08-b7e9-4330-9915-c2640edf7866.md) · *ft*

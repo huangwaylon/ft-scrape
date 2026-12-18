@@ -1,6 +1,6 @@
 # 2024-04-10
 
-146 articles · [April 2024](../README.md)
+154 articles · [April 2024](../README.md)
 
 - [Letter: Some clear-headed thinking on net zero](d2836c99-9ca5-440c-9479-98294104ba08.md) · *ft*
 - [Letter: Credit Suisse debacle was regulatory dog’s dinner](f55a39c7-f898-441b-98e2-a834090bda89.md) · *ft*
@@ -31,6 +31,7 @@
 - [St James’s Place advisers owe £920mn in business loans](aa70ac19-ae95-4800-9010-9c6db6ab1259.md) · *ft*
 - [UK plan for private share trading could encourage firms to delist, says Globacap](946422fd-2ab0-42ac-8fc7-5d9be409bbb2.md) · *markets* (equities)
 - [‘We’re trying to create that London Latin sound’](b9596e7f-8486-4a31-8f35-cddb9f7bfc89.md) · *ft*
+- [‘Billionaires’ playgrounds’: the $1mn fees upending Florida’s golf clubs](cb5a0e3d-b4e1-483c-b324-14e2bb34558d.md) · *ft*
 - [Lunch-break wellness: London’s midday sound baths](35b9104b-0611-48c6-b005-7859086c9792.md) · *ft*
 - [High mortgage rates lead to rise in lending scams](65da4b17-9c89-45c3-845b-97fcdc329e8e.md) · *ft*
 - [T Bone Burnett, architect of the Americana music revival, steps into the spotlight](4bb14bfb-79d0-4914-b484-a8236e6e4111.md) · *ft*
@@ -43,6 +44,7 @@
 - [Craig Green: ‘I encourage my students to create fearless work’](2d2960a7-36c9-4eab-b64a-f5e860c54a08.md) · *ft*
 - [Can WeightWatchers survive the Wegovy era?](cc1e41b2-d6fc-4e60-8f2b-bf06c167d2c1.md) · *ft*
 - [Australia tightens ‘hit and miss’ merger rules amid fears of reduced competition](1656c220-198f-46a9-854b-0e298d276a19.md) · *markets*
+- [EU migration pact reaches denouement](aee8567a-46ad-4718-883e-39211c2fdfda.md) · *technology*
 - [Transcript: Can WeightWatchers survive the Wegovy era?](aad3a9f7-6420-4824-94f5-cb91d0bb1189.md) · *ft*
 - [Fear of inflation returns](93603c65-1507-4889-819b-4d5cdb0e9261.md) · *unhedged* (markets)
 - [FTAV’s further reading](a3bdd949-57ec-487e-b2d2-793c4db05979.md) · *alphaville*
@@ -50,12 +52,15 @@
 - [Tesco forecasts rising profits as inflation ‘lessens substantially’](04177d13-69e0-4c23-8c69-2c5e50b1181a.md) · *equities*
 - [Rishi Sunak’s prisons problem traces back to Home Office reform](ecff4edc-cbcb-4b74-a6db-28bdb8638099.md) · *ft*
 - [EU court rules in favour of Russian oligarchs Fridman and Aven in blow to sanctions regime](5cc41a3d-1fa9-497b-8681-086b0c1e3b20.md) · *ft*
+- [Former Rolls-Royce chief to chair UK’s air traffic control provider](cacc7648-8f1d-4268-9aab-2ad1850f148b.md) · *ft*
+- [Why Big Tech fines do not work](ba6eb664-b981-42d7-b24a-65e7e19889f8.md) · *technology*
 - [Watered-down Basel III could boost US banks](b5c5dd81-874a-4253-a60a-29f80a792447.md) · *equities*
 - [Sculpt fiction: make shapes with fashion’s sharpest silhouettes](a7623626-f9a9-4ae4-80bd-4ad6f9e7d3da.md) · *ft*
 - [Cheesy bourekas — a Honey & Co recipe](d43a7cb1-8c89-4880-a08a-52488346cd41.md) · *ft*
 - [Speed of AI development stretches risk assessments to breaking point](499c8935-f46e-4ec8-a8e2-19e07e3b0438.md) · *technology*
 - [Hungarian sex abuse scandal hits close to home for Viktor Orbán](7a4c631e-3fc4-48de-a0bf-8f4ef4a852fb.md) · *ft*
 - [Bridge: correct bid attained by considering all four hands](70d93f04-7901-4280-a318-e600c9cc8192.md) · *ft*
+- [Rishi Sunak urges ‘extreme caution’ after review criticises NHS gender identity care](a24ed98f-446f-465e-ad5c-c53c966a060c.md) · *ft*
 - [Xi Jinping holds talks in China with former Taiwan president](c760075c-0c5b-4212-a7b6-7b7c28a08991.md) · *ft*
 - [Housing – probably important](0fdf80bd-2f9d-41d0-ab71-d0f568caed65.md) · *alphaville*
 - [Terror attack creates a central Asian dilemma for Putin](8e5cec84-fe43-4244-9c43-f379e807b7d1.md) · *ft*
@@ -70,9 +75,11 @@
 - [Britons cut saving and investing as inflation bites, FCA survey finds](81edded5-e1a1-4e41-b300-d5a8d3765434.md) · *ft*
 - [KPMG fined $25mn over exam cheating scandal at firm’s Dutch arm](afb9ac8c-5d7b-44bb-9058-8fe3e37042bf.md) · *ft*
 - [English Teacher: This Could Be Texas — indie scene gets a boost with Leeds band’s defiant debut album](69aef806-2f05-43b6-866b-fb7a0def5139.md) · *ft*
+- [Nia Archives: Silence is Loud album review — eclectic jungle revivalism](ca4acf58-e5c6-4fa7-aefe-dac6de6761ef.md) · *ft*
 - [UN climate chief calls on citizens to ‘raise their voices’ ahead of elections](8708dd1b-6f8e-46ca-9639-98aeebd9728d.md) · *ft*
 - [Underdog: The Other Other Brontë — mightily entertaining story of three literary sisters](62893546-589d-4758-98a8-34d17e964f2f.md) · *ft*
 - [Gunter theatre review — history brought to vivid, volatile life](c2061aa9-2b0c-4041-aa63-863a4e2d9e2a.md) · *ft*
+- [Poland’s battle over homework](d4b95e8c-cf89-4cd4-913b-3545c3b1f247.md) · *ft*
 - [Record cocoa prices leave a bitter aftertaste for chocolatiers](cd3b4e00-f682-4b04-a442-017c26c330fa.md) · *lex*
 - [Eid in Gaza: ‘The only thing to celebrate is that we’re still alive’](07081b5e-edbc-4e61-93f1-390e14cf6f09.md) · *ft*
 - [US regulator criticises Swiss handling of Credit Suisse as ‘unhelpful’](9fb79310-b8e4-47d8-99cf-a7630eae59e7.md) · *markets*
@@ -87,6 +94,7 @@
 - [US and Japan announce ‘most significant’ upgrade to military alliance](7c87655e-7994-4a34-9a02-497f316dc881.md) · *ft*
 - [In bed with Thom Browne](7cebfcc2-9315-4330-a661-10766d586833.md) · *ft*
 - [Franklin, Apple TV+ review — story of a polymath patriot who secured the future of America](183f4c5b-695a-4b19-b2e0-f1c43bb044c1.md) · *ft*
+- [Let’s make our work more ‘spacious’](a3575c3d-4478-4b4e-ac07-f419118a734b.md) · *ft*
 - [FCA proposes to reverse Mifid rules on investment research](23fd07a3-49a7-4dd9-b4e7-297949ca1c7e.md) · *markets*
 - [It was Singaporean SWF supremacy at the FT Alphaville Pub Quiz — but how would you have done?](bdcc4ad9-c4d5-4002-99ff-fcb8c7689035.md) · *alphaville*
 - [Volkswagen cuts price of EV and combustion engine cars to boost deliveries to China](cd69126e-2d0c-4766-b033-b7e704d49f9a.md) · *ft*

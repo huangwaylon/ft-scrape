@@ -1,22 +1,33 @@
 # 2024-05-13
 
-144 articles · [May 2024](../README.md)
+187 articles · [May 2024](../README.md)
 
 - [Letter: Let’s try net zero approach to all our chronic problems](c265dfa9-4d71-44d0-aa08-4c0e79a2a763.md) · *ft*
 - [Letter: Charging ahead on electric vehicle trip round Japan](9ebac6f4-f488-48f2-ba3e-0a0aadad4676.md) · *ft*
 - [Letter: What a European defence community might look like](ed8ce883-dac7-40a9-a314-ee9958e840a0.md) · *ft*
 - [Letter: Regulator must address US home insurance market](653a9415-a7b1-4e0e-8b4e-6f38b123c99b.md) · *ft*
+- [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](040776c7-5b32-4b2a-8d69-639595cf1cae.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](070710cd-0e1b-46e4-96bc-d47369d45d3b.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](09e14535-c92c-4c77-9338-fd075d7b5026.md) · *ft*
+- [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](11b5172a-805a-435a-bcab-21fc7bd542b6.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](14611940-6267-4200-9e3d-2601021489e9.md) · *ft*
+- [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](15739a4c-112e-455d-842d-6cb420c989bd.md) · *ft*
+- [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](1be7aedf-5d36-4204-ad1b-d64ea8ac0c9f.md) · *ft*
+- [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](1f5e3c6c-6135-4c93-ba0b-07f41bde8794.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](2438997e-ca8f-432a-9d52-4392787b1872.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](2961f151-4fcf-43a0-9562-1bbbdb30eed2.md) · *ft*
+- [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](2fec8173-214e-4e3a-9e2d-0635a8e419fa.md) · *ft*
+- [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](303d476d-5127-4fff-8cdd-930cccd5aacc.md) · *ft*
+- [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](34d7076a-3942-4bbc-a237-97fedd5ecb87.md) · *ft*
+- [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](38f7e676-35e5-45ac-968c-a85257d5a097.md) · *ft*
+- [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](3bb889b1-150b-4574-8190-6d3e5df1c103.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](3e26f602-f300-4707-9fd5-87efb7da8878.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](4258204c-8b05-4aa9-8fce-f223f2d70479.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](47035172-f7a6-469e-b365-83452d7b1bfe.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](52f3b7aa-2d7a-4df8-925f-329c47a103c1.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](5ac0fc06-cc09-4f43-be2e-e893ebe4738e.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](663ca11a-bff0-4282-9710-48ede3c42cc6.md) · *ft*
+- [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](769f0652-518b-4004-bc6c-594b3263238e.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](77a7dcc2-0a17-4b4f-865e-b579fd5d7faf.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](813bd4ad-caf5-4a4d-b3f0-02db51b860aa.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](8a61f22f-6cc8-4c58-9950-08c1c2353262.md) · *ft*
@@ -30,17 +41,20 @@
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](dd33533c-ec49-4f29-a578-1e19aa4ef8a9.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](e8a12d33-51f5-402f-a446-113a0648549c.md) · *ft*
 - [Raisin turns first profit on surging customer deposits](788014f9-f04e-475e-8e51-e85915869004.md) · *markets*
+- [Tesla’s Technoking gives lessons on performance reviews](4a1a2e3f-a321-4c08-8566-ab6a1dac1a24.md) · *ft*
 - [Scottish port redevelopment under way after £100mn credit injection](516e067b-06e9-4225-809f-6c26fe3056e9.md) · *ft*
 - [‘Easier than pensions’: why electric cars are the hot company perk](f93837af-e087-4355-abe3-1d7fa5c29fad.md) · *ft*
 - [Letter: Underused housing — why it’s part of the solution too](6adacfc0-c9bf-4482-afed-f04265b04509.md) · *ft*
 - [Letter: Markets, maxims and Mississippi riverboats](02e119ac-1a7a-4ccd-a20f-dc9d4f26d1e6.md) · *ft*
 - [Letter: An auditors’ report, clean or otherwise, is a privilege not a right](e94610c8-3281-4f4c-9c65-6d0deecf38e7.md) · *ft*
 - [US High School Economics class. Global inflation and interest rates tracker: see how your country compares](fcca42d3-4a07-4994-a648-d628e1db8d4a.md) · *ft*
+- [Economics class: UK’s gender pay gap will take decades to close at current rate](10a706b8-1c7b-42ea-bdec-839b2cbc7a3c.md) · *ft*
 - [Rishi Sunak tries to rally Conservatives](f6fee73a-7dfb-4c36-a019-c6ee8cdec927.md) · *ft*
 - [Trading democracy for prosperity is a false choice for Indians](c4631def-4307-4e1a-add4-ea1fe7ad157c.md) · *ft*
 - [Fast-growing Chinese retailer Miniso shifts expansion focus overseas](8b464c83-8aa1-45c1-9bca-4a6c237be7de.md) · *ft*
 - [Moses is big on Netflix — is this the start of a Christian streaming takeover?](5cdb88fb-a0b5-41b2-abd6-4cc1fcc6e181.md) · *ft*
 - [China and ESG ETF closures soar in face of political backlash](2f988ec0-d2b8-4eb0-8cec-71f25a4aa40b.md) · *equities*
+- [A premature ECB rate cut before the Fed has risks](8ab0f01e-2205-457a-a104-005954f16aef.md) · *ft*
 - [Raiffeisen has been a rogue operator in Russia for too long](1d12528b-f264-4b88-baf0-f4b718aa36f7.md) · *ft*
 - [Best new crime books — back to Fjällbacka and Mo Hayder’s final novel](3bf29814-85f2-4b4f-b9f2-3a756bf883f2.md) · *ft*
 - [Big US banks dominated fossil fuel financing in 2023, campaign report says](92e59d2a-1b8d-4e19-a5b6-4278820d0f24.md) · *markets*
@@ -53,6 +67,7 @@
 - [FT-Michigan Ross poll: Biden’s election hopes fall as prices rise again](ee56a06d-c734-4fec-96fe-c53db3131255.md) · *ft*
 - [The greatest breakfasts in the world](c7a9e55d-aea1-4e64-8b1e-fe3d214da23c.md) · *ft*
 - [Increased longevity will bring profound social change](a8f33209-3507-4364-98be-61b3bb464fbb.md) · *martin-wolf*
+- [Nigeria returns to ‘orthodox policy’, says new central bank governor](16742f9e-c27e-4fb9-bd9b-b88f76869629.md) · *markets*
 - [China targets tropical Hainan for world’s biggest duty-free area](8433ac67-1ea9-42ee-b418-c1ca8bb27447.md) · *ft*
 - [Politics class: Are Labour and the Conservatives adopting ‘Heevesian’ economics?](800366cc-537d-4497-8f75-1fc62d70a2d2.md) · *ft*
 - [Economics class: US set to impose 100% tariff on Chinese electric vehicle imports](733f9c0a-dfc9-4a7c-b3e3-7bb976f7acf7.md) · *ft*
@@ -61,38 +76,53 @@
 - [Is Upstart really an AI play?](c0aa6a34-eec2-486b-a1f4-68590b97bf83.md) · *unhedged*
 - [Transcript: Viet Thanh Nguyen on adapting ‘The Sympathizer’ for TV](a8b6abc6-5664-434d-bfd4-b69f2ec0e962.md) · *ft*
 - [SoftBank posts $1.5bn quarterly profit as it shifts to AI investment](ad3df0f1-770b-400c-8322-82ee138c071b.md) · *technology*
+- [Elon Musk’s X wins Australia court fight over censorship of church stabbing video](7823d891-f69a-4e92-86c4-4c47de3a27b0.md) · *technology*
 - [Microsoft set to face EU competition charges over Teams software](ce8a6602-dece-4313-b1a5-4e6f3354f99d.md) · *technology*
 - [China reduces access to live data on share trades by foreign investors](b1d18c4e-1c7d-47c5-a966-9c0a7217a42e.md) · *markets* (equities)
 - [Conservative MP Nadhim Zahawi appointed chair of The Very Group](4c3e4558-f74f-42cc-87f4-e6bd35221f3a.md) · *ft*
 - [Some gentle inter-institutional investor violence](f7aefff9-914b-4c16-b0d5-2c879ea4f96f.md) · *alphaville*
 - [Double-edged sword of defections underscores wider Labour discontent](e16c154d-d5fa-43b7-a365-cc05a30239f6.md) · *ft*
 - [Who is afraid of the SEC? Not Robinhood investors](00f2b5eb-ee14-4d0f-b073-c16efb346683.md) · *markets* (lex)
+- [German court says AfD is ‘suspected extremist’ organisation](25ea42bb-fff6-4f97-84b4-dc1fce4e368d.md) · *ft*
+- [Asda to create new ‘town centre’ and build 1,500 homes in London](6b05cdc3-5e36-404e-a1b4-da445dfe3ba2.md) · *ft*
 - [Hotel stationery is his canvas](532040aa-b919-4ac5-ab9d-c688ee18d98b.md) · *ft*
+- [Study casts doubt on ‘wokeness’ of US university courses](0f423c77-3d1c-4a7a-ade0-58a5674466fc.md) · *ft*
+- [FT readers respond: private school fees](99dfb273-99b7-4c43-9e81-fdd57bf72a32.md) · *ft*
+- [Business books: what to read this month](8ae5a0e1-9d63-476b-b9ea-083f884a0bb9.md) · *ft*
 - [Russia attempts to break through Ukraine’s defences in Kharkiv region](094e4a5a-6092-4c83-b1b7-94f167680051.md) · *ft*
 - [SoftBank’s Arm should give Son a hand in AI](52d83cfd-21e7-4407-870b-6f52e0c8a16a.md) · *lex* (technology)
 - [Brace yourselves for the *checks sellside note* Santa Claus rally!](ee8a914d-0f7e-49fb-b5fc-1a118313865d.md) · *alphaville* (markets)
 - [The paradox of ‘sustainable bitcoin’](17df0570-e573-4990-b3ab-f1d54c8e55e4.md) · *markets*
+- [Israel cannot stand alone and Netanyahu knows it](7fa0f27e-a83e-4a27-88a4-80c111cc04f1.md) · *ft*
 - [Takeda Pharmaceuticals reaches $2bn deal to develop Alzheimer’s vaccine](a7cb45a5-c2d7-4d7f-81f4-e4922d79b6c7.md) · *ft*
 - [Three men in UK court accused of assisting Hong Kong intelligence service](a1b7ad3b-4617-4eae-89de-35c3a120d04e.md) · *ft*
 - [US is skulking behind EV tariff walls](c23932c2-86c9-459a-a564-00578e590c80.md) · *ft*
+- [Anglo American rejects improved £34bn offer from BHP](22fa5904-a46c-4f2b-83d4-209b0061b8e5.md) · *ft*
 - [Sunak claims UK will be less safe under Labour in pre-election speech](4e323697-5da9-406c-a48e-956c27e8ea88.md) · *ft*
 - [Platinum market headed for ‘substantial’ supply shortfall, says industry body](7162c5a3-8bfa-4c2b-9cc3-6a0a4b6254af.md) · *markets*
+- [Northern Ireland court strikes down key parts of UK Illegal Migration Act](10295154-eabd-4e83-ba5a-5546f8d0e6e4.md) · *ft*
 - [How Israel lost the American left](19a234bc-0afe-4180-a10a-329b1029e0f4.md) · *ft*
 - [And the winner is . . .](8ea888b9-1461-44a8-8f9d-3dba45a14668.md) · *alphaville*
 - [2023 was a bad year for women](42566a06-61eb-45ba-a120-a7bc3baca5d9.md) · *alphaville*
 - [Roaring Kitty is back existential sigh](9fed7fb6-fd9b-47a9-b368-91158feea1c5.md) · *alphaville*
+- [Do the Chicago Bears really need a new stadium?](6edfbc55-650d-4cdf-833b-6f402331fb75.md) · *ft*
 - [Insurance battles over UK Covid lockdowns rage on in courts](e8be1263-f909-43ea-8286-82ec5653a812.md) · *ft*
+- [It’s conservatives that should be storming the ivory tower](3654063f-6d42-48e5-8a9b-6d4de347279c.md) · *ft*
 - [GameStop soars in meme stock flashback as ‘Roaring Kitty’ reappears](6aa63a0a-3bf2-46e9-a92c-ff269edea39d.md) · *equities*
 - [ECB policymakers plan rate cuts amid productivity concerns](e63be3ff-3b82-49c9-a7ae-61a6b8ac5443.md) · *ft*
 - [Elaine Mitchener delivers poetry and free jazz in a riotous London show — review](4e3b0857-b6c0-46aa-8970-cb1a266f9c1f.md) · *ft*
 - [Michael Tilson Thomas conducts a bold Mahler 3 at the Barbican](748f94f1-062b-448f-9d0a-62ff9b8b4db0.md) · *ft*
 - [Tub-thumping reasons for choosing a bath over a shower](d89560b2-dfe1-49dd-bcf2-378710b72e46.md) · *ft*
+- [Permira to take website builder Squarespace private in $6.9bn deal](5f877cb3-dd6c-4daa-a5c6-cc3f3bf95c85.md) · *markets* (technology)
 - [Donald Trump saw affair story as election ‘disaster’, ex-fixer Michael Cohen says](d683c3b8-6921-449d-89c0-730d87c34139.md) · *ft*
 - [BHP cannot pay enough to force Anglo to do the heavy lifting](d9d490de-0c6b-43d9-a6ee-1bbcdf4ea9aa.md) · *lex*
+- [Isabelle Huppert astounds in Mary Said What She Said — review](18c53eb1-e200-43d7-a0e0-b91c513c7d3c.md) · *ft*
 - [Manderley Press, the publishing house with its own beguiling story](d6a51b04-9894-416e-acb3-d8206b8b2631.md) · *ft*
 - [Chinese solar groups pull out of tender after EU anti-subsidy probe](29cd7406-c18f-4640-affe-08af32c89ba3.md) · *ft*
 - [Plans to criminalise UK rough sleepers dropped after backlash](80c112bf-450b-49b3-b17f-fa7a99c78033.md) · *ft*
 - [European leaders need to wake up — the world has changed](603b6d25-8dfc-484e-b911-5cc8f6fd3380.md) · *ft*
+- [US ups the ante on Chinese EV imports](71ae81e6-e133-4eac-97b9-d9aa27ae21d6.md) · *martin-wolf*
+- [Bill Hwang wanted to be a ‘legend on Wall Street’, say prosecutors](87a92f37-2a11-4e2e-8420-3b86b3d039fa.md) · *ft*
 - [IMF holds off on fresh Argentina loan despite praise for Javier Milei](11e0b81f-50fa-4aff-b0e9-c462a9469818.md) · *ft*
 - [Melinda French Gates resigns as co-chair of Gates Foundation](fc9e3da3-c54d-40ab-9d49-87ed3a051ba3.md) · *ft*
 - [International student deposits in UK dive after graduate visas tightened](5af0fe25-8c5c-46c3-9d9f-883b25a7f8b6.md) · *ft*
@@ -113,12 +143,22 @@
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](357aa94f-440f-42a5-9b5b-7b76d0e98f84.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](3e2ad48f-0c1d-400c-867d-efcff06fa68c.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](40018cd7-8633-4e88-a1e1-961de11bd787.md) · *ft*
+- [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](4696659c-6b85-4db8-a050-bb64c005d5c8.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](4e05e18a-cd2c-423a-93c4-535b54512768.md) · *ft*
+- [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](54013796-66e3-439f-85f1-1cc6a3a6a7b9.md) · *ft*
+- [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](54d28cf3-dd89-485f-b5b0-983e660a1267.md) · *ft*
+- [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](56b11206-ba04-4fad-a5be-8a0269f2f596.md) · *ft*
+- [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](5b054a4f-6ae9-4a88-b31b-73d7be9a2c9c.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](5b6c9bf8-ab5f-4a8d-bc78-b82b7684a7c0.md) · *ft*
+- [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](6134a794-6a0e-4582-a45c-6fcc371a4cbe.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](6404a5ce-05e5-44d4-be43-9f0fa2d2ee59.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](76179cff-1f36-461d-bd58-daf14dd80b0e.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](7a302e46-dea6-4e8d-a758-cf48f4544a77.md) · *ft*
+- [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](88cd2f18-a919-4aa8-b3da-285d291be5ae.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](96c9fd71-28dd-4371-90d2-4797fc65e6b6.md) · *ft*
+- [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](9e2f8616-33a9-4665-8f07-816636e2a6e5.md) · *ft*
+- [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](a5538985-0151-4944-a704-190fb8eec4c1.md) · *ft*
+- [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](a56eecf6-dc98-4b6d-908e-5fd023db4b13.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](a739c431-270a-4486-b518-6a7f5aa778a9.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](afb13c36-aca3-4d54-9ccf-89607d87c946.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](b491a8ee-e874-4fab-a69e-5fa35672f84e.md) · *ft*
@@ -135,12 +175,15 @@
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](d27fa1e5-37ef-4556-9060-b8c2cfe68d96.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](d3c150c9-5fa1-4eed-90d8-a89abb69c94a.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](d52701c4-15a1-44d4-b3ec-c6780ccf86b0.md) · *ft*
+- [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](d604d2ba-5e97-4a30-93d4-c23ef738d1dd.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](d77f392e-3dfb-41b3-9e4f-6afeb192214a.md) · *ft*
+- [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](d864b425-b373-4560-a015-2e8dce0f590b.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](e17a41c6-b909-4bbb-b8c7-99ce6c4da07e.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](e5366f77-5644-48f7-9364-a9039194ce1f.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](e72a2ddb-e2c0-4102-a4c7-2a21405df14c.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](ee9f488e-37f2-4e9a-ba8b-fbb6b58fda05.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](f911393f-ac50-4918-b589-13c64db68d9b.md) · *ft*
+- [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](fd1a0646-456f-48a0-b16a-84be99e144ca.md) · *ft*
 - [Why Hong Kong should put debt restructuring back on the legislative agenda](41d4c08f-77ec-4dd0-93c0-5fedb9f180f7.md) · *ft*
 - [Letter: A streaming trend where angels have no fear to tread](0aab09bb-92f4-4a1c-9ba6-08e4d2ac7509.md) · *ft*
 - [Letter: Brexit’s impact on City of London is hard to ignore](895c278f-29e5-4d9a-9607-f0f23e6b7472.md) · *ft*

@@ -1,16 +1,22 @@
 # 2024-04-21
 
-76 articles · [April 2024](../README.md)
+91 articles · [April 2024](../README.md)
 
 - [Singapore gives top-level briefings to reassure foreign banks on stability](cdea5463-3fd8-4642-94aa-d8ccd45c90b6.md) · *ft*
 - [The rare earths mine becoming a bellwether for US minerals policy](37966ce4-1dac-41aa-abf4-98f139a8ce32.md) · *markets*
 - [US college affordability debate should focus on net cost, not sticker prices](3bc63528-62f9-46e1-940c-f47b78ceb375.md) · *lex*
+- [Turkish airlines and airports reap rewards from bet on pandemic recovery](9c8a0b07-5504-4f30-96b8-00a70f323b1f.md) · *ft*
+- [Recapturing the Castle Raby](34047a61-aa8e-4a93-93cb-9bac56f42faa.md) · *ft*
 - [BT installs McKinsey partner to head new strategy unit](e3f9fefb-c2c8-4312-970b-a4876f169a84.md) · *ft*
 - [Ireland’s AIB could be fully privatised by 2025 after bumper profits](204b7c24-df9e-4d87-843b-bfc3a9b8ae80.md) · *ft*
 - [Shipping industry turns to high-tech wings for faster decarbonisation](987e2cbe-65bb-455e-be57-cba662891c6f.md) · *ft*
+- [Four keeps to call your own (for a day)](1a460725-8bf7-48de-853c-64ffb771f9df.md) · *ft*
+- [‘It’s not Barbieland’: Rwanda prepares to host asylum seekers sent from UK](b8e85750-24d9-4a02-8b7a-ed5bda9d2627.md) · *ft*
 - [Why we can’t stop staring at our own faces online](12b97960-4bbd-4eaf-860b-eb001e911e96.md) · *technology*
 - [Surge in maritime violence boosts demand for private security forces](5175a8b4-41cc-4b60-913f-dc6f2f68307d.md) · *ft*
 - [Saab chief warns against EU defence protectionism](5db7c8a5-84c5-4400-a52a-67f4eb2039cc.md) · *ft*
+- [The danger of the very serious person](07dae740-ad74-4f11-ab89-c13757437cff.md) · *ft*
+- [Indonesia’s sovereign wealth fund eyes green energy transition in $1bn investment plan](451cfcfc-cbee-42c8-a1bf-8b174805c55d.md) · *ft*
 - [US pushed behind scenes for approval of corporate carbon offset plan](b07edf26-1eae-425a-b284-5d48bcbee7e8.md) · *ft*
 - [Pharma groups warn of supply crunch over China spying law](1d52d75f-5b54-4c27-bdd4-65409f64c64a.md) · *ft*
 - [International hotel chains step up plans to expand in Europe](5928c0e7-53b7-448a-b0cc-0d0f91ace549.md) · *ft*
@@ -28,12 +34,14 @@
 - [What Norway’s Home Guard can teach us about preparing for emergencies](26eabe2c-d2cf-454e-923f-f9200a19ec8f.md) · *ft*
 - [Europe still fails to make enough of its size — here’s how to fix that](f6200dc5-e42b-4356-9951-70ca3a94cd0a.md) · *ft*
 - [A step back from the abyss in the Middle East](7e630ed5-af88-41eb-a8d1-de9db843365f.md) · *ft-view*
+- [Trump spends more than a quarter of campaign donations on legal fees](962599e8-5306-4b14-b56a-034ffe2cb824.md) · *ft*
 - [Ukraine faces race against time to deploy US funding](099e668a-61c8-43c0-87a4-546dc09b73c2.md) · *ft*
 - [Tory MP Mark Menzies to step down at UK general election and quits party](e043592d-ef0a-4329-a461-b5061f5a0ad9.md) · *ft*
 - [Taylor Swift’s new album sells 1.6mn copies in US in single day](7c1356a3-1350-4290-93c2-d9c8d9d393f6.md) · *ft*
 - [US set to impose sanctions on Israeli military unit over alleged human rights abuses](caca29c1-39fc-4e51-9f10-7d5aa6150a2a.md) · *ft*
 - [Opening arguments begin in Trump trial](a75340b6-c8db-4be7-aa80-80472ca2b110.md) · *ft*
 - [FCA faces backlash over plan to ‘name and shame’ companies under investigation](9af1adf0-de34-447c-9bd3-78ecf16d8b42.md) · *markets*
+- [Debanking complaints to UK financial ombudsman surge](39ed2e33-03ea-4774-af7b-b2766f31de7e.md) · *markets*
 - [FirstFT: NYSE canvasses clients for 24/7 trading](eea663a8-32a8-4912-939c-81c24dcebca8.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](07026161-38d4-4a24-b021-7fc83dd328dc.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](147a11ac-8267-4f92-95e6-84d36fbe3b2a.md) · *ft*
@@ -53,6 +61,7 @@
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](60fdee66-72aa-423b-9b53-bb103b1859ad.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](6cc3e2f2-5245-4cd9-940b-ffe640a348c0.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](6e8a66c3-6d03-4614-ae70-5465c94bbe57.md) · *ft*
+- [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](7bb76e1c-e2ae-42d9-93cc-69869d86bb68.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](832f357e-d35a-4439-87a5-c9962b4af885.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](8da08a80-9e2d-41d6-833a-c08416419557.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](9571448f-66e4-4345-afab-2515cc7d66bd.md) · *ft*
@@ -60,20 +69,26 @@
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](9d54c5b7-4955-440e-ab54-f59d6053fdc8.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](a6682d49-c171-407a-b20f-a9583edff1cc.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](c0e785a1-9566-4cff-8548-500b12bab73c.md) · *ft*
+- [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](d0a49aee-424c-4020-8a81-217c4dbbbe87.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](d3232c42-816d-4d5c-83a3-f53b4593426e.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](d484f5c9-74c8-4d5d-a89d-f22d512dd0d7.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](de4b8c2a-515c-426b-9971-4318f0c16b56.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](e3c12ec7-b365-43b6-ab61-174bc61ac110.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](e516410e-3e1a-4a2a-b699-3274f01882ac.md) · *ft*
+- [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](e6ec3769-1d54-4445-967e-75b1cd1ab205.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](ebed0d89-3e6a-4ae2-ad7e-94fff473de2c.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](f2495b62-ab6e-4189-99fa-f20ab3a6c778.md) · *ft*
+- [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](f330b3d6-d5a0-4c3d-a42e-78170bd85884.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](f5b7f35a-36a8-4590-8caa-d36917f977d1.md) · *ft*
 - [FT Crossword: Number 17,714](03048817-764b-47a6-93b9-a3ad3f0655a9.md) · *ft*
 - [Larger properties drive UK asking prices to near-record high](22e7a7a4-1b46-41c2-81b7-85a07dd08e8d.md) · *ft*
+- [Psychology class: Shoplifting, self-checkout and the limits of AI](a4ec72a6-7ce5-4e80-8037-351234521ef8.md) · *ft*
 - [Psychology class: FTX founder Sam Bankman-Fried sentenced to 25 years in prison for fraud](29c0fe16-9a9b-4506-a0de-4357c8f615d6.md) · *ft*
 - [Psychology class: Violence in Argentina’s drug capital tests Javier Milei’s small-state vision](5c92dc18-6444-4b7b-9c4f-25f4b93520c8.md) · *ft*
+- [Psychology class: Suppressing negative thoughts good for mental health, UK researchers find](b856d387-dfff-49cc-b798-4904618118c2.md) · *ft*
 - [Psychology class: Self-diagnosis ads on TikTok blur mental health fears with reality](fc409f44-e5a9-48f2-b594-36b013ebf9b7.md) · *ft*
 - [Psychology class: Indivior aims to move primary listing from London to New York](29800fc2-3dbe-482d-99b9-b70d4bbf33f2.md) · *ft*
+- [Psychology class: ‘Grief tech’ avatars aim to take the sting out of death](18548a27-a9ec-4914-8cea-127587811970.md) · *ft*
 - [Psychology class: US seeks up to 50-year sentence for FTX founder Sam Bankman-Fried](4587dd02-cc1f-4d5a-aab0-9349eecade31.md) · *ft*
 - [Psychology class: We must mind the maths gap for women](1ef4f7c1-6e06-4484-a424-6ffb4c2ef16d.md) · *ft*
 - [Psychology class: Gender theorist Judith Butler: ‘What are they frightened of exactly?’](582a739d-b0a3-4217-b6ef-c24024791550.md) · *ft*

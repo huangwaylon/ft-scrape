@@ -1,6 +1,6 @@
 # 2024-05-01
 
-140 articles · [May 2024](../README.md)
+148 articles · [May 2024](../README.md)
 
 - [Brexit border checks on EU imports come into force](7caeb57d-4be7-48cc-ad0a-323f1e404060.md) · *ft*
 - [What triggered Noel Quinn’s shock exit from HSBC](6f1ff561-8dac-4b2e-b377-436cafd29bb7.md) · *ft*
@@ -14,11 +14,14 @@
 - [UK ‘not exciting’ for green investors, says former climate adviser](08c25ad7-e884-474f-82b7-5798ebcc0695.md) · *ft*
 - [Japan Tobacco reshapes supply chains to protect Russia business](a96fde2e-838f-4a86-bf37-27d9dffca613.md) · *ft*
 - [Swim Dem Crew is making a bigger splash](d38b15e2-6a91-477b-9fc4-13fdb27a987a.md) · *ft*
+- [Letter: Global south leery of US double standards on trade](d28c7d4d-3a46-4af9-b421-1738a6cdaaad.md) · *ft*
 - [Letter: Much has happened since Mandela’s inauguration](98a553c9-c0d3-4dad-9644-fc7ead5361f4.md) · *ft*
 - [How shale rewrote the global oil order](82a64fc5-1454-4967-8f9c-11dbb79e98a3.md) · *markets*
 - [Private equity’s green thumb](cea280e4-8d31-46ef-aba3-08d17450749e.md) · *markets*
 - [Investment arm of UK international development plans to boost Africa spending](e475a790-f9f4-4117-a563-39f3fa6ba1ad.md) · *ft*
+- [How good is OpenAI’s Sora video model — and will it transform jobs?](ab70695f-584a-49bf-a635-38175be0718f.md) · *technology*
 - [Grumbling Greek cabbies drive towards tax-compliant future](ab38abb0-7973-4421-a359-ba446a12ad44.md) · *ft*
+- [How worried should we be about the return of bird flu?](b1438b43-6035-4d92-aeff-20f485c7f23a.md) · *ft*
 - [Pfizer plans direct-to-consumer platform for Covid and migraine treatments](4e7a2bc7-0de7-4948-bfd3-bda210e56c12.md) · *ft*
 - [Theatre funds and mega-investors edge out ‘angels’ in thriving West End](b1072566-27ae-4a34-b9bd-340bc4455610.md) · *ft*
 - [Can I be fired for menopausal symptoms?](e7520181-7469-4464-810b-686fbea69245.md) · *ft*
@@ -31,6 +34,7 @@
 - [Bottega Veneta’s Matthieu Blazy: ‘If I do just fashion, I will go cuckoo’](e685d7de-1c82-42da-b7d7-546f2ebf0905.md) · *ft*
 - [Huge supply shortages put cocoa market under strain](0eefcb57-8de7-4074-9b1e-f9c3867060b2.md) · *markets*
 - [The case for addressing private equity prejudice](14bf429f-586e-4681-acf2-9a153a203787.md) · *markets*
+- [What’s on in Frankfurt: an FT Globetrotter guide](d8494b9b-2753-468a-9d9b-0309cc213ce5.md) · *ft*
 - [Rise in convertible bond issuance might only delay a credit reckoning](66e9743f-219b-4a85-95dd-2bc4822b9937.md) · *markets*
 - [Military briefing: Ukraine battles to hold vital stronghold Chasiv Yar](01cbf434-ebd8-4acd-970b-cd772015a348.md) · *ft*
 - [Transcript: Private equity’s green thumb](ba73637f-7aa5-4636-9993-7e4edf6481a4.md) · *ft*
@@ -53,11 +57,13 @@
 - [Grilled cheese and apple salad — a Honey & Co recipe](9a153595-4ab9-42a5-92e1-497561e16767.md) · *ft*
 - [The Buddha of Suburbia theatre review — a joyous staging of Hanif Kureishi’s novel](9cf1ee5d-524d-4f9d-b31a-460e35b25344.md) · *ft*
 - [The second coming of Ed Miliband](77b1b655-fd1e-44e9-8da4-95f7f0efe62e.md) · *ft*
+- [Georgia cracks down on pro-EU protesters in Russia pivot](f2867cff-b530-4081-b185-fd552aa3bb7d.md) · *ft*
 - [Paul Auster, novelist, 1947-2024](fe7dc270-92c2-4f0b-a79b-2e14c76b4c60.md) · *ft*
 - [Seven technicolour timepieces](d61b515e-c51d-43ec-a6b7-b0b2b5499660.md) · *ft*
 - [Houthis extend attacks on shipping to wider Indian Ocean](778a80a0-1f55-4ffc-ade0-857bd5bd9b92.md) · *ft*
 - [Ireland breaks up asylum seeker ‘shantytown’ amid dispute with UK](efe15ba8-2a7b-474d-9cdb-17f59bff4abe.md) · *ft*
 - [Mayoral elections mark milestone for English devolution](57fd06b4-b6d8-413e-bdd4-f395503ca6cc.md) · *ft*
+- [Ofcom investigates OnlyFans over children’s access to adult content](f256843e-11e8-4a8b-a52a-a5e56a1f8241.md) · *technology*
 - [Flying taxi start-up Volocopter in crunch talks with investors](d717e201-383e-426d-8fe6-126bf917f251.md) · *technology*
 - [Bridge: Deciding card lower than might appear at first sight, but no less important](22a931eb-6d3d-4d85-a67a-60fa1dd86242.md) · *ft*
 - [Momentum parties and hangovers](89798c02-494a-4cf4-8243-829325fd23fd.md) · *alphaville* (markets, equities)
@@ -91,6 +97,7 @@
 - [Interest earned by big UK high street banks on BoE reserves surges to £9.2bn](9d954577-38c8-480f-ac9a-e9b5aa8263bf.md) · *ft*
 - [Harvey Weinstein will be retried after rape conviction overturned](e936afbe-13e3-40d8-bcef-ed484327d677.md) · *ft*
 - [Trade unions warn Labour to honour pledges to boost UK workers’ rights](a69d3cb2-8cad-4320-a717-135afe4d5d68.md) · *ft*
+- [Embraer explores options for aircraft to rival Airbus and Boeing](dbcac8f2-ede8-46ff-982f-a30a144300ee.md) · *ft*
 - [Manchester’s Co-op Live arena cancels opening concert a third time](204231e8-6125-4f21-8db1-3a5b8ec5bc61.md) · *ft*
 - [FTC accuses ex-Pioneer boss of seeking to collude with Opec](aac55afc-78a2-415b-bb1b-b6118fa5e2eb.md) · *markets*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](02554077-9f6d-4ea2-9358-5238e2f902f6.md) · *ft*
@@ -134,6 +141,7 @@
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](e06c63d1-5d06-4e07-b271-6606af8de300.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](e134ec00-d838-45f3-be53-13e5c8571905.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](ed98ecdd-524b-4663-922b-c36b82204437.md) · *ft*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](f642b129-4eb5-4b42-b6bd-bce18cd081b5.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](fd1973bb-fce1-4f9a-81b5-935765d78fbc.md) · *ft*
 - [Letter: Taking back control, but not as Leavers envisaged it](26e9dd5d-64b4-4912-aa8a-487a0135c3bc.md) · *ft*
 - [FT Crossword: Number 17,723](30a62fba-e8d7-4aa4-ba6b-9de05206a3bd.md) · *ft*

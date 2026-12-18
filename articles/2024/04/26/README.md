@@ -1,6 +1,6 @@
 # 2024-04-26
 
-128 articles · [April 2024](../README.md)
+139 articles · [April 2024](../README.md)
 
 - [Letter: Recalling some Bernanke predictions as Fed chair](f9b682af-f192-41e9-b770-2e4bfdaa5431.md) · *ft*
 - [Letter: Financial services has a class ceiling problem](806dc479-f6a1-4f12-b1d2-b8a477f54c4c.md) · *ft*
@@ -8,14 +8,17 @@
 - [Letter: The import of Moderna’s Africa vaccines reversal](338d7290-79a5-43ea-bd58-a12027291282.md) · *ft*
 - [Letter: Europe wants Biden to lift the pause on LNG projects](279b59fc-377b-4411-a651-4505bbf5b58e.md) · *ft*
 - [Letter: EU competitiveness needs single market to live up to its name](9182beeb-1f5c-4531-b604-ed1644b6dd64.md) · *ft*
+- [Letter: Why it’s premature to write off Hong Kong](55cb0ea7-b403-4576-9e9c-f0a2658921df.md) · *ft*
 - [West gives billions to Ukraine as society put on ‘war footing’](103170b6-ae68-4cb4-a893-521b1e86a7e3.md) · *ft*
 - [China’s EV supply chain dominance risks ‘collapse’ of US subsidies, warns South Korea](7a7ba474-7068-46fc-89da-19d87e83f9d3.md) · *technology*
 - [Sequoia commits to backing Elon Musk’s xAI start-up](fc8355e6-3219-4681-a4da-73feca50cd8a.md) · *technology*
 - [US High School Economics class: Luxury car sales plunge as buyers put off by South Korea’s neon green licence plates](b818ddd2-5359-4289-8756-677306c11961.md) · *ft*
 - [Labour plans to retain key private sector role in Britain’s nationalised railways](97d22b91-8cb0-4e98-b277-50d03a4d2fdf.md) · *ft*
 - [A mining industry mega-deal](9a268365-f997-44fb-a856-cd2de6ac061b.md) · *ft*
+- [Culture chat: Is Taylor Swift’s new album too much?](8812c530-dc72-48fb-8767-6445744cceca.md) · *ft*
 - [Charles Schwab eyes UK rollout for US-domiciled ETFs](d70e7fca-a935-43eb-9405-4f317161d265.md) · *markets*
 - [IG Group clients hit by refund errors](a5a34e16-0eec-4dbc-932d-69b239cee6ff.md) · *ft*
+- [Fadi Kattan’s paean to the food of Bethlehem](969e70a9-30ae-43e6-baae-69f6a3eb376e.md) · *ft*
 - [Push for plastic waste credits at UN treaty talks](30eace18-8e10-4088-b94b-9f1b5f6c5aa4.md) · *ft*
 - [Have you got five minutes to talk about investing?](17e29364-a5af-444d-b2a7-d9f106c7c972.md) · *ft*
 - [Reform UK’s unusual structure with Nigel Farage in the middle](4059c92f-9bb3-484a-b8aa-e42f5c5cc797.md) · *ft*
@@ -55,7 +58,9 @@
 - [AI service providers mine a rich seam of demand for efficiencies](b86d00b1-e4c1-4ea7-8c89-940946f7ee6b.md) · *technology*
 - [Shopify sets its sights on big-ticket clients](5298ec2a-aba0-44fc-bcaa-7fd8a7799c2d.md) · *technology*
 - [Latin American developer outsourcers capitalise on remote work boom](9a9bbb9c-8995-4025-a364-c92d0ad3e2b4.md) · *technology*
+- [Demand for renewables powers growth at Brazilian ethanol giant Raízen](9ea8013b-ce48-4f05-9b7a-f3960661cbe5.md) · *markets*
 - [The eyes in the sky fighting climate change, one methane leak at a time](1da5b92d-94ec-4d3f-b058-8daf8966377a.md) · *markets*
+- [Its blockbuster cystic fibrosis treatment costs $300,000 a year. Now Vertex wants to solve the opioid crisis](39ed9ca1-e49b-48cd-ac6d-acb4b9744432.md) · *ft*
 - [Nomura profits soar as Japan’s stock market breaks bubble-era record](1b2ec092-ed94-4624-9c8f-3a80e76b894a.md) · *ft*
 - [Former PR adviser handed 3-year insider trading sentence in ‘breakfast trust’ trial](c4de1a56-780e-48d1-aff5-e4458edba4c1.md) · *markets*
 - [Why Boeing’s cash woes could merit an industrial policy lifeline](ff785adc-e23e-4e3a-b99d-28772e941066.md) · *lex*
@@ -81,6 +86,7 @@
 - [FTAV’s Friday charts quiz](cf65f9ea-c245-4430-b1fd-31d5633b5f1a.md) · *alphaville*
 - [FT Weekend Quiz solutions](18fdc729-1a1d-460a-97bb-13890a489443.md) · *ft*
 - [Changpeng Zhao and the art of persuasion](d45251e6-a7e6-4bbe-9f52-bc21ab67dfbe.md) · *markets*
+- [FT Weekend Quiz: Apple iPod, Cantharidin and ‘Abbey Road’](74e4fa9a-7f2e-45ce-a681-c0d987d9d7b6.md) · *ft*
 - [FT Weekend Magazine Crossword Number 688](272554ec-c08f-43f6-a0af-e965f2cc1455.md) · *ft*
 - [G7 to target sixfold expansion of electricity storage](ffd38d2b-4679-42e6-a883-3063cfbca716.md) · *ft*
 - [Federal Reserve’s preferred inflation metric rose to 2.7% in March](2fa937d1-d7ad-462b-ab68-209506565d90.md) · *ft*
@@ -90,6 +96,7 @@
 - [Tesla’s biggest problem: cars](485109f3-9118-4d75-a202-58bd2b89da45.md) · *alphaville* (technology)
 - [Is it too late to invest in the gold rush?](69d46a93-916c-4044-a3c4-f1b5bad2e412.md) · *markets*
 - [Abu Dhabi-backed RedBird IMI set to withdraw from Telegraph takeover](5b8f3b04-eef2-409f-8566-2298a68e6ddd.md) · *ft*
+- [Two British men charged with helping Russian intelligence in London arson attack](7f5afb14-802c-4263-a76e-4782ab88bda2.md) · *ft*
 - [Do you have a plan to retire early?](acf6c860-8922-43a2-a3c3-875ce4b7448c.md) · *ft*
 - [Corporate insolvencies in England and Wales fall in March](677348b0-292b-4a99-9712-7ca20694444d.md) · *ft*
 - [Hermès soars and Kering stumbles in widening luxury divergence](e1bf5e73-dbc3-41e7-a7bd-70f2d69a5df4.md) · *ft*
@@ -97,6 +104,7 @@
 - [HMRC’s struggles pose ‘a threat to tax compliance’](7814c803-40e2-4ac4-adac-017979606d30.md) · *ft*
 - [The Lex Newsletter: AI spending plans are spooking the market](bcea7079-6910-4a3f-8d16-80015babfaf7.md) · *lex* (technology)
 - [Darktrace exit snuffs out another light on the London market](3b01781f-f68a-4886-962f-f6051c7808be.md) · *lex*
+- [Scotland’s first minister confident he will win no-confidence votes](9e7a1919-ccdf-4aba-9f01-bf46f3bc268e.md) · *ft*
 - [Two founders of Teesworks regeneration project hit out at mayor Houchen](1e5fcef9-4bbf-4163-9b01-6d13cc838f98.md) · *ft*
 - [A glorious time capsule of Tuscan life](076ea79e-dc42-4c84-a8ce-807f335a25e6.md) · *ft*
 - [Spring has been fast, slow and grim for gardeners — but glorious too](e3c5db32-8a4b-4b18-9e78-fa141329390e.md) · *ft*
@@ -111,8 +119,10 @@
 - [Rejoice! Voyager 1 is back from the dead](d1bc2533-1c5c-414d-b08c-6f0239b9436f.md) · *ft*
 - [BHP’s move for Anglo signals fierce battle for resources vital to green transition](bf78d1ea-4135-4737-a4b0-c3fdfea79e3e.md) · *ft*
 - [With Trump in court, can Biden take control of the election?](74f85659-27b0-4332-a840-046a9909ae15.md) · *ft*
+- [Relative measures can be absolutely wrong](7f0d8140-ee06-4a51-a35a-bc1cab5ec4cf.md) · *markets*
 - [US data blurs the picture for bond investors](202c4e5a-15f0-425b-b688-c00a1b0ce39c.md) · *equities*
 - [Joe Biden agrees to debate Donald Trump after weeks of uncertainty](d63c29a5-819d-4631-b1c9-1ff01e1e6b7a.md) · *ft*
+- [Warren Buffett’s real estate brokerage to pay $250mn over commission lawsuits](86da53d4-0a7b-4e24-9946-124bc7014d96.md) · *ft*
 - [US to rush Patriot missiles to Ukraine as Pentagon builds up support](bfd54fd8-de16-4a5a-97e7-14c701e9520f.md) · *ft*
 - [Tickets for Labour conference ‘business day’ sold out in hours](e64698c5-4a09-49f4-9157-2d26a46a9903.md) · *ft*
 - [‘Terminator’ creator James Cameron says AI could replace him — but not Schwarzenegger](37a8e470-1521-4ba1-a40d-e2880da9aceb.md) · *technology*
@@ -130,3 +140,4 @@
 - [Transcript: Chinese spying claims in the UK — and beyond](3013d4b7-2427-4ec2-a2b5-d8ebc40acab2.md) · *ft*
 - [Deutsche Bank braces for €1.3bn hit to profits from Postbank litigation](2013f39b-0050-485c-9b19-538be138cba5.md) · *ft*
 - [FT Crossword: Number 17,719](bf021d66-8563-40c2-851f-9c859e152fea.md) · *ft*
+- [FT Crossword: Polymath number 1,280](8803b907-d889-4a33-878c-b969ae1b5b15.md) · *ft*

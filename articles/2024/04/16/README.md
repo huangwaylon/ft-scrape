@@ -1,6 +1,6 @@
 # 2024-04-16
 
-152 articles · [April 2024](../README.md)
+156 articles · [April 2024](../README.md)
 
 - [Letter: Starmer and Reeves not ‘winging it’ like the Tories](248c4885-7007-4056-a02d-59f30c50ea81.md) · *ft*
 - [Letter: FDIC has a short memory](11d3b41b-1c7c-4097-9845-34a92f8ab1c3.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: UK non-dom change will drive the rich away](4788b507-be9b-4aab-9fbc-3866b51ff5dc.md) · *ft*
 - [Trump hush money trial begins in New York](4e43a103-68cc-4d8a-b1ce-ba91009e451f.md) · *ft*
 - [US Speaker Mike Johnson says House will vote on Ukraine and Israel aid this week](8ca3ba57-328d-4f01-9ea9-c24653cd3f83.md) · *ft*
+- [China’s bubble tea brands look to create a stir overseas](7cd22551-22cb-4777-8d4d-e79be48f143d.md) · *ft*
 - [Manufacturers need to face up to new wave of Chinese competition](9feb754c-d1c1-4b3b-8e4a-c09c240d1179.md) · *ft*
 - [China’s economic growth hits 5.3%](211467a7-5f5f-4cc7-b6fd-cd4a34eb582e.md) · *ft*
 - [Business school teaching case study: can green hydrogen’s potential be realised?](c6dbcc6c-cc25-404e-b887-253f10ec2d6b.md) · *ft*
@@ -22,6 +23,7 @@
 - [Inside CVC’s tortuous decision to go public](73f0f3f3-0a75-48e2-8753-a6dc34a88033.md) · *markets*
 - [‘Trump did this’: abortion ruling hands Biden opening in Arizona](66ff9c94-4499-43b4-8066-f767052bbf79.md) · *ft*
 - [German watchdog finds EY’s Wirecard audits grossly negligent](e62993ad-3fd2-4c19-bed2-5f015d7afa1d.md) · *ft*
+- [2054 — a sci-fi novel on the age of ‘non-order’](6d6e80cd-466c-4607-9d45-0477437da635.md) · *technology*
 - [Princeton endowment chief sees ‘worst ever’ private equity liquidity](cc6601df-4663-43a0-87b2-822eaabe4a81.md) · *markets*
 - [It’s time to lift the veil on incompetence](12ef8c84-ab99-4620-910a-26b778c71891.md) · *ft*
 - [Alejandro Bataller: life on the longevity frontier](58f3637a-df3f-4188-843c-6efabef3383c.md) · *ft*
@@ -67,6 +69,7 @@
 - [Israel has no good choices on Iran](c70646fa-dc6a-473b-8b35-d7fd2a50da7e.md) · *ft*
 - [Mehek, Sadler’s Wells review — a passionate May-December dance-romance](8bdbecac-bf1e-4b16-9885-5fb96629713e.md) · *ft*
 - [US to grow at double the rate of G7 peers this year, says IMF](3b819571-662d-4185-9ca5-c7e682b55700.md) · *ft*
+- [Curtain rises on Donald Trump’s historic criminal trial with dozens of jurors rejected](6d8c95a5-a393-41ad-952d-2be2419ba26b.md) · *ft*
 - [Ex-Shell CEO van Beurden joins KKR to advise on green investments](10cb4fc6-076e-4bd6-b9f5-c23c0dff3e35.md) · *markets*
 - [Brazil seeks to weaken fiscal targets it set only a year ago](14e6a4d4-8be7-46cf-bb51-8445b0e85dc1.md) · *ft*
 - [US Republicans aren’t good at nationalism](05d2d9e4-25dc-4d8f-810c-8ec26bb77c1d.md) · *ft*
@@ -87,6 +90,7 @@
 - [TGI Fridays’ US operations to have London listing](33695565-7667-4e63-83c1-a0494aecebda.md) · *markets*
 - [Andreessen Horowitz raises $7.2bn and sets sights on AI start-ups](fdef2f53-f8f7-4553-866b-1c9bfdbeea42.md) · *markets* (technology)
 - [Austria investigates René Benko for fraud](f9abb855-acfe-48a5-a00b-5666af225f6a.md) · *ft*
+- [European far right condemns move to ban Brussels conference](70291bc6-7cd8-4d4e-97bc-2e2904b16222.md) · *ft*
 - [Hardline Republicans balk at US Speaker’s Ukraine aid plan](a15e61af-455d-4080-9a76-6f6a65ab8fd2.md) · *ft*
 - [Ukraine creditors form committee as Kyiv seeks debt restructuring](56205cc4-16c3-4be4-aa69-d13f342c619a.md) · *markets*
 - [Crises are eating into development funding](3bb91a00-9a92-4f71-9719-c98e092e89fc.md) · *ft-view*

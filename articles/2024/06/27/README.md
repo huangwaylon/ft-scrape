@@ -1,15 +1,46 @@
 # 2024-06-27
 
-11 articles · [June 2024](../README.md)
+42 articles · [June 2024](../README.md)
 
+- [Letter: Will business bosses regret Faustian pact with Trump?](bb0a6ebf-60a3-453f-b18a-38450337fd51.md) · *ft*
+- [TDK chief fast-forwards from cassettes to AI and solid-state batteries](64bf7165-9745-41b5-9f60-934b456a1e4b.md) · *technology*
+- [What Savanta’s survey revealed about wealthy investors and their advisers](4bc09653-5451-42de-a821-e3fbb0fb67d4.md) · *markets*
+- [Sotheby’s sale underwhelms in quiet summer season](5a512fe6-9113-4cf8-a774-692bfc230128.md) · *ft*
 - [AI-focused ETF to be first European fund launched on Goldman platform](4c791ede-85bc-400e-bf60-0f6cb8c0ed2d.md) · *equities*
 - [Did the ECB ease too early?](a5deb248-7b8a-43ee-a44a-d435df66eb11.md) · *alphaville*
+- [Will Meloni crash von der Leyen’s reappointment party?](5515b864-b6e6-43c0-961c-73a4102becc0.md) · *ft*
+- [Transcript: US foreign policy under Trump 2.0](5b23114a-50b7-43e7-8da9-e51ebef8b792.md) · *ft*
 - [FTAV’s further reading](6e0b944e-4ddd-455f-8cb1-7424e627528d.md) · *alphaville*
 - [Fiscal responsibility should scare investors](3a39c9f9-167a-43dc-8f05-c9555e4084cc.md) · *unhedged*
+- [UK election updates from June 27: Farage disowns Clacton campaigners after racist and homophobic remarks](54b0a206-ce4d-408d-8544-a93316f26054.md) · *ft*
+- [UK election updates from June 27: Farage disowns Clacton campaigners after racist and homophobic remarks](6803ccf1-4c78-4e55-86d5-29c6e4db2ee4.md) · *ft*
+- [UK election updates from June 27: Farage disowns Clacton campaigners after racist and homophobic remarks](7054969f-70da-434f-9824-e1e0dc25a0ed.md) · *ft*
+- [UK election updates from June 27: Farage disowns Clacton campaigners after racist and homophobic remarks](8fd8c4e8-72ea-4e91-921f-fa534f0d4725.md) · *ft*
 - [A cooler uranium market means dealmaking for miners](39edf6a1-3686-4885-9342-3305599c307f.md) · *lex*
 - [This Citigroup turnaround still has a way to go](24e1e9cb-3634-45bc-8794-cd3bbc06747f.md) · *lex*
+- [FT readers respond: Wealthy non-doms plan to leave UK](7905a029-838f-4fff-86e9-e9bf912276aa.md) · *ft*
+- [How to tax the ultra-rich the same as you and me](40d6d30a-1568-4b3f-bcb3-f64e37d2ec9f.md) · *ft*
+- [Teens lack financial literacy and maths skills for digital economy, OECD report finds](cbd46c42-9729-41ee-bc3e-16016924b779.md) · *ft*
+- [Centrist leaders seek to appease Giorgia Meloni at EU summit](871905ac-1b46-4924-b24a-114f42fe90d2.md) · *ft*
 - [Is Gap getting its ‘Kenergy’ back?](6fd6d879-9d6c-469e-856d-6db0bfae2e72.md) · *lex*
 - [The rise of the robots: charted](fcc917ab-5b12-4222-901a-6922f1d6894a.md) · *alphaville*
+- [New EY chief rules out reviving plan to split Big Four firm in two](5532b2dd-c7b4-4d04-b433-2ad30052ebfb.md) · *ft*
 - [What the Dutch central bank tells us about Bidenomics](712d40eb-009f-4a6a-a786-57bf709001bc.md) · *gillian-tett*
 - [Why is insider betting even a thing?](dff58cfc-9069-41f3-9ce0-8eaf10050d4e.md) · *alphaville*
+- [The Trump-Biden debate as it happened](05deb97b-e76b-4600-886e-1fae55493e8b.md) · *ft*
+- [The Trump-Biden debate as it happened](20574e46-139a-4027-997a-2bb2ad3aa953.md) · *ft*
+- [The Trump-Biden debate as it happened](21edc805-d540-4663-8bd0-b807f2d3107c.md) · *ft*
+- [The Trump-Biden debate as it happened](23be4999-d97a-4fec-ae47-cf6f15e6dd9e.md) · *ft*
+- [The Trump-Biden debate as it happened](24befbe0-660d-4a56-98e4-3d7236c24368.md) · *ft*
+- [The Trump-Biden debate as it happened](26da4b83-2341-4d5b-97a5-bfbc500bc8a4.md) · *ft*
+- [The Trump-Biden debate as it happened](35c07064-0a5f-48d3-9ed9-7af6312f3bd6.md) · *ft*
+- [The Trump-Biden debate as it happened](39789946-e938-4cf3-8407-4fb08c560fd6.md) · *ft*
+- [The Trump-Biden debate as it happened](3d55076d-f372-4ebc-9dad-6b8c3f920d79.md) · *ft*
+- [The Trump-Biden debate as it happened](566e20ea-346c-4ebb-af3a-85525b51afa4.md) · *ft*
+- [The Trump-Biden debate as it happened](5b19d9cf-236d-4927-8e3a-9519d783cded.md) · *ft*
+- [The Trump-Biden debate as it happened](5fa5b7c7-2ec9-467a-a5cf-c65ef188f225.md) · *ft*
+- [The Trump-Biden debate as it happened](f35a958b-53ba-4c43-b8ea-dc977c52fd1b.md) · *ft*
+- [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](31807114-96c7-4941-b2ff-56e9b9212860.md) · *ft*
+- [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](3d3ef78d-ea97-43c9-8106-9e7c7ceed6f1.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](b73b0ef4-3e1f-4bf7-90dd-6c1774277665.md) · *equities*
+- [Who is winning the White House race — Biden or Trump?](b752b90f-9136-41b4-b732-576b8aceb1c9.md) · *ft*

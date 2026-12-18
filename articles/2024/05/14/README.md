@@ -1,6 +1,6 @@
 # 2024-05-14
 
-101 articles · [May 2024](../README.md)
+128 articles · [May 2024](../README.md)
 
 - [Letter: A Canuck’s breakfast blues](efaad52f-6b7f-4046-af7d-51f20d8f0b87.md) · *ft*
 - [Letter: Not quite the end of the road for dirtiest fossil fuel](1dc1d106-bb61-4ff4-b935-9da1c7cae89c.md) · *ft*
@@ -13,6 +13,7 @@
 - [Letter: Why China’s macho office culture is revealing](cc81135f-08a0-4d77-b844-ac57e080c3fb.md) · *ft*
 - [Norrsken closes €320mn impact investing fund to hunt for unicorns](689c13c7-cafd-43f5-ab85-db3fff480a43.md) · *technology*
 - [Moldova defies Russia with EU security pact](e696f2db-7f7f-484a-b985-a4d299cccc7f.md) · *ft*
+- [New medical technologies are here. But when will they reach your GP?](87d1225b-1581-4e34-a570-375fc9f54a45.md) · *technology*
 - [T+1 will not be a ‘slam dunk’ for ETFs, industry insiders warn](43f153c9-3e0d-4f1a-b9eb-8a68557f736f.md) · *markets* (equities)
 - [Putin’s trip to China may show US threats are wishful thinking](d02df846-e6ab-4349-8ad3-00794a674a59.md) · *ft*
 - [Long Island — Colm Tóibín’s irresistible Brooklyn sequel](11481930-f19f-4527-853e-6cfacc10ca30.md) · *ft*
@@ -24,17 +25,26 @@
 - [Chinese car executive calls west’s claim of overcapacity a ‘fake concept’](436d9af7-f86c-429e-8f94-03067d043ef7.md) · *ft*
 - [Sarah Agha and the Arab Film Club: stories that speak to a global audience](53412d29-673e-402a-8640-f400f2c7504d.md) · *ft*
 - [How Iran has quietly fixed the race for the next supreme leader](062b8f39-1ce9-420a-83d3-8598342e8089.md) · *ft*
+- [Vladimir Putin revamps Russia’s creaking war machine](eade30f2-c322-4eca-a9e3-c6108a2063c7.md) · *ft*
+- [Investors place record £300mn bet against BT](b9bcd8d3-73a2-45ba-9e52-1195ae5ef1ed.md) · *ft*
 - [Saudi Arabia scales back flagship projects](f895c60a-8a36-4552-ba76-7a7ca0fec719.md) · *ft*
+- [The hunt for the missing Greensill billions](cfd30683-5008-47f7-8e2a-8a09fbd01bdb.md) · *ft*
 - [Transcript: Indonesia’s nickel is a gold mine](f9e00fb0-c7c1-42c8-b5f2-4c2934b70466.md) · *ft*
 - [Accountant shortage prompts US plan for quicker path to qualification](b6562303-cfda-4c6e-bb7b-8fe6e092bb01.md) · *ft*
 - [Transcript: The Five-Minute Investor from Money Clinic — The power of compounding](a8815161-8383-40ca-9ddc-556f0e38d953.md) · *ft*
+- [Transcript: China tech — Shenzhen speed](6df5a830-a431-4908-8236-bb7c5ba7244a.md) · *ft*
 - [Unite against the right, urges EU far-left leader](1877bdd9-c9d3-45f4-9c57-d40138b475a1.md) · *ft*
 - [Good Kitty or bad Kitty?](f4b7e264-4c77-453b-bb90-b1ab0e807138.md) · *unhedged* (markets)
 - [Blinken promises Volodymyr Zelenskyy more support as Russia gains ground](0cc5ee0a-8303-4c32-b86f-4b9531edb6f6.md) · *ft*
+- [FTAV’s further reading](5389b607-4522-45f0-8d46-76d270748f7b.md) · *alphaville*
 - [Anglo American plans break-up to thwart £34bn BHP bid](f7487018-726e-4854-8165-dda1612e893f.md) · *markets*
+- [UK wage growth stays high despite hiring slowdown](79f5c91a-8959-4252-bf8c-28610f3564be.md) · *ft*
 - [Narendra Modi launches candidacy in India’s marathon election](c3cdf763-006d-4b41-905d-231570259ebc.md) · *ft*
 - [Uber to buy Delivery Hero’s Foodpanda Taiwan business in $1.25bn deal](49069dd9-f8b7-427d-a180-b6468202bb12.md) · *technology*
+- [Sunak’s latest relaunch is daft](ac026a3e-1e3a-4741-82a9-ff0efc46a807.md) · *ft*
+- [In European tech, regulation vs innovation is a spurious debate](5061fcf7-4b65-43dc-bad3-a12de1df6a3e.md) · *lex* (technology)
 - [Users of Novo Nordisk’s Wegovy sustain weight loss for 4 years, new analysis shows](6eebd4d3-5f20-43e1-84d3-475a117d5fa9.md) · *ft*
+- [UK orders up to six new warships for Royal Marines](fff9df34-6447-40f1-8766-f651e90bf451.md) · *ft*
 - [US sharply raises tariffs on Chinese EVs and semiconductor imports](972cabfb-f587-4cb3-ab21-ec3380b049da.md) · *technology*
 - [Rishi Sunak unswayed by warnings against scrapping graduate visa](f3768fc0-ef4a-4b62-8da2-d13e6f29758d.md) · *ft*
 - [Putin to visit China as Beijing plays key role in supporting Russia](f4c550ad-f8bf-458d-869e-f257587c5b70.md) · *ft*
@@ -46,8 +56,13 @@
 - [Strong UK wage growth, but in line with Bank of England thinking](a62a82d1-836c-480b-ac8c-f45a9e15fabd.md) · *ft*
 - [Arise, bioship](d9a258d6-1f6d-453b-aa4c-95048b999372.md) · *alphaville*
 - [Inflation’s rental risks](811f3bf2-29bf-49f4-8be0-8c3f2d67dc02.md) · *ft*
+- [Sumitomo lined up for Shetland subsea cable contract](a449a843-c065-4072-9a30-5153ce474ce8.md) · *ft*
+- [How to Become Famous — why do the chosen few hit the big time?](6a3a1f24-23d1-4709-9a5b-5de921c4cfe3.md) · *ft*
+- [Tencent profits soar on its online advertising boom](e61d64ea-449d-4554-b4bf-e9cc87bb334a.md) · *technology*
 - [China poses ‘genuine and increasing cyber risk’ to UK, warns GCHQ head](22249735-29ed-4902-8a43-482943ae3323.md) · *technology*
 - [Georgia adopts Russia-style ‘foreign agents’ law](8b3222ed-7eb3-4ac3-bd65-b32758b33dff.md) · *ft*
+- [Defiant regional leaders resist the road map to EU membership](c72f0ab8-afe7-4a73-997a-4ab988b611ec.md) · *ft*
+- [Michael Cohen: Prosecutors’ star witness in ‘hush money’ case](3db2d3a4-7d30-4af2-b2ee-c2335062290d.md) · *ft*
 - [$2.2bn Africa cooking stove plan includes funds from oil and gas groups](8ba9004c-7729-4bf3-a375-d7374919d687.md) · *markets*
 - [Stellantis dealerships in Europe to sell EVs made by Leapmotor](2f07af71-dd3d-4b63-9661-65b6b9a1f90d.md) · *ft*
 - [The ranking: Africa’s Fastest Growing Companies 2024](a1bc5d2e-046e-499b-b27e-4d057f9d8477.md) · *ft*
@@ -58,26 +73,35 @@
 - [Francis Bacon by Michael Peppiatt — portrait of an elusive and enigmatic genius](4b0a67a1-d92c-4538-91c6-318514a0577a.md) · *ft*
 - [Amazon Web Services chief steps down amid AI race with rivals](8312c751-cc47-4037-a58d-770c2b89ab41.md) · *technology*
 - [Trump allies flock to his side for Michael Cohen’s ‘hush money’ testimony](5723e816-fc39-4b9d-94b6-3c18267f2c49.md) · *ft*
+- [Where does a city begin — and where does it end?](280904c2-2eb1-4171-b3f3-c63a03721972.md) · *ft*
 - [Tesco chief’s pay more than doubles to £10mn](3e9be519-8f8f-4eac-9316-19e23506b84e.md) · *ft*
+- [Investors shun real estate as higher for longer fears bite](2f638b39-bf6e-496c-9b8a-c37f11ee6dcc.md) · *markets*
 - [Iran open to ‘serious dialogue’, says UN nuclear chief](d5e07404-2fed-4f60-ba11-59e6734665c2.md) · *ft*
 - [Roaring Kitty’s meme stock investors cannot save AMC](69f1ed58-4654-491d-93ef-e76db0eb9a06.md) · *equities*
 - [Boeing’s 737 Max deliveries slow down after door panel accident](a5425209-a898-447f-91b6-ab4155f8e45c.md) · *ft*
 - [How graduate visa scheme helped attract foreign students to UK](43e37452-23ec-4374-b8de-25817d8d2673.md) · *ft*
+- [Introducing: The Economics Show with Soumaya Keynes](72303a1d-8774-4ca1-9494-616164c65fe6.md) · *ft*
 - [Fed’s Jay Powell hints interest rates will stay high as US inflation lingers](d1221cb9-9e5a-4512-9fef-4cc744a307fc.md) · *ft*
+- [Britain’s mighty Treasury needs to change](3d678d51-1916-4244-99b4-615e69c600fb.md) · *ft-view*
 - [Anglo’s drastic plan to fend off BHP](beaaa9cc-9169-4834-bcc7-caeea15dade1.md) · *markets*
 - [Citigroup executive responsible for implementing thousands of job cuts quits](16df0eba-db72-469e-9c45-2ed127e36523.md) · *ft*
 - [Google advances AI vision with launch of Project Astra assistant](fc2f9c44-76ad-4f00-8f1a-e15d268660f2.md) · *technology*
 - [Dairy me, now the CFTC wants a piece of the $191mn Cowzi scheme](26301bbf-bedd-48c9-8857-e467054d3802.md) · *alphaville*
 - [Court hears of alleged plot to attack UK Jewish community](29934c1e-8b11-42ab-9c3a-4e2c4863a5b0.md) · *ft*
+- [‘This is Bill. Bill Hwang’: US jury hears founder’s call to Archegos lenders](c20356d8-5545-47d3-9759-b1f183b7087f.md) · *ft*
 - [UK unions back Keir Starmer over workers rights’ package](cd342290-35d3-4234-ac92-f93a21fc8efb.md) · *ft*
 - [Fate of American West’s land crossings goes before appeals court](c81f1f60-21fa-4dcc-99a6-c8950e7db5f7.md) · *ft*
+- [US imposes sanctions on entities involved in Raiffeisen’s aborted Oleg Deripaska deal](5b2ea525-efa6-4c83-9efa-2b631b6a796e.md) · *ft*
 - [Labour faces non-dom ‘black hole’, Tories claim](4ff2deb2-9670-41ce-98e2-fbc855c76899.md) · *ft*
 - [Novo Nordisk to test weight-loss drugs’ effect on alcohol use and liver disease](039dfeb8-fdee-4e22-bd2f-07b247b2a968.md) · *ft*
 - [Why Washington’s new tariffs on Chinese clean tech goods matter](8a8588b4-d8c6-4460-8222-5b27535bded2.md) · *technology*
 - [GameStop again?](2353ddae-cd2b-49d9-8b51-a59e609080c1.md) · *ft*
 - [‘We couldn’t find people to work’: Co-Op Live investor blames labour shortages for arena woes](5f3f9a22-1eac-46a4-be35-14894ff1e9c8.md) · *ft*
+- [AfD leader in Thuringia convicted of deliberately using Nazi slogan](30c33cd6-010f-4e61-b54a-f85224ba4375.md) · *ft*
 - [Transcript: GameStop again?](8ff4042f-7ee2-46b7-b4d3-f6b7eb52ebe2.md) · *ft*
 - [FirstFT: US urges Arab states to join peacekeeping force in postwar Gaza](63b9a544-4de1-4550-9e0f-184ff28b75c8.md) · *ft*
+- [How to slow down but achieve more, with Cal Newport](3ddbfcbb-7fa5-492c-b7b7-67675be7bd8a.md) · *ft*
+- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](062a1f74-31d5-44c8-8322-600d375d1aae.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](0962120a-7e37-4164-95d0-d567dff9798a.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](13df5690-2281-4af2-b4b9-27167214897d.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](1b5e70c6-a807-4c19-bf05-c6c9a7bbfe46.md) · *ft*
@@ -100,6 +124,9 @@
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](c0a5043b-f5a3-44fd-9004-8a1a39b17900.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](c5cc97b0-53f0-4b52-af36-6b3dd53cddd3.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](c9075c81-b101-45b4-9f94-533389e8d044.md) · *ft*
+- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](ca2ce83a-644a-4eb1-b606-1ac8ecffffbd.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](ed9c5da0-7ee2-4b88-aa64-99484f05e8de.md) · *ft*
+- [FT Crossword: Number 17,735](93332dae-f29a-48cd-86c3-f4d558c6398a.md) · *ft*
+- [UK lacks skills and capacity for big infrastructure projects, MPs warn](85486b00-7344-4ff5-8f74-f10405667627.md) · *ft*
 - [Taxpayers spent ‘800 years’ on hold to HMRC, says UK spending watchdog](1f9f7b78-8e15-4a07-be00-99275905db71.md) · *ft*
 - [OpenAI co-founder and chief scientist Ilya Sutskever departs](ca009a44-d115-4e6d-9c0f-b4ec2f006084.md) · *technology*

@@ -1,6 +1,6 @@
 # 2024-04-28
 
-87 articles · [April 2024](../README.md)
+92 articles · [April 2024](../README.md)
 
 - [Sunday Number 39: News Puzzle](3217d3e6-12ee-4d92-8236-98f1db18d566.md) · *ft*
 - [Big ambitions for levelling up UK show only partial progress](b95087e0-1771-4223-a8d4-f27a3e66e710.md) · *ft*
@@ -19,7 +19,9 @@
 - [Jupiter to retain £500mn of departing star manager’s fund](a824727a-cbd0-4331-b2d6-cd25fd68909f.md) · *markets*
 - [Four sensational Scandinavian escapes](9ec4617b-bc80-4de0-8b94-1321c6ff37a2.md) · *ft*
 - [Be a team player: bring all your selves to work](433f3a33-9a5d-4f6f-81c6-998846173a09.md) · *ft*
+- [Cheap solar gives desalination its moment in the sun](bb01b510-2c64-49d4-b819-63b1199a7f26.md) · *lex*
 - [The active commuters making travelling to work a workout](26b552c2-a848-44c1-8b70-c419280a5a3c.md) · *ft*
+- [What’s a ‘storm’? Butlin’s sues Aviva over definition after flood damage](f0770713-7f78-4d88-af8f-7d12b232927c.md) · *ft*
 - [Venice and the memory of water](67e16b1f-1422-4589-acfa-dd9642fb95ff.md) · *ft*
 - [Is Donald Trump a style icon?](7dd0f33d-c011-491a-a8ef-9b15589e61a6.md) · *ft*
 - [The Algorithm by Hilke Schellmann — why AI really is coming for your job](e27ee51f-ea02-4489-b223-51fed88fd6a8.md) · *technology*
@@ -43,6 +45,7 @@
 - [Is eurozone inflation still falling?](4eb784b3-82ea-427f-961e-87e520221467.md) · *ft*
 - [The pitfalls of a bullish dollar](bae98712-aa96-443c-9f75-e272bedc6f04.md) · *ft-view*
 - [Silicon Valley’s General Catalyst closes in on $6bn fund for tech start-ups](17c03819-4566-4fd2-b0b4-45f5677d8749.md) · *markets* (technology)
+- [Airlines lobby against EU plan to monitor non-CO₂ emissions](91761adf-8f89-4c2c-8545-5278148972b5.md) · *ft*
 - [UK to launch operation to detain asylum seekers](e2beac61-25a5-4baa-8878-907ad7c7f3a2.md) · *ft*
 - [Russian journalists held in fresh anti-Alexei Navalny case](ab82049a-7468-4394-bbb1-116f724cc73b.md) · *ft*
 - [Sánchez case shows Spain’s ethics code vacuum leaves everyone exposed](b4658093-6d48-44f2-9583-3eb66289f359.md) · *ft*
@@ -53,10 +56,12 @@
 - [‘Call My Agent’ producer backed by KKR buys German rival](439a5c2c-f335-43cc-b2fa-f9d59b7f4b1c.md) · *technology*
 - [UK holds local elections and Fed sets rates](b68f759b-3a0c-4d54-8693-1e82e2a3a381.md) · *ft*
 - [Paramount expected to fire CEO Bob Bakish after clash with Shari Redstone](3a29ff51-151a-4b2a-a341-13b487f871a7.md) · *ft*
+- [US executive pay jumps 9 per cent, widening transatlantic gap](819d37c5-b303-46d1-afed-2a188aebf557.md) · *ft*
 - [From bribes to sex scandals, lawyer investigations scrutinised over ‘whitewash’ claims](e1de1ef0-03a4-4213-8d39-4e56dbea5599.md) · *ft*
 - [French government seeks to buy assets from Atos](383147d8-5376-400c-9e0f-ac078902447d.md) · *ft*
 - [FirstFT: Elon Musk’s Tesla teams up with China’s Baidu](4b97f8e2-a444-4683-885b-9071c4eecea7.md) · *martin-wolf*
 - [Correction: Inter­fax](dcac141b-d569-4e5f-9968-6288b6865602.md) · *ft*
+- [FT Crossword: Number 17,720](df03c390-db7e-4947-864b-38b09c305f98.md) · *ft*
 - [Western banks in Russia paid €800mn in taxes to Kremlin last year](cd6c28e2-d327-4c2a-a023-098ca43eacfb.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](15011a0b-0f6f-4cec-be82-f5788e7596ef.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](150d0624-fd64-43f5-b8fc-2c9884dbdc81.md) · *ft*

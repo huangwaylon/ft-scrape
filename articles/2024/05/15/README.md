@@ -1,19 +1,25 @@
 # 2024-05-15
 
-101 articles · [May 2024](../README.md)
+115 articles · [May 2024](../README.md)
 
+- [Letter: Biofuels are good, but green hydrogen is better](3f05e3a0-ec81-4af2-820b-dbee7154d091.md) · *ft*
 - [Letter: Not for universities to take moral or political positions](b69a123b-c157-444e-8054-3934fc53d693.md) · *ft*
 - [What Japan’s most profitable policy experiment can teach us](2d66e190-3845-47ac-a764-2c5034a94cf4.md) · *markets*
+- [Letter: Aren’t you giving too much space to Harvard’s donors?](0b29b6ee-85bb-4272-8707-b7ab569b0156.md) · *ft*
 - [Letter: Naming and shaming — there’s no justice in that](88378a5f-e829-4c6c-9a6b-ed8a826ed1db.md) · *ft*
 - [Letter: Central and eastern Europe struggle to achieve convergence](0cd468e1-d458-41a0-84db-96aba48bc9e9.md) · *ft*
 - [Transcript: How to slow down but achieve more, with Cal Newport](10d2c1b9-92ca-4545-ae19-ec89cb5e9cd8.md) · *ft*
 - [China’s SMIC warns of fiercer price war for less advanced chips](935f2102-60a9-40cd-89e1-dedabafe6191.md) · *technology*
+- [Vietnam pledges more energy supply as chip race heats up](01bd70f7-0821-4719-9b0a-8f11f3466135.md) · *technology*
 - [Mass sick leave tests Tata’s overhaul of Air India](666d863c-053a-4143-8a7c-f2d69b557b5b.md) · *ft*
 - [YouTube blocks videos of Hong Kong protest song deemed seditious](431440e8-0db7-4266-a65d-17f13d2bc405.md) · *ft*
+- [Brazilian government ousts Petrobras chief after dispute over dividends](e20f2fb7-4fa6-453c-8d98-02a11b2777da.md) · *markets*
 - [Dispatch from Omaha: Berkshire after Warren Buffett](7585b499-c092-46f9-81ea-b0da3521f982.md) · *ft*
 - [Will investors buy Anglo American’s break-up plan?](51bd17e1-a051-4c61-9d95-a1e328f76342.md) · *ft*
+- [A turbine blade fell off in Norway. Does the wind industry have a quality problem?](00a792d2-d188-46f8-ba67-8c5ddb7c6df7.md) · *ft*
 - [Belo Horizonte looks to tech and quality of life to revive spirits](792be2a4-2ad1-44f4-a582-9f9ffa4251b1.md) · *ft*
 - [Brazilian niobium carves out an energy niche](486100f4-5016-4bc4-b5a8-cd4ef9a19181.md) · *markets*
+- [The governor who is a dark horse for Brazil’s next presidential race](0441ead1-cd7c-419c-af06-584042ab88b4.md) · *ft*
 - [Brazil’s lithium makes its presence known with silvery-white promise](944c61c5-a5f7-42ae-909e-f45eb9dd0f70.md) · *markets*
 - [Brazil’s Brumadinho dam disaster reverberates for mining industry](16b6d5a6-761a-41fd-935f-6b4e11cad32a.md) · *markets*
 - [How to crack the economics of EV charging](0916ea6f-61f9-49f6-a3c8-39ea904ec221.md) · *ft*
@@ -24,11 +30,13 @@
 - [China-Russia: an economic ‘friendship’ that could rattle the world](19eb54ba-f6f7-48ba-a586-b8a113396955.md) · *ft*
 - [Blue Ruin by Hari Kunzru — when artists and capitalism collide](cfc54b13-a644-48e1-8adf-a4a0657aeb8b.md) · *ft*
 - [Joe Biden and Donald Trump battle to prove who can be toughest on China](3d4608a3-7a5f-42ab-86b3-b4a2adbf0e63.md) · *ft*
+- [The expert protecting the legacies of Josef and Anni Albers](066cecd2-c6b4-4e49-91d8-8b6d32a57b0c.md) · *ft*
 - [Al Moudira, a legendary Luxor hotel, is reborn](7703dbea-f36e-4ae1-88a7-bad45240330e.md) · *ft*
 - [EU rebuffs UK attempt to continue collaborating on nuclear fusion experiment](12cf843a-184d-4e50-8818-a57e12464276.md) · *ft*
 - [Private equity’s capitulation is delayed, not cancelled](6b8d8b4f-b023-45a2-b202-7efba6470d04.md) · *lex*
 - [New visa rules force HSBC and Deloitte to withdraw UK job offers](0ec554b3-8f93-463c-b6b2-c21c442a5d19.md) · *ft*
 - [Transcript: Dispatch from Omaha — Berkshire after Warren Buffett](3363d26d-bbf4-4f22-9001-6005ec1b5001.md) · *ft*
+- [Richard Thompson recalls his 1980s solo heyday on Ship to Shore — album review](bd00dd40-3b2c-412d-b722-38c4d2334f82.md) · *ft*
 - [FTAV’s further reading](5f6950fd-feba-4231-be21-0f60fe76abbc.md) · *alphaville*
 - [Dutch coalition talks reach deadline as far right seeks power](3da0f3ac-6f46-46c2-923f-f503c1ee0154.md) · *ft*
 - [A debt crisis at the economy’s edge](8b935a91-725a-4c3b-b03a-962ab6bc37f8.md) · *unhedged* (markets)
@@ -38,8 +46,10 @@
 - [Uber’s food delivery buy should serve up more consolidation](bd48cba9-c368-4343-a9c8-e4fd7391bf66.md) · *lex*
 - [University finances are in dangerous territory](b56f5601-6d99-4835-8ab8-d3058cc70d78.md) · *ft*
 - [EU asks member states to accept severely ill Palestinians from Gaza](b5898c23-0800-4b21-9f40-37b5fbbdb100.md) · *ft*
+- [Vladimir Putin blasts west ahead of state visit to Beijing](098abbd4-0db9-476d-8ed9-a7e4166c2021.md) · *ft*
 - [Bridge: Use of a constructive signal at trick 1 could have prevented defensive disaster](25ea249e-41a8-4ce8-89b8-3a5fc3b82ac3.md) · *ft*
 - [Satellite images show Gazans forced to cram into Al-Mawasi tent city](07202a13-08fd-4a27-b612-50927561b4c5.md) · *ft*
+- [American AI data centres may use as much energy as new US solar farms produce](d4f5b114-d49c-4b6c-9c67-5e5da32e2508.md) · *alphaville* (technology)
 - [America is pulling up the drawbridge](97024f02-c830-4e18-a8cd-4e7b79cbc3b6.md) · *ft*
 - [Can Climate Action 100+ bring back its defectors?](6ae809be-2b87-48e9-bac2-d243155fbb49.md) · *markets*
 - [Undue Burden — the reality for women in post-Roe America](19bbdc58-dec4-44f2-8e65-184ba5cd0ca8.md) · *ft*
@@ -55,15 +65,19 @@
 - [Slovakia’s PM Robert Fico injured in assassination attempt](3508cf1b-2b5f-4cfb-b287-6b41c3641afc.md) · *ft*
 - [Olivia Rodrigo embraces energy and imperfection at the O2 Arena — review](66ddaa73-d950-4133-9746-9fd5e492a037.md) · *ft*
 - [Royal Mail owner ‘minded’ to back Daniel Křetínský takeover bid](ab12233a-0fc2-4da0-b99c-1a3565c196d6.md) · *ft*
+- [Sunak criticised as courts delay bail hearings due to prison overcrowding](d1c04793-533d-4817-af38-7183165241a7.md) · *ft*
+- [Fallen — Everest and the myth of George Mallory](e98fa166-3cdf-4107-97db-fa6fd5cab408.md) · *ft*
 - [PolyAI secures near $500mn valuation in boost to UK’s AI ambitions](928a22ba-1d04-4865-b854-5ebc5e53ea61.md) · *technology*
 - [Raspberry Pi’s IPO should prove a tasty mouthful for London](3aa0b9ad-ab9f-4ec4-8d9a-99c8838f582e.md) · *lex*
 - [Mistrust dogs the UK’s plan for a history of the Troubles](83e5c472-63b7-47a0-8b1d-6f3b411d6b08.md) · *ft*
 - [Israel calls UN a ‘terror organisation’ as tensions escalate over Gaza war](f0945f3c-e4ab-4c04-8e1e-1e6f8397cb2c.md) · *ft*
+- [The Second Act opens the Cannes Film Festival with goofy AI comedy](e4ca5d9f-0e6a-461e-8bb3-7f677aef1d53.md) · *ft*
 - [Decaying hospitals highlight government failure to invest in the NHS](3add9160-2aa5-461c-a6c9-e8e007c2bc28.md) · *ft*
 - [Your boss is not your mother](3af365d8-79b4-4efb-b5dd-7ed8c2fbd9c1.md) · *ft*
 - [The limits of yen intervention](57b5827f-9c2f-4dd0-a83b-859ca9916712.md) · *ft-view*
 - [Beth Gibbons: Lives Outgrown album review — atmospheric folk-rock](f044abb6-de26-4202-8d2b-ca8a813521f8.md) · *ft*
 - [Bad Swiftonomics (Britain’s version)](3cb864da-efef-4153-930c-9bd128081d25.md) · *alphaville*
+- [Glencore chief backs South Africa as Anglo takeover battle rages](ac076f53-809b-431c-9465-efc355369e61.md) · *markets*
 - [Eurostar plans up to 50 new trains and more services to tap ‘huge’ demand](97f7a39b-0536-40e2-bbdd-e1d755418804.md) · *ft*
 - [Google turns to AI to protect users from mobile phone thefts](74c4405a-ecba-4dab-82f4-ca5dc098f281.md) · *technology*
 - [EU under pressure after US levies tariffs on Chinese goods](31575d29-1945-4a90-8640-04967e1d1b2f.md) · *ft*

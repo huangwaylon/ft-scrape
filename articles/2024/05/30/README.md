@@ -1,57 +1,96 @@
 # 2024-05-30
 
-53 articles · [May 2024](../README.md)
+92 articles · [May 2024](../README.md)
 
 - [Let go of your passion if you want to get ahead financially](f7de6e42-ac93-41c4-9c1d-58738c1f6f0b.md) · *ft*
+- [How would Rachel Reeves handle business if she becomes UK chancellor?](a74d0027-ab36-462d-a6f4-1ed5f5af9154.md) · *ft*
 - [Toyota and the Olympic dilemma](3d458cea-b40b-4780-8a94-fee83348f09a.md) · *ft*
 - [Japan’s chip supply chain stocks are still a good way to tap AI trends](4194cb32-05de-4eae-82c8-c8dff99fe78c.md) · *equities*
 - [Internal divisions linger at OpenAI after November’s attempted coup](ccbdff7c-ede3-4d62-968d-189fb0205075.md) · *technology*
+- [Klaus Schwab’s step back prompts fresh questions over Davos](b6058052-159c-475f-bd78-759e778629ca.md) · *ft*
+- [Can WeWork’s new owner succeed where Adam Neumann failed?](06eb3a4d-883d-46bc-bd84-8b3d9af6f55d.md) · *technology*
+- [The Road to the Country by Chigozie Obioma — the brutal reality of war](929ccf20-af31-40ec-9ca1-203d5a591980.md) · *ft*
+- [Markets cannot keep ignoring Trump’s bid for re-election](08a857cd-a44a-4407-a54d-004467f300c4.md) · *markets*
+- [Impact investing vs ESG: which produces the better results?](ab57ab8a-e1d6-4a71-baf8-431e0a25b682.md) · *markets*
 - [India’s venture capitalists seek to verify the impact they make](aaf750c7-4348-435f-b138-a23d67e478b7.md) · *ft*
 - [Composer Judith Weir: ‘To have kept working for 50 years — that has taken some doing’](8dde0e59-0b22-4cf0-85bc-8e449fa492bd.md) · *ft*
 - [Heineken’s India unit says raids and red tape hurt business](e401d2a3-7fd4-4aa9-a454-f49ec2b66be4.md) · *ft*
+- [Sustainability-linked bonds falter amid credibility concerns](1150763c-dbea-4650-8a54-32f893025c57.md) · *markets*
+- [‘They gave me $40 and a bus ticket’ — founder of platform helping former prison inmates](ad436216-34c0-45f4-9f3b-9fd20ba7e523.md) · *technology*
+- [How Stone Island reset the fashion compass](8c4b09aa-7be0-41ab-94a8-08293367b3e1.md) · *ft*
+- [BHP’s £39bn bid for Anglo comes to nought](0694b10c-8dc1-4f7f-90bf-df8261b164e8.md) · *ft*
 - [Europe may soon discover the limits of decoupling on rates](48ac410b-b38f-40f6-9ea4-06f1e106ce20.md) · *ft*
+- [Transcript: Private equity now says sharing is caring](be3b2921-ba3e-44a2-bdb5-1bfe9e5e33a4.md) · *ft*
 - [Private equity now says sharing is caring](3fe2bf9c-ba90-46bb-a554-bed933146084.md) · *markets*
+- [Introducing Untold: Power for Sale](852642ed-758e-47ab-9d43-a610c94b4e6b.md) · *technology*
 - [Hong Kong convicts 14 activists in city’s largest national security trial](ef4ecb3d-49f3-4cc9-862f-14595eacc268.md) · *ft*
 - [Sunak makes election pledge to scrap ‘Mickey Mouse degrees’](f44630ab-4935-4306-8f7a-188841c33c0c.md) · *ft*
 - [FirstFT: Nato has just 5% of air defences needed to protect eastern flank](2ccee809-20c8-4372-ab71-89337902be89.md) · *ft*
 - [Why Nato is divided over the future of military aid to Ukraine](01f7ffff-dffc-4415-a8eb-0ab6fd10a83e.md) · *ft*
 - [Let there be gamma](0b8fdbc1-b467-4c62-af2d-4cdaacb096c7.md) · *alphaville*
+- [Delhi suffers record heatwave as temperatures soar near 50C](312258d4-c7ae-4683-8ba1-af78e792c0e1.md) · *ft*
+- [FTAV’s further reading](cb817ca3-229b-4bc6-a39c-9cd0b781bffd.md) · *alphaville*
 - [The CRE non-crisis rolls on](e0bf00fd-6ee9-4ed1-a456-7c7445bbee45.md) · *unhedged*
+- [UK election latest: Day 8 of the UK electoral campaign: as it happened](0f8d22d4-2262-45fd-91e7-fa8f21d0854d.md) · *ft*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](39d07c69-a595-4465-aa8f-bca6084b63c9.md) · *ft*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](3d27c5ea-42b4-4a72-b31a-56997681e940.md) · *ft*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](3e9502fd-1e51-4b4a-b21a-18d545171d42.md) · *ft*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](53bafa7d-7d95-4f5b-89aa-7de849fbbb26.md) · *ft*
+- [UK election latest: Day 8 of the UK electoral campaign: as it happened](7e88405b-f2a0-4f60-bcbf-bbe3efc65d91.md) · *ft*
+- [UK election latest: Day 8 of the UK electoral campaign: as it happened](9884f5dc-94cf-43a4-859a-eeef3a933f5e.md) · *ft*
+- [UK election latest: Day 8 of the UK electoral campaign: as it happened](9e9b5f8b-f827-41c6-b126-e2ec2df34ac8.md) · *ft*
+- [UK election latest: Day 8 of the UK electoral campaign: as it happened](b14dd0c0-efa4-4d02-8ed1-92dae3084981.md) · *ft*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](b9f3a77e-7849-4f4b-87ea-89ef7d49d219.md) · *ft*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](c2733836-6fe3-4990-84cd-9bc687f72d41.md) · *ft*
+- [UK election latest: Day 8 of the UK electoral campaign: as it happened](ca6e821f-c549-4641-8354-6efa83dcec80.md) · *ft*
+- [UK election latest: Day 8 of the UK electoral campaign: as it happened](cddcefff-9241-4560-8bd2-34e9227fe5f4.md) · *ft*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](e60458be-c5f7-4b01-a832-9220f23c084a.md) · *ft*
 - [Vietnam seeks power savings in heatwave as manufacturers pivot from China](261bd603-e112-44dc-b2e1-f97a7db54353.md) · *ft*
 - [UBS shakes up executive board with eye on CEO succession](16774aef-12a8-40f0-9ced-c0d1282e4e83.md) · *ft*
 - [Diane Abbott row spotlights Labour’s grubby pre-election tradition](f7a0bf90-63f6-49c2-a3e8-e763d7a862f4.md) · *ft*
+- [Investor TCV raises $3bn to back growth-stage start-ups](ae0012cc-e912-4c93-920f-4ad050923edc.md) · *markets* (technology)
+- [Fed’s beige book suggests markets overdoing gloom on rate cuts](e954b0ba-3b96-4f39-873c-db170be26cad.md) · *ft*
+- [Can US offices collapse without breaking something important?](1192beff-8d97-4811-80d9-3ef8dcdf8f88.md) · *alphaville*
 - [Starmer faces backlash after ‘purge’ of leftwing Labour candidates](a01e259d-898b-44ce-a6e8-0ff32e75fe7a.md) · *ft*
 - [Labour and Conservatives rule out VAT increase after UK election](e9a00021-910f-4e38-9e89-3444dd67dd4f.md) · *ft*
+- [Germany’s mature democracy must beat the far right without banning it](992230f7-3ad6-4c57-be90-fba50014b206.md) · *ft*
+- [Gold bars and $5 chickens make Costco an inflation wave winner](89a43ff3-1d6f-4110-b0c2-44d496194d23.md) · *ft*
+- [Satellite images show Rafah transformed into combat zone](89f91420-632a-4c1d-96b0-1cec16f06123.md) · *ft*
 - [Why the European oil megamerger has not gushed forth](803bc7e8-59cc-4c89-a127-09a31cd25891.md) · *lex*
 - [The fading Fed reign of economics PhDs](5837fe4a-b3a5-4173-8c19-512f153a9061.md) · *alphaville*
 - [US slows plans to retire coal-fired plants as power demand from AI surges](ddaac44b-e245-4c8a-bf68-c773cc8f4e63.md) · *technology*
 - [Are you renting your soul to Airbnb?](459138d0-2f86-4867-8bbb-3cd20afa221d.md) · *ft*
+- [Germany to scrap gas levy over neighbours’ threats to boost Russian imports](9d32bd6b-9401-48df-baf8-09dabf50a9c9.md) · *ft*
 - [The Beast film review — Léa Seydoux lights up daring and epoch-straddling sci-fi](315b6502-5784-4201-9f72-a0677724aa69.md) · *ft*
+- [UK mortgage holders hardest hit by rising prices, data shows](b80762d3-dfdf-4899-9c97-41146640808f.md) · *ft*
+- [US seeks to choke off supplies via China for Russia’s war machine](e4e79fd4-64da-44ff-917e-053ac20b467f.md) · *ft*
 - [Saudi Arabia to sell $12bn worth of Saudi Aramco shares](e11fd8b3-ed17-40d9-9ee8-e171df9be558.md) · *markets*
 - [Special treatment for Thames Water is unlikely to wash](d8c7b3ad-eab6-482a-baa4-da637577f1e4.md) · *lex*
 - [Egypt quadruples price of subsidised bread](658d7269-11c2-40d7-b181-ecc0a6539ce3.md) · *ft*
 - [There is currency stress on the horizon](8d475551-2f2f-45d0-a917-4a2fb8a52056.md) · *gillian-tett*
 - [Trump trial attracts a whirl of New York City madness as verdict looms](51696005-24e6-498a-b9ba-88538d1a8112.md) · *ft*
+- [FirstFT quiz: the week in news](79502364-1fd9-4bdb-a53d-db117744a301.md) · *ft*
+- [Power for Sale: inside Europe’s Qatargate scandal](b78b65df-f4b0-4651-88af-67eff371afb9.md) · *ft*
 - [Biden camp hits out at Elon Musk and ‘sucker’ Donald Trump](43eeaae2-cf51-4e38-9976-40b7b9624edc.md) · *technology*
 - [The joys of jamming with nightingales](0ab394e9-7f8a-4e7b-bdcc-aab36c4cbe5b.md) · *ft*
 - [Sweden accuses Iran of using criminal gangs to target Tehran’s enemies](179646b1-66aa-4b69-9e4f-0ed7a112eac7.md) · *ft*
+- [US expansion pushes up credit losses at Klarna](ceaa1da7-c088-4eaf-9f52-e9e033374832.md) · *markets*
 - [AI’s biggest promise for consumers remains just that — a promise](150c50e9-b9f7-4488-b8ef-036f226f9d23.md) · *technology*
 - [Networks linked to Russia and China use OpenAI tools to spread disinformation](40e39936-651b-442a-8df8-46cf6b7aed77.md) · *technology*
 - [EU prepares tariffs on Russian goods exempt from sanctions](b79a1c1a-5923-4b19-bf34-9cd9cce892a3.md) · *ft*
 - [A billion dollars is probably the wrong price for Queen’s songbook](2ae933b7-c085-44c9-ade0-d42c8406d1e8.md) · *alphaville*
+- [AI should not be a black box](9378339f-a0aa-434a-a687-5dd9a13df5fe.md) · *ft-view* (technology)
 - [Salesforce spins itself as an AI revolution winner as Wall Street grows dizzy](1f8fecc8-4a90-4296-9421-e3a373578424.md) · *lex*
 - [Conservative MP Mark Logan defects to Labour in fresh blow to Sunak](ede7636b-0a00-4962-a0b6-e008c9f3ba95.md) · *ft*
+- [Greens aim to win voters ‘utterly uninspired’ by Keir Starmer](9aeb09c6-dc30-4d6a-9462-d49899a42447.md) · *ft*
+- [Future energy demand does not need new fossil fuels, study says](6af75ed3-7750-4df5-8a82-7982684d4fa3.md) · *markets*
 - [The billionaires’ tax](e0e16fcf-89c1-462f-94de-597df76ec347.md) · *ft*
+- [UK voters resigned to tax rises despite Tory and Labour assurances](ab986972-1d62-4c56-a2c9-5dc6e2481891.md) · *ft*
 - [Donald Trump found guilty on all counts in ‘hush money’ trial](fce3443a-289a-4672-846e-7d7a7232d2f1.md) · *ft*
 - [Autonomy’s Mike Lynch plays down knowledge of alleged fraud ahead of HP sale](370e7db1-12bd-426e-873a-cbc8e1cbb1d6.md) · *technology*
 - [ArcelorMittal seeks to safeguard its operations at UK docks](27c3c0ec-b52c-4a83-917e-be24847c4e39.md) · *ft*
 - [FT Crossword: Number 17,750](0b95a2c8-3851-4b92-b523-89b6986ba681.md) · *ft*
+- [Letter: I’ve no personal experience of dating apps but . . .](7f71b4b4-9570-402f-8459-ff88a7d35068.md) · *ft*
 - [Correction: Slavery in the Brit­ish colon­ies](63ddd08a-ac02-49e3-9aa7-0fb07c685e34.md) · *ft*
 - [Letter: No Monday morning blues for this 70-year-old](b89d3779-7a66-4ba6-a602-85d9c3b60acf.md) · *ft*
+- [UK living standards have lagged most peer nations since 2010, report finds](b38e4827-c4dc-402d-9ba2-a7a68a902a65.md) · *ft*

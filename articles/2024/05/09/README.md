@@ -1,10 +1,11 @@
 # 2024-05-09
 
-114 articles · [May 2024](../README.md)
+129 articles · [May 2024](../README.md)
 
 - [How India’s navy changed tack](466e65a9-6aca-45ec-9e1e-ab53427de96f.md) · *ft*
 - [Letter: Let Africa’s smallholders join climate conversation](bb9bf810-634b-44ff-b368-7449ad522550.md) · *ft*
 - [Letter: EU had no room to give Cameron a break on Brexit](ecb214ff-f7f4-40f3-9530-c3587fe51bc2.md) · *ft*
+- [Letter: Fin­an­cial edu­ca­tion is also about data lit­er­acy](1e34df3e-16f9-47b3-82c4-a2b1c32369c4.md) · *ft*
 - [World’s oceans record highest ever temperatures](10edd288-1354-470d-be55-774c3d3c05a2.md) · *ft*
 - [China’s BYD and Neta target Indonesia market with EV investments](ea5985a7-ecc0-41fe-bf7e-6493b1bdec33.md) · *ft*
 - [Private equity targets India’s healthcare sector with record investments](335558f1-bdb3-4f38-ab31-2c447a9500c7.md) · *markets*
@@ -14,6 +15,7 @@
 - [Why Britain’s defence industry may regret Brexit](836bc033-ae01-4ed4-911c-eac9aba25fff.md) · *ft*
 - [Neu Klang — ‘krautrock’ in the bands’ own words](7e9ad8c2-58ee-4bc8-950a-29a97013862d.md) · *ft*
 - [Emerging market junk bonds are top performers in sovereign debt markets](df8cd4cf-1404-4823-ad09-77144b56f202.md) · *markets*
+- [Bridgewater’s chief says he has ‘rewired’ world’s largest hedge fund](b4ea1456-52d8-42d3-aaa3-f4b6b818438e.md) · *ft*
 - [We don’t need an AI manifesto — we need a constitution](b16fab3e-7f19-49ab-9bbb-9bfeccbaf063.md) · *technology*
 - [French centre-left pins its hopes on ‘Glucksmania’](6276f6ac-184f-4d1b-a03e-f66760694d91.md) · *ft*
 - [Can I claim a bigger stake in the family business than I have inherited?](3a54a269-a4f1-4d2f-986c-2de977fef0a5.md) · *ft*
@@ -26,10 +28,12 @@
 - [Silver Lake raises record fund for ‘bigger bets’](30ad77b1-829f-419f-8db1-75a4197b3da9.md) · *markets*
 - [An insider’s guide to Biarritz](c6fbc077-c972-435c-bf13-55656f1b607e.md) · *ft*
 - [Sotheby’s to sell Chicago trader’s £13mn collection](89df7375-3791-426d-b463-7a6108cfdac9.md) · *ft*
+- [Private schools bolster advance payment schemes ahead of Labour tax changes](b61d4b9b-6584-495e-be4d-023aa36538ac.md) · *ft*
 - [Transcript: Singapore wants to shake up its stock market](1cb59bef-f6fe-422f-ac3d-67e3665800de.md) · *ft*
 - [Singapore wants to shake up its stock market](3d359f06-1ee4-4746-953d-15441a967512.md) · *markets*
 - [Italy and the Giorgia Meloni phenomenon](ca4e73dd-ca5a-4f15-8d16-f753444a3b66.md) · *ft*
 - [Transcript: Italy and the Giorgia Meloni phenomenon](14b20517-f8e8-47a4-bad2-19bbf4e62b9e.md) · *ft*
+- [The increasingly blurred lines between banks and NBFIs](ba747d0f-084d-411e-949e-8567e7168678.md) · *alphaville* (markets)
 - [FTAV’s further reading](30e57962-7261-489b-b793-3f6bc8c645e5.md) · *alphaville*
 - [How to worry about markets](4e2ca2bd-2f54-499d-87ce-1edd50047743.md) · *unhedged* (markets)
 - [BBVA launches hostile bid for Sabadell](a35acf33-79d7-4426-9649-726b407000a2.md) · *ft*
@@ -41,20 +45,24 @@
 - [Wall Street found a win in the messy FTX bankruptcy](eaac38b5-ddaa-4063-84c8-55184779a18b.md) · *markets* (lex)
 - [Labour defends decision to admit ex-Tory MP Natalie Elphicke](653c18a0-4739-4b03-bcb0-2c94cdc4a9d5.md) · *ft*
 - [Blackstone in pole position over $1.6bn Hipgnosis takeover](33a5cf42-7103-4a09-85d5-04081988e19a.md) · *markets*
+- [Introducing the next generation to the legend of Chez Denise](cb990f86-75d0-47bb-b7a6-e543a82265ec.md) · *ft*
 - [Seeing spies everywhere](388e3d42-37c0-48a6-91c1-b9da89aeb0a8.md) · *ft*
 - [A print sale in aid of children’s breakfasts – and other ways to give it this spring](6086bc14-7040-4741-bdd6-fd62b683864a.md) · *ft*
 - [Are US and euro inflation pressures parting ways?](036641a4-ef3e-4b51-bc9c-d1c60e23720d.md) · *martin-wolf*
 - [Crossing the Atlantic is no easy fix for Europe’s oil majors](b0bf37d8-36ba-4710-beb1-d84a0af50c66.md) · *markets* (lex)
 - [Pedro Sánchez’s separatist amnesty on the ballot in Catalonia election](9f64c4b6-f455-4826-9d0c-0870cfa9e50a.md) · *ft*
+- [The Norwich market has cooled but some homebuyers are warming to it](ffa389c9-0928-4f12-84b3-657b94c0aea4.md) · *ft*
 - [The solution is simple: just build more homes](e4c93863-479a-4a73-8497-467a820a00ae.md) · *ft*
 - [Bank of England signals summer cut as it holds rates at 5.25%](b8e79700-1892-42c5-85c3-0716200fc035.md) · *ft*
 - [The Ministry of Time — perspectives on love and mortality](d3330941-b2fe-4ef1-acce-94e853997cc2.md) · *ft*
 - [Vladimir Putin renews nuclear threats against west](6e58e6d5-6379-4ab7-b69e-64cde7e489f3.md) · *ft*
 - [Five things to do if your investments aren’t working](6e757401-a15f-40ed-b277-87c2d0b4b4d4.md) · *equities*
+- [How would a Labour government tackle irregular migration?](9d1f8570-3ad9-42e7-a82b-dbf027d11bd4.md) · *ft*
 - [BYD targets overtaking Tesla as top electric vehicle seller in Europe by 2030](1fc295bc-74e1-4c87-8022-663c69f89545.md) · *ft*
 - [Benjamin Netanyahu reacts with defiance to US warning over Rafah](fbd018fe-5392-4334-89a2-e4cf9337cd6e.md) · *ft*
 - [TikTok to automatically label AI-generated user content in global first](658c91f5-9eb2-4863-be0b-ee16ad1bc96c.md) · *technology*
 - [Apple apologises after crushing backlash to iPad advertisement](1f7314d7-577c-4263-a69f-b11757d85b4d.md) · *technology*
+- [Whooping cough resurgence leads to death of five babies as vaccination rates fall](ed6af763-b553-4105-ba97-9f6d39387273.md) · *ft*
 - [Mitski brings out her theatrical side at Hammersmith Apollo — review](72d991e6-95b7-438f-b05d-ec0d294f25aa.md) · *ft*
 - [Donald Trump’s stormy day in court](fd53ab36-d2fa-4a69-a256-e5618a9235c0.md) · *markets* (martin-wolf)
 - [Animal Well game review — a dazzling puzzle-platformer of Lynchian strangeness](b414860b-dd2f-4e8f-ac39-779eb217303d.md) · *ft*
@@ -74,10 +82,12 @@
 - [Live special: Who will win the UK general election?](4dbe8c8b-92ee-47d9-be36-f75d84ba8849.md) · *ft*
 - [Minouche Shafik: universities must engage in serious soul searching on protests](18432ba2-d1f7-4661-99c8-6fd9d064b7ea.md) · *ft*
 - [These lollipops really suck](1f2ccf47-6ecf-47bd-8200-53db48c51039.md) · *ft*
+- [Supplier to Boeing and Airbus warns against break-up of Northern Ireland facility](b7f54203-661b-4698-b6b2-01db4271dacc.md) · *ft*
 - [Bailey raises prospect of June rate cut provided data reassures on inflation](ddcc8013-543c-4237-873d-69e3b6780884.md) · *ft*
 - [Are the Bank of England’s external rate-setters pointless?](72d3b94c-d0af-4902-87cc-dad90fb8429f.md) · *alphaville*
 - [Regulators at last have oil-price fixing in their sights](eb838a0a-5459-4b38-8812-174e7f306ada.md) · *markets* (gillian-tett)
 - [Jeff Zucker expresses regret over failed Telegraph deal](6fc29873-2964-4846-bc3a-686f76aafca0.md) · *ft*
+- [UK shelves plan for country’s biggest hydrogen home heating trial](042f3a43-46c9-45bd-9ef6-fc2bdab2261d.md) · *ft*
 - [Scotland’s new deputy first minister vows to cut burdens on business](fae76d77-d166-426f-bbb9-4d7138f5b84a.md) · *ft*
 - [Xi Jinping’s unproductive European tour](e37e7e49-1f1b-4285-9566-efa9215a37bc.md) · *ft-view*
 - [Protests should be banned near UK defence and energy sites, review concludes](bb7a9948-bfec-4878-9e3b-6f128a42286d.md) · *technology*
@@ -87,7 +97,10 @@
 - [China tech is seeking growth in the Middle East](ca7d4bcb-1bd0-4fc8-894b-661e300ca915.md) · *lex* (technology)
 - [Nadhim Zahawi’s lawyer at risk of sanction over alleged use of ‘Slapp’](aa538de1-525d-4d12-b64a-b0b8e05ce0a7.md) · *ft*
 - [FirstFT: Donors favour Marco Rubio to be Trump’s running mate](534ceb08-a563-4235-9454-2b2b676883f3.md) · *ft*
+- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](040ce5e5-caa0-4a78-9a83-aa09df810b80.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](0707a4a5-5c53-49ed-bf09-7987fc3b8827.md) · *ft*
+- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](0b04d195-978c-4e25-be1c-c328e19464e9.md) · *ft*
+- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](32f62bff-a344-42b0-9626-9e1be5fb97b8.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](4002479c-f57d-4b8c-af34-7892f99d9233.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](42d8a749-42b9-4e5d-82df-3b18b4bdbc02.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](42f3eccd-13fe-4461-b887-80dea0037ee0.md) · *ft*
@@ -96,6 +109,7 @@
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](5b7cee07-5652-475e-a675-42425b8b22af.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](5caaa1f6-d92d-43a9-9c0a-68c8eaed7bb4.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](7682ba64-01d0-44b4-acbc-8c43e7814755.md) · *ft*
+- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](78a24dc3-f895-4b49-9fcb-7f3f322cb435.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](9fb08d12-09db-4482-85c4-5323d66df90e.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](a500e98d-28f0-4fb3-9e32-94c2f9ad1406.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](a767fc67-6f09-43ae-aad7-32ff0a0113bd.md) · *ft*
@@ -116,3 +130,4 @@
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](fa94209d-6364-4314-89b2-706fe2ffb0cd.md) · *ft*
 - [FT Crossword: Number 17,731](721970bd-42fc-4e5b-8ece-be21e3a4e834.md) · *ft*
 - [Hard right-winger Natalie Elphicke crosses the floor to join Labour](71d08c2c-c1c9-4bc0-a090-839245ed4b5d.md) · *ft*
+- [Transcript: The fight for Paramount](9cae070a-6904-47f6-9125-d1126c0e0288.md) · *ft*

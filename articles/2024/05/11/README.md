@@ -1,8 +1,9 @@
 # 2024-05-11
 
-38 articles · [May 2024](../README.md)
+46 articles · [May 2024](../README.md)
 
 - [China makes Hungary a model for diplomatic ties in Europe](5b55ef85-b884-449a-8ccc-c9273cc5e9ff.md) · *ft*
+- [Lawrence Wong, Singapore’s next PM faces an ever trickier balancing act](d52a552e-8272-4ae4-9e44-cf8d1cd05191.md) · *ft*
 - [Axing graduate visa route risks ‘severe’ damage to university sector](5a3ddd50-3e58-474b-ab3c-d86fb7e8d5ae.md) · *ft*
 - [What I wish I’d known before my smartphone was snatched](26be349d-4717-4815-a221-a749e29de2b2.md) · *markets* (technology)
 - [Swamp Notes: The Fed’s political pressures](0c2228ed-ac58-48e1-a87c-85ca8f7dad5a.md) · *ft*
@@ -12,14 +13,18 @@
 - [Currency risk rises up the agenda for investors](eb29a157-96e5-4908-bbd4-208f356a4f47.md) · *markets* (equities)
 - [Why we need feuding families in our lives](2bc2c55f-a76b-4b7a-848c-35d41dbf1f6a.md) · *ft*
 - [The alluring deceptions of Valérie Belin](d28a681b-b307-4d36-a9fd-281826da0b9e.md) · *ft*
+- [The wisdoms of the longevity wackadoodles](e06085fb-265b-474f-8820-6d5c11491751.md) · *ft*
 - [Strike at Brazil’s environmental agencies starts to hit key parts of economy](9d244da1-9883-4aab-b95a-8ecf3ffd5b4f.md) · *ft*
 - [Investment trusts troubles present an opportunity](eae525ef-5481-4ef3-8da1-1dfd29065b33.md) · *markets*
 - [Fashion hits golden hour](6322d8c7-8152-4d08-9ae5-446e9bb74694.md) · *ft*
 - [🎧Podcasts for the weekend](2a7f33de-f591-471a-8f80-1a82f2828f78.md) · *ft*
+- [In a new industrial revolution, Ofcom’s children’s code is not ambitious enough](82fd0888-6847-4e6b-bd1b-edec732b5200.md) · *technology*
 - [To the woman with the book: novelist Christine Smallwood on ‘lady readers’](32700ad7-3f66-4876-8bed-fcbc2ccba122.md) · *ft*
+- [How to invest in the second space race](6b6b653e-0e38-4f05-b38b-92223a785fe4.md) · *ft*
 - [How to cook steak: a Tim Hayward masterclass](16ce0e2a-3a1f-4559-858c-efc8ebc71abc.md) · *ft*
 - [Can the AI future work for everyone?](32f6a003-e5b4-442a-9a5d-37bdc1c6d392.md) · *technology*
 - [Anita Pallenberg — the Rolling Stones muse who blazed a trail of her own](68bc0026-d429-4f79-82cd-b32981d6d98d.md) · *ft*
+- [The long-overlooked photography by British women of colour](45fb54f5-8c35-4487-a651-e9bb92b37424.md) · *ft*
 - [Wendy Red Star: ‘Native artists are hot right now’](ec45bac1-f696-4ec4-a89c-c0990a112cde.md) · *ft*
 - [A cult following is growing for embroidered football shirts](1ba3797e-1bdd-4845-a3a6-7ca4de5c45bc.md) · *ft*
 - [The man about to leap from an 8,000-metre peak](896525ce-6520-41ff-bbdd-11f8f0e2fc14.md) · *ft*
@@ -36,7 +41,10 @@
 - [China’s consumer inflation edges up in signal of slow economic recovery](9aef53ce-a332-4e0c-8749-439611ac7e5a.md) · *ft*
 - [F1 reaches for VIP nirvana](fb9def5f-e2cf-47b2-804e-e39a030bdca2.md) · *ft*
 - [HTSI editor’s letter: AI birdwatching, racing old bangers, and artists in love](50895c14-69b6-4960-9b04-f9e0575c98a9.md) · *ft*
+- [Ferrari seeks to woo new generation of fans in high-end fashion push](bcd22c33-0c2c-4520-ae41-ba97e0b9c3b0.md) · *ft*
+- [Pluses and minuses of the EU recovery fund](87def656-bf42-46ca-b383-9a447cf1c804.md) · *ft*
 - [Israel defies international censure and orders more Palestinians to evacuate Rafah](e3df6a15-5143-4904-8298-14f0091765fa.md) · *ft*
 - [Kuwait’s emir dissolves country’s parliament after years of deadlock](aaffc910-84a2-4004-bce7-68a480180b65.md) · *ft*
 - [Household demand for Italian debt slumps](6a6480dc-06bc-47d7-9270-b8e45dab56b2.md) · *markets*
 - [Ken Griffin urges Harvard University to embrace ‘western values’](1922acbd-95b0-482b-9a23-0789eae1870f.md) · *ft*
+- [Sunday Number 41: US Puzzle](cc5da0de-da43-4ae0-aa1d-bd9f07187da6.md) · *ft*

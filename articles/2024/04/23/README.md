@@ -1,6 +1,6 @@
 # 2024-04-23
 
-152 articles · [April 2024](../README.md)
+158 articles · [April 2024](../README.md)
 
 - [Donald Trump masks his rage as ‘hush money’ trial starts](fa8ad5e1-b611-4ed7-90a1-b8b9d40319bd.md) · *ft*
 - [Vodafone’s India unit staves off collapse after record $2.2bn fundraising](be396f5f-8ae3-4717-b42b-73385afdce91.md) · *ft*
@@ -17,6 +17,8 @@
 - [Ogilvy forms health influencer unit to target ‘new frontier’ in marketing](66e9c444-87c2-4df0-b542-9b176bc6ace5.md) · *technology*
 - [Post Office scandal exposes ethical dilemmas of general counsel](666aa3b6-9855-431d-8293-1838a5bb8978.md) · *ft*
 - [China’s ageing tech workers hit by ‘curse of 35’](5cf306ad-3a39-4357-b7b3-1d2644bb13a7.md) · *technology*
+- [James Brown of Blue Mountain School’s perfect Saturday in London](014c2507-6884-4f39-8f34-c57b4d99a385.md) · *ft*
+- [Mediterranean ports warn of overflowing storage yards in latest threat to supply chain](1f0a7add-1412-4b27-926f-cb99338fa520.md) · *ft*
 - [Hungary’s Viktor Orbán battles to shut down former ally turned rival](3dcebe98-5612-4df2-b0a7-20cf5c738039.md) · *ft*
 - [Is the boom in private credit losing steam?](bd3c91f2-ded2-45ed-bc6d-7db99fe42d39.md) · *markets*
 - [Slow train to Penang: the return of the Eastern & Oriental Express](5780cc57-c8f0-4275-b832-4bd919963b7d.md) · *ft*
@@ -96,8 +98,10 @@
 - [Two UK water companies lack complete maps of sewage networks](cdda3b65-ddd5-4db0-aaca-dc0b1a1f516b.md) · *ft*
 - [Tesla shares rise on plans to accelerate launch of ‘more affordable’ models](d8afadd2-9d67-4a4c-b6e8-c7d4dda7521b.md) · *ft*
 - [Transcript: Active changes to passive indices](0b654a14-7039-4e80-86ea-825b0d7d8640.md) · *ft*
+- [UN officials call for probe into reports of mass graves at Gaza hospitals](ee1b7aa2-c9c7-419b-8190-83f524f461a1.md) · *ft*
 - [FirstFT: US Senate passes $95bn bill including Ukraine security aid](7942ca1e-9edc-40ae-804c-7f2e54269a9c.md) · *ft*
 - [When loyal workers are bad for business](6cb34482-6cc9-4130-a914-46dd3a84e6e5.md) · *ft*
+- [Employee non-compete agreements barred by US regulator](0abc66f2-8372-4552-b1a0-df004fd85de7.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](00ecf143-f31c-47c1-bd0f-598c3e2765fa.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](052c372d-2e04-41d5-a02c-0cc2c6d33256.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](06fb0c93-81f0-4768-b705-eb8c93e999e4.md) · *ft*
@@ -147,7 +151,9 @@
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](f117bb77-a1cb-48a5-b13d-3a7223a18532.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](f62e15c2-eb52-4ca9-8ef5-20d1dfc63c5b.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](f6c06c30-d222-4e60-9908-3259e8af5615.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](fd719dfa-3edd-482c-8b92-312398afe40e.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](fe6225a5-6079-4882-b021-2f8c8c44b2ff.md) · *ft*
+- [Letter: Ministerial assurances on biosecurity border checks](ef4e4573-fab7-492f-834e-d533f504dc59.md) · *ft*
 - [Letter: Incentive-based behaviour — Kant put the case clearly](2305bd12-8914-4834-a855-42946185c148.md) · *ft*
 - [FT Crossword: Number 17,716](17ce6d28-f476-47ad-8449-5e1c85c7fd2c.md) · *ft*
 - [Letter: It’s time parties adopted a shared vision for housing](5ef89b42-0804-483d-9dfc-8720ed983934.md) · *ft*

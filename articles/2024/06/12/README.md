@@ -1,40 +1,85 @@
 # 2024-06-12
 
-36 articles · [June 2024](../README.md)
+81 articles · [June 2024](../README.md)
 
+- [Letter: New moniker for XR?](ada2cdb1-629f-4ed7-bc4b-aef2d42ffcaf.md) · *ft*
+- [Letter: How capital allowances can help thwart cyber threats](e34aeb68-9b08-48bb-9c2f-23cfcebc6244.md) · *ft*
 - [Letter: Forget half-measures, G7 must confiscate frozen Russian assets](8f64a167-b645-4b10-abc1-2144c0d04c24.md) · *ft*
 - [How a cigarette sparked a slow-burn search for buried ‘gold’ hydrogen](80cf8170-4bbf-4576-9209-d1340a1816c0.md) · *markets*
+- [Hydrogen industry calls for more support to accelerate low-carbon projects](25ac1d11-e314-4d8f-8dbf-54431dadc676.md) · *markets*
+- [Green energy sector seeks to divine demand for hydrogen](327a6a16-2bb1-466e-8bd8-cd63b43b0a4b.md) · *markets*
+- [The wrinkle in Shein’s IPO plans](196d511d-75d0-4dea-a770-c15b30a6e02f.md) · *ft*
+- [EU to hit Chinese electric cars with tariffs of up to 48%](0545ed62-c4b9-4e8a-80fa-c9f808e18385.md) · *ft*
+- [Silent lay-offs are rarely as quiet as bosses hope](5119dfb7-048d-4b44-8be0-124cb5f41223.md) · *ft*
 - [Golden Goose is stretching the limits of luxury](5f1944c6-a861-4a22-8398-2d6d88232317.md) · *lex*
 - [PwC India boss pleads case for seat at firm’s global top table](82a92311-a26a-426a-88ff-e587cea3d840.md) · *ft*
+- [Women have a lot on their Petri dish](c1570447-e328-46aa-bc29-68f50262f16c.md) · *ft*
 - [Jordan Bardella: the far-right TikTok king gunning for France’s premiership](e1f433a0-e947-484a-8966-71764921df59.md) · *ft*
+- [An epic fashion hike in Madeira](05ca2eee-0e39-4d8d-a7ee-cb083528051d.md) · *ft*
 - [Transcript: The wrinkle in Shein’s IPO plans](8c59249b-6299-43ee-a839-666db4d02292.md) · *ft*
+- [What von der Leyen’s EPP is demanding after its EU election win](4858498a-0eb8-41c0-9fc2-f15ce7090263.md) · *ft*
 - [FTAV’s further reading](72900a19-2e68-45e0-897c-46b6ffa24629.md) · *alphaville*
 - [American exceptionalism revisited](b356f551-df29-4f5f-a8a4-9a6562c043be.md) · *unhedged*
 - [UK economy stalls in blow to Rishi Sunak](05813bb2-98e5-4d27-8fb4-90ae3bbda53c.md) · *ft*
+- [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](041ae380-38a9-45e9-819a-2afbb08cfa99.md) · *ft*
+- [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](0f28f679-7e37-498b-8a26-75cc642c28d7.md) · *ft*
+- [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](1218c49a-ad30-45da-8a25-e6362dc08b3e.md) · *ft*
+- [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](29f4c63c-8119-48b3-8ff4-ef1c3847b691.md) · *ft*
+- [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](2fba2af2-81f2-42d2-b3af-b24d48545b6b.md) · *ft*
+- [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](45dcb2c9-1237-4885-8051-932cd13e3ccb.md) · *ft*
+- [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](4e4bcd6b-12bf-4bd5-b8a7-5538ae7c62a5.md) · *ft*
+- [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](604f4c3c-67be-413b-bb20-b8677cd62300.md) · *ft*
+- [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](7e6fdc03-aaa8-47ee-9451-ce79eb11083a.md) · *ft*
+- [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](7efcab3c-f8a8-4a32-98a6-71085c8cfa50.md) · *ft*
 - [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](8140f915-731b-4c50-b3b8-5c57cab06449.md) · *ft*
 - [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](88e7636b-2d11-4853-b4b8-30de9d1bcf78.md) · *ft*
 - [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](a2c6e484-116f-43b9-bb4e-e2bcffa04c5f.md) · *ft*
+- [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](c5edd399-4e99-4110-af76-2b0fa46a6bfe.md) · *ft*
+- [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](dce2c420-26b8-4893-8eac-dfda41817440.md) · *ft*
+- [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](e6900410-df45-4216-81e9-c31347814f24.md) · *ft*
+- [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](e9c384c0-5185-445c-8d9f-9cbb33b10ab3.md) · *ft*
 - [UK election latest: Sunak and Starmer take part in Sky News interviews in Grimsby](ee4015ec-b4c1-4946-b267-f03fd981b141.md) · *ft*
 - [A tl;dr for annual reports: same is good, change is bad](84ee693c-fa65-4ccc-a948-d063823fcb13.md) · *alphaville*
 - [The Conservative party manifesto is an exercise in wishful thinking](802d399a-7458-47ee-9c12-f6a22e302dd8.md) · *ft*
+- [Blame the Paramount fiasco on its dual-class shares](9a0da55f-dbbe-49cf-9edb-2c162515f809.md) · *lex*
+- [Australian Senate calls for more oversight of consultants after PwC scandal](3ef7333c-a16f-4b61-81c7-96b3873fd767.md) · *markets*
 - [Victory for French far right could trigger Liz Truss-style debt crisis, warns finance minister](b0f2ce3e-e951-4ef4-9325-86b0594e7205.md) · *markets*
 - [Brussels is gambling that tariffs on Chinese EVs are a prod, not a punch](5df0e9d1-110b-439a-a91e-a898b0f1b077.md) · *alphaville*
+- [Starmer will be centrism’s last chance](b574f37c-7ff8-4e16-a5e8-88d31fafd0d4.md) · *ft*
 - [What does Peltz want from Rentokil?](6c4c109b-efb5-4192-9a8e-55b9ea359d66.md) · *alphaville*
 - [The Peltz playbook at Rentokil can’t just be a listing change](c24bfbf8-6c12-462e-8f34-14ff6737690e.md) · *lex*
+- [When it comes to architecture, there’s no point carping about carbuncles](76c95ca5-54c0-42c3-affe-f2edc209c677.md) · *ft*
 - [Oil tanker group Frontline unlikely to return to Red Sea ‘anytime soon’](f4be2537-ddf5-4588-b39d-0e03f59fcea4.md) · *ft*
 - [Protester jailed for 10 months for cracking windows at JPMorgan’s London office](90327222-e040-4311-9ea8-83df7b546356.md) · *ft*
 - [Neobank Starling has tricky path to chart to a tech listing](cd3ce328-5490-4926-9d0f-d72892963f62.md) · *equities*
+- [John Grant: The Art of the Lie album review — painful truths hit home](5dbabe07-3d32-4e50-bda9-b79a2eabb352.md) · *ft*
+- [French conservative leader deposed by party for backing Marine Le Pen](01d80fd3-40f5-4313-a90c-87906c067c51.md) · *ft*
 - [We all want a piece of the ‘Picasso of Greece’](b3232666-185f-41de-bc64-917490565066.md) · *ft*
 - [Northern Ireland’s chance of Euro 28 football boost being ‘squandered’ by lack of funding](ead9d1f6-115b-4b61-b95b-da49a3bd3c49.md) · *ft*
+- [Blow for Sunak as UK economy flatlines](c2317de7-f902-4fea-b13d-603e875be87c.md) · *martin-wolf*
 - [Apple’s belated AI gambit](f70a986e-ea86-4d09-ac0c-44d02e948993.md) · *ft-view*
 - [Fed officials signal just one interest rate cut before end of 2024](a13f8795-8684-4c6d-ad0b-9142706cf33e.md) · *ft*
+- [Terraform Labs to pay $4.5bn in SEC fraud case](8d91d0ce-e463-48f4-8747-5a11cd19bea3.md) · *markets* (technology)
+- [Fed narrowly projects only one cut this year](1e6ab41c-a8d1-4c12-ac14-0e96009c8f7d.md) · *ft*
 - [Inside Out 2 film review — mixed emotions as Pixar hits puberty](f724179a-c2eb-45d7-97db-805e9e6577e8.md) · *ft*
+- [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](633a3fa0-1aa5-4aa6-9f6c-2f1cf6e81c79.md) · *ft*
+- [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](6fedefa5-fc97-439e-8e71-f4e73ed401e7.md) · *ft*
+- [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](70194aef-dd16-48f9-9c72-de82163ad2c5.md) · *ft*
 - [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](713472e6-45a1-4aca-b2c9-161dcee05062.md) · *ft*
+- [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](77adb6ae-e1f1-4973-9d97-94e07dc7fb47.md) · *ft*
 - [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](8a464d51-5ac0-4b3b-9044-603e426cb770.md) · *ft*
+- [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](8fbce389-72bf-4000-a6dc-828634088bc1.md) · *ft*
 - [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](9f18c407-8245-4b25-92d7-631414044b6b.md) · *ft*
+- [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](a4d318d2-cab0-4c5e-a73c-832f516d2db5.md) · *ft*
+- [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](a59e2c30-8181-4591-8d77-e21bc9734892.md) · *ft*
 - [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](adad3cb1-f5c0-4015-9134-e395c59063fc.md) · *ft*
+- [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](afdbd94b-f1b9-4ae6-9b2e-622983480255.md) · *ft*
+- [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](b0a87f17-a323-48e3-9ec4-88f570997920.md) · *ft*
+- [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](bd4de482-1f70-4248-8e97-fc97a5dd24b7.md) · *ft*
 - [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](c1def478-ecc5-4cbf-81cc-5183e6be2a16.md) · *ft*
 - [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](e1ce6427-828a-4887-afb6-fcd5c2f4d488.md) · *ft*
+- [News updates from June 13: Musk wins vote for $56bn pay package; US Supreme Court rejects abortion pill challenge](f2d202a9-9381-4f31-b48d-2bcd26b1ede2.md) · *ft*
 - [US House holds attorney-general Merrick Garland in contempt over Biden audio recordings](c675562c-b842-4f20-9aef-2935357b484c.md) · *ft*
+- [Labour will consult on plan to raise tax on private equity bosses](eb282634-6ec1-4e4b-9f06-d0a6bd3f0003.md) · *markets*
 - [Squeeze on UK tenants expected to worsen](ac4f2c1f-4d34-49e8-932e-d2f09e144b08.md) · *ft*
 - [More UK students struggle to balance paid work and studies](0a137309-ee1c-4f76-826a-37b211156216.md) · *ft*

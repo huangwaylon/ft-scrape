@@ -1,47 +1,96 @@
 # 2024-06-07
 
-43 articles · [June 2024](../README.md)
+92 articles · [June 2024](../README.md)
 
 - [The Indian ‘kingmakers’ set to prop up Narendra Modi](b57cbb44-b769-4c2c-a2d9-383fbc819c82.md) · *ft*
+- [Letter: How Tory TV debate mud­sling­ing left its mark](f74d2b06-8ab4-4806-98aa-3e32a0d04a2b.md) · *ft*
 - [Letter: Debt forecasts — about as useful as chocolate teapots](3261528a-e554-4554-9623-ba588b7c679b.md) · *ft*
+- [Letter: An unflattering critique of Labour’s GB Energy plan](94a6077e-9904-4302-b778-71d03070868a.md) · *ft*
+- [Letter: One expat’s frustrations about working in China](762502b1-fb6a-4928-a955-f0846c91006f.md) · *ft*
+- [The European Central Bank’s cautious first step](db0b7472-f91f-4c83-b5e8-89d90d1732e6.md) · *ft*
+- [Dreaming of retiring abroad? It’s more difficult than you think](8b4570a9-34e1-4bb8-a29b-29c9c8219719.md) · *ft*
 - [UK ended Palantir post-Brexit border deal over ‘budget pressures’](b5ba4a8d-26d5-4068-9261-c5906836c8c1.md) · *technology*
 - [What zebras can teach us about international trade](e355a827-61b0-4399-a612-61f1ead88dde.md) · *ft*
 - [US tech sector pressures Chinese venture capital to divest](4fb99b07-159f-4539-8e50-e85d66c585e6.md) · *technology*
+- [US lobby group PPHC acquires UK communications firm Pagefield](6d470720-e5b9-463b-a5cf-312bf14ec313.md) · *ft*
+- [Kaytranada’s Timeless album review — meticulous but middling](4f1dbb72-a998-473a-a1a7-38c1677da224.md) · *ft*
+- [The hunt for truly alternative investments — from alligators to concrete](a00d8c81-69db-453c-9eca-82ae5a23cc07.md) · *markets*
+- [South Africa opposition group claims Russia is funding Jacob Zuma’s party](4b88d21b-a882-43ef-846d-fc13870faee9.md) · *ft*
 - [Silicon Valley in uproar over Californian AI safety bill](eee08381-962f-4bdf-b000-eeff42234ee0.md) · *technology*
+- [Weight-loss ETFs demand some heavy thinking](f1609e9b-75fe-4f7e-bb6b-b66a4eacc530.md) · *markets*
 - [Jane Hartley, US ambassador to the UK: ‘I call it the essential relationship’](48d71366-564e-42c0-a4f9-840e71398e38.md) · *gillian-tett*
+- [China’s exports surged in May](1d236b46-1a65-48b7-b3d6-faa0849d3d3f.md) · *ft*
+- [FTAV’s further reading](035a2077-290b-4f7f-a08e-b8be62ee9331.md) · *alphaville*
 - [BBC 7-party election debate: As it happened](1351c006-82fb-4b64-9763-ab8716fed57a.md) · *ft*
+- [BBC 7-party election debate: As it happened](18b06fe2-fb52-499b-84cc-261f03ac0232.md) · *ft*
 - [BBC 7-party election debate: As it happened](1cd0da3a-c163-4ee8-b59d-00728bf6b675.md) · *ft*
 - [BBC 7-party election debate: As it happened](2200b129-a244-40d2-8e91-14b2398f5ce7.md) · *ft*
+- [BBC 7-party election debate: As it happened](2cf61918-d487-488c-8ccf-19ebb98e926b.md) · *ft*
 - [BBC 7-party election debate: As it happened](41738b59-b0f9-4dee-9ea9-0d9c062ba89e.md) · *ft*
 - [BBC 7-party election debate: As it happened](44b3faf0-8ec2-4cce-bbd1-0b513afd19f5.md) · *ft*
 - [BBC 7-party election debate: As it happened](46d18796-a3bd-467e-a209-e48c73713cb6.md) · *ft*
 - [BBC 7-party election debate: As it happened](4decd4fb-b639-4b78-a4a7-cd9927f23747.md) · *ft*
+- [BBC 7-party election debate: As it happened](565ddbc4-8216-4411-902b-d9dddca7b6b9.md) · *ft*
 - [BBC 7-party election debate: As it happened](56f95800-e720-43ab-8052-548ddc91f890.md) · *ft*
+- [BBC 7-party election debate: As it happened](95a58cd4-d5de-4cf0-8482-694f37a29916.md) · *ft*
+- [BBC 7-party election debate: As it happened](9ea524a1-bafd-4575-b6c1-abfeb329d4dc.md) · *ft*
+- [BBC 7-party election debate: As it happened](9fb3cfa4-d4da-4030-8b31-99530de8f0f8.md) · *ft*
+- [BBC 7-party election debate: As it happened](a77ba6c8-12a2-4741-8cd3-eae186f00765.md) · *ft*
+- [BBC 7-party election debate: As it happened](ad09a93d-84a5-498c-b3af-864fa1d45e4d.md) · *ft*
 - [BBC 7-party election debate: As it happened](b5045954-40a9-4e98-9568-60fc1ea096fb.md) · *ft*
 - [BBC 7-party election debate: As it happened](bf99402a-00a0-4549-bc05-4acff93f2a31.md) · *ft*
 - [BBC 7-party election debate: As it happened](cf5a11fb-a935-451c-90fc-21d1a9efa7ea.md) · *ft*
+- [BBC 7-party election debate: As it happened](e9ca1369-12b7-433a-a4bb-7550c6a6cb21.md) · *ft*
 - [BBC 7-party election debate: As it happened](ee511069-a056-46e0-ae33-e781f3f73c89.md) · *ft*
+- [BBC 7-party election debate: As it happened](ef31fdf2-d497-49d8-8c97-efcf063a9873.md) · *ft*
+- [BBC 7-party election debate: As it happened](f1301f3d-be2a-4448-b67e-e11c70847208.md) · *ft*
 - [BBC 7-party election debate: As it happened](f13f413d-6016-456d-b9b1-302bcda440d8.md) · *ft*
+- [BBC 7-party election debate: As it happened](fac4bcf9-602a-4e81-b0e1-e7461e67a80c.md) · *ft*
+- [Transcript: Culture chat — why writers love video games, with Naomi Alderman](963423a6-c862-4af1-a92b-cc75bf8c5c32.md) · *ft*
 - [Rishi Sunak handed gift to Reform with D-Day exit, say senior Tories](ff1adb5d-cf46-48ff-8b02-b8d4a206b0f8.md) · *ft*
 - [Saudi Aramco prices stock offer at low end of range in $11.2bn sale](7d8ee744-0eeb-46fa-b7b1-82a132c9bd74.md) · *equities*
+- [Employers seek to ease pressure of fertility treatment for staff](84141b05-f787-486f-bbcc-e58e9b66fadd.md) · *ft*
 - [Hope of a commodities boom rests in inflation, not China](51297543-c0c3-48c9-89b7-c9f827c14610.md) · *lex*
 - [Amazon breached UK’s Russia sanctions, claims ex-employee at tribunal](f28377a1-432b-4f29-8544-e5ec7ac1cab9.md) · *technology*
+- [Shock Values — how inflation shaped American democracy](803809f4-775e-4524-986f-f32eb2bb73e9.md) · *ft*
+- [Real-world prices catch up with Chelsea’s houseboat community](0f61258d-dc85-4729-8c57-d5f0cd25e0de.md) · *ft*
 - [You can’t call a company Scorpio Bastardo](0d32f45c-93c3-4841-9f82-75f76981a1b3.md) · *alphaville*
 - [Hollywood super-agent Bryan Lourd: ‘The entertainment business has thrived on disruption’](d75f098c-aee1-40b1-8a48-09bf8943f8bb.md) · *ft*
+- [Boss of Irish drinks group C&C steps down following accounting errors](016fec54-bc18-445e-8056-499f0bacfeae.md) · *ft*
 - [Liam Gallagher, O2 Arena review — nostalgic return to Definitely Maybe is let down by Noel-shaped hole](cbec3afd-6ba8-4c07-9822-8575be83593b.md) · *ft*
 - [FT Weekend Quiz solutions](53194bf0-4629-4010-9cb5-3f903dfc0be3.md) · *ft*
+- [TDR to acquire majority stake in Asda as Issa brothers split empire](748d864e-41c2-4faf-bd61-7ae49c9f1a9b.md) · *markets*
 - [Cannabis stocks have failed to produce an investment high](de36eb98-f28d-4594-9ae6-624d25802777.md) · *lex*
 - [Tory morale plunges](55d33182-822e-4af0-85f4-08c6cece878c.md) · *ft*
 - [GameStop stock drops on share sale plan and Roaring Kitty livestream](c2293c65-5aba-43ea-b7dd-21190baa94fc.md) · *equities*
 - [Singapore secures last conviction in $2bn money laundering case](28e9115d-6ab4-4a9a-b57d-defd4968f736.md) · *ft*
+- [Strong payrolls challenge Fed labour market narrative](8890a7cd-f04c-46e7-bfba-3ae985c67e22.md) · *ft*
 - [Former BP boss calls for end to new North Sea drilling licences](f5f2d5be-f522-4215-9d94-6c666c514b8a.md) · *markets*
 - [Italy’s Meloni government sparks outrage with stamp of fascist figure](5b3e0e2b-eff9-45d3-a654-d93d3d958761.md) · *ft*
 - [Traders place record bets ahead of UK election on carbon credits price jump](bdbd165c-c830-43a6-89c1-3ce2bec08b51.md) · *ft*
+- [LVMH sets up finance chief succession amid wider reshuffle](fa6ccbf7-527f-4c56-918f-92dded502467.md) · *ft*
 - [FTAV’s Friday chart quiz](a84966fe-793c-4df0-940f-cb478082a3a2.md) · *alphaville*
+- [Tories struggle to secure backing of big business as campaign falters](456d4731-8093-4572-bfba-0b4626c1e468.md) · *ft*
+- [Rhododendrons enjoy a Himalayan spring in Wiltshire](e2b6ca98-2705-451d-8fb0-4d07e1404708.md) · *ft*
 - [A new era of personalised cancer treatments](db18b12c-7767-43d4-9ac0-5e00b2401697.md) · *ft-view*
+- [We deserve better than this dismal political debate](7eb0263c-39e1-445b-95b5-239fdcbb2414.md) · *ft*
+- [Jensen Huang, Nvidia’s ‘Napoleon’ sees the chip company soar](78dade18-1f0b-4495-ae52-5bf2a23f3fb3.md) · *technology*
+- [Directors’ Deals: IWG founder’s sale triggers share slide](8204d32d-d2e6-479d-b153-6658c75ef0e3.md) · *ft*
+- [Hot jobs report suggests US rates could stay higher for longer](1b260bf0-dd4f-4ff2-878e-9ad779232b5f.md) · *ft*
+- [Mike Lynch acquittal turns spotlight on UK-US extradition deal](e82ce830-9b05-404d-b14a-d5138c341880.md) · *ft*
+- [Trump kicks off Silicon Valley charm offensive with sold-out fundraiser](2859338a-436c-4dcb-ac6e-fcd4cb7ecf84.md) · *technology*
+- [The humbling of Narendra Modi](a66ffbd9-da95-4828-8baf-057b47357212.md) · *ft*
+- [Nvidia juggernaut upends markets](5976a7be-c78f-4b5a-bc97-6f61e280e75b.md) · *markets* (equities)
+- [Mexico’s peso hit by election fallout as left-wing party cements its power](fae7eca4-79e1-4c89-92f3-2e56de3188d9.md) · *ft*
+- [Lead fund manager in Allianz fraud case pleads guilty](5db296c3-b5bf-47f1-8521-047dc17432d2.md) · *markets*
+- [Letter: Sunak-Starmer clash and that nursery rhyme redux](b4ed500d-b934-4505-a82c-2a9d468880d1.md) · *ft*
 - [Letter: How Bee Gees anthem lives up to its name](2cfb04ec-3b68-46ff-8b18-6635aaea96f1.md) · *ft*
+- [Letter: Selling chickens at that price is just not sustainable](ad73b75c-0fe0-46b3-b90e-7ba5269cfbae.md) · *ft*
 - [Letter: Why Texas gas boss dances on graves of my ancestors](399ed6f0-a96c-41b5-a71d-80c886ca1af6.md) · *ft*
+- [Letter: Shakespeare’s themes echo today’s clinical care debate](d6df571a-9d2a-46d9-aa22-12ef9fcfcf88.md) · *ft*
+- [Letter: Conformist or risk-taker — Peter Brook’s view is clear](ea348c79-ff31-4bf5-871a-41d8fd7bcdbc.md) · *ft*
 - [Letter: A cricket class act? Fiery Fred vs the future bishop](d24f4905-0beb-4d96-a47e-950ad02cfc10.md) · *ft*
+- [Letter: What about an article on the digital frustrations of oldies?](a1fe6331-e94f-47dd-b18b-42c3388f2516.md) · *ft*
 - [Correction: David KE Bruce](0a7b81d6-9d44-4287-a119-988f82fe72f1.md) · *ft*
 - [Penny Mordaunt concedes Tories have overseen record tax rises](66262b4b-aa18-4d62-bf58-775f289dfe13.md) · *ft*
 - [FT Crossword: Polymath number 1,286](5cd6b5ca-1045-4155-a9d4-5dbc108ce85e.md) · *ft*

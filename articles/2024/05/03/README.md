@@ -1,13 +1,16 @@
 # 2024-05-03
 
-100 articles · [May 2024](../README.md)
+128 articles · [May 2024](../README.md)
 
 - [GIP and CPP near $5bn deal for utility group Allete](f5bcc266-8ee4-4b21-842c-6cc0d2c678e0.md) · *ft*
 - [Swimmers warned not to swim in UK rivers due to sewage discharges](0366ab00-aa5d-4faa-9df2-5197ac5c4af4.md) · *ft*
+- [AI iPhones could liven up Apple sales](9528edd3-f963-4694-b28a-8584f1378278.md) · *lex* (technology)
 - [Unfrosted film review — what’s the deal with Jerry Seinfeld’s Pop-Tart comedy?](ad9c660b-7f47-4138-a111-911c6d4ee470.md) · *ft*
 - [Lucy Frazer demands speedy resolution to Telegraph saga](0fd45890-dbf8-49de-abe8-94aedf6070fb.md) · *ft*
 - [Japan used $59bn to prop up the yen but consumers may still cut back](a22643db-1e86-421b-acc1-5332bc99415d.md) · *markets*
 - [Four start-ups lead China’s race to match OpenAI’s ChatGPT](4e6676c8-eaf9-4d4a-a3dc-71a09b220bf8.md) · *technology*
+- [Letter: France’s Sahel policy is hanging by a thread](837fa2ce-c879-42a1-994d-55df009d7c2c.md) · *ft*
+- [Letter: India is a challenge of a different order for Tesla](dfd49541-6fc0-4ad7-9a9a-610bc2cdfec1.md) · *ft*
 - [The murky moves behind the yen](3596be40-bc52-47b7-be05-611a1f29f6d3.md) · *ft*
 - [The changing picture of disease: living longer may not mean living healthier](18aec512-1036-4a9e-8dcb-605890c6ae2a.md) · *ft*
 - [The clash over whether to commandeer Russia’s frozen assets](0d77f54b-af74-4186-9cae-237528ad7d69.md) · *ft*
@@ -20,44 +23,57 @@
 - [Jump in penalties for late filing of tax returns](9c613311-cfc3-41d3-a4d6-4f0e7bd47d35.md) · *ft*
 - [Opec collusion claim sends tremor through US shale oil patch](6a22b7e8-f917-43c8-a046-a99da2377817.md) · *markets*
 - [The problem with polling America’s young voters](b21416ae-5bce-4800-afd0-9d555fa43d59.md) · *ft*
+- [Cunning Folk by Tabitha Stanmore — when magic was real](c22864a1-c320-4e5e-8f28-dc8ba9927f0d.md) · *ft*
 - [Botched launch of UK’s largest indoor arena hits bum note for Manchester](45433d9d-2222-4418-99d2-9361f33ade6d.md) · *ft*
 - [Berkshire after Buffett: prized energy business faces upheaval](550bc3c4-855a-4f5a-8b1c-c52219dec204.md) · *ft*
+- [Transcript: The murky moves behind the yen](c1c4287c-fdf8-4935-92a6-00c05d6a7623.md) · *ft*
 - [It takes two: designers talk about their muses](6e29ab46-5043-43b9-886f-e48f98fdff42.md) · *ft*
 - [Beauty billionaires pass the baton](76efef88-11b5-40d9-83c7-774aceb292b7.md) · *ft*
 - [My First Million — Harry Hyman, founder of Primary Health Properties](c841a22f-25fb-41ab-a5ed-e9099c6692e2.md) · *ft*
 - [Is remote work good for women?](c5152d3e-edfd-4713-847e-f442343050f4.md) · *ft*
+- [Who’ll buy all the Treasuries? You’ll buy all the Treasuries](b8baa645-e263-4bc7-b6c3-015e1ade883e.md) · *alphaville* (markets)
 - [Can you afford to retire early?](e537b9f8-078e-4fbf-b16a-e6580ea3f9d3.md) · *ft*
 - [Transcript: ‘Challengers’: Zendaya serves up tennis and sexual tension](88ad84c4-78c7-4e9c-adf1-94a96f6a57ce.md) · *ft*
 - [US High School Economics class: Soaring debt levels put policymakers in a tight spot](8fe546da-b49c-4664-bb52-6ea5f16984dc.md) · *ft*
 - [US High School Economics class: Music and sports fans told: brace for a summer of ticket scams](57945d9c-7fc1-4f5c-be27-c36580dfe713.md) · *ft*
+- [US High School Economics class: AI could kill off most call centres, says Tata Consultancy Services head](306e59c6-ae72-473e-81a2-3f41ced4438e.md) · *ft*
 - [How Belgium’s Socialists want to plug the EU’s spending gaps](1bb3c53f-76f6-4df9-b772-b3b5adc15881.md) · *ft*
 - [Agustín Carstens: ‘the Basel regime has been very good for the banks’](36ae6198-9ee1-4144-96c1-039bd7e32893.md) · *unhedged* (markets)
 - [Conservatives battered in local elections as losses mount](115ae751-de12-43b3-9bb3-380ea9d510f2.md) · *ft*
 - [Société Générale defends risk controls after unauthorised trading incident](0e4e8ff3-ce15-4ffd-bff2-4eb1cca24caf.md) · *ft*
 - [Style & Groom, the London barbershop causing a buzz](8b8e7291-7858-475d-a4cb-fd62e25f66fd.md) · *ft*
 - [Code thread – the new language of art](d40709f0-07cb-49e1-9716-fc64e956f86a.md) · *ft*
+- [The pleasure garden reimagined](84acb2d2-5129-4a25-b045-55c506cf6de7.md) · *ft*
+- [The big messages from the local elections](18ad7e4b-76fc-43a9-8366-6b29bb32c757.md) · *ft*
+- [Fashion designer Walé Adeyemi talks taste](d2780473-ad5c-4db4-a3d5-0adb345ae55d.md) · *ft*
 - [Yinka Ilori introduces the HTSI guest edit](4bd39f28-92ab-4fb3-8232-57f2c1372bf7.md) · *ft*
 - [Diageo appoints new finance chief following turbulent period](ceb5560d-0ffd-4f88-93a6-0f76a680403c.md) · *ft*
 - [Ask Shrimsley: what does ‘mansplaining’ mean these days?](7f9908a0-357a-4c65-93ad-a0ff40067837.md) · *ft*
+- [The mortgage reform that could unleash the next big US stimulus](1d287e0c-afda-46f0-9961-9da157b50101.md) · *ft*
 - [Yinka Ilori’s happy meals](40b87fd1-3968-47d2-8ded-ccbcbdfa7ca5.md) · *ft*
 - [Tremblant conversion marks growing hedge fund interest in ETFs](efc7c54f-7ec2-4831-b436-8437d65ba6f4.md) · *markets*
 - [FTAV’s Friday charts quiz (easy edition)](ca97fa50-f981-44f9-8248-a6f8988054a1.md) · *alphaville*
 - [Craft comes out of the shadows](5e006d67-809b-49f8-8126-f9ed02a02c53.md) · *ft*
 - [City of London’s best kept secret needs serious work to shine](89649c83-28c6-48cc-b94b-495773d667ec.md) · *markets* (lex)
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](0841ef44-1de3-44a6-a65e-e80d292a6f9e.md) · *ft*
+- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](1841ef3a-37f1-4d80-9f88-b149d871ba5f.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](33597643-f752-48b1-8519-22fe492c7fc7.md) · *ft*
+- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](33662650-1867-4a83-9c6e-f227e7363008.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](35d5d995-fdab-493c-8201-3aa35fbd76b2.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](363e70ff-e0e4-4a3a-b985-c5d5026f7ac1.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](3d3a6d94-0072-4ebf-8c6a-84cbf67a86de.md) · *ft*
+- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](43b3f83f-1bea-43e5-be45-35e6399541fb.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](5c122044-9281-4aa7-a27c-ea9f936be205.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](971cd4cf-d169-4758-a748-fffb873139ee.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](c0ee9fa7-3aef-48b2-af3d-f4f2620e9cb4.md) · *ft*
+- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](e1da90df-ec14-4d9e-86e5-70de3731405d.md) · *ft*
 - [UK government’s climate action plan is unlawful, High Court rules](f57e608b-f230-44c9-97f8-44c5c60f3ccb.md) · *ft*
 - [Biting class satire in the films of Lindsay Anderson](b96b5df1-e44b-4db9-8ed9-3ef98ca0c60b.md) · *ft*
 - [The Great Divide by Cristina Henríquez — alienated in Panama](5e518480-cca2-4bb2-90af-7dec443cf65d.md) · *ft*
 - [The big banks still backing coal](a7a03fcd-345b-47fa-a294-f15189c74b60.md) · *markets*
 - [Leena Ylä-Mononen: Europe’s ‘wake-up call’ as fast-warming countries head to the polls](26f0435f-89bb-4d66-9b1b-bba0811285c9.md) · *ft*
 - [Marine Le Pen grows wary of ‘crazy’ German far right](69225eb2-4fa2-448d-bc62-a4d7a7eccfee.md) · *ft*
+- [Former Supreme Court justice Stephen Breyer: ‘Are you kidding? You’ll get more cases than ever!’](8729aeee-0613-4c38-8c7a-27ab8f9a676e.md) · *ft*
 - [Conservative Ben Houchen holds on as mayor in key Tees Valley race](48632986-26b4-431f-911b-7ff3f3777a7d.md) · *ft*
 - [The strange new economy of all-you-can-eat buffets](19a6216a-670a-4090-8136-534e4c9de0d5.md) · *ft*
 - [Lagardère: Anatomy of a French heir’s fall](253f0f2d-da4e-420c-960b-cea2699ed4ef.md) · *ft*
@@ -78,6 +94,8 @@
 - [Former Merrill Lynch banker named in Segantii Capital insider dealing case](be4d1b62-68c2-41c0-bb44-5a46dff962a6.md) · *markets*
 - [Giving away local power has come back to bite the political centre](2a2b7b95-c098-4e6a-a547-895b99e72798.md) · *ft*
 - [SEC shuts down Trump Media auditor over ‘massive fraud’](16947980-2da2-49f3-980c-401c80cb36a9.md) · *markets*
+- [Election special — local poll results roll in](82f1846f-fe10-41ae-9415-f21d1aad92c0.md) · *ft*
+- [OK maybe Trump Media’s auditor is really bad at a lot of things](103b3202-362d-4f06-b572-a88a1878f5c7.md) · *alphaville*
 - [Serbia appoints two ministers under US sanctions for Russia ties](b59d6a12-13d9-4ded-8604-18fc70a786fe.md) · *ft*
 - [The Lex Newsletter: Chipping away at the AI stock boom](9f16ef75-dfd6-4ce3-be59-38a34a7dd6e9.md) · *lex* (technology)
 - [Shari Redstone, a media scion weighing the future of her ravaged empire](c619cf44-1f73-47b0-b9b7-f655a5a30013.md) · *ft*
@@ -87,18 +105,28 @@
 - [Private equity firms step up plans to edge banks out of low-risk lending](afb30b48-29c3-4ae2-aa54-34915d78bdc8.md) · *markets*
 - [Have you sold your property ‘off market’?](6c9c4ace-bddb-41fd-9ada-197230d7aa7d.md) · *ft*
 - [New York City Ballet review — athleticism and accomplishment in two world premieres](900bff92-f785-4447-8b52-cbc45e92c127.md) · *ft*
+- [Sunak’s instincts are leading the Tories to ever worse defeat](a35a6302-b2e4-4eb8-86e7-c3e209eea1d4.md) · *ft*
 - [Simon Rattle explores jagged edges and a rarity in new role with BRSO — review](3a94ddd5-24a5-4602-95b4-2be180dbe95c.md) · *ft*
 - [Investors’ Chronicle: Jadestone Energy, Card Factory, Capital & Regional](8f75bde0-45cf-4d6f-90c0-19a103e41417.md) · *ft*
 - [Directors’ Deals: Yu Group bosses ditch shares](10eb9622-9b7a-4d49-beb8-8a826fd720dd.md) · *markets* (equities)
+- [Jobs growth in the US economy slows](e2e2b0ba-a809-410c-8f79-0281d55926f5.md) · *ft*
 - [Two decades on, the EU needs a new Big Bang enlargement](8b2fc8fa-a16d-473a-98a7-639004183598.md) · *ft-view*
 - [The mixed scorecard of HSBC’s Mark Tucker](55524dfc-19e7-4f66-a94d-f944e80fdb09.md) · *ft*
+- [Hope Hicks says Donald Trump ‘concerned’ by affair allegations during 2016 race](9050ec03-f20d-4c13-bb44-320a09204fd4.md) · *ft*
 - [Why growing alpine plants is a mountain to climb](3dca872b-3341-4e6e-92da-52764b246b9a.md) · *ft*
+- [Can Elon Musk’s Tesla keep straddling the US and China?](a62e48c9-27ac-4689-91d1-dc7ffbc49778.md) · *technology*
+- [Can the strong dollar be tamed?](69e846b8-3561-4a45-803c-333d7da3e9e4.md) · *markets*
 - [Transcript: Election special — local poll results roll in](bfc43ac2-4199-4fbb-a25a-565642def726.md) · *ft*
 - [Letter: When the Starman cometh](bdf57e59-aba0-4f81-ae5c-872bbcd3c9ec.md) · *ft*
 - [Letter: Kindness, an ethical norm](3cb909e3-8938-41e5-9d5d-ad2630bc540a.md) · *ft*
 - [Letter: AI spending channels JFK’s space race speech](c199af48-339e-4cfc-aef2-f27c341bacbb.md) · *ft*
 - [Letter: Don’t be fooled by banks’ reported satisfaction levels](487cd608-34db-40fe-ad73-dc146d26e2c7.md) · *ft*
+- [Letter: Customer service — it’s really no laugh-in matter](9ddbd92e-d9d9-44e0-bf04-bbc853f450ba.md) · *ft*
+- [Letter: Ode to Milan — pure and simple](deafdd8b-ba45-432c-b413-ae0e4019de75.md) · *ft*
+- [Letter: ‘You’ve got 15 minutes to end your Vietnam protest’](c61fbb4e-79f0-483a-b549-cb3e2726796d.md) · *ft*
 - [Letter: Why the nanny state is partly to blame for US road carnage](10b8a2a9-2730-4c99-a029-821bd68e6a67.md) · *ft*
 - [Canada charges three Indian nationals with murder of Sikh separatist](f2faea6e-2758-4beb-906b-fba9b4dc50fd.md) · *ft*
 - [Pension savers warned of new tax-free lump sum cap](c4621b28-3449-4f1a-858b-ce8c3c7a54b6.md) · *ft*
+- [FT Crossword: Polymath number 1,281](962a3f5e-f70b-4099-8094-5d7557851469.md) · *ft*
+- [FT Crossword: Number 17,725](1bfb4731-9c81-465c-9367-56af42cd7841.md) · *ft*
 - [FT Crossword: Number 17,726](a86ea7b8-d13c-41da-97e4-39b571983bc9.md) · *ft*

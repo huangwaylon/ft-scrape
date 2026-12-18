@@ -1,18 +1,43 @@
 # 2024-06-24
 
-14 articles · [June 2024](../README.md)
+39 articles · [June 2024](../README.md)
 
+- [Letter: Why the EU should not support Serb lithium mine](8218037a-737b-44be-870c-f699ee71e87e.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](5c15a22c-9982-4fd0-8544-948c86eaaaca.md) · *ft*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](768481a1-60a9-45a3-87fb-8ea652d3469a.md) · *equities*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](807eb258-39f5-4025-9f48-e183bbee1b8e.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](92082317-7791-4576-aa5d-914ff7533088.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](9d2d05f6-b4d5-42f3-8399-da87bad2ef7c.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](a5301474-2fe2-47d3-ab18-edbf8cfcd295.md) · *ft*
 - [The absence of honesty in UK election will undermine democracy itself](9372a789-401d-40de-b940-eea915b73065.md) · *martin-wolf*
+- [Transcript: India’s AI boom](9e26715e-945c-41b2-b29f-f1b4b6688ed8.md) · *ft*
 - [German bank Baader to launch ‘AI-enhanced’ active ETF](9fc3edcb-af61-4061-a58c-ed5676760398.md) · *equities*
 - [Business needs to calm down about French election, says Euronext CEO](787e5a31-1a93-4bc4-af33-b6009930c911.md) · *equities*
+- [Labour’s budget hopes rest on overly optimistic UK forecasts, say economists](5f8f9e45-0309-4433-b814-9806bd7b867a.md) · *ft*
 - [FTAV’s further reading](cb2dc2c9-b088-4d83-858e-2ca6b0258f23.md) · *alphaville*
 - [The AI rally is scary](5fc2b95b-ebf3-4dfb-8a86-364d88d08044.md) · *unhedged*
 - [UK listing reform is too important to be stalled by small stakeholders](cd9099da-0540-48ad-8ae5-b39ef593bc59.md) · *alphaville*
+- [UK election updates from June 24: Sunak says he was right about Liz Truss and is right about Labour](818f4beb-3856-4597-a9d3-bc1243d02e76.md) · *ft*
+- [UK election updates from June 24: Sunak says he was right about Liz Truss and is right about Labour](9a1618fd-1eb8-4d10-a1aa-9c6d6885258b.md) · *ft*
+- [UK election updates from June 24: Sunak says he was right about Liz Truss and is right about Labour](a9c54b71-e49d-4174-b723-d88a205d7813.md) · *ft*
 - [Prudential to launch $2bn share buyback](36f3c0b2-0b68-4e78-8067-2ab7c6d2eb19.md) · *equities*
+- [Green Day, Manchester live review — punk-pop intense with urgency and rage](910d02cd-b50d-4f92-9936-f8a3043bc845.md) · *ft*
 - [Prosus is earning its billing as the other SoftBank](fb3cab0e-c5c3-4df9-a39c-7ba5d9e17426.md) · *lex*
 - [And the FTAV chart quiz winner is . . .](1eef28e7-6aec-4a23-b8b9-c5b976d9b362.md) · *alphaville*
 - [Peloton’s financing tells the tale of a bike ride gone wrong](ebc404af-67fc-48e4-8fbf-5a643081f0fe.md) · *lex*
+- [Ghana strikes deal with bondholders to end debt default](062e0397-2c94-4bab-b2b0-2acb4cbf3833.md) · *markets*
 - [UK high street will fall into ever fewer hands](e727d51b-923c-4831-9312-26c740fd3a62.md) · *lex*
 - [Nvidia share slide erases more than $550bn in market value](7332b1f8-cf7c-4bfa-82f4-88d0deb23f98.md) · *equities*
 - [The trust deficit in Britain’s damaged politics](9b2e8df1-d18d-4b61-a553-045c7f6489c6.md) · *ft-view*
+- [South Africa’s coalition government hits early hurdle](6164736f-7548-4564-b991-cd1760551ec8.md) · *ft*
+- [Novo Nordisk invests $4bn to expand weight loss drug production in US](4ace1c9f-819c-49e3-bd7f-eba03c0f2242.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](39fcdf24-706a-4e29-b745-a0be16ba6eeb.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](6314b65f-499b-489d-8328-d93a54d1fbd1.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](7015f64c-c338-4e03-bc98-14b48b52587d.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](7ea2e9b8-e89d-4429-b326-91c03d4221f5.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](885a9cd5-465e-4138-94d5-498b3a610ea2.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](93224d5e-6f7d-4091-ae0f-06d7136e3a4d.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](98e9ba1c-b7fa-4f2e-8ffe-8285d1a23fcb.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](afea5100-7451-4fc5-a7a7-0618624ffc4e.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](b1f0d722-d2a8-4021-9823-e1e6c1c63bcc.md) · *ft*
+- [English Premier League clubs forecast to post record collective revenues](984e7347-77fa-42a3-9bbe-d223ce11bd86.md) · *ft*

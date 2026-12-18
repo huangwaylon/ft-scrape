@@ -1,30 +1,49 @@
 # 2024-06-13
 
-39 articles · [June 2024](../README.md)
+65 articles · [June 2024](../README.md)
 
+- [Letter: Why PwC’s silent lay-offs plan is likely to founder](7d64cba7-7faf-4400-8d41-64cd16de2f71.md) · *ft*
 - [Letter: Automation isn’t a threat to jobs — just look at Flippy](b4777a7a-6841-468f-bebd-ddbf23edfcd0.md) · *ft*
+- [Patent lawyers warn of AI’s ‘double-edged sword’](7f62f916-6083-4efe-aa78-8f412d03e213.md) · *technology*
 - [The Czech arms billionaire at the centre of a US ammunition bidding war](760af89a-e3f9-404a-8d2c-13ad7f8f89fe.md) · *ft*
+- [Dollar doomsters have got it all wrong](8051019a-c1e4-4457-95c4-324711422b0c.md) · *markets*
 - [Have the Tories squandered their years in power?](6e670e62-57a0-404b-a0a1-66cc5b98ee57.md) · *ft*
+- [The far-right threat that heightens Europe’s immigrant dilemma](8a10ae2f-5c1e-49ff-a8a6-01a6db535be3.md) · *ft*
+- [Recipe: how to use breadcrumbs to transform a summer supper](0a2e269e-533a-4797-9a69-035d027c105f.md) · *ft*
 - [UK’s two-child benefits cap mainly hits working parents, report shows](7b0600fe-c78a-4a5d-acf2-feacd5faa49e.md) · *ft*
+- [Banks need to get more granular on risk](9574e545-629e-4170-84c7-9724601ae0c2.md) · *markets*
+- [Paul Zwillenberg to step back from Telegraph bid for new Accenture role](0b285320-499a-45c9-949c-095b4b28398e.md) · *ft*
 - [Art Basel big-ticket sales banish ‘doom porn’ warnings](7bfb9286-a53e-4f40-b9b1-ad0adba9a68f.md) · *ft*
+- [Germany, Russia and my grandmother](ffe660f6-05e4-40cd-9930-8045c142d8fa.md) · *ft*
+- [Macron's gamble](ac1d56e9-747d-4705-9175-8bb947be3d11.md) · *ft*
 - [G7 leaders race to agree deal on using profits from frozen Russian assets](a290a846-8ed8-4115-8428-4b4c263f65da.md) · *ft*
 - [FTAV’s further reading](486ee0f8-7012-41b0-9b5a-795c4f47bb3a.md) · *alphaville*
 - [UK election latest: Reform UK overtakes Conservatives in YouGov poll](063c9382-04f7-42b7-bee9-b2b6d7326749.md) · *ft*
+- [UK election latest: Reform UK overtakes Conservatives in YouGov poll](6011c93b-f8a3-4bb4-aa59-9f5ed16fdd67.md) · *ft*
+- [UK election latest: Reform UK overtakes Conservatives in YouGov poll](6b916068-df00-4511-952a-fdf469a2858f.md) · *ft*
 - [UK election latest: Reform UK overtakes Conservatives in YouGov poll](762d959f-cda9-4212-a809-a0e7a8767a6b.md) · *ft*
+- [UK election latest: Reform UK overtakes Conservatives in YouGov poll](7b3370f6-2133-454a-bd8e-eb64a94e7e00.md) · *ft*
 - [UK election latest: Reform UK overtakes Conservatives in YouGov poll](7ca08ff8-207e-46b3-9d58-89de93182f2d.md) · *ft*
 - [UK election latest: Reform UK overtakes Conservatives in YouGov poll](869edf12-1d25-4eee-b453-dfecd09fe087.md) · *ft*
 - [UK election latest: Reform UK overtakes Conservatives in YouGov poll](888910dd-4592-4416-b3b0-038bbc9842f8.md) · *ft*
+- [UK election latest: Reform UK overtakes Conservatives in YouGov poll](9223419a-193d-48d8-b585-58534beb0ef9.md) · *ft*
 - [UK election latest: Reform UK overtakes Conservatives in YouGov poll](a5ca22ef-c1bd-47f1-b422-b4b359464889.md) · *ft*
 - [UK election latest: Reform UK overtakes Conservatives in YouGov poll](aaae78f9-6f8c-4458-a4f6-8b491e846818.md) · *ft*
 - [UK election latest: Reform UK overtakes Conservatives in YouGov poll](bbc31619-4cf6-4a13-8d20-3bb9be1b7975.md) · *ft*
 - [UK election latest: Reform UK overtakes Conservatives in YouGov poll](f03db556-1368-463b-9ff0-495ccecb4718.md) · *ft*
 - [The Fed refuses to celebrate](f68038c8-a5f3-477f-be86-10ebb6291c1c.md) · *unhedged*
+- [Wise shares tumble after forecasts disappoint](cb3a3952-15cf-44ec-b60d-38bb1ba998bd.md) · *markets* (equities)
 - [G7 leaders strike deal on $50bn loan to Ukraine](cd38dbad-0441-474d-8aea-bedd77dd4095.md) · *equities*
+- [NHS waiting lists in England rise to 7.57mn](b6d57d3c-e427-4e09-839a-04d350aa6038.md) · *ft*
 - [Cutting through the fog of the Russian assets debate](28faed24-3c05-4d4b-9c4c-1ee68d70c946.md) · *equities*
 - [The Merry Wives of Windsor, Stratford-upon-Avon review — shrieking, capering and female friendship](785a85fd-643b-4e04-bd2f-965482a7a42d.md) · *ft*
 - [Clean by Alia Trabucco Zerán — seeking meaning in the menial](9853b8a4-88fc-4ba8-900a-c4e0568ac2ae.md) · *ft*
 - [Tariffs will do little to slow BYD’s advance in Europe](def42bce-2acd-4ed4-b6e8-817a529a570f.md) · *lex*
 - [Peel Hunt boss says ‘switch has been flicked’ on gloomy City sentiment](5f6bca08-729f-4186-b632-b1d45d43fb08.md) · *equities*
+- [Keir Starmer sets out plans to raise £8.6bn in tax at Labour manifesto launch](128e0e0a-5a88-4945-b685-8d61aaf64600.md) · *ft*
+- [Why France’s far right is spooking markets](11dde16b-2998-49f4-91ad-d59923809a77.md) · *ft*
+- [Five stars for Sasquatch Sunset — a bizarrely transcendental Bigfoot family film](88a80fb3-16bc-425a-8814-233ce6849fb6.md) · *ft*
+- [Anthony Hopkins gets analytical in Freud’s Last Session — film review](ae2bb0cc-62af-4127-8556-9ab40dc53389.md) · *ft*
 - [‘One of the worst own goals that I’ve ever seen in public markets’](dd536ee8-bc2b-4001-9b05-fdd23f71fda3.md) · *alphaville*
 - [Scotland’s footballers return to big stage as Euro 2024 kicks off](e632e9e5-ee6f-440f-b503-681dd0c398c6.md) · *ft*
 - [Macron may have bitten off more than he can chew](1f29bb9a-bdf9-4b12-84c2-e8bc22384238.md) · *ft*
@@ -34,10 +53,17 @@
 - [The Beveridge curve is back](e81c3828-e7a4-4032-a705-55d52a30501e.md) · *ft*
 - [FirstFT quiz: the week in news](6eab3ca0-806f-4a41-837a-8bcb33af4aff.md) · *ft*
 - [Wise’s fee cuts are a cautionary tale for fintech fans](266da095-523d-4042-a52b-5a066a6b1f29.md) · *lex*
+- [Stéphane Degout’s Fauré song cycles album review — expressive and intimate](b072a1a8-ba9f-47c2-995a-39719102f2ce.md) · *ft*
 - [Party manifestos and the British economic reality](befef9c5-a631-437e-909d-6fb3e35ca3c0.md) · *ft-view*
+- [Joe Biden vows US will support Ukraine ‘until they prevail in this war’](ae207712-961e-48d7-8998-8129d82ca1ca.md) · *ft*
 - [Transcript: Central bankers do nothing. Markets respond](80667172-01a4-4f52-8912-042f4a94407d.md) · *ft*
+- [Tesla shareholders approve Elon Musk’s record pay deal and move to Texas](1caa4ad2-2ae5-4edd-9920-45f5e0dc7870.md) · *ft*
 - [Tyson Foods suspends finance chief over intoxicated driving arrest](130cb078-e29e-4a1b-883f-7a50fc897e68.md) · *ft*
+- [News updates from June 14: French stocks notch big weekly drop over fears of far-right election win; Apple set to face EU digital law charges](141234b9-93d0-40ee-9e94-8e7f5db90d64.md) · *ft*
+- [News updates from June 14: French stocks notch big weekly drop over fears of far-right election win; Apple set to face EU digital law charges](2eadc18a-a207-4db1-a0f7-7b47dde59edc.md) · *ft*
 - [News updates from June 14: French stocks notch big weekly drop over fears of far-right election win; Apple set to face EU digital law charges](6112bb98-3a7f-44e8-a116-9578012c5a55.md) · *ft*
 - [News updates from June 14: French stocks notch big weekly drop over fears of far-right election win; Apple set to face EU digital law charges](62755ba6-7767-4516-bf51-e6d4ef2d5cac.md) · *ft*
 - [News updates from June 14: French stocks notch big weekly drop over fears of far-right election win; Apple set to face EU digital law charges](c2547472-3383-4184-8456-cdc9ed693730.md) · *ft*
 - [News updates from June 14: French stocks notch big weekly drop over fears of far-right election win; Apple set to face EU digital law charges](d68ad59d-6bf2-4b13-837c-65e14b0100f9.md) · *ft*
+- [News updates from June 14: French stocks notch big weekly drop over fears of far-right election win; Apple set to face EU digital law charges](efa005f6-93ac-4deb-b070-775af65e5cc9.md) · *ft*
+- [FT Crossword: Number 17,762](c2facd79-dcbe-4232-8020-db7af26c1baa.md) · *ft*

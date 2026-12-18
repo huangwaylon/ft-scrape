@@ -1,6 +1,6 @@
 # 2024-05-06
 
-122 articles · [May 2024](../README.md)
+166 articles · [May 2024](../README.md)
 
 - [Correction: Iryna Mudra](7207b0cc-3e5d-48c4-a29e-f3e2a02b8f93.md) · *ft*
 - [Letter: Mining is a force for good, but don’t say it too loud](6021a3b7-d497-4ba9-ba13-a9d7a58b619d.md) · *ft*
@@ -12,18 +12,24 @@
 - [Politics class: Sunak’s instincts are leading the Tories to ever worse defeat](edcc8d5c-89ba-494d-b31a-68916aa355a7.md) · *ft*
 - [Wizz Air CEO: ‘Crisis management became a constant’](d98ad9b2-5283-4678-8e9a-8fea03514016.md) · *ft*
 - [Grab your trainers, the non-doms are getting ready to run](0ddd6c5c-ea3c-44ee-8d4b-1f7ae160fe82.md) · *ft*
+- [Philosophy class: Kant and the case for peace](56803d96-d95b-4500-ba0f-089aaf337a85.md) · *ft*
+- [Last-minute stand-in wins Panama presidency](0a1b5180-e694-429f-ba87-94dd69c22b98.md) · *ft*
 - [Philosophy class: Daniel Dennett and the purpose of philosophy](391a3156-bda1-4104-9e8a-40b2c523fd1b.md) · *ft*
 - [Letter: Desalination can tap into private sector knowhow](b18ec1c4-ca7e-4a11-acd7-6004e7fa7804.md) · *ft*
 - [Letter: Unruly consumers are what Beijing fears most](f02f02d7-688c-4a1e-8e84-ea0994faa01a.md) · *ft*
 - [Letter: Threat of a pay-related exodus of British CEOs is overdone](47e73946-cd51-4c4b-baec-f85b4e5e5191.md) · *ft*
 - [Economics class: Labour to impose VAT on boarding as well as private school fees](60371a18-a42b-45bd-8d19-e0428a9cdaa6.md) · *ft*
 - [Xi’s balancing act with Europe](c1348c4c-4d6e-41db-be55-1b5eb5b5b4da.md) · *ft*
+- [Intrigue: To Catch a Scorpion podcast review — on the trail of the people smugglers](8040e9d6-629a-40f7-9eab-9923f46fa8cf.md) · *ft*
 - [Divestment is not as easy as it may seem](5d04d5fa-e6a6-4e05-9532-34d6385161e3.md) · *markets*
 - [The world needs good carbon offsets](5c7a79b5-c1e0-4ed2-bd4f-73653dede492.md) · *lex*
 - [Help Wanted — Adelle Waldman’s satire on America’s invisible workforce](290c3bab-608d-4f64-b1b3-7a0c15b19a04.md) · *ft*
+- [Number of new homes in England predicted to drop to half of official target](6f0acea6-3aeb-488c-948e-9e51375fb940.md) · *ft*
+- [Eurotunnel operator offers to subsidise new cross-Channel rail services](b481ef33-bbe6-4397-9b67-e860e46c5090.md) · *ft*
 - [FTAV’s further reading](638e4a51-ce00-486a-b70c-9db36071fd1c.md) · *alphaville*
 - [Investment in rail freight imperilled by government and Labour plans](f5e86a68-523e-42c6-a477-0d69e362481a.md) · *ft*
 - [Thames Water causes Redrow legal stink over damaged sewer](f9eb3fb3-6703-418e-a3ac-76756eb61717.md) · *ft*
+- [Risk of a renminbi devaluation is real](3b127b6e-0e64-4e9a-b9d8-d0ddec21b587.md) · *markets*
 - [Health systems and employers count economic cost of long Covid](bb09a03d-4a87-4cea-ae87-986769fd4680.md) · *ft*
 - [Transcript: Xi’s balancing act with Europe](2458d843-6d38-4269-b72c-a73a181fc4dc.md) · *ft*
 - [The $9tn question: how to pay for the green transition](6873d96e-3e40-45c6-9d84-8ce27b7b23e1.md) · *ft*
@@ -31,33 +37,44 @@
 - [François Pinault makes waves in Paris and Venice](a664cc6a-9bf4-462e-93a4-ab3a5058645e.md) · *ft*
 - [Why don’t auditors find fraud?](9f16dc90-ea79-4abf-92f9-2391b2b73ced.md) · *markets*
 - [UK’s gender pay gap will take decades to close at current rate](18f88265-7497-4a72-a4e9-22a829cefec6.md) · *ft*
+- [Chinese homebuyers favour ‘second-hand’ houses as property crisis bites](aaffd689-16f4-4719-ad41-f4c0c67df29f.md) · *ft*
 - [Last Credit Suisse chief executive, Ulrich Körner, to leave UBS](57ef286a-f5cf-49ed-8e16-8b04d39e4276.md) · *ft*
 - [Singapore battles to revive struggling stock market](656b387e-a21e-4200-9fb6-8e9474408412.md) · *ft*
+- [BP shareholders expect oil group to scale back climate target](88c8b435-7bed-4b75-ae0e-0d2673e08305.md) · *markets*
+- [A holiday from reality: Cunard’s Queen Anne sets sail](90c8708a-78e5-4a51-8dab-c91f4497ad46.md) · *ft*
 - [Arab nations warm to peacekeeping force for Gaza](1de57fa0-0f30-42c3-ba0a-6f438e17f732.md) · *ft*
 - [Step into the most mind-bending, sense-scrambling arts happening in the world](d1d90fe5-b93e-4135-857d-cb50957d6506.md) · *ft*
 - [24 hours of Lemons, the real Wacky Races](094bbb41-edfa-4837-af24-7b76f2720358.md) · *ft*
+- [Life as a chef in the West Bank right now](89bd8f68-ff82-414f-8534-e41e94a6598d.md) · *ft*
 - [Transcript: Life as a chef in the West Bank right now](1b5817a0-2be7-44de-b5f2-8afc5efbbc19.md) · *ft*
 - [The US housing ‘lock-in effect’ –quantified](9fb0b865-2386-41ea-ae20-8f87f8b1b582.md) · *alphaville*
 - [Macron and Xi to arm-wrestle over EU-China trade tensions](b968a08e-23a9-4ffb-957a-655edc23976e.md) · *ft*
 - [Berkshire after Buffett](2df011a7-628f-46b1-846c-d3cd15d8b7a8.md) · *markets*
+- [A cooler jobs market may not be enough](5be904bf-e1ef-410e-90e7-f361e06fa5ba.md) · *unhedged* (markets)
 - [Benjamin Netanyahu orders Rafah evacuation as hostage talks falter](7f5133dc-9085-466f-a0fe-8afd6557bce6.md) · *ft*
 - [EU and France press Xi for more balanced Chinese trade ties](0728c778-4d5a-4dfc-8694-9c493e82df15.md) · *ft*
 - [UK train passengers face fresh wave of disruption as drivers strike](835341ed-c182-4406-9edc-458da3b7e2e4.md) · *ft*
+- [Brussels to end rule-of-law dispute with Poland](168af5db-10bc-4cd7-9e55-235db3c9e8ff.md) · *ft*
 - [French tech group Atos says Daniel Křetínský and Onepoint make bailout offers](a0e98b36-5f9f-4924-96e5-d9f05d93f3f7.md) · *technology*
 - [BookTok’s influence on publishing is set to last](5cfd524b-5b1f-4af0-8f9c-ce6778d0d6a9.md) · *lex*
 - [Higher rates boost bankers to troubled companies](151c1589-db4a-4f63-8141-8a0437ab8bdf.md) · *ft*
+- [My husband, Yves Klein](26aaf671-23e6-4a87-bb10-d28b88c3fcd1.md) · *ft*
 - [Vladimir Putin orders nuclear drills in response to Emmanuel Macron’s ‘threats’](7219648f-a8df-4f9e-b422-2c62c63af0dd.md) · *ft*
 - [Frighteningly good — in praise of horror fiction](1b310d24-0325-4807-973d-6819d523e69c.md) · *ft*
+- [John Swinney appointed new leader of Scottish National party](03394818-0b89-4307-ab18-1541aacc1f15.md) · *ft*
 - [The next chapter in the streaming drama](c3183c15-ce95-4ed6-9525-e33225028931.md) · *ft-view* (technology)
 - [Will Big Tobacco’s ESG argument go up in smoke?](a64a7c17-464c-47bf-8a75-b485efc083da.md) · *markets*
+- [Italian journalists strike in dispute with Giorgia Meloni’s right-wing government](7fa1e71c-386d-45b6-b1ae-ec71bdace399.md) · *ft*
 - [Xi is probing for cracks in the EU and Nato](669cb64e-0707-4298-9968-1bb4550a5d20.md) · *ft*
 - [Georgia’s puppet master turns towards Moscow](07e24da4-5220-4389-9ae7-4b8297932fd5.md) · *ft*
 - [Is the corporate DEI panic finally over?](94d3fba0-cd65-4bcd-b4ab-1adad97173fe.md) · *ft*
 - [The ANC treats Anglo American as both national champion and national piñata](266d1981-1219-4e16-ac85-999cb6106e93.md) · *ft*
+- [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](0404f1a6-a758-4fd8-b580-116f74b375c8.md) · *ft*
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](067762c1-c55a-4e4c-bfe5-7aa3ef6bfee9.md) · *ft*
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](09075710-ff83-4191-b4b1-fd0e38ade45e.md) · *ft*
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](0b9cdd01-2fd9-46e2-b1f8-4b47cdbaf228.md) · *ft*
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](148d5e0a-4cf0-4ead-80f3-b8619269cffb.md) · *ft*
+- [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](265cc1a2-2a98-4a6d-ad88-3bcf227a19be.md) · *ft*
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](38149d15-479b-4a39-9758-94b2ceb53b7f.md) · *ft*
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](3ca62602-d617-4eed-9b5b-8638348225a0.md) · *ft*
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](41993fb9-4cfe-4729-ac07-81abe97bce7b.md) · *ft*
@@ -65,24 +82,34 @@
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](4b5e6f72-3283-4684-a5a5-c9be3e4a840b.md) · *ft*
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](4e4b3ee8-c028-4097-acf5-b58730d71d67.md) · *ft*
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](50aff62c-1c9e-461b-a58c-d374fee613da.md) · *ft*
+- [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](5a5abc6f-61f0-4c67-aa5f-f71ee3d002bd.md) · *ft*
+- [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](629e1852-172c-4689-aa65-6358af78fe9c.md) · *ft*
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](668608cd-60a7-4593-a167-3bc02b4b43e9.md) · *ft*
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](68b2495d-d49d-41af-9c84-892804ebe286.md) · *ft*
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](7156e0f1-6faf-4f41-8fce-e9c54a25f5b3.md) · *ft*
+- [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](71fc75ac-66a2-44f3-be38-e3e400c5d29d.md) · *ft*
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](88816311-df47-4b52-99f5-9f9d09bb2f9a.md) · *ft*
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](97af2112-4fb4-41f1-9756-8b0719471643.md) · *ft*
+- [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](9d2ca73b-23da-4f38-acb6-63319ae0e766.md) · *ft*
 - [Is AI about to kill what’s left of journalism?](aa191322-13b1-4468-ab7b-431dfee2cc07.md) · *technology*
 - [Why New York law doesn’t actually matter](ad4d5ccb-fc3b-48ac-b81c-3ebf059058b3.md) · *alphaville*
 - [Why precision-guided chemotherapy has driven a dealmaking boom](85ab8fe2-d1ec-47e9-83f9-4802682a1c94.md) · *lex*
 - [Columbia cancels university-wide graduation ceremony](e45e43ac-236e-4c1b-99ec-97640a19f3b2.md) · *ft*
 - [Judge threatens jail if Donald Trump violates ‘hush money’ gag order](86e2a1da-1b86-46e9-88b4-9b2df57c6245.md) · *ft*
 - [Gadgets to keep your records looking (and sounding) gorgeous](b4df9152-2992-473b-a292-8f987d7c1017.md) · *technology*
+- [Robinhood warns of SEC lawsuit threat over crypto business](3e5aba79-2fb3-4432-b518-027147e8b3de.md) · *markets*
 - [Rishi Sunak insists UK general election result not a ‘foregone conclusion’](a4984bfc-80e2-4b2d-a1a8-f0720247d4ae.md) · *ft*
 - [Hamas accepts hostage-for-prisoner swap proposal](14ff1d0c-23ec-419f-927b-1cfd0601071b.md) · *ft*
 - [Brussels seeks to ban Russian funding of European politicians](ab480869-684e-4180-bfa6-70266beeca24.md) · *ft*
 - [Polish judge defects to Belarus amid conflicting accusations](2e9a5eec-ac4d-46ec-a107-8109505471be.md) · *ft*
 - [Global trade growth set to more than double this year](3451ba03-28fc-4300-8813-af66bb743bf4.md) · *ft*
+- [MDMA-based mental health treatment faces wary US regulator](4a176ed2-665a-4b18-8330-a343e7390081.md) · *ft*
+- [Banco Sabadell rejects €12bn takeover bid by BBVA](2af2bba8-9c53-4fb8-9ba2-ada07424d101.md) · *ft*
 - [Fewer Londoners leave for the country as pandemic-era exodus eases](1807d78d-b67d-44f4-9eb2-55253a3c3c2e.md) · *ft*
 - [Boeing calls off Starliner spacecraft launch after problem with valve](1c3a0d4b-46ce-42a5-be1a-f7d588b5acce.md) · *ft*
+- [FirstFT: Boeing rocket fails to blast off amid new investigation](889c26b6-c95a-437b-b4cd-141481812486.md) · *ft*
+- [Rachel Reeves claims prime minister ‘gaslighting’ British public over economy](5d07cfbb-f529-4eec-9b26-5a48f70c1fae.md) · *ft*
+- [US High School Economics class: Pepsi revenue declines after US consumers flinch at higher prices](464d506f-b8c1-44fd-b8d0-fcee362c07e5.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](06e1be25-3ce7-499f-b8d1-cf34820c0baa.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](106b2638-8dfa-48d8-b42d-76a6fa6a51b5.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](1700ed3f-e618-4ee9-a211-fdd9420f74e3.md) · *ft*
@@ -94,20 +121,29 @@
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](3928be59-2148-4d1b-ba5c-f96348b66d83.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](399782a1-9101-47ec-a82f-ff879ee1cc6a.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](3a043722-6c1c-4013-8e13-b6b5029552e9.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](3a98dc4f-6abf-4adf-9b46-1ff67ba1a189.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](3ec64a48-1fae-45af-903c-ebb607ea5d7e.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](3fb17f4c-0c75-4bc3-be7c-6e7bdf31b413.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](4193780d-d8b9-4cc3-a349-9a4bb4cb9a64.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](443599c2-57ea-48ec-8c1d-e649b468e114.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](487ebdbf-1c8f-459b-bc82-f22aff211413.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](495f3e57-50a7-4105-bc6e-64325645e14d.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](4ad4eea2-d247-4bf7-bd83-d3bb784b1647.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](535d08eb-2a18-4ec3-861d-9cdb9713e8c2.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](5e3292fd-aafc-4e89-8072-2afdfde472e3.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](5e5609a3-c34a-439a-9f59-991c68b3edd4.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](691f9824-145e-4c9e-b273-52ddcc762af9.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](6b5c2ea1-6f42-478e-9c83-415fd9ea9315.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](6bc16f64-575b-4e12-8aba-550b97a08da5.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](6bf42de4-a2e4-4e93-a8e5-2558f693ca36.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](759caa0c-351e-4d2c-99f8-a9f8fe7abfa3.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](765902b0-f52c-427e-a93f-d63eb59f2665.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](76f2ea06-4579-42f2-9f6a-5fea88d30204.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](79ce8953-b6c0-4944-9ef0-f7ee5a6f33b1.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](820a6e01-a5b9-4457-bc62-a374ca092090.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](850a2fd7-3574-41dc-9913-113887422b57.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](859ac206-1e4d-4bff-9607-fdb6aca59f88.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](8744f12b-823d-4329-b1ed-633aa91a21d5.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](882dd583-9640-4648-999d-77b482ece3eb.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](8d441adc-4d61-4612-9c79-39f6eb534353.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](9306d2ec-bc72-4416-bf55-0b20fc2ed468.md) · *ft*
@@ -117,10 +153,18 @@
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](a2b13462-b993-4786-8999-b123860bfd90.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](b30aefdb-f710-4d56-b5a3-d2a90febbb08.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](b3a6a98c-2cc7-4aed-9a3d-0252b31aa625.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](b9cded6b-858d-4863-8788-a364ca7522f5.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](bd4d8508-365a-4fcd-878d-07401e698236.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](c0db973c-2980-4913-b199-00213293a44b.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](c6ebc0a9-3bcb-40fc-8809-da79d59eb3bc.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](ca2e82e6-64b2-4a78-9b93-56fbe1454cbd.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](d3cb695f-bd2c-4e05-95f3-d319625ba831.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](e0a8ff9e-b552-4080-bc80-f20f80b48eaf.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](e46381ba-99e4-44b2-ae8d-8e667f1ba4da.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](e995e1ef-5e19-4283-8fe8-42cc215f456c.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](f26ad7a7-8042-4e65-a8da-57ae474d4b64.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](fac55d07-1c56-4878-b847-7e9598bd93f4.md) · *ft*
 - [FT Crossword: Number 17,728](dbe38fed-8689-45d0-8935-82f35e4d55a4.md) · *ft*
 - [SoftBank leads $1bn funding for UK artificial intelligence group Wayve](a5704e29-545c-45e6-b7e3-d0a8cda285c4.md) · *technology*
+- [UK suspects China behind cyber attack on military personnel data](a2ca5644-094d-45a3-b34a-d2b86f203c52.md) · *technology*
+- [Massive defeats in UK local elections for Tories](37cd450e-4c78-4405-828e-0c2416d571cc.md) · *ft*

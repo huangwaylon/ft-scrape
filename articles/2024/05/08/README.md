@@ -1,19 +1,24 @@
 # 2024-05-08
 
-115 articles · [May 2024](../README.md)
+139 articles · [May 2024](../README.md)
 
 - [Letter: Emerging economies and smart industrial policies](93359b89-fdff-4d7a-81f4-6a583e0a2c85.md) · *gillian-tett*
 - [Letter: Global trade problems — the Swiss current account](ad95f62e-6c27-4574-9315-9cd32eaacf52.md) · *ft*
 - [Letter: Sometimes only a handwritten letter will do](16676a94-e204-4c7f-acf8-8c37accac3ce.md) · *ft*
 - [Letter: Don’t put EV cart before the infrastructure horse](0fb6cdd8-9e7b-4314-8971-f2d521389341.md) · *ft*
+- [Letter: Macron’s pan-European vision should be applauded](a5a27fdb-6b7b-45bf-a444-27038766fe9a.md) · *ft*
 - [Letter: Biden silent on the many journalists killed in Gaza](8aed6be7-62c9-4b65-8183-8e4585587b7e.md) · *ft*
 - [Letter: Origins of the east Asia miracle relied heavily on protectionism](f63dc6e5-9ed5-4727-875c-89da4ac24d2f.md) · *gillian-tett*
 - [Met Gala stuns with Spring theme](0441754d-bcbc-40e0-a00a-55fcca78aae6.md) · *ft*
+- [Disney’s streaming success could point to next chief](c5a491c5-9980-4aaf-a2d7-ce015451dc70.md) · *lex*
+- [FTX account holders will get their money back after bankruptcy](c564c74f-de33-450e-bbc4-250849c980ab.md) · *markets*
 - [The painful slump in Hong Kong property](884cc30c-5326-4db5-ba0c-bf9f1572234f.md) · *ft*
+- [Record temperatures expected to continue to drive extreme weather](cf8f2870-6024-4c35-ae55-d0f9b465fdcd.md) · *ft*
 - [Traders bet against sterling in belief BoE will cut rates by summer](6f5abb81-e1a2-4632-9f02-a87ba21081c6.md) · *markets*
 - [Are Labour and the Conservatives adopting ‘Heevesian’ economics?](69064e7b-dd13-4106-8663-ce735159e451.md) · *ft*
 - [What is the SNP legacy as John Swinney takes on the mantle in Scotland?](f5837f8a-bd3f-45c9-9a8d-d8b0ff7d3824.md) · *ft*
 - [Joe Biden warns Israel he will halt US weapon supplies if it invades Rafah](3cde9d07-4c90-4f2c-86f4-f1dc307bd9f5.md) · *ft*
+- [Was the Archegos implosion illegal?](ae02d681-a386-4ca0-adec-ee8e2b753e00.md) · *markets*
 - [Hardliners at odds with ordinary Iranians over fate of Tehran park](774d64db-cb8d-4393-b2a1-a2842329547a.md) · *ft*
 - [How missiles became the modern weapon of choice](20196163-210c-471b-9f6a-9ccd42e5be6d.md) · *technology*
 - [North Macedonia’s nationalists set for electoral comeback](bb0fbf47-5a9b-4aa0-aed1-3945ed3b1e6c.md) · *ft*
@@ -22,9 +27,11 @@
 - [Pandemic-era winners suffer $1.5tn fall in market value](8faaafb4-e170-48ce-8957-9f93c0f41c4a.md) · *markets* (equities, technology)
 - [Angola agrees deal with Chinese state bank to ease debt crunch](7f29687d-d6eb-498c-97ba-774f617f0e0b.md) · *markets*
 - [The next critical mineral source could be volcanic soup](40563ff7-f189-43f5-a85c-e68849db231e.md) · *markets*
+- [Deutsche Bank’s DWS inflated client asset inflows by billions of euros](68eef4b8-961d-4b5c-b248-780acc659f3f.md) · *markets*
 - [M&A will not help with looming copper shortage, warns Barrick chief](8b60f39a-ddc9-42ab-bbab-290e5cdb00e0.md) · *markets*
 - [Bill Hwang on trial](2f448cba-a9ac-4333-94f5-7200e20857f5.md) · *ft*
 - [Taxpayers set to fund HS2 tunnel under London despite Sunak pledge](62a7e167-3e4d-4266-be01-4beb3bb33487.md) · *ft*
+- [An exuberant Much Ado About Nothing at Shakespeare’s Globe — review](c9a005c9-21ce-4431-bc84-56c59e168b47.md) · *ft*
 - [Arthur Laffer: ‘I made a vow that I would never, ever work for a government again’](23ddac23-003f-45b8-a006-a4209423c102.md) · *ft*
 - [10 things to pack for a safari](49365db4-c359-4e62-bc55-f349d040f044.md) · *ft*
 - [Transcript: Was the Archegos implosion illegal?](cfe74ffd-a79b-4986-b335-a1424f1ba5e0.md) · *ft*
@@ -44,9 +51,13 @@
 - [South by Southwest heads to London with week-long tech and arts festival](4c814c39-3051-4b57-8dc6-24db86cfee9e.md) · *ft*
 - [UK retail billionaire Mike Ashley ups private jet and helicopter spending](3acfe9eb-e189-4006-b1b6-4f4130775087.md) · *ft*
 - [Bridge: Success in five-level contract requires determination, awareness and luck](7d76a4d7-a80d-40d8-86fe-4b16f5bdffb9.md) · *ft*
+- [Mexico’s presidential frontrunner defends sweeping legal reforms](ea9e3435-3b87-4a82-9c0f-6611b869cfca.md) · *ft*
 - [Vegan chocolate chip cookies — a Honey & Co recipe](3e546aac-db1a-4914-bb6b-a8f173a78fae.md) · *ft*
+- [Investors lose enthusiasm for signature Trump economic programme](86db6de8-d25b-4b1a-875e-7bff6679566d.md) · *markets*
+- [Hong Kong court bans protest anthem deemed seditious by city officials](d0e0dfe3-c01e-4dae-8d3d-e3e1a93e10f3.md) · *ft*
 - [What’s with ’Spoons boss Tim Martin and breakdancing?](fa3fb54a-35f6-4a05-8781-d1044463f6c9.md) · *alphaville*
 - [How will the European parliamentary elections change the EU?](b68cc1cc-4bb3-4a17-b66d-8460de010a4e.md) · *ft*
+- [Uber’s results hit by legal costs after decade of regulatory battles](83e4bc2b-4a40-4c2d-b211-9ecb485bfb37.md) · *technology*
 - [Uncle Sam wants you . . . to buy green bonds?](246e7a3d-b3fc-4584-a33f-41296be66ef6.md) · *markets*
 - [A journey into Britain’s murky colonial hinterland](375f328c-e0b9-4610-a646-fc87a25bc776.md) · *ft*
 - [FCA surprised by criticism over ‘name and shame’ proposal, says chair](efcad16e-3229-45b5-a469-d3f55257fea9.md) · *markets*
@@ -59,6 +70,8 @@
 - [Chess: Magnus Carlsen in action on two fronts simultaneously](92318a16-15c8-49af-b563-624a7b04b601.md) · *ft*
 - [Closure of Beigel Shop leaves a hole in London’s East End](338c54a9-18fe-4919-a569-3cf8b1bc4d20.md) · *ft*
 - [Aston Villa aims to ‘kick the door down’ to the Premier League Big Six](81eb92db-3e7d-4b45-a1a4-89f78530b87e.md) · *ft*
+- [The path to UK-India friendship is littered with obstacles](e5eb28ff-8df1-493e-af5d-19c5dbe01259.md) · *ft*
+- [Record Brazil floods kill 95 and cause $1bn damage](dec816f8-1f53-4c47-939c-874efb8218c6.md) · *ft*
 - [Alstom starts to repair its financial train wreck](521c1b45-e4b9-4edd-a4a6-954531b29d55.md) · *lex*
 - [CVC takes stake in owner of paint group Farrow & Ball](70454180-ca8b-4b9e-ad84-e63a8d28abde.md) · *markets*
 - [UK to expel Russian defence attaché for spying](f8da328a-2785-4f35-948e-f6375e12bf13.md) · *ft*
@@ -66,20 +79,27 @@
 - [Israel’s Rafah attack cuts aid for Gaza to a trickle](a9321dfc-dc90-490f-a810-b1d274aac257.md) · *ft*
 - [Burning flag advert divides South Africa ahead of pivotal national vote](c754de6f-0452-426e-920b-99999de5e4ec.md) · *ft*
 - [Google DeepMind unveils AI model for living cells](77bf38b7-114d-44c8-956e-1e39e39ecb52.md) · *technology*
+- [The Lex Newsletter: Disrupted times](fed5a14b-00ca-48f3-873b-4213b39ee161.md) · *lex*
 - [Hedge fund boss Paul Marshall loses case over silver salvaged from shipwreck](a49a44ca-8a1c-446c-b957-495398d1f348.md) · *ft*
+- [Volkswagen warns Brussels against raising tariffs on Chinese electric cars](7441f808-8302-4344-a0b9-3f52d86e9d90.md) · *ft*
 - [The Cherry Orchard, Donmar Warehouse review — Chekhov’s drama becomes a play for today](5ed2f4ee-ae2b-4f5d-81ad-b4c2cf9f3445.md) · *ft*
 - [Look sharp in the season’s best pointy shoes](54813f8d-6b54-441f-a29a-ef27eae7ffe5.md) · *ft*
 - [EU agrees to arm Ukraine using profits from Russian state assets](10d3f259-44fe-4361-b322-2a485a0efe45.md) · *ft*
 - [AG Cook: Britpop review — a sprawling album from an innovative musical stylist](4cb5d1c3-59dc-4f29-b20c-246f39680703.md) · *ft*
 - [Traders boost bullish bets on European gas prices](9977fa97-d99e-46b9-a7b9-6c225c56735e.md) · *markets*
+- [BrewDog co-founder steps down as chief executive after 17 years](6c6e1007-4876-4810-aab9-5ae13b24c471.md) · *ft*
+- [How to keep young people safe online](ed1500ce-7ff8-4a4d-a264-9b250cd7f7e2.md) · *ft-view* (technology)
 - [Pandemic-era winners lose their lustre](9d6e92e7-3dc4-4f07-8c44-e353cad79a75.md) · *martin-wolf*
 - [Kingdom of the Planet of the Apes film review — simian civil war with hints of contemporary politics](863bde2f-04c8-4f15-8fc7-3608889ceba6.md) · *ft*
 - [Ukraine turns to prisons to replenish frontline forces](b5e43498-1cd2-422a-9db6-ca726c689bac.md) · *ft*
 - [Riksbank rate cut foreshadows June ECB meeting](84509c40-c90d-4cae-a0fe-ee9769ef7027.md) · *markets*
 - [Labour draft angers unions with vow to consult business on workers’ rights](dd620715-78bc-4c82-a562-cb2967ba3069.md) · *ft*
+- [200,000 people in Wales live near land contaminated with heavy metals](7afd4893-b0a3-46e1-af3b-f353c3ea7889.md) · *ft*
+- [The great pandemic vaccine bubble, charted](b0074dfc-42ef-40b1-adcc-f5c59e350fd5.md) · *alphaville*
 - [Arm shares drop as revenue forecast falls short despite AI boom](7e4541d1-6736-40cc-a5e9-fb2550894e22.md) · *markets* (equities, technology)
 - [FirstFT: US will stop sending weapons to Israel if it invades Rafah, warns Biden](deafb37c-96a5-4a47-b914-a91da95d2872.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](0c25d00d-e4b7-4386-bec3-18c90a85c60d.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](12016031-6cc2-4bdf-b1db-a3518ee18070.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](1937f3d0-62bc-49dc-b3c0-7e1defa09ed5.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](243403bc-4505-4738-b089-14b441016526.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](24838a36-6d89-4641-bf00-a36c02523010.md) · *ft*
@@ -95,8 +115,10 @@
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](721d2531-fa6e-44a2-b9e8-a92e9b51cee1.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](779ac4b1-2308-4a24-b7a6-bcab0cd8efeb.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](7967ea04-af9e-47e9-922a-30b6775dc74e.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](7e0959f5-b452-4c71-ada4-b4df4a309a36.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](84b7ceb6-b629-4370-8de6-761290b2838a.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](9e197e34-b68e-43c6-9133-b0b99023f232.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](a6f5366d-36c3-4911-bc35-e30047a7605e.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](a8587cce-25ed-4c3a-ab6e-22fccf137944.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](ac0cb2ce-76a7-4fcb-8faa-9c86d89a49d2.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](b05191a9-af85-44dd-9688-91e02b681300.md) · *ft*
@@ -111,6 +133,8 @@
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](e77ec846-526c-4f0c-a932-19840f84d14a.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](ee23d0fd-6ee2-4fc1-9289-4fcbb2885c60.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](f22a1399-2dda-4d6e-bf04-4dd7f8207892.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](f3c71040-aa09-4f69-8686-0a0fe5645623.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](f6f389a5-c5a5-4b3a-b5a4-6a7de4989831.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](f8804cd6-b6a6-463d-a544-e142d94eb3ac.md) · *ft*
 - [FT Crossword: Number 17,730](591c11d2-5be9-4878-9119-29a2fcb6b8e1.md) · *ft*
 - [Ministers have failed to implement laws on water quality in England, says watchdog](24ab43b9-b62b-46ea-903b-305d43e6cd15.md) · *ft*

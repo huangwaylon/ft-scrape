@@ -1,6 +1,6 @@
 # 2024-05-05
 
-36 articles · [May 2024](../README.md)
+42 articles · [May 2024](../README.md)
 
 - [Can the UK retain its allure for Hollywood film and TV production?](486818ef-62ed-4138-9fb5-dd3335983fd8.md) · *ft*
 - [The City’s analyst rankings raise more questions than they answer](b41906f1-49ae-44af-918f-a9bd9ee65ae2.md) · *lex*
@@ -12,14 +12,19 @@
 - [A star producer takes on the K-pop patriarchy](304ff2ce-c285-4c23-b129-0d073730f0cb.md) · *ft*
 - [Five villas tailor-made for hosting parties](559adaeb-6dac-497a-8003-626a1c640ef2.md) · *ft*
 - [Michael Platt’s BlueCrest prepares to expand trading teams](2b48409f-e6b8-4244-8e70-64d55cc7e9b6.md) · *markets*
+- [Online retailer Mytheresa says it will benefit from luxury ecommerce implosion](a6a06e2e-6531-4ad2-88ab-c06e80f9da48.md) · *ft*
 - [Chad’s president looks to shore up regime as he seeks new alliances](b362024b-6fea-45a8-aa5a-4b26d9deae48.md) · *ft*
 - [Anselm Kiefer, Palazzo Strozzi review — rebellious angels and radiation-paintings mark a return to form](d19ad978-286a-445a-bd8c-9faa1b96dbd4.md) · *ft*
+- [EU lobbies China to keep agriculture out of trade disputes](00aef31f-b99c-4536-96cd-bef93e60a0cb.md) · *ft*
 - [Russia plotting sabotage across Europe, intelligence agencies warn](c88509f9-c9bd-46f4-8a5c-9b2bdd3c3dd3.md) · *technology*
 - [Labour vows to champion science and heal rifts](76849034-092a-45cc-831c-f5f5d355b9bd.md) · *ft*
+- [Musk shows us that moral binaries are of little use](cbdb8a9f-97f4-4674-a10d-9ca60f0b2550.md) · *ft*
 - [How Goldman Sachs grew up: 25 years since Wall Street’s elite firm went public](b3b060dd-2680-4a11-b086-e429dcbab6d4.md) · *markets*
 - [Kristi Noem and the truth about self-destruction](3a1b891e-8f70-4ce9-b80a-3df5f96e7016.md) · *ft*
 - [Bonhomie and hardball: Xi Jinping visits Europe to avert trade war](06bb3979-be32-42ce-860b-6c96b434d4b9.md) · *ft*
 - [Mubadala Capital plans $13.5bn biofuels investment in Brazil](bef4fc45-3837-45fb-8704-a18483386dbf.md) · *ft*
+- [Homewares inspired by locations around the world](2c8ffde3-3275-4eee-a53c-3b29db22f8a3.md) · *ft*
+- [Buffett lays out expansive role for successor Greg Abel at poignant Berkshire AGM](2d55b909-c543-400b-80b4-abbdac0432c1.md) · *ft*
 - [Transcript: Swamp Notes — The uproar at American universities](58c1eacb-db52-4e4c-8156-f580fcc1b522.md) · *ft*
 - [Israel votes to shut down Al Jazeera in the country](140294f0-e482-4f5c-a0c1-a6bbe71e5d0a.md) · *ft*
 - [Listless inflows dim hopes of revival for long-suffering active funds](c06c01b8-408e-4897-8556-53a8365ff055.md) · *markets*
@@ -27,6 +32,7 @@
 - [How divided is the Bank of England’s policy committee?](8154e997-07a5-434a-bdcb-3573e9230612.md) · *markets*
 - [Rishi Sunak told to show some vision as local polls leave Tories in a hole](33b3f678-a643-4575-ae58-000a99202ea6.md) · *ft*
 - [Authoritarians fear transparency — liberal democracies should embrace it](82653aa8-ba26-4baf-a1a9-d4de31731f7f.md) · *ft*
+- [IAG head: UK mandate is not enough on sustainable aviation fuel](883aa061-c2d5-4fe7-b0d8-3445b97ffcd4.md) · *ft*
 - [What do local poll results tell us about the state of UK politics?](e732264d-e28b-4adc-afa9-5bbffeb38468.md) · *ft*
 - [Routed Conservatives should end Britain’s damaging drift](c0a7bbd4-f66d-4f19-bf7c-ba2ca458fe4d.md) · *ft-view*
 - [James Cameron and Ari Emanuel back Skydance bid for Paramount](d7b52e13-4a77-4c3f-b52f-87eb28f42868.md) · *ft*

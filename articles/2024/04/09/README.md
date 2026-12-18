@@ -1,6 +1,6 @@
 # 2024-04-09
 
-151 articles · [April 2024](../README.md)
+155 articles · [April 2024](../README.md)
 
 - [Letter: Don’t undersell the savings heat pumps can generate](b0a9f500-3c74-4145-a282-9b2714c6848c.md) · *ft*
 - [Solar eclipse seen over Mexico, America and Canada](e5287fe0-4d94-4d01-8031-47d896b196e6.md) · *ft*
@@ -141,13 +141,17 @@
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](9b5799ee-8848-4ca5-b7f9-0dad5bfc0ce5.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](9c9f633a-b4b3-4547-8186-afbf2bdcb65f.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](a5559ca7-42be-4d10-bc5a-c8e6de3565ad.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](a78375fc-17ec-49ea-b6cd-9b960495cb6f.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](a9dd900d-d583-4b4f-9758-cb6809d4a885.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](ab907b05-d844-4128-90d5-97d7c2b03647.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](b07e7cdf-8a30-4264-8d48-312f690c50da.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](bb22681a-96cb-4efc-9f1d-70633cff0906.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](c1e26560-d701-4a9e-9146-631683055341.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](ccf12ee1-b61b-4efd-991b-f10a46aff235.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](d5be940e-645f-4171-9d3a-db75aedeb951.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](d997149f-582b-4733-b134-94ab3dae352e.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](dc6f5202-2840-4248-82c0-f4479920ef0d.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](dd2606fc-e1a2-4a74-8930-e167aec06d90.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](e0d24e58-63f3-4aef-b6eb-92d908474786.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](e8df0ddb-e41a-4e08-896e-73fb498770c2.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](f8108e0c-ce69-4b28-9932-77a8f1018c6a.md) · *ft*

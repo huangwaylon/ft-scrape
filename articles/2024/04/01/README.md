@@ -1,6 +1,6 @@
 # 2024-04-01
 
-116 articles · [April 2024](../README.md)
+131 articles · [April 2024](../README.md)
 
 - [Letter: Cricket, like elections, is a time-consuming spectacle](b2a258e9-6ebd-454b-a25e-6d0d623c6495.md) · *ft*
 - [Letter: A large, contented middle class is what China needs](517b1484-435e-4157-a78e-c178f8f7ca69.md) · *martin-wolf*
@@ -11,6 +11,7 @@
 - [Lessons from a quarter century of the national minimum wage](8cb68400-994f-497b-ad76-a33b05ce83c7.md) · *ft*
 - [Historian Avi Shlaim: ‘I remain hopeful Israel will start to act rationally’](fcf7575d-3f4f-4299-b24b-51d058ccca18.md) · *ft*
 - [Letter: Europe tech is well placed to take on Silicon Valley](6bf83564-d4bb-4a7d-898a-043a31f0fc03.md) · *ft*
+- [Letter: Pubs — a lost opportunity for care in the community](3a9c421b-bbfd-4a38-b58d-5b0118dfac77.md) · *ft*
 - [Letter: Empowering workers will help the bottom line](c5d06e27-1c2f-473b-b31e-fbda04b9066b.md) · *ft*
 - [Paddy Power owner Flutter hopes US listing will draw in retail investors](5b4e0f79-591a-4b18-b157-c9e4dfdd1a24.md) · *equities*
 - [Investors are still underestimating the long-term impact of AI](a171bd7c-7f70-4145-acd5-beeb0b8da732.md) · *markets* (equities, technology)
@@ -19,18 +20,23 @@
 - [Labour plans to axe hereditary peers in UK House of Lords](d7f3be9d-5f15-46b5-970a-9f42011dc1d8.md) · *ft*
 - [A decade after Pfizer, AstraZeneca needs to find its growth again](dace7169-67d0-4d11-b2fa-e3b013bc82c1.md) · *lex*
 - [Angela Rayner hits back at Peter Mandelson over Labour’s worker rights pledges](47de4513-bd5d-474f-a10f-18cab13f94ab.md) · *ft*
+- [Artist Outi Pieski: ‘The world speaks to me through the details’](1ba4dee8-6db6-4be0-9c2a-151837803043.md) · *ft*
 - [BT’s Openreach pushes Labour for easier access to flats in fibre rollout](535ffbbb-7e10-4d63-9e1b-15edd4ae54af.md) · *ft*
 - [Wobbly jobs data leaves central bankers on shaky ground](e4d19c1e-2c37-4291-857a-10af92a2e8b5.md) · *ft*
 - [US regulators push insurers to cut exposure to Everton bidder 777 Partners](a225cb7d-ccdd-495d-b7f1-a8124129b8bf.md) · *markets*
+- [In search of Graff’s Green Lady](6b38564d-5919-43bc-9977-ab124560e5c9.md) · *ft*
 - [Bidding wars are back in fashion in the City but without the usual suitors](5fbb7b69-62bc-4eaf-b978-6db8a219ec34.md) · *markets*
 - [Violence in Argentina’s drug capital tests Javier Milei’s small-state vision](0a9aa9d5-5ac7-43cd-90d8-54c13b7071c2.md) · *ft*
+- [Sequoia’s former Indian arm reaps benefits of investors moving money from China](4d5303be-bc65-4598-8256-b2a906d2b684.md) · *ft*
 - [Transcript: EU takes on fake news ahead of elections](28ba5185-70f2-4d2a-b3a2-b2e2e89b8aff.md) · *ft*
 - [Russian disinformation on Ukraine has grown in scale and skill, warns Berlin](12c58303-ca41-4b16-bfd3-4612f3f3ae4c.md) · *technology*
 - [How Gulf states are putting their money into mining](59298650-540a-43cd-86f8-a6c6db0aa906.md) · *markets*
 - [Hit podcast Serial returns with stories from Guantánamo Bay — review](7e3d15d3-6843-4497-9df0-11ac598d461a.md) · *ft*
 - [China’s hypocrisy on trade](7aa2928c-6bf7-47be-85f1-34c1b8e94ae8.md) · *ft*
 - [What Kim Kardashian teaches us about conflicts of interest in finance](0b2dec0f-992a-49ff-b8de-9f217b64d9c7.md) · *markets*
+- [French unions threaten strikes during Olympics](4b8a37d1-342a-4746-bd67-c7300e915954.md) · *ft*
 - [How Labour wants to change the British economy](8873315a-7df1-41ba-bf59-687f52fe61c9.md) · *martin-wolf*
+- [Come to the cabaret . . . on an evening train from London (and back)](6ad3f071-5eb8-4146-b5d4-b517ed2ca319.md) · *ft*
 - [Design series: the hidden meaning in our benches and lampposts](dc52807a-792b-4802-bcca-6c154610b689.md) · *ft*
 - [EU takes on fake news ahead of elections](ce2c86e2-cc25-4e46-bc8b-aa661bcd8ffd.md) · *ft*
 - [Transcript — Design series: the hidden meaning in our benches and lampposts](8560f8b2-a55c-4b39-a9ea-71fe946f0515.md) · *ft*
@@ -38,14 +44,18 @@
 - [FTAV’s further reading](a554ab98-d9aa-4b7c-b0ea-2ac13bd9ffb4.md) · *alphaville*
 - [Soaring coffee prices will squeeze Asia’s café culture](c719e755-76f6-41ea-af8b-81256591e26e.md) · *markets* (lex)
 - [AI revolution will be boon for natural gas, say fossil fuel bosses](1f93b9b2-b264-44e2-87cc-83c04d8f1e2b.md) · *markets* (technology)
+- [Banks face $2tn of maturing US property debt over next 3 years](18526885-7b0d-4e58-b8b6-66dabd03b00e.md) · *ft*
 - [The race to develop the next generation of weight-loss drugs](864631da-24d2-4d18-96b2-d2cb450edd5b.md) · *ft*
 - [10 things to see, eat and buy in April](8e0f7d6d-9c04-4246-a585-18baad64ba76.md) · *ft*
+- [Israel withdraws from al-Shifa hospital in Gaza](032e96d0-5c39-4b66-ac27-4e6ca46467ed.md) · *ft*
 - [The Jamaican exception](35c023fa-3853-409b-a93a-0dd25b633b9d.md) · *alphaville*
 - [The painful rise in home insurance costs](d3e98a3c-2ecd-4039-8e47-56a6ad0cb7f3.md) · *ft-view*
 - [Syphilis: an age-old disease stalking modern America](857e70b8-7bfd-462b-8628-0663de7705ca.md) · *ft*
 - [EY’s lofty net zero pledge gets a rethink](558c81d3-c305-4bd2-86bd-c46454ea13b7.md) · *markets*
+- [Putin is waiting for Washington to go silent](03562c36-a394-47ab-9581-f2f06fc190a7.md) · *ft*
 - [HMRC undermining innovation by failing to award R&D tax credits, say start-ups](5e31b0b8-8ee6-4f73-af20-d9c132b9ed65.md) · *technology*
 - [Greece’s banks cap a remarkable comeback](52b79051-63f0-4568-b7a9-6de759a0483f.md) · *markets* (equities, lex)
+- [News updates from April 1: Israel accused of air strike on Iranian embassy; US manufacturing sector expands for first time since 2022](055fb7e5-8fc2-4d69-b2bd-3ef8ef78db33.md) · *ft*
 - [News updates from April 1: Israel accused of air strike on Iranian embassy; US manufacturing sector expands for first time since 2022](14e658be-9ae1-4db9-9402-8bcdb20eddf7.md) · *ft*
 - [News updates from April 1: Israel accused of air strike on Iranian embassy; US manufacturing sector expands for first time since 2022](2be7f57d-eb39-4493-bfa1-4cc962a769ef.md) · *ft*
 - [News updates from April 1: Israel accused of air strike on Iranian embassy; US manufacturing sector expands for first time since 2022](506178f8-1aa7-4b2b-8d2d-311bcb0f49d9.md) · *ft*
@@ -65,15 +75,20 @@
 - [Israel passes bill to shut local Al Jazeera office](61672660-0e8c-4847-962e-65b84dc3e533.md) · *ft*
 - [It’s good for rival superpowers to talk](cfcf5a5b-6d57-477a-86bc-4d7e0e09c166.md) · *technology*
 - [Liberty Media plans US growth for MotoGP after €4.2bn deal](5dfa2718-21c7-4b4f-9deb-dcd3004f3319.md) · *ft*
+- [Donald Trump’s $10bn media group sinks 21% after disclosing widening losses](3518b416-bdb0-49c3-9231-37d84d837933.md) · *technology*
 - [Treasury yields climb after stubborn US inflation data](7c7b551f-fc0e-464e-82c9-da7251efc0af.md) · *markets* (equities)
 - [The mis-steps behind Erdoğan’s electoral defeat](ae5ceec4-94b6-49bf-a6b0-897008a33873.md) · *ft*
+- [Iran accuses Israel of killing general in Damascus consulate strike](7e01b233-dd38-4495-b038-6160e6a32e14.md) · *ft*
+- [Election reverses show Erdoğan is more vulnerable than he thinks](468b0c13-b89c-4ea9-93ca-7b2ec78939b8.md) · *ft*
 - [Global glut turns solar panels into garden fencing option](2ea6bf6d-04e9-453b-a35f-cd6431cfc7bf.md) · *ft*
 - [Tiger Global closes $2.2bn fund well below its original target](4e2cb89e-c562-4dea-8ef9-c5266d1e992d.md) · *markets* (technology)
 - [MPs challenge government claims China cyber attack was unsuccessful](fb69ab74-f473-474e-aa5c-0bf68c496860.md) · *technology*
 - [FirstFT: Donald Trump posts $175mn bond](28bc80f7-df7d-40a4-a5cb-c3f8abce4b48.md) · *ft*
 - [FT Crossword: Number 17,697](28d3c360-4841-463a-9e95-c8646bb8a911.md) · *ft*
+- [The big worry for carmakers: what if the EV slowdown is not a blip?](49886479-7312-43f5-a190-94d7586738f7.md) · *ft*
 - [US and UK sign landmark agreement on testing safety of AI](4bafe002-4e38-4d2b-94e0-5a0d319252c5.md) · *technology*
 - [Britain’s seasonal worker scheme leaves many migrants in debt, research finds](a2317711-29a7-463c-be18-bdce1e453a29.md) · *ft*
+- [UK shop price inflation drops below 2% for first time in 2 years](a70158d4-083c-4089-abf3-39b50c0eb423.md) · *ft*
 - [Florida voters to decide whether to protect abortion rights](7e7ff5f4-197d-4f6e-8577-9030eb8bd9c2.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](039c27b3-631b-4232-9668-6acc93f83f31.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](0593cae1-de2f-437c-8271-e1cc1e4776d3.md) · *ft*

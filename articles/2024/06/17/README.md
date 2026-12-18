@@ -1,12 +1,42 @@
 # 2024-06-17
 
-8 articles · [June 2024](../README.md)
+38 articles · [June 2024](../README.md)
 
+- [Letter: Why central banks like to see FX reserves grow](2e78674c-7603-4d48-9f9a-dc60dd998322.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](08307c12-28ee-4a57-9c29-14351815556a.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](1b20bcf9-f4a2-4c63-be4a-0a9ecdd3bacb.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](234bb5c7-0c68-484b-8bca-a8c6531ab37b.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](3b71ad2d-bc20-49b5-b655-bc1ed27ad75c.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](5916c8c1-48f0-4d78-a296-a883b14e2134.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](5db0e130-4e6b-4fcc-a42d-2e0af4af49cb.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](6bd4a071-1c9c-4e15-9faa-36522165f67c.md) · *ft*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](a0d993ea-48fb-4839-8e51-281f0602bb62.md) · *equities*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](ba53e3a1-4aa2-4613-910a-828f7868f96e.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](f6e7c19d-8b1b-4064-b37d-121651f86bf3.md) · *ft*
+- [Transcript: Defence sector goes on a hiring spree](f5f23c73-2870-477a-b598-33302cb8164e.md) · *ft*
 - [We need to rethink old age, with Martin Wolf](3aa829f0-2cc7-4344-b36b-41f0f7d5a25c.md) · *martin-wolf*
 - [FTAV’s further reading](e5f97e82-b1df-4f9e-be9a-4ef09a267c36.md) · *alphaville*
+- [UBS offers to repay 90% to clients hit by Greensill implosion](6d550cbf-37dd-476b-88e2-7ced4c8fb204.md) · *ft*
+- [UK election updates from June 17: Reform UK launches manifesto](46f8bf41-e0c3-4c47-85d5-716e1b838cd5.md) · *ft*
+- [UK election updates from June 17: Reform UK launches manifesto](78109d06-a283-4a6b-90e7-aec5a83c767a.md) · *ft*
+- [Labour’s tax-and-spend commitments will hamper ‘change’ plans](e1f94c52-044d-4cfb-8ee1-1e9c4482920e.md) · *ft*
 - [And the FTAV chart quiz winner is…](f72de7b8-d685-4a84-9b5a-51d7b53f3ffa.md) · *alphaville*
+- [Sudan is tumbling into the Somalia trap](89691d68-64a9-498c-abed-c9e8b4dca8a4.md) · *ft*
 - [The Labour party’s uncertain certainty dividend](ab43341f-be34-44aa-9b31-05f78548717d.md) · *alphaville*
+- [Best summer books of 2024: Thrillers](51f2b096-6aa7-4645-9352-0f8004e87614.md) · *ft*
+- [Employees embrace WFH (work from hairdressers)](2efe08e1-7b2c-4de4-9e05-15244aba6e8b.md) · *ft*
+- [From France to America, the far right is on the march](f83146fd-2dcf-44a0-a85c-a993757832ea.md) · *ft*
+- [Ex-Glencore employees set to face charges over Africa corruption](aa12893c-07c0-40dc-a92f-e691adee30ef.md) · *ft*
+- [ECB chief economist plays down need to intervene in French bond market](dba1a2bd-7fd5-4c0c-ab2a-56bcd2ac3f43.md) · *markets*
 - [Dollar Tree needs to end its unhappy union with Family Dollar](b73f4370-eb3c-456f-83e9-d0ce216af1b8.md) · *lex*
 - [Milan stock exchange workers set to strike over Euronext’s ‘divestments’](427b9864-a0d7-4eff-bd59-4ecb49fc1653.md) · *equities*
 - [The fantasy economics of France’s far right and left](90f12e3a-afff-4d85-87ba-f93d2539e2b8.md) · *ft-view*
+- [Trafigura pays $55mn US fine in case alleging market abuse](d30f7715-0c8a-42fa-a492-4c64800c55bc.md) · *markets*
+- [Longtime New Jersey political boss indicted on racketeering charges](2c18e63e-d5e0-4043-a867-059b7005987c.md) · *ft*
+- [French businesses court Marine Le Pen after taking fright at left’s policies](e28f9753-1770-4c8c-91d8-e7bb7ed44feb.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](83959f66-35c1-4d2e-9eaa-3b0927956da6.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](f43b37af-bc56-4946-8808-cb1b7ca2c141.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](f842ba43-3112-4368-ad23-6499fb7621e2.md) · *ft*
+- [FT Crossword: Number 17,765](2dfbaf30-baf1-408b-a507-a07357790696.md) · *ft*
+- [Designer destination: The Tokyo Edition, Ginza](7f5ea8c6-9a28-4686-be9f-2a3c35749e62.md) · *ft*
+- [And . . . relax: laid-back luxury at Tokyo’s Trunk(Hotel) Yoyogi Park](5aef913d-e2de-4b1d-b625-edca0f1a2390.md) · *ft*

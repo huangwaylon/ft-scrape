@@ -1,6 +1,6 @@
 # 2024-04-25
 
-147 articles · [April 2024](../README.md)
+162 articles · [April 2024](../README.md)
 
 - [Letter: Don’t blame water woes on my great great-grandfather](65850406-d3b9-434a-b8e5-8764a9eb86fc.md) · *ft*
 - [Letter: How proxy advisers really sell listed companies short](4d08d744-c474-4a34-acb4-cf4e368c9102.md) · *ft*
@@ -49,8 +49,10 @@
 - [Handbags and China demand boost sales at Hermès](75033288-8e69-42e1-b4cf-5457a9c129a9.md) · *ft*
 - [Barclays chief calls for return of UK equity risk culture](7e573a2d-8c2a-4e25-bd16-0c13554b0050.md) · *ft*
 - [Metro mayors ditching ideology](b4e051b2-f4df-408d-bbb9-73ee607e7163.md) · *ft*
+- [How TikTok’s Chinese owner tightened its grip on the app](0e040c03-e979-4acd-a6aa-6298301dcc42.md) · *technology*
 - [Micron secures $13bn in US support to expand chipmaking capacity](084c5cce-3734-4c28-8cab-ee1ecaa7e402.md) · *technology*
 - [England has highest rates of child alcohol consumption, international study finds](8a7ab442-8d13-403d-84ee-c3955b9ab646.md) · *ft*
+- [Sainsbury’s says customers ready to splurge as it targets higher profits](254692ea-444b-4ccf-b17f-46f2141a3f3f.md) · *ft*
 - [Meet the weavers, knitters and designers recharging Ireland’s luxe economy](4ab28f65-347e-411f-ac74-68f1eacd212b.md) · *ft*
 - [China warns Antony Blinken US must choose between ‘co-operation or confrontation’](ef9d2f6f-3ef6-4249-af0c-649583e0ee43.md) · *ft*
 - [Sex and dogs and heads will roll](96700621-1028-4782-9a57-ba833fd647f8.md) · *ft*
@@ -59,6 +61,7 @@
 - [Copycats take bite out of AbbVie’s best-selling Humira drug](c59da03b-f34c-4863-850e-3cb6b910d8a5.md) · *ft*
 - [The Legend of Ned Ludd, Liverpool Everyman review — arresting drama of man, machine and revolution](cface7a3-f369-4929-803a-8ba83c6e5460.md) · *ft*
 - [Dodgy data: what not to trust](a0e26d4a-b3d4-47e8-95ee-25d57dd20b49.md) · *ft*
+- [The screws are turning on Russia’s state assets](0cca7014-dae7-4772-a981-9cd3123a8f97.md) · *ft*
 - [Humza Yousaf faces knife-edge confidence vote after collapse of Scottish coalition](483d83e4-ba91-4e33-af21-78b4e588186a.md) · *ft*
 - [New Biden climate rules target coal power plants](7d55690b-bb37-4fbe-8a9d-2037d896b2cf.md) · *ft*
 - [BHP-Anglo American: a quick Q&A](2bfe0d47-a88e-4e97-9a4a-46be40018b82.md) · *alphaville* (markets)
@@ -77,10 +80,13 @@
 - [A reformed stock market would unleash Britain’s growth](2b73d5e1-1ec2-42fd-9266-14d6d16191d2.md) · *markets* (equities, technology)
 - [COP29 host Azerbaijan defends role of oil and gas in climate change talks](225247f7-8949-436b-b17a-23d26f62688b.md) · *ft*
 - [BHP will have to dig deeper for Anglo American’s copper](a2aa1b76-a17f-4953-8e27-48dc05bf5cee.md) · *lex*
+- [Will the Supreme Court rule that Donald Trump is above the law?](141ede9e-5f43-44a8-8b72-24b854ce1568.md) · *martin-wolf*
+- [Europe faces ‘mortal’ threat, says Emmanuel Macron](01a0657c-ed25-4d7b-add6-568dcc6907f9.md) · *ft*
 - [Harvey Weinstein’s rape conviction in New York overturned on appeal](7d78a535-1687-4b75-b511-4c57b6c405bb.md) · *ft*
 - [Unilever says new laxer environmental targets aim for ‘realism’](f5a6b26a-c66c-465d-8751-36b8894d1020.md) · *ft*
 - [A fresh FTSE high is not yet reason for UK enthusiasm](acfc1222-d8f7-499a-9303-c38ba964c0ef.md) · *equities*
 - [Apple accused by Congo over conflict minerals in iPhones](9d0dea0a-d613-438c-9921-a47dedc015cf.md) · *technology*
+- [That They May Face the Rising Sun film review — moving adaptation of John McGahern’s final novel](2359fb13-e108-4d07-9567-4195bb124a7b.md) · *ft*
 - [There’s Still Tomorrow film review — clever and entertaining movie about an abusive marriage](74da3dfa-875f-4133-8c69-3e4fc4aa3843.md) · *ft*
 - [In the Land of Saints and Sinners film review — Liam Neeson stars as a hitman seeking to escape violence](6d6e7bc4-c8fc-4c85-8f6c-024f1092d22e.md) · *ft*
 - [PwC picks consultant Marco Amitrano as next UK senior partner](0c86798f-4eae-4819-8970-40f7d82dc81d.md) · *ft*
@@ -96,6 +102,7 @@
 - [FirstFT quiz: the week in news](6d543d07-a30a-4770-b6fe-2e70d94a6287.md) · *ft*
 - [10 lipsticks for loud mouths](ac0fb88b-6ec1-4438-9d82-2fff036882de.md) · *ft*
 - [Homebuyers find a quieter Côte d’Azur in its hill towns](b0de0fd0-c661-47cb-9206-dd3d4b1d7c6a.md) · *ft*
+- [Youth mobility deal risks waking sleeping Brexit dogs](358f3e77-0eb4-4cbc-8a91-d4a83e8d7357.md) · *ft*
 - [Unions vow to fight on as Tata Steel confirms plans to close blast furnaces](0a01801b-7964-4a43-a3ec-e2c447a3733d.md) · *markets*
 - [James Cleverly likens Tory plots against Rishi Sunak to leaving plane without parachute](d77f8838-c910-469b-89cd-1d959147ef26.md) · *ft*
 - [The Chips Act has been surprisingly successful so far](26756186-99e5-448f-a451-f5e307b13723.md) · *technology*
@@ -109,6 +116,7 @@
 - [A justifiable ban on US non-compete clauses](111e8665-5a4d-4eb9-b762-7094ce3f8d79.md) · *ft-view*
 - [US Supreme Court debates limits of presidential immunity in Donald Trump appeal](7fd7e12a-5c7f-4caa-92c6-3e8a2b5e4b9d.md) · *ft*
 - [Humza Yousaf’s leadership of the Scottish government is on the line](6f8593fd-d02c-4799-9a10-cded4b1b1a0b.md) · *ft*
+- [ECB will need more rate cuts if Fed holds back, says policymaker](0112fe8d-856f-43aa-9bbb-c2106b00b5d6.md) · *ft*
 - [The diamond market disrupted](1447421c-2f5b-4343-893a-97c656be1782.md) · *markets*
 - [Microsoft’s cloud sales receive a boost from AI](ec683341-5765-454d-97f7-76a2502ad66e.md) · *technology*
 - [Alphabet surges past $2tn valuation as search giant announces first dividend](23b4b384-5971-4f91-a9c9-8a779d10b6bc.md) · *technology*
@@ -123,13 +131,20 @@
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](435785c0-b824-482a-bfad-9ecd900b9121.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](492a9114-53eb-418c-a2fd-649c4c74a8e9.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](4a6b02ab-1518-4918-b442-fc26e935cbde.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](5222df6a-7b1c-4dc2-966d-65d24519e980.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](5271706e-a5ae-4cc6-bd4b-a7e2578323fb.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](52b1df14-4245-4daa-8f19-bd6774f742aa.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](59afdd98-7eb5-4f19-8332-0a9829052fb7.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](6e31dd7d-e726-48b9-88c3-b0d8c23c1be1.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](70112045-94fa-4f90-a018-2a7fef4f5e29.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](712b2c1e-e9b2-430e-bcf6-ddc3c2874d4c.md) · *equities*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](735dfa21-3523-4fed-a782-b23b1013c9b5.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](73b8caf4-1cd2-4685-a113-2ed75715e199.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](7e52c9ea-5c07-4a1a-8d1a-bdadd5faafc2.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](7f0937d4-9d19-4b5e-9cfe-7e91fb863a25.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](7f48f952-ed9d-44c1-9019-be1d7ecdcd36.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](7f847d97-b149-4bc5-adf5-9b4f908523d9.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](82d458f5-d02e-4de5-bbbb-de83452bcd6f.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](832db717-565a-43c4-8315-c386a3d939bf.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](881d2977-11bd-4e24-a587-d0808b875d41.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](8a1d9cf3-218d-492f-b2c2-49f69579a8d4.md) · *ft*
