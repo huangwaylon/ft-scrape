@@ -1,7 +1,8 @@
 # 2024-03-05
 
-65 articles · [March 2024](../README.md)
+114 articles · [March 2024](../README.md)
 
+- [Letter: Time to make clear what a Trump win really portends](9900a5d0-2d03-4925-81fb-e34a9b53b077.md) · *ft*
 - [FT Crossword: Number 17,672](f76252d4-7071-4b85-8cd4-b193f887d3d9.md) · *ft*
 - [Foreign investors are right to see China as a trade more than a long-term bet](9b8fb79d-ecd9-4be4-97e6-86c3f4252640.md) · *equities*
 - [BYD’s $230,000 electric sports car signals plan to take on VW and Toyota](e532eb22-5ddc-4cc1-984b-21f3e80e33a5.md) · *ft*
@@ -16,54 +17,102 @@
 - [‘Secret’ decision to stop issuing visas to Afghans fleeing Taliban potentially unlawful](f43a2a98-69f4-401b-bb7b-f73c9122d7f5.md) · *ft*
 - [For Apple, a €1.8bn EU fine is just the start](6f26d3ad-a64a-477b-8e37-5321386e8b81.md) · *lex*
 - [EU states wary of funding Brussels defence ‘power grab’](1d6d7c23-b2e3-4dd6-818a-138bd21726af.md) · *ft*
+- [America’s economic security doctrine has taken on a darker hue](f9e0f492-9141-4c17-8551-ad5c45ae1f09.md) · *ft*
 - [Imperial College London academics worked with Chinese military-linked institutions](73e5ef6f-0e67-449f-a520-1f2df20276be.md) · *ft*
 - [Archival and custom-made looks set to dominate the Oscars](22d5b6e4-e939-4f56-ad36-7ad95fd52849.md) · *ft*
 - [Will Big Tech agree to play by Europe’s rules?](236ecc8c-7b2c-40d0-8af1-a7497f39c0a1.md) · *technology*
 - [Why hedge fund Elliott wants to sell you washing machines](e7299c69-672b-40c1-bb94-354f156c5ebf.md) · *ft*
 - [Grindr seeks growth reset by moving beyond its hookup app roots](11a9683c-40a4-4781-bf19-8d3cc2480dd0.md) · *technology*
+- [Can my husband get away with not paying maintenance?](b68f8641-36e4-43d4-9949-ca39ec266088.md) · *ft*
 - [Is private equity actually worth it?](55837df7-876f-42cd-a920-02ff74970098.md) · *alphaville*
 - [Investment Masterclass: The case for investing in AI](65f38485-dfd6-4344-8492-459fa225f4a4.md) · *ft*
 - [The politics behind the UK Budget](0dbe272d-8d43-4bf5-b1eb-8600078d9ebf.md) · *ft*
+- [Transcript: The politics behind the UK Budget](b6a40912-1a5a-4761-9fa0-1a82633367fd.md) · *ft*
 - [Why Ukrainians think EU plans for Russian assets don’t go far enough](2a78ca66-98e4-44e2-9715-843c1cddf90a.md) · *equities*
+- [A frozen spring for the US housing market](b0609880-2f07-4fc6-bacd-5ecfb922d30f.md) · *unhedged* (markets)
 - [Indonesia’s Prabowo Subianto vows to boost economic growth to 8% within five years](4e09f403-0e17-47e6-96ec-00fe0cb6a5c1.md) · *ft*
 - [Singapore defends exclusive deal for Taylor Swift concerts in south-east Asia](50f3ae72-6713-4e43-9370-8f4d9acb3f58.md) · *ft*
 - [The UK’s optimal debt issuance strategy](4e43a8b4-8536-43a9-935e-778fadf0d203.md) · *alphaville* (markets)
 - [Jeremy Hunt’s near-impossible claims and the OBR](5c090502-66fc-483d-94cb-f759ba615732.md) · *ft*
+- [Greggs forecasts sales to double by 2026](9090049f-0368-41b3-943b-25c8e833d54e.md) · *ft*
+- [Monzo secures $5bn valuation as it prepares return to US](40ffcc42-75e2-46d5-ad98-01e097b56adf.md) · *markets* (technology)
+- [EU set to ban forced-labour products with China in its sights](9af27168-0a88-4619-921b-6de7407b3143.md) · *ft*
 - [London rent rises are cooling, says Foxtons](a5cba10a-33b9-4341-963c-ec6ae27e8466.md) · *ft*
 - [UK telecoms specialist Spirent agrees to £1bn takeover offer from US rival](ebb01585-9af9-4c85-aaeb-056284086c53.md) · *ft*
+- [The Achilles Trap by Steve Coll — how America misread the Middle East](55e55152-d9b6-4c96-88a2-82b43af8afe9.md) · *ft*
+- [Houthis blow open murky world of ship nationality](90c55ef3-90e6-4f68-af8a-aafe87f8744b.md) · *ft*
+- [China’s military spending is a growth certainty amid rising tensions](124d1413-698b-4c89-960c-472e3c5297ea.md) · *lex*
 - [India seeks return of citizens from Russian front line in Ukraine](4a148f3d-19aa-4579-85a6-834465a12c16.md) · *ft*
+- [NHS consultants in England to vote on new pay deal in push to end strikes](332c16c5-dc58-4101-9799-5628e7248360.md) · *ft*
 - [Does quantitative easing deserve to come out of the sin bin?](e7cc7388-fa64-4233-8b15-d98c4f795c58.md) · *ft*
 - [Jeremy Hunt to unveil £10bn personal tax cut in the Budget](79f9575c-6e59-4fcf-91ce-01bd51510fec.md) · *ft*
+- [The six swing states that will decide the US presidential race](c605260b-8e35-455d-873d-d71717db922e.md) · *ft*
 - [Tesla evacuates German plant after suspected arson attack triggers power cuts](e4fc8731-7151-4ffa-8e7c-39c5d725844c.md) · *ft*
+- [Post-Soviet neighbours navigate the orbit of Russian power](deab4b2e-5769-4e0b-80e0-4fed8465388a.md) · *ft*
 - [Chancellor’s pledges not enough to fix UK’s childcare system, warn providers](635e1e04-182e-4676-876a-87794a63cd6b.md) · *ft*
 - [Germany blames individual error for Russia’s intercept of military call](163ab7d0-5838-4b82-b38e-ab875d0f57ff.md) · *ft*
+- [ECB sparks staff revolt over board’s ‘disrespectful’ approach to climate change](65fcb775-43ae-472b-89bb-c75941146f46.md) · *ft*
+- [CMA CGM abandons bidding for UK logistics specialist Wincanton](9ad20867-b82d-4966-88c6-42a2580fe1ba.md) · *ft*
 - [FCA to probe banks requiring personal guarantees for small business loans](56acc046-bc41-4a9b-8877-4daa526f37d4.md) · *markets*
 - [Super Tuesday: the devil is in the details](7a0ddecf-00ca-4813-a1d7-03a6c3005e70.md) · *ft*
 - [Starbucks union group ends campaign for three board seats](d5307a82-26b8-4f58-adef-6fc9a5348e23.md) · *ft*
 - [Rupert Murdoch’s TalkTV to close terrestrial channel](625d35cf-16fd-4abb-b461-2028cbedb97a.md) · *technology*
 - [People are worried (again) about bond market liquidity](c289d5f4-477e-478b-9179-55c5e45a8b46.md) · *alphaville* (markets)
 - [How private equity is behind the latest loss from London’s stock market](e0d9b335-0f52-4894-9b2c-14c97484bcef.md) · *lex*
+- [Slow Productivity by Cal Newport — when less means more](b291608f-cf9b-46c2-9354-a4063c33b8cb.md) · *ft*
 - [Super Tuesday: How the night unfolded](0dbe514d-7ea1-40d5-9b54-7cd40c2429e6.md) · *ft*
 - [Super Tuesday: How the night unfolded](32fb8a92-9002-4285-88a8-b4007560a6ae.md) · *ft*
+- [Super Tuesday: How the night unfolded](33982623-b7f9-4b3c-a88a-67673722ed47.md) · *ft*
 - [Super Tuesday: How the night unfolded](3f6da761-b50b-409f-a05c-e6c087fe5b99.md) · *ft*
 - [Super Tuesday: How the night unfolded](3f9e94b2-82fa-4cf9-b50a-00118a2e2b32.md) · *ft*
+- [Super Tuesday: How the night unfolded](437388e3-483b-40e6-8991-3fc5a39d4240.md) · *ft*
 - [Super Tuesday: How the night unfolded](44581ef3-e25d-47be-84d8-12bb93a46c08.md) · *ft*
+- [Super Tuesday: How the night unfolded](4c570f6d-7571-43fd-ba03-a9b0aa84b132.md) · *ft*
 - [Super Tuesday: How the night unfolded](4edf1d3d-3ec9-488a-8d27-55696968a6cf.md) · *ft*
 - [Super Tuesday: How the night unfolded](4fdc1ae8-26f0-4838-8e46-136dec757771.md) · *ft*
+- [Super Tuesday: How the night unfolded](56a299c3-ef38-407d-88cb-bb6327840345.md) · *ft*
+- [Super Tuesday: How the night unfolded](60acf6ad-b0ea-4bfe-96d9-67354f8da61c.md) · *ft*
+- [Super Tuesday: How the night unfolded](637262b9-b5a8-43b5-ba53-bfd70a4b4dce.md) · *ft*
 - [Super Tuesday: How the night unfolded](64f583b7-daa2-4f4c-ae1e-6ab3c9b1cb84.md) · *ft*
+- [Super Tuesday: How the night unfolded](6d14caba-97de-437c-8973-82928726b1bd.md) · *ft*
+- [Super Tuesday: How the night unfolded](723f3f2c-7ba8-4295-92f0-d8877c86eaee.md) · *ft*
+- [Super Tuesday: How the night unfolded](763f0575-3585-41f6-bfd9-11e69ab0d313.md) · *ft*
+- [Super Tuesday: How the night unfolded](7dda96f1-623a-4674-bed6-c9770ef621a3.md) · *ft*
 - [Super Tuesday: How the night unfolded](8046d2f8-4c66-42fb-85d0-35f05b483c61.md) · *ft*
+- [Super Tuesday: How the night unfolded](91bd913f-7abf-414a-9922-aca3b904f191.md) · *ft*
+- [Super Tuesday: How the night unfolded](95f7ccd9-e5d2-42e0-aaf6-634f01be608f.md) · *ft*
 - [Super Tuesday: How the night unfolded](9fea928d-81e7-4ddd-bd84-92c984009875.md) · *ft*
+- [Super Tuesday: How the night unfolded](a09973c2-d885-47ce-93ef-2f4614aa43d7.md) · *ft*
+- [Super Tuesday: How the night unfolded](a12f3be6-a898-4360-8723-06f24b7fbf28.md) · *ft*
+- [Super Tuesday: How the night unfolded](a1ed55d4-39fb-479b-a801-0255c4483fa8.md) · *ft*
+- [Super Tuesday: How the night unfolded](abdf3dab-7e2c-44e6-a489-ef0960248622.md) · *ft*
+- [Super Tuesday: How the night unfolded](adb6761f-cbd4-4d30-a16e-ac33afd2e932.md) · *ft*
 - [Super Tuesday: How the night unfolded](aebea7a9-fbd1-4fc8-9278-c054ec433bd4.md) · *ft*
+- [Super Tuesday: How the night unfolded](b3f3cf24-2df1-43c5-91a9-74a54c3044d6.md) · *ft*
+- [Super Tuesday: How the night unfolded](b7d02e12-e60a-452b-90f5-5b740ca0d5b0.md) · *ft*
+- [Super Tuesday: How the night unfolded](b9caefce-6652-43c1-8523-de43464d7a4b.md) · *ft*
+- [Super Tuesday: How the night unfolded](c133c8cb-f28b-40ca-958f-cbdc4eede0bc.md) · *ft*
 - [Super Tuesday: How the night unfolded](c13aa2ee-a221-47ae-a1ae-7a3094b8836d.md) · *ft*
 - [Super Tuesday: How the night unfolded](c147d169-a117-4476-89ea-e633c5aaef97.md) · *ft*
 - [Super Tuesday: How the night unfolded](c5cdff89-4220-4898-9735-0fcd37be7b2e.md) · *ft*
+- [Super Tuesday: How the night unfolded](d434926f-c001-46dd-a2a2-f2867a935afa.md) · *ft*
+- [Super Tuesday: How the night unfolded](d7ba45f9-4047-4220-b578-441eabbb7ab0.md) · *ft*
+- [Super Tuesday: How the night unfolded](dcf70763-a62a-4ad6-82ca-98ab0b17b0be.md) · *ft*
+- [Super Tuesday: How the night unfolded](e4d07f06-1a13-41ff-9639-23a67e1c44f2.md) · *ft*
+- [Super Tuesday: How the night unfolded](eae7ebd3-067f-4148-b643-f902e03063f1.md) · *ft*
+- [Super Tuesday: How the night unfolded](eec89442-def0-42be-9724-fd1ca3e96862.md) · *ft*
 - [Super Tuesday: How the night unfolded](f98c8f21-c771-4890-b3d4-7c8058930c79.md) · *ft*
+- [Bitcoin price passes $69,000 to set brief new record](edde33f4-a541-4d4d-ba5f-4bde3b9cac8c.md) · *markets*
 - [Germany to create €200bn fund to support strained pension system](21c2f283-be8c-45b1-ab2f-75aa4564bc8d.md) · *ft*
 - [Gold price surges to record high](72ae7a4a-83fe-4e55-8265-4278204c1d5d.md) · *markets*
 - [Five stars for the Vienna Philharmonic at Carnegie Hall, New York — review](b5998be6-d3f9-4994-81ca-c5b57bf4cabc.md) · *ft*
+- [Refik Anadol on his immersive AI-generated art](d2b5236e-a623-432c-8af9-297a77155603.md) · *technology*
 - [US companies are still *very* profitable](6cf2b93a-01fa-4f79-98bb-037ee61eda09.md) · *alphaville*
+- [China’s excess savings are a danger](cc40794b-abbb-4677-8a2a-4b10b12b6ff5.md) · *martin-wolf*
+- [Financial education in England’s schools a ‘pyrrhic victory’, Martin Lewis says](dd401e78-7ae0-4e0d-83b1-ce16cb468fa0.md) · *ft*
 - [Europe’s damaging divisions over military aid to Ukraine](e2431218-a3b9-4d32-9038-4c1d15117751.md) · *ft-view*
 - [Ex-Post Office chair accuses CEO Nick Read of bullying head of HR](0535e977-6227-4fee-82d7-61aef17a0855.md) · *ft*
 - [Learning to love the boom](633c2ac1-0044-4965-95d0-cec3340a6db2.md) · *markets* (equities)
+- [Venezuela sets presidential election for July amid growing repression](be7183ec-b36b-40d7-bfce-1976999e4db1.md) · *ft*
 - [Transcript: Learning to love the boom](084419a4-cd8e-478e-8c66-070bcbe03689.md) · *ft*
 - [Is the CV dead?](5da4f0c6-57f0-4883-b34c-9cadafa23ec2.md) · *ft*

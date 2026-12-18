@@ -1,6 +1,6 @@
 # 2024-02-11
 
-40 articles · [February 2024](../README.md)
+41 articles · [February 2024](../README.md)
 
 - [In charts: how the Joko Widodo era remade modern Indonesia’s economy](66a490e3-9268-4d8d-b7df-d2f901cd0fde.md) · *ft*
 - [US High School Economics class: How is the US economy managing to power ahead of Europe?](ea7b7fe2-4ddd-4f7e-8ade-eb638a2a8c40.md) · *ft*
@@ -15,6 +15,7 @@
 - [Donald Trump has 11-point polling lead over Joe Biden on handling of economy](e4f30845-24f7-4780-bee4-ae0013b49b4d.md) · *ft*
 - [‘Hemmed in’: Labour stores up trouble with long list of tax pledges](ad0b201d-c761-42ba-be75-a66a8d6fed82.md) · *ft*
 - [Bauhaus to bow-wow: pet accessories with a contemporary feel](fcb0d280-44ee-47c1-84b1-5d55e3def819.md) · *ft*
+- [How AI is transforming the business of advertising](0ac1fe79-4c2a-4030-8046-061293ba1127.md) · *technology*
 - [WeWork’s distress is an opportunity for Adam Neumann](7e1ccc8c-b668-433f-a393-2c87530660da.md) · *ft*
 - [San Francisco 49ers hope to spin Super Bowl run into financial gold](20fa92fc-8647-49ad-81bf-33318e83103e.md) · *ft*
 - [Fed confident about cutting interest rates despite jobs surge](9f02f204-124b-4137-a543-0c47c72fa936.md) · *ft*

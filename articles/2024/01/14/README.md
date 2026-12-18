@@ -1,6 +1,6 @@
 # 2024-01-14
 
-71 articles · [January 2024](../README.md)
+72 articles · [January 2024](../README.md)
 
 - [The City grandees who let the Post Office fight to the bitter end](43b6006e-cf0c-4333-a78f-cd0837b71067.md) · *ft*
 - [Short cuts: Paris hikes its tourist tax and BA returns to Stansted](b8ef3c23-be8b-4e99-a916-1d0e0b65ff34.md) · *ft*
@@ -68,6 +68,7 @@
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](a9ca5b47-033f-4495-9703-04d9d4f237c3.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](adcaa112-519e-4ec2-81ce-ff3ed8c7b048.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](aed32ea9-218e-4370-8201-0ab31ff835a3.md) · *ft*
+- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](b0ec9161-6e16-4817-aca4-17654bd80e61.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](bf7b3151-846a-46f1-92d2-57e80c186b30.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](d822ab80-f4e3-4ee8-923b-99c706678096.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](ecc501a9-7dbb-49bf-bb98-7e8cf0093aee.md) · *ft*

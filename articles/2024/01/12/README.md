@@ -1,6 +1,6 @@
 # 2024-01-12
 
-118 articles · [January 2024](../README.md)
+127 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,627](2b3d162a-7516-41cc-ae27-d9c736bee1e4.md) · *ft*
 - [Letter: When Boeing tied hands of its door panel supplier](344de88d-ec99-4e8a-b12e-531b9b845d5f.md) · *ft*
@@ -17,12 +17,14 @@
 - [Turmoil at South Korean builder revives risk fear after Legoland credit crunch](a4e7119c-8b03-45e0-8f9b-cfb19059e8ff.md) · *ft*
 - [Transcript: The world’s biggest mining project finally gets off the ground](5c84f9e4-2e7e-49ac-958b-171aec58a62a.md) · *ft*
 - [Comfort watch: Something’s Gotta Give (2003)](d8a67b53-a243-416a-9dea-e8dc2d3b47ef.md) · *ft*
+- [The world’s biggest mining project finally gets off the ground](296f0103-25a9-424c-9d22-d0cba00d5cc8.md) · *ft*
 - [Boom times for scrap metal as UK steel industry goes green](1e273a6d-2683-419c-9567-91281df3c648.md) · *markets*
 - [UK government to publish ‘tests’ on whether to pass new AI laws](61630015-faaa-4f16-a8aa-67787f46fafe.md) · *technology*
 - [Economists have been trying to become less male, pale and stale](4f7df1d6-54ab-4714-b262-9ec1add9771d.md) · *ft*
 - [Refinancing challenges loom for Europe’s commercial real estate](b798f80e-5d9d-4577-a234-dc3e98fe0b23.md) · *lex*
 - [SEC’s bitcoin ETF sign-off comes with a stark reminder of its lingering doubts](73a00ac8-1eaa-4f92-bdef-f3b5970012f7.md) · *markets*
 - [Sunglasses get the bejewelled treatment](d4ba24df-0b8e-49a3-8d91-449cd25bbbae.md) · *ft*
+- [Bet365 ‘cash machine’ keeps paying out for the house](35c47189-7978-4b84-9d17-61333a847137.md) · *ft*
 - [An intrepid explorer finds the exotic in a nondescript corner of England](0e9b2d08-c0a7-4c0d-8033-2385799ad3e7.md) · *ft*
 - [Chamber Choir Ireland and Esposito Quartet: Folks’ Music review — sparing and serene](f1ced48a-7370-4889-be8e-c37d58739bb6.md) · *ft*
 - [Say it with clay](b220302e-3b32-4c35-9341-fee36b3c29b5.md) · *ft*
@@ -42,6 +44,7 @@
 - [Resurgent US electricity demand sparks power grid warnings](9892d043-64bd-42f4-a36c-0f6717a255da.md) · *ft*
 - [The Fed decision markets need to pay more attention to](7d33ea30-26a6-42dc-a135-449ef9bf8c72.md) · *ft*
 - [Festive retail detail can offer good guidance for the year ahead](e1a0f3db-501e-4f35-b8c1-d2a064f34525.md) · *ft*
+- [Dissecting the OG Brady Plan](0d868ac4-63bb-4ac0-bc3a-0ca8f8297733.md) · *alphaville* (markets)
 - [How Brussels and Budapest can claim victory from a Ukraine aid compromise](4caf32f0-05f7-4327-8129-72f66beb47f2.md) · *ft*
 - [Albert Edwards sees ‘a multiyear bear market for bonds’](ecfee9b5-3b15-468f-832b-2eda043ed865.md) · *unhedged* (markets, equities)
 - [FTAV’s further reading](b9e0b7ee-a14e-4231-9276-ea0f24a23b94.md) · *alphaville*
@@ -55,6 +58,7 @@
 - [Six standout smart bikes](048b4a77-81ab-4a06-b6da-88937ee384fe.md) · *technology*
 - [Geopolitical shocks test Tories and throw uncertainty on their fortunes](535c1bfc-21b4-4c01-a7ba-fd27b97fe990.md) · *ft*
 - [Oil tops $80 a barrel after Houthi threat diverts tankers from Red Sea](97f31f14-0697-4fa9-bff0-64c23799651f.md) · *markets*
+- [Israel and Saudi Arabia will normalise ties in coming years, say experts](2403c258-dbb0-42de-a1d0-59b579676e88.md) · *ft*
 - [Kali Uchis switches to Spanish in Orquídeas — album review](0491c4e2-f114-4db1-9518-eb8624429181.md) · *ft*
 - [Talk to your kids about their spot bitcoin ETF use](cd2dbf1e-4e0e-418a-9f18-ac237d8fefc5.md) · *alphaville* (markets)
 - [Whooping cough: my suitably Dickensian Christmas present](a25bbf59-aa24-4313-a731-ef53976d1933.md) · *ft*
@@ -63,6 +67,7 @@
 - [Vienna’s co-housing model offers a key to keeping families in the city](79726eaf-e4dd-4432-8254-a69fdc6af6e2.md) · *ft*
 - [House museums #50: Oscar Wilde](a5f472ae-bff0-46df-9403-84b2d5792785.md) · *ft*
 - [Time to take stock of a garden’s ‘big picture’](5e3cd041-dd36-420e-b0c3-e911acbe5f39.md) · *ft*
+- [Serbian politician’s plight casts shadow on Vučić regime](46800b6f-e709-42e8-8efc-fe0290fe2367.md) · *ft*
 - [True Detective: Night Country TV review — unnerving anthology series returns to form](638aeb6b-2271-4218-a0ea-e99b78d42dd1.md) · *ft*
 - [A ‘catastrophic’ decline in support for shareholder activism](a54eef2c-337b-4758-a279-c737c89ffed9.md) · *markets*
 - [FT Weekend Quiz solutions](0140a583-9246-4cf4-bf78-1f59596345c9.md) · *ft*
@@ -84,6 +89,7 @@
 - [Alan Bates: Why I wouldn’t beat the Post Office today](1b11f96d-b96d-4ced-9dee-98c40008b172.md) · *ft*
 - [Criminal Record TV review — sparks fly between Cush Jumbo and Peter Capaldi in Apple police drama](7872a4f6-218d-4426-920d-f01a7dfbca67.md) · *ft*
 - [Uranium prices could power on after largest producer warns on supply, say investors](67bb40e1-59e7-4b35-9b9a-8e7c68a1f469.md) · *markets*
+- [US regulator grounds 737 Max 9 until it receives further data from Boeing](1588974e-db75-4a02-9aff-deb0b75ed379.md) · *ft*
 - [Gearing up for the year of interest rate cuts](ea7ffd6a-7db0-4147-9b88-b7598684c040.md) · *alphaville*
 - [Luxury chill can’t hide Burberry’s homegrown woes](138db4bc-d1c2-4c97-beb7-278f53055a3c.md) · *lex*
 - [Hopes for lower inflation add to signs of life for UK economy](fe84902c-023e-4f11-805f-a4e5b96b2151.md) · *ft*
@@ -99,12 +105,15 @@
 - [Why it pays to be picky about mortgage brokers](8d6fe926-5127-4626-ae5f-5aeaf89331dd.md) · *ft*
 - [Boeing is not responding to its 737 Max change of course](abd523b0-2e4a-4fd1-aadf-a0af59db296e.md) · *ft*
 - [Investors’ Chronicle: Shoe Zone, Games Workshop, Taylor Wimpey](a930aaed-b8cf-4cf5-a0bb-465e32de0338.md) · *ft*
+- [Donald Trump’s big test: five things to know about the Iowa Republican race](34008900-07c4-4cee-b7c4-35c37131c977.md) · *ft*
 - [Red Sea crisis raises fears for global trade](bea402db-da76-4fa0-ace5-e056c2fedaa9.md) · *ft*
 - [RedBird IMI boss flies in for talks with regulator over Telegraph deal](270f8751-cdc3-4ba1-bc62-3aa26e28bb88.md) · *ft*
 - [How Ecuador became mired in a ‘state of war’ with drug gangs](be768a0f-4509-4966-b436-35a7975e2a2c.md) · *ft*
 - [The appeal of cash is being tested](13857ff3-6416-456e-b02c-de08f9ad4d15.md) · *markets*
 - [Italy’s Meloni faces friendly fire from Salvini ahead of EU elections](19c91874-2cff-494a-9582-2b415e6d88c6.md) · *ft*
+- [Letter: A juicy Scrabble tip](0d326163-39f3-47b5-ab40-8c0383bee207.md) · *ft*
 - [Letter: Philanthropy or giving — the wealth of difference](4cfe9bc5-9026-4d9e-a858-d9d62d09f512.md) · *ft*
+- [Letter: Is obesity predestined by ‘the fat controller’?](3de35d94-5cff-43cf-8610-8bb50f5c7b7d.md) · *ft*
 - [Letter: Imagine Anatole France’s take on effective altruism](912910c9-a159-465e-a570-c0849ca7322a.md) · *ft*
 - [Letter: Pettifogging book titles](e7d0c465-c5cc-443e-aa5e-5336c4d407cb.md) · *ft*
 - [Letter: Better coke than the Mafia was his tragic pop epitaph](87f7604c-8280-4647-aae2-fcc0f6dd007c.md) · *ft*

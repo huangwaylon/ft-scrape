@@ -1,27 +1,84 @@
 # 2024-03-12
 
-23 articles · [March 2024](../README.md)
+80 articles · [March 2024](../README.md)
 
+- [FT Crossword: Number 17,678](62bd968c-385c-4045-93e6-b2be88631d7a.md) · *ft*
+- [Letter: Andrew Tate and threats to our social con­tract](5fea1959-ef32-470f-bf08-d447ce3e50b0.md) · *ft*
+- [In Hong Kong, companies do not know what to worry about or why](d6b09e2f-e982-4e28-a667-a7d14678daf6.md) · *ft*
+- [Letter: Mondelez stance on Putin’s war really takes the biscuit](106c1fc9-879f-4665-9fd0-af2b6120b6f1.md) · *ft*
+- [Princess Catherine apologises for editing Mother’s Day photo](c2c2709a-64de-48ce-b6fa-60f4c7057cc7.md) · *ft*
+- [Marriage holds key to Japan’s falling births](8e198165-546f-46df-a6e2-a0cdfa45f006.md) · *ft*
+- [South Korean chipmakers halt old equipment sales over fears of US backlash](dad99410-1ee8-483d-a455-d21b57543532.md) · *technology*
+- [Welsh communities grapple with toxic legacy of metal mining](83329cac-4e72-4827-8680-56fb2f705778.md) · *ft*
+- [Dealmakers beware: US antitrust enforcers wade into workers’ rights](66e8c246-531e-4bce-aada-145fc19a721c.md) · *lex*
 - [Mercedes-Benz boss urges Brussels to cut tariffs on Chinese EVs](acbba7e2-6aa9-4662-bba8-0a0d1eece581.md) · *ft*
+- [Emerging market ETFs chalk up new record inflows in February](b00fc9dc-5dcb-4962-a24a-e1529fa191a9.md) · *markets*
+- [MS Amlin sets growth plan after underwriting turnaround](a9541387-03b3-4961-9de7-a8c35a1699a6.md) · *ft*
 - [Hypocrisy is everywhere with crypto and the banks](aaa68b96-e1cd-4366-a12d-b79c22a90ab7.md) · *markets*
+- [How Britain’s biggest aquarium chain keeps its animal records under wraps](8eb474b1-e1c3-4e8f-b4fb-b4ee8e53f052.md) · *ft*
 - [Stock markets undergo ‘risk reset’ as indices notch new records](3f9b1eff-7d1d-4cb5-8c9b-33263c8b46b7.md) · *equities*
 - [Chinese developer Vanke in spotlight after Moody’s downgrade](e2cfc041-1eef-4a2b-95ba-050e32ba64a5.md) · *markets*
+- [Transcript: Reddit hits the road ahead of IPO](60b19027-bc56-407d-814e-a3c0453bb2d3.md) · *ft*
+- [Gift cards: the crypto off-ramp no one is watching](5fdef37a-1f5c-4f22-976f-07d9066583db.md) · *alphaville* (markets)
+- [Why Sweden wants the EU’s defence revamp to get help from its friends](3634a166-42aa-4c8a-9604-233575b935b9.md) · *ft*
+- [Transcript: UK Budget — what it means for your money](3bb76066-29ea-4d60-a542-aa8eaf024a08.md) · *ft*
+- [UK wage growth continues to slow](abe4a108-aa1b-4378-aab0-ea07c0917c45.md) · *ft*
 - [UK competition watchdog plans probe into veterinary market](7a12bb87-ba9e-4a8d-9262-0789813492d1.md) · *markets*
 - [Lego hit by slowest growth for seven years but still outpaces rivals](761da267-308b-4e45-80ab-e18c86b0b031.md) · *ft*
+- [US seeks boost for Philippine chip sector as competition mounts with China](8fff3b54-8131-4e1a-b589-103e3a2d3ca8.md) · *technology*
+- [Show this chart to people who blame passive investing for rising stock market concentration](6f3d9258-b2e6-44da-a1a7-1eda2f5ad796.md) · *alphaville* (markets, equities)
 - [Avoiding a UK gas comeback requires more energy storage](7939ffca-b585-4e37-a5b1-e713f9300836.md) · *lex*
+- [Ukraine drone hits one of Russia’s biggest oil refineries](4bcaf063-99f7-4e60-ac4a-e58c87b1c8a3.md) · *markets* (technology)
 - [Benjamin Netanyahu’s rule ‘in jeopardy’, says US intelligence report](f2ccd17b-8671-48ad-a182-46b099e4aea8.md) · *ft*
 - [10 recommended products for menopausal skin](03e936cf-1922-4a03-a853-c3fa47d969bc.md) · *ft*
 - [Switzerland opens first criminal probe over Russia sanctions ‘violations’](c625d34e-6e9c-4db2-8aac-d4d88e1a0639.md) · *ft*
+- [China’s smartphone makers can find an edge in cars as Apple retreats](8c5714b7-6331-4fcb-ac38-ff4fbefc2d17.md) · *lex* (technology)
 - [Signa company failed due to illicit financial transactions, creditors allege](f887a1de-5171-4f61-9a89-cedc2f2d4c87.md) · *ft*
 - [Menswear accessories to put a spring in your step](b72169f5-5456-45cf-83f8-e8bfc5ebb215.md) · *ft*
+- [High finance, low spirits — insider tales from Wall Street and the City](609471f1-df14-4f6f-a0d6-a098cc184b63.md) · *ft*
+- [Tech start-ups are giving new hires fewer shares as valuations cool](cc125457-5f2d-457e-8f6b-0bc3d686daf5.md) · *markets* (equities, technology)
+- [Reddit is casting aside community spirit in search of financial maturity](b8dee368-ab17-4734-9056-8414ff291d81.md) · *alphaville* (technology)
+- [Can rate cuts and quantitative tightening mix?](ea11f82e-50b4-4386-a69e-310b02f8715a.md) · *martin-wolf*
+- [US economy: Americans aren’t buying what Biden is selling](587a91cd-9205-4c5e-9a25-3d2dd81e6182.md) · *ft*
 - [ADM accounting probe reveals nutrition profits overstated up to 10%](8a4cd21e-2fdb-4d7d-9b0b-c1a5ee13d377.md) · *markets*
 - [StanChart investment banking head leaves in overhaul](d6680a42-b098-4930-bcd4-69878f072dd1.md) · *ft*
 - [ECB to leave original Frankfurt home next year](75f25602-d1ad-455f-9c48-b642095b9f3f.md) · *ft*
+- [Special counsel who cited Joe Biden’s memory lapses defends report in Congress](83422adb-853c-40bd-a610-3b5b7d10f900.md) · *ft*
+- [German military still faxes documents and cannot radio allies, official warns](fcac6167-282f-4bc7-b523-e858db55accb.md) · *ft*
+- [Somali pirates seize ship as global naval forces focus on Houthi threat](6685dbd3-d69b-4b75-a18c-cea7d65748e3.md) · *ft*
 - [Private equity’s pet problems are a sign of things to come](6b440c67-3d72-46f5-b3f9-4bf902d8bd72.md) · *lex*
+- [Hampi Art Labs — forged from a blend of heritage and steel](c1ea18fe-e92c-4553-b377-5c3d44c53661.md) · *ft*
+- [Princess Catherine’s photo fiasco highlights royal transparency dilemma](df16ced1-c49a-44cd-949a-bb366466ea6d.md) · *ft*
+- [UK lags behind other countries in modernising statistical system](8da94efd-bf91-4f5f-833e-4eaf82cf2fe1.md) · *ft*
 - [The future of ‘communist capitalism’ in China](58bb9713-2d71-4a50-b825-f7213907491b.md) · *martin-wolf*
+- [Shipbuilding: the new battleground in the US-China trade war](4e2d5bb7-e4d5-4b98-b1a8-895c0d493b07.md) · *ft*
+- [The UK could be a vaccine superpower, but it needs a booster](77f1be71-dc25-48df-8f9a-f677e2cf07a6.md) · *ft*
+- [Nigeria pushes Binance for user data in stand-off over naira speculation](9c1394de-0492-4597-b075-cbf19e0b6e83.md) · *markets*
+- [Liontrust approaches Artemis for potential tie-up](a0e894d4-be7e-4a15-8df7-8a90f14eb0b8.md) · *markets*
 - [Nigeria’s kidnapping racket is a symptom of a failing state](24107f54-4287-4521-8999-5f25739f5fca.md) · *ft-view*
 - [Vale board member resigns in protest over alleged political meddling in succession process](e3cb8929-7b1b-4d7f-9f6a-1a05e6c23780.md) · *markets*
+- [Brexit has made investing in the UK harder, says Intercontinental Exchange chief](f027f3ec-6281-4b03-a4b4-89c4ba13879f.md) · *markets*
+- [Transcript: Does factor investing still work?](729d2586-a2a4-47e2-a041-60e375895366.md) · *ft*
+- [White House warns Israel against ‘smashing into Rafah’](7657510b-209b-4cad-ada3-7808f59ea5e0.md) · *ft*
+- [FirstFT: US steel unions urge Joe Biden to investigate Chinese shipbuilding](444a3611-6fb2-49c3-b193-ae915a4955fa.md) · *martin-wolf*
+- [Police raid AC Milan headquarters in probe over sale of football club](9f57e04d-816b-4f81-b3f1-90f582e0038f.md) · *ft*
 - [Social Capital sacks two partners over ‘situation’ involving AI investment](a79d88f5-7e99-49f1-8de9-98f823419027.md) · *technology*
+- [‘Supercommunicators’ are made, not born](953ba338-dfea-4842-93a3-5e73fa50d936.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](0bcbfc0a-0172-4795-b97a-843c44f1aad8.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](44dd446c-5467-4912-92d2-e58f913f6c1d.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](79106252-7a67-471b-8716-da5726deef37.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](7fbd9aa5-807c-4925-9b06-56c70221b66b.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](942ba255-99e8-43f3-8ab1-d528a7e3aec2.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](95039156-065c-42fe-98d9-c387b11a294b.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](95f06648-b944-4801-857b-3d3db70fcddf.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](a22ed842-cc27-4667-9d29-448e85d9ee8d.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](a5d5d63a-9dc0-451f-aa70-dd2248ff3ef1.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](acacb5e6-5514-4e0d-80f4-11380ed23fbb.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](ca81ff7c-577a-448b-914e-dc5926f2dfe6.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](cd8c9f80-fd88-4a47-85ff-6c522a611129.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](d87ba830-86f7-4308-b8b2-8f40579d332e.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](df810594-ca52-4bca-a50b-bd5af9c33011.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](e2fb3f65-3c4a-40c9-9d9d-fbaf7d422bca.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](e3c82053-d196-4d14-b255-66db8fcb3cd5.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](e5673e67-84c3-4291-a958-6470d8b8146b.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](e611f501-ae58-47e9-88f9-0d7d36dd53e9.md) · *ft*

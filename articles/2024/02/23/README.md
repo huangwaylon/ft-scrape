@@ -1,6 +1,6 @@
 # 2024-02-23
 
-89 articles · [February 2024](../README.md)
+97 articles · [February 2024](../README.md)
 
 - [Letter: Climate change curiosity prompts this reader’s plea](d13d0827-dd47-4b8e-bb6f-1262faaa1dd1.md) · *ft*
 - [Letter: Governance is there to make capitalism palatable](9cecec98-1b4d-4c59-b856-afafa47ee22f.md) · *ft*
@@ -9,6 +9,7 @@
 - [UK consumer confidence falls amid concern over persistent inflation](52ada56c-5e05-4759-9c23-3b66f70a1e3b.md) · *ft*
 - [UK and EU agree to co-operate more closely on migration](0ae557be-9d19-4712-bf5d-d0085375f366.md) · *ft*
 - [Letter: Eco­was defec­tions set to deepen Sahel food crisis](d14ccfde-9b47-4933-a4eb-d67621ea1a34.md) · *ft*
+- [Letter: Work model as radical as Smith’s division of labour](20554af4-0a77-46c2-8190-0fbf38915df9.md) · *ft*
 - [Letter: Boards will take time to absorb the Musk ruling](a387bf54-8845-45e7-a452-e751b755de4b.md) · *ft*
 - [First commercial spacecraft lands on the Moon](466b9ae5-8b7b-4e1d-9356-9472a14cdb36.md) · *technology*
 - [Investors eye further gains after Nikkei breaks through 1989 high](cc01869c-02fb-4bf7-8e63-883da7153db4.md) · *markets* (equities)
@@ -30,6 +31,7 @@
 - [The French secret weapon who could eat and eat](3918da6e-e5af-41ec-ad2f-7c72acbe574d.md) · *ft*
 - [Thousands of Iranians fall victim to cut-price Apple iPhone scam](47b29705-863b-4856-b41d-83d2dbd4316f.md) · *technology*
 - [Culture Chat: Jennifer Lopez’s baffling ‘This is Me … Now’](c907349c-6f0f-4a2d-86e3-e0f834ded271.md) · *ft*
+- [Standard Chartered chief laments ‘crap’ stock price as profits jump](7bb64fbe-8746-4f4c-bf1d-d0a8a8aea387.md) · *markets* (equities)
 - [FTAV’s further reading](cfa39205-4347-4062-bf5d-2a181652a2ff.md) · *alphaville*
 - [Michael Mauboussin on increasing returns to scale](44a084b6-2c5f-4e87-b5cf-abeaddd82b76.md) · *unhedged*
 - [Israel unveils plan for complete postwar control of Gaza](063495e8-645c-4cec-8b8e-290fdc32044f.md) · *ft*
@@ -38,6 +40,7 @@
 - [Reddit wants its users’ money -- but not their input](2d180f72-a961-4a69-a9ea-e6a80422683b.md) · *lex* (technology)
 - [BASF extends cost cuts by €1bn as demand for chemicals falls](31f283b9-11db-4fc2-ae3c-23aa3cd664a3.md) · *ft*
 - [Stellantis gives 56% pay rise to chief Carlos Tavares](1910bade-d784-44b1-838e-6f22e2f40441.md) · *ft*
+- [Bundesbank burns through more than €20bn to cover huge losses](36546ed0-c153-4747-bb56-bf89192e92da.md) · *ft*
 - [How to look like a maestro](516d62a0-5604-4a90-9f14-fbcd0ea0114d.md) · *ft*
 - [US landowners sue to force oil company clean-up of abandoned wells](00af1e5f-4120-4630-9053-d09296ad8d22.md) · *markets*
 - [How Ukraine is trying to help its ‘lost generation’](d9acb360-9416-413b-a57b-9c6750e26e71.md) · *ft*
@@ -69,6 +72,7 @@
 - [Sabato De Sarno injects Gucci with new sex appeal](f5f453ff-dcba-4c2f-88f8-ba7052dcef54.md) · *ft*
 - [New UK worker visa rules to close system to employers in key shortage areas](f5cb23ef-b200-4d97-b6e0-8bf93c5e3683.md) · *ft*
 - [Directors’ Deals: Stand-in finance director cuts BAT stake](bdd65069-20dc-4838-a865-d659084091a6.md) · *equities*
+- [Investors’ Chronicle: Plus500, Rio Tinto, InterContinental Hotels](bac58844-0c90-4f13-b530-712a2dffd98c.md) · *markets* (equities)
 - [Nvidia chip frenzy drives markets to new heights](1492b328-5612-4283-b7ac-e9a9ff38d28f.md) · *markets*
 - [The troubling decline in the global fertility rate](008a1341-1882-4b98-83d4-0d7dc08a4134.md) · *ft-view*
 - [Giant shorts around the globe](7daeadf1-6eb5-4ed4-bc36-5b13157b0851.md) · *alphaville* (markets, equities)
@@ -79,14 +83,18 @@
 - [Europe’s ‘Granolas’ fuel record stock market surge](b87e7bd6-b2be-43ca-bf03-a221383a8a92.md) · *equities*
 - [Letter: Soho House’s failure to turn a profit works for me](d7a34b56-9b54-40fd-8891-0b0bec6ce3ea.md) · *ft*
 - [Letter: A community forgotten by Canary Wharf’s architect](0407eb2c-1e59-4bc1-bfe4-052b7795afee.md) · *ft*
+- [Letter: Remembering that Marx quote, Groucho not Karl](dc92ee58-e9e0-4dc8-88bf-14e5a8d3ece3.md) · *ft*
 - [Letter: Just imagine if Proust had access to a word processor](53f9dc1a-8240-4ffd-84b0-0ef9e2f766ca.md) · *ft*
 - [Letter: Plaudits for piece tackling the civilisation myth](fb00426a-94b3-451b-8bd0-22475339c046.md) · *ft*
 - [Letter: To compare Ukraine with Middle East is befuddling](f3b41d83-30e8-4dc3-ac8f-446371166191.md) · *ft*
+- [Letter: Mind the gap — between the user and the innovator](cdc3f3a5-b725-4d32-ba46-5f53645dac11.md) · *ft*
 - [Letter: Special counsel brouhaha](5216c264-a46f-4773-a3bc-bfb70ce91faf.md) · *ft*
+- [Letter: Why farmers have a beef with climate change policy](9dc3db12-b57f-4402-80f4-02648eda47c8.md) · *ft*
 - [Letter: Vegan leather will have us all in a lather](76d57594-d085-4a70-ad01-6f2f4c51e2b8.md) · *ft*
 - [Unrest at Goldman Sachs challenges David Solomon’s fragile peace](7ec9291c-180c-462d-a7d4-a9f9967aa79e.md) · *ft*
 - [When classical music is a ‘foreign language’](5fd39670-05d3-4c50-a6fc-ba46f7e703f8.md) · *ft*
 - [We should all seek meaning in the mundane](7e2f6cc9-22df-4f36-8c8e-3431c15bbaed.md) · *ft*
+- [Vietnam and the art of not choosing](1aa80452-d9b7-48fe-805d-cbeea36cc0c6.md) · *ft*
 - [IVF ruling puts reproductive rights back at heart of US politics](d96f639f-79c9-4353-ba7a-005fe5aca289.md) · *ft*
 - [Rishi Sunak urged to discipline Lee Anderson over Islamist claims](ec279514-bc03-455a-9b39-4634afa3197a.md) · *ft*
 - [Stephen Schwarzman’s income at Blackstone falls 30% to below $1bn](f2afd153-c72f-48cf-bfa7-d64a83036401.md) · *markets*

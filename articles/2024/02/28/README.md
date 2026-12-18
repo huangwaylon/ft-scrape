@@ -1,10 +1,12 @@
 # 2024-02-28
 
-100 articles · [February 2024](../README.md)
+115 articles · [February 2024](../README.md)
 
 - [Money still owed to sub-postmasters in Post Office scandal](dd186499-579d-4634-b9d2-fb0eb035b161.md) · *ft*
+- [Letter: Liverpool’s links with Chicago’s skyscrapers](208aece2-32a4-4437-a53b-69ae56c9f362.md) · *ft*
 - [MPs rebuke HMRC for ‘unacceptable’ customer service](47e78fe9-1a70-45ed-926d-f5df161a6f33.md) · *ft*
 - [Are Japan’s managers ready for the revival of trade unions?](f0729ef6-3659-4826-abbb-76424e4c54e8.md) · *ft*
+- [Letter: Tax­pay­ers shouldn’t be foot­ing bill for EDF fail­ings](175d212b-0a93-48f5-b68c-2a58bd098796.md) · *ft*
 - [Letter: Groups that stay in Russia risk complicity in Putin’s war crimes](81db4adf-0b46-4bee-bd02-51e7f9d1b0f2.md) · *ft*
 - [UK set to appoint new ambassador to US as soon as the summer](670a698d-00c3-4f69-b8ce-f1aa2102eb86.md) · *ft*
 - [Vauxhall group tells ministers to do more to convince UK drivers to go electric](7ce5c13e-2395-442b-834f-8d358a0c1b7f.md) · *ft*
@@ -16,6 +18,7 @@
 - [Billionaire Carlos Slim’s unlikely alliance with Mexico’s leftist leader](9f61d2f5-e973-4933-a9ac-1baa9d5e73fe.md) · *ft*
 - [Transcript: Should western troops go to Ukraine?](7b82f1b2-ab95-4908-8d65-ab18d9a0ab28.md) · *ft*
 - [The legal fight imperilling a $53bn mega-deal](408d7c8d-e906-44a8-bd69-10232c0706d6.md) · *markets*
+- [ESG funds outperformed peers during Covid stress, finds Esma](1389109e-55eb-47cc-b08f-2532fca35c2c.md) · *markets*
 - [This is not a remake of 1999 for markets](ab9675fb-547f-4a7d-8811-a341843a009e.md) · *markets* (equities)
 - [Welcome to the winter of the wonk](b83ebcb8-8930-475f-8ad4-692fc0df5cb6.md) · *ft*
 - [CEO comparison — an Amy Hwang cartoon](5caa142a-b751-4e6d-9c1a-359cccdc7578.md) · *ft*
@@ -29,11 +32,14 @@
 - [Sam Bankman-Fried pleads for lenient prison sentence after fraud conviction](785a1278-2180-426f-9625-e25b3f8b80d5.md) · *markets*
 - [Uber’s Dara Khosrowshahi defends buyback policy](24f6eb95-45bf-4fd6-9be1-c13d24785ea3.md) · *unhedged*
 - [The pros of the ballooning shadow banking system](ceeaa74c-b03c-481c-ba15-96f233456ab8.md) · *alphaville* (markets)
+- [St James’s Place shares fall 30% as it takes £426mn provision for client refunds](1a5bd8f9-a28e-41d0-b086-a3bcd6b493fb.md) · *markets* (equities)
 - [Don’t bank on office-to-home conversions](cc21df81-ce85-453f-ac39-e3d46efe48fd.md) · *alphaville*
 - [UK landlords hunt for deals in real estate slump](825b5aac-ff47-4011-b5d6-1df7fa135da2.md) · *ft*
 - [Reckitt shares tumble on sales drop and Middle East probe hit](5953af8c-b62a-455b-8602-d25551137cc2.md) · *ft*
+- [Bridge: fine slam relies on controls, long suits and some decent fortune](1c3c9afe-d8ed-4a3d-87eb-cb058c44cec0.md) · *ft*
 - [Amazon to invest in start-ups that combine AI with robotics](7e0e2565-e2d3-4e86-872c-8810633c63b0.md) · *technology*
 - [The heartland oil refiner fuelling Carl Icahn’s empire](a8f233e0-fd84-4c27-8df9-f416b6c2f340.md) · *markets*
+- [Shein’s London IPO flirtation](4a7280b5-72e1-4622-b7a0-b284efa7705e.md) · *alphaville* (markets)
 - [Daniel Křetínský drops plans to buy Atos unit](280b51da-ff65-4fcd-80a4-1f64167c9001.md) · *ft*
 - [Potato and leek dumplings in agristada — a Honey & Co recipe](a06843f9-6c9f-4eaf-ae42-1940a6f4acdf.md) · *ft*
 - [Direct Line rebuffs £3.1bn offer from Belgian insurer Ageas](388b6d13-a602-4145-b1fd-51eb060d7e17.md) · *ft*
@@ -42,6 +48,7 @@
 - [Eurostat vs Eurostat stats](d82707cb-ecda-437f-97dc-7d730a3a64d2.md) · *alphaville*
 - [The US art market is a sanctions black hole](ad219082-9af7-4154-a779-4a8db54e2fa2.md) · *ft*
 - [Just Eat Takeaway books €1.5bn impairment charge as acquisition costs bite](e679bc2f-381e-48d7-9f9c-5e95400b8a2a.md) · *technology*
+- [Amanda Staveley in court bid to prevent shipping tycoon from pushing her into bankruptcy](2f563e5b-3475-48f8-bccb-08350f06ea8e.md) · *ft*
 - [UK law about N Ireland ‘Troubles’ breaches human rights, court rules](601f5c06-0834-4943-ab9d-245b9c1e10c7.md) · *ft*
 - [Disney strikes $8.5bn deal to merge India business with Reliance Industries](7ed726a9-db2c-4ce9-ab3d-397cf2b96212.md) · *ft*
 - [Double Feature — John Logan’s drama explores power and art in filmmaking](ede395e9-c3cc-432a-8046-53288ca198dd.md) · *ft*
@@ -58,6 +65,7 @@
 - [UK sets out reform of its ‘broken’ defence procurement system](5b240e19-ecf0-4884-9f6f-caf64a4770c5.md) · *ft*
 - [Boss of KPMG restructuring spin-off Interpath to step down](7c393050-a0af-4f6f-9ec7-2071b2ac433e.md) · *markets*
 - [Mitch McConnell to step down as Senate Republican leader in November](edb4bb83-29b0-4c64-a96c-0ba7954d2e69.md) · *ft*
+- [Faye Webster: Underdressed at the Symphony album review — daydreamy songs](14933ceb-b332-40f9-b1e1-82a67631a463.md) · *ft*
 - [Turkish stocks soar in world-leading rally as ‘tech mania’ grips market](ed484219-a03b-497e-bf17-4e9482a8e31e.md) · *equities*
 - [The environmental cost of AI](323299dc-d9d5-482e-9442-f4516f6753f0.md) · *ft-view* (technology)
 - [Hamas chief calls for march on al-Aqsa mosque as hostage talks struggle](d91c9aec-ce75-44e8-b36a-079d214152fb.md) · *ft*
@@ -74,7 +82,10 @@
 - [UK government to trial ‘red box’ AI tools to improve ministerial efficiency](f2ae55bf-b9fa-49b5-ac0e-8b7411729539.md) · *technology*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](06677076-7915-43a4-99fe-f1214fd7101a.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](0b2a3c3b-f15a-48f6-a5b8-791e6de8a693.md) · *ft*
+- [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](12362503-fd56-4f31-83f2-4b03b9e9c0d5.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](19961228-b7eb-4cb9-964f-ca979cd67678.md) · *ft*
+- [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](28047cb7-c7b3-4ebc-ba11-2d5708afa746.md) · *ft*
+- [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](2e417e26-4409-4b0f-8e6a-5259ed1dedde.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](2e5b2fa8-5f81-4aae-9090-a907c270db94.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](4bbab54a-640e-4268-a06c-5dabd8f08c96.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](57fcd24e-7421-4659-b35c-53efbc2d702b.md) · *ft*
@@ -91,6 +102,7 @@
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](93b7c567-a0a4-4679-b582-7f96832c9f3d.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](9a5a6a1f-aaf9-4ca6-9642-a91412250c8d.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](a18cfe55-e3f9-4789-8282-157024ec3cc3.md) · *ft*
+- [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](b5387836-7fee-4982-a39a-1adc671d656d.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](b8a9ca8d-320c-4e91-a1ab-1ecb9bbc0def.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](b8efc98f-b5db-44c0-8820-7976a75abc6f.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](c250792c-fbcb-4d46-b740-c860e2c8d04c.md) · *ft*
@@ -99,6 +111,9 @@
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](dd5f5741-c4ba-46da-a5d0-2faf524812d0.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](dea22e21-0cc3-41cf-9259-e53d7985110a.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](e5328993-5a5d-4137-80ff-bbaba31400b9.md) · *ft*
+- [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](e937ff33-a798-4857-90dd-5f434ccd3f3b.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](ed8db827-201f-46a4-82b1-65b2805d4e02.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](f1544549-e080-4c66-8c6b-a3c2719bd4ac.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](f85431a3-f3d8-426a-a3f2-62a78f39a284.md) · *ft*
+- [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](f940cc5e-4851-4c9f-85ba-74d03cd8036e.md) · *ft*
+- [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](f9e74678-f7e7-47f1-8c19-7f55676c3d46.md) · *ft*

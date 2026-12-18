@@ -1,6 +1,6 @@
 # 2024-01-10
 
-196 articles · [January 2024](../README.md)
+197 articles · [January 2024](../README.md)
 
 - [Letter: Too early to celebrate freedom from Russian gas](72fd4552-fd17-48f9-9f6a-eecbd120a3fe.md) · *ft*
 - [Letter: Why hired guns in US and British legal systems differ](74f799b8-442f-4d56-a0b8-8aa33f538327.md) · *ft*
@@ -194,6 +194,7 @@
 - [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](d5e56b67-cddc-4831-8527-13e48376cccd.md) · *ft*
 - [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](df78c0ec-fb7f-466a-b04c-7cc9a05fb063.md) · *ft*
 - [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](dff3744d-715e-4fd1-bf0c-20caf39a8b71.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](e4bc5c28-3807-411e-bde5-d2edd774578a.md) · *ft*
 - [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](e725be57-107e-4926-bd7f-575d68749cf7.md) · *ft*
 - [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](e9b7d1c6-665a-48fd-b2a6-f62f4b8fba29.md) · *ft*
 - [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](ee8f39b7-88b3-409c-9d0d-e75fbd12e928.md) · *ft*

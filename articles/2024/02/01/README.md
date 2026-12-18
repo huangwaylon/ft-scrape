@@ -1,11 +1,12 @@
 # 2024-02-01
 
-130 articles · [February 2024](../README.md)
+144 articles · [February 2024](../README.md)
 
 - [Power-sharing restored in Northern Ireland](945c0f59-8e8c-4ab0-be58-ba6fae913bb6.md) · *ft*
 - [FT Crossword: Number 17,644](7eb23954-c910-4b86-a1ec-91007af45d1a.md) · *ft*
 - [Letter: China’s tor­tu­ous case for tak­ing con­trol of Taiwan](35e99e7e-0261-44ce-85e8-7479a9ad16d1.md) · *ft*
 - [Letter: FT Week­end helped me com­plete 2024 stock pick](5076b4c7-4dfb-48e2-9da8-6da2400617c4.md) · *ft*
+- [Letter: Con­sump­tion has to fall for cli­mate crisis to ease](ad217eee-28c7-4bf1-9188-8616decbbad8.md) · *ft*
 - [Letter: Declin­ing fer­til­ity is no sur­prise in our aggress­ively male world](7c0357c2-0341-4900-89b4-42cf5505f9c6.md) · *ft*
 - [Correction: Jacob Young](f2346cd7-a89e-460f-8d73-23b361ef1257.md) · *ft*
 - [KKR raises record $6.4bn for Asia fund in infrastructure rush](c25c33c7-f24c-4a1e-bce0-fa7dd8fc49fb.md) · *markets*
@@ -19,6 +20,7 @@
 - [Germans push back against extremist AfD](18234d8f-c025-44fc-8241-d78e02798383.md) · *ft*
 - [Franklin CEO says ETFs will probably cannibalise some mutual funds](07ce9cd5-f3c4-4a61-9339-d8a46a24df4f.md) · *markets*
 - [Jay Powell pushes back on investor bets on imminent rate cuts](5a182f1b-695e-4a55-ba78-6b46b0658f91.md) · *ft*
+- [Entangled Pasts, Royal Academy review — a triumphant and surprising showcase of black art](be1aa4aa-b5ea-4f8a-9f70-8a4ba8122de7.md) · *ft*
 - [Transcript: Germans push back against extremist AfD](93735713-1e86-4d19-a7a0-c72d16ee75bf.md) · *ft*
 - [Pitcairn: an island on the edge](0f980c92-34c8-4d0d-8a05-a5c488a62588.md) · *ft*
 - [Sacked Endeavour Mining chief faced sexual misconduct claims](59f1e2b0-5b83-41ae-967a-aff60d677933.md) · *ft*
@@ -27,6 +29,7 @@
 - [Parasol Against the Axe by Helen Oyeyemi — a literary labyrinth](f289b7c5-cec6-42c7-843d-32d9e6854430.md) · *ft*
 - [Float Up, Sing Down — delightful day-in-the-life stories of small-town America](970fc387-288e-480e-9a6a-d4fc3ee898dd.md) · *ft*
 - [EU leaders ‘cautiously optimistic’ on deal with Viktor Orbán over Ukraine](d61ccd8c-42b5-4735-a206-64c29d4f80a7.md) · *ft*
+- [The Elon Musk pay dilemma](be79d91a-798c-489f-8cdc-2563719f2da1.md) · *technology*
 - [My left-field investment ideas for 2024](4236fe08-3c86-4227-a187-d823ba7ae596.md) · *equities*
 - [Europe’s financial sector is a drag](68ca6eb3-082f-4bea-b05e-741c4a214b40.md) · *equities*
 - [Viktor Orbán: what is the endgame for Europe’s chief disrupter?](e158834e-1860-4dee-9d2f-3458ec71f287.md) · *ft*
@@ -35,8 +38,10 @@
 - [China’s Xinjiang aluminium boom exposes global carmakers to forced labour](e06411d1-5237-414e-9dec-0ef908f40ca3.md) · *ft*
 - [Ovaries are an enigma that could unlock human lifespan](9599c28e-aa49-46fe-ace9-266bd4fe1023.md) · *ft*
 - [Trump campaign spent more than $52mn on legal battles in 2023](6383fe12-63db-4fb1-81dc-a4ccccda3dab.md) · *ft*
+- [How Orbán’s intransigence has pushed the EU’s patience to breaking point](f719a0df-2b3d-4ba0-846f-781147505dcb.md) · *ft*
 - [FTAV’s further reading](00a9ef06-be22-427b-a864-dddcb1b90b57.md) · *alphaville*
 - [The Fed won’t be rushed](775ad35c-dfa7-4628-8ff4-2889236b08c2.md) · *unhedged* (markets)
+- [US office building losses hit Japanese lender Aozora](9efb8776-ff46-461a-84b8-7211c9568e1c.md) · *ft*
 - [BNP Paribas shares fall after downgrade to profit target](3b7d1f61-65c2-4a02-97e2-1b916b13d08c.md) · *ft*
 - [SK Hynix to build advanced plant in Indiana in boost to US chip self-sufficiency](080fb826-a966-44e7-bae5-7dbf525df1fb.md) · *technology*
 - [Tesla shareholders will vote on moving incorporation to Texas, says Elon Musk](e43d5886-1f65-466d-ba4b-9f7b242a2573.md) · *technology*
@@ -52,6 +57,7 @@
 - [EU agrees €50bn support package for Ukraine](154564aa-6e16-480f-a42b-bbafb4227413.md) · *ft*
 - [UK justice minister steps down after death threats](ced49313-f02d-4722-b227-ca32b11eff0d.md) · *ft*
 - [The Last Dinner Party: Prelude to Ecstasy album review — ornate debut lands amid hype and controversy](0bc873e8-b830-4572-bd6b-17a0d3b81f74.md) · *ft*
+- [Lessons from our past inflationary episode](cbf70c5d-c490-4f05-bc1a-0fe0cd44b7c1.md) · *ft*
 - [The education exports that governments would rather ignore](9c619676-6023-4a1d-a6f5-2c47dc655af4.md) · *ft*
 - [‘Benjamin Netanyahu — yes or no?’: the looming choice for Israeli voters](d5693fc7-7c13-4509-a45d-db14423dfe77.md) · *ft*
 - [Why are nuclear power projects so challenging?](6d371375-b7be-4228-a3d5-2ad74f91454a.md) · *ft*
@@ -71,6 +77,7 @@
 - [Personalisation and the battle for customers’ attention](eae952f8-5290-449b-9447-b17b395e3643.md) · *technology*
 - [Ferrari profits boosted by bespoke car sales](f554f53b-7841-45f6-aab5-b4e12e963933.md) · *ft*
 - [Mr & Mrs Smith TV review — killer-couple remake has a breezy screwball energy](1b96c339-8176-4629-bd0f-2468db6786bc.md) · *ft*
+- [Full Disclosure: law firms, investigations and crime unwrapped](db2624a7-e7df-402f-b164-5f552ff40735.md) · *ft*
 - [Big tech killed the internet — blockchain can help revive it](775a9133-1367-42ed-b1a7-ba10b31229c8.md) · *markets* (technology)
 - [Red Sea crisis pushes up delivery times for European manufacturers](6c114551-9689-4a3c-b1cc-71790853c636.md) · *ft*
 - [MPs pass legislation aimed at reviving Northern Ireland executive](281d3630-020b-4673-965c-6bae879dad0a.md) · *ft*
@@ -86,6 +93,7 @@
 - [FirstFT quiz: the week in news](c920a8aa-3ece-4cee-aa5e-4f702a5d3aff.md) · *ft*
 - [Tesla is five times bigger than all the public companies in Texas](0dcf5137-524a-4ccf-9038-231f7cec7779.md) · *alphaville*
 - [EU carmakers’ strategic U-turns point them in the right direction](68feb5d2-2904-46c8-872b-7c7ad81cb00f.md) · *lex*
+- [EU leaders pledge more concessions to appease angry farmers](90a48881-db31-4132-8519-36c96ba7c513.md) · *ft*
 - [US to impose sanctions on Israeli settlers responsible for West Bank violence](60bef982-1e5e-4e3c-a068-687294554365.md) · *ft*
 - [Central bankers gear up for interest rate cuts](36024d6c-1a5e-4fe0-9394-e409dfaf305b.md) · *ft-view*
 - [NYCB shows why US regional banks are not trouble-free yet](85fc36e2-35a2-481a-9163-d814c63406a1.md) · *lex*
@@ -94,17 +102,21 @@
 - [IMF ‘very close’ to fresh Egypt loan deal, Kristalina Georgieva says](a80efad8-ce4d-473d-b656-7538e7389312.md) · *ft*
 - [Formula One’s Lewis Hamilton to join Ferrari from Mercedes](b6c42a25-b658-4973-886b-42f84d7921a2.md) · *ft*
 - [Will commercial real estate hurt regional banks?](e9ed70ad-7964-473a-b357-ae952faeb5ef.md) · *markets*
+- [‘Gutter-level’ talk: China-Philippines discord deepens over Taiwan](f0246816-0bac-4754-b85e-b1a7a9f1da38.md) · *ft*
 - [Meta shares leap 20% as investors cheer dividend and $50bn buyback](6ff944b6-bae0-4253-85af-fcf9cd54987c.md) · *technology*
 - [Apple’s revenue growth clouded by worries about China slowdown](df857a23-cbd2-4ce3-947a-0efb86a09dc3.md) · *technology*
 - [Transcript: Will commercial real estate hurt regional banks?](526f4b7c-aa54-4f03-a937-689ec0a5a86c.md) · *ft*
 - [Amazon predicts cloud growth will gain steam as earnings bounce back](3bd6c1fb-66f8-406a-873e-49659133e0db.md) · *technology*
+- [FirstFT: Meta rewards investors with first dividend and $50bn buyback](490ecef0-5b54-4a39-94dd-8be8ffee7a00.md) · *ft*
 - [Man Group retires GLG brand as new chief hones credit strategy](70855db1-a834-42f8-9f94-7becd2700ae3.md) · *markets*
 - [Donald Trump’s legal bill and Joe Biden’s cash boost: inside the 2024 money race](3d743072-cfe2-40d4-919c-8b09f048df65.md) · *ft*
 - [Correction: Embraer](ec6b51d2-ed85-4f93-ba95-35c4a055188d.md) · *ft*
+- [McKinsey and BCG accused of withholding information on ties with Saudi Arabia](f2938a10-39bb-4040-a786-00bc98e03061.md) · *ft*
 - [IMF chief confident in ‘pragmatic’ Milei despite setbacks](79b4e7e2-9b1a-4b1b-8ff6-efc6f1bd960c.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](003d086a-e7c2-44cd-abe4-730ec4cdec24.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](0243c175-8088-4e82-b138-12aa8a0cecc5.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](13d02d9b-19ce-48e9-827b-6c3683db45d7.md) · *ft*
+- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](1642c523-61f4-4cb3-ae0b-ab5f65e5bcbf.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](1eb7d81d-dd3e-427b-b759-161ab2a7d8a0.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](2b124e8f-ffb9-43a6-9b91-a52ec629b106.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](33676048-f83c-4f9b-a267-d232e2bc7a1d.md) · *ft*
@@ -113,6 +125,7 @@
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](5cb66616-8fd3-4a3b-a079-15f822caa83a.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](61a62f44-63db-4464-9326-cb267dad33e7.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](62d108eb-8c4a-4127-8957-08bcc6960071.md) · *ft*
+- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](65613d67-14ec-436a-a34f-6a4ca29b1f04.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](6cce4876-461f-4802-8a1d-fa789717a583.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](70996853-b1aa-4bbb-9133-3015cf33f834.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](86d6b170-551f-4db3-8e32-5125308242d9.md) · *ft*
@@ -128,6 +141,7 @@
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](b168b369-ce2f-4804-84cc-1b142cfd8251.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](ba381d6f-e57c-4c1c-bbff-f342d5b0fc76.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](bad6a1c5-6704-4120-96d1-16886daf102f.md) · *ft*
+- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](c11e018b-62bc-4e64-b17e-afe145cf30ed.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](c198fe5f-9ec2-4d8e-9904-63b22ae0d0a3.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](cf77d5d7-fbf4-4783-be96-bb970fa9f906.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](f2f50a75-8f14-459e-8667-14e665647a8e.md) · *ft*

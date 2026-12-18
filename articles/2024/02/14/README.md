@@ -1,6 +1,6 @@
 # 2024-02-14
 
-110 articles · [February 2024](../README.md)
+117 articles · [February 2024](../README.md)
 
 - [Letter: How much more can Rus­sian civil soci­ety take?](a5714b28-0ab5-444c-a6f5-f401806a8861.md) · *ft*
 - [Letter: Don’t ask Ukraine to give up ‘civil­isa­tional think­ing’](3b719a43-5fb5-4c7b-8598-61c62c0e869b.md) · *ft*
@@ -29,11 +29,13 @@
 - [What makes a literary city?](7dd861a5-c594-4a79-bb61-5136d0a5e900.md) · *ft*
 - [Why desperately needed aid is failing to reach the people of Gaza](d7bbd8c3-6c44-4687-a93e-48969d37373d.md) · *ft*
 - [Permian Basin deal wave heralds new phase in shale oil revolution](6ab6cdba-7f56-4803-a4f7-d30fc5b322cc.md) · *markets*
+- [Yoko Ono, Tate Modern review — the conceptual art pioneer gets her due](015b77ad-f3e0-450e-bef2-f7b213ed9e60.md) · *ft*
 - [Epicurean escapes: Alain Ducasse and Daniel Humm’s transatlantic adventure](99faf65a-505d-4576-b57f-d590bded2c76.md) · *ft*
 - [How to do climate policy in the age of the green backlash](2819b9f3-bec0-4537-b3e5-d28fcfb080f5.md) · *ft*
 - [Venezuela troop build-up breaches international law, warns Guyana](293236b9-8ba1-4c61-9c12-83a3fa8baaf5.md) · *markets*
 - [Europe’s most famed private equity dealmaker steps down](2c46416b-db95-4c82-b4e9-145aed350672.md) · *ft*
 - [AI hype has echoes of the telecoms boom and bust](dc47c5f3-9bd4-4da0-a5cb-c795efd14c9c.md) · *technology*
+- [Arm’s share price goes crazy](0fc3747f-38a6-465f-b230-88075a262908.md) · *ft*
 - [The Retreat: Another Death](b90ef7dc-d078-4e64-a9e0-63d8457bac09.md) · *ft*
 - [Transcript: Why Elon Musk is breaking up with Delaware](818a35fb-3965-4501-934a-dc22cb717a4f.md) · *ft*
 - [Why more defence spending protects Europe from Russia — and Trump](0b3cebba-0f90-4d2b-996a-d4ea5b22b377.md) · *ft*
@@ -65,12 +67,14 @@
 - [Brussels open to telecoms mergers to support investment](4f9d7709-a9ab-4118-80fa-4ba0243fa1a1.md) · *technology*
 - [Vijay Iyer: Compassion album review — from the left-field of contemporary jazz](6247f3dd-baf9-4d22-b689-e5d99ad27921.md) · *ft*
 - [Julian Perkins: From Handel’s Home: the Keyboards of Handel Hendrix House album review — original instruments for 18th-century music](316c75cf-f6a2-446f-a9ff-44449f0bc68e.md) · *ft*
+- [Idles: TANGK album review — shades of Radiohead as the band changes their sound](007628c9-1791-4e40-88c9-81572e104d18.md) · *ft*
 - [Hydrogen is starting to navigate the hype cycle](6bce7caa-79fa-442b-b218-11a9dfe30ab2.md) · *lex*
 - [The Lex Newsletter: Let’s make a deal](c3c95778-a4c5-4202-9cde-f4be93826b76.md) · *lex*
 - [Metamorphosis theatre review — Frantic Assembly bring rich physicality to Kafka’s story](7b14e23a-4029-4d91-b672-3014487b1776.md) · *ft*
 - [The Frogs, Kiln Theatre review — Spymonkey lavish new layers of absurdity on Aristophanes](cd5dd921-e765-4ee5-9cd0-5f63d370ab6e.md) · *ft*
 - [The Fed is needlessly delaying rate cuts](51415fa1-b0c5-4bca-9c05-9fe79d05ccb9.md) · *ft*
 - [US Porsche, Bentley and Audi imports held up over banned Chinese part](ab63cc9b-1c57-43d0-89c2-8f63e5c06eba.md) · *ft*
+- [Marx in London!, Scottish Opera review — puts the slapstick into socialism](1bf601f2-bb43-4654-b888-be79d8a672cf.md) · *ft*
 - [Palestinian Authority runs low on funds as Israel withholds cash](dbee2202-8064-48b9-991f-35b15eedbec4.md) · *ft*
 - [Lebanese and Israelis killed in cross-border fire](c9d4a868-9214-4d67-ada7-8667770459ff.md) · *ft*
 - [Even 50 basis points counts as progress for beleaguered Lyft](709bf1ae-cade-4a7c-adc9-624c06ee4ac7.md) · *lex* (technology)
@@ -101,6 +105,9 @@
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](79034400-b3a3-4beb-aa95-d72f3ee5a5bc.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](8b91b1d6-cf8a-43ba-9291-f316cb01d9a7.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](8dd8ef7e-ba3e-454a-a934-5faba23a7611.md) · *ft*
+- [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](8e066527-aaae-4079-8b61-9547239bfde8.md) · *ft*
+- [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](936af084-98d7-408f-aac0-c590d8fae780.md) · *ft*
+- [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](95895d06-0ee0-4598-a8e9-33219f0d692f.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](a58de260-c045-4f65-b0c2-a0f0b23307ef.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](a89884df-551b-46c3-b949-c4fc9683ead7.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](b65985d8-9e55-4264-a654-5cb15fadb0c2.md) · *ft*

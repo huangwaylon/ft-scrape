@@ -1,6 +1,6 @@
 # 2024-02-10
 
-38 articles · [February 2024](../README.md)
+40 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,652](4e1279f6-8b8a-4253-8a93-5756791075df.md) · *ft*
 - [FT Crossword: Polymath number 1,269](973a5fa9-4f60-4f73-8f6b-66714159b198.md) · *ft*
@@ -38,5 +38,7 @@
 - [Latin America’s private sector is failing the region, economist Mazzucato warns](7634a92f-ef08-4416-824a-f1baba39bd31.md) · *ft*
 - [Anatomy of a coup plot: how Brazil’s Bolsonaro tried to cling to power](97582a42-cad7-467a-8f52-9b02d6d5dc16.md) · *ft*
 - [US lenders’ debt to shadow banks passes $1tn](aaf74ab1-0dc0-4965-92d5-87aacaa8fc30.md) · *markets*
+- [The Body Shop set to appoint administrators for UK arm](d0e38bd0-ccab-4cd7-8af2-10a881d1e647.md) · *markets*
 - [Israeli air strikes hit Rafah hours after Netanyahu ordered evacuation plan](1b973525-0717-4f2b-afe8-79d66c230287.md) · *ft*
 - [Key Viktor Orbán ally resigns as Hungary’s president in row over criminal pardon](a1280cd0-42af-41f6-b307-fe06fe467acb.md) · *ft*
+- [HMRC gave Fujitsu £1.4bn in new contracts after landmark 2019 Post Office court case](f1441d41-795a-4b29-a63a-a425b268abe3.md) · *ft*

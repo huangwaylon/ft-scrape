@@ -1,6 +1,6 @@
 # 2024-01-24
 
-156 articles · [January 2024](../README.md)
+165 articles · [January 2024](../README.md)
 
 - [Letter: Beijing mis­rep­res­ents the Taiwan situ­ation](afaf09de-d3a6-4169-b824-c8fd086a45c2.md) · *ft*
 - [Letter: Skilled editorial judgment or mere happenstance?](4d06ed0b-9f8b-4768-becd-e1b8bccd1151.md) · *gillian-tett*
@@ -9,6 +9,7 @@
 - [FT Crossword: Number 17,637](34cbf954-2ff5-4a54-819d-879a7d550e4e.md) · *ft*
 - [Letter: Time to dial back rhetoric on international students](2231fa1d-c577-4e0a-86cd-4b2ccf76a7d1.md) · *ft*
 - [A crash test scandal is prompting changes at Toyota](a80a4f30-610e-4445-b865-134f969d61d6.md) · *ft*
+- [Letter: UK political horrors should not blind us to EU failings](24469ff3-1568-4e2b-b62a-051d35f23d03.md) · *martin-wolf*
 - [Letter: Robotics in care sector — Japan shows China how](86626289-4ea6-4a11-833b-bc52d711e681.md) · *ft*
 - [Letter: Why the airline business is unsuited to theory of the firm](67b2fdba-1e15-4bb9-a039-b7ab1a9dd162.md) · *ft*
 - [Donald Trump wins New Hampshire primary but Nikki Haley vows to fight on](de864afd-03c6-41a4-9d05-c32eef96598b.md) · *ft*
@@ -48,6 +49,7 @@
 - [Why Belgium wants ideas from big business on how to fix the EU](9ac10121-ed51-4be0-92f4-7e2d49ab8bb2.md) · *ft*
 - [The quantitative ‘climate change’](6a38a189-70af-4c58-b24b-dbae36d8da8d.md) · *alphaville*
 - [Nuclear power generation to reach record high next year, IEA forecasts](efc8117b-2754-4153-8d45-2956708966e5.md) · *ft*
+- [Dollar’s drag yet to be felt](3cf12cfd-88f3-470f-a620-cd24e7eb47bb.md) · *unhedged* (markets)
 - [Abrdn and Baillie Gifford axe jobs as asset managers step up cost-cutting](a81b5761-2836-4c99-9188-93bde8fadc45.md) · *markets*
 - [Royal Mail could cut deliveries to 3 days a week, says Ofcom](ee0c621f-f4c3-4292-9d8a-07af6dcf9416.md) · *ft*
 - [Bill Ackman and wife Neri Oxman buy stake in Tel Aviv Stock Exchange](4eb0438d-1ff2-43f7-a851-354dc07136ac.md) · *ft*
@@ -64,6 +66,7 @@
 - [Fantasy M&A is back again, again](57fea026-f09d-42d7-a33e-00c4542e6dc2.md) · *alphaville* (markets, equities)
 - [UAE denies sending weapons to paramilitary group in Sudan war](8e211c5d-0e2e-4e01-b1e6-b13852485b67.md) · *ft*
 - [German rail network at near standstill as drivers begin six-day strike](62d6e99e-c561-4c8e-bc30-a5b837bfc5df.md) · *ft*
+- [Moscow blames Kyiv as Russian military plane crash kills 74](4496fc3b-77e7-49d9-9139-fa5c61762c12.md) · *ft*
 - [UK government eyes AstraZeneca factory expansion deal](d9916629-af1e-421e-a9fd-faa3ea767beb.md) · *ft*
 - [UK business activity grows faster than forecast](c310d0f0-a75f-4609-8207-feddf619c9c5.md) · *ft*
 - [China cuts bank reserve ratio to boost growth as sentiment sours](f61644b1-84c1-4bc0-bb98-6ab1178c35bc.md) · *ft*
@@ -76,6 +79,7 @@
 - [Metro Bank’s Colombian billionaire owner takes board seat](c9a2e96c-9317-4b04-8ad2-7e4ee14f3ef6.md) · *ft*
 - [UK government set to drop forced mediation plan for separating couples](1ff9a230-d30b-4b43-9ec8-3353586bb0b6.md) · *ft*
 - [Swiss financial regulator appoints outgoing ECB director as chief](3f7ba2f5-e532-4bc8-afb3-60b22201e12f.md) · *markets*
+- [Cash-strapped English councils to get extra £600mn](2b52104c-b3a1-4e2e-a3f7-39c23ad7d7b8.md) · *ft*
 - [Masters of the Air review — Steven Spielberg takes to the skies with prestige TV spectacle](f4d60601-b87c-4cc6-8fce-33bab0d26b0f.md) · *ft*
 - [Abrdn’s patchwork repairs may not save fund management creation](557962f5-07bd-4c78-9062-6e66d94b130d.md) · *lex*
 - [HMRC vs action figures: the face off](5af5b182-349a-4a25-b4fb-4551908f2b3f.md) · *alphaville*
@@ -85,6 +89,7 @@
 - [The Lex Newsletter: awaiting the boom in cyber security](106b3356-4b17-4437-b5f0-806258006fb6.md) · *lex*
 - [UK billionaire Joe Lewis pleads guilty in US insider trading case](38095abb-f83d-41ff-a461-5f47e6d3c0fc.md) · *markets*
 - [Feud between Poland’s Donald Tusk and Andrzej Duda intensifies over presidential pardon](59576dc9-2cbd-426f-b4c3-bcb616f95fe0.md) · *ft*
+- [Carnegie Hall’s ‘Fall of the Weimar Republic’ season opens with high-intensity performances](3425ff88-52a2-4033-9daf-5206f5b8aa68.md) · *ft*
 - [Israel demolishes buildings to create buffer zone within Gaza](0694ab13-a291-4b4a-81c2-53ec91ae1cad.md) · *ft*
 - [Savers at risk from UK’s pension ‘pot for life’ plan, industry leaders warn](2e40d372-f92a-4c45-a8b7-4766e1dd7e7e.md) · *ft*
 - [RedBird IMI takeover of Telegraph faces fresh scrutiny over proposed structure](281d151f-1e7a-45e4-b6c4-be474b936e4b.md) · *ft*
@@ -99,12 +104,14 @@
 - [Testing times for nuclear power](b88d9c3c-24ca-42ab-8d69-d6d70b2dd5c0.md) · *ft*
 - [Multinationals urge Janet Yellen not to let politics stop US Steel deal](ce6ab440-48d5-46db-8fae-81b2ef3938f8.md) · *ft*
 - [The world must start to prepare for Trump 2.0](c4f09932-bee6-4476-a60f-ace5c23e4390.md) · *ft-view*
+- [Rishi Sunak braced for further rightwing rebellion after resignation call](fe096a3b-c6ee-4407-a15f-ee431191b11e.md) · *ft*
 - [Chile takes first step towards reforming private pension system](3ba24520-a7a7-4771-a90c-a459df0f1958.md) · *ft*
 - [Post Office told UK government it would oppose appeals by half of convicted sub-postmasters](14053ab4-b357-4d58-86b6-845f6d6158b0.md) · *ft*
 - [France presses UK to help fill multibillion-pound hole in nuclear projects](3320c06e-7ce3-4a6b-ab22-4b8201a4cfca.md) · *ft*
 - [Anything can be a PFASt-growing industry](cf9a2df4-49bd-4c00-8e71-cf192563df0f.md) · *alphaville*
 - [Tesla shares drop 12% after sales growth warning](b37912bf-6f01-4393-85cc-df064332b10f.md) · *ft*
 - [Donald Trump’s big New Hampshire win hides White House electability issues](ec5f680d-01e8-4170-914b-28c0e08b3aee.md) · *ft*
+- [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](0768803f-5f7d-4b4d-b753-7b6c07a57f57.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](07ed2034-f6f8-43d6-9a9f-7af4bb2e94bf.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](127fad28-84e7-47e2-968b-45bebb9ed598.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](1c0b0efd-b57c-414b-b3f0-f4dbd65a8a0f.md) · *ft*
@@ -144,10 +151,12 @@
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](bd642d7f-1f2e-4f64-871c-932cf808679f.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](bd8b821b-dac8-4f3a-9c8f-3e6c96680796.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](bee10b13-5fcf-4f3a-b456-fdc9927d4ed9.md) · *ft*
+- [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](ca16a1fb-a7e0-43fa-ae88-000ffe5ccda4.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](ca6bb33e-f798-4dd1-a077-3d03e34904f2.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](cd061211-70ab-4149-af11-172eede9a12f.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](d039e81c-086d-4b51-a4dc-6634ae4c4999.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](d03f6942-3a74-4619-99d9-f4b2c5b57950.md) · *ft*
+- [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](d16f8c19-6a73-4014-a148-7e8471a7b520.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](d94855b3-6d5b-45c0-827a-9691c8e70641.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](da5beb12-c838-4908-be10-3d966b33556a.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](e0a33a2c-a877-4126-bf0f-ff2762cf6784.md) · *ft*

@@ -1,8 +1,10 @@
 # 2024-02-24
 
-37 articles · [February 2024](../README.md)
+41 articles · [February 2024](../README.md)
 
 - [FT Crossword: Polymath number 1,271](3aaff436-e95a-4071-8c87-ab63680cd7d6.md) · *ft*
+- [FT Crossword: Number 17,664](aa916811-1cbe-4a09-b767-60ff0c105e1f.md) · *ft*
+- [Will retail investors back Japan’s stock market breakthrough?](f82b7769-5b03-4208-8e1f-b9b0554e2eea.md) · *markets* (equities)
 - [How the 92-year-old snackmaker behind Biscoff captivated Gen Z](b863779f-1afc-453e-946e-805d6cb2063c.md) · *ft*
 - [Lynton Crosby’s CT Group accused of supplying forged records in court disputes](512d879c-1e98-44be-822e-1efd46b15ca3.md) · *ft*
 - [Swamp Notes: Trump’s legal troubles](73ac8f9a-a200-4977-83c7-453a7ca568f2.md) · *ft*
@@ -18,9 +20,11 @@
 - [Artist Sayre Gomez: ‘For me, it’s always a conversation between painting and photography’](397ea7b6-a228-4051-97af-15ad4f95fe32.md) · *ft*
 - [Los Angeles’ artist-run spaces offer bold ideas and mutual help in a precarious market](b76b75b7-fea4-447b-9852-1e7043fc5883.md) · *ft*
 - [The great golden syrup rebrand should have leaned into the weird](8dcc2e72-a482-4451-8e18-2e199408af1d.md) · *ft*
+- [‘Stealth’ expats fail to keep HMRC in the loop](13fded41-7f7c-4c11-9c63-995bef9f06b6.md) · *ft*
 - [Can a friendship app cure loneliness?](a468b87b-3d30-4518-b4ec-fea94f67e65a.md) · *ft*
 - [House museums #56: the Museum of Innocence](fa3ff057-cd1a-4130-98ff-b70e7f132161.md) · *ft*
 - [Holiday rental curbs won’t stop complaints about Airbnb](724e57d5-5bbd-457a-8441-7cd5594ae980.md) · *lex*
+- [Lawyer John Quinn on supporting the LA art scene: ‘It shows us back our city’](a4688b1e-1fa7-4d72-8eb4-d5548a9c39cf.md) · *ft*
 - [What Beaune does best](7f38e57c-8949-495c-a796-c653d47d02cd.md) · *ft*
 - [The strange marvel of China’s stone feasts](1cfab901-d916-49c7-9ada-be30d01a17b7.md) · *ft*
 - [Overheard in the newsroom: discoveries that could change the world](81dceec1-8ded-4275-9a20-ee9896b82b3e.md) · *ft*

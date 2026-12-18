@@ -1,6 +1,6 @@
 # 2024-01-17
 
-146 articles · [January 2024](../README.md)
+155 articles · [January 2024](../README.md)
 
 - [Letter: Professional upskilling is challenge, not joblessness](1bc26d10-fb0b-4dae-9aeb-bb252b87b48c.md) · *ft*
 - [FT Crossword: Number 17,631](4eed0ba9-87b7-4e00-a723-f5d443d5a641.md) · *ft*
@@ -10,6 +10,7 @@
 - [Letter: Evid­ence that Covid affects life expect­ancy is unclear](bf812d17-86dd-445f-a4c1-00ea59687dd8.md) · *ft*
 - [Letter: Brexit boosterism seems at odds with other data](4ec71b3e-2113-4c3f-a47d-7fa639237156.md) · *ft*
 - [Letter: Legal case has lessons for publishers and Big Tech](2f6fd0e5-4ff8-425e-af54-1cfd5ae949e3.md) · *ft*
+- [Letter: So far, no intervention has been effective for obesity](f29f4c85-8e4a-4f8e-bd9e-de5e75dea176.md) · *ft*
 - [London and other UK cities unprepared for effects of climate change](093e77d5-8301-4109-8739-00f822ab15e9.md) · *ft*
 - [UK warns of growing risk to global supply chains](3fa84e23-a63f-426b-9bb2-a7fd25bb8aef.md) · *ft*
 - [Letter: Whitehall needs informed dialogue, not new letterheads](c37928aa-a90e-4107-8e38-1e7e5707beb9.md) · *ft*
@@ -29,9 +30,11 @@
 - [Wage growth slows in world’s major economies](98e8021c-5849-4367-887d-4050de1746c3.md) · *ft*
 - [American style and what it says about class](0cdb2dfb-94f8-48c5-b14d-da416363b09c.md) · *ft*
 - [Investors raise billions to buy discounted stakes in start-ups](72ef0c38-c2c1-44cd-89a4-18d2ee585a3f.md) · *equities*
+- [Geopolitical risks overshadow economic optimism in Davos](d6efc1f0-a1fc-42fb-b9b6-22728b3b6fe5.md) · *ft*
 - [‘Making rich people look richer’ at Milan men’s fashion week](06a232ce-c300-452e-9a00-df00ae2fc87f.md) · *ft*
 - [Pepsi vs Carrefour: a battle inflamed by French retail rules](752e1aa1-6818-4402-aa8f-ed01ea9ad7eb.md) · *ft*
 - [The music industry’s fightback is picking up rhythm](a27ffa0a-e8d2-45f6-ad50-a21c41ea1537.md) · *technology*
+- [Nikki Haley steps up attacks on Donald Trump as Republican race moves to New Hampshire](fb957511-2695-44fd-8ed7-70e1d4e210ac.md) · *ft*
 - [What the west forgot about democracy](f5fc04dd-6885-4835-8d5a-b07a344d51ee.md) · *ft*
 - [Terence Blanchard and Kasi Lemmons on making movie – and music – magic](4e8f9926-57ff-484e-bc5c-0cba5fec9142.md) · *ft*
 - [US bitcoin ETFs pull in $871mn in first three days of trading](07ae8c61-4ba0-4364-b6be-2765f007a093.md) · *markets*
@@ -68,6 +71,8 @@
 - [A Jeremy Lee dinner party menu — pheasant pie, anchovy crostini and a big pudding](caaa7b6f-8652-49fd-b5d8-bc40fedfe3e4.md) · *ft*
 - [Iran attacks jihadi group in Pakistan](5612db59-500a-49b0-9db2-eb7e1be2459d.md) · *ft*
 - [Saudi Aramco beefs up venture capital arm to diversify from oil](5e9e55a1-be8a-4c9d-ac29-c0d1de1b8da6.md) · *markets*
+- [888 warns of profit hit from AI and marketing costs](f72bc8d8-9d15-4906-abaa-4dae7986435b.md) · *ft*
+- [Li Qiang hails China’s friendly ties with Ireland as a ‘good example’](f697abac-eb79-44cc-a70e-7bb260509a6f.md) · *ft*
 - [Joe Biden’s invisible Palestinians](90fb3df1-521d-45e8-b130-2a7efc8611ff.md) · *ft*
 - [Atri Banerjee: ‘The great joy of theatre is, it’s the most political of art forms’](08d4441f-266b-41df-a67d-fda4b5adf04e.md) · *ft*
 - [EU lawmakers revolt against Brussels caving into Viktor Orbán’s ‘blackmail’](673c617d-b50e-4c5b-941f-a6118717985f.md) · *ft*
@@ -81,11 +86,14 @@
 - [The lengths Berlin renters will go to in order to find a home](83316182-2f25-4006-99e6-b567fd94e5fd.md) · *ft*
 - [Revolut calls on High Court to throw out lawsuit over account closure](8763fa89-4269-4286-91d1-678cb71cde12.md) · *technology*
 - [Immigrant stories make visually stunning theatre in Kin — review](0308b915-64ad-4370-a056-83e1b81d6379.md) · *ft*
+- [Central Banks with Chris Giles: a must-read on monetary policy](fcd71d42-4f9f-4bd2-873f-2ff10a4c9cec.md) · *ft*
 - [DeepMind approaches gold standard in complex maths in latest AI breakthrough](c4153a8e-8eeb-4000-b16e-fa09c828bd72.md) · *technology*
 - [Moody’s points to further pain after surge in corporate defaults](6550842b-1225-4cd2-96ef-dbc97ea60a9a.md) · *ft*
 - [An annotated BP share-price-to-bid-speculation chart](84a72d40-0b0b-49ce-b764-2c4c25b5127d.md) · *alphaville* (markets)
 - [Amazon expands US sports footprint with Diamond streaming deal](3fc0ae6f-8558-4378-8e1d-45ab99ed17a9.md) · *ft*
+- [Hot property: five homes for sale in Edinburgh](c9dad608-f2c6-463d-8ace-f8d23acccee0.md) · *ft*
 - [How to master conflict at work](2ea371dd-45d8-485d-ae48-45f6623db5ea.md) · *ft*
+- [Argentina’s Javier Milei says west ‘in danger’ in fiery Davos speech](f9b47684-6f25-4d72-ba8b-a32051489b8e.md) · *ft*
 - [BlackRock is betting that governments will blink first on infrastructure](fb9bf87e-3587-43cc-9897-e8fa39c7b8d4.md) · *markets*
 - [Rwanda bill rebellion takes heavy toll on Rishi Sunak](e5ac577b-bf1d-4ef3-b17f-6c2091bf9437.md) · *ft*
 - [Hedge funds crash and burn in JetBlue/Spirit fiasco](2f897255-6bf0-4456-a4bf-47f116a968fa.md) · *lex*
@@ -148,3 +156,4 @@
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](ea3142f0-6578-44c5-b294-e1c9dd753251.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](ec59fda7-db78-4bc9-9bc2-a42d2ed0a5da.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](ec740794-fad5-4328-ac2b-ef4f384e6cfb.md) · *ft*
+- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](fa763ab8-bf34-429b-a27b-6f9aabf30113.md) · *ft*

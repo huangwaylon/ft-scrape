@@ -1,28 +1,39 @@
 # 2024-02-27
 
-95 articles · [February 2024](../README.md)
+115 articles · [February 2024](../README.md)
 
 - [Letter: It’s the meme that won it](10b67ba9-5daf-4584-879b-ac133543ffb6.md) · *ft*
 - [Signs of more stress among China’s smaller companies](a6065e3e-67be-4406-86ca-dec27d67218d.md) · *ft*
 - [Letter: Why del­ist­ing isn’t a sign of Lon­don mar­kets fail­ure](afc32bf3-bbe2-405d-9932-b1cb9e261f4c.md) · *ft*
+- [Spending on UK social housing will ‘save taxpayers money’ in long term, study finds](f44bba97-fd52-4068-a370-3f3561219849.md) · *ft*
+- [UK tax burden to hit record high regardless of Budget, analysis finds](ec845f58-890a-4e48-99df-2993b92bb37a.md) · *ft*
+- [UK food inflation near 2-year low, data shows](50580d1c-6a41-42f6-b14e-9d19b449c391.md) · *ft*
 - [Letter: Cash-bal­ance pen­sion plans flat­ter to deceive](51d20485-255c-44b0-8bc8-622178af38ef.md) · *ft*
 - [Macron says sending western troops to Ukraine cannot be ruled out](83b8a80d-ab22-47fc-bbbb-6b1fd9df68ba.md) · *ft*
 - [Adani answers Modi’s call to arms](b7fb79de-9bcb-4ba9-b0bb-2c1b6fe088d9.md) · *ft*
 - [FCA plans to name firms under investigation in UK deterrence drive](10740c84-d316-43d5-8ce2-5076cd2d403c.md) · *markets*
 - [Best of Money Clinic: How can I improve my credit score?](b4388631-cec8-40d4-bc96-6e8e4e8dc499.md) · *ft*
 - [Sweden set to join the Nato club](0f210bf3-6e6b-4c9e-a091-7c56f6627c70.md) · *ft*
+- [‘Naive’ Europe must spend more to deter Russia, says Danish PM](cfbb9311-74fb-411e-b029-f5145785c332.md) · *ft*
+- [Our experience with Russia holds lessons for future sanctions](784eae1d-1fb8-455b-b3d3-2ddc4715499d.md) · *ft*
 - [The secret of a bestseller? Why word of mouth beats algorithms](2faaddfb-3136-4269-8100-5b6c13c3a325.md) · *ft*
 - [How UK regulators are missing a chance to make the best of Brexit](07c98087-3914-4107-a6ee-56cc4086459e.md) · *ft*
 - [Transcript: Sweden set to join the Nato club](ac0d8ea0-6f68-4bef-803a-b95a7eb737b3.md) · *ft*
 - [Ryan ‘Mr Lyan’ Chetiyawardana’s favourite bars around the world](2c1c43d3-4aed-4bd2-9273-c86b9968603b.md) · *ft*
+- [‘Made in Ukraine’ subsidy scheme to boost war economy](ece5fe61-609a-4e60-b532-3cb96162d4b7.md) · *ft*
+- [Spa wars – the race to be the best retreat in the world](fe28ecc2-601a-4211-bcc5-b684d57519e7.md) · *ft*
 - [Oil and gas profits triple under Joe Biden even as industry decries him](aebdb5ac-7e97-425e-8af3-e086488255c5.md) · *markets*
 - [Joe Biden and Donald Trump head to Texas as immigration debate heats up](8f7b855a-b57e-4897-b0df-d358fde97581.md) · *ft*
 - [Accor in talks with Dubai Holding to fund Orient Express superyachts](3982a19b-a736-4643-8217-3333fba2dc71.md) · *ft*
+- [Take part in our survey: Best Employers Asia-Pacific 2025](905243b9-e9fc-406a-8545-b739719d55a7.md) · *ft*
 - [Europe’s solar crisis will cast a long shadow](7127f8c5-2cc2-4cd6-9125-0e75e647d154.md) · *lex*
 - [There must be more to the news than the death of an owl](6eb2bd4f-14ac-490d-9fbb-c490eeb26411.md) · *technology*
+- [Why Denmark’s PM thinks Europe’s left must be tougher on migration](e79a6c10-b11b-4f08-93e6-7d5eb1eeeb3c.md) · *ft*
 - [FTAV’s further reading](e62bb56b-a5b2-4985-a8c6-c57dffb01645.md) · *alphaville*
 - [How to get around Russian reserve seizure nervousness](69cc8402-7450-4965-9453-c717ba3a64eb.md) · *alphaville*
 - [EQT raises €22bn for private equity deals](dcdd3a1b-85f8-4571-a2b8-b38f1e5fb9d0.md) · *markets*
+- [Abrdn chief rules out breaking up asset manager](ae17e6af-dec4-4851-9a10-f8560f79207e.md) · *markets*
+- [ARK Invest’s ‘seemingly outlandish’ economic forecasts](d8112360-81e6-468e-a1dc-584b7d4797d8.md) · *alphaville* (markets, technology)
 - [Wirecard whistleblower slams new German law as too weak](99fde39f-a69d-4fde-a241-73e0e9b633be.md) · *ft*
 - [Jailed militant becomes ultimate bargaining chip in Israel-Hamas hostage deal](3a132e86-5f98-4f49-87dc-0fdc20b06fd0.md) · *ft*
 - [Shein could boost falling expected valuation with London listing](2bb5e1bf-2b70-48d6-a360-2b6a3857d8ef.md) · *lex*
@@ -31,17 +42,20 @@
 - [First fall in eurozone loans for five months dents recovery hopes](1679e158-e727-4458-b4a1-7c36f610eea7.md) · *ft*
 - [Scenarios won’t transform economic forecasts](557828c8-652d-42cd-a228-7c8d399c1e74.md) · *ft*
 - [The EU must accept that threats to economic security come from all directions](4ac30222-2d15-4d4a-a025-9e5793157610.md) · *ft*
+- [‘Super cartel’ member sentenced to life in Dutch prison](c0dd3833-c348-47a0-801f-771e486203b8.md) · *ft*
 - [The problem with America’s politico-entertainment complex](61829797-170b-4194-8579-35b9b8f71887.md) · *ft*
 - [Final Fantasy VII: Rebirth game review — a remake that lavishly upgrades the original](6b10eaaf-dd82-4f05-ac89-8ea8055e06a0.md) · *ft*
 - [Barclays offloads US credit card debt to Blackstone](5a896313-058e-488c-b38f-c7e2d063ac2a.md) · *markets*
 - [Shein considers London listing if US IPO blocked over ties to China](d24cdc53-3a3b-4fa8-97f9-5fb48989779d.md) · *markets* (technology)
 - [Big Tech’s jumbled AI portfolios tell a story of self-preservation](f91512fe-093e-42d8-8883-b0b9dc22921b.md) · *lex*
+- [Labour vows to be ‘laser-focused’ on net zero despite £28bn U-turn](ba299d26-84de-4285-882a-900d52833c1d.md) · *ft*
 - [Ask a Stylist: how to wear scarves](3133720c-738a-426f-a450-626d8ff2a42b.md) · *ft*
 - [Donald Trump tightens his grip on the Republican party](b61d5a6b-c148-4801-9581-e2054a500f1b.md) · *ft*
 - [Germany rebuffs Emmanuel Macron on troops for Ukraine and tells Paris to ‘supply more weapons’](10df6f24-7ce6-407f-8509-76c65ec6e740.md) · *ft*
 - [Russia jails activist as Kremlin widens crackdown on critics](7e69a3e4-b3df-449c-ac66-89e59271d9a8.md) · *ft*
 - [Does alcohol + rap music = an investment case?](e2c3c377-1178-48e7-a368-03a37dacb9a7.md) · *alphaville*
 - [In America, there is finally good news on the anti-money laundering front](131ba949-57b4-452d-84fc-2657689e3f10.md) · *ft*
+- [Nigeria raises interest rates to 22.75% in first meeting since July](708812c0-34a3-469e-ada5-038ff0f48831.md) · *ft*
 - [Carlyle hires ex-Goldman commodities analyst Jeff Currie in energy push](808c521c-4f1c-4409-97c5-88e90f3ec389.md) · *markets*
 - [Goldman CEO warns against overconfidence about US ‘soft landing’](c0eca3e1-ac8c-477d-bc17-6df2c5ef0417.md) · *ft*
 - [CRE and systemic risk](6e5ca9fb-37ff-4334-99f6-24a970c4cc0d.md) · *alphaville*
@@ -58,9 +72,14 @@
 - [Transcript: Three markets, three highs](a6e7d073-a027-4e79-83ba-0c6efcc50e75.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](026e4b9e-38b7-4c3b-81f1-1cb56e4c7732.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](032fc8bd-b259-48e9-ab24-9a3f22e1757c.md) · *ft*
+- [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](0c24cea1-6620-4cef-8435-68a96af675a3.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](10fbc706-3741-411e-b071-520072de16f2.md) · *ft*
+- [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](2099145b-d45f-4710-a7eb-f063fc6a5264.md) · *ft*
+- [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](279e9422-6416-41d3-b526-3847c7002e34.md) · *ft*
+- [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](2e71b3c0-a6b3-4ea5-a3a1-b4547c4063d4.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](3c1db680-c499-4c84-9021-3b697a57b2ab.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](3c499e55-1394-4e02-860b-7731945a9fc4.md) · *ft*
+- [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](3c6548ae-8a81-423a-ab6a-2da4024b312d.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](3d012530-a0fc-48ac-a9b3-eac84ff7493c.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](42ffc66b-04cf-44f1-a8a2-d359705d76b6.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](5df29e8d-e3d6-4656-a911-f39679000b95.md) · *ft*
@@ -97,3 +116,4 @@
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](cc811ed5-55cc-41c8-9a90-247ec2f4acf7.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](e0e2a57d-498e-47c4-8fa7-ccca670fd484.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](e805a2d4-2164-4b89-b35e-9446e45291d3.md) · *ft*
+- [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](f12944fd-9baf-445c-b9da-fe2c10dcfeba.md) · *ft*

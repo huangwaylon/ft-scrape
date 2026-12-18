@@ -1,11 +1,12 @@
 # 2024-02-12
 
-102 articles · [February 2024](../README.md)
+109 articles · [February 2024](../README.md)
 
 - [Sport and the city: skiing, cycling and running in Tokyo](5bfe0f2b-de8b-4b66-bb7d-3aeaa6fd6c22.md) · *ft*
 - [It pains me to say Hong Kong is over](27a2c28e-d28b-444c-97fd-4616ed32c675.md) · *equities*
 - [Rwanda bill flouts UK’s human rights’ obligations, MPs warn](9baecf78-39a4-4460-a466-413c27a5839f.md) · *ft*
 - [Correction: L’Oréal’s 2023 rev­enue growth](af61106b-069e-4eaf-8364-7d9e3d0fa7c7.md) · *ft*
+- [Letter: Hunger cannot wait while EU dithers over genomics](c920346f-f1b4-4dae-b01a-34afbfa4de7e.md) · *ft*
 - [Letter: Malware is bad, but it may be your brain hacked next](5b1d3945-05dc-46b4-aa45-8d6333474acb.md) · *ft*
 - [Letter: What isn’t clear in the Supreme Court’s ruling](2533b0b5-4b53-4ece-84f7-341d19e65fb4.md) · *ft*
 - [Letter: Immigration — a solution to labour market rigidities](7037628c-006c-4d31-94e5-fc0677a586b6.md) · *ft*
@@ -45,11 +46,16 @@
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](87ac41d2-32aa-442d-a9c3-38a29da59bce.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](8fe214b3-a8c5-49e3-bf1a-ae7bd70f1dde.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](9e022597-3e06-40f0-b2ec-73d33ea18992.md) · *ft*
+- [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](bb63dfdc-2853-49d2-902c-27e90cc3ac4e.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](bda02087-75e3-435d-89ed-00cf6a9aee54.md) · *ft*
+- [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](beeca667-2ef0-43a9-a2d8-a3092f278a83.md) · *ft*
+- [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](d1a8755b-ec47-4864-ac58-27442c6eff95.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](d7d0cd5a-9454-434a-b412-03df7834aa28.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](def6800c-c8ee-4315-baf3-c4608e5896e7.md) · *ft*
+- [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](fe7a669f-9cf7-42a1-a2b8-bc7f0c6e85cf.md) · *ft*
 - [Making plans with one eye on Nigel Farage](d3197bd0-bcb9-4c17-b84c-9810e6f33314.md) · *ft*
 - [FT Europe Innovative Lawyers 2024 open for submissions](343be4ab-ce3f-4bb4-9d6c-f3f4b0cd65e5.md) · *ft*
+- [It is too cheap and easy to set up UK companies](beed28a3-f08f-4d6c-bf5d-b3122d862a4a.md) · *lex*
 - [Tritax Big Box and UKCM agree £900mn takeover deal](1f782d50-b177-400f-b848-f46b11cfa1ef.md) · *ft*
 - [And the winner is . . .](32715b37-3572-47cd-bc4e-86ec210e4610.md) · *alphaville*
 - [Glencore to sell stake in lossmaking New Caledonia nickel operations](1fced996-0d15-413c-b28b-baafc6be9a07.md) · *markets*
@@ -103,4 +109,5 @@
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](ca188785-fe32-4a16-b1af-ce30ecc8ee6a.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](efb6cadd-3d3f-4d85-9410-9a3c06efc013.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](f5ed7191-4325-481b-a0f3-3bf4c03c2388.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](f7eb2cfb-a82b-4a59-b252-c5f4b24d8d1a.md) · *ft*
 - [Joe Biden’s offshore drilling curbs hit by lawsuits](70bd4089-3705-42da-b77c-63ba4dfe9443.md) · *markets*

@@ -1,6 +1,6 @@
 # 2024-01-22
 
-169 articles · [January 2024](../README.md)
+174 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,635](6bb07f89-8e26-446b-b4c6-dbc337982761.md) · *ft*
 - [Letter: EU taxonomy misleads investors on what is ‘green’](3d47fa29-72c1-4b52-8674-856cc1154da1.md) · *ft*
@@ -9,6 +9,7 @@
 - [Macquarie raises record €8bn for Europe infrastructure fund](0cfce036-e40c-4d9e-8a44-791b1fc3c866.md) · *markets*
 - [Letter: As with quack doctors, let’s outlaw quack IT suppliers](535c619d-fbdf-47de-802f-97e5a44b80a1.md) · *ft*
 - [Share price surge helps largest hedge funds to biggest profits on record](98d689f1-b4bb-4764-bbcd-9ae1d908792f.md) · *markets*
+- [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](0ec6cc61-b75a-44ee-85b3-e25e64625d70.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](16435e84-0507-4da0-aedd-1afac804b527.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](1652333d-f07a-4254-a563-abeb96e628cd.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](22758779-f332-478b-85b1-7619869363f6.md) · *ft*
@@ -111,6 +112,7 @@
 - [Who should be Trump’s No. 2?](73ec0671-a4e8-418a-b5dd-6b3744a434b1.md) · *ft*
 - [French farmer protests pose early test for Macron’s new government](811d483a-8901-4663-8dde-fd1447cf2316.md) · *ft*
 - [Shorter hours for men add to strains on UK labour market](ab6096f3-1bbe-4c5f-9812-3c5687e5929c.md) · *ft*
+- [Kenneth MacMillan’s Manon is vividly played by the Royal Ballet — review](19dd67bd-20f0-4336-901d-8df63832165f.md) · *ft*
 - [Das Rheingold at Walt Disney Concert Hall — singers and set are the stars of Wagner’s opera](64c0ca83-e436-44fe-b044-b29809a69b84.md) · *ft*
 - [Electric vehicle batteries will not deliver new supercycle for miners](8e6951a0-b0ec-4c15-9f12-78ca4d56f156.md) · *markets* (lex)
 - [Blood test boosts hopes of early Alzheimer’s diagnosis](92e081d0-d47b-4036-aac5-20b103b4729a.md) · *ft*
@@ -146,6 +148,7 @@
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](5f0661f5-9b77-46b0-87fe-ae103bd8857d.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](5f7ea21a-6b1c-48ff-8f3b-d3bc373af5f8.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](6055aa6b-6c10-4bed-838b-d12319c72139.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](63440865-aaf4-4f90-b58c-009e7bdb3b2b.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](68064db3-0cc0-44d6-b8d5-e3642e6ae0eb.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](6cc6ab2a-13be-4fd2-b0c1-68111c330933.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](6f28d0c7-29d9-40dd-b94a-eaacd07d97e5.md) · *ft*
@@ -153,6 +156,7 @@
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](7c44fd12-3aed-4b22-8aac-1cbde39ffcb5.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](7f4d3a4f-cc06-4e30-aa6b-4442cfaa0d6b.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](824eec60-b3e0-4db7-90a5-01edbf2d1729.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](8291e627-0c72-4436-b322-b0e8970db4d0.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](83c76092-eede-4f92-8041-71af0c1575cc.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](89e89c15-15c0-4237-8cbb-93f75e5b02c0.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](8a27c475-f849-4e76-abe3-445ce204addf.md) · *ft*
@@ -161,6 +165,7 @@
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](94745067-197a-4e93-aeb8-4c88ba63db71.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](acd37c81-3d42-4100-8ce5-db3bde993354.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](b22eb3b8-59f3-4cfe-960f-5c608724257a.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](b4be985f-4f00-459b-a054-aa26f0fa302b.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](bf888aed-5bff-40c5-91ca-ab9e9c6b7dd9.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](c9f1e1a7-e75d-4b40-9a21-eee6013d5cfb.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](cab452ce-f977-4319-848a-3bf897804058.md) · *ft*

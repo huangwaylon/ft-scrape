@@ -1,6 +1,6 @@
 # 2024-01-23
 
-187 articles · [January 2024](../README.md)
+202 articles · [January 2024](../README.md)
 
 - [Letter: What’s miss­ing in your dis­cus­sion on uni­versit­ies](cc601554-e1ef-4637-9671-2f225a5f7fc7.md) · *ft*
 - [FT Crossword: Number 17,636](6d6d2d49-b2a8-4008-98d3-ef7dfbfc607a.md) · *ft*
@@ -16,7 +16,9 @@
 - [Britain’s ageing railways struggle to deal with impact of climate change](81aed510-d9e5-41c3-9fbd-9223acfa0fd7.md) · *ft*
 - [Transcript: Can the yield curve still predict recessions?](4a859948-2b0f-4c0f-9c7b-1ed64a9768f3.md) · *ft*
 - [Can the yield curve still predict recessions?](425b2f2a-851b-4807-ae28-9f349afa9a16.md) · *ft*
+- [Novo Nordisk and Eli Lilly set to face new challenger in weight-loss race](b2089c9d-a9cd-4d94-b5a0-a16e333b364e.md) · *ft*
 - [Donald Trump and Nikki Haley offer clashing visions of America’s place in the world](49eae944-b5ef-427a-8bf7-2a0746b3a0a8.md) · *ft*
+- [What the landmark ICJ genocide case against Israel means for the world](68074594-c625-4f7a-a1b0-6715a7cfc919.md) · *ft*
 - [The increasing complexity of modern leverage raises risks](f9c961dc-3232-4213-9278-40ff5c9e3c14.md) · *markets*
 - [Macron pivots to right in bid to avoid his Le Pen nightmare](12dd1c0a-29fc-40a8-8e94-725a6dc2ca43.md) · *ft*
 - [UK employee health has barely improved since pandemic](64a6e627-b0bb-43e1-8159-1289eac9c228.md) · *ft*
@@ -33,6 +35,7 @@
 - [Sport and the city: an exercise guide to NYC](b2cfacc4-70d8-40a7-a8f2-4c168d11f1af.md) · *ft*
 - [Nigeria vows to promote ‘democratic ideals’ as Antony Blinken visits](27061214-0c37-4f98-ab44-bbf5423de7d9.md) · *ft*
 - [Red Sea reroutings to further disrupt car supply chains, warn shipping executives](97dd4654-995f-4bfa-aa45-2f6f4736cdef.md) · *ft*
+- [EU’s €800bn recovery fund held back by red tape, industry chief warns](78eb802c-b6b4-4bbf-b437-a8abe13a6ec4.md) · *ft*
 - [The dubious climate gains of turning soil into a carbon sink](91ed3d25-9d5c-4f46-8bd9-23cbb37e1288.md) · *ft*
 - [The bottle and the blues: how different generations respond to stress](28f33f47-d012-43d6-ae08-6a3ff8434320.md) · *ft*
 - [I want to save for my long-term future, what should I do?](c9adbc09-d53f-4da0-bd87-4561114bef88.md) · *ft*
@@ -44,6 +47,7 @@
 - [Sharp fall in UK government borrowing in December raises prospect of Budget tax cuts](8e763140-a0ed-4d73-a86c-e06791568b3a.md) · *ft*
 - [Israel says 24 soldiers killed in one day as Benjamin Netanyahu resists ceasefire calls](e298e1e7-cc06-4080-a45e-3dc91bd2da48.md) · *ft*
 - [Hong Kong stocks climb on call for ‘forceful’ state support to curb market rout](eec83c01-70c4-40da-8267-8d8ac76c8741.md) · *markets* (equities)
+- [Keir Starmer bets on swerving culture wars as he sets out Labour’s stall](6941892f-efe1-4923-b4af-f5a0b9c36b34.md) · *ft*
 - [The atrophying UK stock market](988a6083-f427-4ef0-8a7a-40c33ab2d2d5.md) · *alphaville*
 - [Week 4: Quiz questions](45ce5b85-d412-4c90-a9c3-3fef40c752c2.md) · *ft*
 - [Crest Nicholson profits slump 70% after ‘disappointing’ year](b55b17ad-51a8-44f7-b250-a0786d23352f.md) · *ft*
@@ -54,7 +58,9 @@
 - [Argentina’s unions pledge ‘total strike’ as Javier Milei pushes economic reforms](c766eea0-08bd-47a7-a162-6640a693264f.md) · *ft*
 - [Mid-level masters of the universe risk being sidelined in BlackRock deal](fb0c8f0b-0c24-4355-8f16-82f5f8e5fd18.md) · *markets* (lex)
 - [How old-wives’ remedies became big business](fb2db349-fee0-4218-a0f2-42a0bce60127.md) · *ft*
+- [Carbon credits from cookstove emissions largely worthless, study finds](6a9d7ef7-2e30-4082-8ae0-3a722008ddab.md) · *ft*
 - [This is the “rainy day” that states were saving up for](31a20902-8ab8-4ecd-889b-5de9d8870502.md) · *alphaville*
+- [Boom or bust? Tracking the cycle of LNG supply capacity](868bb30e-ad99-4628-8118-f6eac09116b4.md) · *markets*
 - [Germany’s top court paves way for financing ban on extremist political parties](fd2d71a6-53c6-4188-b549-fc5dbbb4280c.md) · *ft*
 - [2024 is still the year for rate cuts](d7e7b202-dd36-4337-92cf-8045f171cea8.md) · *ft*
 - [Wes Streeting warns Labour over ‘nostalgia’ for NHS](b74c92c3-d1e4-4ff5-8e50-4dec23be74c4.md) · *ft*
@@ -63,6 +69,7 @@
 - [Why hasn’t populism done more economic harm?](31d99405-69b7-4d61-bfe6-3b855f1813b8.md) · *ft*
 - [Audio deepfakes emerge as weapon of choice in election disinformation](bd75b678-044f-409e-b987-8704d6a704ea.md) · *technology*
 - [Ukraine war is ‘battle for ammunition’, says Nato chief](0c270033-3340-4e76-ac45-8eaf77514365.md) · *technology*
+- [Bitcoin price falls 15% following launch of ETFs](99e406f0-c5af-4a67-9937-afb1ea885565.md) · *markets*
 - [The case for a social sciences tsar is stronger than ever](ea85e9ae-d719-4662-b710-b5eb464ddfb5.md) · *technology*
 - [Abrdn to cut hundreds of jobs as part of £150mn restructuring plan](c5df08fd-4a17-42a2-bf25-8c7fe17c1277.md) · *markets*
 - [Missing Persons, Or My Grandmother’s Secrets — behind a wall of silence](33bdf19e-b051-4180-9fcf-0461d8b94970.md) · *ft*
@@ -91,6 +98,7 @@
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](6790831d-e050-437d-a840-ae256ca7f046.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](6f8c226b-b80f-4f31-89da-885d0fd0b035.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](756c8add-4459-46de-8e4f-12ab2dedbe06.md) · *ft*
+- [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](757efadb-d0c8-49c2-b3d3-38790ea53da5.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](77046b85-eb06-4477-9040-09b3d61af3db.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](781d3403-d38d-497a-8d9a-44b67b6caacd.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](7cc88ae8-f747-401e-bfb4-f4d739fa0f8f.md) · *ft*
@@ -102,6 +110,7 @@
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](a9cc79ab-6ed3-45b9-a6df-7186baeeec4c.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](ace8709a-7c8b-4357-8c63-045eecc91a71.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](b2c27786-b991-41a3-af7a-347d6406a2c3.md) · *ft*
+- [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](b4ec8dae-8d2e-4231-aceb-f4fad460e2d5.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](b92f9e88-f6eb-4bcc-b7fb-2219e5f68d3d.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](b9c6046b-8f53-4dec-b04c-bfbac266148d.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](ba6ccea4-d1e0-4969-83ea-06dfd7657805.md) · *ft*
@@ -118,6 +127,7 @@
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](df488754-8489-491f-b9a0-d621c1dd300c.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](e0fb10f1-8960-4375-9b69-5f19b63acd9b.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](e793ade4-3969-4020-9491-2be9bdf643dd.md) · *ft*
+- [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](e87e912e-d03a-4f81-8fcc-13c2b8a314ff.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](ede24ee0-705e-49e9-8c00-8b6e39f8e2b1.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](eed06604-a93a-4469-bf48-7f0894d7e263.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](f008a7ac-ab77-46b3-820b-799fd18e9fd5.md) · *ft*
@@ -144,10 +154,12 @@
 - [UK ratchets up pressure on DUP to lift boycott of Stormont](5ae0488d-74ef-4671-85e1-7ccfdfcf6dc0.md) · *ft*
 - [Two stock markets, two takes](66376246-93e8-4430-a57b-e53537f5768b.md) · *ft*
 - [Transcript: Two stock markets, two takes](19d376d3-3f4f-4b94-b544-7cc20f98c9cc.md) · *ft*
+- [Untold: The Retreat — an investigative podcast into the perils of meditation](b3ec8e57-5cf9-4f96-9267-56c3bcd9c102.md) · *ft*
 - [FirstFT: Nikki Haley vows to fight on after Donald Trump’s historic New Hampshire win](8eda4b6a-62ec-4e01-98f5-2e529d2a0105.md) · *martin-wolf*
 - [Netflix’s subscriber sign-ups blow past Wall Street expectations](0a3e8c61-8fd2-4f28-887a-7f86d9755629.md) · *technology*
 - [P&G points to stronger consumer demand and slowing price rises](74df718c-a8a8-49ef-8358-84b0f7ffea04.md) · *ft*
 - [Probe inside crop giant ADM raises questions about nutrition bet](1629d5c4-5101-4915-95c3-5a81e3755199.md) · *markets*
+- [Should companies snoop on their remote workers?](7fd9a34c-58c6-4e69-8935-25cdf28f6f1d.md) · *ft*
 - [Transcript: Should companies snoop on their remote workers?](ffd23358-3250-4ba6-921f-70c0abba4b8e.md) · *ft*
 - [Pandemic resilience effort must match Covid R&D funding, says health chief](b2cc3bef-926b-44a2-b948-d7156c62e405.md) · *ft*
 - [Tories must oust Rishi Sunak to avoid ‘extinction’, says ex-minister](dea75e01-5f03-4fe0-ac84-c0195ced1c46.md) · *ft*
@@ -173,10 +185,12 @@
 - [News updates from January 24: Joe Lewis to plead guilty in insider trading case, Microsoft passes $3tn market cap](9989f8ea-57e1-4f85-bc19-af0e9b38475e.md) · *ft*
 - [News updates from January 24: Joe Lewis to plead guilty in insider trading case, Microsoft passes $3tn market cap](a543e05d-9bbf-4748-b7a5-e7f1f34722ea.md) · *ft*
 - [News updates from January 24: Joe Lewis to plead guilty in insider trading case, Microsoft passes $3tn market cap](acf16b7a-940e-4c33-b2ef-4c120c65761b.md) · *ft*
+- [News updates from January 24: Joe Lewis to plead guilty in insider trading case, Microsoft passes $3tn market cap](b1713c71-f003-48fb-a5bf-031736e51d0f.md) · *ft*
 - [News updates from January 24: Joe Lewis to plead guilty in insider trading case, Microsoft passes $3tn market cap](b2e99f33-151c-4018-abf9-44ed70ce2c56.md) · *ft*
 - [News updates from January 24: Joe Lewis to plead guilty in insider trading case, Microsoft passes $3tn market cap](bc593677-af91-4941-a3a0-1c7f407a8fc0.md) · *ft*
 - [News updates from January 24: Joe Lewis to plead guilty in insider trading case, Microsoft passes $3tn market cap](c541534b-34ce-4782-9bdb-3048768ef212.md) · *ft*
 - [News updates from January 24: Joe Lewis to plead guilty in insider trading case, Microsoft passes $3tn market cap](c7ae6e30-033a-4ef4-9c66-d05d615b02a4.md) · *ft*
+- [News updates from January 24: Joe Lewis to plead guilty in insider trading case, Microsoft passes $3tn market cap](cc0c751c-2737-4930-9c9e-f865aba178aa.md) · *ft*
 - [News updates from January 24: Joe Lewis to plead guilty in insider trading case, Microsoft passes $3tn market cap](ccc645db-693e-4115-929a-67a178777ea0.md) · *ft*
 - [News updates from January 24: Joe Lewis to plead guilty in insider trading case, Microsoft passes $3tn market cap](d6ad9aaf-cdb8-4958-b364-655540f2a521.md) · *ft*
 - [News updates from January 24: Joe Lewis to plead guilty in insider trading case, Microsoft passes $3tn market cap](dff1ab40-5a74-48f3-8718-db5e1b34f43f.md) · *ft*
@@ -189,3 +203,4 @@
 - [News updates from January 24: Joe Lewis to plead guilty in insider trading case, Microsoft passes $3tn market cap](f998fb2c-0581-403f-b866-2599e0a2557b.md) · *ft*
 - [News updates from January 24: Joe Lewis to plead guilty in insider trading case, Microsoft passes $3tn market cap](fa61489c-fcd0-4a89-afe0-44e47cd4a3c1.md) · *ft*
 - [News updates from January 24: Joe Lewis to plead guilty in insider trading case, Microsoft passes $3tn market cap](fba842e1-9bc0-4576-aa1f-26e14839d0e3.md) · *ft*
+- [News updates from January 24: Joe Lewis to plead guilty in insider trading case, Microsoft passes $3tn market cap](fbb70e35-10bf-41bd-bfde-a253a2454fa2.md) · *ft*

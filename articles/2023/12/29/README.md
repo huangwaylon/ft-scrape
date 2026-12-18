@@ -1,9 +1,10 @@
 # 2023-12-29
 
-77 articles · [December 2023](../README.md)
+84 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,614](d9aee1f3-3720-4f63-8b79-665a7d7cd299.md) · *ft*
 - [Blair government considered detaining asylum seekers on Scottish island](36a26f5e-87b8-49ba-b134-496054648577.md) · *ft*
+- [Tony Blair tried to change BBC tone on Iraq on eve of 2003 invasion](c8cbbb7d-ec12-4abd-8d74-769129e2a173.md) · *ft*
 - [Tony Blair ignored warnings from senior colleagues about ID card scheme](d94c5f67-ccd1-4231-9235-bf30fc8ac958.md) · *ft*
 - [Blair government sought treaty to share Parthenon marbles with Greece](12f7947b-4c10-4859-8374-de40e0f6c7b3.md) · *ft*
 - [Margaret Thatcher signed off on top secret ‘Spycatcher’ leak to journalist](6bd0761a-36a9-4ba8-a996-804a71e3b6f7.md) · *ft*
@@ -22,6 +23,7 @@
 - [Perfecting the prawn cocktail](c454a8ce-7fff-4c91-b75b-52aae7be307d.md) · *ft*
 - [What 2024 has in store for luxury](9ef8b2f6-1797-4dfd-81a6-c5eb01c3dbe8.md) · *ft*
 - [‘Liquid gold’ rush: Greece’s surging olive oil price lures exporters — and thieves](4eded34e-9abc-4ec6-bc93-e18712fcbe9f.md) · *markets*
+- [Rate rises hand European banks a €100bn windfall](a15de05b-1a92-4038-8cee-37cedfa81164.md) · *equities*
 - [Merz holds the future of the German centre-right in his hands](cb500117-88cf-4cf7-9316-28837e3b3155.md) · *ft*
 - [US mutual fund industry pushes back on SEC pricing and liquidity plan](c37c7e22-eb25-4842-8d8d-a548b9776f6d.md) · *markets*
 - [Men Up, BBC1 review — Viagra drama rises to the occasion](07898e28-3441-42b1-9290-7c17f4acbd27.md) · *ft*
@@ -35,6 +37,8 @@
 - [Brazil to launch regulated carbon market](0a7b017a-c54e-48e8-8c86-0654ed63979b.md) · *ft*
 - [ECB to start cutting interest rates in second quarter of 2024, economists predict](3bdd81a0-e9d8-4f54-9ac5-8530d3fed1ad.md) · *ft*
 - [Pomegranates: the story of a middle-class staple](3d797e67-1f4c-4524-97a3-93ad4118549a.md) · *ft*
+- [Zero-Covid: China’s year of forgetting](930318b8-65f3-4c66-9dd6-44249adea584.md) · *ft*
+- [Football’s broadcast revenue boom is over — what happens now?](a0430c7a-c8b8-4ca4-b86f-803b369a3f46.md) · *ft*
 - [Vintage champagne: market bubbles may have popped — for now](7b516413-6932-4007-ba3c-f941842d26bf.md) · *ft*
 - [ETFs from largest US issuers will largely escape capital gains](93624791-fc82-4196-ae0e-2a4b9fd5d059.md) · *markets*
 - [UK house prices predicted to fall again in 2024](6733af88-b312-450d-a1ae-6de1402e0784.md) · *ft*
@@ -43,6 +47,7 @@
 - [Max Jones and the call of the culinary wild](f36f7306-2d81-4137-a9c4-cf582584fe02.md) · *ft*
 - [How to be beautiful 2024](2d8f691e-c7c3-4733-a514-1495ffb2703f.md) · *ft*
 - [Why I don’t miss alcohol](4c54f0c7-4a49-4f15-8f6b-33fd5ec170a4.md) · *ft*
+- [Eight true escapes where you can leave it all behind](ea9b6d7a-4f51-433a-89b8-a1eab2e078e5.md) · *ft*
 - [Russia blames Ukraine for deadly attack on border city](974158d4-4d75-4771-94e3-820fc403754d.md) · *technology*
 - [Year in a word: Cozzie Livs](5ee1309f-740c-4a4f-9a84-440c33f8fb86.md) · *ft*
 - [T Rowe Price chief says worst is over after heaviest ever year for outflows](7cdd7cd9-f465-48ae-af18-aa8201f8fab8.md) · *markets*
@@ -69,9 +74,11 @@
 - [Letter: A philanthropy minefield, for universities everywhere](0e2027b6-02a2-4271-bd58-e0a87d9f070f.md) · *ft*
 - [Letter: Two ways to cut digital platforms down to size](76590137-6ad2-4e6d-bd73-749de37afcb1.md) · *ft*
 - [Letter: Vienna’s housing model is part of the city’s success](e040fa23-4b61-48a0-93b7-2b76a9e7e0d6.md) · *ft*
+- [Letter: And just for the record](bb892b6a-795a-42c2-8ff0-caba65f567b6.md) · *ft*
 - [Letter: Last rites for zero-star reviews are premature](05d3cfa0-4cbd-42c8-9628-de7732888972.md) · *ft*
 - [Ballot bans show how Capitol Hill riots weigh on Donald Trump’s 2024 campaign](65e9f77c-13dc-46a9-a582-73c6422e54a7.md) · *ft*
 - [S Africa accuses Israel of breaking international laws on genocide in Gaza](297e42d9-2f19-472e-b276-d8e4af48c3b0.md) · *ft*
+- [Smartphone makers bet on foldables to revive lacklustre market](d8105aab-7e67-4df7-a734-d52042598009.md) · *technology*
 - [Effective altruism was the favoured creed of Sam Bankman-Fried. Can it survive his fall?](128f3a15-b048-4741-b3e0-61c9346c390b.md) · *ft*
 - [Will emerging market equities play catch-up?](7ce4d75e-4bc0-4e83-be75-0b743af3e247.md) · *markets* (equities)
 - [Was this the year of peak woke?](6ed60144-85d5-4f06-9f65-b85e8aa403ee.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-12-12
 
-159 articles · [December 2023](../README.md)
+160 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,598](bdfbc3e8-21c4-4c5a-8814-d5d5f19484bf.md) · *ft*
 - [China faces the risk of a debt-deflation loop](925e1ab5-dbf9-4c38-adaf-f4ffa44998c9.md) · *ft*
@@ -127,6 +127,7 @@
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](5769886f-8db1-448d-b6a7-1473e39f1814.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](586b94cf-e7cc-476b-898a-80fb81ca0c19.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](59eeeda2-a362-43ef-819c-e24a975e35e1.md) · *ft*
+- [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](5c334dc7-0887-4b70-a9ce-cf355d12893b.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](5d7f8034-c545-4175-8806-d96cd80bcedc.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](60b14163-ebff-4d82-b0f2-5760694f5576.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](6f63de3a-2181-4508-9423-6e92af49d9bf.md) · *ft*

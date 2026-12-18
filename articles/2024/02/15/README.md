@@ -1,6 +1,6 @@
 # 2024-02-15
 
-86 articles · [February 2024](../README.md)
+96 articles · [February 2024](../README.md)
 
 - [UK inflation rate remains at 4%](58b43470-8c94-4d8f-9a3d-8fa9c1ba8883.md) · *ft*
 - [Letter: Could Nato bar Pres­id­ent Trump as a secur­ity risk?](8101721a-31bb-4689-99a8-c08e371f3e21.md) · *ft*
@@ -8,13 +8,19 @@
 - [Why Hong Kong’s cinema has gone quiet](0e8d4710-4040-45ed-b508-0f10e1faf3f3.md) · *ft*
 - [Japanese chipmaker Renesas steps up deal spree with $5.8bn Altium bid](afb684c5-28b5-4221-b53a-9bb9b4ce0a0a.md) · *technology*
 - [City of London promises flexibility in drive to entice big companies](4049871e-7e34-4d2b-9b7c-8d873f2c6541.md) · *ft*
+- [Is China’s power on the wane?](943fc54d-f2b4-44ea-aa0f-ae49f16ee033.md) · *ft*
+- [Cambridge-led coalition of universities threatens banks over fossil fuel financing](6c1dd972-8eaa-4f5c-9df6-894492880565.md) · *markets*
 - [Who would want to back Adam Neumann’s plan to save WeWork?](0e7fd6ea-3cda-4cb1-a579-801338694460.md) · *lex* (technology)
+- [Battle for Avdiivka tests Ukraine’s new commander](788d5433-bd90-499d-a272-5cac9781ab1d.md) · *ft*
 - [JPMorgan sued by chief executive of fintech it co-owns](4884fe6b-1874-455c-9388-34b8d861aa11.md) · *markets*
 - [MS Amlin owner to ramp up London underwriting capacity](2dbd64ff-85fb-4a00-b674-23af097d845f.md) · *ft*
+- [How I keep my rosacea under control](a042b774-0c90-4bad-99c3-b7019eaca267.md) · *ft*
 - [Flagship climate finance scheme struggles to raise capital](d49f8109-01ea-4ca3-ac0d-15df8cfdfc70.md) · *ft*
 - [US investors in emerging markets switch to ETFs that exclude China](aae3e138-8cc9-4121-8f06-64e2120b3a70.md) · *equities*
+- [Ours by Phillip B Williams — a place of safety](917c25d2-303b-46a8-b221-c075b7c6ae17.md) · *ft*
 - [Accsys: investors can’t see the wood for the trees](fa1077e2-1513-41da-818e-c5023282993a.md) · *markets* (equities)
 - [How can I protect my financial interests if I get divorced?](f360458f-38f4-4a7c-8197-a38d487424fd.md) · *ft*
+- [Transcript: Is China’s power on the wane?](69d84ea2-3494-4576-8ed3-f631797ef51e.md) · *ft*
 - [DD sits down with Egypt’s richest man](11bc4089-53a9-4c22-aa17-07813903d342.md) · *ft*
 - [Postcard from London . . . Sunday roast gets the five-star treatment](3f9cba17-519d-42fb-864c-0fc868076c48.md) · *ft*
 - [Keir Starmer and big business, a love story](7077e546-f2da-405b-8e4f-095a861dcc05.md) · *ft*
@@ -38,6 +44,7 @@
 - [Everyday People, Nottingham: ‘I was alone, I was delighted’ — review](ec7eb60d-46df-4a82-a6d3-149fd0d51ff0.md) · *ft*
 - [Israeli forces raid Gaza’s Nasser hospital](4d7e2894-e854-46a8-9d63-e08e30046feb.md) · *ft*
 - [Is Uber’s buyback a good idea?](0c04b358-0841-47fd-b0e2-44a69cb8af51.md) · *unhedged* (markets, equities, technology)
+- [What Prabowo Subianto’s presidential election win means for Indonesia](77c92c62-68a1-48b0-9c8b-73ba85e56f74.md) · *ft*
 - [Why designers were stuck in the past at New York Fashion Week](1d5698e5-ab55-4740-8837-ecd8c1475da2.md) · *ft*
 - [Why motor finance could be banking’s next PPI car crash](020763ad-85e2-4804-8198-ca9988e47d1f.md) · *markets* (lex)
 - [UK’s ‘technical’ recession is politically toxic for Rishi Sunak](42e73a60-ee3d-4881-a8e7-0ba3d78fe1c9.md) · *ft*
@@ -60,6 +67,7 @@
 - [Mbappé tells PSG he is planning to leave club](da850173-15e8-4765-a946-08eafa11a250.md) · *ft*
 - [‘Potent’ antibiotic drug boosts fight against superbugs](033da392-66f3-439f-8170-30a7f2c287dc.md) · *ft*
 - [Microsoft looks beyond Xbox hardware for gaming growth](49edb589-77ab-4f93-b139-ff492f37f665.md) · *technology*
+- [Ursula von der Leyen calls on EU to subsidise defence production](66606e2c-0b5a-493e-af59-d24436d0fd72.md) · *ft*
 - [US companies may find China exposure a growing headache](7493cb47-b352-4ced-b607-ec932bb90288.md) · *lex*
 - [White House discloses ‘troubling’ anti-satellite advance by Russia](469eeecd-dbf7-4cf6-9b68-49ecaea34f01.md) · *technology*
 - [Transcript: The dilemma of the supercompany](5013fc3d-1df4-4cc3-a2f3-49bd98ac47b6.md) · *ft*
@@ -67,6 +75,7 @@
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](004dc936-0b22-46ec-96b4-f62ee4b8264b.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](12518ffd-de92-486c-a45f-0b24a681d41a.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](135762a0-0314-43fe-8c4c-bde0b2278715.md) · *ft*
+- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](19575b9d-37f7-4b9c-b0db-8b4d27b2dc55.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](1a16d722-6381-47d6-8c61-f8a0ff2aba5f.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](1f51f1cd-921b-464a-8a33-45780d88113f.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](23021fc5-f863-4aa0-a4d9-f6412d6eb7dc.md) · *ft*
@@ -81,6 +90,7 @@
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](94fd66f8-b2cd-414f-879c-9ef8322d67ca.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](995236d3-3880-4dc1-8dec-617507c2965d.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](9f4e88ce-7e59-4f5d-8bdd-30410d9b9801.md) · *ft*
+- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](a8e9f816-2443-49d2-b062-9b6d7030f1f3.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](a9d0d3e0-1a5a-4268-ba45-993a0257d8a7.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](ae207447-2cf2-4d53-89c1-270e0a1b7583.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](ae3956e9-c26a-4475-b801-86c5eac3f7bd.md) · *ft*

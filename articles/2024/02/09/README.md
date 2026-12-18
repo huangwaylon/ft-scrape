@@ -1,6 +1,6 @@
 # 2024-02-09
 
-107 articles · [February 2024](../README.md)
+110 articles · [February 2024](../README.md)
 
 - [Letter: Just look at Labour’s housebuilding in London](cfe3a18c-fc4c-4be8-b6f4-7399829dd2b0.md) · *ft*
 - [Letter: Something to listen to while cooking breakfast?](9ff20a08-435d-486b-b52f-6c357930841d.md) · *ft*
@@ -32,6 +32,7 @@
 - [‘Bed and Isa’ requests soar as CGT and dividend allowance cuts loom](6637934a-e3f7-423e-971c-ad9fb31c6f25.md) · *ft*
 - [Customer boycotts leave bitter taste for Starbucks and McDonald’s](d3995b6e-3b63-4f7b-958e-17f990975b20.md) · *ft*
 - [Smoke and Ashes review — Amitav Ghosh on the opium trade](294f8796-d121-4da8-b553-68410a8a2c12.md) · *ft*
+- [Can Adam Neumann make a comeback at WeWork?](9a81312b-d2b0-41a1-b6c8-efdabb95c65c.md) · *ft*
 - [The puzzling afterlife of Britain’s last executioner](754d511d-2c08-437d-b3a9-c09e2c69533d.md) · *ft*
 - [Transcript: Chill out. Netflix is winning the streaming wars](7b82e83e-fd7f-4d67-9dcf-032f079bb8a6.md) · *ft*
 - [S&P exceptionalism versus ‘expensiveism’](fa37057a-f835-4af2-ae42-cca1c554c250.md) · *markets* (equities)
@@ -74,6 +75,7 @@
 - [MPs call for strengthening of UK takeover screening powers](ad955fc0-b8a3-461d-9df4-31f727edee41.md) · *ft*
 - [Carlyle to sell UK video games maker Jagex for £910mn](f1daa558-c8fe-4ef8-a3d8-6f4202e721c2.md) · *markets* (technology)
 - [The Lex Newsletter: AI hits the top line](c01f134b-5244-4105-8797-821bbc3bfb38.md) · *lex* (technology)
+- [Nikola rejects Trevor Milton board nominees after fraud sentence](de70bf18-8900-435e-bcf7-db680e1c13df.md) · *ft*
 - [Joe Biden’s allies defend president as Democrats reel from DoJ report](a6bbb8af-97c6-4449-8491-6414119723c2.md) · *ft*
 - [BASF to sell holdings in two Xinjiang chemical plants](42d2a2c0-8429-4e0e-b7e1-ace54177a1f1.md) · *ft*
 - [Owners consider taking Soho House private after short seller report](7863ed09-8d3a-495a-a940-63feda422edd.md) · *ft*
@@ -103,6 +105,7 @@
 - [Letter: One man, his dog and an abandoned Range Rover](52191745-18b5-4fca-9711-d5d24a0e6cb7.md) · *ft*
 - [Letter: Memo to JLR boss: the public purse isn’t an ATM](57bd98a4-829a-4c16-b4f5-7f210041d842.md) · *ft*
 - [Letter: Literacy for ancient world is like the internet for us](883a3087-4486-4825-a43d-2eec403ddc4a.md) · *ft*
+- [Letter: An outpost of Britishness, but much closer to home](0ba542d5-7905-4ba7-bf5e-76974ad6d587.md) · *ft*
 - [Letter: A US politician driven by ambition and tribalism](55923556-d557-4071-9d98-d784b639cc84.md) · *ft*
 - [Letter: Rude waiters are signature dish for Chinatown eatery](5a6f42f8-32e8-41b4-97f2-ca8665b28989.md) · *ft*
 - [Cometh the hour . . . cometh Queen Camilla](22e9ed4c-3e36-4986-89cc-786dd90ddaf8.md) · *ft*

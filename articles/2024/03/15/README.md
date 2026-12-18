@@ -1,32 +1,49 @@
 # 2024-03-15
 
-44 articles · [March 2024](../README.md)
+65 articles · [March 2024](../README.md)
 
+- [FT Crossword: Number 17,681](d90e1228-5055-444f-b0ec-2cdd923c8901.md) · *ft*
+- [Letter: Hinkley delays put civil nuclear plans in jeopardy](b675d30d-cae6-4429-aef9-1cc330cb4d9a.md) · *ft*
+- [Letter: Why economies need ‘whole life’ product pricing](af6d1e05-c75d-485f-874e-8017e41de665.md) · *ft*
+- [The myth of cheap Russian gas in Europe](837ec142-cf43-4550-9a7a-66ed104dfc24.md) · *markets*
 - [Culture chat: The uncancelling of John Galliano](8bafe51b-4820-4027-8678-33797016b73e.md) · *ft*
 - [Labour under pressure over state pension age rises](0ed7edf9-bb13-4f65-b098-21a42441688d.md) · *ft*
 - [Will Brunello di Montalcino’s 2019 vintage be to investors’ taste?](14500a46-e4fa-4876-b4fa-522697c939e0.md) · *ft*
+- [FTAV’s further reading](86a4e3b7-680b-43a9-9108-93e10c6e924b.md) · *alphaville*
+- [Is the rich world stuck in an ‘upper-income trap’?](bc830276-c8d0-465a-88fc-e06eb83be90b.md) · *ft*
 - [Corporate backsliding on climate pledges can’t be justified](f54bd007-4409-4a75-b516-ece83ac9c384.md) · *lex*
 - [US private funds struggle to cash out from China](e94cabbb-022f-444a-a58f-15cabdaa4fbd.md) · *equities*
 - [Crypto miners poised to dig a little deeper](62319fbf-8c74-4650-84d8-4485e683adad.md) · *markets*
 - [Diamonds lose sparkle in China amid property woes and marriage drought](dc9f89dd-558c-4796-94d1-0813535bc4fc.md) · *ft*
+- [Paolo Roversi: ‘Photography is a kind of meditation’](c8a10299-fe65-43a3-9381-8d37f186dd64.md) · *ft*
 - [Abu Dhabi in talks to invest in OpenAI chip venture](d018067f-20e7-49eb-83dc-ebb8b1aad1a5.md) · *technology*
 - [Transcript: Culture chat — The uncancelling of John Galliano](270acbd7-84a2-413e-b77c-bad3900552e2.md) · *ft*
+- [Why Germany’s Taurus is Europe’s most-wanted long-range missile](09f2ec36-de20-4ea2-abf2-49f70275c521.md) · *technology*
+- [Wrap up well against tax allowance freezes](496a8050-9c5f-4636-a344-83e5761fa438.md) · *ft*
 - [Blackpool’s £2bn bid to revive the spirit of the British seaside](beb3369a-7ae7-4b8b-9570-718ab50f764d.md) · *ft*
 - [AI theme bucks gloomy trend for European-domiciled thematic ETFs](b4ffb515-9d8f-45b6-8cdc-1f5d37bff5d1.md) · *equities*
 - [We should fear a sticky inflation mess](482460c2-3ce8-44d3-af3c-afc5e523ccc8.md) · *alphaville*
+- [Scottish Mortgage’s hot new investment: itself](935c33e5-e60b-48eb-967f-1446639a8482.md) · *alphaville* (markets)
+- [Mercedes trials humanlike robots for ‘demanding and repetitive’ tasks](0dd1227c-0971-4d90-960e-5aef7f18ee48.md) · *technology*
+- [Israel’s Benjamin Netanyahu criticises ‘ridiculous’ Hamas ceasefire response](be12aa70-b105-41ea-ad11-a9621b63d8d7.md) · *ft*
 - [Miami’s mayor pitches his city as wealth-friendly ‘American Switzerland’](c3a83008-124d-484a-9c0b-9f4f9d947cbb.md) · *ft*
+- [Super Mario shows that Nintendo needs to move faster](53ed91b4-2ab3-41dd-a05f-a5e769fc7229.md) · *lex* (technology)
 - [TikTok’s US revenues hit $16bn as Washington threatens ban](275bd036-8bc2-4308-a5c9-d288325b91a9.md) · *technology*
+- [Kyiv calls on west to fund Ukraine’s domestic defence production](3b32cea8-2a01-405f-8ecc-cccbc8c59a5b.md) · *ft*
 - [UK public inflation expectations fall to lowest in over 2 years](a05462e1-529d-42dc-9919-cb4911b596d6.md) · *ft*
 - [What’s after Nvidia in the AI rally?](8442952f-641b-4dbd-8982-3da5635cdfe6.md) · *alphaville*
 - [Musician Jlin has gone from the steel mill to the dance floor](734b6f75-ebbf-4bd2-9631-3b212d41ad96.md) · *ft*
 - [Reddit removes CEO pay incentives in signal of reduced hopes for IPO](4cd0ef3e-3dc2-4ae5-9660-52ed024b4e0b.md) · *equities*
+- [FT Weekend Quiz solutions](22b33858-3b1d-4137-96b9-4f1733580c04.md) · *ft*
 - [To tax or not to tax: private equity bosses feel the heat](31de65c6-be8e-413a-b784-9c0397789b5d.md) · *markets*
 - [Novelist Viet Thanh Nguyen: ‘I’m a utopian’](5918d9da-b86d-4f47-b973-78cfbb092483.md) · *ft*
 - [Washington DC’s red herring on TikTok’s ‘digital fentanyl’](72390bd0-871d-482c-89fd-5a9701d35050.md) · *martin-wolf* (technology)
 - [Bitcoin Fog is a ghost of the past](6d6a459d-abb3-48ad-abbe-482daba44a95.md) · *markets*
 - [Polish fashion group’s shares plunge on Hindenburg’s claims of ‘sham’ Russian exit](d0313f1b-873b-44a4-af0d-33bf3f34f801.md) · *ft*
+- [Who’s an extremist in the UK?](a329d782-44ad-402e-91c6-ab7d472c4c13.md) · *ft*
 - [FTAV’s Friday chart quiz](430456ff-9e58-44bd-99e4-a4cfdfccff0e.md) · *alphaville*
 - [Special counsel in Donald Trump’s Georgia case steps down after judge’s ultimatum](df794747-2c73-408b-af3b-a0b0edf38bf9.md) · *ft*
+- [Grant Thornton US sells majority stake to private equity](c6e8c528-47b7-40ae-b06a-f1158af26b36.md) · *markets*
 - [Catholic Church reassures Hong Kong flock over secrecy of confession despite security law](51dd903d-eac0-41c2-a07b-f97d86e692df.md) · *ft*
 - [Tricky review — a baffling and spasmodically brilliant show at London’s Roundhouse](a28f33fa-c495-4f3f-af7c-e7d2fefd5bbf.md) · *ft*
 - [US equity funds draw record inflow as investors bet on soft landing](64c8ee64-02ba-43b5-b4aa-fa6c0eb1d86e.md) · *equities*
@@ -34,12 +51,16 @@
 - [Porsche’s bold EV ambitions keep shareholders idling in the pits](410e33d7-1b30-4453-a6b3-d5c538e0ba02.md) · *lex*
 - [G7 ready to impose sanctions on Iran over missile transfers to Russia](5b206247-0d41-4799-9cc0-cc8e6ab9e5c4.md) · *ft*
 - [The Lex Newsletter: Living in an Ozempic world](7f8a01cf-8ad2-412d-b43c-d6ba3f9a0ea9.md) · *lex*
+- [Reckitt shares plunge after $60mn damages over baby formula](076ebec2-2e57-4d70-a46e-56d99ccfbf45.md) · *ft*
+- [Soho House says accounting review shows ‘no material issues’ after short-seller report](907aa98b-497f-46f3-a1d3-c98020d6b328.md) · *ft*
 - [Two paths for profits](479eb337-1588-4faf-8a20-ad7c48037bcc.md) · *alphaville*
 - [Gerald Levin, AOL-Time Warner executive, 1939-2024](e3ca1406-9009-48c7-96c5-4b7e03e8ecab.md) · *ft*
+- [Directors’ Deals: CRH non-executive invests £1.9mn](04172ee1-025a-4af6-9ed9-99f6f730e266.md) · *markets* (equities)
 - [Timing the tricky first rate cut](336139af-e40d-497e-89c0-a28d8b296687.md) · *ft-view*
 - [South Africa’s infrastructure crisis deepens as Johannesburg taps run dry](55b10bbf-9e02-437f-9971-301187d1f6ef.md) · *ft*
 - [The battle over TikTok](3603b4d2-ce38-4d2c-a21b-baae6ea1921e.md) · *technology*
 - [US seeks up to 50-year sentence for FTX founder Sam Bankman-Fried](20008e9a-3505-4a04-8df2-ecdd06cc5463.md) · *markets*
+- [Good news is good news again in markets](8a2e3a9f-31eb-48a7-9a8e-b0240e0d3f1f.md) · *ft*
 - [Letter: Quite the opposite is true](e6af8f2a-b27d-4e88-a4e2-fb0ea33b6949.md) · *ft*
 - [Letter: Get to the bottom of it](b71c879a-0d8c-42bf-bf7e-0e1cf14475ca.md) · *ft*
 - [Letter: It worked for the Normans but is now the great divide](38aa72dc-fb47-4a47-9160-779a4b07836e.md) · *ft*

@@ -1,12 +1,16 @@
 # 2024-01-28
 
-34 articles · [January 2024](../README.md)
+42 articles · [January 2024](../README.md)
 
 - [Sunday Number 30: News Puzzle](451e8ae1-5310-4a3b-8dcc-aaf5fb660846.md) · *ft*
 - [Job cuts and consolidation dent ‘altnet’ ambitions](cff33bea-cac2-4afb-8af4-a01d6c4b5321.md) · *ft*
 - [Cathie Wood says Ark has ‘paid its dues’ after chalking up 68% gain](30128ca6-e8f6-4987-b14d-0ad6273c8bb9.md) · *markets*
+- [Who will be the UK’s next top civil servant?](ea5b365f-b825-4902-8707-959b12f11151.md) · *ft*
+- [How Boeing’s troubles are upsetting the balance of power in aviation](ddc28f31-e1af-4a81-8295-cbccf3141f49.md) · *ft*
 - [Why the ECB should still be worried about wages](c54c5327-6129-453a-8c75-91aa2f7469fd.md) · *ft*
+- [Russia’s planned gas pipeline to China hit by construction delay](f37f4b84-0d2c-4e7b-882c-3fb26822bb9c.md) · *markets*
 - [Housebuilders throw support behind Labour as Tories ‘bow to Nimbyism’](b89002bd-f3cc-45bd-ae46-18b88a481ffe.md) · *ft*
+- [‘I work in a frustration factory’: how to make workplaces run better](fe8c1553-dc70-4ad0-a981-c5c6e40e51ce.md) · *ft*
 - [Sales of climate-focused mutual funds fall 75% in two years](0d48986d-b97b-44e1-8d22-70474afae198.md) · *markets*
 - [Textile trailblazers receive long-overdue recognition](000b105d-8fdd-4aab-b9cd-5bf23f168890.md) · *ft*
 - [‘It’s by design, not by luck’: Man Utd’s new CEO on the strategy behind his former club City’s treble win](5dd88475-2b25-4bf9-84ec-c0e491ff54b7.md) · *ft*
@@ -15,7 +19,10 @@
 - [We should have fixed jet lag by now](27a75f3f-3a57-4a1e-a60d-04de3087edd1.md) · *ft*
 - [The anti-war candidate channelling Russians’ discontent with Putin](c45323d0-d064-426c-912d-8400092100e0.md) · *ft*
 - [Crypto may have become boring, but it still isn’t legit](c4fd2c69-c69a-49e4-9e93-d687aa801e87.md) · *markets*
+- [Ecuador rushes to raise cash for costly war against drug gangs](d12eaa01-c37a-4e62-96c9-4b1e23878268.md) · *ft*
+- [JPMorgan reshuffle sparks fresh bets in Dimon succession sweepstakes](5aa9dd1f-bc3c-4634-a9d8-bd74a27d2173.md) · *ft*
 - [Travel groups are waking up to the risk of tourists seeking cool summers](035257da-3735-45dd-a901-cf6618836405.md) · *lex*
+- [Detroit Lions’ resurgence puts sporting spin on city’s economic revival](4834bb43-6477-4c1c-9e3f-0dc5a80f1894.md) · *ft*
 - [Three deluxe cabins to dream about](00c966e8-c242-4eab-9400-efc7ad63c997.md) · *ft*
 - [Sotheby’s trial provides a peek behind the curtain of private art sales](25410c36-2312-4ffc-977a-3bd4f5392b7e.md) · *ft*
 - [What clues will the Federal Reserve give about interest rate cuts this year?](455c5d2e-b7fa-4e9a-b647-041b7c577b63.md) · *markets*
@@ -32,6 +39,7 @@
 - [Channel 4 cuts almost fifth of staff and lines up London office sale](7b277d0a-08f0-4451-87e3-c4ccd882696a.md) · *technology*
 - [Alex Stubb and Pekka Haavisto reach run-off to lead newest Nato member Finland](17338d32-990d-4eae-8701-476e6cb9438e.md) · *ft*
 - [German far right defeated in regional election](1a6a1e20-e789-4b53-823e-e579697008c7.md) · *ft*
+- [Brussels threatens to hit Hungary’s economy if Viktor Orbán vetoes Ukraine aid](9dabcd4b-9c64-4124-9f9c-b0c898c84c8f.md) · *ft*
 - [Labour suspends MP over citing Gaza conflict as example of genocide](bfc141cc-773a-42c6-a46d-565ded2ce459.md) · *ft*
 - [FirstFT: Iran distances itself from Jordan attacks](af64bcc0-59b6-4c24-8532-4b2d91e2ced0.md) · *ft*
 - [UK to ban disposable vapes as Rishi Sunak warns of ‘endemic’ impact on youth](e27fc81b-ea1e-44fe-abe7-e208806127b5.md) · *ft*

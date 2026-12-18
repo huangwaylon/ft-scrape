@@ -1,6 +1,6 @@
 # 2023-12-15
 
-144 articles · [December 2023](../README.md)
+147 articles · [December 2023](../README.md)
 
 - [UK left vulnerable by government inaction on critical minerals, MPs warn](51799e45-80b2-4593-8988-9c5e340e0eae.md) · *markets*
 - [FT Crossword: Number 17,601](75335f12-77b8-452b-b028-2dd64e31e9eb.md) · *ft*
@@ -59,6 +59,7 @@
 - [Lulu Guinness’s life in stitches](786d6bcb-624a-4c63-9673-cb44edcfb20d.md) · *ft*
 - [Yusra Mardini: ‘I’m a symbol of hope’](79778d46-3cd2-464d-8613-b321434c9018.md) · *ft*
 - [Seven of the best panettones](6a98eb6b-f5cc-4734-abfb-af1576ce3bed.md) · *ft*
+- [Rishi Sunak stumbles to year end](e1ddfae9-10da-48f9-919b-700083ba1bdd.md) · *martin-wolf*
 - [This Christmas, show the world how much you love Jerome Powell](6076e566-cf2e-4bc1-bc40-0ea36e95e993.md) · *alphaville*
 - [EU vows to fund Ukraine despite Hungary veto](6e671a9d-19a6-449d-ada6-7997d663ed7e.md) · *ft*
 - [UK business activity rises faster than expected in December](054ce349-5009-41fb-9b3d-7d8ee2fe8e67.md) · *ft*
@@ -107,11 +108,13 @@
 - [UK investors load up on gilts and passive funds in 2023](2a53f808-bbd6-4916-9caf-c031c4d6a0da.md) · *markets*
 - [Will Europe stop sitting on defence?](22581277-eed1-46dd-85fb-99c2f65c3fc9.md) · *alphaville* (technology)
 - [How Microsoft’s multibillion-dollar alliance with OpenAI really works](458b162d-c97a-4464-8afc-72d65afb28ed.md) · *technology*
+- [Five stars for Michael Feinstein and Jean-Yves Thibaudet’s celebration of George Gershwin](f22d1962-43fe-41eb-8606-f11a14f405fd.md) · *ft*
 - [The gift of gardening](3bf76684-3cf6-42ab-a0be-bc876ab4b305.md) · *ft*
 - [Axel Springer’s OpenAI deal sets new template for media ties with Big Tech](f308c81d-2703-4f0b-bf87-bf0187379ffa.md) · *technology*
 - [Artist Andrew Logan’s list of likes](8cf74c4a-aeaa-4e95-8337-dfb347e483bf.md) · *ft*
 - [Central bankers sing from different hymn sheets](0e7c2224-fa5b-45fc-b598-88010a912a97.md) · *ft-view*
 - [Transcript: Tory turmoil — Sunak stumbles towards end of year](b2f4adae-7434-4611-8e3d-6b5c40030c8d.md) · *ft*
+- [Hawkish ECB rate-setter says wage ‘slowdown’ key to timing of policy shift](d113172b-f3a4-4526-aeb5-427383e0e593.md) · *ft*
 - [Rishi Sunak ends year stuck between warring wings of UK Tory party](92b27f17-9ddb-4638-8ebf-9e4a0b59ebd0.md) · *ft*
 - [Entain interim chief wagers that worst turbulence has passed](67694b53-427e-4b43-9582-d07ac691f6e0.md) · *ft*
 - [Directors’ Deals: DP Eurasia bidders take bigger slice](a098055c-f464-4340-85d2-75f7118cc515.md) · *ft*

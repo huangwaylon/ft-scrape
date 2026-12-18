@@ -1,6 +1,6 @@
 # 2024-01-02
 
-113 articles · [January 2024](../README.md)
+122 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,618](09de6a58-d72c-4967-9791-cd40286c7cc4.md) · *ft*
 - [China’s ‘dinosaur’ state-owned enterprises make a green pivot](7c9dcd6c-79dc-48da-9255-c40b15b48af8.md) · *technology*
@@ -24,6 +24,7 @@
 - [South Africa’s opposition splinters in battle against ANC](f1f70d65-7198-4601-aeec-9912771fbafa.md) · *ft*
 - [Sleepless — is insomnia always so bad?](e275cfc2-0393-4e66-bb81-efd88d80ace3.md) · *ft*
 - [Afghan women and girls flock online to evade Taliban curbs on female education](3ac4860f-02dc-4015-88af-e2be74c9d1b9.md) · *ft*
+- [Philanthropy adviser Leslie Ramos on how to get the rich to fund the arts](826be871-5fec-4d23-a619-8bd0c282ccc5.md) · *ft*
 - [Beyond the streets of San Francisco: three spectacular Bay Area runs](c930b3fc-3ef2-44d0-8438-d27ffc8f745a.md) · *ft*
 - [Talent shortfall limits funds’ ability to sell wealthy clients on ‘alts’](00655990-8f9a-4d99-9cd7-5e9a9ef1fb8b.md) · *markets*
 - [My war on cellulite](c76c719f-5b8c-46d6-9a8a-8547ee535cc8.md) · *ft*
@@ -53,15 +54,20 @@
 - [If Fed calls time on rate rises, how far will it go?](fc73d95c-de5f-464c-84e6-0beec09424d4.md) · *ft*
 - [Putting the democratic crisis into perspective](05121d84-4c22-4959-9444-a878d7ff57d3.md) · *ft*
 - [Liberal Democrats look to gain from stealth tax hit in Tory heartlands](dbaab4bd-a094-490b-855e-2752c0ab87d2.md) · *ft*
+- [A weighty yet exhilarating New Year’s Eve concert from the Berliner Philharmoniker](bfbe20ab-5e3a-4fdd-9c30-c7a2b022e626.md) · *ft*
+- [Chess: Magnus Carlsen wins another two world championships](7c285cf3-3ffb-4b17-b16d-3c4142e62acd.md) · *ft*
 - [BT misses deadline on Huawei equipment ban](54d46cf2-5e24-49d4-9939-63a564c27ca6.md) · *technology*
 - [Mike Mayo ❤️ Citi](d4171b8a-3432-42ae-9b13-a733b887bdcd.md) · *alphaville*
 - [The perks of slow running](5a6820ca-e015-4f20-b130-3e2fb6405c93.md) · *ft*
 - [Where am I supposed to find an algae-green croissant-shaped sofa?](21154385-f093-4231-a40f-f0283f7db157.md) · *ft*
 - [Tesla overtaken by China’s BYD as world’s biggest EV maker](716c9b0b-d8cd-491a-a91b-d70c1e540797.md) · *technology*
+- [Turkey accuses Israel of espionage on its territory](b2992f91-43bb-46a3-ab4a-6d3bf423580a.md) · *ft*
+- [Reinsurance costs surge after Turkey quake as industry assesses Japan fallout](7c998dd7-9db3-4645-bae3-441550929a06.md) · *ft*
 - [Benjamin Netanyahu’s allies blast top court but wait to revive judicial overhaul](2824af2f-95b3-4343-8c02-fe8c4ed3c5a8.md) · *ft*
 - [Carmen — Carrie Cracknell’s Met Opera debut has revolution in the air](376a1a78-c5d5-4432-aaa4-2d10b3d54f29.md) · *ft*
 - [HSBC’s Zing app aims to challenge Revolut and Wise](0d96ef71-419e-4885-a350-2aefd4d821e2.md) · *markets* (technology)
 - [It pays to take time to read](5015a264-4966-43a7-9920-1face07300ad.md) · *ft*
+- [Belgian central bank temporarily extends governor’s term in office](9fa1519c-5a9f-4f2f-b030-58b6f2904d84.md) · *ft*
 - [Big bank competition could put squeeze on payments fintechs](c2897cbe-a681-4153-970b-8da847f98457.md) · *lex*
 - [Senior Hamas leader killed in Beirut blast](e4236f17-7eb4-4f03-a9f3-8ab3e8efbb63.md) · *ft*
 - [Wall Street’s new year hangover sends Big Tech stocks lower](2c44f6ee-93d8-44fa-8d2f-dd9fa6d3120a.md) · *equities*
@@ -69,6 +75,7 @@
 - [The optimistic case for the British economy](679c3dcb-d48f-46cf-b6b9-928b408a3d3a.md) · *ft-view*
 - [Chevron warns ‘harsh’ California policies harm earnings and investment](d7ea84a6-5c73-4d96-95ee-bc721d7387bc.md) · *markets*
 - [Harvard University president Claudine Gay steps down](a546f8cf-3050-46e4-a1f7-2943d354db3d.md) · *ft*
+- [The year ahead, according to AI, and humans](a232868e-a7bc-41d7-8c60-3140e567371b.md) · *markets*
 - [FirstFT: US companies dive into convertible debt](c4598fda-9a18-426d-99d7-9f55acafa03b.md) · *ft*
 - [Pension fund slashes value of its Thames Water stake by almost two-thirds](966b77d6-7ea8-4d3b-a0a2-e83d07be42ed.md) · *ft*
 - [US EV clampdown will mean shake-up for Asia’s battery makers](470ca89d-3adb-4c98-9532-de3962ea12b5.md) · *lex*
@@ -92,6 +99,7 @@
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](58b1167d-5b35-43c7-9df7-63302e3e8d55.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](6314dbdc-17d6-41b2-bd9c-42033500d695.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](684b1b65-de6b-4e0e-ab0d-294760cbb582.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](69788283-8b59-432d-bcdf-110f2c78df1e.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](6de3da0e-4d59-4193-a7e2-c5e45b8cc541.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](6fa51ceb-0088-4c2d-89f8-2eca743a1ee0.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](774e2960-ce4c-4fae-8bce-cb0b493be616.md) · *ft*
@@ -114,4 +122,5 @@
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](db91a4a9-035e-4829-9087-0c6b31fc18d7.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](fc322216-cc5f-4200-9c55-f5f8d2936d18.md) · *ft*
 - [Transcript: Best of — How to be more productive at work](9e752da9-e65a-4af7-995b-2ea707433c87.md) · *ft*
+- [Donald Trump seeks to overturn decision barring him from Maine’s primary ballot](ba1d78bb-ba5c-48ac-9ee9-a34b5bc62513.md) · *ft*
 - [US prosecutors allege senator Bob Menendez took bribes to help Qatar](cb69c9b1-774d-442c-97a1-00057f4e98a9.md) · *ft*

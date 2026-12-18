@@ -1,6 +1,6 @@
 # 2024-01-11
 
-162 articles · [January 2024](../README.md)
+164 articles · [January 2024](../README.md)
 
 - [Letter: Meloni government swims against the tide of history](82d4558a-1cac-49b5-bed8-4715361c988d.md) · *ft*
 - [Letter: FT lunch article is just the cure for my writer’s block](ac6a3bb2-2292-4129-8734-2a1fb89f536b.md) · *ft*
@@ -112,6 +112,7 @@
 - [Spanish watchdog opens mis-selling proceedings against Deutsche Bank](f75bb0c2-58f3-47c0-9f8c-0b9f8fe1bd5c.md) · *markets*
 - [Argentina’s annual inflation tops 200% as Javier Milei confronts crisis](dbdba9df-546f-4738-8488-7945bff4e715.md) · *ft*
 - [France’s new prime minister to lead cabinet of veterans](2668c6d1-c7ab-43bc-b420-69cd281ee4ed.md) · *ft*
+- [US and UK carry out strikes against Houthi rebels in Yemen](0cbe7cbb-382d-49d1-8846-4f96b583580f.md) · *ft*
 - [Today's inflation numbers](99f3684e-fe63-4f03-bbb5-2c6d1d49c60f.md) · *ft*
 - [Calstrs investment chief Christopher Ailman to retire after 20 years](7a000d1b-5c95-4105-a0a9-31e046ea0cb7.md) · *markets*
 - [FirstFT: US and UK launch military strikes against Houthi rebels](a4d1918b-4331-41d6-8e8a-9b7d955f1587.md) · *gillian-tett*
@@ -124,6 +125,7 @@
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](0ab1152b-9042-47e5-8773-29954e9bfc5f.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](138413c9-c356-40f8-8832-f73f51a6451e.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](3191baef-25cf-4cbb-8849-49b2ff45a982.md) · *ft*
+- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](3b0908ac-6b75-417e-9354-6089ba441e7b.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](4117ab07-d236-444f-99d7-25d26925b645.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](4eb4064e-5b11-4749-b6cb-6b8b8b13aef6.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](4ebba963-e937-4acf-83f6-14aabe1897b1.md) · *ft*

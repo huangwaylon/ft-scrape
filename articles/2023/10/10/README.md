@@ -1,6 +1,6 @@
 # 2023-10-10
 
-180 articles · [October 2023](../README.md)
+181 articles · [October 2023](../README.md)
 
 - [Saudi-China collaboration raises concerns about access to AI chips](2a636cee-b0d2-45c2-a815-11ca32371763.md) · *technology*
 - [South Korean regulators vow to curb ‘theme stocks’ craze](f6244268-a99d-4f63-bbff-a9683bc0ca82.md) · *markets* (equities)
@@ -18,6 +18,7 @@
 - [The power of the luxury carrier bag](90e9093c-cb0a-42b7-95d3-2ee33b739bf3.md) · *ft*
 - [Short-term thinking on HS2 will cause long-term damage](70d1b7bf-6ef9-47e0-a749-80dd9d924420.md) · *ft*
 - [Meet Metro Bank’s new billionaire owner](04c194e2-517d-4070-8c73-5381101e0761.md) · *ft*
+- [The Israel-Hamas war in maps and charts](42bbe534-8a0d-4ba8-9cc6-f84936d87196.md) · *ft*
 - [Call for entries: Europe’s Climate Leaders 2024](6875ec09-203d-4fbd-9215-6479c633fa2b.md) · *ft*
 - [Metro Bank’s new billionaire owner: branch network is ‘a model that works’](5d03a62f-ce19-4748-88ff-a47587cf4bdf.md) · *ft*
 - [Office space vacancies in US and London reach at least 20-year highs](698f41af-0d88-424b-80b0-241be01dac35.md) · *ft*

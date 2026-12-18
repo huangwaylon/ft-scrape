@@ -1,6 +1,6 @@
 # 2024-01-15
 
-193 articles · [January 2024](../README.md)
+210 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,629](1aed82dd-a3b9-4635-be10-0f66d1d13a1e.md) · *ft*
 - [UK watchdog accuses South West Water of failing to be honest over drought projections](0341f2f3-a41f-4212-8442-e927b037e7ac.md) · *ft*
@@ -15,10 +15,13 @@
 - [Letter: Where is Italy in the taxonomy of political risk?](a72d0184-693e-489b-afe4-c19c09a5522a.md) · *ft*
 - [Lawmakers to vote on stopgap measure to fund US government until March](de117cc4-3029-4211-b686-63ac1cbd5c20.md) · *ft*
 - [Letter: Postscript to playwright’s dire planetary prediction](081896b5-445a-48f3-a8df-d311734631ee.md) · *ft*
+- [Letter: Let’s hold Rio Tinto feet to fire on the Guinea mine](a774c4cf-b122-4c02-8d89-c55a9fac5f41.md) · *ft*
 - [Letter: Indian data may be overstating the economy’s performance](b147e478-3bba-4dcc-8ef6-cffd433f2940.md) · *ft*
 - [UK government vows to protect litigation funding that helped sub-postmasters](3d089314-eb97-4e21-9101-962876c7d480.md) · *ft*
 - [European business schools dominate in sustainability awards](572a9c06-c7be-41ea-b942-5f98b4734181.md) · *markets*
+- [Best schools award: the educational institutions on a mission](d80984ae-318f-4799-9c83-ea57277d7823.md) · *ft*
 - [Academic research award: problem solvers for the planet](3628bb66-af11-4203-a562-14705a541e71.md) · *ft*
+- [Teaching award: innovating business schools push towards a brighter future](aade432c-5fe7-4d1f-bf98-c2914682f653.md) · *markets*
 - [Business schools pushed to provide a more responsible education](403cc36e-870d-4c10-82f0-9d2b26dfe2ab.md) · *ft*
 - [Joseph Nye: ‘You can coerce by economic means’](eab666aa-2a85-493e-bf3c-ada56583d73e.md) · *ft*
 - [Business school instant case: where next for ESG ratings?](9349f55c-86f5-419a-ab68-e2b887885790.md) · *markets*
@@ -27,8 +30,12 @@
 - [From nuptial nerves to a tiger in Tbilisi — the best new debut fiction](e80de0d8-ba2f-46b0-985e-a57e8136dfa1.md) · *ft*
 - [Transcript: Taiwan defies China in election](ff102162-51a6-424e-8c26-e698a75edf5c.md) · *ft*
 - [The ‘smile files’ cheering up gloomy workers](15062ea1-4139-4b7e-9a14-0449b299bf13.md) · *ft*
+- [Banking watchdog warns on AI as global leaders gather in Davos](8f90bb0b-2a22-4960-9539-ee933fa074fe.md) · *technology*
+- [Donald Trump enters Iowa caucuses with wind at his back](dd03eda5-e824-49c9-beaf-6164c2152142.md) · *ft*
+- [Self Help podcast review — travels with a man and his mental illness](ad550505-def3-4162-a30e-cce8f9d32685.md) · *ft*
 - [Deforestation surges in Brazil’s sensitive Cerrado region](3156a1f8-8b9e-4ae3-b77c-53d293d72f4c.md) · *ft*
 - [Tether crypto token increasingly favoured by money launderers, UN warns](78c6ea20-5e9d-40ba-867f-1e0431ebb710.md) · *markets*
+- [Fund manager Rajiv Jain takes $2.8bn bet on Middle Eastern stocks](4f0c9d6e-23a2-42f3-9ec4-aa414d30ea40.md) · *markets*
 - [Meet the SAD-busters](4465e2ee-4e23-4ca4-8f45-6066abd70ad9.md) · *technology*
 - [America needs straight talk on trade](62f13cc2-0954-415f-85e7-cd3c2b2b54b0.md) · *ft*
 - [How new rules could influence the 2024 UK general election](d699cdeb-068e-4d92-b18b-1584d55bf3aa.md) · *ft*
@@ -49,6 +56,7 @@
 - [Why Ukraine peace talks are more about talking than peace](196f5f8e-38cf-45b2-b45d-2e73596bab11.md) · *ft*
 - [Australian court allows Santos pipeline to proceed after dismissing Tiwi Islanders’ case](e6e75e73-f395-4e6f-bead-041bd6b2e044.md) · *markets*
 - [FTAV’s further reading](302a24b6-27b5-4eb1-8e19-12b7126c3c5c.md) · *alphaville*
+- [North Korea tests first solid-fuel ‘hypersonic’ missile](a46d5551-ce2d-4c23-8576-2ae680be266c.md) · *ft*
 - [Maldives pro-China leader gives Indian troops March deadline to go](3121354d-cd91-4737-95ea-ae74e4a4a2b7.md) · *ft*
 - [Taiwan loses diplomatic recognition of Nauru in wake of election](686c0193-4279-4a33-a6ea-09e3f8ed5a64.md) · *ft*
 - [Post Office scandal shows we need good governance when tech fails](e5546124-eed6-476f-a16a-6b64fc497a80.md) · *ft*
@@ -64,7 +72,9 @@
 - [Baidu’s share slump shows US hold over China AI sector](971f42dc-0782-484b-b3d3-b486cd55bf23.md) · *lex* (technology)
 - [Morgan Stanley got off lightly](b8e4306f-ab45-47f4-8455-fdddf9843228.md) · *alphaville*
 - [The green issues to watch at Davos 2024](61d9e2ad-906b-4754-b39a-1e7f95f30bcb.md) · *gillian-tett*
+- [Chess: World champion Ding makes comeback at ‘chess Wimbledon’](8e08ca33-9f5e-4713-8471-77cea5c1117a.md) · *ft*
 - [UK rail passengers face fresh wave of strikes](ff306882-6250-4932-a776-4aa15931906b.md) · *ft*
+- [Taiwan can still avoid Ukraine’s fate](d77ec25e-8d78-43d8-acc5-359dad4a158f.md) · *ft*
 - [Snowfall in Davos belies climate change toll across Europe](0f73a2ac-f6e4-4dc2-9732-e38a7e53752f.md) · *ft*
 - [Ukraine shoots down Russian spy plane](970c4502-808d-4fec-8f97-91f8bb84beea.md) · *technology*
 - [The red ink that flows from the Red Sea attacks](260479e1-8e69-47ad-b936-4a11aaa163df.md) · *ft*
@@ -81,6 +91,7 @@
 - [Boeing opens factories to airline customers as it beefs up inspections](ffb7bb05-ede2-477d-99d5-8d647878566c.md) · *ft*
 - [Rishi Sunak signals UK could take part in further strikes against Houthi rebels](2378f4a6-ebd7-4b02-9818-f1aa99d7d721.md) · *ft*
 - [The noisiness of financial factors](2e87e7f9-c2ad-4dcb-afc3-2a0f8d0a6ca3.md) · *alphaville* (markets)
+- [Greek government plans Athens airport IPO to sell 30% stake](bc8a02cd-59e4-4324-8f79-41426cbbd688.md) · *markets*
 - [Why Deutsche Bank won’t lead European bank consolidation](d59e28f0-4611-4119-9939-6ff5ce304e30.md) · *lex*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](0ab0668a-9f40-4c1b-8080-1614c2182332.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](0ee98c16-bd1f-4b0a-ac3c-52b50faee408.md) · *ft*
@@ -101,6 +112,7 @@
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](4eb28c9e-1f41-40f6-919f-61662ebd2b83.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](506851e4-cf68-44ad-b1f7-6100ee28ebcf.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](52926b65-cfb3-4c92-8826-ff34f777aeac.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](54d3defa-352f-448f-bbf1-833048109b64.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](566b21bd-ab33-445a-a37f-38539cc972f2.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](5a22fdbb-2f84-43f1-b2c4-976da88b9e19.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](5ca2d1fa-1156-4272-bcf6-4ac8d240b016.md) · *ft*
@@ -114,6 +126,7 @@
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](7fc00db7-e78a-4eeb-817e-b35ff31e03e9.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](81047fd1-5803-4016-b124-2d73443e51a3.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](8193611e-1701-42f6-af94-084dfb11dc03.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](82a5c0a8-244b-43ff-a657-59c3aaeb6e67.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](83f8e592-72a6-4dd6-80ad-c6880e5b423c.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](87f8954e-2264-4c2f-899f-9855f3891018.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](88edb302-3620-41ff-8be9-e647fcf873bc.md) · *ft*
@@ -121,12 +134,15 @@
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](8f81f0c7-70ee-4d47-9397-b0874c5e2d87.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](94458379-d6d0-43b1-87a2-8128353599ea.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](95fa506b-37db-43e2-bbf7-0bea6b66d8cf.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](97f539a0-e7a8-4f63-8d81-1a7a5e36490d.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](98d38a65-3d62-45b8-a479-806df041a166.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](9a384a0a-cd69-4fcc-8f1e-5fc71b50f5a1.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](9e603164-af1b-48e3-b6f4-6140bb2ede9f.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](a885c1cc-e4e0-4834-a4ef-51fc9f4c3130.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](a9b75d22-0d43-4eb1-8881-d00bc707cb3c.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](ae163819-86e2-43f0-ac0b-9660f4cd33f3.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](aef774ab-bf44-4fe3-aa8d-5a443bc55274.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](b4454612-5232-4e99-bac3-dee1971c044f.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](bb49b0a2-e875-41d4-bf8c-4f51ed0f7046.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](bb8cb39e-8dc5-4b8d-8227-dbcab0ce3234.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](bca27efc-ecdb-4004-868e-df02011bc023.md) · *ft*
@@ -150,6 +166,7 @@
 - [Shell under fire from Europe’s largest asset manager over climate policy](8e530a5c-6f67-424a-a9d9-a14d395ee4c1.md) · *markets*
 - [FirstFT: Donald Trump wins Iowa landslide](daeb64b8-36d6-47df-8d95-bcad63192b1d.md) · *ft*
 - [Correction: Afghanistan](23416e63-2ff5-4918-83cd-c8ccd521fbf6.md) · *ft*
+- [Iran launches missile strikes against targets in Syria and northern Iraq](92023201-01db-4338-8266-322cfb4988d4.md) · *ft*
 - [Donald Trump wins landslide in Iowa with Ron DeSantis a distant second](da316974-1340-4000-8644-9851506e4603.md) · *ft*
 - [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](04ebd5af-c043-47b0-bc39-330f09e9fa1f.md) · *ft*
 - [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](089b8369-27ac-40c2-97ce-75568aef824d.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-01-18
 
-148 articles · [January 2024](../README.md)
+154 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,632](1dde92f2-4aab-48aa-9c60-03a8265fff22.md) · *ft*
 - [Letter: US may rule the waves, but who’s really bene­fit­ing?](a9c21d41-920f-49ea-a95b-02c49b0a8983.md) · *ft*
@@ -12,6 +12,7 @@
 - [Will China let Japan forget its 1980s bubble?](f9b2d14f-b352-4b4c-99a6-812a3a37bdf6.md) · *markets* (equities)
 - [India’s brewing coffee battle pits Starbucks against Pret for share of growing market](a8acb67b-34aa-49eb-a310-2af0c2b3b52f.md) · *ft*
 - [China hopes for ‘dragon babies’ as population decline gathers pace](b9a4afc3-dd60-4f82-a74d-0541e7650252.md) · *ft*
+- [US conducts fourth strike on Houthis over trade disruption](0c518418-eef1-43c8-a558-348d27983034.md) · *ft*
 - [Dover Port inspectors warn funding cuts risk UK food safety](2982b368-aca0-404d-92b1-eca5f3d674ff.md) · *ft*
 - [China launches military manoeuvres around Taiwan in wake of election](872c0ceb-9dc8-4451-9a36-b58b880b9742.md) · *ft*
 - [China is not out of the woods yet](c954faf6-4cf1-40d8-9758-6b14bd9736b8.md) · *ft*
@@ -53,6 +54,7 @@
 - [Singapore minister charged with corruption over kickbacks from tycoon](6db108d8-f44c-4fdc-86ee-e70df8c3177f.md) · *ft*
 - [Sainsbury’s to exit core banking business](9d03e18a-9783-4c2f-85b9-fbc54417b090.md) · *ft*
 - [TSMC forecasts return to strong growth as global chip market recovers](2126b014-943d-4c03-8c8b-2dd07b4bbb74.md) · *technology*
+- [Watches of Switzerland shares plunge on profit warning](ffb0ac19-20a0-4823-8af1-b2dab17705a1.md) · *ft*
 - [A week of Conservative miscalculations](665b5aa3-cfa5-48a9-9809-c432058b6a1d.md) · *ft*
 - [Fujitsu suspends bidding for UK public contracts after Post Office scandal](b6756dc2-458d-44ba-a735-dcb11756aaca.md) · *ft*
 - [The Russia risk around Chinese banks is rising](07075093-1bb5-4132-95d8-b44d80452409.md) · *lex*
@@ -96,6 +98,8 @@
 - [For all our fear of AI dystopia, it may help to level up society](8f7b9b52-9243-4c34-af80-223522273ab4.md) · *gillian-tett* (technology)
 - [If spot bitcoin ETFs are so great, why’s the bitcoin price down?](add2ad9f-f3b5-42b4-98e7-13b556b4aeb9.md) · *alphaville* (markets)
 - [Britain and the EU can share ‘mutual investments’](7622df9a-b186-4bd7-88c3-b37673eef838.md) · *ft*
+- [UK general election poll tracker](c7b4fa91-3601-4b82-b766-319af3c261a5.md) · *ft*
+- [Hipgnosis Songs Fund adviser offers to drop clause on music rights](faa3429d-c55a-4e83-a68d-83cfa67d5881.md) · *ft*
 - [EU lawmakers agree deal to curb diesel truck pollution](fc41a17d-322b-4162-9537-d47350ba3db6.md) · *ft*
 - [German car parts suppliers plan job cuts amid costly EV transition](ceefa6bb-a7db-4f36-ae1e-04a5c4f6cb09.md) · *ft*
 - [Rishi Sunak vows ‘more to come’ on pre-election tax cuts](6b165677-a991-4f0b-8dea-018cc1a35379.md) · *ft*
@@ -114,12 +118,14 @@
 - [JPMorgan paid chief Jamie Dimon $36mn in 2023](3648e5e2-b114-4687-99f6-38e1f40072f6.md) · *ft*
 - [UK faces post-Brexit border disruption at end of January, Labour says](3188a79b-9252-4ad3-99c8-21b24d6ba654.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](045ca77f-ed4f-476b-9208-183fc411615a.md) · *ft*
+- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](06a9fdd5-47cb-42da-86b8-0c09422a7dda.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](28166f60-bd61-476f-a8a6-04f6f4dfc551.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](2b05ed23-cdfd-4f4a-86bd-d51ef4f2a23b.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](33a4b1d4-6036-4871-98c9-7d5ca822d7fc.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](3755b30f-9a04-4e08-ac8a-32583f4067e7.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](39e1f80b-1b03-4408-b362-1b5bd79e395d.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](47bdb1f3-bbe9-4ac5-bf8f-db50c57788be.md) · *ft*
+- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](4bd13bf6-3e71-4ae0-9b02-090caf4da329.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](56e49d0b-f563-412a-8a05-7dd18b187ed6.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](634b4c58-1c5a-42fb-ae2f-3aae2a639c2e.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](66d6d803-f2b3-4819-b7fa-a75cd52ee0e7.md) · *ft*

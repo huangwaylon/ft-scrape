@@ -1,21 +1,25 @@
 # 2024-01-30
 
-94 articles · [January 2024](../README.md)
+115 articles · [January 2024](../README.md)
 
 - [Letter: Brit­ish nuc­lear timeline — world leader to also-ran](7ae89068-e005-4f05-99b8-62c331106028.md) · *ft*
 - [Letter: How fin­an­cial ser­vices can stop deep­fake fraud scams](847456db-3040-470f-a02f-e95d4eadc499.md) · *ft*
 - [FT Crossword: Number 17,642](cca19761-a472-43b1-9bdd-df85c4521214.md) · *ft*
+- [Letter: A func­tion­ing board needs non-exec­ut­ive dir­ect­ors](df1279e6-99a3-47c8-ac63-2a29ee485472.md) · *ft*
 - [Letter: Surely one Amer­ican party must be pro-enter­prise?](4e22d63e-1b42-4f3d-b4b6-54795e6f98ce.md) · *ft*
 - [Surge in number of overseas graduates working in UK care sector](0927ea95-ac1a-4e1f-a13d-c37d1d4f5655.md) · *ft*
 - [Climate change protester throws soup at Mona Lisa](a63bc6fb-f41a-4a0c-9ec6-8ee6f58880a0.md) · *ft*
 - [Letter: EU par­lia­ment has more clout than West­min­ster](9b575c39-7b90-420b-bf49-d1799fb53f8d.md) · *ft*
 - [Letter: French farm­ers ‘don’t give a mon­key’s about far right’](6c454ccc-561a-4c20-8bf5-1cff6c69dd01.md) · *ft*
+- [Letter: Pro­tec­tion­ism or mil­it­ary adven­tur­ism — the US deserves bet­ter](e55e7c02-a09c-451f-b2ac-365346614e01.md) · *ft*
 - [China’s slump pushes smaller companies overseas for growth](37384212-7181-455d-8a78-cad1b7aa0198.md) · *ft*
 - [The looming trade tensions over China’s subsidies](a5101a0d-a1bf-4591-82f1-4fd9a5fadbec.md) · *ft*
+- [Indonesia’s flood of nickel sparks ‘Darwinian’ battle for survival among miners](dd9434b4-04e5-474d-85ff-7149f89efd19.md) · *markets*
 - [Brexit has hit profits say UK businesses that trade with EU](ffac65e1-1ee3-4a1c-b3b1-ec970bc7b53c.md) · *ft*
 - [The best sports kit for your commute](ffecbf79-1009-4a40-9b34-30da6832af94.md) · *ft*
 - [Investment Masterclass: An insider's view of the City of London](3a03e5ad-9867-4aa7-94c0-f9afddc79fb2.md) · *markets* (equities)
 - [China’s not so Evergrande](90b4f0a3-9824-43a8-969b-70b32cbed700.md) · *ft*
+- [Binance bows to trader demands to keep their assets elsewhere](54438320-3bef-4830-b5c6-630639b300e0.md) · *markets*
 - [Germany needs to get tougher on Israel, says former Merkel adviser](e415c935-690f-4340-91ee-0d0bfedef7b2.md) · *ft*
 - [The Turkish terminal helping disguised Russian oil reach Europe](e5be1cac-3901-4066-a036-f78546b55eaf.md) · *markets*
 - [Bulk commodities vessel owners face pressure to travel through Red Sea](8527cb03-e487-4da2-946a-638dce9d6036.md) · *ft*
@@ -24,8 +28,11 @@
 - [Through the Lens — Latif Al Ani’s peerless photographs of ancient Iraq](8db181c2-a5a4-4995-8bdf-ce88f15b4367.md) · *ft*
 - [On, the sports shoe disrupter hotfooting it towards leisure](71936f89-433d-478a-9d04-157cb7a1a755.md) · *ft*
 - [Goodbye to the days of ambient cultural liberalism](bb224088-1a40-4b23-91f3-aff748272cd0.md) · *ft*
+- [Top accounting firms admit breaking rules safeguarding audit independence](a3bdf4fc-151c-436f-aeb9-b5e9b4d60d23.md) · *ft*
 - [Europe can still avoid the coming ‘green steel’ crunch](ffaae533-b555-4a40-8b77-d0dda278b874.md) · *lex*
 - [What’s happening in Copenhagen: FT Globetrotter’s month-by-month guide to 2024](1ecf2c69-1cea-4956-985f-867ddc40944d.md) · *ft*
+- [London in 2024: FT Globetrotter’s month-by-month guide to what’s happening](d63bdc55-453b-4d21-aa5d-ea392dc32867.md) · *ft*
+- [Hong Kong in 2024: FT Globetrotter’s month-by-month guide to what’s on](e839395f-2dfb-4ecb-92de-b06eba0d7420.md) · *ft*
 - [Business books: what to read this month](397db84e-ce4b-4a27-b026-df700eba8b6e.md) · *ft*
 - [Silicon Valley investors build $300bn cash pile in start-up funding crunch](eb2e085a-ef5a-4e91-8634-747e2a602fbe.md) · *markets* (technology)
 - [How do I prepare for the future workplace?](992f648a-cf24-49b5-8240-92d4ef72d605.md) · *technology*
@@ -38,6 +45,7 @@
 - [FT Globetrotter’s month-by-month guide to what’s on in our cities](643c0ac2-e9ed-470b-b098-0d9e68fc7b36.md) · *ft*
 - [Why Italy’s €5.5bn development pledge won’t be enough for Africa](dc4b4b1a-2578-475a-a9a2-84cb01db5fd4.md) · *ft*
 - [David Cameron pushes for ‘irreversible progress’ towards two-state solution](1c4aa838-29d2-4fe0-8005-d5eb5e78ee4b.md) · *ft*
+- [Evergrande liquidation to test Hong Kong’s legal reach in mainland China](70ab51be-82c4-4f48-ae9a-96bba06eb4ae.md) · *ft*
 - [FTAV’s further reading](537acfd1-b8dc-46ff-8f34-5ac331ceffff.md) · *alphaville*
 - [The Magnificent 7 value trade](f9ea1055-da25-44b5-bb4d-3fc5447fcb0c.md) · *unhedged*
 - [Hong Kong to bring in new security law to follow China’s crackdown](948432d9-3ef6-452a-9f5e-7bc47ba0d116.md) · *ft*
@@ -57,7 +65,9 @@
 - [Zurich’s sale of $20bn life insurance book to PE-backed group collapses](8593fb2a-50a8-444e-8929-617d60e44259.md) · *markets*
 - [Transcript: Investment Masterclass — An insider’s view of the City of London](1e58c93b-d538-4c8b-89c8-36143fc10f46.md) · *ft*
 - [Mexico’s US natural gas dependency tested in election year](37d2f10f-8479-43d9-b862-7f11f5b0565c.md) · *markets*
+- [‘Ukraine fatigue’ is unpardonable](ca7fa865-97a1-4013-bde6-b69731b03232.md) · *martin-wolf*
 - [The days of $100 oil prices are over](57f1ad77-119f-42df-a1ff-3d57df70ba80.md) · *markets* (lex)
+- [UK gives European fund managers long-term market access](845a0e0b-26d9-4509-94f1-1572cba48299.md) · *markets*
 - [Putin vs the West: At War TV review— world leaders offer candid reflections in BBC documentary](38c4928b-3d46-4240-ac42-ddd56145ae92.md) · *ft*
 - [Welcome to the era of the non-state actor](16ec4c4c-b5d6-4198-89be-d825f8d2efaf.md) · *ft*
 - [The Fed’s battle against inflation is almost complete](b821d365-2f3e-458a-ab0f-60f71feafb1c.md) · *ft*
@@ -65,34 +75,45 @@
 - [IMF warns Jeremy Hunt against tax cuts in call to shore up UK public finances](539038c3-2cc2-4023-b8d8-932b81be8f3a.md) · *ft*
 - [Best new audio books: from wedding meltdowns to tales of exile](164fb755-3132-40ca-bda7-e98d9a50d096.md) · *ft*
 - [GAM’s hand-wave history of humankind](f02966c6-00c2-45bb-876c-62313ffecbce.md) · *alphaville*
+- [UK mortgage rates fall for first time since 2021](c7abc82c-8d1e-4ec9-8630-971fd806cc54.md) · *ft*
 - [BGC settles lawsuit with ex-partner over alleged $35mn fraud](57fd2580-7361-4554-9df2-695e5ebf0cec.md) · *ft*
+- [Corporate insolvencies hit 30-year high in England and Wales in 2023](d1b95539-4afe-4a33-9e08-b05c1099efb8.md) · *ft*
 - [PwC UK chair backs ‘loud restart’ of CBI after scandal](d5b8452b-df38-45f3-a582-7288621579d0.md) · *ft*
 - [UK told to issue more short-dated debt as pension fund demand wanes](369ba1d8-43e9-49eb-a31d-12936bc66313.md) · *markets*
 - [KPMG UK partner pay climbs despite slowdown](454ff975-3f9d-486d-8aaa-005d72759012.md) · *ft*
 - [Hopes rise of a break in Brazil’s IPO drought](5787e31b-8d5f-4c70-9014-5e9cc2ac45f6.md) · *equities*
+- [Spanish prime minister’s Catalan amnesty deal falters as separatists revolt](a5b4bfe8-7949-44c6-8826-7580ce428dc3.md) · *ft*
 - [Volodymyr Zelenskyy prepares to replace Ukraine’s top general](aa9aacfc-c248-4550-bf28-d79ad4c553cb.md) · *ft*
 - [Der goldene Hahn at the Komische Oper Berlin, review — what did we just watch?](f2ba743b-240e-4fad-b3c4-4b084926b0e3.md) · *ft*
 - [UPS to cut 12,000 jobs as revenue outlook falls short on weak parcel demand](14be2085-5e2c-49d8-ba1f-cc6aad4a5164.md) · *ft*
 - [Meloni appeals directly to Orbán over shackling of Italian activist in Hungary](641000dd-a861-4021-b1f4-cc3415615fbe.md) · *ft*
+- [Sky to cut about 1,000 jobs in UK in shift to digital streaming](4b9056ef-cc21-4c6b-b7ff-4d5f2ae786a6.md) · *technology*
 - [Sustainable investment can lift Britain out of its slump](0c333065-a2f9-42b6-a9ec-c9faa59fce70.md) · *markets*
 - [Like a Dragon: Infinite Wealth review — open-world yakuza epic revels in postmodern absurdity](09ecaddf-c6b9-412a-9c6b-8b3d935dcf8c.md) · *ft*
 - [France turns up heat on Brussels to address farmer protests](19e658a4-8757-49ce-8953-342203b0ae71.md) · *ft*
 - [I, sommelier](5df5d4b1-9a6c-4154-8154-72a6f8e6cb4e.md) · *ft*
+- [Hamas ‘studying’ proposal for six-week pause in hostilities with Israel](c4dc6eef-b640-4d56-9caa-c1d1207ee3b9.md) · *ft*
 - [Week 5: Quiz questions](fb3e1f47-ad13-4ab1-b3ea-305a30a442a1.md) · *ft*
 - [ANC suspends former South African president Jacob Zuma](c60161b6-8d6e-4c02-b6af-7b4f5f47e7cd.md) · *ft*
 - [The unlikely projected recovery in UK births](bfa1e01e-7d55-4d14-b2bb-efd915bc0382.md) · *alphaville*
 - [Blossoms — the television sensation that’s gripping China](a32cb75b-121a-49fe-9fb7-fc01adfe357f.md) · *ft*
 - [Israeli commandos kill 3 Palestinians in West Bank hospital](543970da-7993-425b-a742-fb23bcd417e7.md) · *ft*
 - [How to deal with the EU’s Orbán problem](3d32fdab-e0fe-45c9-8005-fa9744b6b295.md) · *ft-view*
+- [UK police seized £1.4bn of bitcoin from China investment fraud, court told](7aec98dd-6161-4ee9-8e0e-654fc7e0fae3.md) · *markets*
 - [CD&R’s Morrisons sells petrol forecourts to sister company MFG for £2.5bn](10e54c35-e2cd-426e-9460-e5d3f091c978.md) · *markets*
 - [Iran calls in UK ambassador over ‘murder for hire’ sanctions](718f4611-bd8e-47b6-8fd3-55afcc182042.md) · *ft*
 - [UPS’s results don’t offer canary in the coal mine hint for US economy](9a501773-7849-4a2b-8302-b01c82fc73e5.md) · *lex*
 - [Rachel Reeves says Labour would not restore cap on bankers’ bonuses](e998703a-4285-4a3a-9c43-2f4bc16644e1.md) · *ft*
+- [Russian banks post record profits despite western sanctions](4b29452c-fb4c-44f4-8de7-8877886c9add.md) · *ft*
 - [Can Biden respond to Iran-backed attack without escalating the war?](a5b3ded7-6c10-4586-a263-d884c78ef592.md) · *ft*
 - [Can China rebound in 2024?](995f7fd2-74ac-4bee-9d60-df00d7a442cc.md) · *ft*
+- [Sotheby’s cleared of art fraud in Russian billionaire’s lawsuit](aab0e6c1-9cf3-4226-b093-1b6537bff696.md) · *ft*
 - [The “beach effect” and the benchmark](6ec06d80-c59b-40e9-b2c4-567b9cbc393a.md) · *alphaville*
 - [FirstFT: Judge blocks Elon Musk’s $55bn pay award](4dbfc3c2-39d5-464b-82a1-fb4c9975d569.md) · *martin-wolf*
 - [Alphabet’s advertising growth falls short of Wall Street expectations](df2b7d62-39cd-461e-ac4f-b6ded31a6687.md) · *technology*
+- [Microsoft’s and Google’s AI plans clouded by concerns of rising costs](a062df1d-aaf5-4604-8f97-4444170482f2.md) · *technology*
 - [Europe’s top chipmaker Infineon boosts hiring in India and Vietnam](106d0130-8561-476a-9705-237108abccbd.md) · *technology*
+- [UK justice secretary says prison expansion ‘bogged down’ by planning constraints](51582422-b494-417f-bf35-a5d166fe45ff.md) · *ft*
+- [Ken Griffin casts doubt on Nikki Haley’s hopes after $5mn donation](bf846fb8-815b-43a0-9052-56f394fb5d50.md) · *ft*
 - [Transcript: How can I help a grieving colleague?](9f1f8795-0d9f-428b-8da6-08d99d61a04f.md) · *ft*
 - [Elon Musk’s record $55bn Tesla pay package voided by US judge](4ea5fbbb-42a4-405f-a4cd-3f0528e66ccd.md) · *technology*

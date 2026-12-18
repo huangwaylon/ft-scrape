@@ -1,6 +1,6 @@
 # 2024-02-19
 
-102 articles · [February 2024](../README.md)
+123 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,659](1c97d48d-2efe-4077-ac87-f40d552e1711.md) · *ft*
 - [Government to outline new curbs on short-term lets in England](67e1d19d-5a70-4f99-b9d9-541fc5316a46.md) · *ft*
@@ -14,6 +14,7 @@
 - [Letter: Biden must tell Israel to stop the war and let aid in](5e31757b-369a-4438-9683-3e5c6d833365.md) · *ft*
 - [Letter: Not as exciting as landing at Kai Tak airport, for sure](bc55eb9b-6b07-435a-b5c1-37020f16859c.md) · *ft*
 - [Letter: Blame real estate owners for the woes of department stores](58bb3754-ff7c-4f4b-b343-4791d9706baf.md) · *ft*
+- [Psychology class: Time off for new fathers raises bias awareness](bd8ccada-ad49-42b6-8d48-86079ad596d7.md) · *ft*
 - [Psychology class: America’s childcare system is broken](6f84d20f-cce9-4988-857a-4e1aa48cee68.md) · *ft*
 - [Psychology class. The bottle and the blues: how different generations respond to stress](c185a9b8-b300-49eb-923d-83e58311cbd7.md) · *ft*
 - [Psychology class: Swiss bank regulator steps down citing toll from ‘permanent stress’](54dc5ed0-dba9-4b8b-8c6c-a071de6ea2eb.md) · *ft*
@@ -21,6 +22,8 @@
 - [‘The one thing I’ve always had is deal flow’: RedBird’s Gerry Cardinale](de12bbb3-2625-4934-9eaf-be437ed448c8.md) · *markets*
 - [Good news. We’ve got the contract for the worst idea in the world](26462cae-d41e-4faa-80bd-10020a4ccfc2.md) · *ft*
 - [Ten reasons why a mass-market sale of NatWest stock is now a bad idea](93189b3d-391c-4539-9a07-afde8b2b8ea3.md) · *ft*
+- [Fortescue chair slams Germany for U-turn on EU supply chain rules](f255f767-187e-4516-af05-3c6e507c5c07.md) · *ft*
+- [Constellation TV review — one woman gets lost in space and time](dfe12b93-1abd-4eb1-8b85-6c7f817dccf1.md) · *ft*
 - [Gazprom grapples with collapse in sales to Europe](e1b65044-1a97-429a-b1e2-c337a343ec2a.md) · *markets*
 - [The new realism in venture capital is healthy](f0a5e8fa-4313-4de5-9c2c-ae2957191a65.md) · *markets*
 - [Michael Stipe on beards, ballet shoes and Brâncuși](749d971a-7bf8-4375-be57-ff6bfc642675.md) · *ft*
@@ -28,6 +31,7 @@
 - [Investors shun riskiest US corporate bonds on default fears](ea3c6f61-51bd-4730-a13e-8e322136fbec.md) · *markets*
 - [Sport and the city: staying fit in Frankfurt](cd3fd55b-3007-426e-bb13-248deebda32a.md) · *ft*
 - [Europe must ask: what if Biden wins in November?](5b2a82e0-fb81-4a41-b3e5-5cb0ab899b4d.md) · *ft*
+- [UK risks second troubled offshore wind auction round, RWE warns](c9eaacec-f7bb-4ff1-818c-91e3e497f997.md) · *ft*
 - [Fashion rentals find favour but platforms struggle to thrive](df4138e6-d25d-4b50-a537-908055aac476.md) · *ft*
 - [Seize frozen Russian assets before US election, says Estonian PM](19be9642-4ea7-4efe-bf71-10727282bfc5.md) · *ft*
 - [German companies flock to US with record pledges of capital investment](bca7837a-6ac4-4ed1-ab73-18fbdfa5f1da.md) · *ft*
@@ -44,6 +48,7 @@
 - [Spending a lot of time on RuneScape](c49749e7-54fb-46fb-b508-a4964e61e07f.md) · *alphaville* (markets, technology)
 - [Anglo American Platinum to cut jobs in South Africa as metals prices slide](a95f8484-369b-4e07-96c1-11a1b7641041.md) · *markets*
 - [Keir Starmer and Rishi Sunak’s party wisdom gets health check after by-elections](0a072fde-e934-4ff9-9e09-6835d06fa016.md) · *ft*
+- [Crew abandons ship in most damaging strike yet by Yemen’s Houthis](f256cc11-b612-4490-a187-a49c30651390.md) · *ft*
 - [Foreign direct investment in China falls to lowest level in decades](bcb1d331-5d8e-4cac-811e-eac7d9448486.md) · *ft*
 - [Santander returns record profits to investors in bid to boost shares](293262a0-e77d-42dc-b14f-1ca3ea6411e9.md) · *markets* (equities)
 - [Alexei Navalny’s team accuses Kremlin of hiding activist’s body](7a594f66-2bea-477d-88bc-c65cba1e3b4c.md) · *ft*
@@ -51,6 +56,8 @@
 - [China’s Xpeng to boost spending to survive ‘bloody sea’ of EV competition](640bf423-0ae2-4992-8119-61cc6de29159.md) · *ft*
 - [‘Strings attached’: Saudi Arabia steps up demands in tech deals with China](21f9ca35-7170-4eab-bf0b-2f3d0df9bad1.md) · *technology*
 - [China’s new year splurge could give luxury a fresh start](1492c7d3-999f-4bbe-b8b7-7a2284831638.md) · *lex*
+- [German economy to keep shrinking, Bundesbank warns](54e674e0-0210-49f9-ba5b-8187b9b86064.md) · *ft*
+- [Following the money behind Amazon oil development](e3ad9d9d-fb7e-4a57-bfc7-126355ebe398.md) · *markets*
 - [France tightens budget as economic growth slows](02e6cca7-6cdd-44e3-9d1e-71ea9883f4b2.md) · *ft*
 - [Contemporary design can have as much soul as antiques](b3d20e7f-d150-4d89-8e89-c5bb0963db16.md) · *ft*
 - [Driving forced labour out of supply chains starts to get serious](532c06b4-6388-4047-b275-e763fe644a15.md) · *ft*
@@ -73,34 +80,48 @@
 - [JD Vance: Europe must stand on its own two feet on defence](3c87ef13-122f-4e78-a7af-54c75c30a91d.md) · *ft*
 - [Defendant had ‘no idea’ bitcoin funds were proceeds of alleged £5bn fraud, UK court told](16e7be6f-875c-4f2f-856f-441d155b4894.md) · *markets*
 - [China hopes for better luck in Year of the Dragon](84189b06-b61d-4b86-95bf-b631ff575721.md) · *ft*
+- [Kemi Badenoch and former Post Office chair locked in war of words](7ed2d660-03de-499d-8060-3a6278f27448.md) · *ft*
 - [Bayer slashes dividend by 95% as it steps up effort to cut debt](b2e13fc7-020f-49a3-95d4-05d7d26ec7fa.md) · *ft*
 - [UN court begins hearings on Israel’s occupation of Palestinian territories](5e75ef72-c639-4025-a27f-2c470a4777c1.md) · *ft*
+- [Capital One agrees to buy Discover Financial for $35bn](cf009c4d-e893-410f-b8c8-a893e73061ed.md) · *markets*
 - [The patchy record of returning founders](6ffdace2-a4c1-4592-aca9-c5eb87bd845c.md) · *ft-view*
+- [The banks exposed to a UK probe into motor finance](474f5c90-b336-4576-bf12-0f88d0ccde6f.md) · *ft*
 - [Bankrupt Birmingham council takes drastic steps to balance the books](3ec920d6-d4eb-42fe-8cd4-61ec8a17244a.md) · *ft*
 - [S&P Global close to acquisition of research platform Visible Alpha](facadebc-3bfc-4d6d-bd5d-3499ceeade3e.md) · *ft*
 - [Pension fund demand drives resurgence of UK corporate bond market](07b554c6-8e3b-4c01-bb3a-9cdca765ac73.md) · *markets*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](0351185f-17f0-4370-ab96-9488e85e5e29.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](08dd69f6-cf91-44ab-aacc-ab613f49b30f.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](15d311f7-db94-417f-a736-dcc0ea08a6ba.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](1a561b65-d506-4b83-9ac7-55fd2485fdfd.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](1af63f58-2545-4e4e-9c11-8e8ad89eb12d.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](1c8627cb-dd00-469b-84e2-3dd7f05616c1.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](2ed53e99-aa5e-46bf-ad67-31377799fdc9.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](32509e7d-b529-4ad4-bb54-64b43a0eeedd.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](5d735e5f-9ec1-4419-b245-b5b591acdc28.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](60438ad2-6ac6-4ac7-8577-f3de89af11db.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](6f5b5be0-f4f0-4d13-8f3e-3d19e0491e37.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](7edd42e9-500c-45e6-8b01-40c29c700f16.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](7f92d119-04cb-4c8a-b2e2-2f1b104ab452.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](80ffcb59-a6f8-41b1-bc28-1ec72a695ec0.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](97de9b0d-25c7-462a-a845-0c014f52c0e2.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](97eea662-5f2a-4572-b879-7015823b17c4.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](a64113c9-e0f7-4f27-b4ed-08384047dfb6.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](a927650a-8b15-4ff4-89e0-94a1c3174e97.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](a9660ca5-ff24-4467-b5bc-f55ac89b2e8a.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](a967175e-bba2-4953-a4bd-3718f7915d41.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](abf8f4c3-134c-4b26-8a3c-9812ef0cedc9.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](b78960f2-d462-4400-b9e6-0505be2ffc7e.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](bf1f7c14-1807-47aa-a310-679f05674646.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](ca2725d8-b67b-4cb0-a6ff-2eaa511b3961.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](ca2cf531-8559-47e1-a61a-5d0d3ef2d879.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](ca734f35-80af-43fd-88d8-017ff7ff61f5.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](d295e5c1-01c9-4fb0-8b74-e082103d41f9.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](d3d73041-8145-4aaf-9bac-b4c65099657c.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](d6c5eac0-8532-40c7-a27a-7749a332340c.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](d739bc21-6d3b-48c6-a5a6-63f17d6c4903.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](d74cd1cb-abac-4adc-b80b-9687c8e3ccce.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](dbe71370-4195-42c5-a6a0-255893620326.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](eb353aea-c7a9-405e-b6d8-033eb1d60bb7.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](ebdff61d-53c4-4e51-b962-e5f142e5f1fe.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](fc13005d-e926-4909-852f-beedbef228a9.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](fe38e35f-f5ba-463b-9c10-6f900dd89ed7.md) · *ft*

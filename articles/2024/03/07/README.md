@@ -1,38 +1,103 @@
 # 2024-03-07
 
-34 articles · [March 2024](../README.md)
+99 articles · [March 2024](../README.md)
 
 - [Biden-Trump rematch as Haley drops out of GOP race](900fe39d-7715-44d4-92b3-c084fbebfdd5.md) · *ft*
+- [Letter: Navalny’s killing should make patriotic Republicans reflect](7ae6b3d7-85f5-4394-8ac8-9e838077a603.md) · *ft*
+- [Corporate Japan must quit the side hustle](e4471ea1-daab-4c8f-b1f6-07dd53e2f711.md) · *ft*
+- [Asian private equity firms use controversial route to exit investments](09c08841-a8d8-4712-a6ac-ecdcbc17944b.md) · *markets*
 - [The Lehman liquidators taking on China’s Evergrande](c1f7f9f4-8fe8-4264-a873-3769b35b2bc5.md) · *ft*
 - [Warmer, wetter, hotter, drier — February caps unending stretch of record temperatures](8a436da0-0531-4561-b6f8-35fcd79b6d79.md) · *ft*
 - [US High School Economics class: Bitcoin price tops $60,000 for first time since 2021](142f01b9-3b7a-407e-8c7b-96acc5a96fa5.md) · *ft*
+- [Apple is not the only company backing away from driverless cars](0ccd1769-51dd-4fa8-b4ed-3f0548d7a425.md) · *lex* (technology)
+- [The Polish top judge opposing Donald Tusk’s pro-EU agenda](78d9087c-c286-4b6c-9ae1-09b07341d020.md) · *ft*
+- [Meet the glovemaker to the stars](f6397b4d-4bd1-4bab-acbc-994f86ca2e55.md) · *ft*
+- [Arab world directs anger at US and the west for Gaza devastation](7392be54-fbe6-4f22-95ec-94c5309e26ff.md) · *ft*
+- [An ode to the trench coat](5dd0bafd-713d-46ee-bd17-9713d0c2ef38.md) · *ft*
+- [America’s most powerful union leaders have a message for capital](0151b496-a5c2-4dd5-bdc3-09f94524ff0e.md) · *ft*
+- [The Budget: what does it all actually mean?](00334ec1-b63c-4d10-bc57-0c0f9c031240.md) · *ft*
+- [Joe Biden set to lay out the choice facing US voters in race for the White House](2d24477d-e3e2-4936-bca9-928e4b255b62.md) · *ft*
+- [How trade can save the planet, one tedious spreadsheet at a time](4d7f8c2e-dced-416f-8a9a-74360e4c2782.md) · *ft*
+- [‘Zero chance’: Bayer chief rules out capital increase as investors slam turnaround plan](a195b406-8c81-4c8c-9f61-db6130263456.md) · *ft*
+- [Steven Mnuchin cashes in on a banking crisis . . . again](f6528d3c-28db-4feb-b952-822c54ff3e65.md) · *ft*
+- [Is private equity actually worth it?](5d0eab23-2c36-4572-a209-dd3c7f1647e0.md) · *markets*
+- [SEC ‘caution’ extends Vanguard’s ETF share class monopoly](f9f286be-a974-4181-9f28-bdad04c8d28e.md) · *markets*
+- [Transcript: Is private equity actually worth it?](989f904a-7a0e-4b6f-a93e-cc76afa97228.md) · *ft*
+- [Transcript: Netanyahu defies the west on Gaza](e6023882-a8a9-49c8-8c50-0d1d954f2278.md) · *ft*
+- [Women’s lack of confidence widens gender investment gap, study finds](120ba6b9-b8f5-4000-a618-07c6f8f7d845.md) · *ft*
 - [A better bull market?](77b3e6ca-2631-4cbe-b3e1-1bebab681080.md) · *unhedged*
 - [Chinese trade rebounds on electronics and exports to Russia](44c673b1-4eb5-4233-9c4a-a6980221b3d8.md) · *ft*
+- [The hedge fund-bank nexus](772b8e2e-c6f1-4daf-9fcf-1a070faee7c9.md) · *alphaville* (markets)
 - [FTAV’s further reading](a6b0ea7b-041a-458f-a92f-eef6165e144f.md) · *alphaville*
 - [China’s iFlytek looks abroad, minidramas go viral](17a7bf78-81d2-4943-a15a-10211d9d00cf.md) · *technology*
+- [M&S co-chief executive Katie Bickerstaffe to step down](53864343-a2dc-4957-8b0e-bf19659f6faa.md) · *ft*
 - [Why we cannot rule out a Tory comeback](6d764db9-4788-47f3-a0be-53e52e356e0b.md) · *ft*
 - [Melrose raises profit outlook after doubling earnings](988a28e3-3145-47c2-9159-c36a6f6be233.md) · *ft*
+- [Joe Biden to propose big tax rises for billionaires and corporate America](65b77e89-6c4f-4820-b697-5c3852909ada.md) · *ft*
+- [Admiral signals end of car insurance price surge](a256237e-619b-436e-a679-9ba7fe70b3ee.md) · *ft*
 - [Japan’s drug stores could benefit from activist investor treatment](b0a6a5fe-a26f-4778-b041-370c09c6e0a2.md) · *lex*
+- [Warner kicks off bidding war for French music group Believe](3a8bee01-9f8c-43b5-9c6f-9ce616f38118.md) · *ft*
+- [Jonathan Buckley’s Tell — truth and lies](13fc76e8-5f34-4bf0-aa0e-49522c385bcd.md) · *ft*
+- [Parsing Europe’s productivity stagnation](0eec0b4a-ada0-4054-bdc0-8fa3c821b0b0.md) · *ft*
+- [Nato needs a bland, non-ideological leader. Mark Rutte will be perfect](16022507-40e9-48f3-af8a-0a94c6745a82.md) · *ft*
 - [Camille, London: ‘Why have so few, if any, done this before?’ — review](9f13d450-b65c-41f7-892e-9d4cf05fa315.md) · *ft*
+- [Lufthansa profit growth outlook clouded by labour disputes](8f0e1031-d50b-47b0-9643-5e9f48a838dc.md) · *ft*
+- [Once more unto the ‘active comeback’ breach](478c2b99-0727-4594-a90c-745d4915f640.md) · *alphaville* (markets)
 - [Brighter skies for US offshore wind](4b433c77-927e-4738-ac11-a42cd10edf90.md) · *ft*
+- [Lloyd’s of London delivers best underwriting performance since 2007](71f4e3a1-42e6-4c6b-aa2d-8e09ca152ea8.md) · *ft*
+- [Nationwide shows challenger banks’ failure with cut-price bid for Virgin Money](7b43cb89-8777-4599-a1a0-d2d8bbd1ba78.md) · *lex*
+- [What could the British ISA be worth?](2c699e95-be6c-452a-b9ec-e12e00c1e2a8.md) · *alphaville*
 - [Christine Lagarde signals June rate cut as ECB lowers inflation forecast](b03ce54c-7c6d-45e2-ae79-4b7129841f1a.md) · *ft*
+- [Chelsea Football Club owner made £650mn loss after new player splurge](98164833-859f-460b-af44-073999064c34.md) · *ft*
+- [UK wage expectations fell below 5% in February](6f921ef4-fee6-473b-bfe6-0e27790ac5f3.md) · *ft*
+- [Red Bull suspends female staffer at centre of Christian Horner claims](8ee269dd-20ee-44a6-bd7d-41be8898b79f.md) · *ft*
 - [Signa tycoon René Benko files for personal insolvency](ac2cad7a-6f9a-4927-a79e-33bc4d206cc2.md) · *ft*
+- [Frida film review — glossy documentary tells the story of the artist’s life](9dd3961e-5a60-4c25-b44f-73db2a816cfd.md) · *ft*
+- [Do Not Expect Too Much from the End of the World film review — trashy and smart satire fuelled by fury](4e8965b3-75dc-4824-9448-1aa491b1f57d.md) · *ft*
+- [Musician Bat for Lashes: ‘When you become a mother, a lot of empathy and rage comes up’](2afbe80a-49cb-4a8b-b25f-6a6607421ad3.md) · *ft*
+- [EU mistake opens 18-month window for unlimited dark trading](16595fbd-473a-4161-acd4-b56058c10546.md) · *markets* (equities)
+- [UK Insolvency Service seeks 15-year director ban for Lex Greensill](927fb801-2dde-4841-81bd-3f9b95e41b95.md) · *ft*
 - [Potter Payper at Roundhouse, London — real-deal rap from a life of drug crime](c32ed8b4-1058-4822-b3ab-89e96b54c0be.md) · *ft*
 - [Italy: Europe’s unlikely outperformer](378ab955-eda2-4922-93aa-8eb0f8a6b7c6.md) · *alphaville*
+- [How to actually help America’s minority-owned businesses](d89bcea6-a296-47e6-bb47-e23ba8869cc0.md) · *ft*
+- [Decision on UK trade settlement times stymied by City divisions](9de6b082-6016-4fa5-9933-ddb7de44119f.md) · *markets*
+- [Reading small print for fun and profit](142097ae-9bb1-4c8b-ade5-4c3d2dfc2213.md) · *alphaville* (markets)
 - [FirstFT quiz: the week in news](804f45a0-ff71-442b-9fed-a12fe17040b0.md) · *ft*
 - [The B-word Hunt failed to mention](330c2ed2-c662-41cb-b1f3-32c789fdfa7d.md) · *martin-wolf*
 - [Crispin Odey accused of rape in High Court submission](536bef58-41ae-42ff-9875-93296dbab728.md) · *ft*
 - [Donations to Tories more than double those to Labour ahead of election](87e113f1-8aa1-42af-98bb-ca18ec4dabdb.md) · *ft*
+- [The EU’s giant experiment in tech micromanagement](03f8c8f5-a968-4060-a5b1-a62b225fb39b.md) · *technology*
+- [A rotten system for sovereign debt restructuring needs fixing](6119d0e1-e804-4540-98c9-fef1c9bc5cbe.md) · *markets* (gillian-tett)
+- [Should I buy new or existing gilts?](326a2e00-f024-4189-80a1-3dbdf68fc289.md) · *markets*
+- [Number of weak US banks jumps as NYCB stabilised on $1bn capital raise](e0152ba0-dc44-4250-a157-42c1142e7158.md) · *markets*
 - [NYCB has only bought time with $1bn lifeline](12045a77-199e-4104-b90a-119f5db87fbd.md) · *lex*
+- [EU conservatives embrace UK-style asylum plan](ef07e57e-c9d5-4a3d-b68f-4d6911e47b45.md) · *ft*
+- [Probate delays threaten vital services, UK charities warn](052df04d-f7ea-4e73-86ec-6846a734f47a.md) · *ft*
 - [The transatlantic gulf in executive pay](0b297808-cf6a-4c93-9f47-13fa712e16ba.md) · *ft-view*
 - [Nearly all Americans agree . . .](b8a9288f-5903-49d5-a2a3-05f25205dd0d.md) · *alphaville*
 - [Inside the traders’ black box](677b2015-fddf-4538-acf1-d27b18976ec6.md) · *ft*
 - [Jeremy Hunt pulls £200mn from councils after clawing back house sale funds](79d479fe-7ab1-4f5c-83f6-cbeb9e2e8843.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](0acf70ef-1e9f-47bc-98a0-2f32a43b151b.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](1ccb20ea-2eca-4224-9647-9bfc4a0d6ec7.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](22c21e81-6e4c-463d-91b7-00fa23c57d85.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](23c3f758-cf05-4e0e-8c3b-863591e21d30.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](2cc4ca58-39d7-44e6-a1ec-be679c829bcd.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](470b5237-b329-45df-8f43-940cb49d3395.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](48f5e0bc-8479-4af4-a367-4b53ed8694cd.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](4d04bb88-4444-4bf5-a9e5-2a15544a09fa.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](69c3e91e-b111-49f6-ac07-ae6306430123.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](6d17c16e-b574-4efe-b1de-1d6a15fad07f.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](79481073-b602-4a21-98be-05fc6a963422.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](7b2d4939-6fa4-488f-b56b-9740b50e51c5.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](7e62f09b-b18e-4e0d-ba72-9ac33161fc19.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](857d3d0b-76cd-4112-a367-de31a00ce6b0.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](8cb000e8-448a-4c74-8e9e-1143407b1674.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](8db95a0a-68e1-4b4a-9dd0-81ba5bf57e47.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](90643805-f38d-4c73-9a3d-57c940e53aa1.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](95666270-e0f1-4791-b3bf-9248055823d9.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](9ae42db5-1387-4eb5-a84c-48e483044756.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](ad507e42-fded-4ff9-865d-64cc08e839f3.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](b908f5ba-c861-48dd-9b6a-360fc0ac822f.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](d27b3e76-79c6-4c75-a8a6-1b338b70fde1.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](e1f81889-87c5-42ed-838d-912edc00009d.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](ff175253-2c5c-4d90-9c7c-d9d788a0adf9.md) · *ft*

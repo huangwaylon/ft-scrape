@@ -1,6 +1,6 @@
 # 2024-01-16
 
-155 articles · [January 2024](../README.md)
+162 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,630](61fb4808-bfd2-4feb-a673-9caa273816bf.md) · *ft*
 - [Letter: Let’s revamp economic policy across Whitehall](138ef942-b199-47a6-8585-037da96777cc.md) · *ft*
@@ -19,8 +19,10 @@
 - [Dyson picks JLR battery expert as next chief executive](cd83ea17-09ab-45e1-8d7c-96b748b43989.md) · *ft*
 - [Mortgage clinic: your questions answered](2667af60-32a6-4462-9450-9c1be901d60f.md) · *ft*
 - [US-owned ship attacked off Yemen](6bb5ef71-7083-4f9b-aff8-8a9107e4ebbc.md) · *ft*
+- [Next-gen sports recovery tools](9d0843b5-9f62-4b2c-bc91-8adf2617a764.md) · *ft*
 - [Cyber attacks reveal fragility of financial markets](a8b8de58-8691-4ece-ade3-5b7be63dbef2.md) · *technology*
 - [My Left Bank, by Paul & Joe founder Sophie Mechaly](c011ec71-08a0-4936-b032-272e2e08b079.md) · *ft*
+- [How to improve cyber resilience across your workforce](acb60205-50f7-4422-972e-f6355ddea2f2.md) · *technology*
 - [Activists’ interest suggests UK market has a management problem](e7ca21ed-63bb-4451-a38c-dcbba4aaf8cf.md) · *equities*
 - [Industrial and energy groups warned of need for stronger cyber defence](b8efa4ba-f5b9-46b1-94e4-e1620aa58e06.md) · *markets* (technology)
 - [Sublime scuba diving in Palau](23478c63-1ce3-4beb-a627-6b304e635e3e.md) · *ft*
@@ -38,6 +40,7 @@
 - [The UK’s political class needs to learn to love the economy it actually has](eb22db45-91f1-4d7f-8091-ca78124e57f1.md) · *technology*
 - [How to negotiate with, and win against, hackers](03806a9d-acbf-4f07-8c50-c78304368f46.md) · *technology*
 - [The Blackstone-backed business that cornered a critical part of US betting market](30f5f66c-d9fb-458d-9eaa-a30427f119b5.md) · *technology*
+- [Transcript: US-owned ship attacked off Yemen](a453ed19-b855-418d-bcde-6cd94057bab9.md) · *ft*
 - [Brussels audits EU states’ arms supplies to Ukraine](af95ad49-2529-48d4-9a2b-8e10dbc28eeb.md) · *ft*
 - [The coming wave of private capital consolidation](9787e567-42fa-4534-bedc-ccd6c56b0517.md) · *ft*
 - [Transcript: Mortgage clinic — your questions answered](27e2ee78-f548-407d-9f0b-c90a598c44b3.md) · *ft*
@@ -71,6 +74,7 @@
 - [CMA CGM and Air France-KLM abandon air cargo alliance](967f2132-7991-47dc-bbf0-5cd58c389e09.md) · *ft*
 - [Say hello to Liberumanure, the City’s biggest new subscale stockbroker](d5d13133-a164-41cb-8f79-393f5e4fcd6f.md) · *alphaville*
 - [Conductor Elim Chan: ‘Hong Kong is special. It’s like the hardware is Chinese, but the software is British’](74d7e110-0126-4a52-afd9-09c2b0cbbd13.md) · *ft*
+- [Investors chase the grail of unravelling AI’s mysteries](a03e0dc4-87ea-48c5-83ec-3ca0b1b1b7b9.md) · *technology*
 - [Gillian Tett: Look back to judge chances of a global future](4f397d45-3ca6-44fe-9c12-153f64d4e3dd.md) · *gillian-tett*
 - [Will slowing UK wage growth lead to early rate cuts?](f8af27d4-120d-4bd6-9e12-478b72fb8ffa.md) · *ft*
 - [Panmure Liberum’s defensive deal will struggle to buck UK bearishness](8daffc08-3ba3-4d78-af6d-8357b894a564.md) · *lex*
@@ -145,10 +149,13 @@
 - [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](b5f31ec4-43cd-4806-a87c-4dcac0fbbb1b.md) · *ft*
 - [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](b85f2abf-5ba9-4a33-b207-fc60af57829a.md) · *ft*
 - [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](bb9dba09-3cac-4e6b-8e94-b123906d20ac.md) · *ft*
+- [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](c2364c93-b7bc-47fc-9905-7bcebd2847e4.md) · *ft*
 - [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](c5cd05b6-ed94-4d62-8898-ec37461c745a.md) · *ft*
 - [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](cc62bf0e-91ad-4ca7-a7d9-e0ea9bb9bd03.md) · *ft*
 - [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](d3324d67-385d-4d41-81bf-9ac768aadcaa.md) · *ft*
 - [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](d6032a73-eb8c-4d47-9f75-2bf6c6f56b77.md) · *ft*
+- [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](d94b44c2-47ff-4a76-90d9-601d9459b86f.md) · *ft*
+- [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](dd498764-d272-4f4b-a46d-f9acf0ecb7e4.md) · *ft*
 - [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](e92a09ba-a3fa-47fb-8891-a78731e6ac3e.md) · *ft*
 - [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](e92f519a-58dc-4c01-8911-42ae74250214.md) · *ft*
 - [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](ee0a382e-a512-4aa2-adff-45296fa22eb5.md) · *ft*

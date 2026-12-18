@@ -1,6 +1,6 @@
 # 2023-12-18
 
-145 articles · [December 2023](../README.md)
+148 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,603](cf680df4-6495-4f4f-b967-6659f7c52633.md) · *ft*
 - [UK’s biggest companies failing to close pay gap, says report](ce0fa1d4-9883-4252-a79e-96548c3cecef.md) · *ft*
@@ -9,6 +9,7 @@
 - [NHS to pioneer drone deliveries in bid to improve service](79008632-ccbc-4ca0-ba3d-97d1b09ac5a8.md) · *technology*
 - [Letter: National Gallery as hedge fund is an artful solution](1f5ff7cd-fc7d-4c8d-8b12-58b36d856f20.md) · *ft*
 - [Letter: India’s partition offers lessons for Middle East](3601c7c3-5245-4a84-9643-53acbef5365d.md) · *ft*
+- [Letter: Public sector hack threat requires urgent action](922ebeb5-6182-49fd-85ce-c11e33ff58e6.md) · *ft*
 - [Letter: One-state solution has precedent in Belgium](51a5eb48-931d-48ea-9b83-703d00b69e84.md) · *ft*
 - [Letter: Africa is not a tool for global north’s diversions](8f5cff27-9044-4385-96b2-f677c024e87a.md) · *ft*
 - [India’s assault on unsecured loans hits Paytm and other fintech companies](1fe45b1e-94c5-49e0-9590-a6ef0c46e428.md) · *markets*
@@ -124,7 +125,9 @@
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](7c569ce0-68a6-4599-9b09-56304d427e92.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](86826ca3-fbfe-46cf-a08c-f7e7ce62e2bb.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](8750aa33-d50f-43ce-ad0c-2dbf638cf512.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](89ec42fe-7ce2-420f-9bad-1829e155e9fd.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](8e5cf45d-4d67-4cfc-b363-ffc8ec027f2f.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](8ed3956e-e325-4a9d-a7dc-008c70f0abcf.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](9299a647-c5fa-4f2c-9ceb-045722987f4f.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](9a69bb8f-e5c0-41d3-ad72-c787032f998f.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](a1cfeb91-b7ba-4f7a-a007-0d2f385dc4b2.md) · *ft*

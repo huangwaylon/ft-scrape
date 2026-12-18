@@ -1,15 +1,19 @@
 # 2024-02-04
 
-43 articles · [February 2024](../README.md)
+56 articles · [February 2024](../README.md)
 
+- [Sunday Number 31: World Puzzle](e3f4a6ec-798a-4a17-80d6-1a00d39e969e.md) · *ft*
 - [Bank of Japan grows more confident about imminent exit from negative rates](98eaa889-1ae3-4b2b-a9d2-2e5c1297c38a.md) · *ft*
 - [US High School Economics class: It may not feel like it, but the planet has many reasons to be cheerful](2ce895a2-a030-4a1f-8e4b-1c59caf91d0d.md) · *ft*
 - [US High School Economics class: The risk of premature central bank celebrations on inflation](7a681d9b-7277-44d2-b691-8ecbd8278ece.md) · *ft*
+- [US High School Economics class: Is deflation really China’s next big export?](0b9a415d-fa25-4cfe-ae92-98b353f664bb.md) · *ft*
 - [US High School Economics class. Martin Wolf: the world economy’s story remains one of integration](e004e964-4ada-43c0-b8ce-e27550e9c82e.md) · *martin-wolf*
+- [Psychology class: The west’s handling of the pandemic beat its own expectations](f175e4bb-6787-4d42-b708-503415641773.md) · *ft*
 - [Psychology class: I’d never stuck with therapy. Then I tried psychoanalysis](375e337b-74a0-4b68-bcca-fd9cceba9040.md) · *ft*
 - [Psychology class: AI forces a rethink on executive MBA teaching](c5720865-f6a2-4259-ba0e-81a13193de09.md) · *ft*
 - [Psychology class. Divorce: do the numbers still add up?](958a8f70-544c-4083-bab4-7db4e4bff091.md) · *ft*
 - [Psychology class: New studies find benefits in very early drug treatment of Alzheimer’s](561f4509-3e80-48a7-b72c-aaf4733f03aa.md) · *ft*
+- [Psychology class: Your wellbeing plans don’t work](8289b839-a9d6-4379-bbc1-3f626c1cd6a2.md) · *ft*
 - [US High School Economics class: The bitter lessons of Brexit](a0f39fdb-e04e-4947-860e-fea95eafa0da.md) · *ft*
 - [Economics class: India’s brewing coffee battle pits Starbucks against Pret for share of growing market](eafc7c17-2429-45bc-9079-1fae0d5b9cce.md) · *ft*
 - [US High School Economics class: Companies’ reluctance to roll back price rises poses US inflation risk](9c191b3e-0bd9-449c-a030-06dd6fa01a6a.md) · *ft*
@@ -20,28 +24,37 @@
 - [Biden decision will ‘erode confidence’ in LNG industry, Shell CEO says](e562e79b-74c1-4835-adcb-c35d6cefd119.md) · *markets*
 - [Veolia urges cutting red tape on permits to speed up renewable projects](575e608a-6645-40e4-b40d-c7950f6f85cc.md) · *ft*
 - [New boss seeks to make H&M even faster at fashion](198160aa-0667-4395-b6ea-2c77b79fdb63.md) · *ft*
+- [Novo Nordisk ‘surprised’ by high European demand for weight-loss drugs](bbbe8543-263c-4e5b-a567-2ef05f2b3138.md) · *ft*
 - [Classic escapes with contemporary chic](7383d9a9-1a1f-4a49-9038-59cd8fd66618.md) · *ft*
 - [Jardine Matheson unit’s Indonesia gold mine seen as threat to world’s rarest great ape](5b48f9fb-2c39-4eee-b55b-92104c22085f.md) · *markets*
 - [What ancient Athens can teach modern America about law and democracy](9f0f07a1-efe3-4c86-b798-5ffcff52fef4.md) · *ft*
+- [UK pension trustees raise alarm on transferring risks offshore](955b3edb-3636-44bd-a2d8-9edb82af9b74.md) · *markets*
 - [Eurozone governments rush to sell bonds to tap investor demand](730498ee-cd58-49d1-97fd-99a336c513a0.md) · *markets*
 - [Post Office scandal sounds warning on diversity backlash](26ec70e8-38e6-453e-bc84-6737719b7b6b.md) · *ft*
+- [Private equity group EQT revives plans for $20bn Galderma IPO](136e7db5-d613-4e1b-8166-bada4b39e6f8.md) · *markets*
 - [The waning influence of Iran’s leading moderate Hassan Rouhani](0dcf0275-a271-442f-b69b-f058b0f6a434.md) · *ft*
 - [Burst pipes and freezing flats plague Putin’s Russia](81985842-e20a-4f2a-96b6-69aeddbe5109.md) · *ft*
 - [Why central banks are reluctant to declare victory over inflation](c178324b-ee20-4256-9f6c-6c605f0d5b44.md) · *ft*
 - [Milk alternatives should not drive investors nutty](7c093d03-960f-488e-9b8a-9e04ef11bbf3.md) · *lex*
+- [‘It’s a hangover’: Taylor Swift makes history as music business creaks](5948ea26-17eb-4408-ac47-8f38961b62ae.md) · *ft*
 - [How the Biden administration’s plan to engage with Venezuela unravelled](cd6895a6-e685-4db4-811c-9edb90203d74.md) · *ft*
 - [Who will bear the brunt of England’s student loan reforms?](f667edbd-e571-4e45-90c3-dbd379682c58.md) · *ft*
 - [Tina Stege: We put our heart and soul into climate negotiations . . . it’s about survival for us](949c3b6d-4fb0-4df6-95fa-467057c8a536.md) · *ft*
+- [Will Chinese prices suffer new year hangover?](d405bb8d-a394-4630-a644-db02ee17d63b.md) · *ft*
 - [Dissatisfaction with democracy is corrosive](9a714114-03bf-4914-a5d2-8592fdb80248.md) · *martin-wolf*
 - [Government cannot ‘guarantee’ all parents access to extended childcare in England](4e18da25-b80b-4234-8b70-ef479ceba57c.md) · *ft*
 - [A moment of high symbolism for Northern Ireland](1091402e-4ea7-4655-879e-160c2b5f9d5a.md) · *ft-view*
 - [Labour delays plans to abolish House of Lords](e7935e2e-acd9-4f61-bc6d-f0b3b5c07357.md) · *ft*
+- [Ex-Clifford Chance lawyer acquitted in FCA insider trading trial](5d351940-583c-479a-8676-02e3b9865007.md) · *markets*
+- [Japan’s JSR in patent dispute with US university over breakthrough chip technology](c61c0b01-5627-47cb-8fa6-796fba944fc5.md) · *technology*
 - [Jeremy Hunt authorises OBR review of ‘tourist tax’](30982b16-6d3b-48b8-aaea-f71a912a01c9.md) · *ft*
 - [UK aircraft carrier withdrawn from Nato exercise after propeller issue](610c49c3-3aab-4ce3-becd-cdaff41363b4.md) · *ft*
 - [China’s cull of EV overcapacity will bring little relief to Europe](608c4b00-8efb-4322-9318-f6249096e3fe.md) · *ft*
 - [Sunak to drop heat pump targets in fresh retreat from net zero goal](25176b46-d875-4ac4-a819-f4db1db567f0.md) · *ft*
+- [O’Neill tells Sunak £3.3bn in funding for Northern Ireland not enough](f43b1852-1082-4a0b-b398-98253ccdd140.md) · *ft*
 - [Pakistan elections, peak earnings season and lunar new year](fb779bcd-fbde-40b9-9f50-71bac80d9e0a.md) · *ft*
 - [Iran used Lloyds and Santander accounts to evade sanctions](aac08cf4-a6f2-4e39-995f-23f7fa5ea5ea.md) · *ft*
 - [Boeing in ‘last chance saloon’, warns Emirates head](ad41382f-3279-46ad-9ddd-8f7b0c368f07.md) · *ft*
+- [FirstFT: Powell expects Fed to make three rate cuts this year](583edf2c-e39f-4bf1-be52-365816e100ab.md) · *martin-wolf*
 - [Parisians vote for higher SUV parking fees in backlash against large cars](2e0fb3df-3d05-4d78-a85b-5bf2f537f065.md) · *ft*
 - [US senators set up showdown on deal for Ukraine aid and border crackdown](f4e80a06-8b86-4905-978c-8dd6524d3329.md) · *ft*

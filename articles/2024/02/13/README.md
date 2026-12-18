@@ -1,6 +1,6 @@
 # 2024-02-13
 
-110 articles · [February 2024](../README.md)
+116 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,654](a8ed0229-80b9-4cd3-b26a-c85d7f6c9d6a.md) · *ft*
 - [Michael Gove lays out plans to boost housebuilding on used land in England](e03b3632-4e51-459f-a040-00d621784a09.md) · *ft*
@@ -17,7 +17,10 @@
 - [Do mixed-race people really enjoy the ‘best of both worlds’?](563bd9fd-e05f-4e38-9334-897e2e325f7d.md) · *ft*
 - [AI is too important to be monopolised](1fda45a2-43e0-4c10-b5fb-b6097e3f5c56.md) · *technology*
 - [Nikki Haley’s fight to defy Donald Trump in South Carolina](842b0ddb-4bb7-4f4e-94ba-0b5545e62f77.md) · *ft*
+- [Forget Soho House, this is the real elite club for bankers](fcad1811-c2e3-43a3-b9f7-95c3372ff73a.md) · *markets*
 - [Families ask Putin to bring Russian soldiers home from Ukraine](10afdf80-9fbc-4dfa-8359-04f68f064f13.md) · *ft*
+- [The uninsurable world: what climate change is costing homeowners](ed3a1bb9-e329-4e18-89de-9db90eaadc0b.md) · *ft*
+- [I’m in over my head with debt: what now?](f8380fc5-bc27-4e50-ae3e-5b936b336093.md) · *ft*
 - [Transcript: I’m in over my head with debt — what now?](1d17bb33-70dc-4f33-af69-ed6b66d50252.md) · *ft*
 - [US Senate approves $95bn bill that includes aid to Ukraine](809d1fe2-e72d-45a4-a6db-20407f2a9ac5.md) · *ft*
 - [FTAV’s further reading](4e0a1e9b-f23b-4390-8bc0-a600460f7ca6.md) · *alphaville*
@@ -48,6 +51,7 @@
 - [Arm’s an AI stock now. When’s the crash?](98b9be44-6f64-4afd-b431-bd1ffca736fa.md) · *alphaville* (technology)
 - [Iran recalled senior commanders from Syria days before US strikes](bee41860-7f39-42b6-9427-bfaea77d82ba.md) · *ft*
 - [The UK isn’t a nanny state — but for the sake of our health it should be](57398790-e693-4a18-bd5e-c85326365d8f.md) · *ft*
+- [English National Opera’s Barber of Seville is a sure-fire evening’s entertainment — review](e33680f0-f0bb-41b7-9b25-1909567ced99.md) · *ft*
 - [Coca-Cola sales rise despite surging prices](466a4ad5-fb39-4f6f-a4c7-b4abcad712d7.md) · *ft*
 - [Trevor Milton’s merry boardmen](5ceaddd1-eabf-4f72-9498-173f3321d820.md) · *alphaville*
 - [Imran Khan’s rivals nominate Shehbaz Sharif to lead new Pakistan government](593a5f20-ab84-49f7-b173-e6b9175e13a3.md) · *ft*
@@ -70,8 +74,10 @@
 - [Transcript: Are dividends back?](91522f17-ba64-491e-aaba-03477c4efa46.md) · *ft*
 - [FirstFT: Republican House lead narrows after Democrat special election win](db6895dd-d174-46f9-82d3-508b1805d490.md) · *ft*
 - [Why ‘sh*t-fixers’ make the best managers](ff0e808e-a58a-45de-987f-bc6086c93c18.md) · *technology*
+- [Transcript: How ‘shit-fixers’ make companies tick](e31165a2-6c19-4ecf-a43d-036b5ebe8bc8.md) · *ft*
 - [Jeff Bezos sold $4bn in Amazon stock over the past week](a811e658-48f4-4227-9551-f41b1c9fa673.md) · *equities*
 - [Top US House China hawk plans visit to Taiwan next week](d18d2348-2181-4336-8b8e-7bde52401403.md) · *ft*
+- [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](06ddb2d1-3f4c-4263-9437-0180e8473414.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](0d4ceedb-80ec-4d76-85a4-1db53c5a8c53.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](13bbea55-d7d4-4df4-b688-8fb61af13e3d.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](1963d1ca-454f-46d8-8d72-8dc1c556e256.md) · *ft*

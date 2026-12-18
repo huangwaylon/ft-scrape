@@ -1,12 +1,14 @@
 # 2024-01-19
 
-128 articles · [January 2024](../README.md)
+141 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,633](518adc5c-57ed-4cba-8dad-ec3c1a1ab1a2.md) · *ft*
 - [Letter: Economists — parochial as Ninth Avenue New Yorkers](91cfef82-83e1-4f5f-9607-5991be78aa1d.md) · *ft*
 - [Letter: Animal communication — Tories should take note](74a7aaea-35fc-41cb-a468-d3469f73b87a.md) · *ft*
 - [Letter: ‘Advocating independence for Taiwan is irresponsible’](5bd3511c-d2b4-458a-80a9-730f24110f8d.md) · *ft*
+- [Letter: Chinese progress of sorts?](5fc13f7d-cbfc-43f3-8ce9-ff44af32ad82.md) · *ft*
 - [Letter: Blam­ing plan­ning and Nimbys misses the point](b2fcdca8-87e7-49d1-a2f0-8730567ab35d.md) · *ft*
+- [Letter: ‘First mover’ isn’t always an advantage for new drugs](27556211-34b6-4f26-a3bb-6b32915825e5.md) · *ft*
 - [Letter: What a new temple tells us about a ‘sec­u­lar’ India](f1d8c051-cbea-4d44-88b1-4c4ed8637986.md) · *ft*
 - [Letter: The productivity growth challenge is not unique to Africa](43ff5e4d-b60f-42a5-862f-6c1f347baa30.md) · *ft*
 - [Deep snow across Europe and US](ce5519d9-c99f-4b50-850a-07ef9f0756f0.md) · *ft*
@@ -26,8 +28,11 @@
 - [Private equity predicts deal rebound as sellers capitulate on prices](abea759d-3556-43f1-905f-26aeb30c18dc.md) · *markets*
 - [UK banks prepare for deepfake fraud wave](515e344d-9ec1-4c3e-888f-10ff57712412.md) · *technology*
 - [Ghana’s masked man reveals tactics behind unorthodox presidential bid](c18ba3a8-3b9c-4653-9856-498f9b0f058f.md) · *ft*
+- [Homegrown asset managers grab limelight in Asia ETF boom](210172fb-6bc6-489d-b9ab-e34b0da14f13.md) · *markets*
+- [How corporate credit investors are pricing the future](47b3fdc4-3ee2-4105-805b-d85ce6aa3ce8.md) · *markets*
 - [Investors’ timeframe falls short of long-term climate challenge](df7fcdd8-cbd3-4c89-8e23-89bfb0328105.md) · *ft*
 - [Capitalism and Crises: How to Fix Them — a plea for radical change](3d777e9a-023a-40cf-8653-e90914db74b7.md) · *ft*
+- [A tale of two cities: one real, one virtual](45737bf0-8f69-46da-bd0b-98986be74a00.md) · *technology*
 - [Trump is back — how much of a problem is that for the Fed?](574ed86c-5da0-4948-894a-d0402533f55e.md) · *ft*
 - [Olivier Rousteing talks glamour and gold at Balmain menswear](7899b963-350d-4a1d-837b-4841dc5dee12.md) · *ft*
 - [‘Active defence’: how Ukraine plans to survive 2024](d2f3b209-22a1-4fb1-bdfe-0ccf7fb0e5fa.md) · *ft*
@@ -51,10 +56,13 @@
 - [China vows to rein in capacity in electric vehicle industry](bf4aa7c8-5eb9-4927-909f-b37d18674988.md) · *ft*
 - [Amid dire polling, Tories turn to tax cuts for survival](9d13ec3e-3035-47c2-a22d-d37ef8b3a704.md) · *ft*
 - [Ready for the one-mile race?](637a8ab3-a85e-4dd7-95f2-b91fcac924d4.md) · *ft*
+- [‘My favourite chair’. By the world’s great tastemakers](08e0beaa-f15b-4fd0-85b3-c4d2be3d79a7.md) · *ft*
+- [Natasha Wightman’s beaky blinders](2f6b1d30-0c29-4e96-a1f5-58d1472d8993.md) · *ft*
 - [The IMF’s fave pupil gets another gold star](8ddedec6-6cc9-4872-bdff-981f30c1c5b6.md) · *alphaville*
 - [ABB accused of failing to address ‘alarming’ security vulnerability in China-made cranes](e4ece02c-3de3-4629-b216-c17f2f4dddd3.md) · *ft*
 - [Green Day revive rock-and-roll stupidity in Saviors — album review](af7208ae-bba4-44b1-8787-3f35e1bbdaab.md) · *ft*
 - [China pushes for safety of Red Sea shipping as threat to its economy grows](fb2af70b-5971-4166-9eeb-df680590e710.md) · *ft*
+- [Phantasm bring cultivated playing to Matthew Locke: Consorts Flat and Sharp — album review](42a485af-dba9-4781-a4f9-7d1ce31a1233.md) · *ft*
 - [Ekkstacy conveys a charming form of anguish in his self-titled album — review](17705b6c-fa9e-462d-a8ae-c53a530079fb.md) · *ft*
 - [Abdullah Ibrahim: 3 review — trio jazz album captures the South African pianist at his best](8df74f76-07ca-4d55-a6e4-9ada041c7680.md) · *ft*
 - [The Rebel’s Clinic — should Frantz Fanon inspire us?](8e94438a-c89c-495a-9123-9eb860123fa6.md) · *ft*
@@ -62,11 +70,13 @@
 - [How to begin your route into gardening](160d3c23-f764-48a0-ae74-7f99759bc1f3.md) · *ft*
 - [The vessels and vases where glassmaking meets storytelling](60914e31-e274-41b7-b3f6-05871a54f4eb.md) · *ft*
 - [Stephen Rea brings dignity to Krapp’s Last Tape in Dublin — review](d54f01af-6fec-409e-9ab0-7b6d6140abff.md) · *ft*
+- [BASF earnings fall on higher costs and slowing demand](4e8699a2-dd69-489e-a1b9-543000109957.md) · *ft*
 - [FTAV’s Friday charts quiz](86c3a8cd-2486-48d5-b01e-fccaa80545cf.md) · *alphaville*
 - [FT Weekend Quiz solutions](525831a8-9986-4979-b17c-386d0ada0fba.md) · *ft*
 - [The top takeaways from this year’s World Economic Forum](348a6e76-693f-4807-83ef-c886138afb2c.md) · *markets* (gillian-tett, technology)
 - [FT Weekend Quiz: Museum of Modern Art, Andrew Carnegie and Brangelina](ac274720-8eb2-4a12-9656-ce29b7e14338.md) · *ft*
 - [FT Weekend Magazine Crossword Number 674](6e071132-40db-4837-a595-20b36483f76d.md) · *ft*
+- [Tata Steel to close last two blast furnaces in Port Talbot](421f4cf7-9174-4623-a822-77344e561b61.md) · *markets*
 - [Should investors care about geopolitics?](d77cf957-986f-4ec1-860f-bec36b397515.md) · *markets* (equities)
 - [Split in Israel’s war leadership breaks into the open](e1a54af7-2ee7-416c-af2b-e4af42621556.md) · *ft*
 - [Writer Isabella Hammad: ‘It’s hard to know where we’re going, but it doesn’t look good’](51236f45-44a4-44d4-8332-78405d3bdf46.md) · *ft*
@@ -115,9 +125,12 @@
 - [What does Iran want?](df656629-e27e-455f-bb9e-037eb8141778.md) · *ft*
 - [European wage demands could stymie early rate cuts, analysts warn](5757d995-8489-43bb-bcb4-cf810ecd2b5e.md) · *ft*
 - [Letter: Really? You put cream in Carbonara?](4ae58ba0-e33c-46ae-9aef-d18ee7c71460.md) · *ft*
+- [Letter: Coming second is no use to a political strategist either](61ca7019-3064-4519-acf1-5bfc0f9c4a98.md) · *ft*
 - [Letter: It was irony — only the poor need fear the law](e165c4f0-e286-4dc4-b2d2-ea4665eec617.md) · *ft*
+- [Letter: Here’s a boring detail about boredom](1fc348b7-8533-48c9-a8dd-ed4aea429611.md) · *ft*
 - [Letter: As the Festival of Britain lifted postwar spirits . . .](ccf5ad36-37a0-4744-bc16-6be466befa9c.md) · *ft*
 - [Letter: Carnegie’s philanthropy was born of nobler ideals](b917a461-6883-4137-b1b1-0ccb2468946e.md) · *ft*
+- [Letter: It’s our growth-dependent economies that got us here](09d9ec58-1707-42af-b941-d77eabe3a60c.md) · *ft*
 - [Letter: How British Olympic skier kept tabs on the Red Army](1d21dc50-ec58-4a7f-8e5c-0965688536aa.md) · *ft*
 - [Letter: Maslow’s hierarchy of needs hides housing horror](3b8719f6-d8e9-4997-b9b5-7dd7ba96fc08.md) · *ft*
 - [Letter: Glimpsing your partner in work mode can boost the libido](2e2d7299-5e66-4729-b736-3e60d4153306.md) · *ft*
