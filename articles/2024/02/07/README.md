@@ -1,8 +1,9 @@
 # 2024-02-07
 
-158 articles · [February 2024](../README.md)
+176 articles · [February 2024](../README.md)
 
 - [Cern aims to build new €20bn particle collider](013385b4-2448-4190-aac3-1e012ca9b173.md) · *ft*
+- [Letter: One way to raise qual­ity of classroom dis­cus­sions](ffd5e38a-0687-4c09-9357-ccbd8ed27a56.md) · *ft*
 - [FT Crossword: Number 17,649](b7fc820f-4c23-480b-95c0-5fd2308f4782.md) · *ft*
 - [Letter: The thrill of read­ing a trendy lefty news­pa­per](091566d2-2fe4-42a7-88a2-a1d46fd22186.md) · *ft*
 - [Letter: Ideo­lo­gical fealty is the big turn-off for able can­did­ates](d74fb039-f6fe-485d-87d2-7121a6991725.md) · *ft*
@@ -45,6 +46,7 @@
 - [Decline of the star stockpicker: investors pull $150bn from equity hedge funds](c5faea4b-2d35-43ac-a61f-54e1144f02e7.md) · *markets* (equities)
 - [Adam Neumann won’t go away](0c88ef3e-6b1e-48e6-9d45-6dbd9ee0ac1d.md) · *ft*
 - [The young designers breaking the mould](7433cc43-727b-48c4-ae24-22d7a8ab0c6b.md) · *ft*
+- [Who’s flying the plane?](f60b33f4-0d85-40c3-8830-7507deebf9e8.md) · *ft*
 - [Isabel Schnabel: ‘The last mile of disinflation may be the most difficult one’](50fca952-f218-4168-acf7-c393c4dbbdb0.md) · *ft*
 - [Lower borrowing costs risk ‘flare-up’ of inflation, warns ECB policymaker](bdf3bb86-8a80-4bd5-b562-0c3c47f85f50.md) · *ft*
 - [World’s biggest AI tech companies push UK over safety tests](105ef217-9cb2-4bd2-b843-823f79256a0e.md) · *technology*
@@ -95,6 +97,7 @@
 - [Lionel Messi apologises for Hong Kong no-show after Chinese backlash](70a17d5a-cbe3-44cd-879e-f30b3564cc42.md) · *ft*
 - [German patent court rules against Intel over some of its chips](981f3b39-30f5-4da2-9819-23bebc1a8846.md) · *technology*
 - [Perella Weinberg banker had €1mn tied up in secret ‘breakfast trust’ trading scheme, court told](5c70dc1a-f6d9-4d48-a12a-e31afc97976c.md) · *markets*
+- [Brussels accuses Hungary of breaching EU rules with security law](9ecf17a2-11f6-4d22-8a5f-548692f74274.md) · *ft*
 - [Supercommunicators by Charles Duhigg — talking the talk if not walking the walk](eef59b29-81ea-4072-8f11-d90fdcac88c2.md) · *ft*
 - [Les Amazones D’Afrique: Musow Danse album review — Congotronic hustle](dd4e0fc4-4256-4630-a7bb-5817c75efaa3.md) · *ft*
 - [Asmik Grigorian brings lyrical singing to Strauss’s Four Last Songs — album review](90b86d4b-95a1-4168-8544-29f2c33bb704.md) · *ft*
@@ -118,40 +121,55 @@
 - [The US Supreme Court’s weighty ruling](de3509cf-0986-4813-b9d8-563a0df135cf.md) · *ft-view*
 - [Crédit Agricole backs away from Atos refinancing as lenders fracture](b2a55283-fa4f-4092-a607-f80996ee66d9.md) · *markets*
 - [Rishi Sunak criticised for trans jibe in Commons](ea015bd4-fa36-4cec-ac01-9aeee25b7be0.md) · *ft*
+- [Democrats seek to salvage Ukraine aid after Senate vote fails](c0499be5-6cd9-46f9-b521-fe686d42f1cb.md) · *ft*
 - [US deficit to soar to $2.6tn in 10 years, says congressional watchdog](b6693fee-cd97-4ea9-895d-036aae6eefaf.md) · *ft*
 - [Labour set to ditch £28bn-a-year green investment target](abb231af-bb95-4264-9209-3864fac0e464.md) · *ft*
 - [Australian strikes hit 8-year high as unions make up for ‘lost time’](1da8211f-983b-45bb-a92a-08efb13e0def.md) · *ft*
 - [Walt Disney unveils $3bn buyback and lifts dividend ahead of activist battles](a66780ea-2cb5-4d1e-a45a-7b9af1d978c6.md) · *ft*
 - [Arm shares soar almost 50% as AI demand boosts revenues](f70c0629-4bb0-48ff-8ea5-9658495cb1f8.md) · *technology*
 - [US drone strike in Iraq kills commander of Iran-backed militia](818077d6-9366-4f71-bf3e-086791156214.md) · *technology*
+- [FirstFT: China’s prices fall at fastest rate in 15 years](c433bc0d-13cb-4708-86a6-f4d6a7f1163e.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](016f2769-9c16-4db5-b207-021ee4c5c44e.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](0e5d8974-f895-4934-932b-e5814b4b6508.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](1a1db4c7-c70f-4473-9685-43d78f57d4be.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](1dd79984-e914-4c90-a85c-3890a2100c88.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](23e27591-337f-40a5-af67-6e41efc17003.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](24882e96-6886-4305-acab-3b7926e95542.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](260c8666-8f77-4599-8c35-2bae6574ca2c.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](28ece581-0f3c-4993-8871-50432c1fb349.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](2a1551bd-a806-469c-b652-750cc9c53538.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](2adb6ecc-9b5a-4646-a4b0-071e4e34340f.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](2d1deef6-4ab9-4be1-922f-613e379afe64.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](2d49bf44-7d8e-4b71-b13a-034fa949bf6f.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](2d5dc103-7e89-4b58-af5f-a805dff4e040.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](2e0743c2-3fbd-444f-8a00-bb1da6f25ec6.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](30469a0c-7831-41b8-b742-fee653fdeaab.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](32e2f82d-f555-45d2-bf3f-9941af1e26f6.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](35b79ef4-895b-4baa-bfee-46b7a5ed90b1.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](3947aad7-4c31-43f3-8f8c-03ae6758289b.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](3b7a468c-3223-4f7d-8b88-d984b96d2cb0.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](4a580c46-7540-443a-89fc-ceedba5e56ae.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](4e135480-5026-4409-8671-8524b6f4f127.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](5e161733-06ad-481a-b243-9d208cd70d98.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](61402bf9-db06-4f55-b8d5-1c52700cbe59.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](63b1e047-3720-4b98-b150-cacb0dee651f.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](73c7e688-f199-4d1a-b52b-be0ddb2f4d1e.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](78c8ef5b-d26d-46c9-97ed-0e032f786035.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](7f750cdf-fb58-41d1-88ae-5f2f9df839dd.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](81f8fed5-b72a-4843-bef0-b1dbfeea4861.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](90cecb60-78ce-4a97-8e7c-48c8cc61a315.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](9672a62a-4b9a-4faa-8c54-d8485bec435d.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](9977f8f0-6e68-449f-80b2-dfb9bc1d972a.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](99a7b24e-086d-4494-afc0-6ac22215723b.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](a1617d57-8d68-4abe-8f8c-e3bc5ef8f5ba.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](a69cc5ac-e649-484b-8bac-7eaf2bfc2468.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](a9e3f891-59da-4765-b8a8-ea5e82b86c40.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](b355a6e6-0a35-438a-a32f-3aaa0188731e.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](bb558f1b-ac71-4d2f-8d74-0d0cae799feb.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](c5f09d5c-579e-46ab-bfc6-1c797d94c06f.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](cb8ff8ad-7ae4-4144-8e98-23d3311ecb2a.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](cce5e94a-33d3-4f32-93ae-caa005b1773a.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](cdfdbcfd-375d-4a58-955d-754dd2e83b9d.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](d4335cd8-2fa1-43d8-a5ad-aa38e50ceb9d.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](dad55076-b005-4aa6-a42c-db66e8cbe829.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](e04ece4f-57dd-4111-8a12-7e082dc71b0b.md) · *ft*

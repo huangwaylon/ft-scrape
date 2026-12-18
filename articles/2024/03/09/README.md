@@ -1,6 +1,6 @@
 # 2024-03-09
 
-30 articles · [March 2024](../README.md)
+32 articles · [March 2024](../README.md)
 
 - [FT Crossword: Polymath number 1,273](acad42e2-a783-4ad9-922d-76b870d8d1ab.md) · *ft*
 - [FT Crossword: Number 17,676](1655f4fd-337a-4b2b-9e5a-0175330aecba.md) · *ft*
@@ -11,6 +11,7 @@
 - [Beijing’s ‘broker butcher’ sparks state-driven stock rally](2891d43d-a203-4058-9ea3-c2ec0bef49bd.md) · *equities*
 - [Lack of female-led ‘unicorns’ shows the need for change in the VC world](6d537637-03a0-4073-b692-0c4e431d060b.md) · *markets* (technology)
 - [Britain’s hunt for growth goes on](86d4729b-343a-47e2-8118-3ad83f26ed34.md) · *ft*
+- [Iris Apfel, interior designer and fashion icon, 1921-2024](0eb1d9ca-179f-45ac-b4f6-0da718004286.md) · *ft*
 - [‘We’re all maggots’: an audience with Jim Riswold, the copywriter behind some of Nike’s greatest adverts](ab4be8eb-6dc7-46b6-9604-4bea5795e8b7.md) · *ft*
 - [Does your polo need a glow up?](7c81f5a0-56ed-42cb-9c31-e4047f45b735.md) · *ft*
 - [Starvation stalks children of northern Gaza](d236431b-b9bd-4d6c-b5a1-de36a7a0cf5c.md) · *ft*
@@ -22,6 +23,7 @@
 - [David Yarrow: ‘What trait do I find most irritating in myself? That I’ve never got better at golf’](08ecb3ac-7881-4dbd-98ed-fccf89c4213e.md) · *ft*
 - [Options ETFs give investors a handy hedge](04fceab7-43b4-4133-b95c-8a40922163e1.md) · *equities*
 - [Jeremy Hunt’s windfall tax on oil and gas spells trouble for Scottish Tories](ad49c5e2-acaf-47cd-8778-1e36fb8c25d9.md) · *markets*
+- [The surprising ‘sourdoughification’ of the Parisian boulangerie](1062061d-c9c7-45a1-a2cb-c4cf30c18d82.md) · *ft*
 - [How to build a wine cellar: a guide to Italian wines](57e30a2e-ef3d-4a6b-9bc0-40cd402929d3.md) · *ft*
 - [Overheard in the newsroom: diary of a big week in US politics](16182fa6-6a50-4106-b9d4-9c7c02502156.md) · *ft*
 - [Freediving at Italy’s Y-40, the world’s deepest thermal pool](73e08989-9351-4c0e-8c24-6d2ccdc90218.md) · *ft*

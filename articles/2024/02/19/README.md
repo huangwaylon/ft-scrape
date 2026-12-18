@@ -1,19 +1,26 @@
 # 2024-02-19
 
-123 articles · [February 2024](../README.md)
+152 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,659](1c97d48d-2efe-4077-ac87-f40d552e1711.md) · *ft*
 - [Government to outline new curbs on short-term lets in England](67e1d19d-5a70-4f99-b9d9-541fc5316a46.md) · *ft*
+- [UK insurers urge public-private schemes to deploy £100bn green investment](87fc7913-82ce-48f3-b713-db25847adb77.md) · *ft*
+- [Letter: Renewables vs oil and gas — the investment case](7fdaf1d6-dc26-4396-a5ce-48b74c822b27.md) · *ft*
 - [Letter: Why Latin American corruption is so pervasive](939c1d7d-f4d1-4091-a599-f463b4621405.md) · *ft*
+- [Letter: Grappling with WFH is a seemingly impossible task](5a8ea824-2cdf-4c96-890a-68f2c03ef8c2.md) · *ft*
 - [Philosophy class: We need to act on online disinformation now](f9f0d695-5982-419a-8f94-4bdf22944c7a.md) · *ft*
 - [Letter: US policies drive Hong Kong stock market fall](1d1ce070-874f-49cd-b043-497cd4300262.md) · *ft*
 - [Letter: Taiwan cinema suffered a decline without China](b9124264-d841-433f-9600-5becf1d43be2.md) · *ft*
+- [‘Oppenheimer’ blitzes 2024 Bafta Film Awards with seven wins](8281f180-e388-4cc0-8d21-db82db7c50fe.md) · *ft*
+- [North Korean hackers use AI for more sophisticated scams](728611e8-dce2-449d-bb65-cff11ac2a5bb.md) · *technology*
+- [Geography class: Ski industry navigates new terrain to fend off threat of climate change](68a91732-ccce-499d-bafc-85512406e78a.md) · *ft*
 - [IB TOK class: What the world gets wrong about ‘civilisation’](08841a01-a8da-4ba1-84c6-3d00cc785472.md) · *ft*
 - [Psychology class. Multi-tasking: how to survive in the 21st century](57226f96-16ec-465a-8028-a42b59c1f37d.md) · *ft*
 - [Psychology class. ‘My memory is fine’: Joe Biden rages as age question resurfaces](12f61925-0f44-4b1e-b4a5-2cdcf0a0ce4e.md) · *ft*
 - [Letter: Biden must tell Israel to stop the war and let aid in](5e31757b-369a-4438-9683-3e5c6d833365.md) · *ft*
 - [Letter: Not as exciting as landing at Kai Tak airport, for sure](bc55eb9b-6b07-435a-b5c1-37020f16859c.md) · *ft*
 - [Letter: Blame real estate owners for the woes of department stores](58bb3754-ff7c-4f4b-b343-4791d9706baf.md) · *ft*
+- [Psychology class: Researchers hunt for new dementia detection methods](74d3af3d-df23-4a79-ab16-57afc2720242.md) · *ft*
 - [Psychology class: Time off for new fathers raises bias awareness](bd8ccada-ad49-42b6-8d48-86079ad596d7.md) · *ft*
 - [Psychology class: America’s childcare system is broken](6f84d20f-cce9-4988-857a-4e1aa48cee68.md) · *ft*
 - [Psychology class. The bottle and the blues: how different generations respond to stress](c185a9b8-b300-49eb-923d-83e58311cbd7.md) · *ft*
@@ -21,9 +28,11 @@
 - [Psychology class: Ecuador arrests 6,000 people in month-long gang crackdown](78338b13-a51b-460a-bef6-6193309a2705.md) · *ft*
 - [‘The one thing I’ve always had is deal flow’: RedBird’s Gerry Cardinale](de12bbb3-2625-4934-9eaf-be437ed448c8.md) · *markets*
 - [Good news. We’ve got the contract for the worst idea in the world](26462cae-d41e-4faa-80bd-10020a4ccfc2.md) · *ft*
+- [From the multiverse to a steampunk London — the best new sci-fi books](9aac5e03-2a1b-43df-8176-6a770822dc4c.md) · *ft*
 - [Ten reasons why a mass-market sale of NatWest stock is now a bad idea](93189b3d-391c-4539-9a07-afde8b2b8ea3.md) · *ft*
 - [Fortescue chair slams Germany for U-turn on EU supply chain rules](f255f767-187e-4516-af05-3c6e507c5c07.md) · *ft*
 - [Constellation TV review — one woman gets lost in space and time](dfe12b93-1abd-4eb1-8b85-6c7f817dccf1.md) · *ft*
+- [Ursula von der Leyen kick offs campaign for second term at Brussels’ helm](6498da43-fd18-47ef-be3c-05d46ee51e5c.md) · *ft*
 - [Gazprom grapples with collapse in sales to Europe](e1b65044-1a97-429a-b1e2-c337a343ec2a.md) · *markets*
 - [The new realism in venture capital is healthy](f0a5e8fa-4313-4de5-9c2c-ae2957191a65.md) · *markets*
 - [Michael Stipe on beards, ballet shoes and Brâncuși](749d971a-7bf8-4375-be57-ff6bfc642675.md) · *ft*
@@ -33,10 +42,14 @@
 - [Europe must ask: what if Biden wins in November?](5b2a82e0-fb81-4a41-b3e5-5cb0ab899b4d.md) · *ft*
 - [UK risks second troubled offshore wind auction round, RWE warns](c9eaacec-f7bb-4ff1-818c-91e3e497f997.md) · *ft*
 - [Fashion rentals find favour but platforms struggle to thrive](df4138e6-d25d-4b50-a537-908055aac476.md) · *ft*
+- [Pivotal case in UK law begins over climate protest at JPMorgan offices](f0bf8226-2072-4c15-b162-f611d93459b6.md) · *ft*
 - [Seize frozen Russian assets before US election, says Estonian PM](19be9642-4ea7-4efe-bf71-10727282bfc5.md) · *ft*
 - [German companies flock to US with record pledges of capital investment](bca7837a-6ac4-4ed1-ab73-18fbdfa5f1da.md) · *ft*
+- [US warns China against dumping goods on global markets](96dc71be-b795-47dc-a1cc-cccc7aa6a481.md) · *ft*
+- [The World’s Hardest Puzzle attempts to unwrap an intriguing enigma — podcast review](980ee7f1-39f3-417c-b848-ee4dea34b335.md) · *ft*
 - [Total Trust BBC4 — terrific and terrifying documentary about Chinese surveillance](dafd9a01-5184-41b6-86bd-a490c1597a63.md) · *ft*
 - [Polymetal secures $3.7bn deal to exit from Russian business](36fd8512-2371-40c0-b9a0-90695990fe84.md) · *ft*
+- [The extremists driving Netanyahu’s approach to war with Hamas](e468283a-04de-4f33-9f10-5eaf4b1dc657.md) · *ft*
 - [Has Gensler’s SEC pushed Wall Street too far?](29e5c880-edbe-4227-879d-7b401f36b697.md) · *markets*
 - [How technology is changing our bodies](a4965385-9253-4de2-aa94-5e39aef6f8ef.md) · *ft*
 - [What next for Russia after Navalny?](1e17202c-8920-4b3b-b7bc-1f39c6d7e33d.md) · *markets*
@@ -46,6 +59,7 @@
 - [Asset Management: Private equity backlash](6dd85e6a-cd85-4fc7-bc27-f82692f80ca4.md) · *markets* (gillian-tett)
 - [Transcript: What next for Russia after Navalny?](d9140217-b8d4-4095-9a5e-fdc7e2ab8f14.md) · *ft*
 - [Spending a lot of time on RuneScape](c49749e7-54fb-46fb-b508-a4964e61e07f.md) · *alphaville* (markets, technology)
+- [Chinese ecommerce group JD.com considers offer for Currys](70ef625d-ef64-49e6-82dc-41a4b0789794.md) · *ft*
 - [Anglo American Platinum to cut jobs in South Africa as metals prices slide](a95f8484-369b-4e07-96c1-11a1b7641041.md) · *markets*
 - [Keir Starmer and Rishi Sunak’s party wisdom gets health check after by-elections](0a072fde-e934-4ff9-9e09-6835d06fa016.md) · *ft*
 - [Crew abandons ship in most damaging strike yet by Yemen’s Houthis](f256cc11-b612-4490-a187-a49c30651390.md) · *ft*
@@ -54,19 +68,25 @@
 - [Alexei Navalny’s team accuses Kremlin of hiding activist’s body](7a594f66-2bea-477d-88bc-c65cba1e3b4c.md) · *ft*
 - [And the winner is…](bb4779d1-8712-4773-bc95-a612c34e26a8.md) · *alphaville*
 - [China’s Xpeng to boost spending to survive ‘bloody sea’ of EV competition](640bf423-0ae2-4992-8119-61cc6de29159.md) · *ft*
+- [What’s the secret to the perfect restaurant soundtrack?](83755db1-ef83-493b-9101-664510a8fea0.md) · *ft*
 - [‘Strings attached’: Saudi Arabia steps up demands in tech deals with China](21f9ca35-7170-4eab-bf0b-2f3d0df9bad1.md) · *technology*
+- [Jeff Bezos’s $4bn share sale does not signal end of tech market rally](e4dfc0c6-ec72-43ce-8f15-bf3bf9460031.md) · *markets* (equities, lex, technology)
 - [China’s new year splurge could give luxury a fresh start](1492c7d3-999f-4bbe-b8b7-7a2284831638.md) · *lex*
 - [German economy to keep shrinking, Bundesbank warns](54e674e0-0210-49f9-ba5b-8187b9b86064.md) · *ft*
 - [Following the money behind Amazon oil development](e3ad9d9d-fb7e-4a57-bfc7-126355ebe398.md) · *markets*
 - [France tightens budget as economic growth slows](02e6cca7-6cdd-44e3-9d1e-71ea9883f4b2.md) · *ft*
 - [Contemporary design can have as much soul as antiques](b3d20e7f-d150-4d89-8e89-c5bb0963db16.md) · *ft*
+- [Israeli cabinet debates al-Aqsa mosque restrictions during Ramadan](8b6a85b3-3ad7-44c1-817d-d49a71b9bf33.md) · *ft*
 - [Driving forced labour out of supply chains starts to get serious](532c06b4-6388-4047-b275-e763fe644a15.md) · *ft*
 - [The strange loyalty of Putin’s global fan club](e801a8e4-8a17-4e56-b06a-7fef9e311d7a.md) · *ft*
 - [AstraZeneca unveils successes in treatment of lung cancer](b845e8ab-9cbc-482c-aa22-0b5c020be099.md) · *ft*
 - [Róisín Murphy brings meticulously conceived extravaganza to Alexandra Palace — review](03d5c37d-3062-4ab2-87f9-594084c72b51.md) · *ft*
+- [French car parts supplier Forvia to cut 10,000 jobs to tackle Chinese competition](b13b9185-c6a8-4360-b0c8-f68e555012ef.md) · *ft*
 - [Who (or what) comes after Biden?](c1979c09-57ee-4da5-911f-aa4f89f8c27e.md) · *martin-wolf*
 - [The FCA gives up on Globo prosecutions](e7df550b-9ba8-4d0c-93e1-c3fb6a8fedf7.md) · *alphaville*
 - [UK statistics chief criticises Treasury ministers for misleading tax claims](aebbfe9b-d33f-485c-a631-3ff072ecca6c.md) · *ft*
+- [Michael Sheen, James Graham and Adam Curtis collaborate and miss with dystopian drama The Way — review](2e32b0d3-23eb-489c-a62b-e115bb461242.md) · *ft*
+- [New works for piano and orchestra pull in the crowds at London’s Southbank Centre — review](6248d6bb-3d65-46ec-a4f7-46fb95d0c6ce.md) · *ft*
 - [Pianist Gwilym Simcock brings an unusual, uplifting trio to Kings Place — review](e39c233d-015e-4389-ad34-819c05f64410.md) · *ft*
 - [Cloistered — 12 years as a Carmelite nun](3364f18b-3610-4229-a7ec-7ddf1d0efda2.md) · *ft*
 - [UK media watchdog to investigate GB News over Rishi Sunak Q&A](3244f589-0bba-4b09-926a-9b6ad3735cc3.md) · *ft*
@@ -77,8 +97,10 @@
 - [China coastguard boards Taiwan tourist boat](b5ac683a-fe3d-47d7-b2f0-ccaaa8026ed7.md) · *ft*
 - [The poet who talks to walls](2526e91e-91f0-499d-a50e-a7f490901e5e.md) · *ft*
 - [Faultlines divide parties on Europe’s nationalist right](d69d668f-7bf5-4404-a9d7-336fd533492f.md) · *ft*
+- [Carlyle in talks with London airport owner to resolve loan row](cbf2cce8-ce44-4640-8e17-fa99d6758300.md) · *markets*
 - [JD Vance: Europe must stand on its own two feet on defence](3c87ef13-122f-4e78-a7af-54c75c30a91d.md) · *ft*
 - [Defendant had ‘no idea’ bitcoin funds were proceeds of alleged £5bn fraud, UK court told](16e7be6f-875c-4f2f-856f-441d155b4894.md) · *markets*
+- [Mortgage lending to older UK borrowers slumps](74c76863-9ea8-4378-904e-6db51813b6a1.md) · *ft*
 - [China hopes for better luck in Year of the Dragon](84189b06-b61d-4b86-95bf-b631ff575721.md) · *ft*
 - [Kemi Badenoch and former Post Office chair locked in war of words](7ed2d660-03de-499d-8060-3a6278f27448.md) · *ft*
 - [Bayer slashes dividend by 95% as it steps up effort to cut debt](b2e13fc7-020f-49a3-95d4-05d7d26ec7fa.md) · *ft*
@@ -89,6 +111,9 @@
 - [Bankrupt Birmingham council takes drastic steps to balance the books](3ec920d6-d4eb-42fe-8cd4-61ec8a17244a.md) · *ft*
 - [S&P Global close to acquisition of research platform Visible Alpha](facadebc-3bfc-4d6d-bd5d-3499ceeade3e.md) · *ft*
 - [Pension fund demand drives resurgence of UK corporate bond market](07b554c6-8e3b-4c01-bb3a-9cdca765ac73.md) · *markets*
+- [Sunak bids to win back support of British farmers](ab467c3b-63ef-4f83-bd1c-e6de458b5983.md) · *ft*
+- [Correction: Nvidia and Tesla chart](c538698f-0e6e-4bdc-8aa9-1c6e1a9e41d3.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](00dd3859-ebad-476a-b19a-a16e883d4395.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](0351185f-17f0-4370-ab96-9488e85e5e29.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](08dd69f6-cf91-44ab-aacc-ab613f49b30f.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](15d311f7-db94-417f-a736-dcc0ea08a6ba.md) · *ft*
@@ -112,6 +137,8 @@
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](abf8f4c3-134c-4b26-8a3c-9812ef0cedc9.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](b78960f2-d462-4400-b9e6-0505be2ffc7e.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](bf1f7c14-1807-47aa-a310-679f05674646.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](c4983eed-2665-4124-86d5-02b09a215160.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](c7368213-3a7b-4ca4-a366-a8a4fe9d78ce.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](ca2725d8-b67b-4cb0-a6ff-2eaa511b3961.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](ca2cf531-8559-47e1-a61a-5d0d3ef2d879.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](ca734f35-80af-43fd-88d8-017ff7ff61f5.md) · *ft*
@@ -120,8 +147,10 @@
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](d6c5eac0-8532-40c7-a27a-7749a332340c.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](d739bc21-6d3b-48c6-a5a6-63f17d6c4903.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](d74cd1cb-abac-4adc-b80b-9687c8e3ccce.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](d774de8e-a35b-4a60-84ad-8cfb1500cfb4.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](dbe71370-4195-42c5-a6a0-255893620326.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](eb353aea-c7a9-405e-b6d8-033eb1d60bb7.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](ebdff61d-53c4-4e51-b962-e5f142e5f1fe.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](f89e676b-6cf5-4ed1-80bf-20fddc60baee.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](fc13005d-e926-4909-852f-beedbef228a9.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](fe38e35f-f5ba-463b-9c10-6f900dd89ed7.md) · *ft*

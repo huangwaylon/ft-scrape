@@ -1,13 +1,15 @@
 # 2024-02-08
 
-119 articles · [February 2024](../README.md)
+150 articles · [February 2024](../README.md)
 
 - [Letter: Defla­tion warn­ing](94f07a58-2227-4ef9-819f-05d90d9159f4.md) · *ft*
 - [FT Crossword: Number 17,650](e15f0804-eb42-4c9f-92b4-0144c492a137.md) · *ft*
+- [US appeals court rejects Donald Trump's plea for presidential immunity](c932223b-edf8-4649-9f0a-a249e28dc788.md) · *ft*
 - [Five stars for The Hills of California, a magnificent new play from Jez Butterworth — review](e78cc386-2bb5-416b-bd81-a80a69025573.md) · *ft*
 - [Hong Kong’s Messi backlash says more about digital fandom than football](af81d3aa-1824-49db-b5eb-5e5bdc80a7b7.md) · *technology*
 - [UK estate agents see house sales and demand rise for first time since 2022](149c0d5e-2e53-47a4-b0b9-67d78b43083a.md) · *ft*
 - [UK business department ‘hampered’ inquiry into regulators, say Lords](19e3b924-74b9-4f3c-9741-5006633c54a0.md) · *markets*
+- [Letter: Ofcom’s Royal Mail plan will not deliver the goods](49d93ae3-1b6c-453f-a58f-006fee66ee52.md) · *ft*
 - [Letter: Tor­ies struggle to con­vince voters their film deserves a sequel](2578093a-82b3-46af-9afb-7e768871ed30.md) · *ft*
 - [China’s prices fall at fastest rate in 15 years as economy battles deflation](14b056b2-ab71-4f32-b829-9493c4bfd650.md) · *ft*
 - [Uber should steer clear of buybacks](0d3f00a5-7b83-42dc-bceb-ea635f1e45ed.md) · *lex* (technology)
@@ -23,11 +25,14 @@
 - [UK advertising watchdog turns to AI to help police ‘dodgy’ green claims](d257eed5-a9ea-4e49-b5ab-663ba9618636.md) · *technology*
 - [India Art Fair captures economic wave](cabd0f6e-8afc-49cf-8612-6acf05e89f24.md) · *ft*
 - [Donald Trump win risks replay of UK gilt crisis for Treasuries, Amundi says](3e315c7c-680c-4b08-870c-09a8cf21b038.md) · *markets*
+- [Norway oil fund boss criticises ExxonMobil’s ‘aggressive’ climate lawsuit](58952fc6-9b52-4e22-8fd5-8c24ddd9f7b2.md) · *markets*
+- [Why managing an allotment is like nurturing a start-up](a7689391-2d3c-42fa-b09a-b2554d7ba4f6.md) · *ft*
 - [The limits of wealth — calling time on the super-rich](30ee490f-c118-4f27-99f2-2642184a5aba.md) · *ft*
 - [America should not allow its trade programme with Africa to die](9a758373-4c5b-40e7-859e-04e5beaa7e4f.md) · *ft*
 - [Transcript: Your Uber profits have arrived](a2f96a23-f70a-455d-b1da-d90576634a1d.md) · *ft*
 - [Call for entries: Europe’s Leading Patent Law Firms 2024](ecc54267-4d82-4e70-b811-1d72ab4f6d81.md) · *ft*
 - [Crisis at Gupta steel operations threatens European production, unions warn](ec9a51bd-b695-4a3f-a677-710a04a071f3.md) · *markets*
+- [The US can lead on trade despite storms of criticism over Gaza](1a280b2b-df05-410a-87ef-656f95c32d18.md) · *ft*
 - [Who are the unintended winners from Biden’s US LNG ban?](f08e7f24-0e60-40e5-bd3a-1fb75686b030.md) · *lex*
 - [Our family adventure cycling France’s Atlantic coast — with ‘chariot’ in tow](bf05d9a5-1ed3-44dc-a905-6da355d20efc.md) · *ft*
 - [What’s happening in Miami: FT Globetrotter’s month-by-month guide to 2024](b203373c-574d-43b8-8f27-69e3be31b6f4.md) · *ft*
@@ -35,12 +40,15 @@
 - [The junior banker behind Litquidity](9a2b1036-9a3a-4eba-8825-dfb75c81d37f.md) · *ft*
 - [Transcript: Why we need the UN](c09521ab-759a-4cce-8ffe-875b2d86b741.md) · *ft*
 - [Is it possible to master emotions when trading?](ba7e9fb5-122d-44fc-843d-e6e258e06433.md) · *markets*
+- [‘Enshittification’ is coming for absolutely everything](6fb1602d-a08b-4a8c-bac0-047b7d64aba5.md) · *technology*
+- [Should the EIB be funding Europe’s defence industry?](2d97053b-8594-44d1-96d4-269e2907a323.md) · *ft*
 - [The CRE blues go global](9ecc5c07-39e7-47d0-91f4-a151ecc42873.md) · *unhedged*
 - [Gucci owner Kering fails to reverse sales slide](03fc543b-7fbd-4a33-a852-97fab2f55bbe.md) · *ft*
 - [New drug launches weigh on AstraZeneca profits](65338772-1fff-4fec-bb6b-ab63a2d1930a.md) · *ft*
 - [Nvidia in demand and an AI chip boon for Japan](b48c7a24-23c9-4db5-bd6a-a00c4e324916.md) · *technology*
 - [SoftBank profits beat forecast by wide margin as tech investments pay off](4f91e9dc-16e9-4803-a90e-63b8a8298bd2.md) · *technology*
 - [FTAV’s further reading](e834aeff-20d2-4eca-b331-e918ef71fdc1.md) · *alphaville*
+- [Maersk shares drop after it warns on shipping outlook and suspends buybacks](1908b06c-0a38-4f5d-81f8-05b42baff81e.md) · *ft*
 - [Unilever warns group ‘needs to improve’ as it seeks to rebuild market share](e88c5f4d-81f2-4215-806f-260649cfabc0.md) · *ft*
 - [Starmer’s gamble on ultra-cautiousness could store up trouble](7ba847cf-309a-4a58-9ce6-25e28131a61a.md) · *ft*
 - [Turkey central bank chief warns of new short-term price pressures](7200a1a9-f8d9-4161-bdf9-e215b76c4175.md) · *ft*
@@ -53,44 +61,62 @@
 - [Time to tax billionaires](f0eee3a9-52b1-4edb-bc1c-b0155735ece5.md) · *ft*
 - [Russia bars anti-war candidate from running against Vladimir Putin](4539c50b-146f-4653-87de-1097d12b5338.md) · *ft*
 - [Chinese equity flows turn positive as Beijing signals support](cfd68ee3-e3de-4480-a3fe-2ffdbd73e6c5.md) · *equities*
+- [Packaging group Mondi approaches UK rival DS Smith for £10bn tie-up](1f759b1c-aec3-44fd-87ea-e2c15d3b2c68.md) · *ft*
 - [France seeks new generation of farmers for industry in tumult](9f7ad50b-4f47-448a-8dde-a1c039f3f2a0.md) · *ft*
 - [World Bank ‘optimistic’ about giant African hydro project](17d5142a-8835-4b42-841a-7e8eb0db3b45.md) · *ft*
 - [Georgi Gospodinov review — an anatomy of melancholy](b7a6f3b7-9eda-4c7c-b59e-aa026a3142ae.md) · *ft*
 - [SoftBank can get an Arm up from venture capital’s weakness](c42b80a2-0207-4b83-8421-3d718a5b85c0.md) · *lex* (technology)
 - [Coutts poaches UBS executive after Farage ‘debanking’ scandal](53ceeefb-7fda-4f79-ab97-59dc9c6c897e.md) · *ft*
 - [What would a Mondi takeover of DS Smith mean? Let’s check the archives](55ffcf39-c4ae-404e-84cb-b312b456e48a.md) · *alphaville*
+- [US presence in Iraq threatened by American air strikes, Baghdad warns](d03d634f-22ad-4b23-9b8f-9e92069cd4f9.md) · *ft*
 - [Google releases ‘Gemini’ in new effort to cash in on generative AI](04ebe604-22f6-49bd-b03a-579f2058b8a5.md) · *technology*
 - [The Iron Claw film review — wrestling drama aches with melancholy](ae6838b8-b5db-471f-a199-0ee58ac08485.md) · *ft*
 - [Adyen shares surge after sales at payments processor beat forecasts](93dd057a-79ff-45d9-a3c9-a9d0fc17c6e2.md) · *markets* (technology)
+- [European scientists set nuclear fusion energy record](629fc9ca-f444-4fe5-8994-4b22b7a8ca15.md) · *ft*
 - [Keir Starmer slashes £28bn green spending pledge to £4.7bn in major U-turn](4730fcaf-b80a-425a-9701-1bf670dbe453.md) · *ft*
 - [Michael Matheson quits as Scotland’s health secretary after £11,000 data bill row](6bac1a38-b9eb-43bd-bc38-4b70fe76260f.md) · *ft*
 - [Babies vs AI — it’s no contest](f671968a-5750-4d69-a019-16611735fce4.md) · *technology*
+- [Uefa president will not seek re-election despite rule changes](58330dd6-c050-4f8e-8387-bd4ae0188ef1.md) · *ft*
+- [Big European fund sells €2.8bn in oil holdings because of slow moves on climate](b47ef3da-6156-4907-ad83-96bfe6baa49b.md) · *markets*
 - [Xi and Putin reject US ‘interference’ and pledge closer industrial co-operation](f41d3756-120f-4f2b-8df3-41ca14defe66.md) · *ft*
 - [Rosneft warns Berlin over plan to nationalise its German assets](2429689f-eaea-48d5-a3ff-2bc980666ad5.md) · *markets*
+- [Hedge funds ditch bearish dollar bets as US ‘exceptionalism’ fuels rally](71b7f155-fe02-432b-9d28-fb0ea5a65c6d.md) · *markets*
 - [The comeback for Italian banks doesn’t (yet) herald new deals](19df3d54-5e54-4a53-9bdc-1263cd28f3f5.md) · *lex*
 - [Your Fat Friend film review — revealing documentary follows a body-positive blogger](63d81ee9-f774-4dc3-8b08-93345a8b87f9.md) · *ft*
 - [The Settlers film review — Chilean drama chronicles genocide of indigenous people](93e68e98-e632-41fc-9ca2-45e6e7d83a57.md) · *ft*
 - [Occupied City film review — Steve McQueen’s landmark documentary recalls Amsterdam under the Nazis](83833fe1-5195-4ca6-9801-9b43c6fb571a.md) · *ft*
+- [The *real* yield curve has just inverted](8979b020-5c9f-40ca-aa28-53559bb8885c.md) · *alphaville* (markets)
+- [Hot property: five homes for sale in Normandy, France](db1b5fb0-d666-4a1d-af94-cdddef1ba313.md) · *ft*
 - [Senegal’s ‘constitutional coup’ is part of a global democratic backsliding](c650b8cb-23b0-43a2-be9f-8243336642ca.md) · *ft*
 - [Michelle Yeoh on the quiet power of martial arts](41e7ab1f-51f3-4c29-bfd7-5f0e1cca7c20.md) · *ft*
 - [Volodymyr Zelenskyy dismisses Ukraine’s ‘iron general’](b48ddc17-9384-490e-b3c4-a9d2ae2a72db.md) · *ft*
 - [Brexit highlights divisions in Ireland rather than heals them](ee726d73-516a-4535-acb8-eeedadff96ce.md) · *ft*
 - [L’Oréal predicts price rises will slow as inflationary pressure cools](5dd52068-9944-436e-a515-67828c6a52f1.md) · *ft*
 - [Bolsonaro ordered to surrender passport in Brazil ‘coup plot’ probe](e51a8b98-96e1-4b2f-bdd0-e2439cd8cef4.md) · *ft*
+- [US Supreme Court appears wary of keeping Donald Trump off Colorado ballot](4f80b467-459c-4268-a7e4-6dcb012a1898.md) · *ft*
+- [UK to lag behind peers in lowering inflation, BoE rate-setter warns](05660a15-b114-4f2c-bd7c-231ec5d5a44c.md) · *ft*
 - [China to export deflation to the world as economy stumbles](3b45b700-e7ca-4a8a-9946-21e289d9fefe.md) · *ft*
 - [FirstFT quiz: the week in news](906edc30-353d-4fb3-99fc-59ae65ccd9bd.md) · *ft*
+- [Ecuador arrests 6,000 people in month-long gang crackdown](2a61dacb-0ec0-489a-9c12-8adb5b45aec7.md) · *ft*
 - [FT subscriber webinar: Russia’s war on Ukraine](bb32d6f7-7a5c-4651-a779-1c03040701ac.md) · *ft*
+- [Deutsche Börse chief ‘deeply concerned’ about rise of German far right](908a73a8-5aee-428a-acb7-41c8738e0e8f.md) · *markets*
+- [Nvidia share price juggernaut will not be stopped easily](8861f416-2b06-4671-8efa-c9be7790f5a3.md) · *technology*
+- [Ukraine aid bill clears first hurdle in US Senate](29bbe37d-3c41-4c6d-b46d-42ee19f2eb95.md) · *ft*
 - [Lessons from finance in the battle against deepfakes](210e6e71-c51d-4e6a-81e1-8e4819b99c23.md) · *gillian-tett* (technology)
 - [Britain’s overstretched armed forces](009331ac-170d-4ed9-b043-bf08159ee028.md) · *ft-view*
 - [Blinken’s Israel visit exposes limits of US diplomacy](4e6da6b1-e14b-4649-a08b-18260f61a0ae.md) · *ft*
 - [Insolvency Service fires 3 staff after probe into data sharing with private sector](6c231a05-acb3-4525-a2d5-2abd2c85632e.md) · *technology*
 - [UK pension funds lost £425bn in year of bond market crisis](8518cbbc-aaa6-4432-a73c-3d3688a17f3f.md) · *markets*
 - [US House panel accuses VC firms of aiding Chinese military and genocide](0dd7ea6b-6099-4c18-bf53-cebdcc8d0de2.md) · *technology*
+- [Labour’s green U-turn: how Starmer dropped £28bn ‘albatross’](c76b4beb-e538-4789-ad23-ff81da647d40.md) · *ft*
 - [Robert Fico closes Slovakia anti-corruption office despite EU warnings](35d955a4-f8ff-4d8e-b041-fbfc12bafb8c.md) · *ft*
 - [Joe Biden defends his mental acuity after damaging DoJ report](284e85ea-4675-4999-9063-d9b2d0aac412.md) · *ft*
 - [How not to pick stocks](87926df3-27a9-4b3f-b75f-a4513b537743.md) · *markets* (equities)
+- [S&P 500 reaches 5,000 to mark record for US stocks](346c6fd7-cece-490a-b9f7-ddb474adc7a8.md) · *markets* (equities)
 - [Bill Ackman defends online activism as he plans fund launches](a0d48ed4-5979-48ad-9247-37cab446e789.md) · *ft*
+- [Transcript: How not to pick stocks](2dc8e6db-9d86-401f-9e4f-34c6dae5f0af.md) · *ft*
 - [Who is Oleksandr Syrsky, Ukraine’s new top military commander?](021c82ac-bc27-4838-9fb3-0796bda8a2e1.md) · *ft*
+- [Ex-TikTok executive claims she was fired for lacking ‘docility and meekness’](eece548c-4d84-447c-89fb-6ec2a5146d3b.md) · *technology*
 - [Cyril Ramaphosa kicks off pivotal South Africa election campaign](cc950b43-fbb5-4e84-8506-210b1ffd6665.md) · *ft*
 - [Local authorities in England face deadline to publish overdue accounts](d9f59fe0-d782-4053-9a54-2f461293796a.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](054c9507-fbd7-482a-a9db-45136a4456ca.md) · *ft*
@@ -110,10 +136,15 @@
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](4c3174ba-4fc8-4853-b281-669fd1809d1e.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](5f519299-07ce-451e-ad3e-006a7e310f61.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](6951dea7-12ad-4e5b-bdd0-fa48054c8bfc.md) · *ft*
+- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](6997b8fc-3d83-4a8a-9b65-8c1f20b602de.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](6b18bbfe-4a47-4bfc-8dbc-404b55fc8df8.md) · *ft*
+- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](713125b8-dc4b-43c4-8bb7-83c6b5059757.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](77013514-383a-41e1-b068-45a79109b220.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](82922f13-2930-4f5e-8bfc-14d28a4c3c40.md) · *ft*
+- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](9028218e-4b3a-4dde-8ea1-1bc0bdd53dbb.md) · *ft*
+- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](a7379693-0b98-464c-85f2-0595db457ade.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](b979becd-3e77-4d42-92e9-6f5bd6cffd1d.md) · *ft*
+- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](bb176d4d-151f-40b4-beaf-ab52135460d5.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](cd00b8c2-aac0-4aed-941d-af64a9853b55.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](df730c7d-5763-4d07-9b43-2c59495ddc5c.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](e248af79-dcae-4eac-8205-ee337c0106f4.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-02-09
 
-110 articles · [February 2024](../README.md)
+125 articles · [February 2024](../README.md)
 
 - [Letter: Just look at Labour’s housebuilding in London](cfe3a18c-fc4c-4be8-b6f4-7399829dd2b0.md) · *ft*
 - [Letter: Something to listen to while cooking breakfast?](9ff20a08-435d-486b-b52f-6c357930841d.md) · *ft*
@@ -9,8 +9,11 @@
 - [FT Crossword: Number 17,651](e630f8c0-268a-41d4-9e73-d6f21d0c3d69.md) · *ft*
 - [Correction: Italian capital markets reforms](a510d7e2-98b7-430a-87b7-f8122b96dc17.md) · *ft*
 - [Legal aid cuts risk shifting costs to other public services, says UK watchdog](31bebd57-51bd-4097-a749-e9862fda3bf6.md) · *ft*
+- [Letter: BP’s net zero plan — what could be more rational](725989b9-3518-4af4-a17f-93b9dd3012bd.md) · *ft*
 - [Letter: Pakistan’s double-dealing in the Afghan war lives on](4a6ae569-2fab-4ebd-85f5-62c9988f46e1.md) · *ft*
+- [Letter: US air strikes show limits of Middle East deterrence](afd66f75-6bf8-40af-9948-0ee3c4b3cd5b.md) · *ft*
 - [Letter: West Africa should protect its fisheries from foreign fleets](5ffdf85b-a25d-4ff2-b55e-1af0184c50fc.md) · *ft*
+- [Labour abandons £28bn green project](95f07b33-a3a4-4c91-b1f6-9a6c830f60fa.md) · *ft*
 - [Climate scientist wins $1mn in defamation case against rightwing bloggers](37fc9007-45b7-492d-ab02-50aea3de9dbf.md) · *ft*
 - [Ministers cut performance targets for biggest UK rail franchise](16011adf-94a6-415b-8d3a-78f4cbbddc58.md) · *ft*
 - [Philip Hammond had contacts with Treasury about crypto firm he later chaired](cfe191c8-fc88-4455-aa1c-27e14e749c11.md) · *ft*
@@ -19,6 +22,7 @@
 - [How Patrick Grant fashioned a new direction at business school](ae715a39-8212-4966-8e6d-0babc1b46a3b.md) · *ft*
 - [Imran Khan loyalists win shock victory in Pakistan election](35a6dd5b-2924-40ad-a650-004ec6379e00.md) · *ft*
 - [Why PayPal needs to fix its Gen Z problem](6525467a-9cf7-4258-ae0c-499420f4a280.md) · *markets* (lex, technology)
+- [Sunak take note: diluting corporate governance has consequences](65593173-7f85-47f6-a253-29cc374fd3ca.md) · *markets*
 - [What the birth of the spreadsheet can teach us about generative AI](c5f7909f-0bac-40fa-b5a8-ff34c38b89a9.md) · *technology*
 - [Is recent emerging market success down to effort or luck?](3c321f16-91e2-4d86-90b2-22b16352428d.md) · *markets*
 - [Ukraine faces ‘gap in the hose’ as western ammunition dries up](6594e548-8b2e-4c95-a589-7d9e358062d2.md) · *ft*
@@ -27,6 +31,8 @@
 - [The Fed put is back — and in a stronger, more flexible form](fa1d25a5-e796-4910-87b2-d736e8ece592.md) · *ft*
 - [The Norwegian sovereign wealth fund’s $92mn Excel error](db864323-5b68-402b-8aa5-5c53a309acf1.md) · *alphaville*
 - [Lex Populi — NatWest’s quest to shake off state ownership](aae6cb3e-f709-4278-94df-0957e57c184f.md) · *markets*
+- [Usher: Coming Home album review — classic R&B marooned in the past](9215335e-8cf7-472f-a5e3-7d06dbd86e8e.md) · *ft*
+- [Will software ease the pain of filing tax returns?](6ba733c0-0a02-4af9-813a-4f8f131bc3fe.md) · *technology*
 - [Carine Roitfeld, the legendary stylist, talks taste](9258f45c-959f-4234-9be3-09d33ddc5b53.md) · *ft*
 - [Why are young people deserting conservatism in Britain but nowhere else?](165f9aee-1180-4be8-903b-b166dc4e4fa1.md) · *ft*
 - [‘Bed and Isa’ requests soar as CGT and dividend allowance cuts loom](6637934a-e3f7-423e-971c-ad9fb31c6f25.md) · *ft*
@@ -42,6 +48,7 @@
 - [What’s on in Milan: FT Globetrotter’s month-by-month guide to 2024](e147c74f-7ffd-44f6-b164-b9b92b2c4d84.md) · *ft*
 - [Culture Chat: What makes the Super Bowl so super?](d713cf22-3ace-46ab-82ab-eefe8e2cf14f.md) · *ft*
 - [Transcript: Culture Chat — What makes the Super Bowl so super?](2586764b-c55d-4ce9-a04b-014d880add94.md) · *ft*
+- [Ukraine set to receive first tranche of fresh EU funding within weeks](a3f184be-2c81-4840-8e79-09e7cad22ba0.md) · *ft*
 - [Dani Rodrik: doing industrial policy right](34872d9a-3587-4b27-a01d-2905f8e23408.md) · *unhedged* (markets)
 - [Barclays to buy most of Tesco’s banking business for £600mn](65c35b44-6386-4cdd-a066-ed27b24b4187.md) · *ft*
 - [FTAV’s further reading](56e38e88-83a4-41f6-9807-9bb6511ef63b.md) · *alphaville*
@@ -52,11 +59,14 @@
 - [Me, Taylor Swift and the Super Bowl plot to save America](9e75b2d4-f718-43ea-8560-f3325a96bc6f.md) · *ft*
 - [21 spring buys that do the rounds](e0129715-5909-41ac-bf91-ab4b9d2bd1cd.md) · *ft*
 - [The joy of germination](43b2564e-1cbf-420e-b347-be9dedbd7488.md) · *ft*
+- [‘Bookshelf wealth’ is the oldest decorating trick in the book](896d55c9-2d49-4e68-9b41-9e8bf9d89022.md) · *ft*
 - [For furniture designers in LA, ‘Life is too short for a beige sofa’](e463ddde-5543-4489-a15f-5a4e250ee846.md) · *ft*
 - [SEC tussles with shadow trades in the US Treasury market](d2f00d80-cd44-4096-9394-22e6045eb6b0.md) · *markets* (lex)
 - [Have you taken out a long-term fixed rate mortgage?](49a52831-871e-44f4-b77c-5b7b0171a102.md) · *ft*
 - [Benjamin Netanyahu dismisses US and UN pleas for Israel not to attack Rafah](83ec1189-567c-4eed-bfc8-9c1a7095a9bc.md) · *ft*
+- [Come and Get It — Kiley Reid’s comedy of campus manners](f75a06c1-07a1-4853-ac9d-2a7979b00755.md) · *ft*
 - [The Space Shuttle That Fell to Earth review — BBC documentary examines Nasa’s shortcomings](ef54695f-e38f-4635-8155-c1ec58eeff68.md) · *ft*
+- [Investors sound alarm over shareholder rights](8be02346-6870-4b60-94ab-e1d0b501f383.md) · *markets*
 - [FT Weekend Quiz: Jeff Koons statue, Tony Blair and ‘Desert Island Discs’](54d49816-a6dd-4320-8c74-4e0dd8bdcc63.md) · *ft*
 - [FT Weekend Magazine Crossword Number 677](15bace52-9467-4c32-8b48-05370a7ebf10.md) · *ft*
 - [Ivory Coast’s football ‘Zombies’ eye improbable Afcon victory](3939399b-ca6a-41f4-8253-ccf0a28b288e.md) · *ft*
@@ -68,7 +78,9 @@
 - [FTAV’s Friday chart quiz](4fad284d-d39e-479d-9f32-10c136f23d89.md) · *alphaville*
 - [Little good can come of Starmer’s green U-turn](71925208-6c90-484d-806e-760f88813e98.md) · *ft*
 - [Will Labour’s green U-turn weaken Starmer?](ceae5785-2897-4fd5-b5ae-1b70027bc173.md) · *ft*
+- [Super Bowl set to break US advertising records](b594b205-ab31-4c1f-9432-8ee82b39d04a.md) · *technology*
 - [The risks of US-China decoupling](6072fef7-f32d-491a-84b8-c1c25c1f828a.md) · *technology*
+- [Abu Dhabi AI group G42 sells its China stakes to appease US](82473ec4-fa7a-43f2-897c-ceb9b10ffd7a.md) · *technology*
 - [Why we need Cern’s €16bn atom smasher](4b3d1a11-3fb7-4516-9dbf-f6ed2bf79abf.md) · *ft-view*
 - [FCA clamps down on providers of add-on car insurance in UK](3b9ad258-b288-4fdc-a433-39f1a5f3191a.md) · *markets*
 - [Could change of control covenants put a drag on M&A?](cf8966ac-a3b8-4282-8046-a74b6bb03376.md) · *alphaville*
@@ -102,13 +114,16 @@
 - [Senegal cast into turmoil by ‘shockwave’ constitutional crisis](a6ca92be-52a1-4f2e-aae3-a1f748ec5294.md) · *ft*
 - [Letter: Talk of Russian drink puns, I’ll have a ‘Eugene one gin’](0c71e4cb-a82d-4ba4-a642-6a14e88479dc.md) · *ft*
 - [Letter: Delightful account of two months at the Prado](d51cf03a-901f-455e-bf64-0f17a16da1e5.md) · *ft*
+- [Letter: Suddenly, I understood my husband’s tipping habits](d38eb26d-ebba-42fa-a579-61aecb20b646.md) · *ft*
 - [Letter: One man, his dog and an abandoned Range Rover](52191745-18b5-4fca-9711-d5d24a0e6cb7.md) · *ft*
 - [Letter: Memo to JLR boss: the public purse isn’t an ATM](57bd98a4-829a-4c16-b4f5-7f210041d842.md) · *ft*
 - [Letter: Literacy for ancient world is like the internet for us](883a3087-4486-4825-a43d-2eec403ddc4a.md) · *ft*
 - [Letter: An outpost of Britishness, but much closer to home](0ba542d5-7905-4ba7-bf5e-76974ad6d587.md) · *ft*
 - [Letter: A US politician driven by ambition and tribalism](55923556-d557-4071-9d98-d784b639cc84.md) · *ft*
 - [Letter: Rude waiters are signature dish for Chinatown eatery](5a6f42f8-32e8-41b4-97f2-ca8665b28989.md) · *ft*
+- [Letter: Classical Greece will survive the relativists of the 21st century](7c7f6d0e-4572-4c17-93e5-877e4587832b.md) · *ft*
 - [Cometh the hour . . . cometh Queen Camilla](22e9ed4c-3e36-4986-89cc-786dd90ddaf8.md) · *ft*
 - [The rise of the political casual](da898e13-6814-435d-82d2-228c9ff5852a.md) · *ft*
+- [We all need play in our lives](e3621785-9f39-4800-8e1a-8eeb782243f0.md) · *ft*
 - [Ministers reject judiciary plan for alternative to mass exoneration of Post Office victims](b90c66f0-33d4-49c0-9cf6-53736d592bbb.md) · *ft*
 - [Elon Musk shifts Neuralink’s incorporation to Nevada](a312cf73-9e67-4878-a532-b0098b64e8ae.md) · *technology*

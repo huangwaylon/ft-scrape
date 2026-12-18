@@ -1,18 +1,21 @@
 # 2024-02-21
 
-104 articles · [February 2024](../README.md)
+116 articles · [February 2024](../README.md)
 
 - [Letter: Recessions do not rest on the shoulders of one man](df6ffe89-5d3e-4f3f-93d1-dfbebf66b96b.md) · *ft*
 - [Letter: China recognises it needs a quasi-offshore finance hub](f04fca8c-1f27-478a-920b-f047ce76b32c.md) · *ft*
 - [Letter: Alas, EU digital markets are Big Tech plaything](07bf9005-3aa1-47c1-a8b0-f8bf6f1975d7.md) · *ft*
 - [Vietnam dangles semiconductor incentives to draw foreign companies](17ee962c-18ea-4197-9aad-711fa0f6c857.md) · *technology*
 - [Banks need to wake up to powers of attorney demands](e44b35c0-e7cd-402e-9ecf-b990ded6c9d8.md) · *ft*
+- [South Korean business worries rise over Biden’s IRA law](19a6f760-8a7d-4ac0-b5c4-3ae4bbd4a6f9.md) · *ft*
 - [Letter: Why government must sell its NatWest stake](d3275588-5c3e-44c6-a5a8-65e3ea870854.md) · *ft*
+- [Letter: Political bickering over aid to Ukraine threatens US interests](1dfdfeee-8181-477b-97e4-ef134bed977c.md) · *ft*
 - [UK nuclear missile test fails for second time in eight years](c81351ac-d70b-4bb7-afa5-6d498632f92a.md) · *ft*
 - [How China tries to indoctrinate Taiwan’s youth](3caba9b3-91ab-4b44-9ae1-d85eb6e62589.md) · *ft*
 - [Samsung and LG join forces against Chinese rivals in battle for display dominance](ac590d5c-dd22-49cd-93cf-42fe3f08b110.md) · *technology*
 - [How many homes does England really need to build?](32846f68-52fd-40e1-9328-0fe6bb3b9c19.md) · *ft*
 - [Hedge fund pioneers face signs of a reckoning](16119461-644e-47bf-8c1e-5f01c09b0c14.md) · *ft*
+- [Discover what’s in Capital One’s wallet](3018945d-9edd-411e-9567-539e3b625911.md) · *ft*
 - [Nvidia-linked stocks drew big bets days before filing sparked rally](a3e8e1af-ce9f-4db3-95c9-cd3717799a8c.md) · *markets* (equities, technology)
 - [Active funds lead retreat as UK providers suffer record outflows](84522fae-dd39-4d65-9342-fb0051707dc4.md) · *markets*
 - [Britcoin needs a bolder vision](d7bd0a8c-03e1-4924-a681-79fe8733f590.md) · *markets*
@@ -32,24 +35,29 @@
 - [The story of fashion’s love of literature](b5ce92df-fb50-49d8-b225-7b770e860397.md) · *ft*
 - [Barclays boss has a bold turnaround plan. Will it work?](4b078064-d086-466f-bf46-23c0d7cddc24.md) · *markets*
 - [There is magic in the discovery of a new type of magnetism](b1879b29-2586-4d6b-9600-9a4a8963ce5d.md) · *ft*
+- [HSBC shares fall most since 2020 after profits plummet 80%](05177d82-ac3b-4108-a958-e49bd482adcd.md) · *ft*
 - [Transcript: Hedge fund pioneers face signs of a reckoning](6824b113-45da-4308-bc51-9e0356cac654.md) · *ft*
 - [Chinese authorities toughen quant trading rules in bid to prop up stock market](15b7c781-f250-4ecc-97b0-897e5ddbee7b.md) · *equities*
 - [Is it PIK-up time for cash-strapped companies?](8b85b372-05a1-4879-9875-b194e64281b7.md) · *alphaville* (markets)
 - [FTAV’s further reading](9d104dd0-bd3b-43a4-a85d-17f13cad44a6.md) · *alphaville*
 - [Dealing with the dividends doubters](e77af6cd-b632-49e4-a705-1c7688bdcb8f.md) · *unhedged*
 - [Japanese brokers highlight ‘Trump trades’ for stocks](0b03ef99-b24a-4e36-a669-40d7b7fd3dcc.md) · *markets* (equities)
+- [Heathrow looks to expand capacity as it records profit for first time since pandemic](528704ba-0b3f-4b0f-96a9-220ed4cdeb1f.md) · *ft*
 - [BT Tower sold to US luxury hotel group](36ecfa38-b436-4aee-bc0c-46a10f53281f.md) · *ft*
 - [Glencore slashes dividend in effort to shrink debt](fe139300-fe26-4f09-a4b9-ba4bcd991b37.md) · *markets*
 - [Volodymyr Zelenskyy seeks meeting with Donald Tusk to end Polish farmers’ border blockade](fdfbda50-e75a-44cc-9ba0-9a3b4e6f15b3.md) · *ft*
+- [China circumvents US tariffs by shipping more goods via Mexico](2ca4da83-f858-4215-88e7-544adf0aa18e.md) · *ft*
 - [Bumper bonuses at HSBC do not reflect China risk](ffec6f8b-4763-4c7b-a878-0dbd0704030d.md) · *lex*
 - [BAE chief warns ramping up arms production will take time](3b9265ee-e5e4-4864-89c6-30ce23b96887.md) · *ft*
 - [Want an S&P tracker except worse? Hedge funds have you covered](04753fda-558f-444d-b0f5-e9c622043424.md) · *alphaville*
 - [Bridge: opponent’s failure to make lead-directing double opens route to bonus trick](fa64d0e1-d307-479e-8192-dad43d53e46a.md) · *ft*
 - [Rio Tinto approves world’s biggest mining project in west Africa](c9346406-4168-49d9-bbf0-0901dd8b3ced.md) · *markets*
 - [EU agrees first sanctions on Chinese and Indian companies for Russia war links](7ef97342-48fa-4969-b3ee-bc7419b69e65.md) · *ft*
+- [Trump’s campaign is bankruptcy protection](0ab5594a-0126-493a-a978-1ff467bc88d6.md) · *ft*
 - [“Unexpected responses from ChatGPT”](235ae360-6e7c-4e68-98d1-0003a2f0527d.md) · *alphaville*
 - [Starmer will only reveal his true face in power](d9f4bc54-059f-41b9-ab18-eea6fd2c4dc2.md) · *ft*
 - [Hedge fund Rokos makes $1bn from bet on US interest rates](1e698306-35ac-4d1e-8662-788157497636.md) · *markets*
+- [Keir Starmer by Tom Baldwin — Labour’s not so accidental leader](2bb7e832-7508-4e66-b4fc-defca90bf767.md) · *ft*
 - [House of Commons descends into chaos over Gaza vote](d14c71f8-a70f-48b1-a601-81fb47d7b3f2.md) · *ft*
 - [UK’s scramble for sheds could be the start of a deals boom](67eccb57-93b2-40f4-8447-ba2517248ceb.md) · *lex*
 - [Navalny’s courageous example will damage Putin’s home front](b8404189-e761-48c2-a63a-5bc74cdf31e0.md) · *ft*
@@ -58,7 +66,9 @@
 - [Neave Trio: A Room of Her Own album review — piano trio works brought vividly to life](2dc57349-de77-4220-ba91-53bd4f1b67c3.md) · *ft*
 - [Erika de Casier: Still album review — softly sung R&B that holds centre stage](d4dc056a-40f1-4eb6-87cd-a6035a88056e.md) · *ft*
 - [Looting all but halts Gaza aid deliveries as law and order nears collapse](9c7253aa-d201-487a-bf5c-901b142eb7e4.md) · *ft*
+- [UK fraud agency opens investigation into alleged £140mn property scam](8aa0979e-097f-4263-b4f6-83b1c85b83ff.md) · *ft*
 - [White House moves to defend US ports from Chinese cyber threat](a430819f-7a8e-4d5d-b21d-bd32bf1f5fba.md) · *technology*
+- [Denmark and Sweden press Brussels to act against UK in fishing dispute](458d810c-a9d4-41ef-9ff2-4032571ea0fa.md) · *ft*
 - [South Africa to tap $8bn from foreign currency account to pay down debts](e1df3bc2-f6ef-4169-a396-5ad926fdf3b5.md) · *ft*
 - [Defence spending in the crosshairs](07c30726-bbfa-4444-aa3d-2964b5963027.md) · *ft*
 - [Ratcliffe wants Man Utd to vie for Premier League title in three years](61c481a1-cfab-43c1-a462-afb28cf18c59.md) · *ft*
@@ -93,6 +103,7 @@
 - [News updates from February 22: Global stock markets hit record highs, Nvidia smashes record for one-day valuation increase](8497a6fd-da82-4530-bbe2-1df0aab169f6.md) · *ft*
 - [News updates from February 22: Global stock markets hit record highs, Nvidia smashes record for one-day valuation increase](8ad8b2e5-bce5-4e4e-b43c-dab3c94a33fb.md) · *ft*
 - [News updates from February 22: Global stock markets hit record highs, Nvidia smashes record for one-day valuation increase](9043f788-e66e-4803-bb89-4ad8b1d66652.md) · *ft*
+- [News updates from February 22: Global stock markets hit record highs, Nvidia smashes record for one-day valuation increase](9811790a-de50-4784-a46a-73a86d2c9651.md) · *ft*
 - [News updates from February 22: Global stock markets hit record highs, Nvidia smashes record for one-day valuation increase](ab7996f0-67d1-473d-9e67-f1d9477fb919.md) · *ft*
 - [News updates from February 22: Global stock markets hit record highs, Nvidia smashes record for one-day valuation increase](b0de5b06-dfcf-4009-8edd-bf03dde8a5a4.md) · *ft*
 - [News updates from February 22: Global stock markets hit record highs, Nvidia smashes record for one-day valuation increase](b1fe7a7e-7cdc-4978-b5c8-36587feba82b.md) · *ft*
@@ -101,6 +112,7 @@
 - [News updates from February 22: Global stock markets hit record highs, Nvidia smashes record for one-day valuation increase](c291d741-dadd-47bd-885a-295aeae98592.md) · *ft*
 - [News updates from February 22: Global stock markets hit record highs, Nvidia smashes record for one-day valuation increase](c6a192e0-d5be-477c-bb44-865f7dad231c.md) · *ft*
 - [News updates from February 22: Global stock markets hit record highs, Nvidia smashes record for one-day valuation increase](d0b1065e-c17a-4cd4-834c-7bbf240217e0.md) · *ft*
+- [News updates from February 22: Global stock markets hit record highs, Nvidia smashes record for one-day valuation increase](d15b8df8-fcb2-45a1-bd3f-098bc489a6c4.md) · *ft*
 - [News updates from February 22: Global stock markets hit record highs, Nvidia smashes record for one-day valuation increase](e80a58fa-03d1-4b86-afce-4dbd4cb159d9.md) · *ft*
 - [News updates from February 22: Global stock markets hit record highs, Nvidia smashes record for one-day valuation increase](ec2a7399-4d45-43d7-bb06-2d690d00708c.md) · *ft*
 - [News updates from February 22: Global stock markets hit record highs, Nvidia smashes record for one-day valuation increase](f53a7d4b-0007-4f26-9061-9393b0e1bfdf.md) · *ft*

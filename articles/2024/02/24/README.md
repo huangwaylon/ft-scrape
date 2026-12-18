@@ -1,6 +1,6 @@
 # 2024-02-24
 
-41 articles · [February 2024](../README.md)
+42 articles · [February 2024](../README.md)
 
 - [FT Crossword: Polymath number 1,271](3aaff436-e95a-4071-8c87-ab63680cd7d6.md) · *ft*
 - [FT Crossword: Number 17,664](aa916811-1cbe-4a09-b767-60ff0c105e1f.md) · *ft*
@@ -34,6 +34,7 @@
 - [‘Macho’ all-male Rochdale by-election fuels political divisions over Gaza](fc541a7f-4af2-4532-8915-e5d8262f3550.md) · *ft*
 - [How Klarna’s boardroom spat exposed a schism at Sequoia Capital](a7e3a6ae-3861-48eb-93a8-6169b6d074a9.md) · *technology*
 - [Donald Trump scores big win in South Carolina Republican primary](8dd21100-fc6e-4e80-b00f-7475f159814d.md) · *ft*
+- [Rolls-Royce chief amasses £22mn paper profit as shares jump](fa6493a6-7246-4adc-bfcb-4e198fa92724.md) · *ft*
 - [Investors pile in to European junk bonds as inflation cools](740e9010-0db5-43f7-8064-3826d7098996.md) · *markets*
 - [Farmers storm Paris agriculture fair as Macron promises more help](80849a30-aff5-4a3f-a8dc-ef3275fcc945.md) · *ft*
 - [How much more cash does Nikki Haley have for her primary run?](73234782-720e-4134-bb87-915607675fe7.md) · *ft*

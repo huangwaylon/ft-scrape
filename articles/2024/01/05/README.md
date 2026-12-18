@@ -1,15 +1,17 @@
 # 2024-01-05
 
-162 articles · [January 2024](../README.md)
+175 articles · [January 2024](../README.md)
 
 - [Letter: HK stock exchange boss exit is a cautionary tale](f0dc7030-be98-4177-ba4e-d233b7dafce0.md) · *ft*
 - [Letter: Time to take next step and confiscate Russia’s billions](678759c8-2c0e-4a94-8775-6d1d209cd6d4.md) · *ft*
 - [Letter: How effective altruism puts cart before the horse](cc85be50-1b9c-4a3f-9bd3-f00f08a61dd3.md) · *ft*
 - [Letter: More to Austen than bonnet-laden romance](76c9599f-c951-48dc-8310-361982e4a9de.md) · *ft*
 - [Letter: Scottish and N Irish courts face risk of Slapp tourists](7b434785-93e1-481c-a6cc-18e807915adf.md) · *ft*
+- [Letter: Whatever next? Levelling the Alps?](b5975eb3-56a5-422e-8cfc-5a7c8a0565db.md) · *ft*
 - [Letter: Seizing Moscow’s reserves could be a Pyrrhic victory](aedc1190-3a3d-471d-bf66-401609e7897b.md) · *ft*
 - [FT Crossword: Number 17,621](2695dde5-373a-46c7-bfdb-91e2f65fe7a4.md) · *ft*
 - [UK household incomes temporarily boosted by higher interest rates, research finds](e7f044eb-87d0-419a-9371-596cfd16045c.md) · *ft*
+- [Electric cars’ share of UK market stalled for first time in 2023](9dcea609-b71a-4116-ae4b-f0bfe59b74d1.md) · *ft*
 - [Letter: Perhaps economists could hum that Belafonte song](2a494fe2-eeb2-4985-8d53-3dc458932107.md) · *ft*
 - [Letter: No leasing company can abandon its biggest market](66d91cc0-ae6c-4cc2-b12f-016b49c03c61.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](01bdf93b-52ea-4127-9e80-3176166b11a9.md) · *ft*
@@ -34,7 +36,9 @@
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](6d25fe04-7bcd-4751-a400-1137c7bcc2d0.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](7143f458-6423-4bc2-99cf-bfd90449e24e.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](7203ec97-b735-4667-a91b-e84b474157ba.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](790b6642-05d8-4140-9d28-48264d10b4a8.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](86d57e1f-ca75-4af5-a44e-e084305bfff5.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](8fd2eb2e-add7-4d14-b979-4c154087cfa5.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](933b2d2a-9683-4ab8-9739-af879502cb11.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](974ae11f-1145-43e2-8c93-77c487386500.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](9cb305f3-7f90-45a3-b027-ea08d39690d2.md) · *ft*
@@ -42,6 +46,7 @@
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](a216314e-6eed-4c07-9892-33b04c48eb8c.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](b0c91c15-f4d6-46c6-ad29-30df35f02634.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](b17e267a-7c9a-4737-8c4a-f1fe4c663635.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](c28402ac-7204-4d82-92f3-65281289b204.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](c4f7bb40-799e-4b68-a658-7ae40f14c3a1.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](e6f0112f-1641-4b7c-b21a-6d8ac82cd9f1.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](e8592d3f-d654-4425-befd-7e508696d594.md) · *ft*
@@ -72,9 +77,12 @@
 - [Hizbollah leader Hassan Nasrallah weighs cost of escalating conflict with Israel](78064f39-5884-4165-84dd-1bc18665d21f.md) · *ft*
 - [Maria Sharapova’s guide to Santa Barbara](89ad4125-c952-43cd-9114-a4f07d933287.md) · *ft*
 - [Rishi Sunak seeks to harvest political advantage with autumn poll strategy](3063e648-fae9-4fd3-b9a9-05f0a713324d.md) · *ft*
+- [Shipping blues get a hand from Red Sea disruption](72b944b3-8ea8-4ca6-a591-4ef4382b3584.md) · *ft*
 - [Is the west talking itself into decline?](e577411e-3bf2-4fb4-872a-8b7d5e9139d3.md) · *ft*
 - [Need to Know: Navigating changes to UK tax in 2024](e28a4220-e2a4-4c94-8459-8587c34dd332.md) · *ft*
 - [Becoming Taiwan: in China’s shadow, an island asserts its identity](6e9a0243-87f2-445e-b563-e8f67082b3da.md) · *ft*
+- [US venture capital fundraising hits a 6-year low](cfb186c8-22f4-4a82-b262-f4380a5d82b8.md) · *markets* (technology)
+- [What can investors expect from 2024?](de72b573-d735-47fa-bb42-30a39c863089.md) · *markets* (equities, martin-wolf, technology)
 - [The Russian bakery making killer drones to support Putin’s war](426a82ec-9344-4700-9b22-181caeed8c3a.md) · *technology*
 - [For new year’s resolutions, is it better to add or subtract?](eb616ad3-e680-4161-9e20-53c4607cb609.md) · *ft*
 - [FTAV’s further reading](e1aaf97f-8641-431e-abb5-6380f6a1b688.md) · *alphaville*
@@ -115,7 +123,9 @@
 - [Why the nation became obsessed with Luke Littler](a30c15e1-a54c-4c86-82f5-a29934cc4ae9.md) · *ft*
 - [Here’s your chance to own Rene Benko’s bog brush](bdc7c8bc-9ff0-4c98-bc38-ee78b9ec5608.md) · *alphaville*
 - [Maersk reroutes Red Sea ships ‘for foreseeable future’ as container rates shoot higher](418aae65-9dd6-4812-a83d-3ef9a76564af.md) · *ft*
+- [Chris Hohn’s hedge fund TCI beats markets with 33% gain](c179e490-37ba-4e35-ba95-6942358ee935.md) · *markets* (equities)
 - [Benjamin Netanyahu’s allies turn on IDF over its October 7 inquiry plans](2dc0aa94-bc8e-4a48-90e3-d4fae91a0e52.md) · *ft*
+- [Ambulance arrivals soar as strikes stoke tensions in England’s NHS](e10a8f83-e026-4e8f-8e6e-907f28d9c70d.md) · *ft*
 - [Ice cover in North America’s Great Lakes hits lowest level for 50 years](408d30f6-f8fd-48bf-9007-a303e8d569de.md) · *ft*
 - [Diabetes drug shortages to last until end of 2024, warns UK](30d5baa5-2bee-4a0c-85d5-7ff4016aae04.md) · *ft*
 - [Boss of North Sea oil and gas producer Ithaca quits](da1c8a3d-ec64-48bc-8cf4-d085486af15c.md) · *markets*
@@ -130,6 +140,7 @@
 - [A crocosmia coup and other mysteries of the gardening cosmos](13284cb2-9427-4833-bd7e-05bb5c4a7810.md) · *ft*
 - [House museums #49: Monticello](aec42515-9df3-4f44-b68a-49c3970f6c7b.md) · *ft*
 - [Mortgage rate cuts need not squeeze bank profit margins](4c0594a6-967a-4ccc-9080-ce65f6131d29.md) · *lex*
+- [Bernard Arnault’s son Frédéric to head LVMH’s watches unit](6c4a17c4-91e9-438e-9a4c-f582827b2bd3.md) · *ft*
 - [Great reversals in markets are now under way](2612e7c5-7651-4870-9a59-b9bbec4d162f.md) · *markets*
 - [Surviving UK department stores seek to avoid fate of fallen rivals](67570b3c-82d0-4ba7-9428-7d4c8e7c368f.md) · *ft*
 - [Directors’ Deals: Rio Tinto insiders cash in](47235f90-8159-425e-b67d-4423fa9a6902.md) · *ft*
@@ -139,6 +150,8 @@
 - [Manchester City faces legal action from Superdry over training kit deal](f9bc5db9-a2c2-48a5-9fa3-b01a5c8e9bab.md) · *ft*
 - [Strong US jobs market undermines case for rate cuts](7b623b9b-9179-40ab-8764-5f7561e9c1bc.md) · *ft*
 - [Forensic accountants unable to identify bank account owner in Endeavour sacked CEO case](188b0127-7293-4c57-a3f5-3c5875591119.md) · *markets*
+- [Tax experts try to reassure over new HMRC reporting rules for online deals](d1219206-106c-413f-86bc-cbde1c35b771.md) · *technology*
+- [Just how strong was Friday’s jobs report?](d614eb13-102f-45da-85ed-ec6fbee8428f.md) · *alphaville*
 - [Tory MP Chris Skidmore quits with attack on UK climate policy](cbb95208-6820-4bd4-8781-594f1d747bed.md) · *ft*
 - [China’s electric vehicle dominance presents a challenge to the west](de696ddb-2201-4830-848b-6301b64ad0e5.md) · *ft*
 - [Transcript: 2024 — a testing year for democracy](7cb252f1-d44c-4265-8c90-dafc291b4e9a.md) · *ft*

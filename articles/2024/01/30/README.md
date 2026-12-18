@@ -1,6 +1,6 @@
 # 2024-01-30
 
-115 articles · [January 2024](../README.md)
+116 articles · [January 2024](../README.md)
 
 - [Letter: Brit­ish nuc­lear timeline — world leader to also-ran](7ae89068-e005-4f05-99b8-62c331106028.md) · *ft*
 - [Letter: How fin­an­cial ser­vices can stop deep­fake fraud scams](847456db-3040-470f-a02f-e95d4eadc499.md) · *ft*
@@ -62,6 +62,7 @@
 - [Is your mutual fund looking limp? Blame the Mag7](90ca3df1-c5de-4262-8288-2b12e9363111.md) · *alphaville* (markets, equities)
 - [From strip club to luxury towers: the property developer looking to transform Miami](a2315775-fead-4fd7-bb0a-5e3c97cb74af.md) · *ft*
 - [Can Israel achieve its war goals in Gaza?](282ffdcd-70c0-4da5-9a7e-5a31d7677fe5.md) · *ft*
+- [Freshfields’ former tax partner sentenced to 3½ years in jail](b395116d-22c8-4cf8-b80e-12abf9a3d6df.md) · *ft*
 - [Zurich’s sale of $20bn life insurance book to PE-backed group collapses](8593fb2a-50a8-444e-8929-617d60e44259.md) · *markets*
 - [Transcript: Investment Masterclass — An insider’s view of the City of London](1e58c93b-d538-4c8b-89c8-36143fc10f46.md) · *ft*
 - [Mexico’s US natural gas dependency tested in election year](37d2f10f-8479-43d9-b862-7f11f5b0565c.md) · *markets*

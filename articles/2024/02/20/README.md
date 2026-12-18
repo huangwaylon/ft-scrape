@@ -1,13 +1,16 @@
 # 2024-02-20
 
-105 articles · [February 2024](../README.md)
+126 articles · [February 2024](../README.md)
 
 - [Capital gains tax paid by small share of UK population, research shows](4e0918c0-979f-446b-be06-7770249d3740.md) · *ft*
 - [TUC urges UK business to ‘get on board’ with Labour’s worker rights plans](7fa2949f-5930-4268-8d87-ef97f004f5a2.md) · *ft*
 - [FT Crossword: Number 17,660](7a67333f-6cf7-4bef-9cd8-57df2ae24410.md) · *ft*
+- [Letter: Paradox of regulation and nuclear industry accidents](e76cd8f6-f4bb-498f-bb22-8e692d1a6133.md) · *ft*
+- [Letter: Fairy tale fiscal policy to tax land, cars and drink](ec7108bd-08b5-4004-9ecc-650c0d8c189c.md) · *ft*
 - [Letter: Homegrown accountability can forestall future debt troubles](6c711de9-685f-4e35-b70a-feba288052be.md) · *ft*
 - [Oppenheimer wins seven awards at Baftas](a1202134-24e5-4eda-aadd-1a7c33f12672.md) · *ft*
 - [BHP says Australian support for nickel miners ‘may not be enough’ to save industry](4973a326-e0fe-407a-8506-e887eec27ef1.md) · *markets*
+- [Singapore, Hong Kong Spac failures highlight thwarted ambitions](e5f03221-4d8f-4cc7-b36a-c3dacfe5949d.md) · *markets*
 - [US warns Israel against ground offensive into Rafah in draft UN resolution](19c20550-adb1-4f23-8bc1-bfd97b56e439.md) · *ft*
 - [Investors eye opportunities in Labour pledge to boost private health sector](80056593-1949-4732-828a-9e68835bf69a.md) · *ft*
 - [Chinese companies revive Mao Zedong-era militias](d6b2e4d6-2f84-4ef9-bf99-10d76d92d045.md) · *ft*
@@ -21,8 +24,10 @@
 - [Bad property debt exceeds reserves at largest US banks](4114454c-a924-4929-85f4-5360b2b871c6.md) · *ft*
 - [Crypto hedge fund accused of ‘criminal’ mismanagement in dispute over FTX](2bfc1f50-3b5e-4bd1-99be-8a111e4b8dc4.md) · *markets*
 - [A tour of Madrid’s artiest districts with ARCOmadrid director Maribel López](8a84905f-826e-4fc3-af92-8f7683a20230.md) · *ft*
+- [Norsk Hydro warns of construction demand slump similar to pandemic](a98a3e3b-8f13-4410-b8eb-45199885f219.md) · *markets*
 - [Lavish Miami ETF party highlights how far industry has come](b21cba9b-dd51-449a-bfe8-d508d38088bb.md) · *markets*
 - [How to fix the international student debacle](c2e67ce8-371a-4e4d-9841-615062c0267a.md) · *ft*
+- [Scale of crisis created by Sudan’s ‘hidden’ war alarms refugee chief](d06c3638-c1d9-45e2-8661-16f0e4100ef0.md) · *ft*
 - [How I Won a Nobel Prize — cancel culture in the crosshairs](9a0f646e-ff20-43a4-a535-b6ec0195bbba.md) · *ft*
 - [Is the EU’s Covid recovery fund failing?](d4fb8828-87e9-4509-b2a4-852728f39064.md) · *ft*
 - [Friends now, foes later: Sequoia’s drama at Klarna](bbfa1f39-ae97-4a49-9660-c24f99bbeee7.md) · *ft*
@@ -44,6 +49,7 @@
 - [BBC’s app can tell us the political weather](5e9c6d80-28e7-459e-8b5f-6aa4f4ded29c.md) · *ft*
 - [Joe Biden unveils record $130mn campaign war chest after January haul](7340c372-2015-4855-aea2-c1d3aa4ac229.md) · *ft*
 - [Boeing’s crisis may open gap for Chinese jets to fly through](d6de4dde-ec24-4693-a8a0-0e623d19233a.md) · *lex*
+- [Basquiat in LA](9fe23103-cba9-422b-bd27-a4f600d30d79.md) · *ft*
 - [Carlsen wins at Freestyle Chess amid ambitious plans](21677819-4742-4f65-ad6a-9bfb7bc8be50.md) · *ft*
 - [Bank of England may begin cutting rates before hitting 2% inflation target](96fd7e8c-1940-4d41-94b8-d557efa5ea51.md) · *ft*
 - [Royal Mail hackers LockBit hobbled by global law enforcement](1e9864ee-e041-4b21-984b-2fd4e1008cd9.md) · *technology*
@@ -52,11 +58,20 @@
 - [How Europe should negotiate with Donald Trump](191ad713-f4b2-459f-8c4c-d12e1d678232.md) · *ft*
 - [Writer Ludmila Ulitskaya: ‘In 50 years, every town in Russia will have a Navalny Square’](7ee681ec-8ecd-4bd9-8bd7-1a25009d7feb.md) · *ft*
 - [Santos pipeline faces uphill battle despite legal victory](3b161039-20a5-4b89-925c-ff1eb0119bd6.md) · *markets*
+- [Breathtaking review — ITV Covid drama takes us to the front lines of the pandemic](c74f10dc-e8b5-4a5b-81dd-54aa0f67f772.md) · *ft*
 - [Mobico shares sink on results delay](f2730420-fbda-499c-ab4c-a64a36893f3a.md) · *ft*
+- [London Fashion Week: a generation shaped by austerity soldiers on](76b744b4-dff0-43cd-adbe-146c5ebce5e1.md) · *ft*
+- [What caused the great inflation?](a27f6469-e97c-4629-84fe-15b78e890e20.md) · *ft*
 - [Barclays cuts bonus pool after tough year for investment bank](f44b37b6-eeb3-4a92-975a-0611756294d2.md) · *ft*
+- [Glencore-backed nickel miner Horizonte issues finance warning](7e790bd0-4ef8-4486-bfdd-aa03e89a6c90.md) · *markets*
 - [Barclays chief’s UK pivot only raises more questions](a72e6801-77d6-4e2d-a62b-101d1bfbd651.md) · *lex*
+- [Eurozone collective wage growth slows for first time since 2022](a77f1544-6908-4405-81c7-19cd1a4de720.md) · *ft*
 - [A teardown of Barclays’ 2026 growth ambitions](7d2e3c82-282b-4c08-938d-03a7378efea8.md) · *alphaville*
+- [Pulitzer-winning composer Raven Chacon on ‘noise’ music and Indigenous histories](fed35402-5e7c-4c7c-a2a1-b700d5597108.md) · *ft*
+- [Trump rallies for donations as Biden’s campaign racks up record cash pile](f8b890b3-b598-4918-a609-3133e25baead.md) · *ft*
+- [Why Australia may be the canary in the coal mine on interest rates](bdc38450-ad04-45df-8896-cb60267e7d9f.md) · *ft*
 - [Walmart says inflation was stickier than expected in latest quarter](1f17df75-4b4b-47da-a3db-940bcedbd09a.md) · *ft*
+- [About half of The Body Shop’s 198 stores expected to close](a54e6ad1-4592-4387-a462-2ccdbd0512c8.md) · *ft*
 - [Alexei Navalny’s mother appeals to Putin for release of her son’s body](4b5fdb56-da74-4299-8923-f01e5dbe5446.md) · *ft*
 - [How to start fixing Europe’s economy](b5fea80a-ca6e-4e07-a64b-d72f9989ad67.md) · *ft*
 - [Russia revamps GRU spy network to ‘disrupt adversaries’](5b1b88d3-de43-4a5e-8446-e4339848b156.md) · *ft*
@@ -64,11 +79,13 @@
 - [German lawmakers twist Scholz’s arm on long-range missiles for Kyiv](b43d62f0-5d19-4b95-8c03-b285d809cf6b.md) · *ft*
 - [Julian Assange launches final appeal against US extradition](3a5ec92f-248e-4683-9485-09e4a86a18ef.md) · *ft*
 - [Brussels signals potential end to rule of law dispute with Poland](9c5c46c2-2326-4ab1-91f7-71ffa2c8c108.md) · *ft*
+- [Why customers come last in bad-service Britain](8542e910-0026-407f-a835-65c884c5d016.md) · *ft*
 - [Rishi Sunak should resist a swerve to the right](cae5c81e-e2d0-481b-9b5e-bbb4dec6a040.md) · *ft-view*
 - [Nikki Haley fights on as polls point to big Donald Trump win in South Carolina](f521b14e-e668-4bf4-b2ef-871ca0d1a4ae.md) · *ft*
 - [Barclay family pledges UK businesses for Abu Dhabi loans in Telegraph bid](d59cb0ea-ff08-47cb-b1fc-cf46dd36741c.md) · *ft*
 - [Home secretary sacks UK’s chief inspector of borders](a29d43ac-8476-47a2-8347-312ade9e1707.md) · *ft*
 - [South Africa sets May 29 for pivotal general election](28c85e37-1ac2-46bb-8091-82cdd16609a5.md) · *ft*
+- [Active investors! Assemble](710f25f3-e697-428c-9277-690c28ec3e24.md) · *markets*
 - [Donald Trump’s donor numbers fall by 200,000 compared with 2019](9fd06baa-f447-4518-8d10-be4e92a836c3.md) · *ft*
 - [Goldman veteran to run Global X after turnover at ETF manager](a91f783b-e997-4a31-bac3-d5b676ddc6c8.md) · *markets*
 - [FirstFT: Donald Trump’s donor numbers drop by 200,000](0f210072-4b36-43ea-a3b5-33b78a27bc05.md) · *ft*
@@ -77,12 +94,14 @@
 - [Citi raises CEO Jane Fraser’s pay to $26mn citing streamlining of strategy](d75e8bb4-d1d1-42f8-825c-102e9cff862c.md) · *ft*
 - [Why people-pleasers fail](b0778c7c-73f2-48a5-b849-501970755072.md) · *ft*
 - [Transcript: Why people-pleasers fail](ba385272-5b0f-4b26-a55e-3f2d800ac8fe.md) · *ft*
+- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](052ad4ea-97ad-45d3-9997-ba353d8609e0.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](08690151-341e-484a-a32a-fa483d3e9ace.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](0b2f372d-3053-42a8-9fe9-9800b5122bf6.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](1d38e8a1-7fc3-4851-8830-b12f037b8937.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](1f9bd149-3848-4f16-96ae-dc78d9214951.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](33a0017d-5f1a-43ed-b698-11fe53493774.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](34a06b2d-2324-4e94-8997-595edde025d4.md) · *ft*
+- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](419fc385-e9fa-4a5d-b9c7-aa4ab282002a.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](426bff02-0288-4293-85c8-71375b88cc2e.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](46a54e6b-711c-4df8-a9ec-a5caa853c27d.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](51e979bf-925b-42ea-82f5-434e29b4db8d.md) · *ft*
@@ -93,6 +112,8 @@
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](8b74272d-ec78-4c88-958f-b462b2e884d0.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](8c50d3e2-dc0a-4b96-9798-f98457fc14fd.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](90630d08-7983-41ae-8c5b-94a48c429383.md) · *ft*
+- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](90e0bfc8-f325-468b-9bc4-0a5399bdcb30.md) · *ft*
+- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](9ab68297-9b34-4b8d-807d-520312634f3c.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](9af3691f-bea8-49f5-87ff-f5c5f9097296.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](a0c1203b-c5cd-444e-b861-f90a75899b32.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](a79fbfc3-da90-4f24-92a1-76f3493dad7b.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-01-16
 
-162 articles · [January 2024](../README.md)
+166 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,630](61fb4808-bfd2-4feb-a673-9caa273816bf.md) · *ft*
 - [Letter: Let’s revamp economic policy across Whitehall](138ef942-b199-47a6-8585-037da96777cc.md) · *ft*
@@ -51,6 +51,7 @@
 - [America the possibly beautiful](251cedd1-3887-43b8-9cdc-8a95cefe0fda.md) · *unhedged* (markets, equities)
 - [A deep dive into the Government’s £3.7mn wine cellar](6b8462a4-b7b9-4bc9-af60-4c24e4491791.md) · *alphaville*
 - [UK annual wage growth slows to 6.5%](26ec00a1-9cd9-47d0-bfd9-bff68914abb7.md) · *ft*
+- [Nikki Haley and Ron DeSantis running out of time to stop Donald Trump](c82d551f-b5fa-44d3-9e9b-d148bc8ad0f6.md) · *ft*
 - [City brokers Panmure Gordon and Liberum to merge](b376e617-27e1-43e8-880f-f4d1ef44e0f5.md) · *ft*
 - [Tory party faith in ‘narrow path’ to victory dwindles](3807a6a4-796c-46a9-9f5b-0037f2dfe476.md) · *martin-wolf*
 - [Tory deputy chairs quit over Rwanda bill as Sunak suffers big rebellion](32d53542-2e83-40ab-bac1-15609f52196b.md) · *ft*
@@ -74,6 +75,8 @@
 - [CMA CGM and Air France-KLM abandon air cargo alliance](967f2132-7991-47dc-bbf0-5cd58c389e09.md) · *ft*
 - [Say hello to Liberumanure, the City’s biggest new subscale stockbroker](d5d13133-a164-41cb-8f79-393f5e4fcd6f.md) · *alphaville*
 - [Conductor Elim Chan: ‘Hong Kong is special. It’s like the hardware is Chinese, but the software is British’](74d7e110-0126-4a52-afd9-09c2b0cbbd13.md) · *ft*
+- [Morgan Stanley quarterly profits slide as investment banking income sinks](c4f4980d-1c99-4704-bb1b-667c1ceac0c5.md) · *ft*
+- [Polish truckers to lift border blockade with Ukraine](9e9bbb33-a383-481b-a4e4-3d1842ffde1d.md) · *ft*
 - [Investors chase the grail of unravelling AI’s mysteries](a03e0dc4-87ea-48c5-83ec-3ca0b1b1b7b9.md) · *technology*
 - [Gillian Tett: Look back to judge chances of a global future](4f397d45-3ca6-44fe-9c12-153f64d4e3dd.md) · *gillian-tett*
 - [Will slowing UK wage growth lead to early rate cuts?](f8af27d4-120d-4bd6-9e12-478b72fb8ffa.md) · *ft*
@@ -104,6 +107,7 @@
 - [Diddy and Diageo settle tequila dispute](ecebfe43-a8c7-4886-98b2-4f3059ae2230.md) · *ft*
 - [JetBlue’s $3.8bn bid for rival airline Spirit blocked by US judge](4b80a36f-61a7-4166-9d2c-99f2ce74602b.md) · *ft*
 - [Donald Trump’s win in Iowa shows his appeal is expanding beyond his base](7c0a19fd-674b-4010-9e16-35d5bf0d12ea.md) · *ft*
+- [Cash rethink energises asset markets](e1ec3922-e7d8-40b3-85dc-25e417ff1d85.md) · *ft*
 - [Eli Lilly’s heavyweight status looks set to last](31da5820-083e-4a73-969b-df593bccdaaf.md) · *lex*
 - [Transcript: Cash rethink energises asset markets](e075310f-f870-4523-82d9-17584b8b9319.md) · *ft*
 - [Qatar mediates humanitarian aid deal between Israel and Hamas](00d6afb2-e6e2-4e13-9b9e-63dfa064b15e.md) · *ft*

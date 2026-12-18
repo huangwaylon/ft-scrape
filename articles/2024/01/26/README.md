@@ -1,6 +1,6 @@
 # 2024-01-26
 
-146 articles · [January 2024](../README.md)
+148 articles · [January 2024](../README.md)
 
 - [Letter: Stor­ing car­bon in soil is not a cli­mate pan­acea](88db37f1-6e15-4852-8c49-dc494692b3d1.md) · *ft*
 - [Letter: Threat of confiscation will smoke out bellicose states](c48a4df4-98a9-4b85-97d1-a97dea55b7b6.md) · *ft*
@@ -25,6 +25,7 @@
 - [Historic watchmakers return for LVMH fair](6334bf7f-d7d3-4e33-be36-da3549409a12.md) · *ft*
 - [Jewellers tackle public misconceptions about sources of coral](7c7c1f8a-c80f-430d-8657-2f1acdf8c837.md) · *ft*
 - [Jewellers boosted by roles providing props for TV and cinema](0afb3522-b1c4-487f-b3fd-92940324ce55.md) · *ft*
+- [The Maison Alcée high-end clock kit teaching the art of horology at home](00c258db-104b-4969-96b4-ab18b57cbcdc.md) · *ft*
 - [UK migration reforms will not end lower pay for foreign workers, says top policy adviser](5901e38c-202b-4691-b86e-4d9267148afb.md) · *ft*
 - [British watchmakers stage London fair aimed at collectors](8474aa59-7328-448c-9e07-ed52c3b71704.md) · *ft*
 - [Labour faces doubts over 2030 ‘clean energy’ target after delay to UK nuclear plant](c31b4b33-69f3-4f41-b4e4-328cd96630ea.md) · *ft*
@@ -88,6 +89,7 @@
 - [Sustainable investors confront political uncertainty](a81384b0-9d59-4d5d-97ea-dfe3abe4ff6d.md) · *markets*
 - [FT Weekend Quiz: the most populous British Overseas Territory, Shredder and ‘Spamalot’](af53b7fd-8d5a-493d-8104-fcb5f755fdb6.md) · *ft*
 - [FT Weekend Magazine Crossword Number 675](008cce3b-3b3a-4911-93e1-89c4241142aa.md) · *ft*
+- [The global business elite is infatuated with Javier Milei](f8cf9290-d5a0-46e0-8263-99ed7c423adc.md) · *ft*
 - [Spent Light — a genre-defying exploration of war and human cruelty](12fb2108-0d82-4837-91ab-fc17aa774f05.md) · *ft*
 - [CMA probes Vodafone and Three UK’s planned merger](c8d5ade1-8e09-447e-b8f7-192813b6eeca.md) · *ft*
 - [Italy’s central bank boss warns EU against ‘weaponising’ euro](df4ac551-2668-410e-b8b5-7fda605602f4.md) · *markets*

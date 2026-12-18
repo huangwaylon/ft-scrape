@@ -1,33 +1,54 @@
 # 2024-03-28
 
-29 articles · [March 2024](../README.md)
+50 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,692](a8a057be-1751-4bcc-a562-5bccfa3a26b8.md) · *ft*
+- [Letter: It can be a lucrative mug’s game to predict the future](a5fc0423-cb8f-49ac-ac0a-304ee5fa712f.md) · *ft*
 - [Letter: A mischievous letter from a respected diplomat](1cdf08b8-842c-42b0-ac57-ec9d0ae65dea.md) · *ft*
 - [Letter: Insurers and banks don’t fail due to lack of capital](971040ce-6f64-48f2-8d46-14453ba13084.md) · *ft*
 - [Why good news for Japan may be bad news for hedge funds](9422234f-a357-4486-b395-80ddc07153a2.md) · *equities*
+- [EU hits roadblocks in reaching green milestone as elections loom](b9e7e292-8ac6-45c9-8098-8318ddb83256.md) · *ft*
+- [The retro-deliciousness of the devilled egg](3fee1571-be9f-4068-8d24-8546da2128ec.md) · *ft*
 - [Traders bet US election will unsettle market calm](36335b77-6b3d-4141-82af-5c360ea79648.md) · *equities*
 - [The world’s broken market for medicines](6143300d-d11a-4b2f-898c-87c5dd0ff6ce.md) · *ft*
 - [Sir Lynton Crosby’s CT Group accused of unlawful information gathering](013f9b30-0209-4e24-989d-c17287cb01c2.md) · *ft*
 - [Severe weather is hurting homeowners — but not reinsurers](410c0cee-0b01-4a4a-95f0-00f8c8475e30.md) · *lex*
+- [Sydney’s waterfront homes ride the crest of an expensive wave](2ce194f1-cf8b-4e88-8ffc-e23a5ec5f0d3.md) · *ft*
 - [For young people, the job search has never been so miserable](4b16c325-8758-4b90-bdb5-15536b401606.md) · *technology*
+- [Haiti has good reason not to trust the international community](fe55d71b-9cdd-4bc8-9fda-65a465889254.md) · *ft*
+- [BoE rate-setter warns against rushing to cut interest rates](4c74176d-af57-4fd5-a3c5-c757b6da53cd.md) · *ft*
 - [A new day dawns for the yen](19619616-f9db-43ad-92b3-a6d7062840dc.md) · *equities*
 - [Blockbuster M&A deals more than double in first quarter](2cd43668-7d52-44a6-a8a0-58325736c727.md) · *ft*
+- [Transcript: Is Europe battle-ready?](8ceba441-fdb9-493c-ac29-38e0cfcfdf7f.md) · *ft*
 - [Is ChatGPT good at day trading? Probably not](0608b6a0-f586-430c-9e68-a177c544435a.md) · *alphaville*
 - [Valuing Reddit, take 2](9addbfc8-24cc-415a-9f90-d108b543615b.md) · *unhedged* (markets, technology)
 - [China’s telcos dial it back and south-east Asia’s green shift slows](2923bf77-725b-4947-a230-f588b8802789.md) · *technology*
+- [Xi Jinping lieutenant calls for Asia to ‘jointly’ manage its own security](98b07ca2-0b0b-4d15-8ebc-9be765e76796.md) · *ft*
+- [Bleak Tory mood enlivens talk of summer election and confidence vote](e7260114-0386-4e2a-b253-84a9ff5568ff.md) · *ft*
 - [FTAV’s Friday charts quiz (Thursday edition)](62f25760-b789-43da-b488-0835aaca56f2.md) · *alphaville*
 - [‘Buy yourself a damn diamond.’ The jewellery disruptors speak](a4a9ff76-e1b2-4d8b-abce-6d98a492c554.md) · *ft*
 - [Drift film review — a remarkable performance from Cynthia Erivo](8c10bd13-1fa4-41a6-b791-352501819b6d.md) · *ft*
 - [Caledonian Road — Andrew O’Hagan’s state-of-Britain novel](6ea0afce-f9d8-4f8a-852a-ffb1bccc7621.md) · *ft*
 - [Disco Boy film review — punchy French Foreign Legion drama from Giacomo Abbruzzese](39615d79-54d2-4b3e-90ea-ea177379fc77.md) · *ft*
 - [The Origin of Evil film review — French thriller with serpentine twists](81bffb35-8876-4494-97fe-477d0addf4fd.md) · *ft*
+- [New oil and gas projects expected to grow despite IEA warning](7b840e9e-a159-446e-872f-6d3d34127e1d.md) · *markets*
+- [Teesside body faces potential £4mn legal bill after losing access case](66e5ab3c-8a56-4822-84b8-528f7b081b44.md) · *ft*
+- [The Eastern Front by Nick Lloyd — truth bombs](8e29eba7-a91a-40a6-a5e5-47369a7c70eb.md) · *ft*
 - [Crypto group Copper launches review after ‘embarrassing’ sushi party](a2c9c0cf-ae1a-424e-ac36-1977ce2b7f25.md) · *markets*
 - [The US scourge of venue shopping](a33d49aa-de2c-46e3-aef9-8bf914c3b842.md) · *alphaville*
+- [How the US Supreme Court’s abortion pill case will affect the 2024 election](23625808-9792-4399-82c4-421859814cc3.md) · *ft*
+- [The Sisyphean struggles of Africa’s aspirant middle class](6b6cea74-523a-47b4-99e7-8564bb1b130f.md) · *ft*
 - [3 Shades of Blue — the jazz geniuses of mid-century America](2433ca57-efb1-4f81-97d1-bf30e1d517c0.md) · *ft*
 - [Thames Water enters its end game](c8e3973b-533b-46b8-869b-a79a5ded4e48.md) · *lex*
+- [Big ships, big problems](8e38759f-791c-4b27-9fc2-25ca02a8f4c7.md) · *alphaville*
 - [Seventeen killed on deadliest day of Israel-Hizbollah conflict](885fac1b-eb46-4c5c-9c82-571e238eee78.md) · *ft*
+- [FTX founder Sam Bankman-Fried sentenced to 25 years in prison for fraud](e4528411-eb3c-4fdc-8ebd-4132149b1924.md) · *markets*
 - [Crypto lobbyists are on manoeuvres — and we should be worried](63ad2147-0aa7-4e28-9cf5-6ce3ce7a2b0c.md) · *gillian-tett*
+- [The uncomfortable truth on EU trade for Labour](e7ef55db-0421-4575-8b49-2626a04e54d0.md) · *ft*
 - [UK to cut stock settlement times from 2027](10f3716b-11cc-4912-93c6-9a28ef752252.md) · *equities*
 - [Wall Street bets on Reddit](5e57722e-aa3e-4980-aadf-7e6df8cd78c9.md) · *ft*
+- [Transcript: Wall Street bets on Reddit](3127835f-743d-4721-aa45-1dde7c33aa66.md) · *ft*
 - [AI boom drives global stock markets to best first quarter in 5 years](1f471c88-d49f-4a52-8619-cc5c0c506008.md) · *equities*
+- [Conservative party donor Mohamed Mansour is awarded knighthood](41421f7b-3527-4e4f-8c3b-5755d1fb66a3.md) · *ft*
+- [Israeli court deals blow to Netanyahu in ruling on religious students](218f6f39-68e4-4473-84f1-84c1b61116ce.md) · *ft*
+- [Sam Bankman-Fried’s fate is sealed by his own words](3026157a-84e9-4325-9ab7-a551a901e09e.md) · *markets*

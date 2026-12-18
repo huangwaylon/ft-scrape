@@ -1,6 +1,6 @@
 # 2024-01-23
 
-202 articles · [January 2024](../README.md)
+206 articles · [January 2024](../README.md)
 
 - [Letter: What’s miss­ing in your dis­cus­sion on uni­versit­ies](cc601554-e1ef-4637-9671-2f225a5f7fc7.md) · *ft*
 - [FT Crossword: Number 17,636](6d6d2d49-b2a8-4008-98d3-ef7dfbfc607a.md) · *ft*
@@ -14,12 +14,14 @@
 - [The tricky timing behind Citi’s bet on China](7cd2af47-1232-4e4b-9ae4-66e03314c292.md) · *ft*
 - [Labour’s £28bn green investment plan at risk from UK Budget tax cuts](966f2050-d422-4ede-b3a4-8397195831a9.md) · *ft*
 - [Britain’s ageing railways struggle to deal with impact of climate change](81aed510-d9e5-41c3-9fbd-9223acfa0fd7.md) · *ft*
+- [Nvidia supplier to set up pilot plant in Malaysia](1f099fc1-6b87-4308-b902-1625685b79d6.md) · *technology*
 - [Transcript: Can the yield curve still predict recessions?](4a859948-2b0f-4c0f-9c7b-1ed64a9768f3.md) · *ft*
 - [Can the yield curve still predict recessions?](425b2f2a-851b-4807-ae28-9f349afa9a16.md) · *ft*
 - [Novo Nordisk and Eli Lilly set to face new challenger in weight-loss race](b2089c9d-a9cd-4d94-b5a0-a16e333b364e.md) · *ft*
 - [Donald Trump and Nikki Haley offer clashing visions of America’s place in the world](49eae944-b5ef-427a-8bf7-2a0746b3a0a8.md) · *ft*
 - [What the landmark ICJ genocide case against Israel means for the world](68074594-c625-4f7a-a1b0-6715a7cfc919.md) · *ft*
 - [The increasing complexity of modern leverage raises risks](f9c961dc-3232-4213-9278-40ff5c9e3c14.md) · *markets*
+- [Finland does not fear Russia, says presidential frontrunner](5b694a1a-ce46-41a3-8dcb-29ca32debbcd.md) · *ft*
 - [Macron pivots to right in bid to avoid his Le Pen nightmare](12dd1c0a-29fc-40a8-8e94-725a6dc2ca43.md) · *ft*
 - [UK employee health has barely improved since pandemic](64a6e627-b0bb-43e1-8159-1289eac9c228.md) · *ft*
 - [Grumblers about passive investing may have a point](3e8390f7-ede7-4dce-809e-fd78c6bfac45.md) · *equities*
@@ -91,6 +93,7 @@
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](493152f8-552d-46cb-8ed7-322867ef7f41.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](496c4b6f-3942-4d1b-956b-052ccf3a40b7.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](520d9b1c-059a-4f64-bc1d-49ce49b2454b.md) · *ft*
+- [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](57865e67-f79d-4b0f-ac93-2047bc907eb5.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](620c5358-8494-45c7-8542-1627fb4742b8.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](62754997-42af-40dc-804e-a2d5170bc860.md) · *ft*
 - [Highlights from the New Hampshire primary: Trump wins, Haley vows to press on](628a1dd2-eede-444e-a2bd-72895c46c10a.md) · *ft*
@@ -160,6 +163,7 @@
 - [P&G points to stronger consumer demand and slowing price rises](74df718c-a8a8-49ef-8358-84b0f7ffea04.md) · *ft*
 - [Probe inside crop giant ADM raises questions about nutrition bet](1629d5c4-5101-4915-95c3-5a81e3755199.md) · *markets*
 - [Should companies snoop on their remote workers?](7fd9a34c-58c6-4e69-8935-25cdf28f6f1d.md) · *ft*
+- [Myanmar military losing grip near Chinese border](4df8eebf-efce-4f65-998e-10bc6bb57286.md) · *ft*
 - [Transcript: Should companies snoop on their remote workers?](ffd23358-3250-4ba6-921f-70c0abba4b8e.md) · *ft*
 - [Pandemic resilience effort must match Covid R&D funding, says health chief](b2cc3bef-926b-44a2-b948-d7156c62e405.md) · *ft*
 - [Tories must oust Rishi Sunak to avoid ‘extinction’, says ex-minister](dea75e01-5f03-4fe0-ac84-c0195ced1c46.md) · *ft*

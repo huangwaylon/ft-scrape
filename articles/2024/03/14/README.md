@@ -1,53 +1,89 @@
 # 2024-03-14
 
-64 articles · [March 2024](../README.md)
+109 articles · [March 2024](../README.md)
 
+- [Donald Trump confirmed as Republican candidate for US elections 2024](f8fa7f32-df98-4c99-bc73-991e9a1967d3.md) · *ft*
 - [Letter: Here’s how to restore pride to UK customer service](d893eda2-4cb9-4e30-a146-f12bf63abfba.md) · *ft*
 - [FT Crossword: Number 17,680](8f7b2a71-6136-4881-95a9-5af565a73f2a.md) · *ft*
+- [Nestlé shareholders call on food giant to reduce reliance on unhealthy products](728e610b-e975-4136-bfd5-37ff906ee265.md) · *ft*
 - [Members of Debenhams pension plan to have their benefits restored](a26559b9-24e4-477a-9f4e-a2fb3a12402d.md) · *markets*
+- [UK estate agents more optimistic about house price outlook](d105f36f-0b77-4877-9173-e2ec101d8e32.md) · *ft*
 - [Letter: Europe’s tech sector craves bold leadership](4294dce2-330a-4ca8-b32b-3f13a0b2309b.md) · *ft*
 - [Letter: ECB recruits and why they need reprogramming](959ac7cf-7ba0-46f6-8da7-f9f176d65b67.md) · *ft*
+- [Letter: IMF can help fix the system of sovereign debt restructuring](a2924988-051c-4f14-bf1a-154d3aff278f.md) · *gillian-tett*
+- [Michael Gove releases new definition of ‘extremism’ to combat far-right and Islamist threat](6d4fd850-2769-415c-8390-719baa118f9f.md) · *ft*
 - [The British Isa is a welcome step back to the future](b1875b31-3085-40b5-a0f7-b9c85cd06ea5.md) · *equities*
 - [Reliance buys out Paramount’s stake in Indian TV business for $500mn](a98e1f59-3a0a-45d3-b0f6-1a6da63f67da.md) · *ft*
 - [How To Give It this spring – a supper club for Palestine and other initiatives](0defebc9-32e3-446d-842d-b56996d71f22.md) · *ft*
 - [Ukraine strikes targets deep in Russia](eceaa740-b4da-4fa6-8110-73667610c1ee.md) · *ft*
+- [Sport and the city: Vancouver’s outdoors and more](2f9e16e9-7501-425f-a815-1e676e063524.md) · *ft*
 - [Liontrust’s deals won’t beat squeeze on City’s active managers](0d7ebeaf-dff3-490e-92db-10dd551cfb9a.md) · *lex*
 - [Entain examines possible sale of overseas gambling brands](a7bafc2f-3e95-4e4c-bbf6-684139e921da.md) · *ft*
+- [Searching in vain for the Laffer curve boost](7c023708-76ad-4f8e-b8b1-e4f426f0483d.md) · *ft*
+- [The enduring mystery of how humans learned to speak](7581d315-b216-467c-bcd3-d599bd563b8d.md) · *ft*
+- [European corporate credit spreads hit two-year low as rate cut hopes shift](6d450ae0-0727-4ae8-a3f9-db9a63371fdd.md) · *markets*
 - [US labour watchdog attracts enemies from Amazon to SpaceX](3c159058-54f8-4781-99b7-7864246db1ef.md) · *ft*
 - [Bruegel to Rubens, Oxford — intimate and spontaneous insights into Flemish masters’ minds](0e69fbed-39c0-4f31-91ee-63fbe4776af3.md) · *ft*
 - [Notting Hill’s grandeur (and a touch of grunge) keeps homebuyers coming](f444c4d4-5f4a-456e-9aa6-e35235f0911c.md) · *ft*
+- [Liberal Democrat leader targets senior Tory seats at UK general election](cf1e3533-e405-4c83-8762-b55f5ce635f9.md) · *ft*
+- [Europe’s refineries in demand as Ukraine war boosts oil margins](68510c6f-cb6a-4c59-874c-f9770c162bcb.md) · *markets*
+- [Dorsey, Musk, Trump and the battle for Twitter](a97651e3-13f9-48eb-b7f6-169d4071b98e.md) · *technology*
 - [Joe Biden and Rishi Sunak meddle in two big deals](fea52b3d-1be9-42f7-a41b-b1f03e30305c.md) · *ft*
 - [Transcript: Is there a way out of Haiti’s nightmare?](0dda7242-0b35-4dc9-8dc4-b37920f71077.md) · *ft*
+- [Is there a way out of Haiti’s nightmare?](6e3ae8bf-9dad-4aa3-8161-9103915299f7.md) · *ft*
+- [How diplomacy succeeded in sending the first aid ship to Gaza](bca2720c-b761-4b41-a742-74effea74123.md) · *ft*
 - [The low-end consumer is still struggling](c921741c-0bfb-4e42-8a86-edb2dbcaa087.md) · *unhedged*
 - [UnternehmerTUM tops ranking of Europe’s leading start-up hubs](224b4972-a321-4742-a2da-39ffcfabbd92.md) · *technology*
 - [Founders’ warm welcome in Barcelona](354f8659-fe96-4872-a395-d80d515b033e.md) · *technology*
 - [Turning ideas into technology: the value of university-business links](0bf8a055-65b8-4faa-8da5-37f39dd26bc2.md) · *technology*
 - [The UK’s support network of hubs helps young companies grow](f833d9e5-dbdf-4fd9-93cc-c2ca7731c74c.md) · *technology*
+- [Top start-up hubs reinvent the model for European tech sector needs](d30a4ebc-21e5-4c49-9ac0-b930e87c30ac.md) · *technology*
+- [FTAV’s further reading](8fa8550e-7a55-44a7-b3d5-cdb0f81aebc3.md) · *alphaville*
 - [Telecom chips move in-house and the US takes aim at TikTok](e4ba65fd-fe8a-4d14-bdb9-14a5e3e50485.md) · *technology*
+- [Shell revises climate targets as it plans to keep gas business growing](d38f4488-f31e-451a-9837-ab9dcc3ccb70.md) · *markets*
 - [What the Kate Middleton story tells us about bitcoin](6bba4771-a455-41f1-ba3b-2b9f43add832.md) · *alphaville*
 - [TikTok’s value would be cut in a forced sale](a1eb0321-f447-4118-87ef-980482930d10.md) · *lex* (technology)
+- [Rheinmetall forecasts record sales amid Europe’s ‘changing threat situation’](49af670b-93f6-4f4d-b386-702cfaa5c8ea.md) · *ft*
 - [Sinn Féin struggles to keep ‘angry vote’ after referendum loss](27568219-a5e0-4ff9-a95a-d7d202bfca80.md) · *ft*
+- [Michael Gove names groups that could fall foul of new UK extremism definition](2cde548d-36b0-4e18-a38e-1da3a20f0b78.md) · *ft*
 - [Labour’s promising bridge closer to the EU has caveats](c3bf6c16-cf54-40be-93e1-4e384db6a3ab.md) · *ft*
 - [Will Douglas IPO be a dog or a darling?](1e865fb1-eff5-463d-b5a2-8a617097761c.md) · *alphaville*
 - [Bitcoin faces big hurdles to integrate fully into financial markets](d441660f-532a-41f3-b07e-6f09a50ff55c.md) · *ft*
 - [MPs clock off early as length of Commons work day hits record low](fef202b8-576d-429d-8136-cbb6db52f0f0.md) · *ft*
 - [Deutsche Bank cuts cash bonuses by up to 50% over Postbank IT fiasco](24dc5a61-a85e-43ff-a217-06fde6a252d3.md) · *ft*
 - [War comes to Sudan’s capital — at vast human cost](c3bfe4cd-80fc-4fcc-987b-f8b108cf3d5a.md) · *ft*
+- [Eating with my ex](e1d061eb-3f27-4ed7-83a1-c971b4ef6c0e.md) · *ft*
 - [Suez, Schmuez: how global trade is shrugging off the Houthi attacks](1f39b981-4f29-4003-9fb5-0e1e8543fd5c.md) · *ft*
 - [Taking but not confiscating: getting creative with Russian state assets](f0d8b1de-7156-4aed-a276-093cc9777ba7.md) · *equities*
+- [Munich prosecutor opens money laundering probe into Signa](7fe633d2-daf2-480b-9442-99186a504dfe.md) · *ft*
 - [EU parliament sues Ursula von der Leyen’s commission over Hungary funds](4ed54bbb-559e-460c-9fdc-6a743d994c4b.md) · *ft*
 - [Inheritance tax shock for thousands of wealthy families](2e8bfc00-bd14-4ba5-a0ec-40abd0aa4e30.md) · *ft*
+- [Oil and gas executives expect slower transition to net zero](96a7fa7c-8039-47b9-b48e-16f740a29124.md) · *markets*
+- [Superfluous people vs AI: what the jobs revolution might look like](f9b964bd-0edc-4dfd-ad30-88b011cd4fde.md) · *technology*
+- [Laufey review — Icelandic singer who has made teenagers mad about jazz](1e55f0f9-9938-4f53-ae03-8668174eb738.md) · *ft*
 - [China hits out at US push to ban TikTok as Steven Mnuchin plots bid](b0b949cd-d1d3-40f5-8a52-beaf3b29badc.md) · *technology*
+- [Bill Nighy: ‘Not watching my performances is the only way to do it’](32355485-2418-4dca-bc0f-916ece43c158.md) · *ft*
 - [Democrats see advantage in Republican party ‘chaos’](8c07a860-7650-4e89-a71f-5363d964e881.md) · *martin-wolf*
+- [Snap poll in Catalonia rocks Pedro Sánchez’s plans in Spain](e9ac40b7-c97d-44ab-8c9c-da0187be2d8b.md) · *ft*
 - [Hot property: five homes for sale in Ibiza](b73a4010-25cd-49e9-8cc7-36888a7180ba.md) · *ft*
+- [Danish Compromise may rekindle Europe’s passion for bancassurance](cc129def-c231-4922-8b26-a02d633a5dca.md) · *markets* (lex)
+- [How to play active management on easy mode](a338378f-94f5-4c21-b90e-2f77848d841b.md) · *alphaville* (markets, equities)
+- [Monster film review — Hirokazu Kore-eda vividly evokes childhood and school life](c35e3909-a646-4db1-867d-dfb81c011acd.md) · *ft*
 - [The Trust Fall: Julian Assange film review — impassioned documentary about the WikiLeaks founder](bb5cce0f-e319-48ab-b427-501638e225a3.md) · *ft*
+- [Scottish government introduces land reform bill to boost community ownership](3bc20c84-4b00-4ccb-98a5-19c55035e246.md) · *ft*
 - [SpaceX’s Starship rocket reaches space but is lost on return to Earth](c904e3cd-6394-406c-9a8a-1ae89529d4db.md) · *technology*
 - [Corporate defaults at highest rate since global financial crisis, says S&P](f811649b-f66d-43aa-8a66-2412a4f0be50.md) · *markets*
 - [US and Israel trade barbs as Senate leader Chuck Schumer calls for Benjamin Netanyahu’s exit](016176c3-161c-476d-9493-54e0ae1a325e.md) · *ft*
+- [What TikTok tells us about the paradox of markets right now](a33c0634-63cd-4b91-a01e-45a42ead8318.md) · *gillian-tett* (technology)
+- [Nationwide has a lot to lose in its unwise bet on Virgin Money](2aff65fe-d435-4520-bfbb-d5e086a56543.md) · *ft*
+- [FirstFT quiz: the week in news](3d240a93-b36e-4043-9473-f6251d36ea1b.md) · *ft*
+- [European fund group warns of ‘systemic’ risk from US settlement reform](481b79ea-aa1e-4c14-bc1e-6844513633cf.md) · *markets*
 - [The delicate balance in policing extremism](0b9d238c-d7cd-4cb9-b9f8-f80e61947438.md) · *ft-view*
+- [Why has the UK changed its definition of extremism?](1f5db7bc-8834-4851-9c14-aecfc169da3f.md) · *ft*
 - [UK statisticians threaten strike action over back-to-office mandate](0a0c6f01-dffb-4a5e-9088-25db1963824b.md) · *ft*
 - [Sacked Social Capital partners push back on dismissal over AI investment](ee1adcee-6114-42cf-95d0-38e70a940f16.md) · *ft*
 - [Climate finance must be COP29 summit priority, UN leaders say](2c0ccb47-fdad-43b9-997e-37ef08675591.md) · *ft*
+- [Can the US stock market stand 3% US inflation?](478bdb9c-0e86-4c8f-8b76-6173dd22eafa.md) · *ft*
 - [New York prosecutors seek delay of Donald Trump ‘hush money’ trial](313f5b74-8210-47b6-9692-5c4b30ae07c9.md) · *ft*
 - [Transcript: Can the US stock market stand 3% US inflation?](de372680-48d2-431d-bbde-cd0e39007d55.md) · *ft*
 - [FirstFT: US investors consider their TikTok options](84140a48-2465-46b7-9185-5d1d89dbf70c.md) · *gillian-tett*
@@ -59,10 +95,19 @@
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](6a718121-873f-4d67-8483-9201511c510c.md) · *ft*
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](72a0f4aa-698a-4360-97ab-6c7cbd663cf8.md) · *ft*
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](871226bf-10d2-4bef-937f-ed55dda7a201.md) · *ft*
+- [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](9266b718-36fd-48ca-9bd9-cc942835682c.md) · *ft*
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](a131e6c4-0b99-4ed9-b942-aaf5bb98538b.md) · *ft*
+- [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](aa1205c2-2049-4277-a054-50f9d63c3023.md) · *ft*
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](b0e25f0e-188e-4501-a1b1-e9c5119d45bd.md) · *ft*
+- [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](b7f37436-7c12-400c-82a1-2838bae4d8be.md) · *ft*
+- [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](b8ccab72-8d03-4e3a-bcb0-e7a84953aa9d.md) · *ft*
+- [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](c0c73377-8834-4a58-846f-ea3e47f204c6.md) · *ft*
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](c59cc9d3-d1e4-428f-b0b2-726cb8dc5437.md) · *ft*
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](cc691570-5ebc-4014-8cb9-2d6ba43da614.md) · *ft*
+- [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](cd45f1e1-8592-4be2-aa15-7a4c870ebe0d.md) · *ft*
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](df74f268-e2ec-4bbf-a8a8-44cd6bbbf4a5.md) · *ft*
+- [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](e8826260-496b-4b75-b1ef-283990a87550.md) · *ft*
+- [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](f00b2935-6386-410c-920d-bf1346af5f00.md) · *ft*
+- [Argentina’s Senate rejects Javier Milei’s deregulation push](db367b2c-99ae-4d5a-b870-15dbe2aaea3d.md) · *ft*
 - [Nervous system disorders found to be biggest cause of poor health](8c90fb61-e43b-4bdd-bbec-a0ce1722274b.md) · *ft*
 - [London’s non-Ulez compliant cars to be sent to Ukraine](90afe2eb-5796-4ce6-8af7-b368b4210450.md) · *ft*

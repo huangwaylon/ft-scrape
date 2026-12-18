@@ -1,6 +1,6 @@
 # 2024-02-27
 
-115 articles · [February 2024](../README.md)
+123 articles · [February 2024](../README.md)
 
 - [Letter: It’s the meme that won it](10b67ba9-5daf-4584-879b-ac133543ffb6.md) · *ft*
 - [Signs of more stress among China’s smaller companies](a6065e3e-67be-4406-86ca-dec27d67218d.md) · *ft*
@@ -11,6 +11,7 @@
 - [Letter: Cash-bal­ance pen­sion plans flat­ter to deceive](51d20485-255c-44b0-8bc8-622178af38ef.md) · *ft*
 - [Macron says sending western troops to Ukraine cannot be ruled out](83b8a80d-ab22-47fc-bbbb-6b1fd9df68ba.md) · *ft*
 - [Adani answers Modi’s call to arms](b7fb79de-9bcb-4ba9-b0bb-2c1b6fe088d9.md) · *ft*
+- [China props up renminbi ahead of leadership summit in March](ed990b37-4141-4509-aa59-7c873ecad881.md) · *markets*
 - [FCA plans to name firms under investigation in UK deterrence drive](10740c84-d316-43d5-8ce2-5076cd2d403c.md) · *markets*
 - [Best of Money Clinic: How can I improve my credit score?](b4388631-cec8-40d4-bc96-6e8e4e8dc499.md) · *ft*
 - [Sweden set to join the Nato club](0f210bf3-6e6b-4c9e-a091-7c56f6627c70.md) · *ft*
@@ -38,9 +39,11 @@
 - [Jailed militant becomes ultimate bargaining chip in Israel-Hamas hostage deal](3a132e86-5f98-4f49-87dc-0fdc20b06fd0.md) · *ft*
 - [Shein could boost falling expected valuation with London listing](2bb5e1bf-2b70-48d6-a360-2b6a3857d8ef.md) · *lex*
 - [The best new politics books — a year of momentous elections](95a4af9d-040e-4a0e-9585-68e733cdd83d.md) · *ft*
+- [63% of UK energy groups plan moves to ‘more sustainable’ markets, survey finds](bb43b828-19ff-4b63-b563-9535f580dc6e.md) · *markets*
 - [It’s much more than just a tech rally](4caf0af8-b18d-4415-a57e-a337c56d7064.md) · *unhedged*
 - [First fall in eurozone loans for five months dents recovery hopes](1679e158-e727-4458-b4a1-7c36f610eea7.md) · *ft*
 - [Scenarios won’t transform economic forecasts](557828c8-652d-42cd-a228-7c8d399c1e74.md) · *ft*
+- [M&S joins other grocers in raising employees’ hourly pay](de7270d3-694e-46ee-b345-77acfb556b18.md) · *ft*
 - [The EU must accept that threats to economic security come from all directions](4ac30222-2d15-4d4a-a025-9e5793157610.md) · *ft*
 - [‘Super cartel’ member sentenced to life in Dutch prison](c0dd3833-c348-47a0-801f-771e486203b8.md) · *ft*
 - [The problem with America’s politico-entertainment complex](61829797-170b-4194-8579-35b9b8f71887.md) · *ft*
@@ -65,6 +68,7 @@
 - [McKinsey website touted its advice to Chinese government ministries](159f27df-5758-4be2-881e-1bf3025bc98b.md) · *ft*
 - [Exxon and Chevron must decide whether they are more enemies than ‘frenemies’](9110c8e7-288e-4c70-9774-1b02c35656ac.md) · *lex*
 - [White House piles pressure on Republican Speaker over Ukraine aid](fd27cad8-99a3-40c7-87a8-a3133caf13b7.md) · *ft*
+- [Joe Biden faces dissent over Gaza as he wins Michigan Democratic primary](4dbd9253-5147-4bbd-9e09-276e48e3f799.md) · *ft*
 - [Three markets, three highs](b70b7358-8f9d-4554-b5a7-e37ecd3f0c1f.md) · *markets* (equities)
 - [Thames Water lobbies for higher bills, dividend payouts and lower fines](eef78ecc-633b-4ea3-8f92-41a1ed0e6f6e.md) · *ft*
 - [FirstFT: McKinsey website touted its consulting for Chinese government ministries](4ab614d2-8a12-443b-be1c-e360ced0445e.md) · *ft*
@@ -72,8 +76,10 @@
 - [Transcript: Three markets, three highs](a6e7d073-a027-4e79-83ba-0c6efcc50e75.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](026e4b9e-38b7-4c3b-81f1-1cb56e4c7732.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](032fc8bd-b259-48e9-ab24-9a3f22e1757c.md) · *ft*
+- [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](0a231c7e-4119-459a-94d6-3deaf79dbeab.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](0c24cea1-6620-4cef-8435-68a96af675a3.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](10fbc706-3741-411e-b071-520072de16f2.md) · *ft*
+- [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](1964c4ec-e2f2-45f3-bfb7-a7ee355a086b.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](2099145b-d45f-4710-a7eb-f063fc6a5264.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](279e9422-6416-41d3-b526-3847c7002e34.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](2e71b3c0-a6b3-4ea5-a3a1-b4547c4063d4.md) · *ft*
@@ -82,6 +88,8 @@
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](3c6548ae-8a81-423a-ab6a-2da4024b312d.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](3d012530-a0fc-48ac-a9b3-eac84ff7493c.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](42ffc66b-04cf-44f1-a8a2-d359705d76b6.md) · *ft*
+- [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](4d4bd76d-f158-4402-af0e-be5564f38ecb.md) · *ft*
+- [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](533c62ee-04c7-4d38-81ac-c84147925fdc.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](5df29e8d-e3d6-4656-a911-f39679000b95.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](62473801-9ba1-40e4-b137-0742b040cd4d.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](65ef50bb-1a07-4e29-9f22-92eaea0b765a.md) · *ft*

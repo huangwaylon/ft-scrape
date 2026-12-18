@@ -1,6 +1,42 @@
 # 2024-03-23
 
-2 articles · [March 2024](../README.md)
+38 articles · [March 2024](../README.md)
 
+- [FT Crossword: Number 17,688](e1c5020c-a3df-47cf-a5bc-3ac6df706770.md) · *ft*
+- [FT Crossword: Polymath number 1,275](c8fb2142-82f0-4e02-b206-f16086f27498.md) · *ft*
+- [Iceland to harvest more corn and less bitcoin, says PM](6432a24b-b7c4-4c2f-85a8-79108dbe0644.md) · *markets*
+- [Art Basel Hong Kong offers encounters with tapestries, tombstones and rabbits](7d77ce59-5ae9-4f6c-abe0-f899ca0a89c5.md) · *ft*
+- [Collector Uli Sigg: ‘I gave myself the task of showing the storyline of Chinese contemporary art’](407e6339-7d26-426e-8312-da81610854b7.md) · *ft*
+- [Hong Kong curator Pi Li: ‘We are not afraid of controversy’](507610a7-6c58-4230-8c7b-8cb4604adaac.md) · *ft*
+- [Swamp Notes: Is Maga good for Biden?](1a362fd4-0af9-4f99-b345-c0b3e9b83dd4.md) · *ft*
+- [Farmer and actor Kelvin Fletcher: ‘What would I have done differently? Gone into the corporate world’](687af08d-1932-48ac-86cb-d93d402b787f.md) · *ft*
+- [Ox tongue, lentils and gribiche — a Margot Henderson recipe](99a2511d-cd0b-4397-9000-60b84848e0f9.md) · *ft*
+- [Sabato de Sarno, the designer who must turn around Gucci](638d4587-81d7-4d9e-bd40-2e636ce18523.md) · *ft*
+- [House museums #60: architect Geoffrey Bawa](35fc96fe-cb97-4dd4-b341-85c4450faa36.md) · *ft*
+- [Simon Harris: Ireland’s ‘accidental politician’ who plotted a path to the top](3da864ff-c544-44ef-8578-fbaa599ed481.md) · *ft*
+- [Overheard in the newsroom: lessons from Reddit’s IPO](83692b34-08e0-4f27-b560-157f8a703682.md) · *ft*
+- [The bank argument on the Basel III endgame is bunk](624a05f2-799f-4545-bda8-1f37182c8d8a.md) · *markets*
+- [How to make good meat go further](c87a7885-3b7a-441f-a589-6fa6a00f98f0.md) · *ft*
+- [Tim Hayward’s guide to ethical meat jargon](68e9861f-3365-446d-8b46-1acab9710a86.md) · *ft*
+- [Slicer, boner, cleaver: Tim Hayward’s guide to useful knives](7e51b644-b828-4035-bac7-4fa7eba4a37e.md) · *ft*
+- [The butchery counters of different food cultures — a chefs’ guide](b6afd6c9-0b27-4e76-801f-5d68836c833b.md) · *ft*
+- [Inside the elite Swiss school for hotel managers](b5e4dbf4-7d78-4812-8106-bbe7b29b6511.md) · *ft*
+- [The Amazon play that could change the game for streaming sports](54087705-1527-4c5b-876a-3a4aad372e12.md) · *ft*
+- [Mingei, an extraordinary art that celebrates the ordinary](2fdafb6a-929b-4b7c-a0da-e8369975eb2e.md) · *ft*
+- [Braised shoulder of mutton with polenta — a Margot Henderson recipe](6369d61e-5caf-499e-a2c5-50bbf7e8dc8c.md) · *ft*
+- [For all their problems, prizes still have a place](6348bc67-6b10-4a38-815d-877732f3463f.md) · *ft*
+- [Braised rabbit, fennel and smoked bacon — a Margot Henderson recipe](220819b5-19be-4962-a87e-0891eb7e6b85.md) · *ft*
+- [China’s luxury tastes are changing](358177f5-8a41-49ea-8ff4-232295f11cc0.md) · *lex*
+- [What it’s like to run a fashion brand with family](8e86f5c2-b19d-4b58-877e-7e5c390c4131.md) · *ft*
+- [A no-fear guide to navigating the butcher’s shop](e5bac496-b8f6-4a6b-845c-5d06f6c6b5e6.md) · *ft*
+- [Donald Trump’s candidate won big in Ohio and Democrats are celebrating](7733d663-b71c-4ad1-8989-df6082081da3.md) · *ft*
+- [Can a watchdog fix English football?](7cfd1cd0-ee69-4748-846d-4f0063fec5c9.md) · *ft*
 - [Russia detains 11 suspects after deadly attack on Moscow concert hall](e2f96633-9b8b-4377-98ff-24a529742822.md) · *ft*
+- [Climate graphic of the week: World’s worst hotspot for oil pollution by ships](24a7c50b-85f4-49d2-a14c-c4fb64e64748.md) · *markets*
+- [The EU pursues make-believe in Bosnia](0364ce44-0192-48fa-9a86-e5f7a5af330d.md) · *ft*
+- [UK’s ‘staggeringly cheap’ stocks trade at record discount to US](be46c2c3-1f1f-42e3-912b-b75624dedcbd.md) · *markets* (equities)
+- [Duke of Westminster’s property group launches £900mn lending arm](c15baab1-4423-4e4a-9774-8075875c81a9.md) · *markets*
+- [Blowout Reddit debut raises hopes of revival in dormant IPO market](f7d0a5de-4874-4fd0-b288-c4e8cb8b5d46.md) · *markets* (equities)
+- [Oil executives talk down rapid shift to green energy as profits boom](2379f038-0a08-4e0e-b9b6-8411dc067f52.md) · *markets*
+- [Lack of orders puts future of HS2 train factories in doubt](e8a6203b-61e9-45f4-b261-e2c82b7f27ab.md) · *ft*
 - [How Ukraine war distracted Moscow from Isis-K threat](4cad8ebe-9a07-4c6d-b270-5c991ad349f6.md) · *ft*

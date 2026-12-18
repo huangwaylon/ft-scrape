@@ -1,6 +1,6 @@
 # 2024-01-15
 
-210 articles · [January 2024](../README.md)
+218 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,629](1aed82dd-a3b9-4635-be10-0f66d1d13a1e.md) · *ft*
 - [UK watchdog accuses South West Water of failing to be honest over drought projections](0341f2f3-a41f-4212-8442-e927b037e7ac.md) · *ft*
@@ -143,10 +143,12 @@
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](ae163819-86e2-43f0-ac0b-9660f4cd33f3.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](aef774ab-bf44-4fe3-aa8d-5a443bc55274.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](b4454612-5232-4e99-bac3-dee1971c044f.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](b7bf0487-83a7-4ae1-b9b7-8fa155bec845.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](bb49b0a2-e875-41d4-bf8c-4f51ed0f7046.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](bb8cb39e-8dc5-4b8d-8227-dbcab0ce3234.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](bca27efc-ecdb-4004-868e-df02011bc023.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](ccd61ce9-be5f-480f-87ea-16d9e14100b4.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](dd59599c-3b79-4b39-adbd-3ee16317bfb6.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](e74357ca-04ff-45d5-bf02-f0c296e54902.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](eb3ee867-038b-43e2-b97a-d4e7b08cebd8.md) · *ft*
 - [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](ebc8e23d-1426-4564-a52a-aece1233809b.md) · *ft*
@@ -197,7 +199,9 @@
 - [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](9974fe9f-0ee2-4087-bd32-69fb2a314c22.md) · *ft*
 - [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](a95354b1-3ba1-429d-915e-dc633eef65de.md) · *ft*
 - [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](abfbfa09-f8f7-4abd-ae05-c9a8097e1a53.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](ae385715-ad3e-4df2-9c7e-f612d16192f7.md) · *ft*
 - [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](ae992d37-cf40-4de6-bf39-18283a40a0a3.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](af0f28cd-84f3-474b-a4f8-a8477ee515bd.md) · *ft*
 - [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](b1f30f50-cad2-418a-9726-4a81fe46abc8.md) · *ft*
 - [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](b2cc48f9-280b-40dd-8f7b-8bff244f1d72.md) · *ft*
 - [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](b872d865-8f66-47a5-a5e5-1c7cb62a59b4.md) · *ft*
@@ -205,7 +209,11 @@
 - [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](c2bdfc51-62ce-4e89-8ff3-be5013f466ba.md) · *ft*
 - [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](c6f375ad-f38a-4430-9f79-20cdfa0c6538.md) · *ft*
 - [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](c79f55cf-0de9-47e1-b9ce-913fd0726aba.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](c988a029-e01b-4fbd-85c1-6b4dfe390597.md) · *ft*
 - [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](cab2049b-3e69-496b-a6f2-ed515e9c1c13.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](d4761842-03d3-4302-a107-d7d5ce4ee18b.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](d5abfc68-c684-4377-b59c-c9c7de9fdc80.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](d67d9d5e-61f5-4a44-afde-7df4a0cb906f.md) · *ft*
 - [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](e52308d4-edd1-4440-b35a-74c37e8be335.md) · *ft*
 - [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](e69f088a-39cf-4e10-a30a-68111e3a6708.md) · *ft*
 - [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](e6df23d9-714a-4260-b8a4-cda938131a05.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-02-29
 
-120 articles · [February 2024](../README.md)
+125 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,668](a364c12c-ca03-4306-bd38-8016b2656bbb.md) · *ft*
 - [Letter: Why is no one marching for a Free Sudan?](c9dff414-eb7a-4d3c-bb15-82fda02fbdde.md) · *ft*
@@ -10,12 +10,14 @@
 - [Primacy in pickleball could push Asics over the ‘funish’ line](249b3477-1da7-4be7-9c2c-a6c96812abd2.md) · *ft*
 - [How a start-up boss now pursued by his investors gained access to Sunak](30aa8b06-a9ee-4456-b8e1-a369cf6ed84a.md) · *ft*
 - [Hunt set to unveil investment to boost public sector productivity](5acf3be7-151d-410f-8cb8-65b742e2e126.md) · *ft*
+- [McKinsey’s China problem](679ac786-ed51-456d-a522-713ae7a47fc5.md) · *ft*
 - [Global threats: contrasting views in Europe, Asia and the Pacific](e8ef0768-b6ce-4baa-86b7-49abcd3022b0.md) · *ft*
 - [Uber chief unlocks $136mn in options after beating $120bn valuation target](6a59da30-a7c7-4b65-a9af-b1195262ad33.md) · *markets* (equities, technology)
 - [Companies pull back on sustainability advice as demand shifts](b6130745-3dd5-4f80-bc11-72ae8178df5e.md) · *ft*
 - [‘People are so upset’: Michigan sends warning to Joe Biden over Gaza](fd398ade-782f-4701-8c64-8cd46b565243.md) · *ft*
 - [The threat to the Italian heritage in car manufacturing](e7e9ca0d-06a4-4710-9547-49cde48fd4b5.md) · *ft*
 - [Can European carmakers stop China’s electric behemoth BYD?](859763dc-b28e-4079-8f41-34e459286229.md) · *ft*
+- [Pushback and cuts prompt diversity strategy refresh](2e159d03-4a38-44fb-94f5-beb6a71b0586.md) · *ft*
 - [Transcript: McKinsey’s China problem](eea9af43-3b88-4392-bfe6-ccd363fafc6b.md) · *ft*
 - [Tech companies cash in on ‘frothy’ stock rally with convertible bond sales](7bb99608-295c-4f06-ac80-10e11e6643dd.md) · *markets* (equities)
 - [China’s ETF price war heats up](8c6b5063-1577-48be-85d0-1e5f09b8db95.md) · *markets*
@@ -25,6 +27,7 @@
 - [Jacob Rothschild, financier and philanthropist, 1936-2024](f3d12e53-395d-478b-bae8-ef8ab3111f61.md) · *ft*
 - [The hard Budget choices facing a cash-strapped UK](da59ba85-ecd2-4c9a-81f5-4b72966b5b5d.md) · *ft*
 - [How Russia war-gamed a Chinese invasion](758ff1ca-6ac1-4188-9b61-c514638447b1.md) · *ft*
+- [Smart looks you can bank on](032bdf94-f1a4-466c-bf5b-5f74265bbe08.md) · *ft*
 - [Private credit: why invest in real estate when lending earns 10%?](b655bc5d-6ecb-45f6-b0fc-59490e39a5bc.md) · *markets*
 - [Postcard from Switzerland: how I survived an avalanche](aca9c24f-7a12-4458-91df-e47be7e2b196.md) · *ft*
 - [Latin American homebuyers are drawn to Madrid’s elegance](8417c5ac-5a40-4b82-a4fb-8c31be8726d4.md) · *ft*
@@ -58,6 +61,7 @@
 - [UK mortgage approvals surge to highest level since October 2022](045f773a-420d-45ac-8684-872748e1c1fd.md) · *ft*
 - [Microsoft, OpenAI and Nvidia back $2.6bn robot start-up](3f7e86e1-123a-4fba-af0a-680d955125c0.md) · *technology*
 - [How to Win an Information War — a history lesson in effective counter-propaganda](20f8c822-4556-4264-8e4b-4ca7ec1307eb.md) · *ft*
+- [Rival Palestinian factions hold talks in Moscow](76a5b5a3-a982-4829-ba81-20b1fe1a660f.md) · *ft*
 - [Texas battles second-largest wildfire in US history — in winter](696c411a-0729-46e7-8d18-869cd3389cff.md) · *ft*
 - [US inflation eases to 2.4%, according to Federal Reserve’s target index](e9a3dd8f-574a-45fb-b60f-12fd1ac5cd93.md) · *ft*
 - [How a British Airways comeback may offer hope for legacy airlines](e4d0a0f6-c09a-4715-8073-af019584ce26.md) · *lex*
@@ -81,6 +85,7 @@
 - [Maths underachievement is a blight on social mobility](eaa51b98-b5e6-4d80-b8dc-953aee877764.md) · *ft*
 - [Activist investor Jeff Ubben to join Bayer’s supervisory board](91ae2a69-c21b-4a38-97a0-a922ae1cb3b1.md) · *ft*
 - [How the US Supreme Court delayed Donald Trump’s legal reckoning over 2020 election](f33f3abe-39f6-4f5f-91dd-572241e6502c.md) · *ft*
+- [Rishi Sunak accused of talking down Britain after ‘mob rule’ comments](5ce523fb-9729-476f-9635-4edab5a62a4b.md) · *ft*
 - [Jeremy Hunt urged not to put ‘politics ahead of economics’ as he eyes Labour policies](de55be39-cd48-4157-92b5-924577562655.md) · *ft*
 - [Transcript: Is ESG over?](10c8adca-caf0-4a20-8f10-20dd989e9c09.md) · *ft*
 - [Is ESG over?](a1af2ea9-c2a0-401a-bfc5-a3c37b52ddce.md) · *markets*

@@ -1,8 +1,10 @@
 # 2024-02-13
 
-116 articles · [February 2024](../README.md)
+136 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,654](a8ed0229-80b9-4cd3-b26a-c85d7f6c9d6a.md) · *ft*
+- [Letter: When present­ee­ism can become ‘resent­ee­ism’](c7b76634-a192-4999-8705-77ac5a571cb3.md) · *ft*
+- [Why an M&A swoop in Hawaii is a big bet on the yen](f3e8923a-2c24-462a-a1ea-16264a3236e3.md) · *markets*
 - [Michael Gove lays out plans to boost housebuilding on used land in England](e03b3632-4e51-459f-a040-00d621784a09.md) · *ft*
 - [Letter: Bri­tain’s 2010 tri­um­vir­ate set an appalling example](98e348b0-d509-4540-8d0c-6a85ef9a4071.md) · *ft*
 - [Letter: In defence of an ancient prac­tice of med­it­a­tion](da93e7b2-a2f4-44f9-b179-3cc961036a68.md) · *ft*
@@ -12,16 +14,21 @@
 - [Star Macquarie banker who earned more than CEO quits after 28 years](05d79cb8-87a0-4f2d-8621-8c0bcba08fb4.md) · *ft*
 - [Super Bowl most watched US broadcast since Apollo moon landing](c3e2585c-db0f-4649-b618-df08fbe38682.md) · *technology*
 - [Japan’s PM Fumio Kishida seeks summit with North Korea’s Kim Jong Un](ac923f3a-b6d6-4de2-bd21-01e18f9806ce.md) · *ft*
+- [Ørsted chief vows to fight ‘with everything I’ve got’ to revive fortunes](fc0d0996-fdd7-4e2a-b4d4-bab9c5177a85.md) · *ft*
 - [Sport and the city — a guide to fitness and wellbeing in cities around the globe](5cc1e2f5-1369-4a6f-b092-29de7e327173.md) · *ft*
 - [China’s ‘national team’ propels EM ETF flows to new record](99b4a489-c3ae-4b63-b84b-d1ceba717eee.md) · *equities*
 - [Do mixed-race people really enjoy the ‘best of both worlds’?](563bd9fd-e05f-4e38-9334-897e2e325f7d.md) · *ft*
 - [AI is too important to be monopolised](1fda45a2-43e0-4c10-b5fb-b6097e3f5c56.md) · *technology*
 - [Nikki Haley’s fight to defy Donald Trump in South Carolina](842b0ddb-4bb7-4f4e-94ba-0b5545e62f77.md) · *ft*
 - [Forget Soho House, this is the real elite club for bankers](fcad1811-c2e3-43a3-b9f7-95c3372ff73a.md) · *markets*
+- [The President, Gate Theatre, Dublin review — Hugo Weaving is sleazily charismatic as a teetering dictator](e4fa5c97-8a63-4b7c-8bcc-3ef4ee6bdbaf.md) · *ft*
 - [Families ask Putin to bring Russian soldiers home from Ukraine](10afdf80-9fbc-4dfa-8359-04f68f064f13.md) · *ft*
+- [Stocks and bonds diverge as investors worry less about inflation](3eef5002-9070-44a7-9644-aa80f89fdd0c.md) · *markets* (equities)
 - [The uninsurable world: what climate change is costing homeowners](ed3a1bb9-e329-4e18-89de-9db90eaadc0b.md) · *ft*
+- [Designer Giles Deacon: ‘I never wanted a billion-dollar business’](f87ffdfb-0db5-4272-b6e7-81729e7c40e9.md) · *ft*
 - [I’m in over my head with debt: what now?](f8380fc5-bc27-4e50-ae3e-5b936b336093.md) · *ft*
 - [Transcript: I’m in over my head with debt — what now?](1d17bb33-70dc-4f33-af69-ed6b66d50252.md) · *ft*
+- [Why Poland’s Donald Tusk is mending EU ties](1d1dc84b-13da-4008-aaab-6848ccdeac6a.md) · *ft*
 - [US Senate approves $95bn bill that includes aid to Ukraine](809d1fe2-e72d-45a4-a6db-20407f2a9ac5.md) · *ft*
 - [FTAV’s further reading](4e0a1e9b-f23b-4390-8bc0-a600460f7ca6.md) · *alphaville*
 - [Is Arm really an AI stock?](e585533d-fed8-44dc-8a4a-b08ff7f65e1f.md) · *unhedged* (markets, equities, technology)
@@ -29,17 +36,20 @@
 - [Thailand grants parole to former prime minister Thaksin Shinawatra](a5565071-dffa-4199-be33-1827fe1aaaa9.md) · *ft*
 - [Could Labour afford to underfund UK’s hollowed-out defence?](35fee8cc-4098-4914-8697-a894146cfeb0.md) · *ft*
 - [What we do in the (debt) shadows](879c9df1-ca14-4d4b-ae99-a1f027f4eb4b.md) · *alphaville* (markets)
+- [Ye and Ty Dolla $ign unite for Vultures 1 — chaotic, hammy, misogynist](56cfb547-49a5-4b59-b0f8-05c4caf1f79a.md) · *ft*
 - [The steamy renaissance of the pressure cooker](cd05f4c2-d3d5-42d9-85ee-4aa150aed8b0.md) · *ft*
 - [Chinese-backed solar factory stirs suspicions in rural Ohio](38e29526-d4ef-4ab8-92c0-6eb2e3aba157.md) · *ft*
 - [Valentine’s Day strike to hit Uber, Deliveroo and Just Eat as workers unite over pay](6475013a-41e2-4578-a633-c576fabfe249.md) · *technology*
 - [Centrica shows why selling energy is still a size game](001f055a-242d-431e-8e35-d696b951acd3.md) · *lex*
 - [Tui shareholders vote overwhelmingly in favour of London delisting](a413813a-5d4f-4d9d-b708-143fc26a8322.md) · *markets* (equities)
+- [A deep dive into Australia’s other great reef](49cdaee4-4ffa-43da-b381-b4924349509f.md) · *ft*
 - [Minority Report and the rise of sci-fi on stage](c57d59bc-76fb-4309-af9d-1a6c1f6d9198.md) · *technology*
 - [What Joe Biden can learn from Keir Starmer](988dda33-ef9f-45cd-b9a9-75ce748d3455.md) · *ft*
 - [Will wage growth keep inflation too high?](c22b78bc-fb1a-4a7f-8807-37ffcd5de85b.md) · *ft*
 - [Keir Starmer under pressure as Labour suspends second parliamentary candidate](d7e06ad4-1cdf-4f0e-b9fe-73e08fc0cf9e.md) · *ft*
 - [Russia puts Estonia’s prime minister on wanted list](59126865-a2f3-4d22-8850-002595674cd4.md) · *ft*
 - [The plight of journalists in Gaza](ac62e2ff-c9ec-4ccd-a3ff-4c2181cd8bde.md) · *ft-view*
+- [I Seek a Kind Person — saved from the Holocaust by an advert](12bfe09b-120d-458c-8eb9-b5f8af521c3c.md) · *ft*
 - [US stocks drop and Treasury yields jump as inflation data shakes rate bets](de014155-5d85-4f45-9bcf-46f1619ceef9.md) · *equities*
 - [World champion crushed in freestyle chess](b130cc52-f205-4b8e-bd67-cee5f1a4763b.md) · *ft*
 - [Cinema’s gardens of earthly delights — and unearthly frights](4cfcdca5-85c0-457b-b75e-84a76598a13b.md) · *ft*
@@ -57,6 +67,7 @@
 - [Imran Khan’s rivals nominate Shehbaz Sharif to lead new Pakistan government](593a5f20-ab84-49f7-b173-e6b9175e13a3.md) · *ft*
 - [Only the US can stop an Israeli move into Rafah](34323ac4-380e-4cac-8690-2e4ee926cb5f.md) · *ft*
 - [Beware fiscal fairy tales](6d476d45-d8da-4944-9ec7-96d7ccf7acc1.md) · *ft*
+- [Gazans flee Rafah ahead of expected Israeli ground invasion](d17a9a50-8c51-4da6-8f24-88279dbdd38b.md) · *ft*
 - [Barclays boss needs more than tweaks to regain shareholder trust](66e20e32-bc39-47e4-963f-aeba019fda23.md) · *lex*
 - [Yodel to be sold off in latest unwinding of Barclay family interests](1fa52729-4c9c-42b3-9b24-3f395397a32a.md) · *ft*
 - [CVC co-founder Donald Mackenzie, who led the F1 buyout, bows out before planned IPO](b21bb7ac-d907-42cd-9069-41f3ef9fb021.md) · *markets*
@@ -74,16 +85,22 @@
 - [Transcript: Are dividends back?](91522f17-ba64-491e-aaba-03477c4efa46.md) · *ft*
 - [FirstFT: Republican House lead narrows after Democrat special election win](db6895dd-d174-46f9-82d3-508b1805d490.md) · *ft*
 - [Why ‘sh*t-fixers’ make the best managers](ff0e808e-a58a-45de-987f-bc6086c93c18.md) · *technology*
+- [Toyota home ground becomes base for drone and space start-ups](e394e1fb-77db-4f26-9d46-895069ac665e.md) · *technology*
 - [Transcript: How ‘shit-fixers’ make companies tick](e31165a2-6c19-4ecf-a43d-036b5ebe8bc8.md) · *ft*
+- [Correction: Com­pet­i­tion and Mar­kets Author­ity](426f47a9-5ff1-42ac-934d-6c09bb2ee0bf.md) · *ft*
 - [Jeff Bezos sold $4bn in Amazon stock over the past week](a811e658-48f4-4227-9551-f41b1c9fa673.md) · *equities*
 - [Top US House China hawk plans visit to Taiwan next week](d18d2348-2181-4336-8b8e-7bde52401403.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](06ddb2d1-3f4c-4263-9437-0180e8473414.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](0d4ceedb-80ec-4d76-85a4-1db53c5a8c53.md) · *ft*
+- [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](10770719-93b2-41af-b240-3c848e54e44d.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](13bbea55-d7d4-4df4-b688-8fb61af13e3d.md) · *ft*
+- [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](140f45a6-d271-47e6-b4a5-ae70152d3413.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](1963d1ca-454f-46d8-8d72-8dc1c556e256.md) · *ft*
+- [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](1bc8538c-fa64-46b7-8365-68c602c281e2.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](244f40e6-f781-4e2a-90c1-d5454af665e7.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](268e427f-ffc2-4d13-9e60-197a6371af7b.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](2a3f99c3-f3cb-4c01-aea9-08a81ff21b92.md) · *ft*
+- [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](2c48766d-4fe3-405d-8f68-9b6a8060c6c0.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](2e7e6aa5-d435-47e6-95fb-b59ebd0772d7.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](31b12ecd-2d0e-47ec-ac81-dda32c42f7c2.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](3282f222-8df2-4268-9d3c-4989e15e9b83.md) · *ft*
@@ -95,6 +112,7 @@
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](4c80f61d-f751-4ae4-b3df-a8796c85defd.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](500713ca-4ee0-4cd5-a677-ed3ca145a507.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](5fa5474a-ecb3-49f9-9748-34e9070617c7.md) · *ft*
+- [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](604c51c3-7de4-49c7-9e40-1168d70f3566.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](650cef4c-1973-407b-bc6a-7110e7209d1f.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](74fb0e97-86c0-4cc1-a733-d2b5b1dc6eae.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](848486fd-4043-4b21-a8db-9b87462cea24.md) · *ft*
@@ -103,6 +121,7 @@
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](8ac22c3c-08e6-40be-8b54-014b277952a4.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](b0dc57ee-2c76-4193-a71b-09fd9182b96d.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](b56f3635-a447-4b0c-b7c1-21ac4269c8cd.md) · *ft*
+- [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](b807661e-ec34-4bca-9c7b-3df7b3849476.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](ba41a190-239d-4005-8b65-d9a568296334.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](c4b2230e-0a58-4715-aa0e-b0cfe8fcd857.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](c6a23e4d-2964-48e1-9633-5302cbcf7df6.md) · *ft*
@@ -118,3 +137,4 @@
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](f27a5b96-d537-4494-9be0-e10b9b1cc7af.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](f2e7b32e-756a-4acc-8b3d-f9cfe4a3b38c.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](fab22c16-dd92-4b05-b9e3-4bc382116c90.md) · *ft*
+- [Just for One Day, Old Vic review — Live Aid musical hits the stage with fresh look at epic concert](c8a6d942-9d67-468d-8e70-94e414cb6176.md) · *ft*

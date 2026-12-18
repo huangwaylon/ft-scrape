@@ -1,10 +1,11 @@
 # 2024-03-12
 
-80 articles · [March 2024](../README.md)
+93 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,678](62bd968c-385c-4045-93e6-b2be88631d7a.md) · *ft*
 - [Letter: Andrew Tate and threats to our social con­tract](5fea1959-ef32-470f-bf08-d447ce3e50b0.md) · *ft*
 - [In Hong Kong, companies do not know what to worry about or why](d6b09e2f-e982-4e28-a667-a7d14678daf6.md) · *ft*
+- [Israel strikes targets deep inside Lebanon as cross-border fire escalates](6ba7c6a4-1f2e-484a-8d02-b9eee167dc4e.md) · *ft*
 - [Letter: Mondelez stance on Putin’s war really takes the biscuit](106c1fc9-879f-4665-9fd0-af2b6120b6f1.md) · *ft*
 - [Princess Catherine apologises for editing Mother’s Day photo](c2c2709a-64de-48ce-b6fa-60f4c7057cc7.md) · *ft*
 - [Marriage holds key to Japan’s falling births](8e198165-546f-46df-a6e2-a0cdfa45f006.md) · *ft*
@@ -36,6 +37,7 @@
 - [Signa company failed due to illicit financial transactions, creditors allege](f887a1de-5171-4f61-9a89-cedc2f2d4c87.md) · *ft*
 - [Menswear accessories to put a spring in your step](b72169f5-5456-45cf-83f8-e8bfc5ebb215.md) · *ft*
 - [High finance, low spirits — insider tales from Wall Street and the City](609471f1-df14-4f6f-a0d6-a098cc184b63.md) · *ft*
+- [Who will pay for Europe’s power grid upgrade?](637781d0-1168-4329-b9d5-7d985621e8a1.md) · *markets*
 - [Tech start-ups are giving new hires fewer shares as valuations cool](cc125457-5f2d-457e-8f6b-0bc3d686daf5.md) · *markets* (equities, technology)
 - [Reddit is casting aside community spirit in search of financial maturity](b8dee368-ab17-4734-9056-8414ff291d81.md) · *alphaville* (technology)
 - [Can rate cuts and quantitative tightening mix?](ea11f82e-50b4-4386-a69e-310b02f8715a.md) · *martin-wolf*
@@ -46,6 +48,7 @@
 - [Special counsel who cited Joe Biden’s memory lapses defends report in Congress](83422adb-853c-40bd-a610-3b5b7d10f900.md) · *ft*
 - [German military still faxes documents and cannot radio allies, official warns](fcac6167-282f-4bc7-b523-e858db55accb.md) · *ft*
 - [Somali pirates seize ship as global naval forces focus on Houthi threat](6685dbd3-d69b-4b75-a18c-cea7d65748e3.md) · *ft*
+- [EU set to impose stringent rules on food packaging](6c75ca96-ca6c-45d0-9853-dc825c066a28.md) · *ft*
 - [Private equity’s pet problems are a sign of things to come](6b440c67-3d72-46f5-b3f9-4bf902d8bd72.md) · *lex*
 - [Hampi Art Labs — forged from a blend of heritage and steel](c1ea18fe-e92c-4553-b377-5c3d44c53661.md) · *ft*
 - [Princess Catherine’s photo fiasco highlights royal transparency dilemma](df16ced1-c49a-44cd-949a-bb366466ea6d.md) · *ft*
@@ -65,15 +68,25 @@
 - [Social Capital sacks two partners over ‘situation’ involving AI investment](a79d88f5-7e99-49f1-8de9-98f823419027.md) · *technology*
 - [‘Supercommunicators’ are made, not born](953ba338-dfea-4842-93a3-5e73fa50d936.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](0bcbfc0a-0172-4795-b97a-843c44f1aad8.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](1f9425eb-9428-4a68-9c2a-09c18f09de46.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](2b77f89d-8833-4bb5-9679-7ac843588356.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](41ddf82b-75cc-4cb7-b1e4-4bb4d47c81f4.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](44dd446c-5467-4912-92d2-e58f913f6c1d.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](4cc3642c-ddca-4836-97b7-3bd08225d521.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](5a27a9e1-107b-44ad-8597-c590878880d7.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](664d7fb9-aa8c-471b-be8b-288d608435a7.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](79106252-7a67-471b-8716-da5726deef37.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](7a03af5d-60b2-445e-965c-4b5bd1dd49a6.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](7fbd9aa5-807c-4925-9b06-56c70221b66b.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](942ba255-99e8-43f3-8ab1-d528a7e3aec2.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](95039156-065c-42fe-98d9-c387b11a294b.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](95f06648-b944-4801-857b-3d3db70fcddf.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](995be734-fa1e-4529-9ae6-8c4dbe0c57eb.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](9b8558c8-c733-4ade-bb88-2c5bb462bc81.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](a22ed842-cc27-4667-9d29-448e85d9ee8d.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](a5d5d63a-9dc0-451f-aa70-dd2248ff3ef1.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](acacb5e6-5514-4e0d-80f4-11380ed23fbb.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](b7160344-bc35-4938-aedd-b4b1db2c1094.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](ca81ff7c-577a-448b-914e-dc5926f2dfe6.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](cd8c9f80-fd88-4a47-85ff-6c522a611129.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](d87ba830-86f7-4308-b8b2-8f40579d332e.md) · *ft*

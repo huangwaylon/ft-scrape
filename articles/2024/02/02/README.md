@@ -1,6 +1,6 @@
 # 2024-02-02
 
-120 articles · [February 2024](../README.md)
+127 articles · [February 2024](../README.md)
 
 - [Letter: How to put Uncle Sam’s fiscal house in order](d9e97552-b94b-4e9e-a561-bf6fd932b6e7.md) · *ft*
 - [Letter: Let’s end the lais­sez-faire hir­ing of IT pro­fes­sion­als](ae0dde8c-be13-4b28-aef2-a0c0d7e7fb29.md) · *ft*
@@ -33,6 +33,7 @@
 - [Why Hipgnosis investors can’t agree on the price of a song](9280ff3a-1ff6-4f0d-8efd-1f4c753e517c.md) · *lex*
 - [Sotheby’s, the Russian billionaire — and the art of the deal](4d5bacda-44d4-4bbf-b955-aeb7b9ec0b6c.md) · *ft*
 - [How Meta got over Silicon Valley’s disdain for dividends](80ca3bcd-e819-4002-90b3-3584239180aa.md) · *markets* (equities, technology)
+- [Even the posh are turning to pawnbrokers](b243f1eb-a84e-474f-b1e5-f08a120c77fc.md) · *ft*
 - [New Holcim boss faces long road to decarbonisation](9c5fa466-e450-42d3-bbc0-93e49858d197.md) · *ft*
 - [Transcript: Big tech continues to rock](7b56982a-719a-4102-82ec-b3e7b26350f6.md) · *ft*
 - [Earwigging for Michael Gambon](65073415-6f97-47f5-9c2b-569a2b59f235.md) · *ft*
@@ -51,6 +52,7 @@
 - [FTAV’s further reading](fe416c2a-1aa4-4363-99f9-0293322b876d.md) · *alphaville*
 - [Dick Bove: ‘Research is dead’](992c19f6-5df6-41fa-b535-8c2aad1873f3.md) · *unhedged* (markets)
 - [Bain-led consortium takes over Australian winemaker behind Hardys](b41d89bf-7816-4d4b-b030-ae93279a66cb.md) · *ft*
+- [Croydon’s hard-fought battle against bankruptcy](9350a825-617e-4874-9d1a-9ab0ec998d9b.md) · *ft*
 - [Premier League transfer spending tumbles as financial rules start to bite](f4e1609f-a121-46f8-90e5-93fd04c2ef5f.md) · *ft*
 - [Emma Corrin is doing things their way](bcbcf4c8-74f8-42bd-8b08-0bbf63321491.md) · *ft*
 - [The beauty and brutalism of the Great Balkan Rally](a35790bf-1c5b-416b-8ac1-b74079271b6f.md) · *ft*
@@ -59,6 +61,7 @@
 - [The shared passions of Lapo Elkann and Simon de Pury](35dd5c3f-c871-4ff3-8155-623e55b405ae.md) · *ft*
 - [Ty Segall: Three Bells album review — clashing riffs and a serpentine groove](04f71bcb-02b0-4cf8-841b-4046dc9951cb.md) · *ft*
 - [A cunning plan to save the planet and museums all at once](24b9c1f7-04a3-44d1-8f69-d6361540dd76.md) · *ft*
+- [The ‘cult’ of Bukele: El Salvador’s bitcoin-loving strongman heads for second term](9ec562bd-4aef-4867-9ff0-3bd3194dca3d.md) · *ft*
 - [Tesla’s board took a holiday from managing Elon Musk](9aa4529c-36cb-4939-9ca5-5d2f721346ef.md) · *technology*
 - [ExxonMobil and Chevron notch second-biggest annual profits in decade](9a4f4609-1299-496b-8360-bb37b3480bc4.md) · *markets*
 - [BAE Systems buys UK drone specialist Malloy Aeronautics](d7ca328e-a336-4444-bb78-867c9db1a6f0.md) · *technology*
@@ -101,11 +104,13 @@
 - [Meta’s ad rebound may depend too much on China](454ec355-a4b8-4270-b116-52d85d6a10bd.md) · *lex* (technology)
 - [Zurich accuses Greensill and Gupta groups of conspiracy to deceive its underwriters](822c7c11-5e0f-494f-a343-d5bba4639829.md) · *ft*
 - [Big tech strives to satisfy investor hunger for AI profits](eb05527c-c35a-4238-bc2e-8ca31c79451d.md) · *technology*
+- [Pills or puts?](8850b783-4696-4cb1-aab8-125417910689.md) · *alphaville*
 - [Investors’ Chronicle: GSK, NWF, ITM Power](341b7e84-4019-4ebd-9c89-321ad8e46d25.md) · *ft*
 - [Panama presidential frontrunner ‘barred’ over money laundering case](1cf3aabd-be32-4612-88f2-477626f72251.md) · *ft*
 - [The surprising resilience of the Russian economy](d304a182-997d-4dae-98a1-aa7c691526db.md) · *ft*
 - [Shari Redstone and David Ellison plot complex finale to Paramount family drama](2f4c349b-058b-4c45-8d27-0a06845657f9.md) · *ft*
 - [Turkey central bank governor quits and points to campaign against her](026e961c-23de-48a2-b3ad-670c7d8de219.md) · *ft*
+- [Could Taylor Swift really hand Biden victory over Trump?](8ef2409e-b905-4b01-ac8c-736681ff6144.md) · *ft*
 - [The Trump factor is looming over China’s markets](1ef9aac2-a1e4-4f1f-a69c-00eeb734f10e.md) · *equities*
 - [US charges nine over Iranian oil smuggling](9c2c9f63-44b8-410c-84b7-942075ff3753.md) · *markets*
 - [Letter: FT leader’s Hebridean storm (in a teacup)](761d3533-5196-4a58-ab16-9481f8c452af.md) · *ft*
@@ -116,8 +121,10 @@
 - [Letter: One film the Nikkei index probably won’t be copying](d7f333f5-4326-4f95-b522-825d627fadf2.md) · *ft*
 - [Letter: Why Sunderland’s national glass centre must be saved](c766e130-89dc-4fe2-946b-32683c16fc11.md) · *ft*
 - [Letter: West Lothian question for Marilyn Monroe’s lawyer](e9898b3c-0131-45a4-91da-ec11958566ca.md) · *ft*
+- [Letter: Casting doubt on artefacts doesn’t need AI forgeries](7ee6dc5b-6a29-4955-a1e5-3f7a923a706b.md) · *ft*
 - [Letter: How to churn up the university milk round](20329dbb-7d14-4d3a-bc79-f958c2bb6b65.md) · *ft*
 - [Reddit chooses New York Stock Exchange for long-stalled IPO](b96965dc-5c05-4cee-b378-d20eda0ed4eb.md) · *markets* (equities, technology)
+- [Correction: Empireworld](94db3d18-faed-43c6-aafa-4e2cfc528601.md) · *ft*
 - [Going TBACk to basics for the basis trade](f0646ecc-e26a-42ec-bfbf-007c2031c9e6.md) · *alphaville* (markets)
 - [US launches air strikes against Iran-linked targets in Iraq and Syria](7610b9c0-5599-4af3-abd1-cc035e5a62d5.md) · *ft*
 - [The fasting and the furious](a7c2d5bc-c0a4-4079-affe-dfebdee93fbe.md) · *ft*

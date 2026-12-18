@@ -1,6 +1,6 @@
 # 2024-03-11
 
-84 articles · [March 2024](../README.md)
+92 articles · [March 2024](../README.md)
 
 - [Letter: What makes a good friend](82fa8037-2459-4f19-a1f6-2cf7af853867.md) · *ft*
 - [Letter: Tory schools improvement is far from the whole story](3e4fbe75-8de2-4ec7-992d-0e188e711355.md) · *ft*
@@ -15,6 +15,7 @@
 - [Together in eclectic dreams: Bless Hotel Madrid](b14d121d-d889-4c8e-919f-ab6932e4d72c.md) · *ft*
 - [Credit rating agencies should be compelled to analyse loan covenants](03e7697f-e6b3-4fa5-8e37-2d8bad4d10fa.md) · *markets*
 - [Introducing Vivobarefoot’s compostable shoe](cfa23446-eaec-4907-a751-3689bc141bac.md) · *ft*
+- [Viktor Orbán takes cue from Putin in repressing dissent](fa45b0b5-1932-4700-870c-607a4f45ada0.md) · *ft*
 - [Bitcoin bulls are not the bigger fools](4d869e6a-a974-45fe-b204-cb5f85838352.md) · *ft*
 - [UK not ready for new post-Brexit border controls, warn importers](154a187a-4b35-483d-900e-5bc85894df4a.md) · *ft*
 - [Strong start for Europe’s IPO market lifts recovery hopes](46b35b4a-1300-435e-88fd-50f9ac8724b0.md) · *equities*
@@ -27,8 +28,10 @@
 - [Water crisis plan for UK puts ‘too much reliance’ on metering, says ex-minister](1818d9f5-f5ba-4287-9bd3-6428ae24c9f2.md) · *ft*
 - [Transcript: What we learned from the collapse of SVB](a807e413-2ed8-42d8-8d7c-10d3cd8c14b8.md) · *ft*
 - [JPMorgan’s increasing returns](d5a269ca-6fb2-4be5-ad65-fd0c16e75947.md) · *unhedged* (markets)
+- [The EU liberals’ ‘unapologetically pro-European’ election manifesto](fe9307cf-f5e4-4845-8f1c-4688a6db99d1.md) · *markets*
 - [When’s a flapjack not a flapjack? It’s a maddeningly difficult question](a8d6413e-1184-4f89-9bcb-4f6cb8d7aad4.md) · *alphaville*
 - [Transcript: Why is fashion so into books right now?](fe65b538-1de9-4170-9c81-cbc9488b7887.md) · *ft*
+- [FTAV’s further reading](86462fda-2f1b-4e2e-834c-97cd629d4f04.md) · *alphaville*
 - [South Korea says banks ‘mis-sold’ China-linked derivatives](5dd7c59d-3198-42ba-b6a0-7cc4baa92ae0.md) · *markets*
 - [Scotland’s parties redraw battle tactics after Tories’ energy windfall tax](f4027fcf-93e2-4977-9dff-cc83f3d8d138.md) · *ft*
 - [Air fryers and vinyl records added to UK inflation basket](175451bb-42a7-4754-ac3e-479380cd3e5c.md) · *ft*
@@ -37,6 +40,7 @@
 - [The Toast of the craft world](3ad95b94-0747-4343-8cab-206726f00262.md) · *ft*
 - [Towards a theory of co-headship](2ba20e5d-c8ea-4b7c-8768-88b3cc18615d.md) · *alphaville*
 - [Spar supermarket accuses Hungary’s Viktor Orbán over retail tax](32d0d2be-d530-4708-ad8f-dc02ea410504.md) · *ft*
+- [Telegram hits 900mn users and nears profitability as founder considers IPO](8d6ceb0d-4cdb-4165-bdfa-4b95b3e07b2a.md) · *markets* (technology)
 - [Oscars 2024: gravity-defying gowns, archival looks — and ‘heavage’](c415a6b2-425d-4c1c-9007-c3fa8635b42d.md) · *ft*
 - [Theatrical strife over tariffs that might get Biden re-elected](f27ddf5b-eb72-40da-b079-1c880381faf6.md) · *ft*
 - [Fintech may not be the spark that fires up London’s IPO market](667d0f3f-649d-45cf-891d-6c3f644fcac1.md) · *equities*
@@ -50,6 +54,7 @@
 - [The interlocking dimensions of stock market concentration](ba598c19-df9d-46fe-a483-8f9ab7fed11a.md) · *alphaville*
 - [The UK’s subprime credit sector looks increasingly uninvestable](4f7302cb-ec96-4bf2-826a-fa2effb08077.md) · *lex*
 - [Portugal’s far-right Chega party decries exclusion by mainstream groups](9a7e6f8d-a0da-400d-bb9d-4a5c5577e631.md) · *ft*
+- [Emmanuel Macron backs ‘right to die’ law](8129ad50-ae82-4cf9-8b06-cdd196cc57ef.md) · *ft*
 - [India implements ‘discriminatory’ citizenship law](8be6ac20-541a-48f4-844d-ccacefb5904e.md) · *ft*
 - [Ukraine sentences Russian soldiers for war crimes](0ceeb470-1ee3-4a86-b9d8-ad21cbe9db6b.md) · *ft*
 - [Five stars for Welsh National Opera’s hauntingly beautiful Death in Venice — review](e69de815-2c9a-4e7c-83e1-447b39d23d03.md) · *ft*
@@ -59,6 +64,7 @@
 - [The bullish case for South Africa](0c180e49-008a-4e48-b030-1d92b8997099.md) · *ft*
 - [Rishi Sunak’s focus on extremism risks boosting Reform UK, Tory MPs warn](14d4089f-504e-43ec-a104-7272569ce0df.md) · *ft*
 - [EU ministers approve ‘status quo’ rules for gig economy workers](97bda226-c200-4240-bd8e-ba1924d8c613.md) · *ft*
+- [Brussels aims to fast-track up to €3bn for Ukraine from frozen Russian assets](036b8215-efe8-4778-a839-3332d8183eae.md) · *ft*
 - [Conservatives’ biggest donor embroiled in alleged racism dispute](ca3a417d-91b6-4fb5-947a-e627b62606f0.md) · *ft*
 - [FirstFT: Stock markets undergo ‘risk reset’ as indices hit new records](606dd5f2-6c97-4564-a70f-daed164788a6.md) · *ft*
 - [Geoff Norcott interviews struggling students on Is University Really Worth It? — TV review](301b8e67-e937-431d-b7c7-d1a0fe5607c1.md) · *ft*
@@ -69,9 +75,11 @@
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](4e0ee882-6eea-454b-9911-60b5b2e114e2.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](4e9e3537-86e5-4935-9591-b21dee08a8b4.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](53bc26fe-e81b-404b-ada8-cf93d26da64b.md) · *ft*
+- [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](58c01d05-5e0f-4038-8e13-9dc63f253b6f.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](5a9d5600-86e7-4eb8-925c-7b63f5da33c5.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](5cf3297c-ab5b-4bb8-96f4-97ab8fb138df.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](62344c3b-a56d-46a6-9b6f-a386ddda3285.md) · *ft*
+- [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](6596b05d-0682-43ec-818e-3c1e12b8deba.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](72931704-4872-49d5-981a-3deb3ed13530.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](7b6789c7-66ef-46dd-8e8d-31d1724a1fc1.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](7d03de3d-3760-40c5-a759-ef44c5a49093.md) · *ft*

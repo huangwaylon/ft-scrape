@@ -1,31 +1,46 @@
 # 2024-03-10
 
-43 articles · [March 2024](../README.md)
+60 articles · [March 2024](../README.md)
 
+- [Joe Biden says Benjamin Netanyahu is ‘hurting Israel’ with high death toll in Gaza](71af0378-82a0-49c0-a68c-3ced557e7c89.md) · *ft*
+- [China’s indebted provinces meet state bankers to discuss debt relief](d91153fd-a1f0-425a-910b-722b1b104150.md) · *markets*
 - [Big companies heed Saudi Arabia’s demand to set up regional HQs](fa7fe23b-388b-435c-afec-d1213a683055.md) · *ft*
+- [Shein’s fast fashion rivals may find stores are their best defence](59c7c432-5827-4bed-a59f-71c3787bd7e6.md) · *lex*
 - [The precarious future facing Brazil’s new boomtowns](1e991b99-3978-4c87-838a-aea6130b6fe5.md) · *markets*
 - [Abrdn cuts jobs, costs and investor confidence](21be5c02-6df6-40a9-9d15-65376ff4780f.md) · *markets*
 - [Ukraine hurries to fill US funding gap](55ae670a-a549-4f97-ab22-271ee470143f.md) · *ft*
+- [Bute Fabrics – a loom with a view](f5d1d759-1c91-4585-967d-349b74fc0a86.md) · *ft*
 - [Four dreamy Greek getaways to book now](9c5fd374-326c-42d4-87c9-8f1feeefe4d0.md) · *ft*
 - [First commercial moon mission will try to revive lander as lunar night ends](4eef5ff5-8f9e-4b0a-93f1-40f80078bfc3.md) · *ft*
 - [How CVC struggled to makeover profits at beauty retailer Douglas](18f785ad-9d8f-4c12-87e7-de461266d230.md) · *markets*
+- [When fiscal rules create a perverse political trade-off](feefdbdf-1092-4356-abe2-085a6dde5ef9.md) · *ft*
 - [Staff in EY’s deals unit hit out at bosses after job cuts and sales slump](4d2f2359-10f7-4265-8bc3-b9faf444d35d.md) · *ft*
 - [The misery of the meeting motormouth](f62f0cba-c0f9-4783-8c49-2bef5852ee63.md) · *ft*
+- [How the crisis at Boeing is threatening a historic Belfast factory](5e74e718-e4cb-47bf-a392-8d836c5047f6.md) · *ft*
+- [Transcript: Swamp Notes — Did Biden’s State of the Union hit the mark?](c493aa20-b924-43ad-bbd3-0e66fa8baa2a.md) · *ft*
 - [Bitcoin rally pushes BlackRock ETF over $10bn in record time](1bb8413e-b974-4e05-933e-7ffedec62bdb.md) · *markets*
 - [The uncertain path to Javier Milei’s promised land](24b6e483-f972-4282-a1ce-3c2106cc50c8.md) · *ft-view*
 - [Biden’s economic rating with voters flatlines despite improving outlook](1e5421cb-5013-420b-823d-9227f5fcba0e.md) · *ft*
+- [US airlines under fire for raising baggage fees again](841a79ee-a020-40fa-a51e-9f01281c1b8a.md) · *markets*
 - [Business deserves clarity on human rights responsibilities](6346879f-8c0a-410b-a1b7-29a4e178bb4c.md) · *ft*
+- [Has US core inflation resumed its decline?](f3d1198f-be9d-4b68-a1aa-b66bb749b8fb.md) · *ft*
 - [UN report accuses Israel of abusing Palestinian prisoners](bee16da9-5204-4d71-beee-4556bf034fe2.md) · *ft*
 - [Rachel Reeves warns of challenge facing Labour if party wins election](ce9682eb-17d4-4465-9971-12a60ce92d1b.md) · *ft*
+- [India strikes free trade deal with countries including Switzerland](f6933d76-d811-4ce7-be8d-832295e4fcfe.md) · *ft*
 - [US airlifts embassy staff out of Haiti as violence escalates](4f8b5193-506c-4048-9c71-d6c356b29d87.md) · *ft*
 - [Latin American development bank to ramp up lending after reforms](38d3b081-0b89-4765-a0fb-63324dd15bcb.md) · *ft*
 - [What to ask future employers about sustainability — and why](dc6a79be-705c-46f4-bb5e-7f6e44f22f59.md) · *markets*
+- [Unethical online experiments risk real world harm](de6ab765-35e9-4146-8527-e82795062173.md) · *technology*
+- [Commercial upstarts tap desire for flexibility with cheaper virtual MBAs](f57dfeb6-8644-46a1-8bcd-19d2deb3d084.md) · *ft*
 - [Schools test new tools for networking in a virtual world](b3829c60-47c9-451e-8fc3-d24854079461.md) · *ft*
 - [Barbie buzz and brand value. Is it real?](63ce6c29-a5b9-4264-8db9-2fa5965a6a51.md) · *ft*
 - [Russian elections and St Patrick’s Day celebrations](96bebcb5-8d3e-4240-b77f-2db676eca93c.md) · *ft*
 - [Former UK prime ministers call for reform of ‘centre’ of government](bb249ae9-373a-4923-814e-c666455c28ca.md) · *ft*
+- [Economics class: China props up renminbi ahead of leadership summit in March](72e3ad5a-8d60-415d-83ee-3ec6e3e3e348.md) · *ft*
+- [Geography class: Warmer, wetter, hotter, drier — February caps unending stretch of record temperatures](abb3e441-c910-4b36-a517-0b451bfd35c3.md) · *ft*
 - [Geography class: Sweden joins ‘Nato lake’ on Moscow’s doorstep](3cd0069e-69f5-4ea7-bc8b-d970c6e317dd.md) · *ft*
 - [EU warned of rising risk of systemic financial shocks from continent warming](fcff8bcc-ed54-4e11-86ed-ef8e74506841.md) · *ft*
+- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](07017270-70be-4933-96fa-f507d993648f.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](085dfae1-7ae3-4a68-ab91-92891286cbf2.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](12e1d990-fad4-4142-bf01-2ecabdfebb86.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](353d8205-4cd3-4237-88ea-9b2f1cd7da08.md) · *equities*
@@ -40,8 +55,10 @@
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](6e624f57-c7d7-4bc5-b9df-8b4665d225dd.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](6efde101-bf34-4caf-8616-d122b87672ad.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](7070fed9-4e04-480a-a49f-ce0cf5634cd4.md) · *ft*
+- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](86ab07b4-33a0-4524-835c-efe4a67413e4.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](a7af3e43-5381-4583-acd3-d7b9527b673b.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](be0be49c-48d4-4703-b3f4-1f059ffa5e96.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](c285abe6-35a7-4684-904c-df537cacc4ff.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](c9d8951c-3a49-4084-8eac-9a92bf4f4af1.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](e960ddce-26a4-45aa-9b41-70c931046ab3.md) · *ft*
+- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](fd956978-432f-42ed-9a6b-50c9100f9bd9.md) · *ft*

@@ -1,18 +1,22 @@
 # 2024-03-04
 
-108 articles · [March 2024](../README.md)
+117 articles · [March 2024](../README.md)
 
 - [Chinese whisky distilleries give western brands a wee dram of local flavour](05171a21-ba79-49c4-8e0f-1e8e6c91548e.md) · *ft*
 - [Letter: Why choice of top science quango boss matters](fb4b371b-2a19-4f6c-9d4d-842b5801a9d9.md) · *ft*
 - [Letter: Up periscope! But Aukus must avoid a western cabal](8cfc32ff-cd4f-4f6d-827f-e52454e42df7.md) · *ft*
+- [Letter: Big Tech is also engaged in territorial expansion](9fbd2c55-004c-4425-8ade-5f9420ec7926.md) · *ft*
 - [Letter: Troubles-era commission offers point of clarification](38ee3a50-5973-4076-b618-8a2fe95cae3c.md) · *ft*
 - [Xi Jinping to resist market pressure to step up China stimulus efforts](2d5817fa-00c7-40d1-bf76-0c5fbdfb23be.md) · *ft*
 - [Politics class: Citizens’ assemblies could help repair our toxic political culture](4c086f22-70b0-446a-976b-bcfb70044f55.md) · *ft*
+- [US High School Economics class: Argentina’s Javier Milei says he doesn’t need congress to save the economy](a4663637-c788-4969-b743-ba662eb6d8aa.md) · *ft*
+- [US High School Economics class: The environmental cost of AI](b9962fbd-a515-428e-a25c-ed14a36a51ad.md) · *ft*
 - [Letter: Reverberations of Japan’s workplace language debate](6410239d-58bd-4900-9096-86e811a70b60.md) · *ft*
 - [Letter: Uber buyback reflects a confidence its best days are yet to come](80f28363-800f-4b4f-a177-b425df1e9991.md) · *ft*
 - [Addison Lee flags drop in bookings from UK financial sector](e08ac020-018f-4ac8-8f2d-2eb9e83dbd30.md) · *ft*
 - [Jeremy Hunt struggles to include big giveaways in his Budget](9e30bb38-1752-498b-9820-8292c8d9559c.md) · *ft*
 - [Lloyds backs fund for local non-profit lenders](b0540a97-7c63-42ed-9dda-8143dd186109.md) · *ft*
+- [What sports could I pitch the Saudis that they aren’t buying up already?](aeea9fa9-3890-46b8-9da6-98d8778c90d0.md) · *ft*
 - [Cracks widen in Israel’s war cabinet](b41a64a6-31b1-4649-ba10-deccb3c85cea.md) · *ft*
 - [Oscars 2024: vote on your favourites](56724d37-7670-42fb-98e0-00ea4a5d7aeb.md) · *ft*
 - [Bayer turns to state lobbying in battle over Roundup weedkiller](37658602-dd17-4411-a451-cbb3de1b06e5.md) · *ft*
@@ -31,6 +35,7 @@
 - [Transcript: Cracks widen in Israel’s war cabinet](f7bfbb6e-1f2d-4343-94b9-8bdc6b229a0b.md) · *ft*
 - [Why app developers think the EU’s first ever Apple fine is ‘a joke’](55505db4-2542-4662-8a20-797ba1474982.md) · *technology*
 - [Farewell, Jacob Rothschild](fb7cd17f-0db4-4b63-a949-b7a69daecf35.md) · *ft*
+- [Quantitative tightening is easy](8a491bf7-4b21-48fc-8ca8-9af12bedfb33.md) · *unhedged* (markets, equities)
 - [FTAV’s further reading](963a9fb5-c920-48d4-8000-6d270eb54f72.md) · *alphaville*
 - [China ‘national team’ ETF buying reaches $57bn this year, says UBS](e0f33d9f-4733-4341-8a84-8b106d8e55b2.md) · *markets*
 - [KPMG fined £1.5mn over audit of M&C Saatchi](e0380587-0bf7-4c3c-86cd-dfd690a61ef2.md) · *markets*
@@ -42,9 +47,11 @@
 - [John Kerry to keep working on climate finance after White House exit](28e8d071-578a-44be-8490-5ffa45daa347.md) · *ft*
 - [Interwar: British Architecture 1919-39 — modern love](0d8973cd-c67a-4a00-bfe9-1ee5109f91bf.md) · *ft*
 - [California primary race reveals splits among Democrats](4d68e0c9-4752-443d-bdac-6a3cbf932fb7.md) · *ft*
+- [How does memory really work?](b80cd0a8-754e-4783-8c7e-ac1cd6d4b8ee.md) · *ft*
 - [Iron ore’s plunge bodes ill for steel demand — and China’s economy](611b2037-41a0-4e72-9d9a-6d6d1e311567.md) · *markets* (lex)
 - [Persistent price pressures in services could delay rate cuts, says BIS](f0868074-0151-41af-9edf-055642322838.md) · *ft*
 - [Apple stand-off tests investor concern over workers’ rights](7b161f44-d1ac-4d7a-95e8-bd8ab5459534.md) · *technology*
+- [Germany dismisses Russia’s claim it is preparing attack as ‘absurd propaganda’](a88cf94d-45f5-4864-a048-eab5449d2c21.md) · *ft*
 - [Germany, France and how not to do deterrence](54b1d958-e111-4f8a-9983-f9f79d997ec6.md) · *ft*
 - [Chess: Oxford vs Cambridge almost level after 151 years](f6f4bd63-bd33-4bb6-bb42-881b03fee550.md) · *ft*
 - [Hard –> soft –> refuelling landing](0d58cb77-c771-4b05-8e7b-fca2a53e4912.md) · *alphaville*
@@ -62,6 +69,7 @@
 - [The banks on the frontline of the remote working battle](3eed1d34-ead9-42fb-8174-f647afbf189d.md) · *ft*
 - [Game designer Lucas Pope on bringing aliens to the table in Mars After Midnight](3bf66fb4-ab36-456f-a400-972fbc302a0e.md) · *technology*
 - [Rishi Sunak’s Rwanda asylum bill suffers defeats in House of Lords](7cfe67c3-4076-45bf-ba84-10352ec0a759.md) · *ft*
+- [German ex-football officials on trial over suspicious 2006 World Cup payments](debfa54c-803f-4339-88b8-1ac4be33b7b3.md) · *ft*
 - [Former DPP criticised by Whitehall appointments watchdog](ce56d9e4-85de-4598-9c62-5b013c02b779.md) · *ft*
 - [Re-merger of Boeing and Spirit AeroSystems pits quality control against value creation](11e6d7f1-47a0-48e8-955b-49dc332463c2.md) · *lex*
 - [Jeremy Hunt’s Budget bind](376fbdf8-705e-45ac-8581-4b8a99dea80f.md) · *ft-view*
@@ -99,6 +107,7 @@
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](81c664f7-30ae-4604-b61e-c5e8906c1f9e.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](93eaf234-09b9-47e5-b70f-f4dff06984bb.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](adc7550a-b002-4e8f-a1c2-1a0804ed086e.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](b13dd736-21a6-449b-9b29-52bea8982096.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](b65392ee-6f11-4a7f-b19a-d5f6f0b0b92e.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](bbff8ad6-fa7d-4d81-835c-8d97ff2cd940.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](bd440544-f14e-49a0-90fa-49410acbbb21.md) · *ft*

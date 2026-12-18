@@ -1,14 +1,17 @@
 # 2024-02-16
 
-99 articles · [February 2024](../README.md)
+123 articles · [February 2024](../README.md)
 
 - [Letter: Don’t blame private equity for child labour violations](bc91baba-a3d0-4826-9390-2fc4dd8af139.md) · *ft*
 - [Letter: Post Office: a case study. But will anything change?](76441513-b88a-4743-8ae1-1e8b36d83038.md) · *ft*
 - [Letter: Always a cap to fit](6acf48a2-483b-4ca2-b2ff-651bd8c94882.md) · *ft*
 - [Letter: Schools progress in poorer states aids global economy](5f8bf360-2b50-4323-9421-baa404e3d4c7.md) · *ft*
 - [FT Crossword: Number 17,657](f993182e-9957-4057-b8b9-81ed8abf5708.md) · *ft*
+- [The German business dilemma in China](50c01dd8-0888-41dd-92b7-369ba80be3b2.md) · *ft*
 - [Letter: Cor­por­ate Korea shares fault for the fer­til­ity crisis](8c6bb9f7-8633-4ee2-bd4b-b91cfe31f69f.md) · *ft*
 - [Letter: WTO and steel sector align carbon counting](94ad7c4d-071b-4718-a68b-263e60efeef2.md) · *ft*
+- [Letter: Expat Hungarian pleads with Orbán to end the grandstanding](84dfd103-922a-4d95-86bf-01cfc1667064.md) · *ft*
+- [Trump Georgia prosecutor hits back at misconduct claims during hearing](302cb6a1-2fb6-40ba-83a9-82bf4c455c23.md) · *ft*
 - [Tories reel as Labour wins two by-elections and Reform UK gains more than 10% of vote](dfe8d8ad-c7fb-49d8-97a4-424363f06bd3.md) · *ft*
 - [UK slips into recession](bf156be6-9a9b-4961-b412-b989aa8c73b0.md) · *ft*
 - [Investors in London Olympic Village warn on risk from fire safety liability](92a196bc-b12f-4463-a715-563008d45c71.md) · *ft*
@@ -18,6 +21,8 @@
 - [Progressives beware: high turnout now favours the right](b3738a2e-7094-4c92-93cc-f2fa340375be.md) · *ft*
 - [How distressed debt brought a billionaire’s satellite empire crashing to earth](6678aaa8-bef7-49a0-aa47-ca849c320dee.md) · *markets*
 - [Jupiter’s compliance team blocked crypto ETP investment](2c40efda-fdaf-4da5-b2de-08d031854bba.md) · *markets*
+- [There’s money in those old Vogues...](96e7323b-d584-4fcb-a4a1-04f65c211c08.md) · *ft*
+- [Should pay be more transparent?](b6ba59f6-0027-4574-a46d-cc93390b4737.md) · *ft*
 - [John Singer Sargent: painter, dressmaker, creative director?](30037e53-d61a-4e0f-8654-06b81c5ced52.md) · *ft*
 - [Ex-Sex Pistol John Lydon: ‘What I do is keep things short, sharp and sweet’](cd5072cc-ee12-4592-9784-d626a422102d.md) · *ft*
 - [Hedge fund stampede into cocoa futures fuels record price jump](563227fe-edfb-40bd-bea9-dc2822ba4f27.md) · *markets*
@@ -29,12 +34,16 @@
 - [Why Nato members are sounding the alarm on Russia’s aggressive posture](83f8a7e9-dd41-4976-be39-cfd2c9b3a899.md) · *ft*
 - [How The Body Shop unravelled in 3 months](0aad9075-c15e-4e37-a683-3dff829e40b1.md) · *markets*
 - [Investors buy European luxury stocks as ‘safer’ play on China’s economy](8aaf66c6-6cc6-4631-9817-7b6fa78e7aab.md) · *markets* (equities)
+- [Pay out or doughnut? FT readers’ bonus secrets](466e8a11-f523-4f70-b299-6496a1aac77b.md) · *ft*
 - [‘Tsunami of cosmetic surgery’ changes face of Iran](220b23f5-408c-4822-ba67-4e337f53a50c.md) · *ft*
 - [Battleground by Christopher Phillips — conflicts that explain the Middle East](97d93f7e-aa94-4e9f-8abc-c0f6ded0af05.md) · *ft*
 - [Is Wall Street’s wealth boom ending?](14ce13f9-2195-4d72-895c-16e884ff98be.md) · *ft*
+- [Where We Come From — how UK rap and grime took over the world](96c5a003-5171-4cf9-9348-9d8f698af1ec.md) · *ft*
 - [You can have justice or peace. But you can hardly ever have both](08fa295a-3ec4-43b3-af16-baf9892a71cb.md) · *ft*
 - [Investors, don’t waste an economic crisis](91778e3b-53b3-4fa6-b9bc-cda7a7201757.md) · *equities*
 - [Coming capex boom will require a shift by investors](60b738a9-d084-4765-887b-6770b901631e.md) · *markets*
+- [Transcript: Asset managers cool on climate group](b518937e-80fa-4bb1-b7b9-824fc828523f.md) · *ft*
+- [Asset managers cool on climate group](b609f921-70b1-442f-8817-7d4a8909c87d.md) · *markets*
 - [Culture Chat: Margaret Atwood, John Grisham and friends write a novel](1b521cb6-6848-4015-be58-ad2b1e113e1b.md) · *ft*
 - [Pakistan’s old guard confronts shock upset to Imran Khan in Punjab heartland](74e278ac-8a4c-4c10-a899-7a16d38f38de.md) · *ft*
 - [Nvidia is nuts, when’s the crash?](0cffec6e-ede8-4513-93b1-bb45f03e6595.md) · *alphaville* (technology)
@@ -42,14 +51,21 @@
 - [FTAV’s further reading](d4737ae4-01e4-4e6c-a2a8-3feca557889c.md) · *alphaville*
 - [Armen Panossian: why the Fed might not cut](0824283f-663e-49c6-a3f4-f28660cd9da5.md) · *unhedged*
 - [NatWest results beat forecasts as new chief confirmed](1a7a9cfd-48b4-4ebd-98fc-2ffb7f747345.md) · *ft*
+- [Australia classifies nickel as a ‘critical’ mineral to protect ailing industry](c498a72f-895c-4845-a774-830cb16f4753.md) · *markets*
 - [British retail sales rebound in January after Christmas slump](6e425d6d-8348-475d-8c1f-ceaf02b56a15.md) · *ft*
 - [Senegal’s top court censures president for postponing election](9cb32af5-c457-435a-932a-1a8d35810b6e.md) · *ft*
+- [Can I erase my wrinkles?](67c3e88d-5504-4691-97e5-3b89d27ed2af.md) · *ft*
 - [Would this make you switch to a DIY hair dye?](75a84e53-5482-442b-bd28-e6d9db9faf24.md) · *ft*
 - [Labour must tread carefully on road towards UK’s clean, green future](5ac61916-fc9b-4c0f-90fa-36d242111a4d.md) · *markets*
 - [How engineered timber can help the housing and climate crises](d1fbf2bf-2124-4a28-a161-8daabed5090b.md) · *ft*
+- [I am a banking customer, hear me roar](c87b6987-c3ac-461f-a21f-57d88d07003f.md) · *ft*
 - [Low-alcohol wines that offer great taste without the headache](9fea314c-4b31-4273-80ed-0208d23d4a46.md) · *ft*
+- [Nick O’Kane: Macquarie’s best-paid manager bows out of ‘millionaires factory’](6d543ea6-a4dc-4d53-bfc3-e314bd1eff8b.md) · *ft*
+- [The new breed of artificial flowers makes friends of faux](aeca7690-c855-405b-97bc-ffbff6e47f1e.md) · *ft*
+- [Does lunar gardening really work or is it promising the moon?](875cb79b-1c47-449e-9d4f-4d056718c899.md) · *ft*
 - [Russian opposition activist Alexei Navalny dies in Arctic prison](9671dcc3-0149-4122-8340-bf04e5a19393.md) · *ft*
 - [FTAV’s Friday charts quiz](dcd56daa-b19b-4b1d-98cf-a51ba6f43276.md) · *alphaville*
+- [Egypt begins building walled enclosure close to Gaza border](c087c48b-0f35-48b6-8ad1-3cf8fa8c27ab.md) · *ft*
 - [London Stock Exchange plots a series of small wins](283b93c9-c130-4999-aa22-c1bd51741bcb.md) · *ft*
 - [Is Ukraine’s future West German?](e08732bf-039d-4b9d-97ac-0aecf6542bf2.md) · *ft*
 - [Convenience stores should make more of themselves](f4246d2f-0a8a-4880-aeb5-42541e12f3ff.md) · *ft*
@@ -61,6 +77,7 @@
 - [‘Modi is supposed to represent all of us’: human rights lawyer Indira Jaising](f5262198-fadf-41e6-833c-987c7cda68ba.md) · *ft*
 - [The crypto lobby’s newest target](10c2525f-76ac-4859-9119-750a1997b6bf.md) · *markets*
 - [RedBird IMI agrees £1.15bn deal for TV and film producer All3Media](b34418ec-b356-493e-abef-58f050845b3c.md) · *ft*
+- [Active managers’ attacks on sustainable passives miss their mark](db819858-2600-41b1-b0bf-a1ada2aaba3d.md) · *markets*
 - [Free reader event: The true cost of childcare](7dec125f-0a5b-4cfa-9ba9-cc4c216897f2.md) · *ft*
 - [Five patients dead after Israeli raid on Gaza hospital, officials say](4ba99af6-fa6d-4955-aac5-8e6d3e117f42.md) · *ft*
 - [Reform UK voter support highlights threat to Rishi Sunak’s right flank](a9a90f5b-a648-4a56-b41e-b19b9f7744af.md) · *ft*
@@ -69,7 +86,9 @@
 - [Isa investors eye overlooked UK stocks and tech](44bd3b05-6d3b-4200-90e0-f4e5277d542b.md) · *markets* (equities)
 - [It’s not just Trump vs Biden, stupid](288838dd-f35c-45e1-90c3-19ad451adde0.md) · *ft*
 - [EDF confident of UK compromise as it reveals €12.9bn Hinkley Point hit](ca24da3e-6db8-40ca-b99a-a1e7f190cc1a.md) · *ft*
+- [Volodymyr Zelenskyy hails Ukraine defence deals with Germany and France](72d8e5a5-36cf-4602-9d60-5bf3be71e55a.md) · *ft*
 - [Reform’s success is not the real story of the by-elections](6ba497d4-f64b-4bcc-8646-b77c4cce8135.md) · *ft*
+- [Adrian Montague to step down as chair of Thames Water’s parent company](81b521ae-bb50-496a-8652-b5a67c16933f.md) · *ft*
 - [Britain’s energy price cap set to fall to 2-year low from April](18158b90-0ad7-4eea-ba10-3a75605f9571.md) · *markets*
 - [EU launches anti-subsidy probe into Chinese train maker](6dbc828f-03bc-4418-bbd0-4ff194d3f830.md) · *ft*
 - [Productivity boost needed to keep inflation low, says ECB policymaker](b20f3e72-5bd9-40b7-9701-d087345071ce.md) · *ft*
@@ -79,10 +98,14 @@
 - [Liberty Global restructures European units in effort to revive shares](91f0800f-034b-4009-b632-8b3c85e37822.md) · *ft*
 - [NatWest’s new chief can start boasting about his bank again](77119444-aa0e-430e-8312-087b0ad47dc5.md) · *lex*
 - [King Lear, Almeida Theatre review — a shattering piece of drama](f01fb8a8-46c1-456e-a9e1-d9dbaca1bd84.md) · *ft*
+- [Goldman Sachs raises CEO David Solomon’s pay 24% despite weaker profits](7746830e-5cd9-4587-aa93-682745915be4.md) · *ft*
+- [Sunflowers are not the only blooms in Van Gogh’s paintings](9690b09f-cfce-4747-8579-96c4ba495cf8.md) · *ft*
 - [Rishi Sunak faces mutinous Tory party after by-election losses](80f99501-dc76-4bd1-9a9e-6729da1a584d.md) · *ft*
 - [World’s biggest tech companies pledge to fight AI-created election ‘deepfakes’](8dcbc162-a0f5-47ce-a2ea-5fb25cb160c5.md) · *technology*
+- [VanEck fined for disclosure failures over ETF promoted by Dave Portnoy](73805b7b-12e1-478c-80d0-33fedd264375.md) · *markets*
 - [Investors’ Chronicle: Pan African Resources, Centrica, Dunelm](26e2263a-27b4-4e2b-95a9-7227b90351a0.md) · *ft*
 - [Directors’ Deals: YouGov founder’s family sells off stock](45869192-4589-4280-ab45-e56615c63b60.md) · *ft*
+- [Jim Ratcliffe could be just what Manchester United needs](4f2dccd2-869b-41d2-a8b6-f59573ea2e73.md) · *ft*
 - [Will UK households enjoy a better year in 2024?](e5341d10-6a1f-4162-be22-d10e2d591d69.md) · *ft*
 - [A week is a long time in politics for Sunak and the Tories](6f1f1dd8-4d54-4221-8449-6aa0b227b7bc.md) · *gillian-tett*
 - [The extraordinary courage of Alexei Navalny](a27d7417-7ad4-4a14-96ab-df614abc642b.md) · *ft-view*
@@ -98,6 +121,7 @@
 - [Letter: IRS is right to avoid allure of unworkable tax schemes](bd148ebf-5647-41b9-969c-fbd2c733cfac.md) · *ft*
 - [Letter: Dating by credit score reflects deep-seated fears](c095dc57-85f5-4bb1-93b8-019c3d794109.md) · *ft*
 - [Letter: Europe’s blind faith in its giant particle accelerator](d8a74991-e79d-4a87-a59f-e564554ab445.md) · *ft*
+- [Letter: What anaesthetists owe to the airline industry](75f8c7c9-11dc-440c-b2c7-469282741697.md) · *ft*
 - [The parable of Soho House](348b9e16-344f-4699-8419-f7e82a5ef17b.md) · *ft*
 - [Sorry, love, One Day your prince will probably not come](72ba2bdd-4e92-4d42-8ddc-82cbd358a52b.md) · *ft*
 - [Transcript: Tories reel from by-election blows](7dfa734c-0f15-421a-bc24-47fe42e96174.md) · *ft*

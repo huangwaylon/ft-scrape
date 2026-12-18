@@ -1,6 +1,6 @@
 # 2024-02-01
 
-144 articles · [February 2024](../README.md)
+151 articles · [February 2024](../README.md)
 
 - [Power-sharing restored in Northern Ireland](945c0f59-8e8c-4ab0-be58-ba6fae913bb6.md) · *ft*
 - [FT Crossword: Number 17,644](7eb23954-c910-4b86-a1ec-91007af45d1a.md) · *ft*
@@ -46,6 +46,7 @@
 - [SK Hynix to build advanced plant in Indiana in boost to US chip self-sufficiency](080fb826-a966-44e7-bae5-7dbf525df1fb.md) · *technology*
 - [Tesla shareholders will vote on moving incorporation to Texas, says Elon Musk](e43d5886-1f65-466d-ba4b-9f7b242a2573.md) · *technology*
 - [Shell raises dividend after second-highest cash flow in its history](6318b455-499c-4b1e-97a1-aa60e48c8e7a.md) · *markets* (equities)
+- [Deutsche Bank pledges to boost dividend and cut jobs](0e5c3e93-7dad-449d-b19f-64c6711370ab.md) · *ft*
 - [Julius Baer’s profits tumble 52% as Signa hit triggers CEO exit](7f779977-186c-4868-9a0b-44aed802b605.md) · *ft*
 - [China chases AI memory and cooling tech heats up](28255b3f-8884-449a-90f0-fc0106cf774e.md) · *technology*
 - [Jeremy Hunt plays down prospect of UK tax cuts](aa17eb1c-9414-4e00-bf22-8fcca1256fcb.md) · *ft*
@@ -62,6 +63,8 @@
 - [‘Benjamin Netanyahu — yes or no?’: the looming choice for Israeli voters](d5693fc7-7c13-4509-a45d-db14423dfe77.md) · *ft*
 - [Why are nuclear power projects so challenging?](6d371375-b7be-4228-a3d5-2ad74f91454a.md) · *ft*
 - [At home with ‘Lehman Trilogy’ playwright Stefano Massini](ecab7159-2f37-41c1-a419-3d4969c38dfa.md) · *ft*
+- [Jamie Oliver Catherine St, London: ‘A brand extension’ — review](31299ac4-b46b-40d6-b0d1-da9d02a64227.md) · *ft*
+- [Eurozone inflation slows to 2.8% in January](0c1f51ff-e42c-4bbc-938a-2cc97c73894a.md) · *ft*
 - [Till the Stars Come Down — wedding drama fizzes with sharp comic observation](7df93ec1-f196-4353-b623-f14f77c883f5.md) · *ft*
 - [Volvo Cars to stop funding Polestar electric sports car business](05075dd8-aec9-453c-9f5d-a2b7a71c3f57.md) · *ft*
 - [A closer look at Joe Biden’s LNG export freeze](01db70dd-c888-4c8e-a181-062a6f9bc53e.md) · *markets*
@@ -70,6 +73,7 @@
 - [Bank of England opens door to rate cuts but calls for ‘more evidence’ of falling inflation](6f6d7cf9-eeb9-45da-a677-39f94ed6ccd3.md) · *ft*
 - [Labour promises not to raise UK corporation tax](55c10274-caf6-4bcf-ae9f-299b730cf6ee.md) · *ft*
 - [Why AI hallucinations can be a good thing](3b88cbd7-e72d-48c7-badc-096006488c36.md) · *technology*
+- [Margo Price lights up London with storytelling gusto and punchy songs — review](27049956-ed2d-442d-a6b1-6e7197f03943.md) · *ft*
 - [Vivendi’s Canal+ offers to buy biggest pay-TV group in Africa](5836d32e-335c-4cb3-b426-95105b245108.md) · *ft*
 - [The water of taps in the age of chemical appetite deduction](287f6faa-48e2-4f32-8137-916c68b68487.md) · *alphaville*
 - [Rediscovered Klimt painting tells a tale of postwar restitution](60e3fac4-1c62-41f1-9c6e-cc4e417d8143.md) · *ft*
@@ -87,6 +91,7 @@
 - [Deutsche Bank pays out to plump up cheap shares](87efa1d6-8ac9-4621-87dc-1e2d1d1ab6a3.md) · *equities*
 - [Bank losses revive fears over US commercial property market](9199361a-06bd-4de2-8b57-f8cef7143dd3.md) · *ft*
 - [Hot property: five homes for sale in the Dolomites, Italy](51a1f3b0-efe5-4f37-b0e7-512fa05220c6.md) · *ft*
+- [Antibiotic resistance is the greatest threat to cancer patients](196fc183-cd54-461c-a3dc-215bfbcd90fa.md) · *ft*
 - [China needs to learn lessons from 1990s Japan](903ec970-4d8e-42c7-86f1-56b3e2afb8ae.md) · *gillian-tett*
 - [Orgasms and vicious amorality as Lady Macbeth of Mtsensk comes to Carnegie Hall](734eef8c-2f67-404b-935d-6f8689aadd1a.md) · *ft*
 - [Four years on and Brexit still isn’t ‘done’](78d3611e-a75f-4cf9-aa74-a6ac829d93b2.md) · *ft*
@@ -133,6 +138,8 @@
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](8cf6c4cf-9a09-456f-9036-fdc0cb4e5c11.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](90f7911d-2449-42e8-a8b4-75b4fe1a959b.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](92ac4aea-640f-45aa-8f99-b6a5c1bf0d1b.md) · *ft*
+- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](9db2d7f8-c72d-4553-a0ce-a1046082a9d9.md) · *ft*
+- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](9ea7a6f4-659c-4c09-9119-d2e818ac2a6b.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](a05954ed-d144-40b8-9ac7-eb331f018654.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](a06e38cd-72ee-40a5-951c-35810f1522d8.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](a25e5ac5-e76e-4350-87c6-520f0fbb7ede.md) · *ft*

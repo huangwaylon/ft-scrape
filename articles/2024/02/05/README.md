@@ -1,6 +1,6 @@
 # 2024-02-05
 
-203 articles · [February 2024](../README.md)
+221 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,647](3063ecb5-091a-42bd-8d12-2d2d31759939.md) · *ft*
 - [Melbourne in 2024: FT Globetrotter’s month-by-month guide to what’s happening](d680c78e-5a94-4bae-811f-92fa55e4993b.md) · *ft*
@@ -27,6 +27,7 @@
 - [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](618d1a91-3a08-4236-94e0-2b3fcd324029.md) · *ft*
 - [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](669cd535-e0ee-4a7b-bf9b-945475639e8e.md) · *ft*
 - [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](66ef2302-fb44-4452-a10c-4fba6e94a2b9.md) · *ft*
+- [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](6714d09b-18f6-4343-ab15-1c225ccb71fe.md) · *ft*
 - [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](76b390dc-633c-454a-aeb7-8d380ae40dd1.md) · *ft*
 - [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](8223780a-5d97-4b86-9147-64d4cb402a0a.md) · *ft*
 - [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](84092a24-e01a-4c6a-9b85-176c46302ce3.md) · *ft*
@@ -52,6 +53,7 @@
 - [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](f11851a3-2a45-4a35-bff2-f6176003dbd7.md) · *ft*
 - [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](f7adf1d0-9d7c-47e0-915b-beab519cfa26.md) · *ft*
 - [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](f8a25d91-c8f9-4a46-bb9a-40b2d037ad78.md) · *ft*
+- [Correction: New York Community Bancorp](9d563495-93a6-4a4f-9325-b51baa9dbe54.md) · *ft*
 - [Letter: US may be heading for a ‘Machiavellian moment’](e8d44005-f8e1-426e-8fd2-dd4889cd76ee.md) · *ft*
 - [Letter: We miss Brexit gains for the trifling inconveniences](5d5e5a2e-38b1-46b5-ac93-b630c861d657.md) · *ft*
 - [Letter: EY story shows futility of workplace surveillance](05df22c7-ca84-4090-b935-0ee673b6f8a2.md) · *ft*
@@ -64,11 +66,14 @@
 - [The message from Riyadh: you have to be on the pitch to score](77e8ca59-ae8d-4d1f-aa08-3ce92b37c09b.md) · *ft*
 - [UK shelves proposed AI copyright code in blow to creative industries](a10866ec-130d-40a3-b62a-978f1202129e.md) · *technology*
 - [British army extends life of ageing battlefield radios as replacement delayed](a7902379-fcbd-4eaf-a164-ea66fcf1cec3.md) · *technology*
+- [Can AI make brainstorming less mind-numbing?](8f99db8f-8565-4168-aae0-6245cafe9538.md) · *technology*
 - [Cash crisis waits for Northern Ireland’s restored executive](b3b42810-38c3-4f4f-bb36-9fcde972c978.md) · *ft*
 - [Geography class: Atmospheric rivers set to hit US west coast](bd5db3d5-452b-49d8-a843-811140ba375d.md) · *ft*
 - [Economics class: UK to ban disposable vapes as Rishi Sunak warns of ‘endemic’ impact on youth](cbc72c16-c189-403c-9965-a46be283cdbd.md) · *ft*
 - [Why everyone is talking about polyamory](e50d60bc-b987-4b0b-af51-83406b0a1ccb.md) · *ft*
 - [Turkey’s central bank chief steps down](b44e19b8-09e4-4ff1-b5f3-f74c1467abfd.md) · *technology*
+- [Container cities: Turkey’s quake zone one year on](8f931f38-7952-44fd-8527-1ef1e402c5e3.md) · *ft*
+- [Queer The Music podcast review — how LGBTQ pop changed the world](d8d3c4a6-2c4f-4c16-88e5-905a38256725.md) · *ft*
 - [Are you anticipating a mid-life windfall?](c3035955-7b56-4bd7-b17c-e203d27ebd02.md) · *ft*
 - [What’s wrong with the Shiller Cape benchmark for markets?](65c8076b-19a2-4f23-a88e-e89c2edcc859.md) · *equities*
 - [Transcript: Turkey’s central bank chief steps down](b106860e-4d81-41e9-827e-7fd6d8cc5ff8.md) · *ft*
@@ -81,6 +86,7 @@
 - [The financier turning China’s noodle joints and karaoke bars into a data gold mine](f749045c-3705-4711-9b39-8513c2a14371.md) · *ft*
 - [The Lancet’s Richard Horton: ‘We’re going to continue to see health as political’](33e41e46-0d5d-480b-ad08-009da434c52f.md) · *ft*
 - [Big Tech boosts profits by $10bn with accounting change to server life estimate](ad2f407c-633a-431e-874b-44df53acc68a.md) · *technology*
+- [What makes Elton tick?](742d49f6-abda-4aad-b30c-f33ca10ddda3.md) · *ft*
 - [The thinking barbarians: how private equity has evolved](e6fd40bb-7399-4b99-926f-1159ced5a40b.md) · *markets*
 - [Donald Tusk’s government moves ahead with plans to sack Poland’s top court judges](a990c360-e1d1-4554-8444-7c81a0159cc9.md) · *ft*
 - [Bill Gates-backed mining company discovers vast Zambian copper deposit](28c36ea0-fd3a-48be-b49c-76fe63b9a0f2.md) · *markets*
@@ -94,9 +100,13 @@
 - [UniCredit to return €8.6bn to shareholders](8221616a-69a2-4c4f-9b0a-022dd06f2af1.md) · *markets* (equities)
 - [Search engine Yandex to sell Russian operations for $5bn](1f965442-e3f9-46dc-ae4d-ef2e05740abf.md) · *ft*
 - [FTAV’s further reading](63a01fb5-4e14-42dd-bfc1-0db1cf364bbb.md) · *alphaville*
+- [Atos shares plunge after IT group cancels rights issue and starts debt talks](9f957975-5732-4a2f-bcb3-3b8dccd03eeb.md) · *technology*
+- [Samsung chair acquitted of stock manipulation and fraud charges](87bff410-8470-43d7-bf1f-57426168e1f1.md) · *technology*
 - [What makes ‘whatever-it-takes’?](212d8437-6829-43cc-a8e3-44af97a6ae1e.md) · *alphaville*
 - [CMC Markets to cut nearly a fifth of its workforce](68118f71-162a-4ec8-bbe9-42615203e9a4.md) · *ft*
+- [Constitutional crisis looms in Senegal after President Macky Sall delays vote](68e1959a-91ec-43d8-9b44-9503a46186d6.md) · *ft*
 - [Learning from Teesworks probe is vital for regional growth](159a101b-6d8c-4014-aa21-24c6f3114e0d.md) · *ft*
+- [Microsoft in deal with Semafor to create news stories with aid of AI chatbot](b521a662-a272-49a1-b76e-3deea4754b76.md) · *technology*
 - [Falling US inflation opens door to rate cuts within months, says OECD](dcf38243-5b65-44ea-a3a6-5b44cf379d41.md) · *ft*
 - [Namibia’s veteran president Hage Geingob dies aged 82](487a2839-d607-4dce-861f-e7ca1f107bff.md) · *ft*
 - [Experts warn of ‘appalling decline’ in child health in UK](ef9231b4-e997-4f5b-afd2-b5f2864ac699.md) · *ft*
@@ -107,9 +117,11 @@
 - [Volodymyr Zelenskyy pledges to shake up Ukraine’s leadership](8c541f09-27d2-4d0c-bee8-731b9744e7c5.md) · *ft*
 - [Novo Nordisk strikes $11bn deal to expand production of weight loss drug](afa63517-457d-449d-a33b-159aa01d0723.md) · *ft*
 - [Signa creditors file criminal complaint with Austrian anti-fraud prosecutors](d40c0c33-fc6c-4975-b3e3-f3d877ce946b.md) · *ft*
+- [Alphabetical Diaries — a self-revelatory quest with Sheila Heti](ac677f89-db5a-4916-a70d-7d16c5fe91f3.md) · *ft*
 - [Ivy League’s Dartmouth College reinstates standardised tests for admissions](3f7c0e8b-8260-49fd-9ea1-acfaabe7a35c.md) · *ft*
 - [Bitcoin ETFs launch promotional blitz after Google allows ads](170630c6-fc2e-43a2-90ca-5d45f4867657.md) · *markets*
 - [Amazon strikes ad data deal with Reach as Google kills off cookies](7979b1a3-ded2-4f27-a563-101920bdb379.md) · *technology*
+- [Can impact investors help us age?](a69f5e62-4c98-44e1-a9b5-cdca396732ad.md) · *ft*
 - [Hertz pauses plans to buy electric vehicles from Polestar this year](b3513ea0-0033-430e-bf71-13406182171d.md) · *ft*
 - [Y2K23’s Y2K moment: Blaming the internet for bank runs](74a7ec7c-cd7e-4e69-8af0-21dead706855.md) · *alphaville*
 - [World No 1 v world champion: Carlsen and Ding to meet this weekend](f11ec684-e81a-4fa7-9025-f4f3c9c94680.md) · *ft*
@@ -126,6 +138,7 @@
 - [The Trump supporters stalked by doubt and conspiracy](a6bc8648-ea36-4c11-8daf-64105b7f3000.md) · *ft*
 - [Emerging markets investors brace for historic election year](90f49e4e-11d4-4bc6-a327-dfe3916fdcf5.md) · *ft*
 - [Caribbean sea sponges indicate faster than expected global warming, study says](3ddedc2d-bf77-4208-8a0b-3544399fe267.md) · *ft*
+- [Between the sheets with beautiful bed linens](74b8df58-053a-42f2-9b92-b9c96265c0ab.md) · *ft*
 - [Why rocketing US mortgage lenders have gone too far, too fast](0f069666-404d-4609-9cd8-51c8c4881bc8.md) · *lex*
 - [Private equity owners pile on debt to pay themselves dividends](956c1f0a-bb53-4982-9c07-b839f3446c2c.md) · *markets*
 - [Russia moves to ban presidential candidate from running against Vladimir Putin](54f3ffa0-78a0-4977-968a-78fa66a70e6a.md) · *ft*
@@ -141,6 +154,7 @@
 - [King Charles diagnosed with cancer](8c6dd30b-d528-40fd-9c95-e41875cfc734.md) · *ft*
 - [Rishi Sunak criticised for accepting £1,000 bet over Rwanda policy](80580e96-3472-4e21-bab6-1b5724fe5559.md) · *ft*
 - [‘Sell Nvidia’](e1beb7a5-6c91-4d7f-bc90-79689774881d.md) · *alphaville* (technology)
+- [Sunak urges Northern Irish executive to focus on ‘day-to-day matters’](6ebd6544-3cf1-4198-960e-f5fea7cb490b.md) · *ft*
 - [McDonald’s says boycotts over Israel-Hamas war have hurt sales](a2b55950-8c5a-4703-a96a-ddf4bbf49157.md) · *ft*
 - [The rise of agricultural populism](37ed3c5b-736a-4ae7-81af-dbedd1d98047.md) · *ft-view*
 - [Red Bull Racing’s Christian Horner faces internal probe](6ee28669-f789-4f1a-86b7-c00b7b41620f.md) · *ft*
@@ -150,6 +164,7 @@
 - [US to ban visas for spyware abusers and manufacturers who sell to them](d09f6845-6a0e-4f2a-90f4-5a48e7171c79.md) · *technology*
 - [ADM’s accounting procedures probed by US prosecutors](1b0ac724-d4d4-4465-9de1-e0b291153f2c.md) · *markets*
 - [Justice system woes undermine London as commercial legal hub, Bar Council warns](d5fbaa00-9a0a-4538-933b-cbc1a174ac5a.md) · *ft*
+- [Pakistan’s political dynasties jockey for power in election lacking Imran Khan](6982fea8-e619-4574-b9ea-fda2abcb684c.md) · *ft*
 - [New York Community Bancorp’s chief risk officer left weeks before big loss](8838c5f3-cfb8-41c6-81b4-f5496122a79b.md) · *ft*
 - [FirstFT: China is on cusp of next-generation chip production](fbea3afe-01c4-42ab-a0cb-5aac581e79c2.md) · *ft*
 - [Bank of England official sees interest rate cuts ahead as ‘reward’ for lower inflation](7a280058-0085-479c-9ba9-8192dd34ebca.md) · *ft*
@@ -191,7 +206,10 @@
 - [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](5f390a5a-9d6d-4f72-a51f-5b5849d265c2.md) · *ft*
 - [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](603800fa-1f4f-4d02-84c4-9ceac5c8d599.md) · *ft*
 - [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](60c92fc8-8e56-4255-bd52-108f56957262.md) · *ft*
+- [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](64bb5cd3-983f-4a62-9d70-3de05a43f6d2.md) · *ft*
+- [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](68110453-49ff-4689-bd1c-aa349e83f3c7.md) · *ft*
 - [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](7b8bbe61-dd44-4c86-abf5-7503a0aa3941.md) · *ft*
+- [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](8871b053-ccdc-41a4-abcb-e872d86c6210.md) · *ft*
 - [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](8add8ee8-12bd-4a59-ae2c-9863b6ce6e45.md) · *ft*
 - [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](8c99b5c5-1cdf-48de-895a-57007cdc930e.md) · *ft*
 - [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](9e327169-18bc-4a3d-8db9-0c58145ce1ff.md) · *ft*

@@ -1,23 +1,48 @@
 # 2024-03-29
 
-19 articles · [March 2024](../README.md)
+44 articles · [March 2024](../README.md)
 
+- [FT Crossword: Number 17,693](cafb4ea2-42b2-4239-9852-aab1acbafd2b.md) · *ft*
+- [Indonesia to accelerate nickel output despite low global prices](ba1e9856-66aa-4082-b6cd-261b798d050f.md) · *markets*
 - [Travel chat: planning a trip this spring? We have tips](d784c1b9-9a58-470f-a2db-7129dce47282.md) · *ft*
+- [Why hedge fund Elliott is locked in a bitter legal fight over AC Milan](e6441740-21a1-4acd-b821-3872905bbc7c.md) · *markets*
 - [UK property market shows hard-learned lessons on leverage](f4ac9a0c-a424-4633-872d-389a5bcd045b.md) · *equities*
+- [Moscow attack survivor: four minutes are ‘a whole lifetime’](d8e74e56-7e5a-4ef2-bb61-780c6cd1ae2f.md) · *ft*
 - [We tend to celebrate buying a home — but selling one can be a joy (and a relief)](c6396f68-fcdb-45b1-9836-81ffb54e9b5f.md) · *ft*
+- [China’s smartphone maker Xiaomi bets on EVs even as Apple pivots](66d178ff-2342-43bf-b955-00c4d2ed6b97.md) · *technology*
 - [Athleisure shares appear out of shape](85b25ae6-0a82-40c1-b5b9-6e0807f5b230.md) · *ft*
 - [Transcript: Sam Bankman-Fried gets 25 years in prison](e38d8333-4f5d-461b-b849-4e902b7bb1e4.md) · *ft*
+- [Home Office sends ‘third country’ removal notices to dozens of British asylum seekers](3ada9779-cff7-4113-a5e9-baec4a730788.md) · *ft*
+- [How to host an Easter banquet](206ea924-9af1-430f-93a1-8c00de28700b.md) · *ft*
+- [Why family-friendly policies don’t boost birth rates](838eeb4e-3bff-4693-990f-ff3446cac9b2.md) · *ft*
+- [Retirement warning highlights fight over finance’s hardest problem](22f3da76-931b-4a29-a4ee-5569f2b3698c.md) · *markets*
 - [Sam Bankman-Fried gets 25 years in prison](a4941a17-677c-4ebe-82df-5df8cc7dd0c7.md) · *ft*
+- [China’s Xi Jinping plays salesman-in-chief in meeting with US CEOs](f70f48ae-d649-4fde-b3c0-c0d8e3bb3391.md) · *ft*
 - [UFC must show it is ready for prime time](40384748-8f4e-428a-a456-acb46f2d5299.md) · *lex*
 - [Weight loss biotech plans IPO as demand builds for anti-obesity treatments](e3c4130d-494d-4f69-b5fe-81833f88caed.md) · *markets*
+- [On This Holy Island: A Modern Pilgrimage Across Britain — travelling deeper, not further](e5a2653e-5093-4033-af02-7d45c0d7c793.md) · *ft*
+- [Grant Thornton’s retired US partners demand bigger payout from private equity sale](46ad8568-6bcd-42e2-86de-a192fefd25a8.md) · *markets*
 - [FTAV’s further reading](b41d50e1-aca1-4f2d-9bb1-79ecbe316c01.md) · *alphaville*
 - [Italy’s births drop to historic low](ad9c108f-32a6-4cb1-8394-fbad78864f4c.md) · *ft*
+- [We must stop the smartphone social experiment on our kids](3da18ca4-2d5a-4a1b-958f-4316d8e60665.md) · *technology*
 - [A Man of Two Faces by Viet Thanh Nguyen— wrestling with dual identity](b6e12f9f-7fc7-4b93-86d7-a5a9cdb210b8.md) · *ft*
 - [Why the renewables market does not work](db2e8d04-982b-4d90-950f-7f8cbeb4bd30.md) · *markets*
 - [FT Weekend Quiz: David Bowie, Hillary Clinton and ‘Peaky Blinders’](f68ed104-23e4-443c-bbd0-227db5f390a6.md) · *ft*
 - [Is global terror making a comeback?](d81f4f0c-05d4-412f-aedd-d9d9eae983d6.md) · *ft*
+- [DUP leader Jeffrey Donaldson resigns after sex offence charges](379b81bd-47a7-4307-aec6-4af6bbb1a0d5.md) · *ft*
 - [Daniel Kahneman, Nobel Prize-winning psychologist, 1934-2024](bcd76311-0bdf-4e53-9af7-2d720a35eaa1.md) · *ft*
+- [Joe Biden vows to keep pushing for release of US reporter held in Russia](213075d6-e20e-47a3-8726-69f289c87c95.md) · *ft*
 - [How religion became entwined with politics](3acd44f3-ceba-41d2-add9-5e52e0f29c8e.md) · *ft-view*
+- [Investors’ Chronicle: Central Asia Metals, Bioventix, Kingfisher](7b72c141-57ad-4fbe-95e2-95d749da8bb0.md) · *ft*
+- [Shohei Ohtani, the baseball superstar under pressure](715cf376-f1c8-4c3c-89dd-5b1d59bcbad6.md) · *ft*
 - [Donald Trump pioneers the leveraged financial donation](6bdb404a-1654-4a50-bf98-47450a541e74.md) · *equities*
+- [Directors’ Deals: Darktrace execs cash out](8343afad-392f-40d8-8707-53f187b00e14.md) · *technology*
 - [The implosion in luxury ecommerce](b8a9f1bc-e29a-4c04-b7a5-fb78d3c79bb3.md) · *ft*
+- [Letter: Cheap food contradictions](7d5f078a-7043-4770-b69e-e692fae1bc68.md) · *ft*
+- [Letter: I’m a convert to change of use for stores and hotels](bf303f12-f5a4-401c-892b-2042bdee26e5.md) · *ft*
+- [Letter: Family never got the best cuts in our butcher’s shop](283bf6c7-1630-4ed4-9429-493688f038bc.md) · *ft*
+- [Letter: Happiness is more than beanbags or pizza Fridays](2887a1eb-63b6-45ff-9d6b-d877e4b08c54.md) · *ft*
 - [Letter: Paris flat price gouging is against spirit of the games](d3458b38-3bd9-4171-93bf-940fed6acd61.md) · *ft*
+- [Correction: central heating advertisement](2634c3e3-c1d1-4a3f-966c-f9b2375f9668.md) · *ft*
+- [Should investors keep riding the US markets runaway train?](156315c6-e5ec-45cf-94cf-c6ab5a2b7f7f.md) · *markets* (equities)
+- [Thames Water bills likely to rise as UK ministers try to save company](ed182b89-6b96-4bfa-96c0-b1c70357861b.md) · *ft*

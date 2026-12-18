@@ -1,6 +1,26 @@
 # 2024-03-16
 
-2 articles · [March 2024](../README.md)
+22 articles · [March 2024](../README.md)
 
+- [FT Crossword: Polymath number 1,274](be38ff2a-9995-4cd4-9b22-3b40714198ac.md) · *ft*
+- [Telecoms groups reroute Red Sea internet traffic after Houthi attacks](bf17fc55-8624-435b-b7dd-bc662a887ba0.md) · *technology*
+- [Bond vigilantes snooze as Treasury market shrugs off vast US borrowing](05933a27-a461-4001-a3dd-43441c623495.md) · *markets*
+- [How John Lewis and M&S are faring in the battle for Middle England](691291f5-48d6-4811-a37a-03e87f66f350.md) · *ft*
+- [Reddit IPO reveals the reality check for Silicon Valley](01d2640e-1f80-4447-90cb-d9aa91c6a01f.md) · *markets* (technology)
+- [Vince Power, music impresario, 1947-2024](f183b906-b74c-45c2-bd79-e35807f6fe4b.md) · *ft*
+- [It’s Spain’s turn for a wine revolution](19926314-4b2e-4a70-ba3f-99a99e4584ac.md) · *ft*
+- [A supersize coffee won’t fix you](cfae8158-8dee-4539-9cf5-8cc5f8d90097.md) · *ft*
 - [Hot rock batteries are coming to Europe — soon](a17961e3-3b5b-4007-8597-21c169748cbb.md) · *lex*
+- [Kaiser Chiefs’ Ricky Wilson: ‘Everything I do ends in disappointment, but that’s not a bad thing’](a25552d7-f703-4703-a298-571bb656baaa.md) · *ft*
+- [House museums #59: Keats House](c9ba5491-6e2b-475b-8d1d-9624d50dcd8f.md) · *ft*
+- [Anna Jones on her favourite vegetarian spots in London](96c06df6-83a3-42b3-aa7e-127855b35e81.md) · *ft*
+- [What crypto (still) gets wrong](10fe3070-c739-495c-941d-fd57f1daafa9.md) · *markets*
+- [Fleet Street’s rotten borough has seized the Telegraph from Abu Dhabi](6fae45ce-5885-4842-8e3c-34b5e19713f2.md) · *ft*
+- [The Opus Dei diaries](53bbc8a8-1c5b-4c6e-8d50-8b7c00ffa5f8.md) · *ft*
+- [Bottom lines: an eclectic selection of chairs and sofas](4c2e5854-6002-4284-b01f-fc3c219e4332.md) · *ft*
+- [Private equity’s plan for rugby](aad6616c-26e1-4f17-8b48-7d0f89e6a43c.md) · *ft*
+- [Britain’s economic gloom has been overdone, says former UK Treasury official](ec550290-79b5-4396-a2bd-d2b50f5813fa.md) · *ft*
 - [Record low US options skew shows investor confidence on stock market rally](7314c9c3-318e-4ed2-935b-1dbfcbe95860.md) · *equities*
+- [India fires starting gun for election campaigning in world’s largest democracy](9fe9f973-f190-40f0-a7d8-fbdff658e700.md) · *ft*
+- [Vaughan Gething wins Welsh Labour leadership contest](7ab2205a-b389-485d-8437-b322684fb910.md) · *ft*
+- [Geography class: Marriage holds key to Japan’s falling births](6f28e003-6b68-40aa-8d1e-43546079f68f.md) · *ft*

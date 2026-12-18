@@ -1,11 +1,13 @@
 # 2024-02-06
 
-137 articles · [February 2024](../README.md)
+147 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,648](fc3089d6-2341-4ee0-9156-b7ea21d31cd8.md) · *ft*
+- [Letter: Great to read a piece that avoids AI jobs dooms­day](812d8ee5-b65d-4d74-9c3a-7f137ff8f7d8.md) · *ft*
 - [China’s growth enigma](bed06ac8-6fe6-4b82-b5c5-652c18e38732.md) · *ft*
 - [UK needs electric car incentives to avoid climate change ‘slow lane’, peers say](911e082d-fc2b-407e-a8eb-eefa3a259645.md) · *ft*
 - [Letter: Plucky El Sal­vador has lot to teach the Anglo­sphere](6398db84-4081-4201-a974-8921a57eb409.md) · *ft*
+- [Letter: Lon­don food mar­ket boss urges Brexit rules rethink](8635b468-f86a-4ff9-a0f0-f3be6cae2094.md) · *ft*
 - [UK retail sales growth slowed in January, industry data shows](a4b97ab4-1aa9-4df3-8b86-9d3efeec2fb3.md) · *ft*
 - [Letter: Impos­ing tar­iffs is the right response to China’s ‘green’ exports](652325fc-c168-4751-9d5e-b7bb19973de8.md) · *ft*
 - [Michelin’s UK and Ireland awards reflect diversity of culinary landscape](5d22788a-1333-4a90-918e-0d73ca9e5223.md) · *ft*
@@ -14,6 +16,7 @@
 - [UK business schools warn student visa change will hit MBA recruitment](88bc0807-e037-41b6-8d9b-8e4eb9f65973.md) · *ft*
 - [12 spring beauty updates to try today](172c3545-d4c6-4605-9659-ac3306308c3d.md) · *ft*
 - [Tax cuts: will they or won’t they?](218d1fad-80f7-4f22-b1fa-50a123981e88.md) · *ft*
+- [The underappreciated style of Yoko Ono](8c4b907e-1d3c-431f-8f82-9b6d6059d137.md) · *ft*
 - [Rising noise levels in markets test investors](9ed35dcf-7cac-41bd-a16e-6a58b8fb8638.md) · *markets* (equities)
 - [Olaf Scholz’s energy policies branded ‘toxic’ by German business chief](b5bf5239-ebd8-4699-bea1-b6a3b60b3de3.md) · *ft*
 - [China on cusp of next-generation chip production despite US curbs](b5e0dba3-689f-4d0e-88f6-673ff4452977.md) · *technology*
@@ -30,6 +33,8 @@
 - [Transcript: Pakistan’s Imran Khan fights an election from jail](eb1828a7-015d-4f07-821a-688ff860c626.md) · *ft*
 - [Conscription is not the answer for Britain to get its military in order](02e870cb-ecc8-4344-ac24-1b7e810eaf78.md) · *ft*
 - [The Italian town where tensions are flaring over migrant workers](45d12b10-1485-4f30-a7c5-1718a11022aa.md) · *ft*
+- [What’s on in Madrid: our month-by-month guide to 2024](90554627-ba73-4d1b-86de-75dd0e06b6f3.md) · *ft*
+- [A game of chicken: Labour vs private equity over taxes](2ef7fa2d-6848-48c6-8a66-8806be870f81.md) · *markets*
 - [Pakistan’s Imran Khan fights an election from jail](70d5d725-8334-4421-b868-9b331f034661.md) · *ft*
 - [Transcript: Tax cuts — will they or won’t they?](9c8685ec-f629-43a5-b577-ee3e132c214e.md) · *ft*
 - [UK tax minister: We must ‘smooth out anomalies’ in the system](50835c45-8e47-481e-8cc9-bd0e81624558.md) · *ft*
@@ -44,6 +49,7 @@
 - [Samantha Cameron is raising the tabard](a64e4b9c-78dc-4870-9c10-ff8be86d82e0.md) · *ft*
 - [The Village Voice: fist fights, gay rights and early battles with Trump](80e665da-6413-4eba-b981-47d9a3549fab.md) · *ft*
 - [Joe Biden blames Donald Trump for sinking US deal to fund Ukraine war effort](bd3b8f97-cb00-4723-866e-8c94900680c3.md) · *ft*
+- [Reddit IPO targets low float and low valuation](2ad92cb2-7ef9-4227-b9bb-2ce7dbbec430.md) · *markets* (lex, technology)
 - [Brussels bows to farmers’ protests by slashing environmental targets](86073030-84c1-471e-93a0-4b696116030a.md) · *ft*
 - [KDDI bets on Japan’s greying shoppers with bid for Lawson convenience stores](9a6271a0-bfc2-45df-855b-62699e3fde77.md) · *ft*
 - [Kwasi Kwarteng to stand down as MP at next UK election](1302af79-4894-4bec-8751-4ead0ae541a9.md) · *ft*
@@ -54,13 +60,16 @@
 - [Eli Lilly calls for scrutiny of rival Novo Nordisk’s deal to expand production of weight-loss drug](bd5fce01-0d4a-4d1e-a77b-609545b12f4a.md) · *ft*
 - [The west shouldn’t beg for its reputation](91713b81-39cc-4f0b-8e40-1747179537ec.md) · *ft*
 - [Big tech will either be fine or probably mostly fine, says Goldman](5fbc2224-1400-416e-8682-c9c86d480e2a.md) · *alphaville* (markets, equities)
+- [Advertising agencies should survive AI-driven disruption](3a579324-012f-4f9a-ae89-d14f764aa0a9.md) · *lex* (technology)
 - [The clock is ticking on the nuclear renaissance](3777fb7f-4e7c-4ced-91b9-8de12a0cd428.md) · *markets*
 - [Adam Neumann seeks to buy WeWork out of bankruptcy](7134ece6-cfae-45fd-a202-75e4f001f584.md) · *technology*
 - [SEC moves to tighten oversight of $26tn Treasury market](2f4b9432-7116-4a0f-ac64-6a9a0219cd3c.md) · *markets*
 - [Are Chinese stocks a value trade or a value trap?](3f7c9eda-1f68-4c3d-9572-b7ce7319506e.md) · *equities*
+- [US appeals court denies Donald Trump immunity in election interference case](247388f8-5b16-49af-bd48-10db07fe215a.md) · *ft*
 - [Wirecard trial’s chief prosecution witness released from jail](b1a4dea7-7375-43d5-b8c9-b54c4293b562.md) · *ft*
 - [Better times are coming for UK mortgage holders](f2d78957-ec26-45cb-b26c-aa75bc9a3901.md) · *alphaville*
 - [White House decision to not replace Asia tsar stokes concern among US allies](063d2ab9-cc33-4902-a651-960c1a2f2996.md) · *ft*
+- [Head of judiciary warns of risks to England’s reputation for legal services](82d06b81-ec17-4c45-bf2d-fbd6d9ce934c.md) · *ft*
 - [Rusalka, Staatsoper Berlin review — eels and out-of-sync singing sink new production](cb4c01d8-88ed-42fb-a3e7-6697bb0ba0fe.md) · *ft*
 - [Liz Truss takes aim at Tories for failing to tackle ‘leftwing extremists’](e7d1c5c3-d2a4-4d9e-b4cf-76313bca0a06.md) · *ft*
 - [Federal Reserve official says hot labour market will not derail plans for interest rate cuts](463a24c3-497f-4fc7-b6f7-7bc1b1a33a70.md) · *ft*
@@ -121,6 +130,7 @@
 - [News updates from February 7: Netanyahu rejects Hamas ceasefire demand, Disney unveils $3bn buyback](7d0ab639-3052-4b88-bff4-4ae5d001a036.md) · *ft*
 - [News updates from February 7: Netanyahu rejects Hamas ceasefire demand, Disney unveils $3bn buyback](7f46a234-9dce-4612-beac-3258486dcc58.md) · *ft*
 - [News updates from February 7: Netanyahu rejects Hamas ceasefire demand, Disney unveils $3bn buyback](866d2f33-d59f-475e-91b3-331130f7f853.md) · *ft*
+- [News updates from February 7: Netanyahu rejects Hamas ceasefire demand, Disney unveils $3bn buyback](8d74a02d-eade-446a-b3fa-393867cf3760.md) · *ft*
 - [News updates from February 7: Netanyahu rejects Hamas ceasefire demand, Disney unveils $3bn buyback](8f350b83-c62c-45c3-a078-d5c25094eddc.md) · *ft*
 - [News updates from February 7: Netanyahu rejects Hamas ceasefire demand, Disney unveils $3bn buyback](9050699d-cab4-4445-a802-adaa287b8a9b.md) · *ft*
 - [News updates from February 7: Netanyahu rejects Hamas ceasefire demand, Disney unveils $3bn buyback](98007858-0a57-49c7-8561-e5c6bbac6e98.md) · *ft*

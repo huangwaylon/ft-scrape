@@ -1,9 +1,10 @@
 # 2024-03-02
 
-25 articles · [March 2024](../README.md)
+26 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,670](c8cb9962-98cf-4019-bb71-9b892c1503f0.md) · *ft*
 - [FT Crossword: Polymath number 1,272](b7bee143-d669-498d-9741-193ec604398f.md) · *ft*
+- [Hunt to set out plans for private companies to trade shares on exchanges](e55a2b5d-3b8b-413d-8a4c-b3732ce7bcd3.md) · *markets*
 - [Poorly performing UK pension plans to face ban on new members](7508d1f3-72a8-40ba-aea5-8f01e99e4bbe.md) · *ft*
 - [Pension funds turn to credit to bolster LDI trades](e7faae72-4d9d-4286-afba-528d4e49ecfc.md) · *markets*
 - [Executive infighting adds to chaos facing the Post Office](fbe2c010-82e8-4f6e-a0c5-76d9761d11f2.md) · *ft*

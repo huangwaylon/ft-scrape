@@ -1,6 +1,6 @@
 # 2024-01-22
 
-174 articles · [January 2024](../README.md)
+176 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,635](6bb07f89-8e26-446b-b4c6-dbc337982761.md) · *ft*
 - [Letter: EU taxonomy misleads investors on what is ‘green’](3d47fa29-72c1-4b52-8674-856cc1154da1.md) · *ft*
@@ -17,6 +17,7 @@
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](324a5fd0-5252-4e9d-9bd4-ce35e1fc26f3.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](36bb6d7f-59e3-4ebb-9a47-cf5d7c8aeb34.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](495e547f-9437-42ae-bd4f-b46c0ada301e.md) · *ft*
+- [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](5959ca23-a551-404e-9de1-300913aadd37.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](66a6a36b-bc50-4ed0-a8a6-87951cfc9a05.md) · *equities*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](67281985-85d2-4ffc-83b3-8f6247d7b770.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](6a5b70a7-d5ac-4dbf-84ec-4921327dd667.md) · *ft*
@@ -129,6 +130,7 @@
 - [Apple pays $12mn antitrust fine into Russia’s state budget](e3e60ffa-5288-4d9c-aa7d-d5296bd5a8fc.md) · *technology*
 - [Nikki Haley lashes out at Donald Trump’s ‘lies’ in last-gasp bid to win primary](ca982b8c-f223-4316-ba15-ffe1ae02d900.md) · *ft*
 - [Voter ID rules could be seen to benefit Tories, says UK elections watchdog](7db6f3f7-d1e7-4c2d-871b-b93e14abf0dd.md) · *ft*
+- [​SEC says false bitcoin post came after phone number was switched](587df5c6-43b7-47df-b283-296ac4a04a26.md) · *markets* (technology)
 - [Rishi Sunak’s Rwanda asylum plan suffers setback in House of Lords](1d13b708-243c-4d8b-816d-abacc05d16f8.md) · *ft*
 - [UK train drivers call off extra walkouts as threat to use anti-strike law dropped](dccc9775-c23e-4ad9-8e40-d39f4538b851.md) · *ft*
 - [Former Fed officials’ trades gave ‘appearance of conflict’ but did not break rules](68971b1d-37d3-45ae-a7d7-c4f03189e416.md) · *markets*

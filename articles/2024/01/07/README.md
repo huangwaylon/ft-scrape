@@ -1,6 +1,6 @@
 # 2024-01-07
 
-87 articles · [January 2024](../README.md)
+89 articles · [January 2024](../README.md)
 
 - [Sunday Number 28: World Puzzle](57a1c157-c51f-4a00-85e7-1ce1d71edcde.md) · *ft*
 - [China’s court database reform stokes fears for transparency in legal sector](665a48d5-2ce0-4661-91c9-6dbebe2e4b9b.md) · *ft*
@@ -57,7 +57,9 @@
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](446f9ee3-7cfb-4aa1-91ca-b7d3f570f0cb.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](4979a64b-bd3e-4372-9c0b-aefd66ddece3.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](4e5c60d5-0b3f-4253-ac45-87def84324e2.md) · *ft*
+- [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](510b3460-372d-41ff-b530-1b7a174a4182.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](51b7f0fe-a7f6-4902-b23e-28d91343aa38.md) · *ft*
+- [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](6427fd07-e753-46c6-a1e2-025061f391ac.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](6894fae1-c891-4d2c-bb5f-211142158bda.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](69e1a80d-acf0-4ee3-a107-81d8ca2b789c.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](6d0b4350-eb62-46f5-92fa-1c0b4903d18a.md) · *ft*

@@ -1,38 +1,78 @@
 # 2024-03-25
 
-34 articles · [March 2024](../README.md)
+74 articles · [March 2024](../README.md)
 
 - [Letter: Trumpian parallels in the annals of Ancient China](40802969-af84-4891-8002-4d42623d6924.md) · *ft*
 - [Letter: Tokenisation — technology that’s not purely disruptive](3c099dbc-2314-4a24-b873-ee8ea8742db4.md) · *ft*
+- [Letter: UK cost of borrowing is higher for a reason](62239a1c-8dc6-4cb2-9404-a4c9a9147c95.md) · *ft*
+- [Letter: In Thatcher’s time, MPs worked much longer hours](1547fc25-32b1-4160-9169-64375cc85b9b.md) · *ft*
+- [BBC to explore third-party deals as it looks to reboot under plan for future](d7d42df7-0345-4207-97f4-6045954b9d5d.md) · *ft*
+- [UK found to offer worst-value housing of advanced economies](bef934b4-7474-4381-8195-447d5346dc1f.md) · *ft*
 - [UK democratic rights under threat, says government adviser on social cohesion](80d3af69-9239-48f6-8393-c9eac7e99ef4.md) · *ft*
+- [Letter: Private jet ad presumably wasn’t aimed at this CEO](ba2e38ef-7ebb-4657-9d65-2f0b8f44432a.md) · *ft*
 - [Letter: Russia is more invested in this war than we are](0d62dc9a-ba6c-4616-a45d-8475a0edd53a.md) · *martin-wolf*
+- [China’s Instagram-like Xiaohongshu makes first profit](1716fcfd-31fd-4dc3-9475-f04283fe3eaf.md) · *technology*
+- [Workplace neurodiversity claims spur companies to seek legal help](29728b03-ffac-49c0-a98b-f1f372328175.md) · *ft*
+- [Financial advisers seek guidance on recommending bitcoin ETFs](8ab6c10b-d8df-4272-91c4-5127d748e7d7.md) · *markets*
 - [Chinese panels power Czech distributor to top of FT 1000 ranking](a2fb7d90-2117-48e4-ad5c-249710c1959a.md) · *ft*
+- [Baltic leaders urge Nato members to bring back conscription](aa03ef7f-7c09-4c8c-b78e-8e3d892dfb14.md) · *ft*
+- [The Butterfly King podcast gives Bulgaria’s wartime monarch wings — review](610dc9a4-2903-416d-b823-362cb51a2a22.md) · *ft*
+- [Martin Margiela: ‘The boundaries between art and fashion are becoming more permeable’](fbaf729a-5b68-4474-bf8f-664bbe893b36.md) · *ft*
 - [Water companies told to install monitors on 7,000 sewage pipes](9a1341bf-8d3b-4d1d-b702-72b80567aad6.md) · *ft*
 - [Meet the fastest growing ETF firms in the US](819b7995-dc9f-4c84-bef0-e9e319cf6497.md) · *markets*
+- [Beware the rise of the everything adviser](b7edda60-e780-409e-a101-bc5a4781ec1b.md) · *ft*
+- [How European investors can ride the bitcoin ETF wave](6543416e-27f2-455a-b42b-7ae87eb9231d.md) · *markets*
 - [A voyage across culinary India — in Tokyo](70595806-84a0-4cbf-8014-6ec1486b5138.md) · *ft*
+- [World’s largest oilfield services group has no plans to leave Russia](8741411f-9d0c-4295-949a-2345fc87730c.md) · *markets*
 - [China steps in to stem outflow from domestically focused ETFs](de48d1db-15b1-4210-a51c-f42b0dbd0db3.md) · *equities*
 - [Transcript: Why you’re never too old for a new hobby](c57ee20a-3041-4c5f-aa65-d5f4079e750b.md) · *ft*
+- [Economics class: Searching in vain for the Laffer curve boost](ac7667c1-61e1-4b25-abdd-7c3e5fc11f14.md) · *ft*
 - [Why the ban on using EU funds for arms could become more flexible](8b726600-ef07-4c97-be58-9e22b38d0dee.md) · *ft*
+- [The smiling crocodile](eca18945-19b5-4f69-a0b1-83e25de73fd7.md) · *markets*
+- [Nissan looks for partnerships to cut electric vehicle costs](8b0e2314-5819-449e-852d-f97b4a4f3fed.md) · *ft*
+- [Geography class: ‘New climate reality’ stretches global freshwater supply](bcf38a23-fba3-404b-b5fd-937c2dfe30f7.md) · *ft*
 - [UK stocks are not all that cheap](80d7f1de-dcb7-46c9-be5a-32b73c9c071e.md) · *unhedged*
+- [Legoland and Madame Tussauds owner to roll out surge pricing](1e58ae1c-5af0-44b4-a077-2512b46a3aad.md) · *ft*
+- [B&Q owner Kingfisher forecasts profits will fall this year](d24b240e-d92b-4cb1-a68c-9deea0f139d5.md) · *ft*
 - [FTAV’s further reading](9360d02a-55fd-45a8-9056-5010641a8341.md) · *alphaville*
+- [GB News risks turning Tories from political force to niche act](d2527415-a2f2-4f12-8090-2d4d6b097c70.md) · *ft*
+- [US High School Economics class: Are there any steaks left to be discovered?](77ff5bbf-be59-478f-a035-12db2fa12a88.md) · *ft*
 - [EU probes Apple, Meta and Alphabet under landmark new law](22ce95a6-e473-4102-a330-f7d02cfb6fd1.md) · *technology*
+- [China and Russia challenge US claim to mineral-rich stretches of seabed](0e550c72-c6b1-42ac-876b-22aa49c2057b.md) · *markets*
 - [Gove forced to dilute plans to cap leasehold ground rents in England and Wales](9b7a4991-2d67-45b5-a4e3-d5f09a44273d.md) · *ft*
+- [Diesel and Margiela owner Renzo Rosso is prioritising product over entertainment](d494f49f-a66f-494c-ab3a-89ee0be872ab.md) · *ft*
 - [Weight-loss drugs will not be the only blockbusters against this silent killer](ca7f39fe-2ac4-4322-8eaa-2688328f39c3.md) · *lex*
 - [UK government ceases to be NatWest’s controlling shareholder](ae505f0e-a8a4-406e-a24a-192555c547cd.md) · *equities*
+- [Ukraine, Gaza and the rise of identity geopolitics](c9173148-22d9-444b-8a8c-b14585a7db26.md) · *ft*
+- [Boeing CEO Dave Calhoun to step down as company battles safety concerns](c064bfd5-ae19-4e3f-9aee-4de1ff7d2fa2.md) · *ft*
 - [US and UK accuse China of cyber attacks on politicians and companies](fc5d781b-47b9-461e-bbdf-b04229d895a3.md) · *technology*
 - [Does DoJ versus Apple signal a market top?](7a1df1cb-4df4-4306-8049-a74243a3f9d0.md) · *technology*
 - [Novo Nordisk in €1bn deal for RNA-based heart disease therapies](07420e71-3bf9-43d0-bfe0-8043f51ad3cc.md) · *ft*
 - [Vladimir Putin blames Islamists for Moscow attack while implicating Ukraine](8284a48a-4100-4ea4-9fdc-e5ea34e0adf1.md) · *ft*
+- [Israel cancels Washington visit after UN resolution demands Gaza ceasefire](d96cafbd-4bb0-4b31-8285-7be53ccd6082.md) · *ft*
 - [Donald Trump’s bond reduced to $175mn in civil fraud case](a3223d98-82ea-40b2-b7c8-40ee4ff7f088.md) · *ft*
+- [Nigeria accuses Binance of tax evasion as detained executive ‘escapes’ custody](feeab797-8e92-4737-8401-699e6ef4d2f0.md) · *markets*
 - [And the non-winner is . . .](a41d09fa-a095-4e06-bae7-66f468e4f6d7.md) · *alphaville*
 - [Property group SBB’s creative refinancing staves off crisis](0054391a-e72c-47db-81e0-4c1f189def18.md) · *markets* (lex)
 - [Opposition candidate poised for triumph in Senegal’s presidential race](6862a82b-1e38-42a5-8503-83634fa88e2c.md) · *ft*
 - [Green investment trusts’ woes harm renewable energy groups](8e9b5a2f-638d-4613-abfa-a5c31c028574.md) · *lex*
 - [Boeing chief’s exit is not enough to lift aerospace group’s shares](8392a56c-e6f8-45a6-8ee7-3bdbc0e5f8db.md) · *lex*
+- [Rates need to calm down](d30137c5-3a71-453b-8a1b-b534f022fe83.md) · *alphaville* (markets)
 - [FirstFT: Larry Fink warns of looming ‘retirement crisis’](70ffe847-50dc-4e65-a419-1e5fbb52a758.md) · *ft*
+- [Baseball star Shohei Ohtani denies illegal betting in first comments on scandal](6d523e83-5d3c-462f-b823-30c4df4394d8.md) · *ft*
+- [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](0218169c-e355-4b41-bd5f-35b9e455d0ac.md) · *ft*
+- [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](04f36706-9df7-4ac5-8cf6-e9e9880d8a84.md) · *ft*
+- [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](10a2333b-afd1-4918-8e2e-0bde3b097ddb.md) · *ft*
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](2605a8c6-9d1d-44fc-81f7-57146d6b8a41.md) · *ft*
+- [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](36790ee4-3528-44a9-9265-dc70c5d26d04.md) · *ft*
+- [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](49192327-555f-4536-ab81-113b48696ece.md) · *ft*
+- [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](4d86e92b-86b1-4e67-88c0-f273122cf203.md) · *ft*
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](9a90ddbb-fda4-43c5-afe8-57bf49dea863.md) · *ft*
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](abfcff42-321b-44e3-8030-aaef0bbd78b2.md) · *ft*
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](cd4cd033-7dc7-47d8-8777-f7a2f2dde13c.md) · *ft*
+- [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](db26fa82-cc75-4654-bacb-b265149b52db.md) · *ft*
+- [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](e8a88314-d38a-48a0-91ea-0919469da958.md) · *ft*
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](f3ced548-f703-43e4-b1b7-fc079840a6c8.md) · *ft*
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](fb5cf53c-637b-44d0-8b8a-6da56cd2f051.md) · *ft*
+- [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](fb729142-6001-4491-acd9-61acb818f6f9.md) · *ft*
+- [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](fd0ba2aa-0ca7-4ee9-bca1-45c868525cd5.md) · *ft*

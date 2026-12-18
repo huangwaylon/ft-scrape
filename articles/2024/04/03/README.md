@@ -1,18 +1,54 @@
 # 2024-04-03
 
-14 articles · [April 2024](../README.md)
+50 articles · [April 2024](../README.md)
 
 - [Letter: Let down by the theatre of the House of Commons](a3d4c58e-8f91-4551-83a2-4bc56a408769.md) · *ft*
+- [Letter: Some non-compete questions for FTC chair](06594696-3efe-4faa-a49a-87549c2303eb.md) · *ft*
+- [Slow Cycling in South Africa](38e5e501-e027-4691-a2d0-30b714c04c68.md) · *ft*
+- [Can Africa one day help feed the world’s growing population?](99958fff-8f69-42ca-b90b-5e2e2677845b.md) · *markets*
 - [Can Rishi Sunak stage the biggest electoral comeback in decades?](54068dcd-925c-48d3-bb7b-3c947ba20cb6.md) · *ft*
 - [The great European banks recovery cannot last](b266e041-6b4c-4207-8b8e-3b18dedb0d81.md) · *equities*
 - [Club-night founder Natasha Slater’s insider guide to Milan after dark](54a18ac2-9c76-450c-82e7-214cf7bf0df0.md) · *ft*
 - [Transcript: Thames Water hits the gutter](30c6c006-2fa7-470d-ab46-561b096d69a9.md) · *ft*
 - [Southern growth spurt creates two-speed eurozone economy](134b686d-1fe9-4dff-90d7-acc257ed672a.md) · *ft*
+- [Thames Water hits the gutter](317b09f3-d4b2-43b7-8f58-a075d25dad85.md) · *ft*
+- [Transcript: A surprising winner in the US-China chip wars](07c7d547-3380-4117-9b79-246bc5ac7ab9.md) · *ft*
 - [Where Tesla departs from the Mag 7](2f409393-accf-4577-8ef9-35e917e58bda.md) · *unhedged*
+- [Mark Rutte’s Nato leadership bid marches on](8f95d7a0-5fd0-4806-871f-b9485d3a38fb.md) · *ft*
+- [Taiwan quake is a reminder of seismic risk to global chip supply](f414ef82-2298-4611-a202-9af42fbf644f.md) · *lex* (technology)
 - [The Jungle Book, Manchester review — Rudyard Kipling’s fables brought to spiky life](50638ca9-e9b0-41be-9108-f39185794703.md) · *ft*
+- [Momo goes vertical](8a24676e-a8af-44d8-8785-ba1b05d3da02.md) · *alphaville* (markets, equities)
+- [Abortion could be Trump’s Waterloo](474af1ea-28e7-43d4-850d-310d37c3a000.md) · *ft*
 - [Is synthetic natural gas any better than the real thing?](8b258277-a8e6-4c99-935f-7788310e7486.md) · *markets*
+- [The $1tn ‘hold-to-maturity’ sleight-of-accounting](2c9eb499-b377-46f2-af30-5c850b7e5bc1.md) · *alphaville*
+- [Why Russian intelligence dismissed US warnings of terror threat](43812009-f7fc-4ddb-85d9-04d8165c7dd1.md) · *ft*
 - [Swiss private banker charged with stealing dirty money from own client](ab72b82a-2d8f-446b-ae23-dd6bb92148c6.md) · *ft*
+- [One in five people in England awaiting NHS care, ONS data shows](05beec21-d51e-4f33-93c9-5d7ab629f6bd.md) · *ft*
 - [Do not blame London for this latest stock market departure](fcfdd495-303c-46ad-9d3d-7138ac6ccfbe.md) · *equities*
 - [The Lex Newsletter: Welcome back](604bbff2-804a-4ff2-b040-99804f2d2846.md) · *lex*
+- [Tory ‘red wall’ seats under threat](769fed97-2a0d-4275-bfd7-94c64459ef64.md) · *ft*
+- [Kirill Gerstein: Music in Time of War album review — high-class performances](48ca6a12-4ad2-467c-a3cc-a1e39d81409d.md) · *ft*
+- [Bridge: Ambitious slam looks set to fail on 4-0 trump break: perfect timing is required](2b4df238-248f-4a14-b1ff-dc6d3b04bc1d.md) · *ft*
+- [Jane Weaver: Love In Constant Spectacle album review — psychedelia meets electro-folk meets romantic indie](0128a49e-bfc5-4e9f-a62d-ba46e932ed24.md) · *ft*
+- [We must mind the maths gap for women](544dbc2b-b3ff-4c2e-bc8f-87c81e531016.md) · *ft*
+- [Labour calls for legal advice on Israel’s conduct in Gaza to be published](c940b6b9-5241-450d-b516-e792809fe833.md) · *ft*
+- [Google considers charging for AI-powered search in big change to business model](2f4bfeb4-6579-4819-9f5f-b3a46ff59ed1.md) · *technology*
 - [FT Crossword: Number 17,699](4080934a-a670-479a-85c3-645f90815280.md) · *ft*
 - [Japan’s start-up spirit awakens](a3c4b789-d40d-4f50-a0fb-8f8b9d76340a.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](07cdea09-6956-494d-bbbc-9fae9b918ec4.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](18cce8cf-5691-4dd1-9bd7-c8c4b5245894.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](21c7c632-462d-4ecd-9e51-4f41e477e6fb.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](3ad59cda-f234-42a7-b1e2-7c14dae096fa.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](3c28f1e8-e46d-4ab4-a8fd-4caaba481516.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](5aac146b-bb01-404c-bb63-c94da29ca13b.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](6468a528-771a-491c-9593-cd287ed68d6a.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](6f133ec1-f58f-48c8-852b-f16144ff2c99.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](7da6dfff-8d6e-40fd-b1fe-d3d9f1cda86e.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](7dc2988e-dbee-4dc9-aab2-57a4464945ae.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](865df161-53fc-4e28-b383-999428800c6c.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](a5b5dcde-a36b-40f5-bc44-ec7b35b5aa04.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](ade51f43-e813-4de3-b08b-72603c0dbe8d.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](afe232ad-3459-4550-8755-1d3f3de37733.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](c2f02cb2-73fa-4134-95b3-9204d8b27a78.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](ee076df0-2a10-49cb-94b0-c9e124343254.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](fc8af7f1-5a04-4fb6-ad0f-d3d6fa7cb378.md) · *ft*

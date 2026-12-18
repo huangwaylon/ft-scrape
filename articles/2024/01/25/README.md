@@ -1,6 +1,6 @@
 # 2024-01-25
 
-154 articles · [January 2024](../README.md)
+164 articles · [January 2024](../README.md)
 
 - [UK car industry ‘back in the game’ after £24bn investment pledged in single year](7279badf-29d1-42b1-ab5c-727b82ad56f3.md) · *ft*
 - [Letter: Labour peers are naive to think Tories will play ball](986c3cc3-97ae-4e5d-b9b8-72d7bb4e8530.md) · *ft*
@@ -12,6 +12,7 @@
 - [Letter: Bank valu­ations would bene­fit from cuts in red tape](0549c77a-d7d7-4bb6-9087-dd87378aaefe.md) · *ft*
 - [In South Korea, a quiet debate over conscription is heating up](c09a0a99-82d3-462d-a333-222dc98c6ebe.md) · *ft*
 - [Regulator blocks expanded production of Boeing’s 737 Max](b1ec3e0e-3154-4637-8982-c66ff429a9e2.md) · *ft*
+- [SK Hynix returns to profit boosted by AI memory chip demand](cdd4ed58-d3ce-4648-87d3-8a4a2eaaf028.md) · *technology*
 - [US High School Economics class: China’s population decline accelerates as economy reaches low growth target](2e15332b-7ba2-4d17-9712-b4142e0373e9.md) · *ft*
 - [UK updates water company insolvency laws amid fears over sector’s finances](378dcb3e-4559-489d-b4f1-f959bd3de920.md) · *ft*
 - [Lithium price plunges on slowing Chinese demand for electric vehicles](0fb27a1a-d149-4d66-87cf-a1e3feecb5e5.md) · *markets*
@@ -21,8 +22,10 @@
 - [Scotch whisky producers toast wealthy drinkers in Asia for defying luxury gloom](cef14007-23d4-447d-97bc-67fdfc92a1f8.md) · *ft*
 - [Women secure higher profile in agriculture](970268ae-24da-4723-8639-f05d744174cb.md) · *ft*
 - [Will no-till farming put paid to the plough?](9b819b0c-663a-46f0-86a8-5e570913317a.md) · *ft*
+- [Expats TV review — Nicole Kidman plays a grief-stricken mother in heartfelt Lulu Wang drama](173d2476-2b37-45e3-9346-6c6c7ce98fce.md) · *ft*
 - [What’s an electronic music duo doing at Hammersmith FC?](2befc40a-d20b-4bb3-ba82-fd3ad1b4fa73.md) · *ft*
 - [‘It’s a rerun’: US cable news struggles for viewers fatigued by politics](d1d7b5fc-5055-4b32-8736-29405dabe3b9.md) · *ft*
+- [SEC should reconsider proposed rules on capital lock-ups](d1eab0f3-f124-4def-8401-35ccc75268de.md) · *markets*
 - [Signa moved more than €300mn to René Benko-linked entities before insolvency](d36dce50-42a0-4197-a829-06f58d708a41.md) · *ft*
 - [US capital rules could narrow bank sector’s transatlantic gulf](d7a088d2-150e-4b3c-92ba-eada02cd430e.md) · *lex*
 - [White House science chief signals US-China co-operation on AI safety](94b9878b-9412-4dbc-83ba-aac2baadafd9.md) · *technology*
@@ -44,6 +47,7 @@
 - [‘Opportunistic’ Chinese lines send ships to serve Red Sea ports](41b3491c-d6b3-4da0-a272-239e51cfd7c6.md) · *ft*
 - [Birmingham pays the price for UK’s infrastructure gap](b9372dd0-be20-400c-8b0a-f3f99c4f44d8.md) · *ft*
 - [In photos: the fight against food deserts in the US south](4acb98b8-2cc3-40a2-b5bc-7bfbb5500a62.md) · *ft*
+- [Biden’s green spending splurge is a hard model to copy](15a13da0-f4b7-4bb2-a009-f699c7603270.md) · *ft*
 - [Aliko Dangote faces toughest political challenge despite opening Nigeria refinery](cd6c0dfa-eafc-4ff2-bcb9-772a6a11be5d.md) · *ft*
 - [Donald Trump warns Nikki Haley’s billionaire backers to halt support](4c5daf6e-f642-4abe-9e0e-8d4ef3121706.md) · *ft*
 - [Transcript: There’s active interest in passive funds](3b785ceb-daa2-4396-9861-abc0026bb5d4.md) · *ft*
@@ -60,6 +64,7 @@
 - [Haleon sells ChapStick lip balm brand for $430mn](3a27551b-dbae-414f-8281-ea00147b3591.md) · *markets*
 - [Net inflows plummet at St James’s Place](f70b402e-4d9d-42ef-8659-4ec43ddf9327.md) · *ft*
 - [Lies, damned lies, and year-on-year inflation rates](13b28a87-4a1d-4a36-b90c-fcbdefc29f48.md) · *ft*
+- [How Britain’s political elite broke the development bargain](efe3f061-f128-42c3-a9dd-e6de655c8478.md) · *ft*
 - [Cafe Kitty, London: ‘Theatrical in all senses’](a196d7d2-5309-41e9-808c-08aaf4bc6b98.md) · *ft*
 - [World Bank unit faces pressure to compensate alleged abuse victims](a9c8d783-3daf-4a8b-9603-2ce2a0323f75.md) · *ft*
 - [China’s food delivery apps could fill up on Beijing’s blessing](45e0796d-1a6e-4fd3-9fcd-3290cc570217.md) · *lex* (technology)
@@ -85,11 +90,13 @@
 - [Just what is Vistra Energy up to in its TRA buyout?](4f9fb446-19c9-4ed6-8df5-b7f2e39eb6f0.md) · *alphaville* (markets)
 - [Jake Sullivan and China’s top diplomat to hold back-channel talks](2e7e5683-6402-454e-b249-14eb85c4d89c.md) · *ft*
 - [Padre Pio film review — Shia LaBeouf gets godly in Abel Ferrara’s unholy mess](bfe6d0f6-c03f-4ef7-9e50-58932c7cdaf7.md) · *ft*
+- [Samsara film review — an entrancingly strange mind trip](1a924617-4a31-48de-ada1-7b11df6e0115.md) · *ft*
 - [The Color Purple film review — musical adaptation of Alice Walker’s novel has pop and crackle](0c2dbf02-a7c6-4b40-a7c5-fb45e4b54c9d.md) · *ft*
 - [Airlines call for accountability over Boeing’s quality problems](6f125c8a-3c44-4c0e-9a64-42518154ba9a.md) · *ft*
 - [Power giant NextEra plays down Republican threat to US climate law](c098917b-e307-4d29-b342-3174dcc6aeeb.md) · *ft*
 - [Hostage deal deadlocked over Israel’s refusal to agree permanent ceasefire](7b7dc2e2-0773-4409-ae07-ddcaea50dee2.md) · *ft*
 - [Brexit is leading to growing Balkanisation for business](61d6679d-ce42-467b-afa4-af6526ada476.md) · *ft*
+- [Business Insider cuts add to new round of news industry lay-offs](e3451415-f2ea-4ce9-8be0-69df4397cdff.md) · *ft*
 - [Signa Holding’s €5bn debt backed by €250mn collateral, says administrator](52dbdee9-a9bb-408c-ad13-6f33cbda2445.md) · *ft*
 - [Apple’s slow-burn approach to products](02066748-97f4-4197-81ef-04311177d610.md) · *technology*
 - [Will politics or economics win out in 2024?](c5a3b5e9-1898-4194-9ba2-794f7d1aa5b1.md) · *gillian-tett*
@@ -99,6 +106,7 @@
 - [More than a quarter of UK employees subject to non-compete clauses](ecd56752-bab1-49aa-a91c-406b1fc83d08.md) · *ft*
 - [French constitutional court rejects parts of Macron’s immigration law](1240bc9d-1e6f-4432-ae91-f8752d95be05.md) · *ft*
 - [Blackstone’s soothsayers must confront questions of its own maturity](268053d4-7932-4d03-ad0f-03f00676c9c8.md) · *markets* (lex)
+- [Virgin Money UK raises bar for executive bonuses](0fe47e14-fc33-4a46-8c6c-bc7ed58394a2.md) · *ft*
 - [Big Tech’s AI partnerships draw inquiry from FTC](6046292f-1c6d-499b-8ed5-7e7c337c5bbd.md) · *technology*
 - [Zimbabwe opposition leader Nelson Chamisa quits ‘hijacked’ party](08aaa76f-e681-4e02-94f4-34c35ee0d164.md) · *ft*
 - [LVMH shares jump as fears of sharp slowdown in luxury sector ease](0594030d-5f0d-4b79-b5c2-ea616cdc03d1.md) · *ft*
@@ -107,8 +115,10 @@
 - [Senior doctors in England reject government’s pay offer](5d15b5bd-bc26-4788-b96f-82333b42ce72.md) · *ft*
 - [Israel asks embassies if they are equipped for ‘security escalation’](88f76de9-4f56-4362-83fc-4d514588ab46.md) · *ft*
 - [Polls and plots: Rishi Sunak buffeted by week of Tory plotting](0ddeaaa6-bc39-4b35-aee7-c32981edc773.md) · *ft*
+- [Urbanisation’s role in the climate crisis is being overlooked](e9ec7f6d-27a4-4533-a4f2-7b91968e1688.md) · *ft*
 - [Eli Lilly’s weight-loss drug set for UK launch ‘within weeks’](09b12fa6-6147-4c5b-9763-6e99b702f036.md) · *ft*
 - [Is the worst over for Bitcoin?](f95a648e-3116-4652-bfc8-34624cce3a6d.md) · *alphaville*
+- [Boardroom games](f47e3a0b-55b5-40ce-bcd6-8c672cc7ddf2.md) · *ft*
 - [Michelle Mone hit by court order on £75mn of assets in NCA fraud probe](e7ef0631-cf37-4051-b7ff-7b6e7bcce55a.md) · *ft*
 - [Transcript: Boardroom games](5671f97b-3f12-4da6-9fb8-9c9b3a895fee.md) · *ft*
 - [FirstFT: Jamie Dimon reshuffles top executives at JPMorgan](1ac0de66-31b6-43bb-b13c-09332a9ccc6f.md) · *gillian-tett*

@@ -1,29 +1,55 @@
 # 2024-03-26
 
-29 articles · [March 2024](../README.md)
+55 articles · [March 2024](../README.md)
 
 - [China’s zombie car plant problem](f1976615-370c-46bf-8919-17a26e03a11d.md) · *ft*
+- [UK pension rules risk ‘finishing off’ remaining defined-benefit plans, MPs warn](a0d5a69e-8b56-44ea-9ba8-0bcc71122113.md) · *ft*
+- [Letter: How advocates for climate action can hurt their cause](2c42f5c0-affb-48f2-b211-979e1ed62544.md) · *ft*
+- [The spring trends to know now](14cb609e-fa31-46eb-9906-27ba58ae3b5c.md) · *ft*
 - [Academics express confidence that they and AI can work together](c4b45048-994d-4ed5-b0d2-cd085a81f6cd.md) · *technology*
+- [How Republicans learnt to love bigger government](b17c31d4-8da3-42c9-8c8a-7e06dad9cf15.md) · *ft*
+- [Jazz musician Daniel Casimir: ‘I’m not setting out to be an activist but it has become that way’](c4de88f2-69f8-439a-a591-ac4c49f04e92.md) · *ft*
+- [Why Russia was caught off guard](2c7df279-5427-457c-8a37-256928364008.md) · *ft*
+- [Transcript: Isa season — how to build tax-free wealth](ce28664f-d68a-453d-a143-af40c23b237e.md) · *ft*
 - [Unwinding British QE may end up costing £100bn. Could that have been avoided?](d5b62867-1663-4986-bb5d-79b8d11925cd.md) · *alphaville*
 - [FTAV’s further reading](c636cd74-fdeb-46a1-93e7-4834e1f73621.md) · *alphaville*
 - [Five ways US growth accelerates](b78df9e6-0569-4821-95df-0a87d3979ca7.md) · *unhedged*
+- [A turning point in central banking](2cbf2116-f18f-492e-8f3f-170bc8402d5f.md) · *ft*
+- [UK grocery inflation drops to pre-Ukraine war level](16bd088f-21ad-407b-a984-8882a49aa669.md) · *ft*
+- [Larry Fink warns retirement crisis looms for ageing world population](38fcdd1f-481a-44b8-8f0d-e1c0a39cdc55.md) · *markets*
 - [Automakers beware: BYD can still afford to cut prices](5b4f5efb-3ee2-40a6-bca2-909f252b5459.md) · *lex*
 - [Amazon hopes anti-obesity drug demand will boost pharmacy business](91df6151-5594-49b3-9631-d65ccfe2f280.md) · *technology*
+- [A ‘critical year’ for the UK’s carbon capture ambitions](ad373118-b2e5-4c1d-b40b-d16a45bb316c.md) · *markets*
+- [Boeing chief must have engineering background, Emirates boss says](fcacc767-5f05-414e-bebc-61c737764e7b.md) · *ft*
 - [Donald Trump has $4.6bn stake in social media group after market debut](99f713a5-71fa-4a28-b1ee-5b6f8998887e.md) · *equities*
 - [UK mobile merger must ring in changes for troubled sector](c1811185-45f9-4eef-85cb-7bbb012a104c.md) · *lex*
+- [Donald Trump gets a cash reprieve — and a new court date](c1abe774-f7e8-4762-9fd6-d8e74f2732b0.md) · *ft*
 - [Visa and Mastercard agree $30bn settlement over US transaction fees](7fd67b7a-fa87-449c-a549-a8f796b305da.md) · *ft*
 - [Mona of the Manor — has Armistead Maupin’s Tales of the City reached a full stop?](d547cecd-3cce-4ffd-bb07-612a45f19d35.md) · *ft*
+- [EY drops appeal against German sanctions over Wirecard audits](ec19d730-1500-4f25-8703-e1f41d6ec6e5.md) · *ft*
+- [Tim Davie calls for BBC licence fee reform](bf012e50-3666-406d-94e7-597c1e70b91f.md) · *ft*
+- [How the Taliban’s return made Afghanistan a hub for global jihadis](0f3f08e0-9e26-4dd5-ab30-0da1c77e15eb.md) · *ft*
 - [Markets and Power in Digital Capitalism — Big Tech’s walled gardens](d0617de3-91bd-45cc-8568-5ea6e063065e.md) · *technology*
 - [Flutter can fight off Disney’s ESPN in US sports betting](6d5dc0b7-109b-46c7-8a21-dfa6edbfc100.md) · *lex*
+- [Venezuela’s Nicolás Maduro thwarts main opposition candidates ahead of election](2906403a-9644-4e7c-adc1-421c1537d15a.md) · *ft*
 - [UK accounting watchdog warns he is ‘sheriff for only half the county’](e60efa09-768b-4f4e-b2fe-5c584b83d55b.md) · *markets*
+- [Rise of the Rōnin review — the fighting is fun but its world is overstuffed](f3887e12-b52f-48dd-bc11-1ba98d3b2422.md) · *ft*
 - [Israel accuses US of hurting hostage talks](74e03ef9-a10a-4229-abf7-a74f762368e5.md) · *ft*
+- [UN expert says Israel committing genocide in Gaza](1490e393-6c09-49d4-9e67-794d8acc6c3a.md) · *ft*
 - [The great British bargain show](f45dd0ab-4663-4648-9b6e-92c54717638c.md) · *markets* (equities)
 - [Transcript: The great British bargain show](a293277d-7701-4d4f-914b-de3b3a008463.md) · *ft*
 - [Crypto group Copper served sushi off partially clad models](eba0ea5b-9d63-4324-9565-943549f38afd.md) · *markets*
+- [CBI admits to using non-disclosure agreements to silence staff](ce27074a-7ee3-4eec-953b-89281f82f49f.md) · *ft*
 - [Chinese-made EVs set to take 25% of European market this year](7e436163-afda-4e7f-8f2b-67d1a12a16d4.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](031d8344-60bc-4b20-b5bd-0e0deb9791e6.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](210a9feb-0ab9-40d0-9cf6-06cd98c5f8b1.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](222a59d7-b674-4f03-a565-fe8004c678ed.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](285fd2c5-de8b-4199-b30d-a93d346d355b.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](306fa5bb-2df2-4b90-a264-d3f764841071.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](3fc926b7-d4dc-44bf-b6c7-7ac706f3a405.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](746d10f8-e475-481d-a8b9-e068916fa8d6.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](752aa04d-38e6-43c4-9a2f-b8bc26bf080a.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](940335ef-9622-4409-bb8a-2a293d2b0e68.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](c3461f8e-a8b9-4634-b665-fc0468957623.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](d474788d-40d9-471a-aa4e-8e0381af124e.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](d74280a3-41aa-4f1c-a641-a3a14cab1d75.md) · *ft*

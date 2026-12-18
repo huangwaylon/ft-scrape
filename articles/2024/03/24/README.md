@@ -1,22 +1,42 @@
 # 2024-03-24
 
-18 articles · [March 2024](../README.md)
+38 articles · [March 2024](../README.md)
 
+- [Crosbie puts Nationwide’s reputation on the line with Virgin Money bet](08b1a1ff-c59c-4937-b2cd-cc3b8eeeab98.md) · *ft*
+- [US investment funds pull $13.3bn from BlackRock in anti-ESG campaign](9306c8f2-530d-45ca-a830-4d26e5a90509.md) · *markets*
 - [EU must wean itself off Russian nuclear fuel, Belgian prime minister says](a36aaae0-ec2e-4cad-ad90-c7cda0220046.md) · *ft*
+- [Robert Icke on directing Ian McKellen as Falstaff: ‘He’s a criminal, not a jolly Santa figure’](c55ccdac-a07d-4d67-ad29-0b34fada1daa.md) · *ft*
 - [Four unmissable photography exhibitions](f7a9f427-ee3b-4160-9c40-e8e952d286a6.md) · *ft*
 - [Lego’s corporate model is key to its brick-by-brick success](200c3695-6e40-4015-abab-9e846088b42d.md) · *lex*
+- [Covid still warps our sense of time](5076e6b9-1be9-44a4-afa8-d0f96ab6afc4.md) · *ft*
+- [Thiel, Bezos and Zuckerberg join parade of insiders selling tech stocks](3bcc3949-0bf6-4f41-bc46-57cbb0df3a7f.md) · *technology*
 - [China blocks use of Intel and AMD chips in government computers](7bf0f79b-dea7-49fa-8253-f678d5acd64a.md) · *technology*
 - [The threat to Netanyahu from Israel’s ultraorthodox army exemption](c35044ef-8c4c-4e56-95ab-e0fe25ed2d60.md) · *ft*
+- [Senegal’s politicians jostle to replace Macky Sall in delayed vote](97e790f5-b510-41e4-855f-5358936e2402.md) · *ft*
+- [Transcript: Swamp Notes — Is Maga good for Biden?](03825c53-9ecd-454a-9b85-c120e20db68c.md) · *ft*
+- [Advent and CVC make joint bid for European pet food business](0f9753e6-1c7f-4448-9dd2-e63b0b63bf0f.md) · *markets*
+- [Prime Paris property with rue la-la](2e8b9a30-c3bb-42ba-bbf3-88fa866f9afe.md) · *ft*
 - [Have the inflows into bitcoin funds dried up?](4cc278fa-01b6-466a-b596-93ad8cfb2e13.md) · *markets*
+- [More than 130 kidnapped children freed in northern Nigeria](986a6b11-a4db-41d2-8ae5-ba64c1f6e56b.md) · *ft*
+- [Four suspects appear in court as Russia mourns concert attack dead](93d072a6-9fb3-4d47-bd8c-4cd5bdb0769b.md) · *ft*
+- [Israel kills and detains hundreds in Gaza hospital raid](5bbfb6c5-d044-44a8-891c-b403db9cef90.md) · *ft*
 - [The world is warming faster than scientists expected](6f858196-0a9c-4f0f-9720-a0a81849a998.md) · *ft-view*
 - [What is the preventive cancer treatment Princess Catherine is receiving?](7910c2da-f936-4edf-8085-45063a04de1a.md) · *ft*
+- [EU to provide €165mn for Tunisian security forces to curb migration](17c4cb4f-410d-49ed-80ce-278ed597dd0a.md) · *ft*
 - [US High School Economics class: Why Swifties, holidaymakers and the hygienic should cheer for surge pricing](4c41e1e5-2efe-4dbc-8ac0-e8247cd3f721.md) · *ft*
+- [UK MPs to be given warnings on threat of Chinese cyber attacks](822a6457-e543-4ab8-8457-1d7402f108c7.md) · *ft*
 - [NHS should ‘seek to use’ private healthcare capacity, Wes Streeting says](f1950c91-617a-46dc-ac36-2ee03d9b1e73.md) · *ft*
+- [Courtroom politics](3fc1ee2b-06a9-4d44-bc89-c0770536be2a.md) · *ft*
 - [FirstFT: US and Japan plan upgrade to security alliance](3a729f77-9e93-4337-a221-eb811518ee61.md) · *ft*
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](2ca04de0-34bf-4f00-bc6a-e96006c19532.md) · *ft*
+- [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](2eac8ab0-9d98-4a01-a651-2eb8658973aa.md) · *ft*
+- [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](3a869ba6-8158-463a-932d-8aed28da092d.md) · *ft*
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](46cbef02-61e5-45d8-862f-cb2246d9d106.md) · *ft*
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](57a1a459-a16d-46a5-aa33-edafeaf0e81d.md) · *ft*
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](72ba0c3b-c95e-4cb1-877f-7ba89a57d953.md) · *ft*
+- [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](944787f6-f95e-482d-9fc2-dd21fb862175.md) · *ft*
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](9d007cbe-3987-4bd7-b09c-2c3c19ef5529.md) · *ft*
+- [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](b531daae-c693-4570-b794-5aaf946ef64a.md) · *ft*
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](c3ba6a41-be2f-467d-a64b-df37ba4417d8.md) · *equities*
+- [Correction: ‘Vegas Strip’ shoulder steak](5a17d9ec-a037-41b8-8044-42d275bc8eef.md) · *ft*
 - [Correction: fusion energy projects](47d15999-89b4-47c5-ab14-40c131f92b75.md) · *ft*

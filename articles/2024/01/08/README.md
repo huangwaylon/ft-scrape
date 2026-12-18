@@ -1,6 +1,6 @@
 # 2024-01-08
 
-150 articles · [January 2024](../README.md)
+151 articles · [January 2024](../README.md)
 
 - [Letter: Here’s a challenge from a professor of econometrics](ef2e9241-c3a5-44e1-b530-37f9732178b9.md) · *ft*
 - [FT Crossword: Number 17,623](3338dad3-b4ff-44ea-8018-b856db24afcf.md) · *ft*
@@ -43,6 +43,7 @@
 - [Cloud giants offer only limited protection to businesses over AI copyright claims](726fd79c-0172-42a6-924b-fb6bc239a2b3.md) · *technology*
 - [Thames Water’s new boss faces task of persuading investors over turnaround plan](fe8f6796-7be8-4778-9f20-26843f7fd319.md) · *ft*
 - [Memo from Miami: the most dynamic culinary destination in the US](69e22ba0-a0bc-492e-a67b-bbe315cf6b8e.md) · *ft*
+- [UK start-up Genomics raises £35mn for advanced genetic testing](53ae7f0e-1f5f-4942-ac67-c6c99a9ad82f.md) · *ft*
 - [A travel guide for visiting all 50 US states](1f650f9d-9e36-4592-a74c-773fc18809e6.md) · *ft*
 - [Football clubs are pouring billions into stadiums](5cbcc973-d3ad-40af-8921-d00a7838e7e6.md) · *ft*
 - [Transcript: A travel guide for visiting all 50 US states](a796ce3e-fc66-4a4e-ba56-c6016a651ca7.md) · *ft*

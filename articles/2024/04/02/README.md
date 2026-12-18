@@ -1,24 +1,38 @@
 # 2024-04-02
 
-31 articles · [April 2024](../README.md)
+54 articles · [April 2024](../README.md)
 
 - [Letter: Housing debate needs to go beyond the numbers](9e8e9f3c-0e9a-4bc1-858e-9edd4479fe2a.md) · *ft*
+- [Letter: Whistleblower ripples from across the pond](1ec30803-5116-4228-808a-32d340817501.md) · *ft*
 - [Letter: If fossil fuel demand falls, supply takes care of itself](96d38244-4f3a-4e70-a9ad-18a4043ec504.md) · *ft*
 - [The Penguin Book of Bengali Short Stories — paradoxes of empire](c3b859b9-3419-4863-80a5-70a82f27c963.md) · *ft*
+- [BC Partners sells IT group Presidio in sign of thaw for private equity deals](e48e4756-981b-4290-b281-b4b28aea510e.md) · *markets* (technology)
+- [Shell appeal against landmark climate ruling kicks off in Dutch court](ac1623a4-d87a-4ad5-9328-59c09f381a8f.md) · *markets*
 - [UK private equity dealmakers earned £5bn in carried interest](c1e20d00-624a-45f8-9047-0e5bd31a9bb2.md) · *markets*
 - [Europe equities are too cheap to ignore](2445a82a-500f-422f-827c-706dc1cd0348.md) · *equities*
 - [Gentlemen’s club famous for ‘nieces’ night’ considers admitting Crispin Odey](c415011c-4219-4c09-a416-242fe5e1fabd.md) · *ft*
 - [Deloitte reverses Covid cuts by expanding office space in London](4c1f7880-485b-4571-97a0-a02950642518.md) · *ft*
 - [Nari Ward, Milan review — Harlem detritus turned into supermassive sculptures](d5ada126-52d9-4f98-af2b-bfcefb0352ab.md) · *ft*
+- [Governments need to take record-keeping seriously in the digital age](1bf2c251-b98f-4f39-be20-70469bcf77b5.md) · *technology*
 - [Ending low pay: how UK business has met demands to boost wages](a72a29a3-d7db-43a2-8145-a83de15b686a.md) · *ft*
 - [Israelis turn on peace activists amid trauma of war](b9626124-168e-436f-9d53-cc17e8775140.md) · *ft*
+- [Transcript: US and UK team up to study AI](1ce79271-1204-4e74-b320-c5a9ed9b8d4f.md) · *ft*
 - [FTAV’s further reading](ba1c8cd5-b117-4e4f-8788-1261ab686f02.md) · *alphaville*
 - [What’s wrong with Apple?](a76a5d2e-359e-4f0a-87d8-7083d96c2b6d.md) · *unhedged*
+- [UK mortgage approvals hit 17-month high, says Bank of England](e209c187-e870-46e2-9308-99a18bf50d0a.md) · *ft*
 - [Xiaomi can still accelerate on its electric car launch](b4d21121-3a37-47b8-a579-7601f2374102.md) · *lex*
 - [Larry Fink’s faith in the power of markets needs some tempering](b2b416f6-877e-43e0-8975-b108fb953459.md) · *lex*
+- [And the winner is…](d200109b-9f7f-48ef-a9ea-ecee4b8d1cd1.md) · *alphaville*
+- [Spain aims to recognise Palestinian statehood by July](13eec547-85db-4bcc-bd1c-07bb33b9bfdf.md) · *ft*
+- [Britain will dislike the Labour government in no time](14697639-5ec7-40e7-a679-3ceef10e7529.md) · *ft*
 - [No Judgement by Lauren Oyler — telling it like it is](ee1c76ec-0cf5-4afb-8019-2e501e02640e.md) · *ft*
 - [Heathrow executive recruited to lead Royal Mail turnaround effort](a5766925-5b5f-49f7-b649-634a284360ff.md) · *ft*
+- [Ajax plans to dismiss chief executive for suspected insider trading](b8a32e9f-9a61-4a6e-a778-ff757aa77e9c.md) · *ft*
+- [EU exits winter with gas storage at record levels](1ddd28cb-0a8b-4dd6-a981-55c0303d78d0.md) · *markets*
+- [Chess: generation battle as world title Candidates starts in Toronto](3dd2b7f6-4f52-4296-b3fd-cad4f6bcf4ec.md) · *ft*
+- [Fix your insolvent UK water utility with this one simple trick](c3000a02-cbbe-4561-9048-ae52638bcec9.md) · *alphaville*
 - [The ‘mother of democracy’ is not in good shape](c0daecb8-ae56-4721-877c-35550e095f39.md) · *ft-view*
+- [Hope and commemoration at the Ukrainian Contemporary Music Festival in New York — review](e345f937-28a0-4718-9b0c-3b54fc070359.md) · *ft*
 - [Home Depot has bet $18bn on US housing market paralysis](46491f3a-2b2b-4019-886d-b3ec178864b2.md) · *lex*
 - [The worst job in investing has finally been filled (for now)](cabb970f-ab37-4677-a345-d0f1080b19b8.md) · *alphaville*
 - [Peru’s president threatened by Rolex watch scandal](4938c2a4-5657-45e9-813b-09d4f2035e6a.md) · *ft*
@@ -26,10 +40,19 @@
 - [JK Rowling will not be prosecuted over online comments, Scottish police say](b289c397-bece-4cf9-9cc5-9e1b4908f3e7.md) · *ft*
 - [Gas pioneer Charif Souki ordered to repay $100mn after loan default](7d6edcf7-2c5d-4d0c-bc47-49e44f67d472.md) · *markets*
 - [Goldman Sachs expands private credit reach with Kennedy Lewis stake](a7c3ef3d-7541-4648-9dc8-5352448b5de7.md) · *markets*
+- [Israel’s consulate assault raises stakes in shadow war with Iran](34ac0176-1094-438f-9362-18c0d271a195.md) · *ft*
 - [The subprime-loan billionaire behind Donald Trump’s $175mn bond](beaae328-ad84-48f8-8d2c-216a0a291498.md) · *ft*
+- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](040ae6e9-29b6-4c4a-9fe2-1a7781f53008.md) · *ft*
+- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](177ccbfc-6885-4745-9688-a1baf9e0f445.md) · *ft*
+- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](2bbd64f2-333b-4ab4-abcc-4e39fc39b7c7.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](2f555b90-7c36-4cf6-8e68-782101d4b5c5.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](46fa1dac-8cd0-453b-a930-c8b1362e13be.md) · *ft*
+- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](703c6400-011c-48a5-91c8-d7d27bbfecbc.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](72c86ace-e1b2-425c-aaac-0e49cf890f68.md) · *ft*
+- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](7916d8e1-fcc9-418b-bb24-1a101bd3d7e4.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](a95ae984-8684-4be8-b7b6-b438d377cfea.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](abd9d248-6056-46f0-a7c5-834285ecdd24.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](acac6e07-de65-49c2-b1b8-a7fb86dfbb0b.md) · *ft*
+- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](b040dbb7-2401-42b4-8a15-9ffc8da34946.md) · *ft*
+- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](ccb051ec-e6bc-4d5b-aafc-3cb72c21a3a2.md) · *ft*
+- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](f14a1488-a200-469a-8c7e-d8c58c690957.md) · *ft*

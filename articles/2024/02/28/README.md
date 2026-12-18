@@ -1,7 +1,9 @@
 # 2024-02-28
 
-115 articles · [February 2024](../README.md)
+131 articles · [February 2024](../README.md)
 
+- [Letter: Farmers can have a whole new role in rural policy](cc417ee5-aabc-46cf-969f-f44db19b48eb.md) · *ft*
+- [FT Crossword: Number 17,667](c0e869c7-c937-4f57-bdca-387d54d21d50.md) · *ft*
 - [Money still owed to sub-postmasters in Post Office scandal](dd186499-579d-4634-b9d2-fb0eb035b161.md) · *ft*
 - [Letter: Liverpool’s links with Chicago’s skyscrapers](208aece2-32a4-4437-a53b-69ae56c9f362.md) · *ft*
 - [MPs rebuke HMRC for ‘unacceptable’ customer service](47e78fe9-1a70-45ed-926d-f5df161a6f33.md) · *ft*
@@ -10,6 +12,7 @@
 - [Letter: Groups that stay in Russia risk complicity in Putin’s war crimes](81db4adf-0b46-4bee-bd02-51e7f9d1b0f2.md) · *ft*
 - [UK set to appoint new ambassador to US as soon as the summer](670a698d-00c3-4f69-b8ce-f1aa2102eb86.md) · *ft*
 - [Vauxhall group tells ministers to do more to convince UK drivers to go electric](7ce5c13e-2395-442b-834f-8d358a0c1b7f.md) · *ft*
+- [Big investors grow nervous about private credit boom](d9cb46ec-4bd4-4041-8aa1-30752ad31189.md) · *markets*
 - [English councils ‘forced to the pawnshop’ in fire sale of assets](9d79cd59-bbfb-4a8c-b62a-b616aed63ffc.md) · *ft*
 - [Should western troops go to Ukraine?](545dff95-c5b7-4618-a697-108e60aa1fdb.md) · *markets*
 - [Filmmaker Radu Jude on Andrew Tate, TikTok and ‘the garbage of civilisation’](997511c1-d23a-46ab-84ee-65da858eef88.md) · *ft*
@@ -17,6 +20,8 @@
 - [Edward Burtynsky at the Saatchi Gallery — awesome beauty of a ravaged planet](7cee21d7-37c9-473e-a046-6e8e2156daae.md) · *ft*
 - [Billionaire Carlos Slim’s unlikely alliance with Mexico’s leftist leader](9f61d2f5-e973-4933-a9ac-1baa9d5e73fe.md) · *ft*
 - [Transcript: Should western troops go to Ukraine?](7b82f1b2-ab95-4908-8d65-ab18d9a0ab28.md) · *ft*
+- [Bank of England says cash still ‘hugely relevant’](4197b85a-d4a1-469b-9d7f-aa424363d506.md) · *markets*
+- [Bayer’s break-up looks inevitable](d75f44c6-35be-49af-88ae-fc93b53d2443.md) · *lex*
 - [The legal fight imperilling a $53bn mega-deal](408d7c8d-e906-44a8-bd69-10232c0706d6.md) · *markets*
 - [ESG funds outperformed peers during Covid stress, finds Esma](1389109e-55eb-47cc-b08f-2532fca35c2c.md) · *markets*
 - [This is not a remake of 1999 for markets](ab9675fb-547f-4a7d-8811-a341843a009e.md) · *markets* (equities)
@@ -24,34 +29,43 @@
 - [CEO comparison — an Amy Hwang cartoon](5caa142a-b751-4e6d-9c1a-359cccdc7578.md) · *ft*
 - [Global tax deal under threat from US politics and fraying consensus](cd88500d-a063-4f15-b6ad-e453a1d8b16d.md) · *ft*
 - [Investments that get my vote in this election year](a9d029c4-ec41-4596-9d10-e33c16d788e1.md) · *markets* (equities)
+- [Signa creditors push to oust management over property fire sale fears](b5d6357a-3d58-4573-93b3-1ce947fb4046.md) · *ft*
 - [Will I get a tax bill on my eBay sales?](65262f38-f7f7-450f-bee1-bba5f4b7bb8e.md) · *ft*
+- [Rodrigues: the far-flung outpost of Mauritius — with far fewer visitors](64865361-4e85-4cab-9def-2589f08a495a.md) · *ft*
 - [Leaked Russian military files reveal criteria for nuclear strike](f18e6e1f-5c3d-4554-aee5-50a730b306b7.md) · *ft*
 - [When Damien Hirst met Château La Coste...](b8cb48ed-024f-4d21-819e-345422e1ede9.md) · *ft*
 - [Emmanuel Macron reaches for ‘whatever it takes’ on Ukraine](00050823-776c-4697-98fc-718d22c7292c.md) · *ft*
+- [Keily Blair, OnlyFans: ‘We are an incredible UK tech success story’](500b97c8-b88b-4da4-a1b9-0d3db01aeed7.md) · *technology*
 - [FirstFT: Apple abandons secretive electric vehicle project](6ac534a4-3837-440a-a4a5-d70b3423b8ba.md) · *ft*
 - [Sam Bankman-Fried pleads for lenient prison sentence after fraud conviction](785a1278-2180-426f-9625-e25b3f8b80d5.md) · *markets*
+- [FTAV’s further reading](e423e2c9-26bd-44cf-9553-8b3be99cffb1.md) · *alphaville*
 - [Uber’s Dara Khosrowshahi defends buyback policy](24f6eb95-45bf-4fd6-9be1-c13d24785ea3.md) · *unhedged*
 - [The pros of the ballooning shadow banking system](ceeaa74c-b03c-481c-ba15-96f233456ab8.md) · *alphaville* (markets)
 - [St James’s Place shares fall 30% as it takes £426mn provision for client refunds](1a5bd8f9-a28e-41d0-b086-a3bcd6b493fb.md) · *markets* (equities)
 - [Don’t bank on office-to-home conversions](cc21df81-ce85-453f-ac39-e3d46efe48fd.md) · *alphaville*
 - [UK landlords hunt for deals in real estate slump](825b5aac-ff47-4011-b5d6-1df7fa135da2.md) · *ft*
 - [Reckitt shares tumble on sales drop and Middle East probe hit](5953af8c-b62a-455b-8602-d25551137cc2.md) · *ft*
+- [John Kerry blasts US investors for scaling back on climate action](513c7c7c-b643-44a5-8589-894bb17e3208.md) · *markets*
+- [Alexei Navalny to be buried in Moscow on Friday](e7e26396-f11f-48ec-b556-1da3640868c3.md) · *ft*
 - [Bridge: fine slam relies on controls, long suits and some decent fortune](1c3c9afe-d8ed-4a3d-87eb-cb058c44cec0.md) · *ft*
 - [Amazon to invest in start-ups that combine AI with robotics](7e0e2565-e2d3-4e86-872c-8810633c63b0.md) · *technology*
 - [The heartland oil refiner fuelling Carl Icahn’s empire](a8f233e0-fd84-4c27-8df9-f416b6c2f340.md) · *markets*
 - [Shein’s London IPO flirtation](4a7280b5-72e1-4622-b7a0-b284efa7705e.md) · *alphaville* (markets)
 - [Daniel Křetínský drops plans to buy Atos unit](280b51da-ff65-4fcd-80a4-1f64167c9001.md) · *ft*
 - [Potato and leek dumplings in agristada — a Honey & Co recipe](a06843f9-6c9f-4eaf-ae42-1940a6f4acdf.md) · *ft*
+- [America’s booming year from hell](fa5dec4d-ed82-42f1-93f1-6555b812baf4.md) · *ft*
 - [Direct Line rebuffs £3.1bn offer from Belgian insurer Ageas](388b6d13-a602-4145-b1fd-51eb060d7e17.md) · *ft*
 - [What Notting Hill reveals about the architecture of inequality](88abd666-8ec7-43a6-a076-f762243cde8a.md) · *ft*
 - [Share of patients hit by long NHS waits in England five times higher than decade ago](5e8bb796-61eb-4b6b-a207-30a35eb83c89.md) · *ft*
 - [Eurostat vs Eurostat stats](d82707cb-ecda-437f-97dc-7d730a3a64d2.md) · *alphaville*
 - [The US art market is a sanctions black hole](ad219082-9af7-4154-a779-4a8db54e2fa2.md) · *ft*
 - [Just Eat Takeaway books €1.5bn impairment charge as acquisition costs bite](e679bc2f-381e-48d7-9f9c-5e95400b8a2a.md) · *technology*
+- [It can still get worse for St James’s Place](3dbbdbb8-0abc-4d96-acb7-780de5d18fe8.md) · *lex*
 - [Amanda Staveley in court bid to prevent shipping tycoon from pushing her into bankruptcy](2f563e5b-3475-48f8-bccb-08350f06ea8e.md) · *ft*
 - [UK law about N Ireland ‘Troubles’ breaches human rights, court rules](601f5c06-0834-4943-ab9d-245b9c1e10c7.md) · *ft*
 - [Disney strikes $8.5bn deal to merge India business with Reliance Industries](7ed726a9-db2c-4ce9-ab3d-397cf2b96212.md) · *ft*
 - [Double Feature — John Logan’s drama explores power and art in filmmaking](ede395e9-c3cc-432a-8046-53288ca198dd.md) · *ft*
+- [Bitcoin price tops $60,000 for first time since 2021](5fb04e8a-6939-43ae-9a47-be81ea75b1a1.md) · *markets*
 - [Chris Potter: Eagle’s Point album review — beautifully poised modern jazz](e10a9687-fe35-4487-ac6c-6d40e1474058.md) · *ft*
 - [Liam Gallagher and John Squire album review — by-the-numbers rock and roll](4f47b597-2609-4414-b7e8-bcd3f5f16416.md) · *ft*
 - [The Lex Newsletter: Europe’s multi-front struggle with Chinese imports](5a520d56-ed5c-439a-a43f-f3fba33f3663.md) · *lex*
@@ -69,6 +83,7 @@
 - [Turkish stocks soar in world-leading rally as ‘tech mania’ grips market](ed484219-a03b-497e-bf17-4e9482a8e31e.md) · *equities*
 - [The environmental cost of AI](323299dc-d9d5-482e-9442-f4516f6753f0.md) · *ft-view* (technology)
 - [Hamas chief calls for march on al-Aqsa mosque as hostage talks struggle](d91c9aec-ce75-44e8-b36a-079d214152fb.md) · *ft*
+- [UK Post Office sought to double chief executive’s pay package](30446110-1ccb-4c0b-b7bc-d413c093c310.md) · *ft*
 - [Jeremy Hunt considers scrapping ‘non-dom’ tax status at the Budget](c2d56d45-c061-4d5a-bf4f-1eddd1fa7d25.md) · *ft*
 - [Wealthy Britons’ spending habits make it harder to curb inflation, BoE official says](c8f3fe50-ad81-49eb-8d64-fd1dae4bfcb2.md) · *ft*
 - [Elliott Management named in suit blasting ‘sweetheart’ activist deal](dd4dd1c1-8542-4ed4-97b0-c5517944250f.md) · *ft*
@@ -84,6 +99,7 @@
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](0b2a3c3b-f15a-48f6-a5b8-791e6de8a693.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](12362503-fd56-4f31-83f2-4b03b9e9c0d5.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](19961228-b7eb-4cb9-964f-ca979cd67678.md) · *ft*
+- [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](1c05cd18-2a00-445d-b501-2141783f0ed2.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](28047cb7-c7b3-4ebc-ba11-2d5708afa746.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](2e417e26-4409-4b0f-8e6a-5259ed1dedde.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](2e5b2fa8-5f81-4aae-9090-a907c270db94.md) · *ft*
