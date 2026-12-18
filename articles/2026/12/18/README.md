@@ -1,6 +1,6 @@
 # 2026-12-18
 
-50 articles · [December 2026](../README.md)
+56 articles · [December 2026](../README.md)
 
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
 - [Trump’s allies turn on each other as president’s grip on Washington slips](21a741bb-3548-47b0-8753-bcb5710b305b.md) · *home*
@@ -51,4 +51,10 @@
 - [EU targets Netflix in crackdown on British loophole](7b0157ce-0cc3-42ec-a57b-2dbc3b16f665.md) · *home*
 - [Why does Andy Burnham want to scrap the House of Lords?](be1c01b7-f3ee-4900-a9ae-eda9f933087c.md) · *world*
 - [Kering boss Luca de Meo turns on Gucci staff in blistering town hall](a76046bd-fc1e-48d1-8959-b754f6ae3f48.md) · *home*
+- [When it comes to stocks, ‘growth’ and ‘value’ are just labels](1861fc7f-8cfc-46c8-be58-108774c687ca.md) · *markets*
 - [Can mavericks rescue the high street with housing?](4b8632cf-8d5b-412a-a044-8820b9600039.md) · *world*
+- [What the G20 actually had to say about climate and clean energy](cdc489dc-eedb-47c5-a716-c49964cdc9a9.md) · *companies*
+- [Historic aluminium squeeze on the LME drives up costs for manufacturers](e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc.md) · *home*
+- [UK government drops clean energy target](35337ffd-5194-454c-b5f1-bfc4f22f4538.md) · *world*
+- [Publishing boss Joanna Prior: books are ‘ridiculously resilient’](05b34173-652d-46b3-ae29-91f6720a696d.md) · *companies*
+- [FT People of the Year: Dario and Daniela Amodei](879ec638-f7ff-43f3-9409-ca734c639a0a.md) · *home*

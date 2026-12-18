@@ -2675,5 +2675,61 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "879ec638-f7ff-43f3-9409-ca734c639a0a": {
+    "firstSeen": "2026-12-18T13:15:15.369Z",
+    "feed": "home",
+    "title": "FT People of the Year: Dario and Daniela Amodei",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc": {
+    "firstSeen": "2026-12-18T13:15:15.369Z",
+    "feed": "home",
+    "title": "Historic aluminium squeeze on the LME drives up costs for manufacturers",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "35337ffd-5194-454c-b5f1-bfc4f22f4538": {
+    "firstSeen": "2026-12-18T13:15:15.369Z",
+    "feed": "world",
+    "title": "UK government drops clean energy target",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "05b34173-652d-46b3-ae29-91f6720a696d": {
+    "firstSeen": "2026-12-18T13:15:15.369Z",
+    "feed": "companies",
+    "title": "Publishing boss Joanna Prior: books are ‘ridiculously resilient’",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "cdc489dc-eedb-47c5-a716-c49964cdc9a9": {
+    "firstSeen": "2026-12-18T13:15:15.369Z",
+    "feed": "companies",
+    "title": "What the G20 actually had to say about climate and clean energy",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "9662c4a1-b4af-405f-b1e5-65d3471a57a7": {
+    "firstSeen": "2026-12-18T13:15:15.369Z",
+    "feed": "markets",
+    "title": "Scott Bessent’s ‘stealth QE’ is going into overdrive",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "1861fc7f-8cfc-46c8-be58-108774c687ca": {
+    "firstSeen": "2026-12-18T13:15:15.369Z",
+    "feed": "markets",
+    "title": "When it comes to stocks, ‘growth’ and ‘value’ are just labels",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
