@@ -1,6 +1,6 @@
 # 2026-12-18
 
-40 articles · [December 2026](../README.md)
+45 articles · [December 2026](../README.md)
 
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
 - [Trump’s allies turn on each other as president’s grip on Washington slips](21a741bb-3548-47b0-8753-bcb5710b305b.md) · *home*
@@ -42,3 +42,8 @@
 - [India’s Motel 6 owner Oyo goes public on third attempt](2c5b609a-9b2b-4d54-8bb2-efe3c709c715.md) · *world*
 - [‘Grand Theft Auto VI’ release helps drive unexpected rise in British retail sales](d1f5b15b-8c13-4bec-b45e-6bd25a439330.md) · *world*
 - [Japan approves sweeping defence overhaul to combat rising threats](6692743e-56d1-4f27-9b7e-f1ea9cd19da5.md) · *home*
+- [Apocalypse now — inside the hidden churches of Peru](af4d0802-860b-4def-9b1a-ef2b85e5b3eb.md) · *world*
+- [Andy Burnham’s 10-year plan presumes the state knows best](c6983414-0644-4fad-87ef-e5644279a7f6.md) · *world*
+- [Bank of Japan raises rates amid inflation pressure and yen weakness](71e0f823-6fbe-4731-b1f7-c0f290ac9b8b.md) · *world*
+- [Andy Burnham defends plan to scrap House of Lords](82152eaf-9cab-48fd-8941-088f99742fec.md) · *world*
+- [Germany is emerging from a multiyear slump, says Bundesbank](372abac8-5cb2-4814-a9b8-ae8981321689.md) · *world*

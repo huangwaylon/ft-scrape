@@ -2595,5 +2595,45 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "372abac8-5cb2-4814-a9b8-ae8981321689": {
+    "firstSeen": "2026-12-18T10:15:04.278Z",
+    "feed": "world",
+    "title": "Germany is emerging from a multiyear slump, says Bundesbank",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "82152eaf-9cab-48fd-8941-088f99742fec": {
+    "firstSeen": "2026-12-18T10:15:04.278Z",
+    "feed": "world",
+    "title": "Burnham defends plan to scrap House of Lords",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "71e0f823-6fbe-4731-b1f7-c0f290ac9b8b": {
+    "firstSeen": "2026-12-18T10:15:04.278Z",
+    "feed": "world",
+    "title": "Bank of Japan raises rates amid inflation pressure and yen weakness",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "c6983414-0644-4fad-87ef-e5644279a7f6": {
+    "firstSeen": "2026-12-18T10:15:04.278Z",
+    "feed": "world",
+    "title": "Burnham’s 10-year plan presumes the state knows best",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "af4d0802-860b-4def-9b1a-ef2b85e5b3eb": {
+    "firstSeen": "2026-12-18T10:15:04.278Z",
+    "feed": "world",
+    "title": "Apocalypse now — inside the hidden churches of Peru",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
