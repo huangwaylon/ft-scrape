@@ -1,34 +1,51 @@
 # 2023-12-26
 
-31 articles · [December 2023](../README.md)
+48 articles · [December 2023](../README.md)
 
+- [FT Crossword: Number 17,611](068f9b26-63fa-4c57-a5de-1e0c989fdb53.md) · *ft*
 - [Number of first-time UK housebuyers heads for 10-year low](db1a287d-8729-44bf-b466-310cf1ff1d18.md) · *ft*
 - [Pakistan steps up tax evasion crackdown: pay up or lose your phone](ffb77638-4b22-4a90-9676-6d5259184543.md) · *ft*
+- [Transcript: Episode 8 — The Red Notebook](3ccaf50c-f813-4883-9325-863aea9cc0b6.md) · *ft*
 - [Porsche reckons with history of forgotten Jewish co-founder](851667d4-78a6-456c-b325-f0810bbfdcd0.md) · *ft*
+- [Brazil environment minister demands ‘ceiling’ on oil production](0a1745ef-39f2-45ad-a5ef-d89b96d039db.md) · *markets*
 - [The soft power of the blouson jacket](0085b59e-38d8-4c54-8d4f-a7f616a68e27.md) · *ft*
+- [Midsized US accounting firms retreat from public company audits](4574acd9-8995-411d-8530-a925f5ba91d2.md) · *markets*
 - [Fed rate pivot leaves stocks and bonds with ‘no room for error’](af5570f2-7041-459e-9348-adaf83e82595.md) · *markets* (equities)
 - [Year in a word: Magnificent Seven](ba909fe4-955c-4943-a179-273dd4908bcd.md) · *markets* (equities, technology)
+- [Saffron supplies dry up as climate change shrivels Iran’s ‘desert gold’](418a677c-8eaf-4537-9dd6-6ba311cb35ae.md) · *markets*
+- [The art of superforecasting: how FT readers fared against the experts in 2023](e56d9709-025a-4c29-8d44-f08c0b7a9d2d.md) · *ft*
 - [Banks shed 60,000 jobs in one of worst years for cuts since financial crisis](cbc6e15d-3c63-49af-9f98-ef8f478431bd.md) · *ft*
+- [Eurozone set for weak growth next year, say economists](395e8684-a354-4e19-bd09-85b9d98868ef.md) · *ft*
 - [My favourite things of 2023, from Paris to Cairo to Spitalfields](21b91f3c-589a-45f0-a3e5-37bb0f79939d.md) · *ft*
 - [How anti-obesity drugs built the world’s largest charitable foundation](69324884-a626-4787-a4ce-aece410d1dcc.md) · *ft*
 - [European plans for battery supply chain face delays as US lures components producers](025e619f-79c5-4eed-9a79-66997f925dd4.md) · *markets*
 - [The great speculative era on markets is hard to kill](4c93f25a-bf97-4d88-9fb5-b33c554c0e9e.md) · *markets* (equities)
+- [Varroa mite parasites provide lesson for company directors](c09c03a6-3eec-4e4d-8d42-8a931a451697.md) · *ft*
 - [Nike challenger Anta faces fresh rivals in Chinese sportswear race](d6b77f62-bb6a-4742-a306-a72dec6d15df.md) · *ft*
+- [Hot Money: The New Narcos](db5c140c-4b80-43e9-9d94-4a825c6cf47c.md) · *ft*
 - [How to sort out your financial life in 2024](59efa5ea-c5ba-44a9-866f-563a25984dba.md) · *ft*
+- [FirstFT: Banks reverse post-pandemic hiring spree with 60,000 job cuts in 2023](3bd80715-63de-492f-abde-5b49d9f6d966.md) · *ft*
+- [Transcript: How to sort out your financial life in 2024](77d47c1e-99c7-49d9-b229-3e2f5e4859fb.md) · *ft*
 - [Russian opposition leader Alexei Navalny located in Arctic penal colony](43d026ac-ceb1-4a7d-810a-d60097ba6672.md) · *ft*
 - [Financial services: turbulent bond market tests system](198ab2f6-f3f9-412e-a6b2-c35ac855be51.md) · *markets* (lex)
+- [Financial services: stubborn discount marks UK stock market’s diminished appeal](3389cfd5-90c3-4d80-b846-383a88833c24.md) · *markets* (equities, lex)
 - [Worrying about your festive BMI? You may not need to](2f8c885e-4024-4e8a-87ab-fa245b21097d.md) · *ft*
 - [At least 160 villagers killed by bandits in central Nigeria](9adc2cdd-4516-4533-9a17-9625651ba977.md) · *ft*
 - [Ukraine destroys Russian landing ship in further blow to Black Sea fleet](13c65bd4-59ad-4ada-bbc0-c5849fd9e656.md) · *technology*
 - [Financial services: beta keep an eye on bank depositors](b44df8a2-a386-4a18-91bd-163bffd7417b.md) · *lex*
 - [Who wants to be a modern CEO?](1a63c186-5f46-4dac-b273-c9e41de6b002.md) · *ft-view*
+- [AstraZeneca set to make one of its first acquisitions in China](42ab62e9-f9b7-48f0-ac72-a9caf925a65d.md) · *ft*
+- [Financial services: bank runs stoke accounting debate](28217a36-9f0e-490a-a008-6c2b41e98f21.md) · *markets* (lex)
 - [Serbia opposition plans further protests against ‘stolen’ election](96f54c08-d363-4bfb-951e-4ced18faeaa9.md) · *ft*
 - [Financial services: pricing the risk of equities and long-term debt](9b504b4a-62d9-49df-a4f5-b899f92739ba.md) · *markets* (equities, lex)
 - [What unionists could learn from Ireland’s nationalists](b84dbcb2-e720-463b-b23b-69d4f9b40720.md) · *ft*
+- [Royal Mail to introduce parcel lockers in push to keep pace with rivals](7d220d6e-b1cd-450b-86eb-c3d7e064480a.md) · *ft*
 - [Labour explores processing asylum claims outside the UK](77849463-a0da-45ba-a0e1-c98671ff12d6.md) · *ft*
 - [Apple fails to win reprieve over US Watch sales ban](da0d88dd-a633-4192-b6db-14b359726863.md) · *markets* (technology)
+- [Yule Island — a cold case gets more chilling](05cb5c02-b371-4c3c-82ca-39c53dd83c29.md) · *ft*
 - [Israel warns of regional conflict risk as Iran tensions increase](6932a369-f3f6-46e5-be1f-ce47e14e5ece.md) · *ft*
 - [The world’s best beaches, wherever you’re wintering](38160609-b364-414e-b2b2-61c00ac08033.md) · *ft*
+- [Sweden’s Nato bid approved by Turkish parliamentary committee](3c471450-a9ce-4a94-a3ae-1b60bcfd2f13.md) · *ft*
 - [EU readies €20bn plan B to fund Ukraine](7ef39cca-262d-4c52-8b59-1ac008ca7f56.md) · *ft*
 - [FirstFT: JPMorgan announced as biggest US bank on almost every measure](dff01c80-ebd9-4399-a7d8-00816c7e855c.md) · *martin-wolf*
 - [Transcript: What will work look like in 2024?](e12bb7f9-b470-456b-825d-dcfd4a26432f.md) · *ft*

@@ -1,10 +1,16 @@
 # 2024-01-22
 
-80 articles · [January 2024](../README.md)
+113 articles · [January 2024](../README.md)
 
+- [Letter: EU taxonomy misleads investors on what is ‘green’](3d47fa29-72c1-4b52-8674-856cc1154da1.md) · *ft*
+- [Macquarie raises record €8bn for Europe infrastructure fund](0cfce036-e40c-4d9e-8a44-791b1fc3c866.md) · *markets*
 - [Share price surge helps largest hedge funds to biggest profits on record](98d689f1-b4bb-4764-bbcd-9ae1d908792f.md) · *markets*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](16435e84-0507-4da0-aedd-1afac804b527.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](1652333d-f07a-4254-a563-abeb96e628cd.md) · *ft*
+- [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](22758779-f332-478b-85b1-7619869363f6.md) · *ft*
+- [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](2d20cc0b-14c7-498d-91f5-5c3e7a3a0470.md) · *ft*
+- [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](324a5fd0-5252-4e9d-9bd4-ce35e1fc26f3.md) · *ft*
+- [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](36bb6d7f-59e3-4ebb-9a47-cf5d7c8aeb34.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](495e547f-9437-42ae-bd4f-b46c0ada301e.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](66a6a36b-bc50-4ed0-a8a6-87951cfc9a05.md) · *equities*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](67281985-85d2-4ffc-83b3-8f6247d7b770.md) · *ft*
@@ -12,6 +18,7 @@
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](83cf9d80-7352-480f-ab80-295f405a9e80.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](87b13e77-5504-45be-b1eb-76f92988dd55.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](885ac99c-6bdc-4cc7-a100-c66582e07de9.md) · *ft*
+- [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](9c15b828-69f7-40d6-967b-3c7229a3a0ab.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](9cd25b3f-0802-4e4e-b01e-61e8eee6d423.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](9d3f8c84-b6d3-4c31-abd5-bccbe64f7a80.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](a8e08970-1bdf-4fd4-b81d-d0098364e7a6.md) · *ft*
@@ -26,6 +33,7 @@
 - [Ministers set to toughen BBC rules over impartiality and complaints](5e82263d-cdd1-479e-a901-4b38fe202256.md) · *ft*
 - [Geography class: China hopes for ‘dragon babies’ as population decline gathers pace](8d5b6c4a-17ce-40fb-9304-3aed3cbf29ad.md) · *ft*
 - [Economics class: Jeremy Hunt predicted to win multibillion-pound boost for tax cuts](633611c6-312b-4b06-b0c7-597d073c524d.md) · *ft*
+- [Letter: Accountability differs in public and private sectors](34fb564b-a294-4d9a-aa61-0724d4628282.md) · *ft*
 - [Letter: Withering assessment of the Boeing chief executive](ba770f07-026f-4f66-8870-5951462efa22.md) · *ft*
 - [Avatars, robots and AI: Japan turns to innovation to tackle labour crisis](ad850ad2-6752-4ca7-99f6-4b947d0b741e.md) · *technology*
 - [Politics class: Rwanda bill rebellion takes heavy toll on Rishi Sunak](65e6bbf4-4299-4c49-8185-abb74216a541.md) · *ft*
@@ -42,43 +50,68 @@
 - [Crime fiction round-up — a modern riff on famous sleuths](b08f458a-d13c-4f1f-8717-23c88e7028c5.md) · *ft*
 - [Companies’ reluctance to roll back price rises poses US inflation risk](5876932e-ddf6-468e-b652-1f05edcb89bb.md) · *ft*
 - [German far-right leader hails Brexit as ‘model for Germany’](5050571e-79f9-4cb7-991c-093702ec8833.md) · *ft*
+- [Poland secures EU concession to limit food exports from Ukraine](3fcc5b32-cdd3-49a5-a0f4-5af80af7288f.md) · *ft*
 - [Energy costs have Britons borrowing to keep the lights on](80becc50-6799-4f30-ab32-a497ca0dc5de.md) · *ft*
+- [Stand out with a statement sleeve](170c9766-d86f-46b8-948b-2d4454079d85.md) · *ft*
 - [Griselda TV review — Sofía Vergara brings badass brio as a ruthless drug lord](5412e28d-876b-46e3-85a7-34a9b86b99bb.md) · *ft*
+- [Transcript: How to enjoy more by doing less](051cb371-3ed1-4bc9-b5a6-e631df9ffcd8.md) · *ft*
+- [What’s next for bitcoin ETFs?](4a25213b-a97e-42f1-856c-3cdcef48b118.md) · *ft*
+- [Insurers in talks to overhaul net-zero group after member exodus](07cf8294-7be8-427e-a60e-fa672852e38b.md) · *ft*
 - [FTAV’s further reading](9969d687-cf3a-4c13-a275-efe4a4d21013.md) · *alphaville*
+- [What should the EU’s role be in the Red Sea’s conflicted waters?](1e985e20-637e-4684-a6db-841888022810.md) · *martin-wolf*
 - [Seduction of a fund manager](3d873d5a-b034-4e9a-a378-2e8a3bd07084.md) · *ft*
 - [FRC imposes extra duties on UK company directors](5b3ac602-507f-49b9-bf08-0ccac760999d.md) · *markets*
 - [Company behind Terra crypto collapse files for US bankruptcy protection](d2a16df4-948e-4d2a-af6a-2da7c5b8d50b.md) · *markets*
 - [Commodity trader ADM probes accounts and puts finance chief on leave](d4c49f83-a3c2-4b18-9702-11a22aa116b2.md) · *markets*
 - [UAE energy group Adnoc to lift spending on decarbonisation projects](0abc5980-d4f9-4ea8-842a-81b1f2502b94.md) · *markets*
+- [Turbocharge your spring cleaning](4ffeff3c-2e96-4e55-ac92-9d631ca15dfe.md) · *technology*
 - [Retail investors are in no rush to join the latest stock market rally](9b960495-b993-4d2f-9e6f-61c3a7228243.md) · *markets* (equities, lex)
+- [Can blue bonds hold water in the sustainable debt market?](4b4c3025-9302-4b16-b50a-6455fcfca1d4.md) · *markets*
 - [Investors want US banks’ bonds](682b3ac5-a985-42b3-905c-d8eceb09d081.md) · *alphaville* (markets)
+- [US aviation regulator calls for checks on older Boeing 737 jets](6855cd24-75f8-4a3a-a8e3-b66274e6f58d.md) · *ft*
 - [Poland’s PM pledges full support for Ukraine](31bed649-0f49-4b1c-87de-3bbabda39bc9.md) · *ft*
+- [China shifts Latin America investment to compete with west](5858a9e9-b063-40f6-afd6-e35f1ceeb6d1.md) · *ft*
 - [Ivory Coast prepares to end Africa’s debt drought with dollar bond sale](97d89a01-46d2-4cc6-8e63-8a50e281616a.md) · *markets*
 - [Who should be Trump’s No. 2?](73ec0671-a4e8-418a-b5dd-6b3744a434b1.md) · *ft*
 - [Electric vehicle batteries will not deliver new supercycle for miners](8e6951a0-b0ec-4c15-9f12-78ca4d56f156.md) · *markets* (lex)
+- [When dealing with the past, we don’t always have to stick to the detail](20c34fca-81ee-4b7b-a4cb-4d33810bbd3b.md) · *ft*
 - [ECB staff say Christine Lagarde doing poor job as president, union survey finds](2a9aeda6-7726-4070-bf06-ec93a1a1b1a4.md) · *ft*
 - [ADM accounting investigation thrusts agricultural trader into the spotlight](77d22610-3c55-4f6f-8676-d5d6101739a9.md) · *markets* (lex)
 - [World Bank’s strategy on gender-based violence must include NGOs](827e1954-e294-4163-a6ff-c7dd6ab70442.md) · *ft*
 - [EU diplomats blame possible UK spring election for summit delay](f234e290-2fb4-4af6-be0f-d35d33bedae0.md) · *ft*
 - [Ending the cycles of violence in the Middle East](7ea3ed03-1d84-4fd0-b9be-142d7f036964.md) · *ft-view*
+- [Nikki Haley lashes out at Donald Trump’s ‘lies’ in last-gasp bid to win primary](ca982b8c-f223-4316-ba15-ffe1ae02d900.md) · *ft*
 - [Rishi Sunak’s Rwanda asylum plan suffers setback in House of Lords](1d13b708-243c-4d8b-816d-abacc05d16f8.md) · *ft*
 - [UK train drivers call off extra walkouts as threat to use anti-strike law dropped](dccc9775-c23e-4ad9-8e40-d39f4538b851.md) · *ft*
+- [FirstFT: Israel suffers deadliest day of the war](bc15624c-f301-457c-86b4-9ed934d85e24.md) · *martin-wolf*
 - [US and UK launch new strikes at Iran-backed Houthi rebels in Yemen](51d3f2d6-a460-4a04-b0d6-2749f9f46f4f.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](0710f50c-2059-444d-b0f7-840dfb582207.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](0c2dae1f-4149-449b-9cbb-4f88b2a71738.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](0c3a6c41-0c61-4100-b326-9f8a9bf9115c.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](0e419449-0517-4761-946f-6ad7e88ca562.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](10a60abf-40ce-42cf-a711-9957173b508b.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](1562b378-130e-4e7a-96c8-37f3e7ff6885.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](3495c262-fda8-4be1-9d85-578b96318b17.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](424a16c4-6e46-46ec-a8b4-d60def752dd2.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](56bfcb67-c7ed-443d-b5f0-2942be7f98f3.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](5ad1468c-20c5-4b25-af19-477a0e1d5582.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](6055aa6b-6c10-4bed-838b-d12319c72139.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](6cc6ab2a-13be-4fd2-b0c1-68111c330933.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](7c44fd12-3aed-4b22-8aac-1cbde39ffcb5.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](7f4d3a4f-cc06-4e30-aa6b-4442cfaa0d6b.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](824eec60-b3e0-4db7-90a5-01edbf2d1729.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](8a27c475-f849-4e76-abe3-445ce204addf.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](8b3b8011-8ad8-43a3-9cf4-8a3d3b8527bf.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](94745067-197a-4e93-aeb8-4c88ba63db71.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](acd37c81-3d42-4100-8ce5-db3bde993354.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](b22eb3b8-59f3-4cfe-960f-5c608724257a.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](bf888aed-5bff-40c5-91ca-ab9e9c6b7dd9.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](c9f1e1a7-e75d-4b40-9a21-eee6013d5cfb.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](cab452ce-f977-4319-848a-3bf897804058.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](d6150b21-dbcf-4b8d-878f-706d3825be84.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](da58dfb9-58f8-4bb9-8532-5e25755a39aa.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](e0608200-4ba6-4e03-9cb6-e67400f5aa47.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](e18e5a12-9f64-4d9b-9ac7-dfb084acc89c.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](e6e9df85-0f65-411f-a93f-f7fa61e58050.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](e8abaab3-d392-4f55-95f2-cefab3e9248f.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](ef232e0e-1da6-44bf-a865-f9ff29b37737.md) · *ft*

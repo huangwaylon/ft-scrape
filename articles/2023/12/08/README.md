@@ -1,6 +1,6 @@
 # 2023-12-08
 
-126 articles · [December 2023](../README.md)
+135 articles · [December 2023](../README.md)
 
 - [Sunak seeks to challenge international law with new Rwanda plan](ee22d2a5-3dab-4acd-9ce7-e8aa0fd524bd.md) · *ft*
 - [FT Crossword: Number 17,595](64b52a5c-a913-4c4f-a8ca-414282370d70.md) · *ft*
@@ -12,8 +12,10 @@
 - [Hong Kong’s ‘patriots-only’ election tests China’s vision for territory](a41f5721-005f-41e7-a210-5cbfb7c8d494.md) · *ft*
 - [Letter: Chancellor must act to save vital local services](6ecff7d5-5a92-4d8b-bc0a-f3674e8f2b7c.md) · *ft*
 - [Letter: Kissinger played decisive role in UK funding success](3bafd9ac-f414-4617-8225-26d27f44305b.md) · *ft*
+- [Letter: Thames Water saga has echoes of Victorian-era profiteering](6431ac43-5055-4622-a1cb-3595faa84693.md) · *ft*
 - [US president’s son Hunter Biden indicted on tax evasion charges](a7746c20-c290-4c7f-986b-ce0b223e926d.md) · *ft*
 - [Transcript: US oil is keeping Opec on its toes](8990e323-a637-4996-a14e-7df2b7812eaf.md) · *ft*
+- [Transcript: Culture chat — ‘Napoleon’ with historian Simon Schama](6a145383-0bd9-4e69-8fbd-d589462b6b1f.md) · *ft*
 - [US oil is keeping Opec on its toes](2ada5d24-1ec7-46e4-a787-c674842b3780.md) · *markets*
 - [Culture chat: ‘Napoleon’ with historian Simon Schama](48acb59c-c0b3-4bb8-99e5-a098929aea9a.md) · *ft*
 - [Beethoven: Missa solemnis album review — period instruments bloom in 11th-century church](141d853e-ced3-4b0c-8208-c9aeabe74ce4.md) · *ft*
@@ -32,6 +34,7 @@
 - [What makes a good prophecy?](34c83e5a-6541-48a4-a25f-c21cbbae51a9.md) · *ft*
 - [Reservation Dogs series 3 review — one of the best TV shows of recent years says farewell](d367803d-0c82-41c5-b729-1aed9281bf63.md) · *ft*
 - [An American financier’s big bet on French football](718fd879-481e-4ca8-94a3-9000d7ceaec6.md) · *ft*
+- [Tate McRae’s pop drama keeps you hooked in Think Later — album review](860002a2-7b45-4ffc-a352-455056ccc28b.md) · *ft*
 - [Best films of 2023 — titans from Tár and Napoleon to Tom Cruise](49189d69-0eee-40e5-b82f-90ab71cc451b.md) · *ft*
 - [The unlikely story of the first celebrity dog](a679ff25-c559-4779-b363-032b056d8eec.md) · *ft*
 - [BAT: Camel’s broken back is last straw for investors](02fa01a6-cd45-4954-b23b-590c261c3222.md) · *ft*
@@ -54,6 +57,7 @@
 - [Rishi Sunak told new Rwanda plan has ‘50% chance at best’ of working](776fabe0-ac55-4a2b-b411-b85a503cf86b.md) · *ft*
 - [Indonesia hopes global investors will follow the carmakers](69831b49-13e0-422e-9cb6-a1a0517f670d.md) · *ft*
 - [18 gifts that spread the love](e9778959-3b91-40a3-b42f-b3458d6a8f07.md) · *ft*
+- [How to give it... to disaster-relief design initiatives](9d29de52-2800-4480-b844-5db6f443a8e1.md) · *ft*
 - [The queens of NYC philanthropy](5ce425c5-59aa-4058-94e9-d35d46443673.md) · *ft*
 - [Rishi Sunak’s corrosive ‘stop the boats’ strategy slides further from reality](e58f3d3a-061e-474c-861d-54ee2835fdd5.md) · *ft*
 - [Shrinking economy in Japan casts doubt on BoJ rate raise bets](20dc4d44-013b-4c39-ad5c-8e8d2effc1cb.md) · *markets*
@@ -70,6 +74,8 @@
 - [FT Weekend Quiz solutions](eff4f2fb-d17c-4330-b8b3-8940a37e57c6.md) · *ft*
 - [Business giants back fossil fuel ‘phaseout’](e4d30214-0743-4217-b276-1c32e0ea3a93.md) · *markets*
 - [FT Weekend Quiz: dolphin, Easter Sunday and KFC](b38942bc-78a9-4940-8058-bb8fbc46e812.md) · *ft*
+- [FT Weekend Magazine Crossword Number 669](8060847f-5167-478b-82b1-3b3dee359266.md) · *ft*
+- [Stuffed — why the British are what we eat](76676a0b-ffbd-4ed3-9e71-d2b138800a18.md) · *gillian-tett*
 - [Xi Jinping warns China’s economic recovery at ‘critical stage’](d1101b45-7f7d-4508-93ff-6703c4a32b78.md) · *ft*
 - [What’s your most cherished Christmas decoration?](c78ece5f-f3bf-4e64-a0da-dca751da0418.md) · *ft*
 - [The new generation of board games means you’ll never be bored again](49086358-100b-4627-b652-14f9ffd1afae.md) · *ft*
@@ -84,10 +90,12 @@
 - [Public inquiries are one of Britain’s only growth industries](e73b7a24-c07e-4de3-b107-45608c356197.md) · *ft*
 - [Scottish government loses legal challenge over gender identity reform](ed9ab4df-f199-4148-9067-82d68d3e766e.md) · *ft*
 - [Finnish court blocks extradition of Russian warlord to Ukraine](0cf25719-43ad-46e5-b077-c82590e5bd7b.md) · *ft*
+- [Chanel decamps to Manchester in search of a bit of northern grit](86d12b66-6c1e-4d28-8f09-253f8c545e71.md) · *ft*
 - [Nigeria’s Dangote oil refinery closer to production after years of delays](4de46180-4199-44ff-91ef-522e7b8ff66a.md) · *markets*
 - [‘The most obnoxious blowhard in America’](5955ba24-9669-492c-8a37-d4e74474bb75.md) · *ft*
 - [House & Home Christmas Special 2023](de67cd0b-5bac-47c8-a753-5903a45ef9e0.md) · *ft*
 - [Apple suppliers: bets on Vietnam will pay off](404827c6-d2b9-429d-aa72-b985b1cfa517.md) · *lex* (technology)
+- [Rwanda plan reignites Tory civil war](9c183859-2d67-4ca6-9f4c-e220e60381f8.md) · *ft*
 - [Benjamin Zephaniah, poet, 1958-2023](ec7ad723-bbeb-47ac-abd5-79ebb5206c26.md) · *ft*
 - [Marex: commodity dealer tests London’s mettle](6006d333-b013-47cb-8ac8-05b75f817cd7.md) · *markets* (lex)
 - [Vladimir Putin announces bid for fifth term at Russia’s helm](2d66a11a-f4e1-4626-8549-302ab9243380.md) · *ft*
@@ -97,6 +105,7 @@
 - [The Lex Newsletter: science is where the magic happens](1d17c8df-094c-435b-9798-3b50d0d46c6d.md) · *lex*
 - [French AI start-up Mistral secures €2bn valuation](ea29ddf8-91cb-45e8-86a0-f501ab7ad9bb.md) · *technology*
 - [Unions threaten to ‘name and shame’ UK employers who enforce new labour laws](34555abd-3706-4359-a437-2b0af4706938.md) · *ft*
+- [Starbucks seeks to break ‘impasse’ in contract talks with union baristas](8b5ed0a6-33e0-4dc8-bd14-8d75cc406f3d.md) · *ft*
 - [Transcript: Rwanda plan reignites Tory civil war](a588342b-577a-4a98-8a52-61aaf5949119.md) · *ft*
 - [Metaverse aside, Zuckerberg has had a surprisingly good year](f7e67ccd-d6eb-4458-8c76-c5da08de79ba.md) · *technology*
 - [Investors’ Chronicle: Paragon, Redde Northgate, Tui](5d053c45-bb68-4a73-8c4b-dc4d32cb3acb.md) · *ft*

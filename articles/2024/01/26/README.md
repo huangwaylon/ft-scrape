@@ -1,13 +1,24 @@
 # 2024-01-26
 
-44 articles · [January 2024](../README.md)
+73 articles · [January 2024](../README.md)
 
+- [FT Crossword: Number 17,639](c0b3bb2b-152d-4fad-a127-01b05e418c5f.md) · *ft*
+- [Letter: Boeing and the Jack Welch quip on shareholder value](6cb36240-c92e-4bb4-9afa-0afca41348eb.md) · *ft*
+- [Letter: Big IT created more problems than it solved](831d3e8d-dbec-4bec-a121-bdd34b1236c7.md) · *ft*
 - [Letter: Take 4: female economists](58af380b-579f-4e06-ba19-b768e8cb7ed0.md) · *ft*
 - [Letter: Current package of half measures can’t cure Africa’s debt crisis](99e4bcec-b977-491f-9e35-d4c7f5d2f4b3.md) · *ft*
 - [Bollywood banks on India’s ‘Top Gun’ to extend box office revival](1f55a432-9cd5-48e9-b102-d1cc1171976c.md) · *ft*
 - [Mark Drakeford calls for more powers for Welsh Senedd](9129cd26-33c9-44b2-b3e6-2f603e28cd15.md) · *ft*
+- [Watches of Switzerland trials AI to enforce ESG targets](cbb9371b-53ed-45ef-9497-0af9bb5cd070.md) · *markets* (technology)
+- [Ayrton Senna’s Tag Heuer watch finds its way back home](dc818e23-2b0a-403f-8f1a-0afacd668fba.md) · *ft*
 - [Bond market thaw offers hope to emerging market borrowers](c2572557-f8c8-4653-afda-bf922e4e1694.md) · *markets*
+- [British watchmakers stage London fair aimed at collectors](8474aa59-7328-448c-9e07-ed52c3b71704.md) · *ft*
+- [How airlines are handling the Boeing fiasco](c7d32824-6361-4f90-8251-6aa497847270.md) · *ft*
 - [Streaming wars are over and Netflix won](ce917a68-d513-42c8-924b-2548eb22d3f7.md) · *lex*
+- [Get your hands on Mark Knopfler’s guitars](c6e13423-6956-4dfa-a83f-fbb71bbd2e4c.md) · *ft*
+- [The last Russia-Ukraine border crossing](545f37fd-feaa-4066-bdd8-37683cbfcdce.md) · *ft*
+- [The Japanese cosmetics retailer who became a surprise witness at the Wirecard trial](b8dc00f5-e9ba-4a1b-819e-91f59b9f2ad2.md) · *markets*
+- [Dividends divide: regular income or lost opportunities?](75af4d31-0d19-492b-aaab-cc3bcfd0ebf2.md) · *markets* (equities)
 - [Elles album review — Youn Sun Nah reinvents classics from 10 female singers](81980b54-5f21-4d7e-b380-1a69fd2780f3.md) · *ft*
 - [Is the greenbelt up for grabs?](7b170021-fa33-4f8e-9a5d-dfddac40bed4.md) · *ft*
 - [US aid for Kyiv at risk as Republicans bow to Donald Trump over border deal](d314f4f5-7116-423b-a12a-e18113059630.md) · *ft*
@@ -16,19 +27,30 @@
 - [US attacks Hungary’s Orbán for ‘fantasy foreign policy’ that helps Putin](7379c87d-7b37-4142-b810-182a2dfb8b40.md) · *ft*
 - [Markets should be buoyed by increased liquidity in 2024](4d3790e0-cf12-47f9-a129-b44f4ed70e67.md) · *markets*
 - [Budget blowouts and delays: why the UK struggles with infrastructure](304ecc9f-2cbb-41c8-b821-b2328c2dd22d.md) · *ft*
+- [Transcript: How airlines are handling the Boeing fiasco](db3a5a87-2eff-4b18-9cc6-dc95639d0980.md) · *ft*
+- [Culture chat: Sleater-Kinney and where did angry music go?](c75fde7c-aeef-4170-85b2-94dc986ac458.md) · *ft*
 - [Britain’s infrastructure impasse](b395ba69-f3f1-48e4-a896-64e95d52b8d2.md) · *markets*
 - [FTAV’s further reading](4c0d881b-bfff-4ebd-95d0-8760cbc30fca.md) · *alphaville*
 - [South Korean first lady’s $2,000 Dior handbag triggers graft accusations](0514da85-52f7-497a-b6ff-4fc97932c566.md) · *ft*
+- [UK neobanks need to show sterling qualities, not just fintech growth](dc80b04d-1279-4883-b78b-77deaa4e3e2f.md) · *alphaville* (markets)
 - [The rise of the super e-scooter](76c5058f-04a2-4b5a-a586-859f388fa6f2.md) · *technology*
 - [Victoria Beckham, in profit, in control and in a league of her own](3490334b-3aa1-4f5a-8ba1-0c308434468d.md) · *ft*
 - [Chinese stocks snap rally as investors turn sceptical over state support](fbc83095-e31b-440b-8d17-1a953d7641e6.md) · *equities*
 - [40 per cent price rise? That’s our policy!](97633d22-57e5-44d9-af1d-dda3d4d0490e.md) · *ft*
 - [Bryce Dallas Howard talks taste](ba5893d1-d6aa-4281-94f5-35782997e2bb.md) · *ft*
+- [Sexy Beast TV review — unconvincing prequel to Jonathan Glazer’s audacious debut](f19cc3b8-a61f-4efb-955f-9bd9773f8385.md) · *ft*
+- [FT Weekend Quiz solutions](7014fbc8-d578-4b96-a9ae-4ce6bbba3bf8.md) · *ft*
+- [Barbara Kruger: ‘We’re living in an incredible time . . . a car crash of narcissism and voyeurism’](d5ea2174-47d4-44f2-8803-c08e48674541.md) · *ft*
 - [Sustainable investors confront political uncertainty](a81384b0-9d59-4d5d-97ea-dfe3abe4ff6d.md) · *markets*
+- [FT Weekend Quiz: the most populous British Overseas Territory, Shredder and ‘Spamalot’](af53b7fd-8d5a-493d-8104-fcb5f755fdb6.md) · *ft*
+- [FT Weekend Magazine Crossword Number 675](008cce3b-3b3a-4911-93e1-89c4241142aa.md) · *ft*
 - [Spent Light — a genre-defying exploration of war and human cruelty](12fb2108-0d82-4837-91ab-fc17aa774f05.md) · *ft*
+- [CMA probes Vodafone and Three UK’s planned merger](c8d5ade1-8e09-447e-b8f7-192813b6eeca.md) · *ft*
 - [Italy’s central bank boss warns EU against ‘weaponising’ euro](df4ac551-2668-410e-b8b5-7fda605602f4.md) · *markets*
+- [Boeing chief Dave Calhoun’s leadership under scrutiny after 737 Max crisis](bafc0c62-3af3-4322-aa1d-6f545eb2e3d3.md) · *ft*
 - [The bitcoin ETF market’s single point of failure](9e9fafd8-c86d-4889-897a-690380cdb5bc.md) · *markets*
 - [Stanley tumbler’s viral success will not leave Yeti in the cold](870e70a1-474a-44bf-b199-0baf9dc7788a.md) · *lex*
+- [A Balkanisation threat for the Muskonomy](e4175a9d-2bc9-4942-b8b3-643bc5f57542.md) · *alphaville* (technology)
 - [Need to Know: Am I eligible for car finance compensation?](05cac754-aa38-4e7a-ac93-34ef2911e6f3.md) · *markets*
 - [World Bank and Citi launch $100mn plastic credits bond](c010dfc3-1304-43ba-92b2-594fa8f473ba.md) · *markets*
 - [Vladivostok Circus — of human distance and balancing acts](4c793429-9bb5-4df8-8b59-95eb287aa36d.md) · *ft*
@@ -37,12 +59,19 @@
 - [You can’t keep a cool market down](ce887189-9216-4a36-a75d-13e3da0a0540.md) · *alphaville*
 - [Former Fujitsu executive steps down from Cabinet Office role](09476c6e-adc3-4586-9fa6-a23f219a7b23.md) · *ft*
 - [Sustainable solutions at Sarasota’s botanical gardens](d2df37ee-26d4-4c6e-b34c-22e044caacc2.md) · *ft*
+- [The IMF is an anchor adrift in a changing world economy](bd95f714-dc1c-4ee0-ba1b-af89c224c9ff.md) · *martin-wolf*
 - [Directors’ Deals: Experian boss shifts £7.2mn of stock](15c557f3-d018-46c9-88e6-9b6d9545ca1a.md) · *ft*
+- [Investors’ Chronicle: Premier Foods, Crest Nicholson, JD Wetherspoon](cb889878-3a82-456f-ab0f-01cdef675ae0.md) · *markets* (equities)
+- [Atmospheric rivers set to hit US west coast](fa20c7a0-2cd2-4abf-a189-ba530c931de7.md) · *ft*
 - [Kenya’s high court blocks police deployment to Haiti](3ffc580d-be92-4275-8db4-f2b90cf94f94.md) · *ft*
+- [The risks of relying on superpowers to protect global trade](b4fa4132-680b-4494-aa32-980aa9dab9de.md) · *ft*
 - [Letter: Mother and Baby homes — another side to the story](de8712c9-5810-48a4-88c1-aec729a3b1ea.md) · *ft*
 - [Letter: Vulnerability is real gift of singers of advanced years](073cc199-59c0-4e97-b865-8b5825e339d3.md) · *ft*
 - [Letter: What would politics be like if MPs were chosen by lot?](e6e029c8-04ee-4a2c-be20-b412769a9030.md) · *ft*
 - [Letter: This war photographer deserves to find peace](c219c7cd-2b48-414f-a98d-27c50d328a55.md) · *ft*
 - [The fun-free party in stocks](1ccd2c0e-10c1-44b8-b690-211bc547d41d.md) · *equities*
+- [Companies urged to exploit UK return to EU Horizon research scheme](a1b1206c-2954-4302-a7bd-be128050b301.md) · *ft*
 - [Sri Lanka raises hopes of resolution to $13bn debt stand-off](99333d04-7cba-4017-82cc-c98fd395407b.md) · *markets*
+- [Fuel tanker’s crew extinguish fire after hours of struggle](74eca55a-2185-44c8-b367-effbcc00d265.md) · *ft*
+- [What ‘sad mum lit’ doesn’t say about parenthood](aa5c4f61-e864-4dc8-9c36-6ce543c56956.md) · *ft*
 - [Could there be a liberal demagogue?](157a9298-2a0f-4c20-9b50-6eabb2f1596c.md) · *ft*

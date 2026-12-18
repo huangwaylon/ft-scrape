@@ -1,6 +1,6 @@
 # 2023-12-29
 
-64 articles · [December 2023](../README.md)
+69 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,614](d9aee1f3-3720-4f63-8b79-665a7d7cd299.md) · *ft*
 - [Blair government considered detaining asylum seekers on Scottish island](36a26f5e-87b8-49ba-b134-496054648577.md) · *ft*
@@ -9,6 +9,7 @@
 - [Margaret Thatcher signed off on top secret ‘Spycatcher’ leak to journalist](6bd0761a-36a9-4ba8-a996-804a71e3b6f7.md) · *ft*
 - [Inside Nio: Electric car group’s boss William Li and his fight for survival](6df9031b-4dca-405d-8165-6983de270e68.md) · *technology*
 - [Geopolitical risk forces aircraft leasing companies to rethink exposure to China](8f125cf9-189b-43f3-8843-df2e39d9fd3f.md) · *ft*
+- [Maine disqualifies Donald Trump from presidential primary ballot](781349b3-5f50-4bcb-831e-8ec9ed97d155.md) · *ft*
 - [Philanthropy funds community services as UK state support withers](f3b0751b-5972-4fc3-999f-77ed51a2a759.md) · *ft*
 - [China’s Luxshare expands Apple production capacity in deepening relationship](9c44438d-b241-4dc2-a33f-102bcafed507.md) · *technology*
 - [Christmas endures](b24ecfb2-57f9-427d-bddc-d67d91f77dbe.md) · *ft*
@@ -33,11 +34,13 @@
 - [ECB to start cutting interest rates in second quarter of 2024, economists predict](3bdd81a0-e9d8-4f54-9ac5-8530d3fed1ad.md) · *ft*
 - [Pomegranates: the story of a middle-class staple](3d797e67-1f4c-4524-97a3-93ad4118549a.md) · *ft*
 - [ETFs from largest US issuers will largely escape capital gains](93624791-fc82-4196-ae0e-2a4b9fd5d059.md) · *markets*
+- [China’s Huawei claims to have broken ‘the siege’ with strong sales](71afafe9-2d2d-4b8b-a200-d98bf6142f12.md) · *technology*
 - [Max Jones and the call of the culinary wild](f36f7306-2d81-4137-a9c4-cf582584fe02.md) · *ft*
 - [How to be beautiful 2024](2d8f691e-c7c3-4733-a514-1495ffb2703f.md) · *ft*
 - [Why I don’t miss alcohol](4c54f0c7-4a49-4f15-8f6b-33fd5ec170a4.md) · *ft*
 - [Russia blames Ukraine for deadly attack on border city](974158d4-4d75-4771-94e3-820fc403754d.md) · *technology*
 - [Year in a word: Cozzie Livs](5ee1309f-740c-4a4f-9a84-440c33f8fb86.md) · *ft*
+- [T Rowe Price chief says worst is over after heaviest ever year for outflows](7cdd7cd9-f465-48ae-af18-aa8201f8fab8.md) · *markets*
 - [House museums #48: Lamb House](9c9cff58-c3fb-4db0-a782-696c5a6078a8.md) · *ft*
 - [Are salvaged materials the future of building design?](98fb67a0-5f66-49ae-98ef-b00f3b358a3f.md) · *ft*
 - [Day by Michael Cunningham — ghosts of past and present](7e90f4d7-6f08-4782-bd12-01f826dac400.md) · *ft*
@@ -53,12 +56,14 @@
 - [Blue sky ideas: mushroom tech may spawn a cleaner future](c457a4a7-a411-441b-9d45-f7f8f9552dd9.md) · *lex*
 - [Blue sky ideas: deep sea battery minerals attract growing sunk costs](3c382921-2c9c-4748-8872-a588cb4fa37a.md) · *markets* (lex)
 - [Beckhams more than double revenue at business empire](c22551eb-f297-485b-863d-241fd117e991.md) · *ft*
+- [The AI revolution’s first year: has anything changed?](f84bd56f-484d-4393-bafc-4428da6a7873.md) · *technology*
 - [Letter: The vinyl word — how the web ruined it for collectors](224a2508-6905-4ccb-ba59-3d52d546d6bf.md) · *ft*
 - [Letter: A farmer makes the case for teaching Pythagoras](64d635bb-0689-4a1d-9e46-00e4cd1cbdf7.md) · *ft*
 - [Letter: What Mark Twain said about property’s appeal](950ad0f9-744a-4538-9d78-b2a5c650e4c7.md) · *ft*
 - [Letter: Two ways to cut digital platforms down to size](76590137-6ad2-4e6d-bd73-749de37afcb1.md) · *ft*
 - [Letter: Vienna’s housing model is part of the city’s success](e040fa23-4b61-48a0-93b7-2b76a9e7e0d6.md) · *ft*
 - [Letter: Last rites for zero-star reviews are premature](05d3cfa0-4cbd-42c8-9628-de7732888972.md) · *ft*
+- [Ballot bans show how Capitol Hill riots weigh on Donald Trump’s 2024 campaign](65e9f77c-13dc-46a9-a582-73c6422e54a7.md) · *ft*
 - [S Africa accuses Israel of breaking international laws on genocide in Gaza](297e42d9-2f19-472e-b276-d8e4af48c3b0.md) · *ft*
 - [Effective altruism was the favoured creed of Sam Bankman-Fried. Can it survive his fall?](128f3a15-b048-4741-b3e0-61c9346c390b.md) · *ft*
 - [Will emerging market equities play catch-up?](7ce4d75e-4bc0-4e83-be75-0b743af3e247.md) · *markets* (equities)

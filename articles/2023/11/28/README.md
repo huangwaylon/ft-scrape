@@ -1,6 +1,6 @@
 # 2023-11-28
 
-183 articles · [November 2023](../README.md)
+185 articles · [November 2023](../README.md)
 
 - [Letter: Empower­ing house­holds on cli­mate is win-win-win](193a7492-5407-43ee-ae33-85751a4c862a.md) · *ft*
 - [FT Crossword: Number 17,586](3938a9c8-3aea-4630-84e5-bf75fd19a1d7.md) · *ft*
@@ -113,6 +113,7 @@
 - [Channel 4 may be forced to access debt facility after worst advertising decline since financial crisis](c3d2855b-f37a-4bf0-971f-b44cfae95388.md) · *ft*
 - [Panama to shut one of world’s largest copper mines after court ruling](1feb22db-15df-497f-a085-6922bee5fe9a.md) · *ft*
 - [Senior CIA official posted pro-Palestine image on her Facebook page](285e1f90-9f69-4f3b-b4a9-b77b6ca97e7a.md) · *ft*
+- [New rules would require UK schools to stay open during teacher strikes](648d57d2-ae2c-4d44-889b-1134434d50b0.md) · *ft*
 - [We’ve got a data-quality problem](6a1c4838-4440-470b-862d-266a51a58359.md) · *alphaville*
 - [National Grid to pay households to use less power as cold snap hits UK](a299a60d-6346-4f4e-a1df-f4d92bbd3a90.md) · *ft*
 - [Google adverts appear on sanctioned sites, according to report](45101fb1-83d3-4b28-87ac-de562be9fb31.md) · *technology*
@@ -122,6 +123,7 @@
 - [FirstFT: Berkshire Hathaway’s Charlie Munger dies at 99](bb19a891-4e48-41ed-9576-e96ef0e736b6.md) · *martin-wolf*
 - [Transcript: Have rates peaked?](0fd88e77-0828-4083-a799-be7d33af115d.md) · *ft*
 - [Charlie Munger, Berkshire Hathaway vice-chair, 1924-2023](e2844bdb-7159-4565-bb4b-a1b7adf20a4a.md) · *ft*
+- [Argentina’s Javier Milei says he had ‘very comfortable’ meeting with Biden aides](669db332-92a4-454f-976f-e7fa30c3536a.md) · *ft*
 - [Office Therapy: your work problems solved](a9706dc2-fe7c-4802-8ba6-118357f7c434.md) · *ft*
 - [Transcript: Office therapy — your work problems solved](6bd950d5-dab8-4b7a-a354-8752428ac708.md) · *ft*
 - [Malaysian PM Anwar Ibrahim struggles to boost economy a year after victory](46c7b3fd-8e16-419f-823b-72f953785c76.md) · *ft*

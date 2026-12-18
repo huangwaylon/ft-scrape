@@ -1,6 +1,6 @@
 # 2023-12-05
 
-189 articles · [December 2023](../README.md)
+192 articles · [December 2023](../README.md)
 
 - [Letter: Haley’s nomination plans could be helped by Trump](7857de48-bfdc-4305-9767-cea450bf56ae.md) · *ft*
 - [FT Crossword: Number 17,592](08f0e3ce-939e-4dce-94e4-ebeb9af10e0b.md) · *ft*
@@ -150,6 +150,9 @@
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](2408b702-6a00-43b5-8903-817fad6a417b.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](3d1d3f6d-ae72-475e-803a-13588c417f85.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](4a278121-54be-48d6-a46d-f35fe7f6584e.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](4b640bd6-a4e9-4256-8eee-5935ab71a72c.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](4daf0c2f-4759-41ed-bfb4-7825c013732e.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](522f5c64-9b2e-4a07-8b22-e04ca6fe4c2a.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](539fdd54-e0f4-4e74-9729-956d2bd2bf5a.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](5dc13b9a-20d7-4f17-8778-8491ce8c270f.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](5e88754d-7721-4420-94d0-4ab69e64ce66.md) · *ft*

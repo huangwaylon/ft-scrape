@@ -1,6 +1,6 @@
 # 2023-11-29
 
-189 articles · [November 2023](../README.md)
+190 articles · [November 2023](../README.md)
 
 - [Letter: Budget deficits alone don’t capture the full picture](8949b597-d9b1-45a3-88b7-83926c4ba6f2.md) · *martin-wolf*
 - [FT Crossword: Number 17,587](0ad9b6ee-60ed-430b-b720-d47d7e60f9ea.md) · *ft*
@@ -186,6 +186,7 @@
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](c1c1900f-fe93-4f42-b22c-51d9562867d2.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](ca7e0a5e-c5a2-41f8-9788-005430c7844b.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](cd4027c6-38af-493d-96e1-ba62d075963a.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](cefb12cf-6b51-4962-b87c-727ac6083f16.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](d97994ce-3eaf-4cb8-9548-514407d9c14e.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](f6a9c9eb-35bd-4637-b6e2-a9c3788de88a.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](fc56601f-74e5-4f14-ad23-6a1e0be44ec8.md) · *ft*

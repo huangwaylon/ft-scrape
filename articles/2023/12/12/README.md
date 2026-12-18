@@ -1,6 +1,6 @@
 # 2023-12-12
 
-146 articles · [December 2023](../README.md)
+151 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,598](bdfbc3e8-21c4-4c5a-8814-d5d5f19484bf.md) · *ft*
 - [China faces the risk of a debt-deflation loop](925e1ab5-dbf9-4c38-adaf-f4ffa44998c9.md) · *ft*
@@ -30,8 +30,10 @@
 - [Volatility ebbs as $26bn pours into option-writing ETFs](619312b1-15c8-48c8-95d8-09cdeae95956.md) · *markets*
 - [Pyjamas to match your duvet — the new sleeper hit](1ebc0697-fd8c-4992-b552-6ac999655490.md) · *ft*
 - [Iran president’s wife steps out of the shadows](67350960-6007-46cb-bab5-b28f69679ae2.md) · *ft*
+- [Baby-boomer romance scores big with ‘The Golden Bachelor’](200f3b11-5010-4769-b139-a0d56dd62da8.md) · *ft*
 - [Is the ECB falling behind the curve again on inflation?](ca2b5692-524f-4bd4-8eee-f5c520f43d26.md) · *ft*
 - [‘I don’t want to be Venezuelan’: Guyana region on edge over annexation threat](f53f360e-7dd2-43d4-b9dc-660c959e4ce9.md) · *ft*
+- [Wall Street’s activist battle against the Ivy League](1a8db8b0-46e3-49c3-84fb-c030a717ed4c.md) · *ft*
 - [Seven ways to plump your pout](206ff8ae-204f-4f84-83ca-b72cd01e13e8.md) · *ft*
 - [Four years after it was razed in a bushfire, Australia’s Southern Ocean Lodge is reborn](c409c489-407e-455d-bfe5-c7c272cb4728.md) · *ft*
 - [Kirkland & Ellis: is it party over for the world’s most profitable law firm?](d89b8105-0b71-49cd-83f7-3ce48f7ddbdd.md) · *markets*
@@ -60,9 +62,11 @@
 - [Milton Friedman by Jennifer Burns — portrait of an economic colossus](b950df2e-71af-44b8-bcdd-0f7f2c18974b.md) · *ft*
 - [BoE halves estimate of Basel capital hit for UK lenders](1e9144c7-d0b6-4e45-8edc-efff997e8a18.md) · *markets*
 - [Thames Water chair ‘sorry’ over loan described as equity at parliamentary grilling](81eacf30-21d8-4a7f-a68b-f566c4ede8da.md) · *ft*
+- [Turkish football suspended after club president punches referee](0f7571b7-79c5-4280-8020-4638c8ffefcb.md) · *ft*
 - [Sunak discovers that politics isn’t like business](b3245ddc-8e51-4f83-91c7-d5b310ee339f.md) · *ft*
 - [COP28: The struggle to say ‘fossil fuels’ out loud](b26b5af8-0cf1-424b-bafc-d2ce4760a28c.md) · *markets*
 - [Is the last mile really the hardest?](c56b9999-9013-4188-b336-2d58febfb702.md) · *ft*
+- [COP28 heads for extra time as majority clashes with Saudi Arabia](2f4f4deb-a95a-4d93-9a49-a8d9ea15165a.md) · *markets*
 - [UK mortgage arrears hit six-year high, data shows](c336a7a2-e3d6-436d-acc1-577eb5ec9d6f.md) · *ft*
 - [UK financial regulator vows to ‘intervene’ over withheld interest payments](33b87a44-81b5-4fbc-8bb3-a240decb9716.md) · *markets*
 - [Fed should stress test US banks for China war risk, House panel says](b2413887-42cb-4f53-a178-8104a8e85bfa.md) · *ft*
@@ -128,6 +132,7 @@
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](84bb6fd3-57af-4c82-9681-4d15910841fa.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](87fa8e80-75cd-42a3-bd91-6197c2dbebab.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](94688940-3e52-4f3a-a9f1-aed8108e50e3.md) · *ft*
+- [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](96d9a152-a894-4d77-9930-2b327864f0c8.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](a2ec0c43-9f0f-436c-95cc-4bf6fc1a2517.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](a9a98d5b-7bba-445b-9310-11f2fa53502d.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](ac529700-b2e1-4014-9b66-700f5eb6444c.md) · *ft*

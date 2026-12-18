@@ -1,6 +1,6 @@
 # March 2024
 
-155 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
+162 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -30,8 +30,8 @@
 | [2024-03-05](05/) | 6 |
 | [2024-03-04](04/) | 4 |
 | [2024-03-03](03/) | 2 |
-| [2024-03-01](01/) | 3 |
+| [2024-03-01](01/) | 10 |
 
-**By section** (an article can be in several): alphaville 47 · equities 42 · lex 39 · ft-view 12 · unhedged 11 · martin-wolf 2 · gillian-tett 2
+**By section** (an article can be in several): alphaville 47 · equities 42 · lex 39 · ft-view 12 · unhedged 11 · (none) 6 · martin-wolf 2 · gillian-tett 2 · markets 1
 
-**By source**: listing 155
+**By source**: listing 155 · sweep 7

@@ -1,10 +1,54 @@
 # 2024-02-08
 
-6 articles · [February 2024](../README.md)
+50 articles · [February 2024](../README.md)
 
+- [Five stars for The Hills of California, a magnificent new play from Jez Butterworth — review](e78cc386-2bb5-416b-bd81-a80a69025573.md) · *ft*
+- [Hong Kong’s Messi backlash says more about digital fandom than football](af81d3aa-1824-49db-b5eb-5e5bdc80a7b7.md) · *technology*
+- [Letter: Tor­ies struggle to con­vince voters their film deserves a sequel](2578093a-82b3-46af-9afb-7e768871ed30.md) · *ft*
+- [China’s prices fall at fastest rate in 15 years as economy battles deflation](14b056b2-ab71-4f32-b829-9493c4bfd650.md) · *ft*
+- [Uber should steer clear of buybacks](0d3f00a5-7b83-42dc-bceb-ea635f1e45ed.md) · *lex* (technology)
+- [UK to scrap Covid intensive care kit despite offer to send to Ukraine](cbb2a8dc-173c-4c99-b273-07f4f0f10a8f.md) · *ft*
+- [Labour could unilaterally recognise Palestinian state, says David Lammy](5640bf36-5a9e-4fc4-8a24-012ef024ba9c.md) · *ft*
+- [India Art Fair captures economic wave](cabd0f6e-8afc-49cf-8612-6acf05e89f24.md) · *ft*
+- [Donald Trump win risks replay of UK gilt crisis for Treasuries, Amundi says](3e315c7c-680c-4b08-870c-09a8cf21b038.md) · *markets*
 - [Who are the unintended winners from Biden’s US LNG ban?](f08e7f24-0e60-40e5-bd3a-1fb75686b030.md) · *lex*
+- [Our family adventure cycling France’s Atlantic coast — with ‘chariot’ in tow](bf05d9a5-1ed3-44dc-a905-6da355d20efc.md) · *ft*
+- [Visual analysis: Gaza’s last refuge becomes Israel’s next target](6265f18b-3fba-4110-9b9f-300638e48d4c.md) · *ft*
+- [The junior banker behind Litquidity](9a2b1036-9a3a-4eba-8825-dfb75c81d37f.md) · *ft*
+- [Transcript: Why we need the UN](c09521ab-759a-4cce-8ffe-875b2d86b741.md) · *ft*
 - [The CRE blues go global](9ecc5c07-39e7-47d0-91f4-a151ecc42873.md) · *unhedged*
+- [Gucci owner Kering fails to reverse sales slide](03fc543b-7fbd-4a33-a852-97fab2f55bbe.md) · *ft*
+- [New drug launches weigh on AstraZeneca profits](65338772-1fff-4fec-bb6b-ab63a2d1930a.md) · *ft*
+- [Nvidia in demand and an AI chip boon for Japan](b48c7a24-23c9-4db5-bd6a-a00c4e324916.md) · *technology*
+- [Turkey central bank chief warns of new short-term price pressures](7200a1a9-f8d9-4161-bdf9-e215b76c4175.md) · *ft*
+- [The passive attack on bond markets](95f14c0a-ea56-41cf-93d4-da4c03f1a2a6.md) · *alphaville* (markets)
+- [SocGen pledges growth after 60% profit drop](09293475-411d-4f23-a8f4-44d0c1166251.md) · *ft*
+- [Chishuru, London: ‘Utterly brilliant’ — restaurant review](cf627090-a961-4975-9faa-1018ebfa6595.md) · *ft*
+- [Russia bars anti-war candidate from running against Vladimir Putin](4539c50b-146f-4653-87de-1097d12b5338.md) · *ft*
 - [Chinese equity flows turn positive as Beijing signals support](cfd68ee3-e3de-4480-a3fe-2ffdbd73e6c5.md) · *equities*
+- [France seeks new generation of farmers for industry in tumult](9f7ad50b-4f47-448a-8dde-a1c039f3f2a0.md) · *ft*
 - [What would a Mondi takeover of DS Smith mean? Let’s check the archives](55ffcf39-c4ae-404e-84cb-b312b456e48a.md) · *alphaville*
+- [Michael Matheson quits as Scotland’s health secretary after £11,000 data bill row](6bac1a38-b9eb-43bd-bc38-4b70fe76260f.md) · *ft*
+- [Rosneft warns Berlin over plan to nationalise its German assets](2429689f-eaea-48d5-a3ff-2bc980666ad5.md) · *markets*
 - [The comeback for Italian banks doesn’t (yet) herald new deals](19df3d54-5e54-4a53-9bdc-1263cd28f3f5.md) · *lex*
+- [The Settlers film review — Chilean drama chronicles genocide of indigenous people](93e68e98-e632-41fc-9ca2-45e6e7d83a57.md) · *ft*
+- [Occupied City film review — Steve McQueen’s landmark documentary recalls Amsterdam under the Nazis](83833fe1-5195-4ca6-9801-9b43c6fb571a.md) · *ft*
+- [Senegal’s ‘constitutional coup’ is part of a global democratic backsliding](c650b8cb-23b0-43a2-be9f-8243336642ca.md) · *ft*
+- [Volodymyr Zelenskyy dismisses Ukraine’s ‘iron general’](b48ddc17-9384-490e-b3c4-a9d2ae2a72db.md) · *ft*
+- [FirstFT quiz: the week in news](906edc30-353d-4fb3-99fc-59ae65ccd9bd.md) · *ft*
+- [FT subscriber webinar: Russia’s war on Ukraine](bb32d6f7-7a5c-4651-a779-1c03040701ac.md) · *ft*
+- [Lessons from finance in the battle against deepfakes](210e6e71-c51d-4e6a-81e1-8e4819b99c23.md) · *gillian-tett* (technology)
+- [Britain’s overstretched armed forces](009331ac-170d-4ed9-b043-bf08159ee028.md) · *ft-view*
+- [Insolvency Service fires 3 staff after probe into data sharing with private sector](6c231a05-acb3-4525-a2d5-2abd2c85632e.md) · *technology*
+- [Robert Fico closes Slovakia anti-corruption office despite EU warnings](35d955a4-f8ff-4d8e-b041-fbfc12bafb8c.md) · *ft*
+- [How not to pick stocks](87926df3-27a9-4b3f-b75f-a4513b537743.md) · *markets* (equities)
+- [Bill Ackman defends online activism as he plans fund launches](a0d48ed4-5979-48ad-9247-37cab446e789.md) · *ft*
+- [Who is Oleksandr Syrsky, Ukraine’s new top military commander?](021c82ac-bc27-4838-9fb3-0796bda8a2e1.md) · *ft*
+- [Cyril Ramaphosa kicks off pivotal South Africa election campaign](cc950b43-fbb5-4e84-8506-210b1ffd6665.md) · *ft*
+- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](0d9812ff-15e0-46fc-bf90-c8cd0d78ba7e.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](40413894-3612-4228-8435-fb6af2659eb2.md) · *equities*
+- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](43723137-674b-4977-a411-876bff2d45cd.md) · *ft*
+- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](49a8346f-1ebc-4e10-93b5-99591ac7c84a.md) · *ft*
+- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](5f519299-07ce-451e-ad3e-006a7e310f61.md) · *ft*
+- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](6b18bbfe-4a47-4bfc-8dbc-404b55fc8df8.md) · *ft*
+- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](82922f13-2930-4f5e-8bfc-14d28a4c3c40.md) · *ft*

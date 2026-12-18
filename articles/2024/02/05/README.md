@@ -1,20 +1,71 @@
 # 2024-02-05
 
-16 articles · [February 2024](../README.md)
+67 articles · [February 2024](../README.md)
 
+- [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](0ade4d5b-4a0c-48ee-8fc2-8d7d237b40ff.md) · *ft*
 - [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](58a9aefc-36ac-48d1-9c14-3ed1d1f09fea.md) · *ft*
+- [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](8f29f653-08d2-42bf-8b1d-a3fab7bb2ff0.md) · *ft*
+- [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](96afc04b-aff4-4d43-a674-64097a330ee8.md) · *ft*
+- [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](9971864e-186e-4583-9891-50e787588377.md) · *ft*
+- [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](9b19710d-61ed-4a83-bbae-219b4e9f7e32.md) · *ft*
 - [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](aaf31044-3a1a-436b-91c3-1b05690cb269.md) · *ft*
+- [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](ab96c947-c6e9-4fec-9302-a1ceaf1e852d.md) · *ft*
+- [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](c0067353-f9d7-4c6e-a307-88cde830cd80.md) · *ft*
+- [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](c42ef468-90c3-460c-9e6f-32a32d45e40d.md) · *ft*
+- [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](c76e480c-8755-4179-a5ad-5905f5e9b693.md) · *ft*
+- [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](cd66a047-f2a0-4f2c-a814-37224b73669c.md) · *ft*
+- [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](dbd0e217-c0d3-421c-b985-14bb28ae31c9.md) · *ft*
+- [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](dd7a4cc1-816c-470f-bcc3-1c757b781f70.md) · *ft*
+- [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](f08b9741-85ec-46aa-9071-273e572f4d08.md) · *ft*
+- [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](f11851a3-2a45-4a35-bff2-f6176003dbd7.md) · *ft*
+- [News updates from February 5: King Charles diagnosed with cancer, McDonald’s blames war on weak sales](f8a25d91-c8f9-4a46-bb9a-40b2d037ad78.md) · *ft*
+- [Letter: US may be heading for a ‘Machiavellian moment’](e8d44005-f8e1-426e-8fd2-dd4889cd76ee.md) · *ft*
 - [Letter: EY story shows futility of workplace surveillance](05df22c7-ca84-4090-b935-0ee673b6f8a2.md) · *ft*
+- [Letter: EU’s climate conundrum](df6d9ecc-996f-4e67-8f36-a67b60bd07af.md) · *ft*
 - [Letter: Panmure Gordon’s Liberum deal is puzzling](bf6a2ccb-7497-4ff0-9ff4-6ed90a0ad898.md) · *ft*
+- [Lionel Messi angers Hong Kong by sitting out match](e6516a48-e815-4617-9870-b3460648a46f.md) · *ft*
+- [British army extends life of ageing battlefield radios as replacement delayed](a7902379-fcbd-4eaf-a164-ea66fcf1cec3.md) · *technology*
 - [Cash crisis waits for Northern Ireland’s restored executive](b3b42810-38c3-4f4f-bb36-9fcde972c978.md) · *ft*
 - [Geography class: Atmospheric rivers set to hit US west coast](bd5db3d5-452b-49d8-a843-811140ba375d.md) · *ft*
+- [Economics class: UK to ban disposable vapes as Rishi Sunak warns of ‘endemic’ impact on youth](cbc72c16-c189-403c-9965-a46be283cdbd.md) · *ft*
+- [Why everyone is talking about polyamory](e50d60bc-b987-4b0b-af51-83406b0a1ccb.md) · *ft*
+- [Turkey’s central bank chief steps down](b44e19b8-09e4-4ff1-b5f3-f74c1467abfd.md) · *technology*
+- [Are you anticipating a mid-life windfall?](c3035955-7b56-4bd7-b17c-e203d27ebd02.md) · *ft*
 - [What’s wrong with the Shiller Cape benchmark for markets?](65c8076b-19a2-4f23-a88e-e89c2edcc859.md) · *equities*
+- [The great US-Europe antitrust divide](065a2f93-dc1e-410c-ba9d-73c930cedc14.md) · *technology*
+- [The best new books on economics](cecde93c-8ce9-40ab-9edb-1282d420024e.md) · *ft*
 - [The Lancet’s Richard Horton: ‘We’re going to continue to see health as political’](33e41e46-0d5d-480b-ad08-009da434c52f.md) · *ft*
 - [Bill Gates-backed mining company discovers vast Zambian copper deposit](28c36ea0-fd3a-48be-b49c-76fe63b9a0f2.md) · *markets*
+- [Undercut migrant smugglers with legal routes to Europe, says IOM](d301cdda-61f0-4817-b138-e2797d462059.md) · *ft*
 - [FTAV’s further reading](63a01fb5-4e14-42dd-bfc1-0db1cf364bbb.md) · *alphaville*
+- [Falling US inflation opens door to rate cuts within months, says OECD](dcf38243-5b65-44ea-a3a6-5b44cf379d41.md) · *ft*
+- [The new minimalists of New York](fe554062-20eb-49f5-8475-93165da9165e.md) · *ft*
+- [Hertz pauses plans to buy electric vehicles from Polestar this year](b3513ea0-0033-430e-bf71-13406182171d.md) · *ft*
 - [Y2K23’s Y2K moment: Blaming the internet for bank runs](74a7ec7c-cd7e-4e69-8af0-21dead706855.md) · *alphaville*
+- [World No 1 v world champion: Carlsen and Ding to meet this weekend](f11ec684-e81a-4fa7-9025-f4f3c9c94680.md) · *ft*
 - [German defence contractor Renk revives IPO plans](15db3efb-7e8e-41b1-8ea5-2ed3dba30995.md) · *equities*
 - [Range Rover’s cult status should mean a smooth drive at Tata Motors](784b04b2-7847-4e5c-afe6-52a2e684d529.md) · *lex*
+- [What if it’s not the economy, stupid?](b1c1af6d-416a-489b-944b-988c23e72e5c.md) · *gillian-tett*
 - [Turkey still must shake off its inflation addiction](eddac0e6-1c02-45f9-a6c7-deeface7f6ff.md) · *lex*
+- [The Trump supporters stalked by doubt and conspiracy](a6bc8648-ea36-4c11-8daf-64105b7f3000.md) · *ft*
+- [Emerging markets investors brace for historic election year](90f49e4e-11d4-4bc6-a327-dfe3916fdcf5.md) · *ft*
+- [Private equity owners pile on debt to pay themselves dividends](956c1f0a-bb53-4982-9c07-b839f3446c2c.md) · *markets*
 - [Americans are giving up on the West (of America)](bc106f9b-dbca-4704-aef9-fab3669bc0e5.md) · *alphaville*
+- [‘Sell Nvidia’](e1beb7a5-6c91-4d7f-bc90-79689774881d.md) · *alphaville* (technology)
+- [McDonald’s says boycotts over Israel-Hamas war have hurt sales](a2b55950-8c5a-4703-a96a-ddf4bbf49157.md) · *ft*
 - [The rise of agricultural populism](37ed3c5b-736a-4ae7-81af-dbedd1d98047.md) · *ft-view*
+- [Labour struggles to hold on to Muslim votes ahead of by-election](ad7d66f2-5fd6-4886-8ae3-982ce169930c.md) · *ft*
+- [ADM’s accounting procedures probed by US prosecutors](1b0ac724-d4d4-4465-9de1-e0b291153f2c.md) · *markets*
+- [Justice system woes undermine London as commercial legal hub, Bar Council warns](d5fbaa00-9a0a-4538-933b-cbc1a174ac5a.md) · *ft*
+- [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](1bb6ad0e-3417-4682-95a9-5e79c1aeb7f2.md) · *ft*
+- [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](1c96571f-5e4c-49e9-b704-859d73d60655.md) · *ft*
+- [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](20172ece-3439-463b-84e2-fade299bebc6.md) · *ft*
+- [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](20825dcf-c7db-4a1b-b6b5-1a7eb9e81095.md) · *ft*
+- [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](2cddb053-0dd9-4388-a1e5-807cb6daec38.md) · *ft*
+- [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](2e1049bc-32ce-4dff-8cc7-ba925b491a35.md) · *ft*
+- [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](2f77c379-4147-4601-98d0-87d81f06170b.md) · *ft*
+- [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](34953a2d-f1f9-4cae-a3e3-2823ef4c8322.md) · *ft*
+- [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](3e753876-91f9-41d2-830c-b556af9c3ebf.md) · *ft*
+- [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](eadf07db-d0db-4c4b-b7c6-ebc0687a7c4e.md) · *ft*
+- [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](f7f7764b-ab5d-4cb6-8ee4-c79e2a46b840.md) · *ft*
+- [News updates from February 6: US court denies Trump presidential immunity, Boeing jet in Alaska Airlines blowout was missing bolts](fe71b25f-1206-40ea-8a7d-e07db3d02d9b.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-01-14
 
-49 articles · [January 2024](../README.md)
+50 articles · [January 2024](../README.md)
 
 - [Five blissful European hotel spas](263b0305-7b8b-4cf0-a0de-6160ef53f2a6.md) · *ft*
 - [Chinese carmaker BYD held talks with lithium producer in Brazil](3c55d69b-6932-4255-ad79-daeced372129.md) · *markets*
@@ -43,6 +43,7 @@
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](4dfab1e3-af9e-4c02-9be8-929e6ca01a01.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](51412b5c-c8af-4b24-baaa-87b8292e2ef9.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](5c6fc5b1-bf8a-42e3-bff8-16a23ff40237.md) · *ft*
+- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](a55436ee-fec0-45d3-b831-3fa6e354c60b.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](a69a042a-9f92-4121-9a80-d2be62dde2a0.md) · *equities*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](a9ca5b47-033f-4495-9703-04d9d4f237c3.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](adcaa112-519e-4ec2-81ce-ff3ed8c7b048.md) · *ft*

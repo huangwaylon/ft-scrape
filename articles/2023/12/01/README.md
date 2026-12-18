@@ -1,6 +1,6 @@
 # 2023-12-01
 
-175 articles · [December 2023](../README.md)
+177 articles · [December 2023](../README.md)
 
 - [Letter: Harsh words for the PM’s foreign investor fandango](605c8fe0-aba0-48c7-938d-516a0287c24c.md) · *martin-wolf*
 - [Letter: Slap­ping a green label on mort­gages ‘won’t cut it’](50e13af8-fc04-42c9-b2b7-9095023afea1.md) · *ft*
@@ -48,6 +48,7 @@
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](e685183f-955d-4935-8bda-beca8ea770d7.md) · *ft*
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](ecec9ae5-695e-430a-89fb-997a74838528.md) · *ft*
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](f262ab2d-ceac-4511-ac10-5ab3f7faee75.md) · *ft*
+- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](f7bb65f3-3351-4e8a-b1cf-289acd4a3ea7.md) · *ft*
 - [JAB’s Panera Brands files confidential IPO paperwork](77dceb43-e5f7-40ae-bb33-f15ea1b58386.md) · *markets*
 - [US judge blocks first-ever state ban on TikTok](0d394d9e-52a1-4b91-8f0a-8547d44e59f7.md) · *technology*
 - [Henry Kissinger lauded as ‘old friend’ in Beijing but White House more muted](11df5934-dc3c-4fa9-9214-36d0b0346bf8.md) · *ft*
@@ -136,6 +137,7 @@
 - [Poland’s incoming coalition faces early test with energy bill](4084a3d2-0dae-4ed1-a461-59fe1eb4e1e1.md) · *ft*
 - [Former US Supreme Court justice Sandra Day O'Connor dies aged 93](f203d7f6-7359-4b82-9a66-762d042fcd21.md) · *ft*
 - [The Lex Newsletter: Charlie Munger nailed why US capitalism flourishes](7551ba67-0082-4faf-9aa0-0a650e83db32.md) · *lex*
+- [Rishi Sunak’s big fat Greek row](0b060295-4aa1-4571-b5d2-5ddbd5efb6cd.md) · *ft*
 - [Traders boost US rate cut bets despite pushback from Fed’s Jay Powell](3060dce5-ad19-47ec-93e9-fa83799b1814.md) · *ft*
 - [‘The costs are rising inexorably’: children’s services hit by council funding crisis](d98b8008-5d75-4562-9c12-f88809b70088.md) · *ft*
 - [US House expels George Santos after report alleged ‘web of unlawful activity’](eb894e46-2218-48ea-a5c5-0bd19e4b84e6.md) · *ft*

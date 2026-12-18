@@ -1,6 +1,6 @@
 # 2023-11-26
 
-82 articles · [November 2023](../README.md)
+83 articles · [November 2023](../README.md)
 
 - [Sunday Number 23: News Puzzle](eb4e723c-b400-4039-a4d6-a67812089fee.md) · *ft*
 - [India plans to triple underground coal mining to meet energy demand](eaa2595a-ecce-4f5e-a4c1-63c99293563d.md) · *ft*
@@ -63,6 +63,7 @@
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](49c6f3d8-9a8b-4c1f-a15e-b7868d0d1905.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](4c6def91-c1b3-4c37-bc0e-b1662412c0fa.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](50eef4e6-e0a5-47d1-9729-1190df9d7359.md) · *ft*
+- [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](562cb3f7-1343-472a-b913-7038380da9bf.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](5753f203-7287-4191-8f40-6aa74cb0b8f5.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](595606e3-49c9-4ff3-b3b8-94d37e4b8273.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](5bdaa4e3-8bfb-4197-9317-277b089e9adc.md) · *ft*

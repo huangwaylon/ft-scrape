@@ -1,13 +1,16 @@
 # 2024-01-01
 
-56 articles · [January 2024](../README.md)
+71 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,617](bd49827b-b91d-43e9-b84b-6f018d68fc61.md) · *ft*
+- [Merck bid for Japanese chip materials maker triggers state-backed fund deal](14a563a2-5169-4b35-af19-1490b4270315.md) · *technology*
 - [China’s first homegrown cruise ship sails from Shanghai](7413833e-d4f2-4f47-beb7-5f34ee4b80c4.md) · *ft*
 - [How Australia’s ‘Bluey’ conquered children’s entertainment](0a3c9806-8b0f-4cca-a4e5-e1e6dd6d395b.md) · *ft*
 - [The Tourist, BBC review — Jamie Dornan returns for more thrills, spills and amnesiac adventures](4fcc936c-4ef1-464e-bf5c-f29f985ab347.md) · *ft*
 - [Apple’s $85bn-a-year services business faces legal reckoning](0f2fba8b-612e-4a27-80e0-ad3c3e5f47eb.md) · *technology*
+- [Year in a word: Higher for longer](83016301-bbbd-4f8a-a25e-aca1684980c1.md) · *ft*
 - [Generalists can still beat the robots](6a0edd51-b533-489b-acb5-c89b46d880ce.md) · *markets*
+- [How can you manage your time in 2024? Oliver Burkeman has thoughts](426bcb4e-7f84-4cc8-820f-f2303f1340df.md) · *ft*
 - [Investors cheer sharp shift in fortunes at Rolls-Royce](2cffd498-5cbc-454c-8b00-2f610feb3600.md) · *ft*
 - [Business trends, people to watch and risks on the horizon in 2024](b5ba019a-c569-42af-8d7f-7ab8a609900a.md) · *markets* (technology)
 - [The bliss — and benefits — of slow reading](f2c2038d-1721-4357-b031-c1254276f48a.md) · *ft*
@@ -19,6 +22,7 @@
 - [Lighter regulation needed to attract ‘captive’ insurers to London](6088854e-cbeb-4c40-ac57-8213c7453f6b.md) · *markets*
 - [Banks: investors should demand more ambition on profitability targets](d6634628-5e50-4ba5-9f22-13f3b005eda3.md) · *markets* (equities, lex)
 - [Deaths, blackouts and evacuations follow earthquake off coast of Japan](a620350c-bd50-4011-b078-5d4c80d4c6bc.md) · *ft*
+- [Army conscription becomes toxic issue for Ukraine’s leaders](3ce63abc-9a71-427b-8e11-ab5309288845.md) · *ft*
 - [São Paulo’s historic centre has fallen into crime-ridden decay. Can it be revived?](d7d68afb-eb79-40a0-ade0-17d069649fd6.md) · *ft*
 - [Five fitness gadgets to get you up and running](9aa66729-2763-4f1c-99ff-09387983f927.md) · *technology*
 - [DoorDash plots expansion outside core restaurant business in US](8eeb1353-6c54-4e89-a0e7-b250230de2b2.md) · *technology*
@@ -26,6 +30,7 @@
 - [US and UK step up pressure on Houthi rebels to deter Red Sea shipping attacks](87b0a57b-3fd5-4f31-9a7b-da9509077da8.md) · *ft*
 - [Experian: data giant has dug an effective moat](50b209fc-7626-41f9-b4fa-879d580de868.md) · *lex* (technology)
 - [Small boat crossings to UK fell by a third in 2023](ebb7af60-02b8-4175-bd58-db6a1015df87.md) · *ft*
+- [US office owners face $117bn wall of debt repayments](4ed9e5b0-f3de-422a-9a07-a328ebf2340c.md) · *ft*
 - [America’s childcare system is broken](1cb8cce0-89d9-4be6-8994-8fd29f3425d9.md) · *ft*
 - [Digital footprints are never washed away](19cf4971-33cc-4e6e-96fb-dfac367d60bd.md) · *technology*
 - [Bangladeshi court sentences Nobel laureate Muhammad Yunus to 6 months in prison](94c92a43-eeeb-4c00-b3bb-5abc56696ea2.md) · *ft*
@@ -33,6 +38,7 @@
 - [Big Tech: home is where the margins are](650ed1ba-e173-4b00-a981-f4931fc1a01a.md) · *lex* (technology)
 - [Volvo: investors fear carmaker’s strategy lacks juice](7a6890a2-f8cf-418e-bcd1-bc770612d86c.md) · *lex*
 - [China’s BYD moves closer to unseating Tesla as EV leader](5fa57644-43ca-447c-91bc-8888586fcae8.md) · *ft*
+- [Year in a word: De-risking](69778fd7-c4dc-4d99-acbe-7098c561ef11.md) · *ft*
 - [Iron ore/China: rusty metal shines in markets](3d8a489e-3409-4748-a41a-46083a3051e0.md) · *markets* (lex)
 - [Israel must curb spending to avoid market backlash, warns central bank](eb0d73ec-f6cf-495c-a09a-86acc8e131a0.md) · *ft*
 - [Israel’s top court strikes down law overhauling the judiciary](d8065b6f-4c7e-450b-aafd-3c78924e70b5.md) · *ft*
@@ -42,19 +48,28 @@
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](0fb08608-b8f5-4b57-acc2-ceee364b2319.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](110f5393-418b-472a-8f6a-c3a18b69b0ce.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](158a656c-53b3-4572-a0be-e53e7ecf0b5a.md) · *ft*
+- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](1d699687-3ba9-4b87-955a-b83037fa81fb.md) · *ft*
+- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](23583e2f-4a79-434f-bd25-6869418ee6ff.md) · *ft*
+- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](236906e2-1b41-4284-92b0-cc84c2390fe5.md) · *ft*
+- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](2d523143-de98-48f4-ae7e-ef9911fbe7fb.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](3ff3eec0-2b0a-4a3d-a4bb-e8e3fab1a693.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](47556cd9-2a30-4e15-95fb-394c4f2fcf71.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](553a9d6b-6c8f-4abf-b88b-c3a82ee14f4f.md) · *ft*
+- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](5c48b68d-1853-42dd-ae06-abc085229f57.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](6068b478-a53e-46fb-8df1-85ecedc45248.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](620e80f1-9b40-4061-a6b6-8c11411184fe.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](6c8b32af-f9e3-4659-9221-0eaffcb9e6f3.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](8af50c8a-3dc0-4cf4-a372-d66555ac53c3.md) · *ft*
+- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](8e2f9161-1c76-4ae8-aa7b-df35bf2d53f8.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](a1b5eebd-5311-4237-8a54-dd772ea908b5.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](a4388d51-fbd6-4ba4-95c1-501be508447e.md) · *ft*
+- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](abee6411-d845-4b8a-bb83-b661589293a6.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](bba79070-763c-4b7e-8cab-47efc510678d.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](c9a537a2-0429-4f04-89e5-48725461a94c.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](d1b99ffe-99af-4c62-8f53-b0d7e6162519.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](d2203f81-bcf1-4d94-8c63-70dd62651e0a.md) · *ft*
+- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](d2b4515a-ae4c-4358-9ae1-5027deeeb74b.md) · *ft*
+- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](d971d200-e8de-45b4-a77f-4f1246df8ad0.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](e80ff91e-543e-42b7-a92a-ea5478cdab96.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](f330820c-19d7-473d-a4c0-c87e1e7d5a6f.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](f97d0656-cbe4-4ec7-83fa-889cc99add7d.md) · *ft*

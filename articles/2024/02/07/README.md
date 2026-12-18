@@ -1,11 +1,67 @@
 # 2024-02-07
 
-7 articles · [February 2024](../README.md)
+63 articles · [February 2024](../README.md)
 
+- [Cern aims to build new €20bn particle collider](013385b4-2448-4190-aac3-1e012ca9b173.md) · *ft*
+- [Letter: Ideo­lo­gical fealty is the big turn-off for able can­did­ates](d74fb039-f6fe-485d-87d2-7121a6991725.md) · *ft*
+- [Letter: Ana­lysis of Nor­way EVs over­looks its hydro riches](6c9bfe45-888c-480e-b212-cc5bc897b9fc.md) · *ft*
+- [Letter: Migrant Dad’s Army can replace Rwanda scheme](bf85ad34-ca79-4ce0-a2e0-9dd17e7a0819.md) · *ft*
+- [Letter: Europe has an unri­valled record on anti­trust](80ae2bed-1471-4082-aefd-8cb5b7343495.md) · *ft*
+- [Ads from BMW, MG and Transport for London banned by UK watchdog over green claims](93cd9979-3725-44e0-a96f-5af5de4a3b8b.md) · *ft*
+- [Letter: Con­gres­sional hear­ing? More theatre of the absurd](5c19155e-8556-4373-940b-c700ea29f48d.md) · *ft*
+- [Letter: The unin­ten­ded con­sequences of Rus­sian sanc­tions](9194f57d-d053-4fac-b43f-46f2342d7b9f.md) · *ft*
+- [Petrobras plans $100bn in spending to persist through ‘fade-out of oil’](73de1470-3e52-49b8-b1b1-1157191569db.md) · *markets*
+- [Near-disaster shows EU air traffic control is nowhere near good enough](4a07770b-0ddf-4f3c-b752-4564794a1e9e.md) · *ft*
+- [Donald Trump gives US Supreme Court its biggest election test since Bush vs Gore](10e54882-57c6-4458-8944-097668e0cbd0.md) · *ft*
+- [Shein seeks Chinese regulators’ tacit approval for US public offering](300cf9c4-6036-42ce-bea7-3af14598f583.md) · *markets* (technology)
+- [Geert Wilders struggles to find coalition partners in the Netherlands](099f0264-78a9-4fe4-8053-45d055975929.md) · *ft*
+- [Adam Neumann won’t go away](0c88ef3e-6b1e-48e6-9d45-6dbd9ee0ac1d.md) · *ft*
+- [The young designers breaking the mould](7433cc43-727b-48c4-ae24-22d7a8ab0c6b.md) · *ft*
+- [Isabel Schnabel: ‘The last mile of disinflation may be the most difficult one’](50fca952-f218-4168-acf7-c393c4dbbdb0.md) · *ft*
+- [World’s biggest AI tech companies push UK over safety tests](105ef217-9cb2-4bd2-b843-823f79256a0e.md) · *technology*
+- [Hannah Arendt’s lessons in life and politics — We Are Free to Change the World review](0a7d5381-0177-46db-81f3-c99d3834e261.md) · *ft*
+- [The story behind the money going to Mexico](2d66c8c6-dd50-44c7-9a1d-5bda2c6d6668.md) · *markets*
+- [Transcript: The story behind the money going to Mexico](56eea2f7-6425-4473-af90-3430a61ebba2.md) · *ft*
+- [Amundi to buy private markets specialist Alpha Associates](0db5ab59-9943-48b6-9ddc-7d5abb940f18.md) · *markets*
 - [If the Magnificent 7 are expensive, so is the market](92fe31a2-35a6-4d4a-bb10-ffed4f1a017d.md) · *unhedged*
 - [Warren Buffett-backed Mitsubishi’s shares surge to record high on ‘monster’ buyback](520b7faa-4705-428a-9c7e-42edc63bed82.md) · *equities*
+- [Monte dei Paschi to pay its first dividend in 13 years](cb1a691b-f9ca-48da-a4ec-2d2803e7e458.md) · *ft*
+- [Turkey’s sovereign wealth fund draws strong demand at debut bond sale](54c4823d-b5cd-4917-8c1b-fe7fc774f506.md) · *markets*
 - [Viral TikTok fashion trends pose new threat to fast fashion’s leaders](3c9e0158-6fc5-49e3-9a80-c0f9dbeda808.md) · *lex*
+- [Carlyle sets new profit and growth targets as private equity firm woos investors](515e79b8-c40c-4ded-9de5-e2fa46dedea6.md) · *markets*
+- [Mandates are overrated — Keir Starmer just needs the win](b02f1e55-9a63-4eed-b95c-ab624adee186.md) · *ft*
 - [UK retail investors rush back into global equities](56b38d94-95fd-430a-9a6f-978b182ae445.md) · *equities*
+- [Hamas proposes lengthy ceasefire as part of Israel hostage deal](e123e4b2-41ae-4900-add7-606070112a23.md) · *ft*
 - [China stock trading surges after Beijing unveils more state-led buying](c164a9f9-39fd-4570-88ae-80d4ea79cd81.md) · *equities*
 - [China removes head of market regulator as it battles stock meltdown](d4b5d691-8a45-4545-9b31-86e1bccbe116.md) · *equities*
+- [Kodo drummers leave heads spinning with Warabe — review](35922e31-8d90-4480-860f-aa73dd24f27a.md) · *ft*
+- [‘Learning crisis’ brews in lower-income countries, warn experts](5564ce07-7aa1-44eb-8396-8362086685ef.md) · *ft*
+- [Lionel Messi apologises for Hong Kong no-show after Chinese backlash](70a17d5a-cbe3-44cd-879e-f30b3564cc42.md) · *ft*
+- [German patent court rules against Intel over some of its chips](981f3b39-30f5-4da2-9819-23bebc1a8846.md) · *technology*
+- [Perella Weinberg banker had €1mn tied up in secret ‘breakfast trust’ trading scheme, court told](5c70dc1a-f6d9-4d48-a12a-e31afc97976c.md) · *markets*
+- [Supercommunicators by Charles Duhigg — talking the talk if not walking the walk](eef59b29-81ea-4072-8f11-d90fdcac88c2.md) · *ft*
+- [Asmik Grigorian brings lyrical singing to Strauss’s Four Last Songs — album review](90b86d4b-95a1-4168-8544-29f2c33bb704.md) · *ft*
 - [UK fiscal policy discourse (a story for children)](0e589f82-230c-44b6-af57-af5bf1afe547.md) · *alphaville*
+- [How to listen to colleagues — even when you disagree](f2f75434-0dda-4429-aed3-7247d8a6e260.md) · *ft*
+- [Paintings’ forgotten Black faces step back into history in Unnamed Figures — exhibition review](ac7dd36e-b544-4f9d-8b85-c1b95b1598ea.md) · *ft*
+- [Alibaba puts IPO for its logistics arm Cainiao on hold](783a7c2e-304e-4557-af3a-76c936a86d8a.md) · *markets* (technology)
+- [Deloitte to axe 100 more UK jobs amid deals slowdown](5389cf83-1f57-4375-9cca-57d4c0c117eb.md) · *ft*
+- [Crédit Agricole backs away from Atos refinancing as lenders fracture](b2a55283-fa4f-4092-a607-f80996ee66d9.md) · *markets*
+- [US deficit to soar to $2.6tn in 10 years, says congressional watchdog](b6693fee-cd97-4ea9-895d-036aae6eefaf.md) · *ft*
+- [Labour set to ditch £28bn-a-year green investment target](abb231af-bb95-4264-9209-3864fac0e464.md) · *ft*
+- [US drone strike in Iraq kills commander of Iran-backed militia](818077d6-9366-4f71-bf3e-086791156214.md) · *technology*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](016f2769-9c16-4db5-b207-021ee4c5c44e.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](0e5d8974-f895-4934-932b-e5814b4b6508.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](1a1db4c7-c70f-4473-9685-43d78f57d4be.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](23e27591-337f-40a5-af67-6e41efc17003.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](260c8666-8f77-4599-8c35-2bae6574ca2c.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](2a1551bd-a806-469c-b652-750cc9c53538.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](2d49bf44-7d8e-4b71-b13a-034fa949bf6f.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](3947aad7-4c31-43f3-8f8c-03ae6758289b.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](3b7a468c-3223-4f7d-8b88-d984b96d2cb0.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](4a580c46-7540-443a-89fc-ceedba5e56ae.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](73c7e688-f199-4d1a-b52b-be0ddb2f4d1e.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](78c8ef5b-d26d-46c9-97ed-0e032f786035.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](9977f8f0-6e68-449f-80b2-dfb9bc1d972a.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](a1617d57-8d68-4abe-8f8c-e3bc5ef8f5ba.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](ecedabc5-e638-4ac2-85d7-5b17acf2b054.md) · *ft*

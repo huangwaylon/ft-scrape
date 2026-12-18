@@ -1,6 +1,6 @@
 # 2023-11-30
 
-137 articles · [November 2023](../README.md)
+145 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,588](6e580c5a-bf3b-4b64-9d68-0bf695ec779b.md) · *ft*
 - [Taliban carry out hundreds of floggings as grip tightens on Afghanistan](334a9036-0940-4124-9450-482812549396.md) · *ft*
@@ -58,6 +58,7 @@
 - [Women of the Year: the biggest political, financial and cultural moments of 2023](88006ff0-e696-44de-ba31-953dd1d9276b.md) · *ft*
 - [View from the deck: rising sea levels up close](41723357-48a9-4b57-822b-aec021aec241.md) · *ft*
 - [Why the legitimacy of carbon credits matters for African businesses](493f9f05-339d-4fd3-9ffa-13c7eedbcfb2.md) · *ft*
+- [African nations unite on Nairobi Declaration](f85d24bf-67f4-4369-83c9-90a03fc50b56.md) · *ft*
 - [Food and farming rise up the agenda at COP28](7e31fcee-91a3-4e61-9e2b-787f55ed1618.md) · *ft*
 - [Ikea and Lego bet big on the future of the store](2d660703-9dd4-4d93-bbcf-f8d3c1576c0b.md) · *ft*
 - [Berkshire Hathaway after Charlie Munger](959c8ab3-7783-40de-8f7a-4f31f0eddf0e.md) · *markets*
@@ -86,11 +87,13 @@
 - [Longevity killed the R-star](059aeded-3312-421f-a5ec-952a1dc00e5f.md) · *alphaville* (markets)
 - [Eurozone inflation falls more than expected to 2.4%](b7ef0e04-d86c-4545-a729-f5a82b28c375.md) · *markets*
 - [Vail agrees to buy Switzerland’s Crans-Montana ski resort in $136mn deal](8e919a01-9f5f-4f34-bf5c-99edfaa621e1.md) · *ft*
+- [World heading for hot 2024 after records ‘shattered’ in 2023, says WMO](f2705e58-84a6-467d-956f-0fec825f99fd.md) · *ft*
 - [Italian watchdog orders Intesa to halt customers’ transfer to digital-only bank](10cf7ebc-fb4c-48eb-80dc-9c2203ccc970.md) · *markets*
 - [24 ways to ski in style](b3055304-0b9e-4d1c-aeeb-2c0dac54eaee.md) · *ft*
 - [Labour set to outline plans to protect Britons’ access to cash](46b1242a-0272-4b5a-85b6-258d4e4f13fb.md) · *ft*
 - [Six chic ways to wear a belt](38cbd88b-b252-4674-9357-284c0df58f11.md) · *ft*
 - [Bridge: classic problem defeats many club players](671b6e61-0f54-4392-8354-d2bc537db43c.md) · *ft*
+- [Bally — can the shoemaker finally make a footprint in fashion?](dbf37a17-72a5-4fad-8abb-5f34c19d1fcb.md) · *ft*
 - [Can financial engineering solve the dilemma over Russia’s blocked reserves?](5dd03ae1-61b0-4038-bec9-2ec80e0d62b0.md) · *ft*
 - [UK locked down 3 weeks too late, Matt Hancock tells Covid inquiry](f46183c5-d9c3-4b36-b8a6-856529d9c381.md) · *ft*
 - [Should I pay rent to my son?](54a5464d-86f7-4679-80f3-ed1f79f2e66e.md) · *ft*
@@ -103,6 +106,7 @@
 - [Calls grow for gambling ad ban on London transport network](ecf9ced4-9ca2-4b21-b3f2-0111f71cfd18.md) · *markets*
 - [US stocks: pandemic-era debt binge boosts corporate profits](887b6a14-a9c3-4449-9296-265edb41b14c.md) · *markets* (equities, lex)
 - [BP pays £254mn to take full control of solar joint venture Lightsource](565e903b-fd41-47bc-8aca-5be4dfaf9af0.md) · *markets*
+- [Former UK chancellor Alistair Darling dies at 70](f68ef780-53f0-4f7d-bcb0-2e4d5453b809.md) · *ft*
 - [Is the American dream really dead?](048d0119-b2c6-4aa1-a6bd-0b4a3549882c.md) · *ft*
 - [Global stocks record best month in three years on interest rate cut hopes](a061bd16-6d8a-4c65-ae23-86af9d6603f6.md) · *markets* (equities)
 - [Billionaires amass more through inheritance than wealth creation, says UBS](3944234e-e3b4-46fa-8c2f-cadec780ecb4.md) · *ft*
@@ -115,17 +119,20 @@
 - [Why nature’s future underpins the future of business](ca666c93-65f4-4070-9ca8-0f3a44d19319.md) · *markets*
 - [COP must lift the omerta on fossil fuel subsidies](a5eb7164-4095-45a5-b023-92092bd2c8b0.md) · *markets* (gillian-tett)
 - [Hertz and Carvana: what their diverging fortunes tell us](3cccf29b-3c4b-4feb-8a28-edb88e1bd7b2.md) · *ft*
+- [The ANC will inevitably fall — just not yet](f6f12247-46fb-4fa6-bae2-b84d95fde830.md) · *ft*
 - [Year-ahead investment outlook note or ChatGPT? Take the quiz](55c895db-acd9-43fa-bdbd-655889f2f164.md) · *alphaville*
 - [Hot property: five homes for sale in Costa Rica](7cd87166-a99e-4dd6-9734-628b4c53fbc8.md) · *ft*
 - [Robinhood/UK: meme trader needs more arrows in its quiver for UK foray](26330bbf-5553-4bd5-861f-03e0c54032e5.md) · *markets* (equities, lex)
 - [COP28: carbon capture is grabbing investors’ attention](dbe75d89-b738-4798-bc32-07d126aee0db.md) · *lex*
 - [Russia bans LGBT movement as ‘extremist’](205e42b9-9264-4dc1-9030-f0f4b35c2f9c.md) · *ft*
 - [FirstFT quiz: the week in news](225291ab-23ca-4fe0-a6cc-5160fe9d5208.md) · *ft*
+- [Candy Cane Lane film review — Eddie Murphy stars in festive comedy](fbbc70bc-cdd4-4611-a2aa-347c5a017153.md) · *ft*
 - [Fallen Leaves is a deadpan love story from Aki Kaurismäki — film review](0b7bedb6-754e-468d-b5f1-126a0ab2d7d0.md) · *ft*
 - [We Dare to Dream film review — stirring documentary follows refugee Olympic athletes](7f29b581-78ca-473a-985b-d953f51edc1f.md) · *ft*
 - [Anne Hathaway brings star quality to the thriller Eileen — film review](5720a3bd-484c-4933-9a6e-dcece9912d01.md) · *ft*
 - [UK political climate on immigration toughens task of ‘fixing’ EU ties](43f3cf6f-ece9-42e3-906c-f93c52eb6fb8.md) · *ft*
 - [Disney clashes with Nelson Peltz as activist launches new proxy battle](e28bb3ee-3c7d-4e50-9330-128b92df0750.md) · *ft*
+- [COP28 secures more than $420mn to seed loss and damage fund](e4c0c0fc-cb2f-495a-ba22-4bad1ef4a7dc.md) · *ft*
 - [US ‘profoundly’ worried over Turkey’s financial links to Hamas](d2483bf8-fce6-4bf6-b5db-7e30f1d922ce.md) · *ft*
 - [The migration debate: a challenge for liberal democracies?](dba40276-250e-430c-95c1-57351b3d2099.md) · *martin-wolf*
 - [Labour rules out scrapping inheritance tax relief for farmland](ebd4c62b-6800-4688-ba59-18143d38dfd3.md) · *ft*
@@ -139,3 +146,4 @@
 - [FirstFT: Chinese manufacturing activity contracts in sign of economy losing steam](b0d32889-a2e1-453b-a609-4ae412195d05.md) · *ft*
 - [Tesla reveals Cybertruck pricing as it begins deliveries](099707b3-2386-448e-b204-05dfd574f66e.md) · *technology*
 - [Keir Starmer to stress Labour’s green credentials at COP28 summit](995412e5-b97b-4ced-b849-0bc93e552c0b.md) · *ft*
+- [COP28 starts amid allegations of fossil fuel deals](d6742e26-a3f3-42f6-8c5c-31df8c5f28af.md) · *ft*

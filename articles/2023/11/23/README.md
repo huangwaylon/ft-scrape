@@ -1,6 +1,6 @@
 # 2023-11-23
 
-103 articles · [November 2023](../README.md)
+104 articles · [November 2023](../README.md)
 
 - [Letter: Retailers miss a sales trick if they ignore the elderly](35d8f11e-6fa2-4be3-8692-0c1bb981217b.md) · *ft*
 - [FT Crossword: Number 17,582](f37535e3-928f-4211-ab52-e4ece8fa28d1.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: Spain’s amnesty: the norm rather than the exception](050c8599-c6c5-490b-9cca-d9d26ecd4dde.md) · *ft*
 - [Letter: Gen­er­at­ive AI — an ath­lete trained for one dis­cip­line](26f2ac8f-4f4b-47f8-b519-776b98dab945.md) · *ft*
 - [Letter: Latin America should bet on wind and solar, not fossil fuels](7e137b0f-35ff-45f0-8df0-f4ab1cbd9edc.md) · *ft*
+- [South Korean EV battery makers lay off workers and scale back investments in US](9453dc6b-be15-4a54-8e26-fffdc7a3c9eb.md) · *ft*
 - [Japan’s clash of titans could be the boldest trade of the year](774850b4-5569-493e-988b-4509932ec96f.md) · *ft*
 - [Mintz staff stuck in China detention despite warming ties with US](c7f097dc-8c7b-4f88-9bda-fccd29871441.md) · *ft*
 - [Transcript: Autumn Statement Reaction](40c9ed81-ff7a-471e-ab2b-7776049adbd6.md) · *ft*

@@ -1,11 +1,14 @@
 # 2023-12-13
 
-152 articles · [December 2023](../README.md)
+174 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,599](e68b9502-dba6-47cb-a5d1-98a658d1eeb1.md) · *ft*
 - [Dai-ichi Life’s unsolicited bid marks milestone for Japan M&A](da857ce7-ee93-4a0c-80b9-1bd595e0af0b.md) · *ft*
 - [KPMG growth lags that of Big Four rivals as it posts global revenues](7995cc37-aea0-49d0-90a8-edb59fef31a7.md) · *ft*
 - [UK ministers unable to prove £259bn on procurement was spent wisely](447118f1-d4f1-4715-9977-8348dc3822bb.md) · *ft*
+- [Letter: Hunt can still make a difference to the elderly](880826db-03af-4e8c-aaaf-21a1db5ea9c2.md) · *ft*
+- [Letter: Artificial intelligence is in the lap of the gods](74556f14-faf9-4c44-b654-8b0160a3a77e.md) · *ft*
+- [Letter: Guyana stunt has echoes of the Falklands conflict](965eb95b-fe2a-473e-a472-7bb3025f7fd7.md) · *ft*
 - [Letter: Technology helps produce more reliable GDP figures](b34a3b58-8d90-4738-b783-eaa1670cad83.md) · *ft*
 - [Letter: Berkeley is not countering antisemitic behaviour](8a40005f-6866-4d1d-845c-caa297a4ecfe.md) · *ft*
 - [Joe Biden says US will back Ukraine ‘as long as we can’](c5b8a94f-4bf9-422f-b4de-db5dcfc7ca0a.md) · *ft*
@@ -24,6 +27,7 @@
 - [Green pledges mean nothing if you can’t get the permits](efcad66a-9daa-46af-9968-6201d6f4d920.md) · *ft*
 - [Excellent whiskies from £35 and up](961941d5-1461-476c-a596-578cb0f967fd.md) · *ft*
 - [The celebrity beauty brands that are actually good](de4a6ba9-6cc2-4d91-ae4b-99ccaf1d52a1.md) · *ft*
+- [Metro Bank freezes bid for BoE regulatory sign-off on risk models](9c66330f-1318-47cc-b271-b2beda7db091.md) · *markets*
 - [I’ve progressed fast at work — how do I go further?](09022258-c35b-4484-99ef-59be38bc3929.md) · *ft*
 - [Guyana vows to defend itself ‘by all and any means’ from Venezuela threat](061c41ab-c1ce-40af-885d-5f2528eb8f03.md) · *ft*
 - [France seeks weaker EU due diligence rules for banks](18d52021-c551-4a19-95ff-6b5c864c83bf.md) · *markets*
@@ -32,10 +36,12 @@
 - [Best pop albums of 2023 — Chemical Brothers, Lana Del Rey and the dance-floor revival](56529cee-c132-4da7-9501-5fcdaa6fad99.md) · *ft*
 - [Confusion and delay: the dismal state of the English railways](be135791-3c3e-4ac5-9e12-0b535c0c64c0.md) · *ft*
 - [PE+QE made K&E. Will it last?](860360f0-8698-4592-821d-c83c0ab2ef06.md) · *markets*
+- [The unexpected revival of America’s trade unions](72917cda-5eea-41f5-bd9b-19436269344e.md) · *ft*
 - [Does the Enlightenment still matter?](c7731011-f59d-44d8-94c4-02057385de51.md) · *ft*
 - [Dancing Iranian taxi driver becomes unlikely anti-regime hero](39b47e62-001d-48c5-8c17-e6568d9160af.md) · *ft*
 - [Asset managers snap up sterling as UK inflation concerns linger](f36b8351-42ab-4f0b-ab98-63cad0ef25e1.md) · *markets*
 - [Stocks outperform bonds by less than you think](3859b6e0-c80e-4f34-98b7-eb528ab9e262.md) · *markets* (equities)
+- [Should I be nervous about going into business with my brother-in-law?](77d9c536-5b69-4f37-adbc-a6316deadab5.md) · *ft*
 - [Transcript: The ‘Ponzi scheme’ behind Lebanon’s economic collapse](73de65a9-bbc6-4936-8928-8f2becdfd456.md) · *ft*
 - [Transcript: Is Signa’s downfall a canary in the coal mine?](0cb90f4a-0dac-49d0-b431-26115d48117f.md) · *ft*
 - [What is a FRAX? And other pressing questions](f172ce7f-f545-4cfe-ae20-21e6409d8a69.md) · *alphaville* (markets)
@@ -74,8 +80,10 @@
 - [Axel Springer strikes landmark deal with OpenAI over access to news titles](7cd439bc-29cd-44f9-8676-4761e27bc3a8.md) · *technology*
 - [COP28: A deal at last](6bafb41f-5aff-4188-ae40-163bd4abe274.md) · *markets*
 - [Welsh first minister Mark Drakeford resigns](f14cda4f-98a9-4218-8522-c6aab8186008.md) · *ft*
+- [The pitfalls of buying painted antique furniture](aadb3ec6-563e-4cd6-bdf4-d7acdd3d8c95.md) · *ft*
 - [Poor countries’ debt costs to hit ‘crisis’ levels, says World Bank](7b77b045-8b5b-4249-8fb9-551577559550.md) · *markets*
 - [Sweden unions to stop picking up Tesla waste in further setback to Elon Musk](38cf4a70-da18-4b81-ab56-6e04d802284f.md) · *ft*
+- [SEC votes to expand central clearing in overhaul of $26tn Treasury market](948bd246-7e05-4b52-8865-a680f107319e.md) · *markets*
 - [Joe Biden’s criticism of Israel highlights mounting unease over Gaza war](200189b0-caa0-4f0c-839e-6e850d852c18.md) · *ft*
 - [Why? The Purpose of the Universe — our place in a cosmic consciousness](1daeba53-aa02-46f5-93a9-45d6ca120f27.md) · *ft*
 - [Brussels setting rules for AI isn’t pretty, but someone’s got to do it](cc467369-abd2-4194-b708-938c87f0bc33.md) · *markets* (technology)
@@ -84,11 +92,13 @@
 - [Shohei Ohtani, baseball’s $700mn salaryman](aafe1002-37ad-4b76-8d8e-22551696259d.md) · *ft*
 - [US Supreme Court to hear case on abortion pill access](b5786606-518d-4950-961d-6291ebc1e426.md) · *ft*
 - [US House of Representatives votes to approve impeachment inquiry into Joe Biden](d5b52669-141b-45d0-94b5-6145cfb4c58c.md) · *ft*
+- [UK settlements: London should not waste time to T-off](762dd7a9-708d-4f81-a8fd-33292a4e6c3c.md) · *markets* (lex)
 - [Staff rebel at consultancy behind VW review of Xinjiang rights abuse](46b37a15-054e-4d40-b42b-f31a0e3a07c3.md) · *ft*
 - [EU and US at loggerheads over plans to launch new carbon credit market](c544a92d-143d-4f71-a581-e34212bbd099.md) · *ft*
 - [Countries strike a ‘historic’ deal at COP28](a16e4665-d230-44a5-8254-e8bfa32ec160.md) · *martin-wolf*
 - [How Northern Ireland’s Dark Hedges sowed the seeds of a thriving film industry](4c524492-5ccc-4563-a2a3-b943158d67c2.md) · *ft*
 - [Pfizer: pharma group needs weight loss drug to secure post-Covid future](e04f0534-a471-4ae9-a765-9c288f230399.md) · *lex*
+- [European banks: record returns fail to inspire shareholder revival](74f67d68-8648-4f66-a918-aa4040ea1a0d.md) · *markets* (equities, lex)
 - [Big oil welcomes COP28 call to move away from fossil fuels in ‘orderly’ way](6034f475-e1d5-47e1-9456-afb540bd9702.md) · *markets*
 - [A series of rubbish charts about Netflix’s rubbish viewing data](5a51d262-2a14-4f36-b17a-696d45086ac5.md) · *alphaville* (technology)
 - [How the COP28 deal was won but the battle for 1.5C may be lost](91941c3e-5016-47dc-8068-3e66f42b6f65.md) · *markets*
@@ -100,6 +110,7 @@
 - [Vivendi shares jump on break-up plan](23d97adf-0d99-4e1e-a20c-77e41d23d98d.md) · *ft*
 - [Former Siemens chief to lead new Labour rail review](2235ad79-ef55-4eea-9cb7-058ee102ca98.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](0291d716-a043-4703-90e3-4805368e21f5.md) · *ft*
+- [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](0bcead03-2a3f-45af-a1ae-24b215846325.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](0f789775-6543-4668-8685-67b8c78b22e5.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](0fa22e35-e5f3-4d96-b685-5360588aba0c.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](136c0f0a-4de2-4ab4-bd47-1c54ebfb192f.md) · *ft*
@@ -107,6 +118,7 @@
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](1f543bdf-7ec4-4c5e-8cea-1aa557499330.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](21cc2921-d881-4eb5-a58c-8a34a507a286.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](25593f65-bece-4e29-99d7-deade37b8db7.md) · *ft*
+- [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](322d26ba-3c5a-434f-82ad-326cc7e0f131.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](3607a3bc-0d99-44f0-bbe4-fa8a7c9acb3e.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](38bdc3ad-4f32-406c-a767-08209fc46dd8.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](409c2ca0-4432-40c5-8ef0-010c0e1787e2.md) · *ft*
@@ -134,19 +146,29 @@
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](9318053c-be70-4ab4-91aa-1a8aba44be13.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](9700dc43-6fa6-49a5-bdd2-9c1313bb7264.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](a304827b-3dc3-4e2d-8a29-5d07da03a404.md) · *ft*
+- [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](a40d5217-a270-4fd9-8727-fdeab5c4cc4d.md) · *ft*
+- [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](a592f14b-2d9b-4ea3-85c7-2ceaaa290460.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](a70509d8-c6c0-4534-9fd3-832f17f227ce.md) · *ft*
+- [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](a9e310f2-f036-4bad-b9ab-bc517dc7e8e2.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](aba9f2f5-4e6e-4fa9-8c31-f58faa4e196d.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](b2515ff3-2b80-42f3-818d-46e8cd7d4f6e.md) · *ft*
+- [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](b291d354-1478-4bda-b879-b20b70b73229.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](bbb48295-c68b-489d-83de-6c8dac91c161.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](bea44051-ed87-4930-baa3-b69408dd8720.md) · *ft*
+- [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](c3ef314d-69da-4c7a-a7b6-dcfce1dc6509.md) · *ft*
+- [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](cf05f906-7706-4c39-8628-9c28e69eda2b.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](d0b8adb7-6228-4c36-b63f-99a2cdf92283.md) · *ft*
+- [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](d11f2646-9af7-455b-9208-8be75750b219.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](d65e9b31-364a-4278-9c5a-b52114c24273.md) · *ft*
+- [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](d662d31e-c717-4f74-bcde-72851ec63cbb.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](da4197a7-d2d3-4a07-a2d9-1be4b7050f47.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](df775074-20a8-4ae5-955f-bf4e345aae63.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](e310df74-cf7d-4800-a021-825997fe72ed.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](e4522864-ef69-4d85-982c-6f85f475f679.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](e5bee838-62e2-4789-845b-3a33470680a9.md) · *ft*
+- [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](e910f599-c70e-4dfa-beb7-6905c1f81277.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](eaf5a725-ecd4-48fd-a153-087b9ef64600.md) · *ft*
+- [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](ed47cea3-a965-46a1-a15d-a904df0ef581.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](f3d0f882-61e1-467b-a55f-c20005e7d432.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](f9daa208-a204-4521-a1ea-b9cba67057b8.md) · *ft*
 - [News updates from December 14: BoE and ECB hold rates steady, ECB’s Lagarde pushes back against rate cuts expectations](fb47c1e5-49a0-4d9d-81b7-34f6d77eb3f0.md) · *ft*

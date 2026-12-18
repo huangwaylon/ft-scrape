@@ -1,6 +1,6 @@
 # 2023-12-15
 
-143 articles · [December 2023](../README.md)
+144 articles · [December 2023](../README.md)
 
 - [UK left vulnerable by government inaction on critical minerals, MPs warn](51799e45-80b2-4593-8988-9c5e340e0eae.md) · *markets*
 - [FT Crossword: Number 17,601](75335f12-77b8-452b-b028-2dd64e31e9eb.md) · *ft*
@@ -73,6 +73,7 @@
 - [‘Anything we make should last 100 years’: the designers fighting fast furniture](228ad1a9-cebe-41a0-a83f-4caee280ba62.md) · *ft*
 - [Is this 2023’s cringiest corporate Christmas video?](333e95c9-7029-4b36-a670-4a10e4266b8c.md) · *alphaville* (markets)
 - [Israeli control of Gaza would not ‘make sense’, says US security adviser](5b20f182-9f5a-4410-9917-e4d3874159ea.md) · *ft*
+- [Alexander Hawkins, Café Oto review — an intense night with a mystery guest appearance](bdb6651e-f43f-482d-b739-78d0bee23769.md) · *ft*
 - [Coutts told to improve communications after Nigel Farage scandal](6a92df04-c594-41fe-9dda-ea22ed8e4715.md) · *ft*
 - [Eurozone bond yields sink to nine-month low as economy struggles](f53a772e-a91d-49b3-bfe1-7ea403e78cda.md) · *markets*
 - [Prince Harry awarded £140,600 damages in Mirror Group hacking case](b30bca02-7a1f-4123-937e-087fb4498abc.md) · *ft*

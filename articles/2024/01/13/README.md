@@ -1,6 +1,6 @@
 # 2024-01-13
 
-23 articles · [January 2024](../README.md)
+24 articles · [January 2024](../README.md)
 
 - [Taiwan’s ruling party secures presidency as voters defy China](bc1b9521-8381-4fb8-aebd-80846a18085d.md) · *ft*
 - [Isaac Levido: the man charged with delivering an unlikely Tory election win](c05a6bf2-aa3c-4912-b025-2cb65127eacd.md) · *ft*
@@ -12,6 +12,7 @@
 - [Nike races to keep from losing ground to more nimble rivals](e83d7cf5-5752-469e-bdf2-659bc5c92c1c.md) · *ft*
 - [What can the National Gallery offer Britain as it turns 200?](958d399f-57a5-4db5-9ba3-72de072d7af2.md) · *ft*
 - [Artisans bring AI tools to the workbench](a7f2783f-899c-4379-a364-292fd99c76d3.md) · *technology*
+- [The UK has an accountability problem — just look at the Post Office](12174950-8729-4ec0-95b0-693b76bce175.md) · *ft*
 - [JPR Williams, rugby player, 1949-2024](c55a50ed-b6be-49e8-a2e5-904d4d940ee4.md) · *ft*
 - [How to build a cellar: a guide to affordable bordeaux](08b3f4f6-db64-4f39-8123-82dbad65a3c2.md) · *ft*
 - [The statue that moved — and the cousin I never knew](20629397-637a-42bd-a3c7-72ca88fcb1a3.md) · *ft*

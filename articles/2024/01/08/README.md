@@ -1,6 +1,6 @@
 # 2024-01-08
 
-114 articles · [January 2024](../README.md)
+137 articles · [January 2024](../README.md)
 
 - [Letter: Here’s a challenge from a professor of econometrics](ef2e9241-c3a5-44e1-b530-37f9732178b9.md) · *ft*
 - [FT Crossword: Number 17,623](3338dad3-b4ff-44ea-8018-b856db24afcf.md) · *ft*
@@ -10,10 +10,13 @@
 - [Letter: FT columnist is definitely on to something](8acc538e-3824-45de-87ad-505140e5d2c3.md) · *ft*
 - [Letter: Reading the runes on China’s central bank boss](ea8b821d-ca53-4eca-bd2a-d065457b8680.md) · *ft*
 - [Linklaters hires Shearman dealmaker as ‘magic circle’ jostles for US foothold](4d319a37-a1f9-4ebd-a4d1-fb0f7801593e.md) · *ft*
+- [Manufacturers more optimistic about UK as base of operations than a year ago](39adf573-08e6-4b63-a07e-fc63cf80704b.md) · *ft*
 - [Letter: The story of Bank Polski’s reserves has echoes today](3bad0d4d-1814-45d8-b457-840ee929f348.md) · *ft*
 - [Letter: Forget tax cuts, EV owners have more pressing needs](4eaadc8c-c233-4dd2-a014-6c7bd066b494.md) · *ft*
+- [Letter: Private equity ‘pass-the-parcel’ poses client risk](cfd56ffc-70d8-436e-9cba-52f2b8927f98.md) · *ft*
 - [How Hyundai became big in America after focusing on smaller electric vehicles](9b7ca6e1-3e9d-400d-a1eb-fc553f7cb684.md) · *ft*
 - [UK councils sound alarm over transition to digital telephone system](df368907-17a8-43cb-9a8e-28be20e6ea7c.md) · *ft*
+- [Can schedule send save us from out-of-hours emails?](d768f271-4f9d-43e2-ba73-c557a91d7839.md) · *ft*
 - [Teaching sustainable finance can only better equip students to understand systemic risks](c5411e11-733d-4f32-ae78-86230c20f7a2.md) · *markets*
 - [EU urges Big Tech to promote opposition media in Belarus](0b33b19f-6ded-4458-be0b-b335cdf31f17.md) · *technology*
 - [Largest US banks set to log sharp rise in bad loans](e7361b25-1082-4b18-852a-dea85ccef7d4.md) · *ft*
@@ -23,6 +26,7 @@
 - [A job for the CIA — its global reach inspires the latest spy thrillers](2529d482-b4ba-45fa-8c8b-6e7104725bec.md) · *ft*
 - [Remarkable testimony in the podcast June: Voice of a Silent Twin — review](1455f544-ce80-41ac-a3c4-c4f51d067ee2.md) · *ft*
 - [Brazil warns dengue cases could hit 5mn as extreme weather takes toll](2f3b9b80-7b9a-42d4-bf7f-ea8492a8da24.md) · *ft*
+- [The US shale magnate trying to sell oil and gas jobs to Generation Z](3b532ba4-7d10-44fe-8d08-eaceb952d2e7.md) · *markets*
 - [Orbex names tech entrepreneur and ex-space agency chief to lead next stage for start-up](e0969502-c246-4b3c-9193-5b4196c1dbd5.md) · *technology*
 - [Thai worker describes ordeal as Gaza captive](525afd6f-01bd-4afe-b724-057eed8df7aa.md) · *ft*
 - [ETF investors jumped into a host of lossmaking trades in 2023](8a81a19e-0e69-4cb2-8768-89117bd67c8f.md) · *markets* (equities)
@@ -30,18 +34,26 @@
 - [Kim’s Convenience writer Ins Choi: ‘I want a broad audience to see Asians as normal people’](a9593de4-91f5-4166-967e-86747561d4bc.md) · *ft*
 - [Ask a Stylist: how to liven up your winter wardrobe](bab64fe0-4d11-45ad-a695-87587197cba9.md) · *ft*
 - [Deloitte rolls out artificial intelligence chatbot to employees](38ab8068-9f09-4104-859d-111aa1dc47ad.md) · *technology*
+- [China seeks to ease video game industry’s fears of another crackdown](43c50902-991f-4754-a982-11434213f0e0.md) · *technology*
 - [Go with the flow](477f189d-d571-453f-b107-758d5e4aff7e.md) · *ft*
 - [The costly, controversial outsourcing of NHS mental health services](c10f08f5-9d8b-4439-a754-57cf67dd15d3.md) · *ft*
 - [How Meloni’s new ‘Capital Bill’ could backfire on corporate Italy](5472fd6d-9de6-45a3-b584-a43cb49780ff.md) · *markets* (equities)
 - [Transcript: Football clubs are pouring billions into stadiums](909a72c6-f127-4d0a-bf94-e410894d59e3.md) · *ft*
+- [Thames Water’s new boss faces task of persuading investors over turnaround plan](fe8f6796-7be8-4778-9f20-26843f7fd319.md) · *ft*
 - [A travel guide for visiting all 50 US states](1f650f9d-9e36-4592-a74c-773fc18809e6.md) · *ft*
+- [Football clubs are pouring billions into stadiums](5cbcc973-d3ad-40af-8921-d00a7838e7e6.md) · *ft*
 - [Transcript: A travel guide for visiting all 50 US states](a796ce3e-fc66-4a4e-ba56-c6016a651ca7.md) · *ft*
+- [How Charles Michel’s parliament plan fires up the EU’s top job battle](f8ede923-9e04-4ebf-9996-69cb8e8d5ab2.md) · *ft*
 - [Asset Management: Investors hope for China turnaround](58c6c58b-ac8f-4ed5-bfaf-f3f5bf8083f5.md) · *markets* (equities)
 - [China accuses foreign consultant of spying for MI6](1c1f7849-52ad-4b42-9dfa-ea522d9f1e9c.md) · *ft*
+- [The cooling labour market is still warm enough](5b83b83a-e6b0-49c2-934a-d2f30e8e66a0.md) · *unhedged* (markets, technology)
+- [South Korea widens probe on ‘exotic notes’ tied to Hong Kong stock index](57cd5036-bcc8-4c91-bbcb-d96f471a2616.md) · *markets*
 - [FTAV’s further reading](5fc43360-b831-473d-aa59-b63f73ff89c0.md) · *alphaville*
 - [China detains executive of Evergrande’s electric vehicle unit](acd9353a-b7d0-4bcc-bd12-6ce132274ad2.md) · *ft*
 - [Bet365 chief Denise Coates’s salary rises to £221mn](f87e131b-08d0-4dfe-96b7-af09af2218c3.md) · *ft*
 - [Fate of pioneering private US Moon mission in jeopardy](99547bba-979f-4561-8083-6a59463cac8f.md) · *ft*
+- [‘Slower for longer’](1b2eef04-5ad7-4b92-8be7-4e06a9b7b7b5.md) · *alphaville*
+- [Rishi Sunak bets on a double whammy to hold on to power](f5c5032c-a56a-4b93-90a1-f0bbe6a13b2d.md) · *ft*
 - [Argentina’s new government faces crucial test over $16bn US judgment](88731450-2019-4375-a544-24d2f511bf28.md) · *ft*
 - [Boeing and supplier shares fall after mid-flight Alaska Airlines accident](1cd3e460-f1c3-409b-b44d-e54a0879d450.md) · *ft*
 - [We made a chart of the FTSE’s biggest companies and nearly lost our minds](e3f35f22-2464-412a-8112-56676f7241c9.md) · *alphaville* (markets, equities)
@@ -54,6 +66,7 @@
 - [Why Red Sea attacks won’t derail globalisation (Probably)](8f8af7d2-e9ce-4dfe-81b2-9e23b3265e20.md) · *ft*
 - [Evergrande’s EV troubles reflect BYD’s squeeze of Chinese rivals](683d3969-9884-4f2b-b202-80fbcbb9b7d6.md) · *lex*
 - [Chess: Hastings plans to revive its vintage years](ad537434-e474-4cf8-a99d-a2c20eb08620.md) · *ft*
+- [Berkshire Hathaway settles dispute over value of Pilot Travel Centers](1c2d7a5a-6e42-4a74-b7ff-61cfba2643f5.md) · *ft*
 - [The migrants who are pawns in the politics of US immigration](dfa1ca2e-4b62-46cf-8bb7-65d5f400defc.md) · *ft*
 - [Rishi Sunak backs calls for review of former Post Office chief’s CBE](07972f06-5845-4e9c-81f9-0cf93f5387d2.md) · *ft*
 - [Silver balls, rippling water and sniggers in The Timeless Moment at the Staatsoper Berlin — review](8705d107-679b-4d26-ba76-fc31e12f7763.md) · *ft*
@@ -66,7 +79,9 @@
 - [Bill Ackman or American Psycho? Take the quiz](f1c31251-4c06-47e6-8495-106c2e4a6118.md) · *alphaville*
 - [Germany lifts objection to sending Eurofighter jets to Saudi Arabia](be8b6c4e-01c1-4fe6-9844-23e36bf715f8.md) · *ft*
 - [Why Shell’s downstream weakness bodes ill for the global economy](a5a4a9d0-61e8-482e-8f98-094d3705fce1.md) · *markets* (lex)
+- [Lula and Bolsonaro trade jibes over rioting that shook Brazil](d8c926b9-c871-4994-bee2-52299c08e77d.md) · *ft*
 - [Oil drops sharply as Saudi price cuts overshadow Middle East tensions](44f94e0f-1e85-4ef3-a078-9b59b5bec26d.md) · *markets*
+- [Joe Biden stands by Lloyd Austin despite lack of hospitalisation disclosure](53ed1873-6786-4310-8a78-f80c9acffc95.md) · *ft*
 - [The EU’s new fiscal rules are not fit for purpose](2ce3860e-b2c9-4579-9600-8b424b014f94.md) · *ft*
 - [UK charities warn against scrapping mortality data for the homeless](fe9cc6f3-4d21-45ca-b3b2-99676adc9eb0.md) · *ft*
 - [Apple to sell Vision Pro in US next month](082af38f-48c8-490e-8c90-7691f8722552.md) · *technology*
@@ -80,6 +95,7 @@
 - [What the Max 9 mess means for Boeing’s debt](15cad233-9009-487a-a98b-a45a77652cb7.md) · *alphaville*
 - [OpenAI says New York Times ‘manipulated’ ChatGPT in copyright feud](04861d1e-2e9f-4b92-a294-8d0c223a8287.md) · *technology*
 - [Profits triple at Teesworks project after transfer to private developers](d920dcf5-6b14-4fb8-b2fa-317b5ca819d3.md) · *ft*
+- [Investors warn governments about high levels of public debt](33f85fd6-55ec-45a1-a1b6-69a845726d58.md) · *markets*
 - [FirstFT: Bain picks European Christophe De Vusser to lead consulting group](30c1b1ff-48db-4138-907f-ed506f4fcc1b.md) · *martin-wolf*
 - [Pirelli shares jump after Italian investors boost stake in tyremaker](74a3c2bd-06b7-4250-8f4b-34c80d55252f.md) · *ft*
 - [United and Alaska Airlines find loose parts on Boeing 737 Maxes](8d2c6102-6f5e-470b-a851-1a26b2985b8a.md) · *ft*
@@ -96,14 +112,21 @@
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](3399c848-11af-4eb2-b4db-3b6e0b49a19f.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](49d5935b-d2be-445b-a901-f4d5ec55af21.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](4a3c63bc-4de8-49ae-a674-add331b3ab69.md) · *ft*
+- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](5000a3ff-d448-42ba-8486-09c17a96a14a.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](5dc87c81-29a7-4832-8fc6-9bffc06ad771.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](60574b3f-5ca5-4afe-a14a-adf008c288ae.md) · *ft*
+- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](66995a01-9417-4f92-9c57-dcfd3fd8bada.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](6b4a9408-3b33-4af2-8897-f0ce8fed5c4e.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](75c10467-608a-4041-bee8-7eb14b8d6304.md) · *ft*
+- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](7fa336f6-e640-42f2-ab81-dfa6f4d8701f.md) · *ft*
+- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](7fead76b-4e67-491b-a0ff-c5f5cafa384b.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](83ff5c2a-70ca-466c-a704-738e9be28ca6.md) · *ft*
+- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](8b384b91-9289-41f6-afa4-f0a5446405ff.md) · *ft*
+- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](929d20b9-ed0e-435a-a60b-a37e9293248e.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](95109e68-e3c8-4d55-bf8c-48e71d124ec2.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](9516d5a2-8a10-43b3-bad7-cfcd226711f1.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](99ab5fb1-1c75-4d20-bc46-275c05c206b0.md) · *ft*
+- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](9a1a1e9c-dd83-4126-a4d8-3ae9d68c4ee9.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](9b7db04b-d4ca-494a-b555-7810ebc530f6.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](9d34fb61-3f15-4fa8-8a13-1d4b5d654a4e.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](a9dfc0e3-161f-4baf-bc57-1fd820266a03.md) · *ft*

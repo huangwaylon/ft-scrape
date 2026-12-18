@@ -1,8 +1,9 @@
 # 2023-12-18
 
-130 articles · [December 2023](../README.md)
+144 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,603](cf680df4-6495-4f4f-b967-6659f7c52633.md) · *ft*
+- [UK’s biggest companies failing to close pay gap, says report](ce0fa1d4-9883-4252-a79e-96548c3cecef.md) · *ft*
 - [UK ministers accused of caving in to pressure from anti-development lobby](52fb9d8e-fc95-4ea8-b913-9f2fe093ffb4.md) · *ft*
 - [Environmentalists to take legal action against North Sea oilfield project](4d988232-97df-4305-82cc-be5406670f5e.md) · *markets*
 - [NHS to pioneer drone deliveries in bid to improve service](79008632-ccbc-4ca0-ba3d-97d1b09ac5a8.md) · *technology*
@@ -21,6 +22,7 @@
 - [US High School Economics class: Is the last mile really the hardest?](54f2e17f-7255-42ee-bafb-d75df20ee5a4.md) · *ft*
 - [Politics class: Rishi Sunak secures win in Rwanda asylum vote](e2ee6bd5-8c2f-4405-b77c-9c528d583d88.md) · *ft*
 - [Our 2024 cultural predictions: short movies, glitter chaos, cabbage](7c9fe07f-98a9-41e7-94b0-668133370e64.md) · *ft*
+- [Bankruptcies soar as high rates and end of Covid aid hit businesses hard](a02cb631-8ae4-4ac2-be45-edfa776ed75f.md) · *ft*
 - [Luxury skiwear storms the slopes](731bfd12-87b9-4787-b73a-29e62f775b8f.md) · *ft*
 - [Weight of US passive money seen as magnet for listings](662af281-b3c0-4556-81dc-eaeb8610593f.md) · *markets* (equities)
 - [Heavyweight — the big-hearted podcast that’s looking for a home](f514f1b9-a7a4-4281-a238-62e2004897b5.md) · *ft*
@@ -31,6 +33,7 @@
 - [European buyout firms increase salaries despite downturn](424eede7-9b4f-4ab4-b489-55b7b46f6073.md) · *markets*
 - [Transcript: A Chinese spy in Europe’s midst](55800b41-e65b-4ce5-85ba-100727cdc6a2.md) · *ft*
 - [The Fed should resist market bullying](7d252519-b2be-4258-9b97-774e86584901.md) · *markets*
+- [EU strives to make Orbán realise ‘full costs’ of isolation after Ukraine veto](96d15e1a-4e23-4013-a5ba-8234f993b8b4.md) · *ft*
 - [Cult Danish fashion label Rotate: our perfect Copenhagen weekend](d52345c7-9b0b-4ef1-bd20-48fcee74866d.md) · *ft*
 - [Transcript: Our 2024 cultural predictions — short movies, glitter chaos, cabbage](0a74a75a-c14c-4378-88a1-103eff016391.md) · *ft*
 - [Protesters vs critical minerals: Panama copper fiasco shows risks to green transition](1d3e72fb-9c6d-48da-963d-31afd456850f.md) · *ft*
@@ -42,17 +45,22 @@
 - [Higher for longer lives on](cc1e3f19-be69-4eeb-87f4-8119e925ca59.md) · *unhedged* (markets, equities)
 - [FTAV’s further reading](f2033d53-4a65-41bf-bc53-6f92849e0d45.md) · *alphaville*
 - [Iliad proposes merger of Italian operations with Vodafone Italia](e44f6c36-319f-465c-bbe3-f0d5111e4b0b.md) · *ft*
+- [Games Workshop seals deal with Amazon to bring Warhammer to screens](a4a500e9-21a6-45f9-aaf0-39509f555054.md) · *technology*
 - [Indian billionaire Sajjan Jindal denies sexual assault allegations](4e41edf4-05e0-4299-96ad-f80e09a47eb7.md) · *ft*
 - [Pouring scorn on teachers is a press strategy, not a plan for reform](70e91bc8-fbe0-490a-b9cf-973604d26110.md) · *ft*
 - [China curtails ‘dangerous’ fighter jet manoeuvres after Xi-Biden summit](c141df36-dc64-44ae-bcf5-fa9eb1683d1c.md) · *ft*
+- [UK to introduce carbon levy on imports by 2027](c3ea19ff-537b-4708-865e-8d2a1ec58051.md) · *ft*
 - [Northern Ireland talks to continue after DUP deals blow to hopes of pre-Christmas accord](7b3e82de-bcb8-48a2-add4-50f7c9d0a2b8.md) · *ft*
+- [Fed official says markets a ‘bit ahead’ of central bank on rate cuts](ad029db4-d758-49a5-a38a-e505956e6784.md) · *ft*
 - [Academics fight back against donors’ influence after turmoil at Penn](0c180bcd-3882-4a3d-ad04-6166284984ab.md) · *ft*
 - [Ukraine and its backers need a credible path to victory](75da21e8-8209-4144-bd18-3c3f45d4c95c.md) · *ft*
 - [Nippon Steel agrees to buy US Steel for $14.9bn](26c39a28-45cd-44c5-aea4-d829792f8e53.md) · *ft*
 - [Unilever sells slow-growing brands like Q-tips to private equity group](01fb4841-b63d-4318-82bf-76f70b7c3d5b.md) · *ft*
 - [Impact investors see opportunity in education](f2820930-6dae-4cad-b37c-7e90ffbb2fe5.md) · *ft*
+- [The stories behind 12 of the finest Christmas songs](aa98f895-4754-41f7-96d6-de8034ba21ad.md) · *ft*
 - [Tesla rival Nio secures $2.2bn investment from Abu Dhabi fund](121e662c-a4c6-45eb-82c3-ae348a302971.md) · *ft*
 - [BP pauses oil shipments through Red Sea after rebel attacks](272c7289-a788-4096-aa25-1f3740eb1c5b.md) · *markets*
+- [London’s transport body warns of funding shortfall after securing £250mn](9772712b-72b5-4911-9d43-682227fc9c5b.md) · *ft*
 - [And the winner is…](de148d01-0df5-43d0-a84d-12e6be852ef2.md) · *alphaville*
 - [A year of dodging trade catastrophe, but risks are looming. (Same as last year)](420ba3ce-6170-4e37-9dfc-1c6abc9527ce.md) · *ft*
 - [Aleksandar Vučić triumphs in Serbian election as opposition crumbles](c9f66d7f-c783-478d-bf20-92ccf6257084.md) · *ft*
@@ -69,8 +77,10 @@
 - [Fans in raptures as the church of Hozier arrives in London — review](692b620a-1c5f-4b7a-bb84-3f20b4926929.md) · *ft*
 - [Gatekeepers beware: the new US corporate transparency act could be a game-changer](25478f33-f73c-424f-a3ad-84cbb4fc50c2.md) · *markets*
 - [Octopus Energy raises $800mn to boost valuation close to $8bn](de137f9e-6eb8-40f6-a09c-af3949e9c152.md) · *ft*
+- [Egypt’s Abdel Fattah al-Sisi wins third term as president](b207fc50-a806-4ec3-8718-3f0ff1f81f7b.md) · *ft*
 - [UK tax: carbon stroppy tariff will be a freezer squeezer](0e9c1e72-4ece-4895-848b-9c514b9fc3ab.md) · *lex*
 - [Telecoms: Iliad can bring Vodafone’s Italian epic to a happy ending](e6011b0e-be7c-4630-a196-93f3830d5b9a.md) · *lex*
+- [Pro-child policies are all very well, but what about being pro-parent too?](cb93c040-a719-446f-9ec2-9ead9f1301ab.md) · *ft*
 - [Games Workshop: orc ward squad fears Amazon hammering](6c0f92ad-5a11-4e8d-aa7a-963dc1e973ac.md) · *lex* (technology)
 - [Bridge: Play for a mis-defence, or take decisive and potentially humiliating action?](b9765438-7709-4441-b583-f5765c93d28e.md) · *ft*
 - [Apple halts US sales of Watch before Christmas after losing patent case](52a15bec-8dc2-4a19-9749-8b353c53035c.md) · *technology*
@@ -128,7 +138,11 @@
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](bfc1fbe6-627b-40da-9ba0-b43111875f6c.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](c4b55694-1097-4005-a495-df49792833e8.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](c6da3a33-929a-4be5-bd22-8efe71aff7a9.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](c9dbde58-8315-4267-80fe-0382360af4f1.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](d1eaf946-e1c8-4600-b4f9-3b68d4b9f838.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](d83fe7b3-77b0-4256-8612-40bd707f1c1d.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](e560d317-a9a3-4547-b1a3-091547f70a1d.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](ef29e7c0-0994-4e71-8033-27b25824eebd.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](f8d6d0d7-263a-4eab-8412-bc3c716cba29.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](feeaeeaf-db3e-4bf5-ade1-6e711d7e52db.md) · *ft*
+- [Cardinal convicted of fraud in Vatican court case protests his innocence](a7d38a86-0013-424e-b3b6-44eafcb3c224.md) · *ft*

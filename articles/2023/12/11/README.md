@@ -1,6 +1,6 @@
 # 2023-12-11
 
-140 articles · [December 2023](../README.md)
+149 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,597](cdfafc3c-64af-4622-86ab-9caf8ac17d6f.md) · *ft*
 - [European mortgage market set for lowest growth in a decade](c585cc68-880c-44af-95e4-8be50676b095.md) · *ft*
@@ -17,6 +17,7 @@
 - [Passive dividend equity funds underperform active rivals](9a1e72bb-0bd8-4018-8c11-1aace1ee10cf.md) · *equities*
 - [Books books books! You asked, we answered](02eb130e-53b7-401d-9387-ed805b692f39.md) · *ft*
 - [The Big Four’s year of layoffs](542e6322-e316-4e49-88b4-2f959928f704.md) · *ft*
+- [The Second Victim tracks one woman’s heartbreaking journey towards identity and justice — podcast review](9c91b752-bb62-4d20-ab54-8c8d59762639.md) · *ft*
 - [Drawing in Colour, Oxford review — Renaissance and Baroque imaginations in full flight](953ed11f-b189-4077-b769-9009982c88d6.md) · *ft*
 - [Making lemonade out of macro lemons](2dc1a5ad-87d4-4a75-a9ae-7b858c39ec55.md) · *markets* (equities)
 - [Best podcasts of 2023 — Paul McCartney, Rylan and a shaman scammer](84cd52c4-9b25-4d88-8eea-793b6574aad8.md) · *ft*
@@ -35,6 +36,7 @@
 - [A real-life mega-robot...](7127420c-bc56-40cf-8700-58fcbee7c224.md) · *ft*
 - [Thames Water’s convoluted financial plumbing is part of the problem](ce2f759a-0f3a-4880-8d67-371e9de7cf60.md) · *markets*
 - [Can Golden Goose do more than sneakers?](b686281a-99b9-428a-b660-65b39e4cf629.md) · *ft*
+- [Ukraine’s Shakhtar Donetsk seizes on European wins to boost overseas profile](1ad8efcf-3ac1-45ca-8d6d-2840b19e4e1e.md) · *ft*
 - [Bank of England lags behind peers in battle to curb inflation, investors warn](39d2ed60-a091-4fce-bd8d-ecb26414389d.md) · *ft*
 - [Tax justice is yet to hit the richest ‘citizens of the world’](78b98a73-2b9f-425c-a56e-060cff428eea.md) · *ft*
 - [Transcript: Books books books! You asked, we answered](772b4d49-601f-47cc-bde5-3699069873a1.md) · *ft*
@@ -43,11 +45,13 @@
 - [Can the EU uphold its promises to support Ukraine ‘as long as it takes’?](d5035b51-1a15-4093-938f-55a5e98fd69d.md) · *ft*
 - [FTAV’s further reading](305a8917-13d7-43cf-9463-31d49853e752.md) · *alphaville*
 - [Wall Street’s last recession holdouts](85049bb2-c18d-4beb-8aea-4b867c2a5851.md) · *unhedged*
+- [TikTok to take over Indonesia’s Tokopedia in bid to overcome ecommerce rules](2678b6ae-f2af-46cb-a138-bdc927e673f9.md) · *technology*
 - [Playing Games by Huma Qureshi — a tale of two sisters](bf997188-8668-4ea9-9ef9-8c0dd526fbd7.md) · *ft*
 - [Reform UK hopes to capitalise on Tory failures as Nigel Farage looms large](efe6f242-def4-47cc-b30f-594e3ec27bc5.md) · *ft*
 - [The secret to being a star analyst](747b8ad5-864b-45ce-a79f-971a3fdf2402.md) · *alphaville*
 - [Ex-footballer Zlatan Ibrahimović to join AC Milan owner RedBird](d856e65a-4f35-4673-86de-6ac8132d8642.md) · *markets*
 - [Rwanda bill does not go far enough, Tory right tells Rishi Sunak](6e5eae68-c78b-48c2-ac39-882368fa55f6.md) · *ft*
+- [Rishi Sunak denies ‘Eat Out to Help Out’ micro-policy drove Covid wave](9e908b84-47a1-4d40-a59d-f5bab24d13e4.md) · *ft*
 - [Juergen Teller’s nativity](b24f0f8e-a82c-462e-b573-80bd4027f7d7.md) · *ft*
 - [Uplifting gifting: Christmas presents](60e831c8-9b3e-4ee8-9813-bbe4ac55d632.md) · *ft*
 - [Farage rules out joining Tories with Rishi Sunak in charge](f1e01c85-d7dc-44ec-b211-a3d1c8074b5b.md) · *ft*
@@ -64,7 +68,9 @@
 - [Chappell Roan, Heaven review — romantic disappointments and erotic possibilities drive urgent pop](446afab1-b508-4c0a-a4e9-0d93c1825657.md) · *ft*
 - [Chess: Michael Adams wins London Classic at age 52](19ef544d-90a7-4152-bcbc-43ff4f5525aa.md) · *ft*
 - [China’s failed charm campaign](18c596b5-ec97-4720-8762-65a1378cd756.md) · *martin-wolf*
+- [Two conductors explore Nordic and Russian repertoire at the Barbican — review](3fc196d2-c611-4155-a130-a3ce1c8e4a20.md) · *ft*
 - [Austria shifts stance on letting Romania and Bulgaria into Schengen](0fb4cce3-26a0-43ab-aaf1-ec77278e9e68.md) · *ft*
+- [Activist investor Cevian records 20% gain boosted by CRH relisting](957f6b6e-f37a-49db-941e-0ee6a3329566.md) · *markets* (equities)
 - [German football clubs vote to back private equity investment](78faca70-92c5-4f27-807b-195137d9d76b.md) · *markets*
 - [The ‘cocaine bear’ ETF keeps on huffing](0a9cfaaf-feca-40d1-97da-80b697d03bd7.md) · *alphaville* (markets)
 - [Imperious playing from Rachael Cohen at Ladbroke Hall — review](6ace1913-6f7a-4a43-a9ef-8a5a546e2875.md) · *ft*
@@ -79,6 +85,7 @@
 - [Scientists use brain-like tissue in advance for ‘biocomputing’ research](5a9beab9-e757-43de-93ce-a222d54c8773.md) · *technology*
 - [The London cheesemonger fit for a king](da87fa62-0542-4009-a6f3-55918bf93be7.md) · *ft*
 - [UK SME loans: banks are guaranteed trouble in their push for home rule](8e73232c-878c-49d4-bfbc-55f19c185603.md) · *lex*
+- [Italian court acquits former Monte dei Paschi bosses in derivatives case](fe4f059e-706c-4cf5-a291-7cd9a9f8df27.md) · *markets*
 - [Regulators must resist banks’ magical thinking](420d0420-0cf6-4825-93dd-9a1c4b6d7760.md) · *markets*
 - [UK government offers £2.5bn to stabilise Northern Ireland finances](1f853f3f-061d-4f06-8e11-a9e56421c2e5.md) · *ft*
 - [Central banks set to hold interest rates high into 2024](c71a7a1c-c5be-47f7-854c-15dcbc7b1e27.md) · *ft*
@@ -98,12 +105,14 @@
 - [Signa fires René Benko ally for suspected ‘gross violations’ of duties](5845b520-c768-4470-bc8f-99fcaa4d36b1.md) · *ft*
 - [General Atlantic takes first step towards potential US listing](69df2f13-ddcb-4bf5-a3f4-0dfce93c4bf4.md) · *markets*
 - [Israel to allow more Gaza aid to be monitored at second checkpoint](5b77d16c-945e-4033-93b4-b084129e52db.md) · *ft*
+- [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](06050948-986e-4763-88d1-2c941ce22931.md) · *ft*
 - [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](0809a9a3-5ae2-4d6d-b874-196444baec4b.md) · *ft*
 - [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](0845c134-1e3f-412b-8bf2-5de3064ff1c4.md) · *ft*
 - [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](0b2825c6-1f52-4d3f-afc7-0dec6cbe1759.md) · *ft*
 - [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](1080ec82-c9df-4ff1-9521-199ee5a0aa51.md) · *ft*
 - [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](24400369-163f-49d0-a75b-742a9390ffdb.md) · *ft*
 - [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](2b12a2d4-92ec-4dfd-9db8-434c26259c18.md) · *ft*
+- [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](2c0a893d-337f-4adc-b9d8-584379ab74dc.md) · *ft*
 - [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](30bea2a3-cc59-4d7a-a751-bfa7dfb0dab7.md) · *ft*
 - [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](4689c671-1ad8-4ca5-80c6-7fdbf7374b82.md) · *ft*
 - [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](59cb6f9d-b8ac-4801-ac13-186003c65bea.md) · *ft*

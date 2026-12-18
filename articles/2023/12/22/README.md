@@ -1,6 +1,6 @@
 # 2023-12-22
 
-95 articles · [December 2023](../README.md)
+98 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,607](01163580-1f04-4cb7-aed2-27c0dfb98b5d.md) · *ft*
 - [Letter: Where was Taylor Swift in Women of 2023 spread?](9e31c20b-e67d-4787-93fc-9273c2ef034a.md) · *ft*
@@ -43,6 +43,7 @@
 - [KPMG Dubai partners raised concerns about Freshfields review](22542bb2-1d60-444e-b622-c2670caa3633.md) · *ft*
 - [An effective altruist’s guide to Christmas](a14c700e-a8d2-4b7b-b2cc-4219c2502b53.md) · *ft*
 - [Five gold rings? I’d rather have silver](aa1ddb84-67cf-4272-b864-5a06040a5f9a.md) · *markets*
+- [Biden’s troubled Gaza strategy: ‘the US looks feckless’](edebf6ef-155e-4aad-a41b-7e31016cad96.md) · *ft*
 - [Is your coat fashionably long enough?](b9bbbc16-e09a-4feb-8dc3-fd1ab15587d1.md) · *ft*
 - [From the archive: Escape from Kuwait](2057e3a5-2746-496c-bb8d-40d9391e1e6d.md) · *ft*
 - [Transcript: The year of weight loss drugs](698c4a63-ee42-4847-a9ac-798c5567cdc0.md) · *ft*
@@ -66,6 +67,7 @@
 - [It ain’t over till it’s a leftover](8c6fa751-cbeb-4a6c-9d7f-e9d82d64f1d1.md) · *ft*
 - [French far-right leader eyes power after hailing immigration ‘victory’](4754b9e0-0215-493a-81d5-f789ace901c2.md) · *ft*
 - [Falling US inflation boosts stocks and hopes of soft landing for the economy](43b254ce-9133-4455-81f1-f765f361d4c0.md) · *markets* (equities)
+- [A comprehensive round-up of 2024 investment outlook reports (updated)](d8d07ed4-d13b-49f2-b3ab-ffcb073a434e.md) · *alphaville*
 - [When your bank rediscovers the case for human contact](2f832c4d-4af8-4cce-a2fa-739a3f293ad4.md) · *ft*
 - [US threatens sanctions on banks that help fund Russia’s war machine](efa429d6-4155-4000-add9-a9d9f65e340f.md) · *ft*
 - [Wally Adeyemo: The US is ready to impose sanctions on foreign financial institutions when others don’t](f1fe5ece-323c-401f-870b-cd45c92bf84a.md) · *ft*
@@ -92,6 +94,7 @@
 - [The gift of giving](b0df3abf-1441-44e1-8e76-7a351afe6a35.md) · *ft-view*
 - [The festive case for faith-based investing](f2b99d72-0ce6-4896-a038-c56725e75ddb.md) · *markets* (equities)
 - [Simon Robey scores £20mn payday as Robey Warshaw profits climb](b968886c-1801-48e3-9f69-62956e51cb6d.md) · *ft*
+- [US Supreme Court will not fast-track Donald Trump presidential immunity appeal](fc2389af-bcf0-43f8-b257-2fd33c55cc7c.md) · *ft*
 - [Is the tide finally turning for unloved UK stocks?](eceb77d7-c12e-4d6b-97ad-693a0a4c1f2f.md) · *markets* (equities)
 - [2023: the FT’s year in review](6b619fad-ea29-4845-806f-3ee635cc97e3.md) · *markets*
 - [US says Iran ‘deeply involved’ in Houthi Red Sea shipping attacks](87325ffa-e1a7-4480-804b-a1cc42f8f141.md) · *ft*

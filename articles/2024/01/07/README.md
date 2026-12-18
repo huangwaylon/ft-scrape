@@ -1,19 +1,25 @@
 # 2024-01-07
 
-65 articles · [January 2024](../README.md)
+81 articles · [January 2024](../README.md)
 
 - [Sunday Number 28: World Puzzle](57a1c157-c51f-4a00-85e7-1ce1d71edcde.md) · *ft*
 - [China’s court database reform stokes fears for transparency in legal sector](665a48d5-2ce0-4661-91c9-6dbebe2e4b9b.md) · *ft*
 - [Australian regulator steps up greenwashing crackdown](2e626aec-aeee-4043-a50f-09a93652a278.md) · *markets*
+- [Ministers aim to create register of ‘missing children’ in England before election](d749a6cb-9a0d-4aeb-af58-a8e8aceb58f7.md) · *ft*
 - [Grant Thornton demoted from top tier of audit supervision after cutting high-profile clients](09ee6b40-8d72-42d7-8393-f2da969986d3.md) · *markets*
 - [‘We’re the good guys’ in energy transition, says US exporter of LNG](16042a9f-0184-4e81-997a-23b865c80345.md) · *markets*
 - [Victoria Villarruel: Argentina’s hardline vice-president seeking to rewrite its history](aab162b5-ac73-4682-bc96-8c319eeac43b.md) · *ft*
 - [Where to feel good 2024](f2befe1d-847b-4231-9096-91b33d680086.md) · *ft*
+- [Workplace friendships should be encouraged not policed](0e123d87-3ab4-4841-ac6d-e12bf7418fd8.md) · *lex*
+- [Irish stock exchange boss hits out at ‘bizarre’ tax rules after company exits](b3906318-840a-4757-9e76-86b97bee43ed.md) · *markets* (equities)
 - [G20 push for faster payments risks weakening Russia sanctions, experts warn](b84c4d12-0591-44c9-b49a-fe198373235a.md) · *markets* (technology)
+- [World’s biggest mining project to start after 27 years of setbacks and scandals](80f37963-c718-4f8b-8d77-0f0d5b1c99fe.md) · *markets*
 - [Global shipping fleet ages as shipowners resist shift to greener fuels](ca7736ab-35eb-4f87-a60a-d4279e8aecb7.md) · *markets*
+- [London Underground strikes called off after late breakthrough in talks](c27b351b-327c-40a5-911b-78997bfa0fa0.md) · *ft*
 - [Will scandal imperil Japanese PM’s bolder defence policy?](7f1b0deb-bd0c-4370-a0c7-a2ea9e879ced.md) · *ft*
 - [Why internet slang is a riddle for bosses](b73d81c0-b4b8-40f9-b0e4-8f97a1701d0b.md) · *ft*
 - [Private equity targets UK accounting firms](200d78b8-c5fe-4238-9ee5-27c9e84a083d.md) · *markets*
+- [Kitesurfing nirvana in Miavana](95a0ae2e-578f-41c6-90a6-4b3f2b214e6d.md) · *ft*
 - [Military briefing: Russia has the upper hand in electronic warfare with Ukraine](a477d3f1-8c7e-4520-83b0-572ad674c28e.md) · *technology*
 - [The European football clubs turning stadiums into cash cows](faeff9d5-d803-4cf8-9cd9-961ff1557540.md) · *ft*
 - [Conspiracy theories, repression and sycophancy define Putin’s Russia](47a2a7b6-bf4e-4154-8fb8-90bd57bed754.md) · *ft*
@@ -22,6 +28,7 @@
 - [VinFast to build India EV plant in $2bn investment in Tamil Nadu](1c959732-2b2b-4f1b-8a71-6d6bdbe01c61.md) · *ft*
 - [Charles Michel to step down early as European Council president](9546efaa-79d6-460d-98d2-d878c2a204f8.md) · *ft*
 - [Did US inflation reaccelerate in December?](6ee3ee92-98fb-470a-b649-830e97f61621.md) · *ft*
+- [Green investment in Texas shows how funds are navigating anti-ESG laws](286fe73e-d12f-47bc-b2a4-0e5c6c5c334c.md) · *markets*
 - [Rishi Sunak pins hopes of revival in Tory fortunes on UK tax cuts](0a6422f0-dc45-48bd-bc77-ec50ab83d52f.md) · *ft*
 - [Israel says it has destroyed Hamas as a fighting force in north Gaza](4b9cf4f5-20de-4ef5-a2a3-338f162dcbab.md) · *ft*
 - [Will this year bring investor activism to Europe’s banks?](1a9103b3-ce67-4f5e-802f-0d6ee2dbe76a.md) · *ft*
@@ -29,16 +36,20 @@
 - [Sheikh Hasina wins fifth term in power at Bangladesh election](e25fb885-8ddf-4361-99b1-1af393be6368.md) · *ft*
 - [Senior Tories ‘trying to escape reality’ over attack on OBR forecasts](e7a97683-9db0-4533-8113-36b806ed2c77.md) · *ft*
 - [‘This is only the beginning’: Harvard braced for fresh attacks despite president’s resignation](16ded3c2-1894-4855-b939-a2b4b7902b04.md) · *ft*
+- [US defence secretary takes blame for concealing hospital stay](12ff9bde-c949-468e-9d29-9e7206eba85d.md) · *ft*
 - [Nigeria’s Dangote Group attacks corruption watchdog after raid on HQ](b0b68dfc-384a-4dbe-b70d-693ee3a9643d.md) · *ft*
 - [Sunak defends flood response as waters continue to rise across England](78573e49-ee72-4140-807a-bc79a11aea8a.md) · *ft*
 - [The tinder box in the Middle East](3c3beefa-be12-4da0-a06a-4abf29357223.md) · *ft-view*
+- [Energy supply is critical but business must also reduce energy demand](bc2ba5ae-ac4c-4ea8-b7b2-160c5b8aaaa1.md) · *ft*
 - [UK government looking at plans to exonerate sub-postmasters](8f4e6d3e-3932-4483-a4cc-ce9e5f35dcae.md) · *ft*
 - [Boeing faces more questions about its aircraft after fresh incident](1d6aa5bb-b162-4217-912a-b698c84e5d00.md) · *ft*
 - [Taiwan goes to the polls](e0343a2e-7a4b-456b-937e-28d4fdc48253.md) · *ft*
 - [Carta customers say platform tried to trade their shares without consent](40340631-134d-493e-aec5-b5acc168e784.md) · *markets* (technology)
 - [Politics class: Rishi Sunak seeks to harvest political advantage with autumn poll strategy](204be24d-c66b-435f-85e6-2cd1e826cb3a.md) · *ft*
 - [US Congress leaders reach $1.66tn spending deal ahead of feared shutdown](b971ec46-0e82-44d1-9281-1f62a8761247.md) · *ft*
+- [FirstFT: US investigators discover blown-off Boeing door](f8b7f35f-cb9d-4a5c-af7b-4016b6b6cf0e.md) · *martin-wolf*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](1c49b985-16e4-41fb-bf43-8155449c9a22.md) · *ft*
+- [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](1d47f82c-fc0f-4fb9-9b6e-0e128cb4db67.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](3aef1823-9e4e-4ace-ade4-45c41fc315fa.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](3cab5397-b1d9-4d30-9204-cc54808a1170.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](3ec8b9ad-afb1-447d-802b-3b71613b1e42.md) · *ft*
@@ -47,6 +58,7 @@
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](51b7f0fe-a7f6-4902-b23e-28d91343aa38.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](6894fae1-c891-4d2c-bb5f-211142158bda.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](69e1a80d-acf0-4ee3-a107-81d8ca2b789c.md) · *ft*
+- [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](6d0b4350-eb62-46f5-92fa-1c0b4903d18a.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](735ded93-c33f-4bb0-a383-b0ee4469db2f.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](753ad8e4-ded9-4a5b-9e70-134a7140ecda.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](75f5a93f-07ee-4c6c-a4c7-db0e2b66e0cd.md) · *ft*
@@ -54,16 +66,20 @@
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](a3c79ef9-bc25-48c4-985f-754a1fc17a59.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](ac08f38c-a6f7-4241-8021-aa1842a8fc9d.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](b4a8da43-6376-41d6-a665-97279c4395b4.md) · *ft*
+- [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](b7b3b191-c3d7-44db-b640-b161b1c22041.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](b9f1c417-f995-49bd-9707-cbeadcab6e91.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](c0248a8e-a5e5-49ef-ba64-95c93dfb3e7d.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](c0f94996-cbca-4c89-9379-6dba6b1bee0e.md) · *ft*
+- [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](c6722ff0-cef8-45fe-b660-defef789185d.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](cd0a4d4a-afb9-4036-9324-298dbba049cc.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](ced0b07d-0f09-4be2-a4e9-7c3c65ef2c5d.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](cf43aeab-ac21-4acc-8f73-9c946c47c591.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](d0f698e4-9284-4a3c-b4c9-90b3eca8cf77.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](d84f6039-500f-4337-ae70-7d6f2182c7f3.md) · *ft*
+- [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](df2199e0-c4b8-4e97-b232-b7c279952c87.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](df335acd-76b6-41b9-8033-5a9461ae08bb.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](df7dc3af-a1e1-4252-96ab-616194b19006.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](e805bfd3-e40d-47a5-b9c6-f80f1e86c0d2.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](eb3c607c-86cc-47fd-b6fe-21e740eff49b.md) · *ft*
+- [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](f65e2de3-4c76-4741-a774-da9507034823.md) · *ft*
 - [News updates from January 8: French PM Borne steps down, Tiger Woods to leave Nike](fc796430-baba-4783-9e16-53b6678c49ef.md) · *ft*

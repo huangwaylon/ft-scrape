@@ -1,6 +1,6 @@
 # 2024-01-18
 
-97 articles · [January 2024](../README.md)
+105 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,632](1dde92f2-4aab-48aa-9c60-03a8265fff22.md) · *ft*
 - [Letter: US may rule the waves, but who’s really bene­fit­ing?](a9c21d41-920f-49ea-a95b-02c49b0a8983.md) · *ft*
@@ -14,6 +14,7 @@
 - [China is not out of the woods yet](c954faf6-4cf1-40d8-9758-6b14bd9736b8.md) · *ft*
 - [Putin’s nemesis in the west](5edd7f93-d376-45ea-94f9-324fdf6903ca.md) · *ft*
 - [Zara billionaire grabs chance to buy up discounted real estate](ac7e5b0e-bde3-4d1b-8cd2-d89918e4c4b8.md) · *ft*
+- [Firms pitch inverse cryptocurrency funds after SEC’s bitcoin ETF approval](06a64bd6-a893-4783-8827-9743722684b6.md) · *markets*
 - [IMF warns central banks against fuelling market hopes of rapid rate cuts](356c25de-f691-4c47-ada5-0ee996ad7776.md) · *ft*
 - [Expulsion from Pakistan makes Afghan refugees a political football once more](f382c168-ae25-4300-91fd-ef744a58522e.md) · *ft*
 - [Transcript: Putin’s nemesis in the west](12b6c460-c189-4bca-9544-f57eee65b629.md) · *ft*
@@ -27,13 +28,16 @@
 - [Ukrainian media targeted by pro-Zelenskyy ‘info army’](ab63a4d1-8a30-44c3-990a-02abe4884238.md) · *ft*
 - [China is not out of the woods yet](9b534965-cbfb-442b-b763-6a52c53a56a6.md) · *ft*
 - [Why Europe’s socialists fear austerity will only help the far right](81409b21-2789-4e05-be79-026251c660fe.md) · *ft*
+- [FTAV’s further reading?](f8c13036-f74b-4609-91b2-d5b74991f760.md) · *alphaville*
 - [Shopping for commercial real estate](4384ce90-6ee3-43d8-8b7b-aed25a01bed7.md) · *unhedged* (markets, equities)
 - [Pakistan carries out strikes on suspected militant bases in Iran](862ade41-29c6-4f87-9198-91cacac3f993.md) · *ft*
 - [Asians woo Tesla, Taiwan’s Kinsus mulls Malaysia substrate play](32b265b4-83c5-4b2c-a065-63186f872bdd.md) · *technology*
 - [Singapore minister charged with corruption over kickbacks from tycoon](6db108d8-f44c-4fdc-86ee-e70df8c3177f.md) · *ft*
 - [Sainsbury’s to exit core banking business](9d03e18a-9783-4c2f-85b9-fbc54417b090.md) · *ft*
+- [TSMC forecasts return to strong growth as global chip market recovers](2126b014-943d-4c03-8c8b-2dd07b4bbb74.md) · *technology*
 - [A week of Conservative miscalculations](665b5aa3-cfa5-48a9-9809-c432058b6a1d.md) · *ft*
 - [Fujitsu suspends bidding for UK public contracts after Post Office scandal](b6756dc2-458d-44ba-a735-dcb11756aaca.md) · *ft*
+- [The Russia risk around Chinese banks is rising](07075093-1bb5-4132-95d8-b44d80452409.md) · *lex*
 - [Want to feel young again? Eat out in central London](5bed7566-9265-4b67-9099-8c520ab7dcb9.md) · *ft*
 - [Electric cars are not the future](61adc32b-6ce0-4a25-b010-e205a0e5db44.md) · *ft*
 - [Emmanuel Macron tacks right in search of ‘Old France’](76fe2102-99e1-43e3-b036-b18b0a3899df.md) · *ft*
@@ -44,6 +48,7 @@
 - [Introducing the Sunak survivability statistic](b5f09c36-52af-4c22-9142-ffb175084fdb.md) · *ft*
 - [How Biden’s climate law spurred a tax credit revolution](636232e0-91c3-480f-9abb-3b68edfab1d2.md) · *ft*
 - [Teddy Boys by Max Décharné — brutality and Brylcreem](63a9dfd2-b15d-48a8-b63a-a1e0443e1829.md) · *ft*
+- [IEA signals ‘substantial surplus’ of oil this year as demand growth slows](072dba5a-f553-4ffe-8c92-def8f92fe826.md) · *markets*
 - [Public BDCs fight against the private tide](9fa4f4ad-07bd-4178-aa3f-ab97539327bb.md) · *alphaville*
 - [The Holdovers film review — Paul Giamatti lights up a 1970s-set winter warmer](ca1c19d1-a3fc-47ed-ae75-edc0e214e4ff.md) · *ft*
 - [Martin Wolf: the world economy’s story remains one of integration](e167eca5-e1e7-4927-abb5-d87dfb699cf3.md) · *martin-wolf*
@@ -67,6 +72,7 @@
 - [For all our fear of AI dystopia, it may help to level up society](8f7b9b52-9243-4c34-af80-223522273ab4.md) · *gillian-tett* (technology)
 - [If spot bitcoin ETFs are so great, why’s the bitcoin price down?](add2ad9f-f3b5-42b4-98e7-13b556b4aeb9.md) · *alphaville* (markets)
 - [Britain and the EU can share ‘mutual investments’](7622df9a-b186-4bd7-88c3-b37673eef838.md) · *ft*
+- [EU lawmakers agree deal to curb diesel truck pollution](fc41a17d-322b-4162-9537-d47350ba3db6.md) · *ft*
 - [Rishi Sunak vows ‘more to come’ on pre-election tax cuts](6b165677-a991-4f0b-8dea-018cc1a35379.md) · *ft*
 - [UK prepares to extend subsidy for Drax biomass power station](f0f28bf9-22c7-4a97-8e99-5f1a81ba6713.md) · *ft*
 - [This Japanese buyer is paying up to find a US home for growth](9dca1eac-ee9a-4f19-87d0-9f3540054af1.md) · *lex*
@@ -78,6 +84,7 @@
 - [JPMorgan paid chief Jamie Dimon $36mn in 2023](3648e5e2-b114-4687-99f6-38e1f40072f6.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](28166f60-bd61-476f-a8a6-04f6f4dfc551.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](2b05ed23-cdfd-4f4a-86bd-d51ef4f2a23b.md) · *ft*
+- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](33a4b1d4-6036-4871-98c9-7d5ca822d7fc.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](3755b30f-9a04-4e08-ac8a-32583f4067e7.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](39e1f80b-1b03-4408-b362-1b5bd79e395d.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](47bdb1f3-bbe9-4ac5-bf8f-db50c57788be.md) · *ft*
@@ -95,6 +102,7 @@
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](a8095330-52e5-4c62-a441-7d33200a3a0b.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](ab690766-cfdb-4849-8fcd-bba7cb36bf25.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](ad6e8408-91ce-4163-bd4e-b834246cf5f3.md) · *ft*
+- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](c90af7f8-ee5e-461e-a952-257742ab4ebd.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](d0404f72-fa78-4675-bc25-d192ab379227.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](dac99822-7a83-4903-b2d4-24d594cab1d0.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](db96eadd-45df-4467-81f3-49f47fe3dfc9.md) · *equities*

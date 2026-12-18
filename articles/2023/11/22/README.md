@@ -1,11 +1,13 @@
 # 2023-11-22
 
-228 articles · [November 2023](../README.md)
+238 articles · [November 2023](../README.md)
 
+- [Covid inquiry reveals lack of scientific knowledge at 10 Downing Street](bb8f3d2b-c444-4e48-ac06-6e79dce5c601.md) · *ft*
 - [Hong Kong food tech start-up challenges Japanese bento market](1d797962-f71b-4705-97b4-f5ee74aea714.md) · *technology*
 - [FT Crossword: Number 17,581](76740c56-cc5e-4f12-a3d3-4e3b57eed363.md) · *ft*
 - [Letter: Driverless cars in search of Edison lightbulb moment](1d8877d9-6f33-4af4-991d-ae9927ea508d.md) · *ft*
 - [Letter: The wrong moniker for presidential election victor](c9dabe87-fdc7-479f-ac01-d849d6e93863.md) · *ft*
+- [Letter: All irony seems lost on my school’s diversity gurus](c43458c2-3001-4165-8ab9-54beb3b5db32.md) · *ft*
 - [An insider guide to Singapore’s regional fine dining scene](9fecb664-c8d2-4e49-917b-375206998d24.md) · *ft*
 - [Toyota advert banned for showing pick-up truck convoy driving through river](fa41fb97-9f1f-4351-ac03-c5e1a2e50ebe.md) · *ft*
 - [Letter: Rwanda — a performative, not a practical policy](54e3b7b1-ada7-4ffd-b591-a569de55dc33.md) · *ft*
@@ -88,9 +90,11 @@
 - [Autumn Statement 2023: as it happened](909d9151-86e9-4f68-9dc2-2e0649fc80ad.md) · *ft*
 - [Autumn Statement 2023: as it happened](9434ebd1-f5d5-4c32-b942-859ef5ccf07a.md) · *ft*
 - [Autumn Statement 2023: as it happened](96b2ef86-a28c-4722-8aa2-91ef0e4aeec3.md) · *ft*
+- [Autumn Statement 2023: as it happened](97e24c9a-26d1-4330-b424-337d186789c3.md) · *ft*
 - [Autumn Statement 2023: as it happened](9a3a3f40-d6ad-4b52-aa9f-8eed90a26dfb.md) · *ft*
 - [Autumn Statement 2023: as it happened](9aac1197-2e42-46e3-936a-7da370e5f7f9.md) · *ft*
 - [Autumn Statement 2023: as it happened](a107542a-91f7-41cf-96c2-3588c092185b.md) · *ft*
+- [Autumn Statement 2023: as it happened](a2a7c0fc-5e1f-4467-af4a-c7541349639d.md) · *ft*
 - [Autumn Statement 2023: as it happened](a3c25b53-f045-4d96-8e48-290be29f62f6.md) · *ft*
 - [Autumn Statement 2023: as it happened](afc269cd-9434-41a6-9389-ff569ffb4e0a.md) · *ft*
 - [Autumn Statement 2023: as it happened](b0ede715-4ba3-4057-ac61-c6162f10c25a.md) · *ft*
@@ -101,6 +105,7 @@
 - [Autumn Statement 2023: as it happened](ba589d67-8b42-4c6e-9819-0987444863bd.md) · *ft*
 - [Autumn Statement 2023: as it happened](c3b05de2-f08c-410d-bb26-b4ee70edb31f.md) · *ft*
 - [Autumn Statement 2023: as it happened](c91c2c3c-cff9-4f59-b9c7-2d2fb9a61311.md) · *ft*
+- [Autumn Statement 2023: as it happened](ca7a2996-1ec5-465a-a30d-4c16bb47265e.md) · *ft*
 - [Autumn Statement 2023: as it happened](d9a517ab-9c95-4d38-992c-27f2d2846940.md) · *ft*
 - [Autumn Statement 2023: as it happened](d9c183c5-6c35-47ac-9002-8cdea13e82c9.md) · *ft*
 - [Autumn Statement 2023: as it happened](da058d2a-7bf1-4963-9543-d6e3639f9c5e.md) · *ft*
@@ -167,8 +172,10 @@
 - [Pret A Manger owner JAB names new chief as Olivier Goudet steps down](f9197565-4c71-402f-a609-cb5d8c6e7a79.md) · *ft*
 - [A very brief history of very brief CEOs](2b523a5f-1b4c-4843-9641-b6312d30c982.md) · *alphaville*
 - [The unstoppable ascent of tequila](ae59ea4a-6638-456a-9eed-b5876bb01c25.md) · *ft*
+- [Why ‘return on experience’ = the hot new work metric](cddd3a46-a7cd-4b75-a054-51941d70ea97.md) · *ft*
 - [Scotland’s Grangemouth refinery to close in early 2025](1a274d6a-f956-47d1-9ed3-f36132faee8e.md) · *markets*
 - [Jeremy Hunt’s planning proposals fall short, say industry executives](28a28759-9395-4a5f-97c2-4ee540f27282.md) · *ft*
+- [The crucial thing missing from the vaunted UK business investment bonanza](cc248161-1e92-4211-a330-3b70de93d505.md) · *ft*
 - [Bob Diamond’s Atlas Mara sued over Zambian bank deal](e2b71e72-ec1f-41e6-8c46-cfee5e1a59b1.md) · *ft*
 - [Gilt yields rise as UK plans to borrow more than expected](eb2afff9-7218-4781-95db-681eddb82240.md) · *markets*
 - [Autumn Statement 2023: Alcohol duty frozen to ‘defend the great British pint’](5a54ac3c-4b81-4757-9266-c4a139ccaafb.md) · *ft*
@@ -180,12 +187,15 @@
 - [Argentina’s Javier Milei faces airline privatisation backlash](86b1cf94-ac3f-4b6c-b145-d8125aaf74fc.md) · *ft*
 - [AI and quantum research at centre of UK science and tech announcements](bdd127e4-0b6e-4047-b038-74c1324d8073.md) · *technology*
 - [UK must adopt strategic approach to woo foreign investment, says Harrington report](0375c4c9-011a-4db1-bf6a-64f214ab494e.md) · *ft*
+- [Would Aussie rules boost UK pensions?](9f2a9260-eb57-41af-8fc3-f128f5c61692.md) · *ft*
 - [Jeremy Hunt’s fiscal fudge](2921fc13-ca19-43d7-bde3-61806c2f16ca.md) · *ft-view*
+- [A Tory chancellor walks into a bar . . .](a9ea4937-6a02-4eed-b751-adaca5076d84.md) · *ft*
 - [German parliament cancels 2024 budget vote amid political crisis](8beb5548-c1c1-4c9b-969f-f63dd74abf2e.md) · *ft*
 - [UK’s biggest companies excluded from business rates freeze](449f3345-50bc-427f-a0ef-6ab7a542ef12.md) · *ft*
 - [UK chancellor Jeremy Hunt produces a highly political Autumn Statement](20096088-3c35-41b5-bfec-eadb83d51e6a.md) · *martin-wolf*
 - [Jeremy Hunt makes political ‘gamble’ with no new money for NHS England](deb48a26-1f01-4f28-b2e9-e8ea285a725c.md) · *ft*
 - [UBS chief Sergio Ermotti calls for tougher sanctions on negligent bankers](7caceb97-c7cf-40be-93ea-4b8ac9919bf7.md) · *markets*
+- [New low-carbon generating schemes exempted from UK windfall tax](b0863ee7-9b05-42b9-ac29-9a31b6af207c.md) · *ft*
 - [US telcos: distant cash flows from fibre are uncertain](d0c8550c-5741-4eb6-9a1e-468ed6b01551.md) · *lex*
 - [Hunt may be lucky but he has not solved the UK growth challenge](3f4f0e67-2825-492a-897d-0691fbb24a27.md) · *martin-wolf*
 - [National insurance cuts swamped by stealth tax rise, says fiscal watchdog](8e5b671d-67bf-4b08-9c10-ec47e54e45b9.md) · *ft*

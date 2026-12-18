@@ -1,6 +1,6 @@
 # 2023-12-17
 
-82 articles · [December 2023](../README.md)
+84 articles · [December 2023](../README.md)
 
 - [Sunday Number 25: US Puzzle](bc55e113-7539-4c9c-ba38-18d176018a58.md) · *ft*
 - [Bank of Japan expected to stick with negative interest rates](550d3400-9ba6-477a-99ba-77db3a83e196.md) · *markets*
@@ -73,6 +73,7 @@
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](8b53fd2d-2476-4dd2-bc7a-409e94c0484d.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](a20bdd49-dc6e-40d8-b1f6-9a8fbdcfac3c.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](a5757bc1-6423-40fe-8106-d4625adbaa4e.md) · *ft*
+- [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](a582c62b-4033-43aa-b094-640b38f6a217.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](a66b6ab1-1693-423a-b92d-a2233386d4f4.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](a6cb9634-b52e-4143-81b9-84890e4257b4.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](ab9e4efd-3b65-4f20-9da5-ae085b9a7f79.md) · *ft*
@@ -83,4 +84,5 @@
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](f66a08f3-e49c-41c9-846a-87b19f5fc0f8.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](f7129758-5f6a-4f51-a6de-612a3948159e.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](f79a0369-c04a-477d-9de0-48e3e959a9ab.md) · *ft*
+- [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](fa64c4cc-bd24-4023-9c46-3bd1191cff95.md) · *ft*
 - [Chileans reject second attempt to rewrite constitution](70611572-1563-47d1-b0d7-0bc9aadf9138.md) · *ft*

@@ -1,19 +1,82 @@
 # 2024-02-02
 
-15 articles · [February 2024](../README.md)
+78 articles · [February 2024](../README.md)
 
+- [Letter: Let’s end the lais­sez-faire hir­ing of IT pro­fes­sion­als](ae0dde8c-be13-4b28-aef2-a0c0d7e7fb29.md) · *ft*
+- [Letter: Why rely­ing on robots can be a dan­ger­ous notion](44751d9b-4e07-48a4-b284-2e73c993d8c6.md) · *ft*
+- [FT Crossword: Number 17,645](5c95c57d-c3ac-431b-bc1b-e92eb3845b5a.md) · *ft*
+- [Letter: No burn­ing tyres in Bri­tain is good news for Brex­iters](b002118b-2d68-4fdd-9873-6d832d2be45d.md) · *ft*
 - [Letter: In China trade war, beware those geo­pol­it­ical grinches](51f0845d-b90d-4806-be14-69cd91804792.md) · *ft*
+- [Water bills in England and Wales to rise by 6% from April](fecb1ad7-7781-48e6-a682-0a81299e3171.md) · *ft*
+- [Letter: Will Musk’s pay set­back dis­cour­age other IPOs?](8702ce1a-5f35-418a-8084-60630952b948.md) · *ft*
+- [Letter: One expat’s cri­tique of Ger­man defence policy](a35f4e8d-3e4e-4b39-9ec6-2e151dcc127d.md) · *ft*
+- [Letter: Fly dur­ing the day and you’ll have no jet lag](8337a6f1-3a3f-4f4d-ab25-498ea237fcc1.md) · *ft*
+- [India’s stock market rally fuels rush of IPOs](b3afc973-65b5-48b3-a046-37ebcd60899d.md) · *markets* (equities)
+- [Teesworks inquiry raises questions on governance in England’s devolved regions](840bbed3-fb56-4c63-8f7d-0794db458736.md) · *ft*
 - [Shein battles counterfeiting lawsuits as online retailer pursues US IPO](d2c21dfc-822c-4482-92f4-c2a8e06a2dd6.md) · *equities*
 - [ETFs barred from new UK sustainable investing regime](301d3268-67ef-4126-a855-c84309db88f3.md) · *equities*
+- [UK carbon price falls to record low](959d9551-1191-4ea7-acd2-93a00ed60d87.md) · *ft*
+- [Independent record labels push back on Apple’s pay plans](dc5a6ef2-acc6-456f-830a-84baad7c3db0.md) · *technology*
+- [‘Traitors’ teaches us that there is such a thing as too much trust](9d9a38e9-c8cb-4fe4-af87-2d083704dbc0.md) · *ft*
+- [In the Long Run — Jonathan White on how democracies are losing faith in the future](a6f375ff-a7c3-485a-996c-8f86759c680a.md) · *ft*
 - [Why Hipgnosis investors can’t agree on the price of a song](9280ff3a-1ff6-4f0d-8efd-1f4c753e517c.md) · *lex*
+- [How Meta got over Silicon Valley’s disdain for dividends](80ca3bcd-e819-4002-90b3-3584239180aa.md) · *markets* (equities, technology)
+- [New Holcim boss faces long road to decarbonisation](9c5fa466-e450-42d3-bbc0-93e49858d197.md) · *ft*
+- [Transcript: Big tech continues to rock](7b56982a-719a-4102-82ec-b3e7b26350f6.md) · *ft*
+- [Pension planning: annuities back on the table](cc24d548-6812-4b73-b30d-175a4ee45dfc.md) · *ft*
+- [How Life Works — why there’s more to it all than DNA](c5dbb092-c8cb-47c7-a6d6-e52604780c5a.md) · *ft*
 - [The cycle vs the trend: investors need to prepare for secular change](a4942729-431a-4d71-b710-04c1620d9a59.md) · *equities*
+- [Culture chat: Is ‘Poor Things’ a feminist film?](a2a6a7e0-100a-4b10-9a6b-53bffff070d8.md) · *ft*
+- [Big tech continues to rock](92c35606-34da-4349-8a96-01916f5fe2fb.md) · *technology*
+- [Activist shareholders target Samsung to unlock value](9a9072a6-5abd-4e4f-a71f-1a531d2a60c0.md) · *markets* (equities)
 - [Michelle Mone would rather you did not see this £75mn restraint order](016a7137-7c9d-4304-848a-346d8b456536.md) · *alphaville*
 - [How Ukraine will finally get its €50bn from Brussels](02bde72e-3a3d-49fc-85e8-6bc9136edaa5.md) · *technology*
+- [FTAV’s further reading](fe416c2a-1aa4-4363-99f9-0293322b876d.md) · *alphaville*
+- [Dick Bove: ‘Research is dead’](992c19f6-5df6-41fa-b535-8c2aad1873f3.md) · *unhedged* (markets)
+- [Bain-led consortium takes over Australian winemaker behind Hardys](b41d89bf-7816-4d4b-b030-ae93279a66cb.md) · *ft*
+- [Premier League transfer spending tumbles as financial rules start to bite](f4e1609f-a121-46f8-90e5-93fd04c2ef5f.md) · *ft*
+- [Emma Corrin is doing things their way](bcbcf4c8-74f8-42bd-8b08-0bbf63321491.md) · *ft*
+- [Jason Reynolds on the power of belonging](3e537d9e-7e48-4202-8311-1011fcf7f8d3.md) · *ft*
+- [Coco Capitán wants to connect](b97f5638-97b5-4f5b-aa4c-8c09d4abe070.md) · *ft*
 - [A cunning plan to save the planet and museums all at once](24b9c1f7-04a3-44d1-8f69-d6361540dd76.md) · *ft*
+- [Tesla’s board took a holiday from managing Elon Musk](9aa4529c-36cb-4939-9ca5-5d2f721346ef.md) · *technology*
+- [ExxonMobil and Chevron notch second-biggest annual profits in decade](9a4f4609-1299-496b-8360-bb37b3480bc4.md) · *markets*
+- [BAE Systems buys UK drone specialist Malloy Aeronautics](d7ca328e-a336-4444-bb78-867c9db1a6f0.md) · *technology*
+- [Publicis to pay $350mn to settle US opioid crisis case](3df20203-eeed-4f61-a887-f3478f707c79.md) · *ft*
+- [AI: Good news for monkeys](bddce737-a13b-4521-b431-85e8bcce2b14.md) · *technology*
+- [FT Weekend Quiz: a Bob Dylan album, EM Forster’s last novel and a ‘Sesame Street’ parody](d7e1886b-f75e-4f09-8cd5-5d2cba29f1f4.md) · *ft*
+- [FT Weekend Magazine Crossword Number 676](6ed2f163-e510-45d9-b6b7-37d099eb378e.md) · *ft*
 - [Effects of remote working in US extend to Japan](98f5964c-457d-4f6d-85bc-262b57bb91c4.md) · *lex*
+- [Who still votes Conservative?](ba53e42b-14fc-49ce-b971-3072d23ea977.md) · *ft*
+- [UN climate chief steps up pressure on countries ahead of COP29 summit in Baku](a77e0cad-14ab-4b43-a835-4b2c88fe22b5.md) · *ft*
+- [FTAV’s Friday charts quiz](fce7fe6c-1dfb-4c0a-8481-4f4b217fa3cd.md) · *alphaville*
+- [Iranian military adviser killed in suspected Israeli air strike in Syria](e8af9461-33f1-438a-a233-072658d1ca19.md) · *ft*
 - [Investors pull ExxonMobil climate motion after oil supermajor sues](016389b9-8463-4f96-b1a8-0bb811e61e8a.md) · *markets*
+- [Range Rover boss calls for more police ahead of tax cuts after spate of car thefts](4850be9b-0432-4453-8ded-8923ac4e43b9.md) · *ft*
+- [Tesla must fix software in more than 2mn US vehicles after safety ruling](fbce99c8-629d-4638-9a11-ff65e26a37ae.md) · *technology*
+- [Slovakia’s Robert Fico under pressure to ditch plan to close anti-corruption office](ffcf64bb-0b28-4514-87b1-d70b8601ae8c.md) · *ft*
+- [Paula Vennells to face grilling at next stage of Post Office inquiry](cbacd28a-4e03-4016-b72d-93df9bbee9ae.md) · *ft*
+- [How Julius Baer’s golden opportunity unravelled](9fb68e90-a355-4f05-aa2f-4929d6a6d2e6.md) · *ft*
+- [BofA’s elephant in the room](d3b36d80-ebfb-4dc7-95c2-85034cd156c4.md) · *alphaville*
 - [The Lex Newsletter: China’s golden rule](0244c2a3-974e-415e-ac65-ae6ef722a657.md) · *lex*
 - [Deepfakes and disinformation](391e9fc6-9dbd-4eb0-992e-6582d886fa23.md) · *ft-view* (technology)
+- [Northern Ireland revisits the success of ‘constructive ambiguity’](e9eec48c-22e2-4ff9-98ef-76f2d90af88c.md) · *ft*
+- [Lack of logistic support for carriers lays bare state of British navy](ac26be66-7b85-40a3-b2b6-900256866fd9.md) · *ft*
+- [Transcript: Who still votes Conservative?](5e322c62-42dc-4744-b688-830fd29c0fc9.md) · *ft*
+- [Zurich accuses Greensill and Gupta groups of conspiracy to deceive its underwriters](822c7c11-5e0f-494f-a343-d5bba4639829.md) · *ft*
+- [The surprising resilience of the Russian economy](d304a182-997d-4dae-98a1-aa7c691526db.md) · *ft*
 - [Shari Redstone and David Ellison plot complex finale to Paramount family drama](2f4c349b-058b-4c45-8d27-0a06845657f9.md) · *ft*
 - [The Trump factor is looming over China’s markets](1ef9aac2-a1e4-4f1f-a69c-00eeb734f10e.md) · *equities*
+- [US charges nine over Iranian oil smuggling](9c2c9f63-44b8-410c-84b7-942075ff3753.md) · *markets*
+- [Letter: FT leader’s Hebridean storm (in a teacup)](761d3533-5196-4a58-ab16-9481f8c452af.md) · *ft*
+- [Letter: No stopping Norway’s embrace of electric vehicles](8203b453-1817-4df7-bb23-4019d92b5e1d.md) · *ft*
+- [Letter: Corporate governance codifies past wisdom](c122fcf6-f871-4c0a-9d62-8d1d8fa481c7.md) · *ft*
+- [Letter: Buckley’s Boston bombast](b94182c4-c82f-41f0-8a26-56a099289436.md) · *ft*
+- [Letter: Novo Nordisk is controlled by a charity and profitable!](45815d68-08a6-426f-9700-5b15be06fdca.md) · *ft*
 - [Letter: One film the Nikkei index probably won’t be copying](d7f333f5-4326-4f95-b522-825d627fadf2.md) · *ft*
+- [Letter: Why Sunderland’s national glass centre must be saved](c766e130-89dc-4fe2-946b-32683c16fc11.md) · *ft*
+- [Letter: West Lothian question for Marilyn Monroe’s lawyer](e9898b3c-0131-45a4-91da-ec11958566ca.md) · *ft*
+- [Reddit chooses New York Stock Exchange for long-stalled IPO](b96965dc-5c05-4cee-b378-d20eda0ed4eb.md) · *markets* (equities, technology)
+- [Going TBACk to basics for the basis trade](f0646ecc-e26a-42ec-bfbf-007c2031c9e6.md) · *alphaville* (markets)
+- [US launches air strikes against Iran-linked targets in Iraq and Syria](7610b9c0-5599-4af3-abd1-cc035e5a62d5.md) · *ft*
+- [The digital age hasn’t gone far enough](e1aa24c3-db16-4286-9c09-3b4bbb1615c7.md) · *technology*
