@@ -1,6 +1,6 @@
 # 2026-12-18
 
-64 articles · [December 2026](../README.md)
+66 articles · [December 2026](../README.md)
 
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
 - [Trump’s allies turn on each other as president’s grip on Washington slips](21a741bb-3548-47b0-8753-bcb5710b305b.md) · *home*
@@ -66,3 +66,5 @@
 - [2026 was the most dangerous year for global shipping in decades](35a65714-950c-422a-9a33-9f1aad8889c9.md) · *home*
 - [Lenders’ festive truce spares Optimum a bankruptcy brawl](8a9908c1-7df3-413e-9463-c0df8b47e284.md) · *lex*
 - [Power 105.1 gets Yassified](6267afdf-f98c-45cc-9e6f-adc6c2bf4bd6.md) · *world*
+- [Burnham has a plan — but can he pay for it?](3d725a0a-d45a-47e2-9c94-12a4058461e1.md) · *world*
+- [The twisted victory of globalisation](36faf739-3143-48fd-ab30-90eb2e0bc630.md) · *world*
