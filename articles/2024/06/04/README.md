@@ -1,16 +1,34 @@
 # 2024-06-04
 
-30 articles · [June 2024](../README.md)
+83 articles · [June 2024](../README.md)
 
+- [Peter Orszag wants to reimagine Lazard. Will his bankers let him?](cc892654-6d14-4036-8474-a1cbbfba532a.md) · *ft*
+- [Hedge fund short sellers burnt by flurry of UK takeover bids](e4d32fb6-4f42-41bc-adf1-9a10edec4928.md) · *markets* (equities)
 - [Opec+ is running out of road](862a4d03-0428-4034-96ee-ab0d4fbf87fe.md) · *lex*
 - [The trend in profitability is the friend of US stocks](00b6d980-a21a-4497-9a72-6eafe9d54b95.md) · *equities*
+- [UAE seeks ‘marriage’ with US over artificial intelligence deals](b72ba623-8e3c-4d29-837b-33f6b8407fb8.md) · *technology*
+- [Elephant invasion pits Zambian villagers against conservationists](c5947f73-6e3a-46a7-8ac1-18a64e7b8888.md) · *ft*
+- [Bill Ackman’s Trump trade](3c26037f-cf44-4c17-b94d-556666cc84a4.md) · *ft*
+- [Time to walk The Line, London’s groundbreaking art trail](b80534ab-9c32-476d-9990-f88c72c9c3d2.md) · *ft*
+- [Centre-left’s lead candidate in EU polls rules out working with extremists](ef3b79dc-2dc9-4eab-b097-32f2a35183df.md) · *ft*
+- [Europe’s steelmakers risk missing climate targets despite billions in subsidies](a3c4862e-6f32-4eb5-a316-2d8ef13096d6.md) · *markets*
+- [Meloni and Le Pen: the relationship at the heart of European politics](21d1e0a4-ba03-4080-b9d7-8f12435cbdde.md) · *ft*
+- [Transcript: Investors to delivery apps — where’s my profit?](1adad1ee-0a32-4660-9f4e-3dd0e9c358ef.md) · *ft*
 - [The Five-Minute Investor from Money Clinic: What’s an IPO?](8610ed95-87a6-456e-b273-b45bac4eb8d3.md) · *ft*
 - [Von der Leyen’s rival lashes out at her ‘unacceptable’ leadership style](b4ab0cd6-7b69-4041-ad02-e76623f6ae1e.md) · *ft*
 - [Salesforce and the power of cash](645aa6b3-5b0b-4e84-a7c8-6ed565fede0b.md) · *unhedged*
 - [FTAV’s further reading](f0a1d017-639b-49fd-83fe-b3de72ef8cbc.md) · *alphaville*
 - [The Sunak vs Starmer debate: as it happened](060c5df0-0605-49ac-a52d-b410a3f36825.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](086c237f-fe9e-41ac-b03b-909aba029cce.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](142d27ee-d75f-4d38-82e0-f8c70ac57209.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](1e3af2ec-6cb1-4d7d-87e3-2e50c6a726c4.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](1fa30ccd-2988-4889-9fee-a98ae23db554.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](20091801-611a-46fe-90df-589e9fcbf6ab.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](224f48eb-c7f5-4e4a-bfc0-bfc4cc27651d.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](536658ff-a51f-4fed-b3a8-1741c7a0fe79.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](579d37c7-6f86-4397-9593-20d93f121934.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](63826e80-bcbb-492f-af65-c1f4adb85863.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](689d22e7-0e2e-4cab-8fbd-68a7e68488ec.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](72be3e0a-6570-41cc-b121-dc096fe78465.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](749b97c4-62e4-4fa3-bc77-d79d8dd060ce.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](7c8b614a-0851-456e-bdd9-3affa123ad73.md) · *ft*
@@ -19,16 +37,51 @@
 - [The Sunak vs Starmer debate: as it happened](9344002f-ef6e-4138-8468-5867a80ef18b.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](a5605261-d75a-44c3-bdca-450b263643e8.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](b177696a-4b55-41fc-a7a8-0745cfa7f36c.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](b297cc73-8e87-4816-b74e-9f235ed053d3.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](bd0e96dc-6630-479f-bf4f-2b573aecd963.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](be60b30d-cb0e-4cb9-a547-14009bccaedf.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](c0ab1892-46de-424b-af29-84f7f84a3700.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](c9731029-8695-4206-aa67-c40200fdd5fc.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](d1145832-ccb7-4d3d-bade-a6e6d83eda14.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](d5e56fae-9216-457c-9a6b-648fa3b949fb.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](df5cad4d-33ad-4fd0-bf68-88ba63a9af34.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](e8f1f2dc-e517-4f77-87cc-df2c9a18985a.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](e976c3d9-660a-468d-8ef6-bf5da77220cb.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](ecad4b52-426e-4ef3-a96e-a55c97dd151f.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](f0daa1e2-b4de-446f-b152-a45f9f2f4561.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](f14945be-43ef-4767-956a-353b99454337.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](f260e29b-8313-416c-aae2-ecb3b626d553.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](f69715c8-36e6-465c-99fa-93473b32a3fc.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](f870c633-fcec-45d1-97c5-2421dbcfc846.md) · *ft*
 - [BuzzFeed faces dual buzz saw of Vivek Ramaswamy and debt](c780ccf9-57e4-43bd-bee7-7e4891e7be49.md) · *lex*
+- [Chemring predicts decade of rearmament as conflicts drive record orders](6b525e92-0c31-4bc0-a514-688f0fc0412e.md) · *technology*
 - [Rishi Sunak faces Tory backlash over proposal to toughen ECHR stance](04a23dab-35b9-466f-b9e7-c1fc629050dc.md) · *ft*
+- [Christmas shipments rush risks deepening supply chain crisis, warns Maersk boss](68713d24-09bf-409a-8a69-43e74f10c8b9.md) · *ft*
+- [Germany leads rebellion against EU foreign influence law](2a1e35b6-54b7-4601-a62d-78e16af88838.md) · *ft*
+- [Italy to send second air defence system to Ukraine](bfeb2702-10b6-438d-9435-6a6d10e3585e.md) · *ft*
 - [Nick Train paid £14mn dividend despite underperformance](a6e69f72-c8e8-4665-ab41-5df2c54701a0.md) · *equities*
 - [Campaign catch-up: Farage is back!](6bd7237f-be25-42c9-890c-a4ac10176d59.md) · *ft*
+- [Inflation ain’t behaving](cd48d8a1-59b0-47be-a2b4-50ec4e80cd29.md) · *martin-wolf* (gillian-tett)
+- [The political implications of Donald Trump’s conviction](a06d4b4f-b648-4924-a2f6-6f498b0a0b6e.md) · *ft*
+- [Adani stocks crash as India election results show weaker Modi mandate](62d83124-f22f-4f00-bf74-32f36bc15a78.md) · *ft*
 - [Italian regulator fines Dutch high-speed traders over short selling Saipem](a430a54c-761b-4e94-83da-c2a05cadf7d8.md) · *equities*
+- [Senua’s Saga: Hellblade II game review — so cinematic that it forgets to be a game](03ae9c35-a500-44ac-960d-ebfc8f133085.md) · *ft*
 - [Narendra Modi’s wobble in India leaves the status quo in question](c4f7b023-90b2-4a0d-8a4c-05afd32335c9.md) · *equities*
+- [Shari Redstone leaves investors guessing as Paramount and Skydance agree merger terms](ed6dba62-769e-4e5d-8f06-98fb7acd0eee.md) · *ft*
+- [Sanity finally prevails in New York’s sovereign debt court battles](f7c3b8c3-5b04-4447-ba89-2e892aa91413.md) · *alphaville* (markets)
+- [Tories plan big cuts to inheritance tax, predicts George Osborne](1f96632b-795a-4610-86a6-9ec6e1f46fb1.md) · *ft*
+- [India election strips Narendra Modi of his ‘aura of invincibility’](c715fa47-fb26-401e-8453-ba10f41a71b2.md) · *ft*
+- [Joe Biden accuses Benjamin Netanyahu of prolonging Gaza conflict](1831cfdc-4e96-42ae-ad0f-ebba6592f6f7.md) · *ft*
+- [Recep Tayyip Erdoğan’s authority to fire Turkey’s central bankers ruled unconstitutional](f290bbaf-0d12-4480-bef0-4baca576e6b7.md) · *ft*
+- [More than half of British universities slip down global rankings](a0c20f86-1e7b-4c28-bbb0-b73594d1ed0f.md) · *ft*
+- [Transcript: What elections mean for markets this year](2720e95c-1f9a-457a-97f6-9760a60f8c1b.md) · *ft*
+- [China emerges as one of biggest bilateral lenders to Philippines](f7be7f83-4885-41fd-abed-d9bfe634e252.md) · *ft*
+- [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](01474e3c-e536-41ed-8b52-441c08c2537b.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](5359f2a1-8f01-416d-b4dd-916df2c7947a.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](5db130dc-331d-4a30-9098-6294eff0e24e.md) · *ft*
+- [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](6ac50c53-3612-4401-9ace-ae019beeeee2.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](7662f3d6-847f-48a1-8250-bd728aa8abba.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](d3b72274-051f-49ff-978c-9a90e2a2be2b.md) · *ft*
+- [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](f649aa38-f441-4520-80a1-bf8afc31fa13.md) · *ft*
 - [Panel advising US regulator rejects MDMA as treatment for post-traumatic stress disorder](70ea9c45-ef00-48f9-a85a-0761314449d9.md) · *ft*
+- [FT Crossword: Number 17,754](004b497e-0fa5-4920-9dc7-ca9fda8c8657.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-04-05
 
-119 articles · [April 2024](../README.md)
+121 articles · [April 2024](../README.md)
 
 - [Letter: Capitalism refresh. It could work at Thames Water too](ecfc4eb1-d3dc-42b5-b26c-e1a2036c5b16.md) · *ft*
 - [Letter: Plea to WTO: please retain ban on ecommerce tariffs](351c9cc6-ce86-4139-bfc5-f6219e09c582.md) · *ft*
@@ -11,6 +11,7 @@
 - [UK food price rises as post-Brexit rules introduced](821c1243-3910-46bd-b548-299b9eff3f71.md) · *ft*
 - [Letter: Why transporting hydrogen by truck is self-defeating](674be9f3-03ea-4716-8626-20e6e3bfe722.md) · *ft*
 - [Samsung signals end to chip downturn with forecast 10-fold jump in profit](769f99a4-e11b-4c57-b452-b04ad86b91e0.md) · *technology*
+- [The Carnation Revolution — Alex Fernandes on Portugal’s fight against dictatorship](f05055d8-932f-4a4b-be78-dcaf30d24a01.md) · *ft*
 - [Why we’re all a bit like Jasmin Paris](480adc9a-2a94-42b6-a2a1-9678d2325494.md) · *ft*
 - [Robot arms and the humble postie: how Royal Mail plans to deliver](31f649b9-18f8-401b-8975-25df7bc4e06e.md) · *ft*
 - [Buffered ETFs make gains in retirement portfolios](7117016e-14fe-472c-85f7-ee0117a6677e.md) · *equities*
@@ -80,6 +81,7 @@
 - [FT Weekend Magazine Crossword Number 685](692549d8-87c7-42ae-a893-098a7b990562.md) · *ft*
 - [Asking price premium signals rebound in London housing market](9e420efa-703f-4511-b3af-1428771ddcad.md) · *ft*
 - [Johnson & Johnson buys device maker Shockwave for $13.1bn](29a3cda2-a233-479c-b73a-953c1762f847.md) · *ft*
+- [Janet Yellen warns China of ‘significant consequences’ if its companies support Russia’s war](ba524406-ee6c-4c39-9ac2-110a2549569a.md) · *ft*
 - [US jobs growth of 303,000 outstrips forecasts and weighs on rate cut bets](d536f588-a307-4c89-9ae6-1f53686ae347.md) · *ft*
 - [Rolex has ended up in a Peruvian pile of bling](ae91ea1f-bc45-4072-bdc2-b652f07a7988.md) · *ft*
 - [Israel’s José Andrés problem](cac612b7-abad-4236-b0e3-33c3d3d4b786.md) · *ft*

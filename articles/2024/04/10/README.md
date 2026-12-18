@@ -1,10 +1,11 @@
 # 2024-04-10
 
-140 articles · [April 2024](../README.md)
+146 articles · [April 2024](../README.md)
 
 - [Letter: Some clear-headed thinking on net zero](d2836c99-9ca5-440c-9479-98294104ba08.md) · *ft*
 - [Letter: Credit Suisse debacle was regulatory dog’s dinner](f55a39c7-f898-441b-98e2-a834090bda89.md) · *ft*
 - [Letter: Snails, not naked clams, are the real superfood](4f5899ca-8bb9-4107-bd8e-f81a05c9b110.md) · *ft*
+- [Letter: Capital gives owners of banks skin in the game](8d08ee0f-257d-4f78-84fe-7c9c86badf6d.md) · *ft*
 - [Letter: Spare a thought for Africa’s carbon-intensive industries](8c3cd589-8c3a-4f8e-adf6-1bd0d92edb2e.md) · *ft*
 - [Letter: Maths teachers are thin on the ground in Australia](66a8b81b-3a1c-415a-9846-f1f352f22da3.md) · *ft*
 - [Letter: Defusing UK housing time bomb needs non-trivial intervention](d2705983-0275-44b8-9d42-180ea22724ed.md) · *ft*
@@ -14,6 +15,7 @@
 - [How Janet Yellen struggled to move the needle on US-China trade](96824442-43a6-4a5a-974c-61c85827f50b.md) · *ft*
 - [Ecuador’s ‘unprecedented’ Mexican embassy raid](0a60b670-0482-4e6b-b8f3-eda4e7e152b1.md) · *ft*
 - [Design series: Jonathan Adler on making your home your own](1a283a7d-3525-4f51-967c-2bc304bdf847.md) · *ft*
+- [South Africa’s MTN to boost investment in generators to combat blackouts](84733a36-901e-47da-9ee7-e5abb438f0fe.md) · *ft*
 - [German industry unlikely to fully recover from energy crisis, warns RWE boss](5d98bcab-c8bc-49c8-83a0-88522194f64d.md) · *ft*
 - [At its Florentine factory, Ginori 1735 still casts a spell](b05012c1-47a2-4927-8735-c8b4d067278b.md) · *ft*
 - [European companies can close the valuation gap](d166b6ad-acb5-4996-912b-a4be3fa6931b.md) · *markets* (equities)
@@ -56,6 +58,7 @@
 - [Bridge: correct bid attained by considering all four hands](70d93f04-7901-4280-a318-e600c9cc8192.md) · *ft*
 - [Xi Jinping holds talks in China with former Taiwan president](c760075c-0c5b-4212-a7b6-7b7c28a08991.md) · *ft*
 - [Housing – probably important](0fdf80bd-2f9d-41d0-ab71-d0f568caed65.md) · *alphaville*
+- [Terror attack creates a central Asian dilemma for Putin](8e5cec84-fe43-4244-9c43-f379e807b7d1.md) · *ft*
 - [How to write a corporate climate plan](84d9a8e7-ac7c-4109-a49a-1c7bfe53eb6e.md) · *ft*
 - [Mania — Lionel Shriver’s satire on stupidity isn’t smart enough](cc69e023-2359-4acb-9fc7-3889592d962f.md) · *ft*
 - [Athletics federation to pay gold medal winners $50,000 at Olympics](10107cb1-354e-4f86-b697-f7878e35e91d.md) · *ft*
@@ -127,6 +130,9 @@
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](68ed4e08-f0cc-4bb6-a34d-973218e1e458.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](712ce4b9-b172-44bf-a224-f76a27f69ef0.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](75440a58-0a94-4953-8104-9f85c78bf964.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](7d8e80c6-6074-4083-99ac-0c164aade189.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](7e7bd5d2-d097-487d-962f-ca058048fd9f.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](7f07ec89-01de-4f4f-b4cb-e145fef8f297.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](864ba250-0f0c-49cc-91dd-085c7371473e.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](ab98bde1-42b5-474d-8dde-d92510c7b38f.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](af779ff6-a3d6-4c55-87e9-fdf5f72fda98.md) · *ft*

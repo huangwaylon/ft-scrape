@@ -1,8 +1,10 @@
 # 2024-05-10
 
-89 articles · [May 2024](../README.md)
+99 articles · [May 2024](../README.md)
 
 - [Letter: City analyst rankings are a sideshow to the data](bf9ab497-6423-4ccf-9d39-9e2bdad9fba7.md) · *ft*
+- [Letter: Where Japan already feels like an emerging market](1a173fd9-6410-499a-acc7-94355a77f4fc.md) · *ft*
+- [Letter: Hong Kong housing’s lack of affordability is overdone](5459a1dc-1081-4abe-9755-4ff1223b9f32.md) · *ft*
 - [Letter: ‘Reader knows nothing’ seems a good place to start](97260fa6-ae42-41e0-bb62-706cb7028c2b.md) · *ft*
 - [Letter: World Bank has a role in changing the aid narrative on Africa](4616f611-3149-4a8c-b932-bdbefed3715b.md) · *martin-wolf*
 - [Big Tech regulatory crackdown spreads to Asia and Australia](8b9a8b30-4b83-4792-b5b0-366b0f2f03e9.md) · *technology*
@@ -13,12 +15,16 @@
 - [My Favourite Pieces: Susan Grant Lewin’s decorations for mind and body](8952c9ff-e13c-4927-86cc-02bc3e8beda9.md) · *ft*
 - [UK watchmaker offers a piece of the Dunkirk spirit](90a1494a-c207-4d0a-a974-793bc02b1314.md) · *ft*
 - [Deconstructed Watch: IWC Portugieser Eternal Calendar](48e7cf56-d614-40a8-b162-9d3b5a4ac4bf.md) · *ft*
+- [Chaumet’s Charles Leung: ‘We don’t want to be stuck in the 18th century’](15ca1d77-8a3f-403a-aff6-ec4662d0873d.md) · *ft*
 - [Lisbon jewellery shows celebrate a precious democracy](b5115ef6-f50c-4f5b-b08e-1b2910efa8e9.md) · *ft*
+- [Up for the cup: Jewellers’ rich history of trophy making](26909192-8c97-49ea-a371-948924f559af.md) · *ft*
 - [Watchmakers enjoy uptick in Gen Z buyers](41d0a77f-088a-4ef9-b4d0-ba813c6946bb.md) · *ft*
 - [Pandemic winners turned losers](0619cba8-fd97-43c0-b053-16e3b108dc06.md) · *ft*
 - [Overstaying — the danger of strangers](11b8659d-ec2f-46e6-8ed4-04608a6f2b2e.md) · *ft*
+- [When your smartphone tries to be too smart](178ab808-21ff-4ac2-a81f-f831326c22d4.md) · *ft*
 - [Winner of AI gadget race might already be in your pocket](ccec597d-11bb-4105-858f-78580d4331a1.md) · *technology*
 - [The Middle East conquers Milken](367444ea-5d1b-4112-9740-8b561357ee3c.md) · *markets*
+- [Transcript: Using AI as a tool for creativity](16424752-3a15-43cb-baa4-f0e23e35502c.md) · *ft*
 - [Trump donors warm to Marco Rubio as running mate](095480ef-1e67-4902-95b0-75deb70320ea.md) · *ft*
 - [The Elder Statesman’s Greg Chait talks taste](314d8871-5d65-410c-a9c7-f882b9455e1d.md) · *ft*
 - [How to get big numbers when predicting AI’s effect on growth](8ee7fe88-ef5a-405a-9cac-914612fd4c89.md) · *technology*
@@ -45,6 +51,7 @@
 - [America’s yoghurt love affair is over](e466edcb-8a75-499d-b723-62f250c658b9.md) · *lex*
 - [Colombia’s leftist leader turns radical with bid to rewrite constitution](c0d0ba43-91a7-40ec-802a-7f63fe5644dd.md) · *ft*
 - [FT readers’ tips for doubling my money](03a19fa2-445c-4d48-b013-0d86370145b0.md) · *ft*
+- [Hot property: five homes for sale in Madeira](2ed41f54-fcfd-48e8-a1f2-20d16a7949e5.md) · *ft*
 - [Warrington Council refused to hand over key information to auditor](880099cd-60e8-47a8-a9d2-7b411674ea7d.md) · *ft*
 - [The provocative designers asking ‘Are you sitting uncomfortably?’](5fcf0a3f-5f6e-4230-a1b8-24ad2c7b3056.md) · *ft*
 - [Veere Grenney, the designer’s designer: ‘I can’t decorate without friction’](e87fdbbb-3d40-4662-b9e2-8019b55366e3.md) · *ft*
@@ -58,6 +65,7 @@
 - [FT Weekend Magazine Crossword Number 690](f0de56da-d014-4942-b7b7-c7f17142371a.md) · *ft*
 - [Cryptofinance: The trade-offs in chasing the decentralised dream](646fd3d4-3fc7-4a5f-a416-d44a892ae8de.md) · *markets*
 - [BP and Shell go back to basics to boost shareholder returns](5b9f4f0a-469d-4e65-a66f-98f498cc7e21.md) · *markets*
+- [Earn your stripes with Financial Times x With Nothing Underneath’s new boyfriend shirt](32f8592d-9d88-4008-920f-87cfeeeb42f4.md) · *ft*
 - [Trump’s PT Barnum veepstakes](df78b07c-678b-4a77-af70-0de5139a65e7.md) · *ft*
 - [FTAV’s Friday chart quiz](de02e71f-4f5f-4bc5-83c2-78fd0d706c54.md) · *alphaville*
 - [Russia launches assault on Kharkiv region in north-eastern Ukraine](4ff475df-6493-428f-a920-3f3e97f848ac.md) · *ft*
@@ -90,4 +98,6 @@
 - [Letter: Blair’s directly elected mayor reforms were too timid](aa81849a-01f6-4bc8-adda-3ff6d8be15af.md) · *ft*
 - [Daniel Křetínský intensifies talks with Royal Mail owner about an improved bid](a555bab5-c868-410c-b2c1-dbc0420df592.md) · *ft*
 - [Tired Labour staffers chafe at holiday restrictions as election looms](0d8bb1f9-2d74-41e8-b2d5-c38a4205d28d.md) · *ft*
+- [US and China agree on climate collaboration despite trade tensions](1981f601-3b90-4216-9080-7b8cd287f481.md) · *ft*
 - [FT Crossword: Number 17,732](4afc4d31-f325-4250-a3e5-9c7e3974e348.md) · *ft*
+- [FT Crossword: Polymath number 1,282](2a60901b-2eca-4c9d-88db-7c7251d5d7fe.md) · *ft*

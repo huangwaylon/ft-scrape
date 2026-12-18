@@ -1,6 +1,6 @@
 # 2024-04-28
 
-74 articles · [April 2024](../README.md)
+87 articles · [April 2024](../README.md)
 
 - [Sunday Number 39: News Puzzle](3217d3e6-12ee-4d92-8236-98f1db18d566.md) · *ft*
 - [Big ambitions for levelling up UK show only partial progress](b95087e0-1771-4223-a8d4-f27a3e66e710.md) · *ft*
@@ -17,18 +17,23 @@
 - [A roof with a view: Barcelona’s revamped Grand Hotel Central](6ef8c80e-433c-4fa9-bad4-c2a52e21b734.md) · *ft*
 - [Check mates: the classic pattern reimagined for home accessories](d732ae40-ba61-4543-a6f7-32cb7f1e9065.md) · *ft*
 - [Jupiter to retain £500mn of departing star manager’s fund](a824727a-cbd0-4331-b2d6-cd25fd68909f.md) · *markets*
+- [Four sensational Scandinavian escapes](9ec4617b-bc80-4de0-8b94-1321c6ff37a2.md) · *ft*
 - [Be a team player: bring all your selves to work](433f3a33-9a5d-4f6f-81c6-998846173a09.md) · *ft*
 - [The active commuters making travelling to work a workout](26b552c2-a848-44c1-8b70-c419280a5a3c.md) · *ft*
+- [Venice and the memory of water](67e16b1f-1422-4589-acfa-dd9642fb95ff.md) · *ft*
 - [Is Donald Trump a style icon?](7dd0f33d-c011-491a-a8ef-9b15589e61a6.md) · *ft*
 - [The Algorithm by Hilke Schellmann — why AI really is coming for your job](e27ee51f-ea02-4489-b223-51fed88fd6a8.md) · *technology*
 - [‘I’m stuck. Get me outta here!’](2a32b698-fe0d-45ba-bf4d-c79844c03f74.md) · *ft*
 - [Chinese regulators warn against Silicon Valley Bank-style meltdown](eabb2104-e527-4b9b-869c-56991e444b58.md) · *markets*
+- [US Pacific commander says China is pursuing ‘boiling frog’ strategy](f926f540-d5c2-43f2-bd8f-c83c0d52bcda.md) · *ft*
 - [Philosophy class: OpenAI and Meta ready new AI models capable of ‘reasoning’](13c014eb-4240-46f4-bb38-e84d12f631e1.md) · *ft*
 - [Philosophy class: The irresistible mystery of the beautiful batsman](3a447c85-a18e-49f6-9cc1-7cbbf32d15bc.md) · *ft*
 - [Philosophy class: It’s not only AI that hallucinates](0c6e1fc8-4adf-44eb-aa27-a1cfbcbdb5c0.md) · *ft*
 - [Transcript: Swamp Notes — The Supreme Court weighs presidential power](9053b6eb-c33e-47fc-bcce-6dccbd4a01ea.md) · *ft*
 - [China factory profits slip as overcapacity troubles economic recovery](0ab764ce-38ba-49a7-8f1e-6b14f410e5cd.md) · *ft*
+- [Anti-Ulez protests reignite debate over London’s car pollution clampdown](c8afe1a9-87c8-463b-a507-d216e5600abc.md) · *ft*
 - [Banks pay savers more as ‘higher-for-longer’ rates hit interest income](b4779ea4-ddaa-4536-b3c7-2ec0094ee141.md) · *ft*
+- [Elon Musk flies in to meet China’s premier as Tesla fights local rivals](8211f79e-b9aa-4635-8c61-56a617d59713.md) · *technology*
 - [When body stigma is a burning issue](5a8bb0bf-afeb-4758-bfdc-15e65bc9f436.md) · *ft*
 - [Calstrs reveals problems calculating carbon footprint of its $331bn portfolio](17399579-0dfc-4bda-a32a-3a6010af30ed.md) · *markets*
 - [Turkey in talks with ExxonMobil over multibillion-dollar LNG deal](37568778-0f17-4749-ba7b-7f0e95dabe8b.md) · *markets*
@@ -38,12 +43,15 @@
 - [Is eurozone inflation still falling?](4eb784b3-82ea-427f-961e-87e520221467.md) · *ft*
 - [The pitfalls of a bullish dollar](bae98712-aa96-443c-9f75-e272bedc6f04.md) · *ft-view*
 - [Silicon Valley’s General Catalyst closes in on $6bn fund for tech start-ups](17c03819-4566-4fd2-b0b4-45f5677d8749.md) · *markets* (technology)
+- [UK to launch operation to detain asylum seekers](e2beac61-25a5-4baa-8878-907ad7c7f3a2.md) · *ft*
 - [Russian journalists held in fresh anti-Alexei Navalny case](ab82049a-7468-4394-bbb1-116f724cc73b.md) · *ft*
 - [Sánchez case shows Spain’s ethics code vacuum leaves everyone exposed](b4658093-6d48-44f2-9583-3eb66289f359.md) · *ft*
 - [Funds axed for teacher recruitment scheme triggering backlash](49732338-49f1-48df-a01b-06262b9eeed2.md) · *ft*
 - [Scottish first minister’s future may hinge on breakaway party](99049da8-c9f6-4f23-8935-054daeeb4243.md) · *ft*
 - [Capital levels are a poor predictor of bank failure](5041e115-ec02-4e18-a313-383e468354ec.md) · *markets*
+- [Russian GPS jamming threatens air disaster, warn Baltic ministers](37776b16-0b92-4a23-9f90-199d45d955c3.md) · *ft*
 - [‘Call My Agent’ producer backed by KKR buys German rival](439a5c2c-f335-43cc-b2fa-f9d59b7f4b1c.md) · *technology*
+- [UK holds local elections and Fed sets rates](b68f759b-3a0c-4d54-8693-1e82e2a3a381.md) · *ft*
 - [Paramount expected to fire CEO Bob Bakish after clash with Shari Redstone](3a29ff51-151a-4b2a-a341-13b487f871a7.md) · *ft*
 - [From bribes to sex scandals, lawyer investigations scrutinised over ‘whitewash’ claims](e1de1ef0-03a4-4213-8d39-4e56dbea5599.md) · *ft*
 - [French government seeks to buy assets from Atos](383147d8-5376-400c-9e0f-ac078902447d.md) · *ft*
@@ -54,6 +62,7 @@
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](150d0624-fd64-43f5-b8fc-2c9884dbdc81.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](25bca8cf-1da8-42e2-8cbf-b6514d98c1b2.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](2d218668-3a0b-43cf-ab99-1936066c93c4.md) · *ft*
+- [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](3362c042-89d8-4172-ba0a-3f6bcb890dd0.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](362a00f0-103f-4626-b5e1-fde0ac9124a0.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](5be28dc1-0064-4ccd-8fba-0e89738168f5.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](60613043-8434-485a-aa8b-2dec25ea91ab.md) · *ft*
@@ -73,6 +82,10 @@
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](cc02755e-13d9-452e-9cce-2f048f2ff33a.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](d36b20d7-767c-4821-b57d-106348595702.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](d4570074-7c69-4d8c-9abe-022a55d7876c.md) · *ft*
+- [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](e2527c03-ac1f-417a-91a1-6b02a69f8d5e.md) · *ft*
+- [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](e696ca24-97e4-4151-989d-b4a5bf4bc400.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](ef147f5c-5f38-46ca-a7ec-20eb41768dca.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](f3715a07-49a2-42e3-ae1b-8e755fd2c1bc.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](fe9bacbc-7761-4b49-a6c8-09f1c8983999.md) · *ft*
+- [Geography class: Dutch kick-start European attempts at carbon capture](7458f2ba-37e6-44e6-bf0a-cd89a14c6ee4.md) · *ft*
+- [Business class video. Building blocks: Lego’s next move](d8bb6c1e-3395-4897-8d3d-e712ccdc5707.md) · *ft*

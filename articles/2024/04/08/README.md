@@ -1,6 +1,6 @@
 # 2024-04-08
 
-141 articles · [April 2024](../README.md)
+145 articles · [April 2024](../README.md)
 
 - [Letter: Snake steak](52abdc8a-f403-49d1-9f10-1a22dfe9218c.md) · *ft*
 - [Letter: Net zero’s leading edge isn’t a comfortable place to be](94f7dc95-8447-400d-87b4-c0c0c2030b0b.md) · *ft*
@@ -19,6 +19,7 @@
 - [IB TOK class: The alternate universe in which Tottenham are top](11323d6f-6af9-44a2-9ea3-bb30f2849c20.md) · *ft*
 - [Politics class. The Trump machine: the former president’s dash for campaign cash](871fae88-d0b2-41e2-b1b8-9cde3c876c41.md) · *ft*
 - [Psychology class: Nobel Prize-winning psychologist Daniel Kahneman dies, aged 90](a6949243-bc12-4240-8d75-df9244e9475d.md) · *ft*
+- [‘Love Lies Bleeding’ with director Rose Glass](f4736df0-52e0-426e-8b8d-4e00e4130ad1.md) · *ft*
 - [Corporate bosses are forced to get creative to talk up price increases](e76fc704-370c-4921-8d23-c6f2c4e865d6.md) · *ft*
 - [The UK needs a new approach to international affairs](6a96015d-d5ad-45d3-a7f4-957c34c9a05b.md) · *ft*
 - [Let the Kids Dance! podcast review — when a city banned teenage kicks](555bbded-dff3-4b21-b084-17750098555b.md) · *ft*
@@ -100,6 +101,7 @@
 - [Elon Musk predicts AI will overtake human intelligence next year](027b133f-f7e3-459d-95bf-8afd815ae23d.md) · *technology*
 - [The worst of the gas glut is over for US drillers](306ef397-5b50-4c5f-890f-3d3532e19e5e.md) · *markets* (lex)
 - [Labour seeks to toughen planned tax crackdown on ‘non-doms’](c1f09eb7-cb13-49f8-914d-c2127c1f8106.md) · *ft*
+- [FirstFT: US banks set for profits boost](70f4b8f3-8cb9-467b-965a-23dcda2e3b53.md) · *ft*
 - [Fifa and promoter reach deal in legal fight banning big European matches in US](6b543aef-d7f2-4eab-bc3d-daf12c4ff547.md) · *ft*
 - [FT Crossword: Number 17,703](276bae79-eef3-4f0c-b185-3f742f90e990.md) · *ft*
 - [UK retail sales growth picks up as price pressures ease](8cd00550-9d46-4b0c-9ca0-48df5696a71b.md) · *ft*
@@ -113,7 +115,9 @@
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](3c01c4ef-868a-45db-96ac-689dad05c8e6.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](545cf5be-ba6a-45a2-abc5-5f5aa0c5d495.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](5bd0f104-74c4-4bf6-8a57-ce94d139f44c.md) · *ft*
+- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](600970c1-e8c3-4a24-8d38-6b395a7fd0cb.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](6b11466b-ed99-4e7b-8cb1-3c1d7eae4b4b.md) · *ft*
+- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](7eaa240d-3d5f-45a6-85d3-44e60f542e5a.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](80443522-e6a9-4169-9839-a483fb37ecc0.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](8d7e452c-d3ec-479e-8187-0d8d27b56802.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](8e067c18-ea06-4a5e-bbb3-0539121b440e.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-03-25
 
-155 articles · [March 2024](../README.md)
+165 articles · [March 2024](../README.md)
 
 - [Letter: Snipers and other threats to America’s power grid](57928e4b-4805-43c1-9a02-8ac15b9d3986.md) · *ft*
 - [Letter: Trumpian parallels in the annals of Ancient China](40802969-af84-4891-8002-4d42623d6924.md) · *ft*
@@ -28,6 +28,8 @@
 - [Ukraine: Enemy in the Woods TV review — BBC2 doc shot on body cameras takes viewers to the front lines](6293714e-e2f3-453e-b131-a9735b2e319d.md) · *ft*
 - [‘War on woke’ fails to damage the appeal of sustainable ETFs](14fc67be-e814-445f-93d4-0ddfe94a4fb0.md) · *markets*
 - [Green investment trusts face vote on future as shares slide](78f1e743-2d69-4cf0-9418-4177adf2b3eb.md) · *markets*
+- [Made in Europe faces mixed fortunes](aa3c6425-6c79-4676-9b9c-e2919eefc9c6.md) · *ft*
+- [Prima Facie — Suzie Miller’s magnificent, moving play takes novel form](a79cba15-847b-4d57-baf8-649fd1f99c92.md) · *ft*
 - [Baltic leaders urge Nato members to bring back conscription](aa03ef7f-7c09-4c8c-b78e-8e3d892dfb14.md) · *ft*
 - [The Butterfly King podcast gives Bulgaria’s wartime monarch wings — review](610dc9a4-2903-416d-b823-362cb51a2a22.md) · *ft*
 - [Martin Margiela: ‘The boundaries between art and fashion are becoming more permeable’](fbaf729a-5b68-4474-bf8f-664bbe893b36.md) · *ft*
@@ -40,6 +42,7 @@
 - [How European investors can ride the bitcoin ETF wave](6543416e-27f2-455a-b42b-7ae87eb9231d.md) · *markets*
 - [Infrastructure: from investment backwater to a $1tn asset class](fb0f710c-c1c1-47fd-a4be-0faf1cf9050e.md) · *markets*
 - [A voyage across culinary India — in Tokyo](70595806-84a0-4cbf-8014-6ec1486b5138.md) · *ft*
+- [‘Resilience’ of Belgian economy supports local start-ups](9350f64e-1e64-47f2-bce2-cc89e9f78f62.md) · *ft*
 - [Transcript: India’s quid pro quo trade strategy](840c6ab0-8810-43c6-9498-9434d2464c28.md) · *ft*
 - [World’s largest oilfield services group has no plans to leave Russia](8741411f-9d0c-4295-949a-2345fc87730c.md) · *markets*
 - [How Walter Albini transformed Italian fashion](41651271-2e4d-48bd-9cba-3c6d38d38274.md) · *ft*
@@ -48,6 +51,7 @@
 - [Boeing’s largest union seeks seat on plane maker’s board](a8bfd0a3-2904-4b7e-a8e0-b5e04567c980.md) · *ft*
 - [Donald Trump’s $464mn bond is due on Monday. What happens next?](18875a3a-77b9-450a-a0f5-5d1f329debee.md) · *ft*
 - [Luiz Inácio Lula da Silva steps up interventions in Brazil’s largest companies](0826a3ab-a5d0-444d-84ca-48606b682876.md) · *ft*
+- [Women continue to lead the way in the ETF industry](d2b47093-7fe9-4383-b8dc-458722626293.md) · *markets*
 - [Is private equity’s bet on life insurance turning sour?](c100cf9f-671a-4eec-8015-c955ad8d570a.md) · *markets*
 - [China steps in to stem outflow from domestically focused ETFs](de48d1db-15b1-4210-a51c-f42b0dbd0db3.md) · *equities*
 - [India’s quid pro quo trade strategy](8e9fa701-37f3-451e-a390-3e1a8ebc436a.md) · *markets*
@@ -79,6 +83,7 @@
 - [UK government ceases to be NatWest’s controlling shareholder](ae505f0e-a8a4-406e-a24a-192555c547cd.md) · *equities*
 - [Some wild speculation about Ukrenergo bond prices](62319ed1-9819-4066-9399-ae399a39d1f1.md) · *alphaville* (markets)
 - [Age of Revolutions — a sweeping survey of democracy under attack](1cb1a0d4-3ed1-4892-8505-7a1639075f83.md) · *ft*
+- [Is time running out for fast fashion?](d07d6818-060a-4afe-903a-3afb110b0dd9.md) · *markets*
 - [Ukraine, Gaza and the rise of identity geopolitics](c9173148-22d9-444b-8a8c-b14585a7db26.md) · *ft*
 - [Boeing CEO Dave Calhoun to step down as company battles safety concerns](c064bfd5-ae19-4e3f-9aee-4de1ff7d2fa2.md) · *ft*
 - [EU trade policy serves Ukraine an unappetising menu](4a1001e1-9e99-482d-b742-14edb97fade5.md) · *ft*
@@ -97,12 +102,16 @@
 - [Air return to classic album Moon Safari in nostalgia-filled gig — review](4f011fdb-f937-4329-993f-16d684b5c8d5.md) · *ft*
 - [Labour vows to boost UK investment in floating offshore wind](dc313b35-5360-4fab-8bc0-9aabf38b74a1.md) · *ft*
 - [Rishi Sunak faces tough by-election after MP Scott Benton quits](c5c4ee49-08d6-4b67-aee8-00ca12863ad3.md) · *ft*
+- [Could theatre be the future of investigative journalism?](81d1a2c5-ba8c-4444-b997-137cd4648ebd.md) · *ft*
 - [And the non-winner is . . .](a41d09fa-a095-4e06-bae7-66f468e4f6d7.md) · *alphaville*
 - [Property group SBB’s creative refinancing staves off crisis](0054391a-e72c-47db-81e0-4c1f189def18.md) · *markets* (lex)
+- [Zambia agrees deal to restructure nearly $4bn of bonds](b15eb6bc-de7f-4883-8b90-ffb534e23d3b.md) · *markets*
+- [Fleur Godart, activist winemaker](cc3b500d-9239-4b72-9578-3cebdea2c87e.md) · *ft*
 - [Opposition candidate poised for triumph in Senegal’s presidential race](6862a82b-1e38-42a5-8503-83634fa88e2c.md) · *ft*
 - [Green sovereign bonds are mostly for trains](9d56fb00-8164-4760-b90d-2eb162036721.md) · *alphaville* (markets)
 - [Green investment trusts’ woes harm renewable energy groups](8e9b5a2f-638d-4613-abfa-a5c31c028574.md) · *lex*
 - [England’s housing has become more affordable, new data shows](05f54b38-655a-409a-a1a1-5c6aeac82bba.md) · *ft*
+- [Lawsuit by Elon Musk’s X against anti-hate speech group dismissed](c67975ac-040c-440e-99fa-744469248160.md) · *technology*
 - [Brussels blasts Big Tech](43b13e21-99a3-484c-81da-1fea2d80e7ed.md) · *technology*
 - [Celebrate that European safe assets have joined the €1tn club](39fc347f-cde4-4eee-8cd2-d79b8dea1bc3.md) · *markets*
 - [Boeing chief’s exit is not enough to lift aerospace group’s shares](8392a56c-e6f8-45a6-8ee7-3bdbc0e5f8db.md) · *lex*
@@ -143,6 +152,7 @@
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](96e5dd7e-3ac2-4e48-8200-378e819eb52b.md) · *ft*
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](98fb412e-7fc4-47ae-af32-32f310dd1d22.md) · *ft*
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](9a90ddbb-fda4-43c5-afe8-57bf49dea863.md) · *ft*
+- [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](a6c2d6db-4edf-4bd7-9e2b-559f93077fc5.md) · *ft*
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](a774c64b-0b20-4277-9b91-2b417ca7406d.md) · *ft*
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](abfcff42-321b-44e3-8030-aaef0bbd78b2.md) · *ft*
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](ccba1588-e956-421f-ace7-c7f5fff0382e.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-04-19
 
-119 articles · [April 2024](../README.md)
+124 articles · [April 2024](../README.md)
 
 - [Letter: With LVT, there’s no need for crazy property levies](14b3ccf8-c797-46d6-9370-8950a3e1963f.md) · *ft*
 - [Letter: First day of the week and last day of the weekend](b1255f6d-5394-444a-a425-5d0c21aaf255.md) · *ft*
@@ -43,6 +43,7 @@
 - [Woodside Energy chief defends climate plan ahead of shareholder vote](85312266-5238-4f67-ba3c-ab545784d7fc.md) · *markets*
 - [How EU leaders fudged a compromise on integration of capital markets](78069e03-0892-4757-a78b-efad4130135e.md) · *markets*
 - [Regime change is here](56ba5db3-d956-4004-8fe8-6c118be72d00.md) · *unhedged* (markets)
+- [Luxury car sales plunge as buyers put off by South Korea’s neon green licence plates](049e5cae-5588-4db7-8200-621721760df4.md) · *ft*
 - [Developing country DMOs driving blind](ee0d8953-659d-4b7d-84b2-28915ff39b18.md) · *alphaville* (markets)
 - [Transcript: Big business bets on Modi](d7c2f2d7-4ae7-4416-90cf-eb54cf82a097.md) · *ft*
 - [Transcript: Culture chat — ‘Civil War’ is not the film you think it is](fd66f212-0a64-4414-b6c2-b01f8debedec.md) · *ft*
@@ -68,6 +69,7 @@
 - [Radical reupholstery uncovers the history of a chair](48c6fcb9-40a8-4e68-9da7-27e66859f43e.md) · *ft*
 - [A contrarian take on the US inflation freakout](39af38ed-f493-4ad6-b6e3-3e4777ecdbbb.md) · *alphaville*
 - [Miners double down on bitcoin halving](e69a4347-932c-471b-8923-4b0b845ec2e5.md) · *markets*
+- [FT Weekend Quiz solutions](026d8edc-4db3-460e-8ce8-db6782692711.md) · *ft*
 - [FT Weekend Quiz: British beer-brewing, German Renaissance painters and The Mask](67f3e0fd-453f-4c99-9c82-56b0f8c49158.md) · *ft*
 - [Machinal theatre review — 1928 play about a mentally fragile murderess is astonishingly modern](adb17117-4a2d-4d03-b1bd-5d534bd681b4.md) · *ft*
 - [FT Weekend Magazine Crossword Number 687](7d893c0d-8107-4928-8d93-6a1126fda793.md) · *ft*
@@ -77,7 +79,9 @@
 - [Don’t let your pension run out of money](5bc699e9-7b9b-4cec-b646-0153a82e0173.md) · *ft*
 - [Tyler Cowen: Why we will learn to love AI](5c744d08-4326-4154-8398-3ff0dd1ec5ce.md) · *technology*
 - [Rent the Runway needs more than AI to go from rags to riches](27a87f54-5514-4af4-aaec-0c62a4595f6b.md) · *lex*
+- [Subsidy race with US and China would harm Europe’s ailing economy, IMF warns](0ee289a9-8414-40bb-ac3b-ab6f04bd1f4f.md) · *ft*
 - [Prime ministers’ legacies: Sunak, Truss and Brown](e2a5821c-dd65-4ac8-94a0-a0d74545ff50.md) · *ft*
+- [EY’s Wirecard audits marred by ‘repeated grave’ violations of duties, says watchdog](0661fcc2-7eff-4a9f-8d21-1c449c0206c8.md) · *ft*
 - [The radical repricing of US interest rates](5f544dda-3059-47fc-b664-5434b8f7f42f.md) · *ft-view*
 - [FTAV’s Friday charts quiz](2b943871-825f-4835-bb45-4f139d51dcad.md) · *alphaville*
 - [Georgians rally against ‘foreign influence’ law they say is modelled on Vladimir Putin’s regime](924bc1f0-15cf-40cb-b113-1ded0207309c.md) · *ft*
@@ -85,6 +89,7 @@
 - [The Lex Newsletter: investment banking is back — sort of](91ac97cd-b2e3-49b6-ad1e-1ec7c5b5accc.md) · *lex*
 - [UK watchdog sends fresh warning to water utilities over dividends](c869586f-8a98-4ab1-a4fd-8e3581c164e2.md) · *ft*
 - [UK inflation could stay near 2% target for three years, says BoE rate-setter](4b9acf23-bec8-4056-9850-da038a8d3b28.md) · *ft*
+- [Shareholders of Royal Mail owner hit out at Křetínský’s ‘insulting’ approach](0af0fbea-071b-423c-81fd-43dc9f78014d.md) · *ft*
 - [Markets are a frog in boiling water on Iran-Israel](53f64b6b-3151-46b3-ad83-3a4732c35d41.md) · *ft*
 - [Five gadgets guaranteed to get the party started](b4f04f51-45e1-4c14-ad72-f944f9762a3c.md) · *technology*
 - [Unease about Iran is bringing Arab states closer together](a1f0dea4-c518-47e2-9060-703e395f2546.md) · *ft*

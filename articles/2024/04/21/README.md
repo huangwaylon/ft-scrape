@@ -1,6 +1,6 @@
 # 2024-04-21
 
-63 articles · [April 2024](../README.md)
+76 articles · [April 2024](../README.md)
 
 - [Singapore gives top-level briefings to reassure foreign banks on stability](cdea5463-3fd8-4642-94aa-d8ccd45c90b6.md) · *ft*
 - [The rare earths mine becoming a bellwether for US minerals policy](37966ce4-1dac-41aa-abf4-98f139a8ce32.md) · *markets*
@@ -15,26 +15,35 @@
 - [Pharma groups warn of supply crunch over China spying law](1d52d75f-5b54-4c27-bdd4-65409f64c64a.md) · *ft*
 - [International hotel chains step up plans to expand in Europe](5928c0e7-53b7-448a-b0cc-0d0f91ace549.md) · *ft*
 - [More TikTok vicar?](60ad14af-6732-4ff2-a093-18ef15ca357f.md) · *technology*
+- [Commodity traders bet on big data and AI](ffc4d781-8761-47e4-bb2b-83fa974252b1.md) · *markets* (technology)
 - [Four new feelgood island escapes](0f753262-a7c1-47ff-8642-7c868b103354.md) · *ft*
+- [BlackRock steps up security for Larry Fink after ‘anti-woke’ backlash](c1296bc4-978b-45c3-83db-c798d2439062.md) · *markets*
 - [Labour shadow justice secretary defends UK’s membership of ECHR](9a471192-e23c-4c31-bbcc-ea51ea8e57a7.md) · *ft*
 - [Joe Biden’s energy policies are fuelling Donald Trump’s campaign in Pennsylvania](72c7e548-fc96-4e32-8f87-a36f274b1aab.md) · *markets*
+- [How Mexico’s ‘kabuki pantomime’ fails to stop US-bound migrants](d0676cde-316b-4f73-badb-285c66652851.md) · *ft*
+- [Extreme weather threatens Irish potato output](bdd2a9de-af10-49c5-a978-59c1a631343e.md) · *ft*
 - [Who pulls the strings of power in Iran?](92bee739-88bd-45dc-bbd5-70ecfa76c2e8.md) · *ft*
 - [Ukraine is the front line of a much larger conflict](442f68c0-9851-45d7-ae66-ed6ebf1e83c0.md) · *ft*
 - [When will the Bank of Japan next raise interest rates?](af64cb7e-5aff-44a7-89da-a849ed6654e1.md) · *ft*
 - [What Norway’s Home Guard can teach us about preparing for emergencies](26eabe2c-d2cf-454e-923f-f9200a19ec8f.md) · *ft*
+- [Europe still fails to make enough of its size — here’s how to fix that](f6200dc5-e42b-4356-9951-70ca3a94cd0a.md) · *ft*
 - [A step back from the abyss in the Middle East](7e630ed5-af88-41eb-a8d1-de9db843365f.md) · *ft-view*
 - [Ukraine faces race against time to deploy US funding](099e668a-61c8-43c0-87a4-546dc09b73c2.md) · *ft*
 - [Tory MP Mark Menzies to step down at UK general election and quits party](e043592d-ef0a-4329-a461-b5061f5a0ad9.md) · *ft*
 - [Taylor Swift’s new album sells 1.6mn copies in US in single day](7c1356a3-1350-4290-93c2-d9c8d9d393f6.md) · *ft*
+- [US set to impose sanctions on Israeli military unit over alleged human rights abuses](caca29c1-39fc-4e51-9f10-7d5aa6150a2a.md) · *ft*
 - [Opening arguments begin in Trump trial](a75340b6-c8db-4be7-aa80-80472ca2b110.md) · *ft*
 - [FCA faces backlash over plan to ‘name and shame’ companies under investigation](9af1adf0-de34-447c-9bd3-78ecf16d8b42.md) · *markets*
 - [FirstFT: NYSE canvasses clients for 24/7 trading](eea663a8-32a8-4912-939c-81c24dcebca8.md) · *ft*
+- [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](07026161-38d4-4a24-b021-7fc83dd328dc.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](147a11ac-8267-4f92-95e6-84d36fbe3b2a.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](1d58019a-a386-4b0a-9fbf-1271baa48522.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](21352f11-3e2f-4e29-a12e-e741d57e50e6.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](2302afb5-380c-4cfc-b1a6-5ac4c7c37333.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](25d4d4d5-eac4-4a67-a1cb-0528acab1439.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](265ee9ea-d4d7-44f2-aea3-000562c0d289.md) · *ft*
+- [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](2f003fc6-0290-48ca-98a9-8561202fb22e.md) · *ft*
+- [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](36034387-1917-4327-a8c4-90757094d291.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](368a5307-a164-431e-8027-05bb0aba512e.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](3f8492c1-b035-423f-8f0c-a7205d1b4df7.md) · *equities*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](40999e41-90bd-4102-a719-2505d2b3d07c.md) · *ft*
@@ -42,8 +51,11 @@
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](5593950d-cced-4ad6-9016-33d8095b3b98.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](5c63e99e-6e90-4159-906d-f65a093caa37.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](60fdee66-72aa-423b-9b53-bb103b1859ad.md) · *ft*
+- [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](6cc3e2f2-5245-4cd9-940b-ffe640a348c0.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](6e8a66c3-6d03-4614-ae70-5465c94bbe57.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](832f357e-d35a-4439-87a5-c9962b4af885.md) · *ft*
+- [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](8da08a80-9e2d-41d6-833a-c08416419557.md) · *ft*
+- [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](9571448f-66e4-4345-afab-2515cc7d66bd.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](9c235c94-c650-4376-8afc-3d5564930aec.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](9d54c5b7-4955-440e-ab54-f59d6053fdc8.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](a6682d49-c171-407a-b20f-a9583edff1cc.md) · *ft*
@@ -54,6 +66,7 @@
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](e3c12ec7-b365-43b6-ab61-174bc61ac110.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](e516410e-3e1a-4a2a-b699-3274f01882ac.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](ebed0d89-3e6a-4ae2-ad7e-94fff473de2c.md) · *ft*
+- [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](f2495b62-ab6e-4189-99fa-f20ab3a6c778.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](f5b7f35a-36a8-4590-8caa-d36917f977d1.md) · *ft*
 - [FT Crossword: Number 17,714](03048817-764b-47a6-93b9-a3ad3f0655a9.md) · *ft*
 - [Larger properties drive UK asking prices to near-record high](22e7a7a4-1b46-41c2-81b7-85a07dd08e8d.md) · *ft*

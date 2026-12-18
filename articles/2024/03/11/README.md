@@ -1,6 +1,6 @@
 # 2024-03-11
 
-146 articles · [March 2024](../README.md)
+151 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,677](359de412-d6c1-4d29-85d2-941d58066fb5.md) · *ft*
 - [Letter: What makes a good friend](82fa8037-2459-4f19-a1f6-2cf7af853867.md) · *ft*
@@ -124,13 +124,16 @@
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](54401dd5-f3cb-416f-8b48-5b3afd3a3f1d.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](58c01d05-5e0f-4038-8e13-9dc63f253b6f.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](5a9d5600-86e7-4eb8-925c-7b63f5da33c5.md) · *ft*
+- [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](5c731dd6-ba63-4982-9d44-8ed528b8a68a.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](5cf3297c-ab5b-4bb8-96f4-97ab8fb138df.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](62344c3b-a56d-46a6-9b6f-a386ddda3285.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](6596b05d-0682-43ec-818e-3c1e12b8deba.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](72931704-4872-49d5-981a-3deb3ed13530.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](7b6789c7-66ef-46dd-8e8d-31d1724a1fc1.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](7d03de3d-3760-40c5-a759-ef44c5a49093.md) · *ft*
+- [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](8f52fbf0-5ba6-452e-9726-600bdeb74008.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](907e8a8d-7f30-43b9-b9ec-1024da3dce9d.md) · *ft*
+- [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](9a2eb74a-d248-45fb-957e-aff3fdbc84dd.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](a6eead7e-1a29-4c9a-8282-85913f067c1b.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](a84823c4-4794-48b7-b49a-4cc193ba97e4.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](acc8ec50-dbb9-44bf-adda-2897e1ce1f83.md) · *ft*
@@ -141,10 +144,12 @@
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](d0b27d41-c85a-4a2f-850c-da945ccd941e.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](d0b28a74-9346-4139-9b45-c642fffe5b60.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](d1bbc40d-9fe4-4b8c-ba71-271a276053dd.md) · *ft*
+- [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](d854ba8d-4e3e-460e-b6f3-17cf751b5874.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](da0fed5f-f080-4b3f-985c-1ccb61846410.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](dc67fccb-ac8e-4eb6-9dcc-59f4ff54ede1.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](e0eefd94-a8a0-47b2-9dd0-e7dc382ec97d.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](e4156a28-5b50-41f9-b8d5-9e5a3d770c39.md) · *ft*
+- [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](e9d30ee0-76d1-4319-81bc-f2c8bfcb269f.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](ee3de805-55c3-4303-866b-b1481b84cdf2.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](f5c37f75-2684-433e-989d-8cc392718cb7.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](f6037dd1-1ea4-460f-9016-a18568467b86.md) · *ft*

@@ -1,10 +1,41 @@
 # 2024-06-11
 
-6 articles · [June 2024](../README.md)
+37 articles · [June 2024](../README.md)
 
+- [Letter: Tar­get­ing bank ‘sub­sidy’ would be an addi­tional tax](960fbdce-8085-4f36-902a-62522f734023.md) · *ft*
+- [Letter: Skills short­age puts Bri­tain’s poten­tial at risk](b4783b9c-d93f-4db1-94cd-422cd6bf9651.md) · *ft*
+- [Truss legacy weighs on Tory economic standing, poll shows](8c1a50e2-3aec-4544-b724-7e90040e764c.md) · *ft*
 - [Life is getting tougher for private credit funds](9ecaf5ab-65a7-4966-8225-dcaeb971241e.md) · *lex*
+- [Why is our political conversation so debased?](6d5bfb9e-c6b6-45cc-86ce-cb74f049acc0.md) · *ft*
+- [Aston Villa billionaire owner calls for Premier League spending rules reform](ffb0b44c-579c-40a3-96e5-15b1e0040f2e.md) · *ft*
+- [Kirkland & Ellis faces off against racketeering lawsuit](c4241667-fd9c-453b-8c38-3b47e1045b76.md) · *ft*
+- [Transcript: The Five Minute Investor from Money Clinic — What is a PE ratio?](e116edf0-4d72-424b-a610-c6bbbe03a826.md) · *ft*
+- [Transcript: China’s race to tech supremacy — Chatbots & chips](e840cf25-7cc5-4d4f-9488-5b24e09c8abd.md) · *ft*
 - [FTAV’s further reading](0e0c72aa-dfa6-4c4a-8aa0-f77b30384d25.md) · *alphaville*
 - [AI can pick stocks better than you can](a680e7a2-2799-4fc9-ace9-b01770b260df.md) · *unhedged*
+- [UK pay grows 5.9% despite slowing jobs market](c598083b-9b4c-4651-a29f-7ea643d0cd80.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](9918c994-ce8d-4c30-8db9-29260a16bb47.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](a00af5b0-4041-46a6-a3fb-ab51844bb3a1.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](a47803e0-d3e4-48a1-a28e-11dcc3e0818d.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](b6366467-28b9-4ee4-8b72-f850200a2663.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](e4c4716d-f71f-4edd-a2f5-5716e3e4c957.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](fb6d6343-8179-481c-897b-45610ed2f03b.md) · *ft*
 - [America: a healthy or healthcare economy?](4a2cfd3b-f692-49df-9857-771e2e39d85b.md) · *alphaville*
+- [GameStop uses its Roaring Kitty spotlight to build a cash hoard](fb775f4f-0c68-46a5-b8a3-db69cfb0640c.md) · *markets* (technology)
 - [Daiwa stake in Aozora could help in the battle of Japan’s brokers](1511d8df-658c-4383-85a2-cabe38608e9b.md) · *equities*
+- [Mercer agrees to buy £50bn pension company Cardano](d42a8016-c4af-4234-95c4-8d14b95df66d.md) · *ft*
+- [Mistral secures €600mn funding as valuation soars to almost €6bn](7a70a8a6-4a2a-47c5-8483-d0b829f32ae6.md) · *technology*
+- [Israeli cabinet discusses punitive measures against UN agencies](83ae19f1-bcc0-41b2-90b7-0a07e166a485.md) · *ft*
 - [Europe’s green backlash](eb9ea439-47e0-417d-a035-9a61109d4c44.md) · *ft-view*
+- [‘We’ve gambled nothing’: Tory right despondent on Rishi Sunak’s manifesto](789ef15c-6967-4f3b-a18d-edf92cca1d77.md) · *ft*
+- [Senior executive at UK payment company Checkout.com to leave](6c44c198-475f-4894-92dc-9881d068e779.md) · *markets* (technology)
+- [Hamas demands changes to Biden ceasefire plan](84399461-dbf4-4b54-bc77-afe44adcc63c.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](0b9d3e7c-43c9-42b7-85f4-7d9c507195b7.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](82a7a920-c37c-4a9c-b1a7-c98026580fea.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](838a254e-ba3a-496e-8ac8-4c129588164c.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](8bc753b7-4827-43d7-a3b5-f7f9cb4eb655.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](acee88cd-d52d-4439-a35a-ac9aca236996.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](c1573f1a-baaa-4dea-b997-1a28d83c85dc.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](ee028dab-00aa-47ab-9ef0-a8ae32f56465.md) · *ft*
+- [FT Crossword: Number 17,760](dbf4cfac-1b05-4f97-a01f-04586513b1d9.md) · *ft*
+- [Transcript: AI and Work — Can I send a chatbot to that meeting?](c8b4a3e7-262b-40ff-acd5-85d1baa9f158.md) · *ft*

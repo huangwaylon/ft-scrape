@@ -1,12 +1,13 @@
 # 2024-05-08
 
-108 articles · [May 2024](../README.md)
+115 articles · [May 2024](../README.md)
 
 - [Letter: Emerging economies and smart industrial policies](93359b89-fdff-4d7a-81f4-6a583e0a2c85.md) · *gillian-tett*
 - [Letter: Global trade problems — the Swiss current account](ad95f62e-6c27-4574-9315-9cd32eaacf52.md) · *ft*
 - [Letter: Sometimes only a handwritten letter will do](16676a94-e204-4c7f-acf8-8c37accac3ce.md) · *ft*
 - [Letter: Don’t put EV cart before the infrastructure horse](0fb6cdd8-9e7b-4314-8971-f2d521389341.md) · *ft*
 - [Letter: Biden silent on the many journalists killed in Gaza](8aed6be7-62c9-4b65-8183-8e4585587b7e.md) · *ft*
+- [Letter: Origins of the east Asia miracle relied heavily on protectionism](f63dc6e5-9ed5-4727-875c-89da4ac24d2f.md) · *gillian-tett*
 - [Met Gala stuns with Spring theme](0441754d-bcbc-40e0-a00a-55fcca78aae6.md) · *ft*
 - [The painful slump in Hong Kong property](884cc30c-5326-4db5-ba0c-bf9f1572234f.md) · *ft*
 - [Traders bet against sterling in belief BoE will cut rates by summer](6f5abb81-e1a2-4632-9f02-a87ba21081c6.md) · *markets*
@@ -44,6 +45,7 @@
 - [UK retail billionaire Mike Ashley ups private jet and helicopter spending](3acfe9eb-e189-4006-b1b6-4f4130775087.md) · *ft*
 - [Bridge: Success in five-level contract requires determination, awareness and luck](7d76a4d7-a80d-40d8-86fe-4b16f5bdffb9.md) · *ft*
 - [Vegan chocolate chip cookies — a Honey & Co recipe](3e546aac-db1a-4914-bb6b-a8f173a78fae.md) · *ft*
+- [What’s with ’Spoons boss Tim Martin and breakdancing?](fa3fb54a-35f6-4a05-8781-d1044463f6c9.md) · *alphaville*
 - [How will the European parliamentary elections change the EU?](b68cc1cc-4bb3-4a17-b66d-8460de010a4e.md) · *ft*
 - [Uncle Sam wants you . . . to buy green bonds?](246e7a3d-b3fc-4584-a33f-41296be66ef6.md) · *markets*
 - [A journey into Britain’s murky colonial hinterland](375f328c-e0b9-4610-a646-fc87a25bc776.md) · *ft*
@@ -59,6 +61,7 @@
 - [Aston Villa aims to ‘kick the door down’ to the Premier League Big Six](81eb92db-3e7d-4b45-a1a4-89f78530b87e.md) · *ft*
 - [Alstom starts to repair its financial train wreck](521c1b45-e4b9-4edd-a4a6-954531b29d55.md) · *lex*
 - [CVC takes stake in owner of paint group Farrow & Ball](70454180-ca8b-4b9e-ad84-e63a8d28abde.md) · *markets*
+- [UK to expel Russian defence attaché for spying](f8da328a-2785-4f35-948e-f6375e12bf13.md) · *ft*
 - [AstraZeneca withdraws Covid-19 vaccine](c1b391c0-bdc7-4b93-884a-8ec4866a7272.md) · *ft*
 - [Israel’s Rafah attack cuts aid for Gaza to a trickle](a9321dfc-dc90-490f-a810-b1d274aac257.md) · *ft*
 - [Burning flag advert divides South Africa ahead of pivotal national vote](c754de6f-0452-426e-920b-99999de5e4ec.md) · *ft*
@@ -98,6 +101,8 @@
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](ac0cb2ce-76a7-4fcb-8faa-9c86d89a49d2.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](b05191a9-af85-44dd-9688-91e02b681300.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](c29db7ee-fcb8-43fb-91e2-1d9d9cbf11e4.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](c89c7ac4-4f20-4673-86e8-9c53c79121bb.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](d002befe-afe4-4f34-b06f-046039adaeb4.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](d3cf5212-9078-4c01-8bc2-3c4470fc638b.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](d956076b-e085-4761-9a47-fe93a8ac8cd8.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](dd2bb6bb-abd7-4ba9-a704-cb1c3aa34f85.md) · *ft*
@@ -105,6 +110,8 @@
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](e5572f31-572a-4257-8d44-c5b191c89810.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](e77ec846-526c-4f0c-a932-19840f84d14a.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](ee23d0fd-6ee2-4fc1-9289-4fcbb2885c60.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](f22a1399-2dda-4d6e-bf04-4dd7f8207892.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](f8804cd6-b6a6-463d-a544-e142d94eb3ac.md) · *ft*
 - [FT Crossword: Number 17,730](591c11d2-5be9-4878-9119-29a2fcb6b8e1.md) · *ft*
 - [Ministers have failed to implement laws on water quality in England, says watchdog](24ab43b9-b62b-46ea-903b-305d43e6cd15.md) · *ft*
 - [University students in England face ‘cost of learning crisis’, data suggests](4270fc96-f4b4-4d66-9b29-0e9162c21523.md) · *ft*

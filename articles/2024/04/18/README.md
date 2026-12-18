@@ -1,6 +1,6 @@
 # 2024-04-18
 
-158 articles · [April 2024](../README.md)
+167 articles · [April 2024](../README.md)
 
 - [Letter: UK could learn from Australia’s China strategy](f105b904-6927-44c8-a64b-0e48ba9c7c5d.md) · *ft*
 - [China is moving towards full monetary independence](9f400538-645f-4c80-b206-0de6c51dc75f.md) · *markets*
@@ -9,6 +9,7 @@
 - [Letter: FDIC Swiss stance — case of pot calling kettle black](5fd3d6ad-b816-453f-9166-c87d5a3ab825.md) · *ft*
 - [Letter: Ambition to retrofit historic buildings needs a nudge](7d52760a-0dbd-43e0-b564-6be548318947.md) · *ft*
 - [China’s ‘red circle’ law firms rush to tap other markets](71a677a9-d45b-490b-a4cf-764ebb2f69af.md) · *ft*
+- [The great bet on rate cuts is off](d998d679-7d83-4e47-910e-b49370e0318b.md) · *ft*
 - [Crypto miners hoard bitcoin as supply cut looms](023abcd1-eda5-4a9e-87d3-ad1c23a7bad3.md) · *markets* (technology)
 - [How Sweden’s stock market became the envy of Europe](edc1bba0-25ca-4148-96f6-d67e30f11a2e.md) · *markets* (equities)
 - [Five books to understand India today](b10887af-cc39-4189-b784-d52c2797162b.md) · *ft*
@@ -51,6 +52,7 @@
 - [My career race is in the home stretch, here’s what I know](ff58f701-fadf-43bb-a5e7-e4ebcf2bf6a9.md) · *ft*
 - [Should US steelworkers fear a Japanese takeover? Biden and a powerful union say ‘yes’](48bdd98a-59aa-4515-afeb-42b435a4f99a.md) · *ft*
 - [Millions of workers are caught in a ‘non-compete’ trap](d39a04ae-9e09-49cd-8fe9-90ba5c825fa7.md) · *ft*
+- [Huawei’s latest surprise and an unexpected avatar](ddab30c1-4f03-4de3-88c5-2eab44d15d26.md) · *technology*
 - [Germany’s doomed China strategy](2ff22d32-390a-4126-865f-7365178a0d6c.md) · *ft*
 - [Tory donor behind Rishi Sunak private jet flight hit by £14mn asset freeze](c857fc38-676d-497f-b201-cd221c3fed6d.md) · *ft*
 - [Watches have stopped](52a67e76-6a92-485a-ac0a-c81428128433.md) · *alphaville*
@@ -74,8 +76,10 @@
 - [World’s most indebted oil group hits out at critics](708cf2d4-2dab-4750-8a0e-9ee0714a2718.md) · *markets*
 - [Cocoa hits record high as global shortage worsens in first quarter](0709ee7e-a6df-43b3-81c3-afaa219df06d.md) · *markets*
 - [The AI race is generating a dual reality](8af1f467-2953-4cbc-a336-4c92c92e6792.md) · *technology*
+- [Iran warns of shift in nuclear stance if Israel threatens atomic sites](c73b99ec-cd3f-49be-8024-6faf369b58e1.md) · *ft*
 - [Biden extends donor lead over Trump](6cc31f51-69f5-44aa-844a-75945c54526c.md) · *ft*
 - [Amundi heads west in bid to be Europe’s BlackRock](f71fd569-7d6d-4284-ba89-33aa49055a65.md) · *markets* (lex)
+- [Ukraine cannot fight evil with empty hands](e63d6bb3-4381-4731-9724-d059e4eabf60.md) · *ft*
 - [Spanish beauty group Puig aims for €14bn IPO](de714b94-4131-4635-be40-5f0c4028c5af.md) · *markets*
 - [PwC to reverse controversial US tax split](5eb240ed-f131-493b-a818-808ca787c892.md) · *ft*
 - [IMF warns of long-lasting economic impact of Gaza war on Middle East](591da71a-1055-40f1-8fe0-8da9fa4eca8e.md) · *ft*
@@ -91,15 +95,19 @@
 - [Companies must rethink how they handle cyber risk](bfe01131-1ae0-4df8-bdfe-3447def01053.md) · *gillian-tett* (technology)
 - [Woodford was German, just for one day](32c08ffe-a1ab-40ef-8954-3f7987118e91.md) · *alphaville* (markets)
 - [An election manifesto for the NHS — and a healthy economy](92cc4d29-6d4c-4e43-ad3e-a1f5c4a04b33.md) · *ft*
+- [Question of pay-off from AI hangs over Big Tech earnings](bb1bdc2e-4049-4e89-b8e6-931312634d75.md) · *technology*
 - [Hedge fund Brevan Howard cuts 10% of staff amid poor performance](ed5aafc1-2ae4-4bf2-a3c4-74ae51190296.md) · *markets*
 - [Crypto regulation must not prioritise memes over matter](1ceaa1c6-47df-4430-950e-ffcbf1cc8f7b.md) · *markets* (technology)
 - [Poland arrests man suspected of aiding Russia in plot to kill Volodymyr Zelenskyy](88190009-a216-41de-a5a2-86a8f3e85467.md) · *ft*
 - [Iran crisis risks easing pressure on Israel over Gaza, diplomats warn](5b4bb556-435e-4f7a-82e1-0ce59c980b29.md) · *ft*
 - [CVC expresses interest in EY’s Italian consulting arm](07d729ff-78b6-442d-a44c-05d827a19be0.md) · *markets*
+- [UK will not ‘turn on’ post-Brexit checks of EU goods for fear of border delays](ba197465-65d1-4745-80a6-d50a8d19ef48.md) · *ft*
 - [Ukraine’s desperate need for air defences](909b47dc-b7ee-435b-a7ae-7c045af7677a.md) · *ft-view*
 - [LVMH accounts for bigger share of French exports than agricultural sector](b8e68d3c-94fc-4587-ad7a-2454f894b8f8.md) · *ft*
+- [FirstFT quiz: the week in news](c2de1c60-32bd-44cb-86ab-3e9cb3d7dc07.md) · *ft*
 - [Nicola Sturgeon’s husband charged in SNP finance probe](76b6fd8c-7f62-4350-977b-dddd8eb57553.md) · *ft*
 - [BHP told to hand over executives’ employment details in Brazil dam disaster litigation](94c1e847-44c4-4fc2-a646-6965710d0086.md) · *ft*
+- [EU offers to strike youth mobility deal with UK](feb93c52-b8ca-4137-ba27-2f15b5af85bd.md) · *ft*
 - [Thames Water lenders face losses of up to 40% in event of nationalisation](105587e2-bf63-4c47-be5e-2524a1352a3e.md) · *ft*
 - [How oil got to $90 a barrel](c876f7d5-6528-49a8-a6fa-24c941f43034.md) · *markets*
 - [US votes against move to give Palestinians UN membership](0cbc7041-3094-4a02-8bf2-b50ff35ace76.md) · *ft*
@@ -157,6 +165,7 @@
 - [News updates from April 19: Israel launches retaliatory strikes against Iran; S&P 500 falls for third straight week](ff3dc216-5443-4751-90f0-9a93c899a179.md) · *ft*
 - [Google streamlines structure to speed up AI efforts](26d39c4a-a6c7-4703-8184-271fde7f717e.md) · *technology*
 - [Columbia University calls in police to break up pro-Palestinian protest](39729993-58d3-45bf-a2ed-1559fb1d1c99.md) · *ft*
+- [Quarter of UK children aged 5-7 own smartphones, regulator finds](e4bd4d99-6109-490e-9020-3a6bf1ce8ad3.md) · *technology*
 - [Rishi Sunak launches crackdown on Britain’s ‘sick note’ culture](c2ce5fc7-81d7-4f07-b339-c868bcd6df26.md) · *ft*
 - [Extra 85,000 childcare places needed in England to meet government target](6e940654-ed9f-4f77-8976-7cd71a6c5463.md) · *ft*
 - [FT Crossword: Number 17,712](26ab03a8-c728-4ee0-ae96-53bc2206463c.md) · *ft*

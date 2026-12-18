@@ -1,23 +1,32 @@
 # 2024-05-07
 
-93 articles · [May 2024](../README.md)
+108 articles · [May 2024](../README.md)
 
 - [Letter: If only politicians grasped public mood on migrants](4c97228c-60e8-4883-ae27-efdc1f4c2d64.md) · *ft*
+- [Letter: Haves and Havants — how the Tories lost their way](e1064ae6-8a54-45af-8b68-b225361ff2a4.md) · *ft*
 - [Letter: US threat of port fees on China-built ships could backfire](4ea1aa20-0623-4eda-bd5a-ba40c7aaa23c.md) · *ft*
+- [Paramount’s a long way from its peak](cf9991a1-1928-4030-a4e1-99d995b58c7c.md) · *ft*
+- [Coming soon: China, the new tech superpower](d3525d01-ff4c-4ad7-afdd-674221423810.md) · *technology*
 - [FTAV’s further reading](3f0a201d-f616-49c4-9b02-2145437ccd1f.md) · *alphaville*
 - [Germany partly to blame for Brexit, says CDU leader](0e60f43e-eaec-4427-b745-8eb63dff2abf.md) · *ft*
+- [Deepfake ‘menace’ hurting retail investors, warns head of India’s BSE bourse](c441d157-4e76-4374-b685-72c9b5213776.md) · *markets* (equities)
 - [Ukraine’s pitch to new soldiers: ‘Choose your own adventure’](ca20a4b1-a946-44bf-ba66-9e9e939ca368.md) · *ft*
 - [My doll’s house obsession, by novelist Erica James](6e8ddd9a-77e6-4359-8177-133ada2d4ff3.md) · *ft*
 - [Young consumers drive sales boom in lab-grown diamonds, says Pandora](342ecba3-d487-4efc-9094-0700be2cea8f.md) · *ft*
 - [Kenya president set for landmark US state visit as Russia builds Africa influence](1fb554f2-57e8-4126-8598-ef926f64e09a.md) · *ft*
 - [The SEC’s power grab on digital assets threatens US innovation](d3c26478-4e51-4c21-9dce-a82ac795048a.md) · *markets* (technology)
 - [Rishi Sunak reminds us that sometimes failure is the only option](9f3e6a59-ee49-4ef0-9ca1-99146c62ee31.md) · *ft*
+- [Asia ESG fund flows plummet in first quarter](fea25a39-6707-4144-9651-4c43ad494bd2.md) · *markets*
 - [A taste of Madrid’s traditional tapas bars](9f4517a5-feae-4971-9994-895357cc19ad.md) · *ft*
+- [Governments slap taxes on EVs as $110bn fuel duty shortfall looms](9e4e38af-acb6-426b-9cd5-5f7e938d4443.md) · *ft*
 - [Transcript: The Five Minute Investor from Money Clinic — Are share buybacks good news for investors?](66cbdc93-8757-493d-afab-1c03b3432686.md) · *ft*
+- [Undocumented workers navigate limbo of New York’s underground economy](f0e38c4d-e875-406d-a61b-78cb7c79a4eb.md) · *ft*
 - [How deep are the problems at St James’s Place?](54a93482-2f26-4643-b4df-05ad00e862ed.md) · *ft*
+- [The Five Minute Investor from Money Clinic: Are share buybacks good news for investors?](9238d94e-a88a-41bc-9d7b-0278e0aaf96d.md) · *ft*
 - [Israel sends troops into Rafah](69b23775-8dd5-4141-8071-fdf927cfd26c.md) · *ft*
 - [How Germany’s CDU is tacking rightward post-Merkel](4ba48ac1-e8e8-4128-bc1a-221976e2b8c5.md) · *ft*
 - [Warren Buffett: The world’s richest index-hugger](021d8932-7100-4a64-9957-052767d43efd.md) · *unhedged* (markets)
+- [UBS reports first quarterly profit since Credit Suisse takeover](fdf2790e-fbac-4591-a0a7-1c60fc0776f0.md) · *ft*
 - [PwC and EY hit with multimillion-pound fines over LCF audit failures](ae0f4d0d-bc08-428f-93a9-0d0d3dbea2fa.md) · *markets*
 - [Australia’s central bank says higher inflation could push rate cuts to 2025](a032cb64-c37e-45dc-8f90-7db5c341842d.md) · *ft*
 - [Rishi Sunak’s ‘hung parliament’ claim rests on heroic assumptions](b06ae351-a2de-4eb6-937a-0120b01bbe8d.md) · *ft*
@@ -26,8 +35,10 @@
 - [How to get the perfect smile (without the smile lines)](7b2e372b-8620-4eb3-95c1-1fedd22e4c41.md) · *ft*
 - [Italian troops deployed against wild boar to defend ham industry](a997a8de-3744-4579-a8c0-a64b9bd49051.md) · *ft*
 - [UK construction activity grows at fastest pace for more than a year](ef627bf0-27c9-4a0e-918c-b1adb0b42800.md) · *ft*
+- [Nissan locked in ‘survival game’ in China, warns chief executive](99064005-01a1-4415-add7-37941ed02338.md) · *ft*
 - [The Nintendo Switch has had a great run](1f6b3843-1e2c-41fc-afeb-59cb852cea29.md) · *lex* (technology)
 - [Woodside faces tough balancing act after investor revolt over climate](7fc0027b-5437-4a41-a6b9-42aa3a439f6b.md) · *markets*
+- [Russia arrests US soldier on theft charges](e2846be4-6c1a-49c6-a097-d520a81989fe.md) · *ft*
 - [Jane Street gets into mobile gaming](efb7c777-c88d-4296-b8a3-21ae64772f5a.md) · *alphaville* (markets, technology)
 - [European interest rates are set to diverge from the US](f76884e9-bc66-4a5d-8445-4f842af5ef68.md) · *ft*
 - [Xi’s visit stress-tests Macron’s plans for a sovereign Europe](2362ca7d-0b7c-4f82-b8ec-0fa50789fa3b.md) · *ft*
@@ -42,11 +53,13 @@
 - [Salman Rushdie: Through a Glass Darkly review — BBC interview gives an unsparing account of knife attack](c4893823-58da-4336-99c4-2537604a88a7.md) · *ft*
 - [Biden has to find a way to convince Americans on the economy](ec6686ce-0b8b-4d21-a75f-a26e353fe587.md) · *martin-wolf*
 - [At home with Rolf Sachs and Mafalda von Hessen – the painter-princess and the polymath](bb08466a-4db8-4448-b45d-4436880bbd23.md) · *ft*
+- [P&O Ferries boss took six-figure bonus after sacking of UK-based crew](68713a8e-c353-40b9-b7c1-6b3c4501c36f.md) · *ft*
 - [Apple unveils ‘outrageously powerful chip for AI’ in latest iPads](1ae38181-a153-4c96-958f-5e302522a496.md) · *technology*
 - [Mexican democracy hangs in the balance](6e64c449-be49-441a-a19f-19d64f91eda4.md) · *ft*
 - [Israel threatens to expand Rafah operation as US struggles to revive talks](a81c4961-9ffb-4c4e-bd92-02ea86338270.md) · *ft*
 - [The long shadows of America’s growing debt](29b43684-261c-4b5b-af7d-ab72c7c06a38.md) · *markets* (ft-view)
 - [Benjamin Netanyahu’s dilemma: save the hostages or his government](0b9f0cc6-daae-4727-9ce7-786de618b88f.md) · *ft*
+- [UK probes ‘potential failings’ at military contractor over suspected China hack](b21c9eba-54c4-46c6-bd99-e9554c4660d9.md) · *technology*
 - [TikTok challenges ‘extreme’ US divest-or-ban bill in court](4169578d-4dd1-4972-bfe3-b77a757f1ca6.md) · *technology*
 - [What’s next for Warren Buffett](82e9798e-0f04-42cb-8aed-5aed2cf34350.md) · *ft*
 - [Probe finds misogynistic ‘boys club’ culture at US bank regulator](8b83e054-fa95-4145-8f88-38d4ebe1f0cd.md) · *markets*
@@ -87,6 +100,8 @@
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](dbed828d-ce34-41cb-96b1-6e3ea97f2773.md) · *ft*
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](e47f8a55-2b13-4685-b466-86a2897d154e.md) · *ft*
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](e9dd78ab-db98-4ead-8eae-8e2e3627b0c3.md) · *ft*
+- [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](f176db27-ec6f-4718-b1e1-7efa1d3d4fd3.md) · *ft*
+- [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](f6fc19b0-5561-415f-8265-584ee61bd577.md) · *ft*
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](fe874661-03c9-4bb9-a8c3-dd12c2d8e2d0.md) · *ft*
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](ffb51d5c-dcad-424e-9042-5890f37a2832.md) · *ft*
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](fff41f24-877e-4b85-a528-90a85e5322ab.md) · *ft*

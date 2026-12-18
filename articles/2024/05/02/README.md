@@ -1,44 +1,68 @@
 # 2024-05-02
 
-164 articles · [May 2024](../README.md)
+218 articles · [May 2024](../README.md)
 
 - [Clashes with police as students protest Gaza](4306b210-de29-4eaa-a2f7-97f61c9b621e.md) · *ft*
 - [Japan is haunted by a return to emerging-economy status](1a48992b-23e4-482d-bfd1-bcc2031a49c5.md) · *markets*
 - [UK universities warn of more course closures and job cuts without state help](2fc917c7-3be6-4dd1-b48a-ef71f5e7c96a.md) · *ft*
+- [Rishi Sunak’s political fate hangs on results of local elections](a43d42ee-e2ba-4294-9185-fd9c74ffa42e.md) · *ft*
+- [Sleep aids to make your dreams electric](339295d3-9711-4e42-a944-60f4c9b7fd4a.md) · *technology*
+- [Labour says it will not slash UK civil service if elected](71e2c1c4-d037-4c90-8de0-ed287a7d6604.md) · *ft*
 - [What the Gurkhas of Brunei tell us about British military overstretch](4a4f6817-9ad9-40c9-94c3-f01714435260.md) · *ft*
 - [Even Walmart cannot crack America’s dysfunctional healthcare market](67a3b40f-a839-4ec9-9ef2-e94aa03215cc.md) · *lex*
 - [Banks moving into the cloud prompt forecasts of security risk](2b36a642-bda5-4e43-9747-2175c4d72fd0.md) · *markets* (technology)
 - [Grow Where They Fall — lessons in love](4e34fca2-e5bf-4988-9172-91e7ae3333c0.md) · *ft*
+- [Crisis management: the last line of defence](fd49e7f5-2240-4e03-adad-b9480986fd3e.md) · *ft*
 - [New loans for UK commercial real estate hit historic low](664e2c02-5a54-4e95-aebe-0e35e8edf411.md) · *ft*
 - [How to invest in biotech](37a2c11a-07a1-4e06-a029-e2b30d8a2fe9.md) · *markets*
 - [FCA boss ‘not convinced’ private equity poses systemic risk](3648f871-0e7b-473d-bc65-d6b39d841cd1.md) · *markets*
 - [Meeting (sort of) the world’s greatest footballer at Miami’s new Messi Experience](a8d8852f-c668-4537-ba9a-af541913c42b.md) · *technology*
 - [£150mn of NHS England dental budget unspent amid recruitment crisis](9347dbb5-d9e5-43fa-bd15-cb4becbf3491.md) · *ft*
 - [Expressionists, Tate Modern review — the incandescent art of Germany’s Blue Rider rebels](362671de-1520-4801-b461-c31a972601ec.md) · *ft*
+- [Banks face new risks as US tightens sanctions on Russia](9a810c10-c887-40e5-a8c7-02aa0e111c93.md) · *ft*
 - [Big Shell investors urge others to back greater climate action](2082647f-fe3f-41b5-9060-da9ad20cbdb8.md) · *markets*
 - [Jay Powell’s dilemma: the US economy is too strong to cut rates](90b70efb-b0e6-4054-a650-132401b1b975.md) · *ft*
 - [The FT puts Warren Buffett’s lieutenants under the microscope](92aadb7d-10ff-449d-ab60-3d0476186ec2.md) · *ft*
+- [Transcript: Higher rates for even longer (and longer)](ce5f83f9-d60d-43e4-8c78-53324310ede0.md) · *ft*
 - [Campus protests become a political liability for Joe Biden and Democrats](a35aff0c-1c6c-4ddf-83ad-b42f07ccfb1b.md) · *ft*
 - [Wanted: a data standard to underpin lawyers’ use of generative AI](9304f61a-72a2-4c86-9d09-2b8014aea0fc.md) · *technology*
 - [New claimant to €35mn Klimt emerges](78ade088-3ffc-41ff-b072-414c11d1759b.md) · *ft*
+- [Marc Puig, the beauty boss giving his family wealth instead of power](8be3f540-6a8a-4b3a-b0d6-9178b6d5bb31.md) · *markets*
 - [Why cyber risk managers need to fight AI with AI](7cea944c-2863-43c7-ae9f-c28c76f2f7b7.md) · *technology*
+- [US nears completion of $320mn floating pier for Gaza aid](7883e6ba-25b1-4ee4-9b4e-b2f69926802e.md) · *ft*
 - [Italy’s far-right leader Matteo Salvini fights for political survival](63e31bcf-beed-45be-8f12-612941530dc1.md) · *ft*
+- [Berkshire after Buffett: the risk ‘genius’ pulling the insurance strings](809c661a-b9cb-476b-8c63-51c9b2457f79.md) · *ft*
 - [Politics trumps patents for Ireland](9cd68f25-5ae7-43d9-8d35-da7926458451.md) · *ft*
+- [UK households cut back on beer, meat and domestic appliances after prices surge](e6d36b04-5876-4d12-a843-0987fe01e4d0.md) · *ft*
 - [Higher rates for even longer (and longer)](2b6d3e91-6a54-4519-8f1b-13d708574e70.md) · *ft*
+- [A message from the IMF on how to fix the EU’s ‘limping’ single market](af44329d-e861-449e-9d2f-0656e2e0aa15.md) · *markets*
 - [Weed after beer, and nothing’s clear](2b39ab6d-12bc-41bd-89a3-9b5ed30a3437.md) · *alphaville*
 - [FTAV’s further reading](665948f1-ffd3-4a05-89a7-c658e8200d4d.md) · *alphaville*
 - [The frozen Fed](61a294d1-2038-48e4-bb57-775df1ecd63d.md) · *unhedged*
 - [Solomon Islands elects former diplomat who signed China security pact as PM](100ddfd4-610f-4a32-9aaa-a4d188e1706e.md) · *ft*
 - [Dark Matter, Apple TV+ review — multiverse thriller thinks outside the box](b6beb3a8-684e-4ec1-af46-af13597cb0cf.md) · *ft*
 - [UK set to lag behind peers on growth and suffer ‘sticky’ inflation, says OECD](43df50de-86b4-4122-ab81-63c19d4d4cfe.md) · *ft*
+- [Immigration boom helps boost growth in rich countries, says OECD](05497710-ba0a-494d-adba-85479ae0d522.md) · *ft*
+- [A Man in Full, Netflix review — portrait of a financially and morally bankrupt mogul](f3d7ea89-3b02-4f2b-abaf-9479db3e26fe.md) · *ft*
+- [Novo Nordisk cuts price of weight loss drug Wegovy as competition heats up](dcc1e573-0b5d-4d3a-a581-abd93388ff76.md) · *ft*
 - [The Beijing auto show and Apple in China](171e056e-789a-49d0-b4b5-732460d31ca4.md) · *technology*
 - [Shell fends off calls to return cash to shareholders after beating first-quarter forecasts](2b33b5e8-2b4f-4294-a182-38fe171cba3d.md) · *equities*
+- [Red Sea trade disruption could last until next year, warns Maersk](434ba2c0-fd47-44e0-92a3-cafddce09769.md) · *ft*
+- [The partly grubby origins of England’s mayoral system](02e12ec8-0675-43fc-abce-254ff157c419.md) · *ft*
 - [US law firm Mayer Brown to hive off China operations](c70e77d9-ade8-45f4-bef4-3cbbbafe41ae.md) · *ft*
+- [Welcome to FT Edit](b1625614-8fc3-436b-a82f-c13d357aba18.md) · *ft*
+- [A new Berlin pavilion explores the highs – and lows – of football](3caba707-d94d-4aad-9ad3-eaa0b31dcf63.md) · *ft*
 - [Political tensions weaken battle against biggest diseases, warns health charity chief](108dc966-4e43-42da-9dfe-23608d2841e4.md) · *ft*
+- [Canada’s oil industry cuts reliance on US market as pipeline expands](63b034ad-78f3-428e-a754-7f5cf509b1b0.md) · *markets*
 - [There are two Donald Trumps — but which is the real one?](a9a305a9-278b-4226-b027-2d1641e955bc.md) · *ft*
+- [The Devonshire, Soho: ‘The biggest opening since the pandemic’ — review](fcc2d6f3-37fb-4ee9-9ac3-67d39af3affd.md) · *ft*
 - [Ethical business in an evil world](3379e389-a091-4511-8fba-d0a68e32caa6.md) · *markets*
+- [The tycoon driving Panama’s politics from an embassy storeroom](9f6738c0-8fef-4524-881f-3e8d276cbdfb.md) · *ft*
+- [SocGen trader fired for ‘unauthorised’ bets blames ‘risk team and bosses’](b326fbcd-db29-45eb-9e1d-772ccd498d66.md) · *markets*
 - [How new data upended London’s post-pandemic growth story](cfc44944-ea8c-4c3d-a64c-b1e5f4141832.md) · *alphaville*
 - [Hong Kong launches insider trading prosecution of Segantii Capital](7c9d706e-5882-4ea6-a037-792f39beb408.md) · *markets*
+- [John Swinney set to become first minister of Scotland](ddd25f54-be96-45c1-ad39-2b0306f383c4.md) · *ft*
+- [Enlightenment — Sarah Perry’s novel of passions and cosmic ideas](f1884837-4e26-42b6-bdb7-054c9c032411.md) · *ft*
 - [Blue Owl targets infrastructure investors in hunt for acquisitions](a3941211-cbe0-4bcd-b499-5cddc2e865c9.md) · *markets*
 - [Chubb to send $350mn insurance payout for Baltimore bridge](3b549707-a9b8-4f28-8515-a663f1b44d4a.md) · *ft*
 - [Births in Germany fall to lowest for a decade](401c4ed2-ac6b-46f7-9883-1d63787b6a0f.md) · *ft*
@@ -46,38 +70,53 @@
 - [TSB looks an odd fit for BBVA’s Spanish acquisition](68d398b0-54b6-46d2-9d9e-8f4324bf4d4a.md) · *lex*
 - [Jay Powell’s dovishness is right, but not for the reasons he believes](aa8c68f7-9dad-465f-ab92-c64c38337a84.md) · *ft*
 - [EU increases financial aid to Lebanon](9685786d-e8bd-46c7-b657-eecfac33519b.md) · *ft*
+- [Train companies make fresh bid for talks ahead of Aslef rail strike](d2a38b4c-c713-4ffb-ba1c-d00094f62667.md) · *ft*
+- [Republicans seize on campus protests to attack Joe Biden](9a42d3f3-46af-4c4b-b10e-a3557317cd55.md) · *ft*
 - [We’re seeking a long-term sponsor for the FT Alphaville Pub Quiz. Could that be YOU?](dbd70a8e-5520-452e-9b8e-fbb0d8870052.md) · *alphaville*
 - [Anne Hathaway gleefully romances a boy-band hunk in The Idea of You — film review](70b6f649-e485-4df3-a219-d3df657c06b6.md) · *ft*
+- [UK heading towards a funding ‘cliff edge’, warns think-tank](b0cd4a1f-3991-4a7e-a8f1-9c3b1573eca6.md) · *ft*
+- [What TikTok and Tesla tell us about pragmatism in the US and China](0e84f6b5-8b91-4bbb-9069-87e784675e17.md) · *technology*
 - [Italy can seize ancient statue in US, European court says](2a88f04b-0f1d-4b78-9180-42a6b9a94e82.md) · *ft*
 - [Joe Biden denounces violent campus protests after police storm UCLA](5dd4c6b6-0546-4ff8-b812-be6d4a675483.md) · *ft*
 - [Delivering Starmer’s promises will depend on rewiring UK ‘Treasury brain’](3fb93f3d-5119-4dd2-a930-84340019a8ef.md) · *ft*
 - [Russia’s new economy may end up prolonging its war](3fd6b61b-f9f4-47dc-9369-27909868a0b6.md) · *ft*
+- [Goldman Sachs scraps bonus cap for UK bankers](78d8f60a-7e16-40f7-a7fe-b1cdc4e94a88.md) · *ft*
 - [Boy Blue’s hip-hop dancers are masters of time and space — review](90b6ba84-47cc-4cab-b1d4-8c427923fce3.md) · *ft*
 - [How to tell good industrial policy from bad](ef12d3a7-fbe6-4794-870d-53cd6ad1f4e8.md) · *gillian-tett*
 - [Foreign buyers eye up Sweden’s secluded island sanctuaries](075c65a0-7c74-4074-8957-5931e1154bc8.md) · *ft*
 - [FirstFT quiz: the week in news](c8a89f55-8fd7-41d6-a843-91c05e2b1f26.md) · *ft*
+- [US readies sanctions over Russian petroleum supplies to North Korea](2dfe6440-e111-435c-8083-d2da096e728d.md) · *ft*
 - [Beatrice Galilee’s guide to Fort Greene](89355484-fc79-45f0-bb0a-dde5be4d3196.md) · *ft*
 - [Apollo’s tiff with Spain’s regulator tests them both](2cb96821-0c27-4f47-a993-bf9cbed9b38c.md) · *markets* (lex)
 - [State-backed Coutts plans shift away from UK equities](0f2bb4dc-d430-418c-855f-f7111a8a12a5.md) · *ft*
 - [The pursuit of Anglo American highlights a global copper problem](3d2727a0-96c7-499c-a0d4-176de4548a83.md) · *ft-view*
+- [Cloud busting: the disruptive potential impact of AI on computing platforms](328cb139-e15b-4b5b-8b79-e533667f97d7.md) · *technology*
 - [Collective amnesia on money supply hit BoE inflation response, says Mervyn King](0c547be8-4170-4f41-a193-cda42897bb8c.md) · *ft*
 - [Ørsted boss warns on high prices for renewable energy](399ba639-5998-4c53-b2e2-22adcca5e160.md) · *ft*
 - [Janus Henderson set to march into Europe with Tabula acquisition](4bea6b5a-5e77-4a79-9191-b9520d0f17c2.md) · *markets*
+- [Turkey halts trade with Israel over Gaza conflict](17d71cf5-4fa9-4c3c-b734-3782fc60a485.md) · *ft*
+- [Google defends ‘better’ search product as US antitrust trial wraps up](b9eb3180-2a6e-41eb-91fe-2ab5942d4150.md) · *technology*
 - [Hamas leader says examining Gaza ceasefire proposal in ‘positive spirit’](89d1168e-764f-4900-8fa8-42007b49082f.md) · *ft*
 - [BHP says Anglo American deal structure is not a negative reflection of South Africa](596fa4b6-3b42-45e8-bfa4-ea1c6c4f1f0e.md) · *markets*
 - [SNP seeks safe pair of hands in party veteran John Swinney](3d877dc5-ce56-47d4-ade2-4c10b2072837.md) · *ft*
 - [Sony and Apollo approach Paramount Global with $26bn bid outline](7980437e-99b9-44c8-9adf-28bdf777aac1.md) · *ft*
+- [Is Fed policy working?](bb310369-fcc9-4a44-8541-800e5bfb778b.md) · *ft*
 - [Transcript: Is Fed policy working?](814db77c-7fd0-4e54-9b5b-e7a4320c0149.md) · *ft*
 - [Apple shares rise as revenue falls less than feared despite rocky quarter](935fcc5e-d8e4-4620-927d-ae7e1dfcfda1.md) · *technology*
+- [UK local elections 2024: How the results unfolded](01ff7e49-5885-4482-bc0d-702218e8fa89.md) · *ft*
 - [UK local elections 2024: How the results unfolded](02b86779-423f-4cec-951b-06bef8cf0ac5.md) · *ft*
 - [UK local elections 2024: How the results unfolded](0321d74a-5aa3-4ad3-94e0-2271415e8ce0.md) · *ft*
 - [UK local elections 2024: How the results unfolded](04916731-19a7-4ae3-9d07-7b14ccb7a3a4.md) · *ft*
+- [UK local elections 2024: How the results unfolded](0626abcf-0c0f-4e61-80cc-283347564542.md) · *ft*
 - [UK local elections 2024: How the results unfolded](06bec99c-b944-476f-a70c-173b7228db7b.md) · *ft*
 - [UK local elections 2024: How the results unfolded](0729a011-14b3-4f7f-9b45-9918cfbb2eed.md) · *ft*
 - [UK local elections 2024: How the results unfolded](0cd91c6f-3470-4263-b2cd-04081b6b4dfa.md) · *ft*
+- [UK local elections 2024: How the results unfolded](0e5892f0-a7a8-41fc-84d1-fb7cf5ae6c29.md) · *ft*
 - [UK local elections 2024: How the results unfolded](110b757e-fbbe-46d8-b071-75c44a95c601.md) · *ft*
+- [UK local elections 2024: How the results unfolded](11d87dc3-fa1d-44d3-b2c5-ec55a42ee827.md) · *ft*
 - [UK local elections 2024: How the results unfolded](134a7c89-595c-46db-98bf-528ecde08ed2.md) · *ft*
 - [UK local elections 2024: How the results unfolded](1355be62-91fd-4287-a7ec-24af44df28cc.md) · *ft*
+- [UK local elections 2024: How the results unfolded](135d4417-d6b1-4ff4-a2d3-0dff72e60873.md) · *ft*
 - [UK local elections 2024: How the results unfolded](15dfc3ee-c52c-4cda-980d-155c772a1f98.md) · *ft*
 - [UK local elections 2024: How the results unfolded](1956fcea-fb7e-4c10-abed-9ec52442aa04.md) · *ft*
 - [UK local elections 2024: How the results unfolded](19d25ba5-0eb7-46cb-b196-d1a519d99012.md) · *ft*
@@ -87,6 +126,8 @@
 - [UK local elections 2024: How the results unfolded](22b0ef55-a3e2-46ab-81d4-3257a1164105.md) · *ft*
 - [UK local elections 2024: How the results unfolded](230a42f3-a446-4f98-82a8-badf42bb82a8.md) · *ft*
 - [UK local elections 2024: How the results unfolded](252041a5-3950-417d-9bdc-fdf2805770d6.md) · *ft*
+- [UK local elections 2024: How the results unfolded](334eb4dd-d2ef-4d50-9712-d1091d53492e.md) · *ft*
+- [UK local elections 2024: How the results unfolded](33d43979-3f72-46b2-a639-7897283714ae.md) · *ft*
 - [UK local elections 2024: How the results unfolded](39c47595-dddb-4959-b6d7-c9eba1f93a99.md) · *ft*
 - [UK local elections 2024: How the results unfolded](3bac1abd-2cca-4a53-a7a2-b3bb45c2bb3e.md) · *ft*
 - [UK local elections 2024: How the results unfolded](3dbfa6c4-392a-488d-a9c2-d3b025bf819f.md) · *ft*
@@ -95,13 +136,22 @@
 - [UK local elections 2024: How the results unfolded](42a70789-b1ba-40da-b992-1ddbae697659.md) · *ft*
 - [UK local elections 2024: How the results unfolded](4431631d-4416-451e-93a4-00154037231c.md) · *ft*
 - [UK local elections 2024: How the results unfolded](4562a07a-c0f7-47fa-bc22-1a3cab08e0c8.md) · *ft*
+- [UK local elections 2024: How the results unfolded](46069d27-751a-4904-b6b8-0572630b35ef.md) · *ft*
 - [UK local elections 2024: How the results unfolded](4854ec12-734d-4316-9fab-995ee9781a52.md) · *ft*
 - [UK local elections 2024: How the results unfolded](4ea2f0ac-fdf7-47a7-932c-58948500658e.md) · *ft*
 - [UK local elections 2024: How the results unfolded](502dd530-802b-4e3f-bf07-40ce79e2f146.md) · *ft*
 - [UK local elections 2024: How the results unfolded](522d4785-c14b-470a-b3c4-082fdff74967.md) · *ft*
+- [UK local elections 2024: How the results unfolded](5a2c44e4-079b-4049-9c17-16e3e66188a7.md) · *ft*
+- [UK local elections 2024: How the results unfolded](5a45c49f-34b1-47d6-81e2-e52c98a36532.md) · *ft*
 - [UK local elections 2024: How the results unfolded](5a958b8c-1c90-4827-862d-778b4d5f10db.md) · *ft*
+- [UK local elections 2024: How the results unfolded](6294d88a-b87f-4acd-9947-07aae38dd638.md) · *ft*
 - [UK local elections 2024: How the results unfolded](6400288d-88dc-4110-81b9-bf9a29cc559b.md) · *ft*
+- [UK local elections 2024: How the results unfolded](6677c78b-b494-4cd9-ad8c-43cbcd2cf690.md) · *ft*
 - [UK local elections 2024: How the results unfolded](66784795-ea93-42fd-8da7-7256b663ce03.md) · *ft*
+- [UK local elections 2024: How the results unfolded](66985bf8-bae6-405a-bc8c-f788032cf595.md) · *ft*
+- [UK local elections 2024: How the results unfolded](67a5b38a-f4c5-493b-9a64-a3e6264bf1dc.md) · *ft*
+- [UK local elections 2024: How the results unfolded](68f90d60-5cfb-4700-8639-1cde95fe37d8.md) · *ft*
+- [UK local elections 2024: How the results unfolded](6d0c5e43-ac2b-4b3e-9c05-e595f1b2ee93.md) · *ft*
 - [UK local elections 2024: How the results unfolded](6d22da9c-4fe0-41f6-8323-557eb94eefbe.md) · *ft*
 - [UK local elections 2024: How the results unfolded](7081dba1-db7d-4c55-8c4c-d6b0aedd7269.md) · *ft*
 - [UK local elections 2024: How the results unfolded](724e5bef-3ee0-4ab9-9993-0ae8b3764635.md) · *ft*
@@ -109,11 +159,13 @@
 - [UK local elections 2024: How the results unfolded](790db278-f75a-4f75-bb26-adb8de187c56.md) · *ft*
 - [UK local elections 2024: How the results unfolded](7a170a02-3436-484c-9a20-9bc77162b2bf.md) · *ft*
 - [UK local elections 2024: How the results unfolded](7c7d58e8-3b7e-4d43-9868-3a5f4b181b09.md) · *ft*
+- [UK local elections 2024: How the results unfolded](7d62989d-e271-4808-ba69-7da16b191db5.md) · *ft*
 - [UK local elections 2024: How the results unfolded](8110b019-3b37-43e8-800c-92bfd6b69cf3.md) · *ft*
 - [UK local elections 2024: How the results unfolded](82e7b913-30c4-4a32-b5a3-ac862d7352cf.md) · *ft*
 - [UK local elections 2024: How the results unfolded](8487ce44-e6e2-49c7-9763-a33c58d2d518.md) · *ft*
 - [UK local elections 2024: How the results unfolded](87ffb679-d72b-4726-8136-767abd77d4f4.md) · *ft*
 - [UK local elections 2024: How the results unfolded](8e58c41a-7096-492a-91aa-66e7c717f5c2.md) · *ft*
+- [UK local elections 2024: How the results unfolded](92c122b5-a4aa-4cc0-bdbf-3aabdfcaf865.md) · *ft*
 - [UK local elections 2024: How the results unfolded](93698653-df35-48c7-8a51-a27bf0a14c80.md) · *ft*
 - [UK local elections 2024: How the results unfolded](940ffdaf-7a55-4c15-a1c4-2f136a38fd13.md) · *ft*
 - [UK local elections 2024: How the results unfolded](95679834-320a-4b9b-a21f-6b59517f2452.md) · *ft*
@@ -165,4 +217,6 @@
 - [UK local elections 2024: How the results unfolded](ff68ec13-2ee7-45f1-b6fc-2d3f70181b44.md) · *ft*
 - [FirstFT: Apple beats expectations](f928c4dc-f8ee-40d7-9ae0-0c2e5349368c.md) · *ft*
 - [FT Crossword: Number 17,724](6087a322-e189-44b1-a0c2-1c9e5cb700ff.md) · *ft*
+- [Letter: Europe’s LNG strategy is a big boon of war in Ukraine](3042de13-68d2-4bb8-8134-e11b7f3df950.md) · *ft*
 - [Letter: It’s a depressing fact but looks rule our internet age](ace34c1c-30ac-4292-a8b3-c1959cde96e8.md) · *ft*
+- [Letter: Address financial literacy and UK can be like Sweden](82a73586-4bef-4cd1-9878-63c095b828c1.md) · *ft*

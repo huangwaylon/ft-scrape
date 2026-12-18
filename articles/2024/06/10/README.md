@@ -1,7 +1,45 @@
 # 2024-06-10
 
-3 articles · [June 2024](../README.md)
+41 articles · [June 2024](../README.md)
 
+- [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](42609f50-6c94-4846-9c83-a844ab282bb8.md) · *ft*
+- [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](47f89baf-5a16-42b4-902f-322b0c67b414.md) · *ft*
+- [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](7183232c-f8e3-43bb-836c-e7ba01488a59.md) · *ft*
+- [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](7c91f8a0-0d2d-4419-8e5c-cfcc97818f96.md) · *ft*
+- [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](b133bc79-42ee-4574-91c3-855881cd75e4.md) · *ft*
+- [Letter: FT delivered, and enough left for 38 tins of sardines](b09f44ce-3aa7-4793-a397-369918a9aed3.md) · *ft*
+- [Politics class: What’s next after Trump’s guilty verdict?](b8092d40-d6ee-4227-b6aa-5a064b53fd7d.md) · *ft*
+- [US companies ‘concerned’ about rising UK costs under a Labour government](a2fb3205-9043-46ab-be04-b9d679ac4405.md) · *ft*
+- [Far right makes big gains in Europe](570acca6-4010-4c2e-94e7-53f1d3458f71.md) · *ft*
+- [UK poised to approve biggest overhaul of listing regime in 40 years](5c9a948e-8a43-4e82-8e11-8d06bda96971.md) · *markets*
+- [French football league races to find broadcaster before season kicks off](d747554e-cd5f-44f1-ac11-8b3f077c0f6c.md) · *ft*
+- [Transcript: Far right makes big gains in Europe](f17db0b1-8dad-4bfe-8fca-5c0e0891e5a2.md) · *ft*
 - [FTAV’s further reading](b3f0b295-b58b-479a-9ef1-234edcf85399.md) · *alphaville*
 - [This is what normalisation looks like](140198a5-b4e8-4f80-8f18-106a9b7d19c1.md) · *unhedged*
+- [UK election latest: Sunak pleads for forgiveness for D-Day gaffe](1e8f9d11-5600-4dd3-b4ac-f7ec63d25abd.md) · *ft*
+- [UK election latest: Sunak pleads for forgiveness for D-Day gaffe](2dbf02a5-cde3-42f6-8bd6-860f102abec8.md) · *ft*
+- [UK election latest: Sunak pleads for forgiveness for D-Day gaffe](4e79fff8-4d13-4789-bc77-db91af46c274.md) · *ft*
+- [UK election latest: Sunak pleads for forgiveness for D-Day gaffe](cd71d0b5-91ce-47e9-9f13-6372eea41dfe.md) · *ft*
+- [UK election latest: Sunak pleads for forgiveness for D-Day gaffe](de277fe1-c7f7-4888-b461-60ea2c42f9a5.md) · *ft*
+- [What to expect from party manifestos this week](578d15ed-c4c1-467c-a1dd-f44f50589e6a.md) · *ft*
+- [French parties reject Macron’s offer for alliance against far right](8936b70d-d71c-44ad-860a-6a5772fee175.md) · *ft*
+- [AI boom powers rivals to Tesla’s battery storage business](2953e21b-76f4-4c59-9344-fe14725d5d32.md) · *ft*
+- [The UK is at risk of losing Europe’s tech crown](b4d9f950-d0cb-4d6c-bf71-d0dece4e632a.md) · *technology*
+- [Europe’s rightward swing won’t knock trade policy off course](d9036742-c8d7-4a02-a028-188752db9709.md) · *ft*
+- [BP toughens workplace intimacy rules in wake of Bernard Looney sacking](3abd6e65-8b9f-462a-834f-31c781d0d902.md) · *ft*
+- [Bring back patriotism](940498c7-ce47-4e9b-a4a7-7cd506a4113b.md) · *ft*
+- [Nigel Farage says Reform support nearing electoral tipping point for Tories](d9036197-2071-4046-9125-ff7e7dba50e1.md) · *ft*
+- [Kathy & Stella Solve a Murder!, Ambassadors Theatre review — mischievous musical satirises true-crime mania](94c2e68b-61dd-45ec-aeb2-7914e870b090.md) · *ft*
+- [Aldeburgh Festival revives Judith Weir’s creepy opera ‘Blond Eckbert’ — review](aec51700-757d-4505-ad86-59215d4778e4.md) · *ft*
 - [Executive pay gap emboldens want-away UK companies](2c04a8fe-851a-4485-95fd-f0df1e7f799b.md) · *lex*
+- [Edgar Bronfman Jr joins billionaires circling Paramount owner](f9869414-f57a-48ab-80a1-2ae486bc408e.md) · *ft*
+- [Why Labour might be tempted to raise capital gains tax](d1916827-5803-43b4-834f-4b5e7afff287.md) · *ft*
+- [Moelis places banker on leave as it investigates New York scuffle](ad7d3d26-37a0-43d0-b7bb-0490c0839f41.md) · *ft*
+- [FirstFT: Apple partners with OpenAI to take the ‘next big step’](d3bdf99b-15c6-43c5-9190-7e503efd82d2.md) · *ft*
+- [Christine Lagarde says ECB can keep rates on hold as long as needed](27b95ab2-8490-4f81-b31d-12d8e5d37ffd.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](7ccc9d1b-abb2-473e-91aa-5970a9363ede.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](a9808cde-4d68-4fc6-9b73-37c19abcfd7e.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](a981322b-7f75-460a-abdd-35cad3e0e7b6.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](d22606df-14cb-4257-bba1-42e5749f1350.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](e3b0dc49-6db1-4ecc-9b73-5e03da2e28a6.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](fb7814fc-429f-4121-b0db-721d55a4653f.md) · *ft*

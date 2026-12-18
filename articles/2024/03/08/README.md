@@ -1,6 +1,6 @@
 # 2024-03-08
 
-140 articles · [March 2024](../README.md)
+143 articles · [March 2024](../README.md)
 
 - [Letter: EU digital markets need to have a level playing field](b48a5898-59d5-4dff-aae4-6fed8620a64b.md) · *ft*
 - [FT Crossword: Number 17,675](e57437df-f367-45da-8d81-1cfb885aad14.md) · *ft*
@@ -23,6 +23,7 @@
 - [MAGA, YODA and BRRR - The quest for catchy ETF tickers](17339691-e7ae-429c-b978-0d9f0c17e5b5.md) · *markets*
 - [Why businesses are raising their relocation game](33fb2755-c279-4f68-ba5e-9764e04843dc.md) · *ft*
 - [Lina Souloukou: in the spotlight at the top of European football](a4391da0-7cd4-4762-a840-e5c98ac30713.md) · *ft*
+- [Interview: Stefanie Drews on rethinking strategies for women in finance](cc0ad8ad-1e8f-42e1-b3e0-837a5c8e9408.md) · *markets*
 - [Grannies are acting as unpaid nannies](0beeda13-405b-43dc-b4fb-c8651b91e781.md) · *ft*
 - [Being fired: ‘I was stronger and more resilient than I thought’](55c0298b-9bed-482f-bae7-d241b5b42e36.md) · *ft*
 - [Career or family? The dilemma facing women in South Korea](20b24ad6-b204-4170-bd4d-74fdd0413214.md) · *ft*
@@ -75,6 +76,7 @@
 - [Just like a business, an allotment needs good partnerships](f676b130-db95-432d-92e3-478f1e26ee2a.md) · *ft*
 - [BP names Aviva boss Amanda Blanc as next senior independent director](9cca509f-6188-4be3-9de3-8c157beb837b.md) · *markets*
 - [UK competition regulator raises price concerns over sugar deal](2d897602-dbe5-4889-b78d-318c9acdd4cc.md) · *markets*
+- [Change — Édouard Louis’s imitation game](ca8c9d7a-6da1-4ada-8095-d8ae2c6cb144.md) · *ft*
 - [Why Europe’s peasants disappeared](a362cfb4-f7f1-46a8-90aa-62697fe85ea1.md) · *ft*
 - [FT Weekend Quiz solutions](b34c4872-daf1-4bcd-8e50-71e6c8135f30.md) · *ft*
 - [A pivotal moment for US climate regulation](646ac381-1003-4287-9c48-54e2b3bb2afc.md) · *martin-wolf*
@@ -108,6 +110,7 @@
 - [An insider’s guide to Aarhus](c57dfe27-e474-4951-95c3-46a579bfbd75.md) · *ft*
 - [The horticultural marvels of a Mediterranean spring](5c8f224b-1cd9-4163-b819-31e2e720570d.md) · *ft*
 - [Ariana Grande album review — Eternal Sunshine is technically brilliant but lacks heat](9c5a03b1-9be5-4545-a865-53c4c46c9255.md) · *ft*
+- [Donald Trump posts $91.6mn bond as he appeals defamation verdict](ce39d5fd-f69c-4db6-b22e-692811cfad37.md) · *ft*
 - [How old-line Republicans missed their chance to stop Donald Trump](2c10b039-49da-404e-a4dc-5587686314ca.md) · *ft-view*
 - [JDE Peet’s replaces CEO and chair with ex-M&S boss Luc Vandevelde](e70f549c-44d2-4992-b198-cfe278c3dad4.md) · *ft*
 - [Joe Biden says he supports bill to ban TikTok from US app stores](76faa51d-f91a-4fdb-a6c9-c528529c8213.md) · *technology*

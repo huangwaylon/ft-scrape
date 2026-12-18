@@ -1,6 +1,6 @@
 # 2024-04-02
 
-135 articles · [April 2024](../README.md)
+136 articles · [April 2024](../README.md)
 
 - [Letter: Housing debate needs to go beyond the numbers](9e8e9f3c-0e9a-4bc1-858e-9edd4479fe2a.md) · *ft*
 - [Letter: Whistleblower ripples from across the pond](1ec30803-5116-4228-808a-32d340817501.md) · *ft*
@@ -97,6 +97,7 @@
 - [The subprime-loan billionaire behind Donald Trump’s $175mn bond](beaae328-ad84-48f8-8d2c-216a0a291498.md) · *ft*
 - [FT Crossword: Number 17,698](c6354bd1-3d04-41b7-992f-c0a7fb8494b1.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](040ae6e9-29b6-4c4a-9fe2-1a7781f53008.md) · *ft*
+- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](05e46421-70fb-4759-9f36-e0695b915c6e.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](115d07bf-d0d8-40a8-b0fa-f53867b75599.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](177ccbfc-6885-4745-9688-a1baf9e0f445.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](1a10fb40-243e-4164-ae24-8277c9b9d047.md) · *ft*

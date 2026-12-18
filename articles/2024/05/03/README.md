@@ -1,6 +1,6 @@
 # 2024-05-03
 
-89 articles · [May 2024](../README.md)
+100 articles · [May 2024](../README.md)
 
 - [GIP and CPP near $5bn deal for utility group Allete](f5bcc266-8ee4-4b21-842c-6cc0d2c678e0.md) · *ft*
 - [Swimmers warned not to swim in UK rivers due to sewage discharges](0366ab00-aa5d-4faa-9df2-5197ac5c4af4.md) · *ft*
@@ -33,6 +33,7 @@
 - [How Belgium’s Socialists want to plug the EU’s spending gaps](1bb3c53f-76f6-4df9-b772-b3b5adc15881.md) · *ft*
 - [Agustín Carstens: ‘the Basel regime has been very good for the banks’](36ae6198-9ee1-4144-96c1-039bd7e32893.md) · *unhedged* (markets)
 - [Conservatives battered in local elections as losses mount](115ae751-de12-43b3-9bb3-380ea9d510f2.md) · *ft*
+- [Société Générale defends risk controls after unauthorised trading incident](0e4e8ff3-ce15-4ffd-bff2-4eb1cca24caf.md) · *ft*
 - [Style & Groom, the London barbershop causing a buzz](8b8e7291-7858-475d-a4cb-fd62e25f66fd.md) · *ft*
 - [Code thread – the new language of art](d40709f0-07cb-49e1-9716-fc64e956f86a.md) · *ft*
 - [Yinka Ilori introduces the HTSI guest edit](4bd39f28-92ab-4fb3-8232-57f2c1372bf7.md) · *ft*
@@ -45,14 +46,17 @@
 - [City of London’s best kept secret needs serious work to shine](89649c83-28c6-48cc-b94b-495773d667ec.md) · *markets* (lex)
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](0841ef44-1de3-44a6-a65e-e80d292a6f9e.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](33597643-f752-48b1-8519-22fe492c7fc7.md) · *ft*
+- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](35d5d995-fdab-493c-8201-3aa35fbd76b2.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](363e70ff-e0e4-4a3a-b985-c5d5026f7ac1.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](3d3a6d94-0072-4ebf-8c6a-84cbf67a86de.md) · *ft*
+- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](5c122044-9281-4aa7-a27c-ea9f936be205.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](971cd4cf-d169-4758-a748-fffb873139ee.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](c0ee9fa7-3aef-48b2-af3d-f4f2620e9cb4.md) · *ft*
 - [UK government’s climate action plan is unlawful, High Court rules](f57e608b-f230-44c9-97f8-44c5c60f3ccb.md) · *ft*
 - [Biting class satire in the films of Lindsay Anderson](b96b5df1-e44b-4db9-8ed9-3ef98ca0c60b.md) · *ft*
 - [The Great Divide by Cristina Henríquez — alienated in Panama](5e518480-cca2-4bb2-90af-7dec443cf65d.md) · *ft*
 - [The big banks still backing coal](a7a03fcd-345b-47fa-a294-f15189c74b60.md) · *markets*
+- [Leena Ylä-Mononen: Europe’s ‘wake-up call’ as fast-warming countries head to the polls](26f0435f-89bb-4d66-9b1b-bba0811285c9.md) · *ft*
 - [Marine Le Pen grows wary of ‘crazy’ German far right](69225eb2-4fa2-448d-bc62-a4d7a7eccfee.md) · *ft*
 - [Conservative Ben Houchen holds on as mayor in key Tees Valley race](48632986-26b4-431f-911b-7ff3f3777a7d.md) · *ft*
 - [The strange new economy of all-you-can-eat buffets](19a6216a-670a-4090-8136-534e4c9de0d5.md) · *ft*
@@ -61,19 +65,25 @@
 - [FT Weekend Quiz: Love Island, David Dinkins and Christopher Jones](1d37aa94-6af7-452e-ab1e-9e7831f3326d.md) · *ft*
 - [FT Weekend Magazine Crossword Number 689](6ee85a36-ed48-49c6-b550-3a8f90ec6366.md) · *ft*
 - [Germany denounces Russia for cyber attack on Olaf Scholz’s party](6946fb91-df7e-43c4-a84a-3bee0dcf4a13.md) · *technology*
+- [Rabanne-owner Puig shares flat in largest European IPO this year](fa226ba7-a827-4c49-aaf5-bd7a16c91707.md) · *markets*
+- [ICC chief prosecutor hits out at unnamed ‘threats’ against his work](65b4f75e-bbba-4b4a-8839-7846ee3281e4.md) · *ft*
 - [US stocks rally as cooling labour market boosts rate cut hopes](fad96dd0-7064-4a74-bffb-e74b9b28ac09.md) · *markets* (equities)
 - [The HTSI Dream Issue: guest edited by Yinka Ilori](ca047f86-3742-41a0-ae57-df1ab5d06d00.md) · *ft*
+- [A toast to Yinka Ilori’s Dream Issue](7a80e613-7572-4ab4-97bf-525a4abb244c.md) · *ft*
 - [Anger over Gaza clouds Labour’s local election wins](32fc13d1-2ae4-45a7-b950-ad2325bcbe14.md) · *ft*
 - [Lockheed Martin could probably use its planes a little more efficiently](57625056-d4e7-454e-a2b5-0cd6cae8ab3f.md) · *alphaville*
+- [Trump’s dot plot for the Fed](5cd3a37b-6961-4f12-8791-4a99e95ddb75.md) · *ft*
 - [Tory plot to topple Rishi Sunak fizzles despite crushing election losses](934fde8c-8448-40b7-a6c7-a73ab1462a84.md) · *ft*
 - [Kenya brings in emergency measures to combat ‘unprecedented’ floods](7d37a457-a939-4a14-a340-b9e357347a0d.md) · *ft*
 - [Former Merrill Lynch banker named in Segantii Capital insider dealing case](be4d1b62-68c2-41c0-bb44-5a46dff962a6.md) · *markets*
+- [Giving away local power has come back to bite the political centre](2a2b7b95-c098-4e6a-a547-895b99e72798.md) · *ft*
 - [SEC shuts down Trump Media auditor over ‘massive fraud’](16947980-2da2-49f3-980c-401c80cb36a9.md) · *markets*
 - [Serbia appoints two ministers under US sanctions for Russia ties](b59d6a12-13d9-4ded-8604-18fc70a786fe.md) · *ft*
 - [The Lex Newsletter: Chipping away at the AI stock boom](9f16ef75-dfd6-4ce3-be59-38a34a7dd6e9.md) · *lex* (technology)
 - [Shari Redstone, a media scion weighing the future of her ravaged empire](c619cf44-1f73-47b0-b9b7-f655a5a30013.md) · *ft*
 - [Reform UK boosts Labour’s prospects but struggles to take seats](a3ca6ba3-960a-4dd5-a030-6747a1a487ad.md) · *ft*
 - [Bird flu outbreak in US cattle sparks fears over next global health crisis](d0a59da5-2a86-4736-bc8f-ab3c3b5ad74a.md) · *markets*
+- [Freshfields boosts pay for newly qualified lawyers to £150,000](f4f19e1b-b4c9-405c-9ea2-d6b13f9b4efa.md) · *ft*
 - [Private equity firms step up plans to edge banks out of low-risk lending](afb30b48-29c3-4ae2-aa54-34915d78bdc8.md) · *markets*
 - [Have you sold your property ‘off market’?](6c9c4ace-bddb-41fd-9ada-197230d7aa7d.md) · *ft*
 - [New York City Ballet review — athleticism and accomplishment in two world premieres](900bff92-f785-4447-8b52-cbc45e92c127.md) · *ft*
@@ -89,5 +99,6 @@
 - [Letter: AI spending channels JFK’s space race speech](c199af48-339e-4cfc-aef2-f27c341bacbb.md) · *ft*
 - [Letter: Don’t be fooled by banks’ reported satisfaction levels](487cd608-34db-40fe-ad73-dc146d26e2c7.md) · *ft*
 - [Letter: Why the nanny state is partly to blame for US road carnage](10b8a2a9-2730-4c99-a029-821bd68e6a67.md) · *ft*
+- [Canada charges three Indian nationals with murder of Sikh separatist](f2faea6e-2758-4beb-906b-fba9b4dc50fd.md) · *ft*
 - [Pension savers warned of new tax-free lump sum cap](c4621b28-3449-4f1a-858b-ce8c3c7a54b6.md) · *ft*
 - [FT Crossword: Number 17,726](a86ea7b8-d13c-41da-97e4-39b571983bc9.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-04-01
 
-115 articles · [April 2024](../README.md)
+116 articles · [April 2024](../README.md)
 
 - [Letter: Cricket, like elections, is a time-consuming spectacle](b2a258e9-6ebd-454b-a25e-6d0d623c6495.md) · *ft*
 - [Letter: A large, contented middle class is what China needs](517b1484-435e-4157-a78e-c178f8f7ca69.md) · *martin-wolf*
@@ -66,6 +66,7 @@
 - [It’s good for rival superpowers to talk](cfcf5a5b-6d57-477a-86bc-4d7e0e09c166.md) · *technology*
 - [Liberty Media plans US growth for MotoGP after €4.2bn deal](5dfa2718-21c7-4b4f-9deb-dcd3004f3319.md) · *ft*
 - [Treasury yields climb after stubborn US inflation data](7c7b551f-fc0e-464e-82c9-da7251efc0af.md) · *markets* (equities)
+- [The mis-steps behind Erdoğan’s electoral defeat](ae5ceec4-94b6-49bf-a6b0-897008a33873.md) · *ft*
 - [Global glut turns solar panels into garden fencing option](2ea6bf6d-04e9-453b-a35f-cd6431cfc7bf.md) · *ft*
 - [Tiger Global closes $2.2bn fund well below its original target](4e2cb89e-c562-4dea-8ef9-c5266d1e992d.md) · *markets* (technology)
 - [MPs challenge government claims China cyber attack was unsuccessful](fb69ab74-f473-474e-aa5c-0bf68c496860.md) · *technology*

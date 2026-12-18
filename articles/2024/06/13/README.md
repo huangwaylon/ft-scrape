@@ -1,14 +1,43 @@
 # 2024-06-13
 
-10 articles · [June 2024](../README.md)
+39 articles · [June 2024](../README.md)
 
+- [Letter: Automation isn’t a threat to jobs — just look at Flippy](b4777a7a-6841-468f-bebd-ddbf23edfcd0.md) · *ft*
+- [The Czech arms billionaire at the centre of a US ammunition bidding war](760af89a-e3f9-404a-8d2c-13ad7f8f89fe.md) · *ft*
+- [Have the Tories squandered their years in power?](6e670e62-57a0-404b-a0a1-66cc5b98ee57.md) · *ft*
+- [UK’s two-child benefits cap mainly hits working parents, report shows](7b0600fe-c78a-4a5d-acf2-feacd5faa49e.md) · *ft*
+- [Art Basel big-ticket sales banish ‘doom porn’ warnings](7bfb9286-a53e-4f40-b9b1-ad0adba9a68f.md) · *ft*
+- [G7 leaders race to agree deal on using profits from frozen Russian assets](a290a846-8ed8-4115-8428-4b4c263f65da.md) · *ft*
 - [FTAV’s further reading](486ee0f8-7012-41b0-9b5a-795c4f47bb3a.md) · *alphaville*
+- [UK election latest: Reform UK overtakes Conservatives in YouGov poll](063c9382-04f7-42b7-bee9-b2b6d7326749.md) · *ft*
+- [UK election latest: Reform UK overtakes Conservatives in YouGov poll](762d959f-cda9-4212-a809-a0e7a8767a6b.md) · *ft*
+- [UK election latest: Reform UK overtakes Conservatives in YouGov poll](7ca08ff8-207e-46b3-9d58-89de93182f2d.md) · *ft*
+- [UK election latest: Reform UK overtakes Conservatives in YouGov poll](869edf12-1d25-4eee-b453-dfecd09fe087.md) · *ft*
+- [UK election latest: Reform UK overtakes Conservatives in YouGov poll](888910dd-4592-4416-b3b0-038bbc9842f8.md) · *ft*
+- [UK election latest: Reform UK overtakes Conservatives in YouGov poll](a5ca22ef-c1bd-47f1-b422-b4b359464889.md) · *ft*
+- [UK election latest: Reform UK overtakes Conservatives in YouGov poll](aaae78f9-6f8c-4458-a4f6-8b491e846818.md) · *ft*
+- [UK election latest: Reform UK overtakes Conservatives in YouGov poll](bbc31619-4cf6-4a13-8d20-3bb9be1b7975.md) · *ft*
+- [UK election latest: Reform UK overtakes Conservatives in YouGov poll](f03db556-1368-463b-9ff0-495ccecb4718.md) · *ft*
 - [The Fed refuses to celebrate](f68038c8-a5f3-477f-be86-10ebb6291c1c.md) · *unhedged*
 - [G7 leaders strike deal on $50bn loan to Ukraine](cd38dbad-0441-474d-8aea-bedd77dd4095.md) · *equities*
 - [Cutting through the fog of the Russian assets debate](28faed24-3c05-4d4b-9c4c-1ee68d70c946.md) · *equities*
+- [The Merry Wives of Windsor, Stratford-upon-Avon review — shrieking, capering and female friendship](785a85fd-643b-4e04-bd2f-965482a7a42d.md) · *ft*
+- [Clean by Alia Trabucco Zerán — seeking meaning in the menial](9853b8a4-88fc-4ba8-900a-c4e0568ac2ae.md) · *ft*
 - [Tariffs will do little to slow BYD’s advance in Europe](def42bce-2acd-4ed4-b6e8-817a529a570f.md) · *lex*
 - [Peel Hunt boss says ‘switch has been flicked’ on gloomy City sentiment](5f6bca08-729f-4186-b632-b1d45d43fb08.md) · *equities*
 - [‘One of the worst own goals that I’ve ever seen in public markets’](dd536ee8-bc2b-4001-9b05-fdd23f71fda3.md) · *alphaville*
+- [Scotland’s footballers return to big stage as Euro 2024 kicks off](e632e9e5-ee6f-440f-b503-681dd0c398c6.md) · *ft*
+- [Macron may have bitten off more than he can chew](1f29bb9a-bdf9-4b12-84c2-e8bc22384238.md) · *ft*
 - [BT should welcome the call of its latest billionaire investor](0f2e8f97-4c1f-4fbc-afb0-0ac65bf80298.md) · *lex*
+- [Evan Gershkovich to be tried on espionage charges in Russia](82ba975e-43be-455b-8386-49c0d363fc91.md) · *ft*
+- [UK imposes sanctions on Russian insurer protecting ‘shadow fleet’ of tankers](13d496bc-116c-460a-b490-fe2f352837b5.md) · *markets*
+- [The Beveridge curve is back](e81c3828-e7a4-4032-a705-55d52a30501e.md) · *ft*
+- [FirstFT quiz: the week in news](6eab3ca0-806f-4a41-837a-8bcb33af4aff.md) · *ft*
 - [Wise’s fee cuts are a cautionary tale for fintech fans](266da095-523d-4042-a52b-5a066a6b1f29.md) · *lex*
 - [Party manifestos and the British economic reality](befef9c5-a631-437e-909d-6fb3e35ca3c0.md) · *ft-view*
+- [Transcript: Central bankers do nothing. Markets respond](80667172-01a4-4f52-8912-042f4a94407d.md) · *ft*
+- [Tyson Foods suspends finance chief over intoxicated driving arrest](130cb078-e29e-4a1b-883f-7a50fc897e68.md) · *ft*
+- [News updates from June 14: French stocks notch big weekly drop over fears of far-right election win; Apple set to face EU digital law charges](6112bb98-3a7f-44e8-a116-9578012c5a55.md) · *ft*
+- [News updates from June 14: French stocks notch big weekly drop over fears of far-right election win; Apple set to face EU digital law charges](62755ba6-7767-4516-bf51-e6d4ef2d5cac.md) · *ft*
+- [News updates from June 14: French stocks notch big weekly drop over fears of far-right election win; Apple set to face EU digital law charges](c2547472-3383-4184-8456-cdc9ed693730.md) · *ft*
+- [News updates from June 14: French stocks notch big weekly drop over fears of far-right election win; Apple set to face EU digital law charges](d68ad59d-6bf2-4b13-837c-65e14b0100f9.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-04-11
 
-148 articles · [April 2024](../README.md)
+154 articles · [April 2024](../README.md)
 
 - [Letter: Graceful exits are rarely available to the autocrat](e0a82047-c69b-4b28-923c-b6f65ba02bab.md) · *martin-wolf*
 - [Letter: Time to double down on phasing out fossil fuels](bed1b757-94e9-4f2b-aa2b-78eadc5401c6.md) · *ft*
@@ -26,6 +26,7 @@
 - [South Africa’s bickering opposition fractures ahead of national vote](b7cb955d-df99-45af-813f-0741de1bc8a8.md) · *ft*
 - [Smith & Nephew investors urged to oppose ‘excessive’ pay rise for boss](d68cdcb8-f05f-4703-ac04-831340665d90.md) · *ft*
 - [Christie’s launches buy now, pay later scheme for art up to $1mn](6720b3a2-8ee7-40b9-8b63-6bcb354638d4.md) · *ft*
+- [Why is making UK homes more efficient so difficult?](818942c1-eb9e-4b39-946a-5525df51a094.md) · *ft*
 - [Transcript: Higher for even longer](fc3e28db-89eb-4747-8f06-4a59901196d9.md) · *ft*
 - [Managers to shut or convert $220bn of US money market funds before rule change](c0753ee8-3025-445d-ab44-ec957c09079b.md) · *markets*
 - [EU’s sanctions regime in turmoil after oligarchs win legal battle](722d0e1e-6bf2-4cb7-a290-518dacb5899f.md) · *ft*
@@ -47,6 +48,7 @@
 - [Will UK stocks finally catch a break?](2ee303c7-4dbc-422e-9a3b-05a84a6c6058.md) · *alphaville* (markets, equities)
 - [FTAV’s further reading](e4b8b0e6-c060-4e8d-b798-b880af3666d4.md) · *alphaville*
 - [AstraZeneca shareholders approve CEO Soriot’s £18.7mn pay despite revolt](5b88670f-1e29-45f5-b6d7-6c0157bcd427.md) · *ft*
+- [Huawei goes ‘007’ and TSMC gets a grant](7e0deb5d-620d-4a48-b133-781169668dd0.md) · *technology*
 - [Jamie Dimon’s inflation worries look prescient. Now what?](3312b9aa-7e34-4e3a-a0ab-b27f05198f26.md) · *lex*
 - [US asks China to tell Iran not to retaliate against Israel](015ceea7-d324-46cf-8d72-8b1864885260.md) · *ft*
 - [Narendra Modi strives for election breakthrough in India’s wealthy south](0d6b5a1b-149f-4862-9a08-41b92ed73b1e.md) · *ft*
@@ -111,6 +113,9 @@
 - [OJ Simpson, NFL star known for ‘trial of the century’, dies aged 76](5d5ceb7e-ab35-4c52-b663-bd2ffdb834e5.md) · *ft*
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](07d9976b-a5fc-4b41-9500-90d3d057aa39.md) · *ft*
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](08d3b59b-9777-4a55-90b8-c03b123eebcf.md) · *ft*
+- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](135cebdc-9b3f-47bf-9128-ce540a7071fe.md) · *ft*
+- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](1676f547-aa0f-4d67-8f6c-01cdd2d0a94e.md) · *ft*
+- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](1a95d069-e52e-4b71-a437-7d7f01003000.md) · *ft*
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](1c50f89c-bf44-4d95-a29e-2f7f4f053cab.md) · *ft*
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](1d6a32b5-3cc3-4587-9c59-f466aabcd4c8.md) · *ft*
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](21b26e53-d77e-4a51-9d69-e2adc668ee5b.md) · *ft*
@@ -125,6 +130,7 @@
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](534565fc-b5ad-4c9e-872e-52c1a25491c7.md) · *ft*
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](5b5eef92-cfd9-4e45-9273-616a54d670ee.md) · *ft*
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](5fd6ce43-2ef7-4e88-94db-7df15fd99b6e.md) · *ft*
+- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](68c2baef-072c-4eec-902a-5bf96389d37c.md) · *ft*
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](696fd476-92ce-4472-a684-118d86d41170.md) · *ft*
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](6ab1ec8f-f5cf-4871-a54f-075bc9e36976.md) · *ft*
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](7339c35a-b029-422d-8ec3-25758b5f5c77.md) · *ft*

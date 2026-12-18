@@ -1,6 +1,6 @@
 # 2024-04-04
 
-144 articles · [April 2024](../README.md)
+148 articles · [April 2024](../README.md)
 
 - [Record amounts of sewage flow into UK rivers](3618be70-cb66-4ab6-8709-5c57c54f2055.md) · *ft*
 - [Letter: From online to print, with no withdrawal symptoms](45e12481-4353-4dba-b4e9-74d6c101f356.md) · *ft*
@@ -17,6 +17,7 @@
 - [The political lessons from Australia’s defiance of China](2939c0f3-6bbc-4ed5-9f7b-9837948cd03c.md) · *ft*
 - [How VW and Toyota became the targets of an emboldened US union](01dfebd4-eb3f-4e27-bf72-b0c29cb6f193.md) · *ft*
 - [Swiss regulator seeks to block investors from accessing Credit Suisse AT1 files](98defa96-3be9-40e7-a049-4ec102964778.md) · *markets*
+- [The Anxious Generation — should phones be taken away from teens?](b401b828-80a2-4a93-a0a5-8943aba5f2c5.md) · *ft*
 - [Abrdn shareholders urged to reject pay report over new CFO’s £675,000 salary](2ea3aef0-d615-4b10-8aa2-71502e935a04.md) · *markets*
 - [Collectibles — an enjoyable way to lose money](895f63c3-b5fd-462f-bac9-a37c30f345af.md) · *equities*
 - [FT ranking: The Americas’ Fastest-Growing Companies 2024](d4a20767-ea0f-4f8e-972d-84a513345784.md) · *technology*
@@ -36,6 +37,7 @@
 - [The next pandemic is coming. Will we be ready?](d40a3add-8151-4910-aabd-3f1dafabcc35.md) · *ft*
 - [Tesla dip: blip or bust?](370811f7-c160-401e-b17a-e81e91e965f6.md) · *ft*
 - [Transcript: Tesla dip — blip or bust?](5a737ef1-4ced-4714-b6c5-9a3e06c2a993.md) · *ft*
+- [Transcript: Is Japan at a turning point?](bd4d20fd-f670-4849-9f3b-f36fd1ded8fb.md) · *ft*
 - [The US economy is normal again](718cb338-a985-46e3-a518-fa999a490391.md) · *unhedged* (markets, equities)
 - [How Europe lost faith in the power of EU-US trade talks](47396d69-bd47-4c1f-bbb9-387da57163b1.md) · *ft*
 - [FTAV’s further reading](b578e762-f7d2-416b-afc9-c6153a992dd8.md) · *alphaville*
@@ -83,6 +85,7 @@
 - [German far-right politician denies taking Russian money](366fad8a-d680-4b11-b7dd-ebe28fe04168.md) · *ft*
 - [Thundercat delivers dazzling bass runs and solos at Koko — review](917aa8b8-7299-4d8b-9a70-b999fc8cb804.md) · *ft*
 - [European house prices fall for first time in a decade](fbdb5271-c35c-40cd-b301-eed9d7c6f57a.md) · *ft*
+- [FirstFT quiz: the week in news](b0a8397e-a956-46ba-aa4e-2b88a6711c64.md) · *ft*
 - [Hot property: five homes for sale in the Tuscan countryside](fab92ba7-86b0-43e1-8403-ebfde000bc57.md) · *ft*
 - [23 ways to look like a Babe](0dade271-4bc5-4810-a73b-a839538d231b.md) · *ft*
 - [The Stone of Destiny is the crowning glory of the new Perth Museum](a2e8abcc-a5ab-4ae4-a7bd-40a2347a8be6.md) · *ft*
@@ -142,6 +145,7 @@
 - [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](d79a38d3-3dfb-41e5-a8e5-5ae0cbbf82ca.md) · *ft*
 - [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](e094ed2d-7bbf-47ef-9231-dcbccd2170ad.md) · *ft*
 - [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](ea56241d-ed22-4471-b36f-34a2bc333bd4.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](ec1a66e9-53e3-4511-b693-5a52c21c29d7.md) · *ft*
 - [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](ee674882-0636-4723-a8d1-ab7570aecf9d.md) · *ft*
 - [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](f19b6805-1b45-48fd-9a38-99cf68c4e6f6.md) · *ft*
 - [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](f302cc7a-f27a-4d9f-ae69-8e639f851c81.md) · *ft*

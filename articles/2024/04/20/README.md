@@ -1,6 +1,6 @@
 # 2024-04-20
 
-39 articles · [April 2024](../README.md)
+40 articles · [April 2024](../README.md)
 
 - [Asia’s central bankers struggle to contain strong US dollar](ad6c7827-a476-412d-899f-a1a12845b6e5.md) · *markets*
 - [VW workers in Tennessee vote to join union in win for US labour movement](ffdc7515-1443-475e-8852-2e5392b70cf5.md) · *ft*
@@ -34,6 +34,7 @@
 - [HTSI editor’s letter: big, bold bridal style is back](231ac46c-6a52-470c-aef9-e952d08c0738.md) · *ft*
 - [Labour explores stopping ‘raids’ on UK overseas aid budget](07a206b5-ed4b-4c8c-b3eb-63ddb5cf0b64.md) · *ft*
 - [US seeks alliance with Abu Dhabi on artificial intelligence](843796a6-191c-4828-8bc9-d6648e4b460e.md) · *technology*
+- [Investors raise bets on euro falling to parity with dollar](700f0282-e939-4441-8093-6e012c39f4bd.md) · *markets*
 - [Donald Trump finds a sympathetic crowd in New York’s Harlem neighbourhood](acee73ea-70f8-4299-acfc-7c8be8e238b4.md) · *ft*
 - [Sports investor Arctos to focus on N America after raising $4.1bn fund](0a651ed3-2171-42ee-a58e-4c502cfed2b7.md) · *markets*
 - [Blackstone bid for Hipgnosis receives backing from board](f4dbe182-9ec4-43d2-b54d-2ba60c3e7730.md) · *ft*

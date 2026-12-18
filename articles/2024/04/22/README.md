@@ -1,18 +1,22 @@
 # 2024-04-22
 
-122 articles · [April 2024](../README.md)
+152 articles · [April 2024](../README.md)
 
 - [Geography class: Dubai battles flood waters as historic storm causes chaos](46c7f948-48be-4fd8-bdd7-73627784ac4f.md) · *ft*
 - [Economics class: UK rental costs rise at record 9.2%](3c91d965-f4fb-47ed-9617-f2c4f97ec0d0.md) · *ft*
 - [Correction: Labour and Con­ser­vat­ive can­did­ates](90447164-684b-4791-a0b3-e15ad97fd792.md) · *ft*
+- [Letter: If you go down to the woods today . . .](86b68366-306e-4d4c-be11-e411a548d025.md) · *ft*
 - [Letter: Bond investors — don’t look a gift horse in the mouth](9bc73e11-0ab4-465b-aef5-f797f4297d50.md) · *ft*
 - [Letter: Regrets, misjudgments and spurned opportunities](337b9a6b-a6fe-4b08-a1f6-d933d9c82475.md) · *ft*
+- [Letter: Returning to the UK is now no longer an option](8e49cb86-89a9-46ae-be72-199e4a58bd54.md) · *ft*
 - [Letter: Don’t inflate the powers of AI, it’s just a research tool](f979c952-2bcb-45d1-8b50-c902a171fea0.md) · *ft*
 - [Letter: Why announcing non-dom policy on the hoof is tricky](2fac068a-02c9-4a49-8831-342c8d68d7b4.md) · *ft*
 - [Heatwave-linked deaths in Europe reported up 30% over past 20 years](1430d8d5-9d2f-4cca-a39d-d68b368e1fcc.md) · *ft*
 - [Is South Korea’s economic miracle over?](b34e8bc8-9f78-45c8-a15b-3df9cdfd858f.md) · *technology*
+- [Small businesses face punitive charges from new Brexit border fees](6d086552-7290-4e7a-978a-bb0f0c9119c5.md) · *ft*
 - [Business Book of the Year Award 2024: winners pick their favourites](7f553849-b7c7-4752-b329-69618b1881af.md) · *ft*
 - [Not another bloody awareness day. How about a Securing Revenue Day?](25a422cb-a74d-4d84-a593-7905859f0dae.md) · *ft*
+- [Letter: Time for COP to address the global migration crisis](268808e2-35d2-4a4f-a014-c0d700e6f0b0.md) · *ft*
 - [Letter: Bitcoin’s halving is a big gamble for its miners too](e90f3e1a-987d-4c0b-bbc5-224788a58fc6.md) · *ft*
 - [Spring cooking tips with chef Ayesha Nurdjaja](4d8e2a64-4254-430c-99cc-fd567e1c9b6c.md) · *ft*
 - [Tesla shareholders braced for worst results in 7 years](532c2065-3e6b-4d2a-85b6-e93d38bf2fa3.md) · *technology*
@@ -44,30 +48,42 @@
 - [The looming New York sovereign debt bills debacle](08e94265-b3c9-463e-af0c-1de87c870737.md) · *alphaville* (markets)
 - [Why the EU is once again scrambling to find urgent arms for Ukraine](cf7c685d-3655-4c94-a110-94af0147540a.md) · *ft*
 - [Pro-China Maldives president’s party sweeps parliamentary vote](e3e2ab99-cc06-41ff-82f1-4ebc06079c01.md) · *ft*
+- [Transcript: Putting together a spring feast with chef Ayesha Nurdjaja](2cdaccf0-7c3e-498c-ac66-d6b1eb57e2b8.md) · *ft*
 - [CVC co-founder Donald Mackenzie set to net up to €150mn in IPO](ee988db0-db83-454b-a569-1fe47636587d.md) · *markets*
 - [Thames Water pushes up spending plan to almost £20bn](32a0e064-52a8-4944-bec3-d0613bc83ec3.md) · *ft*
+- [Tackling homelessness needs to start from the evidence](58dd29bb-0bce-4c77-bd75-b361821eaf52.md) · *ft*
 - [Africa-focused fund draws early investors to tech industry](017f13b8-4319-47e3-846b-b5d4b292af07.md) · *markets* (technology)
 - [Debt-strapped European games group Embracer plans 3-way split](ce9eab87-d15a-4aaa-8c41-d972d9596b35.md) · *technology*
+- [Cowboy culture is everywhere – and it’s way more inclusive](63d3e655-e57d-4bf6-9d85-51503bc4e29b.md) · *ft*
 - [Alzheimer’s drug Leqembi falls short of blockbuster status in faltering US rollout](1e02c10c-f7c4-48e9-a6a4-774531b56350.md) · *ft*
 - [UK’s asset managers need more than a change in macro mood](1b947691-15d5-4999-924b-cd1303ec15e0.md) · *lex*
 - [And the winner is…](7b68954f-8174-4268-9d29-481ac86b7511.md) · *alphaville*
 - [Chess: India’s Gukesh, 17, is youngest ever Candidates winner](4a66375b-cff0-4ae4-b225-853cc83f99eb.md) · *ft*
 - [Rishi Sunak gets Rwanda bill through parliament](54a533c4-bedd-4867-aa28-bbb8f1d1663c.md) · *ft*
 - [Norilsk Nickel to move copper smelter from Russia to China as sanctions bite](2ce8765f-10e4-46f3-b443-7ecc4f99d9a5.md) · *markets*
+- [Don’t relax, Europe — the US hard right isn’t finished yet](a9e85226-0946-4b09-b755-6b44d885c677.md) · *ft*
 - [Esther Duflo: Rich world owes $500bn in ‘moral debt’ to poor countries](2fa5787c-7139-405d-aecc-b07a493cb304.md) · *ft*
 - [Germany accuses couple of spying for China](e340555a-d4ad-4238-8efa-b5142999f313.md) · *ft*
+- [How to stabilise a country after war](750eecf3-f805-4969-8c7c-1734fd6945df.md) · *ft*
 - [Biden tries a White House reset on climate and trade](5dc24b66-e1d9-4515-8d6e-1c4cbeba6bed.md) · *ft*
+- [Blazing soprano Nadine Sierra sets Royal Opera’s Lucia di Lammermoor alight — review](48703479-7edc-4f08-9e06-b34113feb22e.md) · *ft*
 - [Hung Dance, London review — a man, a woman and a giant feather](03e89f9c-2626-4642-9c08-fc837c5037fc.md) · *ft*
 - [Mobico finance chief to exit after delays to results](6fe0cf59-585f-4f58-99bc-015c35be2593.md) · *ft*
 - [TikTok gears up for legal fight in US to prevent ban](b46ad753-38d0-43ff-a41c-473fdb8ddadd.md) · *technology*
 - [Former UK parliamentary aide charged with spying for China](fd2cdeec-8263-49c0-a98e-55764f0b19c1.md) · *ft*
+- [EU approves new antibiotic to tackle rise of superbugs](27618d67-64f1-4aa4-99ae-c999b5686031.md) · *ft*
 - [Met police chief under pressure over handling of pro-Palestine protests in UK](72540fbd-9911-4306-983b-bab22716994d.md) · *ft*
+- [Power, productivity and how our system works](191a29ed-5005-49e2-b9c6-7e889b486da5.md) · *markets*
 - [El Salvador’s ‘absurd’ bond deal](2256380c-9c15-4ea1-ac46-63397a44f4fe.md) · *alphaville* (markets)
 - [German tax fraud prosecutor resigns in unexpected move](4a985969-b0e7-4b53-8b7d-a2d75af5eb3a.md) · *ft*
+- [Ecuadoreans approve tough security measures in referendum](8c13d289-30d7-4049-9b6e-782bea8427e3.md) · *ft*
+- [Israel marks Passover with yellow ribbons and a table place left empty](a76558b5-49aa-4fbc-a2c3-e365ea08045e.md) · *ft*
 - [Conflicts drive global military spending to record high](3744cad3-52ac-40d7-b97d-e085aec1a23e.md) · *technology*
+- [Meet the pest-control boss with the $140,000 dining perk](95211fcb-8adb-4cb8-aac6-b769f46be14a.md) · *alphaville*
 - [Swedish gaming break-up powers up stock for struggling investors](b551ad62-a9d6-4f3a-8609-e7c54f909484.md) · *lex*
 - [UK alcohol deaths surged during Covid pandemic, official figures show](d6099133-d215-474b-856d-4b087823f2da.md) · *ft*
 - [FTSE 100 closes at record high as sterling weakens](a7d7e5e2-b510-494f-b431-8bfbb13415c3.md) · *equities*
+- [Donald Trump trial opens with allegations he tried to ‘corrupt’ 2016 US election](1e37b5be-816f-491d-9981-6c3ad61f8fe0.md) · *ft*
 - [Huw Edwards resigns from BBC](3409dc98-21c2-48ed-8987-ccddd845f2e5.md) · *ft*
 - [Manchester’s new arena delays opening night amid safety concerns](c3080c64-bc91-414d-a3c0-bb5be2a0f3ba.md) · *ft*
 - [Italian anti-fascist author accuses Giorgia Meloni of censorship after TV appearance is cancelled](6c61b8a0-e797-436f-a369-95b064bd7562.md) · *ft*
@@ -76,6 +92,7 @@
 - [Make WFH wonderful](1586743f-3f98-4278-8c78-459d39ac0eff.md) · *technology*
 - [Saudi Aramco chief executive defends China’s role in green transition amid closer ties](c382eec3-5b03-48ec-8acf-5589fdaa6527.md) · *markets*
 - [Financial stability in the last mile](85df6827-79c8-4261-b3a2-3347d2d80252.md) · *ft-view*
+- [Scientists develop simple test to boost cancer detection in poorer countries](6bef73f5-ed50-4e51-81fa-b04e13b43118.md) · *ft*
 - [The wrong trousers? Retail has a new solution to the returns problem](62ecd99d-d7fc-47a6-8c71-863c5850630d.md) · *ft*
 - [Hedge fund Elliott Management scoops up Thames Water bonds](b3925ceb-f6db-4c40-b6f6-7185fddee7ba.md) · *markets*
 - [Five ways in which the FTSE 100 is not at a record high](7e074dcf-f79a-444a-a12d-1b5fb1340648.md) · *alphaville* (markets, equities)
@@ -85,11 +102,14 @@
 - [UK expected to appoint national security adviser as ambassador to US](07c4d3d1-859b-4e74-8d0e-faf8d6eb9d4c.md) · *ft*
 - [Goldman Sachs moves senior banker to Paris in post-Brexit revamp](515654f1-c3a6-496f-bdf0-b4e5cb312a74.md) · *ft*
 - [AI boom can even work on your taxes](76fbe701-b6ae-4b97-960b-181576b52728.md) · *lex*
+- [Rishi Sunak to increase UK military aid to Ukraine to £3bn this year](7452a838-bd2c-43a8-a800-3dda897cf6f0.md) · *ft*
 - [FTC sues to block $8.5bn deal between the makers of Michael Kors and Coach](d20de96f-0a01-4629-9d77-4ff83bb9ea9f.md) · *ft*
 - [Israel has not provided evidence to support UNRWA claims, report says](f6e67368-15b5-4b8f-92f0-a349810411bc.md) · *ft*
+- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](0056bbe3-af4e-4d57-b0f0-be7dc0c4f6ba.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](05336502-cb97-450e-a83c-b62bef77783a.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](068301b0-9f35-4dda-8d25-21482983bfcd.md) · *equities*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](09e7147b-e34d-441d-9ad7-ed008b75bb34.md) · *ft*
+- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](1dec5616-6d73-4dc5-b615-a1f81733c88f.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](282ced9f-b0ba-4626-bcf5-9f05bfb8a436.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](37384cbe-78de-41bf-881c-8e08c8f6ac43.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](38e94ad2-cf75-4669-8d00-54eeb5cf01b7.md) · *ft*
@@ -99,15 +119,21 @@
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](41531a91-61bd-46ff-abb8-75874585a2bc.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](47245569-703a-45df-874a-cb5c7df48216.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](4cb19af9-278c-425e-9c97-6c714529202a.md) · *ft*
+- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](516579e8-708e-488e-8d25-0d133c2eb78a.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](5dabf886-8b0d-401b-af3a-b4135e062093.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](627c3595-5408-4d84-bf26-8eaf662d7a63.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](630dc9da-a40f-4049-b8ca-c21dfd7910b2.md) · *ft*
+- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](67f57bd8-41b6-4136-8c45-de22540693e6.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](681526d8-f4e3-4b7d-a0fd-3eac92a5a978.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](6c36973f-a824-4bcd-84f5-99f7369cc1c8.md) · *ft*
+- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](6dc7f4a3-7151-4970-9f11-c1cde72c1180.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](71a03932-033c-412b-acc2-75af5f6ba673.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](72b42cc2-0a43-49e5-af40-d2d18854305f.md) · *ft*
+- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](77a29705-cf65-412e-90b0-764f62f17bde.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](7f3d770c-6d04-4eba-bd99-46fb47165ccc.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](82ed1a42-5ec1-4aa0-9f02-100a48e8c6c7.md) · *ft*
+- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](85b56e88-2b88-4d8c-b923-270d401ea2f7.md) · *ft*
+- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](9458789f-12b0-470d-b75e-6c1ac7d148b6.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](97aac311-69c1-4ecb-bf23-09cc2b044113.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](9c5e716d-4b7b-43a7-aa6b-38a2ad971e8e.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](b06b435e-f884-4b7b-9dcc-6e99929dee25.md) · *ft*
@@ -118,9 +144,13 @@
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](c82f0a00-6c4d-48b4-900b-5cdcf257dbea.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](ce12dd41-87ef-4af3-bb99-084f4f8e1b39.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](d0f3256a-daea-49b5-8714-d0be319ad20d.md) · *ft*
+- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](e96de0de-5a9a-48a9-8a97-59665bb774a0.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](eaab17e9-e827-4f7e-ac89-9a2b7a67981c.md) · *ft*
+- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](eb98687d-d16f-437e-85bd-a3895617fb65.md) · *ft*
+- [Joe Biden tells Volodymyr Zelenskyy US weapons will arrive ‘quickly’](742be420-1bb2-4c94-9684-fb8a7f20186b.md) · *ft*
 - [FT Crossword: Number 17,715](21569b60-d4ea-4ef3-a8f5-f4d460ffb269.md) · *ft*
 - [Letter: Ukraine analysis conjures Shakespeare comparison](f4b43ece-1c7f-43de-afa9-ed31d0c48d4f.md) · *ft*
+- [Letter: The world is as furiously religious as it ever was](77c00e15-853f-45a9-bb75-535015666034.md) · *ft*
 - [Letter: Why visual lit­er­acy helps in art appre­ci­ation](ac2c90d9-ed29-4cb3-8f4c-a556d3a3b5c6.md) · *ft*
 - [Letter: Let’s restrict Sunday online trad­ing not just bricks and mor­tar](13dd7f1b-471c-41c9-ba61-4d709bd09c8d.md) · *ft*
 - [Jury sworn in as Trump’s hush money trial proceeds with opening arguments](011fbb51-cc87-47af-af2a-4d0ab40e5990.md) · *ft*

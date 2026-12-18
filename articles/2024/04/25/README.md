@@ -1,8 +1,11 @@
 # 2024-04-25
 
-117 articles · [April 2024](../README.md)
+147 articles · [April 2024](../README.md)
 
+- [Letter: Don’t blame water woes on my great great-grandfather](65850406-d3b9-434a-b8e5-8764a9eb86fc.md) · *ft*
+- [Letter: How proxy advisers really sell listed companies short](4d08d744-c474-4a34-acb4-cf4e368c9102.md) · *ft*
 - [Letter: Damning with faint praise?](a021095f-d0ce-4a87-b588-d3c0dc782e26.md) · *ft*
+- [Letter: Hanging on a comma — the case against Casement](b7af4c29-a2d1-46cb-87aa-a26ff15753be.md) · *ft*
 - [Letter: Restricting mayors from setting speed limits is worrying trend](fc06a2fa-c938-4e38-ba94-cb39e7513fe3.md) · *ft*
 - [TikTok faces ban as bill goes through US Senate](ea5fbc65-c590-4c67-bb60-22c099c49d48.md) · *ft*
 - [Meta proves AI hype has its limits](698c79e0-0b0b-401d-8132-99a42f236b92.md) · *lex*
@@ -14,17 +17,23 @@
 - [Quant hedge funds enjoy bumper start to 2024](e2275dd9-77d3-4d1a-a695-8e168c14693f.md) · *markets*
 - [Thank You, Goodnight: The Bon Jovi Story TV review — an indulgent survey of 40 years of big ballads](8eada171-f9e5-48d2-85f9-1261c6532666.md) · *ft*
 - [Better risk data should boost confidence in emerging markets](cc96ac7b-aaec-4562-9708-df98c693159b.md) · *markets*
+- [Flows to European ESG exchange traded funds halve in first quarter](79b30bfb-f0e2-4ed2-bc2d-b8eee75905dd.md) · *markets*
 - [Réalisation Par knows how to build buzz. But can it create longevity?](bb40794b-76fc-45d0-9d31-d2416a9297be.md) · *ft*
 - [AI could kill off most call centres, says Tata Consultancy Services head](149681f0-ea71-42b0-b85b-86073354fb73.md) · *technology*
 - [A message to economists: geopolitics matters too](f05826c0-d030-4fa4-89d1-72a1b73dec3d.md) · *ft*
 - [The colonialist overtones of EU’s green trade crusade](d6766577-7549-4d36-ab3d-c8cc6e09a407.md) · *ft*
+- [Gazans vent anger against Hamas](c529a37b-abfe-4532-af97-21475048b9c9.md) · *ft*
 - [Canary Wharf offices lose £900mn of value](a81bfb7f-8f34-4cf9-94b6-3519db8ef5d9.md) · *ft*
 - [Japan feels inflation heat from Fed’s ‘higher for longer’ shift](da95c3ed-733d-4f2a-be24-003331fc7e44.md) · *markets*
 - [Controversial AI photo comes to the market](5ee3a2e1-89e2-44e5-9b39-7184a9e43c99.md) · *ft*
 - [Nigeria’s naira rebounds sharply after bumper interest rate rises](7031123a-c724-49e9-bb47-fda4e9a53a8e.md) · *markets*
+- [The ambitions of China’s BYD stretch well beyond electric vehicles](b8bde0b5-7484-45bf-a1e0-475a3ac91bd6.md) · *ft*
+- [A lifeline for Canary Wharf](669879b0-f4e6-411f-bbbc-9a6710bd530f.md) · *ft*
 - [Daniel Dennett and the purpose of philosophy](e920cc44-1df7-4609-89ba-2ac0d8b72f4c.md) · *ft*
 - [FTAV’s further reading](5f2e7c0f-73ad-468d-842c-3faae61bf7a0.md) · *alphaville*
+- [Sadiq Khan urges Labour to pursue UK-EU youth mobility deal](88718de3-40e7-4d40-8aa6-7ab4653c4260.md) · *ft*
 - [Tesla steers back towards cheaper cars](2b744e36-8b24-4825-96cb-9d67e1ae0567.md) · *technology*
+- [Europe turns on China’s Nuctech after decade of awarding security contracts](b72069ec-e748-46f8-a936-de22a7446238.md) · *ft*
 - [Ukraine to increase long-range strikes in Russia, says UK defence chief](06a48bab-2eb6-4cc4-9d9f-e72a22ba5d7e.md) · *ft*
 - [Togo president seeks to extend family rule into seventh decade](aff26733-e12c-4849-86a4-50b8bef06d19.md) · *ft*
 - [Higher fares and fewer planes: Boeing crisis forces airlines to cut services](b722e2b3-2a0a-47f3-b0a7-28b5818c8352.md) · *ft*
@@ -41,9 +50,12 @@
 - [Barclays chief calls for return of UK equity risk culture](7e573a2d-8c2a-4e25-bd16-0c13554b0050.md) · *ft*
 - [Metro mayors ditching ideology](b4e051b2-f4df-408d-bbb9-73ee607e7163.md) · *ft*
 - [Micron secures $13bn in US support to expand chipmaking capacity](084c5cce-3734-4c28-8cab-ee1ecaa7e402.md) · *technology*
+- [England has highest rates of child alcohol consumption, international study finds](8a7ab442-8d13-403d-84ee-c3955b9ab646.md) · *ft*
 - [Meet the weavers, knitters and designers recharging Ireland’s luxe economy](4ab28f65-347e-411f-ac74-68f1eacd212b.md) · *ft*
 - [China warns Antony Blinken US must choose between ‘co-operation or confrontation’](ef9d2f6f-3ef6-4249-af0c-649583e0ee43.md) · *ft*
 - [Sex and dogs and heads will roll](96700621-1028-4782-9a57-ba833fd647f8.md) · *ft*
+- [Alberta’s at the Windmill, Brighton: ‘My private obsessions poured onto a menu’ – review](bf4b535b-a719-4e52-97f5-0bd801ac7abf.md) · *ft*
+- [Next-generation nuclear developers battle with ‘regulatory marathons’](7b59189c-e9d3-4d74-92e7-de8597aa4bc1.md) · *ft*
 - [Copycats take bite out of AbbVie’s best-selling Humira drug](c59da03b-f34c-4863-850e-3cb6b910d8a5.md) · *ft*
 - [The Legend of Ned Ludd, Liverpool Everyman review — arresting drama of man, machine and revolution](cface7a3-f369-4929-803a-8ba83c6e5460.md) · *ft*
 - [Dodgy data: what not to trust](a0e26d4a-b3d4-47e8-95ee-25d57dd20b49.md) · *ft*
@@ -53,8 +65,10 @@
 - [Goldman Sachs names new Japan chief after abrupt exit of former president](6a8301c2-53dd-4709-b981-e66ba06a8abd.md) · *ft*
 - [Europe falling behind US and China in pharma innovation, warns AstraZeneca chief](2c0d4917-f837-4aad-be54-6a727800c3e4.md) · *ft*
 - [Bristol Myers Squibb drafts contingency plans for US restrictions on Chinese pharma](f3b5f2e5-1abc-4848-8ff2-66891d5f5984.md) · *ft*
+- [Commodity prices could keep inflation high, warns World Bank](769c8c79-312a-49d9-9451-a91e1b4a6faf.md) · *markets*
 - [Choice by Neel Mukherjee — worlds within worlds](01a20087-3dc9-440d-9369-91e59c4b7655.md) · *ft*
 - [Hidden Faces, Metropolitan Museum review — Renaissance mysteries in lovers’ portraits](26f6a4ee-fee1-4f74-8202-030f59cfae82.md) · *ft*
+- [The ripple effects of the electric vehicle revolution](d97e5b7e-27e4-42d7-85c2-6574c0d4c12c.md) · *markets*
 - [It’s not only AI that hallucinates](741f905c-8aa7-4f72-a7f5-7afc19366e43.md) · *technology*
 - [BHP plans £31bn bid for Anglo American but attracts ire from South Africa and shareholders](bab6ce70-9dcd-4b75-b4fa-e8933ad721ec.md) · *markets*
 - [Stellantis boss slams ‘terrible’ UK electric vehicle policy](ece7fba0-3911-4e8b-a586-e0d44fa1d9f2.md) · *ft*
@@ -68,33 +82,40 @@
 - [A fresh FTSE high is not yet reason for UK enthusiasm](acfc1222-d8f7-499a-9303-c38ba964c0ef.md) · *equities*
 - [Apple accused by Congo over conflict minerals in iPhones](9d0dea0a-d613-438c-9921-a47dedc015cf.md) · *technology*
 - [There’s Still Tomorrow film review — clever and entertaining movie about an abusive marriage](74da3dfa-875f-4133-8c69-3e4fc4aa3843.md) · *ft*
+- [In the Land of Saints and Sinners film review — Liam Neeson stars as a hitman seeking to escape violence](6d6e7bc4-c8fc-4c85-8f6c-024f1092d22e.md) · *ft*
 - [PwC picks consultant Marco Amitrano as next UK senior partner](0c86798f-4eae-4819-8970-40f7d82dc81d.md) · *ft*
 - [LSE Group investors back doubling chief’s pay to US levels](a7b64e91-08aa-40ae-bcaa-f43c04031747.md) · *ft*
 - [Allies of bruised Spanish PM Pedro Sánchez urge him to stay on](e75c0e1d-0686-4375-95a5-aaaef9a2b894.md) · *ft*
 - [How’s the PE Winter looking?](806034f0-9914-44c7-9065-9e5fd32e8eca.md) · *alphaville* (markets)
 - [Former Post Office executive denies misleading High Court](433163c4-ad7f-430b-85bc-59e49772b1c3.md) · *ft*
 - [Poland and Lithuania to help Ukraine repatriate men of fighting age](dd1d3074-61af-4edb-9ed4-a3530158623e.md) · *ft*
+- [Why is BHP bidding for Anglo American?](ca336820-c0d3-400b-8ed3-666f4caec2b7.md) · *markets*
 - [World leaders make renewed push to secure release of Gaza hostages](fa49ca1d-a476-4bbf-9c27-b01879962990.md) · *ft*
 - [El Niño, Metropolitan Opera review — John Adams’s Nativity tale given all-star cast](e4f81bff-ff7c-4031-a34a-b10ef901c64d.md) · *ft*
 - [Haitian premier Ariel Henry steps down amid gang crisis](47990fcb-f95b-4bba-be94-9680b4ea5e8d.md) · *ft*
 - [FirstFT quiz: the week in news](6d543d07-a30a-4770-b6fe-2e70d94a6287.md) · *ft*
+- [10 lipsticks for loud mouths](ac0fb88b-6ec1-4438-9d82-2fff036882de.md) · *ft*
 - [Homebuyers find a quieter Côte d’Azur in its hill towns](b0de0fd0-c661-47cb-9206-dd3d4b1d7c6a.md) · *ft*
 - [Unions vow to fight on as Tata Steel confirms plans to close blast furnaces](0a01801b-7964-4a43-a3ec-e2c447a3733d.md) · *markets*
 - [James Cleverly likens Tory plots against Rishi Sunak to leaving plane without parachute](d77f8838-c910-469b-89cd-1d959147ef26.md) · *ft*
 - [The Chips Act has been surprisingly successful so far](26756186-99e5-448f-a451-f5e307b13723.md) · *technology*
 - [Lessons for investors from the history of war finance](9737f932-288a-4077-aaa6-d0d555174fca.md) · *gillian-tett*
 - [Goldman and Citadel Securities back Howard Lutnick’s renewed tilt on futures market](8b6a724f-07ab-4592-905f-b6eca6bdc974.md) · *markets*
+- [MPs demand clarity on post-Brexit border checks on food imports from EU](bb825c78-8832-471a-8e5a-b309f2bf1815.md) · *ft*
 - [US regulator pauses plans to scrutinise big investors in banks](f331c88c-0ab0-4438-82c0-f46663637d81.md) · *markets*
 - [US wants allies to cut chip-related China exports amid Huawei alarm](4ecea0a7-a5cd-40b0-8a24-b72c1c1a8996.md) · *technology*
 - [Columbia president Minouche Shafik at centre of campus turmoil](d6c88a68-dc1b-4788-8b9f-88e42149c2bd.md) · *ft*
+- [Meta’s gamble on chatbots opens new wave of tech competition](cca676aa-4502-4844-8274-5ae040b506f7.md) · *technology*
 - [A justifiable ban on US non-compete clauses](111e8665-5a4d-4eb9-b762-7094ce3f8d79.md) · *ft-view*
 - [US Supreme Court debates limits of presidential immunity in Donald Trump appeal](7fd7e12a-5c7f-4caa-92c6-3e8a2b5e4b9d.md) · *ft*
+- [Humza Yousaf’s leadership of the Scottish government is on the line](6f8593fd-d02c-4799-9a10-cded4b1b1a0b.md) · *ft*
 - [The diamond market disrupted](1447421c-2f5b-4343-893a-97c656be1782.md) · *markets*
 - [Microsoft’s cloud sales receive a boost from AI](ec683341-5765-454d-97f7-76a2502ad66e.md) · *technology*
 - [Alphabet surges past $2tn valuation as search giant announces first dividend](23b4b384-5971-4f91-a9c9-8a779d10b6bc.md) · *technology*
 - [Transcript: The diamond market disrupted](f81b64b3-0b18-49ff-b6f1-b9c963ccdf4d.md) · *ft*
 - [FirstFT: Alphabet beats earnings forecast and announces first-ever dividend](fe672fb5-2a43-4f9b-9461-1289d61c9e66.md) · *gillian-tett*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](16022d2d-ef38-4877-ad7f-f4dcfcd764f8.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](229300e6-4166-4196-9935-77a963c12444.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](291c0864-771d-4902-86a0-379e6d22c68e.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](2fa3e25c-deca-467f-911b-1fdd1b4a3ec0.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](3820e1d8-bf24-47de-8d74-2238864664f2.md) · *ft*
@@ -103,6 +124,7 @@
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](492a9114-53eb-418c-a2fd-649c4c74a8e9.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](4a6b02ab-1518-4918-b442-fc26e935cbde.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](5271706e-a5ae-4cc6-bd4b-a7e2578323fb.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](59afdd98-7eb5-4f19-8332-0a9829052fb7.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](712b2c1e-e9b2-430e-bcf6-ddc3c2874d4c.md) · *equities*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](735dfa21-3523-4fed-a782-b23b1013c9b5.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](7e52c9ea-5c07-4a1a-8d1a-bdadd5faafc2.md) · *ft*
@@ -115,7 +137,15 @@
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](95787ef9-c5a0-443c-bec9-b68ed8d48558.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](99d400b2-0535-4572-9eda-22f355a49706.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](a9966ec1-1d7f-41c1-80ad-d304eab81d71.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](b2768f2d-a43c-4c2d-a1ae-dca1c3c63b8a.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](b96177b3-ff18-4d26-b2d3-39f73355ad7b.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](c279067f-c46f-4dd6-86ac-0ee71dcdc49b.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](d1591a93-76a5-4c4d-acd2-d50d4d56ee6e.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](da7b6a7c-7f07-4813-9743-00e55bf08444.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](dadef397-e364-4bbe-9fcb-107c00ed35d2.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](ded9eedc-4fe1-4818-a530-9e41f49297ac.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](dee3d552-c841-4645-9669-08b9894c6dd4.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](ece9edb5-2e8b-494b-996e-8dd7696e517f.md) · *ft*
+- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](f025625d-ee8a-4d5f-8121-1102aba53c0b.md) · *ft*
 - [FT Crossword: Number 17,718](32a6669a-d5e8-4e37-9af3-aad53fb1cd32.md) · *ft*
 - [UK spending watchdog should probe Teesside freeport project, say MPs](dacafaf2-cd5d-406f-8793-fd59a990845a.md) · *ft*

@@ -1,12 +1,13 @@
 # 2024-04-14
 
-72 articles · [April 2024](../README.md)
+81 articles · [April 2024](../README.md)
 
 - [Currency crisis pushes consumer groups from Nigeria](a4f91e34-bd11-408d-989c-e56ecd3b0fc7.md) · *ft*
 - [The savoir flair of Martin Brûlé](192f143b-6b13-4429-a616-977e02ce68d3.md) · *ft*
 - [German companies’ dependence on China will last decades, warns Siemens](e8634f5c-5a28-4741-a13d-024665456f43.md) · *ft*
 - [The rise of the chief AI officer](4c5d823e-004b-4f00-9536-9fea93330453.md) · *technology*
 - [Next UK government will face biggest challenge since WW2, warns Ken Clarke](21584665-eb5f-4001-b2b3-3dc96b6e0718.md) · *ft*
+- [Spain supplants UK as top hotel investment destination amid buoyant demand](dfa60be6-4fe3-4e39-915c-b41440d7b604.md) · *ft*
 - [Ruffer to axe jobs after poor investment performance](f3a0b28a-f4b6-46ce-b651-56c8a6faf791.md) · *markets*
 - [The half-forgotten art of listening](563984db-b561-4c8a-adfe-b751eb299c2a.md) · *ft*
 - [Four revitalising retreats for body and soul](627deaa8-b73b-499d-a42b-363eafcae96d.md) · *ft*
@@ -14,11 +15,13 @@
 - [Serbia to buy French fighter jets in pivot away from Russia](fa26d185-6b54-481a-b5b8-1ff41a0ab724.md) · *ft*
 - [Why size is not a reliable guide to investment success](3434e07a-553d-4d7a-a55e-9b10cd463e78.md) · *markets* (equities, lex)
 - [Table for One — Yun Ko-eun’s tabletop revolution](9206bf16-9457-496e-83c0-64db4659403f.md) · *ft*
+- [Sakura season and the art of savouring](a1d43966-b0c8-4a00-95c6-10d74b12bc2f.md) · *ft*
 - [Indian tycoon Gautam Adani to launch think-tank amid pressure on research groups](8ff3662e-120f-4504-b4a7-7c7ee800fced.md) · *ft*
 - [PwC Middle East partners to play key role in selection of UK boss](2e884ff3-5467-4bb0-91d7-67a081ae6ac1.md) · *ft*
 - [ChatGPT essay cheats are a menace to us all](cde75f58-20b9-460c-89fb-e64fe06e24b9.md) · *technology*
 - [Joe Biden convenes G7 in response to Iran’s ‘brazen’ attack on Israel](2c096ccb-5f1f-4887-9f43-d47b051f6ef4.md) · *ft*
 - [Transcript: Swamp Notes — What’s the Republican party’s position on abortion?](f817bac9-b8bc-4e96-af00-f2ed6f59952d.md) · *ft*
+- [China coastguard blocks Philippine vessels as maritime tension grows](ad828ec4-d699-49a4-8751-b4cf0d44cf78.md) · *ft*
 - [Europe trails China and US after ‘monumental’ energy mistakes, IEA chief says](5009e314-fc27-4d7f-8e42-9dbede842991.md) · *markets*
 - [How Israel’s defences repelled Iranian missile and drone attacks](3416aae1-165c-4b97-aa57-4c1589f8e023.md) · *technology*
 - [Is UK inflation still falling?](1df6affb-f3b5-42ca-9e41-47b3191976c4.md) · *ft*
@@ -31,6 +34,7 @@
 - [Joe Biden urges restraint from Israel after Iran’s drone and missile attack](1b9b50dd-a0a5-4fd7-8c3b-a15bae40dba9.md) · *ft*
 - [The onus is now on Israel as Iran makes its move](d9275a76-6443-4095-8b63-62584be4bdd5.md) · *ft*
 - [Pressure mounts on US lawmakers to approve new aid for Israel](777c7121-aa8b-4064-8e4c-b048eefc7e4f.md) · *ft*
+- [US and India stoke hopes of global growth in 2024](7d1199bb-8283-49c3-801e-249938bcbae8.md) · *ft*
 - [Spring is in the air](2e61aba2-4977-41b6-88a6-15831ee0f4d4.md) · *ft*
 - [France slams UK over fishing access to protected habitat in British waters](e2bab43c-e63b-455c-a7d5-4c55038ce529.md) · *ft*
 - [The central players in Trump’s ‘hush money’ criminal trial](2f3958d9-7815-4495-9c53-e5bf64893805.md) · *ft*
@@ -40,9 +44,12 @@
 - [Caution or ‘crushing attack’? Israel faces tough choices after Iran strikes](dd04b920-f855-4d2a-b10e-0bea1919b408.md) · *ft*
 - [FirstFT: Biden urges Israel to show restraint after Iran’s attack](2be81565-aa78-4770-91d5-ecd77a0fb782.md) · *martin-wolf*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](04b53439-e322-4d47-a0d3-caee1d34b1b6.md) · *ft*
+- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](06af11a1-5091-42de-85bd-0595925b7b0e.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](06f0b36d-0c0b-4c7a-8689-254369c280a1.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](071ff504-6479-48ed-b4c3-11f9fbaa4b01.md) · *ft*
+- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](0c008c0a-2dd7-497a-bde7-0a4d1a1c6d7b.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](1663d2d8-4f63-4a44-ad14-8b18c3913b9c.md) · *ft*
+- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](1e68e311-f035-49cc-bb44-d0dfdff39dae.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](1f24a331-d1d9-4ca7-b5d2-ec5883bc5bee.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](22f75ebe-717c-4aed-b0ef-977d3a10b28b.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](31e2d3d6-0d93-4f68-b1cc-58654477e833.md) · *ft*
@@ -71,6 +78,8 @@
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](eda467d4-777c-4732-8d70-c504b82a9113.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](f49d98f7-5785-4506-a1d6-1fd668afd358.md) · *ft*
 - [UK home insurers hit by surge in weather damage claims](5fd77e9f-ff50-484c-93f8-def5bab00db1.md) · *ft*
+- [FT Crossword: Number 17,708](9a387226-8253-4c0d-b287-93411b26edd0.md) · *ft*
 - [UK digital bank Zopa turns profit as it eyes IPO](72e50a62-57e8-495e-b919-e6c610e1099b.md) · *markets*
+- [Economics class. ‘It’s too wet’: UK food security at risk because of record rain, farmers warn](a96c933d-98aa-4c7d-b46f-4a4a201e6a8e.md) · *ft*
 - [Politics class: Labour and Tories fall prey to optimism on tax and spend](a43d41eb-fe80-47e2-8c45-3d4876208672.md) · *ft*
 - [US stocks drop as traders weigh risks of wider war in Middle East](3bbeb6b5-b9b6-4474-a858-cc8a23c448ba.md) · *equities*

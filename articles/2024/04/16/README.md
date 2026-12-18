@@ -1,6 +1,6 @@
 # 2024-04-16
 
-139 articles · [April 2024](../README.md)
+152 articles · [April 2024](../README.md)
 
 - [Letter: Starmer and Reeves not ‘winging it’ like the Tories](248c4885-7007-4056-a02d-59f30c50ea81.md) · *ft*
 - [Letter: FDIC has a short memory](11d3b41b-1c7c-4097-9845-34a92f8ab1c3.md) · *ft*
@@ -8,12 +8,14 @@
 - [Letter: UK non-dom change will drive the rich away](4788b507-be9b-4aab-9fbc-3866b51ff5dc.md) · *ft*
 - [Trump hush money trial begins in New York](4e43a103-68cc-4d8a-b1ce-ba91009e451f.md) · *ft*
 - [US Speaker Mike Johnson says House will vote on Ukraine and Israel aid this week](8ca3ba57-328d-4f01-9ea9-c24653cd3f83.md) · *ft*
+- [Manufacturers need to face up to new wave of Chinese competition](9feb754c-d1c1-4b3b-8e4a-c09c240d1179.md) · *ft*
 - [China’s economic growth hits 5.3%](211467a7-5f5f-4cc7-b6fd-cd4a34eb582e.md) · *ft*
 - [Business school teaching case study: can green hydrogen’s potential be realised?](c6dbcc6c-cc25-404e-b887-253f10ec2d6b.md) · *ft*
 - [Victoria Beckham: the business of beauty](2e6dd99a-145b-4dd6-b390-f176f03ff11e.md) · *ft*
 - [Taiwan asset managers report 28% rise in ETF fee income in 2023](fbefdd4c-424a-47af-964c-879136f59b64.md) · *markets*
 - [Demand for Egyptian debt surges after $55bn bailout and investment package](dda039b4-a57e-4714-98a9-14bbb85bca51.md) · *markets*
 - [The US and Europe need a strategy for the geopolitical contest over AI](95a4bd15-ed9b-4f06-a6be-a64ad0541c18.md) · *technology*
+- [Transcript: CVC hopes third time’s the charm](98c09a4f-cd6a-4ec9-8add-97f9f36eec40.md) · *ft*
 - [Professor Tim Spector: rethinking the way we eat](64e49b2a-cd16-42b1-8ac5-4c8898c95932.md) · *ft*
 - [Ukraine’s eastern cities brace as Russian troops advance](bccdf9e8-f1c4-403e-ac65-4887663998d6.md) · *ft*
 - [Eid in the Square offers a celebration of qawwali music](f0e6926d-742e-45b9-be0c-c163ab0a26de.md) · *ft*
@@ -30,7 +32,9 @@
 - [CVC hopes third time’s the charm](637034f7-ef06-45a0-ab08-18846694a1e7.md) · *ft*
 - [Investment Masterclass: confessions of a top ex-Citibank trader](4c5db8ad-bdd6-42c9-9b3e-538fbc4cc589.md) · *ft*
 - [The Brains of Wellbeing + Beauty](dfcc2948-8bc6-4a7f-bcd9-2e90e3587a90.md) · *ft*
+- [Microsoft to invest $1.5bn in Abu Dhabi AI group G42](930a1c17-2e84-4ddb-8e72-4e4a1b833c40.md) · *technology*
 - [CVC’s tortuous path to going public](fbeb73c6-c52b-4791-aa05-01bd4782ba9b.md) · *markets*
+- [FTAV’s further reading](b6365130-86e0-48d3-9078-b75cfe530f86.md) · *alphaville*
 - [Why the EU wants Nato’s help to protect its wind turbines](ae078412-e92d-46a4-aea8-5b454b1ec96f.md) · *ft*
 - [The equity rally is on pause](f38a3165-268b-4810-a417-42f23eb6772b.md) · *unhedged*
 - [Transcript: Investment Masterclass — confessions of a top ex-Citibank trader](098ea695-c183-4c06-8d2c-085ef647f510.md) · *ft*
@@ -39,12 +43,15 @@
 - [Activist investor calls on Wood Group to consider New York listing](e89d7e71-753b-43fb-a23e-46e1000c0cbf.md) · *markets*
 - [Superdry proposes delisting and sweeping restructuring to stay afloat](d6c19f81-a3df-46a6-90a0-d387cb9d5b1c.md) · *ft*
 - [Israel calls for tightened sanctions on Iran as government debates response to attack](9199b191-0d6e-4d80-8ba6-4e4d8266e9d6.md) · *ft*
+- [Australian grocery groups undergo Senate grilling on price-gouging allegations](7f62b9d5-8262-4c0f-a2f6-8f636a68330f.md) · *ft*
 - [Rwanda scheme is Rishi Sunak’s ever-tightening albatross](080eb12c-eab8-44b4-b179-4069f6e238c2.md) · *ft*
 - [Rishi Sunak suffers Tory backlash as MPs back legislation to ban smoking](0635530f-3b69-4334-b5b8-4a1ec4d52a93.md) · *ft*
 - [Denmark’s historic stock exchange goes up in flames](f9ec9d26-81eb-40d9-9127-737f2d498c75.md) · *markets* (equities)
 - [European stocks suffer worst day in nine months](c6b6b4f7-fb87-40b4-a062-00eef8a8e6fa.md) · *equities*
+- [Xi Jinping says China’s exports are helping to ease global inflation](7cc89622-66a7-4b1c-9b2e-138f121a4731.md) · *ft*
 - [No one will win in container shipping’s game of chicken](7ec22885-0ca1-47c5-adc8-8bf3153c3da8.md) · *lex*
 - [EU set to fine Oreo maker Mondelez for blocking cross-border sales](d2abf5ca-4e54-4450-b8ed-1d9e239289f8.md) · *ft*
+- [How $500 became the norm for highlights](bb6b6c5f-ec07-49d4-bdb5-0bd98945a2de.md) · *ft*
 - [A night with Van Gogh in Amsterdam](4bb94120-741f-4a32-ac5f-2cb321178063.md) · *ft*
 - [Dr Martens chief to step down as bootmaker warns on profits again](caa7f6f9-16c7-478b-945f-9a5c52ad343f.md) · *ft*
 - [Pompeii: The New Dig, BBC2 review — poignant remains, pickaxes and 2,000-year-old pizza](e43b7f76-504f-4e92-927a-e5a267bf7b04.md) · *ft*
@@ -65,6 +72,7 @@
 - [US Republicans aren’t good at nationalism](05d2d9e4-25dc-4d8f-810c-8ec26bb77c1d.md) · *ft*
 - [Soaring debt levels put policymakers in a tight spot](70823840-2549-456c-8e29-4bdadc940444.md) · *markets*
 - [No, a US listing cannot fix every UK company’s problems](268d0e54-3174-478b-afe7-f7fe551ffff0.md) · *markets* (equities, lex)
+- [Military briefing: Israel’s options to strike Iran](ad50a93e-819d-4fb5-a16b-037f96574352.md) · *ft*
 - [Threat of Middle East conflict triggers flight to safer assets, IMF warns](6414912d-46cf-49cc-99b4-f4f4b95fef1c.md) · *markets*
 - [UK growth forecast downgraded by IMF](47200602-d516-4312-a146-e011e937edef.md) · *ft*
 - [US and China defence ministers in first significant contact since 2022](f52fd4de-6490-47a9-bd54-30bf6354b9c2.md) · *ft*
@@ -73,6 +81,7 @@
 - [The shadow of war darkens on the global economy](31158ec7-433b-4c0e-9f2e-8a13e8dd4750.md) · *martin-wolf*
 - [Liz Truss’s certifiable bat skit](75511127-c7eb-40a9-a1ac-22aed92d1424.md) · *alphaville*
 - [Private equity is a test that university endowments risk flunking](d237f037-6d36-4a0c-ba4d-d840a623563f.md) · *markets* (lex)
+- [LVMH’s growth weighed down by softening China luxury demand](c0a294a1-04a3-4c1c-a010-d1d81e493604.md) · *ft*
 - [Stellantis chief’s pay package approved by investors despite dissent](9568f725-1d41-485d-b827-94c144d00d6e.md) · *ft*
 - [10 highlights from Milan Design Week](b4561ac9-065b-41cd-a4d0-5ea3db6c50bf.md) · *ft*
 - [TGI Fridays’ US operations to have London listing](33695565-7667-4e63-83c1-a0494aecebda.md) · *markets*
@@ -124,10 +133,14 @@
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](750d25a5-b462-4803-a999-a4c8a84f05c8.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](796015ed-546e-4b23-b7dc-eec2c7d018b2.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](7ec32fb3-ce8a-437c-9367-42eb1185baf5.md) · *ft*
+- [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](80119cfd-3032-4878-95f5-d073f9459484.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](817f333e-e84a-4787-8888-5955011ff60f.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](830ecee7-3743-4ac1-99f7-41da90614e49.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](976e3022-cf55-4625-869a-b70ebbd5a7b2.md) · *ft*
+- [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](a2782ceb-0966-45cb-ba73-9d34df17a75b.md) · *ft*
+- [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](bc03928c-ce0e-412f-b62a-177166b4dfbb.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](bed75277-5f5f-4658-98a5-c731bc855acf.md) · *ft*
+- [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](c5b5eb2b-dccb-4df3-b4bd-46fe33810d15.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](d0d228e2-a10b-444e-8fb0-f01e1a9b0e8f.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](d5ad22e3-dc15-4a9d-8fb8-6291d48b370b.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](d9cc0f59-786d-4774-b64a-d9dd6ec5d9f5.md) · *ft*

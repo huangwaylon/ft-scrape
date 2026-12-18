@@ -1,6 +1,6 @@
 # 2024-03-12
 
-156 articles · [March 2024](../README.md)
+160 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,678](62bd968c-385c-4045-93e6-b2be88631d7a.md) · *ft*
 - [Letter: Andrew Tate and threats to our social con­tract](5fea1959-ef32-470f-bf08-d447ce3e50b0.md) · *ft*
@@ -8,6 +8,7 @@
 - [UK banks to be given more time to investigate fraudulent payments](1911725c-2900-4b28-9c54-b6810479b0af.md) · *markets*
 - [Letter: Avoid flawed history when calling for slave reparations](eab8e1dc-cdcf-4c0a-8c29-ead7a0b3490d.md) · *ft*
 - [In Hong Kong, companies do not know what to worry about or why](d6b09e2f-e982-4e28-a667-a7d14678daf6.md) · *ft*
+- [Letter: The video ref’s view of US Supreme Court infallibility](9323eecc-ded5-4934-a45a-5204689dfd2e.md) · *ft*
 - [Israel strikes targets deep inside Lebanon as cross-border fire escalates](6ba7c6a4-1f2e-484a-8d02-b9eee167dc4e.md) · *ft*
 - [Letter: Mondelez stance on Putin’s war really takes the biscuit](106c1fc9-879f-4665-9fd0-af2b6120b6f1.md) · *ft*
 - [Princess Catherine apologises for editing Mother’s Day photo](c2c2709a-64de-48ce-b6fa-60f4c7057cc7.md) · *ft*
@@ -29,6 +30,7 @@
 - [Hypocrisy is everywhere with crypto and the banks](aaa68b96-e1cd-4366-a12d-b79c22a90ab7.md) · *markets*
 - [How Britain’s biggest aquarium chain keeps its animal records under wraps](8eb474b1-e1c3-4e8f-b4fb-b4ee8e53f052.md) · *ft*
 - [Is private equity’s $3tn problem starting to ease?](2f614f6e-ad04-4279-b941-f82dfca64f8b.md) · *markets*
+- [Telegram: social media giant or the new ‘dark web’?](c70ef7d6-230a-4404-b854-2e75fe0f2e0a.md) · *technology*
 - [Stock markets undergo ‘risk reset’ as indices notch new records](3f9b1eff-7d1d-4cb5-8c9b-33263c8b46b7.md) · *equities*
 - [Gold’s mystery rally baffles analysts](96b621f7-90d6-457e-898a-1c04e2902ceb.md) · *markets*
 - [Risks grow for investors as a new economic framework emerges](30bfc73b-55aa-4a60-9440-11b22428e927.md) · *markets*
@@ -73,6 +75,7 @@
 - [US inflation rise to 3.2% highlights ‘last mile’ challenge for Federal Reserve](46ca8249-8b81-4f25-a852-4bf9f9852085.md) · *ft*
 - [US economy: Americans aren’t buying what Biden is selling](587a91cd-9205-4c5e-9a25-3d2dd81e6182.md) · *ft*
 - [ADM accounting probe reveals nutrition profits overstated up to 10%](8a4cd21e-2fdb-4d7d-9b0b-c1a5ee13d377.md) · *markets*
+- [Starling Bank poaches Ovo chief for next phase of growth](88948f83-5fee-437f-acea-4556059102b1.md) · *markets*
 - [StanChart investment banking head leaves in overhaul](d6680a42-b098-4930-bcd4-69878f072dd1.md) · *ft*
 - [Bavarian State Opera’s Die Passagierin — radically revised Holocaust opera is lean and powerful](e27f1942-1c05-4316-af74-dbe96b3f22be.md) · *ft*
 - [ECB to leave original Frankfurt home next year](75f25602-d1ad-455f-9c48-b642095b9f3f.md) · *ft*
@@ -141,6 +144,7 @@
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](b0a17866-6268-40d8-8bab-98a07b2e2d7f.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](b7160344-bc35-4938-aedd-b4b1db2c1094.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](c1d2731e-184e-4af7-be35-97212f093a2a.md) · *ft*
+- [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](c2ab9a7e-e4f2-4dca-9754-d0f0cd9c4048.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](c790814f-78ab-4fb0-9479-41f0677f3f89.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](ca81ff7c-577a-448b-914e-dc5926f2dfe6.md) · *ft*
 - [News updates from March 12: US House votes through bill to ban TikTok; Geert Wilders announces he will not be Netherlands PM](cd8c9f80-fd88-4a47-85ff-6c522a611129.md) · *ft*

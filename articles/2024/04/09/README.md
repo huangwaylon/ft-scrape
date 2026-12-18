@@ -1,6 +1,6 @@
 # 2024-04-09
 
-137 articles · [April 2024](../README.md)
+151 articles · [April 2024](../README.md)
 
 - [Letter: Don’t undersell the savings heat pumps can generate](b0a9f500-3c74-4145-a282-9b2714c6848c.md) · *ft*
 - [Solar eclipse seen over Mexico, America and Canada](e5287fe0-4d94-4d01-8031-47d896b196e6.md) · *ft*
@@ -14,6 +14,7 @@
 - [TSMC doubles down on Arizona](f18d526f-c867-4669-b3b7-894ba75226e2.md) · *ft*
 - [An Unfinished Love Story — Doris Kearns Goodwin on her husband’s Kennedy-era world](24137b1f-db14-4386-8940-f642fb7763b8.md) · *ft*
 - [Taiwanese groups consider overseas headquarters to hedge against Chinese attack](d4cb7b92-1d4b-421b-8b42-fdc1c558d736.md) · *technology*
+- [Corruption and Russian meddling go hand in hand, says Bulgarian PM](7a7c0c9e-03c6-4967-b3c1-98e00fb250bd.md) · *ft*
 - [Cabaret star Ute Lemper: ‘I felt like an outcast, but I had my music to escape’](027b65f8-99b6-47dd-8893-1bdf68b865ad.md) · *ft*
 - [The Unseen Beauty is totally un-kohl](3d4154e5-39c5-4934-a565-73accf483f0e.md) · *ft*
 - [WeightWatchers faces an era when weight loss comes in a syringe](c117e5f8-48af-460f-bda8-a95cf13ba3dc.md) · *ft*
@@ -33,6 +34,7 @@
 - [Britain must act or lose the global medicines competition](b7fc8829-72b8-42f7-9491-fdc7a1a080fe.md) · *ft*
 - [Who is auditing Trump Media’s auditors?](78a746bb-658e-4d96-9b72-12daeaf242f6.md) · *ft*
 - [Meloni’s radical plan: rewriting Italy’s post-fascist constitution](b6af5da4-e40f-4df3-bcc3-c8001c41503d.md) · *ft*
+- [Money Clinic presents Unhedged: The great British bargain show](45c240d5-6a77-407d-b499-9f604b22b06c.md) · *ft*
 - [China anti-graft agencies investigate top defence group executive](f54616bd-deec-44f2-adca-7ed80acc8d77.md) · *ft*
 - [Piaget thinks thinner to gain an edge on rivals](6964819a-4e53-4f5d-a024-d971254456fd.md) · *ft*
 - [Watches as jewellery enjoy a red carpet revival](613beef5-0863-418e-a8df-ac2b8327a023.md) · *ft*
@@ -40,10 +42,14 @@
 - [Hermès raises stakes with mechanical women’s watch line](cf0108a5-9a94-4f73-bcd1-7d163dfba588.md) · *ft*
 - [Fresh CEOs start at Audemars Piguet and Zenith](b67f1e7c-6cce-4201-969d-ebf470df1980.md) · *ft*
 - [Printed word proves its power for brands to promote their stories](c98b094e-5825-4eea-885e-c643278a3862.md) · *ft*
+- [Watchmakers work to keep artisanal crafts alive](268b3880-d6ad-4c3c-b282-4c6c105b15cc.md) · *ft*
 - [Bremont changes design language to seek a wider appeal](40e06076-423b-4d45-aef9-ff8d9a7ed793.md) · *ft*
 - [My Favourite Pieces: Gary Shteyngart’s healthy obsession with water resistance](e9ec8dbe-7021-4d05-b735-bcf638f54934.md) · *ft*
+- [Inside Vacheron Constantin’s bespoke workshop](17f0d1d0-f17d-4ab0-9364-f040cfaf9307.md) · *ft*
 - [Gem-A polishes its credentials as a global seat of learning](165a6afc-fcf3-43d9-a7d2-4f029a27fd0e.md) · *ft*
 - [Deconstructed Watch: Tag Heuer Monaco Split-Seconds Chronograph](a864764f-73fd-471d-bd07-8effc922df4e.md) · *ft*
+- [Fashion tie-ups look to change the face of women’s watches](381017e5-5900-43f7-b2df-2c1c416a9f6a.md) · *ft*
+- [Fidelity clawback of free ETF trading costs to hit investors](86ec1ce5-68d2-4ef1-bd71-aded75606acc.md) · *markets*
 - [The perfumers with a nose for fine jewellery’s rich history](e277df83-5055-4e76-9767-b17752d9d3dc.md) · *ft*
 - [Yvan Arpa: ‘Looking back, I think I did too much crazy stuff’](d0c6ff1b-8faa-48b3-a9e6-f16fa885e7e3.md) · *ft*
 - [Does private credit generate excess returns?](47574075-2d48-4ff3-a667-c09235b6aa4b.md) · *unhedged* (markets)
@@ -58,7 +64,9 @@
 - [Turkey moves to restrict key exports to Israel](73edc1c9-a6a9-4337-b719-78506e9d1456.md) · *ft*
 - [Eames, Castiglioni and the legacy of genius](eedadb3a-2aee-4e2b-acad-b6226f6057b9.md) · *ft*
 - [Chinese solar companies are paying a high price for victory](4a5f6396-c29d-40bb-baa6-13679c35cdca.md) · *lex*
+- [Alexa Chung: ‘I almost exclusively wore hot pants’](482bc1e8-f381-42d9-9e0e-251f0dec85ab.md) · *ft*
 - [Highlights from the FT’s Commodities Summit](fbd2b01a-6f91-44b3-85f7-43cfdfe2cf8a.md) · *markets*
+- [The west is suffering from its own success](74918df2-6911-4087-8add-c11df2811129.md) · *technology*
 - [Climate change failings violate citizens’ rights, European court rules](2f65a1b9-ba6c-4f09-8e66-96a1e06ad5b6.md) · *ft*
 - [It’s (still) the economy (and politics) — stupid](7657f487-5172-4113-87ef-8d176cba5c40.md) · *alphaville*
 - [Central banks lower the bar for rate cuts](5d3c4b84-0156-4572-aea8-ef939b8b36d5.md) · *ft*
@@ -67,7 +75,9 @@
 - [Anita de Monte Laughs Last — Xochitl Gonzalez’s art world murder mystery](efd5dace-63ef-4162-9cad-9a9207460212.md) · *ft*
 - [Joe Biden claims $100mn lead over Donald Trump](3b07d22b-8e60-4c04-b33c-dab01b0911ce.md) · *ft*
 - [How the US could compete with China in Latin America](789b2754-950b-4665-bf2d-afec61cea0ea.md) · *ft-view*
+- [China and Russia pledge to work together to maintain ‘supply chain stability’](272e71e6-a355-4099-9640-3c7694316722.md) · *ft*
 - [AstraZeneca’s Pascal Soriot ‘massively underpaid’ at £16.9mn, says top shareholder](c7226781-b45b-4502-ba38-129dea5e960e.md) · *ft*
+- [German far-right backs candidate accused of taking Russian money](9a21ec0f-e250-44e3-a3d0-b7517100fda8.md) · *ft*
 - [Italy commits to cut deficit despite soaring cost of tax credits](e00047f4-b567-46a8-9711-60c4a01fa02e.md) · *ft*
 - [Home Bargains owners net £36mn dividend](e0d77c23-10e9-4d75-9823-7c4ca8a8256d.md) · *ft*
 - [Hamas dismisses latest Israeli hostage deal proposal](5fbb5109-b0f7-48aa-9a1f-3a54a854b088.md) · *ft*
@@ -82,12 +92,14 @@
 - [What’s hot at Watches and Wonders 2024](9a52365b-ab4d-42b9-9622-bf0629f44294.md) · *ft*
 - [Rupert Murdoch’s UK empire hit by a further £51mn in costs over phone hacking](8026315c-6eb1-41a9-8cec-b0294a85ea7a.md) · *ft*
 - [OpenAI and Meta ready new AI models capable of ‘reasoning’](78834fd4-c4d1-4bab-bc40-a64ad9d65e0d.md) · *technology*
+- [The US is right to target TikTok](69caf324-2ac0-4b53-a0b4-1f2ecae6e29e.md) · *technology*
 - [Era of bribes is over, say commodities trading chiefs](eb8d97b9-98fe-4775-9cd8-63b21888011e.md) · *markets*
 - [Peter Higgs, physicist who unlocked mysteries of the universe, dies aged 94](9976bb20-e791-42c5-a3ca-92f06a9d54ee.md) · *ft*
 - [Arizona court bans almost all abortions in Trump-Biden swing state](14734899-069e-47ab-be63-e02d244c78dc.md) · *ft*
 - [Venezuela arrests former Maduro allies in oil corruption probe](0344be1c-88ba-4825-91c0-2f8d765d6947.md) · *markets*
 - [Should we worry about private credit?](482287e4-769a-419b-8d7e-8468cd2be03f.md) · *markets*
 - [Rwandan state airline rejected UK proposal to fly asylum seekers to Kigali](1251e4f2-91b5-4cd7-b716-f9507b3c72b6.md) · *ft*
+- [Jacob Zuma free to run as candidate in South African election, court rules](0be8279f-7b4e-4466-baaa-4c13394fca77.md) · *ft*
 - [Transcript: Should we worry about private credit?](706fd9bb-9821-40ea-aa7d-a7694d63df46.md) · *ft*
 - [Ceci n’est pas un collateral](f284589a-d46a-4ad3-a95f-86712c33eff5.md) · *alphaville* (markets)
 - [Bridgewater’s Bob Prince says Fed rate-cutting hopes are ‘off track’](680c17d1-0d55-4697-aff8-7dcca8c06679.md) · *ft*
@@ -97,6 +109,7 @@
 - [Lethal ‘tranq’ has ‘penetrated’ illicit drug market in UK](93e07d74-c379-41fb-87e2-06280031d167.md) · *ft*
 - [FT Crossword: Number 17,704](a6ea10eb-ef8a-4727-9f4c-95c80badb3ef.md) · *ft*
 - [Transcript: What the rise of ‘supercommuters’ tells us about work](b2b5a430-2eae-4f24-ae92-47c2c6cbf947.md) · *ft*
+- [Assaulting retail staff to be made a criminal offence in England and Wales](1280a396-1a77-4573-87de-ee06f26ef0e8.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](045bd099-d9e2-4ef7-b3f7-f025f1fb8565.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](04f6de39-3f1e-4995-bb4c-21bd884e01e7.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](06d01285-f07a-430a-8b6b-27fb54da4084.md) · *ft*
@@ -110,6 +123,7 @@
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](24da55a8-f8f1-4ef3-bbe2-5d3016a24fce.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](38eecc44-db5a-4d26-a5ed-bf8380a923c4.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](40f39ac9-c455-4f03-9616-9a93e52df449.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](4ed424b1-ecfc-43f7-a99a-86d778948b2e.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](54d526e6-2422-4b56-ba38-b2c90c83761e.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](5f56f231-cffa-432d-89bf-e3cf05bde4b4.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](61213a0f-eaba-46df-af6b-0aeb1b11ca98.md) · *ft*

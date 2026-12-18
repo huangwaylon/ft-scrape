@@ -1,6 +1,6 @@
 # 2024-03-06
 
-306 articles · [March 2024](../README.md)
+309 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,673](af417e1e-baa2-4714-afeb-eb2288c23b57.md) · *ft*
 - [Letter: Capping litigation funding fees would be a mistake](2153b730-4ba0-4e71-8018-bebc46b9a495.md) · *ft*
@@ -110,6 +110,7 @@
 - [Budget 2024: As it happened](81050d1e-fff7-48ca-ad87-481eb8b2a96f.md) · *ft*
 - [Budget 2024: As it happened](82e5c541-143f-4247-9a66-bc9f46e7ef46.md) · *ft*
 - [Budget 2024: As it happened](86337010-6743-45d1-8b94-9204a113a536.md) · *ft*
+- [Budget 2024: As it happened](89cd66c7-45a2-49e9-b4ef-f454c441bb20.md) · *ft*
 - [Budget 2024: As it happened](8c038943-6d0d-4ed8-8e93-bd0314098800.md) · *ft*
 - [Budget 2024: As it happened](8d90fc1a-1a6d-4381-9aaa-41cc182b39db.md) · *ft*
 - [Budget 2024: As it happened](8e1b69ad-0ecc-44b2-a584-ebc224f3677c.md) · *ft*
@@ -191,6 +192,8 @@
 - [News updates from March 6: Nikki Haley ends White House run; NYCB to raise more than $1bn in deal lead by Steven Mnuchin’s firm](62e13314-a9a2-4fce-a7d0-91bcb4104172.md) · *ft*
 - [News updates from March 6: Nikki Haley ends White House run; NYCB to raise more than $1bn in deal lead by Steven Mnuchin’s firm](65241a3c-6b6c-4af2-beaf-c653351cd5f0.md) · *ft*
 - [News updates from March 6: Nikki Haley ends White House run; NYCB to raise more than $1bn in deal lead by Steven Mnuchin’s firm](7af49503-6b44-4a78-827b-3082550cca51.md) · *ft*
+- [News updates from March 6: Nikki Haley ends White House run; NYCB to raise more than $1bn in deal lead by Steven Mnuchin’s firm](8781b2ad-1b61-48f5-8adc-3f9f0611d9d2.md) · *ft*
+- [News updates from March 6: Nikki Haley ends White House run; NYCB to raise more than $1bn in deal lead by Steven Mnuchin’s firm](891bb3f2-0565-41d0-80cf-044215ccef21.md) · *ft*
 - [News updates from March 6: Nikki Haley ends White House run; NYCB to raise more than $1bn in deal lead by Steven Mnuchin’s firm](c12a6011-cea3-495b-aae4-eb6b592d52cd.md) · *ft*
 - [News updates from March 6: Nikki Haley ends White House run; NYCB to raise more than $1bn in deal lead by Steven Mnuchin’s firm](d2183dfe-f90b-4b2b-85ba-188ad28667c2.md) · *ft*
 - [News updates from March 6: Nikki Haley ends White House run; NYCB to raise more than $1bn in deal lead by Steven Mnuchin’s firm](e0dfbc27-5fe5-41c8-943a-0d1eb5cb27fc.md) · *ft*

@@ -1,36 +1,76 @@
 # 2024-05-31
 
-32 articles · [May 2024](../README.md)
+72 articles · [May 2024](../README.md)
 
 - [‘Project Badger’: how BHP’s bid for Anglo American unravelled](7a94613a-3f7b-4d1a-a422-ccc2c0daf74f.md) · *markets*
 - [Letter: US municipalities ignore the risks of Israeli bonds](bfe90e38-cffe-40f4-99cf-bf2188278754.md) · *ft*
+- [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](027e32a2-8e90-4694-9941-2dbdf1a70c88.md) · *ft*
+- [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](04c9c06d-3416-40e7-8745-325498069294.md) · *ft*
+- [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](0603b730-0790-46ce-98f1-d9046b112fb7.md) · *ft*
+- [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](06b66d97-759c-4fb5-b9dd-0587ae716788.md) · *ft*
+- [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](097e0be1-b56c-4ba0-8a59-6140dea3f849.md) · *ft*
 - [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](0f2949c5-37a4-4d7c-a06f-b26ff2da2473.md) · *ft*
+- [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](11becc69-d731-4cab-81ea-77e8ef6495ff.md) · *ft*
 - [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](1629f466-51bf-49bc-9779-f2f06c06e98d.md) · *ft*
+- [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](1c16fde3-a231-4541-9212-1d830a3a1523.md) · *ft*
+- [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](20d47cfe-7d12-4970-bf8b-df0e4cd3e7be.md) · *ft*
+- [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](2ad584c8-e514-46f1-a81f-ef873cc77b48.md) · *ft*
+- [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](314f233d-0ba7-4c24-a475-fd8aea8d6bf1.md) · *ft*
 - [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](397765ea-734c-4c44-b735-a8bbf532fc07.md) · *ft*
 - [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](76525457-0fdd-4b47-9d2b-e3ea7c3bbfef.md) · *ft*
+- [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](c3df816e-6a7b-4920-b823-e43dda894e1a.md) · *ft*
+- [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](c79d5e26-b97a-4a87-adb4-260480e6eaea.md) · *ft*
+- [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](d17d36ef-62c0-45f9-a423-b384e1d2d7f7.md) · *ft*
+- [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](e5fa0558-4f47-4dce-bc24-a76951c1f60f.md) · *ft*
 - [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](f4cffb09-f1f7-407b-8b1b-97f8b83f6c83.md) · *ft*
 - [News updates from May 31: Biden says Israel has offered new ceasefire proposal; S&P downgrades France’s credit rating](f7070bac-6312-4156-b390-8fd36ef40c39.md) · *ft*
 - [Narendra Modi eyes India ‘hat trick’ as world’s biggest, longest election ends](bbefa50a-25b5-4c18-a852-8f90ac78e27e.md) · *ft*
 - [Investors bet on property for long-term despite bumpy ride since pandemic](ad1442b9-0fba-47e6-ac9f-767da9a60021.md) · *ft*
+- [Has ‘Bridgerton’ lost its bite?](3019b063-9299-4095-bbe4-6b59e14e5d33.md) · *ft*
 - [London stock market bucks IPO drought with rush of follow-on deals](7d739558-78a9-4dae-aa4e-9b3864448674.md) · *equities*
+- [Dutch painter Peggy Kuiper talks taste](27c32140-9df3-46bb-88a7-d0fbf7ccee62.md) · *ft*
 - [Shaboozey joins the country music craze in Where I’ve Been, Isn’t Where I’m Going — album review](c9ae9137-eaf2-4466-be2d-df5a16919ec6.md) · *ft*
+- [Is now the time to buy Japan?](2aebf839-dd36-4079-b932-56c311c08a7c.md) · *markets* (equities)
+- [Lloyds identifies 18mn customers as prime growth targets](292f0df6-7263-4f84-a3ab-497a8c533243.md) · *ft*
 - [Tesla investors should reject Elon Musk’s $56bn pay, says proxy adviser ISS](ff4598e1-d08b-4bdf-a886-75617a32f882.md) · *ft*
+- [Transcript: Has ‘Bridgerton’ lost its bite?](32eeb610-35e4-44f4-a583-5227e343862d.md) · *ft*
 - [Venezuela’s long and winding debt restructuring road](629ba3b7-2e4b-49d7-9d00-e70e7cb4f3af.md) · *alphaville*
+- [Why are the EU’s angry youth more keen on protesting than voting?](326f1b1f-efd8-445b-b17c-ddf16623922a.md) · *technology*
+- [FTAV’s further reading](e3580f17-5d27-406c-9580-9914cd0cba37.md) · *alphaville*
+- [UK election latest: Conservatives seize on Diane Abbott row to attack Starmer](131d0436-00f5-4f06-9c92-700d64d86dea.md) · *ft*
+- [UK election latest: Conservatives seize on Diane Abbott row to attack Starmer](199ffc72-f2b6-4b39-9b23-c562521114f3.md) · *ft*
+- [UK election latest: Conservatives seize on Diane Abbott row to attack Starmer](c41d8bd2-cbc3-40df-b04e-6cf5624b68df.md) · *ft*
 - [UK election latest: Conservatives seize on Diane Abbott row to attack Starmer](f0524d28-7cac-4afd-b0bd-0143a48b89d3.md) · *ft*
 - [UK election latest: Conservatives seize on Diane Abbott row to attack Starmer](f97fed73-6847-4876-b897-fce101fcc17d.md) · *ft*
+- [Asmaa Walton’s guide to Detroit](d3cd75b9-12e5-4a46-9f5d-356ea61db08d.md) · *ft*
+- [Inside Hôtel du Couvent, a 400-year-old nunnery turned five-star sanctuary in Nice](ef323f7a-af07-45e6-834f-877ff37ca9ad.md) · *ft*
 - [Eurozone inflation hits 2.6% in first rise this year](566c85f0-8a76-421b-a9b1-a20471363cff.md) · *ft*
+- [Cyril Ramaphosa’s future in doubt after disappointing South African election](264b3770-9003-4feb-8127-4ad272f680a8.md) · *ft*
+- [My First Million: Fraser Smeaton, co-founder of MorphCostumes](ed8e52a0-0ec7-45cc-b422-e11a03295382.md) · *ft*
+- [Inside the homes of Tangier’s tastemakers](3a640061-76d1-4726-871a-2ee7ecbb093f.md) · *ft*
 - [US and Chinese defence ministers discuss Taiwan and Philippines tensions](0008d5eb-f648-47b9-91b3-482ce064f297.md) · *ft*
 - [Japan’s $62bn support for yen provides little reprieve](e36896d0-98f1-4a97-8495-8ec2a82f192d.md) · *markets*
+- [The jewellery boss tasked with making Cartier-owner Richemont shine](f257a4c6-9865-408a-9f0d-79af8786a872.md) · *ft*
 - [Shell vote highlights asset managers’ climate divide](61e21e75-1f05-43fb-9e20-8ef542b93dca.md) · *markets*
 - [FTAV’s Friday charts quiz](d2651074-5f2f-4be4-9ac5-23fe9e466b6a.md) · *alphaville*
 - [Palliative care doctor Kathryn Mannix: ‘It’s so much about listening’](1a43d56f-2619-40ec-ae86-48e121bda483.md) · *ft*
 - [A new intergenerational contract is needed](62b23c67-947b-4448-8b09-fb629fbe40da.md) · *ft*
+- [FT Weekend Quiz solutions](39d2aabf-8702-4e22-b2eb-1e15a3e7a91b.md) · *ft*
 - [FT Weekend Quiz: Jimmy Kennedy, ‘mano a mano’ and Iraq](b95e8fe6-2936-4a60-b92b-422b22f7b75d.md) · *ft*
+- [FT Weekend Magazine Crossword Number 693](f6a44a39-14c1-431a-b69a-a3892a3983d7.md) · *ft*
+- [What’s next after Trump’s guilty verdict?](21c717cd-5110-48dd-9359-2c813aac3584.md) · *ft*
 - [Market embrace of banking stocks is helping the UK exit NatWest](ac22bfc8-3183-43c9-b1c7-c4f123f3f1c9.md) · *equities*
 - [UK general election 2024: FT readers recommend five books to read](f102dc32-7ecb-487f-a849-634befbe4f21.md) · *ft*
 - [Fourteen years of British self-harm](43f805e1-bac1-4232-9fd7-5bb6d5fe45f9.md) · *ft*
+- [Labour vows energy plan will deliver ‘massive prize’ for Scotland](ece9e783-16c8-48aa-981a-f3c20c9b2390.md) · *ft*
 - [A year after a failed IPO, WE Soda has lost its fizz](7a079ec1-8682-4353-a081-3ffc37adf404.md) · *alphaville*
 - [Why Saudi Aramco is not maximising its advantage as the lowest cost producer](773462a1-f8ad-4bba-a6d4-68c72a7c77e7.md) · *lex*
+- [Philippines warns clashes in South China Sea could spiral into war](29d992db-c052-4b88-a807-ea4504876854.md) · *ft*
+- [Why this year’s Champions League final offers a blast from the past](01084611-1f77-4d55-beaa-663a67e17c0b.md) · *ft*
+- [Betting on the weather for bedding out plants](2e74677e-a35d-4760-8a08-bf1d93a7cf2d.md) · *ft*
+- [Hackers offer to sell stolen Santander customer and staff details](cfeec015-60b2-4106-a279-4c74fbfd4d91.md) · *technology*
+- [Riyadh summons energy ministers as Opec+ weighs surprise target for 2025](010fd2e5-273e-43e0-9ae3-0c49a1fbf2c1.md) · *markets*
 - [Global M&A lurches back to life](6f37df79-e665-4c3e-802f-50a1bcf10ff7.md) · *markets*
+- [Head of UK’s PSR steps down as regulator faces fraud rules backlash](f369205f-1ed1-48fb-a04e-ca88f2b279bf.md) · *markets*
 - [Transcript: Labour’s messy campaign week](9b780fa2-3357-4a37-a8eb-36154ec47eec.md) · *ft*
 - [Letter: Bizarre suggestion would see Starmer out on his ear](073d9ad3-f1a9-48d4-8101-b88efd32e3ad.md) · *ft*

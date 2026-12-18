@@ -1,7 +1,8 @@
 # 2024-04-30
 
-130 articles · [April 2024](../README.md)
+150 articles · [April 2024](../README.md)
 
+- [Letter: Cor­rect­ing a point of law on Israel gen­o­cide charge](3fa4c2ca-1173-4d77-8d57-a7f99590cf32.md) · *ft*
 - [Letter: Advanced extra­ter­restri­als find Voy­ager 1. Just ima­gine](a39fe04d-44e4-44d3-9f62-a00dc8e539fa.md) · *ft*
 - [Letter: Why the sure-footed Swiss cent­ral bank has cut rates](eeb6a053-cc5f-46f2-a07a-d473eb1998b7.md) · *ft*
 - [Letter: Deterrence, not ‘nam­ing and sham­ing’, is the way to fight fraud](bcccfca2-66ae-40b8-a6d5-a30055759be5.md) · *ft*
@@ -15,11 +16,16 @@
 - [Duke of Westminster’s property group bets on hybrid working](7d330c1d-a2dc-4e32-b401-1f344f5999d6.md) · *ft*
 - [European investors pour money into defence ETFs](7abe324a-ec90-4027-8552-d69b001d5222.md) · *markets*
 - [A new wave of car imports set to hit terminals as new vehicle-carriers come on line](ae6768f8-80d9-4149-9f55-47ad21e5fa05.md) · *ft*
+- [Military is the missing word in AI safety discussions](da03f8e1-0ae4-452d-acd1-ec284b6acd78.md) · *technology*
+- [Can a freeport ‘level up’ the Welsh island of Anglesey?](4bd542d4-5965-408a-983b-0045294d00a9.md) · *ft*
 - [The ‘build or buy’ copper maths that could guide BHP’s bid for Anglo](e37bc016-43b3-49b1-bc39-dec8dc2234c0.md) · *lex*
 - [Transcript: Scotland’s first minister resigns](4869af45-503a-4c63-adec-50232ea79598.md) · *ft*
 - [Javier Milei’s sister fights his political battle in Argentina](c782ee1b-ad41-4448-97d8-df7c0770f748.md) · *ft*
+- [Robert Kennedy Jr taps nostalgia in bid to upset Donald Trump and Joe Biden](1bbbdf52-5aad-4028-8d42-981d0d8509a1.md) · *ft*
+- [Waste, mismanagement and ‘big nasties’ blight UK public spending](e02298c2-d34e-4839-9505-dfcceb4e5ce0.md) · *ft*
 - [The bitter fight over the legacy of Northern Ireland’s Troubles](543a20e4-eaea-4588-b743-49ebea644dd8.md) · *ft*
 - [Five of New York’s most exciting new-wave Chinese restaurants](49476621-5847-4067-8be1-4ac45a1c9a79.md) · *ft*
+- [Redstone’s new Paramount and Skydance merger offer](d4570466-e89e-4469-b9e8-7a79b7eade2c.md) · *markets*
 - [China’s politburo pledges more support for economy facing ‘many challenges’](57ecca33-cea5-4432-9731-f55c4271ad45.md) · *ft*
 - [HSBC’s Noel Quinn to step down after 5 years as chief executive](f9648510-13c7-47ab-9e9a-91169db5925f.md) · *ft*
 - [Transcript: The Five Minute Investor from Money Clinic — Why liquidity matters for investors](febe25ee-293b-4cb6-8074-f7d219e456a7.md) · *ft*
@@ -28,10 +34,12 @@
 - [‘Russian fertiliser is the new gas’ for Europe, top producer warns](90d977e6-ea05-4e49-a725-09234eecd147.md) · *markets*
 - [What does Elon Musk’s China trip mean for Tesla?](a2104f00-d9c8-4999-9400-7a712d022f79.md) · *technology*
 - [FTAV’s further reading](c4ce3418-dd1e-45f8-a44f-6f7fd50acc85.md) · *alphaville*
+- [Santander profits up 11% on higher interest rates](bbbaa92c-e65c-4be3-92c6-d7eaf89f75f8.md) · *ft*
 - [Skydance deal leaves Paramount commoners begging for bounty](2f9c1d9f-9c61-41bb-963b-047249ce991b.md) · *lex*
 - [John Swinney emerges as frontrunner to be Scotland’s next first minister](f80c70e2-01d1-4d85-a0d5-058de20d94e3.md) · *ft*
 - [How technology can improve your company’s DEI strategy](5ec9de6c-72a6-4b8d-b39b-4444a64b5822.md) · *technology*
 - [When light floods Europe’s bond market](cbf43d9d-0491-417a-945a-0a5957102806.md) · *alphaville*
+- [What’s up for grabs in the 2024 local elections?](da7df1ff-67ab-4a89-a14c-5696f365d298.md) · *ft*
 - [Net inflows at St James’s Place drop sharply](7b6464d3-74ac-4f43-bfc4-f18accf42650.md) · *markets*
 - [European carmakers struggle with falling demand](d03bc69a-f312-417f-89f2-9e93e9a93a16.md) · *ft*
 - [Le nozze di Figaro, Komische Oper Berlin review — art, abs and gags](aceb7d99-beb2-4d14-8219-2c5665846b24.md) · *ft*
@@ -44,6 +52,7 @@
 - [L’Occitane squeezes investors to get a change of scene](377efed8-76e8-43fd-9284-73c5c5e31327.md) · *lex*
 - [Premier Inn owner to cut 1,500 jobs as it scales back restaurants](1ef8b653-08ca-41d0-aec5-51557aa55f0f.md) · *ft*
 - [Can private equity accelerate the green transition?](8cc8095d-aa9a-4598-9624-544d7aff9bf5.md) · *markets*
+- [SocGen Hong Kong traders exit after unauthorised risky bets uncovered](17259fc7-5734-44f8-93f2-5ceb377e8214.md) · *markets*
 - [UK mortgage approvals hit 18-month high in March, says Bank of England](d939f4da-d398-4b2a-b53b-3ad7463f3ba1.md) · *ft*
 - [Is the Fed’s next move a raise in rates?](865cb1ce-9301-4f5f-bd04-5e921a37fa63.md) · *martin-wolf*
 - [Götterdämmerung, London Philharmonic Orchestra review — fine coda to Vladimir Jurowski’s tenure](e3e1e3bc-fcf1-4ec5-abe7-2fac35bd47fa.md) · *ft*
@@ -56,6 +65,7 @@
 - [Lil Yachty brings his brash new psychedelic sound to London — review](fe01dcc8-465c-4dc8-8360-6f402a1eee24.md) · *ft*
 - [The lesson of Biden’s transformational first term](82d0f0cc-c001-4915-9531-0fb41b4354ea.md) · *ft*
 - [Minority Report, Lyric Hammersmith review — timely tale of AI thought police rebooted](6e7aa613-73c2-44dd-bed7-9c8c6986c1ee.md) · *ft*
+- [Donald Trump’s court time affords Joe Biden a rare opportunity](4ebfdc90-0433-42df-8aa4-40ef7ab44980.md) · *ft*
 - [Slovakia’s Robert Fico targets civil rights groups](62e755ec-b90b-43c0-a88b-4989919507ae.md) · *ft*
 - [Adidas delaying launches of premium trainers to maintain exclusivity](5567f74c-b657-421f-9f92-fcdb27d9378e.md) · *ft*
 - [‘What will change?’: council funding woes loom over UK local elections](204cc3c7-f019-497b-b6b6-dac6d0b3ab04.md) · *ft*
@@ -66,8 +76,10 @@
 - [We risk a lost decade for the world’s poor](3a210418-613c-473c-850a-36cde145d86b.md) · *martin-wolf*
 - [Why are Israel’s leaders worried about international courts?](440589b9-878d-4a6e-a8c1-50cf479e3609.md) · *ft*
 - [BBVA approaches Sabadell to create €70bn Spanish banking giant](6c3791b5-1bfd-4f07-9d1e-d39c95db36c6.md) · *ft*
+- [Benjamin Netanyahu vows to attack Rafah despite hostage talks](581bee89-accb-402b-87d0-dad32c8d3aaf.md) · *ft*
 - [Harvey Keitel lifts uneven Holocaust melodrama The Tattooist of Auschwitz — review](cd8d7f91-8fff-43c8-91fe-1e582edada0a.md) · *ft*
 - [Top UN court rejects Nicaragua’s call to block German support for Israel](cde29c24-6d72-4302-be63-fe5c69f6a533.md) · *ft*
+- [EU investigates ‘greenwashing’ at 20 airlines](adec5d6d-24ed-4723-942a-d94d0aa53b8a.md) · *ft*
 - [Africa’s drinks scene goes international](d6632e11-8f81-498a-92c5-03d0b4671d70.md) · *ft*
 - [Food and drinks giants flag price pressure on low-income consumers](4bba19e2-be7c-4112-bf4c-b81e7735851b.md) · *ft*
 - [G7 pact to stop using coal by 2035 sets up next battle over gas supplies](c3e41090-aec9-4207-9cdd-37e52d046be6.md) · *ft*
@@ -78,22 +90,27 @@
 - [BBVA/Sabadell offers a test case for more European bank consolidation](4bd73335-ebb4-4500-869d-37477ccad41e.md) · *lex*
 - [Pedro Sánchez’s misguided one-man protest](60d2e827-4cc4-4bfa-9f02-6f522036e9ac.md) · *ft-view*
 - [Columbia threatens expulsion for student protesters](5e5dc6f2-7c79-44fb-9637-b5f52077d155.md) · *ft*
+- [The battle for the soul of the SNP](00e881b8-5eca-4ce5-84c9-37f1b738d0b7.md) · *ft*
 - [Elon Musk fires Tesla’s entire supercharger team](114effb2-1071-4d93-b53d-00a96a0336a2.md) · *ft*
 - [Inside Apollo’s alleged grim-reaper gamble](71849085-79c4-4dcf-a032-c4ad90a730fc.md) · *alphaville*
 - [Deliveroo, Just Eat and Uber Eats to make direct checks on UK riders’ immigration status](41e80753-78b7-4a19-8d5f-a2f204d35f1d.md) · *ft*
 - [Why the US dollar is the world’s problem](b47ea947-c51b-4f31-a57c-835c17cd0178.md) · *markets*
 - [Jeremy Hunt warns FCA against ‘naming and shaming’ businesses under investigation](21094236-73d0-4d40-aa64-4c298d0140a7.md) · *markets*
 - [Amazon cloud sales growth accelerates as group prepares for more AI spending](28e3e064-df0f-4fc8-bb9c-1477f3ae125e.md) · *technology*
+- [UK sends first asylum seeker to Rwanda under voluntary deportation scheme](2358fc7d-1a25-4ef6-baf2-98025c0bcf51.md) · *ft*
 - [Transcript: Why the US dollar is the world’s problem](f80fe7bc-9aaa-4961-8de4-fc4f3d2f76b9.md) · *ft*
 - [Biden administration plans to loosen marijuana rules](0ecc1f2c-af09-4b43-98d6-2fe899045f6b.md) · *ft*
 - [Man Utd executives to depart as Ratcliffe puts his stamp on club](a4c7a3bb-7f31-4619-bd17-2363897a6427.md) · *ft*
 - [What the US non-compete ban could mean for workers](f3af981d-e661-4667-babf-d8fcbf7cb96c.md) · *ft*
 - [Javier Milei scores legislative victories in Argentina’s lower house](170af35f-4315-4725-b358-b466ff3ef34b.md) · *ft*
 - [FirstFT: Police storm Columbia University campus and remove pro-Palestinian protesters](9cb4046d-f531-470c-b15b-42e6659e5726.md) · *martin-wolf*
+- [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](004ad122-6193-4b4a-851e-273646a0c477.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](007d56c9-d6d3-403c-9636-5377b06fb264.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](05c5548e-0a75-4a06-9889-2bd9cf6411f0.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](224b8b44-74e7-4f93-8e77-62d435407776.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](27ebbb9f-8c9a-40b7-9111-18f969f886d1.md) · *ft*
+- [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](300cd74d-4774-4d56-8dd6-41fafd39100d.md) · *ft*
+- [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](32aa4447-a1de-4a1b-b055-498f74ff7a55.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](39ef2be8-cb85-4c3f-bcbc-82d914e44f01.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](460d0dce-3a08-4646-bc71-7d2d5deb771c.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](477197e0-2a54-4370-94a3-597b4d4f77ec.md) · *ft*
@@ -103,11 +120,13 @@
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](579868c7-1f9b-4ad7-aa87-ce16745f7033.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](5b329630-e61a-44e9-97bd-d2be19f7d830.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](5f3acff4-0584-4adc-b62e-de621d640bea.md) · *ft*
+- [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](5f78404d-813c-4ab6-82c7-dfcd7cc2fcec.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](6377f9e5-7c42-44e4-817d-1a4bd854958a.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](6865fe41-a99d-4b7b-8101-dc31807f7ccb.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](7624af3e-13c6-44fa-b80b-5eb18b76086a.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](78a6961b-b443-4a5f-8cf4-a809ba9d6ddb.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](7c371160-dfb6-45a3-998b-53b5bb69768e.md) · *ft*
+- [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](84c68a74-1867-4751-8ba1-47b8dae5c310.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](8869a5d2-9f51-445f-bb08-689d7fefd6ed.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](9ae48305-7db7-4656-8d7d-7462600f6378.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](abcad212-0ff5-4ac9-803e-b227f055a972.md) · *ft*
@@ -132,3 +151,4 @@
 - [Letter: Why do richer states suffer wider gender health gap?](53c1f308-feb9-4eca-aa87-6e5ea4d8ea9d.md) · *ft*
 - [FT Crossword: Number 17,722](190134e5-7a58-4c7e-9ae1-ec0bc08a0852.md) · *ft*
 - [Letter: The reason Keynes argued for an active fiscal policy](b8c851d5-15d7-4c22-a5b6-d1f8cd866532.md) · *ft*
+- [Letter: Study of political economy — now that has real impact](1c57191b-0108-4f50-814a-4b09cc93b4de.md) · *ft*

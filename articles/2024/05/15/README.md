@@ -1,6 +1,6 @@
 # 2024-05-15
 
-74 articles · [May 2024](../README.md)
+101 articles · [May 2024](../README.md)
 
 - [Letter: Not for universities to take moral or political positions](b69a123b-c157-444e-8054-3934fc53d693.md) · *ft*
 - [What Japan’s most profitable policy experiment can teach us](2d66e190-3845-47ac-a764-2c5034a94cf4.md) · *markets*
@@ -10,28 +10,40 @@
 - [China’s SMIC warns of fiercer price war for less advanced chips](935f2102-60a9-40cd-89e1-dedabafe6191.md) · *technology*
 - [Mass sick leave tests Tata’s overhaul of Air India](666d863c-053a-4143-8a7c-f2d69b557b5b.md) · *ft*
 - [YouTube blocks videos of Hong Kong protest song deemed seditious](431440e8-0db7-4266-a65d-17f13d2bc405.md) · *ft*
+- [Dispatch from Omaha: Berkshire after Warren Buffett](7585b499-c092-46f9-81ea-b0da3521f982.md) · *ft*
+- [Will investors buy Anglo American’s break-up plan?](51bd17e1-a051-4c61-9d95-a1e328f76342.md) · *ft*
 - [Belo Horizonte looks to tech and quality of life to revive spirits](792be2a4-2ad1-44f4-a582-9f9ffa4251b1.md) · *ft*
 - [Brazilian niobium carves out an energy niche](486100f4-5016-4bc4-b5a8-cd4ef9a19181.md) · *markets*
 - [Brazil’s lithium makes its presence known with silvery-white promise](944c61c5-a5f7-42ae-909e-f45eb9dd0f70.md) · *markets*
 - [Brazil’s Brumadinho dam disaster reverberates for mining industry](16b6d5a6-761a-41fd-935f-6b4e11cad32a.md) · *markets*
+- [How to crack the economics of EV charging](0916ea6f-61f9-49f6-a3c8-39ea904ec221.md) · *ft*
+- [Yuja Wang: The Vienna Recital album review — superb accomplishment](4a988479-bffa-4de6-858e-739fc6a8a9a0.md) · *ft*
 - [Northern lights: more luminous treats may lie in store](80b6e1e0-d051-49a4-88bb-e79f140d0198.md) · *ft*
 - [One&Only arrives on Kéa, the Athenians’ island hideaway](7b2b3681-b5d5-4298-b670-33fad224cd6e.md) · *ft*
+- [US encouraging Arab states to join multinational postwar force in Gaza](063e4b92-753a-4c9a-bbd4-e1ed40d20c62.md) · *ft*
 - [China-Russia: an economic ‘friendship’ that could rattle the world](19eb54ba-f6f7-48ba-a586-b8a113396955.md) · *ft*
 - [Blue Ruin by Hari Kunzru — when artists and capitalism collide](cfc54b13-a644-48e1-8adf-a4a0657aeb8b.md) · *ft*
 - [Joe Biden and Donald Trump battle to prove who can be toughest on China](3d4608a3-7a5f-42ab-86b3-b4a2adbf0e63.md) · *ft*
 - [Al Moudira, a legendary Luxor hotel, is reborn](7703dbea-f36e-4ae1-88a7-bad45240330e.md) · *ft*
+- [EU rebuffs UK attempt to continue collaborating on nuclear fusion experiment](12cf843a-184d-4e50-8818-a57e12464276.md) · *ft*
 - [Private equity’s capitulation is delayed, not cancelled](6b8d8b4f-b023-45a2-b202-7efba6470d04.md) · *lex*
+- [New visa rules force HSBC and Deloitte to withdraw UK job offers](0ec554b3-8f93-463c-b6b2-c21c442a5d19.md) · *ft*
 - [Transcript: Dispatch from Omaha — Berkshire after Warren Buffett](3363d26d-bbf4-4f22-9001-6005ec1b5001.md) · *ft*
 - [FTAV’s further reading](5f6950fd-feba-4231-be21-0f60fe76abbc.md) · *alphaville*
 - [Dutch coalition talks reach deadline as far right seeks power](3da0f3ac-6f46-46c2-923f-f503c1ee0154.md) · *ft*
+- [A debt crisis at the economy’s edge](8b935a91-725a-4c3b-b03a-962ab6bc37f8.md) · *unhedged* (markets)
+- [Raspberry Pi prepares for London listing](6d846a93-030a-4106-b045-d74a216493b0.md) · *markets* (equities, technology)
 - [Small-caps: Part Deux](32fb567e-054a-4e8f-8b1b-4bad179c4345.md) · *alphaville*
 - [Burberry warns of tough first-half trading as profits fall sharply](a870108c-8e4f-4e8a-a0a1-c97c823804b6.md) · *ft*
 - [Uber’s food delivery buy should serve up more consolidation](bd48cba9-c368-4343-a9c8-e4fd7391bf66.md) · *lex*
+- [University finances are in dangerous territory](b56f5601-6d99-4835-8ab8-d3058cc70d78.md) · *ft*
 - [EU asks member states to accept severely ill Palestinians from Gaza](b5898c23-0800-4b21-9f40-37b5fbbdb100.md) · *ft*
 - [Bridge: Use of a constructive signal at trick 1 could have prevented defensive disaster](25ea249e-41a8-4ce8-89b8-3a5fc3b82ac3.md) · *ft*
+- [Satellite images show Gazans forced to cram into Al-Mawasi tent city](07202a13-08fd-4a27-b612-50927561b4c5.md) · *ft*
 - [America is pulling up the drawbridge](97024f02-c830-4e18-a8cd-4e7b79cbc3b6.md) · *ft*
 - [Can Climate Action 100+ bring back its defectors?](6ae809be-2b87-48e9-bac2-d243155fbb49.md) · *markets*
 - [Undue Burden — the reality for women in post-Roe America](19bbdc58-dec4-44f2-8e65-184ba5cd0ca8.md) · *ft*
+- [The Beast director Bertrand Bonello: ‘The question is how not to give in to fear’](662c4861-f3a3-41e6-a613-6556ee640af3.md) · *ft*
 - [Five stars for People, Places and Things — Denise Gough stuns in blistering addiction drama](0f5a6f02-e88b-45c8-9a00-8880b5f9c2cd.md) · *ft*
 - [Geely’s US float is self-driving](d638a0d8-2d5b-4d0c-ae12-2c6ea9d5c6c7.md) · *alphaville*
 - [Low oil prices can’t stop the crude tanker boom](ba1b15e4-c1b3-4abd-adb8-c5c673a2d335.md) · *lex*
@@ -41,6 +53,7 @@
 - [Graduate visa route has limited effect on UK skills base, migration adviser chief admits](8cac547e-5803-4ca0-8f65-db7861df8810.md) · *ft*
 - [Lawrence Wong sworn in as Singapore’s prime minister](ac123050-af07-4119-8f36-e7c92487cf52.md) · *ft*
 - [Slovakia’s PM Robert Fico injured in assassination attempt](3508cf1b-2b5f-4cfb-b287-6b41c3641afc.md) · *ft*
+- [Olivia Rodrigo embraces energy and imperfection at the O2 Arena — review](66ddaa73-d950-4133-9746-9fd5e492a037.md) · *ft*
 - [Royal Mail owner ‘minded’ to back Daniel Křetínský takeover bid](ab12233a-0fc2-4da0-b99c-1a3565c196d6.md) · *ft*
 - [PolyAI secures near $500mn valuation in boost to UK’s AI ambitions](928a22ba-1d04-4865-b854-5ebc5e53ea61.md) · *technology*
 - [Raspberry Pi’s IPO should prove a tasty mouthful for London](3aa0b9ad-ab9f-4ec4-8d9a-99c8838f582e.md) · *lex*
@@ -55,24 +68,38 @@
 - [Google turns to AI to protect users from mobile phone thefts](74c4405a-ecba-4dab-82f4-ca5dc098f281.md) · *technology*
 - [EU under pressure after US levies tariffs on Chinese goods](31575d29-1945-4a90-8640-04967e1d1b2f.md) · *ft*
 - [England’s universities face ‘closure’ risk after student numbers dive](8d85daa4-fb39-4fdf-9ffe-e1599e87bce0.md) · *ft*
+- [Israel’s defence minister lambasts Benjamin Netanyahu over lack of postwar plan](a0d35f2b-dd48-44ff-a2fc-868a49ff068a.md) · *ft*
+- [FirstFT: Investors pull money from Starwood $10bn property fund](4e2ae6a2-ecd7-4781-8e07-3004c4c680f6.md) · *ft*
 - [The Girl with the Needle — Scandi-noir fairytale lavishes on the gloom](3f26aa23-b2f9-443b-a094-1899d606f0b2.md) · *ft*
 - [Berkshire Hathaway reveals secret minority stake in insurer Chubb](301b608d-b9f2-42bb-9e31-3350339ce4a6.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](225fa072-bf68-432e-93de-92284ae8f208.md) · *ft*
+- [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](29cdd604-cb3b-46f7-a08f-969931b6ba13.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](2aef7053-d7a0-4db7-a4c9-697794327e94.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](3904b9b9-6887-4220-ba1f-01e9550de0c4.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](3fb04841-d10f-4c3e-bbbb-43e49d371f94.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](4e0f7ef8-c23a-4f6a-8384-a63c2f42c94c.md) · *ft*
+- [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](4f49ec67-146a-4ac9-b1f9-f75a14875f0e.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](55a56cae-9e05-49eb-8c91-6d97fbb06312.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](5b870f7e-6cfd-4823-b87f-8b759497872b.md) · *ft*
+- [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](62b333c5-d70a-4f24-a7e4-52e14af6e8fc.md) · *ft*
+- [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](6446b2b8-c644-4c31-8cb5-3e09f4a3fa26.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](660e1a35-c3c6-4830-adb0-d89adf83eedf.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](6ba6af00-9884-45b1-b9b0-0dfa00813886.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](6d04da8c-cd94-48db-a9fa-6b226ebdb42c.md) · *ft*
+- [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](739b516d-07b2-4109-82a8-d34addcee505.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](85b2d515-4753-4fd4-9a39-9182184f78d9.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](8f9655a6-bb74-4c47-87be-f938680972d0.md) · *ft*
+- [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](95bc0933-8d26-4bfd-823b-b836d3e1bb6a.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](993a0172-069d-45b1-96b2-d46a205c1389.md) · *ft*
+- [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](9a1f451b-9ec8-4541-b633-f611a2ae48eb.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](a3fd80bf-dedb-412a-8d49-7709b1550940.md) · *ft*
+- [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](aec5b1ac-392c-449b-874f-c8857f3af09f.md) · *ft*
+- [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](b5b07e91-2fe3-49ec-89b3-967772f78735.md) · *ft*
+- [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](b9a4227f-a569-40c5-a444-fdf272c8b72f.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](c27ae2c3-6d7b-4872-932c-09b46717ff7f.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](c62db580-9742-43ff-a74c-4e40f5922e35.md) · *ft*
+- [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](dd5a2309-4e1a-4133-891b-c8ae6d13fbe8.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](df387ed0-ea18-4a63-981e-8e25679fc01f.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](f7daca36-5340-41aa-bed6-8a0b375c3778.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](fd6d3e7c-4d3b-4f13-8ce0-a18befefce44.md) · *ft*
+- [FT Crossword: Number 17,736](4b3b8c25-bd0f-4dbb-b654-51234cdc3709.md) · *ft*

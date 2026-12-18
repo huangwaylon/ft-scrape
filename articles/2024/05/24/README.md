@@ -1,38 +1,88 @@
 # 2024-05-24
 
-34 articles · [May 2024](../README.md)
+84 articles · [May 2024](../README.md)
 
 - [Letter: The ageing ‘problem’ has a climate change upside](c22d3e58-a070-4ef0-af59-367cf363627c.md) · *martin-wolf*
 - [Letter: Risk aversion checklist for any incoming government](85a30538-8a7b-4385-88ec-f1f7bf3c88ce.md) · *ft*
+- [Letter: Shaken but not stirred by convertible bond analysis](10418f0e-669b-4716-895c-8e59ecbac3a0.md) · *ft*
 - [Modi rival freed from jail shakes up India election campaign](51282389-42b4-488c-803b-ec2f40bd43db.md) · *ft*
+- [Japan blocks view of Mount Fuji after local backlash against tourist hordes](f0ab9927-2bbc-43f8-95eb-0de7bc61ce47.md) · *ft*
+- [Donald Trump woos reluctant New Yorkers in Bronx rally](ae136277-8f52-46fb-9ac3-c7f4ff56fccb.md) · *ft*
+- [Business school teaching case study: Unilever chief signals rethink on ESG](1d685544-abaf-4b32-9da3-6dbb5ed97d3b.md) · *markets*
+- [Where the value investing strategy still works](57d0b9e8-540b-4c03-bfb4-11882cb1f4c0.md) · *markets* (equities)
+- [The detours on memory lane](cf6322fa-6fde-41ed-b73c-3fdc6aadb64e.md) · *ft*
 - [Opera singer Bryn Terfel: ‘It’s like Nessun dorma. You can hear a sigh of pleasure in the audience’](5a9e92ba-c568-4859-9d23-d9594dc332dc.md) · *ft*
+- [How red Texas became a model for green energy](ef2f6f8e-60df-4ccd-8c4f-ef5cd0eb3176.md) · *ft*
+- [EU capitals demand crackdown on €14bn food pricing ploy](0ea5410f-da90-42dc-8be4-62bbdbd47762.md) · *ft*
+- [How to throw a lavish party (without wasting an extravagant amount of money)](e90813a5-428b-41b5-89ef-5b9d42633cd1.md) · *ft*
 - [Perfumer Jacques Cavallier Belletrud’s guide to Grasse](c694f27d-e37a-4102-b87e-596be38b6fc8.md) · *ft*
 - [Has Europe already reached its demographic tipping point?](71a515d9-e473-48b6-a6a0-bf839d1bb41e.md) · *ft*
 - [Iris Knobloch, the Cannes boss facing up to France’s #MeToo moment](4c2da22c-c02b-4059-94aa-06d47e430490.md) · *ft*
 - [Pair of major European banks backs away from oil and gas bond deals](b0f32049-720d-4e73-a337-ee2012b56c5a.md) · *markets*
+- [Copper price to rocket to $40,000 a tonne, says top trader Andurand](725234a6-9e6f-4a4a-9406-2bda667ca511.md) · *markets*
 - [It’s ‘time to break up’: DoJ sues Live Nation](e0dde4b0-667d-48ea-a743-70929df62ef1.md) · *ft*
 - [Billie Eilish still doesn’t care, and it’s still working](b4e92704-3bc9-4600-91f2-7b1014c9ca64.md) · *ft*
+- [G7 finance ministers mull plan to issue debt backed by frozen assets](985dda14-6d29-4255-8f6b-534d45283a9c.md) · *markets* (equities)
 - [Market calm hides a sense of unease](6254b981-a7c2-481d-bfef-ecc06e6a80f8.md) · *unhedged*
 - [Stephen Bird steps down as Abrdn chief executive](d76b7a45-b7aa-4fd8-baf3-2a80e2617fd8.md) · *ft*
+- [British retail sales fall in April as rain deters shoppers](f1f35e41-975e-4709-b6b3-41b5dde4cbce.md) · *ft*
+- [FTAV’s further reading](de7ca6fd-4990-410a-8095-a6a514a3ff8d.md) · *alphaville*
+- [Day 2 of UK election campaign: as it happened](02637cc5-8381-4562-a736-bd579fb7f340.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](5c76f4fd-a656-4424-9bad-2308d0d8e2fd.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](6ff39efc-ce91-4653-bf18-ee37b639215f.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](701164c0-397f-428f-952e-850bd43d0005.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](7b17e7a8-2b2e-41bf-a089-15fa679b5cb0.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](9d8067b9-8c49-4777-b8ba-f5c40ff7f638.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](9df4b3a3-1ac3-4ba1-b657-ee6fea07df88.md) · *ft*
+- [Day 2 of UK election campaign: as it happened](b1be806a-4d4e-45d6-951d-b9057baebd23.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](dfedfe72-6b86-4980-977c-83957ddb6eb6.md) · *ft*
+- [Day 2 of UK election campaign: as it happened](ea78a808-9755-4d70-9838-d15bed254a86.md) · *ft*
+- [Day 2 of UK election campaign: as it happened](ed294291-2997-4c24-a303-cc33fc1c2695.md) · *ft*
+- [Day 2 of UK election campaign: as it happened](f23de795-4f9b-45d2-99ce-b820c2bad836.md) · *ft*
+- [Day 2 of UK election campaign: as it happened](f832a7eb-6b4c-49c5-8f8a-93b8a91c296d.md) · *ft*
+- [China’s PC makers are experiencing an AI revival](197f8263-8fc8-4cc2-a0c2-c0a9b2bc38c7.md) · *lex* (technology)
 - [Alibaba raises $5bn for share buybacks as it warns of AI challenges](1c73370c-e3cd-4150-ac62-d362a0e20110.md) · *equities*
+- [Norway’s oil fund to vote against ExxonMobil in clash over shareholder rights](4af1c28c-1597-41cd-ad3b-92cb6af7ffb2.md) · *markets*
 - [ESG funds are leaking money for the first time](875cd221-0f61-44f9-85e8-463e1156313e.md) · *alphaville*
 - [20 buys for action men and skater boys](9d3c0cec-3e85-4e57-9dca-e9811f120a2d.md) · *ft*
+- [David Rubenstein’s daughter at centre of $80bn Alaska oil fund clash](4e30cea4-bcd8-4b6d-858e-a28fc1897328.md) · *ft*
+- [Romeo and Juliet theatre review — Tom Holland is riveting in brutal but tender production](710b0d9d-d24e-4bc3-9c7d-d762df43b276.md) · *ft*
+- [Farmer Minette Batters: ‘When are we going to take food seriously?’](226c8657-6836-4aff-9d32-8e7886d8e6c9.md) · *ft*
 - [The prisons crisis risks safety and drains funds from the public realm](34a87f02-a66d-433a-8c27-75afdf57f51e.md) · *ft*
+- [Bond funds: a refuge as interest rates fall?](6648242b-5b66-4be8-ab30-5a02aa533a28.md) · *markets*
+- [FT Weekend Quiz solutions](e53df4ed-5b31-409b-bb66-8d89f48e2860.md) · *ft*
+- [FT Weekend Magazine Crossword Number 692](212b8c14-8712-4cf6-90b9-e2d3ca659394.md) · *ft*
 - [FTAV’s Friday charts quiz](511b143d-a4be-4417-a450-edfd30ba8621.md) · *alphaville*
+- [Bring it on! Election 2024 kicks off](51377b64-f713-410b-91bc-781da1197478.md) · *ft*
 - [Amendment to UK media ownership law hit by parliamentary ‘wash-up’](85eed9ae-b8dd-490c-86aa-6344dbe5313e.md) · *ft*
+- [What Google’s antitrust cases mean for democracy](bfbec50e-87cd-4e24-a7b6-fd25cfcdd9cd.md) · *ft*
+- [The election campaign suffers from an optimism deficit](59758abb-4642-4d0d-b800-e5cfb95b2a5f.md) · *ft*
+- [Eli Lilly chases $100bn weight loss drug market with $5.3bn US investment](071775f4-b0a9-48c1-a4ac-b6f631d83308.md) · *ft*
 - [Top UN court orders Israel to halt Rafah offensive](ce9c86dc-7e45-4f88-935f-bd72bdd0e473.md) · *ft*
 - [Altcoin ETFs, stake houses, and tail risk in the crypto-circular economy](38f0a256-55a3-449f-a1e4-7a586d0424e8.md) · *alphaville*
 - [London’s junior lawyers deserve their £150,000 pay](4079e175-ed53-44ac-a715-cf376ac2e293.md) · *ft*
 - [British-Chinese bitcoin money launderer jailed for over 6 years](45071887-c9ab-483b-b63d-c2f41711cd5a.md) · *markets*
+- [Abrdn needs fresh thinking to stand a chance at revival](07d347f8-baf8-447f-b220-a3d7c2e23fed.md) · *markets* (lex)
 - [Most UK-focused pension funds lag behind index tracker](699de0aa-1deb-47da-8e20-f36c3ba03d84.md) · *markets*
+- [The champions of the Chelsea Flower Show](158cfe74-0c7c-4e68-ab37-2d758c53e037.md) · *ft*
 - [The limits of ‘unlimited’ leave](5ea7a672-78dc-4d71-aa5f-a2adee8abec5.md) · *ft-view*
+- [It’s time to let shareholders choose the CEO](1803baa8-4e0a-4ff0-be69-4fba845be5b0.md) · *ft*
+- [Scarlett Johansson, the Hollywood star taking on OpenAI](212c396f-593b-4576-8773-ea650b3455c5.md) · *technology*
+- [Directors’ Deals: Balfour Beatty boss cashes in](450921c0-7206-4635-8f3e-505849623e3c.md) · *ft*
+- [Taiwan in political turmoil as China steps up military intimidation](5fdb360d-bdf0-4de0-acf1-c6e17f203cd6.md) · *ft*
+- [Google’s AI search tool tells users to ‘eat rocks’ for your health](13b5b637-f2bb-4208-bed4-2fa760adfb7f.md) · *technology*
+- [Michael Gove and Andrea Leadsom join pre-election exodus of Tory MPs](0e9ead99-d836-4459-bc03-633b397f58c2.md) · *ft*
+- [How a bet on Everton engulfed a football investor and its financial backers](d0b2eae1-0369-40a3-b6f8-73df5a1bc2a9.md) · *ft*
+- [Keir Starmer: ‘lucky general’ or hard-nosed political operator?](443ce03f-5356-45f4-84a7-8cd9da058c85.md) · *ft*
+- [The feminisation of wealth management is coming](b08a5699-4402-4a74-a5e7-502ea318ad3e.md) · *markets*
 - [Sunak bets House on presidential-style campaign](3017ba0e-0667-4e35-840f-216d4ce1cea3.md) · *ft*
+- [Silicon Valley elite warms to Donald Trump](341376d4-1f29-4cd4-97a9-40e1b02aa722.md) · *technology*
+- [Letter: Luxembourgers take pride in Grand Duchy moniker](4befe979-126b-4d62-82e4-edf4288cea6a.md) · *ft*
+- [Letter: A racing bicycle seat on the end of a slender pole](c563877e-cf55-401e-a672-75904a5f2ea6.md) · *ft*
+- [Letter: Shot across the bows from paying Cunard passenger](5f0754cb-7661-455d-a073-0fba31f3667f.md) · *ft*
+- [Britons opt for staycations over May holiday as cost pressures ease](968e465d-9487-491f-a7cb-2ef79e7bd559.md) · *ft*
 - [Letter: Hattersley’s quip about Thatcher and the weather](4c56fff8-3f15-45ff-b520-917625a955df.md) · *ft*
 - [Letter: Paris Olympics aims to attract young fans too](493a9b3e-27b8-42fb-aebc-30fd5f6e238c.md) · *ft*
+- [Blackstone chief Stephen Schwarzman backs Donald Trump](c0cab874-2a84-493e-af48-6ec0aec0e560.md) · *ft*
+- [Europe’s crackdown on air pollution found to cut heart disease deaths](3503bae3-3cbb-40e5-9497-39ec23599ea5.md) · *ft*
+- [FT Crossword: Polymath number 1,284](7ca3c101-2db0-4564-943d-7959923f7397.md) · *ft*

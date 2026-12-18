@@ -1,18 +1,24 @@
 # 2024-04-27
 
-38 articles · [April 2024](../README.md)
+46 articles · [April 2024](../README.md)
 
 - [Divided Bank of England faces political heat over calls for rate cuts](49eb3e63-d97a-4dfa-ae5c-3a633e18fbf7.md) · *ft*
 - [Frank Field, MP and welfare reformer, 1942-2024](16481845-ebfe-4a63-b480-13d2b3cfc8a7.md) · *ft*
 - [Swamp Notes: The Supreme Court weighs presidential power](741282ac-1824-475d-9537-30bd039cd5da.md) · *ft*
 - [House museums #65: Eugene O’Neill](71e6b7ec-5067-4f15-9d9a-bbd5579d120d.md) · *ft*
 - [Writer Jason Okundaye: ‘I have complicated feelings about my university experience’](94a41338-0f1b-41ce-9893-70d7c4a1efaa.md) · *ft*
+- [Gallerist Ales Ortuzar: ‘I wanted to break the echo chamber’](18540b56-94b7-4ae7-ae8b-b81a6fe21ac9.md) · *ft*
+- [Frieze New York 2024](6c17e689-57ff-4732-9c0c-03f0f6a1021e.md) · *ft*
 - [Performance artists defy the market](793d2680-2a31-4658-b483-e07b017011dd.md) · *ft*
+- [Encounters with the Westminster honeytrapper](42dad6d7-fd3f-47e2-8b06-f3d680e5c3e8.md) · *ft*
 - [Artist Amalia Mesa-Bains: ‘I had to be almost 80 years old for this moment to happen’](d36b46d6-97f9-4aa8-a770-11136b5e5219.md) · *ft*
 - [Willem de Kooning and Italy, Accademia, Venice — review: a brilliant, bacchanalian show](a3695b5e-0d96-4e14-9fc3-589015de78b9.md) · *ft*
 - [How to start a conversation](51d63afd-429a-4de7-9fa6-162fe0314728.md) · *ft*
+- [What new aid really means for Ukraine — and for Putin](b346bcde-a9b0-47e4-bfc9-d507a91dfbdc.md) · *ft*
 - [Curator Matthew Higgs: ‘People have become fatigued by huge art fairs with hundreds of galleries’](2597510a-fb59-44ce-885b-ee0ad18168b7.md) · *ft*
+- [Director Rose Glass on love, disgust and Kristen Stewart](ca8b6e3c-5e34-44d7-9cfb-3bf13dc44acf.md) · *ft*
 - [The Sancerre success story](5f79a32b-5b6e-4eb1-a80c-3dc1d4adc70d.md) · *ft*
+- [The tale of Beatrix Potter and Mr McIntosh](5632db3a-06e8-459e-b8a4-364eeea892e9.md) · *ft*
 - [Richard Gadd, the ‘Baby Reindeer’ comic confronts his past](ef4171d1-35cb-4593-bd56-53237906fd70.md) · *ft*
 - [Could the white sands of Denmark give the Med a run for its money?](1bed7cee-14d4-464b-a71c-5cafe4a978fe.md) · *ft*
 - [Forget anti-ageing, get the basics right](a77dbb39-9aef-4da4-b3eb-f17a01ddb2ff.md) · *ft*
@@ -39,4 +45,6 @@
 - [Europe’s hard-right parties differ in important ways](8b88f81f-34cb-4bcc-8560-f4cfa7ef7ce2.md) · *ft*
 - [US stocks rally could falter in face of strong dollar, warn analysts](f8bd6ef9-43b9-467d-bc19-3e37db8a8799.md) · *markets* (equities)
 - [Mexico trade deal threat poses risk to prices of US pick-ups, warns Chrysler boss](c79cb87b-0a85-4992-9fc5-8a8dde4244d2.md) · *ft*
+- [Aircraft seat shortages hamper airlines’ efforts to upgrade planes](b07ee882-5058-4098-8ae5-1667ce63a130.md) · *ft*
+- [Investors bet global central banks will be forced to delay rate cuts](123dd179-baf5-4f15-b979-c12b0695c33d.md) · *ft*
 - [Tory Dan Poulter defects to Labour](e84c79ff-09b0-49ef-a139-7aac6e866a2c.md) · *ft*

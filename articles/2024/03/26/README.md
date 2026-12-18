@@ -1,6 +1,6 @@
 # 2024-03-26
 
-152 articles · [March 2024](../README.md)
+155 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,690](d11464ca-0b0e-4b6d-9f69-5cfe2ae6abfb.md) · *ft*
 - [Letter: CEO offers to take a look at his lordship’s heat pump](48af74d2-8654-4e29-bbdd-3b1b36d882f5.md) · *ft*
@@ -10,6 +10,7 @@
 - [Letter: How advocates for climate action can hurt their cause](2c42f5c0-affb-48f2-b211-979e1ed62544.md) · *ft*
 - [Letter: Don’t make African farmers bear the brunt of EU green policies](e5f601aa-fc25-4603-9641-b0139e97b9d5.md) · *ft*
 - [Who gains from India’s endless election?](280e7d9a-f9a2-41e8-8796-2f4ace8a4c64.md) · *ft*
+- [China’s solar billionaire feels the heat as sector faces upheaval](94aad588-7e33-41a8-9ad5-ffe12e283ef3.md) · *ft*
 - [Japan relaxes defence export rules to allow sales of new fighter jet](2463b935-f1f6-4b9f-827f-70c95dad4e03.md) · *ft*
 - [UK faces difficult and expensive choice over ‘essential’ nuclear deterrent](b28ae2f3-9f03-4246-9dd6-fe6ffa011cc3.md) · *ft*
 - [Russia supplies oil to North Korea as UN sanctions regime nears ‘collapse’](df23a473-ea0b-4882-be19-048ae0d501d2.md) · *markets*
@@ -36,6 +37,7 @@
 - [‘Starkly fraudulent’ Scottish scheme revealed in crypto laundering case](71693f9e-d0c6-400b-a0f2-49a73d6aa2cd.md) · *markets*
 - [Marc Jacobs — master of reinvention](0ef87a39-8202-4b98-b852-a5f8ce97e42f.md) · *ft*
 - [‘Humanoid’ robot wave signals change on the production line](613cb2c6-7067-413f-a3cf-747519b407c2.md) · *technology*
+- [Financial services counting on AI for a productivity boost](9ffe888e-2f78-4f59-9536-2e31f5bde8b7.md) · *technology*
 - [The Art of Fashion: the Individuality issue](fb101e1c-2e25-47d9-8784-bffce01e59ff.md) · *ft*
 - [Why Russia was caught off guard](2c7df279-5427-457c-8a37-256928364008.md) · *ft*
 - [Transcript: Why Russia was caught off guard](1d0fcd82-684f-4533-9eee-4a902212e627.md) · *ft*
@@ -50,6 +52,7 @@
 - [Gambling group 888 to change name to evoke](8ae026c3-7cd1-410d-a523-082728fc8c8d.md) · *ft*
 - [Search suspended for missing people in Baltimore bridge collapse](6225f58f-bd1d-44d1-b061-3b6b9ab30d83.md) · *ft*
 - [Bitcoin: not for everyone](425f67ca-c60d-461f-bc12-4f33ec862127.md) · *alphaville* (markets)
+- [Rishi Sunak can scrape some cheer from this by-election](90904b34-fb22-4db9-9bbb-be0bc9f8c297.md) · *ft*
 - [Bellway chief says housing market ‘on the road to recovery’](21811b07-1c89-40c6-a5dd-248c4b6ea3f2.md) · *ft*
 - [Larry Fink warns retirement crisis looms for ageing world population](38fcdd1f-481a-44b8-8f0d-e1c0a39cdc55.md) · *markets*
 - [French budget deficit overshoots target to hit 5.5%](70c0f50c-2a47-42de-9f52-8dcc257c3229.md) · *ft*

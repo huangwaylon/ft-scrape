@@ -1,0 +1,24 @@
+# 2024-05-25
+
+20 articles · [May 2024](../README.md)
+
+- [Hunt jokes ‘Vote Labour’ as Lib Dems chase top Tories](6ced7950-8cf6-4564-9083-3a815231e0ea.md) · *ft*
+- [If you build it, will they come? The £8bn regeneration of Brent Cross](4eff8457-c95d-4ba0-8752-5c968cc3299a.md) · *ft*
+- [Investment theme du jour: don’t overthink it](348edc39-eaaf-4978-a265-afa882d1b489.md) · *markets* (equities)
+- [Why institutional investors are ploughing cash into farmland](0298dc50-a5aa-4f6b-a540-915fe4ab8d02.md) · *lex*
+- [Preppers, rejoice — your time has come](34e9e5c8-bf6d-4af4-afb8-a19fa8bd9281.md) · *ft*
+- [UK gaming industry: winning friends](3bae6c74-dee6-4cc5-9b8b-fcd22d7b8382.md) · *technology*
+- [Rishi Sunak and the conservative dilemma](b68d5861-49c3-41b3-9137-77dde3ec5114.md) · *ft*
+- [Labour should break fiscal rules to fund energy transition, says Greenpeace](4c42c440-7767-4179-b872-380587143552.md) · *markets*
+- [Confessions of a recipe ghostwriter to the stars](aeb714f4-a0a4-4a3c-8769-338d3f021e62.md) · *ft*
+- [How to make (almost) any cake](f008f880-3d22-4bb3-861f-dae53dbf825d.md) · *ft*
+- [Matisse and Ellsworth Kelly, Fondation Louis Vuitton review — a smart pairing of colourful masters](b3432539-36b0-4319-bee6-aa8e5a2321ba.md) · *ft*
+- [A crash course in better baking: Ella Risbridger meets Nicola Lamb](edc21225-af7b-4665-96f2-cc5696328a4b.md) · *ft*
+- [Swamp Notes: Can you trust the polls?](d87637ab-d578-496a-90b3-b046ed75ec85.md) · *ft*
+- [Food & Drink summer recipe special](166e71f5-6057-452f-8367-c47adb4e298c.md) · *ft*
+- [🎧Podcasts for the weekend](014fb8cc-f711-4ca4-a3d8-a92b75b6f6c1.md) · *ft*
+- [Donald Trump, the limits of justice and other takeaways from the ‘hush money’ trial](35223a6a-a3a6-4e33-b7e6-965e817346b1.md) · *ft*
+- [HTSI editor’s letter: how to get your viral kicks – from Topjaw to Oaxaca](f6a432ac-74b7-4a07-97f0-18b81d262cda.md) · *ft*
+- [Women’s football boss Michele Kang: ‘I want the next generation to compete on an equal playing field’](b7bb32ea-44ef-49cb-bf72-b78f6cffb1be.md) · *ft*
+- [Tesla investors advised to vote against Elon Musk’s $56bn pay and Texas move](8d823cef-543a-4d33-afa0-c68f081842d1.md) · *technology*
+- [Sunday Number 43: News Puzzle](7772d460-3e78-4b48-a478-a15872b03b0a.md) · *ft*
