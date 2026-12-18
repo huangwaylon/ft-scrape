@@ -1,6 +1,6 @@
 # 2024-07-05
 
-121 articles · [July 2024](../README.md)
+126 articles · [July 2024](../README.md)
 
 - [Letter: Case for neighbourhood EV charging infrastructure](7140ddd0-77e9-4f6d-a81f-67b06d80f4c8.md) · *ft*
 - [Letter: Refreshing read on region too often in news for coups](3a6cd950-4c6c-4be9-9598-9e1a3a01aa47.md) · *ft*
@@ -11,6 +11,7 @@
 - [Letter: Voluntary carbon markets will not solve the energy transition](d9cc8bc2-ee7c-426b-a0cd-4defea6b2270.md) · *ft*
 - [British voters decide future political landscape](78522f69-c810-4286-afb2-7eed9b7a2813.md) · *ft*
 - [How time caught up with Britain’s Conservatives](de2aa98c-e657-4491-b629-bdff50afcb0a.md) · *ft*
+- [Starmer stands supreme but he cannot ignore the Reform surge](197499cf-30fa-4810-8f97-41f60749f519.md) · *ft*
 - [Liberal Democrats return record number of MPs after Tory rout](aba43deb-f8ef-489a-804f-041252e07a70.md) · *ft*
 - [Labour activists buoyed by return to government after years in wilderness](5ac37e28-3054-4f40-901f-280fb8738f44.md) · *ft*
 - [Nigel Farage’s Reform wins 5 seats as it eats into Tory vote](69552cbb-9168-42ca-a28d-44259aa335f9.md) · *ft*
@@ -41,6 +42,7 @@
 - [A relaunch for the Seiko that secretly went into space](c1dd95fe-2a78-4693-9e0f-ac93418719b8.md) · *ft*
 - [Why the EU is outraged over Orbán’s trip to see Putin](c11b7198-8881-4713-b077-32b9b5f98626.md) · *markets*
 - [Historic wins and crushing losses: what happened in the UK general election?](7e191d0a-94d9-413d-9024-296cf0b69722.md) · *ft*
+- [Transcript: Culture Chat — Does ‘The Bear’ still cook?](e8ab2e4e-8f9e-4959-adcd-2111e2e789f9.md) · *ft*
 - [Keir Starmer, the steely incoming Labour prime minister](d7b4e312-631f-4d53-a525-31b2830d2e55.md) · *ft*
 - [Transcript: Labour wins UK election by a landslide](f487e43c-b988-41e7-a992-18ae6f2d875e.md) · *ft*
 - [Labour loses seats over Gaza stance](35d8ec99-5a02-45c8-b902-4fbfcab95dee.md) · *ft*
@@ -59,6 +61,7 @@
 - [Amber Guinness hosts an Italian banquet on blankets at her family home](d8c35ba8-5db4-41bc-a427-86ac6d099d9b.md) · *ft*
 - [The UK’s new electoral map in charts](4f2b5f11-3672-4042-ab87-6b6855113cce.md) · *ft*
 - [Europe’s airlines need Lufthansa-Ita to beget more deals](61edf4cf-1de1-4312-956c-b865e7c3fbfa.md) · *lex*
+- [Viktor Orbán meets Vladimir Putin despite EU outcry](92ca1706-dff8-42ce-8208-d558c1a38532.md) · *ft*
 - [Five stars for Kim Brandstrup’s Echo and Narcissus — myth magically brought to life in dance](db7cebd9-bae9-4a71-ade7-9980cc5b6149.md) · *ft*
 - [Proxy season results show support for ESG efforts continues to ebb](1089ff59-47b9-41a2-83b1-98a205587b23.md) · *markets*
 - [Botched coup attempt in Bolivia highlights deepening political dysfunction](9914da71-55f0-4bf9-b702-1e4d9bb489a6.md) · *ft*
@@ -70,6 +73,7 @@
 - [What Starmer’s clean energy strategy means for investors](9f6c1dc9-7e8c-41a9-ab0a-61d2bf119121.md) · *ft*
 - [‘Ineffectual’ and ‘snippy’: the rapid rise and stunning fall of Rishi Sunak](29f0368f-bd4a-48fe-b6e8-627681605fc4.md) · *ft*
 - [FTAV’s Friday chart quiz](2315a09a-747f-4f83-a57a-c9101501da37.md) · *alphaville*
+- [Keir Starmer enters Downing Street as UK prime minister after historic victory](9ddccaa8-4b63-4a7a-8192-c65b7318c16e.md) · *ft*
 - [Inside the mind of a Nimby](8ca34d7e-e536-4323-af21-bf277c54ffef.md) · *ft*
 - [BBVA investors back €10bn share issue for lender’s hostile bid for Sabadell](3cc62465-8122-49fb-af7f-bf9972bfcd7a.md) · *ft*
 - [Artist Michael Craig-Martin: ‘My big moment is now’](339e19b2-1839-44c2-8767-bf2a5c455184.md) · *ft*
@@ -83,6 +87,7 @@
 - [Elliott-owned Avant Homes makes all-share approach to Crest Nicholson](1c9f0d90-ede6-49d1-a0cd-7b1b46ef42c0.md) · *ft*
 - [US economy adds 206,000 jobs but unemployment rises](0c25b7ab-55ca-4250-bafa-81bdf63d81d3.md) · *ft*
 - [You Tell Us: Voters chose Labour. Now what?](ed01d86a-a543-44d3-895e-82b2f5273f42.md) · *ft*
+- [Olaf Scholz unveils budget after tensions inside German coalition](e72a10ed-d193-4914-8e28-e67689dadd0f.md) · *ft*
 - [Glacial labour market cooling gives Fed no urgency to ease](fb2c2af7-67b5-459e-8cac-21666e4d59fa.md) · *ft*
 - [Will US CPI soften further this month? This week in central banking](ce6fde51-b79c-41f3-934f-b5d181b6f354.md) · *ft*
 - [Amadou & Mariam, Gothenburg gig review — Malian duo inspire love and frenzy](fbbccdc6-0dd9-4e5e-b88b-0546c35923b4.md) · *ft*

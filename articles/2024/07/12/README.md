@@ -1,8 +1,9 @@
 # 2024-07-12
 
-112 articles · [July 2024](../README.md)
+120 articles · [July 2024](../README.md)
 
 - [Letter: Investment trusts have a role in Treasury’s dilemma](e253ad41-6579-44b3-9676-a831bdd20457.md) · *ft*
+- [Letter: Tax on land, not property will help Labour rebuild](8bc61cbc-f13a-4fb4-b958-a9961068fc1f.md) · *ft*
 - [Letter: Biden’s legacy could descend into tragedy](ba6067f9-5a5a-4688-9a22-58058d0c3da2.md) · *ft*
 - [Letter: Honesty is yet to be policy](4c1e423c-669a-40a8-ac4e-37b587d271d7.md) · *ft*
 - [Letter: Ukraine must not appease military dictator Putin](f5ab6114-77ee-4964-9086-224b293f7839.md) · *ft*
@@ -34,6 +35,7 @@
 - [Will summer vibes boost my portfolio?](ad3ba1fb-b3db-4ab8-8889-65098808027f.md) · *ft*
 - [Ethan Crumbley killed four classmates with a gun. His parents were convicted](71860853-f33c-416d-92dd-074e2881da38.md) · *ft*
 - [Forget Sun Valley, this is the hottest invite in business](a99775d5-2715-4ac3-b16e-71286cb31ea6.md) · *ft*
+- [How bad is the crisis at Thames Water?](6087dea0-6ec0-40bd-831e-6a0f9ca91cd0.md) · *ft*
 - [Turkey is back for emerging market investors](3ce5b528-6969-4893-b0c7-cb553668600d.md) · *markets*
 - [Culture chat: Chappell Roan, Brat and pop girl summer](1806337c-122d-4c39-8124-d35762e3f1c3.md) · *ft*
 - [Double-edged sword of deregulation](e39224c6-b88d-48a4-8b7f-49aa75119786.md) · *ft*
@@ -44,6 +46,8 @@
 - [The US had an exceptionally good inflation report. Now what?](8704cee8-3444-4917-96a5-8c08161db9d5.md) · *unhedged*
 - [Taylor Swift vs the Bank of England](96820280-5fe3-4fea-9c15-44cae30a47d6.md) · *alphaville*
 - [Transcript: Culture chat — celebrating pop girl summer, from Brat to Chappell Roan](bc2ed2c9-1397-4d3a-a589-a452a4cb6f3d.md) · *ft*
+- [An all-terrain ultra adventure in Oman](eced8731-2147-4e8c-9254-3e024900690c.md) · *ft*
+- [Architect Eugene Tssui: ‘I would like to have been a benevolent dictator’](c125dae1-5477-40db-8905-610ec08f08ba.md) · *ft*
 - [Labour row over two-child benefit cap presses on, but rebels may force Starmer’s hand](d57084d5-9f89-4056-b223-07ac10c81891.md) · *ft*
 - [The world’s most beautiful tennis courts](767444f6-d7e9-4d6b-ad68-02dd88fddd0f.md) · *ft*
 - [Private assets create an information void where mischief can thrive](070df4bb-b7b3-4b18-b1c0-914111fd397a.md) · *lex*
@@ -56,16 +60,19 @@
 - [EU accuses Elon Musk’s X of deceptive practices over blue ‘checkmark’](9419e3b1-60ab-4bcb-a1ea-30cca911667a.md) · *technology*
 - [Planning an extension for a historic home? Here’s what you should know](43f54e6c-e3ad-4753-b7ef-5328e36ca9fa.md) · *ft*
 - [Tree spirit: the extraordinary life and afterlife of a single poplar](399daa30-9922-429b-9f35-6f31572447d9.md) · *ft*
+- [King’s Speech to include plans for House of Lords revamp](a81686c5-e661-4f00-8045-aa34ed6a890b.md) · *ft*
 - [Japan naval chief to step down after 200 officers punished for misconduct](fa2af60c-4423-47a9-8f54-1b90133dba62.md) · *ft*
 - [Four migrants die in attempted English Channel crossing](6a773bda-9639-4bf9-b39d-744dfcb6046f.md) · *ft*
 - [FTAV’s Friday charts quiz: radically Londoncentric, non-chart edition](d6d5c24d-90c1-4472-985e-2d87cc60756e.md) · *alphaville*
 - [How to travel in style? It starts with packing](b2349b4b-b420-4166-a9e5-ec0c2021ea63.md) · *ft*
 - [Silicon Valley buoys ESG funds](21b4b6a0-d088-4997-a6e9-480a14f3621d.md) · *markets*
+- [Big US banks warn of stress among lower-income consumers](4ee8a3d0-7f69-4c5e-bbc4-df0eb3d13108.md) · *ft*
 - [Unilever to slash a third of office jobs in Europe](2f6afe99-2dc3-4ae2-81a5-35585deec0e9.md) · *ft*
 - [The audacious rise of the Athens Riviera](d80874a7-0b5f-4ab4-b888-7a77690b737d.md) · *ft*
 - [Writer Donna Leon: ‘I don’t want a Lamborghini. I have an orchestra’](563556f8-c236-44fb-ba39-681f39545c67.md) · *ft*
 - [Keir Starmer’s debut on the global stage](e2dc7d82-635c-40ac-bae2-329e6a079bcf.md) · *ft*
 - [FT Weekend Quiz: Gilbert and Sullivan, ‘Happy Valley’ and Greggs](1b3499b2-d5c4-40a3-b5cf-9dc36890af59.md) · *ft*
+- [The return of crypto venture capital](2f056417-fbb1-4c72-aca0-640930731b1f.md) · *markets* (technology)
 - [FT Weekend Quiz solutions](91b28d79-d78f-402c-ab21-3373e8b12b2c.md) · *ft*
 - [FT Weekend Magazine Crossword Number 699](b00a1d96-36ba-471c-bfa1-bdecef8e8511.md) · *ft*
 - [Amazon launches anti-union charm offensive ahead of UK workers’ vote](ab9d9a7a-4d21-4ee5-a1bc-ca394a61ad0e.md) · *ft*
@@ -103,6 +110,7 @@
 - [Letter: When in Rome . . . (well when in Padua, actually)](14b316ba-f340-4189-964f-550c8b9d1b3a.md) · *ft*
 - [Letter: Mozambique wildlife park may be model for others](67076965-6a8b-4452-9907-6717cbb24d94.md) · *ft*
 - [Letter: Case against downsizing in far-flung family relations](712d7be2-103f-4e3f-8374-7cf122a2228d.md) · *ft*
+- [Letter: German-Jewish art dealer reinvented his life story](267f539b-a7c0-4b24-b1fb-000a1189d7d2.md) · *ft*
 - [Letter: Whatever happened to that honeymoon period?](433ca12b-baef-4045-8bf6-4237d6595ece.md) · *ft*
 - [Letter: The ubiquity of Mr Bean and the Spice Girls](f260ec46-e499-4869-b61f-9a87b9a86f0e.md) · *ft*
 - [Letter: How Dutch far-right leader saw cabinet picks unravel](cc8ca456-f4c2-4a8e-8984-5ccd72a4252f.md) · *ft*

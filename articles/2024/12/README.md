@@ -1,6 +1,6 @@
 # December 2024
 
-217 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
+224 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -33,8 +33,8 @@
 | [2024-12-04](04/) | 13 |
 | [2024-12-03](03/) | 9 |
 | [2024-12-02](02/) | 11 |
-| [2024-12-01](01/) | 1 |
+| [2024-12-01](01/) | 8 |
 
-**By section** (an article can be in several): alphaville 61 · equities 59 · lex 51 · ft-view 20 · unhedged 14 · martin-wolf 9 · gillian-tett 3
+**By section** (an article can be in several): alphaville 61 · equities 59 · lex 51 · ft-view 20 · unhedged 14 · martin-wolf 9 · (none) 7 · gillian-tett 3
 
-**By source**: listing 217
+**By source**: listing 217 · sweep 7

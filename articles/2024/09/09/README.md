@@ -1,40 +1,60 @@
 # 2024-09-09
 
-91 articles · [September 2024](../README.md)
+153 articles · [September 2024](../README.md)
 
 - [Correction: Char­ac­ter.AI](00ea024d-fd99-4639-828c-db9c8f2aa65f.md) · *ft*
 - [Letter: Read­ing and opera I felt was bet­ter use of my time](8b2e389b-0b82-4c0c-898c-3cfbf8ccd51f.md) · *ft*
 - [Letter: Repur­pos­ing gas pipelines for hydro­gen will be costly](da2fde7d-3fb3-4eef-bed3-eab9fa4f4476.md) · *ft*
 - [Letter: Unques­tion­ably a pos­it­ive move by new gov­ern­ment](a6d2beb3-ae86-4369-9817-39f8a5564b5e.md) · *ft*
 - [OCI hits $11.6bn in sale proceeds with disposal of methanol unit](87b439b0-a564-46c4-9656-0b4aace2aac5.md) · *ft*
+- [Weak China prices boost deflation fears](bedb7f02-6ba2-4ccc-9ad6-a29ac06e5d98.md) · *ft*
 - [Circle K owner still wants ‘friendly’ 7-Eleven deal after $39bn offer rejected](ada84157-4bab-4cb1-8970-eea35097686c.md) · *ft*
 - [Out of a job but not ready for the golf course: how about joining a board?](7717c77c-2035-4269-a76e-5c0d88a6b964.md) · *ft*
 - [Letter: Church build­ings play role in com­munity resi­li­ence](4e28e0d3-7d4a-4242-9a68-fdbbb5044339.md) · *ft*
 - [Letter: Why mar­ket tur­bu­lence is not like 2008 down­turn](ff43207a-7991-4632-86f2-c8cb6ad520f5.md) · *ft*
+- [Letter: Fas­cism takes many forms, and not all are rightwing](e52271db-210d-4dfa-afc0-c59d71c58635.md) · *ft*
 - [Letter: Labour’s cap­ital gains tax hopes look illus­ory](c9533a38-8ecd-4604-bb56-e460b2f16378.md) · *ft*
 - [Tesla’s EVs stall in China](3d464e54-f135-4a54-a7a1-db927c74c3ba.md) · *markets*
+- [Arabic pop is going mainstream, and we love it](6623bc56-c47a-41a9-93cf-77848dbc5443.md) · *ft*
 - [The South African bus chief taking a stand against ‘mafia’ demands](5ea9c023-8b1e-4191-afbe-3dc00727fdc2.md) · *ft*
+- [Europe must push for low CO₂ bread, says fertiliser group chief](71f4e558-575c-44a8-9f8c-99cd57b98c6d.md) · *markets*
+- [Is the market made by Michael Milken turning full circle?](37a6a1cc-1c0b-405d-a602-bd7cc9109f42.md) · *markets*
+- [Will Gregory: in love with the sound of synths](9a987884-4e23-4c80-9add-691cecec6331.md) · *ft*
 - [Anglo faces uncertainty over coal unit valuation after Australia mine fire](8d86aaeb-0ef3-412e-93c3-701680dc760c.md) · *ft*
 - [Is red tape strangling Europe’s growth?](4e8e6cde-d0ce-4f0a-a7ea-1c913d4dad50.md) · *ft*
 - [Best new crime books — from an Icelandic cold case to injustice in Trump’s America](1ce59d00-5a4d-481b-9402-396d66ba4fd0.md) · *ft*
 - [Bangladesh warned over ‘unsustainable’ $500mn power debt due to Adani](176b6884-8e69-47ee-990c-c78a26793d7c.md) · *ft*
 - [Volkswagen’s $5bn Rivian tie-up prompts dismay at software division](b861e949-76a2-4782-9c74-947dfb56b41a.md) · *ft*
+- [We need to know where the risks in supply chains really lie](e8a94c4c-da26-4f09-b8cd-e1008a193615.md) · *ft*
 - [Did Furby toys spy on us in the 1990s? — podcast review](cf82e0c7-1e55-4e1d-a2b8-0032406f9791.md) · *ft*
 - [Make homes affordable again](babc4862-504d-4143-a89d-714336004e01.md) · *ft*
 - [Creative industries demand action from Labour over Brexit red tape](437853a2-dbdf-4a9c-a567-6096e73c07f6.md) · *ft*
+- [Stripe-backed fintech warns of Europe’s over-reliance on US payment systems](6ddfe546-0b90-4400-84af-66ee9c9d67b6.md) · *markets*
 - [What’s behind the fever for first-aid chic?](6f92a7ea-c5f5-44d3-9be2-9462329fb0f9.md) · *ft*
 - [Transcript: Tesla’s EVs stall in China](f3188db9-853f-47bf-8670-1e8d9180a9ed.md) · *ft*
 - [Traffickers use Polish-flagged yachts to move drugs across Atlantic](ba93ed0d-23cf-4950-8cdc-cd8bb3f3938f.md) · *ft*
+- [Bright ideas from the archives of John Lewis](523efa51-09d5-4836-87f6-3541e002bb16.md) · *ft*
 - [AI exuberance masks broad weakness in tech sector, say investors](0b14d871-2d19-46f1-9660-5466301e8066.md) · *equities*
+- [Transcript: Do price controls really help with inflation? With Isabella Weber](3f1ec466-8eef-4f88-9dea-4860aca08a33.md) · *ft*
+- [How to inoculate the world against a payment fraud pandemic](e9659232-244a-49b7-9b0f-028b05466aff.md) · *markets*
 - [Conservative activist launches $1bn crusade to ‘crush’ liberal America](0b38aaed-ec58-40cd-9047-0c7b7b83164a.md) · *ft*
+- [Asma Khan, the chef calling out restaurants’ bad behaviour](0dedbb12-db94-4126-820c-d5f49edd2110.md) · *ft*
+- [Do price controls really help with inflation? With Isabella Weber](231b8f81-e766-41c4-a4c2-d8a524d12a0e.md) · *ft*
 - [Business and social etiquette in Madrid: an expert guide](ca30626e-36d9-4354-936f-bf0341481a91.md) · *ft*
+- [Transcript: Arabic pop is going mainstream, and we love it](3ae6cf57-5a1a-4f0e-9012-d9b2b3c766bd.md) · *ft*
 - [Jupiter and Swisscanto prep ETF launches](6da61297-34ca-40c8-8cfc-63ad40168088.md) · *equities*
 - [EU industry chief to berate Europe’s carmakers on slow EV drive](630bb408-cdde-4ea5-9e3b-5524e8654894.md) · *ft*
 - [Oaktree calls out private equity partners](c189d7bb-51cf-4146-86c1-802154a114b2.md) · *markets*
 - [Remain calm](7158f785-e8ee-4c7f-9cc1-805282321c5c.md) · *unhedged*
 - [Don’t bet on inflation staying boring](696d6f5f-2691-44cb-9a77-3774e3795aa0.md) · *alphaville*
 - [Fortress to buy Japan’s eccentric Hawaii-themed hot springs resort for $100mn](6eb0ba3f-0713-4271-aa59-2a11e6684a0d.md) · *ft*
+- [UK government teams up with Lloyds and Barratt to deliver housing sites](5fab9435-b7c2-473e-90cc-8ab5f9777883.md) · *ft*
 - [FTAV’s further reading](66307fa3-589a-4fca-bfb2-215580ea626c.md) · *alphaville*
+- [Discounter Aldi’s UK operation posts jump in profits despite recent market share fall](87c0498d-c7a5-4467-b85c-ad8a7efcea3f.md) · *ft*
+- [FT Globetrotter’s global etiquette guide](f0416e22-ca9f-4f97-9c17-6c4c5c4ba8b3.md) · *ft*
+- [Keir Starmer faces his biggest rebellion yet, but it won’t matter in the long run](b1dab83d-629d-4998-9ffa-7af26053c2a0.md) · *ft*
+- [Reeves seeks to minimise Labour rebellion over plan to curb UK pensioner benefits](3d2d0b26-4144-42e6-bec9-a7ba2704e841.md) · *ft*
+- [Mario Draghi calls for €800bn EU investment boost](92f7aedd-67fa-488f-8559-7019b7c2e40a.md) · *ft*
 - [Apple pins hopes on AI to boost flagging iPhone sales](ef87d125-fabb-46d2-b8ce-ab8cab00a20d.md) · *technology*
 - [7-Eleven bid is the next stage in revitalising corporate Japan](a9c2c1e6-9da4-4fd4-9fa5-eb0754b59f39.md) · *lex*
 - [19 Saint Roch, the most fashionable table in Paris](33bc687b-3ed9-436b-b67b-4c68054bf8f3.md) · *ft*
@@ -42,54 +62,96 @@
 - [Kamala Harris has to dazzle in the debate](b28647d0-7359-472a-9e12-1067baaba68e.md) · *ft*
 - [Can LA end its love affair with cars?](d5bdf4e0-72b2-4616-aac8-4e086040a3cc.md) · *ft*
 - [Sweden’s industrial companies are sending up a flare on global growth](9967be60-89af-4583-928f-27b5e8f24306.md) · *lex*
+- [Three things to know about corporate DEI rollbacks](85b0c38a-db7c-4b75-90f3-427825a5cd7a.md) · *ft*
+- [The Fortress America that’s built from costly steel](d31cb0dc-22c1-41b2-b594-55196216ba95.md) · *ft*
+- [Monetary Policy Radar preview: ECB September meeting](6a18abaf-60ec-46e5-a023-c808fd13206d.md) · *ft*
 - [GPU couture](79494897-7322-4967-a5f8-46860fafa02a.md) · *alphaville*
 - [Five stars for Simon Rattle’s Mahler — BBC Proms review](daa72848-b192-4f5b-9bc5-a24aedf0c3fe.md) · *ft*
+- [Northvolt to cut jobs and sell off unit to survive EV chill](df16b3c0-92f8-4b72-abfb-22a7eca03953.md) · *ft*
+- [Brussels considers sanctions on Slovakia over backsliding on rule of law](3a08d0e6-22bb-4c1a-8b48-bfed991e7faf.md) · *ft*
 - [Killing of opposition politician in Tanzania casts shadow over upcoming elections](ab6e17dc-2384-4f23-99ff-79d4f7cbc87a.md) · *ft*
+- [What if Elon Musk ran the economy?](953d9b03-c670-4eb8-9044-bd67a704a168.md) · *ft*
 - [TGI Fridays’ UK franchise owner abandons takeover of US chain](0dcceac2-4322-455f-a813-b09a9275b40a.md) · *ft*
+- [Le nozze di Figaro, Royal Opera House review — delightful debut from Ying Fang](351d6c01-1645-41e9-b9ae-40c34b5c1e37.md) · *ft*
 - [Algerian president criticises ‘vague and contradictory’ election results](1e19709e-7bdd-478a-9ddb-1e803414b75e.md) · *ft*
 - [Chess: Carlsen, awesome in speed final, goes for Olympiad gold](c6792b79-9b47-4600-8d4e-0a861f0a63f0.md) · *ft*
 - [Neobanks do not get to make start-up mistakes](6bc0fa5d-824d-421b-955e-6ae317e5cb8d.md) · *lex*
+- [WTO claims protectionism will widen wealth gap](2c33f9e2-f374-4565-96c9-4389119d7078.md) · *ft*
 - [Bank of London told investors it had ‘immediate’ need for regulatory capital](dad35fb2-f994-4d49-b9ae-9faad12152e0.md) · *ft*
+- [HSBC considers cost-cutting merger of commercial and investment banking units](1ff2ba04-eb40-45f4-ae4b-9474247ac25c.md) · *ft*
 - [Activist pushes for end of Murdoch voting control at News Corp](253d144c-e325-448f-b542-36e6596c7edf.md) · *ft*
 - [Ralph Fiennes ushers in a new pope to open Toronto International Film Festival](575260a0-19b2-4ecb-8f56-8c82bc72fe5c.md) · *ft*
+- [US audit firms ordered to bring in outsiders to oversee quality](d5f933b5-142f-4a46-8d73-e5e00d4c74bb.md) · *markets*
 - [England ‘bus revolution’ will need more investment, Labour warned](5431912a-7d49-42ec-98dc-fe2de983b670.md) · *ft*
+- [Global investors warn Italy over capital markets reforms](b0b3fc35-f1b0-4611-a7f8-4f7e8e98ab26.md) · *markets*
 - [Princess Catherine announces she is ‘cancer free’](0795b19a-e0e6-490e-9896-4cb563bcde9d.md) · *ft*
+- [Peter Nygard sentenced to 11 years in Canadian prison for sexual assault](43eb7278-4535-49ad-9446-72e5959541bc.md) · *ft*
+- [The best support for children keeps things simple](36ba2e9a-e52f-4489-842f-cad8aeae35d9.md) · *ft*
 - [Whatever it takes to boost European competitiveness](a87af4c4-5e5f-44a8-88a5-9a4037a16d19.md) · *ft-view*
 - [Mario Draghi confronts the EU’s merger police](515d5a42-a760-42f1-9afa-89d4dcdc2a99.md) · *markets*
 - [Elon Musk faces possible summons before UK parliament over role of X](c4849a3a-cdaa-487c-8845-b54e50356add.md) · *technology*
+- [US accuses Google of dominating ad tech market as antitrust trial begins](b6225aba-b288-45dd-abdc-00a7bbab6842.md) · *technology*
 - [The New York Times is an imperfect model for the Murdochs](c750603c-002f-4e67-97ec-b964ea9d0dcf.md) · *lex*
 - [Donald Trump escalates tariff threat in vow to protect dollar](ac708b43-64ae-45b8-b60d-997e7904086a.md) · *ft*
 - [Apple launches iPhone 16 as it bets on AI future](670662aa-2dd8-4586-bb76-bc0757fce571.md) · *technology*
+- [Keir Starmer pledges to end attacks on trade union movement](02aaf24c-3016-4667-9cc5-8e06e94c953f.md) · *ft*
+- [PwC to parachute in UK partner to run scandal-hit China business](f8918fef-7810-4793-a777-edaf301c6d6e.md) · *ft*
 - [FirstFT: Apple and Google lose EU legal appeals](a841d022-d4a6-4697-a1cb-ee212febdba8.md) · *technology*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](00882087-c740-4527-bfac-4a8d0ba744e8.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](0dce23d1-0138-4b4e-94e3-e736a1476e3d.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](18eb173b-e4e7-402b-b65f-6d88a7a58b68.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](2c0c64d6-fd25-4565-aa9f-355a6ad426c2.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](2c760b2b-9efb-478a-b291-8324e8b584d9.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](2f4946b2-dcc2-4c88-9adf-bee345ef670f.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](381e7008-2a22-4f62-9973-41c4f32deb07.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](3c2d29b4-c538-4aae-bbf6-b63b5e9ad376.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](4f910403-d840-443f-85af-434b7c418849.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](4fddd462-221a-4a80-b07e-e00a1478b029.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](53bc1918-1959-48a8-bacb-9d943635e962.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](58cdd395-1db9-4693-a4e4-434a4e0f94bc.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](5afa26d3-9550-413e-b596-0c3a490a2eed.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](6cf3cbaf-b83d-4886-a803-db559ef91382.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](6d5c4efb-21db-4ba1-9688-983c1b970cdc.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](72abe612-2d6c-4cb0-bac7-fa0b99ea1d9d.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](7690efd2-52b6-4828-8a32-addbbcf22522.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](78e5558f-6974-49c2-9bbd-fa938d162096.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](8b917505-71a1-424c-96e3-11bd0ed64077.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](8dc95b52-cde5-4e2c-b048-e446f9d050a3.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](93d56501-bd10-489d-8a4b-d55fb709ef58.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](95b5e906-36c2-43e6-865c-2ea37b5923a8.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](98ace58e-f63f-4613-9e11-3afccdc4fd68.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](9e627771-cfb8-4d20-a2b1-55ebeb58a482.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](9f677496-3775-4fa1-9859-317d93149ef9.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](a8e4b7a7-2c36-4102-a1f8-98f8a0f1a896.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](ab689389-036c-4e60-9419-ecb121e0d742.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](ac3bd1aa-fadd-48f0-a547-14c9d309cb17.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](ae89aee5-5951-4bab-8e6f-a716654e73a0.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](b5a246b7-784d-4ead-a6ac-5502ac785c90.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](b64febe3-0b3c-42c8-83a3-e68b2840344d.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](bf0a4ca1-d3f1-4999-81b3-f57fe45a1aaa.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](c1d2cae9-245b-427f-b821-8905b1dc28d1.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](c1fba6e8-c47a-40b3-92d0-669f25fbd8ec.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](c65054d5-45c4-4808-8003-719320ef454a.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](c99b9cc3-973e-48b6-865f-b54025d77827.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](cb69f6d7-0f23-46b7-9edf-844438400662.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](cc87098b-64f0-493e-979b-2444bb0e0590.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](d4eae558-faec-4b42-90aa-ea3d4a38ef5c.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](dee3c666-2d67-43c7-a208-235bbfeb33bc.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](e01bf46e-f984-42f9-a98e-292e4c9a812b.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](e5319ed5-7623-42f2-aba3-44aae495bad2.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](e8637e39-581a-4e1b-9ab2-10b841e8eb57.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](edc1c6a6-3c5e-4d3b-828e-42d4f3e3a1ce.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](ee8f8bfd-670c-41b1-bcf6-5dfb34755489.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](f2bea6cf-492c-45d3-b71d-f7fe373f93c6.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](f36c4cf2-ee0d-4cc0-bfe0-bf2355e45ad5.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](f416176a-960e-4a76-a6f3-a876c5155805.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](f9ad7bcd-52c5-4527-a6d8-63a993338298.md) · *ft*
+- [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](fbd039c0-4bd5-431a-bb78-f01cab2e5fc1.md) · *ft*
 - [News updates from September 10: Harris and Trump clash in presidential debate, Fed cuts proposed capital requirements for big US banks](fbf420f9-1f1b-449b-8651-f8bdd3b22201.md) · *ft*
+- [Letter: A more nuanced view of Friedman’s 1970 article](e5594e9c-0760-4a97-ab52-22e63583d4db.md) · *gillian-tett*
+- [FT Crossword: Number 17,838](220e7854-90f9-4eee-bac2-5bc30ac702da.md) · *ft*
+- [Tighten UK debt rule to prevent it being ‘gamed’, say peers](f1845596-f836-4b3c-9f2d-b073d2a16478.md) · *ft*
 - [Suicides and drug use surge in England’s crowded jails, says watchdog](402ec567-55e8-44cc-8887-a07f1db45d0a.md) · *ft*
+- [Letter: One way Labour could introduce land value tax](8f976955-f30d-4cfa-90c0-87ef530920dd.md) · *ft*
 - [TV news overtaken by digital rivals for first time in UK](8ecada2b-e095-4f63-b1d4-92d88242b1a2.md) · *technology*
+- [Letter: Why the stablecoin boom has echoes of the South Sea bubble](4decaaec-d349-4a18-8f7a-16439451a209.md) · *ft*

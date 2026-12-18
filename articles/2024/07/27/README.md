@@ -1,11 +1,12 @@
 # 2024-07-27
 
-32 articles · [July 2024](../README.md)
+34 articles · [July 2024](../README.md)
 
 - [Sponsors embrace Olympic push into urban sports](a6752876-e7b3-4121-a772-ecc94c65e3e5.md) · *ft*
 - [Swamp Notes: Should Kamala Harris embrace identity politics?](643a89e8-1da8-467b-b338-e1f848e22d92.md) · *ft*
 - [Why Vance-ism won’t be the future](50c83bcd-11ba-4bec-bde9-bf0098b1053e.md) · *ft*
 - [How a Bicester Village sale could bring Hammerson back from the dead](549d582d-4da1-4410-84f8-d827cacb545e.md) · *lex*
+- [Can tyrants be curtailed?](5f622c1d-f36f-478b-8c2f-60d34d3e6941.md) · *ft*
 - [Antony Gormley’s iron men take a stand at Houghton Hall](50f7039a-7e0d-4048-b6d6-2097a094f356.md) · *ft*
 - [Paris’s green revolution is still a work in progress](9990fdc9-49b6-4c43-bb35-28fea75d86be.md) · *ft*
 - [Kenneth Grange, industrial designer, 1929-2024](7e706ac2-011a-428a-885d-7a127a5cbaa9.md) · *ft*
@@ -17,6 +18,7 @@
 - [My journey across ‘moving, magnificent’ Namibia](a51df862-b57e-4cde-a936-c0a9bd44037c.md) · *ft*
 - [‘We had to make our wine business work. There was no Plan B’](bc40c3b8-5837-42d9-a60c-2a6c4a3a44fd.md) · *ft*
 - [My dry cleaning disaster](d378076a-1fe4-43a3-8c31-f124e2783608.md) · *ft*
+- [In praise of small museums](b00a0a02-c513-46fa-86ab-d84b6b9040cc.md) · *ft*
 - [Sunshine-chasing Britons race to book last-minute summer holidays](cc6da7f4-b810-49b1-a068-86fd7792efce.md) · *ft*
 - [Could Trump actually weaken the dollar?](a4d645d0-78cc-4453-8802-1e05d4f91f5e.md) · *markets*
 - [Become a landlord? You’re better off putting your money in the bank](1c0b0d08-a6a5-47b6-a3db-a47624213388.md) · *ft*

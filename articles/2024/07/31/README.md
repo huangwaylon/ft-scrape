@@ -1,6 +1,6 @@
 # 2024-07-31
 
-182 articles · [July 2024](../README.md)
+185 articles · [July 2024](../README.md)
 
 - [China’s factory activity falls for third straight month](b8c94ed9-1ae8-4dfd-84bf-d3551d6a4dd6.md) · *ft*
 - [Rio Tinto chief warns over ‘big risk’ of large acquisition](093c4c1b-3f6d-457e-b29d-777008d84d2c.md) · *markets*
@@ -16,6 +16,7 @@
 - [Pakistan’s banks enjoy soaring profits on interest from mounting government debt](6d28145a-9ead-47c2-aa2a-e32936e8814e.md) · *ft*
 - [London loses its historic grip on global mining sector listings](1fb624db-8804-4ebf-a4e9-37569a435859.md) · *equities*
 - [Labour’s hospital building review risks patient safety, say NHS bosses](9c72a1c7-3a81-4a0b-9bca-4d24c0f1646a.md) · *ft*
+- [Kamala Harris draws level with Donald Trump in race for the White House](551536ce-5765-4456-9dd9-fd96f7149ef3.md) · *ft*
 - [Corporate Turkey’s patience in economic reboot wanes](6f8bef63-8170-4a1a-83b2-5a493d5a6f51.md) · *ft*
 - [France’s political impasse threatens a decade of solid economic progress](af2eee2b-9662-4cdf-a9da-771ab77f50ab.md) · *ft*
 - [Catholic group Opus Dei accused of recruiting children](4e9aa330-44c3-4b9b-b5af-32990b80458b.md) · *ft*
@@ -68,6 +69,7 @@
 - [US emissions of planet-warming gas far exceed estimates, study finds](58e7a24a-2526-4e83-8a6a-ed8ba1f7229b.md) · *markets*
 - [Trump and the politics of bitcoin](3821ff74-e695-4004-b691-a920ee908996.md) · *markets*
 - [France’s ping pong brothers: how sibling rivalries play out in Olympic sport](f68cb94d-f920-47bb-bd40-a2b7f66f4631.md) · *ft*
+- [China’s data watchdog plans tighter control of internet users](63f2e491-e015-4cae-bb35-f4c447c595f1.md) · *technology*
 - [Ares raises record $34bn private credit fund](894bab54-2df2-4012-9666-2a392d798ff9.md) · *markets*
 - [UK inheritance tax liabilities climb to record levels](ac65b2db-1a0a-4c89-bcb6-c6df8c233bbb.md) · *ft*
 - [Google upgrades search in drive to tackle deepfake porn](a2b4896b-c48c-4b00-ab1a-e8cd7f98b299.md) · *technology*
@@ -76,6 +78,7 @@
 - [Is gig worker pay transparency really too much to hope for?](55659b15-d7d6-4dd7-984e-c8a0daf76df7.md) · *alphaville* (technology)
 - [The North Korean refugees forced to study the Bible](69b6337b-d85f-4549-88e3-83ff66d34de6.md) · *ft*
 - [Nvidia and chip shares soar as Microsoft increases AI spending](bad6ca0b-82fb-4ddb-b6b8-bd09dacd47ae.md) · *technology*
+- [Movement between Whitehall departments fuels civil service churn](8ae11f16-d230-4655-bb9b-6b4b93b6e1f8.md) · *ft*
 - [Germany blames China for ‘serious’ cyber attack](6be7fcb7-0763-4021-a715-410e306d138f.md) · *technology*
 - [Death of England, Soho Place theatre review — tough monologues test the state of the nation](2d8d8d22-3f3b-4f4c-ac6a-c5dc28995869.md) · *ft*
 - [Iladi by Linda Sikhakhane album review — Coltrane’s spirit haunts South African jazz ceremony](d4d7ba25-0311-42dc-b2e2-ff6f8ba78f96.md) · *ft*

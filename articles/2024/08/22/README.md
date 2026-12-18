@@ -1,6 +1,6 @@
 # 2024-08-22
 
-117 articles · [August 2024](../README.md)
+130 articles · [August 2024](../README.md)
 
 - [Letter: Some economic activities are worse than zero sum](754478a9-efb6-41c8-a22e-1dcb754d6b05.md) · *ft*
 - [Letter: How to make the Sum­mer Games more sus­tain­able](63ac40e0-00a3-445b-873d-9be34b921394.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: VP’s inflation proposal has Diocletian echoes](570aa2ce-a1d0-4948-957e-ef19354ee789.md) · *ft*
 - [Kamala Harris’s running mate Tim Walz calls on voters to ‘turn the page’ on Donald Trump](407fedd7-8fd7-4605-b1f4-623e3473a243.md) · *ft*
 - [Water companies seeking rising charges](244af98b-2edd-4e72-9d30-b3aa2e699719.md) · *ft*
+- [Global investors pile into Chinese bank bonds](bfb5be35-b1c0-4ad3-8816-f8877e5da17f.md) · *markets*
 - [Thailand’s Shinawatra clan is back in power but for how long?](5319e72d-c4a5-4bf6-a437-988899046b6b.md) · *ft*
 - [UK ports group warns of ‘regulatory drag’ on new green infrastructure](ad94f856-a507-4190-b89e-0071f13faf86.md) · *ft*
 - [Home Office spending on consultants rose tenfold during last parliament](bec641bf-6910-42e8-9018-fec685877e06.md) · *ft*
@@ -16,6 +17,7 @@
 - [After 7-Eleven, Japan’s M&A scene may never be the same again](a03b1f65-a84f-4d4a-b78e-1a15ad06f76c.md) · *ft*
 - [Kamala Harris remembers the consumer cost of worker-centred tariffs](ef9a1221-6ae1-4ea1-9b3c-07cbcbc6c72c.md) · *ft*
 - [Philip Gordon, the foreign policy pragmatist with Kamala Harris’s ear](a15640d4-0fa7-4124-b760-6eef7f35928b.md) · *ft*
+- [The global power of Big Agriculture’s lobbying](5f4e0538-10a4-4c8f-bc3c-28f255f20f0b.md) · *markets*
 - [Defections leave South Africa’s radical EFF party at risk of ‘imploding’](db231d42-d41a-410e-a1b9-cbda1d887c90.md) · *ft*
 - [How fashion shaped Black diasporic cultures](c3faa68f-0cf4-4988-b5c1-14052ce8999f.md) · *ft*
 - [Germany’s far-left disrupter claims credit for limiting aid to Ukraine](08897b03-54f3-4559-92d1-15de0b4b7973.md) · *ft*
@@ -24,6 +26,7 @@
 - [The ‘altnet’ threat to BT is overdone](8e0c00d3-823d-4888-aced-f15e01f4e0f6.md) · *lex*
 - [The new $50K perk for junior lawyers](75607895-005b-4142-ab97-8d864eea3649.md) · *ft*
 - [Creation Lake by Rachel Kushner — eco-philosophy and dirty tricks](6af876fe-d3f5-4f34-aae7-a48e34fb49fd.md) · *ft*
+- [US law firms offer staff $50,000 for referrals as talent wars rage](4fe6268a-4c9b-46dc-8b82-39293e732849.md) · *ft*
 - [Your boss is not your parent](82fa3c11-baf8-4e3c-83bb-8e4b6193c882.md) · *ft*
 - [Scraping soot from palm trees: climate change is shaking up European travel](16abd7a4-3778-4b5b-bb57-8d7991e12952.md) · *ft*
 - [MSCI axes dozens more Chinese stocks from global indices](849bd1e6-3adc-4867-b417-ca52dc64520c.md) · *equities*
@@ -53,6 +56,8 @@
 - [Labour disputes threaten ‘earthquake’ disruption in US supply chains](53b52808-a03d-48ec-b053-e45c031aba64.md) · *ft*
 - [Kamala Harris and America’s broken capitalism](41d31b4b-b0bd-4971-9f0f-543990a27103.md) · *ft*
 - [Rishi Sunak’s government ramped up returns of migrants in final year](826440d2-bd3f-4272-8424-53711b1f3b44.md) · *ft*
+- [Sterling rises after UK business activity grows more than expected](f63bb28c-fb16-43ab-b91f-ab9a116233a3.md) · *markets*
+- [Alzheimer’s drug approved by UK regulator but too costly for NHS](48f1e134-c701-4c5d-895c-ec2877993c8a.md) · *ft*
 - [What an epic 18th-century scientific row teaches us today](401878ee-3ceb-4554-997d-7f860091e51e.md) · *technology*
 - [Do not blame the proxy advisers for bust-ups over executive pay](d05675b8-93c9-4aa4-8aae-f124f82b7dd9.md) · *lex*
 - [Bayesian maker says crew should have had time to rescue passengers](cb83948a-1447-4eb7-8c29-27d1c78b6c23.md) · *ft*
@@ -61,6 +66,7 @@
 - [Minutes leave ECB on course for a September rate cut](ffb78221-41c8-4acd-be3b-56dd89dcd420.md) · *ft*
 - [Beyond ‘weird’: Walz intensifies Trump criticism in convention debut](d170bfaf-457a-4a9e-8bdd-d3630dd84e7e.md) · *ft*
 - [BT still has a big pension problem](92ef1798-e79d-45c8-acfa-958b7962dab1.md) · *alphaville*
+- [Indonesia’s parliament postpones election rule change after protests](269e2ec2-6a0f-4ef0-832b-a60635b3337f.md) · *ft*
 - [JD Sports sales jump after strong growth in US](39b0bdec-2ab4-4f72-9a67-b81600e7565d.md) · *ft*
 - [Blink Twice film review — Channing Tatum convinces as a super-rich sex offender](1b7a9178-5c2d-4786-bfe5-51a36caf0765.md) · *ft*
 - [Widow Clicquot film review — champagne brand biopic comes out flat](9011f82b-5e64-44a3-8de0-855c7e7b53ea.md) · *ft*
@@ -75,6 +81,7 @@
 - [Gatwick airport waits for approval to expand as business booms](fbc44273-c3ab-4ed9-bce3-da404f129e45.md) · *ft*
 - [Establishment ‘lawfare’ is holding back Thailand’s economy](3df078d7-f105-4a77-9626-93a7488ea276.md) · *ft-view*
 - [FirstFT quiz: the week in news](efe346a3-8356-474b-a8cc-47dd08387f71.md) · *ft*
+- [Shifters, Duke of York’s Theatre review — touching two-hander redefines the romcom](11ba7f78-9713-4086-ba64-c800e6d9f688.md) · *ft*
 - [Nestlé chief executive Mark Schneider to step down](b2bfa1d7-e34b-46d6-bbeb-42bb6ea28720.md) · *ft*
 - [The American dream needs an update](8c5b8156-1351-48ba-8d90-b2209a48fc8f.md) · *gillian-tett*
 - [BLS BLS BLS](11545cf6-f2ee-4e3a-90e7-fc8b1962073c.md) · *alphaville*
@@ -83,6 +90,7 @@
 - [Top Fed official warns against ‘self-fulfilling’ pessimism on US economy](262929cf-dd93-4171-aeea-941cbcc24e0b.md) · *ft*
 - [Climate policy success needs mix of three factors, study finds](8095afce-13eb-4b94-8ea7-1fd1a90bd99b.md) · *ft*
 - [Gaza protesters seek to overshadow Kamala Harris’s primetime Chicago speech](886910fc-cba9-4d0c-a0cb-934eda01a1cd.md) · *ft*
+- [Robert F Kennedy Jr campaign nears end as Donald Trump teases endorsement](3073ce7d-b9cd-4d01-b9cf-39c504dddacb.md) · *ft*
 - [What will Jay Powell say at Jackson Hole?](e3e433b7-5ffd-4f63-a44b-4a1ebbf2c907.md) · *markets*
 - [AstraZeneca threatens to move UK vaccine manufacturing to US](5fb1a49d-5946-404f-9019-859ca031cd09.md) · *ft*
 - [Uber partners with GM’s Cruise to offer self-driving car rides](ec2fccc5-2911-4745-a1da-2c94bd9fa472.md) · *technology*
@@ -94,7 +102,9 @@
 - [Javier Milei suffers defeat on pension spending in Argentina’s senate](75d061e4-ccea-4bdb-bbbc-5f6982cbd595.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](12f70cba-5079-4b53-8fe2-75c3e69685fa.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](2201514b-70a5-41d2-bbcd-47a345d49787.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](306cf007-9da2-46e7-aef5-d539e1da817d.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](30948ca7-25b6-471f-a4b8-0f22fd1c3081.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](34494ab3-0fa9-4b7c-8cf3-5f2c205ad9ac.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](372942b2-cc9f-45e4-bc9a-dfe3e5cd8bf9.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](3768a4e7-01cf-4c98-901a-a1c7800b9eb4.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](39a7fe9e-8b72-4b39-8889-65029fb433e9.md) · *ft*
@@ -105,14 +115,17 @@
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](4529cce4-c343-4179-a08c-1d9f49fa4701.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](4dc14dc6-48ca-4919-af42-4f189b1e6160.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](4f0730d3-2c36-47cc-8aaf-bfd2385a0b61.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](531dc8a6-7998-42f3-a0fc-3ebf353276e0.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](553152fb-6b80-49aa-8b1d-b2b6aae7f28b.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](5bdf309f-230a-4da6-8376-7f056d35170e.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](72146cc6-f7db-4663-a3f2-20d9a6afce9f.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](98381044-8ed5-4469-856c-547e9c0b867a.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](9db1bdb4-6dfc-4496-9852-47acd6183398.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](aad7cb64-2508-418c-8b4a-fbcbcbe86128.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](ad96d2f2-e8cd-4c3c-b309-3bfba5749577.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](b52f33d1-ea74-48cc-8718-bc095dfe960d.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](ba97369b-460c-4c4e-b0c6-6605d7cbfe6e.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](bc9db1d6-749a-42b9-9087-a523be81ad27.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](da28eaa5-c1ae-4e0b-a435-e1e32b8967e6.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](e7eeca83-d5d2-4771-9c0d-c79418f22182.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](f652a5de-baea-46a5-8a6a-c01c3f5a57b7.md) · *ft*

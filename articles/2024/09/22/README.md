@@ -1,26 +1,43 @@
 # 2024-09-22
 
-22 articles · [September 2024](../README.md)
+39 articles · [September 2024](../README.md)
 
+- [Maximus, Michael Caine or French flâneur: what style tribe are you?](b40ec40b-226f-4f2c-97da-e99c53a4486e.md) · *ft*
 - [It is all beer and skittles in the no-alcohol drinks space](92c5fd27-73ff-4c31-8fd1-f69048aeb1b1.md) · *lex*
 - [Starmer and Reeves must articulate the government’s purpose](eddb615c-17ac-4890-9c16-80016c87aa3f.md) · *ft*
+- [Europe needs to incentivise green pioneers, Maersk boss says](389c2e73-7ba1-4bde-9fe6-6e343097fd0b.md) · *ft*
+- [UK non-doms size up European tax breaks in hunt for fiscal advantage](1fa38b0e-5338-4fd3-b474-ae1e9c23b755.md) · *ft*
 - [The office is not the only solution](007b2df6-83d6-45cf-863b-007a7534a76e.md) · *ft*
 - [Move over copilots: meet the next generation of AI-powered assistants](372536b1-08dd-4161-b6e3-4d09ba235ae8.md) · *technology*
 - [Naples 1944 — heroism, hedonism and horror in wartime Italy](59dd7a1a-1599-4c64-967f-6b3dc757a847.md) · *ft*
 - [Government urged to improve frontline health services after drop in childhood jabs in England](8e8f0cf4-ee19-47e2-872f-4f2e08bba4c6.md) · *ft*
+- [HSBC hit by sixfold surge in Hong Kong property loan defaults](09824227-8959-4ed2-a1ba-a7c7f6b27e4a.md) · *ft*
 - [EU defence commissioner calls for obligatory ammunition stockpiles](8616b418-6c2c-45e9-aaa3-2b89bb67f9fc.md) · *ft*
+- [The city storytelling of designer Jean-Louis Deniot](d74ff106-b234-4aeb-ba89-486be0e920a6.md) · *ft*
+- [Fidelity and Abrdn join new trade body for investment platforms](b10797f4-d9d7-4aff-b9fc-2355ea40ef65.md) · *markets*
 - [Banks slash loans to UK North Sea oil groups as windfall tax hits industry](8d95e2df-3b2f-47f2-9805-02f02bd663ac.md) · *markets*
+- [The UAE’s growth plan to boost ranks of Emiratis](72b46543-41d7-4442-971e-c32684e36237.md) · *ft*
+- [Election day arrives early for some US voters as states open polls](34b9b82e-e2b1-4abb-96ef-35fc97220432.md) · *ft*
 - [UK traders set up own ‘inspection points’ for EU goods to tackle Brexit chaos](5e678d33-de9c-4b56-b509-4b505d0e80ce.md) · *ft*
+- [Neo-Marxist Dissanayake upsets odds to win Sri Lanka presidency](a4d7218c-7760-44e0-9222-5cd72662fe14.md) · *ft*
 - [US warns Israel against full-scale war with Hizbollah](2bb03f05-c3d5-4f3f-99e3-56f541f51769.md) · *ft*
+- [Labour conference to vote on Keir Starmer’s winter fuel cut](7ee91cb9-aa7e-4a68-a4dc-d59a95fd771a.md) · *ft*
+- [Spain accused of helping Venezuela push opposition leader into exile](92f6b4ee-55fd-458c-a158-a884eac3ce2c.md) · *ft*
+- [Governance watchdogs take fright as ‘zombies’ stalk US boardrooms](eb6ce34b-8944-4ac3-aea3-cd279722d891.md) · *markets*
+- [Vaccine alliance battles for funds as donors face financial pressures](33edd25b-3ebb-4171-aede-ef95a986be96.md) · *ft*
 - [How resilient is the US consumer?](842749e8-91e7-46d2-a132-faf268f16511.md) · *markets*
 - [Why Europe needs a foreign economic policy](6a0c658d-74a5-4c88-80b2-231f60fc1236.md) · *ft*
 - [The path to global carbon pricing](0a4ac951-5b95-4527-82fc-0ec587483ac5.md) · *ft-view*
+- [Fed’s high-rates era handed $1tn windfall to US banks](4c013d3b-796b-47a3-a964-02f753d39846.md) · *ft*
+- [Explosion at Iran coal mine kills at least 33](4212a78c-06dd-4ded-b808-d17722aea7d9.md) · *ft*
 - [With Bluesky, the social media echo chamber is back in vogue](65961fec-a5ab-4c71-b1c8-265be3583a93.md) · *technology*
 - [Germany’s Social Democrats hold off far right in Brandenburg election](bb12f924-00a2-48ea-b7d1-dc5a04778b95.md) · *ft*
 - [Keir Starmer addresses first Labour conference as PM](58a70976-4659-4ba5-8d5e-7a7a77a670b1.md) · *ft*
 - [European steelmakers plead with Brussels to tackle flood of Chinese exports](eff50cd7-3cdf-4410-98ee-f13631226383.md) · *markets*
 - [Looming US ports strike threatens fresh supply chain crisis](b2b1d44d-318b-4b3b-a901-453d52b1fa17.md) · *ft*
 - [Economics class: UK government borrowing overshoots in blow to Rachel Reeves](46ef7bcb-44fe-44f7-a270-42627aa47a7c.md) · *ft*
+- [Rachel Reeves to rule out return to austerity after gloomy rhetoric draws criticism](da618a9c-853e-4917-b03a-01f86a51beeb.md) · *ft*
+- [FirstFT: Israel escalates bombardment of Lebanon](47126caa-5a3e-4512-8ee1-58f45cb77027.md) · *ft*
 - [López Obrador’s son takes senior party post as Mexican president bows out](9172388e-2f44-477b-93bc-be31f8719117.md) · *ft*
 - [UK pension fund Nest agrees tie-up to invest up to £1bn in build-to-rent](17e70251-333a-407b-8add-3f8ffd8c3ddc.md) · *ft*
 - [FT Crossword: Number 17,849](932ba5ca-ea23-439c-ad72-89f982c804ec.md) · *ft*

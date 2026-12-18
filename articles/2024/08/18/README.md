@@ -1,10 +1,12 @@
 # 2024-08-18
 
-50 articles · [August 2024](../README.md)
+63 articles · [August 2024](../README.md)
 
+- [India accuses Bangladesh’s interim leaders of failing to protect Hindus](8c4b5078-ca21-4132-aad6-5120e975fbdf.md) · *ft*
 - [UK driving test delays creep back up after extra slots fail to dent backlog](2e2aeed7-6d4f-4856-bd09-9cfa982ed1a8.md) · *ft*
 - [Museum Reinhard Ernst — Fumihiko Maki’s elegant, elusive farewell](9c7f5749-0bbe-4170-a9e5-b3fb97e7f6c7.md) · *ft*
 - [Hiscox chief says rising insurance prices a ‘stark signal’ on building risks](a7a204e3-efb8-4044-a835-ad2f34e51335.md) · *ft*
+- [Asset managers and rating agencies brace for next round of SEC texting fines](05741200-9031-4893-9e09-bd1ddc3a612f.md) · *markets*
 - [Universal in talks over UK incentives for Bedford theme park](b1bdfe0f-d81d-4204-96ec-bca0e0973690.md) · *ft*
 - [US LNG industry under pressure as challenges and uncertainty mount](870e19d8-79eb-497b-bc13-708f62f53ed7.md) · *markets*
 - [The most annoying thing about young people at work](039ed37a-fb21-4365-a1a2-c2fd1e5a12dc.md) · *ft*
@@ -19,10 +21,13 @@
 - [Biggest US companies warn of growing AI risk](5ee96d38-f55b-4e8a-b5c1-e58ce3d4111f.md) · *technology*
 - [South Korea’s plan for AI textbooks hit by backlash from parents](1f5c5377-5e85-4174-a54f-adc8f19fa5cb.md) · *technology*
 - [Tata shows interest in India’s ageing state power distributors](b05bc0b9-7773-4131-9f8d-9ceeb31749db.md) · *ft*
+- [Asia’s ageing population could deliver a ‘silver dividend’](546220d9-59c4-47f6-acbc-8445a7b0cdb4.md) · *ft*
+- [Ukraine blows up bridges to consolidate its positions in Russia](f769b1ca-5750-4adb-9763-c58525a24af7.md) · *ft*
 - [How India can create more jobs](669ff153-3254-4e74-bd60-9d1d7da3b23e.md) · *ft-view*
 - [Head for the hills – five invigorating wellness retreats](2df592d4-5294-470b-8eba-5798927e5b70.md) · *ft*
 - [French actor Alain Delon dies aged 88](6aa9c14f-3ada-44ff-ada6-fff7af911bc8.md) · *ft*
 - [What clues will Jackson Hole provide about the timing of US rate cuts?](f1f7107f-7679-46cd-b899-383e5c8e07ca.md) · *ft*
+- [Pennsylvania is slipping from Donald Trump’s grasp](fbe1dd8a-b606-4e56-973f-55394b65683c.md) · *ft*
 - [We must save Ukrainians from catastrophic winter energy shortages](75649cf7-b40d-45da-94d0-6a571308f74b.md) · *ft*
 - [Suella Braverman taps into rightwing speaker circuit](cbb2e0cc-84b2-4a0d-a91f-ae14b8293e88.md) · *ft*
 - [Singapore PM warns of regional fallout from US-China tensions](f5c1592e-c2d6-4638-a12a-18f0355928aa.md) · *ft*
@@ -30,17 +35,24 @@
 - [Blinken visits Israel as US intensifies push for a Gaza ceasefire](a9232ba6-d44f-4152-a6ac-0fb420eb2ecc.md) · *ft*
 - [Democrats on defensive after Kamala Harris’s economic plans poorly received](bf25c1c5-74d5-4927-b73a-5129f75c28dd.md) · *ft*
 - [The Democratic National Convention hits Chicago](c02bf51d-c1ad-4ef1-b697-891f37392a4b.md) · *ft*
+- [Fed’s Daly backs gradual interest rate cuts as inflation ‘confidence’ mounts](f3574817-0ac5-4e45-a36c-b227a782de03.md) · *ft*
 - [FirstFT: US start-up failures up by 60% despite AI funding frenzy](ddc9df71-b5a6-410a-a5b1-8095b815ea86.md) · *ft*
 - [FT Crossword: Number 17,818](f134074c-bf8c-49ad-bf4b-bf4a3d80713e.md) · *ft*
 - [Grant Thornton has ‘questions to answer’ over Birmingham council bankruptcy](0afe61eb-5dde-4962-94fa-ea07b289a381.md) · *ft*
+- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](00b25dd3-6860-4f8f-b16f-b93aaba2cb86.md) · *ft*
 - [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](04d29aa6-f388-46d5-968e-527837413b37.md) · *ft*
 - [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](13c58d35-2750-4dd1-8b94-a8d31e747d79.md) · *ft*
 - [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](196c4a1d-0a8e-4ba2-8fe3-21da8453ce8e.md) · *ft*
 - [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](30f35a41-e6ec-4dac-b604-d19ec5a631ec.md) · *ft*
 - [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](4647d74f-eb9e-4f2d-a085-567356f5be12.md) · *ft*
+- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](5679b6cd-ac67-4492-a42a-a3ed95713c15.md) · *ft*
+- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](59c1561f-ec3e-471f-9bea-e884379e3111.md) · *ft*
+- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](5dfcdc6d-7ecd-4122-9c2b-a45edc2e64ea.md) · *ft*
 - [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](7c50347e-6985-4529-8dda-b41f197d1e0f.md) · *ft*
 - [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](7ea8ac0c-1921-4af4-b0bd-0f5fd8b31b6f.md) · *ft*
+- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](8ab41c18-8364-4e3c-b49d-1ad12b281063.md) · *ft*
 - [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](95ff0200-1586-46ac-aa26-c2b069e0a725.md) · *ft*
+- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](96b47308-b11c-4ccf-999a-fc62ede62346.md) · *ft*
 - [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](97e24588-6179-4840-ae51-2ccffa9b7159.md) · *ft*
 - [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](9c5f9f2a-9718-4f57-9a99-9899b6cc2361.md) · *ft*
 - [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](acde9ba7-cbb9-460e-9cea-51feedbaea63.md) · *ft*
@@ -51,4 +63,5 @@
 - [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](d2ea8abc-f0b0-4cb3-beef-62c5eecef80b.md) · *ft*
 - [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](d926e8c6-a769-4800-91ff-cd3166255798.md) · *ft*
 - [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](edb224f4-09a7-48dd-ac4b-7b51e277fcd2.md) · *ft*
+- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](f3946e39-6836-492b-aba2-672b6f8a7e91.md) · *ft*
 - [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](f6310325-3bf5-4833-8fea-d83d63a9e175.md) · *ft*

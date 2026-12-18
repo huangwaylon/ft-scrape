@@ -1,15 +1,24 @@
 # 2024-09-26
 
-102 articles · [September 2024](../README.md)
+147 articles · [September 2024](../README.md)
 
+- [New York mayor Eric Adams indicted after corruption probe](d4a79bc7-e3a3-4aea-8782-92e2c2634340.md) · *ft*
 - [Arooj Aftab is queen of the night](2d1bf350-8e76-4622-831b-73d6c6b297d5.md) · *ft*
 - [Is a stealth bomber-shaped plane the future of air travel?](1ac5a392-6ac8-4c5a-8cad-f1a858239219.md) · *ft*
+- [Only six businesses sign up to customs sites in UK freeports](9c7a0b55-271c-4b5f-8463-2ffa9b3535ea.md) · *ft*
 - [Saudi Arabia ready to abandon $100 crude target to take back market share](1d186f62-5941-4f9e-aef1-7d93a8a696cd.md) · *markets*
 - [Belgium calls for EU ban on Russian gas as imports rise](d23591fc-0463-4346-865c-0e851a256ed2.md) · *markets*
 - [Big corporate predators bolster global M&A market](dadf74e1-7934-49e2-919a-f4ef5fbbb8df.md) · *ft*
+- [Mario Draghi’s ‘old Europe’ mindset overlooked eastern dynamism, ministers complain](c69137b1-213f-4aa8-8407-ad6fa5c6201d.md) · *ft*
 - [Iran races to allay Hizbollah fears](708af320-420a-4dad-bbe5-48540b41f329.md) · *ft*
+- [Why eight Tokyo minutes from office to metro is too long](d67680b1-bfeb-461c-bc55-52257afbfc37.md) · *ft*
 - [News publishers and broadcasters warn over advertising blacklists](51216ef9-b4b7-43ca-86b6-8da1ff6f65cd.md) · *technology*
+- [CEOs want their megadeals](d9c51a0d-b723-42b3-affc-dfe822426ea0.md) · *ft*
+- [Mexico is diverging from North America — Washington should be worried](c28020e0-d4ef-4c58-b7b8-7b63521b36e5.md) · *ft*
+- [China’s accelerating green transition](4afdd319-230f-4763-8107-d8a43308dcfc.md) · *markets*
+- [Nuveen joins rush of asset managers to open Abu Dhabi office](a2ad8338-c0a2-4fa8-9eb8-663bbb5aa09e.md) · *markets*
 - [The Empusium — Olga Tokarczuk’s carnivalesque homage to Thomas Mann](9860c14b-366f-4168-a7d1-e26c5b6dd92d.md) · *ft*
+- [How a Chinese billionaire’s Silicon Valley splurge caught the eye of the FBI](14d8b9dd-a415-4f2a-90e1-a3f9417e402f.md) · *technology*
 - [Developer Rajan Bijlani: bringing Chandigarh to Primrose Hill](708bbb65-f7b5-49ae-add6-e254ca690b49.md) · *ft*
 - [Art Basel, Frieze and Tefaf pledge to halve carbon emissions by 2030](af92810d-2410-413a-bd64-db8cce0a1bec.md) · *ft*
 - [Megalopolis film review — Francis Ford Coppola’s eccentric epic is best when it’s silent](e46e0037-e3aa-4c51-8916-dbc11d4f776d.md) · *ft*
@@ -23,8 +32,12 @@
 - [FTAV’s further reading](529ead11-75dc-4b0a-bc76-477e96cce27b.md) · *alphaville*
 - [How EU funds paid for risky African aid projects](2d6103c6-0578-4581-b29b-d3fb52caaafa.md) · *ft*
 - [China’s market stimulus experiment](d8085aae-a8ed-4ff6-886c-aedcd6545830.md) · *unhedged*
+- [China lifts markets with promise of more support for economy](99a31ef2-335b-44d8-9528-395de654f02f.md) · *ft*
+- [TCW backtracks on ETF conversion plan](a8e753ce-a65e-47c2-9803-2182d788c6ec.md) · *markets*
 - [Thames Water credit rating slashed as utility races to avoid nationalisation](d552c89a-e82e-4be1-8dd9-6f417d18cb01.md) · *ft*
 - [Inheriting a mess](f4ba2358-d6da-4aa8-972e-b5f620c2e08d.md) · *ft*
+- [H&M warns on profit target amid higher costs and intense competition](71988b76-6c72-4b60-970c-205342b08563.md) · *ft*
+- [BASF slashes dividend amid worsening German industrial gloom](cf1f1c7a-85df-467d-a15e-c04d1569ca94.md) · *ft*
 - [Neta founder’s crystal ball and US targets smart auto tech](175d45b8-d01b-486b-aa2b-fc2c0c41a2d3.md) · *technology*
 - [There is no quick recovery from Hong Kong’s property slump](a03c5d51-00af-4aba-a398-604a8e6fb38e.md) · *lex*
 - [Commerzbank to hold first meeting with UniCredit on Friday](3fd7cd39-454b-42f8-87d6-e2b7be88f2df.md) · *ft*
@@ -36,13 +49,19 @@
 - [Private equity just smashed another record](6c3ca595-2006-4333-9d54-fb17b74d0424.md) · *alphaville*
 - [European Central Bank is likely to cut once more in December](28fce746-c8b5-4098-a785-5085d046079e.md) · *ft*
 - [The very still lifes of Poppy and Joseph Jones](968f6bcf-1618-4d87-aff5-a9cefd0b6f38.md) · *ft*
+- [After the strongman](001c74aa-b276-4584-96f2-2fcff859cc73.md) · *ft*
+- [Can I fall back in love with fine dining?](f5fc4bc8-7e5e-4464-ab56-5443cfd6df92.md) · *ft*
 - [Can machines be more ‘truthful’ than humans?](5cbecda3-f1b5-4b60-9589-c7ef5fdf6696.md) · *technology*
 - [The British state is not fit for Starmer’s purpose](eac1f3e2-8e89-49df-826c-ed458a29b4c2.md) · *ft*
 - [Antimicrobial resistance is dangerous in more ways than one](d2abeb2c-9e3a-4fea-b32f-f0235d5bb5bd.md) · *ft*
 - [The Mighty Red — the bitter taste of failed crops and doomed relationships](459ace38-fdeb-465a-a90a-54f879aa5174.md) · *ft*
+- [Trump policies would put US at a ‘competitive disadvantage’, warns clean energy boss](a09c2307-6d25-498b-9cac-eded26bac725.md) · *ft*
 - [Israel’s northern metropolis prepares for war](23bdc6af-fbd7-4182-9ebe-3d5d46ab58dc.md) · *ft*
+- [Ubisoft shares fall 17% after it delays launch of new ‘Assassin’s Creed’ game](293b3384-1326-4bb5-9ebf-29b2a6e1a218.md) · *technology*
 - [Monet’s luminous London paintings at the Courtauld are a tonic for grey days](fd041dcd-ad99-4434-bc9e-b6d6f6e78115.md) · *ft*
 - [Top economists downgrade Germany’s growth forecasts](fa38c787-7621-4e2c-a04b-2b347c831015.md) · *ft*
+- [FCA chair says he will not quit over whistleblower mishandling](773ed867-7cfe-43c6-a2bc-21b55a4686b3.md) · *ft*
+- [Inside Hardy Amies’ garden: ‘an opera in four acts’, rewritten](70691a7c-c21a-4279-8e80-b6fd939e1a16.md) · *ft*
 - [Private schools fill gap for special needs pupils in England](ffed4e97-91ab-462f-9da3-f3907649a4d3.md) · *ft*
 - [Starting out in work? Here’s what you need to know](e419888b-205d-4c92-a9e7-1b54056e64a9.md) · *ft*
 - [Can a revamped Axa breach its valuation frontier?](26aa2974-f78b-4218-b0f4-ba999bf9f337.md) · *lex*
@@ -50,14 +69,21 @@
 - [Volodymyr Zelenskyy to meet Donald Trump following Republican backlash over US trip](401e6019-4d52-4af9-919f-c1a133badd3d.md) · *ft*
 - [Stefano Pilati offers a stitch in time to fast fashion](74dcc649-8edd-4b55-9615-72ced84c5f55.md) · *ft*
 - [A crystal ball wouldn’t make most of us rich](fda8069a-055b-4534-9bcf-ff5c90783a2a.md) · *alphaville*
+- [Damaged ship carrying explosive cargo anchors off UK coast](612414be-00d2-4ce1-a15e-b452eb4b03b4.md) · *markets*
 - [Turkey raises $3.5bn in record international bond sale](f46fa1ce-e9eb-46ff-832d-6c009503ee88.md) · *markets*
+- [Beware markets’ post-Fed cut complacency](c7993124-0a18-4f64-9b8b-dd8496ee6050.md) · *ft*
+- [SoftBank-backed fantasy sports start-up accused over unlicensed gambling](618923a7-25a5-468a-b06f-6e2d762cbbe2.md) · *technology*
 - [No Musk, more sponsors: UK races to finalise investment summit](db810485-65c3-4567-92b6-6c1ab148b0d2.md) · *ft*
 - [Rivals are not the only reason for CME’s lost lustre](20fbdbbb-7ad8-4109-84d9-11960e863c68.md) · *lex*
 - [New York mayor Eric Adams accused of taking bribes and gifts from Turkish sources](1f02f2f1-41b2-4927-b161-f82c20c46aa3.md) · *ft*
+- [Thames Water’s credibility is disappearing with its cash](308e2657-8d36-4ed7-ade1-4439881f81b8.md) · *lex*
 - [Citigroup strikes $25bn deal with Apollo to launch private credit venture](6d32e665-8bd0-4d1c-b41d-d810c45922b1.md) · *markets*
 - [Grounded, Metropolitan Opera review — drone-pilot story has polish but lacks musical drama](2664ef9b-3a97-4ab1-a7e6-f17dd90d0354.md) · *ft*
 - [Six exhibition posters to buy now](959cc56a-4037-4831-a43d-b03265c7f5b0.md) · *ft*
+- [Northvolt to be served ‘suspicion of gross manslaughter’ notice over worker death](3f17f44f-d9e1-4105-80c9-8c949798def9.md) · *technology*
+- [FirstFT quiz: the week in news](5fb90297-7dcf-4669-893b-292b335f6f5e.md) · *ft*
 - [Anglo boss says potential suitors must pay ‘right number’ for group](535762ef-633b-4b9b-ae5e-117adc507c71.md) · *ft*
+- [The Outrun film review — Saoirse Ronan stars in portrait of addiction and recovery](38838421-d99d-4b9a-92fb-dfb61dc49497.md) · *ft*
 - [Wolfs review — George Clooney and Brad Pitt are rival crime cleaners in blackly comic soufflé](95b2b37f-6d41-40dd-8a46-be0a9a809e91.md) · *ft*
 - [Will & Harper film review — Will Ferrell and Harper Steele are two old friends on a road trip](627d2b18-03f5-4127-9746-c4932346162a.md) · *ft*
 - [‘You do just wonder what on earth they were doing’](56a062eb-0061-4722-bccf-327764492936.md) · *ft*
@@ -68,8 +94,11 @@
 - [Russian businessman loses London lawsuit against sanctioned oligarch Andrey Guryev](fd806981-944d-4fad-85da-eca83cb9f7c2.md) · *ft*
 - [Sri Lanka bets on a leftist outsider](f052633f-aad9-4fd6-ab07-87b045ddce41.md) · *ft-view*
 - [Reeves to tell UK financial watchdog to prove it will support growth](b3876fbc-7bb6-4356-a7d0-667f8880317b.md) · *markets*
+- [Workers getting share in windfalls as private equity firms soften image](28610500-f733-4c47-9ad5-f731e5bf4f90.md) · *markets*
 - [Chevron will leave John Hess off its board to win merger approval](58df486d-a4a3-42ff-bff4-99eb6c032d2f.md) · *markets*
 - [Immigration and unemployment](762372f6-e9ce-4442-8569-dd8ff588ab3c.md) · *markets*
+- [Transcript: Immigration and unemployment](0b8d7d8d-6604-4f87-bd72-06dbb2936bf4.md) · *ft*
+- [Argentina’s poverty rate soars above 50% under Javier Milei](ccaeb4f5-6818-4aec-8112-cbf3639ad557.md) · *ft*
 - [Keir Starmer meets Donald Trump in New York](1c44de45-2a8b-4d51-b188-12525bbf8794.md) · *ft*
 - [Japan’s prime minister race goes down to wire](000dc890-f664-430a-a9de-17d9191bd018.md) · *ft*
 - [FirstFT: Hurricane Helene hits Florida](2f0099f5-a4f5-4340-a8c9-ed2789359d4e.md) · *ft*
@@ -80,23 +109,39 @@
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](12de1f08-49c1-45b1-8b39-5896ce08e2a4.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](15df9591-e157-4d40-acd6-63865838ac50.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](29b126ee-1b6c-4d26-9656-b2a6f6ec5e97.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](2dd56fde-f940-4470-9c38-87eee769bef1.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](330d546b-ba9d-4680-87bd-cde901d8d884.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](382dd43b-4b6f-4407-b271-9414658b952c.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](3dd51f95-a3d5-44a0-b1dd-a58444849567.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](3e36cd9a-276c-4b2b-8936-b44e223bebfe.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](4514e69d-aa4c-427e-a2a7-99600110e35c.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](4834bafb-89b0-4780-8ae0-443bed9c47a8.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](53db5d6c-6cea-4f63-a26e-982f874fdf01.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](5af79248-2940-4d8a-99fa-84511720d43f.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](615dce6f-f496-454a-a69e-cffabdbce49f.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](6169d92f-a329-4dba-828b-d21f6ed3d83b.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](635f0029-fd94-4282-a746-3585d0013fa5.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](6e0f55ea-1a93-429f-a4b2-cf2e888c4a9a.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](762c6199-60a5-48dd-98f0-e4dc3438480b.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](7bb25600-2799-40db-99bf-df66e0e6a27e.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](81b2b072-f86c-41e7-ad5c-556df1eb88b2.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](8c53b0ca-b9f0-4c70-9e47-d454be5ee7e8.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](92d95ba6-a48b-44ea-90dd-7ce9e022789d.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](96f4e3d3-5da2-470b-855a-a40d19a6992e.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](9cae6a63-1363-42db-bb9a-f5092c15fc14.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](a482a5be-7a69-4b3f-84c4-e5fc0d13387b.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](aae25d09-6718-4667-a263-1ff2654b90a6.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](add9dcc5-104f-4188-9c7f-182639abfc0b.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](af02d699-1135-4cda-9fe3-964bb670fc5b.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](bb8342c9-c419-40ef-b476-550dce703a5b.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](ccbef245-59d4-49ae-8af8-68933ac33070.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](ce723e9d-3b77-43a9-ba94-1a1ae3158b94.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](d6062cd0-3919-4d84-a16a-63537dcbd80d.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](d6929941-e256-4661-96e4-83d2369a7f7b.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](dc3b4ba6-826c-4dce-98db-9d4cea76da1e.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](f2231875-efaa-420e-bc43-b60596ad0f31.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](f797c92b-e1cf-4342-ba5e-2f8a97528003.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](f814746e-be9b-43a7-97fa-a370d579d911.md) · *ft*
 - [Letter: The missing tools in the fight against online fraud](e8f402f4-54eb-4786-88de-0ab81d286fa1.md) · *ft*
 - [Letter: That old joke about the two kinds of European](ee82fee9-d21d-4f0a-b7b5-6b4a1a9f4f07.md) · *ft*
 - [FT Crossword: Number 17,853](421e9f79-89cc-469b-b3aa-c1dc60dcb349.md) · *ft*

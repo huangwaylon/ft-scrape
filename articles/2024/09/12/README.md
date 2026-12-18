@@ -1,70 +1,145 @@
 # 2024-09-12
 
-66 articles · [September 2024](../README.md)
+141 articles · [September 2024](../README.md)
 
 - [Letter: Complying with pesky EU rules is small price to pay](9b34bd9a-6d4d-4853-9d53-912378f5e5f6.md) · *ft*
+- [Letter: House insurance, another north-south inequality](b5881f79-45cd-4c58-b8e4-ce997b0020dc.md) · *ft*
+- [Donald Trump strays from reality in televised debate with Kamala Harris](7b64d0be-78aa-4101-a554-96fdf7b77043.md) · *ft*
+- [Letter: Heated tobacco debate keeps getting hotter](7c0f5d76-705d-4eca-bf89-eb2def51546b.md) · *ft*
 - [Letter: Spare a thought for Bertrand Russell’s chicken](eb92bef6-89c0-45ee-8b93-97f763bea296.md) · *ft*
+- [Letter: Green energy must demonstrate it has the right connections](4e01121e-c58f-4040-a613-087113bd00df.md) · *ft*
 - [Peru’s former president Alberto Fujimori dies aged 86](e05788f7-9bd6-4c37-b5d9-c44078a42ffd.md) · *ft*
+- [US Navy Seal unit that killed Osama bin Laden trains for China invasion of Taiwan](0a535bbd-767e-406a-8624-1af9cb7246f7.md) · *ft*
 - [7-Eleven owner taps Nomura to advise on takeover battle after rejecting $39bn offer](5c603328-69cf-4b55-bb4f-09327596c652.md) · *ft*
+- [Japan gears up for ‘wild west’ leadership race](4b354025-3215-46d7-bb32-6cdda6aefd57.md) · *ft*
+- [Why Russians are still backing Putin](df5352ef-fd09-48a3-bd20-5811594b00c4.md) · *ft*
+- [Medical pay inequality weakens fight against infectious diseases](f7f7a6d9-a8fc-4efb-b8cc-2fb52497de62.md) · *ft*
+- [What’s your golden thread count?](b66a9f2f-a62e-4eea-82a9-7eb71cb3b7c0.md) · *ft*
+- [Inadequate diagnostics increase chances of another pandemic](3860ade9-9b6c-49e9-8e94-526a20d53600.md) · *technology*
 - [Interior designer Rose Uniacke’s guide to ‘quiet luxury’ colour](02529466-9d93-4b80-b6f8-68eced3e5643.md) · *ft*
+- [Brussels explores Draghi option of extending up to €350bn in EU debt](5c1929d5-33e0-4ccb-83e3-cc5a678e1a23.md) · *ft*
+- [Book review: surveying the four decades since Aids](41f94149-2a32-4aec-95d3-aaa68e716041.md) · *ft*
+- [Industry hit by ‘significant funding gaps’ after switch to T+1, Citi says](3c9b2fec-6d3d-4ed4-98ad-f5625be0fae8.md) · *markets*
+- [Healthcare industry cannot mask its sustainability problem](f2974759-6330-4607-8c7d-7f045e48b82e.md) · *ft*
+- [Andrea Orcel plots UniCredit’s boldest move yet on Commerzbank](acf755da-38db-4969-b834-1f7f332b23cf.md) · *ft*
+- [Public health in global south faces vaccine cold storage challenge](ad0b0e49-9813-4f10-92fa-d2317dd88c86.md) · *ft*
 - [Gary Stevenson claims to have been the best trader in the world. His old colleagues disagree](7e8b47b3-7931-4354-9e8a-47d75d057fff.md) · *alphaville*
 - [Valentino’s Jacopo Venturini: ‘We are selling dreams, emotions and entertainment’](5b7ca80e-e333-4986-ba74-5988062a9bc5.md) · *ft*
 - [We must strengthen public health surveillance to stop disease outbreaks](c7a0b459-9456-4409-bb8e-6e011238a636.md) · *technology*
 - [Is there a future for steelmaking in the UK?](d997ec19-3598-4086-8bda-b95291e0d3d8.md) · *markets*
 - [Bird flu and mpox show little learnt from Covid about future pandemics](2ff195fc-b89d-401d-acfa-800aff68bb80.md) · *ft*
 - [How China has ‘throttled’ its private sector](1e9e7544-974c-4662-a901-d30c4ab56eb7.md) · *technology*
+- [Pharma groups to tackle greenhouse gases from asthma inhalers](9e9dac20-8b22-432c-ab6f-2acc64eadbf6.md) · *ft*
 - [New US stock exchanges seek to make a mark](0c092eb4-0344-40ee-a221-46fcff1f5722.md) · *equities*
+- [Rahul Gandhi brings a different India to Washington](b1709eee-25ef-44b6-a05d-0ceedc06569a.md) · *ft*
+- [Oil tumbles out of narrow trading range as recession fears grow](b07739e3-a758-46ed-a457-3356d5776178.md) · *markets*
+- [How to reboot EU foreign policy](66da22f5-2bc5-4769-b8ce-67ab01a7ea48.md) · *ft*
 - [Europe’s most notorious banking dealmaker returns](595e294e-162c-473d-8513-7c337ee7090d.md) · *ft*
 - [Donald Trump re-election would imperil climate action, leading scientist says](c47be51f-76a4-4ff5-8953-a577a24149fd.md) · *ft*
+- [Spain vetoed Hungarian bid for train group ‘over Ukraine concerns’](713c8b73-5ae6-4e08-90e3-b6fd92294da7.md) · *ft*
 - [Can Todd Blanche defend Trump without losing his soul?](e3812221-6661-4fa1-8755-fc1d80748d6a.md) · *ft*
+- [Why Russian oil and Ukraine spurred Spain to block a Hungarian M&A deal](82d70417-7cff-44ff-bd54-14116fc09e70.md) · *ft*
+- [Transcript: Why Russians are still backing Putin](eef61093-9db2-4bf6-9c81-0e4e6c218c87.md) · *ft*
 - [Inflation is still dead](b57f8e66-71c7-4a3e-8dc9-1e2f8a4d7e2b.md) · *unhedged*
 - [PGIM becomes latest US asset manager to open Abu Dhabi office](8960e1c4-14f5-4fb3-9df4-5c784014df3a.md) · *markets*
 - [FTAV’s further reading](01c13070-d7cf-431c-ae9f-c1927d3aaba2.md) · *alphaville*
 - [UK regulator waters down new capital regime for banks after City pressure](1e22895f-5223-4281-91a7-e458dfbd4add.md) · *markets*
 - [John Lewis hails turnaround effect as Waitrose sales help narrow losses](d9f42294-e447-4fec-874f-9ace6ba67c53.md) · *ft*
 - [UniCredit approach prompts doubt over Commerzbank’s buyback plans](eb6c88e9-e169-44f0-a3a3-b238cdc82fdb.md) · *equities*
+- [Export clampdowns and a smartphone face-off](38c59347-99fa-4ed0-ad81-d8c19f6687bc.md) · *technology*
 - [It’s time to end creditor-on-creditor violence in sovereign restructurings](8d90ffa3-0dca-4b96-b15a-43af40c99b16.md) · *alphaville*
+- [Oil prices to keep falling as demand weakens, says IEA head](dce711a3-5b03-46e1-b9ff-41dba57ef0b8.md) · *markets*
+- [NHS to receive ‘no more money without reform’, says Starmer](81f70218-742a-49a2-b4e0-076d89be5de8.md) · *ft*
 - [The Hertz bankruptcy bonanza has slammed into reverse](5f170573-1d36-4917-a6b1-146f5f228402.md) · *lex*
+- [Global jobs market shaken by green transition](a15badc1-93ba-4a3a-b763-66b183d93f67.md) · *ft*
+- [Serious Starmer leads a Roundhead revival](e993dd4b-f2c0-43fc-bc41-788f7aec01f2.md) · *ft*
+- [The AI bill driving a wedge through Silicon Valley](c5e7bf0b-cadc-4673-b2d8-daa9d89f2230.md) · *technology*
 - [Postcard from Turkey: a floating retreat for wannabe guitar heroes](4dc1af83-bbcb-4eb8-82a7-8ae7d8d48741.md) · *ft*
 - [Mario Draghi calls for joined-up thinking in Europe](b0fafe09-dd57-46dc-8539-69577ea8969e.md) · *ft*
 - [Ibai, London: ‘Deep in the testosterzone’ — restaurant review](ff1c4cbc-3b8d-4950-bcbf-64452bdbfca7.md) · *ft*
+- [Trainline raises profit guidance as UK rail traffic recovers](12f00470-570c-4f14-82d0-57a38d48eec6.md) · *ft*
+- [UK government finances are on an ‘unsustainable’ path, watchdog warns](8d131ebf-d06a-478c-8c42-943abfac2449.md) · *ft*
+- [Tesco warehouse staff win ‘fire and rehire’ case](12eefe33-7ca5-4c69-99da-7697c3d9d282.md) · *ft*
+- [Lee film review — Kate Winslet is vivid in close-up of war photographer Lee Miller](fc22f83b-2744-4c86-aef6-05f9c9ebcf9d.md) · *ft*
 - [Small Rain by Garth Greenwell — the boundary between fiction and life](9d8848ca-44d3-4b74-a6f4-f896b55a4bbf.md) · *ft*
 - [Why US utility bills could be set to surge](06834d6a-4543-4c5a-97c4-0e6ed11713bc.md) · *markets*
+- [WTO chief urges EU to rethink deforested goods ban](74d7fb09-64a8-4fac-9200-d0c20fe4f4d2.md) · *markets*
+- [The surprising truth about failure in business](4d3aa266-b05c-4101-9136-68b96aa81bb4.md) · *technology*
+- [Private equity-owned Springer Nature plans Frankfurt IPO](a8beb1ed-9958-4e82-ad38-696a36804b7e.md) · *markets*
+- [Hugh Grant turns sadistic Heretic and Lily James is hacked at Toronto film festival](dbaf7cf5-a8cb-43e7-8b44-2ad4d324fb8d.md) · *ft*
+- [Lloyd’s of London plans rules overhaul to tackle ‘inherently unacceptable’ behaviour](634950e8-373a-4033-93a3-591730969d68.md) · *ft*
+- [UK police and crime minister’s purse stolen at police conference](21fd0bb9-d561-4125-ac9b-784a77c372f1.md) · *ft*
+- [Grangemouth oil refinery to close after rescue talks fail](069740cb-8e4b-4a80-8e09-31b14ae16132.md) · *markets*
 - [ECB cuts interest rates to 3.5%](3e8bb08a-88b3-4579-b7ed-498e7b753120.md) · *ft*
 - [The Critic film review — Ian McKellen thrills as a vicious but needy theatre reviewer](bad40864-fdb7-424b-be26-bb46a97fbcb4.md) · *ft*
 - [My Favourite Cake film review — beguiling Iranian comedy set in the autumn of life](bf1a8f6c-1cbe-491e-97e9-798c9d7b5325.md) · *ft*
 - [Speak No Evil film review — James McAvoy leads dark comedy of middle-class manners](8282b458-d11b-4d13-9a1d-893e2f8888e0.md) · *ft*
 - [BlackRock and Partners Group team up in latest effort to target wealthy](9a9ec19a-665e-409f-9e12-373ad3008a9b.md) · *markets*
+- [ECB delivers rate cut with few hints on next steps](837c390e-f7b9-4419-8fab-603b3d0cfeb0.md) · *ft*
 - [Donald Trump faces fresh doubt after debate performance](26a18a56-310f-4e8b-b124-cd26d1d28ebc.md) · *ft*
 - [Northvolt shows Europe’s battery makers face make-or-break moment](2f69f80f-5a9e-42e7-bb95-ce0465c0ed89.md) · *lex*
 - [Brookfield wants to move for some US index fund love](c8d953f8-c77d-4eba-bff4-9f1691f7e774.md) · *alphaville*
 - [Frank Hester gave Tories extra £5mn before election](2cfb5e08-76e8-499b-9067-807361335bb0.md) · *ft*
+- [Israeli air strikes kill 6 UN staff at Gaza school sheltering homeless](6760d8ea-f11f-4681-b71a-2dac03a0db2b.md) · *ft*
+- [Astronauts complete first private spacewalk](42253b8e-29f9-4d3e-9f90-56fe46e8c76f.md) · *ft*
 - [Hot property: five homes available to buy in Brussels](e62ce06f-958a-4fde-a14e-0bb199649c9f.md) · *ft*
+- [Antonio Pappano opens LSO tenure with exceptional Sibelius and a MacMillan premiere](ad963dae-8e99-4f4e-8ffd-bea543ce721c.md) · *ft*
+- [UK banks commit to 350 high street ‘hubs’ to replace closed branches](c7d0b1e2-115f-4547-856b-2220b75f4665.md) · *ft*
 - [France’s departing finance minister urges discipline on deficit](e9b461d6-a9a4-4b78-8701-9076566b0278.md) · *ft*
+- [‘Dire’ NHS report shows scale of Sir Keir Starmer’s turnaround challenge](bc342fea-6e7c-4725-aed9-caeaedd890f1.md) · *ft*
 - [Reeves should tackle excessively generous pensions taxation](d6d6e7bf-7d7d-4598-8950-d7d0bf128491.md) · *ft*
 - [Scotland on ‘mission’ to pursue private finance for green projects says Forbes](aa3c8928-e66f-4006-ad90-d2faa72c99d1.md) · *ft*
+- [Nokia seeks to replace CEO in bid to revive falling sales](5f086aee-91b9-421a-9f32-c33e67b1af7f.md) · *technology*
 - [US and UK to discuss allowing Ukraine to use long-range missiles against Russia](91cc658c-8a64-4739-a3ad-2a8e482bf94f.md) · *ft*
 - [Boho wedges are back](2cf07e65-02d9-4552-b460-6d7f3f868960.md) · *ft*
+- [Floating Points: Cascade album review — cerebral, kinetic dance music](9f39a68d-d861-4ba2-971d-4acb37c78d28.md) · *ft*
 - [The Grand Tour: One for the Road TV review — a misty-eyed final adventure](4c4cd06c-7be3-40d0-bf8f-c0253b5b7fb6.md) · *ft*
 - [The Penguin TV review — Colin Farrell mines vulnerability from his villain in Batman spin-off](24929efa-8e5c-4476-baa4-7df9bffe2c21.md) · *ft*
+- [Christie’s buys classic car auction house Gooding & Co](30fe445a-e52b-4da8-b0b8-8c619821c58b.md) · *ft*
 - [Science will test Britain’s global ambitions](0d9b90c7-57e2-4ded-b02b-fa2c9722e575.md) · *ft*
 - [America has an innovation and incumbency problem](f8a8f753-74fa-4c03-ba5f-acb6480c6d48.md) · *gillian-tett*
 - [Is Wall Street’s big trading boom over?](e4abea06-bb2c-4763-baaf-e1d15408f981.md) · *lex*
 - [FirstFT quiz: the week in news](660c36bb-4b78-43e6-b720-56c9551c2baf.md) · *ft*
+- [The $200bn man: Larry Ellison’s wealth rebounds as Oracle joins AI boom](a2834bdd-0ed5-45ef-9708-d9b7195a57ee.md) · *technology*
 - [EasyJet demands UK air traffic chief’s sacking over ‘ongoing failure’ to tackle disruption](3b9d96a0-acf1-44a7-899f-b329d2a39d13.md) · *ft*
+- [OpenAI launches AI models it says are capable of reasoning](af6b293c-113d-4aac-b9d8-d4f65596f645.md) · *technology*
 - [A long and difficult cure for Britain’s NHS](cc0204e7-d260-42c0-8747-290f15d479f9.md) · *ft-view*
+- [New York police commissioner resigns amid federal corruption investigation](7877e480-d9ae-4d03-925f-ad1e920ebdae.md) · *ft*
 - [Chats with AI bots found to damp conspiracy theory beliefs](909f33d1-0d33-440b-a935-cfa65d2fccd1.md) · *technology*
+- [Berkshire Hathaway vice-chair Ajit Jain sells more than half of his stake in company](16b5a89e-0112-4059-bb76-a97e851edad8.md) · *ft*
 - [Federal Reserve wrestles with how aggressively to cut interest rates](bcff6242-2442-4369-8c15-8524c6bea60f.md) · *ft*
+- [How Ireland got too much money](63ec0c0d-4522-4356-9035-d94bf203d7c8.md) · *markets*
+- [Donald Trump rules out another US presidential debate](23930de5-93a5-4a87-a4c2-452afcaa3493.md) · *ft*
+- [FirstFT: Boeing workers back strike action](cba50ae8-42d6-43e1-bed7-cf23f34b85ba.md) · *gillian-tett*
 - [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](03cd233b-00ce-4851-b179-f062fd37a460.md) · *ft*
 - [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](1a3371f0-651f-4c15-aca5-bc2bd4da3ede.md) · *ft*
+- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](1d774a9c-8040-42dd-ae63-d2044703c543.md) · *ft*
+- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](25192649-9d8a-4be2-a881-e66df2381b43.md) · *ft*
+- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](25229c4f-1f0d-4038-a608-3a4675259b27.md) · *ft*
+- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](2d98df0e-3336-40de-afcf-efc1f367b978.md) · *ft*
 - [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](39fb0804-3a0e-4998-882b-593d6d1853b0.md) · *ft*
+- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](4de44a04-8898-4eac-998b-bbea9a5eb3fb.md) · *ft*
 - [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](5a57413d-09dd-4e3a-b0a1-39037328a31a.md) · *ft*
+- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](607cf847-e85a-49c0-8062-6cc12b144117.md) · *ft*
 - [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](632dbc4c-066d-42ba-bf19-ea706f640198.md) · *ft*
+- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](6347ed3e-d0fa-460f-9e64-13d87fe217b4.md) · *ft*
+- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](67a8590e-fd72-4ce6-b719-90c8d3309b98.md) · *ft*
+- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](6be684d5-6454-4f57-b39f-7c376d552131.md) · *ft*
 - [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](73a7fc94-15a6-42cf-854a-f1ee310fe8e6.md) · *ft*
+- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](7a42b672-2dfe-43a5-8212-1c7d4e52c880.md) · *ft*
+- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](7e4f4bca-c294-4e49-b296-9ceff898bb88.md) · *ft*
 - [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](88462350-9875-4af9-9eb5-62965219ff4d.md) · *ft*
+- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](968359de-11ea-4de1-b20b-51d4ae6b599c.md) · *ft*
 - [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](9aca2cb4-30ac-4c95-bbc2-fb474f3192f1.md) · *ft*
 - [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](9e95ba7a-2181-424a-a79a-a743782c1433.md) · *ft*
+- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](a8c01f3c-a08a-4b63-b288-64ea516036e7.md) · *ft*
 - [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](c474db98-1b9e-459f-9bbe-011be24a4657.md) · *ft*
+- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](cc204626-064a-41d3-824a-ccb81638c54f.md) · *ft*
+- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](cf1f26b5-a5d4-4102-a8d4-1466794d0c97.md) · *ft*
 - [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](d6820dba-aa36-4ef8-b02c-caf45589576d.md) · *ft*
 - [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](f322595b-de89-4df2-b66d-d51c1e5a77ba.md) · *ft*
+- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](f6d3fb7d-0728-4921-a4cd-c68e9dfac5ea.md) · *ft*
+- [Keir Starmer to ban TV junk food ads before 9pm in UK public health drive](c3cf15e3-6e6b-4a90-a883-7fb3619454a6.md) · *ft*
 - [FT Crossword: Number 17,841](14dc1d89-ae63-4ecd-af88-8a5dee11443b.md) · *ft*
+- [New rail line needed between Midlands and northern England, study says](ab701668-1955-4ff9-b884-e2d9f4f271c6.md) · *ft*
+- [Lord Darzi declares NHS is broken](1c83c3c3-5a6c-4b13-b082-27fe763f8960.md) · *ft*

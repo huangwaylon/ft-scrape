@@ -1,6 +1,6 @@
 # 2024-07-28
 
-46 articles · [July 2024](../README.md)
+47 articles · [July 2024](../README.md)
 
 - [Brave thinking can restore some broken links between the EU and UK](6049ba53-f3e4-4a93-b290-e898de82a281.md) · *ft*
 - [Six must-see summer art installations](7d36d82c-b609-4ca1-986f-a52f550abd71.md) · *ft*
@@ -20,6 +20,7 @@
 - [EU diplomats ordered to cancel parties after budget crunch](d4761bdb-db59-450f-9781-d516e017b05f.md) · *ft*
 - [Dealmaking revival hands bumper profits to UK ‘magic circle’ law firms](340242fd-e8bf-4962-b434-045b53d64988.md) · *ft*
 - [Pressure mounts on Venezuela’s Nicolás Maduro over contested presidential vote](dd6f8130-7400-4078-964d-23d9abf12dc6.md) · *ft*
+- [European defence in need of big financial boost, says Saab chief](36475f7a-318d-46f2-adee-91797f5bd7c5.md) · *ft*
 - [US consumers show signs of flagging, companies and analysts warn](c92a6912-9ac3-410b-908d-8fb1a59d6a10.md) · *equities*
 - [US home insurers suffer worst loss this century](09a37793-7bea-4c90-a47f-4536405458e3.md) · *ft*
 - [Ocado chief plans to retain group’s stake in M&S joint venture](515bec43-b117-40d9-b802-57c5c1ecfb6c.md) · *ft*

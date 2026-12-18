@@ -1,6 +1,6 @@
 # 2024-08-05
 
-150 articles · [August 2024](../README.md)
+154 articles · [August 2024](../README.md)
 
 - [Letter: It’s not just car numbers in China that have multiplied](b1bc81a3-3de5-4280-9ff1-6f3de61efc39.md) · *ft*
 - [Letter: Cancer story — educational but also heart-wrenching](d6cce1ff-971e-4866-8dee-48c740a9c89a.md) · *ft*
@@ -35,6 +35,7 @@
 - [The power of choosing your words wisely](a6daac48-d030-4fae-adc7-25c8396554a0.md) · *ft*
 - [Asset managers fret over lost gains as investor cash piles up on sidelines](ab2c5531-1b9b-42e4-b3b3-e6220d2595a8.md) · *markets* (equities)
 - [Policymakers need to rethink some rules](47ff47b9-c136-44a8-95d9-63a01803149d.md) · *ft*
+- [Carlyle to sell power producer Cogentrix Energy in $3bn deal](018f9474-3c94-47ed-990d-118432c8bd0c.md) · *markets*
 - [Scores killed in Bangladesh as pressure mounts on Sheikh Hasina](a51375b4-2e27-43d6-b8e6-eca2c1d62b67.md) · *ft*
 - [Bill Ackman’s grand vision unravels](89b47184-995b-41fe-a11a-0acffb195128.md) · *markets*
 - [Transcript: Rethinking income inequality, with Chris Giles](36091832-69c2-46aa-b01a-9467b548af93.md) · *ft*
@@ -50,6 +51,7 @@
 - [The Grapes of Wrath, National Theatre review — epic journey to the west from a world in crisis](43d7f535-102b-40df-a181-71c6dbedd406.md) · *ft*
 - [Asia’s ferocious sell-off has its roots in US AI boom](66d8cec8-f950-43f4-888d-075db2df4d56.md) · *equities*
 - [UK engineer Wood’s shares plunge as takeover by Dubai-based group collapses](e6c39858-a5f9-4bb6-bd90-605a95475ca7.md) · *markets*
+- [Using night courts to charge rioters will add to UK justice backlog, warns prosecutor](9c0fa0ad-e3f3-4265-bfd0-3584628cec2f.md) · *ft*
 - [La Clemenza di Tito, Salzburg Festival review — Cecilia Bartoli star vehicle brings Mozart into 21st century](3a6bd79d-703c-4a41-8b1f-6c3bb1e8c8c1.md) · *ft*
 - [Haleon can shine as investors seek safety in consumer healthcare](bb84d0d5-aa33-4d9e-aaee-67b296d29503.md) · *lex*
 - [Bangladesh prime minister Sheikh Hasina resigns and flees country](fbc835ed-2fe5-4f66-aa57-84dc5fbe98aa.md) · *ft*
@@ -116,6 +118,7 @@
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](46a67ec9-853a-40aa-98b4-47a2e6944f56.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](4bb5e44d-d57a-4e81-a026-12c019ea41cb.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](4e2908c3-bee3-441d-acc7-4a34712e6288.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](53255d09-32fc-44b8-b043-cb31709ca237.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](5533f9c3-deff-45dc-9219-34dadd83dd31.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](5a787bf8-8cac-4ee8-9092-0dace5ae4710.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](5f37e7eb-bd6e-4571-a42c-67c16cb187b3.md) · *ft*
@@ -139,6 +142,7 @@
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](d6e9e2e6-3f75-43ef-b58a-2c45c2f449c0.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](dac2a285-863b-40cb-a925-5fb89e79dbd1.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](dc373d19-2246-4cd2-98fd-1532ca0bc7b8.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](e9619ee6-52fc-428b-a410-f5ab8696078c.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](f2aea44d-a68e-4e18-910f-1356395d4d54.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](f9cffafd-c28b-4127-9367-c53473ba0cc4.md) · *ft*
 - [FT Crossword: Number 17,807](8cdfdc4f-8326-43f2-a0b9-0ff76deaa800.md) · *ft*

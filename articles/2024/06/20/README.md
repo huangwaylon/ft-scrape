@@ -1,6 +1,6 @@
 # 2024-06-20
 
-207 articles · [June 2024](../README.md)
+208 articles · [June 2024](../README.md)
 
 - [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](00613bf9-40a1-41e1-8d90-281f2007c50d.md) · *ft*
 - [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](056b90e8-25dc-4861-901e-c22ea38a65fc.md) · *ft*
@@ -179,6 +179,7 @@
 - [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](5d166dd5-0a84-4e0d-a990-3e4dfe1febd5.md) · *ft*
 - [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](5fd14462-08f5-41a7-bca9-b1db49237f91.md) · *ft*
 - [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](687528e0-2f5c-49f6-8405-de3049123182.md) · *ft*
+- [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](6912dd5e-b0dd-4206-ae0e-d6a547a25618.md) · *ft*
 - [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](6b7a4612-8a91-49d1-96e7-ca02f2fd6447.md) · *ft*
 - [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](6c818ddf-bd0c-4731-bb2f-1d2c8e71ed00.md) · *ft*
 - [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](756ef50a-7ff9-49fe-af30-d904d56fdd1e.md) · *ft*

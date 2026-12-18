@@ -1,11 +1,13 @@
 # 2024-08-13
 
-110 articles · [August 2024](../README.md)
+124 articles · [August 2024](../README.md)
 
 - [‘Dhaka has turned into Gotham’: On patrol with Bangladesh’s vigilantes](e0997f9e-8018-4b4e-b2ca-bfa703183b33.md) · *ft*
+- [The secret of the perfect meatball](45bc9c8b-5fde-42ea-aa31-f4f403e34466.md) · *ft*
 - [Jellyfish Have No Ears — a profound and playful meditation on deafness](741332c0-6c7d-4da9-9b0a-481bd9d2812d.md) · *ft*
 - [German investment in China soars despite Berlin’s diversification drive](339ac2c7-f570-4ec0-8753-54f431c6aa10.md) · *ft*
 - [Investors return to bonds as recession fears stalk markets](076c1d75-a1dc-4c40-99fb-70bc061b5aa3.md) · *markets*
+- [The street dogs that haunted my journey through Turkey’s heartland](7b847547-cf47-47d4-858d-35226b5aa0d8.md) · *ft*
 - [Can active ETFs break out of their niche status in Europe?](0ccb1dd3-3734-407e-87e7-ff203ac80582.md) · *markets*
 - [Digital meatballs and the rise of branded games](66e7c72c-0656-46d9-bfec-a4389c51681c.md) · *technology*
 - [Signs of stability from South Africa’s unity government boost business confidence](0a00817c-4594-451f-a09b-d9a1689cdaa8.md) · *ft*
@@ -30,7 +32,9 @@
 - [UK wage growth hits lowest rate in two years](090b1332-2a22-4c47-a929-d13eaf4539a0.md) · *ft*
 - [Bad Monkey, Apple TV+ review — Vince Vaughn charms in comic detective series](f97e6194-6d8b-44d6-91b5-f066c47ef168.md) · *ft*
 - [India withdraws controversial broadcast bill after backlash](ba8fdc6b-bca8-4dce-8a77-db0bd2763b72.md) · *ft*
+- [Mixed signals on UK wages will prolong disagreements in BoE](9da27e4f-87fe-40c8-ad76-eb4f65d10d53.md) · *ft*
 - [Nobel winners hit out at removal of fossil fuels from draft UN pact](d9918a86-87ba-4f36-a96f-87619221de51.md) · *ft*
+- [Labour will find politics of immigration easier as net migration drops](e61bb763-67c3-4e48-a91f-16f954d858fd.md) · *ft*
 - [Donald Trump and Elon Musk: a tale of two struggling social media entrepreneurs](2f35cd3d-bf8b-4843-bcec-6e1a43a2f483.md) · *lex*
 - [Just Group raises profit outlook after surge in corporate pension deals](fbaee043-4f0d-4f20-bcba-15d8ab6a97b5.md) · *ft*
 - [Chess: Niemann plays England No 1 in London this week as he targets Carlsen rematch](45fad039-80f8-4cf7-8fb6-a0fbbc978119.md) · *ft*
@@ -45,6 +49,7 @@
 - [Hot property: five homes for sale by Canadian lakes](f2cd19f5-706f-47fa-99de-13ebc31d5b34.md) · *ft*
 - [Are tariffs enough to save Europe’s biofuels sector?](a9962875-54eb-4abb-be35-3afd582d4965.md) · *markets*
 - [Decoding Harris and Trump on inflation](203ba87b-4a62-44f2-b654-a594d4252244.md) · *ft*
+- [Rough Justice — a judge puts the law on trial](7f9f6e56-9021-453f-b796-5781de480276.md) · *ft*
 - [Ukrainian forces seek to hold Russian positions after capturing hundreds of troops](ad44e140-d0f8-4b24-b8ae-69866abbfd63.md) · *ft*
 - [Starbucks ousts chief and appoints Chipotle boss after activist pressure](4f9dd365-e20f-4c42-b443-48058990a006.md) · *ft*
 - [Investor expectations plunge in Eurozone](be86a969-adff-4e62-b563-d1ccb3851bd3.md) · *ft*
@@ -55,6 +60,7 @@
 - [The Gambler, Salzburg Festival review — flying saucers and screaming singers](e2fc476c-dbfc-492f-9f10-6c5560bc5d4e.md) · *ft*
 - [Brussels slaps down Thierry Breton over ‘harmful content’ letter to Elon Musk](09cf4713-7199-4e47-a373-ed5de61c2afa.md) · *technology*
 - [UK housebuilder Bellway walks away from Crest Nicholson takeover bid](3f29cf88-765e-47f2-a208-322bf3a9d923.md) · *ft*
+- [Cargill’s revenues drop from record levels as ample crops depress prices](4de2e9ec-4c81-4fd6-a77c-ba8640bcf9ff.md) · *markets*
 - [Johannesburg mayor quits after turbulent 15 months in charge](2e3cf9e8-9bf4-4dfe-b675-da53ce0a7837.md) · *ft*
 - [Urban birds may be spreading drug-resistant ‘superbugs’, research shows](be0553ff-be27-4539-a58d-c9841f4ac121.md) · *ft*
 - [University applications by UK mature students drop for nursing and teaching](ee7e5d59-d893-47fe-99f6-176c2ac65f27.md) · *ft*
@@ -71,16 +77,20 @@
 - [FirstFT: Ceasefire expected to prevent Iran attack on Israel, says Biden](65ca007a-a135-4cb0-bf66-73fc87b91096.md) · *ft*
 - [Transcript: How much ambition is too much? With Lucy Kellaway](c4d6839c-e846-4b69-bea5-a74419b7cd5b.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](015a49aa-8e6f-4afc-9dab-81be87b44513.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](01f1c26a-00a4-4d4a-8bb9-8749112f7894.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](0334930b-6c4e-4aef-b9bf-d2207588c692.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](0ecb9a1f-91b6-4340-b52c-98bdb9ab443c.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](1604977f-fd8d-430d-8609-5562c849c377.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](287ee413-0c16-4c38-a8ad-d53d96cdeeb5.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](2d4ddaa3-8a94-44c8-b4a1-f552e39553cd.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](2eced726-b983-446f-8bbe-41a5e5e3be38.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](339a376b-8f91-4155-8f99-73db5b7c36b8.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](42778300-39bf-431d-bdfc-bf49579502ad.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](46df21b3-89a4-4c10-a220-7d3d0b61c358.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](49a6c42d-2e39-468a-8b62-282faf69bb49.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](4c999833-9644-45b0-96e8-72c562f1086e.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](549f5901-e9fb-495d-a49c-6c2905c081dc.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](61513242-da39-4ab1-8083-ad64ac41e116.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](69f931d1-de62-4ef3-9905-cdfd5dafd08d.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](743e3277-0128-4b69-ba7c-f7968cdb5916.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](7b932b2e-0526-4ae7-bd67-dc51cc66668b.md) · *ft*
@@ -90,6 +100,7 @@
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](865b553c-69d6-4c6a-9e93-3e464e6f9ef5.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](a5c0d6bd-fa45-4d9a-b7d0-4f2abb9a79e8.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](b350db9a-57bf-45a2-a0c0-47641a4c82d7.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](b56bd794-1025-47c7-89b8-13011d263e5a.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](b58c4526-57b6-45e6-a453-312d144502f3.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](b7bdd0dc-90c7-4752-b0a2-1090be7bc216.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](bc282e6b-f437-474f-a3dc-acd05fc9827a.md) · *ft*
@@ -102,7 +113,9 @@
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](ced97c8f-ecba-4179-b2a7-f89413cee437.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](d613ce3d-7b69-4e9b-a583-55747c49f8d9.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](d6354480-cfea-43f7-92f2-4e468f84483d.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](d8e56a2b-90ef-4bd3-8df7-6e85e7ae276f.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](ddcee47a-65d8-4c9c-a998-056d811aa82f.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](e1d98523-fe75-4902-af35-a718b9eb058e.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](e3902119-9a75-4962-94e1-410189304315.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](e55c8ea7-bb46-40e3-b8b9-3016f286c10b.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](ece157c1-900b-428a-b0d2-aae340a101af.md) · *ft*
@@ -111,4 +124,5 @@
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](f7f1eb9b-12ef-4ed2-819f-990251d5f5dc.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](f83da080-d1ae-401f-90b1-a2ee9eaab6e9.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](f84a0691-7ff9-4c78-9274-0099daf35fd3.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](fdf482df-5a50-46e7-952b-6fa45944104a.md) · *ft*
 - [FT Crossword: Number 17,814](4b9c6688-09cc-42dd-89e2-b4c0e038039d.md) · *ft*

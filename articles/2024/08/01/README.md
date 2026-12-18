@@ -1,6 +1,6 @@
 # 2024-08-01
 
-143 articles · [August 2024](../README.md)
+146 articles · [August 2024](../README.md)
 
 - [Letter: Apply­ing Muslim folk­lore logic to Ukraine’s Nato bid](a01301f1-c34f-4349-8985-2f2e14701b76.md) · *ft*
 - [Letter: Who do you think had the biggest US bond expos­ure?](a0fdfbee-171c-4588-8f8f-34af5e6ad79d.md) · *ft*
@@ -67,6 +67,7 @@
 - [Can the US outpace China on solar technology?](49a13337-6914-40c6-8610-2968721e218a.md) · *ft*
 - [A Story of Bones film review — documentary unearths brutal realities of the slave trade](5dd83b19-e7e3-4662-8eb5-9d6c582590ee.md) · *ft*
 - [VW and BMW chiefs warn on EU’s China EV tariffs amid falling profits](10bb1b56-00b2-4834-96fd-514ea7be7a9d.md) · *ft*
+- [Hizbollah chief says Beirut killing takes battle with Israel to ‘new phase’](d2ee9acd-7c19-43d4-9b43-0726c14fc14d.md) · *ft*
 - [AI can learn a lot from its biological predecessors](e0c0f3df-1251-4474-afff-7f38a700af3f.md) · *technology*
 - [BoE takes cautious step towards lower rates](110b0905-2be4-459a-9696-7306b6e5cf0d.md) · *ft*
 - [Toyota’s yen downdraft shows challenges for Japan’s exporters](c26ff182-3483-4662-94d8-a8f9116d9e11.md) · *lex*
@@ -80,6 +81,7 @@
 - [UK property market buoyed by interest rate cut](18100d16-a004-4aa1-8e56-517d8208cfc1.md) · *ft*
 - [Brussels tells Hungary and Slovakia to wean themselves off Russian oil](ef84b2c9-c7b8-45f5-9a30-970c4ce0b0c5.md) · *markets*
 - [Rolls-Royce’s extraordinary recovery has further to go](afcddfb5-91b2-417a-9cb0-b30fc2e79b8d.md) · *lex*
+- [Defence group BAE lifts profit outlook after £15bn of new orders](b6c4cf95-23a1-4c9d-8711-9f728d5c88b1.md) · *ft*
 - [Journalist Evan Gershkovich returns to US in Russia prisoner swap](d94b62cd-593a-4b12-b9eb-e36a562d8554.md) · *ft*
 - [UK charges Glencore’s billionaire ex-head of oil over corrupt payments](27b66a9f-b1e6-4c49-83a7-f7896539ad2e.md) · *markets*
 - [A momentous week for central banks](967e3e62-e8b2-42b4-b3ad-5e83709f0b15.md) · *ft-view*
@@ -103,6 +105,7 @@
 - [Transcript: The case for Tesla](fb43bfc3-384b-4c18-a428-7119d193065e.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](07be65d0-58fa-45a6-a018-cd84f1f51f8e.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](1229bb68-5d7b-48f2-9881-08c599072e83.md) · *ft*
+- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](153c6064-ba10-4e2e-bc6f-7e94fb2b3fc9.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](2b846619-2c1e-4ec8-b40e-a17a5e1347b9.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](2f29ac11-f9a7-494c-a975-66f54742d541.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](2fa247ac-7a30-44ac-9ca4-79d8a3073536.md) · *ft*

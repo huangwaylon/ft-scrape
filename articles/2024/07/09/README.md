@@ -1,6 +1,6 @@
 # 2024-07-09
 
-131 articles · [July 2024](../README.md)
+141 articles · [July 2024](../README.md)
 
 - [China’s plenum must offer action not rote slogans](8b4f3e87-8999-4767-b79c-698c1d4d8800.md) · *ft*
 - [Letter: Rascals got just deserts](b8299a27-af69-48e5-add1-943254d9f022.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Wise words from heroic figures of US history](5524c9dd-14ff-4e55-9cf1-bb04284bd0fc.md) · *ft*
 - [Letter: Boardrooms should pay less attention to ‘unreal’ pay levels](06025d52-6e8c-43b5-978c-03fc80954e02.md) · *ft*
 - [Correction: Yvette Cooper](e901b98a-d592-4a84-a2a3-0fcc82f7af80.md) · *ft*
+- [Incoming Labour government inherits worst financial crisis since second world war](1b5e1aed-0d5e-4f55-97e6-9027a65705f4.md) · *ft*
 - [Narendra Modi and Vladimir Putin to boost trade despite Ukraine war](d70e7367-0113-49c4-81be-0c5c3edcbffe.md) · *ft*
 - [Gridlock in China: huge spending on network in shift to green energy](2c0fa0d1-2902-440e-8677-d9f087c2e943.md) · *ft*
 - [Even Wall Street bankers’ kids need lessons in financial literacy](d401ccb0-3760-42fc-8a71-e5225be052d8.md) · *ft*
@@ -16,6 +17,7 @@
 - [Are you an Ōura Bore?](c1d5e8d1-0f34-49ec-ae66-fbac889584f3.md) · *ft*
 - [Can Labour revive Northern Ireland’s economy?](ea5077aa-b9ae-4692-afa3-439a3b250953.md) · *ft*
 - [Nike’s new chief runs into trouble as turnaround efforts falter](4fdc1b22-246c-402b-abaf-f56e5d591cdc.md) · *ft*
+- [Growth stalls at Elon Musk’s X](1829abb6-d8d0-4d67-9b1b-628f583b3291.md) · *technology*
 - [Polish ambassadors in limbo as Donald Tusk and Andrzej Duda tussle over policy](e0d675fd-fc86-4037-8db8-ffd188c74bbd.md) · *ft*
 - [Photographer Jamie Hawkesworth finds beauty in ‘awkward’ moments](9d43a8a0-2f93-4979-81e3-441612f28b4a.md) · *ft*
 - [Pirates or princesses, the adventures we read as children shape us for life](cdbcc59d-cf94-46b8-b4ea-0b75d9905253.md) · *ft*
@@ -44,6 +46,7 @@
 - [Australia accuses China-backed hackers of breaching government networks](7b02f495-2673-4e61-b395-26fa14dba6a2.md) · *technology*
 - [Transcript: Do sneakers deserve a place in your investment portfolio?](ef82c03c-f348-41e0-9e6e-dcc3afed47ea.md) · *ft*
 - [Why Trump 2.0 might be good for investors](73a7a056-1941-4e90-8d28-435d9de9cc71.md) · *equities*
+- [Thames Water chief defends bonus amid plan for hefty bill increases](4cc6df32-16e9-447f-aea1-f5403fbad779.md) · *ft*
 - [DWS plans to boost active ETF business](fe1d74a3-7d7c-4074-bf6f-7c34336a4cfd.md) · *markets*
 - [Temasek to prioritise US deals and stay cautious on China](4349267b-45ea-46f3-859e-a44afc8100ea.md) · *markets*
 - [BP warns profits likely to be lower than expected](189dc9c3-ab2e-446e-abc2-1b0362b3a978.md) · *markets*
@@ -94,13 +97,18 @@
 - [Transcript: What elections in France and the UK mean for markets](4ba6f09f-39c8-41c3-a8be-83aed384c040.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](090c3bfe-713c-4a23-8062-db8ad21b788f.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](0a44763e-6a50-4797-bfce-99d6d7838730.md) · *ft*
+- [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](0b5aaaf5-fe8e-4c10-a5ca-e2ab5e008567.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](0dde4748-d492-48a2-ac6c-cb560c3ce410.md) · *ft*
+- [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](10576a3f-c52c-4343-b31a-7419cfb9aeb1.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](13712529-eceb-499f-9f62-10364586449c.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](17769fc1-bcd2-49bc-a21c-3b38058bcfb5.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](19000a6e-fa09-4bf1-9fd5-f9912f885601.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](1a83a46e-6ba9-430d-a30f-25e177bfa082.md) · *ft*
+- [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](1ea1e30c-5228-4c75-82a9-5239635d547c.md) · *ft*
+- [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](1ea5886e-fc83-4b62-ba03-67943223f70e.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](2409c57f-5ed0-4f78-96ad-b3683eb910ab.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](2570ff45-df4c-4469-84f8-16eaf3c8ecbd.md) · *ft*
+- [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](2c7d5054-4e4a-478d-ba95-e3934fd07f02.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](37462db6-55bc-4917-8709-e1c16b74002d.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](3a6bf32a-aafa-41b4-b267-fb35e37dfa06.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](3c30f654-dac1-4ec2-b6bb-d8f3c85d7412.md) · *ft*
@@ -113,6 +121,7 @@
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](68c7e2d2-1d77-464a-842b-b32c75efa7d5.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](6d985fbb-11be-4e4a-a18e-f5464ae75001.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](70ab16e4-0bdd-40a4-804f-34d161d73fa1.md) · *ft*
+- [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](75a08672-ec1e-44dd-97bb-c75d5c2b9683.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](8a819218-1a26-4768-b90c-16fe9b6f79ea.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](919f1c70-12ad-484c-8e50-575fbc4d6566.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](9f8bea78-45dd-4396-96a0-29d91ed33f51.md) · *ft*
@@ -129,6 +138,7 @@
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](ede98ea6-087c-4ebc-b74d-554b8d30b871.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](ee1bbd20-33b9-4564-933c-ff178032be03.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](ee8dcb5f-55e0-40b1-b739-474a0abd48db.md) · *ft*
+- [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](f46d71da-ea34-4b8d-9691-f2ba11af4eb3.md) · *ft*
 - [Donors and Democrats despair as push to sideline Joe Biden fizzles](1f62309d-9a8e-4246-beb2-b22378e8681b.md) · *ft*
 - [US to send another Patriot air defence missile battery to Ukraine](16440664-b9b4-488e-a62a-3fda2717ae67.md) · *ft*
 - [FT Crossword: Number 17,784](9e63ab78-9836-4c16-a4f0-8c9f5a40988d.md) · *ft*

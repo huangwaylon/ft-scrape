@@ -1,6 +1,6 @@
 # 2024-07-08
 
-193 articles · [July 2024](../README.md)
+206 articles · [July 2024](../README.md)
 
 - [Letter: ESG is not political, it’s about risk management](35b132ad-e621-40ee-8d61-7c57f67748c3.md) · *ft*
 - [Letter: As a proud member of the de-growth movement . . .](5bd0534d-fa11-4d74-8d9e-1242dbbd53b9.md) · *martin-wolf*
@@ -8,6 +8,7 @@
 - [News updates from July 8: Biden tells congressional Democrats he will stay in race; French stocks close lower after leftwing surge thwarts far right](1118ab29-6137-4b2e-b50a-dcfbdc54af95.md) · *ft*
 - [News updates from July 8: Biden tells congressional Democrats he will stay in race; French stocks close lower after leftwing surge thwarts far right](187facb1-e6e0-49ee-ad59-f6fd6a9bdae6.md) · *ft*
 - [News updates from July 8: Biden tells congressional Democrats he will stay in race; French stocks close lower after leftwing surge thwarts far right](1d47327c-3438-404e-9f40-2e4633827ea5.md) · *ft*
+- [News updates from July 8: Biden tells congressional Democrats he will stay in race; French stocks close lower after leftwing surge thwarts far right](1f0d20fd-9edb-4677-bfeb-900f6d332518.md) · *ft*
 - [News updates from July 8: Biden tells congressional Democrats he will stay in race; French stocks close lower after leftwing surge thwarts far right](2015dc01-38b1-487a-8424-3d8af35c1b18.md) · *ft*
 - [News updates from July 8: Biden tells congressional Democrats he will stay in race; French stocks close lower after leftwing surge thwarts far right](3477c1de-52a1-451b-bb28-a94fd2fc6b1f.md) · *ft*
 - [News updates from July 8: Biden tells congressional Democrats he will stay in race; French stocks close lower after leftwing surge thwarts far right](34a977e9-ded2-42fe-9056-6feb5e082057.md) · *ft*
@@ -46,6 +47,7 @@
 - [News updates from July 8: Biden tells congressional Democrats he will stay in race; French stocks close lower after leftwing surge thwarts far right](c3a862a7-70e3-426a-a266-3a0d09cf1be2.md) · *ft*
 - [News updates from July 8: Biden tells congressional Democrats he will stay in race; French stocks close lower after leftwing surge thwarts far right](c3cd78c6-c47b-4009-992a-44e2d8fb4318.md) · *ft*
 - [News updates from July 8: Biden tells congressional Democrats he will stay in race; French stocks close lower after leftwing surge thwarts far right](c5235321-4a27-443e-8e14-cacec6edde77.md) · *ft*
+- [News updates from July 8: Biden tells congressional Democrats he will stay in race; French stocks close lower after leftwing surge thwarts far right](ca9630aa-2b4f-49b8-bd76-18b71fc201b4.md) · *ft*
 - [News updates from July 8: Biden tells congressional Democrats he will stay in race; French stocks close lower after leftwing surge thwarts far right](cf65ebe1-edfe-4818-9cc8-f69ae5508557.md) · *ft*
 - [News updates from July 8: Biden tells congressional Democrats he will stay in race; French stocks close lower after leftwing surge thwarts far right](cfcdb317-d15e-4cbc-8b4c-57d8daad4552.md) · *ft*
 - [News updates from July 8: Biden tells congressional Democrats he will stay in race; French stocks close lower after leftwing surge thwarts far right](da065fd4-51ff-488a-990b-322bcc96c0d0.md) · *ft*
@@ -74,6 +76,7 @@
 - [High jewellery weathers the global uncertainty](bf14b52b-245d-46db-afc9-d8761d4751a3.md) · *ft*
 - [The dog tag marches on as a piece of personal history](f8941faf-e074-4fa8-aff4-78c5478238a0.md) · *ft*
 - [Chanel and Hermès fire imagination with fashion-inspired watches](93192209-8653-461b-b07c-08cd3d073a60.md) · *ft*
+- [Sporting heritage sets the pace for vintage stopwatch market](dbdd51e3-bec5-4220-af1e-a4d07b5fff60.md) · *ft*
 - [Deconstructed watch: Casio G-Shock MR-G 2100B](6073bc4b-c59e-429c-a0fc-3ca2d1bccdc8.md) · *ft*
 - [My Favourite Pieces: Paula Rowan’s jewellery uniform of milestone moments](60b50b25-bef8-4e65-8806-841c630c10b5.md) · *ft*
 - [The Taylor Swift fans who made home-crafted jewellery sales fly](3e0977be-d738-435d-8ac8-662645ffe4b3.md) · *ft*
@@ -103,6 +106,7 @@
 - [Prediction markets tipped for new growth as US trader interest mounts](82199ea0-9707-4d37-b4c4-b65a65d17ecb.md) · *markets*
 - [Saudi wealth bolsters WTA’s ambitions for women’s tennis](f9159f3c-74da-4c72-9305-0312776f0dd7.md) · *ft*
 - [Best of: Why everyone is talking about polyamory](d060a54d-00b5-46ce-834d-d297db73aa6d.md) · *ft*
+- [The leftwing stuns France](4e51ebcf-4a46-4514-ad0d-8c1a984f5ded.md) · *ft*
 - [Transcript: The leftwing stuns France](ff5f5e3b-4a41-4471-b19e-f58f8c0ee67c.md) · *ft*
 - [How France’s Republican front halted the far-right’s rise](b68812f1-d8e8-4bb6-a788-cb2dc069feec.md) · *ft*
 - [A very deep dive into UK inflation predictions. Like, maybe too deep](713af0b4-7274-45f2-a7d3-852641315042.md) · *alphaville*
@@ -110,6 +114,7 @@
 - [FTAV’s further reading](8eb50123-92a9-45e2-8a75-b90779207d65.md) · *alphaville*
 - [The only trade that matters](e05445ef-c6ae-4d42-9d1d-13e120ac3960.md) · *unhedged*
 - [Transcript: What’s wrong with economics? With Angus Deaton](32d2b3d3-c0d7-4c3d-8d1a-c8455202b6ff.md) · *ft*
+- [US retailers paying premium to place big bets on holiday sales](17bb8aef-9ce2-437c-a450-16deb4d92880.md) · *ft*
 - [Samsung Electronics hit by unprecedented 3-day strike](62d4cbe1-6c0f-4803-99e1-4233b8b8eb87.md) · *technology*
 - [Boeing to plead guilty to fraud charge over 737 Max crash deal](b0864de7-aaa4-4c9a-b992-698aafdd8048.md) · *ft*
 - [Carlsberg to buy Robinsons maker Britvic in £3.3bn deal](f1140520-de25-4ba3-ae19-1f7a59205377.md) · *ft*
@@ -118,12 +123,14 @@
 - [And the FTAV chart quiz winner is . . .](7a1cbab0-e8fa-4b56-bbcd-948ead5eb700.md) · *alphaville*
 - [Japan and Philippines deepen defence ties in response to China threat](213d39ad-eb28-4fc0-ba91-f7e3c86e40f0.md) · *ft*
 - [Russian missile hits children’s cancer hospital in Kyiv](4075caad-7bf0-48a0-9106-7b953ccb9ee9.md) · *ft*
+- [France’s leftwing parties jostle to lead new government](cea94bca-2ae5-4279-8b67-5c7c021324af.md) · *ft*
 - [Five stars for Skeleton Crew, Donmar Warehouse — instant classic of work, hope and dignity](8cba2956-c6a8-4c40-94ea-d44023b25c19.md) · *ft*
 - [Labour considers releasing offenders early to stave off UK prisons crisis](ca7416f8-1dcb-4d6f-9c7a-208a83b4ac1b.md) · *ft*
 - [Grifols family in talks with Brookfield over move to take healthcare group private](87254b8d-1d3f-4c5d-b68a-0434f2a44da3.md) · *ft*
 - [Oil industry eyes petrochemicals profits amid uncertain fossil fuel demand](d1e582ea-4b08-418b-aa33-18dc943688c1.md) · *markets*
 - [Viktor Orbán hails China as ‘key power’ for promoting peace in Ukraine on Beijing visit](0de0871c-15a1-419d-8a94-744d999d3fca.md) · *ft*
 - [Delivery Hero shares slide on concerns over EU fine](e4f56ac2-cf31-4531-a5a7-467ff28278cf.md) · *technology*
+- [Rachel Reeves warns UK public finances in worst state since second world war](ab7a74a0-3353-4254-b112-b8fd19bf5bd2.md) · *ft*
 - [The dangerously simple story about radical populists](bfedc057-ba74-4327-86cf-4e6474b8278c.md) · *ft*
 - [France and Britain are changing places](5fde35fd-83e3-40db-9096-34f8d422f86e.md) · *ft*
 - [Marine Le Pen teams up with Italian far right in Viktor Orbán’s new EU group](8ca88faf-3335-404c-9c6b-97f8e9549e3d.md) · *ft*
@@ -132,6 +139,7 @@
 - [Does Brussels plan to charge Chinese batteries?](707e78fa-7640-4a89-9e9a-744fb51a0cf8.md) · *alphaville*
 - [Migration, inflation and vacation](be588dd0-6ab2-453e-b1c5-ae4cc1ff5a1d.md) · *ft*
 - [Wild salmon were an Irish icon. Now they’re almost gone](aebacbe7-e81d-43f0-b410-ba918b856f1d.md) · *ft*
+- [Bond veteran Jim Leaviss to leave M&G](f18e400d-512b-45eb-921e-14ed179b1eb7.md) · *markets*
 - [The Redstones leave investors on the hook for their Paramount failings](ac46576f-0811-4847-8f2b-0d1dbdf6b6e5.md) · *lex*
 - [Outgoing BoE policymaker unlikely to vote for cut in August](cb2e859a-1afd-4d7a-b5ee-3a3e7c3df9aa.md) · *ft*
 - [Question 7 by Richard Flanagan — glimpses of a remarkable writer](69de84c3-80b7-4ebf-91f8-984928a4ccef.md) · *ft*
@@ -149,6 +157,7 @@
 - [Chess: Bodhana, nine, takes on 20 in Trafalgar Square after England call-up](d901b26c-ca23-4d17-a5db-9cde1ff8095e.md) · *ft*
 - [Markets shake off French political turmoil](5935ffc8-4749-48c8-b664-72dcbada4fef.md) · *martin-wolf*
 - [France edges back from the far-right brink](0288aa2f-c9f1-497b-bded-6bcd41586b6d.md) · *ft-view*
+- [BYD agrees $1bn deal to build electric vehicle plant in Turkey](248743c8-0f97-4d26-85c5-28ebbf9bc327.md) · *ft*
 - [How Labour will try to unlock Britain’s planning system](38cc3f80-ddfb-4937-9d0f-808e982eb0f9.md) · *ft*
 - [LetterOne claims sanctions on founders pushing capital away from the west](f613a7a9-a44d-4212-be04-439d3fd0bf95.md) · *ft*
 - [Hurricane Beryl strikes at heart of US energy industry](314d404b-9480-448a-aa04-b16b3c5619bf.md) · *markets*
@@ -158,7 +167,9 @@
 - [Conservative party chair Richard Holden quits after election defeat](325e3b46-9648-4353-9601-6009fcac1bf4.md) · *ft*
 - [FirstFT: Paramount’s new owner outlines vision for storied Hollywood studio](d2494533-d486-4dde-8649-a410006db852.md) · *ft*
 - [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](049c3a8c-7cd8-4186-b1fe-9e44e62c1d77.md) · *ft*
+- [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](15bab057-44af-484b-9df6-19b3930a9250.md) · *ft*
 - [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](1b990105-d6b4-4b46-89f7-1f4246a335a8.md) · *ft*
+- [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](1bacfbc3-a846-447d-867a-791532c004bf.md) · *ft*
 - [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](23e97cbb-6094-48f7-834e-0f719f09ed5a.md) · *ft*
 - [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](2dd86304-5373-43e4-a360-48ebe94f78b1.md) · *ft*
 - [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](31767ca1-4108-434b-a346-b1c71393ed17.md) · *ft*
@@ -181,11 +192,13 @@
 - [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](923c7ead-68a4-45bf-85b8-ca48e2afa8e3.md) · *ft*
 - [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](97b3f608-d7d5-4190-bb03-4337a2406ab0.md) · *ft*
 - [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](afe1f056-11f1-4fa8-9ae8-d5b5a348cfb0.md) · *ft*
+- [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](b45a0821-8d26-4cd9-946f-b98d6cde10d7.md) · *ft*
 - [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](c8058691-1772-4b1d-8ef9-051eaa36b8e0.md) · *ft*
 - [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](c97a24c1-cf0d-4895-afe3-ad35ddae0551.md) · *ft*
 - [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](cc142e0c-191c-43c6-9926-c2f194b9d49c.md) · *ft*
 - [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](d4f18508-2b5b-4148-affb-a29033ef37c4.md) · *ft*
 - [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](d7463925-b74d-4ffb-816d-8113bbb06f40.md) · *ft*
+- [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](e09a1293-158f-4347-b9ff-e72c7202a9b2.md) · *ft*
 - [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](e7cba57f-4f46-4e69-880d-135565a0a061.md) · *ft*
 - [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](ec384a5b-eb1f-4202-9b12-038478737b67.md) · *ft*
 - [News updates from July 9: Powell hails progress in tackling US inflation; Moscow court orders arrest of Alexei Navalny’s widow](f2547c48-d889-4663-96fc-c22c61b72ba8.md) · *ft*

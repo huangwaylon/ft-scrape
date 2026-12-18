@@ -1,6 +1,6 @@
 # 2024-07-24
 
-154 articles · [July 2024](../README.md)
+171 articles · [July 2024](../README.md)
 
 - [Letter: What CrowdStrike tells us about nature of warfare](3cc87378-54f5-4ca1-bea7-461805fbc9a6.md) · *ft*
 - [Letter: Trump on Taiwan: here’s a benign interpretation](000a9fba-51b3-45b4-bf69-54c43963435d.md) · *ft*
@@ -11,6 +11,7 @@
 - [Letter: Global water stewardship and why it’s important](0a8063d1-1182-490d-b522-bc20182718e2.md) · *ft*
 - [Letter: Kenyans want Ruto to deliver on social contract he promised](d2dde49c-945b-446a-8469-54747c371354.md) · *ft*
 - [Record temperatures predicted as heatwave continues](1117bf05-519a-45b0-b46a-b554a92f9451.md) · *ft*
+- [The flashpoints that threaten a détente between China and the Philippines](43f017a6-b36a-450f-b5c5-e24024fca6e7.md) · *ft*
 - [Transcript: ‘Power hours’ — how to make the most of your working day](f548ea9e-5a7d-47c1-a171-956e23d6e4b4.md) · *ft*
 - [Less regulation, more problems?](c8b297e5-8ec8-4d66-8b03-382d2afcabf5.md) · *markets*
 - [BlackRock hit by $17bn Asia-Pacific outflows in first half](c6dab29c-2828-4d03-baf4-90603517577d.md) · *markets*
@@ -32,6 +33,7 @@
 - [EU moves to ease US fears over $50bn Ukraine loan](07a69e04-7d20-4f64-9b91-bca0284492bd.md) · *ft*
 - [NHS prescriptions for Wegovy held back by lack of weight-loss clinics](0b125a3c-6b82-4703-b8a8-e28f7f1aa3ea.md) · *ft*
 - [How Olympics opening ceremony director Thomas Jolly found himself in a culture war](d15a9822-aec0-486e-ac70-6bd0a4a12098.md) · *ft*
+- [Become a ghost-frog or an unmovable woman — the genius of the puzzle game](8b0019e7-564c-4800-a625-65e300654472.md) · *ft*
 - [Who’s exposed to private equity’s web of debt?](5e162288-293f-49d2-a359-a583308f4772.md) · *markets*
 - [Reckitt pressed by shareholders to revisit sale of nutrition business](50e40481-9be3-4224-8f59-ecc53aaedd29.md) · *ft*
 - [Hugo Chávez’s birthplace has had enough of his revolution](b5ca5889-84d2-4682-a730-e6096a6d9cd8.md) · *ft*
@@ -39,6 +41,7 @@
 - [To the manor reborn: a new start for Chatsworth’s hotel](5f3f0562-50f0-4fed-87d2-81f6bda49580.md) · *ft*
 - [The best e-bikes for every ride](64947358-3312-4792-829d-82a093f0febb.md) · *ft*
 - [From kingmaker to spectator: Rupert Murdoch consigned to Republican sidelines](463d023b-5384-49a8-869f-2c084d1236e4.md) · *ft*
+- [Investors roll the dice on prediction markets](ac42d87f-9628-4004-b88a-df8ddbd681e2.md) · *markets*
 - [Transcript: Investors roll the dice on prediction markets](66a7a5f5-3db3-4bdb-966e-8dbd63aff5b1.md) · *ft*
 - [Why Brussels is sounding the alarm on EU media freedom](c91c7200-09d5-4558-905d-d2fa4d8bc569.md) · *ft*
 - [Bad lags and rent rants](e42e5f4d-0bf5-46d6-b2b4-c233fa90222c.md) · *alphaville*
@@ -58,6 +61,7 @@
 - [Clifford Chance hands partners £2mn as profits surge](0f4e2c22-e51b-49a8-a065-d82cf62d18a7.md) · *ft*
 - [Keir Starmer signals strict approach to discipline after crackdown on rebel MPs](fd2c7e4e-3833-42fe-ac30-d259c24b9de1.md) · *ft*
 - [A helping hand through the green tech ‘valley of death’](83aada03-7ece-4fce-bb26-e250c598c45d.md) · *markets* (technology)
+- [Musician Hozier: ‘I haven’t tried to cultivate an on-stage persona’](71f9a5d2-da55-466a-aeaf-a3c641b7b3e4.md) · *ft*
 - [Fall in German business activity drags down Eurozone economy](46ab3c55-21c1-4941-ad0d-0cd27a7c593c.md) · *ft*
 - [Shoplifting and street theft surge in England and Wales](9df4439e-c33c-4e31-972f-20ba70a86583.md) · *ft*
 - [The height of luxury is a 6-metre, master-of-the universe ceiling](d48fa912-effb-4f82-9ae0-d3264b2b5a0f.md) · *ft*
@@ -68,13 +72,17 @@
 - [When five go mad on the motorways](4f215c68-1349-4e76-9f5d-54593cfc22a7.md) · *ft*
 - [Germany shuts ‘Blue Mosque’ and bans Shia group for extremism](f1bd7edc-9c9a-4199-b32c-1617ebafe587.md) · *ft*
 - [Pro-Palestinian MP’s supporter charged with encouraging ‘Charlie Hebdo-style’ terror attack](0f1b3fc7-f38c-4e1b-a563-93e827521d63.md) · *ft*
+- [UN blasts ‘shamefully’ high hunger levels](d909cbe4-5011-4eab-8118-34c649b690b8.md) · *ft*
+- [IAG takeover of Air Europa in peril as EU officials signal concern](3ae8cf7d-8529-4fdf-ac59-ef8e34d89695.md) · *ft*
 - [UK could save at least £500mn through better procurement oversight, watchdog says](092d2882-e173-4262-9213-bd558cffa758.md) · *ft*
+- [Turkey returns $5bn Saudi deposit in show of economic confidence](f3df653d-1f0f-41c0-b471-6cf7a9d99f87.md) · *markets*
 - [Brussels warns Giorgia Meloni over press freedom in Italy](b29fcd19-669f-485e-be81-666273e88ae9.md) · *ft*
 - [Aigul review: five stars for Aigul Akhmetshina’s burnished debut album](74f5d042-7edb-47b6-9b93-231a47107188.md) · *ft*
 - [What the friggitelli? A short dictionary of the year’s most fashionable food](e3e2796a-01e1-42cc-9757-30fae584b124.md) · *ft*
 - [Russia’s ticking prescription clause](433b9424-8a9e-41c2-957e-436ffe4af79e.md) · *alphaville* (markets)
 - [Red Speedo, Orange Tree Theatre review — all eyes on the prize in swimming drama](981c3701-e82b-4f98-96bf-caac22b7f5b7.md) · *ft*
 - [Festival Orchestra of Lincoln Center review — Huang Ruo soundtracks a walk through New York](58bfeb96-fca0-4ca5-9cad-fe0330fb9de8.md) · *ft*
+- [Thames Water’s credit rating slashed to ‘junk’](7d79cf75-8f67-4f27-a6a1-507640b77f7e.md) · *markets*
 - [As I Roved Out: A Story Of Celtic Rock 1968-78 album review — Irish tunes get a European twist](ebc998f1-8f60-4abe-872f-a838aa44df9e.md) · *ft*
 - [US warns tech start-ups on security threats from foreign investors](cedfc2cf-209e-4af6-97f5-56fca6ebdb56.md) · *technology*
 - [Hizbollah drone footage highlights Israeli security vulnerabilities](f1f64dd7-efb9-45b8-84d2-37336597d8c0.md) · *technology*
@@ -85,6 +93,8 @@
 - [Airlines brace for end of ‘revenge travel’ boom](290e2046-b061-42dd-b115-10d5b0ad1705.md) · *ft*
 - [MoonDial by Pat Metheny album review — solo guitar album is out of this world](62827708-12af-4f8e-a428-d7681d2439f5.md) · *ft*
 - [Olaf Scholz says he will seek second term as German chancellor](9ca19329-836a-4ee0-acbd-7e91f87f212b.md) · *ft*
+- [The problem of ‘model collapse’: how a lack of human data limits AI progress](ae507468-7f5b-440b-8512-aea81c6bf4a5.md) · *technology*
+- [Atomic People TV review — survivors reveal the bomb’s human fallout](0ddf4965-9785-4939-b266-ad35f5b87c45.md) · *ft*
 - [Time Bandits TV review — Apple’s charming reboot of a fantasy cult classic](14000928-5274-4918-9d53-092cc0ef97a6.md) · *ft*
 - [Deadpool & Wolverine film review — Ryan Reynolds and Hugh Jackman in X-rated X-Men universe](6662b0f5-780b-4cb9-a00d-21e7698c5f1d.md) · *ft*
 - [French regulator pulls licence for Vincent Bolloré’s TV channel C8](e934e590-29f3-453c-b0f5-e6ebccc243d4.md) · *ft*
@@ -97,6 +107,7 @@
 - [Robert Jenrick enters race to be next Tory party leader](28648094-3c33-4c63-a980-252fe5cceefd.md) · *ft*
 - [FirstFT: Joe Biden ‘passes the torch’ to Kamala Harris, fuelling attacks from Donald Trump](cc15484d-68ae-4aa7-9331-435bca957943.md) · *ft*
 - [Benjamin Netanyahu meets Joe Biden and Kamala Harris after polarising address to Congress](f9e44fa5-fd07-48e6-8b05-4521114c3b3a.md) · *ft*
+- [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](0998441c-4bcb-4b79-9dac-8807a7f3d8b1.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](0d56bc44-9afb-4d0d-a756-4341ea72121f.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](0d8773fd-f536-4f69-ab80-ec81fcdacdb3.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](0ff7e569-2d4c-4795-abee-3053fb058c47.md) · *ft*
@@ -108,7 +119,10 @@
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](206f93a8-dc39-4e88-b9b5-d4f810152291.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](22ffb5b4-f40c-4105-a28d-1c0e865e4806.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](26b0d76b-bc97-4537-88de-3a0d17403b65.md) · *ft*
+- [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](26cd4260-d840-4e9f-80d3-d31e8792cb14.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](2803f158-3248-4a2a-b29c-3e4fd4df119f.md) · *ft*
+- [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](29691928-0fd6-47b8-8113-2adc60fd8b7f.md) · *ft*
+- [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](29af515f-854f-42ab-900a-5f6d738cf0ea.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](2b2faca5-5ba8-45b1-abfc-302380f120b4.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](2be7ee4c-a99d-420c-9a68-dd5825cca384.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](303bcd2b-18c7-479b-b333-c01838cf3553.md) · *ft*
@@ -135,6 +149,7 @@
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](992d2e53-448c-4af8-98d8-61a99c963fda.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](9be23ec9-6edf-43a5-a7bc-ffccf34b6660.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](9ec9ea73-3513-408a-b50b-912871b9197a.md) · *ft*
+- [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](a594da6a-9a7a-4fd9-beca-e2c3be539766.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](a6c7a0f6-a6ff-47e8-b2aa-7f474652b8bc.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](af32f36e-6c5b-4bc1-a7d9-22dfcf834637.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](c2c77d80-e858-4a38-b590-b505118525e0.md) · *ft*
@@ -143,9 +158,11 @@
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](cd53d3e0-a9b2-415f-87eb-adfee5a5d586.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](d3fd2e6c-d2f6-492b-92de-93be5384ece2.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](d4816c73-52e1-40ab-bff7-af81d1593c66.md) · *ft*
+- [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](d4a98175-0836-49c9-a9e4-b72464904e2b.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](d7653a20-9682-4362-a832-d8d0dfb59eb3.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](e13ea971-875c-4c52-9518-1a93a5b76635.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](e81b1cd8-ff64-4d4d-aee5-3b3fb6998835.md) · *ft*
+- [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](f42c74de-fc7d-46c3-b523-20123602f4c7.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](f62086c5-5931-4b32-afa4-05869fe1c5d9.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](f9c01c7d-96cc-4fa6-b4a3-b51d1f4ce6a2.md) · *ft*
 - [News updates from July 25: US economy grows 2.8% in second quarter; Ackman slashes IPO fundraising target](f9cc20d3-6f5b-461f-a7da-24ebfe88bb8c.md) · *ft*

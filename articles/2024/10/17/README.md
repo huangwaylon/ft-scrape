@@ -1,35 +1,88 @@
 # 2024-10-17
 
-31 articles · [October 2024](../README.md)
+84 articles · [October 2024](../README.md)
 
 - [Meta fires staff for abusing $25 meal credits](7d1a2738-2518-4ddb-811b-8abf9a745590.md) · *technology*
+- [China’s show of force in massive military exercises alarms Taiwan](b1935d18-7059-4229-9137-2f3d6042a97e.md) · *ft*
+- [What happens when an Australian woman takes over The Office?](9255fa63-b450-4d36-914b-ec31d5ad43d0.md) · *ft*
+- [The magic pony of private finance fails to fund the global green transition](481dc5c3-5239-44f8-919e-f6246532cee1.md) · *ft*
+- [Transcript: Israel accused of implementing ‘starvation plan’ in Gaza](92a54dad-d398-4efa-9553-051d512a75ae.md) · *ft*
+- [Donald Trump has a new crypto venture. The industry is not impressed](ab91cae1-0fdb-4363-b53c-a3a5be6dffd7.md) · *markets*
+- [Edoardo Mapelli Mozzi: ‘There’s so much creative talent in the UK’](b6928ace-b6ba-4ebf-acb6-072f945fe87f.md) · *ft*
+- [How Europe’s battery champion descended into crisis](1e7ab9cc-bedd-4c59-bd02-31530e7c1002.md) · *technology*
+- [The world’s best vintage fashion dealers](be58002a-a603-45e1-8f69-771130ff4716.md) · *ft*
+- [The great wall of debt](0a1c4332-fbe3-4f49-9a11-007646ad21b1.md) · *markets*
 - [Meta under fire for ‘polluting’ open-source](397c50d8-8796-4042-a814-0ac2c068361f.md) · *technology*
+- [Toxic slime and other dangerous toys sold online in Europe](6f6d3849-9e3d-4047-895a-1cae81df1c39.md) · *ft*
+- [Under the spell of Venice’s San Giorgio Maggiore island](786df8cc-c6e0-4320-90b0-7dc5b4209a42.md) · *ft*
 - [US economic growth is strong — so why cut rates?](b9d5bf73-5156-4a01-a8b8-fc13f168b7fc.md) · *ft*
 - [Energy suppliers plan winter support for UK customers](2dcd1c15-17d0-413c-9208-8898537a6789.md) · *ft*
+- [Afghanistan: a country on the edge](16313b4f-f6d3-456c-b364-e7f9a75d33a5.md) · *ft*
+- [China to boost lending for stalled property projects to $560bn](2617f5a1-d2fb-45fa-b524-75ea01f9368d.md) · *ft*
 - [Transcript: Afghanistan — a country on the edge](03374986-d1fb-470f-9a01-5b95351e23d7.md) · *ft*
 - [FTAV’s further reading](205de534-065b-4c5f-9f05-0cf022125323.md) · *alphaville*
 - [China is turning Japanese](64019d3e-ac4a-4d94-8f33-b0148cab0d2f.md) · *alphaville*
+- [Weight-loss drugs show promise in tackling opioid and alcohol abuse](fc29e9fb-b9de-4c6f-b73a-5e238b5da5cc.md) · *ft*
 - [If you’re so happy, why are you buying so much gold?](8464ca71-3c57-49cf-af53-e8e5263de20b.md) · *unhedged*
+- [Couche-Tard chief dismisses Seven & i break-up plan and urges talks on $47bn deal](64bd88c1-a7e7-4e48-bbf8-3438716d5172.md) · *ft*
 - [There are no easy answers to the decline of UK’s Aim](e3b1db07-f9eb-404d-9079-5801042b1bdb.md) · *equities*
 - [Nestlé ‘not broken’ says new chief as he announces restructuring](71e0971f-932c-4e88-bf2a-b16c018b2a49.md) · *ft*
 - [UK small-cap stocks face ‘existential threat’, report warns](17785d98-fa84-44c1-89d5-37cfa3bb9771.md) · *equities*
 - [TSMC profits jump 54% on back of AI chip boom](164dfcc2-1d1d-4de6-bfba-7d346a9f8bab.md) · *technology*
 - [Taboos take a back seat in a new Europe](444b6d37-f381-4d49-93ad-05fdbf927f92.md) · *ft*
+- [Can champagne reign in the eco campaign?](136f619d-a3d3-4572-8af6-6723b9ee8d84.md) · *ft*
+- [The west’s halfhearted resistance to Russia](082755f9-bd38-4368-bb23-ab3ef06df480.md) · *ft*
 - [Donald Trump origin story The Apprentice is soap opera with a hint of The Omen — film review](17aa6464-8c6e-4f9b-8108-c79952635b5f.md) · *ft*
 - [Juice by Tim Winton — end times in the Outback](b6f357f7-0148-4b60-ba70-bab9123b8881.md) · *ft*
+- [US data centre announcements tripled in first half of 2024](b4917cc0-05c7-434b-9c30-aa72fc06b614.md) · *ft*
+- [The ‘Olympics of design’ returns to London with a call to action](9a2118b6-044c-45cf-88a1-59e08570d316.md) · *ft*
 - [Blackstone plans to list some of its largest investments](412ea898-9422-4833-a56e-e69b6849b1ee.md) · *equities*
 - [Opus — understanding the web of influence at the heart of the Catholic Church](a62202ea-1897-4847-8e49-9deab4fa507c.md) · *ft*
+- [Why Tory leaders win the diversity challenge](e02cab98-d908-4415-958d-629ab715a737.md) · *ft*
+- [David Lammy to raise human rights issues and Beijing’s support for Russia on China trip](ee4ab44f-06d4-4c3e-a329-2e8d3c8b71e1.md) · *ft*
+- [Rapid disinflation prompts ECB rate cut without signs of urgency](9fea081f-2df8-4971-af91-f87d766cf12f.md) · *ft*
+- [Russia to deploy North Korean soldiers in Ukraine, warns Volodymyr Zelenskyy](f862e970-e80b-4239-9b0d-a548ead24731.md) · *ft*
+- [EY slims workforce for first time in 14 years](091a1a4b-cd6b-4e5b-b36e-e97d73791ed1.md) · *ft*
 - [Justin Adams & Mauro Durante: Sweet Release album review — a simmering Mediterranean feast](aaa3b499-50d0-467e-9039-8b11ef7e49f4.md) · *ft*
 - [When dismantling the administrative state blows up in your face](3dee3766-43da-461f-9f0e-0ffcaf664422.md) · *alphaville*
+- [IMF chief warns of ‘unforgiving’ debt backdrop and low growth](b61ca971-0569-4142-8a55-92252965ff56.md) · *ft*
 - [Citigroup’s comeback is capped by regulatory threat](b2875e89-9e5a-49b3-9ae3-d9c679f6fa10.md) · *lex*
+- [FirstFT quiz: the week in news](c2210b49-c3d2-4743-b2aa-25e926aebd57.md) · *ft*
+- [The Wild Robot film review — animated fable of character, texture and heart](fb6e19f9-7dff-4ca1-a688-b67ca24f5cf4.md) · *ft*
+- [Art Basel Paris lights up Grand Palais with works by Picasso, Richter and Leonor Fini](d594c32f-4829-42d4-b714-c67025b558db.md) · *ft*
+- [Industrial designer Nifemi Marcus-Bello wants to show you what Lagos is made of](ca195c74-b36b-4e7f-9717-76b2faa6e68d.md) · *ft*
+- [How the UK can improve its ‘offer’ to the world](2a10699d-9b13-46d7-9db5-5cc431f552e8.md) · *martin-wolf*
 - [Gold: ‘the ultimate perceived safe haven asset’?](05f6f476-04b9-4c5f-bc1c-e7ffb9214333.md) · *alphaville*
 - [El Salvador gets $1bn US-backed loan from JPMorgan to refinance debt](5b958256-c11c-4c6d-a4bf-4feda52f33fa.md) · *markets*
 - [Labour’s unambitious reset with the EU](8e7ee22e-71d4-4a3a-a9e4-b2d863cd293b.md) · *ft-view*
 - [The tech sector should brace for further turbulence](87dd1df0-0214-4c70-8dc5-e2506765550c.md) · *equities*
 - [UK ministers to stick by Tory plan for £1.3bn of cuts to sickness benefits](78887399-8235-4063-9848-27a827441863.md) · *ft*
+- [The $2tn man](8fe5a9a7-94f1-41f2-af9c-d1e405ae7cf1.md) · *ft*
 - [Dolan’s Sphere will struggle to square the circle on its finances](704ed34e-b64f-4072-89b9-770543ee2092.md) · *lex*
+- [UK regulator sets out plans for earlier banker bonuses](8774670e-4fbf-4e85-88d6-6f13cbcb3746.md) · *markets*
 - [Kemi Badenoch attacks Robert Jenrick on Europe as UK Tory leadership contest heats up](46113f1a-8d52-4de7-8fe6-aee00b0e5fb4.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](19017cf2-d40a-46aa-a5f2-432a5dc6a50b.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](24229125-a8b4-49f9-9d04-84ab13caee97.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](261e88e3-8544-45e4-8fcb-36f2ef282a16.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](28aa0e5a-1166-4f4a-bd00-f85a8ae8271b.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](32786532-5ba3-448b-b300-83c0e4afa420.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](36c7d0a4-71af-4aae-9769-595f1251400e.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](64cad4de-48b4-4e9b-86fd-5a4ba25b6ea1.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](65cf7e16-63de-4c21-bfc7-4abadcda3ca6.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](67d99341-a8d4-4abc-bb1f-daa32c90abd3.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](7357c072-03c6-427b-ada7-b395bdbca1d6.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](85c0700d-a6f6-483e-88ee-b8bc63e0da3e.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](87b0b49b-b0f5-40cf-8e96-d8c04f1692ed.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](93c318f7-5b82-4058-8088-646a8eed051c.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](a7aad240-ff98-4977-831c-f23b116db516.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](b4942914-bed4-499e-b131-d2e390686270.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](ba490f9e-cfb9-40ae-9beb-a6be284494a8.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](ccd283f3-025b-4527-b8b4-15c0b6109752.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](ee5cd255-8cd2-44bf-9263-49d1cc741a3e.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](fd9bf6d1-416b-409d-9091-d0316b1d530b.md) · *ft*
 - [Card fraud scourge prompts fresh call for social media action](91b77586-12df-4592-b310-f6e9f3f6491e.md) · *markets* (technology)
+- [UK ministers seek to reassure bond investors on their borrowing plans](1baf32c6-72b6-45ad-bb32-b424883040d3.md) · *ft*
 - [Letter: Laws in plain English. Is that too much to ask?](1f0eda61-a6a9-4c1f-9cf9-b826b52a41f3.md) · *ft*
+- [US charges Indian official over thwarted New York assassination plot](13600772-9fb6-4189-99c4-512ac89aa6d2.md) · *ft*
 - [Letter: Market reform is energy transition’s forgotten pillar](5c6844da-d0e1-473f-88d5-dee8e492e78d.md) · *ft*
 - [Letter: Global economy is out of kilter for a simple reason](20c152a3-df2d-4dc9-a8c4-921adb1fcb88.md) · *ft*

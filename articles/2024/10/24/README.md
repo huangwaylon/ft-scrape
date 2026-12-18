@@ -1,16 +1,121 @@
 # 2024-10-24
 
-12 articles · [October 2024](../README.md)
+117 articles · [October 2024](../README.md)
 
+- [Letter: Prisoners’ dilemma](9184cfb6-ef28-4c60-8fdc-c2a650988903.md) · *ft*
+- [Letter: Tackling fraud must start with the social media platforms](a04a6f99-64fa-4ded-b423-71bffc927e71.md) · *ft*
+- [Elon Musk’s $1mn-a-day voter giveaway could violate US law, DoJ warns](ef4f10c7-8430-4f4d-8e90-8c8b97cc9de0.md) · *ft*
 - [Chinese EV and self-driving tech companies turn to IPOs for cash](8d49ddd9-5c9a-4f44-a3b7-a90517540ff7.md) · *equities*
+- [Boeing factory workers reject latest contract offer](cd1fa412-1230-45d3-b560-ee17b04b9de0.md) · *ft*
+- [Transcript: AI that can control your computer](9f398e3d-cb06-4a2b-989e-660ce19aaf69.md) · *ft*
+- [The trauma of life and death in Gaza](f13c5ffa-8aa5-4648-9532-e608b850a7e6.md) · *ft*
+- [Is it wise to take out my pension tax-free lump sum?](fdcbd61c-6fa5-4977-9ed5-8a681c5ae888.md) · *ft*
+- [Furniture designer Ingrid Donat: ‘I call it my private nest’](da5ecb1c-0feb-4213-984d-b6a59c838997.md) · *ft*
+- [China’s Hesai to sue Pentagon after being reinstated to blacklist](eefaad6e-dae6-4297-9cd1-87dfb6deea2f.md) · *technology*
+- [Second-hand success story Vinted plans to expand beyond clothing](89240b0c-8921-4ba3-a3ea-128711eeae93.md) · *technology*
+- [AI tools to help job-hunters get past the recruiters’ bots](279bf0b0-97ef-4186-9156-6f0f4ae697ed.md) · *technology*
+- [Winifred Nicholson and the unfashionable art of rag rugging](5e95e546-8e27-464c-afaa-aba3a964ed0d.md) · *ft*
+- [How FT readers are faring in the Budget Game](5ccb736f-3e09-4f20-8c5d-51fc47f65069.md) · *ft*
+- [The Party — Tessa Hadley’s glimmering tale of two sisters cutting loose](9b4d032a-04ec-4133-b33e-aba17e1857e0.md) · *ft*
+- [How I got here: developing clean energy in India](77b7a9f5-410a-4d27-b1d6-4809863849d1.md) · *ft*
+- [Commercial property’s moment of truth](1a78d9d9-3056-49cc-a9e0-75e88a562df4.md) · *ft*
+- [Argentines still love the big state despite Milei, says top Peronist](883540f2-7181-4664-bad4-08dc0ae6ac17.md) · *ft*
+- [What if honesty really is the best policy in politics?](34a8ca00-d953-4cd4-bc03-41a195229f70.md) · *ft*
+- [Emmanuel Macron seeks to reassert France’s role as Middle East power broker](63711c27-09d0-496e-8197-c923cfd505af.md) · *ft*
+- [How an ex-Goldman banker built a $10bn private credit ‘whale’ — and now may sell it](e7872f36-1aa4-4a98-8225-d6ed0cf2934b.md) · *markets*
+- [Too many women excel at their jobs but are ignored for top roles](729d1a32-62bf-4d61-b3e3-0763b7fe93ca.md) · *ft*
+- [Can BlackRock harpoon private credit’s ‘big whale’?](3bbd7c6d-0910-4d21-a916-fe43501dedae.md) · *ft*
+- [Investors give funds aligned to Paris Agreement a wider berth](e10d287d-4d63-4965-a39a-e99614849e11.md) · *markets*
+- [Meet Joelle Pineau: shaping AI as the world grapples with its potential](8d01fdfd-4a70-43a3-8d4a-248b543b2cde.md) · *technology*
+- [Could ‘feral 25-year-olds’ win the US election for Kamala Harris?](9085e47a-b4e4-47b1-ad87-29d3137cc245.md) · *technology*
+- [How Erdoğan’s trip to see Putin signals he’s still playing middleman](d36b3329-2b18-44fe-b357-429e788601bb.md) · *ft*
 - [Bond yields rise, stocks don’t care](f064c0db-1743-431a-9be3-311c6252ad91.md) · *unhedged*
 - [Why IPOs lag as markets soar](c8329b98-0cc4-4712-856b-947432cfa1fa.md) · *alphaville*
 - [Jupiter vetoes handing fund to star manager Ben Whitmore](a151c0fe-6550-46db-a830-55d6ffeefc76.md) · *equities*
+- [Barclays profits rise 23% as dealmaking returns](03cbd8ae-a494-467d-8763-72046fb1908e.md) · *ft*
+- [Chip fortunes diverge and Tesla catches a break](f226abd4-5c76-4be3-bd8f-c99c5696396d.md) · *technology*
+- [Hermès defies luxury gloom with strong sales](dd8be922-2520-4a21-8ab3-66162d4fcedf.md) · *ft*
+- [Bloomsbury to beat expectations on ‘romantasy’ boom](2c9b51f4-2d57-4a82-94fa-b49696c844d6.md) · *ft*
 - [FTAV’s further reading](56272ec7-4913-4e10-911a-cd89c3f3448a.md) · *alphaville*
 - [Tesla is not a car company but it does a good impersonation](c6086aa2-23bf-4f6e-aaef-1156830b6264.md) · *lex*
 - [Celebrate spooky season in style with our horrifying* new merch](3470d3fa-f637-4dc0-9eac-bd3a47f5593d.md) · *alphaville*
+- [Police reform has become a forgotten issue](b2a208b6-2122-41df-9e3e-69603486e352.md) · *ft*
+- [Head of Australia’s largest listed tech group quits after reports on private life](dbb13dae-8cf4-4d83-a5c1-52a76288dc51.md) · *technology*
+- [Disposable vapes to be banned in England and Wales](5569ed1e-c812-44ee-a62f-10249c91b76c.md) · *ft*
+- [Bridge: underbid overcall reveals line very difficult to find in vacuum](64efaf9f-d6d7-4f3d-b213-e50846dd6cc9.md) · *ft*
+- [The unexamined big question around the UK Budget](f9f11e9e-8367-47eb-9a8c-e048387f9aaf.md) · *ft*
+- [‘Bad numbers, bad mood’: recession hits Germany’s Mittelstand](337c1b24-ab3f-44c0-80d0-f0b24117293a.md) · *ft*
+- [Silicon Valley’s General Catalyst raises $8bn in global push](e5502f81-6d89-4a9c-8242-1a3f161de2ca.md) · *ft*
+- [Vladimir Putin’s alternative to ‘weaponised’ dollar fails to excite Brics partners](77ddacad-2de7-4bdc-bac7-d5ec3af32781.md) · *markets*
+- [Eurozone economic activity still in decline, PMI survey shows](754def4b-1180-4f9b-9658-ff345feb3355.md) · *ft*
 - [A food safety crisis is the last thing McDonald’s needs on its menu](5e6bc485-0253-40e3-a38c-c9110a467bfb.md) · *lex*
+- [NHS staff use WhatsApp ‘constantly’ to share private patient data](c19fe8bf-0fd3-42bf-8e07-8f4e5d26ec25.md) · *technology*
 - [There’s still time to sign up for FTAV’s NYC Pub Quiz on 12 November](4934300c-fe24-4039-b227-b395adb84d4f.md) · *alphaville*
+- [Capital barriers in Africa could ‘fracture’ the energy transition](b589f559-2949-4c52-a6e4-86807d04ee15.md) · *markets*
+- [Lower inflation allows BoE to be more aggressive in easing rates](0e655ea4-88ba-4915-9c6f-bf1b22c411f7.md) · *ft*
+- [Corporate wizards out-magic the muggles](3962f1f1-b669-4945-92d5-c2fdc107c0fb.md) · *technology*
+- [The Room Next Door film review — Tilda Swinton and Julianne Moore face death with grace and humour](2c2c58e7-abe2-44dd-b65b-ac2fc3bee28b.md) · *ft*
+- [Hungary’s opposition overtakes Viktor Orbán’s party for first time in decades](2a1c4173-0436-4d13-b5c2-1b483baedec9.md) · *ft*
+- [Lawyers and MPs warn UK workers’ rights push will fail without enforcement reforms](8094ad63-f791-4e29-9169-5c6d647eb6b9.md) · *ft*
+- [Rachel Reeves confirms change to UK fiscal rules to help fund £20bn of annual investment](091ca9be-e18b-4fd4-8311-f586b8aaa936.md) · *ft*
+- [Rachel Reeves: My fiscal rules will provide the stability on which growth depends](7258f7ff-7bc7-4371-9bb7-44dcf4bdf654.md) · *ft*
+- [Democrats bet on abortion rights to fire up voters](21345215-23d2-4e34-9a96-be0cccb88063.md) · *martin-wolf*
+- [Disadvantaged pupils miss out as university entry gap hits record level in England](384f6576-3655-433c-b0eb-067983076a17.md) · *ft*
 - [Rachel Reeves’ new rules](4a7b6b30-63e7-4c55-b87f-481ce6c63051.md) · *alphaville*
+- [‘We’re running out of time’: UN warns of 3.1C temperature rise](ed16d880-4f63-4d64-b62e-5d2681a59494.md) · *ft*
+- [Inside Israel’s fight to make fathers of its dead soldiers](ab89bb20-ae1a-40bc-bfa9-f0c6fdf1d4ba.md) · *ft*
+- [Satellite images show Israel bolstering defences on Syria border](1b07050f-a94d-4a57-afce-3099e9b9e7d5.md) · *ft*
+- [Oaktree-backed bank under court administration over mafia-linked loans](8a496b90-c0be-47bf-9664-e916bc50f9d7.md) · *ft*
+- [Ari Emanuel’s Endeavor explores sale of Frieze art fair and tennis tournaments](f810753a-ea6d-4015-a47b-f0240842426e.md) · *ft*
+- [Europe’s economy poised to fall further behind US, IMF warns](7d431fd6-3146-462f-aafb-f68730fd6c0c.md) · *ft*
+- [UK growth hit by freeze on tax thresholds, says BoE rate-setter](248030c5-fec2-43ba-86e0-d4cadf8b6919.md) · *ft*
+- [US issues new rules on use of AI by security establishment](f2cafc14-ddc6-4d8c-8456-2e6710ba01da.md) · *technology*
+- [Emilia Pérez film review — narco thriller that breaks into song](7abb9bca-7b4b-4270-b661-bf59aca070ca.md) · *ft*
+- [Go long on Bermuda shorts](7f05cd95-03a9-4af2-917e-d52383702fee.md) · *ft*
+- [Britain’s period of ‘National Reviewal’](d9b62c7c-abd4-4d4a-9e86-d6f585493590.md) · *ft*
+- [Turkish raids kill dozens in Syria and Iraq after Ankara attack](922c3cd3-2d48-46ed-aee9-6b69193bfb57.md) · *ft*
 - [France grapples with its budget mess](14688fb2-8fdc-48fc-997c-2a1addb480d6.md) · *ft-view*
+- [The mystifying, acrimonious battle between Arm and Qualcomm](015ddc85-09ac-447d-bdb9-6db5ced01889.md) · *technology*
+- [Germany’s five-year tax haul to fall nearly €60bn short of forecast](58064cc5-4368-4dc8-9ea0-0d5cd416378a.md) · *ft*
 - [Kering and Hermès tell tale of luxury inequality](894aba60-de05-46b7-a8a8-9fd405c16889.md) · *lex*
+- [US approves lithium project in push to break China’s grip on EV minerals](a34fda1e-a11c-4444-a101-c331b8eaab53.md) · *markets*
+- [The mystery of Tesla’s series x](eca36502-7060-4441-a831-a719f0cc5c0d.md) · *alphaville*
+- [Partner pay at top US law firms jumps to record $1.4mn](c6e6fc14-3897-4057-b17d-62ef5e216c82.md) · *ft*
+- [US and Israel to hold Gaza peace talks in Doha](a322083a-74c8-4da0-a20c-a17ddf6b5cc5.md) · *ft*
+- [What do bond markets know about the election?](b182955a-9ce7-4883-8944-e386bb3c8b1a.md) · *markets*
+- [Keir Starmer claims people with shares do not count as ‘working people’](d486c19f-4f1c-49d0-9df3-0c710b6ef24b.md) · *ft*
+- [Psychology class: The science of falling in love](d591a72a-1d4e-4c65-b7aa-18ee3d5e147a.md) · *ft*
+- [FirstFT: Partner pay at US law firms hits record levels](a71f3ed6-b393-4431-a2af-d03f0ee72b76.md) · *ft*
+- [Transcript: What do bond markets know about the election?](68de4e60-a66d-4efc-9795-57cbd163cada.md) · *ft*
+- [Michael Kors owner Capri’s shares crater after $8.5bn merger blocked](a56e981f-e3e8-473f-9eea-2251b64c6e4f.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](0f2eb54b-1a44-47b2-89bd-cd73002993a9.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](1be9a7ac-6734-4813-9109-7d625c659859.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](1c3b3952-9504-45fb-be14-e8412e5e42d8.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](277d3f64-26b2-4c0c-9805-8402ffdb6087.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](29a3d55b-62a6-471a-820a-9636a30772b9.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](2f337201-7e87-41a4-9371-be5c2b64e025.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](497a2d20-5ea1-43fc-816f-9c45b4796b8f.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](4d98caa6-4711-4a0f-a456-159c28dc7282.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](6b4531ac-dc0f-4725-9942-800bf6bf0152.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](6b5cae32-ed61-4a5e-9769-ed4434d010cc.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](79cd1a6a-3d0f-4aa6-a1fa-e9f75e1085b1.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](83b3dda0-454a-4cf4-babf-86847a803105.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](8a6a939e-b48c-4392-9ffa-c90d7e13d7bb.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](901af8ed-db9f-4f3d-b9ac-aeacc44cbe89.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](abf58a6e-8e34-4701-af15-c50c949eff0d.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](b4b0430d-27fe-4e0d-a0d8-a6e47b6bd4df.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](b7cc3941-e249-481d-b213-5230788bee5e.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](c892e38a-a693-419d-a872-33ce70b95232.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](ca657277-8e13-4915-916a-74bc07e532bd.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](caab45a0-80e4-47d7-9202-4ecfa3c07bf1.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](d297e01b-ddf0-4deb-8c03-2236d3764fa7.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](dfebdcc8-492f-48e6-8b96-e792977dcb07.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](e347709e-021c-43dc-99f3-bc41ef9bbddd.md) · *ft*
+- [Letter: The ironclad commitment to Israel hurts US interests](0a92f7ed-c8f3-4f6d-9447-81838c763881.md) · *ft*
+- [Letter: Remember, our prehistoric bodies must take exercise](18d6a67f-db0d-4316-a09d-16705b231b00.md) · *ft*
+- [Letter: House prices, banking and the economy are all linked](ff84d9cb-ddd8-46ed-91d8-1c377b60eaef.md) · *ft*
+- [Letter: Barriers in way of funding the global green transition](611889fa-3210-4326-bf3a-b3bafd106ce9.md) · *ft*
+- [Letter: Impact humans have on biodiversity is catastrophic](c9c671c3-8b37-4e74-84f8-43d0abb98745.md) · *ft*
+- [UK chancellor to unlock financing for critical minerals supply](8f070865-e033-4f78-a1c8-a121047536e4.md) · *markets*
+- [Aware Super and Delancey to invest up to £1bn in London’s office sector](7ce17d70-067f-43e5-9f96-da79f55c52ca.md) · *ft*
+- [UK consumer and business confidence weaken ahead of Budget](51298c53-2b8e-4de0-a0e7-be215e8ca359.md) · *ft*

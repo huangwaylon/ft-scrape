@@ -1,6 +1,6 @@
 # 2024-07-04
 
-373 articles · [July 2024](../README.md)
+377 articles · [July 2024](../README.md)
 
 - [Letter: Media believe their own spin on Biden’s abilities](ac848b6b-62e2-40be-b489-6b068985d125.md) · *ft*
 - [Letter: An ironic twist to elections on both sides of the pond](8db56f03-b208-49db-89b0-8f58472da76f.md) · *ft*
@@ -305,6 +305,7 @@
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](d1ccc86c-9cb0-4641-bede-ba0d8a3316a4.md) · *ft*
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](d2c65557-3c18-43fa-9aad-f0e6713beda7.md) · *ft*
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](d2d4d39f-90d4-40d9-a671-9a13017afb62.md) · *ft*
+- [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](d5fbce36-6ad2-47c1-bae4-5d52c1338f83.md) · *ft*
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](d673c2a7-087c-440d-9b3a-fad24dbaff9c.md) · *ft*
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](d6f2814c-a3af-482c-a012-4d9012fa6252.md) · *ft*
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](d7d18c27-9e4a-4cf0-8f5c-63b18e50dfc2.md) · *ft*
@@ -315,6 +316,7 @@
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](daa3e611-0412-449f-a251-b1c1e555e6d1.md) · *ft*
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](dac00b69-f2c2-4f80-91ed-a7b7e860fb3e.md) · *ft*
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](db395bd2-741d-4aef-8504-afc8f2f2c8f4.md) · *ft*
+- [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](dbff7875-0ec3-4846-b662-6e7126945224.md) · *ft*
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](dea2fcf5-e785-46b3-a61a-391eceddee07.md) · *ft*
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](df9a718b-7350-47f7-828d-6ae9f23946bc.md) · *ft*
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](e3c8ad62-f8bc-4153-86be-cd5b752ca693.md) · *ft*
@@ -332,7 +334,9 @@
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](f4242273-8c49-4e26-8d60-bbb071230b40.md) · *ft*
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](f6da2f86-2633-491e-88f9-15d8e44ee8e6.md) · *ft*
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](f9559c05-397b-4295-b2be-51dcbbbaa678.md) · *ft*
+- [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](f9fd73a8-bff4-4138-bcd4-fb7cf1fbca58.md) · *ft*
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](fa09feeb-ed37-4d30-aafe-fa831c2262a2.md) · *ft*
+- [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](fa722d2e-ee39-4c3d-8c5e-8ab1f84ed677.md) · *ft*
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](fae4f3da-e2b9-4840-bded-872addb21b35.md) · *ft*
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](fb66553d-ff9b-4744-b046-e150fb0d8ccf.md) · *ft*
 - [UK election as it happened: Sir Keir Starmer is prime minister after historic Labour victory](fcf3e6ed-11fb-49e5-8328-db091ef91874.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-07-26
 
-131 articles · [July 2024](../README.md)
+137 articles · [July 2024](../README.md)
 
 - [Thirty-third Olympic Games open in Paris](d7e9ea00-9387-446c-8205-7e4ba8a9d6da.md) · *ft*
 - [Indonesia moves to reduce Chinese ownership of nickel projects](0f8e2fe8-c7cb-4d6a-9436-1cb1806af4e0.md) · *ft*
@@ -13,8 +13,10 @@
 - [Letter: The Square Mile’s growth and conservation vision](aa5adf36-13db-4abe-af6c-c66d52c5b52a.md) · *ft*
 - [Blue Owl is bidding hard for the private capital big leagues](9e6f3a1a-bad8-4394-b2d6-ffeb4d03ee43.md) · *lex*
 - [A photographic odyssey in southern Italy](fb29af6d-a993-4aa8-bf53-847d898e9341.md) · *ft*
+- [Liberal Democrats push for extra parliamentary rights to reflect jump in number of MPs](2bdfa02f-cab8-403a-885f-82876c2d7606.md) · *ft*
 - [Letter: Immigration debate has to put the focus on skilled workers](3c344f26-3bda-4f7d-a3d4-0c0d12b2100a.md) · *martin-wolf*
 - [Are you ready to disrupt your beds and borders with wild flowers?](30eea692-2282-4c48-932d-8e782413b083.md) · *ft*
+- [Can Marvel’s ‘Deadpool & Wolverine’ revive the box office?](a488ec21-ed15-416b-8f13-c6ef7b5107b1.md) · *ft*
 - [Artificial intelligence breakthroughs create new ‘brain’ for advanced robots](bea9df71-371c-4045-9cb4-64c22789bf7b.md) · *technology*
 - [The reset: how Britain can restore its global reputation](1d320b1a-f250-4ef5-8518-544573bdfeef.md) · *ft*
 - [Leonardo chief ‘open to’ Saudi role in fighter jet project if UK cuts support](237c8be9-7c29-4977-aa77-d287a7929d16.md) · *ft*
@@ -28,7 +30,9 @@
 - [Brussels abandons crackdown on overfishing](92f54b80-24b7-4b57-80f6-a2eadd2a8211.md) · *ft*
 - [Russia’s surprising consumer spending boom](3e2b2e63-082e-4058-ba92-dea580d4f40c.md) · *ft*
 - [Gamification — it’s like fun but more hellish](eecf5e84-4315-4132-bbe0-f47d1a640695.md) · *ft*
+- [Rich people's (pet) problems: Can we afford another dog?](75c8dcdc-3832-47e1-877e-6556452595aa.md) · *ft*
 - [Travelling — myth and reality in the life of Joni Mitchell](65b74fe8-d973-47c7-b8d6-0177c4e493ce.md) · *ft*
+- [ECB poised to close lender owned by longtime adviser to Prince Andrew](09638a4d-22ff-4473-8204-f9a90e2ec5a2.md) · *ft*
 - [Taylor Swift and the fallacy plaguing modern economics](93a3eed4-a42d-4822-948c-de75aeb5b0d2.md) · *ft*
 - [Culture chat: How ‘A Court of Thorns and Roses’ broke the romance lit taboo](87b071fb-2df2-44fa-8d6b-603c943c17d3.md) · *ft*
 - [How the Olympics could reshape Paris](777a900c-f911-4db4-817e-7a9b1939a564.md) · *ft*
@@ -122,11 +126,13 @@
 - [Letter: Roman roads recce from top of a double decker bus](46720c2e-eac7-45fe-b8c1-3a6a40f90fe8.md) · *ft*
 - [Letter: Fakery shakes the trust we place in traditional brands](99264665-c537-44c3-9266-eae88be002c6.md) · *ft*
 - [Letter: Our poor posture economy](16467d42-93db-4740-be70-fbb9cfacfd4a.md) · *ft*
+- [Letter: Language learning doesn’t have to be money making](3b8d7559-8c01-439d-9d14-0344b93f4843.md) · *ft*
 - [Letter: Is Reeves the chancellor who says boo to the goose?](52f99dfa-58d9-47e3-9f99-8604c338f460.md) · *ft*
 - [Letter: Union of the crowns was a convenient fabrication](0752a198-c19f-4c71-8d3a-b66bf3b3bd8a.md) · *ft*
 - [Letter: Bangladesh jobs row ends in ‘collaborator’ crackdown](3d4e5d18-2512-41d8-8b79-1fcd273ff0e0.md) · *ft*
 - [Letter: How an overseas pensioners’ paradise eases the migration crisis](2bc8958a-0572-42bf-8c9e-2ac34c1bee89.md) · *martin-wolf*
 - [Donald Trump denies rift with Israeli leader after Mar-a-Lago meeting](258034fc-a3e0-4777-8216-062b6f2e7bd8.md) · *ft*
+- [Correction: evangelical Christians in the US](cbbd9b1d-65ab-4573-8f25-8c8ecd677dcd.md) · *ft*
 - [Reeves to delay infrastructure projects to address ‘fiscal hole’](b310606f-2edf-4da1-94b6-9f93dfe305a6.md) · *ft*
 - [Howard Schultz opposes Starbucks settlement with activist investor Elliott](d67a6325-d316-4bb8-80e3-1d51429b3393.md) · *ft*
 - [Tech reversal pushes US megacaps into correction territory](f84e1d42-8c01-4c61-ad4c-7865ab4da4e6.md) · *markets* (equities, technology)

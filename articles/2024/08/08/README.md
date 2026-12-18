@@ -1,6 +1,6 @@
 # 2024-08-08
 
-129 articles · [August 2024](../README.md)
+132 articles · [August 2024](../README.md)
 
 - [Letter: Wooden flight decks and American carrier losses](d64ae521-b522-4a8c-840f-4af0ae22852f.md) · *ft*
 - [The great sell-off and why the Japanese market trades like a penny stock](b1a9bdbc-39ee-45fa-b7d7-6d1f03b9c3b5.md) · *equities*
@@ -72,6 +72,7 @@
 - [British Airways to suspend flights to Beijing as Russia diversion adds costs](e752eefb-7685-480c-aec3-027ee98a47bf.md) · *ft*
 - [Coutts’ asset management head Mohammad Kamal Syed resigns](ef63e98a-c826-49b6-b25f-2d76ec239f4f.md) · *ft*
 - [Battles rage in Russia as Kyiv advances in war’s largest counter-incursion](52b9a0c7-b461-4470-a69e-da1c8969892c.md) · *ft*
+- [Barclays becomes first UK bank to scrap EU bonus cap](7ff633ad-ecdb-4df6-bf11-d987dc9ace9c.md) · *markets*
 - [Sorry, but it’s time to start caring about Local Government Pension Schemes](8c23da17-36bb-43c0-a1de-f2d56a57aa35.md) · *alphaville*
 - [Entain raises forecasts after boost from Euros football betting](77300a8a-71de-40cb-88d9-44bc62b61a06.md) · *ft*
 - [Europe’s struggling debt collectors just need the credit cycle to sour](0c9d02ac-6e54-4fd6-a244-374a02ba6d87.md) · *lex*
@@ -99,6 +100,7 @@
 - [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](25eb3268-74ed-4474-937e-f0af09740d5a.md) · *ft*
 - [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](2bb52feb-9ad7-4c85-abb7-99960ff8daf7.md) · *ft*
 - [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](426cfc84-b899-4c63-8e8b-3ce9c344d54b.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](44b96f6d-e3cb-43eb-86e9-0942fe1c0f18.md) · *ft*
 - [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](44d8273b-426d-40da-9f80-931ae6870244.md) · *ft*
 - [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](45fddf4f-68c7-4fee-a01f-a6f5f8bc68f3.md) · *ft*
 - [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](4b96c78d-e2a5-4216-82d8-172e6a303f38.md) · *ft*
@@ -107,6 +109,7 @@
 - [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](56ad286d-a0af-4274-a5c7-79edfdb2f7aa.md) · *ft*
 - [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](5741264b-69ec-452a-9ff8-c87d7b490c93.md) · *ft*
 - [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](5ad36f25-e190-49d8-9a6f-298551f6a5db.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](6584de37-8867-4a0e-b442-e8f3905f280e.md) · *ft*
 - [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](69a66c08-c5e8-4bc3-a334-fd1e2511f666.md) · *ft*
 - [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](743e1906-040c-4ab6-8cf3-264571c2ddce.md) · *ft*
 - [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](79df6dd7-02a4-443e-afac-594b9c993a94.md) · *ft*

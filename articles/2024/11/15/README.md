@@ -1,12 +1,99 @@
 # 2024-11-15
 
-8 articles · [November 2024](../README.md)
+95 articles · [November 2024](../README.md)
 
+- [Letter: Stranded gentry](ef63b614-09b9-4692-a4bc-68ff76ba0051.md) · *ft*
+- [FT Crossword: Number 17,895](e993a174-5d15-4ee7-86c1-75e9b3f0aabf.md) · *ft*
+- [Letter: Budget is opportunity to put NHS back on track](d80adab9-6c1d-4622-92a3-9a4e8279e868.md) · *ft*
+- [Letter: Cash for the vulnerable in affected regions is one idea](0580e7c3-8469-42f9-b48a-4f76980ab315.md) · *ft*
+- [Letter: Last word to chemist who warned of threat to ozone](b880bc7f-252f-4d05-8d4c-20354cce8286.md) · *ft*
+- [Zhuhai reels after China’s biggest mass killing in a decade](74547922-2c26-4996-8a99-e1836e396d93.md) · *ft*
+- [Transcript: Live from Kilkenomics — anger and economics](56886fc6-84f6-43a1-a33a-9e0b260f0b63.md) · *ft*
+- [Autumn turns into open season for high jewellery launches](d33d41ef-6d5f-4985-8fdd-acb518b18028.md) · *ft*
+- [Design-led dive watches make a splash in the market](eab71251-37ce-4d7c-b9e0-45438c350953.md) · *ft*
+- [Lab-grown diamond producers eye fresh niches as prices plummet](42c5da45-b29f-446d-8e1c-600f244d7c53.md) · *ft*
+- [Deconstructed watch: Chopard LUC Full Strike ‘Día de los Muertos’](67e63f72-9d9c-42b3-9779-79aaf0383a43.md) · *ft*
+- [Gen Z fuels fast-growing second-hand watch market](a831b315-886f-4b59-91a5-96fe352289ad.md) · *ft*
+- [Hand of history brings Belfast into the world of horology](33d2cf5b-0d75-467d-94d4-5cc1b8f1392a.md) · *ft*
+- [In the pink: market soars for finest remaining Argyle diamonds](f3ee7cad-4280-4285-bbb2-78347f9a38c4.md) · *ft*
+- [Christopher Ward’s growth ticks up as designs chime with buyers](c02c2c48-e39d-4b08-88d7-66c733e98f6d.md) · *ft*
+- [Retailers open up windows of opportunity in own-brand jewellery](e8e307b7-1d14-4cc3-9938-2f006c1c82c1.md) · *ft*
+- [China’s retail sales jump but property gloom persists](1f4e30bc-19fd-47a0-a262-908f657c5345.md) · *ft*
+- [Letter: At ease, Admiral](a2fd8c49-4b17-44fe-842b-1bfd51b38dcc.md) · *ft*
+- [Crypto’s Trump card](dc87fde3-4f82-42af-967f-fa2b92e9e1bc.md) · *markets*
+- [Culture chat: ‘Anora’, the unlikely film leading the Oscar race](049a0a4b-28e5-4439-9981-f5abda788c7b.md) · *ft*
 - [FTAV’s further reading](e90ea33f-9797-4657-83a1-de74aaeb56a9.md) · *alphaville*
+- [Jane Street invested in start-up turning China’s noodle shop sales into securities](112bd653-35c0-4d12-b9af-2c1d38d0e90d.md) · *ft*
+- [Klarna’s Seb Siemiatkowski — from burger flipping to billionaire club](b5068a36-f4ed-43ec-97e1-57b0de37e6ab.md) · *markets* (technology)
+- [The art of being a lucky investor](4041396f-c6be-4ad1-8d5b-3e876984f958.md) · *markets*
+- [Why are governments so bad at problem solving?](0a3980f1-5491-49eb-b074-15b67247deb9.md) · *ft*
+- [Core no more: why troubles in France and Germany are transforming EU bond markets](b334aa37-310f-4c79-9d9c-17c8663c62fd.md) · *ft*
+- [070 Shake’s liberated approach to genre pervades Petrichor — album review](b9abf5c4-ec9f-4232-9069-d8d910bffec4.md) · *ft*
+- [Make an appointment to hear our new ‘Investment Clinic’ podcast](5577f000-a3c6-47b7-802b-90f9d0e915e2.md) · *markets*
+- [Cannes prizewinner Payal Kapadia: ‘In India identity comes in the way of a lot of things’](6869b994-852f-4ea4-bbe7-652829253e90.md) · *ft*
+- [Transcript: Crypto’s Trump card](5ba15708-acab-451f-9b9b-005fd7e03bc1.md) · *ft*
+- [VAT on school fees: ‘We have had to make the decision to pull her out’](ecefe39b-f0df-4547-b4b1-4d86f0f77d05.md) · *ft*
+- [The Big Question: should smartphones be banned in schools?](8f7615a8-8ae0-427f-b958-fd7d6162ec2e.md) · *technology*
+- [Jilly Cooper: ‘Is sex an indulgence? Not any more’](c14b6348-b19b-48bc-9da7-20c1cccb1574.md) · *ft*
+- [Comfort and joy: chef Eric Ripert’s favourite places to dine this season](66d096b9-1e5f-4099-80b4-c37c0f71b331.md) · *ft*
+- [Some of the best new foundations come in a retro format](76611bcf-976e-4d9a-a621-797f2ecf4c90.md) · *ft*
+- [Russian sales of Chinese cars surge after western sanctions hit](d228a85c-248a-430d-afe5-2b93bbc9ba06.md) · *ft*
+- [The undercover hedge funds financing activist short sellers](8b3261c9-f42f-4896-a2cb-89b83f4d2b6d.md) · *ft*
+- [Viaro chief accused of forgery and stealing €144mn in London lawsuit](ce324e58-911d-4f29-93e9-8b51cae9c7da.md) · *markets*
+- [Trump victory tipped to break logjam of exotic US crypto ETF filings](6abb3096-e740-4f31-abb5-c0be737f4ae2.md) · *markets*
+- [Donald Trump’s rubber-stamp government takes shape](ede1e858-b82d-472b-8e28-9f222bf22c51.md) · *ft*
+- [And the Walls Became the World All Around — reflections on a life](45876b30-a741-45fe-b064-9967acc838cb.md) · *ft*
+- [The short sellers’ money men](8c024f80-54c7-4784-b353-8ba4d0f2b5b0.md) · *ft*
+- [Europe frets as Ukraine’s front line begins to fracture](a90426f0-fffe-41ae-8b81-b1a6dac8a1c8.md) · *ft*
+- [Sri Lanka’s leftist president wins landslide in parliamentary poll](b850a7a9-d334-4861-aad9-6bfd4d61e9eb.md) · *ft*
 - [Trump and the small caps](567f00ad-5573-43ac-a2c3-dc431419899c.md) · *unhedged*
 - [Trade protectionism masquerading as currency policy is harmful](190c09c4-4f07-4c2d-86ac-c7a06060bed3.md) · *alphaville*
+- [UK GDP growth slows in the third quarter](1eb1d187-2ede-4d14-9288-3d5e4ac5dd51.md) · *ft*
 - [Reeves must go bigger and bolder on local pensions reform](18775127-4565-414b-a32b-e8f8a06c2d60.md) · *lex*
+- [Eurozone growth gap to widen with US, as Brussels cuts forecasts](18e87028-0db7-4ba1-b59f-6062c06a5d6e.md) · *ft*
+- [Western groups step up efforts to win nuclear contracts in eastern Europe](97eeb61c-639b-4dee-9ec2-701b90f6206b.md) · *ft*
+- [Does your watch pass the personality test?](b10dc9f8-d3ca-40d4-8078-a4528f276e58.md) · *ft*
+- [Ofsted proposes assessing schools on 10 areas of performance](37d8ca59-31c8-4684-99cb-a79492accebd.md) · *ft*
+- [‘Question loan charge tax officials under oath’](2fab154d-19b7-4cb5-a5e5-97ac0a1599f7.md) · *ft*
+- [FT Weekend Quiz solutions](29902ac0-11ad-4685-993e-3d32c7da1cf5.md) · *ft*
 - [How to trade in the Trump era](cd2e7b53-33b1-47dc-8995-b930c42f96ff.md) · *gillian-tett*
+- [The making of a year-round modern home in the Alps](9362839b-01e7-4b21-89a6-09f7b112dfc0.md) · *ft*
+- [COP29: A new plan for finding climate cash](8e66b15a-26dd-465b-b96f-6492b7222442.md) · *markets*
+- [FT Weekend Magazine Crossword Number 717](b6039f4c-80e3-4bcf-a37e-8bf32f488f71.md) · *ft*
+- [House & Home Ski Living Special](a46de1c4-4f39-4848-850e-4847d19ae005.md) · *ft*
+- [‘Hygge’ in your ‘hytte’: turf cabins lure the international ski crowd](f3d73fa6-1a08-48eb-8e52-397448642e18.md) · *ft*
+- [British Museum chief Nicholas Cullinan: ‘I start with the idea that everything is possible’](9ed91396-d77a-4205-83b4-e97348d45749.md) · *ft*
+- [Disney tosses popcorn at its long-suffering audience](dc095b16-a83a-485c-9657-128af30789cd.md) · *lex*
+- [Valuations at Elon Musk’s SpaceX and xAI set to soar in new deals](342e304b-4c09-4951-8bba-bc9a27ddb726.md) · *technology*
+- [EU judges grill Ursula von der Leyen’s lawyers over missing text messages](72f0cb12-3753-42a9-aba4-7b3fb596e1cd.md) · *ft*
+- [Israeli police question Benjamin Netanyahu aide over alleged October 7 call tampering](45ddfc02-6cfd-4392-9845-766e8a86e28a.md) · *ft*
+- [Rachel Reeves’ plans to reform Britain’s pensions industry](b515d06b-85d5-4d26-b02c-106d5dccb3eb.md) · *ft*
+- [Friedrich Merz, the man who would be Germany’s next chancellor](a799ed96-9b2c-49d9-93df-72e913fe9f01.md) · *ft*
+- [Man investigated after calling German vice-chancellor ‘idiot’](27626fa8-3379-4b69-891d-379401675942.md) · *technology*
+- [Trump’s climate fix: colonise Mars](278d5e13-cec2-4630-aedc-fa7307005908.md) · *martin-wolf*
 - [Vaccine stocks hit by Robert Kennedy Jr nomination](401e8947-bd02-4ac8-9fb2-eab01977eb4c.md) · *equities*
+- [The shadow of Trump](7a6dc48c-18fa-47ec-8252-95dfc429fc76.md) · *ft*
+- [The Royal Ballet’s MaddAddam review — spectacular designs but a fuzzy story](f3bae911-6889-453d-b30a-948a4f76390d.md) · *ft*
+- [How James Dyson’s farming empire may be hit by £120mn in death duties](e013bfdf-848a-4891-8d4f-1e4aff04985a.md) · *ft*
+- [UK unveils shake-up of financial compensation rules](78cf0692-4f4b-4d22-95ba-91015ff39c69.md) · *markets*
 - [For sale: Mozambican tuna boat, never fished](d91a1de0-12b5-49fc-ac0b-c3fd70cbfdfa.md) · *alphaville*
+- [24 silver buys to shine in](73e40e07-8a8e-41fe-b881-db03c905d58d.md) · *ft*
+- [Wildlife is wonderful — but not in my back garden](9755a1e3-f781-439f-b1a0-1c001a5ea77f.md) · *ft*
+- [London bus crashes are the result of an unsafe model](4ace09be-2b53-4312-be8d-ad7c0accd747.md) · *ft*
+- [H2O investors file legal challenge to €250mn FCA settlement](1c628953-39c0-4b75-ab65-a4a64e111761.md) · *markets*
+- [Directors’ Deals: Barclays’ US chief takes advantage of share price surge](98cab1a4-bb2d-4188-b6f3-c468f411c813.md) · *ft*
+- [Killing the CAT: why a key regulatory tool is under attack from Wall Street](9f330134-1317-4edf-ad2b-749a207ce761.md) · *markets*
+- [Russia urges Donald Trump to remain in Paris agreement at upside-down COP29](d8fd9c52-c12b-4909-9d31-6ef0c81250c9.md) · *ft*
 - [Donald Trump’s alarming picks for government](92f18d59-0fb7-4ecb-8bc1-49d2966757f7.md) · *ft-view*
+- [Netflix hopes Mike Tyson-Jake Paul fight will lead to a streaming knockout](64248873-e0b7-4fc4-b95b-68b7fe6b90ec.md) · *technology*
+- [Donald Trump’s cabinet picks: key players in the president-elect’s administration](206b7a4a-5aa8-4f68-91c4-1dee12d17a97.md) · *ft*
+- [Sex party planner Killing Kittens raising money to take events global](04216921-36d7-48b1-9d3e-ec69f85cf886.md) · *ft*
+- [Letter: Audiobook pros and cons](4ddcac1b-0bed-433a-9f8a-73c9cb6d0962.md) · *ft*
+- [Letter: Chopsticks at dawn!](4d75b32d-2661-4201-969a-232cf382a055.md) · *ft*
+- [Letter: Important distinction that is not just semantics](9b1243ed-2288-44cc-b54b-5b22f07a038c.md) · *ft*
+- [Apple upgrades Ireland’s credit rating outlook](7538e222-d337-4e17-a6bd-8b9e6f36962a.md) · *alphaville*
+- [Letter: Why Germany needs a transformation strategy](0be5264f-2fcc-44cd-9e7f-75d31d628407.md) · *ft*
+- [Letter: Schemers, sycophants, ideologues and billionaires](70fc5b27-8b67-4a8f-bf1f-92c4a5e11564.md) · *ft*
+- [Letter: Recalling Waugh’s critique of a socialist Utopian state](1ec61deb-5452-459d-89b7-6021f3fb9816.md) · *ft*
+- [Letter: Zappa’s nostalgia for the cigar-chomping executives](7016215d-db92-4ac6-9f65-900023e4c772.md) · *ft*
+- [Donald Trump’s nominees heading for thorny confirmation process](a3d6019a-f618-4a88-bf4b-e35c4b596f91.md) · *ft*

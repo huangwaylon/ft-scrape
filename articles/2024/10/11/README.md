@@ -1,46 +1,95 @@
 # 2024-10-11
 
-42 articles · [October 2024](../README.md)
+91 articles · [October 2024](../README.md)
 
+- [Letter: Ministers have to mitigate effects of renters’ rights bill](c466bcbd-8984-4ed9-8228-2cb937b02617.md) · *ft*
+- [Letter: Part of VP’s path to victory requires non-voters to vote](0c8f510b-11cd-47b9-a45e-9a9bc137c21e.md) · *ft*
 - [Letter: California legislators not equipped to rework AI law](f63662a5-0f2e-4607-a04f-f4a11c84c40c.md) · *ft*
+- [Letter: Ordering foreign books in Japan is a postcode lottery](2c3b6788-e434-4eb2-9504-e2d7c153c819.md) · *ft*
 - [‘Cutting leeks’: Beijing sparks a retail stock trading frenzy](7e7fbf9e-b787-479e-bfcd-f5d9f3908d29.md) · *equities*
+- [Elon Musk unveils Tesla’s ‘Cybercab’ robotaxis](78f30967-738a-405d-a468-07fc82b31b30.md) · *technology*
 - [Ukraine warns nuclear plants at risk from Russian missiles](5aebb470-9a6a-4568-8387-e28f44da12cc.md) · *ft*
+- [Angela Rayner: Our workers’ rights bill is good for business](d6a08e03-0e73-41ac-b7f2-f7ff70cebaeb.md) · *ft*
+- [Canadian pension fund director who charged £11,700 to corporate card awarded damages](bb2ea612-7fc7-4827-9934-4b6e401d8ceb.md) · *ft*
+- [Stefano Cantino, the Gucci executive with the hardest job in luxury](377f7caa-743a-4e59-a764-38fa0afd323c.md) · *ft*
+- [If I want to get fitter, should I wear a fitness watch?](9a50bb5d-9c74-4b0a-b6bc-fa2d84c47c73.md) · *technology*
+- [‘An easy target’: the Canadian bank favoured by money launderers](846e7cbf-05c1-42bc-a5d4-8c3487297fe4.md) · *ft*
 - [Shifting the Moon from Its Orbit — malaise, missing marbles and a night at the Acropolis Museum](80cc7c4f-bf2a-42cf-b9b6-7ff617d6f6dd.md) · *ft*
+- [Can a cruise ship be sustainable?](1cb0d8a4-e524-4582-94fe-c94ea68c3af8.md) · *ft*
 - [The unravelling of the Gaza ceasefire talks](8c6a338c-990c-439b-ad8b-11d019f79a4f.md) · *ft*
+- [The epic Pfizer pfat pfinger](d30a3171-88b3-45a7-a292-d6a366ff8607.md) · *ft*
 - [Transcript: Japanese PM’s uphill battle to win back voters](1ef4c046-96f7-48a6-808f-45df321259da.md) · *ft*
+- [Where I’m most excited about skiing this winter . . .](0f1c3b9e-8c70-4af4-b2c8-ab0e03502da0.md) · *ft*
 - [The Big Question: should Google be broken up?](4d1eef53-a5f3-4e86-80a0-5ce96a3d684d.md) · *technology*
 - [UN carbon trading expert group agrees deal on market framework](7bc234c5-06ad-4ea3-975b-3c05672feeb4.md) · *ft*
 - [Mutual fund to ETF conversions pose difficulties, Deloitte finds](41b6152a-cbe1-4501-9d7c-a4c70911a2e1.md) · *markets*
+- [Accounting firm RSM in talks to combine UK and US businesses](92c449ec-ab07-4414-8b72-d44410a21688.md) · *ft*
+- [Collective schemes: a false dawn for pensions](c0c49d43-1f95-43b5-a67b-9917e7e9926f.md) · *markets*
 - [Low mortgage rates are no panacea for first-time buyers](6ce8f635-86e7-4751-9ff7-94e23fb3ac84.md) · *ft*
+- [Architect William Smart on David Sedaris, great jackets and his space-age home in Sydney](d700601f-a9b9-40dd-8f2f-854b46128bd8.md) · *ft*
 - [‘You’re on your own’: how rising care costs can wreck your retirement finances](e01724a4-c2ea-4abd-a652-652865e0e1a8.md) · *ft*
+- [UK housebuilders to be given deadline to fix dangerous cladding](e7615b6f-8ba9-4f34-b8cf-d002094c620a.md) · *ft*
 - [How San Francisco’s brutal politics shaped Kamala Harris](1364e8c6-f8db-4fea-8d07-90c160dade83.md) · *ft*
 - [Japanese PM’s uphill battle to win back voters](ee43d70f-87fc-480d-85cb-45d809f5ba15.md) · *ft*
 - [The left is losing its grip on ethnic minority voters](84b81600-d107-4050-80cf-1d1e276ea54d.md) · *ft*
+- [Could the EU really house unwanted immigrants in neighbouring states?](5b4126cb-cd95-4b9a-a574-2ac6eccb34c8.md) · *ft*
 - [FTAV’s further reading](6247dd85-19c5-4e0e-8b37-604685e1b282.md) · *alphaville*
 - [Disinflation takes time](e83afb26-4bb7-4fb1-9f97-cf94171d52d1.md) · *unhedged*
+- [UK economy grew 0.2% in August](8b57cacb-645d-4567-a838-c42e5d3caebc.md) · *ft*
 - [Elon Musk’s robo-plan is all destination and no road map](f037176f-9601-4e0a-a6ec-a1844ce88eba.md) · *lex*
 - [BP warns of earnings hit from weak refining margins](ce303929-80bb-46ee-aaf0-75c5dbca91e7.md) · *markets*
+- [Recent banking turmoil exposed flaws in liquidity rules, say regulators](abf7b3f5-ce68-48c1-be78-7744aa0e7421.md) · *markets*
 - [ECB will pivot to an October cut as economic data deteriorates](7207c4df-abe4-41f4-b1d4-392a7889183d.md) · *ft*
 - [A fiery autumn feast for all the senses](59ba21cf-a9a2-4a2a-9f43-5d028682f253.md) · *ft*
 - [A new chapter for Carlo Scarpa’s mountain masterpiece](2685277d-cb66-45bf-86a1-1c10e7f6359c.md) · *ft*
 - [Will Labour’s troubled start in power end happily?](43fe6f55-c093-4a03-ae28-0609a6b1b57a.md) · *ft*
 - [The Telegraph enters stealth mode](ee7fdd14-117c-4fde-adcb-6832f42ce583.md) · *alphaville*
 - [America’s hurricane crises should not be a surprise](55fdff88-5292-48a5-ad99-565625ec9246.md) · *gillian-tett*
+- [Jupiter warns of further outflows ahead of star stockpicker’s exit](a6cae277-d097-4c2d-a3e8-c6e4d511e8a1.md) · *markets*
 - [Shares in shipbroker Braemar fall after FT report on Russian ‘shadow fleet’](57b85fab-fa44-4881-b7ed-543116920fa7.md) · *ft*
+- [A Spring of Love — Celia Dale conjures menace out of the mundane](bab888a9-8cc1-41f8-a5df-ea4d48b8ba2a.md) · *ft*
+- [How now is your tote bag?](d1d1170b-c835-45df-b06c-d8cfa826689c.md) · *ft*
+- [A cycling shoe that can walk the walk](49344871-8e16-4c32-afbd-9f3a146dd95d.md) · *ft*
 - [Ask Shrimsley: Am I a comedy Jew?](f993206d-f2ef-4b4f-ab28-76a9dbd58557.md) · *ft*
 - [Nuclear war, revolution and belonging — Baillie Gifford shortlist offers reading for our time](72b2afae-eab9-4710-ad40-6e51bb15a42a.md) · *ft*
+- [Lars Windhorst companies to be auctioned after showjumping business dispute](1c32dab7-0792-45b2-82de-73d2918e3a9a.md) · *ft*
 - [BlackRock’s assets under management surge to record $11.5tn](da00d385-211a-46a3-bfbd-c53b5ba1ebed.md) · *markets*
 - [FTAV’s Friday charts quiz](b664af9d-0fb8-4809-96fd-ce4024e9f59a.md) · *alphaville*
 - [European oil majors will not ape Equinor’s renewables opportunism](a05cbe31-a233-4f09-aaab-a91e8341edd1.md) · *lex*
+- [Waking up to wild bulbs](98c444da-6c54-4ccf-aea0-f92034488616.md) · *ft*
+- [Ben Pentreath: my volte face from committed renter to new homeowner](45b4530d-a3db-4c9c-a334-18c0f5dc2fb5.md) · *ft*
+- [How extreme weather worries are driving revenue growth at data giant MSCI](f6c4a0a9-1cd3-4be5-abd7-40fb64c902c9.md) · *markets*
 - [New titans of Wall Street — an FT series](e86a8960-fd66-494b-9580-a7098d4a40bd.md) · *markets*
+- [Scottish Widows kills off renowned ‘widow’ model in rebrand](67016d3a-06a3-4b4a-bb3e-608480eca833.md) · *ft*
 - [FT Weekend Quiz: Publish and be damned, Accra and Stone of Scone](478a4cd3-4dd7-482d-aefd-800b303ac86c.md) · *ft*
+- [FT Weekend Quiz solutions](64435a01-31a6-4dd5-adb6-06b599becd54.md) · *ft*
+- [FT Weekend Magazine Crossword Number 712](506cb9c6-f50a-4d7e-931a-882b132de355.md) · *ft*
+- [Race to lead UK civil service ‘more open’ after Sue Gray’s departure](1a604730-1c32-49fc-9289-1f04148a046a.md) · *ft*
 - [Israeli fire injures UN peacekeepers in second day of strikes](4f613cc7-ecbb-46d9-bca8-892214e1734d.md) · *ft*
 - [Emmanuel Macron’s pro-business agenda undercut by French budget plan](f976c1a7-d9ef-49f9-818d-6742685dd683.md) · *ft*
+- [Benjamin Netanyahu, Israel’s emboldened wartime leader](332b31f3-8d4d-4c7d-965b-cae6dff59fe4.md) · *ft*
+- [Kamala Harris needs her own ‘bro outreach’](d91f17ec-8164-44be-939f-6230574e1170.md) · *ft*
+- [Sainsbury’s shares drop after Qatari group cuts stake](a0fbf5ab-73f8-4ac5-9e39-64c664e10a7d.md) · *ft*
+- [Tehran urges Gulf states to stay ‘neutral’ amid Israel tensions](100faf07-ffe1-4f93-b27c-c832f8278f92.md) · *ft*
+- [Tesla shares fall after Elon Musk’s glitzy ‘Cybercab’ event disappoints](60b00f0f-37c2-4ba5-80c3-73491d71d4a9.md) · *technology*
 - [Firming up and shaking down](e98fa683-20a4-448e-ae99-7ab9da169a25.md) · *ft*
 - [Myrtles, lilies and crocuses: plants fit for a palace](6898c92e-a07b-45be-8ed6-01e40f2a066c.md) · *ft*
 - [The British are decent savers, but bad investors](b05edfec-3ac4-4d15-806c-c5c2942634f2.md) · *ft-view*
 - [Man shows car; shares fall](3c71874e-8afb-481e-b4ff-8c8e00a29087.md) · *alphaville*
 - [For Canada’s TD Bank, the US has become more rags than riches](beff24dd-8f87-407d-a795-2b61bce71795.md) · *lex*
 - [It’s about time bankers were cool again](130cf0ea-16a2-4b22-aaa3-84a36b0642c7.md) · *ft*
+- [Stockpickers: Pub groups prosper despite multiple challenges](d4469037-e744-4c0c-b887-b3643d7bfd57.md) · *ft*
+- [Directors’ Deals: Raspberry Pi bosses sell out](31c3820c-925d-4c2c-8b16-c5cd022ab9e6.md) · *ft*
 - [How a break-up of Google could transform tech](fdb44168-e8cf-442d-bb4b-952e0f7c8578.md) · *technology*
+- [British Airways to axe hundreds of flights over shortage of planes](e435bdc2-4aec-4424-b2d6-71356e1fc0fb.md) · *ft*
+- [Hurricane Milton was intensified by human-driven climate change, say scientists](45b256e5-d41d-4203-b0f1-455d8c42bf7b.md) · *ft*
+- [Transcript: 100 days of Labour — Starmer’s stuttering start](f7c61677-6cb2-49e9-97a1-de668ec3f348.md) · *martin-wolf*
+- [DP World shelves £1bn UK investment pledge ahead of summit](a29f8a68-1173-4f9e-af00-610d78a3cd76.md) · *ft*
+- [Letter: Whether UK power plants are saved is up to the locals](3fc0c21a-264e-4594-aa82-2c826c5f462b.md) · *ft*
+- [Letter: Recalling the Birmingham Opera Company’s founder](7b31c9a3-5e9a-4f6d-91b1-55600e8915cf.md) · *ft*
+- [Letter: Kardashian’s skim reading](bc50a54d-7f94-45f6-831f-5e8ab863a4c2.md) · *ft*
+- [Letter: Everything a person needs to know about money](18be315d-0818-44c4-bc0d-0dd65273870e.md) · *ft*
 - [Letter: Reeves should resist the temptation to ditch IFRS](02003c9a-d93c-4573-8473-fb3cb70a5ecb.md) · *ft*
+- [Tokyo looks to protect service staff from customers who are not so cool](f48b9af5-d48c-45c3-a9cd-6d34b3759202.md) · *ft*
+- [FT Crossword: Polymath number 1,304](c95165b4-4f3f-49ce-b55b-4bd89452f0a5.md) · *ft*
+- [FT Crossword: Number 17,866](2157917b-08d7-4c6d-b7cb-801d54845087.md) · *ft*

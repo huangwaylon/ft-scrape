@@ -1,6 +1,6 @@
 # 2024-08-20
 
-93 articles · [August 2024](../README.md)
+114 articles · [August 2024](../README.md)
 
 - [French film star Alain Delon dies surrounded by his family](4abf6d78-ba49-4723-827a-7fa2bd73f508.md) · *ft*
 - [Mike Lynch’s journey from tech founder to long legal battle](92389e4c-b61e-44a3-ac43-e81a6678e79c.md) · *technology*
@@ -11,6 +11,7 @@
 - [UK media watchdog starts hiring spree amid pressure to curb misinformation](020cec30-9eec-4a04-8738-e1aed5544afc.md) · *technology*
 - [How to boost your memory](bb588e24-1ee6-46ce-9239-2d731b5f0fe7.md) · *ft*
 - [Billionaire liquidator hunts for capital to build a merchant bank](3d1f85ef-f058-4473-add3-944e6a3230c7.md) · *ft*
+- [Call for entries: The Americas’ Fastest Growing Companies 2025](613b906b-ea36-4d43-9eb6-2f1707230c31.md) · *technology*
 - [Canadian export agency hit by Thames Water losses](4e403ae4-2cd9-46db-a896-34a42f5c5e27.md) · *ft*
 - [Western countries can easily afford more support for Ukraine](444893e7-7bca-4efa-9612-3e068d5f6e02.md) · *ft*
 - [Saudi wealth fund brings era of easy money to an end](e22b512e-f5c0-43d8-86ce-a9e014aa4e55.md) · *ft*
@@ -20,12 +21,16 @@
 - [Carl Icahn’s billions in margin loans](cf78d815-7ade-40fc-a68d-ec73accb77c1.md) · *ft*
 - [Germany’s economy: down but not quite out](9361356c-5c53-4268-ac2c-3e16d7c6d818.md) · *markets*
 - [Brilliant baubles from America’s Gilded Age at the Metropolitan Museum — review](02f7da94-9860-4149-b6c5-b3e93854a0c3.md) · *ft*
+- [Time to ditch the work backpack](6db3d92c-fc14-4455-9b09-395b5f3193e0.md) · *ft*
 - [Borgo dei Conti: a gothic Umbrian castle is reborn as a luxe resort](6d81bbb6-5dbc-40ec-ab8b-8a7040fd7cf1.md) · *ft*
+- [Transcript: Kamalanomics goes on defence](fb275adc-4d7e-48ae-a7d6-b5a8ce67538a.md) · *ft*
+- [US to support global treaty aiming to reduce production of plastic](3ac9d411-50f9-47f2-a847-f20609c0c4aa.md) · *ft*
 - [Military briefing: Kursk incursion heaps pressure on Ukraine’s east](daa1a6ad-9ada-42ba-bfb2-2c199118e904.md) · *ft*
 - [‘Not tonight, darling, I’m sleeping in the snoring room’](7d44a046-5c65-492f-af38-838a3b7c7077.md) · *ft*
 - [Earth to Moon — growing up with Frank Zappa](8dda45e2-2ab9-4fe2-8337-a8874dc81a22.md) · *ft*
 - [H2O vs FCA: a case study in not moving on from a scandal](646cd150-da88-444e-b511-f4440598e7e1.md) · *markets*
 - [Best of Money Clinic: ‘Sadmin’ – the side-hustle nobody wants](6c008a46-0279-459a-9c4a-6f00a16db910.md) · *ft*
+- [Kamalanomics goes on defence](1702bf57-3edf-4b06-82aa-66a3f89acc65.md) · *ft*
 - [Chinese developer Kaisa reaches restructuring agreement](f3fecdfb-aa31-4cc2-aa3a-c0e20cbd8409.md) · *markets*
 - [FTAV’s further reading](646d31bf-cf55-4ade-bfcd-e2a716a39874.md) · *alphaville*
 - [Canadian bid for 7-Eleven owner likely to face US antitrust scrutiny](5be5dee4-4005-4403-a605-fe226a0d0007.md) · *markets*
@@ -36,9 +41,11 @@
 - [‘Minimal’ chance Mike Lynch and other missing yacht passengers are alive, says coastguard](bb1beb3d-61e2-4676-a102-7035aa805a50.md) · *technology*
 - [Why Walmart might not be a good proxy for US retail](2f6a0449-e4de-42a2-9f07-4ac77c74a0b2.md) · *lex*
 - [North Korean soldier crosses demilitarised zone into South](ebccfb6f-958c-4ceb-835e-2edeb0ec92ef.md) · *ft*
+- [Qatar Airways signals appetite for more deals after Airlink investment](ab1d0d86-0af2-4b21-8a0e-ac2e52330056.md) · *ft*
 - [EU to hit Teslas imported from China with 19% tariffs](58ee386a-e6e0-4bc5-81fc-729d3f6b8979.md) · *ft*
 - [Dollar hits year’s low as traders prepare for rate cuts](621b6093-1e6c-477e-b2c6-2c6af705b172.md) · *markets*
 - [Green hydrogen: ‘cause for optimism’ even as the hype fizzles](0db026a1-5fa5-40da-8194-aa39f02a3fed.md) · *markets*
+- [Kamala Harris should distance herself from Bidenomics](dde6ff1b-340b-4ce5-8535-24c30f2aefc5.md) · *ft*
 - [The legacy of a thin market crash](996f6b9c-2131-4a30-97fc-0e0927ee199d.md) · *ft*
 - [How big are global markets? And other non-urgent financial questions](9e691774-f3e1-4a75-8eb2-bdc9ec438eaa.md) · *alphaville*
 - [Sweden’s Riksbank sees case for further rate cuts](de2a44d9-9165-4a94-a9a7-025a33550e62.md) · *ft*
@@ -55,8 +62,10 @@
 - [John Wood Group boss pledges growth as pressure mounts after share plunge](264c05f8-ee11-4390-bcff-0084669694d4.md) · *ft*
 - [Top kit for late-summer fun](9ad723de-d3d5-4e51-a898-7258d364c2c9.md) · *technology*
 - [La damnation de Faust, Bard College review — first-rate singers adorn tale of temptation](b5094f1a-fcc9-4c13-879f-ea4dd2832f8f.md) · *ft*
+- [Hot property: five former homes of artists for sale](223c16d1-b36d-45a6-9889-13b13e6c5807.md) · *ft*
 - [Bank of England set for one more cut in 2024](e17656b6-881b-4a04-a019-e766a484a16d.md) · *ft*
 - [Machiavellian portrait of Mohammed bin Salman in new BBC documentary](2ede653f-313c-4c02-8140-2513a182db0a.md) · *ft*
+- [Edgar Bronfman Jr raises $5.5bn to sweeten last-minute bid for Paramount Global](8aa565d9-d4ef-4ecb-9da2-26943cfd2813.md) · *ft*
 - [Chris Morvillo: trial lawyer who helped Mike Lynch walk free](03c5e836-1c90-49ac-9a3e-b0e947c682e9.md) · *ft*
 - [Kamala Harris’s underwhelming economic agenda](281934fb-1d18-477c-be75-61c382221643.md) · *ft-view*
 - [Labour defends handing senior civil service role to political appointee](5f0ec7d0-2c14-48b0-955f-462009dbe399.md) · *ft*
@@ -66,6 +75,8 @@
 - [Transcript: Markets resume previously scheduled exuberance](44cb5ea8-ed35-4087-92fd-56e92e87ecc9.md) · *ft*
 - [FirstFT: Barack Obama warns of ‘tight race’ in speech backing Kamala Harris](c608236b-2406-401a-95ef-e2ea0f5f920b.md) · *ft*
 - [Why working on holiday could make you worse at your job](5ca5c971-7b1c-454b-897a-4bd29a92a430.md) · *ft*
+- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](0159a918-d14c-4b2c-a7a6-d729a7f00f7b.md) · *ft*
+- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](07af91da-82c1-4b84-b262-a545127f9735.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](110f5187-dcdf-4753-b689-1c86017a75f7.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](118fee33-56fd-4c48-beeb-4aa7b262f10d.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](1fcc0599-9489-4856-b75d-c077fbe84163.md) · *ft*
@@ -78,18 +89,28 @@
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](42ffb8c7-1e2d-4b42-9037-ea35e24778b2.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](5a25f918-cac4-41fd-a14f-d037bcfc2c63.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](5bc2ee77-538a-4420-867f-8dc6b8a217d2.md) · *ft*
+- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](68550596-4733-473d-991d-e8db2d4f3f43.md) · *ft*
+- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](6a8ea100-3ba2-4afe-a196-3f8bb155c361.md) · *ft*
+- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](70ac5d00-69bb-4365-b1fb-902fb59f3a7f.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](73696835-babd-41be-b696-2f51e4dd4226.md) · *ft*
+- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](7587e8b8-b746-4047-b8d6-5300f42d9b7d.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](78cfd436-53d3-4778-a40a-320ed171a1d8.md) · *ft*
+- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](7cba0bfe-395d-439c-886b-1835e60e83d9.md) · *ft*
+- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](7fdf5e8a-da36-427d-afba-8fd00ba00f22.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](82b9272a-4cd1-4cd7-bd5d-a8457dd0de4f.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](87a51e44-782e-4fa8-ae57-1df3d953be18.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](8d0c17ce-86b4-4c87-8cf8-b4bee33ccdc2.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](9baf0b90-54a1-4f0b-bc7f-f01eb2a94364.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](bf63fee2-18e0-4a71-addf-3b9addf9682b.md) · *ft*
+- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](c82f2289-3a02-4f42-95c4-874c57330064.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](cd584ee3-6e53-474d-afe1-b27acbb2a437.md) · *ft*
+- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](d12e66d2-e548-4a85-a207-7ddb6ab2ac2a.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](db899a27-bec2-4cb9-a259-de3e5d861970.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](dee54dfa-8268-46d6-9f07-dc839bca60da.md) · *ft*
+- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](f0234ef0-2847-4af5-8c5c-1a7f6d81cb24.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](f13d1817-8165-474d-b059-94813fbb5db1.md) · *ft*
 - [Letter: Plea for a more balanced coverage of Opus Dei](172580ac-9185-4b9a-a002-8305fb3ede81.md) · *ft*
+- [FT Crossword: Number 17,820](058cc22d-5762-451d-8a6a-d3865546b1ef.md) · *ft*
 - [Letter: Ripple effects of Labour’s project cancellations](1e1dd9bc-b6d1-4739-b0ca-9818ab82d450.md) · *ft*
 - [Letter: Immigration isn’t biggest concern, integration is](1bf9f37b-898e-4473-b851-4ddccefdbd17.md) · *ft*
 - [UK to hire 100 intelligence officers in push to return more failed asylum claims](c05b1d9f-d76c-4476-9b84-4500e67c9ce8.md) · *ft*

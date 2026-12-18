@@ -1,6 +1,6 @@
 # 2024-07-21
 
-95 articles · [July 2024](../README.md)
+96 articles · [July 2024](../README.md)
 
 - [Veuve Clicquot CEO: ‘Let’s break the chains to consuming champagne’](86702622-e1c1-42fe-91e6-c5a463a4c838.md) · *ft*
 - [Spy-linked Russians restart trade with German toolmaker](f01d7501-b940-4132-920f-22bd4707d812.md) · *ft*
@@ -86,6 +86,7 @@
 - [Joe Biden’s withdrawal: as it happened](e4629365-41f3-4649-9711-16e788e48bd6.md) · *ft*
 - [Joe Biden’s historic decision puts Kamala Harris in uncharted territory](a74c1554-31da-4ee4-840b-d483e58f563c.md) · *ft*
 - [IB Geography class: Low traffic neighbourhood schemes drive wedge between communities across UK](56ec541b-1d0d-40ae-965e-348bb6511023.md) · *ft*
+- [IB Geography class: Japan earthquake death toll rises to 55 as military joins relief effort](8e791255-ffdb-4e07-9555-8e193f0acb21.md) · *ft*
 - [IB Geography class: To save the oceans, start eating ‘naked clams’](9e3ef4d9-a39c-4e1b-a156-1545b190dd16.md) · *ft*
 - [IB Geography class: UK becomes first European country to approve lab-grown meat](38db2434-896d-43d1-85cb-86334f9c99f3.md) · *ft*
 - [Business class: UK cycling industry struggles despite road and track success](f26c162e-39a9-4445-834d-bba642a5ee46.md) · *ft*

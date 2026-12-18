@@ -1,6 +1,6 @@
 # 2024-07-15
 
-183 articles · [July 2024](../README.md)
+189 articles · [July 2024](../README.md)
 
 - [Correction: Child bene­fit](fa5dc290-dbee-48e3-a5d9-2eeb95d2209a.md) · *ft*
 - [Letter: Russia dealmaking is best left to N Korea not Nato](b62c8612-6f04-4c6b-9a26-772471fa5f1c.md) · *ft*
@@ -43,6 +43,7 @@
 - [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](b3a0bb0a-ae8d-4a1d-aaf1-e4c6ae57ee4a.md) · *ft*
 - [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](b3a8f2b5-2f9d-46c7-8432-ce30f52101ba.md) · *ft*
 - [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](b8a8ddbb-7d03-474d-b63f-bfa4e1a1f154.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](c01576a6-79bc-4e72-b8c4-6964a3776a59.md) · *ft*
 - [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](c724b700-5de0-4274-92f4-0e1815e6e093.md) · *ft*
 - [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](d2cd84eb-a506-4d26-bcb9-17430ad76b96.md) · *ft*
 - [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](d6a479d7-06e4-459e-81d4-f313b904841c.md) · *ft*
@@ -83,6 +84,7 @@
 - [Copa América football final marred by crowd chaos in Miami](de74dcc0-54c7-4428-8aed-1ae96fd928a8.md) · *ft*
 - [Europe’s unsettling lessons from the Trump assassination attempt](12239686-cf34-44f8-b17c-8316b2cda222.md) · *ft*
 - [FTAV’s further reading](237c68c0-7fc4-435d-b0a1-dd8a8ba0ed35.md) · *alphaville*
+- [James Anderson, Nvidia and exponential gains](9e0996b9-1aec-46ab-bd70-931d8d144837.md) · *markets*
 - [Transcript: Have we reached the limits of monetary policy? With Hyun Song Shin](6e7b0360-9fa1-4b88-99ae-4c4f3103c4ea.md) · *ft*
 - [Transcript: Why men’s fashion is skimpier and more queer](aeda8be1-1ec7-4dd2-8b55-29365e39b9c6.md) · *ft*
 - [Burberry replaces chief executive and warns on profits](3f4a98b9-3b9e-4e1f-85d2-1f207985a532.md) · *ft*
@@ -124,6 +126,7 @@
 - [France’s leftist alliance rattled as far left suspends negotiations](9eb81e1a-0c36-4e98-8747-6d087c8439c0.md) · *ft*
 - [Jay Powell signals growing confidence that US inflation is moving towards 2% target](7c34caa9-4664-4515-b743-49c16ed274ac.md) · *ft*
 - [Early prisoner release scheme for England and Wales faces ‘challenge’, warns watchdog](00f0b484-3c23-4daf-9e18-6349fd5f2268.md) · *ft*
+- [How the Supreme Court is helping Donald Trump chip away at his criminal cases](7f611f3a-71a6-4184-b521-d98812b2c8bc.md) · *ft*
 - [Donald Trump picks Ohio senator JD Vance as 2024 running mate](aef1a7cf-13ee-4c8a-9509-e7218aa2429a.md) · *ft*
 - [Ken Griffin gives over $20mn to US Republican fundraising committees](fa4880bb-10a0-40c1-841a-e8787cf96fa4.md) · *ft*
 - [FirstFT: Business leaders get behind Trump](c456a5c7-c52f-418d-bc93-b4a0562e618c.md) · *ft*
@@ -157,9 +160,11 @@
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](8faed7f0-193c-4ded-b08d-c6fd92ea463b.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](9a27bf7a-79a9-48a5-8f46-a2c8b50027f9.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](9bb72e0e-2152-4385-bb11-88d954977c76.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](9ca7e74b-f9fc-46b7-abdb-e043b45e9fd8.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](9e6f10db-17a9-4fda-b551-9f893758bc46.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](a7acaa72-9dcd-4e69-8a48-de3b1a9756c5.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](b3ed1b55-bd99-4236-8126-0b4529624379.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](b52da679-894b-42a7-83fd-ea7ecf564e86.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](b98593ce-5d81-46ae-9f73-ca8224d68a06.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](c47fc7a3-993e-43ad-b923-14ac60122620.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](c66b9fe6-f543-45ea-8ca2-1f58bd079dba.md) · *ft*
@@ -171,6 +176,7 @@
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](edcf6e82-e614-440f-b091-8ba2b800f4aa.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](effa6750-cc39-4519-b193-30218d7f2420.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](f59b76b8-f4b9-41d0-8ca9-3eea24f46303.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](f77d5b8b-32a3-4c85-9950-5e01998ef781.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](fb5972b1-56c6-4794-bd4d-fd71e5409654.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](fd56490d-3adc-4b92-ae6a-c8a61cb46058.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](fe4c885c-c47c-4b52-8de9-a9e1932e8e60.md) · *ft*

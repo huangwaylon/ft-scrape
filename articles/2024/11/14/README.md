@@ -1,14 +1,111 @@
 # 2024-11-14
 
-10 articles · [November 2024](../README.md)
+107 articles · [November 2024](../README.md)
 
+- [FT Crossword: Number 17,894](0674a0dc-0897-409e-9989-81147e0b8470.md) · *ft*
+- [Nvidia’s message to global chipmakers](a7288a4d-eb3a-4464-9b82-e3eb0e087930.md) · *technology*
+- [UK renters hit by housing supply squeeze](caece30c-f5cd-46cc-9fa7-87d4c0fb3bd9.md) · *ft*
+- [Letter: Monetary incontinence had to find a home](e759e51e-987b-4e78-97d4-7e2a7d2fd6f0.md) · *ft*
+- [Letter: Is 22 the key to ‘life, the universe and everything’?](183eb460-9d14-40ad-80e2-69871dfee3e8.md) · *ft*
+- [Letter: Bizarro World of free trade deals must be resisted by Democrats](70d329a7-0a1d-410e-956c-65893c1fd51c.md) · *ft*
+- [Curbs on long hours spur Japanese companies to tackle productivity](86bdcdd5-4b26-4cf2-b2e1-d0d460d88cca.md) · *ft*
+- [Caste remains off-limits in corporate India’s drive for diversity](b0a7eb5e-2f03-4855-81ea-3d8fd07e4b26.md) · *ft*
+- [South Korea starts to raise game on workplace mental health](6e70f7bd-e311-41df-94fe-7a5575493ae6.md) · *ft*
+- [Trump’s cabinet takes shape](6bcce3b6-f324-4c56-b45c-a345d36fa177.md) · *ft*
+- [The ideology behind Xi Jinping’s China](1c0da3f8-52db-4af6-a47b-6f9a02240ea2.md) · *ft*
+- [Silo season two review — Apple TV+ drama remains a solid offering for fans of slow-burn sci-fi](ff9c6fe9-d709-4259-8086-7cd22ef42aab.md) · *ft*
+- [Ukraine’s bonds jump as investors bet Trump will end war](3848e730-3f77-4753-a28e-8e8dc16896c2.md) · *markets*
+- [Europe’s growth prospects hit by fiscal restraint](028a3a2d-8369-4874-a7be-9d23e351c838.md) · *ft*
+- [Singapore sets out AI’s role in retooling the city-state’s economy](c02976bf-8466-40bc-8c59-e59e4c4d7c6d.md) · *technology*
+- [China has trapped the tiger of AstraZeneca’s growth](bdfe878d-0165-4267-bb95-5da22c2095b0.md) · *ft*
+- [Trump and the future of AI regulation](e1941fc6-6e5a-4152-9f77-252db0c417be.md) · *technology*
+- [Germany tells its ports to reject Russian gas cargoes](94bb16b8-b4b1-4360-b7d0-cecca1ebffaa.md) · *ft*
+- [Big investors call for break-up of Smith & Nephew](4a98e172-4f94-41cd-bacb-2627c550a6a8.md) · *ft*
+- [The European ski resorts following in the tracks of North America](e57709e6-3f18-4d0e-9cc3-8be475d526e4.md) · *ft*
+- [MUFG chief says Japanese lender on track to become one of world’s biggest banks](cfc2fd75-bddd-40df-8b49-5efed223a0e0.md) · *ft*
 - [Donald Trump will amplify American exceptionalism and divergence from Europe](51d839fb-b695-4fa8-8721-72062b9d561b.md) · *equities*
+- [So long, tennis! How padel took over the world](950275ee-9481-40bc-8ccd-a156f1ce33bc.md) · *ft*
 - [FTAV’s further reading](8477b5a8-5e70-4ab0-8bbf-552ddc68d912.md) · *alphaville*
+- [The race for 7-Eleven is on](6a43e390-aad9-41f5-9a9c-3df6d890cf5a.md) · *ft*
+- [Transcript: Trump’s cabinet takes shape](c332c3fd-b889-4ece-826b-101c01b84977.md) · *ft*
+- [We don’t need the US to fight climate change](9bd23b96-e08b-4705-a8e2-fd78221d9591.md) · *ft*
+- [Why Post Office victims are still fighting for full compensation](398ea8cc-aa2d-4dab-b48e-4d980bc20327.md) · *ft*
+- [ETFs are becoming an active choice for UK investors](adcf3072-f097-44a8-85e9-1ff9fe305eb3.md) · *markets*
+- [Inside Goldman Sachs’ years-long power struggle over its China venture](23128945-0378-4557-bf00-c33fe37218fb.md) · *ft*
+- [Take the plunge: where to soak, steam and sauna in NYC](3bae5539-1a19-44e7-85e5-04c3a22065ef.md) · *ft*
 - [Schroders: eat or be eaten in UK’s tough fund management industry](7ceab83c-5738-4437-8729-2c2c9f20a78a.md) · *lex*
+- [Canadian indigenous groups seek deals with China despite security fears](e598dd3b-8411-4d49-bf98-cb3d2249f168.md) · *ft*
+- [Israel behind forced population transfer in Gaza, Human Rights Watch says](24f66464-122c-47ca-9074-bbde8aad2d25.md) · *ft*
+- [Why the EU’s biometric border won’t come before spring 2025](561c78cd-b1ad-4bd1-bc09-47fadd13f433.md) · *ft*
 - [How markets might be wrong about Trump](e048fef3-5031-4e66-abb8-88bbe01e151c.md) · *unhedged*
 - [Endgame for Endgame?](899f499e-2249-40f8-9d0c-fa72ffb98869.md) · *alphaville*
+- [Moody’s downgrade pushes Southern Water closer to default](8b56376d-7c1b-4aa9-bf9e-63e6a45c3ede.md) · *ft*
+- [GSK hails progress for withdrawn blood cancer drug](dfce8d97-6fac-47e2-b265-a1be2a79a823.md) · *ft*
+- [Streeting bets on better NHS management but doesn’t go for structural reform](97a4d24a-7cf5-4335-bc39-16ed0426abc3.md) · *ft*
+- [Migration to rich countries hits record high in 2023](c5f2ff4d-252d-45d6-ab25-44ee6bfabb96.md) · *ft*
+- [How vulnerable is the UK to Trumponomics?](4fa2cd64-afcd-41cc-876b-2ec0f094c39d.md) · *ft*
 - [Just Eat’s Grubhub takeout leaves a bitter taste for investors](f1534869-463d-4f69-a830-02c46e335dfd.md) · *lex*
+- [Resolute Mining’s Australian shares suspended pending announcement](e7c5ce7e-284c-45e2-955f-05860ea2f482.md) · *ft*
+- [Britain desperately needs a proper industrial strategy](4ce63200-a326-40ff-a2d9-ba175a2b4f25.md) · *ft*
+- [Eye creams that actually work](70e2eaf4-4dda-4098-9c21-38dbe1e0e2e4.md) · *ft*
+- [Why I was wrong about the US election](902750eb-0428-4617-bb81-5fade73f6a4d.md) · *ft*
+- [UK air traffic control failure cost up to £100mn, finds review](2a198cb2-5d36-405f-a20b-d2352971b1eb.md) · *ft*
 - [Why size matters in transatlantic legal mergers](25dff89f-b426-47cf-a39e-124185856d2b.md) · *lex*
+- [The furniture designers foraging for Alpine inspiration](27e65c3b-fc49-4f1e-8b3f-299baa23ccf7.md) · *ft*
+- [Climate action in fossil fuel sector has ‘stalled’, says report](60722f1c-2d4d-4e8f-bcba-90b05b3e8e91.md) · *markets*
+- [Donald Trump, the final facilitator of Brexit](21d39438-ed8f-4ac4-9806-d84cca86855c.md) · *ft*
+- [Matt Gaetz: the radical Trump loyalist handed US law enforcement](cd33ab05-9a03-46ca-96dd-cd90af7ef55c.md) · *ft*
+- [UK must offer Trump concessions on China to avoid tariffs says trade committee chair](2c74f7be-5384-4af4-8910-39df561fc153.md) · *ft*
+- [Trump needs concessions from Putin — they may be forthcoming](cc8fb374-17ae-4fd9-b7cb-83f3f54e83d0.md) · *ft*
+- [Booker winner Samantha Harvey: ‘Orbital’ is ‘more about Earth than about space’](b3d012ae-1eed-4672-b4a7-9376601a95ba.md) · *ft*
+- [Collapsed London Capital & Finance was Ponzi scheme, court rules](e7515661-e44e-4f93-a522-7da437a8131f.md) · *ft*
+- [Meta fined nearly €800mn for breaking EU law over classified ads practices](8dc18484-ee7d-4008-95dc-cc76320441ab.md) · *technology*
+- [Italy arrests dozens over €520mn ‘mafia tax fraud’](045bdb79-1603-4005-a0b2-3edd7acefcd0.md) · *ft*
+- [Disney-Reliance Indian media giant says TV ‘is not dead’ following $8.5bn merger](fe860e58-5412-469e-9444-5a79627e908e.md) · *technology*
+- [The Onion to acquire Infowars out of bankruptcy](de3bc39d-8c21-4adc-9170-05e3b723ec22.md) · *ft*
+- [EU backs ‘loophole’ for member states facing deforestation law](469bf131-5d48-429e-917b-688610747b9e.md) · *ft*
 - [Burberry’s new strategy is one check on a long list](dd372fcd-14b8-4c70-aa8e-5a7ae3d0fa57.md) · *lex*
+- [Genetic data is worth more than warm spit](206fafe2-aa6c-443c-ada0-4abb8af96860.md) · *technology*
+- [How will central banks react to Trump?](b59b3e74-9fff-4443-a338-dfbbc46ea38f.md) · *markets*
+- [Joy film review — Bill Nighy gets borderline spiky as obstetrician who pioneered IVF](9d69831c-7f7e-4025-a7cd-74ecbc2c2f9a.md) · *ft*
+- [Christmas Eve in Miller’s Point film review — a sprawling and original winter warmer](590d0a40-17ee-4683-b62d-b97828dcd02f.md) · *ft*
+- [EAT has been a New York institution for 50 years. It only gets more delicious](4e299a14-037d-4d74-888c-b5651823565e.md) · *ft*
 - [Entrepreneur epistemology](0c2b68e6-5b4c-4f77-909f-f636d1ab83d9.md) · *alphaville*
+- [Ex-BDO auditor banned for 20 years for faking signatures and documents](17e43214-fc7c-4c54-8419-c5244cac36e4.md) · *markets*
+- [FirstFT quiz: the week in news](efec9667-1315-4fb3-9427-14f1c8a617ad.md) · *ft*
+- [US regulators plan to investigate Microsoft’s cloud business](62f361eb-ce52-47c1-9857-878cfe298d54.md) · *technology*
+- [Chancellor and BoE governor call for UK to rebuild ties with EU](ba17fb31-350f-41bc-b81d-f5cadfddf3bb.md) · *markets*
 - [Britain’s bold plan to create super funds](a4219f62-7d50-426c-ba0c-078ba3212073.md) · *ft-view*
+- [Rachel Reeves seeks scale to solve UK pension investment problem](1c647a40-2373-4bd2-b069-ef868ce1a242.md) · *markets*
+- [Jay Powell says Federal Reserve in no ‘hurry’ to lower interest rates further](377c4592-257b-47f8-a8a4-bd6c86dbda4a.md) · *ft*
+- [Live from Kilkenomics: anger and economics](fb917303-5681-4206-9935-6b98d8a75571.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](00331996-f064-4792-8e4e-6181369c1d9f.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](1a925306-2bec-4a90-aa2c-a00960d951c5.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](1b8e31d0-bfb8-48a5-8b19-9b12255712f1.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](1ea784b4-d97a-473b-88fa-58f07d9a8f7f.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](2169d67b-dfbd-49d9-bb25-0053eb318ee3.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](232a274f-b559-44fc-b015-3d7ec8a8c17e.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](28ddd480-6b8c-4f7f-ad13-ecff1c2e1c84.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](29c663ac-5dce-4302-a8c0-499d903b3c69.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](2e1417fe-8582-4869-993a-b39e9228a5d0.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](4fc44a99-04e8-4432-92d0-0d84adbb0c39.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](6a2c5fc5-2a21-4b41-88e6-1230bc868ff9.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](6c67acda-873a-48da-a7bd-1f930f47438f.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](78edaead-c8f8-4f43-9e7b-850b9c6e4f53.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](79aab091-aedf-4efb-a334-9ed758337e73.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](8096e640-a0da-4cc5-a742-55cf7b29dff8.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](81281f91-9793-47b5-be64-73e146e599f9.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](8e89a868-fa70-47e2-a0b7-635cf9e635fd.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](954d95e6-af50-4687-b1ec-ec29e414efa2.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](97b1d572-227c-450c-a47f-03dc2ee89068.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](9a0d590e-9d73-4999-94d2-432c5f73c10c.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](9ff9cc08-0955-46a5-8b64-9c84f9ffee2b.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](bb9626e1-3489-4958-ab0d-338428bea524.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](c500dcd0-d54e-4721-9551-b5b67a615db2.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](d5781452-3ffe-4792-b792-145d32e2689c.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](e132a0b4-cc05-4ea2-86de-517f929b2c39.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](f777f319-3382-420f-ac82-bb32642be827.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](fa8e0e2e-5955-4c9a-8c07-6627ca9688d1.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](fec0bde1-30e9-4786-91a5-0d9855fbb3f0.md) · *ft*
+- [NHS rolls out ‘stop smoking’ pill](67dfbe18-fa2d-43ab-a942-e0cbcb090fad.md) · *ft*
+- [Former SEC chair Jay Clayton tapped as Wall Street’s top cop](3822b377-ef70-465f-ba04-5befd7edec33.md) · *markets*

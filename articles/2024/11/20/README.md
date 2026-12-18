@@ -1,18 +1,85 @@
 # 2024-11-20
 
-14 articles · [November 2024](../README.md)
+81 articles · [November 2024](../README.md)
 
+- [Letter: ‘Comparative advantage’ is an outdated principle](4845674e-5030-4fc7-8381-4e5e48d7e4b9.md) · *ft*
+- [FT Crossword: Number 17,899](0cc453fb-6015-47a8-a6cb-ab5fc647e90c.md) · *ft*
+- [Letter: Trump will choose pacifist route in the Middle East](0800f04f-1985-4fad-ba54-bc9c314de829.md) · *ft*
+- [Rio Tinto report shows increase in sexual assault](848d008b-9465-4d56-9fb3-242850e8ccfe.md) · *ft*
+- [Milan beats London and New York as home to most expensive shopping street](65a6df6d-8e78-44a9-8690-bf2fa93d7fcc.md) · *ft*
+- [Correction: France’s timely response](e7bc6af5-bdc2-4033-a10e-f0f6e93779d2.md) · *ft*
+- [Correction: US’s trade defi­cit with Viet­nam](120c9448-b19c-4575-bfce-5759980f86ae.md) · *ft*
+- [SpaceX abandons attempt to catch Starship booster as Donald Trump watches](86a649a3-564e-4aa5-b1df-07ee7c4a3952.md) · *technology*
+- [Transcript: Disinflation, demographics, Doge](8db48f7e-d74c-4021-855d-218c0b9acd73.md) · *ft*
+- [Hong Kong media tycoon Jimmy Lai denies foreign collusion in security trial](b1c079e8-b80d-49af-8c47-fcd4af3d6396.md) · *ft*
+- [Ukraine strikes Russia with US missiles](b06e51bd-1879-4a2b-8ae7-e11524b705db.md) · *ft*
+- [More than ever, Europe needs growth champions](db232c49-0d10-4246-974d-2a2a13238bdc.md) · *technology*
 - [Costco’s Netflix moment: a warning for higher-rated stocks](1baf767e-e4a5-40b8-83a0-fdff8fee0e7b.md) · *equities*
+- [Best books of 2024: Fiction in translation](bbaf95ff-5f37-4924-9add-4699ca7dee8e.md) · *ft*
+- [Zaho de Sagazan, the chic saviour of French chanson](79928b05-1982-4ded-a408-3945c5165738.md) · *ft*
+- [Citadel Securities aims to become ‘material player’ in Eurozone bond trading](f75c0fc5-8377-4f6d-9609-876eb6a2ebf3.md) · *markets*
+- [French tech proves hot ticket for festival operators](2dcb13d6-080f-4eb8-a111-77572a04970a.md) · *technology*
 - [Best books of 2024: Economics](d5fa4853-bd5c-435f-9464-82a2a4dd5232.md) · *martin-wolf*
+- [How oil ‘wildcatters’ ended up in charge of Donald Trump’s energy policy](63e6ef98-363e-435c-9621-c628086300d0.md) · *markets*
+- [My Brilliant Friend Season 4 TV review — richly detailed Elena Ferrante adaptation ends in closure and hope](6c9669ca-4587-479d-ada6-23b5abd75f2b.md) · *ft*
+- [Keir Starmer to visit Saudi Arabia and UAE to try to secure investment](ad068a9d-220d-4500-8c3d-385bff243e58.md) · *ft*
+- [Transcript: Ukraine strikes Russia with US missiles](12ff2995-b661-4fd6-9fe1-aa050281f6d5.md) · *ft*
+- [Middle East looks to Saudi Arabia to rein in Donald Trump](8f89fd03-d53c-4e06-9531-2048b8a862b5.md) · *ft*
 - [BlackRock and Amundi zero in on concentrated ‘mega-cap’ ETFs](ae6d7cdd-9742-402e-ae66-429eefc8e7f3.md) · *equities*
 - [Palantir becomes a ‘Trump trade’ as investors bet on higher defence spending](f583fa72-858f-418e-b17c-67cad1f2c10a.md) · *equities*
+- [Meal-kit providers freshen up business models to fuel profits](b06db0d0-c9cc-4471-a6cd-58ac138b8e2c.md) · *ft*
+- [The new Republican war on science](3226f9d2-6b7a-4441-a9b9-14e0485ffe97.md) · *ft*
+- [‘Trump bump’ makes Paul Taubman Wall Street’s newest billionaire](4887d9bf-d1cc-4109-972f-7bc0c427cd64.md) · *markets*
+- [Germany finds itself in a predicament of its own making](6c06d3ce-83a0-4837-9f6b-6f4464279875.md) · *ft*
+- [Klarna’s US listing is a sad reflection of Europe’s failings](a4488d86-c60d-4236-8531-b47b61135478.md) · *markets* (technology)
+- [Start-up ProRata.ai valued at $130mn after signing up UK publishers](c917a1e1-60a5-42c5-9158-6199f8a1f9ab.md) · *technology*
+- [From vinegar to pet scans: Italy’s nimble and dynamic family businesses](d0aa3471-8a11-4487-81f1-8b6dfdd0f2d3.md) · *ft*
+- [Investors need to know when to put down the phone](37563989-0e46-4fce-a927-dd8991a120a2.md) · *ft*
+- [Billionaire Poonawalla family buy £42mn Mayfair property despite non-dom fears](7ba96af9-4d33-449b-981a-b32998198cc1.md) · *ft*
+- [Transcript: China’s economy braces for Trump](58556b73-d6f7-46b0-b342-03c8d45bbe41.md) · *ft*
 - [FTAV’s further reading](dd38ab31-8324-40da-913f-cfebbe809b66.md) · *alphaville*
 - [The US consumer is fine (but no better)](cdc653fc-c9a9-419f-a270-ba1c316ff3fa.md) · *unhedged*
+- [Santander sets aside £295mn to cover costs over car finance ruling](88148539-a7de-463c-8d99-933cb2e11d51.md) · *markets*
+- [Tokyo Metro brought in to run London’s Elizabeth Line](83343733-e4eb-48a9-aa85-5ded76dedbe1.md) · *ft*
+- [Big Brother in aisle 6: shoplifting in US climbs despite new surveillance](7a7251e1-1938-4a0a-ac10-be576cc99848.md) · *technology*
 - [Sage shares surge 19% as UK software group launches buyback](3cf28736-7255-4675-8e6c-045e5cdd289d.md) · *equities*
 - [The enriched uranium market is all at sea](ec09bcff-3771-4679-b0d0-4ec7062b7072.md) · *alphaville*
+- [Danish jeweller Georg Jensen has taken on a charming new direction](eeb9ef9f-6bfb-4f75-8959-833f1505ccaa.md) · *ft*
+- [Recipe club: Nick Bramham’s perfect vinegar chicken](b64da65a-22b0-446c-9e13-96298d3d5ab8.md) · *ft*
+- [How Britain squandered the best hand in the world](b8bfdc52-482e-49cd-8dfb-02c9443856aa.md) · *ft*
 - [Elliott’s Tokyo Gas property push should not get Lost in Translation](38ca5730-4ff8-4769-8499-a36da0fa74c9.md) · *lex*
+- [Azerbaijan blocks COP29.com in fossil fuel domain name war](acd034cb-5f8f-40fe-9d41-cfa3a9d2ec25.md) · *ft*
+- [Wolves on Road theatre review — timely drama captures the slippery nature of crypto](2c699cfd-bff1-4625-a295-bbe9c1f14aa0.md) · *ft*
+- [What’s to be done about Delhi’s toxic smog?](99041d6c-c5a3-40ba-9234-6ec0802a86bc.md) · *ft*
+- [Best books of 2024: Science fiction](1c7ef50d-0bdd-4ee4-a796-38e17f923f9c.md) · *ft*
+- [Bridgewater’s Bob Prince buys $12mn home in wealthy Hong Kong enclave](05bbd925-df7a-480a-a215-b8b0927506ff.md) · *ft*
+- [Spain’s EU commissioner candidate shifts blame for deadly floods](de66fbc2-db48-42e8-953e-94e1af8dab3b.md) · *ft*
 - [Tech has room for the minnows too — as Sage shows](4974b572-c74c-4843-881f-718a0749845d.md) · *lex*
+- [FTX co-founder Gary Wang avoids prison after assisting in Sam Bankman-Fried case](36791a87-3938-4490-b178-9970d53b80fa.md) · *markets* (technology)
+- [The push for climate taxes gets real in Baku](e2bb5543-ebfc-4337-b0e7-d379b6cfc90b.md) · *ft*
+- [Peaty blinders – eight great whisky-scented perfumes](260a50be-95db-461e-b5ac-49b1d3e12537.md) · *ft*
+- [Michael Kiwanuka: Small Changes album review — a heightened realm of fantasy](6f1fd3a1-3346-46e2-8f8e-9c8f767fc228.md) · *ft*
+- [UK military to scrap older warships and helicopters in £500mn savings drive](1bdbb534-a90d-4852-96ce-8213f05d3eca.md) · *ft*
+- [Grant Thornton UK picks private equity over US merger](c54864e1-ea6c-49b5-90e0-2e1530f576da.md) · *markets*
+- [Time to make learning fun again?](b94679a3-ded5-4344-ac56-95671059a2bf.md) · *ft*
+- [Robert Kennedy considers upheaval to US Medicare doctors’ billing system](21fd21cc-29a5-4ada-9fa5-fa45ab43cfac.md) · *ft*
 - [The scourge of corporate secrecy](0bb3ca8c-df74-48f6-9c2f-9e0a9de16bd4.md) · *ft-view*
 - [Target’s frugal customers leave it cheap and cheerless](6aaa48a1-24bd-4b31-8100-56473ab66312.md) · *lex*
+- [US seeks Google divestitures including Chrome sale in search monopoly case](24c04972-ad17-4c3e-837e-b25668339f6e.md) · *technology*
 - [Playing hardball or facing hard times?](8fbdaed9-2ed8-424e-b221-7473adcd8826.md) · *alphaville*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](3e33fab5-e448-409a-83fd-20b0db8e97d7.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](42419954-d0d1-4773-9a9f-782547a7153b.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](47b95ed7-8282-4711-aa8e-dacc00a42cf4.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](69b8f8b0-c4e5-43ff-aaa6-8ed56be0f5d4.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](7bda436e-7455-4863-a5ef-bba961c4a988.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](8e75e1c9-61c5-4923-a6ff-1db04c4354e5.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](95377b46-b17a-43e6-8567-31a9439740e1.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](b35be7b9-2136-4898-99aa-804aa0de944a.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](c61e57aa-3f63-40fa-853a-cfc0eeffc7b0.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](cfdeab31-43e4-4e11-a350-cdae2c00158d.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](e0b13178-d3f6-4d72-b7d8-1aaf4028a3f6.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](e123fd00-dd1a-4d1b-8b57-cad357cf571b.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](e20ca12f-de53-42d7-9048-67491455076f.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](f2f8534f-ce1c-4de2-8f52-7ac9fbfa0345.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](ffd22696-02b3-4e41-9ebe-bddf8b8e8199.md) · *ft*
 - [Nvidia’s dizzying growth is now everyone’s business](74eadcfc-a149-43dc-84d6-f5ac01549577.md) · *lex*

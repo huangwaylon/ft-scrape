@@ -1,6 +1,6 @@
 # 2024-08-09
 
-117 articles · [August 2024](../README.md)
+119 articles · [August 2024](../README.md)
 
 - [Letter: Congresswoman’s exit and the limits of Israel dissent](a11815a3-806b-43db-8714-69f24f3e8c0c.md) · *ft*
 - [Letter: You give two meanings for freedom, here is a third](3e39f2bf-2405-4b7f-ae39-80d2ce877778.md) · *ft*
@@ -85,6 +85,7 @@
 - [‘A fractious and divided country’](eccf8944-e2ea-47bd-adf3-a94abda26a01.md) · *ft*
 - [RedBird IMI whittles down shortlist for Telegraph sale](93eaaa71-d792-4c71-8336-e13acad96198.md) · *ft*
 - [UK considers forcing tech firms to remove ‘legal but harmful’ content after riots](d026a8d1-26d1-494d-83dc-5ff0204388e8.md) · *technology*
+- [FT subscriber webinar: where are markets going?](f2475e92-b0f2-4185-aeeb-40d4a3c8e1f1.md) · *markets*
 - [Free fall](59ce834e-63e3-46a1-b0d1-4df2880e1313.md) · *ft*
 - [UK business leaders set to shun Tory conference after election rout](b34cb470-5d68-421f-9b26-1d8d00f56dca.md) · *ft*
 - [Chocolate lovers given taste of inflation as Freddo frog prices jump](73fa7909-00d8-4f78-bc47-e1669d981c5e.md) · *markets*
@@ -103,6 +104,7 @@
 - [The meaning of the market sell-off](c57a30c6-42e3-4461-9c82-6deb0786167e.md) · *equities*
 - [When the dust settles after the riots, Britain will need a rethink](f220e697-1c78-44b5-974f-f1bede97260e.md) · *ft*
 - [Letter: Barefoot on the track, so why not in the city too?](36003981-3aee-457d-8091-9af0de92f451.md) · *ft*
+- [Letter: Whether war continues is a question for Hamas](0a302cca-d798-475d-9c26-ff60963655ac.md) · *ft*
 - [Letter: Line of argument ignores central issue — Palestine](e1ecc712-b344-48c8-b292-80c91e3255db.md) · *ft*
 - [Letter: Here’s a better idea than universal basic income](7015cc91-d7ba-4f8f-ad8b-271db77268d0.md) · *ft*
 - [Letter: Cash-using colossus dreads the idea it might disappear](0d9e4fd2-4207-418a-9ceb-aa9bc600ff83.md) · *ft*

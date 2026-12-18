@@ -1,6 +1,6 @@
 # 2024-08-21
 
-119 articles · [August 2024](../README.md)
+140 articles · [August 2024](../README.md)
 
 - [Letter: Why India is not ready for a seat on security council](6511a721-60f9-46bd-8a66-8a53c4e5ea02.md) · *ft*
 - [Letter: Interventionism is Swiss central bank success story](f0797032-d51d-4270-b893-e44ef8035f0b.md) · *ft*
@@ -8,15 +8,18 @@
 - [Nearly $90bn pours into US money market funds ahead of expected rate cuts](6e8935e3-c1cf-4a53-9be5-fe7b3b55a394.md) · *markets*
 - [Police and protesters clash at Israeli consulate during Chicago convention](df026335-cc48-4ea3-b481-7a0f7a0b7cea.md) · *ft*
 - [China’s $70bn property rescue plan limps off starting line](9f4fc133-46b0-47f2-844b-1af9718bd90a.md) · *ft*
+- [Where to find the best straight-leg jeans](91eec6ed-a961-4019-9205-2114c6ce7031.md) · *ft*
 - [Letter: What would father of the modern Games make of it?](76d67e4b-8853-40e2-8ec9-72be6144b81b.md) · *ft*
 - [Letter: Demonising foods with warning labels won’t work](1e4e50eb-4503-4caa-8abc-0de6ca3fc0ec.md) · *ft*
 - [Transcript: Is business better in Texas?](fd8ca743-4f45-4732-9716-e13f360890b1.md) · *ft*
 - [Is business better in Texas?](ddd44db2-ba4f-4fb3-83d4-293d14cf287e.md) · *ft*
 - [European VCs’ reliance on governments is not all bad](131c424c-1320-449b-adf4-50aa67710b1f.md) · *lex*
+- [The Corporation in the 21st Century — catching the next wave of management theory](cbb61ac5-4bfc-4e6e-ac64-e3a7ea829fdf.md) · *ft*
 - [How do you preserve wealth for future generations? Start early](bb4bb786-c413-489a-90ef-14482ccff860.md) · *ft*
 - [Paul Weiss adds top TDR Capital lawyer to London roster](6b173ac7-db0b-4445-8aba-d0e42c88051f.md) · *markets*
 - [Letter: VP’s offer to first-time buyers risks fuelling the housing crisis](8dbb207f-ac5f-4bd2-be88-fa3dd61a226b.md) · *ft*
 - [The Thatcher-era think-tank quietly inspiring Labour’s policies](61a2e336-7dc5-405e-96a8-9626140fb803.md) · *ft*
+- [Time to rethink exchange rate orthodoxy for open economies](73ec725f-96ea-4d82-9b85-a33ebd4addf2.md) · *markets*
 - [Vietnam pushes for high tech as investors pivot from China](61ae72f0-45a0-4fcc-99b5-126c7ef1b04c.md) · *ft*
 - [The new wave of climate claptrap](18181077-1cb9-412d-87e7-b16560d0b885.md) · *ft*
 - [Whatever happened to the wisdom of the bond market?](d6f62964-3f1c-49a9-9e39-caeb22a5722f.md) · *markets*
@@ -25,11 +28,13 @@
 - [Post Office warned of Horizon faults as it pursued postmasters in court](edcd12fc-6452-4cac-ae12-e8d220793e58.md) · *ft*
 - [How to grow mushroom pot plants – fungi while they last](4aecb4de-1cea-4039-bc1a-cd2e80a49ed3.md) · *ft*
 - [Poland’s big bet on a new airport](a219f7a1-515a-4bee-abad-29d6bdc3a922.md) · *ft*
+- [‘Psychonauts 2’ and what it takes to make a game](3fcd5e31-2325-4db6-b7c8-390d9b05e8d1.md) · *technology*
 - [Transcript: Saudi Arabia is keeping it in the kingdom](747ebc72-4e50-440a-8221-90317a687998.md) · *ft*
 - [Cooling US jobs market looms over central bankers at Jackson Hole](7fb4856f-b0f3-483a-840e-a2c4aa455ee8.md) · *ft*
 - [Iranians struggle to access crucial medicines as sanctions hit supplies](012e9dbf-845f-4745-959e-9ac0a8ed8316.md) · *ft*
 - [Mexico’s judges strike over López Obrador’s plan to fire them](0b4c8fbd-f280-4072-b5c2-24677719c983.md) · *ft*
 - [CrowdStrike hits out at rivals’ ‘shady’ attacks after global IT outage](0cd35741-8002-4cb7-9eb2-8e0933b6331a.md) · *technology*
+- [Tim Walz’s long history with China shaped by horrors of Tiananmen](1527d949-8298-40c1-9292-c3d0e6adb395.md) · *ft*
 - [Yuanta and Uni-President fined for ‘misleading’ Taiwan ETF adverts](58c3e29d-7db9-4ec6-b440-cc5b1ea68c74.md) · *markets*
 - [Is Saudi Arabia’s spending spree over?](1d29c1a6-4731-4c15-84a0-d33d844e9530.md) · *ft*
 - [Courrèges spices up the space age](2fc3d5ac-3751-4aa9-9ebc-5aa4ab71ee3c.md) · *ft*
@@ -39,6 +44,7 @@
 - [*SOLD OUT* The FT Alphaville pub quiz lands in London this September](570fe9df-99c7-42fd-b139-e8ac34523b5c.md) · *alphaville*
 - [Gold goes for it](b111b6ff-679a-4b1f-9c9f-63d511f10bc5.md) · *unhedged*
 - [Walmart sells stake in Chinese ecommerce giant JD.com for $3.6bn](ed21f084-13b5-4251-b8d0-8c0a03e5be51.md) · *ft*
+- [UK public sector borrowing higher than expected in July](9836c3cd-8948-4554-9a1e-2697fb561016.md) · *ft*
 - [Tory leadership hopeful Tom Tugendhat looks the part but would he be ready?](eb2d9a29-b911-4980-9243-93cbbd8b17f5.md) · *ft*
 - [Bank of Israel chief calls on Netanyahu to make ‘permanent’ budget changes](0eb4ffad-f52b-4989-86df-4ea1b6f7a218.md) · *ft*
 - [China hits back at EV tariffs with European dairy probe](6848d459-2d70-4519-a4b8-3c0262b514db.md) · *ft*
@@ -48,17 +54,22 @@
 - [Why Walmart’s JD.com investment had waning strategic value](1923b11f-a109-45ab-a234-9c31ca2d45a2.md) · *lex*
 - [Bryce Dessner shows off his many shades in Solos — album review](8056ff90-163b-4023-a7f8-3564adf80ebd.md) · *ft*
 - [Nato must wake up to Russia’s nuclear power deal with Turkey](a6296035-fc94-4e21-ba68-8035678f18e5.md) · *ft*
+- [Target hails ‘remarkable’ consumer resilience as sales turn positive](8260dced-337e-45ab-803b-060c5cca1b94.md) · *ft*
+- [As fashion takes a streetwear turn, museums have followed](49ac6e65-6795-4ce6-b151-6db79beeb19a.md) · *ft*
 - [Artemisia Gentileschi meets the 21st century — women across the centuries](603254be-d65b-446e-ade8-013d0a0c2f5a.md) · *ft*
 - [Bridge: strong declarer draws winning inferences from auction](f9c59334-0b68-42e2-994e-62b6ee07bedd.md) · *ft*
 - [Boohoo allegations highlight ‘bleak’ outlook on UK supply chain rules](7611710d-846a-4bfc-b762-e5a77074d241.md) · *markets*
 - [The chilling rise and fall of Wagner Group warlord Yevgeny Prigozhin](16ce902c-de41-4fbf-875a-4df42b4f274f.md) · *ft*
 - [Cuckoo — a tangle of family ties](b6b992fa-7a99-41d1-892a-325a23bc91bc.md) · *ft*
+- [Starmer’s trade union summer of love will soon sour](9578bac8-f02c-4671-b13f-52bb38d906b3.md) · *ft*
 - [‘Huge talent pool’: UK aims to ease prison pressure by hiring former convicts](103932a2-c047-4c34-817d-f54e592170b9.md) · *ft*
 - [European Central Bank set to cut rates in September](94ff2cfb-a417-41a8-a126-04c77e90a0d8.md) · *ft*
 - [UK needs Europe-style private funding for transport projects, review says](6c4b1153-ff4a-40f7-b022-1c1f8c7a57ab.md) · *ft*
 - [Five bodies found on Mike Lynch’s superyacht](bab80e9a-0ff9-4e82-9f9b-16043578903b.md) · *ft*
 - [How this Yimby was taught a lesson](07d44ed2-838c-4753-80e2-9162abaf462d.md) · *ft*
 - [Waitrose to open first new stores since 2018](24d2804b-271d-4471-b2fa-ec48634912a5.md) · *ft*
+- [Gold hits record highs as investors bet on rate cuts](03ed761e-ccf9-4494-b1f8-1cab8313a07f.md) · *markets*
+- [BlackRock’s support for ESG measures falls to new low](2fbd12f2-a2e1-4fa7-ba63-7344ab274b4f.md) · *markets*
 - [Ford cancels electric SUV and warns of $1.9bn writedown](1f6633f2-a813-4e47-9276-ef191af01f05.md) · *ft*
 - [Montana’s second gold rush: homebuyers chase the cowboy dream](577077ef-384a-4eae-b975-06f6903eac6e.md) · *ft*
 - [School’s out if Mobico can deliver on divestment promises](c2b9cbb0-d438-4695-bc58-32fce4003dbb.md) · *lex*
@@ -73,6 +84,7 @@
 - [Most US Federal Reserve officials signalled readiness to cut interest rates in September](d9cb9779-b6ec-45be-b363-1ba10e693385.md) · *ft*
 - [Gillian Welch and David Rawlings: Woodland album review — old-time stylings and modern moods](79c297e8-cecf-4375-8b49-4b092b39c403.md) · *ft*
 - [Sephora cuts jobs in China in further sign of softness in beauty sector](63938e25-ddd7-4e92-b9c6-08aaa8b22b02.md) · *ft*
+- [Iran’s parliament endorses reformist President Pezeshkian’s new cabinet](87da9dfa-2ac2-4cb3-b833-c93411f237eb.md) · *ft*
 - [Who ate my lunch hour?](8cd66c20-de93-4765-9f6a-3cce51e97021.md) · *ft*
 - [Lessons from the hard-fought battle against inflation](578b0f71-a911-4555-a8f9-b7648ebed7bc.md) · *ft-view*
 - [Fontaines DC venture into surreal landscapes on Romance — album review](002b8d83-d2c3-4444-8e39-77b99760bb66.md) · *ft*
@@ -83,11 +95,13 @@
 - [Dovish Fed minutes all but confirm September cut](93aeded4-d301-45e2-bebe-5e10bdbabf12.md) · *ft*
 - [IAEA chief to visit Kursk nuclear plant due to Ukraine incursion](c9fab532-44f1-412c-aa96-2fcd55057f27.md) · *ft*
 - [PwC braced for 6-month ban in China over Evergrande audit](6e165676-30b1-4567-8cb1-647c15bb015d.md) · *ft*
+- [Unions push for UK public sector ‘pay restoration’ in challenge to Labour](6b770449-45d4-489e-8da7-32c3efc156f1.md) · *ft*
 - [Wider use of antibiotic would reduce child mortality in Africa, study finds](38bfcbe6-4f7d-4a95-879c-12a988321862.md) · *ft*
 - [FirstFT: PwC China expects 6-month business ban over Evergrande audit](76efc1b7-3a8e-4a1a-94a9-bb5d6b86d1f0.md) · *ft*
 - [Franklin Templeton shares sink after top bond investor takes leave amid probes](39d30d90-e28a-4851-85e2-ab4503f1f015.md) · *markets*
 - [OpenAI joins opposition to California AI safety bill](bdba5c71-d4fe-4d1f-b4ab-d964963375c6.md) · *technology*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](0cd8555e-05d0-4d8e-8168-0e6b8ec5c13a.md) · *ft*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](15051c3b-f2b0-47be-933e-3e28a7a325c2.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](372edb17-b3b4-4c1c-83d9-45c301f8cbd7.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](394c5a43-c2c5-491c-afaa-d1461e42812f.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](428f2802-0e9a-419d-9d1a-3d1a0b9883f8.md) · *ft*
@@ -96,12 +110,15 @@
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](4e83a7fd-7735-4e1b-9327-160c6e72d4df.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](53aa9081-7de0-47cc-9d7d-21dc9e231159.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](6ce52484-4d67-4bbc-abca-1a88f47ad804.md) · *ft*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](6e1f276b-1689-40f5-a54c-7524c937f2f1.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](6e321650-2a8e-4e30-b620-c1e6c015c20e.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](6e74ae4e-21d8-46e2-8e57-a7d82ea9f650.md) · *ft*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](7029da8c-a5e4-409b-824f-d2a416b21618.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](731ff174-2eb3-4d46-8968-39591aaccc12.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](73c447f8-cb01-46fe-bdbe-7f75a8818435.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](8494d716-060c-47e2-9136-045be677e4fc.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](84c22e05-4bb5-441d-a347-667abd8b9d0d.md) · *ft*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](87032b3e-d050-4a3a-89af-7a8567c16ee0.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](94c0ff62-f120-4f63-9830-b0d579e2a16d.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](99a8f3cd-176b-4c72-8c4a-f2a512d59a67.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](9c6115c6-0499-46b2-80f5-f491940a4e86.md) · *ft*
@@ -119,5 +136,9 @@
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](d1dfe7e4-ee44-4a2d-91d3-c0a4510bcb5f.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](d350d771-f4a0-4f83-98bc-2c06774e97f3.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](dd37e236-6409-4cb9-a32f-acd6fbffcd6f.md) · *ft*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](f5971f47-140b-4287-9158-2710fc209da2.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](f61d9f77-de94-4efc-a3ee-14efe6d72ae6.md) · *ft*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](fb6237d0-5910-4565-bc7f-e76c459da7f8.md) · *ft*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](fc813fec-c880-4a58-81a3-f8b4d3574772.md) · *ft*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](fdb0b15f-c2a2-41e4-a1b8-40363a70b348.md) · *ft*
 - [FT Crossword: Number 17,821](b0fcd557-3ad0-4cc5-a942-adf0c7479a39.md) · *ft*

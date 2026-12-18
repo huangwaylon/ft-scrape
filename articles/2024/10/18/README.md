@@ -1,17 +1,54 @@
 # 2024-10-18
 
-13 articles · [October 2024](../README.md)
+50 articles · [October 2024](../README.md)
 
+- [Trump treats MAGA crowd to impromptu dance routine for 38 minutes](e2bb49ed-6863-45ed-b259-80b0e49d0f97.md) · *ft*
+- [Metals trader IXM bids to become China’s answer to Glencore](fc015e34-532d-4915-ac8d-f4865d5f4b08.md) · *markets*
+- [Culture Chat: The FT takes on ‘Industry’ season 3](0d9896db-6e59-4fb9-b380-7c6805fa79db.md) · *ft*
 - [UK inheritance tax raid would be ‘painful’ but not fatal for Aim, says LSE executive](8bb66e22-4f15-413c-ac87-ae327845c653.md) · *equities*
+- [This exhibition wants to spirit you away](8d7a1e39-b82b-417e-a12e-dccf83431e31.md) · *ft*
+- [EU markets need to commit to catch up with US on T+1](746570ba-3933-4a59-a2d4-120c89281165.md) · *markets*
+- [Postcard from Greece . . . meeting the 100-year-old guru of hotel design](28106ace-0402-4ba9-a9fc-0e8d39e40483.md) · *ft*
 - [A beginner’s guide to US earnings season](60b1e2a5-8667-47b8-ac04-00d4ad85e01f.md) · *equities*
 - [Corporate Germany is on sale](4f41ac99-1816-4f55-a3cc-2ab0fa143ae6.md) · *lex*
+- [Why are some countries richer than others? Ask the Nobel economists](08b52b96-434a-4bcd-b9d0-db4afa69fd15.md) · *ft*
+- [Yes, CEOs are moving left, but ‘woke capitalism’ is not the whole story](29426c31-b8f9-49da-bc8b-e6c860935694.md) · *ft*
+- [The Care Dilemma — do society’s problems lie in the devaluing of family life?](db9925b1-7f1d-48ca-b517-e1058e22b60c.md) · *ft*
+- [Transcript: Culture Chat — The FT takes on ‘Industry’ season 3](d84b00d9-4707-4184-ac8e-85d3de67d536.md) · *ft*
 - [FTAV’s further reading](8f4843b0-5465-44fb-af4d-2655f87a2145.md) · *alphaville*
 - [Rising food inflation clouds the good news on headline rates](74f67d79-1f3c-474e-9367-4b0cd7ab6dd6.md) · *alphaville*
 - [Kevin Hassett: ‘They let inflation get out of control’](b1de7422-848d-46a9-842f-3117a115bddf.md) · *unhedged*
+- [Alternative data: crunching earnings calls for insight into macro risks](05d9ce36-e4b3-4aa3-ac12-1e218675ed6e.md) · *ft*
+- [Hizbollah warns of escalation in Israel conflict after Yahya Sinwar killing](1fd033bd-2a42-4e01-86f4-dccaaae41d7c.md) · *ft*
+- [British retail sales beat forecasts to rise for third straight month](83c152ca-2dd7-429d-b21b-0c3929db3f37.md) · *ft*
+- [Labour discovers price of freebies in our democracy](54eff949-68fd-41cd-a767-df80ae050db4.md) · *ft*
+- [My love letter to Oxford](d410444a-daa4-41d8-8a33-a817b835fe4f.md) · *ft*
 - [Uber can be a super app without being a ‘super app’](bb99f7a4-2e17-42e7-8b28-a85cef03d6c2.md) · *lex*
+- [ITN told to review use of NDAs in law firm report](e619067a-4aba-4865-9599-83e491dae275.md) · *ft*
+- [The sun is setting on traditional retirement](19286bbf-d98e-4852-bfe9-e18ce4d64af2.md) · *ft*
 - [Investing in Ukraine’s homegrown defence industry could help the west](32387621-dbb3-4c56-b2a0-05fc2911a0fd.md) · *gillian-tett*
 - [FTAV’s Friday charts quiz](f7fca942-d95a-42a3-8238-dd743607fbb1.md) · *alphaville*
+- [Crypto has designs on real estate](cf036ebf-6f4e-474f-a1ef-ca7179b712b0.md) · *markets*
+- [How US fossil fuel companies could be left holding an unexpectedly large bill](11a1ddf0-570d-4a87-bfff-897e267fd31f.md) · *markets*
+- [David Olusoga: ‘My loyalty is to history’](9e6b91b4-2a8d-493a-9bdf-ed0e17a36c8d.md) · *ft*
+- [Starmer ‘interrogates’ Miliband on green energy in mission ‘stock take’](c8354c6e-4d73-42ab-a1e3-c4eab85f0750.md) · *ft*
+- [Employers’ national insurance rise a risk for SMEs, tax experts warn](7c79afbd-2547-4a9b-8723-ab1a7eead897.md) · *ft*
+- [FT Weekend Quiz solutions](7a2487fc-155f-4afe-842f-4ddbcfa11cd0.md) · *ft*
+- [German president urges US to remember its ‘indispensable’ alliance with Europe](91a8de30-765b-4e65-978c-8b3163eedcd6.md) · *ft*
+- [America must relearn diplomacy — the Eizenstat way](22e0823b-5c79-45b3-8001-8c77f4993485.md) · *ft*
 - [Fintechs are literally passing the buck to private credit](206e07f4-5ac1-4027-bdf3-a973f20d65b0.md) · *lex*
+- [Labour’s promise of change requires a clearer message](0ddd52fc-ae21-4b3e-834d-96651e1e99df.md) · *ft*
 - [Nvidia is cheap, actually](e910b9a2-ce6b-48b0-af45-0c55ca723395.md) · *alphaville*
+- [How can Rachel Reeves fill the UK’s £40bn Budget gap?](1a3f84cc-8ed5-40f8-9cb8-765aa439e587.md) · *ft*
+- [On track](992937a8-1253-48dd-bbba-99e20b591444.md) · *ft*
+- [The who’s who of restaurant loos](551af215-5d13-44ee-add1-629e605a1eb5.md) · *ft*
+- [Investing in America Series: Houston diversifies its economy to come out on top](6c101dcc-6b75-454e-8091-8dd2f52d4ec2.md) · *ft*
+- [A ‘full fat’ Budget is impossible — what are the trade-offs?](2785c3ac-116b-46bf-94ae-6f192b4234d8.md) · *ft*
+- [Directors’ Deals: Greggs finance chief slices his stake](95dc7558-4947-4c30-af6d-123896f3540f.md) · *ft*
 - [Emerging markets are having a moment](0d9e9da8-fc79-412f-bb82-27d35b419a2d.md) · *equities*
 - [Why the World Bank and IMF matter more than ever](0dce48c3-e203-4f90-ab9f-d80b824e0685.md) · *ft-view*
+- [Letter: The ‘cathedrals’ that men like my dad helped to build](594e53cd-e0e8-443c-969c-34563c590caa.md) · *ft*
+- [Letter: IFRS often gave a distorted impression of the business](28ab47ad-291e-412d-b8dd-40d623425f36.md) · *ft*
+- [Letter: Retail was so glamorous, you could smell the luxury](22090496-861a-4b53-afc6-5b7a2d538d51.md) · *ft*
+- [FT Crossword: Polymath number 1,305](9abf89fa-b674-4144-8741-125852e89dfe.md) · *ft*
+- [FT Crossword: Number 17,872](723d302f-4566-4eaf-846d-ecd84c01dffd.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-07-22
 
-206 articles · [July 2024](../README.md)
+216 articles · [July 2024](../README.md)
 
 - [Letter: Workplaces can lower barriers facing parents](e4a2f9d8-9c91-4879-b5e0-1edda7def684.md) · *ft*
 - [Letter: Turkey’s economy holds clues for return of Trump](6cb83d12-3cca-43d9-9c89-6ce394b784ab.md) · *ft*
@@ -43,11 +43,13 @@
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](8b581e5d-85bc-4a05-b068-aff616cffe22.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](9e745552-a444-41f9-8c31-e47348e6839c.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](a57b8e6e-89e7-4806-8148-101e06a8cf6a.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](b2043492-cfaf-425d-9071-3d1a1c6d5a37.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](b4e854c7-2ff3-4a0a-855e-5c6ddc449c86.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](b9619986-d8bb-4aa5-995a-8b4171491466.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](bd04bf7d-824c-498f-9319-5764d699bb09.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](c5aacc07-6640-46df-9e5d-839dcc2c42e7.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](c9d457c1-9e26-498f-924c-5469f0e457a9.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](cbe022b0-bce5-4a31-af6c-c5246bd5abbe.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](ce1fcb04-6971-4d81-a6cc-d4646c953241.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](d3726faa-b3d0-40fd-8e52-556b7ebcff92.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](d408e369-7f95-4843-a18d-9c16da64f038.md) · *ft*
@@ -129,12 +131,14 @@
 - [What Kamala should do now](e0071097-945f-46e3-afa8-297b283dd836.md) · *ft*
 - [What you need to know about Joe Biden ending his re-election campaign](cb145ba9-04d1-434e-971d-633c2b77bdb6.md) · *ft*
 - [Été lets you paint the town red — and blue — and green](0ca5c733-dbc9-494e-acb7-0da8fde46fe9.md) · *ft*
+- [Palestinians ordered to leave Khan Younis as Israel renews offensive](de660b24-f779-4d57-bca3-4486cc7caed2.md) · *ft*
 - [Nancy Pelosi backs Kamala Harris as Democratic grandees fall into line](cf5e4ee5-b1db-40cc-b7b2-0772a95ee6f4.md) · *ft*
 - [Woodside’s US LNG deal could founder in a capacity bust](28bd4d0a-ca1d-42d7-950c-05081af11a48.md) · *lex*
 - [Kamala Harris can’t count on American labour](2247f279-522e-4c5c-a7e8-6c99aed5d5ef.md) · *ft*
 - [AI helps to produce breakthrough in weather and climate forecasting](78d1314b-2879-40cc-bb87-ffad72c8a0f4.md) · *technology*
 - [Spanish PM Pedro Sánchez called to testify over graft allegations against wife](69191958-7cbc-4692-ad31-527386eec3d8.md) · *ft*
 - [Billionaire trader Alex Gerko loses UK tax appeal](c93f0d47-7ba0-4ad6-92fb-9256598a4082.md) · *ft*
+- [Chess: British Championship matches grandmasters and nine-year-old talents](da899a2e-02e1-4185-af65-850282d99681.md) · *ft*
 - [Biden’s late farewell](dcbb7825-e4a1-4794-bca2-6955da62a284.md) · *ft-view*
 - [Growth and cutting inequality must go hand in hand for Labour](93a49841-370d-4a9b-a6ee-d0a167cec52a.md) · *ft*
 - [Most Carpetright shops to close with loss of almost 1,600 jobs](bec1c657-0f41-41b1-adfe-ba3f53f9d8d2.md) · *ft*
@@ -173,20 +177,26 @@
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](2c9d5575-6acd-4073-820b-b1a4d96b05c1.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](310419c4-45a5-47dc-aa10-8c0a10ca4824.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](32999e4d-2a7a-4b37-aa00-39725de6d6d6.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](335f8367-881f-403d-9430-9e188b117150.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](37b0dfb2-7ae4-4415-91a8-efbf51d96cbd.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](38780325-9724-4610-b67d-37f3e0938734.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](60649c1b-17d3-45f4-8104-9d813984de8a.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](64b9f212-98ed-48eb-bdab-9b2f31cffcc4.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](6903f4a6-b0ed-4c7b-97f8-40df01fbf578.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](69fa741f-6b43-49f1-bf6f-18b206a5ab95.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](72a486e0-3e1d-4d26-8623-e7afbd64bd6c.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](7552b1f6-6e13-4816-80f7-158edd5fc527.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](7be11625-6076-41a0-87ed-2a4168edff5b.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](84983cf3-ce5b-4ff4-b2bf-33e99d2c6a33.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](8c786b4d-4f2f-4555-a44b-ca58b058a53d.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](8f492b30-ebc4-4d8e-bf60-0de18a8baffd.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](8fca1d7c-dd73-4911-90d3-da2157f032c5.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](9a8a3ebd-9364-4e84-bb42-c873d0d0e3a1.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](9e5e6b38-55c4-4137-aa12-e069ca7ac8a7.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](a92452bd-11ad-467d-9277-f005e14bc735.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](b2932c25-4036-4a59-9478-c951e761e523.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](b56c4a2a-7010-41aa-bee6-c6a11d25a53b.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](b577c58a-abb8-4d97-9241-e08d429c729c.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](b63a3f3c-a674-4439-ae66-b6ef8b2ff999.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](c04a766f-e053-4763-be29-0e1414da3726.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](c23765b8-110b-43a3-b048-b0ed2452745c.md) · *ft*

@@ -1,20 +1,32 @@
 # 2024-09-24
 
-107 articles · [September 2024](../README.md)
+166 articles · [September 2024](../README.md)
 
 - [Huawei laptop reveals China’s progress towards tech self-sufficiency](5511d73a-1ada-4884-a559-681502300e4f.md) · *technology*
 - [Flash flood warnings across UK](f695aab7-2263-44cc-a625-883bc3b6dfa7.md) · *ft*
+- [Boeing’s latest offer to striking workers sparks union fury](3c541f69-3875-40b2-b7f9-51bc2f196994.md) · *ft*
 - [How to have better sex](bd84aa95-8479-4e45-9231-0fd3a2ccc820.md) · *ft*
 - [A hostile takeover looms in European banking](add2b5d9-3525-4fd3-b56c-ad5d3d876a23.md) · *ft*
 - [Actor Khalid Abdalla: ‘This is my first work that has come so personally from me’](951c4a70-5738-4887-a6cc-700ed8bc8114.md) · *ft*
+- [How Biden’s border crackdown led to a ‘dramatic shift’ in US migration debate](8b74d49a-9d46-441f-bc1a-539a76e0c8aa.md) · *ft*
+- [‘Get a grip’: why has the UK’s Labour government been so bad at politics?](213fc4e9-e941-4676-913c-5aaebb1a6c83.md) · *ft*
+- [Spain calls for disaster ‘pause clauses’ for developing nation debt](b6e46c53-59f4-4ccf-8062-a1a965a70c13.md) · *markets*
+- [Transcript: A hostile takeover looms in European banking](0f31c88a-8025-4a9b-b69c-cca8cdfeb597.md) · *ft*
+- [UK surge in low-alcohol beer sales tops other countries](fc1c2d8d-8265-4afb-919d-101c85338e60.md) · *ft*
 - [The barbell tolls for fixed income investing](ffc4c1f5-ff71-451f-a8cc-e278c267c279.md) · *markets*
+- [How tackling TB could help win the war on superbugs](00d5e030-894b-443b-b3ac-375dd530273d.md) · *ft*
 - [Trump flags made in China: how tariff-flouting campaign kit flooded the US](fb220a71-646f-48bb-901d-e7328feca32f.md) · *ft*
 - [Dither and deliver: Kyiv navigates Putin’s red lines — and western indecision](d39e3cc7-0974-4478-b7d6-71a7c2975589.md) · *ft*
 - [Andrea Orcel sends Germany into a frenzy](96bdbace-fcf5-4b4b-919b-8573e41d9090.md) · *ft*
+- [Benjamin Netanyahu’s polls rebound after aggressive Israeli operations](3ae49fb5-a1c6-4e8a-ad08-1179d766550f.md) · *ft*
 - [Rio Tinto steps up campaign to win over public for lithium mine in Serbia](b1ed6220-1717-46d4-81b4-4ba9e709f7b7.md) · *ft*
 - [Kosovo’s leader defies western pressure to compromise with Serbia](be7db63b-ebad-4802-a771-2f9e2521b834.md) · *ft*
 - [Greater China is now a ‘growth engine’ for Asia ETFs, BBH says](c228d218-b039-442d-b46e-ee6950979d50.md) · *markets*
+- [Poland’s misfiring defence industry](65dded05-e331-4f48-8897-112f1d2b8dac.md) · *ft*
 - [Lobbying for unfettered innovation is bad for democracy](ab2761bd-ace7-428b-aa3e-b7412ef69b48.md) · *technology*
+- [France’s borrowing costs converge with Spain’s as budget concerns grow](3d796f47-d548-44b0-95df-d5a31cb029f6.md) · *markets*
+- [High-rise Hong Kong: the city skyline as ‘museum of architecture’](8021614a-5884-417a-acdf-b2143338bd54.md) · *ft*
+- [A road-trip adventure on Canada’s wild Atlantic coast](c3f492de-55d0-4016-a3a0-aa1354214635.md) · *ft*
 - [Where I write . . . Dawn O’Porter’s long search for an attic escape](28a1a76b-7062-4567-96bb-338064d69cae.md) · *ft*
 - [Every campaign needs a Tim Walz](c2baf8de-03b6-49ae-91fc-c6fe6c1dd05e.md) · *ft*
 - [Can Levi’s get its mojo back?](cb1de575-2a79-4f82-9e94-3223f05066d5.md) · *ft*
@@ -26,86 +38,133 @@
 - [Treasury market liquidity: fine but fragile?](53bbf63b-e9cb-483a-8a75-74b6ab5a9780.md) · *alphaville*
 - [What if the Fed doesn’t matter?](dcbfd5a3-be50-4556-ab7e-3021ed86cc68.md) · *unhedged*
 - [Legal & General appoints new asset management boss in drive for growth](4ef62c2e-e7c0-4488-ad01-221cd553535a.md) · *markets*
+- [Singapore’s former transport minister pleads guilty to receiving gifts](e829ffc7-9475-4e4c-ba8f-04da0fd015c4.md) · *ft*
 - [Canadian pension fund CDPQ snaps up stake in UK hydropower company](7ac2cdf1-5f31-4073-8bca-76c6bbfaceef.md) · *ft*
+- [Rachel Reeves sets apart Labour’s fiscal approach from the Tories’ and signals more borrowing](1114d916-24ce-467e-956b-7ca280d6802b.md) · *ft*
 - [On China tariffs, Geely goes made in Vietnam](04b75766-160b-4d12-9cc7-d8ebb9840e42.md) · *lex*
+- [My mother, the Persian cook who fed the New York art scene](7ed2c948-2e24-4491-8f51-2dd9c54b3368.md) · *ft*
+- [Yevgeny Prigozhin secretly used JPMorgan and HSBC for Wagner payments](4e6062da-61b6-4f2e-8995-52793225f77e.md) · *ft*
 - [Israel launches more strikes on Lebanon in escalating violence](ba58d97f-9d33-4d3d-a920-c8876ab9e7b1.md) · *ft*
+- [Joe Biden is missing in action](54cc4e5d-17e0-4b04-a268-b2b56ce6fe22.md) · *ft*
+- [TotalEnergies to appeal landmark greenwashing ruling in South Africa](16a8fcc0-5e75-4493-b775-9bc4876b72b9.md) · *markets*
+- [Keir Starmer’s speech to Labour conference: as it happened](01bf693a-9973-412b-90cd-9e9b9e96e627.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](2d687a2a-c484-4a81-baa9-5c581ed6f96a.md) · *ft*
+- [Keir Starmer’s speech to Labour conference: as it happened](333604a3-2d04-4540-9e82-b74fe5121353.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](3357c975-db7f-4a3b-a72a-932f6da96f90.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](3b1fd24e-4338-4a9f-b952-4e5c35bac8fa.md) · *ft*
+- [Keir Starmer’s speech to Labour conference: as it happened](4a4de197-b5ff-45da-a71a-c6d735aa593b.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](50cdffe1-5670-4ee8-99a3-d99c986dba18.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](55fa0f36-0a5b-4e05-81a5-fcb5fc3c942e.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](58341fdf-a533-43f4-9c70-f78d246a68cd.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](7e335e14-141a-4b99-bc77-603231cfde24.md) · *ft*
+- [Keir Starmer’s speech to Labour conference: as it happened](7ecbe349-9623-4590-8a6f-b970b5d50647.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](803f9743-eb38-4f8e-8275-c19a5038f19a.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](8102f7dd-4915-4960-bfc3-c5373e050ffd.md) · *ft*
+- [Keir Starmer’s speech to Labour conference: as it happened](87744f52-8e97-4ce7-ade2-69e202e96575.md) · *ft*
+- [Keir Starmer’s speech to Labour conference: as it happened](8f1891ea-2b9b-4ad2-90bf-a96f00776a00.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](984988b6-126f-4cb5-887e-37b930f53816.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](9b59c910-c15e-43b8-8a3e-1c7f96b681bc.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](a613302b-05a4-487b-8798-613c940f0df6.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](c6370a00-0404-4f16-97b3-da7a8e04266d.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](cc6fe7db-ea11-42ef-85e2-55294ed54168.md) · *ft*
+- [Keir Starmer’s speech to Labour conference: as it happened](e5ffc970-b51c-4905-a4f4-02aa055d11cb.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](e9176139-eb1f-4723-a8cb-200f4b50e443.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](eeb3e07b-bfe4-464d-89a2-8af3dabc0795.md) · *ft*
 - [Over Work — have our jobs become too greedy for our time?](4e3f7ca0-d85f-4650-b512-9f4800c76f05.md) · *ft*
 - [Foreigners are piling into China’s free money trade. How long can it last?](cf0fc67d-e51f-46ba-b495-0c4675e0d151.md) · *alphaville*
 - [Three questions for Jay Powell](e01cd92a-ea09-40a2-b702-006d6425bdef.md) · *ft*
 - [Abu Dhabi’s Masdar agrees second Spanish renewables deal this year](fa6cb09a-24a5-44ce-a5de-fa27eb002ad5.md) · *ft*
+- [House museums #86: Jackson Pollock and Lee Krasner, Long Island](3c5f974b-7cfa-4e01-bf28-be6af5fb2437.md) · *ft*
 - [Drax commits $12.5bn for US power plants as group is lured by IRA tax breaks](ec7e8d46-c68c-4a77-be3d-d003acfa38ba.md) · *markets*
+- [UK household disposable income fell below pre-pandemic levels in 2023](8b5d9b7b-9aa5-44c7-97d6-07bd560b9fa6.md) · *ft*
 - [Number of homeless households in Scotland hits 12-year high](687a68d5-c9ff-4137-9a8e-85d20f861aae.md) · *ft*
 - [Qatar’s Ooredoo wades into Gulf’s AI data centre rivalry](4d5b4a60-c492-4cab-aba4-1063036c3e29.md) · *technology*
+- [Nasdaq and Deutsche Börse raided in EU antitrust investigation](5c090e7c-49b1-4747-98e6-d6478ff9217b.md) · *markets*
 - [Energy-hungry tech groups express interest in US-led carbon credits scheme](03ecd17c-ccd3-4ba7-9619-9fcd7f00332f.md) · *technology*
 - [How ‘Maganomics’ would flip the US economy on its head](74ca8fb3-54cf-4d2e-8300-b93f0129c08b.md) · *ft*
 - [Turkey plans 10-year dollar bond to push back looming debt maturities](49ebd604-b8c9-4f83-8662-a3d2f15c2d77.md) · *markets*
 - [LVMH’s Bernard Arnault faces backlash over memo banning staff contact with select media outlets](0e47a63f-b99d-4733-8821-af3e7628a6fe.md) · *ft*
 - [A boomerang boss at Nike may just do it](30647615-dc6a-4452-8550-8b8c804446e8.md) · *lex*
+- [Benjamin Netanyahu’s ‘rope-a-dope’ war strategy with White House](c7676dae-0ed9-416d-8f66-fbc9becfb025.md) · *ft*
 - [Keir Starmer warns ‘unpopular’ decisions needed to ‘fix’ broken Britain](8646965b-26a3-4f83-aff0-7c82d30f176b.md) · *ft*
 - [France’s new government considers tax rises on businesses and the rich](c37c035d-a5c8-4a24-a173-cc6d6a83325b.md) · *ft*
 - [Five last-minute tickets for the London Film Festival](8338944d-378e-48ea-bc8d-3321a829eeea.md) · *ft*
 - [GB Energy will be based in Aberdeen, says Starmer](8ef607bc-7237-4ad6-bb30-8f56c6588ea0.md) · *markets*
 - [Bank of Japan’s next rate hike is likely in December](26e8057e-a140-4875-99d6-14648c4acefa.md) · *ft*
+- [Minister sets out plan to reduce number of female prisoners in England and Wales](fbfa9976-5da8-4e19-935b-b06d3028766c.md) · *ft*
+- [China threatens Calvin Klein owner with blacklist over Xinjiang cotton](0a5d7e21-0b9b-47c2-84c7-8757b46569ff.md) · *ft*
 - [Deutschland, der Pechvogel](2bdff55f-de75-4d87-a627-f51cc40590d3.md) · *alphaville*
+- [Israel kills top Hizbollah commander in latest Lebanon strike](01a29a15-7a3e-404a-a323-a0b3432495ff.md) · *ft*
 - [Donald Trump tells trading partners they will lose jobs to the US](75dcb3a7-3152-4df4-badf-e8239d71838b.md) · *ft*
+- [How to create the perfect nook](3ac446da-e968-484f-9591-e3a0238b95d5.md) · *ft*
+- [Its strategy may lie in ruins, but Hizbollah will not admit defeat](b39f5e46-e7db-42d6-8189-93b2d2310b3e.md) · *ft*
 - [Avanti will not lose UK West Coast rail line early despite poor record](1a355f6c-82da-4466-81c2-2547991f2521.md) · *ft*
+- [Can Andrea Orcel be stopped from buying Commerzbank?](a9f923ce-ba08-485b-a426-f7c3dbc2d592.md) · *ft*
 - [Joe Biden makes plea for democracy in final address to UN General Assembly](9c5f0e94-814e-4dfd-aff0-11f7c3c445bb.md) · *ft*
 - [China’s stimulus is hefty but insufficient](f11a0013-dd7d-4029-8fdf-150299f38940.md) · *ft-view*
 - [How to make European industrial policy work](4e884cb1-7300-460d-885d-f667640c7812.md) · *martin-wolf*
+- [Thames Water’s accelerating cash burn exacerbates debt woes](db73b4de-144d-4fc3-ad2a-b7a37e841745.md) · *ft*
+- [Monsters: The Erik and Lyle Menendez Story, Netflix — a sensationalist saga](1ca5d40e-350b-40d4-b747-09b8e647bd2a.md) · *ft*
 - [Commerzbank picks Bettina Orlopp as new chief amid fight over potential UniCredit takeover](e7058a99-939c-4f9c-a27c-1f88cf5d7401.md) · *ft*
 - [The case for small and mid caps](6a9bf578-24ce-4e1d-a7fd-f2af2f7eb6e4.md) · *markets*
 - [Caroline Ellison gets 2-year prison sentence for FTX fraud](092d7977-14cb-44f5-bf2b-559db895d608.md) · *markets*
 - [Keir Starmer will promise to ‘recommit’ Britain to internationalism at UN](63bc27b8-12fe-472c-a21b-56b71ba55d5d.md) · *ft*
 - [FirstFT: FBI probes China-backed VC fund](c7827b7a-b0d8-4798-a45c-5278425c1b38.md) · *martin-wolf*
 - [Transcript: The case for small and mid caps](8f5c63e4-be25-4f98-9436-0a78cadb1870.md) · *ft*
+- [Working It live: How to get ahead without burning out](d0a922b4-96ce-4676-a76f-e53be6560a2b.md) · *ft*
 - [Argentina’s Javier Milei denounces UN’s ‘socialist’ agenda](fb7221d4-dcd5-4528-b106-2f034cf59d35.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](06013a47-982b-4ee0-bfc7-c78d465311df.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](084558bb-97a2-4615-abb2-21542ff23543.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](147066e3-f968-434d-aecc-36f7491e1a20.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](19e4093b-5728-49ae-9e58-f86d7307c66b.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](3205f82d-5655-405e-a5a4-9c5beac2ac6f.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](33309773-9fd9-429d-90bb-f944327a3ff3.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](3882b0d5-84ca-4813-a04b-9ac1d541459e.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](45f3ae1b-9efb-49c4-92ba-5b92879faa93.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](49c29ee5-3658-45b9-9c6b-d7a84023ad3b.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](4e77c713-177b-4a57-90ce-1decc37acdd5.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](52802b32-a176-4126-a7a4-e691be048733.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](5467d6dd-364b-405a-9df8-d7a3d0721e42.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](660be11f-1342-4255-9e74-143c36839415.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](766814b6-ee44-4712-a6f5-ee60801323b4.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](7b575ac2-379d-4447-9fca-42e31d50bea3.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](7b5c5a16-4666-40d0-bc7a-c7846fb19a31.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](7dbb0413-c979-467e-bea9-991e2b218a97.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](851d8226-791a-4097-9f28-88db1f49f27d.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](870f6591-d51b-4da9-b923-eb962b9a9c75.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](8b88e8d5-e4ba-46f0-8382-9750c065ea74.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](8d2eeac4-e491-469c-9283-49ed7bbe5288.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](94f4442d-ad6b-44b6-91d4-ddb20d014934.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](96bc58b5-08db-4189-b094-711062385656.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](97fd60a5-0b2e-4c9d-b931-359ec46827e7.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](99bd324f-6112-4b46-975f-ba4391e6d2c0.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](9d20c26c-1582-41d8-987b-c9a283d23346.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](9daba980-2a08-4f00-b59e-cb61e51fe8cf.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](a0cda559-bbfd-499b-9277-718e1609224f.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](a7a68eb2-5361-42b2-a9fc-093296b77af1.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](abcb6909-a4d6-41c9-9bec-b65ed2ab30c4.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](ac8dd931-3d7a-4715-bc8e-1192c9ea8d5d.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](acc7ac53-babd-422f-8c27-c3c873e2585b.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](aebf6f7b-a0eb-4283-a354-1e892f5d00b3.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](b30652b3-d30f-4bb2-9760-b93a8c9dcffd.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](b91e9845-50bb-4446-ac7c-34322984dfaa.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](bc691b84-5ef1-43c1-8e2f-05fc0f02d31e.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](bcf1ee1a-7626-4c4e-8625-74fbe56f47e0.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](bda7a3dc-a027-46e1-b91e-65d051f825be.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](c40d8d90-f2e0-428a-b097-dc67139ca4a3.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](c7165bdd-9e57-45a5-a3b8-69bbd69f1e5b.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](c98332f9-c367-457f-8701-a11e3681622f.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](cb3eb175-c18f-4ded-beed-63a23520a1eb.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](cda27b31-fc06-4d98-bd10-fd001cae1cc0.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](d1a66117-1827-40b5-b1f9-38f0024a9bfd.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](d29e7288-e56f-4d23-89fe-ea9ee8be1a83.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](df7e7f8c-c8af-4c82-9845-ee9cc228f4ee.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](e1ac821b-bf2e-479a-8c6b-be0057447214.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](e2e43743-178c-4040-b797-fd6d35fbd792.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](e2e6025e-fbcd-42ca-b63b-100a2c51ea82.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](efaa7772-0025-467d-9ba6-de3da58e662a.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](fa113b7f-1daa-4980-93b3-1ee5bfb876ec.md) · *ft*
+- [FT Crossword: Number 17,851](55a43e6d-eba2-4364-ab7d-d7dc36235eb3.md) · *ft*
 - [Letter: My key question when meeting job applicants](f050bef1-d50c-45c0-b45b-bdf9f7fcce16.md) · *ft*
 - [Letter: No-alcohol drinks could be a tonic for NHS budget](a8971eca-5ef8-46cc-9725-e8eb1d01aec6.md) · *ft*
+- [Letter: How the chancellor can gauge investor confidence](9999cd83-722a-4781-be84-811a67b9b544.md) · *ft*

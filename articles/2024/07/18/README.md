@@ -1,9 +1,10 @@
 # 2024-07-18
 
-193 articles · [July 2024](../README.md)
+195 articles · [July 2024](../README.md)
 
 - [Letter: Water crisis is a chance to reset business norms](7a1eb885-1de3-4a35-9e05-440f56d90e6e.md) · *ft*
 - [Letter: UK universities could learn from India’s example](5458dc4c-7411-417b-a021-1a4c2e2a5d5d.md) · *ft*
+- [Viktor Orbán’s world tour irks the EU](3c28175e-2dd3-487b-96c0-16116d7d95a4.md) · *technology*
 - [Letter: What official’s truancy teaches us about policy](f85894da-2787-470e-8897-c2a2e6bc81c5.md) · *ft*
 - [Letter: Cowboy knew Democrats lacked a herd mentality](821dddb3-83c8-46f3-8caa-5ab645c13ec3.md) · *ft*
 - [Letter: History offers little solace on political violence](ff900f0c-3c4c-413b-b39f-7f4a89aefc3b.md) · *ft*
@@ -158,6 +159,7 @@
 - [The global IT outage: As it happened](a0d3e5e3-e31c-4def-b8d1-8e82244821a0.md) · *ft*
 - [The global IT outage: As it happened](a7ac9ad8-fbc7-48bc-a52b-dde51ccb452e.md) · *ft*
 - [The global IT outage: As it happened](aa334e4c-9501-44cd-92bd-c7f0242ad2bc.md) · *ft*
+- [The global IT outage: As it happened](aae98f24-affe-4103-9e8d-f068d15b85a7.md) · *ft*
 - [The global IT outage: As it happened](aba352b1-93c1-461b-b2e5-031757e2e58d.md) · *ft*
 - [The global IT outage: As it happened](adceb80d-9099-446e-9d7b-c418108177f5.md) · *ft*
 - [The global IT outage: As it happened](ae4cf294-120e-4dfa-9188-5dbb14f3efe8.md) · *ft*

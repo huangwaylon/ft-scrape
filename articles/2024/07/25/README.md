@@ -1,11 +1,12 @@
 # 2024-07-25
 
-158 articles · [July 2024](../README.md)
+165 articles · [July 2024](../README.md)
 
 - [Macau’s Portuguese strive to preserve their cultural heritage](06acb500-ec09-4fba-a1d4-c0f258c15226.md) · *ft*
 - [Letter: Britain’s climate activist sentencing casts a pall](dbe5d766-cb73-418d-82c7-d880fc57c332.md) · *ft*
 - [Businesses are counting the likely cost of ‘heatflation’](23f5b929-2952-41ad-8633-69da603611ab.md) · *ft*
 - [Letter: Commendable first step on skills from Labour](dafea7cc-6f1c-4151-95fa-98b12587fa94.md) · *ft*
+- [Letter: What drives Trump’s Silicon Valley supporters](ee777512-a909-46ec-a102-2c56bba62293.md) · *ft*
 - [Letter: Funding the NHS must better align with GDP](a5690113-c519-43a4-86ab-01a6b9f6784d.md) · *martin-wolf*
 - [Kamala Harris campaign raises over $100mn following exit of Joe Biden](fe2e7813-1135-4b07-a52f-44b614bff5f2.md) · *ft*
 - [‘A Moncler winter jacket has become like a school uniform’: children’s luxury booms in South Korea](b648cf2c-8cad-4ffd-8105-44c2c6395982.md) · *ft*
@@ -66,6 +67,7 @@
 - [About Dry Grasses film review — chilly beauty in epic Turkish fable](a1b20b83-b7e9-4a70-ab4b-03e5a6a1abcc.md) · *ft*
 - [In Pursuit of Repetitive Beats is a thrilling VR immersion in acid-house culture](1fcfa4f4-65e2-4b40-a16e-c771533fc48d.md) · *technology*
 - [I Saw the TV Glow film review — teenage thriller goes its own way](ab641d3a-5efe-4f6c-97cd-fb00aa47ce5c.md) · *ft*
+- [My English Persian Kitchen brings Iranian cuisine to theatre’s onstage cooking trend](d10ac179-56b6-45d9-8e05-c0569a8df3cb.md) · *ft*
 - [The yen’s short-smashing, carry-crunching Trump jump](972b0aee-2141-41be-9649-5bb2226a9591.md) · *alphaville*
 - [Coinbase fined £3.5mn by UK regulator over ‘high-risk’ customers](b604e692-9992-408e-9831-2d371d0a2797.md) · *markets*
 - [Start-ups like Wiz will have to learn the art of living longer](64655a10-0bdc-4219-b471-a86267e35190.md) · *technology*
@@ -93,6 +95,7 @@
 - [Shingles vaccine ‘may prevent dementia’, research finds](d0aaf521-8f24-444d-86b7-c260ae7909a6.md) · *ft*
 - [Abu Dhabi’s Masdar beats Apollo to Spanish solar farm deal](195caf68-c03a-4633-8ae1-686c429a9405.md) · *ft*
 - [Pershing Square USA to investors: please ignore Bill Ackman](84d3aa7a-92a4-410a-af6e-5d98bb7ad6ef.md) · *alphaville*
+- [Stockport’s housing saga mirrors wider challenge for Labour planning reform](eab49c98-91f3-4af0-be37-9b5f4fa4a865.md) · *ft*
 - [Why breaking the rules is easy for Trump](2f7b53e2-4db2-48bc-974a-c0e2d5f57c19.md) · *gillian-tett*
 - [AI is approaching an open-source inflection point](2968d132-e2b1-490a-9022-3cfe0e1dc0d8.md) · *technology*
 - [GB Energy tie-up with Crown Estate raises questions about future of UK wind sector](8e88b0da-ffaf-440f-a162-bda7cff1de77.md) · *ft*
@@ -101,6 +104,7 @@
 - [Bill Ackman slashes fundraising target for US fund IPO by as much as 90%](c4b4f63e-81cc-4902-874c-75a1a0baa28c.md) · *markets*
 - [Former UK veterans’ minister avoids threat of jail over Afghanistan inquiry](24106a75-62ae-4c94-ae50-46491f3e14cb.md) · *ft*
 - [Hermès sales defy luxury slowdown](457116db-2b47-4b63-9954-9419dc8a84da.md) · *ft*
+- [Kamala Harris memes resonate with Gen Z voters](35e3ad3c-f5c1-4a79-9ae5-e5c96da6353f.md) · *technology*
 - [OpenAI to launch ‘SearchGPT’ in challenge to Google](16c56117-a4f4-45d6-8c7b-3ef80d17d254.md) · *technology*
 - [Uber and Lyft score victory in California gig economy case](634bdb6e-8f5f-4914-bc70-fb2b6f6a49c3.md) · *technology*
 - [Younger Chinese fume at call to raise retirement age](df10563e-55fa-4510-9c77-212c9a234e92.md) · *ft*
@@ -128,6 +132,7 @@
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](3fc88fba-77ba-4031-bddc-0d59938c3cc2.md) · *ft*
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](46b0ecd8-1c0e-418d-ae00-992145153f4a.md) · *ft*
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](48ab913b-a8a8-4e52-a408-33fadb35b508.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](4f3ba244-5a6e-4f4e-8068-8c4e21b5795d.md) · *ft*
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](50985749-f817-474e-82a4-428f0ac3f8e2.md) · *ft*
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](51c093e6-8062-42a1-86a1-f9e8e7a953e2.md) · *ft*
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](5a62a2e1-62be-409e-9982-e50f9196704a.md) · *ft*
@@ -142,6 +147,7 @@
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](99b3606f-3128-4b4e-bdad-99da9f558038.md) · *ft*
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](9bdd6b31-fcf2-4841-84a6-1ce06a313a9f.md) · *ft*
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](9c02be25-32b4-4072-9e96-f73824030391.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](a23d1598-5f04-4e95-ac55-0850097a0c0e.md) · *ft*
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](a5d3e95e-54fd-42b1-88fc-54309943f5ea.md) · *ft*
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](adbcaf21-ba59-435c-926d-a76fa77e7704.md) · *ft*
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](b108addc-01af-435e-9dd2-417318972326.md) · *ft*
@@ -150,6 +156,7 @@
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](c2d392cd-6005-41a8-8f79-2363e2192384.md) · *ft*
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](c97fd966-625d-4118-b692-1f4bb0a215f7.md) · *ft*
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](d2f41a09-da6c-4d1c-98fe-d8fb35639da3.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](e3ce8e4c-a6c0-4ada-9d75-290bf9eeb65c.md) · *ft*
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](f07bd994-eaa4-4cdb-9784-f56fcecc973c.md) · *ft*
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](fa9ea7b5-8c60-425e-806e-844891e6f5a2.md) · *ft*
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](fbb341a8-f489-41b8-b320-0618807da5ba.md) · *ft*

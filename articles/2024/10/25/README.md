@@ -1,16 +1,85 @@
 # 2024-10-25
 
-12 articles · [October 2024](../README.md)
+81 articles · [October 2024](../README.md)
 
+- [Grupo Televisa’s chair Emilio Azcárraga steps down amid Fifa probe](6648b530-9a40-47b5-ab7f-a84802bb1ff4.md) · *technology*
+- [Correction: Hamp­shire county coun­cil cab­inet meet­ing](9ac685f6-9a90-49ae-96f1-c5ef3d55ae95.md) · *ft*
 - [Tech boom forces US funds to dump shares to avoid breach of tax rules](05b21f37-bf3f-436c-9544-dcacf675afee.md) · *equities*
+- [Letter: What’s needed to stem the tide of cocaine fatalities](03869364-3d65-4a32-a0a6-5e2e05e5d940.md) · *ft*
+- [Letter: A Hanseatic League is not enough to change the EU](600adaf5-c98e-474d-b7fa-f6dcf0d6b8b9.md) · *ft*
+- [Transcript: Will Russia lead on an alternative to the dollar?](421a01f9-0036-401a-883d-5d3ff29452af.md) · *ft*
+- [Before, Apple TV+ review — Billy Crystal returns in schlocky supernatural thriller](1e47903c-aef5-4322-8c48-fb909333a32f.md) · *ft*
+- [Atlas of Finance — a visual aid to the global money maze](7895de9b-20dc-43c5-b20d-1f105bb42d55.md) · *ft*
+- [Late-night London struggles to stay licensed](ff2ab04b-c0c2-4f00-b1fa-4e36ff011a77.md) · *ft*
+- [Politics is distorting economic data](1ec7ab51-ae4d-44be-a2dc-e589a847090c.md) · *ft*
+- [Cash Isas popularity surges ahead of UK Budget](b8f4b227-3177-49b1-bdee-7727a80bab33.md) · *ft*
+- [How to give a good speech](148329b3-d54c-47f8-81d3-4bc06b0e8b60.md) · *ft*
+- [How ‘Factorio’ seduced Silicon Valley — and me](b9e419c6-acf1-420b-8ae6-908feb52c94e.md) · *ft*
+- [Tory treasurer’s water company in discussions to take stake in Thames Water](89c9b4b2-00b1-4e88-996d-acdd8ee1e240.md) · *ft*
+- [The French engineer chasing Ferrari’s first championship since 2008](8fb3a263-dce6-41da-a588-592648ad6bf2.md) · *ft*
+- [The unfair hole in next week’s UK Budget](b94aca6d-4186-43b6-821a-0c0c53c5576e.md) · *ft*
+- [UK tax raid on private equity could raise £1bn, say researchers](d20b67f2-9d2b-42ea-bbb8-9680d9f716d3.md) · *markets*
+- [Letter: China’s debt is reason Xi dropped his stimulus proposals](d432b3e8-68fd-4f0b-93a5-591837533d7f.md) · *ft*
+- [Dutch government averts collapse after Geert Wilders backs down](fd9c32c5-2aa2-4aac-acca-bf34cea58ca0.md) · *ft*
+- [Investment apps: are they up to scratch?](f8dbcabf-bb25-424e-b6f0-e4c6038e42b4.md) · *markets* (technology)
+- [‘Bespoke’ private banking: the ultimate in customer service?](2a80bf34-bb30-4216-b2d9-d84c64d89b6e.md) · *ft*
+- [Surf’s up! Riding the waves with the boarders of Busua](34cbbdf6-8da4-4c0a-b87a-4ee8894fd316.md) · *ft*
+- [Peak population may be coming sooner than we think](3862923c-f7bd-42a8-a9ea-06ebf754bf14.md) · *ft*
+- [Reeves should embrace the freedom of disapproval](19fcbd1a-d083-4e67-a185-a0d3ad7c516f.md) · *ft*
+- [Vladimir Putin’s battle to keep Georgia in Russia’s orbit](8f9add86-863d-4d60-adfa-bc82382ed20d.md) · *ft*
+- [Chinese imports damage ‘dignity’ of Italian tomato, says Mutti chief](05962eba-b833-4e97-97de-dcf4b1ffa847.md) · *ft*
+- [Halloween Chat: ‘Beetlejuice’ and the lost art of soft horror](c158ab7b-0488-4806-a7ee-edd779a8b1b3.md) · *ft*
+- [US election voters in swing states bombarded with billion-dollar ad blitz](c1e5d405-370e-4aaf-af08-94ef4e6e6954.md) · *ft*
 - [Yen carry and US tech](25ce3c6c-5f8e-4250-a163-0cf952914120.md) · *unhedged*
 - [FTAV’s further reading](df2f8e68-9f56-4ed7-be67-14a5067f9b8f.md) · *alphaville*
+- [Three journalists killed in Israeli air strike in Lebanon](4ca82560-610e-44e8-9fb3-9e4c3cde27e1.md) · *ft*
+- [Hotelier Julia Ashwood talks taste](89ce090b-6602-490e-82ef-c14a323a6e08.md) · *ft*
+- [I ate my way around Alsace – and survived](19de0bf0-1f9c-4ca5-adea-09cc7f653935.md) · *ft*
 - [China’s favourite tipple may finally shake off its hangover](3161fd9d-d66d-4cb9-a555-135961ec09e7.md) · *lex*
+- [Mercedes-Benz and Porsche look for cost cuts after China slump hits profits](685843d9-5c5e-4961-bc88-d3aebf9b57c9.md) · *ft*
+- [Q&A: Experts answer your Budget questions](42edd43d-3b8a-483d-859b-5c9579e3ed97.md) · *ft*
+- [Thames Water seeks up to £3bn in emergency loans from creditors](42383f0e-3462-4653-9619-4393e2700feb.md) · *ft*
 - [FTAV’s Friday charts quiz](99c8a4e0-30db-4702-868b-9073925cbabc.md) · *alphaville*
+- [Radhi Devlukia’s Diwali rituals](5bd20386-dee4-4a2b-81ba-96bc8051ad39.md) · *ft*
+- [The Impossible Man — the heavy price of life as a physics genius](b50fefee-2f05-48aa-8fcf-805f1634878b.md) · *ft*
 - [Pharma’s race for obesity drugs is still hotting up](33b46f0a-4d77-406d-b95e-6cb5853c794f.md) · *lex*
+- [EY partner payouts in UK fall to £723,000 on average](39095b58-5940-46f3-92e5-759a2923334d.md) · *ft*
 - [Rachel Reeves ain’t ‘working people’, says Starmer](ba554bb6-972a-4ecd-bf8e-d0e63f9060b9.md) · *alphaville*
+- [Sinologist Li Cheng: ‘America is not in the mood to study China’](ad3785cb-ee60-4375-af73-90c009fba234.md) · *ft*
+- [FT Weekend Quiz solutions](0c79fa1f-08eb-418a-8c41-f8807ae2763d.md) · *ft*
 - [Don’t be beguiled by the apparent calm reigning in US bond markets](907fa7f9-8599-47f9-bfd1-52b1463ce8f2.md) · *gillian-tett*
+- [Chancellor to announce five new UK freeports in the Budget](ff5842e3-d061-468b-84c7-ba5f23b16cbe.md) · *ft*
+- [Turkey cracks down on Kurdish separatists after Ankara attack](3db54ab6-614e-4577-a477-f0823d82f2f6.md) · *ft*
+- [ICC prosecutor Khan denies misconduct allegation](68c11020-7b6d-4839-a8c4-efd42d122f0f.md) · *ft*
+- [Head of UK armed forces gains new powers in push to improve readiness for war](06d87627-7696-4018-ad30-3fc2aebc865c.md) · *ft*
+- [European gas prices hit peak for year on Norwegian production outage](909271cd-7b5c-4f50-80bd-80869b565578.md) · *markets*
+- [Court of Appeal sides with UK consumers over ‘secret’ car loan commissions](9d24f4d5-480a-4d2f-aebc-3d93ab4d7b73.md) · *markets*
+- [New chancellor, new rules](56769f0d-744d-43e7-a37e-3a25ccd88a14.md) · *ft*
+- [When green debt turns brown](583b4747-c683-47c3-af8e-ebef47d0aca7.md) · *alphaville* (markets)
+- [Alleged Al Fayed victims raise concerns over Harrods settlement process](247ee958-e295-45e1-aad5-72f822c7830e.md) · *ft*
 - [Nasdaq hits record high as tech stocks rebound from summer sell-off](69cbc080-61de-41f9-8a0d-9ea34c50370f.md) · *equities*
 - [Chapel Down shares plunge after winemaker pulls back on sale plans](5bc82c01-f6e4-4c87-a670-71e4a9695752.md) · *equities*
+- [BHP and Vale agree landmark $23bn settlement over Brazil dam disaster](3cf6c74d-e321-4508-8d2b-8fe8e05d74a6.md) · *ft*
+- [Modern lessons from the world’s oldest botanical garden](9ba774a4-a65a-4c80-bcab-6a2c0b2a7c7d.md) · *ft*
+- [Jeff Smith, the activist picking a fight with Covid hero Pfizer](1a793fe1-f727-42d1-a0a2-b6002f2cdd67.md) · *ft*
 - [NYSE plans to extend daily trading to 22 hours on its Arca exchange](59dc109d-d385-412a-bcc6-b671db9ce680.md) · *equities*
+- [Top US regulator warns of potential crisis if final bank guardrails fall away](44faef73-4736-4bd0-9a15-388f81be12e0.md) · *markets*
+- [What if the NHS crisis is a classic management problem?](5eb9039e-8942-4a58-986f-255ab2bee6b3.md) · *ft*
+- [Stockpickers: Bitterest pill for pharmaceutical groups to swallow](a0e54f4d-b6e2-4513-af5a-88e1e20b7ebe.md) · *ft*
+- [Directors’ Deals: Volution chief cashes in on strong performance](79af3e4c-220d-446e-a91a-93cafbe0aa81.md) · *ft*
 - [Israel’s spiralling offensive](cbe18019-752f-4770-be40-fe4b2dc5abd7.md) · *ft-view*
+- [British man admits to arson attack on Ukraine-linked business in London](86988b56-e3ac-4787-8b9e-d943586bdda5.md) · *ft*
+- [Tony Blair Institute falls to $2.2mn loss as staff costs mount](02844301-7b7b-4116-9483-c78924162ebe.md) · *ft*
+- [Can anyone fix Boeing?](5a5ea48d-81db-4224-bae6-ab9d0a132012.md) · *ft*
+- [Transcript: New chancellor, new rules](60f0fe98-6ec8-4950-b96e-48b567445e7e.md) · *ft*
+- [What a farmers’ market token tells us about reform needed in US banking](7c3d3093-4d8a-4c77-ae6d-f4079052d126.md) · *markets*
+- [Beyoncé brings star power as Kamala Harris touts ‘freedom’ in Texas](a223c0fc-f777-49a0-8e60-48e096cee0db.md) · *ft*
+- [Letter: Exemplary new town — this one founded in 1220!](d6768461-218a-4017-8933-f8b209bba045.md) · *ft*
+- [Letter: Something scientists and historians have in common](775f5962-8227-4978-ad7a-af96b4fc2d42.md) · *ft*
+- [Letter: Should England expect similar magic with HS2?](07e02731-53ed-4166-9809-9afe8a55467b.md) · *ft*
+- [Letter: Forget the Treasury, UK needs a growth ministry](10b5517c-a975-4738-b18e-93d9a46227c2.md) · *ft*
+- [Letter: Cooper’s bonkbusters leave us with a nagging question](f1a9474e-481a-4b15-a248-f3980e0a6fff.md) · *ft*
+- [Letter: Reeves’ net debt rule should not be confined to financial items](beac096f-7656-460e-86be-7d020f55c1cb.md) · *ft*
+- [FT Crossword: Number 17,878](141b1315-5077-4016-9769-6871890851c2.md) · *ft*
+- [Treasury confirms plans for inflation-busting rise in UK social housing rents](68112ad2-f70f-4512-967d-dd7137a0e2ff.md) · *ft*
+- [Rachel Reeves aims to raise up to £20bn from national insurance rise](46c4fa0d-4c2b-4005-a78c-9bf100612de1.md) · *ft*

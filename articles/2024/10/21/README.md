@@ -1,16 +1,79 @@
 # 2024-10-21
 
-12 articles · [October 2024](../README.md)
+75 articles · [October 2024](../README.md)
 
+- [Correction: DSV](b566cfa0-3e45-4cd6-9385-782b7f01df50.md) · *ft*
+- [Letter: Relieving clients of their wealth is what they do best](7fdbdf1e-732d-4285-bc0a-d1822ac445bf.md) · *ft*
+- [Politics class: Alex Salmond’s death leaves Scottish independence cause further adrift](3c91ac16-977a-4763-b338-4d53b24f3574.md) · *ft*
+- [AI search start-up Perplexity targets $8bn valuation in new funding round](10e49930-262a-4fa2-a85b-317678bbb9ee.md) · *technology*
+- [The giving moment: what turns people into philanthropists?](63cca1e4-4a65-4d48-bfaa-d7a1f27460b4.md) · *ft*
+- [Letter: NHS tech — more Rebel Alliance than Empire](5b58d727-cd21-4420-989c-11bd1bf70b1b.md) · *ft*
+- [Letter: The recruitment industry can do better](f15a0e65-90f7-425b-a346-82daca82b221.md) · *ft*
+- [Groupies podcast review — stories from the women at the heart of the scene](0d11605e-6d34-49cd-8d07-6afa2309ad7a.md) · *ft*
 - [Janus Henderson launches first European active ETF](14d1f357-2d9f-4e48-ab01-78350dd7a3ba.md) · *equities*
+- [Why the west should be paying more attention to the gold price rise](b5fb1e6b-bb8d-4ab5-9c92-f1f6fc40a54b.md) · *markets*
+- [What are things coming to if a multinational can’t humble a government?](9501d820-18e7-4ccd-ae84-03eedef79372.md) · *ft*
+- [Europe markets watchdog bids to become EU’s version of SEC](6e491e13-b8e4-4a9d-b43c-ba543608dd51.md) · *markets*
+- [Buy now, pain later — the looming risks of BNPL](5bffe8b2-0d6e-4f42-9dd9-b5ba70a2a22f.md) · *ft*
+- [The wild catamarans of Gdańsk](de276276-6da6-40bf-ad6a-046447c16725.md) · *ft*
+- [Investors turn to data centres to capitalise on AI boom](ea44f639-74d3-454c-b9e1-4a5211e3db34.md) · *technology*
+- [Transcript: Uber’s drive for ‘super app’ status](8a997ca5-4dca-4c4b-9fc9-16a9ff141893.md) · *ft*
+- [Why Giorgia Meloni’s Albania migrant scheme needs its own rescue boat](83cc1e08-9a97-4ca6-abe0-40bd2aeedb1e.md) · *ft*
 - [The Nobel for Econsplaining](1e2584d6-65ef-46de-bfb2-28811be65600.md) · *alphaville*
+- [Norway’s $2tn man](861816e4-fe00-4679-ba05-a0daeaef761f.md) · *markets*
 - [Soft landing vs no landing](bdbe3c04-5446-4586-bf87-5093f5444618.md) · *unhedged*
 - [FTAV’s further reading](b83aba8f-5c4b-4cd6-850d-85ca95e8a3ab.md) · *alphaville*
+- [Moldovans back EU accession talks by razor-thin majority](a5fc63e8-19a5-413c-8ae2-7acc3d357df0.md) · *ft*
 - [Europe can still birth the occasional unicorn](b83cab76-5364-47ed-abf2-48e4bbc76228.md) · *lex*
 - [And the FTAV charts quiz winner is . . .](43e24167-a5a1-4c77-9242-72e637c8b73c.md) · *alphaville*
+- [Rachel Reeves banks on big Budget wheeze to reconcile Labour’s pledges](d1554ea1-f02a-4638-9305-38455ae1ade3.md) · *ft*
+- [Cleric and alleged Turkish coup plotter Fethullah Gülen dies in exile](ddab5a25-f8d1-4c00-a9cc-8afde9da5900.md) · *ft*
+- [Moncler chief on defying China’s new normal to ‘build the strongest brand ever’](50775035-26ae-415f-957e-935f6a9b1bee.md) · *ft*
+- [The best tacos in Mexico City](40c08121-ca33-4e07-9709-c2d57c050416.md) · *ft*
+- [What the world thinks of Harris versus Trump](19ef9629-805f-49aa-81bc-54c84240b733.md) · *ft*
+- [Hot property: five tip top penthouses](3dd51d99-4b9b-43f2-bc30-c1a5c97b04e7.md) · *ft*
+- [Business books: What to read this month](a407d733-57f0-4a54-a5ec-a9e62adfb214.md) · *ft*
+- [Disney sets new timetable to replace Bob Iger as chief](25bf1e89-144d-469e-8b13-0c500c4aba82.md) · *ft*
+- [Chobani shows investors will eat historic levels of credit risk](cdff6052-9ed2-45a3-bacc-d2ed88868f4a.md) · *markets* (lex)
+- [UK workers’ rights reforms to cost businesses £5bn a year](ac7d34b8-d33b-403d-8227-4fb18e795e15.md) · *ft*
+- [Migratory birds fly into a miasma of human making](7af91a9e-c3ae-43bb-a294-363f9c98b3a6.md) · *ft*
+- [Seven Israelis arrested for alleged spying on military sites for Iran](c3f7c663-edc0-43b4-a060-d06db5cbc39b.md) · *technology*
+- [Solving the UK’s consumption conundrum](35845d93-11e4-4387-b5e7-0ccfc9218ce6.md) · *ft*
 - [NY Fed: ‘Reserves remain abundant’](21642d7d-73e3-4fd8-9fc0-6e716f0f7030.md) · *alphaville*
 - [Sanofi deal offers only partial headache relief](79583e2e-f92a-4a7b-aac5-e80c4dd52c40.md) · *lex*
 - [Take political betting markets literally, not seriously](e8b2ff85-a4dd-40cd-a4c1-e3d70686917f.md) · *alphaville*
+- [What is Kamalanomics? With James Politi](aa8f17a7-8cf5-413c-bf26-81af4f14665c.md) · *ft*
+- [Michael Tilson Thomas and the LSO mark 50-year relationship with monumental Mahler — review](61288868-fc73-4ae5-ba7c-130f1bee4623.md) · *ft*
+- [Far-right ‘race science’ organisation exposed in Channel 4 documentary — TV review](21bbd771-0fcd-4348-9647-52c86623c82c.md) · *ft*
+- [Where to find a classic Louis Vuitton trunk](ffa8ed09-ad80-4e7f-a0e0-d8c39b140fe9.md) · *ft*
+- [Nigeria rejects Shell’s planned sale of $1.3bn onshore production unit](91221af2-747e-43e8-9202-36cd49093b1b.md) · *markets*
+- [Organised crime has taken on a different shape in Latin America](bd99f025-94eb-49e5-96fe-e07b55698672.md) · *ft*
 - [Rachel Reeves’s Budget balancing act](826e9e28-cab0-4b1e-b0db-18055995cdd5.md) · *ft-view*
+- [Rupert Murdoch’s Dow Jones sues AI start-up Perplexity for infringement](51de8b2a-c5e9-439f-9754-2b172685e018.md) · *technology*
+- [How much will it cost to fix the NHS in England?](072b66fc-0ce9-4d0a-b06e-5ea21188ce04.md) · *ft*
+- [Serious Fraud Office probes £112mn hotel built by leading UK trade union](e6008595-f30a-4e18-b337-a04245849c47.md) · *ft*
 - [Chinese share buybacks hit record high as Beijing steps up support](a7ea387b-05f0-4fb8-95cf-bc6722bb7fda.md) · *equities*
+- [Cuba plunged into crisis by long power blackouts](5c18e729-f150-4e01-9395-4f831799367c.md) · *ft*
+- [FirstFT: HSBC overhaul to divide businesses along east-west lines](e2aa5409-5fee-489a-b4c7-cc1aad9762f3.md) · *ft*
+- [US oil industry wins reprieve to avert Gulf of Mexico shutdown](a13e5949-3d5e-474e-8fcd-510761a8956f.md) · *markets*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](160c9293-3858-45dd-9386-ba0157af4a41.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](2b7ac775-9f82-41ae-bcff-f014f02023c0.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](34fddf21-b40d-4125-85e7-b69ff88ddfca.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](39b5a0fc-780f-430f-921c-bd33aefe8b0d.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](3c36d379-53f1-459e-8a58-87187daaa317.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](3f6f5a5f-20c0-4432-a7c9-859cfd1d09be.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](4c6e89fc-a455-4286-8aa2-8baff0ce586e.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](5872d949-4795-4d28-a601-7c1e220a70e0.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](7b15ee2c-3dfd-46ee-9e3a-da8c8c8992b8.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](8cde9a5f-7e62-47d0-b3a8-864fa56d4912.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](947979cf-9db9-45ef-9ea4-017bcc675a15.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](c0b4a81e-8e13-48bd-b85d-fb6f6da89457.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](c2307f60-37b5-425f-9db3-4804fff1bf57.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](c6bbcaab-f851-486e-8f37-1771108c8ad2.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](d2648b80-5200-45d9-aa7a-00095f7a641f.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](e470bb0c-b0e7-479e-ba2a-d28db2a12686.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](f445740c-e931-41a8-b448-f9a844d1eeac.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](fdd2ab40-8c1c-4f26-b094-bd3dfa206201.md) · *ft*
+- [House arrest considered as alternative to jail in bid to ease England’s prisons crisis](7cbc084f-5038-4c11-85e7-fe3ff7eb59c0.md) · *ft*
 - [UK will provide $3bn towards G7 loan for Ukraine](e581de0a-f7ef-4fc8-aa2d-7b246a563414.md) · *equities*
+- [Ministers outline plans to redraw airspace over London airports](06da843c-5a73-479c-9193-971690394367.md) · *ft*

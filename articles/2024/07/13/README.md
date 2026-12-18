@@ -1,9 +1,11 @@
 # 2024-07-13
 
-114 articles · [July 2024](../README.md)
+122 articles · [July 2024](../README.md)
 
+- [Arles photography festival offers flashes of brilliance, from digital sunsets to Japanese pioneers](a32ced79-126b-407b-bf8f-6115a1d90b10.md) · *ft*
 - [UK retail property is finally priced for a sale](8f55847e-417a-4100-b946-5ac76b6bc81e.md) · *lex*
 - [From Tudor to Stuart — a look at one of the most consequential regime changes in British history](d9060019-1602-4bbf-9ec4-2e9892bb847b.md) · *ft*
+- [House museums #76: Henrik Ibsen](1fbf7bb7-b013-4971-94e1-69a6d7724187.md) · *ft*
 - [Can the boom in dinosaur fossils survive?](53674096-1bca-4dad-bd6d-6ead85493f42.md) · *ft*
 - [Meet the women obsessed with supercars](0c905789-b44f-4e74-b5ff-5376a865ad43.md) · *ft*
 - [Fast fashion: ‘We aren’t doing enough to fix the problem’](f0be47ca-dd6f-44d5-8be8-80012ed4b725.md) · *ft*
@@ -16,8 +18,10 @@
 - [Why pop went back to the noughties](dc67985d-2d2a-4103-8cba-45fee9c57bbd.md) · *ft*
 - [Could a rebrand make shipworms as sexy as oysters?](8b7b1fcf-1909-4af7-9031-2068e6fca067.md) · *ft*
 - [Would you survive 378 days of team bonding? Nasa takes the test](37d5dbb9-f2ae-4fae-b737-329e8404ef1b.md) · *ft*
+- [The brassy brilliance of Angela Rayner](8bcb3bd5-88b2-4f4a-bb84-ff5bce4137af.md) · *ft*
 - [Chinese groups take centre stage in Euro 2024 advertising drive](cbc375b1-b02e-417d-8656-9d5896127f4a.md) · *ft*
 - [Air traffic control issues risk disrupting summer travel, warn airlines](5fa90b52-3d62-414f-aafa-8152c2db7681.md) · *ft*
+- [Nearly 3mn fell into financial difficulty last year in the UK](9fa98712-b73e-4eac-ba5f-71d3bad13fa7.md) · *ft*
 - [The HTSI adrenaline issue](df9b356c-2382-4f41-a783-02ad85aafdd3.md) · *ft*
 - [The messy truth about achieving economic growth](f08e2a66-b2ee-4def-b6b2-315260905a89.md) · *ft*
 - [Pål Enger, Norwegian art thief, 1967-2024](30c7f586-e3bd-445c-af55-d46814283d60.md) · *ft*
@@ -42,6 +46,7 @@
 - [Tesco takes on Waitrose and M&S in premium range fight](ce3e13a3-9014-4bef-b972-c89da6d7d13a.md) · *ft*
 - [How the US’s $230mn Gaza pier became a ‘colossal failure’](7a56bc4b-d192-4592-8151-0ff943932d82.md) · *ft*
 - [Starmer to host EU leaders’ summit delayed by Sunak](bba3de6e-edf0-4156-8b10-6a070ad5cf29.md) · *ft*
+- [Venezuela’s Nicolás Maduro launches charm offensive as rival soars in polls](89e8a043-4c09-4522-9a8a-572a4fe0853e.md) · *ft*
 - [Bernie Sanders backs Biden as left offers bulwark against party rebellion](a9e011dd-e8b1-4919-ba58-31707a8bcb30.md) · *ft*
 - [Donald Trump injured in attempted assassination at Pennsylvania rally](41846ae1-49ec-4d2b-89c2-5152b1c31ae6.md) · *ft*
 - [Sunday Number 49: US Puzzle](6edeff3c-8add-4846-b146-7a9ee1f873cd.md) · *ft*
@@ -71,9 +76,11 @@
 - [Trump rally shooting as it happened: How the historic weekend unfolded](4d9cf27d-9636-49e4-8b33-46dd6ea69a72.md) · *ft*
 - [Trump rally shooting as it happened: How the historic weekend unfolded](4e64b29e-7358-460d-96d3-e189a79576a1.md) · *ft*
 - [Trump rally shooting as it happened: How the historic weekend unfolded](4ec9ec19-297d-4c39-904a-68ec5f887199.md) · *ft*
+- [Trump rally shooting as it happened: How the historic weekend unfolded](51157999-4421-4f6e-878c-dab7ba85c121.md) · *ft*
 - [Trump rally shooting as it happened: How the historic weekend unfolded](51700a93-cdb8-4150-862e-c2514f445a4f.md) · *ft*
 - [Trump rally shooting as it happened: How the historic weekend unfolded](5449f50c-2395-4ff1-9ee7-050f755d45bf.md) · *ft*
 - [Trump rally shooting as it happened: How the historic weekend unfolded](546172f6-98a7-467c-bad4-23282888ad47.md) · *ft*
+- [Trump rally shooting as it happened: How the historic weekend unfolded](574b567f-f949-440c-a86f-2d2ea714a114.md) · *ft*
 - [Trump rally shooting as it happened: How the historic weekend unfolded](588847ea-ccec-4b49-b619-2423ea1cd449.md) · *ft*
 - [Trump rally shooting as it happened: How the historic weekend unfolded](5e0d9dbe-c67d-480d-8b9a-efc6cab49cba.md) · *ft*
 - [Trump rally shooting as it happened: How the historic weekend unfolded](62b1b51c-ac9e-4ca5-9cae-fc8976adf9d6.md) · *ft*
@@ -111,6 +118,7 @@
 - [Trump rally shooting as it happened: How the historic weekend unfolded](d6205004-4532-4fa4-886f-35792a429203.md) · *ft*
 - [Trump rally shooting as it happened: How the historic weekend unfolded](da1e6f14-8c99-4abd-9155-dce1072695f7.md) · *ft*
 - [Trump rally shooting as it happened: How the historic weekend unfolded](dcffdd64-eacb-47cb-a01b-b0fa6f2ffd90.md) · *ft*
+- [Trump rally shooting as it happened: How the historic weekend unfolded](e3db3aa4-90f9-4ef3-98df-676feb7e5b8d.md) · *ft*
 - [Trump rally shooting as it happened: How the historic weekend unfolded](ea10b26a-cbaa-4915-ba96-07621e1ab820.md) · *ft*
 - [Trump rally shooting as it happened: How the historic weekend unfolded](eb0e7d76-c1e9-4533-8b0c-9d798aef4442.md) · *ft*
 - [Trump rally shooting as it happened: How the historic weekend unfolded](ed5c1450-061d-4b8b-9bed-7cad97b45317.md) · *ft*

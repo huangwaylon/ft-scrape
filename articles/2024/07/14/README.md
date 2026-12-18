@@ -1,6 +1,6 @@
 # 2024-07-14
 
-44 articles · [July 2024](../README.md)
+46 articles · [July 2024](../README.md)
 
 - [Are we entering another age of political violence?](5b1bf2ba-f873-406b-b39d-323585fb762d.md) · *ft*
 - [Degrees for free: the employers funding tuition for staff](926f291d-ad5d-4214-b3e8-fecea556c415.md) · *ft*
@@ -31,6 +31,7 @@
 - [When will the ECB next cut interest rates?](224fe874-f1da-4b57-bd1b-e36015926dc3.md) · *markets*
 - [Goldman challenges Fed’s demand it hold more capital after stress test](8cb7ad7d-ef0c-4219-9150-136b294e4396.md) · *markets*
 - [Europe’s battery problems show the governments need to up their game](8431a40e-8f4e-410b-be2a-6e7bc860c369.md) · *ft*
+- [To beat the populist right, Labour must be an insurgent government](0ca9f07c-4c10-4098-9e2f-64c5c03478e7.md) · *ft*
 - [America is staring into the abyss](1d3c12b2-99ed-4935-bcb0-0fd700081c83.md) · *ft*
 - [Hamas continues ceasefire talks after Israeli strikes on military chief](d9c31596-5bf3-4e89-abe4-212cc1a6d8b8.md) · *ft*
 - [A dark day of violence in America](82634eda-f1af-43ff-ac58-5560cbff7467.md) · *ft-view*
@@ -44,5 +45,6 @@
 - [FirstFT: Biden and Trump issue separate calls for national unity](125f872f-a532-48ec-af7e-0217015d4590.md) · *ft*
 - [FT Crossword: Number 17,788](64f60a50-f4f8-4bad-b85d-45da5be4a607.md) · *ft*
 - [‘It’s where we are politically’: Trump shooting takes US to the brink](ba92497f-ba8b-4ff9-9745-c27c76523030.md) · *ft*
+- [Spanish teamwork exposes England’s lack of co-ordination](92d99621-42fa-4001-b1ed-89e167c4fa03.md) · *ft*
 - [New Zealand prime minister vows to name and shame China over spying](85f96392-5f71-4b21-8365-0847f7c625d2.md) · *ft*
 - [Geography class: Global population to shrink this century as birth rates fall](3857288c-4f2a-44f5-80f6-84df1d2dabf2.md) · *ft*

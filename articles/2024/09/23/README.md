@@ -1,45 +1,71 @@
 # 2024-09-23
 
-110 articles · [September 2024](../README.md)
+190 articles · [September 2024](../README.md)
 
 - [Letter: Could PM’s chief of staff not have saved his blushes?](f1ce6d16-e21b-4d23-ab5e-bede679c6c73.md) · *ft*
 - [Letter: Doctors will always play role of empathetic listener](d90a8c22-8eca-4dcb-a3f4-f583fdcc5946.md) · *ft*
+- [Letter: Reason pension insurers are on to a good thing](da9786ee-0618-41d5-bd8b-9ed0ca0225bd.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](099e072e-1ea6-4a7f-96c1-907ca429555d.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](0be29a61-41fd-4cd8-b371-22e67422e808.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](12d9dab8-1a9c-4d99-863a-7e1d0eba6b83.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](1a7734bb-9c2c-4845-a07f-c3c1099023d8.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](23134755-f025-435e-8da8-9f76800e779c.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](251fa270-b277-425b-978d-93d871dea6b2.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](252bf0d0-799c-4f71-9f90-244e6b8d12ed.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](29772589-9c77-44ab-b311-ec61d9cae77c.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](37797602-9e35-44fa-aead-84c901555fe3.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](3834d4b1-96aa-4ad4-b810-f139b89b2767.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](3a0800cd-da83-4d12-9dc1-9396f979a2ba.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](3c604f15-9e18-4d9f-9818-2d82745a537b.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](427e6591-951e-406d-9999-fd5623ae4b76.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](4a6abc84-591d-40c5-87c7-d349755ca3c1.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](4d5e702c-faea-4c5a-aefb-7bb2133358d1.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](56564de1-1cc5-4f34-a1e3-c4df6371757b.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](5a3aa0de-85b6-49fb-88bf-37bee28af879.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](5af63136-a334-41b5-b2d7-065aa325c306.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](6147e96d-cc83-4388-88b8-5c8e97c07cd8.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](7090cf76-1548-4776-9c91-f46d29fb6b85.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](747a9ecb-ea16-40f9-a430-deb18c714bc4.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](7738a579-8210-40d0-9b3b-3ff74e7b2aaa.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](7ac375e4-8da1-4456-b2dd-9f692d5f232a.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](7ea0597c-c1b6-4ad6-a112-d47d58e8c499.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](7ea31c78-7e07-426a-9b74-77fa3928e6c0.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](84cc5c84-7b81-47a4-8513-2f10e3822e98.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](8578feb4-3389-40da-9990-c2a652d4d07e.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](8bfc4a54-8330-4f46-ad20-d2199657d8b9.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](8decf374-ad47-4139-8837-107a8e087323.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](9440cbb7-22a7-4beb-be5a-95aa6bc330ae.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](94b24715-ab54-4807-bf46-cb21acc8cf27.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](95d6aa92-7ba7-4540-b194-eb893cf0105d.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](9c9b7325-af9e-4bdf-ba14-60be84bf85f3.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](a375a0c8-7e29-4672-94be-4433b939d381.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](a5447da3-cbae-432d-88ca-c272389e07e3.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](a87e9d70-7409-486a-82f5-222e74308c3d.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](aa28f167-beab-4172-b957-d7cdca2ec20a.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](bc716c3a-aa0e-4aff-b020-167c7c85d015.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](c14f5dde-ab8e-4784-a532-62e55438ccc3.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](c40b791d-42be-4334-bfd7-8c078c102382.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](c8e1ea95-cb25-4ede-b620-dc488936b015.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](d491c3e8-a696-49da-a860-559b874a6a1c.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](d69eba92-5aa2-41b9-86ce-4cbd82255231.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](dc979941-d026-44f0-9a88-193ee2f91842.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](ddc62c85-70ea-4105-9702-9cdb901b3cad.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](e229206c-b7ec-4f9a-aa45-2ddb5fece0df.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](eab2a071-f726-4732-9d94-ad6d7858d064.md) · *ft*
 - [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](eb5ec46c-47d7-44d2-a031-6bca9c04a4da.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](ecc7c3c4-4521-4cb7-8ebb-979394c99f86.md) · *ft*
+- [News updates from September 23: Israel strikes targets in southern Lebanon; China’s central bank cuts rates](edc6d979-33a1-4b17-bbc5-0579812b1200.md) · *ft*
+- [Letter: Diplomacy can avert the ineluctability of conflict](22518ebd-d607-40ba-824e-d581db1526e4.md) · *ft*
 - [Letter: Labour workers’ rights bill leaves freelancers in a bind](498d757e-ed90-4647-957d-69281d2fc4c9.md) · *ft*
 - [It’s hard to wear your principles if someone else paid for the suit](b98c1ff0-cc9e-4be6-bdc5-3d9486555442.md) · *ft*
+- [Letter: Applying prime numbers to world of cogs and gears](9e3a7ea2-11b4-4297-8313-f8083912ce7d.md) · *ft*
 - [Letter: FT view on Israel pager attack was blinkered](741c5fe4-afc2-4cab-8253-d3e1ec1a9e1a.md) · *ft*
+- [Letter: Europe’s capital markets must make it easier to issue equity](57a3d0e8-b8ea-4c1f-8d20-47b0a1d5325b.md) · *ft*
+- [Rupert Murdoch’s REA raises Rightmove bid to £6.1bn](856ac5a4-b398-4b39-9bb3-71e27c3a146d.md) · *ft*
+- [Looming US port strikes threaten supply chain](60e9f4fe-6012-4884-82d5-e02b2e1b3a5a.md) · *ft*
 - [Plotting a path to pension parity](ec09e0e3-d7db-459a-b561-4cff5f1e1221.md) · *ft*
 - [Farming must pay for its emissions, says EU chief climate scientist](28ace5b8-fe75-4cbe-bfa2-a5ea9a870224.md) · *ft*
+- [Tomorrow’s pensioners face up to working — and saving — for longer](af474b32-fd6d-4b1e-9181-02d355166ec5.md) · *ft*
 - [Journalism comes under scrutiny in Question Everything — podcast review](f9f582ef-119f-4cf0-9581-c960ab2b9dcb.md) · *ft*
 - [It’s no longer glorious to get rich in China — it’s dangerous](0675c56b-5c4b-4f99-869d-6af6a0588bf5.md) · *ft*
 - [Toyota and Volkswagen fall further behind in the software race](7e5677b8-87fa-41fa-8648-9009ac7f14fc.md) · *technology*
@@ -47,41 +73,69 @@
 - [Labour’s £7bn pledge piles pressure on UK Infrastructure Bank to deliver](0f33a888-57e2-4584-aa2f-160d9c373780.md) · *ft*
 - [Inflation-proofing pensions is no mean feat](73fa3b1c-44ab-49e4-a9b9-7b517c6a932b.md) · *markets*
 - [Markets care if there is a tight race for president, study shows](97ed22e4-1039-429c-8223-68bb67325b97.md) · *equities*
+- [Germany’s botched data revamp leaves economists ‘flying blind’](2e95388d-cf4e-4f95-853e-d41c48d42ad5.md) · *ft*
+- [World’s biggest banks pledge support for nuclear power](96aa8d1a-bbf1-4b35-8680-d1fef36ef067.md) · *ft*
+- [Commerzbank warns UniCredit merger is threat to German businesses](cb6be12c-b7b5-4d27-bb09-a57c236bd56d.md) · *ft*
 - [Trumponomics: the radical plan that would reshape America’s economy](f5f60203-176b-4fd8-baa1-03f27afa3482.md) · *ft*
 - [Stylist Law Roach on dressing Zendaya, ‘retirement’ and the secrets of personal style](22bfd780-da59-471c-acee-a172fa54bcbc.md) · *ft*
+- [UK ministers plan recruiting drive to plug train driver shortage, says union](af3348ef-16e4-49b6-84f8-83417bea07d0.md) · *ft*
 - [The time to create better indoor climates is now — we need an inside equivalent of EPCs](86e0a684-54bc-4426-bc50-b09517481604.md) · *ft*
+- [UK planning reform: how to get developers to build more houses](3d815b74-3268-4763-8e86-142f9d883e03.md) · *ft*
+- [The chemicals boss standing up to Germany’s far right](9fdcaf03-41d1-4f2d-abd8-0cb08815c27e.md) · *ft*
+- [What to wear this autumn – the menswear special](1a0663f8-258b-4dfd-bee2-b4a6c2ee9cde.md) · *ft*
 - [How Rachel Reeves should reform her old employer: the Bank of England](23d03dcc-8ea3-4ba0-89f9-943f8d578c29.md) · *ft*
 - [Eutelsat explores partnerships to fund Europe’s space-based network](f61e2375-3d66-426a-8549-d4cadebb8156.md) · *technology*
 - [Military briefing: Russia ‘overwhelms’ Ukrainian forces on eastern front](b4baf76b-294d-496e-8e51-7ed1b8b0e6ca.md) · *ft*
 - [Novo Nordisk faces US Senate committee grilling over price of weight loss drugs](0bb0a4f8-ca72-4bc2-9d87-2dfff3567995.md) · *ft*
+- [Me and my mug](338e9551-dc8c-48f5-afd9-cfae07c30e2b.md) · *ft*
 - [From London’s netherworld to a techno-chiller — the best new sci-fi books](c7aeebc0-34bf-448c-b869-b808cf8a9a04.md) · *ft*
 - [Andrea Orcel, Commerzbank and the redemption trade](e5939cda-851d-4e01-90b5-3e054b948564.md) · *ft*
 - [Call for entries: FT Responsible Business Education Awards 2025](940bc6a8-b0e7-460c-8f09-180b331fd6d5.md) · *ft*
+- [Our arts editor is retiring after 20 years. Here’s what she learned](418d6aab-b8b0-4fed-9a7d-885fdb1b3f1b.md) · *ft*
+- [Western nations join forces to break China’s grip on critical minerals](2984ae03-df15-420b-89cc-9ad8337014a9.md) · *markets*
 - [Transcript: Looming US port strikes threaten supply chain](a175bc94-3643-4daa-83af-f9ea09ddeadb.md) · *ft*
+- [Transcript: Our arts editor is retiring after 20 years. Here’s what she learned](c73970be-2ad9-4c69-bda5-c469ec0c7838.md) · *ft*
 - [FTAV’s further reading](d09c4eee-09b4-4ce1-afb4-e8dc3e4b59d3.md) · *alphaville*
+- [Europe goes to UNGA fretting over Ukraine and climate progress](b153986b-35ec-43c4-9fb9-a9cd5717e98f.md) · *ft*
 - [US equity markets have never been safer](905c213b-4972-4a8f-8872-6041b232ea45.md) · *alphaville*
 - [Australian retailers sued over ‘illusory’ discounts on Tim Tams and cat food](7bf9da72-4dcf-4095-9e14-df0131bd97cb.md) · *ft*
+- [Israeli strikes kill almost 500 in Lebanon, says health ministry](48cb4b4c-b3e0-4785-bbce-5f2810194d77.md) · *ft*
 - [AstraZeneca drug fails to extend lives of breast cancer patients](535d17c2-cf82-41bd-aca9-41a7f213193b.md) · *ft*
 - [Sri Lanka swears in leftist election winner as president amid concerns over IMF deal](5dc257d7-c91b-4063-a51e-acb138e9e2df.md) · *ft*
 - [Keir Starmer faces 2 challenges in Liverpool](a2859c5d-a1af-472b-9507-b3ee03b5d281.md) · *ft*
 - [Private equity roll-ups of accounting firms could run into trouble](7d77cd77-4a83-41d9-b26e-80d47ac4206f.md) · *lex*
+- [Standard Chartered takes investors to court in Libor transition test case](b6aefba0-2f9d-43e7-8ced-cff163efd5ce.md) · *markets*
+- [Swedish buyout group EQT plans to sell stake in €15bn software group IFS](5ea5b289-4bfe-4332-877c-d6be47dbf35a.md) · *markets* (technology)
+- [The blossoming of Conie Vallese](0eec2a5c-cbbb-4d3a-95cd-9691e5debc44.md) · *ft*
+- [BNP Paribas to buy HSBC’s German private banking arm](c2156850-8633-4a84-aa3d-061cb224ffa9.md) · *ft*
 - [Germany, political extremism and the risks to Ukraine](b009c2e6-790f-489d-98e6-c36e856401bb.md) · *ft*
 - [FCA chair cleared of wrongdoing over whistleblowing investigation](a21d91b6-852d-4b4f-97cd-9ff2d1f5f12f.md) · *ft*
 - [Olaf Scholz says Germany opposes a Commerzbank takeover](4564b66a-e491-4b77-8419-df32e36f3e13.md) · *ft*
 - [UAE president meets Joe Biden in push for more US AI technology](e85bef92-5f53-4f71-bb3b-a0d65f3a4c48.md) · *technology*
 - [BGC’s Howard Lutnick takes on CME with interest rate futures debut](c2ce0d29-e684-432f-bc2f-792e361c5121.md) · *markets*
 - [US green banks take off](34adcbd5-13d4-4df4-b494-5c3a2d7a949f.md) · *gillian-tett*
+- [Springer Nature targets €4.7bn valuation in delayed Frankfurt IPO](6246379d-d829-4855-8b0e-22a98cf93355.md) · *markets*
+- [Northvolt to cut more than 20% of jobs in battle for survival](701c710c-7614-4de9-a9ae-2ecfe8b7acfe.md) · *ft*
+- [Putin casts his net over Stalin’s exonerated victims](8d7dfe93-411d-4d0d-b3aa-f0ef5ebd6ab4.md) · *ft*
+- [Stagflation piece of polycrisis has stubbornly failed to materialise](49f60259-7342-43db-bf8f-8d761d85e33e.md) · *ft*
 - [And the FTAV charts quiz winner is…](1d1f4a4c-ebfa-4028-9eb9-ddd46e7b8882.md) · *alphaville*
 - [UFO 50 game review — ingenious compendium of 1980s classics that never existed](b9794b97-b48d-491c-a1f1-91a3b25f073f.md) · *technology*
+- [Lessons for UK universities from the Australian experience](f5d4a81a-3b7c-44ff-900a-33db4cdd7f80.md) · *ft*
+- [The golden touch of keum-boo](fd749ced-d931-44b3-bf66-55bf9244c696.md) · *ft*
+- [Chess: India win Olympiad gold as new generation dominates in Budapest](0ff78443-2f3c-4577-a98c-53106d36781b.md) · *ft*
 - [Rachel Reeves paves way for capital spending increase](a40c3206-0248-4eea-ac0b-24fe7b2f4834.md) · *ft*
+- [GSK’s ex-vaccines chief says its jab for a flu-like virus is too expensive](40c2b52d-c816-454b-bd88-a6ea8ace2b82.md) · *ft*
 - [US proposes banning Chinese software and components in vehicles](a04ec57d-38ba-4e1f-8e28-d4c76081900b.md) · *technology*
 - [Bank of England on track for one more cut in 2024](e18cd7e1-785a-49b7-856c-dedc16e6b3fe.md) · *ft*
+- [Dear Kamala: a letter from Pennsylvania](3b503bef-03ec-49e3-abe7-9a0db47320b4.md) · *martin-wolf*
+- [France asks Brussels for extra delay on spending plans](c7bd10f9-4f43-4578-b52d-802895d54f27.md) · *ft*
 - [Nurses in England reject government pay deal](d3693eba-86e6-4ac5-9585-f97c9c4fc4ac.md) · *ft*
 - [Better late than never: Italy’s back!](1734dc5e-67b2-46f1-b59c-69fbea574c34.md) · *alphaville*
 - [What would Trump do on trade? With Alan Beattie](a902aefc-0882-426f-b208-d4578017f33f.md) · *ft*
 - [Fed rate cuts should boost corporate America’s buyback binge](39c08b7d-e4f4-4141-a05a-f0299eef1466.md) · *equities*
 - [US billionaire Dan Friedkin agrees to buy Everton FC](3f53837e-fe48-409d-a016-17e8111a02b7.md) · *ft*
 - [CMA CGM to pursue further acquisitions after Brazilian port operator deal](222460a9-b3b4-4ffd-b98e-ef338a7167e5.md) · *ft*
+- [Six English water companies accused of overcharging customers by up to £1.5bn](6427cc82-3dd8-4283-b6cc-fe885fc2de04.md) · *ft*
 - [California accuses Exxon of misleading public on plastic recycling](9510a981-3508-40c9-a616-fe818f38cd5a.md) · *markets*
 - [A Face in the Crowd, Young Vic theatre review — Elvis Costello musical is a satire for our times](ab27c389-46b7-4426-b2aa-c8efe48909c0.md) · *ft*
 - [Commerzbank lacks a good defence for UniCredit’s ‘frenemy’ hug](cfa34487-ba09-443a-87ee-0f6846afdbee.md) · *lex*
@@ -91,24 +145,50 @@
 - [The EU’s competition policy conundrum](ab3d1470-25a9-466f-bc84-6136c99b246b.md) · *ft-view*
 - [Business welcomes UK ministers’ commitment to nurturing economic growth](d9388238-492b-4e08-9fe2-6d421f0302c8.md) · *ft*
 - [‘Leave your homes now’: Lebanon endures bloodiest day in decades](76604994-0af9-4bed-b901-d3a1641e48a1.md) · *ft*
+- [Donald Trump’s plan to gut climate law would be self-harm, US energy chief says](a4c894de-9196-483f-a55f-b9cd93f19258.md) · *markets*
+- [Keir Starmer to argue tough decisions are needed for UK ‘national renewal’](0033dace-466a-441b-89e8-c602a83cc5d4.md) · *ft*
 - [FirstFT: China unleashes stimulus to spur growth](b6ebd718-6bc6-457f-bf09-cfa6b4850772.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](01fafea0-3036-422e-99d9-7f9baf86ab2c.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](06d1160d-0146-437e-9033-880ffca1a6f7.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](0a88d9bf-bff4-4e3c-943e-0735bafc8132.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](10fb124b-b8d0-434f-99d1-e78b22717b27.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](1662f972-c074-4402-b60f-fe52ab7e146e.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](1a50aefc-4f3c-4550-92b3-8487fca8900b.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](1eda15fa-267d-4a74-ab21-d7216caff366.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](25d35dc7-b09e-49e6-aa36-3ac4d698a46c.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](2a2590a7-4047-4a1c-8b2c-15175a0a8c9e.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](2b19e901-5874-46ae-b866-5050094ee95b.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](2c37843a-97f0-4a1a-81cd-dcfcc83074e2.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](49186a41-cc09-460b-98b9-9245466c89b4.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](49589a28-d5c2-4890-9b8d-71c1fd6184ca.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](5ee2bf6c-bd27-4a5f-8c65-10680dadc314.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](6560c2b3-875e-47a0-9a25-f7c15134d136.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](68c3d8bd-1792-4524-b159-9ee6fe5f61ac.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](68f5b0d5-2d08-4550-a1b1-14455217ac35.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](70c0966a-71dd-4d17-a771-6025f445dba7.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](79926e53-0112-46a4-ba47-e315f71ff68f.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](7a2353af-6e4b-43ea-8e90-f4e4893ea53a.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](837b025b-5357-4935-9a59-d2173674b6cd.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](85426870-dfb3-467b-843c-b82638fb8785.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](87dfa7c5-676b-4615-bf5d-3e5b11f5bf4e.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](90dbfd8f-53e1-435a-bc16-4b84cfbfb3e5.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](940872a8-54f4-4bb1-9f91-60a82a543d3c.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](970ee249-5837-4bc5-8cda-244d6eead681.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](abd1176a-0a22-484b-bd39-b0a7a40e71d6.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](ae518f29-67ad-4c56-bbfa-33b804ce26c2.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](b159e66f-0dac-4c5a-a8e6-d48807a3d6ae.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](bbbba917-0855-41a7-a297-afe81f547236.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](bd5ca65d-0914-4750-81fc-565579c68dee.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](cf244e84-3756-4b4e-915a-b2fb451130f9.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](d2202bb9-1ede-4cee-9d19-0c9a798ace45.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](d28304b9-950d-48bf-82e8-ea09fc5d440f.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](e75868a0-a7f2-4531-93a3-deb2f4d8e7f1.md) · *ft*
+- [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](e8a8f7e4-c1d6-4707-a2e4-56c528353339.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](ed469bd5-eb31-4c97-a7e1-c405b53ca20e.md) · *ft*
 - [News updates from September 24: Israel kills top Hizbollah commander; Caroline Ellison gets 2-year prison sentence for FTX fraud](eebd9c57-8be1-4919-b0df-5a88f8e61a73.md) · *ft*
 - [FT Crossword: Number 17,850](a4db78a0-f561-43e0-9a7c-b8e375c4240b.md) · *ft*
 - [Letter: Does care crisis require an insurance-based solution?](4d879131-c2f0-4ff8-9d89-419270d0c4c0.md) · *ft*
+- [Correction: Tabas­sum Sajwani](b0a301cf-4df0-4f3d-9c8b-412dc29f6bd0.md) · *ft*
+- [Letter: A worrying dynamic holds back the UK stock market](fab64a34-a949-4900-9325-b7582a99a314.md) · *ft*
+- [Letter: McCarthy, Miller and Kazan — a clarification](318ac1df-eed2-4968-80df-3ce712721ec2.md) · *ft*
 - [Letter: Generation X Germans may be last to enjoy Europe’s dolce vita](1b61477d-452d-4a4c-a885-8c9a0cb0db83.md) · *ft*

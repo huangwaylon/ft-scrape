@@ -1,62 +1,140 @@
 # 2024-10-07
 
-58 articles · [October 2024](../README.md)
+136 articles · [October 2024](../README.md)
 
 - [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](09e7462c-5d67-404e-a980-e13d7f7c9c1d.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](1e37a4bb-91f9-479e-abc6-b7ad64f18523.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](1fd6a50a-f5c5-422f-bce5-6500486c1b80.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](36faa3c2-5cea-4e90-a45c-40a46f6f2a08.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](37b8aef1-2608-40e4-833a-7d91fd34edf9.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](4a991163-8448-4b4b-b2ce-30cfeb19e508.md) · *ft*
 - [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](4b9a6e0f-8389-4020-ab2f-8476299f798b.md) · *ft*
 - [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](537f3951-7b2b-4155-9b20-2802eb45fc55.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](5bf57fcb-b104-4847-a3a4-00ccc8033382.md) · *ft*
 - [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](6042ae43-5af9-46ce-9aaf-699b84f29eb6.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](6b3606e5-9d86-478c-9850-020acd64cf89.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](6b8b2bd6-73ce-414a-a00e-05088fde6697.md) · *ft*
 - [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](7118a2de-9a5a-4be3-ae66-2ad426b0d79c.md) · *ft*
 - [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](75e52fad-8dd1-4f1f-ac15-c67079bda812.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](877ffa2d-9337-4d65-8929-4d7abe72d9ba.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](907b8051-87e6-422b-98f4-48127f1e9cae.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](920a861d-8aeb-4fb8-b38c-faecc0aab6f9.md) · *ft*
 - [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](931f1184-d373-4bff-8a50-6eb327212a49.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](945e67af-1606-443e-83be-483135066648.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](94cbf87f-c2ba-444e-903a-8249ff646ef6.md) · *ft*
 - [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](adf809b0-9176-4c85-b5ea-b5476ba4c0b2.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](b36320c6-5ec1-48c9-8e7f-264108fcc8cb.md) · *ft*
 - [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](bf6e775e-5799-427b-ad77-cfbb9c9f1915.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](d663769e-36cc-46d3-bf79-010b47d7730a.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](d9fd3565-7a3c-4413-8bc9-43433f48f01a.md) · *ft*
 - [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](da361d4b-d7ff-4acb-87ff-185e387f46a5.md) · *ft*
 - [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](db22a27c-9e20-4bd3-9b75-3cb5f4105bd0.md) · *ft*
 - [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](f48022df-fe35-411f-a69b-2156efc5cbb6.md) · *ft*
+- [News updates from October 7: US stocks slide as debate grows over rate cut; Milton upgraded to category 5 hurricane](f7fae104-f4f0-4c2c-8875-d340264f19fe.md) · *ft*
+- [Letter: UniCredit-Commerzbank deal is test case for ECB](26f6f7b5-7ec2-440a-a50d-97ccd794b46e.md) · *ft*
 - [Letter: Drink and petrol levies haven’t changed behaviour](470d7c7a-abec-43cf-b005-4b49b85bb0a7.md) · *ft*
+- [Letter: Stranded property assets require decisive action now](6c94ae6e-3503-4419-8de0-8eaf8eda87e5.md) · *ft*
 - [Letter: EU challenge is to raise long-term productivity](699b024a-9509-431f-ba92-68db15a4590b.md) · *martin-wolf*
 - [Activist investor Starboard builds $1bn stake in drugmaker Pfizer](b9a77a70-f810-4909-bb26-afc3af56d20a.md) · *ft*
+- [Letter: Norwegian CGT — should I stay or should I go](f268c0ab-a836-436c-a805-ff578c0907b9.md) · *ft*
+- [Letter: Where’s The Stranglers’ version of ‘Walk On By’?](12408379-b09c-4045-909c-402681f1884f.md) · *ft*
+- [Transcript: Israel marks one year after October 7](a8bd6f77-98eb-49f4-8b87-43c539f18042.md) · *ft*
+- [In the age of AI, what counts as art?](2f06245b-9ddc-4df8-8661-5e984ba162d0.md) · *technology*
 - [Why even a PhD isn’t enough to erase the effects of class, with Anna Stansbury](b5190de0-383d-4c55-91a6-b43ec2be5e4d.md) · *ft*
+- [What is the point of corporate art collections?](615a974b-7f5a-42d7-954d-a9c41858024e.md) · *ft*
 - [BBC and other public UK broadcasters strike Amazon streaming service deal](1a44f072-df9b-46c0-b9cb-e1e7637ac226.md) · *technology*
+- [Beijing tightens grip on renminbi after stimulus rally](a26e6efd-9acb-45ec-98f4-aa2de4eaaded.md) · *markets*
 - [UK task force proposes excluding ETFs in event of early T+1 move](05c92d51-5128-422e-8ac2-f2f2833c04d1.md) · *markets*
+- [Why the future of the car is the jeep](0150ccfb-8dea-49a8-bd3c-45c7e0005934.md) · *ft*
 - [The perils of America’s chips strategy](52cfb4b6-d562-4caa-a7da-35a717ac4072.md) · *technology*
+- [London-based The Independent bets on US expansion](ba8decdc-76a9-4989-85c5-a42582370227.md) · *ft*
+- [The best new books on climate ahead of COP29](b8fb5e6f-ff28-47ce-b6b1-a8a91b94eb85.md) · *ft*
 - [Southern Water seeks to borrow nearly £4bn from investors](2af3b639-13da-4296-85ef-e37b742cae5e.md) · *markets*
+- [Black Panther star Lupita Nyong’o tells wild and moving stories in Mind your Own — podcast review](91026f99-4510-4a09-b933-8924cdf4bfe0.md) · *ft*
 - [Whistleblower demands apology from FCA over ‘inaccurate’ report](6e7ae7d3-ad5b-4d27-b383-0996d42dadfc.md) · *markets*
+- [The year that changed Israel](f05f0472-a51f-4c26-aadf-08ab7df9e8b3.md) · *ft*
+- [John Kerry joins Tom Steyer fund making push into green investment](3fbcb62c-973b-4349-a6d9-69f5ac26d1f7.md) · *markets*
+- [Spain proposes mini-coalitions to break EU capital markets stalemate](84a53c17-4d0c-4a04-94c2-4a195db9bfe3.md) · *markets*
+- [New titans of Wall Street: how Jane Street rode the ETF wave to ‘obscene’ riches](f7cb25ba-7329-4291-b7d3-8a34ef84f9f0.md) · *markets* (equities)
+- [Why private credit’s gung-ho growth needs proper monitoring](e0050714-a3d0-4ac7-b3aa-11d5884d9520.md) · *markets*
+- [Donald Trump would raise US debt by twice as much as Kamala Harris, report finds](2c5167c1-7163-4bc4-8746-fdac7250ef78.md) · *markets*
+- [EU court to hear case on von der Leyen’s texts with Pfizer next month](9116f753-530f-428b-ae7b-6637fc773e88.md) · *ft*
 - [The jobs report was a relief, not a revelation](461af607-06c1-47a5-a4bb-0fe0677dee65.md) · *unhedged*
 - [FTAV’s further reading](166cbf5c-5860-4b24-b57c-b2c8d4ac8ef0.md) · *alphaville*
+- [Militants bombard Israel as country marks anniversary of Hamas attack](8a609212-587c-4c82-897b-2f1361953839.md) · *ft*
 - [Richemont to sell struggling Yoox Net-a-Porter to Mytheresa](7e0b2a27-ec1e-4800-abfb-6741e9675740.md) · *ft*
 - [Rio Tinto in talks to buy Arcadium Lithium](a2f3f634-28fb-46cf-933e-9cc44b476a31.md) · *markets*
 - [Keir Starmer corrects Downing Street dysfunction, but will this restore direction?](808eab25-0d09-432b-a5dd-36d66cd887b6.md) · *ft*
+- [Ukraine recognises Slovakia’s ‘acute dependence’ on Russian gas flows](04095b76-a1be-4b31-94bc-356b8d6ec1e8.md) · *markets*
+- [Paul Anthony Smith on finding photos and piercing paintings](7d59800f-392e-4c0f-9a92-1bb9f23f2206.md) · *ft*
+- [What to see in London during Frieze Week](fb963e42-720c-4564-adfb-3f876973327b.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](64caee86-15f5-4f59-ab20-4b2f18f894fc.md) · *alphaville*
 - [Global EV ructions will put a drag on shipping too](b83fd704-b6e8-4576-a908-f832acad4d8f.md) · *lex*
+- [How Kamala ‘Harris effect’ could help California Democrats win US House](6ebb0de0-8d66-4fb2-a5f9-af2de689e4a2.md) · *ft*
+- [Our favourite pieces at PAD are going back to the future](dd3a4c23-e282-49fc-ba95-ba0de272d5d2.md) · *ft*
 - [Donald Trump’s transition chief says appointees must prove ‘loyalty’](8a8a470d-4bf6-4ac5-9f25-ad546eee31af.md) · *ft*
 - [Economic zones and borders at risk from sea level rise](5d25258c-8ff1-4483-ae0b-1677c3632f05.md) · *ft*
+- [The Genetic Book of the Dead by Richard Dawkins — a joyful celebration of evolution in action](bb786345-6c69-4883-972a-adae37b17190.md) · *ft*
+- [Norway’s Equinor takes 10% stake in renewables group Ørsted](d462fb7d-8dd5-4d25-8151-f04611f7ddc5.md) · *markets*
 - [Fade the Chinese market euphoria?](f06b7f01-02fa-4dd3-bc9f-3753ac850905.md) · *alphaville*
+- [The old US economic policy is dying and the new cannot be born](225cd989-4edb-4b1f-8e76-8605f1fa3922.md) · *ft*
+- [Ireland struggles to consolidate role as data centre hub](9ab958bf-41dc-4d38-81e1-b311c9e57332.md) · *technology*
+- [House museums #87: Wilhelmina and Walther von Hallwyl, Stockholm](c477de59-bd80-440a-979d-f3db8cc7ac34.md) · *ft*
 - [US gene regulation researchers win Nobel Prize for medicine](ce1f365e-ef68-4faf-a9f1-8c043e7875d9.md) · *ft*
 - [John Lewis chief to step down to clear way for chair Jason Tarry](0a0f1915-bc22-407d-8722-5cafd2d61fe2.md) · *ft*
+- [US campuses and the October 7 anniversary](5b21ba12-b803-4f7f-965a-cc73a06b665b.md) · *ft*
 - [US ‘mercenary’ sentenced to almost 7 years in jail by Moscow court](2ac79c45-b36b-468d-ab4c-1594e1d8fd22.md) · *ft*
+- [Chess: world No 1 Carlsen, a queen ahead, loses on time in Global League](280f4afa-c121-43db-9a36-5bd671e11d28.md) · *ft*
 - [Casinos are winning big on Chinese stimulus](24170648-bd33-426c-858f-434154af5fcb.md) · *alphaville*
 - [UK delays third stage of post-Brexit border rollout](3819a7e1-fc75-4893-bae8-7b9b58fc884d.md) · *ft*
 - [Tennet taps bankers for potential €20bn German power grid IPO](ef3d436e-eaf5-4f28-93f8-15b1c29502f7.md) · *markets*
 - [Cerebras IPO is a bet that bigger is not better](adbf31f6-6572-44dd-897c-4d1a2c03c2db.md) · *lex*
 - [One of the worst charts ever](58dce921-2cdf-4140-9eb7-77792749dc88.md) · *alphaville*
+- [UK arm of TGI Fridays saved from collapse in private equity buyout](4929f241-05c5-49fc-848f-d6839358c0b8.md) · *markets*
 - [Mel Stride to back James Cleverly in Conservative leadership race](ab77c7f0-27c8-4c97-af35-a1f515274f59.md) · *ft*
+- [Man City secures partial win in fight over Premier League sponsorship rules](0e953e91-698e-4d18-9e8d-c58e47af264e.md) · *ft*
 - [Ukraine’s shifting war aims](fceeb798-8fe0-4094-b928-65ebef2b8e1b.md) · *ft-view*
+- [Thai Central Group brings Saudi fund PIF into Selfridges](3f52003e-ba58-4e1b-b137-b16adff0f299.md) · *ft*
+- [Former Pfizer chief pitches board on Starboard Value’s shake-up plan](bbe34e3c-4ccd-4433-b0a6-bc37af11a100.md) · *ft*
+- [Give England’s mayors more power over services, says think-tank](0613e7e5-4971-47ec-9314-ca643102b19a.md) · *ft*
 - [Google ordered to open Android to app store rivals after court loss](c837a9de-7591-4fb7-81ee-d8ce0521341e.md) · *technology*
 - [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](07b80cf8-8065-41c7-8222-12aeb61f8b92.md) · *ft*
 - [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](13536fb3-f710-4855-826d-0cf74a011727.md) · *ft*
 - [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](2121cea3-a6b1-47a8-93c0-47b6d1e9d59f.md) · *ft*
 - [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](2364fd15-be83-493f-9cfa-98132a42e29a.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](237bece4-f298-4b56-9e70-7bbc58bb7449.md) · *ft*
 - [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](247b5924-fc6f-475a-a8bc-ed7cd428ae5f.md) · *ft*
 - [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](394895aa-cac7-4b6a-ae72-c9d92f88fc15.md) · *ft*
 - [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](44e42f62-ab10-48f2-9e9e-b62b0bceea72.md) · *ft*
 - [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](49912a64-daa8-4f2f-b636-e158c6014b2e.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](4e7e9264-4c47-42be-b0e4-11a591ed60a8.md) · *ft*
 - [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](50a18df2-4052-453a-9cf4-04e1d86cd036.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](51c8f788-13b2-421f-95d2-b54a9e3ceacc.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](529d4179-0276-45a1-a893-12daaefb836f.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](58cb31d9-e122-4f9d-9f4c-c2bb41dfd0f9.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](627667c1-a6df-4928-845a-a7a63b6c4b44.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](75845647-f103-49c5-bd45-9498034f7bd4.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](75dc28b4-9df9-4499-81bf-dd8a65de37a8.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](7ee4a159-c6e6-4c86-9d34-34ae8994ddda.md) · *ft*
 - [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](8c8e87ac-7fc5-4717-9457-85d76cedbb7f.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](92f8a9d5-fc2d-454e-889e-166cc7f1e992.md) · *ft*
 - [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](936ab7d8-29c3-4419-9ecb-1f1782a52dc7.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](986cc99f-376e-4c56-bc2c-40f5cbed2c2e.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](ae40f4e3-a0b6-4f23-8aad-f14d17948e1b.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](b81e30d0-5900-4aa0-b687-8f5a89a2cd0b.md) · *ft*
 - [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](bedf6776-1acb-4efa-96ef-157992462454.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](c4fda137-1f18-46af-93d2-8f58b14f030d.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](d5516061-df2b-4b45-8d5d-391be56f3e52.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](d919cd8e-ab29-48df-b3c9-308a67d61199.md) · *ft*
 - [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](d938666a-0b12-46d5-8980-b33a3fd98300.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](e67ee30b-df98-419e-b205-59c9a7d15db6.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](f5afb129-50b0-4869-a900-b7a44732232f.md) · *ft*
+- [News updates from October 8: Hizbollah deputy chief vows to fight on; Biden postpones trips to oversee Hurricane Milton response](fe663a89-5ce8-418a-9456-a5d378527550.md) · *ft*
+- [FT Crossword: Number 17,862](cf9cd034-e450-493e-92d3-d4417b4c4537.md) · *ft*
+- [Letter: Citizens are more receptive to AI if it’s seen as ethical](a02adae5-5f85-4bf5-a2f7-b23b1bc03767.md) · *ft*
 - [Letter: Union leaders must come off the fence in US election](3c18c4ae-a2dc-4bad-8fbf-f3dfebcd6ab8.md) · *ft*
+- [UK government plans to extend collective pension schemes](405f6a99-c19e-4d77-bf1c-c84c0e504384.md) · *ft*
+- [Letter: UK should be just as dogged in ending coal-dependent imports](0d4be5d9-a44e-44c5-bc11-c7d9fd602509.md) · *ft*
 - [McDonald’s accuses meatpackers of price-fixing in lawsuit over beef costs](23b9ebc5-3d1b-4882-b6ef-96184cc1413a.md) · *markets*
+- [UK borrowing costs climb as chancellor Rachel Reeves walks ‘tightrope’ over spending plans](5b9ec4fd-2fca-4962-87b8-2acc3b514359.md) · *markets*
 - [UK launches regulator in push to speed up approvals for new technology](f1b13556-27c2-481d-bc7e-8901c20a8d26.md) · *ft*

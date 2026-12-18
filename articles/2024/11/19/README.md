@@ -1,21 +1,89 @@
 # 2024-11-19
 
-17 articles · [November 2024](../README.md)
+85 articles · [November 2024](../README.md)
 
+- [FT Crossword: Number 17,898](ddcbf4e6-79d3-42a7-9067-8a862ef96997.md) · *ft*
+- [London’s Metropolitan police has ‘exhausted’ its financial buffers](0df907f5-8d6c-4389-a59b-2fdd7cfc22f0.md) · *ft*
+- [Letter: US budget defi­cits are under­min­ing sav­ings rate](16d75718-8e79-4d27-9c55-652a9f938838.md) · *ft*
+- [G20 waters down support for Ukraine amid pressure for peace talks with Russia](6e8eb529-b80a-4851-b3b0-6b32ed5063e7.md) · *ft*
+- [The geopolitics of chips: A manufacturing miracle](be19d57f-9193-460f-a975-9ba6cf21ae43.md) · *technology*
+- [Best books of 2024: Environment, Science and Technology](67a33609-ab0d-4e25-b968-19a9605d0ff6.md) · *ft*
+- [JPMorgan’s Chase UK bank launches first credit card](46d02a50-247b-46e2-bdff-2482bf7b1d68.md) · *markets*
+- [EU to demand technology transfers from Chinese companies](f4fd3ccb-ebc4-4aae-9832-25497df559c8.md) · *ft*
+- [Rolls-Royce hardwires inclusion into its systems](4bb7911a-d238-4e10-adae-7e8f701a7997.md) · *ft*
 - [Luxury brands bank on their own American dream](b3dd6430-0604-4835-bf19-0cf85ba178f1.md) · *lex*
+- [How William Morris was inspired by Islamic arts — exhibition review](8fc07b45-0e33-432b-b583-ec39aec0f177.md) · *ft*
+- [The problem of politics in a noisy age](548c0359-e0bf-49a8-bfb7-3ef9cc78235e.md) · *ft*
+- [Ireland shifts diversity dial to stay with the pace](fc658d92-7131-44ce-b254-047490f6ae4c.md) · *ft*
+- [The rehabilitation of KPMG](26cf7b10-2d2a-4549-b103-e9183d461523.md) · *ft*
 - [Asian arms makers lead defence stock rally in bet on global rearmament](48ad06d7-8629-494d-bfe5-f4f11ab57630.md) · *equities*
+- [Austria’s Erste sticks to point of mixing diversity and business](96578358-0a22-48a4-b129-cbff8b7c82eb.md) · *ft*
+- [Sales of hairbrushes are soaring. What’s at the root of it?](fc6be361-3a71-41d1-b1af-8f11b1e0444f.md) · *ft*
+- [European troops in Ukraine would secure Trump peace deal, says Estonia](98ceca6c-cad3-44e1-82ec-e0df71bd241c.md) · *ft*
 - [Corporate insiders cash in on post-election US stock market surge](56adeab0-2957-481b-81e4-9a9ac8181c6a.md) · *equities*
+- [Making Maga money](b10f5875-649e-4618-b819-653f37551d3d.md) · *ft*
+- [Fund managers prove slow to address gender imbalance](1da073c8-580d-4769-9f1d-2823b24aabe6.md) · *markets*
 - [How to deal with noisy markets](1d2158a5-2f16-4998-a643-96eb2897f5cb.md) · *equities*
+- [Israeli bombs pound Hizbollah and history in Lebanon’s ancient valley](c1959345-d806-4405-bc39-9aae1b8daf55.md) · *ft*
+- [Cisco swims against Big Tech tide to set standard in workplace equality](58b6b437-69b6-4675-8104-89333b8a6b7e.md) · *technology*
+- [China rushes to connect with potential Trump officials](38a01943-9d6f-4074-99d6-12971fc1a2f6.md) · *ft*
+- [Transcript: US business raises alarm over Trump’s deportation plan](1e9a4ae7-bddb-416e-b74c-0ed1879f9863.md) · *ft*
+- [EU and Mercosur miss a trick at Rio summit devoid of trade talks](26e86942-cb36-42a8-ab30-eb2aa529bc21.md) · *ft*
 - [FTAV’s further reading](ddd3ef85-2da5-4cae-bc92-09bc55c817d6.md) · *alphaville*
 - [US markets in 2049](17f785dc-a6c7-4e4e-bdb5-135d3580968f.md) · *unhedged*
+- [Transcript: The geopolitics of chips: A manufacturing miracle](ae1b2088-47d9-4890-8da8-f0838b708cbc.md) · *ft*
+- [G20 failure to explicitly back fossil fuel transition upsets COP29 talks](83521417-f56e-4b65-965f-1072b912c30a.md) · *ft*
+- [Thyssenkrupp in €1bn writedown of steel business as demand slumps](ebcb12aa-1899-4296-a4d7-c7e5d984c946.md) · *ft*
+- [Nestlé reduces profit outlook and announces $2.8bn cost-cutting drive](18d234a7-a3cd-4d27-939c-c62323bebbf6.md) · *ft*
+- [Severing of Baltic Sea cables likely to be sabotage, Germany says](33cd110b-e071-4b97-9af6-b6bde261515a.md) · *ft*
+- [How to strengthen government machinery](b34b2904-2e0a-432c-9f42-a61c7bd89038.md) · *ft*
+- [‘Minecraft’ to come to life in Merlin theme park attractions](7f33a95e-248d-4da8-a067-df546d9135b3.md) · *ft*
 - [Japan’s beef bowl economy shows consumer resilience as prices rise](ff6dac95-313c-4a14-8382-d996ab2186ae.md) · *lex*
+- [Trump’s demolition of the US state](379dadff-92f7-4901-9432-403fd3c56f5d.md) · *ft*
 - [Prison stocks slumped under Trump. Why are they soaring now?](a8832793-8644-415b-9cb0-2fe67a35fece.md) · *lex*
+- [At Tivioli, a family furrier enters a glamorous new era](0c3f6a2e-612d-4d61-b10a-3ff059bbe1ee.md) · *ft*
+- [Goldman Sachs chief warns global investors are staying on the ‘sidelines’ in China](00f834a5-0715-4b86-b4c2-c40bf783a253.md) · *ft*
+- [The global race to break China’s grip on graphite](b6a5e923-3eb2-4f8a-9b4f-c24999cdfa8c.md) · *markets*
+- [Hot property: five brownstone homes](3c0b975f-acaa-4773-97ce-82d44647f131.md) · *ft*
 - [Portfolio trading is reshaping credit markets](5e9f42b5-cb14-45fc-9804-279c28fd8418.md) · *alphaville*
+- [Wage-sensitive services in Eurozone continue slow moderation](90a64547-d664-4694-a6a6-fe858de05e39.md) · *ft*
+- [The second coming (and going) of EF Hutton](5e861271-8af9-4ace-b803-1ad87975afb2.md) · *alphaville* (markets)
+- [Thousands of farmers protest in London against tax changes](2268dc2b-49b5-450a-9f67-44523e2f567d.md) · *ft*
+- [Russian sanctions busting linked to British Overseas Territories](917cb02a-c3b0-4f5b-a86b-b9965288b82b.md) · *ft*
 - [European stocks fall as Ukraine war escalation unsettles markets](895bcb26-a918-4e82-8e54-6d43a9efc96d.md) · *equities*
 - [Bridgewater + SSGA = ETF heaven](fe76946b-a5fc-4f1b-854f-240757835bdd.md) · *alphaville*
 - [Nestlé serves up a bland vision for consumer conglomerates](b6be6aba-c1f7-4605-96ce-baefd5bdcdd1.md) · *lex*
 - [Why Trump’s trade war will cause chaos](67a36786-8c79-41a2-8f22-3092b0a74d19.md) · *martin-wolf*
 - [Walmart’s cheap goods justify its expensive stock](c720cf48-2caf-46f7-b118-009916b003b8.md) · *lex*
+- [The Red Shoes, Swan Theatre review — grisly and gorgeous but oddly muted](6f9a1b13-782c-479d-a02e-f56127c70561.md) · *ft*
 - [We got the UK Government to finally release the document underpinning quantitative easing](2215ca6f-3e64-4018-b6c9-83fd6f07fbab.md) · *alphaville*
 - [Britain needs a coherent China strategy](b9504882-516a-4689-a552-9b8e6a49a046.md) · *ft-view*
+- [Iran discusses capping stocks of highly enriched uranium](1bf59378-a0d2-43df-96c4-bebe1811ad63.md) · *ft*
+- [Keir Starmer refuses to condemn Hong Kong crackdown](b2f24737-3e6f-442e-b0bd-4a0f137b11d9.md) · *ft*
+- [Swiss prosecutors accuse Trafigura of paying €5mn in bribes to Angolan official](86077c8d-12a9-4f95-ba0b-464d2c7f9d7a.md) · *markets*
 - [The doomsday that wasn’t](cbdb73c0-3fbe-4661-bead-fbf98aa44188.md) · *alphaville*
+- [Disinflation, demographics, Doge](0a76c07b-83e1-45de-b9f9-d1edeed63f26.md) · *markets*
+- [Richard Flanagan wins the 2024 Baillie Gifford Prize](26ba8833-33a5-4576-bfa3-8d466ae99fec.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](128c2c8e-b660-44e1-8500-f4811ec97f8f.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](1d6037d5-3b97-43d4-bb1c-803a1f6bd25a.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](1f2274ad-6c77-4b39-b349-3b2e51dabdba.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](21bd90c5-c5f8-483d-8d58-90af539f93f8.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](2ba8f64d-580f-4a14-9189-b7090f91d9f6.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](31b2b267-b14a-4d36-92a3-e8d4b08d22f2.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](525e8a94-48f8-4eb4-a3ad-2e609b58741b.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](52ca42c4-50ab-4b37-8793-b0bf81a12559.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](54e5d17b-732d-40a9-998c-d3943583800d.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](6167f791-c58a-4500-ae8b-118a466f2e98.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](6f191d9e-26b1-42b0-9c31-945daa150d6e.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](70b43a69-c3cd-4ef1-9425-1bc1fe216e1c.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](7180907f-6426-4c57-800c-7c73393690f4.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](731745ef-d5d4-4656-a953-4668ced95761.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](873e63f4-0c91-4436-9ffc-f1bf91d44818.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](87564173-19ff-466d-a3b4-6b244927244d.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](8911add5-188c-4002-a290-abfba0bfb866.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](a4842118-d7be-4f94-8460-eae3e95c3668.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](a69c99b2-3869-45f9-a80b-094523936d2c.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](c4beb755-9737-4d35-a0ba-e4f376a801cd.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](c9553b8b-3377-4ee5-99cb-35ccd78e2f0e.md) · *ft*
+- [News updates from November 20: Gautam Adani indicted in US for bribery; Ukraine fires British Storm Shadow missiles into Russia](ded56084-aa80-4b2e-b302-1a97430c4bfc.md) · *ft*
+- [Letter: COP29 has a chance to put people before policy](132899c4-52c0-4ce8-a56e-c23f1ab99244.md) · *ft*

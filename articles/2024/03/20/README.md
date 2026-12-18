@@ -1,6 +1,6 @@
 # 2024-03-20
 
-178 articles · [March 2024](../README.md)
+179 articles · [March 2024](../README.md)
 
 - [Letter: Consulting is one of Britain’s export successes](9f058c7f-6ee8-4127-9c1f-d023454c1e82.md) · *ft*
 - [FT Crossword: Number 17,685](fac243b7-80b2-4ab5-9b0a-ef5a7c6cf1aa.md) · *ft*
@@ -100,6 +100,7 @@
 - [24 ways to live like a Frenchman](4d2304c0-336a-45cc-9599-66ffa3e9d2a7.md) · *ft*
 - [New workers’ rights incoming](608f7812-8858-475e-8a93-4ecc6dc926ab.md) · *ft*
 - [Lucas Debargue takes listeners on a journey in Fauré: Complete Music for Solo Piano — album review](3f57a916-11bd-4fdf-b36c-b418a18c0510.md) · *ft*
+- [FT Ranking: Europe’s Long-Term Growth Champions](13a35b35-eb0f-4935-bbd2-afbdc984cb4e.md) · *ft*
 - [South Africa regulator levies record fine for individual against former Steinhoff chief](ccd5183e-16dc-4c87-a5ca-b7485ceeb6cb.md) · *markets*
 - [Five stars for Danilo Pérez, John Patitucci and Adam Cruz Trio at Ronnie Scott’s — review](4fd6198f-c361-4a2a-956a-338b4c5f840a.md) · *ft*
 - [Las Lloronas: Out of the Blue album review — close harmonies that swerve from flamenco to klezmer](9783d410-49c9-45d0-a313-2f2c4af27d9a.md) · *ft*

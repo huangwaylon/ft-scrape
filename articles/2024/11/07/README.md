@@ -1,13 +1,125 @@
 # 2024-11-07
 
-9 articles · [November 2024](../README.md)
+121 articles · [November 2024](../README.md)
 
+- [Letter: Here are the questions we should ask about pensions](1b0637de-25e8-4544-8dec-921ae3fe04c5.md) · *ft*
+- [FT Crossword: Number 17,888](0aa1b5e5-5e72-44a1-aefa-ebcf0ac335a6.md) · *ft*
+- [Letter: Let’s admit it, Gen Z is facing unique challenges](47b65543-6dab-4b43-8ed4-a5fc5b3d44f9.md) · *ft*
+- [Donald Trump becomes 47th president of the United States](5a53ef59-d4e3-4959-b91b-e2e251d151b7.md) · *ft*
+- [Spate of business scandals puts Australian boards on notice](dedbe4bf-e929-4fed-b187-e7b23da5d2b9.md) · *ft*
+- [US backs Argentina’s fight against asset seizures in $16bn court case](89618c6f-e5be-42a4-8f2f-a8947efeba36.md) · *ft*
+- [The close-knit crew of Hawarden Castle](8dada1d1-979c-47be-b08a-ac9e11901050.md) · *ft*
+- [Trump’s second chapter begins](a84fb7d1-0824-467d-8ffa-d0cc5a333f20.md) · *ft*
+- [Benjamin Netanyahu bets war strategy on ‘bulldozer’ Katz as Israel waits for Donald Trump](8a401957-91cc-4ffd-8e4c-2d8422a64fcd.md) · *ft*
+- [Sotheby’s announces new outpost in Saudi Arabia](a05bb485-858e-4552-a3ac-f35447ee9106.md) · *ft*
+- [UK claims managers face complaint fees after minister rejects industry plea](ac0506d1-58bb-4c1c-8ef6-4961f6e475f2.md) · *markets*
+- [Serious Fraud Office given extra funding to fight financial crime](97b4093e-b0d8-4ee5-a5a8-a8ce9cb0edf9.md) · *ft*
+- [Wall Street rejoices as the bell tolls for Biden-era regulation](0318b0db-b46e-4a0e-bcfe-82f80e31ae33.md) · *markets*
+- [The Curious Case of Benjamin Button the Musical theatre review — wildly improbable and enchanting](9dba4af9-ccff-4f14-8eba-e2cea2a4d2d7.md) · *ft*
+- [Split-screen America: disbelief and delight after Donald Trump’s triumph](aee58000-26b1-4ae7-a3f3-4dfee6cd09b3.md) · *ft*
+- [Trump 2.0: winners, losers and Elon](0751fc05-7214-4a61-9200-eaddee86e9b3.md) · *markets*
+- [‘The best travel guide in the world’ celebrates its 100th year](5f97a737-5613-4071-b370-78066595076e.md) · *ft*
+- [Trump redraws the political map of America](42cd0c17-c7a0-4ff5-af8e-0f1e29829544.md) · *ft*
+- [Europe’s winter gas supplies at risk from market disruptions](1bf29f6e-fcdf-462a-b257-d1690ff53825.md) · *markets*
+- [Employers look to AI tools to plug skills gap and retain staff](9cf58a76-5245-4cdf-9449-239e90077eb5.md) · *technology*
+- [Democrats join 2024’s graveyard of incumbents](e8ac09ea-c300-4249-af7d-109003afb893.md) · *ft*
 - [Risk assets rally but bond market views Donald Trump’s victory with caution](49c08af1-e928-4df0-b5a1-a8662c382a8d.md) · *equities*
+- [Why is it so hard for tenants to hold their landlords to account?](6e9eed65-0532-4d9b-a834-fbbccf8f4232.md) · *ft*
+- [Do audiobooks count as reading?](9c2907d5-2d8a-416c-8431-168f65965493.md) · *ft*
+- [Letter: Tariffs are a blunt instrument, not a painless panacea](92268705-17c1-4635-951c-b865860d6feb.md) · *ft*
+- [‘They don’t understand my life’: what the Democrats misread about America](ef2de573-c915-450f-a30b-8b417aa02d59.md) · *ft*
+- [Transcript: Trump’s second chapter begins](3d4a7685-2776-4146-aa39-6ea28619ab50.md) · *ft*
+- [Chinese exports soar as Beijing prepares for trade tensions with Donald Trump](14104fc4-97b8-4b7b-88f1-b24d9786948e.md) · *markets*
+- [What are Europe’s biggest weak spots for a Trump presidency?](f7ac6374-58b4-4e5a-9a93-4cee1c79a027.md) · *ft*
 - [Trump’s fat tails](eb39a2f6-d258-49ef-afb8-e0210f02158c.md) · *unhedged*
+- [Apple’s AI server hopes and TSMC’s extreme machines](054657ee-f156-45b5-9f46-a3d1f4116774.md) · *technology*
+- [Transcript: What will Donald Trump’s second term in office look like?](3686960c-8704-457c-a1cf-695e5e2665d8.md) · *ft*
+- [Nissan cuts 9,000 jobs and halves CEO’s pay as it sinks to a loss](dad04e10-c634-4d1e-9d4d-fb44ce7cf46b.md) · *ft*
 - [Goldman slashes European growth forecasts on Trump trouble](783a573c-7ff3-461c-86f5-f194a89e3926.md) · *alphaville*
+- [Vitol plans metals move to hedge against decline in crude demand](6958c963-1b1d-40fb-85ee-5df08f3d74c0.md) · *markets*
+- [UK house prices hit record high in October, says Halifax](6905599d-3fc8-49bb-a729-3ad6eaeb2170.md) · *ft*
+- [Rolls-Royce sticks to outlook despite supply chain woes](d90d10c2-5523-4a7d-8221-74baa7c9d724.md) · *ft*
+- [Wizz Air summer profits down a fifth after engine woes ground aircraft](3101c930-74fd-428b-a51f-ece7d9cb43cf.md) · *ft*
+- [Martin Sorrell’s S4 Capital hits record low after latest profit warning](68fa04b1-cebe-4916-a849-4d225f78ea9a.md) · *ft*
+- [Slow real wage growth and weaker yen send mixed signals to Bank of Japan](a2205141-2c99-4fb7-a76f-b86fe4e37f56.md) · *markets*
+- [ITV to extend cost cuts by £20mn as studio arm struggles](2de542f0-c57d-4326-996a-dd4046ba6d7c.md) · *ft*
+- [BT says UK Budget will lift costs by £100mn as it lowers revenue guidance](b5bca326-15ca-40d1-82e3-4ce3b8862352.md) · *ft*
 - [Asia will get rough end of the Trump trade](2ab20010-ded0-403a-9982-8ec20e1fc881.md) · *lex*
+- [11 Advent calendars worth getting out of bed for](54a9b656-b9d6-4715-b70c-5ddffc4148f2.md) · *ft*
+- [The Lego Mini Chef restaurant, Denmark — review](2c96ade3-81eb-4b93-af93-5b4ad7a5f449.md) · *ft*
+- [We are a bit Neanderthal](e663210d-0f20-458d-b1d1-44e3e9b242fb.md) · *ft*
+- [Israel readies plans to expand Lebanon offensive](d3c5d819-6ab8-4ef7-a6c4-eecdc8c0974a.md) · *ft*
+- [Carlyle reports best results since recruiting Harvey Schwartz as chief](711c9373-edc5-45f5-a1c9-2649ad4fc07c.md) · *markets*
+- [Kaput by Wolfgang Münchau — Germany’s great decline](4c0f90ac-1068-46ec-bb6a-b27f21af6210.md) · *ft*
 - [A Burberry takeover is not for the faint-hearted](083db765-02f0-4f34-ba38-1b257e6b8f56.md) · *lex*
+- [Thames Water receives rival £3bn loan offer from bondholders](c8c54871-e6a2-4d5e-8634-71b7f0162741.md) · *markets*
+- [Artist Vivian Suter’s Guatemalan jungle hideaway](0ad40aa6-2f92-4c6b-bb0d-816a3ab293a2.md) · *ft*
+- [The City and Its Uncertain Walls by Haruki Murakami — flashes of charm and beauty](a1dce694-e55c-424d-9b72-f9b682d92a72.md) · *ft*
+- [Can the renewables boom withstand Trump?](605b0315-ede4-452e-922e-b0d39f818341.md) · *ft*
+- [Bank of England cuts interest rates to 4.75%](2bbaacb2-7d2d-436a-8ba1-c6aa8fa3226b.md) · *ft*
+- [FT readers: who are the most influential women of 2024?](06111c0c-b756-46e9-9cea-c2183cd7d198.md) · *ft*
+- [A Russian reprieve for JPMorgan?](5a9357ed-a4c9-4723-b398-4fabc32c5e26.md) · *alphaville* (markets, equities)
+- [Goldman Sachs names biggest partner class since 2010](27086150-5834-4273-afa2-5de785c1cb35.md) · *ft*
+- [UK MP Mike Amesbury charged with assault](8c55fa41-3404-48d0-9d85-229baa368a65.md) · *ft*
 - [Was the Polymarket Trump whale smart or lucky?](4b302ab8-7e40-4d1a-bbe6-3d46f6811d85.md) · *alphaville*
+- [Coming soon: The fight for the future of chips](6bf8b61c-de75-4a1b-891d-f00b7ede78d6.md) · *technology*
 - [China fright ups the stakes for AstraZeneca](ad1fdb64-57f4-4507-8302-9250335cbc03.md) · *lex*
+- [US trade partners brace for tougher tariffs in Trump’s second term](c58e1b09-87cb-4ec0-827d-2bb3bea2855c.md) · *ft*
+- [Joe Biden urges reconciliation as Democrats begin blame game](f01dc281-987a-4a09-9934-f2aa95797cda.md) · *ft*
+- [Private jet emissions soar almost 50% in four years](13a89ac6-6fa8-4e17-9ef2-698d20b657a7.md) · *ft*
+- [Five ways to stay warm this winter](1b669ca0-54a1-40d7-b8c4-495318aae80f.md) · *ft*
+- [The Rite of Spring review — Stravinsky made flesh in Pina Bausch’s seminal version](3917b05f-64e9-40ce-9d87-8eb6ee7ca6bc.md) · *ft*
+- [Trump’s election victory is Starmer’s worst nightmare](d5693199-2927-4c3f-a1ef-9a7bbe1ad6f3.md) · *ft*
 - [The starting gun has sounded on US media consolidation](5cf6e332-7bf6-4de0-a2d4-fda9f8482bfd.md) · *lex*
+- [Piece By Piece film review — Pharrell Williams’ life and musical legacy made in Lego](60b91147-598a-4a82-96d5-cd388ca5a8ec.md) · *ft*
+- [Paddington in Peru film review — Ben Whishaw’s ursine hero gets another star turn](9d13d3d3-a93b-4c54-baea-2abac8c0c701.md) · *ft*
+- [Private schools ‘using the system’ to get extra time in exams in England, expert warns](5f96ea18-496c-4dda-bafb-28dbd3118563.md) · *ft*
+- [Olympique Lyonnais warns major funding delay would put going concern status at risk](d64bd0fa-64ac-4ad1-8a87-cbbde9632a32.md) · *ft*
+- [£500mn and counting: companies reckon with UK Budget costs](dbf6ee3e-ac31-4aab-aa3a-216c5337f13f.md) · *ft*
 - [A swift election can end Germany’s political paralysis](bae4dc0d-b081-441c-9ba1-29399b3ae1e0.md) · *ft-view*
+- [Volodymyr Zelenskyy rejects western demands to make ‘concessions’ to Russia](53b4ccf3-1063-4ffd-8b50-823e27656bb8.md) · *ft*
+- [Federal Reserve cuts interest rates as Jay Powell says he will not resign as chair](6b10ed7a-e89e-4ea4-95b2-ec607e8c59af.md) · *ft*
+- [More growth, inflation and uncertainty: the BoE’s Budget verdict](6d374703-a5f0-4050-b208-8f5bbaa363ba.md) · *ft*
+- [Trade, tech, defence: UK braces for policy flashpoints with Trump’s US](541b40df-aa84-44b3-9c44-b1a52bbcf7db.md) · *ft*
+- [Bridge: entries to long suit are vital — preserve them at all costs](8cb70ff2-616f-4a20-b7a6-1eab6a35a808.md) · *ft*
+- [Federal Reserve rate cut accompanied by minimal guidance](aa053cb2-bd5c-4e54-a639-34e5548d8d2f.md) · *ft*
+- [‘Brave new world’: Donald Trump’s victory signals end of US-led postwar order](6cfec250-0e0e-4cd8-ba97-60e07f5fae1d.md) · *ft*
+- [Rudy Giuliani given one week to surrender Mercedes and luxury watches](9263a529-4f21-454d-930b-e64a779c5cd6.md) · *ft*
+- [Citi revamps pay for wealth bankers](bf24e2eb-404e-492e-90f6-db18ed6dd723.md) · *ft*
+- [The Trump economy. How big? How beautiful?](98c2d9cb-26ec-4b15-8f61-9dc98ce19eba.md) · *markets*
+- [BlackRock in talks to take minority stake in Millennium](c811be5f-73aa-4565-8901-f0eacdbad0bc.md) · *markets*
+- [Putin says Trump’s Ukraine proposals merit attention](bfac800d-538d-4fac-a5ca-77b18c26f7aa.md) · *ft*
+- [FirstFT: Trump’s first appointment](2d0499f1-58fc-4e91-a6b8-0f43c9b66231.md) · *gillian-tett*
+- [Transcript: The Trump economy. How big? How beautiful?](86027f27-cc6a-4c82-bf92-5b92e48b78db.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](05d2bb2b-7bcf-4a91-8ae5-c47b55be4d79.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](119c7607-a651-4bcf-baeb-a62412d28a1d.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](1e807cf4-7ef9-48da-89d8-d17f2907c2f0.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](1ea980b5-c956-45d4-aa15-6e5c3e5fd98b.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](27bde0d4-1de8-4c37-8c84-1d45401833b7.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](2eca9104-33bd-45f9-97c8-fac7f8019d8c.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](39aa2d28-05ff-4f30-8251-2f2ef1e57ec4.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](3fa87c88-0133-4570-982d-902e91aca790.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](40c1ad35-2051-455b-957b-b23978d774d2.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](4d2c65f5-b6e6-4232-a3d0-462c67036c72.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](6062eb37-a31e-4b32-9429-9ce89ddba730.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](66d1f444-047f-4db0-beee-071532394d54.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](737716f6-d8e4-476d-8818-8211c9c9a25d.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](74d32235-07fe-4be7-aaec-7893b59e4b74.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](8b538795-e910-4ea0-9499-b2a182908e72.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](9fc72873-c399-4c15-a5f2-dc4aaade5f78.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](b60b5e31-6aad-4be1-a574-f222d038d804.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](b62a9892-5652-4e12-8f7a-2bd65765ad50.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](be1a605c-4226-4f10-a1f2-95e9b5a8109f.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](bf62ac56-49ba-49c1-8d8c-29e434425740.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](bffc2634-6fcc-4b22-b776-dd537a51ac41.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](ca468d1d-1d46-43ba-a38a-cfb7fe7ca75c.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](cc4be505-9795-4080-aafb-fe3bb8452a12.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](cdde961c-5abf-4200-a024-5ffa33de7a55.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](d19923ec-6e99-4ee1-bd67-138b8fc0a979.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](d693604f-5b63-4b7c-9a99-3def970eae44.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](d7a6c7c2-5cb2-4cc2-ad78-348d2d8c0bdf.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](e54fde49-08c2-435d-b613-bda337aaca95.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](e7ac7311-d570-44e6-b66e-d0de954cb7f7.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](e86ab0af-04d9-4eda-a52e-f9f01dc85a32.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](f75bd3f1-213f-4501-9005-58b42205ffff.md) · *ft*
+- [Donald Trump chooses Susie Wiles as White House chief of staff](b6e857b5-cea4-4c38-b166-37142d854786.md) · *ft*

@@ -1,14 +1,16 @@
 # 2024-08-19
 
-113 articles · [August 2024](../README.md)
+126 articles · [August 2024](../README.md)
 
 - [Letter: Question for the professor](daf32fa6-8766-4337-8a5a-35ac01979cac.md) · *ft*
 - [Letter: Housebuilder ‘oligopsony’](61e75e4d-f8f0-4029-9cfa-faab32d26875.md) · *ft*
+- [Letter: Could Labour use the riots to restrict our freedoms?](ed27e228-39e7-4684-87ba-ee55fbd8e4fe.md) · *ft*
 - [Letter: Prices in my health food store are now ridiculous](6bd4ce8b-91d6-4abd-9934-ebadcad8d03e.md) · *ft*
 - [Letter: Risk of chronic deflation in China has global impact](507ef078-2d52-4dfe-9db7-8ad90640a2e6.md) · *ft*
 - [Letter: P5 plus the Vatican — now that would be real reform](16afec80-4420-4a2a-9c99-ed9402de9f5f.md) · *ft*
 - [Letter: Conference was place to spot up-and-coming MPs](61af3417-daf2-466a-8487-1cc72bc92708.md) · *ft*
 - [Letter: Cash is king in Wigan, but Starbucks only takes cards](91b95674-5a5f-4acc-baeb-5b57b6090c49.md) · *ft*
+- [‘Netflix of volunteering’ eases burden of corporate charity work](77af63a8-a25f-4b5a-b817-e025c7c2f754.md) · *ft*
 - [How ‘sentencing inflation’ fuelled England’s prisons crisis](9c046f9b-faaa-4766-bf1b-4149926558f2.md) · *ft*
 - [Letter: Is a respectable golf game still par for the course?](fd9f4103-da24-4abf-8ff7-470aca756332.md) · *ft*
 - [Letter: A proposal that gives the global south democratic leadership](af637268-c73b-4007-8971-9a94db8343c1.md) · *ft*
@@ -41,21 +43,27 @@
 - [China and Philippines trade accusations over South China Sea collision](9ad66c23-e21a-43c0-85c0-d20c29b33c41.md) · *ft*
 - [FTAV’s further reading](42e0d330-fabb-48c1-8b7c-6133b92ea7bc.md) · *alphaville*
 - [What makes a great stock?](87239ce3-0a2c-4c03-b1ae-4dcf41696c3e.md) · *unhedged*
+- [Canadian group targets 7-Eleven owner in Japan’s biggest foreign takeover approach](75ed3ae8-3ab7-4c51-bbd2-463cd37dc177.md) · *ft*
+- [The Art of Fashion: the Expressive issue](e4113c2f-c637-4bc6-bed4-9fab9793a357.md) · *ft*
 - [Transcript: How much cash would it take to quit your job? With Pilita Clark and Mouhcine Guettabi](574adb61-2a35-4fc4-82ff-97dfc727238e.md) · *ft*
 - [UK to hold offenders in police cells amid justice system ‘crisis’](6591d5ca-2211-41f3-b549-255de91da232.md) · *ft*
 - [Dustborn game review — snappy dialogue drives heartfelt crime caper](b3f690e9-a821-4d54-b5be-fd935049c601.md) · *ft*
 - [Benjamin Netanyahu backs ceasefire compromise proposal, says Antony Blinken](30bcc096-fb68-4c59-8681-cff779243e1c.md) · *ft*
 - [What to wear in the fall](67edf68c-ee70-459f-b60c-5d52935e2bdd.md) · *ft*
 - [Risqué fashion that turns heads](182d8dba-e516-4771-a53b-9a36694197c5.md) · *ft*
+- [Hopes of stopping strikes clash with Labour’s public sector reform agenda](7d9ddeae-16a9-46fc-8657-ae63dce3a914.md) · *ft*
 - [The Institute of Economic Affairs wants to ‘engage’ with the BoE](1836a2ae-57d0-473e-9605-ee82ca09d572.md) · *alphaville*
+- [Ukraine wants to create ‘buffer zone’ with Kursk incursion, says Zelenskyy](eaa4a6c0-e4f9-4690-9bde-55aca929b966.md) · *ft*
 - [Copycat weight-loss drugs are becoming big business](c1f620a3-c1cf-4283-b02d-b20fbc8f983f.md) · *lex*
 - [Transcript: ‘The menswear guy’ on why clothing matters](40ff2bc8-3b71-40b6-adb3-b1d70f329913.md) · *ft*
 - [Trump courts union vote as Teamsters holds off from backing Harris](6456f393-cbad-4eb3-ad72-7c4453ae5217.md) · *ft*
 - [AMD signs $4.9bn deal to challenge Nvidia’s AI infrastructure lead](f00c0e11-b0dd-419a-a11a-f2cc586bba08.md) · *technology*
 - [Can a streaming underdog succeed against ESPN, Fox and Warner Bros?](3a53fcfb-ce33-4f53-b9ba-b5b3173824e7.md) · *lex*
+- [Nature-rich nations push for biodata payout](f93938da-353f-474b-ae1e-1e2645e26886.md) · *technology*
 - [And the FTAV charts quiz winner is…](e556007d-ec43-40c0-aef0-68eb75c7d26c.md) · *alphaville*
 - [Pressure to ban mobile phones in America’s schools intensifies](02e0f64c-08da-49ef-b3f6-f5673bdceb22.md) · *technology*
 - [German finance minister under fire for Ukraine aid veto](35913185-0bb7-4a5c-84ee-756623743d37.md) · *ft*
+- [How the lifeblood of trade bypasses the world’s blocked arteries](fa22d12a-9d14-4879-b3e1-97f0f9b72dc7.md) · *ft*
 - [The world can’t escape from a US economy that has lost its anchor](13a49968-ae9e-4cc1-8922-2ba2339e4aa4.md) · *ft*
 - [Estée Lauder issues gloomy outlook as chief Fabrizio Freda announces retirement](59cb5445-76d3-4d78-8ef2-1fd02874734c.md) · *ft*
 - [Beijing restricts trading data as foreign investors flee Chinese stocks](6e7a4129-d365-4905-8d9b-cc3f5ada5187.md) · *equities*
@@ -64,11 +72,14 @@
 - [Peanut Butter & Blueberries, Kiln Theatre review — odd-couple romance with a twist](00daa7e5-d42c-4a68-949b-b98203ba9346.md) · *ft*
 - [Antonio Pappano leads intense War Requiem — BBC Proms review](770b279b-a5d6-436c-8e8b-7624b976df23.md) · *ft*
 - [Why is New York shrinking?](6c490381-d2f0-4691-a65f-219fab2a2202.md) · *alphaville*
+- [Mike Lynch among missing after yacht sinks off Sicily](62573c65-6504-4b6b-8031-266a6a8b3830.md) · *technology*
 - [US crypto manager seals deal to push into European market](11bb0265-f952-4e10-925c-d51866fc16ee.md) · *markets*
 - [Chicago matters hugely for Kamala Harris](5977bb85-51ad-4205-8c42-2926c0a878e5.md) · *ft*
+- [All Points East festival review — local hero Loyle Carner shines bright](6558bb02-1b39-4152-ad9d-bf52ff2c8a40.md) · *ft*
 - [Carl Icahn hit by SEC disclosure charges after short seller attack](17e0e646-2b0c-4666-890f-8c9bd06aa908.md) · *markets*
 - [Financial bookie Plus500 continues to dole out the cash](11aa8695-8cef-497d-9485-7e1dffa44476.md) · *equities*
 - [The SEC dings Carl Icahn over disclosures](1a25114a-9d2e-46d3-a968-2b7ae8849ec3.md) · *alphaville*
+- [Life and Trust, New York theatre review — Punchdrunk-like tale of wealth and folly](172f596b-ed7b-40aa-98c2-70bc3c944567.md) · *ft*
 - [The yenmageddon short squeeze](4d9e55ef-bc49-4401-97b8-3f66af42617e.md) · *alphaville*
 - [Investors pile back into equities amid ‘full recovery’ in market confidence](399dd476-ef79-496f-a94d-b189d4ff5dd3.md) · *markets* (equities)
 - [Defence stocks’ wobble just a blip on the radar](fccfc33c-39ff-47cf-a7f9-f7eb0d8ee614.md) · *lex*
@@ -84,6 +95,7 @@
 - [FirstFT: Harris’s economic plans under scrutiny against Democratic convention backdrop](dbb93786-fd63-4437-bc8b-3588e2ef8b65.md) · *ft*
 - [Kamala Harris backs plan to raise US corporate tax rate to 28%](77841ed0-f2d2-4fea-a957-dd0b78a371c1.md) · *ft*
 - [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](03954569-3850-4372-98d0-4005e4e9dce3.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](0a5a4b79-96c1-47b1-bdbf-d5732e57fddb.md) · *ft*
 - [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](278ebeef-96d4-40c4-850a-969f804b1db0.md) · *ft*
 - [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](29733cc1-c426-4fd7-98f7-a2213c4ecf47.md) · *ft*
 - [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](2f035cea-b396-4e22-9d7f-ef4ea942c6cd.md) · *ft*
@@ -95,6 +107,7 @@
 - [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](7d831265-4ef4-4c6e-b652-ede922c8e0a3.md) · *ft*
 - [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](863ec020-8aa2-4d17-97ee-d65b1cbc024b.md) · *ft*
 - [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](8716ae88-10da-4fa1-9ffd-148fe7a8fd58.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](94e315f5-4b7c-43bb-be38-2828957f5434.md) · *ft*
 - [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](98d9640a-b58a-4996-963b-53ae6fcc0d43.md) · *ft*
 - [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](a7013011-5e89-4fb3-a5f1-9d555c2d801a.md) · *ft*
 - [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](a985e7e3-d056-4b30-8137-96235cfce863.md) · *ft*

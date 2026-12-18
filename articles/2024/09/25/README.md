@@ -1,27 +1,39 @@
 # 2024-09-25
 
-104 articles · [September 2024](../README.md)
+159 articles · [September 2024](../README.md)
 
 - [Starmer speech](b0e18743-aec5-4430-8be9-7162746e2019.md) · *ft*
+- [Transcript: Working It live — How to get ahead without burning out](c9b3ca1b-11d9-4b34-98d4-06d3aa29b8e0.md) · *ft*
 - [Letter: Tax implications of the PM’s clothes donations](4a73acbc-693c-4285-a6d4-7950a3c42526.md) · *ft*
+- [Letter: Wealth managers need a nudge to avoid this pitfall](bb46e14f-8f35-4c74-a09e-44a4111870d1.md) · *ft*
 - [Australian IPO market slumps to lowest since global financial crisis](cfc432df-0428-47a4-9144-a6fe315869c3.md) · *equities*
 - [My brilliant sister: an interview with Alice and Alba Rohrwacher](acd8a725-f77d-4db6-98dd-8c6245233e3e.md) · *ft*
 - [Letter: Remembering an architect for his teaching prowess](4a721fd6-3f47-4c37-93e0-c43dca722ad9.md) · *ft*
 - [Letter: Radical uncertainty — Keynes and the Fed chair](126197a2-5d3c-410a-9daa-55c87cee75a2.md) · *ft*
 - [Why Volkswagen hit the skids](f2f77b9c-6ed9-4d8b-908e-35bb9fc7e8ae.md) · *ft*
+- [China unleashes stimulus blitz](48315a68-0405-4ca7-bc2f-8703523a56b6.md) · *ft*
 - [Nuclear finance will rely on consumers’ stomach for risk](0608e36e-51cd-4ab7-bd18-62a536808536.md) · *lex*
 - [India wrestles with unsecured lending hangover](0665c6d4-9a24-4a5c-8bb5-82b57c1bb9c4.md) · *ft*
+- [Guillaume Lethière, Clark Art Institute review — artist brushed aside by history](b6c97158-3071-4480-851d-15f5e471d436.md) · *ft*
+- [Trafigura signals new era as gas and power boss ascends to chief executive](d26d21c8-68a9-4b6a-afd5-0d5aa8f27ff4.md) · *markets*
 - [The SEC needs to take action over penny stock listings](4d956350-1c55-4b6d-ab9e-18ac4944357a.md) · *equities*
+- [Letter: EU approach to carbon pricing is too narrow](a3beebf7-368a-4fcc-b941-c13dd00825a5.md) · *ft*
 - [European diplomats lobby UK over plans to charge VAT on private education](2f6b5c35-25ba-4d0a-96e1-3ae2c0f11b75.md) · *ft*
 - [The new-gen property developers rethinking London](332454f6-8faa-4ab8-a0d3-9e3001a6ca56.md) · *ft*
 - [The Spac trap has been reset, not eliminated](712cfa06-ff8c-4fea-848c-eaf1c5965458.md) · *markets*
 - [‘Can of Ham’ sale tests demand for City of London skyscrapers](1bbaa4fb-cabf-45e4-98da-a61014ac37ac.md) · *ft*
+- [Uber’s next act: taking on Amazon](7b503c54-ee5b-4413-ad06-580cdab531e5.md) · *technology*
 - [Military briefing: The intelligence driving Israel’s ‘victory doctrine’ against Hizbollah](15b81850-49ff-4ae3-ab2d-b81c0c019bca.md) · *ft*
 - [Britain’s grid battery storage record is maddening](13e8fd48-7320-4c60-9703-51d12268e868.md) · *ft*
+- [FBI probes whether Silicon Valley venture firm passed secrets to China](d94a5467-ebf9-4992-af13-3e71061707a4.md) · *technology*
 - [COP29 host’s own climate plans are ‘critically insufficient’, says expert group](8ca61260-743a-4e4b-8699-e937a07d7cfc.md) · *ft*
 - [Bari Weiss’s media start-up valued at $100mn in funding round](de999cfe-1604-41e4-9ba4-c2ad42cefb9c.md) · *technology*
+- [VW boss Blume under pressure to give up top job at Porsche](cc9bbd3c-4c4c-4c01-a94f-a045cf19b98c.md) · *ft*
+- [What investments can I use to limit my inheritance tax liability?](ba89710f-3c2d-4a62-9737-79ef72b96fc8.md) · *ft*
 - [Winner takes all in the Netflix adaptation of UK television](643b0bd2-fa13-48c7-a6a9-d6e1f34ba218.md) · *ft*
 - [The cult of St John](6ff7a99c-de76-4fe3-9b5a-5e654cfc638a.md) · *ft*
+- [Esma advisory group warns ETFs will be hit by T+1 move](b5033376-8de8-4d5d-9411-0879d1639b28.md) · *markets*
+- [BC Partners in exclusive talks to invest in EuroLeague basketball competition](ee46dd4d-ec64-452f-a219-918c9219a8dd.md) · *markets*
 - [Did this VC obtain trade secrets for China?](21d59507-a60b-43e8-82bf-14a9d570678f.md) · *technology*
 - [Aim shares face ‘cliff edge’ if UK axes tax break, warns Peel Hunt boss](206cc599-e0aa-4e88-969a-9ce8a98c64a1.md) · *ft*
 - [Combustion engine ban threatens ‘grave crisis’ for Europe, Italy says](5e7af8b4-d9cb-467b-a938-5e3e76db83da.md) · *ft*
@@ -32,51 +44,73 @@
 - [Uber calls for EU combustion engine ban to be brought forward](55f3df51-ed5f-436d-8d96-af7d629662ed.md) · *martin-wolf*
 - [The stock market can’t save social security](70cc8f91-d477-4233-886c-36f1fb143733.md) · *unhedged*
 - [A taxonomy of sovereign wealth funds](a65135e9-1fde-4aee-a422-b0d783c62e14.md) · *alphaville*
+- [China tests intercontinental ballistic missile in Pacific for first time since 1980](561d16ee-5dd5-4ee6-8c42-63372040b37b.md) · *ft*
 - [PwC average UK partner pay falls to £862,000 as sales growth slows](3fc151c9-333e-4173-99d1-7ae265525fb9.md) · *ft*
 - [Keir Starmer plays down significance of Storm Shadow decision for Ukraine](634dbe75-3b1e-4f65-8b7b-7367ee4ec4b1.md) · *ft*
 - [Nelson Peltz’s Trian takes seat on Rentokil board](15d26e0b-16ca-44b2-bd54-a7ca7199dc60.md) · *ft*
+- [Johnston Carmichael named top IFA for third year in a row](8ac302cc-8c9f-4b6c-a1ed-953d25ceb760.md) · *ft*
 - [US and allies call for 21-day ceasefire between Israel and Hizbollah](c2b1c75a-5cbb-418c-9092-9157192836af.md) · *ft*
+- [Keir Starmer reveals what needs to get ‘worse’ before it gets better](d819e38e-b9d6-4fc3-a564-8457d1cbb1d2.md) · *ft*
 - [Top German investor urges Commerzbank to engage with UniCredit](5563ed5b-48b8-46f8-b5ff-039504e20898.md) · *ft*
 - [Kamala Harris sets out pro-business economic philosophy in swing-state speech](79163805-f61c-4b74-899f-3fe09043556f.md) · *ft*
 - [OECD presses governments on fiscal discipline, ‘but not austerity’](5499fb7b-6657-435b-85b2-254ca9faf47a.md) · *ft*
+- [Keir Starmer loses winter fuel vote in Labour conference backlash](c692ca9d-2cd9-4094-87a7-e8c057918fb8.md) · *ft*
 - [Leapmotor jumps into Europe’s troubled auto market](af2c977a-1efd-4e2a-b702-df6efbfe70a6.md) · *lex*
+- [Russia captures more Ukrainian territory as Volodymyr Zelenskyy goes to US](20b6ef74-fb9f-4727-a60c-2dc4a58ffd29.md) · *ft*
 - [Tangy chicken parcels from London’s best Palestinian restaurant](c4a3893e-8a40-4a0e-9912-bb3a4eb6bbba.md) · *ft*
 - [Expansion of Wealth Connect scheme gets Chinese funds flowing](79992e4f-1bee-4b4d-98c2-742cab5cb65c.md) · *ft*
 - [Rightmove saga shows UK takeover system is getting tetchier](50a34923-7581-4eb3-8e5f-c5fabb2453b9.md) · *lex*
 - [Co-leaders of German Greens resign after election fiasco](fa34a217-298a-45cc-b819-245dc2c80707.md) · *ft*
 - [The end of the popular politician](90171f91-7d7f-4ff3-b733-763a228f5a43.md) · *ft*
 - [Russia is weighing the costs and benefits of retaliation](d60808e4-8b63-446f-aad6-044b205aa6c4.md) · *ft*
+- [Rockström initiative finds planet Earth in ‘critical condition’](f19070c2-18d4-4e9d-a4ca-f0b36ee92005.md) · *markets*
 - [Consumer rebound could delay Bank of England rate cuts, warns policymaker](89087080-120a-4b8e-b3c4-255106e28602.md) · *ft*
+- [Ludwig TV review — David Mitchell solves puzzles and crimes in BBC comedy-mystery](d1414ab5-3a8a-4e2d-bc4a-92af6e9516e2.md) · *ft*
 - [Industry season 3 review — a delightfully snide sendup of greenwashing](7294b62d-a7a5-4e09-8596-35a948d44a27.md) · *ft*
+- [Google files Brussels complaint against Microsoft cloud business](65567a16-434c-4865-9098-2cc8a0c76f68.md) · *technology*
+- [Provence’s renewed cultural cachet lures homebuyers](c1b86b56-1f9a-46d8-be7e-f4343c3ba894.md) · *ft*
 - [Keir Starmer struggles to fix morale at ‘weird’ Labour conference](483d6215-613d-45f5-b068-843b0303be51.md) · *ft*
 - [Rightmove rejects third offer from Rupert Murdoch-owned REA](9d91da8e-8177-40b5-8d44-5c1aee2b4e58.md) · *ft*
 - [Singers bring the Royal Opera’s ultra-minimal Eugene Onegin to life — review](2754ff19-461a-46ef-94ca-782d63b7a94f.md) · *ft*
 - [George Benjamin: Picture a Day Like This album review — impeccable precision](10cc3085-7824-4e33-8e57-94874a562f45.md) · *ft*
 - [Michael Gove to become editor of The Spectator](63364731-3c65-40dc-a88e-8a06383078d3.md) · *ft*
+- [Legal challenges to North Sea oil projects gather pace after court ruling](92f89b2a-f71a-4307-bc6c-157c3feb6dc2.md) · *markets*
 - [Young Americans learn from Model UN to handle disagreements diplomatically](0e415c5c-e359-4b73-ab6d-4066af11c901.md) · *technology*
 - [Federal Reserve to cut twice more in 2024](947e80b6-f033-40d1-9922-1bdbc00e2a56.md) · *ft*
 - [Big Tech’s AI needs will boost US power plant wildcatters](7f357193-1963-4773-99d1-4cd8a7e06cf2.md) · *lex*
+- [Bridge: the key aphorism persists in defence — maintain entries into the hand with the long suit](96fb7f0e-17e2-4f01-aba6-f8220422373e.md) · *ft*
 - [Frisell, Downes & Cyrille: Breaking the Shell album review — trio jazz with churchlike tones](88b98afb-ba09-409a-a05e-c5e713e2ca02.md) · *ft*
 - [Vanguard plans fresh push into active fixed-income market](5a27bad2-0da4-4208-b5bd-b1b6c3d6b649.md) · *markets*
 - [Coriolanus, National Theatre review — David Oyelowo shines as Shakespeare’s troubled warrior](2cededd1-2091-4254-a1fe-257d9181cd87.md) · *ft*
+- [Skirted furniture that will sweep you away](dd13ca80-5b8d-411b-8bec-0c5f3ec76c60.md) · *ft*
 - [Send your rising stars to work elsewhere ⭐️](42497bc1-5879-4dd1-90b8-d492adac8672.md) · *ft*
 - [Amazon warriors at Dior, and Saint Laurent looks to Yves’ own wardrobe](37ff2f2f-4734-48df-90a5-bd14d5ff784a.md) · *ft*
 - [AC Milan in talks to promote war-torn DRC as tourist destination](da98944e-54c8-4e82-9d08-e82889416fb2.md) · *ft*
 - [Sophie album review — a posthumous tribute to a musical visionary](79e6546d-94a9-44a5-85aa-8c3c1fc14287.md) · *ft*
 - [Post Office probe into non-executive director involves bullying allegations](6dd9e924-bf5c-4ec7-858b-b393eabcfbe5.md) · *ft*
+- [It’s time for limited, mandatory testing for AI](8b190ef1-32d8-4196-9643-3396a44d3bcd.md) · *technology*
 - [Wizz Air says CEO is unlikely to meet targets needed to trigger £100mn bonus](9e171d02-a146-4ba1-b379-2d5cfce15f7e.md) · *ft*
 - [How Keir Starmer can take back control](736eeee7-990a-4957-97b9-fcd0985b9b1f.md) · *ft-view*
 - [Mario Draghi is wrong about European startups](731746f6-cf44-4b60-88ae-592a7fc58f17.md) · *alphaville*
+- [Flutter predicts profit will more than double by 2027 as US market booms](389afd45-a108-464e-abb7-a1572a440304.md) · *ft*
 - [Here in America theatre review — when Arthur Miller and Elia Kazan locked horns](ccbe41cb-ba35-404f-b4e6-74c241344662.md) · *ft*
 - [Vladimir Putin revises nuclear doctrine in warning to west](65e79a76-25ba-4400-9406-560b01b7037e.md) · *ft*
+- [OpenAI pushes ahead with for-profit plans and talks to give Sam Altman a stake](78b7e7a7-7428-4c5e-bfa2-0921c9d6cd25.md) · *technology*
 - [Meta unveils augmented reality glasses prototype ‘Orion’](29dbf49b-da1d-4dc1-804e-f3ebc6d68e77.md) · *technology*
 - [Masimo founder seeks $400mn payout after board ousting](7e0ab8aa-8699-403e-8857-34ef955ff798.md) · *ft*
 - [Britain presses Spanish group to bid for Harland & Wolff’s UK shipyards](53a0aed3-0791-4c29-ad50-5a706861ec6a.md) · *ft*
 - [Political ‘soap opera’ derails Australian central bank reform](9b452c6d-eed6-4647-b9bf-9e987c81ed19.md) · *ft*
 - [FirstFT: OpenAI pushes ahead with for-profit plans](1e338f09-a6be-4869-96cb-d71197ea008e.md) · *ft*
+- [Boeing’s supply chain shudders as workers walk and production slows](b8d1c444-d42a-4222-a955-8d2b7dd91d70.md) · *ft*
+- [Starmer and von der Leyen to hold talks on resetting UK-EU relations](d3aea135-f0a0-4d09-80cc-8e69dfa351bd.md) · *ft*
+- [US High School Economics class: Amazon orders staff back to office 5 days a week](cfd1b334-7fbe-44a2-88b1-b9139668f0a0.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](025847b7-1399-49c6-b62c-c97dfa7277b6.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](100a48fb-26a4-4678-bdd9-9e2d215bfcd7.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](163b0098-8f26-434f-ab86-7d518fd59075.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](1b0dd37d-f08e-4466-9563-76b957506104.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](202b9dd2-8785-4fdc-a42a-b62ac879368a.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](2113b4c2-c7d0-4aa5-87b5-8f52a5fb812c.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](263f2e95-35b1-4de7-9baa-82951b344d10.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](3edf7a27-e014-4e5c-8790-cf1d89ff8dde.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](434eb045-ef22-4e31-9da9-79a3899c03fe.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](443c7661-ea7f-482a-b0aa-3d5d04b0d6e9.md) · *ft*
@@ -86,22 +120,43 @@
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](59e30843-ec66-4653-8f99-fdf338bfb08b.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](646d50a2-7a95-4a7f-8f61-00fc857f263b.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](664b53e9-1ff4-4cba-8201-efbb98408e4f.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](6fb148b4-ae5f-4e98-bdf1-e5cff066a05e.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](70098b02-7897-412a-8bdd-236edb446ea2.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](744313c1-a9dc-4b1d-b719-27fff7773a40.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](77ad4949-adc6-455b-ac3a-589521641b30.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](7c5da4ae-6fca-4d1a-97d7-4c7c8b2ea5aa.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](7d64a8a6-1490-495f-b3dd-8b2d3030674b.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](7df5a806-9d87-4bce-923e-be7d0cfa33a7.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](7f5e631b-a62d-4b10-a26a-9c19300136f4.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](81e7a4d3-1b54-43c3-a39a-091dd703ec1f.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](866fbc5f-f880-4fb9-9a71-1c5fe043e4c9.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](88d47b91-687e-43ab-8e04-d6e6f4e8762f.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](8c4725d6-6438-40e3-a00e-c65e2db43ab5.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](8c61e8f6-ff63-4a54-aafa-db649048fb56.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](91507294-e305-4e4a-88b2-40efceda6c22.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](97bbe232-ff5a-45c0-a1b5-c23588ce3a2d.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](ab233f50-950b-482d-9d29-ae129f079976.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](b196b2ef-09c2-4c1f-bce4-619fe2700048.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](b8cef5c6-0148-413a-a664-a85cd569c3df.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](be37d359-29cc-4f0c-a776-fdd4138a66d4.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](bf081369-78d5-4b33-a457-8c2250e531c6.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](c563306f-9004-4a22-967b-23c1db775dde.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](c8134449-058e-4a5b-9be0-3d75e6ee69c4.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](cbfb398f-287f-45a9-9e61-2fc3a4ad6e63.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](cd1a0754-d57e-4461-b3c1-5e1676ec9c6f.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](d06ae42c-2046-4250-9cae-c2d9e54bd13d.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](d6724c43-acae-4bcf-8e6d-e7638d24406a.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](dfb9d0c6-dd94-4293-8d40-dbe927636fb5.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](e094cd9a-377d-401a-97db-8e05086cc6d8.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](eea6a854-2d3c-4719-8ee0-9144e5bc6c7b.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](efb3143d-64f6-45c6-909f-f23c86579ed0.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](f3b8408b-eff3-4904-b2b3-2f2f204c8ec1.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](f856798b-819b-458a-9084-1cc70b18d43a.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](fb98be7c-f6b8-477e-92f0-1543b27afefe.md) · *ft*
+- [FT Crossword: Number 17,852](cfe00c70-341c-4604-b9ff-0ee8207a7e22.md) · *ft*
+- [Letter: Try the Peter principle. It puts a limit on promotion](a7a086e0-e9b7-415f-83f4-646a96060cae.md) · *ft*
 - [Correction: Khalid Abdalla](9b35de89-fad9-4fb7-8fa6-c6f89e5e585f.md) · *ft*
+- [UK public awareness of military threat is ‘alarmingly low’](308a613d-8db8-4b6b-a19c-543b1b16af77.md) · *ft*
 - [Letter: Compulsory purchase orders worked in the past](6a9b92d2-e9d3-4bd3-8b0c-895c22614afd.md) · *ft*
 - [Letter: Actions to end the crisis of antimicrobial resistance](92670b8d-c660-4719-9127-5e68c6357247.md) · *ft*
 - [Letter: Time to treat early years childcare as an investment not a cost](8653d372-38c0-4443-ae05-2b9af18d57f5.md) · *ft*

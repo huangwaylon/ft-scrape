@@ -1,6 +1,6 @@
 # 2024-08-06
 
-133 articles · [August 2024](../README.md)
+137 articles · [August 2024](../README.md)
 
 - [Wall Street stages partial rebound after Japanese stocks surge](4afd94b8-5224-48c5-a0b0-65fc52cd238e.md) · *markets* (equities)
 - [‘Skateboarding is the fountain of youth’: Team GB’s 51-year-old rad dad](cebc54a9-114c-428e-95f2-81355304663f.md) · *ft*
@@ -87,6 +87,7 @@
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](05063755-3725-49fb-8e77-c9c90e6cc1c0.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](074e4df9-e67e-47c6-9ce3-541b3d36c14a.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](08911735-8417-4e8a-bd71-60e1e1eebe06.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](0f4b555d-bf02-4644-91c2-b0bf290b0695.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](10ade753-39c5-4f8d-886d-004252775c88.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](1297c23e-17b9-4123-bb1c-25fe0afd3a47.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](1393ae06-00ea-4059-b25c-62c9a82eb394.md) · *ft*
@@ -112,6 +113,8 @@
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](81c6cf4b-2a15-4aab-979d-64f8ebb2cea1.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](8b50e6e2-e520-40ef-88eb-a87d31207ffc.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](9740a98d-3d33-43bb-b3aa-0aaeb8e55e82.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](9afae16b-ecb9-4c32-a9e5-23562d0b398e.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](9f13353c-4a6c-495f-a998-4b3bbbf12506.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](a1ce4e84-888a-42a4-922e-e95c181f8206.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](a5b6f44a-4dc6-46d3-8e11-e90ce13a1d1f.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](a636ecb6-238a-4dc6-8412-7a1d1b5ded41.md) · *ft*
@@ -120,6 +123,7 @@
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](c7df553d-6f97-4a3d-be44-507eadea0129.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](cb6268b6-6061-49c0-afb2-1ac1f275dfb6.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](d6ea25c4-d6c6-4f53-8a56-871accc56284.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](da5a8f26-de4f-4abc-8943-b0d7e6a247d7.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](dbd12090-c6b9-464a-9d20-db1c88ebc8eb.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](e7d9868a-df74-4384-af47-de92cdb7ed7a.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](ea73d391-7af6-4937-bb48-53925f5e5874.md) · *ft*

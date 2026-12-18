@@ -1,14 +1,18 @@
 # 2024-09-21
 
-28 articles · [September 2024](../README.md)
+43 articles · [September 2024](../README.md)
 
+- [US High School Economics class: US economy is heading for soft landing, FT survey says](f456dad3-f1c0-444d-b955-b0d6d46e6384.md) · *ft*
 - [Philosophy class: He’s an Oxford-trained philosopher of war. CEOs can’t get enough of him](46a9b5b3-5441-44a1-8604-577b9aacf27e.md) · *ft*
 - [Investors hope US rate cuts will provide lift for emerging market debt](dd73b857-c545-4803-b7cc-314a2834e074.md) · *markets*
+- [UK to resurrect ‘industrial strategy’ in bid for global funds, says Reynolds](a1048a20-1a70-49aa-acf4-67db0d7d9759.md) · *ft*
 - [US High School Economics class: Why are caps now attached to bottles? Blame the EU](4e4244e0-c21d-4d3b-85d8-030f2e467d72.md) · *ft*
+- [US High School Economics class: US economy is heading for soft landing, FT survey says](1d096059-ae75-4173-a386-800bd1436eab.md) · *ft*
 - [Swamp Notes: Misinformation as a campaign strategy](c7c5dc81-0aed-477d-b5b4-8fa9532b70ea.md) · *ft*
 - [Private equity’s tax tussle needs pragmatism, not intellectual purity](2fe38876-d3c4-484e-95f8-72eff1816f31.md) · *lex*
 - [How fragrances are becoming the mane attraction](e65f64f0-a7c1-4fe3-8f77-5936b5dad76d.md) · *ft*
 - [Giorgia Meloni bolsters ties with Trump world](7df9fa4f-adf4-4af2-b6f7-a46211df828f.md) · *ft*
+- [Your next business lunch could be in the countryside](3ac273d6-33e3-421e-97a7-92e6041e2cc1.md) · *ft*
 - [Did the 1990s break America’s faith in democracy?](79461012-8bec-43d9-be24-97a6086d736f.md) · *ft*
 - [The maître d’ at the legendary Le Caprice tells all](99eb94a6-671a-4fea-88fd-241a2d7faef7.md) · *ft*
 - [When did we stop drinking at working lunches?](38c1c337-7d91-426c-840e-b607242f1ded.md) · *ft*
@@ -17,7 +21,10 @@
 - [What is the yield curve really telling us about the odds of recession?](e73831d9-1fdc-407d-ba34-fe46f4db2564.md) · *markets*
 - [Short cuts: a fast-track to Bhutan and skiing comes to Covent Garden](c81a88f6-efa3-4b86-9afa-557e344f5148.md) · *ft*
 - [The history of the power lunch, without men](67bf6d32-dc6e-4066-95ae-3dbcfaf1a0a5.md) · *ft*
+- [Victor Halberstadt, chair of the Bilderberg foundation, 1939-2024](d7a62f66-43d8-48b0-8802-c923d1fe3d07.md) · *ft*
 - [Britain and Germany are failing differently](573eba80-5304-415e-8418-1be9726da683.md) · *ft*
+- [Mont Blanc in a bonnet](be6bc4e4-c180-4e64-8514-7f1684d91cd4.md) · *ft*
+- [Playwright Alexander Zeldin on reworking Antigone for our times: ‘Art is a moral act — we need it’](c09d7639-075f-4814-b99c-7e8ca53649fc.md) · *ft*
 - [The mystery of Masayoshi Son, SoftBank’s great disrupter](424eb5f8-efb4-4fc8-b86a-0359f6fac9eb.md) · *technology*
 - [The uneasy marriage of art and money](7beeae0d-912d-4e74-8e3f-bd517358d648.md) · *ft*
 - [The Kennedy myth never dies — it just gets weirder](0c2969d9-096e-437b-b7a9-e5191bb675a7.md) · *ft*
@@ -25,8 +32,16 @@
 - [Politics class: Lib Dems to press Rachel Reeves to raise taxes on banks and wealthy](2b925191-fc68-4b00-a8ee-17573c07e519.md) · *ft*
 - [Transcript: Swamp Notes — Misinformation as a campaign strategy](7b4b080a-da38-48ec-b8ce-1eaf3bd07ac7.md) · *ft*
 - [Nike goes back to the future](b24a251b-148c-4d56-bdab-55265cadaff8.md) · *ft*
+- [Zelenskyy to push Biden for security guarantees to end war](615afa3f-0c39-4435-bcc4-b6e5827a904b.md) · *ft*
 - [HTSI editor’s letter: the great menswear guide to autumn](7a25be95-7e21-41fd-9f1b-0b31a4c0e6d8.md) · *ft*
 - [The centre holds in Ireland](f52f7c5a-c9be-4139-b82c-8cc94f262a23.md) · *ft*
 - [Bank of London to cut jobs as part of investor-led restructuring](d82a959d-5c77-4486-9245-2ab5993727df.md) · *markets*
 - [‘There are bad actors’: Trump’s nemesis fights to protect Georgia’s vote](530379a3-367e-44ed-8812-b27d1205fb86.md) · *ft*
+- [Perplexity in talks with top brands on ads model as it challenges Google](ecf299f4-e0a9-468b-af06-8a94e5f0b1f4.md) · *technology*
+- [Nuclear fuel prices surge as west rues shortage of conversion facilities](49b6bdf5-4e64-47e5-83ed-1d0384a76cf4.md) · *ft*
+- [Gordon Brown champions new funding push for global education](9b945a33-cdb1-4b8b-bcb3-02cc9b85ae5b.md) · *ft*
 - [Qualcomm has approached Intel about takeover bid](c434aa54-d3ef-45d3-a7f4-1d45f43133fc.md) · *technology*
+- [‘Battered and weakened’: Israel deals Hizbollah its worst ever week](b60449ab-d870-4b99-95c5-36b86d13d609.md) · *ft*
+- [French prime minister takes rightward tilt with new government](278f9e38-58e9-476d-b4a4-c56790aac536.md) · *ft*
+- [Elon Musk complies with Brazilian court’s legal demands for X](a5fb842a-2c57-48ad-bb57-349903300821.md) · *ft*
+- [Sunday Number 59: World Puzzle](22ddc1a9-64b1-48fa-b179-4f0cf0a25516.md) · *ft*

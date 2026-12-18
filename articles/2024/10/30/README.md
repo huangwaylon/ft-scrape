@@ -1,16 +1,225 @@
 # 2024-10-30
 
-12 articles · [October 2024](../README.md)
+221 articles · [October 2024](../README.md)
 
+- [Letter: A KGB gong wrong](c341eb56-3d7a-4c71-ab8c-a13b7c03226c.md) · *ft*
+- [Letter: EU must avoid quick fix to market fragmentation](4ada5bd7-ddae-4572-9c86-a0990510f19a.md) · *ft*
+- [Letter: Voting system is like reality TV, the sillier the better](db00402e-6df3-462f-b0cc-1710cb1d90bb.md) · *ft*
+- [Letter: UK well placed to woo data centres quitting Ireland](58558d93-24d1-4c2a-8729-86ed4926a921.md) · *ft*
+- [Letter: A threat to democracy? US voters aren’t buying it](bbbbfaec-f8cc-45fe-8d9d-006cbf0d4a82.md) · *ft*
+- [Letter: Digital spaces can be part of solution to young people’s anxieties](ba1d3bd3-3087-4217-b20e-55643542ad7f.md) · *ft*
+- [Labour’s first Budget in 15 years](3f2ad791-8a1e-4ba6-b654-2997d57e128e.md) · *ft*
+- [What’s at stake in US election? $250bn in taxes for corporate America](0d1c42a2-e65e-4fd5-9707-d87d45573609.md) · *ft*
+- [Bangladesh’s leader says ‘no place’ for Sheikh Hasina’s ‘fascist’ party](42e223c9-ade1-46a1-ac95-2c4f807b0c5c.md) · *ft*
+- [John Banville’s The Drowned — cold, compelling and seamlessly plotted](118a24c4-e1db-424f-b96b-35cc757821da.md) · *ft*
+- [Columbia Threadneedle closes standalone UK small stocks unit](0c676bb5-9f94-4500-9ed8-470a1754d6d1.md) · *markets* (equities)
+- [UK’s rising fiscal burden narrows tax gap with Europe](01f571ab-f3f9-45f4-9c61-4aafc78da21c.md) · *ft*
+- [Like Michigan, the US is neither red nor blue](89c4c432-53c7-4de4-8c59-47fa961cf520.md) · *ft*
+- [Japanese lift maker Fujitec explores sale to private equity](d237189f-d372-474d-981e-c1d3b32c3c8c.md) · *markets*
+- [Benjamin Button’s clues for the US economy](4550e8d2-a135-4c6c-b127-2f4d4d8e6263.md) · *ft*
+- [Nuclear fuel producer calls for more incentives to end Russia reliance](027bfca1-2295-4f3a-a6bf-13e10612e5d3.md) · *ft*
+- [Royal Mail couriers vote to strike as labour tensions mount](cc2bcffb-b035-40dc-ac3e-1afc8b4f6ecc.md) · *ft*
+- [Silent Hill 2 and the best horror games for Halloween](4386b1b5-58cc-4c1f-835e-fb50028f171c.md) · *technology*
+- [The life and tastes of Anthony Scaramucci](00a7b81f-b76d-461e-8e25-a4d68c3e2b10.md) · *ft*
+- [The cautionary tale of Goldman and Apple’s credit card](ede9f1fc-c1f5-4a2a-b2df-a182c6f9e922.md) · *markets*
+- [UK visa process for AI experts should be streamlined, says government adviser](4ec7a942-97c0-4e0f-9c9a-9fbec1506bbf.md) · *technology*
+- [How Arm could be the unexpected winner of the AI investment boom](80a1e79e-b662-40e9-9b41-6d1070f694a8.md) · *technology*
+- [Age matters when it comes to boards](699d5d72-e507-48ea-ace5-a31ad28ad2a9.md) · *ft*
+- [At your service: the holiday homes with a significant difference](f2566c5e-3a7c-4481-9d23-0c52c3e4b2bf.md) · *ft*
+- [Learn from those missed investment opportunities](4033f904-a31c-4bec-ac66-cb5c96203f91.md) · *markets*
+- [Standard Chartered to double investment in wealth management as profits rise](2b55d648-f227-4216-aaa6-4ef039b0f2a3.md) · *ft*
 - [Five frightening financial charts for Hallowe’en](8fdfd551-34d7-4e6b-8d91-89b404e56fc4.md) · *alphaville*
 - [FTAV’s further reading](2e8f7bf6-af61-4336-93ef-01b24a0e9c61.md) · *alphaville*
 - [Deficits, Donald Trump and the dollar](adfc4069-6c5c-4c12-a311-9ee3b19b2e32.md) · *unhedged*
+- [UBS reports better than expected profits](737dc4bc-9608-4610-a876-8ca438c0fd1b.md) · *ft*
+- [Volkswagen profit plunges 64% as China sales slide](b5d916ad-2fda-46cb-838a-070c092861af.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](031e7b33-cc18-4085-8c56-96de6f430030.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](0446e4f4-96cb-404e-921f-087926d21982.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](04480b2c-3879-47dc-b1ed-571b1cba1272.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](05a0414f-aac7-473a-8e7c-ab83412f572d.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](065dd665-6f89-4d66-ac3d-808bd1918ce4.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](07680e33-985f-43cd-96de-e21f917e3c43.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](094903de-cc35-4dd3-8f34-af49b6c177fb.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](0a0ceb14-cee5-4fdb-bbe2-eaa0a77042fc.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](1224d7c7-6cdf-42ea-beb7-b246dcfbef7b.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](150873cc-acc3-4f51-b54a-707a01454733.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](18e53c69-de2d-4503-a9c3-d94d86f0bba1.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](1a63f016-0b4a-4218-933f-3faeac73e6f7.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](1c3c3d7d-7a5e-430a-bd6a-765ef323f380.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](1c78829d-694b-489e-a4a4-23c33113c0f0.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](20d91c6d-2468-4125-93ca-9b1273f2884a.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](23d0df3f-d5db-4c17-a43c-33b970f7a957.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](29ec3722-7867-4d10-ae2c-a915e9d4d7b2.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](2ff72c31-cd53-47a9-8e74-b03d442a6727.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](31a15ebd-141f-4742-a783-8f51c199e59e.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](33d29725-31ed-45dc-8733-3adc32fa33ea.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](35dd85f3-cbe1-4eed-bef3-3baa99aef81c.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](370fc7e9-b840-43e5-ab32-763b45c74c66.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](39e7cad0-e56c-4dd6-aea5-4ae69544da39.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](3d132c49-7527-460e-ad9e-061c09c481e7.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](3f4e5712-fadc-4d0b-b5cf-71d83c8ec809.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](3fa245a4-6fbf-44fc-8a3d-debfe510b6ba.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](402eb64d-cd0a-4238-ac30-cf8e39aa723d.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](40e46331-0817-47ae-98cb-943dcf4c7cfc.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](4256c537-e139-4510-bc1e-90362ca7656d.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](452c3538-b10a-41a7-83ff-efb6d8866c94.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](4626c356-148d-4f1c-9cda-16bac2332a05.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](476502eb-66a3-4d3f-830b-56b8f60622f8.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](47e344b8-1740-45d6-a633-e4de8e10a280.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](485c9824-8174-4c22-b517-e7965d77d73d.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](497570a4-c140-416e-8812-87b3e8993078.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](50cec6f7-974b-4840-8cb5-f0f52700dfed.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](553eeedd-5788-4a96-9884-841db83341e9.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](5c043b36-d908-4f16-a56c-0acb0cbe0a35.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](5dfd170c-7bc4-4128-9aee-9dfb8e2049a8.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](5f072bb3-6ddb-45e7-a215-822d2eaf9543.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](5ffef8bf-b425-4d7c-b971-7dc0f7477a86.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](686def1b-59b0-4500-838b-e7ef2ed8271b.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](68acebc0-fac0-4ba0-85d1-3bd75cac0a88.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](6cee0d26-7196-42ca-ba0e-71f2c06981fe.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](70f1e3b0-22ad-45c3-ae61-d50528a63e36.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](72a08956-9da7-4a57-94b0-a946b168b0cc.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](7c223fca-6fbd-4cf6-8814-71b7b396c0a4.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](7d5d358d-a835-4a1e-b6da-1b5c9b2e620d.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](7e76d686-b3f7-4db3-ada5-390a66b35eee.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](803feef0-9b09-48eb-a5a2-c7ff9400a9cc.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](805a6883-28a7-4fca-9738-2589d9073c8c.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](823a9cfd-775f-4e9d-b2a0-a4172dc7e608.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](83af2374-1ed7-45e0-9ca0-9b09b7820120.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](85400397-3781-4bd3-933b-2b0e56d96c1b.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](89b03947-f7c4-4b44-9edf-16d62a724aea.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](8bc4d4e1-10a6-4ea4-ab2b-91a52640efaf.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](8dbc0060-fd4a-45f1-99b3-78f37fe09e23.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](92e42019-6472-4432-a543-f7f3f6e34707.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](9443ef45-c33f-4b44-ac72-213546dca8fc.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](96d160f8-f89f-4d27-b264-cb210b39765f.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](97a2ca03-ced7-4fe6-89ec-2eef4769e394.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](9850869f-3410-4ab8-829d-6eca7b648b98.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](98cdeb18-95fc-45cb-ad71-d4159224de3b.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](9a247834-5ef6-49b0-9b73-709fa58bc57a.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](9a5186c0-5d11-419b-90c2-005625b554ed.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](9d871d48-83f5-4960-8bdb-a9a29a8674d2.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](9e183f87-0a2e-4790-a493-fa141d4be374.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](9f080f96-95df-4302-b6b7-4e5ec59ee725.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](9f5bf41b-0720-4ba3-9813-ee4346e66ed0.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](9fe5eb0f-4d87-4a65-878a-df88fa9ac508.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](a1257b05-0fbb-4f0e-8c01-fa01ba7f4d57.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](a3a5964a-c5ae-49b2-bf06-664bc02fb2b4.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](a68f0d88-e8c2-4d1d-994a-711da94b11b8.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](a9fc0720-a333-474e-9a98-ca464aba3a27.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](ab6de031-f4af-4636-9c46-22726b636b97.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](ab7bd9b4-0015-4848-ad0f-8d405bf33b59.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](ad0f2886-2a56-4023-8109-da7003504151.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](af51ee18-232a-49a9-8cc1-9180928b1718.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](b408db6f-aba6-415a-bc69-1a2668499b18.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](b6a6423c-fb3f-4884-89cc-aba6fe764e6d.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](b79bf695-546e-4d8f-aead-6748e9dd7e52.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](b7cd6ab5-4d3b-4b2b-bea3-dbfa3d0aa0c9.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](b84ea148-4bab-4c86-9eb5-f9f30d3082b3.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](bb6a1892-4b94-4296-9b44-e5d87d009e5e.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](bc187308-7aa7-484f-9aab-5654e7ecf867.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](c0dcc019-60b3-40d7-be31-f91d91a63c0c.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](c6d7eb80-0514-4163-acc4-44826d1bcbdf.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](ca30c311-0116-4bac-b2aa-cc09df01ecd7.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](cea98762-16d5-4aa5-a39a-99be454f3113.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](d526343f-607c-4714-9753-3a78d0b925a5.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](db1d53dc-3274-4ce2-9744-943d6c4d555b.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](dcae9c5d-db80-475f-91c5-e04eb5377695.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](dd3878cc-096a-49c8-9296-02275da2cf2f.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](dded002a-5d71-435b-88a1-c74dd47f9098.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](dfb917c9-0278-41c9-83b7-1c29cd0434f6.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](dfeb0da0-e2d0-4b1b-9347-b292b5a5979d.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](e239c3bd-5523-4a16-9eff-80647a9de244.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](eab7799f-9951-40d4-9721-505181461090.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](ee3db097-c281-44c2-9a2b-119ff24ee2fe.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](ef2e2118-799e-4495-998b-c985b5905113.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](f139c1e2-5abd-43a2-aeda-c312c5012c04.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](f7723960-0178-4b03-932b-bbc96bd295e3.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](f9010c5b-49e8-48d6-ac89-589ffdb178e4.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](fa4e0ba1-b9b0-4ab3-8075-43660c43c6fa.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](fbcbe4d6-ca09-466a-97f3-73980a4fcb0d.md) · *ft*
+- [UK Budget as it happened: Rachel Reeves raises tax, spending and borrowing](fcf0656a-3f62-4fde-9c32-3407f6f2cb31.md) · *ft*
+- [Next profits poised to top £1bn for first time](d9b7d7e8-2630-45be-b59f-28ade2ed2195.md) · *ft*
+- [Hundreds of cosmetic goods contain toxic substances, says EU agency](be9d854c-9caf-461d-b612-80efaf438aa3.md) · *ft*
+- [GSK lowers vaccine sales forecast as weak demand for RSV jab Arexvy takes toll](ae1761bc-5576-4d18-9b49-b75814de747e.md) · *ft*
+- [Arizona’s proof of citizenship complicates voting in US swing state](38233d01-65e6-4247-aa7f-8b44272199aa.md) · *ft*
+- [Eurozone economy grows 0.4% in third quarter](c48b5946-29e0-4e92-bb08-d10d53f2a5bc.md) · *ft*
+- [Erdoğan has big plans, but the Kurdish problem keeps getting in the way](45d4a625-ba7e-450b-bc33-e08fd01592fa.md) · *ft*
+- [The best blushers of 2024](3d367ea3-d2b9-4546-a206-0185d04816a5.md) · *ft*
+- [Shares in weight-loss drugmaker Eli Lilly fall on disappointing sales](a1d132a5-1e5c-4c4d-95bf-13176cf1ec14.md) · *ft*
+- [Canadian official accuses Indian minister of orchestrating attacks on Sikhs abroad](732b6e93-b0ae-4051-bc34-3adb1a118f9f.md) · *ft*
 - [What if Boeing still becomes the junk bond market’s biggest ‘fallen angel’?](adfb9e93-fb45-4ce8-a1cd-15deec835cd1.md) · *alphaville*
+- [Higher than expected Eurozone GDP relieves pressure on ECB to cut faster](d138737a-ca3d-46fb-8e3b-84d47d3f9d55.md) · *ft*
+- [How Trump learnt to love big business](c04a4991-878d-4192-a6d7-c07c2fa18fa8.md) · *ft*
 - [Japan’s unfortunate political limbo](fe266148-8059-46aa-b7aa-893a4292e12b.md) · *ft-view*
+- [Steve Coogan is terrific in Dr Strangelove at the Noël Coward Theatre — review](9dd104d0-d58c-411e-87f0-8b1946042d71.md) · *ft*
+- [A bipartisan settlement on US immigration is still possible](4307f6e8-e3a1-4683-8aab-a7bf74e6ac55.md) · *ft*
+- [Genetic data debate pits nature conservation against tech innovation](eccd9336-76a4-428c-b051-f2d3dd9b5c14.md) · *ft*
+- [Revenge of the Tipping Point — Malcolm Gladwell’s long-awaited follow-up](6931f479-b00f-4f6a-839a-caeff40da56f.md) · *ft*
+- [Prada defies luxury slowdown as Miu Miu sales boom](e3b60aec-3533-4a03-b647-28dacd5ebb40.md) · *ft*
 - [Super Micr— oh no!](1408e215-4c39-4534-b6ed-5ac6e0508175.md) · *alphaville*
+- [BYD quarterly sales beat Tesla for first time](fcc2db63-fb5a-4ae3-ab05-b8136b5193f4.md) · *ft*
+- [The Budget in brief: what you need to know](a918030e-f026-4a9a-b256-896c0ca96c6f.md) · *ft*
+- [Donald Trump campaign attacks Democrats over Joe Biden’s ‘garbage’ fumble](9027384c-cf71-4a2d-befb-25b1af24c58e.md) · *ft*
 - [The OBR’s mean decision on quantitative tightening](efc9abff-1baa-4db4-b84d-54bcea55e0e4.md) · *alphaville*
+- [Third-quarter GDP confirms US soft landing trajectory](9e95f68d-219c-4e8b-ace7-82dd771ebf1a.md) · *ft*
+- [Harvey Schwartz and Peter Mandelson quit Bank of London board](b58bf715-b6a9-41d7-b08d-5a6dbf7bf595.md) · *ft*
+- [AstraZeneca China president under investigation by Chinese authorities](077d76ec-ce2d-460a-b6c9-1a429d8970cd.md) · *ft*
+- [Bridge: declarer’s excellent endplay enabled by poor defence](360a68ac-6d03-4ee3-a2f5-ff3e1c6e54c3.md) · *ft*
 - [Volkswagen will struggle to reverse out of this dead end](c7741a55-3e3a-4e38-983c-141034ecd7f0.md) · *lex*
+- [Ikea to pay €6mn to compensate for forced labour by ex-prisoners in East Germany](9a52657c-a995-43a0-8179-758144f48bbb.md) · *ft*
+- [Rishi Sunak accuses Rachel Reeves of breaking election promises on tax](2c805eee-f3aa-4ad6-b9e4-5f9b01a91487.md) · *ft*
+- [Brutal Budget is likely to stoke some upset](5719bf32-47c4-474f-8503-378099029c40.md) · *ft*
+- [UK Autumn Budget 2024: the chancellor’s speech in full](baed2255-1887-49e1-8afa-293dbef1c698.md) · *ft*
+- [Last Leaf on the Tree album review — Willie Nelson sings covers as if on a back porch bathed in a sunset](157c4859-fc79-4e23-9b18-b25d3176318c.md) · *ft*
+- [Superlative singing in La Scala’s Das Rheingold — review](f0dbd715-72fb-44a8-b230-232744555c68.md) · *ft*
+- [Daniel Barenboim and the Berlin Philharmoniker shine in Franck and Fauré — album review](6ba01ec9-f318-4d6e-8d8c-5752a3f7a064.md) · *ft*
+- [Glenn Spiro, the gem maverick of Mayfair](af7faa2d-f26b-4021-9fa9-882b76c7aca2.md) · *ft*
+- [US cracks down on Russia’s facilitators worldwide](7d5ed8ad-2251-47fc-835a-61f021fe12a2.md) · *ft*
+- [Will investors live to regret their pre-Budget actions?](19132396-c643-4066-a68e-c77f32398f2f.md) · *ft*
+- [South Africa cuts growth target as economic reality bites](e0a6165f-997f-4289-95d4-f25f34625917.md) · *ft*
+- [UK hits wealthy with raids on non-doms, private equity and estates](667a4d80-4fa4-402a-a109-ac913d9e6422.md) · *markets*
 - [Why it is hard to box in the wealthy on tax](fa029231-be25-4c6c-8ba0-fbcfc7bbf9b8.md) · *lex*
 - [Eli Lilly’s slip does not mean the weight loss drug craze is over](cd52416b-3ea4-44c4-a23c-dfb9307f9cd3.md) · *lex*
+- [Goodbye to low-tax Britain](edbbd587-636b-4900-9560-09399952342c.md) · *ft*
+- [Vapes to be taxed for first time in UK as tobacco and wine duty rise](b242b189-8c51-48b8-8e1a-a53b2c64f243.md) · *ft*
+- [Farmers with assets over £1mn hit by inheritance tax reforms](bbb5b348-120e-4e1a-b052-4e1da175ea20.md) · *ft*
+- [Reeves has made her choice — but success is not guaranteed](d50ec6dd-90e5-4a92-ad9e-ddc0439cfec9.md) · *martin-wolf*
 - [Britain’s Labour Budget: bold ambition, uncertain prospects](6acc4e73-138e-431a-8211-1c22ab4a4d62.md) · *ft-view*
+- [The NHS and education are big winners in Reeves’ spending plan](e2452251-3b26-4985-bcad-3a863af09634.md) · *ft*
+- [FTX’s engineering chief Nishad Singh spared prison time in fraud case](e0a29f18-90e7-47e9-bcfc-7ead0ec99f74.md) · *ft*
+- [Meta sees AI spending accelerating as earnings top forecasts](8ae0eea7-a4bd-4f5c-b448-c44899dfa243.md) · *technology*
+- [Microsoft Cloud revenue rises on AI boom but softer outlook weighs on shares](771fa4d6-9412-482f-af89-2200800f868e.md) · *technology*
+- [FirstFT: US consumers continue to spend, spend, spend](2890aef0-13fb-4514-8f16-5f9a8be56200.md) · *martin-wolf*
+- [US draws up draft Israel-Lebanon ceasefire plan](693a2d25-16ab-4e05-9133-84e196bcf62f.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](06a04088-5e1f-4c08-99bd-2586901e5484.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](0a0bb0ba-b2c6-4fce-aba3-37fb56d3100c.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](2923abf7-1c7b-48f6-af84-b23e17e8fa7c.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](2dde1ff5-e686-49e9-9a4e-221f352ed32c.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](3842fb93-73b8-42c1-affb-ad7e4f91a528.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](3a856b2e-3b7c-41b9-abc5-b8e1af558cbc.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](3bebc588-40eb-425f-b3be-10956a7564a7.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](3d3466f9-49b3-4c91-975c-5a7b8879606e.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](41113676-e3b3-497a-a3c6-5fdabed77ae9.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](47fd9bdb-4d00-45f7-bead-a7c74b74c7fb.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](4abf318b-c1a7-4602-bbed-25db9da00665.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](6e196739-e0db-4958-9717-66af095ae1b5.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](6f3520ca-0a42-4a2f-aa2f-b636dfd67c98.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](7243fec7-3c91-4362-a824-b34328e02d60.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](780e1d23-5ae7-49a3-8572-51c411e4850d.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](7ce2ee26-4dad-4362-8b86-17343cbee9ad.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](80a784a8-fd9c-487a-87d3-1a0bf4a9a4e0.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](a2451d5b-e9e2-4430-8c2e-099b32760c72.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](a3f9a4db-bdc4-414c-8e5e-18a9cc018b4e.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](a51d5a7f-6def-4457-8169-343eb9af8ff0.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](b4ddcf00-ba03-4947-b5b9-751ca2662d5b.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](c91edfa3-ec83-4777-95b8-b785b1309141.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](d23e478d-6360-465c-864a-896530329f51.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](d8021aaa-d050-4984-af9d-30b1f469379f.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](dc623dbf-9023-47a3-b80a-29f60f788707.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](dedf04aa-24ec-4f0a-90e7-7d92e894a554.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](e2df2158-4945-4ff7-9fda-ff74b4fd5781.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](f5bef8ab-2d9d-4452-977d-c6eaf36cfb10.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](fb1a795e-b8e4-4ce6-a756-f8e8bc56d903.md) · *ft*
+- [News updates from October 31: S&P 500 ends winning streak on tech sell-off; Apple beats expectations on higher iPhone sales](fda1234c-aa82-4299-9d11-7412f5386ec8.md) · *ft*
 - [Meta and Microsoft pass their quarterly sanity-check](e9d2c364-d059-4d29-83fd-6893505ea324.md) · *lex*

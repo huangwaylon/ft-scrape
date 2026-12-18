@@ -1,45 +1,83 @@
 # 2024-09-19
 
-68 articles · [September 2024](../README.md)
+126 articles · [September 2024](../README.md)
 
+- [Letter: Italy woos wealth creators, Britain drives them away](a8b9c405-ab4e-498e-b6f6-879279d4bef4.md) · *ft*
+- [Letter: What higher public investment would entail](cb4c17d7-deaf-4372-b12a-9e4a260cdb03.md) · *ft*
+- [Letter: PM’s wardrobe donation is shocking and cringeworthy](f8ae86f0-fd8b-4992-bbd6-7dee6820cd87.md) · *ft*
 - [Letter: CGT rise hits the landlord, renter and first-time buyer](c25bd6b1-aea3-47ba-a1d0-a0724238bab3.md) · *ft*
+- [Letter: Cuts in foreign aid leave world more vulnerable](c1292e33-e6ce-4740-a98f-9b001da357c7.md) · *ft*
 - [China’s growing military activity makes a shift to war harder to spot, warns Taiwan](3402d159-418c-4485-abb4-7e2155288d61.md) · *ft*
+- [Brazil imposes fine on Musk’s X after service returns](2133cca8-ff48-4e11-8ca7-bd35d69201c5.md) · *technology*
 - [Flash floods hit Central Europe as climate crisis grows](a1569299-4a05-4153-b04d-c4592a1a68cd.md) · *ft*
 - [London’s cocoa market blighted by ‘poisoned pill’](206876e9-685c-46a3-a953-b77490e16736.md) · *markets*
 - [Does the UN still matter? With António Guterres](86f416d1-7941-47cf-aba0-b99c0e62aaa4.md) · *ft*
 - [The Fed’s first rate cut in 4 years](4af41b8e-f3d8-4288-9f26-3ab36bd5cd8e.md) · *ft*
+- [La Roqqa: ideal for a late escape to the Tuscan seaside](4cdb2382-9017-40cb-9c9b-0b81d2ae9153.md) · *ft*
+- [The Last Dream by Pedro Almodóvar — a life in fragments](4194ffba-ec11-4901-aea9-3ff6314618f9.md) · *ft*
 - [Private equity is doing badly — however you measure it](490633f3-c612-44d5-b1e5-5c5a15865d4f.md) · *lex*
 - [India’s Hero to launch electric scooters in UK and Europe](e99653db-93a0-4551-928e-bf70887dc299.md) · *ft*
 - [Rightwing self-help guru takes São Paulo mayoral race by storm](8daaa1f0-c918-4485-9a8c-3ab101ed9807.md) · *ft*
+- [EU’s new competition chief: European companies must scale up for global fight](ad2db1a7-69e8-4369-9cf1-cc4896df4cc7.md) · *ft*
+- [Germany’s SPD looks to halt rise of far right in its Brandenburg bastion](abe4fc93-4438-44a3-ae2b-30e51e3fc444.md) · *ft*
+- [Europe’s great battery hope Northvolt fights for survival](b214a031-e975-4bb8-85b1-11a2252b71d7.md) · *ft*
+- [Dutch bank ING to ditch climate laggards as clients](56529549-ef9a-4cb2-b613-d2ba867a8e56.md) · *ft*
 - [Inside the Bank of London, the unicorn that had an ‘immediate’ need for cash](c09c34b1-a6aa-466f-b876-2607fd8a4f5f.md) · *markets*
+- [Private equity’s new mantra](6c9cb9b9-dcef-439a-942c-eaefd8ff1d6f.md) · *markets*
 - [Hong Kong regulator relaxes rules on sharing China ETF research](672ecb10-5689-4a61-a3ca-3bb7daf95c89.md) · *markets*
 - [Architect Leonard Ng: ‘Nature is beautiful, it doesn’t require design’](d8ca6ba6-ab66-43b6-ad00-a8a4425707ca.md) · *ft*
 - [Schizophrenia: the new drug set to tackle the ‘cancer of psychiatry’](427d37df-e2e9-4b67-87be-29f2a258de00.md) · *ft*
+- [America should think twice before replacing sanctions with tariffs](8d84f669-5c8a-4bf6-8e24-5474076f214a.md) · *markets*
 - [Australia’s exemplar for the world on building economic security](a743cdb8-3b7a-43ed-8da1-494fb97262eb.md) · *ft*
 - [London transport upgrades stall as financial squeeze bites](37a9acfa-0a78-433e-a671-f072465816b0.md) · *ft*
 - [The rise of the £900 football shirt](8104a31c-a743-495d-835a-7d9680b8071c.md) · *ft*
+- [ESG is dead. Long live ESG](47b334a9-69eb-4cd0-af22-6ad0b92c0ef6.md) · *markets*
 - [Why the Federal Reserve opted for the big interest rate cut](0f07990d-21a5-4dd2-8e23-6661f34fbbb4.md) · *ft*
+- [Keir Starmer faces backlash over early failure to disclose £16,200 in donor-funded clothing](ddb7600f-f417-4948-9e4b-8d666e15846f.md) · *ft*
+- [Tracey Emin on her body, her beds and her roots: ‘There’s nothing cynical about what I do — ever’](7de3971e-4723-4932-bb4d-7765aaeb1444.md) · *ft*
+- [Transcript: The Fed’s first rate cut in 4 years](2269351b-37b5-43bf-b6c3-f8acc2ba5f7e.md) · *ft*
+- [Transcript: Does the UN still matter? With António Guterres](ebd2949c-b65c-4c04-821b-0c738510839c.md) · *ft*
+- [What the EU’s new competition tsar thinks about Chinese EV tariffs](f115477a-db65-4dec-8717-330cdd0c3f6a.md) · *ft*
 - [FTAV’s further reading](868f408d-d4ce-4fc0-8292-4860ec96ad3d.md) · *alphaville*
 - [For the Fed, the destination matters much more than the pace](e04f765d-a5ef-4034-aadb-a63d4f3aecb4.md) · *unhedged*
+- [Tech’s climate cost and TikTok’s day in court](ead15a7b-a74a-47ea-bd71-ac5d8edab96c.md) · *technology*
+- [Speak your brains: CBDC edition](d21728f2-5be6-4494-9d77-7c03a518733a.md) · *alphaville* (markets)
 - [Next targets wealthier shoppers as focus shifts to ‘fewer, better quality’ items](dd46688b-0730-4083-8a92-0a6108f3db39.md) · *ft*
 - [Why has Sue Gray’s salary stoked unease and vicious briefings?](713f78f3-6a2a-4818-8cc8-b198edddbe82.md) · *ft*
+- [Israeli man charged with aiding ‘Iran-backed’ plot to kill Netanyahu](a177ba24-72e6-4481-b3ee-50e50eeff5d1.md) · *ft*
+- [EU carmakers pressure Brussels to delay stricter emission rules](354348b7-4a99-4e26-9791-ddf5930ff291.md) · *ft*
 - [S&P 500 closes at record high after Fed makes jumbo cut to US interest rates](51f3eb9c-18a2-4e3c-be7c-56b54ad20b82.md) · *equities*
 - [Close Brothers to sell wealth unit as it braces for motor finance probe](289dd9a7-3c21-44d8-9559-50b0fcb17f99.md) · *ft*
 - [Sweetings, London: long live the City’s last canteen — review](329d015e-a4b1-4765-b7fe-5b64e5983191.md) · *ft*
+- [Must countries choose between the west and China?](87c2edd1-0608-4785-893c-215e5a3bcaba.md) · *martin-wolf*
 - [Musk, Thiel and the shadow of apartheid South Africa](cfbfa1e8-d8f8-42b9-b74c-dae6cc6185a0.md) · *ft*
+- [Inside The Manner – a new hotel to call home in Manhattan](9b0e1260-d6fd-4157-9e80-191edcede69e.md) · *ft*
+- [Europe must not tie its hands in the fight against corporate power](cc4d2249-55af-4763-af7b-5a31cf254e2d.md) · *technology*
+- [Bank of England holds interest rates at 5%](b9080e72-a950-41b0-8c60-f5904826c970.md) · *ft*
 - [‘People are waiting’: US hydrogen industry warns over regulatory limbo](ce829034-1d43-4aec-9d37-41a0756bc2c3.md) · *ft*
+- [Lower than the Angels — a magisterial history of sex, Christianity and the meaning of marriage](fdaf0122-4180-4714-97c7-2c087c76fce6.md) · *ft*
+- [The Substance film review — Demi Moore turns on herself in lurid Hollywood satire](f5bb20b3-c2ce-46c0-bb50-92a8cf87d33d.md) · *ft*
 - [Oxford endowment fund boss Sandra Robertson to give up investment role](0f8e49cf-b4b6-4d29-8f38-beb608f18dd9.md) · *markets*
 - [Axel Springer agrees €13.5bn break-up deal with KKR](bba17373-e0bf-4100-b87a-2c9f0697766a.md) · *markets*
 - [Citadel Securities doesn’t want to be a member of the world’s most important club](8b498940-8f2b-4d8b-9d64-74affc7eeab6.md) · *alphaville*
 - [Titans’ AI alliance is a bid to dominate the next tech frontier](6ea5754b-86b7-4cd9-bfd6-96f8e639e281.md) · *lex*
+- [Hot property: five city homes on the market for around £2.5mn](b95589a8-c998-4a7e-9cc9-d4a53a308263.md) · *ft*
 - [Activists have fallen hard for dating apps. Investors shouldn’t](0fffc820-2f94-4173-8121-8628b94d3324.md) · *lex*
 - [Time is running out for TikTok in the US](3d9f9c8a-f2ae-4eed-80f1-6b1fff05e015.md) · *technology*
+- [Tunisia jails presidential candidate in pre-election crackdown](d1a0e7d1-aff0-4acc-b2c8-60ea72811fe1.md) · *ft*
 - [Lloyd’s of London appoints Charles Roxburgh as chair](92fdee42-d7c2-4270-8348-caac3eeac8e9.md) · *ft*
+- [Could North Carolina be in play for the Democrats?](3c4b76f5-d8ed-4799-8f9f-0578c05ed83e.md) · *ft*
 - [VW audit of Xinjiang plant failed to meet international standards](ae25a633-1c5d-4268-8f22-1ab55ed51a58.md) · *ft*
+- [AI risks making some people ‘uninsurable’, warns UK financial watchdog](9f9d3a54-d08b-4d9c-a000-d50460f818dc.md) · *markets* (technology)
+- [The Goldman Case film review — pulsing account of a 1976 murder retrial](a51681d0-b3f7-44e7-9e9c-a8a69b938fdb.md) · *ft*
 - [The Vourdalak film review — vintage vampire yarn delightfully skewed](6d0e4d32-ecc0-4f25-ac52-d960f46ed8b0.md) · *ft*
+- [Nigel Farage to give up ownership of Reform UK](c59b2f6a-ee36-4e68-8e92-15ad3af8014b.md) · *ft*
 - [BASF’s conglomerate structure can’t take the strain](c7d52ba8-ef4e-4d6f-b4c6-1faaa8c1b1e7.md) · *lex*
+- [Intermezzo by Sally Rooney — an engrossing study of the male psyche](59100255-ed50-46f5-bff9-425b0fd6e8a5.md) · *ft*
 - [Israel strikes Lebanese targets as Hizbollah chief warns of ‘red lines’ crossed](6fe85d73-ef59-4291-adcb-cf51c99428da.md) · *ft*
+- [FirstFT quiz: the week in news](1877cff4-fff5-437e-8287-a7f9c9bcb2f6.md) · *ft*
 - [Mining tycoon claims Swiss prosecutors acted illegally](bdebd579-1170-4716-9c55-2d720dc94836.md) · *markets*
+- [Glasgow’s slimmed-down Commonwealth Games provides blueprint for survival](722af677-abab-4598-b734-bb1df3a4f54d.md) · *ft*
 - [The solution to finding the perfect T-shirt? Design it yourself](43f6827e-6f6d-4207-9643-d6104fe24e91.md) · *ft*
 - [Labour is in danger of losing the crowd](80531668-2775-49b6-bb9a-7790ed152de3.md) · *ft*
 - [Life insurance becomes less boring with creative financial engineering](c4e5e032-9d47-4763-862a-19435f54279d.md) · *gillian-tett*
@@ -49,24 +87,44 @@
 - [Israel’s northern gambit: Netanyahu shifts war focus to Hizbollah](27b0a71d-04fb-499d-8737-23fc0218aef6.md) · *ft*
 - [Axel Springer top team close to making eight times their money in KKR deal](bac4240e-c153-49f0-996a-2aeb0dfe470f.md) · *technology*
 - [UK hospitals with potentially dangerous concrete to be redeveloped](9b765768-5bdd-4461-af14-2c0573275736.md) · *ft*
+- [Waheed Alli: How Labour donor’s largesse tarnished government’s squeaky clean image](b52ef8f1-c25c-43b7-8cd7-73f26e995fb9.md) · *ft*
 - [Federal Reserve puts on enormous party hat](c9e468db-387e-46a1-bdd5-13edc70c6fab.md) · *markets*
 - [John Paulson brushes aside Wall Street worries about Donald Trump’s tariff plan](0f42ddd8-eb51-4463-ad17-7d70b44f6beb.md) · *ft*
 - [Nike shares jump after sportswear maker replaces chief executive](7d8bda0f-eec8-4414-b76a-351f6fa6e0c8.md) · *ft*
+- [FirstFT: Wall Street titan John Paulson defends Trump’s tariff talk](5565a223-7db5-4251-a554-c31c15920478.md) · *ft*
+- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](1142f7fe-679f-428b-8a09-5472f64d8f2d.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](11f0656e-c02c-467b-bdea-cc2f273fc8f0.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](1db75ec8-1002-46f9-ae55-f312d52b8927.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](21fcd3b6-114a-4d33-8ff5-0498c9eb7bc4.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](2214c52c-3269-4ff1-b97a-a60e9840a150.md) · *ft*
+- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](23183fc0-7120-4246-8072-100c7eab1fc9.md) · *ft*
+- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](242f3f93-5227-4afe-a911-e7fc8e69a723.md) · *ft*
+- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](3d9dae2e-e3d9-447f-9326-7cb9f1725ddc.md) · *ft*
+- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](3e5660c6-d483-48d8-8cb5-c8b9066e7935.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](41588736-3c54-4d76-8dbb-1b55996a2744.md) · *ft*
+- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](4cde153b-bb75-4cbd-8389-622b7572caaf.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](567aad6d-646f-43db-8563-b0e4aa4300b5.md) · *ft*
+- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](5887e8b5-d122-4465-9698-89dfcb86e7fc.md) · *ft*
+- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](5da96a87-61b6-46a5-9a97-6639c119e9b7.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](6d90e0be-c98f-4ae3-ba79-a7eb63d2c25d.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](7fc73eca-2100-456e-8a82-e4c9a4229501.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](8edf3e68-9038-40a3-8ec7-090747fb78fb.md) · *ft*
+- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](8f961c11-84b8-4da0-b229-0d9809bc256d.md) · *ft*
+- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](9240f409-e5dd-4eb6-a77a-12fa804710ef.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](9b6823ba-39cb-4a6e-abad-e35961cd6c01.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](a304b7d7-5565-4d0a-a7f5-0c6e6c72fa0f.md) · *ft*
+- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](a3778881-4b9d-44f9-bc26-63e488f90e2e.md) · *ft*
+- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](af935e2b-77e5-445d-a7b6-e7bd02329ca5.md) · *ft*
+- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](af9d8514-379b-46b3-ba3e-84b643749470.md) · *ft*
+- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](b49c4f69-f97c-46d7-a2b4-9f91ace75054.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](bf2fb382-a3a4-40c3-bdda-abf79155f9ac.md) · *ft*
+- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](c27bd7d1-5108-4d74-a327-1d8ee8b0f045.md) · *ft*
+- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](c9861b67-a9f9-447c-a43a-df7505bf0e9d.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](cb158be2-9f0d-44a2-acef-6299bcba2649.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](cd0dc47b-2036-454c-bfb6-e2099e18b425.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](d7e0a905-cb78-44f2-a393-b1fbf9216fff.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](e70d699d-fc74-4bb0-a9ac-200ec950bf37.md) · *ft*
+- [Correction: Netflix](aebafddd-42cb-44bf-9307-3ab97251fb53.md) · *ft*
 - [FT Crossword: Number 17,847](a1e48a2d-7e14-415b-ad4b-c482327605e1.md) · *ft*
+- [UK consumer confidence tumbles in anticipation of ‘painful’ Budget](8d3c1ec2-361f-43af-bda7-68a45c0e4f1c.md) · *ft*
 - [Sri Lanka’s elite face voters’ judgment in first poll since plunge into economic crisis](9f6163f7-7da2-415c-883f-861c9d5480e2.md) · *ft*

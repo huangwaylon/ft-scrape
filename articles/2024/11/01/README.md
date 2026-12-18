@@ -1,12 +1,68 @@
 # 2024-11-01
 
-8 articles · [November 2024](../README.md)
+64 articles · [November 2024](../README.md)
 
+- [FT Crossword: Number 17,883](16ae3660-df1e-450d-a4e4-35e733a5272a.md) · *ft*
+- [Letter: A free pass to South Korea if I surrender? Hmm. . .](45608326-bc27-4358-b957-0bfa6313a985.md) · *ft*
+- [Letter: Spain shows Europe the way on low-skilled immigration](85573b15-df81-49b1-9e39-abf84c6b5695.md) · *ft*
+- [US says ‘Russian influence actors’ are behind viral election video hoax](cbc89d04-20c6-47c5-88a4-adeb302a0d3d.md) · *technology*
 - [Investors step up bets that US election will trigger market volatility](f611713e-51d4-492c-8e7a-d162e54bd857.md) · *equities*
+- [The Mars boss snapping up unhealthy snacks](c467dc20-9f7c-4520-90f2-19021599102b.md) · *markets*
+- [The Big Question: who do you think will win the US election?](33b3222a-f5e8-45aa-ac6d-00d66c4d2743.md) · *ft*
+- [Letter from Beirut: the many questions of war](4a62e6fb-5cb7-4818-8dd0-ca5369e73604.md) · *ft*
+- [Higher UK air taxes will not deter private jet customers, industry bosses say](ee08ab9e-7309-4e4d-9a7f-a479d36b4cf6.md) · *ft*
+- [South Korea weighs arming Ukraine after North Korean deployment](e7ca9021-1321-46c8-9b0c-2009a4c0dd50.md) · *ft*
+- [Trading lessons on US elections](cdeb79b5-3244-4c77-9541-20614818224d.md) · *markets* (equities)
+- [‘Known unknowns’, or how to plug the gaps in public research](97b40d39-003f-454f-9b0f-0187339f6adb.md) · *ft*
 - [Why simulation software is such hot property for Siemens](b1f9ba1d-2229-47f9-9411-dbe369e827db.md) · *lex*
 - [Should you ever buy a stock index at a record high?](57c39d18-a133-4436-8f99-e6bf9825a5e8.md) · *equities*
+- [US Space Force warns of ‘mind-boggling’ build-up of Chinese capabilities](509b39e0-b40c-41b3-9c6a-9005859c6fea.md) · *technology*
+- [Will Trumpism outlast Trump?](3ce7ceef-9135-45ab-a4f5-412ee5037da2.md) · *ft*
+- [EssilorLuxottica bets on glasses replacing smartphones as value hits €100bn](17bbc42c-543c-4535-9dbf-744b9010f7e4.md) · *technology*
+- [Donald Trump’s trade remedies reflect America’s troubled reality](c72fac7b-4b0c-4981-8bc8-8999bde17900.md) · *ft*
+- [Culture Chat: the bonkbuster world of ‘Rivals’](4e37f815-6f93-4950-8602-2d54a8099dc4.md) · *ft*
 - [Peering inside a (fiscal) black hole](2e327b35-df70-4df4-8369-b4a999a6ced8.md) · *alphaville*
+- [Spain’s deadly floods put spotlight on lack of climate preparedness](8cc115bc-62f6-4490-a018-d576966eb586.md) · *ft*
 - [FTAV’s further reading](af3cfd48-c0aa-41e1-b258-725bff0c3dd5.md) · *alphaville*
+- [Inflation vs consumption](377584ea-0a81-49a5-8d89-76a38f27d448.md) · *unhedged* (markets, equities)
+- [Low-volatility ETFs lose favour as investors jump to buffered peers](b477a5e4-39f9-4203-b528-a368640e608a.md) · *markets* (equities)
+- [Boohoo appoints insider as chief executive in snub to Mike Ashley](cf54d894-f419-4d2d-80cc-8d8da58b377e.md) · *ft*
+- [They fell in love… and opened a restaurant together](515d8607-7867-4d28-a74b-2f51a12c6443.md) · *ft*
 - [Silicon Valley super-spenders leave too much in the cloud](10a92439-14bb-4080-b47e-2b21038f0c86.md) · *lex*
+- [Diamond-rich Botswana’s ruling party loses power after 6 decades](b3c83635-9e0c-4483-b0ec-a36911dfa777.md) · *ft*
+- [Winning the US election could come down to this small Pennsylvania county](a716f8ee-dd86-4cea-9e52-dd4a7172a7fb.md) · *ft*
+- [US investment group Ares on course to raise more than $80bn](564cf157-fa6b-49bb-8ce7-13b5ae06fda3.md) · *markets*
+- [Charities, universities and GPs warn NI tax rise will hit jobs and services](8f95dc3a-12c9-42c8-a4fb-cee623aaebf9.md) · *ft*
+- [Donald Trump-aligned fund manager Strive jumps into bitcoin](c14574de-15a3-44b9-aca9-726fbe1bf4ec.md) · *markets*
 - [FTAV’s Friday charts quiz](20ccbb90-d299-4585-b443-17bbf18cea7e.md) · *alphaville*
+- [Rachel Reeves defiant after historic tax and spend Budget](9ad9661a-9f33-4793-b59e-372cdbac8070.md) · *ft*
+- [FT Weekend Quiz: Frozen, Napoleon’s exile and 21 grams](4e715839-d38e-48f1-a078-572c4ce92366.md) · *ft*
+- [FT Weekend Magazine Crossword Number 715](375d470d-5c26-4ac9-ae23-d567377b184a.md) · *ft*
+- [US adds just 12,000 jobs as hurricanes and strikes produce worst report of Biden’s term](53cc7aa0-075b-437e-ba29-cef3dcc78767.md) · *ft*
+- [FCA warns Crispin Odey it will take action after his conduct ‘lacked integrity’](b92bd944-2499-40ae-a2dd-8eaef1c9297d.md) · *markets*
+- [Poor nations are choking on debt — we must grasp the solutions](73fd6202-fed0-4e50-b373-206fc256bcd7.md) · *ft*
+- [Is Biden’s legacy dependent on a Trump defeat?](241df74f-611a-4cfe-8245-85a71cc80095.md) · *ft*
+- [Donald Trump says Liz Cheney is ‘war hawk’ who should face ‘guns trained on her’](5beac159-622a-4896-96ba-0d5dc0b7d21e.md) · *ft*
+- [How demographics can distort economic narratives](0bde0990-4959-4412-9266-82c37baeea14.md) · *alphaville*
+- [Contradictory October employment data will be brushed aside by Fed](16a2150c-78de-4f4d-857d-53d5338cc18b.md) · *ft*
+- [Labour needs to make good on its pro-business promise](862eafbf-b14f-42ef-9022-2c67b63bf572.md) · *ft*
+- [Investors warn of lasting ‘risk premium’ in gilts following UK Budget](ae73cfba-b9c4-4c5c-843e-d45ada55db95.md) · *markets*
 - [Meme coins’ unlikely rally turns gags into riches](40dee5db-eaba-4e51-82f6-a4c22dec3883.md) · *lex*
+- [Asylum housing provider Clearsprings’ profits jump on high demand](a9de3d15-140a-44e7-8e0e-9189b69e3bd0.md) · *ft*
+- [British grief](e54804a7-14ea-4050-b27c-fd67e3ed2954.md) · *ft*
+- [GB Energy gets just £100mn over 2 years in Budget despite £8bn pledge](82b83336-6c67-4188-8aa4-174285257322.md) · *ft*
+- [Interior designer Zeynep Fadıllıoğlu’s Istanbul](336f9844-83fe-4e6a-9e8b-aa38084a8a46.md) · *ft*
+- [Why are autumn colours more vibrant in the US than in Britain?](385fb4ee-ae03-482a-92c6-f195676bf785.md) · *ft*
+- [Live Budget special: How will the UK secure growth?](7bf65dd0-bf6e-4302-8be3-050f0e2e773e.md) · *ft*
+- [Europe can learn fiscal lessons from the UK on how to achieve its goals](85c5a072-d154-4172-8968-f26e0bf434d3.md) · *ft*
+- [Directors’ Deals: Company chiefs rush to sell shares](3333d990-d07d-494c-88ce-70360e433837.md) · *ft*
+- [Pubs hammered by ‘staggering extra costs’ from Budget](3ef01897-6c46-4411-9cd5-9754f581a9a4.md) · *ft*
+- [Some UK non-doms to pay exit charges on trusts after Budget changes](7a35c4c9-eca5-4b60-bf9a-956be2fb97ea.md) · *ft*
+- [Letter: When public speaking, it’s best to keep it personal](dd254a35-9e94-4110-894d-51a3244f640d.md) · *ft*
+- [Letter: Banking adage, nowadays applied to daughters too](49006bf8-d05c-423c-b378-405357392c54.md) · *ft*
+- [Letter: In authoritarian cultures everyone gets full marks](6d36d9fc-d5f4-4c26-96c3-4e6093141c66.md) · *ft*
+- [Israeli secret services make arrests after leak probe in Netanyahu’s office](bfa16784-02a6-4616-9041-a1a7c3362c58.md) · *ft*
+- [Letter: Kubrick’s black comedy on nuclear Armageddon](a6f48732-091d-449c-b47b-fc2a06555ac7.md) · *ft*
+- [Letter: How Gothenburg deals with its rat population](77a74fd6-ce9e-4fa6-beb0-3b91660626b1.md) · *ft*
+- [Letter: Adams and Jefferson and the last battle of the English civil war](9d330369-1ba6-447c-a3d0-065509f25030.md) · *ft*
+- [Transcript: Live Budget special — How will the UK secure growth?](effc3dd1-d01d-4577-a199-4d69b2143e9a.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-07-17
 
-197 articles · [July 2024](../README.md)
+199 articles · [July 2024](../README.md)
 
 - [Letter: How a box-ticking exercise could solve funding crisis](0598a30a-1440-40fc-b1fe-57ae8b74b8e1.md) · *ft*
 - [Letter: Bosses must be proactive in training staff to use AI](ee8b752a-ba3e-4ecd-9a1f-2964828a73de.md) · *ft*
@@ -16,6 +16,7 @@
 - [Island of riches: Taiwan reaps benefits of AI boom](bfdd0306-1235-4a82-b802-69be03f9d822.md) · *technology*
 - [Transcript: How much should a leader know about their team?](25d88828-d383-46c1-b98b-23d5e5722db4.md) · *ft*
 - [Former rivals back Donald Trump in show of Republican unity](c45ebdaa-10ba-4535-b2c8-48ea8baa3f35.md) · *ft*
+- [HMRC clamps down on abuse of tax-saving workplace childcare scheme](3ed097dc-4ddf-4864-a31e-0c90cbe3165c.md) · *ft*
 - [UK can adjust public debt rule to ease impact of BoE losses, say investors](04702b00-c6c4-4f49-9f68-c2776e4b8247.md) · *markets*
 - [Investors brace for £10bn of Thames Water debt falling to junk](33bf0dcc-d1c5-4869-ae0e-a709f43075ce.md) · *markets*
 - [What the City of London wants from Labour](28b5095b-0e92-444e-a214-9e12d8d403f5.md) · *ft*
@@ -30,6 +31,7 @@
 - [Climate tech explained: direct air capture](34666581-5d1c-4171-aac4-6cad19668c09.md) · *ft*
 - [Sceptical investors will decide fate of FTSE overhaul](f947e35e-b18f-47bd-9973-a50d259b712c.md) · *equities*
 - [Struggling bitcoin miners seek deals with AI companies](a3e02262-11ea-4125-a38d-b13dbb86767e.md) · *markets* (technology)
+- [The questions behind the Ozempic baby boom](bf52faa7-9428-450f-a1f6-69fde3fa4c51.md) · *ft*
 - [Climate tech explained: methane inhibitors](b8f53d51-967c-442b-a704-9dd395397530.md) · *ft*
 - [Brussels keeps pressure on France to cut spending despite political turmoil](9f2a3fdc-f91e-4e59-a4f1-f9b63f152d2e.md) · *ft*
 - [Bank of Spain vacancy leaves ECB missing a rate-setter](52b838e4-1e0d-466d-b8f2-820137ebeebb.md) · *ft*

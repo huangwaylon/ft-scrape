@@ -1,31 +1,44 @@
 # 2024-08-23
 
-94 articles · [August 2024](../README.md)
+124 articles · [August 2024](../README.md)
 
 - [Letter: A land value tax comes with economic hazards](c7287380-1b80-4314-949e-7c0630e914cf.md) · *ft*
 - [Letter: Rent settlement deal needed to fund housing](ec8cc0c7-1dee-49be-9319-d7bf69fe198d.md) · *ft*
 - [Letter: Big Tech is guided in pursuing net zero goals](4cb23f73-e0ef-403b-beff-dceb07826a43.md) · *ft*
+- [Letter: Cap in hand with €500](0dbc087f-0374-480d-8586-b57dc8e1612b.md) · *ft*
 - [Letter: Golden opportunity to realise boons of bitcoin](502b2965-a644-48a0-90e1-a80e971f691d.md) · *ft*
 - [Letter: Reeves’s CPI-plus formula offers a solid foundation](7ea82856-50b5-4425-83ea-e4905051b015.md) · *ft*
 - [Letter: Investing in adult education fosters better social cohesion](28e4278b-f5db-458f-8d06-d62aee742fd2.md) · *ft*
 - [Tim Walz rouses Democratic National Convention as he formally accepts vice-presidential nomination](40371e09-0e1e-4140-910d-81f10a4cc447.md) · *ft*
+- [Vista and co-investors lose $4bn in Pluralsight restructuring](cfbc4e2c-5205-4698-a50c-7264b69b3db7.md) · *markets*
 - [Grenada triggers ‘hurricane clause’ to suspend bond payments](06bdabb2-2abb-45ab-9ee4-94e1c328598f.md) · *markets*
 - [Transcript: Culture chat — ‘Alien: Romulus’ all horror, no guts](2284fe11-af8e-4c00-99da-d3183714a753.md) · *ft*
+- [How Lidl accidentally took on the big guns of cloud computing](08eb1b45-91c2-4312-9d3c-ac5e4e557278.md) · *technology*
 - [The foreign powers competing to win influence in Africa](a811400c-6c1f-4970-b1a9-4e9d28efa62e.md) · *ft*
 - [Is this the ultimate running-club app?](7c5e1017-500c-4602-a248-c092d8fe8d35.md) · *technology*
+- [Investors’ expectations for European inflation fall to lowest since 2022](284d893b-d4fb-4628-a526-5feb2768c14e.md) · *ft*
 - [Tory leadership hopefuls must face some hard truths](72c2737d-169d-4bfd-b2cb-742851c16612.md) · *ft*
 - [Robeco starts ‘strategic hiring’ ahead of entry into ETF market](a587b28e-dbf9-4344-8e12-61c438381a8b.md) · *markets*
+- [How to stay curious while avoiding distraction](40bdb366-101c-453e-927d-d6901def2a47.md) · *technology*
 - [London landlords leave the market in increasing numbers](0180e4a1-618f-4b6a-a05b-bda25b9694a1.md) · *ft*
 - [Can UK industry make carbon capture work?](2c2ccaa2-bbbc-4e32-adb8-6939dbd5f78c.md) · *ft*
 - [The casting director driving inclusivity in fashion](ff0caae3-1f01-43ad-9f93-09eb61570bb1.md) · *ft*
+- [Nigeria flies into storm over purchase of ‘state of the art’ presidential jet](7cd0bb4a-8b55-4491-b094-fb83997de636.md) · *ft*
 - [Are US manufacturing jobs worth fighting for?](b072955b-4ad5-4fe7-86b2-a975663e561a.md) · *ft*
 - [The cheat’s guide to looking effortless](2c8224bc-ced4-419e-9d83-8aa87fe3e495.md) · *ft*
 - [Five of London’s best Caribbean eateries](a9f7fd51-ad1f-4971-8f4b-1dfcc608b03a.md) · *ft*
+- [FCA chair accused of breaching whistleblower’s confidentiality](8bb36625-0df3-40cf-95d7-095de4f30fdf.md) · *markets*
 - [Escape to the garden shed — and ‘a feeling of somewhere far away’](d7b76d53-64cf-48c5-a93b-f69014b875d0.md) · *ft*
 - [Will M&A in Japan ever be the same?](eb07a372-5847-4685-82dd-24be219c6038.md) · *technology*
+- [Rise in streaming puts value of sports rights at risk, warns Netflix F1 show’s mastermind](628c8ed1-6a92-49a3-843e-06c93411936c.md) · *technology*
 - [Overblown legal risk may create chances for a steely few](fc417a3f-2570-4882-9200-5dfa0a836e53.md) · *lex*
+- [New Labour MP is biggest landlord in House of Commons](6a317b97-8f76-46a1-af4a-ee48f5d32224.md) · *ft*
 - [Ukraine is the victim in Germany’s botched budget debate](b0dcc7a3-89d4-4e9c-a6e8-046d58380844.md) · *ft*
 - [AI-powered coding pulls in almost $1bn of funding to claim ‘killer app’ status](4868bd38-613c-4fa9-ba9d-1ed8fa8a40c8.md) · *technology*
+- [The Harley-Davidson boss caught in an ‘anti-woke’ squall](bf37e875-32ac-4b2c-926e-54226e104cdd.md) · *ft*
+- [Sherwood actor David Morrissey: ‘What’s it like to be someone else?’](436f3fcc-17a5-4fcc-baa4-c8af7f16ea26.md) · *ft*
+- [Culture chat: ‘Alien: Romulus’ is all horror, no guts](9e2eebef-cf0d-41ea-96cf-19220e8df963.md) · *ft*
+- [A soft landing at Jackson Hole](821a5eaf-b111-48f4-8d72-424643e1053c.md) · *ft*
 - [Sweet Norwegian rate release coming, according to Goldman Sachs](0dbab174-ff0a-4d19-b45c-f650bc1b820c.md) · *alphaville*
 - [Bank of Japan governor Kazuo Ueda warns global markets are ‘unstable’](b168bb8d-227d-479a-81a4-93d07d6bf4f1.md) · *markets*
 - [Transcript: A soft landing at Jackson Hole](ccbd7ef2-9d27-481d-9a5b-d1e0ceb10207.md) · *ft*
@@ -35,13 +48,17 @@
 - [British household energy price cap to rise 10% from October](1ade5b8b-b96c-45ae-9a8b-5471806b71ce.md) · *ft*
 - [The myth of deglobalisation hides the real shifts](7235be44-0b17-48df-a86e-bdbaf0f597a0.md) · *ft*
 - [A culinary guide to Chiang Mai](2ccfb77d-3645-4330-a112-8b289a1c88db.md) · *ft*
+- [The HTSI summer motoring special](3b87a44e-c121-43ec-857e-280c5214d9ea.md) · *ft*
 - [Reader Q&A: Lessons from 2017, Labour’s recipe for re-election and Reform’s potential](dec520b5-9af0-4af9-8b1b-976561fa488e.md) · *ft*
 - [A watchmaker and a racing driver get into a Gullwing](25f2f8d4-5213-4517-8ff2-ed4f53939795.md) · *ft*
 - [The Big Question: has tipping culture gone too far?](1bd128a7-c321-4eac-ae67-38fedb8ef8f2.md) · *ft*
+- [Weak underlying inflation in July a concern but BoJ still on track for normalisation](ca7ae758-75e5-4353-adf5-5eb4627a2985.md) · *ft*
+- [Private equity firms see opportunity in Canadian bid for 7-Eleven owner](5a4709fc-82a6-450c-b078-fab838b570e5.md) · *markets*
 - [World’s largest uranium producer slashes production target](240af090-8684-49dc-a85e-20b535d62dda.md) · *markets*
 - [Japanese chipmaker Kioxia files for Tokyo’s biggest IPO of the year](4fdc9030-dcde-47b1-a0a0-72e502ead799.md) · *equities*
 - [UN confirms first Gaza polio case in 25 years](3174f177-7d42-4197-b468-8f879422e20e.md) · *ft*
 - [‘Lipstick effect’ helps UK beauty sector glow](763a6a5a-c8c2-4f80-903c-8fca5534634c.md) · *ft*
+- [Ask Shrimsley: Should I ‘qwit’ Twitter?](86bd1af6-6422-4d1c-94cd-275f85ef71aa.md) · *technology*
 - [Emmanuel Macron meets political leaders to decide on French prime minister](291e08ea-7288-4af6-a703-6c0ce97a40a9.md) · *ft*
 - [FTAV’s Friday charts quiz](4ff97b33-8b23-4a88-80fe-e85d21a0080d.md) · *alphaville*
 - [Jake Sullivan to make first China visit as US national security adviser](6d2bb2d7-d948-46e1-8ea7-a2915fa52fdb.md) · *ft*
@@ -64,6 +81,7 @@
 - [The defanging of US watchdogs](c372fe1e-5074-42e1-a7a9-728cbbe063ce.md) · *markets*
 - [UK election betting suspects will not face most serious charges, says Met](b80a93fc-dc8d-46d3-afcb-beeb39f9c33d.md) · *ft*
 - [Unlocking the secrets of New Zealand’s super-duper sovereign wealth fund](b6bc18f8-e595-4c82-bc08-6e177d12817f.md) · *alphaville*
+- [Jay Powell says ‘time has come’ for US interest rate cuts](9a91b649-a701-4cc0-a0c0-3ab0b7be214d.md) · *ft*
 - [Cancer care waiting times triple in England since 2012](ebc05420-4081-40a8-82b0-eff531f5cca6.md) · *ft*
 - [Maths education is failing UK students](c2c0f389-324f-412d-9e16-ba6d3031dbb1.md) · *ft*
 - [US threatens sanctions against countries hosting Russian banks](7d6a40c5-fa19-4cd0-a214-d6deef53bae7.md) · *ft*
@@ -72,27 +90,39 @@
 - [The astonishing metamorphosis of Kamala Harris](a5438880-1ff0-4d17-908d-76b1c24eda74.md) · *ft*
 - [Big Pharma has big asks when it comes to investing in the UK](a7da4a2c-c338-47b3-8e2b-a84cdd9b240b.md) · *lex*
 - [Direct Line accounting error led to ‘miscalculation’ of solvency measure](691b181f-0fd4-4127-85df-0ccea98c02d8.md) · *markets*
+- [Thoma Bravo’s RealPage accused of using algorithms that drove rents higher](20362015-5f2d-43ef-af9f-b68fa53a135b.md) · *markets* (technology)
 - [Central banks are no longer batting on a sticky wicket](74f94bce-c933-4100-b764-ceed01d44add.md) · *ft*
 - [Keir Starmer tells Xi Jinping he wants closer UK-China relations](c2fd2a45-bd2e-4bc6-b3a0-65e535782bf7.md) · *ft*
+- [London Metal Exchange trading floor faces renewed threat as Societe Generale departs](2295b889-c454-4af3-a6a4-b89ec8ee7c3e.md) · *markets*
+- [Bank of England’s Andrew Bailey says inflation risk is diminishing](3542f152-a8a1-45c2-b94c-0197c7b247fc.md) · *ft*
 - [A new garden ‘room’ for Wollerton Old Hall](8175841b-1911-46b0-a347-96e404c2d816.md) · *ft*
 - [Developers of controversial UK regeneration project ‘reluctantly’ agree to renegotiate terms](f2e764b7-fdc4-44b3-b8f4-24ad011713ee.md) · *ft*
 - [‘The eagle has landed’: how the world’s second-largest diamond was found](51e1647c-bec4-4310-8b96-53bc3e70f3b2.md) · *ft*
+- [Crypto investors warned over latest HMRC ‘nudge’ campaign](3523e8ef-47c3-4591-8ce9-ea641acb045e.md) · *markets*
 - [Stockpickers: Contractors rebuild infrastructure and balance sheets](3066a3a9-7d10-44a7-a924-42857f782ea5.md) · *ft*
 - [Directors’ Deals: Peltz banks gains from Unilever](c68871c7-c4d8-4228-88b4-49bfa5a59b12.md) · *ft*
 - [Market volatility looks more likely post-Jackson Hole](65c802e6-9c47-4a79-9137-f5cadb80f62b.md) · *ft*
 - [Jay Powell gives strongest signal yet of September rates cut](82401411-7a66-4197-98e3-9ca53ddd8308.md) · *ft*
+- [Nestlé returns to its own ranks for new leader charged with revival](87b2a568-d1a6-4e33-a212-e365ef6e1b71.md) · *ft*
 - [The mainstreaming of moderation](e3010b66-6584-419d-8f69-97be398f4b02.md) · *ft-view*
+- [Mike Lynch and the tragedy of the superyacht Bayesian](4fd5e35f-e3e4-4b7f-8ba7-c13d505d7c42.md) · *ft*
 - [Kamala Harris tries to rebrand the Democratic party](97f4a66b-6ed3-4712-bdb2-d642a9e9da79.md) · *ft*
 - [The time has come. This week in central banking](83bb815c-461f-4010-8e00-1cd63f6f159f.md) · *ft*
+- [Letter: Commercial property is an attractive investment](7967f0e9-a580-45a9-bd34-f14430d04505.md) · *ft*
 - [Letter: Constitutional monarchies still trump republics](daca5aa0-fa81-4b0b-b930-3b63fdf63696.md) · *ft*
+- [Letter: National pride is small beer compared with taste](618199b5-7bf3-44fd-8948-c47689847b75.md) · *ft*
 - [Letter: Support for parents holds key to better exam results](038ff30e-4b5c-4ce2-b19b-69ad5e7bf25b.md) · *ft*
 - [Letter: Resort where disaster drills were all-inclusive](e7ffd9c3-58c2-469c-8446-dc8cb0a869ac.md) · *ft*
 - [Letter: It’s not just butterflies that are aflutter over buddlejas](e6986bb5-8246-4ce2-91ec-9cce2dbc2556.md) · *ft*
 - [Letter: US immigrant integration offers paradigm for UK](4a997e30-2371-4b87-9631-ec9c995360aa.md) · *ft*
+- [Letter: Bogus motorbike claims are hitting premiums](e20b2080-6928-42e1-a9d0-6d45ad074de3.md) · *ft*
 - [Letter: Gatsby showed the dark side of white trousers](ad25c3d4-520b-488d-b10a-b07464eb17d6.md) · *ft*
+- [Letter: A wealth of evidence that family offices existed in antiquity](c0502cde-ccf0-4534-9707-54c1436f878b.md) · *ft*
 - [Swamp Notes: Democrats find a feeling at the DNC](69eeb13c-7b21-49a7-b2b7-0199d8772691.md) · *ft*
 - [The great Melrose cashflow conundrum](8c310bc6-5ab2-4b40-baf4-d7952ce45e0c.md) · *alphaville*
+- [Robert Kennedy Jr drops long-shot bid for presidency and backs Donald Trump](56a7e5a8-41d2-475a-99cf-1d2f3f969f0c.md) · *ft*
 - [Attack on oil tanker in Red Sea threatens ‘severe ecological disaster’](7f886279-fecb-4410-b402-fbf85b9411b1.md) · *markets*
+- [FT Crossword: Polymath number 1,297](8a77a071-c09f-4fb3-abf4-f67944e935d7.md) · *ft*
 - [FT Crossword: Number 17,823](56fa35a8-4297-4424-a077-dcc8948be8a7.md) · *ft*
 - [FT Crossword: Number 17,824](2d2ba0df-4de8-4981-bc2f-c5dc856c7982.md) · *ft*
 - [Lynch’s superyacht sank because of ultra-tall mast, says rescue skipper](551b0b6d-2121-4d63-9563-dcd67722c1e0.md) · *ft*

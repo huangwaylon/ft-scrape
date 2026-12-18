@@ -1,6 +1,6 @@
 # 2024-08-11
 
-35 articles · [August 2024](../README.md)
+39 articles · [August 2024](../README.md)
 
 - [Five destination hotel restaurants](91a45e76-0183-4b0e-bbc8-47eafc7cac69.md) · *ft*
 - [Local pensions need a hard shove towards Canada’s model](7a3e1203-27b5-4013-86f9-1b51788fee9d.md) · *lex*
@@ -8,6 +8,7 @@
 - [Gilt is good](e6b30c36-e2bc-4e18-a462-c1ae7d59bd6a.md) · *ft*
 - [Shipping chief warns of dangers of Trump presidency to trade](fc684104-375e-4d43-8428-1960d44a95b7.md) · *ft*
 - [Why I no longer crave a Tesla](27c6ce1b-071a-40d3-81d8-aaceb027c432.md) · *ft*
+- [Vladimir Putin to blame for Ukrainian counter-incursion, says Russian dissident](fa28b09e-3444-4d96-a1b0-23eea6fa5033.md) · *ft*
 - [Kyiv blames US aid delays for widening $43bn deficit](5a1a4a1e-9e1b-4ea6-b2f0-257651bac62f.md) · *ft*
 - [Viagogo in early race for 2028 Olympics ticket reselling spot](83aeeaf2-640c-4b4d-a3d1-93bd79b375d7.md) · *ft*
 - [Soap opera: designs to make your bathroom sing](b5586850-184e-4014-bf73-ea0a1d8201fc.md) · *ft*
@@ -25,10 +26,13 @@
 - [UN credibility depends on adjusting veto rights to match shift in global power](abf9a9bb-c88c-4faa-9a86-6ec500bcd5db.md) · *martin-wolf*
 - [Will US inflation data spook markets?](33d210f8-5853-4b4d-9249-691f245fac38.md) · *equities*
 - [Ministers warn UK riots will set back efforts to fix justice system](698261c2-e049-4619-9d39-a4e35e78845c.md) · *ft*
+- [Kamala Harris is more trusted than Donald Trump on the US economy](cf9a7c4d-3b82-4867-892c-f4f95daebbc7.md) · *ft*
 - [Iran’s president nominates former nuclear negotiator as foreign minister](b5c3b2d1-796f-40fb-b2c0-ead80c661dcd.md) · *ft*
 - [France uses Olympics home advantage to boost medals tally](1f77330a-5f12-474a-8f30-d9c2eaa25fb2.md) · *ft*
 - [Israel orders more Gaza evacuations after school strike kills 80](2b8332f7-46d8-4b87-ba90-a78aa573a01c.md) · *ft*
+- [Trump campaign blames Iran for hacked emails](6d1d589c-44b6-412b-9c75-64a48d4ef0c3.md) · *technology*
 - [It’s in companies’ own interests to adopt global sustainability standards](03eff634-60a1-498b-9e83-c950bdf59a28.md) · *markets*
+- [Week Ahead: Musk interviews Trump and a rush of economic data](90a7ae05-3193-441e-83a8-8208e2ce20d0.md) · *ft*
 - [Team GB suffer gold medal slump despite improved overall haul](49e29bae-e2a0-41ff-9b6f-b7ee8163fd8c.md) · *ft*
 - [Dozens of UK start-ups helped by taxpayer-funded loans in pandemic face closure](6a84f874-fef8-45b4-901c-ffed8e149392.md) · *technology*
 - [FirstFT: Biden administration’s manufacturing renaissance stalls](18c0cf2b-c4e6-4a99-a2f8-8a89a5613c9e.md) · *ft*

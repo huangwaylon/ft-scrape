@@ -1,6 +1,6 @@
 # 2024-08-04
 
-97 articles · [August 2024](../README.md)
+99 articles · [August 2024](../README.md)
 
 - [JD.com’s founder ‘still running’ ecommerce group from overseas](c4f1d63d-872f-40e3-aac9-e0b9481fc26c.md) · *ft*
 - [Resist ‘fake news’ but don’t exaggerate its power](3b99e024-c952-46f0-ae06-e3804ff3299c.md) · *ft*
@@ -25,6 +25,7 @@
 - [Western governments step up calls for citizens to leave Lebanon](f3532b67-bed9-4b8f-aa7c-95621899e974.md) · *ft*
 - [What might a Harris foreign policy look like?](4165b807-ea2c-4877-89e5-80c5b90c41af.md) · *ft*
 - [Fresh violence flares after dozens of rioters arrested across England](a3d0fa9d-31da-421e-960c-c1cddf707faf.md) · *ft*
+- [Kamala Harris set to name her running mate](47a58981-9ae9-4fe3-a9c2-5fbf3fa1b432.md) · *ft*
 - [US stocks finish sharply lower to close out global market rout](ef7198e5-44b4-47a0-86f5-a7bf9a34d76b.md) · *equities*
 - [Why are the far right rioting in England?](10e5356c-5bc7-463f-8401-e3fb314c9625.md) · *ft*
 - [Noah Lyles wins men’s 100-metre Olympic final by razor-thin margin](d4899a82-ad98-481b-b8a3-b7346a377c72.md) · *ft*
@@ -39,6 +40,7 @@
 - [Global stock market rout: As it happened](1dee721a-cfea-457f-b475-e8e6c75bc087.md) · *ft*
 - [Global stock market rout: As it happened](1f22ebf0-f1a9-450e-a1e1-725f5baa81a3.md) · *ft*
 - [Global stock market rout: As it happened](1fa62d89-d2f4-4078-bac1-6436a9fbeedc.md) · *ft*
+- [Global stock market rout: As it happened](29807e70-48d2-4677-ba6c-bd8d20d9392b.md) · *ft*
 - [Global stock market rout: As it happened](2acde168-1925-46bf-ac26-7438873d8837.md) · *ft*
 - [Global stock market rout: As it happened](315b6db7-8bcd-43a8-a5b0-9e3ec1b19c92.md) · *ft*
 - [Global stock market rout: As it happened](3396f0bb-06e1-48e4-9bcd-7e624801b414.md) · *ft*

@@ -1,28 +1,37 @@
 # 2024-08-28
 
-97 articles · [August 2024](../README.md)
+135 articles · [August 2024](../README.md)
 
 - [Letter: How no one considered FRS17’s real-world impact](c9962bb8-c7d5-4f93-b4a7-8deef067df96.md) · *ft*
 - [Letter: Early case of voter blues](b8632383-7ead-48f5-9a15-a4c505a3f117.md) · *ft*
 - [Letter: Successful two-state solutions are hard to find](dc370d66-936c-475e-92d4-65d4859e24dd.md) · *ft*
+- [Letter: Contradictions at heart of Swiss central bank policy](803d0d04-bfdd-413b-8fc7-1b49547f78b7.md) · *ft*
+- [Letter: Fisheries in low-lying African states most at risk](b4539468-2d63-4e1c-9aab-594eaa1fa464.md) · *ft*
+- [Judges hold back on sentencing due to chronic prison overcrowding](92601852-09ee-427f-837b-ec93005d1837.md) · *ft*
 - [Letter: Iran nuclear deal had a liberating effect on expats](5a451280-2657-46b6-9f9a-c9179f352497.md) · *ft*
 - [Letter: That trademark white suit](c66cabaf-64bc-4fbe-aba0-59a1ca364d20.md) · *ft*
 - [Transcript: What managers get wrong about Gen Z](dafc09b7-e01b-4820-92f7-41d1f7acd889.md) · *ft*
 - [Why the art of collecting has lost its lustre](382b6e88-c1ad-4382-8b0c-79e90dc31907.md) · *ft*
 - [IB Geography class: Asia’s ageing population could deliver a ‘silver dividend’](abf45030-ff72-4204-9d7e-b5dfd413421e.md) · *ft*
+- [Private credit’s ‘golden era’ shows signs of tarnish](03e96d18-5b51-4451-ad07-b44d52a219ff.md) · *ft*
 - [The US-China ‘cat and mouse game’](2825038c-b660-418a-81b2-aae99b294f23.md) · *ft*
 - [Half of EIB staff fear reprisals for whistleblowing, survey finds](e4d70553-ccf4-4f0b-8b45-eba6305e84e5.md) · *ft*
 - [Dimensional boosts active ETF offering in slow Australian market](258652b9-2552-4488-bd2d-adeb0d3e3ab5.md) · *markets*
+- [Guillaume Diop is dancing with joy](2e864f8a-eb7f-4864-8968-01ec02694abd.md) · *ft*
 - [Investors jump into US government bond ETFs ahead of Federal Reserve interest rate cut](a51cfbe0-0d44-4c20-aab5-2be37ebb71cb.md) · *markets*
 - [Artist Carl Cheng: ‘I’m not a guy that wants to be a celebrity’](2e1f4f27-ca6f-48dc-8b49-1f8edc4bf796.md) · *ft*
 - [Sing Like Fish — an appreciation of the glorious biological soundscape of the oceans](3d6d97a2-3620-40ed-8f47-55e6f9ef9c4f.md) · *ft*
 - [The disappointing Alzheimer’s decision is part of a bigger problem](7762094c-a86d-43ac-9ed7-fc74ead4c5c5.md) · *ft*
+- [Conservative law’s new superstar has a familiar name: Scalia](8943cfc9-4f68-4324-a48e-ce4d26f1de85.md) · *markets*
 - [Africa’s petrostates are missing out on the oil boom — and it matters](a7418b06-81f9-40a8-ac73-e92b16a1dadf.md) · *markets*
+- [Should I protect my business with a pre-nup?](97d0677f-7095-4f87-8067-0aa99ef6f051.md) · *ft*
 - [Is it art — or is it a chair? And do we care?](a901c127-1c1e-45e7-a2a0-7f8de637dfc2.md) · *ft*
+- [China bond bulls warned of bubble risk over debt supply](64382bae-3bf1-46bb-90b4-a6082be65de3.md) · *markets*
 - [Accountancy firms fight back against audit reforms](95f0df89-4b03-47fd-bfb6-3b9726a8c856.md) · *markets*
 - [BHP’s pitch after its failed Anglo bid is hardly copper bottomed](4da7cbb5-2c27-4a3a-b0c9-3e0aeb5a7aac.md) · *lex*
 - [Private equity charges into the NFL](3caa0bd8-65ff-469c-8a8d-1c127a10dad0.md) · *markets*
 - [Italy steps up clampdown on boats rescuing migrants in Mediterranean Sea](ada8343c-3783-4600-9726-9aba86f3e38a.md) · *ft*
+- [Tensions rise between civil service and ministers globally, study shows](5d8f1807-a045-43d5-aa30-b78561a2d68c.md) · *ft*
 - [How Telegram chief Pavel Durov miscalculated on moderation](357355e7-73a7-4bdc-9e0a-ee718cb66e37.md) · *technology*
 - [Transcript: Private credit’s ‘golden era’ shows signs of tarnish](06f125c3-8e01-4f3b-b28e-48438d09c4a6.md) · *ft*
 - [The US-China ‘cat and mouse game’](ed7d2910-395b-427e-ad67-b73e8d80cf90.md) · *ft*
@@ -30,17 +39,22 @@
 - [Past performance is a public enemy](a9b53d71-3bd5-43dd-80ac-399957614374.md) · *alphaville*
 - [What is greedflation anyway?](1db5d6e8-edd8-4b17-b890-51cce9a6e540.md) · *unhedged* (markets)
 - [FTAV’s further reading](8118ce8a-14d0-4a4f-88e5-dd2138742895.md) · *alphaville*
+- [Lego’s costly move to recycled plastic underpinned by surging profits](08abd746-dba5-494b-8cd9-7f646bdff86d.md) · *ft*
 - [Prudential reports stalling growth in Hong Kong](f1eee0ff-ebb4-42f4-ad24-e642c0b0639b.md) · *ft*
+- [Keir Starmer launches UK-German treaty bid in meeting with Olaf Scholz](b17f7cfc-f647-4fbb-9ffd-84590b59e1e1.md) · *ft*
 - [Keir Starmer lays ground for unpopular moves, though pay-off is uncertain](46ccd726-b9ee-488f-9cd9-b1bcf2637740.md) · *ft*
 - [Jamaica’s journey from IMF joke to star pupil is now complete](c228da7e-ed99-4757-89e0-3055cf8db9be.md) · *alphaville*
 - [Nine killed as Israeli military mounts large West Bank incursion](8b3a6085-99a6-4a31-aa20-d21aa7f9a5bc.md) · *ft*
 - [John Wood Group sells businesses after collapsed takeover bid](beda68e2-e33b-4e43-92a0-8caea014c6ff.md) · *ft*
 - [How to make your home perfectly imperfect](68fe7911-26d6-498a-b68c-f33915cfa3b0.md) · *ft*
+- [Bridge: declarer spins enticing yarn; mesmerised defender disappointed in denouement](51db49ad-06d7-45ae-a42b-5dba8b2bfc77.md) · *ft*
 - [Recipe: The apricot tart that turns teatime into a special occasion](c7621712-b628-4527-b476-940f8dd373aa.md) · *ft*
 - [Chinese mythology games breathe new life into Sony’s PlayStation 5](a4a23e97-39d6-44dc-96d8-42f5cbfc998f.md) · *lex*
 - [The UK stocks that show there is beauty in being boring](a6a2933e-2b96-4b5d-8a1c-7b6446ba4ee8.md) · *equities*
 - [Why Starmer can’t escape the politics of performance](d9302186-a640-449e-9022-9fe86732b5ea.md) · *ft*
 - [The rise of virtual power plants](001a20a9-9cf5-4606-ac5d-22dbf3bc6379.md) · *ft*
+- [Precipice by Robert Harris — consumed by illicit love, at a time of war](5b23f80c-ee60-470b-a01f-b852b8006d66.md) · *ft*
+- [Paula Rego’s tales of the unexpected](1af42606-3434-4bea-bdfb-85bcd77eb44b.md) · *ft*
 - [UK mortgage holders and renters hit hardest by inflation](5c383479-7c83-4db7-b75d-4f14c7f1c6a0.md) · *ft*
 - [Kamala Harris versus the media](b4b4777a-e188-458c-8057-a76cb8d2804f.md) · *ft*
 - [The US mortgage rate whiplash](57301a11-063f-42e1-adfb-b7b74ea177d6.md) · *alphaville*
@@ -51,38 +65,60 @@
 - [Spain blocks Hungarian train bid as ‘national security’ threat](c02d3f94-c56b-47f0-b82f-7b3c942e0a59.md) · *ft*
 - [This gold rush has staying power](237f1900-9527-4962-83f4-6f2fc2fe4efb.md) · *lex*
 - [Thames Water hits back at regulator with call for further bill rise](c50fe7e4-9849-4a6d-af26-9d41c7e07ca1.md) · *ft*
+- [BYD’s earnings growth slows sharply as China price war bites](743915a7-5994-48a3-80b2-13570570ccda.md) · *ft*
+- [Victoria Beckham’s fashion group reports smaller annual loss](d0ce7f1c-0033-404c-b1b8-b7b3fe3ca3a4.md) · *ft*
 - [Indian watchdog approves $8.5bn Disney-Reliance entertainment merger](47bbbfa3-f94f-4bd6-b775-99c531f016b6.md) · *ft*
+- [BCG admits it paid bribes to win consulting business in Angola](4fa338cf-bad7-4d12-8e46-3a0e5e1a321f.md) · *ft*
 - [Warren Buffett’s Berkshire Hathaway surges past $1tn market value](d1901cda-615b-4f5d-b364-02453807958a.md) · *equities*
 - [The new juju of Anjou wine](8eea9a40-34d4-4b89-9d4a-7c0f1cc60f68.md) · *ft*
 - [Is it getting harder to succeed in HR?](2c2fbd6f-d6cb-4f57-bab9-0eeba41c5db1.md) · *ft*
 - [These are not your average estate agents](0fe032fa-1e60-4ba3-9a67-75f7ee253778.md) · *ft*
 - [‘Obscenely greedy’ oil executives handed Swiss jail terms for role in 1MDB fraud](6c70d17b-4546-462d-9d86-99e1c50bf9cd.md) · *ft*
 - [Maritime chief warns of oil spill risk from stricken Red Sea vessel](4eed6eab-f5e2-4e79-b579-7884058c62c5.md) · *markets*
+- [Two Sigma founders step down as co-CEOs after years of acrimony](46b612ce-4431-4edc-9146-7a7e7de8fcaa.md) · *markets*
 - [Benjamin Bernheim: Douce France album review — full-throated singing](cb2d5502-cec1-40be-bde8-280c4e769259.md) · *ft*
+- [Joe Biden and Xi Jinping to speak by phone amid effort to boost US-China relations](3145b844-f88a-4e81-8985-0f5234b058ea.md) · *ft*
 - [City whistleblower sacked after raising China spy concerns wins £560,000](405e6067-920d-416f-b02c-54e0ebb9fe6a.md) · *ft*
 - [Lucian Ban & Mat Maneri: Transylvanian Dance album review — Romanian folk meets Brooklyn jazz](ff9a4f6f-0486-4701-a3ef-0fd8ac8c41b5.md) · *ft*
+- [Ukraine agrees debt relief deal worth $11bn](5f6f622e-8551-4d59-99a5-27359b89e02f.md) · *markets*
 - [EU investigating Telegram over user numbers](1f96e66d-00fe-46ca-9cb8-73e526125922.md) · *technology*
 - [UK to boost exchange trips with EU as pressure mounts for more youth mobility](c7fdd44d-8329-4004-a40e-ca0aaf3fa191.md) · *ft*
 - [For business, DEI should be an economic priority](9aa506a9-0ff2-49f6-8e91-17d2504f1b5c.md) · *ft*
 - [More than half of Britons disapprove of Labour government, poll finds](9efc94f3-bf38-45bd-a598-155e95168a5a.md) · *ft*
 - [The disappointing international response to mpox](c4fa937d-8a1c-47eb-997f-5ef860ca7460.md) · *ft-view*
+- [Ford changes DEI policies as conservative pressure campaign grows](1b317991-ef8c-4f1b-bcca-ff80ac68fa6c.md) · *ft*
 - [Brazil’s Lula chooses political ally Galípolo as new central bank chief](94dd3f2c-650a-4f60-a26e-418435d5d971.md) · *ft*
+- [Chinese officials struggle to build ties with Donald Trump’s campaign](0a0e9e46-a98c-48e1-98b8-5dda17528dfd.md) · *ft*
+- [Fears of rise in UK capital gains tax trigger selling ‘frenzy’](3328e614-661b-4b78-8841-9b56cc372a9b.md) · *ft*
+- [French authorities issue preliminary charges against Telegram CEO](750b2fe4-5a1f-4484-a193-bb23e1b6475d.md) · *technology*
 - [Nvidia shares fall even as revenue more than doubles](5ea817f6-fe45-4e1d-ae30-0f4e455285cb.md) · *equities*
 - [FirstFT: Nvidia shares fall despite blockbuster earnings report](6f53bfaf-695a-458c-8180-9d3183efd75f.md) · *ft*
+- [Patients on diabetes drugs less likely to develop dementia, research finds](604c8ed0-5031-487a-8e38-2835a8e7d83f.md) · *ft*
 - [Correction: Gwyn Jen­kins](e1b1772b-35ce-427a-9716-710e3268ed48.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](01179514-aaf3-4641-920d-c60885e43a16.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](04aa4da5-831d-47f3-b0b9-f61561de6418.md) · *ft*
+- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](05df36b3-ffb7-4922-bb96-04ecbd35ae3b.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](1b29154c-48c5-486f-8a00-4d7ff941d663.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](2f1b2ec8-4625-42da-a602-be963d946e31.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](2f7633f5-e31e-42af-af4d-cf387333931d.md) · *ft*
+- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](42078207-6cb2-45ab-93fe-65a57018bdf2.md) · *ft*
+- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](523efecb-c04a-44b8-8b9e-2b431041dacd.md) · *ft*
+- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](5758d863-9f83-4dd1-b3e7-c3914f9d3926.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](5d84a53a-ede9-4528-9740-b02d9e16926c.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](6a7157e3-e451-4086-90a3-39c5e49ff778.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](6aaef532-07bb-4f53-af7c-9b27aed3028b.md) · *ft*
+- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](6b3fe8d9-c036-4461-9dc5-75c75f28eb2d.md) · *ft*
+- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](916bf111-ee12-4f1d-b5a9-e01f4aaac991.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](99e2b48e-8b60-4873-a399-8856f6e6d282.md) · *ft*
+- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](9a469ae5-cca9-4770-9e68-5ce86195528f.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](9ac997eb-fdcc-455c-bf86-f4db62a6d562.md) · *ft*
+- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](a57c8cae-be3b-44d4-b560-904e6cf69dd5.md) · *ft*
+- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](ac7c6a89-bba0-4c2a-bcd8-0224a208204b.md) · *ft*
+- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](bc6d4142-8a24-464f-b01c-c60783133409.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](c3562e98-a365-42f2-8ac1-1befc7ae941a.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](ca50336e-0265-464b-82f7-53017658ddc2.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](cba4c64c-be5d-4afa-bbe9-9f6c2e76f5d5.md) · *ft*
+- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](d065fc4f-029f-453e-a07c-7bc4361bb052.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](d52900e4-a730-4def-8357-694fdf0a449f.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](d99687f0-394e-4c94-adf3-b4b28f85d4d7.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](e16e8c3f-b3f7-46ea-938f-3d7d6631f4cd.md) · *ft*
@@ -98,4 +134,6 @@
 - [Korea’s Generation MZ art collectors come of age](b063f1db-2ae4-42e8-8ecf-da1803dc7b02.md) · *ft*
 - [Seoul art dealer Kyungmin Lee: ‘Running a gallery doesn’t always come down to the numbers’](f341a5ec-7458-4ce8-b449-0f883687b575.md) · *ft*
 - [Artist Do Ho Suh: ‘It’s a ridiculous idea, but I take it seriously’](7212916e-463b-427a-ba35-7b6f43213a84.md) · *ft*
+- [UK aims to boost migrant returns with new ‘support’ deals](2df98152-e019-42c8-976c-e96ff47e9aac.md) · *ft*
+- [China’s squeeze on the aspiring classes will have an economic cost](904cc3eb-fe60-4524-b3b5-aa4bc961b30f.md) · *ft*
 - [Nvidia results spoil world’s first Nvidia results party](78a699f2-1f72-4796-9211-6aad2c75e747.md) · *alphaville*

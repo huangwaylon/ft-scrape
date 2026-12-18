@@ -1,6 +1,6 @@
 # 2024-08-25
 
-34 articles · [August 2024](../README.md)
+39 articles · [August 2024](../README.md)
 
 - [Intelligence failures cast South Korea’s spy agencies in unflattering light](0d4fb279-7b2c-4f2f-9ee4-20d128ff3bd6.md) · *technology*
 - [Guatemalan president warns of risk of ‘coup via the courts’](62a17ccc-0b06-451a-80df-4458f92b9972.md) · *ft*
@@ -19,10 +19,15 @@
 - [Ibrahim Maalouf’s Arabic jazz brings a mood of celebration](4158a72c-4545-45c2-b8f5-fc6834933a6e.md) · *ft*
 - [Full house: bingo halls bank on young to revive fortunes](0bddfb24-db2a-43c7-b997-ae751b6c60c9.md) · *ft*
 - [Why do we find it so hard to accept coincidences for what they are?](11baae23-bb69-4ad3-988a-72630152f352.md) · *ft*
+- [US universities brace for next round of Gaza protests as students return](93393cbc-b72f-4723-8fe6-5d1758e19a10.md) · *ft*
 - [Five glorious gardens to get lost in](406c72f8-0087-4fcf-9bc9-d9f0d8933850.md) · *ft*
+- [Unite gives more than £500,000 to Labour MPs but shuns party HQ over Starmer](1174616b-f17d-41aa-ab55-07e9c4613392.md) · *ft*
+- [Start-up incubator Y Combinator backs its first weapons firm](17f16071-87e0-4675-a152-6d6285b97fd5.md) · *technology*
+- [Israel launches strikes in Lebanon](91a23bb7-905e-4c3a-a41e-2c54e90b89c7.md) · *ft*
 - [Kamala Harris’s election fundraising surges past $500mn since replacing Joe Biden](d42427d4-5f09-4567-afd6-dcfbdc8a8c15.md) · *ft*
 - [Central banks should raise the bar for intervention](9dd2d4cd-a130-406c-82e4-4edfc1883b41.md) · *markets*
 - [Russian lawmakers hit back at arrest of Telegram chief Pavel Durov in France](c5d40e3c-9f9c-43dc-a467-1c713b40c168.md) · *technology*
+- [‘Things will get worse’ before they get better, Starmer to say](51a8627a-7a3e-491a-8853-1d1209dbdfab.md) · *ft*
 - [Walmart Mexico accelerates digital overhaul of retail giant under new boss](05744a5e-5db5-4548-86ca-92a486ef77d9.md) · *ft*
 - [To succeed, Europe must be a pole of economic attraction](33985609-c630-4a9b-b7d6-7db2da7d9151.md) · *ft*
 - [Will the Federal Reserve’s preferred inflation measure edge higher?](c7deecf7-7c7d-409f-8c89-abfe1b9fa51a.md) · *markets*

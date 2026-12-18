@@ -1,15 +1,33 @@
 # 2024-09-17
 
-68 articles · [September 2024](../README.md)
+142 articles · [September 2024](../README.md)
 
+- [From steel to kimchi, South Korean exporters face flood of Chinese rivals](52c558d6-37cf-4bd6-a087-d0f526bc1180.md) · *ft*
 - [Donald Trump promotes sons’ crypto company World Liberty Financial](e9a93e3e-3c25-43a7-b3c8-b5d673cb6e78.md) · *markets*
+- [Transcript: Is this a winning US economy for the Democrats? With Jared Bernstein](a7377bdf-4a55-49c3-b4c6-fcaeb345e166.md) · *ft*
+- [Can Stuart Kirk double his money in eight years?](f3fcce2a-d097-4917-9356-409707eb0c11.md) · *markets* (equities)
 - [Fund managers bemoan lack of choice in UK stock market](b5181224-9f4f-42ee-892e-e2238adf8641.md) · *equities*
+- [Revolut prepares for India launch next year](c8b1379a-dde1-4f61-80f3-3ac40b1171fc.md) · *markets*
+- [US and Japan near deal to curb chip technology exports to China](3fa44901-33e4-4ab4-9f7b-efe1575a6553.md) · *technology*
+- [National Grid blames old computer systems for sidelining batteries](2aac5ac8-6640-4308-990e-7c73387c2d40.md) · *ft*
 - [Do I owe UK tax on my crypto assets?](a8cac5f4-a4b3-4cc7-b4f4-093c0194b8b3.md) · *markets*
+- [Want to fix UK prisons? Let the women out](967d9db6-27d0-43f1-9f22-50df7102a880.md) · *ft*
+- [The backroom deal to parachute Macron loyalist into Brussels](19166c0b-364b-43e2-b9d6-75ee28de2c83.md) · *ft*
+- [Apollo goes after Wall Street’s core](1e194bc1-6610-4568-9541-d7d27cf5e98a.md) · *markets*
 - [Gabriel’s Moon by William Boyd — a cold war retro-thriller](f10c33eb-2a25-40f1-b36c-f81233530b8e.md) · *ft*
 - [Rachel Reeves must show that she’s serious about boosting growth](a7368a60-1f7d-4c44-9aa4-76873b48aca6.md) · *ft*
+- [Call for entries: Europe’s Climate Leaders 2025](323b010d-a920-4aac-9d6d-8317511be829.md) · *ft*
 - [Temporary needn’t mean tasteless in rented accommodation](fcd2a766-61ac-4130-9c6b-7ffe4a14091c.md) · *ft*
+- [Kamala Harris’s Nevada problem: ‘Everything is more expensive’](53e9905b-466a-4cfb-9fda-fac82639436d.md) · *ft*
+- [‘There would be no Wolfsburg without Volkswagen’: carmaker’s plans shake home town](8332c930-0991-43db-b2c4-2e9121c9faeb.md) · *ft*
+- [Trainer spotting: the best sneakers for snappy dressers](0e895d6b-3e32-43ab-a4d7-60fd9d75394b.md) · *ft*
+- [On the fringe: Three of Edinburgh’s best bike rides](6f6d1328-e3b9-45cb-b729-968a0a42d542.md) · *ft*
+- [Sports group backed by Saudi wealth fund seeks stake in European basketball](903ef796-b240-4158-aed5-1c6505cb72c2.md) · *markets*
 - [Keir Starmer insists Budget will not contain measures that stifle growth](23186b14-47f0-4a50-b815-316cfe9a7dc4.md) · *ft*
 - [How Netflix won the streaming wars](465a2d0d-8973-4d8d-827d-8729737e6606.md) · *technology*
+- [OpenAI launches its next generation of tools](c32c7d52-b2c3-428e-a749-5966fd6276e7.md) · *ft*
+- [Malnutrition crisis threatens child health gains, warns Bill Gates](0b9c8854-084f-443e-99f9-bc12eb52c6d7.md) · *ft*
+- [Transcript: OpenAI launches its next generation of tools](f487a4ce-1258-4b19-b63e-a01f913a83c3.md) · *ft*
 - [COP29 host skips over fossil fuels to waste methane and energy storage](8051e135-ca4b-4c4d-8889-84cbcebd4774.md) · *markets*
 - [UK urged to reform science research funding to compete globally](f04ae9db-e6d1-45ef-ba38-6bd06634f514.md) · *ft*
 - [How von der Leyen made sure the next commission dances to her tune](004e6ee8-1069-4aa0-a503-8624ed5599bd.md) · *ft*
@@ -19,16 +37,30 @@
 - [Transcript: Can Stuart Kirk double his money in eight years?](9f95a60e-14bd-43ed-93a0-aa6613686738.md) · *ft*
 - [THG, and the art of expectation management](b0a6a262-1858-4d3e-ac60-3df3da32f88e.md) · *alphaville*
 - [Pret A Manger’s global sales surge above £1bn](172bb773-d774-4624-8918-b0114ec82bb0.md) · *ft*
+- [Israel adds securing northern front against Hizbollah to war aims](e337939b-47ce-4dde-93db-93f3e33a600a.md) · *ft*
+- [London’s ailing junior stock market cannot withstand a tax raid](0d726290-e0b7-475e-8c70-d429ba992748.md) · *lex*
 - [UK Treasury ‘saying no to everything’ will hit growth, warns Andy Burnham](a21abcbe-ae52-40c0-8e8d-858372065e2a.md) · *ft*
 - [Lib Dem strategy rests on how it responds to Labour and Tories](baae68d3-e94d-4d8b-937e-3886881ba5ca.md) · *ft*
+- [Brompton tackles tougher terrain with first bike on bigger wheels](873e7607-98d7-4f42-b239-7c33ea0439c1.md) · *ft*
+- [Ursula von der Leyen gives top economic jobs to interventionist EU countries](e43d77be-f533-4791-9d83-ca2ba741e5d5.md) · *ft*
+- [The brothers trying to save the British fountain pen](a11a78d5-b9e7-497c-97c9-7702335f89cc.md) · *ft*
+- [David Lammy vows to put climate action at centre of UK foreign policy](ce6c2cd0-6fd1-4eb9-a17a-686c6e7062ed.md) · *ft*
 - [Algorithmic analyst aversion](2a0f07fa-20a7-4bd1-b34e-c19bcb20eded.md) · *alphaville*
 - [The great aircon paradox will keep this Hong Kong IPO simmering](e526ef55-1c4b-45b1-9565-c97710743e5a.md) · *lex*
+- [Data centres must work ‘within climate limits’, says Irish minister](21cbc670-9db0-4f94-9832-7e06b880f944.md) · *technology*
 - [After oil’s tumble, where will prices settle?](02aefbd4-7a59-4e9f-b277-789e2556a850.md) · *markets*
 - [With new CEO onboard, Burberry takes a more muted tack](41635fa1-5bf7-417d-afca-a81ac52ce399.md) · *ft*
+- [Sweden’s SKF plans automotive spin-off after pressure from activist investor Cevian](b1354b8f-026b-4bcf-9fff-17420276441b.md) · *ft*
 - [Bridge: Combined 26pts — with abstracted defence — results in merely three tricks](441ddaeb-018a-4a63-b58e-ae51f1240b42.md) · *ft*
 - [Traders step up bets on Bank of England interest rate cut](955a1abf-1115-4682-8bc2-28bff3260394.md) · *ft*
+- [Instagram to make teenagers’ profiles private by default](f72138be-d330-4131-b199-3aabef82d85c.md) · *technology*
+- [The Burning Earth — how we exploited the environment and put our own future in jeopardy](be5bb318-2846-4c10-bfba-e365f62d098f.md) · *ft*
 - [Microsoft wants more ‘clarity’ over AI chip curbs to Middle East](bb9ed20e-8e95-4808-a37c-7a540ca4b056.md) · *technology*
+- [Where I write . . . Shalom Auslander on the glory of LA’s uncool, unfancy coffee shops](936eb07c-2090-44c6-a516-109ab3b87a24.md) · *ft*
+- [Tesco plans to expand use of AI to personalise how people shop](7008d6fc-6395-4511-8871-cd840a8eebb1.md) · *technology*
 - [German conservative leader Friedrich Merz says he will run for chancellor](f384c5be-e55c-47be-bc9b-2c9cc72f8ea5.md) · *ft*
+- [Guardian in talks to sell the Observer newspaper to Tortoise Media](7b6196f4-2325-4deb-87c2-020f713fdde7.md) · *ft*
+- [Musikfest Berlin kicks off capital’s season with mesmerising and inventive works](61bc0176-6548-4f77-b480-465f78ccf09a.md) · *ft*
 - [US homebuilders really do look as safe as houses](2e8ba518-65f8-4837-a743-2f1c132ebaf6.md) · *lex*
 - [Chess: India well placed for first Olympiad gold as US falters](a0468b06-2adc-4a1e-ab19-830a8bb179de.md) · *ft*
 - [Vanguard experiment in shareholder democracy finds investors prefer to defer](da59775c-c7f4-44c6-a625-2004ae9baeed.md) · *markets*
@@ -37,36 +69,78 @@
 - [North Sea regulator threatens to name oil groups for decommissioning delays](a26ded86-03a9-4743-8480-dee01f025c12.md) · *markets*
 - [Monetary Policy Radar preview: BoJ September meeting](24485ee1-16bf-48eb-a83d-47562066df1c.md) · *ft*
 - [Draghi is trying to save Europe from itself](47d28f39-6f9d-4c46-9e36-c45a9f398a62.md) · *martin-wolf*
+- [Hizbollah vows to retaliate against Israel over pager explosions](37af2899-3b61-42c8-b359-9ae2e66e9aa4.md) · *ft*
 - [Music mogul Sean Combs charged with racketeering and sex trafficking](22984946-2e89-40f2-b76b-7a784d01d2b3.md) · *ft*
+- [Market speculation about the next Fed rate cut masks deeper issues](731f4b40-7424-4775-b4ce-9312baf7b4d2.md) · *ft*
 - [BP’s US wind sale will not clear its strategic fog](0bf5e38f-8170-42a5-8a34-0a1150481bd6.md) · *lex*
 - [Major London NHS hospital trust freezes external hiring](f3f16db5-8893-43df-9c83-667cefc9b523.md) · *ft*
+- [Why every man needs a smart black hoodie](7afa6a16-1744-4939-8029-ef409b1bb01f.md) · *ft*
+- [Amanda Staveley company liquidated after shipping tycoon dispute](5f2b79cc-6ca0-4f2d-9ab8-ebb456972f01.md) · *ft*
+- [A seismic hum signals a new era of climate uncertainty](4ef0d208-ab0b-4714-8609-7ddf5a3af4d5.md) · *ft*
+- [Profit outlook dents THG as it considers separating Ingenuity arm](05bf5a1a-dd85-4400-af6e-593d18dbd3be.md) · *ft*
+- [Chevron boss blames Joe Biden for pushing up energy prices](5175ce13-9fdb-4904-bc57-6ade988f2de8.md) · *markets*
 - [The EU’s overstretched asylum system](f8c47476-47f2-4dc1-938e-efb248fe6ba6.md) · *ft-view*
+- [SEC says FTX auditor did not understand the crypto market](ad04330b-4252-45d3-a7f9-b60a9d930081.md) · *markets*
+- [Marlboro maker sells asthma inhaler group at discount after health backlash](b4890310-7ad7-42fd-9dea-9a562ed4f6f3.md) · *ft*
 - [JPMorgan in talks to take over Apple credit card from Goldman Sachs](ac8ed69d-c71b-4617-b874-922fc2631cf2.md) · *ft*
 - [Exploding pagers join long history of killer communications devices](dbaac693-2fd2-41bc-b5e7-6c2c7dd92277.md) · *technology*
 - [Donald Trump vows to restore homeowner tax break he scrapped](40661a62-aa04-4de2-ad0f-01b44c835521.md) · *ft*
+- [What is Apollo, anyway?](bb941c5b-fa5f-4b43-b47d-c7ea7efb2805.md) · *markets*
 - [EU competition chief warns against weakening rules to create champions](e89ddf05-d311-4291-acbe-e4fa915995bd.md) · *ft*
+- [BlackRock and Microsoft plan $30bn fund to invest in AI infrastructure](4441114b-a105-439c-949b-1e7f81517deb.md) · *markets* (technology)
+- [Transcript: What is Apollo, anyway?](32bfb686-515b-402e-bfde-8f27603a0fa1.md) · *ft*
 - [FirstFT: Hizbollah vows to retaliate against Israel over pager explosions](785dea6d-decc-4ba8-a7ea-fcd4cb1ffb60.md) · *martin-wolf*
+- [Steve Cohen to step back from trading at hedge fund Point72](cfbe7eed-5c6c-4c4e-b717-92eea75f1f40.md) · *markets*
+- [Why you should take more risks, with Nate Silver](30d6b04b-2481-44e4-b026-50735a4a9bde.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](034a3d26-6abb-4998-a2e8-67a7f329c0b9.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](0beac116-b94d-4026-9940-d438bd009e03.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](0c222e3d-8947-46fd-8d39-8edfdd3b75aa.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](12951b33-d8d6-48ed-86d5-bf85feccd6be.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](1387f4cb-8c2a-4ceb-b598-cc297de65322.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](1a14fd4b-90b4-4f09-9e1a-8d830a1bdcf1.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](1abfd6bb-0fec-4e62-9a8f-8afc7321f199.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](1bfc66f8-d168-4d1e-a204-385b3faa75b2.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](1dc2ac69-d086-4ce6-86ae-e198e479d1c3.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](1f82f85a-1444-42d1-8d76-4f44d31cdc1b.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](200a0551-3a68-4b1a-885d-570ab5cf458e.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](247feacc-d098-49ef-8a0b-bf51b4723afc.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](24c498fc-32d9-4ac3-962a-8e333eaad7e2.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](35e15462-a96a-4123-88a4-a140c3aff998.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](38adbb95-22e7-48da-8f6b-c717c9a0eb98.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](39038f59-b4b8-4e08-b3fe-87c6d4d43410.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](3d148de1-a59f-4206-ae1b-0339f4e85816.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](3de08267-9493-41a6-98c0-3a291f57518c.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](3f4330f6-00e3-4bbb-95a8-a5f65504f39c.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](3f7ee310-ab1d-42a7-8177-f4d7ea928953.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](462abe52-3735-4d45-8594-052d5e33b354.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](477f228c-d8cb-4558-95ff-7524fe80e3e2.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](4a24a1d2-f756-4776-9c08-3a671e063e6a.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](555850e5-78d7-4195-aa4a-c2c8aa935652.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](57276cfe-03df-4ae3-84f5-6a70a20d8fa9.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](754e7bf7-ba8a-4de5-961e-18ed53a71d68.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](7b570006-880c-4eae-af9a-2ecfc2cac549.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](8d28d929-a5e1-4793-baa3-24b7cf19b599.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](8ef399cb-8195-451d-9041-2cc8b8590075.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](92f9615c-06c3-4b76-8bb1-b50704c22cf4.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](94a93b4c-1adc-4875-8e5c-8c37e002cfea.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](96fa1699-20a0-421b-b529-37f80d998758.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](996219c1-cf18-42f8-930d-510b315c57dc.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](9d955188-ca7d-4765-8d55-9efa0c3331c9.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](9e9a87bc-818a-4548-aada-71e3d33f8835.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](a608e4fb-94b6-495f-b906-91474495a827.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](bb914f24-d52d-4756-90f0-5eadef6d98bc.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](c0b51a39-7981-4348-bc05-4bfed38ba79a.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](c173f189-4bdb-42bf-b681-f16b9cdb2d87.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](c796c76c-b3d7-4ad1-8bd5-3b56df850c3c.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](cd2bff3d-8ecf-4ce4-965a-8cb698ac4229.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](d56ac163-1ae5-46b9-a6ce-56f8f694242c.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](db62b460-a120-4906-a04c-f037359afc31.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](e0526367-477e-47d9-8bd3-3c67ec347657.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](e1e87c8e-b485-47ed-bcc4-38d1bf529cc3.md) · *ft*
 - [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](e601166f-28a5-466c-85a0-579bce103285.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](e6598fd8-21f3-4f89-852c-4fd97fcd2bd4.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](ec3e6efb-fbb0-42c4-a42a-23ac44152d4e.md) · *ft*
+- [News updates from September 18: Federal Reserve issues half-point rate cut; UK inflation holds steady](f1e7c6fc-572c-40ef-8c8a-ef3565ed603f.md) · *ft*
+- [Kamala Harris admits she still has ‘to earn’ the Black male vote](8c7032b4-b9d9-49ae-8e49-75fb23e59f02.md) · *ft*
 - [Clarification: prison cell](11daeae9-134f-4bb4-bea6-7503d46e9091.md) · *ft*
 - [FT Crossword: Number 17,845](ed854507-0f2d-4700-9d80-e971e4dccf24.md) · *ft*

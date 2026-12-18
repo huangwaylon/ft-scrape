@@ -1,36 +1,54 @@
 # 2024-08-26
 
-97 articles · [August 2024](../README.md)
+142 articles · [August 2024](../README.md)
 
 - [Narendra Modi is becoming an expert in policy U-turns](f4caa4d3-2618-48e2-b1c2-890a08362ac9.md) · *ft*
+- [Letter: Offer some human warmth](a0d9a1a2-7be7-459c-9ee3-5f488b97397c.md) · *ft*
+- [Letter: British employers fall behind on training staff](8cd3b5e0-09b7-4cdf-ba43-78185e968689.md) · *ft*
 - [Letter: Strictures around placebos are hard pills to swallow](1d843882-a59e-4557-b9ed-6e9e3d4441b0.md) · *ft*
 - [Letter: Sustainability strategies have become a necessity](dfa7300d-4034-4a26-891c-7c80a4c3861e.md) · *ft*
+- [Mining bosses issue M&A warning as forecasts of dealmaking boom mount](eaefc7d0-4251-47c9-a807-a96d42842575.md) · *markets*
+- [‘Everybody loves free tickets’: how seasonal leisure businesses attract staff](a109d05e-9150-4220-911e-2b11761d24a8.md) · *ft*
+- [How America’s billionaire alumni weaponise elite university donations](85643171-56a9-400d-b618-cee90211b7c1.md) · *ft*
+- [Letter: Solutions to skills crisis can be found across Britain](b6a5ff0d-cdc6-4cdc-a48a-51a61ecf8946.md) · *ft*
 - [Letter: A character study in gold and bitcoin is revealing](117a3ba2-ff0a-4af5-a231-0dc10e07e7f1.md) · *ft*
 - [Letter: Reforms can ensure UK social housing is economically viable](da0a741c-5cb2-490a-8d1b-6aadb9c213e0.md) · *ft*
 - [Transcript: Democrats find a feeling at the DNC](47ec468b-3009-480e-9361-f1118733276b.md) · *ft*
+- [What Shein’s supply chain says about the future of Chinese manufacturing](70634462-4d1e-4f3c-be87-710deb59e0da.md) · *ft*
 - [Give me Instapoetry — and something more substantial too](e10f8d14-132f-45a5-94cb-40ef3d0ef837.md) · *ft*
 - [‘We must keep it alive’: the Palestinian women preserving the ancient art of tatreez](400c6263-128c-49f1-9643-1125df60fd78.md) · *ft*
 - [Novo Banco IPO would cement Europe’s periphery bank renaissance](3ab4a3cf-4390-46c7-90f3-75e503c9c4f5.md) · *lex*
+- [NatWest’s change of guard: a new era or more of the same?](b159af4d-cfdb-4258-b57f-c19262a0490f.md) · *ft*
 - [Mohammed Sami, Blenheim Palace exhibition review — the grief underneath the glamour of war](dac210b1-795e-4ca8-a744-864ef9e9003a.md) · *ft*
 - [Ford shares have stalled: can CEO Jim Farley steer out of its rut?](29431251-bf6e-4e87-84af-ef989be3c205.md) · *ft*
+- [House museums #82: Villa San Michele, Capri](253fe9f6-3ba3-4115-9e94-b0a6f262ab23.md) · *ft*
 - [How To Give It in September… with Ai Weiwei, Harland Miller and Faye Toogood](cb3e7b5e-58fd-4404-8642-5c6ea9d810a8.md) · *ft*
 - [Bold gold jewellery is back](2973f287-6ca9-406b-b027-e01f567bae49.md) · *ft*
+- [Complex Russian share swap scheme falls short of targets](3cc7c0f4-987e-4931-aaef-67cd73d850ba.md) · *ft*
 - [Global race for nuclear weapons at record high, warns UN](2776c235-592a-44fd-a0cd-e61f69c308bf.md) · *ft*
 - [The world should take notice — the rest are rising again](18cd1c87-1662-4655-863c-b1cbd378f117.md) · *ft*
 - [Top defence contractors set to rake in record cash after orders soar](5e368d70-b6e2-4433-a747-cdcfab061f27.md) · *ft*
 - [Ikea launches secondhand marketplace to compete with eBay](4b18236f-f2f0-43eb-bb65-5f8d2f30a734.md) · *ft*
+- [Nvidia results to show Wall Street how AI chip boom is faring](e51fbab4-ec0a-4740-87d2-bf73b818619a.md) · *technology*
 - [Nigeria in push to crack down on online extortion scams](42caef4f-c6d5-41e5-8e91-9b5bebc37b13.md) · *technology*
 - [Venture group G Squared raises $1bn to invest in discounted start-up shares](b7bac796-c194-442a-95c8-204425435309.md) · *markets* (technology)
 - [China’s tech giants splash out on AI despite US restrictions](31bffc48-2ca7-472b-9d53-3deaad2d86ce.md) · *technology*
+- [SocGen’s Slawomir Krupa struggles to turn tide as investors snub lacklustre reset](e25cc2df-eec1-4f63-8d97-e9800a5112a5.md) · *ft*
+- [KPMG wins £223mn UK government contract amid plans to cut consultant spending](d6da606d-76c7-44cd-a6ca-b6cdd5ba2ea5.md) · *ft*
 - [Transcript: Money surges into the Harris campaign](d405d5a8-5898-47bb-93d1-0ae927d65e03.md) · *ft*
+- [Short Cuts podcast review — experimental audio thrives in 39th series](c45e57c5-67ff-4050-9431-c05d0604a136.md) · *ft*
 - [Venezuelan opposition leader says Maduro’s crackdown is unsustainable](d0efa633-cfbe-4650-9f75-b6dd9e981194.md) · *ft*
 - [Transcript: Who is winning the chip wars? With Chris Miller](42bde830-ad35-4b3a-b13b-03390aceee25.md) · *ft*
+- [How ‘The Body Next Door’ gets true crime storytelling right](3b4135d3-bf23-4f27-b67b-d57e176404f6.md) · *ft*
+- [Who is winning the chip wars? With Chris Miller](f5c091b3-d9b8-435a-a8b8-23b1cd1dc1e6.md) · *technology*
+- [Money surges into the Harris campaign](983a27c9-9365-4c38-8571-b97bdbe22886.md) · *technology*
 - [The Fed’s victory lap](6065eb0b-ce66-46dc-9a2b-bea7c25fe95c.md) · *unhedged*
 - [Telegram founder arrested over platform’s ‘lack of moderation’ on child sex abuse](196fbc63-b311-4e9f-bd6a-ffcc7e2a68c0.md) · *technology*
 - [The risks and returns of the *ultimate* market portfolio](5e0437c3-ed49-4ece-870b-eb39818ddc3a.md) · *alphaville*
 - [Why EU capitals have ignored von der Leyen’s gender balance request](e0db0542-2ba7-45e2-a49f-582784b58e3c.md) · *ft*
 - [Transcript: How ‘The Body Next Door’ gets true crime storytelling right](83db3dfb-30bf-4c84-915f-d78a89d15892.md) · *ft*
 - [FTAV’s further reading](15c47fdd-7581-4efe-bb4a-a66b8810d2b6.md) · *alphaville*
+- [Huge Russian missile and drone attack on Ukraine kills at least 5 people](33287597-4ff0-4bcf-ae3a-11c42a8a1df8.md) · *ft*
 - [UK starts hiring for roll out of new state-owned energy company](bf998e95-bc69-4021-9bd4-c16046e1dfab.md) · *markets*
 - [Abu Dhabi tries to take the bling out of weddings](127a311c-8503-4c0d-a624-3333c03f0da5.md) · *ft*
 - [Why allergies are common, costly and often neglected](b633c9c8-98d1-4727-b8aa-215f271d889e.md) · *lex*
@@ -40,6 +58,7 @@
 - [IBM slashes China research team as it shifts work to other regions](b39ed853-dcf0-4a66-9b32-f993cebcd094.md) · *technology*
 - [Hizbollah seeks to draw line under exchange of fire with Israel](d410d612-da95-461c-ae9f-c5e3f73e460c.md) · *ft*
 - [Mind the tax gap](92d85dc3-b0ae-4449-9ed1-f54ee1ed3f20.md) · *ft-view*
+- [The case for a lower return on investment](0b497d4e-d42e-4712-9789-6e8c6c8ae1d6.md) · *markets*
 - [Ukraine has crossed Moscow’s and Washington’s red lines](0da7d91d-6836-4fad-a636-740de2381ee6.md) · *ft*
 - [Who are Britain’s left behind and what is to blame?](c37629a6-d962-46b4-9703-f695a35a7ddb.md) · *ft*
 - [Reading Festival review — Raye shines brightest as Lana Del Rey is late again](82193cc4-1463-4ef3-8933-c66bad1e7001.md) · *ft*
@@ -49,11 +68,17 @@
 - [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](08234020-a7cc-40d8-8fc9-2b609788a0f0.md) · *ft*
 - [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](09e2cafc-2cc1-4a5e-9744-42c364014301.md) · *ft*
 - [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](106345f6-0230-46b3-8050-a1266222074b.md) · *ft*
+- [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](12910596-a1c4-49d1-98b8-2c0d06b92378.md) · *ft*
+- [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](14f4addb-37a3-4cb6-8fd5-1b631d32e7fb.md) · *ft*
 - [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](1b6c2700-f5fe-4668-9431-b0ca5025fb2c.md) · *ft*
 - [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](35ff72fa-4fdb-43f6-a0fd-35871bc319ac.md) · *ft*
+- [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](509f68df-864a-4b3e-b005-0a0253e0f6b9.md) · *ft*
 - [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](641394ef-7387-47ca-80bc-878b6537c689.md) · *ft*
+- [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](9ac1c96f-0997-4150-9234-b2a90f39dc98.md) · *ft*
 - [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](a80fc711-200e-45ce-9150-e21dc6a2d718.md) · *ft*
+- [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](c40bfd7c-1797-45a9-9621-b86996b4a798.md) · *ft*
 - [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](ded01b82-1ffe-4ff4-8d6f-f018145bb6df.md) · *ft*
+- [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](fc9c8327-141d-4bf9-9adc-333ae5087ffc.md) · *ft*
 - [Football manager Sven-Göran Eriksson dies after battle with cancer](4105f576-329b-489f-bd51-31a34c803cc9.md) · *ft*
 - [UK businesses in the dark over Keir Starmer’s workers’ rights deal](45e2612f-d579-4838-932c-7e0da6cbe842.md) · *ft*
 - [Justin Trudeau says Canada will impose steep tariffs on Chinese EVs and steel](a52e6a75-6dd6-4e44-955f-e6191e814716.md) · *ft*
@@ -64,24 +89,34 @@
 - [How will Nasa return two US astronauts stranded in space?](dd3d2ead-bb59-4ff2-8fa1-d7cfb6b1f9ba.md) · *ft*
 - [Mexico’s incoming president Sheinbaum picks academic to run Pemex](63f63733-7783-41a5-90ea-ebc2d01586cd.md) · *markets*
 - [Emmanuel Macron rules out France having a leftwing government](0a644ea2-924c-45a5-be37-c7020a8c16f9.md) · *ft*
+- [Apple’s top finance executive to step down at end of 2024](beedadd9-af8f-47d2-aef4-e4273f5e0c23.md) · *technology*
+- [FirstFT Americas: Mark Zuckerberg says US government pressured Meta over Covid content](877c1e4a-637a-4dc1-870d-7df7f916345d.md) · *ft*
+- [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](019ac545-7c32-4e47-97b3-c87ee26b1de3.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](0fdb9e72-c7d2-4151-a7a0-2a6e7194c3e7.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](1199e677-b543-463f-acd5-e2b7d451edb4.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](152912ca-8118-462c-a1b6-c0787bed955e.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](17e230b2-dd6a-4807-aacb-070be397314f.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](19bfbb3f-2bb5-4c9c-ab58-5d2c4fbb4071.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](1b3b9c34-4ee3-46a1-bf3a-4bf325e39c35.md) · *ft*
+- [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](3080ba62-4a35-46df-a52d-6571d325e9e8.md) · *ft*
+- [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](30da9511-a460-4199-8364-acd78a69817e.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](3251983f-6352-4d7b-b96d-928f44ac2355.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](3ad7cb85-33b4-4d4f-9c59-be97722dae6a.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](4a0651cd-d501-48b6-96cb-38b4de122194.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](4b20da42-5812-42e7-ba87-75c1292da5e2.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](4b3f2fe5-7002-4035-84f2-64a128f9c6a9.md) · *ft*
+- [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](4ffe3685-1900-467e-905d-0399fa09385f.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](595f4f92-b764-42de-9308-2d67c1d39013.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](59ec9e3b-aaf9-43aa-bb50-13fe04d6c408.md) · *ft*
+- [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](5da116a7-d4be-4b70-a5fe-2bd6f98458e0.md) · *ft*
+- [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](78a4c2fd-609f-485e-ad8f-e3b191360042.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](799a4e9b-287a-4146-9789-38f6f40af720.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](7a08d6ae-1ea3-4f46-bdb7-1a545afa7b2d.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](7eb27e16-4184-43f4-a801-6749caa76432.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](8649bd66-bec5-49ee-a214-3c7a80247910.md) · *ft*
+- [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](89275c3c-29e0-4765-8cfb-c277426957e0.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](90b76a7f-392d-4660-a7ed-2b6a58870866.md) · *ft*
+- [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](94c7fcc3-5113-4e8f-b522-930dfa63c71f.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](9b8047b8-b4d1-4e59-83a3-79e98b43e1e1.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](a13c15f8-b94f-4b3e-b1da-aae181b6a9d5.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](a81c2ca1-63b1-4d97-a23e-07cc28ca88ac.md) · *ft*
@@ -92,10 +127,20 @@
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](c74f3da7-a4da-45d2-aa20-b5564e2565fe.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](ca4db5a8-2263-4676-a7a7-ffb244f72b52.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](cb459986-fff5-412f-896a-ad67f323c225.md) · *ft*
+- [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](dc489de1-8460-4905-9a54-47ae64264398.md) · *ft*
+- [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](e35ea481-8087-4ad0-bcdb-ed4331c16f67.md) · *ft*
+- [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](e377f2b1-83b8-447f-acdb-2c34ab90e00b.md) · *ft*
+- [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](eb8321a4-4de1-4ca3-9482-c1f54c180e09.md) · *ft*
+- [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](ed4ffb3e-3b22-4ddb-b358-4192945cf1d7.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](f046b5a4-614d-4baa-875f-7f12dc85276e.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](f904f9d6-3694-41bd-bbc2-8ec20dbbd7cd.md) · *ft*
 - [FT Crossword: Number 17,826](e487f1e2-506e-4496-8767-c42258c5844e.md) · *ft*
+- [Letter: I prefer to blame peevish deities than faulty trains](a8bb55e8-f3ff-479d-b851-853755036ca6.md) · *ft*
+- [Letter: ‘Negative carbon’ building materials is the way to go](7a951395-fa9c-4cb6-bb49-eb7323f87168.md) · *ft*
+- [UK business calls for automatic recompense for broadband outages](8f912347-56a5-4376-b9ed-a8e4fe3c344d.md) · *technology*
+- [China’s export curbs on semiconductor materials stoke chip output fears](9cd56880-4360-4e11-8c22-e810d3787e88.md) · *markets* (technology)
 - [Alarm raised on sea level rise and ocean warming as Pacific Islands leaders meet](e885c31e-3c7a-457e-a6ec-b78089a46f08.md) · *ft*
 - [Letter: Mpox urgency at risk of being lost in news cycle](23f417c7-44e5-4c33-903f-3798dd55f381.md) · *ft*
+- [Letter: Science must grab the attention of children at an early age](eab086ff-3aae-4089-81e8-c4d956e6405d.md) · *ft*
 - [UK shop prices fall for first time in almost three years](a2a9902f-d712-4f6a-b1a5-1dab043290d4.md) · *ft*
 - [Boeing Starliner astronauts to be rescued from ISS in February 2025](4407a151-f0ea-47c0-a14b-6914c1af9b44.md) · *ft*

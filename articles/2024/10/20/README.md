@@ -1,6 +1,43 @@
 # 2024-10-20
 
-2 articles · [October 2024](../README.md)
+39 articles · [October 2024](../README.md)
 
+- [PwC offers ‘managing director’ title to retain staff who will not be partner](c5d22b8b-2d1a-4b33-95c6-6e673e215f68.md) · *ft*
+- [15 woolly buys to welcome in winter](6688ff12-29aa-4691-bffd-36f3d44f9032.md) · *ft*
+- [If you cough, you’re off](d79cac3a-799a-4983-93ea-6ad167a8eaf9.md) · *ft*
 - [The problem with Britain’s red tape obsession](0d9f7d46-ed23-4f90-b3ee-ac2481db4de5.md) · *lex*
+- [Back-to-back rate cuts no indication of future ECB policy, governor says](1a215c46-a832-4d8e-8fcf-5b77b1699d83.md) · *ft*
+- [Is Kamala Harris losing support among Black men?](11d68e8a-c732-4a5d-8703-cd5910e63dbf.md) · *ft*
+- [How BHP is facing a record London lawsuit over a Brazilian dam disaster](0bc35108-4adb-4dd0-a049-59e0933dbc55.md) · *ft*
+- [Most UK animal welfare violations not prosecuted as enforcement breaks down, says report](2e5a39c1-d526-468d-bec3-4ddb5d74df8e.md) · *ft*
+- [The power and the perils of Trump’s ‘flow state’](ceabc7f1-c8a7-4f1a-a9d4-912f0ab94432.md) · *ft*
+- [Armed rebels threaten Colombia’s ‘peace’ drive at global nature summit](e6c04532-0394-4478-8336-36b0ce1b7d77.md) · *ft*
+- [Why First Nations tourism is flourishing in Canada](6d2df2d0-89c2-4863-9492-a46fcbb7e4ad.md) · *ft*
+- [Meet the non-doms fighting Rachel Reeves’s tax raid](8882eedc-dfb7-4df6-90d3-80351607fcc4.md) · *ft*
+- [FT readers: your tips on where to find calm and authenticity in Venice](7fed06b5-c830-46f8-8602-f49c4fd2b2e9.md) · *ft*
+- [Israeli air strikes kill dozens in northern Gaza, health officials say](5dd79081-9a73-449e-8bad-7a85674014e2.md) · *ft*
 - [Big Tech’s dash for nuclear power](d0db03e1-98fc-429b-b8b8-cb6c006ee017.md) · *ft-view*
+- [US banks consider cutting interest payments on company deposits](1056329a-9500-468f-89b7-1834ba6e6090.md) · *ft*
+- [Europe should take a digital leap across its innovation gap](13f04579-babf-4de9-9cdb-262500b66948.md) · *technology*
+- [Labour’s ‘reform or die’ mantra for the NHS misses the urgent tasks](063b4608-5825-4078-a37d-f0936dfb60f4.md) · *ft*
+- [Elon Musk under fire over $1mn prize offer for voters who sign petition](0f0b7364-794a-4ff5-9a90-62989cb10d30.md) · *ft*
+- [Mozambique opposition plans protests after killings](26ff5c7c-e21c-4aff-a4b0-4898c37293ba.md) · *ft*
+- [Fragile confidence hinders global economic recovery](ba7739b1-af6d-44ff-b202-0182b2134ec4.md) · *ft*
+- [Keir Starmer flies into controversy and Japan goes to the polls](6fd0a8c2-a6ab-4a5d-b7a6-471ca2ee829f.md) · *ft*
+- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](15afe54e-d03b-43fa-9e9b-0cdce419b8d3.md) · *ft*
+- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](2cd66f2c-beb2-46a2-9d37-bd7388ea6c8e.md) · *ft*
+- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](33b4dae0-9006-4bee-bff6-7e9f30c71fec.md) · *ft*
+- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](4ef974f7-576c-4c14-ad00-d39d0caab193.md) · *ft*
+- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](58f400a8-f425-49bc-aa10-4294cad180e8.md) · *ft*
+- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](6bbc0f38-f5a1-41db-b39c-bc31099fa2c6.md) · *ft*
+- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](7e875486-b22e-4847-9e06-6c05680f6546.md) · *ft*
+- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](927c3e3f-3ce3-479a-a592-5af595461282.md) · *ft*
+- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](94694d39-5a24-41ef-b9d6-6c7071b97da3.md) · *ft*
+- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](a0cf57f9-4c83-456b-b9fc-4741d006a498.md) · *ft*
+- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](a4181d12-c255-407f-bf0f-431fb89ba297.md) · *ft*
+- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](c27edc91-ef73-4008-826e-376b941186ab.md) · *ft*
+- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](d0731d3a-7251-4b25-bf06-fa0fac7f8434.md) · *ft*
+- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](d9c079ec-0a95-4c6e-bcce-db8e54fca26b.md) · *ft*
+- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](fc4b6da9-7e7d-4d68-8fb1-29436bb74877.md) · *ft*
+- [Public to be asked for suggestions on how to fix NHS](c18b4787-a343-4d0a-9a95-23ce740c99ed.md) · *ft*
+- [Moldova president condemns ‘assault’ on democracy as EU vote too close to call](ee4818bb-8682-403e-a48f-f85ef04e45b3.md) · *ft*

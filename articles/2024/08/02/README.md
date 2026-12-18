@@ -1,6 +1,6 @@
 # 2024-08-02
 
-114 articles · [August 2024](../README.md)
+115 articles · [August 2024](../README.md)
 
 - [Trump questions Kamala Harris’s racial identity](4c77f156-1ae0-416d-a038-06850ea5c5f8.md) · *ft*
 - [Chinese yields hit record lows as investors defy central bank warnings](96b80c5f-101b-451d-a350-9df942802a94.md) · *markets*
@@ -98,6 +98,7 @@
 - [America’s long consumer boom begins to falter](5219c0d5-34df-408b-8b94-5b6d1b2efb70.md) · *ft*
 - [US sues TikTok over ‘widespread violations’ of child privacy law](3aed0f51-e241-405d-940f-4d86f48ca288.md) · *technology*
 - [Big Tech groups say their $100bn AI spending spree is just beginning](b7037ce1-4319-4a4a-8767-0b1373cec9ce.md) · *technology*
+- [Federal Reserve under fire as slowing jobs market fans fears of recession](d48e4925-d2fc-4ba1-a0ae-df2c7d0b7b45.md) · *ft*
 - [Russians released in prisoner swap call for others to be freed](587704e2-d827-4633-b4df-afbee42715ca.md) · *ft*
 - [Google hires founders of chatbot start-up Character.AI](9c29c512-a26e-44c0-8caf-fce3aa0dea22.md) · *technology*
 - [Transcript: Is Labour facing a summer of unrest?](2a1af72f-9621-4298-a800-a393d8f420f4.md) · *ft*

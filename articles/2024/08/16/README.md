@@ -1,16 +1,27 @@
 # 2024-08-16
 
-88 articles · [August 2024](../README.md)
+117 articles · [August 2024](../README.md)
 
 - [Students across UK get their A-level results](bb908b34-53e9-48e0-939e-e3d9f5a995f7.md) · *ft*
 - [Letter: Lessons to learn from IRA and Chips acts delays](c3f04f91-6d84-47fb-9a0e-46dd92b282c7.md) · *ft*
+- [Letter: Microsoft: I used to swear by it, now I only swear at it](70a64511-91d1-40d8-9509-8a11eb487e0a.md) · *ft*
 - [Letter: October 7 showed Israelis containment was a sham](f1c7078b-1084-463f-86d5-a2677a9c8fd7.md) · *ft*
+- [Singapore boosts ‘poisonous shrimp’ defence as US-China tensions rise](a8ff87ff-a99f-4b7b-9ef8-682b287b4b8b.md) · *technology*
 - [Letter: Thanks for the letter. Now I see why Remain side lost](6076574e-d1fe-43eb-8633-38641a9d91f7.md) · *ft*
+- [Letter: Scholz’s China volte-face](98f796e7-51bc-44a5-97c6-b700140e98f0.md) · *ft*
 - [Transcript: Bonds are back, baby!](4c67e991-c4a4-4031-9574-b4ad5a977563.md) · *ft*
+- [Bonds are back, baby!](063f723c-ef54-4613-8873-76d573be4bad.md) · *ft*
 - [New Brexit inspection charge is ‘huge extra expense for nothing’, say businesses](b23081be-1808-4936-9727-3fd0ff56f98b.md) · *ft*
+- [Premier League kicks off fraught season away from the pitch](4e943a4e-4c4f-4f7b-aa9b-56fb314189fc.md) · *ft*
+- [Are premier bank accounts worth it?](3a988f9e-0db6-4122-b091-279d4a588e26.md) · *ft*
 - [The real questions posed by counterfeit clobber](6f86e512-e03d-4aa5-949a-16e36c0c8b25.md) · *ft*
+- [EU antitrust regime nears end of Margrethe Vestager era](2eb6316c-6bdb-4a84-b8b9-112e0c942b83.md) · *technology*
 - [Sunil Bharti Mittal, Indian telecoms tycoon turning the tables on BT](d19ab021-3413-4f04-967c-6ae43c3f271e.md) · *ft*
+- [Has Joe Biden spurred an American manufacturing renaissance?](e445038d-cff0-4aec-b2cf-5cc7228ef46b.md) · *ft*
 - [Chicago braces for protests ahead of Democratic National Convention](7c6b1bf7-27df-4ecf-8cf5-e1dc4a75159f.md) · *ft*
+- [Simple indicators of whether the US is in recession are flawed](8e8f22b7-9234-4fdf-a5c4-0a5e18fb65fb.md) · *ft*
+- [Shropshire’s daring, decadent and ‘completely wild’ crafts crowd](3df73839-c30e-477c-9a0f-1adb9828a7dc.md) · *ft*
+- [Arabic pop is having its breakout moment](c5c878c4-3de6-4242-b68c-b5779f18d50f.md) · *ft*
 - [The fight over the UK’s fraud compensation scheme](2bdcabae-9453-4b97-80a7-5161f645f372.md) · *markets* (technology)
 - [UK property developer sues PwC alleging ‘negligent’ tax advice](faea9b00-eadd-4eeb-a9c5-c42d830957b5.md) · *ft*
 - [Letter: West must test Putin’s claims about the Russian economy](b5e89a0d-37fc-44c8-aa98-a922fd39dd77.md) · *ft*
@@ -19,25 +30,33 @@
 - [The Big Question: should governments do more to regulate social media?](15f59fdb-9513-48a1-ae8d-35e1b75348dc.md) · *technology*
 - [Top US oil group expands in Russia as rivals pull out](c7bc6486-964f-40d9-9179-c5c9d8adeddb.md) · *markets*
 - [‘Dr Doom’ files to launch ETF based on his calamitous outlook](40ef6c45-9865-4e63-8e00-611b3cf7b8bb.md) · *equities*
+- [Food supplies to Gaza dwindling as famine looms, warns UN](9ddbf1bb-51d7-4e11-a0f2-868e57f54628.md) · *ft*
+- [Welcome to the first-class cabin](3c639ea3-1a89-45f1-981d-b2f3f8e0faf7.md) · *ft*
 - [UK government woos Revolut as fintech favours US for potential IPO](96a29be3-97c5-4011-8c96-906a0fd8ddf2.md) · *markets* (technology)
 - [How Starbucks toppled its top barista](4b3adc5f-051c-4c5e-91f7-792c053bfc87.md) · *ft*
 - [Those of us in our fifties have to fight for every basis point we can](8a5868d8-bb7f-4875-bcea-8e4572200eda.md) · *equities*
 - [Gstaad Guy’s new jewellery is aimed squarely at the one per cent](d95c90e8-255b-4326-9230-a184731b46c8.md) · *ft*
 - [When the CEO works from the beach](4579c5f8-34b4-4141-bfb9-3f4c74c0a183.md) · *ft*
 - [How much will higher tariffs hurt China?](d3ee160b-894b-4a5a-9c0d-2a411c3c2ad7.md) · *equities*
+- [Ukraine’s incursion disrupts Putin’s war of attempted conquest](e9346484-268b-45db-9b54-2f89d237212b.md) · *ft*
+- [Culture chat: 'Love is Blind: UK'](2f569766-1b2c-4f31-9d1b-4caf791bfbc8.md) · *ft*
+- [Donald Trump’s economic plans would hurt US business, report claims](147ea8a1-7d3f-400d-83dc-339b94ef94de.md) · *ft*
 - [Asian stocks rally as fears of US recession recede](69e20cd9-9e95-49ee-9395-7766f03e6527.md) · *equities*
 - [FTAV’s further reading](22fa9580-3cd3-46ef-a091-181faff90ab6.md) · *alphaville*
 - [Jason Furman: ‘Immigration has been the most important factor’](aa827d6c-f2c7-47de-9aaf-421f7d0059d2.md) · *unhedged*
 - [Transcript: Culture chat — ‘Love is Blind: UK’](90e5c5fc-3cbf-4930-b961-670a4d7ec8e1.md) · *ft*
 - [British retail sales rebound in July](e90fb7a5-39e2-4859-bd03-0816ac3bd23d.md) · *ft*
+- [Thailand appoints 37-year-old Paetongtarn Shinawatra as PM](5d5694fc-fdf9-49ad-91ff-4a40592f8115.md) · *ft*
 - [The investment industry’s real ‘Big Three’](d7ac115f-a0af-4d95-acab-80955023e711.md) · *alphaville*
 - [Revolut secures $45bn valuation in share sale by employees](16e03010-0a94-467f-a73f-87e9d773b60d.md) · *markets* (technology)
+- [Tory leadership contender Mel Stride ‘good on paper’ but his timing is off](b13b8c78-dbfa-46e0-aa99-21f56c0bb068.md) · *ft*
 - [Bucket or beret – which summer hat should you wear?](0c0dd162-c007-49fa-8e95-bb383880be9d.md) · *ft*
 - [Australian breakdancer ‘Raygun’ stirs debate on Olympics selection](6153e360-3845-4c56-b090-ac0c83489dfe.md) · *ft*
 - [Billionaire, Nerd, Saviour, King — what is the truth about Bill Gates?](095b3373-8aaf-46c9-981c-09a3f47c96a7.md) · *technology*
 - [Ask Shrimsley: am I a snob?](77714b2c-aa8b-47b9-93a6-23884ff2ce8d.md) · *ft*
 - [Farm Hall, Theatre Royal Haymarket review — country-house drama goes nuclear](2ab08d01-1293-447b-8315-133aec8cef90.md) · *ft*
 - [Ukraine orders evacuation in east amid steady Russian gains](12fd40a6-4821-4d24-ac63-cb8a59373f5e.md) · *ft*
+- [Train drivers to stage autumn strikes on UK’s east coast line](20feb14f-79e7-418b-8ba7-3323e1ee6322.md) · *ft*
 - [UK’s new electricity highway will not break through the power jam](f45e4354-f152-469e-ac41-f1147f3f99b2.md) · *lex*
 - [BioNTech/Pfizer Covid and flu combo vaccine falters in late-stage trial](705af7c7-8333-4b54-9fe0-e0ed96d52706.md) · *ft*
 - [PwC fined record £15mn by FCA over London Capital & Finance](96f809ec-b109-41c7-8e3d-94543518fdc0.md) · *markets*
@@ -45,6 +64,8 @@
 - [Junior Isa rich kids are sitting on pots of gold](4a840f5d-fba8-4a10-a42f-23035666eac0.md) · *markets*
 - [Broken Threads by Mishal Husain — an elegiac and poetic family memoir](fb959451-d1c5-4583-8f80-c7d2aec9b8df.md) · *ft*
 - [Diary of a garden rescue: Patrick Grant gets to grips with scything](f86708cb-8919-4cfc-a939-852ad801fc9c.md) · *ft*
+- [Tim Walz, JD Vance and the art of sidekick style](6a3dd815-de57-4747-917e-5135c1c28b16.md) · *ft*
+- [Could a handwritten letter help you buy a house — or convince you to sell?](c30c1633-8cf1-4e70-b8ea-8a1ebed614ca.md) · *ft*
 - [Polluters are paying higher interest rates, ECB finds](c2408062-68c4-4a50-af9a-29099e95dda1.md) · *markets*
 - [‘Fortnite’ returns to iPhone and Android in EU after antitrust fight](7c3fbb47-182b-4778-a5c9-6679386bd2d7.md) · *technology*
 - [US-led mediators present ‘bridging proposal’ to end Israel-Hamas war](924f57cb-ad27-4c91-8a54-cdff8822a4b7.md) · *ft*
@@ -56,20 +77,27 @@
 - [FT Weekend Quiz solutions](85a2715e-854f-4114-8dfd-2acce291950e.md) · *ft*
 - [FT Weekend Quiz: TS Eliot, Sarah Jessica Parker and Spider-Man](68f59604-a4be-4d76-9727-3176e8ae43ed.md) · *ft*
 - [Hackers return to their roots](c9020b5c-5766-44b0-9bc7-d5d86c77a681.md) · *markets*
+- [Carol Kane on new film Between the Temples: ‘It felt so wild in the making!’](363fa126-3593-43ff-9fce-5999fe8ba9de.md) · *ft*
 - [FT Weekend Magazine Crossword Number 704](4e3ba10e-f8f8-4cb4-8a01-4033207d8430.md) · *ft*
+- [Memo from Europe: what would a Kamala Harris presidency mean?](e8f3bf57-a3ec-463c-85c9-74e91ac86d3e.md) · *ft*
 - [Parisian hotels win late boost in patchy Olympics for tourism](94fe9079-94c1-4963-8a8a-965df72f3e15.md) · *ft*
 - [Secret superyacht trips and fake documents: how H2O tried to cover up a scandal](007bc929-70ce-48ee-9aa9-9d7d9e2319f7.md) · *markets*
 - [Kamala Harris plans tax breaks for families in ‘laser-focused’ bid to ease cost of living crisis](fbd3699f-8b15-4504-be5e-3b7a0d0aee23.md) · *ft*
+- [‘Woeful’ probate delays add to stress for grieving relatives](2813106f-abb5-4442-bf3b-357469694b1d.md) · *ft*
+- [Rental affordability in Britain at worst level in more than 7 years](1b378f87-02c0-4d00-bd36-db721e939b7c.md) · *ft*
 - [Time for a grown-up conversation about immigration](debc2c2e-ce6b-4029-96c6-8dc8d19a0f63.md) · *ft*
 - [Three MPs injured as fight breaks out in Turkey’s parliament](340568a2-fe55-4cb7-9fba-e0c4dd2c01dc.md) · *ft*
 - [The welcome demise of ‘day return’ business air trips](ffb6fe2e-5855-4bf4-803d-910990c54a17.md) · *ft-view*
 - [Patriotic gifts at a 10-year high — from just six UK donors](d88d4695-dfe1-4d91-a52c-1cddfa04904b.md) · *ft*
 - [How do you plan to deal with the Great Wealth Transfer?](8dd7f775-c445-49c2-a19d-811a611f5ade.md) · *ft*
+- [On the way to Wyoming](335995c2-feb6-49f6-b3b5-0b872b3066d0.md) · *ft*
+- [How do you solve a problem like Elon Musk?](98b9fccd-b8e5-451a-b04a-47ceb1a2efae.md) · *ft*
 - [Buddlejas are all aflutter](4a5075b4-01e5-429f-a0f5-38431d6bf434.md) · *ft*
 - [Working from beach: will Starbucks’ new remote boss set a trend?](26849ca0-77f5-41b0-81af-8a33e770c7a9.md) · *ft*
 - [How dangerous is the mpox public health emergency?](6b6781d3-60f4-4f3f-98cb-1719782c4a7a.md) · *ft*
 - [Summer shakeout in markets reveals the excuses to sell](59a20ba3-e09b-476f-a719-912fbde646a0.md) · *equities*
 - [Banksy, the guerrilla street artist loved by the market](034a8bac-c95f-471e-b2c3-26b874805b06.md) · *ft*
+- [Stockpickers: Reinsurers reap the rewards of an increasingly risky business](0c46c807-8c93-4523-8c8a-dec8a7a3a032.md) · *ft*
 - [Directors’ Deals: Vistry investor cuts stake](44aa7fad-2e65-4434-a276-a6d5e537f029.md) · *equities*
 - [Teething troubles in the green transition](88e1bcc7-9d0d-4b17-9aef-1ad2176fa368.md) · *gillian-tett*
 - [Who’s afraid of Elon Musk?](b2910e6f-d390-40ad-a896-e8ba9f9f9249.md) · *technology*
@@ -77,6 +105,7 @@
 - [UK consumer spending data is messy but reveals resilient demand](43700504-fa39-4031-b42e-9776d60dccca.md) · *ft*
 - [UK annuities on track for best sales in a decade](7afd7f27-825b-4b84-9bfd-b400f3dc5c2f.md) · *ft*
 - [Transcript: How do you solve a problem like Elon Musk?](5d95e64c-b847-498d-8d89-3bf981f6ba27.md) · *ft*
+- [Letter: Even artists pursuing their dreams want clean streets](8e139c7e-55b8-4e22-bb68-340f5a5adc37.md) · *ft*
 - [Letter: One penny the Treasury won’t have to spend](9bcf1bde-eafe-4812-bd43-9b831210919d.md) · *ft*
 - [Letter: Bright spark in the crowd was none other than . . .](8035025c-39fc-4ea1-9c5e-de14a3141fb5.md) · *ft*
 - [Letter: Recalling Woolf’s lecture to a Kent girls school](60b55492-282d-4739-b1ca-2970da94669a.md) · *ft*

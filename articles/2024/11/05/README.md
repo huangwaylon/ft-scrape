@@ -1,16 +1,206 @@
 # 2024-11-05
 
-12 articles · [November 2024](../README.md)
+202 articles · [November 2024](../README.md)
 
+- [Letter: America decides — and your columnist is on the money](152874bb-0c30-4c81-a37d-cd40a92c6ee5.md) · *ft*
+- [UK government aims to ban smoking outside schools and hospitals](f87f4e41-8e75-456b-bca1-b0ec73e18dd4.md) · *ft*
+- [Wolf Hall season two TV review — the majestic return of BBC’s superlative Tudor drama](1acb5da3-996d-4b5b-a902-169a650a23b6.md) · *ft*
+- [US votes as polls show Harris and Trump neck and neck](8811a665-4552-4409-a33f-d36eb65520eb.md) · *ft*
+- [Ask Adeela: can I clear my cystic acne?](0c4cc057-248e-4b1a-a76b-6bf1ac904adc.md) · *ft*
+- [Letter: Empowering Starbucks baristas? This is laughable](5210ff10-1523-4f5b-969b-16448e0a16a0.md) · *ft*
+- [Letter: Listen to Humpty Dumpty](f3c88192-0d7e-4e75-9f53-11b89ef0c774.md) · *ft*
+- [What to expect on US election night](41bf76c6-8715-488a-9e20-78c5efbd477e.md) · *markets*
+- [UK cabinet split over allowing third runway at Heathrow](a387e13e-f67f-4bae-8fc8-bbee5be56c57.md) · *ft*
 - [Vanguard deposes BlackRock as provider of world’s second-largest ETF](3067c4ce-8d0e-4307-8b1a-a7edd21639ff.md) · *equities*
+- [Five economic areas the incoming US president needs to tackle](1c14a0b4-e36a-4158-ba89-4ba1da9e6723.md) · *markets*
+- [Unearthing London’s best autumn-truffle dishes](4ac4c8d5-4489-4049-b120-8262234c3cee.md) · *ft*
+- [Wall Street tribes hunt for election victory](200aeba6-c8f3-4703-bcfc-27507ba9c06b.md) · *ft*
+- [Shipping containers are turning Islamabad into ‘Containeristan’](599bb150-8e86-4f2c-9f7e-0f51ef7f1f34.md) · *ft*
+- [US employers warn staff to remain civil to avoid election conflict](0d1635fb-28d3-4e0c-9440-719e44c994d8.md) · *ft*
+- [The Hotel by Daisy Johnson — a house of horrors](f884e2f1-8f62-4886-882f-b85b3c29e809.md) · *ft*
+- [Not every nail needs hammering with trade policy](0d8409ee-8105-4926-a932-8fe61e031683.md) · *ft*
+- [Nicotine pouches prove a hit but come under increasing scrutiny](8a4ab7c8-574c-4aa7-a8bb-7f6ef0d4b973.md) · *ft*
+- [Litigation ‘tsunami’ breaks over Argentina’s President Javier Milei](d35991dc-cece-454a-a158-4b25b58f7c34.md) · *ft*
+- [Is Germany’s business model broken?](6c345cf9-8493-4429-baa4-2128abdd0337.md) · *ft*
+- [Letter: US election presents Ukraine and its allies with a vital dilemma](6d4e366b-01a3-4575-9d3f-aef9266eb57d.md) · *ft*
+- [Divided America: will gender decide the US election?](f984bc60-d8dd-4886-aa7f-bee950119bb7.md) · *ft*
+- [Norway shows just how China has advanced in cars](eef1849d-8fe7-4587-9f4f-d489c5a29c19.md) · *ft*
+- [Britain will need gas plants as ‘back-up’ for wind in 2030, says grid operator](2b3aff38-570c-4718-b26d-3fa346110b14.md) · *ft*
 - [FTAV’s further reading](da63e2e5-ac26-465e-b0d7-0ae34e1e4d1d.md) · *alphaville*
 - [Amazingly, there is more to say about the UK government’s £3.8mn wine cellar](f9350546-3fdf-4d02-be91-5d9dfeb5e03e.md) · *alphaville*
+- [Boeing workers vote for 38% pay rise deal to end costly strike](965957db-45b4-4677-8046-e0ad4b891a72.md) · *ft*
+- [Schroders shares tumble to lowest in over 10 years after warning on outflows](28ac43c1-4116-40f3-9444-3c41454b702f.md) · *markets*
+- [Poland detains four over Russian parcel bomb plot targeting US-bound flights](b58a209c-cbf2-4e9e-bbf4-7af0aa55e0b6.md) · *ft*
+- [Six of the hottest tickets for the EFG London Jazz Festival](a31b4747-1651-4dc6-afee-796bf835ec17.md) · *ft*
+- [Budget to benefit less affluent shoppers despite hit to business, says Primark owner](0ea18cda-db5b-4823-90d8-4f7eb159b61b.md) · *ft*
+- [State Street says it is ‘shopping’ for a private credit manager](4eb93b34-6eb1-4e4a-a3c6-92357524a92b.md) · *markets*
+- [Kemi Badenoch rewards early backers with shadow cabinet posts](2180578b-0440-4ec2-bcab-bdf22e79aae7.md) · *ft*
+- [Lard almighty! The return of the most misunderstood fat](47a70eb9-4a25-4209-aab6-3acc38e10b9b.md) · *ft*
+- [Botswana must mend ties with ‘golden egg’ De Beers, new president says](b808388e-2592-44a3-9810-83eb1959fdf8.md) · *ft*
 - [The UK gets it wrong again on fiscal rules](f902e07b-00ec-4be2-9eca-0710ca754c6b.md) · *alphaville*
+- [Elected AfD official among 8 arrested over alleged German far-right plot](70528d00-e83e-49c2-a566-5309bd8eda71.md) · *ft*
+- [UK pays more than EU for gas as winter looms](6d4c632f-39e1-4c93-8f1c-ba2b7a79752d.md) · *markets*
+- [Will Mexico’s vast solar potential remain untapped?](28bfd4d8-9d4a-4ad2-806f-499fc24c0a66.md) · *ft*
+- [What in Me Is Dark — Paradise Lost revisited](462d00c6-cd5e-4731-a3aa-cf28c48cb967.md) · *ft*
+- [Canada’s Trudeau government under fire from all sides on energy and climate policy](cf0cd4d0-c652-4695-94de-7a377dc6eb3e.md) · *markets*
+- [Will a view of wind turbines devalue your property?](2e62b29d-c3e2-48ef-ba55-7722a27a0a48.md) · *ft*
+- [Dollar jumps as ‘Trump trades’ push US bond yields higher](a02de301-b446-4d3c-8001-f0b3ee932b91.md) · *markets*
+- [What England’s tuition fee rise means for student and university finances](935ec107-c9f2-48e5-ab96-fccced08415c.md) · *ft*
 - [Simplifying BT is a tough ask for boss Kirkby](e263b847-a9d0-445e-b0fd-edf9327307bd.md) · *lex*
+- [Gorillas, AI and the future of the nature finance market](f92e2c95-8200-4e82-989c-00fcb155c2ae.md) · *ft*
+- [Will gender be the defining story of the 2024 US election?](71ebc95e-e6cb-4699-9b5a-1defc83238fa.md) · *markets*
+- [What Donald Trump’s former allies say about their old boss](3b93995c-e65e-4532-afc6-9675c35f5a62.md) · *ft*
 - [What does ‘Hot Mom International’ actually do?](d22d627a-4e1b-4566-a306-125c308f6cde.md) · *alphaville*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](0391fa9d-ffa4-4fad-95da-f23b2acc7b3b.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](0894b034-2327-47e6-8273-10af2b331d53.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](09410951-b96d-4931-a332-7144544b5d40.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](096ed631-e8f6-41de-9696-2995e5958e62.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](0f59530e-9cad-4802-a410-947beb635306.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](1043dd83-559e-4904-8aa1-c56e4f561abe.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](1530639a-25ab-4e3c-b25b-3b1f76fde93f.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](15a4e8d1-c083-45e3-970c-e70249e7031d.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](16a34823-7d14-4632-9413-d385604b9e33.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](1762aa92-b261-45a5-bba0-082dc5d0fd7e.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](1834582c-4984-4d6b-b51c-f603c1a786e5.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](198a47aa-d774-479e-86c9-999bfa6ed9a0.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](1e09cec4-24b8-408a-be7e-6e3d7bfe3728.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](1f58ddab-45e6-4aaa-97fb-56388a19f551.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](1fc20929-26b3-4099-841c-4a07342a82e4.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](2321577e-5816-4c4f-b72f-4e68b8b162f2.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](23ccd8d8-8497-424f-8800-bfa58a70bcbb.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](23d1490d-4a5f-4d02-b788-fac45e09644f.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](25213165-9ee2-4360-8fa9-bbeb49cc10fa.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](281b74bc-6533-410e-a917-5f3ac5b8625d.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](2ae96247-a664-4d88-90bf-764ac3266eed.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](2e17d21e-d0e7-4e5e-99dd-7a2703e7fee8.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](30582ffa-6949-4f3c-9180-9b74331fdc14.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](30590675-79c3-478a-9f2a-18018ffef190.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](30eafade-9ed6-4832-8f98-326cc9c5752e.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](31a763fc-93b7-48c9-9650-4b01683e715a.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](32a7543d-e201-4019-8e88-c20b1e49220b.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](34404a2f-101d-4f6a-a544-b75cd8226170.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](34489e14-63b6-471e-82e2-dafbf77d2d1c.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](367ce91f-4cf2-4f5c-85fe-80124a2a22f6.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](38f3c1e5-9286-413b-bb19-8e192c83757a.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](3b14904a-18e7-4b59-a45d-3477a6c03d9d.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](41a21b2e-7d57-43a2-9a96-85c11f096339.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](42246652-a4b9-445e-a95b-0fd85363fe03.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](445fb7f8-aa52-483f-980d-e12606b7a5d6.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](4705d75f-1aac-4cc5-be0f-5681ff556ef9.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](4ba1de0d-bdbb-45a1-a613-11e38467f66d.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](4bd21957-22e3-4aa4-843c-78be50d7bf97.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](4c4b133a-9ad1-4afa-a1c9-7f1ff64e126f.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](4f5ad419-0be6-4a27-b965-0afb7a2fe03e.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](4fd288f6-8b19-45cd-b71d-a8467a277733.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](516a5586-83fd-4aa2-866a-bcbc5344b4f8.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](51d636f1-633c-4b24-b6dc-f0716a82306b.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](52412dfb-641a-4ba5-b439-5883890a0dd0.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](5785647f-ae6d-49fa-984f-4d88acc03659.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](57e28ec2-6d51-4886-9f08-04b1c10f7d69.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](59e3cbc3-f7cc-45a8-af65-bc2cdf5fca6a.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](5ab183be-a5a6-471f-8a6e-607689d324d9.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](5c40299c-d5cf-4a33-b36a-4fefd5c21f52.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](5edae841-0954-4193-bbbb-480b3bdc5616.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](6176eb89-ea1e-4309-a8af-db3616087df2.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](61e0b2f7-c8a6-4993-9bcf-e22f41652f31.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](6303ae17-b88c-4545-801f-04279cc20a3f.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](67e8cc8f-47f5-4903-a10b-5a49f9c63a1a.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](6999f42d-cd7a-454f-aad4-5c3baac2de23.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](6b5f3887-259d-42b4-bc98-8f4351865544.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](6e4920fa-0ad0-4ff2-8111-33c2727560a6.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](6e7b0ab8-f54b-4cc8-8885-3432779ef5eb.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](711ff142-44f4-4962-ad75-2287a1b00633.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](72c0ea96-9d39-4804-86a8-346fb05557fe.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](76ba0690-3842-42c6-a399-9b8267992215.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](78a5f3ac-8381-4562-8088-8ff9171a2275.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](7ada694a-903d-4a08-b33d-27b125bdb771.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](83f38a36-2a73-4061-b844-c11bf43160ae.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](882c2800-ac19-4676-ae9c-e0824913a207.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](8a0c2b82-4603-4211-bfa5-48a128313b19.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](8a589a32-ebcd-4da8-825a-b71eece80336.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](8b4f4ef9-a628-4027-8060-0e7827a34ed0.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](93ea6fbc-53a0-4d85-a0c3-ac4c45aae7e5.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](94147a94-d535-44a7-8697-b0cd1e22f035.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](952e1269-52bc-4c7f-befc-436133b4c811.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](9979346c-2f5b-42f3-8a3c-2cc6d52e9863.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](9d3ae722-a856-45f5-817b-4dd25ca95cb1.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](9f1183f4-a769-40a0-89a5-7585e0a2a55e.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](9f221124-777b-4414-ad5a-d92aab204b92.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](9fc2d0e6-ed3c-46f0-858e-d4960dac1053.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](a06daf07-b853-448b-862b-5e7cb5d1d452.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](a300e1dc-0a0d-449f-9e89-e8141594b108.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](a62c2a5a-bec0-45f0-a347-3914b52a2de3.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](ae1846df-51af-4bd1-be17-850ae729af4b.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](aef14667-e286-485c-8be4-e36f40fd74d3.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](af494afe-b425-4c3a-8f25-c3bb588cf501.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](b08def28-bfa6-4a66-8b8f-eeaf621242c7.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](b1f42791-2de8-4940-a3b8-5e3c0d3bc28b.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](b6768f63-f3e6-497e-bb7a-ac8b1f6a7e74.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](b7848666-b51e-48d7-bc8e-591d1c162d79.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](b89bff3c-d5fc-400b-95a6-e895c14b2191.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](b933b03b-6b57-4db3-8cdd-886058bb342f.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](b99a51a7-d99f-40f9-bb58-c1f3c550d8a5.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](be8ea245-fcc0-4efb-8a09-42ebb66b847a.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](bea4f987-45f5-4a14-ab31-e6285a71b391.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](c2fccc70-4a53-4944-91a7-d80afa1c9077.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](c3ea263e-d06a-4f74-88b9-d2f60c840fca.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](c521f3a1-d083-4aa7-a38f-61d691a0cc11.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](c6d578e7-24e6-484f-8f86-162ef0d2ec95.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](cb62c9ec-90d4-4d15-bd23-610bc3a4eeef.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](cc07c57a-1be2-47b7-8d4e-3e172bc7945d.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](cc6cd563-8c42-44d5-9979-65346a6d560e.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](cfd2eb18-73f5-479a-94ad-08c5e39755e4.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](cfd5cf18-78b0-4b94-80e9-9668346b3e7e.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](d2c8f91f-3f5b-472f-a4a9-a08306b8334e.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](d4660cbb-d9c2-462d-bda9-75424347aab2.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](d4de4547-5c25-455d-a0a7-11bc77c51047.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](d5b7fe78-6dbe-4282-abda-793fdd80944c.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](d6d4ad68-83b1-4f10-b0df-f55936fdcc3a.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](d723b761-8ecc-4059-abc5-89a904e1fd07.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](d8e90c85-ed73-47ad-baf6-5fc50565f8a8.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](da4e2069-4468-496d-b9f2-911058994463.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](db486bca-1848-4075-be02-ad5d68aaa67f.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](dc314d9c-a5f8-4b23-a04e-d005b7fb2034.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](de5383de-a7ae-409b-81dc-733fbaf70829.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](de685b89-6006-4cf9-8e6f-c53baf363229.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](e19d7bce-6f15-4cd6-b31e-b37cd75523a4.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](e31d3bd7-937b-487c-9a64-a260e0456059.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](e44e3b7a-f372-4d03-81d9-89ab375723d9.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](e626c1c1-252d-4e9b-90ef-99afd0b68e2a.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](e6efad11-b4cc-4e79-85e5-7c54ed59e6eb.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](ec70e2ee-1492-490d-840e-17c694467dbb.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](eec384c4-8239-48f1-a330-3deefd5775b2.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](f4b10ef4-36d3-42b5-b6a5-257dd3104ed4.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](f4c85220-d63d-4f1c-80cd-b75d9e4521ff.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](f61fd0ef-6e39-447b-8c39-4bfdea56095d.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](f7172c7a-2743-4f2a-ad34-5995e98329a6.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](f83fcbba-0db3-4127-a698-ec680339d9f6.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](fbd20260-492b-4d15-bb70-3382bd3ac010.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](fd501006-d9e8-4274-8c53-03b76f868db7.md) · *ft*
+- [Napster’s lessons for the AI age](5bfa8508-d4cd-41d6-ba92-047522e61740.md) · *technology*
+- [UK Treasury breached legal duty by failing to reveal overspend, says watchdog](e3b03b53-aa53-4296-ad5e-11c5ff7e620c.md) · *ft*
 - [Carbon fines will only add to Europe’s automotive pile-up](51196335-65c4-48f7-bd02-ec3e670ee429.md) · *lex*
+- [China to issue first dollar bond in three years in Saudi Arabia](0d2a3dcc-9d1e-4741-84dc-8e5a81303a1b.md) · *markets*
+- [Spain’s Navantia seeks extra £300mn from UK to rescue Harland & Wolff](67881d8c-3b40-4d25-ae7e-24b2e11abad4.md) · *ft*
+- [Apple warns investors future products may never be as profitable as iPhone](e30eb646-a7ad-496e-8fa4-ff1b4445e853.md) · *technology*
 - [More muddling through won’t deliver the growth Britain craves](2214a41d-c702-4c60-9c36-490cbea54b65.md) · *martin-wolf*
+- [London Underground strikes called off after ‘improved’ pay offer](633a4f86-d0ab-486b-ae8c-4786a838d354.md) · *ft*
+- [10 new spins on the tennis bracelet](9b28ee86-65d8-4ff3-be40-9ba720e6d1c4.md) · *ft*
+- [Daniel Barenboim’s West-Eastern Divan Orchestra enchants at the Royal Festival Hall](f67b6be4-96f2-4f1b-92a4-1212ca8967ff.md) · *ft*
+- [Reykjavik review — fishing boat drama splices realism with the supernatural](954479ce-f96e-44e4-897d-bda6f174579c.md) · *ft*
+- [Israel hostage families attack Benjamin Netanyahu over Hamas leaks](b991bad5-0815-43ee-9108-0c8ce87bb71b.md) · *ft*
 - [Volatility is being weird](551477c9-0e96-4c8d-9e03-586d1289cb28.md) · *alphaville*
+- [Donald Trump and Kamala Harris spend $3.5bn in most expensive presidential election](c3613e1b-c15d-47b8-a502-400c4114c09e.md) · *ft*
+- [Labour hedge fund donor’s profits drop 76% after restructure](0bc7a27a-ccd9-4092-bb7f-9819a5f0971c.md) · *ft*
+- [ADM calls off investor webcast after new confusion over its accounts’ reliability](a6048b03-52e2-422f-b1b8-957507d89197.md) · *markets*
+- [Netflix offices raided in Paris and Amsterdam over tax probe](439d31e5-a431-458d-8c20-15564a69dd5c.md) · *technology*
+- [Benjamin Netanyahu fires Israel’s defence minister Yoav Gallant](82920eec-a4d0-4cbf-a0b2-599ae44091aa.md) · *ft*
 - [British farming needs a clearer future](93f4ac90-3286-4d02-9321-efc105b4ece9.md) · *ft-view*
+- [Serco tracking devices on prison vans disabled after cyber attack](84753e89-b769-42fb-ac85-a76b91c3fe1f.md) · *technology*
 - [An urgent update on UK wine](f3183139-b47b-4d55-a872-07845400a7ac.md) · *alphaville*
+- [Bomb threats force authorities to extend voting in Georgia](b6fc06bc-d777-46fc-822a-82412cdfc9a3.md) · *ft*
+- [Do the markets even care about the US election?](c1d215d0-a945-45b1-8ad1-1834ba50ae2e.md) · *markets*
 - [The hour between donkey and elephant](25ed870c-273e-49cc-b752-280811a7573f.md) · *alphaville*
+- [Super Micro says review found ‘no evidence’ of fraud after auditor resigned](9e8eae65-8c29-4ab9-aea6-89e0a7a2f356.md) · *technology*
+- [How to be a kind manager – without being a pushover](9449c1a9-4fcb-41b7-a59d-48ec7fc9ca6e.md) · *ft*
+- [Psychology class: Teenage social media use strongly linked to anxiety and depression](aa433fd3-7844-4254-85fe-6970be6532a9.md) · *ft*

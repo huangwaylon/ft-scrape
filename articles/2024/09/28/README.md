@@ -1,15 +1,22 @@
 # 2024-09-28
 
-31 articles · [September 2024](../README.md)
+48 articles · [September 2024](../README.md)
 
 - [Kamala Harris vows US border clampdown in attempt to neutralise immigration issue](f9114744-5828-4d49-9b84-909a4297e630.md) · *ft*
+- [Tory conference: Sunak to leave early as leadership race dominates agenda](decf5fd1-8c66-4c35-9e91-8608559acf8b.md) · *ft*
 - [UK banks more likely to pay out fraud compensation than overseas rivals](bbe888ac-8888-40f6-9fb5-d89150025d36.md) · *ft*
 - [Feathers, bones and human hair — the new materials for design](24fa5345-9416-41c0-979b-32cdb1de05ef.md) · *ft*
 - [Strategies to beat the AI bots](552f5c8d-4777-4965-937b-65df5d13e39b.md) · *equities*
+- [Karla Osorio: ‘I have a young gallery, but one that was started when I was 50’](c99b65c1-3305-4665-a5af-6b4a22366cb1.md) · *ft*
+- [Some Men in London — a magnificent history of postwar gay life and moral panic](f2ae2714-d815-4441-8664-a7a9ac9658f2.md) · *ft*
+- [Art and design in London 2024](28ce1003-88e6-49d0-8a2c-76922eae08f2.md) · *ft*
 - [How a kitchen porter’s zen was ruined by the group chat](753d2af4-90cf-4ce0-ade9-f7edf1bbdeae.md) · *technology*
+- [Are wine clubs worth it?](d1ac06a4-b85a-4cfa-8d7c-7f8c4758b112.md) · *ft*
+- [In-demand hairdressers are downsizing. Good luck getting an appointment](3656e53b-03fc-4366-8943-83a22c4a835a.md) · *ft*
 - [Artist Slawn: ‘You’re buying not just a physical work but a little part of me’](e0d88aad-4e0b-4ac1-a2ca-60a31691ba20.md) · *ft*
 - [New towns are back. But can we still build them?](3ae5ce5d-a990-444c-b6f3-05710f27b10e.md) · *ft*
 - [Chungking Mansions, the chaos and glory at the heart of Hong Kong](34b68981-fad4-428a-89d5-c2e61151642c.md) · *ft*
+- [Should London’s tax exiles head for Spain, Italy . . . or Wales?](0f9be78c-66d7-4d66-af87-98031aabbdef.md) · *ft*
 - [Andrea Orcel, the ambitious UniCredit chief eyeing his next deal](84ccecfa-f139-4cb8-9966-a8de0b6acf8c.md) · *ft*
 - [Who’s left at OpenAI? Sam Altman consolidates power after failed coup](85d6ff56-89f1-4720-bc2f-dceb82402c4e.md) · *technology*
 - [Substack is design journalism’s irreverent new home](ee603e66-65ce-4989-803f-ad6591ecd071.md) · *ft*
@@ -20,16 +27,26 @@
 - [Designer Ori Orisun Merhav is bringing shellac back](86e320ba-053e-47a6-9737-4b4d29814112.md) · *ft*
 - [DoJ uses its Big Tech playbook against Visa](a55bc6b6-3c39-4295-8798-7f93ff7d917d.md) · *lex*
 - [Peter Jay, economics journalist and broadcaster, 1937-2024](64347b9c-a4a9-4e79-95a1-15d40d423a08.md) · *ft*
+- [Many happy returns: 60 years of the shinkansen](46bc31e6-6994-4f0f-859f-afe610afbbfe.md) · *ft*
+- [The canvas of life’s seasons](2d916c9b-fafe-457e-8d21-0b6763430668.md) · *ft*
+- [How the tiny village of Douzens became an organic wine hotspot](7dd9b3fc-800f-4611-ad6a-1770c0af1f1e.md) · *ft*
+- [What happens when art and science collide? PST Art in Los Angeles has the answer](d57acbad-74b8-4566-96db-68e238d17218.md) · *ft*
+- [How to lose sight of what’s important](dbf65880-1e59-456c-aa81-4456da00aade.md) · *ft*
 - [Swamp Notes: Harris and Trump pitch their economic visions](b9ed1b15-d9e5-45f0-bcbc-d305d1a6e0e6.md) · *ft*
 - [A big bet on basketball](aa53a69d-4062-4ae6-bcbe-c3c09f312dfa.md) · *ft*
 - [Israel kills Hizbollah chief Hassan Nasrallah in massive strike on Beirut](1813070d-7249-4a4d-9c1f-a828a356f9f7.md) · *ft*
 - [Marquee New York property seeks $3.5bn in test for office real estate](993b8386-045b-4aab-8370-1c1251f3b10d.md) · *ft*
+- [HTSI editor’s letter: the art of intimacy](4e685970-47c0-4037-8e56-389e37e2d7ec.md) · *ft*
 - [Paying the price for European security](b7c7e0f2-00be-4b04-b6b4-098ed2985b8d.md) · *ft*
 - [Maggie Smith, actor, 1934-2024](1b842b22-c196-479d-b3da-5aa9c3bca2d8.md) · *ft*
 - [Global egg price surges as avian flu hits supplies](f89f48c7-6953-424f-9126-bd39489951c1.md) · *markets*
 - [US arrests spark cartel ‘war’ in northern Mexico: ‘Like a narco pandemic’](0f883ce4-c922-48a7-b9e8-7793fccbf0c9.md) · *ft*
 - [Eurosceptic Andrej Babiš eyes return to power in Czech Republic](d97d1354-6e82-4def-875a-3e2fbae3add8.md) · *ft*
+- [What Rick Astley can teach us about giving up](7938b5f7-d7c8-4acf-9697-50b840779f89.md) · *ft*
 - [Vitol-owned UK power group enjoys profit surge on market disruption](ebe6d8ed-acf6-4e4d-9ffe-5aa27e4500bb.md) · *ft*
+- [Hassan Nasrallah, leader of Hizbollah, 1960-2024](bf64c04d-7c7e-4d7e-990f-3bf8cf41f4cf.md) · *ft*
+- [Nasrallah attack is culmination of two-week Israel campaign against Hizbollah](ca7d4a3a-5ae3-42c7-9a12-c93b5fbc528a.md) · *ft*
+- [After Nasrallah’s death, the Middle East braces itself](f78a4277-8f94-40c4-a4d4-6c0bde361ecb.md) · *ft*
 - [Israelis cheer death of arch-enemy Hassan Nasrallah](f3d4c700-1ea8-42b5-9943-4510aee16403.md) · *ft*
 - [Labour to tighten UK rules on ministers declaring ‘freebies’](62814cca-1af5-4dd2-8e76-92954359dcfc.md) · *ft*
 - [Sunday Number 60: News Puzzle](2ec8eb15-e3ed-47ee-bee9-5431356355cb.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-07-07
 
-81 articles · [July 2024](../README.md)
+87 articles · [July 2024](../README.md)
 
 - [The workplace under Labour: employers braced for biggest shake-up in a generation](0a6a665f-ce5f-4d70-8302-001e6646db91.md) · *ft*
 - [How Saudi Arabia’s MBC came to dominate Middle East streaming](c20b3bbc-b3a7-46c0-91ea-88e60501d922.md) · *technology*
@@ -23,7 +23,9 @@
 - [British Airways under pressure to improve as cancellations soar](877851e3-1f12-4d85-8e54-7a5488541600.md) · *ft*
 - [The City of London’s wish list for the new Labour government](3da2f17a-b14f-4679-ba6b-5c2664459cea.md) · *markets*
 - [Cohabitation or grand coalition: France frets over next political chapter](a7c5fc5a-b73f-4e3e-ac95-db833526a063.md) · *ft*
+- [Behind Keir Starmer’s new approach to prisons is a cautious message](4ecd86cb-0e4f-4d13-98a6-548cf6a3c20b.md) · *ft*
 - [Netanyahu insists any hostage deal must allow Israel to resume fighting](58dcbaeb-bf55-44d8-b11c-7f763fac5ac5.md) · *ft*
+- [Is US inflation still falling?](2512eef7-804c-4609-b1a1-f619c51be5c7.md) · *markets*
 - [Keir Starmer begins tour of UK nations to ‘reset’ relations](a17f24f7-1870-4d73-8027-bc0e8b57d1f9.md) · *ft*
 - [French voters flock to polls in high-stakes run-off](6e5a967c-f239-41f8-8d9c-907f5271a470.md) · *ft*
 - [Europe needs a bolder plan for capital markets](b49c5b74-6ee5-4dc9-96d7-1808c12a3062.md) · *markets*
@@ -40,6 +42,7 @@
 - [French election as it happened: Second round results in hung parliament](164ef1d8-c580-4718-911d-e9d46296cf58.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](197270eb-59ff-4aa4-8d39-8d7fd78402af.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](1c8a26da-8869-441a-85e7-abe8778fa2ad.md) · *ft*
+- [French election as it happened: Second round results in hung parliament](1f47a300-6b01-48a1-8b3a-b57a6760405e.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](2038ee13-6890-41b5-9fc5-6feaa37a7f51.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](23d0239a-8585-4c44-b9e3-2c62249b931b.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](24a4d913-8d52-4d99-b208-29ee74809298.md) · *ft*
@@ -68,6 +71,7 @@
 - [French election as it happened: Second round results in hung parliament](aceac260-9274-47bd-a7ea-d99d5b79df29.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](b963847b-fa0a-484d-b24c-05391ea678b3.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](bae73e9e-cc98-4930-bfe0-75bfdf120381.md) · *ft*
+- [French election as it happened: Second round results in hung parliament](c7b17e85-a2db-4cba-982a-bd4cc7bf7426.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](d1200d9d-5d6e-4839-abc1-3c2fa7ae57ba.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](d8c229fd-7eec-4314-bf18-6d94f6f69f2f.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](dd3242d5-9d8d-4666-81b3-d6bd53f2f55e.md) · *ft*
@@ -75,9 +79,11 @@
 - [French election as it happened: Second round results in hung parliament](dedcc368-9bd8-48dd-ac2b-924e5444cae7.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](e1f86f49-0822-4657-b66b-c584850d9ebe.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](ecffbb97-b54f-4538-b1e3-0d8f47cd8f9e.md) · *ft*
+- [France absorbs election results and Starmer sets off on UK tour](7a132500-f464-41f1-a1e6-879f3d9d58ec.md) · *ft*
 - [Leftwing surge thwarts far right in French election](7f23bd87-ced0-4f7a-9167-c470beeb3c1a.md) · *ft*
 - [Dealmaking revival expected to boost results for Wall Street banks](62f3ab5a-e636-480a-9c74-c30faf07b406.md) · *markets*
 - [FirstFT: Boeing to plead guilty to fraud charge](47135d6d-5f34-4970-9aae-04610c768f23.md) · *ft*
+- [France heads back to its postwar era of ungovernability](bea26bdc-0167-4311-b9aa-b11e88f89baa.md) · *ft*
 - [FT Crossword: Number 17,782](1505ee3c-390e-4b9e-aa69-b1d9e3b0998a.md) · *ft*
 - [Cut from a different cloth: the future of Hong Kong’s ‘24-hour’ suit](28faed69-f931-4a7e-9308-76da51fe67d3.md) · *ft*
 - [UK consultant numbers shrink as companies cut back on external advice](c9289b3c-d2ee-4962-809b-bf9a3c0046ff.md) · *ft*

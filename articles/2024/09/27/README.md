@@ -1,62 +1,94 @@
 # 2024-09-27
 
-78 articles · [September 2024](../README.md)
+122 articles · [September 2024](../README.md)
 
 - [Mark Zuckerberg’s Meta unveils new smart glasses](db873cc5-d254-4101-a02e-a30bef1d5b81.md) · *ft*
+- [Letter: Livery movement’s view on need for prison reform](3c000a0e-e3ab-42b3-8a77-01588ed1d23a.md) · *ft*
 - [Letter: IPL is just not cricket](957ccdac-ce8e-4462-94aa-160f2853582c.md) · *ft*
 - [Does Kamala Harris have enough Pennsylvania voters to win?](43d09392-1d42-44cc-b1c4-d6736fe283fa.md) · *ft*
+- [What does your mantelpiece say about you?](9adf2184-182b-4231-a7c1-7a20871acf97.md) · *ft*
 - [State Street Global Advisors gears up for new ETF disruption](6806d1e6-55db-4c27-9a0b-3028bfe27d5c.md) · *markets* (equities)
+- [Sterling’s rally has further to run, say Wall Street banks](c8c82e84-4a4f-4cae-8e02-d2cd38e4ef16.md) · *markets*
 - [UK settles legal aid fee dispute with immigration lawyers](79d4d9cf-1a92-4c62-a5b5-4b07608d7e16.md) · *ft*
+- [HS2 Ltd could fall under direct state control after government review](4f5bb59c-8f4d-4777-ac66-0458a48ec1ef.md) · *ft*
+- [Intel and US race to finalise $8.5bn in chips funding by year’s end](ff0ca77d-ad35-45ba-a493-201a26932efb.md) · *technology*
+- [Developers of UK regeneration project refuse to renegotiate ownership](ce5cbf06-b76c-41f5-89d6-98c35d8c0432.md) · *ft*
 - [Are you paying too much for insurance?](c58de370-2226-4e32-a353-d90b5543a85d.md) · *ft*
 - [Thames Water’s liquidity dries up](633c1358-7de7-4a63-bf31-a34890a3d6fb.md) · *markets*
 - [How bad are term-time holidays really?](22219fc0-305a-4924-949a-5b6c6f8d99aa.md) · *ft*
 - [Letter: Labour’s finance sector ambitions should focus on Scotland](eb06f0fb-5533-49ad-83be-f6b4bcb88be6.md) · *ft*
 - [The satellite spectrum battle that could shape the new space economy](ac7702c8-238f-4656-bd26-a2ba445af971.md) · *ft*
 - [European heat pump sales tumble as subsidies shrink](87393499-41da-403a-8823-bd31e910138e.md) · *ft*
+- [Out of work and unwell: the worrying rise of young people on benefits](1466e900-d322-4064-80dc-89fb9da30712.md) · *ft*
 - [AI start-ups generate money faster than past hyped tech companies](a9a192e3-bfbc-461e-a4f3-112e63d0bb33.md) · *technology*
 - [Inside the ‘killer cell’ factory](626007c4-9127-4682-9dab-154b32434029.md) · *ft*
 - [Should everyone earn their pay rise?](e690055e-4083-4c3b-ba38-d25966596915.md) · *ft*
 - [Postcard from Ireland: Why fans of Antarctic adventure beat a path to a pub in County Kerry](15e592ca-fcc6-48cf-bc88-c5fe157b47df.md) · *ft*
 - [Gilt investors urge Reeves to keep investment ambitions in check](74474633-7636-454d-a365-a5d67adfa19a.md) · *markets*
+- [Louis Fratino would like to get intimate](171fc82c-4400-43d8-895b-7e2ab1ddcc03.md) · *ft*
 - [Lucky Loser — behind the myths of Donald Trump’s fortunes](074b8f44-f36d-4a3e-9919-4b8ab16ef8e4.md) · *ft*
 - [Four Points of the Compass — how north, south, east and west defined the world](5d491916-8bd3-428f-957b-d85a095c0701.md) · *ft*
+- [Hizbollah’s exploding walkie-talkies probably among many counterfeits, says radio maker](90d4b85f-4a37-4201-a828-c09c22aac99f.md) · *ft*
 - [FTAV’s further reading](b364e0c2-baca-4635-9b97-1b4b3145e25e.md) · *alphaville*
 - [Stockpickers: Phoenix offers a juicy yield well supported by cash streams](51995238-5737-451f-a8bd-3ac4b8499867.md) · *equities*
 - [Alt-rock icon Thurston Moore: ‘Reunions are a terrible idea!’](c9eea68f-f764-44ae-864f-988658f30b20.md) · *ft*
+- [Ukraine’s new infantry recruits ‘freeze’ in face of Russian onslaught](b9396112-585a-4f7e-9628-13d500c99d93.md) · *ft*
 - [The New Nature of Business — billionaire learns how to sweeten the pill](cc2b2c1a-d629-45a2-8141-fec414fd2577.md) · *ft*
 - [How extremist settlers in the West Bank became the law](aa00e3eb-6037-424f-83bf-13bc3bf32df9.md) · *ft*
+- [Culture chat: ‘Intermezzo’ and the Sally Rooney phenomenon](f57225c6-9ac0-4976-9bba-f64098d3f001.md) · *ft*
 - [Transcript: How extremist settlers in the West Bank became the law](411cfbd1-0299-42a7-974e-ecb319ccf3e4.md) · *ft*
+- [Transcript: Culture Chat — ‘Intermezzo’ and the Sally Rooney phenomenon](4ca287fe-a200-432a-a407-094bec3fe1c9.md) · *ft*
+- [China’s most advanced nuclear submarine sank in shipyard, says US](1699d1bc-82f8-40bc-a068-da29df583e5a.md) · *technology*
 - [Moldova warns of Russian campaign to derail its EU membership referendum](5cefc9b2-e7ed-48f6-9b39-3365e1e9b738.md) · *ft*
 - [Short seller in market abuse probe over research on alleged market abuser, which also faces probe](bb117c27-2db8-4b44-bc2d-bb2ac52d42c1.md) · *alphaville*
 - [Chinese stocks post best week since 2008 after stimulus blitz](3fab1fa7-3630-4c8f-91f5-dde0b321cd3e.md) · *equities*
 - [What kind of rally is this anyway?](a370cbd7-080e-4b9f-bd4b-7f3bbb92c910.md) · *unhedged*
 - [China’s bumper stimulus leaves consumers wanting more](ff4243bb-1367-4348-9350-d848418c4418.md) · *ft*
+- [Shigeru Ishiba to be next Japanese prime minister after winning LDP leadership](b9fdd8f2-b1ee-409b-9066-ccb0460e5b80.md) · *ft*
 - [Benjamin Netanyahu says Israel ‘shares the aims’ of US ceasefire proposal](56ca5016-2352-40a8-a345-d97d597080d6.md) · *ft*
+- [Helene death toll grows as US braces for multibillion-dollar insurance costs](b95c9721-4a84-4782-b086-20ec49cfecb6.md) · *ft*
+- [LVMH backs Moncler chief to increase his stake in luxury jacket maker](d0c3715f-5fd7-4bb2-bb46-9cef03b6dff1.md) · *ft*
 - [Introducing AI Exchange: what does the future hold for the fast-evolving technology?](2243c45a-438e-49ec-8112-7a094a0b3c49.md) · *technology*
 - [Rebecca Hall is ready to show us her secret project](3efc4a2d-5082-4ceb-8888-4713e31c62ab.md) · *ft*
+- [Alex Russell Flint’s interiors education](288c4fb5-936c-4cc9-95d8-ab011adef2b0.md) · *ft*
 - [How public perceptions haunt Tories and Labour](c10314e8-ae5b-4e8d-867c-83a45dd2db77.md) · *ft*
+- [Caledonian Road writer Andrew O’Hagan talks taste](79b95760-67ab-4e7f-8922-19d2bd5cef13.md) · *ft*
+- [What I learned while being bedbound](d5644035-3b56-4994-8d1c-d232db1ddddf.md) · *ft*
 - [Activists are not always pests — as Peltz should prove at Rentokil](fce3df3a-0c75-4cfe-a081-e1a1dceef4ad.md) · *lex*
 - [Austrian far right set for comeback with nod to Nazi past](0a125e50-8cd7-419d-bc4f-492448df4a95.md) · *ft*
+- [Ask Shrimsley: Am I a bad person for taking freebies?](f6f2c657-1a26-492c-aa76-9db394fa8cfb.md) · *ft*
 - [The next carry trade to blow up?](9f25b49d-1a15-4f5b-86ed-cd5d5d4bd1c9.md) · *alphaville*
+- [Slice of a stately home: living the divvied-up dream?](d2ad1656-b540-4ef0-a411-cbe5bed183c2.md) · *ft*
+- [The Many Lives of Syeda X — life at the bottom of Delhi’s pyramid](5576dde4-782b-4ae8-bf5d-4cbc2e2ae56c.md) · *ft*
 - [Green campaigners lambast UN climate summit hosts for clinging to fossil fuels](a48ad5b1-2175-4062-9caa-697b6541ff56.md) · *ft*
+- [Diary of a garden rescue: Patrick Grant goes on an orchard replanting crusade](07ea0fca-16b0-460c-b03f-694fe9d2d69c.md) · *ft*
+- [Signal’s Meredith Whittaker: ‘I see AI as born out of surveillance’](799b4fcf-2cf7-41d2-81b4-10d9ecdd83f6.md) · *technology*
 - [Belgian PM criticises Pope over cover-up of past sex abuse scandals](6342a8ba-f2d6-428f-9964-9b4ca7b4f99d.md) · *ft*
+- [FT Weekend Quiz: Penguin books, Val Kilmer and James Bond theme songs](64a295f4-d0de-43fa-8181-2008075fddc6.md) · *ft*
 - [FT Weekend Quiz solutions](964c20cd-0efd-4901-9c4b-caf65a0e9aae.md) · *ft*
+- [FT Weekend Magazine Crossword Number 710](97d7c82a-8567-491b-ac0b-7e1acb747117.md) · *ft*
 - [Blondes had more correct answers, and possibly fun, at the FT Alphaville Pub Quiz](9858df8b-cffb-4fd5-b12b-d719960590f0.md) · *alphaville*
 - [Federal Reserve’s preferred inflation measure falls more than expected to 2.2%](dd9f2a56-ba40-4ede-bf58-f30c0cee519d.md) · *ft*
 - [Everyone’s on Ozempic. So why will no one talk about it?](498c2c5e-fb9c-461e-8e9c-5429696b56a6.md) · *ft*
 - [Why Buffalo AKG Art Museum is New York’s next cultural destination](2e4c90ec-30e7-4d76-a991-cdb561643359.md) · *ft*
 - [FTAV’s Friday charts quiz](b97f6951-de7a-4c65-b57b-3480e10f1226.md) · *alphaville*
 - [Inheritance tax: the risks of giving the family home to your children early](070d3416-1266-45e2-8160-e6bb55672117.md) · *ft*
+- [What we should learn from Jimmy Carter](0ca37180-23a5-4966-ab2f-a2a1a2e7b2eb.md) · *ft*
 - [The Safekeep — a thrilling Booker-shortlisted debut](497c0647-e4d3-4923-8cfb-4127082c28fd.md) · *ft*
 - [Starmer’s ‘weird’ week: from Liverpool to New York](5aa68d3c-057a-450c-9130-cc39c9faf209.md) · *ft*
+- [August PCE shows disinflation is proceeding gradually](43ada25e-6fb9-44f5-bacb-eb9fb29419a4.md) · *ft*
 - [With Lebanon on the brink, the Arab world waits for Washington](d4f33ab0-72d9-46c7-8fa9-03e05aab7086.md) · *ft*
+- [Les contes d’Hoffmann opera review — mezzo causes a stir on her Met debut](8c62c206-9a28-40ce-9a47-e6eda5aa13b6.md) · *ft*
 - [LVMH puts its stamp on Moncler’s style](90b6165e-1a16-4c0d-a6f8-b2079e5bcba3.md) · *lex*
 - [Israel says it hit Hizbollah headquarters with Beirut air strike](a2096fae-5a7b-4322-8ea1-5540830a61cd.md) · *ft*
 - [General Atlantic nears £800mn deal to buy UK’s Learning Technologies](0eb75223-4133-46ed-9a6e-53559a027734.md) · *markets* (technology)
 - [Food delivery companies’ kinky shift of gear](21138c31-6943-406e-b625-7d6f7d51b947.md) · *alphaville*
+- [Overseas student and worker curbs will cost UK business £40bn, say official estimates](e2df11f7-062f-437c-8ff9-6076ed8262a8.md) · *ft*
 - [Harlequin review: Lady Gaga returns with surprise Joker album](8441da14-dc35-48b0-b426-b3b9ceda5869.md) · *ft*
 - [The only way is Essex?](99e335d0-8040-4bcf-a8be-d27fabb71de7.md) · *ft*
+- [How to spend it… in October](4eec6edd-7d2c-434f-9f60-6124a2fb6ffb.md) · *ft*
 - [It’s a carefree summer at Chloé, as brands double down on core values](9cef816a-501b-4ae4-99b2-5644f43328d8.md) · *ft*
+- [Cuts go global](41048a76-6756-4c6d-ac14-fc57a5c191ef.md) · *ft*
 - [Maggie Smith, star of Downton Abbey and Harry Potter, dies at 89](0241a34f-71c8-4a1e-869f-78c3a210de8b.md) · *ft*
 - [Trump’s miracle cure for America](771abae2-67f0-4f72-bfdf-a0d1664db2ed.md) · *ft-view*
 - [The case for a melt-up in markets](d1fd215e-1440-439a-8f3d-37420f5959d1.md) · *equities*
@@ -69,14 +101,26 @@
 - [UK chancellor may drop inheritance tax hit to non-doms](78b115c2-d5c7-4a28-8d16-264c3452cfd4.md) · *ft*
 - [Transcript: Starmer’s ‘weird’ week — from Liverpool to New York](bdd64ef5-7ea4-42e3-8d1d-0f6d211d4009.md) · *ft*
 - [New York Sun’s Efune is leading bidder for Telegraph](f672b2f4-e15d-4c82-8543-0c9b18cb3a8e.md) · *ft*
+- [BofA suspends bankers following probe into Asian stock offerings](be4a1fd6-f161-4f53-ae2b-3834e1a409aa.md) · *ft*
+- [Volkswagen issues second profit warning in three months on weaker sales](d71b31d7-9971-4cbc-80b4-a7414e944c08.md) · *ft*
 - [Three Iranians charged with hacking Donald Trump’s campaign](07990d92-bdef-45fc-b68f-fe043a4ccc40.md) · *technology*
 - [Federal Reserve should cut US interest rates ‘gradually’, says top official](405d8425-6023-439c-8990-670a1cb56ed6.md) · *ft*
 - [Letter: Sullivan, not Le Corbusier](663d9056-2718-40aa-a6ba-e4706bdc389c.md) · *ft*
 - [Letter: An inspirational view](fa8b573c-0c11-469f-bf3b-85ea4714b08c.md) · *ft*
+- [Letter: Denarius and the dollar](c18ec7b8-ed16-42d6-a2bd-22f4edbd35a9.md) · *ft*
+- [Letter: Church has no pool. It does have a nice baptismal font!](1d944f79-3395-484e-afe2-ea9a4ae78342.md) · *ft*
+- [Letter: Who remembers Salic law?](8dc231c9-b159-4498-b0d8-7527583d9a03.md) · *ft*
 - [Letter: Fukuyama’s prediction — from dream to nightmare](138400ef-6822-408b-9a0d-d95c2c568c9d.md) · *ft*
 - [Letter: A simple antidote that will dispel the parenting blues](3b9ad8dc-657b-4b34-8a4f-9348ebc9e15e.md) · *ft*
+- [Political freebies: tax experts question whether levy is due](1a68311e-86e2-4056-8a7a-d33e8a07a06b.md) · *ft*
+- [Letter: Reading the runes on Italian espresso prices](87dd4f85-6f1d-4371-bb68-d23a3d198b8d.md) · *ft*
 - [Letter: All parties have abandoned white working-class boys](493bf847-c5ce-4d2c-aed9-27fd58371e52.md) · *ft*
 - [Letter: Why the ‘sponge cities’ approach to flooding has design flaws](ddb58f73-4ed3-4044-adbf-e26145a9195d.md) · *ft*
 - [Dating apps search for users who want to be ‘just friends’](0b6aa1d6-1b19-4e46-abb3-e558420758b2.md) · *technology*
+- [Ditch the last government’s absurd debt rule and invest to grow](b6dd4062-3948-4370-965e-db997e1c0eaf.md) · *markets*
 - [UK confronts massive funding gap to tackle crumbling infrastructure](54be03c9-d6d1-4925-b125-240946fea827.md) · *ft*
 - [EU capitals want border check rethink to avoid traveller ‘chaos’](53e7fa8b-41cf-4e00-907c-96f7641fd850.md) · *ft*
+- [Sri Lanka’s Lenin-loving new president unsettles establishment](4f0056d6-e955-4eb7-b85f-199677a7fe35.md) · *ft*
+- [Sky sues Warner Bros Discovery over Harry Potter production deal ‘breaches’](a8784dc1-2e9b-41df-8c76-ad3ff1d290b4.md) · *ft*
+- [FT Crossword: Polymath number 1,302](e9656322-ab4c-4fce-85c1-6da724016a0f.md) · *ft*
+- [FT Crossword: Number 17,854](7aae5a1a-fc45-4786-9dd1-b97917f861fc.md) · *ft*

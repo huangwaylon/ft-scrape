@@ -1,6 +1,6 @@
 # 2024-07-10
 
-182 articles · [July 2024](../README.md)
+202 articles · [July 2024](../README.md)
 
 - [Letter: Not enough is being done to foster creative talents](c640f160-d1a2-4e77-88b1-a679faf65f26.md) · *ft*
 - [Letter: UK voting system is not fully representative](7804ecb0-7739-4523-9571-a73b5a8c114a.md) · *ft*
@@ -27,6 +27,7 @@
 - [Can I use a mirror will to protect my children’s inheritance?](5539d886-9ca0-4457-8bb0-a96d3cfbcd8f.md) · *ft*
 - [The best baklava in London](a1e07367-ee73-45f1-991b-62490dde1b67.md) · *ft*
 - [Benjamin Netanyahu may yet avert an Israel-Hizbollah war](da5e3c27-3cf0-4e8e-8ccd-101a8169899b.md) · *ft*
+- [Temasek’s bet on private equity and China](6b24282c-f19b-459c-b603-bfd12459f0b5.md) · *markets*
 - [Large London office buildings proving almost impossible to sell](d1ffb476-601c-485e-a020-388631ed7064.md) · *ft*
 - [Index Ventures raises $2.3bn to chase AI breakthroughs](b61710b7-40d2-4e7d-a6c2-6e24fa5276e7.md) · *technology*
 - [Climate tech explained: fertiliser](47967aca-6958-4ae7-b27e-011fd65a33a9.md) · *markets*
@@ -55,10 +56,12 @@
 - [FTAV’s further reading](d9302cec-4eae-4670-8f16-d8ad774065a0.md) · *alphaville*
 - [Passive investors and the AI bubble](201d1234-58cc-40a1-be46-b1820f63ccee.md) · *unhedged*
 - [Direct Line goes indirect in price comparison pivot](e86eb737-ed1f-492d-b481-760d5aaa45b1.md) · *ft*
+- [Ukrainian author Oleksandr Mykhed: ‘We do not know how much time we have’](9dbec3b4-6b98-4e55-9174-342069606563.md) · *ft*
 - [India’s tea shortfall won’t hit the British brew](c1297297-a5ca-4b02-b789-0b30a46511e3.md) · *lex*
 - [How middle England opened up record Liberal Democrat gains](ec68e0d8-1c11-47e6-bcf8-319cba00156c.md) · *ft*
 - [Israeli air strike near Gaza school kills 30](7be63412-3f8b-4932-ab47-4634a8cf1dba.md) · *ft*
 - [Alternative data: UK labour market](9e424b58-905a-4cec-a3c9-da9640b9fe02.md) · *ft*
+- [Labour must address who our universities are for](f3e14949-3bb5-4987-a8fe-e5751d860e7a.md) · *ft*
 - [Baidu’s robotaxi growth could be clipped by human rivals](423d1bd8-75b7-49a7-8ece-a4b7f0bc6dca.md) · *lex*
 - [BP raises forecasts for oil and gas demand as clean energy switch slows](38d03e16-6954-4589-aae1-94af7fbef23f.md) · *markets*
 - [Academy of Ancient Music completes its uplifting cycle of Mozart’s piano concertos — review](e4d16a60-3ed1-4dc4-af05-b8e357a627a1.md) · *ft*
@@ -78,11 +81,14 @@
 - [Can online reporting stop workplace microaggressions?](0849455a-8e99-4cbf-9f7d-20a85970835c.md) · *ft*
 - [UK wants to be ‘reliable partner’ on science, says Patrick Vallance](e7889ce0-7dd0-4d19-b4e0-c5da3516722e.md) · *ft*
 - [Jake Xerxes Fussell: When I’m Called album review — folk songs brought back to life](2de82030-7685-4dbf-a2e9-b8ab967c2f2c.md) · *ft*
+- [CNN cuts jobs as part of digital overhaul](8d7501d7-ea9d-40df-a7ab-4a8f84da63f6.md) · *technology*
 - [Hong Kong regulator clears PwC over whistleblower claims but Evergrande probe continues](e142cffb-437e-4a94-bc64-4cb7b6d2ba9d.md) · *ft*
 - [Bank of England chief economist points to ‘persistence’ of underlying inflation](acc14f8a-7767-4a0d-9680-0b149ad41b49.md) · *ft*
 - [German far right forms own group in European parliament](812f76c4-4f25-424e-9b4b-95e2253ee0bb.md) · *ft*
 - [Berwyn: Who Am I — debut album explores immigration and identity](560af5a2-0d2a-4ee3-889b-0229ce415166.md) · *ft*
+- [Airlines must pay compensation if pilots call in sick, UK Supreme Court rules](3e70d90b-8407-46af-9a65-c96e8292a270.md) · *ft*
 - [Walgreens’ woes stand out even in a US pharmageddon](65db9384-d58a-45ab-aaa1-1d8e92b98714.md) · *lex*
+- [First F-16s will be ‘flying in Ukrainian skies’ this summer, says Blinken](0e3189ca-c614-48db-b948-0367bd890c6d.md) · *ft*
 - [France’s minorities pay the price of a polarising election campaign](41580b1b-94d1-4375-8e48-a41ae6b59945.md) · *ft*
 - [Pick-up in wage growth raises doubts over scale of ECB rate cuts](a4cfeffa-9989-4789-aab7-4201510dd21d.md) · *ft*
 - [Working it: Why staffing election counts is getting harder](61c71a42-cd54-4aba-82d2-3cf290531148.md) · *ft*
@@ -90,11 +96,15 @@
 - [EU plans move to shorter trade settlement times in 2027](26436fcf-8971-4e79-b3e2-81aa1594aefc.md) · *markets*
 - [Fly Me to the Moon film review — Channing Tatum and Scarlett Johansson lift rocket-powered romcom](61764353-d7bb-4a0c-8565-ae48b4667930.md) · *ft*
 - [Turns out cheapflation was a thing after all](4e4cda99-0016-4d09-843c-5d872f1bf9e2.md) · *alphaville*
+- [Big Tech feels the heat over AI concerns](1b9692be-3000-4fa7-84fb-f416d4ddfec5.md) · *martin-wolf* (technology)
 - [Texans swelter after Hurricane Beryl knocks out power](04f49850-70b4-4a7b-b0ae-ac68fa32d47a.md) · *ft*
 - [Deutsche Bank settles with trader who alleged he was Libor ‘fall guy’](6cfe341e-0743-48e4-b5f3-62ed7b3b9f4f.md) · *markets*
 - [UK plans to put failing water companies into ‘special measures’](e9c3af76-8ae0-4830-b53b-ef9b426285ae.md) · *ft*
 - [UK to lose the most millionaires by 2028, says UBS](a578561c-05de-402b-8ba7-91f2d77c59f5.md) · *ft*
 - [Nato’s difficult 75th birthday](bdc8d4a0-630e-4938-821b-6069bdd14608.md) · *ft-view*
+- [Azerbaijan to start climate fund with $500mn of oil money](05d24795-dde9-4770-8856-c968c72ac1d1.md) · *markets*
+- [Macron calls for ‘governing pact’ in French parliament](db291c74-7d4c-42f8-953a-961a5f8bde8b.md) · *ft*
+- [Russia unleashes new crackdown on Moscow Times](436fc377-530d-47dc-8efb-c7e0da7f021e.md) · *ft*
 - [How bad are Joe Biden’s post-debate poll numbers?](f822a309-4d62-451d-8098-cc8adc727f93.md) · *ft*
 - [United Arab Emirates sentences 43 activists to life in prison](e861ebe4-ceea-4ddd-9e49-507b2f0fc1bf.md) · *ft*
 - [Archegos founder Bill Hwang found guilty over fund’s collapse](48916cfd-d81e-4256-936a-cd99d3b442d8.md) · *markets*
@@ -117,6 +127,7 @@
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](1ed253ef-1eaa-4833-85c4-bca0215cc043.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](24314b95-b55b-4590-b701-433d0516dde0.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](2921caa9-a95d-4f40-b39c-3b944bd09dbc.md) · *ft*
+- [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](3580c031-17dc-452e-bdb6-6b6287284ca2.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](35c8391e-6563-4f00-aa8f-f29c39cf2cf9.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](36ec84ac-67f6-464a-ba5b-91c97fc3f9e7.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](38a6e664-f002-40f2-9595-74d59acf4f40.md) · *ft*
@@ -127,14 +138,18 @@
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](477fa2af-eb4b-465c-bd82-b66113f4d923.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](47f07ea1-f2cf-431c-861a-28bbd8741383.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](4b1f8a85-2227-4e37-acba-2b3cf693dd60.md) · *ft*
+- [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](4fb67d13-c78f-48cb-9fe0-13b3eb3a32df.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](50771b22-a2fa-4861-8f07-fb77160f1ef1.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](50b46cd7-5f7c-48d1-bb6a-3e8dee1e3fd0.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](57b00443-c7e4-487d-9e6f-127467a81383.md) · *ft*
+- [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](595d0891-c523-43ae-bf88-493463856c69.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](5ef7346c-898b-4e3f-bed7-ddfc2e0d34d1.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](5f497d6a-f795-44f6-ae51-3564bcd9ac8d.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](6093de31-1323-406f-8c52-28b072db7c27.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](616f47dc-ec80-43e5-a3e6-f658113b459e.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](66ad90b2-0616-4c4a-a37a-84dc7f42bf84.md) · *ft*
+- [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](679ec757-8471-47a8-8863-63c81230dda6.md) · *ft*
+- [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](68f7975c-161c-4223-ae10-40ababe71178.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](7253fb0f-4534-4abd-ae92-741e5a1d098f.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](72d182f9-d16c-460f-9f6c-879b667d5679.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](75875ce9-41d8-490c-a8c7-31b61dd24997.md) · *ft*
@@ -149,9 +164,11 @@
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](82478a4c-fdb9-4822-8a94-c170b841cc04.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](8a4db654-ff98-4582-818c-b5c6cc504ca1.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](8a930782-1693-4d74-b408-0279e0000669.md) · *ft*
+- [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](9152a553-ad9c-4493-b169-6176b29824ee.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](96676df0-6a36-4eee-a102-e936868eaa9e.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](9b223cb8-9640-4876-a0e2-0214dabd29d0.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](9db3b83f-abd6-46c6-8ff9-3e8d94bb64de.md) · *ft*
+- [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](a101cb9a-cf79-43fe-9708-da2e8946a2bb.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](a335671b-2900-4217-a805-af6d0702dc78.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](a4fd27bd-7287-4432-8acf-a5ff8f540c71.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](a77a9c8c-00fa-45c3-9b1a-910d647c891e.md) · *ft*
@@ -169,7 +186,9 @@
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](dd1fe91a-9157-4bab-a121-24516bafffee.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](df4f50b8-5f86-4231-bb19-a8b1ad4f5d83.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](e228fcd8-d267-497f-8072-8e1a128f9c8f.md) · *ft*
+- [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](e31eba7b-aabc-4897-887e-b6a2d081a92d.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](ea0f02cd-a5ef-4874-b91e-3bb83fb6a6f8.md) · *ft*
+- [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](eb8bf77d-26cf-4714-ae7c-12fa921c2e45.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](ebab2a34-9265-4a42-a0c5-a03312b860bb.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](efd1deba-c305-4180-bc9b-47e6f0dd28cb.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](f0d982b1-bf89-41b6-9b7d-65b43212705d.md) · *ft*
@@ -177,6 +196,7 @@
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](f1b9101e-35fb-415b-9c66-bbe00677e6f7.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](f4c8879a-a633-451e-b0aa-87a5aa140a31.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](fc2ae8be-f4f0-4cd9-b4ca-87651a43a09a.md) · *ft*
+- [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](fcf3f17c-49b1-4ede-8cf5-c619cdfcf573.md) · *ft*
 - [News updates from July 11: Biden says he will stay in the race at press conference; US inflation falls to 3%](fd01fa26-b411-4b1f-a8db-aca2f9213976.md) · *ft*
 - [Slave Play, London review — scorching satire laced with sex games and racial trauma](f80a5cc8-d196-4aee-b8e3-be371901100e.md) · *ft*
 - [FT Crossword: Number 17,785](8dcf3ba4-c2d2-482f-a044-4e29882d920b.md) · *ft*

@@ -1,39 +1,94 @@
 # 2024-10-16
 
-35 articles · [October 2024](../README.md)
+90 articles · [October 2024](../README.md)
 
+- [Transcript: Why the pandemic couldn’t kill the 100-hour week](ad39e933-c8ff-404f-8093-3d5ada98f2ad.md) · *ft*
 - [Switzerland’s wealth managers bank on a future in Asia](b5b980fc-de63-4e07-8dd5-9a8385baec4a.md) · *ft*
+- [Letter: G20 must step up aid to world’s poorest countries](c3aa9ed7-126a-4b76-a65d-c9330518b8cd.md) · *ft*
+- [Transcript: Wall Street’s new trading titans](c2ee6b8e-8251-4598-af51-84f5d91fbb58.md) · *ft*
+- [Wall Street’s new trading titans](a287d795-d934-43ef-9073-b643838ffc4a.md) · *ft*
 - [Transcript: Private credit’s growing ‘IOU’ habit](deed799a-c99f-4acf-97d4-70a15594c87a.md) · *ft*
+- [EU sticks to 2035 deadline for ban on sale of new petrol-driven cars](9b8e685c-622c-467c-ace6-b9dfc203f819.md) · *ft*
+- [Four investment mistakes you really don’t want to repeat](55812632-6fea-4fb8-978c-b809a9425ff8.md) · *ft*
+- [Why has your Big Mac become so much more expensive?](c851a951-4c98-4e68-ae98-4ec6f48990ef.md) · *ft*
 - [Private equity skirts losses to the economy’s cost](cdcdceda-2085-4f00-bc22-09e9d51303dc.md) · *lex*
+- [UK power stations burnt wood from old forest areas, Drax emails show](34550e7d-9d65-4756-8ffa-53f821dd14d0.md) · *ft*
+- [Diversity concerns cast a shadow over the science Nobels](50fbb7c0-3723-46d2-9a3a-94d774162f39.md) · *ft*
+- [Letter: Vanguard pilot shows investors want say in voting their shares](1ed14a04-5584-4f3b-a69c-0b51b022f1c5.md) · *ft*
+- [‘We’ve got a real problem’: Keir Starmer takes on the regulators](4fc3131a-5f10-4c08-8289-90cf05f41951.md) · *markets*
+- [Air conditioning to be major driver of electricity demand, says IEA](de175bfd-aaf1-4adc-b4b5-3e9973aed522.md) · *ft*
 - [Saudi Arabia tightens its belt](b50b2763-3435-42f9-8025-8c70ed776957.md) · *markets*
+- [How Abu Dhabi’s national oil company is planning for the energy transition](9983be98-8a6e-4edd-be28-3eb866a9f6c7.md) · *markets*
+- [Secondary sales of private equity stakes set for record levels amid cash crunch](3c7db0b6-19e8-45e3-84ab-833d47415450.md) · *markets*
+- [UK luxury brands at risk of going from riches to rags](cc011ac1-f1be-45f4-915b-838951bfd16e.md) · *ft*
 - [Brussels seeks powers to block ‘killer acquisitions’ in Europe and beyond](292f0080-3360-4095-9c1c-d383db33d883.md) · *ft*
+- [Gothenburg reaches for the skies](9161b3d3-5b1f-4c3a-b182-093e267349b9.md) · *ft*
+- [Are these the best work canteens in the world?](af30a583-4ed6-4aef-83da-870f8a22a5ab.md) · *ft*
 - [EU markets watchdog pushes for extra cyber defences in new crypto rules](839104b2-8828-4769-b5b2-4733db3e4e82.md) · *markets* (technology)
 - [FTAV’s further reading](5ea7bf77-f9e7-4628-809e-912e4b191a49.md) · *alphaville*
 - [Why expectations are low for the EU-Gulf leaders’ summit](8bd680d0-c934-4fa8-a1da-ed15d13b80f0.md) · *ft*
 - [The ‘mundane economics’ of trading at the speed of light](4bedfc86-df01-44d8-ae31-6d7fa37520c9.md) · *alphaville*
 - [How big is ‘big enough’ for China’s stimulus?](06027987-d617-4060-8a9b-80e14d275359.md) · *unhedged*
+- [Pound falls as UK inflation declines more than expected to 1.7%](18df43a2-ac5d-47e0-b315-651a2233a631.md) · *ft*
+- [Sharp drop in inflation adds pressure on BoE to cut faster](4b1d593e-fa58-475c-854a-4e5b9d43f3e5.md) · *ft*
+- [Rachel Reeves’s invidious choices in the Budget](43572f2a-75b3-4f95-80d9-c860dcb1b1cf.md) · *ft*
+- [Elon Musk battles Indian billionaires over satellite internet spectrum](037e6987-fc30-402c-a291-66b62fc0dc97.md) · *technology*
 - [Australia’s Woodside Energy to end London listing](8430fea3-9a77-4973-b349-b523395b386c.md) · *markets* (equities)
 - [23andMe succumbs to a dismal genetic destiny](3b4d9532-5d8e-4c38-b14a-6f308a59978f.md) · *lex*
+- [What to wear when your skin is sensitive? Tallulah Harlech has the answer](5e96342f-c50e-4882-9c76-d2215440b392.md) · *ft*
+- [Luxury goods shares fall as China slowdown hits LVMH](076ce694-755e-4621-a207-2005d22e04d9.md) · *ft*
 - [Gambling Man — the remarkable, rollercoaster story of SoftBank’s Masayoshi Son](3c8c1a7d-4292-4208-94ff-e0f70c8fa543.md) · *ft*
+- [Conductor Michael Tilson Thomas: ‘Why have I kept on doing this? It really is about relationships’](2a6ba11a-3785-4361-a1d2-5bcb842c67f2.md) · *ft*
+- [The growing problems with buying leasehold](58fedd31-6bbf-457b-a318-721ed726e994.md) · *ft*
+- [‘It’s boom time’: Renewable growth is faster in the global south than in rich countries](5af9367e-821c-4907-9f27-1371a928371e.md) · *markets*
+- [Gliff by Ali Smith — paranoia and control in a not too far-off future](d39619fe-983f-4c11-a610-f8c3de97b174.md) · *ft*
+- [The difference between Harris and Starmer](3b78e994-132a-4d8a-b2a9-223fdc1494f1.md) · *ft*
 - [Airbus to cut up to 2,500 jobs at defence and space unit](0318912e-babc-4b17-a005-8d619cf4c6c2.md) · *ft*
 - [Wall Street banks enjoy bumper fees as debt issuance and deals activity rebound](a741f162-0035-4135-aeca-6612fbfa43b8.md) · *ft*
+- [Premier Inn owner hit by falling demand for UK budget hotels](a1269f87-1f17-4d22-aec9-434fba210b97.md) · *ft*
 - [London Underground workers to strike over pay](3f7da3df-6845-4a1b-ace6-48e22060866a.md) · *ft*
 - [Hong Kong’s IPO market could benefit from robo-vehicle boom](8f36cac6-861f-4593-b81e-712e4b869c2d.md) · *lex*
 - [Re-assessing the October 2022 market crisis (vibes-based edition)](96469060-9ee1-4205-922a-6f720fb14c1e.md) · *alphaville*
+- [Eramet shares slide as miner signals nickel and manganese output cuts](ee8cf9a3-5614-4d91-8900-4956a8f44b2d.md) · *markets*
+- [Israel kills mayor in strike on south Lebanon city hall](7e686cbb-8326-4464-b605-0dd9b7a46228.md) · *ft*
 - [This luxury capitulation has barely begun](b6c1e2a0-0f95-4746-9522-d27e40c6d788.md) · *lex*
+- [Nigeria’s economic transformation must succeed](54aa25f1-fb8b-40c9-8cb0-a395ef645bd3.md) · *markets*
+- [More than 100 killed in Nigeria fuel tanker explosion](6d059078-d705-46ea-afc1-5f84ee462d9e.md) · *ft*
 - [The problem with 360-degree performance reviews](62150dfa-2cb4-430b-8117-158651569470.md) · *alphaville*
+- [UK considering sanctions against far-right Israeli ministers](0824e258-abaf-4694-8a73-f374597dda70.md) · *ft*
 - [Fight Night: The Million Dollar Heist TV review — true crime meets Blaxploitation](2eb498b2-1425-4cc8-9d73-00b6a7807277.md) · *ft*
+- [Vintage space photography is blasting off](3e08e669-2853-4f44-a68e-f8e73b06e2fa.md) · *technology*
+- [Hot Property: five covetable homes in Berlin](c366258a-3179-4ac6-bd27-4497960efe0a.md) · *ft*
 - [Managers’ new duty to prevent sexual harassment at work](fd2ab196-b3e5-4e24-a5b4-44f9e9e7e229.md) · *ft*
+- [UK to consult on ‘opt-out’ model for AI content-scraping in blow to publishers](26bc3de1-af90-4c69-9f53-61814514aeaa.md) · *technology*
 - [China’s investors are counting on fiscal stimulus](28a4af9b-cc8d-4e3a-9bc7-ac38d0eed043.md) · *equities*
 - [ASML pours vinegar on investors’ chips banquet](a1cc449a-0454-43d5-a678-1251b5535d3d.md) · *lex*
+- [Keir Starmer and Rachel Reeves face down cabinet revolt over spending cuts](8f788cdd-d1e4-468c-a3d2-fcd9a2e0a844.md) · *martin-wolf*
 - [Trump and Harris campaign donations: four key takeaways](4018b10d-210a-4d15-961c-4aadfcac70a4.md) · *ft*
+- [Defence group RTX to pay $950mn to resolve US charges over Qatar bribes](06fd1301-64ff-449b-98be-36f11100c3b8.md) · *ft*
+- [FirstFT: Uber explored bid for travel website Expedia](6777f873-c4f1-4b61-a9f0-c77d19dc15ff.md) · *ft*
 - [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](021d6a2a-aead-4749-a877-9b1467c9faef.md) · *ft*
+- [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](05c6b5cd-eaa4-4888-ab42-ca2aa17b9a3c.md) · *ft*
+- [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](0987e206-a467-4ba7-847d-485f8968b482.md) · *ft*
 - [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](0c47e3d7-6f17-4815-8f5c-6fd7caa26fba.md) · *ft*
+- [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](0ee3b9a5-ed0b-4d6d-be4f-e72dd966cf60.md) · *ft*
+- [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](20f3b323-d661-42aa-8202-607e95ef48d3.md) · *ft*
 - [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](2340b0ae-4f3a-4c35-9f3a-3e85c3cb3e67.md) · *ft*
 - [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](3fd98723-dedd-45da-b92a-bc381948fa62.md) · *ft*
 - [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](457f5d31-f54b-42f1-bbe0-36014263098d.md) · *ft*
 - [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](4d9dc454-b7eb-4368-baa3-53f02d222bd3.md) · *ft*
+- [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](6f626c92-a164-47ec-b93b-7cabf5606fbb.md) · *ft*
 - [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](7a5bbfc5-4c4d-4281-920c-0e7ae0940015.md) · *ft*
 - [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](844d1c0e-e33c-4c05-ad13-96204e3faa09.md) · *ft*
+- [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](975676dd-d6cc-46c3-acef-23838470fa97.md) · *ft*
+- [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](ba37ea4e-6de3-47cb-9c7e-f53fc64be93d.md) · *ft*
+- [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](bb76eae1-87dd-4af2-8ccb-f71564077b20.md) · *ft*
+- [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](bc5675a8-2e98-467a-8c85-17825eca432d.md) · *ft*
+- [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](be87f157-27f8-4583-b4f6-d13136cf2eca.md) · *ft*
+- [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](c0ee9e24-6ae5-448a-a2c9-4c1ccd09991d.md) · *ft*
+- [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](c61b4627-cfcd-4635-a89e-343309e2cfd2.md) · *ft*
+- [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](ed31ea7b-7d3e-4ff5-ac7e-02c45e107e3b.md) · *ft*
+- [News updates from October 17: Israel says Hamas leader Yahya Sinwar ‘killed’; ECB cuts rates to 3.25%](fbd76c0d-2618-4a89-83ba-e2f47110d7e3.md) · *ft*
 - [FT Crossword: Number 17,870](e88c2b0a-ad15-4ac3-93ca-51b1aee615ad.md) · *ft*
 - [Letter: Challenge facing younger workers is surmountable](6176b492-40f8-4c40-9311-92e0142239f5.md) · *ft*
+- [Letter: Ukraine mustn’t mistreat Poland, its best friend and advocate](467527b6-956c-449c-98c7-4d0bb4ad09b6.md) · *ft*

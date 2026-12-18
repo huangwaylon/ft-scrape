@@ -1,10 +1,17 @@
 # 2024-09-05
 
-100 articles · [September 2024](../README.md)
+158 articles · [September 2024](../README.md)
 
 - [Letter: Enthusiasm gives human teachers the edge over AI](f6cddd42-90c6-4da9-ad5c-14df1cef011b.md) · *ft*
 - [Letter: Don’t let Big Tech distract attention from its climate inaction](4702c221-63a3-4806-89fc-91bf8f50ac5e.md) · *ft*
+- [Letter: Hume would be appalled at such sloppy thinking](fd37213a-1385-478b-a0a0-2dab7d9eaf7f.md) · *ft*
+- [Letter: Here’s a question for an insurance expert](80d5eba7-e1c8-442a-a46e-e3844ca4360f.md) · *ft*
+- [Priti Patel kicked out in first round of Tory party leadership race](45e503bf-2718-4049-bebc-f6f2a1cc7d50.md) · *ft*
+- [Chinese banks’ loss-absorbing bonds may never be bailed in, say analysts](524d1c9c-2ff3-40d3-bd4d-0aec79e7f419.md) · *markets*
+- [Tech and crypto groups rush to profit from stablecoin boom](1f4809cb-47f4-4509-ba9b-b823ae3da1d3.md) · *markets* (technology)
 - [Digital ratings aim to speed up purchase of legal services](fb036ea5-36fb-4411-b23c-ba0cdca0a531.md) · *technology*
+- [Building belief in business education](5c52a0ab-4e45-4458-9aa4-ca5d1cbab908.md) · *ft*
+- [China’s Xi Jinping courts African leaders to ward off geopolitical rivals](3ea5eead-4335-46b2-b437-3c1b9d2dcd6a.md) · *ft*
 - [A ramp-up in nuclear weapons is not always a bad thing](3ad88a65-cada-4f8a-a28a-70ad80f037e6.md) · *ft*
 - [Old Masters glorify Paris mansion at reopened Musée Jacquemart-André](13d8021b-1f9b-49a8-a31f-bb5396953a04.md) · *ft*
 - [Tory HQ becomes ‘ghost ship’ after wave of senior staff exits](3355b5b7-890d-4926-8173-ad48da8340c8.md) · *ft*
@@ -12,32 +19,46 @@
 - [The new economic nationalism](3dc95424-914f-42fd-85da-90ba2c24741e.md) · *ft*
 - [The problem with empty US campaign promises](1393daa7-af35-4a37-8286-6689a9abac58.md) · *ft*
 - [UK water firms face tough market for new debt after Thames Water crisis](e916b0d8-decb-4a7c-8dd5-b2a179119508.md) · *markets*
+- [Why the US can’t launch a green Marshall Plan](a8198ad7-779c-4e35-b560-ab3bb6520779.md) · *ft*
 - [Why is India so bad at sport?](4d8e0119-fa6c-4bbb-aa15-56e85dd30f2d.md) · *ft*
 - [A twitcher’s Modernist nest on Sweden’s west coast](68f23484-d862-46f8-8df4-895f1e1cd4be.md) · *ft*
 - [Robby Starbuck: the activist pushing US companies to ditch their DEI vows](0c8974ee-60bf-4edb-839c-bc24b8ecbc81.md) · *ft*
 - [Taiwan regulator moves to correct ‘imbalance’ caused by ETF boom](15992b47-8366-4663-93fa-1d4e446491fb.md) · *markets*
 - [We are all capitalists now](dbc3a391-6e61-4df4-939c-cdc53a4a9c85.md) · *ft*
+- [Lab supplier auction extends run of private equity healthcare exits](3791a12f-4e22-40a0-b7a9-cfc8ede66cce.md) · *markets*
 - [US, Britain and Brussels to sign agreement on AI standards](4052e7fe-7b8a-4c42-baa2-b608ba858df5.md) · *technology*
+- [A Stockholm time-capsule gallery, revived by a London decorator](81c50bac-209c-4f50-9f43-176f320fd221.md) · *ft*
 - [Germany faces jobs crisis ‘of a thousand cuts’](b8dd41dc-4fd9-4673-8b07-6af70e7f4213.md) · *ft*
 - [Vladimir Putin’s flagship Arctic gas project struggles to lure customers](877bb58e-4f60-45f1-a954-6e34dd3c44c7.md) · *markets*
 - [Are transaction costs holding back UK equity markets?](c4f4df88-eae9-424a-b4ce-1fd9b2c4001a.md) · *equities*
 - [Transcript: Volkswagen’s dire warning](6ec3e973-108c-474a-bff5-0c9b37da924c.md) · *ft*
+- [‘Like Saint-Tropez 50 years ago’: western France’s little-known island escape](9ebbb38b-13b8-4177-b61f-c2a070ba606c.md) · *ft*
 - [Shell claims LNG group ‘wrongfully earned’ $3.5bn on shipment arbitrage](e092e2b0-da76-458c-80e9-6a3e1c5db0f1.md) · *markets*
 - [AI data boom mints Australia’s latest billionaire after $16bn Blackstone deal](caab800c-594a-4cb5-b198-567be8a9fce0.md) · *technology*
+- [Mexico’s Andrés Manuel López Obrador wields ‘superpowers’ in final month](33851774-5318-44ff-8f81-6b7a412e336b.md) · *ft*
+- [Who is winning the US presidential race?](710b8677-2ed2-4a68-9600-4ecb4b22d0d6.md) · *ft*
 - [Nippon Steel’s mega-deal starts to unravel](34b6f137-662a-4222-931b-a908504226e9.md) · *ft*
+- [China’s new back doors into western markets](5583db36-5141-413f-9687-2c3f4968ff07.md) · *ft*
 - [Volkswagen’s dire warning](79c179eb-4955-4a90-88cf-8e1ec9f709b4.md) · *ft*
 - [The truth behind QAnon’s lies](f195f3ee-6a8d-4d75-8600-65ca7bae33c2.md) · *ft*
+- [Why the EU economy gives Mario Draghi ‘nightmares’](e718cca0-cbc1-4698-bcfb-d1796244ffe4.md) · *ft*
 - [FTAV’s further reading](9ca32720-d107-4d38-b05c-751319cba56b.md) · *alphaville*
 - [Commodities and the soft landing](ca33bd8f-d3f7-4bd0-a54f-a105f1eb2b76.md) · *unhedged*
+- [Lloyd’s boss warns on UK tax rises as insurance market reports bumper conditions](daba1671-842a-422b-9082-8a52f4322e1e.md) · *ft*
 - [Yet more fantastical goings-on in Nasdaq-listed Chinese micro-caps](2afdde60-0fe8-4af8-a083-5ee7e0908028.md) · *alphaville*
+- [CVC adds to private equity industry warnings over UK carried interest tax plan](70dc3067-7218-401f-9ce9-e59c52c7bc87.md) · *markets*
 - [All about chips](d716e1b0-29d4-4c10-82e1-8336bf1756aa.md) · *technology*
 - [Nicole Kidman spits venom in The Perfect Couple on Netflix — review](98ba414f-0fb8-4853-9162-9aca824ace92.md) · *ft*
 - [Washington’s steely resolve on Nippon bid should rattle dealmakers](74bbde37-2561-4e7f-ad9c-57c36306dc64.md) · *lex*
 - [AstraZeneca says ‘small number’ of employees under investigation in China](f5970ecc-c524-461f-bf7e-c00f30f5bf37.md) · *technology*
+- [What makes this Tory leadership race hard to predict](09b571e4-0315-4a5b-9aab-0dbf718ed6ba.md) · *ft*
+- [Gen-AI revisited, by Goldman Sachs](4e30b80e-ce06-40dd-86a9-139d0faff65d.md) · *alphaville* (technology)
 - [Schroders to name Richard Oldfield as next chief executive](b76630c5-371f-4904-8ae1-311a6aee4f35.md) · *markets*
+- [Michel Barnier promises respect for ‘all political forces’ as French PM](65441c19-5143-4503-9919-b46cdd38b5ea.md) · *ft*
 - [Filmmaker Cédric Kahn on The Goldman Case: ‘When you examine a justice system it quickly becomes political’](06ee2551-181e-4f21-9e4d-ddfad408ed63.md) · *ft*
 - [The charming ineptitude of British hospitality](b4d27018-5278-4cba-ad3b-a0314c240aed.md) · *ft*
 - [Does the US have anything to learn from Europe?](440dc8ad-b5cf-4bd3-893d-6191cf58e939.md) · *ft*
+- [Why khaki should be your new neutral](a14a514e-2f10-47ae-af5a-ca62f9796741.md) · *ft*
 - [How the Olympics changed Paris](9d00b033-3f0f-47e0-9ce5-0176790c1118.md) · *ft*
 - [Bridge: fine slam threatened by destructive lead and bad trump break](717330b5-b555-4295-afa5-1df157404dae.md) · *ft*
 - [Putin thinks he can still win a war of attrition in Ukraine](b24dac21-b9b7-4d47-bff0-89b366fcdce9.md) · *ft*
@@ -47,47 +68,82 @@
 - [Why Volkswagen is seeking to break the taboo of closing German plants](a95bb6b8-e1df-4932-b62c-43714f153087.md) · *ft*
 - [Resilient Japanese wages allow BoJ to plan for another rate rise](c3a5992a-7cba-4e35-b33c-97cf7caa1a2d.md) · *ft*
 - [Thomas Cook acquired by Polish travel group eSky](cda2b384-32cb-46d1-a3b0-8aac5815501a.md) · *ft*
+- [If Only by Vigdis Hjorth — an unsettling, addictive love story](c390df8f-df4c-41f8-87d0-09d45702070c.md) · *ft*
+- [Beetlejuice Beetlejuice film review — Tim Burton delivers spooks, ghouls and freakish tomfoolery](cd52e4fe-2ab0-4907-ad9e-3c395ddd584b.md) · *ft*
+- [Three former Wirecard executives found personally liable for €140mn](cb71080a-b9d9-4ac5-aa27-c676c025d9b3.md) · *markets*
 - [How a weapons-grade loophole helps European financial consolidation](e31bc4ce-ec3f-4d5f-bdc4-7852309a3985.md) · *lex*
 - [Why Europe needs its own Nasdaq](d24079d1-f1ab-4b01-a896-397a55ffabd3.md) · *equities*
 - [John Lewis reinstates ‘never knowingly undersold’ price promise](5ea54376-d40f-41f6-9e06-9464463791b4.md) · *ft*
+- [Why I’m not tidying up before guests come over](4ccdac8c-d4ff-421c-895d-0eac491d3315.md) · *ft*
+- [University ties to fossil fuel industry face growing scrutiny](d0b6f138-38a5-4ab2-8c99-8d7cdf70d111.md) · *markets*
 - [Verizon to expand broadband reach with $20bn Frontier acquisition](7b6f37f7-e55d-4be0-862c-acaae3802561.md) · *ft*
 - [7-Eleven owner set to reject Couche-Tard takeover offer](13b69b2a-3de3-4e23-9a1b-b44b1558fba2.md) · *ft*
+- [Reasons why investors need to prepare for a US recession](c074dde0-7510-44c0-a178-8ca80254dfb1.md) · *ft*
 - [BNY seeks growth in investment services with managed account deal](13a19c4b-3f14-4366-964f-5397f1fdc406.md) · *markets*
 - [Munich police shoot gunman outside Israeli consulate](d1e9cb36-7db7-4409-905c-bae3967e93cf.md) · *ft*
+- [Service reform can only complicate Křetínský’s Royal Mail gambit](26cf52d0-bbe9-4671-ba5b-8476658c2c53.md) · *lex*
 - [The battle to win crucial voters in Pennsylvania](8c68e472-f9c1-4e90-ba05-abc6691e03a7.md) · *ft*
+- [Prosecutors in UK drop indecent assault charges against Harvey Weinstein](17dc972b-e396-432a-ba52-c1acbeaf5ca9.md) · *ft*
 - [Firebrand film review — Alicia Vikander survives Jude Law’s boorish Henry VIII](9ffef223-872b-4831-8243-0f9bc9122354.md) · *ft*
 - [Apollo 13: Survival film review — life and death hang in the balance](9174331d-2778-449e-ac07-56bb93139ae4.md) · *ft*
 - [Rob Peace film review — Chiwetel Ejiofor directs a biopic with unexpected twists](2bd8115d-9f1d-4568-aff9-bcf831ad5580.md) · *ft*
+- [EU air safety regulator orders one-off inspections of some Airbus A350s](7720077b-5748-4b76-b380-91960e3665f1.md) · *ft*
+- [Ticketmaster’s sale of Oasis tickets probed by UK competition watchdog](820dc102-6993-47b9-b35a-672ee524868d.md) · *ft*
+- [Cheapest 5-year mortgage rate dips to lowest level since Liz Truss’s ‘mini’ Budget](09f07f17-d61c-431a-bc4e-1eac103edb58.md) · *ft*
 - [Asos sells majority stake in Topshop and Topman to Danish retail billionaire](33c4332d-90ba-47be-9cca-30f9341c3593.md) · *ft*
 - [David Gilmour: Luck and Strange — age and mortality on rare album from Pink Floyd guitarist](507afb2f-1fd4-4dc6-ae81-0d9bca3863ea.md) · *ft*
 - [Pernod Ricard ditches Paris Saint-Germain deal after Marseille backlash](3f39ee78-1792-4eb1-ab77-756a0581e3e4.md) · *ft*
 - [PwC tells UK staff it will monitor office attendance](11ccedba-f120-4dd2-a98f-19e8b59d7764.md) · *ft*
 - [The Grenfell tragedy exposed an entire industry’s lack of accountability](d76bee08-c901-4bc6-9740-164e12797c67.md) · *ft*
+- [Opec delays production increases for two months](00b33f39-1156-4dbe-8cd4-8785687668f8.md) · *markets*
 - [The lost glamour of George Hoyningen-Huene](e7d52a2b-adc8-4b84-9359-fe7c0efc2cab.md) · *ft*
 - [Renegotiating the UK’s Brexit deal will take more than warm words](2600413e-ac39-4743-853f-37baae58f1e1.md) · *ft*
+- [FirstFT quiz: the week in news](f7164de0-150b-4f09-9e31-18a6fda80cab.md) · *ft*
 - [Keir Starmer faces growing unrest over axing winter fuel payments](b3a4ac78-d280-4274-985b-7a2d7b9b170b.md) · *ft*
 - [Verizon’s pricey high-fibre diet won’t suit telco investors](d6c6c0df-9453-4386-a0a6-46ec0b882635.md) · *lex*
 - [AI start-up hopes contrast with pullback in hype for listed stocks](9205b0ee-c757-439a-a474-3f9c5e3fc64e.md) · *technology*
 - [The pitfalls of capital gains tax](f7691a8f-c338-4dff-aba4-1e847079c5a8.md) · *ft-view*
 - [Thames Water creditors examine cash injection to avoid nationalisation](dc0c74e2-d43f-41ed-9db0-e990d18677fb.md) · *markets*
 - [Unilever agrees sale of Russia business to Arnest](ac77902b-9491-4f90-af4f-48a4c60ff16a.md) · *ft*
+- [Senior Tory lord hits out at bill to abolish hereditary peers in UK](2d3b4030-2cdc-471a-bc66-14099766dba4.md) · *ft*
 - [Shift in US bond yields leaves investors guessing about economic outlook](b4d61142-b803-4fcb-911a-b392db33ca98.md) · *markets*
 - [Donald Trump touts economic plan to slash prices and taps Elon Musk to help](f9f6b40c-7f00-49aa-883e-b82df6d76267.md) · *ft*
+- [FCA shows its teeth with record rise in criminal charges](4b5bf285-ee34-4f43-be1e-1db9a7f5b1b8.md) · *markets*
+- [How to fix the housing market](d40a8107-3477-40e0-a3c7-4fdc1ba01a8e.md) · *markets*
+- [Court puts block on sale of Raiffeisen bank’s Russian arm](6e7ea2fd-cfa3-4b23-9bda-5b8d5f256d30.md) · *ft*
+- [FirstFT: US sanctions fail to stop flow of chips to China](16ff8bf0-9139-4f9d-9d48-6d651d2c9278.md) · *gillian-tett*
+- [Hunter Biden pleads guilty in tax case to avoid trial](5f5887c6-be5a-49fd-9ef4-e64868bc448b.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](16b3db97-3fba-42f0-b543-2764fcc2fd3f.md) · *ft*
+- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](1c3a2416-800d-4c7c-9e37-a1d986638348.md) · *ft*
+- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](261bf8fc-a985-45f7-8dbb-631e79a1c2ba.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](3553f934-a811-4cdb-9b33-e84e8094be8e.md) · *ft*
+- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](3bf6066e-54bc-4728-9611-71f50e742f04.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](3e295af1-dc4a-4c7d-887f-ed3e4ab5b859.md) · *ft*
+- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](42fc25ae-f6ef-4864-827b-3b52ed757e15.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](4868f3db-8d56-4cdd-be4c-e8033420c76c.md) · *ft*
+- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](4e0dec6b-b9e6-4e60-9ae7-8f71e2356259.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](5fc68fa4-269d-429e-85ac-1273d6b54fe2.md) · *ft*
+- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](758000bb-4705-4d12-bbd8-db3ebc0332c5.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](761c7884-e946-4e78-99c2-2e614e21ef07.md) · *ft*
+- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](78be10e6-250a-44da-9097-df1dd2435756.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](9126dd07-d65d-4dba-9eb4-3ae0af275da2.md) · *ft*
+- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](94d80325-01cc-4fbd-9b39-714da50d2ee8.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](9757b90a-719e-4d8b-88fa-dc1d30071277.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](994bbac6-fb74-4e3c-9205-f587151dc85b.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](a7b7e24c-d566-482a-b4a3-f357b058d497.md) · *ft*
+- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](ac435e9d-c558-46f5-baae-6d28ea095391.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](b625a563-a273-410a-833e-2513cbe7b7f2.md) · *ft*
+- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](b8172b8a-b7e2-4ba7-848d-9e2ba32333f2.md) · *ft*
+- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](b84e20fe-60eb-49c0-9382-1737ba5af014.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](c3c8ad97-3ada-4c91-99c9-8ba468f19818.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](cc2534a3-54c2-43be-8fd5-9c24ec2cb5b9.md) · *ft*
+- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](ccdf814b-1d0e-472d-b3ff-85a28107f436.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](cedd47ac-685d-43c5-a8e2-d57ed0617538.md) · *ft*
+- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](d50ef256-2826-453b-adc3-828fd0c8d450.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](d99d3ae3-7e2e-4e17-9b1c-c00d49390de2.md) · *ft*
+- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](da1bcddf-c226-496a-a031-96d804748b3b.md) · *ft*
+- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](dba1d13b-bf92-414d-866e-f4cc34de498b.md) · *ft*
+- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](e229d728-c31a-4278-86fd-8787559183d8.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](e2fce186-a0ad-4616-ae0a-896de5f684af.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](ecf6759f-5d38-4f9b-a48a-005d3c6dec8e.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](ee8fad5c-9693-49f9-8479-8fc61ef07233.md) · *ft*
@@ -100,5 +156,7 @@
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](fbbcf7e1-2c8a-4461-a75b-e4d28669c712.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](fc5a4b22-047e-438d-87fd-caa13886f518.md) · *ft*
 - [Transcript: How to fix the housing market](ace907c6-b7b4-42dd-91bc-b4ab128fb65b.md) · *ft*
+- [Correction: Bill Ack­man](321b418e-bb29-4384-8119-9a2fa2cb2d5c.md) · *ft*
 - [FT Crossword: Number 17,835](639c3b1a-9af4-485c-abd7-95fbd0ee6ba4.md) · *ft*
+- [Senior ex-judges call for reduced jail terms in England and Wales](e858a432-299a-4b9a-a5ce-684a69e5deb7.md) · *ft*
 - [UK needs capital market revamp to attract £1tn of investment, says Wilson report](f0c0819f-71d5-4642-b6b9-f1ddc8e4afe7.md) · *ft*

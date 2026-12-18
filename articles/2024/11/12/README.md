@@ -1,18 +1,117 @@
 # 2024-11-12
 
-14 articles · [November 2024](../README.md)
+113 articles · [November 2024](../README.md)
 
+- [Letter: Young Palestinians burnish their problem-solving skills](fc149b61-05fc-4daf-8481-4ec6f8bc16f9.md) · *ft*
+- [Letter: Goal is orderly migration but at an expanded scale](e73a2132-cb8e-4258-bbc9-86c6e320d2c6.md) · *ft*
+- [Letter: Just transition for gas sector workers is in doubt](e63b04a6-0a54-40ec-9122-f5939b822d6f.md) · *ft*
+- [Donald Trump expected to nominate China hawk Marco Rubio for secretary of state](5ec67430-7c68-4783-bf88-92c82e9d7f6f.md) · *ft*
+- [Is NAD your best shot at longevity?](68e07256-4b8c-4e12-a96e-8ad646d6a7fb.md) · *ft*
+- [Big changes are coming for dollar and emerging markets](c9617ae5-8b8d-450d-a45f-6e3b539225a9.md) · *markets*
+- [It pays to be clear about what public transport is designed to do](b9bad1fa-9a82-4c62-b5ac-35fefa178db7.md) · *ft*
+- [Astonish cut-price soaps clean up in supermarkets](1dc77c62-140b-429b-b95b-01088a44ea7b.md) · *ft*
+- [Art Week puts Tokyo in the picture](26af2489-c927-4f49-8834-57095258a01d.md) · *ft*
+- [GE Vernova boss keeps search for offshore wind turbine orders on ice](06acda63-02ad-4c36-96ad-cad27050e846.md) · *ft*
+- [Should smartphones be banned in schools?](9b928dc8-c873-4132-8cf8-916cc061a283.md) · *technology*
+- [The very human problem with not-quite-self-driving cars](6734cdc4-5e2d-403b-8f3b-467c1d4eebfc.md) · *technology*
+- [Transcript: Elon Musk goes to Washington](c0722d20-5a09-47e5-b413-af58ad741a50.md) · *ft*
+- [Our economic survival depends on unlocking green capital](ce58587f-4c8a-4655-8926-32fb0e6e0184.md) · *ft*
+- [LNG exports could prove crucial bargaining chip in US-EU trade talks](e84b242a-6d60-4c3b-aa19-e7246fb48792.md) · *markets*
+- [I’m living out Hollywood fantasy lives via TikTok estate sales](19db74ce-fa2b-45f9-b7ee-aa7519acde1e.md) · *ft*
+- [Germany’s Olaf Scholz defies odds as party swings behind re-election bid](04170a5c-30eb-4373-bc03-55b452c7abb7.md) · *ft*
+- [Citadel poaches Elliott’s golden boy](53025234-e0a7-4bae-b6de-72497ae2fa99.md) · *ft*
 - [ETF flows smash full year record](46528a78-fe59-4f14-9909-59001cf45fb2.md) · *equities*
+- [My top 10: Ariella Budick’s guide to New York’s Frick Collection](cc5f960c-ecd7-4d5d-91c1-8e674b09a798.md) · *ft*
+- [How oil and gas companies disguise their methane emissions](374e78dc-69ae-419e-a583-0842b3833d9d.md) · *markets*
+- [Transcript: The geopolitics of chips — Chips in the USA](a5f9beb2-e306-4a8f-bbea-1cf4dfbed137.md) · *ft*
+- [The geopolitics of chips: Chips in the USA](3aa71459-aaff-403f-b9e0-dc9f67c03d3c.md) · *technology*
 - [FTAV’s further reading](b915b93c-a0e4-4659-9ca2-91b0b211ec72.md) · *alphaville*
+- [China’s Baidu joins Meta in race to make AI-integrated smart glasses](9e0f5f13-22e3-470e-b329-79c11dc8b5d2.md) · *technology*
+- [Trump and Germany loom over uncertain COP29 finance talks](3193fdde-b268-46d8-96df-26d457f82284.md) · *ft*
 - [Tariffs are hard work](8a23f8f0-06cd-4404-bd2a-4352f8a5dfaf.md) · *unhedged*
 - [Rentiers rule, OK?](6f934666-2a48-4ab4-b0c2-6839bbadea48.md) · *alphaville*
+- [Donald Trump Jr sits out new administration to join VC firm](3314a209-ad61-459e-bee8-08d94a70e833.md) · *ft*
+- [AstraZeneca embarks on major US expansion](ebe9d2d5-d12f-472e-a3a9-24378c41018c.md) · *ft*
+- [UK wage growth steadies as hiring stalls](f355ce82-f6e8-450d-a4d4-c62ba6ca7436.md) · *ft*
+- [Metro Bank fined £17mn for anti-money laundering control failings](551da1b5-7062-4e05-8368-461241115753.md) · *ft*
+- [China unveils J-35 stealth fighter jet to compete with US](1999eecb-4e86-4b58-9652-07af6ffd09d5.md) · *ft*
+- [Labour market data supports BoE gradual rate cuts strategy](adc895e6-cf5e-4580-b242-e5d9ecf11e4a.md) · *ft*
+- [Vodafone’s revenue drops in Germany](a7d94dd5-8d07-4ce2-a8a7-1b86cd7788be.md) · *ft*
+- [SoftBank returns to profit as Indian IPOs boost Vision Fund gains](a86569e7-8743-4474-a6a8-13a3f30085e3.md) · *technology*
+- [Assisted dying: caution and compromise may end in dissatisfaction](5a84727c-40d1-4694-b6b9-57b3646e9693.md) · *ft*
+- [UK-listed conglomerate DCC plans break-up](6c8d823e-cf9b-44f9-8f42-619bef1a0dd5.md) · *ft*
+- [UK approves 5 subsea cables to boost clean energy supply](59916b75-8809-468f-bc77-0e0a6cb885b7.md) · *ft*
+- [Germany’s main parties agree to hold snap elections in February](80021c57-a3e2-4e17-beb6-adfade42bfe1.md) · *ft*
+- [Brookfield and Segro to split Tritax EuroBox in €470mn deal](7727db4b-a7aa-4b72-8411-727b70a5de2d.md) · *ft*
+- [Be more Rita Konig – be blousy with florals](e425505b-57a2-4c2f-aeb8-eb2c7f657bf9.md) · *ft*
+- [Wall Street bankers on course for up to 35% bonus bump](4efe2abb-a55a-4c56-a5b4-90b95e06b344.md) · *markets*
+- [Gulf states wary of return to Donald Trump’s ‘maximum pressure’ against Iran](d22b5a59-957f-4a8b-b898-d409bd7a5776.md) · *ft*
 - [Trump bump 2.0 may not pack the same punch for media stocks](9fe9332d-9549-41de-ac80-549482ea4c9b.md) · *lex*
+- [US will not stop military aid to Israel over approach to Gaza](0ee58994-6069-4e0f-9a0b-574184fd4a19.md) · *ft*
 - [Examining MicroStrategy’s record-shattering $21bn ATM](30f9f510-5687-4749-84d9-4b29b5610e79.md) · *alphaville*
+- [Trump and his mandate for retribution](7b36ea06-0a40-49b6-8e63-06e7f74b7b0b.md) · *ft*
+- [Morning and Evening by Jon Fosse — the unbearable lightness of being](6647642b-0a2b-45f9-873b-127b67132320.md) · *ft*
+- [TotalEnergies commits to exiting fossil fuels in South Africa greenwashing case](e52d974b-50b4-4592-bf29-a2070472316b.md) · *markets*
+- [Hot property: five homes with mountain views](632f994c-1db2-442e-9328-549118cf017d.md) · *ft*
 - [SoftBank performance strengthens credibility of its AI vision](61025e60-78bf-4afb-9a76-5c711c8f4906.md) · *lex*
+- [Former aide Sue Gray rejects Keir Starmer’s job offer](7c9f4220-2a39-46ba-8216-f14641269e86.md) · *ft*
+- [Nuclear fusion start-up claims milestone with unconventional reactor](69ac41e6-36ad-41b7-92f3-25198a338c0f.md) · *technology*
+- [Her Lotus Year — sex, lies, MI5 and Wallis Simpson](81cd25f5-aeaf-4e9a-b09a-b28d00591c92.md) · *ft*
+- [Chinese driver accused of killing 35 people in car-ramming attack](43a9e1df-535c-4560-ac87-0faa4125ba97.md) · *ft*
+- [Inside the orbit of Trump 2.0](60a4419d-245a-4c3d-987f-ef46f263084a.md) · *ft*
+- [Airbus defence chief says Trump election a ‘wake-up call’ for Europe](3769b6c7-960c-41e3-9fe5-aff9c00eed48.md) · *ft*
+- [Meet the specialists digitising companies’ legal teams](6deada48-5b30-41b2-86a5-3ed7c567119c.md) · *technology*
 - [Manufacturing fetishism is destined to fail](aee57e7f-62f1-4a57-a780-341475cd8f89.md) · *martin-wolf*
 - [Sam Trabucco is probably just in San Francisco](ceb0ff68-2dc8-48e1-ab8a-7ab657f58bc6.md) · *alphaville*
+- [Fortress seizes control of art house cinema chain Curzon](02724eb2-fb00-4a0b-a962-4f9364006c02.md) · *ft*
 - [Bayer’s turnaround just got even tougher](981c9fe9-fe70-49e7-90b0-594bfe730277.md) · *lex*
+- [Elliott pushes to break up Honeywell after taking $5bn stake](faa5d136-69d2-41ab-90df-2b7de2b03ece.md) · *ft*
+- [Frank Auerbach, artist, 1931-2024](dc1425f6-9688-4c75-86ec-783dc2df9965.md) · *ft*
 - [Vodafone may yet be worth hanging on for](240a2c86-9761-4da8-9fb8-bc823fd7bf59.md) · *lex*
+- [China urges ‘constructive dialogue’ on climate change under Donald Trump](f2634ee9-7e4e-440d-a5ca-ef8bc56e8751.md) · *ft*
 - [Dollar hits six-month high as Trump tariff talk fuels inflation fears](3c526fee-4f4a-4128-affc-006b46814022.md) · *equities*
 - [How companies can deal with in-work sickness](f7cc2f1a-a0b2-40d4-95f3-483d71f1a993.md) · *ft-view*
+- [BBVA bid for Sabadell dealt blow by antitrust watchdog](f6fd7fb7-5f97-4e91-b50e-3ecb3fe25ae6.md) · *ft*
+- [Bessent and Lutnick lead Trump Treasury job race after Paulson exits](0d8785d4-e56e-4acd-9ebb-bc42189152c0.md) · *ft*
 - [Montana’s loss-making fire company survives ex-CEO’s election](13fb8148-23f9-41da-b760-cf950698438e.md) · *alphaville*
+- [Live from Kilkenomics: financial mistakes](463412d1-a5c3-47ad-92c6-a391365ad4b4.md) · *markets*
+- [Donald Trump’s cabinet picks signal tough stance on China](f036e577-7a52-4dd8-a3dc-7124f7613bce.md) · *ft*
+- [FirstFT: Musk and Ramaswamy to lead Trump drive on efficiency](13fccf58-6ffd-465a-bd82-0d9c2639e936.md) · *martin-wolf*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](0295b73e-1c72-4b2a-86ae-02c460f811d2.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](06a06e71-c5b1-461f-bcd7-df686ec1242e.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](0ef0b4c6-5d62-448d-9b13-0fd4d20090db.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](0f2f86bb-9ea9-44d2-bc49-026dbabd8c0a.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](0f56b072-c182-482e-8c96-ac7e2dabba45.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](1f08addc-6822-4f11-b991-66135fea27e4.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](2dc3944f-60c7-4ce3-b823-b7f41f2ef8e3.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](333ea196-a234-41a7-a254-00d5efc59dfe.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](338fa2e4-4840-455c-8751-0ed4b0e37775.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](40544329-cb84-41a9-821d-2b284574a024.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](422f1daa-357b-48e7-b72e-a5a68a3f33d5.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](43e3f782-7ffe-4fff-a277-cbdcfa82f382.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](49f6bfef-aeb8-493b-9c8e-90d08c843ead.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](54abb59b-d125-4b16-897f-cca8a1905c3b.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](58ec0c64-d90b-41ce-a7d9-681d487b19ce.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](59547832-28c1-4bc3-b8ed-4eda3533ad78.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](613933c0-33e0-4b85-979a-233dd86780bc.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](679bd348-a441-46a3-ac54-8f3c2f767459.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](6d86ccc3-3659-4d15-a36e-96a3121750c7.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](70fdc34c-cf4b-48d4-9cd1-4c98571452c4.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](8b3d569e-7c1c-4966-8baa-81a60d5e7f8c.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](93f68dca-c6d4-439b-9afd-c6fb8401342d.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](ae5bbd27-4d47-491a-ad01-68c44e8d7dfc.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](b63a08ae-15b5-464f-9248-4292ea48f004.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](b928d759-b38f-44d3-8d46-921e4386ed75.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](c06024f9-c7fe-4ac4-aa8a-6f37471feb96.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](c101128f-d4dd-4011-a1bd-77f0c9c02b47.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](c4afadfe-f9dd-414f-8786-f4715885098a.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](d0d08534-1264-481c-bab9-c09a84d80381.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](df74be96-d33b-40e2-b35f-6d3de1c5fc74.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](e625265d-62a4-44c6-b759-a6fe658002bc.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](e6af8b4c-5d1c-461c-bef9-ce9b8ca446d9.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](eefc4090-ae5d-466b-bde8-779bbcca9f25.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](faaf5e2d-40c1-4eec-81f3-09f44c04b01f.md) · *ft*
+- [News updates from November 13: US inflation rose to 2.6% in October; Donald Trump picks Matt Gaetz as attorney-general](fc1bd5eb-c300-4ab6-87cb-051ff750fe15.md) · *ft*
+- [Donald Trump’s potential antitrust enforcers may keep Big Tech in their sights](4826f5c8-52d3-4ff5-9599-a327d849ff81.md) · *markets* (technology)
+- [US bans flights to Haiti after three planes struck by gunfire](508f4edd-acae-40f7-9a4d-92cad262ae35.md) · *ft*
+- [Justin Welby, Archbishop of Canterbury resigns following child abuse report](967107d8-d100-4724-8323-ef8b68ba0809.md) · *ft*

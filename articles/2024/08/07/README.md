@@ -1,6 +1,6 @@
 # 2024-08-07
 
-156 articles · [August 2024](../README.md)
+160 articles · [August 2024](../README.md)
 
 - [Letter: How one former president foresaw Trump’s weirdness](156ba52d-bfd2-44af-b302-36f986e1c2ad.md) · *ft*
 - [Letter: Is talk of Tory black holes really Labour gaslighting?](da03dc8c-3b1e-413e-b0ea-da1a94695338.md) · *ft*
@@ -62,12 +62,14 @@
 - [UK post-pandemic growth higher than previously estimated, ONS says](f687ecd0-42be-4707-8bb5-1da3b2c1a326.md) · *ft*
 - [Elon Musk can’t force advertisers to spend](12a4e348-021a-4f88-a372-2b83c3cbb869.md) · *lex*
 - [Thailand dissolves main opposition party over calls to reform harsh lèse majesté law](7e2a955c-443e-4eac-b9a6-37e9dab674aa.md) · *ft*
+- [Disney hits streaming profit but warns of slowing theme park demand](a1324045-7366-4ae3-b666-110687ebd5dc.md) · *technology*
 - [Louis Cole: Nothing album review — dazzling technique and laid-back irreverence](a3ed16fd-036a-48bd-9547-d14d1a17f021.md) · *ft*
 - [Seagulls just wanna have fun](2d15cb2e-b056-4f0a-8c73-399814e5364d.md) · *ft*
 - [From Labour’s vision for Britain to sewage and struggling prisons](e334928e-c31e-4356-831d-8c452cb2be85.md) · *ft*
 - [India’s Ambani family leads charge for Olympic glory](4aa4e7f8-6796-414b-bb2b-4040ea75d764.md) · *ft*
 - [Solving the carbon market ‘integrity crisis’](6eb8981e-4117-4aeb-a1b3-40f08ae85f53.md) · *ft*
 - [Fiddler on the Roof, Open Air Theatre review — exuberant musical of faith, family and marriage](1356d674-aa36-45c4-b86a-1fec0b9195c5.md) · *ft*
+- [An FT measure of core inflation](3840603c-72af-4a03-971e-8c43493e5dca.md) · *ft*
 - [Tidjane Thiam loses blackmail case against former housekeeper](80ed6936-99a7-4b7b-ac34-f2b334615429.md) · *ft*
 - [Danish PM’s attacker sentenced to prison and deportation](506d0af8-b2d4-461e-8f15-1d365e094760.md) · *ft*
 - [Carry trades in requiem](447fbfdc-6cf3-4b92-8767-d2735915e761.md) · *alphaville* (markets)
@@ -122,6 +124,7 @@
 - [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](539598df-b859-4fc3-95df-4c9b8ceba347.md) · *ft*
 - [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](58df2234-9c10-4d85-9b03-96ffdc0546d3.md) · *ft*
 - [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](5b61180a-3d45-41ca-8fce-2be7dfd4c95d.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](63c4abfa-d45f-40ca-988a-29b9480f7946.md) · *ft*
 - [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](6c2bc505-112e-43dd-9aeb-85c658ed2f9e.md) · *ft*
 - [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](6cbc44d3-d6a2-40fd-a347-6159f4684c1d.md) · *ft*
 - [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](73121ee1-8149-4644-b0e1-a241c7b6d703.md) · *ft*
@@ -133,6 +136,7 @@
 - [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](7ee15e60-8aa7-4c7f-ba20-5a97d4311c5b.md) · *ft*
 - [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](8e2b3aa7-2aa1-4b18-93d8-8e5b5ac6f97d.md) · *ft*
 - [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](92f82622-3a0e-4a21-bc87-ff1f9aad87df.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](93bf70cb-b3b0-491a-a23c-15a253db220a.md) · *ft*
 - [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](94d00ac3-f0ce-46cc-bac6-7afa914e6973.md) · *ft*
 - [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](98320493-4a0a-456d-b0ef-7223a59e90ed.md) · *ft*
 - [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](9a1eda94-0128-458d-9bc6-ad48ed4e5ffa.md) · *ft*

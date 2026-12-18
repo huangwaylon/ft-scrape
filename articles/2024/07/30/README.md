@@ -1,6 +1,6 @@
 # 2024-07-30
 
-153 articles · [July 2024](../README.md)
+165 articles · [July 2024](../README.md)
 
 - [New Labour chancellor Rachel Reeves announces cuts to tackle £22bn black hole](0431f3ec-a55e-4af9-814a-f9704db6fa08.md) · *ft*
 - [Letter: Where good ideas also fail](99fee96f-5705-42c1-b645-31b94279f89f.md) · *ft*
@@ -11,12 +11,14 @@
 - [Letter: Why aircraft carriers are key to the UK’s future defence](1e2ddf44-e058-4e7e-bf97-d163ca74c062.md) · *ft*
 - [Chinese low-tech manufacturers hanging on by ‘their fingernails’](84ac9536-a6d6-456d-b3b4-7db998bc9cc2.md) · *ft*
 - [Roy Cooper withdraws from race to be Kamala Harris’s running mate](f85bf3c1-190f-4521-aecc-fbe99d362bc7.md) · *ft*
+- [India expands airport facial recognition amid surveillance fears](f1ba12ac-fe1d-4a51-b2e7-077f392115a7.md) · *technology*
 - [Money Clinic presents: How to future-proof your career](30f85e1d-ae01-47dd-99d5-7623304d0157.md) · *ft*
 - [BHP revives copper ambitions with $3bn Filo deal](8c353d17-6b6a-4672-836d-280979be902a.md) · *markets*
 - [The EU’s trade plan for a potential second Trump term](eccd8128-ba20-420a-bc25-8200e1b5d2e2.md) · *ft*
 - [Postcard from Greenland: the summer’s unlikeliest new flight](33015f20-9170-4eb2-bb30-914d616e5991.md) · *ft*
 - [More women in England opt for private IVF treatments](cffe2345-a991-46ce-a1f1-a61d4e2c8333.md) · *ft*
 - [Chinese online store Temu faces supplier backlash over business model shift](5a562326-df49-433d-8e8b-d015a55c46bb.md) · *technology*
+- [The Democrats’ uneasy bargain with Mexico’s López Obrador](4dc483c0-0e08-4f1c-b893-04ff858fa700.md) · *ft*
 - [The swimming pool reimagined and rewilded](c3d184fa-2a99-46c9-8c88-59378b44ead0.md) · *ft*
 - [ETFs help fuel 25% jump in Taiwan fund assets in six months](889ffac9-f3ca-4fc4-844a-767bfc7e18d3.md) · *markets*
 - [Artist Rirkrit Tiravanija: ‘Food is an easy door to go through. It’s something we all do’](344473e5-e4ab-4595-8936-466df1ff2468.md) · *ft*
@@ -44,8 +46,10 @@
 - [UK regulator calls out BDO and Forvis Mazars over audit quality](6371e8ef-68bd-42e3-86c6-e2e7319adffa.md) · *markets*
 - [St James’s Place shares jump by fifth as it sets out cost-cutting plans](234baf57-2f9f-409c-b2a5-775bbba9d0f6.md) · *ft*
 - [Jeremy Hunt questions figures given to MPs over Labour’s claims of £22bn hole](6130821f-0cdc-4534-81c1-2a2f9ef9e8f7.md) · *ft*
+- [Diageo warns on ‘extraordinary’ consumer environment after sales drop](48c4089a-f441-4277-aa99-126b888edbdc.md) · *ft*
 - [China’s Xi Jinping calls for faster measures to boost domestic consumption](36e6bf5e-1176-4156-bcfd-fd555f56b67b.md) · *ft*
 - [Donald Trump’s pitch to the crypto crowd lacks logic](8d5cafeb-7304-41a3-bd30-f5de15841ec3.md) · *markets* (lex)
+- [Rachel Reeves goes big on Tory ‘cover up’, but Labour may fall into same mistakes](a2d9c261-9688-4383-8527-6aaa6b7f8cd5.md) · *ft*
 - [Eurozone economy grows 0.3% over second quarter](edcf745b-e538-4be0-8d70-8011b4b0fc77.md) · *ft*
 - [BP to drill new Gulf of Mexico field as profits beat forecasts](19f50a05-5e50-4e33-b585-f1d1ff090cbc.md) · *markets* (equities)
 - [FTAV’s further reading](5afee966-439d-4bed-a835-a2cd01c89ee4.md) · *alphaville*
@@ -85,6 +89,7 @@
 - [Peter Mandelson and William Hague in race for Oxford chancellor role](717d6600-c667-445d-8c37-87f54d5ecb09.md) · *ft*
 - [Lycamobile UK loses £51mn value added tax case](53adfbe5-7f6d-4fe8-a245-c99217467d3b.md) · *ft*
 - [Algeria withdraws ambassador from France over Western Sahara dispute](47fbeb9e-e9bd-40f2-bb26-c16584156fdc.md) · *ft*
+- [Police make arrests after riot in UK town where girls died in mass stabbing](dff20937-348a-4ee4-a7a0-aae97fb284ae.md) · *ft*
 - [Nvidia shares close down 7% as tech sell-off reignites](8d466353-a84a-4a63-a793-eac06412d8a6.md) · *equities*
 - [Airbus profits more than halve on extra charges in space business](c68015d4-82ab-4643-ac97-34c5ae0760c8.md) · *ft*
 - [Rachel Reeves says she will raise taxes at the Budget](603ff02f-e29d-4e56-ba0a-a503105eb270.md) · *ft*
@@ -102,10 +107,13 @@
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](129c9e79-22ff-405b-9aad-215bee29f201.md) · *ft*
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](12ede5ab-d732-4fff-8a09-3640b2424a6f.md) · *ft*
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](18624c96-f17d-4bdd-98a9-f7a124040a25.md) · *ft*
+- [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](190e0709-0c86-4ac2-bc69-b9c0d296887a.md) · *ft*
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](25c5d9fe-6c79-43e6-9290-3c2ba6d90643.md) · *ft*
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](2be66bc6-8396-4c80-8847-c0fb0158ebd8.md) · *ft*
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](2c39297e-a57d-408a-959a-19c22a3e01d0.md) · *ft*
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](2f752c96-6fb7-437c-bfaa-c53b02ede9aa.md) · *ft*
+- [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](330a9fba-c124-44bb-bfcd-81270ec3df3c.md) · *ft*
+- [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](33c91864-0cd3-4efb-bd0a-c6ac2d054bd2.md) · *ft*
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](38cc1c67-f202-4308-9585-d7a87bd6b9f0.md) · *ft*
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](3c786f36-63a5-486e-bbf1-b95f114434a2.md) · *ft*
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](438d0969-3a98-4b06-a4d3-cb0055a4fe77.md) · *ft*
@@ -127,7 +135,10 @@
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](7627e174-8874-4596-9404-8b6eafef7f87.md) · *ft*
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](7b1dfc67-d987-45f1-92b5-b243b7ebf2f7.md) · *ft*
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](7c65df25-d0a6-4280-9b80-5d4ca4b1342c.md) · *ft*
+- [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](855c0029-aedc-4fb3-98d8-5f7b720d2ae5.md) · *ft*
+- [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](88e1b049-26a2-487a-ad82-0e61bc9b7ab4.md) · *ft*
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](89a546be-6ff5-4436-9f48-11c1dda9fe8a.md) · *ft*
+- [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](9602623c-2c00-41ca-b673-4d484f3ff764.md) · *ft*
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](9afef083-f139-4cb9-9ff9-dd96b0b62e66.md) · *ft*
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](ad5c182f-0897-4373-88af-eb83ac23f2d5.md) · *ft*
 - [News updates from July 31: Federal Reserve signals possible September rate cut; Meta gives upbeat sales guidance](b4f66bc8-dce0-4df8-b915-97559c5d7cde.md) · *ft*
@@ -149,6 +160,7 @@
 - [Project 2025 director leaves after Trump backlash](311ee754-daa7-459c-aa22-f7ab25bce40e.md) · *ft*
 - [FirstFT: Iran vows revenge for killing of Hamas chief Ismail Haniyeh](751a9f76-ad0b-4c43-ab9f-74936a5bbd1d.md) · *ft*
 - [FT Crossword: Number 17,802](ebc5159f-6498-47cb-847a-42931910c055.md) · *ft*
+- [Letter: How Humphrey lost in ’68](ad5a0cdf-d189-4958-af32-060035e9846e.md) · *ft*
 - [Letter: Educational opportunity is not just for the young](94738c97-35a2-40db-b5d0-5388c54e41d2.md) · *ft*
 - [Letter: Citizen participation is no guarantee for a democracy](ce48712e-ae40-4a22-a33e-7eb984217fa0.md) · *martin-wolf*
 - [Letter: Women had more asset options in Edwardian era](fca87eab-eccb-4ab8-8bde-30921fdb21a1.md) · *ft*

@@ -1,13 +1,24 @@
 # 2024-09-02
 
-72 articles · [September 2024](../README.md)
+113 articles · [September 2024](../README.md)
 
+- [Letter: Havel’s Soviet-era black comedy prefigured AI](afc1f84e-8858-43aa-afef-d3dea76d7b47.md) · *ft*
 - [Letter: Imagine a world where demographers are CEOs](c6079446-f559-484f-99f9-502685f418ff.md) · *ft*
+- [Letter: Tax clawback is how to restore winter fuel fairness](560beb0e-35c9-4a1c-88bd-82c6c2e5ddad.md) · *ft*
 - [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](11c35605-b085-41d8-9d88-eef659562642.md) · *ft*
 - [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](194e2b69-7dae-403d-958c-003cc4f48483.md) · *ft*
+- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](1d6e6d80-208c-43a1-b45b-2faf43344f4b.md) · *ft*
+- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](38b7c445-2019-4fca-a5ac-0182ccee7d92.md) · *ft*
 - [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](4d36dac0-2fcd-486d-9c7c-1ede89670e0b.md) · *ft*
+- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](6dbdb0c4-6a3a-42be-ad9b-98b680377ac2.md) · *ft*
+- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](7d827156-f4c4-4b9b-97c9-a56523755df6.md) · *ft*
 - [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](82317f6a-53ce-4b08-9001-0c15cb2b417d.md) · *ft*
+- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](852607aa-deb2-43e2-80c2-bae8295c4066.md) · *ft*
+- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](89a620fd-970c-43d2-a3fe-40f50adb1ec0.md) · *ft*
+- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](a07691db-debd-4d20-af0c-d1ea70c4c063.md) · *ft*
+- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](a4966361-e6d7-4c05-a6f3-840ad1300994.md) · *ft*
 - [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](acb68ee7-a7f5-47c2-a20c-fd7da352ab1f.md) · *ft*
+- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](b62fe0eb-bb64-40cc-9282-a9ac16535938.md) · *ft*
 - [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](c1649b32-a9d2-4fc2-bb8b-850c9cddd2f8.md) · *ft*
 - [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](d69c571f-17de-410a-9c73-c4547d1d01b3.md) · *ft*
 - [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](e1e95adc-4ec9-4014-9fbe-cf771c9f6687.md) · *ft*
@@ -18,38 +29,57 @@
 - [Green investors ‘positive’ about new UK government but doubts remain](778f7abf-256d-4bb3-a9d8-07b5819d14f0.md) · *ft*
 - [Do the very wealthy relocate because of tax rises alone?](42327e45-5867-46b6-9ef2-22d6efe73349.md) · *ft*
 - [Google’s James Manyika: ‘The productivity gains from AI are not guaranteed’](2c122092-51ab-4529-b733-ac466f338cb5.md) · *technology*
+- [The dangers of staking your career on the company’s rising star](772f078c-30a0-4abe-98ba-3f5b7c99abb5.md) · *ft*
+- [Letter: Governments must act to hit oil reduction goal](c2e2abb2-19a7-4235-85ee-34ed2933a219.md) · *ft*
 - [Letter: One British prison scheme trying to cut recidivism](a61f658d-38c4-444a-907b-ce3afe56d44b.md) · *ft*
 - [Letter: Remember, Biden extricated US from graveyard of empires](a891197d-cddf-4744-b3d2-cb73d2f49f79.md) · *ft*
 - [Self-confidence climbs the business school curriculum](5ca1100e-2679-4dd3-9da8-926aee1db245.md) · *ft*
 - [#1 Dad podcast review — portrait of a deeply dysfunctional childhood](b05dce2f-6f31-4b86-922f-5d1baf165102.md) · *ft*
 - [Private equity groups join race to buy UK pharmacy wholesaler AAH](5fbee45b-50aa-4062-8053-c6aa0437078f.md) · *markets*
 - [The four-wheel cargo bike makers seeking to oust vans from cities](fcb678b3-87a2-4eca-9fc4-68bffdfccd47.md) · *technology*
+- [Post Office cut support for sub-postmasters despite Horizon faults being reported](0b9e6ef0-2eaa-4701-9500-7afc42dac0e8.md) · *ft*
 - [Europe’s ESG funds more than double defence holdings amid Ukraine war](eadd15a5-29c3-452b-954d-cfea75294761.md) · *markets*
 - [From first-time sleuths to serial killers: the best new thrillers](97d0c85c-89fa-4247-872a-cba3f518f0ae.md) · *ft*
 - [New York business elite rally in favour of fashion merger](5bb4886f-e96a-4136-bd86-10cb75626970.md) · *ft*
+- [America needs someone to connect the economic dots](125bc8ae-46b1-4041-9c3e-854c3f6a7287.md) · *ft*
 - [Musician Jon Hopkins: ‘I can offer this inner-looking experience’](378ea6e2-cb1f-49f3-a616-c13600208dd1.md) · *ft*
 - [Ireland’s luxury problem: what to do with its €8.6bn surplus](bda76023-5cc2-404a-8ad0-c9cba8af4f88.md) · *ft*
+- [Edinburgh’s Lyla: ‘I want to give people one of the best meals they’ve ever had’](4786eedb-b718-4d3b-83c0-bc3c70c01cce.md) · *ft*
 - [If I chose to move to London, can I moan about how expensive it is?](0205615a-3753-49c9-bba9-9faeddd56cce.md) · *ft*
+- [The Little Chartroom: ‘gutsy, skilful’ comfort food in Edinburgh](93f58de5-88db-4505-ad88-3daaadb07914.md) · *ft*
 - [How to build a supercharged Bentley](724be07e-8c28-4895-a78c-2828fe2a9211.md) · *ft*
+- [EU plan for buying key commodities centrally is over-reach, warn tech groups](edcffab0-bb92-4710-9b3b-5c18dad6d4fe.md) · *markets*
 - [Eòrna: Edinburgh’s most intimate dining experience](f0e26714-193a-4b4c-a943-b25ade45ab5e.md) · *ft*
 - [Edinburgh’s fine-dining scene is sizzling — and Heron is its brilliant beating heart](9d772fb8-5a73-4bb7-9856-0d806da2a8ba.md) · *ft*
+- [Egypt’s journey from gas bonanza to power blackouts](b86c9f85-715e-4b12-a19a-9776c6251c9e.md) · *markets*
+- [Canary Wharf in talks to raise debt against shopping mall](c45399c0-66dc-4b75-a63b-93a84d640b99.md) · *markets*
 - [Universities, like banks, are too big to fail](491a63d2-f44f-4432-9f47-a8534d98f082.md) · *ft*
 - [The takeover fight that could reshape Japan](52dcc64f-aae5-4d4b-907a-a25c1d5882db.md) · *ft*
 - [Germany’s far-right AfD makes history](d464b01b-1b44-46f1-965a-e956a9b0e81d.md) · *ft*
+- [An insider guide to Edinburgh’s fine-dining scene](8f7113d5-3d48-4a4f-aff6-04081573b417.md) · *ft*
+- [Rightmove shares surge after Murdoch-backed rival considers bid](5c1b49fd-d326-47fc-aa3d-65cd8fdf8c0f.md) · *ft*
 - [Asset Management: Lunch with economist Eugene Fama](0d0d0646-5ef0-4488-bdf0-0b3a9955091f.md) · *markets*
+- [Transcript: Rethinking the AI boom, with Daron Acemoğlu](780559a8-f699-4c1b-878e-f9899c8e0d8b.md) · *ft*
 - [FTAV’s further reading](3f809377-8aff-4845-8fa2-53d60babf846.md) · *alphaville*
 - [General strike paralyses much of Israel after hostage deaths trigger protests](e0e5de2d-46a7-43c2-a0e5-1bf4c710efde.md) · *ft*
 - [Hong Kong property developer warns of first annual loss in 20 years](bac3d7b7-28c7-4bea-b476-fb015ce02dbb.md) · *ft*
 - [Europe must rely less on Chinese technology, Danish PM says](fb5d678f-d828-460b-b683-caade2b04fe3.md) · *ft*
+- [Investcorp ditches co-CEO structure in shake-up](a9d3b5fb-c180-4b45-987e-a1c3c9d7b6a4.md) · *ft*
+- [Turkey’s economic growth slows to weakest level since Covid crisis](f324cb00-5803-400f-87a3-944df7caed9f.md) · *ft*
+- [Call for entries: FT 1000 Europe’s Fastest Growing Companies 2025](47e6cbf8-667d-4be8-98f8-22abe534b2d2.md) · *ft*
 - [SNP goes back to basics as it charts path to recovery](250adae2-34af-44ee-a08d-a23c14356f17.md) · *ft*
+- [And the FTAV chart quiz winner is . . .](ecb0e287-a86b-4cee-b537-96dc878733de.md) · *alphaville*
 - [Five stars for Berliner Philharmoniker’s Bruckner under Kirill Petrenko — Proms review](69c59de5-6bf2-4e0b-9161-9c4b6ed8e271.md) · *ft*
 - [Is this the chicest hardware store in town?](86a3a255-4acc-4177-8f7e-96d39fb84343.md) · *ft*
 - [Elon Musk is an unguided geopolitical missile](b384c68c-a8b8-42ea-8786-337d962c2e96.md) · *technology*
+- [Mina’s Matchbox — the precarious wonder of growing up](1525c2f1-a8dd-4628-9235-24bf8dc85651.md) · *ft*
 - [Water pricing debate bubbles up in Portugal amid intensifying droughts](6c393a96-e1eb-4f35-a998-50e66074f3de.md) · *markets*
+- [German chancellor reacts to ‘bitter’ far-right election victory](7f4844b1-b2bd-4503-b481-ac0471a1b75b.md) · *ft*
 - [Global supply chains can’t skirt China rare earths crackdown](390aff6a-1291-48b5-bd68-6de3519558b8.md) · *lex*
 - [Canada goes the Washington way on tariffs](20d5bd33-abe6-4008-8b02-c09b7ad6ddfc.md) · *ft*
 - [Brookfield puts London Citypoint tower up for sale](68662fd0-0366-455c-bf82-31d396d6f609.md) · *ft*
 - [Hot property: five homes available to buy in Lombardy](6cdc73cb-a731-41c4-be73-f5d0c5df116a.md) · *ft*
+- [Victory for the AfD raises difficult questions about east Germany](c8ffc94c-e930-4ef5-ab47-9dd726d9da2b.md) · *ft*
 - [Murdoch’s Rightmove approach may struggle to get a second viewing](9d11d984-d3ec-4b3e-a35e-f7b110d4b1ad.md) · *lex*
 - [Nicole Kidman jump-starts the erotic thriller in Babygirl — review](0e912117-299e-4b17-a376-9eb8d41aa3d2.md) · *ft*
 - [Serbian protests escalate over proposed lithium mine](a916bcb8-a779-412f-8772-ea0f88f10bd9.md) · *markets*
@@ -57,20 +87,31 @@
 - [Some moderately cohesive thoughts on the UK’s economy](8ca5abbb-8749-40ce-9fa7-fbbbe9038dd8.md) · *alphaville* (markets)
 - [Blackstone agrees €1bn deal for European warehouse assets](cbde3481-0415-429b-865d-ee2c4428da48.md) · *ft*
 - [Geoengineering is worth the risk — provided we regulate it properly](cd88bf71-97ca-4142-88c8-3a5819ce81b7.md) · *ft*
+- [VW considers closing factories in Germany and cutting jobs](f32c172b-d5e9-4397-8831-c61987380e6d.md) · *ft*
 - [End of the Road review — Idles, NewDad and CMAT were highlights of pastoral festival](c8347cf3-f964-4678-911e-d2c470dcbd0e.md) · *ft*
 - [Five stars for The Brutalist — postwar epic of architecture and survival with Adrien Brody](de664cbf-94f3-4ada-a290-783597419c29.md) · *ft*
 - [Venice Film Festival 2024: what to see](52527095-152b-4c6f-9caf-e561a4e671f0.md) · *ft*
+- [Americans are losing faith in four-year college degrees](477f1fa0-d189-4b31-b3ce-67777a49aebf.md) · *ft*
+- [UK to halt exports of some arms to Israel citing possible law breaches](bac169fb-4d28-4729-85e8-a13a197b0368.md) · *ft*
 - [UK government criticised for ‘over dramatic’ claims of run on the pound](d100d2cc-ff5d-4eab-9f7e-bc0eee0ab8db.md) · *ft*
 - [Can anything beat Heinz baked beans?](67238963-ca6e-448b-b9bf-8473a3309e1f.md) · *ft*
 - [Kamala Harris opposes Nippon Steel’s $15bn bid for US Steel](9db2971f-911f-46cd-8066-7ab11fb7c3d4.md) · *ft*
 - [Vladimir Putin visits Mongolia despite international arrest warrant](cfa7fec7-4cb1-4644-9a49-646ce026be7e.md) · *ft*
+- [Cathay Pacific to inspect Airbus A350 fleet after ‘engine component failure’](1ee72661-31f5-423f-87af-289417bb3494.md) · *ft*
 - [Tunisian presidential candidate arrested ahead of October election](424017b0-6d1a-4542-a93b-4dfcbe77ea4c.md) · *ft*
 - [CMA calls for consumer protections as Oasis ticket price dispute widens](94a83381-f4db-490b-815b-388fd5f867ff.md) · *ft*
 - [The far-right’s disturbing success in eastern Germany](df5c7cc3-ff8c-4a43-9d80-9a9a4f250ae6.md) · *ft-view*
 - [Ministers to meet CEOs to quell fears over UK employment rights overhaul](9f7e4829-42cd-4cb6-be08-b069a17074c2.md) · *ft*
+- [US seizes aircraft used by Venezuela’s Nicolás Maduro](afb0040e-9070-4df4-8089-a663fe8686de.md) · *ft*
+- [Netanyahu rejects ‘surrender’ to hostage deal pressure](5ff77416-e610-47da-a51b-32eb750abc34.md) · *ft*
 - [FirstFT: US steel should be ‘American owned and American operated’, says Harris](b2b72b5a-5114-4e16-9b47-7d50dafcb01c.md) · *ft*
+- [UK retail sales boosted by warm weather in August](db8508fd-93c2-49ea-9375-026bb0054d9f.md) · *ft*
+- [Investors step up calls to cut use of antibiotics in food chain](b1c1e314-393d-4cb0-8251-d48eb0a21cf5.md) · *markets*
 - [Maths education in UK schools needs to be revamped, says Royal Society](07450024-a2b2-476c-8f7a-e336a7747827.md) · *technology*
+- [London slower to return to office than New York and Paris](26eaad7f-01cd-414f-a00c-f9a9bf82fa3c.md) · *ft*
 - [Letter: America’s billionaires don’t need any more incentives](b76c5801-c900-4da3-aaaf-58be138099d7.md) · *gillian-tett*
+- [Letter: Lived experience is what AI teachers can’t offer](7afccf3d-54e0-4948-85d6-6819d4b83bbc.md) · *ft*
 - [FT Crossword: Number 17,832](8ecd5e71-9fb2-427d-a581-09bd4ddc29b2.md) · *ft*
 - [Letter: Why tackling disadvantage continues to be so difficult](75ce86b8-c825-4cd3-9a1f-8a9573da1f0b.md) · *ft*
 - [Letter: Starmer may be right to stick to baleful and boring](4e21919a-f19a-484b-ad96-d40f1a79d6a0.md) · *ft*
+- [Letter: An appointment with consequences for Africa](45ac84f8-372f-4842-b54d-da530bf29dac.md) · *ft*

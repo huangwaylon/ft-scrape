@@ -1,6 +1,6 @@
 # 2024-06-07
 
-191 articles · [June 2024](../README.md)
+192 articles · [June 2024](../README.md)
 
 - [The Indian ‘kingmakers’ set to prop up Narendra Modi](b57cbb44-b769-4c2c-a2d9-383fbc819c82.md) · *ft*
 - [Letter: Another scenario in the ‘Putin goes nuclear’ analysis](930f1d47-c8b0-4b67-84d3-c34487b237c0.md) · *ft*
@@ -16,6 +16,7 @@
 - [Culture chat: why writers love video games, with Naomi Alderman](016c0f85-f73e-4f3a-ae99-bcdd598850b0.md) · *ft*
 - [Dreaming of retiring abroad? It’s more difficult than you think](8b4570a9-34e1-4bb8-a29b-29c9c8219719.md) · *ft*
 - [UK ended Palantir post-Brexit border deal over ‘budget pressures’](b5ba4a8d-26d5-4068-9261-c5906836c8c1.md) · *technology*
+- [On Thin Ice: Putin v Greenpeace TV review — Russian roulette in the Arctic](bb63f1df-f1ce-422e-bea0-f5e9a612aa9c.md) · *ft*
 - [What zebras can teach us about international trade](e355a827-61b0-4399-a612-61f1ead88dde.md) · *ft*
 - [US tech sector pressures Chinese venture capital to divest](4fb99b07-159f-4539-8e50-e85d66c585e6.md) · *technology*
 - [There are risks lurking in the world of private capital](9883114d-553c-451a-9af9-a2686ff2a822.md) · *markets* (gillian-tett)

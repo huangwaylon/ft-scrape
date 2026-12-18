@@ -1,6 +1,6 @@
 # June 2024
 
-4340 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
+4342 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -14,7 +14,7 @@
 | [2024-06-23](23/) | 43 |
 | [2024-06-22](22/) | 44 |
 | [2024-06-21](21/) | 158 |
-| [2024-06-20](20/) | 207 |
+| [2024-06-20](20/) | 208 |
 | [2024-06-19](19/) | 134 |
 | [2024-06-18](18/) | 151 |
 | [2024-06-17](17/) | 188 |
@@ -27,7 +27,7 @@
 | [2024-06-10](10/) | 185 |
 | [2024-06-09](09/) | 46 |
 | [2024-06-08](08/) | 56 |
-| [2024-06-07](07/) | 191 |
+| [2024-06-07](07/) | 192 |
 | [2024-06-06](06/) | 170 |
 | [2024-06-05](05/) | 166 |
 | [2024-06-04](04/) | 209 |
@@ -35,6 +35,6 @@
 | [2024-06-02](02/) | 55 |
 | [2024-06-01](01/) | 36 |
 
-**By section** (an article can be in several): (none) 3597 · markets 314 · technology 184 · lex 76 · equities 68 · alphaville 61 · martin-wolf 47 · ft-view 25 · unhedged 19 · gillian-tett 16
+**By section** (an article can be in several): (none) 3599 · markets 314 · technology 184 · lex 76 · equities 68 · alphaville 61 · martin-wolf 47 · ft-view 25 · unhedged 19 · gillian-tett 16
 
-**By source**: sweep 4154 · listing 186
+**By source**: sweep 4156 · listing 186

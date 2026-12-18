@@ -1,76 +1,140 @@
 # 2024-09-16
 
-74 articles · [September 2024](../README.md)
+138 articles · [September 2024](../README.md)
 
 - [Letter: Like an umbrella when it rains, cash is a safety net](0c815d0e-c008-4f26-8944-f5f2db561483.md) · *ft*
+- [Letter: PDD should remember vendors are its lifeblood](51693698-81c0-4b56-b23c-fa4c5f880abe.md) · *ft*
+- [Letter: Surge pricing — bad for artists and for capitalism](1718f684-24b7-4c4e-b520-53eeae7c4c86.md) · *ft*
+- [Letter: What India’s emerging chess prowess tells us](6cb47645-f501-4627-8c50-b4fac9c9c45d.md) · *ft*
+- [Letter: A contented crossworder](ff4b4b80-8bbd-4a14-9fe9-f727c7365b80.md) · *ft*
 - [Letter: Draghi EU critique is right](9105bee4-e377-4f59-98e3-1e74b10c6135.md) · *ft*
+- [Letter: Small really is beautiful in university science research](2179e4b9-c2d3-4e58-b278-696fcf85ba72.md) · *ft*
 - [Taiwan regulator blocks hostile bank takeover to clear way for rival deal](12d97ab4-2663-4ff0-8fdb-0e4f6e3751ef.md) · *ft*
+- [The problem with panels](f160b2b2-828a-40f3-a26f-40730efd0522.md) · *ft*
+- [Tata chair on ‘painful’ transitions: ‘We have to do this’](a8063748-0733-42c2-a2a3-f51ea7568578.md) · *ft*
+- [Geography class: Bird flu and mpox show little learnt from Covid about future pandemics](a6172913-ca5f-49dd-a076-fdec2522aac7.md) · *ft*
 - [Economics class: UK economy stagnated for second consecutive month in July](0ad74605-5159-4b4c-9c1f-52867bbe9122.md) · *ft*
 - [China’s start-up winter is here](25d36f36-fc89-401a-8255-80496649cfee.md) · *markets*
+- [Apollo pushes into high-grade debt business long dominated by banks](4c78de27-749f-47eb-8583-855e850207c7.md) · *markets*
+- [Russia dials up pressure on Ukraine’s Kursk offensive](a22f7d1f-605b-42fc-ac76-98f59b5497a6.md) · *ft*
 - [F1 rival calls for Brussels scrutiny of Liberty Media’s €4bn MotoGP takeover](9c3c96ac-5be0-461a-8f47-2745f64879a1.md) · *ft*
+- [The generation helping to prop up the US economy](ef573c85-bb31-4f1b-88e6-553130ff3245.md) · *ft*
 - [Where does President Macron get his ties?](fa0937ea-fd1c-43d7-b48c-72a32011a514.md) · *ft*
+- [BHP warns AI growth will worsen copper shortfall](da407b47-4133-470a-9574-508cee43e107.md) · *markets* (technology)
+- [Hong Kong-focused ETFs set to list on Saudi exchange](ae20282c-b509-4b02-8b76-95b0ac8fbd96.md) · *markets*
+- [UK steelmakers face dumping risk over EU carbon tax timing, industry warns](b555a7d9-7763-4488-82e6-b09cd35ba0eb.md) · *ft*
+- [A landmark case in human trafficking in new podcast ‘Cursed’ — review](ec367497-18e0-4e09-88a5-33e0a9a871f9.md) · *ft*
+- [Hong Kong market still feeling the chill as aircon maker Midea floats](361ebc23-b839-4212-a69b-955112c750d6.md) · *markets* (equities)
+- [Brazil wants to be a climate champion and an oil giant. Can it be both?](8d25d4d5-0258-4676-81ab-30bb711f4fd2.md) · *markets*
+- [Barclays calls for tax breaks to boost London equity market](341a4b27-a944-43ed-a7e4-fbdde50d5e77.md) · *ft*
 - [The pension fund transfer business needs urgent scrutiny](3e42b4f1-e414-4681-95f8-fdf5ffdb54b4.md) · *markets*
 - [Belleville rising: a weekend in Paris’s hip and hilly 20th arrondissement](9aa6b22c-2079-46b2-a18d-ffb9c0316095.md) · *ft*
 - [Canada and Mexico target Asian LNG markets while US projects paused](7ca462ea-b9ba-4e24-aacb-eeffe7a7393d.md) · *markets*
+- [Berlin blindsided after JPMorgan asked UniCredit to bid for Commerzbank stake](701cb1d5-39fa-40b4-91cb-be702ae90e18.md) · *ft*
 - [Rachel Reeves needs a credible growth plan](6632fc96-7f53-48a6-860c-8ca4ef29e8a6.md) · *martin-wolf*
 - [Shein faces greater political scrutiny ahead of planned London IPO](4d23f0db-9b2b-45f3-a8cf-0f99dddc636d.md) · *markets*
 - [Transcript: China’s start-up winter is here](b9dcfe31-83b4-41e3-9af7-3cca7b030836.md) · *ft*
+- [Jay Powell faces milestone moment for the US economy](3c7235b0-ca7d-4545-81cd-339253017e3f.md) · *ft*
 - [Argentina’s Javier Milei promises to eliminate budget deficit in 2025](c847efdb-a1df-4325-9242-b764798b117c.md) · *ft*
+- [Transcript: Asma Khan, the chef calling out restaurants’ bad behaviour](270f18d1-b8a4-4563-b770-cc60e21b88c2.md) · *ft*
+- [How do you fix Schroders?](f00069a1-acfc-4a92-99f5-6425b3c210bb.md) · *markets*
 - [Why Russia’s increased co-operation with China and Iran spooks Europe](939462da-bf9c-4872-9b83-3702a779eafe.md) · *ft*
 - [FTAV’s further reading](5da4579b-00c4-4e84-a3f8-3eadd6c578e6.md) · *alphaville*
 - [Inflation: resurrection](2588b765-93bc-4bfe-9c1e-9c65af3f8492.md) · *unhedged*
+- [India’s top shadow bank lists housing finance arm in blockbuster $782mn IPO](6ae2d766-3a66-4726-9f85-9b1dc96b55a1.md) · *ft*
+- [Macron picks foreign minister Séjourné for EU commissioner after Breton quits](59777ced-9832-4691-93ea-c14f4f64504b.md) · *ft*
+- [Suspected Donald Trump gunman sought — and failed — to help Ukraine fight Russia](7ef7c892-b2cf-4639-8b95-d5f6130ecc2e.md) · *ft*
+- [Lib Dems enjoy a festival of calm, but fissures are never far away](a020a716-a1b4-44eb-98b3-97a5d1f5ded9.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](b3efe598-bcd7-4e56-8f8f-e597a16a7ad4.md) · *alphaville*
 - [Citigroup strips COO of responsibility after $136mn fine](3e2124e3-6750-4182-b57f-810615063aa1.md) · *ft*
 - [US pay rises forecast to shrink as inflation and worker demand ease](8ce6e640-7938-4bb7-9c77-26d9804d9a10.md) · *ft*
+- [Firms jostle to sell alternative assets to wealthy investors](b3ba8fb7-a2c6-44ba-a1f0-3340d410627c.md) · *markets*
 - [UK is studying Italian plans to process asylum claims in Albania, says Giorgia Meloni](b14b94d4-f146-4591-bbd3-66ea7a3f2496.md) · *ft*
 - [Green bonds are bunkum](4796ae28-4dda-4ae4-9d37-525374864e7a.md) · *alphaville*
 - [How far-right minister Itamar Ben-Gvir weaponised Israel’s police](324e9c5c-bdf9-4437-9700-51d92b24021e.md) · *ft*
 - [China, America and a global struggle for power and influence](78f303a9-15dd-497b-a2b5-f6926492f71e.md) · *ft*
 - [Electricity infrastructure is the next play for AI investors](183171f7-a440-4f45-bb54-c6f73b22570e.md) · *technology*
 - [Oil’s tumble leaves majors in need of a new pitch to investors](127e6f99-7d76-4e2c-a470-51b496f0c550.md) · *lex*
+- [Teen troubles and a cowboy on a camel: the pick of new debut fiction](ae46c06d-ebdd-4237-b9ee-2b7406d46db1.md) · *ft*
 - [Can the middle powers save multilateral trade?](ecbb80b0-1798-4ee1-a619-9980fc42c912.md) · *ft*
 - [Mia Farrow and Patti LuPone enliven odd-couple play The Roommate — theatre review](39a5b8d8-b0eb-43ba-bf3c-64044213f2b0.md) · *ft*
 - [Springer Nature’s IPO shows academic publishing’s resilience](e91a9687-8373-4ef1-9185-7093c038fe4a.md) · *lex*
 - [Huw Edwards given 6-month suspended jail sentence for indecent child images](36c22bfe-093a-46be-b254-f8d6943a3bab.md) · *ft*
+- [Harland & Wolff appoints administrators to wind up company](836ce21c-416f-4e4e-9980-ef4112a48d2a.md) · *ft*
 - [Yen strengthens past ¥140 against dollar ahead of rate decisions](edfdc95c-9c6d-4829-9baa-489ec6eed86d.md) · *markets*
 - [House museums #85: Marjorie Merriweather Post’s Hillwood Estate in Washington, DC](a8400594-a8c0-4bf4-a5b4-66b28f98549b.md) · *ft*
+- [Why Harris is still at risk in swing states](94ce0ab6-2bf2-421e-a955-d1c47a913198.md) · *ft*
 - [Why childcare in the US is a problem for us all](878a0a3e-04da-409f-a0b4-4bb425f42313.md) · *ft*
 - [Sebastian Coe joins seven-person race to be next Olympics chief](980563dc-0f84-4b4e-b617-29068429fa5e.md) · *ft*
 - [Michael Tilson Thomas brings dazzling colours to Mahler with the New York Philharmonic — review](19679fbf-db39-40fc-a57e-6b6bc22040ba.md) · *ft*
 - [Monetary Policy Radar preview: BoE September meeting](81443a2d-10eb-47dc-a5e0-08ccdc36be2a.md) · *ft*
+- [The Real Ones, Bush Theatre review — soulmates make for frank emotional drama](ba133ce7-f2ce-4866-ab18-1be640ed402e.md) · *ft*
+- [Our Country’s Good, Lyric Hammersmith review — plays and punishment in a penal colony](fc074548-cbfc-45a1-b56f-38fb27614a36.md) · *ft*
 - [State Street is making a grab for alternatives](7974a3f4-5926-47df-a598-0bfe32df9fdf.md) · *alphaville*
+- [How Europe and the US can regain space power](77d78040-0bbb-45ee-9a11-1a5644aeaf1f.md) · *ft*
 - [Boeing cruising towards a mega equity raise](9b397745-359d-4efe-abc2-c6a573bc576d.md) · *lex*
+- [Techno-energy is reshaping the world](969d1a10-0e81-450b-971c-06acd79e4561.md) · *markets*
 - [BP puts $2bn US onshore wind business up for sale](de1695e8-790d-4dec-b842-b312ca9508d2.md) · *markets*
 - [How the trio behind The Hero plans to save the British pub...](e8d9732a-0eaa-4484-a731-30b0a3fa04f2.md) · *ft*
+- [Can Italian tactics help the UK stop migrant boats?](4850e809-6b6a-4546-b94e-47f2a117f5d8.md) · *ft*
+- [Do wealthy families need their advisers in the same country?](12f0bea2-3412-432d-986a-fafc190ba47f.md) · *ft*
 - [What happens if the Fed cuts by 50?](03eafa4e-7247-4fc5-b9fa-1273402d2b16.md) · *alphaville*
+- [Starmer has ‘boxed himself in’ on Europe, says Lib Dem leader](693f2d85-63e5-42f2-9fc2-e031e2486cc9.md) · *ft*
 - [Is this a winning US economy for the Democrats? With Jared Bernstein](cd62cb5a-78e4-4a00-bec2-4774151bd098.md) · *ft*
 - [Donald Trump’s apparent assassination attempt: what do we know so far?](b9059409-a18e-41d9-9ef8-64202f737c48.md) · *ft*
+- [Iran’s new president signals readiness to resume nuclear talks with west](f4190308-f074-4fed-9db8-0dc4c5a2a053.md) · *ft*
 - [Europe needs to unleash its banking union](b458b998-fa0f-472b-9c7c-cbb8546016b5.md) · *ft-view*
 - [Diverse Booker prize shortlist explores faultlines of our times](419fcd7b-4e78-4a61-9e0a-b4af1d1fd0c3.md) · *ft*
+- [Boeing imposes hiring freeze and purchasing cuts to conserve cash](dd453ad8-b329-4427-bd71-547219f54712.md) · *ft*
 - [Amazon orders staff back to office 5 days a week](401e13fe-d065-4c07-9b51-e21fa38ad6e1.md) · *technology*
+- [EU plans to raise up to €40bn in loans for Ukraine without US](0684416f-58c6-4c76-ae54-140d34e30f67.md) · *ft*
+- [Wall Street predictions grow for aggressive half-point Fed rate cut](cd1f1392-db86-4d87-88db-2e28c39d62fd.md) · *ft*
 - [Intel outlines plans to cut costs and boost chip business in turnaround push](91925f08-0e05-4dbc-93e6-ada61af8c8ee.md) · *technology*
+- [FirstFT: EU plans €40bn in loans for Ukraine without US](4cc6cc0d-5e72-48aa-8175-4137b938c45f.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](0877ad74-3acc-4372-b787-31d78317f64f.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](101cc232-b808-4b05-ae85-6247f5388b93.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](197819a1-d148-4999-9c26-e9c90e04699a.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](343cf5ce-d98d-44f5-b21a-32ec9bbd4be5.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](3b3b836d-8f0e-4be4-b1f6-3c22440a85e8.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](40563fa2-bf0f-403a-a255-5c6f7a12f3c7.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](41d50e34-1a4b-416a-9082-09311e151fc6.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](4df5a268-7d75-45d7-8d9d-867428a94613.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](51404ce2-5c9f-4026-ad4a-cf9171ae8b3d.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](590c9a1c-3b14-4f47-932a-dcde84f79e9b.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](6a081d00-d343-424f-9db0-f519224efe4e.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](7d2a5220-2088-4667-8d30-0c877fa44df4.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](7f8eaa21-d2ac-4b4c-a62b-348fee92fcf0.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](81ed6422-b203-4c76-a415-5a57ccf80fe7.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](83d480a6-4845-4024-90c1-8a810d2d9cf5.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](84522165-7ef6-4dc1-8673-f55469be57c8.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](856229ff-185c-4c39-acc9-e9078cbbe9c4.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](89948637-71ae-46b2-a61b-63cd99517484.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](8af6fc20-d284-4743-85fb-91a497e0cc85.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](9a0e88fe-cfd4-45b8-af8e-c4ab9cf4b5c9.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](a7564ce9-a17b-41fc-af0f-409266898b55.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](a981be91-4fa7-4721-939a-a11a033a9ec4.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](b478d9be-70e4-4003-9107-37d22f1d74f2.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](bd889ebe-dd7a-4bc6-95f9-87c082054374.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](bdb872d9-6b1c-4869-b94b-e73919aebf59.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](bdf926e6-e5c5-4d0b-9a37-d5d501afc0dd.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](c787d73f-0a6f-4259-98a7-2d3ded35d848.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](c82456b5-943a-4b0f-b339-917213b3bf37.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](cbe25c09-6a0d-439b-b4c3-ac61d6c4c73d.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](cc024d86-14b3-4c8e-a8e9-a281079d6f54.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](ced98471-287a-4de8-8670-0b1a89c106bb.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](d29633a7-057f-43a8-a4da-324514db1221.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](ec682192-8725-4950-8b05-38c7cca93938.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](ee3ab43f-e0a0-4b4c-9b87-7710e34c2f36.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](f2fe40cb-12ea-44f6-9f60-83b6b5be2114.md) · *ft*
+- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](fd1c27ba-a803-4c5a-a8eb-68c203eb0182.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](fe7180df-71fe-4ca0-8c6b-0e287b5f1f44.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](feec4362-86cd-4c86-85cd-2f0ac21ea180.md) · *ft*
 - [Letter: The importance and, yes, the beauty of mathematics](57df0028-1aac-481b-81b1-15d3553ae90f.md) · *ft*
 - [FT Crossword: Number 17,844](65d0d0c2-ef6c-44ce-a835-c1e88bc15e43.md) · *ft*
 - [UK urged to tax ‘unhealthy’ food companies to boost national health](812cd51b-6d29-428e-8034-023331374497.md) · *ft*
 - [Brexit is ‘stifling’ exports and imports, report finds](21b2fcc5-bfe8-4b27-adab-702c4eb0f0c4.md) · *ft*
+- [Why EV investors are tracking Taylor Swift and swing state polls](c37a5393-3bbc-4c6a-8842-c2d0878088b6.md) · *ft*
+- [Emerging markets has become a redundant term](24c8920e-c885-438d-8c1b-9939c8b1a965.md) · *markets*
 - [Alison Rose joins Mishcon de Reya to advise on diversity and inclusion](6dabd2c7-2bcb-42b2-a87e-d4430fc38502.md) · *ft*
 - [Letter: R&D — and that S-shaped innovation curve](0c204b65-5746-4cbd-a459-e6b8f38c4de0.md) · *gillian-tett*
 - [Letter: Swiss have long adopted many of AfD’s key policies](ec753d51-56c6-4e8e-8c1e-b46a5647ba04.md) · *ft*

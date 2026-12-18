@@ -1,22 +1,73 @@
 # 2024-10-13
 
-18 articles · [October 2024](../README.md)
+69 articles · [October 2024](../README.md)
 
+- [In charts: Hong Kong’s economy is struggling to recover lost ground](b552f50c-b601-4443-833a-bba0f8d372dc.md) · *ft*
 - [What the socialist paradise of Green Bay says about NFL valuations](a214de79-7c3a-417c-9091-d1d49f274c70.md) · *lex*
+- [The difficult work conversation AI helped me with](d56ab81c-8bd1-4b30-8898-64410333741e.md) · *technology*
+- [Francis Bacon: Human Presence at the National Portrait Gallery review — a brilliant transgressive party](f8bd9c60-3445-471a-85fe-8c3705b0acc5.md) · *ft*
 - [Rogues and Scholars — big money, shady deals in London’s postwar art market](bdf53477-3087-407a-bddd-7d877e0d50ef.md) · *ft*
 - [Four historic Moroccan riads to book now](71c814bd-0560-4040-8617-54bed90eb09d.md) · *ft*
 - [London AIM market should be axed for failing to win tech floats, say think-tanks](51f5632a-b28e-4d46-9064-32944809dead.md) · *equities*
+- [Etihad aims to persuade more long-haul passengers to fly via Abu Dhabi](a3e2e872-8f96-4a56-9d84-601a79407268.md) · *ft*
+- [BlackRock bets on British brickmaking](06ebd323-1789-4fe9-a4fd-8a2cc56400f1.md) · *ft*
+- [Curtain twitching — but make it chic](5d274339-3679-4716-a282-9fc21cec3f1a.md) · *ft*
+- [Poland pushes EU to exempt its defence spending from fiscal rules](cbc02e55-d4d0-4575-ba93-59be0417448c.md) · *ft*
+- [A glimpse into the lavish London homes lost in time](81a3e02a-ddf1-489c-b646-0d1806210b15.md) · *ft*
+- [How will the UK government pay for much-needed infrastructure upgrades?](610ddec1-9ed2-42e1-8a6c-4de5170934a8.md) · *ft*
+- [Eli Lilly told UK health secretary that new drug had ‘potential to prevent Alzheimer’s’](3bf05aba-86ad-4a20-8167-1a5d619f93c0.md) · *ft*
+- [Australian bootmaker RM Williams targets UK’s richer regions](81b67751-a389-4c8f-bbe3-d6f79a5d216a.md) · *ft*
+- [Spectre of low inflation returns to haunt Eurozone policymakers](7ccb1742-1038-4e6b-8231-208824497ee9.md) · *ft*
+- [Organic architecture has never seemed so relevant](13dbec76-04b5-4464-b61c-54504e4be842.md) · *ft*
+- [European carmakers plan dozens of cheaper models to survive ‘EV winter’](635feb20-5f87-4245-b0f6-28719d3ba4b9.md) · *ft*
 - [New Abu Dhabi asset manager Lunate reveals deals streak](cc8e8b52-80c5-496a-a5f1-1aaf1987f05d.md) · *markets*
+- [Following a family mystery to Iceland’s remotest village](af217629-3d4f-4d28-b00f-2c417cddadda.md) · *ft*
+- [3i searches for next ‘gem’ as short seller circles](968b427f-0b2d-4723-80d6-014b9796f8c0.md) · *markets*
+- [China deflation pressure mounts as investors seek more stimulus for economy](cb152479-e2ff-41e3-bc57-4912e3195383.md) · *ft*
+- [Endowments and foundations race to outsource investment management](9b02927b-ff5f-4d33-8059-eb0d87eaed7a.md) · *markets*
+- [COP29 and the greenwashing of Azerbaijan](d1959d12-c099-4c45-ab1f-3558ec3370c1.md) · *markets* (ft-view)
 - [Rachel Reeves’s Budget must rescue Britain from its growth trap](ec4abdbc-ab7b-4744-9d5d-87cfea52abc4.md) · *martin-wolf*
+- [Mulberry’s biggest shareholder has ‘no interest’ in selling to Frasers](a6a9b5e4-c393-4cfd-8a94-8e603abdcd0b.md) · *ft*
+- [UN accuses Israel of tank raid on peacekeepers in Lebanon](d6e25ba6-8918-4acc-bc3e-b1df3857ac74.md) · *ft*
+- [Less offshore secrecy is central to any boost from wealth taxes](e75df6ed-c4c4-4732-87ea-33a5f71f2225.md) · *ft*
+- [Musk’s SpaceX catches returning booster rocket in technical milestone](38fb4b3a-2f22-4ba3-a2c3-48cbca6b0d87.md) · *ft*
+- [US High School Economics class: McDonald’s accuses meatpackers of price-fixing in lawsuit over beef costs](79efae65-b952-4391-992e-272dea2865cd.md) · *ft*
 - [South Africa’s first Black central bank governor dies aged 65](c0d4e44d-695d-4402-ac4b-84248fdda92d.md) · *ft*
+- [Philosophy class: Reading Genesis — Marilynne Robinson’s new insights on the first book of the Bible](2c35d0b5-9e89-4c84-84e1-da1864dac993.md) · *ft*
 - [Philosophy class: The week that artificial intelligence swept the Nobel Prizes](de4a6c69-d028-4682-8efa-0239e5505c69.md) · *ft*
+- [What I learnt on my EMBA](1cb56359-1e05-4f16-bc68-ba555c3bd70e.md) · *ft*
+- [Why mature executives return to study for an EMBA](f71b8046-9f7d-44c8-bbb2-435e8a70b02a.md) · *ft*
+- [Power and influencers: CEOs on social media](19304919-9128-4c27-b5c3-4f668dd045df.md) · *technology*
 - [Older alumni using Executive MBAs as start-up springboards, FT ranking shows](a126a4ce-c9e6-4ef3-8291-9bd6a8af79b3.md) · *ft*
+- [Business takes centre stage](13242bfe-17fc-4139-922a-ca1fb7513585.md) · *ft*
+- [US deploys advanced antimissile system in Israel](65611fb6-d88a-41b6-8c50-e06ae376c697.md) · *ft*
+- [Dovid Efune enters exclusive talks over Telegraph deal](e182c223-afff-42a9-b02d-0cf3119b604b.md) · *ft*
+- [Trump would not weaken the dollar, says adviser Scott Bessent](fa08cc45-e6d1-4e19-b49b-047c5a23ca39.md) · *ft*
+- [Pakistan security services pressured utilities over government power deal](570e4f97-b006-486a-b896-f2d4e47514a1.md) · *ft*
+- [‘China is not Cuba’s sugar daddy’: ties between communist nations weaken](9ca0a495-d5d9-4cc5-acf5-43f42a9128b4.md) · *ft*
+- [Inside Israel’s push into the undergrowth of southern Lebanon](18866249-ce92-4ba6-a446-50bfe55f10d3.md) · *ft*
+- [FirstFT: China launches large military exercises near Taiwan](56ece7e4-a22a-4365-a624-04a44b051d52.md) · *ft*
 - [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](0679db87-dfbe-4419-a46e-386edaf7ff9a.md) · *ft*
+- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](1f13c464-f0b7-4206-964d-ca4ffc04a4d3.md) · *ft*
+- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](34101def-68c3-477a-8d4f-10b09a0b6d4a.md) · *ft*
+- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](4a1ca7dc-e9d7-47cf-9898-8215e6c2e308.md) · *ft*
 - [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](54ee13cc-188a-44c7-aa85-25e3af1e27b3.md) · *ft*
 - [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](57784c0d-b82f-483a-9e29-e590df26defa.md) · *ft*
+- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](5d607887-e65a-493b-98be-ee0409d1231d.md) · *ft*
 - [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](7b712658-9668-4eef-a188-8154bd28744b.md) · *ft*
 - [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](7f61a82a-4e05-46a6-bd10-74d95004889b.md) · *ft*
+- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](860f36b1-c51f-45f9-9fdf-640beec308e5.md) · *ft*
+- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](9056f92a-c50a-4934-8b96-338fe54b3081.md) · *ft*
 - [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](9db01c1e-8bc5-42cf-8635-e264a3067484.md) · *ft*
 - [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](a2cef4a8-3784-41e2-baa9-acdfcea5651c.md) · *ft*
 - [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](aef7ade0-f15b-491a-b1bc-e623c70d5443.md) · *ft*
+- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](afcae40e-3810-43c9-86b5-76c1acb1b88c.md) · *ft*
+- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](bc902432-6aa0-4b77-97d4-385f74aaba4d.md) · *ft*
+- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](ca6c651f-678c-4e27-b809-04799576504e.md) · *ft*
+- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](ce505c27-fdbb-4d71-bc67-ced51a7a27e9.md) · *ft*
 - [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](d2855fb2-a959-4df0-b932-3540777d942d.md) · *ft*
+- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](d5e8acf3-8abf-41cc-a4ce-55bd5f89b50e.md) · *ft*
+- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](de534ef1-c199-4774-b916-1a3640354907.md) · *ft*
+- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](f0151c5e-ad31-4053-9c0b-1483eea7c334.md) · *ft*
+- [Keir Starmer vows to rip up bureaucracy to unleash ‘shock and awe’ of investment](3d8593a0-ce3b-4ce1-a039-f95c74362e0e.md) · *ft*
+- [Police arrest man with guns and fake passports outside Donald Trump rally](b2827b15-43ba-4164-bbf2-6fe421074f0d.md) · *ft*

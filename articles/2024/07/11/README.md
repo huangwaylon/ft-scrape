@@ -1,6 +1,6 @@
 # 2024-07-11
 
-130 articles · [July 2024](../README.md)
+151 articles · [July 2024](../README.md)
 
 - [France counts the costs of recent parliamentary election](81496642-a95d-4a3e-9ae4-54de85a09d23.md) · *ft*
 - [Letter: Starmer’s luck holds](a8981e08-7806-4876-a7f9-16cc4f899136.md) · *ft*
@@ -8,6 +8,9 @@
 - [Letter: Regulation of harmful industries would help NHS](4052b30b-4569-4944-b091-b30020b525a0.md) · *martin-wolf*
 - [Letter: Risk of palm oil in aviation biofuel is not a flight of fancy](e0bd5f55-b2b2-4d4b-990f-8c43a9a46c62.md) · *ft*
 - [Joe Biden tells Keir Starmer UK is ‘knot tying transatlantic alliance together’](4f760b29-b8e5-4d88-a026-4140cd0f4663.md) · *ft*
+- [China plays down hopes for ‘strong medicine’ at top economic policy meeting](6f4079ea-e8fe-46c8-84b3-75aff56b7011.md) · *ft*
+- [Chinese social media sensation Xiaohongshu wins major foreign VC backing](2d5f515f-d341-41c8-ace5-16a16cb33e35.md) · *technology*
+- [India warns UK not to impose deadline on trade talks](828dd5ad-700a-4053-a85e-0286f034015e.md) · *ft*
 - [Have it your way: how luxury brands embraced personalisation](8a2f5a4d-4bb3-48fb-98f7-1895c47beb06.md) · *ft*
 - [‘Wake up!’ – Eddie Abbew is no ordinary food guru](f84a0bd9-f1f0-4647-a278-590f33ab093c.md) · *ft*
 - [Transcript: Investors serve, can women’s tennis volley?](0dff7c0d-a4b5-44f3-af55-017528e40c7d.md) · *ft*
@@ -15,12 +18,14 @@
 - [The Roads to Rome — in search of routes from past to present](00f8c970-7326-4ea7-a1d2-21a63d4594e0.md) · *ft*
 - [Investors shun riskier junk bonds as bankruptcy filings jump](b3d8f5dc-462d-4c1b-873b-9ed9be14b4c3.md) · *equities*
 - [Harland & Wolff crisis is first test of Labour’s industrial policy](c6899332-6d64-4954-b7b0-4b3b9cbdfe35.md) · *ft*
+- [NHS data chief was ‘guest of honour’ at Palantir lobbyist’s dinner](d6853506-13b1-428c-a529-1f62fb3d5a07.md) · *technology*
 - [US businesses may soon find that deregulation comes with risks](ba173f0a-f8e9-40f9-a4c6-489fb00bfbc6.md) · *markets*
 - [The immigration dilemma Labour hopes will go away](a0e9fe66-5ca1-4fbc-af7a-6cbbe4f1da1d.md) · *ft*
 - [PwC’s ‘challenging’ year hits pay and spoils summer Fridays](8f51073a-3d81-4222-a496-16d04c517df6.md) · *ft*
 - [Brompton boss says decision to shun private equity helped weather downturn](7c1b8cd8-2e57-4242-bb20-2b2dd5545830.md) · *markets*
 - [Viktor Orbán’s trip to Moscow in breach of EU treaties, legal service says](81b1ccc4-e1af-4e34-a551-a05faad1f6e1.md) · *ft*
 - [Paris defies large fall in global auction sales](8a403d01-8857-4404-90d5-8a5be61b57a0.md) · *ft*
+- [UBS and Swiss officials clash after Credit Suisse deal](707d0f7d-f19d-4a31-921e-4b2dcc28415b.md) · *ft*
 - [Ukraine bolsters its army ranks with convicts](bc75d09b-798c-43a3-a5f4-75829d99b23c.md) · *ft*
 - [Why backing superyachts might be a good idea for Italy](ff2c8cee-3361-4053-8c65-a1a9632c07d7.md) · *ft*
 - [Tinariwen’s desert blues: ‘It’s become an important cultural statement of identity’](e15a0eba-86a6-47aa-ba5b-fc132fe8b44b.md) · *ft*
@@ -28,13 +33,16 @@
 - [Schloss Fuschl: a castle hotel fit for a von Trapp](c1a4d41b-4bd6-4abf-8d19-7baa1e4d73dc.md) · *ft*
 - [The Palestinian Authority’s shrinking influence in the West Bank](e9b65a59-8346-419e-b004-715e236e3d9d.md) · *ft*
 - [Recipe: Ratatouille reimagined as an extravagant vegan main](86802c7b-ded4-400f-a6e7-e2bd0f5323fd.md) · *ft*
+- [He’s an Oxford-trained philosopher of war. CEOs can’t get enough of him](f6f153b7-25c0-4e39-a760-d278a094879c.md) · *ft*
 - [Britain’s role in a changing Europe](f902e588-91ed-401b-bf5f-b199a59102f6.md) · *ft*
+- [EU leaders scheme backlash to Viktor Orbán’s freelance diplomacy](cca3c407-e583-451b-929e-cfcd2cfa223d.md) · *markets*
 - [China rejects Nato accusations of supporting Russia’s war in Ukraine](66b423ce-7fa2-4d37-acc2-9ed5ce19b628.md) · *ft*
 - [FTAV’s further reading](25e448bc-ed6c-4f00-8cfe-2ed31a3b4973.md) · *alphaville*
 - [Transcript: Britain’s role in a changing Europe](1cd321d1-06be-44ff-996b-5b63442efb70.md) · *ft*
 - [UK economy grows at double forecast pace](0fc79013-5a66-4b34-a07a-b9b22a7342e1.md) · *ft*
 - [China probes claims that cooking oil was hauled in unwashed fuel tankers](e7300e9e-73b2-426d-9bc7-db8788dd3f61.md) · *ft*
 - [Thames Water faces break-up threat under new Ofwat measures](b118a5fd-5159-45b6-96da-1fa4c60402a8.md) · *ft*
+- [Rema: HEIS review — an Afrobeat star with blockbuster talent](b0a3abc0-6d8a-4096-9f53-5d31a62994d4.md) · *ft*
 - [Are the Nvidia sceptics right?](243a5e9a-016b-4d59-b2ba-2de4f65161b9.md) · *unhedged*
 - [China’s AI price war and Japanese who ‘don’t know how to use it’](44de1bfc-9779-4040-9da3-b4367305d9b7.md) · *technology*
 - [Volkswagen’s plant closure will not be Europe’s last](a1a96f8f-9092-46d4-91d7-112feaf958b5.md) · *lex*
@@ -58,19 +66,25 @@
 - [Pfizer pins hopes on daily pill to crack market for weight-loss drugs](865f8432-6c88-40ca-a48e-06b30a81f176.md) · *ft*
 - [Artist Landon Metz: ‘It’s hard to imagine living in a normal home’](d99d09ef-8501-4cdf-a9c1-dc0cbabb3f9f.md) · *ft*
 - [UK accounting watchdog bans Autonomy CFO jailed over fraud](bfe54b2d-301a-4b00-9b69-e5771a642f79.md) · *markets*
+- [Allen & Overy partner pay reached £2.2mn before blockbuster merger](d09803e2-8705-4ba9-97a7-364daa92b345.md) · *ft*
 - [US inflation falls to 3% in June](696eb6b8-9002-4d07-816a-9642cd1634d4.md) · *ft*
 - [The future of the UK water sector should be listed](f60ab13a-df5d-4636-915e-f93177b451e7.md) · *equities*
 - [Democratic donors warn money ‘drying up’ as Biden digs in](a1c822a5-c16d-4d4b-b06d-bb95348cb812.md) · *ft*
 - [Li Ka-shing’s CK Infrastructure considers secondary listing in London](959f0dd7-0971-4352-be9d-6494b77a5bf3.md) · *equities*
 - [Taylor Swift boost fails to allay discounting fears at Delta](7b2d4340-e658-4c24-8b74-613d4b384844.md) · *ft*
+- [Hungary’s Viktor Orbán meets Donald Trump in Mar-a-Lago](690ebd42-32da-483f-be4f-75176f20556e.md) · *ft*
 - [Germany orders ban on Chinese companies from its 5G network](aacd77a2-048a-489e-98f8-b9f436e448b6.md) · *technology*
+- [Jet2 says summer price increases will be ‘modest’](7604b2c2-20c7-43d3-b7e8-4a60b1e7af93.md) · *ft*
 - [Ambani’s big rich Indian wedding brings global elite to Mumbai](60c10847-1915-479f-903d-ec4543997ee8.md) · *ft*
+- [Sterling surges to one-year high after UK growth and US inflation surprises](ae169e6a-3533-44f0-a00d-af62dfb3b7cb.md) · *markets*
 - [Milei and the IMF need to tackle Argentina’s new Achilles heel](e047de2e-2015-4864-9ae5-e9edc9ce4f62.md) · *markets*
+- [Encouraging CPI data positions Fed for September easing](37c3db56-d55c-47f5-8986-535052437a83.md) · *ft*
 - [AI hype is not a replay of the dotcom bubble, but it’s a remix](000b082c-6f1e-4b8d-b9e7-3108a549c151.md) · *alphaville*
 - [Daily Mail owner hits out at law change after admitting Telegraph defeat](913712eb-2262-43b8-b343-f196c3aeda45.md) · *ft*
 - [Tech billionaire Mark Pincus joins donor push to force out Joe Biden](f17af1ae-b6a4-47b0-a5c4-2659ec2fab86.md) · *ft*
 - [The Commandant’s Shadow film review — Auschwitz revisited in startling documentary](4dea68dc-ca0e-488d-99d5-7928fc8d4d94.md) · *ft*
 - [Longlegs film review — shivery horror of parents and children from son of Psycho star](13cfb72f-456f-4472-b174-799acb43508d.md) · *ft*
+- [England’s overworked footballers give Spain advantage in Euros final](2421e650-3523-421d-8e05-2022eed6e362.md) · *ft*
 - [Labour considers ban on new North Sea licences in pipeline](af2c1ba0-4ca3-436f-960a-f223619e6a22.md) · *markets*
 - [FirstFT quiz: the week in news](757c9d89-e373-414e-8912-59fc94fcf7f2.md) · *ft*
 - [The best jelly shoes – for all budgets](2cd95a3f-efef-4f3b-9bed-9c982242c93a.md) · *ft*
@@ -104,13 +118,19 @@
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](0d91d78e-d236-4068-988d-052ab49e3daa.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](0db2e8ee-ca17-4c84-8044-0724c069b60a.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](1b25d2a0-e9d3-4a07-88f0-1397ba8ce70d.md) · *ft*
+- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](1d9bf2de-0c73-4847-ac73-ce16f8caa46d.md) · *ft*
+- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](1e253dc2-ba6c-48e4-a0c1-81ca6f734612.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](22fdf67b-ecd2-46a1-b749-89e66450ecef.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](3ae96ff8-ceab-4d2a-933d-cb2e895a92dd.md) · *ft*
+- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](3b9885e9-03a4-424b-8fac-4013bf5d2ed2.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](4610e82b-29cb-49d3-96d4-5c552d82523f.md) · *ft*
+- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](4d3c154a-f40f-456a-8674-c10f1d5ccad4.md) · *ft*
+- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](50fcfae6-13d1-4233-8690-df7bd5afac60.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](53417ccf-0f69-4999-9d3c-51818220c0c4.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](54231c8c-c370-48b0-a4e9-4c285d0b691d.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](55464bf3-c5f9-41ef-ab20-8a14b53608ac.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](6eb3155e-b584-4a5c-ac72-7853d643b1a2.md) · *ft*
+- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](876a9531-b0d1-477c-aba5-a5a3a88aa6e6.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](88c6d39a-8b37-409e-933a-65a1d2d5e185.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](93f06c51-2a01-4f07-856c-f28ccfca3779.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](af19738f-fa83-4e76-8ff7-47aaf57fc807.md) · *ft*
@@ -130,5 +150,6 @@
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](f93b27ee-b26b-4d86-a227-edae3e63b6ac.md) · *ft*
 - [FT Crossword: Number 17,786](40ccdbca-5425-4970-9a44-3f74924aa68c.md) · *ft*
 - [The Jetty, BBC review — Jenna Coleman shines in detective drama about violence against women](a115a3b1-b59d-44b0-933b-eed17e03ba15.md) · *ft*
+- [SoftBank buys UK chipmaker Graphcore in AI push](e33bab13-2d64-47f7-b0e2-9ba446296234.md) · *technology*
 - [Rachel Reeves to create council of economic advisers in search for growth](ecf30207-70bb-4107-ae67-0fb3283732e7.md) · *ft*
 - [England faces Spain in final of Euros in Berlin](15d457fd-7afd-4ac7-aaf8-0384306b431e.md) · *ft*

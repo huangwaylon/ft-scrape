@@ -1,19 +1,143 @@
 # 2024-11-11
 
-15 articles · [November 2024](../README.md)
+139 articles · [November 2024](../README.md)
 
+- [Letter: Tic-tac](34d32bf0-b2e0-4bdf-8eee-b9d13f6ed47b.md) · *ft*
+- [Letter: The policy contradictions at the heart of Xi’s China](6c997ace-f19d-4a12-9577-899e0ce4c836.md) · *ft*
+- [Letter: The case for ending private equity’s tax break](d813d61b-6598-4ffe-851a-220fe00c0c17.md) · *ft*
+- [Letter: Cut planning red tape, yes, but also VAT on repairs](355ce8e2-1c3c-42ce-8f51-ba2c19d1dd1a.md) · *ft*
+- [Letter: No rational person can say that was money well spent](e319a6be-270e-4922-a1f2-c66fb86a813c.md) · *ft*
+- [Letter: HS2 — an unnecessary folie de grandeur](d5d0cf2b-fa1d-4b3f-88dc-825b5ae36d79.md) · *ft*
+- [Letter: Europe’s drift to the left is almost certain to reverse](61d92b69-ee23-4a3d-8471-44c349bd9c40.md) · *ft*
+- [Letter: Is Musk’s crypto investment about to pay off?](f865a6b8-a51d-4818-9a0f-bea175634410.md) · *ft*
+- [Surviving a shake-up: is restructuring ever good for staff?](7c6802ab-a760-4bc1-9b30-3aa30bb1ac10.md) · *ft*
+- [There’s nothing scarier than Elon at your front door with a large thermometer](5ca1c4ac-547b-4eca-9707-4674709afb19.md) · *ft*
+- [What does a second Trump presidency mean for immigration? With Michael Clemens](b35bb6a7-6229-426e-9a0b-8cdc74d334cc.md) · *ft*
+- [Jancis Robinson on how to start collecting wine](f0be6db8-2208-4f16-9f2c-bf73e1430083.md) · *ft*
+- [Should a petrostate be allowed to host a COP?](0de38328-13f3-4b59-a6f9-9f9f111f1f62.md) · *ft*
+- [Women fight to have a voice in climate negotiations](cff72396-4f05-471e-9302-c323cfcd90b9.md) · *ft*
+- [JPMorgan launches European version of JEPI, the largest active ETF](b5b28a4d-9cd5-4e49-be25-2301a02e09c4.md) · *markets*
+- [Builders face ban on gas boilers in most new homes in England](3a359b76-d049-47f2-b0d1-70823d2c9e57.md) · *ft*
+- [UN climate talks host Azerbaijan plans to increase oil and gas production](8edf66b3-1ee1-4fea-bc26-4b64d68f3ba1.md) · *markets*
+- [Focus shifts to the Amazon for Brazil’s rainforest climate talks](8babfc95-e00b-4ab9-9ce1-cdd69e3e92f3.md) · *ft*
+- [Is Chicago’s Don Wilson the smartest man in trading?](4001099b-12a9-4a3f-bf21-7333e88b536d.md) · *markets*
+- [Transition to clean energy falters as green tech funding falls short](f8ce30e8-6847-4f19-99ba-994844d780bc.md) · *technology*
 - [The British government’s Trump dilemmas](8bc15917-2fc5-4fbe-b822-2646a4a3795f.md) · *martin-wolf*
 - [Time is running out for the world to meet climate targets](aed9fbdb-0e07-423b-8028-15b40d6b1a5a.md) · *martin-wolf*
 - [How Trump election win threatens future of Biden’s climate law](7b095d64-b54e-410e-9228-2d984cac4c87.md) · *gillian-tett*
+- [Consumer anger over high prices piles pressure on politicians](115a49cd-c07c-4581-b946-dcc8fd6c8c2c.md) · *ft*
+- [Battle lines drawn on climate finance ahead of COP29](0a7e2874-3ecb-45f8-bcae-379ab82d79ac.md) · *ft*
+- [Smaller nations fear delays in climate loss and damage funding](08c4daed-eebb-43ef-b1cf-25b45709db0a.md) · *ft*
+- [EU braced for blows from all sides in march to meet net zero goals](a74a5a0a-6759-481f-965a-59e6cb3ef6f8.md) · *ft*
+- [Deutsche’s private bank fires over 100 senior bankers in cost-cutting drive](56b9ad41-a91e-4d5d-89d3-d7165a179e42.md) · *ft*
+- [What’s on in New York this winter](fd10c4d4-0594-4e5c-819e-fc7422d63715.md) · *ft*
+- [Butter thefts highlight cost of Russia’s war economy](659bb41c-d6f1-4690-8193-647f549d5133.md) · *ft*
+- [London’s Warburg Institute: one of the most eccentric, unpredictable archives in the world](6c331a6c-38d5-4d70-a90c-b72c2176c855.md) · *ft*
+- [New York’s hottest new restaurants](9d10c0df-9ab5-4fd6-bb10-f88955ce16c2.md) · *ft*
+- [Transcript: China’s $1.4tn fiscal package fails to excite](be5047da-66bd-4c21-89b0-47bc76ca4f7a.md) · *ft*
+- [Elon Musk’s Cybercab, and the curse of the concept car](8af8b376-ad96-432c-a800-6ccda67fd011.md) · *ft*
+- [Trump victory leaves Wall Street giddy](4a6c0c6d-e9e3-443c-b03a-63fe91651c56.md) · *markets*
+- [The race to build a £354bn British pensions behemoth](6bc539da-8c0d-4ebc-8417-80a7e002fc81.md) · *markets*
+- [Donald Trump’s election victory deals blow to US clean energy industry](8bcb24f3-4deb-4500-8880-cf46a4670463.md) · *ft*
+- [Abu Dhabi sovereign wealth fund buys stake in US software group Qlik](14b4526a-5c50-46fc-ad82-7b516cc470ce.md) · *markets* (technology)
+- [Record global warming risks aggravating war and violence](27718d62-6481-4bdb-ace9-df9b05e23448.md) · *ft*
+- [How the dream of space travel became a reality — podcast review](3d5a22bc-6e5e-43c6-b3ec-2e723e38500d.md) · *ft*
+- [Who’s who in the Musk ‘A-team’ vying to shape Trump 2.0](d207c4a9-0e6d-4ece-a44d-abf890316b5a.md) · *technology*
+- [Latin America’s hydro power bet suffers effects of climate change](059a0657-d508-4c34-a517-57e5cca0ee4c.md) · *ft*
+- [A winter in New York special](ceee9a0a-4a0d-4efd-87da-56b7ddc1605c.md) · *ft*
+- [Transcript: Jancis Robinson on how to start collecting wine](6a0575ac-e77c-48a7-8d9e-3e52dd337c94.md) · *ft*
 - [Hong Kong stocks fall as China’s stimulus package disappoints](8aaaead4-7ccd-4bdb-8240-29e86146fdb5.md) · *equities*
 - [FTAV’s further reading](85cde688-1650-4f7b-9af2-d116782fb206.md) · *alphaville*
 - [Mixed news on China’s stimulus](69bef2a9-e576-462d-ad30-7283392d312c.md) · *unhedged*
 - [How to survive a trade war with the United States](11e24696-2120-470e-9671-13772914f8d7.md) · *alphaville*
+- [Bank of Japan embraces data dependency, summary of opinions shows](ca149076-94ce-4e10-bbd5-20730a1fb2e5.md) · *markets*
+- [Shigeru Ishiba wins vote to stay as Japanese premier despite election drubbing](d8cc555a-04fa-4ba9-9aac-d25da23a4144.md) · *ft*
+- [Donald Trump’s return adds new strains on UK foreign policy](65dcbecc-61d8-4645-8450-36594c0b1004.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](77dc6ab4-cc20-4a96-84b6-92b61c4a455a.md) · *alphaville*
+- [FTX sues Binance and former chief Changpeng Zhao for $1.8bn](1de32cca-0094-4519-95d3-995abc8493ce.md) · *markets*
 - [Japan on cusp of energy storage boom](4eb45559-ca64-4158-8f49-001e13410dc6.md) · *lex*
+- [The Yellow Bittern – a rare bird among new London restaurants](25ffc375-f350-440c-8791-82ad739f9685.md) · *ft*
 - [Was it really inflation that swung it for Trump?](35daf515-71bf-4de0-bc79-959a2d93ba71.md) · *alphaville*
+- [Q&A: Experts answered your questions on trade and markets in the Trump era](e771dada-c39e-43d7-b374-ca476ceed05f.md) · *markets*
 - [Bitcoin, dollar and Tesla jump as investors pile into ‘Trump trades’](f50e6936-af3c-4066-9b4b-41797549541b.md) · *equities*
+- [How the Democrats’ worker-centred trade policy failed](f48ac17d-e942-4256-8ea0-b3b0511b4cae.md) · *ft*
+- [Fund manager Terry Smith’s pay falls to £28mn](8c43d70f-8c9b-42f2-a7b0-80418caf4105.md) · *markets*
+- [World Without End — hit graphic novel making the case for nuclear power](c37da14e-8dad-4bd0-ae07-06c0524cc6b9.md) · *ft*
 - [Why Trump’s election will not tank European defence stocks](29b28b03-a986-4a79-87e3-5ee89823c422.md) · *lex*
+- [How weight loss drugs took over Instagram](a841fd92-35e7-46bd-81da-2be3ed23e932.md) · *technology*
+- [Trump’s European allies think history is turning in their direction](629b3f03-4363-4232-adf2-ddb4ade9bbe7.md) · *ft*
 - [The Trump shadow hanging over Baku](8d0c7fe3-4fe1-4545-89c1-e94bb403139c.md) · *ft-view*
+- [Gladiator II film review — more pulpy, loopy and fun than the original](16429442-4bed-43fb-9fb7-2374bdaac2a7.md) · *ft*
+- [Why Kamala Harris lost](f9da45f4-93e3-4c49-b47c-b874064e40b5.md) · *ft*
+- [Nick Cave and the Bad Seeds bring songs of love and loss to London’s O2 Arena — review](7480379d-2790-4f0c-aa87-df8281bb4bed.md) · *ft*
+- [Chess: India’s Erigaisi challenges for number two as Singapore world title match nears](928a861c-46ae-49f2-8702-2f18c9f1f0bd.md) · *ft*
+- [Donald Trump picks New York congresswoman Elise Stefanik as US ambassador to UN](70837d14-177f-43b5-b85c-6068c366f12d.md) · *ft*
+- [Keir Starmer and Emmanuel Macron pledge ‘unwavering’ support for Ukraine](bd3f9199-7220-44b9-848c-447f42ead9e1.md) · *ft*
+- [Argentine star fintech Ualá wins fresh funding from Allianz and Alan Howard](c3ecfbb1-e621-48c4-b095-45c01bda8d7e.md) · *ft*
 - [Treasury yields are red flag for markets’ Trump euphoria](68978a40-226e-43f5-b56a-bbc5896f578b.md) · *equities*
+- [Biden should use what remains of his presidency to act in the Middle East](0269bde2-485b-4613-b14e-bc5d68d93826.md) · *ft*
+- [BGC pursues ex-staffer for breaching asset freezing order](19cba7d0-9da1-4fc2-bd43-012a711bc36a.md) · *ft*
 - [Budget fallout will hit UK plc’s squeezed middle hardest](8a3cdc8c-83c7-4c18-8c2b-f462e15af286.md) · *lex*
+- [Dune: Prophecy TV review — dialogue-heavy prequel gets off to a slow-burn start](0d5724bb-ddd5-44aa-8f07-b4b1f1dc4290.md) · *ft*
+- [UK made legal error in granting oil and gas licences, companies will admit](073da1a4-6f9c-485b-af42-ca23662edc3f.md) · *markets*
+- [Kemi Badenoch blames civil service for slow pace of Post Office compensation](c47bf239-7ad2-47a5-a77a-afa7495eb63d.md) · *ft*
+- [The ‘Tesla-financial complex’ roars back to life](824292f3-8adf-446a-87ba-54f7e037f45f.md) · *alphaville* (markets, equities)
+- [UK shoppers hit by taramasalata shortage after strike](8282bc09-5d60-4ac2-b6b2-a4c52d15c5fe.md) · *ft*
+- [Donald Trump to name immigration hardliner Stephen Miller as deputy chief of staff](b3086f55-d22c-4c6f-9b46-0bf4b59b5d76.md) · *ft*
+- [Foreign secretary backs Peter Mandelson to be UK ambassador to US](b1976759-6338-4fc2-80c2-cc9e16d7ea7d.md) · *ft*
+- [Nintendo and Sony head into ‘grim’ holiday season with old consoles and no big releases](099e8147-9d8d-4bf3-87fb-fb4139d3b2bc.md) · *technology*
+- [Brussels to free up billions of euros for defence and security from EU budget](eb0de7f4-5ba1-460a-a83d-1a7302fc1536.md) · *ft*
+- [Why China is betting on local governments to spur the economy](8b358c70-be0c-47b0-b696-e25b1b55a8aa.md) · *ft*
+- [IAC explores Angi spin-off as Barry Diller media group slims down](16e75ee0-9216-4f75-a03e-141955be223b.md) · *technology*
+- [UK assisted dying bill offers ‘strictest safeguards’ say supporters](1c1e27a2-e026-445e-81fc-b0e31dff016c.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](02c9af0d-5dbc-44f9-a677-92249e20a9a5.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](09a1e92b-0923-4597-b2a5-1a60cbdd2025.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](0ac3a49b-a694-4464-9013-2e1257609937.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](11d0a507-458d-4110-b322-ec8d3146c1e2.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](1ba85c21-cb29-4747-b393-ae675b5d36c1.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](1dc45f1a-6af3-4467-b3f8-0e3b5c53a8e8.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](22dbc1ff-ecf9-4e99-bee0-e98e9ac46234.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](2fc723cb-1dfa-4ca8-b929-10afef5a283d.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](31a99d34-6535-4c98-8d60-6398399f34bf.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](342eec63-9c47-4bae-baa3-a67463a218e7.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](36b81abf-ad1f-4262-a476-b6a4aa755997.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](4135e4e4-7fb1-4c6c-bb27-cc2e85402d3c.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](43c150b7-ecb6-42c1-9aec-ef88f7bd945a.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](55001652-a883-4083-9653-f295583e5565.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](606d8137-dbdc-486f-902c-6bfc3e76d1d8.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](67882b3d-58b2-4f64-bd27-95cf6768475d.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](6a43f578-64fb-4eff-b121-ca6b647aa7d7.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](6ee9ec6e-d00b-4dea-97d3-3a550f193880.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](7697ea24-b9e5-4d2a-b702-ab07241a04a7.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](76ddb061-0e60-49e6-867b-e46cff27ced5.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](77841fcc-ffbd-46ed-bdb5-45a8544f010b.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](7a65dafb-7d0f-4445-a36f-8246130121e7.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](7ccd4716-c484-4169-902e-45d29c5589a6.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](87f711eb-17b3-478e-a533-2d1c753ca8a1.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](88c30be2-3925-4847-842f-b8217a331ea0.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](9205d04c-beec-48c6-aca4-1892841d4be6.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](9c7308cf-5581-40a6-9e33-a23d76cdcd1c.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](9f511d28-8b5b-4d68-9f57-d4c7ede1a895.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](a0f78763-949c-406a-994c-9e23ec875345.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](a2c38f7d-2391-4a0c-ab96-9af0fa3744c6.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](a66eb991-9f43-40a6-aee1-f13010a74434.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](a79be28b-17d6-4165-925b-c62e9d841ef5.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](a837e027-1dd7-4d5a-933c-7ada95c4cfb9.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](b1b347d9-46ed-496d-b881-b668cb71ed74.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](b61b4a34-c15c-44ed-93aa-4314af618b3a.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](bb48a113-578c-4f34-8b3a-9ce0f92ed80c.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](bcd37759-63c2-4f19-8bf4-6fb492c876ec.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](bf6c5990-910c-42bb-aca5-adaa371d0696.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](c874f113-7a38-416f-99df-fd284a66cfed.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](c8f2be6c-a7fd-4f97-93a6-d9eb1dd58d28.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](cfd5819a-78d0-45a2-bb4c-ffb091937905.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](d2f28aa3-8771-44b5-b77a-e819825ee6bd.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](dcdd5757-427b-434d-9638-c11af8d68690.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](e1c0e081-f0ac-487f-837c-4dac4b44b811.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](e4d6f074-63ec-4a3e-9e68-42f2247eeb4e.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](ead37ae7-ff39-4bcc-8fa0-b7a484ef357d.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](eb67d8ff-8a9d-40e3-a6ff-8373a5f1b5d3.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](ed4aa942-f5e6-43a5-b585-e3523e5f4f70.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](f4bfa501-9382-48f2-a30f-0df6cd639ed1.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](f6b2d6ae-ddd9-4c32-a1b6-2a56c60b8d86.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](f827cfa0-9d95-43dc-95a0-df24df7e161c.md) · *ft*
