@@ -1,8 +1,49 @@
 # 2024-04-23
 
-4 articles · [April 2024](../README.md)
+45 articles · [April 2024](../README.md)
 
+- [Vodafone’s India unit staves off collapse after record $2.2bn fundraising](be396f5f-8ae3-4717-b42b-73385afdce91.md) · *ft*
 - [The Five Minute Investor from Money Clinic: Magnificent Seven](6dcf5c39-f968-4ef3-a4b9-cee2e7dc7660.md) · *equities*
+- [Revolut plans advertising sales push as it waits for banking licence](21c34ad2-c267-4810-a4bf-8908a3599d72.md) · *markets* (technology)
+- [How US shale keeps sheltering America from the next oil price surge](030dc3c8-0f25-483e-91aa-9dbd9abc5c4d.md) · *markets*
+- [No Way Out — Tim Shipman on Brexit, Theresa May and the death of a premiership](d3ea67f5-d565-445a-bc2e-fb578e579a7b.md) · *ft*
+- [Ogilvy forms health influencer unit to target ‘new frontier’ in marketing](66e9c444-87c2-4df0-b542-9b176bc6ace5.md) · *technology*
+- [Is the boom in private credit losing steam?](bd3c91f2-ded2-45ed-bc6d-7db99fe42d39.md) · *markets*
 - [FTAV’s further reading](4a7ffc0f-fe88-4237-8e61-361eaa01e25a.md) · *alphaville*
+- [Big Ben calls time on Compass](f76c5487-f94b-4376-aa0e-3f49e9b0f242.md) · *alphaville*
+- [UK borrows more than expected in blow to tax cut hopes](d38e3711-b8d5-454e-98fa-13f5a682ed2c.md) · *ft*
+- [Ardian’s £2bn UK music console maker deal marks buyout activity revival](2b44a5f3-56d1-4137-9fb8-401f0adada66.md) · *markets*
+- [JD Sports to deepen US reach with $1bn bid for Hibbett](6cbab2c1-bb8d-43c0-847f-96bb19f6ec4d.md) · *ft*
+- [Elon Musk vows to fight Australian injunction to hide church attack videos on X](3b13e0c2-78f7-473e-924c-923649832f25.md) · *technology*
+- [Galp will set off Big Oil dealmaking with its Namibian find](ab3d1bbf-7e7f-4abd-840e-cf0a30186c7f.md) · *markets* (lex)
+- [Telecom Italia chief defeats attempt to unseat him](2acba791-1981-41ce-8d37-658a0d70af5d.md) · *ft*
+- [Where is the Fed’s interest rate heading?](c01a0b09-cb25-4b9a-86f0-ec7db5ad6c5f.md) · *martin-wolf*
+- [Why authors’ letters sometimes say more than their books](6739818b-5b01-4e6e-80fd-7a7afa92b7f9.md) · *ft*
+- [Spotify hits record quarterly profit as it enters ‘new phase’](b6353fb2-a149-46ae-bb12-901e65d2c445.md) · *technology*
+- [Latin American cocoa farmers rush to expand planting as prices spike](2f063f31-3f65-4466-b8d6-af87de39b1ec.md) · *markets*
 - [What’s a new Taylor Swift album worth?](5d309b5d-936b-421a-b562-76a5e55499d2.md) · *alphaville*
+- [Bridge: Cheap first trick subsequently costs contract](af427b27-e51d-44b2-ad34-d88022b802b3.md) · *ft*
+- [Shares in Gucci owner Kering sink after profit warning](11e8fbff-d54a-497e-920f-39b329defb66.md) · *ft*
 - [Handbag deal challenge contains warning for all serial acquirers](f9afbe41-9849-4e62-aac2-43bbc64dc1e2.md) · *lex*
+- [Jamie Dimon cautions over soft landing for ‘unbelievable’ US economy](8ab4520e-691a-4ff7-9c51-e59a9c0d742c.md) · *ft*
+- [Ex-Centerview banker did not clinch partner deal at meeting, US court rules](bd9c0013-217e-4e36-ac28-4d1f2e0bc9b4.md) · *ft*
+- [Active changes to passive indices](c8623af0-9961-4e1f-8c7e-3da566a895ea.md) · *ft*
+- [Chinese speculators super-charge gold rally](caefcd1a-3223-4cf4-bc80-349c5745b7ea.md) · *markets*
+- [Transcript: Active changes to passive indices](0b654a14-7039-4e80-86ea-825b0d7d8640.md) · *ft*
+- [FirstFT: US Senate passes $95bn bill including Ukraine security aid](7942ca1e-9edc-40ae-804c-7f2e54269a9c.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](052c372d-2e04-41d5-a02c-0cc2c6d33256.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](0d119194-9dcc-4cfb-bbff-a0ed659dec59.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](1d18364c-492b-4f25-ab86-945707b4ed2e.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](312f1e37-172b-46e1-8764-01723c25866a.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](352d14e2-db61-4822-9cd9-afe473d42c6f.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](3623fbfc-334b-4ba5-9276-7c160ca539a5.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](526ac3d4-2c5c-4451-854d-f6c06489b8a7.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](5e123efc-c36f-44d6-8f34-04a4bf921ffc.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](818e4bd7-3ad6-4fa0-afb4-2f8178eb5e52.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](9adfd274-fa3c-48b8-8afd-d40431555cc2.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](af43c3e9-0a03-46d8-8c71-6450613a66a0.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](c96f6830-088d-4db2-98a4-1103f648b240.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](db55280b-74e7-47a1-a205-e11341b6339b.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](f6c06c30-d222-4e60-9908-3259e8af5615.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](fe6225a5-6079-4882-b021-2f8c8c44b2ff.md) · *ft*
+- [FT Crossword: Number 17,716](17ce6d28-f476-47ad-8449-5e1c85c7fd2c.md) · *ft*

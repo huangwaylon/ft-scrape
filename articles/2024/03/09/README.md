@@ -1,6 +1,6 @@
 # 2024-03-09
 
-32 articles · [March 2024](../README.md)
+40 articles · [March 2024](../README.md)
 
 - [FT Crossword: Polymath number 1,273](acad42e2-a783-4ad9-922d-76b870d8d1ab.md) · *ft*
 - [FT Crossword: Number 17,676](1655f4fd-337a-4b2b-9e5a-0175330aecba.md) · *ft*
@@ -19,6 +19,7 @@
 - [UN COP29 host says his country is suffering from climate change](3116e340-8b59-44cd-b394-16391aa1a44a.md) · *markets*
 - [The fight for Germany’s ‘memory culture’](3ecdaff5-23b3-4afa-8cd7-3123ddabd2fa.md) · *ft*
 - [ITV needs a ‘Mr Bates vs The Post Office’ moment](1f7a3a7f-7d53-4f51-a9d5-f02f17f96cb7.md) · *lex*
+- [HTSI spring menswear special 2024](0c85b108-5c24-4086-908b-1498515f404b.md) · *ft*
 - [House museums #58: Louisa May Alcott](f5cb2019-f37b-4d80-8eea-29a1035b3d45.md) · *ft*
 - [David Yarrow: ‘What trait do I find most irritating in myself? That I’ve never got better at golf’](08ecb3ac-7881-4dbd-98ed-fccf89c4213e.md) · *ft*
 - [Options ETFs give investors a handy hedge](04fceab7-43b4-4133-b95c-8a40922163e1.md) · *equities*
@@ -26,11 +27,18 @@
 - [The surprising ‘sourdoughification’ of the Parisian boulangerie](1062061d-c9c7-45a1-a2cb-c4cf30c18d82.md) · *ft*
 - [How to build a wine cellar: a guide to Italian wines](57e30a2e-ef3d-4a6b-9bc0-40cd402929d3.md) · *ft*
 - [Overheard in the newsroom: diary of a big week in US politics](16182fa6-6a50-4106-b9d4-9c7c02502156.md) · *ft*
+- [The mysterious Iranian ship accused of lining up the next Houthi targets](5fb8849c-b5b2-4f6f-908f-2c125159e3ce.md) · *ft*
 - [Freediving at Italy’s Y-40, the world’s deepest thermal pool](73e08989-9351-4c0e-8c24-6d2ccdc90218.md) · *ft*
+- [Swamp Notes: Did Biden's State of the Union hit the mark?](f68e42f6-27b0-4263-b876-f81de608f2e2.md) · *ft*
+- [‘No one is number 2’: Xi Jinping looms larger than ever over China](71b6981d-5acb-4e9d-abae-d1efabea33f0.md) · *ft*
+- [F1’s new Red Bull problem](a3667cd0-da83-49ad-8c85-e899d6fb6194.md) · *ft*
 - [HTSI editor’s letter: the pillars of modern menswear wisdom](0150a43d-6b7f-4678-a0b7-f791e38f42d5.md) · *ft*
 - [Gaza war agitates a divided Europe](2cb745a9-66e4-4151-a9d5-e71bfb9b5da9.md) · *ft*
 - [Kering and EssilorLuxottica among suitors for eyewear maker Marcolin](610029f8-d254-482a-a28c-167aa2eefcf3.md) · *ft*
+- [Billionaire Ron DeSantis donors Liz and Dick Uihlein will back Donald Trump](e1fda83a-4d5a-4f23-8377-5b862f752cac.md) · *ft*
 - [Dominican Republic rebuff complicates Haitian leader’s route home](ec0cc958-3c85-4aad-bb50-d2e30b2191f4.md) · *ft*
+- [TP ICAP separates data unit following investor pressure](ecbf17f6-a083-4884-bc28-83a84dff0275.md) · *markets*
 - [UK restaurant sector hit by cost of living and Covid legacy](a36ad5fd-db20-4ba8-89ea-e185838c8aa0.md) · *ft*
+- [Klarna’s reclusive co-founder buys up shares using opaque structure](9b120706-17eb-46c2-983d-53cf1e2f88fe.md) · *ft*
 - [Irish voters reject constitutional referendums on women and the family](5683810e-c5b5-4bcc-a861-79c54ffe7427.md) · *ft*
 - [US justice department investigates door blowout on Alaska Airlines flight](4463a386-1dad-4ee0-a963-36f29b7376e4.md) · *ft*

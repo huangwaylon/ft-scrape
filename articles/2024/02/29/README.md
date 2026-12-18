@@ -1,33 +1,41 @@
 # 2024-02-29
 
-125 articles · [February 2024](../README.md)
+158 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,668](a364c12c-ca03-4306-bd38-8016b2656bbb.md) · *ft*
 - [Letter: Why is no one marching for a Free Sudan?](c9dff414-eb7a-4d3c-bb15-82fda02fbdde.md) · *ft*
+- [Letter: China’s debt woes may be worse than you describe](12c1ac5e-6874-49e1-804a-9325c69f1e29.md) · *ft*
 - [Fears of AI threat to democratic elections](65464e5b-2f14-4eab-b79a-bab22ae12010.md) · *ft*
 - [Letter: Faux outrage vs bravery — MPs should take note](5b610031-9150-4b0d-a74f-535bab6ee960.md) · *ft*
+- [Letter: Brilliant breath of fresh air](03844a4d-beef-40e4-94f1-7a815b7a2ebd.md) · *ft*
 - [Letter: Let’s raise tax for all high earners, not just those with children](cff752b4-a40a-44f8-a885-15293ff43f93.md) · *ft*
 - [Primacy in pickleball could push Asics over the ‘funish’ line](249b3477-1da7-4be7-9c2c-a6c96812abd2.md) · *ft*
 - [How a start-up boss now pursued by his investors gained access to Sunak](30aa8b06-a9ee-4456-b8e1-a369cf6ed84a.md) · *ft*
+- [Treasury faces FCA resistance over UK pension disclosure drive](0a2d2dae-f82c-4d50-84e1-53e4c226cc6a.md) · *markets*
 - [Hunt set to unveil investment to boost public sector productivity](5acf3be7-151d-410f-8cb8-65b742e2e126.md) · *ft*
 - [McKinsey’s China problem](679ac786-ed51-456d-a522-713ae7a47fc5.md) · *ft*
 - [Global threats: contrasting views in Europe, Asia and the Pacific](e8ef0768-b6ce-4baa-86b7-49abcd3022b0.md) · *ft*
 - [Uber chief unlocks $136mn in options after beating $120bn valuation target](6a59da30-a7c7-4b65-a9af-b1195262ad33.md) · *markets* (equities, technology)
+- [Jobs outlook stirs anxiety among aspiring UK consultants](fa403fb4-a0a6-484e-8d07-01a772fb51f9.md) · *ft*
 - [Companies pull back on sustainability advice as demand shifts](b6130745-3dd5-4f80-bc11-72ae8178df5e.md) · *ft*
 - [‘People are so upset’: Michigan sends warning to Joe Biden over Gaza](fd398ade-782f-4701-8c64-8cd46b565243.md) · *ft*
 - [The threat to the Italian heritage in car manufacturing](e7e9ca0d-06a4-4710-9547-49cde48fd4b5.md) · *ft*
+- [Hedge fund Eisler plans hiring spree to take on industry giants](0b33ea2a-ea56-4f09-99c3-3db5e4bd166d.md) · *markets*
 - [Can European carmakers stop China’s electric behemoth BYD?](859763dc-b28e-4079-8f41-34e459286229.md) · *ft*
 - [Pushback and cuts prompt diversity strategy refresh](2e159d03-4a38-44fb-94f5-beb6a71b0586.md) · *ft*
 - [Transcript: McKinsey’s China problem](eea9af43-3b88-4392-bfe6-ccd363fafc6b.md) · *ft*
+- [Andrey Kurkov’s The Silver Bone — a Ukrainian saga of crime and war](1916c4b2-8ea8-48f9-a3b9-0a469986af94.md) · *ft*
 - [Tech companies cash in on ‘frothy’ stock rally with convertible bond sales](7bb99608-295c-4f06-ac80-10e11e6643dd.md) · *markets* (equities)
 - [China’s ETF price war heats up](8c6b5063-1577-48be-85d0-1e5f09b8db95.md) · *markets*
 - [UK’s Leading Management Consultants 2024: the ratings](61fac746-7ee6-486a-b4e9-ed5136ef9940.md) · *ft*
+- [Audubon birds to take wing for $12.5mn at Tefaf Maastricht fair](de5b85bd-7339-4a59-9c2d-4d3d6f0a74a5.md) · *ft*
 - [Consultants navigate regulatory sensitivities in the AI era](a1c73efe-96bb-4ab8-9766-3960f0080925.md) · *technology*
 - [How the least divided place in America feels about the inevitability of Trump’s return](e6190dab-769f-4313-a2e5-142f5e8a104c.md) · *ft*
 - [Jacob Rothschild, financier and philanthropist, 1936-2024](f3d12e53-395d-478b-bae8-ef8ab3111f61.md) · *ft*
 - [The hard Budget choices facing a cash-strapped UK](da59ba85-ecd2-4c9a-81f5-4b72966b5b5d.md) · *ft*
 - [How Russia war-gamed a Chinese invasion](758ff1ca-6ac1-4188-9b61-c514638447b1.md) · *ft*
 - [Smart looks you can bank on](032bdf94-f1a4-466c-bf5b-5f74265bbe08.md) · *ft*
+- [Argentina’s Javier Milei says he doesn’t need congress to save the economy](4d789837-0408-4513-a0d7-0d6ce5a8c740.md) · *ft*
 - [Private credit: why invest in real estate when lending earns 10%?](b655bc5d-6ecb-45f6-b0fc-59490e39a5bc.md) · *markets*
 - [Postcard from Switzerland: how I survived an avalanche](aca9c24f-7a12-4458-91df-e47be7e2b196.md) · *ft*
 - [Latin American homebuyers are drawn to Madrid’s elegance](8417c5ac-5a40-4b82-a4fb-8c31be8726d4.md) · *ft*
@@ -46,9 +54,12 @@
 - [Green trade rules are ‘biased’, says Indian minister](51dc962a-6cc0-49ad-b941-0e0942216d63.md) · *ft*
 - [European inflation falls but sticky services costs raise doubts for ECB](9d2099a3-0624-44a9-a9f0-2ef700e4da98.md) · *ft*
 - [Chancellor’s plan to scrap non-dom tax status intensifies pressure on Labour](0acbcc05-7b6c-40f4-b536-e19ff8848690.md) · *ft*
+- [Vladimir Putin warns of wider conflict over Ukraine](48ff184a-c0fb-4312-8820-5c19e9132eb7.md) · *ft*
 - [Joe Biden says Chinese smart cars could pose US security threat](40003f25-23e9-433f-83a3-a2244fb8b942.md) · *ft*
 - [Schroders profit falls on restructuring costs](4e734b0c-9ad6-4891-a917-4b74c6cf3e57.md) · *markets*
 - [Inquiry finds ‘repeated’ UK police failure to stop officer who killed Sarah Everard](bcfa4ba8-94cd-4f71-a66a-c1e53383cbb5.md) · *ft*
+- [Man Group profits drop 60% after weak returns from quant strategies](e67b6fc9-c662-4b89-aa38-f7ecef7d1992.md) · *markets*
+- [Ocado threatens M&S with legal action over joint venture payment](dc7677cb-cbb3-4de3-8013-7fd9f5d4e253.md) · *ft*
 - [Bank of England appoints Clare Lombardelli as deputy governor](838e76fa-7925-4187-9488-24ccbb5e130f.md) · *ft*
 - [Homelessness is a problem we could solve](a1ec4f19-ff00-4675-bbaa-e42f6b0f3846.md) · *ft*
 - [Scotti’s Snack Bar, London: ‘It rinses me like a warm shower’ — review](b46ae751-2843-470f-8d4e-577c8af87241.md) · *ft*
@@ -57,6 +68,7 @@
 - [Tangled Paths — Aby Warburg, the maverick who defined the power of the image](467ef0c7-ac30-4873-b11b-57b91ad23f76.md) · *ft*
 - [What to make of falling gas prices](d040fa26-8b68-429d-baf1-20f922b24edf.md) · *markets*
 - [Private equity-owned German bank hit after 25% of US office loans default](de4f0675-c81f-4312-b291-f8018a2bc06d.md) · *markets*
+- [Bidding war for Wincanton drives up UK logistics group shares](1b1de535-ec2c-446b-b51d-241d9e21bd90.md) · *ft*
 - [UK vows to bring legislation to create football regulator before election](8ca550bb-198d-473e-8322-356072494f55.md) · *ft*
 - [UK mortgage approvals surge to highest level since October 2022](045f773a-420d-45ac-8684-872748e1c1fd.md) · *ft*
 - [Microsoft, OpenAI and Nvidia back $2.6bn robot start-up](3f7e86e1-123a-4fba-af0a-680d955125c0.md) · *technology*
@@ -71,19 +83,25 @@
 - [UK asylum backlog fell sharply at end of 2023](a3bcca70-da00-4d7b-8df7-76b85a5dad52.md) · *ft*
 - [Why investors should be wary of ‘mergers of equals’](784d85c4-929f-40de-b835-006a88d01286.md) · *markets* (equities)
 - [Hedge fund manager Greg Coffey in talks to acquire EM boutique Emso](d46c69d1-caf4-40c2-a3ce-e4986d3f5213.md) · *markets*
+- [West concerned about Russia rekindling Moldova’s frozen conflict](4d7fc8e7-a74d-49dd-bafd-03ccf8594bdd.md) · *ft*
 - [The tools exist to rescue China’s economy and it’s time to use them](a210f7ee-ee2d-4fe3-9756-f05b70dad2ed.md) · *ft*
 - [Reforms to extend UK workplace pensions to young people ‘stuck in limbo’](49ffff86-5d12-4478-9000-db080fe82df3.md) · *ft*
 - [How the World Made the West — a scuttling of civilisational myths](8855e49f-4631-4aee-b894-396fbf25f69b.md) · *ft*
+- [Green audits are coming for a company near you](1686c16e-78a2-46fa-875d-de6543a7665e.md) · *markets* (gillian-tett)
 - [Hot property: five homes for sale in Essex villages](45fe4961-e994-47fa-8d9c-95ccdcdc23a8.md) · *ft*
 - [Mike Ashley’s game of spoof over legal bill ‘quite serious’, says Morgan Stanley banker](bbc1e204-9c7b-4b17-b993-4921d334b577.md) · *ft*
 - [Spaceman film review — Adam Sandler befriends an alien arachnid](b129239f-5d95-4589-a8ee-e724c0f4050e.md) · *ft*
 - [Red Island film review — childhood adventure with splashes of fantasy](2f089490-81d2-49c6-9773-0f4da03b3338.md) · *ft*
 - [Choreographer Wayne McGregor unites dance, art and AI in his new spectacle](30ced678-dfb5-456e-99bd-19b9f065f4c6.md) · *ft*
+- [Four Daughters film review — a troubling and moving family story](2a2af63a-47c1-460a-932b-0e57fc84e859.md) · *ft*
 - [Could these bags be the new Birkin?](87ad1253-e8a9-4187-bf04-decd375be585.md) · *ft*
+- [FirstFT quiz: the week in news](2f638d15-a823-4a4b-a383-26c6fe4ab2bc.md) · *ft*
 - [Colombian ferry strike halts migration to US via treacherous border crossing](0c68627a-e1b9-4668-b996-e37c9e1e17f5.md) · *ft*
 - [The US Supreme Court has helped Donald Trump](9e13c9c6-7e8a-4d2a-a9e7-7c6d6a58e3e6.md) · *ft-view*
 - [Maths underachievement is a blight on social mobility](eaa51b98-b5e6-4d80-b8dc-953aee877764.md) · *ft*
+- [AI hype spurs convertible bond revival](2aae3b89-908a-44cf-a195-5363de27d787.md) · *markets* (lex, technology)
 - [Activist investor Jeff Ubben to join Bayer’s supervisory board](91ae2a69-c21b-4a38-97a0-a922ae1cb3b1.md) · *ft*
+- [Record numbers in England faced homelessness in 2023 over ‘no-fault’ evictions](565880ad-c0d0-4a70-a6b7-189feb41f805.md) · *ft*
 - [How the US Supreme Court delayed Donald Trump’s legal reckoning over 2020 election](f33f3abe-39f6-4f5f-91dd-572241e6502c.md) · *ft*
 - [Rishi Sunak accused of talking down Britain after ‘mob rule’ comments](5ce523fb-9729-476f-9635-4edab5a62a4b.md) · *ft*
 - [Jeremy Hunt urged not to put ‘politics ahead of economics’ as he eyes Labour policies](de55be39-cd48-4157-92b5-924577562655.md) · *ft*
@@ -91,12 +109,19 @@
 - [Is ESG over?](a1af2ea9-c2a0-401a-bfc5-a3c37b52ddce.md) · *markets*
 - [FirstFT: Elon Musk sues Sam Altman and OpenAI over Microsoft partnership](87f1fe3d-c283-4b9e-95c7-517611b2c2c5.md) · *ft*
 - [AC Milan owner Gerry Cardinale pledges to build new stadium in city](6c127b0f-8264-4eca-8605-40ca0fa92c0a.md) · *ft*
+- [Trump media company co-founders allege ‘stock grab’ in lawsuit](41486d7a-72f4-4f29-a0e0-73ed7cfa1221.md) · *technology*
+- [Alabama lawmakers vote to protect IVF after controversial court ruling](e1744619-1938-4616-b960-da37f276d386.md) · *ft*
 - [Ponzi scheme that tapped Harvard Business School network shut down](c6666047-2e1d-4e10-a810-974f1fe349aa.md) · *ft*
+- [‘Epidemic of obesity’ blights children as global rates soar](f0d67cff-8507-498a-91cc-30fbfa65c1c3.md) · *ft*
+- [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](004954ac-ed68-4892-85df-1e575ec56105.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](086a0d6e-b76c-4b15-862c-930530871544.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](0b7b6e52-8d76-4f70-bb1f-487344f8a714.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](0c30fb22-1a71-4ce0-84fd-3cde3d36e2c9.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](176e0e82-c22a-4dc9-b05b-c3f1aecb0790.md) · *ft*
+- [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](197aee9a-d087-44e8-880d-3b19e4b0d3b2.md) · *ft*
+- [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](25f65a2d-b170-4d15-ad38-bca8015095ff.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](2f352185-6412-4d38-880f-e1dcc48d63b5.md) · *ft*
+- [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](2f9ab059-093e-45f4-9b0b-9d69184f48cd.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](320f1c79-1f14-461d-bc05-00d1bfb4d4b7.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](34c08f0f-38fd-41f5-97c7-c76759536e9d.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](3766d355-4b77-42c1-aa7f-6761000c46c5.md) · *ft*
@@ -105,10 +130,16 @@
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](41b10424-dfcf-49bb-a000-312b4bfde940.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](5be0b0ea-a06c-4023-b4b2-7f1654ffb78c.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](60a89de8-d88c-49cb-8d42-6aee394cf345.md) · *ft*
+- [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](6570168e-aa28-40a6-bc61-15548148355e.md) · *ft*
+- [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](78968750-c54b-4d0f-bdd9-a1e8fe3a4541.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](81a0d58d-e1b1-4683-9836-2cbdb9afc5ae.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](820495f1-71e8-4b60-80ff-c1e136cf4a49.md) · *ft*
+- [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](866e45d5-a854-4556-90d9-a6954eb392b0.md) · *ft*
+- [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](886ddad7-60c0-4ad8-95b5-4668404040c1.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](8ab36b6e-7a29-47ee-8e91-d4c5c10a9aab.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](8d384050-7e0f-4d61-a024-e014908836ef.md) · *ft*
+- [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](9125ffb2-0a8a-463f-8624-c8fe7b99a09d.md) · *ft*
+- [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](917c7bb1-7909-45ac-891b-c677efcbdb40.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](93b07dde-d7bf-4dd0-a563-696a458e760d.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](95c563c7-f378-4aa1-b85a-0c9f15b3191c.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](997afb57-8cad-4530-b1cd-57c938f6a1cd.md) · *ft*
@@ -123,7 +154,9 @@
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](c93621df-00f1-4b95-91f6-180f695c530f.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](cda28a06-a9bb-43e3-abff-454db2301fdd.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](d33735ac-31c9-4d19-ac31-a7b7dbbbd23e.md) · *ft*
+- [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](dcf8dff0-a71c-4164-8929-6ddfa6998bb0.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](e4e02a80-9614-4579-945a-ff4306a3543f.md) · *ft*
+- [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](e99adf2d-3eef-4f76-96ce-b24909955b8b.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](fd970b20-9f95-4aa5-98d4-bf4028a46a7d.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](ff40e1e2-2253-46e0-a165-1a5bbf78f618.md) · *ft*
 - [Jeremy Hunt planning to scrap non-dom tax status to free up funds for election tax cuts](900f87e2-4ae9-4858-9959-51f9b9f03d23.md) · *ft*

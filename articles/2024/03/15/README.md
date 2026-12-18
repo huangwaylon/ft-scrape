@@ -1,13 +1,15 @@
 # 2024-03-15
 
-91 articles · [March 2024](../README.md)
+117 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,681](d90e1228-5055-444f-b0ec-2cdd923c8901.md) · *ft*
 - [Letter: Hinkley delays put civil nuclear plans in jeopardy](b675d30d-cae6-4429-aef9-1cc330cb4d9a.md) · *ft*
 - [Letter: Berkshire Hathaway’s risk cannibalism challenge](9e137032-a3fe-4e6d-b438-27a3d5ffb00e.md) · *ft*
 - [Letter: This is one advantage print has over the online FT](f385c1e4-207d-4559-bc39-2ee116d01944.md) · *ft*
 - [Letter: Business that bankrolled postmasters puts its case](78379a5f-7793-49d6-b5df-e30a990a944c.md) · *ft*
+- [Only 10% of UK levelling up funds spent, say MPs](571322ca-5005-47f8-9561-bcab0a45f7cd.md) · *ft*
 - [Letter: Why economies need ‘whole life’ product pricing](af6d1e05-c75d-485f-874e-8017e41de665.md) · *ft*
+- [Letter: Flag-of-convenience system holed below the waterline](9d4806ef-908a-4ba5-aad5-bc0546c3e573.md) · *ft*
 - [The myth of cheap Russian gas in Europe](837ec142-cf43-4550-9a7a-66ed104dfc24.md) · *markets*
 - [Culture chat: The uncancelling of John Galliano](8bafe51b-4820-4027-8678-33797016b73e.md) · *ft*
 - [Labour under pressure over state pension age rises](0ed7edf9-bb13-4f65-b098-21a42441688d.md) · *ft*
@@ -17,26 +19,40 @@
 - [Corporate backsliding on climate pledges can’t be justified](f54bd007-4409-4a75-b516-ece83ac9c384.md) · *lex*
 - [US private funds struggle to cash out from China](e94cabbb-022f-444a-a58f-15cabdaa4fbd.md) · *equities*
 - [Crypto miners poised to dig a little deeper](62319fbf-8c74-4650-84d8-4485e683adad.md) · *markets*
+- [How Russians plan to protest against Putin’s re-election](c9aa86f6-1500-44aa-a27c-524f25d798ae.md) · *ft*
 - [Diamonds lose sparkle in China amid property woes and marriage drought](dc9f89dd-558c-4796-94d1-0813535bc4fc.md) · *ft*
+- [The rally in Asian stocks hasn’t dulled my bitcoin pain](e9feaf82-c59e-45d2-97f5-cdd4e9ac9589.md) · *markets* (equities)
 - [Emmanuel Macron and Olaf Scholz meet to patch up their fraying ties](f5112250-15e8-4b11-892e-9a97b395d8c2.md) · *ft*
 - [Paolo Roversi: ‘Photography is a kind of meditation’](c8a10299-fe65-43a3-9381-8d37f186dd64.md) · *ft*
+- [China eases tourist visa restrictions to boost economy](ef5d613b-8f9a-43bd-9d5e-3aa245e4341b.md) · *ft*
 - [Abu Dhabi in talks to invest in OpenAI chip venture](d018067f-20e7-49eb-83dc-ebb8b1aad1a5.md) · *technology*
+- [The delivery rider who took on his faceless boss](5c72d938-5d17-4600-a2e4-1cc20d3f9de1.md) · *technology*
+- [Keir Starmer seeks to reassure business over Labour’s worker rights pledges](ff531fdb-2fb9-4073-8002-db2e4181cf7c.md) · *ft*
 - [Transcript: Culture chat — The uncancelling of John Galliano](270acbd7-84a2-413e-b77c-bad3900552e2.md) · *ft*
 - [Why Germany’s Taurus is Europe’s most-wanted long-range missile](09f2ec36-de20-4ea2-abf2-49f70275c521.md) · *technology*
 - [Wrap up well against tax allowance freezes](496a8050-9c5f-4636-a344-83e5761fa438.md) · *ft*
 - [Blackpool’s £2bn bid to revive the spirit of the British seaside](beb3369a-7ae7-4b8b-9570-718ab50f764d.md) · *ft*
 - [AI theme bucks gloomy trend for European-domiciled thematic ETFs](b4ffb515-9d8f-45b6-8cdc-1f5d37bff5d1.md) · *equities*
 - [Passive funds leave actives languishing](84ea526c-49e5-4b83-a7cc-73372d0835aa.md) · *markets* (equities)
+- [Which fitness tracker is best for you?](68007984-cff4-49f9-8013-090d40e3b8b1.md) · *ft*
 - [Delaware fires back at corporate lawyers](dbd21984-ddb5-4f73-a05b-068f7fb48b60.md) · *ft*
+- [Russian ‘dark fleet’ lacks disaster insurance, leaks suggest](71ec7810-2761-45ea-91fb-45044d0143a5.md) · *markets*
 - [Vladimir Sorokin’s Blue Lard and Red Pyramid — surreal Russian satire that still shocks](065477c7-5e08-4457-92f0-b423dcd69c35.md) · *ft*
 - [Can Telegram clean up its act?](f5a00aaa-2a6a-4725-bf44-70b2303a06e2.md) · *ft*
 - [Transcript: Can Telegram clean up its act?](f868bf63-7b69-4551-abc9-7a11c9235f7c.md) · *ft*
 - [State-linked Vanke is latest Chinese developer hit by confidence crisis](e1ffbcb4-3222-4a8e-be61-e3a6051567f5.md) · *ft*
+- [India’s ‘Lottery King’ emerges as crucial political donor](6f972d1e-8abf-4ae2-aab7-4e961ff5f518.md) · *ft*
+- [Why Tusk could help mend the Franco-German relationship](6fbfd2e3-6f10-4c62-9f53-5ea4105b7fd7.md) · *ft*
 - [We should fear a sticky inflation mess](482460c2-3ce8-44d3-af3c-afc5e523ccc8.md) · *alphaville*
+- [Aswath Damodaran: ‘Investing is an act of faith’](6b9537e2-3639-4c23-8136-e2ab9dfbe1da.md) · *unhedged* (markets, equities)
 - [Scottish Mortgage’s hot new investment: itself](935c33e5-e60b-48eb-967f-1446639a8482.md) · *alphaville* (markets)
+- [Senegal opposition leader Ousmane Sonko released from prison](ab524ea0-af1a-4b19-ac47-91c9a9469c03.md) · *ft*
 - [An insider’s guide to Mallorca](eecaff61-248c-4a94-8d58-a9a3a470f59e.md) · *ft*
+- [Speculation over election date fills Rishi Sunak’s legislative void](dfad1552-49c7-4d20-80f1-6fc14351a18d.md) · *ft*
+- [Samsung quashes activist proposals backed by Norway’s oil fund](647fe2ef-9b01-4ab9-a93b-15b18f474563.md) · *technology*
 - [Mercedes trials humanlike robots for ‘demanding and repetitive’ tasks](0dd1227c-0971-4d90-960e-5aef7f18ee48.md) · *technology*
 - [Israel’s Benjamin Netanyahu criticises ‘ridiculous’ Hamas ceasefire response](be12aa70-b105-41ea-ad11-a9621b63d8d7.md) · *ft*
+- [Honda and Nissan to join forces to survive electric vehicle race](ba9d43aa-b1ab-4244-82b2-7bd12d3799ac.md) · *ft*
 - [Scottish Mortgage launches £1bn buyback to prop up share price](83264689-7224-4f8c-9d9a-8c3ad2c0d1ec.md) · *markets* (equities)
 - [Miami’s mayor pitches his city as wealth-friendly ‘American Switzerland’](c3a83008-124d-484a-9c0b-9f4f9d947cbb.md) · *ft*
 - [Super Mario shows that Nintendo needs to move faster](53ed91b4-2ab3-41dd-a05f-a5e769fc7229.md) · *lex* (technology)
@@ -48,12 +64,15 @@
 - [The non-dom tax debate has gone on for too long](f01f70ec-ec44-48f9-b6ce-4be29da3b099.md) · *ft*
 - [Musician Jlin has gone from the steel mill to the dance floor](734b6f75-ebbf-4bd2-9631-3b212d41ad96.md) · *ft*
 - [Reddit removes CEO pay incentives in signal of reduced hopes for IPO](4cd0ef3e-3dc2-4ae5-9660-52ed024b4e0b.md) · *equities*
+- [How green skills gap is holding back energy transition](7095dd32-a027-4267-a0f0-39a41eb4875a.md) · *ft*
 - [FT Weekend Quiz solutions](22b33858-3b1d-4137-96b9-4f1733580c04.md) · *ft*
+- [FT Weekend Magazine Crossword Number 682](f9939496-387c-4804-a6d0-45fbf1730cb4.md) · *ft*
 - [Politics on a plate: how ceramics became a tool for satire and protest](1ab8489b-8530-40ca-896b-49c8572201ed.md) · *ft*
 - [Do houseplants purify the air? Experts debunk indoor gardening myths](7827547c-33e8-4b42-bf00-bbb237d14d67.md) · *ft*
 - [Infrastructure chief hits out at push for UK pension funds to invest more in Britain](ee040014-164e-4a28-9b29-413f16d95276.md) · *markets*
 - [To tax or not to tax: private equity bosses feel the heat](31de65c6-be8e-413a-b784-9c0397789b5d.md) · *markets*
 - [Novelist Viet Thanh Nguyen: ‘I’m a utopian’](5918d9da-b86d-4f47-b973-78cfbb092483.md) · *ft*
+- [UK property market shows green shoots of recovery](6e8e3a6a-4245-457e-b179-a3ed93930d7b.md) · *ft*
 - [Washington DC’s red herring on TikTok’s ‘digital fentanyl’](72390bd0-871d-482c-89fd-5a9701d35050.md) · *martin-wolf* (technology)
 - [Bitcoin Fog is a ghost of the past](6d6a459d-abb3-48ad-abbe-482daba44a95.md) · *markets*
 - [Polish fashion group’s shares plunge on Hindenburg’s claims of ‘sham’ Russian exit](d0313f1b-873b-44a4-af0d-33bf3f34f801.md) · *ft*
@@ -63,13 +82,18 @@
 - [Grant Thornton US sells majority stake to private equity](c6e8c528-47b7-40ae-b06a-f1158af26b36.md) · *markets*
 - [Catholic Church reassures Hong Kong flock over secrecy of confession despite security law](51dd903d-eac0-41c2-a07b-f97d86e692df.md) · *ft*
 - [Tricky review — a baffling and spasmodically brilliant show at London’s Roundhouse](a28f33fa-c495-4f3f-af7c-e7d2fefd5bbf.md) · *ft*
+- [Markets capitulate to Federal Reserve on interest rates after months-long stand-off](e7513369-7537-4ce9-b2ce-5c787cb01b32.md) · *markets*
+- [What ‘Kate-Gate’ tells us about the Faustian royal pact](f38327d0-9a7d-4978-b7d2-36dc9d005f21.md) · *technology*
 - [US equity funds draw record inflow as investors bet on soft landing](64c8ee64-02ba-43b5-b4aa-fa6c0eb1d86e.md) · *equities*
 - [A new fauxcession record](9ff782a4-f96f-4f7e-ae8a-ede815a2f24e.md) · *alphaville*
 - [Porsche’s bold EV ambitions keep shareholders idling in the pits](410e33d7-1b30-4453-a6b3-d5c538e0ba02.md) · *lex*
+- [Older investors target growth and technology](fe78ea6c-2edd-4615-9b84-695fa6977722.md) · *markets*
 - [EU’s new environmental laws irk developing countries](82ab2d5b-e4c3-4561-880f-1167c4163f61.md) · *ft*
 - [G7 ready to impose sanctions on Iran over missile transfers to Russia](5b206247-0d41-4799-9cc0-cc8e6ab9e5c4.md) · *ft*
 - [The Lex Newsletter: Living in an Ozempic world](7f8a01cf-8ad2-412d-b43c-d6ba3f9a0ea9.md) · *lex*
+- [US home sale fees set to fall after real estate group settles lawsuits](7fe917b8-5507-4791-aa78-abf4d76bb00a.md) · *ft*
 - [Reckitt shares plunge after $60mn damages over baby formula](076ebec2-2e57-4d70-a46e-56d99ccfbf45.md) · *ft*
+- [Academics boycott Wiley gender journal after ‘anti-woke’ shift](60370640-f464-4330-8579-a9de637a6228.md) · *ft*
 - [Soho House says accounting review shows ‘no material issues’ after short-seller report](907aa98b-497f-46f3-a1d3-c98020d6b328.md) · *ft*
 - [England drenched after the wettest 18 months since records began in 1836](f976b2fb-9a23-4a64-91bb-cb250f35853f.md) · *ft*
 - [Two paths for profits](479eb337-1588-4faf-8a20-ad7c48037bcc.md) · *alphaville*
@@ -81,12 +105,14 @@
 - [Timing the tricky first rate cut](336139af-e40d-497e-89c0-a28d8b296687.md) · *ft-view*
 - [Chat apps have conquered office life — is that a good thing?](892e898f-ca87-4b9d-b1ae-2a56e2bed349.md) · *technology*
 - [South Africa’s infrastructure crisis deepens as Johannesburg taps run dry](55b10bbf-9e02-437f-9971-301187d1f6ef.md) · *ft*
+- [Rishi Sunak struggles to maintain grip on power as 65th Tory MP calls it quits](5daddebd-0060-42d2-9981-c419f0bbb952.md) · *ft*
 - [The battle over TikTok](3603b4d2-ce38-4d2c-a21b-baae6ea1921e.md) · *technology*
 - [US seeks up to 50-year sentence for FTX founder Sam Bankman-Fried](20008e9a-3505-4a04-8df2-ecdd06cc5463.md) · *markets*
 - [Good news is good news again in markets](8a2e3a9f-31eb-48a7-9a8e-b0240e0d3f1f.md) · *ft*
 - [Letter: Quite the opposite is true](e6af8f2a-b27d-4e88-a4e2-fb0ea33b6949.md) · *ft*
 - [Letter: Get to the bottom of it](b71c879a-0d8c-42bf-bf7e-0e1cf14475ca.md) · *ft*
 - [Letter: Greek and Roman culture, the influence is undeniable](ea2af4ba-b672-461b-ab1e-bfb01c16596a.md) · *ft*
+- [Letter: The trouble with pronouns](a5765ee4-a2a5-4009-b2cd-eb8750d6235e.md) · *ft*
 - [Letter: It worked for the Normans but is now the great divide](38aa72dc-fb47-4a47-9160-779a4b07836e.md) · *ft*
 - [Letter: Gombrich’s complex ties with his one-time patron](9e7e32e4-5e77-486b-b2c1-83992bb82a03.md) · *ft*
 - [Letter: UK needs improved palliative care, not an assisted dying bill](f5f5b0b9-a56d-4d57-a8c4-463a4a5b6491.md) · *ft*

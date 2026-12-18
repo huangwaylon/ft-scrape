@@ -1,31 +1,53 @@
 # 2024-04-12
 
-35 articles · [April 2024](../README.md)
+64 articles · [April 2024](../README.md)
 
+- [Letter: Green jobs are key to unlocking prosperity](eb464e33-0887-4adb-a145-5840cd2722d9.md) · *ft*
+- [Letter: Harvest the low-hanging fruit to ease housing crisis](e7332fac-5675-4147-84f4-9878a8b4e5ee.md) · *ft*
 - [Letter: Phasing out fossil fuels can’t be left to the markets](58345928-bd61-4601-b29b-f5b3712552e7.md) · *ft*
+- [Letter: It’s OK for John Lewis. But not for Thames Water](d93667c7-caa3-426d-ab0a-7333445c4130.md) · *ft*
+- [Letter: Skills providers must be unleashed under Labour](3b95a4ca-af99-41bc-954e-875241a56feb.md) · *martin-wolf*
+- [Letter: Why Jamaica’s fiscal consolidation was the wrong choice](c78a1827-f168-4744-933e-c545a135f301.md) · *ft*
+- [State Street’s SSGA cuts European ETF listings to boost liquidity](4b023213-0fcf-420c-ac8e-fb59b0cafd8b.md) · *markets* (equities)
 - [Private investors ramp up gilt purchases](359d8a89-5c89-480a-9109-80d0b0f5f1dc.md) · *markets*
 - [US proposes debt to fund Ukraine using profits from frozen Russian assets](6cb21054-ccfc-4cb9-ab58-516d80be94de.md) · *equities*
+- [Yinka Shonibare’s show Suspended States: ‘Art should operate on different sensory levels’](c24561f8-b6e6-4ffd-9fc1-53f5ae90a94e.md) · *ft*
+- [Humberto Campana’s circle of life](acbdd018-e70d-4a89-a402-0a1367e89a27.md) · *ft*
+- [The Gentleman From Peru by André Aciman — marooned with Margot](128d3856-b767-4860-a7ca-46b59ccf0968.md) · *ft*
 - [Republican states step up legal threats to Joe Biden’s climate agenda](93ed0779-f506-4f69-a5fd-2e75bfd30ee9.md) · *ft*
 - [China asserts ‘deep friendship’ with North Korea as Russian influence grows](a6ce1cca-26ad-4fba-afa2-b4200c05d082.md) · *ft*
+- [KKR co-CEOs predict revival in global IPO and takeover activity](e1c1bfc0-ed89-47ac-be6f-f5775e9a6f4d.md) · *markets*
 - [The new (radical) rich who can’t wait to give away their fortunes](3f072a22-1c23-4521-bde4-90885f6801c8.md) · *ft*
 - [Venture capital dry powder has nowhere to go](b7cd9329-c3fd-4408-8807-ce9c2939da6c.md) · *lex*
+- [Is time starting to run out for Benjamin Netanyahu?](ce0de70e-461a-4279-9a15-df45be1c0785.md) · *ft*
 - [Coming soon: The Five Minute Investor from Money Clinic](994ee1f5-025e-40d5-b538-a5a62ce2adff.md) · *ft*
 - [Why Gibraltar is the last big unresolved problem of Brexit](a1fe14df-8db1-4af8-a80a-f86fd2c3f2b9.md) · *ft*
 - [Harley Bassman: mortgage bond prices are ‘off the charts crazy’](beb32109-9f60-4e23-a282-cb8e0498eb47.md) · *unhedged*
 - [FTAV’s further reading](2f54b336-98d4-4876-865a-ed647c132e8b.md) · *alphaville*
+- [Keir Starmer makes ‘total’ commitment to UK nuclear deterrent](4dff4926-2dca-430a-884d-1c9ae65c231b.md) · *ft*
 - [Value of China’s exports falls sharply on sliding prices](b38b82a0-8ecd-4dc5-a26f-d1d4e510ab1f.md) · *ft*
 - [James V: Katherine, Edinburgh review — exceptional entry in Rona Munro’s Scottish history series](3750fcb3-e99f-41c3-a92f-bcb30c031f52.md) · *ft*
+- [Cameron Short and Janet Tristram’s school of block](22a273bd-f5ef-49f2-bde4-d3e536a613b6.md) · *ft*
 - [Examining the wrinkles of the Russian assets set-off plan](ca423ef4-3c47-4578-9496-5feacfff0cb3.md) · *alphaville*
 - [Police launch probe into claims Angela Rayner broke electoral law](329ff217-02db-4e2e-a2d7-a6d2a0b1e8a8.md) · *ft*
+- [IPO broker feels the need for speed](254bfba2-111a-493d-94d4-1855dfee4c8e.md) · *alphaville* (markets)
 - [Bitcoin helps power BlackRock assets under management to record $10.5tn](52da6184-fab7-4ff4-b9d2-33e30db6ac4e.md) · *markets*
+- [Growth in oil use slows, IEA says, as prices hit $90 a barrel](91bafe0c-cac5-4037-a623-d575132ee7ad.md) · *markets*
+- [What ever happened to mass design?](cab88856-f98f-4332-bd44-e1d2ba762265.md) · *ft*
 - [Norway says ‘nei’ to private equity](1cb011f5-c154-4a90-8904-ab8e1d4336f1.md) · *alphaville*
 - [Rio Tinto’s increasing copper exposure will add colour to its stock](04688fd4-ee3b-43b2-83fe-dd54ef84c952.md) · *lex*
 - [Liechtenstein prosecutor probes Signa founder Benko’s hidden wealth](684d31d1-9253-4695-abaa-ccc60cb634b1.md) · *ft*
+- [Ben Bernanke says BoE must revamp main economic model](4433c035-fa80-49ad-a3dd-a3af2c509e0c.md) · *ft*
 - [‘The whole institution is boiling’: Revolt inside a key climate target group](841a7eef-3400-4b5a-ac2d-b24251b8eba3.md) · *ft*
 - [Russia paid pro-Kremlin lawmakers to influence EU elections, says Belgium](8bb921fa-57b3-44aa-80d6-b35794a523db.md) · *ft*
 - [FT Weekend Magazine Crossword Number 686](5103c27f-5467-4d68-975c-cbfeb18d2a13.md) · *ft*
 - [BlackRock Buidls back better](58e3e9a1-ecf2-4a3a-b301-1cd4e6aeb330.md) · *markets*
+- [Confessions of a property website addict](0d60ab12-88ff-4036-a842-8d5806b38444.md) · *ft*
+- [Elixir, Sadler’s Wells review — festival stars older dancers and a tortoise after a strawberry](37d6fb77-dd2f-471c-92a1-891cd71be0d2.md) · *ft*
 - [Dollar has strongest week since 2022 as investors reverse bets on rate cuts](85f87fa4-80b0-4a94-90bc-8f7e0a00c70a.md) · *markets*
+- [Behold, the Basquiat bond](e846c5c7-0bee-4c37-ba69-14f57b91dad4.md) · *alphaville*
+- [The challenges facing Tesco veteran Jason Tarry at John Lewis](f8316c21-d60e-4625-b985-94a9b1a53b0c.md) · *ft*
+- [Fears over coffee shortages send prices soaring to new highs](ba65e510-941e-4cdc-ba60-52b4b4c8d0a0.md) · *markets*
 - [Anticipation is part of the art of gardening](1d76fc81-1ff3-4f29-9a39-9fac2ab57266.md) · *ft*
 - [Transcript: The great stink of England’s sewage crisis](622c4632-3c84-472a-b49c-8d9438d0b27b.md) · *ft*
 - [European countries rebuff Kyiv’s calls for more air defences](55934ed3-b7e7-48a2-ad88-f9ed503b21b3.md) · *ft*
@@ -36,4 +58,11 @@
 - [The Bernanke review is only a starting point](54355c54-b434-4b93-83bf-785a9cf69362.md) · *ft-view*
 - [Net interest income may have peaked for Wall Street banks](f03585c9-b445-4299-996d-79832beef242.md) · *lex*
 - [UK economy improves but challenges remain for Sunak](0373f13a-7051-4bdc-97bd-586feba3ec87.md) · *ft*
+- [Iran signals ‘calibrated’ retaliation to Israeli strike](bdbc3ad0-376e-486f-a0be-fd6eea975d20.md) · *ft*
+- [Letter: A Lidl goes a long way](d0a23dd8-5464-4cb6-be25-1f3eb8a0ddf0.md) · *ft*
+- [Letter: Haldane’s urban wealth fund idea is a good one](11fc264f-2913-451b-ae6a-fea85a4cc61d.md) · *ft*
+- [Letter: A devastating experience as well as an expensive one](db4e53ac-bcab-4446-81ce-387d634ef7a1.md) · *ft*
+- [Letter: A gently declining population is no reason to panic](1325c8c0-1b4c-4167-b9e7-413d8bd1e06d.md) · *ft*
+- [US says China is supplying missile and drone engines to Russia](ecd934b6-8a91-4b78-a360-9111f771f9b1.md) · *technology*
 - [Elon Musk and Javier Milei share their love of free markets in first meeting](604e66e3-597c-49e8-bac5-5d51a7a35abd.md) · *technology*
+- [FT Crossword: Polymath number 1,278](e47a9e88-86e8-475e-875b-10e61b201a26.md) · *ft*

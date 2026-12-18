@@ -1,15 +1,18 @@
 # 2024-02-26
 
-124 articles · [February 2024](../README.md)
+145 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,665](0e693317-7071-48be-87fa-7e146a3df118.md) · *ft*
 - [Lindsay Hoyle braced for tough week as SNP demands new Gaza vote in Commons](41657660-c35c-45fb-a08c-611401c62ee3.md) · *ft*
 - [Ryanair demands compensation from Boeing for aircraft delivery delays](a00a1875-a3ee-4c38-aee8-8267cc1459fe.md) · *ft*
 - [Geography class: Huge ice loss risks Antarctica’s ‘destabilisation’](a4c59735-6739-4630-8271-4a0d3880ad7b.md) · *ft*
+- [Geography class: North Korean hackers use AI for more sophisticated scams](d539e611-5dcf-4432-a9fd-bcf13b197f64.md) · *ft*
 - [Philosophy class: The God gap](5d090283-e09b-4185-8f03-e9e0d5ef218e.md) · *ft*
 - [Philosophy class: Why? The Purpose of the Universe — our place in a cosmic consciousness](f4584b93-4366-464b-94c3-69563b396e51.md) · *ft*
+- [Billionaire-backed Koch network to stop funding Nikki Haley after defeat](b2033dd1-b62b-4d46-8324-a3cccfefa5e0.md) · *ft*
 - [Chinese cinema projector maker says electric vehicles have box office potential](f80467a2-c02a-4f9a-803a-ad173ee92fc2.md) · *technology*
 - [‘Curly Tales’ and ‘BeerBiceps’: Narendra Modi’s BJP taps influencers ahead of India election](dc383dfa-6d94-4a21-b2b7-0bb49daedfde.md) · *technology*
+- [Letter: Tip to help you break the cus­tomer ser­vice log­jam](07dc7987-e657-442f-b3a6-3e671ff5b27a.md) · *ft*
 - [Letter: Dust is yet to settle on the flex­ible work­ing revolu­tion](d0c02528-c430-40af-bdb8-fa02f2833fc0.md) · *ft*
 - [Letter: No EU sense of per­spect­ive when sup­ping with Rus­sia](0d83b986-1411-4761-8614-02a0f585ba62.md) · *ft*
 - [Letter: Most Amer­ic­ans think Trump court rul­ing a sham](02ac9037-f4e8-44ab-8c59-da9deed842c5.md) · *ft*
@@ -18,6 +21,7 @@
 - [How to save HR from itself](8cbbbd17-17bd-4966-80db-69865eb135db.md) · *ft*
 - [‘We cannot be an instrument of government’: BBC chair asks ministers to back off](8cb82922-ed4f-4269-a55d-cd051ac679e1.md) · *ft*
 - [Labour’s worker rights shake-up leaves UK business on edge](db1999d0-0f77-4a1a-9ba2-60cc038388f1.md) · *ft*
+- [Biotech is back](cf070f0b-0531-4a3f-9499-4824fe558680.md) · *ft*
 - [Gallerist Aparajita Jain: ‘Big change can happen from individuals with the force of their wealth’](0f8e1987-2d88-4c76-aaad-0a2f70623512.md) · *ft*
 - [Park Hyatt Zürich: ‘Business-class feels beyond the airport lounge’](b57f8d7f-9f7a-4943-8599-2eb50f334902.md) · *ft*
 - [Nigeria’s economic crisis puts fuel subsidies removal under scrutiny](29752a06-adea-4175-b278-22e0632c375a.md) · *ft*
@@ -36,8 +40,10 @@
 - [Alex Lake Zürich: a great waterfront escape](8725dff5-0f1d-4ee7-a963-48a55a1b5316.md) · *ft*
 - [Spiralling US public debt risks action from bond vigilantes](370e94f6-b6b3-4e8b-99e4-3a94c77276ee.md) · *markets*
 - [Movie star: Ameron Zürich Bellerive au Lac](5fd062f5-9218-43ae-8b58-649fbf3d8fdf.md) · *ft*
+- [Fintech in AI deal with Brookfield-backed Abu Dhabi payments group](45cb503c-658c-4b67-a318-78f06aeb6a31.md) · *markets* (technology)
 - [Banks strike back at private credit in ‘aggressive’ push to win deals](6090479c-6ae4-40a3-a299-13ab2386949a.md) · *markets*
 - [Philippe Starck’s revamp of a grande dame: La Réserve Eden au Lac Zürich](ed9daf5e-ad55-414a-852e-0cc412ba1aaf.md) · *ft*
+- [Italian pop stars shake up menswear at Sanremo Music Festival](92abd247-e39c-4bfe-87f5-df71f3eb5055.md) · *ft*
 - [China’s plan to reshape world trade on its own terms](c51622e1-35c6-4ff8-9559-2350bfd2a5c1.md) · *ft*
 - [Baur au Lac: grandeur with a friendly face](dc28f246-ad3d-43dd-9b9f-38a0bd42034b.md) · *ft*
 - [UK start-up raises $14mn to develop AI-boosted adaptable vaccines](b2a6fdad-7dc7-414c-a63b-26705af788bc.md) · *technology*
@@ -45,39 +51,51 @@
 - [A tale of two bull markets](a0099cd9-8355-4c59-8cc7-8d7fbf39800d.md) · *equities*
 - [Audit fees for UK-listed companies up 75% since 2018, study finds](f167aec9-5190-4654-9e73-9f6528604fe3.md) · *ft*
 - [Where to stay in Zurich](c49368d9-09ed-4b27-91d0-457c6f895dd8.md) · *ft*
+- [Transcript: Biotech is back](e6a1c300-8e8b-4a9e-a967-51c4fac898fa.md) · *ft*
 - [Transcript: Samara Joy, 24-year-old jazz sensation](80dd5f57-32ed-45e5-8d15-dcfd03ef6ef6.md) · *ft*
 - [FTAV’s further reading](96df2a46-136e-4d41-8431-1224669611bc.md) · *alphaville*
 - [Asset Management: Berkshire’s days of ‘eye-popping’ gains are over](e2a68713-cb27-4c58-ab51-1392cd1e83f2.md) · *ft*
 - [Why EU leaders are meeting in Paris to show Ukraine support isn’t wobbling](0677378e-0c7c-445f-ba1d-fcf7be118a6c.md) · *ft*
 - [When Wall Street’s co-heads cannot cohabitate](efc6140e-248b-46f4-ad01-e6fc5b11249a.md) · *alphaville*
 - [Berkshire or the S&P?](7f735bb8-1241-498f-aaa8-abdc055072d0.md) · *unhedged*
+- [UK competition watchdog opens probe into 8 housebuilders over information sharing](6171255c-96b2-4b52-a56f-751ad3c9d7c6.md) · *ft*
 - [Ant Group bids against Citadel Securities for Credit Suisse’s China unit](575e60aa-4c4a-44d4-8f3d-9efe79cd8708.md) · *ft*
 - [Wincanton bidding war kicks off](b7dc8c43-63da-4416-a649-70c9807919ff.md) · *ft*
 - [South Korea unveils reforms to unlock value of listed companies](c42551d9-1580-4e63-b52a-000b132a185d.md) · *markets* (equities)
 - [Mohammad Shtayyeh resigns as Palestinian prime minister](495b0a48-9f90-4ddd-9c7b-1efb148d3f3d.md) · *ft*
 - [Liz Truss gets close, but not too close, to endorsing Trump](b69f3d1f-7c82-44c8-995b-68e0d4b64c23.md) · *ft*
+- [Warren Buffett’s letter is a mass of contradictions on climate risk](c2f72b52-df75-463a-987a-e2d3ae4f4c97.md) · *lex*
 - [Bonds are back](24631db8-5fb8-4230-9861-d151dd9deaab.md) · *alphaville*
+- [Blackstone’s liability to University of California doubles on property fund losses](c057a8ff-0a9b-418b-80b3-0e66055af95c.md) · *ft*
 - [Russia unleashes war propaganda offensive in Italy](186b5518-b9ea-45ae-850c-f5f5af03fd38.md) · *ft*
 - [Jacob Rothschild, British financier, dies aged 87](995346e3-2b35-4411-8b11-faa53d394730.md) · *ft*
 - [Fervour — a Jewish family haunted by history and the Holocaust](769cdac2-638e-465a-850d-dd76efca8785.md) · *ft*
 - [The desperate reality of a surgeon in Gaza](aab2a3a7-c190-4ab6-bdb8-d3a92eb73e31.md) · *ft*
+- [Former Harvard president urges scrapping of legacy admissions](32c1cef2-bb07-48ce-b1a2-0d9e06281f0d.md) · *ft*
 - [A new front in the climate wars](139286dc-b291-4f49-b836-66aaa1ff98c1.md) · *gillian-tett*
 - [Bank of England deputy governor calls for more research into non-bank lenders](8e7ad06b-2f3f-4f55-b894-1382f9727e47.md) · *markets*
 - [Test case looms for companies seeking US bankruptcy protection](cb3e71a5-ab12-47db-84dd-41b44cd808b6.md) · *ft*
+- [John Williams and Yo-Yo Ma enrapture Carnegie Hall — review](5ba39063-9a16-458c-9859-394e88940e90.md) · *ft*
 - [The case for the WTO. (No, really.)](4595f84c-1682-4324-b65f-5c4bc6add290.md) · *ft*
+- [Ministers urge EU to increase subsidies as farmers protest in Brussels](1afea5f8-03e4-46dc-ab1e-c9034cceb7b9.md) · *ft*
+- [Prosecuting migrants is the wrong response to a refugee tragedy](241f15a1-42f2-4489-96ea-93c6745b1103.md) · *ft*
 - [Need a suit? Try vintage Armani](30b2f8ec-b9aa-4834-b0a5-8f595866d7da.md) · *ft*
 - [Citigroup appoints top investment banker from JPMorgan](5c70bd7c-5ce8-4562-bcf8-23fb21b31d22.md) · *ft*
 - [The squawkus about Aukus is getting louder](5f0e31c0-957d-4c4f-a6e3-e597881d8fd9.md) · *ft*
+- [Housebuilders have little to fear from latest look at Britain’s broken market](73434f76-3e73-4b8a-86eb-624131c00241.md) · *markets* (lex)
 - [BYD rejects EU claims subsidies help reduce price of China-made cars](70ed6b72-eba1-4adb-9cf7-6145f79f5b69.md) · *ft*
 - [Education as a political battleground](9f2bf022-fd0e-4e52-a2a3-9fbdd31d74d6.md) · *ft*
 - [And the winner is…](cc4cdd96-4058-4edf-a828-127171c82a8e.md) · *alphaville*
 - [EU seeks to investigate Apple over cutting off web apps](d2f7328c-5851-4f16-8f8d-93f0098b6adc.md) · *technology*
 - [PinkPantheress brings an electric connnection with her fans to Alexandra Palace — review](9234c256-cb5f-4caf-9f4b-53249b377c84.md) · *ft*
+- [Composer Missy Mazzoli is an ideal choice for Total Immersion at the Barbican — review](7b5e19f6-f9ad-4f79-a463-223955367de7.md) · *ft*
 - [Republican chair Ronna McDaniel to step down as Donald Trump solidifies control over party](0c7d62af-dc28-4697-93cd-2e1eb1d1bc77.md) · *ft*
 - [Germany cools on Russian prisoner swap after Alexei Navalny’s death](06efe8de-ea35-4173-963d-d1e2988d7469.md) · *ft*
 - [Ecowas fails to persuade Niger junta to release former leader](f531f38d-ab12-4f87-87be-8b4ee7c1ccf1.md) · *ft*
 - [Sweden overcomes final hurdle to join Nato in historic shift](2ff649f7-b29b-46c1-88d8-78147cf71be3.md) · *ft*
 - [Israel launches strikes on Hizbollah targets in north-east Lebanon](be34e8be-5f80-4ca9-9c73-84ea23dbf146.md) · *ft*
+- [New-gen power banks – for home or on the hoof](927e3bb8-5ac1-4069-8d99-72f80754b995.md) · *technology*
+- [Ex-accounting watchdog head to join Frasers board in corporate governance push](56f7b07f-d947-43b8-8555-73e60b2b2b8a.md) · *ft*
 - [Why Europe is a laggard in tech](d4fda2ec-91cd-4a13-a058-e6718ec38dd1.md) · *technology*
 - [Rishi Sunak under pressure to ease draconian new rules on rough sleeping](0247c181-3ecf-4e82-a853-91cd9b43429f.md) · *ft*
 - [Gorgeously lush musical Hadestown arrives in London’s West End — review](44054524-0af1-49ee-9983-4e963f73a5a9.md) · *ft*
@@ -106,11 +124,14 @@
 - [News updates from February 27: McKinsey touted its advice to Chinese government, EU parliament bars Amazon lobbyists](5452955e-2074-49dd-8dd4-d0570bcf95e8.md) · *ft*
 - [News updates from February 27: McKinsey touted its advice to Chinese government, EU parliament bars Amazon lobbyists](5667c0d1-c8f4-4d1b-8270-e4a9e93d510e.md) · *ft*
 - [News updates from February 27: McKinsey touted its advice to Chinese government, EU parliament bars Amazon lobbyists](6386bb81-11ab-4251-adb0-9f56dcf5a249.md) · *ft*
+- [News updates from February 27: McKinsey touted its advice to Chinese government, EU parliament bars Amazon lobbyists](63a122e7-cbc4-4a92-9d04-63c780c02986.md) · *ft*
 - [News updates from February 27: McKinsey touted its advice to Chinese government, EU parliament bars Amazon lobbyists](6ca78396-7935-4cf7-b6dd-ee7adaeb2057.md) · *ft*
 - [News updates from February 27: McKinsey touted its advice to Chinese government, EU parliament bars Amazon lobbyists](87b04b72-53b1-4488-8af0-64536b914da5.md) · *ft*
+- [News updates from February 27: McKinsey touted its advice to Chinese government, EU parliament bars Amazon lobbyists](88a2baba-c22c-40e6-8a8a-48c9bd185a24.md) · *ft*
 - [News updates from February 27: McKinsey touted its advice to Chinese government, EU parliament bars Amazon lobbyists](8c7a9740-55c5-4455-906d-ccc3584651e2.md) · *ft*
 - [News updates from February 27: McKinsey touted its advice to Chinese government, EU parliament bars Amazon lobbyists](9b781257-8a93-46a7-8ec9-531247f99bbe.md) · *ft*
 - [News updates from February 27: McKinsey touted its advice to Chinese government, EU parliament bars Amazon lobbyists](a599049b-2b6f-4d5f-ab64-d70dad525468.md) · *ft*
+- [News updates from February 27: McKinsey touted its advice to Chinese government, EU parliament bars Amazon lobbyists](ae1bbb33-f346-42a0-a083-425948efafd2.md) · *ft*
 - [News updates from February 27: McKinsey touted its advice to Chinese government, EU parliament bars Amazon lobbyists](af7ec45b-b963-4cb9-893b-ba240d501c32.md) · *ft*
 - [News updates from February 27: McKinsey touted its advice to Chinese government, EU parliament bars Amazon lobbyists](b8e1fda7-05ae-4d06-b358-def19a9679c9.md) · *ft*
 - [News updates from February 27: McKinsey touted its advice to Chinese government, EU parliament bars Amazon lobbyists](bb1b9052-f8c3-412f-b82c-8dd46393c0e2.md) · *ft*

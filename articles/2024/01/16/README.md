@@ -1,6 +1,6 @@
 # 2024-01-16
 
-166 articles · [January 2024](../README.md)
+167 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,630](61fb4808-bfd2-4feb-a673-9caa273816bf.md) · *ft*
 - [Letter: Let’s revamp economic policy across Whitehall](138ef942-b199-47a6-8585-037da96777cc.md) · *ft*
@@ -143,6 +143,7 @@
 - [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](93e2bb4e-642c-494d-9a8c-341909feaef2.md) · *ft*
 - [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](99970966-f070-45df-a995-1e19d11fe067.md) · *ft*
 - [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](9d6b0469-2553-4f4b-bfbf-fb3f68c8dda2.md) · *ft*
+- [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](a38c20cd-fd33-4083-a100-65a6fd6622bd.md) · *ft*
 - [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](a5142ab1-d9af-4561-b3ba-435ee948d819.md) · *ft*
 - [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](a7bbb469-3f6c-4639-8cef-45c764a38a50.md) · *ft*
 - [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](aa30c18c-1506-46ce-a0b5-3ffb71e001b4.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-02-23
 
-105 articles · [February 2024](../README.md)
+117 articles · [February 2024](../README.md)
 
 - [Letter: Climate change curiosity prompts this reader’s plea](d13d0827-dd47-4b8e-bb6f-1262faaa1dd1.md) · *ft*
 - [Letter: Governance is there to make capitalism palatable](9cecec98-1b4d-4c59-b856-afafa47ee22f.md) · *ft*
@@ -24,8 +24,10 @@
 - [Why an ‘Airbus of autos’ would not halt Europe’s EV collision](ad33f740-76bd-4fd2-9dc7-96e3e71b0e81.md) · *lex*
 - [Public service pensions are the elephant in the room](84c596d0-c192-4903-a228-abec6e938095.md) · *markets*
 - [Adnoc’s $30bn chemicals deal with Austria’s OMV stalls](54684609-4cd1-4761-b446-0c959be28fe4.md) · *markets*
+- [Transcript: Russia’s failed efforts to rebuild in Ukraine](15b71681-a683-403f-99a0-91d1b7e9acc3.md) · *ft*
 - [McKinsey-led think-tank advised China on policy that fed US tensions](15a3e8d9-6c57-422a-8eb8-35a3c24a50e3.md) · *ft*
 - [30 years late, I’ve finally made money in Japan](91d44e41-2d32-4ee5-9858-b7c5433dad88.md) · *markets* (equities)
+- [A second dose of Trump on trade would differ from the first](9b6b92b7-7884-4983-9286-fa5a97f1e076.md) · *ft*
 - [Klimt Landscapes, Neue Galerie review — lavish, superabundant scenes of nature](0598af43-1044-439b-a660-76e898231a21.md) · *ft*
 - [Testing AI’s mettle on metals pricing](45e075a5-f690-47ac-9db9-d0f1b74f8503.md) · *markets*
 - [Peter Blake: ‘I have mixed feelings about Sgt Pepper’](f3d8efaf-ac60-434c-a1c4-93aa9a004bbd.md) · *ft*
@@ -36,13 +38,16 @@
 - [Standard Chartered chief laments ‘crap’ stock price as profits jump](7bb64fbe-8746-4f4c-bf1d-d0a8a8aea387.md) · *markets* (equities)
 - [FTAV’s further reading](cfa39205-4347-4062-bf5d-2a181652a2ff.md) · *alphaville*
 - [Michael Mauboussin on increasing returns to scale](44a084b6-2c5f-4e87-b5cf-abeaddd82b76.md) · *unhedged*
+- [UK household energy bills to fall as Ofgem reduces price cap by 12%](ee6c7d3f-bc49-4f02-90a5-5012938a648d.md) · *ft*
 - [Israel unveils plan for complete postwar control of Gaza](063495e8-645c-4cec-8b8e-290fdc32044f.md) · *ft*
 - [Martha Wainwright’s Montreal](d9bd4cf0-e535-4055-82ec-bac5691485c9.md) · *ft*
+- [Gaza vote highlights security fears in parliament](00e44083-2dd1-4e26-b068-19b440dd8b0a.md) · *ft*
 - [Why everyone wants to dance with Léo Walk](9e363597-c8ae-44f1-a9ce-d9ae0c1e40c3.md) · *ft*
 - [The thrilling intensity of Lankum](52a3668d-c24a-459d-bd1c-efeaccda1a12.md) · *ft*
 - [Reddit wants its users’ money -- but not their input](2d180f72-a961-4a69-a9ea-e6a80422683b.md) · *lex* (technology)
 - [BASF extends cost cuts by €1bn as demand for chemicals falls](31f283b9-11db-4fc2-ae3c-23aa3cd664a3.md) · *ft*
 - [Stellantis gives 56% pay rise to chief Carlos Tavares](1910bade-d784-44b1-838e-6f22e2f40441.md) · *ft*
+- [BP employee’s husband pleads guilty to insider trading after overhearing deal calls](c921e4d0-f3ad-40fd-af15-6abd31335db8.md) · *markets*
 - [Bundesbank burns through more than €20bn to cover huge losses](36546ed0-c153-4747-bb56-bf89192e92da.md) · *ft*
 - [How to look like a maestro](516d62a0-5604-4a90-9f14-fbcd0ea0114d.md) · *ft*
 - [US landowners sue to force oil company clean-up of abandoned wells](00af1e5f-4120-4630-9053-d09296ad8d22.md) · *markets*
@@ -59,6 +64,9 @@
 - [FT Weekend Quiz: Radarange, Radiohead and Gertrude Jekyll](7760697e-f895-455a-b650-036bc2227535.md) · *ft*
 - [FT Weekend Magazine Crossword Number 679](29451865-7948-4d8e-9267-77e9d9b4b5a2.md) · *ft*
 - [Birth rate drops to new low in England and Wales](bd3d01b3-32a7-45d0-b06b-42e8eef70cfb.md) · *ft*
+- [Senegal leader Macky Sall vows to step down at end of his term in April](e50b07be-a835-4251-9e76-4b9d074a1ad8.md) · *ft*
+- [Building the new generation](ae367d13-d7f6-4745-a6fb-59c5f51d0221.md) · *markets*
+- [Joe Biden issues new sanctions against Russia in response to Alexei Navalny death](df8bc2cd-97ea-4379-b4c9-1af9e17f679d.md) · *ft*
 - [Outsourcer Serco ordered to stop using facial recognition to monitor staff](0da706ab-803f-430d-bea9-485962cbc201.md) · *technology*
 - [China’s Communist party toughens Taiwan rhetoric with call to ‘fight’ independence](28172cc1-b3b7-4a72-88b0-5a963d0ce823.md) · *ft*
 - [FTAV’s Friday charts quiz](6316c995-96cb-4751-8e46-2703392e469f.md) · *alphaville*
@@ -68,6 +76,7 @@
 - [Meet Besi — the European AI champion riding Nvidia’s coattails](ad798e3c-a78f-4a04-ad09-dc3c63216fdd.md) · *lex* (technology)
 - [China’s playbook no longer involves a big stimulus bazooka](23ed86f6-f3e6-4a12-b6e5-55145e30abe2.md) · *ft*
 - [Thomas Woldbye, the Dane now charting Heathrow’s future](b3078e96-8ee1-468c-b82f-9db39ab1cad1.md) · *ft*
+- [Seven in 10 Tory candidates are male, study shows](de28864d-bb66-4e38-a31b-6744fc9e2dab.md) · *ft*
 - [Germany legalises cannabis for personal use](f988130e-9f3d-4418-a824-cebf75885768.md) · *ft*
 - [The Lex Newsletter: Banks’ balance sheet wheeze raises regulatory questions](4f1d1276-c202-4ae3-9566-063b5e964313.md) · *markets* (lex)
 - [Junior doctors in England willing to consider lower pay rise this year, says union](00c3033a-6ab7-420f-8670-adf16f502d59.md) · *ft*
@@ -77,6 +86,8 @@
 - [Get to know orchids beyond the supermarket shelf](b56ad172-a20f-4a58-ba71-e4ebc77026ec.md) · *ft*
 - [Birmingham’s cuts are the price of political failure](86435072-0902-4027-a252-5f50a0c21b35.md) · *ft*
 - [How an ‘unflashy’ Swede made Relx a shareholder star](40a83987-03d3-4cb6-a2cf-fac129cf8876.md) · *ft*
+- [What comes next for embattled Commons Speaker Lindsay Hoyle?](b8aaf8bd-bdef-4043-8967-f9b92ca08601.md) · *ft*
+- [Red Sea crisis causes surge in container ship costs, warns CMA CGM](ff2453f3-267c-4d2d-8953-75eb922464e0.md) · *ft*
 - [Sabato De Sarno injects Gucci with new sex appeal](f5f453ff-dcba-4c2f-88f8-ba7052dcef54.md) · *ft*
 - [New UK worker visa rules to close system to employers in key shortage areas](f5cb23ef-b200-4d97-b6e0-8bf93c5e3683.md) · *ft*
 - [Directors’ Deals: Stand-in finance director cuts BAT stake](bdd65069-20dc-4838-a865-d659084091a6.md) · *equities*
@@ -90,6 +101,7 @@
 - [Yulia Navalnaya, Russia’s new opposition leader](7c501c5b-79c8-42ae-8190-94d7eeeeb9bb.md) · *ft*
 - [Europe’s ‘Granolas’ fuel record stock market surge](b87e7bd6-b2be-43ca-bf03-a221383a8a92.md) · *equities*
 - [Letter: Soho House’s failure to turn a profit works for me](d7a34b56-9b54-40fd-8891-0b0bec6ce3ea.md) · *ft*
+- [Letter: Punk band’s birth pangs struck a discordant note](991a5a1f-a2f1-4b1b-90b7-0eb3450fb8e5.md) · *ft*
 - [Letter: A community forgotten by Canary Wharf’s architect](0407eb2c-1e59-4bc1-bfe4-052b7795afee.md) · *ft*
 - [Letter: Remembering that Marx quote, Groucho not Karl](dc92ee58-e9e0-4dc8-88bf-14e5a8d3ece3.md) · *ft*
 - [Letter: Just imagine if Proust had access to a word processor](53f9dc1a-8240-4ffd-84b0-0ef9e2f766ca.md) · *ft*

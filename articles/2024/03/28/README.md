@@ -1,13 +1,23 @@
 # 2024-03-28
 
-50 articles · [March 2024](../README.md)
+83 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,692](a8a057be-1751-4bcc-a562-5bccfa3a26b8.md) · *ft*
+- [Letter: No surprise unions back New York State’s debt plan](3b3c5690-31ab-455e-84de-8d808704fc55.md) · *ft*
+- [Letter: Subjecting Basel rules to a bit of cost-benefit analysis](6fe49363-3226-4aee-8632-e4465c849d63.md) · *ft*
 - [Letter: It can be a lucrative mug’s game to predict the future](a5fc0423-cb8f-49ac-ac0a-304ee5fa712f.md) · *ft*
+- [Brexit red tape costs Scottish salmon producers millions, says trade body](0f88f85a-9a80-4866-a9cb-5401e1d81d42.md) · *ft*
 - [Letter: A mischievous letter from a respected diplomat](1cdf08b8-842c-42b0-ac57-ec9d0ae65dea.md) · *ft*
 - [Letter: Insurers and banks don’t fail due to lack of capital](971040ce-6f64-48f2-8d46-14453ba13084.md) · *ft*
+- [Letter: There’s no silver bullet that can solve England’s housing crisis](c42ff056-7dc0-4735-9173-c999dc14aab7.md) · *ft*
+- [Fate of Byju’s founder rests with Indian court as investors try to oust edtech chief](49b41be4-0dac-4971-8ebb-358a13016ce5.md) · *technology*
 - [Why good news for Japan may be bad news for hedge funds](9422234f-a357-4486-b395-80ddc07153a2.md) · *equities*
+- [$75,000 for a baby? South Korean businesses float incentives as demographic crisis looms](bd481991-959b-46ba-98f0-a5d323d4d15c.md) · *ft*
 - [EU hits roadblocks in reaching green milestone as elections loom](b9e7e292-8ac6-45c9-8098-8318ddb83256.md) · *ft*
+- [Is Europe battle-ready?](f3e0aec2-882c-4350-be32-9f978a0a5ae2.md) · *ft*
+- [OpenAI’s app store draws investors and students seeking artificial aids](7ca691f9-e4c7-46e8-bbc2-fe95464934f8.md) · *technology*
+- [BlackRock rolls out its first active equity ETFs in Europe](c0e2f9a7-5ab6-4d8c-b440-b6097fa46681.md) · *markets*
+- [High mood but slower sales at Art Basel Hong Kong](5201e6fb-ac08-4669-8cf6-86f2eda15e1c.md) · *ft*
 - [The retro-deliciousness of the devilled egg](3fee1571-be9f-4068-8d24-8546da2128ec.md) · *ft*
 - [Traders bet US election will unsettle market calm](36335b77-6b3d-4141-82af-5c360ea79648.md) · *equities*
 - [The world’s broken market for medicines](6143300d-d11a-4b2f-898c-87c5dd0ff6ce.md) · *ft*
@@ -15,18 +25,31 @@
 - [Severe weather is hurting homeowners — but not reinsurers](410c0cee-0b01-4a4a-95f0-00f8c8475e30.md) · *lex*
 - [Sydney’s waterfront homes ride the crest of an expensive wave](2ce194f1-cf8b-4e88-8ffc-e23a5ec5f0d3.md) · *ft*
 - [For young people, the job search has never been so miserable](4b16c325-8758-4b90-bdb5-15536b401606.md) · *technology*
+- [Investors bet an election win by Narendra Modi will extend India’s stock market boom](b063ddcd-894f-4e10-a880-0aefd688c5e1.md) · *markets* (equities)
+- [Ischia — in the footsteps of Elena Ferrante](b2c8dcc3-4385-45c3-81ed-102755a1686e.md) · *ft*
+- [Military briefing: Ukraine digs deep as Russians advance](b5b1b3d7-ca51-482a-a028-45a81816559a.md) · *ft*
+- [Need to Know: A well-written will makes life easier for your family](e7047c1e-feee-440b-b752-e92b3a7ed42a.md) · *ft*
+- [Apollo’s expense scandal gets another day in court](285ab89b-d719-4c72-8cbb-2d2995b8e99e.md) · *markets*
 - [Haiti has good reason not to trust the international community](fe55d71b-9cdd-4bc8-9fda-65a465889254.md) · *ft*
 - [BoE rate-setter warns against rushing to cut interest rates](4c74176d-af57-4fd5-a3c5-c757b6da53cd.md) · *ft*
 - [A new day dawns for the yen](19619616-f9db-43ad-92b3-a6d7062840dc.md) · *equities*
 - [Blockbuster M&A deals more than double in first quarter](2cd43668-7d52-44a6-a8a0-58325736c727.md) · *ft*
 - [Transcript: Is Europe battle-ready?](8ceba441-fdb9-493c-ac29-38e0cfcfdf7f.md) · *ft*
+- [Transcript: A new day dawns for the yen](f857d6da-5f38-424b-b343-884691ad76fc.md) · *ft*
+- [How Portugal’s surging far right is already flexing its muscles](9e996e1c-5346-4b2f-8b7f-6c09a21627d3.md) · *ft*
 - [Is ChatGPT good at day trading? Probably not](0608b6a0-f586-430c-9e68-a177c544435a.md) · *alphaville*
+- [FTAV’s further reading](d5e7988b-989a-4b98-b228-b457719fe5a8.md) · *alphaville*
 - [Valuing Reddit, take 2](9addbfc8-24cc-415a-9f90-d108b543615b.md) · *unhedged* (markets, technology)
+- [Thames Water shareholders signal readiness to take £5bn hit](be156e80-e583-4ebf-9492-bc6bdb5bf1be.md) · *ft*
 - [China’s telcos dial it back and south-east Asia’s green shift slows](2923bf77-725b-4947-a230-f588b8802789.md) · *technology*
 - [Xi Jinping lieutenant calls for Asia to ‘jointly’ manage its own security](98b07ca2-0b0b-4d15-8ebc-9be765e76796.md) · *ft*
 - [Bleak Tory mood enlivens talk of summer election and confidence vote](e7260114-0386-4e2a-b253-84a9ff5568ff.md) · *ft*
+- [Donald Trump aims to outraise Biden-Obama event with $33mn fundraiser](c0beab14-51f4-4672-bcd2-a3a93a75e7bf.md) · *ft*
 - [FTAV’s Friday charts quiz (Thursday edition)](62f25760-b789-43da-b488-0835aaca56f2.md) · *alphaville*
+- [FirstFT: Global M&A drought ends as blockbuster deals double in first quarter](cd88a9bd-4837-4ebc-aaa3-3f178b3dde73.md) · *ft*
+- [Donia, London: Fantastic Filipino food in the most soul-sucking part of the city — review](5395da35-8470-4ff2-9044-09a6713eb9bb.md) · *ft*
 - [‘Buy yourself a damn diamond.’ The jewellery disruptors speak](a4a9ff76-e1b2-4d8b-abce-6d98a492c554.md) · *ft*
+- [Where does the ECB go next?](e62d216c-d76c-4f63-a4e8-1830598c7d64.md) · *ft*
 - [Drift film review — a remarkable performance from Cynthia Erivo](8c10bd13-1fa4-41a6-b791-352501819b6d.md) · *ft*
 - [Caledonian Road — Andrew O’Hagan’s state-of-Britain novel](6ea0afce-f9d8-4f8a-852a-ffb1bccc7621.md) · *ft*
 - [Disco Boy film review — punchy French Foreign Legion drama from Giacomo Abbruzzese](39615d79-54d2-4b3e-90ea-ea177379fc77.md) · *ft*
@@ -35,17 +58,27 @@
 - [Teesside body faces potential £4mn legal bill after losing access case](66e5ab3c-8a56-4822-84b8-528f7b081b44.md) · *ft*
 - [The Eastern Front by Nick Lloyd — truth bombs](8e29eba7-a91a-40a6-a5e5-47369a7c70eb.md) · *ft*
 - [Crypto group Copper launches review after ‘embarrassing’ sushi party](a2c9c0cf-ae1a-424e-ac36-1977ce2b7f25.md) · *markets*
+- [China’s property turmoil hits midsized bank Everbright](a76ae0b0-9275-4804-9bb1-d835f983f3d6.md) · *ft*
 - [The US scourge of venue shopping](a33d49aa-de2c-46e3-aef9-8bf914c3b842.md) · *alphaville*
+- [Lloyd’s of London attracts biggest ‘Names’ syndicate since 1990s](c296b3f4-0e6b-427d-b2c1-7e9ccf4d8761.md) · *ft*
 - [How the US Supreme Court’s abortion pill case will affect the 2024 election](23625808-9792-4399-82c4-421859814cc3.md) · *ft*
+- [Britain’s China conundrum](c9e7d950-40d7-4a3c-a6a3-c8d24e7748e8.md) · *ft*
 - [The Sisyphean struggles of Africa’s aspirant middle class](6b6cea74-523a-47b4-99e7-8564bb1b130f.md) · *ft*
+- [My radical plan for The Garrick Club](fdbc56ea-5787-4396-8ac7-c10de0043312.md) · *ft*
 - [3 Shades of Blue — the jazz geniuses of mid-century America](2433ca57-efb1-4f81-97d1-bf30e1d517c0.md) · *ft*
 - [Thames Water enters its end game](c8e3973b-533b-46b8-869b-a79a5ded4e48.md) · *lex*
 - [Big ships, big problems](8e38759f-791c-4b27-9fc2-25ca02a8f4c7.md) · *alphaville*
 - [Seventeen killed on deadliest day of Israel-Hizbollah conflict](885fac1b-eb46-4c5c-9c82-571e238eee78.md) · *ft*
+- [Valentino appoints ex-Gucci designer Alessandro Michele as creative director](e2f4fd47-5318-488b-9f79-a09633bf1dc6.md) · *ft*
 - [FTX founder Sam Bankman-Fried sentenced to 25 years in prison for fraud](e4528411-eb3c-4fdc-8ebd-4132149b1924.md) · *markets*
+- [US High School Economics class: Rare protests break out in Cuba amid electricity and food shortages](b5009cb8-a807-4509-828c-5ec204c44f26.md) · *ft*
+- [Ministers move to delay end of ‘no fault’ evictions in England](d503c960-bdce-4348-aae3-cd744af4874a.md) · *ft*
 - [Crypto lobbyists are on manoeuvres — and we should be worried](63ad2147-0aa7-4e28-9cf5-6ce3ce7a2b0c.md) · *gillian-tett*
 - [The uncomfortable truth on EU trade for Labour](e7ef55db-0421-4575-8b49-2626a04e54d0.md) · *ft*
 - [UK to cut stock settlement times from 2027](10f3716b-11cc-4912-93c6-9a28ef752252.md) · *equities*
+- [AI boom broadens out across Wall Street](d91c9cd4-889c-4810-94ba-08b87a8397ef.md) · *technology*
+- [Top UN court orders Israel to ensure more aid reaches Gaza](40d70b23-a88f-4cab-a730-af2ae3accbcf.md) · *ft*
+- [Transcript: Britain’s China conundrum](d998b5b2-84b2-40b9-b298-3f509f68c487.md) · *ft*
 - [Wall Street bets on Reddit](5e57722e-aa3e-4980-aadf-7e6df8cd78c9.md) · *ft*
 - [Transcript: Wall Street bets on Reddit](3127835f-743d-4721-aa45-1dde7c33aa66.md) · *ft*
 - [AI boom drives global stock markets to best first quarter in 5 years](1f471c88-d49f-4a52-8619-cc5c0c506008.md) · *equities*

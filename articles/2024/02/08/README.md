@@ -1,14 +1,16 @@
 # 2024-02-08
 
-150 articles · [February 2024](../README.md)
+152 articles · [February 2024](../README.md)
 
 - [Letter: Defla­tion warn­ing](94f07a58-2227-4ef9-819f-05d90d9159f4.md) · *ft*
 - [FT Crossword: Number 17,650](e15f0804-eb42-4c9f-92b4-0144c492a137.md) · *ft*
 - [US appeals court rejects Donald Trump's plea for presidential immunity](c932223b-edf8-4649-9f0a-a249e28dc788.md) · *ft*
 - [Five stars for The Hills of California, a magnificent new play from Jez Butterworth — review](e78cc386-2bb5-416b-bd81-a80a69025573.md) · *ft*
 - [Hong Kong’s Messi backlash says more about digital fandom than football](af81d3aa-1824-49db-b5eb-5e5bdc80a7b7.md) · *technology*
+- [UK jobs market slows in sign inflation pressures are easing](f58e5343-cd2a-4125-87a0-61c47e3a7012.md) · *ft*
 - [UK estate agents see house sales and demand rise for first time since 2022](149c0d5e-2e53-47a4-b0b9-67d78b43083a.md) · *ft*
 - [UK business department ‘hampered’ inquiry into regulators, say Lords](19e3b924-74b9-4f3c-9741-5006633c54a0.md) · *markets*
+- [Letter: ‘Pro­gress­ive mum lit’ is a bet­ter descrip­tion](f284b2a8-a190-4745-9916-d1bc15ec5b2a.md) · *ft*
 - [Letter: Ofcom’s Royal Mail plan will not deliver the goods](49d93ae3-1b6c-453f-a58f-006fee66ee52.md) · *ft*
 - [Letter: Tor­ies struggle to con­vince voters their film deserves a sequel](2578093a-82b3-46af-9afb-7e768871ed30.md) · *ft*
 - [China’s prices fall at fastest rate in 15 years as economy battles deflation](14b056b2-ab71-4f32-b829-9493c4bfd650.md) · *ft*

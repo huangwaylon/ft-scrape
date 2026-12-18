@@ -1,7 +1,8 @@
 # 2024-03-01
 
-103 articles · [March 2024](../README.md)
+126 articles · [March 2024](../README.md)
 
+- [Letter: Industry needs no excuse to go slow on net zero](3ac3402c-f10d-4003-9606-11c403ceb733.md) · *ft*
 - [FT Crossword: Number 17,669](45af44b7-0ee0-4263-ac1d-5938e1a35571.md) · *ft*
 - [Letter: Not my idea of redistribution](1faf49cc-614e-4e66-bd37-b129b77c1312.md) · *ft*
 - [Letter: Mondelez indifference on Russia is tin-eared](2c73b8f2-95c3-4e75-a46d-93316b4ab4bf.md) · *ft*
@@ -14,6 +15,7 @@
 - [Vanguard says chief Tim Buckley will leave $9tn asset manager this year](2abebae7-59d8-40ee-b239-26a6d911de57.md) · *markets*
 - [Boeing to pay $51mn US penalty over arms export violations](f50d0295-74db-42df-ac05-9699ef38635f.md) · *ft*
 - [Joe Biden and Donald Trump berate each other over border in rival Texas visits](b2865dac-1e0d-4ef4-ba42-2bbb41abd23f.md) · *ft*
+- [China’s economy suffers blow as factory activity slows](abac9965-0414-4537-8e29-2b49fdf12593.md) · *ft*
 - [George Galloway wins divisive Rochdale by-election](5c0b4fdb-c93d-4182-9b6a-3d4ce930ae41.md) · *ft*
 - [Culture chat: ‘The Taste of Things’, starring Juliette Binoche](8250f415-686d-4f51-bbbf-904168a36eb0.md) · *ft*
 - [ETF industry observers advise caution when adjusting portfolios](cf32dd2d-aa9b-4122-906c-e760cae6d25c.md) · *markets* (equities)
@@ -23,6 +25,8 @@
 - [People aren’t going to the movies. Can Dune sequel change that?](d9046ed1-cdcf-445d-893b-e53c66e18238.md) · *technology*
 - [If you have to call a tax cut ‘smart’, it probably isn’t](2a1312f6-a8f8-4080-9439-e8cf1ce3289c.md) · *ft*
 - [Zara returns to Ukraine following 2-year closure](197e3b4c-f5c3-4e9e-8caa-8b3818121176.md) · *ft*
+- [Tropical Modernism at the V&A — the architects who built a postcolonial future](2c98e465-8041-4413-b983-62066f8a1312.md) · *ft*
+- [Formula One’s growing pains](2137be74-7f46-4fba-a772-954c289f5006.md) · *ft*
 - [He made millions betting against economic recovery. Now he wants to fix things](4062baa4-1eb6-4f49-ac45-8a36a760fd24.md) · *ft*
 - [Lab monkey prices plunge in China as drug research slows](1df26ebe-c600-408a-b21b-cb58eb03593e.md) · *ft*
 - [Beware the home removals scammers and cowboys](d88038f0-e090-4017-9f8d-909af1db34d8.md) · *ft*
@@ -32,8 +36,13 @@
 - [Far-right former football pundit shakes up Portugal](25221a34-8234-45dd-9234-ac04ecff592d.md) · *ft*
 - [Poor Things co-production designer Shona Heath talks taste](ad1c9eed-a205-43e8-91c1-7ce44eabc122.md) · *ft*
 - [Cobalt market stung by record oversupply](e6f131c8-4945-45f9-84ad-18eec58df0d9.md) · *markets*
+- [The alternate universe in which Tottenham are top](130fd326-fa5a-4af6-baff-e97f9ea33bcd.md) · *ft*
+- [Tiger Global readies for new private bets](e73f30ac-522d-4d88-91e5-d332414ee3d0.md) · *ft*
 - [Apple faces the most disruptive threat it has seen in the iPhone era](e5936e3d-49b6-4b3c-a5fb-27f3371c5934.md) · *technology*
+- [Transcript: Formula One’s road map to success](5c1a8c2b-81f3-42bf-8c9c-838a84026638.md) · *ft*
+- [Formula One’s road map to success](09133163-7015-4798-bd8a-b110a87a5e20.md) · *ft*
 - [FTAV’s further reading](6aaacbf4-1c24-4cdf-ac81-32cb980d0641.md) · *alphaville* (technology)
+- [Emissions reach record high despite growth in clean energy, IEA says](d3944463-19a1-4f08-bdfd-f3d69f846ccb.md) · *markets*
 - [Smackdown vs raw honey: a sticky situation](c3c59e65-8f0a-4416-9dd4-fb0ff5ada59c.md) · *alphaville*
 - [Adam Posen: ‘We overlooked how resilient people are’](ef923a9b-a71a-4d26-b519-836b332b2ab3.md) · *unhedged*
 - [UK house prices post first annual increase in more than a year](dd1579f4-409d-4cba-bc61-4c9468158da4.md) · *ft*
@@ -42,6 +51,7 @@
 - [Chancellor urged to compensate infected blood victims in UK Budget](182425d9-50ad-4d7c-a487-9ddf1c8ba0ba.md) · *ft*
 - [ITV sells stake in US streaming service to BBC Studios in £235mn deal](78cc56e0-f27d-441e-ab63-8f776effeed5.md) · *ft*
 - [For the Brandolini dynasty, beauty begins with their nonna](c8d09172-a067-438a-8681-2885864a19b8.md) · *ft*
+- [What George Galloway’s sweeping win in Rochdale says](3a831861-9a36-4945-a050-702daca4223f.md) · *ft*
 - [Rightmove profits rise as estate agents pay more to shift homes in downturn](96836e51-1291-4935-9a08-d83399fc0a6c.md) · *ft*
 - [Elon Musk sues OpenAI and Sam Altman for breach of contract](6a4cfcd6-b39d-46bb-b40a-2ace23682996.md) · *technology*
 - [Eurozone inflation slows to 2.6% in February](25958fcd-14ed-4aa3-8931-5773871fcff8.md) · *ft*
@@ -53,6 +63,7 @@
 - [Long-standing Swiss central bank chief Thomas Jordan resigns](f79ba4fc-1586-479c-bbe8-de045dcf3768.md) · *ft*
 - [M&S wins legal challenge against government over Oxford Street store](d91f34f8-50bb-47d4-a4bc-ffe1835b8e69.md) · *ft*
 - [South Africa’s MTN warns of 90% hit to profits from naira devaluation](1693d481-1b87-4134-974a-3e9625403790.md) · *markets*
+- [The true economic consequences of Liz Truss](18eedb62-a5c7-496e-9e8e-c6273f217fdb.md) · *ft*
 - [Actor Ray Winstone: ‘My whole career is down to getting expelled’](40f2794c-cb00-4df5-b2a4-4b76ca82eb80.md) · *ft*
 - [FT Weekend Quiz: Queen of Carthage, ‘The Importance of Being Earnest’ and Sacré-Coeur](b6653dae-9248-44fe-afc4-c8ccde1dd2c0.md) · *ft*
 - [FT Weekend Magazine Crossword Number 680](21f1d7df-4ff7-4be3-905a-d077b92d8f13.md) · *ft*
@@ -61,9 +72,11 @@
 - [For blight-free topiary, think outside box hedge](1333323e-6e51-49fa-84da-e7b1bf2708a4.md) · *ft*
 - [Former Credit Suisse wealth head leaves UBS](1b643bbe-248e-4559-ae6c-e6bd17a19d94.md) · *ft*
 - [Bitcoin is back with one eye on record high](252d2318-1add-4284-ad7c-e0c3162d7a87.md) · *markets*
+- [Have western brands that stayed in Russia made the right call after all?](d0a51a3e-72b3-4f08-b2d9-eb3db508b262.md) · *ft*
 - [Norway wealth fund sells Jardine stake over Indonesia gold mine worries](480ccd42-0641-4e3a-9d5a-8f9e03fe07b7.md) · *ft*
 - [Dimitris Papaioannou, Sadler’s Wells review — little dance but octopuses and nudity to spare](b2e43c0e-5110-472b-a508-3d83ba55daca.md) · *ft*
 - [Bryn Terfel’s Flying Dutchman is a character of tragic dimensions — review](1ee2bd56-815d-4ff7-bc02-b0f660270cd6.md) · *ft*
+- [Galloway victory points to frustration with UK political establishment](18262972-f121-4fad-a6d6-ca5875695a9a.md) · *ft*
 - [Red Bull turmoil is ‘damaging’ F1, says boss of governing body](53efb813-affc-4ccc-8c33-b1ffdc08b496.md) · *ft*
 - [Why bitcoin’s price could still tumble](434cde20-820c-4001-83d0-c7ea802cc45c.md) · *markets* (lex)
 - [Carbon markets: not for the faint-hearted](b2ac25f4-1366-4904-9366-81d9c5b06d4b.md) · *markets*
@@ -75,8 +88,11 @@
 - [New Chloé designer goes back to the Seventies](071e7f77-66e6-4272-acfb-337c16af217b.md) · *ft*
 - [The JPMorgan banker tasked with reviving Citi’s investment bank](ac417654-5672-4aaf-bd72-33bd5fe65bcd.md) · *ft*
 - [The Lex Newsletter: Taking stock in UK audit](caa4a837-6ace-4555-ad14-5cb613c14ec8.md) · *lex*
+- [Investors left in the dark after US companies fail to file on time](3d7b4bb4-8fab-41bd-b5ce-108f5fb995ad.md) · *markets*
 - [Labour’s worst nightmare?](fcd4881e-c30e-4fc1-87ac-b3d308055d6b.md) · *ft*
 - [Bring your dinner to boiling point](8a67a183-5344-449f-9285-7e49fe487c08.md) · *ft*
+- [Six essential plants for the beginning gardener](712128fe-0cea-4e86-99b8-7eabec80964a.md) · *ft*
+- [UK trade volumes suffer record five-year decline](6d044f4b-18a8-4987-b39e-804778a85747.md) · *ft*
 - [Apple reverses course on plan to cut off ‘progressive web apps’ in EU](6e33cacc-3f92-43f2-a1ad-ca860fb553f0.md) · *technology*
 - [Famine was stalking Gaza — then an aid convoy turned to deadly chaos](0cdf345a-0966-4be0-9d90-17ca38aa512f.md) · *ft*
 - [Can stock pickers fight the rise of passive investors?](32a57a60-cf6a-42a0-9d94-ce20fddbd183.md) · *markets* (ft-view)
@@ -84,20 +100,27 @@
 - [Investors’ Chronicle: Kitwave, Aston Martin Lagonda, Taylor Wimpey](c6366579-582e-4dbb-bae1-6eec018383d4.md) · *ft*
 - [Directors’ Deals: BT’s new chief builds stake](6dc91334-f696-4f1d-8069-28af7011a8bd.md) · *ft*
 - [Ben and Imo review — Mark Ravenhill’s play brings together two musical geniuses](a1f75a62-2542-4753-b10e-684233f24c0f.md) · *ft*
+- [Inflation eases in the US and eurozone raising hopes of rate cuts](9af67a81-83f7-4954-9fe9-2db1ea5e8410.md) · *ft*
 - [Rishi Sunak could use Budget to call snap May UK election, warns Labour](21bf5bcb-ab23-43b7-ba10-1501e414543c.md) · *ft*
 - [Why the cost of chocolate will keep rising](4ea3116d-6a55-4d14-8a47-8988209dc1e5.md) · *markets*
 - [Sunak takes aim at extremism ‘at home trying to tear us apart’](e90f4b74-58ab-4f4d-935a-06d578b4e39c.md) · *ft*
+- [Gunvor to pay more than $660mn to resolve US corruption case](bb63853b-1e30-4c49-9b3c-cb01d1432071.md) · *markets*
 - [Here’s your chance to not buy a painting](c6ca10ee-72cc-4f2d-8a89-09167f79b83d.md) · *alphaville*
+- [US begins Gaza aid airdrops after Joe Biden rebukes Israel](c36c0386-8acb-48bc-a84b-8dfa636d00b4.md) · *ft*
 - [Letter: Some coded humour in the fashion spread, surely?](0377e3d1-8451-4e16-941f-cb9aca602052.md) · *ft*
 - [Letter: Exemplary ruthlessness was the making of a poet](e3c3bf71-9ffa-443a-9b63-e1b86f876cf8.md) · *ft*
 - [Letter: Biscoff — another regrettable Belgian product rebrand](b2f03a75-8d3c-45d9-a162-9e6e30473226.md) · *ft*
+- [Letter: Time US proved it’s more than a fair-weather friend](465feae0-2d00-487f-84e9-a0a0890b9c38.md) · *ft*
 - [Letter: Misleading claims get a Brummie’s blood boiling](49da6aeb-ad2e-48fe-9dcf-ca1d683a441a.md) · *ft*
 - [Letter: Labour’s divisive red meat policy on private schools](65e53066-d6f7-41df-a43f-c154d89e8672.md) · *ft*
 - [Letter: ‘Fewer is better’ is my answer to the climate crisis](17bf5340-efc5-48f6-aaab-94705b153088.md) · *ft*
+- [Letter: Orwell’s pellucid prose is still worth reading](c8554d9a-adca-43b9-983b-d5631e054480.md) · *ft*
+- [Letter: African cocoa farmers will have the last laugh](945fc177-29b1-4c41-a26b-5016ef292dfb.md) · *ft*
 - [Letter: Ineos boss may find Premier League success elusive](75cd02f5-7efb-4af8-8791-e49d5f9d06aa.md) · *ft*
 - [Correction: Jeff Greene](f85e8b34-8763-4d48-9646-15b5a3776cb9.md) · *ft*
 - [AI boom makes Nvidia third US stock to close above $2tn valuation](fd9d3719-31af-4d7c-9eb3-fce801e213fc.md) · *markets* (equities, technology)
 - [Stephen Schwarzman given honorary British knighthood](882aee55-a7c7-4aca-9446-b9738eb52b4e.md) · *ft*
+- [Boeing in talks to acquire fuselage supplier Spirit AeroSystems](e3200e8d-ec3c-4b3d-93c5-56767f0c564f.md) · *ft*
 - [Is it right to publish Gabriel García Márquez’s last novel?](bc9051c2-6c46-4db2-940c-e89555341b53.md) · *ft*
 - [Help, I’m addicted to wealth porn](1869e1e6-89b7-4edc-9362-9ff59dfc3d7d.md) · *ft*
 - [Climbing can tell us much about stock market peaks](55409548-ff25-46f2-b72c-78384bd8501b.md) · *equities*

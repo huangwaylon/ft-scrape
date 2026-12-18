@@ -1,10 +1,11 @@
 # 2024-03-19
 
-80 articles · [March 2024](../README.md)
+92 articles · [March 2024](../README.md)
 
 - [India’s painful venture capital crunch](6c792aeb-03e5-48ca-917c-81d278f90185.md) · *equities*
 - [FT Crossword: Number 17,684](8aa3d24c-cc50-470a-b9cc-5de5ce7a4644.md) · *ft*
 - [Letter: Who consigned China’s millions to poverty?](92660b04-41de-4bc3-a7cf-00b62ccff1a5.md) · *ft*
+- [Letter: Private school porridge — it put me off for life](5ac23415-94bd-4c2e-84e9-7f1e4f2931e4.md) · *ft*
 - [Correction: Office for Budget Respons­ib­il­ity](0cb0c83a-0a30-4b63-afe1-63e6c0547072.md) · *ft*
 - [Abu Dhabi fund offers to buy out investors fleeing China private equity](bf7d1ce3-062f-4367-9451-1256bc8b1fdb.md) · *markets*
 - [EU electricity carbon tax will hit net zero targets and consumers, industry says](f3770570-e6ed-4819-84b6-469a34e168bf.md) · *ft*
@@ -15,6 +16,7 @@
 - [Kahoot appoints ex-BT chief Gavin Patterson as chair](c9b7c47a-783e-474f-9ee6-4a135d22b087.md) · *technology*
 - [Sport and the city: where to run, cycle, swim and more in Rome](18c3e8d1-22b8-4472-9788-ce9602271a19.md) · *ft*
 - [This Nowruz, Iran is dancing between tradition and modernity](707e8d9a-4774-41cc-99c7-d075b763623b.md) · *ft*
+- [EU to impose tariffs on Russian grain](438dce75-98d4-4850-ba13-878de1614e03.md) · *markets*
 - [Threat of regional war intensifies as DR Congo rebels close in on Goma](8aa1d210-f593-4558-9cd0-8048b01b64f0.md) · *ft*
 - [TikTok videos vs weapons: defence sector needs priority access to power, says Nordic boss](dfa3baff-d0c6-4866-a92a-20371c869aa4.md) · *ft*
 - [Vested interests must not block the EU’s capital markets union](f1270cc3-eb3d-4e8b-a2d7-264aeab51c6d.md) · *markets*
@@ -30,6 +32,7 @@
 - [Diageo to appoint former senior UK civil servant as chair](b6944f23-0b6c-4589-818e-38228116338f.md) · *ft*
 - [Bank of Japan’s historic shift will boost local lenders](f02f3a0b-f76a-45e7-aa2e-51f6087b6432.md) · *lex*
 - [Invesco wants to use generative AI to cut costs but not yet pick stocks](5ad52c6c-a76e-485f-b721-6cffc4f50008.md) · *markets*
+- [Close Brothers launches £400mn capital plan in response to car finance probe](1b2020d1-d9a9-4a79-aa8b-5ec7044d9182.md) · *markets*
 - [Rwanda scheme: Sunak clings to false hope](69543524-eb29-4344-9e5c-d91a7cde6561.md) · *ft*
 - [Index providers are massively dull — and massively profitable](5d63d702-8ad1-4387-8642-0f7353d4315e.md) · *alphaville*
 - [Calpers to invest more than $30bn in private markets](57eb4fa4-16d5-43aa-bdee-2ffec736b31d.md) · *markets*
@@ -41,10 +44,12 @@
 - [The rebirth of Port Ellen whisky](32e1d8ac-1983-4513-8dcd-b6784029f3b7.md) · *ft*
 - [Tesco to change Clubcard logo after losing case to Lidl](e781148a-6091-494a-aead-3e1683200ee4.md) · *ft*
 - [The Mike Lynch storybook](1217d931-dc90-40e4-8437-0ba81b2c11c5.md) · *alphaville*
+- [Conservative party fined £10,750 over non-cash donations](24361329-f271-4a8d-a7ed-630aa29c4afd.md) · *ft*
 - [World on ‘red alert’ after heat records smashed in 2023, UN agency says](b2c6d439-de84-46aa-a57e-db64a959e4cd.md) · *ft*
 - [John Mayer live at London’s O2 Arena — angst, heartbreak and syrup](4299a4dc-0863-4ed5-8fa6-e0c6df8b69d4.md) · *ft*
 - [Germany announces €500mn package to bolster Ukraine’s artillery stocks](cf47c5f8-1a62-427a-a673-ead1c214c687.md) · *ft*
 - [Donald Trump claims he may need ‘fire sale’ to pay $464mn fraud judgment](4ae7d4ab-635e-4087-bede-55c469fa18f4.md) · *ft*
+- [Benjamin Netanyahu insists ground troops will enter Rafah despite US opposition](308d5949-2ae1-4e86-839b-9cf14c260a89.md) · *ft*
 - [The golden age of corporate pizza consumption transparency may be over](d517596c-9b78-4ca4-9f77-b34541723521.md) · *alphaville*
 - [Google DeepMind unveils AI football tactics coach honed with Liverpool](e5a64dd3-7fe0-4db4-9f65-6f7517c2c573.md) · *technology*
 - [Brazil police recommend criminal charges against ex-president Jair Bolsonaro](bbacb76f-8e5f-486a-9c24-d4bd9ed5bdd7.md) · *ft*
@@ -52,11 +57,14 @@
 - [Microsoft hires DeepMind co-founder Mustafa Suleyman to run new consumer AI unit](5feedf3a-ff7a-4c89-9b1d-f9b48834ff4c.md) · *technology*
 - [Palm Royale TV review — lavish high-society satire debuts on Apple TV+ with starry cast](af8fbc4f-4c1b-485e-9057-91ff786a15ef.md) · *ft*
 - [Rachel Reeves pledges to borrow only to invest under Labour fiscal rules](9191853c-6844-419d-b729-9051f88cc0c3.md) · *ft*
+- [Donald Trump’s betrayal of Ukraine](0d3b1d88-7993-4240-bbef-e523194832b1.md) · *martin-wolf*
+- [Jeremy Hunt hints at October date for UK general election](60a6db33-1ebd-4f21-ba9d-37640b5af611.md) · *ft*
 - [The contrasting tales of TikTok and Nippon Steel](ce5a78ad-20e5-42c8-9ab1-b1abfe55cb23.md) · *ft-view*
 - [Gucci owner Kering’s shares tumble 12% on profit warning](966d821b-8d3e-415c-bb29-d54f6990bf86.md) · *ft*
 - [Audi looks at EV manufacturing in US to expand market share](23c90105-3754-46f7-8e0b-9f1359736f44.md) · *ft*
 - [Listener mailbag with the Unhedged podcast](6104836e-0621-4f69-898c-42a95d6abb5b.md) · *markets* (equities, technology)
 - [Transcript: Listener questions](ae3d0718-b2b6-446d-9a1a-3c573b3ae275.md) · *ft*
+- [Transcript: No schedule, no meetings — are ‘working hours’ history?](2ba8fcaf-c505-469b-ab8d-055f111661b2.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](0582e985-5ade-4958-96d4-694e936c08d3.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](170e38b9-0c35-4582-8a26-d5152d7a88c3.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](19b287c7-3622-4a95-9a3e-cfdc4e26bcb1.md) · *ft*
@@ -67,6 +75,8 @@
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](54c0c85b-1fe4-422f-b0f5-1fceae84a195.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](57e963c0-2d6a-4a43-b6c3-f89e99ea8bee.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](67add51d-7504-4159-a4e6-5359b2c16e23.md) · *ft*
+- [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](70db49e3-d6f9-42f3-9f6d-09fac8e3a3c9.md) · *ft*
+- [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](727a4875-f0c4-4f1a-b5d2-a63d62a817d6.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](7ef4f39d-b13d-49b8-8129-f919cc983d91.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](871cc339-e2f4-4cb3-8074-50026943022d.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](a21775a4-4be5-4848-b52f-eac901aaeb21.md) · *ft*
@@ -77,6 +87,8 @@
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](bbd1d9fd-7bf9-4bdd-b42d-462e244e10c1.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](c32bb6e5-e5e6-4609-a4b2-47ada8e6e417.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](c5d46280-fc6d-46ea-a85a-80abf5ec5428.md) · *ft*
+- [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](c6771c91-bda9-480d-8a59-805a75ec967f.md) · *ft*
+- [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](c9e9f74e-22f5-4504-b59a-4b41f2b213e7.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](df477234-6c44-40d3-8d75-8c70b8ab275f.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](e3302ff8-d6d6-47e8-bc62-7909d5a2e763.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](eeb7fa75-65f8-44f6-923c-99e87882b8e9.md) · *ft*

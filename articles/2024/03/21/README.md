@@ -1,28 +1,38 @@
 # 2024-03-21
 
-90 articles · [March 2024](../README.md)
+118 articles · [March 2024](../README.md)
 
+- [Letter: When ‘Minnesota nice’ can cause workplace confusion](e6bdcb76-8655-4b35-bc6b-5b48788b5c15.md) · *ft*
 - [Letter: Robots writing letters? Thankfully that’s a way off](2f5b053c-ab97-41e6-a3a7-d366d669b6b4.md) · *ft*
 - [Trump fails to secure $464mn bond in civil fraud case](432a9532-6dd7-4ff7-b73e-d4cd879adfc8.md) · *ft*
 - [Cambodia vexes Vietnam with plan to divert Mekong trade via China-built canal](e36accdc-ead7-4c1e-b743-faa3c17f9f60.md) · *ft*
+- [Letter: Why Clinton’s expletive was key to the story](42abe371-ee7b-4777-926d-96d79c78d47b.md) · *ft*
 - [City mayors put forward alternative to axed HS2 northern leg](183e3afc-099a-4cee-9bed-6416a97d981a.md) · *ft*
 - [Declining fertility rates will transform global economy, report says](318ff981-d189-4bd6-b608-a9709097eedc.md) · *ft*
+- [The rising risks of financial repression](4ebe5314-8522-4414-9b65-88bede1b1c3e.md) · *markets*
+- [Housing developments axed as Tory planning reforms take effect](37803a77-858b-4dc8-946c-b1f893ba5c0d.md) · *ft*
 - [Climate change is warming public opinion to nuclear power](6fe4cb92-d49a-4f71-8633-d6a26a695300.md) · *ft*
+- [Innovations revive prospect of reprocessing nuclear fuel](f83d5468-9e3a-4a66-946a-3a46d1e5068d.md) · *ft*
 - [Scientists inch towards holy grail of fusion reactors](04a3c8a8-db2d-41b9-94e8-1c537ecbc231.md) · *technology*
 - [Security concerns fuel nuclear energy renaissance](9632bf6d-d3c8-4cf8-aab5-3e15b8869d8c.md) · *ft*
 - [Maxime Flatry will make you fall for art deco](64de01ce-d2ef-4e43-ab32-b57c04dd2b55.md) · *ft*
+- [Why inflation is sticking around](7ba32e6c-be3d-4cea-ae86-0f4825f16e02.md) · *ft*
+- [Malcolm Turnbull on US and Australian politics](46002763-40c6-44d0-8ed4-e5813c4a4688.md) · *ft*
 - [How Germany got too tough on insider trading](e6e49c17-1474-46e9-aba5-6db498cc8078.md) · *markets*
 - [Bullish Jay Powell sticks to Federal Reserve’s rate-cutting script](40e20837-6935-458d-b7cc-6ffb464fa30c.md) · *ft*
 - [‘Solid gold’ payments card case exposes limits of UK regulator](20e7edf0-d613-45b7-9a9e-ea24555bf51d.md) · *markets*
 - [Biba revisited: the brand that changed British fashion](b3c9489b-4021-456f-a176-4ae6aa0d0117.md) · *ft*
 - [Francis Bacon portrait of lover on market for $50mn](71bd2dc3-14a1-4aed-a6f1-cdeb16a388ea.md) · *ft*
 - [Men behind Microsoft-backed start-up Builder.ai named in Indian criminal probes](7ff3c5fc-e390-4ca8-9c7d-11fd56ab7f6f.md) · *technology*
+- [China’s bumper steel exports fuel oversupply concerns](a875f0bb-7087-477b-a015-f9abec625b74.md) · *markets*
 - [The global downside of European consumers’ green principles](9ace290e-e51d-4a5e-b853-decfc55ffeb2.md) · *markets*
 - [Emmanuel Macron to revive demands for European defence bonds](451d935e-b3ef-4d3c-8dcf-24f86338647a.md) · *ft*
+- [Has Microsoft found an antitrust cheat code?](2c331367-d894-43b0-bb68-f2835b432036.md) · *technology*
 - [Gene-editing pioneer calls for big investment in Crispr technology](756c1b9b-69d8-40b7-b9a7-5f3e93dd3835.md) · *ft*
 - [Gucci’s slump means the end of the luxury megatrend](84ed0ccb-71f0-4af4-87ca-75239f5456c0.md) · *lex*
 - [UK-sanctioned oil trader enlists ex-Biden aide to thwart potential US sanctions](d3485a19-1238-4f48-af46-a2083913915b.md) · *markets*
 - [M&S ‘superapp’ will need a long shelf life](643ab10e-39d9-42ac-91d8-f4d5ce5d088c.md) · *ft*
+- [Selling Mayfair: the elite agents bringing Dubai hustle to London’s prime properties](d57cc6a9-37b4-4aec-83c1-6f1bd45675f6.md) · *ft*
 - [From spiders to the sublime, art disrupts an Arcadian landscape](c17deb09-22b2-41bb-925c-93589ad54e3c.md) · *ft*
 - [Postcard from Scotland: the whisky distillery with two Michelin stars](d238704c-3e74-4fff-9201-6b996cb9a276.md) · *ft*
 - [Are there any steaks left to be discovered?](4dd2f74b-c2e8-4a8f-aae0-f20380aeac1e.md) · *ft*
@@ -31,17 +41,24 @@
 - [FTAV’s further reading](9f908e28-b763-4a3d-8b8d-c3a5b549fa5f.md) · *alphaville*
 - [The Fed (thinks it) has time on its side](68d898c7-d0df-4e4c-a56d-1d89000ddc57.md) · *unhedged* (markets)
 - [UK borrows more than expected in February](f160425e-93d9-4873-8ff2-ba4163bb72be.md) · *ft*
+- [Nationwide to buy Virgin Money for £2.9bn](f688848c-df34-42a5-aa6f-1fb73742fd9c.md) · *ft*
 - [Australia and UK sign defence treaty in face of rising Chinese power](5ed52635-ea20-41f7-91c8-038fc6fedb41.md) · *ft*
 - [Direct Line launches £100mn cost saving plan as it fights Ageas takeover interest](5edde264-3269-4ac8-8b66-c30bf215fe28.md) · *ft*
+- [UK consumer confidence at its best in seven years, says head of Next](4293b429-647d-4231-89cd-968ad1ce5af1.md) · *ft*
+- [UK’s electoral landscape swings into volatility](361aef8a-b079-4290-8e2a-baea0544897d.md) · *ft*
 - [Beauty retailer Douglas’s shares drop 9% in underwhelming Frankfurt IPO](749643e3-5dc0-4c96-8187-266af6f99945.md) · *markets* (equities)
 - [James Robinson III, American Express executive, 1935-2024](c1f28631-6b83-4bb7-a26d-934fe2a5f26b.md) · *ft*
 - [The city of light... from the back of a truck](ae7d78f6-2199-463b-9392-a56d57b3a791.md) · *ft*
 - [No news is bad news](451e7466-7a91-4784-aa37-02993ff0fc9e.md) · *ft*
+- [Brexit isn’t working for this City broker](2ec9e78d-87d1-4b0f-9925-0c39f0152733.md) · *markets* (lex)
 - [Can AI make CEOs more relatable?](b0ba86b0-3c2c-465e-9005-c6ca5a223f88.md) · *technology*
 - [Rising services activity points to pick-up in Europe’s economy](ae25a0f4-588c-4ca7-a90d-e4e50cfc2eb3.md) · *ft*
 - [Hamas fighters battle for third day after Israel raids Gaza hospital](67d2eb25-600d-4d61-92a2-9d9b25bc2634.md) · *ft*
 - [Vietnam names Vo Thi Anh Xuan interim president as corruption purge deepens](c61f7583-1059-40b1-b303-538774a537f5.md) · *ft*
 - [Bank of England holds rates at 5.25%](481466a3-56b1-4c11-aea5-cc855b80c613.md) · *ft*
+- [BBC develops AI plans and talks to Big Tech over archives access](7bfec4ae-bbd2-4834-9b75-3ade935a4096.md) · *technology*
+- [Unlocking the potential of superhot rocks](31ea0acb-ac99-44d4-960f-9d016f75bddc.md) · *markets*
+- [Portraits to Dream In — the blazing talents of Julia Margaret Cameron and Francesca Woodman](e7884538-1f89-4cec-897a-5af91d338d7c.md) · *ft*
 - [Turkey raises interest rates to 50% as it seeks to cool runaway inflation](70ad468f-1fc7-4cdb-9920-14ff64f3c609.md) · *ft*
 - [UK government faces multibillion pound bill over pension inequality](76257901-5c04-4d9f-9d86-8d6d9f8c02f9.md) · *ft*
 - [Sweden as a global bellwether](70c45154-5b5b-45b8-8ddc-afdcf824710b.md) · *alphaville*
@@ -51,26 +68,37 @@
 - [Ghostbusters: Frozen Empire film review — return of the paranormal-zappers offers cold comfort](16f25037-162d-45a5-a611-e60a5d95e1e5.md) · *ft*
 - [Telecom Italia targeted by short sellers with €1bn bet](0f0e1c33-a350-4c9a-a85c-ba9eea3b9dd1.md) · *ft*
 - [The Delinquents film review — a bank-robbery film that defies genres](b6c64246-b44c-4d52-8104-7cd00cbc1c31.md) · *ft*
+- [Baltimore film review — mesmerising tale of heiress turned terrorist with Imogen Poots](2697bae4-25d9-4910-a13f-81c123ec5c3f.md) · *ft*
 - [Carmakers hit by ‘marked slowdown’ in electric vehicle demand, says Dowlais chief](5ac39c3b-7d94-4e89-8d76-3fced8e48a2b.md) · *ft*
+- [A new chapter in the Upper East Side story?](af5816c7-7b6f-4228-ae46-c8801cd6b9f8.md) · *ft*
 - [EU wrong to block Illumina’s $8bn takeover of Grail, says court adviser](d146dc71-3060-4bc7-bb1b-d60c24193e14.md) · *ft*
 - [Racism at work is not just a boardroom-level challenge](70d1cfa5-0d81-41b4-87b2-a5e0898cbc6e.md) · *ft*
 - [An Anglo-Italian company says it has cracked bitcoin. People have questions](8aa731a0-5456-4121-a2f7-828ae90ed199.md) · *alphaville*
 - [The world needs reminding — governments are not good at picking winners](73bf746c-4449-4de8-aa07-0e623bfa5aba.md) · *ft*
 - [Iran-Saudi ties prove an unlikely Middle East safety valve](954e3efb-d4c3-4ee3-beb1-beb19d642229.md) · *ft*
+- [Warner Bros Discovery aims for global market with Europe launch of Max](1e3f71ba-9499-46c4-8af2-e20b0d6798f4.md) · *technology*
 - [Nelson Peltz backed for seat on Disney board by proxy adviser ISS](87633fbe-61ee-4434-bf6b-66563357db7d.md) · *ft*
 - [Simon Harris on course to become Ireland’s next prime minister](14456ebd-918c-48d8-8528-f691b5b17d20.md) · *ft*
 - [Haven’t signed up for our NYC pub quiz yet? Maybe these prizes will change your mind…](6d3b2615-43fa-4e0b-8f4a-a7466ba9c80a.md) · *alphaville*
+- [Unilever approaches private equity for its ice cream business](80aa1d19-5668-47db-b509-38c9c8069359.md) · *markets*
 - [Ex-Steinhoff chief executive Markus Jooste dies of gunshot wound](9fc2521f-3f95-4ad4-9b28-49d44e972528.md) · *ft*
+- [Council tax bills across England rise by maximum allowed](9b494e40-18f5-45b6-a1e4-ae0e1031d0eb.md) · *ft*
 - [It’s time to be honest about America’s commercial real estate hangover](12e0c608-25c2-41b3-829a-c4e85d9b54fa.md) · *gillian-tett*
 - [Stormont’s honeymoon ends as Brexit pulls parties apart](4a19f28c-0415-412c-bf55-2bfc8eaa2ce2.md) · *ft*
+- [FirstFT quiz: the week in news](8ae61f40-1239-43a0-be11-09899920ff3a.md) · *ft*
 - [EU looks to bypass treaty ban on buying arms to support Ukraine](b1f5a276-c1c8-44fc-9d07-d0d42b578314.md) · *ft*
 - [Reddit’s IPO is a regrettable mis-step in corporate governance](c7e73652-f15f-4f74-aecb-74a17bdbb78a.md) · *markets* (equities)
+- [No, Reddit is not a meme stock](31bd5e0d-149e-444b-9c30-a444a0b57149.md) · *markets* (equities, lex, technology)
+- [Nvidia’s lightning speed in driving change](81f7a8e6-1738-4339-a893-c1dbb750a001.md) · *technology*
 - [Twisted Metal Paramount+ review — bullet-spraying action-comedy in post-apocalyptic America](ef9465ec-8939-4fc1-8d9c-b48d9015c327.md) · *ft*
 - [UK jobs figures still not reliable, warns data watchdog](063340fc-dbd2-4c74-b4f4-4effd2121279.md) · *ft*
 - [Boeing: how not to run a national champion](6e91da56-64f3-4df1-b11b-4803cc7c5ff3.md) · *ft-view*
 - [UK ministers set out new media ownership rules to block Telegraph takeover](e45fb0cd-5062-4366-845a-f21aa8a7bcda.md) · *ft*
 - [Altice France on collision course with creditors](6164727c-33f6-497f-b1c5-1ba2a6e5422d.md) · *markets*
 - [Inside the crypto hype machine](f3d410de-0b45-47cd-9801-e3083a4d2905.md) · *markets*
+- [Mexico becomes the latest major Latin American economy to cut rates](48f63355-756c-47ab-984e-bac8337397a6.md) · *ft*
+- [Transcript: Inside the crypto hype machine](3cfb53d2-0296-4e70-a4b4-7a945b5e289e.md) · *ft*
+- [LVMH veteran to leave role as deputy to CEO Bernard Arnault](f437840c-a11d-4c4d-8c22-844281347865.md) · *ft*
 - [Teflon-maker’s scandal shows even cash isn’t safe from mischief](9e7668c8-9d8e-43d3-b8f6-952e66d5e15d.md) · *lex*
 - [Fugitive separatist Carles Puigdemont to run in Catalan election](3066c4f7-f1ce-468a-8974-13b447b8f37f.md) · *ft*
 - [‘Is monetary policy even working?’](78aecb9f-a2bb-48bb-b868-0e11ef68eddf.md) · *alphaville*

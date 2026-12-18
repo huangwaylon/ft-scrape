@@ -1,6 +1,6 @@
 # 2024-02-07
 
-176 articles · [February 2024](../README.md)
+181 articles · [February 2024](../README.md)
 
 - [Cern aims to build new €20bn particle collider](013385b4-2448-4190-aac3-1e012ca9b173.md) · *ft*
 - [Letter: One way to raise qual­ity of classroom dis­cus­sions](ffd5e38a-0687-4c09-9357-ccbd8ed27a56.md) · *ft*
@@ -20,8 +20,10 @@
 - [Letter: Recall­ing ‘Rod­dick’s MBA’](b3865224-1e9d-4625-be7a-bf823f90a52a.md) · *ft*
 - [Letter: Con­gres­sional hear­ing? More theatre of the absurd](5c19155e-8556-4373-940b-c700ea29f48d.md) · *ft*
 - [Letter: The unin­ten­ded con­sequences of Rus­sian sanc­tions](9194f57d-d053-4fac-b43f-46f2342d7b9f.md) · *ft*
+- [Argentina’s congress deals setback to Javier Milei’s reform bill](d916ff3e-b9a8-4ce9-b4a8-6de350106863.md) · *ft*
 - [New York Community Bank seeks to reassure investors after Moody’s downgrade](d3cfed23-d297-42ea-a458-8c0f41939da5.md) · *ft*
 - [UK admits ports could be overwhelmed under post-Brexit rules](07d14214-b734-4af3-b65c-5bd60d3c5859.md) · *ft*
+- [UK nuclear venture aims to realise fusion dream](c88d1773-ec84-46a2-bb0f-fbaf8889e954.md) · *ft*
 - [Woodside and Santos call off merger talks to create Australian LNG giant](0a4aa77e-a0f4-406d-8daf-78e6f7079335.md) · *markets*
 - [How India gave the US a generation of business school deans](88404d1a-ae60-4b37-8f8b-58d989e37cdd.md) · *ft*
 - [How Tory Burch found her edge](b6e70e6e-7969-4721-9e02-b1fd713be852.md) · *ft*
@@ -64,6 +66,7 @@
 - [If the Magnificent 7 are expensive, so is the market](92fe31a2-35a6-4d4a-bb10-ffed4f1a017d.md) · *unhedged*
 - [Barratt to buy rival Redrow for £2.5bn](e1ac99b3-2d18-406b-a272-cfc4ba759ecf.md) · *ft*
 - [UK house prices rise for fourth consecutive month, says Halifax](f085fc13-fdd4-4b83-b458-5115ff4e81a4.md) · *ft*
+- [Ørsted suspends dividend, cuts jobs and exits offshore wind markets](cb191b4d-6960-414a-9692-06489dc847fa.md) · *ft*
 - [FTAV’s further reading](d5c28722-c733-4f71-8cbb-c48289216683.md) · *alphaville*
 - [Warren Buffett-backed Mitsubishi’s shares surge to record high on ‘monster’ buyback](520b7faa-4705-428a-9c7e-42edc63bed82.md) · *equities*
 - [As Liz Truss pops up, talk turns to the next Tory leader](444e7854-97bd-414d-8a37-a686a585cac3.md) · *ft*
@@ -81,6 +84,7 @@
 - [America’s ‘do-harm’ Congress](86ee5942-2ff5-47a6-a509-b74b854b0477.md) · *ft*
 - [Uber records first annual profit as market value approaches $150bn](7a333873-b860-4139-82db-4517eb7ddcd2.md) · *technology*
 - [One Day TV review — David Nicholls’s knotty bestseller gets a Netflix adaptation](21ea688f-a6b6-42b8-9aba-415a53a1c0b8.md) · *ft*
+- [The Taste of Things and our growing hunger for food on screen](e3cebc06-bf79-4817-95a6-b7123d373555.md) · *ft*
 - [An unwanted windfall](23f62cb4-a0a7-462d-8a26-a2996630a7a9.md) · *markets*
 - [Bosch warns government cuts and populism are threat to plans to decarbonise](bf717346-426f-453f-a615-d49268ccf291.md) · *ft*
 - [Mandates are overrated — Keir Starmer just needs the win](b02f1e55-9a63-4eed-b95c-ab624adee186.md) · *ft*
@@ -175,6 +179,7 @@
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](e04ece4f-57dd-4111-8a12-7e082dc71b0b.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](e87fd093-c13c-426b-aad7-7d318e7b09c8.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](ecedabc5-e638-4ac2-85d7-5b17acf2b054.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](ef11e4e4-157b-49ef-bb21-3d0e05c7dad4.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](f99edc7d-78a5-4fd9-927d-7b2c145b8142.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](fb6618a5-751e-4b6b-ab83-e5c1ea250ab1.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](fea715aa-e093-403b-87a6-a25e4a264ebd.md) · *ft*

@@ -1,8 +1,9 @@
 # 2024-01-28
 
-46 articles · [January 2024](../README.md)
+47 articles · [January 2024](../README.md)
 
 - [Sunday Number 30: News Puzzle](451e8ae1-5310-4a3b-8dcc-aaf5fb660846.md) · *ft*
+- [Kim Jong Un’s rejection of Korean reunification opens perilous new era](4a4b115b-c117-4095-82ed-e6db86f93eec.md) · *ft*
 - [Job cuts and consolidation dent ‘altnet’ ambitions](cff33bea-cac2-4afb-8af4-a01d6c4b5321.md) · *ft*
 - [Cathie Wood says Ark has ‘paid its dues’ after chalking up 68% gain](30128ca6-e8f6-4987-b14d-0ad6273c8bb9.md) · *markets*
 - [Who will be the UK’s next top civil servant?](ea5b365f-b825-4902-8707-959b12f11151.md) · *ft*

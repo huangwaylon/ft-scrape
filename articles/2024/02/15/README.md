@@ -1,6 +1,6 @@
 # 2024-02-15
 
-143 articles · [February 2024](../README.md)
+151 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,656](4743a299-ee54-4088-bbcb-2c1f1265ce3a.md) · *ft*
 - [Letter: Brus­sels and Wash­ing­ton ad idem fight­ing Big Tech](b13dbf81-e728-4c47-b3ee-eac55f5a2a0f.md) · *ft*
@@ -55,6 +55,7 @@
 - [India’s Supreme Court strikes down fundraising scheme in blow to Narendra Modi](cbc04ebd-2faf-48f2-917f-1e5a2bb64dd8.md) · *ft*
 - [China’s battery strategy and disappointing Spacs](eaa32879-2b9f-4a64-b10e-a370abdc2721.md) · *technology*
 - [Renault and Stellantis to increase costs cuts in ‘turbulent year’](ecf16ecf-d608-4135-8841-fccc7f6d860a.md) · *ft*
+- [Tough by-elections for Tories may reignite criticism from Sunak’s right](fbcf7514-191a-453c-878f-fc47581bf1ac.md) · *ft*
 - [EU cuts growth and inflation forecasts for 2024](62d43c87-234e-439c-9a97-925deb968c3e.md) · *ft*
 - [Gilet prices: far from armless](a0cfec41-7119-40d0-8257-7e4614c6d660.md) · *alphaville*
 - [Trump’s awful truth: the US can go it alone](b725a842-0249-4d9a-980a-7583970ae9e6.md) · *ft*
@@ -67,6 +68,7 @@
 - [Shale’s new era spells higher oil prices](d8e556a4-2bbb-4d15-9415-10c611b72115.md) · *markets*
 - [Is Uber’s buyback a good idea?](0c04b358-0841-47fd-b0e2-44a69cb8af51.md) · *unhedged* (markets, equities, technology)
 - [What Prabowo Subianto’s presidential election win means for Indonesia](77c92c62-68a1-48b0-9c8b-73ba85e56f74.md) · *ft*
+- [How hardware is (still) eating the world](f5af334d-a597-4744-bce3-a1f9dbd7b119.md) · *technology*
 - [Why designers were stuck in the past at New York Fashion Week](1d5698e5-ab55-4740-8837-ecd8c1475da2.md) · *ft*
 - [Former Goldman analyst found guilty of insider trading and fraud](18018c96-abbc-4b39-9f96-290695deb58d.md) · *markets*
 - [Move over Tesla, there’s a new options monster in town](c43661bb-a087-4a54-a4b4-a6549d9156c3.md) · *alphaville* (markets, equities, technology)
@@ -90,6 +92,7 @@
 - [When cooking meets cinema — The Taste of Things review](13a1a31e-d786-470b-b721-8b4d2495010b.md) · *ft*
 - [Sundar Pichai: AI can strengthen cyber defences, not just break them down](7000ac39-cc0e-467e-96f6-6617f91dc948.md) · *technology*
 - [FirstFT quiz: the week in news](a6438dbc-b52d-41b0-b05e-59f63b0e7f39.md) · *ft*
+- [Jeremy Hunt tries to damp Tory hopes of Budget tax cuts](f39a0743-74f3-4efb-82d3-b4a8baa4690d.md) · *ft*
 - [The painful reset in commercial real estate](55a375e5-5f6c-4099-bc7d-1dcfab2094b4.md) · *ft-view*
 - [Kenyan shilling soars after $1.5bn bond issue eases default fears](57fe398e-10dc-448c-b9a9-b330eec95fbc.md) · *markets*
 - [Lyft your clothing game with this blunder-proof t-shirt](97b21e7e-8a8d-4851-8ce1-1034a7731f7a.md) · *alphaville*
@@ -106,10 +109,14 @@
 - [FirstFT: Europe must consolidate its defence industry, says Ursula von der Leyen](dd2ceaec-5f87-4584-8302-7905dc150437.md) · *ft*
 - [Succession’s Sarah Snook gives a virtuoso performance in The Picture of Dorian Gray — review](9cfac1df-4313-465f-8ffb-8100a4fe6e0d.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](004dc936-0b22-46ec-96b4-f62ee4b8264b.md) · *ft*
+- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](0cf60058-dbde-4fe1-a538-c234b05bb981.md) · *ft*
+- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](11125b1c-0bcf-4f1f-a730-f44975e1c293.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](12518ffd-de92-486c-a45f-0b24a681d41a.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](135762a0-0314-43fe-8c4c-bde0b2278715.md) · *ft*
+- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](184976f5-9402-4c92-ad3e-5a43039151e4.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](19575b9d-37f7-4b9c-b0db-8b4d27b2dc55.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](1a16d722-6381-47d6-8c61-f8a0ff2aba5f.md) · *ft*
+- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](1c90be08-c831-4bc5-9ddd-a5214b583774.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](1f51f1cd-921b-464a-8a33-45780d88113f.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](23021fc5-f863-4aa0-a4d9-f6412d6eb7dc.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](2c9def82-b0a3-4a04-b497-c0c0842b978f.md) · *ft*
@@ -144,4 +151,5 @@
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](cfc66e7f-eeca-40c8-b2f1-5538073c234b.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](d04b4c47-803c-470c-b632-efd2061bcbb2.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](eb6cfbee-9c8d-4096-96f6-8b5eef9457a0.md) · *ft*
+- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](ebe11e2a-1223-4db5-8417-0c70147f2190.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](f68c3a64-007c-4325-be48-91a63851b22b.md) · *ft*

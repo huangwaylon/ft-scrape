@@ -1,9 +1,42 @@
 # 2024-04-24
 
-5 articles · [April 2024](../README.md)
+38 articles · [April 2024](../README.md)
 
+- [Politics class: Rishi Sunak suffers Tory backlash as MPs back legislation to ban smoking](a04552e4-a25f-4f21-9cc6-1c74a4b4c15a.md) · *ft*
 - [FTAV’s further reading](107d0895-a8f5-4b67-9e5d-783f75f9a0be.md) · *alphaville*
+- [Hackers use developing countries as testing ground for new ransomware attacks](53758c43-9349-4f01-9c2c-b452822a3e7e.md) · *technology*
+- [Letter: US inflation rate shows healthy signs of a growing economy](5c84ec72-2799-43ef-b015-55ef353e3dd7.md) · *ft*
+- [Diamond market shows serious cracks from man-made stones](b976ef65-f984-4b1f-a890-fc415a75226b.md) · *lex*
+- [The young South Africans rethinking Nelson Mandela’s legacy](2bfe3bf9-8666-43f9-9f5c-ed3d8bc64560.md) · *ft*
+- [Your Absence Is Darkness — a rich mosaic of Icelandic storytelling](ed39e35b-c0c7-4944-ac3c-daaef1eb9933.md) · *ft*
+- [Have UK asset managers lost their way?](ed8f8922-1d45-452d-aff6-78d180371be7.md) · *markets*
+- [Why Nissan needs more than a gamble on solid-state batteries](36377e17-e07a-409f-9730-dabceac5b86b.md) · *ft*
+- [The billionaire, TikTok and Trump](6a829885-bc4c-4b5f-a58f-94c7d841c023.md) · *ft*
+- [Tokyo’s top female sushi chefs](42026618-d2db-4680-8b9a-86ef16fd5a0e.md) · *ft*
 - [Do investors actually read bond docs?](306160ad-890e-4f8e-99b1-c45972a85f6b.md) · *alphaville*
+- [Ofcom warns broadcasters over election bias](778f8efe-db39-48ae-a322-65517df1a410.md) · *ft*
+- [John Lewis seeks to ease job interview nerves by revealing questions online](71c4aea2-ed9d-4adc-8ff8-62fcb7ed90a2.md) · *ft*
+- [Inside House Speaker Mike Johnson’s conversion on aid for Ukraine](842cd90e-ca83-48e3-af8e-1f086d223db1.md) · *ft*
+- [Roche cuts drug pipeline in effort to revitalise business](d2dfc0c4-85e0-4cf5-b926-c10d630b2772.md) · *ft*
+- [The Ballad of Hattie and James theatre review — music and memories combine in a delicate new drama](2412fb69-0508-4a25-a1a9-860c71c00325.md) · *ft*
+- [Tories need to learn to love London again](39f7d724-7610-4248-91ee-155b9d40fc92.md) · *ft*
+- [Boeing burns through $4bn in first quarter after door plug blowout](f1f72089-e836-45fc-8312-681068e74988.md) · *ft*
+- [The silent army that makes Beijing’s daily life possible](8730d1f8-2fe2-4190-b3bf-28a0a53b2d48.md) · *technology*
+- [Russian advance blamed on Ukrainian troops rotation blunder](eb8c506c-181e-407a-8148-2ce0b1ac7cd6.md) · *ft*
 - [The Lex Newsletter: Pity the forecasters](99e11297-379d-4d08-b578-58a9391ffbf1.md) · *lex*
+- [Red Eye TV review — ludicrous ITV thriller will leave you looking for an emergency exit](55e6dae7-ddc2-4b6e-89d0-a36dfe880148.md) · *ft*
+- [Louis Sarkozy’s guide to Washington DC](3fae7c91-b0e7-46b4-9e50-4e2c334d8417.md) · *ft*
 - [Insider trading ruling is a warning for executives who get creative](79205883-a612-4e85-af0d-393a4af1f145.md) · *lex*
+- [EU votes to leave energy treaty as green rules pushed through](3388a1b1-6243-4ad8-953f-4d88fe4e19c4.md) · *ft*
 - [The dire situation on America’s southern border](02c2b504-4518-49b1-9b64-c49d70721b25.md) · *ft-view*
+- [Biden campaign will continue to use TikTok despite divest-or-ban law](fdf5ddac-36a2-4bc1-bc46-051aabbc38a0.md) · *technology*
+- [Europeans ‘less hard-working’ than Americans, says Norway oil fund boss](58fe78bb-1077-4d32-b048-7d69f9d18809.md) · *markets*
+- [Mark Zuckerberg defends Meta’s AI spending spree as shares tumble](6f00608a-8392-4062-b1f2-fb63910ac2dd.md) · *technology*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](1147c8ee-a76e-4bea-abab-0b4866b8250a.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](12f366bc-b3d7-4df0-9ed8-31fe8bf921e4.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](1d08acc7-8153-4b23-bc19-71f862426dd7.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](2ea4811f-7a23-4dbe-8fac-eff29347815c.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](43d4b12c-3608-452a-a027-7c211fa05e80.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](4da5ad56-0f57-4688-84f2-45fe036d61a2.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](fb545cb2-c583-4044-8165-13b8582112bd.md) · *ft*
+- [UK imposes sustainable fuel targets on airlines](1ecaac55-3269-4779-b9d8-3005f9a1b681.md) · *markets*

@@ -1,24 +1,68 @@
 # 2024-04-05
 
-20 articles · [April 2024](../README.md)
+64 articles · [April 2024](../README.md)
 
+- [Letter: Capitalism refresh. It could work at Thames Water too](ecfc4eb1-d3dc-42b5-b26c-e1a2036c5b16.md) · *ft*
+- [Letter: Plea to WTO: please retain ban on ecommerce tariffs](351c9cc6-ce86-4139-bfc5-f6219e09c582.md) · *ft*
 - [Letter: Leaders are not mere politicians and this is why](a8acaf51-3bac-474b-8efc-ce6ef09bd724.md) · *ft*
 - [Letter: We can beat the baby bust — with the right policies](c23317da-865b-4e97-8cc9-72392da2c13e.md) · *ft*
 - [Letter: In insane times, we all need a bit of gonzo journalism](cdd028e2-b12b-473e-946a-3b89de7e5ac1.md) · *ft*
+- [Letter: Why transporting hydrogen by truck is self-defeating](674be9f3-03ea-4716-8626-20e6e3bfe722.md) · *ft*
+- [Samsung signals end to chip downturn with forecast 10-fold jump in profit](769f99a4-e11b-4c57-b452-b04ad86b91e0.md) · *technology*
+- [Why we’re all a bit like Jasmin Paris](480adc9a-2a94-42b6-a2a1-9678d2325494.md) · *ft*
 - [Buffered ETFs make gains in retirement portfolios](7117016e-14fe-472c-85f7-ee0117a6677e.md) · *equities*
+- [How Mexico stymied America’s war on drugs](7c01d290-0deb-4b23-8e44-cd15eef560c2.md) · *ft*
+- [Formula E puts new grid spot up for sale as it tests electric racing demand](ba0e81d1-70b1-42df-8e9b-5716255b8b4e.md) · *ft*
+- [Former judiciary chief warns on Post Office mass exoneration](eeaeee00-5f7c-44d0-a27e-3b67b7cc6328.md) · *ft*
 - [Hedge funds circle struggling UK investment trusts](390c442c-01cc-4046-bba9-b60e31389371.md) · *equities*
 - [Alex Garland on new film Civil War: ‘How do we defend ourselves against extremism?’](9faff596-a7a6-4ac8-b160-343bf35268ba.md) · *ft*
+- [The Steve Jobs of China turns car salesman in Xiaomi’s EV evolution](f0664662-ea9f-4bd6-a5c1-6c76c99b6ccd.md) · *technology*
+- [The Chinese banks behind Thames Water](84a7eb93-9007-47cc-b06b-165e878e65e1.md) · *ft*
+- [How to squash government debt](ba5a0d3c-4268-4a7c-8f11-2f73b136b024.md) · *markets*
 - [Banker to British mid-caps warns of bleak outlook for London market](ffab312a-2456-4559-b9e0-5236aa0b4155.md) · *equities*
 - [Stock splits: slicing the burrito](fd160517-c738-418c-8b45-241dfe5724c6.md) · *equities*
+- [Transcript: Pressure builds for early elections in Israel](af5bdcdf-e86c-4c31-8170-12a481704d79.md) · *ft*
+- [The loneliness cure](ae99e1d7-d72a-48fc-baca-d68c09ed73d4.md) · *technology*
+- [Culture chat: Beyonce’s Cowboy Carter](c23ddb03-85f2-4305-ab5f-24ca41bea8cd.md) · *ft*
 - [Why Slovakia’s presidential election is a vote on Robert Fico’s power](c7914e25-fb51-4f9a-b5ad-8f1608dcc400.md) · *ft*
 - [Listen and repeat: pensions are big, but they are definitely NOT debt](8a4ef242-1f03-4f59-b1d3-c94b27b3691a.md) · *alphaville*
 - [FTAV’s further reading](a94600a9-55d1-4abc-89cd-05ede53fd315.md) · *alphaville*
+- [Philip Tetlock on teaming up with AI](d937aa7e-62ad-46e8-935b-d8815602d79b.md) · *unhedged* (markets, technology)
 - [UK house prices fell in March for first time in 6 months, says Halifax](911e7fb0-6968-43ec-a25a-f0a7abf48ede.md) · *ft*
+- [Transcript — Culture chat: Beyoncé’s Cowboy Carter](50efc542-9370-4a83-b5de-8279d9bd8d35.md) · *ft*
+- [Khruangbin: A La Sala album review — hip, convivial mood music](8d13b0b3-674e-4515-a557-d08d72297dc8.md) · *ft*
 - [US stocks rebound after jobs growth beats expectations](50eca66c-8307-485b-9f3b-b9fea7775679.md) · *equities*
+- [The best paper lanterns](938a15ad-de58-428b-b190-945a85533f9f.md) · *ft*
+- [Fresh heir at the house of Codognato](6e3afcee-07b6-44f5-87f4-060a66b0867c.md) · *ft*
+- [Rishi Sunak’s unpopularity comes down to simpler reasons than often thought](a1cfdddf-e79f-42e4-8b4a-a37194f925ed.md) · *ft*
+- [US plans to label goods from Jewish settlements in occupied West Bank](f0df1d24-2824-41a1-bc7a-56285ab3720d.md) · *ft*
 - [Bracing for the Bank of England’s forecasting review](45a81709-613a-4a95-bc45-10b5fc55a750.md) · *alphaville*
 - [Why US department stores have most to fear as credit card debt sours](2cf2b3bd-396f-48a6-93b8-069a4fbe78b4.md) · *lex*
 - [Ask Shrimsley: Am I the asshole?](9f59a94e-bd28-4f53-8382-3a57db3a2714.md) · *ft*
+- [‘Is it pre-civil war?’ US barn conversions that are silent signposts to the past](8c631674-94a7-4b8d-9a04-cacc96917797.md) · *ft*
+- [House museums #62: Henry Moore](d190dfb6-9ad3-4f64-9878-a394b837aa8b.md) · *ft*
+- [The Axeman’s Carnival — when a magpie steals the limelight](fc385281-4af3-4d93-9510-5ac6a0d9fc74.md) · *ft*
 - [Bears and wolves stray into European politics](c756f7f0-8011-420b-9cdd-53f0034dd086.md) · *ft*
+- [Why buying company shares has gone out of fashion](a729c7ea-3adf-45fc-bcd4-531418741c87.md) · *markets*
+- [Why this year’s voting season could be more intense than ever](5a8f67c6-977e-4ae9-8f59-e7c88a8512f9.md) · *markets*
+- [The Body Shop creditors face uncertainty over almost £50mn](eb404a80-9660-4c5a-b6c8-37e040d08714.md) · *markets*
 - [Rijksmuseum director Taco Dibbits: ‘Art can help’](964956a1-51fc-4029-b26f-ea0ecbbfbd24.md) · *ft*
+- [The US’s calming effect on bitcoin](f00f4382-cd6f-4235-9cd1-bf10a8d603a3.md) · *markets*
+- [US jobs growth of 303,000 outstrips forecasts and weighs on rate cut bets](d536f588-a307-4c89-9ae6-1f53686ae347.md) · *ft*
+- [Rolex has ended up in a Peruvian pile of bling](ae91ea1f-bc45-4072-bdc2-b652f07a7988.md) · *ft*
+- [Israel’s José Andrés problem](cac612b7-abad-4236-b0e3-33c3d3d4b786.md) · *ft*
+- [Rise in civil engineering activity boosts UK construction sector](33c8b47a-4c22-4f44-9cca-5e07654e069f.md) · *ft*
+- [Wirecard fugitive helped run Russian spy operations across Europe](c3b50060-aa53-40fd-a698-579e8e1ae67d.md) · *technology*
 - [Poste Italiane, unlike Royal Mail, brings both the mail and the cash](31b01b82-8bda-40cf-ae70-f5c08a854df7.md) · *lex*
+- [Tesla’s ‘gravity-defying’ powers at risk as electric vehicle market slows](fc0e7bbc-940c-496a-bb97-14f3b2f6ca57.md) · *ft*
+- [The real threat to Israel’s existence comes from Iran, not Hamas](a38a06f6-19e9-4d23-9f2f-00bce17645e1.md) · *ft*
+- [Revenge will be the fuel of a second Trump administration](c615e7ef-4275-4e26-ae77-8bcce5ca696b.md) · *ft*
+- [Cannabis grower Curaleaf weighs Europe listing after German legalisation](ecccabfc-132e-4058-ba9d-ccd22faf211e.md) · *ft*
+- [Bumper jobs report cools hopes of early US rate cuts](98b118d8-fa9f-4abb-87d9-7f968fe69367.md) · *ft*
+- [Assisted dying: an idea whose time has come](2d860ee4-63c1-44d4-b74d-8e9a52abfc0b.md) · *ft-view*
 - [Letter: For future reference . . .](d7c87025-61c9-424c-8f15-7c319d9ef538.md) · *ft*
+- [Letter: De Tocqueville’s take on London clubland](a5d26421-9487-4f99-b9ec-356fb70e53e1.md) · *ft*
+- [Letter: England’s lack of football silverware is symptomatic](aebdee68-dd3c-4f23-8cd1-08631d6fdaaa.md) · *ft*
+- [Letter: Two convictions, 40 years apart, yet little has changed](924f1f1a-32f9-4c31-9e53-df3e4092c416.md) · *ft*
+- [Terraform Labs and Do Kwon found liable for fraud in SEC case](e180b713-21db-49df-ac56-bfb019af920b.md) · *markets* (technology)
+- [Boeing awards outgoing CEO Dave Calhoun a 45% pay rise](870be064-5bd3-4595-951c-0c289ac9088b.md) · *ft*

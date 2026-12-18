@@ -1,6 +1,6 @@
 # 2024-02-16
 
-123 articles · [February 2024](../README.md)
+134 articles · [February 2024](../README.md)
 
 - [Letter: Don’t blame private equity for child labour violations](bc91baba-a3d0-4826-9390-2fc4dd8af139.md) · *ft*
 - [Letter: Post Office: a case study. But will anything change?](76441513-b88a-4743-8ae1-1e8b36d83038.md) · *ft*
@@ -45,6 +45,7 @@
 - [Transcript: Asset managers cool on climate group](b518937e-80fa-4bb1-b7b9-824fc828523f.md) · *ft*
 - [Asset managers cool on climate group](b609f921-70b1-442f-8817-7d4a8909c87d.md) · *markets*
 - [Culture Chat: Margaret Atwood, John Grisham and friends write a novel](1b521cb6-6848-4015-be58-ad2b1e113e1b.md) · *ft*
+- [Transcript: Culture Chat — Margaret Atwood, John Grisham and friends write a novel](1913aefb-eaeb-4364-a1a3-7928d6c6d5b1.md) · *ft*
 - [Pakistan’s old guard confronts shock upset to Imran Khan in Punjab heartland](74e278ac-8a4c-4c10-a899-7a16d38f38de.md) · *ft*
 - [Nvidia is nuts, when’s the crash?](0cffec6e-ede8-4513-93b1-bb45f03e6595.md) · *alphaville* (technology)
 - [Why the US wants to show Europe that it still cares about its security](51454c82-bdce-410d-8f19-e14f8d04b176.md) · *ft*
@@ -83,6 +84,7 @@
 - [Reform UK voter support highlights threat to Rishi Sunak’s right flank](a9a90f5b-a648-4a56-b41e-b19b9f7744af.md) · *ft*
 - [The security risks that haunt the world](6fa99681-c08d-481e-b2c1-1712b215227c.md) · *ft-view*
 - [ESG indices under fire over Myanmar](fd7c1fdc-e363-4f86-af7a-b0564540c537.md) · *markets* (gillian-tett)
+- [How a failed retailer and a tax shield can create an accidental Spac](c2d0f05e-60b6-434f-9200-eb5719f2e234.md) · *markets* (lex)
 - [Isa investors eye overlooked UK stocks and tech](44bd3b05-6d3b-4200-90e0-f4e5277d542b.md) · *markets* (equities)
 - [It’s not just Trump vs Biden, stupid](288838dd-f35c-45e1-90c3-19ad451adde0.md) · *ft*
 - [EDF confident of UK compromise as it reveals €12.9bn Hinkley Point hit](ca24da3e-6db8-40ca-b99a-a1e7f190cc1a.md) · *ft*
@@ -93,8 +95,11 @@
 - [EU launches anti-subsidy probe into Chinese train maker](6dbc828f-03bc-4418-bbd0-4ff194d3f830.md) · *ft*
 - [Productivity boost needed to keep inflation low, says ECB policymaker](b20f3e72-5bd9-40b7-9701-d087345071ce.md) · *ft*
 - [David Greig’s new play Two Sisters struggles to convince — review](eb33fd91-d35f-4684-858f-fb774aa7c04a.md) · *ft*
+- [Pina Bausch’s ‘Nelken’ at Sadler’s Wells is exasperating and absorbing — review](2c952ba7-4613-491d-b402-637391a3a774.md) · *ft*
 - [Top lithium producer Albemarle downgrades 2030 demand forecast as EV shift slows](d7a624ea-46a9-42b6-a1e6-8a5e47dfaedd.md) · *markets*
+- [Alexei Navalny, Russian opposition activist, 1976-2024](ec5e4b92-155d-402d-a1c2-453a0d248db5.md) · *ft*
 - [The Lex Newsletter: Is BILGE the next threat to London?](92d97ced-21b4-422f-b305-729ec8786890.md) · *markets* (equities, lex)
+- [Ex-Tory minister cleared of failing to register as lobbyist because of tax loophole](19e3ecde-cbca-4793-9d02-c282c725f8f9.md) · *ft*
 - [Liberty Global restructures European units in effort to revive shares](91f0800f-034b-4009-b632-8b3c85e37822.md) · *ft*
 - [NatWest’s new chief can start boasting about his bank again](77119444-aa0e-430e-8312-087b0ad47dc5.md) · *lex*
 - [King Lear, Almeida Theatre review — a shattering piece of drama](f01fb8a8-46c1-456e-a9e1-d9dbaca1bd84.md) · *ft*
@@ -108,6 +113,7 @@
 - [Jim Ratcliffe could be just what Manchester United needs](4f2dccd2-869b-41d2-a8b6-f59573ea2e73.md) · *ft*
 - [Will UK households enjoy a better year in 2024?](e5341d10-6a1f-4162-be22-d10e2d591d69.md) · *ft*
 - [A week is a long time in politics for Sunak and the Tories](6f1f1dd8-4d54-4221-8449-6aa0b227b7bc.md) · *gillian-tett*
+- [Activist defends fintech Temenos after Hindenburg Research report](2430ad96-993a-40e5-8eee-37330ff6d3aa.md) · *markets*
 - [The extraordinary courage of Alexei Navalny](a27d7417-7ad4-4a14-96ab-df614abc642b.md) · *ft-view*
 - [After Navalny: ‘They will arrest the activists . . . then everything will die out’](24e9d496-d160-415c-bf98-5497f1ea32ed.md) · *ft*
 - [Israel’s Rafah offensive: a tipping point for US support?](a869bfd8-7303-4178-998a-7257eca1f167.md) · *ft*
@@ -117,11 +123,16 @@
 - [Ford urges Red Bull to be open over probe into F1 racing team principal Christian Horner](6bb95007-984a-42a1-b658-9b4553aaee2b.md) · *ft*
 - [Letter: Word of warning on your technological reverie](8f6cfb2d-3960-4fb4-8e21-66251e81ade9.md) · *ft*
 - [Letter: Danes have more than one charity-owned company](ed9e3a11-f128-4ab4-8d5f-3cad43269866.md) · *ft*
+- [Letter: UK mega-arenas could help out smaller venues](076f7864-e37a-410b-833e-12a5abae7596.md) · *ft*
 - [Letter: Chocks away for BA flight simulator](58e1b42e-4737-41a2-bdb3-704b3294a6a2.md) · *ft*
 - [Letter: IRS is right to avoid allure of unworkable tax schemes](bd148ebf-5647-41b9-969c-fbd2c733cfac.md) · *ft*
+- [Letter: No easy way to slice and dice the economic cake](09a45f05-fbba-4242-9968-53a8980de9e5.md) · *ft*
 - [Letter: Dating by credit score reflects deep-seated fears](c095dc57-85f5-4bb1-93b8-019c3d794109.md) · *ft*
+- [Letter: Other than that, how was the play, Mrs Lincoln?](1101c084-ad7a-49f5-b6bc-a76b4197d747.md) · *ft*
 - [Letter: Europe’s blind faith in its giant particle accelerator](d8a74991-e79d-4a87-a59f-e564554ab445.md) · *ft*
 - [Letter: What anaesthetists owe to the airline industry](75f8c7c9-11dc-440c-b2c7-469282741697.md) · *ft*
+- [Correction: Gary Lubner](c7a46f7c-576a-44eb-a3ed-6a37dca5e17a.md) · *ft*
 - [The parable of Soho House](348b9e16-344f-4699-8419-f7e82a5ef17b.md) · *ft*
 - [Sorry, love, One Day your prince will probably not come](72ba2bdd-4e92-4d42-8ddc-82cbd358a52b.md) · *ft*
 - [Transcript: Tories reel from by-election blows](7dfa734c-0f15-421a-bc24-47fe42e96174.md) · *ft*
+- [Sequoia looks to oust Michael Moritz from Klarna in boardroom dispute](47c3af67-d2d4-4f8c-8b3e-ac472186a8fd.md) · *markets* (technology)

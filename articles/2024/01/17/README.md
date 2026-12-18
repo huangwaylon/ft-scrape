@@ -1,6 +1,6 @@
 # 2024-01-17
 
-155 articles · [January 2024](../README.md)
+160 articles · [January 2024](../README.md)
 
 - [Letter: Professional upskilling is challenge, not joblessness](1bc26d10-fb0b-4dae-9aeb-bb252b87b48c.md) · *ft*
 - [FT Crossword: Number 17,631](4eed0ba9-87b7-4e00-a723-f5d443d5a641.md) · *ft*
@@ -34,6 +34,7 @@
 - [‘Making rich people look richer’ at Milan men’s fashion week](06a232ce-c300-452e-9a00-df00ae2fc87f.md) · *ft*
 - [Pepsi vs Carrefour: a battle inflamed by French retail rules](752e1aa1-6818-4402-aa8f-ed01ea9ad7eb.md) · *ft*
 - [The music industry’s fightback is picking up rhythm](a27ffa0a-e8d2-45f6-ad50-a21c41ea1537.md) · *technology*
+- [African leaders gain in confidence despite setbacks](b2cc9bd3-156b-4b70-a1a1-e11ff4c9dcd8.md) · *ft*
 - [Nikki Haley steps up attacks on Donald Trump as Republican race moves to New Hampshire](fb957511-2695-44fd-8ed7-70e1d4e210ac.md) · *ft*
 - [What the west forgot about democracy](f5fc04dd-6885-4835-8d5a-b07a344d51ee.md) · *ft*
 - [Terence Blanchard and Kasi Lemmons on making movie – and music – magic](4e8f9926-57ff-484e-bc5c-0cba5fec9142.md) · *ft*
@@ -42,6 +43,7 @@
 - [Ola Electric heads for two-wheeler IPO in India’s first EV listing](59d54ef1-dc97-426e-9dfe-d296a717625a.md) · *technology*
 - [Bob Diamond’s mid-market adventure](5b5dbc49-edcd-4847-ae55-44f123233968.md) · *ft*
 - [How can I maximise my charity donation?](ff67ef3d-d7ef-4a11-a7fd-56ec7221449f.md) · *ft*
+- [Trading firm tries to halt $60mn shipment of seized pigeon peas](b52e6021-e03c-4a41-a769-b26baf01cdd1.md) · *markets*
 - [A new galactic superstructure could undo science’s theory of the universe](128ea9a2-5544-4e3c-b23b-874d5a9190b0.md) · *ft*
 - [PwC drops some US diversity goals to meet changed legal landscape](20d1646d-2039-40de-abe1-f2270830b01f.md) · *ft*
 - [The Hindu temple central to Narendra Modi’s vision for India](de699b3e-1e47-4248-a036-ad744af0f0b1.md) · *ft*
@@ -65,6 +67,7 @@
 - [Week 3: Quiz questions](5a82e896-24be-4f4d-883a-6a24a85c6ea5.md) · *ft*
 - [Why and how are gilts trading at a spread?](a2a85be9-1240-45d9-9c9b-7e38ea606687.md) · *alphaville*
 - [Who stands to gain from China’s demographic collapse?](2280578a-336c-4729-989b-25b88e97cdcd.md) · *lex*
+- [Wizz Air in £1.2mn extra customer payout after regulator orders complaint reviews](abfeda91-a365-456b-9959-5cfe2153b0ca.md) · *ft*
 - [DUP foils latest attempt to recall Stormont as N Ireland workers prepare to strike](8a49b77e-7ed6-46e9-8e32-c7f2a49e225e.md) · *ft*
 - [UK house prices fall at fastest pace in more than a decade](d4e9537f-a486-4b8a-bead-e51a4bc68921.md) · *ft*
 - [What’s next on John Kerry’s green agenda?](277686bb-5303-4629-a8a6-2122cb59ec04.md) · *gillian-tett*
@@ -102,6 +105,7 @@
 - [China reveals a double dose of disappointing data](a8595b86-6273-4209-8eea-c283670e1318.md) · *ft*
 - [US Supreme Court reconsiders longstanding doctrine on agency power](1e619fb8-46bf-4dd8-b8fc-4b6121825ce7.md) · *markets*
 - [Hedge fund Caxton suffers in choppy year for bond markets](8e2a9cf7-5471-4226-9996-709dca5e6b38.md) · *ft*
+- [Hapag-Lloyd Maersk deal signals shake-up in global shipping alliances](c0fec644-a08d-46dc-ac14-9bf359af70ab.md) · *ft*
 - [China is not alone in having unreliable growth data](187e4183-8e7c-44f3-88c0-444aa0594791.md) · *ft-view*
 - [UK financial regulator to probe firms on sexual misconduct and bullying claims](51a1e0d0-de3c-48ed-8053-501bab56e480.md) · *markets*
 - [Workers at Welsh steel plant braced for widespread job losses](8886ae57-ab49-4edb-8e37-70eb9f6ff4e2.md) · *markets*
@@ -109,6 +113,7 @@
 - [US Treasury team set for Beijing talks on economic co-operation](a0b9145b-f82d-470e-b2a2-3d35b9ee9b05.md) · *ft*
 - [Apple Watch sales ban can resume, US appeals court rules](ba86db2c-3bb6-4427-aa98-5fac1b62deeb.md) · *technology*
 - [FirstFT: China steps up military exercises around Taiwan](36b6cf89-0b37-482d-9de1-0f269a01ed6b.md) · *ft*
+- [Poland’s former deputy foreign minister arrested](ba4f6810-ead2-46ad-aaf3-40f3a40dca3d.md) · *ft*
 - [Don’t stop now on climate policy, scientists tell EU ahead of elections](dc39ae88-76e6-47a4-abf6-04278fed6eaf.md) · *ft*
 - [Correction: Neri Oxman](844bfe58-0165-4bf5-8138-fe3e0cbc5b06.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](09869201-127d-45c8-b41e-3d27931614a7.md) · *ft*

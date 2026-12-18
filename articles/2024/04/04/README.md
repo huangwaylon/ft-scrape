@@ -1,8 +1,12 @@
 # 2024-04-04
 
-54 articles · [April 2024](../README.md)
+101 articles · [April 2024](../README.md)
 
 - [Record amounts of sewage flow into UK rivers](3618be70-cb66-4ab6-8709-5c57c54f2055.md) · *ft*
+- [Letter: From online to print, with no withdrawal symptoms](45e12481-4353-4dba-b4e9-74d6c101f356.md) · *ft*
+- [Letter: Giving women the facts about egg freezing is vital](241fd217-7869-4948-a4b7-d05286ef2044.md) · *ft*
+- [Letter: It’s manager inaction that induces worker apathy](3fb5676b-1bbf-4655-bae4-b1bef41359a1.md) · *ft*
+- [Letter: End Thames Water woes by creating customer-owned utility](cb602eef-c820-435c-ae13-093714f5e67d.md) · *ft*
 - [China’s quant funds count the cost of regulatory clampdown](44777674-c9e0-440a-8e63-cae5f2c3e910.md) · *equities*
 - [Corporate wellness start-up Gympass prepares for IPO with rebrand](31a60ddb-8f6c-4c55-9354-829d488c420d.md) · *markets* (equities, technology)
 - [Is Japan at a turning point?](de7be808-913a-4f96-8c8f-0aa6bfff2c1d.md) · *ft*
@@ -10,49 +14,92 @@
 - [Chinese robot maker says protectionism will not stop its march](0cdf78f9-e2cc-48ff-ba65-027f1cf83334.md) · *technology*
 - [The political lessons from Australia’s defiance of China](2939c0f3-6bbc-4ed5-9f7b-9837948cd03c.md) · *ft*
 - [Swiss regulator seeks to block investors from accessing Credit Suisse AT1 files](98defa96-3be9-40e7-a049-4ec102964778.md) · *markets*
+- [Abrdn shareholders urged to reject pay report over new CFO’s £675,000 salary](2ea3aef0-d615-4b10-8aa2-71502e935a04.md) · *markets*
 - [Collectibles — an enjoyable way to lose money](895f63c3-b5fd-462f-bac9-a37c30f345af.md) · *equities*
 - [FT ranking: The Americas’ Fastest-Growing Companies 2024](d4a20767-ea0f-4f8e-972d-84a513345784.md) · *technology*
+- [Tusk’s public TV overhaul boosts Poland’s Fox News wannabe](748b55eb-431a-4817-8748-a8deb78ee37e.md) · *ft*
+- [Private equity stakes unloaded at a discount as investors seek exits](a1612484-6511-41f3-9e3a-83eb2dea0347.md) · *markets*
+- [Treasury considers UK tax reforms to boost philanthropy](ac80dfc9-a579-4912-80cb-4b191da4d984.md) · *ft*
 - [Iran grapples with response to deadly consulate strike](fb998993-d226-464b-9688-19d15a1df708.md) · *ft*
+- [Mark Bradford’s art of glass](ebe05d73-5f4f-4555-bd87-dcd2102ccf95.md) · *ft*
+- [An Italian meal to cook with children — by chef Jacob Kenedy](7e4548c4-f029-40ac-8bcd-b2864e718962.md) · *ft*
 - [Could the ECB cut rates before the Fed?](3ee9dcd2-1dfb-4e71-bbeb-f3929b93334a.md) · *ft*
 - [What next for Britain’s broken railways?](e2844ae9-dd66-45c3-a747-f84f10078c64.md) · *ft*
+- [The next pandemic is coming. Will we be ready?](d40a3add-8151-4910-aabd-3f1dafabcc35.md) · *ft*
+- [Tesla dip: blip or bust?](370811f7-c160-401e-b17a-e81e91e965f6.md) · *ft*
 - [Transcript: Tesla dip — blip or bust?](5a737ef1-4ced-4714-b6c5-9a3e06c2a993.md) · *ft*
+- [The US economy is normal again](718cb338-a985-46e3-a518-fa999a490391.md) · *unhedged* (markets, equities)
 - [How Europe lost faith in the power of EU-US trade talks](47396d69-bd47-4c1f-bbb9-387da57163b1.md) · *ft*
+- [FTAV’s further reading](b578e762-f7d2-416b-afc9-c6153a992dd8.md) · *alphaville*
 - [Ripley review — Andrew Scott is a calculated operator in new Netflix series](3c0a5eac-45ae-4c3f-a35d-bcf80bdcbf73.md) · *ft*
 - [US defence secretary rebukes Israel over killing of aid workers in Gaza](725b3176-1bdc-4dae-a8ed-d21ba7158500.md) · *ft*
 - [TikTok’s fate and Taiwan tech suppliers’ shift](2d7f9308-5126-4f94-91a1-366036e25173.md) · *technology*
 - [Gucci owner Kering buys Milan building for €1.3bn in Europe’s biggest property deal since 2022](abe51c7f-39f1-4aca-b5b6-3a00f2cd2cc9.md) · *ft*
 - [Rock band Kiss sells rights for $300mn to company behind Abba hologram show](2ececa9a-d9de-409b-9561-a77a923709fa.md) · *ft*
+- [UK’s undecided voters offer little solace to Tories](0280953c-a806-44a0-8e06-7f5cbba2d21b.md) · *ft*
 - [Denmark fires defence chief over Red Sea failures](96a4406c-b0e9-46b8-af08-b5e014e20ee1.md) · *ft*
+- [Billionaires’ love for Trump could backfire](6a066956-0604-4088-9d0f-ed271e184500.md) · *ft*
 - [Rahel Stephanie’s culinary guide to Jakarta](5f4f4d2b-3ea1-4a84-89f7-3b7d49c55a04.md) · *ft*
 - [Gold or gilts: which is best for inflation protection?](1e1832aa-6d2b-4edb-93e7-b01b4575470a.md) · *markets*
 - [JPMorgan’s pivot to advertising means all companies are adtechs now](75a19ce5-53f2-4cd1-a509-d13db10e1fbc.md) · *lex*
 - [Turkish authorities yield to protesters over local election](1a19275c-a877-444e-bdaa-5aa4ee88f20a.md) · *ft*
 - [Chinese state banks are lenders to Thames Water’s parent company](79b73071-c5eb-4c99-8013-1f79e6cc0dee.md) · *ft*
+- [The Unaccountability Machine — why do big systems make bad decisions?](0bb1b48f-b85a-4596-a0da-ac819bc69647.md) · *ft*
+- [The truth about power dressing](ff701b92-edc3-46dd-a465-5592aeb96081.md) · *ft*
 - [Brâncuşi, Centre Pompidou review — effortless magic from the first modern sculptor](3b3e2700-6a8d-4c6f-b5b9-4608d829f56e.md) · *ft*
+- [Janet Yellen says US will protect green tech from China competition](b11195ef-cdb2-464d-9040-3f7dcda2f30e.md) · *ft*
 - [UK wage growth expectations fall to 2-year low](340cde6d-984c-4b1c-86d0-2b9dd431a7ad.md) · *ft*
 - [Can 23andMe reinvent itself as a drug discovery company?](b6b5c33f-1eb5-446e-9024-bd11d12a9cb0.md) · *technology*
+- [Happy two-year anniversary to Britain, global crypto hub](e60ea6b3-a95a-41a8-88fb-2f4e77533cb1.md) · *alphaville* (markets)
 - [Italy seizes assets worth €600mn in connection with alleged EU fraud](5e355251-8314-4892-8948-62a800c28bd7.md) · *ft*
 - [ING shows the way to win in European banking](e224f97a-05e8-4005-bae1-6b01060a667d.md) · *equities*
+- [The billionaire helping Trump hold on to his real estate](7c061c64-5ef0-433d-95d7-0dd11c739410.md) · *martin-wolf*
 - [Germany considers revival of national service in ‘landmark’ military reforms](414e11a6-9fb6-406b-941e-2ea6fdd4e1e3.md) · *ft*
 - [Kering’s €1.3bn real estate bet is a pricey distraction](abe821d6-9956-4f0f-a665-344154e9b287.md) · *lex*
+- [Scoop film review — behind the scenes of the BBC’s Prince Andrew interview](2904310d-74a5-46de-9b19-19297c88ca90.md) · *ft*
 - [Monkey Man film review — Dev Patel directs and stars in violent revenge story](01db130f-a432-411d-99db-45a9259db6fc.md) · *ft*
 - [Sugar review — Colin Farrell leads new Apple TV+ detective drama](665562ee-b72f-4a2d-900d-b1428d4dc58b.md) · *ft*
 - [Evil Does Not Exist review — city meets country in a delicate tingler of a film](d9e1b7f6-20bb-467c-bf67-b66d0a3ff7f9.md) · *ft*
+- [German far-right politician denies taking Russian money](366fad8a-d680-4b11-b7dd-ebe28fe04168.md) · *ft*
 - [Thundercat delivers dazzling bass runs and solos at Koko — review](917aa8b8-7299-4d8b-9a70-b999fc8cb804.md) · *ft*
 - [Hot property: five homes for sale in the Tuscan countryside](fab92ba7-86b0-43e1-8403-ebfde000bc57.md) · *ft*
 - [23 ways to look like a Babe](0dade271-4bc5-4810-a73b-a839538d231b.md) · *ft*
 - [New import charges crystallise cost of Brexit](70cf5ab1-bb16-4211-a33e-8fe04fe3b85c.md) · *ft*
+- [François Pinault’s grandson, 26, replaces him on Christie’s board](280ff31f-e857-4f04-9034-407416456ba7.md) · *ft*
+- [Intel’s turnaround looks set to be a long haul for investors](2f82ba1e-be02-4cd2-b675-1b4063d50d01.md) · *technology*
 - [Snickers wars reveal the enduring perversity of human behaviour](d2a10773-ac73-459f-93c7-b43e5d80a941.md) · *gillian-tett*
+- [Accenture boss Julie Sweet accused of ‘shaming’ executive with ADHD](07be48c3-fe61-4acb-9f24-59169ac094f0.md) · *ft*
 - [JK Rowling attack on Humza Yousaf fuels furore over Scottish hate crime law](12145ac7-fdc0-4c47-b155-c92b8ff0908f.md) · *ft*
+- [The uneasy truce between Donald Trump and Fox News](b70cf25b-1f1f-4726-bfa9-ff23913c3002.md) · *ft*
 - [UK under growing pressure to halt arms exports to Israel](69855ef9-da6c-41ed-bf53-a3a1542888a4.md) · *ft*
+- [Israel promises to open extra Gaza border crossing after Biden warning](4ff4943e-13dd-4cf8-bdf3-f593457ef3a9.md) · *ft*
+- [British billionaire Joe Lewis avoids US prison in insider trading case](00ea0949-135c-4604-8ca7-067bc4fc1072.md) · *markets*
 - [Rethinking Tesla and Apple](1f0b18d8-8566-4522-b2ae-5b84c04f576b.md) · *ft*
 - [Finance’s final frontier has reopened](372656c4-8d3f-4b01-b13f-27ac3ab448b0.md) · *alphaville*
+- [Transcript: Rethinking Tesla and Apple](7f36c69e-0fd1-472c-86d3-c0316d04de7f.md) · *ft*
 - [Oil tops $90 and stocks tumble as Middle East tensions jolt markets](55d9fde4-3add-4ff1-9112-d6b4df4cc6af.md) · *equities*
 - [Chinese fintech Ant Group targets global growth after Jack Ma’s exit](0d169bed-c445-451e-9336-418f21413ef8.md) · *markets* (technology)
 - [No Labels drops presidential bid in boost to Joe Biden](4aa840a8-0e52-4960-a6bc-f93f15be9c4a.md) · *ft*
 - [Labour and Tories set to trade blows over Britain’s rising tax burden](b85dd62a-2dde-4e25-ac5b-1ea409e678e6.md) · *ft*
 - [BlackRock’s Larry Fink to face vote on splitting chair and CEO role](284c4c42-5c8e-4694-8e6d-bb3f8171ec9c.md) · *markets*
 - [Donald Trump dealt series of setbacks in efforts to stop criminal cases](78b32245-abe9-4bd5-83aa-e600b91391a5.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](0b85deef-9893-47de-bd63-8d910819f44f.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](0dd5f79c-07a5-45d0-910f-9c1f4dc56ee6.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](0f9d72e9-1299-4439-acb1-cdbb02619c89.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](105da32f-bbf0-4c2f-b105-786c72c91653.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](48f12d5b-b7a2-4a6a-9b35-026d0ba0e2c2.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](57a8147d-89f1-4838-94af-e811620aaf8c.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](69f03e4a-0df3-4c2e-9db6-cb25c2cb41f3.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](6c9983e4-c770-44b3-9bbf-532e2a27cd28.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](6d5a53d0-7d72-4b16-b4d7-1306769c7293.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](79fea377-827e-4dc9-9973-314837445666.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](83aa6474-6362-4bbb-b920-64ef01ab643f.md) · *ft*
 - [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](aa3c0045-0016-4699-a7d5-0984e16e14b1.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](b6051967-60a5-424a-b76d-f4ed8b040876.md) · *ft*
 - [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](b6f92ea5-9961-470d-bcd4-ab461b3ffc3a.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](d0b753a9-975e-4966-ba9b-b5433bb9e179.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](d79a38d3-3dfb-41e5-a8e5-5ae0cbbf82ca.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](ea56241d-ed22-4471-b36f-34a2bc333bd4.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](ee674882-0636-4723-a8d1-ab7570aecf9d.md) · *ft*
 - [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](f19b6805-1b45-48fd-9a38-99cf68c4e6f6.md) · *ft*
+- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](f7d8b866-7722-4fe6-8951-a04428f5bbd1.md) · *ft*

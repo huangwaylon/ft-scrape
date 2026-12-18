@@ -1,8 +1,9 @@
 # 2024-02-02
 
-127 articles · [February 2024](../README.md)
+132 articles · [February 2024](../README.md)
 
 - [Letter: How to put Uncle Sam’s fiscal house in order](d9e97552-b94b-4e9e-a561-bf6fd932b6e7.md) · *ft*
+- [Letter: It costs a lot of money to feel com­fort­ably off in US](73186f56-168f-4333-bf24-d2f37ad127e1.md) · *ft*
 - [Letter: Let’s end the lais­sez-faire hir­ing of IT pro­fes­sion­als](ae0dde8c-be13-4b28-aef2-a0c0d7e7fb29.md) · *ft*
 - [Letter: Why rely­ing on robots can be a dan­ger­ous notion](44751d9b-4e07-48a4-b284-2e73c993d8c6.md) · *ft*
 - [FT Crossword: Number 17,645](5c95c57d-c3ac-431b-bc1b-e92eb3845b5a.md) · *ft*
@@ -35,6 +36,7 @@
 - [How Meta got over Silicon Valley’s disdain for dividends](80ca3bcd-e819-4002-90b3-3584239180aa.md) · *markets* (equities, technology)
 - [Even the posh are turning to pawnbrokers](b243f1eb-a84e-474f-b1e5-f08a120c77fc.md) · *ft*
 - [New Holcim boss faces long road to decarbonisation](9c5fa466-e450-42d3-bbc0-93e49858d197.md) · *ft*
+- [Shedding small brands offers balm to corporate owners](69a6297c-3aaa-451f-a644-530b8369dfd9.md) · *ft*
 - [Transcript: Big tech continues to rock](7b56982a-719a-4102-82ec-b3e7b26350f6.md) · *ft*
 - [Earwigging for Michael Gambon](65073415-6f97-47f5-9c2b-569a2b59f235.md) · *ft*
 - [Elon Musk gets squeezed in Delaware](243dc314-979c-4443-92fe-f0194e3e8343.md) · *ft*
@@ -59,9 +61,11 @@
 - [Jason Reynolds on the power of belonging](3e537d9e-7e48-4202-8311-1011fcf7f8d3.md) · *ft*
 - [Coco Capitán wants to connect](b97f5638-97b5-4f5b-aa4c-8c09d4abe070.md) · *ft*
 - [The shared passions of Lapo Elkann and Simon de Pury](35dd5c3f-c871-4ff3-8155-623e55b405ae.md) · *ft*
+- [Labour is in a muddle over its £28bn green plan and tax](6eb18b28-33a1-47e1-bd63-daf0787dd25e.md) · *ft*
 - [Ty Segall: Three Bells album review — clashing riffs and a serpentine groove](04f71bcb-02b0-4cf8-841b-4046dc9951cb.md) · *ft*
 - [A cunning plan to save the planet and museums all at once](24b9c1f7-04a3-44d1-8f69-d6361540dd76.md) · *ft*
 - [The ‘cult’ of Bukele: El Salvador’s bitcoin-loving strongman heads for second term](9ec562bd-4aef-4867-9ff0-3bd3194dca3d.md) · *ft*
+- [How to keep houseplants happy in winter](4eb7fe45-95a1-45e3-b4a5-bae0c1b1a659.md) · *ft*
 - [Tesla’s board took a holiday from managing Elon Musk](9aa4529c-36cb-4939-9ca5-5d2f721346ef.md) · *technology*
 - [ExxonMobil and Chevron notch second-biggest annual profits in decade](9a4f4609-1299-496b-8360-bb37b3480bc4.md) · *markets*
 - [BAE Systems buys UK drone specialist Malloy Aeronautics](d7ca328e-a336-4444-bb78-867c9db1a6f0.md) · *technology*
@@ -114,6 +118,7 @@
 - [The Trump factor is looming over China’s markets](1ef9aac2-a1e4-4f1f-a69c-00eeb734f10e.md) · *equities*
 - [US charges nine over Iranian oil smuggling](9c2c9f63-44b8-410c-84b7-942075ff3753.md) · *markets*
 - [Letter: FT leader’s Hebridean storm (in a teacup)](761d3533-5196-4a58-ab16-9481f8c452af.md) · *ft*
+- [Letter: Haley is right not to throw in the towel just yet](53905609-f8cc-4a3c-b853-196f71105c35.md) · *ft*
 - [Letter: No stopping Norway’s embrace of electric vehicles](8203b453-1817-4df7-bb23-4019d92b5e1d.md) · *ft*
 - [Letter: Corporate governance codifies past wisdom](c122fcf6-f871-4c0a-9d62-8d1d8fa481c7.md) · *ft*
 - [Letter: Buckley’s Boston bombast](b94182c4-c82f-41f0-8a26-56a099289436.md) · *ft*

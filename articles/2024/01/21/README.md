@@ -1,6 +1,6 @@
 # 2024-01-21
 
-38 articles · [January 2024](../README.md)
+39 articles · [January 2024](../README.md)
 
 - [Sunday Number 29: US Puzzle](81ea5090-6674-4f1c-8af9-9c42f0445ba8.md) · *ft*
 - [Pakistan’s economy cannot afford another election delay, warns Zardari](a401be87-9a27-4bb7-a4c3-479b4d953f1c.md) · *ft*
@@ -39,4 +39,5 @@
 - [Donald Trump holds big lead in New Hampshire as Ron DeSantis falls behind](2ab28b62-6a92-404f-bd24-f5a4900c43dd.md) · *ft*
 - [Round two for US Republican voters](94a45975-fe28-4c74-9766-797f0d40dd24.md) · *ft*
 - [Ron DeSantis drops out of White House race and endorses Donald Trump](334d84e1-87fa-4f7f-a016-1e5c2c0649c0.md) · *ft*
+- [FirstFT: DeSantis drops out of Republican primary race](49d1d507-7324-49d7-af2d-4018386e198a.md) · *martin-wolf*
 - [ExxonMobil sues to block shareholder climate petition](0e1b2c8d-8cc6-466d-89f0-e03fa4f9e9a0.md) · *ft*

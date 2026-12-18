@@ -1,34 +1,57 @@
 # 2024-04-16
 
-30 articles · [April 2024](../README.md)
+53 articles · [April 2024](../README.md)
 
 - [Letter: FDIC has a short memory](11d3b41b-1c7c-4097-9845-34a92f8ab1c3.md) · *ft*
 - [Letter: India eyes China’s mantle as Asia’s big economy](48856997-4b46-4561-8eb1-46ee124e5383.md) · *ft*
+- [US Speaker Mike Johnson says House will vote on Ukraine and Israel aid this week](8ca3ba57-328d-4f01-9ea9-c24653cd3f83.md) · *ft*
+- [China’s economic growth hits 5.3%](211467a7-5f5f-4cc7-b6fd-cd4a34eb582e.md) · *ft*
+- [Demand for Egyptian debt surges after $55bn bailout and investment package](dda039b4-a57e-4714-98a9-14bbb85bca51.md) · *markets*
 - [Inside CVC’s tortuous decision to go public](73f0f3f3-0a75-48e2-8753-a6dc34a88033.md) · *markets*
 - [‘Trump did this’: abortion ruling hands Biden opening in Arizona](66ff9c94-4499-43b4-8066-f767052bbf79.md) · *ft*
+- [Augustinus Bader: the making of a cult skincare phenomenon](bb377582-71a8-4b45-8612-9f0f15e2063b.md) · *ft*
+- [CVC hopes third time’s the charm](637034f7-ef06-45a0-ab08-18846694a1e7.md) · *ft*
 - [Investment Masterclass: confessions of a top ex-Citibank trader](4c5db8ad-bdd6-42c9-9b3e-538fbc4cc589.md) · *ft*
+- [Why the EU wants Nato’s help to protect its wind turbines](ae078412-e92d-46a4-aea8-5b454b1ec96f.md) · *ft*
 - [The equity rally is on pause](f38a3165-268b-4810-a417-42f23eb6772b.md) · *unhedged*
 - [Transcript: Investment Masterclass — confessions of a top ex-Citibank trader](098ea695-c183-4c06-8d2c-085ef647f510.md) · *ft*
 - [Rishi Sunak suffers Tory backlash as MPs back legislation to ban smoking](0635530f-3b69-4334-b5b8-4a1ec4d52a93.md) · *ft*
 - [European stocks suffer worst day in nine months](c6b6b4f7-fb87-40b4-a062-00eef8a8e6fa.md) · *equities*
 - [No one will win in container shipping’s game of chicken](7ec22885-0ca1-47c5-adc8-8bf3153c3da8.md) · *lex*
 - [A night with Van Gogh in Amsterdam](4bb94120-741f-4a32-ac5f-2cb321178063.md) · *ft*
+- [What will Mexico’s energy future look like?](4b364165-6fd3-44ca-81bd-17fb4147e4c9.md) · *markets*
 - [It’s probably Britain’s fault when stocks fall, even when it’s not](b161a526-9387-4cc0-8745-745a4795951c.md) · *alphaville*
+- [Mehek, Sadler’s Wells review — a passionate May-December dance-romance](8bdbecac-bf1e-4b16-9885-5fb96629713e.md) · *ft*
 - [Soaring debt levels put policymakers in a tight spot](70823840-2549-456c-8e29-4bdadc940444.md) · *markets*
+- [Threat of Middle East conflict triggers flight to safer assets, IMF warns](6414912d-46cf-49cc-99b4-f4f4b95fef1c.md) · *markets*
 - [The shadow of war darkens on the global economy](31158ec7-433b-4c0e-9f2e-8a13e8dd4750.md) · *martin-wolf*
+- [Stellantis chief’s pay package approved by investors despite dissent](9568f725-1d41-485d-b827-94c144d00d6e.md) · *ft*
+- [Ukraine creditors form committee as Kyiv seeks debt restructuring](56205cc4-16c3-4be4-aa69-d13f342c619a.md) · *markets*
 - [Jay Powell says US inflation ‘taking longer than expected’ to hit target](3d0ddbe1-4637-4262-ba40-934015606166.md) · *ft*
 - [High interest rate anxiety](5be02033-f14c-4500-922a-fb78ad91334f.md) · *ft*
 - [Comment est-ce qu’on dit “J Screwed”?](9d07e82d-0dbd-40b5-a1ec-749edd308357.md) · *alphaville*
+- [Alstom close to securing new train order for UK plant](50ce5597-b099-4d38-9d96-2dd1604c32c4.md) · *ft*
+- [Hunt raises possibility of more tax cuts before general election](af5a0369-e21a-4e34-b011-8b094a324fed.md) · *ft*
 - [Correction: Asahi](4dfb854e-34e9-49b5-b254-7c9274332cb4.md) · *ft*
+- [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](034c63e7-cb0d-4927-877b-12e97c93ef7c.md) · *ft*
+- [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](17ed6e05-956c-4fd3-98c6-104b591deee2.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](1d71e021-a488-4bf6-bc2e-fbe6bf7c1e73.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](1f8019c8-3efb-4da4-a91b-fc00840deb4a.md) · *ft*
+- [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](2846730c-4c35-4269-8fa4-f5a0d1d6cb71.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](2e938883-f9ce-4f25-b838-bccf120df62e.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](30c395e5-ec4f-4808-9f9e-6a3ad4d9562d.md) · *ft*
+- [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](44fb56eb-927e-443f-adfb-8bdc89684900.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](5563fdd0-4d8b-47de-8370-74644b3fabe2.md) · *ft*
+- [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](5dac24e7-d012-40bb-ba6d-ba64fa69f90a.md) · *ft*
+- [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](619a7d48-75ac-425b-b755-d5f3f5bc41e8.md) · *ft*
+- [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](63d41528-a3d0-4f05-a057-1098bc7a0488.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](63e9608b-9e24-442d-bccc-1b41ea72f0ea.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](7413083d-22d9-4023-a5df-f0b4da2a7b5a.md) · *ft*
+- [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](796015ed-546e-4b23-b7dc-eec2c7d018b2.md) · *ft*
+- [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](7ec32fb3-ce8a-437c-9367-42eb1185baf5.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](830ecee7-3743-4ac1-99f7-41da90614e49.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](976e3022-cf55-4625-869a-b70ebbd5a7b2.md) · *ft*
+- [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](f2ec5d17-c42a-4a28-b66c-4a0becc5d5d9.md) · *ft*
 - [News updates from April 17: UK inflation falls less than expected; Boeing engineer says safety concerns are ignored](f5edec30-ec58-4a8d-8876-ad079f578017.md) · *ft*
 - [FT Crossword: Number 17,710](8440c3c4-59cc-4c32-818b-e68cc9f35234.md) · *ft*
 - [MPs hit out at BBC for cutting local radio to fund regional online services](5138d4f4-2c21-4782-8602-608917ee2b77.md) · *ft*

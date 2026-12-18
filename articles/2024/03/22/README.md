@@ -1,6 +1,6 @@
 # 2024-03-22
 
-71 articles · [March 2024](../README.md)
+73 articles · [March 2024](../README.md)
 
 - [Letter: Nigeria has a chal­len­ging reform agenda ahead of it](5a5145d7-5266-424c-a1ce-568a5d0cd602.md) · *ft*
 - [Letter: Murdoch has US passport. Why can’t TikTok boss?](eb80f704-c7a0-4a99-9508-8b79ed8a74fa.md) · *ft*
@@ -59,6 +59,8 @@
 - [Elliott builds stake in Scottish Mortgage Investment Trust](eea4922b-71f4-4da1-8e63-ff49eb524045.md) · *ft*
 - [The Lex Newsletter: Jensen Huang is in his champion Era](78e5565e-4dc8-43c4-b9fb-82b31042378c.md) · *lex*
 - [Republican firebrand Marjorie Taylor Greene moves to oust US House Speaker](cbc6771d-e9e3-4563-89fc-2792407ef139.md) · *ft*
+- [Why I am blown away by windflowers](c5a53def-99c7-4786-b99e-57488a492f5c.md) · *ft*
+- [The pursuit of happiness](0f1fb65e-f5b2-4e9e-b5ca-9145c1af60ff.md) · *ft-view*
 - [Investors’ Chronicle: DFS Furniture, Trustpilot, Marshalls](fa2f769c-c2d4-4fd9-b645-993e9cd8201f.md) · *ft*
 - [Directors’ Deals: Departing StanChart banker sells shares](1d1fd189-111c-4227-9d91-82c590e147d5.md) · *ft*
 - [Dozens killed in attack on Moscow concert venue](c1f0ee58-57db-42ff-abdd-9a50acbd5426.md) · *ft*

@@ -1,8 +1,57 @@
 # 2024-04-18
 
-4 articles · [April 2024](../README.md)
+53 articles · [April 2024](../README.md)
 
+- [Letter: FDIC Swiss stance — case of pot calling kettle black](5fd3d6ad-b816-453f-9166-c87d5a3ab825.md) · *ft*
+- [China’s ‘red circle’ law firms rush to tap other markets](71a677a9-d45b-490b-a4cf-764ebb2f69af.md) · *ft*
+- [How Sweden’s stock market became the envy of Europe](edc1bba0-25ca-4148-96f6-d67e30f11a2e.md) · *markets* (equities)
+- [The freshest new tailors in London](a4e1e0e4-8933-4b6f-9147-b06d38fa4c55.md) · *ft*
+- [Hotspots turn not-spots as the rural housing market cools](40dd631a-51cf-4816-895b-d36479f30d04.md) · *ft*
 - [Iran oil exports hit 6-year high as west prepares sanctions](00bb5653-e9aa-4af1-8f9e-705137947b32.md) · *markets*
+- [Spanish drought pits tourists against locals in contest for water](a2523b82-0547-4e76-bb9c-e8b6d03e9992.md) · *ft*
+- [Thames Water could benefit from a spell of public ownership](2f0be3f9-7e47-4d2d-a2c0-c9fd80f1d0e9.md) · *lex*
+- [Western nations must engage with dictatorships in Sahel, says Tony Blair](4ee581bf-c09c-4277-8e9a-b9f5292331be.md) · *ft*
+- [Transcript: Iran raises the stakes with attack on Israel](97fd6ded-fd56-406b-b606-91fd8301a37f.md) · *ft*
+- [The Baltic balancing act over the threat from Russia](2047a8d3-3b6b-485a-bcfa-f42ae8e352ee.md) · *ft*
+- [Why grim geopolitics kept EU leaders busy over dinner](9d719f1a-6853-4676-ba00-21c527762753.md) · *ft*
+- [Are higher rates inflationary?](a613d015-4dac-4930-bcee-bb456247c99f.md) · *unhedged* (markets, equities)
+- [Neil Woodford says he is ‘neither hero nor villain’](385a5190-e1b4-4ef9-9cef-a1b1b2ea7453.md) · *markets*
+- [Sunak’s smoking ban will outlast him even if implementation struggles](bf31dd7e-56d8-4095-8932-10d3e7f5107d.md) · *ft*
+- [Qatar reconsiders mediator role between Hamas and Israel](007b0cce-1778-4ba8-a3c0-0879e8492292.md) · *ft*
+- [Word up!](86590dbe-1bad-43e7-b929-9df5bb768baf.md) · *alphaville* (markets, equities)
+- [Live Nation deserves to face the antitrust music](b07aa12a-a796-4f43-b394-56baabf4e901.md) · *lex*
+- [Tory donor behind Rishi Sunak private jet flight hit by £14mn asset freeze](c857fc38-676d-497f-b201-cd221c3fed6d.md) · *ft*
 - [Watches have stopped](52a67e76-6a92-485a-ac0a-c81428128433.md) · *alphaville*
+- [Germany arrests suspected Russian spies over bombing plot](9ee73d65-9575-410c-acba-3bc8b0bc08ae.md) · *ft*
+- [Blackstone warns that private equity cannot return capital ‘overnight’](79b9dd79-809f-4d10-964b-3e4421dd8c9d.md) · *markets*
+- [UK proposes crackdown on foreign security risks to university sector](08cc2fab-8bb8-4552-9bcb-8dcd0ba8f7a1.md) · *technology*
+- [Sometimes I Think About Dying film review — Daisy Ridley shows her quiet side in eerie comedy-drama](16707b7f-a78e-4b89-a09f-ef6e79118771.md) · *ft*
+- [EasyJet targets another bumper summer of record profits](42894f44-0e2f-4415-98b5-ce00570a67d1.md) · *ft*
+- [World’s most indebted oil group hits out at critics](708cf2d4-2dab-4750-8a0e-9ee0714a2718.md) · *markets*
 - [Cocoa hits record high as global shortage worsens in first quarter](0709ee7e-a6df-43b3-81c3-afaa219df06d.md) · *markets*
+- [The AI race is generating a dual reality](8af1f467-2953-4cbc-a336-4c92c92e6792.md) · *technology*
+- [Biden extends donor lead over Trump](6cc31f51-69f5-44aa-844a-75945c54526c.md) · *ft*
+- [Amundi heads west in bid to be Europe’s BlackRock](f71fd569-7d6d-4284-ba89-33aa49055a65.md) · *markets* (lex)
+- [IMF warns of long-lasting economic impact of Gaza war on Middle East](591da71a-1055-40f1-8fe0-8da9fa4eca8e.md) · *ft*
+- [Hot property: five homes for sale around Lake Michigan](3a4d2ced-8471-49f7-9129-be42ca43f32e.md) · *ft*
+- [Meta unveils less ‘sanctimonious’ AI model as tech rivalry heats up](4e75dc1c-fa58-4994-99e1-79a8e607a35c.md) · *technology*
+- [What to drive to your wedding](87c1d574-e1ce-424a-ab5e-051aa89f1ef8.md) · *ft*
+- [Companies must rethink how they handle cyber risk](bfe01131-1ae0-4df8-bdfe-3447def01053.md) · *gillian-tett* (technology)
+- [CVC expresses interest in EY’s Italian consulting arm](07d729ff-78b6-442d-a44c-05d827a19be0.md) · *markets*
 - [Ukraine’s desperate need for air defences](909b47dc-b7ee-435b-a7ae-7c045af7677a.md) · *ft-view*
+- [BHP told to hand over executives’ employment details in Brazil dam disaster litigation](94c1e847-44c4-4fc2-a646-6965710d0086.md) · *ft*
+- [News updates from April 19: Israel launches retaliatory strikes against Iran; S&P 500 falls for third straight week](1bf5221f-866b-439b-9e56-98c7cc4530f9.md) · *ft*
+- [News updates from April 19: Israel launches retaliatory strikes against Iran; S&P 500 falls for third straight week](58fe7902-d542-4cc1-a31b-b065e81fe2ed.md) · *ft*
+- [News updates from April 19: Israel launches retaliatory strikes against Iran; S&P 500 falls for third straight week](7b437bb6-5f84-4871-949c-255bf589052d.md) · *ft*
+- [News updates from April 19: Israel launches retaliatory strikes against Iran; S&P 500 falls for third straight week](95d93f99-d0a8-46aa-8e16-38f94c5b6db1.md) · *ft*
+- [News updates from April 19: Israel launches retaliatory strikes against Iran; S&P 500 falls for third straight week](b01c8476-3aa3-4056-9162-a8fe60239fda.md) · *ft*
+- [News updates from April 19: Israel launches retaliatory strikes against Iran; S&P 500 falls for third straight week](b184fa80-e889-4f5a-90a7-64374b0973d3.md) · *ft*
+- [News updates from April 19: Israel launches retaliatory strikes against Iran; S&P 500 falls for third straight week](bb604463-b32e-4b66-814d-b640462266f1.md) · *ft*
+- [News updates from April 19: Israel launches retaliatory strikes against Iran; S&P 500 falls for third straight week](bdefb050-c694-4d99-945a-4504130ff8ca.md) · *ft*
+- [News updates from April 19: Israel launches retaliatory strikes against Iran; S&P 500 falls for third straight week](d5098547-dcaa-44e7-bd54-b77c71f46ed9.md) · *ft*
+- [News updates from April 19: Israel launches retaliatory strikes against Iran; S&P 500 falls for third straight week](fce846c8-efb1-4d31-aa6f-67322bde65c1.md) · *ft*
+- [News updates from April 19: Israel launches retaliatory strikes against Iran; S&P 500 falls for third straight week](fe8cb693-dfce-4f55-95c3-7d11684262b5.md) · *ft*
+- [News updates from April 19: Israel launches retaliatory strikes against Iran; S&P 500 falls for third straight week](ff3dc216-5443-4751-90f0-9a93c899a179.md) · *ft*
+- [Rishi Sunak launches crackdown on Britain’s ‘sick note’ culture](c2ce5fc7-81d7-4f07-b339-c868bcd6df26.md) · *ft*
+- [Extra 85,000 childcare places needed in England to meet government target](6e940654-ed9f-4f77-8976-7cd71a6c5463.md) · *ft*
+- [FT Crossword: Number 17,712](26ab03a8-c728-4ee0-ae96-53bc2206463c.md) · *ft*

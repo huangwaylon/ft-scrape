@@ -1,6 +1,6 @@
 # 2024-02-24
 
-42 articles · [February 2024](../README.md)
+47 articles · [February 2024](../README.md)
 
 - [FT Crossword: Polymath number 1,271](3aaff436-e95a-4071-8c87-ab63680cd7d6.md) · *ft*
 - [FT Crossword: Number 17,664](aa916811-1cbe-4a09-b767-60ff0c105e1f.md) · *ft*
@@ -26,10 +26,13 @@
 - [Holiday rental curbs won’t stop complaints about Airbnb](724e57d5-5bbd-457a-8441-7cd5594ae980.md) · *lex*
 - [Lawyer John Quinn on supporting the LA art scene: ‘It shows us back our city’](a4688b1e-1fa7-4d72-8eb4-d5548a9c39cf.md) · *ft*
 - [What Beaune does best](7f38e57c-8949-495c-a796-c653d47d02cd.md) · *ft*
+- [Design galleries proliferate in LA](8f280e6e-9966-40de-b674-8349d6cc72f6.md) · *ft*
 - [The strange marvel of China’s stone feasts](1cfab901-d916-49c7-9ada-be30d01a17b7.md) · *ft*
 - [Overheard in the newsroom: discoveries that could change the world](81dceec1-8ded-4275-9a20-ee9896b82b3e.md) · *ft*
 - [Football fans vs private equity](b7fdfda8-aab9-4e73-8a78-0cc063803cc6.md) · *ft*
+- [Nato chief says it is inevitable Ukraine will join defence alliance](3f7fd1cf-56f5-40ad-935f-839d76fd1e9c.md) · *ft*
 - [Visual analysis: Ukraine’s war of survival enters third year](39656a7f-fcf8-4ceb-b162-041863dc7a55.md) · *ft*
+- [HTSI editor’s letter: the art of sound](99a2ef00-af33-4096-93bd-b769039cc9fd.md) · *ft*
 - [Viktor Orbán rides out a scandal](ecd0a4a4-3717-44f3-a56e-8c606cf5b4a8.md) · *ft*
 - [‘Macho’ all-male Rochdale by-election fuels political divisions over Gaza](fc541a7f-4af2-4532-8915-e5d8262f3550.md) · *ft*
 - [How Klarna’s boardroom spat exposed a schism at Sequoia Capital](a7e3a6ae-3861-48eb-93a8-6169b6d074a9.md) · *technology*
@@ -39,8 +42,10 @@
 - [Farmers storm Paris agriculture fair as Macron promises more help](80849a30-aff5-4a3f-a8dc-ef3275fcc945.md) · *ft*
 - [How much more cash does Nikki Haley have for her primary run?](73234782-720e-4134-bb87-915607675fe7.md) · *ft*
 - [Warren Buffett admits Berkshire Hathaway’s days of ‘eye-popping’ gains are over](1a6f4bd9-b9c7-462e-8152-4ee52a41fba0.md) · *ft*
+- [US Election Countdown: Follow the money and politics shaping the race for the White House](928bc36f-289a-43ee-b790-d6a5fc5e4c49.md) · *ft*
 - [Reimagining the SPR](e948ae78-cfec-43c0-ad5e-2ff59d1555e9.md) · *alphaville*
 - [The sweet cacophony of the bar](193df972-0758-4a3f-b621-0802b82ee1d5.md) · *ft*
 - [Zambia says it has signed debt restructuring deal with China and India](5d97562f-b7a0-430b-a9e0-beb695a54f27.md) · *ft*
+- [Trump says he is a ‘dissident’ under siege from thugs in bleak speech](9aed41b4-0382-4a1d-8d01-3d370a5c1c9b.md) · *ft*
 - [US and UK launch fresh air strikes against Houthis in Yemen](50982a9c-0b85-442d-b0e1-c0bfed8598ff.md) · *ft*
 - [Argentina’s Milei meets Trump after hosting Biden officials](734da929-415e-4bc7-968c-6dd88fa610ba.md) · *ft*

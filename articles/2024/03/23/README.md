@@ -1,9 +1,11 @@
 # 2024-03-23
 
-38 articles · [March 2024](../README.md)
+40 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,688](e1c5020c-a3df-47cf-a5bc-3ac6df706770.md) · *ft*
 - [FT Crossword: Polymath number 1,275](c8fb2142-82f0-4e02-b206-f16086f27498.md) · *ft*
+- [Designer Scarlett Yang is turning biomaterials into art and fashion](b992a140-936d-481d-b13d-83301d551fd7.md) · *ft*
+- [Wong Chuk Hang is Hong Kong’s hot new art quarter](fff4968a-6ecf-4b81-999b-37a65e73364f.md) · *ft*
 - [Iceland to harvest more corn and less bitcoin, says PM](6432a24b-b7c4-4c2f-85a8-79108dbe0644.md) · *markets*
 - [Art Basel Hong Kong offers encounters with tapestries, tombstones and rabbits](7d77ce59-5ae9-4f6c-abe0-f899ca0a89c5.md) · *ft*
 - [Collector Uli Sigg: ‘I gave myself the task of showing the storyline of Chinese contemporary art’](407e6339-7d26-426e-8312-da81610854b7.md) · *ft*

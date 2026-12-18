@@ -1,8 +1,9 @@
 # 2024-02-12
 
-139 articles · [February 2024](../README.md)
+161 articles · [February 2024](../README.md)
 
 - [Sport and the city: skiing, cycling and running in Tokyo](5bfe0f2b-de8b-4b66-bb7d-3aeaa6fd6c22.md) · *ft*
+- [FT Crossword: Number 17,653](53d2ca55-7a22-4b74-a7bf-784f09a31658.md) · *ft*
 - [New biotech aims to alleviate suffering caused by skin diseases](a076888e-f6af-4a1b-8244-11a13daab778.md) · *technology*
 - [It pains me to say Hong Kong is over](27a2c28e-d28b-444c-97fd-4616ed32c675.md) · *equities*
 - [Rwanda bill flouts UK’s human rights’ obligations, MPs warn](9baecf78-39a4-4460-a466-413c27a5839f.md) · *ft*
@@ -12,7 +13,9 @@
 - [Letter: What isn’t clear in the Supreme Court’s ruling](2533b0b5-4b53-4ece-84f7-341d19e65fb4.md) · *ft*
 - [Letter: Immigration — a solution to labour market rigidities](7037628c-006c-4d31-94e5-fc0677a586b6.md) · *ft*
 - [Letter: Water group claims key to UK infrastructure puzzle](a92b5d2c-0847-4e3c-8f59-af23431fac97.md) · *ft*
+- [Exclusive Singapore wine club closes as ultra-rich shun flash for discretion](26c45d81-6d42-48be-8d4c-38b18214c35d.md) · *ft*
 - [Qatar releases eight Indians sentenced to death for spying for Israel](18a264f6-2205-47fa-88f3-4f351edfc01e.md) · *ft*
+- [Letter: BlackRock boss sounds like a latter-day Paracelsus](811993cc-b223-45c8-b642-ea007aa67496.md) · *ft*
 - [Letter: Governments ignore costs of transition at their peril](9d6114ec-c7b6-4e66-947d-861d8b37d423.md) · *ft*
 - [Letter: Gaza aid effort must focus on alleviating the suffering](402733f3-16a2-4fc9-902d-be53c0bd65a3.md) · *ft*
 - [A popular anti-populist’s exit poses a challenge for Indonesia](1e1179f6-1977-4b01-82a2-4ea32b3393ae.md) · *ft*
@@ -21,8 +24,10 @@
 - [War on Hamas unites Israelis in quest for ‘total victory’](b0fc46cc-5585-4255-a23f-aab044148a7d.md) · *ft*
 - [Israel rescues two hostages seized by Hamas](67a59ab2-70c3-41cb-bb9b-02061b005c05.md) · *ft*
 - [Imran Khan rises again in Pakistan](c84e0a06-6c38-4e28-a083-6f1cef98de0f.md) · *ft*
+- [‘20 Days in Mariupol’ director Mstyslav Chernov](4543a317-3085-45dc-b2e2-8d658cfa9dc5.md) · *ft*
 - [Alice & Jack TV review — Andrea Riseborough and Domhnall Gleeson star in on-again off-again saga](d1446f32-3589-4685-8188-f93e53548774.md) · *ft*
 - [Busting myths and calls to action — a round-up of environment books](14e628c8-9eab-4788-bc7e-efb81559da49.md) · *ft*
+- [Morgan Stanley files for Vanguard-style ETF share class](345aad9c-a7aa-4ba3-9daf-caabcc6c0591.md) · *markets*
 - [The Gatekeepers podcast review — BBC series puts social media under scrutiny](910b1e5d-7ee8-41ed-80e3-19bdcbf8b21b.md) · *technology*
 - [Do independent advisers help or hinder IPOs?](37ece691-7a89-4694-8939-127cc1631436.md) · *alphaville* (markets)
 - [Aggressive beauty from a rebellious Estonian artist — review](96dc264a-8409-4056-a748-67604fd1be1a.md) · *ft*
@@ -40,6 +45,8 @@
 - [Brazilian football: the next frontier in global sport?](eea1962a-ae17-4d92-9fe8-d5407c17f2a6.md) · *ft*
 - [Transcript: ‘20 Days in Mariupol’ director Mstyslav Chernov](0fd2fa1d-b69c-4196-b6c9-d09e34dd5469.md) · *ft*
 - [Economics class: America should not allow its trade programme with Africa to die](c966b7d1-d919-4beb-838c-67b790e5a5ad.md) · *ft*
+- [EU to call for easier visas for scientists as UK rejoins Horizon](280a070c-e708-4885-89c6-d213eaebd5b1.md) · *ft*
+- [Transcript: Imran Khan rises again in Pakistan](2586a6f9-3df5-4ef5-9e30-9abc5cd65c08.md) · *ft*
 - [Why Trump’s Nato rhetoric is already making Europe less safe](6f4c48df-5023-496a-9595-62bb04284998.md) · *ft*
 - [George Iacobescu’s footprint on London](9805719b-04f6-437f-9815-45723e1a7cda.md) · *ft*
 - [FTAV’s further reading](8c3b0878-8f3e-4e2f-bf2b-0c85a427ed32.md) · *alphaville*
@@ -49,10 +56,13 @@
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](22ccac3a-797d-4886-ba68-83e057e88635.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](2a5fd0c5-ae4a-426a-a918-d79c02297569.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](31a1e391-ceb8-4137-882a-2121110bb542.md) · *ft*
+- [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](57ddf5e5-e5c5-439b-9abd-90ee67731b4a.md) · *ft*
+- [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](65574692-0c3d-47ec-ae52-ca96c6f87688.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](6b3f9123-e505-4a65-8401-e02a8aa23206.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](727aedad-29a5-4b23-bc56-87b674ec2af1.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](750f8c7b-17ad-400b-8fcb-91094bae0e52.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](87ac41d2-32aa-442d-a9c3-38a29da59bce.md) · *ft*
+- [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](885ead3b-b611-4a49-a407-4218c7b723ce.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](8e9b69a1-0218-4857-88c9-a2f84913f4d1.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](8fe214b3-a8c5-49e3-bf1a-ae7bd70f1dde.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](9e022597-3e06-40f0-b2ec-73d33ea18992.md) · *ft*
@@ -66,6 +76,7 @@
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](d7d0cd5a-9454-434a-b412-03df7834aa28.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](def6800c-c8ee-4315-baf3-c4608e5896e7.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](fe7a669f-9cf7-42a1-a2b8-bc7f0c6e85cf.md) · *ft*
+- [Ultros game review — absorbing action-platformer with a green-fingered twist](63c704ef-fd11-4b25-8b3c-5f3914761fbb.md) · *ft*
 - [Making plans with one eye on Nigel Farage](d3197bd0-bcb9-4c17-b84c-9810e6f33314.md) · *ft*
 - [FT Europe Innovative Lawyers 2024 open for submissions](343be4ab-ce3f-4bb4-9d6c-f3f4b0cd65e5.md) · *ft*
 - [It is too cheap and easy to set up UK companies](beed28a3-f08f-4d6c-bf5d-b3122d862a4a.md) · *lex*
@@ -75,12 +86,15 @@
 - [US biotech fundraising boom ends 2-year deal drought](5c45f23b-9b43-4a95-8dcc-44587317b0dd.md) · *markets* (equities)
 - [Laila Gohar serves up an alternative Valentine](bd13b8b1-81dd-40d7-af26-ba5cc77af45c.md) · *ft*
 - [‘Hedge fund nirvana’](f4738f1f-ba61-438f-88b3-95af4900606e.md) · *alphaville* (markets, equities)
+- [Data centres curbed as pressure grows on electricity grids](53accefd-eca7-47f2-a51e-c32f3ab51ad5.md) · *technology*
 - [The west has not gone far enough in sanctioning Russia](a51632b3-6a5e-420f-8044-866b11daca15.md) · *ft*
 - [The Gallopers by Jon Ransom — the thrill of the chase](fe51cdda-fef0-4395-b842-bcbd4d642d5d.md) · *ft*
 - [Unloved transition bonds are big in Japan](ea9c24cc-be8c-4f01-bb59-e80c3c6e4b5d.md) · *markets*
 - [Goldman: The US GDP–GDI gap won’t hurt you](0a747a64-5f9a-4ee6-a62e-c60dc148c283.md) · *alphaville*
 - [Peering through the gloom at the WTO meeting ahead](ee75756e-5edc-4e1e-ad49-75917e66226d.md) · *ft*
 - [US allies condemn Donald Trump’s ‘dangerous’ remarks on Russia](5e859788-7d75-4194-a848-6afb75ae29e8.md) · *ft*
+- [Believe looks to take music group private less than 3 years since IPO](6863d040-56cc-4168-ac66-9c7eef9957c8.md) · *markets* (technology)
+- [Labour defends not suspending Rochdale candidate over Israel comments](581c1552-18bf-4c17-a449-babecf40796f.md) · *ft*
 - [Left brain, right brain](93bc5f0d-8c5a-4163-b2b2-eec172d024d9.md) · *ft*
 - [Investors pay higher hedge fund fees for first time in a decade](0e82ad86-5967-4034-ad9b-a00c4db8708f.md) · *markets*
 - [Die Jüdin von Toledo at Semperoper Dresden is a dazzling but difficult opera — review](f920147d-8c24-4eb2-846c-eefd0d8aaff3.md) · *ft*
@@ -103,6 +117,7 @@
 - [Lenders can still get J Screwed](f06026aa-f9e7-4d6b-b9ca-5b7783f7560d.md) · *alphaville* (markets)
 - [Bitcoin price tops $50,000 after spot ETF launches spur demand](f243cd22-2f39-4c3c-b153-976e1ea48241.md) · *markets*
 - [Labour drops support for by-election candidate after Israel-Hamas claims](73e64287-e84e-4933-ae88-12fcdcc5be35.md) · *ft*
+- [Bank of England’s Andrew Bailey sees signs of ‘somewhat stronger ’ UK growth](4f24d958-7f73-430d-b069-2acc760b8842.md) · *ft*
 - [From banned general to dancing grandpa: how Indonesia’s Prabowo became favourite to lead](0e365a05-e87e-4cd1-a2b9-09e843e9403a.md) · *ft*
 - [FirstFT: Senate poised to approve Ukraine aid bill amid Trump’s foreign policy disruption](59a57a03-e0b7-420b-a478-4743ae5ea74a.md) · *ft*
 - [Donald Trump asks US Supreme Court to put presidential immunity ruling on hold](e580989a-3863-4466-a467-52150331f372.md) · *ft*
@@ -124,12 +139,19 @@
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](6727229a-f2e1-4ee7-9900-d7f0d3516fee.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](6e0a5f30-d98f-44a5-bbdf-0e977af7ca86.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](76826d2b-87b5-48b9-b5be-6d689f3904b2.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](770119ee-c627-4ecd-af23-5c5d315459dd.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](817ca10d-7692-42f1-8815-121d6b236ee5.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](83acaada-b426-4896-ba33-eb95a1ebd5a1.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](849ca8d1-175f-4ea2-9b69-10a178f2f98c.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](86c1e08e-51f3-455a-9e69-c188a83c69e7.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](87dbf7b6-39f9-4751-a231-63f534f58fa1.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](8d823085-6cf2-423d-8a20-0f51b22b62a7.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](9dcd88b4-95bf-4d9e-98a9-92ac27a5f5ac.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](9deef760-8ced-4506-b6e7-3414f1d74754.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](9f6b832c-78fd-4d67-8a4f-33a853d2bba4.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](a56b0093-3956-4dd4-9b6f-2f6104e42f37.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](a97b4c9f-9cfd-4c51-884d-8cb0110c0e83.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](aab45300-3853-494d-adac-4e0fd9fd9dfa.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](b4eaa4e5-578a-4f65-8896-47368a5e091d.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](c0dce096-a622-4ffb-991c-f37b653b43c2.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](c8a1be0e-a66f-4377-abde-19558afa321a.md) · *ft*

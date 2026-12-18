@@ -1,15 +1,23 @@
 # 2024-03-02
 
-26 articles · [March 2024](../README.md)
+43 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,670](c8cb9962-98cf-4019-bb71-9b892c1503f0.md) · *ft*
 - [FT Crossword: Polymath number 1,272](b7bee143-d669-498d-9741-193ec604398f.md) · *ft*
 - [Hunt to set out plans for private companies to trade shares on exchanges](e55a2b5d-3b8b-413d-8a4c-b3732ce7bcd3.md) · *markets*
 - [Poorly performing UK pension plans to face ban on new members](7508d1f3-72a8-40ba-aea5-8f01e99e4bbe.md) · *ft*
+- [Lawyers in Elon Musk pay case seek $6bn in Tesla shares](1512d925-7ded-4d67-993a-4fc03f2735fc.md) · *technology*
 - [Pension funds turn to credit to bolster LDI trades](e7faae72-4d9d-4286-afba-528d4e49ecfc.md) · *markets*
 - [Executive infighting adds to chaos facing the Post Office](fbe2c010-82e8-4f6e-a0c5-76d9761d11f2.md) · *ft*
+- [The fee fiasco weighing on St James’s Place](e8f1b2ed-b1d7-4311-a8c9-fb784c1b344e.md) · *markets*
+- [When tensions are high, politicians cannot afford to stoke the flames](7eaccbab-b847-4a72-8bdb-898b7d1ffa75.md) · *ft*
 - [Virtuoso Renaissance painting wins restoration prize](7439fdff-8adf-478d-aba7-3d9d369a250c.md) · *ft*
+- [An art sleuth on the hunt for lost masterpieces](275e3af9-ab44-494d-9c5f-edae73cce57c.md) · *ft*
+- [‘Degenerate’ artist’s unseen works arrive on the market](c632b734-c402-4df6-9270-385ed47c379c.md) · *ft*
+- [Willy Wonka and the great British shambles](85d8327a-a6c6-41ff-9d62-73fc5f841c8e.md) · *ft*
 - [AI meets Old Masters in the fight to authenticate paintings](101f6fde-0817-4fc6-9fe8-2b8d4b0f2c65.md) · *technology*
+- [The uncancelling of John Galliano](8ae8dfd2-0d9f-4fff-b6be-8e47e3988003.md) · *ft*
+- [Margherita Della Valle, the woman trying to turn Vodafone around](629e8dfe-f680-4697-a309-2786d7eb3d98.md) · *ft*
 - [House museums #57: Pearl S Buck](c0f48582-edb7-4c9d-913c-49f9f985c53b.md) · *ft*
 - [My cowgirl weekend in Fort Worth](72e4931f-d768-4c5a-8370-29f4cd9251b2.md) · *ft*
 - [Walmart is coming for your TVs](24f7cfe3-4b1c-433b-ab84-15172b614583.md) · *lex*
@@ -19,12 +27,21 @@
 - [How I found myself in the court of King Trump](a3b55a4b-b771-4ccf-901d-7e8a613d5a63.md) · *ft*
 - [What China can learn from the ashes of my boat](3dec1977-84cd-484b-8c03-37e03b1ec2f7.md) · *markets* (equities)
 - [What 500 (collective) years in the wine business teaches you](0b37d168-e178-48f4-b9de-d71d95ae4a5f.md) · *ft*
+- [Hauser & Wirth: the Swiss gallery that went global](323ea74d-827e-4f62-a08e-457e61e19ab5.md) · *ft*
+- [Overheard in the newsroom: who will be this year’s Budget winners?](62c788f8-8977-4ffc-aecc-b053125c7e0f.md) · *ft*
 - [‘Spoofing’ case might draw back curtain on high-speed trading firms](4fe0f032-07e5-41d7-ac85-cceb252129a3.md) · *markets* (equities)
 - [Battle to keep sculpture in Britain highlights European museums’ struggles](dd2316bd-1a07-4aba-a6d1-400cf67d680b.md) · *ft*
+- [Why encountering a beached whale profoundly changes so many people](5c73dbbd-f83b-4782-821a-185c453b93a1.md) · *ft*
 - [Leonor Fini, the Surrealist who rejected Surrealism](4d5c6e0d-e1b6-4fac-b1bd-75077bdc7e45.md) · *ft*
+- [Swamp Notes: Biden and Trump’s immigration duel](87621fb4-dfc9-4bb9-a29a-e7bc2abfc4bc.md) · *ft*
 - [Football team owners call for change](9b5aef28-e722-4e54-9630-d25cd295fea8.md) · *ft*
 - [HTSI editor’s letter: baking meets banking in this week’s issue](817aec56-2528-4a19-a771-8e585fef6b55.md) · *ft*
 - [How good is the £5k Lyma Laser Pro?](de0077d9-9ae5-4edb-88f4-54f3843f74f8.md) · *ft*
+- [From tea at The Ritz to corner shop cake: Claire Ptak shares her Hierarchy of Pleasures](d09ca5aa-95cf-4857-a619-ac788b4e58ec.md) · *ft*
+- [Putin at home and at war](8d0f04ac-3861-4fb8-852f-6e369747bd1c.md) · *ft*
 - [Santander shareholders urged to vote against Botín pay package](1aa48b0d-1676-41a2-965b-0879ae296413.md) · *ft*
 - [How The Body Shop’s new owner swiftly sold assets to its go-to fixer](2891467b-d651-45e7-b594-48cc04389bc7.md) · *ft*
+- [UK boards and investors push for higher CEO pay to bridge gap with US](e3599807-bfb0-4ad6-9db0-99fbba67677f.md) · *ft*
+- [Former Macquarie star trader agrees terms to join Swiss house Mercuria](4370c3bb-8ed4-4519-a0f0-4ee0bc768318.md) · *markets*
+- [Olaf Scholz promises inquiry after Russia publishes tapped military discussions](6effcf4d-c93e-42f4-96ae-20a0fd9e0c44.md) · *ft*
 - [Israel has ‘basically signed on’ to a ceasefire, US official says](b42490ae-8ea1-4744-8745-87123450c6c6.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-01-30
 
-116 articles · [January 2024](../README.md)
+118 articles · [January 2024](../README.md)
 
 - [Letter: Brit­ish nuc­lear timeline — world leader to also-ran](7ae89068-e005-4f05-99b8-62c331106028.md) · *ft*
 - [Letter: How fin­an­cial ser­vices can stop deep­fake fraud scams](847456db-3040-470f-a02f-e95d4eadc499.md) · *ft*
@@ -109,6 +109,7 @@
 - [Can Biden respond to Iran-backed attack without escalating the war?](a5b3ded7-6c10-4586-a263-d884c78ef592.md) · *ft*
 - [Can China rebound in 2024?](995f7fd2-74ac-4bee-9d60-df00d7a442cc.md) · *ft*
 - [Sotheby’s cleared of art fraud in Russian billionaire’s lawsuit](aab0e6c1-9cf3-4226-b093-1b6537bff696.md) · *ft*
+- [Transcript: Can China rebound in 2024?](07261650-a408-49d6-b687-3c2d07b4b8b0.md) · *ft*
 - [The “beach effect” and the benchmark](6ec06d80-c59b-40e9-b2c4-567b9cbc393a.md) · *alphaville*
 - [FirstFT: Judge blocks Elon Musk’s $55bn pay award](4dbfc3c2-39d5-464b-82a1-fb4c9975d569.md) · *martin-wolf*
 - [Alphabet’s advertising growth falls short of Wall Street expectations](df2b7d62-39cd-461e-ac4f-b6ded31a6687.md) · *technology*
@@ -116,5 +117,6 @@
 - [Europe’s top chipmaker Infineon boosts hiring in India and Vietnam](106d0130-8561-476a-9705-237108abccbd.md) · *technology*
 - [UK justice secretary says prison expansion ‘bogged down’ by planning constraints](51582422-b494-417f-bf35-a5d166fe45ff.md) · *ft*
 - [Ken Griffin casts doubt on Nikki Haley’s hopes after $5mn donation](bf846fb8-815b-43a0-9052-56f394fb5d50.md) · *ft*
+- [How can I help a grieving colleague?](14523179-ac10-426c-85d6-84146aada2d0.md) · *ft*
 - [Transcript: How can I help a grieving colleague?](9f1f8795-0d9f-428b-8da6-08d99d61a04f.md) · *ft*
 - [Elon Musk’s record $55bn Tesla pay package voided by US judge](4ea5fbbb-42a4-405f-a4cd-3f0528e66ccd.md) · *technology*

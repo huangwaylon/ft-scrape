@@ -1,6 +1,6 @@
 # 2024-02-13
 
-136 articles · [February 2024](../README.md)
+142 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,654](a8ed0229-80b9-4cd3-b26a-c85d7f6c9d6a.md) · *ft*
 - [Letter: When present­ee­ism can become ‘resent­ee­ism’](c7b76634-a192-4999-8705-77ac5a571cb3.md) · *ft*
@@ -15,6 +15,7 @@
 - [Super Bowl most watched US broadcast since Apollo moon landing](c3e2585c-db0f-4649-b618-df08fbe38682.md) · *technology*
 - [Japan’s PM Fumio Kishida seeks summit with North Korea’s Kim Jong Un](ac923f3a-b6d6-4de2-bd21-01e18f9806ce.md) · *ft*
 - [Ørsted chief vows to fight ‘with everything I’ve got’ to revive fortunes](fc0d0996-fdd7-4e2a-b4d4-bab9c5177a85.md) · *ft*
+- [Transcript: Wall Street fell out of love with equity hedge funds](8d12c1ab-8929-4f57-96b5-7497d867d3fd.md) · *ft*
 - [Sport and the city — a guide to fitness and wellbeing in cities around the globe](5cc1e2f5-1369-4a6f-b092-29de7e327173.md) · *ft*
 - [China’s ‘national team’ propels EM ETF flows to new record](99b4a489-c3ae-4b63-b84b-d1ceba717eee.md) · *equities*
 - [Do mixed-race people really enjoy the ‘best of both worlds’?](563bd9fd-e05f-4e38-9334-897e2e325f7d.md) · *ft*
@@ -32,6 +33,7 @@
 - [US Senate approves $95bn bill that includes aid to Ukraine](809d1fe2-e72d-45a4-a6db-20407f2a9ac5.md) · *ft*
 - [FTAV’s further reading](4e0a1e9b-f23b-4390-8bc0-a600460f7ca6.md) · *alphaville*
 - [Is Arm really an AI stock?](e585533d-fed8-44dc-8a4a-b08ff7f65e1f.md) · *unhedged* (markets, equities, technology)
+- [Resilient UK wage growth gives BoE new grounds for caution on rate cuts](8ef73964-2676-41f0-add6-d3b0d32a06cb.md) · *ft*
 - [Russia to double military presence along Nato border, Estonia warns](1ec23623-31b3-446d-aa8b-b60684f44cc9.md) · *ft*
 - [Thailand grants parole to former prime minister Thaksin Shinawatra](a5565071-dffa-4199-be33-1827fe1aaaa9.md) · *ft*
 - [Could Labour afford to underfund UK’s hollowed-out defence?](35fee8cc-4098-4914-8697-a894146cfeb0.md) · *ft*
@@ -69,6 +71,7 @@
 - [Beware fiscal fairy tales](6d476d45-d8da-4944-9ec7-96d7ccf7acc1.md) · *ft*
 - [Gazans flee Rafah ahead of expected Israeli ground invasion](d17a9a50-8c51-4da6-8f24-88279dbdd38b.md) · *ft*
 - [Barclays boss needs more than tweaks to regain shareholder trust](66e20e32-bc39-47e4-963f-aeba019fda23.md) · *lex*
+- [A Mirror, Trafalgar Theatre review — play within a play challenges censorship and totalitarianism](62f70027-d1e4-42d3-84c9-d2e85e1e4a2f.md) · *ft*
 - [Yodel to be sold off in latest unwinding of Barclay family interests](1fa52729-4c9c-42b3-9b24-3f395397a32a.md) · *ft*
 - [CVC co-founder Donald Mackenzie, who led the F1 buyout, bows out before planned IPO](b21bb7ac-d907-42cd-9069-41f3ef9fb021.md) · *markets*
 - [Nato defence spending to hit record as alliance braces for potential Trump win](2e7fe5e0-2eb7-4ee3-be04-22f9ca856bd4.md) · *ft*
@@ -118,6 +121,7 @@
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](848486fd-4043-4b21-a8db-9b87462cea24.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](84cccc88-c779-4cc5-b727-33e7d4a38bd9.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](861fad55-737d-45fd-8ff8-575e5abcde4d.md) · *ft*
+- [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](86fda701-8a90-4fc9-896d-2bc0a6acaed1.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](8ac22c3c-08e6-40be-8b54-014b277952a4.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](b0dc57ee-2c76-4193-a71b-09fd9182b96d.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](b56f3635-a447-4b0c-b7c1-21ac4269c8cd.md) · *ft*
@@ -129,7 +133,9 @@
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](c8e4ec6f-64e4-465d-a6e4-6e4e0ac96df7.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](c98f2816-bd06-40d7-8e4d-c53524f271a1.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](cc674303-157e-4c96-9e4a-393899c3e4ab.md) · *ft*
+- [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](cd6ca321-f97a-4cce-be12-b66a41c629a9.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](cf5cb8e6-8791-4884-8969-0c7342f1aaf3.md) · *ft*
+- [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](cfe7d7b5-e604-4fa6-a535-2196cf640052.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](d2c02b28-d499-45f7-9af3-9b1e08809e9a.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](d4088b72-501c-4873-adf6-ecf019535b86.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](d725a407-1608-4d11-8271-bbdde9fe943f.md) · *ft*

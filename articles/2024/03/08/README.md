@@ -1,6 +1,6 @@
 # 2024-03-08
 
-108 articles · [March 2024](../README.md)
+126 articles · [March 2024](../README.md)
 
 - [Letter: EU digital markets need to have a level playing field](b48a5898-59d5-4dff-aae4-6fed8620a64b.md) · *ft*
 - [FT Crossword: Number 17,675](e57437df-f367-45da-8d81-1cfb885aad14.md) · *ft*
@@ -23,6 +23,7 @@
 - [Why businesses are raising their relocation game](33fb2755-c279-4f68-ba5e-9764e04843dc.md) · *ft*
 - [Lina Souloukou: in the spotlight at the top of European football](a4391da0-7cd4-4762-a840-e5c98ac30713.md) · *ft*
 - [Grannies are acting as unpaid nannies](0beeda13-405b-43dc-b4fb-c8651b91e781.md) · *ft*
+- [Being fired: ‘I was stronger and more resilient than I thought’](55c0298b-9bed-482f-bae7-d241b5b42e36.md) · *ft*
 - [Career or family? The dilemma facing women in South Korea](20b24ad6-b204-4170-bd4d-74fdd0413214.md) · *ft*
 - [US unions woo female workers on gender pay gaps](5dcf4ddd-19ca-45e7-bed3-76e2f4fb9535.md) · *ft*
 - [How to manage tensions with colleagues and avoid confrontation](4f5bbaca-6e60-42af-b78f-4e3296d48420.md) · *ft*
@@ -45,6 +46,8 @@
 - [Transcript: A look at Temu’s murky business model](d4102063-3768-42d5-857e-35bf132b5b92.md) · *ft*
 - [American politics is undergoing a racial realignment](a7607626-5491-48bd-aa56-5a10cbeeb768.md) · *ft*
 - [What has replaced Silicon Valley Bank as start-ups’ favourite banker?](edc4bb8f-056f-4162-9398-1edb6f2931bf.md) · *technology*
+- [One year after SVB: we need better banking for smaller businesses](991a64ad-7eb7-4aec-b450-35324ff4dac8.md) · *markets*
+- [M&A giants debate Elon Musk’s war on Delaware](75852322-b395-4e33-adb8-76851c15e063.md) · *ft*
 - [Culture chat: Dune: Part Two, directed by Denis Villeneuve](586ca1a1-9067-4108-adc1-e58b1d91cf7f.md) · *ft*
 - [Joe Biden just kicked off his re-election campaign](dd5216f4-d2bb-40b5-b391-7b6d129c14d8.md) · *ft*
 - [Highlights from Joe Biden’s State of the Union speech](83aee92c-aaef-40cf-82ea-e7aa45ccf26b.md) · *ft*
@@ -52,16 +55,19 @@
 - [Cliff Asness: AI is ‘still just statistics’](50188553-1aa2-4704-ad9e-ef1e5cf0389e.md) · *unhedged* (markets, equities)
 - [FTAV’s further reading](05655d30-dab0-4f5f-9327-8273a3919a40.md) · *alphaville*
 - [Theresa May to step down as MP](509a11d5-7a02-4fb4-90d6-e4ca7834578a.md) · *ft*
+- [How high is your waistband?](74b284f4-10f9-4f07-946b-5fa9b9985d53.md) · *ft*
 - [The psychedelic reinvention of Patrick Cox](36e28f32-e944-476d-a855-b6a83aeb11ef.md) · *ft*
 - [Beneath the Labour tax tussle are both main parties’ ‘brand’ baggage](f06afd75-f613-49f3-82b4-93fba7b867f7.md) · *ft*
 - [The revival in vintage briefcases](a63cfe13-1934-4198-9abf-826c5483de15.md) · *ft*
 - [Jeremy Hunt: tax-cutting wizard or fiscal drag queen?](caee229c-6de0-404d-a3b0-767bfd59cdac.md) · *ft*
 - [Skechers’ family troubles](e8ebc549-d7ab-4b27-910b-1334426537c3.md) · *alphaville*
 - [21 buys for the Beastie Boy in you](9430d424-cd1e-4da2-9081-3afaaf35be9d.md) · *ft*
+- [£100 seats for a view of Perspex? Bargain!](8ead1092-c125-4628-9b33-8b9ba21e4ae9.md) · *ft*
 - [How Steven Mnuchin pulled off a $1bn deal to steady a teetering US bank](c8cc942d-66df-4a7f-a6a9-5d5816ccc6f8.md) · *ft*
 - [Whose house is it, anyway? The growing problem of inheritance](5f73012f-5ee3-445a-884f-009c11e7d2af.md) · *ft*
 - [Andrea Branzi’s experimental furniture at the Tefaf art fair](b38fd313-22fe-40b9-b470-0e1cd2a038ec.md) · *ft*
 - [Just like a business, an allotment needs good partnerships](f676b130-db95-432d-92e3-478f1e26ee2a.md) · *ft*
+- [BP names Aviva boss Amanda Blanc as next senior independent director](9cca509f-6188-4be3-9de3-8c157beb837b.md) · *markets*
 - [UK competition regulator raises price concerns over sugar deal](2d897602-dbe5-4889-b78d-318c9acdd4cc.md) · *markets*
 - [Why Europe’s peasants disappeared](a362cfb4-f7f1-46a8-90aa-62697fe85ea1.md) · *ft*
 - [FT Weekend Quiz solutions](b34c4872-daf1-4bcd-8e50-71e6c8135f30.md) · *ft*
@@ -70,14 +76,20 @@
 - [FT Weekend Magazine Crossword Number 681](015a3e4a-488d-4f1f-9df3-1f7b96bbd1f6.md) · *ft*
 - [EU and US accelerate sea corridor plan to feed Gaza](75f8b42e-1080-4ca1-8874-8e1d99ba292f.md) · *ft*
 - [Gender theorist Judith Butler: ‘What are they frightened of exactly?’](cfe35ca1-9dbd-4a83-a3a9-372967ab5fac.md) · *ft*
+- [EU countries to endorse Kristalina Georgieva for second IMF term](2305c2db-efa7-406f-8bc6-057e890c3750.md) · *ft*
+- [‘Non-buzz’ Budget leaves Britain’s Conservatives deflated](a37fc60c-f811-4809-bedb-6c067b5aea15.md) · *ft*
 - [Armed men kidnap hundreds of Nigerian children from their school](2c6856dc-1ce7-4022-ab0d-ec6fd10250e5.md) · *ft*
 - [French defence companies to put down roots in Ukraine](519a7518-a95c-4cd0-8989-f9b8f21c5a6b.md) · *ft*
 - [More lives lost than saved in Northern Ireland due to UK’s ‘Stakeknife’ agent, says report](b3625ca4-fd60-43c6-8d16-e3d8628ef869.md) · *ft*
 - [Flash GDP numbers are systematically pessimistic. Why?](3b5a366c-2366-40c1-9e9a-0f594ce2d266.md) · *alphaville*
+- [US jobs figures beat forecasts but downgrades complicate outlook](c0d37d54-846b-45bf-81fb-3c32d89a8cda.md) · *markets*
+- [Spain’s supermarket thieves covet olive oil as prices surge](895f452b-fc16-4e85-8393-5bf85bc9b6d5.md) · *markets*
 - [Joe Biden’s dreams of Benny Gantz](e0e17423-2075-4a65-bc8b-c6e7f50b1caa.md) · *ft*
 - [FTAV’s Friday chart quiz](3b713ebd-0287-4141-a75c-619999e37460.md) · *alphaville*
 - [New York City Ballet makes a long-awaited return to London at Sadler’s Wells — review](5a9c6165-d9eb-45e9-a6ae-4660a6c74dd5.md) · *ft*
+- [Female business founders don’t need more roadblocks to funding](4307c8e8-ce44-4757-8011-32ef1dcacf68.md) · *technology*
 - [US regulator delays decision on Eli Lilly’s Alzheimer’s drug donanemab](cb549f9a-b331-43b1-b71e-7dcff82b4c0f.md) · *ft*
+- [Can Joe Biden win back America?](af0422d8-ce07-4887-9ee5-5f88d517ffd0.md) · *ft*
 - [Novo Nordisk chief seeks more deals to cement weight-loss lead amid ‘hype’](95d6a14a-e425-48bf-b8a6-2cb855d74f2d.md) · *ft*
 - [This wasn’t a Budget to swing an election](6eeea591-5e07-4cf0-a904-164b06668f47.md) · *ft*
 - [Sterling outshines rivals as UK economy holds up better than expected](8f6b1a29-bb26-491f-8cc7-a62deace09a3.md) · *markets*
@@ -88,7 +100,9 @@
 - [The horticultural marvels of a Mediterranean spring](5c8f224b-1cd9-4163-b819-31e2e720570d.md) · *ft*
 - [Ariana Grande album review — Eternal Sunshine is technically brilliant but lacks heat](9c5a03b1-9be5-4545-a865-53c4c46c9255.md) · *ft*
 - [How old-line Republicans missed their chance to stop Donald Trump](2c10b039-49da-404e-a4dc-5587686314ca.md) · *ft-view*
+- [JDE Peet’s replaces CEO and chair with ex-M&S boss Luc Vandevelde](e70f549c-44d2-4992-b198-cfe278c3dad4.md) · *ft*
 - [Joe Biden says he supports bill to ban TikTok from US app stores](76faa51d-f91a-4fdb-a6c9-c528529c8213.md) · *technology*
+- [Transcript: Jeremy Hunt — tax-cutting wizard or fiscal drag queen?](84d85e73-3bf1-4ac0-a98f-e58c0dc09b33.md) · *ft*
 - [Investors’ Chronicle: Clarksons, Reach, Inchcape](512118dc-aa43-45aa-9515-2478af764691.md) · *ft*
 - [Greggs on a roll as low prices and savvy marketing aid rapid expansion](37327d37-d58e-46a6-a8a1-213474759a3d.md) · *ft*
 - [Underperforming loans to St James’s Place advisers more than double](16f617ac-577a-489b-a56e-92d247ef2be4.md) · *ft*
@@ -98,15 +112,19 @@
 - [UK civil servant helped draft Michelle Donelan letter alleging extremism](29dc29a0-c44d-4f2d-b32f-bfa853108391.md) · *ft*
 - [The ‘factors’ investors should be wary of](db649295-9a89-4d25-b205-ef4c0b3a77df.md) · *markets*
 - [Luxury gym chain Equinox raises $1.8bn to avert cash crunch](be39a2d6-4757-402f-aa66-2d04761cabde.md) · *markets*
+- [Letter: Cricket correction](52369fb0-e624-47be-9a21-38662351fed9.md) · *ft*
 - [Letter: Maybe this is an answer to the problem of polarisation](476ce910-b807-45b8-83b7-c2f97f84f4ac.md) · *ft*
 - [Letter: Forgiveness, after a fashion](ba93bdc1-b99b-43af-bbdb-30a21eb22bfe.md) · *ft*
+- [Letter: Who needs an app, when you can talk to a stranger](8f9eeaf3-2a75-42a2-b9e8-375e89529add.md) · *ft*
 - [Letter: Investment tip keeps active managers on their toes](27f04961-6a67-4e0c-ab71-22cc6f23019f.md) · *ft*
 - [Letter: Satire vs the real thing](4bd51c92-95e1-4a27-a900-748d770f6b76.md) · *ft*
 - [Letter: Ask the monkeys. They’ll have something to say](b589756f-e280-4f4d-a206-66cf3f8228a9.md) · *ft*
+- [Letter: Society is too quick to see unhappiness as a mental health issue](56e64109-9722-4ba4-a50f-409a2323f482.md) · *ft*
 - [Letter: How to end the influence of money in US elections](c7f9eaf6-022f-4cca-a65b-fec00c95723f.md) · *ft*
 - [Honduras’s former president convicted of drug trafficking](1b13d54a-55ef-43cb-82e0-0005d2b0a9a2.md) · *ft*
 - [Central bankers see victory within reach in push to tame inflation](76d07a7e-3af4-4024-854f-61828ad1b25a.md) · *ft*
 - [From Mongolian football to the ‘Pasta Prince of LA’](cf4caf90-d401-483c-b784-9a3c8ee89ba2.md) · *alphaville* (markets, equities)
+- [Israeli cyber start-up in talks to raise funds valuing it at over $10bn](4c914acd-b088-40ce-be2b-a50125e24978.md) · *technology*
 - [Feelings in the frame: when paintings pinpoint our emotions](1a623935-0b34-470e-a19c-128b8fbe9d02.md) · *ft*
 - [US says Gaza humanitarian aid pier could take 60 days to be built](c037d026-d55e-4f4c-971a-0421d900ddea.md) · *ft*
 - [Sam Altman returns to OpenAI’s board after review finds firing was unwarranted](cd82448a-2916-42f7-9d6b-9a2b3fd1a471.md) · *technology*
