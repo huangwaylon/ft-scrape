@@ -1,6 +1,6 @@
 # 2026-12-18
 
-45 articles · [December 2026](../README.md)
+50 articles · [December 2026](../README.md)
 
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
 - [Trump’s allies turn on each other as president’s grip on Washington slips](21a741bb-3548-47b0-8753-bcb5710b305b.md) · *home*
@@ -47,3 +47,8 @@
 - [Bank of Japan raises rates amid inflation pressure and yen weakness](71e0f823-6fbe-4731-b1f7-c0f290ac9b8b.md) · *world*
 - [Andy Burnham defends plan to scrap House of Lords](82152eaf-9cab-48fd-8941-088f99742fec.md) · *world*
 - [Germany is emerging from a multiyear slump, says Bundesbank](372abac8-5cb2-4814-a9b8-ae8981321689.md) · *world*
+- [How worried should we be about ‘bad actors’?](a693fb6c-d19a-4f64-a749-4d26813141fa.md) · *opinion*
+- [EU targets Netflix in crackdown on British loophole](7b0157ce-0cc3-42ec-a57b-2dbc3b16f665.md) · *home*
+- [Why does Andy Burnham want to scrap the House of Lords?](be1c01b7-f3ee-4900-a9ae-eda9f933087c.md) · *world*
+- [Kering boss Luca de Meo turns on Gucci staff in blistering town hall](a76046bd-fc1e-48d1-8959-b754f6ae3f48.md) · *home*
+- [Can mavericks rescue the high street with housing?](4b8632cf-8d5b-412a-a044-8820b9600039.md) · *world*

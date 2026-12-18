@@ -2635,5 +2635,45 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "a76046bd-fc1e-48d1-8959-b754f6ae3f48": {
+    "firstSeen": "2026-12-18T12:15:03.590Z",
+    "feed": "home",
+    "title": "Kering boss de Meo turns on Gucci staff in blistering town hall",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "7b0157ce-0cc3-42ec-a57b-2dbc3b16f665": {
+    "firstSeen": "2026-12-18T12:15:03.590Z",
+    "feed": "home",
+    "title": "EU targets Netflix in crackdown on British loophole",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "4b8632cf-8d5b-412a-a044-8820b9600039": {
+    "firstSeen": "2026-12-18T12:15:03.590Z",
+    "feed": "world",
+    "title": "Can mavericks rescue the high street with housing?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "be1c01b7-f3ee-4900-a9ae-eda9f933087c": {
+    "firstSeen": "2026-12-18T12:15:03.590Z",
+    "feed": "world",
+    "title": "Why does Burnham want to scrap the House of Lords?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "a693fb6c-d19a-4f64-a749-4d26813141fa": {
+    "firstSeen": "2026-12-18T12:15:03.590Z",
+    "feed": "opinion",
+    "title": "How worried should we be about ‘bad actors’?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
