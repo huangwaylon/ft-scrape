@@ -2907,5 +2907,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "d0759818-9e46-4a9e-9f31-a156aa89bf61": {
+    "firstSeen": "2026-12-18T22:15:22.675Z",
+    "feed": "home",
+    "title": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
