@@ -1,6 +1,6 @@
 # 2024-04-23
 
-104 articles · [April 2024](../README.md)
+109 articles · [April 2024](../README.md)
 
 - [Donald Trump masks his rage as ‘hush money’ trial starts](fa8ad5e1-b611-4ed7-90a1-b8b9d40319bd.md) · *ft*
 - [Vodafone’s India unit staves off collapse after record $2.2bn fundraising](be396f5f-8ae3-4717-b42b-73385afdce91.md) · *ft*
@@ -82,8 +82,11 @@
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](312f1e37-172b-46e1-8764-01723c25866a.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](352d14e2-db61-4822-9cd9-afe473d42c6f.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](3623fbfc-334b-4ba5-9276-7c160ca539a5.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](45a198e7-f818-4be2-9387-e6e679146f42.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](526ac3d4-2c5c-4451-854d-f6c06489b8a7.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](574249db-ef87-4595-8723-6cd62afc1512.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](5e123efc-c36f-44d6-8f34-04a4bf921ffc.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](63e5a433-838d-448d-8f1a-7c3b39173520.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](6f4e360e-99d9-448b-a6e4-a64ba46b4550.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](818e4bd7-3ad6-4fa0-afb4-2f8178eb5e52.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](95bb2aa1-ee44-460a-a5a2-75f343443dd5.md) · *ft*
@@ -95,6 +98,8 @@
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](af43c3e9-0a03-46d8-8c71-6450613a66a0.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](bb5f2758-67ac-4453-b967-262e6ed5facc.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](c96f6830-088d-4db2-98a4-1103f648b240.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](cc97fef3-f7fb-4079-9d0f-f9b985ceea2d.md) · *ft*
+- [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](cf37eacf-8528-4f9d-a0d4-070736e4ca57.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](cfc2de65-a111-4ff3-93c1-2e9a5916c40d.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](db55280b-74e7-47a1-a205-e11341b6339b.md) · *ft*
 - [News updates from April 24: Meta shares fall after earnings; Spain’s PM considers quitting](ea2185f9-c020-4c4c-b5bd-21fda61a2b4c.md) · *ft*

@@ -1,8 +1,9 @@
 # 2024-03-28
 
-96 articles · [March 2024](../README.md)
+107 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,692](a8a057be-1751-4bcc-a562-5bccfa3a26b8.md) · *ft*
+- [Letter: With print FT you know what’s worth reading](3f93fde5-8000-43d5-8d09-10ce480040a1.md) · *ft*
 - [Letter: No surprise unions back New York State’s debt plan](3b3c5690-31ab-455e-84de-8d808704fc55.md) · *ft*
 - [Letter: Willing the means on Ukraine arms supply](c34554ef-abd0-44c7-a4f1-1587a9aee067.md) · *ft*
 - [Letter: Subjecting Basel rules to a bit of cost-benefit analysis](6fe49363-3226-4aee-8632-e4465c849d63.md) · *ft*
@@ -14,6 +15,7 @@
 - [Fate of Byju’s founder rests with Indian court as investors try to oust edtech chief](49b41be4-0dac-4971-8ebb-358a13016ce5.md) · *technology*
 - [Why good news for Japan may be bad news for hedge funds](9422234f-a357-4486-b395-80ddc07153a2.md) · *equities*
 - [$75,000 for a baby? South Korean businesses float incentives as demographic crisis looms](bd481991-959b-46ba-98f0-a5d323d4d15c.md) · *ft*
+- [UK sends Canary Wharf landlord first cladding bill under new powers](1618a939-8737-4ebe-99cc-f505490a0c87.md) · *ft*
 - [EU hits roadblocks in reaching green milestone as elections loom](b9e7e292-8ac6-45c9-8098-8318ddb83256.md) · *ft*
 - [Is Europe battle-ready?](f3e0aec2-882c-4350-be32-9f978a0a5ae2.md) · *ft*
 - [OpenAI’s app store draws investors and students seeking artificial aids](7ca691f9-e4c7-46e8-bbc2-fe95464934f8.md) · *technology*
@@ -36,6 +38,7 @@
 - [Shopping’s magic moments](a7e71724-f883-486f-b61c-355a5857b40e.md) · *ft*
 - [Haiti has good reason not to trust the international community](fe55d71b-9cdd-4bc8-9fda-65a465889254.md) · *ft*
 - [BoE rate-setter warns against rushing to cut interest rates](4c74176d-af57-4fd5-a3c5-c757b6da53cd.md) · *ft*
+- [Ask a Stylist: how to wear wide-leg trousers](2c1c6aca-b1d6-4096-a2a5-fa532b98c960.md) · *ft*
 - [A new day dawns for the yen](19619616-f9db-43ad-92b3-a6d7062840dc.md) · *equities*
 - [Blockbuster M&A deals more than double in first quarter](2cd43668-7d52-44a6-a8a0-58325736c727.md) · *ft*
 - [Transcript: Is Europe battle-ready?](8ceba441-fdb9-493c-ac29-38e0cfcfdf7f.md) · *ft*
@@ -53,9 +56,13 @@
 - [Donald Trump aims to outraise Biden-Obama event with $33mn fundraiser](c0beab14-51f4-4672-bcd2-a3a93a75e7bf.md) · *ft*
 - [FTAV’s Friday charts quiz (Thursday edition)](62f25760-b789-43da-b488-0835aaca56f2.md) · *alphaville*
 - [FirstFT: Global M&A drought ends as blockbuster deals double in first quarter](cd88a9bd-4837-4ebc-aaa3-3f178b3dde73.md) · *ft*
+- [We can end the culture wars](4b58cc6b-6080-4afb-8bd4-e9cd6ba17c3c.md) · *ft*
 - [Donia, London: Fantastic Filipino food in the most soul-sucking part of the city — review](5395da35-8470-4ff2-9044-09a6713eb9bb.md) · *ft*
 - [‘Buy yourself a damn diamond.’ The jewellery disruptors speak](a4a9ff76-e1b2-4d8b-abce-6d98a492c554.md) · *ft*
+- [AI advertising start-up valued at $4bn after fundraising](4c7bee10-51d3-489b-873a-765157af8aac.md) · *technology*
 - [Where does the ECB go next?](e62d216c-d76c-4f63-a4e8-1830598c7d64.md) · *ft*
+- [Labour’s Angela Rayner refuses to publish tax records as police probe house sale](432fe63d-d023-469f-b8a1-ab27142385d7.md) · *ft*
+- [Singapore has lessons for countries worrying about debt](0ea2bcc4-1378-4dec-81af-0fb688edda31.md) · *markets*
 - [Drift film review — a remarkable performance from Cynthia Erivo](8c10bd13-1fa4-41a6-b791-352501819b6d.md) · *ft*
 - [Caledonian Road — Andrew O’Hagan’s state-of-Britain novel](6ea0afce-f9d8-4f8a-852a-ffb1bccc7621.md) · *ft*
 - [Disco Boy film review — punchy French Foreign Legion drama from Giacomo Abbruzzese](39615d79-54d2-4b3e-90ea-ea177379fc77.md) · *ft*
@@ -71,9 +78,11 @@
 - [How the US Supreme Court’s abortion pill case will affect the 2024 election](23625808-9792-4399-82c4-421859814cc3.md) · *ft*
 - [Britain’s China conundrum](c9e7d950-40d7-4a3c-a6a3-c8d24e7748e8.md) · *ft*
 - [The Sisyphean struggles of Africa’s aspirant middle class](6b6cea74-523a-47b4-99e7-8564bb1b130f.md) · *ft*
+- [German historians accuse Olaf Scholz’s SPD of appeasing Russia](23bfb139-8a03-408d-ad1f-0182b5b14bec.md) · *ft*
 - [My radical plan for The Garrick Club](fdbc56ea-5787-4396-8ac7-c10de0043312.md) · *ft*
 - [3 Shades of Blue — the jazz geniuses of mid-century America](2433ca57-efb1-4f81-97d1-bf30e1d517c0.md) · *ft*
 - [Thames Water enters its end game](c8e3973b-533b-46b8-869b-a79a5ded4e48.md) · *lex*
+- [Oxford-Cambridge Boat Race to go ahead despite ‘dangerous’ pollution in Thames](0428c296-9ea5-4528-a52e-53bc5aad5f4b.md) · *ft*
 - [Big ships, big problems](8e38759f-791c-4b27-9fc2-25ca02a8f4c7.md) · *alphaville*
 - [Seventeen killed on deadliest day of Israel-Hizbollah conflict](885fac1b-eb46-4c5c-9c82-571e238eee78.md) · *ft*
 - [Valentino appoints ex-Gucci designer Alessandro Michele as creative director](e2f4fd47-5318-488b-9f79-a09633bf1dc6.md) · *ft*
@@ -86,6 +95,8 @@
 - [Seven bags to snap up this spring](f8893f2b-451a-431f-bd81-135ae80af663.md) · *ft*
 - [FirstFT quiz: the week in news](02c9bd38-b2dd-49b6-a53d-8445b42957b1.md) · *ft*
 - [The uncomfortable truth on EU trade for Labour](e7ef55db-0421-4575-8b49-2626a04e54d0.md) · *ft*
+- [Grant Thornton partner pay jumps 11% despite growth slowing](2d36a47e-9c40-4747-9e57-26ca6d58481a.md) · *ft*
+- [La rondine, Metropolitan Opera review — Angel Blue’s luscious soprano ennobles Puccini rarity](3c2d1292-af5e-4480-bbd5-f50bf52dee0c.md) · *ft*
 - [UK to cut stock settlement times from 2027](10f3716b-11cc-4912-93c6-9a28ef752252.md) · *equities*
 - [AI boom broadens out across Wall Street](d91c9cd4-889c-4810-94ba-08b87a8397ef.md) · *technology*
 - [Top UN court orders Israel to ensure more aid reaches Gaza](40d70b23-a88f-4cab-a730-af2ae3accbcf.md) · *ft*

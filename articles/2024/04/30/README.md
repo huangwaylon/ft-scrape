@@ -1,7 +1,8 @@
 # 2024-04-30
 
-109 articles · [April 2024](../README.md)
+130 articles · [April 2024](../README.md)
 
+- [Letter: Advanced extra­ter­restri­als find Voy­ager 1. Just ima­gine](a39fe04d-44e4-44d3-9f62-a00dc8e539fa.md) · *ft*
 - [Letter: Why the sure-footed Swiss cent­ral bank has cut rates](eeb6a053-cc5f-46f2-a07a-d473eb1998b7.md) · *ft*
 - [Letter: Deterrence, not ‘nam­ing and sham­ing’, is the way to fight fraud](bcccfca2-66ae-40b8-a6d5-a30055759be5.md) · *ft*
 - [NHS in England needs 3 more years to recover from Covid, says chair](ad9668e6-b86d-45af-9ee6-3a903b6a9ecb.md) · *ft*
@@ -24,6 +25,7 @@
 - [Transcript: The Five Minute Investor from Money Clinic — Why liquidity matters for investors](febe25ee-293b-4cb6-8074-f7d219e456a7.md) · *ft*
 - [Why a fight over the next EU budget is already starting to brew](2917f2a2-0108-47a0-bb29-1c8659a34be0.md) · *ft*
 - [This CEO is really making the most out of his employee discount](93c56aff-7065-419c-ac24-5cbd0b4ff0f7.md) · *alphaville*
+- [‘Russian fertiliser is the new gas’ for Europe, top producer warns](90d977e6-ea05-4e49-a725-09234eecd147.md) · *markets*
 - [What does Elon Musk’s China trip mean for Tesla?](a2104f00-d9c8-4999-9400-7a712d022f79.md) · *technology*
 - [FTAV’s further reading](c4ce3418-dd1e-45f8-a44f-6f7fd50acc85.md) · *alphaville*
 - [Skydance deal leaves Paramount commoners begging for bounty](2f9c1d9f-9c61-41bb-963b-047249ce991b.md) · *lex*
@@ -31,6 +33,7 @@
 - [How technology can improve your company’s DEI strategy](5ec9de6c-72a6-4b8d-b39b-4444a64b5822.md) · *technology*
 - [When light floods Europe’s bond market](cbf43d9d-0491-417a-945a-0a5957102806.md) · *alphaville*
 - [Net inflows at St James’s Place drop sharply](7b6464d3-74ac-4f43-bfc4-f18accf42650.md) · *markets*
+- [European carmakers struggle with falling demand](d03bc69a-f312-417f-89f2-9e93e9a93a16.md) · *ft*
 - [Le nozze di Figaro, Komische Oper Berlin review — art, abs and gags](aceb7d99-beb2-4d14-8219-2c5665846b24.md) · *ft*
 - [RedBird IMI admits defeat in attempt to buy UK’s Telegraph](0cc8eeda-950e-4b6f-ab89-0e4c03c8b3e5.md) · *ft*
 - [May’s don’t miss list, from Hunza G’s summer pop-up to Zendaya’s T-shirt](2be14166-466d-4681-915b-0ee017d399d4.md) · *ft*
@@ -41,10 +44,12 @@
 - [L’Occitane squeezes investors to get a change of scene](377efed8-76e8-43fd-9284-73c5c5e31327.md) · *lex*
 - [Premier Inn owner to cut 1,500 jobs as it scales back restaurants](1ef8b653-08ca-41d0-aec5-51557aa55f0f.md) · *ft*
 - [Can private equity accelerate the green transition?](8cc8095d-aa9a-4598-9624-544d7aff9bf5.md) · *markets*
+- [UK mortgage approvals hit 18-month high in March, says Bank of England](d939f4da-d398-4b2a-b53b-3ad7463f3ba1.md) · *ft*
 - [Is the Fed’s next move a raise in rates?](865cb1ce-9301-4f5f-bd04-5e921a37fa63.md) · *martin-wolf*
 - [Götterdämmerung, London Philharmonic Orchestra review — fine coda to Vladimir Jurowski’s tenure](e3e1e3bc-fcf1-4ec5-abe7-2fac35bd47fa.md) · *ft*
 - [China says rival Palestinian factions express ‘political will’ to reconcile](7fd9e9d7-5992-4048-adf4-cbcd7a95d0d7.md) · *ft*
 - [Will the Fed try to spoil the FTC’s non-compete ban?](6afe4691-ebee-4331-b8b3-3596a66e406b.md) · *alphaville*
+- [Postcard from Lake Como: why the ‘world’s best hotel’ is going underground](c0f8954b-8fb7-4ffd-acf1-652194810c6d.md) · *ft*
 - [Europeans have more time, Americans more money. Which is better?](4e319ddd-cfbd-447a-b872-3fb66856bb65.md) · *ft*
 - [Satellite group SES to acquire Intelsat in $3.1bn deal](7022156d-bcde-4f3e-bf36-f32cadabee5a.md) · *technology*
 - [Eli Lilly lifts guidance after sales of Mounjaro and Zepbound drugs soar](304bd848-46a4-4aee-ae2c-47d98da3e6af.md) · *ft*
@@ -61,10 +66,12 @@
 - [We risk a lost decade for the world’s poor](3a210418-613c-473c-850a-36cde145d86b.md) · *martin-wolf*
 - [Why are Israel’s leaders worried about international courts?](440589b9-878d-4a6e-a8c1-50cf479e3609.md) · *ft*
 - [BBVA approaches Sabadell to create €70bn Spanish banking giant](6c3791b5-1bfd-4f07-9d1e-d39c95db36c6.md) · *ft*
+- [Harvey Keitel lifts uneven Holocaust melodrama The Tattooist of Auschwitz — review](cd8d7f91-8fff-43c8-91fe-1e582edada0a.md) · *ft*
 - [Top UN court rejects Nicaragua’s call to block German support for Israel](cde29c24-6d72-4302-be63-fe5c69f6a533.md) · *ft*
 - [Africa’s drinks scene goes international](d6632e11-8f81-498a-92c5-03d0b4671d70.md) · *ft*
 - [Food and drinks giants flag price pressure on low-income consumers](4bba19e2-be7c-4112-bf4c-b81e7735851b.md) · *ft*
 - [G7 pact to stop using coal by 2035 sets up next battle over gas supplies](c3e41090-aec9-4207-9cdd-37e52d046be6.md) · *ft*
+- [US reluctant to back stringent production curbs in plastics treaty](a1357843-3cde-4714-bcbb-906c43c1829b.md) · *ft*
 - [House Democrats vow to protect Republican Speaker Mike Johnson from his own party](04ce69a0-77c0-45b7-9fea-7e3167ebb45e.md) · *ft*
 - [BlackRock to launch Saudi investment firm after $5bn deal with Riyadh](0127f1d6-7b20-4b2e-8886-659d63e2e6a1.md) · *markets*
 - [Ralph Lauren, don’t go changing](358bdbf2-ac3b-4cc5-976a-56765f0c83ff.md) · *ft*
@@ -74,10 +81,12 @@
 - [Elon Musk fires Tesla’s entire supercharger team](114effb2-1071-4d93-b53d-00a96a0336a2.md) · *ft*
 - [Inside Apollo’s alleged grim-reaper gamble](71849085-79c4-4dcf-a032-c4ad90a730fc.md) · *alphaville*
 - [Deliveroo, Just Eat and Uber Eats to make direct checks on UK riders’ immigration status](41e80753-78b7-4a19-8d5f-a2f204d35f1d.md) · *ft*
+- [Why the US dollar is the world’s problem](b47ea947-c51b-4f31-a57c-835c17cd0178.md) · *markets*
 - [Jeremy Hunt warns FCA against ‘naming and shaming’ businesses under investigation](21094236-73d0-4d40-aa64-4c298d0140a7.md) · *markets*
 - [Amazon cloud sales growth accelerates as group prepares for more AI spending](28e3e064-df0f-4fc8-bb9c-1477f3ae125e.md) · *technology*
 - [Transcript: Why the US dollar is the world’s problem](f80fe7bc-9aaa-4961-8de4-fc4f3d2f76b9.md) · *ft*
 - [Biden administration plans to loosen marijuana rules](0ecc1f2c-af09-4b43-98d6-2fe899045f6b.md) · *ft*
+- [Man Utd executives to depart as Ratcliffe puts his stamp on club](a4c7a3bb-7f31-4619-bd17-2363897a6427.md) · *ft*
 - [What the US non-compete ban could mean for workers](f3af981d-e661-4667-babf-d8fcbf7cb96c.md) · *ft*
 - [Javier Milei scores legislative victories in Argentina’s lower house](170af35f-4315-4725-b358-b466ff3ef34b.md) · *ft*
 - [FirstFT: Police storm Columbia University campus and remove pro-Palestinian protesters](9cb4046d-f531-470c-b15b-42e6659e5726.md) · *martin-wolf*
@@ -103,11 +112,23 @@
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](9ae48305-7db7-4656-8d7d-7462600f6378.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](abcad212-0ff5-4ac9-803e-b227f055a972.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](ae3e0f97-de45-4ccf-9f9c-4ee9e67f1474.md) · *ft*
+- [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](b1f28408-658c-4462-ae5b-9ec423193449.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](b60f55ab-8e99-4571-9544-1064dff370af.md) · *ft*
+- [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](be089f0e-7316-4d93-8638-3d18767a51ce.md) · *ft*
+- [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](c05a9a67-ac8c-4a77-bd13-10375e0e2cd1.md) · *ft*
+- [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](c4edfeb3-5ee8-479c-88dd-2fa6e87a42a3.md) · *ft*
+- [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](c6b8aa2a-669d-4c94-8817-5485f2a88e94.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](ced50c84-f348-4051-abf4-dfeb1109f0cd.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](cf5be231-ce73-40a0-a6d6-e87b3663ba29.md) · *ft*
+- [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](d6d95cf5-548a-4c6c-988f-49089526b66b.md) · *ft*
+- [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](d8c1bd46-d495-4e94-b147-e65b86db12fa.md) · *ft*
+- [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](e5170e0e-8b2e-41d2-afd9-7be465041c76.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](e92e390d-7ea6-465d-bb7c-403adb2bbee5.md) · *ft*
+- [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](e99a8dd5-9677-4f7f-9b6d-809874b72071.md) · *ft*
+- [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](eb5a021a-be28-46b6-a43a-a4925e7e27ea.md) · *ft*
+- [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](ed896872-4064-4c9c-81ba-59647fbbf893.md) · *ft*
 - [News updates from May 1: Fed signals that rates will remain higher for longer; Yen gains amid intervention speculation](f414b91d-4d17-47e3-af6c-30aab64a1939.md) · *ft*
+- [Reasons why the AI stock correction may be overdone](b7462460-c7bd-4231-aca5-310da6bc6517.md) · *technology*
 - [Letter: Why do richer states suffer wider gender health gap?](53c1f308-feb9-4eca-aa87-6e5ea4d8ea9d.md) · *ft*
 - [FT Crossword: Number 17,722](190134e5-7a58-4c7e-9ae1-ec0bc08a0852.md) · *ft*
 - [Letter: The reason Keynes argued for an active fiscal policy](b8c851d5-15d7-4c22-a5b6-d1f8cd866532.md) · *ft*

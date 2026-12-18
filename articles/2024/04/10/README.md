@@ -1,6 +1,6 @@
 # 2024-04-10
 
-114 articles · [April 2024](../README.md)
+140 articles · [April 2024](../README.md)
 
 - [Letter: Some clear-headed thinking on net zero](d2836c99-9ca5-440c-9479-98294104ba08.md) · *ft*
 - [Letter: Credit Suisse debacle was regulatory dog’s dinner](f55a39c7-f898-441b-98e2-a834090bda89.md) · *ft*
@@ -11,25 +11,32 @@
 - [China’s Tianqi Lithium’s $4bn bet on Chile at risk of backfiring](cbb6b412-b9aa-480d-bf89-c72bd38c4563.md) · *markets*
 - [Labour’s non-dom plans a ‘catalyst’ for wealthy to leave UK, say tax advisers](b701a5fd-ada7-4590-be49-0488950b0289.md) · *ft*
 - [Can the economy rescue Britain’s Conservatives?](064dff95-badf-4f3c-bbca-8dc1c8afda4c.md) · *ft*
+- [How Janet Yellen struggled to move the needle on US-China trade](96824442-43a6-4a5a-974c-61c85827f50b.md) · *ft*
 - [Ecuador’s ‘unprecedented’ Mexican embassy raid](0a60b670-0482-4e6b-b8f3-eda4e7e152b1.md) · *ft*
 - [Design series: Jonathan Adler on making your home your own](1a283a7d-3525-4f51-967c-2bc304bdf847.md) · *ft*
 - [German industry unlikely to fully recover from energy crisis, warns RWE boss](5d98bcab-c8bc-49c8-83a0-88522194f64d.md) · *ft*
 - [At its Florentine factory, Ginori 1735 still casts a spell](b05012c1-47a2-4927-8735-c8b4d067278b.md) · *ft*
 - [European companies can close the valuation gap](d166b6ad-acb5-4996-912b-a4be3fa6931b.md) · *markets* (equities)
 - [Monaco private bank faces US lawsuit based on anti-mafia laws](f949684e-7f3f-4b20-b9ff-cd73270bac06.md) · *ft*
+- [Growth — it’s time for a reckoning](737a633f-7742-4e46-afae-6c45435d7048.md) · *ft*
 - [We need to talk about the conversation pit](180dcb4a-8446-4732-b5a9-6540c02b99bd.md) · *ft*
 - [Shell has a London problem](f4ff7170-d1e1-47ef-90b2-466b6addaeca.md) · *markets*
 - [Defiant Israel seeks to tough out intensifying international criticism](d84e6ba5-0ae3-440b-8d65-2aff3aa99971.md) · *ft*
 - [Big investors buy European bonds over US Treasuries as economies diverge](40530e13-3f73-4dfb-b6ca-7130ee539238.md) · *markets*
 - [Russia is filling the vacuum left by the west in the Sahel](f9fd4d44-fb63-40c1-8280-a1a685c63396.md) · *ft*
+- [What if global emissions went down instead of up?](9b11b105-6fb9-4470-ab8d-3d130fe8f26d.md) · *ft*
+- [Lloyds Bank axes risk staff after executives complain they are a ‘blocker’](6951335c-07f0-4e92-bd53-4fd69e6afa90.md) · *ft*
 - [St James’s Place advisers owe £920mn in business loans](aa70ac19-ae95-4800-9010-9c6db6ab1259.md) · *ft*
 - [UK plan for private share trading could encourage firms to delist, says Globacap](946422fd-2ab0-42ac-8fc7-5d9be409bbb2.md) · *markets* (equities)
 - [‘We’re trying to create that London Latin sound’](b9596e7f-8486-4a31-8f35-cddb9f7bfc89.md) · *ft*
+- [Lunch-break wellness: London’s midday sound baths](35b9104b-0611-48c6-b005-7859086c9792.md) · *ft*
 - [High mortgage rates lead to rise in lending scams](65da4b17-9c89-45c3-845b-97fcdc329e8e.md) · *ft*
+- [T Bone Burnett, architect of the Americana music revival, steps into the spotlight](4bb14bfb-79d0-4914-b484-a8236e6e4111.md) · *ft*
 - [The rusting Philippine ship forcing Joe Biden and his Asia allies to focus on China](ec967a36-c526-475e-83be-c35063ccc9ed.md) · *ft*
 - [City of London could bear the brunt of ‘non-dom’ tax reforms](a34505cc-d0b3-4247-8db3-7de0d9b253a6.md) · *lex*
 - [Investors pump $126bn into ETFs in March](949589ec-f6b6-49c2-9b51-65a1fa7c0217.md) · *equities*
 - [Transcript: Design series — Jonathan Adler on making your home your own](d74fbb9a-2431-45e2-9647-36fbd77a4001.md) · *ft*
+- [Wall Street turns to ‘solar grazing’ sheep in its push to go green](280beaf4-ee51-45d1-8867-21673b6a88cb.md) · *ft*
 - [Transcript: Ecuador’s ‘unprecedented’ Mexican embassy raid](1de6151d-1f5a-46d8-837e-5abb5c785bf9.md) · *ft*
 - [Craig Green: ‘I encourage my students to create fearless work’](2d2960a7-36c9-4eab-b64a-f5e860c54a08.md) · *ft*
 - [Can WeightWatchers survive the Wegovy era?](cc1e41b2-d6fc-4e60-8f2b-bf06c167d2c1.md) · *ft*
@@ -56,32 +63,42 @@
 - [America’s moment of truth on Ukraine](98f37cee-aaf6-47c5-b032-bde2968e00f0.md) · *ft*
 - [Markets slash bets on rate cuts after US inflation rises to 3.5%](0395f49d-ac44-4698-afc2-d4784204cf41.md) · *markets* (equities)
 - [MPs warn over lack of AI rules for UK’s creative industries](8c6bb732-2780-4b24-b9ff-30c2798ef66d.md) · *technology*
+- [Your home console can become a gaming museum](28b81e64-0da6-4599-bf3a-c171216e519b.md) · *technology*
 - [Britons cut saving and investing as inflation bites, FCA survey finds](81edded5-e1a1-4e41-b300-d5a8d3765434.md) · *ft*
+- [KPMG fined $25mn over exam cheating scandal at firm’s Dutch arm](afb9ac8c-5d7b-44bb-9058-8fe3e37042bf.md) · *ft*
 - [English Teacher: This Could Be Texas — indie scene gets a boost with Leeds band’s defiant debut album](69aef806-2f05-43b6-866b-fb7a0def5139.md) · *ft*
 - [UN climate chief calls on citizens to ‘raise their voices’ ahead of elections](8708dd1b-6f8e-46ca-9639-98aeebd9728d.md) · *ft*
 - [Underdog: The Other Other Brontë — mightily entertaining story of three literary sisters](62893546-589d-4758-98a8-34d17e964f2f.md) · *ft*
 - [Gunter theatre review — history brought to vivid, volatile life](c2061aa9-2b0c-4041-aa63-863a4e2d9e2a.md) · *ft*
 - [Record cocoa prices leave a bitter aftertaste for chocolatiers](cd3b4e00-f682-4b04-a442-017c26c330fa.md) · *lex*
 - [Eid in Gaza: ‘The only thing to celebrate is that we’re still alive’](07081b5e-edbc-4e61-93f1-390e14cf6f09.md) · *ft*
+- [US regulator criticises Swiss handling of Credit Suisse as ‘unhelpful’](9fb79310-b8e4-47d8-99cf-a7630eae59e7.md) · *markets*
 - [Top commodities traders dismiss IPO route after bumper profits](4c6e823f-84ab-4185-bce3-303c9bf2fad1.md) · *markets*
 - [Why isn’t Joe Biden getting credit for America’s sturdy jobs market?](9893f086-cf86-4ce4-a3c1-19ab5ef1b1b8.md) · *alphaville*
 - [UK spent quarter of aid budget on hosting asylum seekers in 2023](61e4f673-0447-4d9d-b99e-3ba890771538.md) · *ft*
 - [The Lex Newsletter: Should you stay or should you go?](8878427a-5c7f-44ae-addf-ae6bdde1fd11.md) · *lex*
+- [Poorly targeted dash to subsidise key industries will backfire, warns IMF](032a0a27-807f-4a60-b639-d48173843313.md) · *ft*
 - [Ex-Post Office chief claimed sub-postmasters were tempted to steal, inquiry told](64412225-b36e-470b-aedb-030a60db4061.md) · *ft*
 - [Isabelle Faust captures the pathos of Britten’s Violin Concerto — album review](7d6c3d6e-5e92-4e64-9cfc-ffd4e37339b3.md) · *ft*
 - [Hot property: five homes for sale in the Peak District, England](915bc747-679e-42ea-b866-9b17a22a580c.md) · *ft*
 - [US and Japan announce ‘most significant’ upgrade to military alliance](7c87655e-7994-4a34-9a02-497f316dc881.md) · *ft*
 - [In bed with Thom Browne](7cebfcc2-9315-4330-a661-10766d586833.md) · *ft*
+- [Franklin, Apple TV+ review — story of a polymath patriot who secured the future of America](183f4c5b-695a-4b19-b2e0-f1c43bb044c1.md) · *ft*
 - [FCA proposes to reverse Mifid rules on investment research](23fd07a3-49a7-4dd9-b4e7-297949ca1c7e.md) · *markets*
+- [It was Singaporean SWF supremacy at the FT Alphaville Pub Quiz — but how would you have done?](bdcc4ad9-c4d5-4002-99ff-fcb8c7689035.md) · *alphaville*
 - [Volkswagen cuts price of EV and combustion engine cars to boost deliveries to China](cd69126e-2d0c-4766-b033-b7e704d49f9a.md) · *ft*
 - [The electric vehicle revolution is running out of steam](11b02a4f-1604-46e3-b61f-00d39bd4cb76.md) · *ft-view*
 - [Shabaka captivates on flute-led album Perceive Its Beauty, Acknowledge Its Grace — review](3e4f74ea-5e72-49d1-b7e2-978813e4ff2b.md) · *ft*
 - [Fallout TV review — Westworld showrunners return with subterranean sci-fi](d6a78ccb-a51b-4750-89bf-0e2ada8b8fcb.md) · *ft*
 - [Delta offers rare shelter from Boeing’s plane production crisis](d9121c2e-0444-4f33-86fb-36d34c68c228.md) · *lex*
 - [UK trade unions hit by spate of cyber attacks](e72e497e-1efe-405f-83dd-d682dfbd8556.md) · *technology*
+- [Hot inflation data pushes back expectations for US rate cuts](5adf57fa-6b75-48e9-a25f-109e5a6fce8e.md) · *ft*
 - [Trump megadonor John Paulson warns against ‘decoupling’ from China](5a4cb6e6-61a9-47be-ad2f-894e155d58df.md) · *ft*
+- [Hamas political leader says three of his sons killed in Israeli air strike](0a7b0f4d-31d8-4995-9023-ae5466ea6ec6.md) · *ft*
+- [David Cameron warns US politicians against ‘appeasement’ of Russia](178dc1ac-caa2-4518-9206-cb310398e168.md) · *ft*
 - [Psst, central bank nerds! Celebrate the rate cycle that was with this spicy ‘Done’ t-shirt](bca50323-8d6f-4c28-bb45-efc2cbe2f010.md) · *alphaville*
 - [FirstFT: Goldman Sachs treasurer leaves for hedge fund Millennium](f92fea7b-ee75-4daa-9c6f-4b122523a08b.md) · *ft*
+- [FT Crossword: Number 17,705](f5db13fa-e4ae-49c6-be7f-8095f588f24a.md) · *ft*
 - [Taiwan’s chip industry heads overseas amid supply chain shift](95ccd46d-aed3-4d82-aec6-06fedcf18879.md) · *technology*
 - [Majority of south-east Asians favour China over US, survey finds](f02ec7ad-e977-466d-9b72-c80c069da03b.md) · *ft*
 - [UK estate agents report third consecutive monthly rise in demand](9bde89c0-139c-43b9-b1ab-b87f3fb8c8c8.md) · *ft*
@@ -98,13 +115,21 @@
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](319fe3bc-26b9-4842-a718-4a77f5034663.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](35386daa-56f6-4985-9055-f39494278488.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](376abfbc-9186-45fb-912f-94ab2c65658d.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](40cf7e32-147d-4573-9a36-e20942e07a00.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](44f7080d-bb83-4161-bfdc-8eefe07672fc.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](4593ead0-fb00-4e46-a82e-d5dab8a99eaa.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](459a7f71-9a33-4e38-8ab2-74388194e42f.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](48ccd60d-2c6d-4141-8a63-b0f2aaa68c12.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](4af17b33-4e69-4934-ba9e-4eda5ba95654.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](56c05d19-c172-44a5-8991-70ff91f61d6a.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](62024656-5a92-4733-a902-3ec524c752dc.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](62ffb6fa-390f-425c-a273-4e40a6688de0.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](68ed4e08-f0cc-4bb6-a34d-973218e1e458.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](712ce4b9-b172-44bf-a224-f76a27f69ef0.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](75440a58-0a94-4953-8104-9f85c78bf964.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](864ba250-0f0c-49cc-91dd-085c7371473e.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](ab98bde1-42b5-474d-8dde-d92510c7b38f.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](af779ff6-a3d6-4c55-87e9-fdf5f72fda98.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](afb90497-152d-4945-8f84-2dd99b174527.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](c64b786f-591f-424f-9b40-a62a39cc9f99.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](d4bfcfc4-8c09-42ba-83c5-14bc94efeef9.md) · *ft*
@@ -112,6 +137,7 @@
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](d7d2e314-b4b4-4468-b56f-09ffc60f9a6c.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](df9008b0-9b48-4512-b044-80e95b7e18b6.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](e4a40f02-2d29-4ada-9eac-ee7741582a59.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](ee3375b4-f3c9-4d6a-a216-ade85ceca0d3.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](ee856cec-2854-4ad4-95f4-9b29f1efcdcf.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](f5dbe9f8-93c1-454f-9f88-e3f3646447c3.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](f8d6067d-2403-4e17-8857-26d4070ba4e2.md) · *ft*

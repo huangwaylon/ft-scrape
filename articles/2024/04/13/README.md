@@ -1,7 +1,8 @@
 # 2024-04-13
 
-47 articles · [April 2024](../README.md)
+60 articles · [April 2024](../README.md)
 
+- [‘It’s too wet’: UK food security at risk because of record rain, farmers warn](74aa573a-0e3b-4d30-b676-47400abbc62e.md) · *ft*
 - [Investors wrongfooted as ‘higher for longer’ rates return to haunt markets](49a21c3f-5a99-4f76-96f6-11899057378a.md) · *markets* (equities)
 - [‘The growth potential is incredible’: Change at the top for women’s football](aeb81af1-6c2c-44d0-acd4-accd586dc0ae.md) · *ft*
 - [Swamp Notes: What’s the Republican party’s position on abortion?](36b45ae4-6aa2-48bd-9f2d-35e736b070b5.md) · *ft*
@@ -17,7 +18,9 @@
 - [A tale of two IPOs](dfdef6dd-0a66-41e9-a921-1f11e1add1ee.md) · *equities*
 - [What the charmless Ripley could teach Bond](986ef9ce-a191-4a9d-9ea6-c6ba9977ae0c.md) · *ft*
 - [Venice Biennale curator Adriano Pedrosa: ‘Always have your concept ready because you don’t have much time’](d41b0a7d-2cf8-4175-96da-cbd1047e8c05.md) · *ft*
+- [Overheard in the newsroom: how Peter Higgs changed the world](84021ae9-2d7e-447c-8d90-d472fe5a0e69.md) · *ft*
 - [Myths, history and trauma haunt Lebanon’s pavilion](b39dc6a4-8434-446d-9397-d5d2039843cd.md) · *ft*
+- [Myanmar junta loses ground as insurgency gains momentum](dff85365-2bf4-4e5f-9cf4-18a3e457c571.md) · *ft*
 - [The dark day of my dreams](b5ab9bd5-f17e-49d0-b5c6-b16c694f4b4a.md) · *ft*
 - [The irresistible mystery of the beautiful batsman](1ea1d8e2-164e-4f63-8900-7a8a997d6f38.md) · *ft*
 - [Battle for the American West](63b1c7b1-c0de-43b3-851f-153fb20e938a.md) · *ft*
@@ -26,24 +29,34 @@
 - [The untold human stories of China’s economic boom](51f73442-5a95-4044-af7f-e9e9d724c9db.md) · *ft*
 - [Artist Alex Katz: ‘This is the end game. It’s just sleep and paint’](58f98f10-8cf2-4498-ad76-6daeb78ea3fa.md) · *ft*
 - [Venice Biennale 2024](ec998702-eca9-40a4-b551-bd29d3252da5.md) · *ft*
+- [What wines are trend-conscious Italians drinking?](a50366aa-0934-4666-9528-fbbb1c9dd456.md) · *ft*
 - [Houseboat for Ho, Simon Starling’s modern ark](f3da7920-921c-4529-a79b-97ecfbf24360.md) · *ft*
+- [Rising nationalism and falling funding are reshaping the Venice Biennale](c9502ef9-35f4-4fa0-ad56-cd33662a7f9e.md) · *ft*
 - [Artist Josèfa Ntjam: ‘AI frees sculpture from the box of the museum’](45d520cc-128e-47ad-9d42-9f8635dd36cb.md) · *ft*
+- [The myth of the second chance](fa1a5780-b8ca-45ae-a09e-46e95737bda7.md) · *ft*
+- [Benin stakes a claim in the art world with first Venice Biennale pavilion](1be0d691-12da-4969-a92b-543c2560ae43.md) · *ft*
 - [How to invest without fear or FOMO](a8bd3bb0-8ba7-4351-83d9-a6f89ea5834b.md) · *equities*
+- [The Last Caravaggio, National Gallery, London — review: a final dark masterpiece brought to light](fb97b300-8413-4bef-9ed9-aa573485941f.md) · *ft*
 - [Peter Higgs, Nobel Prize-winning physicist, 1929-2024](31770025-9490-483f-82d2-4f59db823c64.md) · *ft*
+- [Climate targets oversight group backtracks after staff revolt](ac1df9d9-3612-40cc-bf9e-019f71288e65.md) · *ft*
 - [The $50,000 test of the Olympic model](3fe63937-4925-4232-8c44-bfa401471f43.md) · *ft*
 - [HTSI editor’s letter: introducing ‘future craft’](04db4a80-f6ee-4abf-ba65-0ef664fff4ad.md) · *ft*
 - [Who can run Disney? The four insiders competing for Bob Iger’s job](25d7ca65-0e70-4b03-a1b7-2b28a8ec40c6.md) · *ft*
+- [Nerve-testing times pose question of European nuclear deterrent](0b0bd512-8ab4-4345-81c3-853f1e7f5d5b.md) · *ft*
 - [Ukraine’s top commander says eastern frontline has ‘significantly worsened’](53228051-f42b-4c63-bad6-e6a5bfd54d7c.md) · *ft*
 - [Iran seizes Israel-linked container vessel](a88ddb36-0af5-4718-afbc-6f6fbab366a9.md) · *markets*
 - [West Bank violence flares after killing of Israeli teenager](84027362-0ea0-4f2e-a219-a2b54c2eee9e.md) · *ft*
 - [US High School Economics class: Wall Street turns to ‘solar grazing’ sheep in its push to go green](61b9bd7b-ec47-4e20-8f69-67690892e40f.md) · *ft*
 - [US High School Economics class: European Central Bank holds interest rates at 4% in contested decision](670f9347-3ddb-4a73-8c0b-e84a71e0f3c9.md) · *ft*
 - [US High School Economics class: Markets slash bets on rate cuts after US inflation rises to 3.5%](3ffe5851-dc66-49bc-8fa6-a37865999296.md) · *ft*
+- [US High School Economics class: Zimbabwe launches ‘gold-backed’ currency to replace collapsing dollar](b650ea2d-f26f-4b33-9340-090c514ac81c.md) · *ft*
 - [US High School Economics class: US faces Liz Truss-style market shock as debt soars, warns watchdog](0e1c969f-a199-4888-a840-943b0c846c42.md) · *ft*
 - [US High School Economics class: ECB to rely more on bank lending as it shrinks balance sheet](d9b713a5-d5fb-4cc3-a3f0-eab6d03b49a8.md) · *ft*
 - [US High School Economics class: The weakest links in the global economy are on the mend](6d137d79-95a0-45a5-876b-ae1895f24ab3.md) · *ft*
 - [FT Schools competition: what sustainability actions will you prioritise?](ee6842b7-181f-45d7-be67-2d8acf9207c8.md) · *ft*
 - [Iran launches ‘unprecedented’ missile and drone attack on Israel](a5096429-5eb5-4d0f-8525-5e60c3b35448.md) · *ft*
+- [Geography class: Japan’s native population declines at record rate as births plunge](ed92b097-b49d-4043-80c0-0740e3345cb0.md) · *ft*
+- [Psychology class podcast: Why people-pleasers fail](ebf45411-3241-44b4-9c15-146f3fead19c.md) · *ft*
 - [Psychology class. House museums #29: Sigmund Freud](338d304b-bc8f-49e0-b21b-8242f437bf1f.md) · *ft*
 - [Psychology class: Globalisation is not to blame for Britain’s insecurity problem](eb320b1d-f2d8-45c6-a9dd-700146de955a.md) · *ft*
 - [Psychology class: Scientists use brain-like tissue in advance for ‘biocomputing’ research](9cb6ff8c-2e40-40d1-a2b1-c7e4c2b86366.md) · *ft*

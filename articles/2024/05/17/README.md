@@ -1,32 +1,60 @@
 # 2024-05-17
 
-28 articles · [May 2024](../README.md)
+56 articles · [May 2024](../README.md)
 
+- [Letter: Modi has given Indians confidence to succeed](bb3519e7-2c0c-4bb6-ba4b-92701408deda.md) · *ft*
 - [Letter: Bacon, lettuce and tomato](ba3e6100-af5e-47d6-a5f3-0d9b730dd10b.md) · *ft*
 - [Letter: Gaza campus protest may have silver lining after all](619c5c4d-efee-43f6-b0f1-4ce7939f1ebe.md) · *ft*
+- [Practice of law: case studies](79e0bb44-d9dc-4a59-8e37-d390cb90e86d.md) · *ft*
+- [Letter: Oil cartel never had the clout of diamonds or cables](8d0a2a89-1e34-4f16-ae8b-f5471f8feae1.md) · *gillian-tett*
 - [Letter: AI productivity will be as profound as Adam Smith’s pin factory](c03c37e8-905a-4bc5-a73f-ac87a87885f5.md) · *ft*
+- [The Big Cigar TV review — how a Black Panther became the star of a fake film](a855d3e4-19d7-4bfa-aa8d-dc58a0d61926.md) · *ft*
+- [How large might Labour’s ‘dullness dividend’ be?](8163c3b7-c3df-437d-8461-e1e80dab8910.md) · *ft*
+- [Rebus TV review — BBC crime series delves into Edinburgh’s underworld](f3fa80f7-2d39-4465-8e90-4d82f3f90e97.md) · *ft*
+- [Nuclear industry brings back ‘silver tsunami’ of retirees](eb89cbc1-2cc3-48d4-9c8c-e2c10f2b2ce0.md) · *ft*
+- [Legal teams braced for AI test](979fd8ad-87bb-4f9a-b527-c7b2f390ba1c.md) · *technology*
 - [The ‘Sephora kids’ era raises concerns about online content](9ab6ea47-bae0-45e9-87ae-3453c2181bae.md) · *technology*
 - [Fast track to the Faroes](7fbbb78c-9c69-4b4b-a1ee-711996710064.md) · *ft*
 - [The crunch at Starwood Capital’s $10bn property fund](6668aa9f-02c1-45fe-a68b-c7e83c596239.md) · *ft*
 - [In-house lawyers: case studies](5f2ae211-72c3-4426-806e-872013e4fb39.md) · *technology*
+- [Lucrative index industry might finally be feeling the squeeze](c7be636d-3aa7-4a07-843c-add988066dd2.md) · *markets*
 - [Lawyers address clients’ ESG dilemmas](0aabff0f-483c-4671-a5c2-3ab70c74b21d.md) · *markets*
+- [UK water companies embrace PFI to deliver £14bn of infrastructure](980821ed-d6a6-4898-8ac9-4cba4ec67623.md) · *ft*
 - [HMRC warned again on poor customer service](b66092a5-68a5-493d-9565-0d17cd632c86.md) · *ft*
 - [Now everyone hates private equity I’ll buy some](f873e56c-e23a-4380-89b3-59d228f7614b.md) · *equities*
 - [Asia-Pacific Innovative Lawyers Awards 2024: the winners](484770f4-ac6f-4c27-8a1d-a96553cc81f9.md) · *ft*
+- [Reroute funding to boost local NHS services, says opinion poll](78be031c-ade8-4b96-8a43-1bfb9bdd262d.md) · *ft*
+- [South Africa’s ‘lost leader’ faces the end game](cabeaeb3-6aae-4ea2-a8ad-19c4ae29bf9d.md) · *ft*
+- [Buying back some Treasury market liquidity](a3ddf264-f2b8-4625-8135-3cab0b5e5dff.md) · *alphaville* (markets)
 - [More capital is not the answer](704bae35-70dd-4bee-aca7-c14c58b56d6d.md) · *unhedged*
 - [EasyJet’s new pilot faces a fight to convince investors on growth](ab5b5b61-60ac-4b72-ac54-811d9c23d71f.md) · *lex*
+- [Following the footsteps of Marco Polo in Kyrgyzstan](cb676ef9-0c44-4c85-a74f-64f3427a5a9f.md) · *ft*
 - [Japanese beauty needs to look beyond China](99241cec-e1ed-45b0-b05a-2534a56898aa.md) · *equities*
+- [Future Dutch prime minister apologises to reluctant coalition partner](e2ee4c41-ec16-4969-9e19-f618d1455064.md) · *ft*
 - [FTAV’s Friday charts quiz](35ce4edd-38ae-4ef7-9e2d-eabc819e5c78.md) · *alphaville*
+- [Jeremy Hunt signals pre-election tax cut as Tories move on to campaign footing](a268da06-a421-4bfc-96a6-b6f72178e724.md) · *ft*
+- [Inside Britain’s Chinese student boom](94150b8e-f17c-453d-a0e8-a71ef4423b82.md) · *ft*
+- [Mortgage rates drop as markets bet on Bank of England cut](f2f1b097-4e84-4e40-8f55-12bada999aa6.md) · *ft*
+- [My political enemy’s enemy is my friend](a471a1f0-a4a8-4c85-802f-57b366ac0204.md) · *markets*
 - [Thames Water’s biggest shareholder writes off investment](aa0a8179-27ce-42aa-9687-b4a61360c907.md) · *ft*
+- [Linklaters raises junior lawyer pay to £150,000](fb1b2d32-3f47-455e-8f6d-1ea848c83057.md) · *ft*
 - [GameStop to sell up to 45mn new shares after latest ‘meme stock’ rally](87e62638-d1f7-4658-a7cf-bc55132da756.md) · *equities*
 - [Trump’s real plans for the deep state](a738e781-5c80-4d9d-b1cd-e9a145878b53.md) · *martin-wolf*
+- [Election battle lines drawn up](dd1d7481-2c2e-402a-9cc8-dab864ce316d.md) · *ft*
 - [The candour gap has become a problem for politicians](112ac3c1-b34d-4289-a956-1db72981d50f.md) · *ft*
 - [BoE February 2024 MPR scenarios](980a73e5-f474-43c0-8cd8-094046be5d82.md) · *ft*
 - [BoJ March 2024 MPR scenarios](419287a9-b067-4438-9fcd-210b70532dfd.md) · *ft*
 - [ECB April 2024 MPR scenarios](3370a060-180d-4104-97fc-7fc080c5de7f.md) · *ft*
+- [The Lex Newsletter: OpenAI and the case for techno-optimism](b4fd4ad9-dd34-4cc8-872e-10ec9451850d.md) · *lex* (technology)
 - [Moderna wins Covid jab patent dispute over Pfizer and BioNTech](50c5078c-c9f0-4b35-b916-3475b641c773.md) · *ft*
+- [Can Chelsea Flower Show sustain itself?](6fd26e99-9cfc-4a34-88a5-40c052ca10e0.md) · *ft*
 - [A misguided move on Chinese tariffs](56685c0b-1bdd-43a5-b039-7bb2cb7c7f87.md) · *ft-view*
 - [Tesla’s chair on Elon Musk: ‘I might wake up to a tweet. I don’t wake up to a strategy shift’](aa5464fd-c7c5-4f38-a2df-374a07439d88.md) · *ft*
+- [China moves to revive stricken property sector](c0493a93-56d4-4205-8e33-db8ffb01b3ec.md) · *gillian-tett*
+- [New GameStop saga reveals true fools in markets](735f58c5-edaf-4b1a-8d15-32864e78926d.md) · *markets* (equities)
+- [Letter: Rights and wrongs will define AI’s evolution](dd44634c-0281-44a9-965b-c683c9367ef1.md) · *ft*
 - [Letter: Investment trusts need some pruning of expenses](a2df6132-3c5f-418b-afbe-c980d7ed3344.md) · *ft*
+- [Letter: The Dude displays comic timing worthy of Disney](c84e3e3f-5514-4827-a57b-b6d90208af11.md) · *ft*
 - [Russian court seizes €700mn assets from UniCredit, Deutsche Bank and Commerzbank](481d418e-9366-4152-8ec5-92b81d020991.md) · *equities*
+- [US High School Economics class: ‘Easier than pensions’: why electric cars are the hot company perk](c92a639b-bd6d-4d2d-824a-61c12b9622be.md) · *ft*
 - [Boeing shareholders rebuke chief executive Dave Calhoun](3144eb84-0d14-43d3-a60f-f7d4c12658e5.md) · *ft*

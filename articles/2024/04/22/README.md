@@ -1,12 +1,13 @@
 # 2024-04-22
 
-116 articles · [April 2024](../README.md)
+122 articles · [April 2024](../README.md)
 
 - [Geography class: Dubai battles flood waters as historic storm causes chaos](46c7f948-48be-4fd8-bdd7-73627784ac4f.md) · *ft*
 - [Economics class: UK rental costs rise at record 9.2%](3c91d965-f4fb-47ed-9617-f2c4f97ec0d0.md) · *ft*
 - [Correction: Labour and Con­ser­vat­ive can­did­ates](90447164-684b-4791-a0b3-e15ad97fd792.md) · *ft*
 - [Letter: Bond investors — don’t look a gift horse in the mouth](9bc73e11-0ab4-465b-aef5-f797f4297d50.md) · *ft*
 - [Letter: Regrets, misjudgments and spurned opportunities](337b9a6b-a6fe-4b08-a1f6-d933d9c82475.md) · *ft*
+- [Letter: Don’t inflate the powers of AI, it’s just a research tool](f979c952-2bcb-45d1-8b50-c902a171fea0.md) · *ft*
 - [Letter: Why announcing non-dom policy on the hoof is tricky](2fac068a-02c9-4a49-8831-342c8d68d7b4.md) · *ft*
 - [Heatwave-linked deaths in Europe reported up 30% over past 20 years](1430d8d5-9d2f-4cca-a39d-d68b368e1fcc.md) · *ft*
 - [Is South Korea’s economic miracle over?](b34e8bc8-9f78-45c8-a15b-3df9cdfd858f.md) · *technology*
@@ -22,6 +23,7 @@
 - [Covid vaccine makers to clash in London over mRNA patent dispute](41d9ec34-4bea-445f-98f4-27a20b9f4445.md) · *ft*
 - [Best audio books: a Dickensian serial and a spellbinding history of women](fd7e45f3-7277-4363-9b68-c415049b8647.md) · *ft*
 - [Richard Spinrad: Climate disaster map does not align with political map](55358bf7-5dcc-4b54-9ad4-c8c0fdcc8e59.md) · *ft*
+- [The overstimulated superpower](f9d247d8-dfd9-4983-bf19-bc5837aa04ef.md) · *ft*
 - [Tories must stop ‘posturing’ if they are to win UK election, warns Andy Street](abb252de-c6e7-47b0-9260-e30cde91eee1.md) · *ft*
 - [UK biotech signs $1bn deal to develop liver disease drugs](3cd4fc3c-e52b-4042-9540-08ce2444b5bd.md) · *ft*
 - [Avatar director James Cameron backs new UK studio scheme](e9842a5e-6671-4275-b07f-7e0e09c155ea.md) · *ft*
@@ -41,6 +43,8 @@
 - [Beijing bets on manufacturing](a50e27f7-4a57-4788-9183-f2e42af6230a.md) · *markets*
 - [The looming New York sovereign debt bills debacle](08e94265-b3c9-463e-af0c-1de87c870737.md) · *alphaville* (markets)
 - [Why the EU is once again scrambling to find urgent arms for Ukraine](cf7c685d-3655-4c94-a110-94af0147540a.md) · *ft*
+- [Pro-China Maldives president’s party sweeps parliamentary vote](e3e2ab99-cc06-41ff-82f1-4ebc06079c01.md) · *ft*
+- [CVC co-founder Donald Mackenzie set to net up to €150mn in IPO](ee988db0-db83-454b-a569-1fe47636587d.md) · *markets*
 - [Thames Water pushes up spending plan to almost £20bn](32a0e064-52a8-4944-bec3-d0613bc83ec3.md) · *ft*
 - [Africa-focused fund draws early investors to tech industry](017f13b8-4319-47e3-846b-b5d4b292af07.md) · *markets* (technology)
 - [Debt-strapped European games group Embracer plans 3-way split](ce9eab87-d15a-4aaa-8c41-d972d9596b35.md) · *technology*
@@ -67,6 +71,7 @@
 - [Huw Edwards resigns from BBC](3409dc98-21c2-48ed-8987-ccddd845f2e5.md) · *ft*
 - [Manchester’s new arena delays opening night amid safety concerns](c3080c64-bc91-414d-a3c0-bb5be2a0f3ba.md) · *ft*
 - [Italian anti-fascist author accuses Giorgia Meloni of censorship after TV appearance is cancelled](6c61b8a0-e797-436f-a369-95b064bd7562.md) · *ft*
+- [UK exports of services have grown 9 times faster than goods since 2010](e4a66eb7-1cc4-45ad-ab2c-ae2141d71dab.md) · *ft*
 - [New York Philharmonic’s Olga Neuwirth premiere — a restless, fascinating new piece](b7abda15-7a87-4fe9-93f8-4272697a61d5.md) · *ft*
 - [Make WFH wonderful](1586743f-3f98-4278-8c78-459d39ac0eff.md) · *technology*
 - [Saudi Aramco chief executive defends China’s role in green transition amid closer ties](c382eec3-5b03-48ec-8acf-5589fdaa6527.md) · *markets*
@@ -81,6 +86,7 @@
 - [Goldman Sachs moves senior banker to Paris in post-Brexit revamp](515654f1-c3a6-496f-bdf0-b4e5cb312a74.md) · *ft*
 - [AI boom can even work on your taxes](76fbe701-b6ae-4b97-960b-181576b52728.md) · *lex*
 - [FTC sues to block $8.5bn deal between the makers of Michael Kors and Coach](d20de96f-0a01-4629-9d77-4ff83bb9ea9f.md) · *ft*
+- [Israel has not provided evidence to support UNRWA claims, report says](f6e67368-15b5-4b8f-92f0-a349810411bc.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](05336502-cb97-450e-a83c-b62bef77783a.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](068301b0-9f35-4dda-8d25-21482983bfcd.md) · *equities*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](09e7147b-e34d-441d-9ad7-ed008b75bb34.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-03-04
 
-150 articles · [March 2024](../README.md)
+151 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,671](3e3e4405-1834-4179-a6d2-7c555408f4ef.md) · *ft*
 - [Sarah Everard: The Search for Justice review — BBC documentary is upsetting and enraging](dd0b3381-3b1a-4c60-b7ca-d13eaa78120d.md) · *ft*
@@ -129,6 +129,7 @@
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](60164873-6590-4f5e-a0d8-8ba091e7579e.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](62ebd0b0-6b00-4626-aa9c-7f0606f0ff20.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](65a09711-601b-44c7-a5b7-1a1862f41a67.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](6da9b445-8fb8-40a4-bb59-b337398afe80.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](6f708a7a-4430-4c46-a541-c480ea5cf60f.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](701fbc30-f289-4ef9-8e7f-40895dffde5a.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](7681518b-33b9-4831-bab2-9175ae914c41.md) · *ft*

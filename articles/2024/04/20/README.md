@@ -1,6 +1,6 @@
 # 2024-04-20
 
-38 articles · [April 2024](../README.md)
+39 articles · [April 2024](../README.md)
 
 - [Asia’s central bankers struggle to contain strong US dollar](ad6c7827-a476-412d-899f-a1a12845b6e5.md) · *markets*
 - [VW workers in Tennessee vote to join union in win for US labour movement](ffdc7515-1443-475e-8852-2e5392b70cf5.md) · *ft*
@@ -28,6 +28,7 @@
 - [House museums #64: Edgar Allan Poe](3ac07da5-97b2-46fe-b8e3-4776a573ab81.md) · *ft*
 - [Parisians struggle to cash in on Olympic Games rentals](e8493911-7f29-4119-9cf8-6bafad313075.md) · *ft*
 - [America’s sports betting nightmare](4723d14f-568d-4cf1-b31f-043dfae4f138.md) · *ft*
+- [Beyond boycotts at the Venice Biennale](215bdb55-e8b1-4774-8180-e3bc67187fc5.md) · *ft*
 - [Wedding jewellery with the vow factor](6dcf9a79-1c26-4140-a228-72579e8568ad.md) · *ft*
 - [Balkan clouds over EU enlargement](ae1d35e3-e60f-4b9d-ae99-36272d1988d3.md) · *ft*
 - [HTSI editor’s letter: big, bold bridal style is back](231ac46c-6a52-470c-aef9-e952d08c0738.md) · *ft*

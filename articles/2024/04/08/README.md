@@ -1,35 +1,44 @@
 # 2024-04-08
 
-112 articles · [April 2024](../README.md)
+141 articles · [April 2024](../README.md)
 
 - [Letter: Snake steak](52abdc8a-f403-49d1-9f10-1a22dfe9218c.md) · *ft*
 - [Letter: Net zero’s leading edge isn’t a comfortable place to be](94f7dc95-8447-400d-87b4-c0c0c2030b0b.md) · *ft*
 - [Letter: Deep sea mining could learn a bit from Opec](cb3ce9a9-23fb-4212-b291-34805dea20cd.md) · *ft*
+- [Letter: Russia’s embrace of China’s currency says it all](a512affc-4b2f-4cf8-bae7-45d2c15d729f.md) · *ft*
 - [Letter: Correcting your maths](55394a33-a6da-4b95-b51e-404ef38d9044.md) · *ft*
 - [Letter: Singapore’s rule of law is based on its constitution](a7df3566-93ee-482e-b778-2850a2d8867a.md) · *martin-wolf*
 - [Letter: GDP growth and rising wages — Greece steps up](dbf4c5d4-6eac-4976-9491-41b663d10d3e.md) · *ft*
 - [Letter: Our microfinance targets African women exclusively](3ddc60ee-816d-4830-a87b-74f760e16571.md) · *ft*
 - [Letter: Britain’s legal advice on the Gaza war should be published](badc3dbe-ef1a-43c9-8a5f-1b6a34435beb.md) · *ft*
 - [China now a rival rather than boon for South Korean exporters, warns minister](49a7a751-febe-4db1-9d24-a5b99eb694dc.md) · *ft*
+- [US High School Economics class: Legoland and Madame Tussauds owner to roll out surge pricing](4d079571-00f8-4388-b95b-38c9737144a9.md) · *ft*
 - [Post Office scandal victims call for the ‘truth’ as next phase of inquiry begins](bc085e52-7301-41c1-a9d3-4219000ac18f.md) · *ft*
 - [Five secrets of workplace success](9c58dec1-a02f-40db-9463-6e269f5539e9.md) · *ft*
 - [Never call yourself a futurist](a841c923-16fb-422b-a72e-0e83ea46b524.md) · *technology*
 - [IB TOK class: The alternate universe in which Tottenham are top](11323d6f-6af9-44a2-9ea3-bb30f2849c20.md) · *ft*
+- [Politics class. The Trump machine: the former president’s dash for campaign cash](871fae88-d0b2-41e2-b1b8-9cde3c876c41.md) · *ft*
+- [Psychology class: Nobel Prize-winning psychologist Daniel Kahneman dies, aged 90](a6949243-bc12-4240-8d75-df9244e9475d.md) · *ft*
 - [Corporate bosses are forced to get creative to talk up price increases](e76fc704-370c-4921-8d23-c6f2c4e865d6.md) · *ft*
 - [The UK needs a new approach to international affairs](6a96015d-d5ad-45d3-a7f4-957c34c9a05b.md) · *ft*
 - [Let the Kids Dance! podcast review — when a city banned teenage kicks](555bbded-dff3-4b21-b084-17750098555b.md) · *ft*
 - [V-necks are back](5b85afe7-9e9d-4c6f-bdb7-54ee693c8327.md) · *ft*
 - [Global dominance of biggest stocks rises to highest in decades](9a0bc659-4d54-4eef-9ace-394bafc87d1d.md) · *markets* (equities)
 - [Wirecard shareholders sue EY over alleged asset stripping in Germany](9859ff49-83bf-4941-8b73-495b98cc28ac.md) · *ft*
+- [Brooklyn’s super-tall ‘Sauron’ tower in clouds of uncertainty](8646ef1d-a389-4064-82f5-31a9a3b3e1b4.md) · *ft*
 - [European defence groups warn over reliance on Chinese cotton used in gunpowder](23807ef8-fc6b-41c9-ae7b-9c9ad3a27e82.md) · *ft*
 - [Parisian collective aims to put female artists on a firm financial footing](cacb6466-f24c-4158-868e-f749bda216dc.md) · *ft*
+- [Russia changes tack on targeting Ukraine’s energy plants](18882abd-6277-4aae-bc43-f3e5fa786445.md) · *ft*
 - [The living sculptures of Jeremy Anderson](c013e9e9-8ff9-43c1-8bb0-216311a253ab.md) · *ft*
 - [How Indian democracy developed east Asian characteristics](509b30c4-8033-4984-afce-eed847b903a0.md) · *ft*
 - [Ireland’s new prime minister pledges to fix housing crisis as elections loom](3ac840c9-300f-4ae7-8969-cebf7ee6f477.md) · *ft*
+- [Vitol posts $13bn profits in second consecutive year of bumper results](d4c4fe01-5ef1-44e1-a239-7f9e79c36a1e.md) · *markets*
+- [Portuguese Gen Z and Swiss boomers await pivotal court rulings on climate change](afb894ca-b1ca-48d4-aadb-400d53023012.md) · *ft*
 - [Inverted pyramid of investments needs shoring up](cbbfec27-7b94-4404-ae0d-20a45d613d4a.md) · *markets*
 - [Is Japan finally becoming a ‘normal’ economy?](88174b91-27d6-4936-ba5c-62c831b0a1c7.md) · *ft*
 - [Victorious Istanbul mayor tells Erdoğan to heed voter ‘message’](a94b3949-8c75-4e43-96f2-8d9d9c3dab9d.md) · *ft*
 - [Transcript: AI is coming for Google’s search](f1a4e5b3-5217-4424-8e29-e74747f7d76f.md) · *ft*
+- [Space fills the generation gap — the best new sci-fi books](469087c2-c3db-4fa9-b45e-a17c2cc91800.md) · *ft*
 - [My top 10: Jackie Wullschläger’s highlights of the National Gallery’s rehang](b7243b5e-0acd-4386-8439-98af515c510e.md) · *ft*
 - [AI is coming for Google’s search](80225904-5b71-4ba7-aedf-0fd7e154f773.md) · *ft*
 - [Transcript: ‘Love Lies Bleeding’ with director Rose Glass](2107fe89-8968-429f-b674-53d8f92e4d10.md) · *ft*
@@ -53,30 +62,44 @@
 - [Amazon cannot decide what it wants to do with its shops](33ef0b0e-f361-42c2-8115-759cd0af6ae3.md) · *lex*
 - [Why menswear went mad for the builder’s apron](c3e5456a-6ebc-428c-a237-bb5b5d694efb.md) · *ft*
 - [Gifts to Wharton fall amid campus tensions after Hamas attack on Israel](782b6133-bcc6-4ea4-835a-efbaf6f8c0b5.md) · *ft*
+- [How succession can make or break a family business](8480fb49-5e13-4912-9087-b07f2da698c0.md) · *ft*
 - [And the winner isn’t . . .](affd081f-1d4f-4bef-8c6f-fee37a727241.md) · *alphaville*
+- [Jamie Dimon warns rates could stay high as market mood shifts](9c3b136c-79c0-4347-9cc9-b90e5489a85f.md) · *ft*
 - [Carmen, Royal Opera House review — top-class voices heat up tepid production](c4a056b0-7948-42ba-920a-7fee967c51a5.md) · *ft*
+- [A real turf war breaks out over Ireland’s bogs](d0aa4d27-5243-4412-9b91-52a51ad7344a.md) · *ft*
 - [Investors lose hope of rapid US interest rate cuts this year](3dacd0e1-9cab-4106-b1b1-b64420eec52e.md) · *markets*
+- [How IEA guidance created a fossil fuel financing ‘loophole’](007958bb-256a-4380-82e2-a917e4ebe3b8.md) · *markets*
 - [Travelling mindfully through the pages of a book](4ed6b935-2b1d-47e4-8b4b-079a8f99df36.md) · *ft*
+- [Japan doubles down on the US alliance as China looms](b155a989-0e43-4fb2-9326-f44c3abcf24e.md) · *ft*
 - [Brussels tests out perhaps its sharpest anti-China tool yet](90306c20-1ddd-4a24-87d5-9eff269ddfbe.md) · *ft*
+- [Nicaragua takes Germany to court over ‘facilitating genocide’ in Gaza](50a7e847-4dc0-4e7c-8f8b-b70e464f2b08.md) · *ft*
 - [More Chinese banks need to take a hard stance on easy loans](4fb783cf-1768-457a-9c0b-90341acb2dd5.md) · *lex*
 - [Lv Abrdn aln!](2c9bb0ee-40ee-4e76-b837-57032e6d3496.md) · *alphaville*
+- [Donald Trump says abortion law should be left to states](bd985816-1629-47eb-bf6f-3ddea8f1aded.md) · *ft*
+- [What is gold telling us?](e48d7ea1-8e4d-461e-8f8c-0c8cd8aab064.md) · *markets*
 - [Chess: Indians shine at Candidates, but Russia’s Nepomniachtchi leads again](67919097-63ab-4f1f-8d36-d9f296a53771.md) · *ft*
 - [How the Storm Shadow missile maker launched a new model of defence co-operation](3914c6b7-3f3f-4be8-8342-52f5fefa62f3.md) · *ft*
+- [Canal+ confident it can overcome regulatory hurdles as it pursues MultiChoice](e14a2534-edf1-4a30-80c9-5aba453e0ef9.md) · *ft*
 - [Spain to scrap ‘golden visas’ for foreign property investors](aa623288-3232-43bf-a5da-a8d4cb992856.md) · *ft*
+- [European airlines strive to avoid another summer of chaos](4c21a24a-5576-4d83-8043-3266e1c0ede6.md) · *ft*
 - [Thames Water debacle holds a harsh lesson about asset pricing models](231c1910-2cc0-4cbf-a6ac-73f2cf198f3a.md) · *markets*
 - [US, UK and Australia say Japan could join part of Aukus pact](f93e7d2f-5d60-4f77-88f1-96fc61115378.md) · *ft*
+- [Labour denies it has plans for UK to rejoin EU customs union](7455cd2f-aa54-458f-9900-7f7bd781b546.md) · *ft*
 - [Millions watch total solar eclipse across Americas](30c0766f-feb2-42f3-ba0d-a9bb1f28cee6.md) · *ft*
 - [Speak your brains: crypto edition](a4329ade-a7bb-4235-a7e3-4519f550d8d3.md) · *alphaville*
 - [Curb Your Enthusiasm finale review — Larry David concludes with a Seinfeld send-off](ac521d4a-0582-4dd2-a855-6e205519fa92.md) · *ft*
 - [Why the owner of Paco Rabanne will attract interest in its IPO](63297a98-11f4-4689-9922-16c5ef6d19da.md) · *lex*
 - [Geopolitics lurks behind Europe’s gas storage success](961ee3bd-97e6-4d40-a0b4-ff7e01e11731.md) · *markets*
+- [Jewels that will leave you drooling](636210ed-a9ff-4929-a46f-e7932e6fe7ca.md) · *ft*
 - [State housing schemes in England have ‘materially underdelivered’ since 2020](a4282a8e-01ee-4ff5-9ba9-5aa31310c26c.md) · *ft*
 - [DUP looks to replace Jeffrey Donaldson at UK general election](0dbee5d8-c974-485b-b45d-e3568654635c.md) · *ft*
+- [Global oil market likely to be ‘extremely tight’, says Citadel](68e0cc8f-8d8c-4a6a-abf1-40c3999e0892.md) · *markets*
 - [World’s biggest chipmaker taps $11.6bn in US subsidies](fef61052-90f5-4f7d-80fe-adbe9ae20c4c.md) · *technology*
 - [England’s promising experiment with metro mayors](594ee295-d7a7-47a0-ab49-ee6db15beb8e.md) · *ft-view*
 - [Israel has set date for Rafah offensive, says Benjamin Netanyahu](5b4fed42-cbb6-472d-8e3a-6249c6d9c6cb.md) · *ft*
 - [Elon Musk predicts AI will overtake human intelligence next year](027b133f-f7e3-459d-95bf-8afd815ae23d.md) · *technology*
 - [The worst of the gas glut is over for US drillers](306ef397-5b50-4c5f-890f-3d3532e19e5e.md) · *markets* (lex)
+- [Labour seeks to toughen planned tax crackdown on ‘non-doms’](c1f09eb7-cb13-49f8-914d-c2127c1f8106.md) · *ft*
 - [Fifa and promoter reach deal in legal fight banning big European matches in US](6b543aef-d7f2-4eab-bc3d-daf12c4ff547.md) · *ft*
 - [FT Crossword: Number 17,703](276bae79-eef3-4f0c-b185-3f742f90e990.md) · *ft*
 - [UK retail sales growth picks up as price pressures ease](8cd00550-9d46-4b0c-9ca0-48df5696a71b.md) · *ft*
@@ -85,6 +108,7 @@
 - [David Cameron says Ukraine aid is in US interest after meeting Donald Trump](a92a5289-0b87-4ac3-a155-5cd961dcaac9.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](2567d83f-4bd5-4266-92aa-3422a5956eca.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](260d1f85-d21c-47e6-91c7-fdf4c1a2a74a.md) · *ft*
+- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](26bbbba9-d27f-426f-a3de-291df83b0dd3.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](32415b5d-ec98-42cd-aeb7-49abd1cd6506.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](3c01c4ef-868a-45db-96ac-689dad05c8e6.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](545cf5be-ba6a-45a2-abc5-5f5aa0c5d495.md) · *ft*
@@ -95,12 +119,15 @@
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](8e067c18-ea06-4a5e-bbb3-0539121b440e.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](8f29f038-628e-4411-a358-809ea8df9f05.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](90f0c7f7-e1ba-443e-a86d-6da6dfe86073.md) · *ft*
+- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](9a8f1be4-a1af-4432-9e82-609445b07273.md) · *ft*
+- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](a4a6ef5c-4b90-44ef-b011-c59beb5fa4d4.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](a5b33f55-6f58-400c-8132-b5f29b76e81e.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](ad5e1a5d-f938-42ba-8750-6314e5ad60df.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](af097063-994c-4bfd-bb7c-52fd7eed51ea.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](af466b0b-4a81-4e88-ad3c-6a16e66f5081.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](b000bd1a-9e54-4e40-aee5-31cf9b1306a7.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](b0b209f2-d032-4ff9-ad8a-ddac3a6b9d84.md) · *ft*
+- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](b71470c6-4a48-40e8-ac31-b31758db8d02.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](be7f76bb-217d-4c68-ac9c-16e508d76e2e.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](c87860f8-4954-4ea1-a38d-e6a2c1447ba8.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](cfb95077-b3ab-41b6-bc49-6aab9dc9401f.md) · *ft*
@@ -110,6 +137,8 @@
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](db1df189-85bb-47c9-b089-09af1704357c.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](e15c9f18-6d3a-4ec1-ba6e-1ba8713bfa8d.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](e9777e90-afd6-4d2c-a7a3-0d51729b17de.md) · *ft*
+- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](e98dc463-9aa9-4bf4-8870-3479ba8d4ff0.md) · *ft*
+- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](ead428b6-6398-404d-bb93-26496fb541f5.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](f32b7bcf-db88-4244-b861-c0cccc577b46.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](f6a82f80-8ff8-4f03-9c1a-d993f827ed8a.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](fa35a054-a395-45a5-876a-066d96960ca7.md) · *ft*

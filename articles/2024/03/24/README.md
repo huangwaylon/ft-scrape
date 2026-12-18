@@ -1,6 +1,6 @@
 # 2024-03-24
 
-66 articles · [March 2024](../README.md)
+67 articles · [March 2024](../README.md)
 
 - [Menopause support must tread a fine line between awareness and stigma](a6d5efa0-9731-46f9-b7a5-a67a5a9814c3.md) · *ft*
 - [IMF head says China at ‘fork in the road’ on reforms to boost demand](be0a8eb8-9f8a-462d-9e1e-9d9f4a85012c.md) · *ft*
@@ -49,6 +49,7 @@
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](56630d5c-fec9-4242-b6e1-6196c8cf6e8d.md) · *ft*
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](57a1a459-a16d-46a5-aa33-edafeaf0e81d.md) · *ft*
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](5941c319-fa0e-45b3-9ae0-8e38ef480ad5.md) · *ft*
+- [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](644cda67-1e2a-406f-906e-d3258abbb521.md) · *ft*
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](72ba0c3b-c95e-4cb1-877f-7ba89a57d953.md) · *ft*
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](7752b71a-d576-4d48-ae74-b5bc11d4d384.md) · *ft*
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](944787f6-f95e-482d-9fc2-dd21fb862175.md) · *ft*

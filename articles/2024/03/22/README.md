@@ -1,6 +1,6 @@
 # 2024-03-22
 
-111 articles · [March 2024](../README.md)
+126 articles · [March 2024](../README.md)
 
 - [Letter: Microsoft AI deal shows the value of open source](e941c841-2fd5-4eb4-a10f-8fb4b4c865da.md) · *ft*
 - [Letter: Nigeria has a chal­len­ging reform agenda ahead of it](5a5145d7-5266-424c-a1ce-568a5d0cd602.md) · *ft*
@@ -14,6 +14,7 @@
 - [UK consumers’ confidence in their personal finances highest since 2021](1eb44285-fe5b-44d4-9660-fca69e163e66.md) · *ft*
 - [Culture Chat: '3 Body Problem', Netflix’s next big swing](2aa3578a-b080-405f-ac21-da46bb4d90bf.md) · *ft*
 - [US prosecutors take a bite out of Apple](b9647576-9dc9-43cf-aad0-035f5e7b8674.md) · *ft*
+- [Space agencies race to find water on the moon](9b62d5e4-7c6b-4144-a646-39048245bf3d.md) · *ft*
 - [Is public or private ownership better for water utilities?](bda390bc-8cc4-4fa4-9a90-36af08651af2.md) · *ft*
 - [Climate change puts pressure on Kenya’s water resources](90debf42-0e13-4552-a740-dec39b52fe70.md) · *ft*
 - [Need to Know: the British Isa](73381d85-4ab0-4841-b8c3-d6d8d6d71428.md) · *equities*
@@ -27,6 +28,7 @@
 - [Brewers come under pressure to minimise water footprint](e59f2c28-d7d1-49c4-b2e5-634631b764d9.md) · *ft*
 - [The Crisis of Culture by Olivier Roy — a remarkable achievement](775557e0-0485-46c0-9471-0f8c7bdc44ab.md) · *ft*
 - [Climate investors see growing opportunities in water tech](516f9896-05bb-4721-a9e2-4065d902d462.md) · *technology*
+- [‘New climate reality’ stretches global freshwater supply](aa0c75b6-524e-4090-9dfc-0d40ef8bccbd.md) · *ft*
 - [An expert guide to antiques hunting in Paris](a406221e-ce3e-4ca5-9c46-2eddc4645547.md) · *ft*
 - [Serpent à Plume’s Alexander Rash talks taste](6ee5c42e-a235-4e67-aba5-4de0b62ba6a9.md) · *ft*
 - [Why I’m sticking with my passive Isa strategy](717ccea5-7baf-4156-967d-501027265c60.md) · *markets* (equities)
@@ -42,6 +44,7 @@
 - [US housing market belatedly wakes up to flood risk](b3c32777-99c4-483d-883c-bebbb123538a.md) · *ft*
 - [Investors pour money into US corporate bond funds at record rate](47b15260-d48c-4d67-94aa-b3b5c37380af.md) · *markets*
 - [Wave of innovation aims to make desalination sustainable](961507b3-b533-4a22-9b95-d32f97c05bce.md) · *ft*
+- [Bitcoin ETFs are not driving gold ETF outflows, says JPMorgan](78833517-6226-40f8-bc6a-c8e56cb42fb3.md) · *markets*
 - [Reddit cashes out in a stellar IPO — but can it grow up?](1a678f10-2fb4-4bfe-9552-4bcb5cedd3aa.md) · *equities*
 - [Smart Money — Alex Duff on the changing fortunes of Brentford Football Club](eb1ef9c8-cbe7-4080-8f1e-ec24bcd510ea.md) · *ft*
 - [The man who holds a $3.5bn trump card](9d5742be-c0ca-4a78-8ccc-4f966f36f3e0.md) · *ft*
@@ -52,6 +55,7 @@
 - [FTAV’s further reading](5944fa34-38b6-42be-9445-e7b28cc19fd2.md) · *alphaville*
 - [Transcript: Culture chat — ‘3 Body Problem’, Netflix’s next big swing](ca35748d-b462-4031-bf94-abba9e4cdf86.md) · *ft*
 - [Why EU leaders reached a stalemate on joint defence bonds](b73b8100-075b-471b-b2f8-f0d5d86c2196.md) · *ft*
+- [Global CEOs flock to China as tensions mount over export glut](7aa4e5b3-dc4e-41c5-a2a7-a82d7d227b31.md) · *ft*
 - [Torsten Slok: the Fed won’t cut this year](c32813ca-aee2-4273-8d37-b254fc1dded8.md) · *unhedged*
 - [UK competition watchdog plans full-blown probe into Vodafone-Three deal](5cef81ca-56da-44e4-ab49-b7ade58efc59.md) · *ft*
 - [British retail sales hold steady in February](dc00f9b4-6d96-4fc1-9765-d63ec59d874e.md) · *ft*
@@ -70,11 +74,16 @@
 - [US stocks cap global market rally with best week in 3 months](2462b391-60b8-4e31-875e-23b8fd3c9388.md) · *markets* (equities)
 - [FT Weekend Quiz solutions](ce6b4dff-a04b-42a0-ada0-6f30649dba71.md) · *ft*
 - [The Most Secret Memory of Men — writing is impossible without borrowing](28785790-7b97-4d1e-8fff-f36b58348cda.md) · *ft*
+- [Girls State, the documentary offering ‘a crystal ball on the US’s political future’](bd10fcb8-46a0-408a-9cd8-a89ee4469df2.md) · *ft*
+- [Chris Bryant’s James and John — when British men were hanged for being gay](8d625fff-cf6e-4aec-8183-9a27a44f62a4.md) · *ft*
 - [Germany takes a page from US playbook with new climate subsidy](2c1a2f4c-52c7-42c7-931e-b8544d3b5161.md) · *technology*
 - [FT Weekend Quiz: Sir Keir Starmer, Meryl Streep and ‘Dark Phoenix’](9eec6de8-a457-428c-a4cd-0afd758c1ec7.md) · *ft*
 - [FT Weekend Magazine Crossword Number 683](3abc989d-9dd0-48f8-ab81-873bc1d8da51.md) · *ft*
+- [Russia declares invasion of Ukraine a ‘war’](809f6341-d775-4457-a2e5-504a4269d427.md) · *ft*
 - [Investor Nelson Peltz: ‘I’m not trying to fire Bob Iger, I want to help him’](0a182c97-6af7-42a6-ad9f-ae980562bb45.md) · *ft*
 - [Ukraine and the mind games of nuclear deterrence](b589f3d4-4ab1-4430-b2bb-d7c607473579.md) · *ft*
+- [I’ve never had performance anxiety before now](4b0af056-d49b-40ef-bd7b-8403ff9beee5.md) · *markets*
+- [The loneliness of Mike Pence](8ef0a24f-46b3-4b2b-be12-d8f78ed224f0.md) · *ft*
 - [US watches Russian crypto activity ahead of election](39108fd6-fbd2-41ad-9228-fecac3190b17.md) · *markets*
 - [Breaking down financial sanction ‘fatbergs’](3a0d687e-abd9-4769-97c5-10cf8853eeb4.md) · *alphaville*
 - [UK police investigate alleged remarks by Tory donor Frank Hester](e44ee717-b5fb-432e-885e-bfcd0a1f0bad.md) · *ft*
@@ -95,18 +104,24 @@
 - [Fake Magnum ice cream is too upsetting for Unilever](d86b8161-4733-4ef2-a185-0d3639fc7133.md) · *ft*
 - [Directors’ Deals: Departing StanChart banker sells shares](1d1fd189-111c-4227-9d91-82c590e147d5.md) · *ft*
 - [Dozens killed in attack on Moscow concert venue](c1f0ee58-57db-42ff-abdd-9a50acbd5426.md) · *ft*
+- [Policymakers convinced holy grail of ‘immaculate disinflation’ within reach](a648846c-e2d6-41af-b807-7e4d697618f8.md) · *ft*
+- [Transcript: Will the economy save Sunak?](a969ceaf-86c4-4d2c-adaf-cf74c9c6c08a.md) · *ft*
 - [Russian hackers target German opposition with fake dinner party](16b7555c-4cba-4883-94f6-073a01333277.md) · *technology*
 - [Chair of LCF borrower reaches settlement in ‘Ponzi scheme’ lawsuit](a1fb5f90-b649-4899-85a5-e24acc57f2d3.md) · *markets*
 - [Princess of Wales reveals she is undergoing cancer treatment](cf445477-c9b8-4565-8829-e68e62fcdb36.md) · *ft*
+- [Shock death of disgraced Steinhoff chief denies South African prosecutors day in court](5046de9a-4797-4fd4-ae6e-34a51428d380.md) · *ft*
 - [South Africa’s parliament speaker takes ‘special leave’ over corruption probe](fcc00981-fddb-4548-ba2d-e7dec463e142.md) · *ft*
 - [How Big Tech is winning the AI talent war](2892bac2-d848-49ea-b983-bc649a8c0529.md) · *technology*
+- [Letter: Monaco’s brace position](7c48b319-5b1a-4c66-987f-7fcff39036f7.md) · *ft*
 - [Letter: Victory over the Shah was not an ‘Islamic’ revolution](1f2db1f1-426f-4b11-be3d-56300643755e.md) · *ft*
 - [Letter: Why it’s OK to romanticise our peasant ancestors](54417fd9-1e7b-4830-a8ae-83a9bc63f3a4.md) · *ft*
 - [The lessons from Europe’s banking drama](a96d90d5-5710-4c73-bcb0-2e9c1d3e1dd4.md) · *ft*
 - [Letter: Turkish trigger prompted Lloyd George resignation](cc34a25b-f8eb-462f-bd57-dd6c86b18954.md) · *ft*
 - [Letter: To any impartial observer, UK is living in 18th century](fdc8e1d2-4c4c-40b6-92bf-db85099d814e.md) · *ft*
 - [Letter: Take the time machine back to the Greenspan era](779a8beb-2fd5-48e9-bd4c-7b41a8749487.md) · *ft*
+- [Letter: A defence of actively managed mutual funds](9ad65741-3d41-4cff-b46e-29fe8b2b46a5.md) · *ft*
 - [Letter: Gardeners too enjoy being subservient to their plants](0cb2fafc-f2b5-4623-92a1-9006a96c14c2.md) · *ft*
+- [Letter: How the Horner case can foster a speak-up culture](5a624436-01bc-44c5-a0c3-791ecf73b071.md) · *ft*
 - [Letter: Surge pricing is a lose-lose game in most consumer markets](baf56259-1829-4f58-802f-279ab603ddda.md) · *ft*
 - [Correction: ‘Left Is Not Woke’](287d4254-359b-4c52-9989-06544a055d12.md) · *ft*
 - [The rise of bleak chic](6b21b2a4-577f-4d8f-9b53-dfb8771ce4c8.md) · *ft*

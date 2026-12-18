@@ -1,6 +1,6 @@
 # 2024-04-21
 
-61 articles · [April 2024](../README.md)
+63 articles · [April 2024](../README.md)
 
 - [Singapore gives top-level briefings to reassure foreign banks on stability](cdea5463-3fd8-4642-94aa-d8ccd45c90b6.md) · *ft*
 - [The rare earths mine becoming a bellwether for US minerals policy](37966ce4-1dac-41aa-abf4-98f139a8ce32.md) · *markets*
@@ -52,6 +52,8 @@
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](d484f5c9-74c8-4d5d-a89d-f22d512dd0d7.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](de4b8c2a-515c-426b-9971-4318f0c16b56.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](e3c12ec7-b365-43b6-ab61-174bc61ac110.md) · *ft*
+- [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](e516410e-3e1a-4a2a-b699-3274f01882ac.md) · *ft*
+- [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](ebed0d89-3e6a-4ae2-ad7e-94fff473de2c.md) · *ft*
 - [News updates from April 22: Huw Edwards resigns from BBC; Head of Israeli military intelligence to resign](f5b7f35a-36a8-4590-8caa-d36917f977d1.md) · *ft*
 - [FT Crossword: Number 17,714](03048817-764b-47a6-93b9-a3ad3f0655a9.md) · *ft*
 - [Larger properties drive UK asking prices to near-record high](22e7a7a4-1b46-41c2-81b7-85a07dd08e8d.md) · *ft*

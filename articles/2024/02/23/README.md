@@ -1,6 +1,6 @@
 # 2024-02-23
 
-131 articles · [February 2024](../README.md)
+133 articles · [February 2024](../README.md)
 
 - [Letter: Climate change curiosity prompts this reader’s plea](d13d0827-dd47-4b8e-bb6f-1262faaa1dd1.md) · *ft*
 - [Letter: Governance is there to make capitalism palatable](9cecec98-1b4d-4c59-b856-afafa47ee22f.md) · *ft*
@@ -28,6 +28,8 @@
 - [Goldman Sachs: not all co-heads are made equal](0d814da5-da3d-40c2-b3a2-48ccf0fbed26.md) · *ft*
 - [McKinsey-led think-tank advised China on policy that fed US tensions](15a3e8d9-6c57-422a-8eb8-35a3c24a50e3.md) · *ft*
 - [Composer Héloïse Werner: ‘I like when the audience isn’t sure who is performing’](469a9166-15e6-413b-9270-461ef795a6a3.md) · *ft*
+- [Investment trust purchases down 28% in 2023](d2b15922-e454-4311-ba1b-431ec95f41ee.md) · *markets*
+- [Will ‘micro-influencers’ sway tight US election races?](7fb6177c-30b7-4f30-b7ac-de89398ea350.md) · *technology*
 - [European capitals seek $1.5bn in fallback plan to arm Ukraine](428fdef6-57e8-4aeb-b7f6-9845fcc045f9.md) · *ft*
 - [30 years late, I’ve finally made money in Japan](91d44e41-2d32-4ee5-9858-b7c5433dad88.md) · *markets* (equities)
 - [A second dose of Trump on trade would differ from the first](9b6b92b7-7884-4983-9286-fa5a97f1e076.md) · *ft*

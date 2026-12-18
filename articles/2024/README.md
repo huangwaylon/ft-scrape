@@ -1,6 +1,6 @@
 # 2024
 
-17012 articles · [all years](../README.md)
+18585 articles · [all years](../README.md)
 
 | Month | Articles |
 |---|---|
@@ -10,9 +10,9 @@
 | [September](09/) | 225 |
 | [August](08/) | 247 |
 | [July](07/) | 238 |
-| [June](06/) | 186 |
-| [May](05/) | 1011 |
-| [April](04/) | 2827 |
-| [March](03/) | 3728 |
-| [February](02/) | 3768 |
+| [June](06/) | 309 |
+| [May](05/) | 1874 |
+| [April](04/) | 3307 |
+| [March](03/) | 3817 |
+| [February](02/) | 3786 |
 | [January](01/) | 4052 |

@@ -1,6 +1,6 @@
 # 2024-03-06
 
-305 articles · [March 2024](../README.md)
+306 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,673](af417e1e-baa2-4714-afeb-eb2288c23b57.md) · *ft*
 - [Letter: Capping litigation funding fees would be a mistake](2153b730-4ba0-4e71-8018-bebc46b9a495.md) · *ft*
@@ -239,6 +239,7 @@
 - [Do we really need another Isa allowance?](05a1fe9e-73eb-4a9a-b8dc-010355321c48.md) · *markets* (equities)
 - [Stellantis joins global carmakers in Brazil push with $6bn investment](6c1c5b15-51b4-421f-b1d2-1ccced3df72a.md) · *ft*
 - [Hunt aims to restore Tory fortunes with £10bn tax cut](0f7f388b-2482-47f9-bcd3-92563d9535ea.md) · *ft*
+- [UK announces record support for renewables](73f52840-8ee4-4564-98c1-1e14f9b41924.md) · *ft*
 - [New York sends National Guard troops to patrol subway after attacks](b0710e0a-4461-4e3e-9237-4f2894fd3512.md) · *ft*
 - [A payday loan of a Budget](0bb8eb7e-333a-4912-972b-beece3c9f17a.md) · *ft*
 - [UK reverses thresholds for promos to angel investors after backlash](072ae6eb-e3cd-4c5d-b906-7c05436fa647.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-05-02
 
-122 articles · [May 2024](../README.md)
+164 articles · [May 2024](../README.md)
 
 - [Clashes with police as students protest Gaza](4306b210-de29-4eaa-a2f7-97f61c9b621e.md) · *ft*
 - [Japan is haunted by a return to emerging-economy status](1a48992b-23e4-482d-bfd1-bcc2031a49c5.md) · *markets*
@@ -68,17 +68,35 @@
 - [SNP seeks safe pair of hands in party veteran John Swinney](3d877dc5-ce56-47d4-ade2-4c10b2072837.md) · *ft*
 - [Sony and Apollo approach Paramount Global with $26bn bid outline](7980437e-99b9-44c8-9adf-28bdf777aac1.md) · *ft*
 - [Transcript: Is Fed policy working?](814db77c-7fd0-4e54-9b5b-e7a4320c0149.md) · *ft*
+- [Apple shares rise as revenue falls less than feared despite rocky quarter](935fcc5e-d8e4-4620-927d-ae7e1dfcfda1.md) · *technology*
+- [UK local elections 2024: How the results unfolded](02b86779-423f-4cec-951b-06bef8cf0ac5.md) · *ft*
+- [UK local elections 2024: How the results unfolded](0321d74a-5aa3-4ad3-94e0-2271415e8ce0.md) · *ft*
+- [UK local elections 2024: How the results unfolded](04916731-19a7-4ae3-9d07-7b14ccb7a3a4.md) · *ft*
+- [UK local elections 2024: How the results unfolded](06bec99c-b944-476f-a70c-173b7228db7b.md) · *ft*
+- [UK local elections 2024: How the results unfolded](0729a011-14b3-4f7f-9b45-9918cfbb2eed.md) · *ft*
+- [UK local elections 2024: How the results unfolded](0cd91c6f-3470-4263-b2cd-04081b6b4dfa.md) · *ft*
+- [UK local elections 2024: How the results unfolded](110b757e-fbbe-46d8-b071-75c44a95c601.md) · *ft*
+- [UK local elections 2024: How the results unfolded](134a7c89-595c-46db-98bf-528ecde08ed2.md) · *ft*
+- [UK local elections 2024: How the results unfolded](1355be62-91fd-4287-a7ec-24af44df28cc.md) · *ft*
+- [UK local elections 2024: How the results unfolded](15dfc3ee-c52c-4cda-980d-155c772a1f98.md) · *ft*
 - [UK local elections 2024: How the results unfolded](1956fcea-fb7e-4c10-abed-9ec52442aa04.md) · *ft*
 - [UK local elections 2024: How the results unfolded](19d25ba5-0eb7-46cb-b196-d1a519d99012.md) · *ft*
 - [UK local elections 2024: How the results unfolded](1db8d3ec-13a6-4ec4-bde0-457a992208c2.md) · *ft*
+- [UK local elections 2024: How the results unfolded](1f4ce665-2df8-4e90-8d2b-472c309a813c.md) · *ft*
+- [UK local elections 2024: How the results unfolded](22875594-0feb-47a8-af0e-4d338d56af4d.md) · *ft*
 - [UK local elections 2024: How the results unfolded](22b0ef55-a3e2-46ab-81d4-3257a1164105.md) · *ft*
+- [UK local elections 2024: How the results unfolded](230a42f3-a446-4f98-82a8-badf42bb82a8.md) · *ft*
+- [UK local elections 2024: How the results unfolded](252041a5-3950-417d-9bdc-fdf2805770d6.md) · *ft*
 - [UK local elections 2024: How the results unfolded](39c47595-dddb-4959-b6d7-c9eba1f93a99.md) · *ft*
 - [UK local elections 2024: How the results unfolded](3bac1abd-2cca-4a53-a7a2-b3bb45c2bb3e.md) · *ft*
 - [UK local elections 2024: How the results unfolded](3dbfa6c4-392a-488d-a9c2-d3b025bf819f.md) · *ft*
+- [UK local elections 2024: How the results unfolded](3f3bbbed-6f7f-447d-8c40-dadee54e6308.md) · *ft*
+- [UK local elections 2024: How the results unfolded](41aa9335-8ded-4f52-8ec9-9523e1de6431.md) · *ft*
 - [UK local elections 2024: How the results unfolded](42a70789-b1ba-40da-b992-1ddbae697659.md) · *ft*
 - [UK local elections 2024: How the results unfolded](4431631d-4416-451e-93a4-00154037231c.md) · *ft*
 - [UK local elections 2024: How the results unfolded](4562a07a-c0f7-47fa-bc22-1a3cab08e0c8.md) · *ft*
 - [UK local elections 2024: How the results unfolded](4854ec12-734d-4316-9fab-995ee9781a52.md) · *ft*
+- [UK local elections 2024: How the results unfolded](4ea2f0ac-fdf7-47a7-932c-58948500658e.md) · *ft*
 - [UK local elections 2024: How the results unfolded](502dd530-802b-4e3f-bf07-40ce79e2f146.md) · *ft*
 - [UK local elections 2024: How the results unfolded](522d4785-c14b-470a-b3c4-082fdff74967.md) · *ft*
 - [UK local elections 2024: How the results unfolded](5a958b8c-1c90-4827-862d-778b4d5f10db.md) · *ft*
@@ -92,16 +110,37 @@
 - [UK local elections 2024: How the results unfolded](7a170a02-3436-484c-9a20-9bc77162b2bf.md) · *ft*
 - [UK local elections 2024: How the results unfolded](7c7d58e8-3b7e-4d43-9868-3a5f4b181b09.md) · *ft*
 - [UK local elections 2024: How the results unfolded](8110b019-3b37-43e8-800c-92bfd6b69cf3.md) · *ft*
+- [UK local elections 2024: How the results unfolded](82e7b913-30c4-4a32-b5a3-ac862d7352cf.md) · *ft*
+- [UK local elections 2024: How the results unfolded](8487ce44-e6e2-49c7-9763-a33c58d2d518.md) · *ft*
+- [UK local elections 2024: How the results unfolded](87ffb679-d72b-4726-8136-767abd77d4f4.md) · *ft*
 - [UK local elections 2024: How the results unfolded](8e58c41a-7096-492a-91aa-66e7c717f5c2.md) · *ft*
 - [UK local elections 2024: How the results unfolded](93698653-df35-48c7-8a51-a27bf0a14c80.md) · *ft*
+- [UK local elections 2024: How the results unfolded](940ffdaf-7a55-4c15-a1c4-2f136a38fd13.md) · *ft*
+- [UK local elections 2024: How the results unfolded](95679834-320a-4b9b-a21f-6b59517f2452.md) · *ft*
 - [UK local elections 2024: How the results unfolded](956e49db-f1eb-430d-ab1a-3a15135fbdf4.md) · *ft*
+- [UK local elections 2024: How the results unfolded](9955b810-67e1-44b6-9549-57bbfc5e6d8b.md) · *ft*
+- [UK local elections 2024: How the results unfolded](99fc0e2b-1a25-4b15-a36f-4b8f1b825537.md) · *ft*
+- [UK local elections 2024: How the results unfolded](9c4f9f9f-32c3-4518-b036-8bbb0e1215f6.md) · *ft*
+- [UK local elections 2024: How the results unfolded](9caf79fb-c5da-43d8-9ddc-dfa94a975d0e.md) · *ft*
+- [UK local elections 2024: How the results unfolded](9e3b8452-cfff-41a8-abca-48e2df98285c.md) · *ft*
+- [UK local elections 2024: How the results unfolded](9fe719fa-671b-44d9-bcc8-b233ce71fb9d.md) · *ft*
+- [UK local elections 2024: How the results unfolded](a54af4c7-d5eb-4345-a83a-cc784a75e665.md) · *ft*
 - [UK local elections 2024: How the results unfolded](a7b1ae1c-e252-403f-a6c3-f049d4ec7ade.md) · *ft*
+- [UK local elections 2024: How the results unfolded](a8181cba-59c6-4283-b4cb-1ce24ce66b43.md) · *ft*
+- [UK local elections 2024: How the results unfolded](a850a2db-40e8-40e0-ace5-e333acbd3b39.md) · *ft*
 - [UK local elections 2024: How the results unfolded](add77415-5cfd-4d65-a760-db246e5f3e83.md) · *ft*
+- [UK local elections 2024: How the results unfolded](aea1d0ca-2477-473a-bb96-e1f054693746.md) · *ft*
+- [UK local elections 2024: How the results unfolded](b0eba745-d11a-4ccd-835e-df2d011af88c.md) · *ft*
+- [UK local elections 2024: How the results unfolded](b173317c-57f3-46bd-bfd8-0d7f150368e5.md) · *ft*
 - [UK local elections 2024: How the results unfolded](b18b8ad7-6b4a-4487-a2b7-689515b1482e.md) · *ft*
+- [UK local elections 2024: How the results unfolded](b1ffdf3d-06b8-44b3-a4a7-381d690cb550.md) · *ft*
+- [UK local elections 2024: How the results unfolded](b27f4bd3-be03-49b1-b762-7a48f3bf99b2.md) · *ft*
 - [UK local elections 2024: How the results unfolded](b2c2da10-4a30-42e4-a7a3-95e3f16a1e49.md) · *ft*
 - [UK local elections 2024: How the results unfolded](b6b848a5-437c-4a62-8805-8f6fda4d8e33.md) · *ft*
 - [UK local elections 2024: How the results unfolded](b955c6f0-c712-4d8c-8b1b-978f56d6f7ae.md) · *ft*
+- [UK local elections 2024: How the results unfolded](bd97f477-8efa-48fa-a69f-fc8486190499.md) · *ft*
 - [UK local elections 2024: How the results unfolded](bda903ed-eb07-495d-8080-8a30af4d6e14.md) · *ft*
+- [UK local elections 2024: How the results unfolded](c174df5e-c75a-4870-863a-16a4cda35299.md) · *ft*
 - [UK local elections 2024: How the results unfolded](c227bc34-05a4-4fd7-a407-433539889991.md) · *ft*
 - [UK local elections 2024: How the results unfolded](c6aa3077-6b1e-46c2-86d8-87219a4da384.md) · *ft*
 - [UK local elections 2024: How the results unfolded](d61d41d2-7312-4d64-a167-8bcb416feba3.md) · *ft*
@@ -121,6 +160,9 @@
 - [UK local elections 2024: How the results unfolded](f96c7d3a-ffde-44eb-895c-e631822855c5.md) · *ft*
 - [UK local elections 2024: How the results unfolded](faecdf99-26f0-41dd-ab19-fde87e5044a1.md) · *ft*
 - [UK local elections 2024: How the results unfolded](fb4a2982-2934-43d2-a9c8-9f042380197c.md) · *ft*
+- [UK local elections 2024: How the results unfolded](fb8f6634-f2b7-4e3e-a602-b1bb03c806fc.md) · *ft*
+- [UK local elections 2024: How the results unfolded](fe7fd188-b730-4457-9ae4-7d6cdcde2240.md) · *ft*
+- [UK local elections 2024: How the results unfolded](ff68ec13-2ee7-45f1-b6fc-2d3f70181b44.md) · *ft*
 - [FirstFT: Apple beats expectations](f928c4dc-f8ee-40d7-9ae0-0c2e5349368c.md) · *ft*
 - [FT Crossword: Number 17,724](6087a322-e189-44b1-a0c2-1c9e5cb700ff.md) · *ft*
 - [Letter: It’s a depressing fact but looks rule our internet age](ace34c1c-30ac-4292-a8b3-c1959cde96e8.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-04-27
 
-37 articles · [April 2024](../README.md)
+38 articles · [April 2024](../README.md)
 
 - [Divided Bank of England faces political heat over calls for rate cuts](49eb3e63-d97a-4dfa-ae5c-3a633e18fbf7.md) · *ft*
 - [Frank Field, MP and welfare reformer, 1942-2024](16481845-ebfe-4a63-b480-13d2b3cfc8a7.md) · *ft*
@@ -31,6 +31,7 @@
 - [Can the art market be fixed?](d716fcfe-94a7-477f-9d60-b925d6c43899.md) · *ft*
 - [US dealmakers forced to adjust as unions flex their muscles](b05a8b9a-d284-46a9-896a-12b6f2e99c2a.md) · *ft*
 - [The English Heritage collection that is archiving lost London](ce0c5793-b411-4d32-bb8e-769bdd72f654.md) · *ft*
+- [Hong Kong stock exchange fights to regain investors’ faith](c77a82a7-ee6d-4d6f-9bec-f410d6fffe38.md) · *markets* (equities)
 - [Doping row hits Paris countdown](beeeb2c1-55b1-49ef-b2be-323403a238b4.md) · *ft*
 - [Bob Diamond sets sights on rivalling TikTok with social media start-up](5baa7c56-e57b-4195-a8ff-bd7f95f48b2f.md) · *technology*
 - [HTSI editor’s letter: a secret art trail, a Scandi silo and a Sinner](c9533aa5-2288-41f6-9c49-f55183baf03c.md) · *ft*

@@ -1,11 +1,12 @@
 # 2024-03-12
 
-154 articles · [March 2024](../README.md)
+156 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,678](62bd968c-385c-4045-93e6-b2be88631d7a.md) · *ft*
 - [Letter: Andrew Tate and threats to our social con­tract](5fea1959-ef32-470f-bf08-d447ce3e50b0.md) · *ft*
 - [UK backs gas-fired power plants in latest shift in green policy](46b1d6a2-f88b-4798-a335-9f396aa2e3ba.md) · *ft*
 - [UK banks to be given more time to investigate fraudulent payments](1911725c-2900-4b28-9c54-b6810479b0af.md) · *markets*
+- [Letter: Avoid flawed history when calling for slave reparations](eab8e1dc-cdcf-4c0a-8c29-ead7a0b3490d.md) · *ft*
 - [In Hong Kong, companies do not know what to worry about or why](d6b09e2f-e982-4e28-a667-a7d14678daf6.md) · *ft*
 - [Israel strikes targets deep inside Lebanon as cross-border fire escalates](6ba7c6a4-1f2e-484a-8d02-b9eee167dc4e.md) · *ft*
 - [Letter: Mondelez stance on Putin’s war really takes the biscuit](106c1fc9-879f-4665-9fd0-af2b6120b6f1.md) · *ft*
@@ -94,6 +95,7 @@
 - [The UK could be a vaccine superpower, but it needs a booster](77f1be71-dc25-48df-8f9a-f677e2cf07a6.md) · *ft*
 - [Nigeria pushes Binance for user data in stand-off over naira speculation](9c1394de-0492-4597-b075-cbf19e0b6e83.md) · *markets*
 - [Liontrust approaches Artemis for potential tie-up](a0e894d4-be7e-4a15-8df7-8a90f14eb0b8.md) · *markets*
+- [EU and US find stop-gap funding for Ukraine weapons](edfebd06-45f5-4e0c-b486-418806ca0530.md) · *ft*
 - [CME Group bids to enter US Treasury clearing business](4693d21d-b3dd-43a5-8fec-4b898fc2ac57.md) · *markets*
 - [Nigeria’s kidnapping racket is a symptom of a failing state](24107f54-4287-4521-8999-5f25739f5fca.md) · *ft-view*
 - [Vale board member resigns in protest over alleged political meddling in succession process](e3cb8929-7b1b-4d7f-9f6a-1a05e6c23780.md) · *markets*

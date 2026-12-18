@@ -1,6 +1,6 @@
 # 2024-04-01
 
-114 articles · [April 2024](../README.md)
+115 articles · [April 2024](../README.md)
 
 - [Letter: Cricket, like elections, is a time-consuming spectacle](b2a258e9-6ebd-454b-a25e-6d0d623c6495.md) · *ft*
 - [Letter: A large, contented middle class is what China needs](517b1484-435e-4157-a78e-c178f8f7ca69.md) · *martin-wolf*
@@ -69,6 +69,7 @@
 - [Global glut turns solar panels into garden fencing option](2ea6bf6d-04e9-453b-a35f-cd6431cfc7bf.md) · *ft*
 - [Tiger Global closes $2.2bn fund well below its original target](4e2cb89e-c562-4dea-8ef9-c5266d1e992d.md) · *markets* (technology)
 - [MPs challenge government claims China cyber attack was unsuccessful](fb69ab74-f473-474e-aa5c-0bf68c496860.md) · *technology*
+- [FirstFT: Donald Trump posts $175mn bond](28bc80f7-df7d-40a4-a5cb-c3f8abce4b48.md) · *ft*
 - [FT Crossword: Number 17,697](28d3c360-4841-463a-9e95-c8646bb8a911.md) · *ft*
 - [US and UK sign landmark agreement on testing safety of AI](4bafe002-4e38-4d2b-94e0-5a0d319252c5.md) · *technology*
 - [Britain’s seasonal worker scheme leaves many migrants in debt, research finds](a2317711-29a7-463c-be18-bdce1e453a29.md) · *ft*

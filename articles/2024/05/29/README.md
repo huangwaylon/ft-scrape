@@ -1,13 +1,48 @@
 # 2024-05-29
 
-9 articles · [May 2024](../README.md)
+44 articles · [May 2024](../README.md)
 
+- [Letter: HMRC must change way taxpayers use its service](6bf0fcac-5fd1-4019-83d6-3aaa058c37da.md) · *ft*
+- [Letter: When CEO graduate visa warnings ring hollow](541f888d-3e36-455b-b25c-56e146b724b2.md) · *ft*
+- [Letter: Politicians want to see the regulators regulated](7a4c2c5a-49d9-4fad-9eec-bb1802f82c62.md) · *ft*
+- [IMF raises China growth forecast but warns on industrial policy](77ff1bdd-aa82-49fe-bd7d-5ec438ec58e7.md) · *ft*
+- [Power for Sale: 'Bags full of money'](ca9a0d24-40a0-44da-8d78-1bf915dca187.md) · *ft*
+- [AI for Schools: An interactive FT quiz](41557fac-1814-4865-94ba-6c271ca21310.md) · *technology*
+- [Bank of England bond sales blamed for cash shortage](46e0e773-4a01-4120-9de3-4ffb74733431.md) · *markets*
+- [Higher rates have changed the game for private equity](59c74678-4e4e-4bd6-9522-29694e328e21.md) · *markets*
+- [Chaka Khan: ‘My God-given talent and my love for the art form is why I’m here’](65eee82c-9cd3-4cf6-8b71-d4ff0c0d47e1.md) · *ft*
+- [Patients in England ration drugs as supply crisis hits](c6931993-260c-4241-b289-f1f1dd49f028.md) · *ft*
+- [Nicolas Berggruen, the modern-day Medici](44e6da0c-2a51-4198-add5-7aafbc415555.md) · *ft*
+- [Youth Talks: Students reveal their hopes and fears for AI](4f258140-ec75-411e-9d24-deb2755df13a.md) · *technology*
 - [How politics might help Legal & General’s housebuilding sale](6fb137d4-9eca-4ad7-bbda-73fc2e800edf.md) · *lex*
+- [AI for Schools](4d7d968d-8d2d-4a3f-a168-a9dd18f8eac5.md) · *technology*
 - [FTAV’s further reading](3b3646dc-bd68-45ee-8e4d-bee077cd71d4.md) · *alphaville*
 - [The valuation mystery: more clues](62c362f2-0c58-42ed-a8ff-19ace3a11821.md) · *unhedged*
+- [Day 7 of UK electoral campaign: as it happened](0b427292-5ff4-4c3e-af28-5cd6f5d27491.md) · *ft*
+- [Day 7 of UK electoral campaign: as it happened](2a94e7ed-5138-4432-a501-c6d6bd90a13f.md) · *ft*
+- [Day 7 of UK electoral campaign: as it happened](53cb3fdd-1727-4768-b2a9-535f73921b1e.md) · *ft*
+- [Day 7 of UK electoral campaign: as it happened](64fa7cff-2b9e-4e91-9802-9bc560c74ab2.md) · *ft*
+- [Day 7 of UK electoral campaign: as it happened](d01082da-99fc-4740-884a-e72c0fd6660a.md) · *ft*
 - [The next wave of AI hype will be geopolitical. You’re paying](a60c3c7b-1c48-485d-adb7-5bc2b7b1b650.md) · *alphaville*
+- [Bridge: Vulnerable opponents in competitive auction provide option to double and penalise](ac8f6672-f5de-4635-a588-ee0212a4e304.md) · *ft*
 - [Why time may be up for consumer conglomerates](476c0818-018c-4900-9ec2-32fc190fd8f7.md) · *lex*
+- [The Trump train is still on track](e47d0c41-8ce9-4e62-b875-bdf654a79018.md) · *ft*
+- [Seoul says North Korea is dropping balloons filled with ‘filth and garbage’](bec1e2b9-6be2-4dc6-aa48-bf93e81ce90c.md) · *ft*
+- [London’s Evening Standard to go weekly as it struggles with losses](1d55885f-a356-4ec2-b7e8-391c7dfbd8e0.md) · *ft*
 - [Getting into the weeds of active QT and UK fiscal rules](5198b1d8-8801-454b-b549-97e04687d5db.md) · *alphaville*
+- [A miso rarebit that’s ready in 20 minutes](2a443e2f-d250-4150-9b94-db561b6872d6.md) · *ft*
+- [Poland moves to reinforce borders with Belarus and Russia](66ba7ecd-f966-4233-87e8-e19e926d6788.md) · *ft*
+- [Hot property: five homes for sale on Italian islands](6525da6a-2804-4d7c-bc8e-409be837b489.md) · *ft*
 - [Swagger of Wall Street titans masks their servant status](f975aafa-4067-460b-b065-62507ad64d41.md) · *lex*
+- [A radical UK diversity reform just got parked](59ce7610-a088-4ab1-8edd-5bdc7e17699a.md) · *ft*
+- [Goldman Sachs pulls in more than $20bn to invest in private credit](5e759424-a176-4704-b2f6-66fbb4cec478.md) · *markets*
 - [Stocks slide as bond sell-off fuels jitters](7fe47b5c-c6e5-42f8-8faa-9bc6305027a5.md) · *equities*
+- [American Airlines modifies revamp of booking strategy amid lower sales](c5ce7c31-8fbf-4326-86f0-30b96a39e888.md) · *ft*
 - [The Taiwan parliament’s excessive power grab](6ddafa34-ef35-4ad3-b5b0-d7c220afe664.md) · *ft-view*
+- [Sony Music in talks to buy Queen’s music catalogue for $1bn](88ba1eb0-6276-42eb-9c1f-e55eb697b18d.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](43b058bf-3953-42b0-a9b4-72d405f3f921.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](4e865849-44ee-4539-9f44-afd0268dc24f.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](5fca6061-737b-49bb-b9d1-c6a834ff3a7e.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](767cee04-e02c-40ba-ab26-9df3356809b7.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](b0aa484a-9d0b-42fe-bff7-5154847be61e.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](d589cbbd-efd6-43e3-b9a6-efa3e219e801.md) · *ft*

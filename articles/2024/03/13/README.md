@@ -1,6 +1,6 @@
 # 2024-03-13
 
-177 articles · [March 2024](../README.md)
+178 articles · [March 2024](../README.md)
 
 - [Letter: Why we’re doomed](8bcf525e-a54d-416e-99f2-f8d4d02e1c25.md) · *ft*
 - [Letter: How US avoids complicity in the Gaza catastrophe](81e3c7cd-a92d-44b1-a64f-070366de07e4.md) · *ft*
@@ -91,6 +91,7 @@
 - [Rishi Sunak seeks to block foreign state takeover of the Telegraph](3b025f0f-f44a-4ddc-b2e5-e452a3dd6d86.md) · *ft*
 - [Activist demands Glencore move its primary listing from London to Sydney](fde4cadb-f0ba-469c-8f9c-f646de38963e.md) · *markets*
 - [The demise of hobbies makes our homes a lot less fun](1878952c-168d-40b6-b880-217fd883e7fd.md) · *ft*
+- [Volkswagen considers partnership to produce mass market electric vehicles](0985f16c-105c-4b62-aa80-3658fa9b629a.md) · *ft*
 - [Britain’s gilty conscience](d3778024-e642-485e-b7c1-b37779477f5e.md) · *alphaville* (markets)
 - [Uncle Vanya, Orange Tree Theatre review — Trevor Nunn’s staging is painful and powerful](d8d76ce5-c722-42a1-a732-15e5908beeb9.md) · *ft*
 - [The Lex Newsletter: New terrain for antitrust watchdogs](0ec5b570-0991-4a72-b29e-2609ac2a3d50.md) · *lex*

@@ -1,6 +1,6 @@
 # 2024-03-20
 
-171 articles · [March 2024](../README.md)
+178 articles · [March 2024](../README.md)
 
 - [Letter: Consulting is one of Britain’s export successes](9f058c7f-6ee8-4127-9c1f-d023454c1e82.md) · *ft*
 - [FT Crossword: Number 17,685](fac243b7-80b2-4ab5-9b0a-ef5a7c6cf1aa.md) · *ft*
@@ -25,6 +25,7 @@
 - [Transcript: Listener mailbag with the Unhedged podcast](bc86fa4e-4745-4202-9ad8-9f80f4b1f9f4.md) · *ft*
 - [The magisterial remastering of the Grand Palais](fdb7786c-71e5-4925-b62f-0f41c4848aa9.md) · *ft*
 - [A year of takeovers can fuel my portfolio](425710bd-a503-4b01-99a2-a7d657c2afa3.md) · *ft*
+- [Jeremy Hunt tells James Dyson to ‘stand for election’ after fiery meeting](c2e1c100-c795-4e24-b0de-9a8e006dc255.md) · *ft*
 - [How credit card debt has become a burden for Americans — and Joe Biden](34c57911-dcda-4c29-b75d-bef830608a5a.md) · *ft*
 - [Transcript: Bank of Japan ditches negative rates](cc9a359f-46a4-47ae-9f7c-53b834e53ca8.md) · *ft*
 - [Wall Street is letting Orwellian doublethink kill climate action](92bc3598-e3b6-4002-aa44-707bca9bfa6f.md) · *markets*
@@ -49,6 +50,7 @@
 - [Americans in Paris exhibition review — the artists who blossomed in the postwar freedom of France](5cbb6f33-f906-4b2a-b815-7bbde4bf1102.md) · *ft*
 - [How Hertz’s bets on Tesla and a Goldman veteran veered off course](d7980487-7573-4b83-b4c2-218eb12a4f1a.md) · *markets*
 - [Will the ‘red wall’ reshape British politics again?](f1d18aef-b9d6-4cbc-969a-1cb4c312c47e.md) · *ft*
+- [Bank of Japan ditches negative rates](cc5ef970-c3f0-4e83-8fc8-9c8ff574c85d.md) · *ft*
 - [FTAV’s further reading](2e6c9f58-09c7-4c55-8733-6bd1ba251ad1.md) · *alphaville*
 - [FirstFT: Trump-backed candidate wins Ohio Republican primary](0e7b4f8e-c2ce-44e4-975d-3b54f1b48870.md) · *ft*
 - [UN’s Palestinian aid agency calls on EU countries to resume all funding](b430718f-0d7b-4fd1-80c0-064b51346ff7.md) · *ft*
@@ -61,6 +63,7 @@
 - [Intel to receive $8.5bn in US funding for high-end chip manufacturing](189d42b8-88f4-424e-b2e9-fff595c40329.md) · *technology*
 - [Rachel Reeves’ big speech sets out political attack lines](accb80b7-1a7e-4037-8a63-c9d70a2d6ac2.md) · *ft*
 - [China will be a huge market for weight-loss drugs](7eaea2be-11fa-48b1-b6cb-873f9e40fbc2.md) · *lex*
+- [UK rental costs rise at record 9% pace](da0c34d9-0360-415a-8e0f-e154df859a17.md) · *ft*
 - [Christine Lagarde says ECB will not commit to path of rate cuts](8372a77a-e219-49cc-bd86-261d08412553.md) · *ft*
 - [Real estate agents face an overdue reckoning](6f5cf7ce-2891-45c1-9f53-3b7c274474a5.md) · *ft*
 - [The daring raid on Barings that has shaken $1.7tn private credit market](359dc991-4e69-49cc-8b25-ce75438d6a01.md) · *markets*
@@ -70,11 +73,13 @@
 - [New York’s green troublemaker](a9380e72-d507-45aa-b352-ebcf95e22168.md) · *ft*
 - [Banks wonder whether to beat private credit upstarts — or join them](358f2e79-53e9-4430-b2fa-98a8a3577d40.md) · *markets* (lex)
 - [Mike Ashley to advise model train maker Hornby](1eaab82a-7b3f-4222-a5f0-4a3241961911.md) · *ft*
+- [Prudential chief says China momentum returning after joint venture sales dive](d1845b9a-f144-4e38-89eb-d3a759964303.md) · *ft*
 - [Why no one will lend to Trump](aa383026-ac12-4d39-b6ee-075c2a248fc9.md) · *ft*
 - [Leo Varadkar to step down as Ireland’s prime minister](0b779688-4248-4304-840d-db8bc758985a.md) · *ft*
 - [Bitcoin tumbles from record high as Grayscale ETF outflows hit $12bn](10b65d40-2ae8-468c-ad0e-759e12298251.md) · *markets*
 - [Mining group Glencore records big rise in emissions](9ce7f517-6e80-4b3a-bc4f-ab907f1bef0b.md) · *markets*
 - [Jeremy Hunt orders UK tax agency to reverse plan to cut number of helplines](2ba64769-0760-4ddb-b134-b586723d0c19.md) · *ft*
+- [Big-government Tories have left Labour an open goal](c2a2825f-b375-4d1d-883f-1c9c84ae25b0.md) · *ft*
 - [Bridge: Silence from opponent marks partner with key card](96d76c44-5a2e-4be2-8eb4-7ce10c748f7d.md) · *ft*
 - [Temu-owner PDD doubles revenues to cap ‘pivotal’ year](54eadb20-dbe1-49f7-b29a-0c905cbef91e.md) · *technology*
 - [Rishi Sunak urges Tories to unite as he bets on an improving UK economy](8c371942-9284-477e-b6ac-518bb912e05a.md) · *ft*
@@ -93,6 +98,7 @@
 - [MG’s Chinese owner and Indian steelmaker JSW team up to build electric vehicles](160501a4-4ce9-4b86-bc75-c20dd3d2b57f.md) · *ft*
 - [NY attorney-general rejects Donald Trump’s pleas for leniency over $464mn bond](1237571f-56d4-4248-bafd-c0ed44e21ff8.md) · *ft*
 - [24 ways to live like a Frenchman](4d2304c0-336a-45cc-9599-66ffa3e9d2a7.md) · *ft*
+- [New workers’ rights incoming](608f7812-8858-475e-8a93-4ecc6dc926ab.md) · *ft*
 - [Lucas Debargue takes listeners on a journey in Fauré: Complete Music for Solo Piano — album review](3f57a916-11bd-4fdf-b36c-b418a18c0510.md) · *ft*
 - [South Africa regulator levies record fine for individual against former Steinhoff chief](ccd5183e-16dc-4c87-a5ca-b7485ceeb6cb.md) · *markets*
 - [Five stars for Danilo Pérez, John Patitucci and Adam Cruz Trio at Ronnie Scott’s — review](4fd6198f-c361-4a2a-956a-338b4c5f840a.md) · *ft*
@@ -101,6 +107,7 @@
 - [The Bank of Japan’s tricky path to normalisation](9f03926e-5b3b-4db7-a7c4-9b8b8d18e901.md) · *ft-view*
 - [Federal Reserve sparks market rally as officials stick to rate cut plan](2bc28837-e4b5-47c3-9254-3990e4899a48.md) · *ft*
 - [Economy moves to centre stage ahead of UK general election](9c4faa35-8754-40b1-a66a-f025c3b25a38.md) · *martin-wolf*
+- [Watchdog asks Johnson to clarify his relationship with hedge fund](d8c2dc29-152f-4f95-bff4-750641813999.md) · *ft*
 - [Four Tet: Three album review — from trippy psychedelia to leisurely hip-hop beats](b7dc7d1b-c32c-4492-b262-a33aa5f90133.md) · *ft*
 - [Raiffeisen pulls AT1 bond deal over Russia deal fears](cfa0a773-3b2e-464b-8429-cfd225023853.md) · *ft*
 - [House of Lords inflicts fresh defeats on Rishi Sunak’s Rwanda bill](ba969d5b-f487-48a6-ae17-f23f0e109a7f.md) · *ft*

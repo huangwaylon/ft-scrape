@@ -1,12 +1,15 @@
 # 2024-04-24
 
-109 articles · [April 2024](../README.md)
+135 articles · [April 2024](../README.md)
 
+- [Transcript: When loyal workers are bad for business](632d2549-5500-4189-b9f4-7f313126d766.md) · *ft*
 - [Correction: Silverstripe](f6a4db42-6480-4b30-b0f1-515ac47aeaa7.md) · *ft*
 - [Correction: Savanta](b2069e11-0000-496f-ba01-ad5cb20edbf6.md) · *ft*
 - [US Congress approves bill banning TikTok unless Chinese owner ByteDance sells platform](d84df824-19c0-4105-ae95-816dd0618efb.md) · *technology*
 - [US Senate passes $95bn bill including aid for Ukraine](2bf55e1b-173b-4b63-b26b-95d9a23f5a58.md) · *ft*
+- [Letter: UK regions can learn from how the Swiss level up](46bfd498-c03c-4cf5-92d2-aa36ceb255ea.md) · *ft*
 - [Politics class: Rishi Sunak suffers Tory backlash as MPs back legislation to ban smoking](a04552e4-a25f-4f21-9cc6-1c74a4b4c15a.md) · *ft*
+- [When M&A goes wrong](c09b8dc6-1580-4089-aafb-d968ce00ba18.md) · *markets*
 - [Help us compile our ranking of Europe’s Diversity Leaders](bb040d98-b0b9-47c5-8fe8-3816a75e05fa.md) · *ft*
 - [Apollo sells stake in asset-backed lending unit to insurer MassMutual](de752ddd-0086-4a85-8885-65ff42d03e47.md) · *markets*
 - [FTAV’s further reading](107d0895-a8f5-4b67-9e5d-783f75f9a0be.md) · *alphaville*
@@ -14,17 +17,23 @@
 - [Hackers use developing countries as testing ground for new ransomware attacks](53758c43-9349-4f01-9c2c-b452822a3e7e.md) · *technology*
 - [Letter: US inflation rate shows healthy signs of a growing economy](5c84ec72-2799-43ef-b015-55ef353e3dd7.md) · *ft*
 - [Diamond market shows serious cracks from man-made stones](b976ef65-f984-4b1f-a890-fc415a75226b.md) · *lex*
+- [Pressure grows to reform cohabiting couples’ rights](2e962a3c-ff1f-41db-88a2-76a7dfcdb2ff.md) · *ft*
 - [The young South Africans rethinking Nelson Mandela’s legacy](2bfe3bf9-8666-43f9-9f5c-ed3d8bc64560.md) · *ft*
 - [Your Absence Is Darkness — a rich mosaic of Icelandic storytelling](ed39e35b-c0c7-4944-ac3c-daaef1eb9933.md) · *ft*
+- [Russian troop arrival spells end for US military presence in Niger](c2970e46-76ea-47f2-a25d-ae1d246ef157.md) · *ft*
 - [Rodolphe Saadé, shipping boss who sailed into France’s business elite](c42b5588-7f72-407b-b5b0-6fa6599e34a2.md) · *ft*
 - [Have UK asset managers lost their way?](ed8f8922-1d45-452d-aff6-78d180371be7.md) · *markets*
 - [Why Nissan needs more than a gamble on solid-state batteries](36377e17-e07a-409f-9730-dabceac5b86b.md) · *ft*
 - [The billionaire, TikTok and Trump](6a829885-bc4c-4b5f-a58f-94c7d841c023.md) · *ft*
 - [Tokyo’s top female sushi chefs](42026618-d2db-4680-8b9a-86ef16fd5a0e.md) · *ft*
+- [Spotify grows up](b24e927e-548f-4cd6-94ed-254e987cce1c.md) · *ft*
 - [Transcript: Spotify grows up](e05e6de0-58a4-4076-8b80-9754945ee3af.md) · *ft*
 - [Transcript: When M&A goes wrong](c8c14a94-0af3-4896-9883-9ce70d50e1ad.md) · *ft*
+- [Was the EU’s controversial Turkey migration deal a good investment?](c6d35960-295a-42e0-8975-9f2c41e753de.md) · *ft*
 - [Do investors actually read bond docs?](306160ad-890e-4f8e-99b1-c45972a85f6b.md) · *alphaville*
+- [EU conducts ‘dawn raid’ on Chinese security equipment supplier](4aa9b10f-93bf-4af3-b5e0-e2865ad78af7.md) · *ft*
 - [Ofcom warns broadcasters over election bias](778f8efe-db39-48ae-a322-65517df1a410.md) · *ft*
+- [Lloyds profits fall as interest rate benefits wane](4086d32f-142c-411e-8f48-139957fcdde6.md) · *ft*
 - [Rishi Sunak banks on defence to shore up dividing lines with Labour](645534e9-22b4-4403-94e5-95a23773ac46.md) · *ft*
 - [Former Labour minister and peer Frank Field dies aged 81](bacaf7c7-989c-4791-8aba-d4fc9ccb0df6.md) · *ft*
 - [Naming and shaming banks is a regulatory insight too far](067e9306-6a17-4946-988b-def29ee49330.md) · *markets* (lex)
@@ -38,6 +47,7 @@
 - [Heathrow vows ‘robust’ plan as it faces record-breaking passenger numbers and strikes](871181d3-f9fa-4021-989a-07d44b6c12b8.md) · *ft*
 - [Indonesia raises interest rates to support sliding rupiah](e3f75d49-c3bf-408c-b8a4-e8c599dba384.md) · *markets*
 - [Equinor: A case study on the trouble with greening oil and gas companies](c02acc78-39ef-47fb-a7dd-57b13b7cb8da.md) · *markets* (gillian-tett)
+- [UBS ‘seriously concerned’ by Swiss capital proposals, says chair Colm Kelleher](be8228ea-4838-44e0-9620-bc81b9349938.md) · *markets*
 - [German far right tries to brush off spy scandals](12c3c2d7-f972-4614-9367-45e2ccb87a03.md) · *ft*
 - [While Donald Trump sleeps](8c68cbb2-335b-4a07-b000-c2e075bb3443.md) · *ft*
 - [Roche cuts drug pipeline in effort to revitalise business](d2dfc0c4-85e0-4cf5-b926-c10d630b2772.md) · *ft*
@@ -50,12 +60,14 @@
 - [KPMG UK cancels foreign graduate job offers after tighter visa rules](b0fc44c8-2936-431a-8f80-9bd6aa628351.md) · *ft*
 - [The silent army that makes Beijing’s daily life possible](8730d1f8-2fe2-4190-b3bf-28a0a53b2d48.md) · *technology*
 - [Russian advance blamed on Ukrainian troops rotation blunder](eb8c506c-181e-407a-8148-2ce0b1ac7cd6.md) · *ft*
+- [Brain organoids target rare neurological disorder](b9917693-11d1-45bc-bb5b-698e7afea245.md) · *technology*
 - [The Lex Newsletter: Pity the forecasters](99e11297-379d-4d08-b578-58a9391ffbf1.md) · *lex*
 - [Red Eye TV review — ludicrous ITV thriller will leave you looking for an emergency exit](55e6dae7-ddc2-4b6e-89d0-a36dfe880148.md) · *ft*
 - [Israel prepares for Rafah evacuation ahead of long-expected assault](9b37abb6-78e5-4865-a76b-0ec978b304b2.md) · *ft*
 - [Louis Sarkozy’s guide to Washington DC](3fae7c91-b0e7-46b4-9e50-4e2c334d8417.md) · *ft*
 - [Yunchan Lim brings emotion and variety to Chopin’s Études — album review](f8fa10b2-1f73-4ab5-aa29-8eeebe78ea8e.md) · *ft*
 - [Insider trading ruling is a warning for executives who get creative](79205883-a612-4e85-af0d-393a4af1f145.md) · *lex*
+- [Writer Sanaz Toossi on bringing ‘English’ to Britain: ‘It’s a play born of rage’](2e3f9899-ede5-40fc-b269-27231e3949d9.md) · *ft*
 - [How to see past your leadership blind spots](688f930b-12a7-4b45-8643-9290ab82bd51.md) · *ft*
 - [EU votes to leave energy treaty as green rules pushed through](3388a1b1-6243-4ad8-953f-4d88fe4e19c4.md) · *ft*
 - [Wife of Spanish PM investigated for alleged corruption](b756a2a4-8870-42cd-94d3-6c3ffb459f5f.md) · *ft*
@@ -70,19 +82,29 @@
 - [McKinsey faces US criminal investigation over opioid industry work](d88492df-238d-4ff1-b8a4-1b4c9b117c6c.md) · *ft*
 - [FirstFT: BHP proposes all-stock takeover of Anglo American](a6ca6455-cac0-4dd6-aa89-eed5d4986194.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](1010cf95-0191-4e77-8cfc-a913f943f4a6.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](113d5d75-b945-48f8-b081-230417825a48.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](1147c8ee-a76e-4bea-abab-0b4866b8250a.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](12f366bc-b3d7-4df0-9ed8-31fe8bf921e4.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](1d08acc7-8153-4b23-bc19-71f862426dd7.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](2ea4811f-7a23-4dbe-8fac-eff29347815c.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](35f42914-1fea-40c6-a045-e54629f1daf3.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](3a892148-fee0-4dc5-9462-1af1af335c89.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](43d4b12c-3608-452a-a027-7c211fa05e80.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](4c70bafd-291f-4669-972a-f3d9add356a9.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](4da5ad56-0f57-4688-84f2-45fe036d61a2.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](550154e9-b99f-4d86-bc06-9d7513cf5ec0.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](555e3746-9de5-48ed-bac0-30793a993936.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](5ca85cab-9cf2-4046-abbf-f413152378e6.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](5f4b6193-7a17-4f50-b83c-2801066b0800.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](6ee74311-db72-4f41-b437-6aadcca5dd6d.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](7a534615-0bfa-452c-b6d8-435eecba6efd.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](808c83d9-6416-4ecb-b66f-8547d3d4e4e5.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](81379776-e966-4703-9390-6ea8032c4ed2.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](8c4bb7c2-cd50-4b6f-b146-c02d6f100596.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](92971400-f686-4423-8aa8-b854ae0f4d42.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](9375fb03-2ef9-430c-b747-aac862f99cc4.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](9838dfe9-4bbd-43d9-97bb-a86258a23698.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](98570e78-56b6-4fcb-b4c6-33ddb4c36fda.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](9f873553-95a2-4238-a29a-8c3e5f24fa17.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](a1744ac8-fee0-40ba-b127-478eb2e815fc.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](a205f0c2-1806-42c8-aef8-4f2a0f4150b4.md) · *ft*
@@ -94,11 +116,13 @@
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](c48545c5-999b-4425-8bd1-89d944c02aa7.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](c53cb472-03ee-4ad5-a3a0-23347a28a5c4.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](c769dde0-2dc7-44ac-981b-3ca4771a2e19.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](c9f3bbec-6d5c-41b7-bf75-0742c9116f96.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](cb90f887-edaa-4677-b326-7dea9c358946.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](d29f5a98-ddde-4f48-811d-b160a6de25d9.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](d7b4358d-01f0-420f-a196-44a46ed8a972.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](d80fb74d-af0b-4f6b-8fde-e139a46ea7cc.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](d9cb993f-7017-49f0-9dc1-f00e084b3451.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](df08445b-c568-4473-85f5-4d7efd2cfa6a.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](df17cb5f-2def-4ac1-bf31-2dc59e225c92.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](e121e3ef-f692-4796-bca5-7c2f2065623d.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](e34ef6a8-bcd8-48bc-9308-2cf3aa55d21d.md) · *ft*
@@ -109,5 +133,7 @@
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](fb545cb2-c583-4044-8165-13b8582112bd.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](fd29c47b-6193-44a2-8fac-d4f7a2b8cfa7.md) · *ft*
 - [Jefferies boss sells $65mn in stock to buy a customer’s yacht](6ac8c763-e14d-49d5-b762-43ae35acecb3.md) · *ft*
+- [Taiwan’s trade tsar seeks new deals and braces for possible Trump win](c3bde062-e308-409b-8832-ca6acaf4febb.md) · *ft*
+- [Employers are using zero-hours contracts to cut wage bills, study finds](e2df1647-3789-426c-9a38-db7a3c12b7d3.md) · *ft*
 - [UK imposes sustainable fuel targets on airlines](1ecaac55-3269-4779-b9d8-3005f9a1b681.md) · *markets*
 - [BHP proposes £31bn takeover of Anglo American in mining mega-deal](9141eee7-825a-41d7-913d-49e8c12e76db.md) · *markets*

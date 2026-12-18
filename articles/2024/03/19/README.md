@@ -1,6 +1,6 @@
 # 2024-03-19
 
-141 articles · [March 2024](../README.md)
+148 articles · [March 2024](../README.md)
 
 - [India’s painful venture capital crunch](6c792aeb-03e5-48ca-917c-81d278f90185.md) · *equities*
 - [FT Crossword: Number 17,684](8aa3d24c-cc50-470a-b9cc-5de5ce7a4644.md) · *ft*
@@ -26,6 +26,7 @@
 - [AI may not change your job, but it will transform government](591f36a1-6b71-4d2a-9627-9c9e2d80ea22.md) · *technology*
 - [EU to impose tariffs on Russian grain](438dce75-98d4-4850-ba13-878de1614e03.md) · *markets*
 - [Threat of regional war intensifies as DR Congo rebels close in on Goma](8aa1d210-f593-4558-9cd0-8048b01b64f0.md) · *ft*
+- [Books about Asia? It’s a golden age](a32047c0-99db-4b01-bb7f-1ea3e11a617e.md) · *ft*
 - [TikTok videos vs weapons: defence sector needs priority access to power, says Nordic boss](dfa3baff-d0c6-4866-a92a-20371c869aa4.md) · *ft*
 - [Bill Gates’ TerraPower plans to build first US next-generation nuclear plant](418907d1-d497-439c-9800-eb814226ab71.md) · *ft*
 - [Vested interests must not block the EU’s capital markets union](f1270cc3-eb3d-4e8b-a2d7-264aeab51c6d.md) · *markets*
@@ -42,6 +43,7 @@
 - [Can spreads ever be too tight?](da84489c-0028-476b-aa0e-4325d81cfa2a.md) · *unhedged*
 - [Unilever to split off ice cream business and cut 7,500 jobs](c7b44b4a-e4c7-45b4-8831-c07c2172b181.md) · *ft*
 - [Diageo to appoint former senior UK civil servant as chair](b6944f23-0b6c-4589-818e-38228116338f.md) · *ft*
+- [AstraZeneca strikes $2.4bn deal for radiotherapy biotech Fusion](cf6b8ab8-03ef-43fa-9523-9c7d026830c5.md) · *ft*
 - [The big test is yet to come for the Bank of Japan](a27e3166-f2fb-432f-ae7c-eccbb216b7cf.md) · *ft*
 - [Bank of Japan’s historic shift will boost local lenders](f02f3a0b-f76a-45e7-aa2e-51f6087b6432.md) · *lex*
 - [Renault calls for European war chest to tackle Chinese EV competition](3fdf1dad-ab1b-41ee-9ef4-9a2b593bd44b.md) · *ft*
@@ -53,14 +55,18 @@
 - [Index providers are massively dull — and massively profitable](5d63d702-8ad1-4387-8642-0f7353d4315e.md) · *alphaville*
 - [Calpers to invest more than $30bn in private markets](57eb4fa4-16d5-43aa-bdee-2ffec736b31d.md) · *markets*
 - [Thyssenkrupp in talks to sell naval unit stake to Carlyle](6acc68eb-3463-4cf8-ae60-adb5f803b63b.md) · *markets* (technology)
+- [Central bankers see ‘immaculate disinflation’ within reach](d413fffb-77bd-4aa1-a02c-c07c7860fbc7.md) · *ft*
 - [European investment banks cut bonuses after deal drought](611e4692-f7a4-4bba-a5c8-aeb05615b2e9.md) · *ft*
 - [America’s dollar stores are struggling](7c31cc89-c5e1-461b-a6d5-c2fa46e47f39.md) · *lex*
 - [Vale faces £3bn legal action over 2015 Mariana dam disaster](6b3d7bcf-14a4-4945-aca6-1c1c48d3f37e.md) · *ft*
 - [The era of the unfixable problem](2095fc43-abf7-4397-827c-0520d8977954.md) · *ft*
 - [Exxon’s exit marks reversal of fortune for Equatorial Guinea](9d3cedec-136c-4b71-83a9-e7105776e9c3.md) · *markets*
 - [The rebirth of Port Ellen whisky](32e1d8ac-1983-4513-8dcd-b6784029f3b7.md) · *ft*
+- [Hong Kong passes tough new security law](a577406e-dec8-4587-91d8-4754a7ec1e4f.md) · *ft*
 - [Tesco to change Clubcard logo after losing case to Lidl](e781148a-6091-494a-aead-3e1683200ee4.md) · *ft*
+- [Has inflation stopped falling?](b98b5c81-d2a6-4d4e-a5a8-1e29affa8bde.md) · *martin-wolf*
 - [Why Nelson Peltz is reluctantly backing Donald Trump again](45deb638-16e9-4814-9660-24413a0cf630.md) · *ft*
+- [Hot property: five homes for sale in Pembrokeshire](a6b8430f-4f43-4d9c-9a5b-cd8c04983bc4.md) · *ft*
 - [The Mike Lynch storybook](1217d931-dc90-40e4-8437-0ba81b2c11c5.md) · *alphaville*
 - [Conservative party fined £10,750 over non-cash donations](24361329-f271-4a8d-a7ed-630aa29c4afd.md) · *ft*
 - [World on ‘red alert’ after heat records smashed in 2023, UN agency says](b2c6d439-de84-46aa-a57e-db64a959e4cd.md) · *ft*
@@ -133,6 +139,7 @@
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](c32bb6e5-e5e6-4609-a4b2-47ada8e6e417.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](c5d46280-fc6d-46ea-a85a-80abf5ec5428.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](c6771c91-bda9-480d-8a59-805a75ec967f.md) · *ft*
+- [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](c735e78e-8fb8-413a-9b15-70ad1921dc5c.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](c9e9f74e-22f5-4504-b59a-4b41f2b213e7.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](db01db81-98d6-49db-8565-fd04f27ca437.md) · *ft*
 - [News updates from March 20: Fed signals 75 bps of 2024 cuts; Reddit prices shares at top end of IPO range](df477234-6c44-40d3-8d75-8c70b8ab275f.md) · *ft*

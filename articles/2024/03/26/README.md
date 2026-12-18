@@ -1,7 +1,8 @@
 # 2024-03-26
 
-139 articles · [March 2024](../README.md)
+152 articles · [March 2024](../README.md)
 
+- [FT Crossword: Number 17,690](d11464ca-0b0e-4b6d-9f69-5cfe2ae6abfb.md) · *ft*
 - [Letter: CEO offers to take a look at his lordship’s heat pump](48af74d2-8654-4e29-bbdd-3b1b36d882f5.md) · *ft*
 - [China’s zombie car plant problem](f1976615-370c-46bf-8919-17a26e03a11d.md) · *ft*
 - [UK pension rules risk ‘finishing off’ remaining defined-benefit plans, MPs warn](a0d5a69e-8b56-44ea-9ba8-0bcc71122113.md) · *ft*
@@ -10,18 +11,24 @@
 - [Letter: Don’t make African farmers bear the brunt of EU green policies](e5f601aa-fc25-4603-9641-b0139e97b9d5.md) · *ft*
 - [Who gains from India’s endless election?](280e7d9a-f9a2-41e8-8796-2f4ace8a4c64.md) · *ft*
 - [Japan relaxes defence export rules to allow sales of new fighter jet](2463b935-f1f6-4b9f-827f-70c95dad4e03.md) · *ft*
+- [UK faces difficult and expensive choice over ‘essential’ nuclear deterrent](b28ae2f3-9f03-4246-9dd6-fe6ffa011cc3.md) · *ft*
+- [Russia supplies oil to North Korea as UN sanctions regime nears ‘collapse’](df23a473-ea0b-4882-be19-048ae0d501d2.md) · *markets*
 - [Isa season: how to build tax-free wealth](ee001850-8640-4683-ac30-947865b06a6d.md) · *ft*
+- [The go-to guys for rare 1990s fashion](b89e9452-6db8-4462-894b-125680335359.md) · *ft*
 - [AI is accelerating the energy transition, say industry leaders](07671f2e-d7b4-4f94-836c-eb0be9f6b605.md) · *technology*
 - [Six ways to improve your posture](79e63899-6a44-4d3e-a07e-1af70370b67f.md) · *ft*
 - [The spring trends to know now](14cb609e-fa31-46eb-9906-27ba58ae3b5c.md) · *ft*
+- [Healthcare professionals demonstrate immunity to AI](c89c2e01-330e-45f3-bdd2-b860cbe8d056.md) · *technology*
 - [Join youth talks on AI](9044cbfc-102a-4c0c-9c74-ccdda03ddbbf.md) · *technology*
 - [Barbarians at the toll road](20b14ae6-5c26-42ad-910e-00d4e63db32e.md) · *ft*
+- [US faces Liz Truss-style market shock as debt soars, warns watchdog](c43cf841-174a-457f-92de-be2c44dbb440.md) · *ft*
 - [Rishi Sunak’s greatest liability is his deluded party](88fbf5c4-828e-4552-948e-951475cf626c.md) · *ft*
 - [Academics express confidence that they and AI can work together](c4b45048-994d-4ed5-b0d2-cd085a81f6cd.md) · *technology*
 - [Franco-Polish curbs on Ukrainian imports risk extending war, Kyiv says](2d921094-e3cf-4a44-b66d-07a797c15e40.md) · *ft*
 - [New York uncorked: Manhattan’s coolest wine stores](896dd28e-6d33-4b9a-b854-1427ddc58351.md) · *ft*
 - [The Trump machine: the inner circle preparing for a second term](8aa2d8c1-cc3a-46fe-9145-53d05b19a50d.md) · *ft*
 - [Law firm conflicts ‘permeated FTX’s bankruptcy’, professors allege](ea70fa4e-3f63-422c-8f6e-142a6cac62b0.md) · *markets*
+- [Media groups look to AI tools to cut costs and complement storytelling](c581fb74-8d85-4c08-8a46-a7c9ef174454.md) · *technology*
 - [Bond giant Pimco favours gilts over US Treasuries amid inflationary pressure](67fcf3cf-93b0-4ecf-a7f1-33f408944561.md) · *markets*
 - [How Republicans learnt to love bigger government](b17c31d4-8da3-42c9-8c8a-7e06dad9cf15.md) · *ft*
 - [Five stylish people who do glamour on their own terms](83988e39-735b-476e-82a5-ddac068ee961.md) · *ft*
@@ -41,6 +48,7 @@
 - [A turning point in central banking](2cbf2116-f18f-492e-8f3f-170bc8402d5f.md) · *ft*
 - [UK grocery inflation drops to pre-Ukraine war level](16bd088f-21ad-407b-a984-8882a49aa669.md) · *ft*
 - [Gambling group 888 to change name to evoke](8ae026c3-7cd1-410d-a523-082728fc8c8d.md) · *ft*
+- [Search suspended for missing people in Baltimore bridge collapse](6225f58f-bd1d-44d1-b061-3b6b9ab30d83.md) · *ft*
 - [Bitcoin: not for everyone](425f67ca-c60d-461f-bc12-4f33ec862127.md) · *alphaville* (markets)
 - [Bellway chief says housing market ‘on the road to recovery’](21811b07-1c89-40c6-a5dd-248c4b6ea3f2.md) · *ft*
 - [Larry Fink warns retirement crisis looms for ageing world population](38fcdd1f-481a-44b8-8f0d-e1c0a39cdc55.md) · *markets*
@@ -76,12 +84,16 @@
 - [STEVE! (martin) a documentary in 2 pieces — a playful self-portrait from the reticent comic](0f836d77-9bfe-4385-b5c2-b076faee7202.md) · *ft*
 - [John Scofield, Ronnie Scott’s review — classics of Americana gleefully played](6a9d4e90-2391-423e-a169-03853abf502a.md) · *ft*
 - [Fascism has changed, but it is not dead](c18f4306-3c37-4a10-b728-74646e0ea525.md) · *martin-wolf*
+- [NatWest slashes executive team as it prepares for mass share sale](d95dd777-6474-4c4d-8e4f-b53e60fd1638.md) · *ft*
 - [The only real chance to end the chaos in Haiti](52c6c197-e0d7-465b-83ca-5857f27ea903.md) · *ft-view*
 - [Alert: Alphaville LLC issues new research report on Trump Media](3aea4ffd-7af3-440b-acaa-43cc7cc3c401.md) · *alphaville* (markets, equities)
 - [JPMorgan chief Jamie Dimon had White House lunch with Kamala Harris](585b3162-77bc-4b21-addc-bf88c5606b16.md) · *ft*
+- [Cocoa surpasses $10,000 a tonne as shortages squeeze ‘out of control’ market](c847251c-0940-46b3-899c-5e38e720d484.md) · *markets*
 - [UK borders watchdog says visa regime put care workers at risk](70b595be-e189-44d2-ae2a-38564ec8d07f.md) · *ft*
+- [The Baltimore bridge disaster: what happened and who will pay?](17cf3f2e-e64d-4666-b1c2-2723347c2ada.md) · *ft*
 - [Rishi Sunak promises ‘careful’ crackdown in wake of China cyber attacks](4152359a-ec25-425e-aa1d-505f9a8d148d.md) · *technology*
 - [UN expert says Israel committing genocide in Gaza](1490e393-6c09-49d4-9e67-794d8acc6c3a.md) · *ft*
+- [Rishi Sunak’s attempt to boost Tory morale hit after two ministers resign](c1625056-5231-464e-92d9-c517bd6c10b3.md) · *ft*
 - [Abortion pill access seems likely to withstand scrutiny from US Supreme Court](cb1834b2-5ab8-44df-9312-d2c169901333.md) · *ft*
 - [International Paper’s takeover move raises possibility of bidding war for DS Smith](4d9b1198-4fc2-413f-a367-7886d17fa120.md) · *ft*
 - [The great British bargain show](f45dd0ab-4663-4648-9b6e-92c54717638c.md) · *markets* (equities)
@@ -140,4 +152,5 @@
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](eb1288a7-a30d-42af-acc5-608b2fcfbf52.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](ed9ae8a9-b9fa-4bdb-bd36-ceaa38cae2e7.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](eeabc6e3-69c6-4cc9-a1d4-84d0ae9cbf0b.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](f827ff71-ae3d-4bb1-be03-295d7c1cc9db.md) · *ft*
 - [NBC cuts ties with former Republican party chair Ronna McDaniel after backlash](2ffa8132-88df-4758-8287-56ebdb58331d.md) · *ft*

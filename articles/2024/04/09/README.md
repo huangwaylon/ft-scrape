@@ -1,6 +1,6 @@
 # 2024-04-09
 
-101 articles · [April 2024](../README.md)
+137 articles · [April 2024](../README.md)
 
 - [Letter: Don’t undersell the savings heat pumps can generate](b0a9f500-3c74-4145-a282-9b2714c6848c.md) · *ft*
 - [Solar eclipse seen over Mexico, America and Canada](e5287fe0-4d94-4d01-8031-47d896b196e6.md) · *ft*
@@ -17,15 +17,20 @@
 - [Cabaret star Ute Lemper: ‘I felt like an outcast, but I had my music to escape’](027b65f8-99b6-47dd-8893-1bdf68b865ad.md) · *ft*
 - [The Unseen Beauty is totally un-kohl](3d4154e5-39c5-4934-a565-73accf483f0e.md) · *ft*
 - [WeightWatchers faces an era when weight loss comes in a syringe](c117e5f8-48af-460f-bda8-a95cf13ba3dc.md) · *ft*
+- [Private equity’s latest trick is to buy and hold](cbf2c38c-4bdf-48ec-aa31-8d5ef74a8e26.md) · *markets* (lex)
+- [Does diversity really yield better results? Consider football](f54e6bf9-4d16-4c95-b970-88ac7ef3f3ae.md) · *ft*
+- [Europe needs €800bn to meet 2030 climate targets, says industry](e2d88080-3a8b-4f68-b31e-5e97cf9c860b.md) · *ft*
 - [Transcript: TSMC doubles down on Arizona](1d99c0e6-0402-4fa4-9bc9-02b58670d5be.md) · *ft*
 - [US banks set for profits boost as expectations grow of fewer Fed rate cuts](7cc65126-7e6d-4af3-b9ed-5fbfbb825268.md) · *ft*
 - [The hidden power of index providers](badb4ac9-eafe-4963-8406-4ede5cfa878d.md) · *equities*
+- [European ports turned into ‘car parks’ as vehicle imports pile up](496f3bfa-9f0c-4145-9024-188572a280fd.md) · *ft*
 - [TikTok staff face big US tax bills on shares they cannot sell](18316e7c-accd-41dc-b469-1e8341e721fe.md) · *technology*
 - [What income am I entitled to after my divorce?](92d0ade0-1027-483f-9e2a-d22af5430cdd.md) · *ft*
 - [France’s spending turns into political liability for Emmanuel Macron](85b7c846-ab0f-424a-93eb-bc8baf8afbe6.md) · *ft*
 - [Citadel Securities moves data and algorithm testing to Google Cloud](dd20df31-7490-4909-abc5-e6edb4503f9c.md) · *markets* (technology)
 - [Where to discover zarzuela, Spain’s magical musical theatre, in Madrid](d2ed3ce9-2c23-40dc-8a1e-abdb24abb430.md) · *ft*
 - [Ecuador’s president displays strongman credentials with Mexico embassy raid](74380595-de35-4da8-8ef1-ed4d0d5c3547.md) · *ft*
+- [Britain must act or lose the global medicines competition](b7fc8829-72b8-42f7-9491-fdc7a1a080fe.md) · *ft*
 - [Who is auditing Trump Media’s auditors?](78a746bb-658e-4d96-9b72-12daeaf242f6.md) · *ft*
 - [Meloni’s radical plan: rewriting Italy’s post-fascist constitution](b6af5da4-e40f-4df3-bcc3-c8001c41503d.md) · *ft*
 - [China anti-graft agencies investigate top defence group executive](f54616bd-deec-44f2-adca-7ed80acc8d77.md) · *ft*
@@ -33,9 +38,15 @@
 - [Watches as jewellery enjoy a red carpet revival](613beef5-0863-418e-a8df-ac2b8327a023.md) · *ft*
 - [Germany’s historic step of sending troops to Lithuania](0e89d594-1a8d-465d-bab4-9020aec2ad49.md) · *ft*
 - [Hermès raises stakes with mechanical women’s watch line](cf0108a5-9a94-4f73-bcd1-7d163dfba588.md) · *ft*
+- [Fresh CEOs start at Audemars Piguet and Zenith](b67f1e7c-6cce-4201-969d-ebf470df1980.md) · *ft*
+- [Printed word proves its power for brands to promote their stories](c98b094e-5825-4eea-885e-c643278a3862.md) · *ft*
+- [Bremont changes design language to seek a wider appeal](40e06076-423b-4d45-aef9-ff8d9a7ed793.md) · *ft*
+- [My Favourite Pieces: Gary Shteyngart’s healthy obsession with water resistance](e9ec8dbe-7021-4d05-b735-bcf638f54934.md) · *ft*
 - [Gem-A polishes its credentials as a global seat of learning](165a6afc-fcf3-43d9-a7d2-4f029a27fd0e.md) · *ft*
 - [Deconstructed Watch: Tag Heuer Monaco Split-Seconds Chronograph](a864764f-73fd-471d-bd07-8effc922df4e.md) · *ft*
 - [The perfumers with a nose for fine jewellery’s rich history](e277df83-5055-4e76-9767-b17752d9d3dc.md) · *ft*
+- [Yvan Arpa: ‘Looking back, I think I did too much crazy stuff’](d0c6ff1b-8faa-48b3-a9e6-f16fa885e7e3.md) · *ft*
+- [Does private credit generate excess returns?](47574075-2d48-4ff3-a667-c09235b6aa4b.md) · *unhedged* (markets)
 - [FTAV’s further reading](0be4a7b1-88fd-4308-9880-8d7b93355e5f.md) · *alphaville*
 - [Narratives rule everything around me](02767715-28ff-4099-bfdb-af1855cd748f.md) · *alphaville*
 - [HSBC to take $1bn hit on sale of Argentina unit](b906d463-421d-40d3-87eb-136562e16014.md) · *ft*
@@ -45,8 +56,10 @@
 - [Wider war in Europe ‘no longer a fantasy’, warns EU’s top diplomat](0c0482f3-ee5f-42f8-9469-7f82c4ad4c17.md) · *ft*
 - [Atos wins financial lifeline as it seeks more than €1bn in new financing](68da83e4-9700-4e03-be63-f04f8155525f.md) · *markets*
 - [Turkey moves to restrict key exports to Israel](73edc1c9-a6a9-4337-b719-78506e9d1456.md) · *ft*
+- [Eames, Castiglioni and the legacy of genius](eedadb3a-2aee-4e2b-acad-b6226f6057b9.md) · *ft*
 - [Chinese solar companies are paying a high price for victory](4a5f6396-c29d-40bb-baa6-13679c35cdca.md) · *lex*
 - [Highlights from the FT’s Commodities Summit](fbd2b01a-6f91-44b3-85f7-43cfdfe2cf8a.md) · *markets*
+- [Climate change failings violate citizens’ rights, European court rules](2f65a1b9-ba6c-4f09-8e66-96a1e06ad5b6.md) · *ft*
 - [It’s (still) the economy (and politics) — stupid](7657f487-5172-4113-87ef-8d176cba5c40.md) · *alphaville*
 - [Central banks lower the bar for rate cuts](5d3c4b84-0156-4572-aea8-ef939b8b36d5.md) · *ft*
 - [Falling loan demand builds rate cut pressure as ECB prepares to meet](550f4437-b104-46cc-a205-bc8c447ae444.md) · *ft*
@@ -56,12 +69,14 @@
 - [How the US could compete with China in Latin America](789b2754-950b-4665-bf2d-afec61cea0ea.md) · *ft-view*
 - [AstraZeneca’s Pascal Soriot ‘massively underpaid’ at £16.9mn, says top shareholder](c7226781-b45b-4502-ba38-129dea5e960e.md) · *ft*
 - [Italy commits to cut deficit despite soaring cost of tax credits](e00047f4-b567-46a8-9711-60c4a01fa02e.md) · *ft*
+- [Home Bargains owners net £36mn dividend](e0d77c23-10e9-4d75-9823-7c4ca8a8256d.md) · *ft*
 - [Hamas dismisses latest Israeli hostage deal proposal](5fbb5109-b0f7-48aa-9a1f-3a54a854b088.md) · *ft*
 - [Myanmar’s junta loses key base to rebel forces](a39e2b69-6db6-4542-ab61-5f5cd4b36dec.md) · *ft*
 - [The tree of debt must stop growing](8aae5789-5eb2-45f8-98ba-981b31a99055.md) · *markets* (martin-wolf)
 - [EU launches probe into Chinese wind turbine companies](ee5dfc58-c3fb-4fd0-a642-246e816609af.md) · *ft*
 - [BBC splits India operations after coming under regulatory scrutiny](46e3e5fb-148d-4dcd-9b11-86b17c05a9c0.md) · *ft*
 - [Shell ‘massively undervalued’ in London, says former chief](b9d3c147-b74c-470c-b9c7-9cba55efd38a.md) · *markets* (equities)
+- [Former Thames Water owner Macquarie among lenders to utility’s parent company](aaabc6bf-a467-4df7-96a5-5999246874ac.md) · *ft*
 - [Credit managers are Wall Street’s latest objects of affection](540f8348-1c5a-4639-86c3-1859445e846a.md) · *lex*
 - [Ireland’s ‘TikTok Taoiseach’ vows new social contract](7383b4fd-ec6e-4162-a081-6f77e9d77a6b.md) · *ft*
 - [What’s hot at Watches and Wonders 2024](9a52365b-ab4d-42b9-9622-bf0629f44294.md) · *ft*
@@ -70,6 +85,7 @@
 - [Era of bribes is over, say commodities trading chiefs](eb8d97b9-98fe-4775-9cd8-63b21888011e.md) · *markets*
 - [Peter Higgs, physicist who unlocked mysteries of the universe, dies aged 94](9976bb20-e791-42c5-a3ca-92f06a9d54ee.md) · *ft*
 - [Arizona court bans almost all abortions in Trump-Biden swing state](14734899-069e-47ab-be63-e02d244c78dc.md) · *ft*
+- [Venezuela arrests former Maduro allies in oil corruption probe](0344be1c-88ba-4825-91c0-2f8d765d6947.md) · *markets*
 - [Should we worry about private credit?](482287e4-769a-419b-8d7e-8468cd2be03f.md) · *markets*
 - [Rwandan state airline rejected UK proposal to fly asylum seekers to Kigali](1251e4f2-91b5-4cd7-b716-f9507b3c72b6.md) · *ft*
 - [Transcript: Should we worry about private credit?](706fd9bb-9821-40ea-aa7d-a7694d63df46.md) · *ft*
@@ -77,23 +93,42 @@
 - [Bridgewater’s Bob Prince says Fed rate-cutting hopes are ‘off track’](680c17d1-0d55-4697-aff8-7dcca8c06679.md) · *ft*
 - [FirstFT: Traders buy European over US bonds in bet on swifter ECB rate cuts](96cf7909-e16c-4d16-a5c3-54abcb43b154.md) · *ft*
 - [What the rise of ‘supercommuters’ tells us about work](a82ad236-db2f-4ea2-974a-2068accb778c.md) · *ft*
+- [Correction: UK envir­on­mental res­tor­a­tion projects](f99aae8b-85a5-4f97-9ced-39fdd029f5a9.md) · *ft*
 - [Lethal ‘tranq’ has ‘penetrated’ illicit drug market in UK](93e07d74-c379-41fb-87e2-06280031d167.md) · *ft*
+- [FT Crossword: Number 17,704](a6ea10eb-ef8a-4727-9f4c-95c80badb3ef.md) · *ft*
+- [Transcript: What the rise of ‘supercommuters’ tells us about work](b2b5a430-2eae-4f24-ae92-47c2c6cbf947.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](045bd099-d9e2-4ef7-b3f7-f025f1fb8565.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](04f6de39-3f1e-4995-bb4c-21bd884e01e7.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](06d01285-f07a-430a-8b6b-27fb54da4084.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](09b44766-4c6e-4435-ba93-9c5fa216e945.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](110b5782-faf9-43c8-b3f1-892ba7b1a906.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](14ca87b8-2e42-4b11-bb9b-9d60a020f27c.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](16ddd68b-4485-4586-99c8-e0c0770e9a1c.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](1cf0779c-a095-4155-a759-2652e3ab6877.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](1efa8ee3-b390-4fe8-b535-7da5bb0e2ec0.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](20452f83-da59-414f-9e07-ee533b8f85dd.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](24da55a8-f8f1-4ef3-bbe2-5d3016a24fce.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](38eecc44-db5a-4d26-a5ed-bf8380a923c4.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](40f39ac9-c455-4f03-9616-9a93e52df449.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](54d526e6-2422-4b56-ba38-b2c90c83761e.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](5f56f231-cffa-432d-89bf-e3cf05bde4b4.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](61213a0f-eaba-46df-af6b-0aeb1b11ca98.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](66019be1-03d0-4ff3-a5d5-48054d790251.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](66369d94-d763-4245-b713-65e6f71420d7.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](6e697e94-0c28-4593-98e0-93ca46cc2b9e.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](6f557ff3-2d31-4b1e-a303-f5397b362c73.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](70eea06b-34bb-4546-8e03-eac7d93c1ad3.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](7731aca8-fa4a-4d96-826d-148a8fd3cf13.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](878fb704-cf4d-40c6-80e8-f7316fe2d756.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](8b3a52e8-39c0-47aa-b289-268ce2755fc7.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](8ea46671-bb43-4d16-8c8d-6938cb969c50.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](8f4799b7-8e77-480e-a1cc-f7c02b4be39b.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](93b242ae-3c96-494a-b3c6-e64b9a1bc7a2.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](9b5799ee-8848-4ca5-b7f9-0dad5bfc0ce5.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](9c9f633a-b4b3-4547-8186-afbf2bdcb65f.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](a5559ca7-42be-4d10-bc5a-c8e6de3565ad.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](a9dd900d-d583-4b4f-9758-cb6809d4a885.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](b07e7cdf-8a30-4264-8d48-312f690c50da.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](bb22681a-96cb-4efc-9f1d-70633cff0906.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](c1e26560-d701-4a9e-9146-631683055341.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](ccf12ee1-b61b-4efd-991b-f10a46aff235.md) · *ft*
@@ -102,4 +137,5 @@
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](e0d24e58-63f3-4aef-b6eb-92d908474786.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](e8df0ddb-e41a-4e08-896e-73fb498770c2.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](f8108e0c-ce69-4b28-9932-77a8f1018c6a.md) · *ft*
+- [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](f912507b-4fba-4421-90eb-b099b6a64b17.md) · *ft*
 - [News updates from April 10: US inflation rises faster than expected; KPMG fined $25mn in cheating scandal](fbdfe6ae-fa4a-486b-aef2-3b0ca454f1a8.md) · *ft*

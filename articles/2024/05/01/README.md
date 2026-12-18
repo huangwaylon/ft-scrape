@@ -1,16 +1,23 @@
 # 2024-05-01
 
-89 articles · [May 2024](../README.md)
+104 articles · [May 2024](../README.md)
 
 - [Brexit border checks on EU imports come into force](7caeb57d-4be7-48cc-ad0a-323f1e404060.md) · *ft*
 - [What triggered Noel Quinn’s shock exit from HSBC](6f1ff561-8dac-4b2e-b377-436cafd29bb7.md) · *ft*
+- [Letter: A bit of cheerleading for the equity market](da1afffe-9d7f-4370-8609-0654c90d426b.md) · *ft*
 - [Transcript: What the US non-compete ban could mean for workers](57f9b828-e17c-41ca-a2c7-ceb363a621b2.md) · *ft*
+- [New York police storm Columbia University and arrest pro-Palestinian protesters](c95a2d96-b423-4d17-bf39-893df9af54f9.md) · *ft*
+- [Amazon profits may have tripled but do not expect a dividend](d73d42f0-2926-4a42-8ba6-1b2252d9c036.md) · *lex* (technology)
 - [ETFs tracking lawmakers’ trades ‘outperform’](14339d5b-5a5f-4e4a-8293-ff3a2e25d526.md) · *equities*
 - [Japan Tobacco reshapes supply chains to protect Russia business](a96fde2e-838f-4a86-bf37-27d9dffca613.md) · *ft*
 - [Swim Dem Crew is making a bigger splash](d38b15e2-6a91-477b-9fc4-13fdb27a987a.md) · *ft*
 - [Letter: Much has happened since Mandela’s inauguration](98a553c9-c0d3-4dad-9644-fc7ead5361f4.md) · *ft*
+- [Private equity’s green thumb](cea280e4-8d31-46ef-aba3-08d17450749e.md) · *markets*
+- [Investment arm of UK international development plans to boost Africa spending](e475a790-f9f4-4117-a563-39f3fa6ba1ad.md) · *ft*
+- [Grumbling Greek cabbies drive towards tax-compliant future](ab38abb0-7973-4421-a359-ba446a12ad44.md) · *ft*
 - [Pfizer plans direct-to-consumer platform for Covid and migraine treatments](4e7a2bc7-0de7-4948-bfd3-bda210e56c12.md) · *ft*
 - [Theatre funds and mega-investors edge out ‘angels’ in thriving West End](b1072566-27ae-4a34-b9bd-340bc4455610.md) · *ft*
+- [Can I be fired for menopausal symptoms?](e7520181-7469-4464-810b-686fbea69245.md) · *ft*
 - [How to understand Modi’s India](177f21de-702f-4c16-adf8-eea79eb46801.md) · *ft*
 - [Why HSBC’s CEO is leaving](85f5b488-3cbb-4f7d-9408-e74bc7268d6d.md) · *ft*
 - [Letter: It’s worth recalling how Clinton achieved a budget surplus](aaec3f06-ed23-482c-bc3a-7ba4a0f009ef.md) · *ft*
@@ -21,10 +28,12 @@
 - [The case for addressing private equity prejudice](14bf429f-586e-4681-acf2-9a153a203787.md) · *markets*
 - [Transcript: Private equity’s green thumb](ba73637f-7aa5-4636-9993-7e4edf6481a4.md) · *ft*
 - [Berkshire after Buffett: can any stockpicker follow the Oracle?](fd3b3324-d775-4e09-a916-76f2f3ac675b.md) · *equities*
+- [Transcript: How shale rewrote the global oil order](d5a29d6e-381a-45e3-95e9-7193ff136ed5.md) · *ft*
 - [The Fed is stuck, and so are stocks](da37ff83-26a4-4f2c-87ff-562d3c7f2ac2.md) · *unhedged*
 - [FTAV’s further reading](acdb512a-a55f-4965-b10a-c4c9f88f8dc1.md) · *alphaville*
 - [Aston Martin losses jump 90% as SUV sales drop](e940dbf7-6021-482a-9c23-f3ae3f905731.md) · *ft*
 - [GSK pushes back on FTC ‘junk patents’ claim as it raises profit outlook](3910ca6e-074d-4f25-a43a-a994fd5495d3.md) · *ft*
+- [London mayoralty contest may be tighter than polls suggest](cb62c0b4-31ab-4a70-9074-0a8537e2f8d2.md) · *ft*
 - [Hedge fund Graham Capital wants New York office as others cut space](451f2bef-c7a0-4115-a010-73983ce2bd2c.md) · *markets*
 - [Power price plunge means cuts for Europe’s utilities](6ca0fa8b-dd57-48e8-b416-e9a8e16810c1.md) · *lex*
 - [Do not ignore Africa, World Bank head tells wealthy nations](95eaac18-bd50-4af7-ac51-a2a2b3dafbdb.md) · *ft*
@@ -36,6 +45,8 @@
 - [The Buddha of Suburbia theatre review — a joyous staging of Hanif Kureishi’s novel](9cf1ee5d-524d-4f9d-b31a-460e35b25344.md) · *ft*
 - [The second coming of Ed Miliband](77b1b655-fd1e-44e9-8da4-95f7f0efe62e.md) · *ft*
 - [Paul Auster, novelist, 1947-2024](fe7dc270-92c2-4f0b-a79b-2e14c76b4c60.md) · *ft*
+- [Seven technicolour timepieces](d61b515e-c51d-43ec-a6b7-b0b2b5499660.md) · *ft*
+- [Ireland breaks up asylum seeker ‘shantytown’ amid dispute with UK](efe15ba8-2a7b-474d-9cdb-17f59bff4abe.md) · *ft*
 - [Mayoral elections mark milestone for English devolution](57fd06b4-b6d8-413e-bdd4-f395503ca6cc.md) · *ft*
 - [Flying taxi start-up Volocopter in crunch talks with investors](d717e201-383e-426d-8fe6-126bf917f251.md) · *technology*
 - [Bridge: Deciding card lower than might appear at first sight, but no less important](22a931eb-6d3d-4d85-a67a-60fa1dd86242.md) · *ft*
@@ -47,13 +58,16 @@
 - [Johnson & Johnson proposes $6.5bn deal to settle talc cancer lawsuits](94be78d3-5086-4df5-9703-ee3ba37b1f75.md) · *ft*
 - [UK Home Office detains asylum seekers destined for Rwanda](d6f5a88b-e9d8-455a-bf2e-7fde8924bed7.md) · *ft*
 - [Immigration can help Europe bridge the demographic deficit](3e92cbeb-5f7f-4638-8907-634d27d0fe1f.md) · *ft*
+- [Girls of the Golden West album review — John Adams’s gold rush opera gets a first-rate recording](beeaa2e3-cdd4-4733-97d5-115f9e96c028.md) · *ft*
 - [The limits of what high interest rates can now achieve](a1866907-6b83-4493-91ca-91b04c60d1b7.md) · *ft*
 - [Poland probes state oil group’s Swiss subsidiary for alleged Hizbollah links](495a8fbb-98c7-489c-93a0-63f634495ba0.md) · *markets*
 - [Marjorie Taylor Greene moves to oust Republican Speaker Mike Johnson](b793be59-bb40-4437-98f1-8f47d6a09d9c.md) · *ft*
 - [Johnson & Johnson talc settlement shows limits of bankruptcy tactics](971ce49f-ac84-4ec1-9da3-70c19517fc3b.md) · *lex*
 - [Kamasi Washington goes further down the jazz-fusion path in Fearless Movement — album review](1154ca5c-02ca-473d-b56d-302bcbe31473.md) · *ft*
 - [Police raid UCLA protest camp as clashes over Gaza spread across US](af53adb2-06c3-418e-bcc7-65fdff3bf722.md) · *ft*
+- [Big Tech caught up in AI frenzy](bb77db74-2e60-4d1c-933f-98f0c558474d.md) · *martin-wolf* (technology)
 - [US includes Chinese groups in sanctions over aid to Russian military](6697cbd4-80ea-4701-833e-0bb2cb992c78.md) · *ft*
+- [The rapid deterioration of the Sahel](cf7f6153-f27f-4433-bdec-6dd2286a1c56.md) · *ft-view*
 - [Cruise line Viking has buoyant debut in year’s second-largest US IPO](45d23964-3639-40eb-a336-b4db7abe597d.md) · *markets*
 - [Federal Reserve chair Jay Powell signals interest rates will remain higher for longer](5babf13a-3a23-4b24-947f-a958c3df0192.md) · *ft*
 - [Interest earned by big UK high street banks on BoE reserves surges to £9.2bn](9d954577-38c8-480f-ac9a-e9b5aa8263bf.md) · *ft*
@@ -80,6 +94,7 @@
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](a291f9a8-f4f0-406b-9198-2715d9a0673e.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](b318b896-c97b-4de2-aff5-15b763977a4a.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](b475e970-c037-499f-b69e-d9226fb021db.md) · *ft*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](b5e6cc9d-de8d-4346-a36b-f6a21c5c08e5.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](bcb2c295-952b-4686-8581-6c46d525949f.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](c2973eac-16c3-47b3-9e45-64d5da0e7e8a.md) · *equities*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](d2a7fe96-53aa-4d40-a2f0-7a9d9ef55e6d.md) · *ft*

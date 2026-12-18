@@ -1,9 +1,10 @@
 # 2024-04-12
 
-106 articles · [April 2024](../README.md)
+124 articles · [April 2024](../README.md)
 
 - [Letter: Green jobs are key to unlocking prosperity](eb464e33-0887-4adb-a145-5840cd2722d9.md) · *ft*
 - [Letter: Harvest the low-hanging fruit to ease housing crisis](e7332fac-5675-4147-84f4-9878a8b4e5ee.md) · *ft*
+- [Letter: The galling quote of one removals cowboy](d5d0588e-d16a-4970-985d-e12c81b7f32b.md) · *ft*
 - [Letter: Phasing out fossil fuels can’t be left to the markets](58345928-bd61-4601-b29b-f5b3712552e7.md) · *ft*
 - [Letter: No surprise Americans put aside so little in pensions](4b0d6dac-2a5f-4580-8b47-60b96415b5e9.md) · *ft*
 - [Letter: It’s OK for John Lewis. But not for Thames Water](d93667c7-caa3-426d-ab0a-7333445c4130.md) · *ft*
@@ -15,6 +16,7 @@
 - [Coming soon: The Five Minute Investor from Money Clinic](4b17219a-e847-476a-bb89-27a396a7b554.md) · *ft*
 - [High-speed trader XTX Markets to build vast data centre in Finland](a9989e23-3033-4ff9-97dc-815f360a6955.md) · *markets* (technology)
 - [The great stink of Thames Water](6ae233af-c0a6-4afc-b553-aab931f2bcd8.md) · *ft*
+- [‘Some golds will be worth more’: Paris prize money opens Olympic divide](9d68188f-3aa0-4c7e-94f9-9df13a990106.md) · *ft*
 - [State Street’s SSGA cuts European ETF listings to boost liquidity](4b023213-0fcf-420c-ac8e-fb59b0cafd8b.md) · *markets* (equities)
 - [Private investors ramp up gilt purchases](359d8a89-5c89-480a-9109-80d0b0f5f1dc.md) · *markets*
 - [US proposes debt to fund Ukraine using profits from frozen Russian assets](6cb21054-ccfc-4cb9-ab58-516d80be94de.md) · *equities*
@@ -26,20 +28,24 @@
 - [Humberto Campana’s circle of life](acbdd018-e70d-4a89-a402-0a1367e89a27.md) · *ft*
 - [The Gentleman From Peru by André Aciman — marooned with Margot](128d3856-b767-4860-a7ca-46b59ccf0968.md) · *ft*
 - [The riddle of the Premier League goal boom](f4584a58-df20-4bdb-bd71-f485e590d0c6.md) · *ft*
+- [Hillsdale College: the conservative model for education](8e2e9c6a-acde-4fc9-9513-3dbe219d8ecc.md) · *ft*
 - [Republican states step up legal threats to Joe Biden’s climate agenda](93ed0779-f506-4f69-a5fd-2e75bfd30ee9.md) · *ft*
 - [China asserts ‘deep friendship’ with North Korea as Russian influence grows](a6ce1cca-26ad-4fba-afa2-b4200c05d082.md) · *ft*
+- [A $10bn car? The trend for hyper-personalised cars gains momentum](980a2b48-bfbe-4f4b-a606-7d78fd3d5b21.md) · *ft*
 - [Why billionaires are changing how they spend](bee742e5-c06b-48a4-8818-4259acc04bce.md) · *ft*
 - [KKR co-CEOs predict revival in global IPO and takeover activity](e1c1bfc0-ed89-47ac-be6f-f5775e9a6f4d.md) · *markets*
 - [The new (radical) rich who can’t wait to give away their fortunes](3f072a22-1c23-4521-bde4-90885f6801c8.md) · *ft*
 - [Should UK investors have easier access to crypto?](09ac764c-831f-49e2-8426-16b9e05b2f0a.md) · *markets*
 - [Venture capital dry powder has nowhere to go](b7cd9329-c3fd-4408-8807-ce9c2939da6c.md) · *lex*
 - [Is time starting to run out for Benjamin Netanyahu?](ce0de70e-461a-4279-9a15-df45be1c0785.md) · *ft*
+- [Forget boomers vs millennials, the next conflict is millennials vs each other](46d8bd13-1be1-4c59-8be7-d30f9d756d92.md) · *ft*
 - [Trafigura’s Jeremy Weir: trader-in- chief seeks to draw a line under corruption scandals](2202cf3c-ec29-4aae-8bf1-7f4a61e0619f.md) · *markets*
 - [Coming soon: The Five Minute Investor from Money Clinic](994ee1f5-025e-40d5-b538-a5a62ce2adff.md) · *ft*
 - [Design Series: The fashion of ‘The Devil Wears Prada’](9df85877-7637-4932-b08e-d30836fba4e0.md) · *ft*
 - [Prime money markets funds are in trouble](05801e41-32c5-4c8b-8815-173dc35850cf.md) · *markets*
 - [Why Gibraltar is the last big unresolved problem of Brexit](a1fe14df-8db1-4af8-a80a-f86fd2c3f2b9.md) · *ft*
 - [Harley Bassman: mortgage bond prices are ‘off the charts crazy’](beb32109-9f60-4e23-a282-cb8e0498eb47.md) · *unhedged*
+- [UK economy grew by 0.1% in February](ccf16f8c-acb8-400e-bc73-ae1edbe9cc9b.md) · *ft*
 - [FTAV’s further reading](2f54b336-98d4-4876-865a-ed647c132e8b.md) · *alphaville*
 - [Keir Starmer makes ‘total’ commitment to UK nuclear deterrent](4dff4926-2dca-430a-884d-1c9ae65c231b.md) · *ft*
 - [Value of China’s exports falls sharply on sliding prices](b38b82a0-8ecd-4dc5-a26f-d1d4e510ab1f.md) · *ft*
@@ -48,6 +54,7 @@
 - [Michael Bargo talks taste](b5fcec47-8f6b-4470-9384-58245880f854.md) · *ft*
 - [Cameron Short and Janet Tristram’s school of block](22a273bd-f5ef-49f2-bde4-d3e536a613b6.md) · *ft*
 - [Examining the wrinkles of the Russian assets set-off plan](ca423ef4-3c47-4578-9496-5feacfff0cb3.md) · *alphaville*
+- [Ian McKellen is an unforgettable Falstaff in Player Kings — review](7dbd7c6e-4083-4dc3-b90b-bec112855dc0.md) · *ft*
 - [Police launch probe into claims Angela Rayner broke electoral law](329ff217-02db-4e2e-a2d7-a6d2a0b1e8a8.md) · *ft*
 - [Ask Shrimsley: are centrist dads making a comeback?](c3fff311-9cc7-4f37-bc84-09e5e5e298f8.md) · *ft*
 - [IPO broker feels the need for speed](254bfba2-111a-493d-94d4-1855dfee4c8e.md) · *alphaville* (markets)
@@ -58,6 +65,7 @@
 - [Rio Tinto’s increasing copper exposure will add colour to its stock](04688fd4-ee3b-43b2-83fe-dd54ef84c952.md) · *lex*
 - [Liechtenstein prosecutor probes Signa founder Benko’s hidden wealth](684d31d1-9253-4695-abaa-ccc60cb634b1.md) · *ft*
 - [Ben Bernanke says BoE must revamp main economic model](4433c035-fa80-49ad-a3dd-a3af2c509e0c.md) · *ft*
+- [Loyalty schemes pay for shoppers and shareholders](56db7f30-2d63-451a-81bd-e3743f5ffe96.md) · *ft*
 - [‘The whole institution is boiling’: Revolt inside a key climate target group](841a7eef-3400-4b5a-ac2d-b24251b8eba3.md) · *ft*
 - [JPMorgan shares slip as outlook overshadows profit rise](9270b202-a92d-438d-920d-31c1273c0b2a.md) · *ft*
 - [The great stink of England’s sewage crisis](538cc077-0043-45a6-90e0-ddbcaede6dc0.md) · *ft*
@@ -66,6 +74,7 @@
 - [FT Weekend Quiz solutions](7f664779-5dd6-4385-9a5f-3dc10824eb02.md) · *ft*
 - [FT Weekend Quiz: Olympic gold, The Mikado and an East German name](1e69e40c-439a-47aa-aed0-e8cd3df5cf42.md) · *ft*
 - [FT Weekend Magazine Crossword Number 686](5103c27f-5467-4d68-975c-cbfeb18d2a13.md) · *ft*
+- [Citigroup profits beat forecasts as bank sheds thousands of jobs](57eb081c-ed63-4d18-877d-607b5908f3d3.md) · *ft*
 - [The non-dom is dead. Long live the foreign resident](f551d2d6-8ac0-4f28-8ec4-a60ba38b33a1.md) · *ft*
 - [BlackRock Buidls back better](58e3e9a1-ecf2-4a3a-b301-1cd4e6aeb330.md) · *markets*
 - [Confessions of a property website addict](0d60ab12-88ff-4036-a842-8d5806b38444.md) · *ft*
@@ -73,6 +82,7 @@
 - [Elixir, Sadler’s Wells review — festival stars older dancers and a tortoise after a strawberry](37d6fb77-dd2f-471c-92a1-891cd71be0d2.md) · *ft*
 - [Dollar has strongest week since 2022 as investors reverse bets on rate cuts](85f87fa4-80b0-4a94-90bc-8f7e0a00c70a.md) · *markets*
 - [‘Non-doms’ rush for advice on Labour’s tax reform plans](56c0a19f-9afb-47aa-8c8b-384dd1e91558.md) · *ft*
+- [Could inflation sink Biden?](56efd850-166d-479f-b6c8-a62928190ffb.md) · *martin-wolf*
 - [Vibraphonist Joel Ross raises the roof with Good Vibes at Vortex Jazz Club, London — review](7f8ab362-4bae-414f-816b-ce34e9cd835a.md) · *ft*
 - [Behold, the Basquiat bond](e846c5c7-0bee-4c37-ba69-14f57b91dad4.md) · *alphaville*
 - [Ex-MoD employee sentenced to 30 months in UK prison in Saudi corruption case](cdab71f0-e74b-4a4c-9636-4ec607b9d983.md) · *ft*
@@ -80,7 +90,9 @@
 - [How to make trains run on time](2d611a05-76f9-4f3d-b252-23f97ac6ffed.md) · *ft-view*
 - [Fears over coffee shortages send prices soaring to new highs](ba65e510-941e-4cdc-ba60-52b4b4c8d0a0.md) · *markets*
 - [The Lex Newsletter: Amazon is a $2tn stock](57fc0641-dcb1-43a3-a40d-8a9ac8bfaba2.md) · *lex* (technology)
+- [The Pull of the Stars, Dublin review — poignant tale of pregnancy and pandemic](d059c6b1-293d-44b2-b9e6-6854747b7c35.md) · *ft*
 - [Firm founded by Russian oligarchs to buy London building for £100mn](ac951846-ddf2-4975-ace3-0c168be91a9a.md) · *ft*
+- [Mike Johnson, another House Speaker under attack from his own side](7e8990dc-71fb-478f-92b6-c3f184b47a21.md) · *ft*
 - [Anticipation is part of the art of gardening](1d76fc81-1ff3-4f29-9a39-9fac2ab57266.md) · *ft*
 - [Bafta Game Awards 2024: Baldur’s Gate 3 fights off Zelda and Spider-Man for five wins](96390025-f412-43c0-b0fb-a90330487ab9.md) · *technology*
 - [Transcript: The great stink of England’s sewage crisis](622c4632-3c84-472a-b49c-8d9438d0b27b.md) · *ft*
@@ -94,12 +106,17 @@
 - [Net interest income may have peaked for Wall Street banks](f03585c9-b445-4299-996d-79832beef242.md) · *lex*
 - [UK economy improves but challenges remain for Sunak](0373f13a-7051-4bdc-97bd-586feba3ec87.md) · *ft*
 - [Iran signals ‘calibrated’ retaliation to Israeli strike](bdbc3ad0-376e-486f-a0be-fd6eea975d20.md) · *ft*
+- [CVC poised to launch IPO as early as Monday](a98a8479-0737-4513-b5f5-81053b931f93.md) · *markets*
+- [The pensioners and babies behind a new era of climate lawsuits](5be99340-e847-488c-b901-b6e260faff8e.md) · *ft*
+- [Ben Bernanke’s brutal verdict on the Bank of England](e851c792-3c05-4f9b-a4b8-85c92afdd9ef.md) · *ft*
 - [Letter: A Lidl goes a long way](d0a23dd8-5464-4cb6-be25-1f3eb8a0ddf0.md) · *ft*
 - [Letter: Collapsing Sumerians or standing-firm Pharaohs](355bdd21-1e2c-4912-abc2-ac1d59a6dd6e.md) · *ft*
 - [Letter: Haldane’s urban wealth fund idea is a good one](11fc264f-2913-451b-ae6a-fea85a4cc61d.md) · *ft*
 - [Letter: Mountain climbers were tougher then](ca046d5e-b857-47cd-a3c4-1a7853c4916c.md) · *ft*
 - [Joe Biden hits US oil drillers with first royalty rate increase in a century](5b8b59ef-7b7e-411d-9eb4-5c6c941c853a.md) · *markets*
+- [Letter: Sunday trading bans have no place in secular society](486f5241-b23e-4d36-913b-eb438b2a67f7.md) · *ft*
 - [Letter: A devastating experience as well as an expensive one](db4e53ac-bcab-4446-81ce-387d634ef7a1.md) · *ft*
+- [Letter: Only solution is to quash all Post Office convictions](a56a954a-d94f-43f4-a9ef-442491747e16.md) · *ft*
 - [Letter: War! What is it good for? Absolutely nothing . . .](3fdde7e3-93b2-41fb-b0ef-31ec7bc5819d.md) · *ft*
 - [Letter: Legend of America’s longest place name](211fad9f-e9e8-4b13-a64e-65f5a4231044.md) · *ft*
 - [Letter: A gently declining population is no reason to panic](1325c8c0-1b4c-4167-b9e7-413d8bd1e06d.md) · *ft*
@@ -107,4 +124,5 @@
 - [In defence of Europe’s tankmakers](85bb501d-5b06-4a7e-ad71-f0d5cef6b373.md) · *markets* (equities)
 - [Elon Musk and Javier Milei share their love of free markets in first meeting](604e66e3-597c-49e8-bac5-5d51a7a35abd.md) · *technology*
 - [Jane Street accuses Millennium Management and two ex-employees of stealing trade secrets](b7b2508a-e68c-42d3-864e-2eec0c4541a3.md) · *markets*
+- [US and UK launch crackdown on Russian metals trade](ab9157d5-b47f-408f-b1fb-0ee9bd7a823c.md) · *markets*
 - [FT Crossword: Polymath number 1,278](e47a9e88-86e8-475e-875b-10e61b201a26.md) · *ft*

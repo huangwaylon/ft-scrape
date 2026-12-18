@@ -1,10 +1,43 @@
 # 2024-06-03
 
-6 articles · [June 2024](../README.md)
+39 articles · [June 2024](../README.md)
 
+- [Correction: West Street Loan Part­ners V](f7d39949-c57b-4378-9aa0-8be2433611ef.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](0f5b86dc-712c-4e55-92d9-af3ad2086d11.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](6ffd13af-9732-4789-8b3c-ca6e52000160.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](6fff0792-b0f2-43d2-b146-68782100d995.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](8f889037-b7f9-434e-857b-b191550cc78b.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](a2ee3c04-c0ed-4aa8-8206-9df62c2d2a76.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](d8b82cdf-8005-40b2-9b4e-2a0853d5db76.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](e65b8237-bd21-4d84-aec9-dd60d0da882a.md) · *ft*
+- [Investors revive enthusiasm for European tech start-ups](ad922bba-78c1-4310-847a-49f344a5ee7f.md) · *technology*
+- [Letter: Creditor protection rights: Adam Smith’s version](96b4ed3c-dfc8-43b9-a98c-0c8eff0c3c64.md) · *ft*
+- [Tech and generational changes increase urgency of upskilling](c8d27903-119b-4456-9694-8781fd6fe46f.md) · *technology*
+- [Argentina’s Milei turns to an ‘anti-Milei’ to save his project](f6d55896-c923-4cf2-8d8f-10f36e6144ae.md) · *ft*
+- [Transcript: Russia-China pipeline deal stalls](ee1fc0d4-ddc2-4197-8967-83fc8a8fee7e.md) · *ft*
+- [Fed official says interest rates should stay on hold for ‘extended’ time](cbb9b949-1262-4d72-9ee7-6035c3e022d2.md) · *ft*
 - [Is the London market regaining its fundraising mojo?](e5bd53c8-90cf-4653-82ed-067daf8d946d.md) · *equities*
+- [Case study: joining up skills and health support in Wales](97d632ed-7f81-4a4e-b6a2-54e0543049e6.md) · *ft*
+- [Are we getting inflation right? With Neel Kashkari](fb76f4c1-45df-4a9d-8ab2-60c20098da72.md) · *ft*
+- [Why the EU and Japan are uniting against Chinese competition](d4a52137-8e86-444b-a316-317ea170c65e.md) · *ft*
+- [Indian markets hit record highs as exit polls forecast Modi victory](a40b8675-28f7-442f-888b-8358192a1326.md) · *markets* (equities)
 - [The US consumer might finally be pulling back](a016238c-ccc1-4e7f-924c-320d4e5dcc71.md) · *unhedged*
 - [FTAV’s further reading](742b23eb-2837-4c30-a3af-0f9dee43927f.md) · *alphaville*
+- [Day 12 of the UK electoral campaign: as it happened](a42b51d5-a4e9-4803-a792-2fcee08f9765.md) · *ft*
 - [A ‘goldilocks’ moment is approaching for Italian bank deals](c1b5202d-ef9e-4484-8209-267c40a0c2c3.md) · *lex*
+- [Who will de-risk US farming’s green tech breakthrough?](f1565ad4-b049-4311-8680-e437b47b98ce.md) · *ft*
 - [Toyota’s safety scandal will dent its hybrid renaissance](828110d5-056d-4bad-9d6a-1b9cca1a5ba3.md) · *lex*
+- [Turkish inflation hits 75% but minister says worst is over](74cddf36-36fa-4df9-b720-7b3cafd5e82b.md) · *ft*
 - [GSK’s old foe, uncertainty, comes back to haunt it](69f3dbd9-8b03-4afc-b335-46626b838ac7.md) · *lex*
+- [Benjamin Netanyahu’s coalition slides into infighting over ceasefire plan](c3847778-23b0-4743-afb4-a1999f8d7318.md) · *ft*
+- [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](6f6a1d45-40cd-417e-a119-75b832c330e7.md) · *ft*
+- [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](7ad53b83-ff57-4ef6-8b07-f0cd5c82edf6.md) · *ft*
+- [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](9578b2ac-24bc-4731-b5fd-ed74c8dbadf7.md) · *ft*
+- [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](97e91775-3d86-4b32-a625-82cb852ca883.md) · *ft*
+- [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](a83354a5-67a7-4dcf-8f20-887c0e3ae75e.md) · *ft*
+- [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](bff7ccb3-f6c7-41e4-8e40-ba198ee2cb15.md) · *ft*
+- [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](d22f57ea-7ae6-4ae2-ab09-cf99088b3790.md) · *ft*
+- [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](f3386bb8-2938-4364-a021-59d3d94b6372.md) · *ft*
+- [FT Crossword: Number 17,753](fb0f60b4-f2da-43db-ae84-c91284ddedc0.md) · *ft*
+- [Letter: Flawed thinking blinds investors to dangers of a Trump victory](7478e031-5dd2-4e98-b638-25002c7603e5.md) · *ft*
+- [Demand for private healthcare hits record high in UK](a4f07a08-b7e9-4330-9915-c2640edf7866.md) · *ft*

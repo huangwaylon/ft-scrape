@@ -1,6 +1,6 @@
 # 2024-02-28
 
-188 articles · [February 2024](../README.md)
+190 articles · [February 2024](../README.md)
 
 - [Letter: Farmers can have a whole new role in rural policy](cc417ee5-aabc-46cf-969f-f44db19b48eb.md) · *ft*
 - [Letter: Sounds like a ‘buy deer and sell sheep’ strategy](b5b51e9a-a0d3-4481-b7ec-5581d96908ec.md) · *ft*
@@ -29,6 +29,7 @@
 - [UK scientists don’t need a corporate saviour as their boss](f8768020-1fce-43f7-90df-b6fa685f1273.md) · *ft*
 - [Bayer’s break-up looks inevitable](d75f44c6-35be-49af-88ae-fc93b53d2443.md) · *lex*
 - [The legal fight imperilling a $53bn mega-deal](408d7c8d-e906-44a8-bd69-10232c0706d6.md) · *markets*
+- [Sequoia China founder Neil Shen took Singapore residency](070f0cf3-c4bd-4730-bbf0-d1abfee9e1a9.md) · *technology*
 - [US begins push to end war between two ‘bad actors’ in Sudan](0beb0087-e8a9-487a-a2c5-3ea326bd643b.md) · *ft*
 - [ESG funds outperformed peers during Covid stress, finds Esma](1389109e-55eb-47cc-b08f-2532fca35c2c.md) · *markets*
 - [Gaza aid disruption poses risk to Israel-Hamas hostage deal](8aa813fc-a87e-4002-9aaf-890c111aec35.md) · *ft*
@@ -93,6 +94,7 @@
 - [Lise Davidsen lights up La forza del destino at the Met with refined singing — review](7b910ba6-eaf5-44e4-b67e-439f07e73c73.md) · *ft*
 - [Disney strikes $8.5bn deal to merge India business with Reliance Industries](7ed726a9-db2c-4ce9-ab3d-397cf2b96212.md) · *ft*
 - [Double Feature — John Logan’s drama explores power and art in filmmaking](ede395e9-c3cc-432a-8046-53288ca198dd.md) · *ft*
+- [Nachtland is a queasy black comedy that asks urgent questions — review](0af233e6-a727-4ddd-b6c1-937a80b5c52c.md) · *ft*
 - [The Human Body, Donmar Warehouse review — postwar Britain and the birth of the NHS on stage](ce5b0e44-8a36-44de-9c31-4143662fb1bc.md) · *ft*
 - [Bitcoin price tops $60,000 for first time since 2021](5fb04e8a-6939-43ae-9a47-be81ea75b1a1.md) · *markets*
 - [Chris Potter: Eagle’s Point album review — beautifully poised modern jazz](e10a9687-fe35-4487-ac6c-6d40e1474058.md) · *ft*

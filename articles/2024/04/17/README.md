@@ -1,8 +1,9 @@
 # 2024-04-17
 
-124 articles · [April 2024](../README.md)
+148 articles · [April 2024](../README.md)
 
 - [Letter: Bank of England financial stability is an issue too](6ec94988-5573-400e-bbdb-949658d5be95.md) · *ft*
+- [Letter: England’s metro mayors — give them more powers](01a6e8d4-7ded-4173-a099-fc43e56de384.md) · *ft*
 - [Letter: Labour’s non-dom policy will do little for growth](d28af3f8-42a6-4b64-a0be-26907c0e2e42.md) · *ft*
 - [Liz Truss plugs her new book 'Ten Years to Save the West'](f87eda58-a22a-4d38-a6f2-68eda54f684a.md) · *ft*
 - [Letter: Smart AI legislation can avoid a citizen backlash](bffba24f-dc98-4e93-8137-8f129ae6820d.md) · *ft*
@@ -13,10 +14,13 @@
 - [China reforms its unloved state-owned enterprises to win back investors](65ed3767-7b6d-4f80-b91a-c1b478117482.md) · *equities*
 - [Inside the battle for America’s West](1995d0dc-12a4-4d07-8a95-d2dd9132d0af.md) · *ft*
 - [A glow-up for China’s state-owned enterprises](a113145a-4c51-4164-91e0-afcf6b67754b.md) · *markets* (equities)
+- [Design series: Debbie Millman on how brands impact culture](03ce4a79-39ba-48e9-b951-1be48e6a35b3.md) · *ft*
 - [Ursula von der Leyen’s second term depends on new ‘frenemies’](81340ed3-effb-4033-96bc-3110c6c8f123.md) · *ft*
 - [Martin Gilbert faces investor revolt over governance concerns](7cbb1e0e-fbf3-4568-98c5-f7227ccc8070.md) · *markets*
 - [The HTSI wedding special 2024](932af82d-f71a-409f-a6f9-1f2e909c7d80.md) · *ft*
 - [Choreographer Cathy Marston: ‘The idea of an unreliable narrator is really interesting’](3e5bc475-b080-40e1-a780-3a1fa48abf7b.md) · *ft*
+- [State Street’s SSGA warns investors on additional costs of T+1](5471b6ef-12ed-4cf4-acb1-8a3ae4fc9dfe.md) · *markets*
+- [ISS clashes with German blue-chips over boardroom independence](ef81a8ad-27c2-466a-a24f-8006f6eb33c9.md) · *ft*
 - [For runners, marathons have become the new ‘fashion weeks’](b63eb47a-1602-4fc3-8c3b-42f8427ac507.md) · *ft*
 - [CNN’s Mark Thompson: ‘There’s plenty of things we have to fix’](d6e8f7d5-2ef1-4b53-9a96-2f5920df3ba9.md) · *technology*
 - [The unwritten rules of the great London pub quiz](d0fb0efa-e932-49e7-beb3-bff6ddcda9c5.md) · *ft*
@@ -31,9 +35,12 @@
 - [Ukraine’s air defence struggle highlights risks to Israel](3599e470-c5aa-4e7e-b34c-4f157be956b6.md) · *ft*
 - [Is India’s BJP the world’s most ruthlessly efficient political party?](d5a1dfaa-ecfb-45c5-b60d-458f89228ea3.md) · *ft*
 - [Transcript: Design series — Debbie Millman on how brands impact culture](0db378dc-f435-4dfa-8acd-d016f5ea4716.md) · *ft*
+- [Letter: Cobalt can help deliver net zero and lift Africa’s poor](38e21862-c0f6-4c83-b160-ddabc7513b4f.md) · *ft*
 - [FTAV’s further reading](c90d1b25-7cbf-4951-a03d-cea33109e7b4.md) · *alphaville*
 - [China’s Pacific influence under scrutiny as Solomon Islands votes](4367905e-d580-4174-a31e-26e72dcd4080.md) · *ft*
+- [Why the EU is treading carefully with Iran sanctions](36aac633-f05c-43d0-9661-3a1b64b19bcd.md) · *ft*
 - [Labour to seek regular UK access to EU foreign affairs council](7a8484d5-3348-4df6-810f-81c1b53dd4ad.md) · *ft*
+- [Mining billionaire Gina Rinehart builds rare-earth stakes in push for non-Chinese supply](5a666f53-b180-45e5-8476-58690db69fed.md) · *markets*
 - [Transcript: Inside the battle for America’s West](1e800799-e883-49a1-a75a-ab99dff8bbb2.md) · *ft*
 - [Inflation narrative whiplash](b056e278-acdf-4ee7-9a5b-a4a1661e6279.md) · *unhedged* (markets)
 - [UK inflation falls less than expected to 3.2% in March](f70f52d1-87ac-42f9-a0c3-be3e5e88d711.md) · *ft*
@@ -55,6 +62,8 @@
 - [UK rental costs rise at record 9.2%](5ec2740e-5c23-4440-a798-fc5198745d50.md) · *ft*
 - [One Day author David Nicholls’ new novel proves he’s still a master of the love story](cbf1d84e-c700-4008-80ad-af42333a5e21.md) · *ft*
 - [Will Gallic grouchiness snuff out the Olympic flame?](e938b33a-4747-43a5-a665-1c95195df369.md) · *ft*
+- [In search of South Africa’s ‘Marine Big Five’](e81d673b-ad59-475e-aa76-4c669d1cb41e.md) · *ft*
+- [Abu Dhabi’s Taqa opens door to bid for Spanish utility Naturgy](35507927-3c26-4678-8f76-353684c9184c.md) · *ft*
 - [Tesla asks shareholders to approve move to Texas and ratify Elon Musk’s pay](46aac746-4a54-437f-a0b7-9b81b154c21d.md) · *technology*
 - [Small stocks, big problems](abfbf19e-f963-4c1b-b69e-7bef8896e8cd.md) · *alphaville*
 - [Vix ‘fear gauge’ soars on Middle East tensions and interest rate shift](dddd996e-0ac0-48cf-b76a-99745e7b4c56.md) · *markets*
@@ -64,7 +73,9 @@
 - [Salman Rushdie’s fearless memoir Knife uses his assassin’s blade as a ‘reckoning’](077cc636-5f55-4450-9111-2e5f3a6c9e61.md) · *ft*
 - [Post Office chief executive ‘exonerated’ of misconduct after review](8b00c217-1491-41aa-9fe9-d12bb7f27472.md) · *ft*
 - [Dubai battles flood waters as historic storm causes chaos](3b1fa9d7-9151-4d0a-a94f-e3c16af4138b.md) · *ft*
+- [US deficit poses ‘significant risks’ to global economy, warns IMF](0d098011-0ff5-4125-8cbb-5a5b281c9bd0.md) · *ft*
 - [IMF urges UK to curb rising debt](5759cd09-f225-42da-ab87-7a5f8eb9416f.md) · *ft*
+- [Eli Lilly weight-loss drug found to address sleep apnoea in trial](1c7e2db2-1bfd-4882-96d6-b53795844a1b.md) · *ft*
 - [Biden’s polite Trumpism on China](da53d88b-1630-4b59-a2c6-11a848fb8d05.md) · *ft*
 - [Israel to retaliate against Iran, warns David Cameron](9dd5e351-b0a4-4882-88e0-072e2933d3e7.md) · *ft*
 - [A Royal Mail bid will only deliver controversy](1694c491-8b00-4128-ab9d-e216e464133b.md) · *lex*
@@ -75,9 +86,11 @@
 - [BoE’s Andrew Bailey insists UK ‘on track’ to quell inflation](2ec2c5e0-8733-42e8-8afb-ce8aa5050bec.md) · *ft*
 - [Rap beefs heat up on two albums from Future and Metro Boomin — review](44f1bb46-179c-46bb-abff-e6868b28ac54.md) · *ft*
 - [James Brandon Lewis Quartet, Vortex Jazz Club review — power and pared-down rhythms shake the house](754b473c-e50d-4343-b5dc-d2055c83e6eb.md) · *ft*
+- [Elgar: The Dream of Gerontius album review — Paul McCreesh combines Anglican chant with Wagnerian opera](13c08294-2f27-4ad5-8c09-2a836d2cd926.md) · *ft*
 - [Leyla McCalla: Sun Without the Heat album review — from Greek myth to Brazilian tropicalia](99ffba71-cefa-4e0e-b95f-4d005ad1b669.md) · *ft*
 - [The 10 best bridal beauty buys](605419c8-3aac-45a3-88e8-319d96d701ad.md) · *ft*
 - [Secrets of perfect panel moderation](cabb950e-f36a-4eb2-a60d-ad3e35b0ed0d.md) · *ft*
+- [Beauty and the balcony: horticulture is not just for house dwellers](d78a098d-6164-4412-8fb1-594cfdce8c3d.md) · *ft*
 - [The myth of victimless tax rises](d67591a1-74c7-4288-a876-a68bb6797e1d.md) · *ft-view*
 - [What the people of Sudan need from us](49e7069a-4953-4180-8e1b-4ebe10ea507f.md) · *ft*
 - [US House moves closer to vote over aid for Ukraine and Israel](e70d15ca-e6c4-418d-bc64-3e20414b99f2.md) · *ft*
@@ -101,8 +114,10 @@
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](0f7f34c4-a706-4181-a993-0bbb4f677252.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](11044d71-494a-4c4f-a8f9-de2ecc172308.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](17fd410a-588b-422c-baca-edd17977a9e3.md) · *ft*
+- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](21dc5833-fab3-4c39-9494-8cc007057bd4.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](2310ace1-5a78-4aa1-9498-b49cf98e249a.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](2bdca86b-f731-49ce-a79f-9a76b8b1d4cd.md) · *ft*
+- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](3affc357-07a9-4178-b587-228036123562.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](432a1a05-9727-4d2d-93a3-fde10868249e.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](4c2d95a7-500a-4460-ba7a-5952b01b52f3.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](4e91a5c0-6eae-4138-b25e-4a0a63eb9693.md) · *ft*
@@ -110,6 +125,12 @@
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](5aa01f31-445e-44a7-8e13-a4977630ffb3.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](5d4ac909-b731-4926-b53b-c002691a8c39.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](5e225da2-d961-4405-a272-3a3eab759ba6.md) · *ft*
+- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](758b85cc-ddc8-4aca-8081-5db2e6bf27a3.md) · *ft*
+- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](7b807668-2399-46e9-9355-156a5f727e81.md) · *ft*
+- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](7d96f3ac-80c8-42fc-b866-024f76668e9a.md) · *ft*
+- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](80988af7-1920-4037-a752-d2d3b1927159.md) · *ft*
+- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](8ee5ccb4-560d-4649-b9ce-f7cf9aba20c9.md) · *ft*
+- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](900b9fb0-1bc1-4ca3-baa1-c990e16f99e6.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](91c55689-4e83-47e9-976a-cdcf828715c6.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](9b720372-5204-4e4c-a355-b95679d19fb4.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](a2a009f8-369d-41d9-b362-0e47287ba88f.md) · *ft*
@@ -118,11 +139,14 @@
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](bfe0eabc-b876-477e-b1b8-49abad39154d.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](c5275137-1077-4631-ad90-8eebd3d4076c.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](ccce8cb9-84cb-4206-af3c-24e426b7331a.md) · *ft*
+- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](cd9eee94-b0cd-4e86-9a70-2b8f5a2b13bc.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](d48b3053-a660-4783-86d3-4192540f40d2.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](d53fc2e5-66f4-476a-a4dc-4a2ddfbdee07.md) · *equities*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](f241a9ad-e8df-4e33-94f4-963a7c22e96b.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](f7121a04-f689-4638-b0d8-1c9b14f99ff0.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](f8eb3848-c099-4cb2-b04b-655c878b55e1.md) · *ft*
+- [FT Crossword: Number 17,711](3851ee19-fc0a-4808-b6e7-ffe6bf766a7d.md) · *ft*
+- [London Tide, National Theatre review — Dickens turned into restless river drama with music by PJ Harvey](936e1ce9-3d7d-4ed5-bcb6-61c1008b9155.md) · *ft*
 - [TUC calls for law to protect UK workers when employers use AI](025f1775-8e9a-4ab6-868a-98f1bacec61e.md) · *technology*
 - [Brexit has ‘exacerbated’ UK drug shortages, research finds](e1c60543-f5fa-44ac-b180-4b4c60d86342.md) · *ft*
 - [Hunt says Thames Water must ‘sort out’ its own issues](cfbfb778-205b-41b2-a836-6537f03cc30a.md) · *ft*

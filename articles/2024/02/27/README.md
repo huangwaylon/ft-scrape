@@ -1,7 +1,8 @@
 # 2024-02-27
 
-145 articles · [February 2024](../README.md)
+155 articles · [February 2024](../README.md)
 
+- [FT Crossword: Number 17,666](b50b7cd4-a7c2-4b75-9546-82e78e40ce13.md) · *ft*
 - [Letter: It’s the meme that won it](10b67ba9-5daf-4584-879b-ac133543ffb6.md) · *ft*
 - [Signs of more stress among China’s smaller companies](a6065e3e-67be-4406-86ca-dec27d67218d.md) · *ft*
 - [Letter: Why del­ist­ing isn’t a sign of Lon­don mar­kets fail­ure](afc32bf3-bbe2-405d-9932-b1cb9e261f4c.md) · *ft*
@@ -10,6 +11,7 @@
 - [UK food inflation near 2-year low, data shows](50580d1c-6a41-42f6-b14e-9d19b449c391.md) · *ft*
 - [Letter: Cash-bal­ance pen­sion plans flat­ter to deceive](51d20485-255c-44b0-8bc8-622178af38ef.md) · *ft*
 - [Macron says sending western troops to Ukraine cannot be ruled out](83b8a80d-ab22-47fc-bbbb-6b1fd9df68ba.md) · *ft*
+- [Joe Biden hopeful an Israel-Hamas ceasefire could start next week](b896b256-b9c8-4688-bf0e-8fce7d101005.md) · *ft*
 - [Adani answers Modi’s call to arms](b7fb79de-9bcb-4ba9-b0bb-2c1b6fe088d9.md) · *ft*
 - [China props up renminbi ahead of leadership summit in March](ed990b37-4141-4509-aa59-7c873ecad881.md) · *markets*
 - [Vulnerable UK consumers increasingly shut out of ‘broken’ regulated loan market](22e34858-1f12-465c-843b-4b93c468dbd0.md) · *ft*
@@ -23,6 +25,8 @@
 - [How UK regulators are missing a chance to make the best of Brexit](07c98087-3914-4107-a6ee-56cc4086459e.md) · *ft*
 - [Transcript: Sweden set to join the Nato club](ac0d8ea0-6f68-4bef-803a-b95a7eb737b3.md) · *ft*
 - [Ryan ‘Mr Lyan’ Chetiyawardana’s favourite bars around the world](2c1c43d3-4aed-4bd2-9273-c86b9968603b.md) · *ft*
+- [EIB shifts on nuclear power under new leadership](418fbd05-b5d3-4cb3-a9e4-648b14694ec2.md) · *ft*
+- [Investors poured $4tn into US ETFs over past decade](860275da-0b02-47a1-8397-2d2d759b6782.md) · *markets*
 - [‘Made in Ukraine’ subsidy scheme to boost war economy](ece5fe61-609a-4e60-b532-3cb96162d4b7.md) · *ft*
 - [Spa wars – the race to be the best retreat in the world](fe28ecc2-601a-4211-bcc5-b684d57519e7.md) · *ft*
 - [Oil and gas profits triple under Joe Biden even as industry decries him](aebdb5ac-7e97-425e-8af3-e086488255c5.md) · *markets*
@@ -38,11 +42,14 @@
 - [Abrdn chief rules out breaking up asset manager](ae17e6af-dec4-4851-9a10-f8560f79207e.md) · *markets*
 - [ARK Invest’s ‘seemingly outlandish’ economic forecasts](d8112360-81e6-468e-a1dc-584b7d4797d8.md) · *alphaville* (markets, technology)
 - [Rishi Sunak struggles to contain Islamophobia fallout over Lee Anderson’s comments](3c793df4-6fbb-4eba-a971-bfd0687e6b26.md) · *ft*
+- [Morgan Stanley, UBS and BofA gender pay gap more than double Australian average](47a3f92e-dcee-48b5-a910-092f8c724064.md) · *ft*
 - [Carlyle and Abu Dhabi’s IMI agree new funding for Barclay family](0fbe2d08-a62c-43d3-94e8-996409d21ed1.md) · *ft*
 - [Wirecard whistleblower slams new German law as too weak](99fde39f-a69d-4fde-a241-73e0e9b633be.md) · *ft*
 - [Jailed militant becomes ultimate bargaining chip in Israel-Hamas hostage deal](3a132e86-5f98-4f49-87dc-0fdc20b06fd0.md) · *ft*
+- [Chinese city of Shenzhen rolls out plan to boost car exports](efb4ceb4-6d46-4c2f-abf6-142b3bc5c3b6.md) · *ft*
 - [Shein could boost falling expected valuation with London listing](2bb5e1bf-2b70-48d6-a360-2b6a3857d8ef.md) · *lex*
 - [The best new politics books — a year of momentous elections](95a4af9d-040e-4a0e-9585-68e733cdd83d.md) · *ft*
+- [Large Apple shareholders seek AI disclosures](387c446c-55e0-4f54-a4b4-80bf9d5bc2f3.md) · *technology*
 - [63% of UK energy groups plan moves to ‘more sustainable’ markets, survey finds](bb43b828-19ff-4b63-b563-9535f580dc6e.md) · *markets*
 - [It’s much more than just a tech rally](4caf0af8-b18d-4415-a57e-a337c56d7064.md) · *unhedged*
 - [First fall in eurozone loans for five months dents recovery hopes](1679e158-e727-4458-b4a1-7c36f610eea7.md) · *ft*
@@ -52,6 +59,7 @@
 - [‘Super cartel’ member sentenced to life in Dutch prison](c0dd3833-c348-47a0-801f-771e486203b8.md) · *ft*
 - [The problem with America’s politico-entertainment complex](61829797-170b-4194-8579-35b9b8f71887.md) · *ft*
 - [Final Fantasy VII: Rebirth game review — a remake that lavishly upgrades the original](6b10eaaf-dd82-4f05-ac89-8ea8055e06a0.md) · *ft*
+- [Currys rejects higher takeover bid from Elliott](336ed387-6b21-4470-9e58-0d3470b428eb.md) · *markets*
 - [Barclays offloads US credit card debt to Blackstone](5a896313-058e-488c-b38f-c7e2d063ac2a.md) · *markets*
 - [Shein considers London listing if US IPO blocked over ties to China](d24cdc53-3a3b-4fa8-97f9-5fb48989779d.md) · *markets* (technology)
 - [Big Tech’s jumbled AI portfolios tell a story of self-preservation](f91512fe-093e-42d8-8883-b0b9dc22921b.md) · *lex*
@@ -74,6 +82,7 @@
 - [The unfulfilled potential of Europe’s stock markets](4f94ab66-25c6-45a1-96df-1fd6cd2ad509.md) · *equities*
 - [McKinsey website touted its advice to Chinese government ministries](159f27df-5758-4be2-881e-1bf3025bc98b.md) · *ft*
 - [Exxon and Chevron must decide whether they are more enemies than ‘frenemies’](9110c8e7-288e-4c70-9774-1b02c35656ac.md) · *lex*
+- [Post Office chief executive under investigation, says ex-chair](7255f6da-06ca-4501-80dd-2dd816a606c8.md) · *ft*
 - [White House piles pressure on Republican Speaker over Ukraine aid](fd27cad8-99a3-40c7-87a8-a3133caf13b7.md) · *ft*
 - [Joe Biden faces dissent over Gaza as he wins Michigan Democratic primary](4dbd9253-5147-4bbd-9e09-276e48e3f799.md) · *ft*
 - [Jeremy Hunt struggles to find Budget goodies as he faces fiscal ‘headlock’](4653fea2-ef7a-4137-b80e-79cf8eaead5f.md) · *ft*
@@ -83,6 +92,7 @@
 - [Apple cancels secretive electric car project in shift to focus on AI](78bc9f62-8450-45c0-8c59-c5d87a122825.md) · *technology*
 - [FirstFT: McKinsey website touted its consulting for Chinese government ministries](4ab614d2-8a12-443b-be1c-e360ced0445e.md) · *ft*
 - [More than 140,000 UK SMEs suffered ‘debanking’ last year](700264b0-2a02-4727-9c2b-c94998b1d684.md) · *ft*
+- [Office politics: how to play the game](9132b717-e203-48ff-a625-a29514ca608a.md) · *ft*
 - [Transcript: Three markets, three highs](a6e7d073-a027-4e79-83ba-0c6efcc50e75.md) · *ft*
 - [Transcript: Office politics — how to play the game](5ca24911-3713-4e9a-9e05-b6fb2d0ee672.md) · *ft*
 - [News updates from February 28: US Supreme Court will hear Trump presidential immunity appeal; Bitcoin breaks through $60,000](01a0b271-fcad-40fd-a4dd-47d698fe805f.md) · *ft*

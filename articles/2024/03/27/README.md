@@ -1,6 +1,6 @@
 # 2024-03-27
 
-138 articles · [March 2024](../README.md)
+145 articles · [March 2024](../README.md)
 
 - [Letter: Electronic FT transforms this subscriber’s reading](370920cd-a48b-4cb0-9101-20e9b82d3cef.md) · *ft*
 - [Letter: Under-representation is a male phenomenon too](3d31724a-1e0e-413d-8b6b-b0d8af7e66df.md) · *ft*
@@ -29,6 +29,7 @@
 - [The battle that betrays Israel’s war plan](1d884113-791f-4f8c-bb15-0ef9085312a0.md) · *ft*
 - [From a jail cell to Senegal’s presidency: the rapid rise of Bassirou Diomaye Faye](2be4b5d0-6994-4c65-b1e8-b620e44b70d1.md) · *ft*
 - [Apple’s buyback bonanza could be casualty of antitrust crackdown](7cac2c98-6915-416c-9ddb-eb5c81003440.md) · *markets* (equities, lex, technology)
+- [Making sense of a wrong-way bet on the yen](19d75d3e-194d-4775-a098-106f13c51ae2.md) · *markets*
 - [How will the cost of Sam Bankman-Fried’s crimes be counted at sentencing?](a9fdccbc-e8ff-4c85-ac81-94cf9c2cad8c.md) · *markets*
 - [CitizenM owners explore potential sale of hotel group](31b73fb4-0315-4084-9a49-1dacfd52f7fb.md) · *ft*
 - [The unstoppable rise of Fortnox: Swedish software group attracts short sellers](d6d4d1dc-1185-40ce-9ab7-b62237225b6b.md) · *technology*
@@ -50,6 +51,7 @@
 - [Valuing Reddit is hard](02ba907d-afb3-42cf-aeef-e965f3fdca11.md) · *unhedged*
 - [Bridge: True skill is demonstrated when luck deserts you](60872281-68fa-44c7-bb50-48ee5a42c7fd.md) · *ft*
 - [Endeavour Mining says probe found ‘disguised’ payments of $15mn](483b6847-745a-4180-9a43-c829f74caff8.md) · *ft*
+- [UBS to sell $8bn of loans to Apollo](ec1d685b-52ea-43de-af92-6c399f35ebc0.md) · *ft*
 - [Rishi Sunak doesn’t help his chances amid a dire public realm](f445386d-5ab4-43b0-a998-e01c83e271af.md) · *ft*
 - [Even multibillionaires are tempted by the thrill of insider trading](05173176-8a8e-4106-946a-f6c7c97e32bd.md) · *alphaville*
 - [Ithaca Energy in exclusive talks for Eni’s UK upstream assets](ba599bb2-dd8e-4289-a80e-8a4d40ae6395.md) · *markets*
@@ -83,13 +85,16 @@
 - [DS Smith should find a better cardboard coupling at home](cd354951-cb4f-43a6-9120-86dea3ba4424.md) · *lex*
 - [Formula One owner closes in on €4bn deal for MotoGP](b0872e19-4e69-4dc7-981f-427613ec4e48.md) · *markets*
 - [Amlo’s showdown with a billionaire](89c323fd-4e36-4d23-9513-5ba9abefff35.md) · *ft*
+- [Will AI make us happier?](7287032a-a91f-4cdb-955f-8f741e183eba.md) · *martin-wolf*
 - [Mothers’ Instinct film review — Anne Hathaway and Jessica Chastain star in a stormy psychological drama](392b8bf0-8a8b-4f04-ae06-198b781342c6.md) · *ft*
 - [EU makes last-minute dash to close dark share trading loophole](78786532-d5b7-4821-9e05-81fe44be21c4.md) · *markets* (equities)
 - [EU states agree to curb Ukrainian poultry imports to pacify farmers](bf963e91-0ad6-41b8-944b-8483981f67a5.md) · *ft*
 - [Visa and Mastercard’s deal to cut fees is a hollow consumer victory](0208fbcc-804f-427a-9545-8a26fb08052e.md) · *markets* (lex)
 - [Nobel Prize-winning psychologist Daniel Kahneman dies, aged 90](c1a7f8d1-ffd3-4454-b93e-6007d4579018.md) · *ft*
+- [Janet Yellen warns China against clean energy dumping](6d52ed0d-4d4e-4540-8950-4c0c5a789992.md) · *ft*
 - [Hot property: five homes for sale in Mexico](4c66484b-40aa-4d56-8c5e-2a9161308a91.md) · *ft*
 - [Xi tries to restore investor confidence in China](e9ce0afe-4898-45c3-98fa-3b114772e166.md) · *martin-wolf*
+- [Disney settles lawsuit in Florida theme-park dispute](ea186b7a-d0bf-4932-aef5-3c75794d37a4.md) · *ft*
 - [The US brings a landmark case against Apple](c34c061e-cbda-4adf-9b5b-9f434ec73c33.md) · *ft-view* (technology)
 - [Shakira: Las Mujeres Ya No Lloran album review — revenge served lukewarm](bcdc7c93-a554-4c93-a46f-009d7dd4819d.md) · *ft*
 - [UK car exports to Canada face 6% tariffs within days as trade dispute deepens](51f6afd3-9207-4c30-86f1-354e089d3081.md) · *ft*
@@ -112,6 +117,8 @@
 - [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](1f5f9bf2-276e-4fc7-ba31-fffcf9f6d486.md) · *ft*
 - [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](297332fa-fa5a-4dbe-9ab7-3aa2a2fb4d22.md) · *ft*
 - [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](35f3a5e4-c453-4404-aac7-c147aad2fb91.md) · *ft*
+- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](3a800b4e-e37f-4607-85a8-adbd78aca2b5.md) · *ft*
+- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](4153e5fe-7bdc-427e-8839-d786fb119584.md) · *ft*
 - [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](4461df75-b74e-4d22-a447-ca2f5f0a7e29.md) · *ft*
 - [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](4d9f6a1d-84c1-4a36-a3f2-82f70fed80c3.md) · *ft*
 - [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](4e70d4c0-f808-4d9a-aa80-5f53b2106452.md) · *ft*

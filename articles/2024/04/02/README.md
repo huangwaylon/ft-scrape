@@ -1,6 +1,6 @@
 # 2024-04-02
 
-122 articles · [April 2024](../README.md)
+135 articles · [April 2024](../README.md)
 
 - [Letter: Housing debate needs to go beyond the numbers](9e8e9f3c-0e9a-4bc1-858e-9edd4479fe2a.md) · *ft*
 - [Letter: Whistleblower ripples from across the pond](1ec30803-5116-4228-808a-32d340817501.md) · *ft*
@@ -22,6 +22,7 @@
 - [Deloitte reverses Covid cuts by expanding office space in London](4c1f7880-485b-4571-97a0-a02950642518.md) · *ft*
 - [Nari Ward, Milan review — Harlem detritus turned into supermassive sculptures](d5ada126-52d9-4f98-af2b-bfcefb0352ab.md) · *ft*
 - [S&P 500 trackers hit a record 27% of 2023 equity ETF flows](4a9b70d7-f956-4ac7-b730-7ee3cafbd9e1.md) · *markets* (equities)
+- [Sorted: a first-class ride through British postal history](1ff4c9be-8b04-45ca-94a1-3094d3ca7462.md) · *ft*
 - [Governments need to take record-keeping seriously in the digital age](1bf2c251-b98f-4f39-be20-70469bcf77b5.md) · *technology*
 - [Ending low pay: how UK business has met demands to boost wages](a72a29a3-d7db-43a2-8145-a83de15b686a.md) · *ft*
 - [The Trump machine: the former president’s dash for campaign cash](b1c551b6-f4e4-482d-b458-c2597e93b2d9.md) · *ft*
@@ -29,6 +30,7 @@
 - [Best of Money Clinic: Investment masterclass with Deborah Meaden](22d6672c-eb25-4ee5-b6c5-add0bf73c347.md) · *ft*
 - [US and UK team up to study AI](c93f20f3-a973-4430-8562-ca37fb190d6d.md) · *ft*
 - [Transcript: US and UK team up to study AI](1ce79271-1204-4e74-b320-c5a9ed9b8d4f.md) · *ft*
+- [AIIB in talks over second loan guarantee deal for World Bank](3941f87d-40d6-4e9d-8ca3-836184d03994.md) · *ft*
 - [Benjamin Netanyahu admits Israeli forces killed aid workers](aa309a9c-9c60-48ac-8f27-e40ba046776e.md) · *ft*
 - [Why the Dutch want to see the EU’s economic plans before June’s election](4aa30fea-f29a-4548-8211-b3c21a2f0962.md) · *ft*
 - [FTAV’s further reading](ba1c8cd5-b117-4e4f-8788-1261ab686f02.md) · *alphaville*
@@ -46,10 +48,12 @@
 - [UK manufacturing returns to growth for first time since July 2022](7fe71bd9-208e-4f49-bd30-f5a2b032988d.md) · *ft*
 - [Iran and Hizbollah vow to retaliate over Damascus consulate attack](eec24104-1917-4d33-a4e1-263334c93791.md) · *ft*
 - [Spain aims to recognise Palestinian statehood by July](13eec547-85db-4bcc-bd1c-07bb33b9bfdf.md) · *ft*
+- [English National Ballet’s Carmen is sharp but sexless — review](32913a8a-92ce-4212-a489-241a18a0000b.md) · *ft*
 - [Britain will dislike the Labour government in no time](14697639-5ec7-40e7-a679-3ceef10e7529.md) · *ft*
 - [No Judgement by Lauren Oyler — telling it like it is](ee1c76ec-0cf5-4afb-8019-2e501e02640e.md) · *ft*
 - [Why Russia is pushing into Africa’s nuclear energy market](4f1d0d1d-3a98-4b03-8771-54d88ed0a023.md) · *ft*
 - [BYD loses EV throne to Tesla as sales slip](4f1a2188-ced0-4018-998d-5148209a5f5e.md) · *ft*
+- [In charts: the quarter when central banks wrong-footed the markets](420cfa7b-4530-4a38-b366-a16b73a83ab7.md) · *ft*
 - [Heathrow executive recruited to lead Royal Mail turnaround effort](a5766925-5b5f-49f7-b649-634a284360ff.md) · *ft*
 - [Ajax plans to dismiss chief executive for suspected insider trading](b8a32e9f-9a61-4a6e-a778-ff757aa77e9c.md) · *ft*
 - [Ukraine strikes Russian drone factory 1,300km from border](72c497dc-c6f0-448c-ac92-5f8e43368534.md) · *technology*
@@ -66,11 +70,13 @@
 - [Online retailer Mytheresa among suitors for Yoox Net-a-Porter](97d8293a-1c91-4705-8f49-fbfb6d4de845.md) · *markets*
 - [UK government refuses public inquiry into bankrupt Essex council](a4cc7ad9-7baa-4f50-b0f7-7d77027bf904.md) · *ft*
 - [For all its faults, democracy is still better than autocracy](9285ed6e-fb71-4b10-bf5c-b4f83a140675.md) · *martin-wolf*
+- [The best tech to set the mood](2f25c911-b691-499d-90e2-fa4fa6fcdf9c.md) · *technology*
 - [The ‘mother of democracy’ is not in good shape](c0daecb8-ae56-4721-877c-35550e095f39.md) · *ft-view*
 - [Hope and commemoration at the Ukrainian Contemporary Music Festival in New York — review](e345f937-28a0-4718-9b0c-3b54fc070359.md) · *ft*
 - [Joe Biden and Xi Jinping have ‘candid’ phone call in first engagement since November](588b6a9a-1798-4ad8-8728-9a4a030ac318.md) · *ft*
 - [Nato plans $100bn ‘Trump-proof’ fund for Ukraine](254c3b86-2cb9-4c71-824b-dacacbbc9871.md) · *ft*
 - [Home Depot has bet $18bn on US housing market paralysis](46491f3a-2b2b-4019-886d-b3ec178864b2.md) · *lex*
+- [News-powered hedge fund raises $100mn to trade on reporters’ scoops](38bc7834-10fe-4510-956b-272daf99ad3b.md) · *ft*
 - [European airlines cut back Asia routes as Gulf carriers offer cheaper flights](9ba7a802-d161-47b3-85d0-6a2c11c229ad.md) · *ft*
 - [US investors turn more cautious than Fed on 2024 rate cuts](9499ab2e-e562-4c46-9cb1-c8a1d990035b.md) · *ft*
 - [The worst job in investing has finally been filled (for now)](cabb970f-ab37-4677-a345-d0f1080b19b8.md) · *alphaville*
@@ -85,6 +91,7 @@
 - [Israel’s consulate assault raises stakes in shadow war with Iran](34ac0176-1094-438f-9362-18c0d271a195.md) · *ft*
 - [China’s rival to Boeing and Airbus looks to Asia first](19319a2f-b913-4711-a94b-7915248ee67a.md) · *ft*
 - [Transcript: Navigating the next super cycle](1b8ae29a-2d70-4018-bc29-91eace5e2fa5.md) · *ft*
+- [FirstFT: End of the ‘megafund’ era for venture capital](2d4f5199-45e0-48da-ab3b-11b223fb1550.md) · *martin-wolf*
 - [What can I do when my employees are afraid to speak up?](27b47eab-3ab9-4cb4-bdbc-c59581618ac8.md) · *ft*
 - [A surprising winner in the US-China chip wars](881a62cd-b218-463b-92c6-8ef1a77546d3.md) · *technology*
 - [The subprime-loan billionaire behind Donald Trump’s $175mn bond](beaae328-ad84-48f8-8d2c-216a0a291498.md) · *ft*
@@ -93,11 +100,17 @@
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](115d07bf-d0d8-40a8-b0fa-f53867b75599.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](177ccbfc-6885-4745-9688-a1baf9e0f445.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](1a10fb40-243e-4164-ae24-8277c9b9d047.md) · *ft*
+- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](2a9cdb6d-70bf-454d-b662-105f9732a163.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](2bbd64f2-333b-4ab4-abcc-4e39fc39b7c7.md) · *ft*
+- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](2d7de111-1436-404f-82d9-d872139892e2.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](2f555b90-7c36-4cf6-8e68-782101d4b5c5.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](35a8cebd-4c44-4aa5-a224-f490e945f6bf.md) · *ft*
+- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](3e83f474-07f8-4476-a3ce-6ff831032f64.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](46804bf5-86b8-41b9-9ca0-cb28158352ef.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](46fa1dac-8cd0-453b-a930-c8b1362e13be.md) · *ft*
+- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](48740a7f-5adc-463b-913e-2d796b9a24d1.md) · *ft*
+- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](55f4d6e2-ecf3-4a6b-a355-ac10c95c2953.md) · *ft*
+- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](64fe66ed-b1a0-4013-a8eb-dbb725b00903.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](703c6400-011c-48a5-91c8-d7d27bbfecbc.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](721d7712-9268-434f-b54e-86825d10fadd.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](72c86ace-e1b2-425c-aaac-0e49cf890f68.md) · *ft*

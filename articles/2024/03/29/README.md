@@ -1,9 +1,10 @@
 # 2024-03-29
 
-79 articles · [March 2024](../README.md)
+80 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,693](cafb4ea2-42b2-4239-9852-aab1acbafd2b.md) · *ft*
 - [Ukraine urges India to rethink ‘Soviet legacy’ of Russia ties](8a66bfb7-ae66-477d-b58d-37866ff9252c.md) · *ft*
+- [China’s Vanke vows to cut debt by $14bn as property woes mount](4c7d569f-f2b4-41fe-9e1b-d140f8744c20.md) · *ft*
 - [Indonesia to accelerate nickel output despite low global prices](ba1e9856-66aa-4082-b6cd-261b798d050f.md) · *markets*
 - [Travel chat: planning a trip this spring? We have tips](d784c1b9-9a58-470f-a2db-7129dce47282.md) · *ft*
 - [Why hedge fund Elliott is locked in a bitter legal fight over AC Milan](e6441740-21a1-4acd-b821-3872905bbc7c.md) · *markets*

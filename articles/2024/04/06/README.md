@@ -1,6 +1,6 @@
 # 2024-04-06
 
-19 articles · [April 2024](../README.md)
+20 articles · [April 2024](../README.md)
 
 - [Swamp Notes: Inside Trump’s new inner circle](7b1a2ab5-0c59-429b-9714-e5b3de8bfee0.md) · *ft*
 - [Sarah Raven: ‘Risk is my second name’](5fdd2aff-ea8b-480e-940f-fee186e9a53f.md) · *ft*
@@ -17,6 +17,7 @@
 - [Trump Media auditor has faced repeated criticism from regulators](905f26be-4692-4f30-b697-7ec7b910756f.md) · *ft*
 - [Ekrem İmamoğlu, the Istanbul mayor facing down Erdoğan](26654ce0-e9f0-4d26-b098-133e45f38dae.md) · *ft*
 - [S Africa proposes ‘innovative’ medical tourism plan allowing use of rhino horn](8cc47694-e71f-40c3-b3ed-3c5e2d8766a9.md) · *ft*
+- [Ecuador sparks diplomatic crisis after police storm Mexican embassy](5b53d8e0-a65f-4d7b-96d4-15f342248477.md) · *ft*
 - [HTSI editor’s letter: Cillian Murphy, a cult jewel house, and the coolest new suiting](22993cea-a2be-49ac-ac18-5af9b7eb8f8a.md) · *ft*
 - [Joe Biden claims big campaign money lead over Donald Trump](564d953c-f396-4d66-871e-d1da51750c99.md) · *ft*
 - [Why US Supreme Court justice Sonia Sotomayor is facing calls to retire](8b0ef7ea-81d9-4536-b0a1-e58bc3be8e9d.md) · *ft*

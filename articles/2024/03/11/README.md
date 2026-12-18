@@ -1,6 +1,6 @@
 # 2024-03-11
 
-145 articles · [March 2024](../README.md)
+146 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,677](359de412-d6c1-4d29-85d2-941d58066fb5.md) · *ft*
 - [Letter: What makes a good friend](82fa8037-2459-4f19-a1f6-2cf7af853867.md) · *ft*
@@ -146,4 +146,5 @@
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](e0eefd94-a8a0-47b2-9dd0-e7dc382ec97d.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](e4156a28-5b50-41f9-b8d5-9e5a3d770c39.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](ee3de805-55c3-4303-866b-b1481b84cdf2.md) · *ft*
+- [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](f5c37f75-2684-433e-989d-8cc392718cb7.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](f6037dd1-1ea4-460f-9016-a18568467b86.md) · *ft*

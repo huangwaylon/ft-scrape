@@ -1,6 +1,6 @@
 # 2024-04-28
 
-73 articles · [April 2024](../README.md)
+74 articles · [April 2024](../README.md)
 
 - [Sunday Number 39: News Puzzle](3217d3e6-12ee-4d92-8236-98f1db18d566.md) · *ft*
 - [Big ambitions for levelling up UK show only partial progress](b95087e0-1771-4223-a8d4-f27a3e66e710.md) · *ft*
@@ -58,6 +58,7 @@
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](5be28dc1-0064-4ccd-8fba-0e89738168f5.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](60613043-8434-485a-aa8b-2dec25ea91ab.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](6cc3da42-d630-4f68-be71-37eb44292e78.md) · *ft*
+- [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](82cf0ba3-7a0f-4676-91fd-1584f313b4ac.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](8cb53b75-2359-4a88-8cbb-6e2edb20869f.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](92eb0413-f8ed-4189-96d7-7ef22347fec3.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](98375488-51ff-471a-b375-2eb1e665810c.md) · *ft*

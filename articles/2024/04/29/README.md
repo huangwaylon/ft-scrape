@@ -1,6 +1,6 @@
 # 2024-04-29
 
-109 articles · [April 2024](../README.md)
+127 articles · [April 2024](../README.md)
 
 - [Letter: Defence spending needs some wartime solutions](7413c8f5-595b-4785-a43a-34b5e4d4ce02.md) · *ft*
 - [Letter: Let’s see if the law deters the people smugglers](d2a22d14-2482-4fc2-bbf4-79b83fcd2096.md) · *ft*
@@ -13,19 +13,27 @@
 - [Britons avoid the pub as cost of living weighs on leisure spending](0d0dfe06-ffe9-447a-839c-78de94b90a0f.md) · *ft*
 - [Lyme disease bites as ticks gain ground in US](482e3eb0-cc26-4ef7-a53f-828a86303a34.md) · *ft*
 - [Climate change increases chances of zoonotic disease ‘spillover’](599c87da-7920-4832-87de-98934cb5cbc4.md) · *ft*
+- [Climate change a ‘significant’ risk to health, insurers warn](517dbcae-36ff-4001-a6c1-b2470c51d351.md) · *ft*
 - [Climate change risks fuelling antibiotic-resistant ‘superbugs’](a104c979-a3bf-4f81-a780-f82390b60d9c.md) · *ft*
 - [Climate change highlights risk of malaria resurgence](a9159d32-633f-4a48-938c-6c58effe9cf5.md) · *ft*
+- [Why Olivia Rodrigo might be our last pop superstar](aea9b8dd-4e36-4dd2-a1cd-79e8461035c8.md) · *ft*
+- [The best new books on economics](6a733769-ae1e-421f-81bb-e04becc3b30c.md) · *ft*
 - [Jewels to mark the moments that matter](d80ae0a0-848b-4666-9036-b4df82e002a5.md) · *ft*
+- [What we must still learn about the great inflation disaster](60870869-85f4-4052-a255-273325d4f40a.md) · *martin-wolf*
 - [Fifa Museum director Marco Fazzone’s perfect weekend in Zürich](733b3c9f-845a-414a-81f5-96ffb333091f.md) · *ft*
+- [BHP’s bid for Anglo American chips away further at London’s reputation](4410693d-e996-482d-b4fd-cb1b82015a8c.md) · *markets* (equities)
+- [The crippling home insurance crisis hitting America](7745d8ba-d498-4b1c-b877-e42a691b954f.md) · *ft*
 - [Vomiting frogs and other ‘dust’ prove vexing for US bitcoin ETFs](657233b0-c9d3-4d4d-a1ab-d4417d14c61e.md) · *markets*
 - [EU would need 50% tariffs to curb imports of Chinese electric cars](8e4a9eb4-cd88-4625-a21b-6378d24c6dad.md) · *ft*
 - [Eleven countries to breach EU deficit rules](5125db1e-a0c4-4d5e-9960-59ee781ac88f.md) · *ft*
+- [Transcript: Big Tech investors question AI pay-off](42248c29-eb97-4672-b7e8-de19ae752966.md) · *ft*
 - [The parcel war is about to begin](e8d77d73-4d0e-4577-ac53-f88d08379b2d.md) · *alphaville*
 - [Why hard-right EU party leader thinks the Green Deal is ‘crazy’](4e24640e-f0e7-4f82-b609-b32895118cb9.md) · *ft*
 - [UK asset managers lose their way](ce5e76ee-b96a-43fa-9171-2e571126f59f.md) · *ft*
 - [FTAV’s further reading](b000597a-4f6f-4a00-b467-c74332751b98.md) · *alphaville*
 - [Blackstone strikes $1.6bn deal for Hipgnosis as bidding war escalates](ef14415f-0250-4c82-bbd7-12796d172795.md) · *markets*
 - [Humza Yousaf quits as Scotland’s first minister](d11e2dc1-0254-45a4-80f2-69f5fe001474.md) · *ft*
+- [The Financial Times and OpenAI strike content licensing deal](33328743-ba3b-470f-a2e3-f41c3a366613.md) · *technology*
 - [Podcast review — the Green Wing gang are back together](83bc66fa-7670-4bde-bf2d-001d57e9fdc8.md) · *ft*
 - [Why CVC’s IPO was such a hit](8760996b-b59e-4ecf-8f3d-973100e37b45.md) · *alphaville*
 - [More than potholes and planning at stake in local elections](6de28f39-e47b-4058-afa8-a8977002980a.md) · *ft*
@@ -54,8 +62,10 @@
 - [Labour to axe government’s ‘levelling up’ phrase](f30041c1-94d1-4093-a12d-cde0da10d821.md) · *ft*
 - [Scandals hurt the far right less than its opponents hope](cc70581e-1429-4849-a00b-0c878d2b222d.md) · *ft*
 - [Agnelli family’s bet on Philips now looks more than healthy](be41076a-0905-4918-afd7-8134e7dbeac2.md) · *lex*
+- [UK sanctions are failing to hamper Russia’s economy, says senior MP](a9a583b9-9b04-430e-a9ed-628ea2f5d492.md) · *ft*
 - [Turkish Airlines ‘not in a rush’ to buy more Boeing jets](abde7cf1-02f3-49e2-a1cd-e8e696d6da40.md) · *ft*
 - [Tesla soul-searching with Adam Jonas](067b0dce-f34a-4853-8bbe-0ce674e36d04.md) · *alphaville*
+- [Macron’s grand speech falls short of a plausible path for Europe’s future](45b44e79-bf0d-4351-bfd6-036f5f85ba05.md) · *ft*
 - [Elon Musk fails to get US Supreme Court review of SEC deal over Tesla social posts](9bda3e02-b9cc-40cd-a00d-e3b0c3fea3bb.md) · *markets*
 - [Ocado shareholders revolt over CEO’s bonus share award of £14.8mn](82e2e6e3-135b-44f7-a665-618a41abc0d4.md) · *ft*
 - [A carpet runner for your money](7fb86e13-0c99-49ae-8578-0f5575a1eb5f.md) · *ft*
@@ -63,6 +73,7 @@
 - [Foreign companies help Russia maintain stability despite sanctions](f3274236-36e1-4f0d-b6a0-fdc859cf2b87.md) · *martin-wolf*
 - [The unravelling of the Scottish National party](c3443b7a-491e-4f6d-8e56-1d62ede5ad73.md) · *ft-view*
 - [Who are Anglo American’s possible suitors?](884d2bb0-57e8-4d82-b4b3-db314038e2a9.md) · *markets*
+- [G7 countries agree to end use of coal power by 2035, says UK minister](31de5c0d-6a10-4861-b797-94fac00a5f73.md) · *ft*
 - [French actor Gérard Depardieu to face trial over sexual assault allegations](68511987-b7f6-4b17-9c81-9dfab28d8f83.md) · *ft*
 - [Skydance sweetens Paramount bid as Bob Bakish departs](99008538-9c08-4a68-9148-dd0b9abad3b0.md) · *ft*
 - [FirstFT: Quinn to step down after 5 years at the top of HSBC](aba6592c-0563-4a40-99e3-008282844e26.md) · *ft*
@@ -88,14 +99,20 @@
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](90d057a5-a598-4bbb-b8cb-3416ba62ba4f.md) · *ft*
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](9380db21-e8c5-491b-9e9c-44d3827e172e.md) · *ft*
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](9b9d5633-5cde-4d5d-a4be-6d1ec84f1a09.md) · *ft*
+- [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](9c3586d5-cd53-4fe9-819f-94909ce99463.md) · *ft*
+- [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](a4af1c03-6f4f-479f-be58-d315cd7c275e.md) · *ft*
+- [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](a6ed90b3-e5e8-4576-bfc0-58c0cdd77289.md) · *ft*
+- [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](a95ba773-a971-4ad3-ab5a-1543ae9fd01a.md) · *ft*
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](ae442acf-0792-4512-898f-37c29a7960b0.md) · *ft*
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](affdc277-1f42-430b-8594-ddd0231687fd.md) · *ft*
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](b046d0c8-1829-4ec9-816a-21d969989b8d.md) · *ft*
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](b54fc3fa-3b26-4c0f-8441-30074bfdf719.md) · *ft*
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](b85cf0f9-1d7c-4cde-ac2f-a821abb91190.md) · *ft*
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](b883540d-10db-4c4b-9ca8-4e4e0c3da6c1.md) · *ft*
+- [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](bfa03de0-2966-4fbd-b5a4-acc1b0b926d9.md) · *ft*
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](ca3575ea-696d-4e6e-aced-84eeb5593805.md) · *ft*
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](cca6f137-07b4-45b9-8d21-e75ae274fc02.md) · *equities*
+- [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](cf769676-3fee-498a-973e-4bada1c507c8.md) · *ft*
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](d4621b36-2dfb-4183-8473-60a59a56614f.md) · *ft*
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](dcffc152-280b-4879-9fc0-8ea845c4cc21.md) · *ft*
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](e2714fac-0b18-4718-86a0-9245c9f43e85.md) · *ft*
@@ -108,6 +125,7 @@
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](f9b2ae14-bc14-48ba-bca9-abf85923a3e0.md) · *ft*
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](f9c53484-4540-4e4f-a8e1-209c0fefa8a6.md) · *ft*
 - [News updates from April 30: Former Binance chief sentenced to prison; BlackRock to launch Saudi investment firm](ff0897d5-2856-49fa-9ff3-dd0a1542fd63.md) · *ft*
+- [FT Crossword: Number 17,721](47fb91bd-9ba3-4cbf-94ce-e3c109fd4900.md) · *ft*
 - [China’s problem is excess savings, not too much capacity](879f5de7-cd9b-4987-9c2b-8b23cf0f3800.md) · *ft*
 - [Northern Irish farmers face supply chain risks over Brexit deal, warn Lords](947ece19-1b1d-41ab-b82a-b5e8e868b85e.md) · *ft*
 - [UK non-food shop prices fall in April, industry data shows](4f9fd896-1e40-46bb-a729-fd886f1db5f6.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-03-25
 
-150 articles · [March 2024](../README.md)
+155 articles · [March 2024](../README.md)
 
 - [Letter: Snipers and other threats to America’s power grid](57928e4b-4805-43c1-9a02-8ac15b9d3986.md) · *ft*
 - [Letter: Trumpian parallels in the annals of Ancient China](40802969-af84-4891-8002-4d42623d6924.md) · *ft*
@@ -10,6 +10,7 @@
 - [Letter: TikTok battle makes US feel like a foreign country](15602a19-ddf8-46dd-8408-792de5bf11e0.md) · *ft*
 - [Letter: In Thatcher’s time, MPs worked much longer hours](1547fc25-32b1-4160-9169-64375cc85b9b.md) · *ft*
 - [Letter: Kindness of strangers is an ill-considered term](e903bda5-f0eb-4e19-a953-e90f15d1a4ea.md) · *ft*
+- [Immigration is an election headache for Sunak](79e04109-0f94-46a6-9a23-0a3697ebba1f.md) · *ft*
 - [BBC to explore third-party deals as it looks to reboot under plan for future](d7d42df7-0345-4207-97f4-6045954b9d5d.md) · *ft*
 - [UK found to offer worst-value housing of advanced economies](bef934b4-7474-4381-8195-447d5346dc1f.md) · *ft*
 - [UK democratic rights under threat, says government adviser on social cohesion](80d3af69-9239-48f6-8393-c9eac7e99ef4.md) · *ft*
@@ -22,14 +23,17 @@
 - [Workplace neurodiversity claims spur companies to seek legal help](29728b03-ffac-49c0-a98b-f1f372328175.md) · *ft*
 - [Financial advisers seek guidance on recommending bitcoin ETFs](8ab6c10b-d8df-4272-91c4-5127d748e7d7.md) · *markets*
 - [Chinese panels power Czech distributor to top of FT 1000 ranking](a2fb7d90-2117-48e4-ad5c-249710c1959a.md) · *ft*
+- [Upstart agencies tap into influencers](7dbc592a-1027-4e89-80ce-f12ca479a2c1.md) · *technology*
 - [The weakest links in the global economy are on the mend](34268245-df43-4fe7-acc9-f2ab28cb02d5.md) · *markets*
 - [Ukraine: Enemy in the Woods TV review — BBC2 doc shot on body cameras takes viewers to the front lines](6293714e-e2f3-453e-b131-a9735b2e319d.md) · *ft*
 - [‘War on woke’ fails to damage the appeal of sustainable ETFs](14fc67be-e814-445f-93d4-0ddfe94a4fb0.md) · *markets*
+- [Green investment trusts face vote on future as shares slide](78f1e743-2d69-4cf0-9418-4177adf2b3eb.md) · *markets*
 - [Baltic leaders urge Nato members to bring back conscription](aa03ef7f-7c09-4c8c-b78e-8e3d892dfb14.md) · *ft*
 - [The Butterfly King podcast gives Bulgaria’s wartime monarch wings — review](610dc9a4-2903-416d-b823-362cb51a2a22.md) · *ft*
 - [Martin Margiela: ‘The boundaries between art and fashion are becoming more permeable’](fbaf729a-5b68-4474-bf8f-664bbe893b36.md) · *ft*
 - [Water companies told to install monitors on 7,000 sewage pipes](9a1341bf-8d3b-4d1d-b702-72b80567aad6.md) · *ft*
 - [Meet the fastest growing ETF firms in the US](819b7995-dc9f-4c84-bef0-e9e319cf6497.md) · *markets*
+- [The Fed should resist messing with success](59827415-c1e8-4e8c-b43c-f78411443fad.md) · *ft*
 - [Beware the rise of the everything adviser](b7edda60-e780-409e-a101-bc5a4781ec1b.md) · *ft*
 - [Beware AI euphoria](599a5c5b-dc59-4724-8248-2d4132ffdb7f.md) · *technology*
 - [Polish central bank chief seeks truce with Donald Tusk over ‘idiotic’ accusations](4179fcde-bf84-47ae-8a36-e933b8ba0bd2.md) · *ft*
@@ -143,6 +147,7 @@
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](abfcff42-321b-44e3-8030-aaef0bbd78b2.md) · *ft*
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](ccba1588-e956-421f-ace7-c7f5fff0382e.md) · *ft*
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](cd4cd033-7dc7-47d8-8777-f7a2f2dde13c.md) · *ft*
+- [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](d2cf7edf-149d-4e80-ac58-26ce3e23d20c.md) · *ft*
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](d76f3b42-54bb-42df-adb5-4838e3716b0f.md) · *ft*
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](db26fa82-cc75-4654-bacb-b265149b52db.md) · *ft*
 - [News updates from March 26: Baltimore road bridge collapses; Trump’s social media business soars in market debut](e8a88314-d38a-48a0-91ea-0919469da958.md) · *ft*
