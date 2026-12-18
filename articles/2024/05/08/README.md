@@ -1,29 +1,64 @@
 # 2024-05-08
 
-25 articles · [May 2024](../README.md)
+60 articles · [May 2024](../README.md)
 
+- [Letter: Emerging economies and smart industrial policies](93359b89-fdff-4d7a-81f4-6a583e0a2c85.md) · *gillian-tett*
+- [Letter: Sometimes only a handwritten letter will do](16676a94-e204-4c7f-acf8-8c37accac3ce.md) · *ft*
 - [Letter: Don’t put EV cart before the infrastructure horse](0fb6cdd8-9e7b-4314-8971-f2d521389341.md) · *ft*
 - [Met Gala stuns with Spring theme](0441754d-bcbc-40e0-a00a-55fcca78aae6.md) · *ft*
+- [The painful slump in Hong Kong property](884cc30c-5326-4db5-ba0c-bf9f1572234f.md) · *ft*
+- [Traders bet against sterling in belief BoE will cut rates by summer](6f5abb81-e1a2-4632-9f02-a87ba21081c6.md) · *markets*
+- [Are Labour and the Conservatives adopting ‘Heevesian’ economics?](69064e7b-dd13-4106-8663-ce735159e451.md) · *ft*
+- [Hardliners at odds with ordinary Iranians over fate of Tehran park](774d64db-cb8d-4393-b2a1-a2842329547a.md) · *ft*
+- [How missiles became the modern weapon of choice](20196163-210c-471b-9f6a-9ccd42e5be6d.md) · *technology*
 - [North Macedonia’s nationalists set for electoral comeback](bb0fbf47-5a9b-4aa0-aed1-3945ed3b1e6c.md) · *ft*
 - [Why have home burials come back from the dead?](96e084f4-361d-492a-817c-bf649a81c789.md) · *ft*
+- [Pandemic-era winners suffer $1.5tn fall in market value](8faaafb4-e170-48ce-8957-9f93c0f41c4a.md) · *markets* (equities, technology)
+- [Angola agrees deal with Chinese state bank to ease debt crunch](7f29687d-d6eb-498c-97ba-774f617f0e0b.md) · *markets*
 - [The next critical mineral source could be volcanic soup](40563ff7-f189-43f5-a85c-e68849db231e.md) · *markets*
+- [Bill Hwang on trial](2f448cba-a9ac-4333-94f5-7200e20857f5.md) · *ft*
 - [10 things to pack for a safari](49365db4-c359-4e62-bc55-f349d040f044.md) · *ft*
 - [Silver Lake targets ‘bigger bets’ as it raises its largest fund](78a4b5bb-58ac-46f6-893a-5ef9f4aca440.md) · *markets*
+- [Why Lithuania is considering sending soldiers to Ukraine](c509400e-ed6b-4f9d-9cd4-bcabd57a01c4.md) · *ft*
+- [Berkshire’s next move](7ffa6e7b-c45e-4684-98ac-669e069adb75.md) · *unhedged* (markets)
 - [Informa strikes AI deal with Microsoft](3ed7737e-3649-4afb-9071-caa13e7394d9.md) · *technology*
+- [South by Southwest heads to London with week-long tech and arts festival](4c814c39-3051-4b57-8dc6-24db86cfee9e.md) · *ft*
+- [UK retail billionaire Mike Ashley ups private jet and helicopter spending](3acfe9eb-e189-4006-b1b6-4f4130775087.md) · *ft*
 - [Bridge: Success in five-level contract requires determination, awareness and luck](7d76a4d7-a80d-40d8-86fe-4b16f5bdffb9.md) · *ft*
 - [How will the European parliamentary elections change the EU?](b68cc1cc-4bb3-4a17-b66d-8460de010a4e.md) · *ft*
+- [FCA surprised by criticism over ‘name and shame’ proposal, says chair](efcad16e-3229-45b5-a469-d3f55257fea9.md) · *markets*
+- [For Putin, Gaza is an endless gift](368207df-f52d-43d1-a9cf-a13121a55574.md) · *ft*
 - [Chess: Magnus Carlsen in action on two fronts simultaneously](92318a16-15c8-49af-b563-624a7b04b601.md) · *ft*
+- [Aston Villa aims to ‘kick the door down’ to the Premier League Big Six](81eb92db-3e7d-4b45-a1a4-89f78530b87e.md) · *ft*
 - [CVC takes stake in owner of paint group Farrow & Ball](70454180-ca8b-4b9e-ad84-e63a8d28abde.md) · *markets*
 - [Israel’s Rafah attack cuts aid for Gaza to a trickle](a9321dfc-dc90-490f-a810-b1d274aac257.md) · *ft*
+- [Burning flag advert divides South Africa ahead of pivotal national vote](c754de6f-0452-426e-920b-99999de5e4ec.md) · *ft*
+- [The Cherry Orchard, Donmar Warehouse review — Chekhov’s drama becomes a play for today](5ed2f4ee-ae2b-4f5d-81ad-b4c2cf9f3445.md) · *ft*
+- [EU agrees to arm Ukraine using profits from Russian state assets](10d3f259-44fe-4361-b322-2a485a0efe45.md) · *ft*
+- [Traders boost bullish bets on European gas prices](9977fa97-d99e-46b9-a7b9-6c225c56735e.md) · *markets*
 - [Ukraine turns to prisons to replenish frontline forces](b5e43498-1cd2-422a-9db6-ca726c689bac.md) · *ft*
+- [Riksbank rate cut foreshadows June ECB meeting](84509c40-c90d-4cae-a0fe-ee9769ef7027.md) · *markets*
 - [Arm shares drop as revenue forecast falls short despite AI boom](7e4541d1-6736-40cc-a5e9-fb2550894e22.md) · *markets* (equities, technology)
 - [FirstFT: US will stop sending weapons to Israel if it invades Rafah, warns Biden](deafb37c-96a5-4a47-b914-a91da95d2872.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](1937f3d0-62bc-49dc-b3c0-7e1defa09ed5.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](24838a36-6d89-4641-bf00-a36c02523010.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](30635300-fc39-4757-aee1-ce0043db4461.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](322df624-f80f-4618-a754-efe79c2d5cc0.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](59095508-7fc1-4abd-8b51-a572f9dbcec3.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](5f6a2b98-794e-450a-9d2b-5b5fb04dd901.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](6074f12b-e6f7-40b7-990a-8739689298a5.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](721d2531-fa6e-44a2-b9e8-a92e9b51cee1.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](779ac4b1-2308-4a24-b7a6-bcab0cd8efeb.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](7967ea04-af9e-47e9-922a-30b6775dc74e.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](84b7ceb6-b629-4370-8de6-761290b2838a.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](9e197e34-b68e-43c6-9133-b0b99023f232.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](a8587cce-25ed-4c3a-ab6e-22fccf137944.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](c29db7ee-fcb8-43fb-91e2-1d9d9cbf11e4.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](d3cf5212-9078-4c01-8bc2-3c4470fc638b.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](d956076b-e085-4761-9a47-fe93a8ac8cd8.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](dd2bb6bb-abd7-4ba9-a704-cb1c3aa34f85.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](ddde766b-ad23-46e6-9df0-5554d91addcb.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](e5572f31-572a-4257-8d44-c5b191c89810.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](ee23d0fd-6ee2-4fc1-9289-4fcbb2885c60.md) · *ft*
 - [FT Crossword: Number 17,730](591c11d2-5be9-4878-9119-29a2fcb6b8e1.md) · *ft*
+- [University students in England face ‘cost of learning crisis’, data suggests](4270fc96-f4b4-4d66-9b29-0e9162c21523.md) · *ft*

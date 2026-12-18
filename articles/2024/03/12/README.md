@@ -1,6 +1,6 @@
 # 2024-03-12
 
-153 articles · [March 2024](../README.md)
+154 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,678](62bd968c-385c-4045-93e6-b2be88631d7a.md) · *ft*
 - [Letter: Andrew Tate and threats to our social con­tract](5fea1959-ef32-470f-bf08-d447ce3e50b0.md) · *ft*
@@ -58,6 +58,7 @@
 - [10 recommended products for menopausal skin](03e936cf-1922-4a03-a853-c3fa47d969bc.md) · *ft*
 - [Switzerland opens first criminal probe over Russia sanctions ‘violations’](c625d34e-6e9c-4db2-8aac-d4d88e1a0639.md) · *ft*
 - [China’s smartphone makers can find an edge in cars as Apple retreats](8c5714b7-6331-4fcb-ac38-ff4fbefc2d17.md) · *lex* (technology)
+- [Israel-Hamas war: is there a road to peace?](2e4538e6-e435-4899-8b86-bf3681ac2279.md) · *ft*
 - [Signa company failed due to illicit financial transactions, creditors allege](f887a1de-5171-4f61-9a89-cedc2f2d4c87.md) · *ft*
 - [Menswear accessories to put a spring in your step](b72169f5-5456-45cf-83f8-e8bfc5ebb215.md) · *ft*
 - [UK mortgage arrears hit 7-year high, says Bank of England](cb058251-e021-4b4b-a7a5-cb8ac3566e78.md) · *ft*

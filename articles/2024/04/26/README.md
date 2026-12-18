@@ -1,31 +1,42 @@
 # 2024-04-26
 
-62 articles · [April 2024](../README.md)
+85 articles · [April 2024](../README.md)
 
 - [Letter: Financial services has a class ceiling problem](806dc479-f6a1-4f12-b1d2-b8a477f54c4c.md) · *ft*
 - [Letter: Europe wants Biden to lift the pause on LNG projects](279b59fc-377b-4411-a651-4505bbf5b58e.md) · *ft*
+- [Letter: EU competitiveness needs single market to live up to its name](9182beeb-1f5c-4531-b604-ed1644b6dd64.md) · *ft*
 - [West gives billions to Ukraine as society put on ‘war footing’](103170b6-ae68-4cb4-a893-521b1e86a7e3.md) · *ft*
 - [China’s EV supply chain dominance risks ‘collapse’ of US subsidies, warns South Korea](7a7ba474-7068-46fc-89da-19d87e83f9d3.md) · *technology*
 - [Sequoia commits to backing Elon Musk’s xAI start-up](fc8355e6-3219-4681-a4da-73feca50cd8a.md) · *technology*
+- [US High School Economics class: Luxury car sales plunge as buyers put off by South Korea’s neon green licence plates](b818ddd2-5359-4289-8756-677306c11961.md) · *ft*
+- [Labour plans to retain key private sector role in Britain’s nationalised railways](97d22b91-8cb0-4e98-b277-50d03a4d2fdf.md) · *ft*
+- [A mining industry mega-deal](9a268365-f997-44fb-a856-cd2de6ac061b.md) · *ft*
+- [IG Group clients hit by refund errors](a5a34e16-0eec-4dbc-932d-69b239cee6ff.md) · *ft*
 - [Reform UK’s unusual structure with Nigel Farage in the middle](4059c92f-9bb3-484a-b8aa-e42f5c5cc797.md) · *ft*
 - [Advisers tailor their services as women grow richer](e61d339c-4f30-402a-a403-32052ef99b94.md) · *ft*
 - [Pop-Tart, Nike and Cheetos films show Hollywood’s basket of ideas is empty](347ff751-5718-4909-af2d-86f5c42d45a4.md) · *ft*
+- [Melting Point — an émigré Jewish family on a quest for a home](a815b1ed-61dc-4912-85f5-a1e385d34d69.md) · *ft*
 - [Big asset managers adopt ‘vulture’ tactics in distressed debt fights](3d78ee3f-a895-45eb-a23b-76a48ada83d5.md) · *markets*
 - [Inside the UK’s failing plans to ‘level up’ left-behind towns](45c12c6d-7d42-4a5c-836e-9b00bb092770.md) · *ft*
 - [Military briefing: Russia’s narrowing advantage in Ukraine](1e7204cf-ebb0-443d-9c67-84cba2332391.md) · *ft*
+- [Everywhere an Oink Oink — David Mamet’s funny, fiendish account of 40 years in film](f5d29c85-0cf7-4549-ac39-891485ade5ac.md) · *ft*
 - [Ban on non-compete agreements sends shockwave across Wall Street](681ca675-d92a-4be1-bcd3-ed31c16ab191.md) · *markets*
 - [European equities are enjoying a 1990s revival](ab6f1606-c4c9-49d6-a093-2b64eb2d5880.md) · *equities*
+- [Mining’s rocky £31bn mega-deal](a3928a2c-8e7c-49a6-80f9-a6f3b892b392.md) · *ft*
 - [The Anglosphere has an advantage on immigration](c6bb7307-484c-4076-a0f3-fc2aeb0b6112.md) · *ft*
+- [Transcript: Bonus — The fraudster’s guide to magic money with Tim Harford](d86bdbf5-51c3-4e99-a60b-2c308f5135be.md) · *ft*
 - [Bonus: The fraudster's guide to magic money with Tim Harford](ded9def4-6ff4-4eb9-99d2-5d07c41de858.md) · *ft*
 - [Transcript: A mining industry mega-deal](de4bf159-8ade-4161-8285-bb57cde5790c.md) · *ft*
 - [Yen sinks to 34-year low after Bank of Japan holds interest rates near zero](30c39c56-3aee-4120-9490-5ce09c187322.md) · *markets*
 - [Another pointless article about the UK’s strategic wine reserves](cf693188-bbe9-4196-b028-1e2e154d596d.md) · *alphaville*
 - [How Sánchez appealed to the heart to save his face — and his wife’s](4f1dda9e-1a13-42aa-8d24-a52a849b473f.md) · *ft*
+- [Anglo American set to be bought or broken up after rejecting £31bn BHP offer, investors believe](afe3c68d-1b77-4a2f-9055-22c72f06c48d.md) · *markets*
 - [FTAV’s further reading](05c1cd26-33ce-4d0f-99ef-9b5acd9861e7.md) · *alphaville*
 - [Exclusive: Andy Goldsworthy’s epic moorland monument](170d4a64-f231-4201-a169-27d86e7241ab.md) · *ft*
 - [The Scottish Play gets bloody](d6683d7c-717c-4213-bc06-56c18bb538e5.md) · *ft*
 - [Jannik Sinner: an interview with the tennis world’s new star](d103f9fb-f2dc-4721-b234-e0dd5ba5c2f3.md) · *ft*
 - [Shopify sets its sights on big-ticket clients](5298ec2a-aba0-44fc-bcaa-7fd8a7799c2d.md) · *technology*
+- [Latin American developer outsourcers capitalise on remote work boom](9a9bbb9c-8995-4025-a364-c92d0ad3e2b4.md) · *technology*
 - [Why Boeing’s cash woes could merit an industrial policy lifeline](ff785adc-e23e-4e3a-b99d-28772e941066.md) · *lex*
 - [Surrealism, sustainability and very few slugs at West Dean Gardens](32f57a5e-468f-4fef-86ea-a96e718b7f62.md) · *ft*
 - [Ask Shrimsley: What do I have to do to get a peerage?](21dc7383-0152-461f-989d-0b3949e6d37d.md) · *ft*
@@ -35,10 +46,13 @@
 - [How to Make a Bomb — a brilliant, nightmarish descent into terrorism](660329aa-1c01-4b97-8e5d-eb79018b659e.md) · *ft*
 - [What happened when Greek tycoon Dimitris Daskalopoulos gave away his art collection?](ebd3624d-5bd2-462d-a390-d53e6a4b4970.md) · *ft*
 - [Tesla share price surge highlights electric vehicle investors’ jitters](1c149956-d04f-42cc-9b31-b048a5523843.md) · *markets*
+- [Daniel Křetínský buys 20% stake in Thyssenkrupp’s steel unit](d41f0ab4-2ab4-44f4-b68e-12320f228952.md) · *markets*
 - [Chinese spying claims in the UK – and beyond](788bfc0c-b009-4772-8c0a-7b118f64f1c0.md) · *ft*
 - [FTAV’s Friday charts quiz](cf65f9ea-c245-4430-b1fd-31d5633b5f1a.md) · *alphaville*
+- [FT Weekend Quiz solutions](18fdc729-1a1d-460a-97bb-13890a489443.md) · *ft*
 - [G7 to target sixfold expansion of electricity storage](ffd38d2b-4679-42e6-a883-3063cfbca716.md) · *ft*
 - [Federal Reserve’s preferred inflation metric rose to 2.7% in March](2fa937d1-d7ad-462b-ab68-209506565d90.md) · *ft*
+- [India’s Jekyll and Hyde journey](07abc53c-90ec-460b-94e7-3c05713b5656.md) · *martin-wolf*
 - [The Sleeping Beauty, Sadler’s Wells review — soloists shine in classic production](8e1a5301-424c-4da6-98e7-2ae8f412670f.md) · *ft*
 - [Is it too late to invest in the gold rush?](69d46a93-916c-4044-a3c4-f1b5bad2e412.md) · *markets*
 - [Abu Dhabi-backed RedBird IMI set to withdraw from Telegraph takeover](5b8f3b04-eef2-409f-8566-2298a68e6ddd.md) · *ft*
@@ -46,9 +60,15 @@
 - [Hermès soars and Kering stumbles in widening luxury divergence](e1bf5e73-dbc3-41e7-a7bd-70f2d69a5df4.md) · *ft*
 - [TotalEnergies ‘seriously’ looking at moving listing from Paris to New York](03eb893e-b92f-4443-8ecd-f9c2911f969e.md) · *markets*
 - [HMRC’s struggles pose ‘a threat to tax compliance’](7814c803-40e2-4ac4-adac-017979606d30.md) · *ft*
+- [The Lex Newsletter: AI spending plans are spooking the market](bcea7079-6910-4a3f-8d16-80015babfaf7.md) · *lex* (technology)
 - [Darktrace exit snuffs out another light on the London market](3b01781f-f68a-4886-962f-f6051c7808be.md) · *lex*
+- [A glorious time capsule of Tuscan life](076ea79e-dc42-4c84-a8ce-807f335a25e6.md) · *ft*
 - [Spring has been fast, slow and grim for gardeners — but glorious too](e3c5db32-8a4b-4b18-9e78-fa141329390e.md) · *ft*
+- [Fears of destructive protectionism are overdone](c8d841ec-8f78-47b7-b016-52dad74c4bff.md) · *ft-view*
+- [The 22-mile trip for post-Brexit border controls](b0b1c393-3f17-490b-9823-85073ccebd27.md) · *ft*
 - [Thames Water customers will have paid £540mn for London’s ‘Super Sewer’](1b58a0f7-cf7a-4d39-9ebb-93db7172ece3.md) · *ft*
+- [Two died after UK shift from analogue to digital phone lines](accd4c72-a7fa-4f82-9c48-4a20cf75124a.md) · *technology*
+- [Gut or guile? Pedro Sánchez’s resignation threat leaves Spain on edge](022a1e68-ee10-470b-99d0-2df675abdc0a.md) · *ft*
 - [Investors’ Chronicle: Associated British Foods, Mobico, Warpaint London](83e1243f-fa66-4c78-a48e-2f69a0af9cc8.md) · *ft*
 - [Rejoice! Voyager 1 is back from the dead](d1bc2533-1c5c-414d-b08c-6f0239b9436f.md) · *ft*
 - [US data blurs the picture for bond investors](202c4e5a-15f0-425b-b688-c00a1b0ce39c.md) · *equities*
@@ -57,10 +77,13 @@
 - [Letter: The epitome of cool](cbb471ca-b6a5-48cf-b48a-32ac30708278.md) · *ft*
 - [Letter: Where are all the hard men of English football?](d91b43bb-6672-4353-aa97-4b9ebe8c8ef5.md) · *ft*
 - [Letter: Litigation may prove the climate activist’s cocaine](86e5631c-3839-41bd-bb8f-3edd49da92c6.md) · *ft*
+- [Letter: Humour’s unpredictability puts it out of AI’s reach](a6d6dce0-f26b-4c17-bcc0-de5a94b2b378.md) · *ft*
 - [Letter: A stockbroker’s nostalgia for a world before Big Bang](f6a7cb5d-599c-4b80-993f-23cf2b151042.md) · *ft*
 - [Letter: US drug laws put road users on collision course](64f98174-feb4-4efb-a269-90cdd58ad10c.md) · *ft*
+- [Letter: Trains, trams and the clean energy transition](a9a85ca9-98c2-4c6d-a73c-4a6fdb6847e7.md) · *ft*
 - [Letter: Making Scrabble less intimidating is no solution](ed377f08-943a-47ca-ae20-e45757969a70.md) · *ft*
 - [Letter: UK customer service is like Escher’s stairs to nowhere](f4347a8a-ed5e-4bbf-af62-02614ca5d613.md) · *ft*
+- [Letter: Choose a sector and not a discipline — that’s my careers advice](a1acdbd4-3625-4a80-bdb7-97fc2e526b58.md) · *ft*
 - [Microsoft and Alphabet enjoy AI-powered gains from cloud divisions](f01c6852-8aa6-4cc0-991d-38f15077ba92.md) · *technology*
 - [Deutsche Bank braces for €1.3bn hit to profits from Postbank litigation](2013f39b-0050-485c-9b19-538be138cba5.md) · *ft*
 - [FT Crossword: Number 17,719](bf021d66-8563-40c2-851f-9c859e152fea.md) · *ft*

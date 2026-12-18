@@ -1,6 +1,6 @@
 # 2024-02-14
 
-154 articles · [February 2024](../README.md)
+160 articles · [February 2024](../README.md)
 
 - [Letter: How much more can Rus­sian civil soci­ety take?](a5714b28-0ab5-444c-a6f5-f401806a8861.md) · *ft*
 - [Letter: Don’t ask Ukraine to give up ‘civil­isa­tional think­ing’](3b719a43-5fb5-4c7b-8598-61c62c0e869b.md) · *ft*
@@ -26,6 +26,7 @@
 - [BlackRock splits custody business for Irish-domiciled ETFs](35ef59f1-df78-4ad9-9ad1-663001d3b1f3.md) · *markets*
 - [The Swedish minister for climate’s green guide to Stockholm](f8ced00a-60d6-4629-b064-3ef728705b58.md) · *ft*
 - [Why your clothes don’t fit](122eb314-c310-481e-89a7-a8ec94acc37f.md) · *ft*
+- [Book shopping — an Amy Hwang cartoon](a2238e2c-7823-4c25-88a8-1fa6c62a7267.md) · *ft*
 - [Robot stores will keep Japan’s labour costs down](7eecc2ac-e205-4324-9047-27b18e29f6b7.md) · *lex*
 - [Rites of Passage — death as ceremony in Victorian Britain](70e46743-e9a4-4a21-9ea3-143b9fb96f56.md) · *ft*
 - [Private school fees: how would you react to Labour’s VAT charge?](2520819c-6487-479f-a105-a14e1636d761.md) · *ft*
@@ -56,12 +57,15 @@
 - [UK inflation holds steady at 4%](e7d96712-8b72-44f7-9854-7a8775acf599.md) · *ft*
 - [Heineken says high prices have cut sales](b10cb8f4-6da5-418d-93da-76605521a474.md) · *ft*
 - [‘Clash of Clans’ maker to ‘take more risks’ in search of billion-dollar hit](b1b28655-2a9f-4bda-b00d-4d61d856b1e2.md) · *technology*
+- [Bloomsbury raises profit outlook as it hails ‘phenomenon’ Sarah J Maas](76801c06-0625-4d96-9f75-17709303c51f.md) · *ft*
 - [No speedy solution for UK’s choked-up rail line](566c1b01-0b74-4400-8fe9-3ecb8d1aac68.md) · *ft*
 - [The New Look TV review — the rise of Christian Dior and the fall of Coco Chanel](1d183dc7-5c52-4a73-967d-ceaa8a120ec0.md) · *ft*
+- [Ukraine says it has destroyed Russian ship in Black Sea](98b0d8b1-9fa9-409b-98e8-bb8bdae92187.md) · *technology*
 - [Skull and Bones review — highs and lows of a storm-tossed pirate game](489c0231-f7b7-4acc-9051-081e79ce4a72.md) · *ft*
 - [Oxtail and chickpea stew — a Honey & Co recipe](a7010b92-e939-44a0-90cf-b69dd050dc6f.md) · *ft*
 - [Bridge: at duplicate, the contract is usually not the target: maximum tricks is](64f5fc88-9bdd-429a-96ce-d9768d3051cd.md) · *ft*
 - [The romance of rose-scented drinks](3848ef30-0903-40c1-b80d-5335e301defa.md) · *ft*
+- [I scream, you scream, the Danes all scream for cream-filled fastelavnsboller](9ac36e9c-78ef-4911-98c7-ee28c2b1f1cf.md) · *ft*
 - [LNG demand to surge 50% by 2040 in clean-fuel transition, forecasts Shell](e3d2ad34-0a3a-4db8-84d7-bb1efaa97cf8.md) · *markets*
 - [The Conservatives have been unwitting handmaidens to statism](33087ae2-bb1e-45e2-b123-3acc196d4b3e.md) · *ft*
 - [A flawed vote in Pakistan](e55c636e-1428-4eda-86d7-c3e78b4fd225.md) · *ft-view*
@@ -92,10 +96,12 @@
 - [The Fed is needlessly delaying rate cuts](51415fa1-b0c5-4bca-9c05-9fe79d05ccb9.md) · *ft*
 - [US Porsche, Bentley and Audi imports held up over banned Chinese part](ab63cc9b-1c57-43d0-89c2-8f63e5c06eba.md) · *ft*
 - [Meet me in the bathroom 🚽](39fa2214-f710-4f27-ad83-94e6e620d95a.md) · *ft*
+- [The easy elegance of The Esthe](c1153736-c838-41aa-b79c-eea3e8cfb0f6.md) · *ft*
 - [Marx in London!, Scottish Opera review — puts the slapstick into socialism](1bf601f2-bb43-4654-b888-be79d8a672cf.md) · *ft*
 - [Palestinian Authority runs low on funds as Israel withholds cash](dbee2202-8064-48b9-991f-35b15eedbec4.md) · *ft*
 - [Lebanese and Israelis killed in cross-border fire](c9d4a868-9214-4d67-ada7-8667770459ff.md) · *ft*
 - [Even 50 basis points counts as progress for beleaguered Lyft](709bf1ae-cade-4a7c-adc9-624c06ee4ac7.md) · *lex* (technology)
+- [It’s not me, it’s you: gig workers send Valentine’s message to employers](7484b450-659b-4ae0-bc18-c3b50b06e3a3.md) · *ft*
 - [Hot property: five homes for sale in Lisbon](7664da9d-408b-4714-a963-5227e80528d0.md) · *ft*
 - [NatWest poised to confirm Paul Thwaite as chief executive](e0a738b9-4908-4211-bcd1-4e9097379ba6.md) · *ft*
 - [Israel warns that hostage deal impossible unless Hamas changes stance](5a84dad6-4c32-4c22-8f5a-e4b8c4feb02a.md) · *ft*

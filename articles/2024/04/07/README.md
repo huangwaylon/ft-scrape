@@ -1,6 +1,6 @@
 # 2024-04-07
 
-55 articles · [April 2024](../README.md)
+57 articles · [April 2024](../README.md)
 
 - [Aukus weighs expanding security pact to deter China in Indo-Pacific](bd94b87a-0395-420b-a35c-909b1762650a.md) · *ft*
 - [Transcript: Swamp Notes — Inside Trump’s new inner circle](4398d28b-16f4-44c9-9ead-403c9b7a8f85.md) · *ft*
@@ -42,8 +42,10 @@
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](3ecc3d1a-e170-4f5f-986e-959b63b56b97.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](3f043029-68c8-4264-8a4e-f5c9070f5884.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](68293977-72b8-482c-9ad7-0b1586697246.md) · *ft*
+- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](6895fa95-da30-4b97-99e9-05ca9cfcc0e5.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](75e4b62d-5f3f-415d-973c-06ea66c90122.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](7bba16a3-18d8-4481-8676-066453264ced.md) · *ft*
+- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](892c3b75-8900-4e85-9516-6aa7cc8219a7.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](906ba09a-7d4c-488e-98ee-bc44b2791f64.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](96e60c48-5a0a-4168-a484-c1867f98ee57.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](9ac52dd5-ba32-4e33-97fd-59a61bede8f0.md) · *ft*

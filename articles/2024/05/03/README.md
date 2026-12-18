@@ -1,23 +1,52 @@
 # 2024-05-03
 
-19 articles · [May 2024](../README.md)
+48 articles · [May 2024](../README.md)
 
+- [GIP and CPP near $5bn deal for utility group Allete](f5bcc266-8ee4-4b21-842c-6cc0d2c678e0.md) · *ft*
 - [Swimmers warned not to swim in UK rivers due to sewage discharges](0366ab00-aa5d-4faa-9df2-5197ac5c4af4.md) · *ft*
 - [Japan used $59bn to prop up the yen but consumers may still cut back](a22643db-1e86-421b-acc1-5332bc99415d.md) · *markets*
+- [Four start-ups lead China’s race to match OpenAI’s ChatGPT](4e6676c8-eaf9-4d4a-a3dc-71a09b220bf8.md) · *technology*
+- [The murky moves behind the yen](3596be40-bc52-47b7-be05-611a1f29f6d3.md) · *ft*
+- [The changing picture of disease: living longer may not mean living healthier](18aec512-1036-4a9e-8dcb-605890c6ae2a.md) · *ft*
 - [The lesson of Loki? Trade less](77698939-0131-41e8-8c4d-a89570a8540e.md) · *markets*
 - [South African watchdog says it will have last word on BHP bid for Anglo American](910c0603-7c2b-430b-acd8-ce00f32878c9.md) · *ft*
 - [Who wants to be a millionaire?](94be6229-e936-451a-96ec-d70273577524.md) · *ft*
 - [TikTok ban will accelerate the ‘splinternet’](026203d1-7af2-44d0-9812-c5951a86a550.md) · *lex* (technology)
+- [Opec collusion claim sends tremor through US shale oil patch](6a22b7e8-f917-43c8-a046-a99da2377817.md) · *markets*
+- [Botched launch of UK’s largest indoor arena hits bum note for Manchester](45433d9d-2222-4418-99d2-9361f33ade6d.md) · *ft*
 - [It takes two: designers talk about their muses](6e29ab46-5043-43b9-886f-e48f98fdff42.md) · *ft*
 - [Beauty billionaires pass the baton](76efef88-11b5-40d9-83c7-774aceb292b7.md) · *ft*
+- [Is remote work good for women?](c5152d3e-edfd-4713-847e-f442343050f4.md) · *ft*
+- [Can you afford to retire early?](e537b9f8-078e-4fbf-b16a-e6580ea3f9d3.md) · *ft*
+- [US High School Economics class: Music and sports fans told: brace for a summer of ticket scams](57945d9c-7fc1-4f5c-be27-c36580dfe713.md) · *ft*
+- [Code thread – the new language of art](d40709f0-07cb-49e1-9716-fc64e956f86a.md) · *ft*
 - [Yinka Ilori introduces the HTSI guest edit](4bd39f28-92ab-4fb3-8232-57f2c1372bf7.md) · *ft*
+- [Diageo appoints new finance chief following turbulent period](ceb5560d-0ffd-4f88-93a6-0f76a680403c.md) · *ft*
 - [Ask Shrimsley: what does ‘mansplaining’ mean these days?](7f9908a0-357a-4c65-93ad-a0ff40067837.md) · *ft*
+- [Tremblant conversion marks growing hedge fund interest in ETFs](efc7c54f-7ec2-4831-b436-8437d65ba6f4.md) · *markets*
+- [FTAV’s Friday charts quiz (easy edition)](ca97fa50-f981-44f9-8248-a6f8988054a1.md) · *alphaville*
+- [Craft comes out of the shadows](5e006d67-809b-49f8-8126-f9ed02a02c53.md) · *ft*
+- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](363e70ff-e0e4-4a3a-b985-c5d5026f7ac1.md) · *ft*
+- [UK government’s climate action plan is unlawful, High Court rules](f57e608b-f230-44c9-97f8-44c5c60f3ccb.md) · *ft*
 - [Biting class satire in the films of Lindsay Anderson](b96b5df1-e44b-4db9-8ed9-3ef98ca0c60b.md) · *ft*
 - [The Great Divide by Cristina Henríquez — alienated in Panama](5e518480-cca2-4bb2-90af-7dec443cf65d.md) · *ft*
 - [The big banks still backing coal](a7a03fcd-345b-47fa-a294-f15189c74b60.md) · *markets*
+- [Marine Le Pen grows wary of ‘crazy’ German far right](69225eb2-4fa2-448d-bc62-a4d7a7eccfee.md) · *ft*
 - [Conservative Ben Houchen holds on as mayor in key Tees Valley race](48632986-26b4-431f-911b-7ff3f3777a7d.md) · *ft*
 - [Cryptofinance: Stablecoins encroach on shadow banking system](7494fae3-0809-4406-9193-75ae6d9a6630.md) · *markets*
+- [FT Weekend Quiz: Love Island, David Dinkins and Christopher Jones](1d37aa94-6af7-452e-ab1e-9e7831f3326d.md) · *ft*
+- [FT Weekend Magazine Crossword Number 689](6ee85a36-ed48-49c6-b550-3a8f90ec6366.md) · *ft*
+- [Germany denounces Russia for cyber attack on Olaf Scholz’s party](6946fb91-df7e-43c4-a84a-3bee0dcf4a13.md) · *technology*
 - [US stocks rally as cooling labour market boosts rate cut hopes](fad96dd0-7064-4a74-bffb-e74b9b28ac09.md) · *markets* (equities)
+- [Anger over Gaza clouds Labour’s local election wins](32fc13d1-2ae4-45a7-b950-ad2325bcbe14.md) · *ft*
+- [Kenya brings in emergency measures to combat ‘unprecedented’ floods](7d37a457-a939-4a14-a340-b9e357347a0d.md) · *ft*
+- [Former Merrill Lynch banker named in Segantii Capital insider dealing case](be4d1b62-68c2-41c0-bb44-5a46dff962a6.md) · *markets*
+- [Bird flu outbreak in US cattle sparks fears over next global health crisis](d0a59da5-2a86-4736-bc8f-ab3c3b5ad74a.md) · *markets*
+- [Have you sold your property ‘off market’?](6c9c4ace-bddb-41fd-9ada-197230d7aa7d.md) · *ft*
 - [The mixed scorecard of HSBC’s Mark Tucker](55524dfc-19e7-4f66-a94d-f944e80fdb09.md) · *ft*
 - [Why growing alpine plants is a mountain to climb](3dca872b-3341-4e6e-92da-52764b246b9a.md) · *ft*
+- [Letter: When the Starman cometh](bdf57e59-aba0-4f81-ae5c-872bbcd3c9ec.md) · *ft*
+- [Letter: Kindness, an ethical norm](3cb909e3-8938-41e5-9d5d-ad2630bc540a.md) · *ft*
+- [Letter: AI spending channels JFK’s space race speech](c199af48-339e-4cfc-aef2-f27c341bacbb.md) · *ft*
+- [Pension savers warned of new tax-free lump sum cap](c4621b28-3449-4f1a-858b-ce8c3c7a54b6.md) · *ft*
 - [FT Crossword: Number 17,726](a86ea7b8-d13c-41da-97e4-39b571983bc9.md) · *ft*

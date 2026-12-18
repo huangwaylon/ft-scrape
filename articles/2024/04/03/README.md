@@ -1,6 +1,6 @@
 # 2024-04-03
 
-102 articles · [April 2024](../README.md)
+126 articles · [April 2024](../README.md)
 
 - [Letter: Let down by the theatre of the House of Commons](a3d4c58e-8f91-4551-83a2-4bc56a408769.md) · *ft*
 - [Letter: Vienna was at the centre of global crisis once before](b163b23b-9c13-45b8-b710-b165da11bbde.md) · *ft*
@@ -12,14 +12,20 @@
 - [Letter: Afghan human rights deserve our attention too](3ef04032-f0d8-4797-af4c-c94d0ac89de2.md) · *ft*
 - [Transcript: What can I do when my employees are afraid to speak up?](06c37d7c-781d-4cfd-9c6d-d5f1018447e9.md) · *ft*
 - [Joe Biden says Israel ‘has not done enough’ to protect aid workers and civilians in Gaza](d2887633-93b8-4e63-a2d6-93aac09d4592.md) · *ft*
+- [In charts: Narendra Modi’s welfare ‘freebies’ offer an election boost](dc053d10-5caa-4684-b5fb-01eb88c7d1eb.md) · *ft*
 - [Walt Disney’s Bob Iger wins support ahead of AGM showdown with Nelson Peltz](b512bb1d-e3c3-4176-a416-a68d14177759.md) · *ft*
+- [Taiwan hit by strongest earthquake since 1999](88c6df93-b657-4917-a847-bd77cb02ccdc.md) · *ft*
 - [Slow Cycling in South Africa](38e5e501-e027-4691-a2d0-30b714c04c68.md) · *ft*
+- [Germany’s largest sports retailer doubles down on physical stores](aa200f48-d088-4abe-b0f1-d215134c033f.md) · *ft*
 - [Can Africa one day help feed the world’s growing population?](99958fff-8f69-42ca-b90b-5e2e2677845b.md) · *markets*
 - [Shoplifting, self-checkout and the limits of AI](dc1799b8-3a21-4c58-a686-9c6a409f2de0.md) · *technology*
 - [Business worries EU directive on consumer protection will leave them exposed](1a53936a-de0d-4ca0-9561-84e35bf4fb0f.md) · *ft*
 - [US local news swamped by ‘pink slime’ as political influence ramps up](ce6f8b43-8b0f-4081-a13c-47e58640253e.md) · *technology*
 - [Can Rishi Sunak stage the biggest electoral comeback in decades?](54068dcd-925c-48d3-bb7b-3c947ba20cb6.md) · *ft*
 - [Lawmakers propose sanctions on US index funds investing in China](f8c51719-0dcc-4a34-9272-381584d60d6a.md) · *markets*
+- [The trouble with children’s clothing](a3d54815-33d8-4147-bee9-225448e2f71c.md) · *ft*
+- [Markets bet strength of US economy will limit scale of Fed rate cuts](d5ea31c5-36f6-449e-aa2b-2eea391fc5d9.md) · *ft*
+- [The Copenhagen canalside hotel on a mission to bring people together](ac267d27-253e-428e-a2c5-8aac142ecf39.md) · *ft*
 - [The great European banks recovery cannot last](b266e041-6b4c-4207-8b8e-3b18dedb0d81.md) · *equities*
 - [The explosive evolutionary tactics of snakes](c3f8591c-9834-4398-9cb8-72a6a86b7b27.md) · *ft*
 - [Club-night founder Natasha Slater’s insider guide to Milan after dark](54a18ac2-9c76-450c-82e7-214cf7bf0df0.md) · *ft*
@@ -27,23 +33,28 @@
 - [CVC accused of ignoring Kenyan co-operatives in tea estates sale](4d858b66-2321-46bd-a2e5-e99a21865f99.md) · *markets*
 - [Transcript: Thames Water hits the gutter](30c6c006-2fa7-470d-ab46-561b096d69a9.md) · *ft*
 - [Southern growth spurt creates two-speed eurozone economy](134b686d-1fe9-4dff-90d7-acc257ed672a.md) · *ft*
+- [Can I claim against my accountant for fees to HMRC?](7aa7231d-014b-4f95-81cf-b4a84bfafa5b.md) · *ft*
 - [Dividends outstrip cash flows at Blackstone’s flagship property fund](3b710a02-f5e0-4e21-bda4-58c7b88dd31b.md) · *markets*
 - [Fragile alliance — is Nato still up for the fight?](e2429a1f-ca3e-4d97-b08c-80bdea18b47f.md) · *ft*
 - [Thames Water hits the gutter](317b09f3-d4b2-43b7-8f58-a075d25dad85.md) · *ft*
 - [Venture capital reckons with the end of ‘megafund’ era](db1f795d-05c9-4623-9578-29ab2d263346.md) · *markets* (technology)
 - [Transcript: A surprising winner in the US-China chip wars](07c7d547-3380-4117-9b79-246bc5ac7ab9.md) · *ft*
+- [Productivity hacks — an Amy Hwang cartoon](b03c0446-e5b5-431e-9232-af4eaae1e3da.md) · *ft*
 - [Where Tesla departs from the Mag 7](2f409393-accf-4577-8ef9-35e917e58bda.md) · *unhedged*
 - [Mark Rutte’s Nato leadership bid marches on](8f95d7a0-5fd0-4806-871f-b9485d3a38fb.md) · *ft*
 - [FTAV’s further reading](4cf34000-7066-40e9-acbc-061c06446978.md) · *alphaville*
+- [The 2010 squeeze on resurgent Liberal Democrats tells a cautionary tale](eaa60f9d-bbe2-4a8d-bf40-011394ccd3f6.md) · *ft*
 - [Taiwan quake is a reminder of seismic risk to global chip supply](f414ef82-2298-4611-a202-9af42fbf644f.md) · *lex* (technology)
 - [The Jungle Book, Manchester review — Rudyard Kipling’s fables brought to spiky life](50638ca9-e9b0-41be-9108-f39185794703.md) · *ft*
 - [Eurozone inflation falls to 2.4% in March](427578a6-27dd-4cca-90e8-e290e21439f4.md) · *ft*
 - [Momo goes vertical](8a24676e-a8af-44d8-8785-ba1b05d3da02.md) · *alphaville* (markets, equities)
 - [Stanley Tucci presents ‘the good pan’](245bdd6d-c80d-45cf-9309-3a000845de8c.md) · *ft*
+- [Royal Mail proposes to halve second-class deliveries](8041ecba-4c26-4753-bf2e-a272c1b71eb9.md) · *ft*
 - [Tottenham Hotspur in talks to raise ‘significant capital’](942cbb6c-1334-484a-9aa6-abb1150bbb6d.md) · *ft*
 - [Endeavor’s deal is a fitting end to a sorry show](d862f076-d0cc-4fba-b093-39c5e69e187a.md) · *lex*
 - [Power of Sail, Menier Chocolate Factory, London review — hate-speech drama hits hot-button topics](c0363115-9e64-472b-9234-c1ad43efc4da.md) · *ft*
 - [The Divine Mrs S, Hampstead Theatre, London review — entertaining portrait of an actress ahead of her time](7bd17426-c493-4ee5-b1ab-cdaee97d6908.md) · *ft*
+- [Brian Cox gives a magnetic performance in Long Day’s Journey into Night — review](bcf4484a-5200-4961-ac12-1e0138518f89.md) · *ft*
 - [Abortion could be Trump’s Waterloo](474af1ea-28e7-43d4-850d-310d37c3a000.md) · *ft*
 - [Toshiko Takaezu, Noguchi Museum review — sculptures of rich absences and colourful presences](afd2d8a8-64a8-4248-a7c7-0c8b3c1a8ab4.md) · *ft*
 - [Is synthetic natural gas any better than the real thing?](8b258277-a8e6-4c99-935f-7788310e7486.md) · *markets*
@@ -52,21 +63,27 @@
 - [‘Don’t knows’ will not save the Conservatives](d254eedf-96fc-4d5a-a673-3ba34bf91f63.md) · *ft*
 - [Why Russian intelligence dismissed US warnings of terror threat](43812009-f7fc-4ddb-85d9-04d8165c7dd1.md) · *ft*
 - [Gold hits new high as investors seek hedge against stubborn inflation](fa1b68ab-5b4e-4574-ba4e-224dcf9cc189.md) · *markets*
+- [Tesla scouts sites for $3bn India car plant in boost for Modi](e9cbf92f-17f9-439a-ab7f-80fd8b589472.md) · *ft*
 - [Swiss private banker charged with stealing dirty money from own client](ab72b82a-2d8f-446b-ae23-dd6bb92148c6.md) · *ft*
+- [Open Roads game review — absorbing story of family secrets](ee8d6922-b8e3-42cd-b7e0-2e3710a4693b.md) · *ft*
 - [One in five people in England awaiting NHS care, ONS data shows](05beec21-d51e-4f33-93c9-5d7ab629f6bd.md) · *ft*
 - [Do not blame London for this latest stock market departure](fcfdd495-303c-46ad-9d3d-7138ac6ccfbe.md) · *equities*
 - [The Lex Newsletter: Welcome back](604bbff2-804a-4ff2-b040-99804f2d2846.md) · *lex*
 - [To save the oceans, start eating ‘naked clams’](d670f37a-2f66-4191-a6ce-770e35746613.md) · *ft*
 - [‘No trust’ in Israeli probe into killings of Gaza food charity workers, says aid chief](f0d9584a-a051-43b3-920e-770007e11d9b.md) · *ft*
+- [Bob Iger defeats Nelson Peltz by wide margin in Disney board clash](e16dda03-f976-43b0-a8cf-c2ecb0185694.md) · *ft*
 - [Tory ‘red wall’ seats under threat](769fed97-2a0d-4275-bfd7-94c64459ef64.md) · *ft*
 - [James by Percival Everett — a master at the peak of his powers](e782c372-b6ae-4f60-b405-7395b28d2f30.md) · *ft*
 - [Kirill Gerstein: Music in Time of War album review — high-class performances](48ca6a12-4ad2-467c-a3cc-a1e39d81409d.md) · *ft*
 - [Bridge: Ambitious slam looks set to fail on 4-0 trump break: perfect timing is required](2b4df238-248f-4a14-b1ff-dc6d3b04bc1d.md) · *ft*
 - [Setchu, Savile Row and the origami suit](f33a504c-d9e9-490d-8993-5eef7b1dda05.md) · *ft*
+- [Federal Reserve’s inflation fight is ‘not done’, says Jay Powell](cbf0abd7-863a-40c7-94b3-d9db37469073.md) · *ft*
+- [Strategies for coping with holiday email deluge](6702b4e9-7b90-4092-a2f5-c809b48a3d4b.md) · *ft*
 - [Lars Windhorst threatened with jail over showjumping business dispute](dc7ff937-6d9d-4a61-a456-40a24557e3a1.md) · *ft*
 - [Jane Weaver: Love In Constant Spectacle album review — psychedelia meets electro-folk meets romantic indie](0128a49e-bfc5-4e9f-a62d-ba46e932ed24.md) · *ft*
 - [We must mind the maths gap for women](544dbc2b-b3ff-4c2e-bc8f-87c81e531016.md) · *ft*
 - [America’s robust national economy hides its weak spots](ee9f5cf7-bd84-41f1-b1dd-4f031b0a2ec8.md) · *ft-view*
+- [MPs consider sanctions against former Post Office chief over Horizon scandal](b7064684-558a-4686-9b42-b8e2eb1af83e.md) · *ft*
 - [Labour calls for legal advice on Israel’s conduct in Gaza to be published](c940b6b9-5241-450d-b516-e792809fe833.md) · *ft*
 - [Google considers charging for AI-powered search in big change to business model](2f4bfeb4-6579-4819-9f5f-b3a46ff59ed1.md) · *technology*
 - [Transcript: Tory ‘red wall’ seats under threat](2cebe025-a5cc-4733-a1c9-ce8971da40ad.md) · *ft*
@@ -77,7 +94,10 @@
 - [Goldman Sachs’s UK gender pay gap widest in six years](112d86f7-5c18-491d-bc25-ec8419edb889.md) · *ft*
 - [FT Crossword: Number 17,699](4080934a-a670-479a-85c3-645f90815280.md) · *ft*
 - [Japan’s start-up spirit awakens](a3c4b789-d40d-4f50-a0fb-8f8b9d76340a.md) · *ft*
+- [South Korean virtual reality fishing game reels in 1mn users](ddd6c9d5-012c-4650-be30-2d9da5f8cea9.md) · *technology*
+- [How Singapore became Asia’s go-to hub for start-ups](6e67b720-2397-423c-b1cc-765faa774d66.md) · *technology*
 - [Zypp Electric rides India’s growing EV market to top FT ranking](c6496b3f-cd57-4d4d-9be2-97f754bedcb4.md) · *ft*
+- [Asia-Pacific start-ups adapt to drop in VC funding](a081feb6-467b-4e6f-b8cf-268f7546033e.md) · *technology*
 - [Tokyo in talks with Manila over sending troops to the Philippines](2bf4cb90-bc86-4db2-a0d5-21973f7b2765.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](018da7de-d268-4145-977c-1f9a6d0717a7.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](07cdea09-6956-494d-bbbc-9fae9b918ec4.md) · *ft*
@@ -89,18 +109,22 @@
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](5aac146b-bb01-404c-bb63-c94da29ca13b.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](6468a528-771a-491c-9593-cd287ed68d6a.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](6f133ec1-f58f-48c8-852b-f16144ff2c99.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](79eb9fcf-73fd-46f7-8599-75eec60db8ac.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](7da6dfff-8d6e-40fd-b1fe-d3d9f1cda86e.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](7dc2988e-dbee-4dc9-aab2-57a4464945ae.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](865df161-53fc-4e28-b383-999428800c6c.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](a5b5dcde-a36b-40f5-bc44-ec7b35b5aa04.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](ad82909d-ee07-4f9a-b5fa-ecd2c75cdb3e.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](ade51f43-e813-4de3-b08b-72603c0dbe8d.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](aef093aa-0add-4d9b-92b7-df6d4aec7684.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](afe232ad-3459-4550-8755-1d3f3de37733.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](b4bea1e4-8b90-46d3-993d-b5019574663c.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](c2f02cb2-73fa-4134-95b3-9204d8b27a78.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](c75995c5-fa57-498a-beaa-083a704417eb.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](cf64836c-64d7-4e1c-af80-940eca9f8733.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](d1a9be41-fe00-49dc-8b2b-0d17b929d810.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](e6656a4d-b533-4cd0-b19d-6be45d489e69.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](eb3135be-d0ae-477a-b350-57304c578eef.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](ee076df0-2a10-49cb-94b0-c9e124343254.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](fc8af7f1-5a04-4fb6-ad0f-d3d6fa7cb378.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](fd7eb5fc-1983-42bf-b59c-633fd558e38d.md) · *ft*

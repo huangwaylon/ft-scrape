@@ -1,6 +1,6 @@
 # 2024-03-18
 
-143 articles · [March 2024](../README.md)
+147 articles · [March 2024](../README.md)
 
 - [Rishi Sunak to promise help for Britain’s small businesses in effort to woo voters](2728fe93-1278-4391-9643-57f7bfb23392.md) · *ft*
 - [Restore tax-free shopping for visitors to the UK, urges tourist industry](a359e701-6453-4d9d-9dc3-ba7ca1e5658c.md) · *ft*
@@ -127,8 +127,12 @@
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](709b4b2d-06a0-4489-bb59-e933ec6d7287.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](73e3d58c-b9c6-48db-b866-dff0272db3c6.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](74e1550a-7c91-42da-b651-651894330f3b.md) · *ft*
+- [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](79b43c86-45e9-4ce4-bef4-6d07cb226061.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](870ec716-b45f-465b-824b-9067d7ddf1de.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](893e155e-1a0f-4801-8374-8b58ce36a2ba.md) · *ft*
+- [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](93f02890-da1d-4f0c-9137-4393b580dbd2.md) · *ft*
+- [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](97f220be-e785-435e-9ee3-37458b8d134d.md) · *ft*
+- [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](9aa7a8da-5c5e-44e4-9e7f-b76f642ecb11.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](a2ea466a-c8ee-4f5b-a4d9-e9f9f8cc4e03.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](a94f3182-f28e-44d3-90dc-a535808b1c4d.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](ae90e7cb-bded-45fa-b26c-00e16c4434b0.md) · *ft*

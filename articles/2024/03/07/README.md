@@ -1,6 +1,6 @@
 # 2024-03-07
 
-160 articles · [March 2024](../README.md)
+163 articles · [March 2024](../README.md)
 
 - [Letter: Forget executive pay, let’s see companies run better](0b8f863c-485e-4053-a535-62dc87b6b6d9.md) · *ft*
 - [Biden-Trump rematch as Haley drops out of GOP race](900fe39d-7715-44d4-92b3-c084fbebfdd5.md) · *ft*
@@ -123,6 +123,7 @@
 - [Inside the traders’ black box](677b2015-fddf-4538-acf1-d27b18976ec6.md) · *ft*
 - [Jeremy Hunt pulls £200mn from councils after clawing back house sale funds](79d479fe-7ab1-4f5c-83f6-cbeb9e2e8843.md) · *ft*
 - [Labour disputes Treasury analysis claiming private equity tax raid could cost £3.3bn](e4bd29e9-96c8-4df9-8947-cb89557af985.md) · *markets*
+- [FirstFT: The main takeaways from Biden’s State of the Union speech](84582061-441b-4f40-85fe-bc718888d090.md) · *ft*
 - [Transcript: Inside the traders’ black box](2ed91dc8-5e13-4dba-a9bb-5004a31e671c.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](05bbddcc-77c1-43da-95e1-d5b4cdb2a8e6.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](08506f7a-818c-4c0e-aa84-01505de4d8bb.md) · *ft*
@@ -137,12 +138,14 @@
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](470b5237-b329-45df-8f43-940cb49d3395.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](48f5e0bc-8479-4af4-a367-4b53ed8694cd.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](4d04bb88-4444-4bf5-a9e5-2a15544a09fa.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](5d30edd0-8310-4541-b46f-4d01ad8f6d24.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](69c3e91e-b111-49f6-ac07-ae6306430123.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](6d17c16e-b574-4efe-b1de-1d6a15fad07f.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](79481073-b602-4a21-98be-05fc6a963422.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](7b2d4939-6fa4-488f-b56b-9740b50e51c5.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](7e62f09b-b18e-4e0d-ba72-9ac33161fc19.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](807cf161-d260-4f45-bfb7-3f8437a9abcb.md) · *ft*
+- [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](842f65e9-d395-465b-af0f-5ea7260ca690.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](857d3d0b-76cd-4112-a367-de31a00ce6b0.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](8cb000e8-448a-4c74-8e9e-1143407b1674.md) · *ft*
 - [News updates from March 8: US adds 275,000 jobs in February; Bitcoin and gold touch new highs](8db95a0a-68e1-4b4a-9dd0-81ba5bf57e47.md) · *ft*

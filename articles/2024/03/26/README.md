@@ -1,27 +1,32 @@
 # 2024-03-26
 
-117 articles · [March 2024](../README.md)
+139 articles · [March 2024](../README.md)
 
+- [Letter: CEO offers to take a look at his lordship’s heat pump](48af74d2-8654-4e29-bbdd-3b1b36d882f5.md) · *ft*
 - [China’s zombie car plant problem](f1976615-370c-46bf-8919-17a26e03a11d.md) · *ft*
 - [UK pension rules risk ‘finishing off’ remaining defined-benefit plans, MPs warn](a0d5a69e-8b56-44ea-9ba8-0bcc71122113.md) · *ft*
 - [Letter: Last Tube home ruse backfires on the Tories](0ade9ab1-1a99-457b-a306-7fbb8aa6e359.md) · *ft*
 - [Letter: How advocates for climate action can hurt their cause](2c42f5c0-affb-48f2-b211-979e1ed62544.md) · *ft*
 - [Letter: Don’t make African farmers bear the brunt of EU green policies](e5f601aa-fc25-4603-9641-b0139e97b9d5.md) · *ft*
+- [Who gains from India’s endless election?](280e7d9a-f9a2-41e8-8796-2f4ace8a4c64.md) · *ft*
 - [Japan relaxes defence export rules to allow sales of new fighter jet](2463b935-f1f6-4b9f-827f-70c95dad4e03.md) · *ft*
 - [Isa season: how to build tax-free wealth](ee001850-8640-4683-ac30-947865b06a6d.md) · *ft*
 - [AI is accelerating the energy transition, say industry leaders](07671f2e-d7b4-4f94-836c-eb0be9f6b605.md) · *technology*
 - [Six ways to improve your posture](79e63899-6a44-4d3e-a07e-1af70370b67f.md) · *ft*
 - [The spring trends to know now](14cb609e-fa31-46eb-9906-27ba58ae3b5c.md) · *ft*
 - [Join youth talks on AI](9044cbfc-102a-4c0c-9c74-ccdda03ddbbf.md) · *technology*
+- [Barbarians at the toll road](20b14ae6-5c26-42ad-910e-00d4e63db32e.md) · *ft*
 - [Rishi Sunak’s greatest liability is his deluded party](88fbf5c4-828e-4552-948e-951475cf626c.md) · *ft*
 - [Academics express confidence that they and AI can work together](c4b45048-994d-4ed5-b0d2-cd085a81f6cd.md) · *technology*
 - [Franco-Polish curbs on Ukrainian imports risk extending war, Kyiv says](2d921094-e3cf-4a44-b66d-07a797c15e40.md) · *ft*
 - [New York uncorked: Manhattan’s coolest wine stores](896dd28e-6d33-4b9a-b854-1427ddc58351.md) · *ft*
+- [The Trump machine: the inner circle preparing for a second term](8aa2d8c1-cc3a-46fe-9145-53d05b19a50d.md) · *ft*
 - [Law firm conflicts ‘permeated FTX’s bankruptcy’, professors allege](ea70fa4e-3f63-422c-8f6e-142a6cac62b0.md) · *markets*
 - [Bond giant Pimco favours gilts over US Treasuries amid inflationary pressure](67fcf3cf-93b0-4ecf-a7f1-33f408944561.md) · *markets*
 - [How Republicans learnt to love bigger government](b17c31d4-8da3-42c9-8c8a-7e06dad9cf15.md) · *ft*
 - [Five stylish people who do glamour on their own terms](83988e39-735b-476e-82a5-ddac068ee961.md) · *ft*
 - [Jazz musician Daniel Casimir: ‘I’m not setting out to be an activist but it has become that way’](c4de88f2-69f8-439a-a591-ac4c49f04e92.md) · *ft*
+- [‘Starkly fraudulent’ Scottish scheme revealed in crypto laundering case](71693f9e-d0c6-400b-a0f2-49a73d6aa2cd.md) · *markets*
 - [Marc Jacobs — master of reinvention](0ef87a39-8202-4b98-b852-a5f8ce97e42f.md) · *ft*
 - [‘Humanoid’ robot wave signals change on the production line](613cb2c6-7067-413f-a3cf-747519b407c2.md) · *technology*
 - [The Art of Fashion: the Individuality issue](fb101e1c-2e25-47d9-8784-bffce01e59ff.md) · *ft*
@@ -49,6 +54,7 @@
 - [A ‘critical year’ for the UK’s carbon capture ambitions](ad373118-b2e5-4c1d-b40b-d16a45bb316c.md) · *markets*
 - [Boeing chief must have engineering background, Emirates boss says](fcacc767-5f05-414e-bebc-61c737764e7b.md) · *ft*
 - [Bertelsmann would consider deal to expand music business BMG, says chief](72edcfbc-43eb-428f-888d-56b5893259df.md) · *ft*
+- [An interesting disconnect in US rate-cut expectations](3ced57df-1130-496c-a128-c3261f57b923.md) · *ft*
 - [Donald Trump has $4.6bn stake in social media group after market debut](99f713a5-71fa-4a28-b1ee-5b6f8998887e.md) · *equities*
 - [UK mobile merger must ring in changes for troubled sector](c1811185-45f9-4eef-85cb-7bbb012a104c.md) · *lex*
 - [Donald Trump gets a cash reprieve — and a new court date](c1abe774-f7e8-4762-9fd6-d8e74f2732b0.md) · *ft*
@@ -74,10 +80,14 @@
 - [Alert: Alphaville LLC issues new research report on Trump Media](3aea4ffd-7af3-440b-acaa-43cc7cc3c401.md) · *alphaville* (markets, equities)
 - [JPMorgan chief Jamie Dimon had White House lunch with Kamala Harris](585b3162-77bc-4b21-addc-bf88c5606b16.md) · *ft*
 - [UK borders watchdog says visa regime put care workers at risk](70b595be-e189-44d2-ae2a-38564ec8d07f.md) · *ft*
+- [Rishi Sunak promises ‘careful’ crackdown in wake of China cyber attacks](4152359a-ec25-425e-aa1d-505f9a8d148d.md) · *technology*
 - [UN expert says Israel committing genocide in Gaza](1490e393-6c09-49d4-9e67-794d8acc6c3a.md) · *ft*
 - [Abortion pill access seems likely to withstand scrutiny from US Supreme Court](cb1834b2-5ab8-44df-9312-d2c169901333.md) · *ft*
+- [International Paper’s takeover move raises possibility of bidding war for DS Smith](4d9b1198-4fc2-413f-a367-7886d17fa120.md) · *ft*
 - [The great British bargain show](f45dd0ab-4663-4648-9b6e-92c54717638c.md) · *markets* (equities)
+- [Donald Trump issued with gag order in New York ‘hush money’ case](5d9196f3-b55c-4a9e-b190-33a5950ccfb0.md) · *ft*
 - [SEC seeks $2bn from Ripple Labs over sales of crypto tokens](601a2368-3ea4-437a-8916-95a5788b1c3c.md) · *markets*
+- [China megaport builder hits back as Peru moves to scrap exclusivity deal](58bc4e62-c42f-4121-bba3-4607ab53a78e.md) · *ft*
 - [Robert Kennedy Jr picks lawyer Nicole Shanahan as running mate](2f2e2420-fc0d-4b2f-a256-9ce57cd1c2b4.md) · *ft*
 - [Transcript: The great British bargain show](a293277d-7701-4d4f-914b-de3b3a008463.md) · *ft*
 - [Crypto group Copper served sushi off partially clad models](eba0ea5b-9d63-4324-9565-943549f38afd.md) · *markets*
@@ -90,15 +100,26 @@
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](031d8344-60bc-4b20-b5bd-0e0deb9791e6.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](03c00d5f-a4fb-4306-b764-fb99b91d6b39.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](186b3523-69ae-4e09-bd1f-a939cea0a57b.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](1ff38458-06b6-4979-974f-14afeb0729e9.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](20b729ed-842a-4adf-8f7a-ed059ec1eb1f.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](210a9feb-0ab9-40d0-9cf6-06cd98c5f8b1.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](222a59d7-b674-4f03-a565-fe8004c678ed.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](285fd2c5-de8b-4199-b30d-a93d346d355b.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](306fa5bb-2df2-4b90-a264-d3f764841071.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](347b783c-1484-4a50-a5fd-46c255fdcdf4.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](365f3e0d-a9e2-4cff-93ad-5032a82112ca.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](39668dd1-3bf7-41d1-8263-cc71f538461a.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](3fc3735a-a765-4648-a12a-37a5f4b876de.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](3fc926b7-d4dc-44bf-b6c7-7ac706f3a405.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](43c56057-f314-43b6-807b-256d7f34f4c8.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](4d3f91fb-f2e3-486b-8ce5-454bcff742bf.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](53cc6b05-3704-48a3-92cc-9cb0df003c5a.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](5a6f75ed-7242-4e78-b78d-551e6633883e.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](5d29f6dc-457d-44f9-abe3-711ddc4c5c43.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](60eab389-b659-4c93-878f-ebcaef4f9420.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](64fab58b-0101-4dcf-a441-b0b35b86f33e.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](70f2f4b7-bf39-4c2b-a080-ba2e65299bc7.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](74525d35-1428-41fe-8eb9-0d0beabf53ad.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](746d10f8-e475-481d-a8b9-e068916fa8d6.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](752aa04d-38e6-43c4-9a2f-b8bc26bf080a.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](77ee64f0-5c7a-45d1-8c20-a8d40265f4a5.md) · *ft*
@@ -119,3 +140,4 @@
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](eb1288a7-a30d-42af-acc5-608b2fcfbf52.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](ed9ae8a9-b9fa-4bdb-bd36-ceaa38cae2e7.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](eeabc6e3-69c6-4cc9-a1d4-84d0ae9cbf0b.md) · *ft*
+- [NBC cuts ties with former Republican party chair Ronna McDaniel after backlash](2ffa8132-88df-4758-8287-56ebdb58331d.md) · *ft*

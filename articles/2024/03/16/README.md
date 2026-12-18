@@ -1,6 +1,6 @@
 # 2024-03-16
 
-32 articles · [March 2024](../README.md)
+34 articles · [March 2024](../README.md)
 
 - [FT Crossword: Polymath number 1,274](be38ff2a-9995-4cd4-9b22-3b40714198ac.md) · *ft*
 - [FT Crossword: Number 17,682](31eefc30-eafc-4dce-9db4-3eb18c825f12.md) · *ft*
@@ -29,8 +29,10 @@
 - [Private equity’s plan for rugby](aad6616c-26e1-4f17-8b48-7d0f89e6a43c.md) · *ft*
 - [‘Stretched’ US consumers start to pull back on spending](121ee349-e20b-4f15-a41a-a1a4d7564bb0.md) · *ft*
 - [Britain’s economic gloom has been overdone, says former UK Treasury official](ec550290-79b5-4396-a2bd-d2b50f5813fa.md) · *ft*
+- [Migrants and strongmen: the EU’s north Africa headache](53deb98e-f180-4c53-90a9-c8c0f617e622.md) · *ft*
 - [Record low US options skew shows investor confidence on stock market rally](7314c9c3-318e-4ed2-935b-1dbfcbe95860.md) · *equities*
 - [India fires starting gun for election campaigning in world’s largest democracy](9fe9f973-f190-40f0-a7d8-fbdff658e700.md) · *ft*
 - [Vaughan Gething wins Welsh Labour leadership contest](7ab2205a-b389-485d-8437-b322684fb910.md) · *ft*
+- [Europe faces €56bn Nato defence spending hole](99facdd9-bb1d-4ed3-93ef-d059acf4b0ce.md) · *ft*
 - [Politics class: Keir Starmer pledges free vote on legalising assisted dying in England](70b71b13-7d44-40cd-872f-f85c2514d26c.md) · *ft*
 - [Geography class: Marriage holds key to Japan’s falling births](6f28e003-6b68-40aa-8d1e-43546079f68f.md) · *ft*

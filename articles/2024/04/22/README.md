@@ -1,6 +1,6 @@
 # 2024-04-22
 
-90 articles · [April 2024](../README.md)
+116 articles · [April 2024](../README.md)
 
 - [Geography class: Dubai battles flood waters as historic storm causes chaos](46c7f948-48be-4fd8-bdd7-73627784ac4f.md) · *ft*
 - [Economics class: UK rental costs rise at record 9.2%](3c91d965-f4fb-47ed-9617-f2c4f97ec0d0.md) · *ft*
@@ -8,9 +8,12 @@
 - [Letter: Bond investors — don’t look a gift horse in the mouth](9bc73e11-0ab4-465b-aef5-f797f4297d50.md) · *ft*
 - [Letter: Regrets, misjudgments and spurned opportunities](337b9a6b-a6fe-4b08-a1f6-d933d9c82475.md) · *ft*
 - [Letter: Why announcing non-dom policy on the hoof is tricky](2fac068a-02c9-4a49-8831-342c8d68d7b4.md) · *ft*
+- [Heatwave-linked deaths in Europe reported up 30% over past 20 years](1430d8d5-9d2f-4cca-a39d-d68b368e1fcc.md) · *ft*
+- [Is South Korea’s economic miracle over?](b34e8bc8-9f78-45c8-a15b-3df9cdfd858f.md) · *technology*
 - [Business Book of the Year Award 2024: winners pick their favourites](7f553849-b7c7-4752-b329-69618b1881af.md) · *ft*
 - [Not another bloody awareness day. How about a Securing Revenue Day?](25a422cb-a74d-4d84-a593-7905859f0dae.md) · *ft*
 - [Letter: Bitcoin’s halving is a big gamble for its miners too](e90f3e1a-987d-4c0b-bbc5-224788a58fc6.md) · *ft*
+- [Spring cooking tips with chef Ayesha Nurdjaja](4d8e2a64-4254-430c-99cc-fd567e1c9b6c.md) · *ft*
 - [Tesla shareholders braced for worst results in 7 years](532c2065-3e6b-4d2a-85b6-e93d38bf2fa3.md) · *technology*
 - [Bridgepoint considers sale of Swedish drinks maker Vitamin Well](ef0a35e3-ae45-4d30-a3f2-d5ba7080d45b.md) · *markets*
 - [Baby Reindeer review — Netflix’s unsettling stalker drama makes for difficult viewing](ffe5cad7-f632-4755-afe1-64154d5db313.md) · *ft*
@@ -19,11 +22,15 @@
 - [Covid vaccine makers to clash in London over mRNA patent dispute](41d9ec34-4bea-445f-98f4-27a20b9f4445.md) · *ft*
 - [Best audio books: a Dickensian serial and a spellbinding history of women](fd7e45f3-7277-4363-9b68-c415049b8647.md) · *ft*
 - [Richard Spinrad: Climate disaster map does not align with political map](55358bf7-5dcc-4b54-9ad4-c8c0fdcc8e59.md) · *ft*
+- [Tories must stop ‘posturing’ if they are to win UK election, warns Andy Street](abb252de-c6e7-47b0-9260-e30cde91eee1.md) · *ft*
 - [UK biotech signs $1bn deal to develop liver disease drugs](3cd4fc3c-e52b-4042-9540-08ce2444b5bd.md) · *ft*
 - [Avatar director James Cameron backs new UK studio scheme](e9842a5e-6671-4275-b07f-7e0e09c155ea.md) · *ft*
 - [FDIC ponders tighter checks on big ‘passive’ investors in US banks](9a89a447-ffd2-4e3c-852f-1116ab00bfb4.md) · *markets*
 - [EU regulator urges action on climate threat to insurance](d935f3ff-4643-47b8-9272-dd0f5715023e.md) · *ft*
 - [Portrait of a park: exploring El Retiro, central Madrid’s storied green space](38efb436-99b9-4068-98b3-0b516640271f.md) · *ft*
+- [Consulting firms step up efforts to push out their low performers](8c3679c4-b34a-41d0-93c9-af96ea6f90e2.md) · *ft*
+- [Global banking regulator sounds out investors on suitability of AT1s](8580005a-6b6d-4e18-9e9a-f3dfc79c2530.md) · *markets*
+- [Reality TV tricks and trials under scrutiny in two new podcasts](4f3b8f90-caa1-4a5c-a8f3-b4b0928524fa.md) · *ft*
 - [Ex-Smiths chief set for pay bump after quitting UK conglomerate for smaller US group](6fec80ac-dee5-41e2-ad6b-3e4781582631.md) · *ft*
 - [Why Hizbollah was sidelined in Iran-Israel clashes](77b9e787-e8b1-420f-a1f0-6e9467fb171e.md) · *ft*
 - [Greece and Spain under pressure to provide Ukraine with air defence systems](cc322202-97da-40e6-bdd2-ae1c89deea10.md) · *ft*
@@ -31,6 +38,7 @@
 - [New York Stock Exchange tests views on round-the-clock trading](31c3a55b-9af9-4158-8a49-4397540571bf.md) · *equities*
 - [Inside Richard Rogers’ groundbreaking The Emory](1d412825-ee05-41c0-9f32-912ea4e5c856.md) · *ft*
 - [Why CEO succession is so difficult to get right](3ec199e7-fc04-45c4-987b-2b2ac9e0ed6e.md) · *ft*
+- [Beijing bets on manufacturing](a50e27f7-4a57-4788-9183-f2e42af6230a.md) · *markets*
 - [The looming New York sovereign debt bills debacle](08e94265-b3c9-463e-af0c-1de87c870737.md) · *alphaville* (markets)
 - [Why the EU is once again scrambling to find urgent arms for Ukraine](cf7c685d-3655-4c94-a110-94af0147540a.md) · *ft*
 - [Thames Water pushes up spending plan to almost £20bn](32a0e064-52a8-4944-bec3-d0613bc83ec3.md) · *ft*
@@ -38,25 +46,38 @@
 - [Debt-strapped European games group Embracer plans 3-way split](ce9eab87-d15a-4aaa-8c41-d972d9596b35.md) · *technology*
 - [Alzheimer’s drug Leqembi falls short of blockbuster status in faltering US rollout](1e02c10c-f7c4-48e9-a6a4-774531b56350.md) · *ft*
 - [UK’s asset managers need more than a change in macro mood](1b947691-15d5-4999-924b-cd1303ec15e0.md) · *lex*
+- [And the winner is…](7b68954f-8174-4268-9d29-481ac86b7511.md) · *alphaville*
+- [Chess: India’s Gukesh, 17, is youngest ever Candidates winner](4a66375b-cff0-4ae4-b225-853cc83f99eb.md) · *ft*
+- [Rishi Sunak gets Rwanda bill through parliament](54a533c4-bedd-4867-aa28-bbb8f1d1663c.md) · *ft*
 - [Norilsk Nickel to move copper smelter from Russia to China as sanctions bite](2ce8765f-10e4-46f3-b443-7ecc4f99d9a5.md) · *markets*
 - [Esther Duflo: Rich world owes $500bn in ‘moral debt’ to poor countries](2fa5787c-7139-405d-aecc-b07a493cb304.md) · *ft*
+- [Germany accuses couple of spying for China](e340555a-d4ad-4238-8efa-b5142999f313.md) · *ft*
 - [Biden tries a White House reset on climate and trade](5dc24b66-e1d9-4515-8d6e-1c4cbeba6bed.md) · *ft*
+- [Hung Dance, London review — a man, a woman and a giant feather](03e89f9c-2626-4642-9c08-fc837c5037fc.md) · *ft*
 - [Mobico finance chief to exit after delays to results](6fe0cf59-585f-4f58-99bc-015c35be2593.md) · *ft*
+- [TikTok gears up for legal fight in US to prevent ban](b46ad753-38d0-43ff-a41c-473fdb8ddadd.md) · *technology*
 - [Former UK parliamentary aide charged with spying for China](fd2cdeec-8263-49c0-a98e-55764f0b19c1.md) · *ft*
+- [Met police chief under pressure over handling of pro-Palestine protests in UK](72540fbd-9911-4306-983b-bab22716994d.md) · *ft*
 - [El Salvador’s ‘absurd’ bond deal](2256380c-9c15-4ea1-ac46-63397a44f4fe.md) · *alphaville* (markets)
+- [German tax fraud prosecutor resigns in unexpected move](4a985969-b0e7-4b53-8b7d-a2d75af5eb3a.md) · *ft*
 - [Conflicts drive global military spending to record high](3744cad3-52ac-40d7-b97d-e085aec1a23e.md) · *technology*
 - [Swedish gaming break-up powers up stock for struggling investors](b551ad62-a9d6-4f3a-8609-e7c54f909484.md) · *lex*
+- [UK alcohol deaths surged during Covid pandemic, official figures show](d6099133-d215-474b-856d-4b087823f2da.md) · *ft*
 - [FTSE 100 closes at record high as sterling weakens](a7d7e5e2-b510-494f-b431-8bfbb13415c3.md) · *equities*
 - [Huw Edwards resigns from BBC](3409dc98-21c2-48ed-8987-ccddd845f2e5.md) · *ft*
 - [Manchester’s new arena delays opening night amid safety concerns](c3080c64-bc91-414d-a3c0-bb5be2a0f3ba.md) · *ft*
 - [Italian anti-fascist author accuses Giorgia Meloni of censorship after TV appearance is cancelled](6c61b8a0-e797-436f-a369-95b064bd7562.md) · *ft*
+- [New York Philharmonic’s Olga Neuwirth premiere — a restless, fascinating new piece](b7abda15-7a87-4fe9-93f8-4272697a61d5.md) · *ft*
 - [Make WFH wonderful](1586743f-3f98-4278-8c78-459d39ac0eff.md) · *technology*
 - [Saudi Aramco chief executive defends China’s role in green transition amid closer ties](c382eec3-5b03-48ec-8acf-5589fdaa6527.md) · *markets*
 - [Financial stability in the last mile](85df6827-79c8-4261-b3a2-3347d2d80252.md) · *ft-view*
 - [The wrong trousers? Retail has a new solution to the returns problem](62ecd99d-d7fc-47a6-8c71-863c5850630d.md) · *ft*
 - [Hedge fund Elliott Management scoops up Thames Water bonds](b3925ceb-f6db-4c40-b6f6-7185fddee7ba.md) · *markets*
+- [Five ways in which the FTSE 100 is not at a record high](7e074dcf-f79a-444a-a12d-1b5fb1340648.md) · *alphaville* (markets, equities)
+- [Electric cars switch out of fast lane](ced4a1ad-a30b-42a9-bded-ae4b23f3e1e5.md) · *ft*
 - [FCA under pressure to abandon plans to name firms in UK deterrence drive](e9a289de-1008-4eb6-93d8-80119d9a2043.md) · *markets*
 - [New York police arrest NYU protesters as US campus tensions rise](aebf5d4b-e3bc-406d-9316-d6b4b8eee515.md) · *ft*
+- [UK expected to appoint national security adviser as ambassador to US](07c4d3d1-859b-4e74-8d0e-faf8d6eb9d4c.md) · *ft*
 - [Goldman Sachs moves senior banker to Paris in post-Brexit revamp](515654f1-c3a6-496f-bdf0-b4e5cb312a74.md) · *ft*
 - [AI boom can even work on your taxes](76fbe701-b6ae-4b97-960b-181576b52728.md) · *lex*
 - [FTC sues to block $8.5bn deal between the makers of Michael Kors and Coach](d20de96f-0a01-4629-9d77-4ff83bb9ea9f.md) · *ft*
@@ -77,14 +98,19 @@
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](630dc9da-a40f-4049-b8ca-c21dfd7910b2.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](681526d8-f4e3-4b7d-a0fd-3eac92a5a978.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](6c36973f-a824-4bcd-84f5-99f7369cc1c8.md) · *ft*
+- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](71a03932-033c-412b-acc2-75af5f6ba673.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](72b42cc2-0a43-49e5-af40-d2d18854305f.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](7f3d770c-6d04-4eba-bd99-46fb47165ccc.md) · *ft*
+- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](82ed1a42-5ec1-4aa0-9f02-100a48e8c6c7.md) · *ft*
+- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](97aac311-69c1-4ecb-bf23-09cc2b044113.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](9c5e716d-4b7b-43a7-aa6b-38a2ad971e8e.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](b06b435e-f884-4b7b-9dcc-6e99929dee25.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](bd03416e-1f1e-4fbd-b5e9-853b2f921ad2.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](bf01b749-746a-4a88-9809-65fb862762df.md) · *ft*
+- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](bfc9e5e6-c4b9-435a-b48d-0ca388ab04a3.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](c048a766-2357-4150-803d-47f6b8d33262.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](c82f0a00-6c4d-48b4-900b-5cdcf257dbea.md) · *ft*
+- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](ce12dd41-87ef-4af3-bb99-084f4f8e1b39.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](d0f3256a-daea-49b5-8714-d0be319ad20d.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](eaab17e9-e827-4f7e-ac89-9a2b7a67981c.md) · *ft*
 - [FT Crossword: Number 17,715](21569b60-d4ea-4ef3-a8f5-f4d460ffb269.md) · *ft*

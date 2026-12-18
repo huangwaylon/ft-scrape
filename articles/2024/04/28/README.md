@@ -1,10 +1,11 @@
 # 2024-04-28
 
-57 articles · [April 2024](../README.md)
+73 articles · [April 2024](../README.md)
 
 - [Sunday Number 39: News Puzzle](3217d3e6-12ee-4d92-8236-98f1db18d566.md) · *ft*
 - [Big ambitions for levelling up UK show only partial progress](b95087e0-1771-4223-a8d4-f27a3e66e710.md) · *ft*
 - [FT Schools competition: Young Economist of the Year](cf6dd0d7-710d-4b86-9ff3-a6a88fbafb0c.md) · *ft*
+- [Politics class: US Senate passes $95bn bill including aid for Ukraine](75f15325-6634-4353-a871-e42336b7482c.md) · *ft*
 - [Economics class: Labour plans to retain key private sector role in Britain’s nationalised railways](5f1a61f3-3267-4052-b1eb-31e9cb4db26f.md) · *ft*
 - [Traditional insurers are ‘like frogs getting boiled’, says industry veteran](97c1fc56-6c42-4196-9ee5-af1871f70995.md) · *markets*
 - [North Korea’s Kim Jong Un seeks to build on Russia ties to resuscitate economy](5a9dfdcb-1662-46af-91d9-dd132de7405a.md) · *ft*
@@ -16,6 +17,7 @@
 - [A roof with a view: Barcelona’s revamped Grand Hotel Central](6ef8c80e-433c-4fa9-bad4-c2a52e21b734.md) · *ft*
 - [Check mates: the classic pattern reimagined for home accessories](d732ae40-ba61-4543-a6f7-32cb7f1e9065.md) · *ft*
 - [Jupiter to retain £500mn of departing star manager’s fund](a824727a-cbd0-4331-b2d6-cd25fd68909f.md) · *markets*
+- [Be a team player: bring all your selves to work](433f3a33-9a5d-4f6f-81c6-998846173a09.md) · *ft*
 - [The active commuters making travelling to work a workout](26b552c2-a848-44c1-8b70-c419280a5a3c.md) · *ft*
 - [Is Donald Trump a style icon?](7dd0f33d-c011-491a-a8ef-9b15589e61a6.md) · *ft*
 - [The Algorithm by Hilke Schellmann — why AI really is coming for your job](e27ee51f-ea02-4489-b223-51fed88fd6a8.md) · *technology*
@@ -25,12 +27,15 @@
 - [Philosophy class: The irresistible mystery of the beautiful batsman](3a447c85-a18e-49f6-9cc1-7cbbf32d15bc.md) · *ft*
 - [Philosophy class: It’s not only AI that hallucinates](0c6e1fc8-4adf-44eb-aa27-a1cfbcbdb5c0.md) · *ft*
 - [Transcript: Swamp Notes — The Supreme Court weighs presidential power](9053b6eb-c33e-47fc-bcce-6dccbd4a01ea.md) · *ft*
+- [China factory profits slip as overcapacity troubles economic recovery](0ab764ce-38ba-49a7-8f1e-6b14f410e5cd.md) · *ft*
 - [Banks pay savers more as ‘higher-for-longer’ rates hit interest income](b4779ea4-ddaa-4536-b3c7-2ec0094ee141.md) · *ft*
+- [When body stigma is a burning issue](5a8bb0bf-afeb-4758-bfdc-15e65bc9f436.md) · *ft*
 - [Calstrs reveals problems calculating carbon footprint of its $331bn portfolio](17399579-0dfc-4bda-a32a-3a6010af30ed.md) · *markets*
 - [Turkey in talks with ExxonMobil over multibillion-dollar LNG deal](37568778-0f17-4749-ba7b-7f0e95dabe8b.md) · *markets*
 - [Israel may delay assault on Rafah in exchange for hostages](6d3b026f-47c5-4941-a60b-99d309275660.md) · *ft*
 - [Biden adviser backs bill to counter China in Latin America](e113f911-542e-44c8-83e0-bedb4798875f.md) · *ft*
 - [Cravath joins Midtown exodus with move to Manhattan’s Hudson Yards](7fda88dc-3129-4f86-991e-b60860272748.md) · *ft*
+- [Is eurozone inflation still falling?](4eb784b3-82ea-427f-961e-87e520221467.md) · *ft*
 - [The pitfalls of a bullish dollar](bae98712-aa96-443c-9f75-e272bedc6f04.md) · *ft-view*
 - [Silicon Valley’s General Catalyst closes in on $6bn fund for tech start-ups](17c03819-4566-4fd2-b0b4-45f5677d8749.md) · *markets* (technology)
 - [Russian journalists held in fresh anti-Alexei Navalny case](ab82049a-7468-4394-bbb1-116f724cc73b.md) · *ft*
@@ -39,8 +44,10 @@
 - [Scottish first minister’s future may hinge on breakaway party](99049da8-c9f6-4f23-8935-054daeeb4243.md) · *ft*
 - [Capital levels are a poor predictor of bank failure](5041e115-ec02-4e18-a313-383e468354ec.md) · *markets*
 - [‘Call My Agent’ producer backed by KKR buys German rival](439a5c2c-f335-43cc-b2fa-f9d59b7f4b1c.md) · *technology*
+- [Paramount expected to fire CEO Bob Bakish after clash with Shari Redstone](3a29ff51-151a-4b2a-a341-13b487f871a7.md) · *ft*
 - [From bribes to sex scandals, lawyer investigations scrutinised over ‘whitewash’ claims](e1de1ef0-03a4-4213-8d39-4e56dbea5599.md) · *ft*
 - [French government seeks to buy assets from Atos](383147d8-5376-400c-9e0f-ac078902447d.md) · *ft*
+- [FirstFT: Elon Musk’s Tesla teams up with China’s Baidu](4b97f8e2-a444-4683-885b-9071c4eecea7.md) · *martin-wolf*
 - [Correction: Inter­fax](dcac141b-d569-4e5f-9968-6288b6865602.md) · *ft*
 - [Western banks in Russia paid €800mn in taxes to Kremlin last year](cd6c28e2-d327-4c2a-a023-098ca43eacfb.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](15011a0b-0f6f-4cec-be82-f5788e7596ef.md) · *ft*
@@ -49,13 +56,22 @@
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](2d218668-3a0b-43cf-ab99-1936066c93c4.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](362a00f0-103f-4626-b5e1-fde0ac9124a0.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](5be28dc1-0064-4ccd-8fba-0e89738168f5.md) · *ft*
+- [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](60613043-8434-485a-aa8b-2dec25ea91ab.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](6cc3da42-d630-4f68-be71-37eb44292e78.md) · *ft*
+- [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](8cb53b75-2359-4a88-8cbb-6e2edb20869f.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](92eb0413-f8ed-4189-96d7-7ef22347fec3.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](98375488-51ff-471a-b375-2eb1e665810c.md) · *ft*
+- [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](98e072b8-d986-43a9-bf71-192dbeac5bf1.md) · *ft*
+- [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](9bd8497b-072d-4c5f-a47f-a715b3650032.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](a21e700a-b6b8-4906-8465-929696a5bb8f.md) · *ft*
+- [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](aa2a63dd-71cd-4b10-90a2-6015a5d9fb20.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](b1eb4c69-e785-4c61-a7f6-a7bf790ee85f.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](bef61593-ca50-4b38-98cd-57606ad7cdca.md) · *ft*
+- [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](c1119187-bff0-4c22-affb-cc15fb0501e3.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](c850771e-bffa-4209-893b-45fdb377568e.md) · *ft*
+- [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](cc02755e-13d9-452e-9cce-2f048f2ff33a.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](d36b20d7-767c-4821-b57d-106348595702.md) · *ft*
+- [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](d4570074-7c69-4d8c-9abe-022a55d7876c.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](ef147f5c-5f38-46ca-a7ec-20eb41768dca.md) · *ft*
+- [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](f3715a07-49a2-42e3-ae1b-8e755fd2c1bc.md) · *ft*
 - [News updates from April 29: WeWork shuts out Neumann in restructuring deal; German inflation ticks higher](fe9bacbc-7761-4b49-a6c8-09f1c8983999.md) · *ft*

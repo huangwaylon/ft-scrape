@@ -1,10 +1,11 @@
 # 2024-04-10
 
-107 articles · [April 2024](../README.md)
+114 articles · [April 2024](../README.md)
 
 - [Letter: Some clear-headed thinking on net zero](d2836c99-9ca5-440c-9479-98294104ba08.md) · *ft*
 - [Letter: Credit Suisse debacle was regulatory dog’s dinner](f55a39c7-f898-441b-98e2-a834090bda89.md) · *ft*
 - [Letter: Snails, not naked clams, are the real superfood](4f5899ca-8bb9-4107-bd8e-f81a05c9b110.md) · *ft*
+- [Letter: Spare a thought for Africa’s carbon-intensive industries](8c3cd589-8c3a-4f8e-adf6-1bd0d92edb2e.md) · *ft*
 - [Letter: Maths teachers are thin on the ground in Australia](66a8b81b-3a1c-415a-9846-f1f352f22da3.md) · *ft*
 - [Letter: Defusing UK housing time bomb needs non-trivial intervention](d2705983-0275-44b8-9d42-180ea22724ed.md) · *ft*
 - [China’s Tianqi Lithium’s $4bn bet on Chile at risk of backfiring](cbb6b412-b9aa-480d-bf89-c72bd38c4563.md) · *markets*
@@ -34,6 +35,7 @@
 - [Can WeightWatchers survive the Wegovy era?](cc1e41b2-d6fc-4e60-8f2b-bf06c167d2c1.md) · *ft*
 - [Australia tightens ‘hit and miss’ merger rules amid fears of reduced competition](1656c220-198f-46a9-854b-0e298d276a19.md) · *markets*
 - [Transcript: Can WeightWatchers survive the Wegovy era?](aad3a9f7-6420-4824-94f5-cb91d0bb1189.md) · *ft*
+- [Fear of inflation returns](93603c65-1507-4889-819b-4d5cdb0e9261.md) · *unhedged* (markets)
 - [FTAV’s further reading](a3bdd949-57ec-487e-b2d2-793c4db05979.md) · *alphaville*
 - [Fitch cuts China credit outlook to negative on ‘uncertain economic prospects’](f0fa0b49-c8e9-4a83-9750-b32a07c1dfe1.md) · *ft*
 - [Tesco forecasts rising profits as inflation ‘lessens substantially’](04177d13-69e0-4c23-8c69-2c5e50b1181a.md) · *equities*
@@ -66,6 +68,7 @@
 - [UK spent quarter of aid budget on hosting asylum seekers in 2023](61e4f673-0447-4d9d-b99e-3ba890771538.md) · *ft*
 - [The Lex Newsletter: Should you stay or should you go?](8878427a-5c7f-44ae-addf-ae6bdde1fd11.md) · *lex*
 - [Ex-Post Office chief claimed sub-postmasters were tempted to steal, inquiry told](64412225-b36e-470b-aedb-030a60db4061.md) · *ft*
+- [Isabelle Faust captures the pathos of Britten’s Violin Concerto — album review](7d6c3d6e-5e92-4e64-9cfc-ffd4e37339b3.md) · *ft*
 - [Hot property: five homes for sale in the Peak District, England](915bc747-679e-42ea-b866-9b17a22a580c.md) · *ft*
 - [US and Japan announce ‘most significant’ upgrade to military alliance](7c87655e-7994-4a34-9a02-497f316dc881.md) · *ft*
 - [In bed with Thom Browne](7cebfcc2-9315-4330-a661-10766d586833.md) · *ft*
@@ -100,6 +103,8 @@
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](48ccd60d-2c6d-4141-8a63-b0f2aaa68c12.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](56c05d19-c172-44a5-8991-70ff91f61d6a.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](68ed4e08-f0cc-4bb6-a34d-973218e1e458.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](864ba250-0f0c-49cc-91dd-085c7371473e.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](ab98bde1-42b5-474d-8dde-d92510c7b38f.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](afb90497-152d-4945-8f84-2dd99b174527.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](c64b786f-591f-424f-9b40-a62a39cc9f99.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](d4bfcfc4-8c09-42ba-83c5-14bc94efeef9.md) · *ft*
@@ -109,3 +114,5 @@
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](e4a40f02-2d29-4ada-9eac-ee7741582a59.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](ee856cec-2854-4ad4-95f4-9b29f1efcdcf.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](f5dbe9f8-93c1-454f-9f88-e3f3646447c3.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](f8d6067d-2403-4e17-8857-26d4070ba4e2.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](fc0ede43-5934-435f-b2fd-c6294c713aae.md) · *ft*

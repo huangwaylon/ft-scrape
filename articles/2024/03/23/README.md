@@ -1,18 +1,24 @@
 # 2024-03-23
 
-41 articles · [March 2024](../README.md)
+52 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,688](e1c5020c-a3df-47cf-a5bc-3ac6df706770.md) · *ft*
 - [FT Crossword: Polymath number 1,275](c8fb2142-82f0-4e02-b206-f16086f27498.md) · *ft*
 - [Designer Scarlett Yang is turning biomaterials into art and fashion](b992a140-936d-481d-b13d-83301d551fd7.md) · *ft*
 - [Wong Chuk Hang is Hong Kong’s hot new art quarter](fff4968a-6ecf-4b81-999b-37a65e73364f.md) · *ft*
 - [Iceland to harvest more corn and less bitcoin, says PM](6432a24b-b7c4-4c2f-85a8-79108dbe0644.md) · *markets*
+- [South-east Asian collectors look beyond Hong Kong’s market](24e9128f-c508-4402-8f17-fe5f456c6505.md) · *ft*
 - [Art Basel Hong Kong offers encounters with tapestries, tombstones and rabbits](7d77ce59-5ae9-4f6c-abe0-f899ca0a89c5.md) · *ft*
+- [Filmmaker Yang Fudong likes to paint with his camera](3721ca44-baf5-430d-aacc-d6fcc908f3a8.md) · *ft*
 - [Collector Uli Sigg: ‘I gave myself the task of showing the storyline of Chinese contemporary art’](407e6339-7d26-426e-8312-da81610854b7.md) · *ft*
 - [Hong Kong curator Pi Li: ‘We are not afraid of controversy’](507610a7-6c58-4230-8c7b-8cb4604adaac.md) · *ft*
+- [Art Basel Hong Kong 2024](4f535ac0-1e7f-44f4-bf6a-e17ca1c60304.md) · *ft*
+- [Rebooted Art Basel Hong Kong back to full strength](3fe3b6b6-4347-4f35-a3d8-2fc9058a5a3e.md) · *ft*
+- [Reading FC’s owner leaves 150-year-old football club in crisis](bfc91428-757b-4410-8c84-135fcccbc99f.md) · *ft*
 - [Swamp Notes: Is Maga good for Biden?](1a362fd4-0af9-4f99-b345-c0b3e9b83dd4.md) · *ft*
 - [Farmer and actor Kelvin Fletcher: ‘What would I have done differently? Gone into the corporate world’](687af08d-1932-48ac-86cb-d93d402b787f.md) · *ft*
 - [Ox tongue, lentils and gribiche — a Margot Henderson recipe](99a2511d-cd0b-4397-9000-60b84848e0f9.md) · *ft*
+- [Ireland’s politics is transformed, with or without Varadkar](0e40f6cd-7421-48dd-a8df-24d7703c8e8e.md) · *ft*
 - [Sabato de Sarno, the designer who must turn around Gucci](638d4587-81d7-4d9e-bd40-2e636ce18523.md) · *ft*
 - [House museums #60: architect Geoffrey Bawa](35fc96fe-cb97-4dd4-b341-85c4450faa36.md) · *ft*
 - [Simon Harris: Ireland’s ‘accidental politician’ who plotted a path to the top](3da864ff-c544-44ef-8578-fbaa599ed481.md) · *ft*
@@ -25,21 +31,26 @@
 - [The butchery counters of different food cultures — a chefs’ guide](b6afd6c9-0b27-4e76-801f-5d68836c833b.md) · *ft*
 - [Inside the elite Swiss school for hotel managers](b5e4dbf4-7d78-4812-8106-bbe7b29b6511.md) · *ft*
 - [The Amazon play that could change the game for streaming sports](54087705-1527-4c5b-876a-3a4aad372e12.md) · *ft*
+- [How GB News became the pulpit of rightwing politics in Britain](e2f6e6fe-5451-45ec-95f6-dcdb4f511114.md) · *ft*
 - [Mingei, an extraordinary art that celebrates the ordinary](2fdafb6a-929b-4b7c-a0da-e8369975eb2e.md) · *ft*
+- [The surprising wines that pair best with red meat](2d566cef-4bd2-4bc0-819a-8c58200c8b34.md) · *ft*
 - [Braised shoulder of mutton with polenta — a Margot Henderson recipe](6369d61e-5caf-499e-a2c5-50bbf7e8dc8c.md) · *ft*
 - [For all their problems, prizes still have a place](6348bc67-6b10-4a38-815d-877732f3463f.md) · *ft*
 - [Braised rabbit, fennel and smoked bacon — a Margot Henderson recipe](220819b5-19be-4962-a87e-0891eb7e6b85.md) · *ft*
 - [China’s luxury tastes are changing](358177f5-8a41-49ea-8ff4-232295f11cc0.md) · *lex*
 - [What it’s like to run a fashion brand with family](8e86f5c2-b19d-4b58-877e-7e5c390c4131.md) · *ft*
 - [A no-fear guide to navigating the butcher’s shop](e5bac496-b8f6-4a6b-845c-5d06f6c6b5e6.md) · *ft*
+- [US senators reach deal on $1.2tn spending bill to avert government shutdown](f690097e-7b91-4b02-a61f-bd75cc588c8b.md) · *ft*
 - [Donald Trump’s candidate won big in Ohio and Democrats are celebrating](7733d663-b71c-4ad1-8989-df6082081da3.md) · *ft*
 - [Can a watchdog fix English football?](7cfd1cd0-ee69-4748-846d-4f0063fec5c9.md) · *ft*
 - [Russia detains 11 suspects after deadly attack on Moscow concert hall](e2f96633-9b8b-4377-98ff-24a529742822.md) · *ft*
 - [Climate graphic of the week: World’s worst hotspot for oil pollution by ships](24a7c50b-85f4-49d2-a14c-c4fb64e64748.md) · *markets*
 - [The EU pursues make-believe in Bosnia](0364ce44-0192-48fa-9a86-e5f7a5af330d.md) · *ft*
+- [HTSI editor’s letter: Paris, city of might](d8c55137-819c-4de9-b44b-527279d421c2.md) · *ft*
 - [UK’s ‘staggeringly cheap’ stocks trade at record discount to US](be46c2c3-1f1f-42e3-912b-b75624dedcbd.md) · *markets* (equities)
 - [Duke of Westminster’s property group launches £900mn lending arm](c15baab1-4423-4e4a-9774-8075875c81a9.md) · *markets*
 - [Blowout Reddit debut raises hopes of revival in dormant IPO market](f7d0a5de-4874-4fd0-b288-c4e8cb8b5d46.md) · *markets* (equities)
 - [Oil executives talk down rapid shift to green energy as profits boom](2379f038-0a08-4e0e-b9b6-8411dc067f52.md) · *markets*
+- [Accused crypto laundering mastermind dreamt of being a Buddhist goddess](60dd70f3-04f7-48fe-94ba-a34969ad75ac.md) · *markets*
 - [Lack of orders puts future of HS2 train factories in doubt](e8a6203b-61e9-45f4-b261-e2c82b7f27ab.md) · *ft*
 - [How Ukraine war distracted Moscow from Isis-K threat](4cad8ebe-9a07-4c6d-b270-5c991ad349f6.md) · *ft*

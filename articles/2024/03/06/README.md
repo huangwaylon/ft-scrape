@@ -1,6 +1,6 @@
 # 2024-03-06
 
-291 articles · [March 2024](../README.md)
+305 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,673](af417e1e-baa2-4714-afeb-eb2288c23b57.md) · *ft*
 - [Letter: Capping litigation funding fees would be a mistake](2153b730-4ba0-4e71-8018-bebc46b9a495.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: Here’s one tax loophole English councils must close](020e2473-a083-43a0-8856-3cfebb4f70b5.md) · *ft*
 - [Chancellor Jeremy Hunt plans pre-election tax cuts](d6b5fade-5e88-48ce-bf8a-c7bbb66a77a0.md) · *ft*
 - [The mysterious rise of the Chinese ecommerce giant behind Temu](7062735d-43c5-4570-ac11-bc929ea0f297.md) · *technology*
+- [Letter: How modern research backs Indian snacking](a1fd98fc-ab8d-4da4-bf27-a695e17684ac.md) · *ft*
 - [Letter: World Bank ‘lab’ fails to address climate challenge](72a88eea-d373-450b-9b1c-9fb23efe0221.md) · *ft*
 - [Letter: Music sector’s jarring note on gender progress](5e85f5fe-558e-47ba-808e-18d51a3646fe.md) · *ft*
 - [Donald Trump dominates Super Tuesday to close in on Republican nomination](69492db2-4e41-41cd-8037-9d1fc2868658.md) · *ft*
@@ -117,7 +118,13 @@
 - [Budget 2024: As it happened](926f07f1-0c00-4f6b-827f-38d11f83cb08.md) · *ft*
 - [Budget 2024: As it happened](92e6601b-1504-40c9-b1cc-f59bc12d6621.md) · *ft*
 - [Budget 2024: As it happened](9a943e4d-84f8-4e51-bc32-7068e818f5d2.md) · *ft*
+- [Budget 2024: As it happened](a1fb639f-a703-4969-9028-8ec9c9a7271b.md) · *ft*
+- [Budget 2024: As it happened](a3a5247f-69c7-4613-a7a0-9146f25e29c0.md) · *ft*
 - [Budget 2024: As it happened](abc0bb5b-6102-4ac5-b641-1a3cc9572d7f.md) · *ft*
+- [Budget 2024: As it happened](ad5ebc59-63f8-4a71-9183-0b7cd55c9435.md) · *ft*
+- [Budget 2024: As it happened](ad914fa9-8c80-472d-9b91-c3a1e9ec94a5.md) · *ft*
+- [Budget 2024: As it happened](b3a5e814-6430-4ff4-ba94-fd2562f7238d.md) · *ft*
+- [Budget 2024: As it happened](b85bcf08-eabd-4de5-b7ed-a8ea731ab65e.md) · *ft*
 - [Budget 2024: As it happened](ba72605a-96fc-4cd7-95a3-2eefe2578383.md) · *ft*
 - [Budget 2024: As it happened](bace2d1a-403d-4567-8c60-c3a3c4432953.md) · *ft*
 - [Budget 2024: As it happened](bb944db5-2fb8-4d96-a41d-88d7ba758083.md) · *ft*
@@ -132,6 +139,7 @@
 - [Budget 2024: As it happened](d82bc32f-9dcb-4dc9-b41a-879d6407f71d.md) · *ft*
 - [Budget 2024: As it happened](d8548709-49c6-4a99-b43a-e0bdbb339be7.md) · *ft*
 - [Budget 2024: As it happened](d8adbe0f-0554-474e-a7dd-78000e803f07.md) · *ft*
+- [Budget 2024: As it happened](d8be8d9a-3fd5-44ce-b88c-5a62cd8fabfa.md) · *ft*
 - [Budget 2024: As it happened](d9a8bb6d-cc2a-49ea-bc39-be9382569814.md) · *ft*
 - [Budget 2024: As it happened](db1f832c-7947-4df3-bd6a-2c54e6e29374.md) · *ft*
 - [Budget 2024: As it happened](db66cc97-2a2a-4165-801a-2e96370d0485.md) · *ft*
@@ -147,10 +155,12 @@
 - [Madrid’s top six plant-based restaurants](c06dff07-2570-4537-8f90-556f36c7e361.md) · *ft*
 - [Jeremy Hunt’s repeat of the 2p ploy promises political gains and losses](b357ccbf-2f47-437a-a695-2597acb5d079.md) · *ft*
 - [Gold is flying but miners are left in the dirt](c18e53b3-2a42-41a9-b8b1-09087ee8ddea.md) · *lex*
+- [Why won’t the Tories talk about their success in education?](938f269a-2460-46d7-bf89-e1ec59b1927f.md) · *ft*
 - [Buy the dip! Or, don’t.](43a016fa-a264-42f4-b51b-5cf0eae470ef.md) · *alphaville* (markets, equities)
 - [Capita shares tumble as it reports £107mn loss](6a10aac1-bc07-448c-90e9-ad9969f95e8a.md) · *technology*
 - [China’s invisible women deserve a political voice](a4cee0a7-d4d6-46ba-b61e-129dfd766b6a.md) · *ft*
 - [LA music mogul pair try to teach inner-city kids to think like Steve Jobs](2a2f83db-5e07-4d80-a2ee-8bd8a0d16f95.md) · *ft*
+- [Bridge: determined player’s aggressive bid sets challenge to bring home thin contract](b88dcbfb-897e-475a-9855-5b4025e3f960.md) · *ft*
 - [Sertaç Dirik’s Turkish dinner party recipes for early spring](9bed5f9d-4a4d-41d0-826e-e81a01441312.md) · *ft*
 - [London’s pound shop of global markets still has options for bargain hunters](89d9be66-135f-4603-bbf4-65bc85bc007b.md) · *markets* (equities, lex)
 - [Nikki Haley ends White House bid but does not endorse Donald Trump](21ed040f-d791-40ca-a66b-a45561118ed6.md) · *ft*
@@ -191,6 +201,7 @@
 - [Celebrations of past and present at Paris Fashion Week](616d5271-7f65-476b-aee1-fa987ccec952.md) · *ft*
 - [SEC votes to require company climate disclosures with scaled-back rule](8ba7ca8b-6ffa-4b19-b2bb-8acfd7dd83eb.md) · *markets*
 - [The UK ISA announcement: pretty much meaningless](0b63d59f-1352-4118-ba08-e98037c0eb6f.md) · *alphaville*
+- [Jeremy Hunt snaffles Labour’s revenue raisers](ca0f8743-cb24-47ae-88e9-4d51dd22fe7a.md) · *ft*
 - [Faster, cheaper, safer: how tokenisation can change investing](dd020b5d-d031-4122-a488-ba7241b7f70d.md) · *ft*
 - [Galderma’s float will test Europe’s IPO market](0dde3aa7-26cc-4e76-a02f-3ab51610952b.md) · *lex*
 - [Tories hope ‘subtle’ Budget will help them avoid electoral ‘oblivion’](e80242f8-eb4c-4808-8d27-44643ff21f65.md) · *ft*
@@ -206,6 +217,8 @@
 - [Russian missile nearly hits Volodymyr Zelenskyy and Greek PM Kyriakos Mitsotakis](959a8334-0ca6-47c2-92aa-6b414c20f92c.md) · *ft*
 - [Modernising the non-dom rules is disruptive but overdue](bec1bfa4-720a-4916-973d-3c8587227f24.md) · *lex*
 - [Wagner: Parsifal review — Vienna State Opera’s all-star live recording does not disappoint](af9cc16a-f336-41d4-acdd-4433e21d38f6.md) · *ft*
+- [Sam Lee: Songdreaming album review — beautiful and unsettling](8fd02974-7015-479c-b9d4-d49af0eb32a5.md) · *ft*
+- [Hunt extends fuel duty freeze and raises premium air passenger duty](9feced64-71d3-4f6c-8b38-1236d8aab271.md) · *ft*
 - [Film production boosted by £1bn creative industries plan](2dd203c2-be39-4eff-b78a-947c1e624ca1.md) · *ft*
 - [Private equity group Carlyle to take control of London airport](48388a01-91f5-4ecb-9a5a-683532ef7eb9.md) · *markets*
 - [MI5 lowers Northern Ireland’s terror threat level](98f1429c-9a02-48a3-821e-0c87723b0c1f.md) · *ft*
@@ -290,6 +303,7 @@
 - [News updates from March 7: Sweden joins Nato; Powell says Fed ‘not far’ from having confidence to cut rates](eece3d9f-dc78-4764-8c73-1031546cbf8c.md) · *ft*
 - [News updates from March 7: Sweden joins Nato; Powell says Fed ‘not far’ from having confidence to cut rates](f2c2ced5-a6c9-4917-911d-114451206e35.md) · *ft*
 - [News updates from March 7: Sweden joins Nato; Powell says Fed ‘not far’ from having confidence to cut rates](f3140673-5843-4114-800b-8f79741ab651.md) · *ft*
+- [News updates from March 7: Sweden joins Nato; Powell says Fed ‘not far’ from having confidence to cut rates](f3811d9c-2b17-48b5-9fa0-4ba9e3751adc.md) · *ft*
 - [News updates from March 7: Sweden joins Nato; Powell says Fed ‘not far’ from having confidence to cut rates](fadcb6ba-0bea-4f81-87da-e1f37b4e1daf.md) · *ft*
 - [News updates from March 7: Sweden joins Nato; Powell says Fed ‘not far’ from having confidence to cut rates](fb00c690-9de7-476f-8447-b48042dadcc7.md) · *ft*
 - [News updates from March 7: Sweden joins Nato; Powell says Fed ‘not far’ from having confidence to cut rates](fd4550de-9431-4782-92a4-dfcc2dac91d9.md) · *ft*

@@ -1,14 +1,19 @@
 # 2024-04-14
 
-41 articles · [April 2024](../README.md)
+55 articles · [April 2024](../README.md)
 
 - [Currency crisis pushes consumer groups from Nigeria](a4f91e34-bd11-408d-989c-e56ecd3b0fc7.md) · *ft*
 - [The savoir flair of Martin Brûlé](192f143b-6b13-4429-a616-977e02ce68d3.md) · *ft*
 - [German companies’ dependence on China will last decades, warns Siemens](e8634f5c-5a28-4741-a13d-024665456f43.md) · *ft*
+- [The rise of the chief AI officer](4c5d823e-004b-4f00-9536-9fea93330453.md) · *technology*
 - [Next UK government will face biggest challenge since WW2, warns Ken Clarke](21584665-eb5f-4001-b2b3-3dc96b6e0718.md) · *ft*
+- [Ruffer to axe jobs after poor investment performance](f3a0b28a-f4b6-46ce-b651-56c8a6faf791.md) · *markets*
 - [Cork was for wine bottles and memo boards — now it’s for housebuilding](d7448fc7-938c-4b4e-9d20-cce2b54a135e.md) · *ft*
+- [Serbia to buy French fighter jets in pivot away from Russia](fa26d185-6b54-481a-b5b8-1ff41a0ab724.md) · *ft*
 - [Why size is not a reliable guide to investment success](3434e07a-553d-4d7a-a55e-9b10cd463e78.md) · *markets* (equities, lex)
+- [Table for One — Yun Ko-eun’s tabletop revolution](9206bf16-9457-496e-83c0-64db4659403f.md) · *ft*
 - [Indian tycoon Gautam Adani to launch think-tank amid pressure on research groups](8ff3662e-120f-4504-b4a7-7c7ee800fced.md) · *ft*
+- [ChatGPT essay cheats are a menace to us all](cde75f58-20b9-460c-89fb-e64fe06e24b9.md) · *technology*
 - [Joe Biden convenes G7 in response to Iran’s ‘brazen’ attack on Israel](2c096ccb-5f1f-4887-9f43-d47b051f6ef4.md) · *ft*
 - [Transcript: Swamp Notes — What’s the Republican party’s position on abortion?](f817bac9-b8bc-4e96-af00-f2ed6f59952d.md) · *ft*
 - [The Swedish kingmakers behind European private equity giant EQT](b9f5a762-7bb8-4c72-98be-4a1e14284d17.md) · *markets*
@@ -16,13 +21,20 @@
 - [AstraZeneca chair: UK business needs a level playing field to compete](86524f70-b121-4432-9403-94cd1c26f266.md) · *ft*
 - [Iran rolls dice in conflict with Israel](3ca1dc6c-310d-483e-a589-9d6fa02cdb60.md) · *ft*
 - [Treasury urged to reverse end of stamp-duty relief for multiple dwellings](2be95e6b-a761-48c9-9259-cda863843256.md) · *ft*
+- [Joe Biden urges restraint from Israel after Iran’s drone and missile attack](1b9b50dd-a0a5-4fd7-8c3b-a15bae40dba9.md) · *ft*
+- [The onus is now on Israel as Iran makes its move](d9275a76-6443-4095-8b63-62584be4bdd5.md) · *ft*
+- [Pressure mounts on US lawmakers to approve new aid for Israel](777c7121-aa8b-4064-8e4c-b048eefc7e4f.md) · *ft*
 - [Spring is in the air](2e61aba2-4977-41b6-88a6-15831ee0f4d4.md) · *ft*
 - [France slams UK over fishing access to protected habitat in British waters](e2bab43c-e63b-455c-a7d5-4c55038ce529.md) · *ft*
 - [The central players in Trump’s ‘hush money’ criminal trial](2f3958d9-7815-4495-9c53-e5bf64893805.md) · *ft*
 - [Japan’s biggest brewer Asahi cuts down on the booze as consumers go teetotal](5e5e2c85-cb08-4cdf-a33a-905c877037a9.md) · *ft*
+- [China’s capital markets activity falls to multi-decade lows](9ce26256-0304-42a8-9f78-5c203d02d95c.md) · *markets*
 - [Caution or ‘crushing attack’? Israel faces tough choices after Iran strikes](dd04b920-f855-4d2a-b10e-0bea1919b408.md) · *ft*
 - [FirstFT: Biden urges Israel to show restraint after Iran’s attack](2be81565-aa78-4770-91d5-ecd77a0fb782.md) · *martin-wolf*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](04b53439-e322-4d47-a0d3-caee1d34b1b6.md) · *ft*
+- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](06f0b36d-0c0b-4c7a-8689-254369c280a1.md) · *ft*
+- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](071ff504-6479-48ed-b4c3-11f9fbaa4b01.md) · *ft*
+- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](1663d2d8-4f63-4a44-ad14-8b18c3913b9c.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](1f24a331-d1d9-4ca7-b5d2-ec5883bc5bee.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](22f75ebe-717c-4aed-b0ef-977d3a10b28b.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](31e2d3d6-0d93-4f68-b1cc-58654477e833.md) · *ft*
@@ -35,9 +47,11 @@
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](854a67ce-c5c3-4a6b-be74-a21dcf5d9117.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](8e2dc6e9-0e9a-47b1-8173-41cd679f08ce.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](90d0d85a-b380-492d-b3fa-2a51b0653cd8.md) · *ft*
+- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](9ea574aa-d17d-4ba6-8c03-fcf7fd7230c5.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](c0a09a67-7966-41d5-876a-9d9b84dbcd49.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](cb038763-8640-4676-a92b-68a2f99311a3.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](dc50feff-f0a1-4095-ab76-08e707318a09.md) · *ft*
+- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](dc6f2219-d9fe-4d76-ace2-a479c2ad83d1.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](e9c92b2e-cf90-4cb0-ab8a-965f07cfb919.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](eda467d4-777c-4732-8d70-c504b82a9113.md) · *ft*
 - [UK digital bank Zopa turns profit as it eyes IPO](72e50a62-57e8-495e-b919-e6c610e1099b.md) · *markets*

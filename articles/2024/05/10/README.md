@@ -1,30 +1,49 @@
 # 2024-05-10
 
-27 articles · [May 2024](../README.md)
+46 articles · [May 2024](../README.md)
 
+- [Letter: City analyst rankings are a sideshow to the data](bf9ab497-6423-4ccf-9d39-9e2bdad9fba7.md) · *ft*
 - [Letter: ‘Reader knows nothing’ seems a good place to start](97260fa6-ae42-41e0-bb62-706cb7028c2b.md) · *ft*
 - [Big Tech regulatory crackdown spreads to Asia and Australia](8b9a8b30-4b83-4792-b5b0-366b0f2f03e9.md) · *technology*
 - [Poor-sighted Indian bird flies into row over power lines in desert](cec843fe-804a-43a4-b89a-4f7970c3a6a4.md) · *ft*
 - [Devil in the details: How Jose Perez turned a hobby into a deep dive on watch authenticity](96c0d22e-1c06-481f-9092-04020f81ec93.md) · *ft*
 - [Deconstructed Watch: IWC Portugieser Eternal Calendar](48e7cf56-d614-40a8-b162-9d3b5a4ac4bf.md) · *ft*
 - [Winner of AI gadget race might already be in your pocket](ccec597d-11bb-4105-858f-78580d4331a1.md) · *technology*
+- [The smuggling trail keeping Russian passenger jets in the air](f8d61a5d-708f-47c4-8dbd-0e80452dea5a.md) · *ft*
 - [US pension giant weighs vote against Exxon CEO over climate lawsuit](4c33cdcf-3914-4dea-829b-cdb6e5c223cd.md) · *markets*
+- [‘There’s money everywhere’: Milken conference-goers look for a dealmaking revival](9c812a8d-72ee-4f53-ba5d-eaef5899348f.md) · *markets*
+- [Transcript: Pandemic winners turned losers](d9c7099c-ad7f-4d57-bf1d-ed8dc267c3ee.md) · *ft*
+- [Britain’s biggest retailer isn’t British and isn’t a retailer](79620484-f9dd-414a-a22c-095a4de3ff6f.md) · *alphaville* (markets, equities)
 - [Gilles Dellaert: ‘We’re seeing a structural shift’](e995fc2b-65fd-42a9-ade7-040ce374732d.md) · *unhedged* (markets)
+- [Baidu executive leaves tech company after ‘I’m not your mum’ outburst](e85103c0-3cc3-4215-bf1e-80793267a709.md) · *technology*
 - [Dover Street Market Paris: a home for fashion’s independent minds](e434afde-4e93-48db-842c-70109f8a843b.md) · *ft*
 - [The fight for Paramount](6b216ab6-41ec-4751-b56c-93dd650705d4.md) · *ft*
 - [Liberal Democrat revival should worry Tories](65e5e0d3-ac94-4d22-9e11-133067f4d5f4.md) · *ft*
 - [Singapore oil trader convicted of abetting forgery and cheating HSBC](df206c7c-4f58-4c88-b698-856c8c6e57c6.md) · *markets*
+- [America’s yoghurt love affair is over](e466edcb-8a75-499d-b723-62f250c658b9.md) · *lex*
+- [Colombia’s leftist leader turns radical with bid to rewrite constitution](c0d0ba43-91a7-40ec-802a-7f63fe5644dd.md) · *ft*
 - [Warrington Council refused to hand over key information to auditor](880099cd-60e8-47a8-a9d2-7b411674ea7d.md) · *ft*
+- [The provocative designers asking ‘Are you sitting uncomfortably?’](5fcf0a3f-5f6e-4230-a1b8-24ad2c7b3056.md) · *ft*
+- [Benjamin Netanyahu admits failures on October 7 but ducks personal responsibility](f71f0199-2c1e-4d1b-86c5-8a833776a014.md) · *ft*
 - [Quinn Emanuel raises junior lawyer pay to £180,000](ef867f10-33d5-4d7d-8bd0-3a91d97049ed.md) · *ft*
 - [British pubs are recovering from years of closing time](6f11b1b9-37a2-487a-bdf2-53a7e4603f5e.md) · *ft*
+- [FT Weekend Magazine Crossword Number 690](f0de56da-d014-4942-b7b7-c7f17142371a.md) · *ft*
 - [Cryptofinance: The trade-offs in chasing the decentralised dream](646fd3d4-3fc7-4a5f-a416-d44a892ae8de.md) · *markets*
+- [BP and Shell go back to basics to boost shareholder returns](5b9f4f0a-469d-4e65-a66f-98f498cc7e21.md) · *markets*
+- [Trump’s PT Barnum veepstakes](df78b07c-678b-4a77-af70-0de5139a65e7.md) · *ft*
 - [FTAV’s Friday chart quiz](de02e71f-4f5f-4bc5-83c2-78fd0d706c54.md) · *alphaville*
 - [Russia launches assault on Kharkiv region in north-eastern Ukraine](4ff475df-6493-428f-a920-3f3e97f848ac.md) · *ft*
 - [Report exposes problems plaguing pension dashboards](60830626-5cf1-4ed8-80fe-528e83b60e89.md) · *ft*
+- [The Lex Newsletter: Sizing up the return of mining megadeals](ab48777e-d2a4-40b0-83ad-1da6c369e347.md) · *markets* (lex)
 - [Ping An cuts HSBC stake days after voting against Noel Quinn’s re-election](8b015afb-42bc-470d-a81e-d0d791942203.md) · *ft*
 - [Coming soon: China, the new tech superpower](ec4b6a88-d6f1-47dd-b1e7-55766011f58c.md) · *ft*
+- [A new growth plan for London](968b0b88-c5b5-4044-bdfb-6fac207652c1.md) · *ft-view*
 - [Directors’ Deals: Hedge fund boss increases Asos stake](82d79450-6d3c-4d6b-9ddb-99f2f3e41527.md) · *ft*
 - [Economic rebound offers respite for Rishi Sunak](c81ff8db-f6d0-4ad3-8ac2-04cccb065531.md) · *ft*
+- [How Apple’s ‘tone deaf’ iPad ad signals a turning point](d62124c1-f0ed-422f-a6a9-c5f2e536bc4a.md) · *technology*
+- [Biden’s gamble to rein in Netanyahu](7142fecf-bc29-4651-baf8-c3d71d216cd9.md) · *ft*
+- [UK stocks are finally shining](a641119e-1bfc-4f9f-a68e-1ea6a35538e2.md) · *markets* (equities)
+- [Letter: It’s true what they say, ‘if you wait long enough . . . ’](ecf39b83-b404-4175-af88-fd36e7b00ee8.md) · *ft*
 - [Letter: Civil wars and glorious revolutions](dc10e278-77a1-44cd-a82f-197e1611604f.md) · *ft*
 - [Letter: Lib Dems’ poor showing — at least in the FT coverage](44da88b3-3fb4-4d56-8d55-aadca1e438a3.md) · *ft*
 - [Letter: Politicians and rich donors — they’re the real agitators](de50b217-6161-4e38-9522-6f139052583e.md) · *ft*

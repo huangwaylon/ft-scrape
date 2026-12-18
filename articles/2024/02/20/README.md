@@ -1,6 +1,6 @@
 # 2024-02-20
 
-145 articles · [February 2024](../README.md)
+146 articles · [February 2024](../README.md)
 
 - [Capital gains tax paid by small share of UK population, research shows](4e0918c0-979f-446b-be06-7770249d3740.md) · *ft*
 - [TUC urges UK business to ‘get on board’ with Labour’s worker rights plans](7fa2949f-5930-4268-8d87-ef97f004f5a2.md) · *ft*
@@ -143,6 +143,7 @@
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](e194f6bc-9b48-4412-bc94-d0ddef659b57.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](ebaec6cb-ba79-47c9-8e02-b34caf5afecf.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](ef634247-c450-4ca7-9986-d8c59ca621e0.md) · *ft*
+- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](f72424a2-1668-4a71-9bf3-5af3e945d49d.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](f7d99f48-ae9f-474f-aa79-fb90c0a2070f.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](fdb0fb34-7dda-4edb-a68c-4332834864b2.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](fec86f99-da18-47ef-913f-c70345d77db4.md) · *ft*

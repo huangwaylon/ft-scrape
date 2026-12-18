@@ -1,6 +1,6 @@
 # 2024-04-05
 
-96 articles · [April 2024](../README.md)
+119 articles · [April 2024](../README.md)
 
 - [Letter: Capitalism refresh. It could work at Thames Water too](ecfc4eb1-d3dc-42b5-b26c-e1a2036c5b16.md) · *ft*
 - [Letter: Plea to WTO: please retain ban on ecommerce tariffs](351c9cc6-ce86-4139-bfc5-f6219e09c582.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: Leaders are not mere politicians and this is why](a8acaf51-3bac-474b-8efc-ce6ef09bd724.md) · *ft*
 - [Letter: We can beat the baby bust — with the right policies](c23317da-865b-4e97-8cc9-72392da2c13e.md) · *ft*
 - [Letter: In insane times, we all need a bit of gonzo journalism](cdd028e2-b12b-473e-946a-3b89de7e5ac1.md) · *ft*
+- [UK food price rises as post-Brexit rules introduced](821c1243-3910-46bd-b548-299b9eff3f71.md) · *ft*
 - [Letter: Why transporting hydrogen by truck is self-defeating](674be9f3-03ea-4716-8626-20e6e3bfe722.md) · *ft*
 - [Samsung signals end to chip downturn with forecast 10-fold jump in profit](769f99a4-e11b-4c57-b452-b04ad86b91e0.md) · *technology*
 - [Why we’re all a bit like Jasmin Paris](480adc9a-2a94-42b6-a2a1-9678d2325494.md) · *ft*
@@ -16,6 +17,8 @@
 - [How Mexico stymied America’s war on drugs](7c01d290-0deb-4b23-8e44-cd15eef560c2.md) · *ft*
 - [Formula E puts new grid spot up for sale as it tests electric racing demand](ba0e81d1-70b1-42df-8e9b-5716255b8b4e.md) · *ft*
 - [IR35 tax changes contribute to economic inactivity](1334138d-d735-4670-8516-942970fb924e.md) · *ft*
+- [St Vincent talks taste](515944ae-3361-4b70-ac98-f986ae05ae71.md) · *ft*
+- [Loan charge deadlock traps tens of thousands](cb0c2c41-0618-4a4f-a96a-e2efb87c53bf.md) · *ft*
 - [Former judiciary chief warns on Post Office mass exoneration](eeaeee00-5f7c-44d0-a27e-3b67b7cc6328.md) · *ft*
 - [Global supply of equities shrinks at fastest pace in decades](63c1c429-6324-48eb-9a9a-db11cc2faacb.md) · *markets* (equities)
 - [Bringing South Africa to its knees would be self-sabotage for the US](291ee4aa-ccc9-4546-93dd-15d2154b027d.md) · *ft*
@@ -31,6 +34,7 @@
 - [Transcript: Pressure builds for early elections in Israel](af5bdcdf-e86c-4c31-8170-12a481704d79.md) · *ft*
 - [The loneliness cure](ae99e1d7-d72a-48fc-baca-d68c09ed73d4.md) · *technology*
 - [Social media stars face off against deepfake scammers](04dcc944-49a4-4a2d-808c-26551681a222.md) · *technology*
+- [Germany’s robotic stores must rest on Sundays, too](2778b6c4-4be7-4f38-acee-78f38feca743.md) · *technology*
 - [The lessons and legacy of Rwanda’s genocide](b6e01035-6f52-4973-b155-d068fd0b1e56.md) · *ft*
 - [Culture chat: Beyonce’s Cowboy Carter](c23ddb03-85f2-4305-ab5f-24ca41bea8cd.md) · *ft*
 - [Pressure builds for early elections in Israel](092525c7-b930-4178-9acf-4f5f5b8c3b64.md) · *ft*
@@ -45,8 +49,10 @@
 - [The best paper lanterns](938a15ad-de58-428b-b190-945a85533f9f.md) · *ft*
 - [Fresh heir at the house of Codognato](6e3afcee-07b6-44f5-87f4-060a66b0867c.md) · *ft*
 - [Cillian Murphy is enjoying the moment](5285df34-8a82-49e2-a010-d8120a7d81e4.md) · *ft*
+- [Trafigura finance chief and top director to exit in shake-up](70dabdb9-a533-458b-bdf2-599fcb0d85e1.md) · *markets*
 - [Rishi Sunak’s unpopularity comes down to simpler reasons than often thought](a1cfdddf-e79f-42e4-8b4a-a37194f925ed.md) · *ft*
 - [US plans to label goods from Jewish settlements in occupied West Bank](f0df1d24-2824-41a1-bc7a-56285ab3720d.md) · *ft*
+- [UK train passengers hit by fresh wave of disruption as drivers strike](a79db016-6744-4baa-ae5d-235343d845ff.md) · *ft*
 - [Bracing for the Bank of England’s forecasting review](45a81709-613a-4a95-bc45-10b5fc55a750.md) · *alphaville*
 - [Why US department stores have most to fear as credit card debt sours](2cf2b3bd-396f-48a6-93b8-069a4fbe78b4.md) · *lex*
 - [Cboe asks SEC for green light to list multi-share class funds](f7452495-06bd-4890-9ee5-dbc964225172.md) · *markets*
@@ -65,19 +71,28 @@
 - [The Body Shop creditors face uncertainty over almost £50mn](eb404a80-9660-4c5a-b6c8-37e040d08714.md) · *markets*
 - [NHS consultants in England vote to end strikes after improved pay offer](6d2a56d9-4b6b-441f-950a-c39cbbd23263.md) · *ft*
 - [Rijksmuseum director Taco Dibbits: ‘Art can help’](964956a1-51fc-4029-b26f-ea0ecbbfbd24.md) · *ft*
+- [Thames Water’s parent company defaults on debt](58834a3a-8754-41b9-bd40-938e62fd662c.md) · *ft*
+- [FT Weekend Quiz solutions](78e76118-a886-41ff-9d50-475c53520e1d.md) · *ft*
 - [Kate Winslet runs the show in The Regime on Sky Atlantic — review](9e27c5a1-313c-4359-8e69-d8331c896e95.md) · *ft*
 - [The US’s calming effect on bitcoin](f00f4382-cd6f-4235-9cd1-bf10a8d603a3.md) · *markets*
 - [FT Weekend Quiz: Jaws, an imperial measure and Barbra Streisand](f3050364-e35b-4354-9140-ca3d9d4dbd7c.md) · *ft*
+- [House & Home Countryside Living Special](79b39432-bfd7-4e92-939f-7c249e8909ae.md) · *ft*
+- [FT Weekend Magazine Crossword Number 685](692549d8-87c7-42ae-a893-098a7b990562.md) · *ft*
+- [Asking price premium signals rebound in London housing market](9e420efa-703f-4511-b3af-1428771ddcad.md) · *ft*
+- [Johnson & Johnson buys device maker Shockwave for $13.1bn](29a3cda2-a233-479c-b73a-953c1762f847.md) · *ft*
 - [US jobs growth of 303,000 outstrips forecasts and weighs on rate cut bets](d536f588-a307-4c89-9ae6-1f53686ae347.md) · *ft*
 - [Rolex has ended up in a Peruvian pile of bling](ae91ea1f-bc45-4072-bdc2-b652f07a7988.md) · *ft*
 - [Israel’s José Andrés problem](cac612b7-abad-4236-b0e3-33c3d3d4b786.md) · *ft*
+- [FTAV’s Friday charts quiz](08c01972-4a3b-4a09-b2eb-f49fa1c9d781.md) · *alphaville*
 - [Rise in civil engineering activity boosts UK construction sector](33c8b47a-4c22-4f44-9cca-5e07654e069f.md) · *ft*
 - [Wirecard fugitive helped run Russian spy operations across Europe](c3b50060-aa53-40fd-a698-579e8e1ae67d.md) · *technology*
+- [Ermenegildo Zegna group’s profits double defying wider luxury slowdown](1bfa9c10-23a4-42f4-9d55-315b54cc5e5f.md) · *ft*
 - [We are nowhere near solving the childcare conundrum](213e1aa5-7ab8-4cbf-ab4e-db49eb4d64cb.md) · *ft*
 - [Poste Italiane, unlike Royal Mail, brings both the mail and the cash](31b01b82-8bda-40cf-ae70-f5c08a854df7.md) · *lex*
 - [The Lex Newsletter: The UK has a two-speed market problem](53bbbc38-a3ae-4628-8556-bddf2d43326b.md) · *markets* (equities, lex)
 - [Tesla’s ‘gravity-defying’ powers at risk as electric vehicle market slows](fc0e7bbc-940c-496a-bb97-14f3b2f6ca57.md) · *ft*
 - [The real threat to Israel’s existence comes from Iran, not Hamas](a38a06f6-19e9-4d23-9f2f-00bce17645e1.md) · *ft*
+- [Ocado investors urged to vote against proposed £14.8mn share award](793543a7-33d0-4a15-b946-f5b76606c30d.md) · *ft*
 - [An English garden that is a tribute to transient beauty](1f28e517-7b27-4007-82be-deeacf03f545.md) · *ft*
 - [Revenge will be the fuel of a second Trump administration](c615e7ef-4275-4e26-ae77-8bcce5ca696b.md) · *ft*
 - [Investors’ Chronicle: Hilton Food, WAG Payment Solutions, Caledonia Mining Corporation](700a8f7b-6fca-40f8-8428-f796cf58bfa7.md) · *ft*
@@ -88,13 +103,21 @@
 - [Assisted dying: an idea whose time has come](2d860ee4-63c1-44d4-b74d-8e9a52abfc0b.md) · *ft-view*
 - [How Google lost ground in the AI race](4dfc113f-ccbe-4d11-82b5-761c77fbda24.md) · *technology*
 - [Rising Federal Reserve chatter is not making life in markets easy](8c37ec35-6a9e-4637-8e84-ab30123d4909.md) · *markets*
+- [Hizbollah says Iran response to attack on Damascus consulate ‘inevitable’](2b5c616e-a75e-4a10-b2c7-abc32b40b8fb.md) · *ft*
 - [Letter: For future reference . . .](d7c87025-61c9-424c-8f15-7c319d9ef538.md) · *ft*
+- [Letter: Silicon Valley and the Frankenstein it’s created](1b87e603-ec9e-4ac2-a791-3d7dc60bad93.md) · *ft*
 - [Letter: Why Garrick members like to be buttoned-up](53faa606-0a95-4ecd-8b8d-2ad6a5c8fdd7.md) · *ft*
 - [Letter: De Tocqueville’s take on London clubland](a5d26421-9487-4f99-b9ec-356fb70e53e1.md) · *ft*
+- [Letter: Mexican beef — a cut above the rest, if you can find it](07d3dc4b-0cf1-422e-973a-14db795acfc7.md) · *ft*
+- [Letter: Give me super-strivers over screenagers any day](abb47080-848a-4018-afc9-7c26158e7cc0.md) · *ft*
+- [Letter: Betrayal, repentance and Christian martyrdom](0da5ae02-0360-4c92-b9e6-05ac16e9dfd2.md) · *ft*
 - [Letter: England’s lack of football silverware is symptomatic](aebdee68-dd3c-4f23-8cd1-08631d6fdaaa.md) · *ft*
 - [Letter: Two convictions, 40 years apart, yet little has changed](924f1f1a-32f9-4c31-9e53-df3e4092c416.md) · *ft*
 - [Letter: Holly’s hypnotic sound captured musicians’ hearts](2ce3447e-a0fd-46cf-ad80-4ae534bb1465.md) · *ft*
 - [Letter: American politics begins to sound like the inquisition](6dab733e-993c-4676-b779-4797f0ff2b32.md) · *ft*
+- [Letter: Status of Jerusalem is key to an enduring peace](8e6b80d3-2efe-44c3-97e1-9fb314178697.md) · *ft*
 - [Correction: Chris Hondros](12dad575-473b-428e-9b0c-754c555a9e47.md) · *ft*
 - [Terraform Labs and Do Kwon found liable for fraud in SEC case](e180b713-21db-49df-ac56-bfb019af920b.md) · *markets* (technology)
 - [Boeing awards outgoing CEO Dave Calhoun a 45% pay rise](870be064-5bd3-4595-951c-0c289ac9088b.md) · *ft*
+- [FT Crossword: Polymath number 1,277](c9ae6255-1e8d-448c-a971-e941d56f3559.md) · *ft*
+- [FT Crossword: Number 17,701](bf9f9590-499c-41e3-ad34-256b49af8db2.md) · *ft*

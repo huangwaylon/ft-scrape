@@ -1,11 +1,12 @@
 # 2024-03-13
 
-172 articles · [March 2024](../README.md)
+177 articles · [March 2024](../README.md)
 
 - [Letter: Why we’re doomed](8bcf525e-a54d-416e-99f2-f8d4d02e1c25.md) · *ft*
 - [Letter: How US avoids complicity in the Gaza catastrophe](81e3c7cd-a92d-44b1-a64f-070366de07e4.md) · *ft*
 - [Letter: Good to see you make case for chief happiness officers](51efd654-01bb-4bcb-9c24-9c21f4108114.md) · *ft*
 - [FT Crossword: Number 17,679](2d773a17-bab5-4b57-bf43-def4acd8ab78.md) · *ft*
+- [Letter: Fairer apportioning of the pie can boost productivity](18c8f193-0294-459f-bafa-9d92dbeb9160.md) · *ft*
 - [Glamour, razzmatazz and surprises at Oscar’s night](b59f03a9-cb92-472b-a99f-b74709b3e01c.md) · *ft*
 - [UK researchers seek to slash AI computing costs by a factor of 1,000](ba0a5ba0-980a-472f-a8d1-77f2602060f2.md) · *technology*
 - [Keir Starmer pledges free vote on legalising assisted dying in England](7b4fb293-ec7c-468f-9683-11a7ba1eda2c.md) · *ft*
@@ -48,6 +49,7 @@
 - [Ukraine needs 500,000 military recruits. Can it raise them?](d7e95021-df99-4e99-8105-5a8c3eb8d4ef.md) · *ft*
 - [The surprise winner of the US-China chip wars](3e5aacfc-667f-4624-9f29-9a9547d2ab68.md) · *ft*
 - [Japanese workers secure biggest pay rise in three decades](4dded4bb-a608-4f9a-9f54-e6af47caef8f.md) · *ft*
+- [FirstFT: EY’s new boss Janet Truncale sets out her top team](4700697f-637e-40d0-9add-e64121236874.md) · *martin-wolf*
 - [Cathay Pacific reports highest annual profit since 2010 on strong flights demand](d298f8f6-7b2f-4d5b-891c-43ca713f5ce6.md) · *ft*
 - [How the EU forged a deal to fund another €5bn in weapons for Ukraine](c59b9d8f-6003-4c49-a3c5-b2292cd49589.md) · *ft*
 - [Bar is rising for companies’ disclosure of climate risk information](45fa4acd-e861-452b-82e7-b2e66b7c271d.md) · *markets*
@@ -85,6 +87,7 @@
 - [Asturias — why Spain’s cool coast is this summer’s hot destination](706c4f25-ece3-4e28-9dc7-8b58e4bc809b.md) · *ft*
 - [ECB to rely more on bank lending as it shrinks balance sheet](5ac0fe73-9aea-4fe2-8cea-51d40702a82b.md) · *markets*
 - [US House votes through bill to ban TikTok](b1206aa9-2796-4dc6-abc2-15dcceb636e7.md) · *technology*
+- [Kacey Musgraves: Deeper Well album review — coffee-shop folk and a hint of psychedelia](54566b37-c88d-4163-a6ee-f53f78a95ca5.md) · *ft*
 - [Rishi Sunak seeks to block foreign state takeover of the Telegraph](3b025f0f-f44a-4ddc-b2e5-e452a3dd6d86.md) · *ft*
 - [Activist demands Glencore move its primary listing from London to Sydney](fde4cadb-f0ba-469c-8f9c-f646de38963e.md) · *markets*
 - [The demise of hobbies makes our homes a lot less fun](1878952c-168d-40b6-b880-217fd883e7fd.md) · *ft*
@@ -109,8 +112,10 @@
 - [Are you a workaholic?](300de1de-64e4-46a0-ac12-d524a6813d8b.md) · *ft*
 - [Jeremy Hunt says ambition to scrap national insurance could take ‘many parliaments’](c5530945-966e-458c-9422-b0e7ff4d03a0.md) · *ft*
 - [Nvidia’s profit machine can withstand higher tax bills](28ae4a53-770a-44f7-be8f-9fe3cb113f3f.md) · *lex* (technology)
+- [The political temptations of ‘nationalisation-lite’ at Thames Water](471e0b2f-43b4-4293-a2c0-2f54527198ac.md) · *ft*
 - [Doug Cifu has let FT Alphaville down](9bd61cca-50a7-4cd3-9d3a-a9dabb7a0bea.md) · *alphaville*
 - [Turning Point: The Bomb and the Cold War — new Netflix documentary takes the baton from Oppenheimer](45e7cb90-3b8f-4ab0-bcf1-0c2a952079da.md) · *ft*
+- [Yard Act: Where’s My Utopia? album review — post-punk riffs, sampladelic snatches and a David Thewlis cameo](45fb3a4a-7cfa-41f3-81ed-4c9782d142e3.md) · *ft*
 - [AI explores ‘dark genome’ to shed light on cancer growth](2851edf3-4a5c-42a0-b3e5-36fec787f808.md) · *technology*
 - [From TikTok to shipbuilding: new fronts in US-China trade tussle](a717aa6a-d027-42a0-90d6-7749bec599d9.md) · *martin-wolf*
 - [Hollywood power broker splits with UTA over $950,000 expenses fund](606aa25a-f9a6-415f-8da3-adf2d7d3b90c.md) · *ft*

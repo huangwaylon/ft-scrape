@@ -1,6 +1,6 @@
 # 2024-02-17
 
-35 articles · [February 2024](../README.md)
+38 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,658](fe97a9d1-cb8a-4e42-91d9-1af9fba8632b.md) · *ft*
 - [FT Crossword: Polymath number 1,270](26797ccd-f5c2-490c-9642-664e468512ee.md) · *ft*
@@ -22,7 +22,9 @@
 - [The unbelievable lightness of Ana Khouri’s New York home](b8afca7a-7de7-480b-b3e0-f400d8fdb57e.md) · *ft*
 - [How to democratise the UK stock market, one research note at a time](b46b4cfc-5712-48d2-a5ec-b99485f5f1da.md) · *equities*
 - [Edward Enninful on Robert Mapplethorpe](5e896a3d-cc45-400d-804e-b7132cb6d454.md) · *ft*
+- [Transcript: Swamp Notes — Donald Trump takes on Nato (again)](ac737458-e3a9-476b-8eb8-78bc09ea7be4.md) · *ft*
 - [A rare encounter with Aston Villa’s owner](7625957c-37fa-42fd-8d10-3509a8ddd011.md) · *ft*
+- [UK minister calls for Nato countries to ‘step up’ on defence spending](ab2f1e12-d092-482e-a714-18a5b7b69595.md) · *ft*
 - [Donald Trump’s legal woes come to a head in his hometown of New York](4afb642f-b973-4b99-9464-09d892b21e24.md) · *ft*
 - [Farmers on the march](cd2cd90f-9161-4ae1-96a2-c563dee6c60d.md) · *ft*
 - [Liquidators for China’s Evergrande prepare to sue PwC over audits](434e4b63-c3f9-4b57-b077-340305ecdfda.md) · *ft*
@@ -34,6 +36,7 @@
 - [Deloitte scales back UK deals business after profitability review](b98b3315-9188-45ff-8d77-049519e21f50.md) · *ft*
 - [Diego Della Valle cements French connection with planned Tod’s delisting](8ea116ba-2fa5-406f-8984-2bd29474f67d.md) · *ft*
 - [Senior lawyer urges UK Labour to tighten disciplinary system after antisemitism row](13a4cbbb-ff76-4bc8-978c-93561baf25ff.md) · *ft*
+- [Barclays chief under pressure to win over sceptics with strategy update](858317f9-b261-48e7-81d5-7d967dc7e02e.md) · *ft*
 - [UK electronics chain Currys rejects takeover bid from Elliott](1f801228-a667-4310-ab9a-b15db7035045.md) · *markets*
 - [Orbán pledges to back Sweden Nato bid as he seeks to dispel domestic scandal](485a205b-28e0-42b8-9469-41d5744b37a5.md) · *ft*
 - [Russians risk arrest to mourn Alexei Navalny with vigils and flowers](236e5702-5fff-4bf8-aa00-aadf91e36bf9.md) · *ft*

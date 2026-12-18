@@ -1,6 +1,6 @@
 # 2024-03-05
 
-160 articles · [March 2024](../README.md)
+163 articles · [March 2024](../README.md)
 
 - [Letter: Time to make clear what a Trump win really portends](9900a5d0-2d03-4925-81fb-e34a9b53b077.md) · *ft*
 - [FT Crossword: Number 17,672](f76252d4-7071-4b85-8cd4-b193f887d3d9.md) · *ft*
@@ -23,6 +23,7 @@
 - [Sticky services inflation emboldens ECB to resist calls for rate cuts](fb888fa0-c9f1-474d-a4cd-0a82ae2caed1.md) · *ft*
 - [EU states wary of funding Brussels defence ‘power grab’](1d6d7c23-b2e3-4dd6-818a-138bd21726af.md) · *ft*
 - [America’s economic security doctrine has taken on a darker hue](f9e0f492-9141-4c17-8551-ad5c45ae1f09.md) · *ft*
+- [Opec+ defers tricky decision on production increases](53ff038c-e399-444e-a4a6-1a72de078889.md) · *markets*
 - [Imperial College London academics worked with Chinese military-linked institutions](73e5ef6f-0e67-449f-a520-1f2df20276be.md) · *ft*
 - [Archival and custom-made looks set to dominate the Oscars](22d5b6e4-e939-4f56-ad36-7ad95fd52849.md) · *ft*
 - [LVMH-owned Sephora seizes on ‘lipstick effect’ as it aims for €20bn sales goal](fc454912-4025-4436-ae85-cea50ce638a3.md) · *ft*
@@ -58,6 +59,8 @@
 - [How Black artists forged a new language for a modern age — Metropolitan Museum exhibition review](c103adf2-9f0d-48e5-9838-190c3d4adbb1.md) · *ft*
 - [Can a methane-tracking satellite help reduce emissions?](d3d8e7fe-4f0f-4eaf-9bc3-ae99b3fa322a.md) · *markets*
 - [NHS consultants in England to vote on new pay deal in push to end strikes](332c16c5-dc58-4101-9799-5628e7248360.md) · *ft*
+- [GB News owner pumps in further £41mn in funding as losses widen](42e2dee8-e5f7-4ae0-be4f-248bb9403387.md) · *ft*
+- [NHS watchdog blocks breast cancer drug in England](5ebcea4a-4956-421d-a014-3f0b37bde5f3.md) · *ft*
 - [Does quantitative easing deserve to come out of the sin bin?](e7cc7388-fa64-4233-8b15-d98c4f795c58.md) · *ft*
 - [Jeremy Hunt to unveil £10bn personal tax cut in the Budget](79f9575c-6e59-4fcf-91ce-01bd51510fec.md) · *ft*
 - [The six swing states that will decide the US presidential race](c605260b-8e35-455d-873d-d71717db922e.md) · *ft*

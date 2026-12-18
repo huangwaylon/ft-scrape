@@ -1,45 +1,91 @@
 # 2024-05-01
 
-43 articles · [May 2024](../README.md)
+89 articles · [May 2024](../README.md)
 
+- [Brexit border checks on EU imports come into force](7caeb57d-4be7-48cc-ad0a-323f1e404060.md) · *ft*
+- [What triggered Noel Quinn’s shock exit from HSBC](6f1ff561-8dac-4b2e-b377-436cafd29bb7.md) · *ft*
 - [Transcript: What the US non-compete ban could mean for workers](57f9b828-e17c-41ca-a2c7-ceb363a621b2.md) · *ft*
 - [ETFs tracking lawmakers’ trades ‘outperform’](14339d5b-5a5f-4e4a-8293-ff3a2e25d526.md) · *equities*
+- [Japan Tobacco reshapes supply chains to protect Russia business](a96fde2e-838f-4a86-bf37-27d9dffca613.md) · *ft*
+- [Swim Dem Crew is making a bigger splash](d38b15e2-6a91-477b-9fc4-13fdb27a987a.md) · *ft*
+- [Letter: Much has happened since Mandela’s inauguration](98a553c9-c0d3-4dad-9644-fc7ead5361f4.md) · *ft*
 - [Pfizer plans direct-to-consumer platform for Covid and migraine treatments](4e7a2bc7-0de7-4948-bfd3-bda210e56c12.md) · *ft*
+- [Theatre funds and mega-investors edge out ‘angels’ in thriving West End](b1072566-27ae-4a34-b9bd-340bc4455610.md) · *ft*
 - [How to understand Modi’s India](177f21de-702f-4c16-adf8-eea79eb46801.md) · *ft*
 - [Why HSBC’s CEO is leaving](85f5b488-3cbb-4f7d-9408-e74bc7268d6d.md) · *ft*
 - [Letter: It’s worth recalling how Clinton achieved a budget surplus](aaec3f06-ed23-482c-bc3a-7ba4a0f009ef.md) · *ft*
 - [Investors Trump-proof portfolios as risks rise ahead of US election](51aa8e96-610d-431d-8a88-53b42e83a89b.md) · *ft*
 - [‘Big Bang’ EU countries risk losing competitive edge](05722dc9-e0c3-4bef-a1d4-f95487f4a46d.md) · *ft*
 - [Microsoft to power data centres with big Brookfield renewables deal](70f3ce57-1d02-4aa9-a94f-d8d728671672.md) · *ft*
+- [Bottega Veneta’s Matthieu Blazy: ‘If I do just fashion, I will go cuckoo’](e685d7de-1c82-42da-b7d7-546f2ebf0905.md) · *ft*
+- [The case for addressing private equity prejudice](14bf429f-586e-4681-acf2-9a153a203787.md) · *markets*
+- [Transcript: Private equity’s green thumb](ba73637f-7aa5-4636-9993-7e4edf6481a4.md) · *ft*
 - [Berkshire after Buffett: can any stockpicker follow the Oracle?](fd3b3324-d775-4e09-a916-76f2f3ac675b.md) · *equities*
 - [The Fed is stuck, and so are stocks](da37ff83-26a4-4f2c-87ff-562d3c7f2ac2.md) · *unhedged*
 - [FTAV’s further reading](acdb512a-a55f-4965-b10a-c4c9f88f8dc1.md) · *alphaville*
+- [Aston Martin losses jump 90% as SUV sales drop](e940dbf7-6021-482a-9c23-f3ae3f905731.md) · *ft*
+- [GSK pushes back on FTC ‘junk patents’ claim as it raises profit outlook](3910ca6e-074d-4f25-a43a-a994fd5495d3.md) · *ft*
+- [Hedge fund Graham Capital wants New York office as others cut space](451f2bef-c7a0-4115-a010-73983ce2bd2c.md) · *markets*
 - [Power price plunge means cuts for Europe’s utilities](6ca0fa8b-dd57-48e8-b416-e9a8e16810c1.md) · *lex*
+- [Do not ignore Africa, World Bank head tells wealthy nations](95eaac18-bd50-4af7-ac51-a2a2b3dafbdb.md) · *ft*
 - [Adults, not students, are America’s problem](19890269-fe64-429d-994a-e2002bac3443.md) · *ft*
+- [JPMorgan’s ETF head poached by Goldman Sachs](e96a7fcf-89b0-4f28-874b-be290c361e6f.md) · *markets*
 - [UK inflation: From too high, to too low?](14b946e6-fed1-4a7c-958e-0f1232e37c71.md) · *alphaville*
+- [The Fall Guy film review — Ryan Gosling and Emily Blunt lend easy charm to madcap caper](b55f7107-e361-4927-a819-c45d43426e95.md) · *ft*
+- [Grilled cheese and apple salad — a Honey & Co recipe](9a153595-4ab9-42a5-92e1-497561e16767.md) · *ft*
 - [The Buddha of Suburbia theatre review — a joyous staging of Hanif Kureishi’s novel](9cf1ee5d-524d-4f9d-b31a-460e35b25344.md) · *ft*
 - [The second coming of Ed Miliband](77b1b655-fd1e-44e9-8da4-95f7f0efe62e.md) · *ft*
+- [Paul Auster, novelist, 1947-2024](fe7dc270-92c2-4f0b-a79b-2e14c76b4c60.md) · *ft*
+- [Mayoral elections mark milestone for English devolution](57fd06b4-b6d8-413e-bdd4-f395503ca6cc.md) · *ft*
+- [Flying taxi start-up Volocopter in crunch talks with investors](d717e201-383e-426d-8fe6-126bf917f251.md) · *technology*
+- [Bridge: Deciding card lower than might appear at first sight, but no less important](22a931eb-6d3d-4d85-a67a-60fa1dd86242.md) · *ft*
 - [Momentum parties and hangovers](89798c02-494a-4cf4-8243-829325fd23fd.md) · *alphaville* (markets, equities)
 - [BBVA reveals Sabadell bid valuing rival at €12bn](62c5b3c7-7326-47d5-8f40-0a0c71f0d538.md) · *ft*
+- [The dark side of Oman’s night-time bioluminescence](a98281de-90f9-46eb-8776-bb6848965ac7.md) · *ft*
 - [The Lex Newsletter: Finding the edge](ed1e782c-21da-44d4-bf60-a00324af3b80.md) · *lex*
+- [Kora and guitar blend engagingly on Ballaké Sissoko and Derek Gripper’s joint album](198da06a-f49d-4a7a-a808-7df8d992a9bf.md) · *ft*
+- [Johnson & Johnson proposes $6.5bn deal to settle talc cancer lawsuits](94be78d3-5086-4df5-9703-ee3ba37b1f75.md) · *ft*
+- [UK Home Office detains asylum seekers destined for Rwanda](d6f5a88b-e9d8-455a-bf2e-7fde8924bed7.md) · *ft*
 - [Immigration can help Europe bridge the demographic deficit](3e92cbeb-5f7f-4638-8907-634d27d0fe1f.md) · *ft*
 - [The limits of what high interest rates can now achieve](a1866907-6b83-4493-91ca-91b04c60d1b7.md) · *ft*
+- [Poland probes state oil group’s Swiss subsidiary for alleged Hizbollah links](495a8fbb-98c7-489c-93a0-63f634495ba0.md) · *markets*
+- [Marjorie Taylor Greene moves to oust Republican Speaker Mike Johnson](b793be59-bb40-4437-98f1-8f47d6a09d9c.md) · *ft*
 - [Johnson & Johnson talc settlement shows limits of bankruptcy tactics](971ce49f-ac84-4ec1-9da3-70c19517fc3b.md) · *lex*
 - [Kamasi Washington goes further down the jazz-fusion path in Fearless Movement — album review](1154ca5c-02ca-473d-b56d-302bcbe31473.md) · *ft*
+- [Police raid UCLA protest camp as clashes over Gaza spread across US](af53adb2-06c3-418e-bcc7-65fdff3bf722.md) · *ft*
 - [US includes Chinese groups in sanctions over aid to Russian military](6697cbd4-80ea-4701-833e-0bb2cb992c78.md) · *ft*
+- [Cruise line Viking has buoyant debut in year’s second-largest US IPO](45d23964-3639-40eb-a336-b4db7abe597d.md) · *markets*
 - [Federal Reserve chair Jay Powell signals interest rates will remain higher for longer](5babf13a-3a23-4b24-947f-a958c3df0192.md) · *ft*
 - [Interest earned by big UK high street banks on BoE reserves surges to £9.2bn](9d954577-38c8-480f-ac9a-e9b5aa8263bf.md) · *ft*
+- [Harvey Weinstein will be retried after rape conviction overturned](e936afbe-13e3-40d8-bcef-ed484327d677.md) · *ft*
+- [Trade unions warn Labour to honour pledges to boost UK workers’ rights](a69d3cb2-8cad-4320-a717-135afe4d5d68.md) · *ft*
 - [Manchester’s Co-op Live arena cancels opening concert a third time](204231e8-6125-4f21-8db1-3a5b8ec5bc61.md) · *ft*
+- [FTC accuses ex-Pioneer boss of seeking to collude with Opec](aac55afc-78a2-415b-bb1b-b6118fa5e2eb.md) · *markets*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](02554077-9f6d-4ea2-9358-5238e2f902f6.md) · *ft*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](0c472251-73ae-4266-ae69-24c2f8395618.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](1a817bc3-9c1b-4c0b-850f-6bf1e5574980.md) · *ft*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](1d054ae6-c11c-47ed-bf4f-bd01202a43ad.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](2091aba8-0789-4ce4-ba76-215c54a41ffe.md) · *ft*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](22b26234-94a4-48c8-910c-9c637271b270.md) · *ft*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](2d139ac7-9395-45a7-8350-10ad6d57ba4d.md) · *ft*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](2ed131a9-53a5-4786-9cf0-1a4d14f7340f.md) · *ft*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](32388860-c1c8-4b9a-8607-f28cd869a2f7.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](32414e05-959e-46d7-8e62-5cf9cab306c0.md) · *ft*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](37904f20-b3a8-4dfd-9b48-d0c93127e78a.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](3cd03e6d-be24-49f0-8cfb-92b9ef18d7be.md) · *ft*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](41019ee5-a626-4092-9f9d-91365dd50c2d.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](7f2e127f-3147-4060-9c80-21ad506d1257.md) · *ft*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](802705cd-7bc7-463c-858f-316cbff01ae0.md) · *ft*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](8e15efec-3b55-4520-9e34-1180580a13e6.md) · *ft*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](a291f9a8-f4f0-406b-9198-2715d9a0673e.md) · *ft*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](b318b896-c97b-4de2-aff5-15b763977a4a.md) · *ft*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](b475e970-c037-499f-b69e-d9226fb021db.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](bcb2c295-952b-4686-8581-6c46d525949f.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](c2973eac-16c3-47b3-9e45-64d5da0e7e8a.md) · *equities*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](d2a7fe96-53aa-4d40-a2f0-7a9d9ef55e6d.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](e134ec00-d838-45f3-be53-13e5c8571905.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](ed98ecdd-524b-4663-922b-c36b82204437.md) · *ft*
+- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](fd1973bb-fce1-4f9a-81b5-935765d78fbc.md) · *ft*
 - [Letter: Taking back control, but not as Leavers envisaged it](26e9dd5d-64b4-4912-aa8a-487a0135c3bc.md) · *ft*
 - [FT Crossword: Number 17,723](30a62fba-e8d7-4aa4-ba6b-9de05206a3bd.md) · *ft*
 - [Letter: Who can blame investors for going straight to the IRs](5ef88761-b478-40e6-9aaf-8e07d77821d7.md) · *ft*

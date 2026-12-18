@@ -1,10 +1,11 @@
 # 2024-04-19
 
-69 articles · [April 2024](../README.md)
+83 articles · [April 2024](../README.md)
 
 - [Letter: With LVT, there’s no need for crazy property levies](14b3ccf8-c797-46d6-9370-8950a3e1963f.md) · *ft*
 - [Letter: China’s net zero strategy has conflicting goals](4bd7afc4-3ec1-4dc2-a983-bd5cb384182a.md) · *ft*
 - [Letter: EV infrastructure is a job for car and battery makers](ed6819ed-5265-46f8-8350-ecddcce85bbd.md) · *ft*
+- [Letter: Why debt limits don’t work](63158531-b376-4ba7-874c-ec8483d6012a.md) · *martin-wolf*
 - [Letter: A business must tap the talent of diverse groups to be successful](3f98342a-d977-492f-89d1-d316dbdcf64a.md) · *ft*
 - [India election opens as Narendra Modi seeks third term in power](3b3fd049-7853-4fde-9226-ed4bca22238d.md) · *ft*
 - [Countdown to Paris Olympics](48898ba4-5122-49c2-b63b-4eaa41d9ebf9.md) · *ft*
@@ -13,20 +14,29 @@
 - [London house prices underperformed rest of UK for past 8 years](2314dac6-b5e0-458a-ae39-7102d3a1c11f.md) · *ft*
 - [The surprising data behind supercentenarians](912c2b53-65eb-4c5c-96d3-605f8872dbbe.md) · *ft*
 - [Delays to OFR funds recognition scheme leave UK out in the cold](c7e2f128-ee7a-4905-b2fd-d72ff93e8e4a.md) · *markets*
+- [Before the Queen Falls Asleep — love in a traumatised world](ebdca7de-8c5e-4b68-8765-cf06ff997846.md) · *ft*
+- [The struggle to choose the right mortgage](21a0b214-2606-41bd-a2f3-423c896dc9ba.md) · *ft*
 - [EU watchdog warns bloc still needs Russian LNG](1ba32ff0-14c9-4b2f-a9f8-0083b7798d4f.md) · *markets*
+- [Concentrated power at the top of businesses remains a red flag](50182550-1afa-4082-8751-f63cb2d75720.md) · *lex*
 - [European carbon trading catching less than quarter of airline emissions, data finds](9da780a6-0f93-4d25-a956-22d48dafcfb0.md) · *ft*
 - [It’s time to help the multi pension generation](1fa2afb8-6f24-4c49-bb73-381f25e77292.md) · *ft*
 - [The elegant languor of Lamu](1a6f187d-514a-4f58-a867-485214bd2301.md) · *ft*
+- [Hedge fund pushes for power firm to be excluded from Ukraine debt deal](d0d50fe0-ab00-4f09-8b86-51c0bc476edb.md) · *markets*
 - [Why are fake plants suddenly everywhere?](7a46d72f-49d8-48f9-8047-0a2bb51723dc.md) · *ft*
 - [Why are American roads so dangerous?](9c936d97-5088-4edd-a8bd-628f7c7bba31.md) · *ft*
 - [US aid delays leave Ukrainians at low ebb](da68b725-cc44-41dd-ad13-d3a66c233bf1.md) · *ft*
+- [The ‘brain waste’ of skilled migrants in Europe](58b9ade8-43b8-4b7a-8f77-d4129123fd07.md) · *ft*
+- [JPMorgan warns of need for ‘reality check’ on phasing out fossil fuels](352b38a7-f298-4b54-adc2-f4cc1b17444b.md) · *markets*
 - [Culture chat: ‘Civil War’ is not the film you think it is](8220d7e5-230d-42ba-91bb-85e85e5dad56.md) · *ft*
+- [Coming soon: The Five Minute Investor from Money Clinic](3ce4aa0a-ba33-4438-8b66-984f8c0c0841.md) · *ft*
+- [Taylor Swift: The Tortured Poets Department review — heartbreak inspires anguish, anger and a career highlight](66753273-04d3-49c4-ac5a-6e48a7d3a27c.md) · *ft*
 - [Woodside Energy chief defends climate plan ahead of shareholder vote](85312266-5238-4f67-ba3c-ab545784d7fc.md) · *markets*
 - [How EU leaders fudged a compromise on integration of capital markets](78069e03-0892-4757-a78b-efad4130135e.md) · *markets*
 - [Regime change is here](56ba5db3-d956-4004-8fe8-6c118be72d00.md) · *unhedged* (markets)
 - [Transcript: Big business bets on Modi](d7c2f2d7-4ae7-4416-90cf-eb54cf82a097.md) · *ft*
 - [Transcript: Culture chat — ‘Civil War’ is not the film you think it is](fd66f212-0a64-4414-b6c2-b01f8debedec.md) · *ft*
 - [Apple removes WhatsApp and Threads from China store under pressure from Beijing](17b0059b-14b5-42fa-a84f-7de7a05ac08a.md) · *technology*
+- [British retail sales stagnate as shoppers cut back on groceries](d9995f34-4f7e-4ed1-a157-19ed9601d41a.md) · *ft*
 - [FTAV’s further reading](2e783639-a990-4348-9517-292eca57bb76.md) · *alphaville*
 - [Taylor Swift broke Spotify](38b0c6bc-1a02-424c-9774-6e9401778fb1.md) · *alphaville*
 - [Schneider Electric weighs deal for software maker Bentley Systems](2d65ce81-7dd4-4af5-9c7f-fa45aee95cf4.md) · *technology*
@@ -49,6 +59,7 @@
 - [Love’s Labour’s Lost, RSC review — Shakespeare updated with lashings of White Lotus](95e7ab4b-a725-43fe-bfc6-f914f97ffcef.md) · *ft*
 - [Oil market shrugs off Israeli strikes on Iran](67a89fba-bda5-4fcc-bc7f-32f0d60a9557.md) · *markets*
 - [Music and sports fans told: brace for a summer of ticket scams](f85d8bdb-8405-437b-a429-89e737a943fc.md) · *ft*
+- [Tyler Cowen: Why we will learn to love AI](5c744d08-4326-4154-8398-3ff0dd1ec5ce.md) · *technology*
 - [Rent the Runway needs more than AI to go from rags to riches](27a87f54-5514-4af4-aaec-0c62a4595f6b.md) · *lex*
 - [The radical repricing of US interest rates](5f544dda-3059-47fc-b664-5434b8f7f42f.md) · *ft-view*
 - [FTAV’s Friday charts quiz](2b943871-825f-4835-bb45-4f139d51dcad.md) · *alphaville*
@@ -61,6 +72,8 @@
 - [Ken Griffin’s trading firm blasts Trump Media boss as ‘loser’](38563d9a-952a-4613-a1e9-a65ef153e16e.md) · *equities*
 - [Investors’ Chronicle: Learnings Technologies Group, Asos, Saga](20c21523-2e86-44e9-b183-abe3cd2e8e45.md) · *ft*
 - [Directors’ Deals: PHP head seeks healthy return](aa2d1c2b-9e78-4a9f-b08a-c0aecac87b66.md) · *ft*
+- [‘Reality check’ for the green transition](3949840d-4ffb-4b3d-be11-fc6eee4c6cc6.md) · *markets*
+- [Military briefing: the Israeli missiles used to strike Iran](56064051-e880-43db-b7e9-a56717c8c38b.md) · *ft*
 - [Investor nerves tested as market themes unravel](5f0e0d32-8b92-4f58-9b1b-cf196474de2f.md) · *markets* (equities, technology)
 - [Transcript: Prime ministers’ legacies — Sunak, Truss and Brown](121d7813-c1ba-4e04-abff-731d55405dc7.md) · *ft*
 - [US lawmakers set to vote on plan to advance aid to Ukraine and Israel](6a99a325-3110-4bca-aa16-b89bd4e26318.md) · *ft*
@@ -70,4 +83,5 @@
 - [Letter: My Thai dry FT Weekend](85b9ca17-5a3d-4f59-90a3-c9206b61172d.md) · *ft*
 - [Donald Trump’s $175mn bond should be invalidated, New York attorney-general says](46f72518-d26d-4003-b3ed-ff72620c5ed4.md) · *ft*
 - [Nvidia drops 10% as investors see risk in Big Tech shares](e7d5852e-a310-470f-a26e-d31fa205e9a0.md) · *markets* (equities, technology)
+- [Slash tax on profits from Russia’s frozen assets, US urges allies](d69304d4-0a44-43b4-8d04-c061b944694b.md) · *ft*
 - [FT Crossword: Number 17,713](bf552cbf-eb0d-4114-9187-90f312ceb4fd.md) · *ft*

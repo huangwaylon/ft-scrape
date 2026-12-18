@@ -1,6 +1,6 @@
 # 2024-04-01
 
-99 articles · [April 2024](../README.md)
+114 articles · [April 2024](../README.md)
 
 - [Letter: Cricket, like elections, is a time-consuming spectacle](b2a258e9-6ebd-454b-a25e-6d0d623c6495.md) · *ft*
 - [Letter: A large, contented middle class is what China needs](517b1484-435e-4157-a78e-c178f8f7ca69.md) · *martin-wolf*
@@ -11,6 +11,7 @@
 - [Lessons from a quarter century of the national minimum wage](8cb68400-994f-497b-ad76-a33b05ce83c7.md) · *ft*
 - [Historian Avi Shlaim: ‘I remain hopeful Israel will start to act rationally’](fcf7575d-3f4f-4299-b24b-51d058ccca18.md) · *ft*
 - [Letter: Europe tech is well placed to take on Silicon Valley](6bf83564-d4bb-4a7d-898a-043a31f0fc03.md) · *ft*
+- [Letter: Empowering workers will help the bottom line](c5d06e27-1c2f-473b-b31e-fbda04b9066b.md) · *ft*
 - [Paddy Power owner Flutter hopes US listing will draw in retail investors](5b4e0f79-591a-4b18-b157-c9e4dfdd1a24.md) · *equities*
 - [Investors are still underestimating the long-term impact of AI](a171bd7c-7f70-4145-acd5-beeb0b8da732.md) · *markets* (equities, technology)
 - [Rheinmetall chief urges Europe to build defence tech champions](8ca72e24-4f8e-40bf-aa02-e91eb2cbb187.md) · *ft*
@@ -62,14 +63,17 @@
 - [Do our economic headlines connect?](6cfc0be5-68a7-4a38-9779-f37974927a90.md) · *ft*
 - [US broker shake-up leaves real estate stocks in the cold](cdefbf49-f48e-47fc-8008-135a9b795f0b.md) · *lex*
 - [Israel passes bill to shut local Al Jazeera office](61672660-0e8c-4847-962e-65b84dc3e533.md) · *ft*
+- [It’s good for rival superpowers to talk](cfcf5a5b-6d57-477a-86bc-4d7e0e09c166.md) · *technology*
 - [Liberty Media plans US growth for MotoGP after €4.2bn deal](5dfa2718-21c7-4b4f-9deb-dcd3004f3319.md) · *ft*
 - [Treasury yields climb after stubborn US inflation data](7c7b551f-fc0e-464e-82c9-da7251efc0af.md) · *markets* (equities)
 - [Global glut turns solar panels into garden fencing option](2ea6bf6d-04e9-453b-a35f-cd6431cfc7bf.md) · *ft*
 - [Tiger Global closes $2.2bn fund well below its original target](4e2cb89e-c562-4dea-8ef9-c5266d1e992d.md) · *markets* (technology)
+- [MPs challenge government claims China cyber attack was unsuccessful](fb69ab74-f473-474e-aa5c-0bf68c496860.md) · *technology*
 - [FT Crossword: Number 17,697](28d3c360-4841-463a-9e95-c8646bb8a911.md) · *ft*
 - [US and UK sign landmark agreement on testing safety of AI](4bafe002-4e38-4d2b-94e0-5a0d319252c5.md) · *technology*
 - [Britain’s seasonal worker scheme leaves many migrants in debt, research finds](a2317711-29a7-463c-be18-bdce1e453a29.md) · *ft*
 - [Florida voters to decide whether to protect abortion rights](7e7ff5f4-197d-4f6e-8577-9030eb8bd9c2.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](039c27b3-631b-4232-9668-6acc93f83f31.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](0593cae1-de2f-437c-8271-e1cc1e4776d3.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](0779dde3-aa74-4849-94d1-c7b6f10f2596.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](0c876ed4-bded-42ab-9343-122807c77a91.md) · *ft*
@@ -79,13 +83,24 @@
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](17a0a226-16f5-44d8-99c9-a2cc722ccbac.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](18852fdd-bac0-49e3-8c53-5dedd542740d.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](19814253-a442-4c8d-9967-4a58c3fc6ebb.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](26acdd27-4533-4ebc-aae7-988c8b967270.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](2c68d923-83a8-4e87-af2e-377d8dd3946c.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](31c9ec0d-e863-4afb-bd7b-01ab5a303e30.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](33721dc8-f565-44eb-9613-5299f9624d9e.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](3a519744-fb9c-4dd6-b188-d67c055d1e21.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](561ca6f3-c7ea-4a29-9ab0-5291b809914b.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](580d4880-f7d4-44bd-a550-e4d010616059.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](60797ace-d3c6-4bf4-9f39-d5e384c98305.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](61bf329d-863b-45b8-ad4e-59df35452957.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](66767125-491d-48c4-9735-730bd27359fe.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](6b420b24-4b6b-42e9-8ec0-c22c7e338e3b.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](6fd2f721-fc5d-41e1-9fb7-93be58421a64.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](704f63e7-99cb-4235-ba7d-b976bbcc299e.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](755165a6-e92b-4bb9-ae5b-f9a0c1ae4433.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](824ae197-767e-4b1e-9df5-baac889264d2.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](8dc17f54-fefa-402d-9981-128a16479d95.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](90d89b87-1340-43fe-a3e8-a90eb89df144.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](934b05ec-6f1a-4cc3-891c-058879f46f32.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](95b32691-6a50-4fdc-b280-aef5fdb217a2.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](af51a998-8f25-4600-8a1f-24f888561cc7.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](b8fb5f07-b977-4ecc-95c9-37b3eda597bd.md) · *ft*

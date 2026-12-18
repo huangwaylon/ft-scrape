@@ -1,15 +1,21 @@
 # 2024-05-05
 
-17 articles · [May 2024](../README.md)
+25 articles · [May 2024](../README.md)
 
 - [Can the UK retain its allure for Hollywood film and TV production?](486818ef-62ed-4138-9fb5-dd3335983fd8.md) · *ft*
 - [The City’s analyst rankings raise more questions than they answer](b41906f1-49ae-44af-918f-a9bd9ee65ae2.md) · *lex*
 - [Windfall tax weighs heavy on North Sea producers](ceb1d4af-c1c5-4909-aba4-f967aaaba1c3.md) · *markets*
+- [Shell plant reported millions of ‘phantom’ carbon credits](93938a1b-dc36-4ea6-9308-170189be0cb0.md) · *markets*
 - [Joe Biden’s China probe throws lifeline to South Korean and Japanese shipyards](7651bc2b-5bc4-4a88-ac6b-e233008afb99.md) · *ft*
+- [A star producer takes on the K-pop patriarchy](304ff2ce-c285-4c23-b129-0d073730f0cb.md) · *ft*
+- [Five villas tailor-made for hosting parties](559adaeb-6dac-497a-8003-626a1c640ef2.md) · *ft*
 - [Michael Platt’s BlueCrest prepares to expand trading teams](2b48409f-e6b8-4244-8e70-64d55cc7e9b6.md) · *markets*
 - [Chad’s president looks to shore up regime as he seeks new alliances](b362024b-6fea-45a8-aa5a-4b26d9deae48.md) · *ft*
+- [Russia plotting sabotage across Europe, intelligence agencies warn](c88509f9-c9bd-46f4-8a5c-9b2bdd3c3dd3.md) · *technology*
 - [Labour vows to champion science and heal rifts](76849034-092a-45cc-831c-f5f5d355b9bd.md) · *ft*
+- [How Goldman Sachs grew up: 25 years since Wall Street’s elite firm went public](b3b060dd-2680-4a11-b086-e429dcbab6d4.md) · *markets*
 - [Kristi Noem and the truth about self-destruction](3a1b891e-8f70-4ce9-b80a-3df5f96e7016.md) · *ft*
+- [Mubadala Capital plans $13.5bn biofuels investment in Brazil](bef4fc45-3837-45fb-8704-a18483386dbf.md) · *ft*
 - [Israel votes to shut down Al Jazeera in the country](140294f0-e482-4f5c-a0c1-a6bbe71e5d0a.md) · *ft*
 - [Listless inflows dim hopes of revival for long-suffering active funds](c06c01b8-408e-4897-8556-53a8365ff055.md) · *markets*
 - [Trump vs Biden: who is winning with six months to go?](6b1763dc-b290-4c76-b9a9-582909ebffd5.md) · *ft*
@@ -19,3 +25,5 @@
 - [ArcelorMittal warns that one of its main divisions could quit UK](bf8f928a-149b-4b62-ab84-5ff66a42a061.md) · *ft*
 - [President Xi in Paris, Met Gala in New York and a rate decision in London](47ccb5e2-a03f-43f5-857c-741e2c0c8ad7.md) · *ft*
 - [Russian finance flows slump after US targets Vladimir Putin’s war machine](b4a556b0-0402-4114-9428-869bd49cf23c.md) · *markets*
+- [Heineken to reopen closed UK pubs as cost of living pressures ease](91b9419d-e3d4-4693-ac88-bf34730c6bdc.md) · *ft*
+- [Obesity and low productivity in the UK go hand in hand, warns think-tank](d6f2354b-8fd4-434b-bbb2-f5828f9ecc42.md) · *ft*

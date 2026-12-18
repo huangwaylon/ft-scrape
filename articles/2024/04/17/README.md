@@ -1,8 +1,9 @@
 # 2024-04-17
 
-107 articles · [April 2024](../README.md)
+124 articles · [April 2024](../README.md)
 
 - [Letter: Bank of England financial stability is an issue too](6ec94988-5573-400e-bbdb-949658d5be95.md) · *ft*
+- [Letter: Labour’s non-dom policy will do little for growth](d28af3f8-42a6-4b64-a0be-26907c0e2e42.md) · *ft*
 - [Liz Truss plugs her new book 'Ten Years to Save the West'](f87eda58-a22a-4d38-a6f2-68eda54f684a.md) · *ft*
 - [Letter: Smart AI legislation can avoid a citizen backlash](bffba24f-dc98-4e93-8137-8f129ae6820d.md) · *ft*
 - [Letter: Apocalyptic portfolio](bf221389-cd1b-4ae6-8219-384737a5e852.md) · *martin-wolf*
@@ -12,15 +13,19 @@
 - [China reforms its unloved state-owned enterprises to win back investors](65ed3767-7b6d-4f80-b91a-c1b478117482.md) · *equities*
 - [Inside the battle for America’s West](1995d0dc-12a4-4d07-8a95-d2dd9132d0af.md) · *ft*
 - [A glow-up for China’s state-owned enterprises](a113145a-4c51-4164-91e0-afcf6b67754b.md) · *markets* (equities)
+- [Ursula von der Leyen’s second term depends on new ‘frenemies’](81340ed3-effb-4033-96bc-3110c6c8f123.md) · *ft*
+- [Martin Gilbert faces investor revolt over governance concerns](7cbb1e0e-fbf3-4568-98c5-f7227ccc8070.md) · *markets*
 - [The HTSI wedding special 2024](932af82d-f71a-409f-a6f9-1f2e909c7d80.md) · *ft*
 - [Choreographer Cathy Marston: ‘The idea of an unreliable narrator is really interesting’](3e5bc475-b080-40e1-a780-3a1fa48abf7b.md) · *ft*
 - [For runners, marathons have become the new ‘fashion weeks’](b63eb47a-1602-4fc3-8c3b-42f8427ac507.md) · *ft*
 - [CNN’s Mark Thompson: ‘There’s plenty of things we have to fix’](d6e8f7d5-2ef1-4b53-9a96-2f5920df3ba9.md) · *technology*
 - [The unwritten rules of the great London pub quiz](d0fb0efa-e932-49e7-beb3-bff6ddcda9c5.md) · *ft*
 - [Green-eyed CEOs should beware the lure of higher pay](3c8999ec-2ecf-45e0-92c7-696c7f2aa0b9.md) · *ft*
+- [Croatia’s centre-right ruling party on track to come out ahead after snap poll](a1d3e537-4e82-4fe2-b7d2-3da0cdf6b8b5.md) · *ft*
 - [European banks will struggle to get much ‘strategic’ love](1fb62a1b-44a0-4237-a327-59a1c456e6a9.md) · *markets* (lex)
 - [Donald Trump falls $75mn behind Joe Biden in money race as donor base shrinks](568bad64-6096-4d86-9faa-b1b1a7a0b7b0.md) · *ft*
 - [Nine brides who said yes to the very big dress](94bcb17b-d401-401c-bca5-ebea878aa3c5.md) · *ft*
+- [Oops, Princeton bet on private equity](8c37f68a-95d3-41fb-a34b-be3d93f45483.md) · *markets*
 - [What should I consider when donating to charity?](95e21f2a-0d55-48ed-941e-2dde2043e380.md) · *ft*
 - [Are video games coming for the novel?](0011d15a-4f37-4fc6-8e10-52d6f023238e.md) · *technology*
 - [Ukraine’s air defence struggle highlights risks to Israel](3599e470-c5aa-4e7e-b34c-4f157be956b6.md) · *ft*
@@ -38,9 +43,13 @@
 - [Hedge funds and commodities traders urged to hold more liquid assets](d4517163-85ad-4af4-bd4d-2e26a44b49db.md) · *markets*
 - [Big mood shift behind Rishi Sunak’s smoking ban is overlooked](38abc3db-45ec-4076-a6af-591e8dd9acf2.md) · *ft*
 - [Liontrust hit with £4bn in outflows from UK funds](4083c998-4dcc-402f-8a58-573027c69565.md) · *markets* (equities)
+- [Joe Biden calls for tripling of tariffs on Chinese steel](bd60c55e-110c-454e-a9f6-be9233bcc2eb.md) · *ft*
 - [China warns west of ‘survival of the fittest’ as manufacturing boosts economy](053c6bff-57d4-4661-9813-65714ac37b1c.md) · *ft*
 - [Royal Mail owner rejects £4.5bn takeover bid from Czech billionaire Daniel Křetínský](a6f0251b-454b-4aa8-9c16-aee03f0c2e46.md) · *ft*
 - [Bridge: aggressive auction leads to ambitious contract requiring expert play](72bccbe2-0651-4f60-8b1c-bb2a0776c901.md) · *ft*
+- [The buffet is back. Will you join the queue?](9e959728-431a-4990-af1e-085e3e4dd974.md) · *ft*
+- [Deep-fried custard with poached rhubarb — a Ravinder Bhogal recipe](9ebf2f46-79e3-4937-8e98-115ab139cecc.md) · *ft*
+- [How ‘open’ is generative AI really? Not very](a09e4aaf-be52-4a45-86a7-c6d1636526bc.md) · *lex* (technology)
 - [Booming AI demand threatens global electricity supply](b7570359-f809-49ce-8cd5-9166d36a057b.md) · *technology*
 - [Tesla’s Q1 is going to be a wreck. Will anyone care?](5acd4a61-be31-49b4-bbdd-2542784a7b18.md) · *alphaville*
 - [UK rental costs rise at record 9.2%](5ec2740e-5c23-4440-a798-fc5198745d50.md) · *ft*
@@ -48,6 +57,8 @@
 - [Will Gallic grouchiness snuff out the Olympic flame?](e938b33a-4747-43a5-a665-1c95195df369.md) · *ft*
 - [Tesla asks shareholders to approve move to Texas and ratify Elon Musk’s pay](46aac746-4a54-437f-a0b7-9b81b154c21d.md) · *technology*
 - [Small stocks, big problems](abfbf19e-f963-4c1b-b69e-7bef8896e8cd.md) · *alphaville*
+- [Vix ‘fear gauge’ soars on Middle East tensions and interest rate shift](dddd996e-0ac0-48cf-b76a-99745e7b4c56.md) · *markets*
+- [Why Boeing chief’s $33mn pay is hard to justify](c3683fda-f4c6-44d2-bb1b-0eeab5af0f76.md) · *ft*
 - [‘Pablo Escobar’ cannot be registered as a trademark, EU court rules](f46d1877-e1aa-49fa-b039-99a10aaecf87.md) · *ft*
 - [The ECHR needs saving from itself](7abbd445-576b-4987-b299-e413651e4521.md) · *ft*
 - [Salman Rushdie’s fearless memoir Knife uses his assassin’s blade as a ‘reckoning’](077cc636-5f55-4450-9111-2e5f3a6c9e61.md) · *ft*
@@ -72,11 +83,13 @@
 - [US House moves closer to vote over aid for Ukraine and Israel](e70d15ca-e6c4-418d-bc64-3e20414b99f2.md) · *ft*
 - [High-speed trader Jane Street raked in $4.4bn at start of 2024](7bdd0bc1-5284-4d52-93aa-ddfb609b0bd6.md) · *markets*
 - [Capote vs The Swans TV review — star-studded cast forms a flock of exposed New York socialites](1b8a5292-e915-4be1-bd93-d3c64d49611c.md) · *ft*
+- [IMF warns fiscal deficits could dent global economy](bbc98750-5573-423c-8cef-2302cfa591ee.md) · *martin-wolf*
 - [House of Lords insists on further changes to Sunak’s Rwanda bill](17146783-2290-4353-a8b1-0e02f62165c9.md) · *ft*
 - [Elon Musk says Texas forever. Shareholders should not](600fa1e7-8051-4c3d-8d29-ee2acd69774d.md) · *lex* (technology)
 - [NBA player gets lifetime ban for gambling on basketball games](0650f815-5ef3-4e96-9273-36d654d13ef4.md) · *ft*
 - [OpenAI’s model all but matches doctors in assessing eye problems](5b7a76be-467c-4074-8fd0-3e297bcd91d7.md) · *technology*
 - [Boeing engineer says safety concerns are ignored inside plane maker](4cca756f-a9ad-486a-aa9f-af67b19071ec.md) · *ft*
+- [Isabel Schnabel says European Central Bank could benefit from Fed-style ‘dot plot’](b90f22de-9174-49f4-b0c8-27361ee189c9.md) · *ft*
 - [US reimposes oil sanctions on Venezuela after broken election promises](85a4e5b9-c536-4bfb-8dee-32bbed60311e.md) · *markets*
 - [TikTok ban bill put on faster track through US Congress](c980675b-65a4-4f64-ba5a-dd87fef4f39a.md) · *technology*
 - [FirstFT: Iran oil exports hit 6-year high](9a63516b-e4be-44b8-9541-9ab3c2e42119.md) · *ft*
@@ -90,6 +103,7 @@
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](17fd410a-588b-422c-baca-edd17977a9e3.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](2310ace1-5a78-4aa1-9498-b49cf98e249a.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](2bdca86b-f731-49ce-a79f-9a76b8b1d4cd.md) · *ft*
+- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](432a1a05-9727-4d2d-93a3-fde10868249e.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](4c2d95a7-500a-4460-ba7a-5952b01b52f3.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](4e91a5c0-6eae-4138-b25e-4a0a63eb9693.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](58b6923e-cfc8-4e8d-be49-a27c91ccfa34.md) · *ft*
@@ -99,12 +113,15 @@
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](91c55689-4e83-47e9-976a-cdcf828715c6.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](9b720372-5204-4e4c-a355-b95679d19fb4.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](a2a009f8-369d-41d9-b362-0e47287ba88f.md) · *ft*
+- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](aca996fb-1574-4542-a6d6-ddda7b17752d.md) · *ft*
+- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](b1274d24-88e9-4e5e-9a3d-e7e5fbbfcf5b.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](bfe0eabc-b876-477e-b1b8-49abad39154d.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](c5275137-1077-4631-ad90-8eebd3d4076c.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](ccce8cb9-84cb-4206-af3c-24e426b7331a.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](d48b3053-a660-4783-86d3-4192540f40d2.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](d53fc2e5-66f4-476a-a4dc-4a2ddfbdee07.md) · *equities*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](f241a9ad-e8df-4e33-94f4-963a7c22e96b.md) · *ft*
+- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](f7121a04-f689-4638-b0d8-1c9b14f99ff0.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](f8eb3848-c099-4cb2-b04b-655c878b55e1.md) · *ft*
 - [TUC calls for law to protect UK workers when employers use AI](025f1775-8e9a-4ab6-868a-98f1bacec61e.md) · *technology*
 - [Brexit has ‘exacerbated’ UK drug shortages, research finds](e1c60543-f5fa-44ac-b180-4b4c60d86342.md) · *ft*

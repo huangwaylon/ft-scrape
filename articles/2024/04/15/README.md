@@ -1,6 +1,6 @@
 # 2024-04-15
 
-91 articles · [April 2024](../README.md)
+99 articles · [April 2024](../README.md)
 
 - [Letter: Financial literacy is key to fighting the ‘finfluencers’](da63783d-d520-48d3-8287-ad5bf6e32bb4.md) · *ft*
 - [Letter: We need a capitalism that rewards good behaviour](dde0786c-08a6-4356-adc7-2e05cdddb1d4.md) · *ft*
@@ -10,6 +10,8 @@
 - [Gordon Brown: ‘I really didn’t think we could go as far backwards as we’ve gone’](7c0fb9cf-737c-4e43-99c2-4ccae461bc63.md) · *ft*
 - [Letter: Moscow Marjorie’s outlandish claims](b4de9415-b42b-4d7b-8116-5aa56d314173.md) · *ft*
 - [Letter: Meloni’s plan promises to be a regulatory quagmire](4dd9ebec-e517-46cb-b8e9-ca63f12df348.md) · *ft*
+- [Letter: Africa has a chance to leapfrog outdated farming practices](27adcbc8-01e9-4981-b94f-d7bd7f926dc6.md) · *ft*
+- [Businesses bank on Narendra Modi election win to ease India’s bottlenecks](0b3e794f-4f14-4cb9-91e1-3df1ed16b49b.md) · *ft*
 - [Blue Lights series 2 review — engrossing and authentic police drama returns to BBC1](be9538b2-5368-41bd-bc81-defc4149c044.md) · *ft*
 - [Music rights investor secures $500mn to fund acquisition spree](f2f7d0e4-18e6-4c07-9440-c965cd2329f3.md) · *technology*
 - [The fairytale romance of the four-poster](e17be30d-ef70-48ae-b4ed-2c96832bcea5.md) · *ft*
@@ -38,6 +40,7 @@
 - [CVC unveils plan to raise €1.25bn in long-delayed IPO](244315e8-bd14-40a3-b620-69539374a5f1.md) · *markets*
 - [Samsung boosts Joe Biden’s chipmaking ambitions with Texas plant upgrade](4124eb79-ea40-411d-85df-0235774e316b.md) · *technology*
 - [Institutional investors pull $2bn from Ashmore](3b5edbad-0a1d-47da-9c17-ba7bf50ddcd1.md) · *markets*
+- [And the winner is . . .](ff7b29ef-d01c-451f-b87a-a85f116fa518.md) · *alphaville*
 - [Negotiators seek money for climate action at spring meetings](9b850581-694d-494e-b936-c3c02976f3f9.md) · *ft*
 - [High jewellery – a study of the classics](ab38e22d-409c-4652-930a-54688ed90634.md) · *ft*
 - [What UK water can learn from global banking](5de3b208-279a-4f7a-91b3-cb77c4908646.md) · *ft*
@@ -50,6 +53,7 @@
 - [Apple loses smartphone crown to Samsung as Chinese rivals gain ground](2c13254b-9995-4408-b02b-6f07ce706b8e.md) · *technology*
 - [The case against carbon emissions as a universal metric](6e8224bf-879d-4111-95b7-278a258b30c5.md) · *ft*
 - [Aluminium and nickel prices jump after sanctions on Russian supply](e6e47a90-0b1f-41ac-9e70-f440e64d1463.md) · *markets*
+- [Singapore’s Prime Minister Lee Hsien Loong to step down after 20 years](0cef9677-3af4-41cf-92ce-02d04aa32b81.md) · *ft*
 - [Goldman Sachs traders help fuel 28% profit increase](e1e30f0f-18e1-4800-a3d5-5336467ee045.md) · *ft*
 - [The Jinx Part Two director Andrew Jarecki: ‘How do you kill three people and get away with it?’](8f469d86-e192-4d85-a2e9-49740dc98654.md) · *ft*
 - [The Comeuppance at the Almeida Theatre, London review — when Death gatecrashes a high-school reunion](46a2d769-f156-451f-b71e-694719a1a799.md) · *ft*
@@ -59,12 +63,14 @@
 - [Sorry, rebundling research isn’t going to work](17b04112-1627-476e-bb87-a5c0d72b5cdd.md) · *alphaville*
 - [CVC should tread carefully in third time lucky IPO](2fc972ba-c20f-4899-b864-debd77c21568.md) · *lex*
 - [Dozens of potential jurors dismissed from Donald Trump’s ‘hush money’ trial](24bcef67-749f-45c9-b22c-22a399ca7dd8.md) · *ft*
+- [Hedge fund accused of masterminding tax fraud in £1.4bn High Court trial](128a9849-bedb-454d-a109-e19814c74166.md) · *ft*
 - [Inchcape to sell UK dealerships for £346mn](2accbd84-abdf-47d2-9e65-4047440d48c7.md) · *ft*
 - [Oil traders bet Iran will want to keep its exports flowing](0abe5204-6b15-4a67-b72b-d99558bc4e45.md) · *lex*
 - [The seductive appeal of silvery pewter](65c6270a-6722-4fc9-9797-7e14455da467.md) · *ft*
 - [BNP Paribas gets green light for fully owned Chinese securities venture](bd3e1c6f-510f-4a82-84dd-79f5b12ceb2c.md) · *ft*
 - [Policymakers gather in Washington as Middle East tensions swell](ccafba30-004b-4178-8eb0-24d9cd9f8440.md) · *ft*
 - [A dangerous turning point in the Middle East](6c6d687b-2273-462c-a84f-6f8c033a6eef.md) · *ft-view*
+- [Goldman Sachs knows what fits it best — plenty of deals](1d4fa5c4-7aac-4585-bfc0-269273430935.md) · *lex*
 - [‘Blowout’ US retail sales shake bond and currency markets](c2879370-192c-438b-ba01-7a99788f459a.md) · *markets*
 - [The Arab balancing act as Iran and Israel raise the stakes](882ad9d8-3a77-4279-a006-d8767a600b00.md) · *ft*
 - [40,000 migrants living in limbo in the UK, Home Office says](7b2c94fd-c076-4c63-93e3-ef4e8db96b42.md) · *ft*
@@ -73,6 +79,7 @@
 - [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](06bd4f58-d6ac-45b0-82b0-f073874e387d.md) · *ft*
 - [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](1595b20e-732e-466e-a11d-30c7359ac05a.md) · *ft*
 - [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](1ce5db87-8d6d-448c-a834-f596ad305007.md) · *ft*
+- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](20c47af8-dac2-494d-8b51-d59f79240873.md) · *ft*
 - [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](2e23b57a-d037-4c7e-b20f-f0e1ab4be1ae.md) · *ft*
 - [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](3ab2e5dc-e2ce-4e2d-bfa1-9cc4b1feaeda.md) · *ft*
 - [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](476e737c-44e0-4bed-b525-2cfe835f816f.md) · *ft*
@@ -88,6 +95,7 @@
 - [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](99ade870-5169-47a0-8294-a3bcc98240e1.md) · *ft*
 - [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](9da7a377-6643-4015-8649-47b7c38643fb.md) · *ft*
 - [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](a0c768db-a6ce-42a0-bc18-0a93e71cba0b.md) · *ft*
+- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](ab561f99-ed5a-4140-bd79-2424d90e69d6.md) · *ft*
 - [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](c7267363-a36b-495b-a21f-252c286cd908.md) · *ft*
 - [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](cc4397c7-eaa3-4fdf-b573-7e7ba61efcf7.md) · *ft*
 - [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](d5b0c54c-2d76-473e-8116-09e8e44f6a4f.md) · *ft*

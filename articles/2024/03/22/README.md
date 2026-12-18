@@ -1,25 +1,32 @@
 # 2024-03-22
 
-86 articles · [March 2024](../README.md)
+111 articles · [March 2024](../README.md)
 
 - [Letter: Microsoft AI deal shows the value of open source](e941c841-2fd5-4eb4-a10f-8fb4b4c865da.md) · *ft*
 - [Letter: Nigeria has a chal­len­ging reform agenda ahead of it](5a5145d7-5266-424c-a1ce-568a5d0cd602.md) · *ft*
 - [FT Crossword: Number 17,687](bf2622e5-0e99-41aa-9102-a72f4919a981.md) · *ft*
+- [Letter: Should I stay or should I go, western brands ask](3c8e9174-dfdd-4e64-8e98-497bf6ab45b0.md) · *ft*
 - [Letter: Murdoch has US passport. Why can’t TikTok boss?](eb80f704-c7a0-4a99-9508-8b79ed8a74fa.md) · *ft*
+- [Letter: How jets proved Sweden’s Nato bargaining chip](57d8752b-8e0c-4f6f-b1a1-6e0fefd8d7f8.md) · *ft*
 - [Letter: Brown bent the fiscal rules, as all chancellors do](595bc350-d570-491d-8120-6c53c161a377.md) · *ft*
 - [Letter: Arab world won’t easily forget US Gaza doubletalk](7936710c-431e-46b9-947c-5844783c0a59.md) · *ft*
+- [Letter: Era of unsustainably low-cost capital is over](3797d537-b1c4-407d-a9a7-79e26c55fe72.md) · *ft*
+- [UK consumers’ confidence in their personal finances highest since 2021](1eb44285-fe5b-44d4-9660-fca69e163e66.md) · *ft*
 - [Culture Chat: '3 Body Problem', Netflix’s next big swing](2aa3578a-b080-405f-ac21-da46bb4d90bf.md) · *ft*
 - [US prosecutors take a bite out of Apple](b9647576-9dc9-43cf-aad0-035f5e7b8674.md) · *ft*
+- [Is public or private ownership better for water utilities?](bda390bc-8cc4-4fa4-9a90-36af08651af2.md) · *ft*
 - [Climate change puts pressure on Kenya’s water resources](90debf42-0e13-4552-a740-dec39b52fe70.md) · *ft*
 - [Need to Know: the British Isa](73381d85-4ab0-4841-b8c3-d6d8d6d71428.md) · *equities*
 - [‘Apple is going to war’: US lawsuit adds to iPhone maker’s antitrust woes](b1c7913f-cec2-47ea-9566-f65953c875fe.md) · *technology*
 - [It’s no longer the economy, stupid](b2f17824-cdfc-4547-abf0-66178a0a747f.md) · *ft*
 - [Pas de hotdog: Paris Olympics chefs take veggie gamble](55a94ad2-3aed-4954-a2f3-7fa4dedfd865.md) · *ft*
+- [Inside Thierry Gillier’s art-filled Left Bank home](4d6124e4-bc52-450e-9608-608207f5b303.md) · *ft*
 - [Gatwick plans first shareholder dividend in five years](6044fbef-a5d5-4f64-8714-387835524ae8.md) · *ft*
 - [The HTSI Paris special](42fca77c-7ace-4539-9bb8-90311ad4c77c.md) · *ft*
 - [How Stephanie Cohen went from ‘all in on Goldman Sachs’ to goodbye](920d39f4-f514-40c7-b762-01f123229c3b.md) · *ft*
 - [Brewers come under pressure to minimise water footprint](e59f2c28-d7d1-49c4-b2e5-634631b764d9.md) · *ft*
 - [The Crisis of Culture by Olivier Roy — a remarkable achievement](775557e0-0485-46c0-9471-0f8c7bdc44ab.md) · *ft*
+- [Climate investors see growing opportunities in water tech](516f9896-05bb-4721-a9e2-4065d902d462.md) · *technology*
 - [An expert guide to antiques hunting in Paris](a406221e-ce3e-4ca5-9c46-2eddc4645547.md) · *ft*
 - [Serpent à Plume’s Alexander Rash talks taste](6ee5c42e-a235-4e67-aba5-4de0b62ba6a9.md) · *ft*
 - [Why I’m sticking with my passive Isa strategy](717ccea5-7baf-4156-967d-501027265c60.md) · *markets* (equities)
@@ -32,9 +39,13 @@
 - [In Paris, the chicest way to shop is at someone else’s home](58cc3f1c-4416-4c5c-a15b-b503add15318.md) · *ft*
 - [Rishi Sunak parachutes Franck Petitgas into Thames Water talks as crunch point looms](e6855011-88cc-4c6e-b923-bc214271ebe9.md) · *ft*
 - [How Next is hoovering up fashion’s squeezed middle](0b6d06ca-3dd1-4f68-8120-ab5454aeb52d.md) · *lex*
+- [US housing market belatedly wakes up to flood risk](b3c32777-99c4-483d-883c-bebbb123538a.md) · *ft*
+- [Investors pour money into US corporate bond funds at record rate](47b15260-d48c-4d67-94aa-b3b5c37380af.md) · *markets*
 - [Wave of innovation aims to make desalination sustainable](961507b3-b533-4a22-9b95-d32f97c05bce.md) · *ft*
 - [Reddit cashes out in a stellar IPO — but can it grow up?](1a678f10-2fb4-4bfe-9552-4bcb5cedd3aa.md) · *equities*
+- [Smart Money — Alex Duff on the changing fortunes of Brentford Football Club](eb1ef9c8-cbe7-4080-8f1e-ec24bcd510ea.md) · *ft*
 - [The man who holds a $3.5bn trump card](9d5742be-c0ca-4a78-8ccc-4f966f36f3e0.md) · *ft*
+- [Philanthropist Frédéric Jousset is improving access to art — by land and by sea](bf1b466d-4f1d-4d1d-bc37-707cb6aa466b.md) · *ft*
 - [How central heating changed everything about our homes](9632c12c-1153-4f0f-acef-cbfe4b63ec58.md) · *ft*
 - [‘My quest to “re-enchant” the Champs-Élysées’](b4af932c-9a9c-40ea-8cba-a9e2f0d0f8f3.md) · *ft*
 - [Transcript: US prosecutors take a bite out of Apple](4ae9aead-b1f5-4ad9-89a2-5f60c257de8f.md) · *ft*
@@ -43,6 +54,7 @@
 - [Why EU leaders reached a stalemate on joint defence bonds](b73b8100-075b-471b-b2f8-f0d5d86c2196.md) · *ft*
 - [Torsten Slok: the Fed won’t cut this year](c32813ca-aee2-4273-8d37-b254fc1dded8.md) · *unhedged*
 - [UK competition watchdog plans full-blown probe into Vodafone-Three deal](5cef81ca-56da-44e4-ab49-b7ade58efc59.md) · *ft*
+- [British retail sales hold steady in February](dc00f9b4-6d96-4fc1-9765-d63ec59d874e.md) · *ft*
 - [Aston Martin appoints Bentley’s Adrian Hallmark as chief executive](d04f3cbf-ae93-435d-abbe-1955b1bf0375.md) · *ft*
 - [Russia targets Ukraine’s energy infrastructure in major strike](5f9a1eb3-2ddc-484e-bf11-9e03ff1ba92b.md) · *ft*
 - [FTAV’s Friday charts quiz](27ab8451-5cc6-4f9a-97fc-4435b7b62ec4.md) · *alphaville*
@@ -50,8 +62,10 @@
 - [Rising UK tax burden lurks behind both Labour and Tory promises](0114d64a-c581-4b45-acd4-6910fcca7f7f.md) · *ft*
 - [Russia and China veto US resolution calling for immediate Gaza ceasefire](14a7809e-d323-4a5a-a33e-4f1d60d9f2cc.md) · *ft*
 - [EU moves against grain imports from Russia and Belarus](d2968750-5428-4069-b17e-37fc7233c0b3.md) · *markets*
+- [Microsoft’s AI talent raid will test regulators and VCs](4fd00a0e-3d5c-4e73-90a4-46abe5b5d40f.md) · *lex* (technology)
 - [Fight, settle or split? How a $60mn damages verdict is piling pressure on Reckitt](aba1f14f-e965-49dd-b597-e82500e9be01.md) · *ft*
 - [Get your thesaurus at the ready: the Guy Ritchie gangster is back](f4180c41-012c-4888-ab9d-b2e750514ccd.md) · *ft*
+- [Russia’s ‘dark fleet’ rejects navigators for perilous Danish straits](e86f7d12-fc6b-4167-af72-f52f8f74778c.md) · *markets*
 - [Enzo Mari, the designer who hated the design industry](c9e57d79-b3d0-441b-b540-19505c4959bd.md) · *ft*
 - [US stocks cap global market rally with best week in 3 months](2462b391-60b8-4e31-875e-23b8fd3c9388.md) · *markets* (equities)
 - [FT Weekend Quiz solutions](ce6b4dff-a04b-42a0-ada0-6f30649dba71.md) · *ft*
@@ -61,24 +75,34 @@
 - [FT Weekend Magazine Crossword Number 683](3abc989d-9dd0-48f8-ab81-873bc1d8da51.md) · *ft*
 - [Investor Nelson Peltz: ‘I’m not trying to fire Bob Iger, I want to help him’](0a182c97-6af7-42a6-ad9f-ae980562bb45.md) · *ft*
 - [Ukraine and the mind games of nuclear deterrence](b589f3d4-4ab1-4430-b2bb-d7c607473579.md) · *ft*
+- [US watches Russian crypto activity ahead of election](39108fd6-fbd2-41ad-9228-fecac3190b17.md) · *markets*
+- [Breaking down financial sanction ‘fatbergs’](3a0d687e-abd9-4769-97c5-10cf8853eeb4.md) · *alphaville*
 - [UK police investigate alleged remarks by Tory donor Frank Hester](e44ee717-b5fb-432e-885e-bfcd0a1f0bad.md) · *ft*
 - [A Lloyd’s of London revival will require more nimble regulation](cfbc95f4-a81d-4cd1-844c-6b29fcd445b3.md) · *lex*
 - [Mortgage rate cuts anticipated after inflation data and rates decision](803ff3ec-7343-429c-8cc4-50acfc772c73.md) · *ft*
+- [Will the economy save Sunak?](34dde69c-2182-4f8e-a5d3-9b89fdfea9ee.md) · *ft*
 - [France and Germany reach ‘breakthrough’ on joint tank plans](4c9e40a7-cb30-4915-b750-fb9c26254c6e.md) · *ft*
 - [Donald Trump unlocks potential $3bn windfall after social media Spac deal](b7063e91-c94d-4dee-ba68-e1b60892588e.md) · *technology*
+- [Labour’s ‘partnership with business’ remains murky](ea7b6681-a9a7-4151-80bf-f262dd047762.md) · *ft*
+- [The Long Shadow of Alois Brunner review — Syrian refugee puts Nazi commandant centre stage](f66af94a-2baa-481c-96bb-7899e0de593e.md) · *ft*
 - [Elliott builds stake in Scottish Mortgage Investment Trust](eea4922b-71f4-4da1-8e63-ff49eb524045.md) · *ft*
 - [The Lex Newsletter: Jensen Huang is in his champion Era](78e5565e-4dc8-43c4-b9fb-82b31042378c.md) · *lex*
 - [Republican firebrand Marjorie Taylor Greene moves to oust US House Speaker](cbc6771d-e9e3-4563-89fc-2792407ef139.md) · *ft*
 - [Why I am blown away by windflowers](c5a53def-99c7-4786-b99e-57488a492f5c.md) · *ft*
 - [The pursuit of happiness](0f1fb65e-f5b2-4e9e-b5ca-9145c1af60ff.md) · *ft-view*
+- [Haiti nears transitional government in stand-off with gangs](2560aaf7-10ed-4fc5-a087-3d3bd3d319be.md) · *ft*
 - [Investors’ Chronicle: DFS Furniture, Trustpilot, Marshalls](fa2f769c-c2d4-4fd9-b645-993e9cd8201f.md) · *ft*
 - [Fake Magnum ice cream is too upsetting for Unilever](d86b8161-4733-4ef2-a185-0d3639fc7133.md) · *ft*
 - [Directors’ Deals: Departing StanChart banker sells shares](1d1fd189-111c-4227-9d91-82c590e147d5.md) · *ft*
 - [Dozens killed in attack on Moscow concert venue](c1f0ee58-57db-42ff-abdd-9a50acbd5426.md) · *ft*
 - [Russian hackers target German opposition with fake dinner party](16b7555c-4cba-4883-94f6-073a01333277.md) · *technology*
 - [Chair of LCF borrower reaches settlement in ‘Ponzi scheme’ lawsuit](a1fb5f90-b649-4899-85a5-e24acc57f2d3.md) · *markets*
+- [Princess of Wales reveals she is undergoing cancer treatment](cf445477-c9b8-4565-8829-e68e62fcdb36.md) · *ft*
+- [South Africa’s parliament speaker takes ‘special leave’ over corruption probe](fcc00981-fddb-4548-ba2d-e7dec463e142.md) · *ft*
 - [How Big Tech is winning the AI talent war](2892bac2-d848-49ea-b983-bc649a8c0529.md) · *technology*
 - [Letter: Victory over the Shah was not an ‘Islamic’ revolution](1f2db1f1-426f-4b11-be3d-56300643755e.md) · *ft*
+- [Letter: Why it’s OK to romanticise our peasant ancestors](54417fd9-1e7b-4830-a8ae-83a9bc63f3a4.md) · *ft*
+- [The lessons from Europe’s banking drama](a96d90d5-5710-4c73-bcb0-2e9c1d3e1dd4.md) · *ft*
 - [Letter: Turkish trigger prompted Lloyd George resignation](cc34a25b-f8eb-462f-bd57-dd6c86b18954.md) · *ft*
 - [Letter: To any impartial observer, UK is living in 18th century](fdc8e1d2-4c4c-40b6-92bf-db85099d814e.md) · *ft*
 - [Letter: Take the time machine back to the Greenspan era](779a8beb-2fd5-48e9-bd4c-7b41a8749487.md) · *ft*
@@ -88,3 +112,4 @@
 - [The rise of bleak chic](6b21b2a4-577f-4d8f-9b53-dfb8771ce4c8.md) · *ft*
 - [Windows on the world](ab37ab0b-822e-4ea6-ae1e-f19e385386ec.md) · *ft*
 - [Three cheers for the pub](947d6ec7-5648-4e1a-98df-2c7b902ad502.md) · *ft*
+- [Scandal involving baseball star Shohei Ohtani investigated by US league](49e311f0-ad2f-4e2f-ad52-42c62d6e08b2.md) · *ft*

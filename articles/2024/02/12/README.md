@@ -1,6 +1,6 @@
 # 2024-02-12
 
-164 articles · [February 2024](../README.md)
+165 articles · [February 2024](../README.md)
 
 - [Sport and the city: skiing, cycling and running in Tokyo](5bfe0f2b-de8b-4b66-bb7d-3aeaa6fd6c22.md) · *ft*
 - [FT Crossword: Number 17,653](53d2ca55-7a22-4b74-a7bf-784f09a31658.md) · *ft*
@@ -157,6 +157,7 @@
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](b4eaa4e5-578a-4f65-8896-47368a5e091d.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](b66d1247-374a-45d8-b316-ba7d06f7079b.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](c0dce096-a622-4ffb-991c-f37b653b43c2.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](c6f4b5a3-e919-405d-ab66-a9bff9921d06.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](c8a1be0e-a66f-4377-abde-19558afa321a.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](c90d86a0-2a29-46c5-aab1-ba81035e8e1b.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](ca188785-fe32-4a16-b1af-ce30ecc8ee6a.md) · *ft*

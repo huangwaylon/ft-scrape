@@ -1,9 +1,10 @@
 # 2024-03-08
 
-129 articles · [March 2024](../README.md)
+140 articles · [March 2024](../README.md)
 
 - [Letter: EU digital markets need to have a level playing field](b48a5898-59d5-4dff-aae4-6fed8620a64b.md) · *ft*
 - [FT Crossword: Number 17,675](e57437df-f367-45da-8d81-1cfb885aad14.md) · *ft*
+- [Letter: Macron is just an armchair warrior, safe in his bunker](bb86d1ea-ec32-4b07-9f19-5d800185cf83.md) · *ft*
 - [Letter: Google gives commitment to its search engine rivals](9c6bb379-c8e9-4228-afd1-06a034d48904.md) · *ft*
 - [Letter: Trump second term can’t escape truth about trade](14aca5be-acea-4ef6-8c8a-18fb21b81055.md) · *ft*
 - [Letter: Scientists and the taxpayer can try the NGO playbook](0da3a225-d218-4799-bb14-86b82a398a8f.md) · *ft*
@@ -44,15 +45,19 @@
 - [Will the Budget leave you better off?](f59d9887-d4a8-4670-a49f-f1df679f4c82.md) · *ft*
 - [EU delays stricter rules on imports from deforested areas](8dab4dc6-197b-4a2f-86f0-d5e83ce00b09.md) · *markets*
 - [The Dunhill creative director’s black book of style](46cefb9f-5db8-4129-999d-43a639fe6929.md) · *ft*
+- [Ireland votes on changing women’s ‘duties’ in constitution](5e024d85-1c55-4087-b8f3-16f109dc98d5.md) · *ft*
 - [Transcript: A look at Temu’s murky business model](d4102063-3768-42d5-857e-35bf132b5b92.md) · *ft*
 - [American politics is undergoing a racial realignment](a7607626-5491-48bd-aa56-5a10cbeeb768.md) · *ft*
 - [What has replaced Silicon Valley Bank as start-ups’ favourite banker?](edc4bb8f-056f-4162-9398-1edb6f2931bf.md) · *technology*
 - [One year after SVB: we need better banking for smaller businesses](991a64ad-7eb7-4aec-b450-35324ff4dac8.md) · *markets*
 - [M&A giants debate Elon Musk’s war on Delaware](75852322-b395-4e33-adb8-76851c15e063.md) · *ft*
+- [The life-ruining power of routines](5ad1a072-84e7-4743-9c20-ed5fd1dce53a.md) · *ft*
+- [A look at Temu’s murky business model](4fd0226d-9d8a-46c8-8502-ebe407e5c1ca.md) · *ft*
 - [Culture chat: Dune: Part Two, directed by Denis Villeneuve](586ca1a1-9067-4108-adc1-e58b1d91cf7f.md) · *ft*
 - [Joe Biden just kicked off his re-election campaign](dd5216f4-d2bb-40b5-b391-7b6d129c14d8.md) · *ft*
 - [Highlights from Joe Biden’s State of the Union speech](83aee92c-aaef-40cf-82ea-e7aa45ccf26b.md) · *ft*
 - [Are structured products to blame for suppressed volatility?](e1b21d25-7081-4bed-a0c7-38056d99655b.md) · *alphaville* (markets)
+- [Why countries see a downside to the EU’s green trade ambitions](62370283-1b8c-4f6d-bafa-8fabb67d361d.md) · *ft*
 - [Cliff Asness: AI is ‘still just statistics’](50188553-1aa2-4704-ad9e-ef1e5cf0389e.md) · *unhedged* (markets, equities)
 - [FTAV’s further reading](05655d30-dab0-4f5f-9327-8273a3919a40.md) · *alphaville*
 - [Theresa May to step down as MP](509a11d5-7a02-4fb4-90d6-e4ca7834578a.md) · *ft*
@@ -80,9 +85,12 @@
 - [EU countries to endorse Kristalina Georgieva for second IMF term](2305c2db-efa7-406f-8bc6-057e890c3750.md) · *ft*
 - [‘Non-buzz’ Budget leaves Britain’s Conservatives deflated](a37fc60c-f811-4809-bedb-6c067b5aea15.md) · *ft*
 - [Armed men kidnap hundreds of Nigerian children from their school](2c6856dc-1ce7-4022-ab0d-ec6fd10250e5.md) · *ft*
+- [Matchesfashion axes half its staff after going into administration](0a9d3fbd-af68-4171-bae7-4b3a4e384340.md) · *ft*
 - [French defence companies to put down roots in Ukraine](519a7518-a95c-4cd0-8989-f9b8f21c5a6b.md) · *ft*
 - [More lives lost than saved in Northern Ireland due to UK’s ‘Stakeknife’ agent, says report](b3625ca4-fd60-43c6-8d16-e3d8628ef869.md) · *ft*
+- [FT Cryptofinance: This time isn’t different for bitcoin rally](41d3cd7a-0c41-40bd-9983-825603eb5c6d.md) · *markets*
 - [Flash GDP numbers are systematically pessimistic. Why?](3b5a366c-2366-40c1-9e9a-0f594ce2d266.md) · *alphaville*
+- [Elon Musk is in the great tradition of feuding entrepreneurs](32691ae6-43bb-4a79-85cf-b478ff60c04f.md) · *ft*
 - [US jobs figures beat forecasts but downgrades complicate outlook](c0d37d54-846b-45bf-81fb-3c32d89a8cda.md) · *markets*
 - [Spain’s supermarket thieves covet olive oil as prices surge](895f452b-fc16-4e85-8393-5bf85bc9b6d5.md) · *markets*
 - [Joe Biden’s dreams of Benny Gantz](e0e17423-2075-4a65-bc8b-c6e7f50b1caa.md) · *ft*
@@ -105,6 +113,8 @@
 - [Joe Biden says he supports bill to ban TikTok from US app stores](76faa51d-f91a-4fdb-a6c9-c528529c8213.md) · *technology*
 - [Transcript: Jeremy Hunt — tax-cutting wizard or fiscal drag queen?](84d85e73-3bf1-4ac0-a98f-e58c0dc09b33.md) · *ft*
 - [Investors’ Chronicle: Clarksons, Reach, Inchcape](512118dc-aa43-45aa-9515-2478af764691.md) · *ft*
+- [Directors’ Deals: Lloyds chair buys in](443a4be3-31ac-4919-ba08-17efb29fbcf0.md) · *ft*
+- [AI-generated cloud looms over Hollywood’s ‘Barbenheimer’ Oscars](9b06423f-6aa4-46e4-84f5-5be7f83abfc3.md) · *technology*
 - [Greggs on a roll as low prices and savvy marketing aid rapid expansion](37327d37-d58e-46a6-a8a1-213474759a3d.md) · *ft*
 - [Underperforming loans to St James’s Place advisers more than double](16f617ac-577a-489b-a56e-92d247ef2be4.md) · *ft*
 - [Biden touts success on economy as US presidential race heats up](9a74febf-645e-4270-a777-afcfd4163f87.md) · *martin-wolf*
@@ -129,5 +139,6 @@
 - [Israeli cyber start-up in talks to raise funds valuing it at over $10bn](4c914acd-b088-40ce-be2b-a50125e24978.md) · *technology*
 - [Feelings in the frame: when paintings pinpoint our emotions](1a623935-0b34-470e-a19c-128b8fbe9d02.md) · *ft*
 - [Why we’re all hustling for the $6mn gig](d8d4f847-f930-4b1f-9009-1839a1bf0541.md) · *ft*
+- [This article contains (arguments about) spoilers](60cd7ab2-0ae3-449d-970c-05cf4ddf4078.md) · *ft*
 - [US says Gaza humanitarian aid pier could take 60 days to be built](c037d026-d55e-4f4c-971a-0421d900ddea.md) · *ft*
 - [Sam Altman returns to OpenAI’s board after review finds firing was unwarranted](cd82448a-2916-42f7-9d6b-9a2b3fd1a471.md) · *technology*

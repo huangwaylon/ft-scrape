@@ -1,6 +1,6 @@
 # 2024-03-21
 
-159 articles · [March 2024](../README.md)
+173 articles · [March 2024](../README.md)
 
 - [Letter: When ‘Minnesota nice’ can cause workplace confusion](e6bdcb76-8655-4b35-bc6b-5b48788b5c15.md) · *ft*
 - [Letter: Plea for mutual respect](b7acb686-b657-4f47-a3cd-b914d7ff43a9.md) · *ft*
@@ -49,6 +49,7 @@
 - [Are there any steaks left to be discovered?](4dd2f74b-c2e8-4a8f-aae0-f20380aeac1e.md) · *ft*
 - [Javier Milei takes a chainsaw to Argentina’s state companies](947ec43d-9694-423f-a645-ada46c1677e6.md) · *ft*
 - [The mutual fund at 100: is it becoming obsolete?](6d4f870c-f39a-4a06-a18f-f1e65484f35a.md) · *markets*
+- [Transcript: Why inflation is sticking around](097cb001-f36f-4f1e-9b61-89664a33a42e.md) · *ft*
 - [Europe battles ‘avalanche of disinformation’ from Russia](2ffe8b64-f9bc-46d4-bf40-eefbbc6fac77.md) · *technology*
 - [Transcript: Malcolm Turnbull on US and Australian politics](d23f68bd-818c-4b77-b551-d17b71cb0ad3.md) · *ft*
 - [FTAV’s further reading](9f908e28-b763-4a3d-8b8d-c3a5b549fa5f.md) · *alphaville*
@@ -58,6 +59,7 @@
 - [Centre-right Luís Montenegro nominated as Portugal’s prime minister](41021fe6-c9cf-4e15-a78a-214f9bcb582c.md) · *ft*
 - [UK borrows more than expected in February](f160425e-93d9-4873-8ff2-ba4163bb72be.md) · *ft*
 - [Nationwide to buy Virgin Money for £2.9bn](f688848c-df34-42a5-aa6f-1fb73742fd9c.md) · *ft*
+- [Nvidia goes big and US chip projects stutter](c88a5c7f-282d-4752-9a8a-6c906775f1a8.md) · *technology*
 - [Australia and UK sign defence treaty in face of rising Chinese power](5ed52635-ea20-41f7-91c8-038fc6fedb41.md) · *ft*
 - [Direct Line launches £100mn cost saving plan as it fights Ageas takeover interest](5edde264-3269-4ac8-8b66-c30bf215fe28.md) · *ft*
 - [Iberdrola shrugs off potential Trump presidency as it shifts billions to US](a532c1ca-2016-474f-87af-360e74bae2f5.md) · *ft*
@@ -99,11 +101,13 @@
 - [EU wrong to block Illumina’s $8bn takeover of Grail, says court adviser](d146dc71-3060-4bc7-bb1b-d60c24193e14.md) · *ft*
 - [Racism at work is not just a boardroom-level challenge](70d1cfa5-0d81-41b4-87b2-a5e0898cbc6e.md) · *ft*
 - [Grief, bliss and terror in the Royal Ballet’s Kenneth MacMillan retrospective — review](8c84e968-a1c7-45aa-945d-62288ba12290.md) · *ft*
+- [Fastest rise in UK child poverty for 30 years, data shows](dd180705-6331-4187-acd5-fc07ca6da3ac.md) · *ft*
 - [US regulator proposes new limits on big bank mergers](c2e369c5-5971-48fc-a099-2af485ba0a92.md) · *markets*
 - [An Anglo-Italian company says it has cracked bitcoin. People have questions](8aa731a0-5456-4121-a2f7-828ae90ed199.md) · *alphaville*
 - [The world needs reminding — governments are not good at picking winners](73bf746c-4449-4de8-aa07-0e623bfa5aba.md) · *ft*
 - [Germany’s taboo over Ukraine has been broken](4ee16d68-e4fe-4df0-a761-c15cf5255729.md) · *ft*
 - [Iran-Saudi ties prove an unlikely Middle East safety valve](954e3efb-d4c3-4ee3-beb1-beb19d642229.md) · *ft*
+- [US accuses Apple of building smartphone market monopoly in antitrust case](e3f83740-f44a-4e1d-9dec-0439ef2ebf58.md) · *markets* (technology)
 - [Warner Bros Discovery aims for global market with Europe launch of Max](1e3f71ba-9499-46c4-8af2-e20b0d6798f4.md) · *technology*
 - [Nelson Peltz backed for seat on Disney board by proxy adviser ISS](87633fbe-61ee-4434-bf6b-66563357db7d.md) · *ft*
 - [Simon Harris on course to become Ireland’s next prime minister](14456ebd-918c-48d8-8528-f691b5b17d20.md) · *ft*
@@ -123,6 +127,7 @@
 - [Twisted Metal Paramount+ review — bullet-spraying action-comedy in post-apocalyptic America](ef9465ec-8939-4fc1-8d9c-b48d9015c327.md) · *ft*
 - [UK jobs figures still not reliable, warns data watchdog](063340fc-dbd2-4c74-b4f4-4effd2121279.md) · *ft*
 - [Boeing: how not to run a national champion](6e91da56-64f3-4df1-b11b-4803cc7c5ff3.md) · *ft-view*
+- [German national football team ends 77 years of sponsorship with Adidas](dd4759ee-75db-42b8-b162-4da3061fbd5a.md) · *ft*
 - [UK ministers set out new media ownership rules to block Telegraph takeover](e45fb0cd-5062-4366-845a-f21aa8a7bcda.md) · *ft*
 - [Altice France on collision course with creditors](6164727c-33f6-497f-b1c5-1ba2a6e5422d.md) · *markets*
 - [Inside the crypto hype machine](f3d410de-0b45-47cd-9801-e3083a4d2905.md) · *markets*
@@ -136,6 +141,14 @@
 - [FirstFT: Vote on Spac deal holds up potential $3.5bn windfall for Donald Trump](a4d5150c-3d52-44d2-a024-e5589b410554.md) · *gillian-tett*
 - [Potential $3.5bn windfall for Donald Trump hangs on fight over Spac deal](d02af103-fd76-4798-8f3c-0cee90dbad12.md) · *markets* (technology)
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](0072f455-24f9-475d-9c9d-2f3e768d82bf.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](039dc6f8-3719-4aa8-b2f7-11733bd580c4.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](049a4909-d0ec-426a-80ec-3a92c89c2914.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](06ac16b0-450e-4431-9c6d-190f963ef076.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](14ec03cb-ef96-4acb-b5ee-b8fb6e1decfe.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](18374c47-c97b-459d-93f3-0c7a084b37a3.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](27748c01-8fbd-4469-916e-c69ef2f31faf.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](284806b4-3108-458e-bf23-fae179ac2af3.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](3586cdb5-4dd6-4c90-acea-31f320e9cb0d.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](3db27b9e-15b2-41ac-a800-73b5581e549f.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](419bd64d-2d2f-4e20-b600-978eec9c2e04.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](4951c9ff-ad6c-4b9c-aa56-3006a20e1709.md) · *ft*
@@ -160,4 +173,5 @@
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](c94fe2f0-087d-497e-bff8-cc27666b0cfa.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](cd4db94c-e871-49d8-90fd-1af83bfcd691.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](cd8c84ca-e61f-436c-9f37-ab11ccbb8994.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](d75ea9d8-e135-4fa0-8efd-7bb4cdded1b4.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](ee921cff-fcf4-4806-8ba9-873c67500847.md) · *ft*

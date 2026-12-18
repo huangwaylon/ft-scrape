@@ -1,6 +1,6 @@
 # 2024-03-15
 
-123 articles · [March 2024](../README.md)
+136 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,681](d90e1228-5055-444f-b0ec-2cdd923c8901.md) · *ft*
 - [Letter: Hinkley delays put civil nuclear plans in jeopardy](b675d30d-cae6-4429-aef9-1cc330cb4d9a.md) · *ft*
@@ -19,6 +19,7 @@
 - [Is the rich world stuck in an ‘upper-income trap’?](bc830276-c8d0-465a-88fc-e06eb83be90b.md) · *ft*
 - [Corporate backsliding on climate pledges can’t be justified](f54bd007-4409-4a75-b516-ece83ac9c384.md) · *lex*
 - [US private funds struggle to cash out from China](e94cabbb-022f-444a-a58f-15cabdaa4fbd.md) · *equities*
+- [Activist investor Oasis builds stake in sandwich maker Greencore](426077c6-2785-4da2-963a-59dd4f360380.md) · *ft*
 - [Crypto miners poised to dig a little deeper](62319fbf-8c74-4650-84d8-4485e683adad.md) · *markets*
 - [How Russians plan to protest against Putin’s re-election](c9aa86f6-1500-44aa-a27c-524f25d798ae.md) · *ft*
 - [Diamonds lose sparkle in China amid property woes and marriage drought](dc9f89dd-558c-4796-94d1-0813535bc4fc.md) · *ft*
@@ -48,8 +49,11 @@
 - [Why Tusk could help mend the Franco-German relationship](6fbfd2e3-6f10-4c62-9f53-5ea4105b7fd7.md) · *ft*
 - [We should fear a sticky inflation mess](482460c2-3ce8-44d3-af3c-afc5e523ccc8.md) · *alphaville*
 - [Aswath Damodaran: ‘Investing is an act of faith’](6b9537e2-3639-4c23-8136-e2ab9dfbe1da.md) · *unhedged* (markets, equities)
+- [Vodafone to sell Italian business to Swisscom for €8bn](4a34749c-f009-4f6b-afba-789989e1c467.md) · *markets* (equities)
 - [Scottish Mortgage’s hot new investment: itself](935c33e5-e60b-48eb-967f-1446639a8482.md) · *alphaville* (markets)
 - [Senegal opposition leader Ousmane Sonko released from prison](ab524ea0-af1a-4b19-ac47-91c9a9469c03.md) · *ft*
+- [UK competition watchdog to probe Barratt’s £2.5bn acquisition of Redrow](faebf0e4-cf2f-4454-8b29-ec39bbeb9af0.md) · *markets*
+- [Companies take step back from making climate target promises](3ebc5b56-a8f0-4fcd-99dd-9023d7a20013.md) · *ft*
 - [An insider’s guide to Mallorca](eecaff61-248c-4a94-8d58-a9a3a470f59e.md) · *ft*
 - [Speculation over election date fills Rishi Sunak’s legislative void](dfad1552-49c7-4d20-80f1-6fc14351a18d.md) · *ft*
 - [Samsung quashes activist proposals backed by Norway’s oil fund](647fe2ef-9b01-4ab9-a93b-15b18f474563.md) · *technology*
@@ -80,12 +84,14 @@
 - [UK property market shows green shoots of recovery](6e8e3a6a-4245-457e-b179-a3ed93930d7b.md) · *ft*
 - [Washington DC’s red herring on TikTok’s ‘digital fentanyl’](72390bd0-871d-482c-89fd-5a9701d35050.md) · *martin-wolf* (technology)
 - [Bitcoin Fog is a ghost of the past](6d6a459d-abb3-48ad-abbe-482daba44a95.md) · *markets*
+- [Is there a way out of the Israeli-Palestinian trap?](459c1bad-a121-42da-8685-d639d6ca4073.md) · *ft*
 - [Polish fashion group’s shares plunge on Hindenburg’s claims of ‘sham’ Russian exit](d0313f1b-873b-44a4-af0d-33bf3f34f801.md) · *ft*
 - [Who’s an extremist in the UK?](a329d782-44ad-402e-91c6-ab7d472c4c13.md) · *ft*
 - [FTAV’s Friday chart quiz](430456ff-9e58-44bd-99e4-a4cfdfccff0e.md) · *alphaville*
 - [Special counsel in Donald Trump’s Georgia case steps down after judge’s ultimatum](df794747-2c73-408b-af3b-a0b0edf38bf9.md) · *ft*
 - [Grant Thornton US sells majority stake to private equity](c6e8c528-47b7-40ae-b06a-f1158af26b36.md) · *markets*
 - [Catholic Church reassures Hong Kong flock over secrecy of confession despite security law](51dd903d-eac0-41c2-a07b-f97d86e692df.md) · *ft*
+- [Asmik Grigorian carries the show in the Royal Opera’s Madama Butterfly — review](3e2cb679-4fee-4bed-9ac5-3316ad8017b0.md) · *ft*
 - [Tricky review — a baffling and spasmodically brilliant show at London’s Roundhouse](a28f33fa-c495-4f3f-af7c-e7d2fefd5bbf.md) · *ft*
 - [Markets capitulate to Federal Reserve on interest rates after months-long stand-off](e7513369-7537-4ce9-b2ce-5c787cb01b32.md) · *markets*
 - [What ‘Kate-Gate’ tells us about the Faustian royal pact](f38327d0-9a7d-4978-b7d2-36dc9d005f21.md) · *technology*
@@ -99,6 +105,9 @@
 - [US home sale fees set to fall after real estate group settles lawsuits](7fe917b8-5507-4791-aa78-abf4d76bb00a.md) · *ft*
 - [Reckitt shares plunge after $60mn damages over baby formula](076ebec2-2e57-4d70-a46e-56d99ccfbf45.md) · *ft*
 - [Academics boycott Wiley gender journal after ‘anti-woke’ shift](60370640-f464-4330-8579-a9de637a6228.md) · *ft*
+- [Lessons from the doyenne of Dutch bulbs](bbac5089-c3c3-46e5-bfae-2e34fe4b87e4.md) · *ft*
+- [China’s battery giant CATL hit by profit fall](2a9f1dae-ddc4-4214-900d-c763208e9a45.md) · *ft*
+- [Apple reaches $490mn settlement over Tim Cook’s China demand comments](e41ce6f5-84d1-48b6-a81f-53cb7cdbb6a3.md) · *markets* (technology)
 - [Soho House says accounting review shows ‘no material issues’ after short-seller report](907aa98b-497f-46f3-a1d3-c98020d6b328.md) · *ft*
 - [England drenched after the wettest 18 months since records began in 1836](f976b2fb-9a23-4a64-91bb-cb250f35853f.md) · *ft*
 - [Two paths for profits](479eb337-1588-4faf-8a20-ad7c48037bcc.md) · *alphaville*
@@ -108,10 +117,12 @@
 - [Investors’ Chronicle: Hill & Smith, Synthomer, Persimmon](eaf8b916-f58d-4d03-a3a8-fa687f28d5ff.md) · *ft*
 - [Directors’ Deals: CRH non-executive invests £1.9mn](04172ee1-025a-4af6-9ed9-99f6f730e266.md) · *markets* (equities)
 - [Timing the tricky first rate cut](336139af-e40d-497e-89c0-a28d8b296687.md) · *ft-view*
+- [Russia goes to the polls as carnage in Ukraine continues](3f2d118f-1092-4a78-90f2-dfe329392e32.md) · *ft*
 - [Chat apps have conquered office life — is that a good thing?](892e898f-ca87-4b9d-b1ae-2a56e2bed349.md) · *technology*
 - [South Africa’s infrastructure crisis deepens as Johannesburg taps run dry](55b10bbf-9e02-437f-9971-301187d1f6ef.md) · *ft*
 - [Rishi Sunak struggles to maintain grip on power as 65th Tory MP calls it quits](5daddebd-0060-42d2-9981-c419f0bbb952.md) · *ft*
 - [The battle over TikTok](3603b4d2-ce38-4d2c-a21b-baae6ea1921e.md) · *technology*
+- [UK-India trade deal talks put on ice until end of spring](34ef2976-63de-45c8-84a5-6cc3ebd49c69.md) · *ft*
 - [Hedge fund manager arranged Boris Johnson’s trip to meet Venezuela’s Maduro](2e67baeb-485f-4582-aa9e-39144c4d46ee.md) · *ft*
 - [US seeks up to 50-year sentence for FTX founder Sam Bankman-Fried](20008e9a-3505-4a04-8df2-ecdd06cc5463.md) · *markets*
 - [Good news is good news again in markets](8a2e3a9f-31eb-48a7-9a8e-b0240e0d3f1f.md) · *ft*
@@ -121,6 +132,8 @@
 - [Letter: The trouble with pronouns](a5765ee4-a2a5-4009-b2cd-eb8750d6235e.md) · *ft*
 - [Letter: It worked for the Normans but is now the great divide](38aa72dc-fb47-4a47-9160-779a4b07836e.md) · *ft*
 - [Letter: Gombrich’s complex ties with his one-time patron](9e7e32e4-5e77-486b-b2c1-83992bb82a03.md) · *ft*
+- [Letter: Modi’s economic mis-steps are what holds India back](c373ff84-9de0-4fda-bb18-5840c699d0f1.md) · *ft*
+- [Letter: Houston, we have a problem — and it’s housing](f90258b9-9d06-436b-af95-a560eba7d3c0.md) · *ft*
 - [Letter: UK needs improved palliative care, not an assisted dying bill](f5f5b0b9-a56d-4d57-a8c4-463a4a5b6491.md) · *ft*
 - [The joy of weeping](8c6eb8a1-7b1c-4adf-ba62-d04215a89550.md) · *ft*
 - [Transcript: Who’s an extremist in the UK?](a29e33df-99f3-40c9-bbae-9029d8a97f3d.md) · *ft*
