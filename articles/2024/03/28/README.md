@@ -1,6 +1,6 @@
 # 2024-03-28
 
-83 articles · [March 2024](../README.md)
+84 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,692](a8a057be-1751-4bcc-a562-5bccfa3a26b8.md) · *ft*
 - [Letter: No surprise unions back New York State’s debt plan](3b3c5690-31ab-455e-84de-8d808704fc55.md) · *ft*
@@ -74,6 +74,7 @@
 - [US High School Economics class: Rare protests break out in Cuba amid electricity and food shortages](b5009cb8-a807-4509-828c-5ec204c44f26.md) · *ft*
 - [Ministers move to delay end of ‘no fault’ evictions in England](d503c960-bdce-4348-aae3-cd744af4874a.md) · *ft*
 - [Crypto lobbyists are on manoeuvres — and we should be worried](63ad2147-0aa7-4e28-9cf5-6ce3ce7a2b0c.md) · *gillian-tett*
+- [FirstFT quiz: the week in news](02c9bd38-b2dd-49b6-a53d-8445b42957b1.md) · *ft*
 - [The uncomfortable truth on EU trade for Labour](e7ef55db-0421-4575-8b49-2626a04e54d0.md) · *ft*
 - [UK to cut stock settlement times from 2027](10f3716b-11cc-4912-93c6-9a28ef752252.md) · *equities*
 - [AI boom broadens out across Wall Street](d91c9cd4-889c-4810-94ba-08b87a8397ef.md) · *technology*

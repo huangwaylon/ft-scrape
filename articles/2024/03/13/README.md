@@ -1,6 +1,6 @@
 # 2024-03-13
 
-154 articles · [March 2024](../README.md)
+172 articles · [March 2024](../README.md)
 
 - [Letter: Why we’re doomed](8bcf525e-a54d-416e-99f2-f8d4d02e1c25.md) · *ft*
 - [Letter: How US avoids complicity in the Gaza catastrophe](81e3c7cd-a92d-44b1-a64f-070366de07e4.md) · *ft*
@@ -30,7 +30,9 @@
 - [Germany does not expect unemployment jump, says labour chief](ebc280eb-8eeb-4a37-87bc-f87fac411be7.md) · *ft*
 - [UK heat-pump makers look to government for certainty](3bbf2acd-97b9-49fb-bd58-b3d1a72f97fc.md) · *ft*
 - [How a survivalist mentality has helped Stellantis eclipse Volkswagen](90d20200-e806-4238-abab-7c3a3922ad93.md) · *ft*
+- [Brussels prepares €7.4bn aid package for Egypt](b84efbb3-3eca-44c4-8cec-0c92fb177fec.md) · *ft*
 - [Hamas has been shattered. Now it is fighting to survive](2106fb53-64bb-4f2f-86fc-d2b772c0a8d1.md) · *ft*
+- [Work goals — an Amy Hwang cartoon](89685a19-59ff-4aea-b326-d343ba2b8456.md) · *ft*
 - [Our stressed-out power grids need help](d38ebd3e-84a2-4c22-b84c-6528a1e2dd3b.md) · *technology*
 - [How M&A boutique Evercore became ‘Goldman North’](51c51a6d-4727-413c-98f9-458afdf51ed0.md) · *ft*
 - [The investment bank being dubbed ‘Goldman North’](a4482cee-9540-4e9a-88d9-1430a99da350.md) · *ft*
@@ -40,6 +42,7 @@
 - [Should I open a bank account with my partner?](c102659d-957a-49ec-8584-6a9880c0403b.md) · *ft*
 - [Nigeria hit by wave of food looting as economic crisis deepens](8a69bc80-fa5a-4beb-8989-fbd04d2330ac.md) · *ft*
 - [Private equity advisers warn Labour’s plan to tax carried interest will wound City](aa1e9a3b-b11a-49c0-a3b3-0fa529f55db2.md) · *markets*
+- [Planned water bill rises ‘unaffordable’ for most customers, says UK watchdog](dcb374a1-687b-4496-8bf9-426ce6b1eddb.md) · *ft*
 - [EY’s new boss shuffles leadership roles and plans cost cuts](951b7007-2c11-4814-8f5f-18685d322126.md) · *ft*
 - [Transcript: The surprise winner of the US-China chip wars](bb6b5758-c6df-4456-836c-a167e75d6571.md) · *ft*
 - [Ukraine needs 500,000 military recruits. Can it raise them?](d7e95021-df99-4e99-8105-5a8c3eb8d4ef.md) · *ft*
@@ -67,15 +70,18 @@
 - [Bridge: use fundamental bridge strategy to elicit big penalties](c30b8c66-6b1a-4bdc-be39-274b8b46b10a.md) · *ft*
 - [Deutsche Pfandbriefbank’s US property woes are coming to Europe](73d54f60-f294-4a30-90ba-85e2b803cec4.md) · *markets* (lex)
 - [How to paillard — a Honey & Co recipe](bbb73690-95a1-444d-bc39-6b9ff54da626.md) · *ft*
+- [How Labour would roll back the frontiers of Brexit](7ea68c8f-eec2-4840-ae82-364643d33bc3.md) · *ft*
 - [Russia ‘prepared’ for nuclear war, warns Vladimir Putin](e04da727-ee9c-4e8c-94fa-2e7ad72bec24.md) · *ft*
 - [*SOLD OUT* The FT Alphaville pub quiz is finally returning to New York](022f849c-1f57-4919-8fa7-2b94ca6b5b15.md) · *alphaville* (markets)
 - [Democracy dies in Trumpian boredom](35106042-2e96-4dde-8cf6-734c6e89fd9e.md) · *ft*
 - [Germany’s ‘Staatsräson’ casts a long shadow on Israel and Gaza](9b2ad498-aa6a-4c5b-99df-244ac4780a0c.md) · *ft*
 - [The societal side effects of weight-loss drugs](c176788e-913d-4d27-a75a-14930fd7af22.md) · *markets*
 - [Stripe in ‘no rush’ to go public as cash flow turns positive](63f33d03-fc82-4383-b64f-dc3ca52c6e5f.md) · *equities*
+- [Cuckooland — Tom Burgis on the abuse of power and influence](b82c15dd-0c63-4657-a2e7-488ce30b8afc.md) · *ft*
 - [Eli Lilly strikes drug dispensing deal with Amazon](64730a98-7744-4c16-abd3-b1f1e0aa43c7.md) · *ft*
 - [World in ‘unknown territory’ after heat records, says head of UN’s climate body](70907feb-4c6f-4b7e-a540-15ffee867fc3.md) · *ft*
 - [Ukraine strikes oil refineries deep inside Russia](4bd2b770-422b-45dc-b495-52a08e3e927d.md) · *ft*
+- [Arm unveils first chip design to power self-driving cars](e1b7641c-afaa-44ff-9de4-0d82f861a354.md) · *technology*
 - [Asturias — why Spain’s cool coast is this summer’s hot destination](706c4f25-ece3-4e28-9dc7-8b58e4bc809b.md) · *ft*
 - [ECB to rely more on bank lending as it shrinks balance sheet](5ac0fe73-9aea-4fe2-8cea-51d40702a82b.md) · *markets*
 - [US House votes through bill to ban TikTok](b1206aa9-2796-4dc6-abc2-15dcceb636e7.md) · *technology*
@@ -96,10 +102,12 @@
 - [JPMorgan nabs ETF veteran after Global X shake-up](610bcb76-94d8-4d00-bf12-e21b656cd4ad.md) · *markets*
 - [Louis Beydts: Mélodies & Songs album review — poetry and beauty](792bc526-4f94-4401-a71b-291e4cbb3c05.md) · *ft*
 - [Cassie Kinoshi’s Seed: Gratitude album review — from plaintive to triumphant](93164a8d-d9c6-47c5-8ff7-1ce39ada2d25.md) · *ft*
+- [Commodities house Mercuria parts with global head of trading](e31437d8-7fc4-4ad0-80b5-19f8e9eafd27.md) · *markets*
 - [Georgia judge tosses out some charges in Donald Trump election meddling case](9d295471-9715-4f02-b0d0-7d9bf1ed742b.md) · *ft*
 - [Joe Biden set to voice concerns over Nippon Steel takeover of US Steel](7ff471b1-a3c6-4d3d-bc45-eb482f81d74d.md) · *ft*
 - [Travis & Emery – the best classical music shop in the world?](f4ac3e10-b77a-4333-a12c-fe3c9de8af72.md) · *ft*
 - [Are you a workaholic?](300de1de-64e4-46a0-ac12-d524a6813d8b.md) · *ft*
+- [Jeremy Hunt says ambition to scrap national insurance could take ‘many parliaments’](c5530945-966e-458c-9422-b0e7ff4d03a0.md) · *ft*
 - [Nvidia’s profit machine can withstand higher tax bills](28ae4a53-770a-44f7-be8f-9fe3cb113f3f.md) · *lex* (technology)
 - [Doug Cifu has let FT Alphaville down](9bd61cca-50a7-4cd3-9d3a-a9dabb7a0bea.md) · *alphaville*
 - [Turning Point: The Bomb and the Cold War — new Netflix documentary takes the baton from Oppenheimer](45e7cb90-3b8f-4ab0-bcf1-0c2a952079da.md) · *ft*
@@ -107,9 +115,12 @@
 - [From TikTok to shipbuilding: new fronts in US-China trade tussle](a717aa6a-d027-42a0-90d6-7749bec599d9.md) · *martin-wolf*
 - [Hollywood power broker splits with UTA over $950,000 expenses fund](606aa25a-f9a6-415f-8da3-adf2d7d3b90c.md) · *ft*
 - [Time to stop dithering over the EU’s capital markets union](e77bc78c-f4ed-4fb9-a1dd-ab7e41071a2f.md) · *ft-view*
+- [US held secret talks with Iran over Red Sea attacks](89b01990-7657-45ea-baaa-1f214b40f1cb.md) · *ft*
 - [Wait . . . what did Palantir’s CEO just say about short sellers?](e7d2e7b1-7416-4628-a16c-d2615db92126.md) · *alphaville* (technology)
 - [Far-right leader Geert Wilders says he will not be next Dutch prime minister](850e66f7-ad1b-449a-b943-4cf274fa9097.md) · *ft*
+- [How Britain’s Conservative establishment fought off a foreign media takeover](88253d6e-38d2-45af-a73a-b45159cf89be.md) · *ft*
 - [FirstFT: Joe Biden to intervene in $15bn steel deal](c5fb505c-7575-49cb-9f7f-19d573b2e6b3.md) · *ft*
+- [Wood energy giant Enviva files for bankruptcy](8af60bfa-f661-43e8-9096-e84b3884040d.md) · *markets*
 - [What’s next for TikTok after Biden approves ban](6857cfc9-077d-493f-945d-eafd1ba5bb20.md) · *technology*
 - [President Joe Biden’s US Steel intervention clashes with call for rules-based order](7c032ab0-4974-423e-9656-64e0ad30eb5e.md) · *lex*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](0a835425-49c7-4a66-ae63-438050ff562b.md) · *ft*
@@ -121,15 +132,20 @@
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](26e77be9-50fa-4703-9000-7dc7bf6265ee.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](28b12298-1116-4901-b434-8134b2b894c6.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](2cb8cd6c-3ccf-49b4-b22a-1a0e20c3c603.md) · *ft*
+- [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](32f9fd65-87d2-4465-b2e6-88b8b8c54f10.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](34042af9-8b66-4b59-b9db-2b87598787ac.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](360e522d-71a1-4682-b18a-0f8cd193995e.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](38afe474-05fe-438a-96e7-e054a6c12887.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](3b5a1930-4200-4ea2-a6c7-b62dc033f2db.md) · *ft*
+- [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](4ec42bcb-a92f-4cef-9f52-01748d03a2cc.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](5cd8d29c-b5fd-4b7e-875a-386075b62dc4.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](6384b278-6dab-430f-8411-be83e926d2c3.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](63ddff67-67cf-45cd-9ad6-27ed1700f60d.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](66c656b3-cb82-4fb9-8d68-b5b38a38693c.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](67deef63-4a96-4de3-b4db-1288c81dc9fd.md) · *ft*
+- [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](69cc67c6-27a7-490a-91da-a0625b8fb7c1.md) · *ft*
+- [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](6be858f5-a828-4448-bb15-d71630e236d8.md) · *ft*
+- [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](6d224c64-f4b0-4563-822d-dcfda826e80b.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](6dbb97b8-7b41-40f1-be7e-539a64dd151d.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](76264153-a9ff-412c-931c-d93d92001821.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](7d9a595a-c5b0-41af-be8b-6597abf359be.md) · *ft*
@@ -142,10 +158,12 @@
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](a3c9c93b-f980-4da7-9a66-5663b47f5799.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](a515483f-bed6-42b7-ae22-4fbb477cb499.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](a78cfeb3-3d63-4464-b43e-dd59946f2c04.md) · *ft*
+- [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](ab1e1343-66a5-45ee-90be-90961c036f3f.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](ae3c97f4-42a5-45b5-9b77-c9bd4305d3d8.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](b0c78a82-75ef-452d-84a9-3d08a10f1eb4.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](bccc8260-58a5-4608-b2bb-05d2f6034c9a.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](c1af0a9e-e5b0-4616-af2a-6bba2d6f1ba1.md) · *ft*
+- [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](c4a09cee-acf5-4dd1-b848-1e384a1f24c5.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](c5e262d9-d0e9-412b-863c-791c0b334ec8.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](cdfa3a7a-18df-4cd4-bdf2-5f325627c33e.md) · *ft*
 - [News updates from March 14: Chuck Schumer calls for Netanyahu’s replacement; China hits out at US push to ban TikTok as Steven Mnuchin plots bid](d1fda409-d7f3-4146-a93a-cb1041a26c8a.md) · *ft*

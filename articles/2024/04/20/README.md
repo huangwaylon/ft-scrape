@@ -1,21 +1,42 @@
 # 2024-04-20
 
-17 articles · [April 2024](../README.md)
+38 articles · [April 2024](../README.md)
 
+- [Asia’s central bankers struggle to contain strong US dollar](ad6c7827-a476-412d-899f-a1a12845b6e5.md) · *markets*
+- [VW workers in Tennessee vote to join union in win for US labour movement](ffdc7515-1443-475e-8852-2e5392b70cf5.md) · *ft*
+- [Swamp Notes: How do you win Pennsylvania?](c784e066-5de6-4fdb-b61e-968c2257a6ee.md) · *ft*
 - [Eleanor Coppola, filmmaker and writer, 1936-2024](e59026f5-5817-4541-a55c-8035fe166bb0.md) · *ft*
+- [OJ Simpson and the paradox of American power](bee38713-0dfc-4a50-8cdc-54857dbb09ed.md) · *ft*
+- [Fears grow for British Steel’s rescue deal](5cade98e-9f8b-464e-afb5-3eda098f22ac.md) · *markets*
+- [Shelter from the storm: in praise of the bothy](3311e50e-c9a0-4e48-b263-eadc5499a2ed.md) · *ft*
+- [A boring IPO market is a good one — for now](60d89bdf-0261-49b8-afe1-71cc5f68554c.md) · *markets* (equities)
 - [Benedict Andrews on shaking up Chekhov: ‘You want to feel you’re watching life in all its spontaneity’](30ed5623-7130-4cdc-8a38-f185c436b997.md) · *ft*
 - [Alastair Fothergill: ‘If you’re not taking a risk, then you’re not being creative’](c498a8f1-92bf-46bd-a54c-aec85dfcd640.md) · *ft*
 - [Fewer ‘golden visas’ will not dim millionaire demand for bolt-holes](bbbab237-e012-4385-88f8-6cbda1b73f59.md) · *lex*
 - [Vivienne Westwood’s personal wardrobe to go under auction at Christie’s](c3feca43-e328-4822-ad68-02320573a186.md) · *ft*
+- [Farewell to stock exchanges — fire is not their only enemy](ebfa4c14-172c-4b40-8246-03484f831455.md) · *ft*
 - [Napa Valley is California’s wine barometer, an expensive one](15a3ed6f-60cc-4410-9e4e-b517387c932c.md) · *ft*
+- [A personal history of America’s historian-in-chief](68a7e3aa-7ccf-4d19-acd7-9bb3df5eea59.md) · *ft*
+- [Heaven preserve us! Meghan’s jam brand may have a sticky start](9b5cffe3-28a8-4db2-995d-ed3eb0b577e4.md) · *ft*
+- [Transcript: Swamp Notes — How do you win Pennsylvania?](30ed95eb-d311-488e-9fa2-a812fb16a487.md) · *ft*
+- [Dorset Tories tell Sunak’s MPs to ‘stay away’ in local election battle](9055544e-9057-4a34-b8de-75f44548f5a2.md) · *ft*
+- [Overheard in the newsroom: reporting on the world’s largest election](649a283e-8c47-4e53-9a2a-63166aebef76.md) · *ft*
+- [Rishi Sunak expected to unveil new UK warship programme](7f30e1e0-d278-4c09-8463-f3afcd6431d4.md) · *ft*
+- [Artist Issam Kourbaj will not forget his homeland](9ff3aac8-eaf3-46c0-a6f6-e545b449974f.md) · *ft*
 - [Inside the Arctic Circle’s thriving dinner party scene](ef1c59ef-0536-4a73-b571-43bb4c41f036.md) · *ft*
+- [Notes from a small vegetable garden](38355af6-febe-4cca-8e3a-9948ea6fc24d.md) · *ft*
 - [House museums #64: Edgar Allan Poe](3ac07da5-97b2-46fe-b8e3-4776a573ab81.md) · *ft*
 - [Parisians struggle to cash in on Olympic Games rentals](e8493911-7f29-4119-9cf8-6bafad313075.md) · *ft*
 - [America’s sports betting nightmare](4723d14f-568d-4cf1-b31f-043dfae4f138.md) · *ft*
 - [Wedding jewellery with the vow factor](6dcf9a79-1c26-4140-a228-72579e8568ad.md) · *ft*
+- [Balkan clouds over EU enlargement](ae1d35e3-e60f-4b9d-ae99-36272d1988d3.md) · *ft*
+- [HTSI editor’s letter: big, bold bridal style is back](231ac46c-6a52-470c-aef9-e952d08c0738.md) · *ft*
 - [Labour explores stopping ‘raids’ on UK overseas aid budget](07a206b5-ed4b-4c8c-b3eb-63ddb5cf0b64.md) · *ft*
+- [US seeks alliance with Abu Dhabi on artificial intelligence](843796a6-191c-4828-8bc9-d6648e4b460e.md) · *technology*
 - [Donald Trump finds a sympathetic crowd in New York’s Harlem neighbourhood](acee73ea-70f8-4299-acfc-7c8be8e238b4.md) · *ft*
 - [Sports investor Arctos to focus on N America after raising $4.1bn fund](0a651ed3-2171-42ee-a58e-4c502cfed2b7.md) · *markets*
+- [Blackstone bid for Hipgnosis receives backing from board](f4dbe182-9ec4-43d2-b54d-2ba60c3e7730.md) · *ft*
 - [US lawmakers approve aid to Ukraine and Israel after months of delay](e42dd872-f550-47f0-b203-3420cf498fcf.md) · *ft*
 - [Blinken to warn China over weapons-related exports to Russia](0911e97e-03c8-4870-a72e-9b55f1f2405e.md) · *ft*
+- [Mexico’s presidential frontrunner vows to prioritise US trade ties](eb1fbdc8-8d1f-4b61-b41d-0bdc6cfc28ab.md) · *ft*
 - [Coalition government, American style](58b6c5f2-72b9-4d89-ab4a-bb65bfea3d87.md) · *ft*

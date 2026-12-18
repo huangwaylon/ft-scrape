@@ -1,6 +1,6 @@
 # 2024-03-23
 
-40 articles · [March 2024](../README.md)
+41 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,688](e1c5020c-a3df-47cf-a5bc-3ac6df706770.md) · *ft*
 - [FT Crossword: Polymath number 1,275](c8fb2142-82f0-4e02-b206-f16086f27498.md) · *ft*
@@ -21,6 +21,7 @@
 - [How to make good meat go further](c87a7885-3b7a-441f-a589-6fa6a00f98f0.md) · *ft*
 - [Tim Hayward’s guide to ethical meat jargon](68e9861f-3365-446d-8b46-1acab9710a86.md) · *ft*
 - [Slicer, boner, cleaver: Tim Hayward’s guide to useful knives](7e51b644-b828-4035-bac7-4fa7eba4a37e.md) · *ft*
+- [The promise and perils of the egg-freezing revolution](3e438e78-b694-4d67-8ada-a67d46aebcac.md) · *ft*
 - [The butchery counters of different food cultures — a chefs’ guide](b6afd6c9-0b27-4e76-801f-5d68836c833b.md) · *ft*
 - [Inside the elite Swiss school for hotel managers](b5e4dbf4-7d78-4812-8106-bbe7b29b6511.md) · *ft*
 - [The Amazon play that could change the game for streaming sports](54087705-1527-4c5b-876a-3a4aad372e12.md) · *ft*

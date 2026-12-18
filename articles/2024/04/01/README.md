@@ -1,13 +1,15 @@
 # 2024-04-01
 
-85 articles · [April 2024](../README.md)
+99 articles · [April 2024](../README.md)
 
 - [Letter: Cricket, like elections, is a time-consuming spectacle](b2a258e9-6ebd-454b-a25e-6d0d623c6495.md) · *ft*
 - [Letter: A large, contented middle class is what China needs](517b1484-435e-4157-a78e-c178f8f7ca69.md) · *martin-wolf*
 - [Letter: Companies that politicise ESG agenda risk self-harm](253d2650-a41f-4590-8bef-e0ed7675127b.md) · *ft*
 - [Letter: Forget about tax, Isas also require share prices to rise](43811b12-c4f2-4873-acaa-ace70ba88e1b.md) · *ft*
 - [Letter: If Mao ignored people power, so can Xi](3e99496d-6dca-426a-b63b-60d9a67ce867.md) · *martin-wolf*
+- [Hong Kong’s port loses ground as exporters pivot to mainland China](e4fec03c-1275-45b7-a08c-6dd3d4c0ecc7.md) · *ft*
 - [Lessons from a quarter century of the national minimum wage](8cb68400-994f-497b-ad76-a33b05ce83c7.md) · *ft*
+- [Historian Avi Shlaim: ‘I remain hopeful Israel will start to act rationally’](fcf7575d-3f4f-4299-b24b-51d058ccca18.md) · *ft*
 - [Letter: Europe tech is well placed to take on Silicon Valley](6bf83564-d4bb-4a7d-898a-043a31f0fc03.md) · *ft*
 - [Paddy Power owner Flutter hopes US listing will draw in retail investors](5b4e0f79-591a-4b18-b157-c9e4dfdd1a24.md) · *equities*
 - [Investors are still underestimating the long-term impact of AI](a171bd7c-7f70-4145-acd5-beeb0b8da732.md) · *markets* (equities, technology)
@@ -18,6 +20,7 @@
 - [Angela Rayner hits back at Peter Mandelson over Labour’s worker rights pledges](47de4513-bd5d-474f-a10f-18cab13f94ab.md) · *ft*
 - [BT’s Openreach pushes Labour for easier access to flats in fibre rollout](535ffbbb-7e10-4d63-9e1b-15edd4ae54af.md) · *ft*
 - [Wobbly jobs data leaves central bankers on shaky ground](e4d19c1e-2c37-4291-857a-10af92a2e8b5.md) · *ft*
+- [US regulators push insurers to cut exposure to Everton bidder 777 Partners](a225cb7d-ccdd-495d-b7f1-a8124129b8bf.md) · *markets*
 - [Bidding wars are back in fashion in the City but without the usual suitors](5fbb7b69-62bc-4eaf-b978-6db8a219ec34.md) · *markets*
 - [Violence in Argentina’s drug capital tests Javier Milei’s small-state vision](0a9aa9d5-5ac7-43cd-90d8-54c13b7071c2.md) · *ft*
 - [Transcript: EU takes on fake news ahead of elections](28ba5185-70f2-4d2a-b3a2-b2e2e89b8aff.md) · *ft*
@@ -55,6 +58,7 @@
 - [News updates from April 1: Israel accused of air strike on Iranian embassy; US manufacturing sector expands for first time since 2022](c70a2d6d-93cc-45fd-bea4-8f0a8139e8f5.md) · *ft*
 - [News updates from April 1: Israel accused of air strike on Iranian embassy; US manufacturing sector expands for first time since 2022](cff0b9e1-c8b1-45e0-9c7c-87426809d6d2.md) · *ft*
 - [News updates from April 1: Israel accused of air strike on Iranian embassy; US manufacturing sector expands for first time since 2022](dbda7a7a-c618-4bd1-b2d7-f3765636cd98.md) · *equities*
+- [News updates from April 1: Israel accused of air strike on Iranian embassy; US manufacturing sector expands for first time since 2022](e049266d-1a13-4b74-a45f-182ad3684b1e.md) · *ft*
 - [Do our economic headlines connect?](6cfc0be5-68a7-4a38-9779-f37974927a90.md) · *ft*
 - [US broker shake-up leaves real estate stocks in the cold](cdefbf49-f48e-47fc-8008-135a9b795f0b.md) · *lex*
 - [Israel passes bill to shut local Al Jazeera office](61672660-0e8c-4847-962e-65b84dc3e533.md) · *ft*
@@ -66,10 +70,19 @@
 - [US and UK sign landmark agreement on testing safety of AI](4bafe002-4e38-4d2b-94e0-5a0d319252c5.md) · *technology*
 - [Britain’s seasonal worker scheme leaves many migrants in debt, research finds](a2317711-29a7-463c-be18-bdce1e453a29.md) · *ft*
 - [Florida voters to decide whether to protect abortion rights](7e7ff5f4-197d-4f6e-8577-9030eb8bd9c2.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](0593cae1-de2f-437c-8271-e1cc1e4776d3.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](0779dde3-aa74-4849-94d1-c7b6f10f2596.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](0c876ed4-bded-42ab-9343-122807c77a91.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](0ed160d2-7203-4bd2-8888-defaa41c98c5.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](0fbe4c2d-32d0-42ea-a821-03de6feb4d08.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](15992093-f285-4904-996d-80923bc6d25d.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](17a0a226-16f5-44d8-99c9-a2cc722ccbac.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](18852fdd-bac0-49e3-8c53-5dedd542740d.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](19814253-a442-4c8d-9967-4a58c3fc6ebb.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](2c68d923-83a8-4e87-af2e-377d8dd3946c.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](31c9ec0d-e863-4afb-bd7b-01ab5a303e30.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](3a519744-fb9c-4dd6-b188-d67c055d1e21.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](580d4880-f7d4-44bd-a550-e4d010616059.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](704f63e7-99cb-4235-ba7d-b976bbcc299e.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](8dc17f54-fefa-402d-9981-128a16479d95.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](90d89b87-1340-43fe-a3e8-a90eb89df144.md) · *ft*
@@ -86,4 +99,5 @@
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](edc2185d-95f3-4ffa-822e-663e7cb657dd.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](f16f794b-d594-492e-982d-4bd086cb96e5.md) · *ft*
 - [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](f47bed85-4b72-45ea-b359-b507a14cc419.md) · *ft*
+- [News updates from April 2: Biden speaks with Xi, Fed’s Mester raises long-term rate outlook](fdaa8504-9dbd-47f7-9381-f62f474cb962.md) · *ft*
 - [Tories resigning in droves as electoral wipeout looms](d81e7159-06b4-44c1-9f1a-411a7ebeb687.md) · *ft*

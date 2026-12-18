@@ -1,8 +1,10 @@
 # 2024-03-17
 
-65 articles · [March 2024](../README.md)
+74 articles · [March 2024](../README.md)
 
 - [Sunday Number 35: US Puzzle](4384200e-3327-47df-9873-9de51e98c7d6.md) · *ft*
+- [Psychology class: Israel grapples with ‘Eichmann’ dilemma over Hamas attack trials](06548d71-92be-4c6d-877c-9bbb6c18015c.md) · *ft*
+- [Taiwan war game exposes vulnerability of energy grid to a China attack](9ac24303-aef9-4a73-825d-c32366a9cde6.md) · *ft*
 - [Barriers come down in Hong Kong border town as China plans closer ties](7256193e-3673-454e-a633-3a022eb93bd3.md) · *ft*
 - [World Bank lender to poorest nations seeks record funding haul](e4cb61c5-14b9-4e14-8e31-7670039c6865.md) · *markets*
 - [Has the push for female equality gone too far?](1decbdd1-3518-4faa-be7d-e1bc0471ad9d.md) · *ft*
@@ -33,6 +35,7 @@
 - [Central bankers take centre stage](a5309d00-ba08-4948-ab61-1f1187cbf030.md) · *ft*
 - [Banks clash with UK government over plans for funds linked to criminality](6a0aa766-7298-42b4-a1f4-93326aafd070.md) · *ft*
 - [Fed will have to keep rates high for longer than markets anticipate, say economists](9d58ff6a-c6c4-4740-b3aa-5699a865c7f4.md) · *ft*
+- [Bank of England set to hold interest rates as it awaits more signs on inflation](202fbe49-f352-4af2-bd6a-5fc36263b203.md) · *ft*
 - [FirstFT: Fed to hold interest rates higher for longer, economists say](dbfbd6a6-efaa-4bde-ac21-c222576bb1a9.md) · *martin-wolf*
 - [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](005673ba-cae2-48d3-a530-1f38d62e4f6f.md) · *ft*
 - [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](03f369cc-ecb2-4015-a9fe-7c4d45a26fcf.md) · *ft*
@@ -53,10 +56,16 @@
 - [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](77982158-7e3a-4646-afc0-78365ba5d973.md) · *equities*
 - [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](7f0f26b4-8bcc-4904-9cb6-9a43be39b091.md) · *ft*
 - [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](800e6847-b861-4708-b2cd-296bb54871f7.md) · *ft*
+- [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](95b9106b-026f-42f9-8e18-00f6678b6d75.md) · *ft*
+- [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](a0ef594c-dc5f-4432-9133-5c1a59417eda.md) · *ft*
+- [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](a8aa6407-d548-47e0-a76d-87ba46e58fff.md) · *ft*
 - [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](a9dec1c2-f9e6-4c03-8f25-a2ec8484c562.md) · *ft*
+- [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](af40570e-850e-400e-ad3e-cdeb01214c7f.md) · *ft*
 - [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](b992d6ef-5ce1-44b3-8880-224b3d435de7.md) · *ft*
 - [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](b9b56d8f-0068-4077-82a0-0e7043bb8b93.md) · *ft*
 - [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](ba4e1e08-131f-40e0-8576-e9354f82aeed.md) · *ft*
+- [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](bc972f62-2d61-4cc1-8de8-6ac0808dff3d.md) · *ft*
+- [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](bf0679c8-0f72-482b-875a-12a0d5a842aa.md) · *ft*
 - [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](c6f9502a-1904-40ec-986b-26bdb3929871.md) · *ft*
 - [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](c72212ba-c788-4360-9d80-b4c9028f69c2.md) · *ft*
 - [News updates from March 18: Biden warns Rafah invasion would be ‘a mistake’; Nvidia unveils ‘superchip’](cd3bcdd7-a3d9-4c34-9c99-e86471982cb7.md) · *ft*

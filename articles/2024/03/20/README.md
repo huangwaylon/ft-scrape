@@ -1,17 +1,23 @@
 # 2024-03-20
 
-129 articles · [March 2024](../README.md)
+159 articles · [March 2024](../README.md)
 
 - [Letter: Consulting is one of Britain’s export successes](9f058c7f-6ee8-4127-9c1f-d023454c1e82.md) · *ft*
 - [FT Crossword: Number 17,685](fac243b7-80b2-4ab5-9b0a-ef5a7c6cf1aa.md) · *ft*
 - [Letter: Let’s give final word to a recovering IT professional](d3e99a5e-a1d4-42d3-b2b7-55af7e1df20e.md) · *ft*
+- [Letter: On India’s EV charge sheet — no battery swapping](881981da-cd9c-4c61-b630-9b1a735875dc.md) · *ft*
 - [UN climate report issues red alert](6d50437b-38b1-491c-969b-37c6ce64a6d9.md) · *ft*
 - [Letter: One ‘unknown unknown’ banks should know about](5e9ab4cd-32de-4f73-a4ee-40107189aad3.md) · *ft*
 - [Chinese bottled water giant Nongfu Spring under fire from nationalists](d047bdd0-a914-4a0b-9958-446e4bd054b8.md) · *ft*
+- [Letter: Forget road pricing, but tax electric cars’ power](982c6306-555e-4ad8-ae9d-18c43be67cee.md) · *ft*
 - [What India’s ‘quid pro quo’ strategy for trade talks](303ba0af-c0b3-420e-a04e-3e6c55ec66f5.md) · *ft*
+- [Over half of UK rented homes are in areas with £1,000 a month average rents](6362d763-f389-4f97-b6cc-6c8298caf1be.md) · *ft*
 - [UK dementia adviser wants half a million volunteers for clinical trials](2e631612-c814-406a-9aeb-46faa5b6e649.md) · *ft*
+- [Using former UK military bases to house asylum seekers proves costly](3d86a10b-f44e-4a52-8139-071e4026a335.md) · *ft*
+- [Plan to reform social care has ‘gone awry’, say MPs](76e2235e-f679-4958-a520-eb06a538319c.md) · *ft*
 - [Letter: A plea to National Grid to protect the Suffolk coast](4da79a5f-c98f-40aa-bf93-e79df3d6772c.md) · *ft*
 - [Letter: Did Trump meeting with Orbán breach Logan Act?](c8772ca9-072d-4e18-9277-d8fdc8ef7b9c.md) · *ft*
+- [Letter: How American industrial policy can avoid corporate capture](6f6426f9-144d-458e-b022-35d4463b301f.md) · *ft*
 - [Donald Trump-backed US Senate candidate clinches Republican nomination in Ohio](68560a44-a9ec-40f3-8996-9c2c2ecf6d6d.md) · *ft*
 - [Investors bet on European consumer stocks as economic confidence grows](e436675c-7290-4360-88a6-b3e119173b1f.md) · *markets* (equities)
 - [‘Gaza is at the heart of lots of people’: Scottish Muslims torn between SNP and Labour](66d02b4b-5c30-4955-8144-bbcd962078b1.md) · *ft*
@@ -20,15 +26,19 @@
 - [The magisterial remastering of the Grand Palais](fdb7786c-71e5-4925-b62f-0f41c4848aa9.md) · *ft*
 - [A year of takeovers can fuel my portfolio](425710bd-a503-4b01-99a2-a7d657c2afa3.md) · *ft*
 - [Transcript: Bank of Japan ditches negative rates](cc9a359f-46a4-47ae-9f7c-53b834e53ca8.md) · *ft*
+- [Wall Street is letting Orwellian doublethink kill climate action](92bc3598-e3b6-4002-aa44-707bca9bfa6f.md) · *markets*
 - [Football’s new regulator will not fix sport’s financial flaws](8dd801a1-4fc3-44ae-8f07-9b45afbd48a4.md) · *lex*
 - [The blouse is back in town](031ae0da-fef5-4e0c-9118-b7189e9e21cf.md) · *ft*
 - [Sleep prep — an Amy Hwang cartoon](462f5bd2-8515-40d6-a0fd-ecc6a1af6868.md) · *ft*
+- [The Israeli settlers shrugging off sanctions to menace the West Bank](8a6a3e01-0f92-4541-9b90-c19e6fd030d4.md) · *ft*
+- [Who’s going to win the next financial plumbing test? The US, of course](4769556f-6ee2-427b-b5c1-b19627f21a1b.md) · *ft*
 - [Cash Isas surge in popularity as interest rates rise](da318b66-c6a8-4ba0-8236-62b1b1b4ff68.md) · *ft*
 - [Stock markets are not in a 1990s redux](ea17e533-529d-47d4-9266-e327bb32011b.md) · *markets* (equities)
 - [Rival nations seek to poach top UK and European AI start-ups](095184c2-45fe-47f5-9449-19223e3c1e03.md) · *technology*
 - [Do we have to repay loans to my in-laws?](dc15c3c6-d36b-4102-91e1-f42b87e62550.md) · *ft*
 - [Zambia’s $13bn debt stand-off an ‘indictment’ of global system, says president](c528daac-fd80-490e-aee1-29a18154f79b.md) · *markets*
 - [South African Airways seeks new investor and listing after aborted deal, chief says](8fb044b0-4449-4623-8923-b4081751da34.md) · *ft*
+- [Defence CEO calls for European version of Israel’s Iron Dome](bc7fc671-6113-4ab0-ac38-df7ce3cdb1eb.md) · *ft*
 - [Will the hijab protests finally bring change to Iran?](6ddedd00-1a2e-427e-b2bc-ed07975a2083.md) · *ft*
 - [US asset managers plan to boost ETF sales teams](206b7919-9e33-421f-ac58-14df3cb085c3.md) · *markets*
 - [Western countries ‘too optimistic’ on nuclear projects, warns engineering chief](0a3bbb63-c7bb-45ae-901a-dfe2f416ecfc.md) · *ft*
@@ -45,8 +55,10 @@
 - [China urges Australian caution on ‘third-party’ disruption of relationship](8754f4f2-cda0-4edb-90aa-4d7155b247e6.md) · *ft*
 - [Office loans ‘living on borrowed time’](755e6ea8-f57a-45fd-81a7-eacf60fc88aa.md) · *alphaville*
 - [EU agrees fresh curbs on Ukrainian food after farmers’ protests](017c3d7e-28c0-4e0e-b496-4fd8b52a892e.md) · *ft*
+- [Intel to receive $8.5bn in US funding for high-end chip manufacturing](189d42b8-88f4-424e-b2e9-fff595c40329.md) · *technology*
 - [Rachel Reeves’ big speech sets out political attack lines](accb80b7-1a7e-4037-8a63-c9d70a2d6ac2.md) · *ft*
 - [China will be a huge market for weight-loss drugs](7eaea2be-11fa-48b1-b6cb-873f9e40fbc2.md) · *lex*
+- [Christine Lagarde says ECB will not commit to path of rate cuts](8372a77a-e219-49cc-bd86-261d08412553.md) · *ft*
 - [Real estate agents face an overdue reckoning](6f5cf7ce-2891-45c1-9f53-3b7c274474a5.md) · *ft*
 - [The daring raid on Barings that has shaken $1.7tn private credit market](359dc991-4e69-49cc-8b25-ce75438d6a01.md) · *markets*
 - [How Thames Water can avoid nationalisation](98276fe1-16cc-46f0-892a-fee0c8a09fbf.md) · *lex*
@@ -54,12 +66,16 @@
 - [New York’s green troublemaker](a9380e72-d507-45aa-b352-ebcf95e22168.md) · *ft*
 - [Banks wonder whether to beat private credit upstarts — or join them](358f2e79-53e9-4430-b2fa-98a8a3577d40.md) · *markets* (lex)
 - [Mike Ashley to advise model train maker Hornby](1eaab82a-7b3f-4222-a5f0-4a3241961911.md) · *ft*
+- [Why no one will lend to Trump](aa383026-ac12-4d39-b6ee-075c2a248fc9.md) · *ft*
 - [Leo Varadkar to step down as Ireland’s prime minister](0b779688-4248-4304-840d-db8bc758985a.md) · *ft*
+- [Bitcoin tumbles from record high as Grayscale ETF outflows hit $12bn](10b65d40-2ae8-468c-ad0e-759e12298251.md) · *markets*
 - [Mining group Glencore records big rise in emissions](9ce7f517-6e80-4b3a-bc4f-ab907f1bef0b.md) · *markets*
+- [Bridge: Silence from opponent marks partner with key card](96d76c44-5a2e-4be2-8eb4-7ce10c748f7d.md) · *ft*
 - [Temu-owner PDD doubles revenues to cap ‘pivotal’ year](54eadb20-dbe1-49f7-b29a-0c905cbef91e.md) · *technology*
 - [Rishi Sunak urges Tories to unite as he bets on an improving UK economy](8c371942-9284-477e-b6ac-518bb912e05a.md) · *ft*
 - [EU to impose election safeguards on Big Tech](66a6790d-3ca1-4469-b012-7d392e6cfb67.md) · *technology*
 - [JPMorgan blames JPMorgan for suppressed volatility](d9b964f0-7cc2-4684-b75d-80f47359d8a5.md) · *alphaville*
+- [Vietnam’s political turmoil deepens as president resigns](53631068-6c9c-47b6-8b1c-0e7731589b40.md) · *ft*
 - [Rare genetic disease therapy becomes world’s most expensive drug at $4.25mn](6678c805-6a70-488c-a48e-97813c8778b5.md) · *ft*
 - [UK train drivers vote for further round of strikes](a4316867-7384-4abf-ad47-371e16024277.md) · *ft*
 - [Dutch court rules KLM ads ‘misleading’ in greenwashing case](5169410d-427e-4156-ba08-f17284c477ca.md) · *ft*
@@ -97,10 +113,13 @@
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](22aeed2f-dffd-4fda-9cf5-0c11ecbbc30f.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](239816e5-e8c3-423d-bd25-e7cb3a601570.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](25de9da5-4bae-4ae1-b2c7-ab481bcb31e3.md) · *ft*
+- [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](308a9598-0fb5-455d-8f32-5efe6ba2572b.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](3433aeac-bb53-495d-8f8a-2cd6a36ade58.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](348c256b-4106-48e8-8429-4c4783ac7ab3.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](36ff80b8-4403-41e3-8664-e903fdfa0c14.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](399ab765-aafa-4270-89d2-22e292517365.md) · *ft*
+- [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](3a1abb6c-e084-467a-aeac-7dc79b7176dd.md) · *ft*
+- [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](3c97ac68-65d4-4073-ae24-2ed44e7a5a40.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](425d4c39-9d65-43a7-8097-d8ed5cab3e92.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](42f9b16e-bd84-4ca4-b612-71cd5eeeaf30.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](45cbb8cb-486f-457d-b735-9c2cfceb3adc.md) · *ft*
@@ -108,19 +127,30 @@
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](4969a891-2c30-466b-9fa1-4a76b763a91c.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](4d12fd70-6472-4027-9af1-9bcce4ffcf8d.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](505ec587-c421-4bee-a127-19a647b1ca1d.md) · *ft*
+- [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](511b4302-ef7d-488e-8cc0-50deb6863465.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](52736f26-ca60-4eef-b2db-09cd6c38bc02.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](5a02b83f-a2ff-44a8-9fbd-4aa947d0f6c6.md) · *equities*
+- [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](5c6a3605-8907-436e-b35a-18c6435cfbb0.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](604497c9-e9ba-4356-8492-be7eb8960066.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](632d821c-05a4-417f-925c-6c459f7c204f.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](6a174894-c1b6-4bf7-b77b-f56d48b5e7c3.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](6fb6db64-e7fc-4dcb-ab12-04deeff4de9f.md) · *ft*
+- [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](70f57e28-abc6-425f-9d1d-e4f865c00b36.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](71b2cb50-b6a0-4bce-9d55-0a64e7eae2f3.md) · *ft*
+- [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](786ae3a1-1cd2-4e5d-be75-5f1df90ec630.md) · *ft*
+- [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](8adc8fda-46ac-4750-bbef-d93de1dc2baa.md) · *ft*
+- [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](90a29c18-99a1-417e-85f4-f2f361a698b2.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](94b34d78-7338-46fa-bbe3-77eef8cd4ff8.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](9af94e39-0e00-4c21-8b3e-d1308a544ea7.md) · *ft*
+- [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](9b279050-9127-4161-a5ae-cd32444b9f16.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](9cb643f4-15f2-4fc7-896a-005cdeadfeb6.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](9ed55bb8-e218-4db3-b0fd-44df5dff6ed1.md) · *ft*
+- [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](a264340f-eb49-432c-a3db-e7886b72930d.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](a436def9-78d2-4a93-97cb-00e402a53618.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](a5a3eb75-6e41-41f3-98ed-186309399f78.md) · *ft*
+- [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](a95337f9-11cc-4c4b-9ccc-e68f2c6eda98.md) · *ft*
+- [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](aadb9b9f-4b6e-40c2-b7b9-7c91e9637438.md) · *ft*
+- [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](b0edc306-2e4e-4511-8359-0a4afdde720b.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](b94f766b-0f74-4836-9e21-4169d91a90c2.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](c944e01b-b22b-4637-9e9d-321f0bfae8e4.md) · *ft*
 - [News updates from March 21: US accuses Apple of building a smartphone monopoly; Reddit soars in New York IPO](dbf427fc-a106-4abe-a066-f343c6e8a7cf.md) · *ft*

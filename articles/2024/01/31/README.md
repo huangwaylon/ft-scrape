@@ -1,6 +1,6 @@
 # 2024-01-31
 
-246 articles · [January 2024](../README.md)
+247 articles · [January 2024](../README.md)
 
 - [Letter: Paean for immig­ra­tion ignores the evid­ence](02cbe304-098f-4ac5-85ad-3cb89bf1f864.md) · *ft*
 - [FT Crossword: Number 17,643](54059904-bea0-424f-b6d5-d60323ca33e7.md) · *ft*
@@ -211,6 +211,7 @@
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](542b3c40-e307-4ce6-a7a5-0fd539650ba7.md) · *ft*
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](5966388e-9cd5-4468-803a-25e57efc24de.md) · *ft*
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](5c73cc35-695a-4c9b-be76-dae2e301f3bb.md) · *ft*
+- [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](607e0ef4-510c-4c0a-bf48-689843a2f381.md) · *ft*
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](65c379a9-1464-47d2-88a5-ff8b006dacb4.md) · *ft*
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](6f26a1ee-1408-487a-96ce-3e4ef3f60925.md) · *ft*
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](70a16c0c-719b-49bd-a5c4-9b5fe6bcdcb5.md) · *ft*

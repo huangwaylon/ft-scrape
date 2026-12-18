@@ -1,6 +1,6 @@
 # 2024-03-09
 
-40 articles · [March 2024](../README.md)
+43 articles · [March 2024](../README.md)
 
 - [FT Crossword: Polymath number 1,273](acad42e2-a783-4ad9-922d-76b870d8d1ab.md) · *ft*
 - [FT Crossword: Number 17,676](1655f4fd-337a-4b2b-9e5a-0175330aecba.md) · *ft*
@@ -12,11 +12,13 @@
 - [Lack of female-led ‘unicorns’ shows the need for change in the VC world](6d537637-03a0-4073-b692-0c4e431d060b.md) · *markets* (technology)
 - [Britain’s hunt for growth goes on](86d4729b-343a-47e2-8118-3ad83f26ed34.md) · *ft*
 - [Iris Apfel, interior designer and fashion icon, 1921-2024](0eb1d9ca-179f-45ac-b4f6-0da718004286.md) · *ft*
+- [Paul Marshall, the financier turned media baron bankrolling GB News](7740464a-c4c2-4359-9624-9d27cf81c867.md) · *ft*
 - [‘We’re all maggots’: an audience with Jim Riswold, the copywriter behind some of Nike’s greatest adverts](ab4be8eb-6dc7-46b6-9604-4bea5795e8b7.md) · *ft*
 - [Does your polo need a glow up?](7c81f5a0-56ed-42cb-9c31-e4047f45b735.md) · *ft*
 - [Starvation stalks children of northern Gaza](d236431b-b9bd-4d6c-b5a1-de36a7a0cf5c.md) · *ft*
 - [Adejoké Bakare’s favourite rice and grain dishes in London](d2ef1e9d-a65d-4ef6-8644-900218b9e7dd.md) · *ft*
 - [UN COP29 host says his country is suffering from climate change](3116e340-8b59-44cd-b394-16391aa1a44a.md) · *markets*
+- [Oscars 2024: will the Academy box out Barbie — and live to regret it?](ee324327-09b6-4d40-9337-75b799ceae53.md) · *ft*
 - [The fight for Germany’s ‘memory culture’](3ecdaff5-23b3-4afa-8cd7-3123ddabd2fa.md) · *ft*
 - [ITV needs a ‘Mr Bates vs The Post Office’ moment](1f7a3a7f-7d53-4f51-a9d5-f02f17f96cb7.md) · *lex*
 - [HTSI spring menswear special 2024](0c85b108-5c24-4086-908b-1498515f404b.md) · *ft*
@@ -40,5 +42,6 @@
 - [TP ICAP separates data unit following investor pressure](ecbf17f6-a083-4884-bc28-83a84dff0275.md) · *markets*
 - [UK restaurant sector hit by cost of living and Covid legacy](a36ad5fd-db20-4ba8-89ea-e185838c8aa0.md) · *ft*
 - [Klarna’s reclusive co-founder buys up shares using opaque structure](9b120706-17eb-46c2-983d-53cf1e2f88fe.md) · *ft*
+- [Europe faces ‘competitiveness crisis’ as US widens productivity gap](22089f01-8468-4905-8e36-fd35d2b2293e.md) · *ft*
 - [Irish voters reject constitutional referendums on women and the family](5683810e-c5b5-4bcc-a861-79c54ffe7427.md) · *ft*
 - [US justice department investigates door blowout on Alaska Airlines flight](4463a386-1dad-4ee0-a963-36f29b7376e4.md) · *ft*

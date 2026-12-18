@@ -1,12 +1,14 @@
 # 2024-01-30
 
-118 articles · [January 2024](../README.md)
+126 articles · [January 2024](../README.md)
 
 - [Letter: Brit­ish nuc­lear timeline — world leader to also-ran](7ae89068-e005-4f05-99b8-62c331106028.md) · *ft*
+- [Letter: Voter turnout is the way to defeat the pop­u­lists](3aeb4a9f-9f91-4b8f-bbc9-91a8aaa800fe.md) · *ft*
 - [Letter: How fin­an­cial ser­vices can stop deep­fake fraud scams](847456db-3040-470f-a02f-e95d4eadc499.md) · *ft*
 - [FT Crossword: Number 17,642](cca19761-a472-43b1-9bdd-df85c4521214.md) · *ft*
 - [Letter: A func­tion­ing board needs non-exec­ut­ive dir­ect­ors](df1279e6-99a3-47c8-ac63-2a29ee485472.md) · *ft*
 - [Letter: Surely one Amer­ican party must be pro-enter­prise?](4e22d63e-1b42-4f3d-b4b6-54795e6f98ce.md) · *ft*
+- [UK shop price inflation drops sharply to lowest level in almost 2 years](3453dcb8-fd76-460d-aa28-bb9ba809b249.md) · *ft*
 - [Surge in number of overseas graduates working in UK care sector](0927ea95-ac1a-4e1f-a13d-c37d1d4f5655.md) · *ft*
 - [Climate change protester throws soup at Mona Lisa](a63bc6fb-f41a-4a0c-9ec6-8ee6f58880a0.md) · *ft*
 - [Letter: EU par­lia­ment has more clout than West­min­ster](9b575c39-7b90-420b-bf49-d1799fb53f8d.md) · *ft*
@@ -30,8 +32,10 @@
 - [Goodbye to the days of ambient cultural liberalism](bb224088-1a40-4b23-91f3-aff748272cd0.md) · *ft*
 - [Top accounting firms admit breaking rules safeguarding audit independence](a3bdf4fc-151c-436f-aeb9-b5e9b4d60d23.md) · *ft*
 - [Europe can still avoid the coming ‘green steel’ crunch](ffaae533-b555-4a40-8b77-d0dda278b874.md) · *lex*
+- [Transcript: China’s not so Evergrande](3625f15d-42e2-40dd-9c84-3fe404e485a7.md) · *ft*
 - [What’s happening in Copenhagen: FT Globetrotter’s month-by-month guide to 2024](1ecf2c69-1cea-4956-985f-867ddc40944d.md) · *ft*
 - [London in 2024: FT Globetrotter’s month-by-month guide to what’s happening](d63bdc55-453b-4d21-aa5d-ea392dc32867.md) · *ft*
+- [What’s on in NYC: FT Globetrotter’s month-by-month guide to 2024](33b626bc-3227-4e30-a4b6-2111db9941ba.md) · *ft*
 - [Hong Kong in 2024: FT Globetrotter’s month-by-month guide to what’s on](e839395f-2dfb-4ecb-92de-b06eba0d7420.md) · *ft*
 - [Business books: what to read this month](397db84e-ce4b-4a27-b026-df700eba8b6e.md) · *ft*
 - [Silicon Valley investors build $300bn cash pile in start-up funding crunch](eb2e085a-ef5a-4e91-8634-747e2a602fbe.md) · *markets* (technology)
@@ -63,6 +67,7 @@
 - [From strip club to luxury towers: the property developer looking to transform Miami](a2315775-fead-4fd7-bb0a-5e3c97cb74af.md) · *ft*
 - [Can Israel achieve its war goals in Gaza?](282ffdcd-70c0-4da5-9a7e-5a31d7677fe5.md) · *ft*
 - [Freshfields’ former tax partner sentenced to 3½ years in jail](b395116d-22c8-4cf8-b80e-12abf9a3d6df.md) · *ft*
+- [UK population to hit 70mn faster than expected, says ONS](33ce1cda-cee4-417a-9178-3663e69704d2.md) · *ft*
 - [Zurich’s sale of $20bn life insurance book to PE-backed group collapses](8593fb2a-50a8-444e-8929-617d60e44259.md) · *markets*
 - [Transcript: Investment Masterclass — An insider’s view of the City of London](1e58c93b-d538-4c8b-89c8-36143fc10f46.md) · *ft*
 - [Mexico’s US natural gas dependency tested in election year](37d2f10f-8479-43d9-b862-7f11f5b0565c.md) · *markets*
@@ -72,9 +77,11 @@
 - [Putin vs the West: At War TV review— world leaders offer candid reflections in BBC documentary](38c4928b-3d46-4240-ac42-ddd56145ae92.md) · *ft*
 - [Welcome to the era of the non-state actor](16ec4c4c-b5d6-4198-89be-d825f8d2efaf.md) · *ft*
 - [The Fed’s battle against inflation is almost complete](b821d365-2f3e-458a-ab0f-60f71feafb1c.md) · *ft*
+- [Imran Khan sentenced to 10 years in prison ahead of Pakistan election](22001ea1-273e-46d7-90d6-18b10327d574.md) · *ft*
 - [IMF raises Russia growth outlook as war boosts economy](21a5be9c-afaa-495f-b7af-cf937093144d.md) · *ft*
 - [IMF warns Jeremy Hunt against tax cuts in call to shore up UK public finances](539038c3-2cc2-4023-b8d8-932b81be8f3a.md) · *ft*
 - [Best new audio books: from wedding meltdowns to tales of exile](164fb755-3132-40ca-bda7-e98d9a50d096.md) · *ft*
+- [The best apps for exploring — from birdsong to naming that flower](4457be95-6cf6-4960-be55-3de69a5a4786.md) · *ft*
 - [GAM’s hand-wave history of humankind](f02966c6-00c2-45bb-876c-62313ffecbce.md) · *alphaville*
 - [UK mortgage rates fall for first time since 2021](c7abc82c-8d1e-4ec9-8630-971fd806cc54.md) · *ft*
 - [BGC settles lawsuit with ex-partner over alleged $35mn fraud](57fd2580-7361-4554-9df2-695e5ebf0cec.md) · *ft*
@@ -82,6 +89,7 @@
 - [PwC UK chair backs ‘loud restart’ of CBI after scandal](d5b8452b-df38-45f3-a582-7288621579d0.md) · *ft*
 - [UK told to issue more short-dated debt as pension fund demand wanes](369ba1d8-43e9-49eb-a31d-12936bc66313.md) · *markets*
 - [KPMG UK partner pay climbs despite slowdown](454ff975-3f9d-486d-8aaa-005d72759012.md) · *ft*
+- [Toyota testing scandals overshadow top sales ranking](494b7575-1147-4981-845e-9f49eb309b66.md) · *lex*
 - [Hopes rise of a break in Brazil’s IPO drought](5787e31b-8d5f-4c70-9014-5e9cc2ac45f6.md) · *equities*
 - [Spanish prime minister’s Catalan amnesty deal falters as separatists revolt](a5b4bfe8-7949-44c6-8826-7580ce428dc3.md) · *ft*
 - [Volodymyr Zelenskyy prepares to replace Ukraine’s top general](aa9aacfc-c248-4550-bf28-d79ad4c553cb.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-02-08
 
-152 articles · [February 2024](../README.md)
+157 articles · [February 2024](../README.md)
 
 - [Letter: Defla­tion warn­ing](94f07a58-2227-4ef9-819f-05d90d9159f4.md) · *ft*
 - [FT Crossword: Number 17,650](e15f0804-eb42-4c9f-92b4-0144c492a137.md) · *ft*
@@ -28,6 +28,7 @@
 - [India Art Fair captures economic wave](cabd0f6e-8afc-49cf-8612-6acf05e89f24.md) · *ft*
 - [Donald Trump win risks replay of UK gilt crisis for Treasuries, Amundi says](3e315c7c-680c-4b08-870c-09a8cf21b038.md) · *markets*
 - [Norway oil fund boss criticises ExxonMobil’s ‘aggressive’ climate lawsuit](58952fc6-9b52-4e22-8fd5-8c24ddd9f7b2.md) · *markets*
+- [We are too obsessed with monetary policy](f65aa789-664b-43e7-99d1-68896723a0ec.md) · *ft*
 - [Why managing an allotment is like nurturing a start-up](a7689391-2d3c-42fa-b09a-b2554d7ba4f6.md) · *ft*
 - [The limits of wealth — calling time on the super-rich](30ee490f-c118-4f27-99f2-2642184a5aba.md) · *ft*
 - [America should not allow its trade programme with Africa to die](9a758373-4c5b-40e7-859e-04e5beaa7e4f.md) · *ft*
@@ -37,6 +38,7 @@
 - [The US can lead on trade despite storms of criticism over Gaza](1a280b2b-df05-410a-87ef-656f95c32d18.md) · *ft*
 - [Who are the unintended winners from Biden’s US LNG ban?](f08e7f24-0e60-40e5-bd3a-1fb75686b030.md) · *lex*
 - [Our family adventure cycling France’s Atlantic coast — with ‘chariot’ in tow](bf05d9a5-1ed3-44dc-a905-6da355d20efc.md) · *ft*
+- [‘Employers hold the cards now’ as power shifts in US jobs market](faa8d018-41c1-4e28-aa89-cabd02471d1f.md) · *ft*
 - [What’s happening in Miami: FT Globetrotter’s month-by-month guide to 2024](b203373c-574d-43b8-8f27-69e3be31b6f4.md) · *ft*
 - [Visual analysis: Gaza’s last refuge becomes Israel’s next target](6265f18b-3fba-4110-9b9f-300638e48d4c.md) · *ft*
 - [The junior banker behind Litquidity](9a2b1036-9a3a-4eba-8825-dfb75c81d37f.md) · *ft*
@@ -76,6 +78,7 @@
 - [Adyen shares surge after sales at payments processor beat forecasts](93dd057a-79ff-45d9-a3c9-a9d0fc17c6e2.md) · *markets* (technology)
 - [European scientists set nuclear fusion energy record](629fc9ca-f444-4fe5-8994-4b22b7a8ca15.md) · *ft*
 - [Keir Starmer slashes £28bn green spending pledge to £4.7bn in major U-turn](4730fcaf-b80a-425a-9701-1bf670dbe453.md) · *ft*
+- [The music of the Terezín ghetto: ‘What we were really doing was dancing under the gallows’](f8fa2e71-9c50-4f86-8630-673d23fbdc65.md) · *ft*
 - [Michael Matheson quits as Scotland’s health secretary after £11,000 data bill row](6bac1a38-b9eb-43bd-bc38-4b70fe76260f.md) · *ft*
 - [Babies vs AI — it’s no contest](f671968a-5750-4d69-a019-16611735fce4.md) · *technology*
 - [Uefa president will not seek re-election despite rule changes](58330dd6-c050-4f8e-8387-bd4ae0188ef1.md) · *ft*
@@ -118,6 +121,7 @@
 - [Bill Ackman defends online activism as he plans fund launches](a0d48ed4-5979-48ad-9247-37cab446e789.md) · *ft*
 - [Transcript: How not to pick stocks](2dc8e6db-9d86-401f-9e4f-34c6dae5f0af.md) · *ft*
 - [Who is Oleksandr Syrsky, Ukraine’s new top military commander?](021c82ac-bc27-4838-9fb3-0796bda8a2e1.md) · *ft*
+- [FirstFT: Joe Biden defends his mental fitness after scathing DoJ report](2b48ba47-02b3-4f86-84ae-bac9fd2f63c9.md) · *gillian-tett*
 - [Ex-TikTok executive claims she was fired for lacking ‘docility and meekness’](eece548c-4d84-447c-89fb-6ec2a5146d3b.md) · *technology*
 - [Cyril Ramaphosa kicks off pivotal South Africa election campaign](cc950b43-fbb5-4e84-8506-210b1ffd6665.md) · *ft*
 - [Local authorities in England face deadline to publish overdue accounts](d9f59fe0-d782-4053-9a54-2f461293796a.md) · *ft*
@@ -129,6 +133,7 @@
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](147173f1-9f20-409e-8c7e-193535509c1d.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](2385d276-7d72-43ea-9921-93f1a97bc781.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](2e4df757-d43b-432c-9af1-39c80eb67689.md) · *ft*
+- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](30ac31e2-c895-46f2-b144-f6f5e674be92.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](328eeb6b-f34f-4090-824c-b72e4b74a699.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](37246864-31e2-4a1b-8470-f902141a34b9.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](3e272c2c-ebcb-4b27-b63b-364b34c8fa7d.md) · *ft*

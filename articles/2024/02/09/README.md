@@ -1,6 +1,6 @@
 # 2024-02-09
 
-125 articles · [February 2024](../README.md)
+134 articles · [February 2024](../README.md)
 
 - [Letter: Just look at Labour’s housebuilding in London](cfe3a18c-fc4c-4be8-b6f4-7399829dd2b0.md) · *ft*
 - [Letter: Something to listen to while cooking breakfast?](9ff20a08-435d-486b-b52f-6c357930841d.md) · *ft*
@@ -21,7 +21,9 @@
 - [Japan’s Nikkei hits 34-year high on weak yen](24f8b5d8-7015-4547-8e6e-7d3ca54fc5d6.md) · *equities*
 - [How Patrick Grant fashioned a new direction at business school](ae715a39-8212-4966-8e6d-0babc1b46a3b.md) · *ft*
 - [Imran Khan loyalists win shock victory in Pakistan election](35a6dd5b-2924-40ad-a650-004ec6379e00.md) · *ft*
+- [Chill out. Netflix is winning the streaming wars](0f4b92ba-20b1-4aab-a9cd-0010a7e7dfdb.md) · *ft*
 - [Why PayPal needs to fix its Gen Z problem](6525467a-9cf7-4258-ae0c-499420f4a280.md) · *markets* (lex, technology)
+- [Love and conflict in Palestine: ‘Shoshana shows how political violence forces people into opposite camps’](390cb4e2-f6e7-43e7-90ac-a37e822a6842.md) · *ft*
 - [Sunak take note: diluting corporate governance has consequences](65593173-7f85-47f6-a253-29cc374fd3ca.md) · *markets*
 - [What the birth of the spreadsheet can teach us about generative AI](c5f7909f-0bac-40fa-b5a8-ff34c38b89a9.md) · *technology*
 - [Is recent emerging market success down to effort or luck?](3c321f16-91e2-4d86-90b2-22b16352428d.md) · *markets*
@@ -39,6 +41,7 @@
 - [Customer boycotts leave bitter taste for Starbucks and McDonald’s](d3995b6e-3b63-4f7b-958e-17f990975b20.md) · *ft*
 - [Smoke and Ashes review — Amitav Ghosh on the opium trade](294f8796-d121-4da8-b553-68410a8a2c12.md) · *ft*
 - [Can Adam Neumann make a comeback at WeWork?](9a81312b-d2b0-41a1-b6c8-efdabb95c65c.md) · *ft*
+- [Shedding light on the finances of solar panels](4f1d9cfc-0026-4270-ad8c-e18718558c58.md) · *ft*
 - [The puzzling afterlife of Britain’s last executioner](754d511d-2c08-437d-b3a9-c09e2c69533d.md) · *ft*
 - [Transcript: Chill out. Netflix is winning the streaming wars](7b82e83e-fd7f-4d67-9dcf-032f079bb8a6.md) · *ft*
 - [S&P exceptionalism versus ‘expensiveism’](fa37057a-f835-4af2-ae42-cca1c554c250.md) · *markets* (equities)
@@ -53,8 +56,10 @@
 - [Barclays to buy most of Tesco’s banking business for £600mn](65c35b44-6386-4cdd-a066-ed27b24b4187.md) · *ft*
 - [FTAV’s further reading](56e38e88-83a4-41f6-9807-9bb6511ef63b.md) · *alphaville*
 - [HKEX chief to step down months earlier than planned](c5499320-d54b-4f03-8e4c-27ccd32c64a9.md) · *markets* (equities)
+- [Australian authorities allege PwC is ‘deliberately hiding’ tax scandal report](25af51b4-d019-463b-80e2-84b2e6342af0.md) · *ft*
 - [How the Mary Jane went major](499c074f-18a5-48e9-9d99-72c652ecf89c.md) · *ft*
 - [When the gym is your catwalk](89b507fd-0dac-4ee8-8b9a-f63209d35ed4.md) · *ft*
+- [Labour is in a strategic hole of its own making](6512c134-41f2-4d81-8296-951e0e2f9ff1.md) · *ft*
 - [Tatler Asia says it will partially refund Hong Kong tickets after Lionel Messi backlash](02c035dc-4f8a-4e78-a86e-7811835a9dab.md) · *ft*
 - [Me, Taylor Swift and the Super Bowl plot to save America](9e75b2d4-f718-43ea-8560-f3325a96bc6f.md) · *ft*
 - [21 spring buys that do the rounds](e0129715-5909-41ac-bf91-ab4b9d2bd1cd.md) · *ft*
@@ -64,9 +69,11 @@
 - [SEC tussles with shadow trades in the US Treasury market](d2f00d80-cd44-4096-9394-22e6045eb6b0.md) · *markets* (lex)
 - [Have you taken out a long-term fixed rate mortgage?](49a52831-871e-44f4-b77c-5b7b0171a102.md) · *ft*
 - [Benjamin Netanyahu dismisses US and UN pleas for Israel not to attack Rafah](83ec1189-567c-4eed-bfc8-9c1a7095a9bc.md) · *ft*
+- [FT Weekend Quiz solutions](45f9e0a8-01cb-4e2b-bfa7-d66aa32617f5.md) · *ft*
 - [Come and Get It — Kiley Reid’s comedy of campus manners](f75a06c1-07a1-4853-ac9d-2a7979b00755.md) · *ft*
 - [The Space Shuttle That Fell to Earth review — BBC documentary examines Nasa’s shortcomings](ef54695f-e38f-4635-8155-c1ec58eeff68.md) · *ft*
 - [Investors sound alarm over shareholder rights](8be02346-6870-4b60-94ab-e1d0b501f383.md) · *markets*
+- [Glorious People by Sasha Salzmann — a story about integration and identity](1f4e4b2c-891b-465f-b0f5-756f569a82af.md) · *ft*
 - [FT Weekend Quiz: Jeff Koons statue, Tony Blair and ‘Desert Island Discs’](54d49816-a6dd-4320-8c74-4e0dd8bdcc63.md) · *ft*
 - [FT Weekend Magazine Crossword Number 677](15bace52-9467-4c32-8b48-05370a7ebf10.md) · *ft*
 - [Ivory Coast’s football ‘Zombies’ eye improbable Afcon victory](3939399b-ca6a-41f4-8253-ccf0a28b288e.md) · *ft*
@@ -74,6 +81,7 @@
 - [Handbags carry Hermès to strong growth to defy luxury slump](e845c2e0-9e24-4028-811c-92eae226b7c0.md) · *ft*
 - [Canary Wharf’s George Iacobescu: ‘We didn’t build buildings. We built a city’](5381cdf8-b0ca-44ac-8194-c413820ecb89.md) · *ft*
 - [Binance delisting sparks privacy concerns](971ac694-f250-412c-9fe0-f956378a751a.md) · *markets* (technology)
+- [Junior doctors in England to hold fresh strike in pay dispute](4015e69e-42e4-41c2-9cac-9ccecf7fc45e.md) · *ft*
 - [Russia could attack a Nato country within 3 to 5 years, Denmark warns](b3101099-9516-4b0b-92c6-179997d7e4cf.md) · *ft*
 - [FTAV’s Friday chart quiz](4fad284d-d39e-479d-9f32-10c136f23d89.md) · *alphaville*
 - [Little good can come of Starmer’s green U-turn](71925208-6c90-484d-806e-760f88813e98.md) · *ft*
@@ -83,6 +91,7 @@
 - [Abu Dhabi AI group G42 sells its China stakes to appease US](82473ec4-fa7a-43f2-897c-ceb9b10ffd7a.md) · *technology*
 - [Why we need Cern’s €16bn atom smasher](4b3d1a11-3fb7-4516-9dbf-f6ed2bf79abf.md) · *ft-view*
 - [FCA clamps down on providers of add-on car insurance in UK](3b9ad258-b288-4fdc-a433-39f1a5f3191a.md) · *markets*
+- [Labour drops plan to backdate UK windfall tax on oil and gas](0d1326b7-8c83-46bc-a9c2-56ce7bb1a109.md) · *markets*
 - [Could change of control covenants put a drag on M&A?](cf8966ac-a3b8-4282-8046-a74b6bb03376.md) · *alphaville*
 - [MPs call for strengthening of UK takeover screening powers](ad955fc0-b8a3-461d-9df4-31f727edee41.md) · *ft*
 - [Carlyle to sell UK video games maker Jagex for £910mn](f1daa558-c8fe-4ef8-a3d8-6f4202e721c2.md) · *markets* (technology)

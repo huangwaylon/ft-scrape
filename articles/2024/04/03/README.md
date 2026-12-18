@@ -1,20 +1,23 @@
 # 2024-04-03
 
-91 articles · [April 2024](../README.md)
+102 articles · [April 2024](../README.md)
 
 - [Letter: Let down by the theatre of the House of Commons](a3d4c58e-8f91-4551-83a2-4bc56a408769.md) · *ft*
 - [Letter: Vienna was at the centre of global crisis once before](b163b23b-9c13-45b8-b710-b165da11bbde.md) · *ft*
 - [Letter: Sexual harassment in the workplace — the next steps](223c1ce9-2fd7-4666-af3f-faf4cf6b8d90.md) · *ft*
+- [Letter: Time for a Thames tap water tsar](bb467854-9f33-4022-b610-a42b1f5da1f1.md) · *ft*
 - [Letter: Why four-to-three mobile merger is bad for the UK](ce3a61a2-91c5-4cbb-96bb-c298cf39af72.md) · *ft*
 - [Letter: Some non-compete questions for FTC chair](06594696-3efe-4faa-a49a-87549c2303eb.md) · *ft*
 - [Letter: Too much Nietzsche, not enough Aristotle](2461be22-ce07-4c2e-a4bf-a5ab5f9799a1.md) · *ft*
 - [Letter: Afghan human rights deserve our attention too](3ef04032-f0d8-4797-af4c-c94d0ac89de2.md) · *ft*
 - [Transcript: What can I do when my employees are afraid to speak up?](06c37d7c-781d-4cfd-9c6d-d5f1018447e9.md) · *ft*
+- [Joe Biden says Israel ‘has not done enough’ to protect aid workers and civilians in Gaza](d2887633-93b8-4e63-a2d6-93aac09d4592.md) · *ft*
 - [Walt Disney’s Bob Iger wins support ahead of AGM showdown with Nelson Peltz](b512bb1d-e3c3-4176-a416-a68d14177759.md) · *ft*
 - [Slow Cycling in South Africa](38e5e501-e027-4691-a2d0-30b714c04c68.md) · *ft*
 - [Can Africa one day help feed the world’s growing population?](99958fff-8f69-42ca-b90b-5e2e2677845b.md) · *markets*
 - [Shoplifting, self-checkout and the limits of AI](dc1799b8-3a21-4c58-a686-9c6a409f2de0.md) · *technology*
 - [Business worries EU directive on consumer protection will leave them exposed](1a53936a-de0d-4ca0-9561-84e35bf4fb0f.md) · *ft*
+- [US local news swamped by ‘pink slime’ as political influence ramps up](ce6f8b43-8b0f-4081-a13c-47e58640253e.md) · *technology*
 - [Can Rishi Sunak stage the biggest electoral comeback in decades?](54068dcd-925c-48d3-bb7b-3c947ba20cb6.md) · *ft*
 - [Lawmakers propose sanctions on US index funds investing in China](f8c51719-0dcc-4a34-9272-381584d60d6a.md) · *markets*
 - [The great European banks recovery cannot last](b266e041-6b4c-4207-8b8e-3b18dedb0d81.md) · *equities*
@@ -37,19 +40,23 @@
 - [Eurozone inflation falls to 2.4% in March](427578a6-27dd-4cca-90e8-e290e21439f4.md) · *ft*
 - [Momo goes vertical](8a24676e-a8af-44d8-8785-ba1b05d3da02.md) · *alphaville* (markets, equities)
 - [Stanley Tucci presents ‘the good pan’](245bdd6d-c80d-45cf-9309-3a000845de8c.md) · *ft*
+- [Tottenham Hotspur in talks to raise ‘significant capital’](942cbb6c-1334-484a-9aa6-abb1150bbb6d.md) · *ft*
 - [Endeavor’s deal is a fitting end to a sorry show](d862f076-d0cc-4fba-b093-39c5e69e187a.md) · *lex*
 - [Power of Sail, Menier Chocolate Factory, London review — hate-speech drama hits hot-button topics](c0363115-9e64-472b-9234-c1ad43efc4da.md) · *ft*
 - [The Divine Mrs S, Hampstead Theatre, London review — entertaining portrait of an actress ahead of her time](7bd17426-c493-4ee5-b1ab-cdaee97d6908.md) · *ft*
 - [Abortion could be Trump’s Waterloo](474af1ea-28e7-43d4-850d-310d37c3a000.md) · *ft*
+- [Toshiko Takaezu, Noguchi Museum review — sculptures of rich absences and colourful presences](afd2d8a8-64a8-4248-a7c7-0c8b3c1a8ab4.md) · *ft*
 - [Is synthetic natural gas any better than the real thing?](8b258277-a8e6-4c99-935f-7788310e7486.md) · *markets*
 - [Dogland — behind the scenes at the Westminster Dog Show](b8f7abf3-3971-482e-9427-97e3004a6112.md) · *ft*
 - [The $1tn ‘hold-to-maturity’ sleight-of-accounting](2c9eb499-b377-46f2-af30-5c850b7e5bc1.md) · *alphaville*
+- [‘Don’t knows’ will not save the Conservatives](d254eedf-96fc-4d5a-a673-3ba34bf91f63.md) · *ft*
 - [Why Russian intelligence dismissed US warnings of terror threat](43812009-f7fc-4ddb-85d9-04d8165c7dd1.md) · *ft*
 - [Gold hits new high as investors seek hedge against stubborn inflation](fa1b68ab-5b4e-4574-ba4e-224dcf9cc189.md) · *markets*
 - [Swiss private banker charged with stealing dirty money from own client](ab72b82a-2d8f-446b-ae23-dd6bb92148c6.md) · *ft*
 - [One in five people in England awaiting NHS care, ONS data shows](05beec21-d51e-4f33-93c9-5d7ab629f6bd.md) · *ft*
 - [Do not blame London for this latest stock market departure](fcfdd495-303c-46ad-9d3d-7138ac6ccfbe.md) · *equities*
 - [The Lex Newsletter: Welcome back](604bbff2-804a-4ff2-b040-99804f2d2846.md) · *lex*
+- [To save the oceans, start eating ‘naked clams’](d670f37a-2f66-4191-a6ce-770e35746613.md) · *ft*
 - [‘No trust’ in Israeli probe into killings of Gaza food charity workers, says aid chief](f0d9584a-a051-43b3-920e-770007e11d9b.md) · *ft*
 - [Tory ‘red wall’ seats under threat](769fed97-2a0d-4275-bfd7-94c64459ef64.md) · *ft*
 - [James by Percival Everett — a master at the peak of his powers](e782c372-b6ae-4f60-b405-7395b28d2f30.md) · *ft*
@@ -66,6 +73,7 @@
 - [‘Made in Australia’ drive aims to shift economy from ‘world’s quarry’ label](f84d2312-23ce-4af6-99aa-a30e515016d3.md) · *ft*
 - [Diabetes drug offers hope to Parkinson’s sufferers](f5da9cd1-b115-410a-93a6-24e6668e40f2.md) · *ft*
 - [FirstFT: Google weighs charging for ‘premium’ AI-powered search features](3fc14fd6-fd8c-4eb1-8ed0-c106b9f27eb4.md) · *ft*
+- [Skydance in exclusive merger talks with Paramount](aff13260-5e5e-433c-bb90-c52aaa79fac8.md) · *technology*
 - [Goldman Sachs’s UK gender pay gap widest in six years](112d86f7-5c18-491d-bc25-ec8419edb889.md) · *ft*
 - [FT Crossword: Number 17,699](4080934a-a670-479a-85c3-645f90815280.md) · *ft*
 - [Japan’s start-up spirit awakens](a3c4b789-d40d-4f50-a0fb-8f8b9d76340a.md) · *ft*
@@ -91,5 +99,8 @@
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](b4bea1e4-8b90-46d3-993d-b5019574663c.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](c2f02cb2-73fa-4134-95b3-9204d8b27a78.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](c75995c5-fa57-498a-beaa-083a704417eb.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](cf64836c-64d7-4e1c-af80-940eca9f8733.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](e6656a4d-b533-4cd0-b19d-6be45d489e69.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](ee076df0-2a10-49cb-94b0-c9e124343254.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](fc8af7f1-5a04-4fb6-ad0f-d3d6fa7cb378.md) · *ft*
+- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](fd7eb5fc-1983-42bf-b59c-633fd558e38d.md) · *ft*

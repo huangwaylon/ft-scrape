@@ -1,24 +1,28 @@
 # 2024-03-26
 
-104 articles · [March 2024](../README.md)
+117 articles · [March 2024](../README.md)
 
 - [China’s zombie car plant problem](f1976615-370c-46bf-8919-17a26e03a11d.md) · *ft*
 - [UK pension rules risk ‘finishing off’ remaining defined-benefit plans, MPs warn](a0d5a69e-8b56-44ea-9ba8-0bcc71122113.md) · *ft*
+- [Letter: Last Tube home ruse backfires on the Tories](0ade9ab1-1a99-457b-a306-7fbb8aa6e359.md) · *ft*
 - [Letter: How advocates for climate action can hurt their cause](2c42f5c0-affb-48f2-b211-979e1ed62544.md) · *ft*
 - [Letter: Don’t make African farmers bear the brunt of EU green policies](e5f601aa-fc25-4603-9641-b0139e97b9d5.md) · *ft*
 - [Japan relaxes defence export rules to allow sales of new fighter jet](2463b935-f1f6-4b9f-827f-70c95dad4e03.md) · *ft*
 - [Isa season: how to build tax-free wealth](ee001850-8640-4683-ac30-947865b06a6d.md) · *ft*
+- [AI is accelerating the energy transition, say industry leaders](07671f2e-d7b4-4f94-836c-eb0be9f6b605.md) · *technology*
 - [Six ways to improve your posture](79e63899-6a44-4d3e-a07e-1af70370b67f.md) · *ft*
 - [The spring trends to know now](14cb609e-fa31-46eb-9906-27ba58ae3b5c.md) · *ft*
 - [Join youth talks on AI](9044cbfc-102a-4c0c-9c74-ccdda03ddbbf.md) · *technology*
 - [Rishi Sunak’s greatest liability is his deluded party](88fbf5c4-828e-4552-948e-951475cf626c.md) · *ft*
 - [Academics express confidence that they and AI can work together](c4b45048-994d-4ed5-b0d2-cd085a81f6cd.md) · *technology*
+- [Franco-Polish curbs on Ukrainian imports risk extending war, Kyiv says](2d921094-e3cf-4a44-b66d-07a797c15e40.md) · *ft*
 - [New York uncorked: Manhattan’s coolest wine stores](896dd28e-6d33-4b9a-b854-1427ddc58351.md) · *ft*
 - [Law firm conflicts ‘permeated FTX’s bankruptcy’, professors allege](ea70fa4e-3f63-422c-8f6e-142a6cac62b0.md) · *markets*
 - [Bond giant Pimco favours gilts over US Treasuries amid inflationary pressure](67fcf3cf-93b0-4ecf-a7f1-33f408944561.md) · *markets*
 - [How Republicans learnt to love bigger government](b17c31d4-8da3-42c9-8c8a-7e06dad9cf15.md) · *ft*
 - [Five stylish people who do glamour on their own terms](83988e39-735b-476e-82a5-ddac068ee961.md) · *ft*
 - [Jazz musician Daniel Casimir: ‘I’m not setting out to be an activist but it has become that way’](c4de88f2-69f8-439a-a591-ac4c49f04e92.md) · *ft*
+- [Marc Jacobs — master of reinvention](0ef87a39-8202-4b98-b852-a5f8ce97e42f.md) · *ft*
 - [‘Humanoid’ robot wave signals change on the production line](613cb2c6-7067-413f-a3cf-747519b407c2.md) · *technology*
 - [The Art of Fashion: the Individuality issue](fb101e1c-2e25-47d9-8784-bffce01e59ff.md) · *ft*
 - [Why Russia was caught off guard](2c7df279-5427-457c-8a37-256928364008.md) · *ft*
@@ -52,6 +56,7 @@
 - [UK regulator warns ‘finfluencers’ to adhere to advertising rules](664b0879-c019-4401-b22a-0e6c76d57d06.md) · *markets*
 - [Mona of the Manor — has Armistead Maupin’s Tales of the City reached a full stop?](d547cecd-3cce-4ffd-bb07-612a45f19d35.md) · *ft*
 - [EY drops appeal against German sanctions over Wirecard audits](ec19d730-1500-4f25-8703-e1f41d6ec6e5.md) · *ft*
+- [BYD misses profit forecasts as Huawei challenge emerges](23965a5d-2ee3-4fdd-95d7-4bd3bd50d261.md) · *ft*
 - [Tim Davie calls for BBC licence fee reform](bf012e50-3666-406d-94e7-597c1e70b91f.md) · *ft*
 - [How the Taliban’s return made Afghanistan a hub for global jihadis](0f3f08e0-9e26-4dd5-ab30-0da1c77e15eb.md) · *ft*
 - [Markets and Power in Digital Capitalism — Big Tech’s walled gardens](d0617de3-91bd-45cc-8568-5ea6e063065e.md) · *technology*
@@ -59,12 +64,15 @@
 - [Venezuela’s Nicolás Maduro thwarts main opposition candidates ahead of election](2906403a-9644-4e7c-adc1-421c1537d15a.md) · *ft*
 - [UK accounting watchdog warns he is ‘sheriff for only half the county’](e60efa09-768b-4f4e-b2fe-5c584b83d55b.md) · *markets*
 - [Rise of the Rōnin review — the fighting is fun but its world is overstuffed](f3887e12-b52f-48dd-bc11-1ba98d3b2422.md) · *ft*
+- [Donald Trump taps superfans to make Spacs great again](1c6b9b22-e0fa-402f-b6c5-9ac480c8f1a3.md) · *markets* (lex, technology)
 - [Israel accuses US of hurting hostage talks](74e03ef9-a10a-4229-abf7-a74f762368e5.md) · *ft*
 - [Volodymyr Zelenskyy reshuffles Ukraine’s top security officials](a37cf397-0536-4e9c-b03f-dd855716b760.md) · *ft*
+- [STEVE! (martin) a documentary in 2 pieces — a playful self-portrait from the reticent comic](0f836d77-9bfe-4385-b5c2-b076faee7202.md) · *ft*
 - [John Scofield, Ronnie Scott’s review — classics of Americana gleefully played](6a9d4e90-2391-423e-a169-03853abf502a.md) · *ft*
 - [Fascism has changed, but it is not dead](c18f4306-3c37-4a10-b728-74646e0ea525.md) · *martin-wolf*
 - [The only real chance to end the chaos in Haiti](52c6c197-e0d7-465b-83ca-5857f27ea903.md) · *ft-view*
 - [Alert: Alphaville LLC issues new research report on Trump Media](3aea4ffd-7af3-440b-acaa-43cc7cc3c401.md) · *alphaville* (markets, equities)
+- [JPMorgan chief Jamie Dimon had White House lunch with Kamala Harris](585b3162-77bc-4b21-addc-bf88c5606b16.md) · *ft*
 - [UK borders watchdog says visa regime put care workers at risk](70b595be-e189-44d2-ae2a-38564ec8d07f.md) · *ft*
 - [UN expert says Israel committing genocide in Gaza](1490e393-6c09-49d4-9e67-794d8acc6c3a.md) · *ft*
 - [Abortion pill access seems likely to withstand scrutiny from US Supreme Court](cb1834b2-5ab8-44df-9312-d2c169901333.md) · *ft*
@@ -88,16 +96,21 @@
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](306fa5bb-2df2-4b90-a264-d3f764841071.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](39668dd1-3bf7-41d1-8263-cc71f538461a.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](3fc926b7-d4dc-44bf-b6c7-7ac706f3a405.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](43c56057-f314-43b6-807b-256d7f34f4c8.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](4d3f91fb-f2e3-486b-8ce5-454bcff742bf.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](60eab389-b659-4c93-878f-ebcaef4f9420.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](746d10f8-e475-481d-a8b9-e068916fa8d6.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](752aa04d-38e6-43c4-9a2f-b8bc26bf080a.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](77ee64f0-5c7a-45d1-8c20-a8d40265f4a5.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](7e3e4cc5-2f84-4dd5-9f29-8ed38e0a9d04.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](86d1f698-a860-4a33-b58d-08e5c45d283d.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](8b7e943a-6e38-4c1a-88b6-1816f5bf8e7a.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](940335ef-9622-4409-bb8a-2a293d2b0e68.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](942ed075-1f8e-407e-b2d5-dbee3d3db8c8.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](a6d879ad-0db5-4bd0-b9ac-8a3a4ecbd8e0.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](bdcfb27b-c9ee-4e58-82cb-d7d2d4222e41.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](c3461f8e-a8b9-4634-b665-fc0468957623.md) · *ft*
+- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](d2371944-3f1b-4248-80b8-c5db4e07acee.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](d474788d-40d9-471a-aa4e-8e0381af124e.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](d74280a3-41aa-4f1c-a641-a3a14cab1d75.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](de60bc1b-17f9-4b7d-b947-f8d738503815.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-02-24
 
-47 articles · [February 2024](../README.md)
+52 articles · [February 2024](../README.md)
 
 - [FT Crossword: Polymath number 1,271](3aaff436-e95a-4071-8c87-ab63680cd7d6.md) · *ft*
 - [FT Crossword: Number 17,664](aa916811-1cbe-4a09-b767-60ff0c105e1f.md) · *ft*
@@ -10,9 +10,11 @@
 - [Swamp Notes: Trump’s legal troubles](73ac8f9a-a200-4977-83c7-453a7ca568f2.md) · *ft*
 - [Luna Luna, long-forgotten art amusement park, is revived with a little help from Drake](84b83ae8-4004-4429-843c-5ab2f15c27e6.md) · *ft*
 - [LA galleries are making Melrose Hill the new art hotspot](69879bec-1079-45bf-a737-3f8224e0fa81.md) · *ft*
+- [Artist wrongly convicted of murder wins Frieze Impact prize 2024](da5fc661-414e-4518-9e52-80f7556dd4d1.md) · *ft*
 - [Frieze LA 2024](3ace9b6c-5023-487a-91c5-a5451e9bb317.md) · *ft*
 - [Across ‘Saxon Switzerland’ in the footsteps of Caspar David Friedrich](d437a297-e095-4e4d-841c-795f1e771d8b.md) · *ft*
 - [Leslie Jamison: ‘I’m sustained by late night candy’](4f67fd7f-2329-4343-a544-07dc001b3bde.md) · *ft*
+- [Mike Procter, South African cricketer, 1946-2024](4ffbcf7c-f6b6-4fa7-a3a2-a858f23515a0.md) · *ft*
 - [The metropolitan elite has ignored farmers for too long](8d10e73a-5030-4d19-987d-ebf64d6fc559.md) · *ft*
 - [Frieze art fair arrives as LA galleries anticipate market shake-up](3d7f860f-7269-403f-9654-5a01aa6e4f0e.md) · *ft*
 - [The Time Is Always Now, National Portrait Gallery review — Black figurative art takes its place in the canon](ff8b7ac6-30ab-42ca-a14b-49dd8157766c.md) · *ft*
@@ -20,6 +22,7 @@
 - [Artist Sayre Gomez: ‘For me, it’s always a conversation between painting and photography’](397ea7b6-a228-4051-97af-15ad4f95fe32.md) · *ft*
 - [Los Angeles’ artist-run spaces offer bold ideas and mutual help in a precarious market](b76b75b7-fea4-447b-9852-1e7043fc5883.md) · *ft*
 - [The great golden syrup rebrand should have leaned into the weird](8dcc2e72-a482-4451-8e18-2e199408af1d.md) · *ft*
+- [The Art of Sound: starring Burna Boy, Peter Blake, Michael Stipe, Samara Joy, Lankum and more](479b9f1b-e350-4156-92b8-8095360b7667.md) · *ft*
 - [‘Stealth’ expats fail to keep HMRC in the loop](13fded41-7f7c-4c11-9c63-995bef9f06b6.md) · *ft*
 - [Can a friendship app cure loneliness?](a468b87b-3d30-4518-b4ec-fea94f67e65a.md) · *ft*
 - [House museums #56: the Museum of Innocence](fa3ff057-cd1a-4130-98ff-b70e7f132161.md) · *ft*
@@ -44,7 +47,9 @@
 - [Warren Buffett admits Berkshire Hathaway’s days of ‘eye-popping’ gains are over](1a6f4bd9-b9c7-462e-8152-4ee52a41fba0.md) · *ft*
 - [US Election Countdown: Follow the money and politics shaping the race for the White House](928bc36f-289a-43ee-b790-d6a5fc5e4c49.md) · *ft*
 - [Reimagining the SPR](e948ae78-cfec-43c0-ad5e-2ff59d1555e9.md) · *alphaville*
+- [Russian officials release Alexei Navalny’s body to his mother](00c7ea53-b686-430a-8166-3e19e9e8f5dd.md) · *ft*
 - [The sweet cacophony of the bar](193df972-0758-4a3f-b621-0802b82ee1d5.md) · *ft*
+- [Conservative party suspends Lee Anderson over Sadiq Khan comments](868f6c05-d7f0-4a45-bbbf-6ffb24159efd.md) · *ft*
 - [Zambia says it has signed debt restructuring deal with China and India](5d97562f-b7a0-430b-a9e0-beb695a54f27.md) · *ft*
 - [Trump says he is a ‘dissident’ under siege from thugs in bleak speech](9aed41b4-0382-4a1d-8d01-3d370a5c1c9b.md) · *ft*
 - [US and UK launch fresh air strikes against Houthis in Yemen](50982a9c-0b85-442d-b0e1-c0bfed8598ff.md) · *ft*

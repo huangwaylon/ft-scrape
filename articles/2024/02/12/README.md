@@ -1,6 +1,6 @@
 # 2024-02-12
 
-161 articles · [February 2024](../README.md)
+164 articles · [February 2024](../README.md)
 
 - [Sport and the city: skiing, cycling and running in Tokyo](5bfe0f2b-de8b-4b66-bb7d-3aeaa6fd6c22.md) · *ft*
 - [FT Crossword: Number 17,653](53d2ca55-7a22-4b74-a7bf-784f09a31658.md) · *ft*
@@ -41,6 +41,7 @@
 - [More Tories set to quit than before landslide 1997 defeat](e786505d-93bc-4909-bd7a-f7684bfe0e32.md) · *ft*
 - [‘Way to go’ before UK jobs data can be relied on, says statistics watchdog](ac223397-560c-4b90-b2fc-ad2a74a27d20.md) · *ft*
 - [Total boss warns governments risk mis-selling energy transition](5a76f345-5e28-4f72-9246-6569c4ffe3d9.md) · *markets*
+- [Ships shun Red Sea and Suez Canal despite reduced Houthi menace](1f0977aa-4b71-4e73-bf36-bf306ef4bbbe.md) · *ft*
 - [Private equity chiefs enjoy $40bn gain in share value as assets surge](df1d02be-bdff-4f63-a8a4-57680c429fd5.md) · *markets*
 - [Brazilian football: the next frontier in global sport?](eea1962a-ae17-4d92-9fe8-d5407c17f2a6.md) · *ft*
 - [Transcript: ‘20 Days in Mariupol’ director Mstyslav Chernov](0fd2fa1d-b69c-4196-b6c9-d09e34dd5469.md) · *ft*
@@ -52,6 +53,7 @@
 - [FTAV’s further reading](8c3b0878-8f3e-4e2f-bf2b-0c85a427ed32.md) · *alphaville*
 - [The valuation of the Mag 7, revisited](6c073e89-1132-4f19-bf17-6be2c1b6638d.md) · *unhedged* (markets, equities)
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](01260255-92f0-4039-abb9-b2a7c8af7ec7.md) · *ft*
+- [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](1e3e0e40-57fe-4da2-b792-95efddbbf1ac.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](20089dcc-c871-43e5-b78c-5b17e224a6f4.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](22ccac3a-797d-4886-ba68-83e057e88635.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](2a5fd0c5-ae4a-426a-a918-d79c02297569.md) · *ft*
@@ -153,6 +155,7 @@
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](a97b4c9f-9cfd-4c51-884d-8cb0110c0e83.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](aab45300-3853-494d-adac-4e0fd9fd9dfa.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](b4eaa4e5-578a-4f65-8896-47368a5e091d.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](b66d1247-374a-45d8-b316-ba7d06f7079b.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](c0dce096-a622-4ffb-991c-f37b653b43c2.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](c8a1be0e-a66f-4377-abde-19558afa321a.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](c90d86a0-2a29-46c5-aab1-ba81035e8e1b.md) · *ft*

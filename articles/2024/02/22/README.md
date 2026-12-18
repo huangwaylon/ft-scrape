@@ -1,6 +1,6 @@
 # 2024-02-22
 
-139 articles · [February 2024](../README.md)
+144 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,662](ed76cfbf-bdc4-4835-8201-62f3e2195448.md) · *ft*
 - [Trident missile misfires during test](943469af-04b4-4b01-ac2d-26cf37b5a725.md) · *ft*
@@ -13,18 +13,22 @@
 - [Good luck catching up to Nvidia](1a6dc679-0a8e-4317-9ab8-cfd0677b0bd9.md) · *lex* (technology)
 - [Why Japan may have outgrown ‘go for it’](f98cc351-aedf-425e-bfbf-d383b7d82eda.md) · *ft*
 - [Japan’s Nikkei 225 index eclipses record high after 34 years](8b982ad2-8923-4f48-adc6-946c10964657.md) · *markets* (equities)
+- [Food industry warns ‘Not for EU’ labelling will deter investment in UK](1e4e62f7-213a-4e70-a2a9-15a081d7219b.md) · *ft*
 - [How ‘dodgy’ jobs data hit the UK’s battle against inflation](322363b2-ff90-4740-940f-10a4c6abdb28.md) · *ft*
 - [Hedge funds bet against German lender over US real estate exposure](b17d0f8e-05f0-497f-a12a-f22a9872a296.md) · *ft*
 - [Russia’s threat to Europe](c83bca88-5efd-4e84-96c7-17fa7e9649b3.md) · *ft*
 - [Pirates targeting ships diverted from Red Sea, warns UN shipping chief](a4abcbac-a608-4450-908b-a8d903c8d884.md) · *ft*
 - [FTAV’s further reading](43d1912a-a055-4809-88e9-12bf45344dc1.md) · *alphaville*
 - [Dawn of the credit card war? Capital One’s $35bn deal takes aim at Visa and Mastercard](99f3e5e1-c7e6-498e-99d2-9f0309404b5e.md) · *markets*
+- [UK opens up gilts sales to retail investors](0a419762-203b-49b0-a63b-0e03e831375e.md) · *markets*
 - [Butter — a recipe for obsession and true crime](a192b094-c4aa-4d31-b914-16bab017c9d3.md) · *ft*
+- [The Price Is Wrong — Brett Christophers on saving the planet](0b8a1c88-c670-4166-823c-7999f3f032bc.md) · *ft*
 - [The problem with Europe’s ageing wind farms](7f742d23-673b-47d3-9ce9-64fa5d322abe.md) · *ft*
 - [Online art fairs prove their renewed value for small galleries](6cacb9cd-29bf-4598-9cab-e32e70cd1131.md) · *ft*
 - [Jeremy Hunt draws up plans for 99% mortgage scheme](ce643bfa-d4a9-4d85-b28c-6cc0fceba62f.md) · *ft*
 - [Should I throw away my old hifi?](1805ac94-6f56-44e5-a9b7-4093afd839f6.md) · *technology*
 - [EU’s Russia sanctions trade-off has stored up problems](0df913c7-aec2-471f-82e8-8d1398f7ab9f.md) · *markets*
+- [Mondelez chief says investors do not ‘morally care’ if groups stay in Russia](10621358-55f2-4152-90a4-4cb4fea5116a.md) · *ft*
 - [‘They are among us’: Russia’s terrifyingly effective poisoning operation](46753c29-78f9-485f-8f02-8b203557c40e.md) · *ft*
 - [Transcript: Russia’s threat to Europe](5e4dd7c4-ab3b-40ff-951d-40e609f2310a.md) · *ft*
 - [Fee pressure intensifies in the US ETF market](84ca9fbe-a9ce-4d61-b6d9-424031a25278.md) · *equities*
@@ -62,6 +66,7 @@
 - [The myth of the lone writer](db9682f9-e0c0-4015-bd0e-4881d728dcb9.md) · *ft*
 - [The Dover, London: ‘Enticed is an inadequate word’](b74d5229-67e4-4c19-9bee-e800879c5afb.md) · *ft*
 - [ECB makes first loss since 2004 due to higher interest costs](735ec122-15f6-4ccc-9ec2-c2d93a8f95bf.md) · *ft*
+- [The strange lack of electoral reward for the success of Bidenomics](28595fda-16ee-4124-9348-187f622d5619.md) · *ft*
 - [Google pauses AI image generation of people after diversity backlash](979fe974-2902-4d78-8243-a0cff68e630a.md) · *technology*
 - [UK business activity beats expectations in February](ea22b246-83ad-4b0f-bb78-b6f6519ae355.md) · *ft*
 - [Biden’s clean energy conundrums](d3709d5f-0e11-4243-96e2-29e76c564b40.md) · *markets*

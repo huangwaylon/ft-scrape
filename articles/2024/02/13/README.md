@@ -1,6 +1,6 @@
 # 2024-02-13
 
-142 articles · [February 2024](../README.md)
+146 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,654](a8ed0229-80b9-4cd3-b26a-c85d7f6c9d6a.md) · *ft*
 - [Letter: When present­ee­ism can become ‘resent­ee­ism’](c7b76634-a192-4999-8705-77ac5a571cb3.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Bri­tain’s 2010 tri­um­vir­ate set an appalling example](98e348b0-d509-4540-8d0c-6a85ef9a4071.md) · *ft*
 - [Letter: In defence of an ancient prac­tice of med­it­a­tion](da93e7b2-a2f4-44f9-b179-3cc961036a68.md) · *ft*
 - [Letter: Afford­able food and cli­mate sta­bil­ity is a tough bal­ance to strike](cdc46efe-5916-4f76-950d-a66f74e13a48.md) · *ft*
+- [China’s Temu grabs suppliers ditched by rival Shein over factory standards](c0602a20-08a0-4e53-9d10-b2dca24897a4.md) · *technology*
 - [Latham & Watkins cuts off its Hong Kong lawyers from international databases](9c0dc8aa-0418-4a0e-9629-699b77656234.md) · *ft*
 - [Bank of England plans to stress test insurers on exposure to reinsurance firms](cd8a972e-2f84-4cfa-a2c4-cd1114f83eab.md) · *markets*
 - [Star Macquarie banker who earned more than CEO quits after 28 years](05d79cb8-87a0-4f2d-8621-8c0bcba08fb4.md) · *ft*
@@ -28,6 +29,7 @@
 - [The uninsurable world: what climate change is costing homeowners](ed3a1bb9-e329-4e18-89de-9db90eaadc0b.md) · *ft*
 - [Designer Giles Deacon: ‘I never wanted a billion-dollar business’](f87ffdfb-0db5-4272-b6e7-81729e7c40e9.md) · *ft*
 - [I’m in over my head with debt: what now?](f8380fc5-bc27-4e50-ae3e-5b936b336093.md) · *ft*
+- [Wall Street fell out of love with equity hedge funds](b76d2fd8-b8e1-4194-be62-52fa09e0ba88.md) · *ft*
 - [Transcript: I’m in over my head with debt — what now?](1d17bb33-70dc-4f33-af69-ed6b66d50252.md) · *ft*
 - [Why Poland’s Donald Tusk is mending EU ties](1d1dc84b-13da-4008-aaab-6848ccdeac6a.md) · *ft*
 - [US Senate approves $95bn bill that includes aid to Ukraine](809d1fe2-e72d-45a4-a6db-20407f2a9ac5.md) · *ft*
@@ -44,6 +46,7 @@
 - [Valentine’s Day strike to hit Uber, Deliveroo and Just Eat as workers unite over pay](6475013a-41e2-4578-a633-c576fabfe249.md) · *technology*
 - [Centrica shows why selling energy is still a size game](001f055a-242d-431e-8e35-d696b951acd3.md) · *lex*
 - [Tui shareholders vote overwhelmingly in favour of London delisting](a413813a-5d4f-4d9d-b708-143fc26a8322.md) · *markets* (equities)
+- [How big a hypocrite is Norway on energy matters?](b6eb1bcf-e2ee-4b80-9de9-841db62cb8dd.md) · *markets*
 - [A deep dive into Australia’s other great reef](49cdaee4-4ffa-43da-b381-b4924349509f.md) · *ft*
 - [Minority Report and the rise of sci-fi on stage](c57d59bc-76fb-4309-af9d-1a6c1f6d9198.md) · *technology*
 - [What Joe Biden can learn from Keir Starmer](988dda33-ef9f-45cd-b9a9-75ce748d3455.md) · *ft*
@@ -123,6 +126,7 @@
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](861fad55-737d-45fd-8ff8-575e5abcde4d.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](86fda701-8a90-4fc9-896d-2bc0a6acaed1.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](8ac22c3c-08e6-40be-8b54-014b277952a4.md) · *ft*
+- [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](ad707df6-3d98-495c-9585-699120913de5.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](b0dc57ee-2c76-4193-a71b-09fd9182b96d.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](b56f3635-a447-4b0c-b7c1-21ac4269c8cd.md) · *ft*
 - [News updates from February 14: UK inflation holds steady, Uber debuts $7bn share buyback](b807661e-ec34-4bca-9c7b-3df7b3849476.md) · *ft*

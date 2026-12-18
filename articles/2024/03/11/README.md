@@ -1,6 +1,6 @@
 # 2024-03-11
 
-134 articles · [March 2024](../README.md)
+145 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,677](359de412-d6c1-4d29-85d2-941d58066fb5.md) · *ft*
 - [Letter: What makes a good friend](82fa8037-2459-4f19-a1f6-2cf7af853867.md) · *ft*
@@ -37,9 +37,11 @@
 - [Perfect harmony: UMusic Hotel Madrid](62a20542-187b-400f-bb3f-6bd5695415d6.md) · *ft*
 - [Malaysia: the surprise winner from US-China chip wars](4e0017e8-fb48-4d48-8410-968e3de687bf.md) · *technology*
 - [Thomson Reuters has $8bn war chest for AI-focused deals, says chief](9227c2e1-067e-4b49-8b33-9c276edc65e3.md) · *technology*
+- [Welsh mines leak at least 500 tonnes of harmful metals each year](af7d0c86-549f-42c8-8524-1114facb7c0a.md) · *ft*
 - [Water crisis plan for UK puts ‘too much reliance’ on metering, says ex-minister](1818d9f5-f5ba-4287-9bd3-6428ae24c9f2.md) · *ft*
 - [Transcript: What we learned from the collapse of SVB](a807e413-2ed8-42d8-8d7c-10d3cd8c14b8.md) · *ft*
 - [Geely’s funding hopes clouded by Lotus share price collapse](74713a22-f557-43d3-8952-645de8211ee7.md) · *markets*
+- [‘Oppenheimer’ wins best picture Oscar and dominates awards](a5b87685-c466-4be1-a5cd-3e74794d37d0.md) · *ft*
 - [JPMorgan’s increasing returns](d5a269ca-6fb2-4be5-ad65-fd0c16e75947.md) · *unhedged* (markets)
 - [Paul Marshall’s evolution from financier to media baron](1bf31fd5-4b9b-4ff4-b674-2b8de05ca5f2.md) · *markets*
 - [The EU liberals’ ‘unapologetically pro-European’ election manifesto](fe9307cf-f5e4-4845-8f1c-4688a6db99d1.md) · *markets*
@@ -53,10 +55,12 @@
 - [Reddit aims to raise more than $500mn in IPO](563c5b26-153c-4a8e-bf0d-e53d474255de.md) · *markets* (technology)
 - [Ex-Tory MP Lee Anderson defects to Reform UK](a4f62edb-5c1a-4588-b342-17c3c8683640.md) · *ft*
 - [Cobalt slump is an opportunity for the auto sector](f6c6ead5-38c2-45e8-bd45-d0cda02409cb.md) · *lex*
+- [UK regulator to allow crypto-related securities](e987fb3b-e877-4672-95aa-9e6eed427ccd.md) · *markets*
 - [The Toast of the craft world](3ad95b94-0747-4343-8cab-206726f00262.md) · *ft*
 - [FT-Michigan Ross poll: Why do US voters not trust Biden on the economy?](9d36f6c7-0924-4b1a-a1fc-b393f87f18e1.md) · *ft*
 - [Towards a theory of co-headship](2ba20e5d-c8ea-4b7c-8768-88b3cc18615d.md) · *alphaville*
 - [Spar supermarket accuses Hungary’s Viktor Orbán over retail tax](32d0d2be-d530-4708-ad8f-dc02ea410504.md) · *ft*
+- [Until August by Gabriel García Márquez — the ‘lost’ novel that should have stayed lost](f9bd3eb2-b7d6-4ad1-beb7-c14bcad95aca.md) · *ft*
 - [Amazon presses the nuclear button](f073b54d-9290-49b4-8ee7-56b4fb3d8177.md) · *technology*
 - [Telegram hits 900mn users and nears profitability as founder considers IPO](8d6ceb0d-4cdb-4165-bdfa-4b95b3e07b2a.md) · *markets* (technology)
 - [Oscars 2024: gravity-defying gowns, archival looks — and ‘heavage’](c415a6b2-425d-4c1c-9007-c3fa8635b42d.md) · *ft*
@@ -70,6 +74,7 @@
 - [Chess: Half a century on, Fischer v Spassky at Reykjavik still echoes](1a45012a-d99e-4970-95e8-e74b66507fe2.md) · *ft*
 - [China’s ZPMC insists its US cranes present ‘no cyber security risk’](8505e35d-bf58-4531-a10b-ab45d59977b6.md) · *technology*
 - [And the winner is . . .](714569be-474b-4b43-9f06-1a1b9341310b.md) · *alphaville*
+- [It’s time to rethink the FDIC approach to bank rescues](e1ce2ba6-89e3-4132-8061-02120cf8165d.md) · *markets*
 - [Singapore chipmaking start-up to invest €3.2bn in Italy](176fb7ae-ad2e-4644-9731-77e0f2e935dd.md) · *technology*
 - [The interlocking dimensions of stock market concentration](ba598c19-df9d-46fe-a483-8f9ab7fed11a.md) · *alphaville*
 - [The UK’s subprime credit sector looks increasingly uninvestable](4f7302cb-ec96-4bf2-826a-fa2effb08077.md) · *lex*
@@ -82,12 +87,14 @@
 - [Ukraine sentences Russian soldiers for war crimes](0ceeb470-1ee3-4a86-b9d8-ad21cbe9db6b.md) · *ft*
 - [Joe Biden proposes higher taxes, spending and debt in $7.3tn budget](3b064ebf-ebf6-44aa-9d22-43ed2ced5e07.md) · *ft*
 - [Five stars for Welsh National Opera’s hauntingly beautiful Death in Venice — review](e69de815-2c9a-4e7c-83e1-447b39d23d03.md) · *ft*
+- [EQT to create $35bn integrated gas group with deal for pipeline business](90fa27e3-28de-40b3-8b7c-19a374d9095f.md) · *markets*
 - [Time to fix Britain’s fiscal fiction](50be0bcf-25af-4763-8c80-79754434a473.md) · *ft-view*
 - [Deadline for pandemic treaty accord at risk, officials warn](afd0b4ba-bdd0-4450-ad51-26326eacad1d.md) · *ft*
 - [Russia sacks naval commander after humiliating Black Sea losses](96fa04fd-6afc-43c8-9661-fb02d0617f1b.md) · *ft*
 - [The bullish case for South Africa](0c180e49-008a-4e48-b030-1d92b8997099.md) · *ft*
 - [Argentine President Javier Milei hit by scandal over own pay rise](28d65d2f-ab79-43ca-8a53-b44ede259535.md) · *ft*
 - [Rishi Sunak’s focus on extremism risks boosting Reform UK, Tory MPs warn](14d4089f-504e-43ec-a104-7272569ce0df.md) · *ft*
+- [Global markets in record-breaking start to year](9db7a8ff-2d45-41c7-8604-164ad2a3c46c.md) · *ft*
 - [EU ministers approve ‘status quo’ rules for gig economy workers](97bda226-c200-4240-bd8e-ba1924d8c613.md) · *ft*
 - [ECB executive ‘regrets’ saying staff need reprogramming on climate change](02149f44-50ef-413a-8caa-defd4ef9b981.md) · *ft*
 - [Brussels aims to fast-track up to €3bn for Ukraine from frozen Russian assets](036b8215-efe8-4778-a839-3332d8183eae.md) · *ft*
@@ -96,6 +103,7 @@
 - [FirstFT: Stock markets undergo ‘risk reset’ as indices hit new records](606dd5f2-6c97-4564-a70f-daed164788a6.md) · *ft*
 - [Geoff Norcott interviews struggling students on Is University Really Worth It? — TV review](301b8e67-e937-431d-b7c7-d1a0fe5607c1.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](00f4efe8-b065-4f49-8969-6c1100f97486.md) · *ft*
+- [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](0312f0a1-5732-471e-9551-56f1fa32a1bf.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](046f8882-a364-4c13-a080-eaf69032e5f8.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](0a973cf8-3786-4360-911a-eae4b45bec9d.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](11245726-aa51-4422-bc10-1125d1a5c422.md) · *ft*
@@ -103,10 +111,13 @@
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](25623188-c137-476a-b5aa-0b05b38ee6b3.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](28193715-bf3e-40de-a7e2-5352e3d261a4.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](327952ef-ced8-4366-b1d9-5992a9b22434.md) · *ft*
+- [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](32838371-be0c-4f14-b750-1979ea30594a.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](36166d31-a4d2-4647-8ef6-564348fc47d6.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](36755a79-96c5-494a-8d19-d3ccd78047a7.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](389ea671-79b7-4344-9b71-223ea0f3b7a9.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](4507571e-34df-4715-bf9c-ca79b2a613a2.md) · *ft*
+- [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](477fba88-754d-487b-8593-d76ee63350fc.md) · *ft*
+- [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](4b7771cc-9f3d-4fb3-879c-d36c7fdc44ab.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](4e0ee882-6eea-454b-9911-60b5b2e114e2.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](4e9e3537-86e5-4935-9591-b21dee08a8b4.md) · *ft*
 - [News updates from March 12: US inflation rises to 3.2%; White House warns Israel against ‘smashing into Rafah’](53bc26fe-e81b-404b-ada8-cf93d26da64b.md) · *ft*

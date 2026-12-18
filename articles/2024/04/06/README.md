@@ -1,20 +1,23 @@
 # 2024-04-06
 
-16 articles · [April 2024](../README.md)
+19 articles · [April 2024](../README.md)
 
 - [Swamp Notes: Inside Trump’s new inner circle](7b1a2ab5-0c59-429b-9714-e5b3de8bfee0.md) · *ft*
 - [Sarah Raven: ‘Risk is my second name’](5fdd2aff-ea8b-480e-940f-fee186e9a53f.md) · *ft*
 - [John Barth, novelist, 1930-2024](afee721f-ad6c-4512-a237-69a7bdc186b6.md) · *ft*
 - [Neurotech start-ups will not give rise to superhumans](69a58b9f-62f5-40d0-b48c-7ef92c46aaa4.md) · *lex*
 - [Maïwenn on the nuances of playing Jeanne du Barry to Johnny Depp’s Louis XV](78975a73-0b72-4bb1-9d51-856893d0b1a1.md) · *ft*
+- [The beauty queens of Croydon](7a90194b-0111-486e-977d-21018e2c11d4.md) · *ft*
 - [Meet the duo behind London’s stylish food spreads](c77e6b65-e10d-4f80-8727-b1d318e8be37.md) · *ft*
 - [How to stop local government in England becoming a Greek tragedy](58350692-b5da-4301-a03b-ac07826b4101.md) · *ft*
 - [How to build a cellar on a budget: a guide to central Europe](e0fb1ccf-b4bf-4ba3-bddc-a7790555bbc0.md) · *ft*
+- [Overheard in the newsroom: Nato’s enduring, and growing, appeal](8c92bc6c-3a02-4ae6-b092-2fbae2bb9a07.md) · *ft*
 - [AI keeps going wrong. What if it can’t be fixed?](648228e7-11eb-4e1a-b0d5-e65a638e6135.md) · *technology*
 - [Cocos Islands: Australia’s little-known tropical idyll](72f4ab79-2fed-43cd-acfe-236cd9834fee.md) · *ft*
 - [Trump Media auditor has faced repeated criticism from regulators](905f26be-4692-4f30-b697-7ec7b910756f.md) · *ft*
 - [Ekrem İmamoğlu, the Istanbul mayor facing down Erdoğan](26654ce0-e9f0-4d26-b098-133e45f38dae.md) · *ft*
 - [S Africa proposes ‘innovative’ medical tourism plan allowing use of rhino horn](8cc47694-e71f-40c3-b3ed-3c5e2d8766a9.md) · *ft*
+- [HTSI editor’s letter: Cillian Murphy, a cult jewel house, and the coolest new suiting](22993cea-a2be-49ac-ac18-5af9b7eb8f8a.md) · *ft*
 - [Joe Biden claims big campaign money lead over Donald Trump](564d953c-f396-4d66-871e-d1da51750c99.md) · *ft*
 - [Why US Supreme Court justice Sonia Sotomayor is facing calls to retire](8b0ef7ea-81d9-4536-b0a1-e58bc3be8e9d.md) · *ft*
 - [Sunday Number 37: World Puzzle](a11259a3-9f02-4546-9686-b8c9ec720288.md) · *ft*

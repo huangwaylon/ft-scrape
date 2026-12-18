@@ -1,6 +1,6 @@
 # 2024-04-07
 
-46 articles · [April 2024](../README.md)
+55 articles · [April 2024](../README.md)
 
 - [Aukus weighs expanding security pact to deter China in Indo-Pacific](bd94b87a-0395-420b-a35c-909b1762650a.md) · *ft*
 - [Transcript: Swamp Notes — Inside Trump’s new inner circle](4398d28b-16f4-44c9-9ead-403c9b7a8f85.md) · *ft*
@@ -9,14 +9,19 @@
 - [Flutter ditches plan to hire Deloitte after move to US listing](23926047-2ff6-4642-b25a-a0e742bfca82.md) · *ft*
 - [Mining billionaire Forrest urges China to demand greener nickel](55bf165b-ede6-44d6-a9cd-e8a36bc20ffc.md) · *markets*
 - [Blackouts spark fears of grid ‘collapse’ in Brazil’s biggest city](6c1356e6-bd9e-45e0-95fd-7b083384f5da.md) · *ft*
+- [National Grid ‘throttling’ battery storage development with underuse](6485d918-5882-448e-b277-5b5674869281.md) · *ft*
 - [What Trump and crypto tell us about facts vs feelings](1dad2f2c-b4a8-4cd2-86de-2ca094eb6368.md) · *markets*
+- [Blind internet users struggle with error-prone AI aids](3c877c55-b698-43da-a222-8ae183f53078.md) · *technology*
 - [Specsavers founder Mary Perkins: ‘I spent the weekend writing 500 birthday cards’](3c9c8a2b-cd3a-4262-8bcf-adfc066f0c54.md) · *ft*
 - [The obsessive perfection of the Japanese artisan](b5b03342-453d-4433-b09b-21f784e641bf.md) · *ft*
 - [McKinsey’s job cuts reflect a more cyclical future for consultants](89e8de5c-7a98-4033-a757-14c703139cfb.md) · *lex*
 - [Military briefing: Russian ‘glide bombs’ pound Ukrainian troops and towns](0d6612f2-5d59-4ce2-bb2f-592309991430.md) · *ft*
+- [It doesn’t pay to be a working-class professional](ef582f29-8279-4b62-b4aa-55cbe396a59b.md) · *ft*
+- [Pro-Russia candidate Peter Pellegrini elected Slovakia president](4bd9bd86-69bb-40a1-8570-e40930208300.md) · *ft*
 - [Three blissful Mediterranean stays](d5920322-8f86-4aba-9452-ebaa68eabd73.md) · *ft*
 - [The Turkish opposition’s stunning turnround](86c3f1cb-5d40-49dd-8971-66565577f4ae.md) · *ft-view*
 - [Josh Shapiro warns Joe Biden gas stance could hurt election hopes](298be845-8f7f-4a1e-80c1-bfe3b95f7866.md) · *markets*
+- [Scrapping the spreadsheet: start-ups take aim at an old insurance addiction](94d939ff-c24d-4d2d-adc0-1a34a37eb78c.md) · *technology*
 - [Will the oil price rally continue?](a3c48250-e428-4c48-a304-7d61531ed444.md) · *markets*
 - [US banks warn Paris cost of dismissing traders will harm financial hub ambitions](298fd20b-8974-4433-9cd9-8e525fd78abe.md) · *ft*
 - [The great American transport crisis tells us something](387717ad-5d65-4ecb-ab02-ffbb787ae53e.md) · *ft*
@@ -32,8 +37,11 @@
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](0e34eb41-19ba-4252-a88a-70e28a23b828.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](0e6d78eb-30d3-4434-a284-6f5653c695eb.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](252dcfb5-d536-4329-bfe6-4693ed33f080.md) · *ft*
+- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](2c4368ce-7727-44e5-9018-d4e6a4572e37.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](317776c4-0f02-4ac1-abf6-c3c570122290.md) · *equities*
+- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](3ecc3d1a-e170-4f5f-986e-959b63b56b97.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](3f043029-68c8-4264-8a4e-f5c9070f5884.md) · *ft*
+- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](68293977-72b8-482c-9ad7-0b1586697246.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](75e4b62d-5f3f-415d-973c-06ea66c90122.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](7bba16a3-18d8-4481-8676-066453264ced.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](906ba09a-7d4c-488e-98ee-bc44b2791f64.md) · *ft*
@@ -48,3 +56,4 @@
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](d28e9f49-fe8b-4496-89ec-906faa2c29ca.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](d44ff406-5745-49e3-be1b-d3270b5f0cc1.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](da6b6aa7-a6b6-44ea-818b-2acb960eb433.md) · *ft*
+- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](e69e3c15-b51f-4611-9909-2d5e7f55173b.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-02-28
 
-166 articles · [February 2024](../README.md)
+180 articles · [February 2024](../README.md)
 
 - [Letter: Farmers can have a whole new role in rural policy](cc417ee5-aabc-46cf-969f-f44db19b48eb.md) · *ft*
 - [Letter: Sounds like a ‘buy deer and sell sheep’ strategy](b5b51e9a-a0d3-4481-b7ec-5581d96908ec.md) · *ft*
@@ -44,21 +44,26 @@
 - [When Damien Hirst met Château La Coste...](b8cb48ed-024f-4d21-819e-345422e1ede9.md) · *ft*
 - [Emmanuel Macron reaches for ‘whatever it takes’ on Ukraine](00050823-776c-4697-98fc-718d22c7292c.md) · *ft*
 - [Keily Blair, OnlyFans: ‘We are an incredible UK tech success story’](500b97c8-b88b-4da4-a1b9-0d3db01aeed7.md) · *technology*
+- [South Korean doctors’ strike exposes tensions over ageing population](6ceebcc4-558d-4bd2-b347-cb7b42c86ebf.md) · *ft*
 - [Transcript: Is OpenAI’s business model sustainable?](21d26403-61aa-4421-a7cb-d2c9d7c80824.md) · *ft*
 - [FirstFT: Apple abandons secretive electric vehicle project](6ac534a4-3837-440a-a4a5-d70b3423b8ba.md) · *ft*
 - [Sam Bankman-Fried pleads for lenient prison sentence after fraud conviction](785a1278-2180-426f-9625-e25b3f8b80d5.md) · *markets*
 - [FTAV’s further reading](e423e2c9-26bd-44cf-9553-8b3be99cffb1.md) · *alphaville*
 - [Why Big Tech and deepfakes keep EU election guardians up at night](e9f4d2c0-5d33-409f-8e60-ed9eaac7febb.md) · *ft*
+- [Worldline warns of slower 2024 growth as it battles share slump](1cde9930-451a-401b-b5fb-1b14ef6b8bc0.md) · *markets*
 - [Uber’s Dara Khosrowshahi defends buyback policy](24f6eb95-45bf-4fd6-9be1-c13d24785ea3.md) · *unhedged*
 - [The pros of the ballooning shadow banking system](ceeaa74c-b03c-481c-ba15-96f233456ab8.md) · *alphaville* (markets)
+- [Chinese developer Country Garden hit by winding-up petition](de9dde79-c0da-4e4d-ba31-4a2a711520cc.md) · *ft*
 - [Vodafone in talks to sell Italian business to Swisscom](e49ad29e-0004-458a-9bc9-8e8b5b71e50e.md) · *ft*
 - [Klarna reports annual loss ahead of possible listing](56ab7593-48d9-4e8f-9d70-58c4c6b15c3b.md) · *markets* (technology)
 - [St James’s Place shares fall 30% as it takes £426mn provision for client refunds](1a5bd8f9-a28e-41d0-b086-a3bcd6b493fb.md) · *markets* (equities)
 - [Don’t bank on office-to-home conversions](cc21df81-ce85-453f-ac39-e3d46efe48fd.md) · *alphaville*
 - [Use profits from frozen Russian assets to arm Ukraine, says Ursula von der Leyen](d6059942-eaf2-4e57-be03-7e589fe86a79.md) · *ft*
 - [Aston Martin losses shrink but launch of first electric model delayed](539e5715-4500-40ba-b6da-f5bbddcf8a63.md) · *ft*
+- [Sadiq Khan’s third term as London mayor still uncertain](be5cefcc-0dce-4c69-ab30-9ab7ebeed7a7.md) · *ft*
 - [UK landlords hunt for deals in real estate slump](825b5aac-ff47-4011-b5d6-1df7fa135da2.md) · *ft*
 - [Reckitt shares tumble on sales drop and Middle East probe hit](5953af8c-b62a-455b-8602-d25551137cc2.md) · *ft*
+- [Halfords shares plunge after profit warning](69a72597-0bf8-492f-895f-c634e99af068.md) · *ft*
 - [John Kerry blasts US investors for scaling back on climate action](513c7c7c-b643-44a5-8589-894bb17e3208.md) · *markets*
 - [Alexei Navalny to be buried in Moscow on Friday](e7e26396-f11f-48ec-b556-1da3640868c3.md) · *ft*
 - [Bridge: fine slam relies on controls, long suits and some decent fortune](1c3c9afe-d8ed-4a3d-87eb-cb058c44cec0.md) · *ft*
@@ -67,15 +72,19 @@
 - [Shein’s London IPO flirtation](4a7280b5-72e1-4622-b7a0-b284efa7705e.md) · *alphaville* (markets)
 - [Daniel Křetínský drops plans to buy Atos unit](280b51da-ff65-4fcd-80a4-1f64167c9001.md) · *ft*
 - [Potato and leek dumplings in agristada — a Honey & Co recipe](a06843f9-6c9f-4eaf-ae42-1940a6f4acdf.md) · *ft*
+- [Europe’s carbon price crash looks like serious market myopia](c01f737d-58df-4efa-9a29-9e708598b026.md) · *lex*
+- [Great Expectations — on the Obama campaign trail for a Dickens-inspired debut novel](5cf5db80-9366-4faf-bfc1-e237f900b906.md) · *ft*
 - [Can seaweed stop us ingesting microplastics?](6195cecb-7a4f-4bbd-a1fe-133d243a3679.md) · *ft*
 - [America’s booming year from hell](fa5dec4d-ed82-42f1-93f1-6555b812baf4.md) · *ft*
 - [We just got a Michelin star. Now what?](f65ff0ee-e3a0-46a5-a64c-98e1e0f59f01.md) · *ft*
+- [The price of not policing the Tories’ paranoid frontier](4b748423-c4bc-43c2-af5e-c21196769d84.md) · *ft*
 - [Direct Line rebuffs £3.1bn offer from Belgian insurer Ageas](388b6d13-a602-4145-b1fd-51eb060d7e17.md) · *ft*
 - [What Notting Hill reveals about the architecture of inequality](88abd666-8ec7-43a6-a076-f762243cde8a.md) · *ft*
 - [Share of patients hit by long NHS waits in England five times higher than decade ago](5e8bb796-61eb-4b6b-a207-30a35eb83c89.md) · *ft*
 - [Apple parks its electric car project in sign of EV industry’s struggles](a5bc85c6-e434-4321-901c-dd8045a354cf.md) · *technology*
 - [Eurostat vs Eurostat stats](d82707cb-ecda-437f-97dc-7d730a3a64d2.md) · *alphaville*
 - [The US art market is a sanctions black hole](ad219082-9af7-4154-a779-4a8db54e2fa2.md) · *ft*
+- [Saudi football clubs to return to transfer market, says top executive](34c14e5b-7a29-4d67-87f0-b99e9f32822b.md) · *ft*
 - [Just Eat Takeaway books €1.5bn impairment charge as acquisition costs bite](e679bc2f-381e-48d7-9f9c-5e95400b8a2a.md) · *technology*
 - [It can still get worse for St James’s Place](3dbbdbb8-0abc-4d96-acb7-780de5d18fe8.md) · *lex*
 - [Amanda Staveley in court bid to prevent shipping tycoon from pushing her into bankruptcy](2f563e5b-3475-48f8-bccb-08350f06ea8e.md) · *ft*
@@ -86,6 +95,7 @@
 - [The Human Body, Donmar Warehouse review — postwar Britain and the birth of the NHS on stage](ce5b0e44-8a36-44de-9c31-4143662fb1bc.md) · *ft*
 - [Bitcoin price tops $60,000 for first time since 2021](5fb04e8a-6939-43ae-9a47-be81ea75b1a1.md) · *markets*
 - [Chris Potter: Eagle’s Point album review — beautifully poised modern jazz](e10a9687-fe35-4487-ac6c-6d40e1474058.md) · *ft*
+- [Czech Philharmonic brings first-rate playing to Bedrich Smetana’s Má Vlast — album review](ebaa523d-3a2e-4321-932e-f1870f8d4e1d.md) · *ft*
 - [Liam Gallagher and John Squire album review — by-the-numbers rock and roll](4f47b597-2609-4414-b7e8-bcd3f5f16416.md) · *ft*
 - [The Lex Newsletter: Europe’s multi-front struggle with Chinese imports](5a520d56-ed5c-439a-a43f-f3fba33f3663.md) · *lex*
 - [At Paris Fashion Week, naked dressing and a ’60s tribute](9e065bf7-5e15-4d38-b4b6-b73423fba8f9.md) · *ft*
@@ -95,6 +105,7 @@
 - [Red Bull Formula One boss Christian Horner cleared by barrister-led probe](ea9751bd-9d5f-448d-8077-258a4dd41143.md) · *ft*
 - [Boeing must draw up quality-control plan in 90 days, regulator says](347bfdd3-3bb3-4ca0-8f30-48af7a25ddb2.md) · *ft*
 - [Boarders TV review — BBC’s sharp private school comedy confronts privilege and tokenism](36431058-4eb6-49cd-a906-2fec4d2687c2.md) · *ft*
+- [Let Michael Caine be your style guide this season](9a0176d5-a111-49bd-be62-b75c863b5e95.md) · *ft*
 - [Things can only get better — right?](d76dfc92-c016-4655-a2c0-cdb0f3871e56.md) · *ft*
 - [Power-sharing in Northern Ireland lacks a common vocabulary](bece7418-77dd-4158-812e-b0bd9510df45.md) · *ft*
 - [Sberbank posts record profits on Russian mortgage rush](6c7f68df-c89d-4ac1-8387-c4e87a7984d1.md) · *ft*
@@ -120,6 +131,7 @@
 - [US Supreme Court will hear Donald Trump presidential immunity appeal](db126812-bb7d-4a5d-8674-f34a91d8ec14.md) · *ft*
 - [Sunak unveils police crackdown on protests at democratic venues](9d21b6d5-08ae-4504-a7fd-c80cddfe89b8.md) · *ft*
 - [Joe Biden’s doctor says US president is ‘fit for duty’](8f3cd66f-3259-45c0-a26c-1e17a2162f26.md) · *ft*
+- [US High School Economics class: Work from home if you want but don’t expect a pay rise](69bb285f-c6c8-4692-9e45-be56a58e57ee.md) · *ft*
 - [UK government to trial ‘red box’ AI tools to improve ministerial efficiency](f2ae55bf-b9fa-49b5-ac0e-8b7411729539.md) · *technology*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](06677076-7915-43a4-99fe-f1214fd7101a.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](0b2a3c3b-f15a-48f6-a5b8-791e6de8a693.md) · *ft*
@@ -133,6 +145,7 @@
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](2e417e26-4409-4b0f-8e6a-5259ed1dedde.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](2e5b2fa8-5f81-4aae-9090-a907c270db94.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](3238ffd0-db02-4e13-94c7-a5243ff9df12.md) · *ft*
+- [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](3fae0af7-fdce-4e93-bb72-2a3c7f73a506.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](42ec87c3-ddbc-4c79-a335-1a71a828e9b3.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](49b34d80-8557-40a2-9660-818739cd6c8f.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](4bbab54a-640e-4268-a06c-5dabd8f08c96.md) · *ft*
@@ -141,6 +154,7 @@
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](5a76542c-7618-4a39-8705-8d20e909129a.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](5b989f47-347d-4ed1-a45c-fc61e07bc95d.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](62235cd1-6839-4b5e-a0cb-31e39a83f028.md) · *ft*
+- [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](64a86f5c-70ae-4b13-9d98-e2ab56afac56.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](674678f4-f656-42dc-8103-61102eba69a9.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](693cbc3d-644d-485c-a4b7-2dfadbe11726.md) · *ft*
 - [News updates from February 29: US PCE inflation falls to 2.4%, Putin warns of wider conflict over Ukraine](6f104e6e-8de9-4e57-af86-1dee71e8fb9f.md) · *ft*

@@ -1,7 +1,8 @@
 # 2024-03-03
 
-76 articles · [March 2024](../README.md)
+86 articles · [March 2024](../README.md)
 
+- [Sunday Number 34: World Puzzle](c1ebfbd8-1ae4-4167-9328-1a3949f15a56.md) · *ft*
 - [Geography class: AI boom sparks concern over Big Tech’s water consumption](a5a20823-d26f-4701-8afa-18a46a2eea98.md) · *ft*
 - [Economics class: Royal Mail could cut deliveries to 3 days a week, says Ofcom](dbfa0ac6-63aa-40fe-87e0-306e83ae9bd1.md) · *ft*
 - [US High School Economics class: Primacy in pickleball could push Asics over the ‘funish’ line](7b808ec8-411b-4582-8980-161a11b22e41.md) · *ft*
@@ -16,13 +17,17 @@
 - [Ukraine risks losing ‘energy war’ with Russia, sector boss warns](c562f39e-45d6-4032-9244-52053910d671.md) · *ft*
 - [Local government pension funds are not a quick fix for ailing UK growth](e340948e-21d3-499e-ab6e-552b105b9a7c.md) · *lex*
 - [Hungary’s forint sinks to record low against Polish złoty](65b1fa34-8141-4635-b07d-ec9fdc93b393.md) · *markets*
+- [Consumer groups look for ways to revive growth as price rises ease](29c1654c-0c9e-4c58-945d-106b0aa7d0da.md) · *ft*
 - [The ex-leader, the bribery claims and the threat to Paraguay’s star economy](a8a0eb56-aa2d-4f32-bf29-8d67c6bd5c6e.md) · *ft*
 - [Why are women still being cast off the glass cliff?](eba72703-8b9a-48d4-b664-efde4cce1136.md) · *ft*
 - [Four city hotels reshaping the horizon](5b36572c-782c-4e25-9409-756a72b14295.md) · *ft*
 - [In charts: why European stock markets are in crisis](dda0d04a-7cbb-4b84-9375-b20225f780c3.md) · *markets* (equities)
+- [Healthcare investor looks to cash in on pharma outsourcing trend with €1bn-plus sale](0db9874e-3e2c-47a1-bf6a-e1be7cb27c62.md) · *markets*
 - [The 20-year inheritance feud dividing the Fiat dynasty](4e70bace-c4cd-419b-9fe2-731a26c4a533.md) · *ft*
 - [Kremlin sends ‘message of fear’ to Vladimir Putin challengers](5fa36770-b20b-4e8e-b08a-ab3a55045d9f.md) · *ft*
 - [‘Shrinking’ talent pool threatens health progress, warns science chief](4c8ff5b9-3d95-40e2-80c5-bc6e9b695879.md) · *ft*
+- [Lemonade chief rounds on ‘naysayers’ who predicted insurance start-up’s demise](1853fc59-89b9-4374-9f80-db967d4ef081.md) · *ft*
+- [Can Javier Milei rely on social media to shake up Argentina?](c6a92dc8-d2b7-44fc-b23b-00a1f96fa334.md) · *ft*
 - [Pakistan parliament backs Shehbaz Sharif for prime minister](3a47121b-08a2-42c9-b0e1-fe0a2dc59494.md) · *ft*
 - [Venezuelan dissident found dead in Chile as Nicolás Maduro tests US resolve](e60e4dc5-61f9-4448-8837-938aab3e6ae7.md) · *ft*
 - [Gender gap in tech jobs narrows across advanced economies](f37f3af3-2c3a-4082-84c3-e6fe7fe53252.md) · *technology*
@@ -34,6 +39,7 @@
 - [Tories wrestle with failure to fix Britain’s housing crisis](215114c0-5f1e-497d-acba-8260eb3ea4e7.md) · *ft*
 - [Stormont set to vote on proposals to reform Northern Ireland’s fragile institutions](c2d78a06-7f67-4308-a9c5-a3d1756493dc.md) · *ft*
 - [The urgent need to end the catastrophe in Gaza](67795cb6-83e2-4860-9d89-6189f223e9f0.md) · *ft-view*
+- [Netanyahu allies lash out at Benny Gantz over Washington trip](1068b774-6ce2-4b41-8552-df64d12c7be1.md) · *ft*
 - [Opec+ members extend production cuts in bid to boost oil price](d6236674-75e5-4893-889a-b412501891fa.md) · *markets*
 - [UK’s largest private sector pension fund cautions ministers on reform](0d8ad0c3-70af-44cf-a62d-4e65fce85fac.md) · *markets*
 - [Le Pen launches European election campaign with swipe at ‘authoritarian’ EU](7ec08fa7-f308-4334-9fba-7fd56d568081.md) · *ft*
@@ -49,20 +55,24 @@
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](0fc81810-885d-483b-b503-17b0eb053019.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](10ed8e38-f3a8-4eea-bb3c-9913c6d8cb2e.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](227b735e-c3c9-4941-8f1b-5b3eb848e137.md) · *ft*
+- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](250b8dca-d2dc-4c96-b4be-36f5c1eb9fac.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](268f7890-9535-47a1-87ef-46dfabbc98ca.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](294efd49-48a4-4511-b0ff-f2e4ebee581a.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](31863b9b-85c0-48d4-a3b2-8a195c62bf3e.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](33969e19-0b46-4ee8-88ff-c645ddcddc5b.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](3670c2e2-eb62-4c7e-87b3-f0f5938a3429.md) · *ft*
+- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](39c5d048-aa12-4c76-ad2a-3241ed83d8d0.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](3c5506b4-acd3-4403-a7fe-99ef1c10a7a5.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](3d7ee2ba-0aac-4c91-ac7d-b416b620f5b3.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](42b5e4bd-a940-4146-9ccf-f321bbc39de0.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](533fe701-64fa-4b5c-a0f2-a93506c54415.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](5436a6f8-679b-4cd8-b819-eccc31b84ffe.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](5ddf7237-0cc7-4d77-9ec7-e22f8e380339.md) · *ft*
+- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](7db22572-0450-4c9a-8ebb-6c9926c424b7.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](80f63240-5caa-4dc5-a819-7f9b8209134a.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](89103a00-86b0-4778-b11e-648e703a4e33.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](a23f438e-c661-4b89-bd87-85470eb1df16.md) · *ft*
+- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](a97ae07d-c90a-4d71-a498-5f7e9d540bb5.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](a99b9c60-696f-4753-8c8e-708d741b188b.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](aba13b1f-d64a-4e11-8430-95389fe64bc4.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](ad1ea929-d0f4-445d-9872-7f0e35baf5e0.md) · *ft*

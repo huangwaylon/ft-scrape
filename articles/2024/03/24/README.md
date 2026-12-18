@@ -1,6 +1,6 @@
 # 2024-03-24
 
-49 articles · [March 2024](../README.md)
+51 articles · [March 2024](../README.md)
 
 - [Crosbie puts Nationwide’s reputation on the line with Virgin Money bet](08b1a1ff-c59c-4937-b2cd-cc3b8eeeab98.md) · *ft*
 - [US investment funds pull $13.3bn from BlackRock in anti-ESG campaign](9306c8f2-530d-45ca-a830-4d26e5a90509.md) · *markets*
@@ -47,7 +47,9 @@
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](9ac93b4c-d12b-47f7-ad1a-bd8e840242ad.md) · *ft*
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](9d007cbe-3987-4bd7-b09c-2c3c19ef5529.md) · *ft*
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](a7367138-4ff8-4b3b-b6ba-1c9d1fc4ed51.md) · *ft*
+- [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](af2d43a2-fee7-4c5d-8af0-253552e45f01.md) · *ft*
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](b531daae-c693-4570-b794-5aaf946ef64a.md) · *ft*
 - [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](c3ba6a41-be2f-467d-a64b-df37ba4417d8.md) · *equities*
+- [News updates from March 25: Boeing CEO to step down; UN Security Council calls for Gaza ceasefire](c99da157-e6e4-4094-8561-651b26a5e210.md) · *ft*
 - [Correction: ‘Vegas Strip’ shoulder steak](5a17d9ec-a037-41b8-8044-42d275bc8eef.md) · *ft*
 - [Correction: fusion energy projects](47d15999-89b4-47c5-ab14-40c131f92b75.md) · *ft*

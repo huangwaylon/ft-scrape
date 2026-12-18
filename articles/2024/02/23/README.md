@@ -1,6 +1,6 @@
 # 2024-02-23
 
-117 articles · [February 2024](../README.md)
+120 articles · [February 2024](../README.md)
 
 - [Letter: Climate change curiosity prompts this reader’s plea](d13d0827-dd47-4b8e-bb6f-1262faaa1dd1.md) · *ft*
 - [Letter: Governance is there to make capitalism palatable](9cecec98-1b4d-4c59-b856-afafa47ee22f.md) · *ft*
@@ -25,18 +25,21 @@
 - [Public service pensions are the elephant in the room](84c596d0-c192-4903-a228-abec6e938095.md) · *markets*
 - [Adnoc’s $30bn chemicals deal with Austria’s OMV stalls](54684609-4cd1-4761-b446-0c959be28fe4.md) · *markets*
 - [Transcript: Russia’s failed efforts to rebuild in Ukraine](15b71681-a683-403f-99a0-91d1b7e9acc3.md) · *ft*
+- [Goldman Sachs: not all co-heads are made equal](0d814da5-da3d-40c2-b3a2-48ccf0fbed26.md) · *ft*
 - [McKinsey-led think-tank advised China on policy that fed US tensions](15a3e8d9-6c57-422a-8eb8-35a3c24a50e3.md) · *ft*
 - [30 years late, I’ve finally made money in Japan](91d44e41-2d32-4ee5-9858-b7c5433dad88.md) · *markets* (equities)
 - [A second dose of Trump on trade would differ from the first](9b6b92b7-7884-4983-9286-fa5a97f1e076.md) · *ft*
 - [Klimt Landscapes, Neue Galerie review — lavish, superabundant scenes of nature](0598af43-1044-439b-a660-76e898231a21.md) · *ft*
 - [Testing AI’s mettle on metals pricing](45e075a5-f690-47ac-9db9-d0f1b74f8503.md) · *markets*
 - [Peter Blake: ‘I have mixed feelings about Sgt Pepper’](f3d8efaf-ac60-434c-a1c4-93aa9a004bbd.md) · *ft*
+- [Asia-Pacific asset managers face graveyard shift after move to T+1](274e2c7c-22a1-4f63-981c-64ccfd15630e.md) · *markets*
 - [Why friends are always right — no matter their views](cfa85b4e-025a-44b7-b45b-9407aae5a5e7.md) · *ft*
 - [The French secret weapon who could eat and eat](3918da6e-e5af-41ec-ad2f-7c72acbe574d.md) · *ft*
 - [Thousands of Iranians fall victim to cut-price Apple iPhone scam](47b29705-863b-4856-b41d-83d2dbd4316f.md) · *technology*
 - [Culture Chat: Jennifer Lopez’s baffling ‘This is Me … Now’](c907349c-6f0f-4a2d-86e3-e0f834ded271.md) · *ft*
 - [Standard Chartered chief laments ‘crap’ stock price as profits jump](7bb64fbe-8746-4f4c-bf1d-d0a8a8aea387.md) · *markets* (equities)
 - [FTAV’s further reading](cfa39205-4347-4062-bf5d-2a181652a2ff.md) · *alphaville*
+- [Why Europe’s farmers are still on the warpath](1e7fac0a-dfad-4815-aa95-59c98c2bf579.md) · *ft*
 - [Michael Mauboussin on increasing returns to scale](44a084b6-2c5f-4e87-b5cf-abeaddd82b76.md) · *unhedged*
 - [UK household energy bills to fall as Ofgem reduces price cap by 12%](ee6c7d3f-bc49-4f02-90a5-5012938a648d.md) · *ft*
 - [Israel unveils plan for complete postwar control of Gaza](063495e8-645c-4cec-8b8e-290fdc32044f.md) · *ft*

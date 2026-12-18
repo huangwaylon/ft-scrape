@@ -1,8 +1,10 @@
 # 2024-03-22
 
-73 articles · [March 2024](../README.md)
+86 articles · [March 2024](../README.md)
 
+- [Letter: Microsoft AI deal shows the value of open source](e941c841-2fd5-4eb4-a10f-8fb4b4c865da.md) · *ft*
 - [Letter: Nigeria has a chal­len­ging reform agenda ahead of it](5a5145d7-5266-424c-a1ce-568a5d0cd602.md) · *ft*
+- [FT Crossword: Number 17,687](bf2622e5-0e99-41aa-9102-a72f4919a981.md) · *ft*
 - [Letter: Murdoch has US passport. Why can’t TikTok boss?](eb80f704-c7a0-4a99-9508-8b79ed8a74fa.md) · *ft*
 - [Letter: Brown bent the fiscal rules, as all chancellors do](595bc350-d570-491d-8120-6c53c161a377.md) · *ft*
 - [Letter: Arab world won’t easily forget US Gaza doubletalk](7936710c-431e-46b9-947c-5844783c0a59.md) · *ft*
@@ -12,7 +14,9 @@
 - [Need to Know: the British Isa](73381d85-4ab0-4841-b8c3-d6d8d6d71428.md) · *equities*
 - [‘Apple is going to war’: US lawsuit adds to iPhone maker’s antitrust woes](b1c7913f-cec2-47ea-9566-f65953c875fe.md) · *technology*
 - [It’s no longer the economy, stupid](b2f17824-cdfc-4547-abf0-66178a0a747f.md) · *ft*
+- [Pas de hotdog: Paris Olympics chefs take veggie gamble](55a94ad2-3aed-4954-a2f3-7fa4dedfd865.md) · *ft*
 - [Gatwick plans first shareholder dividend in five years](6044fbef-a5d5-4f64-8714-387835524ae8.md) · *ft*
+- [The HTSI Paris special](42fca77c-7ace-4539-9bb8-90311ad4c77c.md) · *ft*
 - [How Stephanie Cohen went from ‘all in on Goldman Sachs’ to goodbye](920d39f4-f514-40c7-b762-01f123229c3b.md) · *ft*
 - [Brewers come under pressure to minimise water footprint](e59f2c28-d7d1-49c4-b2e5-634631b764d9.md) · *ft*
 - [The Crisis of Culture by Olivier Roy — a remarkable achievement](775557e0-0485-46c0-9471-0f8c7bdc44ab.md) · *ft*
@@ -22,14 +26,19 @@
 - [A TikTok ban won’t fix social media’s collective trap](07062782-5cf1-4aeb-85aa-b68f2c8594a1.md) · *technology*
 - [Isas: the nation’s tax-free favourite turns 25](8b9a50a5-c0e6-46a4-9d4e-046e58b04f7f.md) · *markets* (equities)
 - [Iran’s young ‘super-revolutionaries’ lay claim to legacy of Islamic revolt](323a60d1-1685-49a5-ad33-6ef57b5e5983.md) · *ft*
+- [Would a subscription model make social media better?](529e44a8-15a5-4a98-9c1c-05d9a0984c09.md) · *technology*
 - [Bank of England’s Andrew Bailey says rate cuts ‘in play’ in upbeat take on UK economy](964d883f-4f47-4f2f-bd13-b44858efa075.md) · *ft*
 - [US urged Ukraine to halt strikes on Russian oil refineries](98f15b60-bc4d-4d3c-9e57-cbdde122ac0c.md) · *markets* (technology)
 - [In Paris, the chicest way to shop is at someone else’s home](58cc3f1c-4416-4c5c-a15b-b503add15318.md) · *ft*
+- [Rishi Sunak parachutes Franck Petitgas into Thames Water talks as crunch point looms](e6855011-88cc-4c6e-b923-bc214271ebe9.md) · *ft*
 - [How Next is hoovering up fashion’s squeezed middle](0b6d06ca-3dd1-4f68-8120-ab5454aeb52d.md) · *lex*
 - [Wave of innovation aims to make desalination sustainable](961507b3-b533-4a22-9b95-d32f97c05bce.md) · *ft*
 - [Reddit cashes out in a stellar IPO — but can it grow up?](1a678f10-2fb4-4bfe-9552-4bcb5cedd3aa.md) · *equities*
+- [The man who holds a $3.5bn trump card](9d5742be-c0ca-4a78-8ccc-4f966f36f3e0.md) · *ft*
 - [How central heating changed everything about our homes](9632c12c-1153-4f0f-acef-cbfe4b63ec58.md) · *ft*
+- [‘My quest to “re-enchant” the Champs-Élysées’](b4af932c-9a9c-40ea-8cba-a9e2f0d0f8f3.md) · *ft*
 - [Transcript: US prosecutors take a bite out of Apple](4ae9aead-b1f5-4ad9-89a2-5f60c257de8f.md) · *ft*
+- [FTAV’s further reading](5944fa34-38b6-42be-9445-e7b28cc19fd2.md) · *alphaville*
 - [Transcript: Culture chat — ‘3 Body Problem’, Netflix’s next big swing](ca35748d-b462-4031-bf94-abba9e4cdf86.md) · *ft*
 - [Why EU leaders reached a stalemate on joint defence bonds](b73b8100-075b-471b-b2f8-f0d5d86c2196.md) · *ft*
 - [Torsten Slok: the Fed won’t cut this year](c32813ca-aee2-4273-8d37-b254fc1dded8.md) · *unhedged*
@@ -51,6 +60,7 @@
 - [FT Weekend Quiz: Sir Keir Starmer, Meryl Streep and ‘Dark Phoenix’](9eec6de8-a457-428c-a4cd-0afd758c1ec7.md) · *ft*
 - [FT Weekend Magazine Crossword Number 683](3abc989d-9dd0-48f8-ab81-873bc1d8da51.md) · *ft*
 - [Investor Nelson Peltz: ‘I’m not trying to fire Bob Iger, I want to help him’](0a182c97-6af7-42a6-ad9f-ae980562bb45.md) · *ft*
+- [Ukraine and the mind games of nuclear deterrence](b589f3d4-4ab1-4430-b2bb-d7c607473579.md) · *ft*
 - [UK police investigate alleged remarks by Tory donor Frank Hester](e44ee717-b5fb-432e-885e-bfcd0a1f0bad.md) · *ft*
 - [A Lloyd’s of London revival will require more nimble regulation](cfbc95f4-a81d-4cd1-844c-6b29fcd445b3.md) · *lex*
 - [Mortgage rate cuts anticipated after inflation data and rates decision](803ff3ec-7343-429c-8cc4-50acfc772c73.md) · *ft*
@@ -62,6 +72,7 @@
 - [Why I am blown away by windflowers](c5a53def-99c7-4786-b99e-57488a492f5c.md) · *ft*
 - [The pursuit of happiness](0f1fb65e-f5b2-4e9e-b5ca-9145c1af60ff.md) · *ft-view*
 - [Investors’ Chronicle: DFS Furniture, Trustpilot, Marshalls](fa2f769c-c2d4-4fd9-b645-993e9cd8201f.md) · *ft*
+- [Fake Magnum ice cream is too upsetting for Unilever](d86b8161-4733-4ef2-a185-0d3639fc7133.md) · *ft*
 - [Directors’ Deals: Departing StanChart banker sells shares](1d1fd189-111c-4227-9d91-82c590e147d5.md) · *ft*
 - [Dozens killed in attack on Moscow concert venue](c1f0ee58-57db-42ff-abdd-9a50acbd5426.md) · *ft*
 - [Russian hackers target German opposition with fake dinner party](16b7555c-4cba-4883-94f6-073a01333277.md) · *technology*
@@ -72,6 +83,8 @@
 - [Letter: To any impartial observer, UK is living in 18th century](fdc8e1d2-4c4c-40b6-92bf-db85099d814e.md) · *ft*
 - [Letter: Take the time machine back to the Greenspan era](779a8beb-2fd5-48e9-bd4c-7b41a8749487.md) · *ft*
 - [Letter: Gardeners too enjoy being subservient to their plants](0cb2fafc-f2b5-4623-92a1-9006a96c14c2.md) · *ft*
+- [Letter: Surge pricing is a lose-lose game in most consumer markets](baf56259-1829-4f58-802f-279ab603ddda.md) · *ft*
 - [Correction: ‘Left Is Not Woke’](287d4254-359b-4c52-9989-06544a055d12.md) · *ft*
+- [The rise of bleak chic](6b21b2a4-577f-4d8f-9b53-dfb8771ce4c8.md) · *ft*
 - [Windows on the world](ab37ab0b-822e-4ea6-ae1e-f19e385386ec.md) · *ft*
 - [Three cheers for the pub](947d6ec7-5648-4e1a-98df-2c7b902ad502.md) · *ft*

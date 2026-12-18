@@ -1,18 +1,22 @@
 # 2024-03-04
 
-133 articles · [March 2024](../README.md)
+149 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,671](3e3e4405-1834-4179-a6d2-7c555408f4ef.md) · *ft*
 - [Sarah Everard: The Search for Justice review — BBC documentary is upsetting and enraging](dd0b3381-3b1a-4c60-b7ca-d13eaa78120d.md) · *ft*
 - [Chinese whisky distilleries give western brands a wee dram of local flavour](05171a21-ba79-49c4-8e0f-1e8e6c91548e.md) · *ft*
+- [Letter: Innovation is the biggest differentiator for EVs too](caff564f-10b4-4c34-b508-95f9191aeef1.md) · *ft*
 - [Letter: Why choice of top science quango boss matters](fb4b371b-2a19-4f6c-9d4d-842b5801a9d9.md) · *ft*
 - [Letter: Up periscope! But Aukus must avoid a western cabal](8cfc32ff-cd4f-4f6d-827f-e52454e42df7.md) · *ft*
+- [Theft and violence in UK’s small shops soars to record levels](722860ca-7466-4aaf-be8f-6ff25426813c.md) · *ft*
 - [Letter: Big Tech is also engaged in territorial expansion](9fbd2c55-004c-4425-8ade-5f9420ec7926.md) · *ft*
 - [Letter: Troubles-era commission offers point of clarification](38ee3a50-5973-4076-b618-8a2fe95cae3c.md) · *ft*
 - [Xi Jinping to resist market pressure to step up China stimulus efforts](2d5817fa-00c7-40d1-bf76-0c5fbdfb23be.md) · *ft*
 - [Politics class: Citizens’ assemblies could help repair our toxic political culture](4c086f22-70b0-446a-976b-bcfb70044f55.md) · *ft*
 - [US High School Economics class: Argentina’s Javier Milei says he doesn’t need congress to save the economy](a4663637-c788-4969-b743-ba662eb6d8aa.md) · *ft*
+- [US High School Economics class: US inflation eases to 2.4%, according to Federal Reserve’s target index](5103e31d-4b3a-4c6a-8df0-7145997e5456.md) · *ft*
 - [US High School Economics class: The environmental cost of AI](b9962fbd-a515-428e-a25c-ed14a36a51ad.md) · *ft*
+- [Letter: America’s foreign worker influx is two-edged sword](cd71c6a8-5fd1-428e-be0a-7a6cef25a238.md) · *ft*
 - [Letter: Reverberations of Japan’s workplace language debate](6410239d-58bd-4900-9096-86e811a70b60.md) · *ft*
 - [Letter: Uber buyback reflects a confidence its best days are yet to come](80f28363-800f-4b4f-a177-b425df1e9991.md) · *ft*
 - [Addison Lee flags drop in bookings from UK financial sector](e08ac020-018f-4ac8-8f2d-2eb9e83dbd30.md) · *ft*
@@ -25,7 +29,9 @@
 - [Bayer turns to state lobbying in battle over Roundup weedkiller](37658602-dd17-4411-a451-cbb3de1b06e5.md) · *ft*
 - [UN nuclear watchdog head urges development banks to fund new projects](7cb8dda3-1739-47f0-b0a7-3d726f068808.md) · *ft*
 - [China offers AI computing ‘vouchers’ to its underpowered start-ups](9d67cda3-b157-47a0-98cb-e8e9842b2c90.md) · *technology*
+- [Doug Barrowman-linked firm hid offshore entity from client](647f32ba-05d3-4906-b7b8-b41dca599921.md) · *ft*
 - [US political ‘chaos’ shuts Pentagon contractors out of military stocks boom](3255cde3-3d5e-42f0-b069-47edea1ce816.md) · *ft*
+- [A Muslim & A Jew Go There podcast review — Sayeeda Warsi and David Baddiel tackle febrile topics](da54faf7-43ea-4872-9109-b25cca851224.md) · *ft*
 - [What’s on in Rome: FT Globetrotter’s month-by-month guide to 2024](c347dde3-a241-46bc-8f6b-6e7e4080ce9e.md) · *ft*
 - [A fit and proper test for finance professionals found wanting](61365d6f-5857-4da8-aaa9-ae0529718b3c.md) · *markets*
 - [What Super Tuesday tells us about the economy of the mind](eb3b264f-82d4-41ed-8216-14e98087c1f7.md) · *ft*
@@ -43,6 +49,7 @@
 - [Are lifers fueling the bond issuance boom?](4f214d33-797d-40b4-b022-ce19e99435dd.md) · *alphaville* (markets)
 - [Quantitative tightening is easy](8a491bf7-4b21-48fc-8ca8-9af12bedfb33.md) · *unhedged* (markets, equities)
 - [FTAV’s further reading](963a9fb5-c920-48d4-8000-6d270eb54f72.md) · *alphaville*
+- [Hipgnosis cuts value of music portfolio by over a quarter](030cf28e-3ba9-4ffb-b3f1-70bfce9176cd.md) · *ft*
 - [China ‘national team’ ETF buying reaches $57bn this year, says UBS](e0f33d9f-4733-4341-8a84-8b106d8e55b2.md) · *markets*
 - [KPMG fined £1.5mn over audit of M&C Saatchi](e0380587-0bf7-4c3c-86cd-dfd690a61ef2.md) · *markets*
 - [Aviva returns to Lloyd’s of London for first time in two decades](3c1c3d89-0137-490e-b45d-3be9d3122142.md) · *ft*
@@ -52,6 +59,7 @@
 - [CVC-owned beauty retailer Douglas plans Frankfurt listing](40e2bab5-bf39-4564-b480-f9cbc068b4ec.md) · *markets* (equities)
 - [The US equity market is one of the least concentrated in the world](2da121bc-8146-47e8-b18c-09a8484166e4.md) · *alphaville*
 - [John Kerry to keep working on climate finance after White House exit](28e8d071-578a-44be-8490-5ffa45daa347.md) · *ft*
+- [The Church of England’s historic gesture holds lessons for investors](6213e9f2-ee1d-4591-bf59-ba535bb1f185.md) · *ft*
 - [JBS faces ‘greenwashing’ lawsuit as opposition mounts to NY listing](4335c54a-a099-46c6-9d0f-2f8edff7dc8e.md) · *markets*
 - [What to buy your mum this Mothering Sunday](b0ce8db0-30f8-43ff-a0a6-010b5300c4d9.md) · *ft*
 - [Interwar: British Architecture 1919-39 — modern love](0d8973cd-c67a-4a00-bfe9-1ee5109f91bf.md) · *ft*
@@ -71,10 +79,13 @@
 - [What to watch on Super Tuesday](039b54a0-9d31-40d5-ba1b-374cb83ffcdc.md) · *ft*
 - [What voters think about Joe Biden and the age issue](e1a5caaa-1a35-4c63-8ded-e6d559423e76.md) · *ft*
 - [Church of England urged to target £1bn for legacy of slavery fund](49757f0e-bd48-4c1d-9294-273dc343e148.md) · *ft*
+- [Wondrous wallpapers — and which looks to avoid](2392e66a-34e2-41f6-a070-25129b1ddd51.md) · *ft*
+- [Watchdog slams GB News over ‘misogynistic’ comments by actor Laurence Fox](8e4980ec-89a6-471e-9147-bfe618c423a0.md) · *ft*
 - [US Supreme Court rules Donald Trump can remain on Colorado ballot](c90cfe99-a1bc-4dbc-9350-53aab0b66387.md) · *ft*
 - [Are things going backwards for women on Wall Street?](da7ed598-daa1-4d62-92f7-6582d1c12d7a.md) · *ft*
 - [Haiti declares state of emergency after mass jailbreak](c50073b3-3582-44a6-a381-551fded8a8bc.md) · *ft*
 - [US officials say Houthi bombing campaign hindered by intel gaps](d0ded9ad-6cda-4a0c-8e07-cd3ea6d489d7.md) · *ft*
+- [John Adams’s Frenzy is a major statement of intent — review](5de59f65-45c3-4022-8980-cd52b1d20cce.md) · *ft*
 - [Jeremy Hunt and the fiscal headroom fallacy](661aa9b4-0b53-4b02-a1d7-76c373c2817b.md) · *ft*
 - [Organoids grown from late-stage foetuses offer boost for prenatal medicine](ddfd64d4-5fba-460c-bade-d93e0f098107.md) · *ft*
 - [CVC’s beauty IPO shows private equity must pretty up sales for success](7410c11c-cefe-498a-a3b1-46ce2395c156.md) · *markets* (lex)
@@ -82,10 +93,13 @@
 - [The banks on the frontline of the remote working battle](3eed1d34-ead9-42fb-8174-f647afbf189d.md) · *ft*
 - [Game designer Lucas Pope on bringing aliens to the table in Mars After Midnight](3bf66fb4-ab36-456f-a400-972fbc302a0e.md) · *technology*
 - [Rishi Sunak’s Rwanda asylum bill suffers defeats in House of Lords](7cfe67c3-4076-45bf-ba84-10352ec0a759.md) · *ft*
+- [China’s leaders assemble amid uncertain economic backdrop](f1038ac4-19dc-4aa4-ba94-f63846b6fc26.md) · *ft*
 - [German ex-football officials on trial over suspicious 2006 World Cup payments](debfa54c-803f-4339-88b8-1ac4be33b7b3.md) · *ft*
 - [Former DPP criticised by Whitehall appointments watchdog](ce56d9e4-85de-4598-9c62-5b013c02b779.md) · *ft*
 - [Re-merger of Boeing and Spirit AeroSystems pits quality control against value creation](11e6d7f1-47a0-48e8-955b-49dc332463c2.md) · *lex*
 - [Jeremy Hunt’s Budget bind](376fbdf8-705e-45ac-8581-4b8a99dea80f.md) · *ft-view*
+- [‘Erroneous’ filings highlight flaws in Companies House data](49dcaf2e-3654-4417-bed0-51b87744436e.md) · *markets*
+- [Jeremy Hunt set to give motorists £5bn tax break in the Budget](154a093d-4138-463d-8f60-ebca91b2e8e0.md) · *ft*
 - [UN finds ‘grounds to believe’ Hamas committed sexual violence on October 7](420fbea6-cf90-41f7-986e-0e7162aef436.md) · *ft*
 - [FirstFT: China sets new ‘ambitious’ economic targets](d0fb079c-4ecd-49a4-b958-ded6001cc8a4.md) · *ft*
 - [Former Twitter executives sue Elon Musk in $128mn severance dispute](8d8d1872-c866-405d-9858-b072c2c7f84c.md) · *technology*
@@ -110,6 +124,7 @@
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](43796fdb-2c79-4e0d-ac1b-b5cbcfec6038.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](469c11a7-df33-4a45-9544-3b3b31873de6.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](4be452b4-b0eb-4bff-b0af-b43655d3a8aa.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](4ce54397-e057-4b1d-8d9a-ac9c53a30ea9.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](60164873-6590-4f5e-a0d8-8ba091e7579e.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](62ebd0b0-6b00-4626-aa9c-7f0606f0ff20.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](65a09711-601b-44c7-a5b7-1a1862f41a67.md) · *ft*
@@ -131,6 +146,7 @@
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](cb229099-0cf3-4645-8455-8b485177a7e1.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](da6d253d-f000-420d-88a8-ed363fa9555e.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](db57d624-12b2-4a2e-bde5-b1f0af33a9aa.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](e4bf35dd-f5c7-4b2a-81b1-6a18aa2a56e7.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](eda711bb-2780-493f-a21d-01eb60914e6d.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](f80c1d62-c076-411d-bb08-d95b0cad6225.md) · *ft*
 - [MAGA supporters create AI deepfake images of Trump with Black voters](19a2eb65-e261-4199-a3e9-51d8fbbdb2d8.md) · *ft*

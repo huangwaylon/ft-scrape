@@ -1,6 +1,6 @@
 # 2024-02-18
 
-73 articles · [February 2024](../README.md)
+79 articles · [February 2024](../README.md)
 
 - [Sunday Number 32: US Puzzle](b075fe26-a8bb-401f-8488-2975d2c1b4e8.md) · *ft*
 - [China’s EV suppliers look to leverage superior tech to recouple with west and drive expansion](9805c539-a71e-446e-9f0c-f2f57ebaa2ae.md) · *technology*
@@ -20,26 +20,32 @@
 - [The 26-year-old owner of Sunderland football club betting on youth](fb426d6e-82a0-4df8-b0b3-e79121830bc5.md) · *ft*
 - [Macquarie looks to cut stake in UK’s biggest gas network Cadent](92159993-6e6f-411d-a5b3-bb8a729cb7b4.md) · *ft*
 - [Investors hope for catch-up rally as Chinese stocks reopen](860ab8cb-c3de-46a8-8635-ddb78550abcb.md) · *equities*
+- [Five buzzing urban addresses for your next weekend escape](198c6f12-628c-4d68-bf24-7306e4061cf1.md) · *ft*
 - [Former lawmakers take EU parliament to court over pension cuts](2a00e10f-2027-45ab-80bf-b7e804b39cce.md) · *ft*
 - [Inside Donald Tusk’s divisive campaign to restore Polish democracy](e3b10baf-c508-4af1-ad25-8188cf60b174.md) · *ft*
 - [UK dentists warn staff ‘crisis’ will worsen without more overseas recruits](70363c8e-578b-4988-9519-61c41a2493e3.md) · *ft*
+- [Geologists signal start of hydrogen energy ‘gold rush’](81819f64-1025-489b-959a-c3d9b14cc77a.md) · *ft*
 - [Year of the Dragon opens on high note for China’s economy](53e66b03-9d29-4580-88cf-8090e534747b.md) · *ft*
 - [EU to hit Apple with first ever fine in €500mn music streaming penalty](1e677a7e-9494-4f5b-a724-9e58ef26b34f.md) · *technology*
 - [Natural gas prices plunge as US set for warmest winter on record](08fa8ef9-8da9-49d0-97ab-3abbe5855d50.md) · *markets*
 - [Georgia governor says Biden subsidies are hurting US state’s booming economy](a74b625c-0a49-43e7-a982-5584df64f6c7.md) · *ft*
+- [SEC’s Gensler plays down hedge fund fears over Treasury dealer rule](66aa94b9-cfe9-4b98-bec7-d152212fedfb.md) · *markets*
 - [Hard work ahead for Indonesia’s dancing grandpa](11044a1b-78c7-4f2a-b991-d1c2b3940821.md) · *ft-view*
 - [Will Fed minutes pour cold water on rate cut hopes?](963d4341-59c2-42b1-9904-e78f48145f11.md) · *ft*
+- [Labour does not rule out supporting motion on Gaza ceasefire](2f7f689d-2573-4aa6-8181-2d9684867675.md) · *ft*
 - [Joe Biden pins blame for Russian battlefield victory on Congress inaction](8a281c59-d74f-4c39-96e2-24b04b3d79e1.md) · *ft*
 - [FBI warns Chinese malware could threaten critical US infrastructure](8d90b1de-df1e-47ad-8bdb-5c0ee4f85e45.md) · *technology*
 - [The US needs a better strategic narrative or it will cede influence to China](b5987c48-cdb1-44f9-bf9c-55f6fe20ba12.md) · *ft*
 - [Israeli cabinet rejects international calls for Palestinian state](4d10e5a1-a62c-4dd8-af3e-e1e758d4518b.md) · *ft*
 - [How to stop talking past each other](ced51dd1-2f5e-448d-80ce-a17ad947b484.md) · *ft*
 - [UK government rejects claim Post Office compensation stalled ahead of election](e973df6f-19b8-4a22-bf74-bda8a6df5cc3.md) · *ft*
+- [Russian victories shake global leaders’ faith in Ukraine war prospects](4ae05ba9-34bd-4a53-bf6d-8b8b660b64c1.md) · *ft*
 - [South Carolina holds primaries as Super Tuesday nears](adf6f2ce-ffeb-412e-9688-664d4b7b17f2.md) · *ft*
 - [Thousands march against López Obrador’s institutional overhaul in Mexico](bd3dcf5e-8974-4003-a6a4-50a6ff69a85b.md) · *ft*
 - [FirstFT: US threatens China with anti-dumping measures](607ac51f-5518-4114-880e-3749da25f0ba.md) · *ft*
 - [Politics class: Donald Trump asks US Supreme Court to put presidential immunity ruling on hold](1cdc4f75-5168-4687-9be4-49e1edfca09f.md) · *ft*
 - [Business class video. The Brexit effect: how leaving the EU hit the UK](e4257217-a451-47e6-9171-b4f9381c3629.md) · *ft*
+- [US High School Economics class: A dating app with credit scores: what’s not to love?](76f76c02-b023-484c-8612-501fae0b13cb.md) · *ft*
 - [US High School Economics class: Ursula von der Leyen calls on EU to subsidise defence production](6c5c71d2-611e-474d-a5e2-f694b79cb01c.md) · *ft*
 - [US High School Economics class: How hardware is (still) eating the world](a9eec745-ed5f-43eb-8565-1f46694c5322.md) · *ft*
 - [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](05d9f68f-ef92-47b2-8dd9-3c9f4099b25e.md) · *ft*

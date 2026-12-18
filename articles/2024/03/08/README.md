@@ -1,6 +1,6 @@
 # 2024-03-08
 
-126 articles · [March 2024](../README.md)
+129 articles · [March 2024](../README.md)
 
 - [Letter: EU digital markets need to have a level playing field](b48a5898-59d5-4dff-aae4-6fed8620a64b.md) · *ft*
 - [FT Crossword: Number 17,675](e57437df-f367-45da-8d81-1cfb885aad14.md) · *ft*
@@ -28,6 +28,7 @@
 - [US unions woo female workers on gender pay gaps](5dcf4ddd-19ca-45e7-bed3-76e2f4fb9535.md) · *ft*
 - [How to manage tensions with colleagues and avoid confrontation](4f5bbaca-6e60-42af-b78f-4e3296d48420.md) · *ft*
 - [Skims co-founder Emma Grede: ‘I’m trying to create a pathway for people like me’](cefe081f-1b16-446f-b835-0817b345cb6c.md) · *ft*
+- [Hybrid split between home and office remains a work-in-progress](d41ab519-a22a-445c-9e1e-3b57880d46a8.md) · *ft*
 - [Transcript: Culture chat — Dune: Part Two, directed by Denis Villeneuve](03154c31-353a-459f-a831-251741d4878d.md) · *ft*
 - [Viktor Orbán to meet Donald Trump at Mar-a-Lago](36733a0a-33f4-4afa-8dff-44d309e21ae9.md) · *ft*
 - [Survival of the fittest for health tech](a0a3c1dd-9432-4951-a997-81762e50f1c6.md) · *ft*
@@ -117,6 +118,7 @@
 - [Letter: Forgiveness, after a fashion](ba93bdc1-b99b-43af-bbdb-30a21eb22bfe.md) · *ft*
 - [Letter: Who needs an app, when you can talk to a stranger](8f9eeaf3-2a75-42a2-b9e8-375e89529add.md) · *ft*
 - [Letter: Investment tip keeps active managers on their toes](27f04961-6a67-4e0c-ab71-22cc6f23019f.md) · *ft*
+- [Letter: When reforming voting, be careful what you wish for](f5ea2005-7fd2-4a63-8ddb-b0fb9d6da152.md) · *ft*
 - [Letter: Satire vs the real thing](4bd51c92-95e1-4a27-a900-748d770f6b76.md) · *ft*
 - [Letter: Ask the monkeys. They’ll have something to say](b589756f-e280-4f4d-a206-66cf3f8228a9.md) · *ft*
 - [Letter: Society is too quick to see unhappiness as a mental health issue](56e64109-9722-4ba4-a50f-409a2323f482.md) · *ft*
@@ -126,5 +128,6 @@
 - [From Mongolian football to the ‘Pasta Prince of LA’](cf4caf90-d401-483c-b784-9a3c8ee89ba2.md) · *alphaville* (markets, equities)
 - [Israeli cyber start-up in talks to raise funds valuing it at over $10bn](4c914acd-b088-40ce-be2b-a50125e24978.md) · *technology*
 - [Feelings in the frame: when paintings pinpoint our emotions](1a623935-0b34-470e-a19c-128b8fbe9d02.md) · *ft*
+- [Why we’re all hustling for the $6mn gig](d8d4f847-f930-4b1f-9009-1839a1bf0541.md) · *ft*
 - [US says Gaza humanitarian aid pier could take 60 days to be built](c037d026-d55e-4f4c-971a-0421d900ddea.md) · *ft*
 - [Sam Altman returns to OpenAI’s board after review finds firing was unwarranted](cd82448a-2916-42f7-9d6b-9a2b3fd1a471.md) · *technology*

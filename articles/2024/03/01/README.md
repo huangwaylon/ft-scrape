@@ -1,6 +1,6 @@
 # 2024-03-01
 
-126 articles · [March 2024](../README.md)
+131 articles · [March 2024](../README.md)
 
 - [Letter: Industry needs no excuse to go slow on net zero](3ac3402c-f10d-4003-9606-11c403ceb733.md) · *ft*
 - [FT Crossword: Number 17,669](45af44b7-0ee0-4263-ac1d-5938e1a35571.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: IT professionals, not HR, have most thankless job](0421d9d5-7318-428f-aac5-b537f05cfa3c.md) · *ft*
 - [UK credit card complaints hit a record high](62fbf8e9-e4d3-49a4-be7f-a38633f8934d.md) · *ft*
 - [Letter: A false dichotomy: trade unions versus productivity](4e4d9aca-736a-4c66-be34-c73ee2dd19e5.md) · *ft*
+- [Rishi Sunak’s Rwanda asylum scheme could cost UK £580mn, watchdog warns](ce371469-dbb9-4354-a9b5-a315afdca14c.md) · *ft*
 - [England’s regional divides widening despite ‘levelling up’, study finds](ccf132b5-8a7b-426b-a7f3-3e1ee8b8f6f1.md) · *ft*
 - [Letter: Human resources is like a snake that eats its own tail](ee6fdc58-9d49-45b6-8ca6-c62f349482a5.md) · *ft*
 - [Letter: Where the European Investment Bank is on the defensive](860a6f9b-c821-45a5-b893-a6ec38d4d273.md) · *ft*
@@ -25,6 +26,7 @@
 - [People aren’t going to the movies. Can Dune sequel change that?](d9046ed1-cdcf-445d-893b-e53c66e18238.md) · *technology*
 - [If you have to call a tax cut ‘smart’, it probably isn’t](2a1312f6-a8f8-4080-9439-e8cf1ce3289c.md) · *ft*
 - [Zara returns to Ukraine following 2-year closure](197e3b4c-f5c3-4e9e-8caa-8b3818121176.md) · *ft*
+- [Regulators should answer to joint UK parliamentary committee, says Conservative group](dfa5dbc6-684f-4d69-99ee-f9d1c2c65f82.md) · *markets*
 - [Tropical Modernism at the V&A — the architects who built a postcolonial future](2c98e465-8041-4413-b983-62066f8a1312.md) · *ft*
 - [Formula One’s growing pains](2137be74-7f46-4fba-a772-954c289f5006.md) · *ft*
 - [He made millions betting against economic recovery. Now he wants to fix things](4062baa4-1eb6-4f49-ac45-8a36a760fd24.md) · *ft*
@@ -42,6 +44,7 @@
 - [Transcript: Formula One’s road map to success](5c1a8c2b-81f3-42bf-8c9c-838a84026638.md) · *ft*
 - [Formula One’s road map to success](09133163-7015-4798-bd8a-b110a87a5e20.md) · *ft*
 - [FTAV’s further reading](6aaacbf4-1c24-4cdf-ac81-32cb980d0641.md) · *alphaville* (technology)
+- [Why Portugal’s youth ‘brain drain’ will play a key part in elections](f4e5cc35-8ca5-4535-9de5-e8e2e36a0b8c.md) · *ft*
 - [Emissions reach record high despite growth in clean energy, IEA says](d3944463-19a1-4f08-bdfd-f3d69f846ccb.md) · *markets*
 - [Smackdown vs raw honey: a sticky situation](c3c59e65-8f0a-4416-9dd4-fb0ff5ada59c.md) · *alphaville*
 - [Adam Posen: ‘We overlooked how resilient people are’](ef923a9b-a71a-4d26-b519-836b332b2ab3.md) · *unhedged*
@@ -61,6 +64,7 @@
 - [Fun at the airport? Me neither](3f79a2c4-3c93-4bb5-81e1-e7a58d5a6b4a.md) · *ft*
 - [Violence and data leaks mar start of Mexico presidential campaign](dda7946d-ca93-4924-92fc-b107df5b51b8.md) · *ft*
 - [Long-standing Swiss central bank chief Thomas Jordan resigns](f79ba4fc-1586-479c-bbe8-de045dcf3768.md) · *ft*
+- [Why mosaics are having a moment](f23075b4-ceab-48ce-be97-0a86241d34e6.md) · *ft*
 - [M&S wins legal challenge against government over Oxford Street store](d91f34f8-50bb-47d4-a4bc-ffe1835b8e69.md) · *ft*
 - [South Africa’s MTN warns of 90% hit to profits from naira devaluation](1693d481-1b87-4134-974a-3e9625403790.md) · *markets*
 - [The true economic consequences of Liz Truss](18eedb62-a5c7-496e-9e8e-c6273f217fdb.md) · *ft*
@@ -78,6 +82,7 @@
 - [Bryn Terfel’s Flying Dutchman is a character of tragic dimensions — review](1ee2bd56-815d-4ff7-bc02-b0f660270cd6.md) · *ft*
 - [Galloway victory points to frustration with UK political establishment](18262972-f121-4fad-a6d6-ca5875695a9a.md) · *ft*
 - [Red Bull turmoil is ‘damaging’ F1, says boss of governing body](53efb813-affc-4ccc-8c33-b1ffdc08b496.md) · *ft*
+- [UK public trust in political parties collapses to 12%](c0b3a1d1-b887-4b67-ba0e-b6e745e1df7b.md) · *ft*
 - [Why bitcoin’s price could still tumble](434cde20-820c-4001-83d0-c7ea802cc45c.md) · *markets* (lex)
 - [Carbon markets: not for the faint-hearted](b2ac25f4-1366-4904-9366-81d9c5b06d4b.md) · *markets*
 - [Humanity loves a cup of tea. So where’s the futures market?](fc0d9bbc-8808-4b36-8401-7e0eddd72c42.md) · *alphaville* (markets)

@@ -1,10 +1,50 @@
 # 2024-05-02
 
-6 articles · [May 2024](../README.md)
+46 articles · [May 2024](../README.md)
 
+- [Japan is haunted by a return to emerging-economy status](1a48992b-23e4-482d-bfd1-bcc2031a49c5.md) · *markets*
+- [UK universities warn of more course closures and job cuts without state help](2fc917c7-3be6-4dd1-b48a-ef71f5e7c96a.md) · *ft*
+- [Grow Where They Fall — lessons in love](4e34fca2-e5bf-4988-9172-91e7ae3333c0.md) · *ft*
+- [£150mn of NHS England dental budget unspent amid recruitment crisis](9347dbb5-d9e5-43fa-bd15-cb4becbf3491.md) · *ft*
+- [Expressionists, Tate Modern review — the incandescent art of Germany’s Blue Rider rebels](362671de-1520-4801-b461-c31a972601ec.md) · *ft*
+- [New claimant to €35mn Klimt emerges](78ade088-3ffc-41ff-b072-414c11d1759b.md) · *ft*
+- [Italy’s far-right leader Matteo Salvini fights for political survival](63e31bcf-beed-45be-8f12-612941530dc1.md) · *ft*
+- [Politics trumps patents for Ireland](9cd68f25-5ae7-43d9-8d35-da7926458451.md) · *ft*
+- [Higher rates for even longer (and longer)](2b6d3e91-6a54-4519-8f1b-13d708574e70.md) · *ft*
 - [Weed after beer, and nothing’s clear](2b39ab6d-12bc-41bd-89a3-9b5ed30a3437.md) · *alphaville*
 - [The frozen Fed](61a294d1-2038-48e4-bb57-775df1ecd63d.md) · *unhedged*
+- [The Beijing auto show and Apple in China](171e056e-789a-49d0-b4b5-732460d31ca4.md) · *technology*
 - [Shell fends off calls to return cash to shareholders after beating first-quarter forecasts](2b33b5e8-2b4f-4294-a182-38fe171cba3d.md) · *equities*
+- [US law firm Mayer Brown to hive off China operations](c70e77d9-ade8-45f4-bef4-3cbbbafe41ae.md) · *ft*
+- [Political tensions weaken battle against biggest diseases, warns health charity chief](108dc966-4e43-42da-9dfe-23608d2841e4.md) · *ft*
+- [Births in Germany fall to lowest for a decade](401c4ed2-ac6b-46f7-9883-1d63787b6a0f.md) · *ft*
 - [We’re seeking a long-term sponsor for the FT Alphaville Pub Quiz. Could that be YOU?](dbd70a8e-5520-452e-9b8e-fbb0d8870052.md) · *alphaville*
+- [Joe Biden denounces violent campus protests after police storm UCLA](5dd4c6b6-0546-4ff8-b812-be6d4a675483.md) · *ft*
+- [Boy Blue’s hip-hop dancers are masters of time and space — review](90b6ba84-47cc-4cab-b1d4-8c427923fce3.md) · *ft*
 - [How to tell good industrial policy from bad](ef12d3a7-fbe6-4794-870d-53cd6ad1f4e8.md) · *gillian-tett*
+- [Foreign buyers eye up Sweden’s secluded island sanctuaries](075c65a0-7c74-4074-8957-5931e1154bc8.md) · *ft*
+- [FirstFT quiz: the week in news](c8a89f55-8fd7-41d6-a843-91c05e2b1f26.md) · *ft*
+- [Beatrice Galilee’s guide to Fort Greene](89355484-fc79-45f0-bb0a-dde5be4d3196.md) · *ft*
+- [State-backed Coutts plans shift away from UK equities](0f2bb4dc-d430-418c-855f-f7111a8a12a5.md) · *ft*
 - [The pursuit of Anglo American highlights a global copper problem](3d2727a0-96c7-499c-a0d4-176de4548a83.md) · *ft-view*
+- [Hamas leader says examining Gaza ceasefire proposal in ‘positive spirit’](89d1168e-764f-4900-8fa8-42007b49082f.md) · *ft*
+- [UK local elections 2024: How the results unfolded](3bac1abd-2cca-4a53-a7a2-b3bb45c2bb3e.md) · *ft*
+- [UK local elections 2024: How the results unfolded](3dbfa6c4-392a-488d-a9c2-d3b025bf819f.md) · *ft*
+- [UK local elections 2024: How the results unfolded](5a958b8c-1c90-4827-862d-778b4d5f10db.md) · *ft*
+- [UK local elections 2024: How the results unfolded](6400288d-88dc-4110-81b9-bf9a29cc559b.md) · *ft*
+- [UK local elections 2024: How the results unfolded](6d22da9c-4fe0-41f6-8323-557eb94eefbe.md) · *ft*
+- [UK local elections 2024: How the results unfolded](724e5bef-3ee0-4ab9-9993-0ae8b3764635.md) · *ft*
+- [UK local elections 2024: How the results unfolded](75687ca9-1aac-4420-8502-319781f1794d.md) · *ft*
+- [UK local elections 2024: How the results unfolded](7a170a02-3436-484c-9a20-9bc77162b2bf.md) · *ft*
+- [UK local elections 2024: How the results unfolded](8e58c41a-7096-492a-91aa-66e7c717f5c2.md) · *ft*
+- [UK local elections 2024: How the results unfolded](93698653-df35-48c7-8a51-a27bf0a14c80.md) · *ft*
+- [UK local elections 2024: How the results unfolded](956e49db-f1eb-430d-ab1a-3a15135fbdf4.md) · *ft*
+- [UK local elections 2024: How the results unfolded](a7b1ae1c-e252-403f-a6c3-f049d4ec7ade.md) · *ft*
+- [UK local elections 2024: How the results unfolded](add77415-5cfd-4d65-a760-db246e5f3e83.md) · *ft*
+- [UK local elections 2024: How the results unfolded](b18b8ad7-6b4a-4487-a2b7-689515b1482e.md) · *ft*
+- [UK local elections 2024: How the results unfolded](b2c2da10-4a30-42e4-a7a3-95e3f16a1e49.md) · *ft*
+- [UK local elections 2024: How the results unfolded](b6b848a5-437c-4a62-8805-8f6fda4d8e33.md) · *ft*
+- [UK local elections 2024: How the results unfolded](b955c6f0-c712-4d8c-8b1b-978f56d6f7ae.md) · *ft*
+- [UK local elections 2024: How the results unfolded](f909d43b-bd88-4add-a31e-94289668bbed.md) · *ft*
+- [UK local elections 2024: How the results unfolded](f96c7d3a-ffde-44eb-895c-e631822855c5.md) · *ft*
+- [UK local elections 2024: How the results unfolded](faecdf99-26f0-41dd-ab19-fde87e5044a1.md) · *ft*

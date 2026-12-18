@@ -1,6 +1,6 @@
 # 2024-03-02
 
-43 articles · [March 2024](../README.md)
+46 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,670](c8cb9962-98cf-4019-bb71-9b892c1503f0.md) · *ft*
 - [FT Crossword: Polymath number 1,272](b7bee143-d669-498d-9741-193ec604398f.md) · *ft*
@@ -25,11 +25,14 @@
 - [Tefaf Maastricht 2024](4e80c2db-5919-4480-a219-09796fef17a7.md) · *ft*
 - [The line of beauty connecting ancient Greek vases and modern abstract paintings](6d39542d-4684-42a6-ba5f-316a7f8c14dd.md) · *ft*
 - [How I found myself in the court of King Trump](a3b55a4b-b771-4ccf-901d-7e8a613d5a63.md) · *ft*
+- [Angelica Kauffman at the Royal Academy — transcending gender boundaries](012fe193-043f-40bc-9b56-d91b6ff8b2df.md) · *ft*
 - [What China can learn from the ashes of my boat](3dec1977-84cd-484b-8c03-37e03b1ec2f7.md) · *markets* (equities)
 - [What 500 (collective) years in the wine business teaches you](0b37d168-e178-48f4-b9de-d71d95ae4a5f.md) · *ft*
 - [Hauser & Wirth: the Swiss gallery that went global](323ea74d-827e-4f62-a08e-457e61e19ab5.md) · *ft*
 - [Overheard in the newsroom: who will be this year’s Budget winners?](62c788f8-8977-4ffc-aecc-b053125c7e0f.md) · *ft*
+- [Actor Laura Donnelly: ‘My fairly extreme introversion gets in the way quite a lot’](b628fba1-71da-401c-a99d-c20e34e041c3.md) · *ft*
 - [‘Spoofing’ case might draw back curtain on high-speed trading firms](4fe0f032-07e5-41d7-ac85-cceb252129a3.md) · *markets* (equities)
+- [1980s design goes from scorned to adored](6fa83459-d787-48df-8d3f-57e986411fa3.md) · *ft*
 - [Battle to keep sculpture in Britain highlights European museums’ struggles](dd2316bd-1a07-4aba-a6d1-400cf67d680b.md) · *ft*
 - [Why encountering a beached whale profoundly changes so many people](5c73dbbd-f83b-4782-821a-185c453b93a1.md) · *ft*
 - [Leonor Fini, the Surrealist who rejected Surrealism](4d5c6e0d-e1b6-4fac-b1bd-75077bdc7e45.md) · *ft*

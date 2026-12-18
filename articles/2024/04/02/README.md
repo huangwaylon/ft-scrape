@@ -1,10 +1,11 @@
 # 2024-04-02
 
-88 articles · [April 2024](../README.md)
+95 articles · [April 2024](../README.md)
 
 - [Letter: Housing debate needs to go beyond the numbers](9e8e9f3c-0e9a-4bc1-858e-9edd4479fe2a.md) · *ft*
 - [Letter: Whistleblower ripples from across the pond](1ec30803-5116-4228-808a-32d340817501.md) · *ft*
 - [Letter: If fossil fuel demand falls, supply takes care of itself](96d38244-4f3a-4e70-a9ad-18a4043ec504.md) · *ft*
+- [Donald Trump posts $175mn bond as he appeals against New York fraud judgment](49fcd787-25d7-44a2-b951-f574b169b6df.md) · *ft*
 - [The Penguin Book of Bengali Short Stories — paradoxes of empire](c3b859b9-3419-4863-80a5-70a82f27c963.md) · *ft*
 - [BC Partners sells IT group Presidio in sign of thaw for private equity deals](e48e4756-981b-4290-b281-b4b28aea510e.md) · *markets* (technology)
 - [Shell appeal against landmark climate ruling kicks off in Dutch court](ac1623a4-d87a-4ad5-9328-59c09f381a8f.md) · *markets*
@@ -23,6 +24,7 @@
 - [Transcript: US and UK team up to study AI](1ce79271-1204-4e74-b320-c5a9ed9b8d4f.md) · *ft*
 - [FTAV’s further reading](ba1c8cd5-b117-4e4f-8788-1261ab686f02.md) · *alphaville*
 - [What’s wrong with Apple?](a76a5d2e-359e-4f0a-87d8-7083d96c2b6d.md) · *unhedged*
+- [India risks ‘squandering’ demographic dividend, says World Bank](518b1236-e76f-4536-b8a9-17c23809728b.md) · *ft*
 - [UBS promises $2bn in share buybacks](8327e48f-f039-41b5-92c8-14f1bc077897.md) · *markets* (equities)
 - [UK mortgage approvals hit 17-month high, says Bank of England](e209c187-e870-46e2-9308-99a18bf50d0a.md) · *ft*
 - [Kamala Harris vs Donald Trump: tell us how the 2024 US election will affect you](9b353c66-4775-4d97-bac5-f2d7c5cf380d.md) · *ft*
@@ -38,7 +40,10 @@
 - [Heathrow executive recruited to lead Royal Mail turnaround effort](a5766925-5b5f-49f7-b649-634a284360ff.md) · *ft*
 - [Ajax plans to dismiss chief executive for suspected insider trading](b8a32e9f-9a61-4a6e-a778-ff757aa77e9c.md) · *ft*
 - [Who’ll buy the Treasuries? (Alphaville’s version)](d2ffc1d2-557e-4867-b9a1-7d479ddfcacf.md) · *alphaville* (markets)
+- [Tesla and BYD sales fall as concerns mount over electric shift](1f18cf1f-8b28-446a-81d2-86555f52a6e8.md) · *ft*
+- [Senators urge White House to investigate Nippon Steel ties to China](10da2998-f314-47cb-8b81-0a7a7a1abe56.md) · *markets*
 - [EU exits winter with gas storage at record levels](1ddd28cb-0a8b-4dd6-a981-55c0303d78d0.md) · *markets*
+- [No garden? With even just a window ledge, you can bring the outdoors in](05db110b-80fd-4bdb-b931-f613424c212d.md) · *ft*
 - [Chess: generation battle as world title Candidates starts in Toronto](3dd2b7f6-4f52-4296-b3fd-cad4f6bcf4ec.md) · *ft*
 - [Bank of England prepares for ‘once in a generation’ overhaul in forecasting](2db61c2a-9af6-45b9-b27e-98d2825fefa8.md) · *ft*
 - [Fix your insolvent UK water utility with this one simple trick](c3000a02-cbbe-4561-9048-ae52638bcec9.md) · *alphaville*
@@ -47,6 +52,7 @@
 - [For all its faults, democracy is still better than autocracy](9285ed6e-fb71-4b10-bf5c-b4f83a140675.md) · *martin-wolf*
 - [The ‘mother of democracy’ is not in good shape](c0daecb8-ae56-4721-877c-35550e095f39.md) · *ft-view*
 - [Hope and commemoration at the Ukrainian Contemporary Music Festival in New York — review](e345f937-28a0-4718-9b0c-3b54fc070359.md) · *ft*
+- [Nato plans $100bn ‘Trump-proof’ fund for Ukraine](254c3b86-2cb9-4c71-824b-dacacbbc9871.md) · *ft*
 - [Home Depot has bet $18bn on US housing market paralysis](46491f3a-2b2b-4019-886d-b3ec178864b2.md) · *lex*
 - [European airlines cut back Asia routes as Gulf carriers offer cheaper flights](9ba7a802-d161-47b3-85d0-6a2c11c229ad.md) · *ft*
 - [US investors turn more cautious than Fed on 2024 rate cuts](9499ab2e-e562-4c46-9cb1-c8a1d990035b.md) · *ft*
@@ -59,6 +65,7 @@
 - [Goldman Sachs expands private credit reach with Kennedy Lewis stake](a7c3ef3d-7541-4648-9dc8-5352448b5de7.md) · *markets*
 - [Navigating the next super cycle](528c5414-dd80-4a5d-9360-17b4c06d3132.md) · *markets*
 - [Israel’s consulate assault raises stakes in shadow war with Iran](34ac0176-1094-438f-9362-18c0d271a195.md) · *ft*
+- [China’s rival to Boeing and Airbus looks to Asia first](19319a2f-b913-4711-a94b-7915248ee67a.md) · *ft*
 - [A surprising winner in the US-China chip wars](881a62cd-b218-463b-92c6-8ef1a77546d3.md) · *technology*
 - [The subprime-loan billionaire behind Donald Trump’s $175mn bond](beaae328-ad84-48f8-8d2c-216a0a291498.md) · *ft*
 - [FT Crossword: Number 17,698](c6354bd1-3d04-41b7-992f-c0a7fb8494b1.md) · *ft*

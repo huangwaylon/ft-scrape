@@ -1,6 +1,6 @@
 # 2024-02-01
 
-155 articles · [February 2024](../README.md)
+162 articles · [February 2024](../README.md)
 
 - [Power-sharing restored in Northern Ireland](945c0f59-8e8c-4ab0-be58-ba6fae913bb6.md) · *ft*
 - [FT Crossword: Number 17,644](7eb23954-c910-4b86-a1ec-91007af45d1a.md) · *ft*
@@ -22,8 +22,10 @@
 - [Jay Powell pushes back on investor bets on imminent rate cuts](5a182f1b-695e-4a55-ba78-6b46b0658f91.md) · *ft*
 - [Entangled Pasts, Royal Academy review — a triumphant and surprising showcase of black art](be1aa4aa-b5ea-4f8a-9f70-8a4ba8122de7.md) · *ft*
 - [Transcript: Germans push back against extremist AfD](93735713-1e86-4d19-a7a0-c72d16ee75bf.md) · *ft*
+- [My First Million: Tom Broughton, founder of Cubitts](4929b530-a390-441b-a3b3-a7f16696c4a0.md) · *ft*
 - [Pitcairn: an island on the edge](0f980c92-34c8-4d0d-8a05-a5c488a62588.md) · *ft*
 - [Sacked Endeavour Mining chief faced sexual misconduct claims](59f1e2b0-5b83-41ae-967a-aff60d677933.md) · *ft*
+- [Bill Ready: why social media turned toxic and how we can fix it](6b3137ef-988c-4755-954c-7e2829aaf8d3.md) · *technology*
 - [Innovation is the only defence against drug price crackdown](b9e10a30-e5b9-4368-9d6f-00606e3b0b6a.md) · *lex*
 - [Transcript: Viktor Orbán — the EU’s chief disrupter](d369deb5-e685-4783-80d7-8a1f05d691db.md) · *ft*
 - [Parasol Against the Axe by Helen Oyeyemi — a literary labyrinth](f289b7c5-cec6-42c7-843d-32d9e6854430.md) · *ft*
@@ -31,6 +33,7 @@
 - [EU leaders ‘cautiously optimistic’ on deal with Viktor Orbán over Ukraine](d61ccd8c-42b5-4735-a206-64c29d4f80a7.md) · *ft*
 - [The Elon Musk pay dilemma](be79d91a-798c-489f-8cdc-2563719f2da1.md) · *technology*
 - [My left-field investment ideas for 2024](4236fe08-3c86-4227-a187-d823ba7ae596.md) · *equities*
+- [Chevron loses shine with investors after bumpy year](845ffe89-fe71-477d-bcd2-0a45fdb15358.md) · *markets*
 - [Europe’s financial sector is a drag](68ca6eb3-082f-4bea-b05e-741c4a214b40.md) · *equities*
 - [Viktor Orbán: what is the endgame for Europe’s chief disrupter?](e158834e-1860-4dee-9d2f-3458ec71f287.md) · *ft*
 - [Private equity takes over golf](3904256b-4062-4c86-b140-f785b7769de1.md) · *markets*
@@ -65,6 +68,7 @@
 - [At home with ‘Lehman Trilogy’ playwright Stefano Massini](ecab7159-2f37-41c1-a419-3d4969c38dfa.md) · *ft*
 - [Jamie Oliver Catherine St, London: ‘A brand extension’ — review](31299ac4-b46b-40d6-b0d1-da9d02a64227.md) · *ft*
 - [Eurozone inflation slows to 2.8% in January](0c1f51ff-e42c-4bbc-938a-2cc97c73894a.md) · *ft*
+- [The surprising success of multi-ethnic cities](40627943-8165-4ae9-9e30-3f4183ec3b46.md) · *ft*
 - [Till the Stars Come Down — wedding drama fizzes with sharp comic observation](7df93ec1-f196-4353-b623-f14f77c883f5.md) · *ft*
 - [Volvo Cars to stop funding Polestar electric sports car business](05075dd8-aec9-453c-9f5d-a2b7a71c3f57.md) · *ft*
 - [A closer look at Joe Biden’s LNG export freeze](01db70dd-c888-4c8e-a181-062a6f9bc53e.md) · *markets*
@@ -77,6 +81,7 @@
 - [Vivendi’s Canal+ offers to buy biggest pay-TV group in Africa](5836d32e-335c-4cb3-b426-95105b245108.md) · *ft*
 - [The water of taps in the age of chemical appetite deduction](287f6faa-48e2-4f32-8137-916c68b68487.md) · *alphaville*
 - [Rediscovered Klimt painting tells a tale of postwar restitution](60e3fac4-1c62-41f1-9c6e-cc4e417d8143.md) · *ft*
+- [The Zone of Interest film review — masterful evocation of Auschwitz horrors ignored](80b94629-13f6-49e9-afd7-1cb957d7902a.md) · *ft*
 - [Should you sign a prenup?](4a0b0bcf-2243-4f05-909c-1588f5ba5817.md) · *ft*
 - [Personalisation and the battle for customers’ attention](eae952f8-5290-449b-9447-b17b395e3643.md) · *technology*
 - [Ferrari profits boosted by bespoke car sales](f554f53b-7841-45f6-aab5-b4e12e963933.md) · *ft*
@@ -103,7 +108,9 @@
 - [Central bankers gear up for interest rate cuts](36024d6c-1a5e-4fe0-9394-e409dfaf305b.md) · *ft-view*
 - [NYCB shows why US regional banks are not trouble-free yet](85fc36e2-35a2-481a-9163-d814c63406a1.md) · *lex*
 - [Coinbase exchange slashes fees for high-volume traders](94b04716-27a0-44d3-a86e-a382dacff6e9.md) · *markets*
+- [1.1mn UK taxpayers miss self-assessment filing deadline](4b6e79f9-a05c-49ba-b101-92f8a04e26c4.md) · *ft*
 - [German liberals pull plug on EU law to prevent supply chain abuses](298882d9-9e5d-4f93-9832-ecb3e463bd56.md) · *ft*
+- [Reform UK accepted donations from Crispin Odey despite sexual assault allegations](6660f1ec-ff38-4904-9cf6-f99f1d61d2c9.md) · *ft*
 - [IMF ‘very close’ to fresh Egypt loan deal, Kristalina Georgieva says](a80efad8-ce4d-473d-b656-7538e7389312.md) · *ft*
 - [Formula One’s Lewis Hamilton to join Ferrari from Mercedes](b6c42a25-b658-4973-886b-42f84d7921a2.md) · *ft*
 - [Will commercial real estate hurt regional banks?](e9ed70ad-7964-473a-b357-ae952faeb5ef.md) · *markets*

@@ -1,27 +1,37 @@
 # 2024-03-21
 
-118 articles · [March 2024](../README.md)
+159 articles · [March 2024](../README.md)
 
 - [Letter: When ‘Minnesota nice’ can cause workplace confusion](e6bdcb76-8655-4b35-bc6b-5b48788b5c15.md) · *ft*
+- [Letter: Plea for mutual respect](b7acb686-b657-4f47-a3cd-b914d7ff43a9.md) · *ft*
 - [Letter: Robots writing letters? Thankfully that’s a way off](2f5b053c-ab97-41e6-a3a7-d366d669b6b4.md) · *ft*
 - [Trump fails to secure $464mn bond in civil fraud case](432a9532-6dd7-4ff7-b73e-d4cd879adfc8.md) · *ft*
 - [Cambodia vexes Vietnam with plan to divert Mekong trade via China-built canal](e36accdc-ead7-4c1e-b743-faa3c17f9f60.md) · *ft*
+- [Faith Healer, Lyric Hammersmith review — unreliable narrators and a reckoning too terrible to tell](7b76a3d7-d448-46d9-bef1-f34b6cac9253.md) · *ft*
+- [Letter: Got the heat pump blues!](43a7353c-1ff6-4510-8a78-5321f911e00b.md) · *ft*
 - [Letter: Why Clinton’s expletive was key to the story](42abe371-ee7b-4777-926d-96d79c78d47b.md) · *ft*
 - [City mayors put forward alternative to axed HS2 northern leg](183e3afc-099a-4cee-9bed-6416a97d981a.md) · *ft*
 - [Declining fertility rates will transform global economy, report says](318ff981-d189-4bd6-b608-a9709097eedc.md) · *ft*
+- [FT Crossword: Number 17,686](db14eee1-f243-4928-8e08-3171a2b33a81.md) · *ft*
 - [The rising risks of financial repression](4ebe5314-8522-4414-9b65-88bede1b1c3e.md) · *markets*
 - [Housing developments axed as Tory planning reforms take effect](37803a77-858b-4dc8-946c-b1f893ba5c0d.md) · *ft*
 - [Climate change is warming public opinion to nuclear power](6fe4cb92-d49a-4f71-8633-d6a26a695300.md) · *ft*
 - [Innovations revive prospect of reprocessing nuclear fuel](f83d5468-9e3a-4a66-946a-3a46d1e5068d.md) · *ft*
+- [Nuclear industry strains to meet demands of power-hungry data](b927b4af-1e65-438d-a127-f3b76a1f7668.md) · *technology*
 - [Scientists inch towards holy grail of fusion reactors](04a3c8a8-db2d-41b9-94e8-1c537ecbc231.md) · *technology*
 - [Security concerns fuel nuclear energy renaissance](9632bf6d-d3c8-4cf8-aab5-3e15b8869d8c.md) · *ft*
+- [Cost overruns and delays risk nuclear’s place in energy transition](65e40e41-1a6c-4bc6-b109-610f5de82c09.md) · *ft*
 - [Maxime Flatry will make you fall for art deco](64de01ce-d2ef-4e43-ab32-b57c04dd2b55.md) · *ft*
 - [Why inflation is sticking around](7ba32e6c-be3d-4cea-ae86-0f4825f16e02.md) · *ft*
 - [Malcolm Turnbull on US and Australian politics](46002763-40c6-44d0-8ed4-e5813c4a4688.md) · *ft*
 - [How Germany got too tough on insider trading](e6e49c17-1474-46e9-aba5-6db498cc8078.md) · *markets*
 - [Bullish Jay Powell sticks to Federal Reserve’s rate-cutting script](40e20837-6935-458d-b7cc-6ffb464fa30c.md) · *ft*
+- [Why AI conspiracy videos are spamming social media](5acc12b7-06a1-4a78-a9d9-095997aa428e.md) · *technology*
+- [Yuanta ETF attracts $5.4bn in 5 days, smashing Taiwan record](46c765ed-d4e8-4377-a15d-357b0b0b8c13.md) · *markets*
 - [‘Solid gold’ payments card case exposes limits of UK regulator](20e7edf0-d613-45b7-9a9e-ea24555bf51d.md) · *markets*
+- [Amid all the climate gloom, let’s not ignore the good news](9ea0566b-ba34-4bd6-be92-a191bad85aa5.md) · *ft*
 - [Biba revisited: the brand that changed British fashion](b3c9489b-4021-456f-a176-4ae6aa0d0117.md) · *ft*
+- [Senior UK MPs raise concerns over TikTok’s ownership](55c13001-12c9-4796-bff6-39a8278bf42d.md) · *technology*
 - [Francis Bacon portrait of lover on market for $50mn](71bd2dc3-14a1-4aed-a6f1-cdeb16a388ea.md) · *ft*
 - [Men behind Microsoft-backed start-up Builder.ai named in Indian criminal probes](7ff3c5fc-e390-4ca8-9c7d-11fd56ab7f6f.md) · *technology*
 - [China’s bumper steel exports fuel oversupply concerns](a875f0bb-7087-477b-a015-f9abec625b74.md) · *markets*
@@ -32,33 +42,47 @@
 - [Gucci’s slump means the end of the luxury megatrend](84ed0ccb-71f0-4af4-87ca-75239f5456c0.md) · *lex*
 - [UK-sanctioned oil trader enlists ex-Biden aide to thwart potential US sanctions](d3485a19-1238-4f48-af46-a2083913915b.md) · *markets*
 - [M&S ‘superapp’ will need a long shelf life](643ab10e-39d9-42ac-91d8-f4d5ce5d088c.md) · *ft*
+- [Shari Redstone prefers rival deal to $11bn Apollo bid for Paramount studio](95cf8b56-e822-4fc0-a12e-1e7ae15733fd.md) · *markets*
 - [Selling Mayfair: the elite agents bringing Dubai hustle to London’s prime properties](d57cc6a9-37b4-4aec-83c1-6f1bd45675f6.md) · *ft*
 - [From spiders to the sublime, art disrupts an Arcadian landscape](c17deb09-22b2-41bb-925c-93589ad54e3c.md) · *ft*
 - [Postcard from Scotland: the whisky distillery with two Michelin stars](d238704c-3e74-4fff-9201-6b996cb9a276.md) · *ft*
 - [Are there any steaks left to be discovered?](4dd2f74b-c2e8-4a8f-aae0-f20380aeac1e.md) · *ft*
+- [Javier Milei takes a chainsaw to Argentina’s state companies](947ec43d-9694-423f-a645-ada46c1677e6.md) · *ft*
 - [The mutual fund at 100: is it becoming obsolete?](6d4f870c-f39a-4a06-a18f-f1e65484f35a.md) · *markets*
 - [Europe battles ‘avalanche of disinformation’ from Russia](2ffe8b64-f9bc-46d4-bf40-eefbbc6fac77.md) · *technology*
+- [Transcript: Malcolm Turnbull on US and Australian politics](d23f68bd-818c-4b77-b551-d17b71cb0ad3.md) · *ft*
 - [FTAV’s further reading](9f908e28-b763-4a3d-8b8d-c3a5b549fa5f.md) · *alphaville*
+- [Tim Cook praises China’s ‘critical’ role in Apple’s business](b2ff5dc0-94cc-4e14-94fa-0ce7aa9677e9.md) · *technology*
+- [How farming outrage will crash another EU leaders’ summit](9e2d1c03-238a-442e-af20-3a4089a8787b.md) · *ft*
 - [The Fed (thinks it) has time on its side](68d898c7-d0df-4e4c-a56d-1d89000ddc57.md) · *unhedged* (markets)
+- [Centre-right Luís Montenegro nominated as Portugal’s prime minister](41021fe6-c9cf-4e15-a78a-214f9bcb582c.md) · *ft*
 - [UK borrows more than expected in February](f160425e-93d9-4873-8ff2-ba4163bb72be.md) · *ft*
 - [Nationwide to buy Virgin Money for £2.9bn](f688848c-df34-42a5-aa6f-1fb73742fd9c.md) · *ft*
 - [Australia and UK sign defence treaty in face of rising Chinese power](5ed52635-ea20-41f7-91c8-038fc6fedb41.md) · *ft*
 - [Direct Line launches £100mn cost saving plan as it fights Ageas takeover interest](5edde264-3269-4ac8-8b66-c30bf215fe28.md) · *ft*
+- [Iberdrola shrugs off potential Trump presidency as it shifts billions to US](a532c1ca-2016-474f-87af-360e74bae2f5.md) · *ft*
 - [UK consumer confidence at its best in seven years, says head of Next](4293b429-647d-4231-89cd-968ad1ce5af1.md) · *ft*
+- [Carvana makes U-turn away from financial abyss](6308b1a1-e85a-4642-b11e-6809130e0e35.md) · *ft*
 - [UK’s electoral landscape swings into volatility](361aef8a-b079-4290-8e2a-baea0544897d.md) · *ft*
 - [Beauty retailer Douglas’s shares drop 9% in underwhelming Frankfurt IPO](749643e3-5dc0-4c96-8187-266af6f99945.md) · *markets* (equities)
+- [Switzerland makes surprise cut to interest rates](425242ca-a407-4192-bcc9-d36e38f9f8bc.md) · *markets*
 - [James Robinson III, American Express executive, 1935-2024](c1f28631-6b83-4bb7-a26d-934fe2a5f26b.md) · *ft*
 - [The city of light... from the back of a truck](ae7d78f6-2199-463b-9392-a56d57b3a791.md) · *ft*
 - [No news is bad news](451e7466-7a91-4784-aa37-02993ff0fc9e.md) · *ft*
+- [Japan will remain the new normal](8217d380-2ed7-4286-928f-327cbc88a585.md) · *ft*
 - [Brexit isn’t working for this City broker](2ec9e78d-87d1-4b0f-9925-0c39f0152733.md) · *markets* (lex)
 - [Can AI make CEOs more relatable?](b0ba86b0-3c2c-465e-9005-c6ca5a223f88.md) · *technology*
 - [Rising services activity points to pick-up in Europe’s economy](ae25a0f4-588c-4ca7-a90d-e4e50cfc2eb3.md) · *ft*
+- [End of negative interest rates in Japan raises threat of yen volatility](7648a877-a693-4bf8-ab9f-ea71805b4401.md) · *markets*
+- [M&G’s Andrea Rossi targets private asset growth](acb10c40-c813-49ad-8a9b-6033786aae77.md) · *markets*
 - [Hamas fighters battle for third day after Israel raids Gaza hospital](67d2eb25-600d-4d61-92a2-9d9b25bc2634.md) · *ft*
 - [Vietnam names Vo Thi Anh Xuan interim president as corruption purge deepens](c61f7583-1059-40b1-b303-538774a537f5.md) · *ft*
 - [Bank of England holds rates at 5.25%](481466a3-56b1-4c11-aea5-cc855b80c613.md) · *ft*
+- [How Virginia Woolf, Sylvia Townsend Warner and Rosamond Lehmann found creativity in the countryside](b183fe46-5e5e-4a5d-b15f-b911588688bd.md) · *ft*
 - [BBC develops AI plans and talks to Big Tech over archives access](7bfec4ae-bbd2-4834-9b75-3ade935a4096.md) · *technology*
 - [Unlocking the potential of superhot rocks](31ea0acb-ac99-44d4-960f-9d016f75bddc.md) · *markets*
 - [Portraits to Dream In — the blazing talents of Julia Margaret Cameron and Francesca Woodman](e7884538-1f89-4cec-897a-5af91d338d7c.md) · *ft*
+- [Tommy Orange’s Wandering Stars — a polyphonic saga of Native American experience](5daf4500-622f-43cf-93f1-69731f46734a.md) · *ft*
 - [Turkey raises interest rates to 50% as it seeks to cool runaway inflation](70ad468f-1fc7-4cdb-9920-14ff64f3c609.md) · *ft*
 - [UK government faces multibillion pound bill over pension inequality](76257901-5c04-4d9f-9d86-8d6d9f8c02f9.md) · *ft*
 - [Sweden as a global bellwether](70c45154-5b5b-45b8-8ddc-afdcf824710b.md) · *alphaville*
@@ -67,14 +91,18 @@
 - [Road House film review — Jake Gyllenhaal slums it in slugfest remake](b828cf6b-3c28-4264-8702-2f64a6d6c16c.md) · *ft*
 - [Ghostbusters: Frozen Empire film review — return of the paranormal-zappers offers cold comfort](16f25037-162d-45a5-a611-e60a5d95e1e5.md) · *ft*
 - [Telecom Italia targeted by short sellers with €1bn bet](0f0e1c33-a350-4c9a-a85c-ba9eea3b9dd1.md) · *ft*
+- [The Republican megadonors paying up for dinner with Donald Trump](8b43d019-0c20-4a58-a0c9-182cef6add66.md) · *martin-wolf*
 - [The Delinquents film review — a bank-robbery film that defies genres](b6c64246-b44c-4d52-8104-7cd00cbc1c31.md) · *ft*
 - [Baltimore film review — mesmerising tale of heiress turned terrorist with Imogen Poots](2697bae4-25d9-4910-a13f-81c123ec5c3f.md) · *ft*
 - [Carmakers hit by ‘marked slowdown’ in electric vehicle demand, says Dowlais chief](5ac39c3b-7d94-4e89-8d76-3fced8e48a2b.md) · *ft*
 - [A new chapter in the Upper East Side story?](af5816c7-7b6f-4228-ae46-c8801cd6b9f8.md) · *ft*
 - [EU wrong to block Illumina’s $8bn takeover of Grail, says court adviser](d146dc71-3060-4bc7-bb1b-d60c24193e14.md) · *ft*
 - [Racism at work is not just a boardroom-level challenge](70d1cfa5-0d81-41b4-87b2-a5e0898cbc6e.md) · *ft*
+- [Grief, bliss and terror in the Royal Ballet’s Kenneth MacMillan retrospective — review](8c84e968-a1c7-45aa-945d-62288ba12290.md) · *ft*
+- [US regulator proposes new limits on big bank mergers](c2e369c5-5971-48fc-a099-2af485ba0a92.md) · *markets*
 - [An Anglo-Italian company says it has cracked bitcoin. People have questions](8aa731a0-5456-4121-a2f7-828ae90ed199.md) · *alphaville*
 - [The world needs reminding — governments are not good at picking winners](73bf746c-4449-4de8-aa07-0e623bfa5aba.md) · *ft*
+- [Germany’s taboo over Ukraine has been broken](4ee16d68-e4fe-4df0-a761-c15cf5255729.md) · *ft*
 - [Iran-Saudi ties prove an unlikely Middle East safety valve](954e3efb-d4c3-4ee3-beb1-beb19d642229.md) · *ft*
 - [Warner Bros Discovery aims for global market with Europe launch of Max](1e3f71ba-9499-46c4-8af2-e20b0d6798f4.md) · *technology*
 - [Nelson Peltz backed for seat on Disney board by proxy adviser ISS](87633fbe-61ee-4434-bf6b-66563357db7d.md) · *ft*
@@ -88,8 +116,10 @@
 - [FirstFT quiz: the week in news](8ae61f40-1239-43a0-be11-09899920ff3a.md) · *ft*
 - [EU looks to bypass treaty ban on buying arms to support Ukraine](b1f5a276-c1c8-44fc-9d07-d0d42b578314.md) · *ft*
 - [Reddit’s IPO is a regrettable mis-step in corporate governance](c7e73652-f15f-4f74-aecb-74a17bdbb78a.md) · *markets* (equities)
+- [Senior Indian opposition politician arrested ahead of general election](b3a9821b-3b39-4f5d-a88b-e4abdb145857.md) · *ft*
 - [No, Reddit is not a meme stock](31bd5e0d-149e-444b-9c30-a444a0b57149.md) · *markets* (equities, lex, technology)
 - [Nvidia’s lightning speed in driving change](81f7a8e6-1738-4339-a893-c1dbb750a001.md) · *technology*
+- [Republican House Speaker set to invite Benjamin Netanyahu to address US Congress](358cb930-ca75-469e-8d7d-ca2472b7b7dd.md) · *ft*
 - [Twisted Metal Paramount+ review — bullet-spraying action-comedy in post-apocalyptic America](ef9465ec-8939-4fc1-8d9c-b48d9015c327.md) · *ft*
 - [UK jobs figures still not reliable, warns data watchdog](063340fc-dbd2-4c74-b4f4-4effd2121279.md) · *ft*
 - [Boeing: how not to run a national champion](6e91da56-64f3-4df1-b11b-4803cc7c5ff3.md) · *ft-view*
@@ -99,24 +129,35 @@
 - [Mexico becomes the latest major Latin American economy to cut rates](48f63355-756c-47ab-984e-bac8337397a6.md) · *ft*
 - [Transcript: Inside the crypto hype machine](3cfb53d2-0296-4e70-a4b4-7a945b5e289e.md) · *ft*
 - [LVMH veteran to leave role as deputy to CEO Bernard Arnault](f437840c-a11d-4c4d-8c22-844281347865.md) · *ft*
+- [UN climate chief pleads for funding as government budgets feel strain](b16153df-c52d-49a1-bbfd-f605643aab55.md) · *ft*
 - [Teflon-maker’s scandal shows even cash isn’t safe from mischief](9e7668c8-9d8e-43d3-b8f6-952e66d5e15d.md) · *lex*
 - [Fugitive separatist Carles Puigdemont to run in Catalan election](3066c4f7-f1ce-468a-8974-13b447b8f37f.md) · *ft*
 - [‘Is monetary policy even working?’](78aecb9f-a2bb-48bb-b868-0e11ef68eddf.md) · *alphaville*
 - [FirstFT: Vote on Spac deal holds up potential $3.5bn windfall for Donald Trump](a4d5150c-3d52-44d2-a024-e5589b410554.md) · *gillian-tett*
 - [Potential $3.5bn windfall for Donald Trump hangs on fight over Spac deal](d02af103-fd76-4798-8f3c-0cee90dbad12.md) · *markets* (technology)
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](0072f455-24f9-475d-9c9d-2f3e768d82bf.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](3db27b9e-15b2-41ac-a800-73b5581e549f.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](419bd64d-2d2f-4e20-b600-978eec9c2e04.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](4951c9ff-ad6c-4b9c-aa56-3006a20e1709.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](5bcc1b9e-7d2a-4509-8148-a60d68fd19d6.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](62cc5eb7-feef-40b0-b9c7-3d5c3b806c6f.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](69f5f7dd-a3fc-4397-ad5d-46bc958bf01e.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](6f414dce-ff9e-4c14-a866-dbd46284d695.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](778bc90a-4388-4b9b-bc3f-255adab515a9.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](78c18149-cc06-41ee-ade0-ac8ef15c2d4d.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](7fee53a9-2e4e-44fd-8c49-09ad5a7860e5.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](804e92fd-6b5c-427d-9ee7-248289be95d1.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](8b4194e6-8a0c-429b-b1aa-325d4a38a742.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](96cea12a-00ff-4849-9adf-09ee8cb206df.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](987b9e02-f227-4b7f-959e-3eb9584a1759.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](a42f55ec-6490-4107-b427-d74dd36126f0.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](ad5be800-2d38-43ac-9d37-24da684fdd81.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](b1bf8de1-e4a0-42dd-a97f-4dd1f10852b5.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](b7922ab0-779a-484d-9f3b-fc58f57313df.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](b799f460-150b-4f19-8a6e-ae6b18cda2bd.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](bfd55b88-b4f2-425c-8099-592213adfedf.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](c6422b22-4e2a-428a-903f-cfd51c0d945b.md) · *ft*
+- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](c94fe2f0-087d-497e-bff8-cc27666b0cfa.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](cd4db94c-e871-49d8-90fd-1af83bfcd691.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](cd8c84ca-e61f-436c-9f37-ab11ccbb8994.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](ee921cff-fcf4-4806-8ba9-873c67500847.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-03-10
 
-76 articles · [March 2024](../README.md)
+85 articles · [March 2024](../README.md)
 
 - [Joe Biden says Benjamin Netanyahu is ‘hurting Israel’ with high death toll in Gaza](71af0378-82a0-49c0-a68c-3ced557e7c89.md) · *ft*
 - [China’s indebted provinces meet state bankers to discuss debt relief](d91153fd-a1f0-425a-910b-722b1b104150.md) · *markets*
@@ -8,15 +8,19 @@
 - [Shein’s fast fashion rivals may find stores are their best defence](59c7c432-5827-4bed-a59f-71c3787bd7e6.md) · *lex*
 - [The precarious future facing Brazil’s new boomtowns](1e991b99-3978-4c87-838a-aea6130b6fe5.md) · *markets*
 - [Abrdn cuts jobs, costs and investor confidence](21be5c02-6df6-40a9-9d15-65376ff4780f.md) · *markets*
+- [Hedge funds threaten to pull India investments due to regulatory crackdown](1535801e-eced-496b-a70f-c4fbbc0b887f.md) · *markets*
 - [Ukraine hurries to fill US funding gap](55ae670a-a549-4f97-ab22-271ee470143f.md) · *ft*
 - [Bute Fabrics – a loom with a view](f5d1d759-1c91-4585-967d-349b74fc0a86.md) · *ft*
 - [Four dreamy Greek getaways to book now](9c5fd374-326c-42d4-87c9-8f1feeefe4d0.md) · *ft*
 - [First commercial moon mission will try to revive lander as lunar night ends](4eef5ff5-8f9e-4b0a-93f1-40f80078bfc3.md) · *ft*
+- [Russia’s rail boosted by demand to move goods to Europe after Red Sea attacks](4c334d94-66e6-49f4-9256-b30b4ebca984.md) · *ft*
 - [How CVC struggled to makeover profits at beauty retailer Douglas](18f785ad-9d8f-4c12-87e7-de461266d230.md) · *markets*
 - [UK-focused retail broker eToro considers New York for IPO](c7e4ad29-4bf8-43e3-85dd-cf35585c6ad1.md) · *markets* (technology)
 - [When fiscal rules create a perverse political trade-off](feefdbdf-1092-4356-abe2-085a6dde5ef9.md) · *ft*
 - [China’s love affair with Apple and Tesla hits rocky patch](2ac5a4ad-8536-4a71-a8fc-c7269e94c5e5.md) · *technology*
 - [Slovakia’s president warns Robert Fico is testing ‘limits of democracy’](34668641-ea11-47c3-9b22-8c1383db9275.md) · *ft*
+- [Aviation industry likely to miss net zero target, warns former Schiphol boss](69b19c61-7ea3-4b5c-80c2-c613e2969f30.md) · *ft*
+- [Lobbyists pay ‘premium’ for Labour insiders in rush for access](1e01e3b9-8c40-4c39-8a49-b4f814513f98.md) · *ft*
 - [Staff in EY’s deals unit hit out at bosses after job cuts and sales slump](4d2f2359-10f7-4265-8bc3-b9faf444d35d.md) · *ft*
 - [The misery of the meeting motormouth](f62f0cba-c0f9-4783-8c49-2bef5852ee63.md) · *ft*
 - [How the crisis at Boeing is threatening a historic Belfast factory](5e74e718-e4cb-47bf-a392-8d836c5047f6.md) · *ft*
@@ -25,8 +29,10 @@
 - [Bitcoin rally pushes BlackRock ETF over $10bn in record time](1bb8413e-b974-4e05-933e-7ffedec62bdb.md) · *markets*
 - [The uncertain path to Javier Milei’s promised land](24b6e483-f972-4282-a1ce-3c2106cc50c8.md) · *ft-view*
 - [Biden’s economic rating with voters flatlines despite improving outlook](1e5421cb-5013-420b-823d-9227f5fcba0e.md) · *ft*
+- [US uranium miners resurrected by nuclear revival and Ukraine war](d4af145b-5ab3-477b-bfed-5bf42dc1cfdb.md) · *markets*
 - [US airlines under fire for raising baggage fees again](841a79ee-a020-40fa-a51e-9f01281c1b8a.md) · *markets*
 - [Business deserves clarity on human rights responsibilities](6346879f-8c0a-410b-a1b7-29a4e178bb4c.md) · *ft*
+- [To surge or not to surge, the algorithm is the question](3501800d-c1b1-410b-98d6-5c066c612f29.md) · *technology*
 - [Even worthwhile causes need a metric for success](86ad5b83-b60c-4036-aa9a-39671241d7f2.md) · *ft*
 - [Has US core inflation resumed its decline?](f3d1198f-be9d-4b68-a1aa-b66bb749b8fb.md) · *ft*
 - [UN report accuses Israel of abusing Palestinian prisoners](bee16da9-5204-4d71-beee-4556bf034fe2.md) · *ft*
@@ -69,6 +75,7 @@
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](86ab07b4-33a0-4524-835c-efe4a67413e4.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](a7af3e43-5381-4583-acd3-d7b9527b673b.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](ac18261a-fe7e-46e2-9bef-0cae968578fe.md) · *ft*
+- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](b680e3ff-14f4-4ceb-b4b4-7c0f9cc880b9.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](be0be49c-48d4-4703-b3f4-1f059ffa5e96.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](c285abe6-35a7-4684-904c-df537cacc4ff.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](c581403b-4167-454b-91d3-954aad54e17b.md) · *ft*
@@ -77,4 +84,6 @@
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](c9d8951c-3a49-4084-8eac-9a92bf4f4af1.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](d6f11db0-5b30-42bd-bd55-92ac4a56fbeb.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](e960ddce-26a4-45aa-9b41-70c931046ab3.md) · *ft*
+- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](f3e6269c-8be0-49ed-b705-6289c190ad58.md) · *ft*
+- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](f9ac8504-28cd-4247-b590-2a1216452416.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](fd956978-432f-42ed-9a6b-50c9100f9bd9.md) · *ft*

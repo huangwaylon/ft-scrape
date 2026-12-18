@@ -1,6 +1,6 @@
 # 2024-03-14
 
-135 articles · [March 2024](../README.md)
+145 articles · [March 2024](../README.md)
 
 - [Donald Trump confirmed as Republican candidate for US elections 2024](f8fa7f32-df98-4c99-bc73-991e9a1967d3.md) · *ft*
 - [Letter: Here’s how to restore pride to UK customer service](d893eda2-4cb9-4e30-a146-f12bf63abfba.md) · *ft*
@@ -13,6 +13,9 @@
 - [Letter: IMF can help fix the system of sovereign debt restructuring](a2924988-051c-4f14-bf1a-154d3aff278f.md) · *gillian-tett*
 - [Michael Gove releases new definition of ‘extremism’ to combat far-right and Islamist threat](6d4fd850-2769-415c-8390-719baa118f9f.md) · *ft*
 - [Zombie car factories on the rise in China as buyers opt for EVs](b255d7b9-88f6-4481-a3a6-87542d2b728b.md) · *ft*
+- [Oodles of noodles: how a global favourite became an economic red flag](fa3d201e-0e0b-461b-a623-c75c7312becd.md) · *ft*
+- [Why more CFOs are becoming CEOs](fb4a8289-f8df-44d3-b6f0-48d476e775c2.md) · *ft*
+- [Campaigners raise millions for US campus antisemitism lawsuits](42c69012-215d-4394-be44-f0ce8d1c8623.md) · *ft*
 - [The British Isa is a welcome step back to the future](b1875b31-3085-40b5-a0f7-b9c85cd06ea5.md) · *equities*
 - [Reliance buys out Paramount’s stake in Indian TV business for $500mn](a98e1f59-3a0a-45d3-b0f6-1a6da63f67da.md) · *ft*
 - [How To Give It this spring – a supper club for Palestine and other initiatives](0defebc9-32e3-446d-842d-b56996d71f22.md) · *ft*
@@ -61,6 +64,7 @@
 - [War comes to Sudan’s capital — at vast human cost](c3bfe4cd-80fc-4fcc-987b-f8b108cf3d5a.md) · *ft*
 - [Eating with my ex](e1d061eb-3f27-4ed7-83a1-c971b4ef6c0e.md) · *ft*
 - [Suez, Schmuez: how global trade is shrugging off the Houthi attacks](1f39b981-4f29-4003-9fb5-0e1e8543fd5c.md) · *ft*
+- [The west can still save Ukraine](18088a78-fb2c-473b-9c11-a07c3c78ee51.md) · *ft*
 - [Taking but not confiscating: getting creative with Russian state assets](f0d8b1de-7156-4aed-a276-093cc9777ba7.md) · *equities*
 - [Munich prosecutor opens money laundering probe into Signa](7fe633d2-daf2-480b-9442-99186a504dfe.md) · *ft*
 - [EU parliament sues Ursula von der Leyen’s commission over Hungary funds](4ed54bbb-559e-460c-9fdc-6a743d994c4b.md) · *ft*
@@ -73,6 +77,7 @@
 - [Bill Nighy: ‘Not watching my performances is the only way to do it’](32355485-2418-4dca-bc0f-916ece43c158.md) · *ft*
 - [Democrats see advantage in Republican party ‘chaos’](8c07a860-7650-4e89-a71f-5363d964e881.md) · *martin-wolf*
 - [Snap poll in Catalonia rocks Pedro Sánchez’s plans in Spain](e9ac40b7-c97d-44ab-8c9c-da0187be2d8b.md) · *ft*
+- [Italy’s bond spread sinks to 2-year low as economy outshines Germany](b641c35f-35de-4541-a133-458aad38155e.md) · *markets*
 - [Hot property: five homes for sale in Ibiza](b73a4010-25cd-49e9-8cc7-36888a7180ba.md) · *ft*
 - [Danish Compromise may rekindle Europe’s passion for bancassurance](cc129def-c231-4922-8b26-a02d633a5dca.md) · *markets* (lex)
 - [How to play active management on easy mode](a338378f-94f5-4c21-b90e-2f77848d841b.md) · *alphaville* (markets, equities)
@@ -82,6 +87,7 @@
 - [Monster film review — Hirokazu Kore-eda vividly evokes childhood and school life](c35e3909-a646-4db1-867d-dfb81c011acd.md) · *ft*
 - [The New Boy film review — Cate Blanchett stars in Australian magical-realist fable](364500bc-d6b9-4a2b-89c1-e1faa7e37261.md) · *ft*
 - [The Trust Fall: Julian Assange film review — impassioned documentary about the WikiLeaks founder](bb5cce0f-e319-48ab-b427-501638e225a3.md) · *ft*
+- [Drive-Away Dolls film review — Ethan Coen’s lesbian crime caper road movie](67524caa-4eb9-4801-a809-5d325e7caec8.md) · *ft*
 - [Scottish government introduces land reform bill to boost community ownership](3bc20c84-4b00-4ccb-98a5-19c55035e246.md) · *ft*
 - [SpaceX’s Starship rocket reaches space but is lost on return to Earth](c904e3cd-6394-406c-9a8a-1ae89529d4db.md) · *technology*
 - [Corporate defaults at highest rate since global financial crisis, says S&P](f811649b-f66d-43aa-8a66-2412a4f0be50.md) · *markets*
@@ -93,6 +99,7 @@
 - [European fund group warns of ‘systemic’ risk from US settlement reform](481b79ea-aa1e-4c14-bc1e-6844513633cf.md) · *markets*
 - [The delicate balance in policing extremism](0b9d238c-d7cd-4cb9-b9f8-f80e61947438.md) · *ft-view*
 - [Oil hits four-month high above $85 as IEA predicts market deficit](c5a913a9-31db-488f-9de6-5054ec611f4c.md) · *markets*
+- [RedBird IMI favours Telegraph sale after Sunak moved to block deal](9fd03438-6909-4301-afde-1ec9eb4ef93f.md) · *ft*
 - [Why has the UK changed its definition of extremism?](1f5db7bc-8834-4851-9c14-aecfc169da3f.md) · *ft*
 - [UK statisticians threaten strike action over back-to-office mandate](0a0c6f01-dffb-4a5e-9088-25db1963824b.md) · *ft*
 - [Sacked Social Capital partners push back on dismissal over AI investment](ee1adcee-6114-42cf-95d0-38e70a940f16.md) · *ft*
@@ -105,7 +112,9 @@
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](02ab0d4d-a21f-494e-993e-62f559c09e2d.md) · *ft*
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](0c5e2155-9b1b-4e57-a9e4-4cb5c8d66925.md) · *ft*
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](0e4726fc-f4c7-4d9d-807c-3a2ccdc3aa6e.md) · *ft*
+- [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](17a3ce63-b15c-4261-9be4-15e42bfe3281.md) · *ft*
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](1d292fdf-aaaf-4dbb-8664-43224422537d.md) · *ft*
+- [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](26aa5e66-1deb-4379-9a25-f268606a8dc8.md) · *ft*
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](64aef5e1-ac36-45b1-9fec-7cd48dc5fda9.md) · *ft*
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](64af19a1-53aa-4b6a-b730-b88bcb96f0fd.md) · *ft*
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](6a718121-873f-4d67-8483-9201511c510c.md) · *ft*
@@ -133,6 +142,7 @@
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](f2d813e7-420d-467c-b35e-2b5e302bf12b.md) · *ft*
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](f486722f-06eb-4c2c-974f-8b6a40e3c59b.md) · *ft*
 - [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](f4ea137d-427b-4f82-bf62-91585ca16ad9.md) · *ft*
+- [News updates from March 15: US home fees set to fall; Foxconn boosts outlook on AI hopes](fc55ce2a-dcee-4778-b57c-428be1c2e5d2.md) · *ft*
 - [Argentina’s Senate rejects Javier Milei’s deregulation push](db367b2c-99ae-4d5a-b870-15dbe2aaea3d.md) · *ft*
 - [Nervous system disorders found to be biggest cause of poor health](8c90fb61-e43b-4bdd-bbec-a0ce1722274b.md) · *ft*
 - [ByteDance’s US investors weigh options as bill to ban TikTok advances](d61bf63a-6c05-43c5-b718-3b645b80b021.md) · *technology*

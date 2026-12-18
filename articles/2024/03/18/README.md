@@ -1,12 +1,13 @@
 # 2024-03-18
 
-120 articles · [March 2024](../README.md)
+143 articles · [March 2024](../README.md)
 
 - [Rishi Sunak to promise help for Britain’s small businesses in effort to woo voters](2728fe93-1278-4391-9643-57f7bfb23392.md) · *ft*
 - [Restore tax-free shopping for visitors to the UK, urges tourist industry](a359e701-6453-4d9d-9dc3-ba7ca1e5658c.md) · *ft*
 - [Low uptake of heat pumps slowing efforts to decarbonise Britain’s homes](26be08bc-5449-4a50-b76c-6cb157a8f93c.md) · *ft*
 - [FT Crossword: Number 17,683](57f2a77c-0db3-40a6-add1-e143538ac8b1.md) · *ft*
 - [True cost of UK sending migrants to Rwanda could be billions of pounds, says think-tank](3a8e4b8b-1e30-4423-83a0-818f2b7dec05.md) · *ft*
+- [Letter: Let’s encourage fintechs to grow, scale and — yes — list](8bebe615-59c1-47d6-972f-e85ca6addc77.md) · *ft*
 - [Letter: Habakkuk’s productivity warning is worth recalling](205a3664-0a34-42a9-bbee-9f5d117636e3.md) · *ft*
 - [Letter: A brilliant new economic theory](ee4253b5-b9c4-4754-ba8e-115e6a7a651a.md) · *ft*
 - [Trust in AI to fix Japan’s worker shortage, says top recruiter](0474d856-68f3-4844-a163-a125da44fb57.md) · *technology*
@@ -18,6 +19,8 @@
 - [Letter: Biden won’t step down so his earlier self must prevail](d792a07c-b180-48b6-9b45-0414b5e94c78.md) · *ft*
 - [Letter: The consumer will never forgive VW for poor engineering](4e57c582-9987-4576-807a-e3a1d004cd32.md) · *ft*
 - [The Sporkful: Anything’s Pastable 1 | Every Grain Of Salt](8f924cf4-3e1e-4b9d-a8d9-4d7805c3578e.md) · *ft*
+- [Quit-Tok: why young workers are refusing to leave their job quietly](fd270cb1-8d14-4639-a152-7f2dad453480.md) · *technology*
+- [Frozen fuel duty will cost UK Treasury £15bn by 2029, warns watchdog](f7a93650-bb89-41d6-aaf2-413ca7104419.md) · *ft*
 - [Our clients don’t want to hear from Tories anymore](54c1724d-8857-4207-a53e-76af49d38553.md) · *ft*
 - [Commodity traders sitting on up to $120bn in cash after years of record profits](8899adab-55be-4d00-b4f3-c2d828883584.md) · *markets*
 - [The elusive search for economic transformation](ac3932ff-9b7c-4bff-b003-afa0ebbaddf5.md) · *martin-wolf*
@@ -33,6 +36,7 @@
 - [3 Body Problem TV review — mind-bending sci-fi with splashy production](7dabf803-9533-44a9-bc31-6b9033f51a20.md) · *ft*
 - [UK consulting market to flatline as clients cut spending, study finds](a8f898c9-aff5-44a3-a7f4-342e5125c580.md) · *ft*
 - [How Basel III leaves banks with weak points on both sides of the Atlantic](827d2816-47be-450d-942c-9027b3774607.md) · *markets*
+- [Private equity groups step up pursuit of white-collar partnerships](cb6e7746-06f1-496e-81f7-1053773960f3.md) · *markets*
 - [The simple idea behind LatAm’s star economy](5e73b3fc-41ef-4d88-9fa3-21cbd1d1bec5.md) · *ft*
 - [America (still) has no industrial policy](6c72cfe0-445a-4d88-b674-bb7fe41b9826.md) · *ft*
 - [Nationwide deal shows UK mutuals are back on the front foot](395fe01b-ed98-40ae-a7b9-599a97a531f1.md) · *ft*
@@ -45,6 +49,7 @@
 - [Why a majority of EU countries want the EIB to finance weapons](0159341a-59c1-48d8-ab29-b017d78beab3.md) · *ft*
 - [JPMorgan’s active ETF push](8cdc6d6e-0271-4eaa-8580-52a66a7acbaf.md) · *markets*
 - [Israel raids Gaza’s biggest hospital](1342e91a-6af5-43a1-a1c8-9bed61a6fadb.md) · *ft*
+- [Vaughan Gething and the UK’s integration success story](997fb39b-128b-46d8-a909-923f39e191cc.md) · *ft*
 - [This Nissan-Honda team will struggle to match EV rivals](a9f9757f-b922-449a-a547-97082d45e6fa.md) · *lex*
 - [Oil companies expand methane detection campaign in emerging economies](ec4c8f11-c520-4cdc-a663-3ca8124041d9.md) · *markets*
 - [West condemns Vladimir Putin’s re-election as violating ‘civil and political rights’](14d4e34e-6ae2-47d5-a887-7f3f6a944d5c.md) · *ft*
@@ -56,20 +61,29 @@
 - [We need to talk about carbon removal](b08940fb-75a1-488f-940b-379d39238feb.md) · *ft*
 - [PAI Partners strikes €330mn deal for Italian haircare group Beautynova](9ca4bf50-5560-48a0-9cf1-38b79b5fbd69.md) · *markets*
 - [GB News breached impartiality rules over politicians as news presenters, finds Ofcom](e6d85468-edaa-435d-922b-5ff6033fc309.md) · *ft*
+- [Deloitte launches biggest reorganisation in a decade to cut costs](a90683ac-8939-41d3-9eca-8e3e9a16b789.md) · *ft*
 - [Lie back and think of Pennsylvania](c4ab1d17-0ce4-46a5-a0c4-2c61ffe06b75.md) · *ft*
+- [Will steelworkers be the swing vote in 2024?](cbf99d3e-cd9b-48a7-8e87-75bc56e66df7.md) · *gillian-tett*
+- [Chess: Carlsen and Buettner announce Freestyle Chess Tour for top players](53b3a230-caa4-4112-836f-3bd473b65130.md) · *ft*
 - [SEC fires ‘AI washing’ warning shot](70cd5aaf-746b-4577-889f-572449e1ba39.md) · *alphaville*
 - [Rishi Sunak says UK economy has ‘turned the corner’ as he seeks to calm Tory nerves](480affe4-fcd7-473a-9483-39164d55f99a.md) · *ft*
 - [Eurozone monthly trade surplus rises to record high](3c4a5a33-cf3a-44bf-8315-f4199a73a3ec.md) · *ft*
 - [Choose garden furniture that will look fantastic whatever the weather](157643c8-8614-4a82-a48d-2de8b149a7a6.md) · *ft*
 - [Why US credit card investors are shrugging off surging delinquencies](4f7c103d-c05f-4550-ae55-87640986ad5a.md) · *lex*
 - [Sadiq Khan launches bid for third term as London mayor](c0035e93-e859-4763-855b-1ebfd2653250.md) · *ft*
+- [Rare protests break out in Cuba amid electricity and food shortages](dcad78e4-6b3f-4bc8-87dc-e11e6f2ae6c8.md) · *ft*
 - [Climate activists in England and Wales lose ‘consent’ defence](c5cffd73-29ca-40bc-85f4-e64419cecee6.md) · *ft*
+- [Protectionism is running amok in the US](cdd09fb9-21ee-45c9-9406-578d4a78b476.md) · *ft*
 - [Cambridge university halts donations from fossil fuel groups](8011217f-573b-4d8a-aa6a-ae7ca280ed80.md) · *markets*
 - [New works by James MacMillan and Daniel Kidane make their UK debuts — review](2a441df5-83d1-41b9-9a1a-d7b8fac85226.md) · *ft*
 - [Robert Plant electrifies London Palladium with new band Saving Grace — review](5b04d42d-143c-480a-b0b6-566ebcd324e6.md) · *ft*
+- [How to help Ukraine prevail](c87fd463-872d-4906-9fdf-c2576b1cc76f.md) · *ft*
 - [Biden needs to increase the pressure on Netanyahu](dfb43fba-fcc7-45a6-bb52-bf324bcf35d8.md) · *ft*
+- [Goldman Sachs executive Stephanie Cohen exits for Cloudflare chief strategy job](40d661f9-650c-4717-8296-f6c1aa8df93c.md) · *ft*
 - [Reckitt chief vows to overturn baby formula verdict](e7945b3d-05df-43c0-86ab-2da360729d39.md) · *ft*
+- [Top proxy adviser Glass Lewis backs Disney’s Bob Iger in Nelson Peltz fight](9f46554a-1e98-4bf2-b60c-ab8de2dd7942.md) · *ft*
 - [Direct Line needs a better plan to see off Ageas](706348d8-5045-4ea5-aada-161e0fb62b36.md) · *lex*
+- [Opera Forward Festival takes on Shell and Antigone in Amsterdam](dc54aaae-d8ef-4537-a9d5-0083588e9eb3.md) · *ft*
 - [Donald Trump’s lawyers say he cannot raise bond in $464mn New York fraud case](b16b0375-c5ab-4f84-9e28-f751c9e56851.md) · *ft*
 - [Three cheers for supply?](799af48c-a1c1-453c-955a-ca2910a91a72.md) · *alphaville*
 - [Reckitt’s baby formula woes will stoke calls for a break-up](1012b4ab-336b-45df-9773-e3324f33ae89.md) · *lex*
@@ -79,6 +93,7 @@
 - [Ira Millstein, lawyer, 1926-2024](c5a7284d-339a-4544-a52c-325e33a0e0d8.md) · *ft*
 - [Aviation industry calls for UK investment in hydrogen fuel](0f79b095-3e13-44c3-a28a-3f9fe8cbd81e.md) · *ft*
 - [Trade data fuels eurozone recovery hopes](1e6b6f26-6a42-45a6-b95a-e591248528d1.md) · *martin-wolf*
+- [Britain’s levelling up agenda is failing to deliver](901235ed-5426-4281-ab37-87592c9092d2.md) · *ft-view*
 - [Martin Gilbert bets on market swing as AssetCo battles losses](ed8d2b66-7c81-40d9-9a56-74c011617ae0.md) · *markets*
 - [Exxon chief says Guyana clash will not hurt relationship with Chevron](780c49a1-67f9-4b65-a6d6-1d4b1bc77595.md) · *markets*
 - [Signa creditors agree deep haircuts in wind down deal](b15c3193-fe49-48dd-9735-594318d6af75.md) · *ft*
@@ -87,6 +102,7 @@
 - [Autonomy founder Mike Lynch called ‘driving force’ of ‘massive fraud’ in US trial](6d21addc-0a66-48b9-b8a3-42b5714f497f.md) · *technology*
 - [Joe Biden warns Benjamin Netanyahu assault on Rafah would be ‘a mistake’](6741674d-2b3b-43f4-8120-b119bf97d843.md) · *ft*
 - [Nvidia unveils powerful chip in push to extend dominance in AI market](ac1fae16-59d7-44ac-b196-635400d2c727.md) · *technology*
+- [FirstFT: Japan exits era of negative interest rates](de30a3da-018a-41ba-966c-23065f4a6138.md) · *ft*
 - [Hippocratic hits $500mn valuation as tech investors seek new bets in AI](116a7ab1-ab9a-45e7-88a3-976365468549.md) · *technology*
 - [Rachel Reeves to call for ‘stability’ as she outlines economic vision for UK](ddd8658c-3eda-4544-ba14-d909ec225dc4.md) · *ft*
 - [Legislation to create new English football regulator to be unveiled](7fd04f32-08d8-4ed9-98d2-1d6b8014c6f1.md) · *ft*
@@ -95,6 +111,7 @@
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](008102ff-5af2-45f6-9e55-da80c68ebf95.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](0165fc2e-274a-43ed-ba87-2df563bc8aac.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](0c62b3e9-eb5b-4afa-ad53-2add533a34d3.md) · *ft*
+- [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](11c255ea-f87d-477d-aab3-769f7761887b.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](17fd0bca-6f8f-4aa2-ad62-f52b7eb3f8c8.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](1ddaff3c-6bf2-4e05-8780-093ade936dba.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](28639d94-b1de-48d0-8413-5efafcb79627.md) · *ft*
@@ -105,6 +122,7 @@
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](4a53ce4c-ccef-4f6b-b49d-ccf1e6931df2.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](5160b5dc-fdad-4c6a-bcbb-f4bdf3c47538.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](52840c84-3c8a-4514-bb56-277aabbf6935.md) · *ft*
+- [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](584eb626-f09e-4445-a7d7-4cc42e126c97.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](673465af-5979-4075-8e2c-93a3cec51e08.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](709b4b2d-06a0-4489-bb59-e933ec6d7287.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](73e3d58c-b9c6-48db-b866-dff0272db3c6.md) · *ft*
@@ -119,6 +137,11 @@
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](c2aed86a-b12f-4524-831a-4b50f7ea10d7.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](c4ec59e9-d445-42e2-a8a8-ccf6e47144c5.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](da226946-5e95-4f85-8b3f-7c6199a3350f.md) · *ft*
+- [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](e1efd5c5-e3d4-49c8-b6d5-71f58375f134.md) · *ft*
+- [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](e83dc160-6a88-42a1-9640-73aa7cd51a13.md) · *ft*
+- [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](eb49578a-1f00-4e18-a90d-80098ca8482f.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](eb9062c4-d19a-4aa5-91bf-27332b624114.md) · *ft*
+- [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](efd2de16-2f9f-4f7a-b6c2-f4db44363b71.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](f34646cb-4edd-4d1e-9093-8dc6a8a56adf.md) · *ft*
+- [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](f4f28d8a-5b95-4264-a9a3-481bb7edb222.md) · *ft*
 - [News updates from March 19: Bank of Japan ends negative rate era; Microsoft hires DeepMind co-founder](fa4bc0de-1f8d-4a35-b758-5adc49b8fe8d.md) · *ft*

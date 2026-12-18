@@ -1,6 +1,6 @@
 # 2024-02-20
 
-142 articles · [February 2024](../README.md)
+145 articles · [February 2024](../README.md)
 
 - [Capital gains tax paid by small share of UK population, research shows](4e0918c0-979f-446b-be06-7770249d3740.md) · *ft*
 - [TUC urges UK business to ‘get on board’ with Labour’s worker rights plans](7fa2949f-5930-4268-8d87-ef97f004f5a2.md) · *ft*
@@ -38,6 +38,7 @@
 - [How to strut it à la Saltburn](5ec0c7f7-6e23-4187-8639-077355dc918b.md) · *ft*
 - [Investors plough record amounts into US farmland](c691e279-710f-42aa-8894-4dd4bd331017.md) · *markets*
 - [Britain must be more strategic in funding science, says former adviser](bf80d1e2-0a16-4ffe-8daf-9228a248f169.md) · *ft*
+- [Transcript: Israel’s economy slumps](08ef650c-18d7-4a0a-8786-a618b0db22c2.md) · *ft*
 - [Navalny’s widow takes on the struggle against Putin](3810f09d-2a21-4bc4-84a7-7bfde547a2a1.md) · *ft*
 - [ExxonMobil warns EU that red tape might push it to invest elsewhere](5fb5991e-e430-4832-9d1b-5b577aa4ee59.md) · *ft*
 - [Transcript: The bonus secrets of Financial Times readers](50a791ca-f9de-42d9-a966-aeac8c2bae36.md) · *ft*
@@ -139,8 +140,10 @@
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](bcd9375f-f663-48da-9843-397a9d8e138c.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](dcf107be-a25e-4615-98d0-778345b30a42.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](dede3f5a-1ecd-4a4f-900c-c7ecfef26e99.md) · *ft*
+- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](e194f6bc-9b48-4412-bc94-d0ddef659b57.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](ebaec6cb-ba79-47c9-8e02-b34caf5afecf.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](ef634247-c450-4ca7-9986-d8c59ca621e0.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](f7d99f48-ae9f-474f-aa79-fb90c0a2070f.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](fdb0fb34-7dda-4edb-a68c-4332834864b2.md) · *ft*
+- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](fec86f99-da18-47ef-913f-c70345d77db4.md) · *ft*
 - [Matt Smith is terrific in a blistering production of An Enemy of the People — review](600cb796-8fe9-4821-beb8-2c26bd76c30c.md) · *ft*

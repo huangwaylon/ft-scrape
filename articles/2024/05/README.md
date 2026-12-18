@@ -1,6 +1,6 @@
 # May 2024
 
-136 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
+397 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -22,13 +22,19 @@
 | [2024-05-15](15/) | 11 |
 | [2024-05-14](14/) | 4 |
 | [2024-05-13](13/) | 7 |
-| [2024-05-12](12/) | 1 |
-| [2024-05-11](11/) | 1 |
-| [2024-05-10](10/) | 1 |
-| [2024-05-09](09/) | 4 |
-| [2024-05-02](02/) | 6 |
-| [2024-05-01](01/) | 9 |
+| [2024-05-12](12/) | 5 |
+| [2024-05-11](11/) | 14 |
+| [2024-05-10](10/) | 27 |
+| [2024-05-09](09/) | 35 |
+| [2024-05-08](08/) | 25 |
+| [2024-05-07](07/) | 24 |
+| [2024-05-06](06/) | 17 |
+| [2024-05-05](05/) | 17 |
+| [2024-05-04](04/) | 11 |
+| [2024-05-03](03/) | 19 |
+| [2024-05-02](02/) | 46 |
+| [2024-05-01](01/) | 43 |
 
-**By section** (an article can be in several): alphaville 43 · lex 36 · equities 28 · ft-view 13 · unhedged 12 · gillian-tett 3 · martin-wolf 1
+**By section** (an article can be in several): (none) 221 · alphaville 45 · lex 40 · equities 31 · markets 28 · unhedged 15 · ft-view 14 · technology 11 · gillian-tett 3 · martin-wolf 1
 
-**By source**: listing 136
+**By source**: sweep 261 · listing 136

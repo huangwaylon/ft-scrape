@@ -1,10 +1,11 @@
 # 2024-02-29
 
-158 articles · [February 2024](../README.md)
+169 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,668](a364c12c-ca03-4306-bd38-8016b2656bbb.md) · *ft*
 - [Letter: Why is no one marching for a Free Sudan?](c9dff414-eb7a-4d3c-bb15-82fda02fbdde.md) · *ft*
 - [Letter: China’s debt woes may be worse than you describe](12c1ac5e-6874-49e1-804a-9325c69f1e29.md) · *ft*
+- [Letter: With mining, don’t confuse chronic and acute issues](72e5c9a4-71a6-4066-9945-6bf843ca90b7.md) · *ft*
 - [Fears of AI threat to democratic elections](65464e5b-2f14-4eab-b79a-bab22ae12010.md) · *ft*
 - [Letter: Faux outrage vs bravery — MPs should take note](5b610031-9150-4b0d-a74f-535bab6ee960.md) · *ft*
 - [Letter: Brilliant breath of fresh air](03844a4d-beef-40e4-94f1-7a815b7a2ebd.md) · *ft*
@@ -13,16 +14,20 @@
 - [How a start-up boss now pursued by his investors gained access to Sunak](30aa8b06-a9ee-4456-b8e1-a369cf6ed84a.md) · *ft*
 - [Treasury faces FCA resistance over UK pension disclosure drive](0a2d2dae-f82c-4d50-84e1-53e4c226cc6a.md) · *markets*
 - [Hunt set to unveil investment to boost public sector productivity](5acf3be7-151d-410f-8cb8-65b742e2e126.md) · *ft*
+- [Australia’s spy agency says politician ‘sold out’ country to foreign regime](74119c5f-c4c6-49c6-ac26-ccf6655f979f.md) · *ft*
 - [McKinsey’s China problem](679ac786-ed51-456d-a522-713ae7a47fc5.md) · *ft*
 - [Global threats: contrasting views in Europe, Asia and the Pacific](e8ef0768-b6ce-4baa-86b7-49abcd3022b0.md) · *ft*
 - [Uber chief unlocks $136mn in options after beating $120bn valuation target](6a59da30-a7c7-4b65-a9af-b1195262ad33.md) · *markets* (equities, technology)
 - [Jobs outlook stirs anxiety among aspiring UK consultants](fa403fb4-a0a6-484e-8d07-01a772fb51f9.md) · *ft*
 - [Companies pull back on sustainability advice as demand shifts](b6130745-3dd5-4f80-bc11-72ae8178df5e.md) · *ft*
 - [‘People are so upset’: Michigan sends warning to Joe Biden over Gaza](fd398ade-782f-4701-8c64-8cd46b565243.md) · *ft*
+- [UK consultancies cut numbers amid market slowdown](99da3308-407a-42a8-82ed-0866df6954e1.md) · *ft*
 - [The threat to the Italian heritage in car manufacturing](e7e9ca0d-06a4-4710-9547-49cde48fd4b5.md) · *ft*
 - [Hedge fund Eisler plans hiring spree to take on industry giants](0b33ea2a-ea56-4f09-99c3-3db5e4bd166d.md) · *markets*
 - [Can European carmakers stop China’s electric behemoth BYD?](859763dc-b28e-4079-8f41-34e459286229.md) · *ft*
 - [Pushback and cuts prompt diversity strategy refresh](2e159d03-4a38-44fb-94f5-beb6a71b0586.md) · *ft*
+- [Iran to vote in elections as Supreme Leader’s succession looms](65b5e1bb-e882-4b5e-a734-1e78f53eb0e8.md) · *ft*
+- [Unplugging UNRWA deprives Gaza of life support](655560d2-9996-4355-a1ed-ea3e52ef3c0a.md) · *ft*
 - [Transcript: McKinsey’s China problem](eea9af43-3b88-4392-bfe6-ccd363fafc6b.md) · *ft*
 - [Andrey Kurkov’s The Silver Bone — a Ukrainian saga of crime and war](1916c4b2-8ea8-48f9-a3b9-0a469986af94.md) · *ft*
 - [Tech companies cash in on ‘frothy’ stock rally with convertible bond sales](7bb99608-295c-4f06-ac80-10e11e6643dd.md) · *markets* (equities)
@@ -32,6 +37,7 @@
 - [Consultants navigate regulatory sensitivities in the AI era](a1c73efe-96bb-4ab8-9766-3960f0080925.md) · *technology*
 - [How the least divided place in America feels about the inevitability of Trump’s return](e6190dab-769f-4313-a2e5-142f5e8a104c.md) · *ft*
 - [Jacob Rothschild, financier and philanthropist, 1936-2024](f3d12e53-395d-478b-bae8-ef8ab3111f61.md) · *ft*
+- [‘We’re all busy again’, say UK restructuring experts](71364c18-ab49-4789-8f8b-89e59f538534.md) · *ft*
 - [The hard Budget choices facing a cash-strapped UK](da59ba85-ecd2-4c9a-81f5-4b72966b5b5d.md) · *ft*
 - [How Russia war-gamed a Chinese invasion](758ff1ca-6ac1-4188-9b61-c514638447b1.md) · *ft*
 - [Smart looks you can bank on](032bdf94-f1a4-466c-bf5b-5f74265bbe08.md) · *ft*
@@ -60,6 +66,7 @@
 - [Inquiry finds ‘repeated’ UK police failure to stop officer who killed Sarah Everard](bcfa4ba8-94cd-4f71-a66a-c1e53383cbb5.md) · *ft*
 - [Man Group profits drop 60% after weak returns from quant strategies](e67b6fc9-c662-4b89-aa38-f7ecef7d1992.md) · *markets*
 - [Ocado threatens M&S with legal action over joint venture payment](dc7677cb-cbb3-4de3-8013-7fd9f5d4e253.md) · *ft*
+- [Brent Cross and Bullring owner reports first rise in rental values since 2017](9d555470-101b-489d-900e-60ba5032bb6d.md) · *ft*
 - [Bank of England appoints Clare Lombardelli as deputy governor](838e76fa-7925-4187-9488-24ccbb5e130f.md) · *ft*
 - [Homelessness is a problem we could solve](a1ec4f19-ff00-4675-bbaa-e42f6b0f3846.md) · *ft*
 - [Scotti’s Snack Bar, London: ‘It rinses me like a warm shower’ — review](b46ae751-2843-470f-8d4e-577c8af87241.md) · *ft*
@@ -67,6 +74,7 @@
 - [Crypto factor investing. Really](4de4c6b7-6335-4953-a81b-927499ba0bbb.md) · *alphaville* (markets)
 - [Tangled Paths — Aby Warburg, the maverick who defined the power of the image](467ef0c7-ac30-4873-b11b-57b91ad23f76.md) · *ft*
 - [What to make of falling gas prices](d040fa26-8b68-429d-baf1-20f922b24edf.md) · *markets*
+- [Banks’ ‘exotic’ deals could boost returns — if regulators do not balk](10030a00-9669-4263-9996-12579a5a3a2a.md) · *markets* (lex)
 - [Private equity-owned German bank hit after 25% of US office loans default](de4f0675-c81f-4312-b291-f8018a2bc06d.md) · *markets*
 - [Bidding war for Wincanton drives up UK logistics group shares](1b1de535-ec2c-446b-b51d-241d9e21bd90.md) · *ft*
 - [UK vows to bring legislation to create football regulator before election](8ca550bb-198d-473e-8322-356072494f55.md) · *ft*
@@ -86,6 +94,7 @@
 - [West concerned about Russia rekindling Moldova’s frozen conflict](4d7fc8e7-a74d-49dd-bafd-03ccf8594bdd.md) · *ft*
 - [The tools exist to rescue China’s economy and it’s time to use them](a210f7ee-ee2d-4fe3-9756-f05b70dad2ed.md) · *ft*
 - [Reforms to extend UK workplace pensions to young people ‘stuck in limbo’](49ffff86-5d12-4478-9000-db080fe82df3.md) · *ft*
+- [The Klarna drama reveals a governance gap](8a84bcfd-e154-4332-9305-387213cbd49c.md) · *ft*
 - [How the World Made the West — a scuttling of civilisational myths](8855e49f-4631-4aee-b894-396fbf25f69b.md) · *ft*
 - [Green audits are coming for a company near you](1686c16e-78a2-46fa-875d-de6543a7665e.md) · *markets* (gillian-tett)
 - [Hot property: five homes for sale in Essex villages](45fe4961-e994-47fa-8d9c-95ccdcdc23a8.md) · *ft*
@@ -107,6 +116,7 @@
 - [Jeremy Hunt urged not to put ‘politics ahead of economics’ as he eyes Labour policies](de55be39-cd48-4157-92b5-924577562655.md) · *ft*
 - [Transcript: Is ESG over?](10c8adca-caf0-4a20-8f10-20dd989e9c09.md) · *ft*
 - [Is ESG over?](a1af2ea9-c2a0-401a-bfc5-a3c37b52ddce.md) · *markets*
+- [India halts farmers’ march with smoke bombs and drones](0db0bafd-fc40-4434-b786-1bae0c7d8b44.md) · *ft*
 - [FirstFT: Elon Musk sues Sam Altman and OpenAI over Microsoft partnership](87f1fe3d-c283-4b9e-95c7-517611b2c2c5.md) · *ft*
 - [AC Milan owner Gerry Cardinale pledges to build new stadium in city](6c127b0f-8264-4eca-8605-40ca0fa92c0a.md) · *ft*
 - [Trump media company co-founders allege ‘stock grab’ in lawsuit](41486d7a-72f4-4f29-a0e0-73ed7cfa1221.md) · *technology*
@@ -126,6 +136,7 @@
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](34c08f0f-38fd-41f5-97c7-c76759536e9d.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](3766d355-4b77-42c1-aa7f-6761000c46c5.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](3a6cf6d5-77bf-4918-b7a5-b04db9b02b95.md) · *ft*
+- [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](3fa50377-9fe0-4ea3-9a20-9efb6a7780cf.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](3ffa4754-7798-464f-bd77-fdcacd9f6199.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](41b10424-dfcf-49bb-a000-312b4bfde940.md) · *ft*
 - [News updates from March 1: Nvidia closes above $2tn valuation, Gunvor to plead guilty to US bribery charges](5be0b0ea-a06c-4023-b4b2-7f1654ffb78c.md) · *ft*

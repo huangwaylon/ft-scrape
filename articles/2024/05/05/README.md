@@ -1,0 +1,21 @@
+# 2024-05-05
+
+17 articles · [May 2024](../README.md)
+
+- [Can the UK retain its allure for Hollywood film and TV production?](486818ef-62ed-4138-9fb5-dd3335983fd8.md) · *ft*
+- [The City’s analyst rankings raise more questions than they answer](b41906f1-49ae-44af-918f-a9bd9ee65ae2.md) · *lex*
+- [Windfall tax weighs heavy on North Sea producers](ceb1d4af-c1c5-4909-aba4-f967aaaba1c3.md) · *markets*
+- [Joe Biden’s China probe throws lifeline to South Korean and Japanese shipyards](7651bc2b-5bc4-4a88-ac6b-e233008afb99.md) · *ft*
+- [Michael Platt’s BlueCrest prepares to expand trading teams](2b48409f-e6b8-4244-8e70-64d55cc7e9b6.md) · *markets*
+- [Chad’s president looks to shore up regime as he seeks new alliances](b362024b-6fea-45a8-aa5a-4b26d9deae48.md) · *ft*
+- [Labour vows to champion science and heal rifts](76849034-092a-45cc-831c-f5f5d355b9bd.md) · *ft*
+- [Kristi Noem and the truth about self-destruction](3a1b891e-8f70-4ce9-b80a-3df5f96e7016.md) · *ft*
+- [Israel votes to shut down Al Jazeera in the country](140294f0-e482-4f5c-a0c1-a6bbe71e5d0a.md) · *ft*
+- [Listless inflows dim hopes of revival for long-suffering active funds](c06c01b8-408e-4897-8556-53a8365ff055.md) · *markets*
+- [Trump vs Biden: who is winning with six months to go?](6b1763dc-b290-4c76-b9a9-582909ebffd5.md) · *ft*
+- [Rishi Sunak told to show some vision as local polls leave Tories in a hole](33b3f678-a643-4575-ae58-000a99202ea6.md) · *ft*
+- [Authoritarians fear transparency — liberal democracies should embrace it](82653aa8-ba26-4baf-a1a9-d4de31731f7f.md) · *ft*
+- [James Cameron and Ari Emanuel back Skydance bid for Paramount](d7b52e13-4a77-4c3f-b52f-87eb28f42868.md) · *ft*
+- [ArcelorMittal warns that one of its main divisions could quit UK](bf8f928a-149b-4b62-ab84-5ff66a42a061.md) · *ft*
+- [President Xi in Paris, Met Gala in New York and a rate decision in London](47ccb5e2-a03f-43f5-857c-741e2c0c8ad7.md) · *ft*
+- [Russian finance flows slump after US targets Vladimir Putin’s war machine](b4a556b0-0402-4114-9428-869bd49cf23c.md) · *markets*

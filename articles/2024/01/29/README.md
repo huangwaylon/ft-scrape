@@ -1,6 +1,6 @@
 # 2024-01-29
 
-193 articles · [January 2024](../README.md)
+194 articles · [January 2024](../README.md)
 
 - [Letter: Medi­ation isn’t only tool at dis­posal of war­ring couples](6f14215d-6f5f-4168-9463-7725b813ef2b.md) · *ft*
 - [Letter: For­get tax cuts, pub­lic invest­ment is the pri­or­ity](78dc0a68-b6f8-4a05-ac53-3ce47990fa86.md) · *ft*
@@ -146,6 +146,7 @@
 - [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](1eeeefc0-31eb-441e-9b6e-27e1d1d62fb8.md) · *ft*
 - [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](2215a1c0-d6d0-47df-b31f-c4f660f56e7f.md) · *ft*
 - [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](24da2638-c22b-4162-9450-e2a559e832dc.md) · *ft*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](34be526e-6968-47f7-be2d-637e6b44824f.md) · *ft*
 - [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](3514a14e-97ff-4964-a15f-bcbe76fae1d2.md) · *ft*
 - [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](385d4c9d-74dc-4b82-be94-6ec053109028.md) · *ft*
 - [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](3aa72434-4526-4d2c-9694-24a7bd2c9b5d.md) · *ft*
