@@ -2747,5 +2747,45 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "35a65714-950c-422a-9a33-9f1aad8889c9": {
+    "firstSeen": "2026-12-18T15:15:14.433Z",
+    "feed": "home",
+    "title": "2026 was the most dangerous year for global shipping in decades",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "41436b6b-afee-41b8-9949-d3649164e2f7": {
+    "firstSeen": "2026-12-18T15:15:14.433Z",
+    "feed": "home",
+    "title": "Freshfields partners quit after leaked comments about Middle East",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "6267afdf-f98c-45cc-9e6f-adc6c2bf4bd6": {
+    "firstSeen": "2026-12-18T15:15:14.433Z",
+    "feed": "world",
+    "title": "Power 105.1 gets Yassified",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "a878faf3-84d3-47aa-9819-83034144e807": {
+    "firstSeen": "2026-12-18T15:15:14.433Z",
+    "feed": "world",
+    "title": "JD Vance calls time on the ‘era of globalism’",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "8a9908c1-7df3-413e-9463-c0df8b47e284": {
+    "firstSeen": "2026-12-18T15:15:14.433Z",
+    "feed": "lex",
+    "title": "Lenders’ festive truce spares Optimum a bankruptcy brawl",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

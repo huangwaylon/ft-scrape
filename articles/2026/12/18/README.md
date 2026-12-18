@@ -1,6 +1,6 @@
 # 2026-12-18
 
-59 articles · [December 2026](../README.md)
+64 articles · [December 2026](../README.md)
 
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
 - [Trump’s allies turn on each other as president’s grip on Washington slips](21a741bb-3548-47b0-8753-bcb5710b305b.md) · *home*
@@ -61,3 +61,8 @@
 - [Wealth managers fail to beat ‘simple portfolio’ despite high fees](89e30b2e-b0bc-4c74-b493-c20d45ec110c.md) · *companies*
 - [FT People of the Year: Dario and Daniela Amodei](879ec638-f7ff-43f3-9409-ca734c639a0a.md) · *home*
 - [What’s in Burnham’s 10-year plan?](872b6dca-254b-4419-82b8-5507304642a2.md) · *world*
+- [Freshfields partners quit after leaked comments about Middle East](41436b6b-afee-41b8-9949-d3649164e2f7.md) · *home*
+- [JD Vance calls time on the ‘era of globalism’](a878faf3-84d3-47aa-9819-83034144e807.md) · *world*
+- [2026 was the most dangerous year for global shipping in decades](35a65714-950c-422a-9a33-9f1aad8889c9.md) · *home*
+- [Lenders’ festive truce spares Optimum a bankruptcy brawl](8a9908c1-7df3-413e-9463-c0df8b47e284.md) · *lex*
+- [Power 105.1 gets Yassified](6267afdf-f98c-45cc-9e6f-adc6c2bf4bd6.md) · *world*
