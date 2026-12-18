@@ -1,10 +1,42 @@
 # 2024-01-30
 
-6 articles · [January 2024](../README.md)
+38 articles · [January 2024](../README.md)
 
+- [Letter: How fin­an­cial ser­vices can stop deep­fake fraud scams](847456db-3040-470f-a02f-e95d4eadc499.md) · *ft*
+- [FT Crossword: Number 17,642](cca19761-a472-43b1-9bdd-df85c4521214.md) · *ft*
+- [Letter: EU par­lia­ment has more clout than West­min­ster](9b575c39-7b90-420b-bf49-d1799fb53f8d.md) · *ft*
+- [Letter: French farm­ers ‘don’t give a mon­key’s about far right’](6c454ccc-561a-4c20-8bf5-1cff6c69dd01.md) · *ft*
+- [The looming trade tensions over China’s subsidies](a5101a0d-a1bf-4591-82f1-4fd9a5fadbec.md) · *ft*
+- [China’s not so Evergrande](90b4f0a3-9824-43a8-969b-70b32cbed700.md) · *ft*
+- [Bulk commodities vessel owners face pressure to travel through Red Sea](8527cb03-e487-4da2-946a-638dce9d6036.md) · *ft*
+- [Can the UK afford to build better infrastructure?](9cc19ce5-fbdb-4285-80ac-498f01f97dfd.md) · *ft*
+- [Through the Lens — Latif Al Ani’s peerless photographs of ancient Iraq](8db181c2-a5a4-4995-8bdf-ce88f15b4367.md) · *ft*
+- [On, the sports shoe disrupter hotfooting it towards leisure](71936f89-433d-478a-9d04-157cb7a1a755.md) · *ft*
 - [Europe can still avoid the coming ‘green steel’ crunch](ffaae533-b555-4a40-8b77-d0dda278b874.md) · *lex*
+- [Business books: what to read this month](397db84e-ce4b-4a27-b026-df700eba8b6e.md) · *ft*
+- [How do I prepare for the future workplace?](992f648a-cf24-49b5-8240-92d4ef72d605.md) · *technology*
+- [Goldman’s succession tea leaves](5328704e-0052-40bd-86c0-723968642910.md) · *ft*
 - [The Magnificent 7 value trade](f9ea1055-da25-44b5-bb4d-3fc5447fcb0c.md) · *unhedged*
+- [Saudi Arabia ditches plan to raise oil production](136f89a8-f8d2-427e-a633-377104c837ea.md) · *markets*
+- [Diageo profits hit by ‘perfect storm’ in Latin America](bc1ce71a-642c-439f-b248-ef6e29bed151.md) · *ft*
+- [DUP deal to restore power-sharing still faces threats](c82a98af-bc18-4cdd-b0b9-b713d8a2208b.md) · *ft*
+- [Zurich’s sale of $20bn life insurance book to PE-backed group collapses](8593fb2a-50a8-444e-8929-617d60e44259.md) · *markets*
+- [Putin vs the West: At War TV review— world leaders offer candid reflections in BBC documentary](38c4928b-3d46-4240-ac42-ddd56145ae92.md) · *ft*
+- [IMF raises Russia growth outlook as war boosts economy](21a5be9c-afaa-495f-b7af-cf937093144d.md) · *ft*
+- [IMF warns Jeremy Hunt against tax cuts in call to shore up UK public finances](539038c3-2cc2-4023-b8d8-932b81be8f3a.md) · *ft*
 - [GAM’s hand-wave history of humankind](f02966c6-00c2-45bb-876c-62313ffecbce.md) · *alphaville*
+- [BGC settles lawsuit with ex-partner over alleged $35mn fraud](57fd2580-7361-4554-9df2-695e5ebf0cec.md) · *ft*
 - [Hopes rise of a break in Brazil’s IPO drought](5787e31b-8d5f-4c70-9014-5e9cc2ac45f6.md) · *equities*
+- [Meloni appeals directly to Orbán over shackling of Italian activist in Hungary](641000dd-a861-4021-b1f4-cc3415615fbe.md) · *ft*
+- [Like a Dragon: Infinite Wealth review — open-world yakuza epic revels in postmodern absurdity](09ecaddf-c6b9-412a-9c6b-8b3d935dcf8c.md) · *ft*
+- [France turns up heat on Brussels to address farmer protests](19e658a4-8757-49ce-8953-342203b0ae71.md) · *ft*
+- [I, sommelier](5df5d4b1-9a6c-4154-8154-72a6f8e6cb4e.md) · *ft*
 - [The unlikely projected recovery in UK births](bfa1e01e-7d55-4d14-b2bb-efd915bc0382.md) · *alphaville*
+- [Blossoms — the television sensation that’s gripping China](a32cb75b-121a-49fe-9fb7-fc01adfe357f.md) · *ft*
+- [Israeli commandos kill 3 Palestinians in West Bank hospital](543970da-7993-425b-a742-fb23bcd417e7.md) · *ft*
+- [Iran calls in UK ambassador over ‘murder for hire’ sanctions](718f4611-bd8e-47b6-8fd3-55afcc182042.md) · *ft*
+- [Rachel Reeves says Labour would not restore cap on bankers’ bonuses](e998703a-4285-4a3a-9c43-2f4bc16644e1.md) · *ft*
+- [Can Biden respond to Iran-backed attack without escalating the war?](a5b3ded7-6c10-4586-a263-d884c78ef592.md) · *ft*
 - [The “beach effect” and the benchmark](6ec06d80-c59b-40e9-b2c4-567b9cbc393a.md) · *alphaville*
+- [FirstFT: Judge blocks Elon Musk’s $55bn pay award](4dbfc3c2-39d5-464b-82a1-fb4c9975d569.md) · *martin-wolf*
+- [Transcript: How can I help a grieving colleague?](9f1f8795-0d9f-428b-8da6-08d99d61a04f.md) · *ft*

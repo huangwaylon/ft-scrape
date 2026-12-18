@@ -1,6 +1,6 @@
 # 2023-11-09
 
-158 articles · [November 2023](../README.md)
+161 articles · [November 2023](../README.md)
 
 - [Correction: Aleen Tran](2262a395-2397-4f5b-91fa-363b9b8ba363.md) · *ft*
 - [Scientists concerned that 2023 will be hottest year](bb4e9daa-e299-463b-a5f2-ed81ee518168.md) · *ft*
@@ -137,6 +137,7 @@
 - [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](31b9fe6a-6b28-4c34-9ead-aa880319e018.md) · *ft*
 - [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](383307d7-a03f-4c7f-8908-e3e10253343d.md) · *ft*
 - [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](40e154e2-c5b8-47a5-81fd-e5aa3047b5b4.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](4978165c-bef2-4aca-bb43-816a58ffce2d.md) · *ft*
 - [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](4fea1b47-68f4-4780-8153-d88e8043c5ed.md) · *ft*
 - [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](50860f95-9a46-42f6-99c2-aaab57ad568e.md) · *ft*
 - [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](67acb9f8-0cbd-4555-b276-3c30d88bca90.md) · *ft*
@@ -159,4 +160,6 @@
 - [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](db6ad662-3a78-48dd-86d2-630e57f348c4.md) · *ft*
 - [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](df7793ed-1265-48be-b010-e7af009fa5eb.md) · *ft*
 - [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](dfa850b7-0c9d-47a2-b3e8-c9f5128a4012.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](dfafaaa6-7ec7-4ec2-bdfa-5b2ed5581216.md) · *ft*
 - [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](f2545280-36d8-4f44-ba46-38d4a8b4a14d.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](f6138cc4-0d8b-4d1e-b9cd-efff1dcc562d.md) · *ft*

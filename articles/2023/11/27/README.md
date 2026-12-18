@@ -1,6 +1,6 @@
 # 2023-11-27
 
-147 articles · [November 2023](../README.md)
+153 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,585](a0b54bf2-5c40-42bb-8674-0d498cad8981.md) · *ft*
 - [House of Lords report calls for Bank of England reform after inflation failures](3c6cc2ff-e00b-4725-8454-2a18b042aeea.md) · *ft*
@@ -123,10 +123,16 @@
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](6921eb63-b158-4aa7-8f1b-6f2dbdcf3803.md) · *ft*
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](6aab79eb-073c-47b3-9c23-9112b951d17e.md) · *ft*
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](75756303-4f7d-4cfd-8dbb-a8384e89719b.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](7c1e3a00-8e87-4a9c-871e-566a1158cd4e.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](86583386-64b4-4896-a97e-542949ff6a18.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](86f7574a-fe51-4c2a-aad0-191fbac688c2.md) · *ft*
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](900b6f16-f59e-4c9c-a3ed-e18461e85798.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](93ee56f4-b767-44a4-a73b-5854f64e9716.md) · *ft*
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](9643925b-71da-4f12-a03b-d37156ac9ed4.md) · *ft*
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](9ac5d442-c3bd-464a-88d4-de6909e97006.md) · *ft*
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](a0349591-0fac-4d24-9539-56c814ea652a.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](a1e28f3e-93d4-4052-a3f9-32b89c17d09d.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](a4b85428-31c3-4ed3-9547-cf71feca8eda.md) · *ft*
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](aa3ad20b-6b14-4212-bc41-1fa80af66567.md) · *ft*
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](ac486ae9-d5c4-4bab-b05c-23048caa4c0b.md) · *ft*
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](ac8629a6-1ed1-4c13-9e34-88ce77b20952.md) · *ft*

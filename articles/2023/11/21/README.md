@@ -1,6 +1,6 @@
 # 2023-11-21
 
-156 articles · [November 2023](../README.md)
+157 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,580](faa099e9-6602-46ac-99d6-6e94aedd8169.md) · *ft*
 - [Letter: Holding women back is bad for an economy too](372e984b-ba3c-49e3-b3c5-c7b3e650cfff.md) · *ft*
@@ -140,6 +140,7 @@
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](89a8d27c-f8ef-497c-9f1b-7222f940eaf6.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](8e59cdb8-da14-4895-b830-36da068962d1.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](94a3df0d-5d1c-4f2d-b553-7f2de618e6c6.md) · *ft*
+- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](95bc3565-2518-42a0-bc67-16bf7e3b9735.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](96a96b57-4cae-4267-a92c-01cb70c36e92.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](985cf561-dede-44cf-9a5e-c1e861a1968b.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](9de87239-c100-409d-b5a8-4bd5235f896a.md) · *ft*

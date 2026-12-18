@@ -1,6 +1,6 @@
 # 2023-11-22
 
-225 articles · [November 2023](../README.md)
+228 articles · [November 2023](../README.md)
 
 - [Hong Kong food tech start-up challenges Japanese bento market](1d797962-f71b-4705-97b4-f5ee74aea714.md) · *technology*
 - [FT Crossword: Number 17,581](76740c56-cc5e-4f12-a3d3-4e3b57eed363.md) · *ft*
@@ -86,6 +86,7 @@
 - [Autumn Statement 2023: as it happened](8c602e79-4bdd-41d8-9e65-75143717a132.md) · *ft*
 - [Autumn Statement 2023: as it happened](8d795eab-17e2-44a0-8910-10846d865ece.md) · *ft*
 - [Autumn Statement 2023: as it happened](909d9151-86e9-4f68-9dc2-2e0649fc80ad.md) · *ft*
+- [Autumn Statement 2023: as it happened](9434ebd1-f5d5-4c32-b942-859ef5ccf07a.md) · *ft*
 - [Autumn Statement 2023: as it happened](96b2ef86-a28c-4722-8aa2-91ef0e4aeec3.md) · *ft*
 - [Autumn Statement 2023: as it happened](9a3a3f40-d6ad-4b52-aa9f-8eed90a26dfb.md) · *ft*
 - [Autumn Statement 2023: as it happened](9aac1197-2e42-46e3-936a-7da370e5f7f9.md) · *ft*
@@ -156,6 +157,7 @@
 - [Oil price falls as Opec+ postpones meeting](6d66d428-6f93-4b78-bb6e-6a0377614a2d.md) · *markets*
 - [Labour holds back from direct criticism of Autumn Statement](92515dcf-2ab4-4b30-9893-b600c81a0ad9.md) · *ft*
 - [UK halves EV sales forecast due to lower fuel costs and higher interest rates](4c2599bb-7521-4e2e-8340-0dce057228c2.md) · *ft*
+- [UK unfreezes housing benefits as homelessness soars](90ad5d02-ade1-4883-ad19-87a4e6d26d2b.md) · *ft*
 - [Enel: capital light strategy will help swerve borrowing trouble](9a4cc435-e81e-455b-82bd-f817237a5c61.md) · *lex*
 - [European Commission fines Rabobank €26.6mn over bond trading cartel](50b118b4-083a-4aaf-8d12-6c2c74eea288.md) · *markets*
 - [Autumn Statement 2023: Isas shake-up aims to boost retail investment](8f2b6fe7-4e64-4af0-a5ad-6863a55af0c3.md) · *ft*
@@ -173,6 +175,7 @@
 - [‘Deep corruption’ at centre of SFO Saudi bribery trial](792f6767-45d3-411e-a2f1-a83a391ad3b1.md) · *ft*
 - [Business groups welcome permanent UK tax break on capital investment](a272d55e-cf78-429b-9407-5af9f613be37.md) · *ft*
 - [Jeremy Hunt makes early move on tax as Tory poll slump continues](e357d913-1ad6-4f86-8c7a-6e69cde3ffa7.md) · *ft*
+- [Tories predict tax cuts signal early UK election](954cbedc-4ba7-42c3-a00c-2c2a0120f568.md) · *ft*
 - [Town hall pension schemes to be asked to double riskier asset allocations](6ecb99d4-0503-4352-a385-72e9fe8335d4.md) · *ft*
 - [Argentina’s Javier Milei faces airline privatisation backlash](86b1cf94-ac3f-4b6c-b145-d8125aaf74fc.md) · *ft*
 - [AI and quantum research at centre of UK science and tech announcements](bdd127e4-0b6e-4047-b038-74c1324d8073.md) · *technology*

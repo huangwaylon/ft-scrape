@@ -1,6 +1,6 @@
 # 2023-11-08
 
-170 articles · [November 2023](../README.md)
+173 articles · [November 2023](../README.md)
 
 - [Charles III announces his government's plans](f3489cfa-d0cf-448f-b436-d5e873373ab3.md) · *ft*
 - [Correction: Vivendi](7ef5df8d-32df-4643-84d5-7dc5b8cf4c1b.md) · *ft*
@@ -44,6 +44,7 @@
 - [Carlyle finds a new cost-cutting target — itself](a6eaa361-a387-4d40-b91c-1481ba81ae2e.md) · *markets*
 - [Israel plans for ‘indefinite’ grip over Gaza](705db888-7bc5-477f-9c62-9325e7580df9.md) · *ft*
 - [‘Hot mess’ as Earth heads for warmest year on record in 2023](3ea3a692-dc36-4748-b3c3-d0c8bba5b86f.md) · *ft*
+- [Will the union ‘renaissance’ last?](aa347d26-23af-4c0d-bff4-4d5bbd5d7de2.md) · *ft*
 - [Soaring wage growth risks blunting eastern Europe’s edge, IMF warns](fd88d374-ebd7-4905-b822-d40ad59d52d6.md) · *ft*
 - [PwC Australia cuts more than 300 jobs after tax scandal](71eef3da-2223-439b-96dc-12919f31c669.md) · *ft*
 - [The crypto ATM business is somehow still booming](e627c64f-fe63-4963-8ed4-e58f25cbd32b.md) · *alphaville* (markets)
@@ -77,6 +78,7 @@
 - [Will big bets on critical minerals pay off?](2c4f9bdb-eead-47ad-b2b4-79729aaab035.md) · *markets*
 - [Offshoring the euro: London calling?](1396607d-c612-46ad-bee3-3d7c0c4c07bd.md) · *alphaville* (markets)
 - [Jeremy Hunt rejects calls for £1bn for NHS in England to cover strike costs](ee4c126a-55af-4ae9-9c82-a84ca92f45b6.md) · *ft*
+- [Mirror publisher Reach to cut 450 jobs after Meta pulls back from news](b7736860-145d-4377-ad4b-a23b0d74e35b.md) · *technology*
 - [Polish truckers block Ukraine border crossings](2ef45291-e879-4ad6-b373-abf94ce3935e.md) · *ft*
 - [Crédit Agricole warns of slowdown in mortgage demand in France](cbf2067c-7457-48a1-b216-8634e13d0c50.md) · *ft*
 - [Big hedge funds pay ‘silly’ money, says founder of Europe’s largest manager](94422a16-5e9c-4f67-bb63-c8879c2da5c4.md) · *markets*
@@ -114,6 +116,7 @@
 - [Robinhood: bitcoin price rally is no salve for trading woes](2b6af98d-e559-461b-96c6-ec34bf2e2c28.md) · *markets* (lex)
 - [Ex-top UK civil servant urged Boris Johnson to sack Matt Hancock, Covid inquiry hears](0d5be5a7-d531-494e-b0cb-9805cbc6b79f.md) · *ft*
 - [The coming wave of business bankruptcies](4fcf174e-deb6-48b0-aff7-f155a0aeb385.md) · *ft-view*
+- [US calls for Palestinian Authority to run Gaza and West Bank after the war with Hamas](c31751d4-33d5-4380-aade-82105aaf587d.md) · *ft*
 - [Can things get worse for banks?](f4adeb80-28cb-4428-a26e-5608466c6359.md) · *alphaville*
 - [Michael Gove asks Treasury for £50mn to counter radical ideologies in UK](c8b798a8-b4c7-4200-af95-c71ace680416.md) · *ft*
 - [HMRC faces rising demand as more savers are forced into tax net](e008e5de-1a0a-4347-8b09-fb173d9564a1.md) · *ft*

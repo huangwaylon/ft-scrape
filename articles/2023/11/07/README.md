@@ -1,7 +1,8 @@
 # 2023-11-07
 
-170 articles · [November 2023](../README.md)
+176 articles · [November 2023](../README.md)
 
+- [Correction: Japanese net private purchases of foreign bonds](d02028c0-8353-459e-bca4-757ab14e1876.md) · *ft*
 - [FT Crossword: Number 17,568](cd2c72aa-88ee-46e9-b694-56100e3839ca.md) · *ft*
 - [Letter: Don’t judge ESG through the invest­ment lens](1350ffd0-4d55-49f9-8921-a63caf214c16.md) · *ft*
 - [Letter: Bide­nom­ics works for US, not for smal­ler eco­nom­ies](677cecfc-140a-4eab-9d8e-7dd084823d0e.md) · *ft*
@@ -24,6 +25,7 @@
 - [Will you marry me? (Warning: comes with a risk of social contagion)](e398a5a5-59ac-40ad-825c-fffd8c4c824f.md) · *ft*
 - [California hustles to attract foreign investors’ money](af1f7001-99a9-4c04-b62b-5841af2752da.md) · *ft*
 - [Is your scent in ‘beast mode’ yet?](45936599-4abd-48e3-be87-c951f8443bab.md) · *ft*
+- [Local leaders seek to reverse 40 years of UK bus privatisation](dd36a27b-0cc1-4f76-83f4-842be98537bf.md) · *ft*
 - [LG branches out from TVs and dishwashers to launch AI-run ETF](bb4004e2-05bb-4d2e-836d-44581bd22fd3.md) · *markets* (technology)
 - [Biden’s flagship acts trigger subsidy wars](7e05161e-c773-486b-86b9-4b22c3779e0d.md) · *technology*
 - [Bob Iger faces India dilemma as Disney weighs options for Star](391cd557-f4c2-4ffc-96bb-bc2f35bd717e.md) · *ft*
@@ -70,6 +72,7 @@
 - [Saudi Aramco profits exceed expectations on back of buoyed oil price](afb21403-b680-488d-90bb-f2ae37c06bc0.md) · *markets*
 - [Revenue at Primark owner ABF boosted by inflation-driven higher prices](bf15cdea-9379-4c03-9536-a9ae3d057676.md) · *ft*
 - [King’s Speech begins countdown to next UK general election](9c743fb7-4a6d-4442-8f1e-6c2cfa5b6b34.md) · *ft*
+- [Private debt is out of control](fb9e4fbd-3a10-40fd-9c12-14d5ac181168.md) · *alphaville* (markets)
 - [Olaf Scholz hails Germany’s ‘historic’ clampdown on illegal immigration](8e0a26c3-db37-4386-be49-de65830225b7.md) · *ft*
 - [King’s Speech: a guide to the UK’s new legislative programme](95b9ccd3-d38b-4ea9-8fd8-42da60819cbc.md) · *ft*
 - [‘We compete with everybody’: French AI start-up Mistral takes on Silicon Valley](387eeeab-1f95-4e3b-9217-6f69aeeb5399.md) · *technology*
@@ -158,14 +161,17 @@
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](a71c6b08-8a50-4114-a821-b8e3bac8519d.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](a7a3e461-d65d-422e-bd14-caceb73af2e8.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](a9645892-f9d1-4ce5-900c-c95836ced22f.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](aac7658b-2704-490c-9b3a-ce5df3417a0c.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](acf7acce-a3a8-4cd9-9440-889171e98535.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](af6f8913-57ea-41c5-bb51-1abca3a60c23.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](bbeeee23-6456-4055-9cf4-844178d835ef.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](bcf4cad3-1819-4f29-8f4a-c9228c1302fd.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](c9d76b1f-4f2a-4073-a6ff-48690db32302.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](ce81731e-3301-449d-9535-2282adaba070.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](d60e33b3-d929-4ba0-90f3-76795cb06ae0.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](d7ac0b35-e422-4afe-a9fe-ff498ba5ecf0.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](da2f89af-0466-4418-9103-fad08b42eb82.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](dc0ba5d5-dcea-4a6f-b39e-08518ef95508.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](e1866ec8-aedf-4fe8-9aaa-72dc4a50595c.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](e2f370a5-5943-4e14-8931-779a3617c889.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](f79c2871-b1bb-45ef-a7f5-5f1350f5d111.md) · *ft*

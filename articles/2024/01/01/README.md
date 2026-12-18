@@ -1,6 +1,6 @@
 # 2024-01-01
 
-54 articles · [January 2024](../README.md)
+56 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,617](bd49827b-b91d-43e9-b84b-6f018d68fc61.md) · *ft*
 - [China’s first homegrown cruise ship sails from Shanghai](7413833e-d4f2-4f47-beb7-5f34ee4b80c4.md) · *ft*
@@ -53,6 +53,8 @@
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](a4388d51-fbd6-4ba4-95c1-501be508447e.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](bba79070-763c-4b7e-8cab-47efc510678d.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](c9a537a2-0429-4f04-89e5-48725461a94c.md) · *ft*
+- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](d1b99ffe-99af-4c62-8f53-b0d7e6162519.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](d2203f81-bcf1-4d94-8c63-70dd62651e0a.md) · *ft*
+- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](e80ff91e-543e-42b7-a92a-ea5478cdab96.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](f330820c-19d7-473d-a4c0-c87e1e7d5a6f.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](f97d0656-cbe4-4ec7-83fa-889cc99add7d.md) · *ft*

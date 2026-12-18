@@ -1,6 +1,6 @@
 # 2024-01-02
 
-59 articles · [January 2024](../README.md)
+75 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,618](09de6a58-d72c-4967-9791-cd40286c7cc4.md) · *ft*
 - [China’s ‘dinosaur’ state-owned enterprises make a green pivot](7c9dcd6c-79dc-48da-9255-c40b15b48af8.md) · *technology*
@@ -9,24 +9,30 @@
 - [Letter: US university trustees shouldn’t act as a politburo](0452bb01-9c14-440c-b5a6-3905b3b76f38.md) · *ft*
 - [FT economists survey: ‘anaemic’ economy needs ‘investment, investment, investment’](0b0802b2-aa4a-4d74-91ea-a97fb7f9fafb.md) · *ft*
 - [Letter: Thames Water’s achieve­ments deserve a bet­ter hear­ing](673b64e6-c9b0-4cba-a379-e0c486e33df4.md) · *ft*
+- [UK economy will enter ‘grey gloom’ until polling day, economists say](d3d13d69-d21f-4c1c-bbb7-853d2e9b2081.md) · *ft*
 - [Neon still has a hold on the hearts of Hongkongers](c9269374-a659-4dc8-a74e-c290af70c258.md) · *ft*
 - [Japan earthquake death toll rises to 55 as military joins relief effort](da0bc794-5c4b-4aba-9f20-123943384728.md) · *ft*
 - [Inside the crisis at Alibaba: how China’s best-known tech group lost its way](040e9afc-2947-4e75-a229-14a8a82bd1eb.md) · *technology*
 - [Can technology’s ‘zoomers’ outrun the ‘doomers’?](2fbd7356-58f9-4b24-bced-e3e6eff724c4.md) · *technology*
 - [Markets, elections and AI in 2024](64eb62ae-da4f-4655-8b30-f45ce0ed3356.md) · *ft*
+- [Credit Card Clinic: How to get on top of your debts in 2024](939fe372-c9a2-4505-9ced-0d44d86cd75a.md) · *ft*
 - [Private equity groups hunt for new exit strategies as cash piles up](079ccde6-3c3d-4791-953b-6e3e8203ef12.md) · *markets*
 - [Ukraine’s gas storage helps Europe avert further energy crises](d02a5c8e-8406-40e5-91a4-a58fb4dd1565.md) · *markets*
 - [South Africa’s opposition splinters in battle against ANC](f1f70d65-7198-4601-aeec-9912771fbafa.md) · *ft*
 - [Talent shortfall limits funds’ ability to sell wealthy clients on ‘alts’](00655990-8f9a-4d99-9cd7-5e9a9ef1fb8b.md) · *markets*
+- [My war on cellulite](c76c719f-5b8c-46d6-9a8a-8547ee535cc8.md) · *ft*
 - [China’s advanced machine tool exports to Russia soar after Ukraine invasion](d16c688d-9579-4f1d-a84f-ca29ca2f0bc0.md) · *technology*
+- [Five big finance questions for 2024](b5b56288-2ccf-4652-93d8-cc1cf987f935.md) · *markets*
 - [Adani stocks regain half of losses from Hindenburg report fallout](60205ec6-2798-4085-a4f1-0f162b624ed7.md) · *equities*
 - [Transcript: How to get on top of your debts in 2024](4ae3ede8-6cb6-471a-9571-780a91b22202.md) · *ft*
 - [South Korean opposition leader stabbed](07ff559e-992f-41c6-b567-0103079d6471.md) · *ft*
 - [FTAV’s HNY further reading](57888fd0-cd18-407a-9efb-c6452069b014.md) · *alphaville*
 - [Scrutinising the UK’s new ‘match fit’ listing rule book](29da6ddd-16e7-46da-b45f-79531bfce644.md) · *alphaville* (markets, equities)
+- [Iberdrola calls off $8.3bn acquisition of US power utility PNM Resources](af9ba360-58c7-4d9d-9cd6-78ebd073b11b.md) · *ft*
 - [Vanguard and rivals gain ground on BlackRock in US ETF market](dbfae50f-8e42-4eca-8754-bb1183613e52.md) · *markets*
 - [Best of FT Money 2023](929bf1f7-902b-4054-b583-4eb0872f145a.md) · *ft*
 - [Russia pounds Ukraine in new year’s second massive air strike](1e5589f6-2f49-473e-9012-c638e547be64.md) · *ft*
+- [If Fed calls time on rate rises, how far will it go?](fc73d95c-de5f-464c-84e6-0beec09424d4.md) · *ft*
 - [Putting the democratic crisis into perspective](05121d84-4c22-4959-9444-a878d7ff57d3.md) · *ft*
 - [BT misses deadline on Huawei equipment ban](54d46cf2-5e24-49d4-9939-63a564c27ca6.md) · *technology*
 - [Mike Mayo ❤️ Citi](d4171b8a-3432-42ae-9b13-a733b887bdcd.md) · *alphaville*
@@ -40,24 +46,34 @@
 - [Wall Street’s new year hangover sends Big Tech stocks lower](2c44f6ee-93d8-44fa-8d2f-dd9fa6d3120a.md) · *equities*
 - [One-quarter of UK buy now, pay later users hit by late repayment fees](1f10d0ad-bb56-4178-9ee2-510a85cd623d.md) · *ft*
 - [Chevron warns ‘harsh’ California policies harm earnings and investment](d7ea84a6-5c73-4d96-95ee-bc721d7387bc.md) · *markets*
+- [Harvard University president Claudine Gay steps down](a546f8cf-3050-46e4-a1f7-2943d354db3d.md) · *ft*
 - [FirstFT: US companies dive into convertible debt](c4598fda-9a18-426d-99d7-9f55acafa03b.md) · *ft*
 - [US EV clampdown will mean shake-up for Asia’s battery makers](470ca89d-3adb-4c98-9532-de3962ea12b5.md) · *lex*
+- [Best of: How to be more productive at work](bd9f157b-5434-4c03-820b-bda381b48744.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](08da8373-28ba-4553-9363-47dc11f95351.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](0916cad9-2f85-42db-8b36-bccf60fc207a.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](165806bc-c9b9-4928-a2b8-5fe5051f83e9.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](25b79f61-7e98-4692-9f27-3b92fd094eca.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](320bd3ff-8055-4369-860c-b90ec26600b6.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](38449bf7-dcc2-4490-8403-f065eea8dce2.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](4cb7e00c-dfb9-40ae-a00c-084b6c0b4c3b.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](58b1167d-5b35-43c7-9df7-63302e3e8d55.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](684b1b65-de6b-4e0e-ab0d-294760cbb582.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](6de3da0e-4d59-4193-a7e2-c5e45b8cc541.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](6fa51ceb-0088-4c2d-89f8-2eca743a1ee0.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](774e2960-ce4c-4fae-8bce-cb0b493be616.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](873efef2-1697-42a7-ae71-2c78c0a51d14.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](8af717f4-4cee-4fbc-97e2-5ac6649d6b1d.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](8c3a45a3-2ea7-4090-b377-1ac4c0eb2501.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](8cbe376c-28e6-4be0-90e4-43084d9d162f.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](8ec5b45b-fe0b-453e-89e8-bf27e816c042.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](948ae724-f017-41ab-ae6c-e40e2343988d.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](a17370e1-f4c7-4d0c-946c-2037fdd7a0ca.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](a46b9eb2-9771-4df5-8112-ddfb977b6bf9.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](ae2e163a-2547-45d7-848e-e1ca935dd512.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](af13d8de-7b71-4b8d-b3d7-4f767ea0bedf.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](bae78b07-03c9-4051-ada8-f74e8b7ae3bd.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](cc68ebcf-f45d-4045-ae84-5523bc970b39.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](d8557a88-931f-44e2-8d25-6affc1bac482.md) · *ft*
+- [Transcript: Best of — How to be more productive at work](9e752da9-e65a-4af7-995b-2ea707433c87.md) · *ft*
+- [US prosecutors allege senator Bob Menendez took bribes to help Qatar](cb69c9b1-774d-442c-97a1-00057f4e98a9.md) · *ft*

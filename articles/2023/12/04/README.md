@@ -1,6 +1,6 @@
 # 2023-12-04
 
-142 articles · [December 2023](../README.md)
+150 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,591](db235319-7b08-4902-805f-0003bd7343b2.md) · *ft*
 - [Toyota explores UK investments after hybrid ban postponed](a6c12222-559e-4152-b404-a663c5392471.md) · *ft*
@@ -109,15 +109,21 @@
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](03134489-c396-4c2b-ad62-19569de6aa03.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](1229db2e-741b-45fe-8cd8-9e9cad164f2f.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](13d1b5cc-5ad7-467e-a405-5d827de9fe6a.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](151b8286-ed2e-4776-af67-4b024d6ddbca.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](170e0773-66e8-4279-805c-26561a29b118.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](1cb89b76-7906-4067-b751-1f502e1fb447.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](27f5288b-1723-43d9-a933-6a8fc4021213.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](282053a7-7723-4707-aea1-06b1222687ba.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](34a565f4-ff76-4a9e-949d-aa3171478138.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](3daf9658-dc06-43cc-a3fc-7db1162c9fc5.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](3ee8b9cf-36cb-4b2d-b441-4e50659149e7.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](4297f84d-decf-457b-bfdc-0b63d115c74d.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](5348277a-a983-477f-a4e8-ad54e97f3376.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](58a0bb71-19df-4a4e-a450-a8640121377d.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](59a43966-e301-4d17-a1ac-ed6ca066550f.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](5a664446-083e-407d-816b-30e8ed4d1534.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](5b08cf6d-04fa-403a-84a6-31ca00cc0bd1.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](6339b6b0-64d4-4c2a-bfda-947e0cf3c3c7.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](64649f9f-8e0b-4390-bdf3-760f9b18d1e5.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](65c2d9bd-3d06-445c-acd6-1097cd479280.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](670ef712-6f11-4feb-b1dc-f3201d3ffe35.md) · *ft*
@@ -136,7 +142,9 @@
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](b654537a-90fd-46fc-a4cd-4d92ef97e15c.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](bbd4aec8-ab8e-48cf-86a3-6758a8358695.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](c61bfae4-fa2c-40b1-aa22-3bf2bc7ebe74.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](d251ea31-810a-4bec-a740-b240065f1c36.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](d2f2af7a-c4f2-4a38-b504-1f64a6d9096d.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](d3bc3f68-4276-4019-8d40-1eb122b1a3ff.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](e2e810b7-d2b2-4906-8ec1-4ff9338e4300.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](e37554f2-fa56-4cf3-adef-ea036a8d5057.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](ec65a79b-80c9-4af8-80a7-e9a6c5c3f9da.md) · *ft*

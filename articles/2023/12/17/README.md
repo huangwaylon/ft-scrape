@@ -1,21 +1,29 @@
 # 2023-12-17
 
-68 articles · [December 2023](../README.md)
+82 articles · [December 2023](../README.md)
 
 - [Sunday Number 25: US Puzzle](bc55e113-7539-4c9c-ba38-18d176018a58.md) · *ft*
+- [Bank of Japan expected to stick with negative interest rates](550d3400-9ba6-477a-99ba-77db3a83e196.md) · *markets*
 - [Sky makes £5bn bet on its future in sports battle for the UK’s living room](4c08392d-e38a-4a0d-a4e9-4edc4958af45.md) · *technology*
 - [Farmers’ leader slams post-Brexit agricultural policy](8dc3115e-6b95-47db-b188-d43a6528110e.md) · *ft*
+- [House museums #47: Schindler House](0389e81d-9452-4f5f-9c64-7bf72518ce2f.md) · *ft*
+- [National Grid drops Beijing-backed supplier over UK power network fears](0a9887be-87df-4dcc-bdf5-38ee31cfe6b8.md) · *technology*
 - [‘Ukraine fatigue’ is a problem of western leaders’ own making](dcc28873-b462-4382-8bc7-08d7557deb4e.md) · *ft*
 - [Food producers turn to greener fertilisers to reduce carbon footprints](a3288fe8-a8f6-4f7a-8c9b-3c680b8f6cad.md) · *ft*
+- [The perils of mangling a name](aa5316f0-bfa6-4d27-bef1-f02a0c9cf29a.md) · *ft*
 - [China’s biggest nickel producer to list battery unit in Hong Kong](40697619-a6a6-4a5e-8e61-9ddd7de0d1ed.md) · *markets*
 - [Jim Chanos turns bullish on US gambling thanks to America’s ‘bad bettors’](537bc62e-500b-4316-89db-594590a56d4a.md) · *ft*
 - [Madman or pragmatist? Milei’s sudden transformation has Argentines puzzled](8588269b-588e-4a66-bb1f-00d9d0d66504.md) · *ft*
 - [Investors ditch notion that interest rates will stay ‘higher for longer’](5ce5a5a6-8788-4928-a9ee-cc828b0298fb.md) · *markets* (equities)
 - [From cold water swimming to bison grilling: how CEOs spend Christmas](f29ff474-2284-4998-8009-9e5c83068f59.md) · *ft*
+- [Congo’s election: a chance to finally meet its economic potential?](2781543f-8099-4275-914b-b798db3e69f2.md) · *ft*
 - [Ryanair boss Michael O’Leary on course for €100mn bonus](5294ac4a-0ac5-4992-bdbd-09e49dabd701.md) · *ft*
 - [Four fabulous new hotel bars to toast the new year in](1b77980d-b11d-456c-b4a6-a21e7853e077.md) · *ft*
 - [GSK on hunt for drug deals in China](fbeb83e5-1880-4a9a-92fe-f57032760338.md) · *ft*
 - [Burnout: pastoral flair reduces mass stress at Christmas](076d53bb-de7d-4b37-b4d5-762b99da610f.md) · *lex*
+- [US concern over Mexico attracting Chinese electric vehicle factories](fbd270d1-c688-4300-bd4e-f1eee1869196.md) · *ft*
+- [Rishi Sunak vows to work with Italy to review asylum rules](9cadd743-ad2a-47c0-b58b-d3a3bc935d88.md) · *ft*
+- [When will the Bank of Japan end negative interest rates?](8db18239-5601-44cb-88b7-e04746085b70.md) · *ft*
 - [New homelessness bill should not be more punitive than 19th-century one](26d35ae2-c4a5-4a7b-824e-691e8af8c724.md) · *ft*
 - [UK FCA rules out extension of post-Brexit licensing regime](77bded70-0056-430f-b177-ea80f5632e45.md) · *markets*
 - [Benjamin Netanyahu’s failing leadership](cdaebb8e-99b9-4307-84eb-494b1bb05af4.md) · *ft-view*
@@ -32,14 +40,17 @@
 - [FirstFT: Hong Kong media mogul Jimmy Lai goes on trial](d59e3852-f31e-410c-8d74-3cd6b313f045.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](00f663e3-2856-4914-80e3-8b8b87c92e32.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](0451e194-39ba-4702-96cb-93e0137cdbc9.md) · *ft*
+- [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](047eeff1-0829-4afb-a691-8ead317a6b73.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](0a0d393e-2a71-4863-940c-873e530a2498.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](0c14f9c4-e65c-4201-b1e6-088fc4d728b2.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](1078e547-8e4e-4be7-9043-cbe8b27a1a38.md) · *ft*
+- [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](163bc543-488a-4323-90ee-d05f82b6e750.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](1650e89b-14b2-4fe3-9d75-3a7eec00c662.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](1a600159-616e-4506-bf6f-e28a58b4cf18.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](2cf472fb-7a12-4692-93f9-fada2da2fe19.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](306deb48-407b-4adc-879a-44e15a6eabc4.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](33cd5ed5-155c-4192-97e4-5ebcebe07ab2.md) · *ft*
+- [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](33f58187-baa9-455b-8bbd-6903d3e8a4bb.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](36c58b40-ddbc-4474-99bf-77a1391f8055.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](374090c8-0078-405c-baaf-77f0bcffe7a1.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](3fa6fb38-49e3-4fdc-ace4-90094ab6a0e3.md) · *ft*
@@ -51,10 +62,13 @@
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](5f3d3dfc-8cbd-4020-a98e-3ea355620c1b.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](6211ce42-5207-4103-87b8-c7ede55a6056.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](6582bce5-22c4-4ace-89d2-ed930bc532e2.md) · *ft*
+- [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](697bb5f1-eaa8-4ca8-b0dc-1407476bd978.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](6b33568b-0522-4b24-be4b-b738dc1895fe.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](6c32c347-93d0-4a12-890c-873c58711b47.md) · *ft*
+- [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](6e3a35e9-4654-43e1-979b-0c7acda83c9c.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](7d6deacb-940a-46c4-b601-46ea1c951221.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](802f8691-505b-4fcb-b515-04d13c7c2ef5.md) · *ft*
+- [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](827400e4-1023-4d19-85a1-73aa0844e64c.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](87a918be-7012-45de-87d9-e1a0259f84ae.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](8b53fd2d-2476-4dd2-bc7a-409e94c0484d.md) · *ft*
 - [News updates from December 18: Apple halts US Watch sales, US boosts Red Sea shipping security](a20bdd49-dc6e-40d8-b1f6-9a8fbdcfac3c.md) · *ft*

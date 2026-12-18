@@ -1,6 +1,6 @@
 # 2023-11-20
 
-157 articles · [November 2023](../README.md)
+158 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,579](c1035454-e301-407d-b624-9d77ceedee8e.md) · *ft*
 - [Correction: Marex](fd0f593f-df26-467c-9014-2e22000a1f16.md) · *ft*
@@ -155,6 +155,7 @@
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](dccd79b3-d30c-4cd6-bdc3-c65873cfd8d2.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](dee1b301-c759-473e-a984-26efc9681864.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](e91a606c-e2cd-437c-9b05-205b80e96561.md) · *ft*
+- [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](ea93e4cf-364f-4fe1-934e-116e79489c44.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](f54b0776-98d4-4eb2-b877-1b4bc7118389.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](f943af39-cef6-4ea3-9743-f3cdd664474d.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](fe0421fd-463a-43a6-8283-780093723c94.md) · *ft*

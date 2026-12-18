@@ -1,10 +1,59 @@
 # 2024-01-29
 
-6 articles · [January 2024](../README.md)
+55 articles · [January 2024](../README.md)
 
+- [Letter: Vowel-less in Aber­deen](beef161b-a7df-482f-91c6-cee13e4549dc.md) · *ft*
+- [Letter: Pre­dict­ive power of AI has big implic­a­tions for soci­ety](0380a963-9c19-473a-b049-5452dddb82fe.md) · *ft*
+- [Letter: Here’s how the UK can con­trib­ute to global health](97e213fe-ba0d-4aa3-814c-bb7e384dba03.md) · *ft*
+- [Letter: Eng­lish devol­u­tion to cit­ies and regions must be bolder](a602bc73-ea71-42d4-99c9-4bc48d7df308.md) · *ft*
+- [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](5a9fdf70-b9fd-4b54-b07e-15a3ec8498f2.md) · *ft*
+- [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](61f9361b-df3c-4e84-bc2e-8855057eb597.md) · *ft*
+- [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](6907b50b-0f0e-48a3-b557-6b5cf3d971cf.md) · *ft*
+- [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](6fcdc3c5-0dfc-48ae-833b-71bddbe8f154.md) · *ft*
+- [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](831f3db4-93b3-4ac7-bd95-6dd5ee2d1127.md) · *ft*
+- [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](8975b495-7ed4-46bb-9637-b0c931fd144d.md) · *ft*
+- [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](94ba1a85-2185-4e7a-941d-bc676ae8a8a5.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](cf9fc72e-0f9a-4a9c-be1d-49476f4c2b28.md) · *equities*
+- [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](f410f98f-1770-4268-8714-8c999e94426e.md) · *ft*
+- [Geography class: UK measles outbreak reveals need to boost child vaccine uptake](2ad7d218-1afe-4a1e-bdda-22b7b285311a.md) · *ft*
+- [Psychology class: AI-designed drug to enter human clinical trial for first time](49549d7f-3446-44d6-8bc2-acc2bd2a61aa.md) · *ft*
+- [US High School Economics class: Are economists selfish? Not according to Monopoly](9d4bfe35-27d0-463c-9ce7-2973a2007b53.md) · *ft*
+- [New Brexit border rules will hit UK supply chains, food industry warns](6d83c96b-109f-4d6c-a7f9-57626a135bd8.md) · *ft*
+- [Facts or feelings? Managers need both](81656cf9-c916-42a6-89d8-aed7910a7ebb.md) · *ft*
+- [EU climate chief rebuts business fears that green policies hit competitiveness](a5c5b266-788a-4f2f-a5b2-5e27e54e3855.md) · *ft*
+- [Tim Hayward’s case for gluttony](a73c1043-dedf-4cf0-87c2-02684144f5e2.md) · *ft*
+- [Slash and brn](77cff583-bfb1-4a26-a537-54399fd4bcb1.md) · *markets*
+- [Rishi Sunak’s smoking and vaping ban will pass and endure despite rightwing rebellion](a2f48926-c215-4df4-b236-d4e6cd1b7ba5.md) · *ft*
 - [Evergrande is the teetering domino that can topple its real estate peers](36e34a3a-6d6a-4761-933a-b4c6ecff95fa.md) · *lex*
+- [Tech transition ‘is going to happen’ despite ‘smart city’ scepticism](85fcd407-da53-4afa-b134-1ed41e4f9fc3.md) · *ft*
+- [How to make green incentives pay](6528d452-1082-4e4d-8729-132a5c9a425c.md) · *markets*
+- [How Brussels can precision-tune its instruments of trade conflict](12acbefd-ad62-4a2f-a14c-53a00002efb0.md) · *ft*
+- [What’s ticking at LVMH Watch Week?](72b2beb1-93e8-4864-8eee-8c6cf3042a26.md) · *ft*
+- [Three reasons why we may be about to see a Biden bump](5d2e80b8-9321-4ef9-a8fb-c9c06e03e911.md) · *ft*
+- [Berlin’s KaDeWe store files for insolvency as Signa empire crumbles](830ca0df-b3a8-4a67-afa0-35818e818ec9.md) · *ft*
 - [BP unlikely to swing away from renewables despite activist campaign](0a0ea29e-79bb-45ab-809c-0937a3b66d1d.md) · *lex*
 - [Betting group Flutter proposes moving listing from UK to New York](a8418b68-8dba-4fdd-aa6f-194b2020031f.md) · *equities*
+- [Renault cancels planned IPO of EV unit Ampere](32fbdb6e-bbee-4a6d-9704-a2b610e2cd44.md) · *markets*
+- [South Korea’s birth rate has become a national emergency](444a637b-9712-475b-8c14-9b147f4ff244.md) · *ft*
 - [And the winner is . . .](eee09bf5-e797-4311-8145-e5e8003d2632.md) · *alphaville*
 - [The many cautionary tales in China Evergrande’s demise](aff2f3ca-fbee-46f8-93ef-34ae1b330eb9.md) · *ft-view*
+- [Albanian top court approves migrant deal with Italy](3a0b7eca-482f-4b71-b629-d23d921714e2.md) · *ft*
+- [Holcim US spin-off attempts to lay foundation for boosting valuation](71293bea-9b46-40ce-af1f-ba45e3d9066b.md) · *lex*
+- [Delivery Hero exits Deliveroo as takeaway demand wanes](64316ac2-93cb-4a4e-a02f-e85f7c5a539f.md) · *technology*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](567db421-b663-4824-8bc5-ff5bbb623120.md) · *ft*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](60d04f57-b45e-4da5-b67b-35179b65d8f2.md) · *ft*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](6facfc73-dc80-4606-86ff-ea92c78a2168.md) · *ft*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](7043f2b7-b658-40fd-9b13-f71e40c345c0.md) · *ft*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](796b2a2c-f9ca-4c1f-ae61-f7a5ef66f307.md) · *ft*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](7ba7e76d-d6cf-4b73-a137-6fdcb30b2f32.md) · *ft*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](809d0bdb-bae1-4f22-89e1-76d5c9423f23.md) · *ft*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](84365f46-2147-4688-bde3-b4a3f96a0b5b.md) · *ft*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](8a96fa65-abb9-4cac-9ee1-b9d6e2e522b0.md) · *ft*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](90b64f4d-ad62-4df1-9fc5-f4de121c68da.md) · *ft*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](b9120a20-cb63-4a68-a613-035f467f27f5.md) · *ft*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](bee04e74-24f2-4203-9751-262fba8f42e4.md) · *ft*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](cd69bfce-e469-49c7-a5b8-ea1719fc927e.md) · *ft*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](da66cb5c-50b7-4d4a-8824-2227a3627c30.md) · *ft*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](f6516e2f-4354-4058-8426-7b24ee39a68b.md) · *ft*
+- [News updates from January 30: Microsoft posts record revenue, Eurozone economy stagnates in Q4](f811d6c9-62b8-4dfd-8b2b-e27fa84418f6.md) · *ft*
+- [N Ireland executive could return this weekend after DUP agrees landmark deal](ba63d7b1-057b-4046-8138-e31a99684409.md) · *ft*

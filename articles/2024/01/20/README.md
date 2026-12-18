@@ -1,12 +1,23 @@
 # 2024-01-20
 
-8 articles · [January 2024](../README.md)
+19 articles · [January 2024](../README.md)
 
+- [The Meadow is a temple to salt in Portland](0646e09d-c929-4087-baa7-f8a54562ae8d.md) · *ft*
 - [How does age affect creativity?](0f4b5e70-2cf9-41a9-8085-2093c64fcf79.md) · *ft*
+- [Literary editor Alexandra Pringle: ‘I live on a houseboat. The river sings to me’](64be8d6a-3da9-4c02-bf95-d7c5b830f798.md) · *ft*
+- [Don’t be tricked by ‘The Traitors’](b6803daa-6200-498a-8437-0aa111c78f2d.md) · *ft*
+- [Europe’s food delivery apps are beginning to serve up a profit](8baa3a19-8b26-4ce4-9a63-c30c24a54fc7.md) · *lex*
+- [Soeur brings French style to London](2e3494c4-0198-4461-a741-1b72b6418cd2.md) · *ft*
+- [Overheard in the newsroom: the show must go on](7f7e95fe-6d97-43b7-8e78-7fb5e24d9ed1.md) · *ft*
 - [The nitty gritty of navvy gravvy: how to use slang in politics](26fa668f-4a51-47ec-9ab7-344c27f94e60.md) · *ft*
 - [Artist Frank Auerbach: ‘I was working at the very edge of my powers’](d3954375-6f6a-4ef9-856e-ffc761454406.md) · *ft*
+- [A chapter of diplomacy closes as US and Chinese climate envoys say farewell](f3c90bf2-c042-4eb6-ab83-66227a887c82.md) · *ft*
 - [Robin Herbert, horticulturalist and banker, 1934-2024](57500ec9-95e7-49da-9fc4-f77329e0fd57.md) · *ft*
+- [The sports payday made in Manchester](02d368a9-58b3-4d91-91d6-f3cec20e3dfa.md) · *ft*
 - [Germany treads a delicate path on China](2e83bd08-90c4-467a-86a4-4db2e31d60de.md) · *ft*
 - [Big developer launches $1bn fund to buy distressed New York offices](8fcea870-ee56-43a0-9060-380cada6dc08.md) · *ft*
+- [Labour’s ageing peers to respect ‘will of the Commons’ over Rwanda bill](1794081a-7771-4143-bc5b-4c616015da66.md) · *ft*
 - [Gilts sink as traders rethink timing of interest rate cuts](3248bdc2-9291-45fb-b5e3-c8d5825355ee.md) · *markets*
+- [Haley vs Trump: five things to watch in the New Hampshire primary](26240667-c08f-406a-9dd8-43558b408782.md) · *ft*
+- [US pension funds worth $1.5tn add risk through leverage](623b67f9-090c-457f-a327-dc9f767e327a.md) · *markets*
 - [US hedge funds far outperformed local rivals in China in 2023](ba97665f-0be6-4972-a425-43add5c0d10e.md) · *markets*

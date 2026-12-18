@@ -1,7 +1,8 @@
 # 2024-01-03
 
-96 articles · [January 2024](../README.md)
+108 articles · [January 2024](../README.md)
 
+- [Letter: Community policing of social media won’t work](43847a18-c82f-4fb1-84cc-ff03d8393ab0.md) · *ft*
 - [Letter: For millennials, sustainable investing is the sweet spot](6a293912-8dbd-41e6-8b39-5fe553db90e4.md) · *ft*
 - [Letter: Japanese M&A is well placed for renewed growth](bdc1e273-3cbb-48ff-8241-c0cf7db76d4f.md) · *ft*
 - [Letter: Fossil fuel addicts need to check into rehab](be4af4db-15ef-4887-bd1b-6f8bdee9770b.md) · *ft*
@@ -20,12 +21,15 @@
 - [My weekend as a monk: a Scottish spiritual retreat](a8d5e35a-8916-4513-962a-ec9b5c27c400.md) · *ft*
 - [Six of the best sandwich shops in the City of London](4841c6c9-8f5b-4fd1-a537-7f8385832f84.md) · *ft*
 - [US companies dive into convertible debt to hold down interest costs](26f46ee3-1c78-4435-a315-47002643a39e.md) · *markets*
+- [‘Sejmflix’: Poland’s new Speaker turns parliament debates into a sensation](3d3bc484-b206-4383-b24b-408e50f9fc91.md) · *ft*
 - [Warehouse operators turn to entertainment and food facilities to attract workers](480c1ad7-b9e5-44a0-8771-eb91b4b9119f.md) · *ft*
+- [Can democracy survive 2024?](077e28d8-3e3b-4aa7-a155-2205c11e826f.md) · *ft*
 - [Private equity has a serious case of indigestion](0c2dfcaf-5753-43ed-a027-71c7a3b40a78.md) · *lex*
 - [Can Labour win again? History might hold the answer](73707695-5efc-4f42-892d-822a19909f63.md) · *ft*
 - [Fee war takes off in US spot bitcoin ETF applications](a46d51e6-3878-4ab4-a2ec-969aa2492bf2.md) · *markets*
 - [Bijoy Jain, Fondation Cartier review — disassembled architecture reassembled as art](540ad58f-0bd7-45cb-bd3c-f9a8e51e9483.md) · *ft*
 - [Listener mailbag with Martin Wolf and more](fb5be8a1-6f0a-4083-ba9a-e3c814db342f.md) · *martin-wolf*
+- [The questions that matter to markets in ‘24](45e53b9f-2ca0-405c-a992-7a50cbff32a3.md) · *unhedged* (markets, equities)
 - [Amazon crackdown on sellers spawns new legal industry](64f01bfe-39b9-49f6-86eb-be96374539cf.md) · *technology*
 - [India’s Supreme Court rules against escalating Adani probe](d9a6d1f0-f2cd-4e23-bf83-264213112e57.md) · *ft*
 - [Why election polls can be completely wrong](6d51dca0-b9b3-4e11-96e9-8f9e1066c291.md) · *ft*
@@ -44,19 +48,24 @@
 - [Junior doctors in England open door to ending NHS strikes](9d12583d-e7a4-4e42-a206-7af737cde1a4.md) · *ft*
 - [EU adds Russia’s largest diamond maker to sanctions list over Ukraine war](7e4b3a7c-fe5c-42c9-a2ff-c270b6d1faae.md) · *ft*
 - [Bomb blasts near Iranian commander’s grave kill nearly 100](e53654ee-9b0f-467e-b8b6-ca94f6aa83a1.md) · *ft*
+- [Ryanair to lower fares after online travel agents delist its flights](14a0d464-c998-41fc-baba-df211afd5553.md) · *ft*
 - [Priscilla film review — Sofia Coppola’s woozy portrait of life in Elvis’s quiffed shadow](c0e8698d-c72a-4126-b5c9-463d7ae024db.md) · *ft*
+- [Bridge — unless their plan spells doom, ignore defenders’ ideas; focus on your own](9031796c-6aad-403f-b1e2-efc4f35a6871.md) · *ft*
 - [Who Are We Now? — an ‘engrossing and startling movie show’ of identity in America today](4359b85b-c7bb-4548-bf0a-541e4143da13.md) · *ft*
 - [Apple, the world’s most valuable stock, is about to start growing again](3d8391a4-82fc-4c74-82dc-fc997ad4f622.md) · *lex* (technology)
 - [Carbon emissions from research are the price we must pay to understand the world](95c62ecd-e0ca-4151-b3cf-8db4ee814137.md) · *technology*
 - [Killing of senior Hamas leader in Beirut raises stakes in Israel war](b774740f-b013-4686-b936-e9b000033b83.md) · *ft*
 - [This Much I Know, Hampstead Theatre, London review — Stalin, psychology and white supremacists](82523823-4d90-4100-8b0a-431f73e49bbf.md) · *ft*
 - [The FTSE 100 has a prestige deficit](a1213ebd-fed2-42b1-aa79-bf665ee97d4c.md) · *markets* (equities, lex)
+- [New drug offers hope in fight against hospital ‘superbugs’](3fe32a51-823a-4b83-8c36-57065544b55d.md) · *ft*
 - [Maladaptation has left the Conservatives drifting](d5a27545-db26-4cd3-af1d-1ce25a18b3ab.md) · *ft*
 - [How to make your eyes look brighter](383f2ee1-e629-43b8-9d7f-c9dbdc6c9922.md) · *ft*
 - [What I learned from the productivity gurus](a99d7868-9106-43f7-8a89-47d4e0504dfc.md) · *ft*
 - [Supermarket chain Jumbo says shoplifting exceeds annual profits](2f41ae3a-c6e7-434b-89be-f863ed553e9d.md) · *ft*
+- [Russia bombs its own village during air attack on Ukraine](401f1d27-8582-407d-9121-5a1d8cfd7b4b.md) · *ft*
 - [Carmakers fret over Trump threat to EV subsidies](ba46d0fc-f3ac-4ba6-b83c-94b3ef7449f5.md) · *ft*
 - [UK statistics regulator probes Sunak claims on ‘legacy’ asylum cases](a169dc28-f2a0-4441-9005-12f6bd17fc66.md) · *ft*
+- [A step forward in global corporate taxation](1952eaed-dbd7-4bf1-976b-1dad318aa81a.md) · *ft-view*
 - [Japan Airlines fire to give insights into latest manufacturing materials](f0903192-dc12-4c13-a04c-2136833b773b.md) · *ft*
 - [Fed officials said rates could remain high ‘for some time’](2de66a62-12e2-4961-bf3d-b0340758eaaa.md) · *ft*
 - [Some pointless charts about the FTSE 100 to celebrate its 40th birthday](bd4a8369-b1be-4bba-b26f-efc01b51f34b.md) · *alphaville* (markets, equities)
@@ -65,6 +74,7 @@
 - [Hizbollah vows retaliation against Israel after killing of Hamas official](391183e5-b4f7-4e2b-bd31-6bcf0257b172.md) · *ft*
 - [America’s pandemic pool boom is over](5b9491be-137c-4228-8792-ede38488ddb2.md) · *lex*
 - [FirstFT: New York court releases Jeffrey Epstein documents](40b5d304-46ac-4c24-8c2b-26ecc287b1dd.md) · *ft*
+- [Truelove — timely Channel 4 drama puts assisted dying in the spotlight](944d5765-2f9c-4f59-a777-d36650872953.md) · *ft*
 - [SpaceX accused of unlawfully sacking workers critical of Elon Musk](117fc21a-a6d0-4cf8-b114-7d3b22d94142.md) · *technology*
 - [Donald Trump asks US Supreme Court to overturn Colorado ballot ruling](b0471e8d-b592-477e-a0f3-e71701c243e0.md) · *ft*
 - [Correction: Global IPO pro­ceeds](c0ccc667-5af0-4117-b20d-f671f572cfae.md) · *ft*
@@ -77,11 +87,13 @@
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](35829397-b808-4aff-bd2a-f61fde4b5323.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3e553396-3720-4d7c-9aa9-61b6c669eedd.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3f384501-ac92-437c-a511-dffbab4a6e8c.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](40bd0df4-4009-4015-b9fa-31f7cd0b7bd8.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](4e1b2520-6d97-47db-9992-aeb587b8bebc.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](5056f0c2-0ade-4380-810e-d5bd473cf2df.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](5103635c-cc24-423a-89e0-436e27d0ad02.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](53f2d156-ea78-43da-b3fb-6cacfd8a061e.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](5631d35b-2592-4473-b92d-270ff3ca9985.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](5c34d8ef-9b5f-4756-b827-a7278b85726a.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](604d8d0e-48de-416f-88d5-b5e87fbd1253.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](6cf75309-550c-4ddd-9c16-f57914f7b8df.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](6d5e3bf1-a4ef-4828-a35e-b179c815077f.md) · *ft*

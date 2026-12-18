@@ -1,6 +1,6 @@
 # 2024-01-04
 
-77 articles · [January 2024](../README.md)
+79 articles · [January 2024](../README.md)
 
 - [Letter: A case of penny wise?](fff8cbad-a39a-4237-849c-6ef7f687a752.md) · *ft*
 - [Letter: Why Houthi piracy in the Red Sea is so disorienting](a50e5124-a45a-4ac6-96c0-f92899093786.md) · *ft*
@@ -54,6 +54,7 @@
 - [Bargain-basement Chinese stocks still aren’t cheap enough](c41dd4c1-c3a9-468b-8684-105d75d03134.md) · *markets* (equities, lex)
 - [German emissions fall by a fifth amid stagnant industrial output](c9aa5a8e-cd6d-4583-b0af-131c8c448913.md) · *ft*
 - [Mobileye shares plunge on profit warning](0dca91eb-7a78-49eb-ae63-3b427e5104fa.md) · *technology*
+- [Hot property: homes designed by notable architects](40cc1246-10fa-4797-a144-a40486606ff9.md) · *ft*
 - [Offshore wind should recover from its annus horribilis](5f17fc3f-d380-4479-8e9c-33546e3f85c5.md) · *markets* (lex)
 - [UK childcare providers warn they will have to limit access to new ‘free’ hours](1afe7633-ee40-4ed8-9526-7f224a1d68bf.md) · *ft*
 - [Hot uranium threatens a meltdown for Western energy security](7364ddc4-1621-4906-b9e8-de5dcc5f3d8b.md) · *alphaville* (markets)
@@ -69,6 +70,7 @@
 - [You Dreamed of Empires — a colonial encounter reimagined](96764e1f-b89c-43c1-a0a0-d9f6b58685f9.md) · *ft*
 - [Tui board recommends delisting from London Stock Exchange](22956709-98d8-464f-835b-0fd3695157bb.md) · *markets* (equities)
 - [China’s striking advances in green technology](d90f4b4e-0ca7-49d2-8437-7d567f6edabf.md) · *ft-view*
+- [Houthi rebels defy US warning with new Red Sea explosion](433a1327-1ad1-466e-a8ba-451a2e3f5bc1.md) · *ft*
 - [Isis claims responsibility for deadly blasts in Iran](8aaabbc9-7b54-4070-8acc-ba9d75dcfcf1.md) · *ft*
 - [Citadel and Millennium outpace smaller hedge fund rivals](b1461e18-f96a-4ba7-9123-1b3580a6407c.md) · *markets*
 - [JD Sports wrongfooted as trainer market weakens](31314602-e2c6-408b-9696-0b2b79d40951.md) · *ft*

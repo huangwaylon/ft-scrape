@@ -1,18 +1,26 @@
 # 2023-12-21
 
-91 articles · [December 2023](../README.md)
+115 articles · [December 2023](../README.md)
 
+- [FT Crossword: Number 17,606](66e5e5da-3f99-46d7-af4d-f62c8d730354.md) · *ft*
 - [Letter: No long-term get-out for bad short-term policies](4ea11246-a5fc-407a-a7af-8a5cf0042846.md) · *ft*
 - [Correction: Iliad](20dadb52-101d-4a57-a742-a29e4f5b8180.md) · *ft*
 - [Letter: Amer­ic­ans grow weary of indis­pens­able nation tag](ef4b82be-85b7-4e7f-a58a-41eade7ef1e1.md) · *ft*
+- [Cut gambling adverts at UK sports games, MPs urge](71da3c48-155c-426a-b76e-bdaea93584ad.md) · *ft*
+- [Narendra Modi: ‘Our nation is on the cusp of a take-off’](af288ffd-89f2-4cc0-ab71-92f00a9faab9.md) · *ft*
 - [Letter: Travel by TfL — tid­ings of com­fort and joy it ain’t](514aa676-3a4c-49ff-91bb-dc9cbbe0c18b.md) · *ft*
 - [Letter: Inflict­ing maths on chil­dren is costly for the eco­nomy](25acc794-0576-48ed-a452-3665075a0640.md) · *ft*
+- [Argentina auctions $3.7bn worth of peso debt](60ddcde0-2531-430d-bc8c-c238982094b4.md) · *markets*
 - [The US backlash against Nippon Steel is wholly misguided](4c6f583f-ea5e-46dd-8147-a000cd272c0d.md) · *ft*
 - [Sliding Beijing home prices spur alarm in China’s property sector](0053c80f-886e-4f2f-8b5e-194185bbf01c.md) · *ft*
 - [Argentina’s Javier Milei unveils sweeping decree to deregulate the economy](854fdb00-e9bc-430a-a067-8f7c6f837fd4.md) · *ft*
 - [Transcript: Episode 7 — Against the ropes](1632e729-f56b-4c18-97ee-5e10f7f147bf.md) · *ft*
 - [Paris’s La Défense tries to reinvent office life as deals plummet](ead74bba-b073-48dd-8417-858fc016a38f.md) · *ft*
 - [European ETFs on track for second-highest annual inflows on record](a117336c-fa39-47e6-bad0-e0c57202ce96.md) · *markets*
+- [Russia battles to curb inflation ahead of Putin’s re-election bid](b3206a9f-e667-4e53-8a16-a8096188d4ae.md) · *ft*
+- [Belgium suspected China spy but was unable to prosecute](b855b255-551a-4415-9ff4-9ae28764dfdf.md) · *ft*
+- [A Ghost Story for Christmas: Lot No 249 review — Kit Harington and Freddie Fox furnish festive fear](60e7c522-a35f-4015-b66b-82b6c55fb246.md) · *ft*
+- [The taste of Christmas](7de97fac-5d73-47d6-953a-3d7f8e109596.md) · *ft*
 - [EU chief von der Leyen backs proposal to reintroduce wolf hunting](7494d61c-89aa-48d4-b712-8c30e2214f33.md) · *ft*
 - [Investors may still be underestimating how inflation is cooling](7f5fadaa-5789-449f-b3cd-fc7628da7e92.md) · *markets*
 - [Law to tackle legacy of Northern Ireland Troubles can work despite legal challenges, says senior judge](0771d2f3-f61c-493d-b74b-c70da1924f13.md) · *ft*
@@ -27,9 +35,12 @@
 - [Person of interest 2023: the longlist](f2a8ecf8-0a90-48da-9e27-d5536e2a9040.md) · *alphaville*
 - [UK public borrowing higher than expected in November](4111d7fb-9c04-4286-9626-332c81dc641f.md) · *ft*
 - [China’s renminbi pips Japanese yen to rank fourth in global payments](de6e45d8-e39b-4af6-afd5-44e949cceb2c.md) · *markets*
+- [Mark Liu to retire from TSMC and adjustments hit the display industry](f8cb1939-9907-4488-bbac-bd8e8d08ffe7.md) · *technology*
 - [Barclays agrees deal to stay at London’s Canary Wharf until 2039](fb22d19e-19fa-45e5-9f55-23bd0d4518af.md) · *ft*
 - [Co-op Bank enters exclusive merger talks with Coventry Building Society](cee13985-7dad-4710-b9a2-49f0e9258134.md) · *markets*
 - [Uefa and Fifa lose Super League football case](13206805-93fd-4a39-9195-e5180f0871bf.md) · *ft*
+- [Hipgnosis warns investors on asset value](7179823f-37cb-4231-aea0-90a43bb260e2.md) · *markets*
+- [What if Russia wins?](a788b749-c94c-4d9e-99e4-47300b0c6ea8.md) · *ft*
 - [A new start for Europe’s stability and growth pact](f5c5296a-d3b6-40ff-bf9c-92ec8bb361e9.md) · *ft*
 - [How SoftBank’s bet on US mortgage lender Better backfired](c4c50851-c29c-47bf-a409-dab4cbaba6df.md) · *technology*
 - [Should you ever go back to a favourite restaurant?](26e37f10-da81-4790-aa12-4cb7dbab0a34.md) · *ft*
@@ -56,7 +67,9 @@
 - [Sweet Sue film review — Leo Leigh’s piquant tragicomedy shares his father’s DNA](db3dfbee-36eb-4ece-a72e-907942715282.md) · *ft*
 - [Aquaman and the Lost Kingdom film review — watery superhero sinks in blue soup](f0040b53-1667-4d96-92a4-776180f0e931.md) · *ft*
 - [Rebel Moon Part One: A Child of Fire film review — ersatz Star Wars is a lumpen let-down](aac1002a-30f0-4ff0-98b2-7e88da30692d.md) · *ft*
+- [Prague university shooting death toll reaches at least 14](9831aa19-a9de-43e3-8064-9b4abda90d66.md) · *ft*
 - [Warner Bros/Paramount: bloated structures should curb ambitions](2f63cc89-3e77-4cd0-bd9a-d586bbdda569.md) · *lex*
+- [Apple Watch battle heralds further patent wrangles](7fe859fe-8449-41fe-a4a4-678940d46386.md) · *technology*
 - [China’s BYD set to announce Hungarian electric vehicle factory](5a5b17ae-7ec1-431d-bc2f-0722889bf5f0.md) · *ft*
 - [The pitfalls of seizing Russian assets to fund Ukraine](b46a3308-b048-44fd-b619-0b92c404c379.md) · *ft-view*
 - [Rudy Giuliani files for bankruptcy after $148mn defamation judgment](1b677937-7ff1-48d6-a5f5-1cfc3c8cfa51.md) · *ft*
@@ -64,6 +77,7 @@
 - [Harbour Energy/Wintershall: minnow lands transformational deal](0d1dd803-4e28-44e4-9345-24142285e8cc.md) · *markets* (lex)
 - [Thousands of UK rail passengers face Christmas getaway chaos](48af8b1c-cb44-4165-a225-01ee7b2be188.md) · *ft*
 - [UK government reduces salary threshold for spousal visas after backlash](c4a6e064-c857-40b7-a211-5a69ff781c2d.md) · *ft*
+- [BlueCrest loses appeal over tax on partner pay](6af75717-249b-454b-b39f-c56bbc25533a.md) · *ft*
 - [US policymakers are turning up the heat on TikTok](f7ca08a9-6a41-40ac-98db-8d11b864fa0c.md) · *gillian-tett* (technology)
 - [The Unhedged Awards](436195de-2a84-4020-a929-fdbef77443b6.md) · *markets*
 - [Hunt raises prospect of Bank of England rate cuts in 2024](655e670d-74dc-43bd-97f7-6be0280e499b.md) · *ft*
@@ -71,8 +85,11 @@
 - [Vattenfall sells North Sea wind developments to RWE in £1bn deal](d0ce2fd7-28d3-44e7-9d4c-fc492459b6b6.md) · *ft*
 - [FirstFT: Morgan Stanley chief predicts markets will ‘take off’ when Fed begins rate cuts](006c2d55-1623-4018-8df6-28ce8421ad27.md) · *gillian-tett*
 - [Joe Biden orders top aides to Mexico for border talks amid migrant crisis](3301dfa4-d83a-4cb0-8d04-fb800912438a.md) · *ft*
+- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](144d5a4c-e947-4187-9790-8ebc59973604.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](146ad007-73b7-4fee-af1e-609ac88af219.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](1aea7be4-b98c-4993-8af1-7eebf24489d7.md) · *ft*
+- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](21472998-2ab5-4b9b-a980-dc626a51f6ec.md) · *ft*
+- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](31e52ec7-6681-4513-85a3-bae6106de746.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](3ad04184-50ca-46cd-9be2-24c69fbffb6e.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](3f1eea5b-50b0-4ade-a548-bf541b506c05.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](402b95ce-31c7-4c80-8461-fd064d85bdd3.md) · *ft*
@@ -81,15 +98,22 @@
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](533b4e21-8cd3-4733-8606-1962d0439df6.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](599ee099-9d49-43fd-a3f1-bf8a9b393b8d.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](5b4f80e7-bc94-45b8-8439-4d7cb76ae2fd.md) · *ft*
+- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](5ba57852-4499-40a7-8250-5567466f2e18.md) · *ft*
+- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](5bc22e97-83cc-4900-8cca-f06975bd4095.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](5f4dd2be-ba86-4abb-b30c-f8796dcfe49b.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](607bc7fc-1a31-4037-9869-10ac8d975374.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](74f9236e-c5fb-4786-884e-e7a03d32ee0c.md) · *ft*
+- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](8df7f9a5-7ad6-4d8d-ba49-dfb16fcee7b6.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](93b9c041-a1d6-4e7e-8025-8f747fe0a811.md) · *ft*
+- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](95e3d523-dcba-4aea-9bdc-a7adca93e451.md) · *ft*
+- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](98da4c27-a58a-4eee-9bf7-85cd0b488669.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](a1a57bfc-c0fa-4ae2-bf21-4b7542a0d80b.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](a5fce39b-42e9-4ea4-83a4-8e05e3923e12.md) · *ft*
+- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](a7625c7f-8a68-40b7-8c20-3ada8383d901.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](afdcbb47-8135-49e1-8ddf-ec9fa3c57438.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](b1359685-2b36-400e-8a3d-1750aecbc1fb.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](bf6c533b-62b5-453d-9fa0-dd8e00134853.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](c8a0187d-cc40-4c81-97ec-037255b1acb3.md) · *ft*
+- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](d68fb8cc-4f65-4b18-8e2f-679ec17237b6.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](ec0b6747-17aa-4df6-b7b4-3fce93bb8b2b.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](f1f78bf0-84f5-49f9-b087-60fceaa6363d.md) · *ft*

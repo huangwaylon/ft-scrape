@@ -1,6 +1,6 @@
 # 2023-11-17
 
-189 articles · [November 2023](../README.md)
+200 articles · [November 2023](../README.md)
 
 - [Letter: Bet­ter account­ing can help pub­lic fin­ances add up](259e2246-9d26-4d67-b573-f5a3cc489d69.md) · *ft*
 - [FT Crossword: Number 17,577](443534b8-eb6c-4c41-98e4-59f4281f4831.md) · *ft*
@@ -19,6 +19,7 @@
 - [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](42e09306-20b2-4a29-9dd3-9cf38fcebac0.md) · *ft*
 - [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](59c72750-3cbb-4001-90fa-add28b959405.md) · *ft*
 - [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](647389f2-2d28-4a04-860a-609a781969ff.md) · *ft*
+- [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](686ac460-8ad0-49f2-b274-6a87af0431a2.md) · *ft*
 - [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](69d0071b-2154-4236-b424-fdb9f43f210a.md) · *ft*
 - [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](782729df-2943-43e4-98cc-7e27eadd13cd.md) · *ft*
 - [News updates from November 17: OpenAI CEO Sam Altman pushed out after losing board’s confidence, Opec+ weighs further oil production cuts](8194e0cd-5b0b-4135-aa70-244dd8c079b2.md) · *ft*
@@ -62,6 +63,7 @@
 - [Jewellers not out of the frame during Hollywood strikes](501e8e2d-c390-4e2e-ba31-bb99ebe52641.md) · *ft*
 - [Why Messika is expanding at full throttle](2f7e9131-09c7-4041-a498-0c7cb9145ddc.md) · *ft*
 - [Brands unfold packaging ideas to cut carbon footprint](0e204759-c7ff-47cc-b8a7-5f19cb7f0f91.md) · *ft*
+- [Jewellery makers respond to surge in demand for men’s accessories](744549e2-a4ee-46d2-aabf-16cb4e73d94b.md) · *ft*
 - [Mappin & Webb off and running with UK Olympic jewellery tie-up](fe8ed830-431d-4977-868e-6ee959487335.md) · *ft*
 - [Watchmakers hit a marketing note with musical tie-ups](99935de5-2e5f-4c45-8f24-04284b48aa4a.md) · *ft*
 - [Montblanc high-end pens underline its credentials as luxury brand](9bdc19a1-586f-446b-b471-3d95dbd32cea.md) · *ft*
@@ -76,9 +78,11 @@
 - [Spinach and ricotta stuffing — an Angela Hartnett recipe](e3160763-ab8b-46bc-94d4-83143616c3ef.md) · *ft*
 - [Lucidvox: That’s What Remained album review — Russian post-punks explore a darker sound](fa6e44e2-d4f1-4893-8c45-d1dc8785b250.md) · *ft*
 - [Low-income borrowers hit hardest by Bank of England rate rises](608f4ad7-e14f-4dce-8c13-7aec766bd842.md) · *ft*
+- [Bernadette Peters’ pet project comes to London](7c1866fa-f202-43bf-9bc4-7654842f7957.md) · *ft*
 - [Gossip and great food: A Christmas potluck party with nine top chefs](f4c0d44a-a7ef-45e8-8ac6-36752a1869e7.md) · *ft*
 - [How worried should the Democrats be about the polls?](bf630bcc-1d58-48f2-9909-75fe8e6340e3.md) · *ft*
 - [Letter: Fif­teen-minute cit­ies risk con­sequences that are close to home](84c2f414-2351-4532-abe4-3b37802a65ea.md) · *ft*
+- [Venison rolls and Sri Lankan ketchup — a Karan Gokani recipe](78ef18d3-165a-44f2-909e-05f69a0ea9cd.md) · *ft*
 - [Get ready for Black Fraud Day](feee74a6-6610-4f37-b51f-89aeceddf9a7.md) · *technology*
 - [Danny Brown: Quaranta album review — antic rapper reflects on his rise and fall](076bb9ed-512e-4741-b450-89e46d152057.md) · *ft*
 - [Convicted mining tycoon Beny Steinmetz linked to Italy’s largest oil refinery](3b9ebf6a-5dfb-4b0a-980e-696872208bea.md) · *markets*
@@ -104,12 +108,14 @@
 - [Big Four can continue to dominate, signals UK accounting watchdog](bc6929b8-2c30-4434-a4bb-a7cc662b4360.md) · *markets*
 - [The counterintuitive truth about deficits for bond investors](d5c99487-11e1-4a68-aece-5a26f65dea7f.md) · *markets*
 - [Chevron plots carbon storage future despite Australia plant setbacks](82b4faf6-2915-4979-aa7c-4930eaa459b9.md) · *markets*
+- [Oil and gas firms face virtually no extra borrowing costs, S&P finds](830e3ae6-0c3c-4da9-87e7-4ff72aa3e249.md) · *markets*
 - [Thousands of parents penalised over child benefit tax trap](93258d2b-7d22-4e18-a23b-835e12c49b15.md) · *ft*
 - [A year of ups and downs . . . and ups](d6b2b7f3-27c6-43a7-ae3a-64df44acd91e.md) · *markets* (equities)
 - [Missing investments and unpaid rent: Britishvolt owner’s broken promises](1636d46b-e061-454e-9e3e-a54aed5a3542.md) · *ft*
 - [Sweet and spicy short ribs — a Honey & Co recipe](eba14aaa-e8c3-4f28-a11f-bcdf31fac0e2.md) · *ft*
 - [Ski-home buyers follow the snow in the face of climate change](03e2a9e4-9f44-425d-8186-794fc4d53cce.md) · *ft*
 - [Mushroom vol-au-vents — a recipe from The French House’s Neil Borthwick](659fa7fb-c4e1-42d1-b9e4-a763d1b15f32.md) · *ft*
+- [EY’s new leader has her work cut out for her](80192a49-cd0e-43a4-853a-c758d51062ad.md) · *ft*
 - [Transcript: Culture chat — the unknowable Dolly Parton](4eac69b1-197f-4b80-a9ae-ed80851ba5dd.md) · *ft*
 - [FTAV’s further reading](5fcf39b5-9ca0-45f5-802f-f817158dd45e.md) · *alphaville*
 - [Differences over Israel-Hamas war cloud Erdoğan visit to Berlin](f33b706d-481c-4d30-bdb5-f8784271d7e2.md) · *ft*
@@ -126,8 +132,10 @@
 - [Volvo shares sink after Geely cuts stake](70a851dd-737c-4d25-8113-e7cfe998a12d.md) · *ft*
 - [Europe needs its own SEC, says Christine Lagarde](acfc67d9-7f2a-4199-9c79-405fef9cb195.md) · *markets*
 - [House & Home Ski Property Special](d55892f2-fc88-4fb3-9162-665f989e2242.md) · *ft*
+- [Leave Treasury basis trade hedge funds alone!](764f6f4e-1bca-4a84-b464-e78618717467.md) · *alphaville* (markets)
 - [Nationwide says UK mortgage arrears continue to ‘creep up’](137bb83b-33cb-4ea5-a42a-ace4adef573a.md) · *ft*
 - [I’m a foreign secretary, get me back in there](46bb0870-5a92-410e-a62d-385453de7749.md) · *ft*
+- [How to build a sauna: ‘somewhere between a chapel and a pub’](604b84d2-c7e5-4736-80ff-fa9f662d7541.md) · *ft*
 - [The mysterious Carlo Mollino: stunt pilot, Surrealist, Alpine architect](0faa5041-dc44-49c9-b120-a192ef614155.md) · *ft*
 - [Intel: plan for home-made chips is far from oven-ready](f3aec399-88b7-4670-8d1e-f1c0e3bcb3a5.md) · *lex* (technology)
 - [Spanish amnesty gives fugitive Catalan leader a chance to return](0f016764-0f9b-4976-8272-06b28b5c3e2d.md) · *ft*
@@ -143,6 +151,7 @@
 - [Writer Kim Stanley Robinson: ‘If the world fails, business fails’](3aa6af6c-d0dc-4378-9dc1-4c5684a56ea0.md) · *ft*
 - [Israel vows to expand operations against Hamas beyond northern Gaza](f527d72f-d010-4548-9631-3b23301c194d.md) · *ft*
 - [Manchester City’s bonuses beat those on Wall Street](3c102988-6cf5-4577-997d-ec51756f92ce.md) · *ft*
+- [Everton FC docked 10 points for breaching financial rules](7a527cb2-02fd-411a-a196-f8ae67a4d080.md) · *ft*
 - [Singapore opens the door to a shrinking market](8feff60a-158d-4765-9088-f44aea7ac040.md) · *markets*
 - [Hedge fund Qube denies making £670mn short bet against HSBC](00c99a94-b7ca-4a93-8241-d63b1ba402c4.md) · *markets* (equities)
 - [Panasonic: betting on batteries over car displays will pay off](bee49e99-21c8-4131-9a47-c8fcd7fe7c4d.md) · *lex* (technology)
@@ -180,6 +189,8 @@
 - [Letter: Cricket piece had insights that bowled me over](c281e29f-816e-42fe-bf43-1ca4e8c39d5d.md) · *ft*
 - [Letter: Pension silence signals levelling up is old news](cf714903-f449-4313-9e46-88cf7886a039.md) · *ft*
 - [Letter: Tartan tat undersells Scottish produce’s quality](d4da3d00-4c83-418f-8f12-958b4b72a3c9.md) · *ft*
+- [The view from a peak in rates may still be cloudy](8cb3ecea-fed4-4d45-86ab-3f5f10188d3e.md) · *markets*
+- [Letter: Russian lavatory looting shows little has changed](7332a797-b0fc-4660-9045-f0d0311d87a8.md) · *ft*
 - [Letter: Merci! Praise for your lessons in Parisian lingo](c025d552-5ee8-4506-8bb5-06758090ca8b.md) · *ft*
 - [Letter: Yes, bankers create risk — but they don’t take it](11e7c4db-26c0-4b89-9d68-e5c44f7c9e98.md) · *ft*
 - [Letter: If at first you don’t succeed, fail in style](3fddd52c-e68c-4a91-9ce7-147ba945ae56.md) · *ft*

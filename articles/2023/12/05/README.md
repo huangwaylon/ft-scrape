@@ -1,6 +1,6 @@
 # 2023-12-05
 
-176 articles · [December 2023](../README.md)
+189 articles · [December 2023](../README.md)
 
 - [Letter: Haley’s nomination plans could be helped by Trump](7857de48-bfdc-4305-9767-cea450bf56ae.md) · *ft*
 - [FT Crossword: Number 17,592](08f0e3ce-939e-4dce-94e4-ebeb9af10e0b.md) · *ft*
@@ -10,6 +10,7 @@
 - [UK regulators put onus on porn sites to check users’ ages](ae6fd70f-82ff-4254-b1d0-a26ec120eec4.md) · *technology*
 - [Letter: Mex­ico’s car­tels and elite keep it in ‘emer­ging’ status](9c847ae9-9155-414e-8dd5-30272b7a94cc.md) · *ft*
 - [Letter: Decriminalising hard drugs would be deadly](0f5c9eab-79a1-485c-afe2-65f0b2eb4ea7.md) · *ft*
+- [Letter: Cardboard lets us box clever in push for a circular economy](2c0a127a-5810-4935-8404-36be317aa769.md) · *ft*
 - [Toyota’s $2bn Denso share sale spurs hopes of governance revolution for Japan](7fca86b6-712f-40de-aacb-aa319d7fbbb6.md) · *ft*
 - [Sir Keir Starmer invokes Thatcher in interview](4e26e805-3e04-4fab-b8ff-06f16bfdaed1.md) · *ft*
 - [China tries to bridge economic policy ‘credibility gap’](21255a46-6a6e-4bba-b5b2-df72cf1dc969.md) · *ft*
@@ -27,7 +28,9 @@
 - [ESG rows fuel need for expert legal counsel](e5e4dc17-ad73-480c-b69b-c67ac1879e48.md) · *markets*
 - [CBDCs still have not found their raison d'être](6b66dc28-e709-4eab-9641-5eddad3f77dc.md) · *markets*
 - [Chinese investors drive rally in local government dollar bonds](4c2df77e-40f4-44f8-9bb8-b405a78cbc5e.md) · *markets*
+- [Congo’s Félix Tshisekedi dismisses talk of rigged presidential election](44d76316-3f36-4abc-a8e7-952a07523d76.md) · *ft*
 - [Airbus might need state backing for new aircraft programme to replace A320, chief says](3778eba5-0c11-419d-a10f-1f94cca185c7.md) · *ft*
+- [A Highland Song review — Scottish folk music helps you take flight in charming game](30274d34-836a-427b-950e-cb6ba3fa914d.md) · *ft*
 - [Take refuge in the gossip of the gilded age](a47e8bf2-2192-4b2b-98db-08e4e21beb52.md) · *ft*
 - [For true AI governance, we need to avoid a single point of failure](cbd92347-83cc-41a3-ae48-3927eb866a70.md) · *technology*
 - [Legal eagles punt ‘trophy assets’](f7d0e352-0774-42a0-bb26-38859016bf39.md) · *markets*
@@ -36,6 +39,7 @@
 - [US firms fine-tune global expansion ambitions](47e38a55-a34b-430d-be97-aeb2bce43a93.md) · *ft*
 - [Law firms feel chill from affirmative action ruling](5c9e7cc2-56a3-4537-9867-159fde9fbc1f.md) · *ft*
 - [Novo Nordisk seeks to use obesity drug findings to prevent weight gain](63092b84-1ec6-42cf-85ba-f4578f31d3ab.md) · *ft*
+- [How to cope with Argentina’s economic absurdities](30e2bbde-edc2-4ba2-8c9a-7f0c113e60aa.md) · *ft*
 - [North America Innovative Lawyers Awards 2023: the winners](a685e91b-e976-4a20-9761-e8940f5e73bf.md) · *ft*
 - [Practice of law: best examples in legal work](06e08baa-6229-4189-9bb3-0807bfb7a218.md) · *ft*
 - [A clean getaway from London: a pioneering skincare retreat](b1436846-da20-4d1e-80f3-dbfcc32240ab.md) · *ft*
@@ -50,6 +54,7 @@
 - [Business of law: best examples in legal work](c78c9e64-3405-469b-8b6d-58f37d8bbfa1.md) · *ft*
 - [FTX founder Sam Bankman-Fried failed ‘likeability’ test at trial](d482806d-259a-47f1-8521-22c7f788e874.md) · *markets*
 - [Germany’s budget crisis threatens chipmaking ambitions](898454ba-8fc2-4b00-a14f-5f9ee152d127.md) · *technology*
+- [Ron DeSantis campaign in turmoil as 2024 Republican primaries loom](5d8b3949-4be6-4631-8109-de153dbc7644.md) · *ft*
 - [Top legal practitioners who lead in their fields](89690990-75f9-4172-97cb-b324407f639f.md) · *ft*
 - [FirstFT: Moody’s cuts China’s credit rating outlook](d70eb2a4-d836-462f-90d3-65560c8de243.md) · *ft*
 - [Why Slovakia and the Czech Republic want to continue using Russian oil](b40e8a9d-6f2a-40cb-b134-2a732535e5e6.md) · *markets*
@@ -92,6 +97,8 @@
 - [What REALLY drives stock market returns](53474ba0-e845-440b-bfb3-697a5fc247d2.md) · *alphaville* (markets, equities)
 - [Kyiv’s political feuds cause cracks in Ukrainian unity](7b317559-795b-48c6-90ea-cec7ff936243.md) · *ft*
 - [Junior doctors in England to stage fresh strikes in December and January](492f5a7c-accc-4815-b328-bac5a71bbed7.md) · *ft*
+- [Inflation across OECD countries drops to lowest rate in two years](3b11a541-d79e-4448-9d25-7541fb17741e.md) · *ft*
+- [The Money Kings — the profound legacy of America’s Jewish banking dynasties](0dc19f87-50c5-42e6-9a82-0c68bcee9f00.md) · *ft*
 - [John Gardiner, journalist and businessman, 1936-2023](b8e4f9f8-3917-4a05-898a-0d4f76895f61.md) · *ft*
 - [The route to AI regulation is fraught but it’s the only way to avoid harm](99ff5c84-ece7-43bf-bed1-2edb30d4d6df.md) · *technology*
 - [What Kwasi Kwarteng knows now](a68e53c9-02e8-4cdb-a6b6-0d7c3a7d25fc.md) · *alphaville*
@@ -106,6 +113,8 @@
 - [Hot Money: The New Narcos - Ep. 1, Murder Brokers](ea66c65d-ff6d-4e58-9666-2bbca8cb21c8.md) · *ft*
 - [US job openings drop to lowest level in more than 2 years](f33ec2b9-4312-401f-af28-0c1504d0520a.md) · *ft*
 - [Signa administrator sacks company’s party planners, hunters and jet crew](101b1a6c-f792-4f52-b630-466de95d9b9d.md) · *ft*
+- [Ireland rakes in €6.3bn corporation tax bonanza in November](3b267cf5-ff6a-41e9-9e4d-3bfe273c6c65.md) · *ft*
+- [Ex-Goldman analyst on trial denies knowingly possessing inside information](2c1240f0-5087-400f-8cd2-bbffbb95c5c0.md) · *markets*
 - [US university heads grilled over sharp rise in antisemitism on campus](18f4b817-4d45-4f19-a39d-75f8b9f760ba.md) · *ft*
 - [Bonds extend rally as investors raise rate-cut bets](c8bf8a74-5a01-4b03-9e67-5830fd0c730e.md) · *markets* (equities)
 - [Bitcoin’s bounceback déjà vu](1222843b-ff71-4517-9e15-d643f8919cf0.md) · *markets* (ft-view)
@@ -124,6 +133,7 @@
 - [Transcript: Gold just set a record. Why?](1ee1054d-c2da-4df4-8b08-e05d60b00b5d.md) · *ft*
 - [Elon Musk’s start-up xAI seeks to raise $1bn](b87d21fd-570d-4dbe-b810-2c72793c435a.md) · *technology*
 - [New Binance chief refuses to disclose global headquarters’ location](77e9282e-cde2-4ea2-bcbc-eae7c88a7910.md) · *markets*
+- [Republicans tell Joe Biden US aid to Kyiv depends on immigration curbs](3827fcfd-7843-4d28-a1fd-967b4fb6d714.md) · *ft*
 - [What was the best business book of 2023?](74581dcc-01ea-443c-bc7d-a0cc04412fb5.md) · *ft*
 - [Transcript: What was the best business book of 2023?](0dac1d9e-15c5-4a2e-ba01-854a3177d273.md) · *ft*
 - [Thailand PM Srettha Thavisin faces hard sell with $14bn stimulus handout](3724dda4-81aa-40a4-8192-133265f58e74.md) · *ft*
@@ -141,7 +151,10 @@
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](3d1d3f6d-ae72-475e-803a-13588c417f85.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](4a278121-54be-48d6-a46d-f35fe7f6584e.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](539fdd54-e0f4-4e74-9729-956d2bd2bf5a.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](5dc13b9a-20d7-4f17-8778-8491ce8c270f.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](5e88754d-7721-4420-94d0-4ab69e64ce66.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](618defeb-8369-4ade-a07d-191dbad64849.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](61ce7305-b848-405d-b6e4-01b9a45c8635.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](66af4240-34b4-4d65-8301-15b9dc4cc8a4.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](6f4f2b36-403b-451e-95ee-98cf1730e308.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](70e26798-21e9-4fb8-995f-127800fe6897.md) · *ft*

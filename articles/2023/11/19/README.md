@@ -1,10 +1,11 @@
 # 2023-11-19
 
-82 articles · [November 2023](../README.md)
+88 articles · [November 2023](../README.md)
 
 - [Hunt to offer residents near new power projects money off their bills](619ea2a9-a6d7-40f3-a478-bff3ab7befe4.md) · *ft*
 - [Sam Altman appears at OpenAI offices as pressure grows to reinstate him](466bf00a-1e76-4255-be2b-3c1d37508031.md) · *technology*
 - [Japan embraces management buyouts as pressures mount at listed groups](a2ff9efc-0c4e-4dbe-ae41-cf373cde66a9.md) · *markets*
+- [‘We were not hard enough’: how past trade tensions inspired Brussels’ fresh China crackdown](ae67ce40-1e1a-40df-8635-6f49637d20c2.md) · *ft*
 - [Politics class: Third-party candidates pose new threat to Biden re-election bid](2ae4e0b5-bfde-4e1e-9a64-4659e9701747.md) · *ft*
 - [Singapore family office applicants face 18-month wait amid tighter scrutiny](6df7c15d-2733-4178-8207-1ccc11b84018.md) · *ft*
 - [US High School Economics class: When presidents lean on Fed chairs, everybody loses](77cfe438-6c68-4e59-a096-422a097338e7.md) · *ft*
@@ -24,6 +25,7 @@
 - [Russian hitmen and saboteurs target Bulgaria’s arms industry, magnate says](b1aa5696-6515-487d-ba4d-380c9c431c18.md) · *ft*
 - [The violent gang crisis shaking Sweden](79f0d181-bdae-4c81-a971-861ccd8d512c.md) · *ft*
 - [Surveys: pollsters ply a lively trade in cash for questions](71ebeef9-a3dd-4058-9074-87bc5c35199b.md) · *lex*
+- [Ski’s the limit: home accessories for a chic chalet](9b52f4e4-eda7-42ef-b066-dbdf6d9a2d97.md) · *ft*
 - [Israeli forces advance in Gaza City as Benjamin Netanyahu resists ceasefire calls](6591bc87-9dbd-4224-b95a-5c70dd5d88a1.md) · *ft*
 - [Argentines vote in tense election as inflation spirals](a9e9ff71-0f4a-43a9-b245-88ed4fa3d0a9.md) · *ft*
 - [With spot bitcoin ETFs looming, clock ticks on futures products](79bd86af-4412-4b8e-ae8d-1c7674105732.md) · *markets*
@@ -36,15 +38,18 @@
 - [Patients and doctors must never become targets of war](8a5fea93-3179-4e98-9257-0b3e5e84e2a3.md) · *ft*
 - [UK pension funds warn of roadblocks to Mansion House reforms](51dd6da0-7a92-449e-8414-24182a2257ad.md) · *markets*
 - [MPs urge use of UK national security law to vet Barclay family’s Telegraph deal](53a54da7-209a-4354-9778-55b1524efe51.md) · *ft*
+- [US and Qatar say deal closer over Hamas hostages](a83f9ee7-8386-4996-b871-3d6c5a77c324.md) · *ft*
 - [UK Autumn Statement, Black Friday heralds holiday retail binge](f8ace95e-44c8-4f6a-bde1-ac2ae37eb3a0.md) · *ft*
 - [Australia beats India in Cricket World Cup final](435d68ce-5901-4bbc-8d67-89374d355e33.md) · *ft*
 - [Global X replaces chief executive of $39bn ETF manager](6ddfaca0-5d22-455a-856d-877657f7e6e9.md) · *markets*
 - [Improved UK fiscal position gives Hunt room for Autumn Statement giveaways](de4ba48c-285c-4f4f-b1da-014294a1184c.md) · *ft*
+- [Hunt’s pledge to build ‘lower-tax economy’ fuels Tory MPs’ hopes of cuts](b2ed28d7-cd46-4ea2-818c-22571b0a86fb.md) · *ft*
 - [US confident Arab states will not weaponise oil, says Biden adviser](3cdb672a-323e-4484-a82e-68f453179db8.md) · *markets*
 - [Former US first lady Rosalynn Carter dies aged 96](94251c29-a997-4b03-b5f6-fb7fcae1471f.md) · *ft*
 - [FirstFT: Microsoft hires Sam Altman after chaotic weekend at OpenAI](37162616-c3cf-44e9-9bf2-3698daeb06da.md) · *ft*
 - [Economics class: UK government to increase offshore wind subsidies by 66%](5635dad9-ce2b-4b1d-a14b-2c6bc927a187.md) · *ft*
 - [Radical libertarian Javier Milei seizes victory in Argentina presidential election](38f718d3-0289-4b12-8faf-245c19d65cb0.md) · *ft*
+- [Geography class: Britain’s migrant policy is in disarray](a2b58eb3-a2d0-4616-a62c-f51b278351f5.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](06696027-260d-46d4-8055-0b185d7b5816.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](144ca756-8f2b-4da7-85f2-e0b34b3fdcc3.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](17b7537a-5c5b-4e9f-ba80-7771543cfab0.md) · *ft*
@@ -77,6 +82,7 @@
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](c8ff6c2d-d066-4d81-9b40-e50f61744d5d.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](cd347bb8-7706-4e43-87d6-99bb8d83f6de.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](cf3a02ed-3e16-4a02-8a0d-79bdd1bf9575.md) · *ft*
+- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](d742318f-63fe-471d-a46b-156ba3afd6f0.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](ee61a7d5-f598-4373-810e-fff85940363b.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](ef21f45a-4eea-4eb6-9257-956f5b0d966c.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](f116def6-2908-490c-976b-eb803138fb45.md) · *ft*

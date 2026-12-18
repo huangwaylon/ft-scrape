@@ -1,59 +1,94 @@
 # 2024-01-12
 
-55 articles · [January 2024](../README.md)
+90 articles · [January 2024](../README.md)
 
+- [FT Crossword: Number 17,627](2b3d162a-7516-41cc-ae27-d9c736bee1e4.md) · *ft*
 - [Letter: When Boeing tied hands of its door panel supplier](344de88d-ec99-4e8a-b12e-531b9b845d5f.md) · *ft*
+- [Letter: Personal insurance — that’s where I feel inflation’s rise](f0a4cc78-ad0e-46ad-87d8-b2258d58a55c.md) · *ft*
 - [Letter: Energy efficiency in homes](5a9df209-938d-45a8-a908-4ef8fdaa5a18.md) · *ft*
 - [Letter: China policy, drongos and goshawk nesting seasons](6da72351-524b-4ad9-be91-c7a97ce82239.md) · *ft*
 - [Letter: Where’s the evidence CEOs are ditching the PR polish?](0db87b33-c82d-46f5-8a25-59d066432a81.md) · *ft*
 - [Letter: 2007 interview sheds light on Hamas’s real intentions](81238f4b-315a-427c-9861-a6247742c2ce.md) · *ft*
+- [Letter: Two bond market stories provide contrarian insights](111d4e6c-cddd-4a96-888d-3ace337d5055.md) · *ft*
 - [Letter: How gov­ern­ment provided cover for the Post Office and Fujitsu](415a8a97-f4e4-4508-a6b1-0abed6285716.md) · *ft*
 - [China’s consumer prices fall for third month as economic recovery lags](41290183-d491-4450-9765-1b001e07ba78.md) · *ft*
+- [Comfort watch: Something’s Gotta Give (2003)](d8a67b53-a243-416a-9dea-e8dc2d3b47ef.md) · *ft*
 - [Boom times for scrap metal as UK steel industry goes green](1e273a6d-2683-419c-9567-91281df3c648.md) · *markets*
 - [UK government to publish ‘tests’ on whether to pass new AI laws](61630015-faaa-4f16-a8aa-67787f46fafe.md) · *technology*
 - [Economists have been trying to become less male, pale and stale](4f7df1d6-54ab-4714-b262-9ec1add9771d.md) · *ft*
+- [Refinancing challenges loom for Europe’s commercial real estate](b798f80e-5d9d-4577-a234-dc3e98fe0b23.md) · *lex*
 - [SEC’s bitcoin ETF sign-off comes with a stark reminder of its lingering doubts](73a00ac8-1eaa-4f92-bdef-f3b5970012f7.md) · *markets*
+- [Sunglasses get the bejewelled treatment](d4ba24df-0b8e-49a3-8d91-449cd25bbbae.md) · *ft*
 - [An intrepid explorer finds the exotic in a nondescript corner of England](0e9b2d08-c0a7-4c0d-8033-2385799ad3e7.md) · *ft*
+- [Say it with clay](b220302e-3b32-4c35-9341-fee36b3c29b5.md) · *ft*
 - [Aron And The Jeri Jeri Band: Dama Bëgga Ñibi review — electronica meets Senegalese percussion](56ef3fc5-8f07-4e13-ae34-402604e2d534.md) · *ft*
 - [Stephanie Pope faces turbulent start as Boeing’s new co-pilot](21a04371-7f40-4afe-ad5f-3e3af633ae8d.md) · *ft*
 - [Could inflation turn from a problem to a solution?](03b58833-48b6-452e-9fd3-5a3209ba2f2b.md) · *markets* (equities)
 - [UK universities risk falling into deficit as foreign student numbers fall](71b4c6e0-aad9-4e07-9859-152ca7f2dae2.md) · *ft*
 - [Bonus season: Are you headed for a payout or a doughnut?](6f199392-b68b-4a8f-a54e-61c21f5793d8.md) · *ft*
+- [Make investing simpler and easier in 2024](3604ff34-a189-4866-8499-a0b9ec100a21.md) · *markets*
 - [Equities rally takes FT stock pickers by surprise](eb0062eb-08e6-4409-8e45-aafe6dee1c57.md) · *equities*
 - [Judges wary of political interference after mass exoneration of sub-postmasters](2a78edfa-a8ca-42b5-b07e-25f6bc1080f2.md) · *ft*
+- [The Vulnerables by Sigrid Nunez — lockdown in Manhattan](b76e6b3d-b817-4230-b2d0-6bc5cde73744.md) · *ft*
 - [NHS strains set to drive private health insurance growth](611fbbb5-9f68-40b0-b8b9-3992a04d2c8c.md) · *ft*
+- [The Fed decision markets need to pay more attention to](7d33ea30-26a6-42dc-a135-449ef9bf8c72.md) · *ft*
 - [Festive retail detail can offer good guidance for the year ahead](e1a0f3db-501e-4f35-b8c1-d2a064f34525.md) · *ft*
 - [How Brussels and Budapest can claim victory from a Ukraine aid compromise](4caf32f0-05f7-4327-8129-72f66beb47f2.md) · *ft*
 - [Albert Edwards sees ‘a multiyear bear market for bonds’](ecfee9b5-3b15-468f-832b-2eda043ed865.md) · *unhedged* (markets, equities)
+- [FTAV’s further reading](b9e0b7ee-a14e-4231-9276-ea0f24a23b94.md) · *alphaville*
 - [Transcript: Comfort watch — Something’s Gotta Give (2003)](65a733d1-3f9a-4bdb-acf3-30ea3de2c325.md) · *ft*
 - [UK economy rebounds in November](0417b346-9983-4137-8349-01266b7b2480.md) · *ft*
 - [Rishi Sunak announces UK military aid to Ukraine will increase to £2.5bn](8d55de91-8afc-4720-90f4-d38a78ae6648.md) · *ft*
+- [Kazakh carrier Air Astana plans London listing](e549d659-eecb-45f7-9554-2a1d120d4ce8.md) · *markets*
+- [Burberry issues profit warning on luxury slowdown](cff43769-0c01-4871-9b3b-5ed3e22feaa7.md) · *ft*
 - [Global minimum tax will put the squeeze on investors’ returns](53d7140a-88e4-4c70-8a55-1649d3d629c3.md) · *lex*
 - [Six standout smart bikes](048b4a77-81ab-4a06-b6da-88937ee384fe.md) · *technology*
 - [Geopolitical shocks test Tories and throw uncertainty on their fortunes](535c1bfc-21b4-4c01-a7ba-fd27b97fe990.md) · *ft*
 - [Kali Uchis switches to Spanish in Orquídeas — album review](0491c4e2-f114-4db1-9518-eb8624429181.md) · *ft*
+- [Talk to your kids about their spot bitcoin ETF use](cd2dbf1e-4e0e-418a-9f18-ac237d8fefc5.md) · *alphaville* (markets)
 - [Whooping cough: my suitably Dickensian Christmas present](a25bbf59-aa24-4313-a731-ef53976d1933.md) · *ft*
+- [Shippers turn to air freight to alleviate Red Sea crisis](e08309e7-fadb-4c7f-affb-b87a4fed72e4.md) · *ft*
+- [Vienna’s co-housing model offers a key to keeping families in the city](79726eaf-e4dd-4432-8254-a69fdc6af6e2.md) · *ft*
 - [Time to take stock of a garden’s ‘big picture’](5e3cd041-dd36-420e-b0c3-e911acbe5f39.md) · *ft*
 - [True Detective: Night Country TV review — unnerving anthology series returns to form](638aeb6b-2271-4218-a0ea-e99b78d42dd1.md) · *ft*
+- [A ‘catastrophic’ decline in support for shareholder activism](a54eef2c-337b-4758-a279-c737c89ffed9.md) · *markets*
 - [FT Weekend Quiz solutions](0140a583-9246-4cf4-bf78-1f59596345c9.md) · *ft*
 - [FT Weekend Quiz: Jørn Utzon, Led Zeppelin and Ivy League](60c5c1dc-ab13-4b71-bd90-30f928c50b62.md) · *ft*
+- [FT Weekend Magazine Crossword Number 673](fc0f004d-a5cd-40f2-824d-83f42f6e3780.md) · *ft*
 - [The Post Office scandal: who foots the bill?](1e3af14e-a5d4-48fd-b145-0ed9a5ea082f.md) · *ft*
+- [China’s military warns against Taiwan independence ‘plots’ ahead of election](0dad2e92-3b0e-4e07-ba4e-b13daa06acf3.md) · *ft*
+- [Gensler loses key bitcoin battle](747dcdcd-3015-425d-8b05-ecbbb25e19d8.md) · *markets*
 - [Cautious UK homebuyers force correction in sellers’ price expectations](97cbe66b-8408-4142-89dd-51a8d51a49f5.md) · *ft*
+- [Israel calls South Africa’s allegations of genocide in Gaza ‘profoundly distorted’](9cddf8bb-feb0-4722-9e9a-ff90acd6a328.md) · *ft*
 - [FTAV’s Friday chart quiz](72082f44-926b-4fac-b784-c48ce715a1db.md) · *alphaville*
+- [Can Biden compete with Trump on trade?](23425594-a7a8-4f1c-9f13-658b16d2a94b.md) · *ft*
 - [US House China panel calls Intel, Nvidia and Micron heads to testify](37deac6a-0399-4537-a041-e8a7aaeeab2d.md) · *technology*
+- [Morgan Stanley to pay $249mn to settle US block trading probes](c233f4aa-a13b-499d-a3b5-68a6ed71e7ca.md) · *markets*
+- [Alan Bates: Why I wouldn’t beat the Post Office today](1b11f96d-b96d-4ced-9dee-98c40008b172.md) · *ft*
+- [Uranium prices could power on after largest producer warns on supply, say investors](67bb40e1-59e7-4b35-9b9a-8e7c68a1f469.md) · *markets*
+- [Gearing up for the year of interest rate cuts](ea7ffd6a-7db0-4147-9b88-b7598684c040.md) · *alphaville*
 - [Luxury chill can’t hide Burberry’s homegrown woes](138db4bc-d1c2-4c97-beb7-278f53055a3c.md) · *lex*
 - [The Lex Newsletter: what Taylor Swift has to tell Boeing](12e7ab13-f9d3-47eb-94eb-69a6f3c112b6.md) · *lex*
+- [Bill Ryder-Jones: Iechyd Da — of aloneness and refuge](dd073b28-fe74-4d3d-99e7-35b04e355544.md) · *ft*
 - [US drawn further into Middle East conflict with Houthi strikes](3bcdcd1f-de6b-44f5-9bb4-229b1b3ad626.md) · *ft*
 - [Musk’s X still has one thing going for it: its users](4078fbf2-f8d0-4884-b445-5cc2de9e5987.md) · *lex*
+- [The 2024 financial market rollercoaster](98866165-33c4-4bfd-a5d6-c8ee5066dcb0.md) · *markets* (equities, ft-view)
 - [Bitcoin ETFs are a siren song, not proof of concept](5ea8fa5c-19ef-4679-93a1-63badfb4a49c.md) · *markets*
 - [Poland puts forward justice reform needed to unfreeze EU funds](a13c8db3-c5c7-4f3a-8b1a-0246394aa579.md) · *ft*
 - [Transcript: The Post Office scandal — who foots the bill?](2cdd2a9d-b4fe-4b26-8e32-b8bb33a9193a.md) · *ft*
 - [Why it pays to be picky about mortgage brokers](8d6fe926-5127-4626-ae5f-5aeaf89331dd.md) · *ft*
+- [RedBird IMI boss flies in for talks with regulator over Telegraph deal](270f8751-cdc3-4ba1-bc62-3aa26e28bb88.md) · *ft*
+- [How Ecuador became mired in a ‘state of war’ with drug gangs](be768a0f-4509-4966-b436-35a7975e2a2c.md) · *ft*
 - [The appeal of cash is being tested](13857ff3-6416-456e-b02c-de08f9ad4d15.md) · *markets*
 - [Italy’s Meloni faces friendly fire from Salvini ahead of EU elections](19c91874-2cff-494a-9582-2b415e6d88c6.md) · *ft*
+- [Letter: Philanthropy or giving — the wealth of difference](4cfe9bc5-9026-4d9e-a858-d9d62d09f512.md) · *ft*
 - [Letter: Imagine Anatole France’s take on effective altruism](912910c9-a159-465e-a570-c0849ca7322a.md) · *ft*
 - [Letter: Dictatorship to democracy — Taiwan shows the way](9b9dfccf-90c0-4764-80f6-8494ff8af81b.md) · *ft*
+- [Letter: Cool Britannia rebrand](9ff95a68-e72a-4f14-a509-fb9a0e9ddafa.md) · *ft*
+- [Post Office ‘faces £100mn tax bill’ and potential insolvency](cfdf7fc1-e845-48b5-ad3d-fbce228386f4.md) · *ft*
+- [Bitcoin’s Wall Street takeover frustrates crypto’s true believers](f626d6f7-3210-48f2-abb1-3e9b4c3af17e.md) · *markets*
 - [How the $12.5bn BlackRock-GIP deal is set to shake up investment management](8f1c7825-425e-4bae-8909-da3db52cc8d1.md) · *markets*
+- [Who should get my tip?](8d33469c-9e0b-4585-9e1f-0c7bdaeb34f7.md) · *ft*
 - [What the word can’t do](49b4223c-db5a-4d82-a7e4-8cf1a034166e.md) · *ft*
 - [Tusk warns of ‘other ways’ to pursue Polish central bank chief](9f6b8320-bfe0-4592-bd2a-5eeaf166061b.md) · *ft*
 - [Russian billionaire says he relied on Sotheby’s to navigate art purchases](90a57f57-2639-4227-a8b0-e0289ea88516.md) · *ft*

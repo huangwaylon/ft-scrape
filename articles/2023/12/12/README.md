@@ -1,11 +1,12 @@
 # 2023-12-12
 
-121 articles · [December 2023](../README.md)
+146 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,598](bdfbc3e8-21c4-4c5a-8814-d5d5f19484bf.md) · *ft*
 - [China faces the risk of a debt-deflation loop](925e1ab5-dbf9-4c38-adaf-f4ffa44998c9.md) · *ft*
 - [Hiscox to use AI for underwriting process in tie-up with Google](1b07e4bc-76f7-4627-bd3b-d9c8ba413182.md) · *technology*
 - [Judges in England and Wales told to restrict their use of AI in cases](56efacd8-880a-428a-8f46-f48c79b70c58.md) · *technology*
+- [Letter: Voting reform may offer breakthrough to populists](e67c8dfd-11f0-4a21-a3c0-5075adb5b3ef.md) · *ft*
 - [Letter: Changes have been tried before in Argentina](20b7b5ee-5f4e-4520-9d31-20f1884db8c4.md) · *ft*
 - [Letter: Teacher input still vital to pupil performance](6e77c932-710f-42c7-bae6-09c8379e49f7.md) · *ft*
 - [India bets on worker dormitories as Apple leads tech pivot from China](d3977a01-6c74-4ff8-8b3b-c6884d886350.md) · *ft*
@@ -13,6 +14,7 @@
 - [Google loses antitrust lawsuit against Epic over its app store](401e0fa1-fcfc-4eb0-a26d-9d1008624b54.md) · *technology*
 - [India tightens control of agricultural commodities ahead of election](1eaa3bf8-2604-4b47-930d-887b181508a3.md) · *markets*
 - [Deutsche Börse’s aborted proposal to Euronext highlights Europe’s IPO woes](56742a50-7583-4b8b-8a9e-b968e7119dd0.md) · *markets* (equities)
+- [Transcript: Superintelligent AI — Conscious Machines](80ab3b6c-f6bb-456c-b850-9529c36c2818.md) · *ft*
 - [Transcript: Episode 4 — Gangsters’ paradise](3623e6ae-1a60-4cf6-83e6-ab382fb6d7df.md) · *ft*
 - [Best of Money Clinic: How an ISA millionaire chooses stocks](101c66f0-2782-46bb-86c4-6b5be1e10398.md) · *ft*
 - [Rent rises slow as tenant affordability is stretched to limit](807d0760-2964-47be-80e8-17dabd3819c1.md) · *ft*
@@ -21,10 +23,13 @@
 - [Best games of 2023 — Baldur, Zelda and a Shiba Inu](d65dff56-2838-4ab7-9d9e-0eac1b661584.md) · *ft*
 - [KKR hires bankers after approaches for its song rights catalogue](b522f639-d326-42eb-b1e4-6fbafd025702.md) · *markets*
 - [EU explores emergency Ukraine funding outside bloc’s shared budget](13ae7d1b-5d6c-4180-8e89-bccae8993276.md) · *ft*
+- [Puma to end sponsorship of Israel’s national football team](93014af0-80bc-4b53-bb4a-a621d8c932b0.md) · *ft*
 - [Javier Milei summons divine assistance to help cure Argentina’s ills](b0e7ee4b-91f9-4c6f-8898-f2d06848b9ea.md) · *ft*
 - [High-yield bond ETFs attract highest flows on record in November](c8189656-4eda-497e-a733-cfdd904b19ef.md) · *markets*
+- [Insurers built €3bn exposure to struggling Signa property empire](cae0ff11-01cb-48e2-badf-e4c192caf6b6.md) · *ft*
 - [Volatility ebbs as $26bn pours into option-writing ETFs](619312b1-15c8-48c8-95d8-09cdeae95956.md) · *markets*
 - [Pyjamas to match your duvet — the new sleeper hit](1ebc0697-fd8c-4992-b552-6ac999655490.md) · *ft*
+- [Iran president’s wife steps out of the shadows](67350960-6007-46cb-bab5-b28f69679ae2.md) · *ft*
 - [Is the ECB falling behind the curve again on inflation?](ca2b5692-524f-4bd4-8eee-f5c520f43d26.md) · *ft*
 - [‘I don’t want to be Venezuelan’: Guyana region on edge over annexation threat](f53f360e-7dd2-43d4-b9dc-660c959e4ce9.md) · *ft*
 - [Seven ways to plump your pout](206ff8ae-204f-4f84-83ca-b72cd01e13e8.md) · *ft*
@@ -47,13 +52,18 @@
 - [US expects Israel to scale back Gaza offensive as soon as January](e8ed0729-acc5-4f0f-b3a1-f8413bb86ce5.md) · *ft*
 - [Rise in US core inflation highlights stubborn price pressures](51111dac-7084-4a02-9c6f-334bb86f2d3f.md) · *ft*
 - [UAE holds mass trial as it steps up crackdown on dissent during COP28](f9249386-fb39-4786-b43d-f27933475b87.md) · *ft*
+- [Ofcom proposes ban on inflation-linked price rises in mobile contracts](f53335e3-3047-44ec-8d7c-cdcaf88fcd9e.md) · *ft*
 - [EU outlines plan to avert shortages of more than 260 critical medicines](ab9e82b2-f18a-4a0f-af41-b896624f4ad8.md) · *ft*
+- [RedBird IMI closes in on £1bn deal for UK studio All3Media](6a23cc4f-3f35-46d6-bded-300125650753.md) · *ft*
 - [US nuclear start-ups battle funding challenge in race to curb emissions](c0700a01-c1e8-4e5e-8300-ac264bd25293.md) · *technology*
 - [New games with Old Masters](08b57471-f7d0-46a6-85c3-45f93d2f9f1d.md) · *ft*
 - [Milton Friedman by Jennifer Burns — portrait of an economic colossus](b950df2e-71af-44b8-bcdd-0f7f2c18974b.md) · *ft*
 - [BoE halves estimate of Basel capital hit for UK lenders](1e9144c7-d0b6-4e45-8edc-efff997e8a18.md) · *markets*
 - [Thames Water chair ‘sorry’ over loan described as equity at parliamentary grilling](81eacf30-21d8-4a7f-a68b-f566c4ede8da.md) · *ft*
 - [Sunak discovers that politics isn’t like business](b3245ddc-8e51-4f83-91c7-d5b310ee339f.md) · *ft*
+- [COP28: The struggle to say ‘fossil fuels’ out loud](b26b5af8-0cf1-424b-bafc-d2ce4760a28c.md) · *markets*
+- [Is the last mile really the hardest?](c56b9999-9013-4188-b336-2d58febfb702.md) · *ft*
+- [UK mortgage arrears hit six-year high, data shows](c336a7a2-e3d6-436d-acc1-577eb5ec9d6f.md) · *ft*
 - [UK financial regulator vows to ‘intervene’ over withheld interest payments](33b87a44-81b5-4fbc-8bb3-a240decb9716.md) · *markets*
 - [Fed should stress test US banks for China war risk, House panel says](b2413887-42cb-4f53-a178-8104a8e85bfa.md) · *ft*
 - [Asylum seeker dies on UK’s Bibby Stockholm barge](7dabbc7a-0e28-4bb5-a085-030657a68601.md) · *ft*
@@ -63,8 +73,10 @@
 - [It’s time for the west and the rest to talk to each other as equals](ed18d1a2-59b9-42e2-a4e1-b26d6f0e5e9e.md) · *ft*
 - [The Fire Within — existentialism avant la lettre?](7cf9f796-9335-4ea2-b12d-86023d4828c4.md) · *ft*
 - [Chaplin vs America — red scares, scandal and a star in exile](f465be8a-cc8a-4df5-8ac7-79382e3f7b79.md) · *ft*
+- [The private capital industry’s ‘dry powder’ has hit $4tn](cb161f56-de60-4a4d-bdf9-b0b3e0e62174.md) · *alphaville* (markets)
 - [US hits Turkish and Chinese companies over Russia trade](f34a0bc9-12a0-4a98-a42e-4e008430f824.md) · *ft*
 - [Canada: robust banks will weather mortgage storm](1d02dd3e-e942-4664-b9ed-5321accb21a5.md) · *lex*
+- [Donald Trump critic Chris Sununu backs Nikki Haley for US president](04a4f150-380f-4d1c-87d8-5fc865c7ca1f.md) · *ft*
 - [Rishi Sunak plans appearance at rightwing Italian premier’s political festival](8add03e0-d9e6-47f9-abd7-efb1187a824d.md) · *ft*
 - [Hedge fund groups sue SEC in effort to block short-selling rules](06d90faf-710b-4955-ac24-b8c8f27cfbf0.md) · *markets* (equities)
 - [Unilever: consumer watchdog sees red over green claims](a62d2893-6608-4d0f-8fe6-b3d78b971dfb.md) · *lex*
@@ -80,9 +92,12 @@
 - [Hasbro: slowdown in sales spells trouble in toy land](a5482b80-738d-4d11-be68-3411d8bbdd1b.md) · *lex*
 - [Universities must protect both speech and student safety](76e7c915-9b53-477f-a696-1266e896d112.md) · *ft-view*
 - [Google/Epic Games: storefront monopoly could upend apponomics](931912fb-bb1d-4b30-a425-50c155f73008.md) · *lex* (technology)
+- [Joe Biden warns Benjamin Netanyahu to change tack or risk losing global support](aa0bffac-d5b7-4221-a715-b7d02fd377d4.md) · *ft*
+- [Central bank lookahead](78f39596-ca25-4fff-91d2-1b8e42c6af03.md) · *markets*
 - [FirstFT: ‘Historic’ climate deal agreed at COP28](33e6da93-d93b-4e9c-920b-4f09940761e2.md) · *martin-wolf*
 - [Netflix reveals viewing data across entire catalogue for the first time](87f3dcec-ec8b-4c6c-9555-8d350e9625d8.md) · *technology*
 - [Transcript: Central bank lookahead](9934662a-9b51-4970-a615-c6b6af9ad346.md) · *ft*
+- [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](05b39dd3-4ce7-4de2-9edf-e8c585bee0b7.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](060ba435-8859-4039-82ce-6b4ac431a179.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](0cd2ee76-22ba-40d4-a218-031ff81b2565.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](0f677a4f-2ff6-4cf3-b035-2d3705fdd8b4.md) · *ft*
@@ -93,8 +108,11 @@
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](29dfdaa8-e2b6-4f40-b306-79e1c79ba4e0.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](2c6f68c4-d12e-4084-a3c1-dca7309a6d48.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](3697ac56-706c-440d-a88c-b977b01f69db.md) · *ft*
+- [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](426120b2-07f9-4a70-8624-4fb1410e4311.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](43ab01c0-b202-4ff1-99ab-7db48b34261b.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](4586973c-bb99-485f-81ea-2c8b96be305a.md) · *ft*
+- [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](4698029c-8cc1-4612-a2ab-98f67c347fd5.md) · *ft*
+- [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](49060496-067f-498c-b98b-1fac2eede17c.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](4aba858e-7fcb-4d5e-9308-12444b651731.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](5769886f-8db1-448d-b6a7-1473e39f1814.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](586b94cf-e7cc-476b-898a-80fb81ca0c19.md) · *ft*
@@ -103,8 +121,12 @@
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](6f63de3a-2181-4508-9423-6e92af49d9bf.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](74b64435-972e-41bc-a687-2f23d9bfb03d.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](78d45bf3-8693-4134-a57e-e64478899229.md) · *ft*
+- [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](7da72d37-b5af-4744-abb5-74870c275125.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](7e338c66-1bba-4516-99f1-fe0fa11f1f8e.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](7f4b14a7-e723-48c1-bc46-f0ef7eeba571.md) · *ft*
+- [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](7fd757c7-8ed6-4540-8a63-623fa6b0fd55.md) · *ft*
+- [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](84bb6fd3-57af-4c82-9681-4d15910841fa.md) · *ft*
+- [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](87fa8e80-75cd-42a3-bd91-6197c2dbebab.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](94688940-3e52-4f3a-a9f1-aed8108e50e3.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](a2ec0c43-9f0f-436c-95cc-4bf6fc1a2517.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](a9a98d5b-7bba-445b-9310-11f2fa53502d.md) · *ft*
@@ -112,13 +134,16 @@
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](afd96608-bac3-4280-98c2-f769a41f400d.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](bd0b1de9-99bb-45d7-9cf9-9d2d7d703719.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](c9a130cf-3e9b-4d8c-a31d-6155e15ab9db.md) · *ft*
+- [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](ca4f48fa-abed-4b8a-969c-9c0623a4ae6a.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](ca909638-6bae-4e7a-90ae-bed672535990.md) · *ft*
+- [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](cd25939a-4df3-4336-89ae-30e530fcabad.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](d1f3e259-bec4-4a2d-9bac-de7d86575672.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](d7b65664-d687-4418-a572-6784628d7086.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](de98defc-3ecd-4da4-97c3-55154d93ca7a.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](e260d476-b1e3-4a05-bc26-c38149b35a02.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](e38b1d28-b7f9-4f89-a578-722a865515eb.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](e6c9567f-8ea4-41eb-a0f8-cfd3c036ddde.md) · *ft*
+- [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](ea5e8814-121a-4e57-8af7-a249434e067a.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](f7529ad5-b31c-4211-962e-73825689821e.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](fa42a3ed-b2a6-451c-b51b-36303a782544.md) · *ft*
 - [News updates from December 13: Fed signals rate cuts in 2024, BP former CEO to forfeit up to £32.4mn after ‘serious misconduct’](fb05a60a-7898-43b2-9bf3-3b104918c356.md) · *ft*

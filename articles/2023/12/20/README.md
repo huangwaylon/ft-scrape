@@ -1,7 +1,8 @@
 # 2023-12-20
 
-81 articles · [December 2023](../README.md)
+126 articles · [December 2023](../README.md)
 
+- [Letter: Ofgem’s nudge eco­nom­ics](0451ede6-191a-42f7-88c3-12dd33edbb9d.md) · *ft*
 - [Letter: Unshake­able faith](8c6102a4-4576-45d9-93f6-36a1ce6405ad.md) · *ft*
 - [FT Crossword: Number 17,605](b03fcd16-af14-4bb6-b1ee-dcc9fe4e526a.md) · *ft*
 - [Correction: Gains made by Michael Dell and Sil­ver Lake](8e9a66e1-6c40-4dea-a483-bb06ca57283d.md) · *ft*
@@ -13,44 +14,68 @@
 - [Anthropic/AI: safety first mandate does not eclipse unusual set-up](9c169e74-4563-43f9-8fb7-309a418d1bf0.md) · *lex* (technology)
 - [Supply squeeze helps copper prices buck tough year for base metals](b701b1cb-728d-4968-a86e-6ebc9e7ae96d.md) · *markets*
 - [Letter: Spo­tify sub­scrip­tion fee rise is music to my ears](c883492c-8f1b-4ff1-85bf-9762c161a601.md) · *ft*
+- [Author Amy Edmondson on ‘intelligent failure’](57a827b9-dbc9-46c0-bb40-d395ac7a6e34.md) · *ft*
 - [India’s digital transformation](d738c855-4cd3-4ab8-9745-41076baa7c92.md) · *ft*
 - [How will professional services handle the Great Stagnation?](ad1ef23c-7103-4996-a5d8-c545d905fcb8.md) · *ft*
 - [European active mutual funds lose out on €8bn in revenues](80a5fd82-d4e6-4793-a7b1-88135cd24960.md) · *markets*
+- [How the hoodie became haute](3d0fed98-4591-446d-af61-bf5262987a4c.md) · *ft*
+- [The secrets of a boy racer](c7cfd756-1955-4c64-bd06-ccecf2f6eda0.md) · *ft*
 - [General Atlantic in talks to buy UK infrastructure investor Actis](4ff2c6a7-7e7b-4e55-9e33-bbc1067b849e.md) · *markets*
 - [Homes empty and tenants homeless as Argentina’s peso crisis hits rentals](18107d79-c208-46d0-8298-584d5a745744.md) · *ft*
 - [Postcard from Marrakech: a story masterclass from a Nobel prize winner](44d55f93-5752-4eca-b801-202be21dc987.md) · *ft*
 - [Recession fears in Europe punish risky borrowers with higher yields](6ce48223-4b5f-4ebf-a259-1832f4cdade2.md) · *markets* (equities)
 - [Letter: India’s steel city is a model for­eign­ers can copy](d5413b4b-c6f9-49b8-9b95-eab8a89987a3.md) · *ft*
+- [Bonus cap raises uncomfortable choice for Europe’s banking lobby](307004c1-eb93-4a60-aef1-a3e36a2d0d57.md) · *markets*
 - [Elon Musk’s X in political advertising push to offset revenue falls](b7845bef-55d5-4297-a15a-db37f71e014e.md) · *technology*
+- [German banker’s diaries add to Olaf Scholz’s political woes](c39bc15e-9287-41ca-9231-4d5a758113d5.md) · *ft*
 - [Four US soft-landing questions for 2024](ae9f2607-900a-4f55-9ff9-b0ebbef7b85a.md) · *markets*
+- [Pesellino — the National Gallery’s loveliest Christmas exhibition in years](e601adbc-07de-4555-bb67-47254a2a64e0.md) · *ft*
+- [How the Cosmopolitan is reconquering New York](774f8e9a-2601-4346-afaf-e2804377702a.md) · *ft*
 - [‘Magical’ Olympics will be worth the disruption, promises Paris 2024 chief](5a7a205a-c82b-45e8-83bd-f401b9cee410.md) · *ft*
 - [Americans won’t be terrified into rejecting Trump](5a119379-ae6e-4318-9897-942894780897.md) · *ft*
 - [How migration is pushing Europe to the right](aad0afd4-57cf-4d34-ae42-7397354600de.md) · *ft*
+- [There is more to AI regulation than safety](b259b126-225b-4158-90a0-abebfd0119fc.md) · *technology*
+- [European telcoms group Lebara explores sale](98c58584-12dc-4656-bb9c-83ea9e41232f.md) · *ft*
+- [LVMH’s Antoine Arnault defends incremental approach to emissions](694d56fc-35ee-45c5-8619-62399fd33f37.md) · *ft*
 - [The final Credit Suisse postmortem](bd07bdf3-438d-4d15-b128-d8bf4f1cde32.md) · *technology*
 - [The legal case for seizing Russia’s assets](adb09fd6-e5f7-4099-9994-806814b4c9b4.md) · *equities*
 - [Alibaba chief takes direct control of under-pressure Chinese ecommerce business](d7465483-943f-4876-93e6-78d42f7624c5.md) · *technology*
+- [Transcript: Author Amy Edmondson on ‘intelligent failure’](7da63978-fca5-47f5-96ff-bbe9c9dd84b0.md) · *ft*
+- [Transcript: India’s digital transformation](ad939f31-02d0-4197-858a-e5d729664366.md) · *ft*
 - [EU set to clinch compromise deal on new debt and deficit rules](32af4218-b6e5-4908-ac7a-9ce0542e2616.md) · *ft*
 - [China’s debt isn’t the problem](630f828c-ce4b-4f41-a867-9593bfaf0528.md) · *alphaville*
 - [Exuberance revisited](3120f43f-0b4d-4984-a939-3cc47e31f0f4.md) · *unhedged* (markets, equities)
 - [Japan’s crisis-plagued Toshiba delists and enters era of private ownership](298c7dd7-63d7-4513-b1d7-e9d99f5e3b51.md) · *markets* (equities)
+- [UK inflation falls to 3.9% in November](b27ae951-df80-41eb-8058-f8313ce8648e.md) · *ft*
 - [Electric scooter rental pioneer Bird files for bankruptcy](68e92b92-4d4a-4c34-9c50-0933882123b2.md) · *technology*
 - [FTAV’s further reading](acf2e4c4-9d99-4069-aeaa-7b02b7b7631f.md) · *alphaville*
 - [Sunak’s ‘five pledges’ strategy doesn’t cut the mustard. What next?](59318436-485c-4183-827e-df265b2c9b65.md) · *ft*
 - [Leftover Christmas shawarmas — a Dina Macki recipe](b5ed36e9-792a-4927-a561-af04fb406daf.md) · *ft*
 - [Why I’m ditching the Aga for the BBQ this Christmas](167f911e-0799-4d9b-bcbb-431f117eaba9.md) · *ft*
+- [Toyota’s Daihatsu halts global shipments over safety testing scandal](97d831b2-60d4-4693-af39-808f5ff72ca8.md) · *ft*
 - [AI machine cannot be called an inventor, rules UK court](7bccf980-9eaf-40d9-92b6-ab3ffb43c98d.md) · *technology*
 - [Harrison Ford hagiography Timeless Heroes is brightened by old Indiana Jones treasures — review](6e67b44d-bfba-4ae8-a9da-fa4285a0ab34.md) · *ft*
+- [ClientEarth issues stark warning to UK pension funds over climate risk](59f979e0-1067-421e-bff6-e5f84fdf57f9.md) · *markets*
+- [UK to sign post-Brexit financial services deal with Switzerland](e4865434-1649-4248-b940-4a5174ab2355.md) · *markets*
 - [Germany moves to seize €720mn of Russian group’s assets](59115d77-109a-4794-aed8-5be1e1cb6736.md) · *ft*
+- [Time is of the essence in defending Ukraine](36ba12ed-7a0f-4a3a-870e-b38363ad92d9.md) · *ft*
 - [BASF names China head Markus Kamieth as chief executive](6ab60238-3d70-4527-ad2b-839637e6fb28.md) · *ft*
 - [The clearest sign of a party pressing self-destruct](b01c9eca-d32a-4685-bf67-206fb8f09404.md) · *ft*
+- [Move over, Lucian — artistic wannabes are now hogging the bar](8e801f71-b201-4022-bca0-111a3557d796.md) · *ft*
+- [PlayStation sales and blockbuster games propel console market back to growth](3b89e9f7-e3cf-4e60-bfa4-987af24efa75.md) · *technology*
 - [Rock ’n’ Roll, Hampstead Theatre review — Tom Stoppard revival rolls along but does not rock](7599df28-d9cd-42f1-864a-dc9056d9dcc4.md) · *ft*
 - [The Fair Maid of the West, Swan Theatre review — joyously unfaithful adaptation updates Elizabethan play](8af36b81-9b81-4629-abf9-fe338fe8077b.md) · *ft*
+- [Complaints about British TV shows double in 2023](c4abe4eb-b679-4a11-b4f5-223aacbf21ab.md) · *ft*
 - [Toyota: Daihatsu’s crash test dummies fail risk inspection](c59c58e9-1196-492d-86cf-68022b1f1243.md) · *lex*
 - [US-led coalition to create safe corridor in Red Sea as ship diversions mount](838255e0-8b25-4c89-bb1b-f956a8160db0.md) · *markets*
+- [Tusk takes Polish state TV news channel off air](4321e681-f81c-4111-b3b5-13260a6c2d33.md) · *ft*
 - [H2O Asset Management hit with investor lawsuit claiming €700mn losses](66da1ec6-ae97-467a-8f0f-1450e7702d8a.md) · *markets*
+- [Global trade shudders over blockages in the Suez and Panama canals](274fac45-7f38-493f-8ce8-7b7ea3e54ad0.md) · *markets* (ft-view)
 - [Latvia’s ex-central bank chief sentenced to 6 years’ jail for corruption](6bcc4100-171f-4181-bb28-be34b883a446.md) · *ft*
 - [Law must ignore the political hand-wringing around Trump](78af34f9-d5e4-44ad-bfdd-37cab045a5df.md) · *ft*
+- [Carol & the End of the World, Netflix review — surprisingly tender apocalyptic cartoon](7b55db62-88c6-442f-89b0-60852ba17336.md) · *ft*
 - [My favourite gift – as suggested by the Aesthetes](6618f9bc-aaa7-4bfa-83cc-5ba9b64c4097.md) · *ft*
+- [Heavenly inspiration works wonders](e3e8c889-9a1f-4d2b-aaef-a233a25cf50f.md) · *ft*
 - [Raiffeisen: sanctions police must give Deripaska deal forensic scrutiny](31f8c595-a58f-45e2-a339-111ee0f0be07.md) · *lex*
 - [EU ministers agree tough debt-reduction rules](62b70a23-ed5b-4cb2-b760-76aa9cc31180.md) · *ft*
 - [BP CEO: curtains for Looney should not open wide window of opportunity](97b773c1-03f4-43cf-b892-22625ec38608.md) · *lex*
@@ -59,10 +84,17 @@
 - [Rare bright spot for Rishi Sunak as UK inflation tumbles](9b01ac20-d174-43fc-8540-1011ae925c7b.md) · *ft*
 - [Celebrating the immaculate disinflation](c71aefd9-ef35-4237-a726-27790fa2f4ce.md) · *alphaville*
 - [Ørsted to press ahead with world’s largest offshore wind farm in North Sea](4d3cc6d4-f479-4607-9574-63e320af80ff.md) · *ft*
+- [‘Stop doing stupid things’: Martin Wolf on the UK](d4765be1-205d-463d-a146-3ff1042ca456.md) · *ft*
+- [Congo election hit by voting delays as opposition seeks to oust Tshisekedi](0143b97e-a8ae-4908-9d64-4710d0ca5702.md) · *ft*
 - [‘Jet fuel for the base’: Donald Trump and the explosive Colorado ruling](7f7691a2-6cc8-40b7-9242-f2dddb3dadd9.md) · *ft*
+- [E-scooters: wheels come off start-up with Bird-brained business plan](955f93d3-5642-4877-8faf-e92243d94e07.md) · *lex* (technology)
 - [Defence contractor ‘Fat Leonard’ and Maduro ally Alex Saab exchanged in US-Venezuela deal](7377c569-c013-49aa-97b3-3c921ea0b7ef.md) · *ft*
 - [Warburg Pincus teams up with Horta-Osório on €6bn bid for telecoms assets](4d73cb8e-78ee-42d8-9121-7c47da177782.md) · *markets*
 - [Bank of England takes heat for hawkish stance as UK inflation cools](f2f4e235-e94e-47f0-9822-3da5e3f053e9.md) · *ft*
+- [UK public sector pay deals in 2023 were one-offs, warn ministers](9b8efa1b-7ef7-47a0-9b80-ac71db745176.md) · *ft*
+- [FirstFT: Warner and Paramount hold early stage talks](cab48689-149a-4420-834e-7b9d6fc56c97.md) · *markets*
+- [Transcript: ‘Stop doing stupid things’ — Martin Wolf on the UK](0241c057-0a9a-4d83-8543-294235cdba43.md) · *martin-wolf*
+- [Warner Bros Discovery and Paramount CEOs hold exploratory merger talks](9bdbc5d0-fd74-4277-ba01-998a8250c46c.md) · *technology*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](05da2349-882f-448b-bf2e-70e8f20ec361.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](3ba2c0a0-a4db-47ee-a4fa-048bb63b2959.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](429ececd-ec0c-4d76-94c1-2451afabb364.md) · *ft*
@@ -72,14 +104,27 @@
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](4da2ae1d-9640-482a-ab03-7c1c8e58c80f.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](54715edf-6672-47e2-ab13-178ca3ce80f2.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](586e190f-6c27-455f-8c67-b9c0b3163d72.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](5ba180d0-28e6-40a2-a026-d8758084abe3.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](5c4be5cf-c06c-4087-b953-1eb05ccc6a91.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](6237b241-b20d-4e6e-b61c-898e5225eec6.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](6a9446d7-e9ea-40ac-b1c0-048699342735.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](6ce7c6fe-93fc-4a85-aa95-d605ed1808d8.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](7a428939-f566-4858-a853-c48f066e39e2.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](83262323-8d38-4708-a9b1-722798f7e88d.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](8785c08e-655f-422b-b67f-87a128be615b.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](8ba26c89-9add-42f1-b138-baf646a7fd73.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](918ac73d-f211-4954-9f3b-f0f73ae69caf.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](969da1b9-6e59-4f36-addb-7a13e84912f4.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](9a518674-c3fb-43be-af1f-eb35393f2305.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](a9ea2ff1-def9-4d7c-abbe-728b2bff8e85.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](ae24c8c2-3c22-4b94-a3be-57beaeef385e.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](bb8790b1-766d-4311-932f-79a2179e0e19.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](bbe8fbfe-4daf-4f45-a4c6-b61fd0477572.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](da72a9a3-0fe1-4c33-a12e-2a772ccceab6.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](dfff3a46-5c56-4810-a768-51043a9191f6.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](e262eb1f-09c7-4c46-aa0e-fa632689416c.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](e2a9f983-5248-4fc8-b0b2-46a4f8648925.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](e2ab6227-f082-4275-bedf-b9089740f831.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](e40f5d21-f369-4376-bd4b-2a01a25b465e.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](f9bba4e5-2b73-4e8c-a41b-483e8516d816.md) · *ft*
+- [Wells Fargo branch workers vote to form union in a first for major US bank](9ef92b45-2f33-4e0c-94e1-ea7db7dc58da.md) · *ft*

@@ -1,11 +1,12 @@
 # 2023-11-29
 
-178 articles · [November 2023](../README.md)
+189 articles · [November 2023](../README.md)
 
 - [Letter: Budget deficits alone don’t capture the full picture](8949b597-d9b1-45a3-88b7-83926c4ba6f2.md) · *martin-wolf*
 - [FT Crossword: Number 17,587](0ad9b6ee-60ed-430b-b720-d47d7e60f9ea.md) · *ft*
 - [Letter: Kant’s crooked timber of humanity comes to mind](aa32593f-6e12-4216-9e3e-5f2577676429.md) · *ft*
 - [Letter: LSE reforms — a ‘loathed proxy adviser’ speaks out](284d8588-8a57-4ad9-90e5-ab33386f2426.md) · *ft*
+- [Letter: Why the AT1 bond is enjoying a Swiss comeback](e94ef746-11aa-4072-98ae-1a6f86bad03e.md) · *ft*
 - [Sunak faces revolt from right wing over net migration](774727aa-c18e-4a32-8c9a-7166f7183431.md) · *ft*
 - [Uber courts London’s black-cab drivers in push to expand services](9403bd43-74fc-4daf-9532-aa12b1457d97.md) · *technology*
 - [Letter: ‘Hanification’ of China’s mosques is a sorry tale](a8b14170-fe41-470c-8ee3-bbed00b352b1.md) · *ft*
@@ -60,13 +61,16 @@
 - [UK regulator to force investment advisers to set aside buffer for redress claims](6ffe5448-b871-441c-ae4e-f3de83271456.md) · *markets*
 - [UK watchdog accuses food brands of increasing prices by more than costs](4945e75e-1d8b-4965-81b1-e92f0244b2cc.md) · *ft*
 - [Jack Ma urges ‘change and reform’ at Alibaba](0b3348bd-eae6-4b0e-a177-48b21c2141e6.md) · *technology*
+- [‘Take a simple idea and take it seriously’: Charlie Munger in his own words](dbb1dbf4-9f2d-4305-a735-bc6f1424593b.md) · *ft*
 - [‘Safest graveyard’ phrase will stick amid Tory worry about financial regulators](a1b013bb-64f5-4eb3-ac27-b5a85ad4aed5.md) · *markets*
 - [Far-right ministers put pressure on Netanyahu as Hamas frees 16 hostages](2366782b-c28c-4dee-bfa5-c8e821ed4869.md) · *ft*
+- [Hargreaves Lansdown appoints new chair](f2f8f590-ffdf-4686-bac1-49e575dc97b4.md) · *ft*
 - [US Supreme Court’s conservatives sceptical of SEC’s in-house courts](9b5bde34-4173-4f8a-af20-4359a61a2530.md) · *ft*
 - [OECD says markets wrong on interest rate cuts](6d626236-e316-493c-978c-7a15c9fbd400.md) · *ft*
 - [Deutsche Bank chief says EU should consider scrapping bonus cap](4f5eb7fc-fd51-45c2-ac23-2c08ae0170f3.md) · *markets*
 - [Vietnam raises multinational corporate tax rate in blow to Samsung and Intel](43db46e0-2744-4b4a-90d5-4cd7097c7d55.md) · *ft*
 - [European luxury property group Signa files for administration](f5dfec07-a727-4d07-b57e-1aefcf4f1b06.md) · *ft*
+- [An insider’s guide to Hong Kong](e3c8563f-49fa-443c-a8dd-beca8cef01fc.md) · *ft*
 - [LME wins High Court ruling over cancelled nickel trades](7d778448-08c6-4b3f-87a3-c3ab528e8e2a.md) · *markets*
 - [India to investigate US allegations of foiled Sikh assassination plot](2a9c2926-1eba-476d-88de-5e6bd82cb924.md) · *ft*
 - [Britain needs a new public body to spur productivity](3c9b4dae-6f96-40f9-9503-812cd478910f.md) · *ft*
@@ -134,6 +138,7 @@
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](08569984-f094-439e-9c23-1794c7204ef2.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](10388d13-833c-4f32-bec7-79398c336ab1.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](13da30d3-de8a-4788-8ac7-d30bfa62aa35.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](16246abe-234f-427f-8e8d-6bb0d935015f.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](20e30faf-a4b2-493d-b5e2-8565c02695fc.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](22cfd906-df3a-4236-99f5-d0bf154bafb5.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](2c39d8a7-2e86-4aa2-87cb-b4fe7e1c1b3c.md) · *ft*
@@ -164,17 +169,23 @@
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](9aa0103f-5ef4-4c43-8e70-485c7294971d.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](a758dc24-2896-4e45-94c3-af01ddf4cc20.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](a8b1dbd2-8876-4680-aee4-f20b58f52851.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](aa9aa3d1-07ce-47e7-8ff0-b6993287062a.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](af2cb39b-22a7-4957-843a-fc4129d09abd.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](af6990c1-ece9-4e27-ad52-c415fd33a183.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](b1f58f77-adbc-4e35-9f7d-9ba3f90c3119.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](b27cbb2f-c824-4ff7-bdda-1892b7ed7674.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](b2d9450a-f192-4313-bb6a-438e029eda50.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](b36f06b6-28c2-4397-8a73-883e88b902aa.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](b6365ad6-1843-40c6-becc-d99c4339e045.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](b6dddade-22d4-41ac-b2cc-2e219049edf6.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](b86e471d-69ef-44f1-9d5e-12eac68fb9cd.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](b8ad42fc-9764-400c-9824-3827bceb6747.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](bae9d102-660d-4ac4-a57f-483beba4bfd0.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](be4ad281-0e1d-490a-ac96-aee6737412b9.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](bea1de93-50f8-4425-b8d8-a1456a99b010.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](c1c1900f-fe93-4f42-b22c-51d9562867d2.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](ca7e0a5e-c5a2-41f8-9788-005430c7844b.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](cd4027c6-38af-493d-96e1-ba62d075963a.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](d97994ce-3eaf-4cb8-9548-514407d9c14e.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](f6a9c9eb-35bd-4637-b6e2-a9c3788de88a.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](fc56601f-74e5-4f14-ad23-6a1e0be44ec8.md) · *ft*

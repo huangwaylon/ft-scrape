@@ -1,29 +1,36 @@
 # 2023-12-03
 
-84 articles · [December 2023](../README.md)
+94 articles · [December 2023](../README.md)
 
 - [Chinese borrowers default in record numbers as economic crisis deepens](f144f763-873c-4b4d-99e7-5e71ae07316d.md) · *ft*
 - [How alcohol became a crutch for professional women](5ea8756f-b444-4af5-ad8c-6ea81bd14b3d.md) · *ft*
 - [More state aid will not help Europe compete, warns Belgian PM](a84b7fee-4d83-446c-a2f2-254962c882d1.md) · *ft*
 - [US CEOs start to contemplate Trump, round 2](e22d8e6e-3265-41d7-a468-bd861a88dba0.md) · *ft*
 - [Slowing inflation piles pressure on central banks to pivot](5bf9e795-59a5-470c-ad4b-f8c1dc3b1bee.md) · *ft*
+- [Are workplace romances a savvy investment?](6c5abae9-9d4b-4af9-945a-408ce24b8762.md) · *ft*
 - [No more business as usual: the case for carbon pricing](921381a8-48a4-4bb9-9196-b1d49f871bb7.md) · *ft*
 - [Gush of cash into money market funds tipped to continue in 2024](e3e5ad22-64b3-43f5-8592-eb21bb83f289.md) · *markets*
 - [NHS paying private sector to carry out more medical operations](5620e0d0-aa7e-49fa-b37b-0d3ee1cbd37c.md) · *ft*
 - [The cosmic vision of Bijoy Jain](f3cb9cf1-2e46-4aa8-8dc7-d48b26384acb.md) · *ft*
 - [Insurer Aspen chooses New York over London for planned $4bn IPO](2799c200-a3ea-4cb1-9705-38d375656967.md) · *markets*
+- [The condo king betting that Miami’s Covid-era boom is here to stay](16e02eda-7884-4506-8227-0bad04698488.md) · *ft*
 - [Russian army snaps up Chinese off-road buggies popular in US](a1d6fd56-120c-4ce8-9684-738c1376e135.md) · *ft*
 - [EY claims success in using AI to find audit frauds](b18961f1-c65c-433b-8dd4-05196fa0e40a.md) · *technology*
 - [Canadian pension giant warns against UK plan to push schemes into private equity](9f707cac-0042-47b1-a4d6-c15504e08c68.md) · *markets*
 - [AstraZeneca ties up with AI biologics company to develop cancer drug](3d8a0ec6-5b04-486f-af2b-15de1486ffaf.md) · *technology*
 - [Menopause policies: say yah boo to taboo and raise productivity](2cc974fb-a8ec-4a7a-a568-427b5f125e8c.md) · *lex*
+- [EY to cut a further 150 UK jobs as Big Four firms grapple with waning demand](83f46b5e-ac6d-42d9-a469-fae264d06c75.md) · *ft*
 - [Tourist dies in knife attack near Eiffel Tower in Paris](ddaa2d31-b3e3-4788-86ae-cf02550c7069.md) · *ft*
+- [Tech funds adopt private equity strategies in race to return cash to investors](6e70fed4-eecf-46f1-83cb-9d20da9c1d7f.md) · *markets* (technology)
 - [Nikki Haley tries to be all things to all Republicans as she takes on Trump](65c4a125-9b81-4bee-a027-81490b6882d6.md) · *ft*
 - [The inflation battle enters the hard last mile](865681af-041c-4b7e-b14d-0f0f193e28ad.md) · *ft-view*
 - [15 festive events in the UK to book now](6e151fd5-2270-4cf1-ba68-f99919f53be5.md) · *ft*
+- [Narendra Modi’s BJP triumphs in India state elections](399d90cb-12de-4f89-afcd-fbfe7d1abbcb.md) · *ft*
 - [Top legal experts to join review of disclosure rules and fraud laws in England](22c64be3-51e5-40e1-8d78-f3dfa3411968.md) · *ft*
+- [How the US Supreme Court could thwart a prospective wealth tax](6b700a29-0ebd-493a-9888-01046bfb8592.md) · *ft*
 - [Did US hiring accelerate in November?](59ab9a4e-6a97-4999-ad01-6ea794871c28.md) · *markets*
 - [How to tackle the UK higher education crisis](bec46894-cb85-4109-bfe3-0e65c5b5093b.md) · *ft*
+- [Israel pounds southern Gaza after US warning on civilian deaths](e605513c-9dff-415c-859b-70aa93adb269.md) · *ft*
 - [Keir Starmer sparks backlash with praise of Margaret Thatcher](f7394525-76a1-462c-a6e5-fe8273df4f7f.md) · *ft*
 - [Island strife: Greece serves Germany a dose of its own medicine](664102c0-af89-4312-aa4b-6c3b3873e308.md) · *ft*
 - [Labour could abandon Rishi Sunak’s maths reforms to focus on primary school provision](dca290b2-fab3-46d2-9925-30fca9a352cc.md) · *ft*
@@ -31,9 +38,11 @@
 - [Evergrande creditors make last push to avert liquidation order](05de7dfa-3176-431a-8774-f7a092f239e4.md) · *ft*
 - [UN secretary-general lambasts COP28 presidency’s net zero charter](8c6e1806-5d4a-4882-be26-c740e7482317.md) · *markets*
 - [Getting women on course for business school](5adf2660-7e74-4553-b579-1517c60ffa16.md) · *ft*
+- [Beyond tech: the extra skills needed to future-proof careers](00b2f8e6-7875-4599-8d99-aaec776d0d84.md) · *ft*
 - [How a dancer stepped up to launch a start-up](f0208e78-931d-4cbe-906e-5e2f10b664d2.md) · *ft*
 - [Europe’s business schools must prepare for a turbulent future](339be407-cb85-46c9-a2b4-baf766b1228b.md) · *ft*
 - [My lessons from business school](e61d8a05-60b9-4e39-9b8e-068374036016.md) · *ft*
+- [European Business Schools ranking: profiles](137172ce-0b93-48df-b50e-500081133ccc.md) · *ft*
 - [European business schools, in charts](bd895556-14e7-45b0-aca5-6fc595ead48c.md) · *ft*
 - [Executive MBA alumna’s personal energy transition](42490257-2a17-4b42-9532-804226374887.md) · *ft*
 - [French, UK and Spanish institutions top new ranking of European business schools](e8d18cbb-b14b-4641-91bf-e9441f45ff3d.md) · *ft*
@@ -44,6 +53,7 @@
 - [Economics class podcast: Rishi Sunak’s big fat Greek row](55136dcc-2932-4c4e-bb9f-87558ba278e9.md) · *ft*
 - [Politics class: Spare us the sanctimony on fit and proper media owners](9495f15d-62bd-485d-be4f-2c484ed419f1.md) · *ft*
 - [Business class: Nissan to lead £2bn electric-car investment in Sunderland plant](fd55d66f-dfe5-4e97-b057-bd0c36709d6a.md) · *ft*
+- [FirstFT: Evergrande creditors press for last-minute agreement to avert liquidation order](8af95ff6-2f70-4341-b564-e58c2fa6edef.md) · *ft*
 - [Benefit limit one of ‘biggest drivers’ of child poverty in England, say charities](dedaf066-f182-400a-afd0-58d0870b7bb6.md) · *ft*
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](01756c8b-1c7a-4aa0-83ce-11850f877372.md) · *ft*
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](0b2ff76e-edfb-470b-8485-8693d3aa8583.md) · *ft*

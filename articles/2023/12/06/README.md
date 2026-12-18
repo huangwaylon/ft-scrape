@@ -1,6 +1,6 @@
 # 2023-12-06
 
-152 articles · [December 2023](../README.md)
+157 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,593](45825276-29fb-4de2-b896-7390a1939b2b.md) · *ft*
 - [Letter: Kyiv will be keeping a close eye on US elections](cc883d66-ab3f-4f61-b67b-1630a3ed65ef.md) · *ft*
@@ -25,6 +25,7 @@
 - [The crackdown on Ukraine’s oligarchs](b16bf75d-ce45-4d4d-ab39-32af6d7e089b.md) · *ft*
 - [Strategic lay-offs — an Amy Hwang cartoon](174e6df1-7d74-4d26-95a3-6005e9e2b46a.md) · *ft*
 - [COP’s love-hate relationship with business](0f22aac6-2907-420a-abaf-6b85da5f40bf.md) · *ft*
+- [Is radical transparency the best weapon in companies’ cyber war?](5af437ad-b241-4e46-904b-ba14f941e12c.md) · *technology*
 - [Brazil’s Natura explored offloading cosmetics group Avon International](6f935161-4c80-4d5d-925c-9efc96487db7.md) · *ft*
 - [What to wear when you’re throwing a party](db2cb13a-18b2-4787-bd14-5228057ded2c.md) · *ft*
 - [No 1 Poultry lender Bank of Ireland faces loss on home of Coq d’Argent](87e3f9e4-e816-4e77-9ca2-447075f16333.md) · *ft*
@@ -84,6 +85,7 @@
 - [BlackRock to roll out first generative AI tools to clients next month](3f3431f1-d6dc-4310-9edc-3bc8cdc46caa.md) · *markets* (technology)
 - [G7 to ban Russian diamond imports from January](cc636fc6-607c-41ce-8fd4-ade2337f24ba.md) · *ft*
 - [Recep Tayyip Erdoğan demands US F-16 jets for approval of Sweden Nato bid](22c9ba4e-554c-4588-aa56-304207214853.md) · *ft*
+- [Google’s ‘Gemini’ makes mobile breakthrough for generative AI](5841a809-00fa-4a1f-8709-71301d7de242.md) · *technology*
 - [UK fraud agency opens probe into aircraft parts supplier](b7002316-eada-49e2-9224-5fa6f1cb0c17.md) · *ft*
 - [ExxonMobil aims for higher oil production with capital spending boost](ec83a0da-c77d-4f28-b583-242398d93d22.md) · *markets*
 - [Bruges is in full Christmas mode but no gifts for local homebuyers](bd2ac252-a602-4300-b435-9ccb4f6d613c.md) · *ft*
@@ -115,13 +117,16 @@
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](06881318-c470-4332-8d8a-eccdae835d5d.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](0c0c4285-29ed-4086-a431-d58ee4504bca.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](0cc55347-d5a7-4e0e-a525-45f9a2779602.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](15839a12-8cb4-4050-82d3-252cfa0c2752.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](3030fef9-2d12-4367-b9f8-4659940a0dc1.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](34286ac5-b744-4045-a57c-b3d977efc85f.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](37ca3be8-cff9-4604-a3ae-64a4ec0b926f.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](40354df9-90ea-42d1-bb3b-b1141c2368b6.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](40c85073-b013-4628-89fe-f3c45a60b864.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](412bc7a9-8661-4cc3-9678-8d30dde4703f.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](43b80416-e225-452d-8fb6-ab24d54537d6.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](44eef9f9-4340-4d30-a57e-943fd9c86699.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](550413f9-039d-4cb9-b128-f86434241148.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](5a654fb2-b74a-4e8d-a8b2-835c43d41d46.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](5cacc310-4b4f-4197-ae48-77ea90c87cff.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](5dc9c17a-c336-4d4a-af41-037676efc50e.md) · *ft*

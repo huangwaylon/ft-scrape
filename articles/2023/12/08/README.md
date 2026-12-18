@@ -1,6 +1,6 @@
 # 2023-12-08
 
-120 articles · [December 2023](../README.md)
+126 articles · [December 2023](../README.md)
 
 - [Sunak seeks to challenge international law with new Rwanda plan](ee22d2a5-3dab-4acd-9ce7-e8aa0fd524bd.md) · *ft*
 - [FT Crossword: Number 17,595](64b52a5c-a913-4c4f-a8ca-414282370d70.md) · *ft*
@@ -18,6 +18,7 @@
 - [Culture chat: ‘Napoleon’ with historian Simon Schama](48acb59c-c0b3-4bb8-99e5-a098929aea9a.md) · *ft*
 - [Beethoven: Missa solemnis album review — period instruments bloom in 11th-century church](141d853e-ced3-4b0c-8208-c9aeabe74ce4.md) · *ft*
 - [UK regulatory delays are dissuading European ETF issuers](b1849794-c6c7-4125-ba57-2b81e35d4232.md) · *markets*
+- [Dominique Dalcan celebrates female Arabic voices on Last Night a Woman Saved My Life — review](cfa2ee6f-799b-4206-9e8a-80514281aa81.md) · *ft*
 - [Claims managers face threat of Ombudsman fees](42641fc3-8e8f-483e-84a4-8237567c5fcc.md) · *markets*
 - [Finding good investment returns in ill winds](e28bcddd-2702-411b-bb2a-802d18839ac3.md) · *markets* (equities, technology)
 - [The best way to invest in gold](1ec4f363-87ae-4d20-a5a0-7d361725a3f7.md) · *markets*
@@ -38,6 +39,7 @@
 - [Mark Cuban considers his next gamble after sale of Dallas Mavericks stake](e5b3abe1-3e13-4852-b1de-9e66d47c7029.md) · *ft*
 - [The nightmare economic in-tray awaiting Argentina’s Javier Milei](4213be36-a122-4649-9214-4e763b098dc7.md) · *markets*
 - [‘Unusual convoy’: the mission to retrieve 900,000 banknotes from north Gaza](4efde557-1c78-45ad-9982-8855e1837fdd.md) · *ft*
+- [Rome whips up storm over Hitler’s favourite ancient statue](53f784e4-078d-4432-a09a-22f0003d27d2.md) · *ft*
 - [Danone’s Chechen takeover: inside a Russian expropriation](adb43967-06f8-4d60-a6c1-b5ed262f7dbf.md) · *ft*
 - [Artist and philanthropist Vuslat Doğan Sabancı talks taste](b10294c0-d85a-4858-ac15-0f318a58a8db.md) · *ft*
 - [A father’s quest for freedom for the man convicted of killing his daughter](196a3549-3caa-47ef-b593-2e0c303920ef.md) · *ft*
@@ -52,11 +54,13 @@
 - [Rishi Sunak told new Rwanda plan has ‘50% chance at best’ of working](776fabe0-ac55-4a2b-b411-b85a503cf86b.md) · *ft*
 - [Indonesia hopes global investors will follow the carmakers](69831b49-13e0-422e-9cb6-a1a0517f670d.md) · *ft*
 - [18 gifts that spread the love](e9778959-3b91-40a3-b42f-b3458d6a8f07.md) · *ft*
+- [The queens of NYC philanthropy](5ce425c5-59aa-4058-94e9-d35d46443673.md) · *ft*
 - [Rishi Sunak’s corrosive ‘stop the boats’ strategy slides further from reality](e58f3d3a-061e-474c-861d-54ee2835fdd5.md) · *ft*
 - [Shrinking economy in Japan casts doubt on BoJ rate raise bets](20dc4d44-013b-4c39-ad5c-8e8d2effc1cb.md) · *markets*
 - [Spain’s Nadia Calviño secures European Investment Bank presidency](71b6d7ad-c47d-4480-84e3-ab28414036b9.md) · *ft*
 - [US economy added 199,000 jobs in November](35fa3031-83c6-4422-a2ce-5f977ba7513d.md) · *ft*
 - [US lawyer who put Big Tobacco on trial takes aim at sports betting](497fdb45-fe81-4b13-97d0-70abe667b94f.md) · *ft*
+- [UK and US regulators examine Microsoft’s ties to OpenAI](c3e8acee-536a-47c2-9322-464d14c51053.md) · *technology*
 - [Building costs at deflation ‘tipping point’ says Berkeley Group](0e4e381e-0c83-41cc-9e8d-c2eccba31fec.md) · *ft*
 - [When I grow up I want to be president](284adc14-1be1-4357-9ef1-0bd5f169301b.md) · *ft*
 - [Chevengur — Andrey Platonov’s risky critique of early Stalinism](dbff0cfa-3bb9-4f62-a7ff-6ceec13ebf7b.md) · *ft*
@@ -81,6 +85,7 @@
 - [Scottish government loses legal challenge over gender identity reform](ed9ab4df-f199-4148-9067-82d68d3e766e.md) · *ft*
 - [Finnish court blocks extradition of Russian warlord to Ukraine](0cf25719-43ad-46e5-b077-c82590e5bd7b.md) · *ft*
 - [Nigeria’s Dangote oil refinery closer to production after years of delays](4de46180-4199-44ff-91ef-522e7b8ff66a.md) · *markets*
+- [‘The most obnoxious blowhard in America’](5955ba24-9669-492c-8a37-d4e74474bb75.md) · *ft*
 - [House & Home Christmas Special 2023](de67cd0b-5bac-47c8-a753-5903a45ef9e0.md) · *ft*
 - [Apple suppliers: bets on Vietnam will pay off](404827c6-d2b9-429d-aa72-b985b1cfa517.md) · *lex* (technology)
 - [Benjamin Zephaniah, poet, 1958-2023](ec7ad723-bbeb-47ac-abd5-79ebb5206c26.md) · *ft*
@@ -94,6 +99,7 @@
 - [Unions threaten to ‘name and shame’ UK employers who enforce new labour laws](34555abd-3706-4359-a437-2b0af4706938.md) · *ft*
 - [Transcript: Rwanda plan reignites Tory civil war](a588342b-577a-4a98-8a52-61aaf5949119.md) · *ft*
 - [Metaverse aside, Zuckerberg has had a surprisingly good year](f7e67ccd-d6eb-4458-8c76-c5da08de79ba.md) · *technology*
+- [Investors’ Chronicle: Paragon, Redde Northgate, Tui](5d053c45-bb68-4a73-8c4b-dc4d32cb3acb.md) · *ft*
 - [Directors’ Deals: Metro Bank chiefs buy into capital raise](acfb825b-70c8-4201-897d-cc1676d2f617.md) · *technology*
 - [Eastern European nations pave way for Baku to host COP29](95965689-d79b-4924-992a-8b4a9d7a8fe6.md) · *ft*
 - [RH: luxury furniture retailer seeks growth not profit](6ec20e53-29b5-45f6-9be2-6ab34f131a48.md) · *lex*

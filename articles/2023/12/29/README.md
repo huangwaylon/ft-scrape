@@ -1,11 +1,16 @@
 # 2023-12-29
 
-56 articles · [December 2023](../README.md)
+64 articles · [December 2023](../README.md)
 
+- [FT Crossword: Number 17,614](d9aee1f3-3720-4f63-8b79-665a7d7cd299.md) · *ft*
 - [Blair government considered detaining asylum seekers on Scottish island](36a26f5e-87b8-49ba-b134-496054648577.md) · *ft*
+- [Tony Blair ignored warnings from senior colleagues about ID card scheme](d94c5f67-ccd1-4231-9235-bf30fc8ac958.md) · *ft*
 - [Blair government sought treaty to share Parthenon marbles with Greece](12f7947b-4c10-4859-8374-de40e0f6c7b3.md) · *ft*
 - [Margaret Thatcher signed off on top secret ‘Spycatcher’ leak to journalist](6bd0761a-36a9-4ba8-a996-804a71e3b6f7.md) · *ft*
 - [Inside Nio: Electric car group’s boss William Li and his fight for survival](6df9031b-4dca-405d-8165-6983de270e68.md) · *technology*
+- [Geopolitical risk forces aircraft leasing companies to rethink exposure to China](8f125cf9-189b-43f3-8843-df2e39d9fd3f.md) · *ft*
+- [Philanthropy funds community services as UK state support withers](f3b0751b-5972-4fc3-999f-77ed51a2a759.md) · *ft*
+- [China’s Luxshare expands Apple production capacity in deepening relationship](9c44438d-b241-4dc2-a33f-102bcafed507.md) · *technology*
 - [Christmas endures](b24ecfb2-57f9-427d-bddc-d67d91f77dbe.md) · *ft*
 - [Culture Gabfest: the Beyhive swarms the box office](eb4c1058-f8b0-48b4-96cc-967b17abf54d.md) · *ft*
 - [From “What Next”: Wait, China’s Taking Our Pandas Back?](b6dd004e-b78c-4493-b46e-c1a4c6efb654.md) · *ft*
@@ -18,7 +23,9 @@
 - [Merz holds the future of the German centre-right in his hands](cb500117-88cf-4cf7-9316-28837e3b3155.md) · *ft*
 - [US mutual fund industry pushes back on SEC pricing and liquidity plan](c37c7e22-eb25-4842-8d8d-a548b9776f6d.md) · *markets*
 - [Men Up, BBC1 review — Viagra drama rises to the occasion](07898e28-3441-42b1-9290-7c17f4acbd27.md) · *ft*
+- [How AI-created fakes are taking business from online influencers](e1f83331-ac65-4395-a542-651b7df0d454.md) · *technology*
 - [The Furrow Collective: We Know By the Moon album review — spectral songs for winter](8c39140d-6623-44b0-8e7f-dd8dda099a6f.md) · *ft*
+- [Europe’s biggest renewables group shores up dams against extreme weather](f117ccca-4b8f-49a4-8b02-00d2d7cbe02d.md) · *ft*
 - [Yoasobi: The Book 3 album review — frantic hits from Google’s most wanted](251c2654-4c6d-4795-999f-77e6b7177176.md) · *ft*
 - [Remembering London’s Scala cinema — the closest filmgoing ever got to clubbing](4b717b72-4d32-4bec-bcf9-97aab56301f9.md) · *ft*
 - [Keir Starmer takes aim at UK civil service ‘churn’](d06d2850-2075-4c38-8321-55d76e9444b1.md) · *ft*
@@ -26,6 +33,7 @@
 - [ECB to start cutting interest rates in second quarter of 2024, economists predict](3bdd81a0-e9d8-4f54-9ac5-8530d3fed1ad.md) · *ft*
 - [Pomegranates: the story of a middle-class staple](3d797e67-1f4c-4524-97a3-93ad4118549a.md) · *ft*
 - [ETFs from largest US issuers will largely escape capital gains](93624791-fc82-4196-ae0e-2a4b9fd5d059.md) · *markets*
+- [Max Jones and the call of the culinary wild](f36f7306-2d81-4137-a9c4-cf582584fe02.md) · *ft*
 - [How to be beautiful 2024](2d8f691e-c7c3-4733-a514-1495ffb2703f.md) · *ft*
 - [Why I don’t miss alcohol](4c54f0c7-4a49-4f15-8f6b-33fd5ec170a4.md) · *ft*
 - [Russia blames Ukraine for deadly attack on border city](974158d4-4d75-4771-94e3-820fc403754d.md) · *technology*

@@ -1,12 +1,16 @@
 # 2023-12-22
 
-75 articles · [December 2023](../README.md)
+95 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,607](01163580-1f04-4cb7-aed2-27c0dfb98b5d.md) · *ft*
+- [Letter: Where was Taylor Swift in Women of 2023 spread?](9e31c20b-e67d-4787-93fc-9273c2ef034a.md) · *ft*
 - [Letter: Why a car­bon cred­its mar­ket is no cli­mate cure](8a59ccb6-37df-41b5-be36-5b8ead2d906c.md) · *ft*
 - [Nike shares sink after announcing $2bn cost savings plan amid softer demand](3002519b-c492-416d-b9db-5b397fb29592.md) · *ft*
 - [How a JPMorgan star faded at Hong Kong stock exchange](8df4fe94-7b32-41e7-a263-4035f9ce5206.md) · *equities*
 - [Law firm Paul Weiss signs biggest US office lease of 2023 in Manhattan](f2849309-f490-47e8-abe6-2aa6bfcc69fc.md) · *ft*
+- [Letter: Bravo to Bellingcat founder](2a9f3bd2-44a2-4b54-b1aa-f115456c51a5.md) · *ft*
+- [Letter: Hong Kong has a back-seat driver, Singa­pore does not](03279691-ee5d-4e6b-bb91-3982dd72168b.md) · *ft*
+- [Letter: Infla­tion fears and the fal­lacy of com­pos­i­tion](117cb503-01de-4927-8fdd-95a3b956c4f2.md) · *ft*
 - [Letter: Korea armistice is wrong model to end the war](97ae8345-0b03-40b3-82e0-fd4656f56447.md) · *ft*
 - [The year of weight-loss drugs](6ebece34-20f6-4e06-bdc2-b086f2135e7f.md) · *ft*
 - [Schaeffler CEO warns of concerns beyond Germany over Berlin pulling green funding](17b8b39a-21a5-48a9-8f72-3bb5314194fc.md) · *ft*
@@ -15,27 +19,35 @@
 - [What are the bestselling shares of 2023?](59855758-b182-459c-af39-aaef899bce61.md) · *markets* (equities)
 - [The wildest stories from 132 years of FT history](37f8be9f-b179-4a1b-83dd-855bb1bf07d0.md) · *ft*
 - [Bon Jovi, Bright Eyes and UK TikTok stars battle it out for Christmas single success](9a3971a7-0f6d-4436-ba68-010fdf7c8df9.md) · *ft*
+- [Strikes, strife and Barbenheimer — a bumpy year at the movies](32c82c05-b4f1-47e9-a98b-f7e72f737ca5.md) · *ft*
 - [Deutsche Bank discovers thousands of unresolved customer complaints](24e9bfdf-bb44-4044-b809-4809859be18a.md) · *ft*
 - [Ambrose Akinmusire: Owl Song — Bill Frisell and Herlin Riley join the trumpeter for a heavenly match](34400466-8623-443b-8147-7834441e1661.md) · *ft*
+- [Chineke! Orchestra offer a rare recording of Ellington’s jazzy Nutcracker Suite — review](916ace80-835f-40b6-99b8-d87ef878cf3c.md) · *ft*
 - [COP28: where do greener investors go from here?](45de12c1-4071-488d-a377-624a1855ccbf.md) · *markets*
 - [Economists warn fiscal squeeze to hit eurozone next year](a8b5849d-5bac-4790-bbf8-b187b0e550cb.md) · *ft*
 - [BP: curtains for Looney should not open wide window of opportunity](96f6a271-a1aa-4904-b8d5-675950775c22.md) · *markets*
 - [From the archive: Final countdown](0012b1b5-0c39-4368-ae91-03d21bcf6c54.md) · *ft*
+- [Morgan Stanley’s James Gorman says markets will ‘take off’ as Federal Reserve turns to interest rate cuts](1ce1ca5a-9fde-4db3-8a0e-35f43ffbd2b7.md) · *ft*
+- [Saudi-backed fund hit as UAE oil storage Spac runs into trouble](23176157-c103-450d-be61-eb16b5ca77dd.md) · *ft*
 - [Investors lose taste for top Burgundies and vintage Champagne](71118a72-c38d-4e55-83e9-de829977ed4c.md) · *markets*
 - [Reach across the divide to those in need](120f3a4d-a595-4e74-a0a2-294ea6a9fb1c.md) · *ft*
 - [Better luck next time, SoftBank](109ba1b6-d4fd-4225-875f-acb66acac621.md) · *ft*
 - [Russian copycats fill market gaps left by western brands](73fa92eb-58bb-40ef-b2d6-e7571912990d.md) · *ft*
 - [What next for Northern Ireland’s paralysed executive?](3e25820b-7dde-41d2-bb9c-40cf1c5afde4.md) · *ft*
+- [From the archive: I trained with the Tatenokai](a6bb2c14-4e3b-4faf-86df-2b092eb652b0.md) · *ft*
 - [My University Challenge debut was a heady festive cocktail](89da97ab-35ff-42dc-9a68-c670328ca753.md) · *ft*
 - [Letter: Schools need to restore the awe and won­der of sci­ence](062cc685-ae92-4a16-9695-c7fdddd063a1.md) · *ft*
 - [From Cher to Gregory Porter — best of the new Christmas albums](0254ae5b-932a-4239-be47-e876a948bcce.md) · *ft*
 - [Year in a word: The Roman empire](f29a6882-9c1e-4907-97be-be8374f1c600.md) · *ft*
 - [Europe must not be caught short if Trump wins again](c8e21011-a2a7-49dd-bae6-1c569bd0d197.md) · *ft*
+- [KPMG Dubai partners raised concerns about Freshfields review](22542bb2-1d60-444e-b622-c2670caa3633.md) · *ft*
+- [An effective altruist’s guide to Christmas](a14c700e-a8d2-4b7b-b2cc-4219c2502b53.md) · *ft*
 - [Five gold rings? I’d rather have silver](aa1ddb84-67cf-4272-b864-5a06040a5f9a.md) · *markets*
 - [Is your coat fashionably long enough?](b9bbbc16-e09a-4feb-8dc3-fd1ab15587d1.md) · *ft*
 - [From the archive: Escape from Kuwait](2057e3a5-2746-496c-bb8d-40d9391e1e6d.md) · *ft*
 - [Transcript: The year of weight loss drugs](698c4a63-ee42-4847-a9ac-798c5567cdc0.md) · *ft*
 - [2023, the year of the incompetent fraud](5041961e-dd89-4029-aed7-0b33b70e5e4e.md) · *ft*
+- [Culture chat: Wonka, starring Timothée Chalamet](4dd5bc3f-96e4-4f96-9069-1edd459e9708.md) · *ft*
 - [Nobel Prize winning economist Robert Solow dies](4327d163-2037-4db2-8e56-75031b9cefe2.md) · *ft*
 - [FTAV’s further reading](62ade6ac-85fa-4fec-8e7e-90d18d50e98d.md) · *alphaville*
 - [You’ve never had it so bad](0b4cfb84-b5ff-4739-b6d9-5c8509706dd2.md) · *alphaville* (markets)
@@ -44,12 +56,14 @@
 - [Tencent rocked by new Chinese online gaming restrictions](36580e3b-c6d6-486d-825b-bd084a010925.md) · *markets* (equities, technology)
 - [UK economy shrinks in third quarter as recession fears mount](b39fc9be-2464-41e8-a0db-a7b1929ee62e.md) · *ft*
 - [Revolut swings to loss as higher costs offset rates boost](d14e71f6-d1eb-4914-a2f8-fedc38361f5c.md) · *ft*
+- [UK advertising watchdog bans Equinor from repeating green claims](9862ca82-c370-4ed6-9dce-d149230511a4.md) · *markets*
 - [British retail sales beat forecasts ahead of key Christmas period](d3f4f615-f520-4abe-9fbd-5d0d695b46dd.md) · *ft*
 - [Fundamentals matter in politics — but having the right instincts helps](16a2d651-bd51-45cd-96a1-e8f7526ec097.md) · *ft*
 - [Why we’re going wobbly for jelly moulds](5500c3c7-de51-4448-b573-9657573275ff.md) · *ft*
 - [The top 12 HTSI stories of 2023](ac013c0d-2188-4815-b96e-c834be480b72.md) · *ft*
 - [Everything you need for a winter family adventure](d85d3408-3f0e-4667-a94c-fc3b2b17d055.md) · *ft*
 - [15 travel destinations to book now](749ad1a6-d009-4a7e-8a93-8683632cc142.md) · *ft*
+- [It ain’t over till it’s a leftover](8c6fa751-cbeb-4a6c-9d7f-e9d82d64f1d1.md) · *ft*
 - [French far-right leader eyes power after hailing immigration ‘victory’](4754b9e0-0215-493a-81d5-f789ace901c2.md) · *ft*
 - [Falling US inflation boosts stocks and hopes of soft landing for the economy](43b254ce-9133-4455-81f1-f765f361d4c0.md) · *markets* (equities)
 - [When your bank rediscovers the case for human contact](2f832c4d-4af8-4cce-a2fa-739a3f293ad4.md) · *ft*
@@ -59,15 +73,20 @@
 - [Tencent: tighter controls on in-game spending threaten earnings](3fc83109-45f0-4817-9072-2483663ded0b.md) · *lex*
 - [FT Weekend Quiz solutions](093fe456-1b25-4e75-aad1-cbe663851ea3.md) · *ft*
 - [FTAV’s big fat chart quiz of the year](fa889bf0-6bb7-4845-b6a6-c5eff86537ca.md) · *alphaville*
+- [Cash grants catch on in international development world](5c931d2a-acb5-4b98-9b1d-07a00eb8b38c.md) · *markets*
 - [FT Weekend Quiz: Isle of Wight, Egypt and ‘Fog on the Tyne’](965fd3a4-5fc2-40e8-bcaf-c12108c39bab.md) · *ft*
 - [FT Weekend Magazine Crossword Number 671](735c4ceb-abcc-43c9-a987-b09bd57de65f.md) · *ft*
 - [Gaza death toll tops 20,000 as UN drops call to end fighting](488f70b7-d6cc-458d-b90e-f89cdfd65ec2.md) · *ft*
+- [2023 shows that economic growth does not always breed peace](c2b5ab2a-6634-4620-93f9-cec83170ce67.md) · *ft*
+- [Writer Francis Spufford: ‘I’m a sucker for a redemptive arc’](66d5bd8e-77cd-4418-a4b2-ebc82a80d610.md) · *ft*
+- [Spain’s Teresa Ribera: COP28 was a ‘very delicate balance’](9c157818-9d47-43e7-9aef-689087715dae.md) · *ft*
 - [US Treasury moves to restrict hydrogen tax breaks offered by IRA](681c8f56-0d59-4c78-80a7-402521bf83e9.md) · *ft*
 - [Government caps rail fare increase in England at 4.9% as inflation falls](2bec1ada-01d5-403d-853f-5960ae13bdd8.md) · *ft*
 - [Will 2024 be a better year for the UK economy?](f57a6741-5095-4576-acd9-cd41b0e90484.md) · *ft*
 - [Revolut: fintech’s growth is double-edged](6790f122-8c35-4fb0-8528-138bc5520405.md) · *lex*
 - [The Alphaville seasonal placeholder](44f3318b-ea22-4e6b-93b1-880209820a1e.md) · *alphaville*
 - [Lionsgate to carve out and list studio business in $4.6bn Spac deal](5ca1df59-abd9-4727-a341-ce7e1ccdf279.md) · *ft*
+- [World sport rattled by rulings that open route to goal for new entrants](6cf1cf1e-154d-448d-869e-e76855183017.md) · *ft*
 - [Carnival: plain sailing for cruise operators](69fbee2b-01ec-43ac-90c6-c1e8f8e04063.md) · *lex*
 - [Gaza aid measure passes UN Security Council after US and Russia abstain](350564cf-351b-43df-846c-0e244ca03cb3.md) · *ft*
 - [The gift of giving](b0df3abf-1441-44e1-8e76-7a351afe6a35.md) · *ft-view*
@@ -76,4 +95,5 @@
 - [Is the tide finally turning for unloved UK stocks?](eceb77d7-c12e-4d6b-97ad-693a0a4c1f2f.md) · *markets* (equities)
 - [2023: the FT’s year in review](6b619fad-ea29-4845-806f-3ee635cc97e3.md) · *markets*
 - [US says Iran ‘deeply involved’ in Houthi Red Sea shipping attacks](87325ffa-e1a7-4480-804b-a1cc42f8f141.md) · *ft*
+- [Joseph and the value of ordinary lives](070e8233-28f8-4be0-b22a-f51ab24b978a.md) · *ft*
 - [Being bored is a good thing](6582f216-0050-419f-9c77-41ab3640686b.md) · *ft*

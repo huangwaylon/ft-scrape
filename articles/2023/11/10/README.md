@@ -1,6 +1,6 @@
 # 2023-11-10
 
-145 articles · [November 2023](../README.md)
+150 articles · [November 2023](../README.md)
 
 - [Letter: Hid­den FX fees are not just a hol­i­day­maker’s head­ache](9f875861-7622-43a5-a63e-0a7902ca2b45.md) · *ft*
 - [Letter: Don’t let hydrogen distract us from better alternatives](c543c402-080b-429d-b98f-11a18f41cb7d.md) · *ft*
@@ -26,6 +26,7 @@
 - [Exxon and Chevron deals point to Big Oil’s needed shift](1a513172-967e-4e5a-a590-c5cb2e3ea46e.md) · *markets*
 - [The luxury wreath that lasts forever](0003df8c-6edb-41eb-a3bc-5740cb81d922.md) · *ft*
 - [Voter ‘backlash’ against abortion restrictions boosts US Democrats](d1f7139a-6713-4147-96b6-23f4158c78f6.md) · *ft*
+- [Taxpayer support for controversial Teesworks project set to hit £650mn](2de31f6e-1453-405b-bce2-28d38439ecf0.md) · *ft*
 - [When the Bank of Mum and Dad should think twice](61bf2ce4-c2e0-4ee1-81e6-0888f7167c32.md) · *ft*
 - [Paris bets on giant tank to clean up Seine river in time for Olympics](1b753056-3549-4414-9fe2-4523b4c2a726.md) · *ft*
 - [Russia adds more than 3tn roubles to its budget](04bd3730-e8b4-40da-bc10-131843534504.md) · *ft*
@@ -41,6 +42,7 @@
 - [Shell taps gamers and influencers to boost image among the young](28e054d6-7169-4182-87a3-188a22c73cd6.md) · *ft*
 - [Tighter rules make an impact on UK crypto markets](b8772ae2-54f1-4e63-8863-5405549abaa9.md) · *markets*
 - [Richard Desmond seeks £200mn in damages in legal challenge to National Lottery auction](9de1d578-f088-4f62-b550-cf381a750273.md) · *ft*
+- [The history of the folding screen unfolds in a Milan exhibition](f6f9a37c-e147-4301-b0cd-3ac5c67a2d58.md) · *ft*
 - [‘There’s no TV screen keeping you safe’ — Stranger Things and horror on the stage](6fbfb6f6-49c0-4468-b85e-35855f7da3ad.md) · *ft*
 - [The ‘blood oath’ that made Jamie Dimon a savvy shareholder](adf6f469-f279-4f74-914f-79a4c654cc83.md) · *ft*
 - [Paris races to clean up Seine before Olympics](34b36bd2-ea42-4c78-9ff7-2a1b160447d9.md) · *ft*
@@ -60,6 +62,7 @@
 - [Great gift ideas for gourmets](1ffcec52-2bc2-4fc2-8fcf-42794f3dc0ff.md) · *ft*
 - [16 gifts for great outdoorsmen and women](d66a40d2-299c-4dd6-9989-d3d08c90c384.md) · *ft*
 - [Party looks to shine in](32eabd39-c522-4837-a0cf-e73ecc396879.md) · *ft*
+- [17 chic gifts for stylish women](ea0f4d2c-000c-47ce-b982-439b547c1d2e.md) · *ft*
 - [At home with the Flakks, on the fjords of western Norway](628163e3-8cbf-4d55-b889-31d53173a620.md) · *ft*
 - [What to buy a beauty addict – as chosen by an expert](65e285a3-3ce2-4b19-b22f-20f1b334539d.md) · *ft*
 - [What does the HTSI editor want for Christmas?](78bd7d3c-408a-456d-bd1d-b2a04db00c75.md) · *ft*
@@ -70,6 +73,7 @@
 - [16 buys for stylish guys this Christmas](a1012bd2-1880-4b5d-a7e5-21c9e910255e.md) · *ft*
 - [What to give the tech head in your life](b05fe9fe-2533-4fae-8dbd-853eeb396e87.md) · *technology*
 - [Wall Street and Beijing fight fallout of ransomware attack on China’s biggest bank](b08c3159-982e-4831-8897-e35f8aca49e1.md) · *markets* (technology)
+- [The risky business that put IPO disaster CAB Payments on the map](f07153bf-c4b3-4ff2-8dbe-93c0cc0ebad7.md) · *alphaville* (markets)
 - [PinkPantheress: Heaven Knows album review — conversational songs keep us listening](0ab6e365-c02b-4951-ad22-3aba29db3bfa.md) · *ft*
 - [Hongkongers make a splash in UK politics](90477190-32c1-4ca5-9ca3-6604e6f3ff62.md) · *ft*
 - [Bank of England to model major bond market shock](bac40a59-d8c4-48a0-8494-4e4a9118672a.md) · *markets*
@@ -123,6 +127,7 @@
 - [Stagnation nation: UK economy flatlines](7b87f89c-ab4c-418a-a590-b64ae4b64023.md) · *gillian-tett*
 - [WeLurk around offices with abandoned leases](531222d1-f657-425e-82a9-e56af9cd8177.md) · *alphaville*
 - [Does Israel have a road map for Gaza’s future?](9fda2da3-03a4-4cbc-aae8-11338e18218e.md) · *ft*
+- [The advent of the AI agent](e628f42d-acc9-496d-be15-1ab19311735b.md) · *ft-view* (technology)
 - [Met warned to ignore political pressure in policing pro-Palestine march](8cc3d196-e9a9-49cb-9e40-6f36e881a1bd.md) · *ft*
 - [Ady Barkan, American healthcare activist, 1983-2023](088a5b91-ad93-4052-95b1-0d222e9dea3f.md) · *ft*
 - [The perils of Citi’s prolonged restructuring](270dffef-876b-4384-ae82-c35e455069e1.md) · *ft*
