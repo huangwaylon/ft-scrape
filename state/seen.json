@@ -2851,5 +2851,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "6b29389c-6b87-438e-8912-27717c443319": {
+    "firstSeen": "2026-12-18T20:15:20.457Z",
+    "feed": "home",
+    "title": "Ukraine’s ambassador to UK resigns from high-profile post",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "32c1f951-8df7-4aa7-beb8-c64a21fada8f": {
+    "firstSeen": "2026-12-18T20:15:20.457Z",
+    "feed": "companies",
+    "title": "South East Water put up for sale after fundraising fails",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "1734ff22-f231-4245-8cae-f1df61cf7d91": {
+    "firstSeen": "2026-12-18T20:15:20.457Z",
+    "feed": "companies",
+    "title": "Stockpickers: Watches of Switzerland, Frasers Group, Currys",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "21252d5b-a72b-4a30-b0f7-ae389e4b05ae": {
+    "firstSeen": "2026-12-18T20:15:20.457Z",
+    "feed": "markets",
+    "title": "Directors’ Deals: Metlen chair increases family stake",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

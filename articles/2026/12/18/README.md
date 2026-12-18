@@ -1,6 +1,6 @@
 # 2026-12-18
 
-72 articles · [December 2026](../README.md)
+76 articles · [December 2026](../README.md)
 
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
 - [Trump’s allies turn on each other as president’s grip on Washington slips](21a741bb-3548-47b0-8753-bcb5710b305b.md) · *home*
@@ -71,6 +71,10 @@
 - [Santa pause](08b3fc4b-b991-4a73-a9a0-557fa26510a3.md) · *world*
 - [Today in market democratisation: uninhibited Grok day-trading](b80438e8-2eab-4164-b85b-d9b5fb0b4fa6.md) · *technology*
 - [Germany’s MTU considers counter-offer for UK aerospace group Melrose](666cbe51-a150-4f6d-ba28-e54ff9235e17.md) · *companies*
+- [Directors’ Deals: Metlen chair increases family stake](21252d5b-a72b-4a30-b0f7-ae389e4b05ae.md) · *markets*
+- [Stockpickers: Watches of Switzerland, Frasers Group, Currys](1734ff22-f231-4245-8cae-f1df61cf7d91.md) · *companies*
 - [It is back to basics for investors](78e73d8c-1ef8-4301-9bc1-616503642dfa.md) · *world*
+- [South East Water put up for sale after fundraising fails](32c1f951-8df7-4aa7-beb8-c64a21fada8f.md) · *companies*
 - [Burnham’s backward-looking plan for Britain](4d6cc14b-3eec-4c1e-98d9-62803029e600.md) · *world*
 - [Robinhood users trading with Grok AI can opt out of human controls](19e602c3-bd41-4c7c-9541-901cce97d725.md) · *home*
+- [Ukraine’s ambassador to UK resigns from high-profile post](6b29389c-6b87-438e-8912-27717c443319.md) · *home*
