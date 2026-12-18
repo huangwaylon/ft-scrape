@@ -2275,5 +2275,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "d7637fa3-197f-4c83-9b13-5ce3d6488898": {
+    "firstSeen": "2026-12-18T03:14:47.778Z",
+    "feed": "home",
+    "title": "Bank of Japan raises rates to 31-year high",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "f27e343b-5844-4954-b832-7fc3959af8b0": {
+    "firstSeen": "2026-12-18T03:14:47.778Z",
+    "feed": "world",
+    "title": "Will Narendra Modi’s luck hold in the new year?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
