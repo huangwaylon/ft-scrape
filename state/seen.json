@@ -2915,5 +2915,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "a1911d95-dba4-4042-a1d8-c72cb88084d8": {
+    "firstSeen": "2026-12-18T23:15:33.542Z",
+    "feed": "home",
+    "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "3178036f-87d0-46f1-a764-baf274cf7a27": {
+    "firstSeen": "2026-12-18T23:15:33.542Z",
+    "feed": "home",
+    "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
