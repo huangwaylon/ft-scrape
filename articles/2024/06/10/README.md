@@ -1,23 +1,30 @@
 # 2024-06-10
 
-80 articles · [June 2024](../README.md)
+110 articles · [June 2024](../README.md)
 
 - [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](1ec8169e-639e-402d-8f6e-00768ff6e5c0.md) · *ft*
 - [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](42609f50-6c94-4846-9c83-a844ab282bb8.md) · *ft*
+- [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](46ccf7ce-f422-4760-8000-b61437f00dda.md) · *ft*
 - [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](47f89baf-5a16-42b4-902f-322b0c67b414.md) · *ft*
 - [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](64f1c740-1fce-42ef-a4e6-4bd0b2d335e1.md) · *ft*
 - [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](6c03ea6f-e421-4e79-8d51-d5cc7d2419ed.md) · *ft*
 - [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](7183232c-f8e3-43bb-836c-e7ba01488a59.md) · *ft*
 - [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](7c91f8a0-0d2d-4419-8e5c-cfcc97818f96.md) · *ft*
 - [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](8b26f041-a8f0-4c64-bef3-823fc32e3a2a.md) · *ft*
+- [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](93013588-f7f8-4989-8086-ec4a73799600.md) · *ft*
 - [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](b133bc79-42ee-4574-91c3-855881cd75e4.md) · *ft*
+- [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](c909aef8-ef67-496d-9081-dc2a3c2ef429.md) · *ft*
 - [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](cefd6eb1-15cb-497b-abfc-c54dc4f147ec.md) · *ft*
 - [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](fc24e214-f41a-43d5-bc8f-3b28529962e1.md) · *ft*
+- [Correction: Pre­qin](33156663-2ea1-41cd-acde-6a5b818f1d14.md) · *ft*
 - [Letter: FT delivered, and enough left for 38 tins of sardines](b09f44ce-3aa7-4793-a397-369918a9aed3.md) · *ft*
+- [Letter: Crossword clue: Indian dish that isn’t a curry](fc580a50-46af-4816-aece-164e2832043b.md) · *ft*
 - [Letter: Robots allow humans to be more creative at work](4b40dd1b-4175-48fb-bd92-acbd6c5f5ee4.md) · *ft*
 - [Politics class: What’s next after Trump’s guilty verdict?](b8092d40-d6ee-4227-b6aa-5a064b53fd7d.md) · *ft*
+- [Geography class: Christmas shipments rush risks deepening supply chain crisis, warns Maersk boss](5c05f050-09a1-422e-a275-f13939b20475.md) · *ft*
 - [Economics class: Scarcity of organic cows puts pressure on UK milk supplies, warn experts](2d1ca7d0-732f-48b6-8191-9e20df560eef.md) · *ft*
 - [US companies ‘concerned’ about rising UK costs under a Labour government](a2fb3205-9043-46ab-be04-b9d679ac4405.md) · *ft*
+- [If staff don’t want to work any more, leaders should step up](eabd1aba-3ea9-4a11-af3d-e3e10c468b96.md) · *ft*
 - [Letter: US and allied trade policy needs leadership, not retrenchment](c982c879-af09-4b6a-9a99-87151a66f1fb.md) · *ft*
 - [Far right makes big gains in Europe](570acca6-4010-4c2e-94e7-53f1d3458f71.md) · *ft*
 - [Building the world of ‘Furiosa: A Mad Max Saga’](ad5266a4-d9d5-4f43-b88b-b1c5e869944f.md) · *ft*
@@ -25,10 +32,13 @@
 - [Charting trade chokepoints: a how-to guide](f0713181-e17b-4662-9286-97305587599d.md) · *ft*
 - [Why supercars are going full Mad Max](a23dd9eb-722d-47c8-b5fb-54d2b7c1b831.md) · *ft*
 - [UK poised to approve biggest overhaul of listing regime in 40 years](5c9a948e-8a43-4e82-8e11-8d06bda96971.md) · *markets*
+- [Why the Tesla shareholder vote won’t be the end of Elon Musk’s Delaware fight](70d99ef8-fa1a-4b4f-9f7b-7964f40ee1f8.md) · *technology*
 - [Keep Ecowas out of internal regional politics, Benin minister says](66d74726-7b18-480f-b57d-6385f0ead72c.md) · *ft*
+- [Can Apple catch up with its rivals in the AI race?](346a18e1-8c8c-4495-bafa-a44d0be57c2b.md) · *technology*
 - [Climate’s impact on sports and a call to arms — a round-up of environment books](efd6924e-b196-4d0b-aa06-4f8a7c6c4e35.md) · *ft*
 - [UK election draws a veil of silence over bitter economic truths](da0dc6e2-8333-42d8-ac46-59301a8a9580.md) · *martin-wolf*
 - [French football league races to find broadcaster before season kicks off](d747554e-cd5f-44f1-ac11-8b3f077c0f6c.md) · *ft*
+- [Pack One Bag podcast review — Italian economist’s remarkable story of tragedy and survival](6b56dee6-6426-4d9c-9931-a3b36ec2e1c3.md) · *ft*
 - [Transcript: Far right makes big gains in Europe](f17db0b1-8dad-4bfe-8fca-5c0e0891e5a2.md) · *ft*
 - [FTAV’s further reading](b3f0b295-b58b-479a-9ef1-234edcf85399.md) · *alphaville*
 - [This is what normalisation looks like](140198a5-b4e8-4f80-8f18-106a9b7d19c1.md) · *unhedged*
@@ -36,19 +46,25 @@
 - [UK election latest: Sunak pleads for forgiveness for D-Day gaffe](2dbf02a5-cde3-42f6-8bd6-860f102abec8.md) · *ft*
 - [UK election latest: Sunak pleads for forgiveness for D-Day gaffe](4e79fff8-4d13-4789-bc77-db91af46c274.md) · *ft*
 - [UK election latest: Sunak pleads for forgiveness for D-Day gaffe](5525aaf2-b8c2-45d6-a57c-4c7e9aab5460.md) · *ft*
+- [UK election latest: Sunak pleads for forgiveness for D-Day gaffe](99ae49f2-1636-466f-996b-d9ca20611659.md) · *ft*
 - [UK election latest: Sunak pleads for forgiveness for D-Day gaffe](9a732c70-9da6-4367-8952-0b15af69d5d1.md) · *ft*
 - [UK election latest: Sunak pleads for forgiveness for D-Day gaffe](cd71d0b5-91ce-47e9-9f13-6372eea41dfe.md) · *ft*
+- [UK election latest: Sunak pleads for forgiveness for D-Day gaffe](d9ed92c9-8a77-4095-b20b-44a2a42f65e4.md) · *ft*
 - [UK election latest: Sunak pleads for forgiveness for D-Day gaffe](de277fe1-c7f7-4888-b461-60ea2c42f9a5.md) · *ft*
 - [UK election latest: Sunak pleads for forgiveness for D-Day gaffe](e129d29c-226c-456e-96e6-42aa140aa4af.md) · *ft*
 - [UK election latest: Sunak pleads for forgiveness for D-Day gaffe](fc020e21-baee-4c72-ba5e-3063a176a4d5.md) · *ft*
 - [Markets hit by Macron gamble on French elections](cb817003-6b6e-456a-8ee0-bac3146c93ec.md) · *markets* (equities)
 - [What to expect from party manifestos this week](578d15ed-c4c1-467c-a1dd-f44f50589e6a.md) · *ft*
+- [And the chart quiz winner is . . .](42d638d7-789f-473a-aa40-3a2814d1abf0.md) · *alphaville*
 - [‘Up for grabs’: the Nikki Haley voters who could decide the US election](f8a42349-65e2-447c-b124-1291d7473c23.md) · *ft*
+- [Ukraine’s top reconstruction official quits in new blow for Zelenskyy](22cea35d-0e10-4634-bd2a-f1362bfe1ca9.md) · *ft*
 - [French parties reject Macron’s offer for alliance against far right](8936b70d-d71c-44ad-860a-6a5772fee175.md) · *ft*
 - [AI boom powers rivals to Tesla’s battery storage business](2953e21b-76f4-4c59-9344-fe14725d5d32.md) · *ft*
 - [The UK is at risk of losing Europe’s tech crown](b4d9f950-d0cb-4d6c-bf71-d0dece4e632a.md) · *technology*
 - [Europe’s rightward swing won’t knock trade policy off course](d9036742-c8d7-4a02-a028-188752db9709.md) · *ft*
 - [BP toughens workplace intimacy rules in wake of Bernard Looney sacking](3abd6e65-8b9f-462a-834f-31c781d0d902.md) · *ft*
+- [Mr Farage goes to Threadneedle Street](37f3e293-dd2d-4051-9459-c91681b2585a.md) · *alphaville*
+- [Giorgia Meloni strengthens her hand as EU power broker](0b8a8eb3-76b5-4afb-accd-b37f4354cf35.md) · *ft*
 - [Monetary Policy Radar preview: Fed June meeting](14f426b0-f685-4a92-a993-e7dd9d0dd6e2.md) · *ft*
 - [Bring back patriotism](940498c7-ce47-4e9b-a4a7-7cd506a4113b.md) · *ft*
 - [The rule of law in Hong Kong is in grave danger](60c825be-b70a-4152-895f-f6127974570a.md) · *ft*
@@ -60,23 +76,37 @@
 - [Executive pay gap emboldens want-away UK companies](2c04a8fe-851a-4485-95fd-f0df1e7f799b.md) · *lex*
 - [Singer-songwriter Calcutta delights homesick Italians in London — live review](59fad8f6-73cb-4ccf-ac8f-a0ccec88ba80.md) · *ft*
 - [How French fine dining ate New York](d7b53d48-57b6-44fc-8c59-d44828f3c19a.md) · *ft*
+- [Elliott seeks new leadership and strategy for Southwest Airlines](d071746e-74ed-4a03-9b9a-1b9df9c891ef.md) · *ft*
 - [Emmanuel Macron’s high-stakes gamble](939062f8-5734-4def-a4dd-879430703052.md) · *ft-view*
+- [Apple partners with OpenAI to roll out new artificial intelligence system](d1194861-d68b-4c4b-8ee3-a2a05f32cb30.md) · *technology*
 - [Edgar Bronfman Jr joins billionaires circling Paramount owner](f9869414-f57a-48ab-80a1-2ae486bc408e.md) · *ft*
 - [Why Labour might be tempted to raise capital gains tax](d1916827-5803-43b4-834f-4b5e7afff287.md) · *ft*
 - [Moelis places banker on leave as it investigates New York scuffle](ad7d3d26-37a0-43d0-b7bb-0490c0839f41.md) · *ft*
 - [Eli Lilly’s Alzheimer’s drug wins backing of US advisory panel](7a4f99c1-ba0f-4207-a3c3-d435e4392b56.md) · *ft*
 - [FirstFT: Apple partners with OpenAI to take the ‘next big step’](d3bdf99b-15c6-43c5-9190-7e503efd82d2.md) · *ft*
 - [Christine Lagarde says ECB can keep rates on hold as long as needed](27b95ab2-8490-4f81-b31d-12d8e5d37ffd.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](04accfef-9bb7-4608-895d-278ca87b9a53.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](121bf246-e714-4df4-9b80-fa0f570eef25.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](13bedbd0-d7a2-4340-9dcc-fc1c02731ded.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](15cf2597-0172-44a4-83de-55e503eea362.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](18d47a3d-41b6-439b-ab79-980cae75f430.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](1a5739a2-2f03-4bc6-b42f-d7e8e6accbb0.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](20efbcc2-3851-4bea-beee-abaa6260eb7b.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](33fcffd2-d94f-4a27-98c6-30c828ee86ec.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](3e66b9fc-f007-4eb5-bd7a-f110b19a5319.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](4bed6118-cb0e-428e-a014-6b68e269eaf0.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](51a600b4-ed55-4f0f-8308-a2a46adf661c.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](5b537cde-a9c6-44b5-9b15-b9a0f46726a5.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](60d511b7-5892-4895-adbf-90217311d7b6.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](6ff87a26-9969-4896-ac92-ca26a1cba6ed.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](7203179a-9d8b-4257-8ed5-4a1769052ab3.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](7ccc9d1b-abb2-473e-91aa-5970a9363ede.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](928ecd23-cda6-4749-b456-ff966bf5aafc.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](962c7c1e-6f01-43b0-a3e4-46ab6884074c.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](a9808cde-4d68-4fc6-9b73-37c19abcfd7e.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](a981322b-7f75-460a-abdd-35cad3e0e7b6.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](b3f5887d-67d8-4d2a-9b20-188a8aa87605.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](be23c82f-7755-488b-9669-61a7d3fa2972.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](ce494ac1-0bbc-4349-8c19-e4d7629bd20e.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](d22606df-14cb-4257-bba1-42e5749f1350.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](e3b0dc49-6db1-4ecc-9b73-5e03da2e28a6.md) · *ft*

@@ -1,10 +1,14 @@
 # 2024-06-06
 
-72 articles · [June 2024](../README.md)
+117 articles · [June 2024](../README.md)
 
+- [Letter: AI tools will transform classrooms in the future](603eb05f-8d67-4b5c-a2ec-be4ffc5bd169.md) · *ft*
 - [Letter: Groups need hand-holding to meet their green goals](3c0f9bc5-9d06-4822-9f66-be4368840815.md) · *ft*
 - [Sunak makes £2000 tax increase claim in TV debate](75f963d1-595b-4fa7-b592-97b77dfe51aa.md) · *ft*
 - [Letter: Time Labour embraced an idea Delors floated in 1988](bf5cc4f7-d113-4993-a2f7-dfa123cb2087.md) · *ft*
+- [Letter: Keeping shelves stocked through a supply crisis](7b86dd2c-0629-4e29-8a0a-b04e34a959a4.md) · *ft*
+- [GB Energy: can Labour’s plan to become a ‘superpower’ pay off?](e4f9abe1-2f21-43e4-8a04-e8894877ec1b.md) · *ft*
+- [Generative AI’s challenge to legal sector’s alternative providers](dca849c0-09c5-4f73-9950-2c8bbd9d5759.md) · *technology*
 - [So you want to own a racehorse?](e36a3827-6367-4f40-9fbc-ab69e3544562.md) · *ft*
 - [OmniRetail holistic approach takes prize for Nigeria](12b7c5f8-73fc-4c66-87be-67a42335ca3d.md) · *ft*
 - [Mill Media to target London as Evening Standard closes daily editions](e66f4d2b-dba4-4746-b517-8bcc5c1997de.md) · *ft*
@@ -12,45 +16,75 @@
 - [Sotheby’s and Christie’s cut jobs in weak art market](3d9b5daf-254b-477e-b18e-c9e33a3d299d.md) · *ft*
 - [Satisfaction with UK public services sees sharp drop since 2021](7eb75107-c195-40d1-9f78-893d1c7c28b0.md) · *ft*
 - [Housebuilders call for new limits on local politicians blocking developments in England and Wales](3eeb47f7-9648-49d0-9f27-2dd92a159926.md) · *ft*
+- [Africa healthcare start-ups focus on sight and sound](9e3d3b63-8bf4-40e7-bc66-2edc847df12b.md) · *technology*
+- [The Playbook by James Shapiro — a jaw-dropping account of the rise and fall of the Federal Theatre](aaa737dc-23da-43e6-be0a-5cf72a8eca28.md) · *ft*
 - [A slow boat through the Camargue](bd7e2fe2-9fa1-4b88-a4d3-ebd8d797e22d.md) · *ft*
+- [The takeaway from BHP’s bid for Anglo: more mining investment is needed](3adb8f00-01a0-44d4-8e56-cedc1aa9054a.md) · *markets*
 - [The judge behind the drive to bury Latin America’s biggest corruption probe](f94f1279-b011-441d-9c9b-2841bab1714f.md) · *ft*
+- [2x ether ETF debuts in US before plain vanilla spot rivals](a73b7ffb-8454-4aea-82e4-de006b5fb560.md) · *markets*
 - [The robots preparing to get their hands on your lunch](e8337611-171d-4c31-9b1c-5a299ac98b24.md) · *technology*
 - [TymeBank expands digital footprint as South Africa’s online-only lender](5c4413aa-8be7-4dfb-8f9c-aff82bc6abab.md) · *markets*
 - [Why British trade policy needs to stand still](550f9c97-3831-45f7-a327-2a5018f9d824.md) · *ft*
+- [The unseen dangers of lead contamination in the UK](5bcc846c-9858-4ae3-ae75-06fc17342d3d.md) · *ft*
+- [Africa businesses struggle to recover from Covid pandemic](6e37dfdc-32a9-40f2-9b9f-4aae81374384.md) · *technology*
 - [The split road for South Africa](6dc3115a-7646-4070-84ab-461e1c1f16fb.md) · *ft*
 - [Kenya’s Quick Mart confronts tough business conditions](37cdde93-8e6e-4678-80d9-1e17dac23753.md) · *ft*
 - [Alvarez & Marsal poaches from Big Four rivals in expansion push](6fa8edc1-bf3b-4753-8b0f-935440188e8e.md) · *ft*
+- [Infrastructure fund Antin backs French high-speed rail challenger](bc099648-b084-4a4e-be37-5c4fadb8bb0c.md) · *ft*
 - [How could the European elections change the face of the EU?](5fe505be-62db-40fa-b723-223b19ecb8da.md) · *ft*
 - [Higher margins are a mixed blessing](5decd9aa-e1af-4ceb-8125-b63ef47b3462.md) · *unhedged* (markets, equities)
+- [Transcript: China’s great power strategy](bcc32b19-2eac-434a-af2c-82f58903eead.md) · *ft*
+- [Trafigura profits slide more than 70% in sign that market volatility is ending](d379177c-4e63-4897-80bf-6ab13c5aa31f.md) · *markets*
 - [Day 15 of the UK electoral campaign: as it happened](00e09480-c960-4f9b-b0ce-67c26ec48e7e.md) · *ft*
+- [Day 15 of the UK electoral campaign: as it happened](1e221d93-f43e-4781-946f-b9c3d964b7b8.md) · *ft*
 - [Day 15 of the UK electoral campaign: as it happened](3cee19d4-13d2-4c6a-a3b5-c17bf4023f97.md) · *ft*
 - [Day 15 of the UK electoral campaign: as it happened](44b8385c-902e-4379-8c8d-4705406e90f3.md) · *ft*
 - [Day 15 of the UK electoral campaign: as it happened](5bb5dc0d-bc00-42c1-9c1d-42644adfefeb.md) · *ft*
 - [Day 15 of the UK electoral campaign: as it happened](79da6465-c052-49cf-8aa7-8c1d6f391c32.md) · *ft*
+- [Day 15 of the UK electoral campaign: as it happened](ce17b626-4adb-44eb-8c44-7daf53eb35e5.md) · *ft*
+- [Day 15 of the UK electoral campaign: as it happened](d2133f67-5c45-4a00-9d9e-342c90f756c7.md) · *ft*
 - [Taiwan in the spotlight and CATL’s subsidy haul](3cee5ac1-cae3-4337-a0bc-30baf2de82d5.md) · *technology*
 - [Why the £2,000 tax claim aimed at ensnaring Labour proves costlier for the Tories](191c30c6-a577-417a-859c-4edcf3d100b3.md) · *ft*
+- [SNP received no cash donations in 2024, says Electoral Commission](908eff25-065a-45b3-87d3-981cbcb3d6ff.md) · *ft*
 - [Chanel’s creative director Virginie Viard to step down](e5680d23-228e-42b3-947e-b9820e18f924.md) · *ft*
 - [Fuel oil stocks throw up warning for Asia’s summer](5ddb0317-fd9e-46d1-b240-0499331e6b46.md) · *lex*
+- [Dozens killed in Israeli strike on UN school in Gaza](bb17ecbf-8f47-4168-940f-51b754598c88.md) · *ft*
 - [Artist Rita Ackermann checks into Cy Twombly’s retreat](c0413e8b-dd29-4f3f-8441-b376fab51931.md) · *ft*
 - [Aspiration isn’t just for Tories](6d1779c2-f3e3-467d-b49e-133220c51ec6.md) · *ft*
 - [Two restaurants that changed my mind about Devon](0a21be04-9abc-4094-9c19-63dadf7cebea.md) · *ft*
+- [The economic effects of Europe’s election](2253eb23-0c3e-48ce-9286-1992f209a4ca.md) · *ft*
+- [The Ukrainians making opera in the shadow of war](607b91c4-f058-4594-94c0-841f73a6732c.md) · *ft*
 - [Why Paris property is a tale of ‘deux villes’](0a5cd9a9-6f4a-4eb5-a090-cdf8a93ff05e.md) · *ft*
 - [US newsrooms are in trouble: are these British journalists the answer?](226af97d-aefe-4d1f-80b4-d211375a2845.md) · *ft*
 - [BoE survey provides ammunition for hawks to vote against a June rate cut](1663f3f0-31d7-432b-8dce-d552ef9733bf.md) · *ft*
 - [AI is a green curse as well as a blessing](61c05fec-0542-4dcf-979e-46b4826614d7.md) · *technology*
+- [UK stats gangbustersgate: We’re all trying to find the guy who did this](2a01f946-30a7-405c-b9fa-71df7eaaaeb9.md) · *alphaville*
+- [What’s the economic impact of restricting US immigration?](e37ec2fb-bbc6-42ba-8db5-76e433a18b46.md) · *martin-wolf*
 - [ECB delivers hawkish rate cut](8be0bf76-4bc2-4a7e-bd9f-cfed2aa66f4a.md) · *ft*
 - [Former top UK judges resign from Hong Kong court amid China crackdown](13532927-cbed-4daa-9e6a-18dd48df2688.md) · *ft*
+- [The ECB’s precautionary first cut](cfd0ae1b-4049-4d18-b466-1a8b38a02338.md) · *ft-view*
+- [Activists need a better pitch than ditching London listings](342de5db-5915-4a78-bad5-b1748c42372c.md) · *markets* (equities, lex)
 - [Robinhood agrees to buy Bitstamp crypto exchange for $200mn](c427bdfa-61a9-449a-a9ae-b2749b6db8de.md) · *markets*
+- [LSE chief pushes for big screen outside HQ to champion market successes](210b1b07-f3c2-44c3-a9e2-6c1b8211b791.md) · *markets*
+- [Is it art — or is it interior decorating?](ad079b69-1ad0-40c7-824b-a68eb4463742.md) · *ft*
+- [SpaceX’s Starship completes fourth test flight despite last-minute hitch](99adba00-bcfd-4b3a-9f5e-91d9b54c4de8.md) · *ft*
 - [US will not ‘walk away’ from Ukraine, Joe Biden says](eff8b709-c2cf-4c0c-b8f1-a178e51b1dc7.md) · *ft*
 - [The Dead Don’t Hurt film review — Vicky Krieps shines in Viggo Mortensen’s stark Western](ef8871ae-d30a-49a1-8cb6-ba28c3dbb50d.md) · *ft*
+- [Bad Boys: Ride or Die film review — Will Smith polishes his image in nostalgic shoot ’em up](bf52536f-6918-468c-93ef-10a368a5243a.md) · *ft*
+- [The Watched film review — Ishana Shyamalan’s head-scratching, high-concept debut](b97d4467-cd0b-4867-985d-287bd3ba9c3c.md) · *ft*
+- [In this NBA battle, AT&T can claim victory over Discovery](5c106b43-df73-4af8-b264-186a55991679.md) · *lex*
+- [Private equity bosses warn of lower returns](a6683915-77e6-404c-bd46-436256cd2363.md) · *markets*
 - [EU countries push to weaken greenwashing rules](768bb565-279b-4e15-b739-b7592eccc146.md) · *ft*
 - [Credit Suisse investors sue Switzerland in New York court](60f0dc76-efb4-4566-95ec-c308d7883439.md) · *markets*
 - [Labour manifesto will avoid scrapping two-child benefit limit](f8e54c59-3f62-40aa-b3df-5c128bd4ad45.md) · *ft*
 - [Former Autonomy chief Mike Lynch acquitted in US fraud trial](62b6af38-ff48-43a9-9403-2a18a1ddca3d.md) · *technology*
+- [Donald Trump adviser Steve Bannon ordered to surrender for prison](d0d3c35a-ed6f-4e98-a96b-0983e2bc6ff6.md) · *ft*
 - [Everton’s lenders battle to take control of Premier League club](eb794014-38ad-4405-be03-976193785870.md) · *ft*
+- [France plans to send Mirage fighter jets to Ukraine](dbaa7ee1-f2a9-411a-9f46-a362577f931b.md) · *ft*
 - [Labour woos homebuyers as Tories pledge to help families](c7fa9d7f-8868-41b3-be55-ccc0ad8643d4.md) · *ft*
 - [FirstFT: UK tech pioneer Mike Lynch acquitted in US fraud trial](192c7142-7ddd-45e4-9dc6-ce036cf8a26f.md) · *ft*
 - [Hunter Biden’s ex-lover testifies in gun trial of US president’s son](6c8c1db4-5df3-4ab9-aaef-8cec90c93ef5.md) · *ft*
+- [Transcript: The gamma squeeze](aa916701-b70c-4e59-972f-1a3fb9d88efd.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](029b57a5-a312-4373-a4b6-0e010a560c22.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](04e9c723-6463-4c9c-b7cb-ec523ae79c55.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](234ff59c-1ff7-45ae-b1b4-4e774b058a7f.md) · *ft*
@@ -60,17 +94,28 @@
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](5a2dc375-7ec1-42e2-b160-8e1b6a97ce32.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](6254e3bf-c600-4833-bf1e-6274c2383547.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](64dfc89e-d0c5-477a-97b0-7195b4a28c45.md) · *ft*
+- [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](861a3f85-5f6d-4513-97f3-d8ec8aaee39a.md) · *ft*
+- [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](8df7837d-1758-4e9b-83da-9a942d995530.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](988d5aa0-28ec-4167-9a2a-ca319804bc40.md) · *ft*
+- [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](9d196ef9-bcb8-442b-80ef-14777a21665f.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](9e645ffb-2688-44cd-9f55-c4af3bdfdb3f.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](9e9e0471-4c42-4a4e-aa4f-13cc8a399cef.md) · *ft*
+- [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](a18ef961-50c4-4f2b-939a-d2ea745b9e76.md) · *ft*
+- [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](a825ab89-49a6-4f6a-9595-223c3248bf71.md) · *ft*
+- [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](a84efd3e-434d-47bb-82db-c089a0cc7673.md) · *ft*
+- [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](b3c5e7f8-af71-4828-8c8f-58043bce4d2a.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](b811d567-5ed9-4d25-8e32-113bc4aaae9f.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](b9416675-0b4b-4fdc-a7bb-8ec8e524dfd6.md) · *equities*
+- [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](be62dc3a-a656-4535-a584-6b7f36bf3bfb.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](c041b615-2194-48f8-bb44-8c76f44ac476.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](c512110f-341f-4ef4-b47e-992634dd2c47.md) · *ft*
+- [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](d2b5a100-6920-4079-8068-e1748bd1c85d.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](d6d96812-587f-4a64-9291-cd22e852019e.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](eba5277f-99aa-4952-a5c4-3093e0876ad8.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](f15a0f46-68d3-4aba-9ae9-9291477825fb.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](f48ecdcf-beb7-4054-ad11-9ed88116f345.md) · *ft*
+- [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](f4b083a3-ad71-4dcf-bf27-1a07e99720f1.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](f555946c-21cc-465a-ae49-fe90009dc7db.md) · *ft*
+- [FT Crossword: Number 17,756](95241491-efc5-449d-b825-9ebea98e7cae.md) · *ft*
 - [English councils face £6.2bn funding ‘chasm’, sector warns](459839fe-3c5b-4302-91c5-2d6d12bd1073.md) · *ft*
 - [UK rental growth drops back in spite of strong demand from tenants](a7da3848-648e-4567-9714-62a844160fc0.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-05-28
 
-145 articles · [May 2024](../README.md)
+188 articles · [May 2024](../README.md)
 
 - [Tories announce plans for national service in election salvo](1182147a-745c-4d2d-b609-6efd9593ebcc.md) · *ft*
 - [Letter: Prison edu­ca­tion should focus more on beha­viour](00c12fbf-3655-46e7-971b-32b611415bbc.md) · *ft*
@@ -9,19 +9,25 @@
 - [Philippines urges US and allies to boost inward investment to counter China](9de2a04f-086f-488c-80ae-cf4c697f52f1.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](0888ba7d-531b-45f0-8e8b-528e43ab0a67.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](114a97c4-2c1d-49b4-af0f-1225a865cbe8.md) · *ft*
+- [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](1ec57892-0e61-4a41-89b8-0d575627e8e2.md) · *ft*
+- [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](27140d18-a8b3-4cac-b157-c99083554d13.md) · *ft*
+- [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](286ee3c3-f2e3-4f59-b339-2e83c5bab63e.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](3107ccdf-6473-455e-88f8-61999f09cbaa.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](3a4d65eb-0554-4510-a58b-9bcf9de123bb.md) · *ft*
+- [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](3f22ecbb-a239-4979-8e40-7efdbbe1eba3.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](3fa88fbd-ed12-4114-a9db-3d056004b658.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](446582e2-1414-40c6-814f-01e9f08726db.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](4e2eeb0c-fb67-4c77-9f5f-a9dafefb6ed5.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](4f60a350-b6e7-4143-9f29-2e69edfb90cd.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](50a60395-a7bd-4cd1-a388-dc84bc08cf08.md) · *ft*
+- [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](568cd49a-7f44-4144-9837-1ecedeb80139.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](57d502b0-8574-461d-8e7a-28cefcc9aba2.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](590d9f2a-dce8-47c5-be92-c441f4444c40.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](5c206dec-4377-4e5c-9132-3e00d5422ece.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](5e54ad86-8017-4a76-acc2-4b46820012bd.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](682e304a-12f4-4699-9af0-1429059aea63.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](6c41f5e0-098a-4a18-8a3e-f9006a6c5bf6.md) · *ft*
+- [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](80188d86-05c1-46e9-936d-4b6cd38d8448.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](9d37465d-fdf1-4901-83f3-8dbdeba96b5a.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](9e6068b5-1cea-4e2e-b1f1-7708b5210412.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](a320f1e3-4eb3-484a-bcf1-95baf6a983fa.md) · *ft*
@@ -29,19 +35,28 @@
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](c5f5ea0e-cd5b-4134-b7b5-fa743b5ca474.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](c781d753-6fff-45f1-b8c2-59f7c35e9007.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](c80e0f2b-65a1-4c12-9335-37aadfccb461.md) · *ft*
+- [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](cd68309e-43d1-4e6a-a1d7-0069642f1997.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](d18767bc-2dac-49b0-a851-4a21a7e1a762.md) · *ft*
+- [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](da2f3ab8-9046-4a2a-a408-9d1684746ddf.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](e03ef3e2-f8a8-4d78-94b4-3aca7f89bd68.md) · *ft*
+- [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](e7eac17b-2b02-4f9d-ba4a-57e7d5c9db53.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](eb627d90-4493-401b-ac2a-26d13c8a57f9.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](f53756d7-317c-43d7-9344-2911717b4232.md) · *ft*
 - [British energy bills unlikely to fall in medium term, Ofgem warns](ad038c1c-e755-4db1-8830-c3748de94129.md) · *markets*
+- [New generation of entrepreneurs fuels boom in Australian family offices](117181ad-a9e6-44cc-bbe0-03b28c053355.md) · *ft*
 - [Essex university’s success story stymied by politics of immigration](2cddada0-5d1a-4543-8cfe-c9c2c0569c4b.md) · *ft*
+- [The Five-Minute Investor from Money Clinic: What is a yield?](e8068ad2-ebfe-4317-99b7-f8c97b8e6c3e.md) · *ft*
 - [The Bank of England is accruing too much political interest](91b65707-9ffc-4dee-8439-e5a4f3cca35c.md) · *ft*
+- [Spain’s dysfunctional housing market finally offers some opportunity](d764f36a-74c9-48b6-bb7f-e110497a0f3b.md) · *lex*
 - [Uniqlo confronts China’s newly thrifty middle class](fa13a345-4b9d-4c26-aa97-82f943a50c24.md) · *ft*
 - [UBS AM was Europe’s worst-selling fund house in April](c2729328-9c26-49e6-8a64-e62eef90e311.md) · *markets*
+- [Persuading Europeans to work more hours misses the point](2a6c183f-b659-404d-9dec-136fb39e8434.md) · *ft*
 - [London Gallery Weekend flies the flag for art in the capital](dd4af11b-f4f7-4b3f-a30b-3d12214bc0b6.md) · *ft*
+- [Royal Mail and Anglo bids face double deadline as UK M&A hits heights](e46ba243-1e57-4c16-97eb-1323e8e909fb.md) · *ft*
 - [How Mexico’s president won over the working class](d7459f6c-aac8-4ec6-a39d-68b9508c830d.md) · *ft*
 - [Keeping it reel: a look behind London’s independent cinema scene](d7cc6f44-680b-4ed1-aa43-df57c93f3d7f.md) · *ft*
 - [Adani plans push into Indian ecommerce and payments](4fe02936-cc61-4c86-8f34-f30bce973153.md) · *technology*
+- [The mounting strains on global shipping](a03da8f6-b468-4a86-8db5-83838f7d6409.md) · *ft*
 - [South African business grows hopeful of smooth election outcome](3c73e79d-e5a5-4a25-9a66-6cb5d9618063.md) · *ft*
 - [Why has perfume become so expensive?](28b78daa-8f3d-4545-8661-40ec862f7ee3.md) · *ft*
 - [China's race to tech supremacy: Embracing Africa](973b25a1-5d1c-42fc-8f7a-7d9e6827b0a1.md) · *technology*
@@ -54,6 +69,7 @@
 - [No, trade surpluses aren’t caused by comparative advantage](8e24a163-161b-44e4-8071-b16d4732d892.md) · *alphaville*
 - [FTAV’s further reading](c980ccf1-13c3-4024-ab78-f69fc0123163.md) · *alphaville*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](031f2fcc-be18-4016-9e29-da70a603e4a9.md) · *ft*
+- [UK election latest: Day 6 of UK electoral campaign: as it happened](0478f6e1-65ef-4ed5-a368-eef4af66aa3f.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](0e2acc92-e433-48d7-85d2-5d3f52ce8bf7.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](20fec50d-0232-4f5b-8056-05cd74cfcfad.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](244f11b9-3d56-463f-a227-dfa893577220.md) · *ft*
@@ -66,27 +82,39 @@
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](53ea15d5-00fd-46ac-8271-94ff65621332.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](5f861308-bc17-4d8c-8b30-075b10b83774.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](6607b030-4b56-444b-ae63-7cc2cf6239c8.md) · *ft*
+- [UK election latest: Day 6 of UK electoral campaign: as it happened](89d6a122-e458-4356-ad36-62660cff2e2a.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](8cc2337a-4d80-4665-8d8c-b5d7d1f88696.md) · *ft*
+- [UK election latest: Day 6 of UK electoral campaign: as it happened](90b117c6-f1e7-425c-bfae-040f07188291.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](9b1ddd3b-2e98-4d6e-b2de-e53c725bb43a.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](9dcbff24-e33e-4381-8bec-c7119a89fc63.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](b42bcdd2-1918-47c4-a941-0d17dd0776da.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](c1244a90-025c-4f78-832d-9326ba68f0fe.md) · *ft*
+- [UK election latest: Day 6 of UK electoral campaign: as it happened](c6162050-b831-4738-9353-7c442d87c6f5.md) · *ft*
+- [UK election latest: Day 6 of UK electoral campaign: as it happened](cbe3a52b-3ead-4eef-a31d-52f2256b84e3.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](d2c24076-71e2-4aae-9556-494f6e55ef81.md) · *ft*
+- [UK election latest: Day 6 of UK electoral campaign: as it happened](dbf6d887-8bb8-4d1d-8014-86e8bdc52320.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](ec43d29c-5319-4f54-bb83-6c5359cd278f.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](f93d2d80-7d72-4743-8a4d-0209d66d173f.md) · *ft*
+- [ABN Amro agrees €672mn deal with China’s Fosun for German private bank](f53d5938-ab68-41bd-934e-abe400cdaab3.md) · *ft*
 - [Oil investors now want the thrill of the drill](7cbdfdd6-c12f-4818-ab6c-2a1c3d499684.md) · *lex*
 - [‘The lady or the tiger’: how candidate selections work](1079342a-326a-4426-b830-a5bebaeb2b90.md) · *ft*
 - [Daron Acemoglu is not having all this AI hype](b375115f-278f-43a3-9a26-31d75e5cd319.md) · *alphaville* (technology)
 - [Janet Yellen warns companies not to rely on carbon credits to save the climate](c1eadf5c-347d-48c7-8d6b-f8b5ca978230.md) · *ft*
+- [Spain, Ireland and Norway recognise Palestine](c0c66f38-c69e-4e36-b622-7024ce8a4739.md) · *ft*
 - [Belgium pledges 30 F-16 fighter jets to Ukraine](96a3f929-1144-49b8-87bf-b49b066bd329.md) · *ft*
 - [Nick Train apologises for poor investment performance](b2eed5f5-f5a8-41fa-9d60-3f76d958ec87.md) · *markets* (equities)
 - [Toyota bets on new line of combustion engines in challenge to Tesla](b54ddc3a-1924-457b-a680-0a2ef098de76.md) · *ft*
+- [Vivek Ramaswamy urges culture shift at BuzzFeed after building stake](6588f873-487f-4ae3-9878-2086c4c8a68d.md) · *ft*
 - [The small perfection of flower painting](4f73bbd6-c848-4404-b505-eb3772e98ebb.md) · *ft*
 - [And the winner is…](8f18fa63-7b97-4458-a1e1-37ba29488427.md) · *alphaville*
 - [ExxonMobil chief says Calpers is neglecting members’ interests in AGM vote](cd6d220e-ee3a-4cc0-9a28-299a88ab8e87.md) · *markets*
+- [Exxon vs Calpers: Inside the clash over shareholder rights and fiduciary duty](dacbe89a-7d02-4712-9902-a4b0d49cc70c.md) · *markets*
+- [OpenAI begins training next AI model as it battles safety concerns](34a7a082-e685-4e02-bca7-61ff89d99ed2.md) · *technology*
+- [Zambia to exit sovereign default as bondholders back restructuring](bfa3c2f7-c3d5-4f4e-aca9-12a8c7594fcd.md) · *markets*
 - [The perils of data dependence](5f5ba4e3-25e3-46c2-a4dd-6421a7958d0c.md) · *ft*
 - [The Tories’ disastrous misunderstanding of America](8f229e15-9842-46ce-a828-19647a48f6d6.md) · *ft*
 - [Central banks must assess bond-buying risks, warns ECB’s Isabel Schnabel](fb734686-c0f8-45d5-8103-179681926170.md) · *ft*
+- [Fintech N26 says regulatory action cost it ‘billions’ in lost growth](dc580781-4c5b-4f8e-a632-65f6721d2ab8.md) · *markets*
 - [The In-Between — Christos Tsiolkas’s tender story of mid-life gay love](adea12e2-d7c2-4a57-ba51-96e37cbccee4.md) · *ft*
 - [Your chance to enter the Winton British Solving Championship](94716d59-7042-49b2-b804-51d210ec08b9.md) · *ft*
 - [Where Donald Trump is winning over former critics](00f7569e-89ca-4d5d-a75d-2cdd570bc445.md) · *ft*
@@ -94,15 +122,19 @@
 - [The US consumer squeeze has not hit $18 salads yet](7344f661-91bb-49f3-9e2e-49e6172c8e21.md) · *lex*
 - [Taiwan’s parliament boosts powers in challenge to president](95f1508d-9d48-4376-bdc9-319b8510ba43.md) · *ft*
 - [Donald Trump’s trial ends with duelling portrayals of star witness Michael Cohen](3be2ebed-7534-4d9c-a824-483ebde63871.md) · *ft*
+- [Eric TV review — Benedict Cumberbatch is upstaged by a 7ft blue monster](e69042e5-c9cb-4092-96f5-63f0b17703b0.md) · *ft*
 - [Democracy is on the ballot in Mexico’s election](d8b896d2-c5ad-4072-988b-4da9b5a49426.md) · *ft-view*
 - [Ursula von der Leyen’s bid for second term in trouble over Giorgia Meloni ties](4f752c07-9738-4fb5-8bbd-2ffb78816513.md) · *ft*
 - [Bluets, Royal Court theatre review — Ben Whishaw in a colourful tale of obsession](d5932167-a165-4b3c-8671-db9fe6865e5b.md) · *ft*
+- [Georgia adopts Russian-inspired ‘foreign agents’ law](aa1f5b8d-7d3c-4718-9148-629784bad0bc.md) · *ft*
 - [Les Ballets Trockadero de Monte Carlo thrill Japanese audience — review](6d4fed37-1b68-480d-ad3f-28beff699549.md) · *ft*
 - [ECB policymakers signal pause in July after June cut](8ddf1793-c6ba-40f0-b609-ee07b3872251.md) · *ft*
 - [From the baby boom to the baby bust](ab4ce770-18cf-4025-8714-186f16a4f145.md) · *martin-wolf*
+- [Federal Reserve policymaker views](02fd5408-6f9c-4058-9c07-458bfff91bf9.md) · *ft*
 - [Lady Macbeth of Mtsensk, Oper Leipzig review — sonic sex and violence at full blast](0e2ade18-c18b-4c0f-a24c-5dc2320ded39.md) · *ft*
 - [Boohoo cancels bonuses worth £3mn for top executives amid widening losses](1ebf30a0-db7a-4fce-ad35-292f2642ddce.md) · *ft*
 - [Marianela Núñez’s Paris Opera debut is a Giselle for the ages — review](8d46978f-d689-42b2-a19d-65fcef2ff9de.md) · *ft*
+- [Bank of Japan policymaker views](1e63f9d6-d8e1-4cd9-b2f9-87d318f782ec.md) · *ft*
 - [European Central Bank policymaker views](3958de86-30b3-4be6-8dd0-49c99f1f2d71.md) · *ft*
 - [Former spy chief to become Dutch prime minister](a9810bbd-6ef6-4022-b724-170fc3d13036.md) · *ft*
 - [Police drop probe into claims Angela Rayner broke electoral law](53d252f8-64cf-4885-a079-bc4f945a1212.md) · *ft*
@@ -111,6 +143,7 @@
 - [Former FTX executive Ryan Salame sentenced to more than 7 years in prison](d4e8f728-5eb7-4dbf-8d8c-94bccb7d62ec.md) · *markets*
 - [ExxonMobil’s scorched earth lawfare is tempting fate](9245366f-bf19-48bf-8205-184f498b26c1.md) · *lex*
 - [UK election set to delay critical regional legislation](c073564d-eddb-46a2-9910-fcb1589906b2.md) · *ft*
+- [Rachel Reeves walks UK tax tightrope](13a337ea-b356-4aa6-bdc8-a64d13f18901.md) · *ft*
 - [Chevron deal clears hurdle as Hess investors back $53bn takeover](ed1a65fe-324b-42b7-ad93-813d78c739bc.md) · *markets*
 - [Who killed Red Lobster?](3034ca5b-2246-4c31-8e5a-07c5e1997a9d.md) · *ft*
 - [Regulator plans to cut fines to help stressed UK water companies](7dcb0a2a-da50-4032-bffd-f52a5d889522.md) · *equities*
@@ -118,12 +151,16 @@
 - [Macron says Ukraine should be able to target Russia with western arms](24804516-b67c-40cc-8684-ccbf06b38268.md) · *ft*
 - [FirstFT: ConocoPhillips launches bid for smaller rival](5bd99fd8-9d1f-495f-8b5d-caf85dc988ac.md) · *martin-wolf*
 - [Transcript: Who killed Red Lobster?](e4774a43-7cbd-4ff6-af40-d395219bd99e.md) · *ft*
+- [Is ‘personality’ a good enough reason to hire someone?](e5dce85f-a6db-4402-80cb-498bec148f88.md) · *ft*
 - [Labour faces backlash over its treatment of Diane Abbott](cbab4a1c-52cf-44dd-aa58-4752c169a354.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](00078ab2-0979-42cb-8fd9-867697e82ea6.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](08ab91fa-893b-4083-8e40-89fb87115204.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](0da6c443-5d27-492f-b206-94ce7f3cb481.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](15521cc2-2f1a-4ec5-9ec0-f68673b936fe.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](1a1cf239-74e3-4e90-961f-ce1105e72844.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](22ad3c9a-e752-4cc7-b2ea-09ccebc83467.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](29057342-154d-4716-b265-1ed9bb9b2e43.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](2ddbc483-07d3-42ec-bb4b-bdc5c1040151.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](3fbb2ec8-9846-4d98-9fac-446b6502fb6d.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](4503893d-2950-4c1d-afa1-33d4f540d5da.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](451fd402-6662-45f7-9833-887bc71b5a4e.md) · *ft*
@@ -132,7 +169,9 @@
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](530a5a21-9486-4b55-928c-828e8916ac8b.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](5bb6a688-7ebd-4a98-9751-3e1db8cb370b.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](5f087b0e-334a-4212-baca-03137975280d.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](663d8455-ecd9-4b62-9021-55e2a4f85d00.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](88f765b4-742a-484a-883c-e061772f0c39.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](a2316a03-cf50-49e0-97b5-968c2eeef3be.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](a33e2685-412e-4447-9bdb-ef7f17f27d6f.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](ad9147ac-aef2-450b-ae65-dd8a4961dd50.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](c594d513-f29f-4cc3-8108-765a238ff494.md) · *ft*
@@ -142,8 +181,12 @@
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](d38b044c-3f1b-43c8-8ed9-a0576e96e866.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](daeba8bd-e97c-4e9e-93f5-e84655921d9a.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](e6d9f6bf-0aea-4664-8fb4-2147efec08d8.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](e9655852-c100-493f-ad25-51f5be902d72.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](ec56a3e3-e85a-41fc-94cc-834fc2597be5.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](fa5b8173-9a2c-400e-9169-ffe20609eff9.md) · *ft*
 - [Letter: How to get through the six-week campaign](d42aacdd-11f8-4d63-8485-23bb092709ce.md) · *ft*
+- [Letter: Out of sight, out of mind](a08fee8f-07ec-4836-9d31-2996ebda489d.md) · *ft*
+- [Chinese chipmakers push to limit foreign suppliers](d9044108-891a-4463-b8a2-88435cbf1565.md) · *technology*
 - [Letter: The more time spent in the workplace the better](eb99e82f-c305-4d71-8b30-ece33fb1aa33.md) · *ft*
 - [FT Crossword: Number 17,748](783ab658-c9df-4fc5-844e-89b64b1a56e0.md) · *ft*
+- [Tories aim pension ‘triple lock plus’ plan at older voters](4b770e08-a69f-42e1-b82b-0ffad2df9073.md) · *ft*

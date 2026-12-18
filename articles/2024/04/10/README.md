@@ -1,6 +1,6 @@
 # 2024-04-10
 
-154 articles · [April 2024](../README.md)
+157 articles · [April 2024](../README.md)
 
 - [Letter: Some clear-headed thinking on net zero](d2836c99-9ca5-440c-9479-98294104ba08.md) · *ft*
 - [Letter: Credit Suisse debacle was regulatory dog’s dinner](f55a39c7-f898-441b-98e2-a834090bda89.md) · *ft*
@@ -60,6 +60,7 @@
 - [Speed of AI development stretches risk assessments to breaking point](499c8935-f46e-4ec8-a8e2-19e07e3b0438.md) · *technology*
 - [Hungarian sex abuse scandal hits close to home for Viktor Orbán](7a4c631e-3fc4-48de-a0bf-8f4ef4a852fb.md) · *ft*
 - [Bridge: correct bid attained by considering all four hands](70d93f04-7901-4280-a318-e600c9cc8192.md) · *ft*
+- [Latin America is beating the world at trading insults](e732953b-cd83-4675-97ec-4c0f1f3dedb1.md) · *ft*
 - [Rishi Sunak urges ‘extreme caution’ after review criticises NHS gender identity care](a24ed98f-446f-465e-ad5c-c53c966a060c.md) · *ft*
 - [Xi Jinping holds talks in China with former Taiwan president](c760075c-0c5b-4212-a7b6-7b7c28a08991.md) · *ft*
 - [Housing – probably important](0fdf80bd-2f9d-41d0-ab71-d0f568caed65.md) · *alphaville*
@@ -92,6 +93,7 @@
 - [Isabelle Faust captures the pathos of Britten’s Violin Concerto — album review](7d6c3d6e-5e92-4e64-9cfc-ffd4e37339b3.md) · *ft*
 - [Hot property: five homes for sale in the Peak District, England](915bc747-679e-42ea-b866-9b17a22a580c.md) · *ft*
 - [US and Japan announce ‘most significant’ upgrade to military alliance](7c87655e-7994-4a34-9a02-497f316dc881.md) · *ft*
+- [Scottish police receive 7,000 hate crime complaints in first week of new law](e4319948-eaa3-463e-8f73-43113c11a46f.md) · *ft*
 - [In bed with Thom Browne](7cebfcc2-9315-4330-a661-10766d586833.md) · *ft*
 - [Franklin, Apple TV+ review — story of a polymath patriot who secured the future of America](183f4c5b-695a-4b19-b2e0-f1c43bb044c1.md) · *ft*
 - [Let’s make our work more ‘spacious’](a3575c3d-4478-4b4e-ac07-f419118a734b.md) · *ft*
@@ -156,3 +158,4 @@
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](f5dbe9f8-93c1-454f-9f88-e3f3646447c3.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](f8d6067d-2403-4e17-8857-26d4070ba4e2.md) · *ft*
 - [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](fc0ede43-5934-435f-b2fd-c6294c713aae.md) · *ft*
+- [News updates from April 11: ECB keeps interest rates on hold; OJ Simpson dies aged 76](fdce0bd6-5a04-44d2-95cb-846020655cfc.md) · *ft*

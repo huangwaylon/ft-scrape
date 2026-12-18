@@ -1,30 +1,43 @@
 # 2024-06-08
 
-26 articles · [June 2024](../README.md)
+39 articles · [June 2024](../README.md)
 
 - [Scarcity of organic cows puts pressure on UK milk supplies, warn experts](82ff5983-249c-4138-98dc-d4d5faca65b7.md) · *markets*
+- [Can Labour raise more money without touching the big taxes?](db497afc-7c8d-476e-a777-33afd1f3582d.md) · *ft*
+- [Retail traders push India stock option volumes above S&P 500](d1daf777-d10c-44d8-b570-462f6c4122eb.md) · *markets* (equities)
 - [Swamp Notes: Silicon Valley warms to Trump](91fc7553-369c-4e4e-8522-c9535ded53c5.md) · *ft*
 - [Art Basel 2024](205590a7-5e8e-4278-823f-6810d0908a83.md) · *ft*
 - [Nora Cortiñas, campaigner for Argentina’s ‘disappeared’, 1930-2024](c5fae7cc-dfb0-48c4-9dad-6bf748efb982.md) · *ft*
+- [The curious case of central bank convergence](8f14e64a-153b-4dbe-99aa-55eb24e80933.md) · *ft*
 - [Basel Social Club moves from factory to farm](a9d3bfba-8b2d-4616-9487-7608d713a847.md) · *ft*
 - [House museums #71: Bertolt Brecht](6d2667e0-a62c-4534-8fca-b2b8c30a35f8.md) · *ft*
 - [Beijing’s new world order](050701cd-b5fb-4a4b-8887-97abdff274b8.md) · *ft*
+- [Anna Uddenberg’s sculptures of seduction, submission and control](b5fa0e93-e7df-45f3-ab0a-0483d7b7791a.md) · *ft*
 - [Arcadia, Bally Foundation review — artists on the quest for an ideal state](da109a33-293a-4199-b711-1d14136b6940.md) · *ft*
+- [EU to target UAE buyer in first anti-subsidy probe](3b824df8-73e9-4ae9-a6bb-fbf00595c454.md) · *ft*
 - [What the Trump effect means for TikTok](21c23375-d728-4892-a6a0-c76b51bc4185.md) · *lex*
+- [‘Each show is conceived as a revelation’: Vicente Todoli on the Pirelli HangarBicocca art space](380ea689-ae52-4028-9bf7-ca5554108bb5.md) · *ft*
 - [Art Basel faces volatile economic backdrop and ‘generational shift’ as fair opens](dcd831c5-d4b7-4feb-af57-26dae99b473a.md) · *ft*
 - [Melissa Thompson’s recipes for a better barbecue](5bd274b5-7d9d-41f8-9393-df40ac6ae3a8.md) · *ft*
 - [Why do so few cities have everything?](f3cbd206-c198-4db7-b621-18238d433b79.md) · *ft*
 - [The immigration mess is a nightmare for both the Tories and Labour](9f14f311-f967-4200-bcd1-d37782d91d33.md) · *ft*
 - [Balkan artists step into the spotlight](9c2e7d22-142a-43fe-b96e-af675717a73b.md) · *ft*
+- [IPO of Bill Ackman’s Pershing Square sets up test for the hedge fund world](4d37de0a-52a3-43a5-be53-47b2c974250d.md) · *markets*
+- [When We See Us, Basel review — a compelling century of Black figurative painting](67d0a36b-8d28-4bf5-b068-411a0b9eab35.md) · *ft*
 - [Artist Agnes Denes: ‘When I first started talking about ecological concepts, they were laughing at me’](346ad7e8-9ddf-4802-9658-053d1c5758a8.md) · *ft*
+- [🎧Podcasts for the weekend](ae529ba0-9536-4d20-9cc5-9f36be07ef50.md) · *ft*
 - [Collector Haro Cumbusyan: ‘I am drawn to works that are outside of my comfort zone’](1a1723b9-260f-4548-8267-69419316da42.md) · *ft*
 - [Marriage à la Rupert Murdoch](80706acb-86ac-4c42-8479-73414e5c3076.md) · *ft*
 - [The man with the missing heart](56e0f3f7-702f-4f04-acfe-fc9c3f8e0014.md) · *ft*
+- [What happened to liberal conservatism?](21cebba5-8dfd-4cf8-ad3d-ae1f4a81d9cc.md) · *ft*
 - [Man City legal challenge exposes Premier League splits on spending rules](4c64cfb0-8cb2-4f5a-b64e-550450cd508c.md) · *ft*
 - [How John Henry thinks about sport](15be6dd1-f87a-4002-8158-ca3cb24a4eed.md) · *ft*
+- [HTSI editor’s letter: life in the fast lane](689edd55-51b3-4146-a5ad-e3b74e870479.md) · *ft*
 - [A first look at Emily Nixon’s new jewellery for men](413f9500-b2e6-4090-aaba-4350fa803515.md) · *ft*
 - [The EU’s post-elections future](a23b9cc4-04c3-4e34-a155-4c6d101080cc.md) · *martin-wolf*
 - [IMF warns US on ballooning fiscal burden](134cc7f3-f2df-43c9-b1b1-e58e6363781a.md) · *ft*
 - [Hedge funds raise bets against European government bonds to two-year high](d9dbfd65-f9c7-4300-8b3c-00577b76a630.md) · *markets*
+- [Labour outspent Tories on early ads after Sunak called snap election](9d57c46e-bdf9-4f27-9cf4-6ae209111922.md) · *ft*
 - [Charities create fund to invest in spinal cord injury companies](93234331-688c-4fde-823c-c1a8168011b2.md) · *ft*
 - [Colombia halts coal exports to Israel in protest against war in Gaza](c63d2012-43bc-4924-9158-a72b42918ee3.md) · *ft*
+- [Sunday Number 45: US Puzzle](fa71a552-00ed-4eb4-9454-fab688be7a59.md) · *ft*

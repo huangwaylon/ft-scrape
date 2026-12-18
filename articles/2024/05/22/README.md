@@ -1,6 +1,6 @@
 # 2024-05-22
 
-165 articles · [May 2024](../README.md)
+204 articles · [May 2024](../README.md)
 
 - [Letter: Talking to a Dalek — it makes me angry even now](ecf32437-a648-4e5f-90a3-e1b0105f63ea.md) · *ft*
 - [Scarlett Johansson ‘shocked’ at AI voice simulation](f84c0c91-7f97-4a19-aa62-6a9c51365bd2.md) · *ft*
@@ -16,9 +16,12 @@
 - [Attracting the next generation of inheritors and self-made wealthy](69d55f75-29a4-4dcf-beb4-9f059beac751.md) · *ft*
 - [Vietnam appoints man behind sweeping corruption crackdown as president](aaaff12e-e8ca-4f8b-9d99-b10ffb7027bf.md) · *ft*
 - [PwC’s Evergrande audit comes back to bite](cf9a74bb-d15f-4e29-9e15-44156d43d2cf.md) · *ft*
+- [Effects of health worker shortage ripple from poor to rich countries](cd078034-7184-4172-ae72-46880526bf42.md) · *ft*
 - [PwC faces crisis in China over audit of failed property giant Evergrande](ba990311-94e5-4979-aa26-ce4fea9076db.md) · *ft*
 - [Traders brace for big swings in Nvidia shares](c42f645c-bd76-4ecc-b048-565218f06a61.md) · *markets* (equities, technology)
 - [Screen time: how digital surfaces took over the modern city’s buildings](e0c0ae79-a352-4b58-9876-e32064e67f84.md) · *ft*
+- [The rumours are true: Orcel on European banking deals](c88a8dfc-d710-46e6-a555-0b836d638605.md) · *ft*
+- [UK minister made secret trip to UAE after relations soured](fdd7563d-1222-47af-bc33-1205bdb38702.md) · *ft*
 - [Vaccine billionaire hits out at end of UK ‘non-dom’ tax breaks](5ed43a3c-5728-42c7-848f-6c3d068f0016.md) · *ft*
 - [Spread of assisted dying shines spotlight on difficult decisions](9ff819db-7cee-4a24-a169-eb9473e76a73.md) · *ft*
 - [Strikes in Russia with US weapons would help Kyiv hold line, says official](ccbb6c39-9d07-410a-8e47-ba6f401b891d.md) · *ft*
@@ -26,16 +29,22 @@
 - [Starwood’s woes betray the frailties of private capital vehicles](0368b541-d5ea-4043-91bd-13059d8e194a.md) · *lex*
 - [ETG threatens international arbitration in dispute over $60mn seizure](a0e2d13e-b6eb-4a26-8817-449514559fbe.md) · *markets*
 - [South Africa’s blackouts crisis is ‘fixed’, says Eskom](d6cc1482-4c28-4566-9902-db9d05436058.md) · *ft*
+- [The Secret Public — how the gay experience drove a 20th-century cultural revolution](3a8e7f8f-9ffc-4ea3-a30a-04a50f456a90.md) · *ft*
 - [EU countries push for sanctions on Georgia over ‘Russian law’](d4475d59-df96-4005-9786-04042704d07e.md) · *ft*
 - [Humans may turn out to be the most crucial ‘keystone’ species of them all](e94e4467-a223-476f-8428-9cb6cde34091.md) · *ft*
 - [Portrait of a park: the drama and delight of Edinburgh’s Holyrood Park](b9fe9d70-1335-4ce9-be5f-6b6cf2a64a4b.md) · *ft*
+- [The US and Europe should decouple on monetary policy](c1671064-3d94-4904-9349-709defe58385.md) · *ft*
 - [Rush of fund manager interest drives metals prices to fresh highs](65f473b7-1f0d-4570-bb6a-05ab9e5fed6c.md) · *markets*
 - [Biggest US retailers cut prices as inflation hits shoppers](e3b5c1a0-48ac-4922-970a-8b9ca7c2539e.md) · *ft*
 - [UniCredit chief Andrea Orcel backs French president’s call for bank deals](12990c25-7bc8-4af3-8e4f-05bea8e6fc18.md) · *ft*
+- [Is the ‘cult of Modi’ starting to lose its lustre?](30d7ca2a-92f0-412c-8234-2e9ec64043bb.md) · *ft*
 - [The British barrister taking on Israel and Hamas leaders](41a227df-c835-4b72-81dd-92c3df2775d4.md) · *ft*
+- [Jeanette Winterson on Manchester, ‘the unquenchable city’](4dbaf738-3ada-4ede-a60c-3ffc2d19e435.md) · *ft*
 - [Transcript: PwC’s Evergrande audit comes back to bite](5974a544-cb67-4f09-a6a5-93fe4458b0da.md) · *ft*
+- [Turkey’s inflation crisis rages a year into economic turnaround](3d63a7e0-23a1-4a84-8867-20e7efdede48.md) · *ft*
 - [Why auditors are missing red flags](04099ec0-f65c-4539-b14e-2648b6fbf7a7.md) · *ft*
 - [Crown Estate to turn Oxford Debenhams store into science lab](6ddd3bf2-1c45-4dcd-827e-699cfd48a064.md) · *ft*
+- [Transcript: Why auditors are missing red flags](cef4402e-c9b7-4d7b-b72e-c5476c7cbd15.md) · *ft*
 - [Why Europe’s far right is breaking apart from the inside](2a921933-7e7f-4e12-b53e-2819bae6821c.md) · *ft*
 - [What happens when money market funds close?](0ce047de-2407-4a13-8f0e-7bc626030999.md) · *unhedged*
 - [UK rate cut hopes dented after inflation falls less than expected](c17be87f-c7ff-426c-9679-18eedb1bdeb6.md) · *ft*
@@ -46,15 +55,20 @@
 - [Western officials warn of ‘catastrophe’ if Israel cuts off Palestinian banks](7cc35072-0d4b-404a-bab4-e1cc876628cd.md) · *ft*
 - [Labour’s long list of challenges](0c6429ed-8afa-42a7-bff8-3b1d325dcb12.md) · *ft*
 - [Israel recalls envoys as Spain, Ireland and Norway commit to recognise Palestinian state](dfa16579-c44e-4069-ba6f-fcc45cc518ae.md) · *ft*
+- [China’s latest answer to OpenAI is ‘Chat Xi PT’](43378c6e-664b-4885-a255-31325d632ee9.md) · *technology*
 - [The comeback story for European banks is changing](5f06b680-d101-4d59-92e8-dba03ed4a98f.md) · *lex*
 - [June BoE rate cut unlikely after higher than expected inflation data](aebed272-0e3c-4938-b6e7-75371b0b0e5f.md) · *ft*
+- [Oaktree seizes control of Inter Milan after Chinese owner fails to repay loan](f287b1f8-9beb-4d17-8df1-81d224346c38.md) · *ft*
 - [The Sri Lanka-linked future of macro-linked bonds](d6c764e1-3676-4179-af18-7b8a3a0400f5.md) · *alphaville* (markets)
 - [Meta AI chief says large language models will not reach human intelligence](23fab126-f1d3-4add-a457-207a25730ad9.md) · *technology*
 - [How to make the perfect elderflower cordial](c15cf71e-facd-4816-ae08-50dfe6669d07.md) · *ft*
 - [Japan’s 10-year yield tops 1% for first time in 11 years](cd175515-34ee-4a09-8ef3-a49f33abe36f.md) · *markets*
 - [Jenny Erpenbeck’s ‘luminous’ Kairos wins International Booker Prize](af75d8e6-accc-48e7-ae9f-54fb847a6846.md) · *ft*
 - [Singapore pledges ‘thorough investigation’ into turbulence-hit flight](cfbff316-72e4-44f4-815a-d8e25710652c.md) · *ft*
+- [Bridge: Assumption of unfavourable lay-out with decent defence leads to alternative winning line](024fd2fc-d3fc-4ddf-abcc-dd6dadc4c82f.md) · *ft*
+- [Incendiary play about interracial marriage reaches London stage after 60 years](17c3d22c-c91c-4fee-96a1-ef33b469985e.md) · *ft*
 - [Power TV review — a searing survey on Netflix of the history of American policing](16ad658a-90b7-4f01-9e13-6c0f9d9031a7.md) · *ft*
+- [Why insurance is key to speeding up the energy transition](d6f4ab10-e622-45b2-a80d-1401cef2ecc9.md) · *ft*
 - [US Congressional report on Uyghur labour exposes shareholder risk](b8c0a460-13bb-4560-895c-15d2a3cfb0bc.md) · *ft*
 - [Germany’s far right in turmoil after its top candidate defends SS](adb37d25-f133-4c46-993d-e9c2dcecf3a7.md) · *ft*
 - [UK rental price growth pulls back from peak](5b9456e0-9b4d-46a4-a00a-5e6117fef43e.md) · *ft*
@@ -65,10 +79,13 @@
 - [News updates on UK politics: British prime minister calls a summer poll](1510e791-2de5-41d2-9845-b2353b7acc25.md) · *ft*
 - [News updates on UK politics: British prime minister calls a summer poll](15bd5873-aa86-4d2e-be35-8c794ecd71eb.md) · *ft*
 - [News updates on UK politics: British prime minister calls a summer poll](2131da39-5f18-4599-82b3-de12b37f2472.md) · *ft*
+- [News updates on UK politics: British prime minister calls a summer poll](21d11d96-a2be-4b42-98b3-17577c9708fc.md) · *ft*
 - [News updates on UK politics: British prime minister calls a summer poll](25f708df-1e14-43d9-9668-ec2b2024d9e3.md) · *ft*
 - [News updates on UK politics: British prime minister calls a summer poll](2eaa6ee6-fe41-4f6c-a8c6-e80a2296a5d6.md) · *ft*
 - [News updates on UK politics: British prime minister calls a summer poll](4dd91dc4-35e9-4cb7-8aea-d9679aa253fa.md) · *ft*
+- [News updates on UK politics: British prime minister calls a summer poll](56dbb443-db6f-40d2-8826-5770e3a71ff3.md) · *ft*
 - [News updates on UK politics: British prime minister calls a summer poll](5954dc3b-6033-4b72-a947-776751af5817.md) · *ft*
+- [News updates on UK politics: British prime minister calls a summer poll](6052132a-5790-482a-aff7-d7d9ccc7caa0.md) · *ft*
 - [News updates on UK politics: British prime minister calls a summer poll](63c8c347-5b9b-41c5-95e5-fa9ab7e6732a.md) · *ft*
 - [News updates on UK politics: British prime minister calls a summer poll](679f58f1-584e-43cc-8fae-19baeff85d5e.md) · *ft*
 - [News updates on UK politics: British prime minister calls a summer poll](72176c48-d859-4287-a13a-f0437aeb0285.md) · *ft*
@@ -85,16 +102,20 @@
 - [News updates on UK politics: British prime minister calls a summer poll](c7c46046-e71c-4c7f-9e4b-fa727b4f166e.md) · *ft*
 - [News updates on UK politics: British prime minister calls a summer poll](cb5def65-9fa0-40ab-9fcd-9d4a6d989de3.md) · *ft*
 - [News updates on UK politics: British prime minister calls a summer poll](d00de0d4-8472-41ae-b812-762629c1de4c.md) · *ft*
+- [News updates on UK politics: British prime minister calls a summer poll](d3ff3e14-4ad7-42e3-b628-2f801690399d.md) · *ft*
 - [News updates on UK politics: British prime minister calls a summer poll](d4d83690-c5ad-4340-b72a-bd6b51357207.md) · *ft*
 - [News updates on UK politics: British prime minister calls a summer poll](dd783d62-c867-4687-97f4-fc13a76b41e2.md) · *ft*
 - [News updates on UK politics: British prime minister calls a summer poll](e1d273dd-c945-4714-89c8-6a1261bcb175.md) · *ft*
 - [News updates on UK politics: British prime minister calls a summer poll](fd85512e-d71c-4c30-8a0e-6b104acd068a.md) · *ft*
 - [News updates on UK politics: British prime minister calls a summer poll](fde1270d-f386-422a-84b0-10a5e8ff2b5f.md) · *ft*
+- [Chinese sovereign bond trading suspended after frantic retail buying](43874f49-745b-444c-8fc4-969e46c9f97a.md) · *markets*
+- [UK election speculation mounts as Rishi Sunak refuses to deny July poll](26cdc9a9-ec7c-4c97-893f-8f7ec461e8ad.md) · *ft*
 - [Well, inflation has been defeated. What next for the Bank of England?](bd267f0f-a6da-4639-a23a-a67fdd8d55d8.md) · *alphaville*
 - [Anglo shareholder PIC demands ‘meaningful revision’ to BHP bid](8d2d2cd7-c5eb-4b99-b8eb-84495e9cb41a.md) · *ft*
 - [Visa applications from care workers drop sharply as UK migration curbs bite](ef67f882-3435-4c53-a00c-e0b7e15a572d.md) · *ft*
 - [US questions UK claims that China is providing ‘lethal aid’ to Russia](44ad9fc5-6ccf-47f0-b075-8bef0a9a1cd9.md) · *ft*
 - [Passing Strange theatre review — a joyous, shape-shifting musical odyssey](193b9bdb-7d0f-458f-a150-fac81c1245a4.md) · *ft*
+- [Fawlty Towers: The Play review — nostalgia trip back to a hotel of hilarious horrors](6306cdda-ed7c-4385-96dc-564e304f03ba.md) · *ft*
 - [Inflation setback complicates Bank of England’s next rates decision](972b99ea-d6b2-45e4-8107-f55cc8b93815.md) · *ft*
 - [Why this M&S turnaround should finally stick](83c90c70-71e5-4411-a8d8-8f52d701a759.md) · *lex*
 - [Vivek vs BuzzFeed: This time it’s activist](34bbf543-ef60-49e5-9ff1-d57997ba5709.md) · *alphaville*
@@ -106,19 +127,27 @@
 - [ITV takes stake in online estate agent Purplebricks](5e9553ab-4a02-4802-89ca-e694f2659c59.md) · *ft*
 - [What a waste of time — the real productivity crisis](da05d0cf-4bbb-4ae7-92fe-b17a2526992c.md) · *ft*
 - [The Lex Newsletter: It’s all about the data](09760a3c-377c-45c2-880f-0062254a70e7.md) · *lex*
+- [The Sympathizer TV review — HBO spy series subverts Hollywood Vietnam war movies](323fd890-6133-411d-b76c-f1998fee94d7.md) · *ft*
+- [Danny Elfman swaps the cinema for the concert hall — album review](0dc57578-5629-4431-b5c8-7b434f0475bf.md) · *ft*
 - [Rishi Sunak calls July 4 UK general election](51ea5b2c-7cb8-4c15-8501-669ce1e1d577.md) · *ft*
 - [Japan’s Norinchukin plans capital raise after higher rates hit bond holdings](b3d40ff5-18d7-4372-86dc-f4d1734c734c.md) · *markets*
 - [99 TV review — Manchester United’s historic treble season revisited](aae9ba08-de21-41fe-aba7-5aec0c549e4f.md) · *ft*
 - [Five kids’ toys with techy appeal](0eacda95-8f40-4f3c-8f56-2e18cc4009a5.md) · *technology*
 - [Men want money, women want balance](b4ae3764-0f83-4aa3-a500-efb0882bf652.md) · *technology*
+- [Surging German wage growth casts doubt on timing of ECB rate cuts](f7f6b723-f472-4561-a6b0-20d89d40b225.md) · *ft*
+- [A last gamble for a UK prime minister who has run out of road](030a044d-04b3-43b5-8927-34d06312a7f5.md) · *ft*
 - [Finom: Not God review — Chicago duo rock out on catchy guitar-led album](246b4927-c760-4fa6-89c1-651177c0d93a.md) · *ft*
 - [Vince Staples: Dark Times album review — escapist rap meets classic old-school beats](0445749f-ba15-4001-a34d-b1669fdc33bd.md) · *ft*
 - [Brazil’s supreme court overturns ‘Car Wash’ corruption convictions](c0d84b0f-1f0b-40d0-8ebe-8bf6c60b4fbe.md) · *ft*
+- [Wages, the NHS and migration: the Tories’ record in charts](ddde6306-e094-4617-ba1e-8e73b49d057f.md) · *ft*
 - [When the Design Miami fair came to Los Angeles](c93f2175-e5a4-4b46-b377-db2e9f324e5e.md) · *ft*
 - [European Central Bank on course for four cuts in 2024, but July a close call](5f705012-cd33-46ac-8e31-f99c199c52cb.md) · *ft*
 - [BHP’s ‘final’ offer doesn’t look enough to woo Anglo American](3aae63e4-5c0f-4b7d-8645-2f9d84874023.md) · *lex*
+- [Bank of England on course for three cuts in 2024, but June off the table](194f375d-9d3d-45c0-a556-aed9ad3c3e21.md) · *ft*
 - [Where real estate meets reality TV: ‘I’m Mr Super Prime’](f1200e2c-0b44-4df4-adf1-84f5089efadb.md) · *ft*
+- [Rishi Sunak puts economic stability at heart of July 4 election message](31022769-705e-4fce-9f77-6c4dbce9ea78.md) · *ft*
 - [An end to Britain’s uncertainty and drift](2b7ac125-d28a-4ec7-8731-3013bdddf5f1.md) · *ft-view*
+- [Bank of England policymaker views](d7508dde-5975-4e63-8186-3565da17ac50.md) · *ft*
 - [Labour leader Keir Starmer promises change and an end to Tory ‘chaos’](dbb42b84-29eb-453d-a165-8e0052ca014e.md) · *ft*
 - [NatWest share sale thrown into doubt by UK election in July](7ad2a595-2c0e-452e-8b37-d6de14a31ab0.md) · *ft*
 - [Federal Reserve officials were open to further US rate rises to quell inflation](0d08f043-e84e-4a4f-acd1-d0510cfda22f.md) · *ft*
@@ -127,6 +156,7 @@
 - [Nvidia’s revenue soars 262% on record AI chip demand](2ce59a81-61b7-4052-810e-8bdc425367e4.md) · *technology*
 - [Hargreaves Lansdown shares surge on rejection of £5bn private equity takeover bid](d8ebab8f-5600-4cf2-ad6a-4f2d9b62c33f.md) · *markets*
 - [How Rishi Sunak shocked Westminster with a snap general election](bfb032c6-89d4-40c6-9d80-255e15a77996.md) · *ft*
+- [FirstFT: Fed officials were open to raising rates further](cf300169-b230-418d-93e7-362a36ae8b9b.md) · *ft*
 - [Shares in biotechs surge as two new human bird flu infections emerge](fca9de2b-4866-43ed-b5f0-abc208bd0e13.md) · *ft*
 - [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](062b6f8e-489f-4c09-b57c-29eda14781b6.md) · *ft*
 - [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](0b187ab8-49ab-4afa-8d25-9a5702fea9ca.md) · *ft*
@@ -153,6 +183,8 @@
 - [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](70b0043d-2728-4dd8-aa23-9886e6142355.md) · *ft*
 - [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](7236b94b-1a78-45eb-bade-fc9649b713e8.md) · *ft*
 - [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](7a62123d-c9a4-4e8f-a20c-ab83e11f2afb.md) · *ft*
+- [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](8b2bcaf3-32c3-473d-85d3-ddd56ade9a19.md) · *ft*
+- [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](9f524f96-8ea6-45e4-8b51-7c7af0cf37f5.md) · *ft*
 - [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](a2a7a038-6019-492d-b669-0ed7504ee29b.md) · *ft*
 - [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](ac5a384e-0241-41b0-ad5e-fcf16e0ac7a7.md) · *ft*
 - [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](b27f6e13-901e-45ba-84ab-c6d1726b4153.md) · *ft*
@@ -160,10 +192,17 @@
 - [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](b7b195ee-3f98-4034-9e37-df4f0e119290.md) · *ft*
 - [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](b8daf96a-e602-40e2-8c84-c61fbdea22a6.md) · *ft*
 - [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](bfc470ac-fffb-403e-ad52-5908c0023915.md) · *ft*
+- [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](c168a8b7-159f-4785-b783-aa5fdc30becd.md) · *ft*
+- [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](c584fdfd-56e7-4a53-9d94-492c5c9be007.md) · *ft*
+- [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](cf1f7b24-840a-47f8-a17c-ca774731281a.md) · *ft*
+- [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](d41f5e40-1ea2-45d3-b387-2021c06f6436.md) · *ft*
+- [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](d65fbc4f-3d6e-4c25-9aaa-99b9a6c3d237.md) · *ft*
 - [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](da469644-544d-410a-8245-bc8965c1df19.md) · *ft*
+- [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](df4251fd-23c5-43ec-b938-c08b36a16aac.md) · *ft*
 - [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](e374e0d5-a9a2-49e5-a6aa-d72cb0dc2862.md) · *ft*
 - [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](e8fd9a02-2dd6-43e3-96d6-8f75cd047ac4.md) · *ft*
 - [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](f01f1510-9343-44b7-8814-1e3e12de9d75.md) · *ft*
 - [News updates from May 23: US lawsuit aims to split up Live Nation-Ticketmaster; China starts military drills around Taiwan](fa6c4941-5300-45b1-985d-093b7a773bd6.md) · *ft*
 - [FT Crossword: Number 17,742](709f9b64-8efc-4b67-a230-a9b56f3ea82b.md) · *ft*
 - [China asks carmakers to use up to 25% local chips by 2025](98a50ed8-1265-4f31-986f-6c874bc815f0.md) · *technology*
+- [Correction: TSB](cea1d612-1cb2-4acc-8c61-9267560fcf1f.md) · *ft*

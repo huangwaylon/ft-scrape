@@ -1,40 +1,95 @@
 # 2024-06-20
 
-36 articles · [June 2024](../README.md)
+91 articles · [June 2024](../README.md)
 
+- [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](00613bf9-40a1-41e1-8d90-281f2007c50d.md) · *ft*
+- [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](056b90e8-25dc-4861-901e-c22ea38a65fc.md) · *ft*
 - [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](0b1d99dd-ee3e-4686-858b-0d570198103d.md) · *equities*
+- [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](0f532551-7732-4a04-a86f-6eddf1378c94.md) · *ft*
+- [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](16fd0322-3468-4e4c-863b-37d437fce736.md) · *ft*
+- [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](1aae385b-ddf3-4318-9a14-79643c72a044.md) · *ft*
+- [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](2e284ed1-81d1-4bad-ab23-44c0fcd2e2b4.md) · *ft*
+- [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](354e22bc-727a-43e5-8ffa-cbd4c29adb8f.md) · *ft*
+- [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](5deda3b0-53d8-40ec-a0a5-ab5f8d9dc815.md) · *ft*
+- [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](64db2f06-a2b2-4b2c-ac4a-b9fc0cde7b5e.md) · *ft*
 - [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](920060bf-4b73-4cae-ba94-bb23ffd1546f.md) · *ft*
 - [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](9a80a9f8-c7c1-4a87-b2b0-d06a3d2fc3ef.md) · *ft*
 - [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](d550dd99-f122-4993-a520-f7c61d678e8d.md) · *ft*
+- [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](d58cfb16-8492-4674-9a49-615b44d84f22.md) · *ft*
 - [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](dd8404de-439f-4378-873b-c7209df9b49e.md) · *ft*
 - [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](df198e08-c729-4f5a-8cc3-2ca464b42e89.md) · *ft*
+- [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](f317d5d9-3e12-4b34-b1c4-e98bccc270f7.md) · *ft*
+- [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](f90278ab-b0c2-4379-987c-a1df7e6c6149.md) · *ft*
+- [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](fbd9304a-6698-4cba-adbb-04c026254a03.md) · *ft*
+- [News updates from June 20: Rutte to become Nato head; BoE keeps interest rates on hold](fd688274-10c1-4d7e-aa21-4a8ca154803a.md) · *ft*
+- [Just Stop Oil protesters spray Stonehenge orange](2f20d40a-e266-4e42-b683-e82c97910a74.md) · *ft*
+- [Vietnam’s ‘bamboo diplomacy’ triumphs with visits from Biden, Xi and now Putin](2066b843-9140-47ba-a71d-63444b436822.md) · *ft*
+- [Italian schools struggle to make migrant pupils feel at home](39df1816-82c6-4575-af81-3f6fec6a4062.md) · *ft*
 - [The ‘equitification’ of credit](3f2540e1-f460-4106-b4f4-9b6d17a9be6d.md) · *markets*
+- [Best summer books of 2024: Fiction in translation](d5230c57-726f-46f8-bdb0-ec49e0705403.md) · *ft*
+- [Staff shortages undermine manifesto plans to boost childcare in England](d868c752-c09d-410b-b5ad-a9c6d5d2e5e5.md) · *ft*
+- [Best summer books of 2024: Literary non-fiction](4bdfddee-8fc5-4e32-81a0-b9d9cb0ca27c.md) · *ft*
+- [US urges EU to delay deforestation law](1b1c7541-92f8-478a-9e18-8c0419af7714.md) · *ft*
+- [Carlyle and KKR vie for Discover’s $10bn portfolio of US student loans](ac32e3da-b4dd-426f-903f-45495c6fc29c.md) · *markets*
 - [Taiwan’s central bank warns about systemic risks of rapid ETF growth](ce23f335-1a84-4fa0-b2e8-e01d73135a60.md) · *equities*
 - [Software group Fortnox restates figures after challenge from FT](5a71be9c-0357-4697-af4b-9992923bc17f.md) · *technology*
+- [Labour could borrow more without UK bond market backlash, say investors](4f868dd0-259d-45e9-bd86-2af4b60aab43.md) · *markets*
+- [Philippine video shows clash with Chinese coastguard that injured soldier](249b7e34-9e4e-4017-9ce5-0cfcc6c4626e.md) · *ft*
+- [Transcript: Bank robberies in Gaza](6468ddf0-9ae0-4d8c-90cf-aa17d4a845b9.md) · *ft*
 - [It’s an AI market now](98b92e23-e30d-4f4f-aada-91a26ff9a391.md) · *unhedged*
 - [FTAV’s further reading](ff140c5b-99eb-4aab-b773-08a52427e2af.md) · *alphaville*
 - [UK election latest: Conservative head of campaigning probed by Gambling Commission](199ef59f-a912-441e-b479-80fd6cead609.md) · *ft*
+- [UK election latest: Conservative head of campaigning probed by Gambling Commission](376df401-dd90-4fb8-bac2-1297bbf9040b.md) · *ft*
+- [UK election latest: Conservative head of campaigning probed by Gambling Commission](3e0bf7e3-93eb-420d-9b86-e231aa7fe7f0.md) · *ft*
+- [UK election latest: Conservative head of campaigning probed by Gambling Commission](5e3a683d-db38-492f-9a56-b81b66b134b2.md) · *ft*
+- [UK election latest: Conservative head of campaigning probed by Gambling Commission](a633d739-fca2-400e-8471-c12b696d3c50.md) · *ft*
 - [UK election latest: Conservative head of campaigning probed by Gambling Commission](b8cab627-fff1-4dbd-9ae7-b88fcc1d33c1.md) · *ft*
+- [Japan and South Korea sound alarm over Putin-Kim military pact](f79bf945-0ad6-4a99-96e1-588a026475f4.md) · *ft*
+- [Tory election campaign director on ‘leave’ after gambling probe](351db92a-9ee3-4516-a5e5-5c901ba0e9a3.md) · *ft*
 - [YouGov shares plunge by a third after profit warning](ac2501c0-f243-4d9f-9d0c-b0b2af9e45fd.md) · *ft*
+- [Why we can’t be sure of the size of the Labour swing](d2b99457-6ee6-4546-b780-619e8ed810e6.md) · *ft*
+- [Birth rates in rich countries halve to hit record low](f0d2a5a7-e5ef-4044-8380-ff690b609a5a.md) · *ft*
 - [Big Tobacco will take heat on its smokeless transformation](ce17beef-2a6b-4ca9-8e85-29e1f0fa4869.md) · *lex*
 - [Why my enthusiasm for energy stocks is fading](3b57d6d9-9193-40b5-8201-9eee16055ba3.md) · *ft*
+- [Swiss central bank cuts interest rates for the second time this year](ffe50093-1b35-4fce-a0d1-b3ef79dc2a6f.md) · *markets*
 - [An economic test for France’s democracy](1f52d59f-fa41-4cc9-a747-8553ff80a1a5.md) · *ft*
+- [Where the ICC fails, others will prevail](0d46f9f5-fe97-4041-96ab-0a15bf5cc261.md) · *ft*
+- [The Goods Shed, Canterbury: a pilgrimage worth making – review](49abea19-0036-43b4-b7ac-77c4f28833c1.md) · *ft*
+- [Supreme Court ruling against Surrey council threatens new fossil fuel projects](a3bbfd22-4469-4b6b-afeb-c4120bebb1c5.md) · *markets*
+- [New emissions data offers ‘little encouragement’ for green transition](e9fdde92-cffa-4524-b626-3d26141a90f7.md) · *markets*
+- [Bank of England holds rates at 5.25% in ‘finely balanced’ decision](1c7beb93-4809-407d-bc85-7e320287a1d6.md) · *ft*
 - [YouGov gets shock poll result from consultancy slowdown](3cbac70d-f339-467a-b700-050a8d830023.md) · *lex*
+- [The Bikeriders film review — 1960s motorcycle saga fuelled by the spirit of Scorsese](712b8a8c-d4a9-4bc2-8854-03b61264a9b5.md) · *ft*
+- [Bank of England opens the door to August cuts as it holds rates](06224fad-302d-410c-af7d-7d34a273d926.md) · *ft*
 - [The ‘24 election won’t be won by a tweet, but here’s some data anyway](7c20a0cd-f785-4bc7-b8de-95822924585c.md) · *alphaville*
+- [The Centre Pompidou prepares for a controversial revamp](95c21ed2-1686-4303-9690-595790adab6f.md) · *ft*
 - [Why electric vehicles matter in the White House race](0aa9d7e6-d0e2-455f-be15-ce9ca8140b1e.md) · *martin-wolf*
+- [Booking.com chief slams EU over ‘dumb’ regulations](68ac85f5-dcb1-4308-a2bf-85746386bc9d.md) · *technology*
 - [Ocado shares plunge after Canadian grocer halts robotic warehouse build](f6c90936-c213-4e64-a441-a54f8b8a402b.md) · *ft*
+- [Sellafield nuclear waste site pleads guilty to IT security breaches](a91cb392-0a32-48b4-bc7a-5b2a1debbc96.md) · *technology*
 - [Tate & Lyle buys big to try to make processed food healthier](91d26597-acea-410b-9c56-daa34f34189e.md) · *lex*
 - [Ocado’s late delivery](fc3e6f97-f8b6-4e46-86f2-f2cefa00edd2.md) · *alphaville*
 - [Tate & Lyle says $1.8bn ingredients deal will help boost health of products](30ac19c3-3448-4932-b6ef-ed3b157932d7.md) · *ft*
+- [KPMG to cut further 200 UK jobs amid market slowdown](2e2aad19-4435-4e69-8d45-465b78d60f25.md) · *ft*
+- [Markets ignore the internal politics of central banks at their peril](4e5734d4-a0f5-4f3b-8c08-44c80e8319ce.md) · *ft*
+- [Revolut seeks valuation of more than $40bn in employee share sale](9e613f65-cdf5-4b3d-9ac7-cfb39cde3159.md) · *markets* (technology)
 - [Private equity swerves to avoid another costly Hertz bankruptcy](ee8d9ed3-4688-433e-8b35-61a0c22a1298.md) · *lex*
 - [Israel and Hizbollah’s dangerous slide towards all-out war](ba23210b-3254-4051-a23f-f1b1e06498f4.md) · *ft-view*
+- [Everton enters exclusive sale talks with billionaire Friedkin family](b700d8f8-eaff-4f88-ac11-26d0e9a83004.md) · *ft*
 - [China’s shopping slump will force ecommerce laggards overseas](3c4d012b-333a-46b6-b760-190931fa060d.md) · *lex*
+- [Royal Mail faces fresh legal claim over bulk delivery service](ccdf6f03-1054-403c-a2b2-e4956306d6b6.md) · *ft*
 - [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](08a4c7bd-84bf-4e78-be65-e6b875e5f012.md) · *ft*
+- [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](2551ba82-a5a3-4d97-8e63-b6ab40c92edf.md) · *ft*
+- [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](2fdc3c5b-4ca4-4615-98b2-6bef136c749e.md) · *ft*
 - [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](3016dcf0-c495-4584-a96f-dedbe7bee7c3.md) · *ft*
 - [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](317b1545-87b9-4dda-a2a9-8ab1a188d214.md) · *ft*
+- [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](5d166dd5-0a84-4e0d-a990-3e4dfe1febd5.md) · *ft*
 - [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](5fd14462-08f5-41a7-bca9-b1db49237f91.md) · *ft*
+- [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](6c818ddf-bd0c-4731-bb2f-1d2c8e71ed00.md) · *ft*
 - [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](a640a7c5-b638-4c8b-bb06-cde179d7fd9f.md) · *equities*
 - [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](a999c670-ea76-414b-8536-35d535485fde.md) · *ft*
 - [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](ab5f1ed7-82ec-4aa4-bb2f-67db99ff52f6.md) · *ft*
 - [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](d4037157-11a6-475a-9e28-7ea7b734d6e7.md) · *ft*
 - [News updates from June 21: Apple delays launch of AI features; Fed criticises big banks’ ‘living wills’](d4d73192-c7ba-46c1-b10e-8f1310a665d7.md) · *ft*
+- [Correction: Julia Hoggett](38050272-64b6-4bdc-965e-cd3ac799ae60.md) · *ft*
+- [US regulators rebuff Citigroup’s ‘living will’ resolution plan](2e0f6f0d-e72b-4825-ade7-8e2f4a1dcac4.md) · *markets*

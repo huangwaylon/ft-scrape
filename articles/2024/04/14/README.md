@@ -1,6 +1,6 @@
 # 2024-04-14
 
-81 articles · [April 2024](../README.md)
+82 articles · [April 2024](../README.md)
 
 - [Currency crisis pushes consumer groups from Nigeria](a4f91e34-bd11-408d-989c-e56ecd3b0fc7.md) · *ft*
 - [The savoir flair of Martin Brûlé](192f143b-6b13-4429-a616-977e02ce68d3.md) · *ft*
@@ -54,6 +54,7 @@
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](22f75ebe-717c-4aed-b0ef-977d3a10b28b.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](31e2d3d6-0d93-4f68-b1cc-58654477e833.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](333e4730-3908-4172-8b6b-129c58c5738a.md) · *ft*
+- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](39ddf659-791d-4b6a-93f6-d7d1adb6544c.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](3cde82d4-1e9d-47ae-9e9c-42a9441c1d37.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](40e56ed9-995c-4951-85f3-1e9f703c6be7.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](44074884-419d-412c-879b-ba680421be01.md) · *ft*

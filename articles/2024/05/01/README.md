@@ -1,6 +1,6 @@
 # 2024-05-01
 
-148 articles · [May 2024](../README.md)
+151 articles · [May 2024](../README.md)
 
 - [Brexit border checks on EU imports come into force](7caeb57d-4be7-48cc-ad0a-323f1e404060.md) · *ft*
 - [What triggered Noel Quinn’s shock exit from HSBC](6f1ff561-8dac-4b2e-b377-436cafd29bb7.md) · *ft*
@@ -18,6 +18,7 @@
 - [Letter: Much has happened since Mandela’s inauguration](98a553c9-c0d3-4dad-9644-fc7ead5361f4.md) · *ft*
 - [How shale rewrote the global oil order](82a64fc5-1454-4967-8f9c-11dbb79e98a3.md) · *markets*
 - [Private equity’s green thumb](cea280e4-8d31-46ef-aba3-08d17450749e.md) · *markets*
+- [Labour set to unveil weakened package of workers’ rights](fe1608d1-3a61-43a0-9c17-2868c40821c2.md) · *ft*
 - [Investment arm of UK international development plans to boost Africa spending](e475a790-f9f4-4117-a563-39f3fa6ba1ad.md) · *ft*
 - [How good is OpenAI’s Sora video model — and will it transform jobs?](ab70695f-584a-49bf-a635-38175be0718f.md) · *technology*
 - [Grumbling Greek cabbies drive towards tax-compliant future](ab38abb0-7973-4421-a359-ba446a12ad44.md) · *ft*
@@ -54,6 +55,7 @@
 - [JPMorgan’s ETF head poached by Goldman Sachs](e96a7fcf-89b0-4f28-874b-be290c361e6f.md) · *markets*
 - [UK inflation: From too high, to too low?](14b946e6-fed1-4a7c-958e-0f1232e37c71.md) · *alphaville*
 - [The Fall Guy film review — Ryan Gosling and Emily Blunt lend easy charm to madcap caper](b55f7107-e361-4927-a819-c45d43426e95.md) · *ft*
+- [Coca-Cola and Pepsi face investors’ bubbling health concerns](f3e6dbef-6a27-4fef-836c-710a298eba47.md) · *martin-wolf*
 - [Grilled cheese and apple salad — a Honey & Co recipe](9a153595-4ab9-42a5-92e1-497561e16767.md) · *ft*
 - [The Buddha of Suburbia theatre review — a joyous staging of Hanif Kureishi’s novel](9cf1ee5d-524d-4f9d-b31a-460e35b25344.md) · *ft*
 - [The second coming of Ed Miliband](77b1b655-fd1e-44e9-8da4-95f7f0efe62e.md) · *ft*
@@ -98,6 +100,7 @@
 - [Harvey Weinstein will be retried after rape conviction overturned](e936afbe-13e3-40d8-bcef-ed484327d677.md) · *ft*
 - [Trade unions warn Labour to honour pledges to boost UK workers’ rights](a69d3cb2-8cad-4320-a717-135afe4d5d68.md) · *ft*
 - [Embraer explores options for aircraft to rival Airbus and Boeing](dbcac8f2-ede8-46ff-982f-a30a144300ee.md) · *ft*
+- [FirstFT: Fed to leave rates higher for even longer](281e7038-ede7-4034-bed2-53221fb3ecf6.md) · *ft*
 - [Manchester’s Co-op Live arena cancels opening concert a third time](204231e8-6125-4f21-8db1-3a5b8ec5bc61.md) · *ft*
 - [FTC accuses ex-Pioneer boss of seeking to collude with Opec](aac55afc-78a2-415b-bb1b-b6118fa5e2eb.md) · *markets*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](02554077-9f6d-4ea2-9358-5238e2f902f6.md) · *ft*

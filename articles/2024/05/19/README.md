@@ -1,15 +1,18 @@
 # 2024-05-19
 
-43 articles · [May 2024](../README.md)
+51 articles · [May 2024](../README.md)
 
 - [FTNB Live! News Trivia at FT Weekend Fest](27459a42-84da-4a6e-8a18-d26730c3dd90.md) · *ft*
 - [En plein air: outdoor furniture](3403af4f-aa84-4614-adb4-df8c9fb0d12e.md) · *ft*
 - [Real Americans — money, migration and the cost of dreaming](29ff12d0-f300-416d-a870-d12f35bab11f.md) · *ft*
 - [‘We had no idea what private equity was about’: Japanese chipmaker CEO on buyout bosses](754708c0-428a-42d3-ac7f-1a99acfc5f1e.md) · *markets* (technology)
+- [To Run the World — Moscow’s quest for power and parity with the US](e8dc41b9-98a7-4ca0-8092-79d64249694a.md) · *ft*
 - [Pharma’s next big obesity win will be a challenge](ae6e68b0-518d-4153-82d0-00b9b71a5326.md) · *lex*
+- [Images from unquiet minds: the intersection of psychiatry and art](18edd246-1555-43b4-bb1e-76435186bdcc.md) · *ft*
 - [The weaponisation of ‘common sense’](58648748-6b53-4aaf-9c00-bf3cd0600f7e.md) · *ft*
 - [What a Spanish bank mega-deal means for TSB](41bb72b7-3650-4e1b-b362-266c46ed411d.md) · *ft*
 - [The case for having more fun at work](6a9236de-e3d8-4734-886e-546402c80d3a.md) · *ft*
+- [Are the US and Chinese economies really about to start ‘decoupling’?](14dc656c-9a26-4c0b-aca5-b0893e7dcfaf.md) · *ft*
 - [Mexico’s main opposition candidate vows to confront cartels](1155a0c5-c87d-4914-ba25-1d6fe48a8c8a.md) · *ft*
 - [AfD lead candidate in EU election attacks western ‘paranoia’ on China](712a4abd-66b3-4b83-bba1-012d5cc12f02.md) · *ft*
 - [London insurance market jobs hit highest level in decade](886e573f-aaa5-492e-aa61-982fef730c3a.md) · *ft*
@@ -26,12 +29,16 @@
 - [How fast is UK inflation falling?](b86a69f8-1232-4cba-b60a-85d8ba43604d.md) · *ft*
 - [We are a step closer to taxing the super-rich](1f1160e0-3267-4f5f-94eb-6778c65e65a4.md) · *ft*
 - [Time to get Europe back to work](8ff2e3fd-8b28-41de-b897-bea09aff773f.md) · *ft-view*
+- [UK government set to pay billions to victims in contaminated blood scandal](89d2053a-5f1e-442d-95aa-270d35fc900a.md) · *ft*
 - [EQT in discussions to buy UK-listed video game group for £2.2bn](75886c5a-0f4f-4573-8844-a62efd518a68.md) · *markets*
 - [Iranian rescue services find president’s helicopter wreckage](1056ee5a-1e4b-4985-ab6b-63e31176bc0b.md) · *ft*
 - [An insider’s spot for rare books in Mexico City](b3585cde-42ce-4d73-91a1-239cf5cbd6da.md) · *ft*
+- [The leadership courses aiming to change women and workplaces](c130f5e2-958d-4a29-8b89-ee64de65400c.md) · *ft*
+- [Rivals’ growth and consolidation challenge business schools](404aba24-2107-4297-9ad1-13a591948230.md) · *ft*
 - [Classy rooms: business schools upgrade accommodation](1235713f-edc1-4579-a2f9-7eb86ad782ec.md) · *ft*
 - [FT executive education rankings highlight comeback of online learning](51331d0a-16b7-46d2-a267-ade9ab7d6aa1.md) · *ft*
 - [Charting the course of executive education](9f236671-06e0-4ce1-911e-5041f76eee2c.md) · *ft*
+- [Thirst for AI knowledge drives growth in executive courses](86b76229-bd48-4c07-8c8f-3b0cbf340a55.md) · *technology*
 - [AI is already changing management — companies must decide how](389e505c-a1cc-4176-a592-dd1d0fa171b8.md) · *technology*
 - [Business school teaching case study: risks of the AI arms race](58df82f3-3b70-44e7-b1a5-fcca592d14dc.md) · *technology*
 - [European utilities cut renewable targets as high costs and low power prices bite](625042f5-131e-434c-9d11-af0d39e8cb60.md) · *markets*
@@ -40,6 +47,7 @@
 - [Manchester City wins unprecedented fourth consecutive Premier League title](1b5c044a-be20-485a-816a-81791befdf22.md) · *ft*
 - [Javier Milei triggers diplomatic row after calling Spanish PM’s wife ‘corrupt’](bf0858c2-9b35-4079-b8ec-1064a16bb0ef.md) · *ft*
 - [Britain’s new food security index is a poor excuse for policy](23b186c9-e7ab-40ed-bdfe-990319166c8d.md) · *ft*
+- [Congolese forces claim to have thwarted coup ‘involving foreign nationals’](9b928e98-3221-4db4-8ad2-56a83280e98a.md) · *ft*
 - [FirstFT: Iran’s president dies in helicopter crash](61f0a2b6-6ef1-4642-8dec-87b058197010.md) · *ft*
 - [US official urges political solution in Gaza in talks with Israel and Saudis](c21a6e23-1425-4b46-a2f9-4a9fa288c4e2.md) · *ft*
 - [FT Crossword: Number 17,739](ed4c1674-a0e8-4117-9da7-e603717ff791.md) · *ft*

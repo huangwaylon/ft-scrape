@@ -1,6 +1,6 @@
 # 2024-04-11
 
-154 articles · [April 2024](../README.md)
+155 articles · [April 2024](../README.md)
 
 - [Letter: Graceful exits are rarely available to the autocrat](e0a82047-c69b-4b28-923c-b6f65ba02bab.md) · *martin-wolf*
 - [Letter: Time to double down on phasing out fossil fuels](bed1b757-94e9-4f2b-aa2b-78eadc5401c6.md) · *ft*
@@ -113,6 +113,7 @@
 - [OJ Simpson, NFL star known for ‘trial of the century’, dies aged 76](5d5ceb7e-ab35-4c52-b663-bd2ffdb834e5.md) · *ft*
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](07d9976b-a5fc-4b41-9500-90d3d057aa39.md) · *ft*
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](08d3b59b-9777-4a55-90b8-c03b123eebcf.md) · *ft*
+- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](0e7cf537-ac40-44d1-abc5-46630fcd121a.md) · *ft*
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](135cebdc-9b3f-47bf-9128-ce540a7071fe.md) · *ft*
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](1676f547-aa0f-4d67-8f6c-01cdd2d0a94e.md) · *ft*
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](1a95d069-e52e-4b71-a437-7d7f01003000.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-05-17
 
-114 articles · [May 2024](../README.md)
+145 articles · [May 2024](../README.md)
 
 - [Letter: Singapore still coping with foreign policy vulnerability](9e4248f2-3a9b-4c97-9a5d-a545c547239a.md) · *ft*
 - [Letter: Modi has given Indians confidence to succeed](bb3519e7-2c0c-4bb6-ba4b-92701408deda.md) · *ft*
@@ -9,9 +9,11 @@
 - [Letter: Gaza campus protest may have silver lining after all](619c5c4d-efee-43f6-b0f1-4ce7939f1ebe.md) · *ft*
 - [Practice of law: case studies](79e0bb44-d9dc-4a59-8e37-d390cb90e86d.md) · *ft*
 - [Letter: Oil cartel never had the clout of diamonds or cables](8d0a2a89-1e34-4f16-ae8b-f5471f8feae1.md) · *gillian-tett*
+- [Letter: Who’s to blame for carbon credits manipulation?](d0b2e052-a01a-4ab6-9b12-d73948fe3c38.md) · *ft*
 - [Letter: AI productivity will be as profound as Adam Smith’s pin factory](c03c37e8-905a-4bc5-a73f-ac87a87885f5.md) · *ft*
 - [China unveils package to boost property sector](6dda7fcb-e7ab-481f-b522-88465568c4d7.md) · *ft*
 - [Education programme fills gap for refugee youth](525fe556-b0b9-4281-a681-51e2d2f2d7f7.md) · *ft*
+- [Edinburgh student hunger strikers demand university divests over Gaza ‘complicity’](e5ddee87-be2b-4283-8a1f-ecddbd95c368.md) · *ft*
 - [‘La chimera’: everything you’d want in an Italian film](26384473-6c5d-46c4-b7d2-eec8eca599cc.md) · *ft*
 - [It’s all about the dollar](2fd2a364-884b-4e0a-b0f9-a81be285c0b8.md) · *ft*
 - [‘Reverse Yankee’ deals boom as Europe’s low borrowing costs lure US groups](b5260974-be06-4e56-a792-1b07b20de4cc.md) · *markets*
@@ -27,7 +29,9 @@
 - [Nuclear industry brings back ‘silver tsunami’ of retirees](eb89cbc1-2cc3-48d4-9c8c-e2c10f2b2ce0.md) · *ft*
 - [Wanted: Japanese firms’ policy advice on AI, trade and crypto](f7e12e43-9577-4ce9-be01-4b1e3d376ea6.md) · *markets* (technology)
 - [What will it take to get Gen Z watching sport?](c9aef9e4-11f7-4c27-be1d-a70e4811875f.md) · *technology*
+- [Why Britain is the world’s worst on homelessness](24117a03-37c2-424a-97ed-6a5292f9e92e.md) · *ft*
 - [Legal teams braced for AI test](979fd8ad-87bb-4f9a-b527-c7b2f390ba1c.md) · *technology*
+- [UK councils win power to auction off shops vacant for more than a year](f0ec7e49-9af1-490d-ac55-4a22775d3c0f.md) · *ft*
 - [Law firms start generative AI rollout, with safeguards](a3be653f-2563-4e65-a64c-c2f31a4f8bf7.md) · *technology*
 - [The ‘Sephora kids’ era raises concerns about online content](9ab6ea47-bae0-45e9-87ae-3453c2181bae.md) · *technology*
 - [Rishi Sunak plans crackdown on student visa salesmen](2ca908c5-465c-4fe1-8416-c81bccf7d775.md) · *ft*
@@ -35,6 +39,7 @@
 - [Fast track to the Faroes](7fbbb78c-9c69-4b4b-a1ee-711996710064.md) · *ft*
 - [The crunch at Starwood Capital’s $10bn property fund](6668aa9f-02c1-45fe-a68b-c7e83c596239.md) · *ft*
 - [In-house lawyers: case studies](5f2ae211-72c3-4426-806e-872013e4fb39.md) · *technology*
+- [Business of law: case studies](3ca29f2d-1f66-4abc-ad96-7df233b79191.md) · *ft*
 - [Lucrative index industry might finally be feeling the squeeze](c7be636d-3aa7-4a07-843c-add988066dd2.md) · *markets*
 - [Lawyers address clients’ ESG dilemmas](0aabff0f-483c-4671-a5c2-3ab70c74b21d.md) · *markets*
 - [UK water companies embrace PFI to deliver £14bn of infrastructure](980821ed-d6a6-4898-8ac9-4cba4ec67623.md) · *ft*
@@ -42,9 +47,11 @@
 - [There’s no need to lose our minds over the Jevons paradox](22b8e5f1-732e-4cbd-acb0-9990f63f659e.md) · *ft*
 - [Chef Francis Mallmann: ‘True life starts at 60’](68640bce-a9ce-4f93-bedb-41ec20f13433.md) · *ft*
 - [Now everyone hates private equity I’ll buy some](f873e56c-e23a-4380-89b3-59d228f7614b.md) · *equities*
+- [Law firms probe best ways to win a head start on using AI](2365b275-8b0b-4ae9-bc4a-15c6e0776d26.md) · *technology*
 - [Asia-Pacific Innovative Lawyers Awards 2024: the winners](484770f4-ac6f-4c27-8a1d-a96553cc81f9.md) · *ft*
 - [Transcript: It’s all about the dollar](77827f4e-a25f-4110-9f63-3237e30de95d.md) · *ft*
 - [Bryan Robson: ‘I was fed up of seeing mates ripped off’](9cf0f478-37e4-41a7-9954-3ec14d83b18d.md) · *ft*
+- [Wildfires rage in Canada’s oil hub](e7b52e0c-4e0e-48d4-97b0-c51d683e5b24.md) · *markets*
 - [Reroute funding to boost local NHS services, says opinion poll](78be031c-ade8-4b96-8a43-1bfb9bdd262d.md) · *ft*
 - [South Africa’s ‘lost leader’ faces the end game](cabeaeb3-6aae-4ea2-a8ad-19c4ae29bf9d.md) · *ft*
 - [Transcript: ‘La chimera’ — everything you’d want in an Italian film](dc681ed2-4a32-46d7-9230-9f958bb163e6.md) · *ft*
@@ -53,7 +60,11 @@
 - [More capital is not the answer](704bae35-70dd-4bee-aca7-c14c58b56d6d.md) · *unhedged*
 - [Richemont overhauls chief executive role as it navigates luxury downturn](a748da3b-7164-402f-ad37-2da0cb29e4f3.md) · *ft*
 - [EasyJet’s new pilot faces a fight to convince investors on growth](ab5b5b61-60ac-4b72-ac54-811d9c23d71f.md) · *lex*
+- [How to dress on holiday](ee2fe13c-44d3-42f8-a200-3f9b67ac479d.md) · *ft*
+- [The hope and heartache of salmon fishing in the Highlands](1a9ea0f2-edef-440b-b012-bb3373346284.md) · *ft*
 - [Following the footsteps of Marco Polo in Kyrgyzstan](cb676ef9-0c44-4c85-a74f-64f3427a5a9f.md) · *ft*
+- [Fundamentals win the day, but none look likely to save Tories from defeat](b5b9143b-263e-471d-9f36-162a6cd15196.md) · *ft*
+- [Gaza aid pier opens as US warns of ‘imminent famine’](82980ad2-05b4-4ec1-8836-5dd86dc90984.md) · *ft*
 - [Japanese beauty needs to look beyond China](99241cec-e1ed-45b0-b05a-2534a56898aa.md) · *equities*
 - [Ask Shrimsley: how do I get my kids off their phones?](56b94868-5f3b-4a1d-b569-7b7499f7a714.md) · *technology*
 - [Francis Ford Coppola’s Megalopolis is a painfully awful labour of love — Cannes review](886beee7-d9c0-4ed0-a8a9-cbc32b2d75e8.md) · *ft*
@@ -61,13 +72,20 @@
 - [The furniture is the star as home decor takes a cue from film](001f6a22-8292-4c4e-a906-a2ce2434d2cb.md) · *ft*
 - [Future Dutch prime minister apologises to reluctant coalition partner](e2ee4c41-ec16-4969-9e19-f618d1455064.md) · *ft*
 - [FTAV’s Friday charts quiz](35ce4edd-38ae-4ef7-9e2d-eabc819e5c78.md) · *alphaville*
+- [Cannes Film Festival 2024: what not to miss](d2254544-a2eb-46f0-9f73-47d19bb62a59.md) · *ft*
+- [Russia has advanced 10km towards Kharkiv, says Ukraine](c16d42b9-159c-458c-afa4-5d99ef293d7e.md) · *ft*
+- [The age of green protectionism](2c77ff55-895e-441d-8458-cd0c6550cf57.md) · *ft*
 - [Jeremy Hunt signals pre-election tax cut as Tories move on to campaign footing](a268da06-a421-4bfc-96a6-b6f72178e724.md) · *ft*
 - [Inside Britain’s Chinese student boom](94150b8e-f17c-453d-a0e8-a71ef4423b82.md) · *ft*
+- [Investor and ‘Dragon’ Deborah Meaden: ‘I am not mean. What I am is . . . tough’](fbfb92b3-88d0-469f-b1b5-6980c915df4c.md) · *markets*
 - [Mortgage rates drop as markets bet on Bank of England cut](f2f1b097-4e84-4e40-8f55-12bada999aa6.md) · *ft*
+- [FT Weekend Quiz solutions](8dfac7d9-be98-44ac-9468-cddc954e7501.md) · *ft*
 - [My political enemy’s enemy is my friend](a471a1f0-a4a8-4c85-802f-57b366ac0204.md) · *markets*
+- [FT Weekend Quiz: ‘Screamadelica’, James Bond and H G Wells](d60eb6e0-c9c2-4cf1-86ae-62fb51f21ae5.md) · *ft*
 - [FT Weekend Magazine Crossword Number 691](eb5df79d-11a6-4a7d-9951-f18fd96a7436.md) · *ft*
 - [Thames Water’s biggest shareholder writes off investment](aa0a8179-27ce-42aa-9687-b4a61360c907.md) · *ft*
 - [Linklaters raises junior lawyer pay to £150,000](fb1b2d32-3f47-455e-8f6d-1ea848c83057.md) · *ft*
+- [Inter Milan refinancing race pits Oaktree against Pimco](51bdf2e6-0432-4ec4-abc5-a94e85a57cc3.md) · *ft*
 - [Tencent investor Naspers appoints Fabricio Bloisi as new chief](c492e94e-a419-4f09-9a76-8a33148a2cc5.md) · *technology*
 - [GameStop to sell up to 45mn new shares after latest ‘meme stock’ rally](87e62638-d1f7-4658-a7cf-bc55132da756.md) · *equities*
 - [Trump’s real plans for the deep state](a738e781-5c80-4d9d-b1cd-e9a145878b53.md) · *martin-wolf*
@@ -76,6 +94,7 @@
 - [The candour gap has become a problem for politicians](112ac3c1-b34d-4289-a956-1db72981d50f.md) · *ft*
 - [What the Chelsea Flower Show can teach you about investing](331e610d-f633-4e36-b30b-d6c3a45bb705.md) · *markets* (equities)
 - [ECB January 2024 MPR scenarios](02e940bb-cfad-4be0-8e3f-0abe632e2b03.md) · *ft*
+- [BoJ January 2024 MPR scenarios](6d318554-2ae4-4b40-beba-b8f5389b61ed.md) · *ft*
 - [Fed February 2024 MPR scenarios](2671b559-1acb-45c9-a5ea-65b51aaa84b1.md) · *ft*
 - [Slovak PM awake but in serious condition after shooting](00a2aab7-b9eb-4fcf-8959-f9e52091150a.md) · *ft*
 - [ECB February 2024 MPR scenarios](459f0f83-74b1-4c6a-808f-987cb192170d.md) · *ft*
@@ -85,15 +104,20 @@
 - [ECB March 2024 MPR scenarios](80da456f-7632-4531-814e-a3fb89318026.md) · *ft*
 - [BoE March 2024 MPR scenarios](fc6170ca-f9c2-4b9b-8ba9-391e117fbbed.md) · *ft*
 - [BoJ March 2024 MPR scenarios](419287a9-b067-4438-9fcd-210b70532dfd.md) · *ft*
+- [Fed April 2024 MPR scenarios](d41aaec3-d0cd-481f-b216-f30088d83a3d.md) · *ft*
 - [ECB April 2024 MPR scenarios](3370a060-180d-4104-97fc-7fc080c5de7f.md) · *ft*
+- [BoE April 2024 MPR scenarios](8383d004-adaf-4962-b57f-91e9e1d5689f.md) · *ft*
 - [The Lex Newsletter: OpenAI and the case for techno-optimism](b4fd4ad9-dd34-4cc8-872e-10ec9451850d.md) · *lex* (technology)
 - [BoJ April 2024 MPR scenarios](27bb6a02-5257-44fe-8cd5-991c9a13c21b.md) · *ft*
 - [The epidemic of bogus science](804c407f-2818-4abb-b409-834d58329546.md) · *ft*
 - [Moderna wins Covid jab patent dispute over Pfizer and BioNTech](50c5078c-c9f0-4b35-b916-3475b641c773.md) · *ft*
 - [John Hayes, FT sub-editor, 1956-2024](233f8029-12c9-44ea-9e5c-b089c88c96c7.md) · *ft*
+- [25 buys to make your flight feel first class](606b3f11-afb9-44fc-916d-b14f89226a2b.md) · *ft*
 - [Can Chelsea Flower Show sustain itself?](6fd26e99-9cfc-4a34-88a5-40c052ca10e0.md) · *ft*
 - [A misguided move on Chinese tariffs](56685c0b-1bdd-43a5-b039-7bb2cb7c7f87.md) · *ft-view*
 - [Directors’ Deals: LSEG’s new finance chief bets his pay packet](e18f4688-d1a9-4648-b9c3-bbc79d43e1f0.md) · *ft*
+- [Wegovy is becoming too essential for its elite price](1d807364-f543-470f-bc5d-7ce0ce4ff38a.md) · *ft*
+- [Melinda French Gates, the philanthropist pursuing her own passions](328744d6-0f9c-4cd1-8d49-baf13bbadd4b.md) · *ft*
 - [Investors’ Chronicle: On the Beach, Treatt, Marston’s](eaa18654-548f-4c4f-9f9d-43a23a6d3a09.md) · *ft*
 - [Tories scout for post-election jobs as UK parties dial up campaign mode](5f8fcc27-5720-46f9-b57d-cfb67c040aa6.md) · *ft*
 - [Tesla’s chair on Elon Musk: ‘I might wake up to a tweet. I don’t wake up to a strategy shift’](aa5464fd-c7c5-4f38-a2df-374a07439d88.md) · *ft*
@@ -101,13 +125,19 @@
 - [ECB pressures banks to speed up Russia exits on fear of US action](77653edb-2951-4ee2-8953-60de359c2002.md) · *ft*
 - [The race for an AI-powered personal assistant](8772d32b-99df-497f-9bd7-4244f38d0439.md) · *technology*
 - [New GameStop saga reveals true fools in markets](735f58c5-edaf-4b1a-8d15-32864e78926d.md) · *markets* (equities)
+- [OpenAI put ‘shiny products’ over safety, departing top researcher says](0d7a80b2-32d7-4b9a-8053-c770cd09c27b.md) · *technology*
+- [Crozier’s claim he was unaware of Post Office scandal undermined by letters](e0a58c80-4559-43d1-8546-f3992e83f9a0.md) · *ft*
 - [Letter: Rights and wrongs will define AI’s evolution](dd44634c-0281-44a9-965b-c683c9367ef1.md) · *ft*
 - [Letter: Age-old cures will help us avoid reaching for the pills](b642d360-d3e0-4e40-9f58-52e2ffbbc2ad.md) · *ft*
 - [Letter: A riveting FT interview done on the cheap](71c16b38-7089-4760-a574-fb72d25e1b1d.md) · *ft*
 - [Correction: Shell’s target spending on low-carbon projects](2665d15c-34ca-4ae0-9152-ebf91f21da58.md) · *ft*
 - [Letter: Investment trusts need some pruning of expenses](a2df6132-3c5f-418b-afbe-c980d7ed3344.md) · *ft*
+- [Letter: China aggression claims are hard to fathom](3de923d2-390d-4b6f-9978-ea045a511b8c.md) · *ft*
+- [Letter: Diminishing transparency in pubs is not small beer](753f4dc3-899c-479b-ad41-0f50fb65e530.md) · *ft*
 - [Letter: The Dude displays comic timing worthy of Disney](c84e3e3f-5514-4827-a57b-b6d90208af11.md) · *ft*
 - [Letter: UN should be the arbiter of global rules, not business titans](242b755e-8b23-4943-a4b3-439a7eee66e7.md) · *ft*
+- [Blow to UAW as Mercedes-Benz workers in Alabama vote against union](9de60d30-ec34-4b53-aac5-6582a650fc6c.md) · *ft*
+- [Transcript: Election battle lines drawn up](2c9766d1-b630-4e56-94c7-feb99a795464.md) · *ft*
 - [Russian court seizes €700mn assets from UniCredit, Deutsche Bank and Commerzbank](481d418e-9366-4152-8ec5-92b81d020991.md) · *equities*
 - [US High School Economics class: What I wish I’d known before my smartphone was snatched](e08abb83-43aa-4bd1-a3bf-7afc8a3a5860.md) · *ft*
 - [US High School Economics class: ‘Easier than pensions’: why electric cars are the hot company perk](c92a639b-bd6d-4d2d-824a-61c12b9622be.md) · *ft*
@@ -115,4 +145,5 @@
 - [US High School Economics class: Can Europe’s economy ever hope to rival the US again?](69185fd7-bd9d-455d-a478-d19cbe17fbd5.md) · *ft*
 - [Politics class: Plans to criminalise UK rough sleepers dropped after backlash](3eca2257-a127-4c37-a13a-68012a816d65.md) · *ft*
 - [FT Crossword: Polymath number 1,283](f39736b7-875b-4518-b24c-fcf9cd754175.md) · *ft*
+- [FT Crossword: Number 17,738](87f186f9-4a66-46e3-8549-ba8bdc384f3c.md) · *ft*
 - [Boeing shareholders rebuke chief executive Dave Calhoun](3144eb84-0d14-43d3-a60f-f7d4c12658e5.md) · *ft*

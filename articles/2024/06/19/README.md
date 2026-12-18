@@ -1,23 +1,76 @@
 # 2024-06-19
 
-19 articles · [June 2024](../README.md)
+72 articles · [June 2024](../README.md)
 
+- [Letter: Don’t treat building affordable homes as a cost](1c1ffc21-0321-4949-9923-33d8e99e3520.md) · *ft*
+- [Letter: Patent lawyers are guilty of disingenuous AI claims](3a790231-2f47-4dc9-b468-0089ffa2cbdd.md) · *ft*
+- [Letter: Did G7 miss a trick in its frozen Russian assets plan?](f16ef634-9ca7-427b-ae11-73763c5344b1.md) · *ft*
 - [Letter: How Europe avoids a ‘Colonial Williamsburg’](7eabb17f-5289-4120-8706-bc1c5c733dee.md) · *ft*
+- [Letter: EU economic nationalists are neither left nor right](115e29d2-d911-4c10-9ed7-47e11df525b5.md) · *ft*
+- [Elon Musk awards himself $56bn pay cheque](3f82e27b-8a5e-4660-8881-73225e8e2590.md) · *ft*
+- [Chinese copper glut grows in sign of sluggish economy](a5fc14c0-3100-48da-8fb4-3e3a1d2ea098.md) · *markets*
 - [Transcript: Can an ‘AI interviewer’ hire better than a human?](014f5e18-3588-43be-824c-db574878c07c.md) · *ft*
+- [Best summer books of 2024: Science fiction](0737edb8-d51b-4623-94fd-9ac6776537bd.md) · *ft*
+- [Best summer books of 2024: Environment](22d27758-fc0f-4baf-b7a1-043d2b9d100e.md) · *ft*
+- [Jake Long: City Swamp album review — a dystopian jazz suite with an uplifting vibe](95793694-36ff-450e-9460-a3ba4035b0ef.md) · *ft*
 - [What’s trending in jewellery](0f183d8d-0cd7-406a-a9c9-b90e2fa87c21.md) · *ft*
 - [ETFs could seize half of current US mutual fund assets, says Citi](c096e8b2-f2df-4181-bc22-a882cb87d6c4.md) · *equities*
 - [Havas won’t get attention in an AI ad world](91068465-326f-427b-92c9-e90a487410c1.md) · *lex*
 - [Invested in the WFH argument? Home in on the evidence](1d4bceea-c593-411a-8e37-8e2b92cd293c.md) · *ft*
+- [Silicon Valley steps up staff screening over Chinese espionage threat](c5594136-55f7-43c3-8914-d1c4290f6670.md) · *technology*
+- [Europe must prepare for five years of radical change](ffe369ac-172d-4b99-9db2-1431d60d5c22.md) · *ft*
 - [Zilch warns it might ‘go somewhere else’ unless UK boosts IPO market](dbf4c3ab-5cbf-4c10-b094-8135a2c17034.md) · *equities*
+- [Riccardo Chailly unleashes the drama in rare Verdi choral works — album review](14bc0f42-b4da-4c43-9003-be1e921bed2e.md) · *ft*
 - [A tiny house to tackle climate change pops up on the Vitra Campus in Germany](e7710b19-36b5-40ed-a68d-a171e01ce96d.md) · *ft*
+- [Weary Crawley voters stuck in ‘Robin Hood’ economy](ad30d5a0-4e56-4b38-af4d-d16157212c37.md) · *ft*
+- [Armed gangs stage bank heists in Gaza](f5788b08-0f26-4b1e-9d8e-e665e5506da7.md) · *markets*
+- [Fisker’s ride from Apollo deal to bankruptcy](0b07add9-99f4-492f-94fe-681263397531.md) · *ft*
+- [The Singaporean firm betting on Nigeria amid multinationals’ ‘exodus’](84a7ba8a-de53-4d4e-b21a-22042c7b27da.md) · *ft*
+- [Green bond issuance surges as investors hunt for yield](ee5186f4-1ecb-4f5a-93d2-e4f7ab57a35d.md) · *markets*
 - [Most stocks hyped as winners from AI boom have fallen this year](1e02d0d3-3f0b-4bd1-a79c-9fd45d1b6056.md) · *equities*
+- [Starling steps up legal action against debtors amid defaults and FCA probe](c54d039d-48ab-43ff-a9f1-7c4b11872a56.md) · *markets*
+- [Why Americans are not buying more EVs](072d7dc3-c290-47d5-b8f1-7ec5ba2c2629.md) · *ft*
+- [Transcript: Bankers vs the Fed: ‘Endgame’](d77ddd78-26f6-4084-9323-d81428bacee3.md) · *ft*
+- [UK inflation hits Bank of England’s 2% target in May](87e15930-b81d-4ce5-9e73-33e2b05548cb.md) · *ft*
 - [FTAV’s further reading](cefab201-b605-4255-88ba-a2818b14d187.md) · *alphaville*
 - [BoE likely to hold after UK inflation falls to target](84cce8b8-4ba4-4d1a-b3c6-1e5b416d7013.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](05491f85-db01-4d88-8128-30fcfedd20ec.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](16c69378-3f75-4c5e-b58a-90b150190408.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](4fc3c986-2982-4dee-a3a5-dc5dbbd9907f.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](ac7b1790-30f2-49f8-9ea3-0629b9c6bae1.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](b4d6cbbe-903a-474c-8d85-6540ed117513.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](b8a4af5a-d682-4a2c-8773-02dc69b32de9.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](c8eed18a-d77c-4fd7-9d43-95961cdbeeea.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](ca3a6ff8-b0ee-43b1-a5c5-27127566fd5c.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](cd541c9c-1b20-4e9a-b65e-a11e9fca1a6c.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](dacb12ff-99b3-4d5c-91c5-f367c6b212d4.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](dd6c460a-ae11-4bce-8e44-8387ea330658.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](ffa8ddc1-a20d-4c49-ac4b-9db48e6b094d.md) · *ft*
+- [London housebuilder Berkeley to become a landlord as sales languish](1979a6d5-415a-4f4c-922f-a5f2ddc7539c.md) · *ft*
+- [What would a far-right or leftwing government mean for France’s economy?](cb355b04-fe85-458e-bcfc-898593bd7b90.md) · *ft*
 - [Adobe’s AI-powered future hits a roadblock](0e54f5e6-a0aa-4790-97c3-d0bba38dffbb.md) · *lex*
+- [Best summer books of 2024: Travel](fecc81f3-e3d7-4e82-85e7-1e076f3a2bba.md) · *ft*
+- [Modernising the locket for a new generation](0efd1cb8-3cb2-4710-af0f-381db6075631.md) · *ft*
 - [Europe’s carmakers won’t suffer most from tit-for-tat tariffs](64185991-13e5-4bf0-853e-5a0cb5ae7c0b.md) · *lex*
+- [Ex-Labour minister to lead advisory group Flint Global](122a5fac-572f-4df1-bb48-9cf79dc75fa2.md) · *ft*
+- [Labour resists calls to close UK tax loophole used by Shein](3ce6f9d6-01bf-4c2a-af0c-2a412378f17c.md) · *markets*
+- [Kiss Me, Kate theatre review — a sparkling and subtly tweaked show at London’s Barbican](1452a181-14d1-4ad6-a56d-3850b2896084.md) · *ft*
+- [The Taming of the Shrew theatre review — problematic play is given a contemporary twist](263c9b66-553d-4c65-94c2-9c35e35d0b07.md) · *ft*
+- [France’s unbalanced power structures are storing up trouble](d9b2d691-3f7f-4d86-87db-4b98ef8d94f3.md) · *ft*
+- [Labour can increase spending without raising tax](f5f5f5ce-0ce6-4627-b512-689cc72da106.md) · *ft*
+- [Karol G live review — Colombian singer delivers fully charged show at O2 Arena](31a5521c-8049-480b-8cb8-77010eb37961.md) · *ft*
 - [How ‘pub meal’ inflation has hit hopes of UK rate cut](028b6d1f-0222-41bd-b9cc-db4b81ae7cef.md) · *ft*
+- [Kneecap: Fine Art — Northern Irish rap trio meld the Good Friday Agreement with nights on the town](9b22f8a5-2e06-4a9a-9799-1b4462bb8c16.md) · *ft*
+- [ECB urges Eurozone countries to cut high levels of debt](54f26aa6-f868-4ab5-b8fb-5e6ecd1b5bab.md) · *markets*
 - [Golden Goose shows how not to generate a luxury buzz](64a6be2b-51ed-4d3c-b97f-fdfc1c9125ae.md) · *lex*
+- [Been Stellar: Scream from New York, NY album review — new rock band thrum with vitality](3dccaef3-60df-4a78-9c08-101790a149e4.md) · *ft*
 - [Be wary of Berkeley’s shift from housebuilder to landlord](eb7612aa-b423-4375-bd84-ced496683119.md) · *lex*
+- [JPMorgan follows Goldman in lifting UK bonus cap](0b60b642-51a4-484a-a785-a2f679616a7b.md) · *markets*
 - [Tories are ‘politically scarred’ by Liz Truss, says Jeremy Hunt](017a1d6a-36f0-418f-80d8-bdf1cfafdaf8.md) · *ft*
+- [Chinese spy threat spooks US tech sector](1090bc69-9149-4f2c-b56c-f0766df7e2c6.md) · *martin-wolf*
 - [Business leaders’ myopic reversal on Donald Trump](e6c642bb-350d-47e4-b7e3-290f745eba4c.md) · *ft-view*
 - [Poll predicts Rishi Sunak to lose seat in Tory wipeout](bc0d483d-3320-4b60-991c-05985f31a6e2.md) · *ft*
+- [Officer on Sunak protection detail arrested over alleged bet on timing of UK poll](82c9cd98-5d5b-4d76-91e5-8cb58aa459ab.md) · *ft*
+- [Letter: Why US cam­paign fin­ance laws badly require reform](4353ffef-ea68-4dc5-a0f1-d1dbc1ca8fd3.md) · *ft*
+- [Energy emissions hit record high on rising fossil fuel demand, says report](f0e1f4fa-bc5a-45e9-9257-871dae461e5d.md) · *markets*
+- [Letter: A Bric in a de-dol­lar­ised wall or a new archi­tec­ture?](0627f9d4-a451-42cb-8f4b-0bf3fded3dc9.md) · *ft*

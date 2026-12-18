@@ -1,22 +1,29 @@
 # 2024-06-04
 
-137 articles · [June 2024](../README.md)
+163 articles · [June 2024](../README.md)
 
+- [Global X slashes fees on European crypto ETPs to zero](cec1d4f6-03cb-4cd7-9206-299a996499aa.md) · *markets*
+- [How the ANC can save South Africa](a6724135-37f2-40aa-bbd1-574d34a79eed.md) · *ft*
 - [Peter Orszag wants to reimagine Lazard. Will his bankers let him?](cc892654-6d14-4036-8474-a1cbbfba532a.md) · *ft*
+- [How pre-engagement rings help beat the fear of ‘getting it wrong’](9e0a4b9c-e583-4334-8c26-1eae4a2d24e3.md) · *ft*
 - [Hedge fund short sellers burnt by flurry of UK takeover bids](e4d32fb6-4f42-41bc-adf1-9a10edec4928.md) · *markets* (equities)
 - [Opec+ is running out of road](862a4d03-0428-4034-96ee-ab0d4fbf87fe.md) · *lex*
 - [‘Bar is high’ for China deals, says EQT’s Asia private equity chair](07801182-587d-4f8d-b20f-a93dac69d6a0.md) · *markets*
 - [The trend in profitability is the friend of US stocks](00b6d980-a21a-4497-9a72-6eafe9d54b95.md) · *equities*
+- [UK politics must stop fixating on the grey vote](7b3f25c4-5f07-4430-bc24-458b8677af62.md) · *ft*
 - [UAE seeks ‘marriage’ with US over artificial intelligence deals](b72ba623-8e3c-4d29-837b-33f6b8407fb8.md) · *technology*
 - [Elephant invasion pits Zambian villagers against conservationists](c5947f73-6e3a-46a7-8ac1-18a64e7b8888.md) · *ft*
 - [Bill Ackman’s Trump trade](3c26037f-cf44-4c17-b94d-556666cc84a4.md) · *ft*
 - [Time to walk The Line, London’s groundbreaking art trail](b80534ab-9c32-476d-9990-f88c72c9c3d2.md) · *ft*
 - [Centre-left’s lead candidate in EU polls rules out working with extremists](ef3b79dc-2dc9-4eab-b097-32f2a35183df.md) · *ft*
+- [Pianist Robert Levin: ‘Mozart was restlessly creative, with a kind of attention deficit disorder’](7a1bbbd8-45ed-4ac5-a2f4-c89a3aa7886f.md) · *ft*
+- [West grapples with response to Russian sabotage attempts](bf128ebf-2e3f-40a3-b7ec-bcd1b477ab9a.md) · *technology*
 - [Europe’s steelmakers risk missing climate targets despite billions in subsidies](a3c4862e-6f32-4eb5-a316-2d8ef13096d6.md) · *markets*
 - [Meloni and Le Pen: the relationship at the heart of European politics](21d1e0a4-ba03-4080-b9d7-8f12435cbdde.md) · *ft*
 - [Transcript: Investors to delivery apps — where’s my profit?](1adad1ee-0a32-4660-9f4e-3dd0e9c358ef.md) · *ft*
 - [The Five-Minute Investor from Money Clinic: What’s an IPO?](8610ed95-87a6-456e-b273-b45bac4eb8d3.md) · *ft*
 - [China’s race to tech supremacy: Robot generation](50401e99-4cbc-46ac-8191-9055c34dccbd.md) · *technology*
+- [Transcript: The Five-Minute Investor from Money Clinic — What’s an IPO?](6d653038-e84d-4f16-ba61-6f852479d0a1.md) · *ft*
 - [World falling short on renewable energy goal for 2030, IEA warns](5b2770aa-b42d-4fba-8944-30431a365101.md) · *ft*
 - [Von der Leyen’s rival lashes out at her ‘unacceptable’ leadership style](b4ab0cd6-7b69-4041-ad02-e76623f6ae1e.md) · *ft*
 - [Salesforce and the power of cash](645aa6b3-5b0b-4e84-a7c8-6ed565fede0b.md) · *unhedged*
@@ -43,14 +50,17 @@
 - [The Sunak vs Starmer debate: as it happened](63826e80-bcbb-492f-af65-c1f4adb85863.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](685bd34a-1f6d-4599-aa45-7ef3be202b24.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](689d22e7-0e2e-4cab-8fbd-68a7e68488ec.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](6cbf6b37-c817-44b2-947f-9c3970713a90.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](72be3e0a-6570-41cc-b121-dc096fe78465.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](749b97c4-62e4-4fa3-bc77-d79d8dd060ce.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](75f2ddc4-f020-4421-9be6-53312233c959.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](7c8b614a-0851-456e-bdd9-3affa123ad73.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](7fff7903-f154-4221-b007-f869a414c77f.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](85b01db4-3b5c-499c-b92d-1aedb33149ef.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](861945c1-2ba6-439e-a0a8-a5b8788e4049.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](899c635d-8fc8-4cfc-967d-8de7bb977199.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](913a6587-93b4-4f83-b48c-355890e5bd98.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](917159ad-0003-448c-9124-f56a6e5cc5b0.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](9344002f-ef6e-4138-8468-5867a80ef18b.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](953b704b-9998-4d56-86d1-85220d72bdf9.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](98225f27-b2fc-4c17-b013-8e012ccf054d.md) · *ft*
@@ -62,9 +72,11 @@
 - [The Sunak vs Starmer debate: as it happened](be60b30d-cb0e-4cb9-a547-14009bccaedf.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](c0ab1892-46de-424b-af29-84f7f84a3700.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](c9731029-8695-4206-aa67-c40200fdd5fc.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](cce974bd-1352-4bfe-999b-957dc1a792df.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](d1145832-ccb7-4d3d-bade-a6e6d83eda14.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](d5136c7d-b3f8-45ad-8c68-691b603a55b8.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](d5e56fae-9216-457c-9a6b-648fa3b949fb.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](d7a21b47-87eb-4ba0-9d38-faf5c680b251.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](d9156000-57db-4bbd-99f9-09c52c8a3575.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](df5cad4d-33ad-4fd0-bf68-88ba63a9af34.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](e8f1f2dc-e517-4f77-87cc-df2c9a18985a.md) · *ft*
@@ -84,12 +96,15 @@
 - [Germany leads rebellion against EU foreign influence law](2a1e35b6-54b7-4601-a62d-78e16af88838.md) · *ft*
 - [Italy to send second air defence system to Ukraine](bfeb2702-10b6-438d-9435-6a6d10e3585e.md) · *ft*
 - [Nick Train paid £14mn dividend despite underperformance](a6e69f72-c8e8-4665-ab41-5df2c54701a0.md) · *equities*
+- [Biden has put his credibility on the line with the Gaza plan](a2a2d119-4fe0-4619-9626-9d1ab4d647b3.md) · *ft*
 - [Campaign catch-up: Farage is back!](6bd7237f-be25-42c9-890c-a4ac10176d59.md) · *ft*
 - [What do novelists have to say about election fever?](356150d3-2626-40fe-b34d-a26efa050fb2.md) · *ft*
 - [What’s next for Petrobras after latest turmoil?](186b496a-cb0d-4e2c-bd31-66d610bab0f4.md) · *markets*
+- [Matt Moulding’s recursive activism](d747ccf8-2f70-4c80-b80a-bd0e18f4d5aa.md) · *alphaville*
 - [Inflation ain’t behaving](cd48d8a1-59b0-47be-a2b4-50ec4e80cd29.md) · *martin-wolf* (gillian-tett)
 - [Don’t write off BBVA’s chances in its Sabadell takeover](4b94032a-161f-4567-b90e-282fe2c9d5ac.md) · *lex*
 - [Court suspends arrest warrant after Lars Windhorst agrees to attend hearing](3dd779b5-e5e1-4dcd-8f1f-22b7786287b9.md) · *ft*
+- [Gustavo Dudamel and the Los Angeles Philharmonic’s powerful sign-language Fidelio — review](b0728924-3290-472a-b915-8552bcb56db3.md) · *ft*
 - [The political implications of Donald Trump’s conviction](a06d4b4f-b648-4924-a2f6-6f498b0a0b6e.md) · *ft*
 - [Global central banks plan to increase dollar reserves, survey suggests](1be234f2-c680-4ce9-beb7-d0d9a2793330.md) · *markets*
 - [Adani stocks crash as India election results show weaker Modi mandate](62d83124-f22f-4f00-bf74-32f36bc15a78.md) · *ft*
@@ -97,6 +112,7 @@
 - [Senua’s Saga: Hellblade II game review — so cinematic that it forgets to be a game](03ae9c35-a500-44ac-960d-ebfc8f133085.md) · *ft*
 - [Viola’s Room by Punchdrunk, review — a Gothic bedtime story](0c36b039-74e8-4693-b88c-b4ca9e884452.md) · *ft*
 - [BBVA raises fresh capital after prosecutor pushes for spying trial](ed3406e3-395a-43c8-a5bc-55ca1ddf8396.md) · *ft*
+- [Oil extends losses as Opec+ and weak US data unnerve traders](c2bc1958-eb3f-4ffc-8f66-ee78a4ab7350.md) · *markets*
 - [Narendra Modi’s wobble in India leaves the status quo in question](c4f7b023-90b2-4a0d-8a4c-05afd32335c9.md) · *equities*
 - [US labour market cools in April, relieving pressure on the Fed](85f8a0df-1b06-4269-8d55-9271ef49ddad.md) · *ft*
 - [Labour urged to act over ‘overly generous’ pension tax breaks](2ed3ec93-81f5-486e-9437-caed2138953d.md) · *ft*
@@ -111,15 +127,19 @@
 - [Robert Tchenguiz argues he was a retail investor in IG Index lawsuit](8cdc384b-d258-437f-bd55-9434992dd21e.md) · *ft*
 - [Joe Biden accuses Benjamin Netanyahu of prolonging Gaza conflict](1831cfdc-4e96-42ae-ad0f-ebba6592f6f7.md) · *ft*
 - [Recep Tayyip Erdoğan’s authority to fire Turkey’s central bankers ruled unconstitutional](f290bbaf-0d12-4480-bef0-4baca576e6b7.md) · *ft*
+- [Mexico’s finance minister tries to reassure jittery investors](e143a9f7-3ac6-497e-b4a7-ea73fa676f2e.md) · *ft*
+- [What elections mean for markets this year](9ce3545b-a53c-41bd-920c-f5ffcac3677b.md) · *ft*
 - [More than half of British universities slip down global rankings](a0c20f86-1e7b-4c28-bbb0-b73594d1ed0f.md) · *ft*
 - [Transcript: What elections mean for markets this year](2720e95c-1f9a-457a-97f6-9760a60f8c1b.md) · *ft*
 - [Rishi Sunak and Keir Starmer clash on tax and immigration in testy TV debate](32ffd10b-564d-404c-8744-2d4b869137d3.md) · *ft*
 - [China emerges as one of biggest bilateral lenders to Philippines](f7be7f83-4885-41fd-abed-d9bfe634e252.md) · *ft*
+- [FirstFT: Texas Stock Exchange raises $120mn](ebf85926-03c6-44bd-8447-03f9ce8c0cd6.md) · *martin-wolf*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](01474e3c-e536-41ed-8b52-441c08c2537b.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](06c092b3-a2f8-4de7-868e-b2230a1cf243.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](16def7e3-a2bd-4e1a-9331-b7fd7cd15ae2.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](18ad0d39-d6c2-442e-bfa0-f1a5688ac084.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](1c1a9971-af7e-4860-bed2-a5f143cec049.md) · *ft*
+- [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](2e9d4c4c-2cb7-4081-a037-9a0151eba0ad.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](308bff81-a320-4e33-9802-6994ae927b4b.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](45f0007a-7eae-4cbf-8e1b-af71f7364449.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](46aae11c-d787-425b-bafa-72cd4eb69614.md) · *ft*
@@ -129,13 +149,19 @@
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](604c6211-e80c-412b-916e-e7c3f2baad45.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](66b7c959-97b3-4f92-943c-34553180e6b8.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](6ac50c53-3612-4401-9ace-ae019beeeee2.md) · *ft*
+- [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](7040d73e-520e-4909-8c1f-f2a6b254ea37.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](7662f3d6-847f-48a1-8250-bd728aa8abba.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](78398bef-e40b-41cc-aa9f-39732e0daabf.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](8864cf0b-dc8a-403d-b56c-8a165b591db2.md) · *ft*
+- [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](8c4fad01-ef63-4854-8be9-391935b1f4da.md) · *ft*
+- [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](9978958a-377d-47fb-bb3f-3958000eb694.md) · *ft*
+- [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](a460f117-b70e-4efd-aa47-686d71706c7e.md) · *ft*
+- [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](b2fd0d37-28bb-4320-ae57-30143af90538.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](d3b72274-051f-49ff-978c-9a90e2a2be2b.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](dcd576ab-add3-461f-b864-8bd98597905c.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](e3397bd4-3de3-4eaa-88e7-d53cc1aa47a8.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](f649aa38-f441-4520-80a1-bf8afc31fa13.md) · *ft*
 - [Panel advising US regulator rejects MDMA as treatment for post-traumatic stress disorder](70ea9c45-ef00-48f9-a85a-0761314449d9.md) · *ft*
 - [FT Crossword: Number 17,754](004b497e-0fa5-4920-9dc7-ca9fda8c8657.md) · *ft*
+- [What HSBC needs from its new chief executive](a44e2eba-2785-49f9-9101-4b1589a8abd2.md) · *ft*
 - [Opec+’s production conundrum](1dd7c073-b882-4176-b53b-ccad75204bce.md) · *ft*

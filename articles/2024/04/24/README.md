@@ -1,6 +1,6 @@
 # 2024-04-24
 
-176 articles · [April 2024](../README.md)
+179 articles · [April 2024](../README.md)
 
 - [Transcript: When loyal workers are bad for business](632d2549-5500-4189-b9f4-7f313126d766.md) · *ft*
 - [Correction: Silverstripe](f6a4db42-6480-4b30-b0f1-515ac47aeaa7.md) · *ft*
@@ -54,6 +54,7 @@
 - [Heineken beer sales beat expectations](b80805f0-3156-4058-a0cd-84be91ddef76.md) · *ft*
 - [Challengers film review — Zendaya breaks hearts and serves in giddily carnal tennis drama](90b75100-b70a-41e9-80a2-490e0f247305.md) · *ft*
 - [US regulator seeks $5bn penalty against Do Kwon and Terraform Labs](84f2dead-fac7-4691-88dc-ef5534f007d3.md) · *markets* (technology)
+- [Sir Jeffrey Donaldson appears in court to face historic sex offence charges](03cd524e-92f3-42e1-9b70-b46098d4946c.md) · *ft*
 - [Heathrow vows ‘robust’ plan as it faces record-breaking passenger numbers and strikes](871181d3-f9fa-4021-989a-07d44b6c12b8.md) · *ft*
 - [Indonesia raises interest rates to support sliding rupiah](e3f75d49-c3bf-408c-b8a4-e8c599dba384.md) · *markets*
 - [Equinor: A case study on the trouble with greening oil and gas companies](c02acc78-39ef-47fb-a7dd-57b13b7cb8da.md) · *markets* (gillian-tett)
@@ -72,6 +73,7 @@
 - [KPMG UK cancels foreign graduate job offers after tighter visa rules](b0fc44c8-2936-431a-8f80-9bd6aa628351.md) · *ft*
 - [Trump Media’s auditor is really bad at spelling his own name](2556fab5-d168-4d68-aedb-9be4b5ab739d.md) · *alphaville*
 - [The silent army that makes Beijing’s daily life possible](8730d1f8-2fe2-4190-b3bf-28a0a53b2d48.md) · *technology*
+- [UK regulator examines Microsoft and Amazon’s AI dealmaking](0597a834-c101-4d01-893d-87c2eca122c9.md) · *technology*
 - [Manor Lords game review — rule over your medieval settlement and keep the bandits at bay](58e107e9-b958-4861-a844-d91ddc708bf0.md) · *ft*
 - [Russian advance blamed on Ukrainian troops rotation blunder](eb8c506c-181e-407a-8148-2ce0b1ac7cd6.md) · *ft*
 - [Brain organoids target rare neurological disorder](b9917693-11d1-45bc-bb5b-698e7afea245.md) · *technology*
@@ -88,6 +90,7 @@
 - [India’s central bank bans Kotak Mahindra from signing up digital customers](4d1d94dc-0c0c-4789-9d94-93d30fb3d716.md) · *markets*
 - [How to see past your leadership blind spots](688f930b-12a7-4b45-8643-9290ab82bd51.md) · *ft*
 - [EU votes to leave energy treaty as green rules pushed through](3388a1b1-6243-4ad8-953f-4d88fe4e19c4.md) · *ft*
+- [The ‘gender health gap’ shortens lives and costs billions](031bb23c-5c2d-41be-8f72-570fe94a711b.md) · *ft*
 - [St Vincent balances rawness and artifice on All Born Screaming — album review](19a2eef7-d8ce-4da7-8672-9179bb0c6d62.md) · *ft*
 - [Wife of Spanish PM investigated for alleged corruption](b756a2a4-8870-42cd-94d3-6c3ffb459f5f.md) · *ft*
 - [Tensions ratchet up between China and the west](d9191c40-be3b-4603-a1b4-5fa9a716de0e.md) · *ft*

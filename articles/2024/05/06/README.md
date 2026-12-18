@@ -1,6 +1,6 @@
 # 2024-05-06
 
-166 articles · [May 2024](../README.md)
+177 articles · [May 2024](../README.md)
 
 - [Correction: Iryna Mudra](7207b0cc-3e5d-48c4-a29e-f3e2a02b8f93.md) · *ft*
 - [Letter: Mining is a force for good, but don’t say it too loud](6021a3b7-d497-4ba9-ba13-a9d7a58b619d.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: China, Ireland and the state company economy](d61a3709-89b7-4512-84b2-1d07c7a4c8b1.md) · *ft*
 - [Letter: It’s clear the world trading system is in serious trouble](9b3a65f5-5d7b-4cb2-9e20-d3776013e8b5.md) · *ft*
 - [Bank Indonesia ‘ready for the worst’ in face of hawkish Fed and currency volatility](aa57064b-553c-4ac4-833c-dacc5bf6cada.md) · *markets*
+- [Geography class: Panama Canal traffic recovers from drought caused by El Niño, study finds](ce5138fa-fc64-4f41-a19e-67af0e256a66.md) · *ft*
 - [Politics class: The unravelling of the Scottish National party](da61dacd-acb6-4c7f-83bb-08ee81da8346.md) · *ft*
 - [Politics class: Sunak’s instincts are leading the Tories to ever worse defeat](edcc8d5c-89ba-494d-b31a-68916aa355a7.md) · *ft*
 - [Wizz Air CEO: ‘Crisis management became a constant’](d98ad9b2-5283-4678-8e9a-8fea03514016.md) · *ft*
@@ -23,8 +24,10 @@
 - [Intrigue: To Catch a Scorpion podcast review — on the trail of the people smugglers](8040e9d6-629a-40f7-9eab-9923f46fa8cf.md) · *ft*
 - [Divestment is not as easy as it may seem](5d04d5fa-e6a6-4e05-9532-34d6385161e3.md) · *markets*
 - [The world needs good carbon offsets](5c7a79b5-c1e0-4ed2-bd4f-73653dede492.md) · *lex*
+- [Low T-levels uptake in England prompts calls for urgent reform of qualification](eb36f4ab-28ce-4083-9b1c-626b19cf3444.md) · *ft*
 - [Help Wanted — Adelle Waldman’s satire on America’s invisible workforce](290c3bab-608d-4f64-b1b3-7a0c15b19a04.md) · *ft*
 - [Number of new homes in England predicted to drop to half of official target](6f0acea6-3aeb-488c-948e-9e51375fb940.md) · *ft*
+- [Finland boosts war readiness in face of Russian aggression](cf28a55d-31d2-433a-a651-e582cca28fa5.md) · *ft*
 - [Eurotunnel operator offers to subsidise new cross-Channel rail services](b481ef33-bbe6-4397-9b67-e860e46c5090.md) · *ft*
 - [FTAV’s further reading](638e4a51-ce00-486a-b70c-9db36071fd1c.md) · *alphaville*
 - [Investment in rail freight imperilled by government and Labour plans](f5e86a68-523e-42c6-a477-0d69e362481a.md) · *ft*
@@ -45,6 +48,7 @@
 - [Arab nations warm to peacekeeping force for Gaza](1de57fa0-0f30-42c3-ba0a-6f438e17f732.md) · *ft*
 - [Step into the most mind-bending, sense-scrambling arts happening in the world](d1d90fe5-b93e-4135-857d-cb50957d6506.md) · *ft*
 - [24 hours of Lemons, the real Wacky Races](094bbb41-edfa-4837-af24-7b76f2720358.md) · *ft*
+- [A warning from the breakdown nations](ee51d83e-0037-4130-a4f9-656aa7c4ca97.md) · *ft*
 - [Life as a chef in the West Bank right now](89bd8f68-ff82-414f-8534-e41e94a6598d.md) · *ft*
 - [Transcript: Life as a chef in the West Bank right now](1b5817a0-2be7-44de-b5f2-8afc5efbbc19.md) · *ft*
 - [The US housing ‘lock-in effect’ –quantified](9fb0b865-2386-41ea-ae20-8f87f8b1b582.md) · *alphaville*
@@ -62,8 +66,10 @@
 - [Vladimir Putin orders nuclear drills in response to Emmanuel Macron’s ‘threats’](7219648f-a8df-4f9e-b422-2c62c63af0dd.md) · *ft*
 - [Frighteningly good — in praise of horror fiction](1b310d24-0325-4807-973d-6819d523e69c.md) · *ft*
 - [John Swinney appointed new leader of Scottish National party](03394818-0b89-4307-ab18-1541aacc1f15.md) · *ft*
+- [And the winner is…](fcac8fb1-ef8c-44b6-a8ef-afbcc603f3d2.md) · *alphaville*
 - [The next chapter in the streaming drama](c3183c15-ce95-4ed6-9525-e33225028931.md) · *ft-view* (technology)
 - [Will Big Tobacco’s ESG argument go up in smoke?](a64a7c17-464c-47bf-8a75-b485efc083da.md) · *markets*
+- [America must continue to make the moral case for democracy](f680a21f-1b3b-4f90-afce-f5575d40ac50.md) · *ft*
 - [Italian journalists strike in dispute with Giorgia Meloni’s right-wing government](7fa1e71c-386d-45b6-b1ae-ec71bdace399.md) · *ft*
 - [Xi is probing for cracks in the EU and Nato](669cb64e-0707-4298-9968-1bb4550a5d20.md) · *ft*
 - [Georgia’s puppet master turns towards Moscow](07e24da4-5220-4389-9ae7-4b8297932fd5.md) · *ft*
@@ -91,6 +97,7 @@
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](88816311-df47-4b52-99f5-9f9d09bb2f9a.md) · *ft*
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](97af2112-4fb4-41f1-9756-8b0719471643.md) · *ft*
 - [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](9d2ca73b-23da-4f38-acb6-63319ae0e766.md) · *ft*
+- [News updates from May 6: Hamas said to accept ceasefire proposal, US regulator opens new Boeing investigation](b9dc9d30-ae75-46ec-b8e6-1529d639643d.md) · *ft*
 - [Is AI about to kill what’s left of journalism?](aa191322-13b1-4468-ab7b-431dfee2cc07.md) · *technology*
 - [Why New York law doesn’t actually matter](ad4d5ccb-fc3b-48ac-b81c-3ebf059058b3.md) · *alphaville*
 - [Why precision-guided chemotherapy has driven a dealmaking boom](85ab8fe2-d1ec-47e9-83f9-4802682a1c94.md) · *lex*
@@ -111,7 +118,9 @@
 - [Rachel Reeves claims prime minister ‘gaslighting’ British public over economy](5d07cfbb-f529-4eec-9b26-5a48f70c1fae.md) · *ft*
 - [US High School Economics class: Pepsi revenue declines after US consumers flinch at higher prices](464d506f-b8c1-44fd-b8d0-fcee362c07e5.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](06e1be25-3ce7-499f-b8d1-cf34820c0baa.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](0bb26fd2-df68-4c41-a9e7-024cc029b756.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](106b2638-8dfa-48d8-b42d-76a6fa6a51b5.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](14d5a467-875b-4be3-8d95-2057b8c7ba66.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](1700ed3f-e618-4ee9-a211-fdd9420f74e3.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](1b4d5a57-f932-4d03-bfa6-e62ec33434bd.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](206e0f86-5612-4cde-8745-5b0c99d3beab.md) · *ft*
@@ -151,6 +160,7 @@
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](967d16a3-c26f-467e-ae7c-c0e3d9e4e9b9.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](9fafbe86-1dd7-47ba-93b2-11f9a85f278e.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](a2b13462-b993-4786-8999-b123860bfd90.md) · *ft*
+- [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](af62ea1c-1093-4ead-a8f6-88e50b06d3e0.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](b30aefdb-f710-4d56-b5a3-d2a90febbb08.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](b3a6a98c-2cc7-4aed-9a3d-0252b31aa625.md) · *ft*
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](b9cded6b-858d-4863-8788-a364ca7522f5.md) · *ft*
@@ -166,5 +176,6 @@
 - [News updates from May 7: White House tries revive ceasefire talks; Stormy Daniels gives graphic account of encounter with Donald Trump at criminal trial](fac55d07-1c56-4878-b847-7e9598bd93f4.md) · *ft*
 - [FT Crossword: Number 17,728](dbe38fed-8689-45d0-8935-82f35e4d55a4.md) · *ft*
 - [SoftBank leads $1bn funding for UK artificial intelligence group Wayve](a5704e29-545c-45e6-b7e3-d0a8cda285c4.md) · *technology*
+- [Wet weather and early Easter damp UK spring sales](db437619-dfab-4c5d-bef6-e4145e42d168.md) · *ft*
 - [UK suspects China behind cyber attack on military personnel data](a2ca5644-094d-45a3-b34a-d2b86f203c52.md) · *technology*
 - [Massive defeats in UK local elections for Tories](37cd450e-4c78-4405-828e-0c2416d571cc.md) · *ft*

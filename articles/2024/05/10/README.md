@@ -1,6 +1,6 @@
 # 2024-05-10
 
-118 articles · [May 2024](../README.md)
+132 articles · [May 2024](../README.md)
 
 - [Letter: A word to outfox the AI answering machine](0a2395e8-50ca-40e7-80b5-35bb65cd8930.md) · *ft*
 - [Letter: Britain’s green innovators— the smart money gets it](631a1445-e62c-4b37-b21a-3fca3fcd6704.md) · *ft*
@@ -14,10 +14,13 @@
 - [Poor-sighted Indian bird flies into row over power lines in desert](cec843fe-804a-43a4-b89a-4f7970c3a6a4.md) · *ft*
 - [How designers are engaging with the placeholder ring](5ffbe160-10e2-446f-855b-de6acfb41f8b.md) · *ft*
 - [Devil in the details: How Jose Perez turned a hobby into a deep dive on watch authenticity](96c0d22e-1c06-481f-9092-04020f81ec93.md) · *ft*
+- [Demand for unique pieces drives jewellery and art worlds together](c340a6dd-bed4-4527-a3bd-7d96b5d3436b.md) · *ft*
 - [Does going private hurt the NHS?](f690347e-f3c0-41b4-9b11-36dd6cd3b1f8.md) · *ft*
 - [My Favourite Pieces: Susan Grant Lewin’s decorations for mind and body](8952c9ff-e13c-4927-86cc-02bc3e8beda9.md) · *ft*
+- [Lab-grown diamonds come under the spotlight](a324d911-a5be-4b91-876c-a71c72ab610b.md) · *ft*
 - [UK watchmaker offers a piece of the Dunkirk spirit](90a1494a-c207-4d0a-a974-793bc02b1314.md) · *ft*
 - [Deconstructed Watch: IWC Portugieser Eternal Calendar](48e7cf56-d614-40a8-b162-9d3b5a4ac4bf.md) · *ft*
+- [Tennis stars court luxury watch brands](b4f300ff-1e28-4f06-a6eb-32b3051269c0.md) · *ft*
 - [Chaumet’s Charles Leung: ‘We don’t want to be stuck in the 18th century’](15ca1d77-8a3f-403a-aff6-ec4662d0873d.md) · *ft*
 - [Lisbon jewellery shows celebrate a precious democracy](b5115ef6-f50c-4f5b-b08e-1b2910efa8e9.md) · *ft*
 - [Up for the cup: Jewellers’ rich history of trophy making](26909192-8c97-49ea-a371-948924f559af.md) · *ft*
@@ -40,12 +43,14 @@
 - [How our sense of economic reality is being distorted](8cd76cde-7694-4674-99a7-188c18257530.md) · *ft*
 - [‘There’s money everywhere’: Milken conference-goers look for a dealmaking revival](9c812a8d-72ee-4f53-ba5d-eaef5899348f.md) · *markets*
 - [BBVA’s Carlos Torres, the banker going hostile on TSB owner Sabadell](d0b602b7-7d01-4c11-ae73-68ebb2dde4ea.md) · *ft*
+- [The three women who brought down the Medellín cartel](eb6c125b-0f6e-4332-9a1e-27d107b2f7f4.md) · *ft*
 - [Using AI as a tool for creativity](53d48009-767f-4af1-9888-7ae1e1f4a292.md) · *ft*
 - [Transcript: Pandemic winners turned losers](d9c7099c-ad7f-4d57-bf1d-ed8dc267c3ee.md) · *ft*
 - [Britain’s biggest retailer isn’t British and isn’t a retailer](79620484-f9dd-414a-a22c-095a4de3ff6f.md) · *alphaville* (markets, equities)
 - [FTAV’s further reading](7a429c10-14d8-422f-8328-ff9be36ce356.md) · *alphaville*
 - [Gilles Dellaert: ‘We’re seeing a structural shift’](e995fc2b-65fd-42a9-ade7-040ce374732d.md) · *unhedged* (markets)
 - [Sanofi licensing deal doubles value of vaccine group Novavax](09ca907f-f036-4e7e-b483-ca6ddac22cf5.md) · *ft*
+- [Fastest growth in two years lifts UK out of recession](e856ffbd-3b96-4ca3-8e03-47a96b8d035e.md) · *ft*
 - [Baidu executive leaves tech company after ‘I’m not your mum’ outburst](e85103c0-3cc3-4215-bf1e-80793267a709.md) · *technology*
 - [Dover Street Market Paris: a home for fashion’s independent minds](e434afde-4e93-48db-842c-70109f8a843b.md) · *ft*
 - [British Airways owner IAG predicts another bumper summer](6512ba40-cbcc-467f-8f59-7015cac6b5fa.md) · *ft*
@@ -54,17 +59,21 @@
 - [The bond market liquidity ‘trilemma’](00b9c979-5387-4313-92b9-81fb21ef5463.md) · *alphaville* (markets)
 - [Singapore oil trader convicted of abetting forgery and cheating HSBC](df206c7c-4f58-4c88-b698-856c8c6e57c6.md) · *markets*
 - [America’s yoghurt love affair is over](e466edcb-8a75-499d-b723-62f250c658b9.md) · *lex*
+- [Keir Starmer sets out plan to tackle small boat crossings](db0d25e2-b1f7-4183-8ff4-3493fe8cd27a.md) · *ft*
 - [Colombia’s leftist leader turns radical with bid to rewrite constitution](c0d0ba43-91a7-40ec-802a-7f63fe5644dd.md) · *ft*
 - [Ask Shrimsley: is it time to try glamping?](5b4731c5-f9a3-49e5-be63-081da32d6459.md) · *ft*
+- [Serena Sutcliffe, wine’s original XX factor](c4fc2a6c-9416-4fa0-829d-46679597bc5b.md) · *ft*
 - [FT readers’ tips for doubling my money](03a19fa2-445c-4d48-b013-0d86370145b0.md) · *ft*
 - [Hot property: five homes for sale in Madeira](2ed41f54-fcfd-48e8-a1f2-20d16a7949e5.md) · *ft*
 - [Strong first-quarter GDP unlikely to change BoE rates outlook](55c85b87-bb2a-4f1f-b614-039ca94d5adf.md) · *ft*
+- [Isa season flows rise fivefold](fa31892b-311c-44a9-b471-5fc2f3c90c56.md) · *markets*
 - [Warrington Council refused to hand over key information to auditor](880099cd-60e8-47a8-a9d2-7b411674ea7d.md) · *ft*
 - [What does painting houses grey say about our psyche?](838d2325-b333-4e5e-9ece-40a4886ccab6.md) · *ft*
 - [The provocative designers asking ‘Are you sitting uncomfortably?’](5fcf0a3f-5f6e-4230-a1b8-24ad2c7b3056.md) · *ft*
 - [Veere Grenney, the designer’s designer: ‘I can’t decorate without friction’](e87fdbbb-3d40-4662-b9e2-8019b55366e3.md) · *ft*
 - [The rise of the Manhattan mega renter](89766023-b6e5-4216-8adf-81b3df9109f2.md) · *ft*
 - [Benjamin Netanyahu admits failures on October 7 but ducks personal responsibility](f71f0199-2c1e-4d1b-86c5-8a833776a014.md) · *ft*
+- [Carmakers bet on hybrids as shift to EVs slows](7ceaf648-3d07-4fcd-9b61-2060e760e935.md) · *ft*
 - [Société Générale among French and UK banks pulling back from Africa](1a88afb0-48c5-4a4b-b7ba-bdbc215a86d0.md) · *ft*
 - [Vladimir Putin reappoints Mikhail Mishustin as prime minister](744d7c00-e518-4241-943e-8ad80f608071.md) · *ft*
 - [Quinn Emanuel raises junior lawyer pay to £180,000](ef867f10-33d5-4d7d-8bd0-3a91d97049ed.md) · *ft*
@@ -77,6 +86,7 @@
 - [FT Weekend Magazine Crossword Number 690](f0de56da-d014-4942-b7b7-c7f17142371a.md) · *ft*
 - [Cryptofinance: The trade-offs in chasing the decentralised dream](646fd3d4-3fc7-4a5f-a416-d44a892ae8de.md) · *markets*
 - [Have fees forced you to switch investment platform?](6751b9f3-03f8-4979-8683-fc6c883f19e9.md) · *markets*
+- [Donald Tusk reshuffles cabinet amid Russia spy scandals](fc9e049c-58cd-4141-b8ec-e20a20a31535.md) · *ft*
 - [BP and Shell go back to basics to boost shareholder returns](5b9f4f0a-469d-4e65-a66f-98f498cc7e21.md) · *markets*
 - [‘One hundred banking hubs to be open this year’](2de02064-782a-429a-b667-e689c914f9a0.md) · *ft*
 - [Earn your stripes with Financial Times x With Nothing Underneath’s new boyfriend shirt](32f8592d-9d88-4008-920f-87cfeeeb42f4.md) · *ft*
@@ -97,6 +107,7 @@
 - [‘Drexit’ looms as we fail our junior doctors](89fbd71f-e715-4bb2-9c70-3c36942290a2.md) · *ft*
 - [WPP boss targeted by deepfake scammers using voice clone](308c42af-2bf8-47e4-a360-517d5391b0b0.md) · *technology*
 - [Coming soon: China, the new tech superpower](1337f548-2ba8-4c13-a122-ffb40f544e1c.md) · *ft*
+- [A missed opportunity for a China-EU grand bargain](cc4d356a-c611-4402-a197-0bf01165658c.md) · *ft*
 - [Directors’ Deals: Hedge fund boss increases Asos stake](82d79450-6d3c-4d6b-9ddb-99f2f3e41527.md) · *ft*
 - [Investors’ Chronicle: Trainline, InterContinental Hotels, BP](067d40b5-8808-4985-8d55-f20d399cade3.md) · *ft*
 - [Economic rebound offers respite for Rishi Sunak](c81ff8db-f6d0-4ad3-8ac2-04cccb065531.md) · *ft*
@@ -109,6 +120,7 @@
 - [Letter: It’s true what they say, ‘if you wait long enough . . . ’](ecf39b83-b404-4175-af88-fd36e7b00ee8.md) · *ft*
 - [Letter: He’s called the Oracle of Omaha for good reason](6c632650-c088-4086-a5ca-2bea52872b6e.md) · *ft*
 - [Letter: Civil wars and glorious revolutions](dc10e278-77a1-44cd-a82f-197e1611604f.md) · *ft*
+- [Letter: Meeting of tunnels if not of minds](b202f634-481c-432b-a9c0-4c0c4c6aca28.md) · *ft*
 - [Letter: Your careers advice hit home like few pieces have](b2fa4594-9b1a-44b3-8a88-d3d62af7937a.md) · *ft*
 - [Letter: Lib Dems’ poor showing — at least in the FT coverage](44da88b3-3fb4-4d56-8d55-aadca1e438a3.md) · *ft*
 - [Letter: Politicians and rich donors — they’re the real agitators](de50b217-6161-4e38-9522-6f139052583e.md) · *ft*
@@ -117,6 +129,8 @@
 - [Daniel Křetínský intensifies talks with Royal Mail owner about an improved bid](a555bab5-c868-410c-b2c1-dbc0420df592.md) · *ft*
 - [Tired Labour staffers chafe at holiday restrictions as election looms](0d8bb1f9-2d74-41e8-b2d5-c38a4205d28d.md) · *ft*
 - [US and China agree on climate collaboration despite trade tensions](1981f601-3b90-4216-9080-7b8cd287f481.md) · *ft*
+- [US says Israel’s use of American arms may have violated humanitarian law](c8d60c38-6e2e-435a-b7ef-3156d680602d.md) · *ft*
 - [Rush of deals hits US corporate bond market as borrowing premiums fall](6e5c5657-b50c-4da2-a82c-20e991b87b5f.md) · *markets*
+- [US set to impose 100% tariff on Chinese electric vehicle imports](9b79b340-50e0-4813-8ed2-42a30e544e58.md) · *ft*
 - [FT Crossword: Number 17,732](4afc4d31-f325-4250-a3e5-9c7e3974e348.md) · *ft*
 - [FT Crossword: Polymath number 1,282](2a60901b-2eca-4c9d-88db-7c7251d5d7fe.md) · *ft*

@@ -1,8 +1,10 @@
 # 2024-04-29
 
-167 articles · [April 2024](../README.md)
+173 articles · [April 2024](../README.md)
 
 - [Letter: Defence spending needs some wartime solutions](7413c8f5-595b-4785-a43a-34b5e4d4ce02.md) · *ft*
+- [Letter: Here’s hoping this might jog memories in the Elysée](bec36a92-6baf-427e-ba8c-b98947c8211a.md) · *ft*
+- [Letter: If I were a CEO I’d give my right arm for such growth](a770df65-15fe-4de5-bfd0-a4988a85f527.md) · *ft*
 - [Letter: Let’s see if the law deters the people smugglers](d2a22d14-2482-4fc2-bbf4-79b83fcd2096.md) · *ft*
 - [Letter: Europe may lag behind US but is no less hard working](083aa313-7bac-4d85-a974-154894a04e94.md) · *ft*
 - [Letter: Future of Rwanda Act now rests with MPs not judges](ada1436b-6557-4827-903d-6915679d2d70.md) · *ft*
@@ -12,6 +14,7 @@
 - [General Atlantic and CVC halt south-east Asia deals as Gaza war boycotts intensify](58062a08-f94b-4c3a-989c-b612a98b874d.md) · *ft*
 - [‘Everything has changed’: foreign auto groups embrace local technology in China](676941d1-43bd-4f5a-9f01-d3312bfa470d.md) · *technology*
 - [Fintechs lead way on smashing the glass ceiling](058936b9-632c-4c51-ad5d-93d9a3a3001d.md) · *ft*
+- [Pedro Sánchez poised to reveal if he will quit as Spain’s leader](a0b35ce0-4c56-4f6d-88dd-fbabc716368a.md) · *ft*
 - [Levelling up policy like a half-built cathedral, admits Michael Gove](d68d96c1-2702-4902-8198-5c792c5d6280.md) · *ft*
 - [Economist Joseph Stiglitz: ‘Trump is what neoliberalism produces’](282fd7db-081a-444b-b054-4861a41c659a.md) · *ft*
 - [Britons avoid the pub as cost of living weighs on leisure spending](0d0dfe06-ffe9-447a-839c-78de94b90a0f.md) · *ft*
@@ -40,6 +43,7 @@
 - [The parcel war is about to begin](e8d77d73-4d0e-4577-ac53-f88d08379b2d.md) · *alphaville*
 - [Why hard-right EU party leader thinks the Green Deal is ‘crazy’](4e24640e-f0e7-4f82-b609-b32895118cb9.md) · *ft*
 - [UK asset managers lose their way](ce5e76ee-b96a-43fa-9171-2e571126f59f.md) · *ft*
+- [Second-hand fashion site Vinted posts first annual profit](a11b1dfa-28ae-42b9-abb6-d1baf87e41b9.md) · *ft*
 - [FTAV’s further reading](b000597a-4f6f-4a00-b467-c74332751b98.md) · *alphaville*
 - [Blackstone strikes $1.6bn deal for Hipgnosis as bidding war escalates](ef14415f-0250-4c82-bbd7-12796d172795.md) · *markets*
 - [Yen rebound signals Japanese government intervention, traders say](455784ec-0465-46ee-8c73-fc5ce3e31c37.md) · *markets*
@@ -74,6 +78,7 @@
 - [Swing states look to Latino voters — as turnout attempts get under way](d34d63d0-1dc7-406f-bc5a-f8fbae1e18ca.md) · *ft*
 - [California moves to cut medicine prices with novel deal on opioid overdose drugs](4f6dc0c5-6c75-45a1-b7f3-90f94b44f4cf.md) · *ft*
 - [Labour to axe government’s ‘levelling up’ phrase](f30041c1-94d1-4093-a12d-cde0da10d821.md) · *ft*
+- [Downward Spiral by John Bowers — can British politics be saved?](c554946a-3d03-4c0b-981e-a878c05fc652.md) · *ft*
 - [Sticky German inflation curbs investors’ ECB rate cut expectations](083b6312-55f7-465c-b63e-a98e7b403eb2.md) · *ft*
 - [Scandals hurt the far right less than its opponents hope](cc70581e-1429-4849-a00b-0c878d2b222d.md) · *ft*
 - [Agnelli family’s bet on Philips now looks more than healthy](be41076a-0905-4918-afd7-8134e7dbeac2.md) · *lex*
@@ -85,6 +90,7 @@
 - [Kalm Village, the ‘creative matchmaker’ in Chiang Mai](1e8396e2-7956-4d8c-a727-4d40d6022cff.md) · *ft*
 - [Ocado shareholders revolt over CEO’s bonus share award of £14.8mn](82e2e6e3-135b-44f7-a665-618a41abc0d4.md) · *ft*
 - [Sampha takes a risk at Alexandra Palace — review](d3935457-c8f9-43c5-9b43-ab50b4ab09c5.md) · *ft*
+- [Spanish PM’s gambit revives ‘Sanchismo’ barb](9adc591b-f7de-460e-85a1-18bc6fb0753f.md) · *ft*
 - [A carpet runner for your money](7fb86e13-0c99-49ae-8578-0f5575a1eb5f.md) · *ft*
 - [Premier League moves closer towards introducing salary cap](87150b8d-27ad-47d9-a1c4-04b6bd49a2da.md) · *ft*
 - [Foreign companies help Russia maintain stability despite sanctions](f3274236-36e1-4f0d-b6a0-fdc859cf2b87.md) · *martin-wolf*

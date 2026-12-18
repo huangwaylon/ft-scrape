@@ -1,6 +1,6 @@
 # 2024-05-03
 
-128 articles · [May 2024](../README.md)
+139 articles · [May 2024](../README.md)
 
 - [GIP and CPP near $5bn deal for utility group Allete](f5bcc266-8ee4-4b21-842c-6cc0d2c678e0.md) · *ft*
 - [Swimmers warned not to swim in UK rivers due to sewage discharges](0366ab00-aa5d-4faa-9df2-5197ac5c4af4.md) · *ft*
@@ -17,6 +17,7 @@
 - [How a female barber became Dior’s new grooming expert](939c448a-d536-44ee-9d84-3d85061d62b3.md) · *ft*
 - [New medicine could prevent disease before it begins — but at a cost](0df1781d-c224-40d2-9bf1-43bf3d13b2c1.md) · *ft*
 - [The lesson of Loki? Trade less](77698939-0131-41e8-8c4d-a89570a8540e.md) · *markets*
+- [IPOs: more than one way to cook an egg](e9c68378-c593-4489-a5e9-485f66031c6f.md) · *markets* (equities)
 - [South African watchdog says it will have last word on BHP bid for Anglo American](910c0603-7c2b-430b-acd8-ce00f32878c9.md) · *ft*
 - [Who wants to be a millionaire?](94be6229-e936-451a-96ec-d70273577524.md) · *ft*
 - [TikTok ban will accelerate the ‘splinternet’](026203d1-7af2-44d0-9812-c5951a86a550.md) · *lex* (technology)
@@ -25,6 +26,7 @@
 - [The problem with polling America’s young voters](b21416ae-5bce-4800-afd0-9d555fa43d59.md) · *ft*
 - [Cunning Folk by Tabitha Stanmore — when magic was real](c22864a1-c320-4e5e-8f28-dc8ba9927f0d.md) · *ft*
 - [Botched launch of UK’s largest indoor arena hits bum note for Manchester](45433d9d-2222-4418-99d2-9361f33ade6d.md) · *ft*
+- [Taiwan’s everywhere war](5226d905-7644-450f-a9b9-89462ebe35ce.md) · *ft*
 - [Berkshire after Buffett: prized energy business faces upheaval](550bc3c4-855a-4f5a-8b1c-c52219dec204.md) · *ft*
 - [Transcript: The murky moves behind the yen](c1c4287c-fdf8-4935-92a6-00c05d6a7623.md) · *ft*
 - [It takes two: designers talk about their muses](6e29ab46-5043-43b9-886f-e48f98fdff42.md) · *ft*
@@ -33,11 +35,13 @@
 - [Is remote work good for women?](c5152d3e-edfd-4713-847e-f442343050f4.md) · *ft*
 - [Who’ll buy all the Treasuries? You’ll buy all the Treasuries](b8baa645-e263-4bc7-b6c3-015e1ade883e.md) · *alphaville* (markets)
 - [Can you afford to retire early?](e537b9f8-078e-4fbf-b16a-e6580ea3f9d3.md) · *ft*
+- [‘Challengers’: Zendaya serves up tennis and sexual tension](f7838a63-3de6-4fea-96c3-5842cbbdff39.md) · *ft*
 - [Transcript: ‘Challengers’: Zendaya serves up tennis and sexual tension](88ad84c4-78c7-4e9c-adf1-94a96f6a57ce.md) · *ft*
 - [US High School Economics class: Soaring debt levels put policymakers in a tight spot](8fe546da-b49c-4664-bb52-6ea5f16984dc.md) · *ft*
 - [US High School Economics class: Music and sports fans told: brace for a summer of ticket scams](57945d9c-7fc1-4f5c-be27-c36580dfe713.md) · *ft*
 - [US High School Economics class: AI could kill off most call centres, says Tata Consultancy Services head](306e59c6-ae72-473e-81a2-3f41ced4438e.md) · *ft*
 - [How Belgium’s Socialists want to plug the EU’s spending gaps](1bb3c53f-76f6-4df9-b772-b3b5adc15881.md) · *ft*
+- [FTAV’s further reading](f066104d-9ae3-411f-92e5-06a25200c5b6.md) · *alphaville*
 - [Agustín Carstens: ‘the Basel regime has been very good for the banks’](36ae6198-9ee1-4144-96c1-039bd7e32893.md) · *unhedged* (markets)
 - [Conservatives battered in local elections as losses mount](115ae751-de12-43b3-9bb3-380ea9d510f2.md) · *ft*
 - [Société Générale defends risk controls after unauthorised trading incident](0e4e8ff3-ce15-4ffd-bff2-4eb1cca24caf.md) · *ft*
@@ -48,11 +52,14 @@
 - [Fashion designer Walé Adeyemi talks taste](d2780473-ad5c-4db4-a3d5-0adb345ae55d.md) · *ft*
 - [Yinka Ilori introduces the HTSI guest edit](4bd39f28-92ab-4fb3-8232-57f2c1372bf7.md) · *ft*
 - [Diageo appoints new finance chief following turbulent period](ceb5560d-0ffd-4f88-93a6-0f76a680403c.md) · *ft*
+- [Mike Ashley’s Frasers drops €50mn lawsuit against Morgan Stanley](4db92439-d852-4e47-9518-98bd9b8849ab.md) · *ft*
 - [Ask Shrimsley: what does ‘mansplaining’ mean these days?](7f9908a0-357a-4c65-93ad-a0ff40067837.md) · *ft*
 - [The mortgage reform that could unleash the next big US stimulus](1d287e0c-afda-46f0-9961-9da157b50101.md) · *ft*
 - [Yinka Ilori’s happy meals](40b87fd1-3968-47d2-8ded-ccbcbdfa7ca5.md) · *ft*
 - [Tremblant conversion marks growing hedge fund interest in ETFs](efc7c54f-7ec2-4831-b436-8437d65ba6f4.md) · *markets*
 - [FTAV’s Friday charts quiz (easy edition)](ca97fa50-f981-44f9-8248-a6f8988054a1.md) · *alphaville*
+- [Return to Palermo](f37bc774-46ef-4f6d-a6a7-bba72fe3b5b9.md) · *ft*
+- [How Aram changed our taste in furniture](50327477-6f7c-4b52-be2e-ef97ecde4661.md) · *ft*
 - [Craft comes out of the shadows](5e006d67-809b-49f8-8126-f9ed02a02c53.md) · *ft*
 - [City of London’s best kept secret needs serious work to shine](89649c83-28c6-48cc-b94b-495773d667ec.md) · *markets* (lex)
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](0841ef44-1de3-44a6-a65e-e80d292a6f9e.md) · *ft*
@@ -63,10 +70,12 @@
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](363e70ff-e0e4-4a3a-b985-c5d5026f7ac1.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](3d3a6d94-0072-4ebf-8c6a-84cbf67a86de.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](43b3f83f-1bea-43e5-be45-35e6399541fb.md) · *ft*
+- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](5145dabd-780f-4d1a-9109-01cf69391c4d.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](5c122044-9281-4aa7-a27c-ea9f936be205.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](971cd4cf-d169-4758-a748-fffb873139ee.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](c0ee9fa7-3aef-48b2-af3d-f4f2620e9cb4.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](e1da90df-ec14-4d9e-86e5-70de3731405d.md) · *ft*
+- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](f4bb5e90-6031-49d1-8dda-7b112e916281.md) · *ft*
 - [UK government’s climate action plan is unlawful, High Court rules](f57e608b-f230-44c9-97f8-44c5c60f3ccb.md) · *ft*
 - [Biting class satire in the films of Lindsay Anderson](b96b5df1-e44b-4db9-8ed9-3ef98ca0c60b.md) · *ft*
 - [The Great Divide by Cristina Henríquez — alienated in Panama](5e518480-cca2-4bb2-90af-7dec443cf65d.md) · *ft*
@@ -77,6 +86,7 @@
 - [Conservative Ben Houchen holds on as mayor in key Tees Valley race](48632986-26b4-431f-911b-7ff3f3777a7d.md) · *ft*
 - [The strange new economy of all-you-can-eat buffets](19a6216a-670a-4090-8136-534e4c9de0d5.md) · *ft*
 - [Lagardère: Anatomy of a French heir’s fall](253f0f2d-da4e-420c-960b-cea2699ed4ef.md) · *ft*
+- [FT Weekend Quiz solutions](e8ab4b96-1643-4a65-93f8-31974123f626.md) · *ft*
 - [Cryptofinance: Stablecoins encroach on shadow banking system](7494fae3-0809-4406-9193-75ae6d9a6630.md) · *markets*
 - [FT Weekend Quiz: Love Island, David Dinkins and Christopher Jones](1d37aa94-6af7-452e-ab1e-9e7831f3326d.md) · *ft*
 - [FT Weekend Magazine Crossword Number 689](6ee85a36-ed48-49c6-b550-3a8f90ec6366.md) · *ft*
@@ -96,6 +106,7 @@
 - [SEC shuts down Trump Media auditor over ‘massive fraud’](16947980-2da2-49f3-980c-401c80cb36a9.md) · *markets*
 - [Election special — local poll results roll in](82f1846f-fe10-41ae-9415-f21d1aad92c0.md) · *ft*
 - [OK maybe Trump Media’s auditor is really bad at a lot of things](103b3202-362d-4f06-b572-a88a1878f5c7.md) · *alphaville*
+- [FT North America Innovative Lawyers 2024 open for submissions](f52ee26e-aabd-49c2-adb9-e069075da6ea.md) · *ft*
 - [Serbia appoints two ministers under US sanctions for Russia ties](b59d6a12-13d9-4ded-8604-18fc70a786fe.md) · *ft*
 - [The Lex Newsletter: Chipping away at the AI stock boom](9f16ef75-dfd6-4ce3-be59-38a34a7dd6e9.md) · *lex* (technology)
 - [Shari Redstone, a media scion weighing the future of her ravaged empire](c619cf44-1f73-47b0-b9b7-f655a5a30013.md) · *ft*

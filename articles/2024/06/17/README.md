@@ -1,42 +1,104 @@
 # 2024-06-17
 
-38 articles · [June 2024](../README.md)
+100 articles · [June 2024](../README.md)
 
 - [Letter: Why central banks like to see FX reserves grow](2e78674c-7603-4d48-9f9a-dc60dd998322.md) · *ft*
+- [Letter: Forget Adam Smith, this is the new enlightenment](b926ff71-cd69-40dc-ba57-f26d52272674.md) · *ft*
+- [Letter: Rules on emissions data are only going to increase](c48b417a-117a-43ba-a1e1-d21adb9fa1a6.md) · *ft*
+- [Letter: Public and private markets differ for a reason](d4486041-fe34-4e1b-b5e2-5a80b54b989d.md) · *gillian-tett*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](08307c12-28ee-4a57-9c29-14351815556a.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](1a4dcba7-fce4-47cc-9039-090e169f162e.md) · *ft*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](1b20bcf9-f4a2-4c63-be4a-0a9ecdd3bacb.md) · *ft*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](234bb5c7-0c68-484b-8bca-a8c6531ab37b.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](2492baf7-d7f6-493c-ad5b-2925478cf032.md) · *ft*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](3b71ad2d-bc20-49b5-b655-bc1ed27ad75c.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](42a8ccd7-e4af-4a1c-b19a-ad6791ad94d0.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](4b4b0e4f-6e21-4346-a140-4850cff120cf.md) · *ft*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](5916c8c1-48f0-4d78-a296-a883b14e2134.md) · *ft*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](5db0e130-4e6b-4fcc-a42d-2e0af4af49cb.md) · *ft*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](6bd4a071-1c9c-4e15-9faa-36522165f67c.md) · *ft*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](a0d993ea-48fb-4839-8e51-281f0602bb62.md) · *equities*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](a2f467e8-ca13-4ae4-9fb3-075cdc615eb6.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](aa7f20ca-e06a-40f5-9d63-da7f64a42cdf.md) · *ft*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](ba53e3a1-4aa2-4613-910a-828f7868f96e.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](d0e8feea-e990-40d9-9276-4aefda7b6d44.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](db4b911e-beee-41c2-b176-64e8c0027848.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](e517c0c8-36f0-4ed0-af13-77e1fe838753.md) · *ft*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](f6e7c19d-8b1b-4064-b37d-121651f86bf3.md) · *ft*
+- [Best summer books of 2024: Science](7466ab59-c96f-420d-ba79-e349e75c3cd0.md) · *ft*
+- [Europe’s mutual funds continue to bleed heavily](ccd94c99-56a8-46c1-84f4-38e6149418ba.md) · *markets*
+- [Why markets like to see new political faces](8bb802d4-b380-4f5d-ad2e-946d91fbadaa.md) · *markets*
+- [The Weekly Show with Jon Stewart review — TV satirist gets deadly serious on new political podcast](5cee9319-3e32-4481-8fd4-a7593f5c58dd.md) · *ft*
+- [Ed Clark, Turner Contemporary review — high-energy action paintings from an abstract pioneer](5ce0bdbf-1596-4870-9cb9-8e006c661b8c.md) · *ft*
+- [Joe Biden ready to reopen US oil stockpile if petrol prices surge again](cd56c82b-2652-4eb8-8669-c78b17ebf1ff.md) · *markets*
+- [Jean-Luc Mélenchon: the French left’s divisive standard-bearer](3aa30c20-7fb7-4965-b2de-22d47d8740f0.md) · *ft*
+- [Pressure mounts on senior bankers as discontent in junior ranks simmers](7a97d7e1-c1ca-4952-add5-6bdcf0a4fa1c.md) · *ft*
+- [Crime becomes an election issue in Tory heartland of Surrey](b2e60482-7172-481e-a15a-c4c483b02cc1.md) · *ft*
+- [Consolidating copper miners could boost much-needed output, says industry boss](8a3218a0-f02b-44ba-a669-c211eb113dfb.md) · *markets*
 - [Transcript: Defence sector goes on a hiring spree](f5f23c73-2870-477a-b598-33302cb8164e.md) · *ft*
+- [How red tape is holding the US back](ad0e8b24-158a-4586-abbd-2f5ad146ed87.md) · *ft*
+- [How Saudi Arabia won back Biden](6c7cc4fc-a65a-47cf-b7a4-ed0762afea03.md) · *markets*
+- [Best summer books of 2024: Business](a54dc0d9-a65e-4930-ac8d-b96c23238f96.md) · *ft*
+- [A buyout gone wrong creates fireworks in the private credit market](5d1da427-d74f-427f-94e7-32aa4b169d75.md) · *markets*
 - [We need to rethink old age, with Martin Wolf](3aa829f0-2cc7-4344-b36b-41f0f7d5a25c.md) · *martin-wolf*
+- [Transcript: Are we in for a hard landing?](d29fae97-16bd-4a1e-b786-6ca466069984.md) · *ft*
+- [Asset Management: Janus Henderson’s tentative turnaround](7bfb4abe-e257-4333-971a-ff038338714d.md) · *ft*
+- [Navigating a top-heavy stock market](db08d94e-1c7c-438d-8c9f-20158652452a.md) · *unhedged* (markets, equities)
 - [FTAV’s further reading](e5f97e82-b1df-4f9e-be9a-4ef09a267c36.md) · *alphaville*
 - [UBS offers to repay 90% to clients hit by Greensill implosion](6d550cbf-37dd-476b-88e2-7ced4c8fb204.md) · *ft*
+- [Australia’s Betashares set to expand in Japan after Temasek takes stake](82c1c0c2-487d-4462-a78c-5897035ccb7d.md) · *markets*
+- [UK election updates from June 17: Reform UK launches manifesto](16b2e0ab-c35d-4ac7-9e3d-a5431b78558e.md) · *ft*
+- [UK election updates from June 17: Reform UK launches manifesto](22696167-78c5-4e1b-947c-f3ad9283b4dc.md) · *ft*
+- [UK election updates from June 17: Reform UK launches manifesto](41578e22-280a-4b5f-bcee-9229507b28b5.md) · *ft*
 - [UK election updates from June 17: Reform UK launches manifesto](46f8bf41-e0c3-4c47-85d5-716e1b838cd5.md) · *ft*
+- [UK election updates from June 17: Reform UK launches manifesto](6944e9f0-bf47-4276-af69-a1b1fa661fbd.md) · *ft*
 - [UK election updates from June 17: Reform UK launches manifesto](78109d06-a283-4a6b-90e7-aec5a83c767a.md) · *ft*
+- [UK election updates from June 17: Reform UK launches manifesto](7a407b36-021d-4972-8117-821e7ba7d1e5.md) · *ft*
+- [UK election updates from June 17: Reform UK launches manifesto](80ed7fe7-31cf-4173-989a-d9417bbcbfaf.md) · *ft*
+- [UK election updates from June 17: Reform UK launches manifesto](852c04fb-ed56-4b2f-b3d4-cc594c257c98.md) · *ft*
+- [UK election updates from June 17: Reform UK launches manifesto](b61f2351-df9c-4487-8c4f-b77e5d438065.md) · *ft*
+- [UK election updates from June 17: Reform UK launches manifesto](c0602e0b-1a0c-4574-960a-ecd5628a4d01.md) · *ft*
+- [Ukraine urges bondholders to accept markdown on more than $20bn of debt](5f77ce03-c584-432d-adc8-fb2211346be7.md) · *markets*
 - [Labour’s tax-and-spend commitments will hamper ‘change’ plans](e1f94c52-044d-4cfb-8ee1-1e9c4482920e.md) · *ft*
+- [Joe Biden to paint Donald Trump as ‘unhinged’ felon in $50mn ad campaign](d12fd134-eaaa-4492-9b09-bebc37665fe8.md) · *ft*
 - [And the FTAV chart quiz winner is…](f72de7b8-d685-4a84-9b5a-51d7b53f3ffa.md) · *alphaville*
+- [What are Chinese visitors to Hong Kong now buying? Insurance](beb4f664-909b-44ae-b8aa-fa7ffef21542.md) · *lex*
 - [Sudan is tumbling into the Somalia trap](89691d68-64a9-498c-abed-c9e8b4dca8a4.md) · *ft*
 - [The Labour party’s uncertain certainty dividend](ab43341f-be34-44aa-9b31-05f78548717d.md) · *alphaville*
 - [Best summer books of 2024: Thrillers](51f2b096-6aa7-4645-9352-0f8004e87614.md) · *ft*
+- [Canada’s long road ahead to a cleaner energy mix](6370154b-89f7-4e43-a1a9-37efe0c0e330.md) · *markets*
 - [Employees embrace WFH (work from hairdressers)](2efe08e1-7b2c-4de4-9e05-15244aba6e8b.md) · *ft*
+- [Swan Lake brings Busby Berkeley-like magic to the Royal Albert Hall — review](d31ad2d2-9f96-4614-aaff-8284ae7bc909.md) · *ft*
 - [From France to America, the far right is on the march](f83146fd-2dcf-44a0-a85c-a993757832ea.md) · *ft*
 - [Ex-Glencore employees set to face charges over Africa corruption](aa12893c-07c0-40dc-a92f-e691adee30ef.md) · *ft*
 - [ECB chief economist plays down need to intervene in French bond market](dba1a2bd-7fd5-4c0c-ab2a-56bcd2ac3f43.md) · *markets*
+- [Italian shipbuilder Fincantieri chair Claudio Graziano found dead](9ab96ded-9656-40b5-94c3-d1acd4fb5e74.md) · *ft*
+- [IMF warns of ‘profound concerns’ over rising inequality from AI](b238e630-93df-4a0c-80d0-fbfd2f13658f.md) · *technology*
+- [Chess: England’s old hands stay dominant as national contests near](12c83c39-b97c-4ac1-ab10-95400b80febb.md) · *ft*
 - [Dollar Tree needs to end its unhappy union with Family Dollar](b73f4370-eb3c-456f-83e9-d0ce216af1b8.md) · *lex*
+- [London drags down UK productivity](3a43ae4d-80af-4498-9bdb-8621df63a434.md) · *ft*
+- [Nigel Farage’s Reform pledges £88bn in ‘radical’ tax cuts](3ba2547f-b3c2-4d13-be9e-cf35acce631d.md) · *ft*
+- [Business books: what to read this month](320a3b66-1dc7-444c-955d-1e9e1d11b883.md) · *ft*
+- [Stop debating carbon markets and start building them](9db0dafe-73cf-4458-b086-534bad4ed8b1.md) · *ft*
 - [Milan stock exchange workers set to strike over Euronext’s ‘divestments’](427b9864-a0d7-4eff-bd59-4ecb49fc1653.md) · *equities*
 - [The fantasy economics of France’s far right and left](90f12e3a-afff-4d85-87ba-f93d2539e2b8.md) · *ft-view*
 - [Trafigura pays $55mn US fine in case alleging market abuse](d30f7715-0c8a-42fa-a492-4c64800c55bc.md) · *markets*
 - [Longtime New Jersey political boss indicted on racketeering charges](2c18e63e-d5e0-4043-a867-059b7005987c.md) · *ft*
 - [French businesses court Marine Le Pen after taking fright at left’s policies](e28f9753-1770-4c8c-91d8-e7bb7ed44feb.md) · *ft*
+- [FirstFT: Apple retreats from financial services](59663626-2ec4-42ab-92f2-801f3fbb4e8e.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](0f372713-c2f7-478c-92ec-6c737caa020e.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](2715c286-966e-48ee-bb11-044f353377e9.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](2ab99adb-44fd-4b7d-9d6f-5f74ca15f7f9.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](3ed38aff-275a-4eb0-a31a-caa36e57080e.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](72c56202-ced5-4997-ac6d-5fd21315aa62.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](7af72d6f-9af8-4035-b1ce-1c4f3f06d627.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](7d645a36-b533-4832-8f5e-6c602d3cb28c.md) · *ft*
 - [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](83959f66-35c1-4d2e-9eaa-3b0927956da6.md) · *ft*
 - [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](f43b37af-bc56-4946-8808-cb1b7ca2c141.md) · *ft*
 - [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](f842ba43-3112-4368-ad23-6499fb7621e2.md) · *ft*
 - [FT Crossword: Number 17,765](2dfbaf30-baf1-408b-a507-a07357790696.md) · *ft*
 - [Designer destination: The Tokyo Edition, Ginza](7f5ea8c6-9a28-4686-be9f-2a3c35749e62.md) · *ft*
 - [And . . . relax: laid-back luxury at Tokyo’s Trunk(Hotel) Yoyogi Park](5aef913d-e2de-4b1d-b625-edca0f1a2390.md) · *ft*
+- [‘Like flying over Tokyo in a private jet’: Bulgari Hotels lands in Japan](db5802a6-6701-46f7-8036-1897d33370ef.md) · *ft*
+- [The bullish case for TSMC](95dd3eee-4783-4f6d-b317-ad9a50dd871a.md) · *technology*
+- [Labour clean energy plan undermined by inadequate funds, says think-tank](c1fc8870-dae1-4ccf-b262-3cfd3fca70d3.md) · *ft*

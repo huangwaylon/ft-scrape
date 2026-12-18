@@ -1,6 +1,6 @@
 # 2024-04-12
 
-135 articles · [April 2024](../README.md)
+136 articles · [April 2024](../README.md)
 
 - [Letter: Green jobs are key to unlocking prosperity](eb464e33-0887-4adb-a145-5840cd2722d9.md) · *ft*
 - [Letter: Harvest the low-hanging fruit to ease housing crisis](e7332fac-5675-4147-84f4-9878a8b4e5ee.md) · *ft*
@@ -94,6 +94,7 @@
 - [Vibraphonist Joel Ross raises the roof with Good Vibes at Vortex Jazz Club, London — review](7f8ab362-4bae-414f-816b-ce34e9cd835a.md) · *ft*
 - [Behold, the Basquiat bond](e846c5c7-0bee-4c37-ba69-14f57b91dad4.md) · *alphaville*
 - [Ex-MoD employee sentenced to 30 months in UK prison in Saudi corruption case](cdab71f0-e74b-4a4c-9636-4ec607b9d983.md) · *ft*
+- [What I’ve learnt from two decades eating in Paris](0e600c68-f873-47d0-ab0c-904a90505e71.md) · *ft*
 - [The challenges facing Tesco veteran Jason Tarry at John Lewis](f8316c21-d60e-4625-b985-94a9b1a53b0c.md) · *ft*
 - [How to make trains run on time](2d611a05-76f9-4f3d-b252-23f97ac6ffed.md) · *ft-view*
 - [Fears over coffee shortages send prices soaring to new highs](ba65e510-941e-4cdc-ba60-52b4b4c8d0a0.md) · *markets*

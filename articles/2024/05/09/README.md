@@ -1,7 +1,8 @@
 # 2024-05-09
 
-129 articles · [May 2024](../README.md)
+142 articles · [May 2024](../README.md)
 
+- [Letter: A 99-year-old recalls when the UK customer was king](8a8aec9b-e9b6-44da-92bb-1bdd0a0510c1.md) · *ft*
 - [How India’s navy changed tack](466e65a9-6aca-45ec-9e1e-ab53427de96f.md) · *ft*
 - [Letter: Let Africa’s smallholders join climate conversation](bb9bf810-634b-44ff-b368-7449ad522550.md) · *ft*
 - [Letter: EU had no room to give Cameron a break on Brexit](ecb214ff-f7f4-40f3-9530-c3587fe51bc2.md) · *ft*
@@ -10,6 +11,7 @@
 - [China’s BYD and Neta target Indonesia market with EV investments](ea5985a7-ecc0-41fe-bf7e-6493b1bdec33.md) · *ft*
 - [Private equity targets India’s healthcare sector with record investments](335558f1-bdb3-4f38-ab31-2c447a9500c7.md) · *markets*
 - [Air India Express cancels flights for second day after crew stage mass sick leave](bdaf2146-6eae-4619-af79-e766b05b1ff0.md) · *ft*
+- [Too scared to quit? An agency will do that for you](5c4c2a3e-5c6c-4461-8e08-2f51b0879923.md) · *ft*
 - [China’s trade returns to growth on back of AI equipment imports](08856a7f-fce8-40ae-8ae2-3beef3117224.md) · *technology*
 - [MPs in push to decriminalise abortion in England and Wales](4135e2ae-330c-471a-bb08-a80d69524773.md) · *ft*
 - [Why Britain’s defence industry may regret Brexit](836bc033-ae01-4ed4-911c-eac9aba25fff.md) · *ft*
@@ -19,11 +21,13 @@
 - [We don’t need an AI manifesto — we need a constitution](b16fab3e-7f19-49ab-9bbb-9bfeccbaf063.md) · *technology*
 - [French centre-left pins its hopes on ‘Glucksmania’](6276f6ac-184f-4d1b-a03e-f66760694d91.md) · *ft*
 - [Can I claim a bigger stake in the family business than I have inherited?](3a54a269-a4f1-4d2f-986c-2de977fef0a5.md) · *ft*
+- [Congo’s ‘forgotten’ war becomes a fight for survival](495ee17e-aa2f-4674-b56f-a4dbae161d87.md) · *ft*
 - [Kazakh oligarch Timur Kulibayev sells Mayfair mansion for £35mn](74ff0c74-e16c-4973-ad51-f09de36975d9.md) · *ft*
 - [Europe’s new anti-subsidy weapon is powerful but hard to control](db880189-6556-427d-9c80-b4af3c8917d2.md) · *ft*
 - [Harvest partnership to bring HK-listed crypto ETFs to Singapore](81470acd-17d7-4232-990b-8d1a50a480f7.md) · *markets*
 - [South Africa ponders ‘corporate sunset’ for Anglo American](bd2ec02b-9713-4a80-a404-df7ae745319f.md) · *markets*
 - [Big Oil boomed under Biden. So why does it hate him?](d64b1fc1-59b6-4fbd-8a88-8d786e4df474.md) · *markets*
+- [Europe must close productivity gap with US to lift growth, says Riksbank chief](4511e82f-99a9-4c6a-baa3-59a0643bf7f5.md) · *ft*
 - [UAE’s al-Jaber invites business chiefs to climate talks on eve of COP29](95a9f4cf-ee57-4107-b585-bff9c5d1f2b1.md) · *markets*
 - [Silver Lake raises record fund for ‘bigger bets’](30ad77b1-829f-419f-8db1-75a4197b3da9.md) · *markets*
 - [An insider’s guide to Biarritz](c6fbc077-c972-435c-bf13-55656f1b607e.md) · *ft*
@@ -36,6 +40,7 @@
 - [The increasingly blurred lines between banks and NBFIs](ba747d0f-084d-411e-949e-8567e7168678.md) · *alphaville* (markets)
 - [FTAV’s further reading](30e57962-7261-489b-b793-3f6bc8c645e5.md) · *alphaville*
 - [How to worry about markets](4e2ca2bd-2f54-499d-87ce-1edd50047743.md) · *unhedged* (markets)
+- [Why investors should exercise restraint on debt](98b5af18-c0cc-4ff2-9a55-be510d92790f.md) · *markets*
 - [BBVA launches hostile bid for Sabadell](a35acf33-79d7-4426-9649-726b407000a2.md) · *ft*
 - [Bodkin, Netflix TV review — true-crime podcasters search for mystery in an Irish coastal town](440c6cf8-a114-466c-b821-92d54f13f94c.md) · *ft*
 - [North Macedonia’s rightwing party sweeps to power in setback for EU talks](be5f0279-067d-4e3a-a66c-dde00923482e.md) · *ft*
@@ -72,9 +77,12 @@
 - [Made in England: The Films of Powell and Pressburger film review — Martin Scorsese presents a love letter to two visionaries](88c6a37f-49eb-404c-a15e-1900b89d2cd8.md) · *ft*
 - [La Chimera film review — a mischievous tale of Tuscan tomb raiders](caec6bfa-04b9-4c02-bc23-fb22f1f772fd.md) · *ft*
 - [Anglo American needs to switch on its defence against BHP](94169fe8-3803-4deb-a05c-93db841d44f6.md) · *lex*
+- [The First Cold War — when Russia and Britain were at odds](6676284a-7d68-43d8-bfd3-ed0157a99a24.md) · *ft*
+- [Shipbuilder Fincantieri strikes underwater defence deal](9504041f-eef3-4be9-a211-bcd5aabdf7a6.md) · *ft*
 - [The great American innovation engine is firing again](0d39e8f0-38ba-40aa-8ec8-d04e82afb690.md) · *technology*
 - [Gulf Waitrose brand operator Spinneys jumps on first day of Dubai trading](a0a7f1d6-38ae-4372-8993-665cab26dfa4.md) · *markets*
 - [‘This is like a crucible’: spectre of 1968 looms over US campus protests](dfd8e38f-7076-4312-b173-6c2483c2534d.md) · *ft*
+- [Eurovision’s unity message tested by backlash over Israel](97a5c7c4-3596-44ed-9eca-1213cfbcc118.md) · *ft*
 - [Terrestrial TV in UK threatened by online shift, say broadcasters](0bb4f0a2-c31d-4479-b268-b84dc88fc341.md) · *technology*
 - [Trump lawyer accuses Stormy Daniels of profiting off sex claims](7004bd07-212a-463f-be37-dd0c777890f1.md) · *ft*
 - [FirstFT quiz: the week in news](e3d3af48-f997-4758-8c2b-9805124599fd.md) · *ft*
@@ -82,6 +90,7 @@
 - [Live special: Who will win the UK general election?](4dbe8c8b-92ee-47d9-be36-f75d84ba8849.md) · *ft*
 - [Minouche Shafik: universities must engage in serious soul searching on protests](18432ba2-d1f7-4661-99c8-6fd9d064b7ea.md) · *ft*
 - [These lollipops really suck](1f2ccf47-6ecf-47bd-8200-53db48c51039.md) · *ft*
+- [A redemptive moment for EU-UK relations](83f5e07f-7cfa-4a2e-a74a-fff3f16142df.md) · *ft*
 - [Supplier to Boeing and Airbus warns against break-up of Northern Ireland facility](b7f54203-661b-4698-b6b2-01db4271dacc.md) · *ft*
 - [Bailey raises prospect of June rate cut provided data reassures on inflation](ddcc8013-543c-4237-873d-69e3b6780884.md) · *ft*
 - [Are the Bank of England’s external rate-setters pointless?](72d3b94c-d0af-4902-87cc-dad90fb8429f.md) · *alphaville*
@@ -95,6 +104,7 @@
 - [Activist wins three board seats at US railroad Norfolk Southern but fails to oust CEO](e5daf24a-c18f-4f90-b507-b70fc8632676.md) · *ft*
 - [Anglo American’s South Africa investors open to improved BHP bid](4485898b-7c3d-43ad-8752-fee62a4b47f7.md) · *ft*
 - [China tech is seeking growth in the Middle East](ca7d4bcb-1bd0-4fc8-894b-661e300ca915.md) · *lex* (technology)
+- [Transcript: Live special — Who will win the UK general election?](82bee7c6-cc09-4f23-9186-4564eaa1f97f.md) · *ft*
 - [Nadhim Zahawi’s lawyer at risk of sanction over alleged use of ‘Slapp’](aa538de1-525d-4d12-b64a-b0b8e05ce0a7.md) · *ft*
 - [FirstFT: Donors favour Marco Rubio to be Trump’s running mate](534ceb08-a563-4235-9454-2b2b676883f3.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](040ce5e5-caa0-4a78-9a83-aa09df810b80.md) · *ft*
@@ -118,12 +128,15 @@
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](b1b29f29-2145-475b-9d9f-5b434205603a.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](bbf6e5e4-347f-422d-87da-c152ee98a384.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](bce107ec-d607-4773-8c21-8b3274e64841.md) · *ft*
+- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](c039508d-1877-4b2c-8c6e-148098cafc3a.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](c51a922f-4fad-48fe-8f36-8e8e1d194feb.md) · *ft*
+- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](d40ba7fa-df7e-45b2-8742-04080407aba7.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](d8ec3955-d45f-435a-912a-5d12bb556a5b.md) · *equities*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](dc2df7ad-295b-4f0a-8b71-df89ca9c1e48.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](de8b52d6-4b31-464f-b118-56e4e0bf9816.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](e15ef8d7-26c7-4618-9d9b-3e0d5c6f20d7.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](e17a0ad3-24fe-4fd3-8323-23c970df277f.md) · *ft*
+- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](e2f85e1e-39fe-40b3-9281-6fd4847e7544.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](e5464c85-a8a1-4437-88f8-109d630b7b87.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](ed9d1085-fb62-4d1b-80eb-2f50674acfa9.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](fa87af23-959e-4e4b-8b1c-40f3ebe5f8de.md) · *ft*

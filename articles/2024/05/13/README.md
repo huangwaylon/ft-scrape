@@ -1,6 +1,6 @@
 # 2024-05-13
 
-187 articles · [May 2024](../README.md)
+192 articles · [May 2024](../README.md)
 
 - [Letter: Let’s try net zero approach to all our chronic problems](c265dfa9-4d71-44d0-aa08-4c0e79a2a763.md) · *ft*
 - [Letter: Charging ahead on electric vehicle trip round Japan](9ebac6f4-f488-48f2-ba3e-0a0aadad4676.md) · *ft*
@@ -36,6 +36,7 @@
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](a708a257-271e-408f-9499-86e6165c4231.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](a75d64cc-9065-42ad-a64e-cfedabaa583f.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](b66ceee3-d91f-4aba-97f1-e38613ad3dc3.md) · *ft*
+- [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](baa87b11-4e07-4b60-a98a-108d9ebdd62b.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](bd708995-1768-4ad4-ae3a-2ee629d311ab.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](dc83c5af-3039-46f6-aca1-832bc2a9f8cb.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](dd33533c-ec49-4f29-a578-1e19aa4ef8a9.md) · *ft*
@@ -67,6 +68,7 @@
 - [FT-Michigan Ross poll: Biden’s election hopes fall as prices rise again](ee56a06d-c734-4fec-96fe-c53db3131255.md) · *ft*
 - [The greatest breakfasts in the world](c7a9e55d-aea1-4e64-8b1e-fe3d214da23c.md) · *ft*
 - [Increased longevity will bring profound social change](a8f33209-3507-4364-98be-61b3bb464fbb.md) · *martin-wolf*
+- [Transcript: Rishi Sunak tries to rally Conservatives](afe17dfe-b1ca-4ac4-9d8f-483d466dcaaf.md) · *ft*
 - [Nigeria returns to ‘orthodox policy’, says new central bank governor](16742f9e-c27e-4fb9-bd9b-b88f76869629.md) · *markets*
 - [China targets tropical Hainan for world’s biggest duty-free area](8433ac67-1ea9-42ee-b418-c1ca8bb27447.md) · *ft*
 - [Politics class: Are Labour and the Conservatives adopting ‘Heevesian’ economics?](800366cc-537d-4497-8f75-1fc62d70a2d2.md) · *ft*
@@ -97,6 +99,7 @@
 - [Takeda Pharmaceuticals reaches $2bn deal to develop Alzheimer’s vaccine](a7cb45a5-c2d7-4d7f-81f4-e4922d79b6c7.md) · *ft*
 - [Three men in UK court accused of assisting Hong Kong intelligence service](a1b7ad3b-4617-4eae-89de-35c3a120d04e.md) · *ft*
 - [US is skulking behind EV tariff walls](c23932c2-86c9-459a-a564-00578e590c80.md) · *ft*
+- [Israel battles resurgent Hamas in northern Gaza](9fb2b735-0d8b-4363-b7a4-af28d2698c3e.md) · *ft*
 - [Anglo American rejects improved £34bn offer from BHP](22fa5904-a46c-4f2b-83d4-209b0061b8e5.md) · *ft*
 - [Sunak claims UK will be less safe under Labour in pre-election speech](4e323697-5da9-406c-a48e-956c27e8ea88.md) · *ft*
 - [Platinum market headed for ‘substantial’ supply shortfall, says industry body](7162c5a3-8bfa-4c2b-9cc3-6a0a4b6254af.md) · *markets*
@@ -165,9 +168,11 @@
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](b6dbf114-d549-459d-8fcd-83df535c48e3.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](b7e3ed7a-307d-490c-9911-177a90309151.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](ba4647e1-4d40-471c-b79d-8df32b784581.md) · *ft*
+- [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](bc97f9c3-cc0a-41b7-88ac-920a78ffd11a.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](bd2e5328-3bd6-4f80-bad8-ee1107b525bb.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](c12ee872-4152-4c87-846b-8832afec81d4.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](c171a7fc-ee93-4c2a-b12b-f4d157d3771b.md) · *ft*
+- [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](c6872fa8-4ec1-48ff-95af-78745915a21d.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](c795dfde-36d9-4dda-89dd-c03fda84e8d3.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](c9d5273f-7754-4183-b8ff-a5d803adfabc.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](ca14ed22-96c8-4cf6-8d62-24844fc52f7c.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-05-21
 
-124 articles · [May 2024](../README.md)
+153 articles · [May 2024](../README.md)
 
 - [Scarlett Johansson hits out at ‘eerily similar’ OpenAI chatbot voice](10416e10-3462-45c5-8a8f-c684983b179d.md) · *technology*
 - [The writers who put their money where their mouth is](baf5cc02-5bc0-4d5e-acf2-7d406c55a447.md) · *ft*
@@ -14,13 +14,16 @@
 - [Discord over happiness use of happiness metrics to steer policy](4989fb39-841d-40c9-803e-075ff53a1806.md) · *ft*
 - [Link between wellbeing and productivity is made ‘clear’](0c12fc4d-4aa5-43ec-a68d-dbbee08f8762.md) · *ft*
 - [Companies reap bigger dividends from happier staff](044fc5f3-e4b4-4b0d-9849-939d8c4f73da.md) · *technology*
+- [Nearly 4,000 convicted of Covid rule breaches in England since curbs ended](84dad3e3-cbe2-4dcb-a318-3456d9d64e3e.md) · *ft*
 - [Ursula von der Leyen backs EU budget links to economic reforms](8de55955-502b-46cd-856d-d8b7498b2436.md) · *ft*
 - [Table for Two — Amor Towles has fun with the follies of American life](7c9554bc-b99e-495a-bcf8-8aea8c25f667.md) · *ft*
 - [Top dealmaker set to leave law firm Skadden Arps as talent war escalates](e71679e6-af19-40af-9640-5b41c1e65e20.md) · *ft*
 - [Activist investor builds stake in Reckitt after baby formula verdict](cd039da0-98cb-4472-bcee-b8f7f42ac2d5.md) · *ft*
+- [Transcript: ICC weighs stepping into Gaza conflict](8e693c54-7a8a-486b-bf8b-d81f38c65bd8.md) · *ft*
 - [Malaria vaccine makers call for more orders to drive down costs](0f19c56f-69ab-4898-9f7e-c6dcb7c34a95.md) · *ft*
 - [Employers re-examine wellbeing strategies](e163bd4d-65ba-49b6-af12-a8cb6e111981.md) · *ft*
 - [Ask a Stylist: smart shoes for warmer weather](8685803c-c3a7-42b8-85a4-43c469a020d4.md) · *ft*
+- [Public to be liable for Teesworks contamination under proposed deal](7b915bc2-7c29-4c20-94aa-f2cba2d9d6b1.md) · *ft*
 - [Student visa curbs are ‘blunt instrument’, warns St Andrews vice-chancellor](40ecccdf-e617-4aa4-82e0-16eb2283dba9.md) · *ft*
 - [Mexico’s drug cartels are thriving](fe04c6ed-73f8-4e17-852b-ce16fd6c3515.md) · *ft*
 - [Why are junior ‘magic circle’ lawyers making £150,000?](988cd388-1cf5-400f-8be0-3dcb258a8623.md) · *ft*
@@ -33,20 +36,25 @@
 - [The Five-Minute Investor from Money Clinic: What’s a bull market?](b3b140ea-d2ec-4787-a8ae-273556a168fe.md) · *ft*
 - [ICC’s move against Benjamin Netanyahu puts Joe Biden in diplomatic and political bind](6b890501-5e0d-43bd-b649-5c0de810a66b.md) · *ft*
 - [Transcript: The Five-Minute Investor from Money Clinic — What’s a bull market?](841de9fe-931c-4264-8a12-ae0855ff4fab.md) · *ft*
+- [Transcript: China’s race to tech supremacy — Driving into Europe](3e80eb1f-e3f1-4646-a3e0-a0ecb9ff9c90.md) · *ft*
 - [FTAV’s further reading](f6da903a-86e5-4a9b-8038-2b12e5e3e753.md) · *alphaville*
 - [UK grocery inflation falls to ‘more normal levels’, sector data shows](0a81fe79-4fec-4e2b-91e9-d6da3e0c99e1.md) · *ft*
+- [Mastercard and Visa face crackdown by UK watchdog on merchant fees](e3e6a1d6-f412-4ee7-95af-be95db2c0c37.md) · *markets*
 - [AstraZeneca to build Chinese supply chain as US-Sino tensions increase](e54ac617-9869-4ba2-8933-8cc91942044e.md) · *ft*
 - [JPMorgan faces an enviable dilemma](cd28d9c2-3a68-43de-8891-dd9548e55736.md) · *markets* (equities, lex)
 - [US commercial real estate a year after the SVBacle](a0f3e28f-aa1c-44ed-8f82-f0028a399c43.md) · *alphaville*
 - [Samsung replaces semiconductor chief as it chases AI chip rivals](75482e5d-a3d5-408b-9430-0af27fa25eba.md) · *technology*
 - [An anatomy of Liberal Democrats’ contested strategy](99bd7562-c444-4aeb-a1fa-2c6352136095.md) · *ft*
+- [Take part in our survey: Best UK Employers 2025](38b570ea-8bdf-4048-9f21-de3c73d511d6.md) · *ft*
 - [EU split over ICC’s Israel and Hamas arrest warrants bid](f67e0417-f321-4e1f-bc74-fb8805911455.md) · *ft*
 - [Starmer must recognise that great nations need not be great powers](59d833c3-c449-4387-8bf0-8054262d0f7e.md) · *ft*
 - [Janet Yellen urges Europe to join US in Chinese exports crackdown](a7a4c1b2-f6b4-4853-a3b6-790150ff637e.md) · *ft*
 - [Iran begins funeral procession for president after helicopter crash](f723a96c-c0bd-4daf-9ba9-f3c7cf44387d.md) · *ft*
 - [AI data labelling start-up Scale valuation doubles to $14bn](cf4918c5-071c-42dc-b053-d45f2e1809e1.md) · *technology*
 - [How Edelweiss reinvented the piano for the 21st century](a2f6b15d-940c-42f2-9d32-0781fa521624.md) · *ft*
+- [Nine arrested in Russia-backed sabotage plot, says Polish PM](d6fd3c35-080d-498a-8450-1d7849344c9b.md) · *ft*
 - [IMF warns Jeremy Hunt against UK tax cuts as it flags £30bn funding gap](05ca8d33-d8e0-40a7-a897-326958298014.md) · *ft*
+- [Italian taxi drivers’ strike raises pressure on Giorgia Meloni government](e809e1cc-3ec5-4c75-be78-3b4870376ebe.md) · *ft*
 - [One dead and dozens injured after London to Singapore flight hit by turbulence](7a8d87b5-45d6-4f29-8eff-cfa2da67bc2f.md) · *ft*
 - [Mining industry sceptical of EU joint purchasing plan for critical minerals](26f25251-0d6b-4a0a-a7b5-2d515242b0f3.md) · *markets*
 - [Climate change criminal claim targets TotalEnergies and investors](5e86e8ef-7a66-41f4-be83-afc78ead2219.md) · *ft*
@@ -62,14 +70,17 @@
 - [Gold rally leaves wealth managers wondering if price is still right](74f37c5a-dbc8-426f-a40c-944ab7121e49.md) · *ft*
 - [Biden donors split over US response to Israel-Hamas war](27b718bb-b477-4b9a-9a33-814df21fda58.md) · *ft*
 - [AI plus Big Data means a European real estate frenzy](84964470-a32d-4c2f-b919-f3fb1121ee8b.md) · *lex* (technology)
+- [Spain permanently recalls Argentina envoy after Javier Milei remarks](3dfaea14-13bf-4532-88ce-8c70331af28d.md) · *ft*
 - [Labour faces series of crises if elected, internal dossier warns](b95976ff-d861-4baf-a168-fd262b4e2f95.md) · *ft*
 - [Emmanuel Macron rushes to riot-hit French territory of New Caledonia](524709df-e976-40b4-9476-3c1feab26430.md) · *ft*
 - [Netanyahu and Khamenei find themselves in a tightening vice](0fed1d8e-e222-48a1-9fe5-36e68512666a.md) · *ft*
 - [Europeans at risk from tropical illnesses due to climate change](b973c8b9-2d5c-48e2-9576-d5dbb55b178b.md) · *ft*
+- [Bottega Veneta’s Venetian palazzo of dreams](1d469c3b-8bbe-4ab7-8241-955f9f201329.md) · *ft*
 - [Donald Trump will not take the stand as ‘hush money’ trial enters end stage](138f27f5-7936-49fb-8b39-5acc0a4f19c2.md) · *ft*
 - [How does the UK’s infected blood scandal compare with other countries?](5bb83877-684e-4b6a-9b32-0f0be7696fdc.md) · *ft*
 - [Shell investors back oil major’s move to weaken climate targets](df0190ce-3b73-485c-abc7-d0add5a944ff.md) · *markets*
 - [Microsoft enhances ‘Copilot’ in race with Google to create AI-powered assistants](5f17043b-8456-478c-aea1-0aacce71197b.md) · *technology*
+- [Is hydrogen the eco future of superyachting?](d62b08a8-bc84-448c-bfa7-12cd361faf5b.md) · *ft*
 - [Chanel to increase investment in retail sites as brands vie for key locations](507bb7b3-6ab0-4017-824b-ec2899df6788.md) · *ft*
 - [Fed governors waiting on data reassurance before cutting rates](1e74d73d-8607-41ca-9b17-e4017dac90df.md) · *ft*
 - [The truth about the confidence pay penalty](1e8a8908-5462-40cf-bf9f-3c12eb2c0c30.md) · *ft*
@@ -86,15 +97,26 @@
 - [The cocoa boom](bc5ba9e3-2a28-4ccd-9add-c6d987fa07ff.md) · *ft*
 - [Bank of England governor predicts ‘quite a drop’ in UK inflation in April figure](de7b9636-b9be-4b26-bd69-f731bff0cb9d.md) · *ft*
 - [Mauricio Pochettino exits Chelsea Football Club](2a08385b-7134-4b04-b6d2-0878330ab68c.md) · *ft*
+- [Transcript: The cocoa boom](7dec664d-32dc-456a-950c-fa3b92f6fadb.md) · *ft*
 - [FirstFT: Adani suspected of fraud by selling low-grade coal as high-value fuel](80be4d26-2210-4122-bd42-267aaa55c17c.md) · *ft*
 - [How to give honest feedback (even when it’s difficult)](4f221c07-b0a0-41da-9c03-301935af2cac.md) · *ft*
 - [Former UK soldier charged with spying for Hong Kong found dead](10e825ef-43fd-4ea6-841b-26aefcf7d703.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](0118e726-5c3f-49e9-aeb5-2af1424f1df4.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](03dfd916-0a8e-4bbc-9551-0069b961fd3d.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](159f4a3b-7865-4069-aa2a-b7115f259f4e.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](1962f178-de91-4089-95e4-40bd451898ff.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](1b545e5c-30f8-4cf2-80b5-14445e0eca74.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](1bcf12d2-7753-4110-8b03-d1ea268bbe66.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](227de954-6afc-4d1d-9e41-76ab1ec0805b.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](244b7ce0-3538-4450-9503-c3b74c09e41e.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](24b2dca4-12f9-4d31-ac8d-3cdebf2c162e.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](2538ceae-6606-4993-a5ee-51172ddb8c57.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](2c2a5d9d-ebec-49d2-9bb1-0340f017659f.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](30b5f03b-ad4a-454a-8588-27fcd04cf11f.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](3afb7edb-fe50-4811-bb68-0a04913be6c5.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](3ec5eb66-ec2b-4ac8-92b6-cadb4a18a815.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](44f1da19-00d2-4f4b-a901-86298dfed13f.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](53c4a522-4563-4a70-b356-1dc4ea847bfa.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](5b410d5b-a90d-46dd-b00d-0325dbf5361b.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](625e9253-2691-4772-bc94-f8dc92aa65dd.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](682e936c-46ae-49f5-a928-ceb6a449ec52.md) · *ft*
@@ -113,16 +135,23 @@
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](b8d071a7-2e54-4717-a0ff-ca7a03e42e21.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](beb01cac-b235-4862-8c61-00108e64a25b.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](c6dcded1-00c5-4924-98a2-4dcb45735a76.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](c7c058c4-1af8-4447-bd9d-74f033255e1e.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](cc83b5a0-c645-4a54-bbd8-4f0c93fc3308.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](cfb9db52-1e06-4c0d-8d65-c9be0d68653a.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](d1e60634-dfd8-4c19-b546-fad7c16b5b91.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](d1e669cd-49dd-42ea-8501-c3d4873d9b4e.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](d8df47a3-d567-4a7d-92ae-7172695733f0.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](db88918d-58df-4d52-bb8f-fdd5a328db96.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](dbe3e3f8-eb6a-4cb2-9f3c-04ce4d79d2df.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](e2102fbc-c542-4312-956c-03ceac5155c3.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](e64a8af2-9a14-4485-ba44-f6592826d920.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](e8ef9713-1318-41dd-927f-669274baff1c.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](ef9d969e-96fa-4df9-b819-51826860bf64.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](f0d7c3b2-bab7-40fe-80fa-05be946b19f0.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](f0e1f44b-6d48-4c38-bdf0-1b45f61dd854.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](f30899de-6d54-41e1-b1c2-eb27352b232f.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](f83149d4-13aa-444f-ba64-d314732a70dd.md) · *ft*
 - [FT Crossword: Number 17,741](08e66092-66ae-4d81-93cd-86dd52c78e82.md) · *ft*
+- [Heavy storms and prolonged rainfall on the rise in UK and Ireland, study shows](4c3938b7-2ff2-40bd-8167-03403606931c.md) · *ft*
 - [Adani suspected of fraud by selling low-grade coal as high-value fuel](7451f2de-91fa-49f3-acb3-e83ab5c00eff.md) · *ft*
 - [US and Saudi Arabia close to defence and civil nuclear deal](1e98c483-415b-4026-9015-570bd5a62566.md) · *ft*

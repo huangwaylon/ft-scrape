@@ -1,25 +1,29 @@
 # 2024-04-16
 
-156 articles · [April 2024](../README.md)
+163 articles · [April 2024](../README.md)
 
 - [Letter: Starmer and Reeves not ‘winging it’ like the Tories](248c4885-7007-4056-a02d-59f30c50ea81.md) · *ft*
 - [Letter: FDIC has a short memory](11d3b41b-1c7c-4097-9845-34a92f8ab1c3.md) · *ft*
 - [Letter: India eyes China’s mantle as Asia’s big economy](48856997-4b46-4561-8eb1-46ee124e5383.md) · *ft*
+- [Letter: Heath’s quip should cool Latin America’s hotheads](64650549-36ca-4a80-ba8f-c155b94d30b7.md) · *ft*
 - [Letter: UK non-dom change will drive the rich away](4788b507-be9b-4aab-9fbc-3866b51ff5dc.md) · *ft*
 - [Trump hush money trial begins in New York](4e43a103-68cc-4d8a-b1ce-ba91009e451f.md) · *ft*
 - [US Speaker Mike Johnson says House will vote on Ukraine and Israel aid this week](8ca3ba57-328d-4f01-9ea9-c24653cd3f83.md) · *ft*
 - [China’s bubble tea brands look to create a stir overseas](7cd22551-22cb-4777-8d4d-e79be48f143d.md) · *ft*
 - [Manufacturers need to face up to new wave of Chinese competition](9feb754c-d1c1-4b3b-8e4a-c09c240d1179.md) · *ft*
 - [China’s economic growth hits 5.3%](211467a7-5f5f-4cc7-b6fd-cd4a34eb582e.md) · *ft*
+- [UK ‘pothole crisis’ threatens Conservative party ahead of local elections](3b860260-6b82-4fa7-a1d4-4ef79bb0af1a.md) · *ft*
 - [Business school teaching case study: can green hydrogen’s potential be realised?](c6dbcc6c-cc25-404e-b887-253f10ec2d6b.md) · *ft*
 - [Victoria Beckham: the business of beauty](2e6dd99a-145b-4dd6-b390-f176f03ff11e.md) · *ft*
 - [Taiwan asset managers report 28% rise in ETF fee income in 2023](fbefdd4c-424a-47af-964c-879136f59b64.md) · *markets*
 - [Demand for Egyptian debt surges after $55bn bailout and investment package](dda039b4-a57e-4714-98a9-14bbb85bca51.md) · *markets*
 - [The US and Europe need a strategy for the geopolitical contest over AI](95a4bd15-ed9b-4f06-a6be-a64ad0541c18.md) · *technology*
 - [Transcript: CVC hopes third time’s the charm](98c09a4f-cd6a-4ec9-8add-97f9f36eec40.md) · *ft*
+- [Raiffeisen Bank trumpets Russia growth plans in dozens of job ads](380a348d-aade-4079-89d0-65cc0ca96d99.md) · *ft*
 - [Professor Tim Spector: rethinking the way we eat](64e49b2a-cd16-42b1-8ac5-4c8898c95932.md) · *ft*
 - [Ukraine’s eastern cities brace as Russian troops advance](bccdf9e8-f1c4-403e-ac65-4887663998d6.md) · *ft*
 - [Eid in the Square offers a celebration of qawwali music](f0e6926d-742e-45b9-be0c-c163ab0a26de.md) · *ft*
+- [EU leaders set to revive capital markets union plan in search for defence funding](61bfe5dd-ee59-428f-886a-db15364018c6.md) · *markets*
 - [Inside CVC’s tortuous decision to go public](73f0f3f3-0a75-48e2-8753-a6dc34a88033.md) · *markets*
 - [‘Trump did this’: abortion ruling hands Biden opening in Arizona](66ff9c94-4499-43b4-8066-f767052bbf79.md) · *ft*
 - [German watchdog finds EY’s Wirecard audits grossly negligent](e62993ad-3fd2-4c19-bed2-5f015d7afa1d.md) · *ft*
@@ -27,6 +31,7 @@
 - [Princeton endowment chief sees ‘worst ever’ private equity liquidity](cc6601df-4663-43a0-87b2-822eaabe4a81.md) · *markets*
 - [It’s time to lift the veil on incompetence](12ef8c84-ab99-4620-910a-26b778c71891.md) · *ft*
 - [Alejandro Bataller: life on the longevity frontier](58f3637a-df3f-4188-843c-6efabef3383c.md) · *ft*
+- [Economic forecasting — little more than performance art for central bankers](475e1fae-1bf6-4aaf-ba07-e249f09cbc78.md) · *ft*
 - [Europe restarts magnesium mining to counter reliance on China](f77bf51f-0cae-42bf-8d9c-c11d24dac906.md) · *markets*
 - [Augustinus Bader: the making of a cult skincare phenomenon](bb377582-71a8-4b45-8612-9f0f15e2063b.md) · *ft*
 - [The overlooked threats to the global financial system](0b78c68b-c65c-4080-b779-17041c290eaa.md) · *markets*
@@ -43,6 +48,7 @@
 - [UK wage growth beats expectations as unemployment ticks up](d6a7c348-646d-4258-a08c-f0debd8a6f21.md) · *ft*
 - [No one has security over Thames Water’s assets](4c7ea5db-0db5-4ac0-b987-d6b6272d5b2d.md) · *alphaville*
 - [Activist investor calls on Wood Group to consider New York listing](e89d7e71-753b-43fb-a23e-46e1000c0cbf.md) · *markets*
+- [Asian emerging market currencies come under pressure from strong dollar](3a985f06-35b5-4a56-91eb-4595fc71b0ad.md) · *markets*
 - [Superdry proposes delisting and sweeping restructuring to stay afloat](d6c19f81-a3df-46a6-90a0-d387cb9d5b1c.md) · *ft*
 - [Israel calls for tightened sanctions on Iran as government debates response to attack](9199b191-0d6e-4d80-8ba6-4e4d8266e9d6.md) · *ft*
 - [Australian grocery groups undergo Senate grilling on price-gouging allegations](7f62b9d5-8262-4c0f-a2f6-8f636a68330f.md) · *ft*
@@ -70,6 +76,7 @@
 - [Mehek, Sadler’s Wells review — a passionate May-December dance-romance](8bdbecac-bf1e-4b16-9885-5fb96629713e.md) · *ft*
 - [US to grow at double the rate of G7 peers this year, says IMF](3b819571-662d-4185-9ca5-c7e682b55700.md) · *ft*
 - [Curtain rises on Donald Trump’s historic criminal trial with dozens of jurors rejected](6d8c95a5-a393-41ad-952d-2be2419ba26b.md) · *ft*
+- [Loan growth stalls at largest US banks](2328fd9c-5174-41e3-ab7a-0420a79d5278.md) · *ft*
 - [Ex-Shell CEO van Beurden joins KKR to advise on green investments](10cb4fc6-076e-4bd6-b9f5-c23c0dff3e35.md) · *markets*
 - [Brazil seeks to weaken fiscal targets it set only a year ago](14e6a4d4-8be7-46cf-bb51-8445b0e85dc1.md) · *ft*
 - [US Republicans aren’t good at nationalism](05d2d9e4-25dc-4d8f-810c-8ec26bb77c1d.md) · *ft*

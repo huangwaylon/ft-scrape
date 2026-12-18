@@ -1,36 +1,88 @@
 # 2024-06-24
 
-39 articles · [June 2024](../README.md)
+95 articles · [June 2024](../README.md)
 
 - [Letter: Why the EU should not support Serb lithium mine](8218037a-737b-44be-870c-f699ee71e87e.md) · *ft*
+- [Letter: Johnson’s memoirs will give librarians a headache](cde3c160-09b0-41fb-9fc1-8cc322f462e9.md) · *ft*
+- [Letter: UBS is different from other Swiss banks](b0ace9b4-dced-4cec-9ea1-d8cc0145e0f8.md) · *ft*
+- [Letter: Sustainability — the trend that quietly delivers](df39efbe-ccf8-4680-9192-4ffea6d707f4.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](17a5db47-672d-43ba-a6f5-2b3ab9e2e758.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](1de71afd-5b09-4e84-a458-1a4881ec891a.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](25acaab8-1102-4276-8d21-83617aa52b36.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](35847020-7c70-4135-9a6b-146c0e06d1e0.md) · *ft*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](5c15a22c-9982-4fd0-8544-948c86eaaaca.md) · *ft*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](768481a1-60a9-45a3-87fb-8ea652d3469a.md) · *equities*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](807eb258-39f5-4025-9f48-e183bbee1b8e.md) · *ft*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](92082317-7791-4576-aa5d-914ff7533088.md) · *ft*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](9d2d05f6-b4d5-42f3-8399-da87bad2ef7c.md) · *ft*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](a5301474-2fe2-47d3-ab18-edbf8cfcd295.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](a987630e-dda3-4976-88a2-bafe89c43f38.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](b2065f74-cda7-465c-af06-eee3c7935a95.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](b357b52a-a2f2-4370-8d02-b40703da932a.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](bb4fa650-43fa-4628-9b87-d58c17ab2158.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](bbc2b3e9-53a6-4879-aed8-b9400d77ccf6.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](c3651e2c-7c10-4dc7-975f-4ce7ac61fb77.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](c84f4eb8-6d4d-454b-91ff-22aeec0419b8.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](c8ba21f6-76b1-4b51-99b7-034e6b91ea79.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](ccc6d8bb-ffa3-4692-be83-482185dee072.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](cef2227f-acfd-4d7b-bad0-8c651a0c4407.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](faf7ee38-f86b-44d5-b854-1aa9b8664064.md) · *ft*
+- [Gupta’s GFG pays legal fees for creditors Greensill and Credit Suisse](b8e71769-f771-4146-a1f8-5d2bbab9987b.md) · *ft*
+- [The club of City executives plotting a revival for the UK’s capital markets](557d71f5-c3c1-4e9f-b4e5-c5d4e36d73e0.md) · *markets*
+- [The real risks for investors after the rise of the European far right](ad264b31-cf2c-44b3-a196-d3b2a8ba335c.md) · *markets*
+- [Bulk of UK onshore renewable energy projects fail to get beyond planning stage](1fd56de4-5930-4fd6-a683-a98d8ac09cab.md) · *ft*
+- [Best new audio books — goals, gothic horror and a very wild West](8a238fc5-bc88-47ee-942d-73012eac311a.md) · *ft*
 - [The absence of honesty in UK election will undermine democracy itself](9372a789-401d-40de-b940-eea915b73065.md) · *martin-wolf*
 - [Transcript: India’s AI boom](9e26715e-945c-41b2-b29f-f1b4b6688ed8.md) · *ft*
+- [How to fix fast fashion](a7ac4827-239b-4529-b4e2-b931942cca05.md) · *ft*
 - [German bank Baader to launch ‘AI-enhanced’ active ETF](9fc3edcb-af61-4061-a58c-ed5676760398.md) · *equities*
 - [Business needs to calm down about French election, says Euronext CEO](787e5a31-1a93-4bc4-af33-b6009930c911.md) · *equities*
 - [Labour’s budget hopes rest on overly optimistic UK forecasts, say economists](5f8f9e45-0309-4433-b814-9806bd7b867a.md) · *ft*
+- [AI industry races to adapt chatbots to India’s many languages](0acc6e82-bf34-4122-91b5-15cd50c4ddd8.md) · *technology*
 - [FTAV’s further reading](cb2dc2c9-b088-4d83-858e-2ca6b0258f23.md) · *alphaville*
 - [The AI rally is scary](5fc2b95b-ebf3-4dfb-8a86-364d88d08044.md) · *unhedged*
 - [UK listing reform is too important to be stalled by small stakeholders](cd9099da-0540-48ad-8ae5-b39ef593bc59.md) · *alphaville*
+- [UK election updates from June 24: Sunak says he was right about Liz Truss and is right about Labour](04692ac3-577a-4711-bd6b-fa87e07db601.md) · *ft*
+- [UK election updates from June 24: Sunak says he was right about Liz Truss and is right about Labour](06d7393e-2472-4456-8034-88a6a89f19ad.md) · *ft*
+- [UK election updates from June 24: Sunak says he was right about Liz Truss and is right about Labour](1318ee5a-9ffe-4882-bfc0-e2dbbb9c50a5.md) · *ft*
+- [UK election updates from June 24: Sunak says he was right about Liz Truss and is right about Labour](2832c814-efe0-4387-82a2-a2ae37c2df2c.md) · *ft*
 - [UK election updates from June 24: Sunak says he was right about Liz Truss and is right about Labour](818f4beb-3856-4597-a9d3-bc1243d02e76.md) · *ft*
 - [UK election updates from June 24: Sunak says he was right about Liz Truss and is right about Labour](9a1618fd-1eb8-4d10-a1aa-9c6d6885258b.md) · *ft*
 - [UK election updates from June 24: Sunak says he was right about Liz Truss and is right about Labour](a9c54b71-e49d-4174-b723-d88a205d7813.md) · *ft*
+- [UK election updates from June 24: Sunak says he was right about Liz Truss and is right about Labour](ace15230-2c2b-4980-b2fe-d168b986ef48.md) · *ft*
+- [UK election updates from June 24: Sunak says he was right about Liz Truss and is right about Labour](b059d549-8bbf-48ff-904d-c4ab88f13938.md) · *ft*
+- [UK election updates from June 24: Sunak says he was right about Liz Truss and is right about Labour](cdb20c61-8900-429b-8935-fb442f0942dc.md) · *ft*
+- [UK election updates from June 24: Sunak says he was right about Liz Truss and is right about Labour](fa0a6f7d-21a1-421d-97cb-5ab03d823e51.md) · *ft*
 - [Prudential to launch $2bn share buyback](36f3c0b2-0b68-4e78-8067-2ab7c6d2eb19.md) · *equities*
+- [Blue Wall vulnerable to tactical voting as natural Conservatives turn against party](6d88c42a-8714-416f-9d7f-b52645f5c42f.md) · *ft*
+- [Attacks in Russia’s Dagestan region kill 19](d3cabea0-ba2a-4078-898e-1b8297425fe8.md) · *ft*
 - [Green Day, Manchester live review — punk-pop intense with urgency and rage](910d02cd-b50d-4f92-9936-f8a3043bc845.md) · *ft*
 - [Prosus is earning its billing as the other SoftBank](fb3cab0e-c5c3-4df9-a39c-7ba5d9e17426.md) · *lex*
 - [And the FTAV chart quiz winner is . . .](1eef28e7-6aec-4a23-b8b9-c5b976d9b362.md) · *alphaville*
+- [London Tunnels switches IPO plan from the UK to Amsterdam](10b921b3-3b83-49db-9b19-57c4a36c002c.md) · *markets*
 - [Peloton’s financing tells the tale of a bike ride gone wrong](ebc404af-67fc-48e4-8fbf-5a643081f0fe.md) · *lex*
 - [Ghana strikes deal with bondholders to end debt default](062e0397-2c94-4bab-b2b0-2acb4cbf3833.md) · *markets*
+- [What happened to the peace dividend?](60882680-5af6-41d1-9f2e-4b5e150f3f62.md) · *ft*
+- [Fire at South Korean lithium battery plant kills 22](c4c93131-e8da-46bb-aae8-36e16c0e295e.md) · *ft*
+- [Ulysses Quartet live review — Beethoven performance shines in New York catacombs](07593eb7-9872-4185-9426-54fd370ce336.md) · *ft*
+- [Wayne McGregor’s Deepstaria dance review — extreme feats in unfathomable darkness](89b82440-7634-43c4-89a4-7c9dc923cd83.md) · *ft*
 - [UK high street will fall into ever fewer hands](e727d51b-923c-4831-9312-26c740fd3a62.md) · *lex*
+- [Czechoslovak Group raises offer for US ammunition maker Kinetic to $2bn](23ba4f79-2d54-4c9e-a77b-924484d8c618.md) · *ft*
+- [Low migration risks an economic doom loop for the UK](b445db9a-0583-452b-bb90-3d8ca1ebf3ba.md) · *ft*
+- [Building blocks are laid for Detroit’s architectural renaissance](fda70bb9-ba83-43f7-8907-406a533e9719.md) · *ft*
+- [France’s far-right chief pledges to clean up public finances](12bfebd8-a069-4169-8900-1955b5d93053.md) · *ft*
+- [Labour does not want to nationalise Thames Water, says shadow minister](fb43156e-a038-4d1a-9a3e-82e1981fab96.md) · *ft*
+- [Barclays cuts mortgage rates with other UK lenders expected to follow](cbd4714a-b25e-4f71-b3b8-5358b1100287.md) · *ft*
 - [Nvidia share slide erases more than $550bn in market value](7332b1f8-cf7c-4bfa-82f4-88d0deb23f98.md) · *equities*
+- [Brussels turns up the heat on Big Tech](e08a2238-b6dc-44db-83d7-d82d0c996eae.md) · *martin-wolf* (technology)
 - [The trust deficit in Britain’s damaged politics](9b2e8df1-d18d-4b61-a553-045c7f6489c6.md) · *ft-view*
 - [South Africa’s coalition government hits early hurdle](6164736f-7548-4564-b991-cd1760551ec8.md) · *ft*
 - [Novo Nordisk invests $4bn to expand weight loss drug production in US](4ace1c9f-819c-49e3-bd7f-eba03c0f2242.md) · *ft*
+- [Senior Ukrainian military leader sacked by Volodymyr Zelenskyy](ef2dce27-b009-43ea-b709-d79fec848aa4.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](06adeeda-fac0-4926-bb9d-26d29aaf3172.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](0ea6ef01-a6c6-4aaa-8420-64d31ab6d20d.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](308dba83-9c63-43fc-af0a-8ddb85d6a46f.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](30dba539-ceeb-4857-994f-06369598c75e.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](39fcdf24-706a-4e29-b745-a0be16ba6eeb.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](6314b65f-499b-489d-8328-d93a54d1fbd1.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](7015f64c-c338-4e03-bc98-14b48b52587d.md) · *ft*
@@ -40,4 +92,8 @@
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](98e9ba1c-b7fa-4f2e-8ffe-8285d1a23fcb.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](afea5100-7451-4fc5-a7a7-0618624ffc4e.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](b1f0d722-d2a8-4021-9823-e1e6c1c63bcc.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](c0edbe52-3ff4-434d-ba36-e5f399d5881e.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](c3789abb-ba95-4de8-89a0-0d097238ddf0.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](ce818a1f-4e04-4f08-a9b5-46d80348f3ef.md) · *ft*
+- [FT Crossword: Number 17,771](33f15d1f-1006-4011-9ebb-f8c231a36e39.md) · *ft*
 - [English Premier League clubs forecast to post record collective revenues](984e7347-77fa-42a3-9bbe-d223ce11bd86.md) · *ft*

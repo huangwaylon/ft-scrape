@@ -1,7 +1,8 @@
 # 2024-05-20
 
-171 articles · [May 2024](../README.md)
+228 articles · [May 2024](../README.md)
 
+- [Letter: Optimism over Japanese pension funds not justified](155342e1-9089-4c12-87d5-08a6551940ef.md) · *ft*
 - [Letter: Protesters are confused over college funding model](589646cc-9da4-4c10-8567-d98fe1b4b9c9.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](03bd6b3d-2fd3-4d78-9afe-704af199209c.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](0e7ddad3-0b9c-4cda-9c04-c68b2d0cb4eb.md) · *ft*
@@ -14,6 +15,7 @@
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](375c107b-5ed5-40c0-8cf7-d0676d0b4fc2.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](3a5ede3a-ff26-4641-a84a-8265baac5e64.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](3d115bf9-0e00-4fb2-a0a8-891a18f0c60c.md) · *ft*
+- [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](42a4649d-8677-4700-8c5c-4ec208894bb2.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](4561d5e7-dabe-4f7c-9236-1bed13ec63bd.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](59944858-fb3d-4774-9c7c-80ee3054c610.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](5c90a404-5c02-4a37-88fa-53b9756b12ec.md) · *ft*
@@ -24,6 +26,7 @@
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](7da753ca-28f3-4e40-bdce-a87d2c0d07d7.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](87f4b212-9ef0-4613-9ab9-07d9ad040760.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](897bf2c0-2570-46f9-9fea-273ef7a63a26.md) · *ft*
+- [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](8cafd228-bb16-4287-8866-26aedfe1e561.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](8dd2b7d4-6cbb-4856-bb8c-0450ced7048b.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](920ded12-1bfd-4074-be48-58209736e918.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](93f040ca-0ce0-4050-8a51-f17242c842ec.md) · *ft*
@@ -32,9 +35,14 @@
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](b38af607-79c5-4730-9708-28104738baec.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](b70a511b-21e4-4718-89a8-1df41e7b6500.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](b9d4eacf-0ab0-46bf-8542-23f6025bf166.md) · *ft*
+- [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](ba3964a7-da3c-4f86-bfef-b49984455147.md) · *ft*
+- [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](bcee7c2f-1d0d-4d77-ac15-9d33b17a3efc.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](bf8bbf31-336b-4b66-b1e4-026b01576779.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](c01e1d13-9537-46c7-8554-318a5fa0b8c0.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](c8a1c683-1ba2-4345-bb18-1a93bed1434c.md) · *ft*
+- [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](c9c474ee-507d-4724-9792-e7cf2dda6fc5.md) · *ft*
+- [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](e38c62a7-304a-4e97-b865-65f7997b343e.md) · *ft*
+- [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](e68b47f2-7435-4422-9ff4-34bdd616afc1.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](eef75165-a440-429f-92a0-9157b0c86eac.md) · *ft*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](f069c116-44a5-42b2-9328-ea3a1b454177.md) · *equities*
 - [News updates from May 20: Iran’s president dies in helicopter crash; ICC seeks arrest warrants for Israeli and Hamas leaders](f1456cea-7980-48fc-b8b6-b622fcac093b.md) · *ft*
@@ -44,10 +52,12 @@
 - [Letter: UK plc must address failure to invest in training](028b8121-dae9-4e52-9b0a-188a51c334de.md) · *ft*
 - [Letter: Chinese cars face a wall of protectionist measures](da9c7234-bde6-4115-8383-52163a62dc8c.md) · *ft*
 - [Letter: Foreign students are key to solving skills shortages](f7d0cf46-4c9a-4c0c-b828-30fbe6b15814.md) · *ft*
+- [Protectionism will ‘haunt’ renewable energy industry, says China solar executive](f679755c-43d2-4270-9602-3a2f19f6e40c.md) · *ft*
 - [We are all being crushed by Apple’s techtopians](63abc050-d28d-41cf-8092-1057f8d472fc.md) · *ft*
 - [How political donations can backfire](578b2b55-8834-4c28-8f18-7b32702ed157.md) · *ft*
 - [Letter: Human hubris faces a reckoning with nature](ac3e571c-11b6-43f1-884b-935009936c3f.md) · *martin-wolf*
 - [Letter: Biden’s tariffs only prolong the wait on EV charging](8644bb7a-94b2-4c58-ba60-dc7a81600621.md) · *ft*
+- [Letter: Universities must value academic rigour over political activism](b2167569-9c8e-401b-9eb9-6b315b0412fb.md) · *ft*
 - [How to develop your taste in art, with critic Ariella Budick](4eb9acbc-86c1-4ca7-bcfe-b22830bdecad.md) · *ft*
 - [Johnson & Johnson settlement shows the new stakes in litigation finance](abd5bf98-378f-4322-b930-68c9b410e783.md) · *markets*
 - [Mexico eyes tax squeeze on banks to raise revenue](fda362be-5630-4207-bb28-3d48be00c4b3.md) · *ft*
@@ -63,30 +73,40 @@
 - [Topjaw are ‘feeding the beast’, one TikTok at a time](0cd433b0-5aa2-4280-8f81-d889c268be53.md) · *ft*
 - [Lex in depth: how the hydrogen hype fizzled out](14a60649-172a-45c1-99a9-039f481430e7.md) · *ft*
 - [Vanguard defends dominance of US equities in EU-domiciled funds](6b8b3c0b-bb4e-4ae6-970c-9972dbfb61ce.md) · *markets*
+- [Missing: India’s third Modi wave](c832e0cf-9fbd-43b5-a8b7-2685634f1454.md) · *ft*
 - [UK set for slower inflation than Eurozone and US](a9ec45a8-6f60-4955-80c8-c1d5fb6105fb.md) · *ft*
 - [UK supermarkets in talks about joining forces for Fairtrade products](c9a9879b-dde7-4fa6-a622-5998416317cb.md) · *markets*
 - [Women as witches and Elizabethan intrigue — the pick of new debut fiction](4d114bdb-3f06-4438-a8a6-1e73315c4c23.md) · *ft*
 - [UK City minister hits out at watchdog’s fraud refund plan](7b436933-b5f4-4a77-b359-9f76beaec9c2.md) · *markets*
+- [Joe Biden’s pollution crackdown deals new blow to LNG developers](8b9daf45-bda0-4298-8b69-cea01201810e.md) · *ft*
 - [Nato training soldiers in Ukraine does not escalate war, says Estonian PM](5197bc27-faed-4eb6-87ba-e3dda7c13d14.md) · *ft*
+- [Not all American tariffs are created equal](d81f1e71-ab56-4347-a83d-6ac1b19c478d.md) · *ft*
 - [Transcript: Has the US finally borrowed too much?](7b0c183e-6d3f-4899-9860-2f05cf862542.md) · *ft*
 - [Niger’s first oil exports](a84bf43d-4a33-4b71-ac85-db1508415fa1.md) · *ft*
+- [Has the US finally borrowed too much?](d3db8606-d66c-4522-8822-09db4e32fe1f.md) · *markets*
 - [Iran’s President Ebrahim Raisi dead in helicopter crash](6b09b0a7-68f0-4e5b-8353-f69fc9193ceb.md) · *ft*
+- [President Ebrahim Raisi’s death deals blow to Iranian regime](1fc2e498-77ff-47d9-85db-2ad832e6c14a.md) · *ft*
 - [The revenge of the yield curve](eb418c4b-fe17-4191-a7e6-7c236d5f5a27.md) · *unhedged*
 - [Taiwan’s new president calls on China to end threats and intimidation](f61282a3-5cf7-4e7d-b3b0-63213d5a72ee.md) · *ft*
+- [Introducing Untold: Power for Sale](be0a1e15-adcf-4da1-8a3a-465a906718fc.md) · *ft*
 - [European airlines signal surge in ticket prices is near peak](c171e691-9cf2-4e17-9df9-283ab385744a.md) · *ft*
 - [Didi co-founder steps down as president](f617604e-b170-4ed1-a585-1a776d7b557f.md) · *technology*
 - [Transcript: How to develop your taste in art, with critic Ariella Budick](84d96d7d-2b33-4474-ac4c-0003ae36c2b1.md) · *ft*
 - [FTAV’s further reading](98de4ba6-01c8-44af-a99d-c744ef97ae1c.md) · *alphaville*
+- [Dominican Republic president re-elected amid Haiti migrant crackdown](27259385-901c-4552-b078-93864e259061.md) · *ft*
 - [AstraZeneca to build $1.5bn manufacturing site in Singapore](fe6f6155-46ce-4153-88da-1c3ccdf89bd2.md) · *ft*
 - [Liberal Democrats target 3 types of seats](821eadc9-5484-41a8-a394-0851dcd32f69.md) · *ft*
 - [And the winner is . . .](784e3389-1d3f-4e9e-b2d7-8d272bf505bb.md) · *alphaville*
 - [Why US law firms outgun City rivals in battle over pay](51a72d51-1756-49ae-ad43-2818deb6f900.md) · *lex*
 - [Transcript: FTNB Live! News Trivia at FT Weekend Fest](5592b349-4720-4198-8019-2401db33cbe1.md) · *ft*
+- [Ebrahim Raisi, president of Iran, 1960-2024](43fec3d7-43f2-4c0e-bd75-9b8883ebab0e.md) · *ft*
 - [Podcast: What are we getting wrong about economics? With Angus Deaton](30444254-2523-43c7-9664-82b026f634c6.md) · *martin-wolf*
 - [More women make it on to US company boards but fewer reach the C-suite](a586a0d6-d299-463c-a531-22539446ff87.md) · *ft*
 - [Companies warn against immigration cuts as Donald Trump plans crackdown](78283eb5-c224-438b-8b0e-6f17c099a4a4.md) · *ft*
+- [Prada chief rules out big acquisitions](47a51600-838e-42e8-8790-e9b1a5901b0b.md) · *ft*
 - [The relationship between Xi and Putin is built to last](6459a746-e11e-4340-9cb5-ae3ebaa23e0e.md) · *ft*
 - [Gaming over?](a215d331-f08e-4d5c-b45e-8a6530b54ef6.md) · *alphaville* (markets)
+- [Making sense of the ‘green grabbing’ debate](3417b458-76ca-467e-aa21-939b780f2810.md) · *markets*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](00bb4c6e-1ea6-450f-a698-89697b0ef9db.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](0cc61da3-3761-43b1-a3e1-c116c4b18372.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](16444c1f-dc23-462f-bef2-fac20370a0f3.md) · *ft*
@@ -95,9 +115,13 @@
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](4275f0f2-8927-4de2-8853-160f6c501c12.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](4c1b7970-5929-49fc-8371-667c5c75ef90.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](504ee5e3-8b94-4962-8d02-0912fcd450c1.md) · *ft*
+- [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](5371403f-848c-4f74-a92e-7257044d6abd.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](547bbd53-f557-48d6-8a14-ef526002068c.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](59da1b97-2844-4a2d-90c4-9c61837deec5.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](5c2576a7-8fd5-4dd6-b2ea-c67d70c1f152.md) · *ft*
+- [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](650af2cb-58fa-4553-b486-7fd7400f449e.md) · *ft*
+- [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](6512bc3a-bfed-4cb0-9d26-e817223bd39b.md) · *ft*
+- [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](68619c20-3447-4d78-a610-17d7e74e88f1.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](6a2c93b8-1f3d-4702-bf46-735da06c6585.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](70cbe520-914c-47bb-8740-a2dc4e90482d.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](7b2e5c30-c999-41d6-9d95-9d134fe75a70.md) · *ft*
@@ -106,9 +130,16 @@
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](96050a89-274b-48a9-aa3d-d9dc9e159f05.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](aa7c7e3d-5339-4a73-964d-8f1885d5dbad.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](c5ead3c8-94cb-4a04-bdf5-3a426d58d018.md) · *ft*
+- [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](c6bcbc1b-a69f-4b3a-9a2a-80965072a630.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](caf214e8-15e4-47d3-b31d-03c5682f4c87.md) · *ft*
+- [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](cfe7ac7d-2e4d-4163-8dc3-9684bdb2e951.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](d174f945-dc10-4ee0-bd1a-52abfc01b82e.md) · *ft*
+- [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](d54cd116-f10b-4e24-9fbb-2387ec7224dd.md) · *ft*
+- [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](d8a09f30-ef67-4cab-9863-b7b4de4b222f.md) · *ft*
+- [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](d8c70d49-4da2-4774-b889-77d8875fa293.md) · *ft*
+- [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](db3b4074-b884-4092-b9e5-c9724d4ae8dc.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](dbc09c3e-2b16-404c-9779-2a3d81d97ff5.md) · *ft*
+- [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](dccb69e3-e7d8-4372-b426-5387139381e2.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](de7e67f0-a293-4153-bf1c-0595ed09bdaf.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](f8377706-4383-400e-a442-7cd971b0d829.md) · *ft*
 - [Bank of England could be close to cutting rates as inflation eases says deputy governor](1f272ed0-6fb9-4bc4-9061-e2ecdcc22bda.md) · *ft*
@@ -122,9 +153,14 @@
 - [GB News faces possible fine over Rishi Sunak Q&A programme, says regulator](f4e37189-83af-4094-a99f-adb72f59f2d6.md) · *ft*
 - [Condolences pour in from allies and neighbours as Iran mourns Ebrahim Raisi](e2800122-5cfd-4f2d-aa17-14770fa6a1c9.md) · *ft*
 - [Carlyle seeks to buy Christmas in Japan with KFC bid](a377d6ca-c1cc-49ee-adaa-da0d4ba9a367.md) · *ft*
+- [Why the world should learn to love Biden’s tariffs](033c362e-ed8b-4ffd-86d9-e51cbd0b9d2c.md) · *ft*
+- [UAE’s Adnoc signs first overseas LNG deal](1861c8fa-9bdd-4ce7-9d08-3e2667d0c3ba.md) · *markets*
+- [Lankum, Hackney Empire review — folk songs freighted with heaviness and horror](18d690a9-9e28-4a80-b703-ba36bcf14594.md) · *ft*
+- [Why EU monitors should observe Venezuela’s presidential election](e11a7455-3ea2-4b86-bf53-a64a98b39cc8.md) · *ft*
 - [Economists forecast $500bn annual hit from new Trump tariffs](d44a3f1d-0fc0-4b70-a158-5a674e9ef6de.md) · *ft*
 - [Chess: Carlsen scores in Casablanca as new chess variant makes debut](71719e3c-5951-411c-9aa6-f69c8aca9eba.md) · *ft*
 - [Death of Ebrahim Raisi to test unity of Iran’s hardline factions](e6de080e-8151-4414-a8c7-01d09fb00b57.md) · *ft*
+- [Watch: Kering deputy CEO Francesca Bellettini in conversation with Jo Ellison](67ac0d61-7a8b-4088-85dd-b0a67381ce1c.md) · *ft*
 - [Top Anglo shareholder backs break-up plan as clock ticks for BHP](29cddb5f-449b-464a-b7f6-3d7bf577204a.md) · *ft*
 - [Javier Milei sparks political brawl in Spain](62658fbe-8370-4569-ac3d-80fcc30aea12.md) · *ft*
 - [A crushing blow for Israel and a massive gamble by the ICC](24bd4d5a-2451-4695-a7d1-5b0df92064a6.md) · *ft*
@@ -133,43 +169,64 @@
 - [Edited highlights from the evisceration of Craig Wright](83dc246e-99ca-4af3-bd07-a815fdafa7c0.md) · *alphaville*
 - [UK infected blood inquiry: key findings](e557c9b0-9750-46f6-bac3-df3e9e389411.md) · *ft*
 - [MATA Festival review — showcase for experimental music returns to principles](51f466a6-5c44-4851-941c-43f99933a276.md) · *ft*
+- [Head of crypto asset manager Grayscale Investments steps down](39012e80-e35c-4a8a-9921-71d1821a2a1d.md) · *markets*
 - [The tainted blood scandal is a failure of the British state](a174bd70-0bc3-460b-b4bb-3a6a7e2cc712.md) · *ft-view*
+- [Rishi Sunak apologises for ‘calamity’ of infected blood scandal](917d5702-1fba-48f1-9e55-32ce3429078a.md) · *ft*
 - [ICC arrest warrants move sparks fierce reaction from Israel and White House](66e38a4e-cf6b-4643-83b0-024058ace7cc.md) · *ft*
 - [Why is the ICC seeking arrest warrants against the leaders of Israel and Hamas?](b67c24ec-9940-475f-87da-edf6fc15fa1f.md) · *ft*
+- [Labour backs ICC independence over Gaza in split with Tories](230b8bdb-c98c-489e-be64-728083c9d970.md) · *ft*
+- [Calpers to vote against Exxon board and CEO over ‘reckless’ lawsuit](291df564-6936-46a0-a07b-fd9bf5d5eaf1.md) · *markets*
+- [Democratic donors warn Joe Biden that Gaza stance threatens re-election bid](88753ace-fa5a-4ed3-ba56-61b370688265.md) · *ft*
 - [Sports Illustrated fight shows pitfalls in monetising brands](c3cf2b74-0ffb-45d4-81f0-bb40bb58a7e3.md) · *lex*
 - [New York lawmakers push to block funds’ sovereign bond litigation](fba31511-d684-4efb-872e-05635196f2b8.md) · *markets*
+- [Australia unleashes rent and energy relief as inflation bites voters](4d61b020-4603-4fd0-ad21-e018b4cf79cf.md) · *ft*
+- [FDIC chair Martin Gruenberg to quit following workplace harassment probe](cb19be7e-c18a-4d9d-97ad-93f3c4ade387.md) · *markets*
 - [FirstFT: ICC’s move against Netanyahu puts Biden in diplomatic and political bind](40a09967-c11b-44a5-85a0-dc91e83414e8.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](053e3f19-4f80-415f-996f-b359295f8332.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](09ae9241-542c-488c-94e5-873d1276d155.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](0d485652-c095-48ca-947e-884593d9300d.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](0ef93f8d-c6ab-4116-b8e6-5d1f05d6f06b.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](15f779f3-c56c-4487-82a1-19e0d27a3c81.md) · *ft*
+- [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](18606532-87e4-4b84-842d-24da3ddd37ee.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](1d638db3-4c16-425e-915d-025eb2142223.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](1e156dc1-d678-4543-bf30-70f81b609893.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](243ebefb-2f86-40c3-9f9b-8f58e1b88fb5.md) · *ft*
+- [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](257fd623-7b26-4e3a-a962-2968dade03ff.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](2a67db90-0a1b-4aeb-ae93-2c9e639c65ea.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](31f0038c-7432-4239-8384-f9bb5e3d5f1a.md) · *ft*
+- [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](34e92284-a355-474d-beeb-ac294b750cee.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](361767fc-536f-4060-8bc1-cf478797f7cd.md) · *ft*
+- [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](3dbae3e0-aff2-4546-bcc5-78f668ba01ca.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](44c67bd3-e066-4d16-b448-ba7efb770192.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](5322d87f-8864-4689-b700-97fd636c987c.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](5b38a85a-7389-41b4-9508-bf96aaa5360e.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](669b5bf6-7711-4ad8-a23c-f0276f07a773.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](6989eeb7-b526-4c91-acf9-ca9cb583bf44.md) · *ft*
+- [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](7c599ac4-7d53-4557-823a-71267566b7b4.md) · *ft*
+- [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](892deeb6-13dd-43ad-86ab-a41221112849.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](b176119e-4770-4d0c-9765-bb7f751451ea.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](b35159ff-3afd-4bcf-aba3-12605fe5572b.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](b86cdbcd-cd38-4b08-9182-df4a452cbae4.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](be16cce1-4b17-4462-868a-22f9ed5b6d8f.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](c2c5dbd5-697a-4585-81ad-3d76a1c888f8.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](cba68f2b-a397-4aec-a760-c2ee2c75012e.md) · *ft*
+- [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](d378db31-9625-44a3-b82e-c83e3a51a5fa.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](d742bf3a-9a51-405c-9b87-323dee874c94.md) · *ft*
+- [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](d7dae692-a5dc-44d0-b867-b58e87956dc4.md) · *ft*
+- [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](d9187a10-dd5d-4018-a3bd-ada219396209.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](e009cb8f-e74c-46fb-8459-7a84e569e475.md) · *ft*
+- [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](ea243e17-d34a-42fe-8d8a-01aae5bcf427.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](ef97a106-9b98-4d9e-93bd-15e99245aee4.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](f469ed2d-bd4c-4a80-955f-5ff3d57f9d03.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](f7a0f27d-1704-4590-af7f-9362df67e810.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](f92c92fe-c562-4515-a271-0cfcfa2962c3.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](fb2b5974-ae5c-4b9b-8824-4c78c0db0e13.md) · *ft*
 - [Letter: Enough tax burden already](a3f836c3-d7b3-41cf-b27f-9f2504a25967.md) · *ft*
+- [FT Crossword: Number 17,740](6016b673-f7ab-49b0-b209-2b2dc8c59aa4.md) · *ft*
+- [Letter: UK doctors — ‘junior’ until their late 30s or early 40s](7c2791c9-fa00-4737-81ac-5b2fe0cd8f90.md) · *ft*
 - [Why China is reluctant to make a much-needed shift](a1bd39d8-bcf9-4521-bcfe-3575c6fab913.md) · *markets*
+- [Reducing sewage pollution must be UK ‘public health priority’, says senior official](0f5987df-ea02-427a-a059-09d774e5ed74.md) · *ft*
 - [Letter: MP’s late-stage abortion proposal is incoherent](feb17fb2-ba6e-400a-b08d-ea3e506a2ce8.md) · *ft*
+- [Letter: How Fico shooting created a frisson of Sarajevo 1914](a5459d74-21dd-4702-b208-1f1f1c1613f5.md) · *ft*
 - [Sewage spills double](0b08c005-a242-4f15-9468-51df69cb8629.md) · *ft*
 - [Ivan Boesky, convicted trader, 1937-2024](fb1f730b-141d-4a38-a867-da2403823566.md) · *markets*

@@ -1,15 +1,17 @@
 # 2024-05-08
 
-139 articles · [May 2024](../README.md)
+153 articles · [May 2024](../README.md)
 
 - [Letter: Emerging economies and smart industrial policies](93359b89-fdff-4d7a-81f4-6a583e0a2c85.md) · *gillian-tett*
 - [Letter: Global trade problems — the Swiss current account](ad95f62e-6c27-4574-9315-9cd32eaacf52.md) · *ft*
 - [Letter: Sometimes only a handwritten letter will do](16676a94-e204-4c7f-acf8-8c37accac3ce.md) · *ft*
+- [Letter: Cider provenance — we’ll drink to that](1edde5f7-e202-4e09-a102-882e1d81e449.md) · *ft*
 - [Letter: Don’t put EV cart before the infrastructure horse](0fb6cdd8-9e7b-4314-8971-f2d521389341.md) · *ft*
 - [Letter: Macron’s pan-European vision should be applauded](a5a27fdb-6b7b-45bf-a444-27038766fe9a.md) · *ft*
 - [Letter: Biden silent on the many journalists killed in Gaza](8aed6be7-62c9-4b65-8183-8e4585587b7e.md) · *ft*
 - [Letter: Origins of the east Asia miracle relied heavily on protectionism](f63dc6e5-9ed5-4727-875c-89da4ac24d2f.md) · *gillian-tett*
 - [Met Gala stuns with Spring theme](0441754d-bcbc-40e0-a00a-55fcca78aae6.md) · *ft*
+- [Transcript: Working It Live — How to future-proof your career](359571ce-b26c-4f35-897e-fe930e13b4dc.md) · *ft*
 - [Disney’s streaming success could point to next chief](c5a491c5-9980-4aaf-a2d7-ce015451dc70.md) · *lex*
 - [FTX account holders will get their money back after bankruptcy](c564c74f-de33-450e-bbc4-250849c980ab.md) · *markets*
 - [The painful slump in Hong Kong property](884cc30c-5326-4db5-ba0c-bf9f1572234f.md) · *ft*
@@ -17,7 +19,9 @@
 - [Traders bet against sterling in belief BoE will cut rates by summer](6f5abb81-e1a2-4632-9f02-a87ba21081c6.md) · *markets*
 - [Are Labour and the Conservatives adopting ‘Heevesian’ economics?](69064e7b-dd13-4106-8663-ce735159e451.md) · *ft*
 - [What is the SNP legacy as John Swinney takes on the mantle in Scotland?](f5837f8a-bd3f-45c9-9a8d-d8b0ff7d3824.md) · *ft*
+- [China’s dealers ditch foreign-branded petrol cars for homegrown EVs](2d3dec26-0613-425f-87cf-71183db8038f.md) · *ft*
 - [Joe Biden warns Israel he will halt US weapon supplies if it invades Rafah](3cde9d07-4c90-4f2c-86f4-f1dc307bd9f5.md) · *ft*
+- [Israel moves into Rafah](34da1339-1b05-4342-82d7-20959b57af34.md) · *ft*
 - [Was the Archegos implosion illegal?](ae02d681-a386-4ca0-adec-ee8e2b753e00.md) · *markets*
 - [Hardliners at odds with ordinary Iranians over fate of Tehran park](774d64db-cb8d-4393-b2a1-a2842329547a.md) · *ft*
 - [How missiles became the modern weapon of choice](20196163-210c-471b-9f6a-9ccd42e5be6d.md) · *technology*
@@ -25,6 +29,7 @@
 - [Why have home burials come back from the dead?](96e084f4-361d-492a-817c-bf649a81c789.md) · *ft*
 - [How to spot it – on safari with the world’s first smart binoculars](b1101a74-c47a-4624-bbda-4cb5533691a7.md) · *technology*
 - [Pandemic-era winners suffer $1.5tn fall in market value](8faaafb4-e170-48ce-8957-9f93c0f41c4a.md) · *markets* (equities, technology)
+- [Sweden cuts interest rates as Europe diverges from Fed](cd9066ae-0891-4402-b47a-35d41e18b8e6.md) · *markets*
 - [Angola agrees deal with Chinese state bank to ease debt crunch](7f29687d-d6eb-498c-97ba-774f617f0e0b.md) · *markets*
 - [The next critical mineral source could be volcanic soup](40563ff7-f189-43f5-a85c-e68849db231e.md) · *markets*
 - [Deutsche Bank’s DWS inflated client asset inflows by billions of euros](68eef4b8-961d-4b5c-b248-780acc659f3f.md) · *markets*
@@ -44,6 +49,7 @@
 - [Europe’s legacy airlines are still struggling to take off](91ca9d37-5a38-4a24-9422-851fa979fb53.md) · *lex*
 - [Royal Society and academics clash over influence of oil and gas industry](5c83b0ad-74c5-4ae7-973d-9678d8205d3c.md) · *markets*
 - [Toyota seeks to create ‘game changer’ to take on Chinese rivals](cfe59b1d-0d6f-4d22-8acc-885d3e74fd3a.md) · *technology*
+- [Xi Jinping praises Hungary’s ‘independent’ foreign policy ahead of Orbán meeting](ae84ebee-f51c-4d58-b488-e77a0313b5a2.md) · *ft*
 - [Sadiq Khan’s landslide win and my missed predictions of London’s mayoral race](836826b5-8028-4075-8e66-7005a01e363d.md) · *ft*
 - [Informa strikes AI deal with Microsoft](3ed7737e-3649-4afb-9071-caa13e7394d9.md) · *technology*
 - [Toyota’s hybrid surge still leaves it playing catch-up on battery EVs](8285b892-9d28-4c89-9f96-9a4954224f69.md) · *lex*
@@ -51,6 +57,7 @@
 - [South by Southwest heads to London with week-long tech and arts festival](4c814c39-3051-4b57-8dc6-24db86cfee9e.md) · *ft*
 - [UK retail billionaire Mike Ashley ups private jet and helicopter spending](3acfe9eb-e189-4006-b1b6-4f4130775087.md) · *ft*
 - [Bridge: Success in five-level contract requires determination, awareness and luck](7d76a4d7-a80d-40d8-86fe-4b16f5bdffb9.md) · *ft*
+- [Maison Diptyque lands in London](bfe46a93-fcfd-468f-898f-ce6c1ab206bc.md) · *ft*
 - [Mexico’s presidential frontrunner defends sweeping legal reforms](ea9e3435-3b87-4a82-9c0f-6611b869cfca.md) · *ft*
 - [Vegan chocolate chip cookies — a Honey & Co recipe](3e546aac-db1a-4914-bb6b-a8f173a78fae.md) · *ft*
 - [Investors lose enthusiasm for signature Trump economic programme](86db6de8-d25b-4b1a-875e-7bff6679566d.md) · *markets*
@@ -62,6 +69,7 @@
 - [A journey into Britain’s murky colonial hinterland](375f328c-e0b9-4610-a646-fc87a25bc776.md) · *ft*
 - [FCA surprised by criticism over ‘name and shame’ proposal, says chair](efcad16e-3229-45b5-a469-d3f55257fea9.md) · *markets*
 - [Ukrainian suspect in Russian influence case goes into hiding](6597fe6b-1c13-4d99-99a6-ab41d1a786c1.md) · *ft*
+- [Tory MP Natalie Elphicke defects to Labour in fresh blow to Rishi Sunak](c43f44bd-e81e-4dec-a283-d19411a3a8db.md) · *ft*
 - [Siemens Energy announces new chief and job cuts to revive wind business](6091b72a-f25b-440d-9b45-d65146892ba1.md) · *ft*
 - [Alliance Pharma hit by delayed results and chief’s exit](35470484-48e3-44ba-b8d3-3f8d1a22509b.md) · *ft*
 - [Spacey Unmasked — Channel 4 documentary presents new sexual misconduct allegations from 10 men](6922602d-fc57-4f00-8755-e9339a6e5eb0.md) · *ft*
@@ -72,6 +80,7 @@
 - [Aston Villa aims to ‘kick the door down’ to the Premier League Big Six](81eb92db-3e7d-4b45-a1a4-89f78530b87e.md) · *ft*
 - [The path to UK-India friendship is littered with obstacles](e5eb28ff-8df1-493e-af5d-19c5dbe01259.md) · *ft*
 - [Record Brazil floods kill 95 and cause $1bn damage](dec816f8-1f53-4c47-939c-874efb8218c6.md) · *ft*
+- [Kate Forbes appointed deputy first minister of Scotland](0ce43d71-a99a-4ee5-8ea8-a625e80014d6.md) · *ft*
 - [Alstom starts to repair its financial train wreck](521c1b45-e4b9-4edd-a4a6-954531b29d55.md) · *lex*
 - [CVC takes stake in owner of paint group Farrow & Ball](70454180-ca8b-4b9e-ad84-e63a8d28abde.md) · *markets*
 - [UK to expel Russian defence attaché for spying](f8da328a-2785-4f35-948e-f6375e12bf13.md) · *ft*
@@ -82,8 +91,11 @@
 - [The Lex Newsletter: Disrupted times](fed5a14b-00ca-48f3-873b-4213b39ee161.md) · *lex*
 - [Hedge fund boss Paul Marshall loses case over silver salvaged from shipwreck](a49a44ca-8a1c-446c-b957-495398d1f348.md) · *ft*
 - [Volkswagen warns Brussels against raising tariffs on Chinese electric cars](7441f808-8302-4344-a0b9-3f52d86e9d90.md) · *ft*
+- [Fox hopes for US election ad boost after ‘disappointing’ primary](13dc914f-c05a-4ba8-8f3d-b022c0e0dcf7.md) · *ft*
 - [The Cherry Orchard, Donmar Warehouse review — Chekhov’s drama becomes a play for today](5ed2f4ee-ae2b-4f5d-81ad-b4c2cf9f3445.md) · *ft*
 - [Look sharp in the season’s best pointy shoes](54813f8d-6b54-441f-a29a-ef27eae7ffe5.md) · *ft*
+- [Why is CEO-churn on the rise?](227a4a45-2231-4040-b4dd-480b572d7ea6.md) · *ft*
+- [Ron Miles: Old Main Chapel album review — live set pays tribute to the late trumpeter](b0f174c1-1df2-4ccc-8a68-342949631d79.md) · *ft*
 - [EU agrees to arm Ukraine using profits from Russian state assets](10d3f259-44fe-4361-b322-2a485a0efe45.md) · *ft*
 - [AG Cook: Britpop review — a sprawling album from an innovative musical stylist](4cb5d1c3-59dc-4f29-b20c-246f39680703.md) · *ft*
 - [Traders boost bullish bets on European gas prices](9977fa97-d99e-46b9-a7b9-6c225c56735e.md) · *markets*
@@ -100,6 +112,7 @@
 - [FirstFT: US will stop sending weapons to Israel if it invades Rafah, warns Biden](deafb37c-96a5-4a47-b914-a91da95d2872.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](0c25d00d-e4b7-4386-bec3-18c90a85c60d.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](12016031-6cc2-4bdf-b1db-a3518ee18070.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](17828d4e-c5fd-4487-a805-b5876181d6be.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](1937f3d0-62bc-49dc-b3c0-7e1defa09ed5.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](243403bc-4505-4738-b089-14b441016526.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](24838a36-6d89-4641-bf00-a36c02523010.md) · *ft*
@@ -113,6 +126,7 @@
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](5f6a2b98-794e-450a-9d2b-5b5fb04dd901.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](6074f12b-e6f7-40b7-990a-8739689298a5.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](721d2531-fa6e-44a2-b9e8-a92e9b51cee1.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](72244ca4-9d7f-449d-911d-58edcc383ab7.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](779ac4b1-2308-4a24-b7a6-bcab0cd8efeb.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](7967ea04-af9e-47e9-922a-30b6775dc74e.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](7e0959f5-b452-4c71-ada4-b4df4a309a36.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-05-07
 
-143 articles · [May 2024](../README.md)
+156 articles · [May 2024](../README.md)
 
 - [Letter: If only politicians grasped public mood on migrants](4c97228c-60e8-4883-ae27-efdc1f4c2d64.md) · *ft*
 - [Letter: Bit of clarity on London super sewer’s finances](aece50e7-b36e-49d5-ad6b-c7447d8b3f5d.md) · *ft*
@@ -24,6 +24,7 @@
 - [Governments slap taxes on EVs as $110bn fuel duty shortfall looms](9e4e38af-acb6-426b-9cd5-5f7e938d4443.md) · *ft*
 - [It is right that reinsurers are finding it harder to fly under the radar](fe2045fa-dee9-4755-8e57-70474dd6c1cf.md) · *ft*
 - [Transcript: The Five Minute Investor from Money Clinic — Are share buybacks good news for investors?](66cbdc93-8757-493d-afab-1c03b3432686.md) · *ft*
+- [Petrit Halilaj, Metropolitan Museum review — friendly neighbourhood spider sculpture](0cdf3a10-e69d-4a75-8b21-fd699cd29b9d.md) · *ft*
 - [Undocumented workers navigate limbo of New York’s underground economy](f0e38c4d-e875-406d-a61b-78cb7c79a4eb.md) · *ft*
 - [Death and succession at Berkshire](cf0e2629-0ee5-4866-b641-8cc676d684ab.md) · *ft*
 - [How deep are the problems at St James’s Place?](54a93482-2f26-4643-b4df-05ad00e862ed.md) · *ft*
@@ -38,6 +39,7 @@
 - [UniCredit boosts profit forecast](9b413b71-3f3e-46a2-ade8-98c0c6f788a5.md) · *ft*
 - [Xi Jinping lashes out at Nato over 1999 Belgrade bombing ahead of Serbia visit](ca536cdb-8847-4c2e-9eca-1621e48a04dc.md) · *ft*
 - [Australia’s central bank says higher inflation could push rate cuts to 2025](a032cb64-c37e-45dc-8f90-7db5c341842d.md) · *ft*
+- [European banks need more than fear of missing out to perform from here](16aa8f48-12e2-4063-ab5d-07bd98239287.md) · *lex*
 - [American endowments’ complicated love affair with private equity](ab5d0b6b-80af-4a76-8c6a-8cfe6d68b8c9.md) · *alphaville* (markets)
 - [Rishi Sunak’s ‘hung parliament’ claim rests on heroic assumptions](b06ae351-a2de-4eb6-937a-0120b01bbe8d.md) · *ft*
 - [Saudi Aramco to increase dividends despite drop in profits](76c6552c-060d-4d4d-866b-c8001d817148.md) · *markets*
@@ -49,6 +51,7 @@
 - [UK construction activity grows at fastest pace for more than a year](ef627bf0-27c9-4a0e-918c-b1adb0b42800.md) · *ft*
 - [Nissan locked in ‘survival game’ in China, warns chief executive](99064005-01a1-4415-add7-37941ed02338.md) · *ft*
 - [The Nintendo Switch has had a great run](1f6b3843-1e2c-41fc-afeb-59cb852cea29.md) · *lex* (technology)
+- [The Met Gala — too-tight corsets, sustainable fabrics and a spotlight on Galliano](0ef3fd7b-f701-45b1-91f7-5b375b12d1f5.md) · *ft*
 - [Woodside faces tough balancing act after investor revolt over climate](7fc0027b-5437-4a41-a6b9-42aa3a439f6b.md) · *markets*
 - [Russia arrests US soldier on theft charges](e2846be4-6c1a-49c6-a097-d520a81989fe.md) · *ft*
 - [Disney shares fall 9.5% despite first profit in core streaming business](7882c7a5-dae7-4726-946e-910edf70ee55.md) · *technology*
@@ -67,6 +70,7 @@
 - [John Swinney elected first minister of Scotland](e7d4370b-8bd8-40b6-96ba-fa3c1b70b589.md) · *ft*
 - [Boeing supplier Spirit AeroSystems’ cash and inventory woes mount](28d7ec3b-9561-42f0-a24e-286ec844fc0b.md) · *ft*
 - [Long Play festival hits high with sensational performance of Steve Reich masterpiece — review](6adf885f-a8fd-4799-8a01-52e869b8de8a.md) · *ft*
+- [WisdomTree faces new battle with largest shareholder](12ff9b9a-dc81-4a87-aa1f-2b20bf38787c.md) · *markets*
 - [Salman Rushdie: Through a Glass Darkly review — BBC interview gives an unsparing account of knife attack](c4893823-58da-4336-99c4-2537604a88a7.md) · *ft*
 - [Biden has to find a way to convince Americans on the economy](ec6686ce-0b8b-4d21-a75f-a26e353fe587.md) · *martin-wolf*
 - [Actor Maxine Peake: ‘People are looking for an alternative universe — a mystery’](cd4d4d3f-17e4-4663-9964-e208512cab71.md) · *ft*
@@ -80,6 +84,7 @@
 - [The long shadows of America’s growing debt](29b43684-261c-4b5b-af7d-ab72c7c06a38.md) · *markets* (ft-view)
 - [Benjamin Netanyahu’s dilemma: save the hostages or his government](0b9f0cc6-daae-4727-9ce7-786de618b88f.md) · *ft*
 - [UK probes ‘potential failings’ at military contractor over suspected China hack](b21c9eba-54c4-46c6-bd99-e9554c4660d9.md) · *technology*
+- [Sky-high inflation forces Argentina to circulate first 10,000-peso notes](1d8701f7-c9a9-417b-851a-84f54df0b438.md) · *markets*
 - [TikTok challenges ‘extreme’ US divest-or-ban bill in court](4169578d-4dd1-4972-bfe3-b77a757f1ca6.md) · *technology*
 - [Ford ready to restrict UK sales of petrol models to hit electric targets](ff0f3966-0565-434b-81a7-9b2bb3c20e21.md) · *ft*
 - [US revokes licences for supply of chips to China’s Huawei](cf965960-b083-49ee-bae1-6ce95fe872a3.md) · *technology*
@@ -88,10 +93,17 @@
 - [Garrick Club votes to allow women members for the first time](3f144d85-2004-4cfe-93aa-233def6ecbc7.md) · *ft*
 - [Judge in Donald Trump classified documents case postpones trial indefinitely](e9b4e5a9-4676-4f07-b051-a4b95cc19afc.md) · *ft*
 - [Labour accuses Rishi Sunak of failing patients on NHS waiting times](95d34766-cddd-4a69-b897-2d631fa6c2d9.md) · *ft*
+- [FirstFT: US revokes Huawei licences](3a1b12e9-c7f0-4eaa-8882-36781d2458e3.md) · *ft*
 - [Working It Live: How to future-proof your career](b3cc4c67-03ea-4339-bb55-364018ad0be4.md) · *ft*
 - [Transcript: What’s next for Warren Buffett](1206b492-b6d5-429a-91a9-4f59cb26a346.md) · *ft*
 - [Reddit beats expectations in first results as a public company](af791286-5fc0-42b0-8cf7-7678099f78de.md) · *technology*
+- [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](0e0e3417-c814-4620-8844-90b582e4feb7.md) · *ft*
+- [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](0f3170e2-11ed-4c30-b1df-aa45f2ac8efd.md) · *ft*
+- [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](10ee2e9a-e6fa-48b1-b630-8ee528df8805.md) · *ft*
+- [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](13835fa8-0f8a-4769-bc08-fcb5ff8f5731.md) · *ft*
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](160ec0a7-22fc-46dc-a0d0-94e8ef3620ae.md) · *ft*
+- [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](194776dc-2f6d-4147-b20a-a7ae458e4101.md) · *ft*
+- [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](1960f344-3032-4cbd-972b-99b191a58483.md) · *ft*
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](248bf06e-6bd6-4b8c-8ee0-f16834044c74.md) · *ft*
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](26fb3a18-1d7d-495e-9d91-38d67a11f744.md) · *ft*
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](275bde2d-a02f-4211-b328-a95f380b5287.md) · *ft*
@@ -141,6 +153,7 @@
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](fff41f24-877e-4b85-a528-90a85e5322ab.md) · *ft*
 - [Correction: Epsom Col­lege](de28a544-7e05-44ab-8042-5279e489088a.md) · *ft*
 - [FT Crossword: Number 17,729](3cf0cf0b-33fe-43a2-8c9b-785f0236a4b0.md) · *ft*
+- [Holding back the floods for 40 years: Thames Barrier is due an upgrade](027a0d94-90f6-4841-94c1-b974ac895adb.md) · *ft*
 - [What should the Bank of Japan do with its huge stock portfolio?](a452a9bc-5754-405d-8bb5-082d5caa60c1.md) · *markets*
 - [Ofcom adds pressure on tech industry to protect children online](2d9cfc7c-213f-4e4a-a5c8-c77c5d87206e.md) · *technology*
 - [Deal surge shows how Japan is up down under](ce37ac7c-c8fd-4c03-92cd-b20e50cd874d.md) · *ft*

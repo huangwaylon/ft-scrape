@@ -1,6 +1,6 @@
 # July 2024
 
-238 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
+350 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -29,12 +29,12 @@
 | [2024-07-08](08/) | 12 |
 | [2024-07-07](07/) | 3 |
 | [2024-07-06](06/) | 3 |
-| [2024-07-05](05/) | 10 |
-| [2024-07-04](04/) | 9 |
-| [2024-07-03](03/) | 10 |
-| [2024-07-02](02/) | 11 |
-| [2024-07-01](01/) | 8 |
+| [2024-07-05](05/) | 15 |
+| [2024-07-04](04/) | 60 |
+| [2024-07-03](03/) | 19 |
+| [2024-07-02](02/) | 31 |
+| [2024-07-01](01/) | 35 |
 
-**By section** (an article can be in several): lex 67 · alphaville 64 · equities 62 · ft-view 23 · unhedged 16 · martin-wolf 5 · gillian-tett 1
+**By section** (an article can be in several): (none) 104 · lex 67 · alphaville 64 · equities 62 · ft-view 23 · unhedged 16 · martin-wolf 6 · markets 6 · technology 1 · gillian-tett 1
 
-**By source**: listing 238
+**By source**: listing 238 · sweep 112

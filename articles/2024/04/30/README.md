@@ -1,6 +1,6 @@
 # 2024-04-30
 
-164 articles · [April 2024](../README.md)
+167 articles · [April 2024](../README.md)
 
 - [Letter: Cor­rect­ing a point of law on Israel gen­o­cide charge](3fa4c2ca-1173-4d77-8d57-a7f99590cf32.md) · *ft*
 - [Letter: Advanced extra­ter­restri­als find Voy­ager 1. Just ima­gine](a39fe04d-44e4-44d3-9f62-a00dc8e539fa.md) · *ft*
@@ -28,6 +28,7 @@
 - [The bitter fight over the legacy of Northern Ireland’s Troubles](543a20e4-eaea-4588-b743-49ebea644dd8.md) · *ft*
 - [Five of New York’s most exciting new-wave Chinese restaurants](49476621-5847-4067-8be1-4ac45a1c9a79.md) · *ft*
 - [Redstone’s new Paramount and Skydance merger offer](d4570466-e89e-4469-b9e8-7a79b7eade2c.md) · *markets*
+- [The Five Minute Investor from Money Clinic: Why liquidity matters for investors](64ff9061-453e-45e1-bce3-fcf3881c3c44.md) · *ft*
 - [China’s politburo pledges more support for economy facing ‘many challenges’](57ecca33-cea5-4432-9731-f55c4271ad45.md) · *ft*
 - [HSBC’s Noel Quinn to step down after 5 years as chief executive](f9648510-13c7-47ab-9e9a-91169db5925f.md) · *ft*
 - [Transcript: The Five Minute Investor from Money Clinic — Why liquidity matters for investors](febe25ee-293b-4cb6-8074-f7d219e456a7.md) · *ft*
@@ -35,6 +36,7 @@
 - [This CEO is really making the most out of his employee discount](93c56aff-7065-419c-ac24-5cbd0b4ff0f7.md) · *alphaville*
 - [‘Russian fertiliser is the new gas’ for Europe, top producer warns](90d977e6-ea05-4e49-a725-09234eecd147.md) · *markets*
 - [What does Elon Musk’s China trip mean for Tesla?](a2104f00-d9c8-4999-9400-7a712d022f79.md) · *technology*
+- [Hong Kong joins global crypto ETF race](5bcd37ae-abd0-4eb4-8c23-b0ae1a7c5f84.md) · *markets*
 - [FTAV’s further reading](c4ce3418-dd1e-45f8-a44f-6f7fd50acc85.md) · *alphaville*
 - [Germany propels eurozone growth to 0.3%](a53166a5-8c62-43be-9ec7-6e95d0fc4338.md) · *ft*
 - [Santander profits up 11% on higher interest rates](bbbaa92c-e65c-4be3-92c6-d7eaf89f75f8.md) · *ft*
@@ -166,3 +168,4 @@
 - [FT Crossword: Number 17,722](190134e5-7a58-4c7e-9ae1-ec0bc08a0852.md) · *ft*
 - [Letter: The reason Keynes argued for an active fiscal policy](b8c851d5-15d7-4c22-a5b6-d1f8cd866532.md) · *ft*
 - [Letter: Study of political economy — now that has real impact](1c57191b-0108-4f50-814a-4b09cc93b4de.md) · *ft*
+- [Letter: Memo to Labour — how to keep buyout bosses in UK](5ac9d9e7-9033-4139-a765-9682dd92b5b4.md) · *ft*

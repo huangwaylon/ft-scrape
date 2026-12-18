@@ -1,6 +1,6 @@
 # 2024-04-22
 
-163 articles · [April 2024](../README.md)
+164 articles · [April 2024](../README.md)
 
 - [Geography class: Dubai battles flood waters as historic storm causes chaos](46c7f948-48be-4fd8-bdd7-73627784ac4f.md) · *ft*
 - [Economics class: UK rental costs rise at record 9.2%](3c91d965-f4fb-47ed-9617-f2c4f97ec0d0.md) · *ft*
@@ -158,6 +158,7 @@
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](e96de0de-5a9a-48a9-8a97-59665bb774a0.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](eaab17e9-e827-4f7e-ac89-9a2b7a67981c.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](eb98687d-d16f-437e-85bd-a3895617fb65.md) · *ft*
+- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](f28c3dbf-66fd-43a9-b5a8-cd7d2bd68ff0.md) · *ft*
 - [Joe Biden tells Volodymyr Zelenskyy US weapons will arrive ‘quickly’](742be420-1bb2-4c94-9684-fb8a7f20186b.md) · *ft*
 - [FT Crossword: Number 17,715](21569b60-d4ea-4ef3-a8f5-f4d460ffb269.md) · *ft*
 - [Letter: Ukraine analysis conjures Shakespeare comparison](f4b43ece-1c7f-43de-afa9-ed31d0c48d4f.md) · *ft*
