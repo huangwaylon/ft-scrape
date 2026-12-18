@@ -1,6 +1,6 @@
 # 2026-12-18
 
-56 articles · [December 2026](../README.md)
+59 articles · [December 2026](../README.md)
 
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
 - [Trump’s allies turn on each other as president’s grip on Washington slips](21a741bb-3548-47b0-8753-bcb5710b305b.md) · *home*
@@ -57,4 +57,7 @@
 - [Historic aluminium squeeze on the LME drives up costs for manufacturers](e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc.md) · *home*
 - [UK government drops clean energy target](35337ffd-5194-454c-b5f1-bfc4f22f4538.md) · *world*
 - [Publishing boss Joanna Prior: books are ‘ridiculously resilient’](05b34173-652d-46b3-ae29-91f6720a696d.md) · *companies*
+- [Scott Bessent’s ‘stealth QE’ is going into overdrive](9662c4a1-b4af-405f-b1e5-65d3471a57a7.md) · *markets*
+- [Wealth managers fail to beat ‘simple portfolio’ despite high fees](89e30b2e-b0bc-4c74-b493-c20d45ec110c.md) · *companies*
 - [FT People of the Year: Dario and Daniela Amodei](879ec638-f7ff-43f3-9409-ca734c639a0a.md) · *home*
+- [What’s in Burnham’s 10-year plan?](872b6dca-254b-4419-82b8-5507304642a2.md) · *world*
