@@ -1,6 +1,6 @@
 # 2026-12-18
 
-36 articles · [December 2026](../README.md)
+37 articles · [December 2026](../README.md)
 
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
 - [Trump’s allies turn on each other as president’s grip on Washington slips](21a741bb-3548-47b0-8753-bcb5710b305b.md) · *home*
@@ -16,6 +16,7 @@
 - [Anthropic debates whether AI chatbot might deserve rights](162b3a6b-db18-4194-8e7f-29e41be50ebd.md) · *companies*
 - [London’s best new restaurants of 2026](89faeeab-5355-493b-875b-7a87ef727f7a.md) · *world*
 - [Europe’s extreme drought exposes business to water stresses](548804b5-855f-44b4-8910-da0d30b2d672.md) · *companies*
+- [FTAV’s big Xmas charts quiz](40a3feb8-f254-4c40-8e00-074feba654d1.md) · *home*
 - [The looming hazards in the UK’s corporate reporting overhaul](337807f1-4850-4329-837c-9598298c5f14.md) · *companies*
 - [Forget ‘M&Ms and cheap wine’: UFC owners bet £4.5bn on transforming theatre](445299f2-86ae-4084-bd29-21f9c790bfa7.md) · *companies*
 - [The Iranian port city on the front line of the war](f69aa407-4797-4e67-9143-47ade47a6c57.md) · *world*
