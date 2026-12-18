@@ -2555,5 +2555,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "ce85d2ed-2e51-4f15-acfc-b39474a0832a": {
+    "firstSeen": "2026-12-18T07:14:54.898Z",
+    "feed": "markets",
+    "title": "Momentum vs volatility vs fundamentals",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

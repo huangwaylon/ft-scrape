@@ -1,6 +1,6 @@
 # 2026-12-18
 
-35 articles · [December 2026](../README.md)
+36 articles · [December 2026](../README.md)
 
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
 - [Trump’s allies turn on each other as president’s grip on Washington slips](21a741bb-3548-47b0-8753-bcb5710b305b.md) · *home*
@@ -37,3 +37,4 @@
 - [Are you buying BP?](b539c89b-9e9b-4b89-939e-48960d7ccfaf.md) · *companies*
 - [AI: The CEO View](2427d882-a192-47e1-87e0-8da450b3a1a4.md) · *technology*
 - [Italy’s stance on climate reforms may risk EU budget talks, Sweden warns](477b6ef2-2cef-41b4-97bf-412c18f935e6.md) · *world*
+- [Momentum vs volatility vs fundamentals](ce85d2ed-2e51-4f15-acfc-b39474a0832a.md) · *markets*
