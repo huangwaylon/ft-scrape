@@ -1,12 +1,13 @@
 # 2025-05-25
 
-41 articles · [May 2025](../README.md)
+44 articles · [May 2025](../README.md)
 
 - [Investors pile into rocks to absorb carbon emissions](ffc2d60d-49fd-4d8c-ba2f-ee55b0447dff.md) · *ft*
 - [EU close to reaching climate goals despite green backlash](4abde860-5977-43f4-8d94-8bd3f013931b.md) · *ft*
 - [Shakti Prana, a blissful new lodge in the shadow of the Himalayas](cb43d887-4808-4bd8-b4e9-eba27c4a8172.md) · *ft*
 - [SoftBank’s Masayoshi Son floats idea of US-Japan sovereign wealth fund](eb449f73-3bdd-4be7-ab82-bf319b6e051c.md) · *ft*
 - [DR Congo eyes US minerals deal tied to peace in rebel-hit east by end of June](dbebe2e4-810c-4fec-b587-faf9533fa51b.md) · *ft*
+- [Trump’s new remittance tax leaves migrants loopholes](ca062c4f-072f-483b-acda-f0109bb92d2a.md) · *ft*
 - [Designer Valentin Loellmann: ‘Everybody told me I couldn’t do it. So of course, I had to’](9cea89dc-9717-4150-a500-8f002393dc1f.md) · *ft*
 - [Canadian pension giant to invest more than £8bn in UK](ebbafbf5-5e6a-4015-bf8f-3f66102ce420.md) · *markets*
 - [Foreign Office staff in London face major cull](9bac6ef9-4f6d-41b3-92ec-2a6b235a1722.md) · *ft*
@@ -33,6 +34,8 @@
 - [Donald Trump calls Vladimir Putin ‘crazy’ after record air attack on Ukraine](01bc7e5a-f846-4833-b861-bbfc0029a0e9.md) · *ft*
 - [Latin America trade halt with China would be disaster, says outgoing OAS chief](68699070-d5ef-4dbf-80da-3c579f6d1b1b.md) · *ft*
 - [Oil chiefs warn of end to US shale boom](2ca65bb8-335d-4fe4-a43a-7fb20bc9d396.md) · *markets*
+- [King Charles to walk diplomatic high wire with Ottawa speech](a87a3436-814d-4dda-a997-d8fe4a867bd1.md) · *ft*
+- [‘Mission Impossible’ and ‘Lilo & Stitch’ lift hopes for summer box office](e5921705-c4d5-4922-b5cc-bb0e7a810e7c.md) · *ft*
 - [Federal Reserve’s Jay Powell urges US university students to protect democracy](afc28dce-ed2b-430d-8a7e-0ac5ed442eff.md) · *ft*
 - [Business school professors’ picks](047367e4-a25c-4fe5-a1a9-fa79c9ebb9c4.md) · *ft*
 - [School politics class: Starmer hopes to banish ‘battles of the past’ with EU reset deal](e22350f9-1c30-4ffc-b5f8-e6323ec08a37.md) · *ft*

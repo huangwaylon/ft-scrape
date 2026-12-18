@@ -1,12 +1,44 @@
 # 2025-08-03
 
-8 articles · [August 2025](../README.md)
+40 articles · [August 2025](../README.md)
 
+- [Japanese farmers’ bank vows caution after $12bn loss from Treasuries bet](3e95d3f7-1880-449a-b968-dce06456e1e0.md) · *markets*
+- [The remote Australian port caught in a US-China security tussle](1d503288-85bf-44fb-9ec5-0c18ace65c09.md) · *ft*
+- [Darktrace targets revenues of $1bn in US expansion drive](c7caeaec-e7eb-495c-8428-2f8bc648de59.md) · *technology*
+- [Police on My Back — The Equals’ 1967 track was a breakthrough for British pop](6a3b25af-ecc8-4e42-bf16-a6fed151b2c4.md) · *ft*
 - [Europe’s electricity system tested by heatwaves as air-conditioning use soars](23b3dc59-b40f-48e2-ad93-e301de7ac5f2.md) · *ft*
+- [Heritage garden tools are in the spotlight (and on the catwalk)](d919d6d4-5db4-478c-8f26-7f9c81501d3e.md) · *ft*
+- [US companies deny record number of shareholder votes](539d68a5-db6c-4abe-91c4-c510c996001c.md) · *markets*
 - [Private jet start-ups hit an air pocket](647ff0b5-fe45-4703-b932-e2ecee7a54af.md) · *lex*
+- [‘The pie is big’: French railways open up to European rivals](26df9166-6cdf-4393-b793-7fe81815e321.md) · *ft*
+- [Six dreamy homes in the Med](d0f09a89-0d35-457f-ba47-7eb30ea51287.md) · *ft*
+- [Unspoilt Italy – the best independent hotels in the Mezzogiorno](55ebb044-3d37-42d1-836c-bc9c2430529d.md) · *ft*
+- [In charts: Death of the season ticket](2c85492b-8a16-40b7-b2f0-a9fa5622e147.md) · *ft*
 - [Wall St and Silicon Valley ride high as tariffs hit Main Street](aefad7d1-e809-4a16-8acd-6e2ef9f28ebe.md) · *equities*
 - [With late night calls, even bedtime isn’t boss-free](f1ff50f0-2ad7-49aa-8d17-122a293af20a.md) · *ft*
+- [The business font of all evil has won](023cff87-c8af-4fae-a197-05e202b9fc38.md) · *ft*
+- [Trump tariffs are ‘unsustainable’, says Mexico’s auto sector chief](6071e89d-ea95-4190-adb9-67a89c747f2b.md) · *ft*
+- [Influencers in Number 10? Inevitable](6a2cdac8-92f8-4278-91bc-473f34c60577.md) · *technology*
 - [European bank shares hit highest levels since 2008](c75ed243-d9d5-4013-b9b1-6e01617ce70d.md) · *equities*
 - [How VPNs knocked a hole in online safety efforts](915d380a-7d1f-46b3-9dcb-536e832114fd.md) · *ft-view*
+- [Starbucks takes aim at Chinese rival Luckin in Manhattan coffee showdown](993928db-28c6-4655-8e5d-35d901928683.md) · *ft*
+- [US rail customers urge regulators to block Union Pacific-Norfolk Southern deal](c948bbb5-3ed0-4886-b8e6-646f63bb98ba.md) · *ft*
+- [UK to spend an extra £100mn boosting border security](b2b46b4c-145a-493c-8b97-c659c4de04b7.md) · *ft*
+- [Russian oil depot in Sochi set ablaze by Ukrainian drone strike](365d7e93-e860-4f62-8898-d610a22bdfb7.md) · *technology*
 - [We can’t blame all global trade chaos on Trump](f399fccb-20fc-4d7a-88f5-a878f0c13b61.md) · *ft*
+- [The brave new world of trade has arrived](040a6816-4fc6-4014-bb26-45c9e814de9b.md) · *ft*
+- [Opec+ raises oil production quotas to two-year high](60baf8ed-9652-415d-9a78-51e2c00f686a.md) · *markets*
+- [‘Knives out’: Switzerland descends into blame game after US tariff shock](6804c076-4961-4373-a4f8-1e59ab5d7f8b.md) · *ft*
 - [Will Chinese exports continue to defy Trump’s trade war?](266ba632-ae62-43b2-896a-cd2f405d14ab.md) · *equities*
+- [Derk Sauer, western media magnate in Russia, 1952-2025](83da19d8-df22-4fa0-b6c3-2e1874c6fff6.md) · *ft*
+- [Motor finance redress scheme to cost banks up to £18bn, says FCA](90e2efe6-28de-427e-ad95-e3a62cbdd85a.md) · *markets*
+- [Housing is where the buck stops](067cd458-0029-4f32-b6d9-f82716625654.md) · *ft*
+- [Poorest US workers hit hardest by slowing wage growth](cfb77a53-fef8-4382-b102-c217e0aa4b25.md) · *ft*
+- [Further uncertainty expected over Trump’s tariff rollout](4f5349d4-a61a-43fc-8557-f4185ba0186b.md) · *ft*
+- [Canada holds out hope of trade deal as US talks tough on tariffs](6ede6426-43bc-4f88-b0db-2b981b430bc5.md) · *ft*
+- [Boeing defence workers set to strike on Monday in fresh blow to planemaker](fcc3bb7b-e6ac-4bf8-b0b8-bdb25d898f12.md) · *ft*
+- [FirstFT: Trump tariffs push Chinese exporters to rethink south-east Asia pivot](8ac83838-5fa8-4434-a1bb-c5cc0aad77ad.md) · *ft*
+- [Plastics a ‘grave’ danger to health, scientists warn before UN talks](09108445-c1cb-45c2-b145-d767d56aeb7b.md) · *ft*
+- [FT Crossword: Number 18,124](a649ecd9-340f-40cd-a08a-3b453e4ca245.md) · *ft*
+- [Singapore’s GIC takes 25% stake in Spanish broadband venture](1c953e85-0fc1-410d-8c59-d7a432ed5c41.md) · *ft*
+- [Texas governor orders arrest of Democrats who left state to prevent redistricting vote](5d46e06c-c6f3-4425-b9f1-6f5bd77f5906.md) · *ft*

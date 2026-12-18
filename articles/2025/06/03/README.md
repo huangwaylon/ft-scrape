@@ -1,6 +1,6 @@
 # 2025-06-03
 
-101 articles · [June 2025](../README.md)
+102 articles · [June 2025](../README.md)
 
 - [Ukraine targets Russian airfields in multiple drone strikes](e9e88f11-af46-4f2e-9bdd-c8c5b3e97d29.md) · *ft*
 - [Letter: AI governance is only way to maintain our freedoms](be153722-1ea8-4fd1-849c-a39dd9d212cf.md) · *ft*
@@ -89,6 +89,7 @@
 - [What next for Thames Water?](a59451c4-dd9b-4cdf-aed2-26f2a4f6096e.md) · *markets*
 - [A new nationalist victory in Poland](c4ab0a7e-1d07-49e7-b9c3-308cdbe58dda.md) · *ft-view*
 - [Citi scraps restrictions on dealings with gun merchants](803b9389-ee3e-4b15-92b2-98c5528e1214.md) · *ft*
+- [BCG launches internal probe over work on Gaza aid overhaul](2b239c0e-9f36-40c0-a283-9374917bd543.md) · *ft*
 - [Elon Musk derides Donald Trump’s tax bill as ‘a disgusting abomination’](14de01cf-4a34-4d9c-92e4-dbd7e1981e52.md) · *ft*
 - [BlackRock removed from Texas blacklist after climate policy rollback](8b507afa-2cc4-4e3d-b833-249a7ab8df14.md) · *markets*
 - [Stock market party but why?](c8dd0fe6-95a6-434e-8b4b-4d36e2313427.md) · *ft*

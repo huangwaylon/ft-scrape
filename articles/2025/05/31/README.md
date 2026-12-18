@@ -1,6 +1,6 @@
 # 2025-05-31
 
-59 articles · [May 2025](../README.md)
+60 articles · [May 2025](../README.md)
 
 - [Letter: RHS! For peat’s sake!](ac283897-1d72-462d-9e7b-9fea42651d7c.md) · *ft*
 - [Correction: 32-bit binary counter](e6afc16b-2289-4140-ad1c-bbe688449e48.md) · *ft*
@@ -17,6 +17,7 @@
 - [Japan faces big decisions on tackling bond market volatility](9d1ae0ba-503e-41ae-9196-6e50d525da01.md) · *markets*
 - [Do Republicans still care about debt?](b6b7b8a4-9feb-4fa5-b0ca-d7a739d6fc05.md) · *ft*
 - [Swamp Notes: Do Republicans still care about debt?](e24b0bae-73c9-457d-97fc-7b43b5fb25b0.md) · *ft*
+- [My Days: Fretwork album review — a fascinating blend of ancient and modern](359e8914-275c-4053-8d09-4c1219025820.md) · *ft*
 - [Return of 100% mortgage gathers pace as lenders target first-time buyers](8349f57f-89b3-4f34-8e6c-1585c2190610.md) · *ft*
 - [For Pop Mart, tiny blind boxes are big business](cc083f49-90a5-4645-a039-0d1f88d2a0e4.md) · *lex*
 - [A public route for investors into growing private finance](417541f4-9a7f-47e0-a97a-5d249f9d82fe.md) · *markets*

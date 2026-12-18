@@ -1,6 +1,6 @@
 # 2025-05-27
 
-95 articles · [May 2025](../README.md)
+98 articles · [May 2025](../README.md)
 
 - [India’s crypto industry urges tax cuts as Donald Trump support softens New Delhi stance](528de801-fe00-4e36-a3aa-1080937b646e.md) · *markets*
 - [Trump ‘not happy’ but powerless in face of Putin missile strikes on Ukraine](c81fb96b-bf2f-4a66-b672-197d2a4b3ec5.md) · *ft*
@@ -18,6 +18,7 @@
 - [Humanoid robots spark debate about safety, form and function](02f72125-dbc9-451d-84f8-1dc9e8bfb8ee.md) · *technology*
 - [Call for entries: Europe’s Leading Start-Up Hubs 2026](931a2ae6-09f6-45a9-b7f1-a1c22166bf85.md) · *markets* (technology)
 - [UK turns to shorter-term borrowing as fiscal pressure mounts](252f69b3-0150-4774-92ef-ece8c4b7fd4f.md) · *markets*
+- [European companies hail Japan’s embrace of non-US defence procurement](d60b5486-2fc1-4b26-ae19-ce34e30d35e3.md) · *ft*
 - [Marseille 1940 by Uwe Wittstock — Varian Fry’s mission to rescue Jewish intelligentsia](d01dc318-dd7b-4c98-baaf-644ed91dedca.md) · *ft*
 - [Texas vs Nevada — the battle to woo companies is heating up](755cbe6b-4f5e-4bcd-90dc-4f659ed32b8c.md) · *markets*
 - [The much-loved village post office that it hardly pays to run](c4eaf62e-ddcf-4cb7-b922-4b118452fc1b.md) · *ft*
@@ -69,6 +70,7 @@
 - [Nigel Farage vows to scrap two-child benefit cap](34674714-c083-44f9-ad3c-a75c038c911b.md) · *ft*
 - [Trump media group to raise $2.5bn to build ‘bitcoin treasury’](0b943123-1c01-4e8b-ae4c-9eaaca4ec07a.md) · *markets*
 - [When bitcoin is the business model, investors should beware](b4bf613b-bbb9-4cac-b40f-adeacdf2d99f.md) · *lex*
+- [NPR sues Donald Trump’s administration over order to defund public broadcasters](f7a39fa6-6311-4a65-9124-cff8253d12c6.md) · *ft*
 - [US stocks jump as Donald Trump touts ‘positive’ progress on EU trade talks](a429ef9a-0178-4888-a9ab-03ed9791937d.md) · *equities*
 - [Rating agency bickering is a healthy sign for private credit](ac77fe86-c330-4f79-a2e1-066693a87029.md) · *lex*
 - [The true cost of arbitrary detention](fad6a8cf-dda2-4eba-a244-025748900263.md) · *ft*
@@ -86,6 +88,7 @@
 - [Will Rachel Reeves bend her fiscal rules to help balance the books?](4bb13ef8-49ce-498b-ad26-1b3dae7d6449.md) · *ft*
 - [Donald Trump warns Vladimir Putin he is ‘playing with fire’ in Ukraine](607c56ab-4259-424c-b7e7-c04e43001ca9.md) · *ft*
 - [The ‘big beautiful’ budget vs the bond market](d6449f2a-7591-488e-88e8-63cd24564d2e.md) · *markets*
+- [McKinsey sheds 10% of staff in 2-year profitability drive](68011c4a-8add-4ac5-b30b-b4127aee40ba.md) · *ft*
 - [Nvidia’s suppliers resolve AI rack issues in boost to sales](26ad4a47-aefd-4a96-9605-275027f83b53.md) · *technology*
 - [US vows to use ‘every tool’ in crackdown on international students](fb8a97db-991e-4d47-93f5-a663884f12a9.md) · *ft*
 - [US government will not renew Chevron’s Venezuela oil licence](d5ca9a30-60c6-4a27-9c09-bccf24588256.md) · *markets*

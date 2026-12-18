@@ -1,12 +1,13 @@
 # 2025-06-19
 
-75 articles · [June 2025](../README.md)
+101 articles · [June 2025](../README.md)
 
 - [Letter: Will Israel’s ‘secret’ facility be next in the spotlight?](5505a134-878f-4bd8-a6b7-6b3c836b57df.md) · *ft*
 - [Letter: Venture capital, the missing piece for start-ups](80b37e6b-0f66-4dd6-85ad-caf370565400.md) · *ft*
 - [Letter: Good to recall who pulled out of the nuclear accord](40d21d77-426e-45c0-a347-dd1d6564af6f.md) · *ft*
 - [Letter: What separates a unicorn from a dodo](7f5162df-6551-43b3-8d58-cc7e2303389a.md) · *ft*
 - [Letter: Making fast fashion sustainable requires consumer buy-in](8549ff9a-c4b6-4816-8f03-bbfbe4332049.md) · *ft*
+- [‘Sunbelt’ countries from India to Mexico tipped to overtake in clean industry development](8936a992-24cd-4b2a-87c3-b5782b6ff493.md) · *ft*
 - [Asia-Pacific Climate Leaders 2025: the interactive listing](37330039-b77b-4ade-b52b-2bea37e34416.md) · *ft*
 - [The Fed cuts US economic outlook](15708bbd-3347-4ba8-81fc-81b83f4fd918.md) · *technology*
 - [Biofuel prices jump as Israel-Iran conflict drives hunt for oil alternatives](09976ba4-c0bf-48b0-b02f-391bcbc0a375.md) · *markets*
@@ -15,16 +16,23 @@
 - [Hot property: five homes for sale in Skåne, southern Sweden](399c49da-ea08-4fd3-bf39-74d388da6aa4.md) · *ft*
 - [Transcript: The Fed cuts US economic outlook](1edd0be6-647e-463b-b3cd-9224baeee187.md) · *ft*
 - [Jenny Saville, National Portrait Gallery review — horror rendered with featherlight tenderness](54e06f7b-2369-4448-b15e-61b9a4144673.md) · *ft*
+- [Solar bankruptcies mount as Congress slashes green energy funds](5587b800-37d6-47fd-b8e3-70eab9ed6ceb.md) · *ft*
+- [UK rebuffs Thames Water creditor demands as administration looms](1e05a7ff-391d-44f4-96d6-800cba2d2e8c.md) · *ft*
 - [Lockheed Martin approaches UK government with air defence pitch](cc762511-18b9-4d29-985d-0116751ef59c.md) · *ft*
 - [Test for Europe as it tackles a crisis of confidence in green projects](78daf325-d54f-4994-bcd2-1f358540a5a7.md) · *markets*
+- [Best summer books of 2025: Fiction](0f2531a4-c8c7-4c8f-952c-072b36b16f69.md) · *ft*
 - [Trump, Japan and the era of ‘stick-holder capitalism’](119e4432-e01d-4738-ba66-0ea40cfdd999.md) · *ft*
+- [Forget the bullet train – the best way to see Japan is by classic car](f3352d1d-a740-4980-9a41-0ecef6fa1cf7.md) · *ft*
 - [Scottish Widows to slash UK equity exposure](bdb5aa88-8756-4881-b84a-f5aff66b52a4.md) · *equities*
 - [Tanker rates double as shipowners steer clear of Strait of Hormuz](23737db5-4e47-486d-9b70-d531cff083c5.md) · *markets*
 - [China made millions of drones. Now it has to find uses for them](65e4bb30-b04c-4f0e-8686-effb96398999.md) · *technology*
 - [Should we worry about Trump undermining the dollar?](5a225a33-a256-403c-881a-df6e9efa7780.md) · *markets*
 - [UK ministers urged to ‘get on’ with stronger homebuyer protections](62182ccf-d87e-45f4-bb11-13d826760e50.md) · *ft*
 - [Why Big Tech cannot agree on artificial general intelligence](d20e8c22-bc03-4404-ac93-f7886525d8d6.md) · *technology*
+- [America’s first golden share](15e191d2-8d73-4147-926a-4dff8b657f71.md) · *ft*
+- [Margaret Mitchell: artificial general intelligence is ‘just vibes and snake oil’](7089bff2-25fc-4a25-98bf-8828ab24f48e.md) · *technology*
 - [Iran’s exiled royal calls for regime change — but few are listening](fd7bba67-bb2a-410f-ab3e-024267f35c4f.md) · *ft*
+- [‘Fashion is a main character’ — shopping for Carrie Bradshaw in London](abdeb803-3a77-4ce9-be57-293b4d15fbd2.md) · *ft*
 - [Vladimir Putin’s investment forum fails to attract western companies](36b851b0-40fa-4ee1-ae3a-85800b73a616.md) · *ft*
 - [Why the EU’s migration dilemma is pushing the bloc further right](a5ed40d2-cf7b-4e00-a738-0452030ffe87.md) · *ft*
 - [Air India chair says crashed plane and engines had ‘clean history’](d548ef96-12bb-492c-8b31-639af9741475.md) · *ft*
@@ -35,21 +43,28 @@
 - [Spacs are hot again, and even Goldman wants a piece of the action](d1eaef78-2ca5-4c24-aea6-4dbed31a7dd8.md) · *alphaville*
 - [New Zealand freezes funding to Cook Islands over closer China ties](9ac9cc9b-c032-4860-8a36-416407ae3f9c.md) · *ft*
 - [Swiss central bank cuts interest rates to zero](42827c57-ce87-45ed-926b-9150d5976020.md) · *markets*
+- [Google suffers blow at EU’s top court over record €4.12bn competition fine](cd63dd58-37a6-4af8-8050-40b7405da2bb.md) · *technology*
 - [Absence of leadership forces Labour to play to electorate](38a32736-6321-4208-8678-944c3239e331.md) · *ft*
 - [EU weighs UK-style trade deal with US](459388f0-34e4-4787-9ad4-40643abd2cd4.md) · *ft*
 - [How a widow-maker bank trade is twisting the knife](b45b21f1-e0a8-4cc9-8171-7502335196af.md) · *equities*
+- [Trafigura’s strategic projects head to leave in latest senior departure](f3c67ef4-77c4-4e1b-9f91-83010686e0aa.md) · *markets*
+- [France to double stake in Eutelsat as Europe looks for rival to Elon Musk’s Starlink](734e7969-059d-475a-a090-e01d58a623fe.md) · *ft*
 - [EU prepares to investigate Mars-Kellanova deal](1a734aa3-b25d-4de2-af8e-981d1a13d49d.md) · *ft*
 - [Moro, Morocco’s chicest boutique](d0109dc2-0ce7-4afa-993c-db037919b1b8.md) · *ft*
 - [Will he or won’t he? How to parse Donald Trump’s daily show](5ea21ba5-7194-49a7-90a6-271095272ffc.md) · *ft*
 - [European common debt is the way to topple the dollar](644f246c-0b5e-448b-892b-4230bee7dc04.md) · *markets*
 - [Russia on brink of recession, says economy minister](f991d318-7b09-4a50-8c8b-132966dea56f.md) · *ft*
 - [The S&P 500 liquidity divergence](62cadb64-8a0a-4cc0-8e26-c931e6107fee.md) · *alphaville*
+- [Rio Tinto agrees to pay $139mn to settle Mongolian class action](8b8bdd3d-03f7-47a2-be99-ba71a3b38f27.md) · *ft*
 - [How Iran could hit back at the US](41a767ac-2641-4f0d-a9ed-829db77b7a3a.md) · *ft*
+- [Bank of England warns of weakening jobs market as it holds rates](65085673-fdde-484b-84f5-156c76b86b75.md) · *ft*
 - [Best summer books of 2025: History](ea764f27-d2e9-4d58-a588-dcf883b81d20.md) · *ft*
+- [Can the US power grid keep up with the AI data centre boom?](028ac906-1898-436a-907c-45eb7875e1ee.md) · *markets* (technology)
 - [Artist Wael Shawky: ‘I believe that history is a human creation’](b200d8f2-6cf5-43f8-8a4e-2e5abfb2eb9a.md) · *ft*
 - [Bank of England keeps rates steady but sends dovish signal](ac84e445-803d-4f6c-8d6a-27fca32c81a2.md) · *ft*
 - [Spain threatens to derail Nato summit over Trump defence target](a8db875d-0c17-4f78-bd33-5faaf0903ad0.md) · *ft*
 - [The death of the business card](a4584a4a-360e-4eaa-8b1f-c6c3b33368e7.md) · *technology*
+- [Elon Musk’s X to offer investment and trading in ‘super app’ push](3615dfe2-f739-44f7-9823-a8acce6c0380.md) · *technology*
 - [Britain’s moonshot factory has a moment of opportunity](370abcf2-a402-422d-b6af-4b751a5b7270.md) · *technology*
 - [London’s productivity sinks to below pre-pandemic levels](ec45e6c7-6e77-4126-bdcc-f97e763f930e.md) · *ft*
 - [Pernod Ricard to restructure business to cut costs in market slump](0e591c09-cad3-4c4a-af4b-9a9c98430b0f.md) · *ft*
@@ -58,22 +73,33 @@
 - [White British — the two words toxifying politics](acebdd5e-ad0f-4d49-8f31-65be1e4c1f1f.md) · *ft*
 - [Donald Trump’s changing rhetoric on Iran intervention](8d6a9b9c-75c7-4aab-87a0-4ac2dab920e3.md) · *ft*
 - [Best summer books of 2025: Poetry](c3a68220-5008-4bc7-a007-7592cdfe6377.md) · *ft*
+- [Best summer books of 2025: Science fiction](107dc655-c7b1-4657-baa4-34371cb71d00.md) · *ft*
+- [How Trump can offer Iran a way out](5e7aadad-8300-467d-a648-d2f74d182b2f.md) · *ft*
 - [Gulf companies prepare contingency plans amid fears of conflict spillover](dbbfea1d-a4d6-4971-b948-b940584129e5.md) · *ft*
 - [UK government launches new wave of private financing for public services](cb67f63d-7860-4d20-9925-7387abca3f97.md) · *ft*
 - [Elio film review — Pixar’s surprisingly human story of an alien-obsessed child](6db1e4cb-2705-4c03-bada-c3585987328e.md) · *ft*
+- [The Last Journey film review — Swedish documentary blends sentiment and comedy](01b8cfd3-7e04-4714-a652-a1cf29e56d5a.md) · *ft*
 - [Holloway film review — hugely powerful return to former women’s prison](3fd8dbc6-2417-4980-b9cb-8ee1cf8ab4c5.md) · *ft*
 - [How Mark Zuckerberg unleashed his inner brawler](a86f5ca3-f841-4cdc-9376-304e085c4cfd.md) · *technology*
 - [The value for money crisis at UK universities](df160b5c-259e-401a-bea3-bacc636fe0a1.md) · *ft*
 - [Stock markets prove a poor Petri dish for fertility companies](e3364a87-9e9d-4e16-b5f2-9bc80b609a30.md) · *lex*
+- [Ex-Janus Henderson analyst guilty of insider dealing as he worked from home](984f90de-ede3-48a1-9c02-9a2a5c352f75.md) · *markets*
 - [Regulators warn of hidden vulnerabilities in $12tn commercial property market](847ae380-b4b1-4223-9158-a9ca08039dc8.md) · *markets*
 - [A Guildford web designer is now worth more than JD Wetherspoon](7f71aec6-0873-44ee-a22d-e6c94d0f545b.md) · *alphaville*
 - [Donald Trump says talks with Iran could happen ‘in the near future’](7525eccf-aa25-4a09-ae70-f1be9bba3f05.md) · *ft*
 - [UK to consider economy and carbon mitigation when assessing oil and gas projects](5b2f43ae-fd4c-4053-ba13-dcf9b46bfd29.md) · *markets*
+- [FT quiz: the week in news](a1b94060-a79b-461b-9132-2e44f63971f8.md) · *ft*
 - [Why Vietnam should revamp its economic model](f50e4da0-ae4d-4ee8-b5bc-8059ba3113cd.md) · *ft-view*
 - [Healthcare policy is afflicted by short-sightedness](6e68f9eb-fc74-44cd-b486-2984e337e799.md) · *ft*
+- [Gulf monarchies hold rival Iran close as Israel conflict rages](2ee29b55-fc8d-4b52-80c6-021663de0bf4.md) · *ft*
 - [Ministers look at energy discounts for UK industry to compete with European rivals](86a9b83f-1195-4c67-a1a4-4b4e50109a96.md) · *ft*
 - [Population undercounting threatens public policy, scientists warn](4542eb6c-ef66-4cb2-8c34-549c85e205fe.md) · *ft*
 - [Tesla’s robotaxi ambitions face a reality check after launch](2ad302c6-febe-448f-9980-17d116d9695a.md) · *technology*
 - [Behind the Money: Inside Moët Hennessy’s crisis](cdd72be2-66a7-44d2-8a7e-f29df31681f4.md) · *ft*
+- [Canada imposes tariffs on steel and aluminium to curb imports](deee9132-7de4-40c5-a650-95f1c3309df2.md) · *markets*
 - [FirstFT: Donald Trump deliberates on Iran attack](7b3d9fd3-7b64-4600-95e0-f8ea1a1ff643.md) · *ft*
+- [Labour whip resigns over planned UK welfare cuts](a22daa91-d28a-4e04-a07d-b96fc1d67d0b.md) · *ft*
+- [More than 13mn people in Africa could catch malaria owing to proposed US cuts](b5a1d178-6823-4227-8f2d-81a66edbd71e.md) · *ft*
+- [FT Crossword: Number 18,086](0a588540-7b82-4488-b3c7-6a13d6ea46a0.md) · *ft*
 - [UK consumer confidence improves on brighter economic outlook](a42880b0-d887-4ba8-a7ef-f033b7eb51f2.md) · *ft*
+- [Trump hesitates over Iran](f620546d-6bbf-4c98-b398-51feb0790f8f.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-04-07
 
-197 articles · [April 2025](../README.md)
+198 articles · [April 2025](../README.md)
 
 - [School psychology class: Why hasn’t AI taken your job yet?](4a588921-c8ca-47db-9efd-520a1c4d2dc9.md) · *ft*
 - [Letter: Special exhibitions are the lifeblood of small museums](62e18a63-57e8-4f8b-89b5-83125323fc4a.md) · *ft*
@@ -19,6 +19,7 @@
 - [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](1c11a079-7e38-4ed4-b8c1-78a38452a6ff.md) · *ft*
 - [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](1dd79e48-8cc8-43ca-864a-f1f94bb08b09.md) · *ft*
 - [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](1f0b7183-6a54-479a-9d34-cff9b39c7c11.md) · *ft*
+- [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](25b0e6d3-ccd5-4384-9986-31fead6266ea.md) · *ft*
 - [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](27cec2a2-1dc7-4ff8-bae2-274fb36e5b78.md) · *ft*
 - [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](28639d74-6e11-4c79-a0e2-d4fc710979b5.md) · *ft*
 - [Trump tariffs day 4 as it happened: Trump threatens extra 50% tariff on China in day of wild market swings](28d62df7-84b9-46f0-b223-1c138bfd716d.md) · *ft*

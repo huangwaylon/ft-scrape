@@ -1,6 +1,41 @@
 # 2025-09-13
 
-2 articles · [September 2025](../README.md)
+37 articles · [September 2025](../README.md)
 
+- [Credo review — sublime orchestral album marks Arvo Pärt’s 90th birthday](4022bb49-fe70-4cb5-b2ca-b708a46be87f.md) · *ft*
+- [The secret Venice garden putting down new roots](aea5f2af-efd2-451e-a8c6-99b7d047ad49.md) · *ft*
+- [‘Josephine Baker liberated women’s bodies’](abbde807-f8b9-4e9b-b0c3-5193d0074265.md) · *ft*
+- [The West by Georgios Varouxakis — a journey from Plato to Nato](c8911f86-e2e4-42d2-9862-d2f3e2507be6.md) · *ft*
+- [Will shareholder voting make a comeback?](e28481f7-e39e-451e-be0d-ff1b2fcaf2e2.md) · *markets*
+- [The crafted home: replica antiques with the integrity of the originals](44925c3b-e7b4-4e1e-99bd-ecf4c764ce80.md) · *ft*
+- [Can buying homes with cryptocurrencies move out of the fringe?](2ed22367-553d-4ea4-a35b-cedb0a7eddbb.md) · *markets*
+- [From immortal jellyfish to elephants: scientists probe secrets of long-lived animals](72fe4b7d-c3c3-49b6-8315-6216ca7b3789.md) · *ft*
+- [John Taylor: Tramonto review — a twisting trio jazz album packed with detail](17fb3f02-ecad-411b-b352-9d0049327c9e.md) · *ft*
+- [‘I felt the presence of God’: how the documentary Ellis Park changed both its director and subject](4d8ad68c-e21d-41be-9302-e8dba11b0055.md) · *ft*
+- [How Bordeaux’s irrigation issue came to a head at Château Lafleur](5bd33902-83ab-4469-b824-668837bc973c.md) · *ft*
+- [Is this the end of Atatürk’s party?](423ff9b7-fd23-40ea-8af8-2047e829bd83.md) · *ft*
+- [My father, the salesman — a photo essay by Janet Delaney](d67f7a49-74e2-47c4-9118-5c30c117a1df.md) · *ft*
+- [Spear phishing: the ‘boss scam’ that targets new starters](0024bd51-6ef0-4f01-b9fb-88aa381f029e.md) · *technology*
+- [The artist who befriended Marie Antoinette, and me](3d79cfa0-52a1-4a94-ab38-ffbe1124b75b.md) · *ft*
+- [A glimpse of a lost world: Michael Palin in Venezuela](bae80fce-5141-454a-87cf-9dcc624e7b34.md) · *ft*
+- [The crumbling seaside palaces at the centre of Britain’s asylum crisis](706898a7-5b93-40cb-9c16-a8f90f88c0a3.md) · *ft*
+- [On the hunt for the UK’s feral fruit](21644a4a-5338-4610-8aef-15a5835874ca.md) · *ft*
+- [‘Half of UK adults unaware of upcoming pensions shake-up’](6723e419-0e79-40c0-a76c-65e1752a8aaa.md) · *ft*
+- [‘Boomerang kids’ and an age-old problem over rent that’s getting worse](ab825ef5-30b6-4c56-b6b1-a97348d8f97f.md) · *ft*
+- [Stop talking about wealth taxes — make these reforms instead](59f12358-a672-4f5d-a9f5-38e45e7f113c.md) · *ft*
 - [Labubu has nothing to fear from Wakuku or Lafufu](b972f0f7-8f13-4e18-9991-8e22fa118625.md) · *equities*
+- [Rick Davies, musician, 1944-2025](5b7af173-8970-4e03-8a6b-e4d3e294fb09.md) · *ft*
+- [France and Britain are in thrall to pensioners](d419bd2d-a6ba-44a5-a93a-1276f3e5d2d7.md) · *ft*
+- [Nestlé investors call for chair to step down over executive turmoil](bd0695c7-d327-45d8-9c4f-9b04e82721d5.md) · *ft*
+- [The battle for Armani: will his anointed suitors swoop on late designer’s empire?](fc1d761c-4747-464a-b9e9-e9f7496c8a20.md) · *ft*
+- [Is British horseracing nearing its breaking point?](0fae58f3-07ea-4c0e-afa3-f0dd627d7058.md) · *ft*
+- [Medline readies IPO in coming months in test of investor appetite](79e77be3-53fe-4eb7-9d4a-15f14bf62cf0.md) · *markets*
+- [HTSI editor’s letter: what’s in style this season?](0b5078d9-510b-436d-957c-c3a6b1c38b15.md) · *ft*
+- [Pressure mounts on Starmer after more details on Mandelson scandal emerge](d31c441d-2758-44f2-839b-4c36100f15b4.md) · *ft*
 - [US listings market bursts back to life with busiest week in 4 years](9fb98802-e3ea-4675-bc52-5d1bbacfb04a.md) · *equities*
+- [Sainsbury’s in talks to sell Argos to China’s JD.com](5eb863d8-11d1-46e1-9577-3562fd2b3128.md) · *ft*
+- [School philosophy class. Radical or reactionary, bitter spinster or witty feminist: will we ever know the real Jane Austen?](ad94bb1a-d51c-4242-9793-8cd38550ea5f.md) · *ft*
+- [Schools IB geography class: Africa’s largest dam triggers alarm down the Nile](1830e051-cba3-4735-b92b-cec7ce129cfc.md) · *ft*
+- [US High School Economics class: Apple launches skinny iPhone as it holds prices despite tariff costs](c275afc3-f5de-4729-9f67-5a8b70f695d5.md) · *ft*
+- [US High School Economics class: Is Norway too rich for its own good?](0b7d8bea-ff6d-41e8-b40e-d825c5e7d6d7.md) · *ft*
+- [US High School Economics class: Do central banks really have more gold than US Treasury bonds?](2326a565-39b4-4a9a-84c7-263bd3b8a1d6.md) · *ft*

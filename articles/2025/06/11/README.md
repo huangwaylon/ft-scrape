@@ -1,24 +1,35 @@
 # 2025-06-11
 
-157 articles · [June 2025](../README.md)
+212 articles · [June 2025](../README.md)
 
+- [Letter: What’s the strategic reason for Ukraine’s drone strike?](4db96f86-f817-4a3f-841a-22090be2d907.md) · *ft*
+- [Letter: Some poetic justice for IT folks at Marks and Spencer](0b5e275d-36c0-4fb7-b989-1118b45166cb.md) · *ft*
 - [Letter: Rest assured, private credit is no threat to the banks](562e635d-f06e-44c9-a449-bbedc67f8f06.md) · *ft*
 - [M&S back in business following computer hack](a5abb2a7-44fb-469f-89ff-110dc0fa9f20.md) · *ft*
 - [Letter: Fear of the sucker’s pay-off makes Maga isolationist](950ab6a0-a5c4-4332-82d1-742d4d1ccb74.md) · *ft*
 - [Letter: Mansion House dream may be nightmare for pensions](629f15a2-c2d6-4eb1-8759-3ae75603cdf8.md) · *ft*
+- [Letter: Bowmen of Crécy were early defence disrupters](8b97c682-8b8f-44fd-a7ce-7d1a524b56be.md) · *ft*
 - [Letter: President’s tax bill reflects congressional frustration with OECD](1509e72d-e465-4ba8-ba58-d4e1a34c042e.md) · *gillian-tett*
+- [Correction: Martin Wolf’s column](7d3be7ac-9e39-45e7-96fd-498c60c2348e.md) · *martin-wolf*
 - [World’s oceans remain near record temperatures as CO₂ levels rise](cfe4757a-a054-49ce-b850-a154e543b7ba.md) · *ft*
 - [Peter Thiel-backed crypto group Bullish files for Wall Street IPO](1f0442f9-48f5-4fe3-890b-9acbb7057d2f.md) · *markets*
 - [Transcript: Winners and losers of UK spending review](f0918ff7-931b-4940-88d3-105fe63b5d68.md) · *ft*
 - [The Wolf-Krugman Exchange: how the old economic order fell out of favour](15690804-9b48-496e-96e0-a5ad7f186d1f.md) · *martin-wolf*
+- [How Indonesia cornered the nickel market](3413ee0b-a29f-48de-9173-3a2613f7a3c3.md) · *markets*
 - [Winners and losers of UK spending review](cf5b7b4a-2ccf-425a-9fa0-805de6a9602e.md) · *markets*
+- [Scania in talks to form consortium to buy Northvolt’s R&D lab](d1737eee-b9c6-47d9-aabe-ab1576c40aad.md) · *ft*
+- [Frida Orupabo: ‘How we construct and understand race is so subtle’](ff9857e5-011c-4dc7-b621-37391d29c232.md) · *ft*
 - [Should I push for a divorce in the UK?](4e146a76-599d-490e-80f0-35b969f38b0f.md) · *ft*
 - [Politics round-up: from the powerful to the powerless](e64bb3fc-2868-4789-b594-154eecff48cf.md) · *ft*
 - [Monzo’s customers aren’t yet ready to put a ring on it](7a8a2a9d-cf7f-4e2f-aaf2-9927291e4bb1.md) · *lex*
+- [How Trump’s budget will hit US charities](8330b29e-3d19-401a-a436-d1aa3d4ee333.md) · *ft*
+- [Pay, perks and CEO prerogatives](5d6bcf20-a2e2-4147-84a3-48cbe396e62f.md) · *ft*
 - [Trump’s migration policy will hurt the US economy’s growth potential](211278e5-7ed6-4723-9804-93eda2e0a4ff.md) · *ft*
 - [Private market funds lag US stocks over short and long term](c21a5ca9-6175-498a-bf32-9c91e4366085.md) · *equities*
 - [European banks spend €1.1bn axing senior staff](5b3da776-6227-4743-ad7b-ea473ad0dd56.md) · *ft*
+- [UK consumers urged to ‘get to grips’ with their pensions](e4c55f25-d10b-4961-a0b7-898287f6cb3a.md) · *ft*
 - [Telefónica plots push into cyber and data centres to clear way for deals](12ef6e5d-a55f-4e36-8329-0b6e33c54fbe.md) · *technology*
+- [Can ChatGPT win a Fields Medal?](564403fa-134c-4385-9e57-4cfc53880508.md) · *technology*
 - [‘Jam today, pain tomorrow’: why the UK repeatedly overshoots budget forecasts](414a0ada-8c20-43f3-a5a9-8436a6bdc9b3.md) · *ft*
 - [How AI guided Ukraine’s drones to hit Russian airfields](ccd83e2a-521f-4e35-a5f0-2ec1ef63749e.md) · *technology*
 - [Trading firm Tower Research to launch fund for outside investors](3370cc38-6a38-4e81-a74a-87666355e0fe.md) · *markets*
@@ -26,25 +37,32 @@
 - [Europe’s nuclear fusion potential draws record investment round](c87de84b-b285-47e5-b7a2-5e8a95d9937c.md) · *technology*
 - [Pastry chef Dominique Ansel’s favourite bites in New York City](b5c9e54f-3d26-495c-9984-0f44d87020f5.md) · *ft*
 - [Shifty TV review — Adam Curtis turns to Margaret Thatcher’s premiership in new documentary](ffa5f947-accb-4fc5-b3d4-74108662b4e6.md) · *ft*
+- [Poland’s Donald Tusk survives no confidence vote after election flop](9577c056-bc78-415f-82f5-0e281c078163.md) · *ft*
 - [A Pussy Riot co-founder is spending 10 days in a mock prison cell in LA](212ff3b5-aa13-4a43-a3dc-446a33515574.md) · *ft*
 - [UK lacks skilled workers for new defence and nuclear projects, says union leader](c34d519c-8524-45f9-98a1-02be45a7847e.md) · *ft*
 - [A wild, foraged take on glassmaking wins the Design Museum’s Ralph Saltzman Prize](a85d777b-061c-40a3-9089-29f91831377c.md) · *ft*
 - [How Indigenous art became in demand](5ba3044c-57c5-4af7-a686-12124da5d7dd.md) · *ft*
 - [WPP races to harness AI before the technology kills its business](4d1d939c-23e3-491f-9a5e-58532fdc82cb.md) · *technology*
+- [Transcript: How Indonesia cornered the nickel market](783e3994-2e9d-4b4c-8052-6c9627a335f4.md) · *ft*
 - [Transcript: Welcome to the ‘Hotel Crypto’](e11746e8-1c20-4eda-969a-d7d71577b883.md) · *ft*
 - [FTAV’s further reading](2443cd5f-b13a-44a1-a257-3c7b240f8141.md) · *alphaville*
 - [Why the EU faces an uphill battle to pass its 18th Russia sanctions package](21551603-cc7d-4bb1-ad52-49ff2423c349.md) · *martin-wolf*
+- [Transcript: Episode 2 — The Friendship Society](19d25f06-e1b8-4aed-83f8-cad8d2a698ab.md) · *ft*
 - [Japan urged to use gloomier population forecasts after plunge in births](1e7298ee-297f-41f4-b769-aa15f43a08d9.md) · *ft*
 - [Transcript: How the old economic order fell out of favour](ee72e1e9-cc2d-4cb2-9928-e8cdd101c3fe.md) · *martin-wolf*
 - [Fnac-Darty seeks deals as it aims to increase market share in Europe](c93c1e3f-0916-49ba-bea9-d111ca5f4417.md) · *ft*
 - [The razor’s edge deficit theory](7f38ee9c-c20a-45fa-87d6-dc77f9a88931.md) · *unhedged*
 - [Congressional alpha: examining the trades of US Congress](cf519014-ac78-43fb-aa17-d3e0eaf20b21.md) · *equities*
 - [Zara owner suffers slowdown from trade war and strong euro](f3915293-e204-4c32-81d1-e87ce9c97a0c.md) · *markets*
+- [Private equity consortium strikes £1.7bn deal for NHS landlord](9fa6a6f0-4b17-44e1-9560-b600d648f138.md) · *markets*
 - [Transcript: Episode 1 — The Bribe](85888018-55b6-42dd-bacd-bbdeadb370f2.md) · *ft*
 - [Elon Musk says he ‘regrets some’ of his attacks on Donald Trump](f1fc9471-ff77-4d85-82fd-d4ed1325b271.md) · *ft*
+- [Starbucks garners ‘a lot of interest’ in China business stake, chief says](62556f31-c4c9-4121-b60b-2766a8b312d4.md) · *ft*
 - [KKR-owned auto parts supplier Marelli files for US bankruptcy protection](d30a26b6-926c-493e-92c4-54722d441804.md) · *markets*
 - [Gold overtakes euro as global reserve asset, ECB says](0d175cad-db7c-4dc2-83a8-90736f96f198.md) · *markets*
+- [Chinese carmakers pledge faster supplier payments as price wars intensify](311dd999-8c90-40a3-a427-27b1473dc58a.md) · *ft*
 - [Labour’s growth strategy comes down to difficult decisions on tax](b42417b2-c571-4613-a247-d2ff73a989d6.md) · *ft*
+- [Sally TV review — a quietly admiring tribute to Nasa’s first female astronaut](a793ac53-5838-41c8-a103-c20c2fd500a0.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](05042122-0da3-4ce1-850f-ea80966e9761.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](0563ff62-c578-4dae-ada2-00f4a1630196.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](0989dc2a-d5cb-4127-94ef-2672749ad721.md) · *ft*
@@ -53,28 +71,41 @@
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](104e02cc-326b-469a-8498-916c9492ac59.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](125aa30f-d80f-46c8-a624-a97037103f37.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](127911d2-f9c4-4a4d-9776-68e29d50f394.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](13bed7cb-63d5-4b04-898d-057a22b42b02.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](15d4d587-ede1-4951-9e2d-0752bd510cce.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](19df260b-280f-4fa8-94ef-bedf40cd8384.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](23d7df95-7f3b-4d4c-b0c5-9f59dae322b8.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](24d7004f-dd47-49b5-b5d7-bf089abbc763.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](28aa26ae-5156-46a8-8927-e88915374cd7.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](2962e448-15a9-41bb-9dee-39130870234f.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](2d1361af-49ca-4e20-8e32-3a94662be201.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](2d47e3c3-9325-43ff-ad28-59d8db144666.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](2db925d3-c53e-43cd-a2c7-8974d6949308.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](2ef77364-6808-41af-b7e5-93ae3f694a0a.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](30813c3b-03b8-4736-af8e-dc781c5c3075.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](30c8db34-bf35-4e90-bacb-d460dbf1fc67.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](3bca6c68-6225-4e6b-9fbd-967f4b4bda43.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](3dd397f0-02ec-4c2a-9b88-455ea987e41d.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](416edb23-5379-4a01-b815-84137870464b.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](424cf098-42eb-4bf4-8703-18a777c3c221.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](48f9ce39-2d47-484d-b5e9-0650e8cd914f.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](49405a66-0333-494b-97bf-6959dd9217bb.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](4ae981bb-614c-4204-b651-1c0f00285363.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](4c20abb9-8616-4b10-bf20-ebe37f70ba0d.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](4d7ecf54-ac20-4a91-aa59-0395b5b69492.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](52faeaa5-4029-4c6e-a281-465652556a16.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](5bd89b21-4313-49c9-93e7-e696185d1d0e.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](5e1f6d5a-31cd-47c9-998b-24e44bce3ebb.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](5f1d5bc8-fa09-4784-83d5-3868cc3b4725.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](69d48c39-645f-4442-9482-9d5f303c5eaf.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](6af33c76-ea64-4e0e-a070-3b33e3f42a8b.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](6c4bb78a-b44f-49b5-bede-b0f87d7faa98.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](6d04d12f-eb24-46db-a858-1f9eb7dc3d63.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](6d94bc2b-fbd9-4d1c-9c6d-e76497d460ae.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](6e83ec7d-2a53-4a70-a0d3-4682bd36d3f8.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](729c9c51-24bd-4a5e-ab4e-9f57f9efe819.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](737069cf-17c7-4e0c-8e4b-a798c618bd46.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](761d1bc1-1715-49dc-9de3-b8ad3dc5c688.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](7837893e-e6c8-4c7b-939f-35acf86376e2.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](7e4bd467-20bf-44d9-9a65-c8f3053d689b.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](81dd7e04-594a-45ad-b3ff-35873a57557c.md) · *ft*
@@ -91,15 +122,23 @@
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](95d6168f-e90d-4955-94ab-66f722f56948.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](96b64a51-49d4-41b8-b8d2-a902de128bdf.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](975e5ca0-35d8-4edb-8648-823f27aede4e.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](a021cfb8-a2e1-475d-bab6-5c8ba78bbc6a.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](a0a17a7c-f9f7-4a32-980a-af6e04d36d74.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](a1e27943-cc5e-43c7-b411-597f263b4e0d.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](a28c9568-54aa-40ef-973b-e36a05a056a8.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](a4ba2c74-9f12-4dc1-a32c-51081f1a6dcb.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](a8ee5fee-ad7a-4058-8b34-047cc1387ae2.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](a9aa4447-43bb-4cac-86ac-05530bf4ca39.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](ad93f97a-e995-45aa-b6db-f2637486419c.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](b207028f-5f18-4a8b-ab1d-ebf047773528.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](b328ff9b-cbcc-4011-91ea-af193610848c.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](b3cb82ac-7d4d-4c96-957c-a0909a117d80.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](bcb144a8-fae8-4793-96f8-c6db4b88f1b7.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](bcf6ef56-9771-42ff-95c4-4a80a87c8686.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](be5ebacd-a774-4c54-9649-ef131e087cee.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](bf127f8f-7fc6-443f-b196-fec83306c053.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](c296abdc-2ca8-4273-a25a-06c15a2aac47.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](c2f2cc6c-a88b-4caa-9614-e52eb18fb68b.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](c3017599-762f-4dcd-9b14-efd5ed3c4e8c.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](c3c3eb93-9cf8-445e-87c6-fda7cf3014dd.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](d44a961f-3614-4ca1-8807-5319f1e831f5.md) · *ft*
@@ -107,22 +146,31 @@
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](d857dca4-86f0-4d07-98b4-3607979e0f8a.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](df8edf3e-0379-47f1-9b65-1e20d430e329.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](e024628b-7869-48d6-be70-77435b3d7bee.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](e3207f4a-5523-4494-b80b-47af869f2983.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](e51ffb94-4b8c-4ac3-86ba-930653534485.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](e9ab130b-b42a-413f-913c-88580c6ec0ec.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](eacf76ca-b686-40bd-b3b8-e1224b34315e.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](ec1b2115-dbd7-4e2b-ae53-23cb70fc4764.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](ed1e2c69-974c-41c1-83f9-c0f460f5e88b.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](edd5a8dd-d7d5-4a2e-8b13-7baf7c20bcf1.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](efb23ed9-bdff-41ff-b2d8-138873a024a0.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](f007ac7c-3e7e-42d2-9311-17aa22c49ea8.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](f07525db-9dda-4cbf-aae4-7d92d118bb3f.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](f7619a8a-ae09-4363-80a1-be5f738f4274.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](f9ad2094-d680-48cd-b404-a412a19215e6.md) · *ft*
 - [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](fc9a3159-78c6-4876-9a25-05a1ff52ca4a.md) · *ft*
+- [UK spending review as it happened: Rachel Reeves announces boost for NHS; Home office among other budgets cut](ff93eed7-ebc1-499d-84fe-423b51434cd9.md) · *ft*
+- [Three barbecue recipes with built-in rain insurance](bcff64eb-8a24-4520-8c75-0201b5eb0045.md) · *ft*
 - [Victoire de Castellane – Dior’s sorceress of stone](959c37df-6bbf-4b0e-84c7-e27d86eebdaf.md) · *ft*
 - [The Bank of England’s balancing act](0687b768-6a88-4c0d-a343-1aa0d2d521a0.md) · *alphaville*
 - [Companies under fire for ties to Israeli settlements](18b63eeb-9e8a-4f94-9a87-c9700c1ec3b5.md) · *ft*
+- [Rugby in Vegas, the Tour de France in Scotland — why sports tourism is booming](5e2ebb5c-7625-42fb-aabe-f081668c3bf2.md) · *ft*
 - [The Story of Art has sold 8mn copies — and is still a warning to us all](eeefe435-adcf-44f1-b8eb-9676a5c6cfad.md) · *ft*
 - [Iran’s Grand Strategy — imagining a world without American hegemony](ecafd5c4-3832-43ad-b7e0-482c45b44477.md) · *ft*
 - [Third night of anti-immigrant unrest in Northern Ireland as riots spread](22437bab-cb99-4e44-b05c-10f06ec3069b.md) · *ft*
 - [Sly Stone, musician and bandleader, 1943-2025](f7eef4d6-fd10-4eac-b9c2-ebb28164e749.md) · *ft*
 - [World’s biggest aircraft owner set for $1bn payout in Russian planes case](2e615fb2-1c70-423a-b963-ee55e41ea909.md) · *ft*
+- [Tesla drivers in France sue over Elon Musk’s political antics](ef4a97f1-8196-4abe-93b1-73f90fdefa42.md) · *ft*
 - [UK to let Spain check Gibraltar passports in deal with EU](17342fc2-6427-4b4b-a3b7-efd36221bc91.md) · *ft*
 - [US inflation rose less than expected to 2.4% in May](f75e5fab-431f-4a5a-aaed-883c3c0640e1.md) · *markets*
 - [Oakley Capital buys controlling stake in corporate intelligence firm G3](971a8c0c-01b2-438d-a4f4-c1b429a9a9de.md) · *markets*
@@ -133,16 +181,22 @@
 - [Is your teapot 2025 enough?](13fbe4d2-26e6-47ae-9a7e-7893fea8eb88.md) · *ft*
 - [Rachel Reeves unveils 3% NHS spending boost but cuts other budgets](4c8d65cc-d652-4998-9c47-e06763710773.md) · *ft*
 - [Benign CPI inflation in May will not move the Fed](4a3dc97b-264b-4688-8fcc-a587ba619bb5.md) · *ft*
+- [Artists, Siblings, Visionaries — a splendid double portrait of Gwen and Augustus John](522cfa82-f5a2-4f2d-89ae-e681fc356668.md) · *ft*
 - [Investing naysayers have let gloom override judgment under Donald Trump](5d8081ab-9eb3-444f-be30-42cb17ebfee8.md) · *equities*
 - [Republican Senator Ron Johnson warns on opposition to Donald Trump tax bill](e2111bb1-0ab8-417d-a030-5bc6a6471ad6.md) · *ft*
 - [Europe’s inability to scale start-ups could be disastrous](cb86d8aa-03bc-4918-938f-28dbde5d2b5e.md) · *technology*
 - [PPE Medpro supplied ‘unsafe’ gowns during Covid crisis, High Court hears](0c09049b-3602-4d94-a4db-4a050df3a907.md) · *ft*
 - [GB Energy handed £2.5bn bill for funding small modular reactors](a8e3a775-33c9-4ad6-b01a-bfb212dfdcbe.md) · *ft*
+- [How China beat Trump before the trade battle even started](adfd6aa4-a95f-4dfd-8db1-954b15f8d989.md) · *ft*
 - [Pentagon launches review of Aukus nuclear submarine deal](4a9355d9-4aff-49ec-bf7e-ea21de97917b.md) · *ft*
+- [Reeves places a long-term bet on UK ‘renewal’. Will voters notice?](377b6ef4-84ae-4518-8c23-ff5f4d529edc.md) · *ft*
+- [Keir Starmer declines to meet Bangladesh leader tracking down missing billions](4471e7c9-44dc-47fc-b16a-17ac94d8e350.md) · *ft*
 - [Even expensive nuclear power is cheaper than it looks](6879daa8-4163-4474-afd2-7e8afbd8cf71.md) · *lex*
 - [Labour has made its big play. Are you not convinced?](f19422fe-2453-4208-b71f-dd7a16ec2c4a.md) · *ft*
+- [Leapmotor warns over setting minimum prices for China-made EVs in Europe](b6d0f688-3189-4145-aba5-d3b4b387e777.md) · *ft*
 - [Why ‘28 days’ is critical for staff on sick leave](0251ee18-c45e-4dd2-98dc-3e896c2bcb09.md) · *ft*
 - [Meta plans big bet on AI’s secret ingredient: human brains](94128d0e-53c7-423a-a1f1-4d42378862c2.md) · *lex*
+- [EU targets Chinese banks over Russian trade links](c60ee798-872b-44c4-ab1c-3f526dfce11e.md) · *ft*
 - [Lebanon beneath the drones](50c88f2c-36d9-4b65-9c83-ad7d7826c2cb.md) · *technology*
 - [Ex-Credit Suisse executive gave ‘false picture’ of Greensill report, court told](d4e27252-12e7-4442-baa2-c87434e99808.md) · *markets*
 - [Brian Wilson, Beach Boys musician, 1942-2025](370c532b-406b-462d-a330-dc5d5a5a8ba6.md) · *ft*
@@ -155,6 +209,7 @@
 - [Oracle shares jump after upbeat forecast for cloud division](dadc5cbe-67a5-44c9-9b7b-5c23bf4e77ee.md) · *technology*
 - [FirstFT: Chinese rare earths licence rules raise concerns about IP theft](edf59a38-9b91-415d-84dc-e633059962a6.md) · *ft*
 - [Harvey Weinstein found guilty on sexual assault charge in retrial](9cfe2056-941f-48f6-a719-92f7da300f5e.md) · *ft*
+- [FT Crossword: Number 18,079](6eac907a-974c-4088-a1be-ef1b32cd622d.md) · *ft*
 - [Football clubs warned fixation on growth risks player burnout](7635f1d3-7d9a-4c39-bc41-373be431b465.md) · *ft*
 - [VodafoneThree plans to double UK broadband business after £16.5bn merger](eaa5f019-afc6-4e5e-b54c-95ecc332a296.md) · *ft*
 - [Trump’s message to Asian students will hurt US universities](c855dfa7-56c9-4212-a241-c2afd5c76226.md) · *ft*

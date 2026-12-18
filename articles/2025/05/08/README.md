@@ -1,6 +1,6 @@
 # 2025-05-08
 
-175 articles · [May 2025](../README.md)
+182 articles · [May 2025](../README.md)
 
 - [Letter: Don’t mistake imports for automatic drag on output](c1c3b4cf-bc3b-42c0-8a67-67c577391d9c.md) · *ft*
 - [Letter: Why loss of music classes would strike a bum note](0361eacf-7d61-4dbb-b84a-ee09c91cd979.md) · *ft*
@@ -22,6 +22,7 @@
 - [Investors are misjudging Donald Trump’s resolve on tariffs, Pimco warns](98cce077-f64e-41c0-9635-5901119f77e9.md) · *ft*
 - [Altice creditors brace for next showdown with Patrick Drahi](285c8164-e19a-43aa-aedf-c447ea9f4d4b.md) · *markets*
 - [Ireland leads charge to force Big Tech to vet financial ads for scams](29dd8525-d837-4abd-abc6-761c3bd78638.md) · *markets* (technology)
+- [From Kenya to Chelsea: the Gates Foundation imagines a vegetable garden of the future](7c1086ab-b03b-4566-ae13-91bc39371663.md) · *ft*
 - [Donald Trump offers to mediate as India-Pakistan conflict spirals](81e9eb04-d6e1-4817-b2ad-d8330d114f14.md) · *ft*
 - [What impact will the UK-India trade deal have?](c5e719ce-7c9b-4a4d-afb8-0383eaee1729.md) · *ft*
 - [Secrets, spies and smoke: a history of papal conclaves](72005409-1ee6-4d19-9d49-0ec5a35e7eb1.md) · *ft*
@@ -49,6 +50,7 @@
 - [Now the Romanian leu is kicking off as well](fe51c0b8-ff42-403b-af7b-a0c55511efb7.md) · *alphaville*
 - [Bridge: Key play in suit ensures extra trick while obviating any counter measure](4c9d3ff0-1634-4b5f-bc58-907cbdb0a7d9.md) · *ft*
 - [Heathrow took 7 hours to restart flights after power was restored, report finds](88f28e27-e210-4ee0-b1c4-f04e9d067316.md) · *ft*
+- [BlackRock orders managing directors back to office five days a week](f7274277-f82f-43a1-bebf-8cd124b1dcd5.md) · *markets*
 - [Nintendo predicts 15mn Switch 2 sales in tariff-hit first year](0004b399-b6de-48a2-8a11-8a2aa2cc1a31.md) · *technology*
 - [China’s ageing population powers the insurance sector](2e6f247d-88d5-4d07-b496-67cc942350bd.md) · *lex*
 - [The Manifesto House — 21 buildings that showed new ways to live](b565bd8a-35ff-42bf-a05b-7935b3b5e87b.md) · *ft*
@@ -76,6 +78,7 @@
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](475f87c7-9ad0-4b25-8e7b-84d83dfc00b0.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](499c0018-8c96-409b-9b0c-752eb3e8a907.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](4ba45e82-3fa6-4ac5-a310-64443a8aeb26.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](4e8272cc-4244-4304-b2ca-872bc6882297.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](51bc57e9-f2fb-4da4-a164-8b23bb47c081.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](5273bffc-6ad8-46ac-b939-b4ecf5822452.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](533ab941-c66a-44ff-8c55-478dca665424.md) · *ft*
@@ -122,12 +125,15 @@
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](cf93ff77-d470-4a54-a1ef-f8d5ce3abb37.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](d069feb9-a7b3-423b-b1f9-fc69f299b6ea.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](d43d2b3d-1b3e-4496-96db-aa407ff17306.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](da56d2c1-28dd-48ae-acfd-026e729d004b.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](dd41d902-21f2-4a1d-9684-205354fa3c9a.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](dd4daf5c-5813-47cf-88f3-978fc69c8373.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](dfd766a8-9a5a-4933-b6df-2c3670fadba4.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](f0198c94-db9f-4ef3-99ff-c1b782127f05.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](f0356ccc-50c7-4392-bba9-1b0ca5a13322.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](f5b9571b-1c1e-4ad8-8596-08b1e597ef85.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](f90cc99a-35bb-4d81-b8cb-a3bb7c3df82b.md) · *ft*
+- [Early US trade pact is a diplomatic win as Keir Starmer struggles at home](43194672-0c7a-4d54-b3ff-38a23628a981.md) · *ft*
 - [We are all secretly craving an all-white room](5601a7a0-c971-412f-b71f-07da44009d85.md) · *ft*
 - [Could the US coal industry make a comeback?](445a8546-f3f5-4465-9bc1-7ebb9fd7bb41.md) · *markets*
 - [Pakistani drone attacks ‘neutralised’, says India, as skirmishes escalate](9e1abc2f-1584-4ffa-85d5-ddc5e6c1271e.md) · *technology*
@@ -177,3 +183,4 @@
 - [Celsius founder Alex Mashinsky sentenced to 12 years in prison](0ab6d246-d4ac-4667-8e7b-3c05ff4fb164.md) · *markets*
 - [FirstFT: Trump plans to tax America’s wealthiest](108360a7-2ec1-4102-b22e-427e22309abd.md) · *gillian-tett*
 - [Scientists use AI facial analysis to predict cancer survival outcomes](3ac60aaf-3b55-4f1c-858c-7b42b4cbd914.md) · *technology*
+- [FT Crossword: Number 18,049](0604cb71-41e1-49f8-85a3-dbf48168cfd7.md) · *ft*

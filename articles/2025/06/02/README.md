@@ -1,6 +1,6 @@
 # 2025-06-02
 
-98 articles · [June 2025](../README.md)
+104 articles · [June 2025](../README.md)
 
 - [Letter: Here’s why stablecoin issuers are not banks](321321b3-55ab-4152-88dd-bee3d41b5b6a.md) · *ft*
 - [Letter: Crypto is more like a castle of playing cards](b586a3dc-47fc-44e6-adbd-f50da60b4d40.md) · *ft*
@@ -23,6 +23,7 @@
 - [How Israel is forcing Gazans off their land](ba6e18db-716f-4bb8-8480-e0b7bb584b75.md) · *ft*
 - [Saudi Arabia plans for safer Hajj as more than 1mn pilgrims arrive](2fabdb68-1502-4f0d-86dd-49a40991b9c7.md) · *ft*
 - [Panama port owner charts course to placate Donald Trump and China](2f5571ff-90b0-4ba2-8f09-257903e5326a.md) · *ft*
+- [‘I have been so impressed’: relief for patients as NHS tries to tackle ‘dental deserts’](b38fc074-937e-49e9-8598-044a31d6d670.md) · *ft*
 - [NHS risks a ‘cycle of crises’ without 2.5% funding rise, think-tank warns](2ae0df24-1f34-4f84-a5ad-b9f10af51476.md) · *ft*
 - [The world’s strongest currency is also super-competitive](c254e8c1-8c4d-4e9f-b1b9-ee26251c5cb7.md) · *markets*
 - [German asset manager divests Exxon shares over ‘insufficient’ climate commitment](9d837c44-10f8-49f5-94b5-6153fcdee6fa.md) · *markets*
@@ -45,18 +46,22 @@
 - [Trump tariffs cut off recovery in private equity dealmaking](c4681db5-b939-4d4a-84d6-6b8f9405281a.md) · *markets*
 - [Pro-Trump nationalist Nawrocki wins Poland’s crucial presidential election](28dba2b9-db67-4dbe-9c15-6f31c346d012.md) · *ft*
 - [Dior picks Jonathan Anderson as creative director](be6cb034-38d7-4349-bbb0-04212ecab039.md) · *ft*
+- [Oaktree’s Italian football foray](1abe192b-36d9-481f-a3c6-3e03982fa77f.md) · *markets*
 - [Activist investor Farallon makes ‘final frontier’ bet on Japanese insurer T&D](1295645b-4bd8-43e0-84f8-6aa6d6607904.md) · *ft*
 - [Monetary Policy Radar preview: ECB’s June meeting](a8d5b6f1-fbfd-418a-8ff9-0e72c6cdc494.md) · *ft*
+- [UK house price growth in May exceeds forecasts](a068276c-5abc-4680-b825-1c0ef303dd2b.md) · *ft*
 - [FTAV’s further reading](7e7f5275-c79c-472e-8951-4fa1650b4038.md) · *alphaville*
 - [Still more on stablecoins](504d88d5-a14a-4f53-b275-ee57aad55348.md) · *unhedged*
 - [Karol Nawrocki win deals blow to Poland’s EU agenda](13ddbf1a-424d-414c-9f45-36ba30a34045.md) · *ft*
 - [Monzo revenues hit £1bn for first time](4a2ed502-c253-49ca-aa0b-352edf2b0b93.md) · *markets*
 - [Sanofi to buy US blood disorder drugmaker for up to $9.5bn](27b78127-759c-4438-9a49-349b8b6f11ba.md) · *ft*
+- [Labour’s small-boat policy risks foundering](ec018bba-71e8-4d2a-ad69-0c9b9ae4c323.md) · *ft*
 - [Aggressive reshoring of supply chains risks significant GDP loss, warns OECD](e930fdce-367c-4e23-9967-9181b5cf43bc.md) · *ft*
 - [Keir Starmer says UK cannot ‘tax way to growth’](eed4dc5c-7df5-4774-972a-e5397932fbd8.md) · *ft*
 - [UnitedHealth investors approve CEO’s $60mn pay](6dcbb9b2-38b4-491a-827b-b687b29f2fbe.md) · *ft*
 - [Donald Trump’s plans for Fannie and Freddie would mean payday for hedge funds](d6d6298b-d47e-43ef-9047-fbb2e0e21d7e.md) · *ft*
 - [Airline alliances still short of a first-class product](d9688967-cc13-4eb6-844c-da121d858d20.md) · *lex*
+- [Bristol Myers Squibb signs $11bn cancer drug deal with BioNTech](6acff1e0-e23e-4a46-a232-9da44ef2d5dd.md) · *ft*
 - [EU science advisers put clamp on carbon credits to meet 2040 climate target](f3999de3-0be3-4767-af81-72e1bdb8d990.md) · *ft*
 - [The trouble with Microsoft’s carbon numbers](9fd2fbc1-ae30-4fe7-9e2b-e6f268992335.md) · *ft*
 - [EU fines Delivery Hero and Glovo €329mn for takeaway ‘cartel’](b0f37773-e68b-4c31-a7d5-b6ce8b9542d8.md) · *technology*
@@ -80,6 +85,7 @@
 - [EU restricts Chinese medical devices in new trade dispute](ef82222b-f616-493a-b863-59adb40e68d5.md) · *ft*
 - [Fourth man arrested over suspected arson attacks on Starmer properties](04c8a541-d7cb-4664-9b5d-d3563574e287.md) · *ft*
 - [There are some things in teaching that AI won’t change](1369e4f6-12c7-43ec-b620-4f74e601c8ff.md) · *technology*
+- [Adults TV review — Gen-Z comedy is a gross-out portrait of growing up](93721d4d-4d87-429f-a6dd-cbbb5d312c3b.md) · *ft*
 - [Modern masculinity and the curious paradox at the core of fatherhood](b7e9dba6-d6f0-4490-8be9-0b5a39baf79e.md) · *ft*
 - [Vince brings the California dream to London](41eb5c99-16b4-424b-a101-becbd482db93.md) · *ft*
 - [Elon Musk’s xAI seeks $113bn valuation in $300mn share sale](703e93f1-28bf-4890-8c9c-141bf81dd206.md) · *technology*

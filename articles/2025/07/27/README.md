@@ -1,12 +1,48 @@
 # 2025-07-27
 
-8 articles · [July 2025](../README.md)
+44 articles · [July 2025](../README.md)
 
+- [Thailand and Cambodia set for ceasefire talks after Donald Trump trade threat](49daa1b2-3d0e-4fdf-a0fd-c747883ee4be.md) · *ft*
+- [Stablecoins craze pits central bank against lawmakers in South Korea](106a1e79-0a64-4c51-b74f-ad4d4f8896f6.md) · *markets*
+- [New office cooling methods seek to end the perils of aircon](eac4a0ab-99e4-47c2-aa77-cc7d72faa15f.md) · *ft*
 - [The crafted home: woodwork at the crossroads of Iran and Scandinavia](e038bfbb-ec8f-427a-bc77-4170bb397af8.md) · *ft*
+- [Hot pots for the garden](7046e912-afb3-4988-a60d-684b826f5289.md) · *ft*
+- [Trump and Erdoğan’s ‘extraordinary’ bond tested by Israel and jet deal](4b237a5b-2081-4d9b-a17e-d85a00d8ebad.md) · *ft*
+- [Temu struggles to rebuild in face of Amazon’s US pricing power](f598af19-ae3b-4be5-b93b-6e5f6b2b5d06.md) · *technology*
 - [Private equity backers refuse to roll over investments as returns dwindle](02c4c5b2-f65a-4359-af6c-5e3d1d997617.md) · *markets*
+- [US companies opt for boomerang CEOs as succession plans falter](d94f8075-f862-485c-9fb8-769286af1bd0.md) · *ft*
+- [When Johnny Comes Marching Home — American civil war morale-booster had a varied afterlife](a084edc8-10bb-49b8-bbbd-5cf0a1903f29.md) · *ft*
+- [Narendra Modi’s kingmaker aims to build Indian ‘Quantum Valley’](22ce39e9-6122-4fd8-8d03-c12f594c87fc.md) · *technology*
+- [Crypto lenders dial up risk with ‘microfinance on steroids’](c531a2bc-d258-431b-855c-2a6aaf230661.md) · *markets*
+- [German carmakers set for €10bn cash flow hit as Trump tariffs bite](7e836a6f-c3c0-41ea-93c3-2d8272d29430.md) · *ft*
 - [UK’s aversion to super-CEOs might be due a rethink](45309a61-cc51-43fa-ba18-4334b294477a.md) · *lex*
+- [Big UK companies to be forced to reveal how long they take to pay suppliers](7c6b2078-c2cb-4d92-afd3-1d5d8ccf999b.md) · *ft*
+- [Software group Auterion to ship 33,000 AI drone ‘strike kits’ to Ukraine](fe708758-619e-47a8-ae7a-18adcede267a.md) · *technology*
 - [Doubt cast on widely quoted millionaire migration numbers](28ebf57d-af22-48a0-91b9-880e3f1fb778.md) · *ft*
+- [The truly worrying thing about the Coldplay concert scandal](51dba646-abf8-4dd1-9a6c-884aeda47910.md) · *martin-wolf* (technology)
+- [Germany to avoid EU punishment for breaching budget rules](9a14af36-533f-4823-bf66-793ce9b60f58.md) · *ft*
+- [Brazil to double down on Brics in defiance of Donald Trump](61e59cc5-b05d-4692-9cad-b27ea7bbfbce.md) · *ft*
+- [The rightwing media stoking culture wars in Germany](d0fa3207-2531-4db2-94f2-d02f5d25ad21.md) · *ft*
+- [Why a $200bn US rail megamerger could still hit the buffers](2df4c335-ab18-4dfe-ac3b-79acedc2659b.md) · *ft*
+- [The Very Online Right has come for Britain too](58ebef36-5e86-4790-8e0a-4b6da8541bfd.md) · *ft*
+- [One year on: UK communities count the cost of anti-immigration riots](7fa58909-ee10-4500-a578-7c97f7ba005a.md) · *ft*
+- [Canadian reactor group taps into Donald Trump’s nuclear renaissance](9c95d1b0-7b6e-4782-b56c-1cfc8cf0c25f.md) · *ft*
+- [Palestinian journalists in Gaza ‘being starved’, media watchdog says](877d114b-6c53-4411-b05a-bb5796abb566.md) · *ft*
 - [China’s battle with deflation isn’t just a demand problem](d5ab6bdb-689f-466c-94ea-0d4e5bbaa8f1.md) · *ft-view*
+- [The EU doesn’t need a deal with Trump](d508364d-f0af-4d3f-8261-cc0a1b93cf89.md) · *ft*
+- [Will the Fed bow to pressure from Trump for a rate cut?](ea6657dd-08c8-4fd9-9193-a2ca5e5a3866.md) · *ft*
+- [Zegona chief tops UK-listed pay league with £131mn award](a8be5a4b-0386-4001-8df0-c9e4adfdf1d2.md) · *ft*
 - [The answer to UK stagnation is staring us in the face](393e8c8a-1d13-45a6-8079-1447232898ee.md) · *ft*
+- [VPN use surges in UK as new online safety rules kick in](356674b0-9f1d-4f95-b1d5-f27570379a9b.md) · *technology*
+- [Allianz’s US life arm hit by cyber attack](ae99065b-a2e9-4dc0-8ef4-0280a2c8a739.md) · *technology*
+- [Keir Starmer to recall cabinet as calls grow for UK to recognise Palestinian state](07daaa81-2a06-4d43-a6ba-4ffc8ffe4b18.md) · *ft*
+- [French defence firm Naval Group investigates cyber leak](ccbafbbf-6693-476d-8949-6dbf68b37ddb.md) · *technology*
+- [The coming crypto crisis](efc848c0-0990-4623-98ed-1176e97f04cb.md) · *markets*
 - [US and EU reach tariff agreement to avert trade war](c1737bd3-9a1f-471d-9ae3-b102d6e25625.md) · *ft*
+- [White House presses Federal Reserve for ‘dramatically lower’ rates as meeting looms](76f13fc1-bceb-4d2f-a326-bd1bf256fc04.md) · *ft*
+- [China’s Shaolin Temple says its head is facing a criminal investigation](1f43be48-d35e-4ca8-b8ca-b91216a1e1cb.md) · *ft*
+- [Eleventh-hour US-EU trade talks aim to beat Trump’s tariff deadline](24aee690-89c1-4d78-a6c4-eb6fd37827d0.md) · *ft*
+- [England’s Lionesses win Euro 2025 on penalties](33f60bd3-81d5-4b59-b55a-5d7c71338d05.md) · *ft*
+- [How the EU succumbed to Trump’s tariff steamroller](85d57e0e-0c6f-4392-a68c-81866e1519c3.md) · *ft*
+- [FirstFT: US and EU strike trade deal](d4605098-0961-4ef7-b91f-2a5f8a5fe8d8.md) · *martin-wolf*
 - [FT Crossword: Number 18,118](cf1f2c08-c221-471a-a3a9-767718c8ce68.md) · *ft*

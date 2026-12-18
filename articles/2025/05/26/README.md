@@ -1,6 +1,6 @@
 # 2025-05-26
 
-82 articles · [May 2025](../README.md)
+86 articles · [May 2025](../README.md)
 
 - [Correction: Mercadona](45bf99ed-3cb6-41f0-87ae-c865ff565906.md) · *ft*
 - [Letter: A leader’s likeability](0e3d4973-d819-4a26-bfd7-f37041da5bd2.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: A college where lecturers were ex-business managers](b13a19cb-e632-4f8e-823b-eece7df54fcf.md) · *ft*
 - [Letter: Iran’s coffee shop culture is not available to all](da7ba515-a528-43e1-9f9c-3a270fd82536.md) · *ft*
 - [Letter: US politics could do with some interspecies two-way](cfd3f54a-36b5-4a3e-bc57-7b939d055b15.md) · *ft*
+- [Letter: Harvard rebrand?](46896966-5359-410e-8d37-0bb9618253fa.md) · *ft*
 - [Emmanuel Macron touts France as ‘reliable’ partner for south-east Asia](bd6b01c1-bd69-4d02-9b46-c4673cfb9a32.md) · *ft*
 - [China improves ability to launch sudden attack on Taiwan, officials say](c82eb38e-87cb-4468-b013-0f7fce0fc54b.md) · *technology*
 - [Cricket gives Disney-Ambani unit in India almost as many users as Netflix](ea6f401d-2989-48ba-aa8b-d0d7325cd021.md) · *ft*
@@ -33,6 +34,7 @@
 - [Ireland moves to ban trade with Israeli businesses in occupied Palestinian territories](cb26479c-82b1-45c3-9dcb-076e4ea0022e.md) · *ft*
 - [Wall Street vs private equity: can anyone stop the grad recruitment creep?](a3ed7111-ae82-433f-9c51-7a5d116b5d37.md) · *markets*
 - [China pushes for mergers to create global banking and securities giants](fd3f5440-69a1-4e2f-8ee2-19c8f8802d89.md) · *ft*
+- [ExxonMobil and Chevron to do battle over $1tn oilfields in Guyana](29b40eae-6be7-49a5-b1d2-4cbb4f1d230c.md) · *markets*
 - [Imelda Staunton and her daughter bring subtle eloquence to Mrs Warren’s Profession — review](9f1c72c6-c5d5-4fab-8142-0d58b80fa834.md) · *ft*
 - [Stay in-flight gorgeous – beauty essentials for the long haul](6c71b4d5-7787-4d1f-a9f6-e9d1871698e2.md) · *ft*
 - [Transcript: What does China want from the US? With Jay Shambaugh](e29aff11-fdd7-4032-92e9-60ab559cf544.md) · *ft*
@@ -52,6 +54,7 @@
 - [Cloud computing is too important to be left to the Big Three](5c930686-9119-402d-8b9b-4c3f6233164e.md) · *technology*
 - [Digital dollars must reflect American values](f1c85b75-ddea-4cf2-aa42-1728499371e3.md) · *markets*
 - [Private equity portfolios underperform at big Canadian investors](279fdc90-e77f-47da-b5ec-2fb6d7206ca6.md) · *markets*
+- [In search of the perfect cheeseburger](537e0e8e-1d9f-4403-a4e5-49179f42a5af.md) · *ft*
 - [Mexico embarks on ‘Kafkaesque’ experiment to elect judges](2b5c09b0-5f44-4402-a207-df917d7d2c9f.md) · *ft*
 - [The latest economics books](1ff86d7f-cd35-477e-9e79-878e662282f5.md) · *ft*
 - [Gases: an invisible industry with a hi-vis future](c7611f7f-0921-4341-a1a3-7b56dc4902b1.md) · *lex*
@@ -84,3 +87,4 @@
 - [Letter: Fed appointments and separation of powers](1cbf7cc6-ca02-4cb8-808d-a3022bb39902.md) · *ft*
 - [Letter: Newspaper cover-up](a390cd07-53f7-4eaa-bb1f-184a16dd1d7e.md) · *ft*
 - [Letter: Altman’s unbothered by AI but where’s the upside?](ae97710d-d688-4e01-aff3-a9394e3dad74.md) · *ft*
+- [Letter: Sudan conflict shows how hard it is to cut off weapon supplies](8e05579d-c909-4227-a9ab-24638224f2bd.md) · *ft*

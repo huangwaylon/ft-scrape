@@ -1,6 +1,6 @@
 # 2025-05-04
 
-43 articles · [May 2025](../README.md)
+45 articles · [May 2025](../README.md)
 
 - [Why Do Fools Fall in Love — exuberant hit brought trouble to its young singer](aa047f9e-a7db-4423-abb3-ba0a94b940d1.md) · *ft*
 - [Abu Dhabi artificial intelligence group G42 to expand in US](eaf31187-d5cf-4c5c-a153-a1d36da2defd.md) · *technology*
@@ -38,6 +38,8 @@
 - [Europe prepares to anoint new leaders as it marks VE Day](d97f9f3c-fd1f-4fc4-a5f8-1c02222945d1.md) · *ft*
 - [Far-right candidate wins first round of Romania’s election rerun](01a6915c-6edd-4a14-a235-e4299c99a9c7.md) · *ft*
 - [Business school professors’ picks](20906cb9-f04f-4b51-80d8-b3f4b8479a91.md) · *technology*
+- [Chinese exporters ‘wash’ products in third countries to avoid Donald Trump’s tariffs](147fddbb-7031-4347-9251-4425614e138d.md) · *ft*
+- [Geography class: Killer fungi to spread as climate heats up](cb7803f4-4ca5-4eba-9c4e-3e95741c01c9.md) · *ft*
 - [US High School Economics class: Dubai chocolate sparks pistachio shortage as TikTokers go nuts](ca32e47d-8d45-4f97-ad7f-8f9dc250acf9.md) · *ft*
 - [Schools IB DP Geography class: Why Trump can’t build iPhones in the US](cfbb3c47-bfb1-4ffb-ac27-1de40a0caeea.md) · *ft*
 - [Schools Politics class: How Donald Trump’s honeymoon turned sour so quickly](cedbded9-c72a-4e84-bd8d-e3844de04650.md) · *ft*

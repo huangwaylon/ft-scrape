@@ -1,6 +1,6 @@
 # 2025-05-19
 
-104 articles · [May 2025](../README.md)
+106 articles · [May 2025](../README.md)
 
 - [Correction: Amazon](17347272-b231-4151-bce1-e10806437be6.md) · *ft*
 - [Letter: Vineless in Belgium](5d3a5e8f-9b9b-492a-a9e9-0aef0545f88f.md) · *ft*
@@ -42,6 +42,7 @@
 - [A new FT ‘macro mood’ index captures the global economy](6d7917d7-3355-4a23-a53b-3db0d236a8b3.md) · *markets*
 - [US borrowing costs climb after Moody’s downgrade](c1f34949-86fc-4e70-90c9-4e2e49ed2a29.md) · *equities*
 - [Nvidia chief announces major Taiwan chip investments](89d0a1c4-01c8-41fa-9666-5e864a805ea8.md) · *technology*
+- [China industrial output growth slows as US trade war bites](a1390692-df48-4979-9c4f-a0032cfb1991.md) · *ft*
 - [UK and EU agree post-Brexit reset at showpiece summit](78f17b34-996d-4003-b031-4800f4e16918.md) · *ft*
 - [Ryanair hit by lower ticket prices and Boeing delivery delays](2bb14573-2afb-4eff-b649-0656b00939d6.md) · *ft*
 - [FTAV’s further reading](56aed5a4-8ee7-4eb5-b797-a6cf1466b585.md) · *alphaville*
@@ -102,6 +103,7 @@
 - [FirstFT: Chinese battery maker CATL surges 16% in biggest listing of 2025](9c38791a-bdc7-46e3-b02d-992bc72d4b40.md) · *ft*
 - [Kirkland lures top Skadden corporate partner as talent war rages on](266ff453-7988-4369-b659-c7befb75bec3.md) · *ft*
 - [FT Crossword: Number 18,058](34436652-4028-4d0c-8c97-d62c3d5f740a.md) · *ft*
+- [How health inequality in the UK maps on to political upheaval](45940b3a-1f69-4784-a55e-9124276e0d93.md) · *ft*
 - [Martin Freeman and Jack Lowden spar in crisply funny Alcoholics Anonymous play The Fifth Step](fa1b389a-0d86-48d4-ba53-fe98c9ec4139.md) · *ft*
 - [Chinese defence minister set to skip security forum in Singapore](bfd45455-0abe-41d7-9b2a-19ee3b25fafb.md) · *ft*
 - [Plans for 12 new towns in England to cost up to £48bn, report says](a59ae6bb-3b1d-48f7-ad8c-3d73ebe2fe0f.md) · *ft*

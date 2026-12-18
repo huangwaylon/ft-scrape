@@ -1,8 +1,9 @@
 # 2025-05-16
 
-125 articles · [May 2025](../README.md)
+133 articles · [May 2025](../README.md)
 
 - [Putin fails to attend peace talks in Turkey](dd3d3231-9ff8-421f-ace3-dd3b1cdc1244.md) · *ft*
+- [Legal advisers optimistic about recovery in Chinese M&A activity](6b62ee42-ba35-420b-9218-f47d574db463.md) · *markets*
 - [Pro bono lawyers look to AI to offset funding cuts to aid](1fe18586-16c4-4eb5-89cf-41afdf16cf85.md) · *technology*
 - [Complex legal deals power green energy growth in Asia-Pacific](bfb55ee8-31ab-474d-b034-c5656af90960.md) · *ft*
 - [Asia-Pacific Innovative Lawyers Awards 2025: the winners](a889f748-3c5e-4917-8e38-899aec146985.md) · *ft*
@@ -23,6 +24,7 @@
 - [Letter: Low-paid author recalls the pleasure of bookshop visits](829baf54-ca62-4453-9f13-3e245cb48741.md) · *ft*
 - [India’s quick commerce is popular but not profitable](aaac65fe-04d2-41eb-a34c-754caf09ee87.md) · *ft*
 - [The UK needs to make it simpler for the wealthy to move here](8e44d59e-22be-44a2-b7b4-53c7310f5d52.md) · *ft*
+- [Transcript: Can Bill Ackman create a Berkshire Hathaway rival?](09424bb0-f53b-4e4b-ac77-fd46796fe1a4.md) · *ft*
 - [Can Bill Ackman create a Berkshire Hathaway rival?](ee3a8bc9-c765-4c86-ade2-c631e9d6e7c4.md) · *ft*
 - [Japan to hold out for better trade deal with US](45d52534-00a1-42d5-be46-486cf34fcfb8.md) · *ft*
 - [Tariffs are pulling Fed in opposing directions, Fidelity bond chief says](0b588b9f-50be-4a80-8ef9-77dad030e3d3.md) · *ft*
@@ -37,6 +39,7 @@
 - [Will Friedrich Merz ban the far-right Alternative for Germany?](90cdf1ba-4d0a-4b46-9553-8b4ea4ce03b2.md) · *ft*
 - [UK water watchdog woos investors with ‘guaranteed revenues’ as it seeks £50bn](c1b48062-0ad6-4205-a7b5-376cff7bcc35.md) · *ft*
 - [‘I’ll take three!’ — the pros and cons of buying multiples of your best clothes](259c1b8b-e617-46f3-b727-d4614c15b326.md) · *ft*
+- [Pianist and composer Ludovico Einaudi talks taste – and toast](5ef5eea1-ea94-4e4a-952a-1769f7b5ef9a.md) · *ft*
 - [Should holy relics be put up for sale? The market for sacred artefacts is an ethical minefield](489a1221-812e-4648-aeaa-27c798d87b7a.md) · *ft*
 - [What does it take to stand up to tyranny?](8fa1cbb3-ad1d-4db4-80b2-cf3647b2c75a.md) · *ft*
 - [A US recession doesn’t seem so likely any more](c0ae0087-7d45-4ee4-9275-f6bf0ef5e22c.md) · *ft*
@@ -66,6 +69,7 @@
 - [Weak Japan GDP figures reinforce extended BoJ hold](79ee3e8f-044b-4df4-a331-ce7648d7c6ca.md) · *ft*
 - [Ukraine and Russia fail to achieve breakthrough in first peace talks for 3 years](e6551657-78ae-4dcd-98ac-ee8653ab7c38.md) · *ft*
 - [EU moves to settle Microsoft Teams antitrust case](3c6548b1-97b6-4891-acae-75b776ef2cb3.md) · *technology*
+- [Should I take the red pill or the blue pill?](00d694a7-ea3f-4e18-afc2-8285cd18bd4b.md) · *ft*
 - [Israel escalates Gaza strikes as it steps up pressure on ceasefire talks](7e1f1c96-f68e-4f4f-ad78-b2f02b25ecf0.md) · *ft*
 - [Stumped by generational jargon? Try a corporate translator](9716d5ff-1b06-456d-ad73-7ea10f82f511.md) · *technology*
 - [FTAV’s Friday charts quiz](73724eda-867f-4b6f-b604-2bb54271ebd8.md) · *alphaville*
@@ -79,9 +83,11 @@
 - [US clean energy rollback would be a strategic blunder](c9e00289-6d1c-459c-9e73-b3086299d50b.md) · *markets*
 - [Donald Trump says US will set tariff rates for scores of countries in 2 to 3 weeks](1f5f7150-bf0d-420c-b369-d12bb7fa7fe4.md) · *ft*
 - [You didn’t have to wear a white shirt and chinos to win our pub quiz, but it didn’t hurt. How would YOU have fared?](1847f56c-2496-49de-8702-fd69ff76a1c2.md) · *alphaville*
+- [Novo Nordisk ousts boss as Ozempic maker battles slump](2d26130e-0a70-4e4e-89ad-9697b0eb7a42.md) · *ft*
 - [Ex-BGC tax adviser jailed for failing to repay group after fraud](c022f364-b193-4b7c-ad06-83e3f2cce310.md) · *ft*
 - [Alf Dubs and Jacob Rees-Mogg: citizenship stripping is fundamentally unBritish](dcc420ce-88ac-4288-a0bf-e71dbb119725.md) · *ft*
 - [Beauty entrepreneur Trinny Woodall: ‘Age is irrelevant, it’s about the energy you bring’](bf90ca1a-20d2-4939-930f-9ba1a5a51821.md) · *ft*
+- [Rustic retreats in Catalonia’s Empordà](4beb6175-cc2d-4243-8f03-dd9951040669.md) · *ft*
 - [‘High noon’ for Claridge’s billion-pound legal battle](ef99f142-982f-4821-8920-03b22d1de5d4.md) · *ft*
 - [Keir Starmer’s popularity sinks to record low in poll](659406e7-552c-4e10-83a0-0adebb5ad838.md) · *ft*
 - [The FT crossword blog: how to be masters in the art of solving puzzles](6e86b423-66ee-40c5-a6de-f2be4cfa0788.md) · *ft*
@@ -92,8 +98,10 @@
 - [Man remanded in custody over attacks on property linked to Keir Starmer](4af155d6-c2f3-4277-b32a-8f01130140dd.md) · *ft*
 - [How to fix the UK’s housing crisis](4dac2611-6d93-44ce-ab12-036fbc687324.md) · *ft*
 - [Spectrum broadband owner Charter agrees $34.5bn cable tie-up with Cox](6d96fce1-8425-4071-b7d5-51a974f6df54.md) · *ft*
+- [Farewell to Joseph Nye — and to US soft power too?](eabb579a-e484-440f-a4d5-128370ff932c.md) · *ft*
 - [Labour's immigration crackdown](958d4ca8-fcfb-4127-82bf-859f9779412c.md) · *ft*
 - [Airbnb’s new ‘Hairbnb’ strategy is not going to cut it](6eb221a6-fb1e-491e-bdcc-6bf939f87e61.md) · *lex*
+- [New York commuters hit by NJ Transit rail strike](d7613c7e-995c-465a-b4f9-6193c2891503.md) · *ft*
 - [ICC prosecutor Karim Khan takes leave of absence amid misconduct probe](567fb88c-87fa-4c67-84ad-b04c1dbf85e4.md) · *ft*
 - [Warburg Pincus and Berkshire Partners prepare to sell US software group for up to $12bn](f312e2c3-7ec1-41c6-9fdc-417437eccd40.md) · *markets*
 - [Tamsin Greig gives an exquisite, aching performance in The Deep Blue Sea](529a2535-2bb7-43f1-a678-7f0cbff2f5e4.md) · *ft*

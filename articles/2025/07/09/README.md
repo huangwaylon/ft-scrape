@@ -1,10 +1,12 @@
 # 2025-07-09
 
-102 articles · [July 2025](../README.md)
+141 articles · [July 2025](../README.md)
 
 - [Donald Trump’s ‘tariff wall’ takes shape around south-east Asia’s factories](bc6b1f7a-36a4-4b7b-b9c4-ed111fd7ddd9.md) · *ft*
 - [China is building 74% of all current solar and wind projects, report says](e51744d9-e585-4622-91f9-e1f57c0269d9.md) · *ft*
 - [Western Europe keeps setting new heat records as fastest-warming continent](2ecef3b2-c50e-4be9-bd75-9cf113530c34.md) · *ft*
+- [China factory gate prices fall as US trade war bites](811fd0e2-be9a-4afa-98b4-0d79717903cb.md) · *ft*
+- [Don McCullin’s photographs tell us about wealth ancient and modern](f529323a-75f1-42e6-833b-341493aa50de.md) · *ft*
 - [Transcript: Three surprises that might spook the markets](f825cae6-89ba-466f-9538-b6488d23673f.md) · *ft*
 - [A case of Schrödinger’s tariffs](51ef7a5f-97ea-42a3-88bc-f8a8924c21a8.md) · *markets*
 - [BCG tries to limit Gaza work fallout](5d7c40e0-abef-489a-930e-8d115b21f478.md) · *ft*
@@ -15,57 +17,86 @@
 - [The Party’s Interests Come First — the political upbringing of Xi Jinping](c58ce18b-2ec5-4bb8-b413-cfeae66e5c05.md) · *ft*
 - [The fashion designers on their second act](d2680c33-1481-4de5-80b6-5f183f3eec15.md) · *ft*
 - [Football heading for ‘collective bargaining’, says head of players’ union](0e7f8176-55ac-49b8-90c1-0b217c494c35.md) · *ft*
+- [Q&A: What books should I take on holiday this summer?](61073746-03ad-4f7c-9c22-8424ab6ebd3d.md) · *ft*
 - [Indonesia’s big bet on nickel sours as global prices tumble](db5b8de2-0a0a-4fb6-8a98-56e10b1deb71.md) · *markets*
 - [In search of the ultimate surf experience? Felippe Dal Piero is the man to know](de28c61b-2d34-4d15-a91a-720ec3c14563.md) · *ft*
 - [Gaza’s controversial aid scheme fuels black market for vital goods](25933dc4-8cbe-46fa-a2b7-47c7906baa8f.md) · *ft*
 - [A new twist on an old bet with Buffett](356d21a3-31e9-4edf-b92d-44abb1c61642.md) · *alphaville*
+- [Should we let our house during Wimbledon fortnight?](f42fd6ee-adf1-4884-96a9-b3629244d8d4.md) · *ft*
 - [Apple bids for Formula 1 rights in US after success of Brad Pitt film](ef6bbb12-1ef5-4fc7-bff5-77d000c36bff.md) · *technology*
 - [When dinosaurs rule the world of collecting](9d91dfc1-546e-460c-bdaa-ce608def2cb6.md) · *ft*
 - [The double-edged sword of a strong euro](87683620-c9c9-4ec4-9584-0fb98d313418.md) · *markets*
+- [‘Charlie Cards’ launched to improve access to life-saving medication](41b68289-4040-4494-8e2c-89957e983b67.md) · *ft*
 - [Russia attacks Ukraine’s draft offices](390fa820-7445-430a-978b-e82c0c5dcdc8.md) · *ft*
 - [What Donald Trump’s ‘big, beautiful bill’ means for corporate America](76c2b360-79b3-443a-a142-32eeef7598c4.md) · *ft*
 - [Red Sea ship insurance prices jump as Houthis resume attacks](503b9f75-f3a0-40b1-bc64-a9f2ffd7376f.md) · *ft*
 - [The good, the bland and the ugly: Oslo’s architecture under siege?](6331010f-aa6d-4a37-bfa5-b6cb826cbab8.md) · *ft*
+- [Reform UK targets ‘broken’ system of council funding for special needs](259dacdb-e144-4cb9-a0bd-1f079731e100.md) · *ft*
+- [Donald Trump deal to leave EU facing higher tariffs than UK](309da423-5c85-4697-9a82-c2dc1343250b.md) · *ft*
+- [Renault set to name interim CEO as Luca de Meo departure looms](0728483a-fe4c-4027-8e3b-6c9b71ed1697.md) · *ft*
 - [Goldman Sachs is ready for Rishi](37b75009-bcb9-47a3-a8c5-06391c9f24c3.md) · *ft*
 - [Transcript: BCG tries to limit Gaza work fallout](b43d2d8c-5388-4e14-963b-236f3910f5aa.md) · *ft*
+- [Transcript: A case of Schrödinger’s tariffs](9c02c79d-ecd6-4d07-ae5a-b005fd5350a0.md) · *ft*
+- [Letter: Just another day in politics](a94166d6-984c-4a2c-9e00-0652141c76ff.md) · *ft*
 - [Letter: Winners still take the spoils — but in the billions](dc89e858-8cec-4eef-9235-e7888079e9bb.md) · *ft*
 - [The looming ‘patent cliff’ facing Big Pharma](360cb65b-a9ab-4fed-b8b3-7c34f2560938.md) · *ft*
 - [Letter: Boom and bubble could mean toil and trouble](2f5627e4-00e8-43a8-96e1-6a72969541eb.md) · *ft*
+- [Transcript: The Wolf-Krugman Exchange — your questions answered](7ee1ef06-0462-4df4-b11f-833181b1e7e7.md) · *martin-wolf*
 - [Letter: UK-China trade thrives in post-tariff economic order](7b60f172-65af-4888-9c2a-90e2ddb8f9ba.md) · *ft*
 - [Letter: Hard to swallow advice](2aa2dee0-e0cd-4255-b6a5-394dfa4b2851.md) · *ft*
 - [Merck strikes $10bn deal for respiratory drugmaker Verona](bf1c2253-15b3-426a-975d-15ddca1d84a5.md) · *ft*
 - [FTAV’s further reading](17e35233-8bc0-43f5-a5d6-9d4cbd67444e.md) · *alphaville*
 - [Why EU capitals are irate at German car swap scheme to swerve US tariffs](27304388-0fd9-4669-b202-f8c91bf30b54.md) · *ft*
+- [Letter: Industrial strategy cannot be about people pleasing](aaeb0af4-4699-415f-8503-d39720795dfc.md) · *ft*
 - [The debt limit is still a thing](b1d70ab7-b679-4ff0-94db-15fb2c046626.md) · *unhedged*
 - [Letter: EU’s pooled borrowing model signals sea change](0263a2de-7237-441a-8f95-09280ce972f7.md) · *ft*
+- [Letter: Why the Fed should reconsider restrictive monetary policy](a8f3ccf4-b9cb-423d-b8d7-ab73d40d4e69.md) · *ft*
+- [FT sentiment and topic coverage predicts inflation](b76fd357-e013-46cb-80c2-e442f2fa42ac.md) · *ft*
 - [UK housebuilders offer to pay £100mn to end competition probe](a46d26fe-5db0-4d5b-9704-f0f45e3a40bd.md) · *ft*
 - [WPP shares sink 15% as advertising agency cuts profit forecast](9c5c9b30-5b03-43ce-86cb-37e8e5cb6474.md) · *ft*
 - [Singapore’s Temasek sours on European companies amid US tariff threats](b814a406-fe61-41f4-8a48-e4a1b31948ce.md) · *ft*
+- [Is the UK’s triple lock pension the carousel that won’t stop?](f0a80ab4-8a58-4821-935a-37cc2eda4114.md) · *ft*
+- [Ministers poised to drop plans for ‘zonal pricing’ in British electricity market](69f7ce03-9060-4b64-9d49-058f93ce4cdc.md) · *ft*
 - [Shein’s IPO risk factors farce](bb85ec7a-230f-4c70-9618-8ef0e2b61c3e.md) · *alphaville*
 - [Brain ageing is the best predictor of longevity, scientists find](06e6f310-ba2b-4e7b-a4ce-0a3d092450c4.md) · *ft*
+- [Bridge: Entry creation key to success on tricky deal](3e5eecb2-4c52-4d85-b528-d31da13c706d.md) · *ft*
+- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](0e3ba4e6-2896-485e-9952-78bccd73ac11.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](0ff0741d-d9ab-428b-ac6e-de1ca4dc78b3.md) · *ft*
+- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](1860fb26-77e3-4b94-80d8-c35e9d2af9aa.md) · *ft*
+- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](1c24b82f-5567-48f2-8231-64a58d44f4c3.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](30582f76-9bca-4428-9293-54600b6af315.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](35135c0b-7892-4ef3-98b5-9d473d80b1cc.md) · *ft*
+- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](4d75e25a-646c-4525-8a2d-4d6004305035.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](5af44eba-662a-49bb-909a-087facbbf5cd.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](5e99e586-8dd7-45e2-abfe-9459f5747218.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](5ed585da-3899-4625-8ab5-5d5a404c3127.md) · *ft*
+- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](62d16a0e-0d7f-42e3-ad43-f6f35f5bbce8.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](63000abc-0c44-4658-b66e-364471709285.md) · *ft*
+- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](63282046-219e-4d30-8bbe-d92f1416a1dd.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](6c97a3ac-f687-4b74-b124-7b2a8dcf790e.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](700dfb9e-be6f-4b30-862e-38a0d7f5a0cb.md) · *ft*
+- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](77e4fbb1-4643-4af1-b7fb-331bd6cc4149.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](79487c87-e840-4fab-b727-d229b9e9fe31.md) · *ft*
+- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](7adb65da-8b4c-4716-a532-265373cbf550.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](910c24b3-038e-4a9f-8757-6d599e76a2d9.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](a69bcf8c-a5db-4893-bec1-f15081e66b9c.md) · *ft*
+- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](b3824a2f-1e26-4b4b-8c0e-b67773eb763f.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](bf42b2d5-592d-4776-9ee1-ae0d5023269d.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](cb78b5e7-571a-48fe-9dbe-7662a6c0b3b6.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](ce49889d-f983-4650-a6c6-4ac6f5c857b3.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](d9c2dd4f-8f6c-4140-a8a6-069cbd8fc10b.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](e270dd87-3937-488a-b17e-ecb2b1d5926f.md) · *ft*
+- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](e3103385-6109-4359-afc9-b56646d37f6d.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](f26d4af3-eaab-47b2-9729-259f48cac02a.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](f8f79481-55ce-4527-816c-9822a07d1b94.md) · *ft*
+- [French police raid offices of Marine Le Pen’s far-right Rassemblement National](82473ed3-553b-4c92-a373-0f23de9caf38.md) · *ft*
 - [Most UK companies would withstand sharply higher tariffs, Bank of England says](b51da670-f498-4984-a15d-e3641cd7503e.md) · *equities*
 - [F1 boss Christian Horner sacked from Red Bull Racing](c55aef31-a002-460b-a995-12ae2bc6c84d.md) · *ft*
+- [Take control of your pension ‘glide path’ to avoid a savings crash](68eff2c2-e4e8-4830-9035-e2d45bd9da36.md) · *ft*
 - [Salade Niçoise, but make it spicy](ddf49dc5-7dcc-40fb-ad44-6a84c6bb552c.md) · *ft*
 - [What should we do with my wife’s frozen placenta?](51a45e1f-a086-4c8b-a11a-3a98113b77c9.md) · *ft*
+- [Rachel Reeves to launch permanent mortgage guarantee scheme](61ecefb1-fd95-4d74-be21-8dbd5de562e3.md) · *ft*
+- [Resident doctors in England to strike for 5 days in July](efd567dd-d3b1-4133-8c2d-6ff33b712fec.md) · *ft*
 - [Blackstone-owned casino operator Cirsa holds steady on market debut](f84f1e9c-6664-45ee-bc36-4d6d130cf99a.md) · *markets*
 - [Thames Water refuses to claw back bonuses despite government threats](fc019bc9-133a-4627-9849-acc02336d6cf.md) · *ft*
 - [The return of the superstar pianist](cd561a9d-8a92-4d1e-bdde-9fb89f8f153c.md) · *ft*
@@ -74,6 +105,7 @@
 - [Britain, France and the necessary relationship](010a8f15-de37-4722-866c-88632592d1f3.md) · *ft*
 - [Aix-en-Provence Festival stages a powerful Don Giovanni — review](702c7b7b-e136-4d26-8064-cad92e30a13d.md) · *ft*
 - [UK infected blood victims ‘harmed further’ by ministers’ response, inquiry warns](58ed9902-034b-429b-af48-bb9039274eb8.md) · *ft*
+- [Britons ‘desperately’ want to escape gloomy lives, says Jet2](797b3b26-568c-45c3-9029-81135d910590.md) · *ft*
 - [Investors shrug off Donald Trump’s 200% tariff threat on pharma](f59f04f1-666f-4c7f-8054-43e00322811e.md) · *equities*
 - [Top financial watchdog recommends limits on hedge fund leverage](c6bcc03a-972e-4d9d-8fc7-03e5a18de619.md) · *markets*
 - [EU to remove UAE and Gibraltar from money laundering ‘grey’ list](b97154c1-bd96-4b76-a9c7-64af8b7a8e6b.md) · *ft*
@@ -82,11 +114,15 @@
 - [Nvidia becomes first company to reach $4tn in market value](23e2518b-db26-4091-888e-01438f3c89eb.md) · *equities*
 - [EU warns airline delays could be at worst ever this summer](3c9b6849-0039-41cb-bd8f-78b600335956.md) · *ft*
 - [Turkey’s jailed Kurdish leader renews disarmament call in rare video](10641153-920c-4855-9ac7-bf48b5fee0b3.md) · *ft*
+- [Noughts & Crosses theatre review — a timely adaptation of Malorie Blackman’s novel](ecbf1bf7-ae12-4bea-a8c7-5e4236db9f1b.md) · *ft*
+- [BoE governor opposes UK plan to mandate pension scheme investment](9516896c-0967-4110-bc9c-cfa2dbc73a7d.md) · *markets*
+- [Linda Yaccarino steps down as chief executive of X](12c69972-4f27-4050-8e1c-1cb84646b9b2.md) · *technology*
 - [Whale poo reveals rise in toxins entering marine food chain](9b1c5867-098e-499e-83db-8d92e0082e88.md) · *ft*
 - [Trump’s big, beautiful bill is downright ugly for health insurers](fd271d97-a2cc-47ae-933c-be2d0970f05e.md) · *lex*
 - [Hedge funds to blame for coffee price surge, says Lavazza boss](b5d7caa9-7ae1-4de7-bc3c-8ad68d1ed556.md) · *markets*
 - [Copper tariffs are the wrong answer to the right question](dcf00203-6167-44c4-b20b-8d9ad853abf3.md) · *lex*
 - [The old nuclear rules won’t stop proliferation](53213566-826b-4dc4-8aac-97a7033099a5.md) · *ft*
+- [How to make work more fun](a4369ab3-5196-4669-b845-4047bd7cabcf.md) · *ft*
 - [Global copper market weighs impact of Donald Trump tariff threat](b7bb4fb6-b50b-4972-9efa-5a0715ca4a1a.md) · *markets*
 - [Trump administration steps up pressure on Harvard with threat to accreditation](a60c469b-6c0c-49af-9c9d-6908f4ab6561.md) · *ft*
 - [UK set to hold minority stake in Sizewell C nuclear project](b4cf9012-bb22-4fe6-b380-4e5d8e452647.md) · *ft*
@@ -94,6 +130,7 @@
 - [US measles cases surge to highest level since 1992](7de74912-04fd-4460-8c26-6df3185f9ad2.md) · *ft*
 - [Donald Trump set to visit Scotland this summer](9490e484-2b97-4a48-baaf-1ac404beabb9.md) · *ft*
 - [The Brics lose their clout](e2b3392f-ac37-44e3-b86c-5c2ecbaa192f.md) · *ft-view*
+- [Don’t believe the myth: Britain’s services have been hit hard by Brexit](3e9dcd73-77ae-4e4b-811e-984839ae0c18.md) · *ft*
 - [Fed says most policymakers see risks tariffs will cause ‘persistent’ inflation](b3c3ab0d-894f-45a5-b6a3-6d79c5f7fbf3.md) · *ft*
 - [Revolut in talks to raise new funding at $65bn valuation](f4de3f2e-2476-4048-a035-f1f78a59922e.md) · *markets* (technology)
 - [FOMC firmly in wait-and-see mode in June](d41e33d2-e643-4608-a00c-972879566bf6.md) · *ft*
@@ -103,4 +140,6 @@
 - [FirstFT: Nvidia’s valuation tops $4tn](43e2504e-5972-4e62-b382-b7b499a786f6.md) · *technology*
 - [Nutella maker Ferrero agrees $3.1bn deal for US cereal group Kellogg’s](34db0347-52d9-4cf8-a811-29f502217fd1.md) · *ft*
 - [Former Tory party chair Jake Berry defects to Nigel Farage’s Reform UK](b281624f-2c34-4fc3-8fb0-96481a273088.md) · *ft*
+- [Donald Trump threatens to impose 50% tariff on Brazil](c87765ee-94de-4a76-9ed1-0ffa4b94f0fd.md) · *ft*
 - [FT Crossword: Number 18,103](f5dbe3a9-45fa-4324-9372-f39db02a1eb2.md) · *ft*
+- [UK landlords quit sector as number of homes to let falls, survey says](0bcdcdd8-2e6a-4acd-bb70-5f003254842e.md) · *ft*

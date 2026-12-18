@@ -1,25 +1,85 @@
 # 2025-10-10
 
-21 articles · [October 2025](../README.md)
+81 articles · [October 2025](../README.md)
 
+- [Financial institutions warn of Artificial Intelligence crash](460d2117-fd84-4af3-9329-31299a71c469.md) · *ft*
+- [Letter: Israel’s role as arbiter of peace plan is a problem](de469194-ae0b-4261-915e-a56967fefe4f.md) · *ft*
+- [Letter: Takaichi reveres Thatcher, but may be more like Truss](e1c51ed1-a898-49e6-8902-8c5eedb53ead.md) · *ft*
+- [Letter: An unfortunate phrasing](fdc0afad-7a1f-4023-ad59-43f0e01a44a5.md) · *ft*
+- [Letter: Recalling Vreeland’s quip on an Indian fashion shoot](2c727594-d7ee-442c-91fa-c700a7e82561.md) · *ft*
+- [Trouble in India’s Tata Group](1f669057-aff6-42ec-9afe-3f77e7a22ea5.md) · *ft*
 - [China’s wafer shake-up and the rise of ‘Silicon Desert’](f4366d39-906f-45bb-9c50-f5d4dba0336e.md) · *technology*
+- [Transcript: Israel approves ceasefire plan](21a50697-556b-4e0d-aabd-3ba6ea974efb.md) · *ft*
 - [Israel approves ceasefire plan](168515da-567e-4e69-b330-09f72d774b3a.md) · *equities*
 - [UK telcos step up efforts to combat ‘epidemic’ of handset fraud](058f808d-fc3e-4ddd-8848-30bbcf6fa412.md) · *technology*
 - [Investors flock to ‘ex-US’ stock funds in drive to diversify](d5d46554-f495-4c24-91c0-b55ce150a793.md) · *equities*
+- [Love it or hate it, everything in this Paris apartment is for sale](991a62dc-dc81-432c-bf13-c97189ae3642.md) · *ft*
+- [The ‘profound’ global impact of China’s rise as an electrostate](013e8a27-ade5-48ed-8f2e-ffbf70cc508c.md) · *ft*
+- [The ‘lektor’ lives on: Polish TV shows foreign films the old-fashioned way](bc5b95dd-13a4-491b-bb02-b0eda87c91db.md) · *ft*
+- [The quest to make young blood into a drug](f4d81bac-fcca-460b-ba31-0a6b8ba1b440.md) · *ft*
 - [Why raising cattle is still a great cash cow](58b7338c-9a77-44ef-9754-ca46a00ecbfe.md) · *lex*
+- [‘Not a wake but a hurlamaboc’: Manchán Magan and the rise of the Irish language](03d86e54-ce6e-4fa0-9c01-d6ff0b150d8d.md) · *ft*
+- [Desolate, dramatic and surreal: a journey across Argentina’s Puna de Atacama](794204cc-8bee-4d83-a46e-120c92c342e5.md) · *ft*
 - [Are data centres a setback for the green energy transition?](6e4193a0-aaf3-4752-8b45-696eae57ba18.md) · *technology*
 - [America is sucking in growth from the rest of the world](4c6efb87-9d65-4d31-8198-9a8e9be2cc34.md) · *gillian-tett*
 - [China launches customs crackdown on Nvidia AI chips](8d5387f2-62b0-4830-b0e4-00ba0622a7c8.md) · *technology*
+- [Japan buckles under matcha mania](be14c1f5-c6d4-4583-bf5b-c64d4d76a679.md) · *markets*
+- [Vitol caught in crossfire as UAE blocks Sudan oil shipments](b97e4028-5f75-49e0-80d5-1ec63eadb0f3.md) · *markets*
 - [Think the rally may continue but may also tank? You’ve got options](27b4aa81-3628-4fff-bba8-2cf5a55be081.md) · *equities*
 - [What the graduate unemployment story gets wrong](ea9e8b82-d5c3-4c80-9ba9-cc9ddbb1a4c6.md) · *technology*
+- [EU should combat ‘plundering’ China as ‘lifestyle superpower’, says aid chief](dac0e463-776f-46d2-8753-604da1fdccc2.md) · *ft*
+- [World’s oldest leader readies for another shot at power](2b8fd312-aa36-40a1-813e-188108e1b971.md) · *ft*
+- [Germany open to handing more power to EU markets watchdog](b5f5f7b9-2e39-4300-969e-f27bdda33815.md) · *markets*
+- [Airports brace for delays as EU starts fingerprint checks](3568e6cc-0ed8-47fc-bb1b-048f373fb936.md) · *ft*
+- [Assessing the First Brands carnage](5a8583a9-5ea0-4333-a980-82a6b8d1acac.md) · *ft*
+- [Netanyahu defies far right on Gaza as election looms](283e8e31-59d9-4240-ab8b-7ed920e3f32a.md) · *ft*
 - [FTAV’s further reading](d10c00c0-7c04-4885-88c9-ae0a677bd41c.md) · *alphaville*
 - [Profits up, rates down](7fe5602f-65bc-47dc-8a25-6aa4737329fa.md) · *unhedged*
+- [Peru’s president Dina Boluarte impeached by lawmakers](845a78bf-4799-48ab-aa51-a421f0df1cff.md) · *ft*
+- [Inside Charley Vezza’s surrealistic world of laugh-out-loud furniture](7baea19f-969b-4f8f-aeaf-bbf1d4ff76db.md) · *ft*
+- [China opens probe into Qualcomm and imposes retaliatory fees on US ships](6f7b8f0d-e051-4463-bfe1-626e8cdae785.md) · *ft*
 - [Google told to loosen control over search by UK competition regulator](8cc9b094-698d-41d8-8399-b10dc3e57e70.md) · *technology*
+- [Gaza ceasefire has started, says Israeli military](236be893-4e39-42c1-b02e-ad1749aa17a7.md) · *ft*
+- [Should rivers have rights?](be28cacc-6b7e-4a49-b91f-870d6a1c5a6c.md) · *ft*
+- [Stockpickers: Tesco, CVS, JD Wetherspoon](49fccfb3-3ea5-491c-b459-0032b593188d.md) · *ft*
 - [First Brands Group: dude, where’s my cash?](dfb31393-b35f-482f-be6c-b692a53ca25d.md) · *alphaville*
+- [Ferrari aims to rev up investors with an EV like no other](b8fa9721-48ba-420d-b310-3f16dd2fd8e7.md) · *ft*
+- [From lindens to ‘Barry Lyndon’ — an Irish castle adventure](b6c9b52f-0842-4f8e-910d-5340fb767241.md) · *ft*
+- [Word Circle Number 79](31bef8f0-dc2c-4208-a03f-101a8c238664.md) · *ft*
+- [Who should decide what makes a building beautiful?](fd8a1648-62ce-49f4-ab2d-c22c9e0d1802.md) · *ft*
+- [Former US trade chief Robert Lighthizer: ‘Economists have been wrong on everything!’](23d514c6-5407-46e0-a5ff-0d1a2be5372e.md) · *ft*
+- [Nobel Peace Prize winner Maria Corina Machado, Venezuela’s ‘Iron Lady’](65dececd-6ea5-4536-80ba-8cd07f61a0c4.md) · *ft*
+- [Mini Crossword Number 79](f06e2e2e-5fc6-4fd3-ad01-a7818cabcca7.md) · *ft*
+- [FT Weekend Magazine Crossword Number 763](5081e6e2-2915-45a2-abe7-2bd471687d79.md) · *ft*
 - [FTAV’s Friday charts quiz](b1404af2-6830-4870-b0b0-e2dd5d651340.md) · *alphaville*
+- [Chris Hohn’s foundation blames ‘policy environment’ as it stops giving to US charities](b87fb34e-40d6-4832-b59d-889038d5e25d.md) · *ft*
+- [Warburg Pincus set to take stake in Sebia diagnostics group](2dce5172-0878-429e-8ce8-a65b2cef6e81.md) · *markets*
 - [The transformative potential of AI in healthcare](83f18513-137e-4b9c-8c7b-b0b45e0d7e39.md) · *ft-view*
+- [Teck Resources in talks to supply key defence minerals to Canada and US](32956db2-7105-4b0e-be96-08d738a9d291.md) · *markets*
 - [Jobpocalypse Now? Really?](4b598a66-3b6c-425c-a06d-75ddf7303efc.md) · *alphaville*
+- [Afghanistan accuses Pakistan of air strike on Kabul](39ce8ef6-9f0a-43ab-8651-b653c5964866.md) · *ft*
+- [Nobel Institute probes peace prize leak after Polymarket surge](afc7aaea-c6f6-4aa0-a098-fa0eb9ccd402.md) · *ft*
+- [The Poem: Rain Man by Paul Farley](b17c4b9f-4a09-413d-aa23-c9fe7bb9da6b.md) · *ft*
+- [Gazans stream back home after start of Israel-Hamas truce](29d93c4a-86e1-4612-b4c6-cff4549a7987.md) · *ft*
+- [Sanae shock](ba064a77-fe96-4ba0-852e-2aed480c480e.md) · *ft*
 - [Alliance Laundry tests private equity’s rinse-and-repeat cycle](38558f11-8915-400d-8e3c-ae6c0e963bd8.md) · *lex*
+- [School IB psychology class: AI medical tools downplay symptoms in women and ethnic minorities](0e4a136a-12f6-4099-8f5a-bace40e44e89.md) · *ft*
+- [The UK’s failing fiscal framework is a Brexit tribute act](1c4de788-6fbc-4ed7-ab5d-41b4d570e542.md) · *ft*
 - [US stocks close sharply lower after Trump threatens new China tariffs](b9ae2417-2e89-4b0a-bad5-d94f4e980ecc.md) · *equities*
+- [Bad Bunny, the Puerto Rican rapper getting under Trump’s skin](45023c0d-f7e4-46a1-b327-4e3854bbc225.md) · *ft*
 - [A dollar rally could be the next jolt for markets](16ac846c-4d71-4886-9ffa-2b01dc4dfe99.md) · *equities*
+- [Keir Starmer orders planning bill rewrite in bid to get Budget boost](8437524a-6b67-4d39-978e-06bb6eb6f68a.md) · *ft*
+- [Trump’s deal ended the war — but hasn’t yet delivered peace](d7d13e93-ad53-4085-a37a-d97c28e56824.md) · *ft*
 - [How OpenAI put itself at the centre of a $1tn network of deals](4e39d081-ab26-4bc2-9c4c-256d766f28e2.md) · *technology*
+- [Is Donald Trump the president of peace?](f9a1db67-ceb5-4498-a817-c7ee2d2588fc.md) · *ft*
+- [Trump administration starts firing workers laid off in government shutdown](67730450-9223-49c4-b438-5c5d730b81c8.md) · *ft*
+- [Qatar to build fighter jet facility at US base in Idaho](7d4410d7-1525-42e2-a610-0df13556e3f9.md) · *ft*
+- [FT Crossword: Number 18,184](a2c3877d-1354-460c-8522-75fef756b18d.md) · *ft*
+- [FT Crossword: Polymath number 1,356](06084d1f-cae3-4cc7-91e4-6ddd4e44d0ae.md) · *ft*
+- [HSBC’s Elhedery bets $13.6bn on Hong Kong’s revival](8fa10349-321d-407c-80d3-01fcdfa2ca08.md) · *ft*
+- [Talk up UK economy or risk Farage, Treasury tells business leaders](737c1ddd-6db4-4655-ac41-46ccb1d924ee.md) · *ft*
+- [Letter: Inappropriate framing for a villainous fashion feature](aec39052-ed88-41c5-b2a8-9e7943a07997.md) · *ft*
+- [Letter: Design can improve lives, but won’t change the world](455401d6-d00a-4ec9-a8b0-449e585c94f4.md) · *ft*
+- [Letter: America’s constitution: an unavoidable train wreck?](7500790a-19c8-4190-8d65-996fa2be2ffc.md) · *ft*
+- [Letter: A time when apples were named after country clerics](16d31009-a325-4792-8cf9-7537a4663f5d.md) · *ft*
+- [Letter: Salvage heroics obscure the real story of Florence flood](fd30a639-60b2-4bd0-bc42-04e00b07b830.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-05-15
 
-114 articles · [May 2025](../README.md)
+117 articles · [May 2025](../README.md)
 
 - [Letter: PM’s migrant rules would have dashed my dreams](e5d72bdc-cf3c-4967-8f8e-f1f15a8ecf5d.md) · *ft*
 - [Letter: When lashing out at EU regulation is gift for Trump](64d7fb4d-47d1-4eb8-8a68-aaebf1d156bc.md) · *ft*
@@ -70,9 +70,11 @@
 - [Donald Trump lashes out at Apple over plan to ship US iPhones from India](8fac3758-703e-4b54-8516-3adce7d41815.md) · *technology*
 - [Nissan says China state automaker could start producing in Sunderland plant](e51777e7-5d4b-4a89-9c7d-bd0dd0e1bce1.md) · *ft*
 - [Online brokers: More animal spirits than London Zoo](05640e7b-773a-4889-87cf-f1e92ed592bb.md) · *lex*
+- [The Marching Band film review — Hollywood should watch and learn how to do this kind of feelgood movie](c9f7e4e6-1d49-45b2-8092-9e83c153f252.md) · *ft*
 - [How to grow your own rainforest](11671a26-2b63-4da7-8096-0ed7d6377a4f.md) · *ft*
 - [Ripeness by Sarah Moss — the different perspectives of Edith](c14f220d-a33b-4d42-88e4-bc15c04b91a3.md) · *ft*
 - [Can Trump revive a natural gas pipeline in a Democratic stronghold?](ae43cde8-1827-40d2-b588-64f1991d6c7a.md) · *markets*
+- [Democracy’s downward spiral leaves Starmer no leeway on immigration](3daf7366-fe7f-4b6b-9e23-652499082b34.md) · *ft*
 - [Japan’s electric car battery bet is running out of juice](0973a45e-0cd0-4a12-9972-0da5d5f2032d.md) · *lex*
 - [Walmart to raise prices despite US-China trade deal](330c484e-40c2-4d92-9768-f7336acbe9c9.md) · *ft*
 - [BT to carve out new ‘international’ unit as group refocuses on UK](0fe1df4e-cd56-405a-9522-b5c72166708e.md) · *ft*
@@ -91,6 +93,7 @@
 - [How not to fight populism: a lesson from Romania](0f6f510c-308b-492b-ac4e-792c884d276b.md) · *ft*
 - [Donald Trump’s world of uncertainty](40f30f97-ed24-49d6-8005-ae87548b95c5.md) · *ft-view*
 - [Donald Trump says no deal on Ukraine until he meets Vladimir Putin](a5904221-c614-40ee-8f6b-b6bf77579440.md) · *ft*
+- [The UK and EU must choose prosperity over politics](40ce5bb3-cc92-49c7-a1b0-f0c66abcb220.md) · *ft*
 - [FT quiz: the week in news](97cdcbca-6fb9-4e91-b4d4-4f9b50e02469.md) · *ft*
 - [US producer prices tumble in April as tariffs squeeze profit margins](0015272d-f764-436d-b96a-9993c1a867c0.md) · *ft*
 - [Hallow Road film review — Rosamund Pike and Matthew Rhys star in confined thriller](061195fc-7918-46bf-aaa5-5dae54946b88.md) · *ft*

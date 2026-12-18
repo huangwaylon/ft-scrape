@@ -1,13 +1,109 @@
 # 2025-09-18
 
-9 articles · [September 2025](../README.md)
+105 articles · [September 2025](../README.md)
 
+- [Correction: European Commission funding](a44ee237-8135-484f-a2a3-3a40cf6a92dd.md) · *ft*
+- [Letter: Self-assessment tax returns: a nightmare for expat Brits](0de6b948-e163-47dd-8b9c-445e46f18549.md) · *ft*
+- [Letter: Europe’s private equity industry takes the strain](dd529619-97af-438c-a219-f66e6090aac9.md) · *ft*
+- [Letter: Characteristically Chinese](391e241f-c51b-42a9-9053-1022dfb3b81b.md) · *ft*
+- [China’s flying car start-ups take their case to the skies](181b631b-a84a-4e4d-b2b2-69ff81de551c.md) · *technology*
+- [Santos shares slump after Abu Dhabi’s Adnoc abandons $18.7bn bid](9017a597-893e-476a-bc74-fa31361afdc3.md) · *markets*
+- [Mark Zuckerberg promises new smart glasses will unlock ‘superintelligence’](cec6cc7d-26e7-4cdf-9068-b86f810ad69c.md) · *technology*
+- [Russia’s drone incursions put Baltics on alert](ebf63427-9a5c-45aa-b01e-32d7ca5296e5.md) · *ft*
+- [With the Law on Our Side — Lady Brenda Hale examines how Britain’s courts do and don’t work](4c85d719-f732-4981-b11b-8b2ee0a6ffeb.md) · *ft*
+- [Trump tariffs on EU medical devices will drive up US patient bills, industry claims](308e2718-90b4-4143-87dd-d398269f073c.md) · *ft*
+- [Runway’s Cristóbal Valenzuela: ‘A new wave of actors will do things not possible before’](b7ea4469-d6d3-4203-ac65-8e3afcc17e27.md) · *technology*
+- [Exxon and Chevron beef up energy trading to take on European rivals](7d104314-8fe6-478c-a510-46606a16d9f4.md) · *markets*
+- [Why the Rolls-Royce Phantom is still king of the road](bfaee678-8554-4f19-9410-468319a65f30.md) · *ft*
+- [Inside curator Demet Müftüoğlu-Eşeli’s party house in Istanbul](1ee39a9a-c5a0-4dbf-a9c9-52b02c3a1273.md) · *ft*
+- [How to invest like it’s 1725: the unlikely revival of Lloyd’s ‘Names’](f576a607-dee7-4913-84ef-b8227d48f8f4.md) · *ft*
+- [Europe’s migration ‘desperation’ opens diplomatic door to Taliban](2e746d46-51aa-475c-a659-1c7bed820a0e.md) · *ft*
+- [What’s the buzz? Around the world in 15 coffee-shop trends](dd179afd-b969-41c6-954e-4a8b667b376b.md) · *ft*
+- [Mars to invest €1bn in European manufacturing as US demand slows](5ccf3ae3-5358-438d-a2a3-f14ea35ca634.md) · *ft*
+- [Islamic equity investors face a difficult choice](083f3242-52d1-4af0-84af-da953a1a5b9a.md) · *markets*
+- [Airlines fear carbon tax as flagship climate scheme develops holes](0ad147b4-e8e2-412b-8337-72ac61c09060.md) · *ft*
+- [The Morning Show season 4 review — an absurd soup of current affairs and glossy theatrics](44800ee8-7a1a-4638-94cd-970378685839.md) · *ft*
+- [How Israel is dismantling the dream of a Palestinian state](9b90ee6f-9a94-4480-bd78-34df78a8b6e5.md) · *ft*
 - [Peak oil is coming — but nobody seems to know when](5f01ff2a-7b89-4c6e-827f-14761df42337.md) · *lex*
+- [Christie’s to sell rare $50mn Hockney portrait of Christopher Isherwood](2c890cb9-4fb2-4f89-b87b-d8e3a5ee6b0f.md) · *ft*
+- [The UK’s indefinite gamble in dealing with Trump on tariffs](3a70ec32-1497-45dd-a8e9-dbd2edde2a34.md) · *ft*
+- [Europe needs to wake up to its internet network vulnerability](19687496-1559-452e-a9d6-c287c801f655.md) · *technology*
 - [Confessions of the FT’s coffee geeks](7358702e-899f-4459-a96a-7135a2708689.md) · *martin-wolf*
+- [ECB’s unlikely €6.9mn school bailout funds classrooms in containers](4a8c4c39-bb9b-4db1-a1c1-26e82b8fd02d.md) · *ft*
+- [Trump tariffs could fund bailout for US farmers, says agriculture secretary](0267b431-2ec9-4ca4-9d5c-5abf61f2b082.md) · *ft*
+- [Transcript: The Fed changes course](9aab314e-ddb7-4baa-a205-7a3e682bf031.md) · *ft*
+- [Is Abu Dhabi’s energy deal machine sputtering?](3ba498c3-844e-4cd4-b1e8-a132466bbaf1.md) · *ft*
+- [Recall Me Maybe | FT Drama](1c7c4e73-a42b-4694-a696-0c67b4e9d086.md) · *technology*
+- [China drops Google antitrust probe during US trade talks](069e1e62-748f-43d1-9559-18767ec53a48.md) · *technology*
+- [Why fighting over climate plans risks leaving the EU ‘impotent’ at the UN](4f7f47d0-0f80-4cd0-a6ff-a4ac4ff2a986.md) · *ft*
 - [FTAV’s further reading](e159d27a-7e63-498a-ac3d-4f11c898ee60.md) · *alphaville*
 - [The Fed: good questions, no answers](30256e54-1084-4516-81ed-4bbec51056e0.md) · *unhedged*
+- [Two-thirds of rivers suffered abnormal conditions in hottest year, says WMO](61cb0dac-2055-4f0e-89d1-d3bb5170851e.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](069d60e2-d46f-4613-8048-5237a805a7a6.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](376adf4b-ec98-4fa3-bffb-6d7c69b9ee6f.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](37fa8e6d-1e72-4ab8-80d4-a6768d06eac0.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](42385ba0-362b-4c97-91e0-118d3b48ad51.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](4a6f861e-105f-4bf3-91cb-b6fb85204ccf.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](5edf0a54-4523-4741-9ee9-ef0582c6c053.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](69a560bf-63a6-401d-904b-a4acf48951a2.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](77376054-9c65-42d9-afb9-ea13f7adffa6.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](7fa31160-e53b-4d37-afd3-cfa68db46bdf.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](915b4c13-694d-4eaa-a826-abd403ecf482.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](9d070c6c-c87f-496f-ad60-2d988d4ee322.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](a493dca7-97e4-49d9-a750-53b8db169d98.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](aed437da-ae2e-4ec7-aab3-9fc7c4ac073a.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](afcfbd5a-a922-4b58-9cf8-b5c7852764e5.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](befbc41f-4fcc-452a-9097-9b08a90ed9b8.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](c7b44a9a-abfb-4da8-970d-029e690417da.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](ec07a1c0-d626-4b6f-a6c7-6a90510f635b.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](fd47783d-a5f1-4d24-a307-947d6c332a6a.md) · *ft*
+- [Hyundai CEO calls for new US visa system for short-term workers](b41e5ae1-2ff3-40c7-9c5c-48cfb12f0614.md) · *ft*
+- [Russian drones target Ukraine’s railway network](de5a13d4-22f9-4409-8fc3-2842d4c37dee.md) · *ft*
+- [Deliveroo CEO to step down after DoorDash takeover](549ad1ac-ff85-48ee-9f39-ed20940be070.md) · *technology*
+- [Continental’s spin-off starts first day of trading at lower than expected price](6a202759-8e66-4bfa-8e08-f6d61132022f.md) · *ft*
+- [Octopus Energy to spin off technology arm Kraken](1eb0d477-05d8-4920-ad72-909a9854fac8.md) · *ft*
+- [The threats facing Poland](3df096cd-5a0d-4632-be5d-753faa573b40.md) · *ft*
+- [Eric Trump says crypto can ‘save the US dollar’](0d40abd6-70e3-4332-80e4-aa852cb9f026.md) · *markets*
+- [The EU’s secret weapon for economic success](e5516e69-8251-4d4a-8b70-6a438ba701d9.md) · *ft*
+- [Dogecoin ETF to begin trading in ‘watershed moment’ for pro-crypto SEC](9ce02f45-1060-46a1-b37f-218d0037e621.md) · *markets*
+- [Galvanize fund run by top Democrats to capitalise on Trump green cuts](b8009240-f2d1-4010-8e90-4f66a016fb72.md) · *markets*
+- [The Lost Bus film review — Matthew McConaughey leads a gripping drama of real-life heroism](e4c1b5f3-043c-49b6-883e-4c82d1cc75e2.md) · *ft*
+- [Australian national climate plan lands as countries struggle to meet targets](484cbe99-77b4-47b3-8d03-2b85682e5766.md) · *ft*
+- [First migrant in ‘one-in, one-out’ deal returned from UK to France](93c0a6e7-e285-4f8d-bb14-fd66ce75c9e4.md) · *ft*
+- [How we made it: why the seas are getting hotter](67ecf486-d83d-4aab-a674-191985a27b05.md) · *ft*
+- [Former Institute of Directors boss banned over Covid loan ‘abuse’](541e010a-6eeb-4550-b663-9be522bc1061.md) · *ft*
+- [Nvidia to invest $5bn in rival Intel](be8d4c0c-66ff-4dfd-9b43-af6c0b290ada.md) · *technology*
 - [QT’s at £70bn. Who called it?](c464966b-5c48-419d-b783-0794b609057b.md) · *alphaville*
+- [When free speech evangelists lose the plot](2dccbbc0-4333-4a5b-b660-7ada0cb16c93.md) · *ft*
+- [Romans theatre review — a dazzling, messy, centuries-spanning portrait of masculinity](26e24a69-0a7c-4dfb-b53b-94a6e76fba8a.md) · *ft*
+- [Bank of England holds rates and cuts quantitative tightening schedule](f65d838d-df23-49a3-8410-6c572e55f0a1.md) · *ft*
+- [UK police arrest three people on suspicion of spying for Russia](c4c0981f-8e5a-40da-bfb9-b77c2fe917ea.md) · *ft*
+- [Donald Trump receives royal welcome ahead of talks with Keir Starmer](74013e9b-8322-4bd4-8482-f3124a260b67.md) · *ft*
+- [AI models must adapt or die](8192467e-e9d7-4c0a-ab0d-59bd6351a1bb.md) · *technology*
+- [Why it might be the time to repeal the Fed’s dual mandate](0fdb84da-8cc5-46d7-84be-e9488752edd7.md) · *ft*
+- [Donald Trump’s adventures in Windsorland](b1199ed4-d6c5-41df-9a9f-e7f7e5fd346a.md) · *ft*
 - [Arbitration doesn’t work, but there’s a better way to attract foreign direct investment](ef828174-78e8-4d5f-83d4-1db43ec2cbe6.md) · *alphaville*
+- [FT quiz: the week in news](4a978566-7f82-4df4-8241-0fdd6773c02d.md) · *ft*
 - [An ailing strip club exposes the perils of skimpy finances](c3c03666-4cb3-47c6-b445-04c4228b6e59.md) · *lex*
+- [A Big Bold Beautiful Journey film review — Margot Robbie and Colin Farrell star in a sugar-sweet romance](8e46ffa4-6995-4ea5-ab12-c61ba31b4603.md) · *ft*
+- [Ghost Trail film review — sombre story of a Syrian exile on a dark mission](2c96beb5-479c-4158-9403-72fc5a885fc7.md) · *ft*
+- [David Lang, Ruhrtriennale review — colour-by-numbers minimalism in industrial ruins](51703a46-3623-4930-bcb9-24d6fbce5ea2.md) · *ft*
+- [Steve film review — a brilliant, eloquent day in the life of a school for young offenders](90afa197-d6bc-4a85-8b81-17cb08b47988.md) · *ft*
+- [Fashion designer James Ferreira’s guide to Mumbai](93c5b7f9-4168-4e7f-9ae0-84641982e4ae.md) · *ft*
+- [Venetian Vespers — John Banville’s odious narrator spins a chilling tale](24f6b9ef-b973-4f6c-95b5-e61e7c3e9814.md) · *ft*
+- [Data breach deepens Northern Ireland’s funding crisis](a81ed8d5-807c-4139-80c5-5ded795e01a9.md) · *ft*
+- [Trump tells Starmer to use military to stop illegal migration to Britain](570e5f44-b6dd-4c26-86e9-6a0c330a6c25.md) · *ft*
+- [The UK must stand up to Trump’s tech regulation pressure](f4f16435-527d-4519-95bb-8c62945b553d.md) · *technology*
 - [For StubHub, public markets will be no golden ticket to success](164724f1-4d17-467e-bb86-331b674d38f7.md) · *lex*
 - [Trump hands power back to the CEO](4bd1e6fe-f7dc-4dc8-9704-0e36fe9b78f3.md) · *ft-view*
+- [Spire Healthcare taps bankers after shareholder push for £1.4bn sale](e91676aa-98ed-4c06-8063-4b8f5cdc632f.md) · *ft*
+- [What investments did the UK secure during Trump’s state visit?](af261596-62ef-4930-a0ee-7d8fa87abd4b.md) · *technology*
+- [Private equity-backed marina groups look to cash in on superyacht boom](1859e890-6d20-4b54-9fc9-1465944265c1.md) · *markets*
+- [Donald Trump asks Supreme Court to let him fire Fed governor Lisa Cook](c8effaf1-7b26-4942-b599-0e23a5253a73.md) · *ft*
+- [EU fails to reach binding climate deal ahead of UN meeting](48d4fc6f-b47d-47b6-a976-36ab3fbfd502.md) · *ft*
+- [Should companies report only twice a year?](495266e1-3ab1-4c3d-80e6-df93a54c5312.md) · *markets*
+- [Cathie Wood and UAE investors in $300mn crypto bet on football business Brera](9637e6e4-7042-48d8-8228-5a20b9f48f5d.md) · *markets*
+- [Jimmy Kimmel cancelled for comments about Charlie Kirk](cd506320-747e-4a63-a22e-9773a82d83ab.md) · *ft*
+- [Royal College of Psychiatrists calls for wider access to psychedelic treatments](47d1b980-1bfe-4d17-80e0-3f80d45cf597.md) · *ft*
+- [Reeves to face £18bn spending shortfall if bet on productivity gains fails](da647073-911a-48a0-bfd2-f0e7fbabf997.md) · *ft*
+- [Disney capitulation over Jimmy Kimmel sparks fears for US media under Donald Trump](41cc3182-9117-4ca1-b5af-0dd24ccd2fe5.md) · *ft*

@@ -1,43 +1,55 @@
 # 2025-06-14
 
-85 articles · [June 2025](../README.md)
+107 articles · [June 2025](../README.md)
 
 - [Letter: Hold the Letters Page](082867b1-11c4-4904-8244-e92f63c21ac0.md) · *ft*
+- [Letter: Etta James cover that left the Obamas visibly moved](f8fc2060-9e22-407a-90fb-22bf8c0a97ef.md) · *ft*
 - [Letter: Here’s one way to restore meaning to large numbers](8c2bced9-e7f4-4aee-b977-97c7f621eae1.md) · *ft*
 - [Letter: Drinking in Dubai is a ‘truly international effort’](11ba28ab-3bf8-43b4-94cf-6d52bdb8e23a.md) · *ft*
 - [Letter: In Kashmir, papier-mâché is on the schools curriculum](532acbe3-6d37-4a11-ad22-8e86f4fe5e1c.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](0fa77787-fe81-4bac-8ba7-36c2ef9a0b78.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](1258c2bf-abc6-48f8-b2da-29b26244c3a8.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](14ee85af-c9f5-45ff-a9a5-e560ce172c24.md) · *ft*
+- [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](1a947f8f-a10f-4ffe-88e8-3382999918d8.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](1b11fcdb-1dd0-44bf-93ec-01834dde7de8.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](1b3eeabf-56b4-4413-9826-5e89c2d84692.md) · *ft*
+- [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](22e1d3c8-816d-4056-b823-86f262cb3e36.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](2898a5de-833e-413d-865d-64d2c7fe1851.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](2f40388d-8b1a-4d56-881e-d855e830e664.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](3fd30397-40dd-4538-bfc3-cd41603bf8aa.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](4500c5f9-a405-4105-b2b5-b99c48c590ff.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](458aa30f-107e-4e01-89d1-3a1289b57291.md) · *ft*
+- [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](4688f55a-68a8-46b8-8a52-377f873283b9.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](4cbfc131-9477-4e59-8f93-4186e72099d6.md) · *ft*
+- [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](50f50701-1726-40f6-96cd-a5eef0055672.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](5442d23d-6bdb-41d1-99f7-fe716a766d6f.md) · *ft*
+- [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](5d9030f2-be39-418b-bc97-395dfecb3ce0.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](67316da7-1a2c-487b-bddd-6d37e3a47af2.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](6c51c4d0-92f5-4131-94c9-fa4f1b28dc5b.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](71912823-dccd-4f46-b5c7-cc067d77b328.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](7624469a-cb46-4c78-a15c-b8c802ba7216.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](7a5142d5-5665-4a9d-9485-d35dc2aec1ad.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](7a5e3815-3419-4e13-8630-69ae2fc5c5fe.md) · *ft*
+- [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](7aaadba2-72dc-4aab-884f-bad93fe0262d.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](7f98320e-83cc-4fcf-9694-ea4005562a8a.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](937eb472-8219-4224-ac2d-6e02b7d2039d.md) · *ft*
+- [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](948fb5a3-ae0b-48db-961c-1eae368b32cb.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](961f48c5-201e-46a2-b11d-1dee9adfbc47.md) · *ft*
+- [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](9bff61ac-73d2-4013-9633-a206e331faef.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](9da52389-26ef-4dc8-9ec0-069ad019777c.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](a337a318-59e4-4b2b-8171-c1c71a825e27.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](a45a2531-96bb-41c4-8bdd-46f6fc67b60c.md) · *ft*
+- [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](a64f03df-8c2f-48d4-88be-8a1aad078341.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](a95abec9-e98c-4ae8-99f4-b8a526c68cf5.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](ad640a79-ac0e-47ba-99b3-4eded0332cf2.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](c66a1362-df14-445b-a130-74791263fed8.md) · *ft*
+- [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](ce1ea0c3-74a0-478c-aae2-e7432bab5cda.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](d4389301-c3fe-4b91-b6fd-8c2a7a975505.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](d4c9b8df-8bc4-4d44-8987-c37bcc5cdd46.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](d5e087bb-f001-4ee6-841d-008671330c31.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](d6401ae9-d310-4c6c-a7e3-f272a655b4a4.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](da5b6977-1579-4b5e-9503-5f9f526bdb4a.md) · *ft*
+- [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](e32bcfd0-08d0-4859-b1fe-775511923c83.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](e62fa6fd-22c7-4344-8c7d-be0d42d638c7.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](e748137b-af24-4dda-b9a0-e0a4ad4ad6aa.md) · *ft*
 - [Israel-Iran day 2 as it happened: Rivals exchange fresh missile strikes; Tehran says it will not be pressured into nuclear talks](efae51ab-ae21-4780-8df1-c82a5c7feeb1.md) · *ft*
@@ -46,6 +58,7 @@
 - [Grief and anger as relatives seek remains of those killed in Air India crash](ddbdeef0-3142-450e-803b-58a0e7efaaf5.md) · *ft*
 - [Indonesia launches rare crackdown on nickel mines in ‘last paradise’](b8dcbafb-6d67-420c-a9e7-b20d83e655bd.md) · *markets*
 - [Letter: Still a stumbling-stone link to the Holocaust dead](8f513189-90ae-4ede-a3c9-2a33d2593b56.md) · *ft*
+- [Best of Letters 2025: Fashion’s waste problem finds second-hand solution](08520fb4-2917-4511-8f23-2724904dc51f.md) · *ft*
 - [Donald Trump discloses $57mn earnings from crypto venture](1508d831-60bb-4287-9c76-da7d730cf584.md) · *markets*
 - [Letter: Remember the words carved on the New York County courthouse](2283e3e3-7ee4-4392-9320-0285883c926a.md) · *ft*
 - [Did the US know about Israel’s attack all along?](a325b0ae-e97c-4763-8b79-5a2d6e9d1a0c.md) · *ft*
@@ -65,25 +78,34 @@
 - [Rude Health co-founder: ‘Only Waitrose stood by us’](e612525c-304c-4acb-acfb-61f840b51642.md) · *ft*
 - [How not to summer in Marseille](246998a9-08a9-4923-b662-b4dd78c0f587.md) · *ft*
 - [Why you should worry more about inflation in retirement](ff42f371-838b-47b1-9b92-806ff49c4e2e.md) · *ft*
+- [How to pick up the pace of meetings? Take them outside](d98286af-900c-4b90-9e00-54bee1297d80.md) · *ft*
 - [Bioethanol plant owner says US-UK trade deal will force closure without government help](eff16aab-988b-43a2-9c1b-7ee2d0e71afe.md) · *ft*
 - [Transcript: What a militaristic president means for democracy](221e151f-f0a1-4d57-8036-144bb036ae8b.md) · *ft*
 - [Do games have a sex problem?](320f79f0-e936-4ec7-8dc5-4e247d54c7ae.md) · *ft*
 - [James Blake is taking on TikTok, Live Nation and ‘free music’](61c39ff3-d06c-4a78-9ff7-e7d318b1d331.md) · *ft*
 - [Addison album review — TikTok star Addison Rae reboots herself as a main pop girl](4d374c2d-efae-4105-9f1d-ac072d795fb6.md) · *ft*
 - [How apartheid South Africa became a road map for the far right](c600d920-78f7-470f-81d7-6dce9f663c9d.md) · *ft*
+- [Sex, love or money? What art collecting is really about](9f87e3b8-b827-4483-a77f-40a203276a6a.md) · *ft*
 - [Donald Trump’s anti-war pledge tested as Israel’s attack on Iran splits Maga base](3431e349-94d3-4250-a21d-a91f635af2b4.md) · *ft*
 - [Jaws at 50 — and why the movies have never been the same since](3cfd3987-571c-4156-878a-37239ac7925a.md) · *ft*
 - [How boredom gave us chaos](bf5c2977-ffff-4d4b-8190-175ed7c05577.md) · *ft*
 - [Germany breaks taboo with first celebration of veterans since second world war](1a1d1b33-de70-45cd-8887-c918272edfce.md) · *ft*
+- [Who’s in charge, me or the Devil? The agony and the ecstasy of elite darts](9a28a3d9-a439-4109-a0fc-284c01af3f03.md) · *ft*
 - [Fretting over IPO market share is just atavistic mercantilism](ae0c03f0-a802-4a18-b690-5de6331f123d.md) · *markets*
 - [A British legend’s deathbed letter sheds new light on the birth of punk](b3d2617c-a155-49f3-8a7e-bb0bdec6132f.md) · *ft*
 - [HTSI editor’s letter: what makes a style classic?](60958181-03b0-4674-81a6-1903a1d264ea.md) · *ft*
 - [What Malta owes my murdered mother](3f5012a6-a358-48a9-a72f-9d2ae530878b.md) · *ft*
+- [Donald Trump’s show of military might prompts fears of over-reach](e5547b30-6da2-4515-9bdc-dd7a884f3047.md) · *ft*
 - [Europe eyes the offshore asylum model the UK couldn’t deliver](f97623d4-96a2-43ac-8ca1-ae6bf1350a1d.md) · *ft*
 - [Oil in the new age of volatility](1a5c8449-69b6-4be6-acce-11d4e273da6c.md) · *gillian-tett*
 - [Surge in bond yields adds to pressure on Bank of Japan](79de0608-cc1f-4dbe-8584-d36d64c6bfe3.md) · *markets*
 - [Israel warns ‘Tehran will burn’ as Benjamin Netanyahu hints at regime change](58d55e61-a293-42c2-b75d-65a56d9114f5.md) · *ft*
 - [Iran hit back. But can it deter Israel?](6188120c-e4a7-4b10-a46d-270aac9542d8.md) · *ft*
+- [Minnesota state lawmaker and husband killed by gunman dressed as police officer](f2453b3d-1c2a-4d8f-b0a9-aabb458d5790.md) · *ft*
 - [UK warns against all travel to Israel as it moves fighter jets to Middle East](fdd3a198-23f6-4e48-90a7-76a21825da17.md) · *ft*
 - [Iran strikes leave Israelis shaken but resolute](2e968c05-7098-46be-ab08-66f950a26bfa.md) · *ft*
+- [Large protests across US against Donald Trump’s ‘authoritarian’ policies](d18ca511-c0a4-4a42-a6b9-55e583145092.md) · *ft*
+- [UK’s Metro Bank attracts takeover interest from private equity](14eb57ed-edd6-42fa-970c-3824395e7d52.md) · *ft*
 - [Schools politics class: Trump’s show of force in Los Angeles](4d8e3789-8f32-45e9-a62b-bb0d425ef96e.md) · *ft*
+- [Schools IB geography class: Shipping lines go cool on Arctic Ocean route](23af0386-a32c-4e8c-9a9f-fdafed52789e.md) · *ft*
+- [Sunday Number 97: Numbers Puzzle](72553a51-272a-41c6-9358-3b05e58eb460.md) · *ft*

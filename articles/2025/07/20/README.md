@@ -1,6 +1,6 @@
 # 2025-07-20
 
-22 articles · [July 2025](../README.md)
+38 articles · [July 2025](../README.md)
 
 - [Apples, sausages and workers: North Korea and Russia deepen economic ties](0790f0b2-753e-4de4-8343-067c10d2e85f.md) · *ft*
 - [‘You can’t be at the peak forever’: how CEOs are learning to pace themselves](be82fd8b-1f85-449c-8b0f-f551ad917f6a.md) · *ft*
@@ -9,18 +9,34 @@
 - [UK drugs agency outsources 40% of applications after Brexit turbulence](947e6379-d4cc-4b9f-b497-94497a915f9e.md) · *ft*
 - [AI groups spend to replace low-cost ‘data labellers’ with high-paid experts](e17647f0-4c3b-49b4-a031-b56158bbb3b8.md) · *technology*
 - [Virgin float has led Australian IPO market revival, says Bain](557dd3df-307e-4922-939e-91b58b4c3ecb.md) · *markets*
+- [Dating apps get personal to counter fatigue among Gen Z](6d383cc2-0256-423e-8bf9-e85c20607e25.md) · *technology*
+- [Does catastrophe affect how we think about climate change?](e61fd64e-f569-4728-ac4b-6de5382884a4.md) · *ft*
+- [A fresh phone hell in the office](29271f42-ca7c-4fd7-8ba4-b6a1588aaa17.md) · *technology*
+- [Bésame Mucho — Mexican ballad celebrates the power of kissing](a9f88620-8344-45a4-8a53-67bb505cf86f.md) · *ft*
+- [Unapologetic brands lean into the vibe shift](459a234b-833b-4ffd-a80c-8a9e10c373f9.md) · *ft*
 - [John Lewis weighs reinstatement of prized staff bonus](cd474fac-368a-494d-9323-4e69db46e748.md) · *ft*
 - [Embraer warns US carriers face extra $9mn per plane from Trump’s tariffs](47acbb08-a946-48c3-858c-b808bc60c5cb.md) · *ft*
 - [EU cracks down on state meddling in bank M&A](ac3586cd-ca27-47e6-ba76-d6b55c57efd3.md) · *ft*
 - [World’s largest copper producer says Trump’s tariffs are causing ‘anxiety’](5a5503fa-a518-4ab8-bfbd-d6ea8bff7f68.md) · *markets*
 - [France’s fiscal watchdog says plan to scrap holidays ‘remains to be proven’](d1bc45ee-a7cb-48f4-bd54-04ff50d3af14.md) · *ft*
+- [UK relocated Afghan family after legal bid to disclose data breach](623a4f4c-6c00-4ec8-806e-1317a3a2a74f.md) · *ft*
 - [Czech Eurosceptic frontrunner vows to defy 5% Nato spending target](a7ea71f0-463a-473e-bd7f-1af452fdd707.md) · *ft*
+- [Japan’s PM Shigeru Ishiba signals intent to stay on despite election blow](f7335515-7b8e-415d-bb2d-fbd507ded2e7.md) · *ft*
 - [UK minister promises overhaul of water industry regulation](f2a9978e-4317-4163-acfe-f2c0b1d9276b.md) · *ft*
+- [Ousted head of US audit regulator warns accountants against cutting standards](144627a4-356d-4641-9017-c02a9606805f.md) · *markets*
 - [Donald Trump: six months in six charts](bba4bc2f-2619-49a1-b81b-36e82bef768a.md) · *ft*
+- [Israel extends Gaza offensive to areas not yet reached by ground forces](a0f2d55d-d72a-4172-ab39-bbf83675511d.md) · *ft*
+- [Space is the new factory floor](ec5918cd-78f6-413a-a903-5bd57b3c3b53.md) · *technology*
+- [The US economy is more fragile than it appears](c9cc2569-8dd6-46ec-839c-6451b8ad6bfd.md) · *ft*
 - [Is the ECB worried about the strength of the euro?](eefab6f9-b4bb-47eb-b9de-8092f81a8e73.md) · *ft*
 - [Trump’s overdue pivot on Ukraine](099c77f6-d966-4fbb-8f66-017f8acd581d.md) · *ft-view*
 - [London Stock Exchange Group considers launch of 24-hour trading](881341a6-9b16-4051-abbe-102572868fe2.md) · *equities*
+- [UK pensions overhaul looms as minister warns of slump in retirement income](5208c002-074d-4a00-9ac5-89dfa73cf021.md) · *ft*
 - [Donald Trump faces frosty reception on Aberdeen golf trip](298993a1-ca99-48c9-9662-65ba26530a5f.md) · *ft*
 - [Klaus Schwab rejects misconduct probe findings as WEF dispute deepens](810c7937-ebb1-4520-b218-ed9186aa5dbe.md) · *ft*
 - [UK government seeks way out of clash with US over Apple encryption](3a3e6dbc-591d-4087-9ad3-11af04f0176f.md) · *technology*
+- [FirstFT: Shigeru Ishiba clings to power in Japan](70d04ab8-db59-4954-b410-3bb34c329e4d.md) · *ft*
+- [FT Crossword: Number 18,112](deef4d33-6830-4abd-804b-8dd4ce4d8845.md) · *ft*
+- [Extreme weather drives food price surges across the globe](66b06e7d-7fa5-4b53-a4c2-55477af59649.md) · *ft*
 - [Investors hitting ‘limit’ for insuring against UK floods, warns Flood Re chief](c439d9c2-d3ad-4e26-b746-0b5d670e3613.md) · *ft*
+- [UK property asking prices suffer steepest July fall on record](fc1df678-6a68-4cba-8f2e-cdbaa4ac18c6.md) · *ft*

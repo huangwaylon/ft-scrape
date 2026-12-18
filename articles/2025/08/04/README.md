@@ -1,36 +1,97 @@
 # 2025-08-04
 
-32 articles · [August 2025](../README.md)
+93 articles · [August 2025](../README.md)
 
+- [Letter: In age of AI, language skills can make or break careers](03d3b5dc-80c2-487d-a6ac-5e081e7ba1e7.md) · *ft*
 - [Letter: NHS ‘free at point of use’ is a model that’s had its day](e4617123-c98c-486f-8715-49b94e365dcd.md) · *ft*
+- [Letter: Share proxy companies face a structural problem](a9ac7641-bf75-4857-9dab-40748e8e67f7.md) · *ft*
+- [Letter: Offer to the Palestinians is simply incoherent](6152e644-c4a6-4036-aa7d-a4ac0e35c6ad.md) · *ft*
+- [Letter: Liberal democracy: alive and kicking in Australia](65f91122-f0c2-43fb-a78f-0eb5517bc56e.md) · *ft*
+- [Letter: Remembering what Hillis had to say about technology](c2017966-ddf3-4236-ab22-30dd5957d141.md) · *ft*
+- [Letter: China is rooted by what works at an urban scale](2ae9bfb3-7e69-4517-9c3a-7dc2587bfffb.md) · *ft*
+- [Letter: Jazz veteran who refuses to become just a heritage act](3c699b6f-4a96-45f1-bc85-d1fe6616741e.md) · *ft*
+- [Letter: Why is Britain adding to its Byzantine reporting framework?](2fd4da90-6fd8-4cdd-9dc9-32ade6018ed5.md) · *ft*
+- [We can’t get Gwyneth for every business with a horny CEO problem](600229af-203b-44a4-96e1-9b7a70973de3.md) · *ft*
 - [On mental health, airline pilots call for support not suspicion](428838f3-6c4d-427e-a003-29af7888377f.md) · *ft*
+- [Brazilian environment minister battles over new law gutting deforestation protections](5b50e064-080b-4f01-bd2b-19091c5d3693.md) · *ft*
+- [Development funding is in crisis. What now? With Mark Suzman](3a6ce5c1-b5d4-4b8f-baea-ddba6d7a6a0c.md) · *ft*
+- [Wall Street digests bitter economic data](c5ec7faa-c3b8-4c9f-97f3-d19592bb9b0c.md) · *ft*
+- [Photographer Merlin Daleman chronicles Britain’s ‘act of defiance’](8a9d45a0-d494-49ba-bfef-f363338596c2.md) · *ft*
+- [Shoved into vans, slashing tyres: Ukrainians balk at conscription](9a8e3c7f-2822-4d5e-a65b-9949ffe6631f.md) · *ft*
 - [Revealed — the first William Morris designs in a century](914a710f-3f3d-424d-a751-5d298e464e84.md) · *ft*
 - [Where to find London’s tastiest jerk chicken](664a36de-e7d3-46ee-9d05-d9bd656f957f.md) · *ft*
+- [Italy targets unpaid parking fines and rubbish fees to fix local finances](17150588-d976-45bc-9221-5eed06f3097a.md) · *ft*
+- [Indian regulator calls for ‘structural reform’ of derivatives market after Jane Street probe](ccacedd7-737b-4ec5-bee5-c112826b1102.md) · *markets*
+- [Is it still worth buying a flat in London?](55285613-0e90-45d9-be93-6a80902f09ad.md) · *ft*
+- [What the closure of USAID is really costing the world](0a13ad23-eaa8-475d-a2a9-5e67ff0b2756.md) · *ft*
+- [Chinese manufacturers rethink south-east Asia pivot after Donald Trump’s tariffs](05e524d0-7d27-4e77-bb9f-3c10cc4d10b3.md) · *ft*
+- [BP to report on cost cuts as activist investor Elliott steps up pressure](4f3bb631-4069-4035-96eb-99acf6aaea5a.md) · *markets*
 - [European banks get their meme-stock moment](8a680ceb-256e-467e-bb7b-e163318a374c.md) · *equities*
+- [How to defeat populism — a refresher](b827af55-6e80-4bd8-9f28-ba49b14bf0d3.md) · *ft*
 - [Lessons from the 1920s and 30s on tariffs and markets](ea294f3a-b741-4cca-bee3-0f8c47b7c1ec.md) · *equities*
+- [Mistresses podcast tells stories of lust, power, duplicity and scandal — review](0220af7d-d77d-4c51-995e-3e075275a67b.md) · *ft*
+- [Natixis owner’s plans for ‘new European player’ at mercy of Giorgia Meloni](20de6239-03e7-4f86-8742-624b4c4a6478.md) · *ft*
+- [Britain missed the first crypto wave. We can’t miss the second](3eded430-a854-44d6-9739-e8a350eae25f.md) · *markets*
+- [Split Bank of England will struggle to give clear outlook on interest rates, say economists](5b94bd99-80be-4eb6-8979-b576743c8789.md) · *ft*
+- [The AI job cuts are accelerating](04a83e0d-0128-4f59-9835-cb434a4257ec.md) · *technology*
 - [Retail giant Intersport considers moving production to China](69da750e-6268-4bee-a5d6-64afde46db46.md) · *ft*
+- [British tourists ditch European summer breaks to avoid heatwaves and wildfires](d8650eda-4e50-4843-b240-bdd8a9afab1f.md) · *ft*
+- [Luxury brands hit by drop in tourist spending in Europe and Japan](349f84de-bff3-45b0-91d8-3d6636006e6f.md) · *ft*
+- [UK is being ‘left behind’ on crypto, says George Osborne](2b554e86-a4a6-4361-8db6-04876528b02b.md) · *markets*
+- [Transcript: Wall Street digests bitter economic data](e1cdbe62-e685-4d5b-974b-4250e790b2e8.md) · *ft*
 - [Figma’s IPO was fine, actually](9fa9d80c-fc51-4d2f-97bc-7e8395065bb4.md) · *alphaville*
 - [Stockpicking hedge funds soar](447c843b-334e-4ddb-9a64-13520bf10090.md) · *markets*
+- [Singapore tycoon pleads guilty in gifts scandal involving ex-minister](27850cfa-18fe-43b1-ba4d-072c06052fc9.md) · *ft*
 - [How bad was the US jobs report?](519b44b7-6994-47e0-b6b8-6120dddc4dbd.md) · *unhedged*
 - [FTAV’s further reading](0b3d300c-9c9e-439b-ac72-b3dbaf71cd37.md) · *alphaville*
+- [Transcript: Development funding is in crisis. What now? With Mark Suzman](e417ab0e-97f9-40d4-82ff-1d61b2f59718.md) · *ft*
+- [BP makes its largest oil and gas discovery in 25 years off coast of Brazil](f793e403-904b-47e6-9749-9e20a4aa9173.md) · *markets*
 - [UK bank shares surge after car finance court victory](a14f1ef3-9bd0-4baf-9a1c-543e600d012e.md) · *equities*
 - [Swiss shares slide on first trading day since Donald Trump’s 39% tariff](761060b0-96db-4068-a43a-5570c187b462.md) · *equities*
+- [UBS pays $300mn to settle Credit Suisse mortgage-backed securities case](c11df8cd-8de8-4784-b459-fb4b8de4c139.md) · *ft*
+- [Ageing Britain drifts into fantasy politics](2bf78391-3933-460c-a452-199da011faef.md) · *ft*
 - [Israel threatens to expand military offensive in Gaza](f30a81a0-526d-426d-a0a7-fbc47807ec75.md) · *ft*
 - [And the FTAV quiz winner is . . .](9e8fe392-95e7-4d46-9d7a-a104ad86f86b.md) · *alphaville*
 - [Donald Trump’s grand plan to save Florida’s tomatoes: make Mexico pay](b3ecdc57-fd28-47da-9649-b9743f0b3186.md) · *ft*
 - [US farmers raise lobbying spending after Trump immigration crackdown](55c5a237-aaa1-48ee-8d8a-cb5e02638599.md) · *ft*
 - [Trump’s tariffs leave us in the second worst of all worlds](6791fa22-c589-4eeb-bdc3-0ddc374313ce.md) · *ft*
+- [Window shopping with the watch world](bd76f59f-c09f-4997-bdb6-a73b76f89bfb.md) · *ft*
 - [Tesla board awards $30bn of shares to ‘energise and focus’ Elon Musk](ae085ae9-3d15-4d68-a28f-39c88e8bf8c8.md) · *technology*
+- [To the Sea by Train — a journey back to a holiday heyday](6c73559d-83bf-42df-8733-0b842af10254.md) · *ft*
+- [David Attenborough’s Parenthood is BBC natural history at its best](20ce6501-f58f-4c61-ab19-25e696a05636.md) · *ft*
+- [Yunchan Lim plays sparkling Rachmaninov at the BBC Proms — review](d94643e6-9477-40ec-b160-6a0db9971c2e.md) · *ft*
+- [Chess: Carlsen triumphs and wins $250,000 in Esports World Cup](76bb4657-8752-4385-9237-fe48547ca7a5.md) · *ft*
 - [EU-US trade pact causes peak confusion in Brussels](c6389de3-3f6b-4522-8a0b-e430600a1928.md) · *ft*
+- [Kate Forbes to quit Scottish politics](89607774-bbad-4206-af35-43af1888074f.md) · *ft*
+- [Iran proposes slashing zeros from currency after decades of decline](6968b018-b04d-4389-85da-d4ebe91e927e.md) · *markets*
 - [Supreme Court ruling lifts fog hanging over British banks](b463418b-fda8-4172-a360-b3b1f0b6e1e0.md) · *lex*
+- [UK aims to slash clinical trials set-up time from 9 months to 10 weeks](919ddaa0-7983-4ed0-9d8b-cb89810f2eca.md) · *ft*
+- [Is the firefly’s dusk show about to be dimmed?](c4f281bd-fcbe-4c99-86ff-8a24b8a73527.md) · *ft*
 - [What Gen Z is telling us](9b3535de-9c3f-419d-b6c2-f42649209e93.md) · *ft*
 - [Donald Trump to raise tariffs on India over Russian oil purchases](aef00028-51b0-4615-bd08-de41248db59c.md) · *ft*
 - [Trump’s sons launch investment vehicle to target a US manufacturer](a4e6d16e-b8fa-40f4-8dce-fed902566cf2.md) · *ft*
+- [The UK’s identity crisis demands a progressive fightback](eff7503c-953e-4bca-bdd7-39e40bd3bfa8.md) · *ft*
+- [Spotify shares jump after announcing price rises in dozens of countries](1bed6b2c-2e9c-4b18-aa07-e5ef12f27843.md) · *ft*
+- [Dementia drama Lost Lear astonishes on Edinburgh Fringe — theatre review](804c038d-54cf-4910-aa8b-87796d868de4.md) · *ft*
+- [Monetary Policy Radar preview: BoE’s August meeting](39535af3-60f4-47fd-a9af-222611baa621.md) · *ft*
 - [Tesla’s $30bn bonus turns incentive theory on its head](6e7327b8-3a99-4c84-b56d-5b7462353fc8.md) · *lex*
+- [Glyndebourne’s Kát’a Kabanová is musically devastating — review](3213378f-2ca5-403f-acec-b2f6ebbc5e27.md) · *ft*
+- [Ultra-processed food slows weight loss even on healthy diet, study finds](e8866e64-0bf2-4ab3-a424-26b2550c7100.md) · *ft*
+- [UK police should release ethnicity of alleged offenders, Farage says](920fe2ad-db34-4b4e-af31-80fac7a5b6ed.md) · *ft*
 - [Benjamin Netanyahu’s government votes to fire attorney-general](a4a9ee87-92a5-4fcc-9590-75235d40f212.md) · *ft*
+- [Liechtenstein’s LGT invests in CVC-owned Teneo](244ed21d-d9bc-456e-895a-6e58141bee06.md) · *markets*
+- [Donald Trump’s move on institutions ‘wrong’, says German finance minister](2d911ffd-a968-4280-a4c3-3b89460bd062.md) · *ft*
+- [US to propose some visa applicants post bond of up to $15,000](ce4b9dac-8ac6-4136-8498-debc716dceca.md) · *ft*
 - [Meta’s high-spending hunt for AI talent](905179cc-52ee-4cd6-81bd-dfdaa6a8fe88.md) · *ft-view*
 - [Jaguar Land Rover names Tata Motors CFO as new chief executive](3d23d2e7-ce68-49f4-a03b-edecbe3d6fba.md) · *ft*
 - [Stella Rimington, first woman to lead UK’s domestic spy agency MI5, dies](f80781e9-8d75-4c6f-907f-d8c0901e62bb.md) · *ft*
+- [Palantir lifts outlook as AI boom sends quarterly revenue to $1bn](d2f8e180-2b27-48ef-9d70-2d156733d25f.md) · *technology*
+- [FirstFT: Texas governor orders arrest of Democrats](ee39d79c-0e29-4918-b7ed-7672695ac368.md) · *ft*
+- [Letter: Tariffs — a good example of the less versus fewer rule](bae57201-b072-4b38-9585-74af3387c05c.md) · *ft*
+- [FT Crossword: Number 18,125](169c0ebc-f88b-4b63-950a-ab75753a0997.md) · *ft*
+- [Prison system in England came within days of collapse, report says](9e540cd7-ee78-4ab0-ba4e-af707bac47fd.md) · *ft*
+- [Scottish rocket maker looks abroad for launch due to lack of UK facilities](26f64620-62af-4e3b-9fc1-6726eb9efbe7.md) · *technology*
 - [Palantir’s valuation is a triumph of ‘number go up’](2a5d2474-055c-451a-ba58-f6941992bc27.md) · *lex*
+- [Letter: Liberalism was right for its time. Like rail privatisation](6643a2c3-4cf5-46b0-96a5-830d72f6e2c1.md) · *ft*
 - [Letter: British Palestinian takes heart from Hiroshima](659c8428-ca13-4f84-949c-9a3ba559135e.md) · *ft*
 - [Letter: For all its digital polish, this book is a retelling of a very old story](f94a9b8b-a471-43a6-9ae0-a38c4f4fc74a.md) · *ft*

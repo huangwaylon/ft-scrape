@@ -1,24 +1,59 @@
 # 2025-10-16
 
-20 articles · [October 2025](../README.md)
+55 articles · [October 2025](../README.md)
 
+- [Letter: Gaza Riviera plan: was it the last straw?](90b8c948-c001-43a4-88eb-444d450a43c5.md) · *ft*
+- [Letter: Swedish shareholder democracy goes from strength to strength](40caed93-6f70-478f-a753-f0be1350a302.md) · *ft*
+- [Taiwan under threat: how strong are its defences?](8f9d50ac-e7b3-461b-94d4-a80e4624abe6.md) · *ft*
+- [How the Trump companies made $1bn from crypto](2ea2b35b-e009-42ed-b4d3-6b21aa9b2a13.md) · *markets*
+- [How one supplement sums up the uneasy science of selling youth](72820bea-ef0a-49b0-9390-3b3b10572996.md) · *ft*
+- [Inside Hong Kong’s makeshift fashion markets](02dc7efd-ee79-4489-97e2-fed11c0034df.md) · *ft*
+- [The Tomahawk missiles Trump is considering for Ukraine](654a4d90-8b49-4aff-a05c-fc7a9f842432.md) · *ft*
 - [‘Of course it’s a bubble’: AI start-up valuations soar in investor frenzy](59baba74-c039-4fa7-9d63-b14f8b2bb9e2.md) · *technology*
 - [Trump’s war on the enemy within may reward the enemy without](fafe7543-4f38-4d5e-8493-c7a1e5e510fe.md) · *technology*
 - [Blackstone looks for the bright side with potential Big Yellow bid](47765c49-0067-49de-8008-88eaec096a15.md) · *lex*
+- [LCF administrators sue payments provider after ‘Ponzi scheme’ fraud](323e705a-2f4f-4f5c-8472-fb514ae5e21d.md) · *markets*
+- [French companies rue ‘betrayal’ of Emmanuel Macron’s business-friendly agenda](c5416818-c7cd-40d5-a9d7-9860685df772.md) · *ft*
 - [Europe must rethink military procurement, says drone maker’s new boss](27e8b16c-75fb-4393-8e19-8f5c4eab763f.md) · *technology*
+- [Transcript: Taiwan under threat — how strong are its defences?](4a49b180-4208-49de-8c39-6de95cb4c91d.md) · *ft*
+- [A test for hawkish ‘superforecasters’ on the Fed](7af54ae4-7b68-4562-a2db-3559a30ec7f0.md) · *ft*
 - [Skin in the game: one biotech’s quest to invent the sunless tan cream](9272c1c2-07fb-407c-808b-8cac289127e4.md) · *alphaville*
 - [FTAV’s further reading](34bdd765-0d68-4e9b-9342-f4bd944bce5f.md) · *alphaville*
 - [ESG with Maga characteristics](9106b8c0-1cb0-475b-a612-b9894f3ca513.md) · *unhedged*
 - [TSMC raises sales outlook on ‘very strong’ AI demand](0a68e6fe-bad1-4e76-8cc5-b31036f62b95.md) · *technology*
+- [UK economy grew 0.1% in August](058b3378-3f13-4da1-ba5f-20d828c98bd5.md) · *ft*
 - [Microsoft steps further from China, rare earth miners get a boost](e9f3e7db-09c4-4030-92bc-ff54b6042d40.md) · *technology*
+- [Traders at top hedge funds take home 25% of profits](e8392857-7a97-4b0c-9098-ca498ddcbee7.md) · *markets*
+- [German Chancellor Friedrich Merz calls for single European stock exchange](040f4829-e2b2-4324-9162-436739a04842.md) · *markets*
+- [Time to guillotine France’s super-rich tax breaks](7cad58a8-6140-4af7-853c-a31e3e9dd58c.md) · *ft*
 - [Deel shrugs off spy scandal to boost valuation to $17bn](778089c4-f96a-4753-955f-24d9f8ac5d4e.md) · *technology*
+- [The AI bubble is a bigger global economic threat than US tariffs](716d0f75-2e79-477e-b1e4-934c332e56f2.md) · *ft*
+- [The smart money in public finance](0eda42af-64e1-4de1-b88c-ac619c590cc8.md) · *ft*
+- [The even greener jeans guide](664a965f-b2c4-4dc2-94ad-9d6adcf7a1ad.md) · *ft*
+- [Pick-up trucks and public executions: Hamas emerges from Gaza’s ruins](5fbe2388-90ce-49ea-968e-141184a0a26a.md) · *ft*
+- [Britain is inviting its companies to emigrate](6d956e0f-af16-4bb8-a5d7-4f0a8a20988d.md) · *markets*
+- [Frankenstein film review — Oscar Isaac parents Jacob Elordi badly in maximalist epic](ba492c18-8fa0-422d-9ece-80ea9f928187.md) · *ft*
+- [Could virtual power plants ease the strain on US power grids?](12b4c460-3ae5-4f0f-a4f5-4ab12ad84244.md) · *ft*
+- [China attacks UK efforts to ‘smear and defame’ it over spy case](5e449d3a-ea1b-4fcc-9a3f-bfec1742ba13.md) · *ft*
 - [How Beijing’s collateral play can rattle the creditor-borrower balance](b248e496-aad8-463e-944d-c264f41b5859.md) · *alphaville*
+- [Italy aims to raise €11bn from banks and insurers to help fund tax cuts](32b66781-e8f9-4b96-a960-f401274f77a3.md) · *ft*
+- [Behind Trump’s rapidly growing $1bn crypto empire](87ccf7c7-0f87-4d74-8113-efd82d3ace6d.md) · *martin-wolf*
+- [Shifting smuggler tactics hindering small-boat fight, says UK border security chief](df63e743-bb0f-45c6-980a-af32c715bd9d.md) · *ft*
+- [D’Angelo was a singular singer who reached the heights of soul, funk and R&B](099e767b-40c8-4f47-b8f9-5e8ac5f111aa.md) · *ft*
 - [AI’s double bubble trouble](da16e2b1-4fc2-4868-8a37-17030b8c5498.md) · *technology*
+- [How the world’s latest Gen Z revolt ended in a coup](dced6a73-6dd9-4e53-a3c5-4fc49a405e5d.md) · *ft*
+- [Donald Trump says he will meet Vladimir Putin in Budapest](9502303b-f103-406b-9df2-886e449bd9a6.md) · *ft*
 - [Let the US credit score wars begin](d65ca3f9-7e3d-43d3-b0d2-d149d19763ca.md) · *lex*
+- [Houthi military chief of staff killed in Israeli attack, group says](5629798a-4ace-483a-8ce5-9fc323bb514b.md) · *ft*
+- [Roofman film review — Channing Tatum stars as a fugitive with a singular psyche](6232364e-93b3-4254-b3e1-1088f1596574.md) · *ft*
+- [After the Hunt film review — Julia Roberts stars in glib cancel-culture drama](57169b1e-1591-4e63-b2ae-5d619118d64a.md) · *ft*
 - [JLR cyber attacks highlight challenges facing UK car industry](54306520-a9dd-4807-905e-b1b20d6fec9e.md) · *technology*
 - [OpenAI wants to own it all](5859c6f2-d89b-4958-bcee-bb2b548c6c35.md) · *technology*
 - [Debt slicing and dicing may make the financial system sturdier](855f7b73-5229-438f-a2a2-0d475a83607e.md) · *lex*
 - [Trump’s compact threatens to quash US academic freedom](f9e9c91e-44af-483f-85ef-e7bbf71ff5f6.md) · *ft-view*
 - [US regional bank shares sink on credit worries after fraud disclosures](cdc5c3da-e2d9-4029-aaa8-1bf24d1c7b96.md) · *equities*
 - [What GPU pricing can tell us about how the AI bubble will pop](d49707ae-5d6b-473e-9e2b-487d318e6fe9.md) · *alphaville*
+- [Rare earth quake](e59ac21e-b9e4-4b37-839a-1a2ea681b916.md) · *markets*
+- [Trump’s former adviser John Bolton pleads not guilty to mishandling classified information](47efbdcc-6d04-435e-9417-2235471f4043.md) · *ft*
+- [Banks tap Fed lending facility in sign of short-term market strains](60663a88-6a86-41b7-afb1-0c4c5d08f53c.md) · *markets*
 - [Banks failing to curb rise in romance fraud, says UK watchdog](40b2acf3-9c69-485b-9352-d117c42f41a3.md) · *technology*

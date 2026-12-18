@@ -1,72 +1,101 @@
 # 2025-06-10
 
-80 articles · [June 2025](../README.md)
+110 articles · [June 2025](../README.md)
 
+- [Letter: ONS inflation correction just adds insult to injury](bcd98bef-944e-4bf6-9394-a651e8b14de9.md) · *ft*
 - [Zia Yusuf returns to Reform after resigning as chairman](29a17500-8443-42da-9740-13b798085623.md) · *ft*
+- [Letter: Small can be beautiful when lending to the poor](35569060-80a9-4015-8f9c-3e229eccc1b7.md) · *ft*
 - [Military veterans object to Donald Trump’s intervention in Los Angeles](ff61c9b0-6466-4cd0-8ccf-b6903b329bb2.md) · *ft*
 - [Letter: Monzo milestone is end of fintech exceptionalism](c5052ebd-037f-4a6b-b70f-4a0530c2a48d.md) · *ft*
 - [Letter: Ukraine drone strikes make airspace the new front line](ca7489ce-2bc8-48c9-8232-20f7cba26738.md) · *ft*
+- [Correction: Jason Isaac](717cc050-1981-449a-ae39-4d01f6c98b78.md) · *ft*
 - [India’s central bank should watch the rhetoric on growth](94472358-e251-4f81-96bf-5d365e38a05a.md) · *martin-wolf*
 - [Australia moves to speed up IPO process to counter listings slump](4891ca45-a1fd-457a-93b8-aba6e05bea7a.md) · *equities*
 - [Transcript: Trump cracks down on Los Angeles protests](93bb8f7e-3091-4e2e-bb74-8a71c8004eb3.md) · *ft*
 - [Trump cracks down on Los Angeles protests](30f1b72a-48f2-4132-8c0c-8bd7e4bcb595.md) · *ft*
+- [Trump’s Tech Bros: Can Tim Cook save Apple from the trade war?](35b106e2-6a14-4901-a5aa-82c579b1be67.md) · *technology*
 - [Even with low oil prices, Opec could come out on top](dd89fe18-f64f-4086-aee0-98a3d1861935.md) · *lex*
 - [Panama Canal boss warns MSC ports deal threatens principle of neutrality](d0589ad3-8387-4a23-a894-7c940b2bf7d8.md) · *ft*
+- [Stephen Miller: the architect of Donald Trump’s hardline immigration policy](de0f7cd8-058c-4a90-a981-84760e69d37d.md) · *ft*
 - [How to make digital technology an educational force for good](96610139-0756-40ce-80c9-eb12df874309.md) · *technology*
 - [Chinese drone parts prices double as export controls bite](e2cbca48-a288-43eb-9916-475e6d873dad.md) · *technology*
+- [Art Basel is searching for a new sweet spot in the art market — will ‘Premiere’ be the answer?](9a63cf16-3aff-4fd3-8966-168a2210c70a.md) · *ft*
+- [EU to ‘step up’ on cyber security as dependence on US laid bare](9ee8ad1f-65e9-49ea-a3a4-ead3a0c0da25.md) · *technology*
 - [The great family saga is catnip for today’s readers — and writers too](f476b994-90fe-4037-9cee-5853da26ab8d.md) · *ft*
 - [Hot property: five homes in Comporta, Portugal](c8ed45a5-6ab2-4cc7-98db-82eed8f6b40b.md) · *ft*
 - [SXSW must keep its Austin soul as it comes to London](0b55348e-766c-4ab1-a5a6-02ed1fd71b7f.md) · *ft*
 - [Vaping growth falters as Big Tobacco hunts for lifeline](53213912-ca54-4c79-b302-b1e0f6480f28.md) · *ft*
+- [What to expect in Rachel Reeves’ spending review](28c1d6ba-8ddd-4435-ae27-4aedb9bf7a1f.md) · *ft*
+- [What It Feels Like for a Girl TV review — a gritty, bold coming-of-age tale](8e866efa-bff6-43a8-ab46-41dbb1b65ad7.md) · *ft*
+- [Twelve apps to ease your digital journey](d424b4b0-874c-4369-9e31-ac5ce904f0d7.md) · *technology*
 - [Rising debt burden puts UK on a trajectory of more volatility](22e894b1-cdd1-401c-b65f-18086c0d1d9d.md) · *markets*
 - [Can social media help save democracy?](a0bbe197-62bd-43aa-a421-bd54c260b3a5.md) · *technology*
 - [The new era at Moelis](6984d573-ef78-49a1-a796-24a7acd944c0.md) · *ft*
 - [If you don’t understand Nintendo Switch 2, you won’t understand the modern world](e4e8b3fc-0a3a-4d15-a1ad-e32d824430ab.md) · *technology*
 - [How to deal with online problems](f8937d6c-2a48-419e-b024-902b1c1f6590.md) · *technology*
 - [The online bazaar — turning old stuff into income](49a2599c-c525-49d1-a7d2-03b43ff8dac5.md) · *technology*
+- [Royal Society prize winner returns award in protest over Elon Musk](877853df-1687-4d1f-940b-9eefc0cf69c0.md) · *ft*
 - [Curiosity, confidence, and communication — how to apply for jobs online](b87138f8-1566-4d05-b5a8-135e620c9dea.md) · *technology*
 - [The vulnerable teen drawn into far-right extremism online](ae028797-f4e5-441e-909c-195bb351d617.md) · *ft*
+- [Deepfakes and misinformation — how to tell the facts from the fiction](ee975ff0-531f-43be-9c2b-4aed39c4def5.md) · *technology*
 - [Who are you calling over-the-hill? The truth about brain ageing](5d479f78-b7fe-4a2d-87be-831ce628310e.md) · *ft*
 - [Everything you need to know about laser skin treatments](29e98f2c-605c-42c7-91c3-261da9494db3.md) · *ft*
 - [How to get the best out of AI](d2f1fa02-025c-41ff-814f-00f22ed5c6d3.md) · *technology*
 - [UK families ‘seize moment’ to buy exclusive London homes as non-doms retreat](076c40fa-f090-4063-b6d7-550dbb4b40cb.md) · *ft*
 - [Why artist Pat Steir is in thrall to the power of chance](92ce3d98-514e-49ab-99b2-bf71d6dfb270.md) · *ft*
+- [Israelis slowly confront morality of Gaza war](4db37854-7f84-4d51-9a99-5fe491924f96.md) · *ft*
 - [Smelters pay to process copper as China expands capacity](032e9250-66df-44b3-926e-3e5e8fed8e76.md) · *markets*
 - [How — and why — to do a family holiday in Zürich](bccb8b7a-8fef-4b03-aaf1-b074c076edcf.md) · *ft*
 - [China’s $1.1tn asset manager becomes star player on ‘national team’](eb4230a0-cab9-4f32-a81f-4c36a99201ad.md) · *markets*
+- [One in five people do not expect to have as many children as they want](1559b9df-0f76-4c50-baa4-32242d2fdea0.md) · *ft*
 - [China’s Huawei plays down its chipmaking capabilities](83ffcfde-9875-44f7-a1af-2b216bb4b4dc.md) · *technology*
+- [Polish government plays down nationalist election win ahead of no-confidence vote](ff734dd1-c242-4566-a344-1e0446cd2dc8.md) · *ft*
 - [Transcript: Trump’s Tech Bros — Can Tim Cook save Apple from the trade war?](7be5f803-2b4f-46a0-851e-7eef9b96da83.md) · *ft*
 - [Bitcoin-buying companies](b5238dec-9a7e-462b-8119-7d580926bd63.md) · *unhedged*
+- [UK unemployment hits 4-year high as pay growth cools](777a5f71-606a-40b3-892f-71038ff04d68.md) · *ft*
 - [FTAV’s further reading](6f35de51-49cd-4f64-a008-4e0b3ad9c232.md) · *alphaville*
+- [Rolls-Royce group wins government backing to build UK’s first small modular nuclear reactors](81d6ed9d-a1a0-4b53-a9da-6d895c9d1e6d.md) · *ft*
 - [UK labour market cooling sets Bank of England up for more cuts](9e926c7d-5e9c-4a2c-b9fa-86f74fdcb695.md) · *ft*
+- [How Wirecard’s Jan Marsalek went from fraudster to spy](d5f80bc5-a204-472e-921f-c1f08aa83989.md) · *ft*
 - [Marks and Spencer resumes online orders as it recovers from cyber attack](82861589-ea5c-44f1-a1ce-cb3907e84eee.md) · *technology*
 - [Winter fuel climbdown exposes big problem plaguing UK politics](c22592db-cccd-42ca-ad92-f048672ec71b.md) · *ft*
 - [UK to launch trials of driverless taxi services next spring](4c9f4025-ec0b-4cdb-9ba5-1c3e77041487.md) · *technology*
 - [Toyota and Daimler broker $6bn Japan truck merger to fight Chinese rivals](0540df21-8aab-43b0-afd4-e646a2fdd65c.md) · *ft*
+- [The great gochujang guide](b23bcec6-7184-44bf-aebc-d62eb7f5b5a9.md) · *ft*
 - [Trump is coming for the ‘enemy within’](3d6c915c-2d29-407b-b36d-06115712fdc5.md) · *ft*
 - [Javier Milei clashes with Argentina’s protectionist outpost at end of the world](163ae17f-7b22-48d6-af54-48f6f3affcd8.md) · *ft*
+- [EU to target Nord Stream and Russian oil cap in new sanctions](a2378240-1bc2-4916-8110-27fd8b0af2c2.md) · *ft*
 - [Donald Trump says US-China deal ‘done’ as two sides restore trade war truce](f5a904c2-1ba7-47b4-a506-b9db7e899704.md) · *ft*
 - [EU investigates alleged Chinese tariff dodging as it hikes plywood duties](0881bbe0-ad35-45f7-a54f-8878392a7934.md) · *ft*
+- [Let it go: Zandra Rhodes on auctioning her archive](c018edd0-dc97-42bc-a760-dc88e9445a84.md) · *ft*
 - [Our homes may be smarter — but are we getting dumber?](a3a2ef02-0273-4fc4-bd2e-3a6c54ce43f7.md) · *technology*
 - [Grażyna Kulczyk: ‘I can’t stop buying art — it’s like a drug’](e43161d3-978b-4370-a8e2-cf6fb7a9f3dd.md) · *ft*
 - [Blame game breaks out over blackout in Spain and Portugal](c6185cbe-db0a-44cf-a997-867a09731c08.md) · *ft*
+- [Tories secured most donations of any UK party in first quarter of 2025, data shows](f97d0740-025f-42e1-844b-7578f1a1904b.md) · *ft*
 - [Central banks can brush aside rising long bond yields](30bc811a-d156-4adb-b3b7-e9e6dffdb7f4.md) · *markets* (martin-wolf, gillian-tett)
 - [How to bet on the Trump-Musk relationship](51492849-df0d-48ac-af99-dec9bb5cf7ba.md) · *lex*
 - [Anything goes on Pisces, London’s bottom-feeding private stock market](4c6e8488-aea9-42cf-b1d8-d6c78ee20aea.md) · *alphaville*
 - [UK FCA gives green light to Pisces share trading scheme](43a3fbaa-d626-4d59-96b3-fcb938fbe79b.md) · *equities*
+- [Edinburgh supercomputer to get £750mn in UK spending review](b1e91422-231c-48e4-baba-e5de38e41021.md) · *technology*
 - [Warner Bros Discovery ‘fumbling through disruption’ as cable TV struggles](ca95dc65-87ee-4f1c-b1d5-a545daf344a1.md) · *technology*
+- [London to lose out in UK government spending review, says City Hall](90073619-30e3-4517-99ed-c63570b0ad7a.md) · *ft*
+- [Italy, Greece and Spain emerge as winners in bond market anxiety](aed1d2d0-bef7-4038-998a-806b9ff3c456.md) · *markets*
 - [UK should relax income rules for family visas, government advisers say](52581db5-4b4e-4679-b95c-42cf2e66e735.md) · *ft*
 - [UK imposes sanctions on Israeli ministers Bezalel Smotrich and Itamar Ben-Gvir](c07d9c28-3459-4c08-9204-f068701cd84d.md) · *ft*
+- [Trump dispatches soldiers to Los Angeles in test of executive power](0ce60555-e618-413b-bdb2-6c650b9bbee1.md) · *ft*
 - [Russia launches mass missile and drone attack on Kyiv for third night](edc7ca81-604b-4cb2-9f21-4f9abe9e9899.md) · *ft*
 - [Trade wars to weigh on two-thirds of developing countries, World Bank warns](70fc473d-79b4-4e75-bd8f-9fa721690d02.md) · *ft*
 - [Labour’s housing dreams exceed UK developers’ reality](8b0ab646-37fe-4ecb-9891-24c5f3f7ccce.md) · *lex*
+- [Atmosphere — Taylor Jenkins Reid launches good old-fashioned storytelling into space](7ad9ef1d-4f4d-48b6-9487-8049598120aa.md) · *ft*
 - [It’s normal for stocks to collapse 85 per cent](35a9594b-8998-4149-a145-77f17b327717.md) · *alphaville*
 - [An ever riskier world economy](0356c68b-a0e9-44fb-b3f7-b84833bb167c.md) · *martin-wolf*
 - [The UK has a problem with corporate scaling](9b0c51e5-e26f-4b3b-aacd-9a2658efe3c6.md) · *ft*
 - [The Gulf’s ambitious bet on AI](1585a227-76db-49b3-a78e-5d5adf0997e7.md) · *ft-view*
+- [Bridge: Count losers twice — once from your side, again from dummy’s angle](ac10614d-36db-4bd3-bd5a-1fee93fdfa0c.md) · *ft*
 - [‘Her challenge is the voters’: can Rachel Reeves’ spending review rebuild her reputation?](05f62c99-b9d4-471a-8e2d-9bea7542301d.md) · *ft*
 - [Los Angeles mayor puts parts of city under curfew in push to quell protests](256c4e9b-eb35-48c5-8006-a3106c6cc7df.md) · *ft*
 - [In praise of gaming’s eccentric auteurs](d84ca3b9-7ea8-453e-bb77-dc58a176eb6e.md) · *technology*
+- [Pakistan to raise military spending after clashes with India](2c6b28bc-c90d-4d4b-8e0b-18f4652bcb90.md) · *ft*
 - [Citigroup poised to boost provisions for potential bad loans](8dd1e27f-cb44-449d-a8ab-39d13771b2ee.md) · *ft*
 - [Benjamin Netanyahu’s coalition teeters as ultra-Orthodox threaten to dissolve Israeli parliament](c4974e26-6e3a-49c4-8feb-40ef22ba59b6.md) · *ft*
 - [Northern Ireland faces ‘inescapable’ prospect of charging households for water](7d691f1e-faf2-4543-9086-e968f89c9607.md) · *ft*
@@ -81,4 +110,5 @@
 - [Rachel Reeves places £39bn affordable homes plan at centre of spending review](141f7280-f1e4-4dbd-a8a9-f97e97ad2a10.md) · *ft*
 - [US and Switzerland end stalemate over client information](df24dd57-e2f3-49ed-b36f-542b696c2d86.md) · *markets*
 - [FirstFT: US and China agree framework to restore trade truce](7bcfd9df-9145-4df8-9a17-7dacde7de9a8.md) · *martin-wolf*
+- [Former Brazilian president Jair Bolsonaro takes the stand over alleged coup plot](25b85866-5793-4d87-b1fe-a7ca38c3cacd.md) · *ft*
 - [FT Crossword: Number 18,078](bce45029-a861-4939-b6c7-37b591a9ebd4.md) · *ft*

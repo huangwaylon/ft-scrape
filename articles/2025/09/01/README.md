@@ -1,12 +1,72 @@
 # 2025-09-01
 
-8 articles · [September 2025](../README.md)
+68 articles · [September 2025](../README.md)
 
+- [Letter: Trump vs Fed: a warning from the 14th century](c0eee0fd-79de-47a2-822a-cb5e0995cc1f.md) · *ft*
+- [Letter: Financial education at school boosts prosperity](8c57f38c-8795-4e99-83b8-1d5ae23c048b.md) · *ft*
+- [Letter: The UK would strengthen the Quad democracies](2e312483-bf4c-4eff-832a-727728073294.md) · *ft*
+- [Letter: Parliament a museum? It could be an art gallery too](f46a4371-9dba-4d4a-b529-bf80bbe52a0c.md) · *ft*
+- [Letter: Labour’s Lords reform shows an ideological bent](49a9fa86-7082-4f8d-be02-8c7110519c19.md) · *ft*
+- [The rise of the AI influencer](cb859409-dd3d-400d-9225-4a14d351bd20.md) · *technology*
+- [Yes it’s worth getting close to Farage, just don’t be photographed with him](57b3c11e-3d23-48ac-b509-bced02566dfe.md) · *ft*
 - [Indonesian markets roiled by political turmoil](87b37b7a-6f23-44aa-9415-b3014c85a8b3.md) · *equities*
+- [Letter: Hereditary peers’ exit has been a century coming](30bd6237-b762-4483-b6c3-d1b0dc299a8c.md) · *ft*
+- [Letter: HS2 tunnel follows our own expensive bat saga](2094d1a4-17b0-48b1-aeb3-173e88937530.md) · *ft*
+- [Letter: India must negotiate to avoid further pain from US tariffs](ceba91b3-faf1-48c0-8712-2844c44bfd4e.md) · *ft*
+- [The masters in management in charts: what ranking data tells us](afbee5e9-2216-4a31-8954-5db0b6b44993.md) · *ft*
+- [School geography class: Wisconsin meatpackers face labour shortage after Trump orders migrants home](4ce49a83-f9c6-43f7-82bf-ceaeb1ccfc4e.md) · *ft*
+- [The world’s newest petrostate heads to the polls](673f71cb-e3d3-4ef5-b7c1-4ea186e7dd38.md) · *ft*
+- [China rules business must help pick up pension bill as population ages](401fc2de-2e3e-479d-a939-233dd9bf37fd.md) · *ft*
+- [I gave up on the idea of a ‘forever home’](cc6a16b1-f881-4091-8ff6-af9e47ea1496.md) · *ft*
+- [How the Trump administration gutted America’s disaster relief agency](33e392f5-c79d-4db6-a1b6-b4e50f4922f0.md) · *ft*
+- [Five of the best eateries in Lagos, by restaurateur Aji Akokomi](61594501-a5a5-478c-ada3-0a29763610f6.md) · *ft*
+- [Davide De Giglio turned Rhode into a billion-dollar brand. Where will he take Umit Benan?](cbbe2868-cae6-41b7-a338-17d70164c79e.md) · *ft*
+- [Call for entries: FT1000 Europe’s Fastest-Growing Companies 2026](0922005f-3887-4361-a27e-fef3eec2d352.md) · *ft*
+- [Maha: Making America Held to international standards Again](c9ffc5ce-b45a-4cec-a974-f0841189af91.md) · *ft*
+- [Oracle billionaire’s institute gives Oxford major grant for AI vaccine research](e21af386-2171-4d2d-a4a6-9d52761261ff.md) · *technology*
+- [Saudi-backed Savvy Games seeks multibillion-dollar China deals](c1123ba6-76d7-4c1e-8a4e-aa98fa697f41.md) · *technology*
+- [Instant Classics podcast brings the ancient world to life — review](fd949b93-42a5-4fad-a438-4726b8229b4a.md) · *ft*
+- [Stablecoins could trigger taxpayer bailouts, warns Nobel economics laureate](445e7fb6-1ec8-47f3-b74d-87f7960e85d6.md) · *markets*
+- [Jefferies among private credit investors exposed to US auto company invoices](9be3b615-65cc-4b82-ad18-fb429852369a.md) · *markets*
+- [Investors underestimate Donald Trump’s threat to the Federal Reserve, economists warn](be7070f5-1db3-4831-974b-f6698ea91da1.md) · *ft*
+- [US chipmaking curbs hit Samsung and SK Hynix](fd77488c-d5f3-4677-ba90-cc7e8de74333.md) · *technology*
+- [Von der Leyen plans twice yearly review of EU countries’ defence investments](1b29ffb6-56b3-4fd2-99c6-def5d6abae9e.md) · *ft*
 - [FTAV’s further reading](ae0c9198-6fdd-4a54-ab92-24233aacfa51.md) · *alphaville*
+- [Asset Management: The draw of Milan](9282f8d4-7c82-473c-9f5d-96677184925d.md) · *markets*
+- [Powerful earthquake in Afghanistan leaves more than 800 dead](eb4b7299-e5c2-44f6-92a4-8dd3229e5d17.md) · *ft*
+- [Xi Jinping outlines China’s ambition to reshape world order in showpiece summit](ccf6e56a-0e54-4e0a-9b00-b574455bffff.md) · *ft*
+- [Transcript: After globalisation — What’s next for a fractured world? With Neil Shearing](f2b94204-d84f-4a5a-b028-643333ad1a12.md) · *ft*
+- [Equinor to invest $1bn in Ørsted rights issue as Trump attacks offshore wind](c27bdeac-a77d-4258-a4f3-300f8d0daae6.md) · *ft*
+- [CapVest buys German drugmaker Stada in €10bn private equity deal](78d21d23-a0f7-4240-bfab-722129b89ae0.md) · *markets*
+- [Kemi Badenoch’s Stanford dispute offers Tory plotters a quick kill](934b9f25-3170-4b02-8ee2-de659511fdb9.md) · *ft*
 - [Some more thoughts on the ARKK-Bullish trade](6017df40-55d0-4ae5-90d2-5319e1774830.md) · *equities*
+- [Ursula von der Leyen’s plane hit by suspected Russian GPS interference](3c330f87-71c4-4db9-8259-f5c132c1f0d3.md) · *ft*
+- [I Fought the Law TV review — Sheridan Smith is outstanding in compassionate, real-life drama](e153731b-ba67-48fb-bd33-9fce82b33540.md) · *ft*
+- [The best new pet tech](251173ac-f87b-4aa3-b740-97532e998ef5.md) · *technology*
 - [Citadel’s options fight is a battle for the new Wall Street order](26026345-4d11-4702-86f8-d6deaf322819.md) · *lex*
+- [Ask a Stylist: can I wear lace trim without looking like I’m in a négligée?](3121e68e-bdec-476d-ac66-213356e5722f.md) · *ft*
+- [Israeli banks plan giveaways after anger over wartime profits](dd863b51-c289-497c-b8e7-3031afff828d.md) · *ft*
+- [Giorgia Meloni hits back at François Bayrou in ‘tax nomadism’ row](16d02459-8b55-4440-beee-d03ac6497832.md) · *ft*
+- [Turkey ends ban on short selling as stocks recover from political crisis](b88501e9-61b0-4a15-b716-e7090ac13fed.md) · *ft*
+- [McLaren F1 team owner valued at more than £3bn in stake sale](0c677a38-dfbc-468f-ad08-6dfee77648cd.md) · *ft*
+- [EU officials criss-cross the globe for trade deals](129d9255-093b-45c0-afdf-43716bee7700.md) · *ft*
+- [Narendra Modi hails India’s energy ties with Russia despite US anger](f4ed9315-cc8e-4d97-b571-0c940b63b68b.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](2b0ddbba-8e06-4515-9e25-726919fbef88.md) · *alphaville*
+- [Rachel Reeves is running out of time](a2c52b1c-1c66-46d0-9fd6-1979fca9d037.md) · *ft*
+- [Great Lakes ghost ships emerge, courtesy of the quagga mussel](2683ebff-4c40-46c0-93de-0701729d2b16.md) · *markets*
+- [Keir Starmer seeks to get a grip on UK economy with new hires](fdb34d62-b640-4f8c-9b81-39d45685fdd0.md) · *ft*
+- [Revolut to allow staff to sell shares at $75bn valuation](e158a5fc-6500-48c2-9d98-722cf6812456.md) · *markets*
 - [Liz explains the coup](30e52188-6104-48f0-b3b6-1da630563cf0.md) · *alphaville*
+- [The real significance of the US court ruling on tariffs](81be473e-7270-4138-900c-52c240c80a38.md) · *markets*
+- [Trump calls for more Covid vaccine data to stop CDC ‘being ripped apart’](7fd181dc-3c03-41d2-84b8-fa01278af457.md) · *ft*
+- [Gold price surges after Trump’s pressure on Federal Reserve](d0c79387-3dce-4b7d-9581-66808b653863.md) · *markets*
+- [The Jury: Murder Trial is gripping television, but what does it tell us about the legal system?](88f72a2a-d0bb-4c6b-94fb-b44684fdefb4.md) · *ft*
+- [How Novo Nordisk failed to protect its GLP-1 patent](7509365c-2db9-4e0a-80fa-79b03d2c4f13.md) · *ft*
 - [Is the shareholder always right? It’s complicated](da77fb2e-ef91-4d0e-b815-690147e8400a.md) · *lex*
 - [A strong case for the EU-Mercosur trade deal](a974866e-0150-4f96-9587-d08d55772edc.md) · *ft-view*
+- [Nestlé dismisses CEO Laurent Freixe after probe into ‘romantic relationship’](c541820a-3922-4d23-b87b-4f2eb197c6b6.md) · *ft*
+- [Companies snap up bargains in Hong Kong’s prime office rental market](a7487eaa-b04d-4647-a044-e9c16672a3c1.md) · *ft*
+- [FirstFT: China and Russia sign pipe deal](4f942c22-d41e-4660-aacd-abc39a97dea9.md) · *ft*
+- [Summer spending by England’s Premier League clubs hits record €3.5bn](bf621702-8ea6-4460-8e88-8fed8c77d566.md) · *ft*
+- [FT Crossword: Number 18,150](24004225-5bbb-4153-9a64-d7398e21c0e8.md) · *ft*
+- [European banks push for lower cross-border hurdles](864022d4-49ca-4dd8-948f-440fb6b43864.md) · *markets*

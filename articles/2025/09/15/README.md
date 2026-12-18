@@ -1,16 +1,77 @@
 # 2025-09-15
 
-12 articles · [September 2025](../README.md)
+73 articles · [September 2025](../README.md)
 
+- [Letter: Speaking up for cyclists everywhere](87925816-bfec-424a-8726-7c7b5cf2fe78.md) · *ft*
+- [Letter: Consensus-seeking is EU’s rational survival strategy](3c0dcc82-d74a-40d3-a3e3-65af1a3e8050.md) · *ft*
+- [Letter: Where classic cars out-run many other collectibles](bc77d466-654d-4e03-a77f-0e34bdabc67d.md) · *ft*
+- [Letter: Unique success of Britain’s unwritten constitution](e1e28eb5-03a0-4b59-b548-6d17ad49ea3c.md) · *ft*
+- [Letter: For Reform UK councils, the penny has dropped](7bcf01be-2d91-470c-af0b-961f450331e3.md) · *ft*
+- [The Gen Z revolution spreading in Asia](31ac1faf-9348-4ee1-a129-4be6f9dd002d.md) · *ft*
+- [ANZ fined record $160mn over bond trading and customer account issues](8c2549cf-68b7-48e9-a161-eaf25a283fc4.md) · *markets*
+- [China’s economy shows signs of slowdown as US trade war weighs](ca963385-2ec8-42b3-b71a-2bbf33cbd14b.md) · *ft*
+- [Welders, engineers and data scientists: your country needs you](6303f45e-0a4c-4bc8-bae0-a39d66002851.md) · *technology*
+- [School geography class. From immortal jellyfish to elephants: scientists probe secrets of long-lived animals](ed420452-38be-415a-bea2-68202153fa49.md) · *ft*
+- [School economics class: UK economy failed to grow in July](4e265ddc-120a-4ce5-a6c6-e47d826cf398.md) · *ft*
+- [The niche debt tool at the heart of Apollo’s private credit machine](44599f08-816e-436d-bc11-195ba08adfe1.md) · *markets*
+- [Why British workers keep getting pay rises despite weak hiring](08f03654-8062-4caa-b50a-ccc285a00b93.md) · *ft*
+- [Renovating my father’s house helped me rebuild my life](265106a4-3cc0-4ef9-b2b4-6227d2af5ce7.md) · *ft*
+- [Call for entries: Europe’s Climate Leaders 2026](cf919c0b-be26-4d0c-9235-120a73c8da12.md) · *markets*
+- [How will new creative directors at Gucci, Dior and Chanel make their mark?](53d016c8-7b33-449b-aeb9-2c79434d6722.md) · *ft*
+- [American Tower among potential bidders for €10bn TDF Infrastructure](59d65e7b-bfdc-42a7-a0da-b0017ea3afa0.md) · *ft*
+- [Shipping industry enlists AI to tackle rising number of cargo fires](8e9c70f1-af80-4e9b-8171-59b1ad54aaf6.md) · *technology*
+- [Death in Dubai podcast is a grim tale of sex trafficking — review](97607cbf-e228-499e-87ac-615aa101498e.md) · *ft*
+- [Swiss reject plan to delay parts of UBS capital reform](166a883b-3359-4a2e-9a20-bbcaabb2ee08.md) · *ft*
+- [Donald Trump’s new SEC appointee scraps aggressive enforcement agenda](55d4c6e5-663b-4b09-a374-1a607f82ad8d.md) · *markets*
+- [From Cormoran Strike’s epic return to a Reykjavík riddle — the best new crime books](f4738093-b323-491f-b57d-4418eb330dfa.md) · *ft*
+- [Europe’s maze of bank regulation needs to be simplified](c3426005-d449-4b86-936c-0765dddca80f.md) · *markets*
+- [There’s only one winner if Democrats shut down the government](de4a2150-e6c0-4983-b92a-7f3e4c81a9b9.md) · *ft*
+- [America risks making frenemies of old allies](f4faf011-4410-40cf-9e58-1017d4ab1dd4.md) · *ft*
+- [Fed set to cut interest rates as Jay Powell faces dissent over slowing economy](af41b26c-f3fc-4a20-a744-23fccadd0c27.md) · *ft*
+- [UK fintech SumUp explores listing at up to $15bn valuation](cac3e013-617b-4ffe-87ec-2ef577d22a2e.md) · *markets* (technology)
+- [India’s push for EU trade deal hit by basmati rice dispute](c82120a1-5387-4dd4-b9ff-d84dbae27441.md) · *markets*
+- [US campuses seek a safe space for debate after Charlie Kirk’s murder](b1c5b371-15e0-406a-84d8-6a471e06caba.md) · *ft*
+- [Pop Mart shares decline by most since April as Labubu shine starts to fade](68fc56eb-0922-4402-ac1a-4b8a03dfa668.md) · *ft*
+- [Business school professors’ picks](1d686e68-bda5-488b-99fc-8b6a315b7c27.md) · *ft*
 - [How to (more) properly compare bond yields across markets](76bf2dce-91ab-4d7c-9406-80fef3a13674.md) · *alphaville*
+- [Denmark warns new EU red tape could cost €124bn a year](850845d0-f383-4971-a425-28d6824887ee.md) · *ft*
 - [FTAV’s further reading](5e464e0e-4268-4e89-a664-32facf981928.md) · *alphaville*
 - [Revenue growth is strong (at big companies only)](81e61ce5-8601-4b85-884f-738378938826.md) · *unhedged*
+- [Health levy needed to stem tide of people leaving UK workforce, says think-tank](868fd253-d131-4d16-90aa-d89b29e8bb0f.md) · *ft*
+- [Mittal moves to increase influence over BT Group with board seats](85a254b0-e732-4028-bc3b-d161591485b0.md) · *ft*
+- [Rheinmetall buys German shipbuilder to create ‘naval powerhouse’](10e1a48c-6d6f-4caa-a5bc-b9229a0775c0.md) · *ft*
+- [China says Nvidia violated antitrust law when it bought Mellanox](fa7a2e35-df03-45a1-bd0b-3f7207a7d84b.md) · *technology*
+- [Tricolor collapse sparks concern about health of US subprime auto sector](27de0a41-4dd4-410c-92de-b30ec4672905.md) · *ft*
 - [Someone has been up to ARKK shenanigans again](c50d6c1a-dcf3-40ad-9e3a-739be8802acf.md) · *alphaville*
+- [How to build the next internet economy](69ca10aa-4312-456f-89c9-17f5e0f3ba39.md) · *technology*
+- [MPs protest as UK drops charges against 2 men accused of spying for China](9ef25cab-1a56-4782-b151-60440602cde9.md) · *ft*
 - [Tesla shares rally after Elon Musk buys about $1bn of stock](f51c9809-9aba-4ce5-9f00-ecf68e768ccb.md) · *equities*
+- [BBC Proms has its most fun Last Night for years — review](350ab0af-31ac-4435-83b5-8b7caa161277.md) · *ft*
+- [Monetary Policy Radar preview: Bank of England’s September meeting](f6e51432-a849-40e1-832b-2eed370bb485.md) · *ft*
+- [Former soldier goes on trial for Bloody Sunday murders in Northern Ireland](5a7783a9-8e6f-4692-882a-1a1d0153e275.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](398a1b63-066b-428e-b682-2c8b58794022.md) · *alphaville*
+- [How Ukraine and Gaza scrambled the ideological map](ca6c9c3b-20ea-4d57-af6e-bef68c142ce0.md) · *ft*
+- [Donald Trump signals US and China have struck TikTok deal](af125e92-2b7d-4057-8e55-e2a6500c2076.md) · *technology*
+- [Starmer and Badenoch are handling the far-right march all wrong](fbbde39a-9eeb-4329-a97c-3bd1a44cb5df.md) · *ft*
+- [Icebreaker diplomacy](e1cd5887-b1a9-44b5-a853-3129e84ab8f6.md) · *ft*
 - [Preparing for the Bank of England’s big, unpredictable gilt sales decision](96e60909-47ba-415d-ba84-f2db8756e9a6.md) · *alphaville*
+- [The horror of the impossible job](60ab07f7-6e05-479b-bd14-fba0edea8068.md) · *ft*
 - [Alphabet market value exceeds $3tn](a18ce1c4-d610-4cdf-b853-2d8f43ff4be1.md) · *equities*
+- [Keir Starmer aide resigns over messages about Diane Abbott](5d4249b2-26a5-4f8c-8495-d5a9545e3e46.md) · *ft*
+- [SEC allows Exxon plan to limit shareholder activism](215ca553-651e-42eb-8d8d-4960e539beef.md) · *markets*
+- [Private equity invites Chicagoans to roll dice on local casino](e9d6e7b6-9c50-430b-91dd-2e4b673f8b55.md) · *markets*
 - [Ørsted’s bankers take out Trump insurance](1d0fb824-9902-4d00-bf74-c51b4c085350.md) · *equities*
+- [Charles Dance, Geraldine James and Nicholas Farrell reunited in claustrophobic Creditors — review](03f3e50a-08fb-4dbd-b95f-ab2032db95fe.md) · *ft*
 - [Paramount Skydance’s move on Warner Bros Discovery marks major plot twist](2e1a711b-b74b-4fc2-8a50-fdb806d4bb95.md) · *lex*
 - [A Lehman Brothers memorial PDF dump](4680e566-52e5-4aa5-9de9-55f75cbad6e8.md) · *alphaville*
+- [US prosecutor Maurene Comey sues justice department over her firing](207c490a-1948-48fb-96e1-70c7c13eb7d1.md) · *ft*
 - [The Fed is stuck between its dual mandate](175aa1d7-beff-48bc-821d-038c2936760b.md) · *ft-view*
+- [Andy Burnham weighs return to Westminster after Keir Starmer’s mis-steps](9be48027-b223-44a3-8e52-9c2e6a7d7257.md) · *ft*
+- [Qatar calls for ‘concrete steps’ against Israel after missile strikes](5ca22ad9-2a1e-4e33-8951-17c596aedb43.md) · *ft*
+- [US military strikes alleged Venezuelan drug boat in Caribbean](60a7e9b8-2594-493c-924e-97519fd18aa1.md) · *ft*
+- [FT Crossword: Number 18,162](6caf744f-6d87-40df-ae2b-3def08c53e74.md) · *ft*
+- [More than 100,000 attend ‘Unite the Kingdom’ march in London](855edd58-3f1a-437b-bdcc-c526bd629549.md) · *ft*
+- [Letter: Rayner needed tax advice, not a property conveyancer](0afaecf6-9c0d-41a3-bf2b-2e9a11d13ab1.md) · *ft*
+- [Letter: Cynics might assume Putin and Trump work in tandem](ae935a28-ebb2-4d18-b1a0-6be4b42f3989.md) · *ft*
+- [Letter: The great Victorian travel writer’s tales of ‘Wild Wales’](4958aa2f-4a32-4a92-a621-ce92dc678076.md) · *ft*
+- [Letter: UK must invest in engineering skills to fulfil its innovation goal](d0a2a8ff-3784-463e-808c-95a56ae8dda8.md) · *ft*

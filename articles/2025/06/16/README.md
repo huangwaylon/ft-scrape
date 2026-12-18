@@ -1,59 +1,79 @@
 # 2025-06-16
 
-167 articles · [June 2025](../README.md)
+213 articles · [June 2025](../README.md)
 
+- [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](0925fdf7-20ca-4ad2-94a8-455ca3546cd4.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](0b6dfb8d-5a16-4208-b475-ddc7a680692a.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](16717770-fc7a-40e5-9cf5-58c1a4e34b20.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](16abf05b-4292-4ae4-bd48-eee82181bf90.md) · *ft*
+- [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](183249ce-3522-4a5e-ad78-f185b5586cbf.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](1bdbd599-f50c-455b-899e-155f22b3df62.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](22f74e1f-74f4-486b-b96e-0921897be27f.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](25e6eefe-6d81-4327-aef7-72d466d2e1bb.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](2ab49370-1e1c-4b97-9660-b4ab2170ad65.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](357fca23-c0f4-4961-ab95-be91d6524c1d.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](3819aac6-314c-494d-b23c-166eab876699.md) · *ft*
+- [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](3ddf0aa8-e3bd-421b-846a-3b755f31fae5.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](56b8b490-2f09-4a02-89c1-414cb44bb28c.md) · *ft*
+- [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](5c6d56d5-5aeb-45a9-8c3a-30790f85f705.md) · *ft*
+- [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](5fc40b40-e912-45f0-ae3d-8824fc760f97.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](619d2bc5-682d-408c-97cf-994bf33b4ea0.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](631cec83-13ae-4f22-a29b-ad7b5c6beb30.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](639dbde8-6f45-40d5-b3ed-6e2481c93974.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](70be2bd2-0d23-41d3-8c73-f5f3cf7c16a9.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](75caf2cd-03cf-4342-bc1f-54ded3eb34af.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](762f8aaf-75b3-4871-a4bd-3f2b98072b9c.md) · *ft*
+- [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](77c2d2ab-85b4-4f3e-a846-78adbc7b22d9.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](7924fd24-e0d7-4cd5-8249-35e0588adcc7.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](799d1e48-5bdb-4ee7-a047-e63a94bc4201.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](79e8efdb-e4a1-4699-95cb-8f241ab26a88.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](7c10d924-0e89-4c4a-b4f6-22cf78faab7b.md) · *ft*
+- [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](86442f3c-d038-46d3-9ba7-5ea2ba4c3523.md) · *ft*
+- [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](87b61f01-f4bd-4960-aa5a-a5fa5f89b941.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](8b38bd69-8c6f-4136-b901-ca6fd007bc58.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](8bdd3e26-4ac9-4389-a30f-b3f12e1fcfbd.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](93da0c60-717c-4b8c-95fe-2453f6c0c938.md) · *ft*
+- [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](9888e20c-4da1-4fc3-a244-66175d81d65b.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](9a948475-f1e8-496a-90c6-5b63ab172c81.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](9d18179a-3990-4dd7-9ee7-3e5dd28b1b84.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](9ecc27c0-f938-4b3f-9b93-0d46ee0ab828.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](b0314c4b-a5dc-4945-a90c-54f98773f415.md) · *ft*
+- [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](b43ccd42-5df9-4c23-ac8f-57ea4e9db965.md) · *ft*
+- [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](b4bbc7b7-d09f-425d-bd16-b6da8b448cee.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](be605dd3-da61-4a7d-9a62-a383943ec706.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](c06f511b-58ac-44bc-bf2f-cab4243fde44.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](c24bbefc-5f90-47d6-8ff5-01c2e3e3dd0a.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](cff4bec5-86dc-4184-b840-eac778783446.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](d3744561-fe05-41b9-8f2c-79b5b6b69660.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](d7a00746-fa7d-4ff4-b0fe-2abe59f5a54a.md) · *ft*
+- [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](d96a96ea-2fac-474e-8ff9-ff278bd34cf6.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](daf203e8-f9ba-4019-af89-1ac47efa73bb.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](ddbf03e6-d333-41fe-83cd-6d6dcc5acee6.md) · *ft*
+- [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](e1af1a3e-243b-4ac0-94db-cd27739b0ef2.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](e40c14c1-1261-423a-a379-71efd444d043.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](e59d29fd-ac1d-460d-b084-8f3347b0bed5.md) · *ft*
+- [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](e7cb8b7a-a713-4933-9a92-33903101d3fe.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](e80d0948-f9f2-46a4-a0e7-ba6f3094066c.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](eb8de4ad-8977-415a-ba82-18984dac53c5.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](efa671d0-b4f3-4be0-9968-63662f5f749c.md) · *ft*
+- [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](f49bf3bd-e499-40bb-9f14-1a46c82b161a.md) · *ft*
 - [Israel-Iran day 4 as it happened: Trump urges Tehran evacuation; US deploys more military assets; IDF strikes Iranian state TV](f906c297-2401-44a8-ab54-c525a9bc6261.md) · *ft*
 - [Correction: Hiromi Yamaji](51d241f0-1a8d-4f28-ad48-5dbbd253ef11.md) · *ft*
+- [Letter: The FT’s curative powers](add4dd1a-c943-4dbb-aff5-cf5fdad6770b.md) · *ft*
 - [Letter: Pressing hard reset button is the way I shut down AI](e139d187-f13b-468e-ba93-d61ab8172875.md) · *ft*
+- [Letter: Recalling Bond villain’s attempt to short the market](94119e19-4d15-40ad-b87c-3df1747fe44d.md) · *ft*
 - [Letter: Swimming in the Thames, up close and personal](c143e7fe-6fe9-40b5-a004-57b3acfabbd0.md) · *ft*
 - [Letter: Easy-to-use tax system — that must be the objective](4eb8800a-5592-4f39-a5dc-5935bd778b5d.md) · *ft*
 - [Letter: Like bamboo, China’s flexibility has limits](b2dfbcec-34ac-4a01-8417-d3a3831769b4.md) · *ft*
 - [Letter: Wattaboutery](2f6995d8-48b7-4b31-9405-da512ecc8ba5.md) · *ft*
+- [Letter: Hayek and Friedman: ‘masters of the universe’](6cea2e4d-0319-490f-a80e-7c07fde44b47.md) · *ft*
 - [Can start-up success be taught?](eae5f7b2-5978-4e24-ad10-ec54d0345aaa.md) · *technology*
 - [Scott Galloway: ‘This is the time to fight for America’](96712626-7809-4ce3-8180-ff883adc5597.md) · *ft*
+- [Inside Iran’s ‘impenetrable’ nuclear bunker](de4779bf-2dbb-424b-9b7e-1d44f087013b.md) · *markets*
 - [Warren Street Hotel: where more is more in New York City](3a6fca17-8df2-4484-a6b5-4e51dadf660b.md) · *ft*
 - [EU seeks to sever nuclear energy ties with Russia](817fcc7a-ce50-4e4f-b85b-a27acc74a8cf.md) · *ft*
 - [Asian Development Bank considers lifting funding ban on nuclear power projects](27f869c5-17a8-4d57-bb76-f9ac9ea13697.md) · *ft*
+- [Fuel and fury: energy becomes a Middle East battlefield](3c9b2197-101c-4b49-883d-cb6eb228604f.md) · *markets*
 - [The Ned NoMad is making it in Manhattan](2f5bacf1-004e-4910-978e-de1f51e83619.md) · *ft*
 - [AI alone cannot solve the productivity puzzle](55bc5876-254a-4daa-86f8-2cd0d939a866.md) · *technology*
 - [TotalEnergies gas project in Mozambique faces UK human rights probe](28defb12-a248-493d-8563-5492aeb8b425.md) · *markets*
@@ -65,8 +85,11 @@
 - [Rio Tinto’s search for new chief marks changing of the guard at big miners](2b457da8-4574-4ce2-8d08-c174e0c03a7f.md) · *markets*
 - [US borrowers opt for ‘greenhushing’ of bond sales under Trump](f6b5084a-243a-406a-a8ff-089bbcacd2fc.md) · *markets*
 - [Oil price worries disrupt Bank of England interest rates decision](b556feea-5c4d-4531-aea2-6b769013da7b.md) · *ft*
+- [Was Iran really developing nuclear weapons?](193f9aa1-170d-45d8-9c58-88c4b61ebe02.md) · *ft*
 - [JPMorgan’s European chief to run business from New York](c5bea149-92a3-4271-88bd-589fb72df2f0.md) · *ft*
 - [Why is introducing a law to protect hares going at a tortoise’s pace?](2693bb31-20c7-410e-bca7-492d55d29a00.md) · *ft*
+- [What history tells us about the impact of an oil price jolt](83bf1257-6553-4b9f-80f9-5717eb92f435.md) · *markets*
+- [A private sub for Captain Nemos – and four more aquatic gadgets](4e83b32d-d219-4070-a564-6eef26f39c39.md) · *technology*
 - [Call for entries: UK’s leading management consultants 2026](68555dc2-6b8c-4f31-b3ac-0dedbef8f445.md) · *ft*
 - [Best summer books of 2025: Business](578a6adc-8f2c-4af9-88b0-9fecfdd0fda8.md) · *ft*
 - [Best summer books of 2025: Crime and Thrillers](30cf9128-e9d9-482a-b674-5340f9805d67.md) · *ft*
@@ -81,13 +104,17 @@
 - [Where to stay in New York City: a hotel for every vibe](2f8b4266-9bde-4366-889f-2bab05fb1c1f.md) · *ft*
 - [Israel-Iran war crashes on to agenda at Canada’s G7 summit](d56491b9-58cc-46f6-ac40-9f3a5aa220e0.md) · *ft*
 - [A hedge fund manager’s radical vision for a remote Scottish island](68fd4cfc-79f9-448a-9a51-b37cf40be887.md) · *markets* (martin-wolf)
+- [China retail sales jump while industrial growth slows on trade war turmoil](398b52dc-c9f8-42d7-817c-dd870098e3af.md) · *ft*
 - [FTAV’s further reading](9dcef67a-38fc-4faf-8e05-5badcba061a8.md) · *alphaville*
 - [Why is the oil price not surging?](71b2e681-0a8f-4c7c-b698-df918af64764.md) · *unhedged*
 - [Australia probes stock exchange over ‘serious failures’](f50c93f2-0778-44a8-803c-84acecc0163b.md) · *equities*
 - [EU safety rules for chemicals will hamper quest for critical minerals industry, top miners say](bbc289b9-7818-4e16-b794-a52a7132f3df.md) · *markets*
+- [Stereophonic theatre review — 1970s rock drama is a sublime, five-star hit](0615d5b1-09c3-496c-a562-14f37f92d280.md) · *ft*
 - [This is not how you should legislate assisted dying reform](a28ab1e8-a494-4238-9478-5d292a39a438.md) · *ft*
 - [Entain shares jump 13% as US sports betting powers growth](02b3e035-d31e-4845-bb9e-f78a0be23dd0.md) · *ft*
 - [Marc Newson wraps up the America’s Cup](38487eba-6c4d-4318-b7c0-0528c4ab33b0.md) · *ft*
+- [Donald Trump cuts US public spending on health science to lowest level in decade](63c12080-d7f3-4ffb-afbc-ff0a90a0131d.md) · *ft*
+- [Best summer books of 2025: Art, Architecture and Design](f968093e-33d4-4ee6-98b9-0748fb3704b2.md) · *ft*
 - [Corruption and deforestation concerns cloud Brazilian meat giant’s NYSE debut](e7d30248-9f4a-42be-b9d6-ba32e2c4b7fd.md) · *markets*
 - [EU too slow in staving off Donald Trump’s tariff war, says Jean-Claude Juncker](2480994c-fbcb-4d0e-adce-c93957feb094.md) · *ft*
 - [Easing off the green squeeze doesn’t make the EU a development hero](94599e7f-da8c-4a74-b537-681cab43fdf7.md) · *ft*
@@ -96,12 +123,14 @@
 - [Crypto group Tron to go public after US pauses probe into billionaire founder](13a6cead-af71-4811-9b90-553f233ac45f.md) · *markets* (technology)
 - [France bars Israeli arms manufacturers at Paris trade show](4dcf6fc6-e8ce-4a0c-bb16-97cba7700f16.md) · *ft*
 - [Iran’s regime fights for survival](6103cfdb-0f36-4500-96ef-f3b86a7b29f8.md) · *ft*
+- [Meta introduces advertising to WhatsApp in push for new revenues](25bc7e49-eb8a-4e67-9a05-b38b0af9819b.md) · *technology*
 - [Will the courts rain on Trump’s parade?](18e3ca60-a5e0-4930-be1b-e9e8e1f9cd8e.md) · *ft*
 - [Warner Bros Discovery debt deal approved in rare win for CEO David Zaslav](9745b80e-5de9-480d-8d6d-30510ad2088b.md) · *markets*
 - [And the FTAV charts quiz winner isn’t . . .](96b46498-6026-4b1e-8385-8688c6c36f60.md) · *alphaville*
 - [Trump Organization to launch mobile phone service and $499 golden handset](e660495e-f85f-4473-b3c9-3a439207e90e.md) · *ft*
 - [Gucci owner Kering’s new CEO is a surprisingly good fit](c97b29d5-b57b-4170-a844-f51b25552978.md) · *lex*
 - [How the Israel-Iran war may develop](3a8d78b9-4923-4aef-a303-a0e973ef812d.md) · *ft*
+- [Best summer books of 2025: Classical and Pop Music](b90cb094-cd19-4b1d-a5f7-d8e94c2ca8d8.md) · *ft*
 - [What happens when European firms go west?](fe33b63a-5995-4d8d-aa23-462046e49fcb.md) · *equities*
 - [European bank M&A is hard, but sometimes stars align](2e2de734-1d07-467f-b9d8-0227594e92a4.md) · *lex*
 - [Oil price falls back as flow of crude through Strait of Hormuz unaffected](06ce9c20-f5cb-41bf-862c-27d1c4521d45.md) · *markets*
@@ -126,15 +155,22 @@
 - [Metro’s ex-senior managers were responsible for accounting error, tribunal says](437d01c9-cbd2-4cb5-898c-03cac29692e5.md) · *markets*
 - [FirstFT: Trading helps Wall Street’s banks offset tepid takeover activity](4f6409e4-d334-41ac-8f14-73f448443a46.md) · *ft*
 - [Donald Trump signs executive order to implement US-UK trade deal](c298cf46-8489-4867-afc1-973de398ce59.md) · *ft*
+- [FT Crossword: Number 18,083](b203ae82-cf44-4e7f-98c5-067494e18084.md) · *ft*
 - [Millions attend ‘No Kings’ protests across the US](2a76ee1b-de06-4413-a420-3e3e57aa0c3a.md) · *ft*
 - [Oxford Street pedestrianisation plan to go ahead, says mayor](5313d5ec-d5e2-4e0c-910f-ca1aa55e7091.md) · *ft*
 - [Eli Lilly strikes deal to buy Crispr gene-editing biotech Verve](53d021c9-d15f-4471-86ef-e9abfc3ae7db.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](03475842-014c-402b-8fd0-be77a89decc1.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](05976d30-f3b7-4956-904b-413de553481d.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](068ba291-27c6-4ad2-a2d0-7e7fe388be35.md) · *ft*
+- [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](09890513-af71-4b69-a1bd-672d3747ebbe.md) · *ft*
+- [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](150140fb-2720-43d1-a789-5b6f9ec07c0f.md) · *ft*
+- [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](18738b0f-6f01-4ca8-858e-3b7e56d42e3a.md) · *ft*
+- [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](1a678e7a-0ad2-4042-8316-ace638b80f0d.md) · *ft*
+- [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](1f30e8b9-84ac-4b68-b6c3-685d2b819e47.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](228a6535-e299-4727-b48f-a443af9918e0.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](23bff5f7-f88f-4e04-888a-ff668a41db9e.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](25692962-a0c2-4f98-9eb3-3b01d8c35fdc.md) · *ft*
+- [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](27245b5d-ac77-4fbd-9777-eeba356bdd72.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](304d50c2-92ba-4ba2-a2f5-6550b95d1a8b.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](30eb0362-58c5-4be3-873f-c09598718ed9.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](38d643b7-ac2d-4a51-bd6e-14d74651984a.md) · *ft*
@@ -142,13 +178,21 @@
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](470e3345-ef5c-40e7-a417-8875697af738.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](4a2cc91a-c08c-4004-9aaa-e76c5c9090b2.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](4e70f859-a417-4938-96c5-62d626e04a72.md) · *ft*
+- [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](5838f2bf-101d-45b0-a2cc-77b7e3fa363e.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](5b8b5451-6516-49cc-bca0-0a96ebd42b3a.md) · *ft*
+- [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](6545249e-0bd5-4bd0-8d0b-51acd3f5ec02.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](6dd6c9b7-7687-4962-970c-49e563e13f3b.md) · *ft*
+- [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](6f9b4de1-8507-4b43-ab0e-60d23b227980.md) · *ft*
+- [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](72614961-09cd-443c-8b77-b2712931efeb.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](733b72fc-acbd-4974-a9d6-62a75004e423.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](7a96b09e-07c7-4d33-807a-d8b82a60a486.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](7abe3639-9f55-4111-b9f3-ddd33a78efee.md) · *ft*
+- [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](7ff10ceb-1a05-4fd2-ad44-684dad634ce1.md) · *ft*
+- [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](80a30354-b7f2-4857-86c1-100cc7f6d275.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](9117c0df-8e9c-4583-a918-89f7b7efaafb.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](96eb2b35-8958-49f2-961d-80ea2e3d8c37.md) · *ft*
+- [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](a546f73a-c9d1-48ae-9792-f112e4ffc963.md) · *ft*
+- [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](ac501795-c4c0-4c76-beb3-97162141288e.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](af3a588a-3e6f-48b1-9c59-73393c4c11cb.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](afe3efd9-f333-4a35-b1f1-68181fb6a524.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](aff28d06-5b24-4bda-8278-da0b435761fa.md) · *ft*
@@ -159,8 +203,10 @@
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](c300973e-6579-49f8-b43c-6a6e183e4599.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](c4307127-cdb1-4ac8-bd03-33d5294a15b1.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](c44b8141-4ca1-4343-a19c-6d79c8b1ca64.md) · *ft*
+- [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](ca1df045-fc9b-4c08-a466-b15381d17a4f.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](ce1986f2-509f-4a22-a324-e1ed1a0c4843.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](d0d5e365-cb4f-4a42-be66-102448de077d.md) · *ft*
+- [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](dc99ab27-1762-4688-81f9-d483527b62bc.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](e3bb2d76-b6c3-4ce9-9433-0b83c25bb2ba.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](ec47fe6e-007a-47f4-a9a1-528ea77a8b6d.md) · *ft*
 - [Israel-Iran day 5 as it happened: Vance says Trump ‘may’ take further action to end Iran’s nuclear enrichment; Macron warns against seeking regime change](ee422623-c9fd-4978-8220-cf2022869385.md) · *ft*

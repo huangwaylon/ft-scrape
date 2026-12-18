@@ -1,6 +1,6 @@
 # 2025-05-28
 
-107 articles · [May 2025](../README.md)
+111 articles · [May 2025](../README.md)
 
 - [Donald Trump offers Canada free ‘Golden Dome’ defence protection if it gives up sovereignty](9336bd99-8340-49c6-a9a1-25a76964b2b4.md) · *ft*
 - [King Charles opens Canada parliament against background of Trump territorial claim](4f900a2f-6ec0-4ffd-880c-27e09be93d18.md) · *ft*
@@ -56,6 +56,7 @@
 - [Christine Lagarde discussed leaving ECB early to head WEF, says Klaus Schwab](6bd1bd41-0ede-45a6-9a7e-d9efae75d309.md) · *ft*
 - [Starling Bank profits slump as it reveals Covid loans compliance hit](baffe6d0-94f3-4278-9c42-75481529b21b.md) · *ft*
 - [Lessons for policymakers on interpreting ethnic differences of opinion](6324ed51-50f5-4850-bf8f-f86ac13df028.md) · *ft*
+- [London police chief warns crime pledge needs more funding](8bdd5544-c493-4dc2-8c39-afdb1a6f0a91.md) · *ft*
 - [Bridge: high-stake 3NT contract requires perfect timing to succeed](503476c6-bc67-4d10-9873-de204b1a897a.md) · *ft*
 - [Is the Cohiba Behike 58 the cigar of the year?](fc953a08-3445-42ac-9125-a9a4ea83098c.md) · *ft*
 - [The only cake recipe you’ll ever need — with options and embellishments](952023f6-a662-429a-87a9-966569c4576a.md) · *ft*
@@ -68,6 +69,8 @@
 - [Thames Water fined £123mn over sewage leaks and ‘undeserved’ dividends](04a8a8dd-9b79-4f54-9f0f-7500ee49a1de.md) · *ft*
 - [The political problem of Polish spirits](d4d9fd0b-be1d-4595-96e0-f2427dcb8708.md) · *ft*
 - [The myth of Maga’s isolationism](dc439b2a-5fea-4144-b0d5-bc2e3d454a40.md) · *ft*
+- [European homeowners face rising mortgage costs until 2030](c89c220b-b083-42ae-a599-1f1a88a20aca.md) · *ft*
+- [Alan Yentob showed what arts programming could be](bef19998-84cb-4b86-8d0e-a74c96659d1e.md) · *ft*
 - [Flamenco star Sara Baras shows off her magnificent skills — review](a4be212e-4522-46f7-970e-12bc34bc9a54.md) · *ft*
 - [Maga campaign in Europe tested by Poland’s knife-edge election](f08b1870-3bf2-490b-a659-74c7e232fa2d.md) · *ft*
 - [Data centres remain troublingly reliant on Chinese lithium](9bea9cb5-7fd6-41f3-acc5-c15412700968.md) · *lex*
@@ -100,6 +103,7 @@
 - [Far-right Chega party becomes main opposition in Portugal](6f63a465-9edf-4412-9f46-952471f2c22b.md) · *ft*
 - [Argentina raises $1bn in international bond auction in boost for Javier Milei](c8ef9831-ac71-4bd0-9ac2-6339438ccdb7.md) · *markets*
 - [Letter: Aaa — acute acronym angst](d8c4609c-0d48-4d77-a64d-1cd900b30b3f.md) · *ft*
+- [Letter: Copyright in the age of AI](1e4e9b25-9add-4e76-914b-ef6b99b1f6ae.md) · *ft*
 - [Letter: Chemical castration for sex offenders has Nazi echoes](21b864e7-fe17-4846-8d38-85051616836a.md) · *ft*
 - [FT Crossword: Number 18,067](3fc4566b-7c74-4131-aaa0-2de3e801b65d.md) · *ft*
 - [UK confirms powers to force pension funds to back British assets](a637b186-1194-4a77-9f01-8dac5391446c.md) · *markets*

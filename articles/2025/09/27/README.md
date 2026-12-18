@@ -1,5 +1,50 @@
 # 2025-09-27
 
-1 articles · [September 2025](../README.md)
+46 articles · [September 2025](../README.md)
 
+- [Transcript: An FCC insider on Kimmel, TV and free speech](8fb72b86-bcf2-4770-9ad8-302d7f89b968.md) · *ft*
+- [Vote for the FT News Briefing in the Signal Awards!](2ca65c6f-2278-4e90-a496-a57477446e22.md) · *ft*
+- [China sends 2,000 workers to build battery power in Europe](0f2637ae-f49c-45c5-845f-3b7aa10bea0f.md) · *ft*
+- [Lerner and Loewe’s My Fair Lady — sizzling playing from John Wilson and the Sinfonia of London](4f94deb3-3e61-4e75-8bce-af1b1e7d9576.md) · *ft*
+- [Murder, she cooked – a history of fictional poisons](42c5a37f-80f5-4d33-b930-20a9a316c354.md) · *ft*
+- [Why Ukraine is winning the war](2a4d7883-e9b5-4a98-b245-76232e70d3df.md) · *ft*
 - [AI can’t raise the dead, but it might do the next best thing](73f106e7-5174-4f38-93e9-6cd1448b1052.md) · *lex*
+- [Cold, dust and darkness — the daily rituals that unleashed Picasso](9074da02-ce21-4b50-bd5a-aeee7ca2ea04.md) · *ft*
+- [Are we losing our connection to one another?](d41e00e8-d9b4-43d0-b18d-9bf1bf45ef26.md) · *ft*
+- [Memoirs from the dance floor — the nocturnal universes of New York, London and Berlin](a4ed1f8d-3061-47ad-8eee-5890a9b69b45.md) · *ft*
+- [Vikram Goyal’s home is ‘bit of wow, a touch of glamour’ in South Delhi](86335763-92be-4e7a-b78d-c82f4fd165e3.md) · *ft*
+- [Brandon Woody’s bombastic Baltimore brass](5d729166-743a-4b19-9905-f2b05c7e0215.md) · *ft*
+- [Trio of Bloom album review — a standout jazz debut with a sense of adventure](af5bc42b-bfe6-4a07-a6f6-b11130895563.md) · *ft*
+- [Think jazz is dead? These four stars are leading its revival](557f2572-3b53-4d5f-b0e9-56669bc0d453.md) · *ft*
+- [How to digitise your life admin in four easy steps](e36e4ae1-deca-40e5-8714-b5a0a4df89ce.md) · *technology*
+- [Duval Timothy: Solange and Kendrick Lamar’s secret weapon](9c21c3bd-80f5-447b-922c-89a93e33ad1a.md) · *ft*
+- [Enji, the Mongolian singer bringing the steppes to the American standards](12ec699f-1261-4385-a9bc-130869c21d22.md) · *ft*
+- [The secret history of Poland’s Wehrmacht conscripts](cf77f0db-e4a3-4be8-ad64-8f6904309b89.md) · *ft*
+- [The HTSI autumn arts special: heroes and villains](188c6124-4a96-471b-85b8-c720dc2ad161.md) · *ft*
+- [Geese: Getting Killed album review — roiling rhythmic energy](79bc77a9-8f75-400a-903d-2ebc134d99ef.md) · *ft*
+- [Olivia Dean takes it to the next level with The Art of Loving — album review](07f08926-2fe0-4601-a859-076ac74b8151.md) · *ft*
+- [Why is German Kabinett so underappreciated?](fa0ad8b3-58ed-40f1-b182-ef8a1b987c63.md) · *ft*
+- [Ringo Starr: ‘The Beatles are still selling records — we do billions of streams a year!’](9570d412-9b6d-40db-95fd-e47a0c5a2439.md) · *ft*
+- [‘A cheery slap about the chops’ — Jay Rayner reviews Island, King’s Cross](9acd3b68-f607-45af-aad3-77cc639e1c3b.md) · *ft*
+- [The deal-driven return of late-night dining](f627810e-cb41-4568-a03b-6a197d4af90f.md) · *ft*
+- [Canada’s lonely temple to the joy of skiing](47d120cb-a249-4688-b315-ef595ac2d8b9.md) · *ft*
+- [‘Bring on the BBQ swans!’ Who needs satire when politics is beyond parody?](ea7eb922-2316-41e3-b390-318904d04a8f.md) · *ft*
+- [Prime minister heads into tough autumn with rump of ‘Starmtroopers’](11bbf2c8-ee95-4dab-9fd0-2c58b5cb121e.md) · *ft*
+- [Claudia Cardinale, actress, 1938-2025](46d51b25-2539-4abc-8976-1663dde86689.md) · *ft*
+- [Euro’s rally has further to run, Wall Street banks predict](5b179bb6-684a-48d1-abac-a25aacb12a49.md) · *markets*
+- [US lifeline for Argentina relies on IMF backstop, say analysts](75d64509-a91e-48b1-8ffa-dd08209b3926.md) · *markets*
+- [The young against the young](3a24a1f8-e65e-4efe-a606-6f6a15247125.md) · *ft*
+- [Verso Wealth Management named top UK financial adviser](dd29b0c3-1dbe-4abe-a2b7-00c518dfafba.md) · *ft*
+- [Jony Ive’s latest lightbulb moment? A sailing lantern](a7f970a6-d4c6-4ca2-ab6c-0022be388c65.md) · *technology*
+- [German lawmakers object to arms contracts without open tenders](859d9cca-b4d4-4319-94dd-a1e3e3af85f1.md) · *ft*
+- [China industrial profits return to growth](aeb97707-3bb7-41bc-b244-34589361eb1e.md) · *ft*
+- [US soyabean farmers squeezed as China blocks imports and stockpiles rise](b920c4c4-dcd7-4d5b-9a56-fc5cc1c994c4.md) · *markets*
+- [Has Donald Trump handed late-night TV a reprieve?](414857b3-9886-4324-bbe0-fdea4c5124a3.md) · *ft*
+- [Touchdown: NFL signs another private equity deal](1fdc18b6-87e9-488c-8a3d-e9ff513375ed.md) · *ft*
+- [Donald Trump’s retribution: Comey indictment raises fears of politicised US justice](092f4d89-2ebe-47aa-a259-6dfa38165abe.md) · *ft*
+- [Trump adviser signals support for renewing US-Africa trade pact](722eebc0-62eb-4a54-b83e-b1357d7dfd8b.md) · *ft*
+- [Iran hit with reimposition of sanctions over its nuclear programme](03822508-1bff-407a-b512-d7f37eefdd97.md) · *ft*
+- [Trump authorises ‘full force’ as he orders troops to ‘war-ravaged’ Portland](c7f511e7-7512-436a-8ba8-12e11e21e110.md) · *ft*
+- [London considers lowering affordable homes target to spur house building](dab02120-928d-46bc-bd1e-3a0c9c2fb36d.md) · *ft*
+- [Jaguar Land Rover wins £1.5bn UK loan support after cyber attack](ae3c68c9-5989-46cc-979c-fada35d77b3d.md) · *technology*
+- [Sunday Number 112: News Puzzle](9082b700-3b81-4aeb-859d-16dc4c2c974b.md) · *ft*

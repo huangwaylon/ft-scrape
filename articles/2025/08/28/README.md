@@ -1,12 +1,76 @@
 # 2025-08-28
 
-8 articles · [August 2025](../README.md)
+72 articles · [August 2025](../README.md)
 
+- [Weight loss drug users face major price rise](49877a49-f6b5-42bd-9a90-e8dc7a36c42c.md) · *ft*
+- [Letter: Manufacturing cuts could harm consumer demand](9557f067-ed2c-40fa-9bd5-b64db3fb078f.md) · *ft*
+- [Letter: Quantum-ready Britain has already seen the light](58ec3419-e760-4645-9804-2fac6a088b2f.md) · *ft*
+- [White House says it fired US health agency chief after her refusal to step down](104ee9d6-25ea-43df-9e11-0870569eb5a3.md) · *ft*
+- [Letter: A Rutlander’s plea for relocating UK parliament](64ab6f55-93a4-4d3c-acef-fdf94e5ff9fc.md) · *ft*
+- [Letter: How 5G networks can ease robotaxis’ journey to profitability](0db82e0e-6be5-449d-9877-a271810561fd.md) · *ft*
+- [Transcript: Donald Trump’s new favourite billionaire](2ff71aab-33a3-4834-8997-968b8fb270ce.md) · *ft*
+- [Taiwan’s Trump problem](25418852-f756-4fcf-b5b6-931004e292ec.md) · *ft*
+- [UK banks brace for losses on loans to broadband challengers](cb9ee386-74dd-4408-9402-99e0ce6a0852.md) · *technology*
+- [Saudi Arabia’s financial hub finally takes shape](60910cab-ff11-40a8-ab4e-c9a3d56c7c71.md) · *ft*
+- [Architect Je Ahn: ‘Retrofit is really about attitude’](f1137a76-ae99-4957-97b6-a9a95f038e0d.md) · *ft*
+- [EA Sports’ Cam Weber: Turning Gen Z gamers into sports fans](b709c635-5041-4fbb-9560-120e3533dc14.md) · *ft*
+- [From widows to CFOs: how women navigate inheriting wealth](749d8fbe-432b-442c-aa1c-67ef91a093de.md) · *ft*
+- [‘Full of bugs’: how the world’s biggest carmakers fell behind in software](d5d5b7fb-30fc-4f32-86d2-7499bcc433b6.md) · *technology*
+- [Why Labour has to woo business all over again](b10315b2-ee14-46b6-a159-3a5ba3bde9ff.md) · *ft*
+- [The perils of vibe coding](5b3d410a-6e02-41ad-9e0a-c2e4d672ca00.md) · *technology*
+- [London’s rush for external CEO hires highlights succession planning concerns](66939615-bc22-4384-b403-81f7761633ee.md) · *ft*
+- [The bullish signs from Japan’s bear panic](edfd2360-4635-4c3a-a6b2-e271ca9e812b.md) · *ft*
+- [How to dodge the tourist traps](81190f8b-0165-4f18-a8f1-4d3d36f0a186.md) · *ft*
+- [The fight for Italian beaches heats up](9ae1e892-7057-4842-b8bb-a1c1f0c9245d.md) · *ft*
+- [How will the IHT rule changes impact me?](7d8fb241-ac28-4044-97f8-756c96054d37.md) · *ft*
+- [Are you team Vodkatini?](e96717d1-10c5-4a5b-8601-9f87c9cb5ec2.md) · *ft*
 - [Rebuilding Ukraine is an opportunity for European companies](1fa70f04-7844-4b5f-8573-eb6a7ca1970e.md) · *lex*
+- [US naval build-up near Venezuela stokes tensions in Latin America](50db68c8-59d2-4a2a-b2c3-7c8c88237763.md) · *ft*
+- [Transcript: Taiwan’s Trump problem](84d6eaee-6510-437d-862d-8cfcf36929f5.md) · *ft*
+- [Meituan shares plunge as China’s delivery price wars escalate](5e3bbee4-364a-4f44-b0b2-64139f4f38c6.md) · *ft*
+- [Rheinmetall opens biggest European ammunition plant as EU rearmament picks up](d36111bb-e85a-4ec7-b19c-078312ea3616.md) · *technology*
 - [FTAV’s further reading](5e2cd1cb-de8e-4e4f-a2eb-3f6e1afd30fe.md) · *alphaville*
+- [Rare earths miner targets US investment to rival Chinese supplies](f088167c-d4bf-43e8-bcc5-d6aff8e33d6d.md) · *markets*
 - [Higher-order headaches lurking in the financial system](748a7552-f76a-4696-a3a9-19239b74d1b2.md) · *alphaville*
+- [EU mission and British Council in Kyiv hit in deadly Russian attack](3485170e-1e26-4f6c-8d2d-ebc03a86ea57.md) · *ft*
+- [Nvidia’s $50bn China opportunity, TSMC dumps China tools](787fe358-eb4d-4363-b020-a79d2759930d.md) · *technology*
+- [Singapore threatens lashes and long jail sentences for illegal vape imports](3d720a0a-3a82-4b3b-9efa-360b7eeeeab7.md) · *ft*
 - [Nvidia’s exuberant valuation is a tomorrow problem](d5fbf8e0-4be2-4f88-a8f6-b285f677a721.md) · *lex*
+- [Keir Starmer launches Downing Street shake-up](407cee53-3485-40a8-a022-6879518b5d5e.md) · *ft*
+- [Advertising group Dentsu explores sale of international business](cc3dbb7b-183e-4577-8593-ea63cacd1bc6.md) · *ft*
+- [Israel launches air strikes and ground raid near Damascus](88e92d8e-cb7a-412e-922e-a5ade9c6cf58.md) · *ft*
+- [Why the vegans lost](866ae54f-bc13-4624-b16c-212366be4d4a.md) · *ft*
+- [Why Intel investors have embraced an interventionist White House](255a841a-0bf6-4e02-8735-bf8944f2522e.md) · *technology*
+- [Emmanuel Macron’s options narrow as his prime minister is on the brink](40713d2b-79ef-48b5-a8ac-60e84bedc8d3.md) · *ft*
+- [Floral artist Ariel Dearie’s guide to Hudson Valley](3c54527b-7495-4b5e-b3f3-760939ef40b3.md) · *ft*
+- [UK renters and poorest households hit hardest by inflation](41a075fa-634a-4c1b-a24a-b871def91a39.md) · *ft*
+- [Why oil and gas M&A is ‘losing steam’](95aac1d8-3396-47ab-8ae8-c6608c67335e.md) · *markets*
+- [Taylor Swift is entering her conservative era](fe68dc9a-2c9b-4bd0-b84e-a1b066e6a91f.md) · *ft*
+- [Donald Trump’s assault on US nuclear watchdog raises safety concerns](f082e338-d4bf-4b5b-882d-09a8795a93ef.md) · *ft*
+- [Lotus plans 550 UK job cuts to secure ‘sustainable future’](3f786c94-fa90-4799-8bfe-cde7d3bfe069.md) · *ft*
+- [AI start-up Lovable receives funding offers at $4bn valuation](a97dd70c-e6ba-41b1-909d-90436a41d5f2.md) · *technology*
+- [AI is opening up nature’s treasure chest](26fe6011-e937-44df-a279-9c1906e57ef2.md) · *technology*
+- [Exxon escalates attacks on EU’s ‘high-regulation’ climate policies](18335e6a-1ffd-4df2-8cd4-e5108da137b1.md) · *markets*
 - [Sports shoe sellers are heading for a stumble](60a224f6-79f2-4b53-903b-770416092713.md) · *lex*
+- [Federal Reserve’s Lisa Cook sues Donald Trump over move to fire her](89f6ff07-5130-4e07-b105-07dda7f599f2.md) · *ft*
+- [Italy balks at US double cheese tariff](cf575182-9897-40d9-a065-0c7f4af7b23c.md) · *ft*
+- [Renewable food is on the horizon](fcb81d63-8dd2-473f-9af7-96b468f4e2d4.md) · *markets*
+- [Measles outbreak warning after UK childhood vaccination rate falls](6a518e00-939b-4436-8444-1b643df1d22c.md) · *ft*
+- [US business investment in second quarter stronger than initially thought](fd2d4b9d-f79e-40c1-9a5d-6a3c6f21419e.md) · *ft*
 - [FTAV Q&A: Claudia Sahm](6835f493-22ac-4564-b570-c46a21c71d28.md) · *alphaville*
+- [Young Mothers film review — poignant teen pregnancy tale from social realist maestros](f481cf7e-3dfb-47fa-b502-9e1f5d7d211c.md) · *ft*
+- [The Thursday Murder Club review — Richard Osman’s grand jamboree of murder and Middle Englishness gets a star-laden adaptation](b7ffdd12-8d7f-4aed-837b-afb9af9af816.md) · *ft*
+- [Caught Stealing film review — Austin Butler is swept up in a breakneck comic crime caper](aca93501-79d8-4146-aafd-a0c8c3b48004.md) · *ft*
+- [Trump is oblivious to Europe’s history](8a146fe4-95a4-4005-87e9-403b4e8bc4e7.md) · *ft*
+- [Good and Evil and Other Stories — Samanta Schweblin channels the uncanny](16fe56e7-d219-4ed7-a63a-ff5a158867f8.md) · *ft*
+- [FT quiz: the week in news](6c32a7bd-59fe-4999-961c-5da53858ecae.md) · *ft*
+- [The knotty problem of business rates](13bfb0e5-1162-42e6-b670-9b41d89c786d.md) · *ft*
 - [China gains from Trump’s alienation of India](fbbef8f7-106f-40b0-8c96-555fa1af4802.md) · *ft-view*
+- [UN votes to end Lebanon peacekeeping mission after US push](3826c830-d102-4e90-8200-9ffadff8a8be.md) · *ft*
+- [Brazil raids cartel’s alleged multibillion-dollar money laundering scheme](950c77e9-f311-4833-b74e-aed42b14e6bf.md) · *ft*
+- [The people’s chip manufacturer](7b38865c-49a6-4c3e-af93-83054dbba06c.md) · *ft*
+- [Lisa Cook, the Federal Reserve governor battling Donald Trump](60e8b3e5-6485-4e62-ae40-200ad32b431e.md) · *ft*
+- [Canada struggles to ease Trump tariffs despite Carney concessions](2c2217d8-d01b-4135-a79e-c92dd8dcd507.md) · *ft*
+- [Federal Reserve’s Christopher Waller says he could back jumbo rate cut if US economy weakens sharply](d8953f37-2bb1-4272-a24e-dbf0a02ee4f0.md) · *ft*
 - [Qantas plots a tricky course between profit and politics](2dcd0410-b386-42cd-8002-f00f4ada969f.md) · *lex*
+- [UK bank shares tumble on fears of tax raid on sector](769a5496-8e53-48a3-a171-3951ee465595.md) · *ft*

@@ -1,15 +1,104 @@
 # 2025-09-17
 
-11 articles · [September 2025](../README.md)
+100 articles · [September 2025](../README.md)
 
+- [Robert Redford, Hollywood icon, dies](b1954a4c-2f08-43ad-8ce6-a315b43501b0.md) · *ft*
+- [EU companies hit by renewed delays to Chinese rare earths licences](3193ddc3-fe9c-4349-8f2b-5cc76cbb48d8.md) · *markets*
+- [Guy Ritchie’s new smoking barrel? English whisky](65a58677-6eff-4b21-b489-29a0e882e417.md) · *ft*
+- [In charts: What Donald Trump’s tariffs mean for India’s economy](6d84550a-59ef-4b74-92b9-8d08b1e57f91.md) · *ft*
+- [Saudi Arabia cracks down on music ‘lounges’ after conservative backlash](2714824e-a68d-41f8-b8ca-06f9e5e8c83f.md) · *ft*
+- [China’s delayed payments fuel UN funding crisis](66a3c1e1-ddb5-473b-a3ef-8559b52d5a85.md) · *ft*
+- [Forget the museum café . . . Lisbon’s latest gallery has its own five-star hotel](dff82cce-8380-446a-bb53-c3d67fa66582.md) · *ft*
+- [Somebody Is Walking on Your Grave — a connoisseur of cemeteries](71a57b61-50c2-4ec9-b6ab-af1fddf843b7.md) · *ft*
+- [Inside the ‘anti-picture postcard’ home renovation of a Suffolk grain shed](61e9636b-1c69-4242-8293-3cb37741342d.md) · *ft*
+- [Curator’s Pick: the hidden meanings in Rashid Johnson’s half-ton Guggenheim mosaic](38a69f44-2f78-476c-aab2-27bd5f9da45f.md) · *ft*
+- [The problem with taxing the rich](43ab44ef-359e-4af8-bded-093be6e56f4d.md) · *ft*
 - [Exxon takes a novel approach to the lazy shareholder problem](cd1e82fb-69df-446f-9c7a-561fc32048ea.md) · *lex*
+- [Fortnum & Mason tea sales suffer as Trump’s trade war hits ‘King’s grocer’](1479686c-7aa5-466b-90b5-47dcefcb4136.md) · *ft*
+- [Forget the ‘special relationship’ — Britain needs to be more transactional](0a855300-7c10-4b23-92b8-68eea3ca92b2.md) · *ft*
+- [Recipe: Why not make your own cold cuts?](a1bc5f29-3c1f-49a9-a686-89b220f4b9ae.md) · *ft*
+- [Trump’s quarterly reporting move is the wrong idea at the wrong time](6c34814c-715b-4e45-915e-bb3a38948bcb.md) · *ft*
+- [Europe turns to Ukrainian tech for ‘drone wall’ against Russia](060875fe-95cc-4cbb-bec9-654422b045fa.md) · *technology*
+- [Should I hire an art adviser?](9d4699eb-4481-468d-b272-f9599031b507.md) · *ft*
+- [Democrats hit out at plan to curb investor lawsuits against US companies](76e29fce-b705-4f86-ada2-dac72e849187.md) · *markets*
+- [Foreign investors in US assets rush for protection against swings in dollar](2a5ddef1-3392-4bd4-8449-d1dd51cc37ec.md) · *markets*
+- [Ben & Jerry’s co-founder quits over Unilever ‘silencing’ of social mission](0e596d0a-b28a-4276-9adb-2093a7bcba95.md) · *ft*
+- [Royal Mint losses widen as collectors cool on commemorative coins](8f5ab2dc-86ea-4639-9217-61ad33e39593.md) · *ft*
+- [US ‘bullying’ countries to drop climate goals, warns Al Gore](64eb6a1f-b0a3-447e-8bbb-21147d670c0d.md) · *ft*
+- [Transcript: Trump shifts power from shareholders to bosses](cca5654e-1c51-4897-950e-833ff3297a8b.md) · *ft*
+- [Transcript: Is there a future for the ‘Amazon of Africa’?](768de1a9-defb-45ce-93c3-08875ffaef72.md) · *ft*
+- [Meet the Ellisons: America’s new Rockefellers](09b1adbb-879b-4ef2-82a9-c8dbb38c67ac.md) · *technology*
+- [China lifts exit ban on Wells Fargo banker](85e683d7-7f2f-43fc-aafd-43930e57bc9a.md) · *ft*
+- [India’s participation in Russian war games mars EU’s partnership pitch](ed02eae7-dee0-40e6-9670-125f76a253d8.md) · *ft*
 - [Why are some non-competes being tightened when finance job turnover has collapsed?](ab62464b-ef61-4b05-bf84-2be4ab9ab275.md) · *alphaville*
 - [FTAV’s further reading](5d27c03f-29c3-4c3f-9ce1-ccd79c0288c8.md) · *alphaville*
 - [The scariest bits of the job market](0a5f44f9-ea13-41fd-b6a1-d1e4765cde10.md) · *unhedged*
+- [Letter: Something to look out for in a job advert](01c8d5c6-853e-481d-8956-b9e3e8da34ac.md) · *ft*
+- [Letter: Any debate on fertility can’t ignore the child-bearers](54c3584e-18c9-42ee-a58b-288d5c822063.md) · *ft*
+- [Letter: Echoes of the financial crisis in the Tricolor story](bf93554a-eece-4ad4-b066-cfe21ca65028.md) · *ft*
+- [Letter: A chance to re-evaluate the US-UK trade deal](1a4fceca-9149-49a7-aac6-2bbe9d23b66e.md) · *ft*
+- [Letter: Lloyd’s cannot shirk its responsibility to battle climate change](0ab2b3c2-0973-4c1a-b6b5-6e274eb09557.md) · *ft*
+- [Security company Verisure plans to raise €3.1bn in Swedish IPO](40d61487-a9c0-4945-92af-97b688394d07.md) · *markets*
+- [UK watchdog to waive some rules for cryptoasset providers](32e622ba-9d02-4ba5-bab0-e82facd4f849.md) · *markets*
+- [Transcript: Private equity’s public reckoning](a7b9886c-a0ec-4e76-bca1-1150bea93d3d.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](026ef5ef-d663-478f-8159-585d4de5a78a.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](07881b11-6919-4e77-bba3-00740eddcbdc.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](12eb1d3b-067e-4f24-b2d1-43bc381edd97.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](1f53c09d-62ab-41cc-be4e-ef62ed013ebb.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](43019b61-3236-41b6-b8f2-4bf958a2e969.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](46e02edc-96c6-44ad-89da-dd35b94c8f9e.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](4d1706e5-9cb3-473e-809a-4c84d60e396b.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](56586e6a-51f7-4455-bdca-0e33b5c214f8.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](57c8c79c-a554-416f-ad9f-fc60ce62d3de.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](6e2477bd-a719-4613-bf2c-bbbca7df80ef.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](a1ef5b2b-d989-4969-8f0c-08de38980170.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](be882026-a113-47aa-8023-7f632a7a4282.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](cb42d813-e72e-4bae-8b22-4496b1347b2e.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](e784f486-fa22-4e17-bbf7-ba55853dc86c.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](e94d2d26-048d-45c3-9c4c-8c672e95290b.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](ed0454df-f220-484f-94c5-3b252fd5edf2.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](f1053e67-1964-443c-bcb2-b52800622779.md) · *ft*
+- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](fa4cb016-7d3c-4ea7-8974-15a34e851ed5.md) · *ft*
+- [PwC UK cuts jobs as revenue growth slows sharply](48468901-2b38-4064-986a-39c35a1f377d.md) · *ft*
+- [China bans tech companies from buying Nvidia’s AI chips](12adf92d-3e34-428a-8d61-c9169511915c.md) · *technology*
+- [Labour’s strategy has been all pain, no gain](6567685b-115f-4ca3-ae94-8bc6cbdae247.md) · *ft*
+- [AI risks widening global wealth gap, WTO warns](2c8b6bae-57b2-4666-b14c-ea74d4ea232a.md) · *technology*
+- [Autumn coats for perfect gentlemen](a0425335-8e47-4c52-82dc-aae6a9ca96ce.md) · *ft*
+- [Brazil’s rightwing succession: the hunt for a new Bolsonaro](572f596a-fac3-4dbf-aade-8c46da20c8ab.md) · *ft*
 - [EU explores using €170bn of Russia’s frozen assets to fund Ukraine](45852606-33e3-4be8-8be8-44ef80b1eaee.md) · *equities*
+- [Surging US power costs defy Donald Trump’s pledge to halve bills](4e19bd8d-096c-48cf-89c0-37d33d025c27.md) · *markets*
+- [Indonesia ponders pro-growth mandate for central bank as economy flags](f1f594d8-6f07-42e0-82c8-24c57e9cc762.md) · *ft*
+- [Will There Ever Be Another You — Patricia Lockwood’s autofictional protagonist returns](9966a9d6-c1e0-4220-b2e5-04b2dd183d96.md) · *ft*
+- [June Leaf at the Grey Art Museum — grace and rage in one thrilling mix](df990f67-e030-4cd8-97bf-0926f053860f.md) · *ft*
+- [BNP Paribas’s Sudan lawsuit is a warning for global banks](a1f70806-39fd-47fd-b55b-37484bd58a15.md) · *ft*
+- [Won’t the British right stand up for sovereignty?](09c93e6b-a6bb-4c20-b079-e489d8d4bd90.md) · *ft*
+- [The US workers escaping for a career overseas](64a3301e-29f8-4d93-a39a-1c8941cd8f4c.md) · *ft*
+- [Nationwide chair attended breakfast with Reform UK](a97d844f-ae29-4e04-9bd5-40a732fe0693.md) · *ft*
+- [Matchroom: The Greatest Showmen review — Barry and Eddie Hearn put on a Succession-worthy performance](3e8e6fcb-631f-4e17-a89b-54223c51f6d6.md) · *ft*
+- [Ex-Labour councillor charged over Westminster ‘honeytrap’ scandal](5e8d86a1-10f9-4a05-ba15-faea31809afb.md) · *technology*
+- [Qatar sovereign fund invests $500mn in Canada’s Ivanhoe Mines](218644e0-3e3d-4caa-8598-8359a8e8f58b.md) · *markets*
+- [There are still too many concerns about the UK’s assisted dying bill](bf895b8d-e15a-4453-8545-2e6968c84bba.md) · *ft*
+- [Top Tories call for probe into dropping of China spying case](7ea77157-6e9f-4dbf-829f-ca056898a9ba.md) · *ft*
 - [Robinhood gives armchair investors a new way to roll the dice](a39d0a2e-950c-4a54-b339-4784f7892720.md) · *equities*
+- [RedBird IMI scraps plans for ITV Studios bid](438165e7-994c-4eff-a722-79bc7fff6900.md) · *ft*
+- [UK warship to be largely built in Spain](ae2dc03c-8018-4303-ad48-87e0781270e8.md) · *ft*
+- [New AI model predicts susceptibility to over 1,000 diseases](598e07ec-954f-49b7-9bc5-ce77f9fff934.md) · *technology*
 - [Britain’s AI productivity revolution may not be telegraphed](f5ff73e5-845b-49e0-b612-f4612fd035a0.md) · *alphaville*
+- [Gucci names latest chief in shake-up under new Kering boss Luca de Meo](c0dc5c17-0ed1-47e8-8751-c0597466115b.md) · *ft*
+- [Three days with America’s rocket chasers](7def87e8-c382-432b-b32c-c7b2ceedf790.md) · *ft*
+- [Scott Bessent’s chief of staff set to move to IMF](12092946-1e30-4b43-807a-a4f8bf8c81ff.md) · *ft*
+- [Deutsche Bank’s asset manager kicks off sale of data centre business](e4155b5d-c71b-4d47-80c0-903060ecc7d1.md) · *markets* (technology)
 - [SEC allows public companies to block investors from class-action lawsuits](5a41852a-8405-44b8-bd43-578d2b718040.md) · *equities*
+- [DeepMind and OpenAI achieve gold at ‘coding Olympics’ in AI milestone](c2f7e7ef-df7b-4b74-a899-1cb12d663ce6.md) · *technology*
 - [Bean counters take the weak pulse of the economy](e0b48ac6-a70d-4671-bce9-3bb79d63edbf.md) · *lex*
 - [Say hello to the ‘Bonk Income Blast ETF’](8bdc2b3d-97a2-40aa-89cf-9826f490e59d.md) · *alphaville*
 - [A Brazilian court decision that bolsters democracy](671577a8-ab27-4ebe-b192-5e8e52b7890e.md) · *ft-view*
+- [US tech groups answer Starmer’s call for AI infrastructure spending](33f57896-09a5-440f-b618-09f41833f39e.md) · *technology*
+- [Federal Reserve cuts rates by quarter point and signals more to come](f1d4522b-331e-45d5-b676-24dc5b8e3c92.md) · *ft*
+- [Federal Reserve delivers regular-sized rate cut with dovish guidance](c6e6f774-d009-4dc3-aaa5-6e11d87f8117.md) · *ft*
+- [Saudi Arabia signs ‘strategic mutual defence’ pact with Pakistan](50a48a5a-a022-411d-803e-bbd804f99563.md) · *ft*
+- [Doubts raised over whether France-UK migrant returns deal is workable](8d6ae370-ea08-47b5-9189-4ee7a0463ed7.md) · *ft*
+- [Novo’s Wegovy pill close to matching injectable version in weight-loss trial](44ceb964-cb6a-44b4-817e-d3c2a26d4ba4.md) · *ft*
+- [FirstFT: Trump ally votes for half-point cut to US interest rates](141a3356-ee28-44d1-875b-c187a7dbeabd.md) · *martin-wolf*
+- [Argentina props up peso as crisis roils President Javier Milei](d22c4708-f05a-47ac-b028-b13d7cba68c9.md) · *markets*
+- [Disney’s ABC pulls Jimmy Kimmel’s show over Charlie Kirk comments](4d59dfa7-3aef-4804-992c-a147e60e38c6.md) · *ft*

@@ -1,15 +1,107 @@
 # 2025-09-23
 
-11 articles · [September 2025](../README.md)
+103 articles · [September 2025](../README.md)
 
+- [Flights disrupted as Heathrow struck by cyber attack](eef3d280-0fa3-4808-aae2-59e5daa83012.md) · *ft*
+- [Donald Trump designates ‘Antifa’ as domestic terrorist organisation](ef46420d-f941-44df-84f3-fa53d8ecd4c2.md) · *ft*
+- [Letter: Missing from the missives on rival constitutions](e802d2af-6143-4dda-9a80-381e274d85c5.md) · *ft*
 - [Nvidia and OpenAI are mostly performing for the algorithm](feb2fcb9-9f21-4129-8fbb-597d3c91d661.md) · *lex*
+- [Letter: Arts should again be at heart of the school week](e648441a-875d-4c94-baf0-31010f24e743.md) · *ft*
+- [Not quite a death knell: India’s tech sector and Donald Trump's new H-1B rules](0c4d9ad0-3eaf-4f36-bbde-106b73b65edb.md) · *ft*
+- [Oracle’s leadership shake-up](78b41c6f-03f7-4f42-b052-dbf7441b54b2.md) · *ft*
+- [Jemima Kelly: why I joined a witches’ coven](73b1aa73-62fb-455b-b74b-30916b1d94e9.md) · *ft*
+- [America’s top companies keep talking about AI — but can’t explain the upsides](e93e56df-dd9b-40c1-b77a-dba1ca01e473.md) · *technology*
+- [Chinese cargo ship docks in Russian-occupied Crimea](93c21290-7d1c-42bd-b36d-ef4eeafa0107.md) · *ft*
+- [Binance co-founder Changpeng Zhao aims to open $10bn portfolio to outside investors](d6f8b57d-05fb-4142-9a2a-db50fdb04f5a.md) · *markets* (technology)
+- [Home economics: the tax roulette of buying a house in Europe](9d5645bf-115c-4cfc-a431-6a3f335417f7.md) · *ft*
+- [Exploring Giudecca, the quieter Venice across the water](58a87a7c-c3c6-4a89-8a4f-bd96e71fb714.md) · *ft*
+- [Modern mews — the architects taking tradition down a new street](caa1ceff-8666-4703-abc9-a3f51e565452.md) · *ft*
+- [Regional US casinos cash in as gamblers shun pricey Vegas trips](03f35279-e9bf-4f89-8b89-b8860723c0b2.md) · *ft*
+- [Why a weak Starmer spells trouble for the Lib Dems](c020ea87-776d-44b7-8fb2-2baace384fbb.md) · *ft*
+- [Can the UN save itself from irrelevance?](ef26562c-4534-473e-abc9-bda24e1f58da.md) · *ft*
 - [BBVA battle for TSB owner presents investors with a prisoner’s dilemma](a8d55dc4-5615-4adf-aaa6-29a3755f171a.md) · *lex*
+- [Slow Horses season 5 review — spry spy series is on peak form and oddly prophetic](fd08287f-a75e-4f01-9b20-193bd42f6672.md) · *ft*
 - [Crypto hoarders turn to share buybacks in push to boost falling stock prices](573be235-56a6-4556-90af-a8eac887dbf9.md) · *equities*
+- [Donald Trump’s H-1B visa turmoil threatens Indians’ American dream](0f84298c-4d27-4f23-80d4-2bce6a4c9282.md) · *ft*
+- [‘We had a stampede’: Irish surge across border for weight-loss jabs](0a055ad4-b764-48f3-bf63-2b8192c0321d.md) · *ft*
+- [Can Burberry get its groove back?](b9695341-32d4-4ee1-ba4d-a0d0c79f84bb.md) · *ft*
+- [TikTok’s next stars: Donald, Rupert and Larry](847128a6-2498-49cc-b78c-c19d0bd0e60e.md) · *ft*
+- [Argentina’s Javier Milei to meet Donald Trump for talks on US financial lifeline](5f2b2c51-b8ed-456d-9135-8d8027f528e3.md) · *markets*
+- [South Korea arrests Unification Church leader over alleged bribes to former first lady](70a8bfd5-473e-4a12-a2bd-a2bc9f18ea7c.md) · *ft*
 - [FTAV’s further reading](36a8ca5c-994d-4b17-b1e0-244e4c25347d.md) · *alphaville*
 - [The hidden cost of China’s vast web of industrial policies](be774b0f-95d3-4ac3-b6a5-efcc592258dd.md) · *alphaville*
 - [Cash allocations are not as high as they look](b4a31b77-5bf1-45a3-8b46-8b2b8615f685.md) · *unhedged*
+- [Denmark does not rule out Russian involvement in drone ‘attack’](531764c7-8a30-44a4-ba57-fae6063007a6.md) · *technology*
+- [Reform’s unprecedented plans to redefine belonging and citizenship](0e29224f-9d06-4315-a89f-e334ffbc6d39.md) · *ft*
+- [US lawmakers urge greater military dialogue on rare China visit](ed2882c0-21c1-423a-ae86-e7e780f7242d.md) · *ft*
+- [Federal Reserve has room for three more rate cuts as US growth slows, says OECD](d264df16-58ce-43da-8fff-d70e6584b9a1.md) · *ft*
+- [B&Q owner Kingfisher confounds short sellers with strong sales growth](15cd70eb-c0dd-44e4-b625-d35a5b25306b.md) · *ft*
+- [Five new books on great filmmakers](f83d661b-af22-48c6-8f2a-06c180abce77.md) · *ft*
+- [Everything we saw at London Fashion Week](f723df0b-7adf-4182-bd9b-b2a26eddb69e.md) · *ft*
+- [UK resists union calls to help Jaguar Land Rover’s supply chain](4982ac5b-2cd9-4c62-81a0-e8a44ad2c504.md) · *technology*
+- [Dovish Federal Reserve moves could make a frothy US market frothier](e2be357f-2cbc-4c08-a761-9578cdd3e0a6.md) · *ft*
+- [Russian fuel exports drop as Ukraine intensifies its strikes on oil refineries](8f8caa82-0792-4d4e-b350-c484e024d725.md) · *markets* (technology)
+- [America’s accelerating exit from itself](a2840f43-cbd3-4c3e-89fc-36f25a7da97b.md) · *ft*
+- [Noel Clarke ordered to pay Guardian at least £3mn over failed libel claim](e3d7b7e3-508e-4f13-b393-558fb0795404.md) · *ft*
+- [UBS whittles €4.5bn French tax evasion penalty down to €835mn](6cdbd394-8168-41b4-a61e-e22154197ae9.md) · *ft*
+- [False War by Carlos Manuel Álvarez — a meditation on migration](735635b0-f5fe-422e-b5d1-54e5372ed882.md) · *ft*
 - [How bad could private credit default rates get?](c0a80240-684d-42ab-8662-eccde3bdf094.md) · *alphaville*
+- [US floats ‘large and forceful’ financial intervention to support Argentina](dd857190-73e9-44d3-944c-35f9840e3fca.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](051071f0-5192-4851-a5eb-84b6b65dd14a.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](2960a8d5-0d0d-4486-926d-e20cbfed3d84.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](2d493d09-aa60-4b3e-a543-be690a113c4c.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](2d774f38-0cb1-4305-8737-33878722525d.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](3107d9c9-7dac-4196-906c-6871f1709f87.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](361e11e6-b657-49b8-bfb6-609fb920c2eb.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](383b5a13-182f-4974-b15a-4ffac5d0e677.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](46e0eae8-93c7-4b71-be90-b0e287b371c8.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](4fa7003d-9963-425f-be54-de7aaf2dd266.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](59f25b3c-f3c4-463a-8a0e-000a1b7634b1.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](6798ef04-96b4-4b39-a045-d36f6289cade.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](6b6c2d00-a70b-4de8-a266-631bd1546592.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](6db4d691-372b-41fb-827d-ba768ca1032b.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](6e430f68-42c8-4312-afdb-29c69cc11d71.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](6eb42c4b-f0b8-49a0-b316-8fbaceefaea4.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](755aac7e-18dd-4a43-b0c4-d6dd04f0e62b.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](822a84eb-56a8-405f-bb6c-a40b1b1bf5a8.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](9574d226-e3c5-4a29-90a2-b8ec646113e7.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](9c522c62-08aa-4dcd-8b02-8ec9ac826ede.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](a943c6f1-a5a8-4258-b788-129b27b30d22.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](b11453a9-9c5e-491f-a013-db508d3bcd66.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](b6d96b0d-fa85-415e-ae83-0c53e4cb4ede.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](bede82ac-298d-4e83-9ebc-cd54aff69411.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](c281e373-cda5-4714-a06c-0555fc06f405.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](d2ce30a5-be84-48a5-8535-ae57a546cfc9.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](dee53e1b-f284-4002-be7a-2215372cb8e5.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](e1538aee-437c-47fa-b4ba-f62b57492064.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](e3e6d70f-ee61-4159-b369-d37aa5ae911b.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](e835a657-75c8-4893-8ca8-3873827335fa.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](f8607585-d1bd-4ee2-9139-a27d669d9ed5.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](fffb0121-a637-40d1-9a27-baa03aa3d745.md) · *ft*
+- [Don’t let Farage turn UK into Trump’s America, Davey tells Lib Dems](d766f04c-3a40-4dbe-9731-e05320ff1801.md) · *ft*
 - [Morningstar is feeling CRSPy](985e4d9b-f3bf-41f5-a97e-6843e48c029e.md) · *alphaville*
+- [Economic dynamism is the victim in Trump’s second term](fd490a15-d283-4955-9b46-597ab0730410.md) · *ft*
+- [Dovish Federal Reserve likely to reach neutral in 2026](a73542e7-07f2-4f28-8b28-88e9d65d8064.md) · *ft*
+- [Senior Labour fixer to stand down in latest departure from Starmer’s team](8a74be28-f665-48f2-9a18-01974a9960e6.md) · *ft*
+- [Bank of England’s balance sheet move risks worsening gilt turbulence, warns official](e094f589-1f18-4d43-b99f-9425ca6fb3e2.md) · *markets*
+- [Nigeria cuts interest rates for first time in five years](208f71b3-b6bb-472b-bccb-62529ef9ff35.md) · *markets*
+- [Breaking the Code fails to crack the character of Alan Turing — review](e795af75-a658-4c7a-899c-0e54ab37daa2.md) · *ft*
+- [Baby Steps review — absurdist walking simulator game is a moving and funny odyssey](dbe5b8ea-8177-46e7-834b-83ba1cee0f8f.md) · *ft*
+- [Malik Acid, the cocktail makers of the moment](6a4b5260-2f8e-4df0-98e3-87e1636ece29.md) · *ft*
 - [Bitcoin treasuries play havoc with merger maths](74a88f71-7f8c-45bd-a532-d092029814ce.md) · *lex*
 - [Nvidia’s $100bn deal with OpenAI: an Alphaville FAQ](7f1426ab-9f70-44e0-bb06-d83df348b64b.md) · *alphaville*
+- [Federal Reserve’s Jay Powell signals further US interest rate cuts are not guaranteed](6f7e5346-bb1b-4b60-9dfe-34a65c151e34.md) · *ft*
+- [Eli Lilly boss brands UK ‘worst country in Europe’ for cheap drug prices](a271edb1-08c1-4202-98bc-4485a0339926.md) · *ft*
+- [Autism has no easy answers](72fa4324-1ecb-48f2-b01f-3bf7c8c45483.md) · *ft*
+- [Poland restores China’s main overland trade route to Europe](2ea0aaac-16c8-4754-8266-2e296b6bf853.md) · *ft*
 - [Trump’s self-defeating move on skilled worker visas](6f3859e7-9e45-468c-b15d-e865850fa713.md) · *ft-view*
+- [Booker Prize 2025 — established Gen-X novelists dominate the shortlist](e73fcce0-4bed-4160-9ec9-9470451c5ad7.md) · *ft*
+- [Hedging the dollar](5666fd63-ccd7-41ee-aef8-2753165b953e.md) · *markets*
+- [Iran rules out negotiations with the US on its nuclear programme](8f168492-574e-47cc-acd1-c7979ba663ab.md) · *ft*
+- [OpenAI expands Stargate AI project with five US sites](9b6c7db8-9a14-4261-9c18-38ec84d869a0.md) · *technology*
+- [Inside Disney’s decision to bring back Jimmy Kimmel](0b6390d3-818d-40f2-9d3a-2fbf36d65f45.md) · *ft*
+- [FirstFT: Jimmy Kimmel hits out at ‘anti-American’ threats to free speech](7cb3c523-11ee-47df-8bc8-658190a09227.md) · *ft*
+- [Starmer’s Number 10 media operation undergoes fresh shake-up](2523e874-ff10-45bb-939b-94fca35faf2f.md) · *ft*
+- [FT Crossword: Number 18,169](d5be87e5-792f-4525-8a55-a7b906c5eccf.md) · *ft*
+- [Tether targets $500bn valuation with $20bn private funding round](0739f8fc-4cfc-48e5-910b-f5375fafce8e.md) · *markets* (technology)
+- [Windmills in Scotland and green ‘cons’: Trump’s UN rant for the ages](5e3f79d3-19fd-41b4-a369-4cf1c5c1a132.md) · *ft*

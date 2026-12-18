@@ -1,6 +1,6 @@
 # 2025-05-02
 
-187 articles · [May 2025](../README.md)
+192 articles · [May 2025](../README.md)
 
 - [Letter: Fear and faith in high office can be a big deal](1205ab64-baf1-48e0-bdac-f054fab1c288.md) · *ft*
 - [Letter: Clouded thinking on business class passengers](f7b2eae3-faf6-4a6c-9be1-2b7553934717.md) · *ft*
@@ -12,6 +12,7 @@
 - [Letter: British managers must stop kicking the can down the road](f70e94ae-d04d-494b-99c8-6ce54636f929.md) · *ft*
 - [US and Ukraine sign minerals deal](59bc5eee-53c7-4b5d-97db-df7dff6bf2f7.md) · *ft*
 - [Trump tariffs cut deep into India’s diamond industry](3d1d1c8c-8b5f-42b5-9b36-e3cb9ab67f0b.md) · *ft*
+- [US calls out India on patents](ac0dcdf8-8ef3-494c-a6c2-5c80e9273d59.md) · *martin-wolf*
 - [Judge allows Elon Musk’s lawsuit against OpenAI to move forward](a57fc9e7-d4b8-4a14-aa5d-331fd7935f89.md) · *technology*
 - [Nigel Farage’s Reform UK hammers Tories and Labour in local election rout](9b498cb3-b6ea-457c-9c48-3fa1ca0af030.md) · *ft*
 - [Australia’s voters go to the polls](ee760d1c-e21d-4523-8283-549bbac3925e.md) · *ft*
@@ -92,6 +93,7 @@
 - [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](b4e439df-52a5-4fa5-83f6-0cd303769269.md) · *ft*
 - [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](bcf7a82e-3ef9-47a9-b714-d8647f7099fe.md) · *ft*
 - [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](bff0bba3-c70d-4d99-8f77-57700efbe84e.md) · *ft*
+- [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](c346792e-37a0-4801-baa8-9aef4d579b13.md) · *ft*
 - [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](c395d89e-bae2-4a4f-bd79-f75c32ec2f36.md) · *ft*
 - [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](cdcbc49f-de27-4a23-853a-1dab51dbbeb8.md) · *ft*
 - [UK local elections, as they happened: big wins for Reform UK; Lib Dems other big winners; Greens advance to Labour’s left](d0448477-8d11-4c44-922d-d340524b77ae.md) · *ft*
@@ -127,8 +129,10 @@
 - [Apollo ramps up debt investing amid ‘liberation day’ market turmoil](2e0d261b-19f5-4cdd-9a1e-3a008a9393a7.md) · *markets*
 - [Russell Brand appears in court charged with rape and sexual assault](e747f372-c2b6-4ac1-b5fb-b4c322a5551e.md) · *ft*
 - [Word Circle Number 56](58fff411-df44-4e69-aea7-1b0547c9b9c4.md) · *ft*
+- [Mini Crossword Number 56](2fc82c46-fe7d-4e4f-ad1d-fa9f4a007e14.md) · *ft*
 - [‘Challenging economic times are good times for Ikea’: the Swedish giant sweeps into town](2417ccf4-7663-43b1-b64e-1f08db07ef01.md) · *ft*
 - [‘Ukrainians are resilient — we believe in our culture’: the Kyiv gallery that became a bomb shelter](43f07e9f-2d1f-4080-be19-172546044d72.md) · *ft*
+- [Will AI be the hero or villain of gaming?](7cd6e16e-c506-4df0-b57d-f2f5634c6c62.md) · *technology*
 - [Royal Opera’s new Die Walküre deftly untangles Wagner’s epic — review](a5770587-20e6-4335-9a0e-eccea7663cba.md) · *ft*
 - [Binary Puzzle Number 56](48603a44-4c55-40ab-afe2-8425b5f24767.md) · *ft*
 - [Americans want to move to Europe — but just how easy is it?](7cc645c7-1081-4d90-9400-9e7b70770f41.md) · *ft*
@@ -186,6 +190,7 @@
 - [UK military prevented from flying drones over soldiers’ heads](d4580725-fa69-44f3-87e9-fe33741ad35c.md) · *technology*
 - [US lawmakers urge SEC to delist Alibaba and Chinese companies](8d87d093-3fad-4ee0-af16-2f1e835ef286.md) · *markets* (technology)
 - [Transcript: Local elections special — end of the two-party duopoly?](02a06002-d769-478f-8ac9-6c2fb0dd4640.md) · *ft*
+- [FT Jumbo Crossword: Number 18,043](f2a4e953-a1ff-4739-93a6-7ac49d312a23.md) · *ft*
 - [FT Crossword: Number 18,044](8c184aa5-890b-48a4-956c-0858437b5024.md) · *ft*
 - [Citi del Sol: How the party ended for Wall Street bank’s Málaga experiment](611d9612-48f1-4286-935f-63ce5d758cdd.md) · *ft*
 - [FT Crossword: Polymath number 1,333](459875f4-58a4-4b49-ad95-d8a5053e0784.md) · *ft*

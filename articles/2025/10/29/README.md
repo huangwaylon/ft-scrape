@@ -1,21 +1,47 @@
 # 2025-10-29
 
-17 articles · [October 2025](../README.md)
+43 articles · [October 2025](../README.md)
 
+- [Rachel Reeves faces £20bn budget black hole](84f7bf87-bede-4bfc-a613-783a7fcb70af.md) · *ft*
+- [Hedge funds invoke antitrust laws in new frontier of distressed debt wars](a674a1cd-946b-4c1e-998a-5e6da6673598.md) · *markets*
 - [Thermo Fisher strikes up to $9.4bn takeover of drug trial software maker Clario](2d12fd44-dd56-4c77-a9b8-ca20c277bb66.md) · *technology*
+- [Bangladesh tycoon files arbitration claim over ‘hundreds of millions’ lost](6ebba665-82ce-4ee1-8518-1773af98988d.md) · *ft*
 - [Nvidia supplier SK Hynix has already sold next year’s chips on AI boom](64e7dfb0-b32c-417e-b411-efc9098e1e3a.md) · *technology*
+- [Donald Trump says he will cut fentanyl tariffs imposed on China](3b788e7f-8a90-41fd-9cf5-8dcff8de74d0.md) · *ft*
+- [$12bn of debt: How First Brands Group collapsed](165fecb3-61f0-4783-bb88-9a472f1b3158.md) · *markets*
+- [Wine-tastings and white-sand beaches on Australia’s ‘most luxurious walk’](9f5786e6-265c-48f3-baca-401216e857c5.md) · *ft*
+- [I fear for my bling on the mean streets of London](28579747-5fe8-496b-a71e-56a5a6ba98b9.md) · *ft*
 - [German start-ups set for deal on kamikaze drones alongside Rheinmetall](6945a079-e97d-4f28-b0b1-918f4fd8ee13.md) · *technology*
 - [Revenge against the banking nerds is near](0b7f6551-3662-404a-820e-df0995c16575.md) · *technology*
+- [Citi probe did not interview women who complained about executive’s conduct](be4ab80a-40f8-4cb2-81a3-cde101b5fa7a.md) · *ft*
 - [If fraud is like cockroaches, beware the next infestation](8006b8b4-bc06-4504-bdc9-eb6f7c0e2688.md) · *lex*
 - [It’s a junk rally](67fbf464-497b-4a79-9d45-fc64046f6c7d.md) · *unhedged*
 - [Is it really a bubble?](e65579d3-f513-44f4-91e0-246fefe66e4c.md) · *alphaville*
 - [FTAV’s further reading](663980d8-fcb2-4a59-96b5-bf64b84e2fc6.md) · *alphaville*
+- [Down Cemetery Road TV review — Emma Thompson plays a sharp-tongued detective in sprawling thriller](3f816367-532a-4ef2-a207-116e4f496c19.md) · *ft*
+- [Next upgrades profit forecast as UK shoppers defy gloom](6dea481c-a083-43d1-81bb-065dc8816069.md) · *ft*
+- [Copper hits record high on supply fears](a174f908-5157-43ca-ac80-bd3678b87ce3.md) · *markets*
+- [Letter: Consumer scandals — expect to see more of them](3e838cae-1a08-4ee2-8ddb-d4d18acbc9b2.md) · *ft*
+- [Letter: An analysis of Britain’s trade success with Asean](09ad1e3f-f0f9-41cb-8acb-38577d8a4116.md) · *ft*
+- [US shutdown clouds economic outlook](5779b5cd-167c-4adb-9f89-1d08f13956ce.md) · *ft*
+- [Israel says it will resume Gaza ceasefire after IDF strikes kill more than 100](2a409cee-562f-4879-9de5-d7c111b96804.md) · *ft*
 - [OpenAI’s chief Sam Altman gets a licence to play the field](32e86970-321e-4489-9d88-6581a465d98f.md) · *lex*
 - [Nvidia becomes world’s first $5tn company](62933c70-261c-4b7a-a045-3f9f9cceccd7.md) · *technology*
 - [Pre-emptive bank bailouts for fun and profit](97c2ba4c-6d35-431d-a85e-af468e066e23.md) · *alphaville*
+- [Boeing takes $5bn hit on delays to new 777X jet](b9227b35-533f-4a18-82e4-d603c296e38f.md) · *ft*
+- [Composer Julius Eastman’s questing spirit is showcased at the Barbican — review](2272ee0e-539c-4318-8884-d7789a4fd8a0.md) · *ft*
 - [AI start-up Character.ai bans teens from talking to chatbots](64065ad7-2f41-44b2-b58c-f5c122f5b923.md) · *technology*
+- [Look Closer: How to Get More out of Reading — a hitchhiker’s guide to a galaxy of words](c0846a73-4738-466a-a9a6-e302883283bc.md) · *ft*
+- [UK’s second city urged to justify ‘avalanche’ of cuts after bankruptcy](9045a43e-d2e4-43cc-b353-75fa9bf56248.md) · *ft*
+- [EU to probe sale of Anglo’s nickel business to China-backed MMG](2aca3f8b-6cd7-4386-8c23-3aaf4f4eea15.md) · *markets*
 - [There are still spaces left at our NYC pub quiz on 11 November. Did we mention the prizes?](90e9180e-215b-4a4f-9ec6-8e758773f5dc.md) · *alphaville*
 - [Germany’s fading economic opportunity](6fa19aff-503d-4fd8-a5dc-cafc06aa23ff.md) · *ft-view*
 - [Frank Bisignano’s increasingly great escape](075e268d-1ec9-47e0-bd78-dec2d9f95004.md) · *alphaville*
 - [Fiserv’s Argentine adventure results in tears](148bceaa-eaa3-4ffc-8278-da784cbec595.md) · *lex*
+- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](2850f26b-99ef-4127-a1d5-5f7e95f241f8.md) · *ft*
 - [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](32615d88-91a9-4fa8-8ad8-e6abb8e83397.md) · *technology*
+- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](58f960df-3b6e-4553-b758-231df5e2c551.md) · *ft*
+- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](955571d9-b144-4570-9ce1-5173cc96e735.md) · *ft*
+- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](b3dc33b4-15a3-4dd3-95be-944e4944ba81.md) · *ft*
+- [FT Crossword: Number 18,200](6bf9650c-cbbe-4321-bc86-1bed33df2b63.md) · *ft*
+- [The Line of Beauty theatre review — a captivating portrait of Thatcher’s Britain](0f8932d4-d32f-472d-880a-9d7446e7d495.md) · *ft*

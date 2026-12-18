@@ -1,6 +1,6 @@
 # 2025-05-20
 
-103 articles · [May 2025](../README.md)
+106 articles · [May 2025](../README.md)
 
 - [Baiont’s Feng Ji: Quant managers who don’t adopt AI will be eliminated by the market](8eada27c-fa22-4406-9e2b-5034b92642fb.md) · *markets* (technology)
 - [UK negotiates new post-Brexit reset deal](529be41c-832f-43dc-9d53-10fb51259108.md) · *ft*
@@ -11,6 +11,7 @@
 - [Letter: Britain risks skills own goal](b06d943a-342d-4ce1-89fb-c58083dfed32.md) · *ft*
 - [Letter: Simply expressing disapproval of Israel is not sufficient](1777d95b-61b3-486d-88dd-f75d9da5d4d9.md) · *ft*
 - [Chinese battery maker CATL surges 16% in biggest listing of 2025](cdbc7899-f1a1-4b39-ad7b-a508a6ab3d65.md) · *equities*
+- [What will life after the House of Lords look like for Britain’s aristocrats?](3ef2d2d2-7c98-4b8a-8ddd-c2a0d04d5552.md) · *ft*
 - [Business school teaching case study: who pays for cutting carbon out of making cement?](6aa51978-a5c0-47b2-b0d0-823e77255c29.md) · *ft*
 - [A warning shot to the Treasuries market](b1e06b77-da37-4811-963b-9958ae19c6fa.md) · *markets*
 - [Transcript: How should central banks respond to US tariffs?](0c09a1b0-e33b-49f2-940a-54ecd617a689.md) · *martin-wolf*
@@ -41,6 +42,7 @@
 - [FTAV’s further reading](7aa4cfa5-97fe-45d3-92fa-e9f78202b30f.md) · *alphaville*
 - [Second man charged over fire at Keir Starmer’s London home](ecf8cc5f-16c5-4fb8-925c-c850cbb681aa.md) · *ft*
 - [China’s Xi Jinping steps up calls for industrial self-sufficiency amid trade war](7485a549-4648-4c1b-885a-07b9616cf589.md) · *ft*
+- [Labour’s small wins fail to ease tight fiscal spot](44910e71-cc63-4d6e-8931-6447b9e74aea.md) · *ft*
 - [UK and EU ratchet up pressure on Israel over Gaza offensive](0dc7feeb-0136-4229-8154-442daeb973fe.md) · *ft*
 - [Bank of England is cutting rates too quickly, warns its chief economist](a236c84c-e09e-4bc2-9799-d60f797bf14b.md) · *ft*
 - [Japan’s long-term borrowing costs hit record high on demand fears](791cbe4c-2ab5-46e3-9a23-492e86edebcb.md) · *markets*
@@ -95,6 +97,7 @@
 - [Vladimir Putin’s manipulation of Donald Trump](b8b26d2e-bbe6-43fd-ad3b-a49641b9150a.md) · *ft-view*
 - [UK services trade data ‘of limited value’ says statistics regulator](fcc0db9f-8118-4130-965a-9a9530545733.md) · *ft*
 - [Google offers ‘AI mode’ in ‘total reimagining of search’](b9d13cc7-f0f0-4d0d-9dfd-7d387ac2cdf9.md) · *technology*
+- [Mexican officials assassinated in rare attack in capital](61faf5a8-a341-4edb-ad9a-4666c5e36a0e.md) · *ft*
 - [Rubio says US may impose sanctions on Russia if no progress on peace deal](1da72c5f-cce5-4b81-b167-4410d5be7ab1.md) · *ft*
 - [Funder of landmark Mastercard case hits out at court over ‘unreasonable’ return](107bbb74-139b-474b-8d09-e5ab765389a2.md) · *ft*
 - [Julius Baer hit by $157mn loan loss in latest blow to turnaround efforts](f9ac293e-5723-4e32-8292-6b2e2d9dc607.md) · *ft*

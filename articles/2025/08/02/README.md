@@ -1,16 +1,51 @@
 # 2025-08-02
 
-12 articles · [August 2025](../README.md)
+47 articles · [August 2025](../README.md)
 
+- [Transcript: Gaza crisis puts Trump at a crossroads](9303d327-c836-4188-bca9-d83880d05708.md) · *ft*
+- [Swamp Notes: Trump’s case against Fed chair Powell](79bca8f8-7aa2-4947-a728-f13d8269f250.md) · *ft*
+- [Gaza crisis puts Trump at a crossroads](e7f93390-3bcb-4573-87dd-05d3c916ffef.md) · *ft*
+- [The most elegant cure-all for festival season – Jay Rayner reviews Ardfern in Edinburgh](7e521a54-39a8-456c-b3cd-32b5a9074594.md) · *ft*
+- [The mission to save Bangladesh’s modern masters](bd6b3c16-8e95-40e1-b4c6-403accc2ac15.md) · *ft*
 - [Why we can ditch the summer holiday wardrobe](7e6b6f2b-2a3b-4069-9901-48ca7f88dcb9.md) · *ft*
+- [The top opera house that’s raising eyebrows in Germany](9d462c7e-6188-4444-bc93-ce549eef8001.md) · *ft*
+- [Prenups: is it time we changed the law?](83282d74-b093-48ac-affe-277fc6b7e0e6.md) · *ft*
 - [New Covent Garden Soup founder: ‘I have never taken out a pension plan’](8332c241-b151-4ef8-beab-421fb55713ef.md) · *ft*
+- [Chocolate cartels: the rise of cocoa smuggling](e0b7f437-0e3d-4e68-a2cd-d03affb72400.md) · *markets*
+- [For sale – Pauline Karpidas’s surrealist wonders](b3a18701-61db-4e67-86d6-84b1d7172341.md) · *ft*
+- [Would you take a punt on buying a sports team?](4ef62236-9ce6-4d96-8fae-e0bfa05dc701.md) · *ft*
+- [Reading Moby-Dick in a gale with the extreme book club](d7faedb4-b6c8-4070-ac88-2991ca92fa13.md) · *ft*
+- [Joe Farnsworth balances form and freedom on The Big Room — album review](359b1f03-9a51-481b-b80d-866392bacb6b.md) · *ft*
+- [La Petite Bande’s Vivaldi: The Four Seasons, album review — light, lively and expressive](96ab9968-7513-4898-969f-9c988dd5ccdd.md) · *ft*
 - [Less daily bread could boost bakers’ health](a45fa2c8-569a-4262-9186-1de073472079.md) · *lex*
 - [Colonel Tom Parker manipulated and exploited Elvis Presley. Or did he?](102540f0-43d7-4f5a-86bc-3043aa6fd35b.md) · *ft*
+- [Can you handle the truth about Florentine food?](71cfb7a1-3f9d-402e-994e-27081f799944.md) · *ft*
+- [Ballet superstar Roberto Bolle: ‘At 50, I am much stronger than when I started’](87ae3a92-b213-4ca0-be47-4d38437f3839.md) · *ft*
+- [It’s never too late to find your vocation](2c75b00c-468d-4027-b60b-2b5bbdcb1bb0.md) · *ft*
 - [What’s a full-bodied Chardonnay lover to do?](b01b7b4b-fbd2-4d9a-8adc-67bf4280e56f.md) · *ft*
 - [The art of charisma](2a5e23fc-ca9b-43fb-befa-e56b92e2bd62.md) · *ft*
+- [Will AI put fiction writers out of work?](7ce8a0c4-f806-44e4-96f5-8cae8772c97c.md) · *technology*
+- [Games special: Killer grids](dee6ef2f-78eb-447f-b141-458838928476.md) · *ft*
 - [Games special: Super summer quiz](204f76bc-acf2-4ca8-8932-4df620758fa2.md) · *ft*
+- [Games special: Summer quiz — solutions](5c9685a2-a7e2-42df-a029-8e3e30493244.md) · *ft*
+- [Games special: Where in the World?](8bc1f036-8994-413a-bffd-49360c78cdd3.md) · *ft*
+- [Games special: Killer grids — solutions](d88d7a95-7266-4a24-9c1c-73c3d20c5dae.md) · *ft*
+- [Games special: Where in the World? — solutions](7fa4c0ed-2439-472f-9fe3-618e494b6a9f.md) · *ft*
+- [Games special: Lasers & Feelings](e8db1d37-effd-4a91-b9dd-87db3f17c3fb.md) · *ft*
+- [The curse of ‘Disco Elysium’, the greatest RPG ever made](5ae5bf4f-4c05-4286-8133-5b812309d636.md) · *ft*
+- [Sizewell C costs could hit £100bn including financing, modelling shows](5f54592e-50ba-4a1e-8219-7a4eb01f74ed.md) · *ft*
+- [Luxury’s problem? The price isn’t right](53ceaf85-5390-44b7-875a-50b2e418626a.md) · *ft*
+- [The logic behind the deregulation push by Rachel Reeves is flawed](3464c5d5-f0dc-4127-aa2f-396d9b659c38.md) · *markets*
+- [US-India relations fray over Donald Trump’s tariff invective and Russian oil](efe7ee2c-6e64-4568-9ce3-b5524e0a2d60.md) · *ft*
 - [Repairs have become a luxury](2d9fd5de-c5e0-48f7-bba6-66454ea08176.md) · *ft*
+- [How to travel](ae422a9c-39a1-4bf7-b856-45c753380271.md) · *ft*
 - [Is the stock market stupid?](c33280e6-752d-47ca-b856-493554551093.md) · *equities*
 - [Asylum hotel protests spread to prestige London postcodes](4dd25833-d84c-4276-958f-c2d2effdf89e.md) · *ft*
 - [Health is an economic trump card](2afc3b84-4702-416b-bcc3-64ef92e5528f.md) · *ft*
+- [Games special: puzzles, quizzes and brain teasers](080c10ea-a35c-4175-ad49-2560a69666b0.md) · *ft*
+- [The NBA plots a European revolution](db39fdfc-68cf-4197-8db4-c50afaa41beb.md) · *ft*
+- [HTSI editor’s letter: serving Carlos Alcaraz](4b171373-2c0e-4343-b375-d8d9f331b001.md) · *ft*
+- [Hamas shows starved Israeli hostages alongside emaciated Palestinian babies](7c836239-4e79-4cd3-a0ad-bf48f08c4230.md) · *ft*
+- [Dollar rebound fizzles after jobs data disappoints](d72a853b-7560-4cea-9553-77e9d7c02c04.md) · *markets*
 - [Berkshire Hathaway earnings take $3.8bn hit from Kraft Heinz stake writedown](d9277236-1c6e-4fef-8093-f8b809d1e10e.md) · *equities*
+- [Sunday Number 104: World Puzzle](4c0d2a66-01a5-4b15-906e-7956ac49e536.md) · *ft*

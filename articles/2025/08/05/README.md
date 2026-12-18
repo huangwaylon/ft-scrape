@@ -1,38 +1,92 @@
 # 2025-08-05
 
-34 articles · [August 2025](../README.md)
+88 articles · [August 2025](../README.md)
 
+- [Correction: Stellantis production figures](a6a43b72-b146-41fe-ac53-518a4a0086dd.md) · *ft*
+- [Trump fires BLS commissioner, claims jobs numbers were rigged](63c5ed78-cf4d-47fe-88e1-3d58dc75e87c.md) · *ft*
+- [Australia picks Mitsubishi over German rival Thyssenkrupp for $6.5bn defence deal](610d7b43-ad55-4acd-904c-b22ca254995a.md) · *ft*
+- [India’s Tata Motors bets big on Europe with $4.36bn Iveco purchase](dc7e358d-3e9f-4d45-a54f-7b3278693392.md) · *ft*
+- [Brazil’s supreme court orders house arrest of Jair Bolsonaro](ae37def3-7f15-46d4-8e8d-b3246ad079b4.md) · *ft*
+- [Australia wants its port back](df968a44-35a3-4418-b329-86057ebf9582.md) · *ft*
+- [Sandoz targets 70% price cut for weight-loss drugs in Canada](e1da2702-e904-4c52-b7de-9525f0639f18.md) · *ft*
+- [The lino of beauty: the ultimate kitsch comeback](cdc02046-67dc-4c8b-8ed1-bc2da2046003.md) · *ft*
 - [Weak business investment threatens global growth, warns OECD](67a6d06d-0ecf-4a8b-98d8-1b1254e49035.md) · *ft*
 - [How Donald Trump’s spending bill will boost Silicon Valley’s defence companies](1180de73-a5ab-42d5-8624-6ebc01db2d2c.md) · *technology*
+- [The Fed’s dual mandate needs a rethink](c5295ad3-7eff-4c57-9877-596b5803769f.md) · *ft*
 - [Donald Trump’s Alaska LNG ambitions fall flat with Asian allies despite tariff pressure](2f7d0abe-75d6-4f8d-a76c-7bb42f4650eb.md) · *markets*
 - [How sustainable fashion specialists shop for clothes](afd5cdd1-006a-4c24-91ef-ba1a0435ee14.md) · *ft*
 - [Obsessed with: sgroppino — Venice’s perfectly refreshing off-menu delight](68b135cd-72d4-47c0-86fd-fccbe872d91f.md) · *ft*
+- [The covert trip by Iranian nuclear experts to Russia](00f6f94c-d584-430c-b6d7-cc85933fc3e6.md) · *ft*
+- [Russia moves to contain concern over banks’ bad loan exposure](5d505580-48d0-4a23-8e7b-22c48173b9eb.md) · *ft*
+- [Tesla supplier Panasonic spurns solid-state batteries as ‘niche’](6ea8708c-ad6f-4aad-a7f9-9baa3d5f7051.md) · *ft*
+- [When anti-corruption campaigns become corrupted](3faeefa0-e27b-4765-ac43-b8ab336669ac.md) · *ft*
+- [Visa in talks to move European headquarters to Canary Wharf](a40983af-09da-40da-92a7-750f095124a4.md) · *ft*
 - [Deutsche Bank chief approved controversial trade he was later asked to probe](d99df2de-e4d2-4f15-b630-cdcc50872a8b.md) · *ft*
+- [Milei struggles to unlock global capital markets for Argentina](3805d265-752a-4f8a-b25c-dde34d8b3eb0.md) · *markets*
+- [Could you pull off a pillbox hat?](57d1648d-a897-4cab-a770-7cf521dea20f.md) · *ft*
 - [Aberdeen is trapped between Starmer and Trump](ca4b837a-8c1a-4461-a511-b07a3dfef7ef.md) · *markets*
+- [Platonic season 2 review — Seth Rogen and Rose Byrne light up laid-back mid-life comedy](8e10fe8a-2b9c-4de2-a5ae-db549323302a.md) · *ft*
+- [Death Stranding 2 game review: this blockbuster sequel is bigger, better — and weirder](80cb4131-bf4d-4562-8313-0c181c617750.md) · *ft*
+- [South Africa reels from Trump tariffs as neighbours cut softer deals](7fc9a9a9-bdcb-498f-872f-0b3e7d82a88f.md) · *ft*
 - [Why the owner of London’s stock exchange needs a new name](c731ed97-73d5-4c55-9bd9-9d963665d790.md) · *equities*
+- [Britain’s medical exodus is a warning sign for the NHS](e26311ca-e821-40a4-afc3-f11595358a45.md) · *ft*
+- [CoreWeave’s $9bn takeover of Core Scientific faces revolt from top shareholders](70638957-52e7-4698-8c36-52364034b086.md) · *technology*
 - [UK watchdog tells banks to stop haggling over car finance redress](5031a546-db10-42e6-8a37-7eecbf3bbef5.md) · *markets*
+- [Dynamic wages make work a gamble](c10d712b-c9a9-4fb1-b6b2-fdf916fb4180.md) · *technology*
 - [Transcript: Australia wants its port back](d005a3a6-48e0-4cdc-939c-4898de45da82.md) · *ft*
 - [Elon Musk’s $30bn back-to-work payday](df952001-0b96-4f7d-992f-7eb2581537c8.md) · *ft*
+- [How we made it: the costly solution to water shortages](60c9bcfd-8336-4ca7-a310-ed70509b4588.md) · *ft*
 - [A Q&A with tax lawyer turned tax crusader Dan Neidle](72138fa7-f664-4fb0-90e7-f6793de8bbee.md) · *alphaville*
 - [Australia bails out Trafigura smelters as it seeks to secure critical minerals](5893d9b3-9b3e-4b45-ba4a-cc97022f2cda.md) · *markets*
 - [Corporate profits are slowing](8bc5241a-ed13-41de-ad8f-ead3ad50fade.md) · *unhedged*
 - [FTAV’s further reading](8b629bbb-d8af-4619-b6a1-b3cca7f19108.md) · *alphaville*
+- [BP to cut 6,200 jobs as it launches second business review in 6 months](b1eaaf6e-3acd-41a5-81df-55c287ca7de9.md) · *markets*
+- [Diageo raises cost-cutting target as US tariffs bite](8777113b-df51-482c-b91e-bd1a8a5503cc.md) · *ft*
+- [KKR trumps Advent in Spectris takeover battle with £4.8bn bid](a738d987-a402-4221-8e5e-af442b0d334a.md) · *markets*
+- [Why won’t politicians reject the alarming rewriting of Britishness?](8718cde0-f607-4d93-8bf5-30d26dbc68f7.md) · *ft*
+- [Former TSMC staff arrested for alleged theft of chipmaker’s technology](ad9d7b68-3654-426d-90ea-332713a7b2c6.md) · *technology*
 - [FCA fines Neil Woodford and his company £46mn for management failures](e9372527-1c88-4905-86f4-3b8978fd2baa.md) · *markets*
+- [Trump official urges Asia to reject Europe’s ‘over-regulation’ of AI](2add9af0-c563-484e-96b6-ebd553129145.md) · *technology*
+- [Tesla’s UK sales plummet 60% as BYD surges](e05dc9a3-1e93-4fcd-8164-7f41e3e733aa.md) · *ft*
 - [The world’s best souvenir shops](0100a428-fbb8-43cd-9263-ee0aa0d73506.md) · *ft*
 - [Disney set to stream La Liga matches in UK and Ireland](be90cb7b-6ae9-431a-9364-37bf93b74caf.md) · *technology*
+- [US copper tariffs risk widening China’s lead in metals processing, executives warn](2cfab642-3b8b-4f0c-96c6-0acc9083c43a.md) · *markets*
 - [Bridge: if possible, resist pressure to ruff in the hand with longer trumps](a6fe3067-d298-4cbc-9fdc-ac0c38fd645e.md) · *ft*
+- [Will my child maintenance payments be capped?](9435d91a-6cf7-4153-9db0-b149b00f2ffd.md) · *ft*
 - [Apollo assets hit record high as markets whipsaw on Donald Trump’s tariffs](7db13ea0-ade2-4e52-8b31-e1fdec6f0f77.md) · *markets*
+- [Swiss president to present ‘more attractive’ tariff offer to White House](a71014aa-eb7d-4ab3-a211-4549aadba872.md) · *ft*
+- [Can Ghana’s oil industry win over foreign investors?](060a5eb0-da08-4a74-a404-1a4ad11d6b58.md) · *markets*
 - [Trump is the gift that keeps giving to China](d10ea991-627d-4c79-8d80-04af180c69dc.md) · *ft*
 - [Eutelsat set for another year of shrinking margins despite booming demand for OneWeb](48860049-bfb5-4486-8ac5-e350ee6cb9af.md) · *technology*
 - [EU halts retaliatory tariffs as it finalises US trade deal](16c77c5b-6911-419e-aab8-695cb52eec64.md) · *ft*
+- [How not to fire a statistics chief](6eb3c205-c473-47b4-bed8-1b9ee99ce658.md) · *ft*
+- [Shattered Lands — the break-up of British India and dangers of nationalist mythmaking](b142d24c-2454-468e-b611-ee151afea3c0.md) · *ft*
+- [Make It Happen review — James Graham’s Fred Goodwin takedown is Greek drama meets jukebox musical](32135d82-71ba-4de6-8afd-a7af855c015e.md) · *ft*
 - [Tokenised trading creates structural risks](c8379d47-7f80-4ee6-8e9d-69b379cea027.md) · *alphaville*
+- [Donald Trump rules out Scott Bessent for Federal Reserve chair](2a6d5b89-9f22-4edf-a3ce-d27e892853b9.md) · *ft*
+- [Caterpillar warns of $1.5bn tariff hit as trade tensions dent earnings](fdcf6307-3370-42cc-8550-7e915a1dd58d.md) · *ft*
+- [Biotech hails trial results for antidepressant paired with genetic test](4b5f120f-5000-4671-a7a0-5eceedb12da5.md) · *ft*
+- [Trump prepares to announce crucial appointments for economic institutions](24c28b93-ee81-47fd-99f2-e9ccfccfe5a2.md) · *ft*
+- [How training the brain could boost economic growth](7d5ca3ea-9d08-4de5-a8da-6b66db802801.md) · *technology*
 - [Norway to review $2tn oil fund’s investments in Israeli companies](152dcc0c-db18-413e-81fe-554dc5e490e9.md) · *markets*
 - [Pfizer predicts higher profit amid cost cuts and pricing pressure from Trump](154e5a34-6678-4a22-a4d8-b427e18016ea.md) · *ft*
 - [Diageo’s new chief signals a spirited turnaround plan](4d7421ec-8501-4097-b407-328ee36879a6.md) · *lex*
+- [Donald Trump claims JPMorgan Chase and BofA turned away his business](e242b85e-5c44-45f8-95fb-6a9558f482aa.md) · *ft*
+- [Donald Trump’s attack on US labour statistics agency spooks investors](bec563dd-da50-404d-8c38-608f770161f6.md) · *ft*
+- [America’s war on government waste deserves bipartisan support](99956066-ee30-4b94-acdb-cfdf5346e284.md) · *ft*
 - [Seeking refuge in the comic novel](ae3af202-d019-4bef-b599-72ad716875f3.md) · *ft*
+- [UK to pay for transport under migrant deal with France](4b2b033a-3f85-4c14-bbc2-fcfe3130d868.md) · *ft*
 - [Ion Iliescu, Romania’s first post-communist president, dies at 95](03c96ced-4b3b-4709-88fe-f55d5a46102a.md) · *ft*
+- [Linda Yaccarino appointed chief executive of telehealth start-up](3767058a-2832-4311-a452-18cbc3e3cb37.md) · *technology*
 - [Trump’s chilling assault on economic data](46b94fb5-24c6-4bd0-896f-d6b8f53a15f3.md) · *ft-view*
+- [Head of England’s water regulator to leave this month](929c9181-da0b-4a93-b402-6f39438b2821.md) · *ft*
+- [Donald Trump readies fresh US sanctions against Russia’s shadow fleet](dd50f413-762e-4388-a2a1-fb8b22408447.md) · *markets*
 - [Iran appoints veteran leader to revamp security after war with Israel](fb18ffa7-c76f-43a5-945e-627e2ffc9329.md) · *ft*
+- [‘Negligence’ led to submersible’s implosion during descent to Titanic](66eb63b8-6320-4f36-8a24-b06d4c7ab680.md) · *ft*
 - [The Economics Show: Trump is accelerating the dollar’s decline](f8344a2a-fb3b-4056-8746-f01226fa1897.md) · *ft*
+- [Lebanese government tells army to prepare plan to disarm Hizbollah](f27917a0-5d9f-4b22-854b-a9fd4c7544b0.md) · *ft*
+- [Almost half of UK companies want staff ‘on site’ all the time, survey finds](c8f3093f-b273-4d4c-90e6-574c952d75e2.md) · *ft*
 - [FirstFT: Berkshire shares trail market as Warren Buffett’s exit nears](b48eb806-2d4c-4d9b-81d1-e134f4ffc404.md) · *ft*
+- [Texas redistricting plan sparks bitter battle ahead of US midterms](804e1c03-87eb-44f3-88cc-e6ee7b4599c8.md) · *ft*
 - [FT Crossword: Number 18,126](5342a600-d740-4fa6-b08a-2763a7a53378.md) · *ft*
+- [Rachel Reeves faces £51bn hole in public finances, think-tank warns](55fae659-bd17-4adc-aa81-70d3da3bb2cb.md) · *ft*

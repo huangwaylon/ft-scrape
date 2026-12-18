@@ -1,32 +1,106 @@
 # 2025-08-06
 
-28 articles · [August 2025](../README.md)
+102 articles · [August 2025](../README.md)
 
 - [China hits roadblock in drive for ‘national champions’ in chip industry](579fbffe-9add-466a-8d72-31d12151c040.md) · *technology*
+- [Disney to sell 10% stake in ESPN to National Football League](75cb092b-dcfe-4652-a458-65abb94e9c94.md) · *technology*
+- [Letter: Hang on. Retail investors won’t be the PE firms’ patsy](2f017482-61ff-410e-94d4-e4bf6352bd5b.md) · *ft*
+- [Letter: Working hours flexibility is now a baseline expectation](e26f4c5a-fa2c-4f52-99c8-086b8f32f3a3.md) · *ft*
 - [Letter: Fed tinkering will hurt its long-term credibility](850978f5-1f85-4770-8659-a79982c39aa6.md) · *gillian-tett*
 - [Letter: Brussels did its best with the poor hand it was dealt](0cec44ec-d4b9-49a0-8f16-9a53c5174460.md) · *ft*
+- [Letter: EU pique at US trade deal is a moment for reflection](d138ec45-b44f-4af4-b30c-7d7fb4fd345b.md) · *ft*
+- [Letter: Defence has to be a whole-of-society effort](42cb4cb2-036c-4987-bbc4-dabc96818173.md) · *ft*
+- [Letter: Bailey’s callow rationale for stalling on Revolut licence](05393535-f72b-4e2b-816b-39305f038d32.md) · *ft*
 - [Letter: Ireland and Israel and the politics of ‘plantation’](052e7cbd-7385-4bdf-97a8-9972745c8201.md) · *ft*
 - [Correction: ‘Miracle Campus’ hospital](c626c6f3-059b-4029-8792-e0bb8a630781.md) · *ft*
+- [Correction: Switzerland economy](45c4bd94-7ac9-4165-9fbf-bf702ca65672.md) · *ft*
+- [Not growing but ‘surviving’: Indonesian businesses raise alarm over economy](6ddb46cd-695b-4814-a05c-2db28fd690f8.md) · *ft*
+- [OpenAI in talks for share sale valuing ChatGPT maker at $500bn](af8bb72d-f961-4a1d-a15d-0f3fc73d3abb.md) · *technology*
+- [Can Bobby Jain build the next hedge fund giant?](181eaef8-6177-4b36-9d0f-192880b5e76d.md) · *markets*
+- [Is Palantir’s stock too good to be true?](6e1b389a-3f58-49f5-abde-3d5cb58da7d9.md) · *ft*
+- [Green party must tap into ‘people’s anger’, says leadership frontrunner](b0d8141d-baa8-42aa-8dc8-21d86a6aaa10.md) · *ft*
+- [Meloni revives €13.5bn Sicilian bridge proposal as part of defence planning](0a3412d5-2b5a-4999-94a5-22e837457c6f.md) · *ft*
 - [How Colnago became the Ferrari of cycling](69d43d55-f50d-4dd2-a136-fef268e17c80.md) · *ft*
+- [Tech does not deserve special legal treatment](6a2826fc-2bc8-4f1a-bb37-143b464090d0.md) · *markets* (technology)
 - [Postcard from Tokyo: a notebook obsessive in retail heaven](062884d8-c082-4900-b9c2-2fcf64459b44.md) · *ft*
+- [Captain of convenience: how one man left a global trail of false flags](77bc3b1e-25e8-495e-8547-4f366611dd59.md) · *ft*
+- [Can the world’s beaches survive a sand shortage?](2325e236-76d5-4030-8720-ae7de53eb80e.md) · *ft*
 - [Thousands of company directors leave UK after Labour’s tax changes](a3fc89ea-6e9a-4795-9d42-e555551d0a0f.md) · *ft*
+- [Lorna Simpson at the Metropolitan Museum — haunted missives from the subconscious](7cc7dff5-75e9-4f20-86e0-ad682472ff78.md) · *ft*
 - [US labour data agency was teetering even before Donald Trump fired its chief](2505af1e-dd7a-480b-9339-5c1e2dc69d1e.md) · *ft*
+- [The secret to a good summer work party](7d637f84-3a46-4bf8-956d-ff027fadfb76.md) · *ft*
+- [Number of UK civil servants in same pay band as PM doubles in 2 years](8bdf5107-7a97-430b-985c-9b100e17d827.md) · *ft*
+- [How to host dinner in a holiday rental — with recipes from Ben Lippett](a9b0dbb3-3a2e-4ca8-b780-d2336b128c2b.md) · *ft*
+- [Big Four face AI competition from smaller firms, says former EY UK boss](beae331a-cfed-41d5-8c8a-85deac088a5e.md) · *technology*
+- [China tests out stablecoins amid fears of capital outflows](fa719421-c349-4397-af2d-6089bb00c598.md) · *markets*
+- [Welcome to Folkston, Georgia: Trump’s expanding detention hub](6addc3ca-5c0a-4dbf-85eb-46193b18a741.md) · *ft*
+- [Russia’s internet crackdown is in a dangerous new phase](8a71052d-d26d-4d71-95d8-c8886ca4fdea.md) · *technology*
 - [Pension planning: how long have I got left?](0b6adb7b-a5f5-474a-9a0e-9190f53bf5e0.md) · *ft*
 - [Berkshire shares tumble as Warren Buffett prepares to step down](86ee04f0-d400-45fa-b034-08c72b455aef.md) · *equities*
+- [Golf homes, but not as you know them](25cdc244-0166-4d9b-9931-b9288c006a6f.md) · *ft*
+- [The big picture on Alzheimer’s is missing the smaller pieces](ba453de8-7ed0-44c1-b749-03bc33b05239.md) · *ft*
 - [European business has shown surprising resilience](d6433b76-af16-41a8-ba36-2834b4a6c348.md) · *equities*
+- [Dmitry Medvedev’s long march from liberal hope to nuclear threat](6a6133dc-62da-4d13-8b18-8209fd27390c.md) · *ft*
 - [Transcript: Is Palantir’s stock too good to be true?](877f1a24-a1da-4f12-9029-ed5cb72d2a39.md) · *ft*
+- [Berkshire’s Warren Buffett premium fades](12a17837-b90b-4f98-97d5-240f47da32b0.md) · *technology*
+- [Transcript: Can Bobby Jain build the next hedge fund giant?](c78c9fc6-4d14-413f-b852-ae58944fef18.md) · *ft*
+- [Bank of England likely to tweak quantitative tightening in September](c8a19505-a59f-4100-a521-93a5423c304b.md) · *ft*
 - [Without tech, where’s the profit growth?](745ae8ba-ea85-4644-af5d-ec7fe9781f2a.md) · *unhedged*
+- [India’s central bank holds rates amid rising tariff tensions with Donald Trump](94f4ba39-fb4e-49c0-9508-1c46d19124fa.md) · *ft*
+- [Novo Nordisk calls for US import ban on key ingredient for obesity drug copycats](74fc83b7-38da-41d1-a256-bb32c32c0723.md) · *ft*
 - [FTAV’s further reading](cad4e98c-8437-431b-90e0-855c8e855251.md) · *alphaville*
+- [Glencore to stay in London after shelving plans for New York listing](9d252c78-a03d-439b-806e-7f78fef8b299.md) · *markets*
+- [Putin and Trump envoy hold ‘productive’ meeting on Ukraine as US deadline nears](f3170571-7e12-4691-aa36-eae1e9e30c34.md) · *ft*
+- [India’s Russian oil conundrum: yield to Donald Trump or face tariff backlash](f2594187-889e-40ac-97f0-666388eac03a.md) · *markets*
+- [Sluggish June wage growth a problem for the Bank of Japan](2c57d0b2-bdb8-4a5e-b645-ec15aadb55af.md) · *ft*
+- [Metro Bank swings to profit amid corporate lending pivot](a6caf0f9-417e-4ab8-88ff-969073826747.md) · *ft*
+- [Online safety demands trust — ministers should not outsource it](4c35eccb-8bf8-4b16-8e61-9b166b65fe28.md) · *technology*
+- [US investors hunt for ‘kangaroo-nicorns’ in $420mn Australian VC fund](8eb0d3cc-e23d-4adb-81a5-b668197a5d88.md) · *technology*
 - [No evidence of bullying or harassment at Prince Harry charity, watchdog finds](27fb8752-370e-4513-bcf5-28ea2682f765.md) · *ft*
 - [Israeli government and army chiefs split over Gaza strategy](0b1dd7ba-66f0-4cbf-beab-793a51b774c8.md) · *ft*
+- [L&G profits buoyed by UK’s booming pension buyout market](498fc898-9236-45f3-9d78-d3fdeb84de97.md) · *markets*
 - [UK construction activity plunges in July](8c79a705-46e0-41f0-bff2-e50571098f14.md) · *ft*
 - [Basel: Resurrection?](0acb8692-73f6-437b-8b8d-5aa849c33b67.md) · *alphaville*
+- [Six cool gadgets for when it’s cooking hot](66c4d682-639c-4360-8578-ac8c285cc7e1.md) · *ft*
+- [A locals’ guide to Los Angeles: essential advice for unlocking the city](5a9ddd74-5dae-4a0b-a248-618e5eb68c6a.md) · *ft*
+- [Carlyle bolstered by private credit and secondaries trends](5b7522be-be18-4473-bbc7-9fd7848229b4.md) · *markets*
+- [Disney profits eclipse forecast despite consumer slowdown worries](3bf0065a-322b-4771-a834-ac3d7f489f65.md) · *technology*
 - [Uber plans $20bn share buyback](66434380-8a79-41e0-9f3e-8485d9241345.md) · *technology*
+- [Men in Love — a new Trainspotting sequel from Irvine Welsh](a77d1098-a93d-44b2-a0e2-a67d98aea267.md) · *ft*
+- [McDonald’s says poorer customers are eating less of its food](e81f6e50-8865-4d6b-aa82-a0dbbd2eac21.md) · *ft*
+- [The high summer of Donald Trump](59ad2509-1007-4fc5-8981-c0f352167099.md) · *ft*
 - [New Polish President Karol Nawrocki challenges PM Donald Tusk](4862a3e3-55ef-40f3-86cd-ea9df7e202e0.md) · *ft*
+- [Bayer plans more job cuts after axing over 11,000 posts](802444d0-88eb-4188-a9ee-75a298733550.md) · *ft*
 - [The new proxy war](d8f9df5d-d357-43be-a8e6-12c14baf421a.md) · *alphaville*
+- [Generali sets up showdown vote for Mediobanca’s future](8429a74a-38e2-454a-8ef3-4849e8c602aa.md) · *ft*
 - [Brazil offers new way into Trump ‘taco trade’](5d52a6de-6a96-455d-9809-af6772e7a2ef.md) · *lex*
+- [Donald Trump hits India with extra 25% tariff for Russia oil purchases](6f22cb08-8e78-48e3-82ca-e0f1a353dbe6.md) · *markets*
+- [Donald Trump threatens 100% tariff on chips but with carve-out for Apple](4273254b-6e1f-4cb1-bca7-19c7389c719a.md) · *technology*
+- [UK demands China explain redacted parts of London embassy plan](216a74ba-08f0-40f3-ad24-409e16646217.md) · *ft*
+- [Switzerland celebrates hands-on democracy (with sausages)](b783425e-ba3f-4b12-b072-85540a1ddd9f.md) · *ft*
+- [Novartis weighs deal for biotech Avidity to boost drug pipeline](0e2c4788-141c-4dcf-9da9-1c3c6ab9dde1.md) · *ft*
+- [Trump’s war on data will do lasting harm](1c919f11-2975-47be-ba1b-f6e2fa33fedf.md) · *ft*
 - [Several million US-born teenagers have just appeared out of nowhere](dfd8646f-8acf-4c48-90cb-670a0ee53b35.md) · *alphaville*
+- [Space to Grow — the privatisation of the solar system](16c044cb-5acd-41aa-b1e8-945cc8cff1e6.md) · *ft*
+- [Edinburgh Fringe review — She’s Behind You is a slight but entertaining celebration of pantomime](c9ef776d-5411-4f06-adc5-ecf1074d032d.md) · *ft*
+- [Freakier Friday film review — the body-swap comedy hits millennial middle age](0eee0f82-1146-453b-bb0d-1ef06ac54e09.md) · *ft*
+- [Boost your presence at work, even when you’re on screen](6e9ecc68-3bd0-4fa5-9b28-810cfcd77ed2.md) · *ft*
+- [OpenAI-backed Chai raises $70mn for AI-driven drug discovery](eeaff7a2-acc8-4a79-a564-80debdcecc1a.md) · *technology*
 - [The shifting future of foreign aid](d877a584-72b1-4721-bc54-45117f06a104.md) · *ft-view*
+- [Raise UK gambling taxes to fund removing two-child benefit cap, Brown says](166b135c-f916-456b-b4b6-7ccf92007d11.md) · *ft*
+- [We can end the scandal of child poverty if we want to](3ea8e156-2da9-4caf-a2f7-394d57641232.md) · *ft*
 - [How to reason with OpenAI’s spiralling valuation](ab1ef47e-3c5b-49e0-afea-7c8be9d351e4.md) · *lex*
+- [Chronic fatigue patients have different genes, study finds](b82711ca-0842-4e73-9475-52435997e349.md) · *ft*
 - [Airbnb warns of ‘tough’ months ahead even as it beats estimates](6ca5b887-eef0-43d4-b803-0fcce4e06b72.md) · *ft*
+- [Donald Trump says ‘very good chance’ he’ll meet Vladimir Putin](d788a7b7-051e-4b81-a0a7-faf673b6cb6d.md) · *ft*
+- [FirstFT: A new era for global trade begins](772609a4-f93c-4756-b85b-20852ca8e1dd.md) · *ft*
+- [Letter: A better way to address Europe’s technology gap](da0d1227-2d51-4d70-bd76-bdb6702a42e1.md) · *ft*
+- [Letter: This is the key question for the Palestinian community](500c62ba-7fd2-432f-be3b-f94fa1337717.md) · *ft*
+- [Letter: Two differing perspectives on the atomic bomb](52768989-cc0a-4606-a2ef-b49dff899a5a.md) · *ft*
+- [Letter: Kissinger got the prize, but Lehrer had the last laugh](6a7ffb0d-3a09-43a6-9370-8c93701c83d1.md) · *ft*
+- [FT Crossword: Number 18,127](c2453900-188d-4f16-ab6e-6b368ff513b5.md) · *ft*
+- [One in five UK doctors are considering quitting, regulator warns](aaf542a9-f3c3-4b07-b53b-9afe7d041bbb.md) · *ft*
+- [UK housebuilding stymied by delays at regulator](7d4a6aee-f8fe-49a7-a093-441315efc60d.md) · *ft*
 - [Inner London boroughs will lose from English council funding reforms, warns IFS](ea8eaff8-26fd-4dda-8a4c-f865d4e29e73.md) · *ft*
+- [Letter: Time to quantify the real cost of Big Tech’s fossil fuel enabling](92e5ad62-a1bb-40f1-a990-30b96f1caf69.md) · *ft*
+- [Donald Trump’s new tariff regime deepens global trade war](9f642686-d9bf-4d16-a2f6-2d2ab8fb43d2.md) · *ft*

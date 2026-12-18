@@ -1,14 +1,84 @@
 # 2025-08-22
 
-10 articles · [August 2025](../README.md)
+80 articles · [August 2025](../README.md)
 
+- [Letter: A tax Reeves could consider](d9c23758-15c9-4460-8d50-4cd49e079450.md) · *ft*
+- [Letter: Ultimately, child poverty is an issue for the parents](7e5750ef-ca20-4874-9d3a-fa3a73a46df2.md) · *ft*
+- [Letter: Dusting off an old European defence idea](1fba2230-685d-489d-9c24-f880eecb4a73.md) · *ft*
+- [Letter: Socratic questioning: that didn’t end well either](2f8904bd-1826-4c0f-bd9c-490ea8bfeea1.md) · *ft*
+- [Letter: UK government must be wary of bookmakers’ wiles](68b387ff-f144-475f-8c26-d38471183a48.md) · *ft*
 - [The return of ‘pump and dump’ stock scams](dd06d4a6-69c6-4f25-a70f-a51fe780cf23.md) · *equities*
+- [Long Story Short — Netflix’s Jewish family comedy is a bittersweet masterpiece](ebcf4f00-a9d9-462e-8fb6-734f980ba712.md) · *ft*
+- [Are curtains the new doors?](ef81259a-e0e5-479f-8b5c-76ebc58468f6.md) · *ft*
+- [Macron’s €800mn Louvre makeover plan](107c999c-c440-4ce6-bc2d-f3242eebff39.md) · *ft*
+- [Shipping line denies Iran ties after 16 of its vessels hit with US sanctions](66f81e8e-692c-4d76-837d-79568578d1fa.md) · *ft*
 - [Hedge funds bet against European car firms as tariffs bite](18b77329-3af1-49c0-9408-9b7bed5bb61b.md) · *equities*
+- [Faultlines in financial system could be exposed by regulatory arbitrage](29cb1db2-85b1-4171-94db-481ec056307a.md) · *markets*
+- [Donald Trump’s attacks on renewables sector quash nearly $19bn worth of projects](8fc81250-33ef-486e-9322-15548ee897a7.md) · *ft*
+- [Has the UK now found its role in the world?](fe2448e0-4ad3-4d2a-8e8f-83bbc3384762.md) · *ft*
 - [Fiscal dominance and the unexpected rise of emerging markets](85e5895f-9ddd-45a6-9126-6fcf742d47e5.md) · *equities*
+- [Santander signals Wall St ambition with Spac mandates](5c61e548-1f2a-4fca-95e3-51bee2c09211.md) · *markets*
+- [Wrexham commercial revenue set to rival Premier League clubs’](9e9c67f9-fa26-42f0-940d-44d48fe105ba.md) · *ft*
+- [Jefferies tells senior bankers to collaborate for biggest bonuses](4a519aa5-cfa1-4637-9ee2-5ed58ef19a08.md) · *ft*
 - [Chicago’s new casino is a gamble in more ways than one](157aac5a-24ef-481a-9cb6-01994b9c1542.md) · *lex*
+- [EU speeds up plans for digital euro after US stablecoin law](8ad60169-d1e5-4d2c-b928-d53d668f0ec6.md) · *markets*
+- [UK banks have closed more than one in three branches over past five years](f9c9fe14-ac20-42e4-986b-b48a37dc55b1.md) · *markets*
+- [Britain’s statistics scandal means it cannot answer its most pressing questions](c046be2c-5496-4e2c-b243-580224e9a459.md) · *ft*
+- [Jamie Dimon’s fortress of diamonds](b96bf076-eb6e-49e6-8967-8f38190f854b.md) · *markets*
+- [China tech billionaire shoots for US-style ‘March Madness’ basketball league](cc05a9b5-3834-4c66-8507-8edc80217dd6.md) · *ft*
+- [Transcript: The return of ‘pump and dump’ stock scams](c29bc91f-d206-46a9-95d8-62497ece3cbb.md) · *ft*
+- [Elon Musk tried to enlist Mark Zuckerberg in $100bn bid for OpenAI](12494c21-e477-49c1-a2d7-683c12c281ea.md) · *technology*
+- [Transcript: The new pump and dumps](499d6417-7062-4e20-a18a-14365d3949e5.md) · *martin-wolf*
 - [FTAV’s further reading](0a907aff-2057-4bb8-85a5-10b39d06e55c.md) · *alphaville*
 - [Our Jackson Hole speech](3090312e-4f45-4dfb-a006-318575f2a599.md) · *unhedged*
 - [Worldline: How to make a €1.6bn overdraft disappear](d2325830-ea96-49c1-b648-b96639374c19.md) · *alphaville*
+- [UN agencies urge employers to track workers’ dehydration risk from heatwaves](da8def75-9be5-4840-be8f-e9252437c2f2.md) · *ft*
+- [Activist Cevian takes stake in Dulux paint maker AkzoNobel](9798892d-538d-431a-b989-778e175f66a3.md) · *ft*
+- [Thailand’s former prime minister Thaksin Shinawatra cleared of defaming monarchy](e864410c-592b-4550-a465-ec3328cc0303.md) · *ft*
+- [July inflation data keeps BoJ rate increase in play](01cbab3e-8896-40a8-9a4e-8cacd98a9bd9.md) · *ft*
+- [Chinese semiconductor shares surge after DeepSeek gives boost to homegrown chips](3bae7153-ca0b-4f98-89ed-c9094fa0129c.md) · *technology*
+- [If I can cake it there... New York’s icing frenzy](39104b59-3ed2-4eac-8d2e-e51009291d35.md) · *ft*
+- [Failures that haunt UK’s asylum system](819ca455-72e6-4bbd-954b-07bc17753c9d.md) · *ft*
+- [UK ‘one in, one out’ plan met with scepticism in French migrant camps](9302e0a8-2b4a-4f98-bcfc-6c6d1a003a88.md) · *ft*
 - [FTAV’s Friday charts quiz](dba30dc2-5902-41ff-abdd-2ff9e2b86f16.md) · *alphaville*
+- [TikTok to lay off hundreds of UK moderators as it shifts to AI](d277c456-4518-4994-8afd-c45a399db342.md) · *technology*
+- [Binary Puzzle Number 72](ea6110c9-9cf9-48aa-ae7b-c33d101b08de.md) · *ft*
+- [Development finance: how to get more bang from fewer bucks](592ea0ea-557f-4db9-bb2b-4c8ac02d6f8a.md) · *markets*
+- [Remembering Hurricane Katrina — and why we need reminding](502c8be3-8df3-4d1a-9c60-46f1ad8b4551.md) · *ft*
+- [Why neighbours matter more than ever in the digital age](88ad9faa-8dd3-49b1-82b8-a48bbc7603eb.md) · *ft*
+- [JPMorgan to pay $330mn to Malaysia to settle 1MDB claims](63b81c66-efb5-4264-a73b-0617d856f441.md) · *ft*
+- [UK health secretary ends talks with pharma groups on NHS drug pricing](d3d991a4-f789-4448-a4d9-bf1716c2ebdb.md) · *ft*
+- [Green Climate Fund chief Mafalda Duarte: ‘We need a different scale of investments’](f709d0d6-a540-471f-8c18-4e3366089152.md) · *ft*
+- [UK government to appeal against Epping asylum hotel ruling](4052647f-0560-4aa6-b61f-2c7cec53bd18.md) · *ft*
+- [FT Weekend Quiz solutions](d8b4aa8b-7ff0-4de7-909f-4d039215e85f.md) · *ft*
+- [FT Weekend Quiz: Maggie Smith, Red Eminence and Charles Luciano](3887065a-fa47-4a30-9fd0-660c62935a2b.md) · *ft*
+- [Notting Hill Carnival and the power of the DIY sound system](27a743c8-ad0b-409c-be4c-596a81b858cd.md) · *ft*
+- [As You Like It: A Radical Retelling — divisive monologue alienates and exhilarates — review](038c10ae-ebf7-42a0-aec3-8ec39cd02dcd.md) · *ft*
+- [Mini Crossword Number 72](320bbc13-3adc-4019-8fd0-6f324c5744ce.md) · *ft*
+- [Corporate egg freezing won’t break the glass ceiling](d8021e9e-9dd4-4010-8c05-ed2441c89273.md) · *ft*
+- [Will Trump avoid a Republican backlash over his tariff plans?](f689fc2e-2dc4-47b5-8fc2-dfed15a84233.md) · *ft*
+- [Hollywood mogul backs Musk brother’s ‘drone entertainment company’](3981779d-d21a-4518-b4db-1eeb87afdea3.md) · *technology*
+- [Jay Powell paves way for Federal Reserve interest rate cut in September](cdd1dd0f-f0ba-41f3-be97-e598785676f5.md) · *ft*
+- [Trump must not reward Putin for his aggression in Ukraine](e91df3ac-c649-46f7-a9ad-5d1a626c3ad7.md) · *ft*
 - [Gold diggers follow the money](91856dda-a054-409d-a693-f47361acf75a.md) · *lex*
+- [Zelenskyy rejects Russia’s demand to be involved in security guarantees](248b7da4-ce67-4f02-b9d1-d78af0e15c26.md) · *ft*
+- [Transcript: The mess in the NHS](deb47be4-32e4-4e47-a7a8-9528f6406f24.md) · *ft*
+- [Powell’s Jackson Hole speech puts a September cut in play](4217ad9d-5bb3-46d7-9f29-9f40a477d259.md) · *ft*
 - [The lamentable decline of reading](583de986-a295-4697-a2fe-3c6b13c99145.md) · *ft-view*
+- [Canada to drop retaliatory tariffs on billions of dollars’ worth of US products](32188ecb-c454-43db-8d1f-5c5ea7b5d30e.md) · *ft*
+- [Reuniting the old crew at a new bank is tough](0719c916-001f-4dba-a579-1d8105b58512.md) · *ft*
+- [Tariff revenue will cut US deficits by $4tn over next decade, fiscal watchdog says](f996ece9-d9e2-4a06-957a-487994f6a7e7.md) · *ft*
+- [Government supporting four out of six of UK’s steel companies](642d59c1-1694-4a15-a063-0336b3c1f2b4.md) · *markets*
+- [The twilight of the central banking elite](3b5a3fde-6110-4e40-88b1-04f71ed5b0f1.md) · *ft*
+- [Gavin Newsom holds mirror to Maga by trolling Trump](eb3348e4-1e7c-4b55-8e40-3baa3e4c4556.md) · *ft*
+- [FT Crossword: Number 18,141](910bf608-ffac-4fdb-bfea-b56f7f70f9de.md) · *ft*
+- [Correction: Catholics in Northern Ireland](0f3a0171-09a6-4458-8940-de7d68660123.md) · *ft*
+- [FT Crossword: Polymath number 1,349](a854c06b-3160-41f3-a203-40e58ef4bf88.md) · *ft*
+- [Letter: Emotion and vulnerability — Tony Joe White’s hallmark](a9cac1e2-2f2b-4d56-a87a-5f85c03bad13.md) · *ft*
+- [Letter: Machismo in the bagging area](3df8db4a-01a2-469c-b92a-c93a765a4d16.md) · *ft*
+- [Letter: Wodehouse and the French connection](631900a0-cc70-42f7-8f82-9189fde9e8c2.md) · *ft*
+- [Letter: I feel your reviewer played the woman, not the ball](6d02c604-99fa-4ba8-a0ca-5b8c244a4f86.md) · *ft*
+- [Best of Letters 2025: ICC offers a safety valve when national courts fail](dfbb650c-2cb2-4773-b33e-5731cf575666.md) · *ft*
+- [Letter: In Christian tradition, grief and prayer are connected](331e1202-3f0f-4f2b-8787-15e33951f35e.md) · *ft*
+- [Letter: Northern Ireland politicians must be shamed into doing better](a0c911d7-bdc4-4911-aee5-1bced1289202.md) · *ft*
+- [Meta to license AI technology from start-up as in-house models lag rivals](feccb649-ce95-43d2-b30a-057d64b38cdf.md) · *technology*

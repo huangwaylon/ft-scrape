@@ -1,49 +1,109 @@
 # 2025-07-23
 
-45 articles · [July 2025](../README.md)
+105 articles · [July 2025](../README.md)
 
 - [Letter: Investors should be wary of Chinese bank stocks](147d6c4a-8a72-4bde-b5c9-ad516bfa6307.md) · *ft*
+- [Letter: Current wealth tax debate prompts a simple question](2fdb8f0f-165e-43d3-a302-bc0c91d1d7c1.md) · *ft*
+- [Letter: Why Medicaid cuts have Dickensian echo](30c10e7a-4aff-4bdc-b6c2-ccaa2ba540ea.md) · *ft*
 - [Letter: Spurning a handshake risks a dance with the devil later](57df8ca9-3a9f-4e6a-915c-b5bee1a75eda.md) · *ft*
+- [Letter: No wonder we’re so reliant on the kindness of strangers](efe3631b-ecaf-4184-a166-7f8c15460931.md) · *ft*
+- [Letter: Starmer’s fork in the road recalls Alice’s Cheshire cat](ada95a40-9929-40d2-a14d-d9a1e5272c1f.md) · *ft*
+- [Letter: What would Keynes have made of passive investing?](11536e69-241c-4996-8328-523587077d2e.md) · *ft*
 - [Letter: Morocco, the Abraham Accords and the World Cup](fa023d4c-2308-40db-b8c4-ddedb164f38a.md) · *ft*
+- [Letter: Vance’s Munich Security Conference speech redux](1f570212-1095-4c76-96d8-241ec23dfb1c.md) · *ft*
 - [Letter: Classroom AI encourages originality not learning by rote](653920b1-6aa4-4791-8ee5-c24a37498b3e.md) · *ft*
+- [China hits out at EU ahead of tough talks in shadow of trade and Ukraine war](dc6dda63-ab3f-414a-9753-6c914b07fbb0.md) · *ft*
 - [In spite of pressure, Epstein files remain unreleased](4934ecc4-566c-48f0-9585-ffee25d4d57b.md) · *ft*
 - [Transcript: Big Pharma’s China gamble](d3970575-c62b-42b5-9e17-86b070059266.md) · *ft*
+- [Big Pharma’s China gamble](9f5369b0-c9e2-43f2-addb-477f8b2b93f3.md) · *ft*
+- [Wall Street banks and private equity’s tussle over junior talent](d4a84da7-3452-4565-9557-987887675990.md) · *ft*
 - [Corporate HQs are becoming more transient](33b3a9b4-c2d7-4c55-9ecb-fe5d7e64c24e.md) · *technology*
+- [NatWest hires Accenture and Amazon Web Services for customer data overhaul](745d7457-40c2-405b-91c2-7afb8d8f8b62.md) · *technology*
 - [UBS’s forex fumble is a sign of things to come](9b4095af-2964-4e3c-8cfa-f11ac3727848.md) · *lex*
+- [Emerging market borrowing premium over US falls to nearly lowest since 2007](c9392546-a1f9-4129-ac7c-d34301a640af.md) · *markets*
+- [Gaza: a war without end?](dcf21dbd-c532-4c43-80cf-115ef495b19a.md) · *ft*
+- [Coca-Cola gets roped into making America healthy again](342e1e4e-275b-40bb-820d-b05748ace26f.md) · *ft*
 - [Alexa Chung’s rule-breaking guide to dressing for a wedding](cb442009-0cb9-49d1-a399-2aabe07dd973.md) · *ft*
+- [Inside Welborne, the new town making its own rules](d577fb8e-4340-436d-8669-7048e44cecb6.md) · *ft*
+- [12 of the best road bikes for adventures](02499b3d-6e38-4a84-89d5-c25f1fdcae91.md) · *ft*
+- [The evolution of Marco Rubio](d615b52f-265d-40e9-8171-caea0180aa01.md) · *ft*
 - [Business lender Shawbrook pushes ahead with £2bn UK listing](7d1c3a21-9078-4762-82d5-2c5aa72a7503.md) · *markets*
 - [Recipe: cured fish is easy, classy and under-appreciated](540b4fd9-1d3f-4ebd-a255-705a9cd74a2b.md) · *ft*
+- [McKinsey bars China practice from generative AI work amid geopolitical tensions](9907da48-3e6d-4208-a1d7-44a85c6a77f8.md) · *technology*
 - [Tyler, the Creator: Don’t Tap the Glass album review — the beacon of originality returns](2b6e1c60-a4d5-41f7-8d67-ac5b377a0d4b.md) · *ft*
+- [Private equity firms flip assets to themselves in record numbers](88a4e3e3-cefb-48d8-ab81-75cf85039b83.md) · *markets*
 - [Tehran declares public holiday to tackle water shortage](16131834-cb47-481b-b7da-183398493ef6.md) · *ft*
+- [The Fed’s dilemma over tariff trade-offs](90652405-89af-44e4-9ff4-314dbe1125ef.md) · *ft*
+- [French and German leaders aim to defuse tensions over fighter jet](c7151b97-53b9-4252-8aee-2d98aba8f86f.md) · *ft*
 - [Our phones can alert us to earthquakes — but there’s a catch](0cf2b3c5-4c95-482d-bef7-5193630c20c4.md) · *technology*
+- [Prudential launches search to replace chair Shriti Vadera](7dfa5b61-da88-4845-a95d-0c83c5ec8991.md) · *ft*
 - [Big Tech lobbying surges as companies try to shape Trump’s AI policy](df01dcf8-dbc4-4b56-8d8b-67b7e6a83eef.md) · *technology*
+- [Germany and France push EU to prepare trade reprisals against US](822c46ff-b2ff-4369-a1a9-b82379539cd0.md) · *ft*
+- [UK picks Teesworks site for AI data centre](280b653b-9837-43d8-be80-c137cf492b85.md) · *technology*
+- [Bari Weiss’s $200mn Skydance moonshot](8dab23a0-c15d-4e98-9e5d-275dd43a7cc8.md) · *markets*
+- [Transcript: Wall Street banks and private equity’s tussle over junior talent](41734007-3b8f-4cbe-a8a2-bb83a5a090b4.md) · *ft*
 - [Further Bank of Japan increases in 2025 are becoming less likely](22a40dc5-720e-49a6-9cc2-078d407772c5.md) · *ft*
 - [FTAV’s further reading](eae01c2d-8dd1-473c-8e2c-ce8115f1303b.md) · *alphaville*
+- [Franco-German engine hums as Merz and Macron meet in Berlin](23ca5d1b-ce29-4d81-ae45-e145bb4cc76f.md) · *ft*
+- [How we made it: UK river flows record lows](1deb6fad-b762-4f6b-8cd1-e0eb1522916e.md) · *ft*
 - [China at the negotiating table](1a228e65-e29f-4d9a-b020-1673f6ceaf7c.md) · *unhedged*
+- [Demand for long-dated Japanese bonds hits 14-year low on PM resignation fears](f1ecc480-5db6-4a11-9f21-f1236fa1552f.md) · *markets*
+- [Amazon shuts down Shanghai AI research lab](a7cdb3bf-9c9d-40ef-951e-3c9f5bafe41d.md) · *technology*
 - [Deloitte probed by UK watchdog over Glencore audits](039c3a0c-9fae-4556-a795-2f35d0ede5f5.md) · *markets*
+- [Transcript: Episode 7 — From Russia With Love](919cc95b-8c01-4f99-8f6b-4e530f2e2d00.md) · *ft*
+- [Transcript: Robotaxis, tech earnings and 24-hour trading](e42447e6-cb0a-49ee-941e-323236d29a55.md) · *ft*
 - [James Cleverly’s return gives Badenoch breathing room — for now](0e8e0db8-cbcd-46df-8daf-8cf2bd4b9984.md) · *ft*
+- [Tom Hayes’ conviction for Libor-rigging quashed by UK’s highest court](e6ea9954-37fa-4737-bc14-185770583fc2.md) · *markets*
 - [Clifford Chance partners pocket record £2.1mn](7a148f56-b98c-4f85-b67d-94d2d7cbd88d.md) · *ft*
 - [Luxury brands ease off on price rises as shoppers push back](45c22bb8-7aa3-4787-94c2-65d49d1950b2.md) · *ft*
+- [The films that made me fall in love with Los Angeles, twice](9987f6dc-f582-467c-85c2-768a70826918.md) · *ft*
 - [Pension drawdown: it’s all spend, spend, spend (advisedly)](0f930110-83ab-4d78-abcc-acb16f8cbc34.md) · *ft*
+- [US trade deal is positive for Bank of Japan’s interest rate plans](bdbf5d1b-8f7a-496a-8b6a-81a6be6a3e09.md) · *ft*
+- [Ukraine’s targeting of corruption watchdogs risks EU accession, senior figures warn](ef23be56-7b74-4ed5-8cd6-073a2d44354b.md) · *ft*
 - [The world is run by old men in a hurry](1d41a591-940d-4936-b79f-4c7857138903.md) · *ft*
 - [The Holy Innocents — Miguel Delibes’s magnificent, unsparing story of feudalism under Franco](fe398ec8-ccf4-4d2d-8478-de325b8b6934.md) · *ft*
+- [The Groucho Marx dilemma facing corporate climate schemes](d84522a4-88be-4d77-88ba-a288a01c09c0.md) · *markets*
 - [‘Account for rent’: UK seeks to curb illegal work in food delivery sector](e9f1a313-be9d-448d-9d3a-1e763eea46ff.md) · *technology*
+- [UK to sell Typhoons to Turkey after Germany drops veto](a2d5db75-9dcb-4aa8-a9b4-6315de84dd68.md) · *ft*
 - [DeepSeek is decoding Chinese destiny](0c497603-0f97-4b85-a52f-019e24329a75.md) · *ft*
+- [Cowbells and electric guitar light up premieres at the BBC Proms — review](0219974c-ea64-45cf-92b5-0ca5773e6368.md) · *ft*
 - [Donald Tusk reshuffles Polish government in bid to quell dissent](17ba6209-5100-4ff4-a28f-6eeebcc411a7.md) · *ft*
+- [Apple and Google face UK shake-up to mobile platforms](2f954afc-74ed-4740-ac78-971371f9cee7.md) · *technology*
 - [Bridge: Foreseeing defeat, can declarer find a place of ambush?](19f156ca-a704-451e-92fc-349255d80a5a.md) · *ft*
+- [Europe’s approach to China and Russia isn’t working](8915ab2a-413f-4959-86d2-18c7915e8915.md) · *ft*
 - [Crypto-Spacs put a risky investment in a riskier wrapper](6da2f475-dd6a-4de4-abac-9e62f808bd41.md) · *lex*
+- [Doctors and health officials report wave of hunger deaths in Gaza](acb6116e-18cb-4af4-9eee-1c005869ef70.md) · *ft*
+- [Heathrow third runway ‘won’t be cheap’, says chief executive](b137a2db-b0ad-4d0c-8735-1022eccb60fe.md) · *ft*
 - [Botswana pushes for controlling stake in De Beers](1392379f-65c9-4030-941e-aa20290db661.md) · *ft*
+- [Macrons file US lawsuit over claims France’s first lady was born male](d9bf7d2b-b834-4c19-8c66-8629e3046f24.md) · *ft*
+- [How Volodymyr Zelenskyy’s power grab sparked his biggest political crisis](c98f2c6c-f13a-41b7-926f-c7e797e68a2f.md) · *ft*
 - [Political pressure on the Fed: an historical echo from Canada](ff5b0b9e-85d7-4d2d-a140-0c92ef437a21.md) · *alphaville*
 - [Meme stock mania returns as Krispy Kreme and GoPro shares soar](75a27b2b-fb9f-40fc-8a3d-76b608e600ac.md) · *equities*
+- [Essex police chief urges Nigel Farage to be ‘responsible’ after asylum hotel riots](b27a376d-21c0-4f46-84e6-76c0a3cc548f.md) · *ft*
 - [The deceptive Trump economy](309c33cc-a673-4d8f-a8a7-65931a137304.md) · *ft-view*
+- [US and EU close in on 15% tariff deal](460b7784-88d7-4324-9e4d-dc9692d15e72.md) · *ft*
 - [Wheel World game review — a fun, whimsical cycling adventure](62d5e483-ea85-43fd-a407-be7dc7d9cdca.md) · *ft*
+- [The Last Supper — how religion shaped pop culture in the 1980s](21f8f8e4-adfe-4f54-9a1b-86ffb9376492.md) · *ft*
 - [Why fixing your data is the top business priority](2fd5b8df-9013-4436-baee-65835ff4e250.md) · *technology*
+- [Donald Trump blocks AI groups with ‘ideological bias’ from government work](406bc127-e1c3-41d5-9e68-b8921856c3c7.md) · *technology*
+- [Ozzy Osbourne, singer, 1948-2025](1d8c2f87-01db-4fe3-8d15-6b7b7ed7d44a.md) · *ft*
+- [America mustn’t surrender its best weapon in the critical minerals battle](bbcd5cab-d8c4-451c-92d1-58a27cb6a781.md) · *markets*
+- [Trump administration raises pressure on Harvard with state department probe](43f43132-a342-4bfa-9bac-cd9cefa1ddd7.md) · *ft*
+- [World court says failure to meet climate goals could lead to damages](8cfdeb7d-9b6a-4f86-990e-05f79370de08.md) · *ft*
 - [Wise relisting plan draws fresh opposition](52ff4ea2-1c94-4b4d-b79d-488d896939c6.md) · *ft*
 - [Meme stock 2.0 may prove fleeting](685a9481-d3da-4533-9cfd-2018589da415.md) · *equities*
+- [US home sales lower than expected but prices remain high](08510b2e-24b4-4e67-bb47-c7ffc0427805.md) · *ft*
 - [Cambridge elects ex-minister Chris Smith as university chancellor](c1c18f06-0a1a-45bc-8f43-2c384c956d88.md) · *ft*
+- [EU and China say ‘green is the colour of co-operation’ in climate leadership pledge](882d5732-5833-46db-aded-69258cb248a0.md) · *ft*
+- [Tory leader Kemi Badenoch says she is Britain’s Javier Milei](710839ef-32dd-4570-9ecf-f1c8416eedff.md) · *ft*
+- [Alphabet profits jump 20% on strength in search and cloud units](05ddf6f8-87b0-4015-b7a4-20c3f8d3d96e.md) · *technology*
 - [Elon Musk warns ‘rough quarters’ ahead for Tesla after Donald Trump cancels EV incentives](756a5bee-ca40-4dce-8d31-e738af1d989f.md) · *technology*
 - [Chipotle sales slip as inflation drives belt-tightening in US](e962957b-2792-43ca-aea2-61ab1081a59e.md) · *ft*
+- [UK raises guaranteed maximum electricity price for wind developers](73ae2ec5-c274-411e-8757-d22d79c24aa0.md) · *ft*
 - [Keir Starmer and Narendra Modi seal UK-India trade deal](d08628d3-c02a-4541-8a42-de7616c40717.md) · *ft*
 - [FirstFT: Tesla warns of more pain from Trump policies as profits slide](16e82e89-cbc0-45df-a7c0-23e3dabe5b56.md) · *ft*
+- [Big US toymakers seek to diversify away from China as tariffs bite](02806981-4e9e-4c39-af0e-dd185fd78fde.md) · *ft*
 - [Google earnings keep Silicon Valley’s AI flywheel spinning](7589393d-e562-46b7-9c43-5ffaf195e8d6.md) · *lex*
+- [FT Crossword: Number 18,115](d8f12fd2-4999-43b2-bcb5-b2071572af2c.md) · *ft*
+- [Unforgivable TV review — Jimmy McGovern’s BBC abuse drama is harrowing viewing](1dd99713-9590-45ca-bb9e-8991aee461e5.md) · *ft*
 - [Correction: M&A deals involving Japanese companies](0ec72a4b-eeeb-4bd1-8432-b3fc06beece1.md) · *ft*

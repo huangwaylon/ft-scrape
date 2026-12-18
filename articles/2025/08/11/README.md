@@ -1,27 +1,100 @@
 # 2025-08-11
 
-23 articles · [August 2025](../README.md)
+96 articles · [August 2025](../README.md)
 
 - [South Korea’s Upstage enters global AI race](549a34f1-5eb5-43bd-8400-2171e6e32022.md) · *technology*
+- [Letter: Blast of ambulance sirens irks more than music critics](21f376f2-ed4b-4c81-aad0-03ddb852e42a.md) · *ft*
+- [Letter: Osborne’s crypto warning is right on the money](afd8dc45-cfd6-45c1-b631-bc42a1e33377.md) · *ft*
+- [Letter: Liberalism’s big task is to rebuild trust in institutions](c8e2204b-0cac-49c3-bc9f-f6da40d3b758.md) · *ft*
+- [Letter: Before the creation of the NHS, it wasn’t all bad](b174ff32-3696-4f43-ad8c-ffbfe870eec3.md) · *ft*
+- [Letter: Time politicians forswore new uncovenanted benefits](a5c37f7f-03c3-4d06-9fb4-be3d7080c658.md) · *ft*
+- [Letter: Here’s a proposal for the UK Treasury to consider](8d7e7df7-5374-47d1-9377-d7bbf0b42203.md) · *ft*
 - [Letter: Demerging can re-energise London Stock Exchange](650e8153-0fd7-40ca-8de5-2699be1bf823.md) · *ft*
+- [Letter: Global effort is needed to close the digital divide](6dd33bfa-aa93-41ef-aa8b-f9c96a2b30a9.md) · *ft*
 - [Letter: AI can’t own the thoughts that make us human](44effbea-42cd-41ab-9279-13a3288b3fd7.md) · *ft*
+- [US appetite for Australian beef poised to grow on tariff advantage](e5932183-1532-40c2-8b32-bb1044981337.md) · *markets*
+- [Manus and Benchmark: the AI deal that upset China and the US](8e8521a7-b232-4fe0-b262-9dafb8ff5bdd.md) · *technology*
+- [Transcript: Trump tries for a Ukraine peace deal](3f113d68-981b-42be-8801-9eb7971231f1.md) · *ft*
+- [Trump tries for a Ukraine peace deal](b3a84325-a810-462b-bf08-8a94d4d070f7.md) · *ft*
+- [Introducing the Rachman Review: Is the US heading for a debt crisis?](b72b01b1-a9c0-4fc5-bc59-a641a5a022a2.md) · *ft*
 - [Keegan — the beguiling tale of football’s ‘mighty mouse’](4de3493d-b62c-4468-b508-b66136c2852a.md) · *ft*
+- [Pimco chief signals caution over private markets](82fccb6b-1b5c-433b-a528-9a3304362504.md) · *markets*
+- [The push for ESG risks conflict with fiduciary responsibilities](ae2b9088-3afb-42ae-814a-2732bbb9484b.md) · *markets*
+- [BlackRock and Vanguard lead US ‘super league’ dominating Europe](74b8a59b-d596-46fa-83fd-e3702d057581.md) · *markets*
 - [Europe’s space ambitions at risk over dependence on Nasa, agency warns](09791067-f43a-4a95-a9a6-d1a61380c68a.md) · *ft*
 - [The story behind Spain’s solar power meltdown](089487d5-dee0-4c38-b423-ce6802f1059d.md) · *ft*
+- [Current affairs: exploring Rome from the river](26598402-13e9-46a6-b783-df991d296cec.md) · *ft*
+- [Hot property: five homes for sale in Montauk, Long Island](1a7d9017-6b16-4432-b4c6-556de5a47258.md) · *ft*
+- [Disruption looms over India’s whisky industry](e0a0bc88-d23a-442f-9adc-c73a9fc4f78c.md) · *ft*
+- [Shipbuilder Fincantieri sues US supplier over faulty fire panels](d3a0a611-c667-4520-9efd-f8a3770b21e6.md) · *ft*
+- [America doesn’t have a monopoly on wealth creation](1fc9dcd1-d26d-4e68-a83f-2845dd505a9e.md) · *markets*
+- [Scottish wind farms paid not to generate nearly 40% of potential electricity](e7481629-4e6b-460c-830c-d97324115aca.md) · *ft*
+- [‘Like the cold war’: border checks and guards return in German-Polish dispute](b9a840f5-492c-40f3-925d-92b8fbc3ca0a.md) · *ft*
+- [The Lab Detective podcast review — chilling story of a miscarriage of justice](bfdc559d-8eb9-4e94-8092-12cd0a150716.md) · *ft*
 - [Leonora Carrington exhibition review — the fantastical made ferocious](14f43c4b-b9b3-479e-b533-b428ef8f83fb.md) · *ft*
+- [Whitehall procurement rules threaten top graduate schemes, experts warn](0e7aac1b-d6be-47de-aa0b-906bbd298211.md) · *ft*
+- [Big Oil heeds call to ‘drill, baby, drill’ in bet green transition will slow](867562e1-2c67-4b8d-85c6-da1afa3c26c6.md) · *markets*
+- [Art about swimming? It’s the ultimate refresh](e34ae901-2c6b-4dd7-8e0d-560ad99ae503.md) · *ft*
+- [Trump, Putin and the future of Ukraine](f1774ade-72c4-44b0-aad8-2692db1ccea0.md) · *ft*
+- [Nuclear reactor groups tap into Spac revival to fuel atomic energy boom](087f3fac-52ca-4ca7-8827-734125af4a2b.md) · *ft*
 - [Blue jeans and toxic US politics are a poor fit](08f7b417-83ee-45d5-ab5d-338d86850aa0.md) · *equities*
+- [How Pakistan wooed Trump — and rattled India](990b41df-a22a-4075-826b-f5601be85d8a.md) · *ft*
+- [Transcript: Can we still trust US economic data? With Erica Groshen](d3f0cb25-fe37-4d21-b01a-7ec822b79780.md) · *ft*
 - [The new widow-maker](72ec2377-c7ae-4469-b2ef-0784c5cbae51.md) · *alphaville*
 - [FTAV’s further reading](08d388e5-0bce-4a8c-a41d-9a38b383e715.md) · *alphaville*
 - [Job creation: supply vs demand](513601e1-33b8-44af-8b1e-f1b993da72a8.md) · *unhedged*
+- [Ørsted shares sink on $9bn fundraising plan to shore up Trump-hit wind project](da3c41e7-9e1d-435c-b846-982d8c9a6f9e.md) · *ft*
+- [Donald Trump calls on China to quadruple US soyabean imports as trade deadline looms](d6985ef1-ba04-4cf3-8afc-ca9077c818c5.md) · *markets*
+- [Martin Sorrell’s S4 Capital in takeover talks with ad agency MSQ Partners](aca98e1c-a405-4a28-b128-6cee8e59c55d.md) · *ft*
 - [Israel kills prominent Al Jazeera reporter in Gaza](1bd1e23c-0bef-4d3f-ab68-f740f7a28282.md) · *ft*
+- [Oxford Nanopore chief to step down after two decades](c3f25da3-11c5-4ea8-8d96-0490f2dee2b9.md) · *ft*
 - [Lithium producer stocks surge after battery maker CATL suspends Chinese mine](c808d415-1540-41a1-8e5a-50ef765ccc2a.md) · *equities*
+- [Luxury brand Fabergé sold to tech investor for $50mn](457f6d07-30a2-450b-8323-f64eea07b44c.md) · *ft*
+- [Mismanagement, not budget cuts, is damaging UK’s official data](5b167ee2-d9a5-4859-aad3-124508caf8fa.md) · *ft*
 - [Seven UK local authority pension funds to combine assets with bigger manager](04b6a9c8-5a67-459d-b163-e7b1231216cd.md) · *ft*
 - [Trump’s war on economic data, with Erica Groshen](b7c8c867-a4ea-4586-af69-bcd2bbb0eb15.md) · *alphaville*
+- [Miró Quartet’s Ginastera: String Quartets album review — restless energy](31d6a5e3-2390-40d0-b53b-27c9fe1e5472.md) · *ft*
+- [A Selection Of Music From Libyan Tapes review — a genre-spanning compilation album](78814530-5c88-4585-b42a-2082333abdf3.md) · *ft*
+- [AXA IM in talks to take stake in Telefónica Spanish fibre venture](d2653e0c-5f4b-4473-a1bc-2499f1d8c02f.md) · *ft*
+- [US is planning new sanctions on Brazil, says Jair Bolsonaro’s son](811e3add-7b3b-40bf-8698-bd18730f0869.md) · *ft*
+- [Five fitness gadgets to keep you on track](e8f5260d-27fc-48b9-888a-0e88d751fde7.md) · *technology*
+- [Trump’s tariffs hit Main Street as small businesses raise prices](00f60959-a8a4-4de7-9089-f7ec1a2450ed.md) · *ft*
+- [The ageing workforce should be central to UK growth ambitions](7b6044f5-b1da-43b5-b992-094171cae771.md) · *ft*
+- [Trump’s tariffs expose weakness of Switzerland’s economic independence](7978ee3d-5aad-47c3-9b6a-7dc4f8a417dc.md) · *ft*
 - [Uzbekistan makes the case for frontier markets](e5348220-9fbc-4f89-b4e5-856ad6571564.md) · *lex*
+- [Chess: Michael Adams, 53, wins ninth British title and edges nearer all-time record](4ace5698-2199-42e0-abfe-7a907c226020.md) · *ft*
+- [Paramount seals $7.7bn exclusive US rights deal with UFC](92c52ee3-f6e9-465b-98ca-17a1adfe26ba.md) · *technology*
+- [Alien: Earth TV review — bold small-screen adventure is the best entry in the franchise since 1986](5af83c80-37b8-4612-baaf-f153d212261c.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](45282e16-7921-4c57-8ad2-8b3e996e2a85.md) · *alphaville*
+- [China has its own concerns about Nvidia H20 chips](87a339f5-75e5-4003-b709-3d537b420656.md) · *technology*
 - [Investors pile into ‘cheap’ emerging market stocks, BofA survey shows](5e4aef8d-239d-4cad-bea3-53bff4279589.md) · *equities*
+- [You say ‘redistricting’, I say ‘gerrymandering’ — let’s call the whole thing off](f8576e78-dd83-4a01-964a-c297bb7ce3a3.md) · *ft*
+- [Finland charges captain of Russian ‘shadow fleet’ ship over cable cutting](a3110e00-9d4d-4757-9066-7af0ec925b42.md) · *ft*
+- [Colombian presidential hopeful Miguel Uribe dies two months after being shot](5efd7da8-bcfd-4f03-ae36-685e0f4be05e.md) · *ft*
+- [Europe’s ‘happy vassal’ complex](0fa02c9e-9b02-4aa7-a07a-2387eba75b99.md) · *ft*
+- [Brussels approves €4.1bn acquisition of Just Eat Takeaway by Prosus](d0e4f0d1-a0e1-4f4d-9bb1-adff0a357768.md) · *technology*
+- [Barrick Mining seeks $3.5bn from US and other lenders for Pakistan copper project](c64130b4-9857-437b-a676-35cd9f4b7078.md) · *markets*
+- [The migrants who choose life in the Arctic](2f0dda76-d4ab-4d53-8277-e8d3a96172e0.md) · *ft*
+- [Macrons hired investigators to research US influencer Candace Owens](986e658e-7b52-4d8e-ac44-2b6978e462d7.md) · *technology*
 - [Trump’s export tariff is worth it for Nvidia](10b2d857-e455-4387-bbc8-4ad196db21a9.md) · *lex*
+- [Norway oil fund sells out of a fifth of Israeli firms amid fierce criticism](b307bd28-304c-4fdb-9f5a-7e19a14c2fa2.md) · *markets*
+- [EU leaders to hold call with Trump ahead of Putin meeting over Ukraine](b6a54fb4-4b1c-4100-9ab0-41181ebeab2e.md) · *ft*
+- [Every Brilliant Thing review — Lenny Henry’s improv skills cannot redeem a thin show](7d678b93-95e5-4974-85ea-ede76c94e149.md) · *ft*
+- [The mysteries of love and fiction — Seduction Theory by Emily Adrian](53eaf35f-9ea8-4ef9-9cb2-acc715771455.md) · *ft*
+- [Trump-backed World Liberty Financial sets up $1.5bn ‘crypto treasury’](68fe0d3f-1430-48a9-ad47-05cc707d73e9.md) · *markets*
 - [Donald Trump opens door to Nvidia selling advanced AI chips to China for a fee](0dbd7fee-66b0-4e08-916f-debfbb580f8c.md) · *technology*
+- [JD Vance’s Cotswolds getaway disturbs rural idyll](fa30b3ae-51d8-4734-8ad8-b32301707cff.md) · *ft*
+- [Most Palestine Action protesters unlikely to face prison, officials say](b617a406-23ce-45c1-a305-51667542fb13.md) · *ft*
+- [Donald Trump deploys National Guard in Washington over ‘safety emergency’](98290409-89b4-43b5-b5e6-3777bd191ed9.md) · *ft*
 - [Even a giant capital increase will not clear Ørsted’s storm clouds](92e8a1c1-9639-4540-8122-a9a90027353d.md) · *lex*
+- [Ford to spend $2bn overhauling Kentucky plant in push for cheaper EVs](8f40496d-8f97-4325-b095-cddf16a4ad41.md) · *ft*
 - [How Trump can win in Alaska](3b2d4c27-1cbb-4758-afb0-d0d191a3167f.md) · *ft-view*
+- [Return of FDA official targeted by Trump allies hits biotech shares](ce2a3e5a-41c7-4ee9-af29-c1fc7149aced.md) · *ft*
+- [US army will ‘never set foot’ in Mexican territory, vows Claudia Sheinbaum](2e2e6b6b-fc41-47e4-b90e-7cde237a14bf.md) · *ft*
+- [Donald Trump says gold imports will not face US tariffs](9e757ba7-73a5-4d19-bb76-4ddc303b26dd.md) · *markets*
+- [Donald Trump extends trade war truce with China](82126a13-e66b-4f3b-bb6d-74f165a291d0.md) · *ft*
+- [FirstFT: Markets welcome Donald Trump’s pause in China tariffs](a13a1647-bf27-436f-9bf7-2465a996f0ef.md) · *ft*
+- [Donald Trump softens stance on Intel boss after demanding resignation](ca2c3e59-dccb-40a5-a88c-2babfbe7345e.md) · *technology*
+- [FT Crossword: Number 18,131](ca86fb1e-5d5c-49e0-aebf-35a014f978a3.md) · *ft*
 - [HSBC flags 73% of Hong Kong commercial property loans as risky](352f58a4-ee6d-4cc4-bd3e-b0398abfb376.md) · *ft*
+- [Donald Trump picks Heritage economist to head US Bureau of Labor Statistics](a82fba20-a6d9-47b5-ae85-8cef1d6960d4.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-05-10
 
-65 articles · [May 2025](../README.md)
+66 articles · [May 2025](../README.md)
 
 - [Letter: This ‘citizen of nowhere’ has one constant in life](933ab35f-f6ef-4091-a7c2-2f14208b609a.md) · *ft*
 - [Letter: Mirror on grief](79bc7d06-d606-4bd0-a8f2-61c11ccb8ac2.md) · *ft*
@@ -35,6 +35,7 @@
 - [The dark world of Tania Franco Klein](90e92440-b65c-4f25-a678-4e952ee64e2b.md) · *ft*
 - [How Trump weaponises uncertainty](f22c96ac-ed0e-4cda-b531-20f1168c7554.md) · *ft*
 - [Why there’s nothing quite like Glyndebourne](8dc2b51b-05a7-429e-8b16-186c252fc325.md) · *ft*
+- [A guide to pairing problem foods with perfect wines](1a939f25-9c38-44ea-b8a4-472256c7c1f3.md) · *ft*
 - [Biotech billionaire Christian Angermayer: ‘Psychedelics can take away the fear’](a0d949a0-548c-4ba4-8645-0b3d87e9dc14.md) · *ft*
 - [Baklava plagiarism row cooks up a storm](8fc43dcb-c61c-4099-99ce-d01fee409d57.md) · *ft*
 - [Why travel didn’t bring the world together](33e907bd-d6a9-43a2-9d96-c7709fea3a47.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-04-20
 
-40 articles · [April 2025](../README.md)
+42 articles · [April 2025](../README.md)
 
 - [China tech groups lead multibillion-dollar campaign to help exporters sell at home](7e015987-b293-4031-85bc-e31c6d285d62.md) · *technology*
 - [South Korea will not ‘fight’ Donald Trump’s tariffs, says acting president](4e3530ec-80e0-43ad-b2af-fcf186388904.md) · *ft*
@@ -20,6 +20,7 @@
 - [What ever happened to Betty Joel, trailblazing British designer of the 1930s?](bc600f2f-9de6-4e01-9afd-8dceecee71ed.md) · *ft*
 - [Hospitality turns to baby boomers to ease staff shortage](d05f5329-fae5-4ab4-a04c-fb12b3d3d64a.md) · *ft*
 - [Javier Milei’s next gamble: letting the peso off the leash](9b36a46c-b393-418e-94fc-049635e4b0a2.md) · *markets*
+- [Say yes to morning dress: a modern groom’s guide to style](981b6aa0-7bec-4b18-a78d-da4de241f226.md) · *ft*
 - [The little-known law firm behind the biggest case in UK history](c6046add-dcae-4a73-ac48-6d8f8cbbac55.md) · *ft*
 - [Four new hotel cocktail bars for romantics](cd565362-84f9-4520-9101-bc938810d295.md) · *ft*
 - [Donald Trump’s tariff war comes to New York’s Chinatown](a4b6bf79-8aa3-44b2-a131-2b897b505427.md) · *ft*
@@ -37,6 +38,7 @@
 - [US explores drastic cuts to state department operations](a455b215-d9dc-4d29-b1ab-1698ad37005f.md) · *ft*
 - [Rachel Reeves to press case for global free trade in US talks](aaa7cc98-518a-4b4e-9374-03b400dd379c.md) · *ft*
 - [Gloomy mood ahead of IMF and World Bank spring meetings](1dcdef8f-89dc-436f-bb8f-23944f1e8b54.md) · *ft*
+- [Republican senator backs Powell over Trump attacks on Fed](8fc4279c-7098-48d9-b21d-be24a42c1ae4.md) · *ft*
 - [Israeli military admits ‘professional failures’ in killing of Gaza medics](3e4fb885-6eb8-463f-b434-75aad926dbd6.md) · *ft*
 - [Global confidence slumps as trade turmoil looms over IMF meetings](22f3ac70-0191-4436-8f5d-73c4f3b7e4f5.md) · *ft*
 - [UAE set to use AI to write laws in world first](9019cd51-2b55-4175-81a6-eafcf28609c3.md) · *technology*

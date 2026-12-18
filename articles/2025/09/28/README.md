@@ -1,8 +1,41 @@
 # 2025-09-28
 
-4 articles · [September 2025](../README.md)
+37 articles · [September 2025](../README.md)
 
 - [AI could give Silicon Valley financiers a run for their money](7314c8de-98f3-4e65-83e6-b31a358bf4bc.md) · *lex*
 - [Free employee shares make a perk of collective ownership](fe6c75db-6a1f-4bba-b7c7-5e7967a3a55c.md) · *equities*
+- [Netanyahu is undermining Israel’s economy](88e13182-9e97-4ce0-b4ec-f7dd19f64198.md) · *ft*
+- [Private equity’s rush to raise money prompts fears of European sector shake-out](c86ba8ca-de0f-40e0-a33a-4712cf594b48.md) · *markets*
+- [The rise of drive-through US coffee chains with a need for speed](db5bb7a8-f7f3-4953-9c8f-8700739431a3.md) · *ft*
+- [Indian motorbike maker revamps Norton in bid for US expansion](800d34f5-5f1d-4c55-9f1d-73dbfcf62e9d.md) · *ft*
+- [Direct carbon capture falters as developers’ costs fail to budge](fa4ce69b-e925-4324-a027-cdf86e66163f.md) · *ft*
+- [Land of 1000 Dances — its infectious hook came about through a slip-up](496c1626-e137-45c0-baec-88dcecde3d19.md) · *ft*
+- [The senior citizen estate agents that are among the world’s cheapest](9a4bc694-24a1-441f-877f-c3cb8c6d0edd.md) · *ft*
+- [How a Baptist leader became one of Netanyahu’s most ardent defenders](a7a2538d-72e5-4c26-bfa5-b07d5a144a24.md) · *ft*
+- [Economists favour Christopher Waller to lead Fed but expect Trump to pick a loyalist](9a0c2ff7-bfdc-4bbb-8dcd-622e1c4df313.md) · *ft*
+- [‘We need some vision’: Starmer’s search for clearer words](75c80801-f68e-4665-81d5-6cdb1fbede87.md) · *ft*
+- [There is no shame in sleeping late](7c59ba6e-ac18-4ca9-82f1-b477277e9743.md) · *ft*
+- [Italian vote in former leftist bastion tests Meloni’s grip on power](ff6711b5-8033-4759-b01d-4d47b3b4460d.md) · *ft*
+- [The right and the art of putting on a united front](80f0abf5-1d86-46ee-97d6-8fd1f973e9d7.md) · *ft*
+- [Brussels told to prove digital rules do not ‘punish’ US tech or fix them](b6d9fb9c-901e-42e3-9610-5a449247fd49.md) · *technology*
+- [US High School Economics class: Italy weighs freezing its retirement age at 67](a1758c81-51d8-41d4-bf65-af206e75da50.md) · *ft*
+- [School IB business management class: Tony’s Chocolonely boss says investing in farmers is good for business](792430ca-107f-4e0d-a069-b1d6136644ab.md) · *ft*
+- [Baillie Gifford among fund managers at risk from pooling of local authority pension funds](9b216aef-5289-4a1c-bc16-6424cb28bcc0.md) · *markets*
+- [Russian missiles and drones pound Ukraine in ‘savage’ 12-hour attack](3fddf6a7-f20a-4243-aeff-b7a728002512.md) · *ft*
+- [Keir Starmer urges Labour to unite for ‘fight of our lives’ ahead of conference](a629dee0-a0fe-462e-b712-0c5019e7324a.md) · *ft*
+- [What will US jobs data tell us about the Fed’s path forward?](1b525335-e965-43cf-9a61-291b1c4c109c.md) · *ft*
+- [No, the UK has not reached ‘peak graduate’](3df3b02a-6998-40f6-95a2-5b39248629b2.md) · *ft*
+- [Why CEOs are right to stick close to Trump](84f20ed4-cb0a-4b90-b0e1-e714a29b3d16.md) · *ft*
+- [Pro-EU party wins Moldova’s parliamentary election](cde1886e-36ed-465e-8c49-ec69994c450c.md) · *ft*
 - [Spain has become Europe’s standout economy](643a6a5d-f5af-464c-86c3-0fe5396d707e.md) · *ft-view*
+- [Turning the page, the Italian way](c533932c-e94a-47ae-b250-4a7c2d7f2c52.md) · *ft*
+- [‘Moral hazard’ warning after £1.5bn government loan guarantee for JLR](27e5eedd-6780-4d61-ab24-4be240792a20.md) · *technology*
+- [Occidental Petroleum in talks to sell OxyChem unit for about $10bn](800fc153-1f61-4570-a5e0-dc784bf99b63.md) · *markets*
+- [Business school professors’ picks](53784cab-91ba-400d-8f35-e1a7aa0a573b.md) · *ft*
+- [Trump to meet lawmakers as US government heads to a shutdown](c576db0f-4d05-42ed-9f37-28bc524c6fab.md) · *ft*
+- [A significant moment for leadership of Japan and UK](938bb4ee-22fa-4e82-8720-84edbac735fa.md) · *ft*
+- [New York mayor Eric Adams abandons re-election bid](50bd0194-3ef0-4525-9468-d264619bf7bd.md) · *ft*
+- [Rachel Reeves signals Budget tax rises, saying ‘world has changed’](8600718c-e06b-4e79-abb6-7397c9fbcd48.md) · *ft*
+- [FirstFT: Donald Trump to hold crunch talks to avoid a government shutdown](91168203-d887-4fc2-9e3f-6743fc41afa1.md) · *ft*
+- [FT Crossword: Number 18,173](3b0eac32-371d-42c8-a09e-02ae8a088377.md) · *ft*
 - [Foreign buyers bet South Korea is the new Japan](e2cbe1af-8802-418b-a9d6-4afb26af3101.md) · *equities*

@@ -1,6 +1,6 @@
 # 2025-04-28
 
-87 articles · [April 2025](../README.md)
+88 articles · [April 2025](../README.md)
 
 - [Letter: President’s Big Law assault reveals Venetian blind spot](43c21d22-98d3-430d-a9a9-aca9ad77b773.md) · *ft*
 - [Letter: Not all billionaires wear Loro Piana](562b16da-6add-49c3-b0ec-ea1b1979fe78.md) · *ft*
@@ -81,6 +81,7 @@
 - [Europe fears Trump preparing to walk away from Ukraine talks](2f7af030-7466-4c10-9c7c-a7ceaa03a70a.md) · *ft*
 - [Trump’s 100 days of chaos](503666ca-803b-4cf5-b62c-66a5f2d021ec.md) · *ft-view*
 - [Peter Harf to retire from JAB after overseeing $50bn-plus deal spree](f351a672-6fb9-4c82-b06f-7121ba0ab96f.md) · *ft*
+- [UK military shrinking by 300 a month, says Radakin](bb669a96-f49a-4f73-9ab7-4fc689de3383.md) · *ft*
 - [Pirelli strips China’s Sinochem of control in attempt to avert exclusion by Trump in US](d9805000-fb2c-4fe4-a67f-6a9ba5d0c614.md) · *ft*
 - [FirstFT: Mark Carney’s Liberals win crucial Canadian vote](7b75529d-4bf5-4d19-a71f-ea9769e14a65.md) · *ft*
 - [Whitehall officials explore whether Trump’s Turnberry could host golf Open](0f7ec2b7-d0dc-4955-9f6c-f1844c4ea11e.md) · *ft*

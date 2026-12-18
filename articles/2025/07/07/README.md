@@ -1,23 +1,32 @@
 # 2025-07-07
 
-72 articles · [July 2025](../README.md)
+92 articles · [July 2025](../README.md)
 
 - [Why it is vital that you understand the infrastructure behind AI](8452bf94-9a41-4040-913f-ef1a462d6ea6.md) · *technology*
 - [Letter: State pension parsimony](b91251c5-dee7-4d16-ae15-48417d6c0ab2.md) · *ft*
 - [Letter: India’s polyglot cricketers: model for a diverse nation](706145b5-26b0-45a2-b46c-f4732585554f.md) · *ft*
 - [Letter: Plea to trade secretary on steel imports intervention](15dd089b-0690-4a71-b8b6-ba5e02b83834.md) · *ft*
+- [Letter: What UK could learn from Sweden’s equity markets](746467fa-44d8-4524-8579-f38c33b61abb.md) · *ft*
 - [Letter: The Palestinian cause, from Allenby to Glastonbury](3b3fe637-9cc3-4048-a27b-b98a7da25c1d.md) · *ft*
 - [Mindful jewellery gains traction in post-pandemic age of reflection](5bdea4ac-5982-4b72-b84c-c91ec8d7d4d1.md) · *ft*
+- [Revived Urban Jürgensen pushes to regain place at horology high table](43fc07be-98ff-410a-99a0-ad822ebb9e73.md) · *ft*
 - [A growing movement: mechanical watches aim to unlock female demand](6c27ad16-9c45-4ba0-b0e1-67c1296d7807.md) · *ft*
 - [Crystalline gold gains extra sparkle for collectors](8639aabb-ef3a-4b15-83e5-7d02fd41741c.md) · *markets*
 - [Jewellers return to salt and pepper diamonds for a dash of individuality](21d00d2a-1e73-4e6a-9c0f-9086465900de.md) · *ft*
+- [High jewellery keeps its lustre with timeless themes](5f6ee00e-4d68-4600-b8ec-d48b64554f85.md) · *ft*
 - [Taken on trust: the art of the one-off jewel](5b8330bc-637f-4332-80a0-b92ec4bb25c0.md) · *ft*
+- [My Favourite Pieces: Carmen Borgonovo’s love of charms — like parts of her soul](a94d6589-0db1-4616-9575-84f95b19c6ca.md) · *ft*
+- [Prestige branding deals usher in sport’s luxury era](9f9990d3-62fc-4696-a934-c0c292e06616.md) · *ft*
 - [Houses link up to burnish jewellery growth at Kering](ec12fea8-88a6-4696-9e21-0981d4d6f42e.md) · *ft*
+- [Birmingham buffs its credentials as international jewellery hub](79d55258-57e3-4a6f-b247-365a8cf0934f.md) · *ft*
 - [Deconstructed watch: A Lange & Söhne Minute Repeater Perpetual](95357f11-0e3f-43fc-94ae-47ff768680b0.md) · *ft*
 - [On-the-job learning upended by AI and hybrid work](071089b8-839a-4f96-af79-394c08a146d1.md) · *technology*
 - [Attention is our currency: we need a punk media strategy](1131647b-5249-4552-aacf-1c81dab9bfe0.md) · *ft*
+- [Donald Trump calls Elon Musk a ‘train wreck’ as feud escalates over third party](c0a8e36d-559e-4306-ab4e-ad1066a1a241.md) · *ft*
 - [US stocks: rally or overcorrection?](23dcb650-df6a-47af-a722-bf6c4e434b38.md) · *technology*
+- [Liechtenstein hit by Russia-linked ‘zombie trust’ crisis](9581d545-2a2c-40cc-a7c6-14ddf31a06a4.md) · *ft*
 - [Investors pile into tokenised Treasury funds](24133257-62eb-41f5-9778-0be200fd3b7d.md) · *markets*
+- [Have we reached peak supercar?](3e7fd06a-868b-4e49-855d-ebef7f3f2e05.md) · *ft*
 - [‘No honour among thieves’: M&S hacking group starts turf war](22cb54ef-1611-4aef-b671-16316280e3fb.md) · *technology*
 - [US immigration shift may have profound economic consequences](c370c8ce-74f6-42b5-9cba-141edef8a50d.md) · *ft*
 - [US public colleges expand PE investments despite downturn](b5d5e601-af52-49ee-9eea-b04d3d2d9672.md) · *markets*
@@ -30,8 +39,11 @@
 - [Alan Partridge swims boldly against the tide in his From the Oasthouse podcast](1f54d1b1-662b-406a-9c4c-2686aa7c50c8.md) · *ft*
 - [BlackRock tried private credit once before. Will this time be better?](8e326f55-9b23-4eeb-aacf-dc724eb1734c.md) · *markets*
 - [I miss those heady days of wearing shoes indoors](e5c95cb1-4ab9-45af-92cf-bdad001ee971.md) · *ft*
+- [Board-CEO ties are being put to the test](fdf81f3d-f9fe-4e4b-8834-4bb9d44301ac.md) · *ft*
 - [An ode to animals, hooked on plastics — and other notable new books on the environment](0200b6f8-735e-4b10-b6cf-477ea827b9f1.md) · *ft*
 - [The global economy is suffering from the Rashomon effect](67d83887-09a0-4178-8cce-2ef6e9688b5f.md) · *ft*
+- [EU and China stand-off over climate action before Xi and von der Leyen meet](0ffe094b-52f0-499c-9b5c-c89743ba5d4d.md) · *ft*
+- [Transcript: US stocks — rally or overcorrection?](8ba8fdaf-f52d-41d8-a468-7bb06ff04731.md) · *ft*
 - [The roots of the British malaise lie in a sick economy](8a4995cd-1f4e-4d39-a20f-880122a80853.md) · *martin-wolf*
 - [Forcing pension funds to buy UK assets is ‘form of capital control’, says Lloyds boss](1933035e-cf36-4372-bbf1-c237acc225f5.md) · *ft*
 - [Independent labels appeal to EU over Universal’s $775mn Downtown deal](1c6315ba-1369-41b2-9ea1-5c31077a0a50.md) · *ft*
@@ -49,17 +61,21 @@
 - [Holding your nerve in Donald Trump’s tariff maelstrom](113c76ef-1d24-4d20-b47c-3d1ef9769c05.md) · *ft*
 - [Maternity wear group Seraphine collapses into administration](7f19dc46-e08c-4bd7-9454-82a9fcb75ae2.md) · *equities*
 - [Trump’s ominous ICE security state](b6a5a59e-6985-4634-9999-d892b04d128d.md) · *ft*
+- [Celine’s new designer makes a strong start](ef6d40b2-a15b-41f9-8c99-cfb7bf3b0870.md) · *ft*
 - [Chess: World No 1 Carlsen dominates in Zagreb despite another loss to Gukesh](82daa733-8cfa-40e5-95cb-b693b429a804.md) · *ft*
 - [Turkey to probe opposition leader for insulting Recep Tayyip Erdoğan](0135418a-e90e-4b22-9c8f-cbdba9c20628.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](e6da53d4-16dd-4320-a144-2b7381c55dd0.md) · *alphaville*
 - [A chance for Europe to rise](ba6c99fd-703d-41a0-9684-3363e79af569.md) · *markets*
+- [Sabrina Carpenter at BST London, review — a joyous spectacle of camp sexuality](483a35d0-fe1a-4040-aef6-f760a9582198.md) · *ft*
 - [Electric boat enthusiasts navigate uncharted waters](77b13db2-714d-41f1-bf68-b5d71732d9a1.md) · *ft*
 - [Gas tanker leaks ammonia after suspected anti-Russia sabotage](b7e78820-0ba7-4dc8-b039-5bb0a9cb9122.md) · *ft*
 - [Russian transport minister fired by Vladimir Putin ‘dies by suicide’](98e20172-2d9c-4918-a247-9cba294c04f3.md) · *ft*
 - [Downing Street leaves door open to higher UK taxes on the wealthy](3357384d-a04f-4f38-ac49-9770ce882a48.md) · *ft*
 - [Tesla shares sink after Elon Musk says he will launch new US political party](b69a2f75-9e36-4cca-b8cc-5ead166408c5.md) · *equities*
 - [Volodymyr Zelenskyy vowed to replace US envoy criticised by Trump allies](d20e1430-8328-47b8-9429-8ca54f41d153.md) · *ft*
+- [AI data centre group CoreWeave strikes $9bn deal to buy rival Core Scientific](7a304ced-f737-4ecd-959f-b72e45fa9f2f.md) · *markets* (technology)
 - [The Nine Jewelled Deer review — Buddhist fable becomes an irksome opera](0d5e6eb6-b506-4f1b-80e4-14a0290a91d0.md) · *ft*
+- [Cricket, Christianity and the search for English identity](2e5e0407-3c69-4ead-a6a0-a93f953129f2.md) · *ft*
 - [America’s police-industrial complex has a meme stock](5b44d353-27db-477c-bd0f-222dac6e7539.md) · *equities*
 - [Royal Gold agrees acquisitions worth $3.7bn as record prices drive deals](b6406d4a-5674-4296-9276-4aac5e1135af.md) · *markets*
 - [Europe must act now to seize Russia’s frozen assets](2115bdc8-aa04-4176-b184-dcf4c8dbfb53.md) · *ft*
@@ -69,8 +85,12 @@
 - [Fox got a big Trump bump — now comes the hard part](df1acc48-1407-4345-80cb-27015a8fcdd2.md) · *lex*
 - [Jane Street to contest Indian regulator’s manipulation charges](6cf91467-4dd6-4dd7-97c6-c30a6a1f7afe.md) · *ft*
 - [Emmanuel Macron and Keir Starmer to focus on migration and defence in talks this week](0a90139b-2a69-49b0-9fcc-e6234ab71329.md) · *ft*
+- [Italy arrests alleged Chinese hacker wanted by US for industrial espionage](f7299b6f-2b58-46c0-bbe5-e650357e8f48.md) · *technology*
 - [BCG gets caught up in a scandal in Gaza](d35d2dc3-8fcb-4f56-b42b-97326fa05d94.md) · *ft-view*
+- [Iran’s president says Israel tried to kill him during 12-day war](65f35602-94e5-41c6-869a-4192550e9eb0.md) · *ft*
 - [BP bolsters board with former Shell executive Simon Henry](5283c2ff-9587-4e00-a6aa-f14bca07e781.md) · *markets*
 - [UK officials hopeful steel industry will avoid 50% US tariff](7ba73c46-20dd-4837-b3ec-a18fd6c8b88a.md) · *markets*
 - [UK seeks to rein in employers’ use of ‘gagging clauses’](8480e834-1088-477f-9597-cb9246692b11.md) · *ft*
 - [Brics nations hit back at ‘emperor’ Donald Trump over tariff threats](20cd337b-4a33-4a5d-ac70-55cca3f102f9.md) · *ft*
+- [FirstFT: White House pushes back against claims of weather service cuts](3c9190ca-03e2-4beb-afb4-bbbe9aa5983a.md) · *ft*
+- [FT Crossword: Number 18,101](30a0e49e-ef08-453e-b7a9-a20798d08474.md) · *ft*

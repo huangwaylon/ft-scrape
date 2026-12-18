@@ -1,7 +1,12 @@
 # 2025-10-24
 
-18 articles · [October 2025](../README.md)
+39 articles · [October 2025](../README.md)
 
+- [Letter: Following the logic of the Oval Office card trick](c90415b7-6f98-420f-b15f-f250ec24bff2.md) · *ft*
+- [Letter: European securitisation fears are unwarranted](e80846ac-543a-4fe8-a767-dde3f3adcede.md) · *ft*
+- [‘We put our fortune in a Vipp bin’](20162ecb-5480-40c9-8a1b-475fe9e29ed0.md) · *ft*
+- [Viktor Orbán’s Hungarian elite humbled by maverick mayor](bf7fbf65-e8f5-4013-a69f-e65ac92074eb.md) · *ft*
+- [Downing Street ‘vipers’ nest’ causes civil service dismay](e7c6c94e-7d7a-42fe-b9a1-eef00ab2182b.md) · *ft*
 - [America’s risky bid to make Argentina great again](6965ed28-4fb0-47dd-8a76-a8c3c39a9ca8.md) · *gillian-tett*
 - [Will AI lengthen lifespans or shorten them?](eac9e5e4-5401-4411-9a69-c037b609c0cb.md) · *technology*
 - [How Belgium’s premier scuppered Ukraine’s €140bn EU loan, for now](69df2b6d-6ebb-4af7-8893-33289d44ba84.md) · *equities*
@@ -10,13 +15,29 @@
 - [FTAV’s further reading](d348eb31-33e1-4ff1-bc4b-f598a14bcd3d.md) · *alphaville*
 - [Are markets in a bubble? You asked, Katie Martin answered](8da55087-4cb7-4270-baaa-873dc09dd18e.md) · *equities*
 - [EU accuses Meta of failing to police illegal content online](d914e7a3-c008-4eca-bd3f-dab0f8ef673c.md) · *technology*
+- [Business books: What to read this month](8bb8f76d-e14e-45e2-a100-b9e85b52ba42.md) · *ft*
+- [True Nature: The Lives of Peter Matthiessen — on the trail of an explorer, writer (and spy)](1cb7b83b-9e02-413f-8bba-d02ebc8b22e3.md) · *ft*
+- [Europe has become a risky place for corporate green claims](4f3e072e-d136-4174-ad74-d5bbc14e8a99.md) · *markets*
 - [Repeat FTAV Pub Quiz winner, we repeat, repeat FTAV Pub Quiz winner!](727d5fae-507f-427b-8ed2-266ce2d77dc9.md) · *alphaville*
 - [How a 90s restaurant chain became a Wall Street ‘it’ stock](25edacb9-3966-4959-8f4f-356c53d95212.md) · *lex*
+- [FT Weekend Magazine Crossword Number 765](8792776d-f3ed-414c-ade9-2d12fe71270e.md) · *ft*
 - [FTAV’s Friday chart quiz](0dbcb796-4821-4009-a11b-a0e02e64b53d.md) · *alphaville*
+- [Flying blind](c6572907-13ff-47b6-b6b3-f7c4da5b96be.md) · *ft*
 - [Rare earth miners are set to come back down to earth](c8b061cc-c1e2-4589-9c08-88ce90781f1e.md) · *lex*
 - [Trump Jr-linked drone company wins Pentagon contract](4cedc140-4a02-4ab6-9f78-93dd8c51aeef.md) · *technology*
+- [Trump and Ukraine: tracking the US president’s shifting signals](f08ab603-4fef-4eff-8418-b575be45362d.md) · *ft*
+- [Who’s benefiting from Trump’s presidency?](8cbbf086-a0cd-45b3-9f34-d9fad236c554.md) · *markets*
 - [Stockpickers: Softcat, Whitbread, Bloomsbury Publishing](55b22a26-3d03-4f8c-b902-5f939e44a75f.md) · *equities*
+- [Arab states push back on Tony Blair role in overseeing postwar Gaza](1f794239-858b-4c7a-bdf4-717c140baf11.md) · *ft*
+- [Labour fears of voter backlash grow as Reeves looks at income tax options](6c3fbe9f-7607-49ea-8ff3-2bcf7b21de45.md) · *ft*
 - [Labour’s Welsh humiliation marks a realignment of UK politics](b659fa0b-23a2-4117-bf3a-7a7f7458d4ba.md) · *ft-view*
 - [Nuclear treaties offer a blueprint for how to handle AI](767d1feb-2c6a-4385-b091-5c0fc564b4ee.md) · *technology*
+- [Washington deploys aircraft carrier group to Caribbean](84f173b4-ac48-43d2-a5e8-f49b69496876.md) · *ft*
 - [US stocks hit fresh highs after softer than expected inflation figures](f686f0db-87fd-4a06-bb5a-aa5d4213e328.md) · *equities*
+- [US sanctions Colombia’s president over alleged drug trafficking](3b8b759d-623c-4a6d-8be0-813781ba3320.md) · *ft*
 - [X’s advertising boss leaves in latest departure from Elon Musk’s businesses](9a11ffa8-aa4c-40d4-982e-ede163b8a0b2.md) · *technology*
+- [FT Crossword: Polymath number 1,358](16ea0e93-c2d5-456d-b294-046130badf04.md) · *ft*
+- [Letter: Out with the new, in with the old](2382bf0a-c9b5-4f6c-831b-2cf216441220.md) · *ft*
+- [Letter: How non-doms could ride to Reeves’ rescue](922f720e-7920-4ac3-8327-829dc1f29304.md) · *ft*
+- [Letter: Farage’s vanishing act](4f11f0d1-f7a2-4d26-a0c0-1258582a607e.md) · *ft*
+- [Letter: Talent is directed by capital, not the collective will of citizens](ab27bdb5-5eb9-4ae8-862b-c7d616c9d846.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-04-22
 
-90 articles · [April 2025](../README.md)
+92 articles · [April 2025](../README.md)
 
 - [Letter: Von Neumann’s elephant](3d21f85b-7e0d-4f7f-a679-d99c51c26de5.md) · *martin-wolf*
 - [Letter: Luxury’s counterfeit reality](9f859a44-4c8f-4572-9ea8-fec86932d2cc.md) · *ft*
@@ -17,6 +17,7 @@
 - [Bertelsmann chief seeks to revive €3.6bn French TV merger](1e53aa47-9147-42bf-9474-e91fe81de120.md) · *ft*
 - [Global energy supplies still vulnerable to shocks, warns IEA](1662097a-e61c-4c38-b3f5-f431b7447527.md) · *markets*
 - [Can Bayswater level up with the rest of prime central London?](e66fb3f4-03dd-42e9-9b76-937477b7450c.md) · *ft*
+- [If only it were as simple as no more excluded children](28815254-b76e-4594-9a8d-47cf5ab6359a.md) · *ft*
 - [Obsessed with: pickles — why it’s crunch time on London’s culinary scene](1d726c4e-a4ad-437c-8a58-7b4293930818.md) · *ft*
 - [India under tariff pressure to give Amazon and Walmart’s Flipkart full market access](ac858997-8dc4-495f-ba9e-81b8f9758332.md) · *ft*
 - [Virtual photography game is a window on the world](9e45316d-d701-49d8-bf1d-2c3cfb33ca15.md) · *technology*
@@ -57,6 +58,7 @@
 - [Sifting through the Trump inauguration receipts](aba2428b-7320-4daa-84f6-9cc0617caeb4.md) · *alphaville*
 - [Spain to meet Nato’s 2% defence spending target this year, says PM](ebc65180-e603-4aa5-9ff0-bce792694221.md) · *ft*
 - [Europe’s opportunity amid Trump’s chaos](fbd4d3c8-5748-49b4-a5d5-efc48f62c7b9.md) · *ft-view*
+- [IMF cuts UK growth outlook and predicts further BoE rate reductions](4af88dc5-a81e-44bb-b4e3-b5fb15afe8b8.md) · *ft*
 - [Trump’s attacks on Fed chair Powell worry investors](c9964697-eec4-49ce-a989-787cd5762cad.md) · *ft*
 - [IMF warns of rising US recession risk and defends Fed rate policy](d47218f0-6612-41bc-9137-25f19a3d2c4a.md) · *ft*
 - [Dollar rout forces UK currency risk specialist to suspend shares](c7b6bd91-cabf-4378-a88a-31ea6278c2d9.md) · *markets* (equities)

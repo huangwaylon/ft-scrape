@@ -1,29 +1,41 @@
 # 2025-06-17
 
-126 articles · [June 2025](../README.md)
+163 articles · [June 2025](../README.md)
 
 - [Donald Trump leaves G7 early as Iran-Israel conflict intensifies](43e78fad-7091-436f-a2a5-1f8c8549581f.md) · *ft*
+- [Australian shipbuilder says it would be ‘strange’ if government approves Korean takeover](550a10cc-1240-4a12-8f4d-1a01933de874.md) · *ft*
 - [India’s air crash committee: too little, too late?](e1dab79e-2344-4027-9f97-e231c560d76c.md) · *ft*
 - [Trump's Tech Bros: The tragedy of Elon Musk](1658f49b-aa73-47b3-b5af-24c35de82384.md) · *technology*
 - [What Trump’s golden share means for the Nippon deal](77a81446-4401-49a3-bbbf-073248984bc8.md) · *ft*
+- [Marketers courting Gen Z aim to hit the right notes](c3709f51-c28b-4530-b1c2-af108c0fa260.md) · *ft*
 - [The scourge of the non-compete clause](0c9e4ac6-03e5-4ed1-aae3-2ece50e3ed03.md) · *ft*
+- [Why brand desirability is key to longevity](f285ab76-faeb-4a28-b89f-ba0e1d37a431.md) · *technology*
 - [EU weighs carbon tax on home heating and petrol to fill budget gaps](8a2e2411-9e4b-41bb-9dc8-fb5eadfd0e67.md) · *ft*
+- [Chinese brands extend global reach](da3f9dd0-579b-4496-b657-ebbe81b43e4a.md) · *technology*
 - [The business of Black hair: inside a $10bn global industry](365d696f-c293-462a-bbdc-131838954705.md) · *ft*
 - [‘They’ve got 20 Canalettos in the dining room!’ How to hang a painting like an aristocrat](619bc24c-1ca3-402f-bdb8-1e7d0a8d22c3.md) · *ft*
 - [Rachel Reeves considers changes to non-dom inheritance tax amid UK ‘exodus’](ba781c26-f3f0-4657-bad7-d47337353790.md) · *ft*
 - [This is Europe’s ‘global euro’ moment](4d5dea18-bc4b-4ccf-94d3-1973fd1467cc.md) · *markets*
 - [Supply-demand forces are favouring equities over bonds](10551778-a4d9-4d1d-8e1e-ac51fae554c8.md) · *equities*
 - [Inflation error fuels concern about UK economic data](22eecb9f-29c9-44f7-a4ec-251bfe47d08f.md) · *ft*
+- [Mid-tier UK law firms hand big pay rises to junior lawyers](ff5497de-1821-4121-8cc1-bca04c2183b1.md) · *ft*
 - [Tehran chokes in gridlock and dread](a29a0659-f7a5-4ba0-835e-19c24d66b487.md) · *ft*
+- [Women business leaders face surge in online abuse](3190cce1-0e9b-4cff-86f3-1a9108a27e29.md) · *technology*
 - [‘Don’t try to be a teenager’: lessons from Abrdn’s disastrous rebrand](ee9bf2d2-4b4b-4ec2-818d-96ba31541059.md) · *markets*
 - [EU spurns economic dialogue with China over deepening trade rift](81700fc4-8f23-4bec-87e9-59a83f215431.md) · *ft*
 - [Rise of ‘dad allies’ helps shift childcare burden](87e9dbb2-883b-4aad-9779-fc0f7d1c54b3.md) · *ft*
+- [How trauma changed my career path](d433c39d-de7e-48e0-ba68-32481674de41.md) · *ft*
 - [Trump administration pushback hits US gender diversity efforts](c234079a-f5cb-455e-a3dd-bc44de7235ee.md) · *ft*
+- [Olympic product placement: ‘I can’t just give out 17,000 phones. It needs to return value’](f522060a-da6c-4344-b8fc-0375e36049eb.md) · *ft*
+- [Fun water-resistant watches for less than £300](4427b464-df7f-4e79-98c8-459218720b4f.md) · *ft*
 - [EU should be open to resuming Russian gas imports, says Austria](f1272e5c-8d61-4ad1-bee7-a9f9c0b4ef82.md) · *markets*
 - [KKR-led bid for NHS landlord Assura hit by shareholder opposition](f2d58232-761e-43fb-80b9-76c2850d4404.md) · *markets*
 - [How the culture war is remaking advertising](88949dbf-7be3-47ed-a6e2-48064bd3fa26.md) · *ft*
+- [Three top golf courses within swinging distance of Edinburgh](c8040556-68af-4ac0-8437-8ee6a61f0682.md) · *ft*
 - [London trains firefighters for higher risk of summer wildfires](fe845ab5-2f2d-40da-8ec9-4bedb1a63c0e.md) · *ft*
 - [Banks boosted fossil fuel finance by more than a fifth in 2024, report says](dbb34bdf-fff6-4df3-93ea-de779b5783e7.md) · *ft*
+- [From cars to handbags: can Renault’s Luca de Meo revive Gucci owner Kering?](33f45b1b-e826-49ce-bca6-e7ff764d58b9.md) · *ft*
+- [Brands battle for trust in testing times](eba14eaf-69cd-4976-84d9-56348385af49.md) · *ft*
 - [Can women’s career success be a recipe for divorce?](2c184509-86b4-46c8-bba9-d74a4ba4b9ab.md) · *ft*
 - [Spotify’s Daniel Ek leads €600mn investment in German drone maker Helsing](cdc02d96-13b5-4ca2-aa0b-1fc7568e9fa0.md) · *technology*
 - [Can the City’s most hated tax survive?](2dda6891-5c7b-48af-9996-865c06d746fe.md) · *ft*
@@ -31,9 +43,11 @@
 - [Howard Lutnick hails Donald Trump’s $5mn investor visa as almost 70,000 apply](468b885d-679d-4419-8d6b-2a7d708d6c6e.md) · *ft*
 - [Clay mates: ‘It’s like having a Dyson purifier embedded in your walls’](25158861-f5d8-4c1c-b2d1-3189b8b62156.md) · *ft*
 - [Transcript: What Trump’s golden share means for the Nippon deal](f8a7fcab-4612-4098-93e8-631586bad207.md) · *ft*
+- [Transcript: Trump’s Tech Bros — The tragedy of Elon Musk](2dceebe8-526d-4cb5-9ed6-1b47f249947e.md) · *ft*
 - [Bank of Japan to slow exit from bond market purchases](63febd53-5b4a-416d-ba75-5fea322f1be6.md) · *markets*
 - [Air India crash hands owner Tata a defining crisis](6c4584d1-3554-4863-871b-27dc1edc831e.md) · *ft*
 - [Juncker defends EU enlargement freeze and calls for new approach](73beff8b-b143-483c-ab7c-03f98fd5ff5f.md) · *ft*
+- [Russian missile and drone attack kills at least 14 in Kyiv](07799883-bfd4-422e-854e-4ace14a4786c.md) · *technology*
 - [FTAV’s further reading](335dc023-ac44-4c87-9608-c75c25938b4b.md) · *alphaville*
 - [War and the Fed](499612e1-e10a-477d-804d-b7f9a9557909.md) · *unhedged*
 - [Q&A: How has Labour fared after one year in power?](692c92d5-e9ba-47ca-81a0-7a494d7c8425.md) · *ft*
@@ -42,6 +56,7 @@
 - [Correction: Stephen Roach](b574f217-d160-486c-af82-806ab4ece087.md) · *ft*
 - [Ireland returns AIB to full private ownership after crisis-era bank bailout](5fae918c-0077-4e05-9d55-c8f7387cb23c.md) · *ft*
 - [Letter: Turbo blurbo](63a3145b-bdb1-47e7-94d7-03334f9fd07a.md) · *ft*
+- [Letter: Why banks keep schtum on poaching of junior talent](b306179a-ac82-43b4-8b91-84e4643b2fb7.md) · *ft*
 - [Letter: Hong Kong is ‘not just another big Chinese city’](fb724b2c-a2dd-4727-8d6e-df93c8e99f27.md) · *ft*
 - [Letter: UK pension reform is vital to the economy](5c2d072a-1b18-41b6-a7ff-d4d33c78e57f.md) · *martin-wolf*
 - [Global oil supplies forecast to outstrip demand this year despite Middle East war](735386a1-eae6-4f41-b573-b2a52cf74417.md) · *markets*
@@ -49,10 +64,13 @@
 - [Labour’s policies on non-doms and welfare risk pleasing no one](f41e0e73-510d-4728-ba07-e14be6e2f137.md) · *ft*
 - [The era of sudden shocks — revisited](16feefb7-e968-4531-8d96-ca4d7cded330.md) · *alphaville*
 - [Head of budget brand Dacia among contenders to succeed Luca de Meo as Renault CEO](edb764bf-5361-4142-a4db-c17c21038a75.md) · *ft*
+- [Wall Street leans on stock traders to cushion dealmaking slowdown](d350da60-36ce-474e-a019-4f648cb145eb.md) · *markets*
 - [Why the World Bank embraced nuclear energy — and what comes next](9afff10d-4863-46c7-9918-9e8b9e893513.md) · *ft*
 - [Best summer books of 2025: Literary non-fiction](344e536b-1698-4cef-89b0-48fae3d3c0cd.md) · *ft*
 - [Norway launches full-scale industrial carbon capture project with billions in subsidies](3c24e938-9eb0-438f-8db4-5c69733af6ec.md) · *markets*
 - [Kraft Heinz to strip artificial dyes from Jell-O and Kool-Aid by end of 2027](5df83f9b-f6b1-4d7c-a99c-5c6d654d6556.md) · *ft*
+- [Central banks struggle with dodgy data](fd9020c5-5494-45d2-adec-2e2f0c0f32ad.md) · *gillian-tett*
+- [Poundland aims to shut up to 150 stores](7fb9a26a-3df2-49b6-8db1-7c283bbea54a.md) · *ft*
 - [Return of the American assassin](e1720df9-1568-4623-a2b9-f4819a507218.md) · *ft*
 - [Canada is finally backing out of its corner](92e49bc6-40fe-466e-af3d-059629f4a0d0.md) · *ft*
 - [Another chance for a brush with Benko](f37935d3-4d70-4899-bf2d-76393f127116.md) · *alphaville*
@@ -67,22 +85,28 @@
 - [Brussels to loosen merger rules for defence companies](e7600fc9-f3ad-4c40-81de-22d90482c7e1.md) · *ft*
 - [Britain’s legions of brokers fight on](deed78b4-6556-4d97-b6bd-2f7b6de100bd.md) · *lex*
 - [Best summer books of 2025: Sport, Health and Wellness](29f2c607-bb82-4c89-a70e-a80535b15b4e.md) · *ft*
+- [UK should hold traditional census in 2031, statistics authority says](7d429dbc-5939-4706-96c4-175cac7953f7.md) · *ft*
 - [Elon Musk’s xAI nears $9.3bn equity and debt deal](3ddd2ece-15eb-4264-9dc7-2a2447833a23.md) · *technology*
 - [Spain’s blackout probe faults both grid operator and utilities](73231e72-f825-44c7-b601-dfa907f28e1e.md) · *ft*
+- [Data collection on England’s grooming gangs is a ‘disaster’, says Casey](4e5c334e-48a1-4b20-ad71-4551caf382c7.md) · *ft*
 - [For Starbucks, China is a big market with little appeal](7a16ce70-02a0-4312-8fb6-8d07492b3d72.md) · *lex*
 - [Netanyahu is good at starting wars, but it’s ending them that matters](8d75baf6-6756-4d52-a412-bc90bbbde11a.md) · *ft*
 - [Storehouse review — immersive show about misinformation is itself muddled](f52a7e39-65ba-4ebb-b68d-a91b37e8ca14.md) · *ft*
 - [Luxury watchmakers embrace solar](70a9145b-e633-4710-87b5-b59ecbc2a601.md) · *ft*
+- [Does salt bathing really work?](31daac0a-24fa-4980-99cb-bd674602a05a.md) · *ft*
 - [Keir Starmer says small boats crisis in English Channel is ‘deteriorating’](f2949840-db69-437c-98fb-c7c341166506.md) · *ft*
 - [Trump Mobile may mark a golden moment for US upstarts](c4fcbffc-7e99-42a5-b48c-0de4ca390f91.md) · *lex*
 - [For whom does Trump govern?](31f40bc4-9d19-41b8-ae4e-d3ef07a38b29.md) · *martin-wolf*
 - [Meanwhile, in the British army…](64402e96-d50a-48d3-bee6-8eaad78df7e1.md) · *alphaville*
 - [Airbus says dispute with Dassault is threatening fighter jet project](a38f6f36-6284-428c-b8af-fe6d6d7db0dd.md) · *ft*
+- [Finance blog raided over suspected Swiss banking secrecy law breaches](f54656e6-2e9d-4e22-b363-9d0979e323dd.md) · *ft*
 - [Rolls-Royce calls for government to back plans for new aircraft engine](85f41678-b967-41a5-8038-db7b05f942ef.md) · *ft*
 - [Russian court approves state seizure of Moscow’s second-largest airport](60dd14d4-6a50-4197-9301-1c6060732eca.md) · *ft*
 - [Donald Trump calls for Iran’s ‘unconditional surrender’](00996449-94bf-48d5-ad8c-21eef78a91f4.md) · *ft*
 - [Labour’s miscalculation on taxing non-doms](542abc05-3db1-4902-9bac-fd993f859ed7.md) · *ft-view*
+- [Safety checks find ‘no major concerns’ on Air India 787 fleet, says watchdog](dc4487d2-6a2d-491b-afe4-28f217a5c05f.md) · *ft*
 - [Iranian state TV anchor becomes a symbol of resistance](fef12109-3954-4dd6-a8fb-020b2355bbee.md) · *ft*
+- [Visual analysis: GPS interference raises risk of accidents in Strait of Hormuz](ac3c571f-2c4e-4c57-b582-21e2b27170f8.md) · *technology*
 - [New York mayoral candidate detained by federal agents at immigration court](dbcc456b-ca41-4acd-85d9-56681bdf62a9.md) · *ft*
 - [Donald Trump’s abrupt G7 exit causes disquiet among other leaders](65afddc8-9e02-459a-96fb-46a8f3598926.md) · *ft*
 - [What the Israel-Iran war means for markets](180f6583-581c-45d6-8ceb-e1ba21394bf7.md) · *markets*
@@ -92,19 +116,28 @@
 - [FDA chief seeks to soothe US biotech fears over drug approval timeline](ad98ff51-da9c-410f-8c7e-795f08ba2297.md) · *ft*
 - [Correction: Fordow uranium facility photograph](eb0acb89-69bd-4cfa-9483-0e6171a3bd9b.md) · *ft*
 - [FT Crossword: Number 18,084](671983ce-3851-4132-a343-3cda8d4360e3.md) · *ft*
+- [Trade war looms over voices of global business in China](3e23fa59-e64f-463c-9db3-c009cbc9f7f4.md) · *ft*
 - [HSBC considers ordering all staff back to office 3 days a week](710e2e9b-72f4-4bc6-9453-fde4d8acd1c7.md) · *ft*
+- [Trump fails to pull Israel and Iran from the brink of war](f484c0bb-c39f-4847-b719-f500dbca4ba0.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](0118bd8f-ba92-4140-b5c3-863fb725c47d.md) · *ft*
+- [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](042bdbd0-e77a-459e-ba2f-fc17cebdfa7b.md) · *ft*
+- [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](080b1819-6b61-4b25-ac91-e1359db51d48.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](0c9b0184-3b17-4897-a96a-797f8a678765.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](0e6606cf-7f5f-4b24-b460-ae41a245ccdb.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](0fe3f082-e989-42dd-92a0-b92be372f7ca.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](135d62bf-d4f7-44b3-af3b-fb4fc6fda74a.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](1be853cb-6921-41c0-9983-61f800ca8334.md) · *ft*
+- [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](2e275dd8-6572-4557-9089-492bcf3dd822.md) · *ft*
+- [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](2ff5af93-2695-443b-8013-e99decc96151.md) · *ft*
+- [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](3135354a-45c0-4299-8931-4b100f637e32.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](3178d976-945b-431a-8171-7c5dedfe972f.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](31b35713-5356-4fbd-9549-a1b7a0d2bc80.md) · *ft*
+- [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](3a5dac26-f4c9-4b4d-84f7-bda00a8903db.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](3e317e6d-113f-498b-8e6b-30cdb0356d7f.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](3e6c6470-21e5-476a-a90b-4403dbc2c46a.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](45ea5c9f-c2e9-4af2-b5fc-d9071b032ebf.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](5dc1924f-a394-46e1-a5a9-e56ab6db8121.md) · *ft*
+- [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](69141a70-90e3-47cd-8fa0-806fcf675661.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](795759d1-c699-4dae-a26c-d1cd6c06b7fc.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](79b5e8e8-0c15-4e56-b837-38171fb58c89.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](8d136005-d458-426a-acf9-cb8aa142e4e4.md) · *ft*
@@ -114,17 +147,21 @@
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](9a3557e6-5d20-46b6-af23-f4e1111c2e9f.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](9e9ba480-2f77-4898-8b2a-40a96f68bf21.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](9ebeef2a-72aa-4899-88a1-00dbde6897fb.md) · *ft*
+- [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](a6a9b2fd-727a-4703-8f59-62bc1140de41.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](b781c667-5900-4305-a586-b80bafd92a53.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](bade1561-cc99-4054-9196-fa203a96a774.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](bdc75969-5881-4641-b071-acf3ed997777.md) · *ft*
+- [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](be67e8dc-2907-4ceb-813d-09188331e221.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](bef16ef4-5fde-46bd-9c1f-cb1042eb223a.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](c3345bdf-122c-4750-ae9e-0fd4c3754e23.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](ca1c323c-2fb8-44fb-b01d-ded250d985de.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](ce4371a0-c7fe-4088-960c-84b3692e3296.md) · *ft*
+- [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](d0ab229b-e742-46c6-8a83-10b384b079e8.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](d248ce4e-cc6c-47c0-8f27-dd09fb9f42e2.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](d8c30084-fa02-43b4-986f-22054c811a6f.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](df06b318-a215-471b-8db3-d04ae6b4819f.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](ecd2c7f7-d465-4f7e-83a8-b145a29f43d5.md) · *ft*
+- [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](eed5ec63-b3d1-451a-bdf8-cf570d047c87.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](fa66f36a-5934-42fd-b096-9fbb25ed8bf9.md) · *ft*
 - [Israel-Iran day 6 as it happened: Trump says he ‘may’ or ‘may not’ draw US into conflict; Iran’s supreme leader warns of ‘irreparable damage’ if Washington launches military action](fc48af92-4742-4814-ae69-60fb3fa46c56.md) · *ft*
 - [Donald Trump plans to delay TikTok ban for a third time](ce315a91-9e3c-493e-b19f-b04a48f909bb.md) · *markets* (technology)

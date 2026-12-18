@@ -1,12 +1,94 @@
 # 2025-09-24
 
-8 articles · [September 2025](../README.md)
+90 articles · [September 2025](../README.md)
 
+- [Trump links autism to Tylenol](8c37723c-4f25-41c9-8a95-ce12106b7206.md) · *ft*
+- [Letter: Lost in translation](828d6381-21ac-41d9-a6f8-18e4bc85fe4d.md) · *ft*
+- [Letter: Should UK citizens sit a constitutional driving test?](9a6fdf2f-5b67-4461-b2cb-5682b1db4503.md) · *ft*
+- [Letter: Editorial wishful thinking](63721d52-a6ec-4bd9-a725-8a507f6a6ae5.md) · *ft*
+- [Letter: It’s black hole baloney](016e72f3-9809-474f-a408-6ac9b82549cf.md) · *ft*
+- [US companies love AI. But can’t say why](1a592bc8-03d6-46a3-90a4-5ed8c0561e77.md) · *technology*
+- [A subprime auto lender collapsed. Wall Street has questions](3fec94bc-0fc2-493d-8276-5dde445fcc60.md) · *markets*
+- [Scotland’s electric trains spark optimism for a greener railway](c6175859-9cd9-4aaa-831e-346e540d8184.md) · *ft*
+- [Why a hotter Mediterranean is a problem for sailors](c64c0e05-3ead-422e-bbf4-27ac3f06653b.md) · *ft*
+- [Big banks unwind Hong Kong retreat as dealmaking booms](60900d56-7412-4d6e-89ab-9a4b84fbdbd0.md) · *ft*
+- [EU hired advisers on ‘forever chemicals’ who worked for manufacturers](a0be090f-a376-4cb0-8ef7-58254d080d0c.md) · *ft*
+- [Sailors embrace green tech with electric motors and solar power](0da3ab58-d77e-4240-9310-88ad56293bb0.md) · *ft*
+- [Bigger, new-build superyachts selling despite market downturn](aa21e3c7-ad0f-4be7-aaac-fde720f28ef5.md) · *ft*
+- [We will frock you: inside the starry world of costume house Cosprop](c369ecb3-5e98-496c-9093-36bd74d8bb87.md) · *ft*
+- [Nett Hier! What Baden-Württemberg has to teach us about viral marketing](f9b306d3-518c-49c7-9905-240b8d8dfa0d.md) · *technology*
+- [New Zealand woos the wealthy with ‘golden visa’ changes](76ca455c-3b16-4413-8738-3f17431d125b.md) · *ft*
+- [Tate’s bringing together of its Picassos is glorious — with one major caveat](d50207c0-84d7-46c9-be13-bacc0031f781.md) · *ft*
+- [Titan Octopus: a spectacular fall from grace](6c9b0a99-efd8-407b-ac9f-5c8a40a7b09f.md) · *markets*
+- [India’s polo-playing steel tycoon behind bid for Thyssenkrupp’s steel unit](a04b56fa-5cd8-4553-a812-93c873b39627.md) · *ft*
+- [Nick Khan of WWE: Pop culture is key to keeping younger audience engaged](da2fe167-41b6-4607-afa4-05d7ebc0205c.md) · *ft*
+- [A History of England in 25 Poems — verses in search of a national character](6948f0c8-20bf-4bdd-bbdd-7f16208f331c.md) · *ft*
+- [The lingering wealth gap in Saudi Arabia](23ac98f8-c65f-4c44-992f-e3e1182fddbd.md) · *ft*
+- [Italy weighs freezing its retirement age at 67](af2d2bb6-5095-4ff8-ae25-6ce826c0414c.md) · *ft*
+- [Sanjeev Gupta sells Dubai mansion as his business woes mount](4ffab56c-dadd-4edc-989d-602326c51c6f.md) · *ft*
+- [‘A terrible traitor’: Keir Starmer faces discontent from the left in UK cities](54f861ed-6bae-4a12-adcd-58c2222a11e6.md) · *ft*
+- [UK tech group Signal AI raises $165mn from US investor for global expansion](d2913fba-a867-4b63-9fed-1dd2e1c65453.md) · *technology*
+- [RIP to safe havens](2ad561fc-03f4-47b5-8537-7e58355d16d2.md) · *markets*
 - [For Gucci-owner Kering, cost-cutting is an up-and-coming trend](9285d53a-af61-43a2-9661-2d7d33948eb0.md) · *lex*
+- [Phillips’ CEO on Russian owners, bidding wars and its multimillion-dollar dinosaur](a643aa24-8d74-49e6-827f-9a6b667d70ca.md) · *ft*
+- [Ixta Belfrage’s best recipes for a cooking party](b225182f-463c-4c10-8ac4-f82f4837d204.md) · *ft*
+- [Trump’s H-1B visa caper will backfire](9fc8f69e-52dc-4552-bcde-e39eb6b0df84.md) · *ft*
+- [How should we pass our family business to our children?](3d6b4e7f-4e1a-4f63-a4f4-76a0d3fd7a58.md) · *ft*
+- [Pimco bets on fall in UK inflation to open door to deeper rate cuts](94fdd262-79e4-477e-8aee-703ce1c78925.md) · *markets*
+- [Nvidia’s $100bn bet on ‘gigantic AI factories’ to power ChatGPT](7cee5e77-2618-4ed4-b600-aee22238d07a.md) · *technology*
+- [Transcript: A subprime auto lender collapsed. Wall Street has questions](52054b29-bd68-4d2b-b395-0ad5a1d2c291.md) · *ft*
+- [Transcript: US companies love AI. But can’t say why](9232b857-ccc5-4eed-aec1-62c10a534e8d.md) · *ft*
+- [Man Group’s hedge fund blues](55a975e9-bffe-43ff-a0e2-0032cd76b0b1.md) · *ft*
+- [Letter: Beware a fairytale twist if you load up on bitcoin](2ed7ed6c-b957-4cb5-9f26-e8ce195f433b.md) · *ft*
+- [Letter: Another reason quarterly reporting still matters](8b221e6c-838e-4857-9959-973f67797d99.md) · *ft*
+- [Letter: Story of Pakistan’s bomb is more nuanced than that](57856a6c-feba-4e7f-ab64-39bbe8be187b.md) · *ft*
+- [Letter: US today has nothing on McCarthyism of the 1950s](3dfc292d-94f3-4306-89f1-37d49a881969.md) · *ft*
+- [Letter: Wetlands and other ecosystems are investable public assets too](a7f622de-e449-4724-bdcb-c055505e3910.md) · *ft*
+- [Powell and Miran speeches highlight the intellectual battle ahead within the Fed](0218c2e8-09e0-4eda-adfb-c26d5e6f86fe.md) · *ft*
+- [Sany’s electric trucks drive latest Chinese assault on global auto market](885d885d-052f-432b-bc3b-97fd675c944f.md) · *ft*
+- [New Zealand appoints Swede to lead central bank as economy faces ‘double-dip recession’](f65b4782-a7b1-449e-95be-de98f4a21cb7.md) · *ft*
+- [How Germany wants to kick-start the EU’s rearmament](65fb7781-feaa-4cd5-b8da-463f9aa7d7fd.md) · *ft*
 - [FTAV’s further reading](7e66fb1b-ec4e-4b3d-94b7-b01bc719773c.md) · *alphaville*
 - [First Brands and the private credit model](e9a86d05-98a2-42dc-8536-96074d878828.md) · *unhedged*
+- [The great Gucci soft launch](85547ae2-a8df-4b3f-b28b-22683d127445.md) · *ft*
+- [Transcript: China’s economy vs the world. With Michael Pettis](10cee454-d4c0-4421-9b64-e73684bbb27f.md) · *ft*
+- [Iberdrola to focus bulk of its €58bn investment on UK and US](85b746b6-f97a-4162-a7ba-af0639e7b0b4.md) · *ft*
+- [Typhoon Ragasa races towards Chinese coast as death toll climbs](127a8b79-8d76-4920-b946-ba5036488512.md) · *ft*
 - [The grimdark future of credit risk models](ce26f216-7271-4f7d-bf55-8776ae014495.md) · *alphaville*
+- [Ed Davey’s triple-front Lib Dem fightback](e1a53787-62e6-4c35-8e43-8e6a70d4e983.md) · *ft*
+- [On The Beach shares hit 5-month low after profit warning](420c3839-ac0e-460c-8217-e79b9541f7ed.md) · *ft*
+- [Tories double down on claim Starmer failed to declare support from McSweeney think-tank](0c7992a7-8af1-4ae7-8929-119f5f5bf974.md) · *ft*
+- [Who’s the baddest of them all?](fca0de83-e70b-4ea5-92bd-67a661a97f24.md) · *ft*
+- [Ukrainians take little hope from Donald Trump’s warm words](1830eeb3-a49f-4c50-b74f-a2783b47821a.md) · *ft*
+- [Europe’s necessary appeasement of Donald Trump](7d4866b6-28a9-4e69-9288-4e970447ffe7.md) · *ft*
+- [Angola seeks to buy minority stake in diamond company De Beers](7b0b6880-d7c0-4b7f-b185-cd969c08dea2.md) · *markets*
+- [German far-right cellist in hot water over trips to Moscow](8f68249b-e976-4aaa-8f67-c1fa4d464073.md) · *ft*
+- [Why world governments are still targeting fossil fuel output growth](73a4d061-6d82-49a6-af7a-6b08d591dc13.md) · *markets*
+- [Households should keep emergency cash, ECB study suggests](9eb622d3-7343-44d5-a75e-e04bfb22117f.md) · *ft*
+- [US in talks with Argentina over $20bn swap line](4127c3b5-54c8-49f8-94fc-fe727b207505.md) · *ft*
+- [Chapel Down scraps £32mn winery after demand for English wine slows](c3ac127c-8c16-4236-97c8-55f686dcb98c.md) · *ft*
+- [European Central Bank to remain on hold in the absence of further shocks](cf033064-38a1-4c6e-82c8-56042f0640dd.md) · *ft*
+- [US debt investors raise alarm over lending standards](cdb5ad3e-1c11-48af-9852-00ccc147abbf.md) · *markets*
+- [FT and Schroders Business Book of the Year 2025 — the shortlist](8b2a63d9-f1be-493e-b6b4-082cf7f1d5bb.md) · *ft*
+- [US government in talks to take stake in Lithium Americas](dcc53d5f-be19-4c34-a2ca-cbde9b5126dd.md) · *markets*
+- [One Battle After Another film review — Leonardo DiCaprio turns leftwing guerrilla in best film of the year so far](9ddf0451-c569-49fa-aa7e-264afa25c442.md) · *ft*
 - [European tech hopefuls receive transatlantic boost](4ae11bec-cd43-4a08-834a-29d8c67809af.md) · *lex*
+- [MSNBC to show Sky News reporting after Comcast cable spin-off](9fa6a1c5-c723-4c9b-a0c5-8f55f6158379.md) · *ft*
+- [How to exorcise Argentina’s economic demons](5a747a2a-84bd-45cd-a5a5-3eb8014d9aaa.md) · *ft*
+- [The Loneliness of Sonia and Sunny — a Booker-shortlisted timeless tale of thwarted lovers](08d19219-6dec-4c81-a3bb-ab9e7ef3a67f.md) · *ft*
+- [Start-up Modular raises $250mn to challenge Nvidia’s software dominance](bc07f94d-de30-437b-8109-d15781abf77f.md) · *technology*
+- [The ‘quarter life crisis’ looks different for Gen Z](dc764820-a476-4d32-9c9b-0354306d8255.md) · *ft*
+- [Copper prices jump as US miner Freeport warns it will not meet contracts with customers](677fc608-6ed9-43e7-aa3b-d927cad65f41.md) · *markets*
 - [US support is only a temporary fix for Argentina](e7a9f837-eb98-4f9e-b050-ccd6ecb38ad4.md) · *lex*
 - [Nope, sorry, the S&P 500 is not the new risk-free rate](ace06a73-36bf-4717-92b4-d5aa0dc42f8b.md) · *alphaville*
+- [Jaguar Land Rover to bear full cost of cyber attack due to lack of insurance cover](c301e78a-38e7-4818-b367-14af85130c61.md) · *technology*
+- [Rachel Reeves must ‘invest in London’ in Budget, says Sadiq Khan](631b1332-16d7-486d-8a24-babefe1d9e9b.md) · *ft*
 - [The battle for US media freedom](aa6d25a9-eeb1-4b9f-9e88-b9262dfff0e0.md) · *ft-view*
+- [Top Federal Reserve official warns against quick series of rate cuts](3af292a8-6e02-431e-a8b6-007aa99030e8.md) · *ft*
+- [Plans for high-speed rail line in northern England suffer fresh delay](e6236087-e6d5-45d3-8d29-fe9a6d7484bc.md) · *ft*
+- [UK wants to end pricing feud with drugs companies, says science minister](47158365-8d96-4388-9c29-173a51a8792e.md) · *ft*
+- [Citigroup to sell stake in Mexico’s Banamex for $2.3bn](6a9cae1d-9f1b-43a7-a721-e2e4eb1fd33b.md) · *ft*
+- [US shale bosses decry ‘chaos’ in Donald Trump’s energy policy](5391ae3f-e87e-43d0-8e85-fc2fe3f99c21.md) · *markets*
+- [FirstFT: China sets climate emissions reduction target](665330f9-1852-4021-8077-2645a8dcc7a8.md) · *ft*
+- [Andy Burnham launches thinly veiled bid to replace Keir Starmer](7b4a26ec-281e-4936-a1db-875add1f927e.md) · *ft*
+- [Business cannot ‘carry cost’ of fixing UK workforce health crisis, warns BCC head](ea18b047-15c5-4f8b-9092-fa5747bc0080.md) · *ft*

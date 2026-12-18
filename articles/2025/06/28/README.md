@@ -1,35 +1,51 @@
 # 2025-06-28
 
-37 articles · [June 2025](../README.md)
+56 articles · [June 2025](../README.md)
 
 - [FT Crossword: Polymath number 1,341](13f647e2-af36-4517-a4d0-04ad07a9ebf5.md) · *ft*
 - [Letter: Attenborough’s support could stop bad hare days](7451053f-9751-465c-a5d5-201ffafbdc58.md) · *ft*
 - [Letter: Money isn’t the only goal](3203ed47-cae3-4b27-9d24-2a614fafc1c0.md) · *ft*
+- [Letter: ‘God Only Knows’ review was an almighty choice](43b6d89c-7cfd-4f17-a4c6-d0d9b34fb684.md) · *ft*
 - [Letter: Even monogramming a towel can be precarious](8164ddde-63ed-4ec5-a5fa-4574760ea029.md) · *ft*
+- [Letter: Scepticism is wise reaction to the claims of IT leaders](eab921fb-6fdf-41c5-a5c5-1c3d5b7d3d31.md) · *ft*
 - [Letter: Sky-high emissions prove economy class is too nice](8571b141-69c7-4a75-913f-481165de3c67.md) · *ft*
 - [Letter: Zuckerberg’s views are a product of Biden’s agenda](b9f670e8-5f37-4926-b504-982d279c80ff.md) · *ft*
+- [Letter: ChatGPT outage taught this AI dabbler a valuable lesson](acde29b2-d823-4c1b-b4a1-65dd6640f40a.md) · *ft*
 - [John Bolton on the Iran war that wasn’t](1d467913-8dc6-4e5b-b60a-5ac5ac39c49c.md) · *ft*
 - [Large crowd defies government ban to join Budapest Pride march](0f2fe1b9-cdcc-4624-bc11-0a6e9c49997b.md) · *ft*
+- [Set out your investment goals before choosing an online platform](7613c15f-947b-4b8a-b1a3-2a5ec2eb4c10.md) · *markets*
+- [Black Sabbath’s Tony Iommi on the band’s final fade to black](715e046e-0aea-4f94-917d-429c1b94305e.md) · *ft*
 - [‘It’s almost the best pizza I’ve ever tried’ — Jay Rayner reviews Breadstall, Soho](fe9dae96-7406-46f6-914d-cb192da2d90c.md) · *ft*
 - [‘You don’t need to have money to have fun’](ae96bb83-2f1d-43d8-898d-8ccb9d8713b9.md) · *ft*
 - [What’s the story behind the return of Oasis?](e6a8b9c8-1e27-464f-9c82-42c764dbbb0e.md) · *ft*
 - [Cairo’s Grand Egyptian Museum has all the makings of must-see destination](de6aa10f-58a1-498c-89c5-ef7db70eaa6a.md) · *ft*
 - [Meet the violinist recreating 17th-century ‘pop music’ — tavern brawls included](5caa4d5c-7e07-4225-8c59-2f47501ce080.md) · *ft*
 - [‘Without jewellery I feel out of place’](5ee54650-de18-4458-90b3-787303eef7e6.md) · *ft*
+- [No phones, no other people: 12 days of wilderness immersion on Canada’s Bloodvein river](4dca9f2a-ae22-4d3b-9d5a-5704f78d6776.md) · *ft*
+- [Private health cover is ‘essential’, say a third of working population](d607bd2b-5367-422b-b768-41f1f987ce0f.md) · *ft*
+- [Juan Wauters returns to his Uruguayan roots on MVD LUV — album review](72931502-ee07-4b5d-93a6-8c39a9e05dff.md) · *ft*
 - [Magdalena Kožená and Mitsuko Uchida: L’extase album review — luminous French mélodies](86107fbf-312c-42aa-943a-7fb6b309b4a8.md) · *ft*
 - [Venice is still in peril — this time from the Bezos wedding](4ea5cbb1-93a5-4b88-b80f-f3bc431a18ec.md) · *ft*
 - [How line dancing found an unlikely fan base in New York City](b7258740-fd84-40fd-80a6-b7c6aeeff08d.md) · *ft*
 - [Where to visit (and where to avoid) for reasonably priced restaurant wine](78843efe-b0dc-4d6c-8cfa-8779f901a5ed.md) · *ft*
 - [Juan Mata’s next move? Art curator](ff2bb55a-2a4c-465c-a4a5-a4469dff522d.md) · *ft*
+- [Wimbledon and the plugged-in tennis court](a4dbb1da-a9b8-408d-8eb1-3524a841323d.md) · *ft*
 - [In defence of pessimism](c767e8d8-cd0b-40ac-9ea8-4656f9dd5e8f.md) · *ft*
 - [The fight for Europe’s future](79d87872-67c7-4e51-8778-93a56a367bcd.md) · *ft*
 - [Wall Street and Mamdani may yet find common ground](7ed2d722-ddfb-4867-aba4-7b781ba52cbf.md) · *lex*
 - [An entry-level guide to valuing stocks](14d57d20-0e86-460e-abb7-03e894d5664d.md) · *equities*
 - [The neocons a generation on](07c66858-fe2f-46ee-a67a-765f7d6634c4.md) · *ft*
+- [Time to give the euro a glow-up](3cd96809-1560-4b8a-99f7-512886d9ff5a.md) · *markets*
 - [Unrealistic pension expectations among young ‘very concerning’](0fe52adc-813a-4fa4-bf0a-be7651f86d49.md) · *ft*
+- [Why is the right so fascinated with fantasy literature?](492ba355-e428-4b32-b1d3-1a6a81d9b6d3.md) · *ft*
 - [Seven years choosing a rifle: Germany faces battle to overcome defence bureaucracy](b5f98fc3-aa10-412d-9a37-435d6bc76ccf.md) · *ft*
+- [Violeta Chamorro, Nicaragua’s president, 1929-2025](071a5278-6e86-4559-ae69-e929ebaaec2a.md) · *ft*
 - [The politics of joy](8517726f-78bf-4e10-811e-f4a7fc1cd3d6.md) · *ft*
+- [Jonathan Anderson on taking the reins at Dior: ‘How do you make history?’](ce93c23c-e1b9-4f7a-85f2-425ac3e511e5.md) · *ft*
+- [PwC to cut 175 junior auditors amid slowdown](b6048cba-970b-4f55-8d1b-d4a2cba449b3.md) · *ft*
+- [Principles must not be the victim of Starmer’s embrace of realpolitik](33135d72-90d5-483a-bcf2-4e32ad9ed4e1.md) · *ft*
 - [Transcript: John Bolton on the Iran war that wasn’t](5edd6edb-c5ac-4b54-9da2-581e1877ee46.md) · *ft*
+- [Letter: Multilateralism remains the best path to prosperity](53cd1ff5-cf76-48be-8749-69706c6d7fa4.md) · *ft*
 - [Brazil’s COP30 chief warns of tensions over 1.5C global warming pledges](a9dc76ce-4fb6-485f-a895-4c67732d3062.md) · *ft*
 - [Football’s AI future: coach or computer?](ecd63324-c591-4463-8f87-f8060f8b2c3c.md) · *technology*
 - [Iran holds funeral procession for top commanders killed in Israeli strikes](2937ebc0-fb72-4660-a8a5-ed1e70bac659.md) · *ft*
@@ -37,5 +53,8 @@
 - [Finland optimistic of building icebreakers for US](9323952b-56a1-469b-99ca-7bf41b81a555.md) · *ft*
 - [US cycling faces ‘devastating’ consequences from trade war](75fce76f-48b6-4b2b-b9f6-eaf3f3371039.md) · *ft*
 - [Traders bet on interest rate cuts from Jay Powell’s successor at the Fed](5fc01ad9-233b-45f2-9271-806f7cdf6390.md) · *ft*
+- [Golden nuggets: chicken solidifies its dominance of the US food chain](e473caec-5304-4a53-a1cb-51cd1b7a0806.md) · *ft*
+- [Israel’s Benjamin Netanyahu weighs his next move after Iran war](e6548a64-55a4-461e-a311-343fdb4ffc36.md) · *ft*
+- [Lotus reverses plan to shut factory after UK offers fresh support](ffad9b52-608b-4045-8052-2da7fe4889a9.md) · *ft*
 - [US multinationals on track for minimum tax reprieve after G7 deal](e996932b-447b-4701-9d07-c831871d9e78.md) · *ft*
 - [Sunday Number 99: News Puzzle](564600ae-5697-40b4-b5af-aae0586e5fca.md) · *ft*

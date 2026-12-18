@@ -1,6 +1,6 @@
 # 2025-05-07
 
-137 articles · [May 2025](../README.md)
+140 articles · [May 2025](../README.md)
 
 - [Letter: Fascinating and depressing](0133ff7c-ac7b-4e28-81a0-3c04e4abd114.md) · *ft*
 - [Letter: We would all be worse off without the dollar](856ecfec-42ae-4bcd-ac51-36c38f664a56.md) · *ft*
@@ -11,6 +11,7 @@
 - [Letter: Do Taiwanese have the will to withstand China’s invasion?](b2997434-4283-4777-9469-b2b85b3e2761.md) · *ft*
 - [Letter: US can rid the World Bank of the buzzwords it decries](5c3e14be-4bb3-4f43-aa71-ff6593e256fa.md) · *ft*
 - [Letter: Response to avian flu demands stronger global co-ordination](219fb93b-7ee8-4eb5-b0a2-2b2e386b1d41.md) · *ft*
+- [Labour examines the reasons for its local election losses](063c7d75-54aa-4041-a0f9-98844c16c246.md) · *ft*
 - [AI agents: from co-pilot to autopilot](3e862e23-6e2c-4670-a68c-e204379fe01f.md) · *technology*
 - [China cuts key interest rate to 1.4%](bf7cd471-3c63-445e-b121-fe4f2217f383.md) · *ft*
 - [Transcript: Will the real money pivot to Europe?](65229edc-def1-49d1-9e80-1a97a0f85794.md) · *ft*
@@ -33,6 +34,7 @@
 - [How dealmaking fever hit Italy’s banking sector](20962025-a142-4c13-ba97-24139da34967.md) · *ft*
 - [Poker Face season 2 review — Natasha Lyonne’s terrific amateur sleuth tries to crack herself](3232feea-b952-440f-a749-966dc7c41057.md) · *ft*
 - [UK looking at setting up youth mobility scheme with EU, minister says](d2d9afed-9fb1-4b21-90a4-fbfd5391c528.md) · *ft*
+- [The latest must-have in the super-prime market? A ‘longevity room’](84306819-d44d-4bec-ae15-95cd4c2044b4.md) · *ft*
 - [Amazon’s Zoox to scale up robotaxi production for US expansion](a49cefe6-a9ec-4f3b-9b02-2b95fb3a27bf.md) · *technology*
 - [European companies sound alarm over strong euro](b0d7a4f6-7fdd-4c48-b125-73b914c51d69.md) · *markets*
 - [Broth stars: Pho Tài, a culinary gem in Paris](ed1dbafe-bde8-4745-923e-c8292053a766.md) · *ft*
@@ -51,6 +53,7 @@
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](0b1c6350-c023-45bc-a3ad-e73123be2864.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](0d38460f-2235-46a2-aa7b-d2696f0dc4b9.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](0ebc22ac-ea47-41a2-962d-c6a47c12480f.md) · *ft*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](1f15be53-ca64-407e-a23a-e7c2d8c3f50d.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](27aca8f0-b58f-4e7f-8913-5bf955e8a00f.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](330e4151-616f-42d3-9e07-44445ca46f8d.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](5473d1e3-b968-4c53-bf06-ad85681df058.md) · *ft*

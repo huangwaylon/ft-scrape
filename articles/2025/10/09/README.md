@@ -1,20 +1,115 @@
 # 2025-10-09
 
-16 articles · [October 2025](../README.md)
+111 articles · [October 2025](../README.md)
 
+- [Texan National Guard set to be posted in Chicago](37142d31-67a5-4722-a120-81b39b4e0e7a.md) · *ft*
+- [Letter: Column on America’s populist left lacked nuance](cdf76d5d-21ae-4994-9fe8-64e494a86673.md) · *ft*
+- [Letter: Merz’s majoritarianism and Europe’s history of the ‘veto’](473d85d3-5f4b-4725-bd62-cd0998646aa2.md) · *ft*
+- [Letter: Mexico’s mistake was to not adopt east Asia’s export-led model](a466bd23-43cf-4901-b02c-3e92cd78357a.md) · *ft*
+- [Japan’s top insurer bets on engineering acquisition to mitigate climate risk](e2f90357-b0b6-4ca2-8b10-26ffa5af51ef.md) · *ft*
+- [Japan has an ‘enshortification’ problem](de6a247f-4df0-4cf8-88bb-4830bd994694.md) · *ft*
+- [Business school teaching case study: is sustainability reporting valuable if it is not compulsory?](4c9ad1d0-58ee-4306-bed7-ac0d4eb5c23f.md) · *ft*
+- [Transcript: Quantitative easing is under the microscope](492c4a42-c985-4a20-bd4e-1213c31af6b8.md) · *ft*
+- [What chance for Trump’s Gaza peace plan?](c8a0aaa6-fed7-466f-a266-2f1fb94ffd25.md) · *ft*
+- [Quantitative easing is under the microscope](de05489d-bd68-48f0-a85a-b2bc763dc8c4.md) · *ft*
+- [Cecil Beaton, the Big Fashion Personality](90fe35ab-7131-49f6-8de2-c5702b119977.md) · *ft*
 - [Four great new indie video games](da9b787c-a4a7-4f6d-97ea-6f9acf3685c3.md) · *technology*
 - [Gold miners outstrip AI and bitcoin to put ‘unloved’ industry in spotlight](96e28b50-4983-4c3b-be8d-54ea39a4469b.md) · *equities*
+- [With a new gallery, Sadie Coles is betting big on London](14a9c65c-ccc0-450d-8611-f6cb49a964ab.md) · *ft*
 - [Six companies pushing the legal world into the AI era](00ea7657-9f5c-45d5-9230-b6fc638d03e4.md) · *technology*
+- [Diary of a garden rescue: ‘Rhubarb is cool, kids’](b882c8f5-b228-4a7d-8400-12f79fa3dbfa.md) · *ft*
+- [An alternative tour of Istanbul](1228717c-a56e-48ef-a0bc-a187a49b1992.md) · *ft*
+- [Should we put a high price on work visas?](22dad273-ca4b-4b17-9a27-2d94ad7d5acd.md) · *ft*
+- [Defence companies sound warning to the UK](dee55314-0993-4963-9945-0d2fa9ddff78.md) · *ft*
+- [Central banks need to learn lessons about supply shocks](c7740c01-43ab-4c1f-9c3e-47a4409c7ce2.md) · *ft*
+- [Checking in at the Faena New York — the city’s most flamboyant hotel](b3bb42bb-1880-4845-acc5-64272b056338.md) · *ft*
 - [Net zero not happening? Try net zero-ish instead](a5c6d2fa-68de-48a1-a5c2-f78ba263ce79.md) · *lex*
+- [‘Vicious cycle’: the UK’s struggle with soaring food prices](06faa830-1f83-4ae3-a61a-128e94a946f8.md) · *ft*
+- [Ares gives former Crystal Palace investor reprieve after $450mn debt default](89b5a583-0803-4ee7-872f-8c374a4c72ac.md) · *ft*
+- [Jilly Cooper, novelist, 1937-2025](91cd6cf9-bd2f-4f72-93ef-345d97662c03.md) · *ft*
+- [British pension provider plots £1bn launch of new look ‘superfund’](f3c5e7e5-e918-42cf-a749-4125cf9f250a.md) · *ft*
+- [Hargreaves Lansdown warns UK retail investors about crypto despite FCA U-turn](f342a0f0-1cd7-433b-9804-ebf541932210.md) · *markets*
+- [Nato weighs armed response to Vladimir Putin’s hybrid war](6803f78c-b852-424f-a4ee-5bf7c8ddfccb.md) · *ft*
+- [Europeans risk cold showers in EU red tape snafu](adf536c2-bdf9-4b6b-8f64-2b0252ec414e.md) · *ft*
+- [NI border checks must improve before veterinary deal is signed, EU says](7238500c-29b7-430d-ba72-dc7b38453a03.md) · *ft*
+- [Can Larry Fink save Davos?](968b6116-5d7d-41e4-9d5c-0c1ad54d6338.md) · *ft*
+- [Transcript: What chance for Trump’s Gaza peace plan?](c9ca0db7-38c9-4a2a-9512-423f7252d2e3.md) · *ft*
 - [BlackRock’s big fat bitcoin haul](0cc91622-e076-4005-bb0c-93281123567c.md) · *alphaville*
 - [Gold as ‘debasement trade’ doesn’t add up](4eefc53c-de68-4495-b729-b028916dd645.md) · *unhedged*
+- [Lloyds and Close Brothers flag additional provisions linked to car finance mis-selling](c9989780-e0d8-4224-b5bf-96f07cb4a2f2.md) · *markets*
+- [Transcript: The economics of birth control. With Martha Bailey](2e5de776-95d2-4aaf-8f50-a29c2e4defa2.md) · *ft*
 - [FTAV’s further reading](67f1beca-fbfb-439b-aa53-f4cefa2bad95.md) · *alphaville*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](06b197cb-ff81-4750-bd04-24da1d3ca1e5.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](0ab898aa-82bd-4188-b4a2-ce8693373d24.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](12dc5035-584f-4c4d-8a98-2575ea55ef66.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](14efb32e-d675-46dd-871c-3441137437ce.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](2f9edb78-7136-44e0-a774-f0a6fa54c004.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](3c0b75ae-c6bd-4f1b-8ae6-7bac05ae1199.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](45a540e0-b33f-4fc8-9772-076dfaac4585.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](515a74af-e43e-4abc-8c0b-17130555c7e8.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](51c5fe90-9733-4630-aa5d-98038c9324b2.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](53929a43-8115-4b49-94e7-c3074867c239.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](53fa531b-2ba7-434b-9762-c28fb553c12b.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](6973f044-c74f-41b6-853c-63408c37a822.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](6b76b347-de14-4ed6-bdae-89cb751e5e91.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](7aa9345a-a7de-4ba1-b5d8-f19daefe3428.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](7b312727-8997-4b9c-95bc-99803f895d99.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](8939c8b3-107a-4807-88a3-bb66b94678c6.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](8a58e509-03c4-41f1-844a-12430818111d.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](ac000cab-bebb-4cc7-8711-90139ac741a9.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](e8e7d14c-9330-4f90-ba58-fe174304ff1d.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](ec2c9991-8825-4e62-93b3-f9c0b59e103f.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](ee682a81-0b62-4dfb-8477-cb3ea2aff2d4.md) · *ft*
+- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](f0af8b57-79a6-4c74-9202-4e1963ae895a.md) · *ft*
+- [Ferrari halves EV targets as profit guidance disappoints](1e377c3d-162a-4e12-8a3f-534815ad915a.md) · *ft*
+- [Tories need a leader who can say sorry](6fbbb0a5-202e-4e44-b95f-37871ae0f0a7.md) · *ft*
+- [Ørsted to cut quarter of workforce after US setbacks](fec7a1c3-e427-4576-8bed-02f65f5e5145.md) · *ft*
+- [UK investors will be able to put crypto products in Isas](539ff55b-7032-47da-8f06-38ae9ee709a1.md) · *markets*
+- [Is it time to get into gold? It depends on your age](6a0d3691-7373-4491-b4fa-fff80936f431.md) · *markets*
+- [French political chaos has one clear winner: Marine Le Pen](c729bed2-9a7b-4310-bbec-a9da036c08a1.md) · *ft*
+- [PepsiCo volumes slide as chief cites ‘constructive’ talks with Elliott](e948456d-f257-4a55-80e9-084206ddad61.md) · *ft*
+- [Keir Starmer calls for India to have permanent UN Security Council seat](3b794bad-f828-4639-a5ca-73e48df89156.md) · *ft*
+- [Spain’s grid operator warns of renewed blackout risks](b155d922-288a-4bb8-b207-a9f49bb645c7.md) · *ft*
+- [Donald Trump’s Gaza breakthrough is just the start](4a8165b5-f636-4368-9eb5-69c985c5a93b.md) · *ft*
+- [The art world loves to party — but don’t forget who your real friends are](2479d000-f8e4-4b12-a241-163fa518eb4a.md) · *ft*
+- [What’s driving the ‘surprising’ drop in Permian Basin emissions?](e56c804e-7fbd-45f1-b177-9e969dd6a408.md) · *markets*
+- [KPop Demon Hunters is storming the charts — but is K-pop’s popularity slipping in its homeland?](8cd97588-f81c-4f88-8101-fe69991dfa9b.md) · *ft*
+- [Susan Sarandon is transfixingly wonderful in Mary Page Marlowe — theatre review](a6494e91-4f1a-464c-99a6-69b629a2439c.md) · *ft*
+- [Post Office scandal victims in line for higher compensation under scheme shake-up](eb6ad93f-d009-49b4-8ebe-1e6279e77e73.md) · *ft*
+- [Rising trend for warmer temperatures shows in latest monthly climate data](5e0ffa31-7d16-48a5-9264-13c2de32fdd2.md) · *ft*
+- [Novo Nordisk to buy US biotech Akero in $5bn push beyond obesity drugs](90c2bcd9-1706-4869-aeff-96c6befd9609.md) · *ft*
+- [Ask what your gym can do for your country](132b5634-38a7-41f1-beeb-6a0059605e7b.md) · *ft*
+- [Science Under Siege — a rallying cry against the ‘forces of darkness’](c4dc2d34-d81a-43ea-b375-e1b23b231d93.md) · *ft*
+- [Russian air strikes disable 60% of Ukraine’s gas production ahead of winter](2ade480c-012c-47d9-8dde-85022756697c.md) · *markets*
 - [Inside Intel’s big bet to save US chipmaking — and itself](e4b1fa29-6027-44d9-8375-b3368132dd1b.md) · *technology*
+- [Trump’s plan for Middle East peace moves forward](f57a7906-8244-40ea-98ac-df8b463abd1c.md) · *martin-wolf*
+- [September minutes show the ECB settling into neutral](fd20542c-ebc8-4013-893e-b3b8661c1539.md) · *ft*
 - [FTAV Q&A: Michelle Ostermann](09b57ca7-2ecb-4baa-bdfa-70d52ddfc232.md) · *alphaville*
+- [Anglo American planning to restart sale of coal mines early next year](1564a3b3-4704-48c7-b7ca-54b1b8430147.md) · *ft*
+- [Fuel crisis fears in Serbia as US sanctions main oil refiner](4664fc1a-8038-44bf-8ff6-172d6c5a8a15.md) · *markets*
 - [How China could pull ahead in the AI race](9f6c2f35-933f-4e14-85f1-1192488dda4e.md) · *technology*
+- [Former BBC DJ Tim Westwood charged with four counts of rape](ed14f7ab-4e4f-4509-b539-9693f8682bbf.md) · *ft*
+- [Big Kiss, Bye-Bye — a work of extraordinary subtlety from Claire-Louise Bennett](25912c4f-def8-4ad9-9db2-c533c269c989.md) · *ft*
+- [Ballad of a Small Player film review — Colin Farrell is distressingly watchable as a sinking con artist](4ce6f330-2819-409b-b37c-b59cccd58f0f.md) · *ft*
+- [Tron: Ares film review — light cycles go off grid in optimistic sequel](b3a43b89-0990-4989-861d-17f12763a407.md) · *ft*
+- [Cutting-edge cutlery that will get the table talking](f5ea0cd8-a472-470b-aeac-b5b6e7831989.md) · *ft*
+- [The $100mn cool of Comme des Garçons Play](fb4d8a32-10db-464f-9d26-f96154b49b33.md) · *ft*
+- [Shoplifting — a war that’s hurting retailers and law-abiding people](7154c8e7-d97e-45b8-bbb0-ff40a3f7b0c4.md) · *ft*
+- [Richard Desmond’s lottery court fight draws in ex-Sainsbury’s boss Justin King](f042dc34-ba99-4712-99e6-a095766c12ae.md) · *ft*
+- [I Swear film review — Tourette biopic is both serious and larky](b511417e-7670-4253-8472-bab3e7caab66.md) · *ft*
+- [Citi rejects approach for Banamex to focus on IPO of Mexican bank](bbfadcc6-fd08-4433-a34a-226c44d4c971.md) · *markets*
 - [Rishi Sunak takes Microsoft and Anthropic advisory jobs](dd9bd202-8520-4042-8811-396a2a0bccde.md) · *technology*
 - [First Brands shrapnel is spread widely and unevenly](07bd3937-0beb-41dd-a3cd-9c895f1280e3.md) · *lex*
 - [Jane Street is getting physical](f03af4fe-bbed-47e9-aea6-b1305dbedcf3.md) · *alphaville*
 - [Trump’s militarisation of law enforcement](9a262a6a-d0a1-4b2a-9325-ef2c51443b2e.md) · *ft-view*
+- [US justice department launches inquiry into First Brands](9eec3cbf-264b-4cae-bf5e-311b83fef7fc.md) · *markets*
 - [AI peak is peak AI](ae674704-c945-4f29-acf6-b4c983207583.md) · *technology*
+- [Tata Group ‘fighting multiple fires’ after cyber attacks and boardroom splits](7505d77d-b831-4373-a9b3-9de132e012dd.md) · *ft*
+- [NBA returns to China after 6-year rift triggered by Hong Kong protests](2e281a70-461b-4c77-a9be-a21b5ba44ebd.md) · *ft*
+- [US and Finland agree to build 11 icebreakers in Arctic security push](d8482d08-a51f-46ad-b22c-46b16ef662cf.md) · *ft*
+- [Peter Mandelson won’t return to frontline politics, says Keir Starmer](8d22373e-59a3-456d-86d5-d46044b1fb25.md) · *ft*
+- [NY attorney-general Letitia James indicted after pressure from Trump](dc00ae3e-2f3e-4ecd-9c3a-a8ceeccafe38.md) · *ft*
+- [FT Crossword: Number 18,183](2602e6a5-feb9-4c78-8177-5a117c32c6a3.md) · *ft*
 - [HSBC’s takeover of Hang Seng is a sign of deals to come](c9b6cd4f-30bb-4a76-8936-fbdb6ca495c1.md) · *equities*
+- [The Woman in Cabin 10 film review — Keira Knightley stars in a story desperately seeking intrigue](d1dfee31-3754-47eb-a05a-9e3e6052a817.md) · *ft*
+- [US permits Trinidad and Tobago to negotiate gas deal with Venezuela](397080ef-af3b-4e6e-ad98-9ed2ec62325f.md) · *markets*

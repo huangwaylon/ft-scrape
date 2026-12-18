@@ -1,25 +1,90 @@
 # 2025-10-13
 
-21 articles · [October 2025](../README.md)
+86 articles · [October 2025](../README.md)
 
+- [Correction: Pledged investment](71ed2c0c-ae50-443b-92e1-b7943d0a5adf.md) · *ft*
+- [Letter: This is not why the new archbishop is noteworthy](9e50041c-49d7-4fe0-97fe-f01bfb2f5f18.md) · *ft*
+- [Jefferies says First Brands losses can be absorbed](130ca792-1bf8-43f9-abb3-edfbaf009f5a.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](02472dec-915d-4d81-b7d1-c2c1324ba221.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](10398b22-1b6a-4613-914d-a369148ba215.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](1e23430e-70d6-4378-b70d-eee83c75928f.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](2199bea5-aec7-466b-8661-eedcf960e59a.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](33834f5b-a101-405f-bf6c-8ec3d8b1cce9.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](35f9ada2-2b14-4cda-b679-fdd9e6ccaebd.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](49144497-0e16-4bb5-aa5e-88bf154bc7c9.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](4e3bc8a3-6ecb-4682-bac2-0f4210085f2a.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](59a7da50-ea7b-473c-9aa5-35a0685bfc06.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](6977f4fb-9de8-4313-8a66-00774119d4fe.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](843b3074-e77b-4293-8c70-43df98f049df.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](85164fc4-605c-4f3a-9820-3d48c2f505f8.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](866689a7-4ae2-4d99-ab57-edac6747d4bc.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](871de369-857d-40aa-a00c-73551b3bafb1.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](8b9dd637-ee85-4533-85d9-79e108a7b58c.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](9c4faaa7-3ca8-4434-82b5-b2f59b513bb6.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](9c6ab5a5-1ec4-4ca5-812d-4c28368706b7.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](a8194b63-6be2-4c2e-b230-5a5ef754a3e6.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](aea12ead-f17c-4b2f-8097-3db7ba64144a.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](b30fd462-6383-4d91-ba70-3c4611edb875.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](c519a275-4788-4816-9f19-2ee738055e20.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](d52016cb-72de-4fb3-ba52-c43ff50048d2.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](d9635a5e-cefc-4328-aa17-fdef99069d9e.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](e37340bb-3755-4f76-b8bc-a07206b6e11d.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](f27a2ad4-de8c-41ec-ab4b-57abb5f7f40f.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](fe3b5cc1-70b7-4e1f-a930-72ada70a52f1.md) · *ft*
 - [India set for blockbuster IPO month with $5bn in listings](b29bc1fa-383f-4f4a-858e-a91d745c783b.md) · *equities*
 - [US stocks rebound after Donald Trump takes softer tone on China](32b597d4-32c3-4fa6-a25a-3eff059f2e50.md) · *equities*
+- [China exports accelerate as Xi Jinping and Donald Trump raise stakes in trade war](8dc3e521-2d00-426b-87c7-c4eca55d6b02.md) · *ft*
+- [Ask a Stylist: how to pick a leather jacket](b6667f88-6ffa-4e02-87b1-b1e9176a92a7.md) · *ft*
 - [Strava plots Wall Street debut as running boom boosts fitness app](62079f46-90c0-4c87-8bf2-ee5085627b99.md) · *technology*
+- [Novo Nordisk’s ‘lottery ticket’: can obesity drugs help treat Alzheimer’s?](87a8d95b-4c86-42f7-831e-8da7b8c2c9f6.md) · *ft*
+- [Flagship green steel start-up in funding crisis as Europe’s low-carbon ambitions falter](ac619c2d-9c7a-4208-baa5-6c648d10cacc.md) · *markets*
+- [France will soon test the boundaries of the EU’s backstop](a570c98e-1115-4b55-91d5-5cce139dd012.md) · *markets*
 - [Who owns OpenAI? Blockbuster deals complicate investor payouts](61ab5bc8-a125-4246-9761-80473028a99e.md) · *technology*
+- [The limits of the ‘Donroe doctrine’](e61eabbb-99d1-46e7-b5cd-262cbb13f806.md) · *ft*
 - [Don’t worry, this is the good kind of disaster](5639afe0-89e1-4d47-a72d-5a4155d907de.md) · *technology*
+- [Javier Milei’s upstart party fields motley crew for Argentina’s midterms](7b453801-0804-4f0a-ac59-b549db311988.md) · *ft*
 - [Russia pays Europe’s saboteurs in crypto, says Polish official](21579555-bf32-4b22-930d-79387bfe8817.md) · *technology*
 - [Regulating military use of AI is in everyone’s interest](c8dbfb26-1c89-4e28-b728-d2c39725a87d.md) · *technology*
+- [Delays to German fiscal stimulus threaten to tame its firepower](17a6d85c-52c2-45ab-8cce-67a008b16e9b.md) · *ft*
 - [FTAV’s further reading](28553f30-8c5f-4d18-bd6d-20cfc8ed9669.md) · *alphaville*
 - [The AI trade: do geopolitics matter?](45866e90-008d-41b7-b71f-61892d401700.md) · *unhedged*
+- [One in six bacterial infections now resistant to treatment, says WHO](ae1dcc82-5421-4efb-8491-2505ac33b474.md) · *ft*
+- [National Lottery billionaire Karel Komárek creates €16bn gambling giant](24964539-bd89-4c15-bd1d-0e00902857a8.md) · *ft*
+- [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](05146e54-9116-4d0c-bb2b-eb0efd2490bd.md) · *ft*
+- [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](40a71c39-bdfd-4689-b3c7-91200f5f133b.md) · *ft*
+- [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](4b2c1092-5280-4ee1-b8ce-62450c993c87.md) · *ft*
+- [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](5d8aabfe-a0af-466e-af6a-4786304804ff.md) · *ft*
+- [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](7d15234f-c2b4-47a3-a5ca-d42582cd798d.md) · *ft*
+- [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](81fe93cc-c7eb-462c-b48c-020346347f9a.md) · *ft*
 - [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](f392e6bd-f207-40b6-8b9a-59947d5670ab.md) · *alphaville*
+- [Hamas releases all 20 living hostages as Israel frees Palestinian prisoners](c233932d-5a8b-40df-ad11-439e40a59398.md) · *ft*
+- [Economics Nobel Prize awarded for explaining innovation-driven growth](9b845160-f44b-4865-94f7-1bf21e25596e.md) · *ft*
+- [Paris has fallen for the peanut butter latte – thanks to Buddy Buddy](70ad695f-087b-4908-ad85-7c7e7d2cae4c.md) · *ft*
 - [JPMorgan backs ‘America First’ push with up to $10bn investment](255681a2-51d1-4c0f-b23d-feb1d203d021.md) · *technology*
 - [UK’s Wayve in talks with SoftBank and Microsoft for $2bn fundraise](3f6b6126-06d6-4b31-b907-30d25c8c7236.md) · *technology*
+- [Mirador fundraising raises hopes of revival in US biotech market](7337c61d-1b1e-4b34-8d36-fc8d1c52346b.md) · *ft*
+- [Why peace in the Middle East may still be elusive](374537af-69c8-4d7e-966d-fefbd630c3ba.md) · *ft*
+- [What is an ‘emerging artist’ anyway?](cecb54ba-e7a4-457f-94de-a820bbf5c37e.md) · *ft*
+- [Emmanuel Macron calls for ‘stability’ as opposition threatens no-confidence vote](d6a10525-3270-4e85-8cc4-5a6eef842738.md) · *ft*
+- [UK appoints weapons chief to fix wasteful defence spending](443fc502-d52a-410c-952d-9a3c94c0901f.md) · *ft*
+- [Ask an Expert with Chris Giles — What does tighter public spending mean for me?](6a3f29fb-057e-41b7-a9d8-56ea06669cc3.md) · *ft*
+- [Ralph Fiennes reckons with the past in Small Hotel](5e21e029-55df-4b83-88cd-98562c067416.md) · *ft*
 - [OpenAI extends chip spending spree with multibillion-dollar Broadcom deal](bdaf9f30-f0a3-4bbc-aca7-86e609335e8a.md) · *technology*
 - [Checking in on Trevor Milton](66eff1ab-32bd-4481-9f16-322e4b7be51f.md) · *alphaville*
 - [And the FTAV charts quiz winner is…](c780fa83-5c3d-4023-971e-5599ed88d322.md) · *alphaville*
+- [The EU must find a regulatory reverse gear](6519cf91-e61c-43ea-ae80-fb616d37141b.md) · *markets*
+- [Donald Trump to meet Volodymyr Zelenskyy in Washington on Friday](fe9e2704-c39d-42e7-8bcb-dc9ae9748a3e.md) · *ft*
 - [Idealist and/or materialist theories of economic growth](b8aa960e-e8b1-40a0-946f-d2e5d2c5012c.md) · *alphaville*
+- [Ministers say civil servant made evidence decisions in failed China spy case](0639bb9f-bc54-4112-989a-22932b1c4de3.md) · *ft*
+- [How can Nigel Farage and Reform UK balance the books?](6ec6e6f8-f8eb-436a-906b-1c071dbe7307.md) · *ft*
+- [To stop Putin’s war, punish refineries processing Russian oil](c82dba72-e44d-4f6e-9a4e-d022e9a350d5.md) · *markets*
+- [Starboard builds stake in Keurig Dr Pepper after unpopular Peet’s deal](4ad57839-cc83-4343-a0c7-b8fc5b18830e.md) · *ft*
 - [Measuring risk in the AI financing boom](50f6a373-f7b9-455e-b8ab-129d312822c1.md) · *ft-view*
 - [Allwyn’s bet on US gaming growth needs shareholders to gamble](978711ec-fc96-446a-83c4-d9ffae8f5550.md) · *equities*
 - [Dutch courage on Nexperia heralds more unravelling of deals](3411a607-2edf-451f-b0d6-5e07247933e1.md) · *lex*
+- [Taylor Swift’s new album smashes sales records in first week](cad50df6-3a4f-4576-9d86-866e64802051.md) · *ft*
+- [FirstFT: China wants to ‘pull everybody else down’](75821949-8427-44b8-a6ef-22bac631b0bf.md) · *ft*
+- [Robinson says Musk is paying his legal costs in counterterrorism trial](21634261-a0cc-4bb2-9c59-31ddac62ac42.md) · *ft*
+- [Former Blair adviser appointed to lead new UK worker rights agency](c03c5386-16cd-4e3c-9fae-d10c7328b2fe.md) · *ft*
 - [CEOs must prepare companies for cyber attacks, says UK agency](b4c74e38-eab2-488f-9a0d-32c5bed83c91.md) · *technology*
 - [TSMC’s stock market rally is a triumph of need over fear](c5ac9203-f800-42a2-8f53-1d2cdd8c3b03.md) · *lex*

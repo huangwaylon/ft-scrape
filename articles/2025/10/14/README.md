@@ -1,21 +1,71 @@
 # 2025-10-14
 
-17 articles · [October 2025](../README.md)
+67 articles · [October 2025](../README.md)
 
+- [India to ease rules for diaspora investments in stocks](a02a1101-fe6c-4f0e-b457-13db1f1c86cb.md) · *ft*
 - [Samsung on track for highest profit in 3 years](23026591-690e-4747-ac5c-d30ef1c79235.md) · *technology*
 - [The Netherlands takes over Chinese-owned chipmaker](d35724af-01e9-437d-b4b4-3c65c039243d.md) · *technology*
+- [Introducing Untold: Toxic Legacy](da661f83-0613-4a03-bf1e-959ce9967d50.md) · *ft*
 - [Investors confront top of European defence start-up ‘hype cycle’](6c247bbe-0181-472f-8369-581e2fd4f19b.md) · *technology*
+- [Student passports shared online by overseas recruitment agencies](e8b7e3c9-daf1-4657-8ad1-c069ced3fb27.md) · *ft*
+- [It’s time to have fun with decorating a rental](cbc5ee3e-6501-4c9b-a4a2-70793da18f37.md) · *ft*
+- [Why aren’t Chinese collectors paying for their art?](e6f75d8d-da5c-4154-b39d-a7d803fde94e.md) · *ft*
+- [Art and fashion: are they still aligned?](91731c20-1465-4c8f-8b68-9a9be1612455.md) · *ft*
+- [Bankrupt property tycoon René Benko in court over alleged insolvency fraud](dc76d062-de19-46aa-9417-43d9fe2a4156.md) · *ft*
+- [How Brexit drained the Tories’ talent pool](a65fb9b9-a955-4a5d-80dd-bce014dc1cd2.md) · *ft*
 - [Private equity’s comeback is missing one key ingredient](b4f88ca2-96ac-40bb-9056-084e0903f6de.md) · *lex*
 - [Short sellers blame retail investors for worst returns since 2020](094ebfb0-bbd8-42c4-9e93-0116d1f896de.md) · *equities*
 - [Are we about to enter an age of leisure? Don’t bet on it](40119e1d-9625-4e06-9611-390aed855685.md) · *technology*
+- [Tim Robinson’s bracingly unhinged The Chair Company is one of the shows of the year](ddccc290-c054-48f3-a87e-934936872ddb.md) · *ft*
+- [Founder at centre of $12bn First Brands storm resigns](a13c70e9-ca96-4d3c-8967-c90179176d57.md) · *ft*
+- [Letter: Davos must open doors to those forging new economy](72738165-9c01-49bd-bb9d-9f3f7cc66305.md) · *ft*
+- [Letter: Why tariffs are no cure for the US trade deficit](9e30c668-34ff-4b3b-8888-2c12de68261b.md) · *ft*
 - [FTAV’s further reading](b4661573-287f-481a-a9d7-c89a82923405.md) · *alphaville*
 - [The real risks from China’s rare earths curbs](4231473d-4d83-46ed-9713-58667461e17d.md) · *unhedged*
 - [Publicis rules out bid for Dentsu’s international unit after beating forecasts](6cf15cdc-a1d4-495e-8304-2dbf09d6f339.md) · *technology*
+- [UK jobs market stabilises over summer](c56dcf4e-b8c4-47ac-8019-c06d64d4afda.md) · *ft*
 - [Citadel’s new German power gambit](516a4d69-00e9-4813-a53e-59cd1a3dedc8.md) · *alphaville*
+- [Close Brothers nearly doubles car finance redress to £300mn](62a4d217-e4a1-400c-8022-5fcf17490b0b.md) · *markets*
+- [Nicholas Cullinan: ‘My secret guide to the British Museum’](20330943-9438-47e9-a79f-489717d4e61a.md) · *ft*
+- [Westminster’s Sinoscepticism complicates Keir Starmer’s China ambitions](e270b37f-b7d3-44b6-8c31-969ad6be2667.md) · *ft*
 - [Leveraged ETFs are bad for your wealth. Tesla’s can be deadly](f34c6b4c-f9d7-4358-9356-bdba477b33fd.md) · *alphaville*
+- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](13e3dcc1-a26c-40cc-b4b8-4ad0f9fe0654.md) · *ft*
+- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](1b4cfd79-a28a-43a0-abc9-c7f0ccf6bc91.md) · *ft*
+- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](22f43452-26d4-435f-bf80-547add665a6a.md) · *ft*
+- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](410e6e1e-d66b-498e-b515-56ee901ce2dc.md) · *ft*
+- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](45596024-ce0e-4259-9c40-5481b6413cf2.md) · *ft*
+- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](45d48f24-779b-4203-8424-b28f53789aad.md) · *ft*
+- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](626722ed-2da8-4be8-ae85-cfded6704edc.md) · *ft*
+- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](69eaf7e4-8ad6-4530-a090-69b51141558f.md) · *ft*
+- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](9c0f5d39-456c-4e33-87cd-63cb5ffcf305.md) · *ft*
+- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](b641bd4b-e223-43f3-8f3b-4b6b487b4974.md) · *ft*
+- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](c0a1bd3c-0d86-48c9-9cba-4e2cdbe2a97e.md) · *ft*
+- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](de223788-2bf3-4919-86ba-b28c71fad7a1.md) · *ft*
+- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](fc24ba3e-0ac8-4f7c-8105-43e02575b414.md) · *ft*
 - [Dutch seizure of chipmaker followed US ultimatum over Chinese chief](db019842-01a9-4488-a6a0-45d0e102536b.md) · *technology*
+- [New radical ways with wood](71dab565-8953-4617-ae27-54158c2d1505.md) · *ft*
+- [Foreign buyers flock to US shale gas](5f4eb16c-bd0e-49c4-844f-c3cec11183a3.md) · *markets*
+- [Archie Norman to stay at Marks and Spencer until 2029](dc463d0f-db02-4338-9cd3-4409e30badba.md) · *ft*
+- [EU fines Gucci, Chloé and Loewe €157mn for price fixing](dbf0cf1b-64d8-4851-a1c1-29137b043c7a.md) · *ft*
+- [Bridge: Declarer’s plan is obvious; are you ready to thwart it?](3c0c4784-7184-46b5-9b97-52638722be4a.md) · *ft*
+- [US weight-loss biotech’s $600mn fund raise signals China’s role in drug trials](74bb0779-84e0-4c1d-8ed0-30008204f538.md) · *ft*
+- [Credit Suisse bondholder wipeout was unlawful, court rules](0f3f7631-d612-494f-87c7-fccf75eb3115.md) · *markets*
+- [BlackRock’s assets surge to $13.5tn](2c01c70c-23f3-48d5-b3e3-97848d29be4a.md) · *markets*
 - [Frank Bisignano’s great(ish) escape](6bf3c0ed-b97e-478f-9b7a-64db369d967a.md) · *alphaville*
+- [AI investment boom shielding US from sharp slowdown, says IMF](74224d84-8a7a-4d0d-a30d-1716e2d43b7a.md) · *ft*
+- [The paradox of the resilient, fragile global economy](ac920373-600d-4654-8091-c1ad0ae198b6.md) · *ft*
+- [Johnson & Johnson to spin off orthopaedics division](268c6fa3-4676-4bde-b497-1d634c1de90d.md) · *ft*
+- [Oil tumbles to five-month low on report of ‘large surplus’](e9f5ed18-5ca2-4154-9982-40616121a69d.md) · *markets*
 - [WPP boosts AI marketing with $400mn Google deal](ccf5ea33-1398-4b9d-8bf6-a403f2f5493e.md) · *technology*
+- [French PM to freeze Emmanuel Macron’s pension reform until 2027](87e00e06-a657-471f-a7ea-a1058b163cf5.md) · *ft*
+- [Will Donald Trump follow through on his plan for Gaza?](24eec87d-747a-40aa-8aae-f933e62abc44.md) · *ft*
+- [Madagascar army unit says it has taken power after weeks of protest](2320c9bc-ef83-44d8-ab46-4e0305de0e43.md) · *ft*
 - [The world economy in an age of disorder](8176571c-9049-4b80-aede-f7a067b92646.md) · *martin-wolf*
+- [Groundtruth’s bags will take you from the boardroom to the Arctic](c09fc810-5482-4f3f-b735-4db9c2c970bb.md) · *ft*
 - [Wall Street banks get their party hats on](403c1910-bcbc-483d-a4a3-f7c9aaec61dd.md) · *lex*
 - [Europe needs a better chip strategy](4e62c3d7-00b7-4b8f-b942-a96e52bab62f.md) · *ft-view*
+- [German defence minister derails compromise over military service](cd1a6e8e-514f-4c56-973d-8541c1a1c87d.md) · *ft*
+- [UK records rare burst of productivity growth, think-tank says](734f0758-8c59-42a0-83a5-edd17f3ff9bd.md) · *ft*
+- [Rachel Reeves revives plans to overhaul cash Isas](93879eba-d742-4d45-ab72-6cedf4e273b9.md) · *ft*
+- [Patrick Drahi rejects €17bn offer for most of Altice France](efce526c-a506-474c-b621-36ebbbc41381.md) · *ft*
+- [Donald Trump says US support for Argentina is ‘gone’ if Javier Milei suffers election losses](c1cfe06b-5b57-4ffd-97b4-46d7faeb8185.md) · *ft*

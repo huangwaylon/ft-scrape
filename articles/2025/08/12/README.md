@@ -1,13 +1,93 @@
 # 2025-08-12
 
-9 articles · [August 2025](../README.md)
+89 articles · [August 2025](../README.md)
 
+- [Zelenskyy sideline at Trump-Putin summit](285e395b-6a11-4f6c-b671-39b55ba1f972.md) · *ft*
+- [Letter: Drucker on charisma](2378c188-0774-4b4c-97de-eefc919eef78.md) · *ft*
+- [Letter: Putin’s ‘piece’ overture?](25252453-5dc4-48a4-8fee-da46280a6c94.md) · *ft*
+- [Letter: Reeves as Denis Healey. He never made it to PM either](6a572ea1-b8b4-4a91-956d-855e9070d20e.md) · *ft*
+- [Letter: A revolutionary mother and baby intervention](2afed1bd-8bf6-403f-993e-ae2fae09402f.md) · *ft*
+- [Pacifist Japan takes big step towards becoming major arms exporter](e7e7760a-a9de-4172-918d-7d7f9ccf4407.md) · *technology*
+- [Why the Mexican peso is on a tear](b19074f3-dadb-4acb-91e8-f454e4dd463f.md) · *ft*
+- [The lines between monetary and fiscal policy have blurred](07656692-89fa-4e06-9f1b-e9cac42dbb41.md) · *ft*
+- [Why the Riva still rules the waves](c883c61c-2cce-45bf-928b-4876597f4ba4.md) · *ft*
+- [Do we need to employ our nanny?](ba561690-d053-4c7c-8000-b335cb3d8729.md) · *ft*
+- [Chinese triads and Mexican cartels exploit US cuts to wildlife aid](8339277a-5db2-4ed6-83a8-3ca06e6d872b.md) · *ft*
+- [Europe builds for war as arms factories expand at triple speed](ce617187-43ed-4bec-aebf-b1b346c4cfb1.md) · *technology*
+- [Scania to export half of trucks built at €2bn China plant](34a6b501-57d8-4177-90ac-cdfe1f8dc8fc.md) · *ft*
+- [Google and IBM believe first workable quantum computer is in sight](2fe4b1a3-b0d3-403a-bdd3-f033b3e5e56a.md) · *technology*
+- [Gaza in spotlight as Edinburgh Fringe venues cancel shows](09e1565a-ac06-410f-9079-524a17e63045.md) · *ft*
+- [Why London is falling in love with Ukrainian food](34ea39e5-abd5-4ec8-b94a-f62f5a85042f.md) · *ft*
+- [Japanese banks brace for another era of turbulence](d83a51e1-94ee-41dc-b724-c6848ab0c817.md) · *ft*
+- [The surreal history of Donald Trump and Vladimir Putin’s private meetings](a7012224-a9bf-482b-8595-614a7484a059.md) · *ft*
+- [The life and death of Gazan photojournalist Fatma Hassona](6b1e39a1-db04-4450-b0b8-3b186577d09f.md) · *ft*
+- [The unprecedented feud between the US and Brazil](7f6bbdc8-c4aa-48b9-94cb-5d6b58af66fd.md) · *ft*
+- [The lost art of admitting what you don’t know](2d641d30-2a06-4df5-9fa4-02791210b6a1.md) · *technology*
+- [Daniel Loeb fights investors over plan to convert London vehicle into Cayman insurer](7d3a67f7-cace-49bf-831a-500b03c9525e.md) · *markets*
+- [Rheinmetall chief says tanks to get cheaper as defence spending surges](692bf0b7-18bf-4efb-98d1-28c289b96c69.md) · *technology*
+- [Mexican peso soars as ‘carry trade’ reignites after tariff delays](137f2ed6-8b2a-4c4f-931e-09fba6915e37.md) · *markets*
+- [Donald Trump tariffs threaten Narendra Modi’s ‘Make in India’ drive](7b22c7d5-5479-47bb-be6c-475fad9a16c5.md) · *ft*
+- [How a decade of banker prosecutions collapsed](7472a5fc-f599-48e8-99ed-9996310c25a3.md) · *markets*
+- [Vanished parents and warring sisters — our pick of first novels and short-story collections](3487eb63-9549-4736-a3d8-d3f39c95d1b2.md) · *ft*
+- [Trump’s ‘hot commie summer’](790e98b2-13a2-4d56-b2bd-63213739094b.md) · *technology*
+- [Transcript: Why the Mexican peso is on a tear](e97b68d4-2ef9-4813-9033-524b83454c92.md) · *ft*
 - [Asian stocks reach record highs after US extends trade war truce with China](c3611996-277f-442f-b463-20e8db949666.md) · *equities*
+- [Food for monetary policy thought](628223d6-ad60-4ff0-a700-ab6de7993883.md) · *ft*
 - [FTAV Q&A: Harvey Knight](c2584887-63e0-456f-9950-c9dc9e6e438a.md) · *alphaville*
+- [MP Tulip Siddiq holds Bangladeshi citizenship, say prosecutors](9a9c89b3-3d66-4b07-a6cf-4d9023d0eadb.md) · *ft*
 - [FTAV’s further reading](0e337a6b-fa40-4724-b3f7-a7b844ef51e2.md) · *alphaville*
 - [Stagflation takes centre stage](773f7fc1-5afb-44e8-ad7a-59d5d4b3dab8.md) · *unhedged*
+- [T-shirt maker Gildan nears deal to acquire US underwear group Hanesbrands](2dbda9d9-55bd-45cb-887f-14234e7079fc.md) · *ft*
+- [UK economy shed jobs in July](df8fbabb-f982-4230-ab91-07c02ab0638c.md) · *ft*
+- [Letter: HMRC tax refund? It’s like getting blood out of a stone](29a71d94-4e55-4d0f-8377-e7ce4fa1e487.md) · *ft*
+- [UK labour market weak enough for a Bank of England November cut](07a0764e-510b-462c-a541-d5c37a292b15.md) · *ft*
+- [Elon Musk threatens to sue Apple over App Store rankings](478f385c-dbee-42e8-971f-5ddae23f5a8d.md) · *technology*
+- [Wes Streeting says ‘jury is out’ over pay deal for doctors as talks continue](9ba2eef3-243d-4767-8201-1727aeb3a31d.md) · *ft*
+- [What Liz Truss was right about](aa8215ed-0a44-44e3-8cf3-b1964c61d3a3.md) · *ft*
+- [Russian breach sparks alarm on Ukraine’s eastern front](1a073378-3d16-44ea-a9e5-c57141260d80.md) · *ft*
 - [What would a Miran Fed look like?](cc456664-363e-4c0c-aaf3-8bb9359a7ada.md) · *alphaville*
+- [Strategic interdependence is rewiring the global economy](25ab5e71-6ae2-495b-bf06-6fd2f1cbb18a.md) · *ft*
+- [CB Positano, the Amalfi store that took off on TikTok](73c46e51-54f1-46e1-8212-ae47eac68f8e.md) · *ft*
+- [Beijing demands Chinese tech giants justify purchases of Nvidia’s H20 chips](a29bab5e-7c2f-4487-b0a5-d594d577c73a.md) · *technology*
+- [From Alaska with love](3e497f51-ee7e-4b9f-9d73-cf0f2733e69c.md) · *ft*
+- [What falling out with the US means for India](33d832a5-87d0-4ce3-9905-1a0997e9ac18.md) · *ft*
+- [What are the limits of the AI mathematician?](579d4033-4b37-43a4-9982-8f58f9375c5a.md) · *technology*
+- [Homo Criminalis by Mark Galeotti — the scary truth about organised crime](03447e83-fb03-450b-8a9c-4c2802630782.md) · *ft*
+- [Rachel Reeves orders fresh planning overhaul for ‘critical’ infrastructure projects](e3fa09b0-35b8-4788-86ac-ae9a1227b6d1.md) · *ft*
+- [Show me the Monet: artwork among just $255mn of assets recovered after Evergrande default](8f450244-b686-4ef7-8281-4f5cde6a30e1.md) · *ft*
+- [Anthropic offers Claude chatbot to US lawmakers for $1](1a141c0c-f2b5-45de-a4d7-ed45eb37c0e1.md) · *technology*
+- [What if Trump picks an inflation nutter for Fed chair?](d9088034-fcf4-4691-b7c3-3715cd48f1ba.md) · *ft*
+- [US stocks hit record high as inflation holds steady at 2.7% in July despite Trump’s tariffs](74c1efc2-ae2a-4a67-8cae-d4f518ed105a.md) · *ft*
+- [Donald Trump considers allowing Nvidia to sell more advanced chips in China](27bca62a-243d-41bc-90f8-e92d6155ccb1.md) · *ft*
+- [Higher gambling taxes risk driving punters to UK’s black market, warns Entain chief](900b8447-74e0-46f2-ad4f-a22e3aaf1070.md) · *ft*
+- [Tariffs are generating inflation](3015a486-3d74-4972-8089-73df5e846e0f.md) · *ft*
 - [Lithium’s price jolt could prove shortlived](89a8442a-bb70-48a5-aa5d-f142be61e24c.md) · *lex*
 - [When a ‘modest increase’ costs £16bn](28c7cf14-e00e-4f9f-944d-1c41679ebec8.md) · *alphaville*
+- [Higher US core CPI offset by falling energy prices](c93b6fc9-d1cd-4a80-8f43-961ad2e5037b.md) · *ft*
+- [Assura shareholders vote for £1.8bn deal with Primary Health Properties over KKR](7a94bb15-0ec4-4802-b654-b45f9bebf68d.md) · *ft*
 - [Private equity: Wall Street’s hottest club is becoming less exclusive](7a2f9d21-d422-460a-b01b-609d96a0c579.md) · *lex*
+- [Brigadoon review — atmospheric and imaginative reworking of timeless musical](4444f207-e879-4dda-8dcc-4d70a5c69e36.md) · *ft*
+- [Crypto founder Do Kwon pleads guilty to US fraud charges](2e6fdc73-1083-48fb-b258-d22fc7ef8ad8.md) · *markets*
+- [JD Vance to meet Reform’s Nigel Farage after talks with Tory MP Robert Jenrick](bf746b04-bdfb-4cc8-912e-53e49d4b4ac6.md) · *ft*
+- [UK porn site traffic plunges as age verification rules take effect](618f07cb-3cd8-42ff-af63-29118d305cbe.md) · *technology*
+- [Sam Altman challenges Elon Musk with plans for Neuralink rival](04484164-724e-4fc2-92a2-e2c13ea639bd.md) · *technology*
 - [Trump’s pay-to-play economy](0facc3ff-3179-4880-a182-a545fad33430.md) · *ft-view*
+- [White House plays down expectations for Trump-Putin Alaska summit](bfce9d78-3782-40e4-816a-2e4a0da0f256.md) · *ft*
+- [Perplexity offers to buy Google Chrome for $35bn](d357d9d0-2a03-493a-b73b-e21b16b8ba37.md) · *technology*
+- [Lies, damn lies and statistics](39c1a5f0-866b-486b-a726-ede8ff074522.md) · *ft*
+- [CoreWeave shares slide after bigger than expected losses](79d940e5-e298-4520-a0ae-2a0e3881bb05.md) · *technology*
+- [Trump administration takes next step to open US retirement pots to investing in private equity](922938ef-0b17-4648-a81c-c4f3b94cadbb.md) · *markets*
+- [FirstFT: US inflation data buoys global markets](ed99c945-8a5b-4bde-ae15-020b5f2fa1a5.md) · *ft*
+- [‘The world is not going to trust our data’: Donald Trump’s BLS pick sparks alarm](3c8906c8-2798-4451-89b1-f4b518d9643c.md) · *ft*
+- [China’s new canola tariff heightens trade tensions with Canada](620eb83e-44b5-4e7b-b6fd-793f3bf6f1ea.md) · *markets*
+- [Shell loses legal claim against US LNG operator Venture Global](4d4da7f5-982d-44db-8bb8-9d85dc62a3fd.md) · *markets*
+- [Routine AI assistance hits skills of health experts performing colonoscopies](74b82366-1ea1-4f90-80aa-e84a1e655d28.md) · *technology*
+- [Letter: Vaccine hesitancy and the role of social media algos](4c1d41f2-74d8-4175-a623-5ad14438096a.md) · *ft*
+- [Letter: BA analogy is not one the stock exchange should use](da645ca6-3616-4fec-b6d3-6b30802772e3.md) · *ft*
+- [Letter: Aid community should seize opportunity AI offers](633df02a-884f-4102-a5e8-d784a5ecd9dc.md) · *ft*
+- [Letter: Intel’s ‘fabless’ focus is why the CEO is now under fire](659695ee-0b5a-4292-9cdc-92b652eb4415.md) · *ft*
+- [Letter: Where garden invasions are by baboons, not Bambis](ea083726-e684-4d7a-8047-d7b93d16c32c.md) · *ft*
+- [Letter: Ukraine war prescription is just more of the same](c437a37b-2cdc-4c23-9df3-0bd1bdacacae.md) · *ft*
+- [FT Crossword: Number 18,132](0bf5d31c-c6bb-421d-9c9c-cd2dc674a9fa.md) · *ft*
+- [UK Treasury hires ex-John Lewis chair as it seeks to boost its business acumen](9b34217a-d3e8-4ff7-bf25-decb7ccfd68a.md) · *ft*
+- [Letter: Farage’s call for data on suspects’ ethnicity will fuel division](140d59fd-e963-4271-8b78-cbbf2ae7bd1d.md) · *ft*

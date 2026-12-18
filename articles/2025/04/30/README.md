@@ -1,6 +1,6 @@
 # 2025-04-30
 
-118 articles · [April 2025](../README.md)
+120 articles · [April 2025](../README.md)
 
 - [Letter: Diplomacy’s success must be judged by crises averted](529329f4-2d2a-4bc5-9f67-566f03d4abe7.md) · *ft*
 - [Letter: Thought experiment: what if no one buys a new car?](c8604991-ec74-41b7-b9b7-c09c0396a2f9.md) · *ft*
@@ -66,6 +66,7 @@
 - [Corporate America must stand up to Trump on US innovation](f143805b-513c-4ade-942f-1f6ba7af036a.md) · *ft*
 - [Meet your new investment banker: an AI chatbot](045dac3f-eb78-469d-a3ef-3495aefa6e8f.md) · *technology*
 - [Michael Swaine: ‘What I learnt from mending strangers’ clothes’](11836e67-f20f-4fa6-8fc5-489c5a9bf8c5.md) · *ft*
+- [The only scone recipe you’ll ever need — with options and embellishments](6b79c6ce-1d16-41b8-9878-5773b28708b9.md) · *ft*
 - [Israel launches air strike in Syria as sectarian clashes erupt](bb587304-de8f-4d1c-b103-3f45f09be891.md) · *ft*
 - [Why bank notes are the best worst investment around](9d1a8225-39a5-42e6-a94a-3f4009f6665c.md) · *lex*
 - [Social Democrat Lars Klingbeil to become Germany’s next finance minister](573e9d6a-1a28-478b-8ef2-35e0dd161e97.md) · *ft*
@@ -101,6 +102,7 @@
 - [Ask me anything? The rise of the robo-coach](1c4edde0-4681-45f8-845c-571cd233bd9b.md) · *ft*
 - [The Iberian blackout is a wake-up call](49df0517-707e-4fdd-a5ac-dea2feae8d2d.md) · *ft-view*
 - [The English town that can’t wait to be a theme park](fb09b1f0-e7b1-460a-bbe9-b2cb0af62c2f.md) · *ft*
+- [Dealer’s Choice theatre review — Patrick Marber’s laddish 1995 drama still speaks to a brittle masculinity](76b19191-cd98-412e-86ce-cab423337412.md) · *ft*
 - [Rachel Reeves under investigation by parliamentary watchdog](9d1f65c0-009a-42e7-84e8-32c298c99c37.md) · *ft*
 - [BoE watchdog tells banks and insurers to fix climate risk ‘gaps’](74c87a85-d808-46e8-9bcf-d0028b2afde9.md) · *markets*
 - [Newly restructured THG ditches Williams Racing while keeping a shuttered hotel](b398cd24-eb08-4941-b09b-5a7029ac0dad.md) · *alphaville*

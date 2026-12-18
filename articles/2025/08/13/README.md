@@ -1,11 +1,118 @@
 # 2025-08-13
 
-7 articles · [August 2025](../README.md)
+114 articles · [August 2025](../README.md)
 
+- [US softens criticism of abuses in annual human rights report](018f93c1-06d8-4adf-a96c-4560d4925b35.md) · *ft*
+- [France, Germany and UK willing to reimpose sanctions on Iran](df85f883-e526-45ff-b8d1-789725892574.md) · *ft*
+- [Norway’s oil fund dumps Israeli companies](ef96f8ff-f626-43a4-8a14-8666b96923f4.md) · *ft*
+- [Dog walks and women on motorbikes: Iranians seize more daily freedoms after war](02223772-c531-4853-a7fb-25960298f797.md) · *ft*
+- [The case for the skort on and off the court](a87d3277-b963-48c0-baac-4c9c9a8e88cb.md) · *ft*
+- [Home Office push to clear asylum backlog risks wave of homeless refugees](68e5681c-5346-4e1f-8bd3-c3b16c18c300.md) · *ft*
+- [Can Dubai keep its crown as the Middle East’s finance capital?](2383accb-1193-4b98-aaa1-52888ebf5418.md) · *ft*
+- [The wonky wonder of New York’s Ear Inn: ‘It’s filled with memorabilia that had nowhere else to go’](d281bdb5-c6a9-4b52-ae86-2d4ccf470792.md) · *ft*
+- [Retail investors fight for right to bet on natural disasters](82c7bf49-7a51-4d83-97bc-0cb377950a53.md) · *markets*
+- [Four great London tailors for women](f607b452-b265-4493-9cfc-b71644476079.md) · *ft*
+- [UK companies in China buoyed by diplomatic thaw](26a74fd9-1009-49d1-a472-c65e6ec2b821.md) · *ft*
+- [How the Bayeux Tapestry became a tool of soft power](3f1ec653-6236-4b6c-bcc1-759a23d5e3e8.md) · *ft*
+- [Why can’t India produce a Nvidia or a DeepSeek?](687132ff-8a9f-4025-8ab1-e1af4e20adf3.md) · *technology*
+- [UK universities explore merging language courses as enrolment falls](d949c6d4-6071-49d6-a10e-7e6111f02a69.md) · *ft*
+- [Eurasian Resources Group sinks to biggest loss since delisting](28c80ab1-2ecf-459a-b136-c86ca2f732c8.md) · *ft*
+- [KKR to launch £7bn Viridor sale next month](a06d160a-8d96-44e4-8551-8a0dba5ea952.md) · *markets*
+- [TonyInterruptor by Nicola Barker — a gleefully disruptive riff on life’s absurdities](85a79ba9-17c7-4762-89b9-7c9ff97fe3d8.md) · *ft*
+- [Luckin’s recipe for success in China may not translate in the US](38f97af2-4893-4092-9796-e6477883fb73.md) · *ft*
+- [‘Traffic-light’ dashboard lets PwC monitor office attendance](0aa13382-7479-4bd0-a106-5a92ae361156.md) · *ft*
+- [Bolivia divided in election run-up as ruling party implodes](90ea3c70-20a9-4abf-bcf5-7bf516af7ca4.md) · *ft*
+- [How we made it: can energy hungry AI ever be truly green?](9e0f8c64-9686-4551-8725-9cf268513b1e.md) · *ft*
+- [Investors are frogs in a Trumpian pot](045d2054-ebf7-4462-b761-2138c4ebd7f0.md) · *markets*
+- [No experts in the room: Donald Trump to meet Vladimir Putin after loss of Russia specialists](89f39aea-30dd-4481-93c8-842576dff3fc.md) · *ft*
+- [UN plastics treaty is being hampered by climate obstruction tactics](5ddd782c-3b4d-40d8-ab69-90a26af6e063.md) · *ft*
+- [Edinburgh Fringe 2025: from deeply silly to deadly serious](40f72ec5-d9bb-4457-bb88-13760df657e6.md) · *ft*
+- [What are my chances of ending up in a care home?](0ff1bf4a-5623-457b-8bef-15d5804ee5c0.md) · *ft*
 - [London gets what it asked for with Dan Loeb’s hedge fund fight](e84299e3-e2a0-4283-97d6-3e3f83c3e5f1.md) · *lex*
+- [DJ D-Sol’s presidential rebuke](48fd2b46-a592-4bec-9c78-77e44e5008b3.md) · *ft*
+- [Transcript: Why Big Tobacco is buzzing over nicotine pouches](ed473ebb-fd95-4968-bb2a-703900957d96.md) · *ft*
+- [Trump, tariffs and the battle for blue-collar America | FT Film](f2c200f3-b44e-4dea-8966-93cb8fd4811f.md) · *ft*
+- [Transcript: Norway’s oil fund dumps Israeli companies](a997b4e9-9865-4dee-ad39-893fdc04766e.md) · *ft*
+- [Transcript: Lies, damn lies and statistics](96a3bf05-f0c0-40bf-961d-fdeeb1b69e5d.md) · *ft*
+- [Analysts’ views: Holding on to the hawkish Fed case](047e3455-13cf-4a83-8018-c9a198116473.md) · *ft*
 - [Global stocks extend rally after US inflation data lifts sentiment](7ff41332-334e-4199-9182-e75a5b20aa91.md) · *equities*
 - [FTAV’s further reading](0f87bc31-1209-46b6-b8b1-0dfde45c0901.md) · *alphaville*
 - [Do consumers benefit from cheaper imports?](89110b66-153c-47a4-a3d4-851be3c0fc93.md) · *alphaville*
+- [China subsidises consumer loans as deflation spectre looms](2ea44b81-4ba6-46c9-bce9-4c2a53cf5162.md) · *ft*
+- [Recipe: The sauced-up chips that London’s gone wild for](2575f8d8-b60f-4221-a9a5-1f5c3140ae95.md) · *ft*
+- [Republicans: America’s teetotallers](9df47660-a5b1-4c21-97fd-74275defaf3a.md) · *ft*
+- [China targets 2 Lithuanian banks as EU relations sour over Ukraine](ea55d71a-8b96-4da3-8cbb-477d86ea9390.md) · *ft*
+- [Why governments still need ideology](d5cc597d-7c92-45c0-bcf9-6e1184244a27.md) · *ft*
+- [Benjamin Netanyahu’s allies turn on army chief as Gaza rift deepens](379f13a6-308e-40fe-8c1f-d0a1d571ebfa.md) · *ft*
+- [Oil market faces risk of ‘large overhang’ as Saudi pumps more, warns IEA](3d8061f6-97f1-440e-82e6-01ca2227b837.md) · *markets*
+- [South Korea’s former first lady in solitary confinement after bribery arrest](f546cb12-be79-4738-b8b8-c4cd5af52da2.md) · *ft*
+- [Cafe Tropical: the bakery that Los Angeles brought back to life](b23894ed-0da2-4492-af12-ffbcf1042ded.md) · *ft*
+- [Where to eat the best tacos in New York](bd9f517b-ac18-4fca-b588-cbbba7b14348.md) · *ft*
+- [Bridge: to play for the drop, or finesse, that is the question](6dc95d81-9f01-40c1-abb3-556dd2dbb2f8.md) · *ft*
+- [Why bad ideas are always with us](584cac88-0c22-457b-a7a2-ca1d5ca997c5.md) · *ft*
+- [Why it’s time to consider shorts in the office](183d7679-f519-4c4b-95d8-cc55c6a8c0a9.md) · *ft*
+- [The lessons of Europe’s upside-down power market](01d90c80-a819-4c10-99d1-34a7b64bd0c5.md) · *markets*
+- [George Osborne arranged Cotswolds holiday for JD Vance](64df6fe3-c783-4d30-8622-6614d8e33fa7.md) · *ft*
+- [Ikea appoints former store manager as first non-Swedish boss](308a170e-694e-465d-af98-c0659047a2de.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](0dd0fc67-e1ff-41a3-ac2d-61fccb9c511c.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](0ee6196b-0aea-482e-9e52-40ee817d6951.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](124f14b7-1b89-4a86-a145-77a0ce1aec08.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](2cc61dc8-a55a-43bd-907f-538b23dc4d1c.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](2f84b470-b4d8-4700-90ad-c2263f62a80d.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](359b1796-db43-4ff9-a79d-64c741a04b5d.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](3b0763e9-c890-4ec4-92ac-2d2cea85ca8c.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](3ed0ffd0-f9c9-4f8f-bfdb-181f9a08246f.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](4fa74d58-24b2-43bc-ab75-fd1b0eed8059.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](5c95d426-795a-4097-bb84-d86c84d727f9.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](5f55d4c3-29db-437f-8d1a-d580d01c6237.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](6e50e712-1990-4a25-bd92-cc21acf5577b.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](70c99960-b11b-46a4-b41e-646ee5d44667.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](70ed5aed-47fa-48b9-b955-2ca389608a24.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](72f15b8a-17ab-4725-b1b1-fab37dda5838.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](82453d76-ff81-4875-b7f3-000f400887d2.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](8cb5f6c9-a7e3-4338-af16-6a49694e69f8.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](a1d2dd11-c4d3-4e41-90d7-cc35a6dbd454.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](a9d6e38c-08b9-46ba-bb3a-7398dcfd0d3e.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](aa95027a-dc45-4bc0-b14d-b4e12c068727.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](ac723f6a-7706-406b-a725-678a7b4578e0.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](b57f62bd-c753-4e48-afdc-18b2c3bc57b9.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](bc37e098-f54c-4a5a-be82-76deb5147ca6.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](c04f5ac9-e0a9-48fd-a128-d35600d02c68.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](c13ee08b-d749-409a-98e0-2f3d33d3b92b.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](c30a9873-6d3e-4bbe-be52-3cb063a84b3a.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](c4576a06-bddc-492a-89d2-9e618456a6a4.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](d058e37b-11a6-4b7a-a0c4-37d73d3c3b09.md) · *ft*
+- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](f6f95a42-9011-4fec-9436-c029408384d9.md) · *ft*
+- [One Night TV review — Australian melodrama packs a considerable punch](55fbc343-55bc-4bd1-9db0-e63f5cfb1fe3.md) · *ft*
+- [Tui overcomes heatwaves and Middle East conflict as profits rise](796746bd-b603-47d0-a3ae-e7569d4bce65.md) · *ft*
+- [Materialists film review — Dakota Johnson in a Manhattan dating satire that could do better](f83f9059-36b1-4572-a801-c5ed43561706.md) · *ft*
+- [The Gods of New York — four fraught years that transformed the Big Apple](87735748-c412-4ad0-a70c-8b43faf1a53b.md) · *ft*
+- [Poland charges 6 for arson attacks on behalf of Russia and Belarus](95b2b703-794d-447c-9c24-a0be36223367.md) · *ft*
+- [US Treasury secretary floats rolling out export tax to more industries](1434c913-be45-44b4-8947-4b53fadc9cd7.md) · *technology*
+- [Tulip Siddiq used ‘influence’ as MP to secure illegal Dhaka land deal, court hears](82794bd9-37ea-4f55-b13f-24649b8bdd43.md) · *ft*
+- [Jewellery chain Claire’s UK business appoints administrators](b32d65f1-ba40-4821-a1c9-488dd7eebcae.md) · *ft*
+- [Baltic states know Russian occupation is never temporary](7c571467-87b1-4771-9b49-a7f3766a6bcf.md) · *ft*
+- [Donald Trump says he has ‘three or four’ candidates in mind to lead the Federal Reserve](f2505027-09e7-48ad-adc7-9af2647a8041.md) · *ft*
+- [Defence supplier Renk threatens to sidestep German ban on Israel arms exports](c5f1de08-8e7d-4703-810c-085c40e9af42.md) · *ft*
+- [Scotland’s net fiscal deficit widens to almost 12% of GDP](9d5942e4-97e6-43e1-9e4b-3d5f292d567d.md) · *ft*
 - [The AI dealmaking circus continues with Perplexity’s bid for Chrome](cfabc5b6-885f-44b3-a640-faf8aa235c90.md) · *lex*
+- [Porsche-Piëch family seeks tie-ups on defence investment](71261ecb-44ae-4fbd-895a-2fcffe709446.md) · *ft*
+- [Wealth managers fear for future of UK’s ‘generous’ inheritance tax loopholes](676addd9-da60-49fe-87f0-70057b4ed9e1.md) · *ft*
 - [Direct-to-consumer IPOs go from boom to bust](562ede6a-40b1-43ff-a144-7a05a8e108cd.md) · *lex*
+- [Lebanon’s president warns Iran against ‘interference’ over Hizbollah](e0962eeb-df6f-4db2-a905-ae6952ca994b.md) · *ft*
+- [Train operators told to stop using unqualified prosecutors against fare dodgers](57bee4c2-9612-4d00-a17c-927241417ffd.md) · *ft*
+- [Eat the Rich (but maybe not me mates x) — an exhilarating Oxbridge satire](f99ee7bc-d379-4da1-8e99-fb935e5bf247.md) · *ft*
+- [How to use power wisely](738e267c-0afe-40f0-817e-8e3d37dda4cc.md) · *technology*
+- [Trump threatens ‘very severe consequences’ if Putin refuses to end Ukraine war](aa9fa93c-defc-4283-829d-bb58529e3c6f.md) · *ft*
 - [Lessons from an upbeat US earnings season](a0307321-0180-4704-b4c2-5152ecef4097.md) · *ft-view*
+- [Surge in ‘money mules’ raises concern at UK financial watchdog](6f517e05-0561-442f-842f-72eba8d125f3.md) · *ft*
+- [Peter Thiel-backed crypto exchange Bullish surges in market debut](2cc026e6-0532-4424-83f3-916313bae3f4.md) · *markets*
+- [Saudi Arabia’s PIF makes $8bn writedown on value of flagship megaprojects](a7b15f4e-cf37-4c48-9160-652b3e3abedc.md) · *markets*
+- [Centrica to buy National Grid’s LNG terminal in £1.5bn deal](87075bd2-a015-4908-bf86-f694173ebbdc.md) · *markets*
+- [Trump’s tariffs turn from confused to chaotic](5de3f48d-61a5-49fd-8bc8-62adc04b73d8.md) · *ft*
+- [Wildfires spread dangerously close to southern European capitals](3ad89dd8-f79d-466f-97d4-24d22cce4b13.md) · *ft*
+- [Air Canada cancels flights as strike looms after pay talks fail](ad854356-cc7d-4f56-83b9-7b3522f34288.md) · *ft*
+- [Top Federal Reserve official signals uncertainty over September interest rate cut](eff3e524-42d8-4fa1-80d9-530367b8c8dc.md) · *ft*
+- [FirstFT: DeepSeek delays model release amid Huawei chips setback](19013793-4e8d-444b-b57f-5435352a8f3b.md) · *ft*
+- [FT Crossword: Number 18,133](635c770f-eda5-4a4c-89b2-cd6f84f559e3.md) · *ft*
+- [UK inheritance tax reform largely protects family farms, study shows](918e0ce3-0dc7-470b-968d-94d6982dabdd.md) · *ft*

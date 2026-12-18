@@ -1,14 +1,46 @@
 # 2025-07-26
 
-10 articles · [July 2025](../README.md)
+42 articles · [July 2025](../README.md)
 
+- [Trump’s case against Fed chair Powell](2bd0d4be-6097-4922-8712-a0c50c76319e.md) · *ft*
 - [Corporate sponsors exit stage left at Edinburgh Festival](d4609cc4-0887-4fc8-998c-06cb8a5dc6a8.md) · *lex*
+- [Arcangelo brings warm-toned playing to Handel: Chandos Anthems — album review](b96abc44-75f7-48ea-8357-b57d8d1fb652.md) · *ft*
+- [Mádé Kuti, Chapter 1: Where Does Happiness Come From? review — contemplative Afrobeat](9ff39cc8-9b02-4a5d-b57a-930236796d88.md) · *ft*
+- [Johnnie Boden: ‘My wife said if I didn’t start the clothing business she’d leave me’](5b36f7ce-cf9d-4510-8e80-ff9ddcf1abe7.md) · *ft*
+- [King of Kings — the 1979 revolution that changed Iran and the world](642e0485-b5f5-4ea8-bdcb-0a7682139e2c.md) · *ft*
+- [AI chatbots to advise English Premier League fantasy managers](217ddf68-912c-4f1b-8d12-be1fbd424de7.md) · *technology*
+- [The secret to a great opera? Just add poison](0c2bc2cc-3b12-4c13-b2f4-5f63096d968a.md) · *ft*
 - [Singburi, but in Shoreditch — Jay Rayner reviews a new iteration of a London legend](8272ebf7-af2f-4d9f-93f0-39d75bf45c75.md) · *ft*
+- [Fine wine prices have fallen sharply: here’s what collectors are buying now](57d732d6-dc9f-4cc3-82f7-4c72362e675b.md) · *ft*
+- [Edward Burtynsky’s photographs of our ravaged planet are gorgeous — and troubling](b8d2e435-ae09-4ce8-9d26-a73128677d8b.md) · *ft*
+- [Can Château d’Yquem save Sauternes?](3088b748-5236-4aad-8e48-183a6fa75fb9.md) · *ft*
+- [Director Dag Johan Haugerud on his utopian Oslo Stories trilogy](5b6705be-c96f-4438-af9c-7c3ef4c8f376.md) · *ft*
+- [Ncuti Gatwa and Edward Bluemel on Shakespeare and Marlowe’s ‘sexy cat and mouse game’](e33651f9-a079-4aad-8d2a-eed10281cdae.md) · *ft*
 - [Why Iceland leads the way in reinventing classical music](2305ac2b-ee9b-4b96-ba09-9ee6df49af1c.md) · *ft*
+- [The madness of making a wedding cake](48a6d711-c26d-47ee-8d02-6803e488a4d3.md) · *ft*
+- [Paula Amorim: ‘Our Lisbon house works as a lab’](11dd9bf2-c956-49fd-be1d-9cc699eec2f7.md) · *ft*
+- [The Rosa Alpina, grande dame of the Dolomites, is reborn as an Aman](8f4d8ffa-861f-4416-987a-9680efcc66a9.md) · *ft*
 - [What are the songs of summer?](a299a4bb-0484-4948-8fca-0e2156b7a2c4.md) · *martin-wolf*
+- [How to read a landscape and capture a killer](b8211cfe-218f-4aed-ae56-c82c132af551.md) · *ft*
+- [50 stylish ways to dine – and recline – in the garden](e09e9eed-81f9-4346-a98a-1df013202f5a.md) · *ft*
+- [JD Vance won’t find Kentucky in the Cotswolds](fd0efadc-5251-4d2b-9d99-c035743fcb17.md) · *ft*
+- [The grisly glory of the group holiday](e161dc55-8eb4-4f31-a01f-088d810fc923.md) · *ft*
+- [The bond market maths does not add up for governments](22090918-f767-4496-ab9a-d9e92ec6cece.md) · *markets*
+- [Why Oasis won in the end](a3120316-f660-44da-9e45-88056e8ccf62.md) · *ft*
+- [Two lesser-known factors behind David Swensen’s success at Yale](1c8bc1ad-055a-4796-98d6-b0bf0e6d6a90.md) · *ft*
+- [Britain needs to unleash the spirit of entrepreneurship](9c327e5a-1cac-454c-b7a7-f8fb2dff2e50.md) · *ft*
+- [Are investment trusts finally getting their act together?](4ef223cd-df2e-437b-a3ea-75d4315a5d99.md) · *markets*
 - [How long can the US economy defy expectations?](b9f739a7-d515-4371-8f7f-5e19aa96e1a4.md) · *ft*
+- [Patty Griffin strikes out afresh on Crown of Roses — album review](0b33ff67-01eb-4af5-ba20-904bd6e29b41.md) · *ft*
 - [The surprising resilience of the courtroom sketch](1fa2ed89-bd73-4e35-b545-5365f9c16d3c.md) · *ft*
+- [‘There is nothing to buy’: Gaza’s descent into mass starvation](e5d7bcbb-4c9d-47b8-b716-6bd58ad5774d.md) · *ft*
 - [Transcript: Trump’s case against Fed chair Powell](c90ee2f9-888e-433b-b22a-0a108d663e1e.md) · *ft*
+- [China proposes global body to govern artificial intelligence](de06e1ac-6a12-45a4-a31c-0dfecea4343e.md) · *technology*
 - [Why CVC is plotting a £9bn sports ‘mothership’](8b80057c-f7bc-48ff-9716-d71fd80618a3.md) · *ft*
+- [Ukraine slides back](fbb679ff-31b3-42ae-853d-767618c6a0bf.md) · *martin-wolf*
 - [Q&A: Canada under Carney](fa5ba8cb-5fe8-4922-92bf-8bb9de012668.md) · *ft*
+- [Thames Water boss keeps bonus despite missing target after restatement](8988ff8a-61d5-4a2f-9fdb-ca6c119da2b2.md) · *ft*
 - [Cambodia confirms first deaths in cross-border conflict with Thailand](28919c74-1086-46f9-8115-43ae027cd965.md) · *ft*
+- [EU-US trade talks down to the wire as von der Leyen heads to Trump meeting](8eb008a4-6987-4b0d-b46b-bfa498fc821d.md) · *ft*
+- [Israeli military begins ‘pauses’ after outcry over starvation in Gaza](058ad635-65e2-493b-8f5a-441e42cb3a50.md) · *ft*
+- [Sunday Number 103: News Puzzle](c736836d-33a7-47dd-afd2-5241787d45a1.md) · *ft*

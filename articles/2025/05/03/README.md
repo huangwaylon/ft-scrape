@@ -1,6 +1,6 @@
 # 2025-05-03
 
-66 articles · [May 2025](../README.md)
+67 articles · [May 2025](../README.md)
 
 - [Letter: Probing the depths of human desire by the sea](f7686eef-8fea-4366-9202-4727369af666.md) · *ft*
 - [Letter: Political interference is hurting the ‘golden goose’](cdc0061f-d0ab-40e3-8734-90382603927a.md) · *ft*
@@ -39,6 +39,7 @@
 - [What must Ukraine give up for peace?](5977ef68-b50e-401c-b0fb-25a365009a98.md) · *ft*
 - [Your pushy AI intern is ready for a promotion](bd5f2713-9af1-4306-b4d4-0320da9e878b.md) · *lex*
 - [How to write a track that plays for a thousand years](886d9f07-65be-4693-9170-941e63813e05.md) · *ft*
+- [Is UK house price growth a thing of the past?](96e98ea2-13a4-440b-a175-100d292d4928.md) · *ft*
 - [In praise of the Malteser – from diet snack to superhero](47ae2bb6-a1a9-4144-ba36-d5d35d9cab1a.md) · *ft*
 - [Killer fungi to spread as climate heats up](506f5a03-8520-40e1-aee3-a6e6427f68c0.md) · *ft*
 - [The Library of Ancient Wisdom — in the court of Nineveh, knowledge was power](fa65d483-9611-4f0a-acbb-dde9deb956d5.md) · *ft*

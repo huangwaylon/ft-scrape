@@ -1,56 +1,99 @@
 # 2025-07-21
 
-52 articles · [July 2025](../README.md)
+95 articles · [July 2025](../README.md)
 
 - [Correction: Asylum application figures](23218603-d10c-4b31-97e5-cc952a523721.md) · *ft*
 - [Letter: Peripheral alarmism misses the deeper story](2f6ab6f3-fd98-49c6-b04f-9c2d3892aba5.md) · *ft*
 - [Letter: Companies must be held liable for online harms](89b76575-1d9f-4840-9c0d-1e82a5c33583.md) · *ft*
+- [Letter: Chinese proverb sums up Trump’s Epstein problem](e125e5f1-f0d0-4b34-8d70-a46b2ceb5b87.md) · *ft*
 - [Letter: Mooted wealth tax is two generations out of date](d522eb11-cf8b-4370-8120-b36aac8ea3f2.md) · *ft*
 - [Letter: France could learn from Finland’s fiscal playbook](5191a427-3fe7-4f31-8636-4552022607aa.md) · *ft*
 - [Letter: Weaker yen should be used to reshore jobs](b20da3d0-d8fb-4e64-8e59-0efe424c7d33.md) · *ft*
+- [Letter: Tariffs are a tax on US importers and consumers](c8286ef0-5513-4992-86aa-409c7d4da9e3.md) · *ft*
+- [Letter: America’s energy policy is a boost for hydrogen](34b37e1a-9a7f-4541-b05c-ad1eee06fe59.md) · *ft*
+- [Letter: A rich man never walked past a penny](7ea53293-8238-46d1-99b9-e97b34755f1e.md) · *ft*
 - [Letter: Cash savings market is in better health than Reeves suggests](827c3d4c-0c68-441f-b6ee-9d0c800acf46.md) · *ft*
 - [Japan’s Shigeru Ishiba remains PM to negotiate tariffs despite historic defeat](02139f81-4daa-4a56-83a7-58ec60db84b2.md) · *ft*
+- [The Eurozone’s converging labour markets ease life for the ECB](7405f4ea-955f-4928-b603-5b687ba4e92c.md) · *ft*
+- [Perhaps you could rebrand it Coke-cane?](7a8a3d5f-c48b-4685-b10d-ae9ca13d53a8.md) · *ft*
 - [Can Europe afford to rearm itself? With Jeromin Zettelmeyer](0c8f8c79-1887-4a16-8ff3-b4f702a1c861.md) · *ft*
 - [Trump’s $50bn tariff haul](beb52178-70a5-4202-b38b-2125690099e5.md) · *technology*
 - [SBI Shinsei makes a comeback as Japan’s megabanks rally](abee20fd-a1d5-4d73-9dce-cf4388ba7421.md) · *equities*
+- [Daimler Truck considers China production exit as it faces ‘crazy’ down cycle](4697b2aa-49e2-41cc-adde-222e3b1b1d2b.md) · *ft*
+- [After her hit play Prima Facie, Suzie Miller returns to questions of sex and the law](c67bfee4-a002-409c-8e39-b39fb0488a47.md) · *ft*
 - [‘America First’ and other financial follies — the best new books on economics](e7d66343-d418-40f3-9834-dcb970679152.md) · *ft*
 - [Hot property: five homes for sale in Mallorca](9bd3a53c-a9fb-49b1-9cff-8fe5eddc9dcb.md) · *ft*
 - [Can Europe break free of American tech supremacy?](5e25c397-61d1-4b48-b5c5-65561a4c9df2.md) · *technology*
+- [Poland in talks for stake in satellite group that helped Ukraine resist Russia](c6e7e789-2820-466b-8a01-74ec66575f69.md) · *ft*
 - [Are you ready for a hot ghillie summer?](94d66cf0-1b11-4071-8d7b-e735dc0c58c6.md) · *ft*
 - [UK AI audit standard aims to crack down on ‘wild west’ operators](fe49f3d8-5847-481c-90a4-85a16fef7958.md) · *technology*
 - [Tech shocks to industry have only just begun](6468685f-cc40-4c89-8a5c-5c2fddf0cc9f.md) · *technology*
 - [Greek companies tour Europe to lure back skilled nationals](c924577b-30b0-4786-a336-1a732c0e75b7.md) · *ft*
+- [Top central banker defends climate work after US pushback](c00c13a0-492d-40dd-91e7-61d8a1910f6b.md) · *ft*
+- [Insurance veteran launches fund to combat asset managers chasing fees at insurers’ expense](d287b769-7daa-4fcb-b563-ccfc846a9917.md) · *markets*
 - [The Water Road podcast review — chatting and chugging on a narrowboat journey](e8c8a94a-2d02-4ba9-8d90-b2e27ad66d7e.md) · *ft*
 - [Political and economic volatility wipes $320bn off global profits](34b387e4-ea54-419c-a4b6-b6f9f72cd9d0.md) · *ft*
+- [Private jet group Flexjet raises funds from LVMH-backed buyout firm](342ee6a5-2705-413c-9481-c37362597722.md) · *markets*
 - [The UK’s laggard approach to stablecoins reveals so much](6675a4b9-a2e9-4171-a1d8-704de946bce3.md) · *markets*
+- [Chile’s far right advances as gang violence reshapes election](57548dbe-8f88-4fb5-abf1-fd04e58c6f23.md) · *ft*
 - [How to help the financial sector promote growth — and how not to](ef026b38-a98b-47eb-8e52-baa0b4587a5b.md) · *martin-wolf*
+- [China will win AI race unless US cuts red tape, shale boss warns](5f5889f7-077b-4809-a15c-56d55f562cec.md) · *markets*
 - [Transcript: Trump’s $50bn tariff haul](73fdd9de-99fb-4543-ab7e-5ebed3281548.md) · *ft*
+- [China land sales in smaller cities hit lowest level in a decade](b3e73b22-2497-4eba-a609-54a9b0098be1.md) · *ft*
 - [Transcript: Can Europe afford to re-arm itself? With Jeromin Zettelmeyer](b77e107b-b01d-4aae-9793-ce4d41fb0d4f.md) · *ft*
+- [A scathing rebuke to hedge funds](5434aa98-2e3c-42ab-bdd6-55ac60dd5835.md) · *markets*
+- [Nato allies seek details on Trump’s new Ukraine support pledge](4027f196-2921-4aa3-aa99-4da594c9acbe.md) · *ft*
 - [The elusive ‘illiquidity premium’](71c24389-f647-40ae-b651-daf692c620d3.md) · *alphaville*
 - [FTAV’s further reading](80e25947-a33f-4240-adbf-6af09a5103d0.md) · *alphaville*
 - [Are US consumers running out of steam?](7814d6f2-acf2-49df-ab4b-9cb84a873cf8.md) · *unhedged*
+- [Water regulator Ofwat to be abolished after official review](6246938a-29bf-4776-b355-d727d4988d15.md) · *ft*
+- [BP appoints former CRH chief Albert Manifold as new chair](d01d39ff-9435-444d-b862-33d867145edb.md) · *markets*
 - [US embassy in China warns exit bans risk straining bilateral relations](ea593965-8ade-420c-99c3-a206ff28afe0.md) · *ft*
+- [Ryanair weighs registering new Boeing planes in UK to avoid tariffs](c9277be9-9ce9-4ddc-b340-577f585edc3f.md) · *ft*
+- [Wise co-founder urges investors to block US listing in row over voting rights](e7163b8e-2648-4501-96ab-2fcf4b5614f5.md) · *markets*
+- [Russia’s drone swarms pierce Ukraine’s defences at record rate](1a19df67-3453-4a16-abf1-9fda36142f4b.md) · *ft*
+- [X slams French criminal probe over alleged algorithm ‘manipulation’](21818d23-71d7-45a4-ae8c-e7940f5d9e00.md) · *technology*
 - [Political earthquakes beneath UK’s infrastructure plans](09ce48ce-5fe4-41d1-9b44-d7ec73714d2e.md) · *ft*
+- [EU must strengthen Asian security ties despite US pressure, says Kaja Kallas](7accfde8-e386-4db1-bb0d-e0189439b523.md) · *ft*
 - [US companies overwhelmed by Trump’s immigration audit paperwork](40930c25-7b56-43d6-8898-30157ccd6d4a.md) · *ft*
+- [Brazil rallies to defend much-loved payment system from Donald Trump’s attack](e17e6de1-d863-46f8-bfab-fa8cbfc495f0.md) · *markets*
 - [Five legendary mid-century Los Angeles homes you can actually visit](f9469a50-664e-4904-9a8c-00b1a7d3e1d2.md) · *ft*
 - [Nigel Farage pledges to deport serious offenders](0b541ec0-8cf3-4ebe-a614-a15aaded6651.md) · *ft*
 - [Europe’s ‘single market for defence’, with Jeromin Zettelmeyer](de15901b-a673-4a81-b27f-de76b50ebb41.md) · *alphaville*
 - [New tools that Brussels isn’t yet ready to use on Donald Trump](eac45c40-6514-4333-8c9b-cb1bceace839.md) · *ft*
+- [Israel sends army into last Gaza town so far spared devastation of war](b76f259e-a4ff-43f3-b49a-fb6af7ad5020.md) · *ft*
 - [First Night of the Proms review — spirited Sibelius bodes well for the coming season](6b187662-950a-4e86-89a0-a5de2b8e3b9c.md) · *ft*
 - [YouTube could be forced to promote British public service TV content](467c5cfa-c9d8-4ddc-9039-1829535dda51.md) · *technology*
 - [Trump’s Medicaid cuts hit the wrong target](6881eb2d-f12c-4c28-bfb0-9057723a1a0f.md) · *ft*
 - [Big Tech can beat political parties at their own game](fd35739c-b885-4e87-a158-b49e92e80790.md) · *technology*
 - [And the FTAV charts quiz winner is . . .](e51f50a0-d22f-435a-8f3d-051db7954ef4.md) · *alphaville*
+- [Law firms and banks turn to the courts to get M&A fees paid](d823735e-af0b-4235-8756-47f1ec26d933.md) · *ft*
+- [‘Fiscal populism’ is coming for central banks](237226e8-78e5-4326-a701-cc8b1dede1de.md) · *markets*
 - [Don’t fight the Fed](8882bc10-f0e3-456e-8a35-63d234416227.md) · *ft*
 - [Chess: Aronian beats Niemann in all-US final in Las Vegas](e7c2b2b9-69ca-4986-a37c-1c31e723f7ae.md) · *ft*
 - [EU will make UK pay to join €150bn defence fund](198271dd-9a89-4279-a28f-6e0cdfeb0912.md) · *ft*
+- [UK launches review into state pension age](1b3065f8-5f7e-485d-b7e9-1bb1c1b2f338.md) · *ft*
 - [UK to introduce standards regime to fine ministers over post-office jobs breaches](0ff209c8-00ef-43f8-a06f-2010eb6bda01.md) · *ft*
+- [Wimbledon tennis expansion plan clears legal hurdle](ac96168d-8524-41e2-a7ef-6c58b97c5ee8.md) · *ft*
+- [Scott Bessent calls for probe into ‘the entire Federal Reserve institution’](54ebd697-9725-4344-8109-204e02fa1c53.md) · *ft*
+- [The Spinach King — the tale of an agricultural dynasty and its dark secrets](4382064b-84b7-4d88-90be-99dcc2442086.md) · *ft*
 - [All-night stock trading: not worth getting out of bed for](2a3d33bf-c9e2-473f-9f6f-7f7cdeb969b6.md) · *equities*
+- [OpenAI and UK sign ‘strategic partnership’ in investment push](5ef3b1e2-20d0-4365-8e15-a816d49bc5c8.md) · *technology*
+- [Polymarket buys regulated exchange to expand prediction market in US](60c0d536-059a-4e63-b8cb-894f6440970b.md) · *markets*
+- [How will regulatory overhaul affect water industry in England and Wales?](f721fc58-37cd-4839-8173-6ff6cf86b4f6.md) · *ft*
 - [Israel condemned by 28 countries for ‘drip feeding of aid’ in Gaza](a30622db-46fc-4449-a82a-776b2cc11c56.md) · *ft*
 - [The UK needs to pick up the pace on life sciences](eb8abd58-ffb7-4174-bba6-ca0a4141d284.md) · *ft*
+- [Trump’s foreign policy is succeeding in dividing Europe](6ef9d415-5096-49c3-9069-4070e43d0f74.md) · *ft*
+- [Figma seeks $16bn valuation in test of US tech IPO market](e87afcc9-fb7b-4caa-a6b0-87783380ca58.md) · *markets* (technology)
 - [Keir Starmer says rising unemployment not necessarily a bad sign](7945fa6e-c6a6-4f98-bed0-8d949179f8ae.md) · *ft*
 - [The rise and risks of stablecoins](b3063d9a-d161-4dda-96bb-ea0dfaa2488d.md) · *ft-view*
+- [Ministers prepare to reduce UK stake in Sizewell C nuclear project](4ae7842c-df91-41c3-a7a0-5b626f6cb6d9.md) · *ft*
+- [Two Israelis questioned in Belgium over war crime allegations in Gaza](ebfaf9fc-84d6-4e4f-8057-2463e2efc0d7.md) · *ft*
+- [Donald Trump slams judge in Harvard federal funding case as ‘total disaster’](dae67df1-f86e-47b3-9961-b582c5328777.md) · *ft*
+- [IMF deputy Gita Gopinath to step down in August](f4408220-f8ed-4823-bdf3-ffbfc63fdda9.md) · *ft*
 - [FirstFT: JPMorgan weighs lending against clients’ cryptocurrency](2e410a8c-5678-4179-bc25-28feccd04c81.md) · *ft*
 - [US government HR chief aims to ‘institutionalise’ Doge efficiency drive](bc805d25-3a0a-4625-9529-5260502c9215.md) · *ft*
 - [FT Crossword: Number 18,113](0d387040-0bb1-48d9-8795-a635c0d868ab.md) · *ft*
+- [Inside the Cult of the Jesus Army TV review — a story of abuse and oppression](44b53f09-a995-49cf-b9fa-3b4089128f60.md) · *ft*
 - [David Blunkett warned Tony Blair of ‘explosive’ research into immigration attitudes in 2004](934a1830-c54c-4532-b484-38d5cff60a73.md) · *ft*
+- [UK pushed US to delay Iraq invasion over fears Tony Blair would lose power](27ae17b9-b13b-4d44-b6b7-307b1dc6da40.md) · *ft*

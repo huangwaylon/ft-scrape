@@ -1,16 +1,72 @@
 # 2025-08-21
 
-12 articles · [August 2025](../README.md)
+68 articles · [August 2025](../README.md)
 
+- [Chinese ‘dim sum’ bond issuance on track for record year](e5e96699-ebc1-4196-aca0-6f727c77a49c.md) · *markets*
+- [Letter: Why some retail investors fall easy prey to scams](f8d27eaf-6967-4d85-9c69-324bd1ab3458.md) · *ft*
+- [Letter: A heartwarming story of asylum seekers in Switzerland](19ad0c18-a53a-4532-b7b4-c17243f2e162.md) · *ft*
+- [Can Target get its ‘swagger’ back?](90256a4d-4eaa-4293-9f90-ef8439b815c0.md) · *ft*
+- [Trump ‘plays into Putin’s hands’](ae112167-d1ad-4721-afba-bcd6c7e3ebfd.md) · *ft*
+- [Hot property: five homes in Corfu](be0d40b1-ac7f-4066-abca-e18b1d275188.md) · *ft*
+- [Why Sicilians hate Meloni’s bridge](ce254e19-acc7-46f2-9ac8-5b306fd826b5.md) · *ft*
+- [US oilfield services group expands Russian unit despite new sanctions](19f61bbf-f2e9-4cd0-9400-3801dd8c05c9.md) · *markets*
+- [A set-jetter’s guide to: Jaws](99bb88be-7798-4f70-a71c-a4257b7dd29f.md) · *ft*
+- [Why a commodities boom is not lifting Indonesia’s economy](0eb14dba-0fb3-40d0-9cf9-2687301aa38a.md) · *markets*
+- [Extreme Cashmere, the last word in stealth retail](5c590192-00bf-4c6a-8933-3234825dc807.md) · *ft*
+- [The illegal gold rush sweeping the world](cc4f6203-4d78-4b1d-a431-82d0e10e7c47.md) · *markets*
+- [Ukrainian drone strikes push up Russian petrol prices](1a22515d-f0e2-4f11-8e1f-6d7b9d30ef13.md) · *markets*
+- [Half of Gen X has a pension problem](faf6563a-1a43-4aa8-9537-bfdd4a2d3775.md) · *ft*
+- [Councils move to close off key alternative to asylum hotels in England](a8be6719-6ef6-47fc-bcb1-8584c1db418f.md) · *ft*
 - [Securitisation as the baddie? Europe can flip that script](137a4930-a136-4ea9-8bef-817a84c7729f.md) · *lex*
+- [Germany’s borrowing spree plans face a reality check](bc0bb78e-cbd2-4608-aa59-49023e1af3a0.md) · *markets*
 - [For stockpickers, AI is already both co-pilot and competitor](3ecf7a45-0c4f-4476-8b09-2eeb21cc7803.md) · *equities*
+- [My date with an octopus](dfee1361-2699-401a-8186-d35f8cb6d507.md) · *technology*
+- [The Bank of England is still in easing mode, but only just](c1d48d48-0e8d-4956-a8e8-b03205b0a116.md) · *ft*
+- [Trump’s roving banditry will undermine the US economy](030fd15e-9780-40a9-9f58-5dc37692ddf3.md) · *ft*
+- [Canada cultivates Nordic connections to offset its reliance on US trade](1d904471-f4b8-41a2-a96b-e369d4b6db9e.md) · *ft*
+- [Kirkland’s new distressed debt king](1a9d6371-2e5e-4964-b503-33839b0bd14a.md) · *ft*
+- [Transcript: Can Target get its ‘swagger’ back?](f8ea76d5-b6cc-4108-8444-752940e48234.md) · *ft*
 - [It’s not a default if you never ask for cash — right?](db8fcc7a-ef7b-475c-b1c2-df57631d21ff.md) · *alphaville*
+- [BlackRock advises investors to put more money into hedge funds](8bef7573-357d-4d0e-b1b4-acaf30b472a6.md) · *markets*
 - [The tech ‘sell-off’](2c02b81b-076f-41fc-9971-5565a2648859.md) · *unhedged*
 - [FTAV’s further reading](0a7757bc-9951-4dab-aa6c-869c83b3151f.md) · *alphaville*
+- [UK business activity rises to 12-month high in August](c75878eb-24b4-411b-b3c9-e225514f4d3a.md) · *ft*
+- [Nvidia’s outlook in China and Japan’s power chip problem](30c13c06-fcba-444b-96fc-cbe17f2969e8.md) · *technology*
+- [Hostage TV review — Suranne Jones and Julie Delpy go head-to-head in nimble political thriller](6ee7f9ef-c1f5-476f-8adf-a14b8a3f56c9.md) · *ft*
+- [US factory in Ukraine hit in largest Russian air attack for weeks](7b59d9fc-5197-4f2e-8b47-5f18eb6bf074.md) · *ft*
+- [Gender gap at GCSE falls to lowest level since 2000 as resits surge](d69337b6-c6a5-4eca-ab5a-349430b81113.md) · *ft*
 - [Everyone suddenly wants to be a telecoms group](3ad0af2b-d8c2-4a89-8f38-8a87cae894c4.md) · *lex*
+- [Canary Wharf Group’s offices add £10mn in value over first half](f44c452c-0414-4098-b558-e06f59a0f0df.md) · *ft*
+- [Surprise uptick in Eurozone activity bolsters case for ECB to hold rates](86d60af5-84f1-48a8-bf40-18b1c3771b29.md) · *ft*
+- [Mediobanca shareholders reject €6.3bn Banca Generali deal](d003be70-7b25-401e-84d4-88eefc6e869c.md) · *ft*
 - [Constitutional debt wrangles — redux](1f95ae95-1c74-40ae-ba0c-b633f541a536.md) · *alphaville*
+- [Ukrainian man arrested in Italy over Nord Stream attacks](4fe489ce-a211-49c3-b12f-2739cc80bac7.md) · *ft*
+- [EU races to secure lower US tariffs on car industry](90aee728-b7f1-4380-a278-9a7ffbe3b353.md) · *ft*
 - [What’s gone wrong for WHSmith?](0e44693c-2ece-423d-af6b-88a2a0f64567.md) · *alphaville*
+- [Eddington film review — Covid and culture wars fuel a frantic black comedy](5c700195-deb0-4c3a-bff8-6d069b73c83a.md) · *ft*
+- [Self-driving car tech start-up Nuro raises more than $200mn at $6bn valuation](264cecb7-aa7c-4cd3-9a54-601b3b7ba192.md) · *technology*
+- [John Lewis seeks new Waitrose boss after James Bailey signals departure](bc30847f-d699-4dcf-be9a-fbe990e1142a.md) · *ft*
+- [Sweden to build more nuclear plants with US or UK technology](553cc787-5167-4a43-8e64-a16b50e7df9b.md) · *ft*
+- [Fat Ham theatre review — Hamlet wittily reborn at a North Carolina cookout](fb0a7e28-0423-4165-9429-fe6bfd30e687.md) · *ft*
+- [Brace for a crash before the golden age of AI](a76f238d-5543-4c01-9419-52aaf352dc23.md) · *technology*
+- [HMRC tightens control over pension tax relief claims by higher earners](60ceda80-3690-41c1-bcf5-7c90cf6a5c2f.md) · *ft*
+- [UK will take over key part of Sanjeev Gupta’s steel business](85eb61e8-641a-4c0c-99ad-383c182ca812.md) · *ft*
+- [Tube union calls strike for early September](0cd86471-1aba-409f-adee-a790e103f049.md) · *ft*
+- [Faustus in Africa! theatre review — a violent romp across a colonised continent](df192e08-8175-4145-a354-aeee31ff8721.md) · *ft*
+- [The challenge of restoring credibility to the nation’s statistics](a24194b0-ecf3-487e-b513-61f3dac2653a.md) · *ft*
 - [Italian power-broking will outlive Mediobanca’s demise](2d0d565b-6b99-4a3c-9426-ce5147fb8481.md) · *lex*
 - [Is AI finally Zover?](2469cd71-9455-4a24-a7b0-a16d5f9586e1.md) · *alphaville*
+- [New York appeals court overturns $500mn penalty in Trump fraud case](1f9a7d72-25d0-4605-a004-f3e67564066b.md) · *ft*
+- [How AI will change the browser wars](3bdaa695-6dc6-44d4-93c1-cc766cc707f5.md) · *technology*
+- [Wes Streeting issues private ultimatum to pharma groups in NHS pricing talks](85d15efe-e802-497a-a995-87ca7fdcbe7b.md) · *ft*
 - [The world should prepare for the looming quantum era](96e14cb0-f49f-4632-b94f-2d1cdc625f8b.md) · *ft-view*
+- [Can a council revolt over UK asylum hotels succeed?](11c96718-3ec5-4a27-bdcf-5c8b64ec01b1.md) · *ft*
+- [The US needs a return to realism](3ae78a93-231b-4006-8739-5738cc367cac.md) · *ft*
+- [US could meet critical minerals needs from mining waste, study finds](29cd7909-a842-45d4-9009-e8891303a99b.md) · *markets*
+- [UK summons Israeli ambassador over approval of settlement project](19515881-d87b-468e-90b5-08ec8226af1d.md) · *ft*
+- [US justice department calls on Federal Reserve to sack governor Lisa Cook](6cd08c78-e61e-4ee5-93a6-0f5b811db9ac.md) · *ft*
+- [The new pump and dumps](55f90f72-5583-40dd-93e3-a5049bdc3c2a.md) · *ft*
+- [Taiwan weighs return to nuclear power amid AI surge and China fears](49ce54ce-97f4-4b5f-8c59-d61107548d08.md) · *ft*
 - [Meg Ryan appointed SEC’s top cop](5ebb0aaf-54c8-4169-9b44-e15c02b94437.md) · *alphaville*
+- [FirstFT: Powell’s moment at Jackson Hole](14b6c701-1c04-43ba-a123-5c98abc9414c.md) · *markets*
+- [Core Scientific fretted about raising cash before forging CoreWeave pact](eb3d78df-f5fd-4dd2-a1ad-36796ce66369.md) · *technology*

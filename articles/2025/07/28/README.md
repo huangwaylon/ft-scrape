@@ -1,17 +1,39 @@
 # 2025-07-28
 
-44 articles · [July 2025](../README.md)
+143 articles · [July 2025](../README.md)
 
+- [Letter: Apostrophes are not computers’ only blind spot](69eb86cc-b6fe-465b-8a88-55fec9d1553f.md) · *ft*
+- [Letter: A bit of telephone etiquette I find useful to this day](c1c7514b-bbdb-483f-ba7d-de90ec22253e.md) · *ft*
+- [Letter: Arbitrage trade best suited to long-only investors](c104a8fe-4dab-4080-939e-e99a9bb64b84.md) · *ft*
+- [Letter: Phnom Penh government is failing the economic test](e7cf3906-28f0-4f30-b41f-cd9622d2b9fc.md) · *ft*
+- [Letter: Here’s why US capacity to supply Ukraine isn’t infinite](ac729919-cd99-46da-b43a-a23af57bdd0f.md) · *ft*
+- [Letter: A wake-up call for all those monolingual Anglo-Saxons](fcb0efe2-0a10-442c-97c8-559145b8bf4b.md) · *ft*
+- [Letter: The Vatican and those ‘act of God’ contract terms](afc69bcb-e0de-4ab5-b697-ba4c3456e6f3.md) · *ft*
+- [Letter: EU must defend its car safety standards](151e6fb6-823d-4420-822c-e421cdb964e1.md) · *ft*
 - [Why giving up finance to go back to school can fail](37626154-285f-4931-b163-c71f236f65ca.md) · *ft*
+- [CK Hutchison to invite ‘major’ Chinese investor for $23bn Panama ports deal](66f28080-3865-4f1a-9647-889f9ad907da.md) · *ft*
+- [China’s growing muscle at the UN](07d17b79-a203-471c-a73d-0f81de47205e.md) · *markets*
 - [Has Argentina’s Milei proved his critics wrong? With Alejandro Werner](7417a80b-dc22-46e4-a2db-e1d20361cd01.md) · *ft*
+- [Judgy, not creepy: the rules of a summer of housesitting](d33e5d18-7ef6-4226-b38b-6e45cdd2c27c.md) · *ft*
 - [Share of goods in UK exports falls to record low](ca738ce0-63c8-4dfc-82a0-26d3ecf83188.md) · *ft*
+- [What the world got wrong about tariffs](bb355162-0973-4cdd-baf3-fe685c63e20a.md) · *ft*
+- [Eni bets on energy transition profits to match oil and gas by 2035](0fe629d5-f734-4bb6-98df-cda76a7215be.md) · *markets*
+- [Is this the guitar of the future?](5a0541bc-fb4e-495b-ab10-4815faddf7fc.md) · *ft*
 - [A million sausage rolls a day: has Britain hit peak Greggs?](d459efa6-eafc-4d78-96a5-557e8729321d.md) · *ft*
+- [Russia runs low on Soviet-era arms as North Korea fills gap](1b9ce558-551e-45d4-80ae-57e3cc32d7ed.md) · *ft*
 - [Murderous wives and Iceland’s queen of noir — a crop of female-led fiction](e235b9e2-8190-4bad-9e95-a557929f0e86.md) · *ft*
 - [Desalination: the costly solution for a thirsty world](e67a6a68-9a99-4483-b0d2-bdedd137621c.md) · *ft*
+- [JPMorgan spooks fintechs with plans to charge for access to customer data](85ccc517-4a34-4221-aec7-4d8a72a21f35.md) · *markets* (technology)
+- [Marcelo Claure leads UK for-profit university deal in AI education push](48e60911-090f-4226-b5e3-a83c84241d21.md) · *technology*
+- [Donald Trump freezes export controls to secure trade deal with China](a13ba438-3b43-46dd-b332-4b81b3644da0.md) · *technology*
 - [The EU’s budget is setting it up for geopolitical marginalisation](5fb6080b-20f6-4fb6-8a4b-00ec3659aa62.md) · *ft*
+- [What India’s economy can teach the UK](dd83061a-ab1a-416c-94ac-77e1b7e7de44.md) · *ft*
 - [Wealth tax uncertainty creates ‘anxiety’ and capital flight risk, advisers warn](57661f25-ec73-48de-83e2-7fcbfc09f11b.md) · *ft*
+- [Is the Nintendo Switch 2 worth buying for Donkey Kong Bananza?](630a6ddf-955b-4b7a-9a06-6d0c13774bf8.md) · *technology*
+- [Charlie’s Place podcast review — a mythic nightclub that defied the Jim Crow South](e48971ce-90d3-44aa-b81f-6955aa5dc886.md) · *ft*
 - [Aid cuts are driving migrants to Europe, warns UN refugee chief](976f5747-6e0b-4a62-ae81-13b0982388ab.md) · *ft*
 - [Heathrow’s third runway could actually be good value](c0fc424d-fffd-42c0-8194-63ceda82caf0.md) · *lex*
+- [Transcript: Has Argentina’s Milei proved his critics wrong? With Alejandro Werner](6a227842-1e45-4f16-b4a2-142a11ea559a.md) · *ft*
 - [Transcript: China’s growing muscle at the UN](03c2ea92-4f70-4389-bb3d-eefa99f0b034.md) · *ft*
 - [Wealth fund warns of private credit risks](cba83fe4-9606-42ce-9a08-4e3e8a314a5b.md) · *markets* (gillian-tett)
 - [FTAV’s further reading](d5d6b17e-c254-4c95-bb79-28b018611559.md) · *alphaville*
@@ -19,30 +41,107 @@
 - [Have we all gone mad?](a8bd22f2-34c1-487a-8bd1-a7746ef577ff.md) · *unhedged*
 - [Samsung to supply Tesla with AI chips in $16.5bn deal](0bd675cc-7076-47d2-950d-71aa91865278.md) · *technology*
 - [European stocks rise to 4-month high after US and EU strike tariff deal](c9abc212-c9d8-430c-b0a2-bb48c0ef4f0a.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](00bc2afc-e570-486f-9ff8-8d53f6d77368.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](024aa2f0-0824-4581-a4c1-0da2f3601c8b.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](02d9bf54-8c8f-4f77-89f6-d19c306b545f.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](03f9fc45-8b9e-4ee3-825e-51a2c524faef.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](0777da96-a8d0-4db9-ad79-59d247a94b9c.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](102ef927-87f4-4f05-8e31-188363ec2215.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](145ad7d0-3e19-4e0a-8344-f6503b642f1f.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](1c989752-6dcf-4d3c-835c-a1331c5597eb.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](1d9cfbd8-1d67-4542-8cde-e634c8b2a529.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](21cf7773-0941-4a5e-8510-c65741d13654.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](2eb419b6-3a8d-49ba-8510-9d51592f9652.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](2f7c4a8f-68bb-4f39-9309-dc7b2067173f.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](3005c51a-8ec7-4886-bfb3-e1b82d336e41.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](3736c19f-db85-4af2-8450-9b97b0d03f88.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](3c95f2cf-a28c-4af4-9a92-5e27d5a95fcc.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](3fc5e724-6d4b-4744-b4a2-400e2d533abc.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](41e22687-bec2-4c28-984d-d033d8e39e1b.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](5386cad8-95b6-4269-81fa-40263b1e5ba1.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](5b86d94a-bb7b-4a5e-a2cc-6f05398bb50c.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](5bae73d6-f964-49b9-9846-be7e338abc0d.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](6690a5e5-97c2-4c84-afff-6db8300e5b63.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](694c3d53-7225-4b4c-83ed-22c06bb8862d.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](6bd939d6-4799-4cac-8f6c-18c8d7ff1acf.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](71c089cc-247b-4d7d-a444-3142366b840a.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](86369414-335c-4d2e-babb-d450c1ebc4e7.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](886252e7-b7ae-4df3-8436-c9b41af67046.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](88e2ec01-9a2e-40d8-928e-4828db3cefa0.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](92d4c368-ca96-4606-aead-189c00d2dcb8.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](957ca6bc-ae73-4d14-9ff7-89117de1a19b.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](986f6d41-f61c-4412-9c9e-68f22fee3c7c.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](a229c520-2ac6-4398-a134-d1fd220d7862.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](a43e227a-ee9d-48ae-9d00-1744ad0715f4.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](a44bcf4a-fe55-484a-b525-2c6133c5066e.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](a6c5d294-0615-42f2-8255-c3f7a8d30353.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](a6eaf480-3a97-419a-b164-3ceae5063cb3.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](b1f6c3ab-9c7b-4f01-86d1-ca608bcbb3b4.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](b3524e70-1274-4329-9892-9931bda8b4b3.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](b76fb11f-d136-49c4-abfd-7f901da2867d.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](ca4ae18d-a0c0-4799-a90e-a5bd6b8a89a3.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](cbaef8e8-41e4-4934-ae76-4e9ad93de576.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](cedb97c9-9075-4504-bfcd-efd383aacccf.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](d6e525f2-b1dd-4be4-8dfe-a45d501f6b28.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](d974c264-a3ac-4fdc-a9e1-8f95b49e8bf0.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](e0113a26-ce1f-4c4b-b922-acdcfa3f0481.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](e2d9612e-6c00-4f47-8d43-36d673f0d39f.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](e5b95ee9-bc56-4b31-9b3c-0b699ba4c390.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](ecdf525d-83db-4ad3-93a4-36c9f773340d.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](ef5b1539-16be-47fc-950a-a1e09af8f3cf.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](ef992810-2560-4827-9b14-66a1b893dbfd.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](f745d9f0-4ecf-4fae-9a6b-ba823775c997.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](fbf6d25a-7696-4324-8370-7f210132a573.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](ffaf13e6-4833-4ab9-8381-384b254750f9.md) · *ft*
+- [How Britain got serious about sport](af5c678b-3518-4108-bc4c-e8a81639d262.md) · *ft*
 - [Heineken blames supermarket price disputes for falling beer sales](fb0d035a-eea5-4f4c-9253-acf8afab7e4d.md) · *ft*
+- [Trump tells Starmer to cut taxes and curb immigration in order to beat Farage](b83f86ba-d776-4610-9d59-5dee7bec97cf.md) · *ft*
+- [The super-cool of chilled soups](43088b0c-b9e2-46de-a37f-5ac808503233.md) · *ft*
 - [The volatility paradox: why markets stay calm despite the noise](70305b6c-6e16-4e42-b336-35eebb9802fb.md) · *equities*
+- [A love letter to Altadena, six months after the Los Angeles fires](220c431f-288a-415a-8779-6e1994579f52.md) · *ft*
+- [Irish billionaire Paul Coulson strikes $300mn deal to walk away from Ardagh](a14c0dba-7c44-436a-9f13-25808d8c7aeb.md) · *markets*
 - [Cambodia and Thailand agree ceasefire to end border fighting](1a2198f8-d591-4b8f-bc1e-7ca727eed26d.md) · *ft*
+- [China launches $500 annual baby subsidy in effort to boost births](6318ce01-5d7d-4f40-94e7-9f0e85e71a24.md) · *ft*
+- [Brussels accuses China’s Temu of breaking EU digital rules](c783cc52-da32-4236-a7b1-46f0923e918e.md) · *technology*
+- [Rise of stablecoins could undermine euro area monetary policy, ECB warns](f276c632-5480-46c3-b266-38c11e6932d3.md) · *markets*
+- [Bookish TV review: Mark Gatiss’s cosy crime thriller has surprising depth](386c6318-d30e-455b-9694-3bab0ab48da0.md) · *ft*
 - [Germany’s n8n eyes $1.5bn valuation as Europe’s AI start-ups draw investors](ec4a8f16-6921-44e6-a7cd-6ea967f3e5ea.md) · *technology*
+- [Ask a Stylist: how to make a suit work in summer](51c5c6ed-8c73-4ce0-bfd6-adff5e7555b8.md) · *ft*
 - [Volkswagen embodies the challenge ahead for European industry](3f9fbbb8-2287-4ac7-ad50-eb28f4e46b56.md) · *ft*
+- [Tom Lehrer, satirical songwriter, 1928-2025](43947140-481b-43ca-a962-1fda2c957059.md) · *ft*
 - [Donald Trump’s hard tariff deadline dissolves into whirl of endless confusion](fb162a1c-1ad6-480d-b5c3-99aee252a0a0.md) · *ft*
 - [Western liberalism’s waning star](c2bcf288-afb6-4b24-8107-c483c3394c74.md) · *ft*
+- [Salzburg Festival’s ‘Giulio Cesare in Egitto’ gets to the heart of Handel’s opera — review](54fd249a-ae30-4755-bb35-489d8306eec0.md) · *ft*
 - [And the FTAV charts quiz winner isn’t…](0b292474-ba8b-4374-b8d0-cbe2dab37a9c.md) · *alphaville*
+- [‘Real starvation’ afflicting Gaza, Donald Trump says](a7074a25-332d-46de-9da0-155cbcc4d029.md) · *ft*
 - [Decisions](d1a8ed76-87d2-4f79-af66-eb9302ff49ad.md) · *ft*
+- [Russia’s Aeroflot cancels dozens of flights after cyber attack](9114257b-94cf-4726-b8cc-7e71b3304c8a.md) · *ft*
+- [What have the US and EU agreed on trade?](85c561c1-877a-467f-893d-5dc06808ab6a.md) · *ft*
+- [Israeli rights groups accuse Israel of genocide in Gaza](dc1fcc76-cbe4-4066-99f1-94b05ebffbd5.md) · *ft*
+- [Why Jeffrey Epstein matters economically](b839a5c2-de19-430e-96d0-4308472a032a.md) · *ft*
+- [Singapore Airlines hit by losses at Air India](c6bb891e-a9ac-4e34-b95a-7334a4bd4df9.md) · *ft*
+- [Nurses in England set to reject pay offer as strike threat looms](f83f0a27-cd05-4ee2-80f2-abbe76e414a0.md) · *ft*
 - [Donald Trump says Russia has 10 to 12 days to agree ceasefire in Ukraine](f50b0c41-68e1-4b2a-98d2-38eb8626c861.md) · *ft*
 - [Here comes the sun (power)](5a973156-d61b-48d5-8c66-0252b77c4d12.md) · *alphaville*
+- [UK financial ombudsman names interim chair after initial recruitment ‘unsuccessful’](09c3cc98-701d-45f2-ac98-96feb3bdb7c3.md) · *markets*
+- [Houthis vow to escalate attacks in Red Sea](2cdddee2-22a6-416a-bd32-434e5b53d077.md) · *ft*
 - [Nigel Farage vows to repeal Britain’s ‘dystopian’ online safety act](886ee83a-02ab-48b6-b557-857a38f30c1d.md) · *technology*
+- [Chess: Bodhana, 10, breaks a Judit Polgár world age record](da606052-51fe-4877-90e5-b16a38e98957.md) · *ft*
+- [Spending 5% on defence doesn’t make Nato stronger](deaf0379-9426-4e60-af75-25633d8dfa1f.md) · *ft*
 - [European electricity grids turn money into power](f00bf13e-b3f0-4ce5-9612-ca2681a35766.md) · *equities*
+- [Fed set to hold at July meeting](7cc23d16-df2f-4161-ae70-0f5952b1c579.md) · *ft*
 - [Tesla’s $16.5bn contract won’t be enough to drive a revival at Samsung](e36deb85-88e9-45dd-a1ae-0ea2945bd738.md) · *lex*
+- [Overtourism is drowning out the rebellious spirit of Montmartre](a85c835e-f025-4a79-aa49-d7f689db7099.md) · *ft*
+- [Burlesque theatre review — plenty of sass, not much substance](cb43b7cc-3176-449e-9357-9b6b6fbf8c57.md) · *ft*
+- [The Lionesses’ triumph is all about the money](56004ab5-ec90-4160-a759-d03d15f1613f.md) · *ft*
+- [Germany and France hit out at EU-US deal](00ecf91a-6de7-49b7-8a65-27ba49c3235b.md) · *markets*
 - [The world is failing the Palestinian people](69d52543-9c25-4e60-83f1-efcb4d904c2d.md) · *ft-view*
 - [Wise shareholders back plan to move listing from UK to US](b4d17f4e-e62a-4bb5-8d1e-b132251c3744.md) · *equities*
+- [Donald Trump blocks Taiwan’s President Lai Ching-te from New York stopover](21575bec-5cdd-47ee-9db2-3031c4ea7ca7.md) · *ft*
+- [China lays out its AI vision in foil to Donald Trump’s ‘America First’ plan](28a6be8f-5bf2-4a2a-b55a-4637764211ed.md) · *technology*
 - [FirstFT: Shooting at Blackstone’s New York headquarters building](391335be-a67f-41d8-9993-4f67b5ef41d3.md) · *ft*
+- [Venture capitalist Antonio Gracias defends Doge role after pressure on his fund](9ae6620a-8c7a-485e-98a8-1ff2480ccf93.md) · *ft*
+- [Baker Hughes seals $13.6bn deal to buy Chart Industries over the head of rival suitor](838d1406-87b2-462a-b206-3032e5d39b39.md) · *markets*
+- [FT Crossword: Number 18,119](68352689-be00-44ed-9908-7813186f380f.md) · *ft*
+- [Donald Trump’s EU oil and gas deal is ‘pie in the sky’, energy experts warn](b70da808-5a86-4acc-b878-e0c18fe98130.md) · *markets*
+- [Correction: Nick Maynard](352ae496-1718-4e1b-953b-5b95b19947c3.md) · *ft*

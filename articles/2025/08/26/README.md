@@ -1,12 +1,65 @@
 # 2025-08-26
 
-8 articles · [August 2025](../README.md)
+61 articles · [August 2025](../README.md)
 
+- [Donald Trump says he is firing Federal Reserve governor Lisa Cook ‘effective immediately’](0caecc8d-3f48-4088-bc1a-6f4087c331c9.md) · *ft*
+- [Donald Trump threatens retaliation over taxes that ‘discriminate’ against US tech](ff8d27d5-f95a-4554-ae5f-1ce6bad68826.md) · *technology*
+- [Germany’s pension crisis](794da2a5-38bb-438e-a256-eae3979edbbf.md) · *ft*
+- [From Greenland to Ørsted, US pressure unsettles Denmark](78634e7c-6bfd-4749-aa69-a6e4ec43a155.md) · *ft*
+- [Why the Democrats are losing post-industrial America](35df8535-f076-4dfe-b027-3ad65efa3da1.md) · *ft*
+- [Why are luxury shoes so uncomfortable?](d237ee93-0f6b-4f44-939a-eed1cb687d58.md) · *ft*
+- [Australia’s biggest pension fund to add 10 more private equity managers](b9f1872b-916c-4d4a-84d9-26ba1a7b702d.md) · *markets*
+- [The unsustainable boom in India’s Silicon Valley](c3ff0433-1736-4146-ab6b-cf9344108d54.md) · *technology*
+- [Generation GDR — the last 48 hours of an East German ‘misfit’](3e6240d9-3c62-4e9e-b858-04090572ceef.md) · *ft*
+- [How to holiday on the Venice Lido: an insider guide](677401b0-5db1-4b23-a1be-0f50d2b25809.md) · *ft*
+- [Battle for the seabed: defence groups take aim at underwater security](ec7d3bed-9a25-4783-81c8-86b7a37a8e70.md) · *technology*
+- [Global ad group’s work for Saudi Aramco ignored policy pledge, staff say](0ff457f4-3129-43cd-8400-1fd96fa5a6dd.md) · *markets*
+- [UK asset managers explore ‘master trust’ pension market](685ee079-5822-4ff0-ab0b-1bdcca13c626.md) · *markets*
+- [US tariff threat over Indian imports of Russian oil could backfire](7dc2c278-dcf2-4141-8913-068d6ba75859.md) · *markets*
+- [The Berlin arts space that has become a rare place to talk about the war in Gaza](1eb0279a-ed14-4c9d-bf58-2b52ba1fe91b.md) · *ft*
+- [Should you say ‘thank you’ to ChatGPT?](4deaa685-4b40-4495-aeb1-13c791e3af8f.md) · *technology*
+- [The Dutch are quietly shifting towards a four-day work week](7b61e52c-93fc-4634-b9ad-fdacac5d6538.md) · *ft*
+- [Transcript: Germany’s pension crisis](62e1bb9c-566f-4d20-bbd6-c82b10bcabb7.md) · *ft*
 - [Investors look to Nvidia earnings for strength of AI growth](d7a2ecb4-9829-4cfe-819f-cd9ba4dd2d96.md) · *equities*
+- [Nissan shares sink after Mercedes-Benz offloads its stake](39b09c2b-7b51-49bc-957f-2cd83d6195ee.md) · *ft*
 - [FTAV’s further reading](637b18ab-f740-4094-addc-6d4990b9a6fc.md) · *alphaville*
 - [Disrupting the delicate sovereign debt equilibrium](abb704ed-e472-4b35-9514-f09852a338f6.md) · *alphaville*
+- [‘Unprecedented’: Donald Trump moves on the Federal Reserve](dd3e505d-9093-4bed-8bfb-f241f7a2a3ea.md) · *ft*
+- [Japanese media groups sue AI search engine Perplexity over alleged copyright infringement](79a88d1a-d914-4188-8792-0a20973b39a1.md) · *technology*
+- [Letter: Africa’s social economy is key to ending aid reliance](5244afbb-d7dc-4b64-9aeb-8e65f807da33.md) · *ft*
+- [Letter: Reforms to climate talks should consider EU model](d044745c-3842-4343-a123-5faa241fe6f3.md) · *ft*
+- [India holds firm as Donald Trump’s punitive tariffs loom](eb370ef6-1043-4a8a-8779-7a71834f751a.md) · *markets*
+- [Reform UK unveils plans to deport hundreds of thousands of migrants](5885fdff-cb03-406a-b499-5b5b3df8e4b4.md) · *ft*
 - [French assets hit by prospect of government collapse](3772f5a7-5ef3-40d5-b883-5c4464b4a4f8.md) · *equities*
 - [Pray for the US Treasury market](b7d41de8-d896-465a-a1b8-2fd4843275e7.md) · *alphaville*
+- [Let’s torque: the rise of the sculptural necklace](67aebda9-b86d-4be9-a1e1-1df262d745f0.md) · *ft*
+- [Eli Lilly’s weight-loss pill meets target in key diabetes trial](78e99a27-9b63-4c42-80c4-3459c737db9b.md) · *ft*
+- [Buckeye by Patrick Ryan — secrets and lies in the small-town Midwest](8c355a7a-6533-4981-a787-8869a05c08ed.md) · *ft*
+- [US shale companies tighten their belts amid oil price uncertainty](6a992996-4822-4234-aa70-51deacd8cf3b.md) · *markets*
+- [Brevan Howard secures equity investment from Abu Dhabi’s Lunate](8c3c0673-cab6-4ef0-ab93-1da030d840a9.md) · *ft*
+- [Donald Trump’s attack on Fed shifts market bets on interest rates and inflation](d8a8d068-18ba-4e29-a69f-6c155ffc67f3.md) · *markets*
+- [Jay Powell is pivoting into an inflation problem](d65d91c0-e1a4-4058-bbf6-9ec1ca7ae225.md) · *ft*
 - [And the FTAV charts quiz winner is…](7b631088-3bf3-4854-9291-2d374a492414.md) · *alphaville*
+- [Bidenomics wasn’t ambitious enough](dda58e88-6c36-42ba-9f38-bea715c1a4ac.md) · *ft*
+- [Chess: US champion Caruana bids again for world crown](2f6a0ecd-2c79-485a-b001-d5618246337c.md) · *ft*
+- [The Fed’s future hangs in balance after Trump’s assault](45acdbf8-9c60-4937-803d-41c358506907.md) · *ft*
+- [Alex Gerko earned £682mn from trading firm XTX in 2024](e13226cf-e379-497a-b2b3-560d134a95f4.md) · *markets*
+- [Trump moves to fire Fed governor Lisa Cook, escalating attacks on the central bank](10437c17-74eb-4ac1-ba06-646c93028170.md) · *ft*
+- [Ralph Fiennes finds wisdom and depth in deftly performed As You Like It — theatre review](21189857-93bd-40ba-a20e-4f2d9779be27.md) · *ft*
+- [EchoStar shares leap 70% on $23bn deal to sell spectrum licences to AT&T](05b1efa1-f601-4b39-b190-e8ba8e344d9e.md) · *ft*
+- [Do broken windows mean a broken Britain?](66e6e622-ddf0-4db3-970f-251bb513f46f.md) · *ft*
+- [Trump media group in $6bn deal to buy Crypto.com tokens](769694dd-a947-4a09-95ae-fe4bb1b2edf7.md) · *markets*
+- [US offers air and intelligence support to postwar force in Ukraine](66ec25a0-4af8-467f-9fbe-cf42de890a7e.md) · *ft*
 - [How AI can recode the difficult process of drug discovery](8c8f3c10-9c26-4e27-bc1a-b7c3defb3d95.md) · *lex*
+- [King and Conqueror TV review — a royal mess that even Shakespeare didn’t tackle](6c641d8c-a182-48e2-a710-d1e1986492cc.md) · *ft*
+- [How would Reform UK’s ‘legal reset’ on migration work?](edd1f2be-db84-4223-a410-fc5771a2dbf1.md) · *ft*
 - [Trump’s reckless attacks on the Fed](e69606ca-cf13-44df-96a2-4bc4d50d1908.md) · *ft-view*
+- [Emmanuel Macron hits back at Benjamin Netanyahu over ‘murderous’ Gaza war](27b2d336-a454-46a9-8f46-5c742c09acf3.md) · *ft*
+- [UK’s summer was probably hottest since records began, Met Office says](84fb6a94-04d3-428b-8b36-2f5d2ef3f395.md) · *ft*
+- [The Fed under attack](851eaf38-b212-44af-b7ed-5a445447c2c1.md) · *ft*
+- [Ukraine to allow young men to leave the country](aec30c2d-ccac-47b0-b5a5-5c0858a4f62e.md) · *ft*
+- [FirstFT: US hits India with 50% tariffs](9e19a396-9204-48b5-9cb5-4a4cc97148e7.md) · *ft*
+- [Youth mobility scheme with EU would be ‘fantastic’, says UK minister](a98d0bb2-7db9-428f-b820-f00521a83e05.md) · *ft*
+- [Donald Trump’s Fed blitz risks raising US borrowing costs](dbd49a17-6b2d-42f8-b2d9-4b55506174d2.md) · *ft*
+- [Donald Trump’s battle against the Fed heads for courtroom showdown](a05b579a-6839-473f-8aa7-65b81e4ff5ee.md) · *ft*
+- [FT Crossword: Number 18,145](65ba71b3-e430-412c-9d6e-367bcbef67bd.md) · *ft*

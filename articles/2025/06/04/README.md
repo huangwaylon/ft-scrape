@@ -1,6 +1,6 @@
 # 2025-06-04
 
-107 articles · [June 2025](../README.md)
+113 articles · [June 2025](../README.md)
 
 - [PM Starmer puts UK on 'War-fighting readiness' with increase in military spending](466bffa1-955c-496d-8083-7f62d1cccba0.md) · *ft*
 - [Letter: More taxes won’t help](b6a561af-0df3-416b-ae68-91013327178d.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: An open and shut case](513278ee-a273-434d-853b-1ff0eb37aee7.md) · *ft*
 - [Letter: SMEs need more lending strategies to boost growth](12bfa703-13d0-4bb7-9e87-5a6c30e7236b.md) · *ft*
 - [Letter: Washington can still adjust its trajectory on Beijing](53429926-dbe8-4b57-a89a-40ca7164f850.md) · *martin-wolf*
+- [Letter: Not even Trump can undercut US global power](f5b56b48-18e5-4997-915a-fab877e57aa2.md) · *ft*
 - [Letter: GDP growth is what drives upward social mobility](3c0f5cbd-790d-4a09-a371-0ebc0a0486cb.md) · *martin-wolf*
 - [Letter: Ambitious international action is needed to protect our oceans](636f79b6-ef19-461f-9604-2918af3b5387.md) · *ft*
 - [Warner Bros Discovery shareholders reject chief executive’s $52mn package](9e98e421-715a-4282-ade1-7bcfdc6fe88b.md) · *technology*
@@ -47,6 +48,7 @@
 - [Capital punishment: how Swiss bank reforms could hit UBS](c9b3aeca-6ad0-4862-bef5-764d1b95c8f2.md) · *ft*
 - [The British Imagination — a history of the thinking that built Britain](322e9ea2-3a67-4ae4-8db8-7a34d378f70b.md) · *ft*
 - [London’s most luxurious new hotels](2a4959f4-10d6-414f-a786-7abef93ac69e.md) · *ft*
+- [Transcript: Mexico’s new supreme court](6703f027-eb2e-439a-9fbf-ed44b3f69bf7.md) · *ft*
 - [Transcript: Stock market party but why?](0db2c475-28ac-41ff-975e-bed8c35f5795.md) · *ft*
 - [EU and US trade negotiators meet in Paris as tariff storm intensifies](e59759b4-f3ac-407e-8a3a-6243170d4e6e.md) · *ft*
 - [Japanese fiscal concerns will outlive recent bond market turbulence](2ba78bca-a0a7-41cf-8bec-5eb8a9bb1f31.md) · *ft*
@@ -58,12 +60,14 @@
 - [Shareholders lash out at $33bn take-private of Toyota subsidiary](9134fbb2-6bdc-4d0a-b592-e592b0a57cb3.md) · *ft*
 - [What US Democrats could learn from a small Pennsylvania town](47920d1b-d8a7-4417-a456-f71c0f8b314d.md) · *ft*
 - [The most grimly inevitable ETF filing of 2025](0232809d-4d22-4dba-8462-603bd15bd3da.md) · *alphaville*
+- [Europe, the US and the question of values](aeea7bef-20df-4793-b2b6-a06d6734c4ea.md) · *ft*
 - [Recipe: Ben Tish’s sought-after broad beans and lamb](c74e4c46-ee6a-4840-b52c-78cfa0ccf3ef.md) · *ft*
 - [Russia wants to deploy 10,000 troops in Moldovan breakaway region, PM warns](c5a1faba-957c-4d5f-ac40-d126b643f07e.md) · *ft*
 - [Rachel Reeves vows to reinstate some winter fuel payments this year](a60f5c91-058e-40fb-aeef-0db3113bf475.md) · *ft*
 - [Coming soon: Martin Wolf and Paul Krugman in conversation](92ef98b0-f53b-4156-b575-3ce32b79b5b9.md) · *ft*
 - [This year’s Serpentine Pavilion is extravagant and impressive — but where’s the fun?](3ee0db5b-5bf8-4d43-8581-49b959b4678e.md) · *ft*
 - [How a Peruvian farmer’s legal defeat raised new risks for companies](76e4715e-88a7-48e6-898e-a8ed886cdd5f.md) · *markets*
+- [Is a new movement of ‘river custodians’ the key to flood defence and blooming biodiversity?](56c7eb39-23e0-43ed-b3a7-3c7976e06a78.md) · *ft*
 - [Second Skin — Anastasiia Fedorova shines a light on fetishism](8a98107e-165d-4165-af2c-b34254e670b5.md) · *ft*
 - [UK doing physical checks on just 5% of imported animals, watchdog says](01d1f733-d67a-4fe9-bfc9-a867c3270d53.md) · *ft*
 - [Bulgaria to join Eurozone in 2026](cfe49894-1028-48a3-af33-ce1cc580880c.md) · *markets*
@@ -74,6 +78,7 @@
 - [Ex-HS2 employee wins £320,000 after claiming bosses disguised project’s price tag](0c365dad-cb2c-4da4-b33d-ed543f0e783b.md) · *ft*
 - [Africa must invest in itself](df92cfbe-0114-4d57-a35a-7057f651d805.md) · *ft*
 - [A new psychedelic era dawns in America](5b64945f-da21-46d9-853f-c949a95b9655.md) · *ft*
+- [Michael Platt’s bet against US dollar helps drive BlueCrest to 28% gain](47fd60cd-b051-4e8e-92fb-1405d22099a8.md) · *markets*
 - [RAF head set to be named next chief of British armed forces](53fd5681-17c0-4a45-ab8b-e87d8ac4dc5f.md) · *ft*
 - [Wealthier Americans flock to dollar stores as tariffs stoke consumer angst](87cdd8ff-9d85-45a7-a4f1-1f9857bc4b7f.md) · *ft*
 - [How big is the economic dividend from extra defence spending?](e2f16b62-6a0e-4159-9d95-e372aff7277b.md) · *ft*
@@ -108,4 +113,5 @@
 - [FT Crossword: Number 18,073](c833102b-fef8-456d-923c-0d2ed367106b.md) · *ft*
 - [Trump slaps surprise double tariffs on steel](62ea506f-cc88-4f2f-86ea-247c2f0ce3a7.md) · *ft*
 - [ADHD surge driven by rising awareness rather than more cases](cd70e8ef-9702-4bce-929f-1c6378fcf64a.md) · *ft*
+- [Tory shadow chancellor says sorry for Liz Truss mini-Budget](17b51739-76df-4462-9583-de6b81aba7fc.md) · *ft*
 - [UK to unveil pension reform aimed at boosting retirement savings](9e827b54-af9f-44c2-9574-71eef9d0985c.md) · *ft*

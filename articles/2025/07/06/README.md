@@ -1,16 +1,19 @@
 # 2025-07-06
 
-38 articles · [July 2025](../README.md)
+46 articles · [July 2025](../README.md)
 
 - [US industrial groups pivot to data centres amid AI boom](7e4145d1-c614-4a81-bbb2-104e717bd3b1.md) · *ft*
 - [Everybody Loves the Sunshine — Roy Ayers’ 1976 track is still a summer favourite](855b1da7-17f2-4403-bcd9-f7e952ad19d6.md) · *ft*
 - [China snaps up mines around the world in rush to secure resources](51c2016a-28f3-4600-9e08-a491410d34a9.md) · *ft*
+- [Japan’s shipbuilders look to consolidation to take on China](63021c76-5f67-4f58-aec0-3032718886f9.md) · *ft*
 - [Pension and housing policy is a war on Britain’s young](e22a0d56-8d8a-4150-8133-44e7ec90da27.md) · *ft*
 - [South Africa eyes removal from money laundering ‘grey list’](b73ffe2f-bad9-4086-b746-dc9430785fe4.md) · *ft*
+- [Big Food’s snack binge unravels as Americans ditch sweet treats](d44f369c-204e-4267-a940-ea53b8b45ef4.md) · *ft*
 - [Israel’s quiet war in the West Bank](8d9cdf41-6caf-4a31-8150-2ca6cc2dc20c.md) · *ft*
 - [Four summer retreats you’ll long to return to](9e6222af-f19e-4d39-bb5b-5b2afe66801c.md) · *ft*
 - [The more beautiful game](a30dcb3a-6e12-4828-ac05-ec50407ce5ba.md) · *ft*
 - [Union claims grid companies are incentivised not to maintain plants](9506103f-f1cd-43e5-8edd-b8b2b42dcd33.md) · *ft*
+- [The natural gas trap](e969af59-0b97-4b21-942d-704bdbca667e.md) · *markets*
 - [Wood Group accounts flagged by watchdog as far back as 2017](9b067954-7a64-45b6-b4d0-3535eeddc494.md) · *markets*
 - [Retail investors reap big gains from ‘buying the dip’ in US stocks](d73a6ddc-d0a7-4aa7-bfbd-809c120cf19d.md) · *equities*
 - [Gaza on brink of running out of fuel in Israeli siege](20dd3b04-a3b5-440c-bf7f-980b840eec72.md) · *ft*
@@ -19,16 +22,20 @@
 - [Americans put the brakes on #VanLife](c31e24db-4f19-4bb8-8aa5-e93167606ba1.md) · *lex*
 - [Britain’s HS1 rail link was ‘poor value for money’, report finds](114e5fb0-7d20-4d54-98d0-9904c2799956.md) · *ft*
 - [It pays to be vulnerable — but please pick your moments](742056a4-eff6-42f8-ad5b-e5b5ba1d76ce.md) · *ft*
+- [Berlin explores €4bn subsidies for German heavy industry](3f26a5f7-5743-4242-a3b1-73770f7950ff.md) · *ft*
+- [British-made Typhoon production grinds to a halt raising fears about UK defence skills](a5646859-4818-4abc-b4c4-5c3d5a1d9f2e.md) · *ft*
 - [Elon Musk launches US political party to fight ‘one-party system’](e77010b1-a977-4d25-9551-9a9062d6ad6a.md) · *ft*
 - [Mining boss calls for price support to challenge China’s critical minerals dominance](fa9d2102-ccd3-4e86-b415-f7f7e3f13c6f.md) · *markets*
 - [Growing pains and absent leaders hang over Brics summit](8b83d73a-de7e-46df-8ca0-932808adfe61.md) · *ft*
 - [It’s a bad time to be a graduate](002a0943-f977-44bd-bc78-957c877dfed1.md) · *ft-view*
 - [Boston’s biotech sector reels due to Trump health policy uncertainty](6d57e404-7365-4168-b342-cf8b70e05fd7.md) · *ft*
 - [Has Keir Starmer placated gilt investors?](fa00b6dd-bc83-4f25-923e-2b967e57bc28.md) · *markets*
+- [A tale of two Americas](f4ee4500-6784-400b-940b-9bba928075c2.md) · *ft*
 - [Ministers to launch £500mn scheme to help struggling families](4cecbe07-827c-4789-a2ca-13b6269fe29e.md) · *ft*
 - [How to really make America healthy again](e211bed7-953f-4ec9-9790-d9efef634bfa.md) · *ft*
 - [Iran’s supreme leader appears in public for first time since Israeli attack](8e4f08c8-5da2-4d21-904f-f9e0dc4d259e.md) · *ft*
 - [Donald Trump threatens extra 10% tariff over ‘anti-American’ Brics policies](93398b2a-fd6e-4389-b85b-74a709726738.md) · *ft*
+- [Donald Trump’s tariff deadline looms](a7446e79-2192-4d48-b594-73423524b965.md) · *ft*
 - [Benjamin Netanyahu and Donald Trump to discuss new Gaza deal at White House](223832bc-ad79-48f1-bb42-8dc5309b8495.md) · *ft*
 - [Texas floods toll exceeds 80 as search for missing girls continues](bd9e88cc-af37-4ba9-8b7c-9012d0b7e25d.md) · *ft*
 - [China reroutes exports via south-east Asia in bid to dodge Trump’s tariffs](d3941234-2eeb-476c-9a8c-249a35c8b7fa.md) · *ft*
@@ -36,6 +43,7 @@
 - [FT Crossword: Number 18,100](e1774c55-1aac-4a3a-89c0-f57505bd0dc7.md) · *ft*
 - [Property ‘flipping’ hits 12-year low as charges and tax changes hit market](91af59a7-ce64-47eb-89d9-3eb99dee857b.md) · *ft*
 - [Solar ‘model village’ illuminates challenges in India](7f25c121-8603-4615-96b7-288613c3bee0.md) · *ft*
+- [US withdrawal leaves energy transition funding gap in south-east Asia](ca3d43fa-4ef2-4e91-9d37-98c55e97fd84.md) · *ft*
 - [Australia learns to battle simultaneous floods and droughts](aa954b97-335f-479f-a9c6-e1085c1e0a70.md) · *ft*
 - [Campaigners call for ‘spirit’ of ambition in China climate targets](6a7fea67-0b66-413d-872f-2aa9dc0c4b95.md) · *ft*
 - [Japan switches back to nuclear, 14 years after Fukushima](2cbb2589-b60e-46d4-8be9-399f48bf3e4c.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-04-24
 
-117 articles · [April 2025](../README.md)
+118 articles · [April 2025](../README.md)
 
 - [Letter: Nations also risk the loss of institutional memory](f0b849be-69bd-4530-999d-a4a17e68a211.md) · *ft*
 - [Letter: Whither the West End](018ca300-e27f-4c6e-8f60-65fb97b5b709.md) · *ft*
@@ -64,6 +64,7 @@
 - [The inarguable case for banning social media for teens](4c7d99cb-9022-4c82-878a-5852e0a07c24.md) · *technology*
 - [The role of art in difficult times](23ef011f-a09f-4743-928a-a9f2b47c38d4.md) · *ft*
 - [The case for Trump’s tariffs](568cf53a-5191-49b7-b9e9-c0969ada1ec6.md) · *gillian-tett*
+- [A jewellery designer’s guide to Antwerp](4926f9bf-9843-48b5-b1d2-563e2c6d47de.md) · *ft*
 - [Marco Rubio says US may accept civilian nuclear programme in Iran](ebd31b43-a2cc-4221-9893-db9a131a9b6a.md) · *ft*
 - [Pakistan to suspend peace treaty with India as tensions grow over Kashmir killings](63dfad21-c6f9-484f-89bc-125167a78f4c.md) · *ft*
 - [Five pavilions to see at the Venice Architecture Biennale 2025](cc5cc0de-31fb-49a7-8026-f885d237aa30.md) · *ft*

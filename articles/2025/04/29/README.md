@@ -1,11 +1,12 @@
 # 2025-04-29
 
-106 articles · [April 2025](../README.md)
+108 articles · [April 2025](../README.md)
 
 - [Transcript: Big Oil braces for a rough year](f3172e6e-dc04-4400-8f47-7692df129980.md) · *ft*
 - [The world comes to terms with Donald Trump’s first 100 days](674437a6-2b20-4419-b93d-79ba26c89698.md) · *ft*
 - [Letter: Other Bismarck aphorisms America’s leader might try](5b36b920-8546-4717-985a-e65040513516.md) · *ft*
 - [Letter: Green retreat is failure of fiduciary responsibility](3b756a1e-ec6e-4dda-a299-83f71b313634.md) · *ft*
+- [Letter: Housing stock update](0dff3371-88fc-43d6-a7a8-f56b583029a3.md) · *ft*
 - [Indonesia raises mining levies in blow to nickel producers](c15a1fce-900c-4d0e-8c52-e86b0330988b.md) · *markets*
 - [Letter: Comment reveals loveless thinking Francis spurned](299be016-8dd1-42f8-8a4f-53214f6a605d.md) · *ft*
 - [Letter: What makes human accountants valuable is analytical thinking](fbe06609-bac5-47f9-af54-62cd7f400e6b.md) · *ft*
@@ -34,6 +35,7 @@
 - [Ministers threaten new pensions law if funds fail to fulfil UK investment pledge](c4e04b84-f135-4021-8a5a-6723b339165d.md) · *markets*
 - [Spring at Santorini’s cliffside haven — Canaves Ena](50a11c72-b41d-40d8-afd6-3f253110545a.md) · *ft*
 - [Companies find themselves caught in deglobalisation crossfire](6223ac18-d2a4-4cc1-8265-a340197e274f.md) · *ft*
+- [Chinoiserie at the Met — how global trade created a glorious cultural mash-up](5eda9ed8-5e1b-407b-ae70-7cc715411a31.md) · *ft*
 - [A $5,000 baby bonus won’t raise birth rates](6d8fbce8-a70b-4fd6-a4e9-cba97805196d.md) · *ft*
 - [Inside the gardens that made Cecil Beaton’s art flourish](cdef90fa-d580-4d75-a6da-1daf255371f5.md) · *ft*
 - [‘Amplified levels of uncertainty’: Trump tariffs compound Scotch sellers’ troubles](a75e2db2-882e-447c-8b9e-1de0d7128b54.md) · *ft*

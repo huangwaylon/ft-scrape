@@ -1,8 +1,9 @@
 # 2025-05-17
 
-61 articles · [May 2025](../README.md)
+65 articles · [May 2025](../README.md)
 
 - [Locked up and re-elected: Philippines’ Rodrigo Duterte wins poll from cell in The Hague](c6864a9d-3c41-4254-a4f9-3ce49e2a4117.md) · *ft*
+- [Correction: Wintermute](5a51484d-a833-477c-b559-6ad27bb0161d.md) · *ft*
 - [Letter: Recalling the first teen stars of the rock ‘n’ roll era](88cef6e4-04d4-4153-b9a4-b9d87be31ad1.md) · *ft*
 - [Letter: Altman’s woolly intentions are not really good enough](ab49ad3c-dcd9-4e47-9ce9-5e4e52123665.md) · *ft*
 - [Letter: Investing isn’t only for the wealthy and professionals](58f4c711-b7a1-4265-a91f-92cd09b70da3.md) · *ft*
@@ -13,6 +14,7 @@
 - [Letter: Ostpolitik is a misreading of America’s Putin pivot](4b9dbc64-5a77-4575-89a8-2564a22242f8.md) · *ft*
 - [Letter: Where darts has gone, snooker must surely follow](e8b88c82-ae59-411a-8a83-12b9917cba3e.md) · *ft*
 - [Investors brace for turbulence in Romanian markets as election looms](efd0466e-4fed-40df-9cc2-0e0cbe37314e.md) · *markets*
+- [Trump’s tilt to the left](26258e8b-fc46-4551-991a-9ceedeaf8d32.md) · *ft*
 - [Swamp Notes: Trump’s tilt to the left](9a2751df-d2a7-4497-99d1-6c168e4909fb.md) · *ft*
 - [Medardo Rosso, the forgotten hero of sculpture](05e3f532-6351-476d-948c-3e3433bac7fa.md) · *ft*
 - [HTSI spring travel special 2025](b8cf8e22-9264-4605-837f-9443ae7c43e4.md) · *ft*
@@ -49,8 +51,10 @@
 - [Busting football player workload myths](78fedb0c-8e18-479c-83b7-1b2b0c30290c.md) · *ft*
 - [When foraging turns toxic](4476b84b-5672-4c75-b642-d86f2c28dfa7.md) · *ft*
 - [The deal that has spurred Apollo’s plan to remake Wall Street](684fa264-b182-4d8d-aff2-56530405249d.md) · *markets*
+- [HTSI editor’s letter: the travel issue 2025](6045d924-8694-4621-abf1-cf47fd52fde1.md) · *ft*
 - [Democracy at stake as populists battle mayors in EU’s troubled east](e8e53e68-80b4-4ca4-ada5-4f8907712a0d.md) · *ft*
 - [French nuclear company Orano explores sale of Niger uranium assets](e0d5c62f-3794-4148-95e2-31deecbc7717.md) · *ft*
+- [Crypto traders who won dinner with Donald Trump also made big profits](6f6bdcb1-3c11-450a-8af6-4f01c5ee3505.md) · *markets*
 - [UK charges three Iranians under National Security Act](2ef30d59-3777-4741-992e-809030b275a8.md) · *ft*
 - [Iran steps up mass deportation of Afghan migrants](dd6b9f28-6672-4eb2-bf78-41adaba11019.md) · *ft*
 - [M&S chief executive faces £1.1mn pay hit after cyber attack](43531d25-4f7a-4d6e-b809-e85bb8f0033e.md) · *technology*

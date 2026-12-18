@@ -1,6 +1,6 @@
 # 2025-06-18
 
-129 articles · [June 2025](../README.md)
+159 articles · [June 2025](../README.md)
 
 - [Letter: How Buffett’s 1966 letter to stockholders feels relevant](d6ba3865-bde8-4fc1-9f04-3cb5e458d5bb.md) · *ft*
 - [Letter: Addenda to the Stanley Fischer obituary](8483db3f-b7c0-4737-a37b-b8c64c7bf24f.md) · *martin-wolf*
@@ -8,14 +8,19 @@
 - [Letter: Another twist in the story of Britain’s National Fund](b4c6577e-4c37-46d2-852d-3c0f9e11d14c.md) · *ft*
 - [Letter: Critique of Starmer’s shift from ‘welfare to warfare’](a3038964-594e-42da-aec5-fdf02c0b6ba8.md) · *ft*
 - [Letter: What enlightened Persian leadership looked like](ffb3d6bb-b875-42b7-afe1-bde3cfe64770.md) · *ft*
+- [Letter: Try thinking of those wholesome Fifties adverts](1c62eb38-24d4-42e2-a30b-6751d3a5eda6.md) · *ft*
+- [Letter: Artificial intelligence can ride to the rescue of ESG](33adbc45-7402-46b9-827a-2ceafbfd66b7.md) · *ft*
+- [Transcript: What the Israel-Iran war means for markets](06c545ca-c3a3-4014-a358-f57136187617.md) · *ft*
 - [Inside Moët Hennessy’s crisis](b12d4d7c-fe6a-449a-aaca-a7d3ceed8d6e.md) · *ft*
 - [Trump demands that Iran surrender](b7818dc2-5d31-4696-930e-d93f767ae9e2.md) · *ft*
 - [The Wolf-Krugman Exchange: The economy in an uncertain world](e4f19b4d-72ce-4ea3-abc7-caa38f0bcbad.md) · *martin-wolf*
 - [Critical minerals constraints are a wake-up call on energy security](b9a191aa-27ba-41b6-b2b5-0f9b8b40ce8d.md) · *markets*
 - [Big Oil faces up to its sunset era](46e6dab5-db5e-4207-b339-aca5dd5c0ea6.md) · *markets*
 - [Gulf states tap cheap Chinese batteries to power renewable ambitions](814baa49-3093-4aea-8227-2da9419b6a3f.md) · *ft*
+- [The Buccaneers TV review — flighty period drama turns serious in season two](f6f5d41f-6b43-4f74-b53e-6c42d7c8a2b8.md) · *ft*
 - [Are London’s museums getting too close to the art market?](f0481892-c949-4af7-bed1-821fa0de2f68.md) · *ft*
 - [Could strikes on Iran cause a nuclear disaster?](b717b84e-8cc8-48c8-9d8b-3a93c7198eee.md) · *ft*
+- [Big Tech pushes for 10-year ban on US states regulating AI](52ae52f1-531e-462f-898f-e9f86b3b1869.md) · *technology*
 - [Materials rethink underpins architecture’s sustainability push](f2d8c127-da52-42f3-995e-93af364c3195.md) · *ft*
 - [Europe’s air defence dilemma: can Franco-Italian system rival US Patriot?](c1b9a064-d193-475a-8be7-d45828d6a01e.md) · *ft*
 - [BCG pitched to UN before helping rival Gaza aid plan](d5feadf7-49ad-4564-82c4-59f6d0c26fb9.md) · *ft*
@@ -23,8 +28,10 @@
 - [The UK has a lot to learn from speedy Singapore](c2e186ff-fb1c-4b0e-a5d7-6ea8c8dd1a55.md) · *lex*
 - [Why Keir Starmer made Nigel Farage Britain’s ‘real opposition’](2715694c-626b-4a95-95e8-7af983fdf324.md) · *ft*
 - [Defining ‘forever chemicals’ is a job for science alone](5885043a-5fe4-4862-b685-3fdff3dd5c7d.md) · *ft*
+- [A raid in Switzerland](1e388629-9c4e-4381-9645-9ea4799b4314.md) · *ft*
 - [Tips from the top: an arty Saturday in Lagos with author and publisher Toni Kan](40f8dbbf-6b3b-4f6a-b0df-c6261b62e426.md) · *ft*
 - [US states send delegates to EU for advice on green policy](5aeda50d-a3b5-4a20-97bd-75a22d7d061b.md) · *ft*
+- [Olympic cauldron’s Mathieu Lehanneur: ‘I need to be surrounded by weird stuff’](82d72a52-38c5-4ef0-84df-80bd1fecae7f.md) · *ft*
 - [Why the world cannot quit coal](f6cc8bbc-9e45-4062-b216-37875b75d3cc.md) · *ft*
 - [Heat pump champions call for more support as sales stutter](0c054c45-a59a-4b98-ac7b-404046c7182d.md) · *ft*
 - [Welsh biotech wins funding to develop new depression treatments](0b8d32b3-ea7c-47f4-8972-61eac75af918.md) · *ft*
@@ -35,22 +42,26 @@
 - [Best summer books of 2025: Economics](534068d5-72e8-43c9-a1b1-9489bf58bd9b.md) · *martin-wolf*
 - [Transcript: Trump demands that Iran surrender](0e236029-294e-4490-a0b8-d51f2f62ffe0.md) · *ft*
 - [China’s property market recovery stalls as falling prices hit sentiment](a41cc243-58da-44a0-89e9-ec5a65514981.md) · *ft*
+- [Pakistan’s strongman courts US while drawing closer to China](fcee3a62-10b7-4b77-9f1b-a6fef17d1e31.md) · *ft*
 - [How von der Leyen’s next EU budget is caught between party and country](4680ba08-c328-4ee3-8961-e7e55eea971c.md) · *ft*
 - [Bitcoin treasury companies are an auditor’s nightmare](d2d1f919-7386-4467-9b27-7d51dd54ee53.md) · *alphaville*
 - [FTAV’s further reading](ec834f74-80d2-473a-b3ac-d166589a6e86.md) · *alphaville*
 - [Restaurants flash a warning](c6bfad03-e495-4603-af2b-9d4b4fe5cb2f.md) · *unhedged*
+- [Transcript: The economy in an uncertain world](ce960771-493b-422a-816d-6bfe8dcfd072.md) · *martin-wolf*
 - [Mark Carney and Narendra Modi reset Canada-India ties after row over Sikh activist’s death](f089cc41-579c-44f5-9ce9-a9b07e3f9f15.md) · *ft*
 - [Transcript: Episode 3 — Thrill Seeking](a7ab9fb7-ad38-404b-89a5-89b6ddf81ecf.md) · *ft*
 - [US exceptionalism in markets is diminished — but far from dead](a1f6b1b5-06e5-40fd-841c-bdf9c09575b0.md) · *equities*
 - [Dealmakers fear US Steel ‘golden share’ heralds new normal under Trump](befd763d-aa3a-4bac-a504-62e94bc384d7.md) · *ft*
 - [Transcript: Inside Moët Hennessy’s crisis](46d507c5-7e6b-4226-94f8-da3f75907ed6.md) · *ft*
 - [Slowing UK inflation helps BoE easing — but not this week](4ef4dbaf-eb6d-4c59-ac78-dc0400681265.md) · *ft*
+- [OpenAI says Meta is trying to poach staff with $100mn sign-on offers](a3011e36-141a-4a69-8536-f1dfea602a4b.md) · *technology*
 - [UK’s largest fibreglass factory to shut in blow to government’s industrial strategy](345784e3-a9ce-4808-8f02-8919920c0ac6.md) · *ft*
 - [China’s central bank chief expects new currency order to challenge dollar](ed04b26c-657d-4653-859d-c5a560c6b3e9.md) · *markets*
 - [Brussels accuses AliExpress of breaking EU digital rules](95910c35-b461-4df4-9d44-fd3904fe18d4.md) · *technology*
 - [HS2 rail line faces more delays and cost overruns, government admits](24917c3f-47e7-4db0-b548-086bc1dd59dc.md) · *ft*
 - [Deportation case tests Labour’s appetite for ECHR reform](dfff2b0b-bf06-40db-a742-e112ba143486.md) · *ft*
 - [SLR reform is happening. Does it matter?](694b4d3b-fb39-4ceb-8fb7-0ef9aee273e8.md) · *alphaville*
+- [Recipe: This spicy peanut butter marinade will transform your chicken](eb3604a6-969a-441c-b8b5-023fedefb726.md) · *ft*
 - [Kyara, Barcelona’s most avant-garde cocktail bar](47852427-7bad-4a09-aa84-94d03ca5bfe1.md) · *ft*
 - [Celebrating solstice with the pagans and the ravers](0d179b27-cecc-4513-963e-aca59f87e44f.md) · *ft*
 - [Insurers lift prices 60% for key Iran route as conflict threatens shipping](fa7dac93-8b4b-45d3-80f5-5ddd527a0d70.md) · *ft*
@@ -61,16 +72,19 @@
 - [Banks face rising risks from climate lawsuits](7c01aa7b-bdcd-4390-b5ee-1c07937891a6.md) · *ft*
 - [Want to be an old masters dealer? You’ll have to become an expert raconteur](4d10c69d-e1de-4080-96f4-2d4df876e2ad.md) · *ft*
 - [Good institutions won’t fix broken politics](6ed3d524-ce79-4e07-a55c-693966141e31.md) · *ft*
+- [Walmart heir Lukas Walton’s $15bn bet on the environment](f1a7549f-24e5-4591-aeb2-c6b8eea362c9.md) · *ft*
 - [Bridge: Informed decisions for you may provide opportunities for opponents](42b476dd-53bd-485a-a76e-3f88e716669a.md) · *ft*
 - [Lola Young brings an electric atmosphere to Meltdown Festival — review](8fa85cf0-d80e-454f-988f-3877954a06e5.md) · *ft*
 - [Oaktree co-founder Howard Marks calls on China to open up to foreign investors](45a062a6-5b13-4da7-ad29-9f1577bae07e.md) · *markets*
 - [Lars Windhorst’s Tennor Holding declared bankrupt](90d007b4-ccc1-4013-9eb0-ede1fe809f38.md) · *markets*
+- [Could an American bunker-buster have destroyed Iran’s nuclear mountain?](3555e7a3-8958-4a1f-a7a7-1f6b72c54988.md) · *ft*
 - [Allianz to cut 650 UK insurance jobs](a2a11b60-3051-4827-8021-99eab60517a7.md) · *ft*
 - [War on Iran is splitting Trump’s Maga movement](02d13566-27ce-48b5-932d-22c49365b5c3.md) · *ft*
 - [Remember Section 899?](5c798c72-b0c4-46c0-b9c3-76d6086672b3.md) · *alphaville*
 - [Bill Gates and Sam Altman’s nuclear groups raise $1bn as investors bet on AI](7f3e0e10-d6a6-41e1-a122-361ffecdb734.md) · *technology*
 - [Hong Kong’s property wobbles expose those with weak foundations](4242b56d-c4a6-4ec4-9b37-640c4d4a0a7a.md) · *lex*
 - [Best summer books of 2025: Fiction in translation](5720ff24-da06-4c6b-93f1-03638ffc6232.md) · *ft*
+- [US warns Britain over Chinese wind farm security risks](8f9fd267-ab58-4f12-8b99-2b5166626622.md) · *ft*
 - [Nippon Steel says capital raise possible to fund US Steel takeover pledge](8e418327-4ba2-4afb-afec-b6a075921639.md) · *ft*
 - [Heirs to the tuna bond saga](25356996-9adc-4791-85c4-d5a1b3763513.md) · *alphaville*
 - [Children reporting addictive online behaviour suffer worse mental health](28097d95-f8da-4e0d-80fb-c4a9d7f65d20.md) · *technology*
@@ -95,6 +109,8 @@
 - [NatWest rules out bidding for TSB](69b48468-7e9c-448a-bf19-93efc980392b.md) · *ft*
 - [Steve Bannon warns Donald Trump Iran strike would ‘tear US apart’](8e4609c6-ffb9-4f5c-8b25-d730b45324dc.md) · *ft*
 - [Foreign Treasury holdings remain near record high despite tariff turmoil](8bf91b8e-cffb-4c70-b849-5e7edc6b9f23.md) · *markets*
+- [FirstFT: Trump’s next move divides Maga movement](ef0b4da7-6258-4379-949f-9c470b2f9d99.md) · *ft*
+- [Earth set to exhaust ‘carbon budget’ within 3 years as Paris hopes fade](bbf86ec6-928e-444b-b4c4-0c4837119ab9.md) · *ft*
 - [Greek PM opens door to a shift on nuclear power](08768f2e-ad46-4860-b1cb-503a8b995b01.md) · *ft*
 - [FT Crossword: Number 18,085](d65c765f-6d61-408f-9766-a98d7659e5c4.md) · *ft*
 - [Majority of British universities slip down global rankings](d9eaf9a1-de0d-4f3d-be9c-e787c18c4fd4.md) · *ft*
@@ -102,12 +118,16 @@
 - [Rachel Reeves hires Alex Depledge as UK entrepreneurship adviser](41e671b3-d4d3-408b-b77f-1958971f006b.md) · *ft*
 - [Non-doms’ retreat hits London’s prime housing market](73970605-f277-4022-92f1-8166be4406a8.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](0ffe4d71-7848-42df-ab5e-7e16d6e2f9d7.md) · *ft*
+- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](12f64dee-3955-48d2-b333-1ea32e2ff517.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](1f020162-2c92-4b58-be4e-69db1ef33c47.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](312f729e-959b-4ab6-a832-9da54ee06b7b.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](332bbd0a-24c1-4604-94d3-bd4d9af8d533.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](3532024e-8b97-4906-b64a-e6a12bd0f0a5.md) · *ft*
+- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](36104497-dfdf-4beb-8808-b0e8b6556a5c.md) · *ft*
+- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](4d86437f-2825-4551-a8ea-407907adc587.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](632d5927-8fcd-480e-92e0-ab7b097e4591.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](67a91404-e4ab-407b-b28a-f3a65584a6c5.md) · *ft*
+- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](69f89b07-e583-4fd1-b871-792696b2219c.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](6a805932-cc16-4f52-8e05-b5b84230d086.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](6bbf1730-78b3-414b-bc56-fd1b7dc267f4.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](7a0351f3-020c-47ee-a1d3-44d338c19b36.md) · *ft*
@@ -118,16 +138,26 @@
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](9a120db5-f4ff-4dea-972a-e1e34ebed7bb.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](a0b08f53-280a-4e0d-81a9-71e497c26d5a.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](a1dfdedb-de3a-44b0-aaba-f00858cee7ac.md) · *ft*
+- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](ae146f67-b2ce-4ec8-ba54-16f8595b0010.md) · *ft*
+- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](af39c3e4-91b6-4961-86ae-153153a02035.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](b52f6b33-4fb6-4d19-9ed1-5124a11df2e6.md) · *ft*
+- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](be2e61b1-f9e3-4382-ba9b-236d1300ddc7.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](cc1913c0-7969-4fe0-8052-6e7c77b809f8.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](cec6683a-296e-4f1d-9506-264f6102bee3.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](cf0d51d9-7332-4735-899c-0da0d21b690e.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](d4abab55-6347-488c-ba8d-fcafa05695cf.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](d678f489-2871-407e-9750-31ac5f3dcf15.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](d9f683b4-76a7-400c-8c89-d39a23cc5264.md) · *ft*
+- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](daa0009c-ae3a-453f-a930-d0c8a4d1dc7e.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](dbfe3b2f-ec29-4cd2-8ec7-b7a5f214a63f.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](ddce22d4-4674-498f-b2b0-31b50e090727.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](df90bed9-f493-4b60-9387-a3a980fc03e5.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](e2d8a553-2af0-498d-a08f-d1cf9317fd7e.md) · *ft*
+- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](ecfc0b0f-3a05-4b03-b63f-21184ed95de1.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](f25e90af-f621-4583-b826-2aff1f53dc0f.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](f6b719d7-aaab-4ecb-ae10-c82b905eaf07.md) · *ft*
+- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](f7ea6005-d828-464a-bd82-8c160a20f538.md) · *ft*
+- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](f820aaef-8ff5-40a6-aa4a-7250f3074d2c.md) · *ft*
+- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](faf70e8b-cdc5-422a-90ae-41d67c0f0624.md) · *ft*
+- [Trump flees G7 then keeps world guessing about US involvement in Iran](f94159ec-6e99-46cb-baab-6e4c0c804fb8.md) · *ft*
+- [Los Angeles Lakers owner nearing sale to Guggenheim Partners boss](682cdbd6-e428-4ae1-9f82-0ae4c84ce309.md) · *markets*

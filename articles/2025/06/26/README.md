@@ -1,14 +1,19 @@
 # 2025-06-26
 
-82 articles · [June 2025](../README.md)
+106 articles · [June 2025](../README.md)
 
+- [Letter: Deep pockets are vital to win the war for talent](022cd3d8-b1d3-4df2-af66-dd8a91ce762b.md) · *ft*
 - [Letter: Industrial strategy must put consensus at its heart](28172837-68a2-4fb2-8634-32c0b16ca57a.md) · *ft*
+- [Letter: How a fashion brand can inspire AI’s ESG makeover](3c7f7311-936c-4cc7-9333-e2662dea0e0b.md) · *ft*
 - [Letter: Why increasing VAT is the least bad option facing Reeves](238f586f-c85c-477f-924f-332ca3125d64.md) · *ft*
+- [Mediator puts forward $20mn Paramount settlement with Donald Trump](3df0823f-ea1f-4a8d-8f83-274b9ad39410.md) · *ft*
 - [Amazon MGM Studios names Denis Villeneuve as next James Bond director](39a2f822-380e-43b7-873f-a8815423bd76.md) · *ft*
 - [Hong Kong intervenes to defend currency peg](a4ee9b8b-c93e-404b-b7d1-76d5954c5992.md) · *markets*
 - [Why markets are unfazed by the Middle East conflict](019c5ec0-3a6f-4911-899e-c423d96c583c.md) · *equities*
 - [How Countries Go Broke — Ray Dalio on why timing is everything](e1b99ad7-0f01-4f95-a3d8-489f6a7c51a9.md) · *ft*
 - [Kyiv’s sleepless nights under fire](d819835f-4be2-4db5-91d3-90316bcd068d.md) · *ft*
+- [Business school teaching case study: should I stay, or should I go? UBS’s Net-Zero Banking Alliance dilemma](0034a8fc-efcb-4f1e-9cb4-c316693d829d.md) · *ft*
+- [Accounting sector prepares for more IPOs after private equity binge](e51b9555-0131-4971-8d13-1a5ab97a0409.md) · *markets*
 - [Build or buy? Legal teams split on how to exploit AI](b5ec2894-3628-4083-90ff-d671533c3da8.md) · *technology*
 - [The high-tech fight against shoplifters](226fe81e-6eff-4fcd-aca6-f52497c473b4.md) · *technology*
 - [The Hong Kong property developer rushing to refinance billions of dollars in loans](ffefc6dc-1b43-45a7-a0c0-0ccdd5e2ac80.md) · *ft*
@@ -16,12 +21,16 @@
 - [How Reform’s anti-asylum message won over Durham’s former mining communities](58020bbd-2686-44c4-8901-3abc85ba228c.md) · *ft*
 - [Draw your own chart game: oil prices](c618a4c0-740e-4dbf-bbde-192b8b754223.md) · *markets*
 - [Top US companies walk fine line on climate amid competing pressures](43548347-8940-40e2-a557-c1e3c10d8f10.md) · *markets*
+- [Investors press South Africa to lower inflation target](88b216e4-fcaf-4fcd-a962-80d1bac15c59.md) · *ft*
 - [Europe’s green steel ambitions falter as energy costs take toll](a0f79a5b-4bc8-48ca-bd5c-d68e29c57b98.md) · *markets*
 - [Military briefing: Israel and Iran size up war damage](f2cbde66-9715-4084-bc86-e40c1f71d8ea.md) · *ft*
+- [German watchdog says Wirecard mistakes have made it more willing to ‘step on toes’](aaff8367-5a64-4c5f-a5e7-d7c8c01cf029.md) · *markets*
 - [Private equity-backed Visma picks London for blockbuster tech IPO](f08c887d-66d7-42f1-a6b3-945c899f6786.md) · *equities*
 - [The unfolding tragedy of ending US aid](8575a2bf-c033-41b6-8f1a-cd057637b48e.md) · *ft*
 - [Are you normal? What the Rijksmuseum’s collection reveals about early psychiatry](78152c9d-3adc-4dbe-ba03-e1967410e84d.md) · *ft*
 - [The world’s most stylish pick their favourite books, podcasts and albums](166341df-bc54-43b7-8dfd-2762042a70ca.md) · *ft*
+- [The US is failing its green tech ‘Sputnik moment’](01585423-bb60-4906-8322-6c76a08a2791.md) · *ft*
+- [UK worker rights overhaul among bills delayed until at least autumn](586853d3-65cb-4c62-a7c2-f06a49e1e279.md) · *ft*
 - [Fears over US debt load and inflation ignite exodus from long-term bonds](75a4acf6-b3fa-4a90-8b4e-4c0724afd407.md) · *markets*
 - [Markets should watch out for the summer fling](084a62d5-f2f5-4002-9ec1-9449326eb388.md) · *markets*
 - [Italian bank share deal smacks of industrial policy](05935ef3-f78c-4670-99b6-a50fae18822d.md) · *markets*
@@ -32,12 +41,14 @@
 - [How the next financial crisis starts](9e5df375-650d-492e-ba51-fb5a34e6ddd6.md) · *ft*
 - [Transcript: Why markets are unfazed by the Middle East conflict](5b6428a5-d878-4e5c-a335-9bea395c727e.md) · *ft*
 - [Transcript: Too soon to celebrate peace between Iran and Israel?](fe71ecfa-1aaa-42cc-b6d1-95aba02cf8c0.md) · *ft*
+- [Wall Street’s new battle: DSAs vs CFAs](8382ecd7-2fbd-46cd-b3de-5c65924bf558.md) · *markets*
 - [US strikes on Iran force China to reconsider Donald Trump’s isolationism](6e896a85-510e-4081-8d00-617bf69de585.md) · *ft*
 - [Coffee apps: they eliminate queues but will cost you your data](fb44c2fb-62cb-4488-8c83-44143f5420ad.md) · *markets* (technology)
 - [White House says decision on nominating next Fed chair not ‘imminent’](b626ec0e-fd69-41cc-b231-1234f9834d7e.md) · *markets*
 - [EU leaders shift from defence to trade as Trump looms over Brussels summit](7422761b-9e49-43cd-b71a-8910f6bbbd89.md) · *technology*
 - [Are stablecoins money?](f4625701-72fc-4dde-b1a2-4b230d9bc7f1.md) · *alphaville*
 - [A resilient economy makes a resilient market](1fbae69d-7475-4d6f-9106-c96a7139baa1.md) · *unhedged*
+- [Can ‘clean fashion’ perform?](67178f1b-49aa-4e39-931e-2a10de1da424.md) · *ft*
 - [Shell says it has ‘no intention’ of making offer for BP](755b4ddd-23d9-4f30-aafb-32c9c36e92c6.md) · *markets*
 - [FTAV’s further reading](431b69ef-57c0-4d94-9ec3-65ebe11a5d56.md) · *alphaville*
 - [High-priced drones and Japan’s hidden AI champion](6f055dfb-97fa-4cdd-b75a-e104e3a9f20d.md) · *technology*
@@ -48,6 +59,9 @@
 - [BBC unveils paid subscription plans for US users](7b9905fa-1a52-457e-81a9-602627b1cb14.md) · *technology*
 - [Is Zohran Mamdani US Democrats’ saviour or ‘albatross’?](e282af22-b415-49b1-b2b2-d0dd6085a152.md) · *ft*
 - [ECB now on pause but likely to cut once more in 2025](f7d3d1a9-1078-4570-affe-2e848cece0c3.md) · *ft*
+- [Donald Trump calls on Israel to cancel Benjamin Netanyahu’s corruption trial](bfebcd73-b46d-47b6-8ba1-79751a3b4f67.md) · *ft*
+- [UK Jewish body suspends deputies over letter criticising Israeli offensive in Gaza](0023bfcb-df02-429c-be0f-c52a57633083.md) · *ft*
+- [The economic consequences of Donald Trump’s second coming](0892542b-abb6-4097-b3d7-b9600d4cac11.md) · *ft*
 - [New York’s new-wave Caribbean cuisine](2ee2e889-9e8d-4419-9ef2-2da649573192.md) · *ft*
 - [How war became contagious](9bf97844-54d2-4a50-8539-dcb3cb6dac18.md) · *technology*
 - [The Fed doesn’t care about your bad reputation](6d8128a2-9815-4656-a9a7-188628814873.md) · *alphaville*
@@ -55,13 +69,16 @@
 - [Jes Staley fails to overturn ban over Jeffrey Epstein links](7bf69969-41d8-4685-87d0-9fb551fe1503.md) · *markets*
 - [EU strikes deal to overhaul bank failure rules](1418bd98-325c-4f61-9f16-2a58da629681.md) · *markets*
 - [The Bear season 4 review — a slow simmer that won’t be to everyone’s taste](65b48d21-632b-4e35-9bf3-6f3a341079a0.md) · *ft*
+- [Can hydropower keep the lights on?](cf63b5d0-758a-45eb-93e5-40573f0ac8bf.md) · *markets*
 - [Khamenei says US bombing of Iran ‘did not achieve anything’](586b9d1d-0bb1-470a-94a7-1b6f389456cd.md) · *ft*
 - [A defeat Keir Starmer cannot afford](fc6a7f7b-683f-4900-aca1-e2e3cda0a312.md) · *ft*
 - [Ed Miliband rejects £24bn plan to bring power from Morocco to UK](a4bd1adb-8ea2-42ee-b421-796e0383356a.md) · *ft*
 - [New FDI projects in the UK fall to record low](d5d459b5-cab2-48bb-8cdc-2a9f1da5dd2c.md) · *ft*
 - [Temperatures reach dangerous highs as ‘heat domes’ hit Europe and US](51893d2c-7c0b-4d5e-8942-560c35fd3673.md) · *ft*
+- [Sam Laidlaw no longer in the running to become BP chair](79498bf2-2d53-4601-b706-aed887514dfa.md) · *markets*
 - [Drayton and Mackenzie — a moving tale of male friendship in the 21st century](cb545da6-0b61-4048-bbe4-6608c0981cb2.md) · *ft*
 - [Labour’s national insurance rise is contributing to job market slowdown, BoE governor says](b59eab99-cce0-45df-851d-7975b4f30777.md) · *ft*
+- [Nato victorious in its battle to win over Donald Trump](5ced12a8-1429-49a8-8980-773be5ff22ff.md) · *ft*
 - [We are the new gremlins in the AI machine](aaa57d4b-fee6-4109-87ac-9222d706fe07.md) · *technology*
 - [Early intelligence suggests Iran’s uranium largely intact, European officials say](0808eeb8-341c-4a4e-8ccf-0db07febef91.md) · *ft*
 - [US goods exports tumble by most since 2020 as Trump’s tariffs disrupt trade](a2a4ef7c-3971-471c-99e4-3d806cf6b0b1.md) · *ft*
@@ -72,15 +89,22 @@
 - [Merz ‘delusional’ over US sparing German cars in EU trade deal](05f4864d-34a6-4c77-a161-9df213f72b4a.md) · *ft*
 - [Luxury credit card arms race is a sign of the times](970c08ba-fd7a-494f-a125-22b9ceed9131.md) · *lex*
 - [Sudan, Remember Us film review — chronicle of hope and violence](9750c1e6-a270-4867-9ad3-ab7f8c5d4ea5.md) · *ft*
+- [Chicken Town film review — a larky comedy from the badlands of Lincolnshire](c9f05e1c-0f4c-46d7-a828-654eec7a86cc.md) · *ft*
+- [AI returns have not yet justified investment mania](eb1f7a80-6a4f-436d-8578-61020fa4b216.md) · *technology*
 - [Private credit joins the US tax-break treasure hunt](65a6f201-3ea2-414b-8b87-1573af68c696.md) · *lex*
+- [Israel halts food aid deliveries to northern Gaza despite famine threat](b0b6bbfd-1f48-4710-a9e2-9faf1f59d80e.md) · *ft*
+- [Science’s pushmi-pullyu dilemma](f8442fc7-3f19-43ba-aa44-19febe30f120.md) · *ft*
 - [Minister promises to curb powers of UK’s financial ombudsman](241ad986-0e5f-4d8a-945d-c856f1b4f4fc.md) · *markets*
+- [Investors threaten Lyon football club owner John Textor with legal action](be7e993c-7648-4744-9ac9-f2e09f0dd3d9.md) · *ft*
 - [Private equity firm HIG targets £800mn for sale of ex-KPMG restructuring unit](04277e3f-22f8-4a4f-949b-2be95229cc43.md) · *markets*
 - [Trump Mobile quietly drops ‘Made in America’ smartphone promise](ae04241d-475e-429c-aa70-d619faaf8414.md) · *technology*
 - [Anna Wintour to step down as editor of US Vogue](18058405-ae27-4cdb-84bc-fe70ae1e7809.md) · *ft*
 - [Apple to open App Store to competitors in EU as it seeks to avoid fines](95d42dad-a83a-4aba-93e7-40652f433840.md) · *technology*
+- [Tesla parts ways with top executive and fixer for Elon Musk](27e5413b-2ac3-426e-bda6-2a95ef42b80e.md) · *technology*
 - [Can anything stop the US economy?](ec6a4f6e-9aae-41f2-b011-731c175aa857.md) · *ft*
 - [US Treasury asks Congress to scrap foreign revenge tax in Trump bill](5d99c735-97e4-4574-be16-81da32ac48eb.md) · *ft*
 - [Nike shares surge on signs turnaround is paying off](535415c9-4ee7-42c2-9656-4c1096d66d13.md) · *ft*
 - [FirstFT: Eric Trump opens door to political dynasty](be68aeab-0475-4fd6-87df-5e59161e274a.md) · *gillian-tett*
 - [FT Crossword: Number 18,092](ee9c88b4-9537-45f8-981e-a2956f046677.md) · *ft*
 - [UK vehicle production hits 76-year low in May as Trump tariffs bite](3a7d052c-d06a-4151-97f5-b2a1aaabb9ef.md) · *ft*
+- [Donald Trump says US-China trade truce has been ‘signed’](a86da19b-65f0-4e0f-8989-c9ac2b61c46a.md) · *ft*

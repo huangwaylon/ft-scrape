@@ -1,23 +1,79 @@
 # 2025-10-07
 
-19 articles · [October 2025](../README.md)
+75 articles · [October 2025](../README.md)
 
+- [Latest French Prime Minister resigns](27afbf23-a8be-43b7-9583-96baf6fd3a30.md) · *ft*
+- [US government to take 10% stake in Canada’s Trilogy Metals](8951435a-b759-4f4a-bc08-c539dd9f315a.md) · *markets*
+- [Letter: Sailing — leadership mainstay](7e9ad815-67ec-4ec0-8510-c3f706bddd6d.md) · *ft*
+- [Letter: Costs of US government shutdown felt far beyond Washington](78224eee-3733-4ad2-84dd-7c317e08276a.md) · *ft*
+- [Is India softening on crypto?](86ed3d35-4592-4dec-90d3-5e8018354eac.md) · *markets*
+- [More first-in-the-family students enrol on elite business courses](921a555f-1f41-467b-982e-68b44f46d048.md) · *ft*
 - [Elon Musk names former Morgan Stanley banker as new xAI CFO](79b53db3-3411-454c-814d-d86f3c800abd.md) · *technology*
 - [OpenAI’s circular deals](950e3a36-7141-4426-b7c5-08fad5d83919.md) · *technology*
+- [‘The glory days are over’: consultants in Saudi Arabia curb expansion plans](5adf448e-049d-4344-9c45-78324f9dc844.md) · *ft*
+- [Coco Fusco in New York: political art with a poetic twist](3c761c25-c9cb-476e-81b8-89b660678a04.md) · *ft*
+- [The Polish foreign minister’s family estate — a ‘soft power’ house in the country](e6494473-be6c-4c31-8c33-38bd3adc1910.md) · *ft*
+- [Walking beside the Bosphorus past the splendours of Istanbul](5139488a-f3da-422a-a312-912204267bbd.md) · *ft*
+- [How to make a bestselling perfume, by Marc Puig](25007681-8ba8-4fa5-89a2-b54d44f7325d.md) · *ft*
+- [The video torment of one Israeli hostage and his family](9ec81c29-c2b9-4c6a-9295-90f65063b7f2.md) · *ft*
 - [Consultancies must become software companies to survive AI boom, IBM executive says](8535fd82-713b-4f53-9849-d0e523e157bc.md) · *technology*
 - [‘Big data’ helps HMRC increase UK tax haul by £4.6bn](47331a3b-a104-4924-96b7-3af3b84288eb.md) · *technology*
 - [Emerging markets roar back with biggest stock rally in 15 years](fbf77fd7-5cfc-4ab9-9793-5cd514bd75ca.md) · *equities*
+- [As the Olympics return, Cortina hopes for a new golden age](087355e3-248b-4b71-a1c5-20bbfaad57b5.md) · *ft*
+- [Restructuring group AlixPartners puts stake sale on ice](d005da5c-d8d8-492e-84bc-9c948717bb2c.md) · *ft*
+- [Casino’s creditors gear up for second restructuring in two years](7f9e14c3-b8ec-40b0-b6ba-4cca39b12e04.md) · *ft*
+- [Argentines are losing patience with Milei’s economy](80c5a710-a887-4107-9dcf-75cb8c6170c7.md) · *ft*
+- [Film Club TV review — Aimee Lou Wood’s comedy-drama is an understated gem](95f4da61-397e-4a1b-a478-9775baf50e49.md) · *ft*
+- [EU to curb Russian diplomats’ travel as suspected spy attacks mount](bc1aeba0-d5f8-482e-b121-d71f8ceff23b.md) · *ft*
+- [Israel seems more important — and less desirable — than ever for British Jews](14d49f44-b8ed-40f0-8bc0-6aa233a48c3b.md) · *ft*
+- [The most radical Labour plan you haven’t heard about](604a09d7-322c-47b6-ae23-70014dbacff2.md) · *ft*
 - [For London IPOs, slow and steady wins the race](626889be-8322-4776-9575-32174c6bb6b5.md) · *equities*
+- [Hauser & Wirth’s UK profits slide 90% as global art market struggles](10014130-69ed-44e2-8dcf-a6d7c3715953.md) · *ft*
 - [OpenAI’s computing deals top $1tn](5f6f78af-aed9-43a5-8e31-2df7851ceb67.md) · *technology*
+- [A wholesale change in regulatory philosophy is needed for UK markets](d28061af-eec4-4173-a79b-4f33ee27270e.md) · *markets*
+- [Jefferies, side letters and a $12bn collapse](e4c70cbf-b79e-4e84-888f-8ddff534cb86.md) · *ft*
+- [Transcript: OpenAI’s circular deals](a604b85f-bc9e-432d-9143-e94dac717583.md) · *ft*
 - [FTAV’s further reading](7df3c8aa-606e-4dfc-8044-32c69ed48d89.md) · *alphaville*
+- [Why the Lecornu disaster leaves Macron with so few options](e1fa5268-2cb6-4700-9cd5-f4099dd08967.md) · *ft*
+- [Global solar and wind power surges despite US green cuts under Trump](2fa6f6cb-3b7f-4fa7-85c1-a8b107a55259.md) · *ft*
 - [Hurrah for US bank mergers](0f9cbb19-a5b2-43cd-94d5-11d7e640c308.md) · *unhedged*
 - [*SOLD OUT* The FT Alphaville Pub Quiz returns to London on October 23. Here’s how to get tickets](1bad903a-4b3b-47eb-9754-1f88a7653667.md) · *alphaville*
+- [Robert Jenrick says UK ministers should have power to pick judges](cfda9188-5f6d-4df4-b506-7da68bd554c3.md) · *ft*
 - [Jaguar Land Rover to restart UK production after devastating cyber attack](a0a0fa1f-77ff-43b9-9d49-d8a755541347.md) · *technology*
+- [Why the Tories are trapped in intellectual drift](37c8ce48-a1cc-4aff-a5b5-e255bea19c8e.md) · *ft*
 - [Turns out economic data *does* matter for stock traders](87f4ef51-cf18-4cd4-bac6-5719a5eaf7e2.md) · *alphaville*
+- [US tariffs on medical devices would harm Americans’ health, Costa Rica warns](bba7c07a-087e-4b63-a98f-f79cbe1b1369.md) · *ft*
+- [Inside Nairy Baghramian’s sculptural playground](ea06d47c-e95e-4465-a030-36ab759e0c31.md) · *ft*
+- [Nobel Physics Prize awarded for quantum work powering next-gen computers](007c898d-1402-4010-8362-584da5740969.md) · *ft*
 - [Why the vibes are wrong for ‘vibe working’](14ef3683-b179-4834-9560-e4a01d9b994a.md) · *technology*
+- [Ex-KPMG auditor fined for third time in four years for ‘serious breaches’](a422772d-4c5f-4a38-b2b4-8f1be88a059e.md) · *markets*
+- [The shows to see in London during Frieze Week](265c327c-bd9a-4296-aee2-3a87369534a7.md) · *ft*
+- [Private equity bets big on utilities](1d82fcfc-d582-4d8a-9d2e-afcde8492a30.md) · *markets*
+- [Hymns to the heyday of the department store — when shopping was absolutely fabulous](e7b6ec0b-149c-4e58-9c16-9dad2e2cfb0f.md) · *ft*
+- [Do Paris fashion designers want to dress real women?](78170e75-8ff0-4b96-8e0a-ee75981d42cc.md) · *ft*
+- [Trump threatens new tariffs on truck imports. Will he follow through?](c651419f-a089-4fe5-b1a6-4ea2f739c6a4.md) · *ft*
+- [France’s political crisis leaves budget plans in disarray](cbca30b0-4a33-4105-9729-7050c031220e.md) · *ft*
 - [State Street’s flagship S&P 500 ETF suffers record $32bn outflows](75b022e4-486b-4eaa-8b8b-4911b335cf6b.md) · *equities*
+- [McLaren Racing boss denies making ‘false promises’ to driver Alex Palou](af872ecb-c32c-404f-b627-ef1f7b851368.md) · *ft*
+- [Nigel Farage thought Afghan migrant was going to ‘shoot me’, court hears](50cf85f3-7505-457f-ad87-d871fa73fdc2.md) · *ft*
+- [Donald Trump’s tariffs to cut into global goods trade in 2026, says WTO](fc17b59f-1a88-4855-af21-e53e1f8b670d.md) · *ft*
+- [Asda price cuts hit shares of supermarket rivals](d5aa7477-325e-42c4-9512-4280fdd9a0db.md) · *ft*
+- [Revolut co-founder Nik Storonsky shifts his residency from UK to UAE](54348782-abc4-4345-a939-f8606103109e.md) · *markets*
+- [Takaichi’s shock victory likely to delay BoJ rate increases](7fdb9bb2-aa26-4c34-a255-1ed1756d9166.md) · *ft*
 - [Trump’s tariffs won’t deliver many jobs](a7424b3b-dc03-4524-9d3c-e13c83f1d96f.md) · *martin-wolf*
 - [Are we approaching peak prop trading?](75eeab49-e676-4d5b-bfb2-1e3a2c3e74c9.md) · *alphaville*
 - [AI slop is coming for your music](f1dfc2f5-9e4d-4f0a-8008-cdc87bd1cef9.md) · *lex*
+- [Don’t allow Cameroon’s forever president to trample democracy again](7e9185f8-d56b-4371-944f-cb824a2366c2.md) · *ft*
+- [Ireland pushes ahead with spending while neighbours rein in budgets](3692fabd-f8a9-40a8-b873-1c25ed73f715.md) · *ft*
 - [Japan’s next PM needs Takanomics, not Abenomics](ad148f3e-05ad-480a-bf57-151fe090ca02.md) · *ft-view*
+- [Spying case collapsed after UK refused to label China a ‘threat’, prosecutors say](4ea58822-9969-41d5-92bf-90741697cd61.md) · *ft*
+- [UK pledges to defend steel industry after EU says it will raise tariffs to 50%](6522ae04-aed2-40e2-9f5b-3c8bde466515.md) · *markets*
+- [BMW cuts profit guidance after China sales fall short of expectations](e770dbc7-3e77-490e-b56d-abad5a13ff45.md) · *ft*
+- [Gold now! Gold forever! Only gold! Gold! Gold!](4019fecb-828b-4249-8a20-82152486f9b9.md) · *ft*
+- [UK must tackle daily shoplifting ‘war’ on its high streets, says Iceland boss](e340ca99-a2b9-4842-9f19-7b6586cd91e1.md) · *ft*
 - [Tesla launches cheaper Model Y following end of US EV subsidies](43d9a540-5d00-4a12-b80a-2f730716bed0.md) · *technology*
+- [China is on the move for Golden Week. But are tourists spending?](96a90c6f-9582-46bd-99a2-2e078ff47aa3.md) · *ft*
+- [FirstFT: First Brands’ collapse reaches Switzerland’s largest bank](db416e44-0751-4e6d-a22d-01fcc62b52c2.md) · *martin-wolf*
+- [FT Crossword: Number 18,181](4b92f823-ea0e-45e0-95a7-5c88c90f8ccc.md) · *ft*
+- [Kemi Badenoch pledges to scrap stamp duty on property](aea1be29-87a3-4d45-adee-c30af27b318f.md) · *ft*
+- [More UK visas for highly skilled Indian workers ‘not part of plan’, says Keir Starmer](5ab6b8d4-d6c1-41d6-9c71-6c4914b25c87.md) · *ft*

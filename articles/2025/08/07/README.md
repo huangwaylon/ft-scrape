@@ -1,52 +1,144 @@
 # 2025-08-07
 
-48 articles · [August 2025](../README.md)
+140 articles · [August 2025](../README.md)
 
 - [National Institute of Economic and Social Research warns Rachel Reeves of tax rises to come](f7442cef-79a1-46a4-be58-4184b6c69e07.md) · *ft*
+- [Donald Trump says Hassett and Warsh are leading contenders for top Fed job](a0e7c56f-a6b7-4031-9ebf-28a2dec05abf.md) · *ft*
+- [Flash floods cause havoc across Asia even as July temperatures ebb](789bc70f-7d4a-4caf-a86d-8819d9ed615b.md) · *ft*
 - [Why Taiwanese fear China could take over from within](9c21155e-b328-4381-a986-03a9e877be3c.md) · *ft*
+- [China to restrict Tibetan language in region’s college entrance exam](bb23a082-c165-4a24-9426-69d6fdc0ade2.md) · *ft*
+- [Transcript: CoreWeave’s takeover deal hits a speed bump](c433fab4-8d3b-41cc-8c63-f7aa01fd01f1.md) · *ft*
+- [CoreWeave’s takeover deal hits a speedbump](22d368fc-40ff-4a23-851f-9e02d9922925.md) · *ft*
+- [The cold war guru whose warnings on Russia still stand](31a7aa33-49a3-4226-9716-5427fcd06ffc.md) · *ft*
+- [How can businesses harness the benefits of older workers?](c318cb8f-e321-406c-88c4-53e2adc42b7b.md) · *technology*
 - [Five under-the-radar jewellers to know now](2d7412d7-7bea-4341-9568-24afb82484d6.md) · *ft*
+- [How can business leaders navigate uncertainty?](4b710247-ebdd-4926-80f9-94fbfa5fefd8.md) · *ft*
+- [How a Mafia crackdown drives economic growth](ea673867-3cbc-420f-b944-67024b9d40cd.md) · *ft*
 - [Rowback on EU green rules will harm companies and investors](5345c699-7b14-4354-860b-84a54250e01f.md) · *ft*
+- [Russell Sage: ‘We left the patterned carpet on the stairs — because it’s so inappropriate’](f7f4a531-d0dc-4bad-bd60-620f3b81029f.md) · *ft*
+- [Top UK private equity earners dwindle ahead of tax crackdown](2b18f5ce-1f54-4582-8ca8-beaf7ea4ccae.md) · *markets*
+- [Sectarian killing in Syria shakes faith in new regime](d2cc836e-45b5-43ca-92ba-f8e21d74085b.md) · *ft*
+- [Inside the AI race: can data centres ever truly be green?](0f6111a8-0249-4a28-aef4-1854fc8b46f1.md) · *technology*
 - [The tiny Pyrenean villages winning Michelin stars](b488523b-5f87-4836-b094-0d55df9eb7ff.md) · *ft*
+- [Apple hit by string of departures in AI talent war](6b9ce8ce-a327-40c1-a8a1-579c2727fc60.md) · *technology*
+- [Lessons in leadership: facing up to the ‘perfect storm’](3056919b-a8b6-4f47-a2e0-913f18b63e0e.md) · *ft*
 - [Why Europe’s flag carriers are flying higher than big US airlines](dc7b5713-b112-46be-aa56-a8f371dcaeae.md) · *lex*
+- [Wednesday season 2 review — Netflix’s gothic hit returns with killer crows and bigger stars](1f7298ff-35ce-41d9-b413-9cd5d98eee4c.md) · *ft*
 - [European earnings lag behind US as trade war throttles market revival](8b3be824-61f6-42e1-8eb6-23cf6c906138.md) · *equities*
 - [Millet at the National Gallery — the ‘peasant’s peasant’ whose art was anything but naive](ed5d533c-ff76-49be-bd00-e5ec9a839d42.md) · *ft*
 - [BCG consultants modelled relocating Gazans to Somalia](2206da63-4f50-4b74-9f1d-3cbf6b43e0e4.md) · *ft*
+- [The kernels of truth in reports of a millionaires’ exodus](0a24be5e-395e-43db-a91f-4b4f02d99f1a.md) · *ft*
 - [The UK ditched its Rwanda plan. The EU is reviving it](e38a5400-5e45-49b7-92bd-569fa3c3e1a0.md) · *ft*
+- [The PE rainmakers down and out in London](bfa4d7c7-fec9-4e3f-9d53-c37f4432e723.md) · *markets*
 - [An insider’s guide to the Edinburgh Festival Fringe 2025](0f00add2-b432-4d33-9349-b7d20dc7f93c.md) · *ft*
+- [UK crypto investors hail regulatory changes as ‘pivotal moment’](25de4af3-135e-4370-9fd3-2ae0406f6be8.md) · *markets*
+- [European boss of Lotus to leave after U-turn on UK plant closure](5ae1652f-bfec-4e8a-ba29-81eed200e5fd.md) · *ft*
 - [It takes a brave CEO to sell the company’s crown jewels](6faf43f3-1a83-459b-aa5c-383d34ed6e9c.md) · *lex*
+- [The AI race](722fa7c0-81f1-45c9-a43e-27f100a4928c.md) · *technology*
 - [China’s exports surge ahead of US tariff truce deadline](852ec886-b06a-49bc-aa0b-1a8c23562075.md) · *ft*
 - [Samsung to produce image sensors for Apple’s iPhone in Texas](aff9b9ce-956d-4716-99da-8fc25f4b878b.md) · *technology*
 - [Transcript: The cold war guru whose warnings on Russia still stand](8e5c8637-a0e1-45d7-b55b-e236db22745a.md) · *ft*
 - [The Buffett premium](bc3022e3-1949-4bf6-a59d-352f0f606fc2.md) · *unhedged*
 - [Here’s 1,000 words about Tesco’s birthday cake sandwich, none of which concern how it tastes](6256f866-4748-4022-9fd9-de4d98561b75.md) · *alphaville*
 - [FTAV’s further reading](ee226d65-1bc5-442a-9bee-344a4edfb1e0.md) · *alphaville*
+- [Toyota warns of $9.5bn hit from Trump tariffs](a5da5f6b-63b2-4e75-b3b6-3655e17819c0.md) · *ft*
+- [WPP halves dividend and announces strategic review as profits sink](3429318e-b0a2-488b-b448-ccac5ebbb8b9.md) · *ft*
+- [Rheinmetall order growth slows amid change of government in Berlin](dffd2b61-dca2-4635-b0a1-c6c47c260baa.md) · *ft*
 - [TSMC’s trade secrets and Trump’s chip tariffs](d82687e2-703e-4507-9a10-1c70ef00955d.md) · *technology*
+- [Narendra Modi tells Indian farmers he will ‘never compromise’ in face of 50% US tariffs](fa6f6892-f42f-4801-9fe9-6b02d5d69717.md) · *markets*
 - [Elon Musk to introduce ads to X’s AI chatbot](3bc3a76a-8639-4dbe-8754-3053270e4605.md) · *technology*
+- [SoftBank’s $2.9bn profits buoyed by Nvidia investment](01198b2a-75fe-47ef-8440-fd521dcf4996.md) · *technology*
+- [EY beats BDO to win lucrative Revolut audit contract](0e1c16a6-f4b3-4c56-b47a-8769f1fa827a.md) · *markets*
+- [Donald Trump and Vladimir Putin to meet in coming days, says Kremlin](e61efa87-51db-4fed-b2ef-c2e3cb46cf60.md) · *ft*
+- [Israel’s security cabinet approves Netanyahu plan to occupy Gaza City](29c3803c-7f06-401a-87a9-6ff8b5e28d77.md) · *ft*
+- [The costs of living longer and dying later](107ad422-8d7a-4f78-92c6-61fd2df80bb4.md) · *ft*
+- [The skirt of the summer? Take it to the maxi](bf6c5cc2-f9a3-4ad7-bc7c-1c51444018ad.md) · *ft*
+- [The magic of childhood in the Netherlands](7a66685f-df17-4987-88f0-9acc7f4ec64c.md) · *ft*
+- [CEO of law firm behind £36bn BHP suit abruptly replaced](c38f23cd-3ab6-4314-aa1f-a56182bf19dc.md) · *ft*
 - [European industry grapples with shift to green power for factories](01b23dcf-10d8-4072-a86b-adf962f7fef5.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](086d74b2-4049-4357-b8e8-71b8cdee496d.md) · *ft*
 - [As it happened: Bank of England cuts rates to 4% in tight vote](0ec2f80e-e582-415a-a773-c1b5a0c01168.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](176572de-a79f-4f44-a562-c252694237ef.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](236cb06f-50c9-4a99-bff2-a4968f4b0df7.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](39879638-d388-4581-985a-4fe91070cc4e.md) · *ft*
 - [As it happened: Bank of England cuts rates to 4% in tight vote](3a81887d-143e-4dc5-9838-4b7f96eb19d5.md) · *ft*
 - [As it happened: Bank of England cuts rates to 4% in tight vote](3f47ca11-8d62-4a4e-9ccd-5a377697fe57.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](4494651a-f7ed-45f8-945c-3bf8b8fcb580.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](45ff9689-ea5c-44ba-961b-d64830997a42.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](47be6a1c-51ac-4ef5-993f-e9220b809fb5.md) · *ft*
 - [As it happened: Bank of England cuts rates to 4% in tight vote](4adcea2b-fabe-4934-a3d0-a820d95b9731.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](4c522fbf-3318-4d63-b129-7a7cc61a23b8.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](506ab05a-6940-49e1-8415-62bcff6fc239.md) · *ft*
 - [As it happened: Bank of England cuts rates to 4% in tight vote](530744e3-7d60-49be-9d3c-fb43f5a8a4b4.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](58048bef-05c1-42c7-a33b-b5c5d2f50217.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](58d7343a-00e3-4311-9e0c-62219aabb2c9.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](7a94f616-8864-4c17-a727-99d9c88819ea.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](7eff561e-020b-4feb-a0b1-68d970909c59.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](95b70c0e-03e3-45f9-9b95-5a45c8944f72.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](a33ac549-fe78-41f7-ae67-cf23b888810d.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](a68ff69a-90a7-4009-b83b-c1f1c2a63a92.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](a69f8836-8cdc-48cb-9c93-164a8a059436.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](ace03414-98e3-491a-800b-903c023dcb2f.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](adb39c43-d36b-4320-bcd2-b150f58f7ae0.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](b14772f9-60ba-4ef8-952c-27819e1d8ccd.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](bab0ef59-c29b-4a96-8248-bf79cd84e248.md) · *ft*
 - [As it happened: Bank of England cuts rates to 4% in tight vote](d23965d0-7584-4872-85ad-9b3a69271fa0.md) · *ft*
 - [As it happened: Bank of England cuts rates to 4% in tight vote](d7c57426-a121-4450-a646-27db36402f68.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](d8c3f5a7-2924-4687-97cc-8bb5c0fa7249.md) · *ft*
 - [As it happened: Bank of England cuts rates to 4% in tight vote](f29caf0b-8ef3-4f9a-a348-84e9e27f3511.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](f391040b-b4a8-43ec-a578-b7531cc9afce.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](f7c3d90c-5f3c-40ea-b1a2-bc800acade54.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](f82f019e-df67-45ce-b803-2870e32bbf11.md) · *ft*
 - [As it happened: Bank of England cuts rates to 4% in tight vote](f9999118-8ec6-47e2-9cbd-3c7427fd35ad.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](ffd8d8a2-7565-46b5-ab61-850312464fc7.md) · *ft*
 - [Israeli group strikes $35bn natural gas deal with Egypt despite Gaza conflict](d6999680-2466-4f3f-9a58-99596549ff2d.md) · *markets*
+- [The Unworthy by Roy Jacobsen — a fierce and moving portrait of teens at war](7ed07c23-f5fc-411c-8559-73f931507c65.md) · *ft*
+- [How more efficient data centres could unlock the AI boom](cb970062-5311-477b-8e43-93b67c2fd79c.md) · *technology*
+- [Holiday Inn owner hails end of ‘peak turbulence’ as profits rise in spite of tariffs](0a2dfcbb-f6c6-410b-91f5-d620b8094fcc.md) · *ft*
+- [Eli Lilly obesity pill disappoints and gives boost to arch-rival Novo Nordisk](4ca30822-26a9-4a2d-8a19-3a07238ac182.md) · *ft*
+- [The rise of the ‘ludicrously capacious’ man bag](dd524328-ba39-4f8a-9d21-bd04403a7021.md) · *ft*
+- [Spain shuns US F-35 jets as tensions grow with Washington](6578fc01-4314-4a02-9969-5e7cebc8e1f0.md) · *ft*
+- [BoE cuts rates with a hawkish shift in its outlook](f093943b-70ed-4011-a6e6-51202289c672.md) · *ft*
+- [The venture capital money machine is spinning again](354af7fa-c406-4e29-8628-3bbce223b2d9.md) · *markets* (technology)
+- [Trump opens US retirement plans to crypto and private equity investments](42f7e2fc-5b42-4f36-ab1d-ea0f72f29468.md) · *markets*
+- [Five stars for Iván Fischer’s dazzling Budapest Festival Orchestra at the BBC Proms — review](a76038fa-64fa-4e5c-9d26-70d8b70f87ad.md) · *ft*
+- [Serco and Mears see declining asylum hotel businesses](1eb75554-3f09-4f45-9f04-4239efc2ae3c.md) · *ft*
+- [Donald Trump calls on Intel chief to resign](5a36a7c6-8959-42b0-bdca-e8f49cb0c342.md) · *technology*
 - [Electronic Arts tries (once more) to end its football addiction](5012951c-0f21-4ad3-a374-b5dac4b9a6b3.md) · *alphaville*
+- [Why the left can’t compete at populism](27549b18-cd46-4aa1-a5f5-4658ad6caa50.md) · *ft*
+- [‘A new world’: Trump’s tariff regime takes effect](3c85e34f-d28f-42d6-8a4b-a718694f847d.md) · *ft*
 - [Donald Trump calls for new census that excludes migrants in US ‘illegally’](7d8bd234-f596-4cd2-a912-2a83acef54de.md) · *ft*
+- [Bank of England cuts rates to 4% in tight vote](a38ff4e1-72ab-4189-9e1f-141910e7a769.md) · *ft*
+- [US battery start-up Lyten buys Northvolt out of bankruptcy](10c55f96-5a2c-4cf0-91d2-5915380edf86.md) · *ft*
 - [Stablecoins can support financial safety](3c06170c-0d03-4838-a5b8-f58a07715f20.md) · *markets* (technology)
 - [FT quiz: the week in news](25ef2839-f9b0-40e3-8bc7-538e1f9daf17.md) · *ft*
+- [Cryptocurrency group Ripple buys stablecoin platform in $200mn deal](37e17790-87c8-474d-93a5-6ede64dcbc5d.md) · *markets* (technology)
 - [‘Never compromise’ or ‘Narendra Surrender’? India’s Modi navigates showdown with US](0ed9a0ca-886c-4e2f-9bbb-cd43ce0a5ac7.md) · *ft*
+- [Met Police warns of ‘criminal consequences’ ahead of Palestine Action protest](560b1072-d19c-406b-b671-4a45de549322.md) · *ft*
+- [Marlee Matlin: Not Alone Anymore film review — documentary tells the deaf actor’s complex story](ca9294f3-d94a-4b1d-8e74-2aa02f6c62a5.md) · *ft*
+- [The Kingdom film review — coming-of-age drama with a mafia twist](d0e0709e-c668-43ef-a215-b23401122c4d.md) · *ft*
 - [Capitalism and Its Critics by John Cassidy — lessons from the global economy’s ‘permanent revolution’](8c045090-d271-4ad1-894b-575277b65b12.md) · *martin-wolf*
 - [Good Night, Oscar theatre review — Sean Hayes hits the right notes in quippy pianist bio-drama](953d0f50-f11c-4a86-a424-6a0f7454dc37.md) · *ft*
+- [Weapons film review — vanishing children are just the start of this hyper-eerie horror](1f9fd365-d5ba-4c98-838d-9a0ab9031b87.md) · *ft*
 - [UK fishing fleet stares into a bleak future](7174795d-a669-4b9c-8ce4-d913eb5ed1ec.md) · *ft*
+- [Complaints to UK financial watchdog drop after fees shake-up](4dee212b-1da6-4378-a2ea-12908ccc044e.md) · *markets*
 - [Online learning stocks deserve a better grade](aaea5c09-8ba7-40f5-a485-8b944a9d45bf.md) · *lex*
+- [Donald Trump’s attack on statistics agency echoes strongmen leaders, economists say](04b0439c-cd80-4369-ac10-95d4b65d6425.md) · *ft*
 - [The best summer songs, according to FT readers](3288fb6f-d02a-4955-b98e-6aab67c38c88.md) · *martin-wolf*
 - [OpenAI unveils long-awaited GPT-5 model](dfdcf997-88fb-4001-98c7-1b5fe09939bf.md) · *technology*
+- [The risk of putting the ‘open’ back into OpenAI](ed3fdd1a-dbfd-4867-a506-de62e88436c8.md) · *technology*
 - [Big investor threatens revolt over CoreWeave’s deal for Core Scientific](8abf8403-6d2e-4f76-9794-12dcf7a3b6f9.md) · *technology*
+- [Crocs shares sink 30% on weak spending and looming end of ‘ugly’ shoe trend](50415452-6ed5-41d6-8299-34ae060c61f5.md) · *ft*
 - [Lessons and limits from Milei’s shock therapy](8af38ca8-474f-47a8-b1e2-1040e7002d71.md) · *ft-view*
+- [‘Ugly optics’: fears mount over stubborn UK inflation](912765f2-c94a-4810-9264-1d2bd71d8442.md) · *ft*
 - [Sanctions can kill as many people as wars](99206b73-92c4-41f1-9677-d4a1e6fc78b1.md) · *ft*
+- [BHP and Vale offered $1.4bn to settle Brazil mining dam lawsuit](5042587a-a69d-441e-95a6-fcf5605ca8d4.md) · *ft*
 - [Swamp Notes: Trump’s case against Fed chair Powell](ec24ffec-8b9e-4385-aeb8-5fb1a7396a71.md) · *ft*
+- [Donald Trump to nominate Stephen Miran to Federal Reserve board](298bf95e-49ec-4d9f-8948-b7f72cf4ffdd.md) · *ft*
 - [UK homelessness minister resigns over tenant eviction claims](70074db9-c466-4545-9faa-595f3a22e45e.md) · *ft*
+- [US hits one-kilo gold bars with tariffs in blow to refining hub Switzerland](78be1315-608d-43c6-b8e7-80b9e18c5ce7.md) · *markets*
+- [Donald Trump orders regulators to review ‘debanking’ practices](0e8a40e1-0ccd-4c45-83c5-1986d9641884.md) · *markets*
 - [Axes of Evil: ChartCrimeGPT](554af7b1-588a-47fb-8dc1-fb8fd6ea92f0.md) · *alphaville*
+- [FirstFT: Swiss gold bars hit by tariffs](7b7ff1f9-ed7b-432d-aeb7-bc4e52acf97a.md) · *gillian-tett*
+- [What is Apple’s $600bn US investment pledge?](cf48ff44-9220-4c69-9c1f-ed0e1381c1a6.md) · *technology*
+- [FT Crossword: Number 18,128](72e559f7-cf64-4125-8407-d90acefcb9c2.md) · *ft*

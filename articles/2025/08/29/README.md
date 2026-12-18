@@ -1,16 +1,105 @@
 # 2025-08-29
 
-12 articles · [August 2025](../README.md)
+101 articles · [August 2025](../README.md)
 
+- [Correction: adult UK population](086c5a36-c63c-4523-b5ce-861b6dcda711.md) · *ft*
+- [Letter: Blocking retail investors is restricting opportunity](0089ed5c-d2f3-45b8-b9be-c3e80f91ef0e.md) · *ft*
+- [Letter: Rise of robots could ease demand for foreign labour](81827203-98c8-4a7a-8b66-e8d008a3896f.md) · *ft*
+- [Letter: Feasting butterflies or very hungry caterpillars?](76f010b9-f9a7-4abd-b4c4-2f47a90ae570.md) · *ft*
+- [Letter: Private finance alone cannot replace aid budgets](0672a82d-a148-412d-a0dc-1c744c7e33c8.md) · *ft*
+- [Letter: One reader’s turbulent relationship with Copilot](165a7f2b-2586-4337-9cfa-aeeef6d15140.md) · *ft*
+- [McKinsey’s Vivek Pandit: India’s GDP growth at risk without Trump trade deal](5ffd6317-a608-4ff6-a5d1-60d685927285.md) · *ft*
+- [European imports of Asian jet fuel hit record during peak summer season](3abe381e-2494-4664-b225-3a0d0cff7382.md) · *markets*
+- [Investors remain chipper about Nvidia](889e5ab3-d4d5-4f6e-b35c-b4d9659e13ed.md) · *ft*
+- [India taps homegrown digital payments network to widen access to credit](958b0c4c-c061-4b40-a2c5-b8b89b0db73c.md) · *markets*
+- [A Year with Gilbert White — a stroll through the life of Selborne’s great naturalist](c06a691c-adcd-48e7-a74a-19da6bdf54aa.md) · *ft*
+- [UK corporate law firms hire mostly men for highest-paid roles](16293fc9-580d-414d-81d0-48acc1732a46.md) · *ft*
+- [11 shortcuts to better brows](f55b32b1-077a-4498-adfc-a026602c9cb8.md) · *ft*
+- [Egypt bets on Tutankhamun for tourism revival](0626a893-44f7-47c8-b348-df1b46d6ad6c.md) · *ft*
 - [How to invest in global stocks — and not rely on US-heavy indices](53f6b384-b9d1-4ed8-91b7-afb72f5729e3.md) · *equities*
+- [‘Massive’ oil reserves? Donald Trump’s energy plan baffles Pakistan](937b5b1e-6e8f-430e-aaa0-164447b8f333.md) · *markets*
+- [How long can Airbus keep its edge over Boeing?](929073a9-c012-4774-8080-5f7e69dcdea1.md) · *ft*
 - [How to manage US asset dominance in portfolios](ff89a6da-6b19-4aa3-bf94-c71c2faa5139.md) · *equities*
+- [The best new perfumes for autumn 2025](f7f2a23e-73fa-44fb-ad4b-15fcd04b3ffd.md) · *ft*
+- [The HTSI Edit: the best new beauty buys of 2025](7de13002-3a4c-4527-9b7e-60cd108e1b10.md) · *ft*
+- [How Dennis Potter gripped and shocked a generation of TV viewers](53c67181-7cac-47fe-85e1-ea17191e5078.md) · *ft*
+- [The HTSI Beauty Edit: 10 ‘miracle’ products for mature skin](855bee3f-b6f6-4ceb-b338-f08f48e953fa.md) · *ft*
+- [The HTSI Beauty Edit: eight solutions for acne-prone skin](ec9a36d1-995b-434b-b528-cc7becc0b742.md) · *ft*
+- [Investors bet on Cambricon to be China’s next AI champion](91fda28e-8348-49bd-8174-37cfe90510da.md) · *technology*
+- [Why progressives should care about falling birth rates](a08ca4a6-d86e-41dc-9327-da0f2c418c98.md) · *ft*
+- [HMRC tech issues could land thousands with CGT penalty](de777005-4179-43f1-bb29-6f8b39ccf38d.md) · *ft*
+- [Psychoanalyst Stephen Grosz’s takeaways from a life spent analysing love](9af2d842-c8e7-446a-b3f1-a7ca4deb4d76.md) · *ft*
+- [Poland’s leaders clash over Donald Trump and Ukrainian refugees](ad9bf21e-e23c-436f-bd9e-2e4afd760274.md) · *ft*
 - [America’s new ‘patriotic’ capitalism](830ee74d-6a6f-4c30-adda-3897750b015c.md) · *gillian-tett*
+- [China’s ‘big five’ banks pressured by consumer woes](4d99c90d-e62a-4fd8-acbf-5b4e7818a2c9.md) · *ft*
+- [Without Prejudice by Tidjane Thiam — from the Pru to politics](d3365c78-e93e-44eb-9c62-d43189e70bda.md) · *ft*
 - [Could Singapore’s GIC actually be the world’s largest sovereign wealth fund?](3d6657e3-5003-4f8d-b745-21b6b1a8f559.md) · *alphaville*
+- [Transcript: Investors remain chipper about Nvidia](6694ff7e-5e79-4f97-9a20-3aa32ea07d44.md) · *ft*
+- [Torsten Bell’s manifesto: how could UK pensions minister shape tax reform?](4b344a5f-bdd1-4324-aca9-5d90a22fa2b2.md) · *ft*
+- [UK sought broad access to Apple customers’ data, court filing suggests](fe2c9ae1-d175-4eb9-909e-0b171f6d097c.md) · *technology*
+- [Ciao bello: masters of the universe move to Milan](f71fc021-7fd3-4c67-be47-4d0b0a4eeec8.md) · *markets*
+- [Stand up to Trump on Big Tech, says EU antitrust chief](010c5b1e-e900-4ec2-b22a-61300c70e531.md) · *technology*
 - [FTAV’s further reading](4f2d811c-1b65-49e5-b630-17d22df188d7.md) · *alphaville*
+- [Ribera demands ‘meaningful’ EU action on Gaza as ‘time is running out’](42678e70-532a-4dc9-bc7c-b61e4831eda1.md) · *ft*
+- [Will Keir Starmer’s staff shake-up correct No 10 dysfunction?](7365a7e5-faf0-4bc1-a855-dec900860950.md) · *ft*
+- [Illustrator Oamul Lu: ‘I often get my best ideas in the shower’](4b64b3eb-6641-48f1-95e8-863f3cd06327.md) · *ft*
+- [20 buys to get a little Venice spritz](9df875e4-d654-4ec6-9aa7-b3799ac8e913.md) · *ft*
+- [The last interview with Giorgio Armani](c133673d-26c4-4e13-9c3a-bfa87879811f.md) · *ft*
+- [El Salvador gives school children military haircuts in slide to authoritarianism](56900935-6d1b-44ed-963c-c5a2aaaf73d5.md) · *ft*
+- [Billionaire Ambani says he will list India’s largest mobile network next year](887ef8f8-c92c-4b09-97ec-095291f2e6b8.md) · *markets*
+- [12 stylish things to do in September](716c5b0f-80c3-4679-a79d-ecbae7adfd3d.md) · *ft*
+- [Retail investors flock to gilts in record year](f7442e20-58f2-4fea-a0a5-f7e02539cc50.md) · *markets*
+- [Word Circle Number 73](42ddc008-e956-4c4d-a2a7-b2900e1183c2.md) · *ft*
+- [Binary Puzzle Number 73](94b865ab-43e8-4d09-90ba-3876a63171b6.md) · *ft*
 - [The mysterious, massively lucrative, multibillion-dollar ARKK trade](0cd4a7b0-6ffb-41e8-817f-7a5fb7807376.md) · *equities*
+- [What Chinese customs data tells you about Africa’s energy future](db0402aa-9b12-4996-bafb-37e4f00f785d.md) · *ft*
+- [Empty Vessel — a narrative of neoliberalism stretched beyond plausibility](dac660d0-3eab-4789-b62d-9e72d1de5b83.md) · *ft*
+- [Lebanon’s PM calls for global funding as it pushes to disarm Hizbollah](83709f3a-0a0c-41de-a1f2-ec05f12d4f78.md) · *ft*
+- [How to design the perfect playground](a17f9915-f1ad-4200-b1d8-4e9a48d6cbf2.md) · *ft*
+- [Indian rupee tumbles to new low on Trump tariff concerns](9f4a9e61-698e-4c71-8cd0-314484ec1991.md) · *markets*
+- [Mini Crossword Number 73](3b34d29f-6a19-4638-ba76-c9c53081364b.md) · *ft*
+- [FT Weekend Magazine Crossword Number 757](1a5d96e1-df41-4eda-85c7-9384e9ab65dd.md) · *ft*
+- [Easyjet founder loses legal battle with Premier Inn over ‘Rest easy’ branding](bdd13688-bfa9-4fe8-b5d7-c4c3b8bbfa6c.md) · *ft*
+- [BYD misses quarterly earnings forecasts due to supplier payments crackdown](e32e8da7-2ad1-46b2-b029-25fa68d30c42.md) · *ft*
+- [UK prosecutors say convictions of five more traders may be unsafe](6d8f0e87-6314-4fb9-a2b5-5192794c7428.md) · *ft*
+- [Will the Supreme Court stand up to Trump?](19ca716b-3039-41c9-816a-8f01c28b067e.md) · *ft*
+- [UK under pressure over controversial bidders for MoD training contract](b46d135b-8d83-4f69-b5ba-51ced7cb2edd.md) · *ft*
+- [EU to tap entire €150bn loans-for-arms programme](2bcca8ea-69b1-4c2a-8be2-a679ec6ac9e9.md) · *ft*
+- [Court of Appeal overturns Essex hotel ban on asylum seekers](f70c6bda-4abb-4e65-a8a1-a641bad97ac8.md) · *ft*
+- [Business Books: What to read this month](a6ca1116-553e-45ab-b38c-2b3cf47ca63e.md) · *ft*
 - [FTAV’s Friday charts quiz](abfd0449-c360-4c6e-9315-4ae00f8f4016.md) · *alphaville*
+- [Wood Group recommends £216mn offer from Sidara](b9b5f604-6de0-4cd5-9b9c-5ae4193cfd6a.md) · *ft*
+- [Cook case tests limits of power](d75112f7-aebc-4923-9777-95c4e04b02df.md) · *ft*
+- [Donald Trump ends Secret Service protection for Kamala Harris](95fef500-a952-4e99-89ed-ce2420358fe3.md) · *ft*
+- [Coming soon from Tech Tonic: Will AI ruin music?](a10230f5-1602-43e2-8d28-ba3d693c002f.md) · *ft*
+- [It’s time to drench, deadhead and decapitate your garden](7936c36a-0666-49d1-b19f-0cee1d4f7667.md) · *ft*
+- [Can a UK party backed by Elon Musk outflank Nigel Farage on the right?](27c3321a-9b07-4e9f-a55e-07c7d3900908.md) · *ft*
+- [Stamp duty row: has Angela Rayner broken any rules?](3480d460-1728-4842-a580-05eb622d7bde.md) · *ft*
+- [Suede premiere gothic post-punk album Antidepressants in immaculate live show — review](be6814bf-4988-4b87-99a6-366f9939da45.md) · *ft*
+- [Venice Film Festival makes starry start with George Clooney, Emma Stone and Julia Roberts premieres](720095e5-1e6b-4673-88e7-cb9edb14f248.md) · *ft*
+- [Stockpickers: Hochschild Mining, Boohoo, Bunzl](3bea2968-20b7-4e3e-b047-a5cdba80ef55.md) · *markets*
 - [Directors’ Deals: AJ Bell chief executive takes advantage of share price rise](f98cf469-6957-4a2d-b647-dbc2caff1c1a.md) · *equities*
 - [New York Times activist could be good news for investors](aded0d83-0a63-49bd-8670-63cc8e4d20be.md) · *lex*
 - [How economists lost traction](6e7c6db8-c073-4bb6-9727-50a677dcbf56.md) · *ft-view*
+- [Donald Trump ‘proposed Chinese peacekeepers’ for Ukraine](dc6488e9-b853-4abe-b257-71a2e8a5c35b.md) · *ft*
 - [US tech stocks drop as AI uncertainty knocks chip groups](2b3b51d1-b9e1-4b7c-a262-ae531f621fef.md) · *equities*
 - [UK banks suffer sell-off over fears of tax rises](f49f8996-0b22-4d19-a0d1-33c22614c231.md) · *equities*
+- [It’s time to shut up and get on with it](3bddbe64-bbf0-4775-9071-f037583584dd.md) · *ft*
+- [The calculated silence of America’s business and finance leaders](bd5a7374-63ae-49eb-a714-dcff03fa764b.md) · *ft*
+- [Donald Trump moves to scrap $4.9bn in already allocated US foreign aid](bb136ab7-c14a-4997-bbd7-88210dcc9e33.md) · *ft*
+- [Uncle Sam to become Intel’s biggest shareholder](ed18124e-3433-4b0c-96f4-44090c0f837b.md) · *ft*
+- [Middle East KFC operator Americana to diversify into local brands after Gaza boycott](7b4e4722-b936-4ab1-872a-037783e1c631.md) · *ft*
+- [US regulator approves at-home version of Alzheimer’s drug Leqembi from Eisai and Biogen](4147b61e-6cc9-40c2-adb0-18ff97d1c878.md) · *ft*
+- [Donald Trump’s tariffs ruled illegal by US appeals court but stay in place](f3c7deb6-928c-426c-8dbc-574b21b02063.md) · *ft*
+- [FT Crossword: Polymath number 1,350](eb305607-ac4f-4e01-a3b0-628c9f9f3073.md) · *ft*
+- [FT Crossword: Number 18,148](03df5977-3640-44ff-a072-eac4347da750.md) · *ft*
+- [Letter: French PM’s cheese joke fails to see the hole picture](0248bdd1-bc30-49e0-b6a8-4b6f4a7bdb5f.md) · *ft*
+- [Letter: Recycled building blocks? Stick to mud and straw](eab029f4-1eb4-4de8-b4e8-a5bf0ab8cde4.md) · *ft*
+- [Letter: Success is the real X factor](79b29d53-3f3b-4e95-b234-a61d74d731f4.md) · *ft*
+- [Letter: Jazz pianist’s rendition was another key influence](e4c97912-a3a5-4623-9103-d0d985a71a54.md) · *ft*
+- [Letter: Slovenly attire in summer still deserves short shrift](b883c9e9-b6de-49ae-8004-181275b68a27.md) · *ft*
+- [Letter: Crime has shifted away from personal grievances](5b2fa02d-552c-4b1b-9282-92f74d083a29.md) · *ft*
+- [Letter: ‘Jaws’ plus a beach holiday did not go swimmingly](da3eb6ef-6806-4849-b7c4-0ff1e489f233.md) · *ft*
+- [Letter: Washington’s role in the history of Ukraine crisis](63e13e67-a051-418b-8282-d91ac1a7e9a1.md) · *ft*
+- [Letter: Vision favoured by crypto elites is extreme and dystopian](dccaf573-d05e-4923-89be-1b98ae928cfd.md) · *gillian-tett*
+- [US bars Palestinian leader Mahmoud Abbas from UN meeting to recognise state](15fb8518-d55f-46cb-aa62-fd2aa2b10272.md) · *ft*

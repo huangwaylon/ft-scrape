@@ -1,15 +1,77 @@
 # 2025-09-09
 
-11 articles · [September 2025](../README.md)
+73 articles · [September 2025](../README.md)
 
+- [Trump signs executive order to rebrand Department of Defense](5bc3dc38-1f6e-4f64-918b-c054213e1f34.md) · *ft*
+- [Letter: Could immigration change the Irish question?](ec186694-c01d-477c-acdd-815fd6c6c469.md) · *ft*
+- [Letter: Musk’s bonus and the future of capitalism](bb147e4d-ec93-45f3-81d4-760d2e561d44.md) · *ft*
+- [Letter: Read Sun Tzu before raining on Xi’s parade](91465202-3831-48a8-8bb8-911a913b4fcd.md) · *ft*
+- [Permira and Blackstone bet on Dubai real estate with Property Finder deal](9e638b47-6b9b-46d6-b75f-13ae88f248fe.md) · *ft*
+- [North Pacific and north Atlantic seas show record heat in August](8b9314de-29d0-4ed7-9f2b-f5d30320db98.md) · *ft*
+- [‘Wartime CEO’ Nuno Matos wields axe at embattled ANZ](59044c39-99ae-4f8d-912b-ff15ba478f7f.md) · *ft*
+- [Macron looks for a new PM, again](c9154697-f645-4c9d-82ce-676321421ec1.md) · *ft*
+- [How do you manage Gen Z?](36bc36d5-7d16-467e-9b54-297a97423ad3.md) · *ft*
+- [How should companies navigate hybrid work?](8eda438f-c115-49fd-8831-0e3d1c81cc3c.md) · *ft*
+- [Why everyone still wants to dress like Sade](7a902dbe-38c7-4ff7-b90a-a37f172156f8.md) · *ft*
+- [A day in the dangerous life of Gaza’s truck drivers](e959466f-632e-4a9a-9411-4bc452958a2f.md) · *ft*
+- [The Devil Book — Asta Olivia Nordenhof rages at a decrepit system](f1019020-ff61-4a59-bf90-1d1fd9ef2baa.md) · *ft*
+- [How do you change a company’s culture?](2aa03945-db13-4a09-9ad2-7d7e22ed37bc.md) · *ft*
 - [Taylor Swift hands diamonds a moment to shine](a21ddad4-18d4-496f-a7f3-6abb34fa22e3.md) · *lex*
+- [Martin Lewis: ‘Fine tech companies tens of billions for deepfake scams’](8625b60c-73d0-4d42-8641-eb2926040a6f.md) · *martin-wolf* (technology)
 - [Hong Kong: a comeback with Chinese characteristics](ae2ccf6e-45e6-40d8-a0d6-b9085e5788c8.md) · *equities*
+- [Ikea explores using other retailers’ floor space to expand in ‘mature’ markets](06cce7c9-ab7c-409f-959f-dddd89c52013.md) · *ft*
 - [Looming listings put ailing European IPO market to test](b0f3221a-9ed1-48cf-aca1-c6365a8ee279.md) · *equities*
+- [Big Oil slashes jobs and investments as low crude prices bite](c6ab5811-56ce-47ea-b074-23623cf71bcf.md) · *markets*
+- [Ukraine battles air defence shortage as Pentagon slows shipments](26df4030-9613-498d-9ce8-44691aee4346.md) · *ft*
+- [To prevent war, Britain must prepare for it](edab3b54-5ced-40ff-8f55-de80a2218cad.md) · *ft*
 - [Does valuation matter any more in the age of AI?](97effb37-29c8-4649-958c-814cbde7ce69.md) · *equities*
+- [Rachel Reeves to tell ministers to prioritise fight against UK inflation](773201d4-9c8a-4e7b-ae7f-59925f6b2e72.md) · *ft*
+- [After six years of silence and hype, is Silksong worth the wait?](bf413212-7650-4b28-bd8a-79f50b3bc655.md) · *technology*
+- [Transcript: Macron looks for a new PM, again](17f628fc-1bcb-4377-98fd-dd7a42d6d359.md) · *ft*
+- [Task TV review — Mark Ruffalo leads bleak portrait of men, loss and fate](c28d9176-5cd0-45dd-a13e-e93c7e0f904b.md) · *ft*
+- [Macron scouts for new prime minister to quell turmoil](7da60de0-ab87-46b4-9a1d-5fd8f731d8f4.md) · *ft*
+- [Hyundai-LG immigration raid jolts foreign companies in the US](f236cf29-c4d2-4f5a-adb4-8a49fc2fe748.md) · *ft*
+- [China detains banker son of ex-regulator facing corruption probe](abf514b0-3337-4df0-b53d-42032454e909.md) · *ft*
+- [Former Thai PM Thaksin Shinawatra handed 1-year jail sentence](01a5d296-8982-43a4-9d64-45ee64920d62.md) · *ft*
+- [ASML and Mistral agree €1.3bn blockbuster European AI deal](98e78f6b-0ebf-4546-b25f-bf7621e26c8b.md) · *technology*
+- [Who wants to try to be France’s next prime minister?](e8166fcb-c629-474d-9b01-d7c64745288d.md) · *ft*
+- [Indonesian markets rattled after Prabowo Subianto fires finance minister](cd0f355e-03c2-469e-9456-c0a4ff1d785f.md) · *ft*
 - [FTAV’s further reading](98cd0778-9051-4ded-8ea8-5d9283d51bf9.md) · *alphaville*
 - [Six reasons to be cheerful about the stock market](6f3c1b4a-a6b3-449a-870e-dd89521c575b.md) · *unhedged*
+- [Israel orders evacuation of Gaza City](b9f4875c-24d9-48ba-a3d4-5bb7217c76be.md) · *ft*
 - [Bad news: there’s more of it about](9a99c07c-e0a7-470e-9f61-72423f020b06.md) · *alphaville*
+- [Norway’s resurgent right forces leftwing ‘tutti-frutti’ coalition](280b460a-0383-424d-941d-51b538d97f3f.md) · *ft*
+- [Labour reshuffle gives Keir Starmer more leverage over party rebels](585a27a3-ffc8-4d6a-a022-1a025ee30ec1.md) · *ft*
+- [Bridget Phillipson and Lucy Powell pull ahead in Labour deputy leadership contest](0f29d7f7-65ff-4908-a88f-69e6f60d4902.md) · *ft*
+- [France joins Eurozone’s ‘periphery’ as turmoil deepens, say investors](23cfb45e-c6d5-4a70-832d-0105d3427859.md) · *markets*
+- [And just like that… the Dior Saddle bag is back](706fb553-91be-4d80-89b9-fdbd633816d7.md) · *ft*
+- [America’s left cannot exploit Trump’s failures](dfcacf73-afe0-465b-9e97-70b7e2dcf9ad.md) · *ft*
+- [Can Canada challenge China’s stranglehold on critical minerals?](0e0cd6ec-d732-46ec-a67b-c2d7ccb680bd.md) · *markets*
 - [Do central banks really have more gold than US Treasury bonds?](0dbc435d-7d7e-43d7-b730-b8ced4b1cba2.md) · *alphaville*
+- [Russian air strike kills Ukrainian pensioners, says Kyiv](064f4992-24bf-4a4b-a8a4-e943af4fba73.md) · *ft*
+- [Donald Trump’s deep-sea mineral stockpile gets a boost from Bahrain](bfdb4fbc-b7c7-4e5c-ab7d-c02bbae9fb92.md) · *markets*
+- [Hyundai-LG raid sparks alarm among overseas companies in US](a7d2fed3-7ba7-41e6-a56e-a943659b0a98.md) · *ft*
 - [Anglo’s $50bn Teck deal creates surprise winner: Canada](668e8380-3de5-4d5c-9073-2fc39c6954ec.md) · *lex*
+- [‘Borda’ is a dance crescendo from veteran choreographer Lia Rodrigues — review](35319561-e5bd-4a15-8993-102811bfbd31.md) · *ft*
+- [Lombard Odier’s cool new HQ is a champion of geothermal tech](b8eeddde-f088-4faa-8e6b-514ddd23f52d.md) · *ft*
+- [US hiring growth revised down by 911,000 jobs in year to March](6a9c93f6-9ee7-422a-9851-6a41d2b07c03.md) · *ft*
+- [Who’s who in Jeffrey Epstein’s birthday book](d0294fd9-5836-4b2d-8c96-bf467a5f7844.md) · *ft*
+- [The US labour market is still pretty warm](0a303c18-ee8f-46b1-8f99-3dbd917db6a1.md) · *ft*
+- [Israeli president Isaac Herzog to meet Keir Starmer as calls grow for tougher UK action](eb8d5ce5-6c98-4742-b248-c9eaae75ef50.md) · *ft*
+- [Double down on belts this season](665fc5fa-a624-4798-9256-8ca0e107a766.md) · *ft*
+- [Only Murders in the Building season 5 review — a cosy-crime comfort-watch of the highest quality](5caa0193-37fc-4e10-9c76-1faf5993d2e6.md) · *ft*
 - [America’s draconian immigration raids](fc6ce809-b0c6-42c3-9202-8a026bc074cf.md) · *ft-view*
+- [UK statistics agency’s push to improve jobs data must not impede other work, says ex-chief](1f554460-ba78-4063-84e7-9843ff8044ae.md) · *ft*
+- [New Kering boss pledges ‘tangible rebound’ at luxury group](ecc34884-ad91-40b4-9260-fe08e0b15116.md) · *ft*
+- [Dockless bicycles become the ‘winners’ of London’s Tube strike](ffa16e07-b83f-40a6-af1d-b9b2902a67db.md) · *ft*
+- [Who is in the running to be Labour’s deputy leader?](bf5a0729-6791-462b-ac15-3332bc9b6701.md) · *ft*
+- [Macron appoints ally Sébastien Lecornu as France’s prime minister](32222752-64e7-4045-803c-27c9db73f6c2.md) · *ft*
+- [Keir Starmer tightens grip on UK economic policy with powerful ‘Budget board’](0121924c-b2ec-4bad-bfda-9fffffa56639.md) · *ft*
+- [Elliott Management builds stake in payments company Bill Holdings](e26e68be-7f4c-49e3-ab19-3d7287395d7e.md) · *markets*
+- [Sealing the succession: inside ‘immortal’ Murdoch’s last big deal](cca18dc3-92a6-420e-a5ce-534c0b6a48fa.md) · *ft*
+- [Donald Trump tells EU to hit China and India with 100% tariffs to pressure Vladimir Putin](2267eb41-b19a-4a9f-93ca-14ac0343cd77.md) · *ft*
+- [FirstFT: SEC crackdown on ‘bilge bracket’ firms facilitating pump-and-dump schemes](b1b3d367-e2eb-4d9d-941a-297e4ea8932c.md) · *ft*
+- [US Supreme Court to consider legality of Trump’s tariffs in November](95761c55-3807-4d3b-b757-45d4c55d4f88.md) · *markets*
+- [FT Crossword: Number 18,157](be372aa8-20ac-4001-9720-c0bbdde6ea5c.md) · *ft*
+- [Meta manipulated child safety research, ex-employees tell US Senate panel](b4b32a01-34a3-4b8b-a0cc-9d5a9ba9ecc3.md) · *technology*
 - [Klarna shares soar nearly 15% on market debut](acf2fd60-3db9-4452-99d0-ef0003a28c44.md) · *equities*

@@ -1,47 +1,148 @@
 # 2025-08-01
 
-43 articles · [August 2025](../README.md)
+144 articles · [August 2025](../README.md)
 
 - [Letter: The disturbing state of economics teaching](47a24543-4487-41c8-8415-88bb4fb32d7b.md) · *ft*
+- [Letter: In defence of rote learning](7968519c-8873-44de-89c0-eba8e1f731b4.md) · *ft*
+- [Letter: Here’s a new idea for Nancy Schlossberg’s retirees rubric](080d0846-82de-4086-9baa-c815bd79118e.md) · *ft*
+- [Letter: PM’s convoluted approach to Palestinian statehood](1e4b0ae5-7185-48af-9d34-827af74e800a.md) · *ft*
 - [Letter: Chill effect of the Supreme Court’s sanctions ruling](a486be52-3b4e-4689-8626-a62d44c925a2.md) · *ft*
+- [Letter: The Lionesses’ lessons for British science](55537b57-f2ce-490a-9cc8-2155aedb9713.md) · *ft*
 - [Apple has become Silicon Valley’s big contrarian bet](d838a139-3f46-4570-b84f-a88dbb451ca5.md) · *lex*
+- [Chaos at UK airports following radar malfunction](d5b1ee57-2c42-4616-962a-41b8c6a82bcd.md) · *ft*
+- [Chief of War review — Jason Momoa’s Hawaiian epic brings bone-crunching battles to Apple TV+](4533f62e-21a1-4c7e-8246-27af3a94f71f.md) · *ft*
+- [Donald Trump pushes India into a corner over trade](a207269c-db90-4ffe-8e62-aa79b4e4e79c.md) · *markets*
+- [Donald Trump reignites global trade war with sweeping tariff regime](f9cec1b0-9583-4791-9f18-164a30b13f9b.md) · *markets*
 - [El Salvador allows Nayib Bukele to seek indefinite re-election](703c0e31-bc72-4649-b837-61e69e351a17.md) · *ft*
+- [Trump’s tariffs kick into higher gear](9252c6da-c4ba-45c4-a27a-258d39157f96.md) · *ft*
 - [AI mania hits security software M&A](63b1d0fe-57c4-4f47-9afa-4978172b00ab.md) · *lex*
+- [Investors glimpse pay-off for Big Tech’s mammoth spending on AI arms race](6da2e1fd-f606-4e82-ad74-acecfceeac4e.md) · *technology*
+- [Business backs away from UN climate talks on edge of the Amazon](863f8259-576d-46ad-b708-357bab961792.md) · *ft*
 - [Five things investors should ponder on crypto](65e11e4c-fe0d-4a3c-927f-2f4906fe1061.md) · *gillian-tett*
+- [Zac Posen: ‘My style signifier is my smile’](43caeab6-25df-4742-8bde-89b8c0b5cbcc.md) · *ft*
+- [Renée Rapp: Bite Me album review — top-notch performer turns on the vocal fireworks](54f578a5-48c5-4da4-bce6-5744705f45ea.md) · *ft*
 - [A revelatory new view of Barbara Hepworth](ef3ba02a-bc79-4f4d-b6a9-49a870314e37.md) · *ft*
+- [EU trustbuster warns against ‘big is beautiful’ merger push](b7186c6a-f844-4695-a218-c7740d0e0042.md) · *ft*
+- [‘Abba Voyage’, ‘Elvis Evolution’ and ‘Squid Game’: immersive theatre takes centre stage](35191e4c-2976-4605-a99a-b9acae733eb9.md) · *ft*
+- [Is California’s economy heading for a deep slump?](291bdf0a-07e8-4725-9ac8-b77a4e26b5de.md) · *ft*
+- [Goldman Sachs poised to buy into ice cream maker at €15bn valuation](39d88e04-f92a-489e-8e2e-dd313867fc6b.md) · *markets*
+- [The great crime paradox](7488fe4c-5e1d-4b2b-adab-f42ad5273fc9.md) · *ft*
+- [Figma’s $50bn reasons to thank Jonathan Kanter (and Lina Khan)](a2bf4010-29ad-4c1a-b963-ca1067e315b1.md) · *markets*
+- [Transcript: Trump’s tariffs kick into higher gear](7686b590-17b6-4967-9921-f55f22b55608.md) · *ft*
 - [FTAV’s further reading](cbc0053a-b57f-4879-bd64-0838fb0d6125.md) · *alphaville*
 - [How we made it: how extreme weather is driving food prices](3e6fd135-9fac-4238-8675-614229f5d0b9.md) · *ft*
 - [FTAV Q&A: Gregory Peters](bd8c1dd5-1c61-4904-9713-2e8b85d6692e.md) · *alphaville*
+- [Transcript: The little railroad merger that could](604887c5-c200-4282-b62d-bd605b53b26f.md) · *ft*
 - [Inflation is rising, and it’s not just the tariffs](5b3bee5f-90e3-456e-9983-0e58b4dbc4d8.md) · *unhedged*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](0cf91bd7-5860-43cc-b5d3-de60b91c5628.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](114cc696-97aa-4358-9a7a-1f366268d109.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](12797f3b-2d64-41f4-bc5a-4b803972fdae.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](2c2523bb-cfdb-4eb6-9c6c-419090898009.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](35003f6f-c3fa-439c-a1b7-b6b443dd58a1.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](4cc4d79e-9e7e-4ef7-b9c9-852fbc88d7c8.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](50a01aa7-d63a-4860-9dde-0fff15762d91.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](510522c2-ff1f-4738-a907-1031a0bb8d0f.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](551aa1c4-55b4-4595-9c32-1b5cee2281eb.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](5c37fbbf-6899-4a2c-88a0-d7e0e45b3b51.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](616a76d9-45fe-4f79-b80d-1800920d8dda.md) · *ft*
 - [Trade war as it happened: US tariff rate rises to highest level since 1930s](63b349dd-94b4-41e6-9845-a4181e4fc0c9.md) · *ft*
 - [Trade war as it happened: US tariff rate rises to highest level since 1930s](94649a17-e9a9-4889-ab4f-c618db8bdbec.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](9529a000-af2e-43c9-a4fd-7f3d7f425e92.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](9b183572-8ec7-474b-b773-cdc95ecbb4ff.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](9be24883-1b7a-48fb-b075-6fa61bdc0b31.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](a02a082b-dae1-48e6-a785-c9da08be38b2.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](a89b3dfb-b0b6-4086-9fed-e6ff2ec16d0f.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](cfa2ed96-841c-4fc1-8f7c-965715eddc10.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](d25c4e3e-4782-445a-af5e-ecfcaf903946.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](d49695fe-3b37-429d-9722-2137869b7d63.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](e470d55b-92a2-4f85-af7f-110901a88a6c.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](e86f6d00-5f21-4b04-917b-7c68c0fac869.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](f3802829-9601-40bf-a479-274ce94f11c3.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](f83832bc-0144-48d6-9b55-159c89f7e5c8.md) · *ft*
 - [Trade war as it happened: US tariff rate rises to highest level since 1930s](f97b4f20-6e84-4348-b8da-b36bcbf2ca3a.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](fada81ca-155e-43e2-909d-db124481072a.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](fccde673-6ccd-4d12-9b84-b2f01888f1b1.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](fe78b061-aba5-43db-853a-3272dfca8804.md) · *ft*
 - [Trade war as it happened: US tariff rate rises to highest level since 1930s](feb70f56-d336-4284-a3c4-186bac8e262e.md) · *ft*
+- [UK house prices returned to growth in July, says Nationwide](bbe3816c-c5db-461e-8e55-3365f9e03a99.md) · *ft*
+- [Heathrow expansion plans risk driving airlines away, says BA owner’s chief](117cebbe-368c-455b-8e90-667f1151a798.md) · *ft*
 - [Big Tech’s AI spend is still a shot in the dark](7fea95f3-64dd-498d-bf6a-e01d0523b3d4.md) · *technology*
+- [Niwaki’s founders on pruning their way to happiness](e116bcb8-030f-46a2-9afe-12bbc5d5859a.md) · *ft*
 - [How Labour and Reform frame crime in electoral fights](962328c7-6080-42ac-82bb-dd91419d8689.md) · *ft*
+- [Carlos Alcaraz: an exclusive interview](c904a7d4-272e-4b06-a03d-62c8ac644663.md) · *ft*
 - [Nintendo profits rise on 6mn sales of new Switch 2 console](96e7d275-4c98-45cf-8ca4-1babcdff9d3c.md) · *technology*
+- [Eurozone inflation stayed at ECB’s 2% target in July](901819cb-12b5-40f7-bfe1-719d5af3b9c4.md) · *ft*
+- [Switzerland in ‘shock’ at 39% US tariff blow](e64f4ef0-0f98-4a8b-8840-459fd6f2dc28.md) · *ft*
+- [Eurozone inflation at target supports ECB’s holding stance](6498a49b-f95d-480b-8588-0e3204b724ad.md) · *ft*
+- [Does Maga like the UK after all?](7c311bcf-55c0-441e-961d-400641ce621f.md) · *ft*
 - [FTAV’s Friday charts quiz](b58dc1db-b21e-49fb-97b7-4ef0f50a7982.md) · *alphaville*
 - [Donald Trump’s tariffs send global stocks lower as markets weigh impact](c97c4b6d-da22-4ff3-a4c1-43435c05d56a.md) · *equities*
+- [Meloni hits out at EU top court after migration ruling](13f81ef5-767f-4e99-a1dc-46207dcd3423.md) · *ft*
+- [Exxon chief urges Donald Trump to use trade talks to fight ‘bone-crushing’ EU regulation](82baaf9f-169f-428f-8aaa-a20bc344a635.md) · *markets*
+- [Tariffs on Taiwan stir fears over waning US support against China](3c48233d-dca6-4cd6-8ba9-c86fcfa853b0.md) · *ft*
+- [Investing in America Series: Miami bids for global business capital status](dd74416c-4a1b-4561-9615-ec3db718b350.md) · *ft*
+- [Word Circle Number 69](6412b542-1bc1-4025-befc-68234a83317f.md) · *ft*
+- [Binary Puzzle Number 69](115cef48-aff0-44cf-bc93-73b94b2b2ef8.md) · *ft*
+- [BBC Proms celebrates the inward-looking music of Arvo Pärt — review](4d77d75f-6e21-4cf4-a833-308c407275a4.md) · *ft*
+- [The words that US companies fear to speak](69fe6202-8962-4666-bdcb-ff473d761969.md) · *ft*
+- [How bougie is your high street?](1d28e0ef-4b46-4d0b-9bb5-a9461c8a3b47.md) · *ft*
+- [Gaza at risk of ‘exponential’ rise in starvation deaths, aid workers say](861aa399-65fa-4770-b4db-6437ec651758.md) · *ft*
+- [Reform UK’s Zia Yusuf: ‘I’ve always been good at spotting inflection points’](59d17dad-c18d-43be-81b0-df4725273f08.md) · *ft*
 - [Civil service launches internship scheme for working class students](5c1cf096-7d5d-4d86-b7d6-0bdd3dc2d915.md) · *ft*
+- [Serving up a no-table clue about ping-pong](e21160d9-61c9-4c4f-805a-b73e7cc8948d.md) · *ft*
 - [Germany to send more US air defences to Ukraine](f1c9609c-84b7-4e0e-b7c0-3674c470c206.md) · *ft*
+- [Mini Crossword Number 69](b25dcaba-3677-4b79-80ab-2dac69e26cbe.md) · *ft*
+- [FT Weekend Quiz solutions](0a33968d-21b5-4a60-9515-a6532851f706.md) · *ft*
+- [FT Weekend Quiz: Jacob Kiplimo, The Verve and gun calibre](636a100e-09e7-437b-ae70-7af863f224f2.md) · *ft*
+- [FT Weekend Magazine Crossword Number 753](257e2ebb-9135-4a37-b220-c02db24a1eae.md) · *ft*
+- [NBA hires JPMorgan Chase to advise on new European basketball league](f44d648a-7743-414e-a257-305ce2f56b8a.md) · *ft*
 - [Lebanon passes bank restructuring law in step towards IMF reform](088c3aa5-9d49-4146-85ff-35c26cb8fbd6.md) · *ft*
 - [US labour market suffered sharp slowdown over past three months](08865eec-d5ba-4b21-92e4-700631c1c00b.md) · *ft*
+- [Rotenberg family-linked company fined £300,000 by UK Treasury](e97e9389-0afe-4c3f-92c0-51c5ba8146e3.md) · *ft*
 - [The west’s complicity in Gaza](61768fef-053f-4722-8542-3b1a2e8a7d13.md) · *ft*
+- [Exxon and Chevron profits fall to 4-year low](96cce5e4-fb88-4a25-adfa-69b4d185bb7c.md) · *markets*
+- [Weakening US jobs growth keeps September rate cut in play](f4e488c8-a938-4340-8e46-2a133c1103ac.md) · *ft*
+- [Steve Witkoff visits US-backed aid site in Gaza](9f6cf864-9995-4590-a8cc-1956169047a7.md) · *ft*
+- [UK investors buy gold coins in record numbers to mitigate against tax](a9f92dd8-a15c-41c0-8afa-936cd45b380b.md) · *markets*
 - [Barclays quits global banking climate alliance](a06f4edb-ccf6-4674-a8ca-3d2b1a69f51e.md) · *ft*
 - [Recognition of Palestinian statehood is not enough when it comes to Gaza](e5748331-44e3-4580-afd5-f35181eacefb.md) · *ft*
 - [Ice cream enjoys its moment in the sun](1bd82c1b-c0c1-488e-a21c-3ee5a76f4aee.md) · *lex*
+- [Powell putsch](a36b4361-3e8d-4462-bc40-b3add957f317.md) · *ft*
 - [Trump’s Maga Inc builds $200mn war chest in first half of 2025](1b359ef0-19c3-4d82-9268-43c60a33903f.md) · *markets* (technology)
+- [Advent outbids KKR with £4.8bn offer for London-listed Spectris](c9fd2428-ddfa-4207-8bab-dd5b73b48889.md) · *markets*
 - [Four reasons why private credit isn’t actually a systemic risk](75d85d5f-6aa0-4f16-ac52-1768b89799ff.md) · *alphaville*
 - [UK Supreme Court gives banks reprieve on car finance commissions](70841d98-75cd-4ccc-a1eb-6f3b5751c296.md) · *markets*
 - [Lessons for coping with drought from Great Dixter](8e3c703a-fa2a-47c4-b87b-9e229ad2500c.md) · *ft*
+- [20 beachy buys to shell out for](187e55af-95bf-4873-bf13-43e43004d74b.md) · *ft*
+- [OpenAI secures $8.3bn in latest huge fundraising](76dd6aed-f60e-487b-be1b-e3ec92168c11.md) · *markets* (technology)
 - [Trump’s highly political tariffs](ce57d7a6-ca1d-4b38-a324-2153bff4297a.md) · *ft-view*
+- [Liberty Global aims for further spin-offs as restructuring drive continues](c3c9b34f-20f1-424b-886a-c41bf10df530.md) · *ft*
 - [Stockpickers: Hedging helps banks dispel memories of financial crisis](6bb7a7ef-2a07-4869-935c-89575200b1fa.md) · *equities*
+- [Directors’ Deals: wife of Cranswick director trims stake](31c5f254-0ee1-43eb-bb1d-943a0b129398.md) · *ft*
 - [Bond investors need to wise up and seek more protection](2d5b608c-bad7-4c79-b408-2e71839bc855.md) · *markets*
+- [Trump says he will reposition nuclear submarines after ‘provocative’ Russian comments](a3974d79-7a5d-49f6-a192-80d78ab03f59.md) · *ft*
 - [How carmakers are becoming the biggest losers in Trump’s trade war](654a54d1-10d3-4f75-bf11-891f104fd516.md) · *ft*
+- [Top Brazilian judge vows to continue Bolsonaro trial despite US sanctions](852647d1-f3ef-47fe-b405-088eec4e8677.md) · *ft*
+- [Americans face price rises for luxury watches after Trump’s Swiss tariffs](4a669ae7-7ffc-46f0-87eb-6baf78339804.md) · *ft*
+- [David Cameron’s ex-chief of staff to advise UK foreign secretary David Lammy](d1d94155-d12b-4dc4-a208-e3b21ed63112.md) · *ft*
+- [Billionaire Reuben brothers in talks to invest in consortium circling OnlyFans](b0fa8b10-6c10-4d68-8f28-613146061b3e.md) · *ft*
 - [European banks emerge from latest stress test in better shape](172218a1-fde9-4f4f-a6a6-82a9f2f98f7d.md) · *ft*
+- [Donald Trump fires US labour statistics boss after weak jobs report](023b5ad5-b946-486d-a55f-36a9a9f62443.md) · *ft*
+- [Colombia’s ex-president Álvaro Uribe sentenced to 12 years of house arrest](f4b797c3-02ca-48a7-b55a-2dfffa82eaf9.md) · *ft*
+- [Mistral targets $10bn valuation in new fundraising push](c824d775-d5e9-479d-8872-bb7c2cc702dc.md) · *technology*
 - [Transcript: Why Starmer changed his mind about Palestinian statehood](cc8d594c-3263-4e77-938e-db0af8e4cefd.md) · *ft*
 - [Why banks are still on the hook over car finance despite UK court victory](47f2f5a7-3276-4bb1-940f-5c0f574387fc.md) · *markets*
+- [Tesla ordered to pay $243mn in damages after fatal autopilot crash](79ddb696-b1f6-4647-94b2-35c7a49e0728.md) · *technology*
+- [FT Crossword: Number 18,123](93639c41-71da-4406-8d4f-71399db030f6.md) · *ft*
 - [FT Crossword: Polymath number 1,346](e2962292-f874-418b-8f51-b8a2267f7b4e.md) · *ft*
+- [Correction: Edinburgh International Festival](f66d8cc3-184b-48c2-8770-ad785fea16c6.md) · *ft*
+- [Letter: My grandfather’s style tip: bowler and kimono combo](06ffd49f-65ab-42ca-bbaa-97a1238b2985.md) · *ft*
 - [Letter: When folk morphed into country, music lost its bite](c634e3ae-a4bb-499e-9eb3-daf3c481ac55.md) · *ft*
+- [Letter: Reeves’ CGT changes have also deterred share buying](6548fc9a-6462-48e9-b796-61bf7e63f872.md) · *ft*
+- [Letter: How come the cashmere king didn’t mention moths?](7ea54ea5-0741-468b-95d9-da8675cce167.md) · *ft*
+- [Letter: Forget market liberalism, we now face a war economy](47da8c51-fab2-4337-bd9d-0279351575b0.md) · *gillian-tett*
 - [Letter: Hippy entrepreneur’s vegan vision is put to the test](269149ba-c75f-4cd6-896c-72d5ca612ac2.md) · *ft*
+- [Letter: History suggests the army will determine Putin’s fate](c8135c28-9784-4b40-9cf5-c0999b6c5c5d.md) · *ft*
 - [Letter: A teenager’s Summer of Love in 1960s Newcastle](61f7cc40-5e69-496f-b53b-f91202561221.md) · *ft*
+- [Letter: The corporate culture behind Coke’s stumble](d46dd1e3-0d03-4c3f-81d0-0dc37965a43a.md) · *ft*
+- [Tariff roulette: inside Trump’s chaotic trade negotiations](b6e2bf64-cd18-46dc-9f3f-2e381b061c1b.md) · *ft*

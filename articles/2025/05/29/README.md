@@ -1,12 +1,13 @@
 # 2025-05-29
 
-96 articles · [May 2025](../README.md)
+98 articles · [May 2025](../README.md)
 
 - [US trade court says Donald Trump’s global tariffs are illegal](bd6479b2-b7e5-42c2-ae17-779e57b02637.md) · *ft*
 - [SpaceX Starship spirals out of control before crashing in ocean](680efe4d-5e6e-4af3-80c6-092e5e77c4f7.md) · *ft*
 - [Elon Musk steps down from Trump administration](a1638829-63c7-416a-ab18-ac1839f4afc0.md) · *ft*
 - [The Mumbai billionaire taking aim at India’s business obstacles](c6374a3e-ecb0-4ec9-8556-0f99a50e584b.md) · *ft*
 - [Court tariffs bombshell should inspire trading partners to defy Trump](1dd84483-56e8-4624-9909-ccc840bdd069.md) · *ft*
+- [India’s Instagram prince wants to make his dynasty fit for the 21st century](5cd27b07-5762-40ab-a63c-280dd5af25ec.md) · *ft*
 - [Law firm clients seek clarity on AI’s potential to cut costs](cba88ff9-41ea-4137-a16e-8e46ec652d30.md) · *technology*
 - [China courts Asian and Gulf partners at ‘inflection point’ for global trade](c72e43fb-094d-45ae-a28b-d3c362798cae.md) · *ft*
 - [A foreign policy debrief with Jake Sullivan](0b577b6c-8219-49d7-bc1b-f207148fbce4.md) · *ft*
@@ -71,6 +72,7 @@
 - [EU-US trade talks to go ahead despite court blow to Donald Trump’s tariffs](aac26993-8be0-499f-bc08-9a59ed7f4aed.md) · *ft*
 - [Court throws Donald Trump’s tariffs into doubt](4da74116-28fe-48ae-97e4-1dc9ad3fce09.md) · *markets*
 - [Asda pledges more price cuts as sales fall](29b26146-f7d5-4eb8-be50-175c85250c36.md) · *ft*
+- [French business schools fast-track entry for foreign students blocked from US](902786e9-fd11-4089-b301-3c3c41c417fb.md) · *ft*
 - [America needs to make its cities family-friendly again](822c5ffe-c138-4c2d-9c30-0911543367fb.md) · *ft*
 - [Almost 2.5mn people in England estimated to have ADHD](a620597a-d36f-4fd2-9941-41784f807eb4.md) · *ft*
 - [The VC industry needs a geopolitical reboot](22611ea8-56c0-4dfd-b10c-db795bb47281.md) · *technology*

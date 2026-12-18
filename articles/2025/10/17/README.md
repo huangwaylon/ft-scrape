@@ -1,30 +1,60 @@
 # 2025-10-17
 
-26 articles · [October 2025](../README.md)
+56 articles · [October 2025](../README.md)
 
 - [Google’s data centre push in India exposes gaps in AI safeguards](d69a16b5-8088-411f-bfe2-d26e990108c5.md) · *technology*
+- [How dozens of Trump’s donors have benefited from his second term](0ab138a5-76de-4371-8f20-3ca31f27e170.md) · *markets*
+- [Asos pursued by German tax authorities for unpaid customs duties](9e7244de-1f95-40e2-8923-521f906e2999.md) · *ft*
+- [Swiss court ruling has left a big unknown over Credit Suisse saga](a53ef2b8-8b52-41fc-9166-00e90fde477e.md) · *markets*
 - [Silverines cash in on a dysfunctional market](129eac2f-bb5f-400f-bd3a-b0a8e2a148ad.md) · *lex*
 - [If we’re being encouraged to own shares, we must also learn how to hedge them](55675a18-3502-43bc-afb8-d5d2455172bb.md) · *equities*
 - [Europe is the biggest loser in US-China rare earth wars](d0de519c-257e-4721-98f8-f380330ea9f2.md) · *technology*
 - [AI has a cargo cult problem](f2025ac7-a71f-464f-a3a6-1e39c98612c7.md) · *gillian-tett*
+- [Investors warn on leveraged loan risks after First Brands collapse](2cd2144b-ef91-4704-9483-2b718c824b4f.md) · *markets*
 - [Silicon Valley takes stock of the AI bubble](9b9a50c2-b704-4b7b-8676-e640ce136ac0.md) · *technology*
 - [South Korea curbs travel to Cambodia over scam centre kidnappings](aa354f02-8e11-42d3-9f64-41b81a4f27df.md) · *technology*
 - [Holding gold hasn’t worked. Buy gold.](88638834-efa4-4f9c-a4f2-11fba5b2e485.md) · *alphaville*
+- [Trump points to Budapest for next meeting with Putin](4e4db4e8-915e-4fd8-a7c2-4e62410aa5a2.md) · *ft*
 - [FTAV’s further reading](472f7f74-8d8a-4bde-9db2-14b0426a5f4d.md) · *alphaville*
 - [Credit cockroaches](30b53005-d745-47f9-b7fa-9d071dfcae49.md) · *unhedged*
 - [Gilts stage rally as Rachel Reeves looks at tax rises and spending cuts](32958e26-07f1-4241-8d3c-37e39a457652.md) · *equities*
 - [US stocks steady as investors shrug off banking jitters](e6cd65b5-a70b-467e-9a93-6c484afb18bf.md) · *equities*
+- [Powell signals the end of quantitative tightening as money markets feel the strain](a01a1165-188d-4078-b63c-25fc9b98f4c0.md) · *markets*
 - [FTAV’s Friday charts quiz](2874d111-f199-4b46-8570-72229582b39e.md) · *alphaville*
+- [China warns UK of ‘consequences’ after latest delay to new London embassy](73e16c22-1c35-46c1-8c8e-09f6484c41f1.md) · *ft*
 - [*SOLD OUT* We’re doing a pub quiz, in New York City, on 11 November. Get your tickets NOW!](1706ae1a-239c-4f86-a45d-80752013a196.md) · *alphaville*
+- [Chief Raoni: ‘The Amazon is our biggest chance to keep living on this Earth’](58e12408-2245-433a-9062-cf8f05a86d20.md) · *ft*
 - [How is AI reshaping the world of work? You asked, we answered](59376ed5-a252-4185-8b68-db1bd760ba8c.md) · *technology*
+- [FT Weekend Quiz: Ronald Reagan’s wife, Benny Benassi and Law of Electrical Power](03cd88cc-03fe-43ea-86e4-f9d21c2ce457.md) · *ft*
 - [A little peep inside one of London’s hot new quant powerhouses](906fd713-8341-4651-a1b7-6f7b28881bac.md) · *alphaville*
 - [Apple signs $700mn deal for US Formula 1 rights](2abf7ace-f7ef-41da-be80-8fe07bbe4a87.md) · *technology*
 - [Carmakers gear up for chip battle after China curbs Nexperia exports](91304da5-6537-4f80-955a-6cb1df05cbc8.md) · *technology*
+- [Two Ukrainian men accused of Keir Starmer arson attacks plead not guilty](d197c14a-1c39-4063-88bc-56e5d0c76123.md) · *ft*
 - [The kaleidoscopic global economy: resilient, lucky and fragile](50dc5f55-4391-4530-8a02-023288b4d3ae.md) · *ft-view*
 - [A CoComedy of Errors](0093ecbe-8fd5-4e2d-bc82-9d5581df0740.md) · *alphaville*
 - [16 sustainable ways to upgrade your tech](bd6e09d0-bc57-4680-a2c6-1a11667194be.md) · *technology*
 - [Smiths shows conglomerates aren’t all bad](5a556c96-21bd-4239-b391-0541fb707ef5.md) · *lex*
+- [Andry Rajoelina, the Madagascar president ousted by Gen Z](1a75390a-281a-44cd-b45c-77be1f311a87.md) · *ft*
+- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](30de9232-3498-4432-a69c-59560a7cda2b.md) · *ft*
+- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](4c01ab34-22d6-4500-ba7c-428666a672d5.md) · *ft*
+- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](4ecba07c-5a87-4fe5-a0f8-eb10bd57be45.md) · *ft*
+- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](5ee6b0a1-08b9-4bf9-909b-a238e3ecdfb8.md) · *ft*
+- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](6e2ea292-5c84-4d2e-85f6-f1a3f7a1da88.md) · *ft*
+- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](a7432cfa-ee91-49ea-80e9-848f4d7a4a91.md) · *ft*
+- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](ae8fd54a-fa9c-4e81-92c2-23cbeec6fe0b.md) · *ft*
+- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](afc29a6d-c181-4354-afeb-5206a6e7e045.md) · *ft*
+- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](ce5a4f0e-1693-46ac-8abf-84f0f9ec1f2d.md) · *ft*
+- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](d2189edb-32c1-46d7-9309-bdf879b51069.md) · *ft*
+- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](d5fe0471-f46a-43e1-9f86-03d089b05b16.md) · *ft*
+- [UK closes in on drug pricing deal with White House](8ebb82d1-5e21-4a06-b43a-3bb1216d69b5.md) · *ft*
 - [Ex-Builder.ai CFO subpoenaed as US authorities probe its collapse](177dd03a-bffe-4248-9c75-db2f54dd35a4.md) · *technology*
+- [China spy case has an aroma of appeasement](791baf76-010a-4f72-8c5b-60d77406d2bc.md) · *ft*
+- [Reeves looks to include minimum UK shareholding in Isa overhaul](99b91223-aced-4262-b7ff-356cee84a185.md) · *ft*
 - [Fraud fears give financiers an unexpected stress test](2846f1be-50d6-447c-b241-9a8fe9e12ea1.md) · *lex*
 - [Proxy adviser ISS says Tesla investors should oppose $1tn Elon Musk pay deal](3f63106a-5dc0-4413-8eac-41ca29f214e1.md) · *technology*
+- [Prince Andrew gives up Duke of York title](69772c65-9201-4325-9109-636dbd52eb77.md) · *ft*
+- [Trump resists Zelenskyy’s plea for Tomahawk missiles](dcc3d507-b157-48ee-bca1-707863f61b00.md) · *ft*
+- [US jury finds BNP Paribas liable for damages over Sudan banking role](14a70cb5-a72c-4eed-9a40-942d81b1ff3c.md) · *ft*
 - [Salesforce boss Marc Benioff walks back Trump praise after widespread backlash](b5984f0b-e809-4f01-bca2-79a4027bd1c7.md) · *technology*
+- [S&P cuts France’s credit rating as it forecasts higher debt pile](1fe41c81-ac0c-4bc2-b760-4d9a3bb15895.md) · *ft*
+- [Letter: Tongue in cheek](0619d47c-39e4-45fe-a007-ea505a0784bb.md) · *ft*

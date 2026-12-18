@@ -1,10 +1,47 @@
 # 2025-10-05
 
-6 articles · [October 2025](../README.md)
+43 articles · [October 2025](../README.md)
 
+- [Nato spending growth lifts small French defence firms](d9ee8ec6-2264-4a7d-9133-88c1c48dd380.md) · *ft*
 - [US and investors gambling on unproven nuclear technology, warn experts](8a18e722-3efa-404e-9f2a-709eed877f18.md) · *technology*
+- [A trip to Skopje, the maddest brutalist metropolis on earth](ffeac33b-82c6-4902-8d79-95fb69567cde.md) · *ft*
+- [How to host a Puglian harvest festival with Trulli Ulivi](9ba60bb0-37a0-40bc-940f-33c71bc7db55.md) · *ft*
+- [WTO clings to signs Donald Trump still needs it — sometimes](15a96747-2489-460a-90bf-fbf15c30f665.md) · *ft*
+- [From dealmaker to diplomat: Trump envoy shakes up Middle East](2b76ca00-bfd6-4e06-be99-f3fd80d3b7b4.md) · *ft*
+- [Hong Kong’s bottled tea leader tests tastes in response to China’s fresh-brew trend](a6c9717c-ec33-49da-85d5-e4f8af558002.md) · *ft*
+- [Impact of Trump tariffs is beginning to show in US consumer prices](f4bd2952-7ce5-4943-9a23-3a297c5c78e3.md) · *ft*
+- [Argentina’s wily currency traders drain Javier Milei’s dollars](04259ad9-b53a-4575-bb06-852735b878ed.md) · *markets*
+- [Crypto skulduggery isn’t a bug, it’s the whole point](dbd01d5c-521c-44c8-a401-b09bda391da5.md) · *markets*
+- [Monzo plots new push for US banking licence](5e5853b9-a631-4248-ae83-18388765ff47.md) · *markets*
+- [Labour markets stuck in a ‘low-hire, low-fire’ cycle](2984eec8-f912-4e11-b0f9-ba30ee3adf8b.md) · *ft*
 - [OpenAI and Jony Ive grapple with technical issues on secretive AI device](58b078be-e0ab-492f-9dbf-c2fe67298dd3.md) · *technology*
 - [EU pushes new AI strategy to reduce tech reliance on US and China](ea3d20ed-5b42-45ce-8155-67ef472ae9df.md) · *technology*
 - [Aga’s new owner should be prepared for a slow burn](0c3a6410-92ce-4325-ab94-3689dd7f233b.md) · *lex*
+- [What if working from home was a legal right?](300dbd5e-da05-4d68-a4d5-9d04777177fe.md) · *ft*
+- [Japan gears up for ‘Takaichi trade’ as first female leader prepares for power](2f7c57f3-7208-42cd-8acc-a3d17694f382.md) · *ft*
+- [UK to curb ‘repeat protests’ in wake of pro-Palestine demonstrations](62e17b29-0061-4907-b7be-bce5b257dd8b.md) · *ft*
 - [Indonesia lifts TikTok licence suspension after app shares data](2ae14fe2-6222-4367-8697-13ff8c28d31a.md) · *technology*
+- [Feeding the world will never be emissions free, report says](34a86c2a-7f4e-4f2e-9c86-36a5fc3c895d.md) · *ft*
+- [Kemi Badenoch promises US-style crackdown on migrants](886620ef-d0f1-4d3d-bf1c-2fb3b7bdf940.md) · *ft*
 - [Britain’s flawed support for Jaguar Land Rover](c20770a7-d15b-4d3e-ad7b-663e2a89b32f.md) · *ft-view*
+- [What will the Fed’s minutes say about the path for interest rates?](d074fea8-7b3c-4978-9d6e-8aa31b9904db.md) · *markets*
+- [Confronting the limits of monetary policy](16755423-88d5-43f1-8811-c0eaef19eafb.md) · *ft*
+- [Green party fundraising a challenge, says Zack Polanski](3e694b4e-6884-4a2f-b818-41d6f94925b2.md) · *ft*
+- [Israel and Hamas prepare for crunch ceasefire talks](17bf1567-65c0-42df-9e0f-4b3fcbc19787.md) · *ft*
+- [Syria chooses first post-Assad parliament](501a9af9-daad-41ee-b628-9dca73ca1faf.md) · *ft*
+- [Opec+ agrees modest output rise after market jitters over larger move](c61237cb-fffd-46a1-8c39-23fa9c1842a4.md) · *markets*
+- [‘Gold-plated Fomo’ powers bullion’s record-breaking rally](54dc2b76-8c24-4dd7-a01a-7d1f38b5ea6d.md) · *markets*
+- [Reform likely to raise Kent council tax after cost-cutting drive falters](277c6a95-e45e-4e7b-a99b-b757693955ca.md) · *ft*
+- [Billionaire beef baron says US not producing enough to satisfy protein craze](5fadad35-6202-4a8a-b809-a7e17eb42866.md) · *markets*
+- [French premier names Macron loyalist as finance minister in bid to pass budget](6aa4a0f3-7d84-409c-8593-789010d4388d.md) · *ft*
+- [Business school professors’ picks](cf126874-5fa1-4323-b17a-d3cf78453bc0.md) · *ft*
+- [Judge blocks Donald Trump order to send National Guard troops to Oregon](17ae9a21-488b-4c82-841b-adc0aa6626e9.md) · *ft*
+- [IB TOK class: Why do we get beauty so wrong?](b3f2cc51-0188-4ef1-96ca-e7e4e5839b91.md) · *ft*
+- [School politics class: US government shuts down as lawmakers fail to reach deal](08610305-cabc-464d-955e-0ac43b838932.md) · *ft*
+- [School economics class: UK mothers lose average £65,000 in pay after having first child](0b443df9-ba8b-4e6d-8f2b-16a0303df077.md) · *ft*
+- [School IB economics: Have we passed peak social media?](92c241d7-e265-4b4d-938a-6a60200f2c6d.md) · *ft*
+- [Correction: quote misattributed](da8968f2-3ca0-44d8-9e54-a40caf221cea.md) · *ft*
+- [FT Crossword: Number 18,179](dd0553e6-2392-4b25-afce-79e1ff22a37a.md) · *ft*
+- [Letter: Here’s why the UK needs its workers’ rights bill](8e38b861-0ad5-45bd-8e23-0ebba743e22a.md) · *ft*
+- [Letter: Nothing new under the sun](a6602bdd-4491-441c-8a44-441478b3df5e.md) · *ft*
+- [Letter: What would de Tocqueville make of Maga’s ambition?](85ff3ff0-cc83-4ae8-b33d-5e1e1d7a0118.md) · *ft*

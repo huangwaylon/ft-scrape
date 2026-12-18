@@ -1,6 +1,6 @@
 # 2025-05-23
 
-123 articles · [May 2025](../README.md)
+129 articles · [May 2025](../README.md)
 
 - [Apple set to expand India supply chain through $1.5bn Foxconn plant](3939b8e6-641c-443e-8b76-ac77eaad91ca.md) · *technology*
 - [Correction: ‘deaths of despair’ data](49e03930-dcf3-418c-b1f5-5c2f17dfc843.md) · *ft*
@@ -50,12 +50,14 @@
 - [Solar market shifts in Europe could give the industry a break](5f83760f-5da8-474c-81db-0c0dc3c6c8aa.md) · *lex*
 - [A set-jetter’s guide to: the Salt Path](fae2ee80-0f4a-4c27-b526-bdd79aafe6f4.md) · *ft*
 - [How Donald Trump has turned diplomacy into a combat sport](f9f6a8f0-73b0-48d7-9472-6dcbd2fdfcd1.md) · *ft*
+- [Transcript: The economic impact of Trump’s budget bill](eadbbe82-24e0-4f5c-93a5-113ec0c36936.md) · *ft*
 - [India corners Maoist rebels after decades-long struggle](1d90637e-e81e-4ba8-b7ca-e90e52342e8f.md) · *ft*
 - [JPMorgan’s Jamie Dimon to ‘deepen engagement’ with China](7f925626-a655-47dc-8cb7-623a4a47ed78.md) · *ft*
 - [The uncertainty of measuring trade uncertainty](8bfd0666-814c-4e7e-8502-ff1120f1d7ac.md) · *alphaville*
 - [Why ‘neutral’ Austria does not want to be left out of EU rearmament drive](eceafda2-12fe-4647-9e90-0db2250466e3.md) · *ft*
 - [FTAV’s further reading](2eb67c23-7839-40ab-990c-de54a13fbb4c.md) · *alphaville*
 - [What retailers are telling us](b13c2e89-0366-4b0c-b81e-c6c3cfe5aaeb.md) · *unhedged*
+- [Bank of England still likely to accelerate cuts later this year](2a2ef660-5ae9-4104-ae49-ececce85e22f.md) · *ft*
 - [Japan inflation climbs at fastest rate in more than 2 years](f3ebf58c-3c2c-4eb6-884b-7f3d5d021e8b.md) · *markets*
 - [UK household energy bills to fall after Ofgem lowers price cap 7%](eda16bb5-ba0f-4967-af4e-e0656d46e680.md) · *ft*
 - [British retail sales rose more than expected in April](def3b28e-2623-4e5f-ab75-1bcc48b39e37.md) · *ft*
@@ -93,6 +95,7 @@
 - [FT Weekend Quiz: Charles Darwin, Brontë sisters and an Irish singer](cc677113-ed77-49c9-a65f-33c6e7bc7734.md) · *ft*
 - [Steroids and ’shrooms offer a bet on human enhancement](e3480213-e445-4148-9acc-3cd7ddbfd27c.md) · *lex*
 - [FT Weekend Magazine Crossword Number 743](73db824b-8943-4da1-b38c-ae8dc540c954.md) · *ft*
+- [The FT crossword blog: Fly-by-nights and Boris Johnson offer clues and solutions](e23941a3-fdc0-40de-9448-289f34c25fe1.md) · *ft*
 - [OnlyFans in $8bn sale talks](e6aa8cf4-1d5b-4491-95c2-51dadff1499e.md) · *technology*
 - [Booz Allen axes 2,500 jobs as Trump’s spending cuts hit earnings](e48b5810-2027-4948-b1f6-5abb5a90cd9d.md) · *ft*
 - [Lebanon begins drive to defang militant groups](891cb96f-0ea9-49a8-9b8d-ce11c4782ebe.md) · *ft*
@@ -106,6 +109,7 @@
 - [The EU needs to step up its challenge to the dollar](16e7e257-e0c4-4916-a2fb-4362f069f257.md) · *markets*
 - [What EU exports are hit hardest by Trump’s 50% tariff threat?](30ae7dfb-d55b-4aaf-ad62-0826d833460a.md) · *ft*
 - [On free speech, Britain can learn from America](369ce43a-5c85-45d9-bb9f-cdb458b9d344.md) · *ft*
+- [JBS says shareholders approve US listing for world’s largest meatpacker](45e71074-2023-4947-96b1-f50aae5673b1.md) · *markets*
 - [OnlyFans has a shot at ditching its not-safe-for-finance image](011962e4-ef7f-4ce3-988f-0a7befcc0fa1.md) · *lex*
 - [My personal Chelsea Flower Show gold medals go to . . .](00062cf4-6a80-4f6e-845e-ff0814c461ae.md) · *ft*
 - [Rayner vs the UK Treasury: the ‘chaotic bunfight’ to secure cash for vital services](865d781b-2814-4854-ae7f-b3f486989653.md) · *ft*
@@ -115,9 +119,11 @@
 - [South Africa moves to change empowerment law for Elon Musk’s Starlink](55fbc8e2-2d8a-4484-bf7f-30bb73d16395.md) · *ft*
 - [Can Google still dominate search in the age of AI chatbots?](dec83193-c787-4301-8098-4277fdd0e5af.md) · *technology*
 - [Builder.ai founder plots potential deal to buy failed company](728ce0ba-9c14-4208-8430-85d033e3b816.md) · *technology*
+- [Transcript: Is Labour’s post-Brexit reset a victory or a betrayal?](ffe9c7ca-52de-457e-ab50-8bc6df5296b0.md) · *ft*
 - [Starmer looks at scrapping UK’s two-child benefit cap](948a4d12-1543-4d1a-b288-97433f74a01d.md) · *ft*
 - [Donald Trump issues directive to fast-track nuclear energy development](e7efe4ad-bb59-48a2-8309-72ca0ab9dd51.md) · *ft*
 - [Lone coder cracks 50-year puzzle to find Boggle’s top-scoring board](0ab64ced-1ed1-466d-acd3-78510d10c3a1.md) · *ft*
+- [Donald Trump backs Nippon Steel partnership with US Steel](3df6e925-780b-42b6-b8bc-8f8dc57e12ed.md) · *ft*
 - [UK investigates possible Russian involvement in Starmer arson attacks](0fb7a268-1bf6-4faf-ac60-67c53ddf1e62.md) · *ft*
 - [Brazilian photographer Sebastião Salgado dies at 81](b3f95e52-384d-43e0-b340-6fe27f4ed4e8.md) · *ft*
 - [Donald Trump purges dozens of National Security Council officials](3a21c023-cb8d-468c-82e2-fb029a13fd32.md) · *ft*

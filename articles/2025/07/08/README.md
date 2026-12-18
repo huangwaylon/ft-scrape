@@ -1,48 +1,75 @@
 # 2025-07-08
 
-91 articles · [July 2025](../README.md)
+136 articles · [July 2025](../README.md)
 
+- [Musk launches new America Party](dfe49d7c-3c5f-4751-b12c-dba19157e0a7.md) · *ft*
 - [Letter: Billion-dollar question](6941dd1b-d71e-4429-ba72-82914131df5f.md) · *ft*
+- [Letter: Asimov’s assertions on AI were never more relevant](e6a5e88a-6099-4a96-bca7-ccc2a5f5d85b.md) · *ft*
 - [Letter: Afghan rollback is just the latest betrayal by UK state](4bbeac96-e40e-4b35-b9e6-2eb84aee3aa1.md) · *ft*
 - [Letter: Time to cry foul over ‘derisory’ offer for Toyota Industries](5c99c107-58a4-4434-b1b3-d6be44cf849e.md) · *ft*
 - [India seeks to tighten derivatives trading after Jane Street saga](0bbfa86f-1555-4dda-a807-af4f477d2ea9.md) · *ft*
 - [Samsung profits take big hit from US chip controls and AI memory shortfalls](a44844d2-d5b7-4ae0-b650-154d415b754d.md) · *technology*
+- [Donald Trump says US will send Ukraine more arms](a3959a07-34ed-4be3-95f1-e2ce588cfcba.md) · *technology*
+- [Hotelier turned bitcoin hoarder Metaplanet plots acquisition spree](475ca245-bd04-4a56-b848-b88ea3b4ef13.md) · *markets*
+- [The dos and don’ts of donating art to museums](1fcae1ed-80d0-46a4-a85c-c7f67f9051be.md) · *ft*
+- [No breakthrough on Middle East peace as Donald Trump and Benjamin Netanyahu meet](626a2f57-41d5-4ef2-82c0-37143eed2a3d.md) · *ft*
 - [Liechtenstein's zombie-trust apocalypse](af23d96b-0f09-4185-a7b1-60395da8c6ab.md) · *ft*
+- [Networking hots up in the yoga studio](9963c07a-7731-4ecf-9c33-186c792e26f4.md) · *ft*
 - [US contractors cut off by Doge given lifeline by private credit](aa3699fa-2923-4207-b244-89af94c46279.md) · *markets*
+- [Endling — the outbreak of war, a shattered Ukrainian reality . . . and snails](098676e2-245b-4620-8d5a-b9d0222d8920.md) · *ft*
+- [Algeria buffeted by winds of change in north Africa](f866bb2b-cda2-4073-b65b-8ba905f104a5.md) · *ft*
 - [Europe’s biggest port readies for potential war with Russia](0c42af06-2139-4848-a980-b90494794c98.md) · *ft*
 - [Can Paris’s banking elite withstand a New York onslaught?](48f5d46d-4014-4ebe-af00-7f94280a8b53.md) · *ft*
 - [Hot tickets: the rise of London’s day-festival scene](3d00d530-25fb-4b16-8b3d-67dca1aadf10.md) · *ft*
 - [Diary of a garden rescue: Bring on the enormous vegetables . . .](80357a52-eda4-4f8c-8655-7a5de04e6425.md) · *ft*
 - [The world’s best hotel gyms](e98ddb7c-baf0-4d4c-a3a6-b24ca1c4252e.md) · *ft*
 - [The surprising success story of British fibre broadband](4d25e026-d91d-4b86-9659-72142028df4e.md) · *ft*
+- [Shein files for Hong Kong IPO to pressure UK to save London listing](3750419f-5473-4c11-9fed-bb072c683d68.md) · *markets*
+- [Young people delay significant life events due to cash crunch](7879fd4d-8f9d-4ee0-afc6-a86bc030f24d.md) · *ft*
 - [ASML finds even monopolists get the blues](16afa928-f865-4334-8b1c-e889afe4f22c.md) · *lex*
 - [Gates open for affluent to invest in private credit](13b77258-0760-4aaf-99f2-ee1ccd98299d.md) · *markets*
+- [OpenAI clamps down on security after foreign spying threats](f896c4d9-bab7-40a2-9e67-4058093ce250.md) · *technology*
 - [UK investor visa would attract ‘criminals and spies’, campaigners warn](afd7e1ee-16ae-41cc-93cc-f4d931f1c80b.md) · *ft*
 - [US universities face $1bn revenue hit over foreign student fears](f151e901-ebd6-42c9-905d-5be82008c848.md) · *ft*
 - [Hong Kong shares of Chinese banks surge amid hunt for yield](27166b3d-b3be-4642-8182-08aaf063a4a1.md) · *equities*
 - [UK challenges more than 40 ‘shadow fleet’ ships a month in English Channel](f3fbc0ec-a1b8-4cc4-9f84-d4d4a80043e3.md) · *ft*
+- [EU to ringfence billions of farming subsidies](e8b26350-32e2-4396-9390-fe43a23777f4.md) · *ft*
 - [Why driverless vehicles just can’t quit humans](d5ccd04d-b91a-4dde-b84b-305d93618c1f.md) · *technology*
+- [EU pushes to fill Ukraine’s $19bn budget gap next year](70e5047c-43a8-43cd-bfeb-8cec9abef8b2.md) · *ft*
 - [Government urged to help private sector fund defence industry](19695ace-523f-4c3d-864f-0ee1f15f1f23.md) · *ft*
 - [UBS grants ‘goodwill payments’ to clients hit by Trump trading losses](c8816f71-112c-40f2-a11f-aacd3229c1aa.md) · *ft*
 - [China’s weaponisation of rare earths is a new kind of trade war](77eabb2b-e422-4863-86e1-1a6948ecf368.md) · *markets*
+- [Private equity abandons early recruiting after Jamie Dimon fightback](cca6a7f9-2319-4a57-b6e5-800e6f5aff6d.md) · *markets*
+- [Labour MPs hit out at party’s plans for Mitie-sponsored drinks soirée](70a9fed5-b7a9-4663-89fa-c43a5b79acd6.md) · *ft*
 - [BlackRock’s big bet on private assets](021ac18b-0b23-489f-83a2-cfe352bb3926.md) · *markets*
+- [Transcript: Liechtenstein’s zombie-trust apocalypse](fa8eb001-77f7-40a5-99c7-c97e62d6eb19.md) · *ft*
 - [China criticises manufacturers over price war as deflation fears mount](32600025-780e-40b9-a693-dce154ee3338.md) · *ft*
 - [Transcript: Trump’s tech bros — The enigma of Peter Thiel](b9ec78ec-084b-44fb-9a91-c6f00d499617.md) · *gillian-tett*
 - [FTAV’s further reading](8ab402bb-d95c-485c-9d32-7c84c5d335b5.md) · *alphaville*
 - [Von der Leyen bats away no-confidence vote but critics land punches](dc6423a3-30ea-424b-8c92-442f3545200f.md) · *ft*
 - [The markets just don’t believe Trump on tariffs](e7967944-f6c1-4929-bdf7-631e23470bdd.md) · *unhedged*
 - [Trump’s tech bros: The enigma of Peter Thiel](c97b192d-3fe0-42d5-a0db-e974af7d3606.md) · *technology*
+- [Labour’s taxes on wealthy are already doing more harm than good](0d4d3464-dba2-4342-b10f-f6ac9e004672.md) · *ft*
+- [Norman Tebbit dies aged 94](f01bd5f2-c0e2-4029-919d-8b1411aaa9bc.md) · *ft*
+- [Novartis wins approval for first malaria drug for newborns](71f07328-6414-4ddb-89bc-4ec700b7f839.md) · *ft*
+- [UK faces ‘daunting’ risks to public finances, OBR warns](650576d0-408d-4dca-a8e8-88915d52bdca.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](028708d7-df04-40d1-bdba-29a9bc69e38a.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](036871a9-e2f1-431c-a665-2eeae52d05fc.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](0d22eb24-859f-46f7-89ef-1d2605274f32.md) · *ft*
+- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](0f0aaf54-be5a-40e3-abdb-efde6efbab51.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](13a3b37f-f9ca-4c2b-a118-e655e0100214.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](182a8f26-66bc-4a41-a633-3c66d87f489f.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](1ea9b860-983b-4d2a-b060-3685b7c40e55.md) · *ft*
+- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](412c5cbc-461f-4e83-a2bf-1e6e1a747984.md) · *ft*
+- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](45324fcc-3f4c-4f54-adce-582432cceaf9.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](459a3582-0b4b-4b4d-ac79-6164d45491b0.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](4b2c0beb-8464-4139-a071-ec4a09c7cbf9.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](5878b137-c37f-40ed-a924-bc87ec5de51b.md) · *ft*
+- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](5b18c400-943b-4be7-9761-dead6fcd8a73.md) · *ft*
+- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](5b9a8a67-94d9-4211-9914-245aec64217a.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](5efa4297-3619-45ad-9087-1be882b2722b.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](6c03103a-00da-432c-a141-10dcf2c4cd25.md) · *ft*
+- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](743b93b4-a470-4b77-9441-4806de084ac8.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](7cf9f5d5-0e93-494d-ba06-f225ee6e5856.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](7f74d944-fe79-4d06-b3ed-5d9e4535332b.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](83755420-38ca-4738-83d0-bfa8c17e23f7.md) · *ft*
@@ -54,19 +81,29 @@
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](9dfc5648-3485-4bf8-884c-1c49dbbb06c4.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](b694ff12-84a3-45eb-b0e8-f7275bae9088.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](ba8007fd-2606-4c7e-8fc2-bd691b872d3b.md) · *ft*
+- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](cb9de8a1-531d-4001-9da7-e89fe03c23ab.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](cf64b5e9-f640-4e69-83d1-89ab9c0347f7.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](da0dea00-c58f-4f54-ab0c-9ffebfd82e77.md) · *ft*
+- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](dc0eec51-9435-4aec-9c75-3d591f5ae385.md) · *ft*
+- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](dd0f3164-cbdb-4339-adc5-53cb05e67523.md) · *ft*
+- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](e462456b-34e3-4ac3-afb7-e9c4bfeafb72.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](eaa4a08a-3e78-4854-8eb7-1178ae67ad77.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](ec864160-fe61-4f64-af4a-95325d8ff07d.md) · *ft*
 - [Monzo fined £21mn after high-risk clients gave addresses such as Buckingham Palace](d9587544-fb84-40c0-aab5-89a75670285f.md) · *markets*
 - [SpaceX, Blue Origin stand to gain from tax benefit in Trump bill](7f8f31c6-5f01-4e94-b6bc-a71b86882b82.md) · *ft*
 - [Steel-manning Jane Street’s Indian defence](961071df-cd2c-46c5-8449-c8aa097c35ef.md) · *alphaville*
 - [BP and Shell sign Libya deals as majors accelerate return after civil war](56e09209-5985-469c-a83a-6b49a3785128.md) · *markets*
+- [Resident doctors in England vote for strike action](1b136428-1a98-46b0-8d33-cd75e64a9229.md) · *ft*
+- [Japan business accuses Tokyo of ‘mistake’ in US trade talks strategy](7c57353b-dc6e-4e85-91f1-a463deb03b83.md) · *ft*
 - [My Mom Jayne TV review — documentary explores the person behind the Hollywood pin-up](05a2203f-31f5-4163-b12a-7afeaccb4dc9.md) · *ft*
 - [Can a $20bn refinery make Mexico’s energy ‘dream’ come true?](40c40115-6b16-404a-b863-118e47b88b22.md) · *markets*
 - [Post Office ‘maintained the fiction’ that Horizon IT system worked, inquiry finds](0695206e-60f8-4565-a46f-c7158639f61c.md) · *ft*
+- [Who should deliver the monetary message?](208229ec-5f28-4970-b5a8-94cd28abd3b5.md) · *ft*
 - [8 weird and wonderful things to love from JW Anderson’s relaunch](f8dc8913-419c-40c3-8346-a13aa4eaaedb.md) · *ft*
 - [Wall Street turns more bullish on US stocks despite Donald Trump’s tariff threats](6b0dd7d3-479d-4487-8ab4-2d33046f060d.md) · *equities*
+- [Brookfield set to take over 20% stake in Sizewell C](8b1461cd-2667-4937-aa53-82c0aeb15ddd.md) · *ft*
+- [BCG chief admits Gaza work was ‘reputationally very damaging’](6ddd81c2-6dc2-4d11-830b-631e08a43354.md) · *ft*
+- [Three men found guilty of Wagner-linked arson attack on London warehouse](0adfde4c-2fd6-4d10-b8ea-94ff3dd35b32.md) · *ft*
 - [Rishi Sunak joins Goldman Sachs as senior adviser](52260769-3ca0-4bdc-8d16-a94803f32a55.md) · *ft*
 - [Where have all the risk premia gone?](89fb657c-3829-4c32-b6ea-310d4f288b8e.md) · *alphaville*
 - [Inside Donald Trump’s latest tariff threats](ad7f8874-13e8-4e04-909c-f29759c3b1ba.md) · *ft*
@@ -80,16 +117,24 @@
 - [Psychiatric medication is in dire need of innovation](e9ec21e8-7bdc-4a47-9b5d-1c3a6e192df7.md) · *ft*
 - [Why gardening memoirs are a growing genre](d762708c-9d06-40e4-95f5-1f4cd2dac3fc.md) · *ft*
 - [How sporty sunglasses became super-smart](94c94e5c-6620-4141-a3ee-a91fbf1e02ba.md) · *ft*
+- [A breathtakingly racy La Calisto and a compellingly sung Louise at Aix-en-Provence Festival — review](6a8c8a59-be47-430f-8ca1-357888e4e55e.md) · *ft*
 - [Trump’s assault on American greatness](acf67954-61e8-473d-9119-8aaefd8bb8d4.md) · *martin-wolf*
 - [Trump administration looks to ban Chinese groups from buying US farmland](373e812a-ecb9-4656-a47e-eb7171c3ebda.md) · *ft*
 - [Macron urges Britain and France to move on from Brexit and work ‘side by side’](202d0333-29d2-409b-b2a4-690067d7aee6.md) · *ft*
 - [The Hong Kong stock market’s tentative revival](7e2492dd-c4ae-4905-ba6d-090de7ca8636.md) · *equities*
 - [What is on Rachel Reeves’ menu for raising UK taxes?](62abdc40-89cc-406b-ad1b-59df39a3de8f.md) · *ft*
+- [Superman film review — fun-ride with an appetite for ugly politics](f70b263a-76a9-44d1-aebd-76c0e3492591.md) · *ft*
+- [SpaceX heads to $400bn valuation in share sale](c4a7eb14-1f3e-4b14-8e04-abe52c317dd6.md) · *technology*
 - [Three surprises that might spook the markets](eeef761f-5fcc-47b3-acc2-65a0c22cbbfb.md) · *markets*
 - [Supreme Court allows Donald Trump’s plan for mass government lay-offs to proceed](e2f268f6-e3ac-47fc-94c7-16ee6e40d18a.md) · *ft*
 - [US state department tightens cyber security after Marco Rubio impersonation](7ef776e2-6c7e-45b7-9bb4-f019c483819c.md) · *technology*
+- [US copper prices rise to record high as Donald Trump threatens 50% tariff](1611e24e-f429-49c6-8c8f-5be12e35e257.md) · *markets*
 - [UniCredit doubles its equity stake in Commerzbank to 20%](82032ad6-5147-4022-8495-57d2d4934ee8.md) · *ft*
+- [FirstFT: Copper prices soar after Trump threatens 50% tariff](0169d120-6db3-466f-9c14-e997e790a344.md) · *martin-wolf*
 - [US space industry sounds alarm over budget cut to collision alert system](7832459f-50a4-4aa2-866a-3197e0e1cea9.md) · *technology*
 - [Apple names new chief operating officer](bb76f133-0e47-4aa3-a018-dfd6a22dea56.md) · *technology*
+- [FT Crossword: Number 18,102](22edfb2f-6f65-41d3-8932-bc5b172bb9b8.md) · *ft*
+- [Drop jury trials for some fraud and sexual crimes, official report recommends](c917423a-37a0-467f-8458-9de8433f0d91.md) · *ft*
 - [Why carmakers need to bring back buttons](b46311ba-a5a1-4754-8d40-eaae475f01eb.md) · *technology*
 - [Ditch snobbery about secondary listings to revive London, says CBI chair](738e2a03-7f1c-4f05-83dc-1b421976038f.md) · *equities*
+- [Elon Musk’s Grok AI chatbot praises Adolf Hitler on X](ea64824b-0272-4520-9bed-cd62d7623064.md) · *technology*

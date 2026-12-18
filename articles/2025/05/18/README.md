@@ -1,6 +1,6 @@
 # 2025-05-18
 
-46 articles · [May 2025](../README.md)
+48 articles · [May 2025](../README.md)
 
 - [Portugal blames France for delays to power links after Iberian blackout](cd606061-33cf-4a10-afde-a31e1c6f09ac.md) · *ft*
 - [US college graduates enter a ‘freezing’ labour market](87a393a2-0b5d-4a20-bee5-7f9484dbd870.md) · *ft*
@@ -26,7 +26,9 @@
 - [How to block the financial scammers on social media](93d29681-c242-4d0f-9789-41dbbebea906.md) · *ft-view*
 - [Will a rise in inflation derail BoE’s rate cut plans?](217094f4-e58c-4f51-b98a-a48dd838c526.md) · *ft*
 - [Why post-Brexit Britain will always remain a supplicant to Europe](614a8c20-6174-4cb6-ba4c-13c56d8135ef.md) · *ft*
+- [America’s sickness economy](352bb9d9-cbdf-43e5-bb84-1c75c6267d89.md) · *ft*
 - [Romania’s cliffhanger election draws huge turnout](58423544-6e99-4b63-a8f5-a1f0ce5f6189.md) · *ft*
+- [Merz tries to quell Meloni-Macron spat over Ukraine](1048cabf-05ba-48b0-9811-6e327a926c76.md) · *ft*
 - [Israel to allow ‘basic’ aid into Gaza as military expands operations](133cc248-47bb-4b6b-8f0e-a7b6fb7de79e.md) · *ft*
 - [Scott Bessent warns of maximum tariffs as US takes tougher line on trade talks](1a69dff7-6513-44f3-850d-5a19a18683f2.md) · *ft*
 - [The markets are declaring tariff victory too soon](9cc7d8b3-3506-469d-afe4-3871ea551d9b.md) · *ft*

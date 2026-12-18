@@ -1,16 +1,22 @@
 # 2025-06-07
 
-44 articles · [June 2025](../README.md)
+63 articles · [June 2025](../README.md)
 
 - [Senior Federal Reserve official puts ‘50-50’ odds on tariffs sparking sustained US inflation](c7ef4914-c4b2-4712-a4b6-7668086a7ea2.md) · *ft*
 - [Transcript of interview with Alberto Musalem](813f2850-1972-4f9f-afe1-3899bac4e7af.md) · *ft*
+- [Letter: Don’t neglect knock-on effects of boredom](14b5dffc-f31e-4af5-ab24-d0d785c07259.md) · *ft*
+- [Letter: Move up a rung, not out of the neighbourhood](a83c2133-828b-4a7c-bc43-d54a2687e099.md) · *ft*
+- [Letter: The joy of dashing off grammar lessons to Brits](d913aee9-2a46-4419-9fa6-4afda1f0579f.md) · *ft*
 - [Letter: Career waiters who had a lot on their plate](26094634-6cf5-4345-ac92-5df7c49d2f1c.md) · *ft*
 - [Letter: Rise of nationalism might be a flight of fancy](7342c4e6-3dc3-4ce2-aa05-13fd2551c962.md) · *ft*
 - [Letter: Where to shop around for more housing in towns](30d28a35-5cad-44f7-9e5b-779e6fcdda1b.md) · *ft*
 - [Letter: Polak was ahead of his time — and computers](e283b2ba-9b62-4625-846b-0de194aa8cfd.md) · *ft*
 - [Letter: A pedicure puts posh sandals on a better footing](39b459a0-7483-4558-918c-4e31e0b14c2d.md) · *ft*
+- [Letter: Poor people will subsidise the rich on solar panels](92c2a3b4-2be1-4ba7-bed3-c3bc3c5eeab8.md) · *ft*
+- [Letter: Motörhead’s Lemmy had The Ace up his sleeve](eda203da-6fc5-4a8c-b2de-47482ae6a282.md) · *ft*
 - [Letter: Architects must give more thought to disabled access](35f0027a-a255-4acd-aeea-26c4afb80209.md) · *ft*
 - [Letter: Creative solutions needed to safeguard royalties in age of AI](da8b1fc6-0ba7-4413-ae01-14e6e10adf61.md) · *ft*
+- [Trump’s big play to save steel production](41d955b7-4d82-4f6f-bde2-e1a1aa83a223.md) · *ft*
 - [Swamp Notes: Trump’s big play to save steel production](430f22c2-9622-428c-b562-6d64a3b1e079.md) · *ft*
 - [The life-changing magic of non-‘foodie’ cities](de2cb784-0afa-4343-a606-b0e8e91b76d3.md) · *ft*
 - [Sarah Kane’s plays are hugely influential — so why are they rarely staged?](cb7f87eb-3b7f-49e5-94ea-167316bc219a.md) · *ft*
@@ -22,21 +28,31 @@
 - [Breakfast in bath — yes or eurgh?](32a0dc6d-be52-4adb-b34f-611fd08959f4.md) · *ft*
 - [The rich, the ultra-rich and America’s shifting political landscape](b57731c0-ee5a-4c38-833e-b0de2c3730fe.md) · *ft*
 - [Investors in UK defence stocks are aiming too low](368f2e47-9f1b-400f-a5ce-183a3313a601.md) · *equities*
+- [Solar group OCI doubles down on US despite Donald Trump’s war on clean energy](e618a7e3-6388-42f9-beb8-c32599f7239d.md) · *ft*
 - [Art-house or porn? London’s Barbican showcases gay film pioneer Peter De Rome](f981686e-f675-468d-b1df-659b88e69ed2.md) · *ft*
+- [Be wary of new equity loan scheme to boost UK housing market](c4b8295b-1b09-4af7-a249-e52eba6cca6c.md) · *ft*
+- [The importance of marking life’s milestones](ec1e06dd-bdf7-43f9-8c97-dac13a408bd4.md) · *ft*
+- [Gadabout Season album review — Brandee Younger moves jazz harp into the mainstream](d52de674-b4f2-4fc4-8fd7-7722b233106c.md) · *ft*
 - [Donald Trump’s go-it-alone trade doctrine shakes Paris summit](03c86b1c-5563-4879-a9ab-78a576f9f474.md) · *ft*
+- [Insta of the 1840s](5772fa29-e016-4303-a6ac-48b3653460bf.md) · *ft*
 - [Jonathan Anderson, Dior’s playful new creative director](9cb5c74b-9531-426e-872d-b8b0c428431e.md) · *ft*
 - [The Beirut blast tore through an Artemisia Gentileschi masterpiece — now it’s back from the ruins](11736a02-ca8f-4f17-8546-a30419ffcbd3.md) · *ft*
 - [The trend strengthening the hand of big credit houses](b5693e95-3a89-4df0-a1f8-ad3e70338458.md) · *markets*
 - [BT’s Openreach threatens to block new TalkTalk customers over unpaid bills](00df6297-07f4-40cb-8fcc-c1b690fe2d0d.md) · *ft*
 - [Living longer — the ‘fundamental financial challenge’](224275c3-b550-47e9-ae30-47668a00836a.md) · *ft*
 - [Orchestre de Paris, Berlioz: Symphonie fantastique album review — dreamlike musical pictures](919fbb9d-8810-43b5-ba52-2adb45848ebf.md) · *ft*
+- [Passengers flying cattle class need caviar too](e69c7796-2c6f-41b0-af7e-722178c0a809.md) · *ft*
+- [House & Home Sunshine & Waterside Living Special](802b144f-1e58-47b7-b615-0d3810a798c5.md) · *ft*
+- [William F Buckley and the revolution that wasn’t](ccc1dc8e-ca02-4e1e-bd6d-3e9ebf5da3d3.md) · *ft*
 - [Chardonnay is the world’s most changed wine](f226ff2f-4acf-4b62-a984-1fc0ddec296e.md) · *ft*
+- [Wish you weren’t here? Why people of all ages want to leave the UK](c30f2603-d92c-48c1-be71-53fd340ed836.md) · *ft*
 - [The new wave of English seaside hotels](9d3ed4ea-49d9-4362-b624-526e3019bf74.md) · *ft*
 - [Motorway icon turned buffet titan — Jay Rayner reviews the Royal Nawaab Pyramid](42464696-4907-4758-867b-6126662b4505.md) · *ft*
 - [UK special investigations team doubles tax haul in crackdown on the rich](2b23f42d-0d62-4f11-b4d7-251b7a8252a8.md) · *ft*
 - [No one cares about numbers anymore — go figure](5d6fa91d-4fa8-40d4-a5dd-42d8ae3e17f9.md) · *ft*
 - [Wise’s wake-up call for London](4d627b3f-1f2c-4fcc-ac53-98b6776c695b.md) · *markets* (equities)
 - [Family ties: Sudan through the eyes of a photographer and textile merchant](f1002037-193b-42ee-b441-b387304ef52b.md) · *ft*
+- [Cyber crime is surging. Will AI make it worse?](d3119d3f-97bd-4ff4-905d-b471a8828beb.md) · *technology*
 - [Transcript: Trump’s big play to save steel production](932134ba-1b2c-458b-aa49-560ba64d8cac.md) · *ft*
 - [How the ’90s shaped Donald Trump’s politics of national despair](43b80c45-68e3-48dc-8f06-6bb6a4d6b876.md) · *ft*
 - [How the NBA’s minnows rose to the top](ca3bc2f9-99ab-4676-8675-647b6291511a.md) · *ft*
@@ -46,3 +62,6 @@
 - [Republicans dismiss threat to Trump’s tax bill from Elon Musk](9e2d18cb-7458-4ce2-a77d-0b97e152b724.md) · *ft*
 - [European small-caps outshine US rivals as investors bet on growth revival](8273651e-f029-4e3f-9386-99891e198aa9.md) · *equities*
 - [Defined benefit pension reform will spur limited UK investment, officials warn](6e82da16-a914-4e25-8fb7-25f1f8790b5c.md) · *markets*
+- [Private equity firms overhaul exit strategies as IPO market slams shut](74ad08d8-53cb-4050-af6f-7b95c19a001d.md) · *markets*
+- [Former Reform UK chair returns in new role 48 hours after resigning](bfa0b105-d984-4752-8266-52c1438a27fd.md) · *ft*
+- [Sunday Number 96: US Puzzle](03a8b818-9ca7-4716-997e-5207b9a6b848.md) · *ft*

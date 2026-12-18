@@ -1,14 +1,69 @@
 # 2025-08-27
 
-10 articles · [August 2025](../README.md)
+65 articles · [August 2025](../README.md)
 
+- [Trump moves to fire Lisa Cook](0484b31e-e52a-45dc-b3b1-e6cc2b29f9a1.md) · *ft*
+- [Chinese AI chipmaker Cambricon posts record profit as Beijing pushes pivot from Nvidia](6f1d0cdb-adc6-4ac5-8ff1-19a0017bb963.md) · *technology*
+- [Transcript: The risk of firing a central bank governor](b0a85027-2638-4e63-8f24-a0af56becf03.md) · *ft*
+- [Unhedged: The Fed under attack](5c4c6b98-38bc-4c06-8537-0b020e2becc2.md) · *ft*
+- [Coming soon: Will AI ruin music?](7ff6dc88-bdcd-4835-b266-60fdb91464d2.md) · *technology*
+- [The risk of firing a central bank governor](b39e32f1-fb0d-467a-9be2-654d1d43c1d8.md) · *ft*
+- [You need a prenup, even if it’s uncomfortable to talk about](389fab5f-82e8-4a06-9ef2-fd71419dd887.md) · *ft*
+- [AstraZeneca bounces back from scandal in China](0bc30914-b839-4ce8-9fcd-97b5ad2a598d.md) · *ft*
+- [Whitehall hands out AI contracts worth £573mn in efficiency push](70559d0c-5fb7-472e-b7c5-3735c6ba2da7.md) · *technology*
+- [Why India’s contemporary designers are going global](23e9a8a5-d22a-45b9-affa-68a0a6ae66c7.md) · *ft*
+- [General Catalyst’s Hemant Taneja: AI investors are navigating ‘peak ambiguity’](2757870b-dbbf-4603-9fc3-7ccd03ffc8da.md) · *technology*
+- [The Last Titans: Churchill and de Gaulle — the best of enemies](3a97cebd-cb1a-45ef-ae5f-dc6cba75acba.md) · *ft*
+- [After the shock of war, Iranians yearn for change](bf5fe305-408c-4bd8-a585-de3a6ffb3a02.md) · *ft*
+- [Business school teaching case study: can Thyssenkrupp reinvent itself as a leaner, greener group?](8ce0fd0f-3dec-49c3-b621-786cfebeb44f.md) · *ft*
+- [CRH’s Ukraine cement expansion sparks unease](10d8f74d-0b64-4b92-81cd-952492c77150.md) · *ft*
+- [Herdling is a gentle game of patience and beauty — review](3fa913e5-6fdb-42e5-ab7c-abd2c22a6934.md) · *ft*
+- [Is the UK’s giant new nuclear power station ‘unbuildable’?](ee89bce2-a3e9-48ed-82eb-85916eb24777.md) · *ft*
+- [Openreach says UK fibre rollout at risk from curbs on its dominance](0c8b33eb-06e4-4423-a997-9eac2613e250.md) · *ft*
+- [UK National Wealth Fund boosts investment in ‘volatile’ battery storage sector](8f73b353-f111-425d-aa5c-87d2e6082681.md) · *ft*
+- [Apollo extends £40mn in racehorse-backed debt to football super-agent](3eac84ab-ae6e-4fdd-b55f-965f0e334f50.md) · *markets*
 - [Private equity finds new way to deal with its deadline crisis](58e95295-c1c3-4376-9055-90bd98b8838d.md) · *lex*
+- [Viola’s Room, The Shed review — a labyrinthine fairytale from Punchdrunk](51f49341-a1aa-444f-8645-6738b70a5259.md) · *ft*
+- [McCartney- and Zuckerberg-backed Yoto doubles sales of screen-free kids’ speakers](fbd8dbbc-3b47-45d6-a380-1e973c61d903.md) · *technology*
+- [Recipe: So long ratatouille, hello caponata](6b53a1f3-b456-4eeb-aef2-b08e5b7fec4a.md) · *ft*
+- [Hot property: five homes for cyclists in Europe](1931c943-7ded-4f9b-b7ad-bae24e611cdb.md) · *ft*
 - [New York’s office revival doesn’t quite reach the top floor](3015993f-7c6a-4283-8868-a6d49d8f7511.md) · *lex*
+- [How to make the flamboyant suiting trend work for you](a13db826-973c-42f5-b323-bb1a0d930306.md) · *ft*
+- [How carbon offsets for air passengers belly flopped](bd26594f-22eb-485c-9380-efb74a10e8bf.md) · *ft*
+- [UK conciliation body Acas looks to AI to help settle workplace disputes](7d9809e4-3400-4941-9542-9af211d09c23.md) · *technology*
+- [Microsoft talks set to push OpenAI’s restructure into next year](b81d5fb6-26e9-417a-a0cc-6b6689b70c98.md) · *technology*
+- [EU moves to shield aluminium from Trump tariff blow](29cc0af7-3626-432f-bebf-1877f181c1c0.md) · *markets*
 - [Japan’s ‘ninja stealth rally’ draws in global investors](029b78b7-094a-4543-a9b9-e64bd4fb7e87.md) · *equities*
+- [US tariffs on India hit 50% as Donald Trump-Narendra Modi ties sour](bc3a60cf-c039-4b5f-bbbe-97f22e8a9edd.md) · *ft*
+- [Pentagon unit steps up tech ties with allies to counter China](1e713b6b-ebcd-4ad9-a2cd-b4e43182b2cb.md) · *technology*
+- [Letter: Angel investors’ motives include virtuous reasons](4a509b36-4192-411c-b70c-faaa28b1bd14.md) · *ft*
 - [FTAV’s further reading](a46f5104-1a00-478c-a15f-54397fbb3674.md) · *alphaville*
+- [Letter: Trees help cool hot cities and address root causes](fd54e1d8-9759-4d86-83de-7d224d944ea4.md) · *ft*
+- [Correction: Earl of Devon’s vote](710073ad-52d8-4887-9a9f-1964891fc2d2.md) · *ft*
+- [Labour can’t turn voters against Nigel Farage if it doesn’t attack him](60e519cd-162b-45af-b2c5-dfd2d29c41d5.md) · *ft*
+- [Mike Ashley’s Frasers Group bets on mini golf and trampolining](63513c3c-87e9-4579-80c0-88fd60c98d31.md) · *ft*
+- [China seeks to triple output of AI chips in race with the US](64caeab8-a326-4626-98fb-e1bf665827d3.md) · *technology*
+- [UK long-term borrowing costs near highest level since 1998](f02cd127-be4a-4de3-a5ad-eb8c01dc7e71.md) · *markets*
+- [Surging US electricity prices put Trump pledge in jeopardy](689243af-865f-4330-a9bb-ce7a9a114f40.md) · *markets*
+- [Five great ultra-slim gadgets](2fe7d193-e9cb-4399-8f69-cd41652a0ad1.md) · *technology*
+- [Bridge: good technique and feel for defender’s actions result in excellent play](ffd7231b-4085-4080-ab04-f7b27e42ee7c.md) · *ft*
 - [How did those ultra-short-term FX calls pan out?](dc6b9d5b-3c15-4a85-ac41-02a881f5778c.md) · *alphaville*
+- [Climate banking group pauses activities amid rising political pressure](5bba361e-aae4-4d1e-b077-eebb340ede81.md) · *ft*
+- [Birth rate falls to record low in England and Wales](69a26b33-ea12-41cd-beaf-0213bebe5527.md) · *ft*
 - [The next stage of the Fed takeover](ca65e559-fe04-4ce5-96ad-383197e9d7bd.md) · *alphaville*
+- [How to reform a school and other lessons for would-be ministers](2c325a3f-a563-4f87-9928-091153f1f896.md) · *ft*
+- [Reform UK retreats on plan to deport women and children](4b2c0481-d3ef-40a7-bbb7-347fadfe402e.md) · *ft*
+- [Winning elections is the only curb against strongmen](8ccb051e-6637-4bc3-991a-5c768df03dd5.md) · *ft*
+- [Q&A: How to land your next job — you asked, we answered](6ba73995-14ec-4ad1-9b03-78f81e5ef517.md) · *ft*
 - [FTSE 250 outcast Asos falls out of fashion in more ways than one](79da4bef-6003-4f88-a72e-dc1265cf2358.md) · *lex*
 - [Strategy’s sagging bitcoin strategy](c38c9045-0085-4cad-be3a-afc9dd8068fb.md) · *alphaville*
+- [Trump’s attack on the Fed threatens US credibility](d2eab80f-1314-41f1-8c1e-5fc3bbfb1e43.md) · *ft*
 - [The White House’s flawed foray into chipmaking](f1a18faf-2299-4bdf-a115-54d6acf27dfd.md) · *ft-view*
+- [The era of the extra-luxe boxer short](acb46af6-cbf3-4784-8660-d6d4c42cef1a.md) · *ft*
+- [Juniper Blood review — Mike Bartlett tackles the climate crisis with a patchy new drama](9a8b2528-a5a5-4ec9-89dd-81173cb8361f.md) · *ft*
+- [Ex-central banker set to chair fintech N26 in leadership shake-up](d1101a25-597f-423e-b898-dc2958840323.md) · *markets*
+- [Donald Trump holds White House talks on postwar plan for Gaza](ccc37a28-9165-440d-a44b-8f2d4f0d7c68.md) · *ft*
 - [AT&T’s return to dealmaking looks like the right call](906e8af9-0374-4965-88fe-baccc3aaa20b.md) · *lex*
+- [Nvidia growth outlook hit by China uncertainty](5286cc04-276d-46b2-b647-60108a58db7e.md) · *technology*
+- [FirstFT: Nvidia posts strong results despite China uncertainty](23a736c2-92e4-412f-a2c6-afebd6461a5c.md) · *ft*
+- [FT Crossword: Number 18,146](750b5d3b-3955-4c19-8a36-7b53ea2c56c2.md) · *ft*

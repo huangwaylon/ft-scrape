@@ -1,44 +1,154 @@
 # 2025-07-31
 
-40 articles · [July 2025](../README.md)
+150 articles · [July 2025](../README.md)
 
+- [Letter: How to mitigate future financial meltdowns](eca13a22-7a60-41a0-b937-75e43a7ef1c8.md) · *ft*
+- [Tech investors should beware the ‘Field of Dreams’ fallacy](50dcf187-4056-432b-8cde-cd296d6996cc.md) · *lex* (technology)
+- [Letter: Another infamous sellout?](e62b0453-0059-43ef-a38b-9268a450d371.md) · *ft*
 - [Letter: Diplomatic doggerel](157ae72a-349b-4f25-9eea-65bae4365662.md) · *ft*
 - [Letter: Other countries should follow America’s stablecoins lead](a9182430-b1d6-41c9-8125-19dd9917ce50.md) · *ft*
+- [Teenagers expected to flout Online Safety Act](0f3bba01-4171-4cc7-bb83-6b86ddf495a1.md) · *ft*
+- [Transcript: Can Israel translate power into peace?](0932f415-9b2d-4047-a9e5-1b1020216c39.md) · *ft*
+- [Can Israel translate power into peace?](34c79053-9086-482e-bdeb-fef1e4d0976f.md) · *ft*
 - [Making sense of a wonky GDP reading](e3ada064-948a-4d3c-a179-dc0ba98f8e49.md) · *ft*
+- [Lisa Yuskavage’s art has the power to disturb. Is that enough?](f63a13e7-758a-4732-90ee-2f04c1ac2a96.md) · *ft*
+- [The Girl in the Middle — the untold story of a Native American female](3b625625-a50f-434c-9375-871e84846857.md) · *ft*
+- [The US must return to its roots as a nation of doers](381d5939-9b79-4e63-b67d-662c92b350e9.md) · *markets*
+- [Saudi stock market slide signals doubts over kingdom’s diversification plans](868faac1-0fc4-4d74-8095-a5052de17f8d.md) · *markets*
+- [Who really wins when people move to Mexico City?](61f85694-084b-4043-9683-91d576bfae8b.md) · *ft*
+- [My favourite holiday photo – artists and designers share their snaps](dc4625d9-4d82-4992-8ccd-729bc16ad66a.md) · *ft*
 - [Ireland awakens to the risk of relying on US investment](ccb02ecf-50e0-4b88-8573-9d0bde324b65.md) · *ft*
+- [Legal sector disrupters hone generative AI response](46ebecc4-fa71-4419-98f6-a3edc09f7b4d.md) · *technology*
+- [‘I could make that’: the children upcycling old clothes — and rejecting fast fashion](021f36fe-f4a5-4698-8c7a-2f97a18f1bc1.md) · *ft*
+- [Reasons for caution amid America’s triumphant market surge](a946bccd-2c40-4dc5-a0ef-d77593bdeeb6.md) · *markets* (equities)
+- [Holy Cowes: why the Isle of Wight is leading the way in nautical style](157d7203-aa8d-4f3d-9ece-2204c63982b9.md) · *ft*
 - [China has done HSBC a backhanded favour](d80e12de-05ec-4077-90a3-ea089decf7e3.md) · *lex*
+- [US must agree compensation before nuclear talks, Iran’s foreign minister says](4acff03a-f7d1-4e6b-98d5-c2667684dc31.md) · *ft*
+- [Why can’t I stop cleaning fake dirt off fake objects?](0500c323-3719-4bd5-86d1-a5a0de278dfc.md) · *technology*
+- [Europe’s summer of humiliation](698517e6-9955-4ae9-9a9f-b91202157571.md) · *ft*
+- [BC Partners battles escalating rebellion at key portfolio company](0c6cbb27-48e8-40b9-818e-13a4854abc9b.md) · *markets*
 - [What is the point of owning a mansion in Mayfair?](e4e4b532-0a21-4b62-81e7-080431acb747.md) · *ft*
+- [Trump blesses a new media mogul](aec71de1-a4e1-481a-8702-700c6ed40fac.md) · *ft*
+- [Transcript: Making sense of a wonky GDP reading](83bc869a-8b84-45af-9ba2-aeb2b5367e9b.md) · *ft*
+- [US trading partners rush to sign deals before Donald Trump’s tariffs hit](9affdfec-2b2d-4cea-a97d-27910972d9a6.md) · *ft*
+- [Bank of Japan governor says US tariff deal a ‘big step forward’](f4ae3922-f708-4a58-82a6-a1745842e072.md) · *ft*
 - [FTAV’s further reading](bb3d946f-07d0-41fe-8e6f-45d56168fe17.md) · *alphaville*
 - [The FOMC and the luxury of dissent](d94e5384-9eba-48b7-99c1-401cc2079148.md) · *unhedged*
 - [Demand for gold remains buoyant despite record high prices, says WGC](6449e34c-2dba-4b44-b5c9-6c916696cf39.md) · *markets*
+- [China summons Nvidia over ‘serious security issues’ with chips](e4904e6f-bf0d-4566-b3c9-b52e70a44979.md) · *technology*
+- [Russia intensifies attacks on Ukraine despite Donald Trump’s ultimatum](ccdf0582-da92-48cf-9994-890aac1bcfc8.md) · *ft*
+- [Big companies must disclose if they pay suppliers late, under UK overhaul](de7b3471-1fc0-4ea2-b907-439800340f9d.md) · *ft*
+- [Shell held off trading oil price spikes during Israel-Iran war, says CEO](a1504633-f1a3-42df-a4cc-adefcb4b1575.md) · *markets*
+- [Donald Trump slams India and Russia as ‘dead economies’ after tariff stand-off](390be64a-1527-4f71-a322-59af41133914.md) · *ft*
 - [Brookfield strikes £2.4bn deal to buy London-listed insurer Just Group](f460364a-1c87-4b93-8a02-ea76640a607d.md) · *ft*
+- [Rolls-Royce shares hit record high over strong demand for its engines](c9837c85-002a-4db4-a566-40c95f154ac9.md) · *ft*
 - [South Korea’s chip push and dark days for Japan Display](ceadb6ac-970a-4cac-8ca5-b4ce341be0f6.md) · *technology*
+- [Next scores sales bump after M&S cyber woes](2ee5490a-3b7b-41c9-979a-92746ccd09f5.md) · *ft*
+- [Bank of Japan holds rates and revises inflation forecasts higher](5d771532-9a6b-4173-8e8e-f3ef30c884b3.md) · *ft*
 - [A stale, taxing take on M&S’s viral strawberry ‘sando’](2baeefcc-aa1d-419e-beb3-c5c1f0326d09.md) · *alphaville*
+- [Unilever’s ice cream sales rise ahead of €15bn spin-off](e64460c9-3407-4ddf-af27-9eb9e8ab2255.md) · *ft*
 - [UK flight outage an ‘isolated’ event, transport secretary says](d39d8f3f-a250-4f26-9ef1-58f44a03f068.md) · *ft*
 - [St James’s Place shrinks customer compensation pot and will buy back shares](1d0a47af-c337-42ba-b429-f52fe943b38d.md) · *markets*
+- [Influencers matter as politicians move to meet voters online](c3506ced-d0b4-4209-a872-fa5bd4bd5af1.md) · *technology*
+- [De Beers sale is preferred option amid Botswana takeover fears, Anglo chief says](4d30b05c-6346-4372-938b-77637b7cd088.md) · *markets*
+- [Schroders’ founding family has no intention to sell, says CEO](dee531bb-42a7-4750-8f1a-35c5d483f8ec.md) · *ft*
 - [Australia intelligence chief says spies targeting rare earths and Aukus](c02990c0-c8a3-4efb-854b-8fbc02365ed2.md) · *technology*
+- [BMW says industry reaction to Trump tariffs is ‘way exaggerated’](1130e78b-06f9-479b-8113-12ea26083670.md) · *ft*
+- [Lithuanian PM resigns after scrutiny of family business deals](f064ed30-64e6-465a-b647-6c8e5564daca.md) · *ft*
 - [Thematic ETFs disappoint as market suffers from hype](930f0025-c1c8-4eff-8629-bed699737a2a.md) · *equities*
+- [The heroes who made me](9a47a492-fd5e-485d-8366-256769801303.md) · *ft*
+- [Chevron prepares for US oil supermajor battle with Exxon](04cae475-bf71-4145-8595-8eeac871556c.md) · *markets*
 - [Microsoft’s software rules harming cloud competitors, CMA panel says](364036c5-524c-40ed-a9ad-cd2c969c211f.md) · *technology*
 - [Ukraine restores independence of anti-corruption agencies](0289c26c-ce11-48d3-9dd3-3bb9a857fa05.md) · *ft*
 - [Microsoft hits $4tn market value as tech stocks rise to new highs](884cb7a1-7bf6-4726-a91b-c0a14fcc1edf.md) · *equities*
+- [The best case for Starmer’s ill-starred Palestine gambit](d54de9ff-ed52-4ca0-bd84-962ddaf29a83.md) · *ft*
+- [US tariffs on EU wine and spirits set at 15% from August 1, says Brussels](34c8c907-8999-4088-8356-d4d70a43de58.md) · *ft*
+- [As measles spreads, old vaccination canards do too](0307209c-0188-41fd-90b1-f00279f96135.md) · *ft*
+- [Vera, or Faith by Gary Shteyngart — childlike bemusement](36bbcb16-1d08-43ed-8bf6-28d5aa1d08ed.md) · *ft*
+- [US energy storage industry faces a Trump ‘policy shock’](5a652604-5786-4de0-a586-d69c7554035b.md) · *markets*
+- [Forcing pension funds to buy UK stocks is ‘unnecessary’, says LSEG chief](7f17ce75-0ab9-4109-83de-ac043eb7fc81.md) · *markets* (equities)
+- [Blue Owl chief warns of manic market for second-hand private equity stakes](f964652f-c04b-4828-b325-415c81e589e1.md) · *markets*
+- [Saks creditors suffer as high debt and slowing sales weigh on finances](4b3713e0-624e-4dba-be84-ad2c5aef1f0b.md) · *markets*
 - [UK inheritance tax captures record £6.7bn in 2022-23](6ae3cd28-b56b-4cd2-b4da-4c889e223f28.md) · *ft*
+- [2000 Meters to Andriivka film review — stark Ukraine reportage from Oscar-winning director](4e5d4894-afe4-4025-8fd8-cce297f4bf6b.md) · *ft*
 - [Will the last SEC minority commissioner please turn off the lights on the way out?](6e933a25-555d-4eda-aec9-91c2e392113f.md) · *alphaville*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](023c70b3-d862-433d-8f57-399a04d98bcc.md) · *ft*
 - [Trump trade as it happened: Global markets take US tariffs in their stride](0a4eabfd-604e-42d1-ba92-44813e79ddba.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](0a84e3d8-a8c4-4cda-a0a4-9ea29132f011.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](1299b129-fcb0-4a69-835b-ae3409893ccf.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](244f15a4-4b21-47df-bb95-069c59b3423e.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](264052e2-528b-42c1-8208-0fce78fc4c17.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](27c349c0-4fcb-4634-b7f4-e608a405dcd4.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](2b24b945-c8df-4b72-8001-b4f3446c425f.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](2e0ac33b-8ebd-478c-8c65-c2f31e53bd68.md) · *ft*
 - [Trump trade as it happened: Global markets take US tariffs in their stride](3d98e487-3b61-4aca-ad3f-391a93af0c3c.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](48d21ca5-f2bb-4d83-8b53-b0ff7ec48e00.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](4a32bf6c-67f5-4cea-9d6b-9cca5918e5bd.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](4cb93ed4-e212-4fa0-a454-e9462eda5aeb.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](4ff6148f-2d27-4e1c-9ba7-3b9ffe7dd9cd.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](560a6e98-2615-4015-ac56-47e02a0ca76b.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](569c7b24-d2f2-45f0-83a0-18bd7b89f3b1.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](57c7a2b3-a4da-4bb4-9c55-eb50bc01d67d.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](5a8b48ca-546b-43cf-ae3f-73f806e02ea9.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](65ab293d-9e76-4563-b524-14409199c956.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](6d65f7c1-541c-4e52-8556-19e647760579.md) · *ft*
 - [Trump trade as it happened: Global markets take US tariffs in their stride](7422bb61-2787-4293-b8a3-468daf8a1aa6.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](78afdce1-ccb9-4922-90c5-b9f93221a1c1.md) · *ft*
 - [Trump trade as it happened: Global markets take US tariffs in their stride](78eb1f74-2a76-44cb-9116-b9988dabc5e9.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](79676d9a-80bf-45b7-afca-c0832efe3518.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](83408fb3-cabc-4354-9981-000b878bb883.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](89737b34-5150-49c6-8f34-2d27bd8bc0eb.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](93a569af-9dc6-4b04-a49c-a6bc6934e328.md) · *ft*
 - [Trump trade as it happened: Global markets take US tariffs in their stride](9913485d-c4d2-4d65-8796-d8a064a75820.md) · *ft*
 - [Trump trade as it happened: Global markets take US tariffs in their stride](a363ef4d-ee04-4dbf-bcc4-1ee9d3bde474.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](a71b6b19-8172-4d55-b76f-ad5d2cf770d9.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](ab455634-48c6-4ca5-90c8-69b001b2d5be.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](b769cdd8-94a4-4ccc-8a56-e4f803301643.md) · *ft*
 - [Trump trade as it happened: Global markets take US tariffs in their stride](b7d5d26d-79b7-4315-a24b-8dafe8b75e65.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](ba6fc4f9-0406-4528-af1d-cde737fd9068.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](be3ac299-46a3-4362-a725-bb3d8128ddc9.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](c600f017-72a0-4354-ab8d-d749fbb19954.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](c8041f9a-25a7-41f1-a661-5ab66175820d.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](ce180ea2-0ce1-4fd9-9d8d-8bfed14abb10.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](cfcd430b-e91d-435b-afa5-4f2d05d7fca5.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](d7408640-36ca-4525-9f93-04421111ffc6.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](e73e4a1f-7e93-4648-b1d9-6b969797b70b.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](ec081779-7019-4781-8df5-402880be642e.md) · *ft*
 - [Trump trade as it happened: Global markets take US tariffs in their stride](effaeebd-a52e-49c7-866e-36d184617ce0.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](f69fdbc8-6ee8-4fdf-9604-d71a00b28462.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](f9ac401d-7e02-4ee9-95fd-840131d8829a.md) · *ft*
+- [Ofcom cracks down on non-compliant porn sites under Online Safety Act](a8ba7562-99b5-4639-8919-d64b9441715c.md) · *technology*
+- [Federal Reserve defies Donald Trump on interest rates](e2c2f65c-7bcb-4541-87b6-57a02380e8a7.md) · *ft*
+- [Nurses in England reject 3.6% pay rise](3787c799-54a3-426b-9d74-4d07d6576ba4.md) · *ft*
+- [Trump envoy Steve Witkoff meets Benjamin Netanyahu in Israel](6e713009-115c-4ad2-b5f4-2a153f39c908.md) · *ft*
 - [US PCE inflation continues rising in line with Fed expectations](063a14a1-0b06-4d0f-9d9d-eeb8d481624a.md) · *ft*
 - [Brazil vows to defend supreme court against Donald Trump’s onslaught](e31b6693-2849-49d1-84cb-912a8ba11b5c.md) · *ft*
+- [NHS supplier NRS Healthcare on verge of collapse](edaa02cc-0f22-4351-b311-416641e17019.md) · *ft*
+- [UK’s largest offshore wind farm receives approval](27511ff6-e7e2-4ce4-8e0e-34aad2599c81.md) · *ft*
 - [Pakistan court sentences 108 opposition figures to 10 years in prison](d4fb35e0-7ea6-4f7c-afb3-de2c848a12af.md) · *ft*
 - [Academic freedom in America is in danger](73c3594c-f5bb-4377-bf8c-5107206c47ca.md) · *ft*
+- [Western nations warn of growing threat from Iranian intelligence](60efaa9f-4c6b-4e70-98a6-70a85e87d25a.md) · *ft*
 - [Happy Gilmore 2 film review — Adam Sandler’s foul-mouthed underdog is back](a861b8ec-a983-4522-b2e0-7f06a9cf1506.md) · *ft*
+- [Late Shift film review — unnerving slice of a nurse’s working life](01ebcc75-f2b6-4ab7-bb50-b39a26f70411.md) · *ft*
+- [The Naked Gun — Liam Neeson is a worthy successor to Leslie Nielsen in expert dumb comedy](da5f033e-867d-43f4-a24e-a715ba60faba.md) · *ft*
+- [Captives and Companions — a powerful story of slavery in the Islamic world](3e28ade5-7081-4d24-909c-bef8c256c4b8.md) · *ft*
 - [A booming university and revived defence industry puts Plymouth back on the map](4f7c795d-020c-420a-8ddb-032dc4127f99.md) · *ft*
+- [Planning reforms threaten the guardians of Arcadia](736807bc-f6ee-4538-8d59-193edf12e6d9.md) · *ft*
 - [The risk of letting AI do your thinking](1f731d9f-5534-4435-b440-e1ded13202a8.md) · *ft-view*
 - [Private capital giants are on the prowl for UK insurers](328d2eb8-03dc-430f-a05f-eb9eb9a3ba06.md) · *lex*
+- [Activist investor pushes Viasat to split broadband and defence units](9788f72e-e852-40f2-9ff4-783b00b2e820.md) · *technology*
 - [Jaguar Land Rover chief behind rebrand to retire](1c2e86b8-4659-4125-88bc-e055dbcccb89.md) · *ft*
+- [FT quiz: the week in news](b5dd20dc-0450-4054-a2cc-bc3556e3b6bd.md) · *ft*
+- [Trump demands drug companies lower prices before end of September](5e935b63-5a58-4feb-859b-e50cbfddc194.md) · *ft*
+- [The vexed road to recognition of a Palestinian state](24fcd0ff-f86d-4f38-9e80-3b7c14a20483.md) · *ft*
 - [The Little Railroad Merger That Could](41df2bbc-6ac7-4cd6-9255-248c70b259b0.md) · *ft*
+- [Half-days, free ice cream and more WFH as companies revive August perks](13d5b279-2f1f-4d27-a81d-6d65351da628.md) · *ft*
+- [Amazon stock knocked as AI spending weighs on profits growth](1efdf911-45f1-4236-9213-d9adcdf2c6c7.md) · *technology*
+- [Apple posts strong earnings but tariff fears spook investors](12ac8b9a-9e77-431e-8b4b-9b19eb24d7b3.md) · *technology*
+- [Donald Trump plans to build $200mn White House ballroom](e35092ed-e62d-4c3b-90dc-aa5599db695f.md) · *ft*
+- [School geography class: UK picks Teesworks site for AI data centre](263418fa-7c86-4f6f-ad8e-3be4c3fff12c.md) · *ft*
+- [FirstFT: Trump hits dozens of countries with tariffs](03046e3b-da68-47ce-a5ae-50e570c393d8.md) · *gillian-tett*
+- [FT Crossword: Number 18,122](98694d25-dac2-4040-af65-464d6e060392.md) · *ft*
+- [Heathrow ‘ready to start mobilising’ as it unveils £49bn expansion plan](20a6f6bf-ed6d-4bb4-b6d8-09b33cf04be2.md) · *ft*
+- [Business chiefs more gloomy on UK economy than any time since 2016](38d3fad2-e168-4f04-9500-26ad9c277e1b.md) · *ft*
 - [Elon Musk spent millions on Republican candidates despite feud with Donald Trump](a94f6b2e-42cd-4e2b-a782-ce15c25b87c2.md) · *ft*

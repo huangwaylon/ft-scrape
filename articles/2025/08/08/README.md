@@ -1,44 +1,126 @@
 # 2025-08-08
 
-40 articles · [August 2025](../README.md)
+122 articles · [August 2025](../README.md)
 
+- [Letter: Management challenge of teams with too much talent](486b9e36-4fd3-453c-a2c6-daedc0d4163d.md) · *ft*
+- [Putin and Trump agree to meet](371406b2-ea7b-4a81-a1fa-f5897df9d272.md) · *ft*
 - [Letter: Ireland can ‘imagineer’ its own pharmaceutical giant](a6e96222-2cea-41f0-af93-f4797a656457.md) · *ft*
 - [Letter: Be assured, retail money is a footnote to private credit](7870bd2c-deff-410d-bf63-d4c99db69d50.md) · *gillian-tett*
+- [Letter: When chickens take over the henhouse, so to speak](0fbacf9d-f43a-47bc-b86f-d46ad218430a.md) · *ft*
 - [Letter: For crypto innovation, don’t look to the traditional hubs](9e466264-8525-4f6a-bc72-8cf37c23edce.md) · *ft*
+- [Letter: Silicon Valley Frankenstein is like a Danny Kaye puppet](345643f5-5ee7-4810-906e-623b8664a5f1.md) · *ft*
+- [Letter: Ofcom’s damaging headlines do TV no favours](0a97624d-6340-4985-b8bc-bae2ff6d278b.md) · *ft*
 - [Trump’s tariff threats hit Indian rupee](e5db4d5c-e812-4464-8f16-f651a0ca1217.md) · *markets*
+- [Donald Trump to host ‘peace summit’ with Armenia and Azerbaijan leaders](a03a7cf7-f967-4b73-9d7a-ea42e31a4099.md) · *ft*
+- [China’s star tech companies rush to list in Hong Kong](31212a34-d8be-491c-9236-f4743e27f64f.md) · *markets* (technology)
 - [A divided Bank of England](8900b62d-5359-4958-ac47-4a9e8a8d5932.md) · *ft*
+- [Big companies tell investment banks to stop leaking their UK takeover deals](cc48fd42-eba2-42c6-baa5-52d3d752f603.md) · *markets*
+- [The political thriller has returned — and this time it’s personal](b39751fa-6636-408b-870a-42285d4c624a.md) · *ft*
+- [Paris threatens private equity-owned laboratory groups with profit caps](146aef21-8e0a-4969-8c3a-a961e46ba72c.md) · *markets*
+- [A stylish guide to summer in Cape Town](efe029c7-d399-4855-b746-ce6fe2384a89.md) · *ft*
+- [‘How’s the gout?’: US business titans seek to woo Trump with flattery](5814db85-c23f-48cf-b0a6-ca110f29f42e.md) · *ft*
 - [Binance teams up with BBVA to let customers keep assets off exchange](b1f596c8-f823-42b9-b634-d0f749a3ccca.md) · *markets*
+- [HMRC must disclose whether it used AI in tax credit decisions, court rules](ca8e65f8-f2fc-4121-ab78-0d3f804cc01a.md) · *technology*
 - [Could AI help America out of its debt hole?](3c56d56e-b889-4eff-a8db-324c487334f3.md) · *gillian-tett*
+- [Why struggling companies are loading up on bitcoin](8a160bd3-c96d-468a-8052-b0aae43e5aea.md) · *markets*
+- [China’s Cosco seeks at least 20% as Beijing reshapes $23bn Panama ports deal](dcc346a3-0518-4938-bc82-b3c4b6f61b5b.md) · *ft*
 - [UBS may find an opportunity in the Swiss tariff crisis](37fe86ef-f07f-46e7-af03-5d45bc0c46c9.md) · *lex*
+- [KKR recut terms with big backers to hand rich investors larger share of deals](524d7bda-e962-430d-b413-b1e372ed0cc2.md) · *markets*
+- [Grapes of wrath: South African wineries hit by 30% US tariffs](b0647123-ca85-4e5e-b184-7aae6f73a44e.md) · *ft*
+- [Hotel prices go supersonic as Oasis gigs clash with Edinburgh Fringe](994a7146-0c0c-4fce-b91b-1e8a18163fd7.md) · *ft*
+- [Private equity’s 401k dream comes true](fd73e346-c938-4c21-b757-fb8d0c027b7c.md) · *markets*
+- [I’m with Trump: US payrolls data is pure BLS](0db7a18f-17ac-41f2-85cf-d8bb06121fe5.md) · *ft*
+- [The New Deal roots of America’s national security stance](744e64ee-8b5d-4462-a815-42d9a29e846e.md) · *ft*
+- [The troubling decline in conscientiousness](5cd77ef0-b546-4105-8946-36db3f84dc43.md) · *ft*
+- [Britain is squeezing AstraZeneca too tight](4e0165ae-47ff-423d-88a3-5b5cf4a7d4d3.md) · *ft*
+- [Transcript: A divided Bank of England](b68be387-a8ac-42fb-9bbb-b89d89721872.md) · *ft*
+- [The UK’s inflation problem in charts](66c54b18-679b-44eb-88ad-d692a51f0e1d.md) · *ft*
 - [Japan says US to amend ‘regrettable’ tariff deal inconsistency](d24b616d-1ded-49a2-b7ad-46cafa8d6399.md) · *ft*
 - [Global exclusive: we have proof that there’s definitely no VAT on the M&S strawberry-creme sandwich](68d7c359-81e4-4bcd-bd2a-475eccd7dc13.md) · *alphaville*
 - [US economic data quality is declining](d3b24f17-96d8-4f07-a169-0d22fab051ef.md) · *unhedged*
+- [Israel security cabinet approves new plan to expand control over Gaza](1253491b-1fa9-4837-8d9e-f5d45c64bb06.md) · *ft*
+- [Sunday at the garden party for Curtis Yarvin and the new, new right](0e244103-80e8-4acc-9262-d6a45bbbaf14.md) · *ft*
 - [FTAV’s further reading](27f3c13d-fb17-43cf-9651-5682dc734eda.md) · *alphaville*
+- [Intel chief hits out at ‘misinformation’ after Donald Trump tells him to resign](42b32597-97f7-4f12-b9bf-5ea4da2a483b.md) · *technology*
 - [Appetite for rate rises growing at Bank of Japan, July summary of opinions shows](e1f963a4-f607-4a34-9f2d-d99417a639e2.md) · *ft*
+- [Labour’s real threat is sticky inflation](0fd04081-21e8-433e-820c-a9926ebc445e.md) · *ft*
+- [The best kit for festival goers and cautious campers](490b3235-ec46-40dd-b797-d8782bd76e00.md) · *ft*
 - [BioNTech settles Covid-19 patent dispute with CureVac](7dc60b08-bde6-4564-a88c-f5a73e4de84c.md) · *ft*
+- [What’s your test of a bad restaurant?](9040c0e8-8c7f-4436-bc48-a7362fadf776.md) · *ft*
+- [A race for tariffs riles the vice-president](23425f16-cdf1-4a4f-977a-d804d8082cca.md) · *ft*
 - [FTAV’s Friday charts quiz](777d9610-87c5-48f9-bfd2-ecd7aab7ab94.md) · *alphaville*
+- [US gold futures surge to record high after Trump tariff blindsides global market](5f5206ab-6557-4421-b977-83d396734616.md) · *markets*
 - [Binary Puzzle Number 70](885317c3-d989-44fd-8f74-45d5f7d19a28.md) · *ft*
+- [Word Circle Number 70](3d0817fb-fcac-4e6d-ae6b-241b20e00413.md) · *ft*
+- [Texas overplays its hand with new anti-ESG law](39b97c3c-b77f-419a-8806-0653c9de4cce.md) · *markets*
+- [Why England’s new towns should look to medieval France](e5d00663-f891-407c-b3fd-527f3d325741.md) · *ft*
+- [HSBC reverses plan to completely quit Canary Wharf](ade25120-fdc4-4774-99e9-9b571c1c4ccd.md) · *ft*
+- [Actor Michael Sheen: ‘You have to make something happen’](60df21a5-846d-41cd-8baa-8fe21458c645.md) · *ft*
+- [The Trump-Powell endgame](c29da0dd-7f80-49b9-8d62-6065cd2ce1fe.md) · *ft*
+- [Mini Crossword Number 70](621385d7-c2ed-42c5-91c5-1f66f4628cc0.md) · *ft*
+- [FT Weekend Quiz: Proms conductor, Unchained Melody and somnambulism](933f388d-c5ee-4430-9c4c-a51653e8fde2.md) · *ft*
+- [FT Weekend Quiz solutions](abf732b5-ec5e-4034-b706-51fa7e84adc7.md) · *ft*
 - [FT Weekend Magazine Crossword Number 754](42a54d54-28d0-4331-a33b-4e42fad5e938.md) · *ft*
+- [Rolls-Royce agrees deal to offload £4.3bn pension liabilities to PIC](b460cff1-09b2-401b-a168-8882fff66932.md) · *ft*
+- [Marc Andreessen complains to Downing Street about Online Safety Act and UK tech minister](09c88dde-687e-47c7-ba9d-7ad5048e2bc7.md) · *technology*
+- [Pace of UK interest rate cuts more uncertain, says BoE chief economist](93d5b707-1fd8-4df2-9a62-9bb445ce78eb.md) · *ft*
 - [Online brokers, like the stocks they shift, are hot again](2bc3ad00-f1cb-498a-8d0e-adf744512c8f.md) · *equities*
+- [Who is Stephen Miran?](8acfd7bd-0ae7-4132-b319-82b88df0960d.md) · *ft*
 - [Germany suspends arms exports to Israel in ‘rupture’ over Gaza](37708a88-d5fc-4381-81e2-c29b2629ba03.md) · *ft*
+- [Donald Trump’s 100% tariff threat looms over chip sector despite relief for Apple](67449304-780e-4ea2-923d-ee8bfa664f16.md) · *technology*
 - [Can we still trust US economic data? With Erica Groshen](d742fefe-13f1-487a-a709-4f2731cac848.md) · *ft*
 - [AI is coming for (some) finance jobs](fdc29c4d-d82b-4274-9c96-f4cda0b52ef9.md) · *alphaville*
+- [Price divide](ab8fcc0b-2e10-4862-a416-9a56d04265dd.md) · *ft*
+- [The history of humanity stunningly told in Works and Days at the Edinburgh Festival — review](89d55534-81cc-41a7-bc96-fb343a01a249.md) · *ft*
+- [What really counts as butterfly-friendly planting?](450403db-1c82-4c3b-9f0c-5bb544dd4c27.md) · *ft*
+- [Celine Song’s romantic heroes](1be4ab12-6adf-4456-bff8-f1bd7cdc6c36.md) · *ft*
+- [Booking.com chief urges US to make it easier for tourists to visit](91d355c9-2ab4-43bf-bc11-cf49f0de4c88.md) · *ft*
+- [Tariffs take their toll on Jaguar Land Rover profits](596b372f-81ea-4f7a-9bcc-2338533b7bff.md) · *ft*
 - [For sun-and-sea holidays, October is the new August](5decabd0-dfdf-4671-9fdb-f45c47c53bf0.md) · *ft-view*
 - [Two-year UK mortgage rates fall below five-year rates for first time since 2022](68e0568f-7338-4664-ae9f-1fbb019af7ff.md) · *ft*
+- [Trump rebrands trade route in Armenia-Azerbaijan peace deal](fbcfa3b5-3422-412f-8888-cb13111b2099.md) · *ft*
 - [US-India trade war throws spotlight on Mukesh Ambani’s Russian oil windfall](c683356e-647e-45ec-8623-97e86d37e4b2.md) · *markets*
 - [Trump family media company to broadcast GB News in the US](966aa2a8-30c6-469d-8b40-255108be6c94.md) · *ft*
 - [Dylan Field, Figma’s nice guy becomes tech’s new billionaire](95e03619-f6f5-4a8e-bd47-1dfc2086e257.md) · *technology*
+- [Trump’s tariffs pile pressure on companies to review supply chains](b9df81dc-16ab-4fdf-868d-90c9134f7e2f.md) · *ft*
 - [Directors’ Deals: Bloomsbury insiders buy on weaker share price](5d04d9b2-c35c-45e6-af48-7116c2f59c40.md) · *equities*
 - [The fund manager of the future might just be a machine](ad12a0ec-9d6d-4ee7-83b7-643415f1a373.md) · *markets* (technology)
+- [Introducing Swamp Notes: The real cost of gutting USAID](174b4b49-282c-4c7a-a285-a026a0ac5f10.md) · *ft*
+- [How Trump has turned tariffs into diplomatic shakedowns](791b84a5-7e6c-4e44-a2af-7e59ebbe4c7d.md) · *ft*
+- [Can OpenAI’s GPT-5 model live up to sky-high expectations?](63435cb1-832d-4154-b2a5-60ccd609d75c.md) · *technology*
 - [Reeves hopes promise of fairness will cushion potential Budget tax rises](297b01f4-e629-4811-8726-aed9dceea334.md) · *ft*
+- [White House to issue order ‘clarifying’ tariff on gold bars](c2868087-9951-4f04-818f-5082437f603a.md) · *markets*
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](19fa6531-8331-437f-bf31-6e20dd0d4ae1.md) · *ft*
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](3ac74da9-28c2-4dc6-b265-0c6d834f4d6b.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](41fffcb0-9483-4300-b0d9-3fbdcac66e03.md) · *ft*
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](50793e38-9fa8-4197-8ad0-3a88f59cf172.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](5a4177ae-d42f-413f-adfc-b801a0c2b3b5.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](811734fc-2652-452c-8b40-80994ff841d9.md) · *ft*
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](811c29e3-38f5-477b-84bc-49e547b837a1.md) · *ft*
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](9ba6d609-41d7-414c-b124-2a6b58d9950f.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](a237d285-7033-4d46-9718-63e17b481e54.md) · *ft*
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](adb5564d-5856-4cba-95c8-3b11dc0a61be.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](c2c56540-c08a-4bdb-8aee-3dbaf6afca08.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](c73029b8-cc12-427d-bc96-d9134fd8e528.md) · *ft*
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](c82ca432-7ff7-4a60-be05-223ae8a98ca3.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](d28e9a7a-29d4-4def-baa1-eadc3cb20171.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](d5dea282-425e-4be7-b13e-934e4aea2a69.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](d8c2315f-b50b-436d-858a-dfe93a70aa7a.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](f2d4d2f5-92e4-4301-aeab-741c1237ddbf.md) · *ft*
+- [Donald Trump pushes ahead with plans to take Fannie and Freddie public](b0966f29-1acc-4e2f-9d5a-419dabad91c7.md) · *ft*
 - [US high-grade corporate bond market notches up biggest inflows since 2020](51ecaa00-c674-48d6-b2ce-eb6211e8cdd5.md) · *equities*
+- [‘Hopeless’ UK database prevents public seeing tax-exempt artworks](1a33db1f-89a0-4e9f-b0f1-cf0432520f42.md) · *ft*
 - [Donald Trump fires IRS chief after less than two months in the job](3dd915d4-14d0-4bbf-8e37-66e6eff1c5cc.md) · *ft*
+- [US licenses Nvidia to export chips to China after CEO meets Trump](e9c52f00-9bde-4840-801e-ba66c792df9e.md) · *technology*
+- [FT Crossword: Polymath number 1,347](00705590-d6fd-4075-83b0-0cae26333838.md) · *ft*
+- [FT Crossword: Number 18,129](a38e6259-a050-417b-a026-36fa578cc8d4.md) · *ft*
+- [Letter: Children’s author had own idea of AI-created novels](61bbb24e-2e54-4391-bf22-a94a2e4fd33e.md) · *ft*
+- [Letter: Iberian take on why Latin youth are less disillusioned](654b94b0-6118-407e-aa34-550722567ff3.md) · *ft*
+- [Letter: Where ownership obsession cascaded into ‘right to buy’](d23d97d1-6c56-4438-9f21-1ae79c4640eb.md) · *ft*
 - [Letter: Hi-vis huntin’ in the keystone state](17167b60-4206-45f0-9a12-b3ddb47889dd.md) · *ft*
 - [Letter: Britain too often treats commerce as faintly vulgar](d6290945-a9dd-48ce-bdfd-34a7a8a768aa.md) · *ft*
+- [Letter: Voices further down GDP food chain can’t be ignored](50b6b64d-c049-4142-9fbb-c2396ce72580.md) · *ft*
+- [Letter: Hats off to Joyce’s legal clerk for thirsty ingenuity](9b7e340b-92fa-4823-bbbd-068dca4fecc0.md) · *ft*
+- [Letter: Banx’s Lehrer memorial](98a47b9f-ce0c-4078-a6e3-34872d7f8d95.md) · *ft*
+- [Letter: Recalling how the CIA harnessed the dark side of charisma](dd4f3c90-3213-469d-926f-fa9354bf2a7b.md) · *ft*
+- [Donald Trump to meet Putin in Alaska as he signals Ukraine may need to cede land](276c9333-8d26-497e-bd96-4f0512e91e75.md) · *ft*

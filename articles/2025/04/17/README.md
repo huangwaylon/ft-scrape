@@ -1,6 +1,6 @@
 # 2025-04-17
 
-106 articles · [April 2025](../README.md)
+107 articles · [April 2025](../README.md)
 
 - [When aliens call, look to the ‘little green swan’ trade](4502e62e-4538-42e6-a3a1-d9e5db038698.md) · *lex*
 - [Letter: Washington takes leaf out of the Bismarck playbook](f535cf3a-93ef-4ab7-9c46-dd83bb68c3c0.md) · *ft*
@@ -93,6 +93,7 @@
 - [Something blue? 25 buys that take in the spectrum](ae489dc6-ecc3-47a7-996c-1179e5cbc327.md) · *ft*
 - [Sinners film review — mobsters meet vampires in 1930s Mississippi](92162bcf-1880-4f91-b43f-5edb710c6125.md) · *ft*
 - [Blue Road: The Edna O’Brien Story film review — insightful tribute to a formidable writer](70cf3d2f-2d60-4b37-ac29-c064c3e7ebe6.md) · *ft*
+- [Some good news for Northern Ireland](9499f639-25ef-498d-ac2b-f2339c4930ea.md) · *ft*
 - [The Penguin Lessons film review — Steve Coogan looks listless next to characterful co-star](5dc7a8cd-5004-4dca-a913-6c2eb715cf8b.md) · *ft*
 - [US vet visits are down. A recession omen, or is price gouging to blame?](9d8e66ab-8217-44ba-bd86-e7038af1101b.md) · *alphaville*
 - [UK starts hunt for buyer for British Steel](af617a52-10ab-42e1-b780-4a113b01a243.md) · *markets*

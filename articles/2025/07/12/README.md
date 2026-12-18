@@ -1,7 +1,8 @@
 # 2025-07-12
 
-35 articles · [July 2025](../README.md)
+43 articles · [July 2025](../README.md)
 
+- [Donald Trump could trigger another market shock, investors warn](d3f2510b-f4df-4df3-a289-43fa7c167308.md) · *markets*
 - [Big Pharma’s big tariffs](582afb2d-8812-4375-878c-920ad6521748.md) · *ft*
 - [Trump gives nepo babies a big beautiful tax boost](d14d06be-0112-4625-9f2f-010c70b63e44.md) · *lex*
 - [What a waste: the designers playing with stone offcuts](258e44a4-26bb-42ca-bf2e-1c539fa1a677.md) · *ft*
@@ -19,14 +20,20 @@
 - [Director Athina Rachel Tsangari on her pungent rural drama Harvest: ‘You can smell the milk’](d8153c32-ec88-4c27-a047-c6e8a46f82de.md) · *ft*
 - [What happens when famous wine families get together](7e16a592-b486-4b7c-a391-e6f5692ce158.md) · *ft*
 - [How rituals can add shape and meaning to our lives](0f742dcc-4a2b-433f-b18e-4273a58806f9.md) · *ft*
+- [When Sierra Leone came to Sevenoaks – Jay Rayner reviews Shwen Shwen](dd86810c-722c-4a11-aca6-f3d4389f38d2.md) · *ft*
+- [Why it’s still radical to depict mothering in paint](6e50181b-689e-4cd5-b084-37b311446e94.md) · *ft*
+- [The inimitable queen of country house opera](d92ea556-92fb-441a-a5f8-5f04c4fbfa11.md) · *ft*
 - [Japan’s mayo king calls time on baby food as inflation bites and births fall](1190da07-8443-4f40-98ac-2e8244cedea7.md) · *ft*
+- [Donald Trump's frustration with Vladimir Putin prompts shift of tone on Ukraine](8260e3c4-c0b2-43d4-888f-e008951c7e34.md) · *ft*
 - [Tidings from my stock market humble pie](5f59cefc-f94f-448b-abb3-729dbb77aeca.md) · *equities*
+- [Brian Clarke, stained glass artist, 1953-2025](5120f62a-24b1-46d3-ac58-17489fff8011.md) · *ft*
 - [The history of political slogans reveals words are not enough](d9b0ba95-b26e-4973-9843-4c883cf00ef2.md) · *ft*
 - [The humbling of Christian Horner: how F1’s scrappy fighter ran out of road](3713b7fe-7cfc-4b2a-9f4b-69deb4b97d20.md) · *ft*
 - [What I could have learnt from René Girard](66f718fa-bc61-4d56-80ab-480c6d3ea661.md) · *ft*
 - [The new age of geoeconomics](762c79d2-f9c9-4e68-9a9c-bcfd443ad63e.md) · *gillian-tett*
 - [Museums should collaborate, not compete, in a hostile world](e6d1e650-ccf2-465d-958e-52b3a47b5f39.md) · *ft*
 - [Texan communities reel as holiday idyll becomes a disaster zone](015d57f8-3232-4f09-8468-f72aa09f82dc.md) · *ft*
+- [‘It’s a strength’: female business leaders back Reeves’ tearful moment](d29ab97f-e8bb-454a-81d3-9b5f7caf849d.md) · *ft*
 - [Transcript: Big Pharma’s big tariffs](4d941e63-318f-48c4-8ef9-7f335214f038.md) · *ft*
 - [Can Apple deliver on F1’s American dream?](d92c33ff-60a9-4de1-bd07-bc6541d13723.md) · *ft*
 - [Africa’s top garment exporter could fold under US tariffs, minister says](6175a0d0-cc8d-4d65-ad25-a1e13398403d.md) · *ft*
@@ -35,5 +42,6 @@
 - [Britain and France’s special responsibility for Europe](c9dc0285-3a64-4526-9aca-900834bf0fec.md) · *ft*
 - [HTSI editor’s letter: a health and fitness special](ca098dbb-b69d-458b-82b9-a3b26447864a.md) · *ft*
 - [Erdoğan hails new page in Turkey’s history as Kurdish fighters lay down arms](d0c7171c-02e9-4150-b6c6-b4fadd353fb3.md) · *ft*
+- [Donald Trump threatens 30% tariffs on EU and Mexico from August 1](43487e0f-dab9-4faf-8754-baba36e5ddee.md) · *ft*
 - [Italian court confirms UniCredit must exit Russia to complete BPM takeover](bfbaf2a1-70d7-4968-a3f4-bf73a8c3d1c3.md) · *ft*
 - [Sunday Number 101: Numbers Puzzle](a45f05a4-03ec-4ff8-bf27-ddb3667b674d.md) · *ft*

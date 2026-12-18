@@ -1,6 +1,6 @@
 # 2025-04-23
 
-107 articles · [April 2025](../README.md)
+108 articles · [April 2025](../README.md)
 
 - [Letter: Time to call out RSF and its sponsors for Sudan’s war](5135ad32-8c83-4c29-a24b-fea47eaa82d9.md) · *ft*
 - [Letter: A jarring conclusion](8686e7a5-bc87-4255-af36-eeb66ce1db2d.md) · *martin-wolf*
@@ -70,6 +70,7 @@
 - [Miliband in solar panel U-turn as UK ministers bow to Chinese slavery fears](f5f34aba-8ff8-4609-a61f-2994c6297a68.md) · *ft*
 - [RSC’s football-themed Much Ado About Nothing struggles to hit the target — theatre review](69f5efea-98e7-498b-b447-63780fec2857.md) · *ft*
 - [Boeing prepared to redirect orders destined for Chinese carriers](d5a7dca5-0fd1-488a-8de1-ed879875a730.md) · *ft*
+- [Richard Branson slams Donald Trump’s ‘erratic’ tariffs](e7695f04-8163-41d4-8d03-48afa17803b7.md) · *ft*
 - [IMF predicts Trump tariffs could drive public debt to postwar high](e8bcfe07-8f35-4f1a-9316-84746bbeff04.md) · *ft*
 - [Istanbul shaken by 6.2 magnitude earthquake](1373f0f1-ee5d-4e86-a446-32d869bfcf88.md) · *ft*
 - [Israel’s far-right ministers call for Benjamin Netanyahu to escalate Gaza war](d59ffa9c-30f5-47f2-b0a3-4f0217ac2729.md) · *ft*

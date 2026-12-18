@@ -1,14 +1,90 @@
 # 2025-09-11
 
-10 articles · [September 2025](../README.md)
+86 articles · [September 2025](../README.md)
 
+- [Charlie Kirk’s killing and the ‘despicable violence’ of US politics](e12e693a-d2df-42c1-8936-26b1dfe086a8.md) · *ft*
+- [Spinal Tap II: The End Continues has comedy riffs, sweetness and too much perspective — film review](1211ae19-eaa1-4a5b-81dd-f038a4d76818.md) · *ft*
+- [Correction: 80,000 French police](94ed67d7-efe3-4add-bccb-9a20234838a8.md) · *ft*
+- [Correction: Jeff Zucker](71ec6e62-1e0b-4316-830b-86201f210056.md) · *ft*
+- [Letter: Cyclists stopping at a red light. Was it a fake photo?](a15ab207-0bee-478f-9f85-e685ad14937a.md) · *ft*
+- [Letter: How to reach the millions with no access to justice](e7ee817c-3e5e-4810-b101-0e549c4ede2f.md) · *ft*
+- [Letter: Reeves having it both ways?](c7822c8f-0c74-4b35-89e1-639ca6b53566.md) · *ft*
+- [Letter: EU’s blanket steel tariffs will unfairly penalise trusted suppliers](ec481f26-3777-48d9-a322-f68326bc5db2.md) · *ft*
+- [Advent strikes €4.1bn deal to sell generic drugmaker Zentiva to GTCR](7691d321-c3ba-40d1-98ed-6e89c7d09d74.md) · *markets*
+- [Donald Trump offered workers in Georgia raid chance to stay, says South Korean president](fdbe5d25-ca90-4873-ac1e-9e23cc5e24e2.md) · *ft*
+- [Israel's man without a plan](e6c42e60-9fb1-4e11-80ee-5e17906d5c5c.md) · *ft*
 - [Alibaba windfall prompts Hong Kong regulators to allow bond-funded buybacks](283fb523-f3fd-4523-bbfc-e6d045d571a3.md) · *equities*
+- [Sotheby’s annual loss more than doubles to $248mn](b6990ba1-cd11-4b5a-a93c-21a6b84cdf77.md) · *ft*
+- [Skadden held talks to provide unpaid legal work for Heritage Foundation](892788bb-24bc-44aa-a35a-7f4d2d82fc2a.md) · *ft*
+- [Avalanche blockchain aims to raise $1bn for crypto-hoarding companies](87b5cb20-e86c-4849-8959-ee1f87ffb388.md) · *markets*
+- [Charlotte Taylor wants you to come to bed — with a femme fatale](72eb2244-8687-4992-a760-ad06db8c80f0.md) · *ft*
+- [What We Can Know — Ian McEwan’s most entertaining novel in years](184835b3-4d93-45cb-857c-b3fc4a5c1d63.md) · *ft*
+- [The secretive corporate empire that captured a breakaway state](7a10718e-75a2-4623-994d-db209add995b.md) · *ft*
+- [Bottoms up! Celebrating a bumper British harvest — at the vineyards where you can stay the night](8ef48cfb-83d4-4955-b2a1-92a3109fa633.md) · *ft*
+- [France holds cards in EU climate goal negotiations](fc4d4b0a-315a-44c5-af71-811528732280.md) · *ft*
+- [Volkswagen vows to defend Europe crown in fightback against Chinese EVs](50486117-e7d8-4918-93ad-18b1a3db18be.md) · *ft*
+- [The remorseless rule of my fitness tracker](bc8d57c5-abba-4294-90f1-b4c27670617e.md) · *ft*
+- [Emmanuel Macron’s fixer chosen to tackle political quagmire](94a5b160-8a7a-42e7-8ad4-1475340ade86.md) · *ft*
+- [UK buy-to-let borrowing costs fall to three-year low](46fc7aed-018d-4400-a5b9-e93b8a3fdea9.md) · *ft*
+- [Why the bond ‘rout’ might not be what it seems](121b9420-d929-4919-bd18-9059aa241696.md) · *markets*
+- [The blurred line between free speech and medical misinformation](0be45570-a889-44f4-a2e2-e099b8e1d15d.md) · *ft*
+- [Billionaire John Caudwell calls for UK gambling tax to combat ‘mayhem in society’](6852ce8f-6e8d-4867-b529-a86fc05ab396.md) · *ft*
+- [What next for troubled Ørsted?](0aa19375-8a7c-456d-9a30-d7835f072d97.md) · *ft*
+- [Larry Ellison’s $100bn day](fdf3ff55-dae3-40c2-90bf-15b19ca6ea31.md) · *ft*
+- [Transcript: Russia tests Nato defences](e82fbd56-ada2-4fb1-84bb-4a2eef472362.md) · *ft*
 - [Today in crowdfunding: private hire vehicles for private hire vehicles](afeed1aa-eace-4907-88bf-b4e2cd9f373a.md) · *alphaville*
 - [Misplaced trust in tariff revenues](2c59d849-cb78-450c-93c4-9abb07334581.md) · *unhedged*
 - [FTAV’s further reading](a553113a-5249-4fbc-809c-fe18b5b750a0.md) · *alphaville*
 - [South Korean stocks hit record high after president delays capital gains tax plan](67cdd5df-709d-4e49-afac-2463aa65ff0a.md) · *equities*
+- [John Lewis blames NI rise and packaging tax for deeper losses](23e3ed3e-1055-47b2-a967-2a994e61a6ca.md) · *ft*
+- [How Oracle’s Larry Ellison rode the AI ‘tsunami’](dfb2b9b7-b229-4f65-9611-2d879bd326b9.md) · *technology*
+- [Losing Peter Mandelson is a matter of when, not if](720e5c59-8ab0-471e-bacb-3b48d0104b08.md) · *ft*
+- [Taiwan’s cable concerns and Apple’s AI issues](67a76e01-ff94-450a-9ed7-64ae07b5b607.md) · *technology*
 - [FTAV Q&A: Russell Napier](c15f533d-e772-4cb5-8396-30b0375e3b6d.md) · *alphaville*
+- [US authorities release new video of suspect in Charlie Kirk assassination](3b6574ac-f8db-4998-9a91-e7f4bbe70a9b.md) · *ft*
+- [Peter Mandelson sacked as UK ambassador to US over Epstein links](b5c30c05-8000-4326-b7d3-dde7f7731f3c.md) · *ft*
+- [Xi’s new world order won’t run the global economy just yet](8b164fb9-bb5b-4530-b527-b960df348a84.md) · *ft*
+- [Is your cup sake cute enough?](5ae4815a-2588-4cea-8461-273669b50db7.md) · *ft*
+- [How Maga rewrote the Little Red Book](104f83f7-d57a-4f88-8334-4b99339b87df.md) · *ft*
+- [Media groups urge Donald Trump to scrap plan to restrict overseas journalist visas](19348eb8-c6a8-4ffe-aaab-76a87fb2b643.md) · *ft*
+- [France tries again](f52f84bf-7fa8-444e-8faa-190d7418a4a4.md) · *ft*
+- [Europe’s top court rejects EU approval for Russian-built nuclear plant in Hungary](7a86b25b-540f-41ea-82d4-a2002f8e4ff7.md) · *ft*
+- [Trump’s war on offshore wind raising ‘sovereign risk’ for foreign investors](7b56dd0b-60f3-4434-8933-8e064b45649f.md) · *markets*
+- [Starmer is still captive to Labour’s contradictions](f76c7cf0-3ba2-4384-ad2c-620faa843c7b.md) · *ft*
+- [Weight loss jabs won’t make Britain healthy again](ba42be67-6ac8-44f6-9419-82cc0f430881.md) · *ft*
+- [Watchdog coaches small firms to break Big Four audit stranglehold](12fa4e1d-4478-4e7f-928e-1a6103db7aef.md) · *markets*
+- [Chelsea FC charged by FA for Abramovich-era breaches of agent rules](c7f75bb6-a32a-4332-9f5f-f508439567ff.md) · *ft*
+- [Exit Mandelson — leaving questions about Downing Street’s judgment](1487ddbc-11ef-4222-bf95-abdb2ccd7e5a.md) · *ft*
+- [UK study visa applications drop as immigration changes hit universities](758bc887-da62-4bf1-b244-7ef3ee2d0720.md) · *ft*
+- [ECB holds interest rates steady at 2%](03838f1b-5e16-4595-9568-23a496158eef.md) · *ft*
+- [US inflation rises to 2.9% in August](db4f8a67-c2d1-424a-b6b8-a4e88a12ea97.md) · *ft*
+- [Charlie Kirk’s shooting leads to calls for retribution](1e13832c-cb8e-4120-9b72-b27164ecc026.md) · *ft*
 - [AI can’t write good analyst research yet, says analyst](893c2e34-fcd4-4988-b03c-47c6c69f4256.md) · *alphaville*
+- [Fed set to lower interest rates despite rising inflation](15bc46c9-a8df-4ed9-9cc3-9a844edb7e80.md) · *ft*
+- [Firm US CPI in August highlights Fed conundrum](c08a630d-d010-4c72-92ed-3044da593409.md) · *ft*
+- [Police probe possible arson after fire guts Labour MP’s office](8601a6f3-f235-40ac-8c09-893c8e3f334b.md) · *ft*
+- [How Progress Ends — what drives and stalls innovation](b9972a7f-4aa6-4f8b-81bd-ae066eeff6ec.md) · *ft*
+- [Why the Mandelson affair raises questions about Starmer’s judgment](3c78b858-9364-47b8-8a5b-3d51a8a9bfe4.md) · *ft*
+- [Charlie Kirk and America’s inability to escape political violence](55fbaea4-9d44-48ae-a812-03c390cb1518.md) · *ft*
+- [Downton Abbey: The Grand Finale film review — English aristocratic nostalgia-fest wisely concludes in 1930](6b15ce18-3957-49fd-abaa-85e6d144c510.md) · *ft*
+- [The Long Walk film review — lethal games in an economically wrecked US](26045f27-71c3-4bad-a2fa-e2b04ef6e6dd.md) · *ft*
+- [Cow | Deer theatre review — soundscape aims to recreate how animals experience the world](223c6927-3380-4278-aced-467640d3d498.md) · *ft*
+- [From Ground Zero film review — dispatches of death, grief and endurance give voice to Gaza](f7ee9389-0b72-45a9-b2ce-4480571310f1.md) · *ft*
+- [The unparalleled perfection of the penny loafer](2e449db5-5176-4e3b-8ef6-75e3e1260195.md) · *ft*
+- [The funding crisis reshaping UK universities](baf44349-1628-4c0c-ad46-8a23093002d2.md) · *ft*
+- [US lifts some Belarus sanctions in return for prisoners release](d10d722d-5395-420e-976d-14f3cdac95b6.md) · *ft*
 - [Car lender’s failure hints at what’s under the hood in private credit](419b87df-c529-4813-ac4e-82ab7881cf59.md) · *lex*
 - [Technology gets under the beauty industry’s skin](a6b65586-991c-49e3-8487-a88cdf84c658.md) · *lex*
+- [Should AI receive a writer’s credit?](d53ceff5-3f92-4450-814d-f3590a4e33b6.md) · *technology*
 - [The alarming rise of American political violence](c581da79-51d9-4cc2-a953-f9bbf5117d6e.md) · *ft-view*
+- [UK health officials seek to reopen drug-pricing talks amid fallout from Merck exit](53543a40-a2ee-49a5-b395-9572a02120a8.md) · *ft*
+- [Bridget Phillipson faces Lucy Powell in final stage of Labour deputy leader race](34a340fa-3664-4320-aa3d-0cfff431744c.md) · *ft*
+- [Paramount Skydance prepares bid to acquire Warner Bros Discovery](e57a0cd2-aaf9-4d1b-a7ab-c83f95aa17fc.md) · *ft*
+- [Lobbying firm co-founded by Peter Mandelson prepares to cut ties with him](31ccda28-8481-45bc-a637-989fc58f667b.md) · *ft*
+- [Brazil’s former leader Jair Bolsonaro sentenced to 27 years in prison on coup charges](f07c7a49-b876-4008-9d38-bdde1a5795a5.md) · *ft*
+- [The mystery of the vanishing jobs](aab77b9a-1420-434a-93cf-7324564f4999.md) · *ft*
+- [Debt linked to collapsed subprime auto lender Tricolor tumbles](1f8dbc28-77d7-48b3-8e58-5ca73388b787.md) · *markets*
+- [American right vows vengeance after killing of Charlie Kirk](e76c9b1f-7157-4bcd-9aa2-a535f3f1ed62.md) · *ft*
+- [FirstFT: Progress in talks to restructure ChatGPT maker](d162d6d9-1557-4f70-b319-8762aa8d9b21.md) · *gillian-tett*
+- [US trial begins over alleged BNP Paribas role in rights abuses in Sudan](23c65766-dd42-49cf-9ed9-23cc4421a1e0.md) · *ft*
+- [Rachel Reeves hires planning lawyer to speed up big infrastructure projects](9e4400bc-cb6b-4442-af78-866618d7881a.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-05-21
 
-115 articles · [May 2025](../README.md)
+124 articles · [May 2025](../README.md)
 
 - [Letter: Why UK should worry if its bioethanol plants close](c503b6e5-966e-46ea-ad56-fedc2c5474ce.md) · *ft*
 - [Letter: It’s time to rethink metals extraction technologies](a38f5afd-e00a-4b08-880b-91bf8151225f.md) · *ft*
@@ -14,6 +14,7 @@
 - [How Trump’s tariffs threaten Ireland’s pharma fortune](2bc00c4d-4c9c-46c1-87d5-eb285ccb9af6.md) · *ft*
 - [Tariff wars ignore win-win from comparative advantage in trade](9e5b5b77-df41-4215-a512-51e04d0aad65.md) · *ft*
 - [What makes a positive difference to the way that staff feel about work?](9e53def2-d5b2-4d89-b385-15df25c3b539.md) · *ft*
+- [European tech sector’s working culture proves key to hiring talent](d8615e3e-29ef-4204-a85a-36f527cecaa3.md) · *technology*
 - [US life insurers’ offshore reinsurance liabilities breach $1tn](d0a54b0d-287b-4209-be09-24086c99aba5.md) · *markets*
 - [European and UK pension funds drive transatlantic split on sustainable investing](ac825fec-e1d2-486c-bb6b-26537a52eff6.md) · *markets*
 - [If an animal could speak, would we listen?](a9f664a8-a227-47e4-844c-a5ae5a67c574.md) · *ft*
@@ -29,6 +30,7 @@
 - [Mercadona: good employment practices pay off](6081ad94-fb9c-4340-a9ec-97425a14d110.md) · *ft*
 - [The ‘megafarm’ that is part of the UK’s agricultural future](3a1a6fc5-f887-4120-a613-f8f92d7366af.md) · *ft*
 - [Mexico uncovers new ‘death camp’ as pressure on president rises](afee3d97-4327-4164-9bbb-9b4f2e261aaa.md) · *ft*
+- [South Africa turns to golf diplomacy to woo Donald Trump](dec51cec-8d4f-417a-965f-609a33df4b32.md) · *ft*
 - [Germany’s model of worker-employer decision-making proves resilient](83903b17-08aa-4833-b3a5-e38288899b10.md) · *ft*
 - [Son of Kazakh oligarch in tussle for control of miner ENRC](8d4bebe5-6b0c-452a-be3b-f37bca024d0d.md) · *markets*
 - [Why should you care about Giacometti’s $70mn auction flop?](dc3dd5fd-a0b4-4aef-9e7a-e8bd64ea8ee5.md) · *ft*
@@ -36,6 +38,7 @@
 - [Transcript: How Trump’s tariffs threaten Ireland’s pharma fortune](b72435ec-db62-4598-8a73-b2bbfcac0fe2.md) · *ft*
 - [Giorgia Meloni angers Italian Americans with tighter citizenship rules](1ec429b1-2760-4b62-9d7e-c72cbac75102.md) · *ft*
 - [Laila Gohar conjures a couscous party to kick-start summer](6bf31447-c94e-4a03-bfad-558bf0cfea2c.md) · *ft*
+- [Meet the 30-year-old accountant teaching seven-year-olds about money](359abe76-f690-40b1-a8dc-0a600cf863d8.md) · *ft*
 - [Amyth of Nicosia: can a new boutique hotel put the Cypriot capital on the city-break map?](51cd5533-d85c-4b55-b8c4-05a57e4a6cee.md) · *ft*
 - [A frequent flyer’s guide to the world’s finest airport lounges](00927bb8-db69-40bf-bc65-36dd708c04d5.md) · *ft*
 - [Can a trophy ease Jim Ratcliffe’s Manchester United woes?](416da336-bc8e-427d-a72b-f29f5c253fe4.md) · *markets*
@@ -43,6 +46,7 @@
 - [Joe Biden’s cancer diagnosis sparks renewed attacks from US Republicans](9eb85126-87cf-43ca-a8ad-e530ac3dd903.md) · *ft*
 - [Nvidia chief Jensen Huang condemns US chip curbs on China as ‘a failure’](a3fce85c-8651-4fec-ab6a-c876ec01a547.md) · *technology*
 - [Transcript: CATL’s IPO pops in Hong Kong](7aaea466-9e4e-4838-8a70-69db0ce96551.md) · *ft*
+- [ECB on track for five cuts in 2025 but more hawkish in 2026](1dde0ed5-9acf-4b40-85c4-6702b64c0c14.md) · *ft*
 - [Transcript: The microcap explosion](339eebaa-a944-4156-981e-03e95d16fe94.md) · *ft*
 - [Taiwan’s huge ETF industry is in an FX pickle](3fc2aefb-4a9a-466b-bdfb-bfdbcd174fb1.md) · *alphaville*
 - [Top critical minerals producers cement lead as Donald Trump pushes to cut reliance](f3ab6ff3-c667-496e-a7d6-334bac20d25e.md) · *markets*
@@ -60,6 +64,7 @@
 - [Bloomberg Terminal outage support thread](81673e5e-7393-44ef-8ede-28e4b92f19be.md) · *alphaville*
 - [Bloomberg terminal outage hits traders](cd431f41-097a-4859-ab3b-c17da9d80103.md) · *markets* (technology)
 - [Beijing or Broadway? Brazil plays both stages in superpower tussle](c5de12cf-96be-434d-9c5f-c55417257454.md) · *ft*
+- [Recipe: extraordinary tortellini . . . with cinnamon, soy sauce and orange juice](b2196280-ff7b-475d-ac43-4a7fcf1a4431.md) · *ft*
 - [Corners, the coolest design shop in the Catskills](7e1654f6-38d6-4343-9358-5e885f6e7c35.md) · *ft*
 - [EU industry chief pushes ‘buy European’ in response to Donald Trump](cd3b82a6-49dd-431e-98aa-91ce46d2aa2c.md) · *ft*
 - [Target shares fall after hit from tariffs and store boycotts](b1806e98-5ccd-4389-88e2-78142095617f.md) · *ft*
@@ -97,11 +102,14 @@
 - [Feel it’s all pointless? You’re not alone](1782c421-48a4-4476-8c3e-9a46dce3e868.md) · *ft*
 - [Is the Bank of England’s inflation survey really tricksy, or are we stupid, or is it both?](cc5231eb-510b-478a-8469-1c6401765e1b.md) · *alphaville*
 - [Canada’s largest pension plan has nearly 50% of assets invested in the US](a2cc8edd-b36a-41cb-b9ad-03f85fbe028e.md) · *markets*
+- [West Nile virus found in mosquitoes in UK for first time](9d2319b1-ce8f-4466-895c-a5e26495a023.md) · *ft*
 - [OpenAI to buy Jony Ive’s io for $6.4bn in hardware push](8ac40343-2fd1-4035-9664-47c77017d0d3.md) · *technology*
+- [Listen to Afrikaners, not Trump, on the state of South Africa](0aa1ebb0-f4f4-4d88-a5f2-f8fc9febf574.md) · *ft*
 - [Marsh McLennan settles $143mn lawsuit over role in Greensill collapse](eb81ca78-7cb0-4713-9db0-6b6e3229ce03.md) · *ft*
 - [Trump’s Middle East dealmaking could reshape the global AI race](4eaecb90-23f5-47c5-91a2-212497104a06.md) · *technology*
 - [M&S hack attack will have tech firms ringing up the profits](a47dc006-c4f3-442f-8ab8-88633582958b.md) · *lex*
 - [Target’s retail woes make it prime activist bait](52b78db2-7914-4bcd-8d0d-8fc2c979c476.md) · *lex*
+- [Spain eases rules in bid to stop IPOs being derailed by market turmoil](6a9a438b-a74b-4d86-8331-5ff0bd091e6b.md) · *markets*
 - [Donald Trump attacks South Africa’s Ramaphosa over alleged targeting of white farmers](6ffa1af5-c778-4125-957a-3d89706acda2.md) · *ft*
 - [Rachel Reeves faces questions over political judgment after winter fuel U-turn](0b593691-6f40-4c04-b2f5-d31a602f021d.md) · *ft*
 - [CoreWeave raises $2bn in junk bond offering](8c67598e-d778-4327-b41f-b26f8f01ef69.md) · *markets* (technology)
@@ -117,3 +125,4 @@
 - [Member of Belfast rap trio Kneecap charged with terror offence](b88745d2-d29b-4613-8632-fa763eb4f924.md) · *ft*
 - [FT Crossword: Number 18,060](7ff5b098-82f8-4a44-b3f2-b3bab992fd17.md) · *ft*
 - [US judge says Trump administration violated court order on deportations](94df150d-be9e-4f19-aed4-f324fa4d40c5.md) · *ft*
+- [What Donald Trump’s ‘big, beautiful’ budget bill means for the US economy](956bbafb-acf3-48eb-8b26-5a8eff1ff58f.md) · *ft*

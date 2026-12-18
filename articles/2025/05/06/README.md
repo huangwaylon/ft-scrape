@@ -1,6 +1,6 @@
 # 2025-05-06
 
-92 articles · [May 2025](../README.md)
+93 articles · [May 2025](../README.md)
 
 - [Trump threatens tariffs on foreign films](9c01e4c3-0642-456c-ae47-6da8de64dad7.md) · *ft*
 - [Indian Supreme Court’s shock ruling against JSW Steel](75d0af55-c46a-4c64-a113-77bd553f5852.md) · *ft*
@@ -88,6 +88,7 @@
 - [Chancellor on pause: Bundestag stings Friedrich Merz on day one](536bb900-0ee2-46ce-9c2a-4d95581c26ac.md) · *ft*
 - [Will the real money pivot to Europe?](019501dc-8417-4f8d-814f-5e0e6e9a66f2.md) · *ft*
 - [Ministers prepare minor concessions to soften impact of benefits cuts](c24738fd-c500-4e55-be7f-c775ce620352.md) · *ft*
+- [EV maker Rivian cuts 2025 production target on tariff turmoil](f107d865-ead1-4e87-a914-af31540d33e7.md) · *ft*
 - [Pakistan vows to retaliate after India launches military strikes](c03e03ba-fd94-4538-a32b-246d59ecaf0c.md) · *ft*
 - [FirstFT: Pakistan vows to retaliate after India’s military strikes](3c9c0e45-3c16-4248-a42e-f79be6b32d3c.md) · *martin-wolf*
 - [US and China to launch formal trade talks](cb553e32-2372-410b-9e4d-0aa59c6db35d.md) · *ft*

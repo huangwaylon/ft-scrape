@@ -1,11 +1,12 @@
 # 2025-06-27
 
-88 articles · [June 2025](../README.md)
+113 articles · [June 2025](../README.md)
 
 - [Letter: The largesse and waste of a 25p pension boost](2edb1d56-6db6-4b76-959d-899447ad0c94.md) · *ft*
 - [Letter: Forget climate, coal burns through consumers’ cash](e666ca28-2ec2-45df-a3a5-23473ab9e9b2.md) · *ft*
 - [Letter: Mistaking activism for science carries its own risk](8e723656-a90e-4a49-b073-0105fd9566b1.md) · *ft*
 - [Letter: HS2 still has tunnel vision on its need for speed](59d38170-7e92-4bd2-be6a-93f6db74ebbc.md) · *ft*
+- [Letter: Defined benefit scheme’s surplus is for taxpayers](ed00a088-7606-4274-ab90-f4e3e8f0a067.md) · *ft*
 - [Letter: UK’s aid cuts overlook the return on investment](1a1c2d1b-6987-493b-8546-c199e243f350.md) · *ft*
 - [Letter: Oman will have to tread carefully with tax reform](bd20b936-c16c-4340-9e2b-d5353ccaf5f6.md) · *ft*
 - [Letter: National ambitions put EU’s potential at risk](35378447-baca-4961-bddf-aff6a8a5f247.md) · *ft*
@@ -18,18 +19,25 @@
 - [Why investors should be cautious of buy-the-dip strategies](0ca4da74-2c5d-4f93-817f-66e9d58dba48.md) · *equities*
 - [Zara at 50: can the world’s biggest fashion brand keep its appeal?](a615e239-9acb-4bff-9383-edbdcd030f98.md) · *ft*
 - [David Gentleman — ‘Confidence is the key thing. Without it, you don’t draw’](0bfdb0c5-168b-48af-acd2-7731c52273c3.md) · *ft*
+- [A surfer’s guide to west Cornwall](d6398023-d0a2-4f82-8b8f-97582df69b7b.md) · *ft*
 - [On Menorca’s wild north coast, an old farm becomes a blissful retreat](81189aa9-2f88-4e5b-83d2-18f7020694d4.md) · *ft*
 - [Number of investment trusts falls by a fifth](a354ae82-8b12-47d2-99ac-4609f048b25e.md) · *markets*
 - [Turkey’s economic woes catch up with Erdoğan](5999e52b-e706-42d4-b4ef-ec39a229c0db.md) · *ft*
 - [Inside the private equity-insurance nexus](ee40241a-c568-4673-88df-001c0244fb37.md) · *alphaville*
 - [The rollercoaster ride of Britain’s financial markets](16c14aa9-63ad-4b86-b236-b964b4f30919.md) · *equities*
+- [Developer Jamie Reuben: ‘London needs to make foreign investors feel welcome’](e737af66-7da4-456a-ae72-c192c9180720.md) · *ft*
 - [Germany’s Social Democrats face mutiny over Russia](fc4963a8-9cf2-4b77-ac83-d39901ebf4a7.md) · *ft*
+- [Unilever pays $1.5bn for men’s grooming brand Dr Squatch](ac369fd5-308a-43a7-b86d-c41fde34156a.md) · *ft*
 - [Coach designer Stuart Vevers: ‘The idea of status has shifted’](5e8077df-b54a-4dd3-9c48-14d10c0be54b.md) · *ft*
 - [How Israel inadvertently reawakened Iranian nationalism](43b9ba91-dccb-439f-b243-aa8879b7ebf8.md) · *ft*
 - [Centrica set to take 15% stake in Sizewell C nuclear project](5e107953-7f93-4a0d-ba73-6f28213e943c.md) · *ft*
 - [BoE urged to curb bond sales investors say could ‘reignite’ sell-off](ff29dd47-f61a-41f2-82a2-1d55c0df2c45.md) · *markets*
+- [Should we stop the UK’s best talent moving to London?](dcb69ebe-23f1-4153-b85c-6380d6d924bb.md) · *ft*
+- [ECB beat inflation without heavy economic costs, says departing hawk](3f9ed683-7edd-4078-99a1-7be514fb2da7.md) · *ft*
+- [Eric Trump opens door to political dynasty](4fdac31f-e2ba-4635-ad9c-72299edce912.md) · *ft*
 - [Gold glitters as mistrust spreads](6b23c2f0-13ff-4666-ad56-880bfa4428f4.md) · *gillian-tett*
 - [Bet-the-farm securitisations make an unwelcome return](440a0a54-179f-4c15-971c-da99eae295ea.md) · *lex*
+- [Big accounting firms fail to track AI impact on audit quality, says regulator](ee5be0d2-6d7b-432b-b778-1f7e471d8145.md) · *technology*
 - [‘Fire and rehire’ employment reforms need rethink says UK union leader](7d6e6ee9-6f57-475b-b310-ffa9616afb2e.md) · *ft*
 - [How Starmer averted ‘civil war’ with Labour MPs after diluting welfare cuts](3790446e-01df-4daa-90d1-18f38f1feef3.md) · *ft*
 - [Transcript of an interview with Klaas Knot](59283719-bf66-4392-9dee-9bbed2fbaf46.md) · *ft*
@@ -38,10 +46,13 @@
 - [Von der Leyen proposes setting up EU-led alternative to WTO](6cc4143c-c52c-4f0a-94d5-35a7180cb98a.md) · *ft*
 - [Brazil supreme court rules digital platforms are liable for users’ posts](4a5235c5-acd0-4e81-9d44-2362a25c8eb3.md) · *technology*
 - [Enrico Letta: ‘If we have 27 markets, we will be a colony of Wall Street’](18968fd2-fec9-467d-998b-6f4a5456660a.md) · *unhedged*
+- [China industrial profits slide as trade war uncertainty sets in](9a080b0d-0f94-459e-9606-e5d1f4337a7d.md) · *ft*
 - [FTAV’s further reading](bfe4af99-2f2b-479e-8b98-e55c7694ece6.md) · *alphaville*
 - [RTL to buy Sky’s German unit as it bids to challenge US streaming giants](a2a6a038-baf8-4588-a548-81463af122d4.md) · *ft*
+- [Squid Game season 3 review — Netflix megahit returns for a brutal, chilling final series](dac5824e-8d20-4efb-891e-e8ce98f39b47.md) · *ft*
 - [Heathrow warns of weakening demand for US business travel](ac4ede9d-481f-428e-a4ab-86a2acacc3e5.md) · *ft*
 - [Welfare U-turn permanently alters Labour’s playbook](ff072c3b-9680-4666-8f6f-d6711b90f5ab.md) · *ft*
+- [Fed wants to see weak labour market before cutting rates](f378b150-f8ce-412d-806a-d9246cc5228c.md) · *ft*
 - [The slip-on is the men’s shoe of the summer](129c5a1b-cb09-491c-a83b-52d36b0d0038.md) · *ft*
 - [The best white vests](06de3bb6-e8e9-4df7-8270-36040542086d.md) · *ft*
 - [Greek energy group Metlen plans August London listing](2df1fe75-f451-4887-afee-8df6b21dc0fb.md) · *equities*
@@ -52,6 +63,7 @@
 - [Word Circle Number 64](d5a885d0-6e9c-48a6-ae92-669bd1c4fe5e.md) · *ft*
 - [Fox by Joyce Carol Oates — when the teacher is the threat](83640b40-b97b-44eb-8ce0-2e41422dbdfd.md) · *ft*
 - [Business books: what to read this month](3fb38a96-362b-4a3e-89ae-8716eca65e53.md) · *ft*
+- [Binary Puzzle Number 64](30e74ac9-c58c-41ee-afd2-b3bea5aa3e64.md) · *ft*
 - [Risk and reward: a new era for adventure playgrounds](0110b480-0108-46cd-b8c2-5ae73baf9082.md) · *ft*
 - [Governments will be key to fixing the carbon credit market](199d8e79-61e1-4260-b185-cf2152278dcb.md) · *markets*
 - [The eternal dilemma of how to tax the super-rich](04c764f4-18c6-4bf2-9c6e-88cde288e2d6.md) · *ft-view*
@@ -61,22 +73,32 @@
 - [Artist Y.Z. Kami: ‘Come to the Hudson Valley for the quiet; for a party, go to the Hamptons’](57416979-cc90-416e-89c2-ea41891842d0.md) · *ft*
 - [FTAV’s Friday chart quiz: artisanal edition](1a2f325b-afee-4b9c-980c-1e90d36e8414.md) · *alphaville*
 - [FT Weekend Quiz solutions](dd9c5067-f4fd-4e5a-b6c3-90815a861e7d.md) · *ft*
+- [Mini Crossword Number 64](6fbfed64-c261-40ae-b719-897c54f1ddfc.md) · *ft*
 - [FT Weekend Quiz: Deep Thought computer, Defenestration of Prague and Bianca Jagger](3c118211-f8a9-45c5-a53f-c864cbc184cc.md) · *ft*
 - [FT Weekend Magazine Crossword Number 748](016aeda3-1a13-4f89-b667-3aff6465b839.md) · *ft*
 - [Starmer apologises for ‘island of strangers’ remark](475ae68e-5ab4-4556-91bc-293249aa926a.md) · *ft*
+- [A Moon for the Misbegotten review — Ruth Wilson and Michael Shannon mesmerise in Eugene O’Neill’s stark drama](d70864ca-49c1-4c10-90f6-69ce96921c1d.md) · *ft*
 - [Keir Starmer faces £4.25bn fiscal hit after benefits reversals](a93901d1-67b5-4213-a2c0-221332e5a621.md) · *ft*
 - [US announces funding for controversial Gaza aid scheme](b6183bca-d6c6-4ef1-a35f-fb06421ec395.md) · *ft*
 - [Rebel rebel: parliamentary humiliations didn’t start with Starmer](f63785e0-0974-40e8-9bcd-b61748bc1638.md) · *ft*
+- [Why Zohran Mamdani’s victory matters far beyond New York](e169fd05-5455-40c7-ba60-b8b992b79a22.md) · *ft*
 - [Why wearable devices struggle to turn health into wealth](81e50241-d9aa-4685-914c-89e01ec7ccc3.md) · *lex*
 - [US stocks rise to closing high despite Donald Trump halting trade talks with Canada](4dec99d5-ccec-4ad3-99af-e8b2a04a7c7f.md) · *equities*
+- [Zohran Mamdani, the socialist New Yorker shaking up the Democrats](6f5556b5-88d4-4898-9524-9c6aa3365919.md) · *ft*
+- [Firmer PCE inflation in May bolsters case for July hold](b7fcb2ce-cd1c-4321-8722-dee32f166032.md) · *ft*
 - [Donald Trump ally seeks to snap up DR Congo mine as US brokers peace deal](91a66fc6-28e7-4320-a537-eeb8fac34f0d.md) · *markets*
 - [Trump claims victory as Supreme Court curbs nationwide injunctions](d678fbfb-2243-470c-ac7c-2c79ddc8506d.md) · *ft*
 - [Synthetic risk transfer market prompts alarm from EU banking watchdog](4cef0d54-7a5f-4d6e-820a-db7f3e1461ca.md) · *markets*
 - [Wood Group under investigation by UK financial regulator](c1f9256e-4593-44d0-bdc7-fd3d70c81c6c.md) · *ft*
 - [Starmer’s welfare woes](f8557359-a1c5-425d-b00e-d0a98ba6939b.md) · *ft*
+- [Rivals cast eye over BP crown jewels even as Shell walks away](d3e9131f-472e-4cbb-9694-55ec34a3c901.md) · *markets*
+- [A rose is a rose — but are old or new varieties king?](8f6201bd-8b57-4881-acc2-51e30618ad04.md) · *ft*
 - [Waller back](956d7282-66ee-4c34-9ab5-92a92ca6596d.md) · *ft*
 - [Carmaker Lotus plans to end production in the UK](dc5948e6-6645-405b-a556-df06b1ad26be.md) · *ft*
+- [Directors’ Deals: Jadestone top-up from top shareholder](87c5805a-f092-4b70-b4b8-0714559cdb00.md) · *markets*
 - [Culture wars come to the annual meeting](a7811dde-120f-4042-b5c6-40042635dfae.md) · *ft*
+- [Stockpickers: Telecoms stocks need to work hard to win](e20527b1-5595-4a68-b1b9-c8404fbc1d94.md) · *ft*
+- [How Epstein sealed Staley’s ‘inevitable’ downfall](0a4e8fb7-6d0d-4804-a3cd-b2de655aac63.md) · *markets*
 - [Germany moves to block any attempts to restart Nord Stream](d958aeaf-0bde-4168-a22b-83cdda867c12.md) · *ft*
 - [What next for UK welfare reform after Starmer’s U-turn?](917ff00c-0fe0-4792-80c5-690abaf75774.md) · *ft*
 - [What kind of world does Trump want?](6003a5c2-520a-4271-b8dd-1e0943c85660.md) · *ft*
@@ -88,5 +110,8 @@
 - [Nigel Farage pledges to install business chiefs in government if he wins power](1af61dd4-b240-41d7-a627-21d255c3f888.md) · *ft*
 - [Biggest US banks pass Federal Reserve stress tests](f42b2c20-d20c-4657-b7ef-94f2a1012371.md) · *markets*
 - [Transcript: Starmer’s welfare woes](5979164c-a7ee-479f-8547-6a0b2af2881b.md) · *ft*
+- [Donald Trump says he will only pick Fed chair who cuts interest rates](c6127c95-4b28-4777-aa6b-77bd28c9e5e9.md) · *ft*
 - [The FT crossword blog: By George, I think we’ve got it!](5738c74b-31d7-4d19-8a76-494de93a72f4.md) · *ft*
+- [University of Virginia president resigns under White House pressure](d44a6b59-dbb0-4693-a075-7e11d71b842e.md) · *ft*
 - [FT Crossword: Number 18,093](6bdd8a85-b971-4fd5-8e14-130236cc78b0.md) · *ft*
+- [Wes Streeting puts robotic surgeons at heart of 10-year plan for NHS](2760c043-5b9c-4cb6-b55e-73ef8eed60e5.md) · *technology*

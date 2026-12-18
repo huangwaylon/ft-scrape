@@ -1,17 +1,30 @@
 # 2025-10-27
 
-21 articles · [October 2025](../README.md)
+38 articles · [October 2025](../README.md)
 
+- [Letter: Invoking wartime leader’s spirit to fix defence frailties](530dfda7-9069-4829-9b54-b2dbb7d2bce1.md) · *ft*
+- [Letter: Mozambique shows how aid cuts can sometimes drive reform](89f4b386-6a4c-4500-a4a1-ebb9a250c2d8.md) · *ft*
+- [Argentina’s Javier Milei hails ‘historic’ win in pivotal elections](766f134b-63c3-41b5-8d5b-bda10cd91760.md) · *ft*
 - [Global stocks rally on US-China trade optimism](5d1d38bd-147e-4140-abed-cf548d8d62f3.md) · *equities*
 - [Silicon Valley called — the 1990s are back](834487ce-2357-40c4-bf45-34562e522755.md) · *technology*
+- [Can Pakistan’s military strongman fix a failing nation?](9fb7dc91-0678-452f-8865-05ee0a1c0704.md) · *ft*
+- [Tax advantage of UK self-employment at record high, analysis finds](00703334-b00e-4ce9-b9b9-36dad40b8c6b.md) · *ft*
 - [JPMorgan offers staff AI chatbot to help write performance reviews](84308936-e277-4ae0-b384-502d60375456.md) · *technology*
+- [UK rail spending benefits economy more than regulator’s models show, RMT says](590f5079-b742-4af4-a8eb-2a869e8c1de6.md) · *ft*
 - [The need to tighten UK fiscal policy is also an opportunity](10444f44-e288-4616-8a60-7dd29b2ac6fa.md) · *martin-wolf*
+- [We’ve reached peak celebrity-podcast — but an exception must be made for Bill Nighy](4ed51eeb-8bca-42ae-be6f-ab59fa9b06f8.md) · *ft*
 - [Home tech to soup up your dinner – and your security](2e6fede1-c1a1-4cf8-8e94-4401d608f156.md) · *technology*
+- [Saab ready to open plant in Ukraine for Gripen fighter jets](9ab0fdf7-3524-4fb9-a0fa-656ce8209ffe.md) · *ft*
 - [The AI rollout is here - and it’s messy | FT Working It](0434c905-dc57-460c-8cbe-de0c7b713ca4.md) · *technology*
 - [One of America’s best-known watch brands is now from Milton Keynes](d33662b9-1255-4e9e-8fe2-db9ea5a4d9b7.md) · *alphaville*
 - [CPI inflation: a bit better](69266473-b56d-4f87-b151-d401bba378b3.md) · *unhedged*
+- [Thousands of North Sea jobs at risk as Petrofac files for administration](0e473e46-6043-4928-9ea9-975c7560c93b.md) · *markets*
 - [FTAV’s further reading](4a666b29-1b4c-41bb-a683-1b3f8c57baa1.md) · *alphaville*
+- [Sarah Pochin’s remarks highlight Reform’s worsening electoral liability](c09d5494-9c0c-480e-8f2b-73635d86e76a.md) · *ft*
+- [Lithuania warns it will shoot down suspicious balloons from Belarus](19b17f8c-600f-4e5c-a1f0-f8115891d839.md) · *ft*
 - [Ask an Expert — Will China win the AI race?](af1a6ce3-b0ab-41cc-9b52-3e0a11641f20.md) · *technology*
+- [The Age of Extraction by Tim Wu — an urgent, pessimistic take on the dominance of big tech](e1342a2c-c778-47a7-96f9-0a0fef853bbb.md) · *ft*
+- [Keir Starmer’s visit to Turkey overshadowed by espionage row](586d13ff-00fa-4ef4-82c0-f3f183509895.md) · *ft*
 - [Helping you through the big new BIS insurance report](719bfa1d-1cdb-4c7f-a342-2de55e10a63b.md) · *alphaville*
 - [How a high-end Chinese electric-car maker lost its charge](da27eb9d-21dc-432f-9d23-d668c55e1b72.md) · *lex*
 - [And the FTAV chart quiz winner isn’t . . .](2a78aa85-9dea-4be1-b172-921c6c11e449.md) · *alphaville*
@@ -19,7 +32,11 @@
 - [Argentine voters agree to take Milei’s bitter pill](fb29db7b-0095-46fd-99be-08e97da01e9a.md) · *lex*
 - [Zuckerberg appoints former metaverse executive to boost AI efforts](89a089db-432e-44eb-96e3-21f9ffce555c.md) · *technology*
 - [Forge Global explores sale after share price plunge](9e865858-c0eb-4c73-9185-db9f49ea9978.md) · *technology*
+- [UK offshore wind budget puts 2030 clean energy target at risk, say analysts](13d6622a-5c2e-48f7-b1c9-dc537b4bb175.md) · *ft*
 - [China doubles down on industrial policy](e616344a-f372-4fec-9ae9-ef237a82ca1e.md) · *ft-view*
 - [Why China keeps winning the trade war](56862105-01ad-48ac-96bd-907fa5185ea3.md) · *technology*
 - [UK to stop disclosing identity of stock market short sellers](67e9f4f9-a48c-4bc0-be66-bf22f8e2ee40.md) · *equities*
+- [How bad will UK productivity downgrade be for Reeves?](655bcc4f-c2fb-45ef-85ab-f39595d7511a.md) · *ft*
+- [Director of public prosecutions criticised after China spy case dropped](849b257e-59aa-4acd-82f8-f22d17b57c48.md) · *ft*
+- [BNP Paribas confronts its past over Sudan sanctions breach](e8a45624-b174-4311-89f5-e56eafe08c83.md) · *ft*
 - [Google agrees deal to reopen US nuclear plant with NextEra](b8bd9240-50b1-488b-bdcf-5546f6609da3.md) · *technology*

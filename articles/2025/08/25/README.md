@@ -1,8 +1,54 @@
 # 2025-08-25
 
-4 articles · [August 2025](../README.md)
+50 articles · [August 2025](../README.md)
 
+- [Letter: Stop flooding the zone, a child of ’89 urges the FT](f6f508fc-7250-487e-86a7-2a23fc41f69e.md) · *ft*
+- [Correction: Savills](a194338a-02a5-4aa5-a659-97a330f48de5.md) · *ft*
+- [Letter: Stablecoin door is open, but the horse hasn’t bolted](cb4c2c07-64f7-4723-a55e-820d0045019b.md) · *ft*
+- [Letter: Plea for clear conclusions from the Orgreave inquiry](67761099-517e-432c-8a65-2bcb6f158400.md) · *ft*
+- [Letter: Here’s a butterfly clip](52fcc442-b1cb-4c2e-9b2f-20d1d8c86435.md) · *ft*
+- [Letter: London gold market more than proves its mettle](fee9b886-9955-4547-bab4-a5aa206ecc67.md) · *ft*
+- [Schools IB geography class. Africa’s energy inequality: the challenge of bringing affordable, reliable access](7765cb65-7faa-4228-a40b-7f7478fb8a1b.md) · *ft*
+- [How Asia is coping with Trump’s tariffs. With Mari Pangestu](d7a51979-d035-47b2-a987-38c526f17632.md) · *ft*
+- [Trade war deepens decline in China’s economic powerhouse province](488ee3c4-7545-4c2f-a42b-ae32dcc421a0.md) · *ft*
+- [The ultimate status symbol? A big family](a4025e93-7552-4f8f-8ce2-e785a7d950a4.md) · *ft*
+- [Global famine deaths rise as leaders use food as a weapon](a8f68db8-c083-491d-aa07-9273c4afd177.md) · *ft*
+- [An ode to telegraph poles in an age of giant pylons](db56dfa9-9247-469f-9dc9-9b9a86ff782c.md) · *ft*
+- [Publishers race to counter ‘Google Zero’ threat as AI changes search engines](f7a0eb8e-ff5b-42ae-b882-4815dbb38653.md) · *technology*
+- [Wealthy UAE residents look to snap up prime London property](4a5b93e4-a11b-4eea-960a-7423903c1663.md) · *ft*
+- [Investors pile billions into New York office market](8d1c9978-353a-4a2b-81d3-0d4113ce0b85.md) · *markets*
+- [Heirs & Graces — an enthralling chronicle of the British aristocracy](bf03e04f-e6e4-4eb9-953c-9fef5751b8d3.md) · *ft*
+- [Labour market wobble will push Federal Reserve to cut in September](a9e80207-0842-4e11-9934-343bc6551589.md) · *ft*
+- [Grant Thornton cuts bulk of UK secretaries](fad53043-ea9d-4aa9-80b6-97f983a4eccc.md) · *markets*
+- [Can women’s sport turn itself into big business?](6cad2d63-89ed-4817-b4bf-c8792a367ac1.md) · *ft*
+- [Cutting public holidays to boost growth? Don’t bank on it](6380bf08-94a6-494d-9998-efae3e7adf9a.md) · *ft*
+- [Jay Powell’s risk-averse stance at Jackson Hole missed an opportunity](b65767cb-0641-48b9-b57f-716a860c1faa.md) · *ft*
+- [Richly illuminating new podcast asks What Happened to Counter-Culture? — review](b91535f4-bab9-44a9-9837-ee1858f95635.md) · *ft*
+- [Wall Street’s September Fed rate cut bets still hinge on next data](646a2d18-97c5-41d9-81c5-a712d0199ec2.md) · *ft*
+- [Drive to succeed: Cumbria university pioneers fresh approach to rural healthcare](79e63e61-58a1-40f8-aa88-2d946f9be191.md) · *ft*
+- [Norwegian oil fund strikes ‘right balance’ on Israel, says Stoltenberg](845f8d6f-50d9-4423-a122-913511de377b.md) · *ft*
+- [Transcript: Jerome Powell triggers market bets on a September rate cut](aa226632-ec28-4068-a465-e7ad8d603964.md) · *ft*
+- [How SoftBank’s Masayoshi Son became Donald Trump’s favoured foreign investor](4008c2ed-0be3-4c06-baf5-3c54be5e1e2e.md) · *technology*
+- [Transcript: How Asia is coping with Trump’s tariffs. With Mari Pangestu](d7715c50-8d54-4623-91de-ca1d4bea4773.md) · *ft*
 - [FTAV’s further reading](1ea9953f-b129-4277-9bff-be7f520cc715.md) · *alphaville*
+- [Evergrande delisting marks end of era for China’s property sector](1b11a168-8a19-4ba2-ab5d-b51fcf3bed1e.md) · *ft*
+- [UK gender pay gap understated for past two decades, report finds](4cb19300-0586-434c-8291-a77126789357.md) · *ft*
+- [Germany vows support for Kyiv despite unease about boots on the ground](2179fa33-9483-48fb-a877-2fa0448cc3b5.md) · *ft*
+- [US banks lobby to block stablecoin interest over fears of deposit flight](7c4746d7-02e8-4c60-a96c-b51eb21a7bf1.md) · *markets*
 - [The devastating global boom in narcotics](748e9bcd-b57d-437d-9f5a-993d4ca4bfa8.md) · *ft-view*
+- [We Computers — a genre-blending, time-bending, poetic novel](17724d45-c80c-42bc-b828-1ecf0518749c.md) · *technology*
+- [Silicon Valley gets the ‘Hamilton’ treatment](eee596be-3889-4859-b8a2-b86211f7cec7.md) · *technology*
+- [China has laid a rare earths trap for the west](5cd7bccb-24cb-46ec-935a-1da262e435e1.md) · *markets*
+- [Is John Bolton right?](78b2c446-2513-45a3-bf0b-172c85008659.md) · *ft*
+- [Israeli forces kill 5 journalists in Gaza](323aa431-1830-4921-b36f-b5128530c89a.md) · *ft*
+- [Donald Trump says he wants to meet Kim Jong Un again as he hosts South Korean president](a228206a-a761-4947-a3cb-4913280e9cce.md) · *ft*
 - [JAB’s big coffee merger leaves everyone else with the dregs](6c8d74b1-512f-4936-8063-885f15c88883.md) · *lex*
+- [Porsche shelves plans to produce own batteries as EV demand slumps](a88d666c-361b-4ef7-ab26-cc070b5040cc.md) · *ft*
+- [Elon Musk’s xAI sues Apple and OpenAI over ChatGPT and iPhone integration](f4f8e341-0b28-4b53-85e6-3961ade0c881.md) · *technology*
 - [Place your bets on the rise of the US prediction market](567c3f3a-5fb3-45d2-a4c5-def357e9cbc5.md) · *lex*
+- [Sinaloa drug cartel kingpin ‘El Mayo’ pleads guilty in US court](d12454cd-5d90-4f58-b356-70ec08044e68.md) · *ft*
+- [Dirigiste-in chief: Trump opens the door to ‘state-run capitalism’](0e7b6d49-446a-4ed7-a523-477e04aff771.md) · *ft*
+- [FirstFT: Donald Trump says Fed governor Lisa Cook is fired](a19b78f6-392a-40e9-a858-86f0dbbb5c78.md) · *ft*
+- [Norway’s oil fund sells Caterpillar stake over Israeli allegations](31387962-398d-4809-950a-6353f9178728.md) · *ft*
+- [FT Crossword: Number 18,144](b48868ea-e55a-4558-90b8-a00d8d933939.md) · *ft*
+- [UK unemployment rate set to hit 5%, think-tank predicts](c8d6b705-55fb-47f6-a2fb-5b99c4a00dcd.md) · *ft*

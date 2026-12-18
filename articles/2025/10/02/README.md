@@ -1,31 +1,79 @@
 # 2025-10-02
 
-27 articles · [October 2025](../README.md)
+75 articles · [October 2025](../README.md)
 
+- [Letter: Hongkonger urges UK to embrace a digital ID card](abe55dbe-e5dc-4585-9c2d-84922442ae0c.md) · *ft*
 - [China curbs use of Nokia and Ericsson in telecoms networks](7d08731c-189e-4835-8cfa-048fe68611bd.md) · *technology*
+- [Nigeria’s pivot to solar power](cdcc3651-62c8-4b6d-a466-0e071f1fab20.md) · *ft*
+- [Start-up takes aim at ageing with drug to block cell death](72f5be54-3036-45ab-927c-179d42199a6e.md) · *ft*
+- [How should workplaces reframe diversity and inclusion practices?](b48fb638-d5ad-4b3d-b78f-75dac667fd7a.md) · *ft*
+- [‘Air bidding’ and other tricks of the auction trade revealed](514a0427-0f17-4bf6-9400-00d117c1d89d.md) · *ft*
 - [Enshittification by Cory Doctorow — a manifesto for fixing the internet](5efa975d-9994-42e3-a718-5924e71e0938.md) · *technology*
+- [Musician Neko Case: ‘The thing nobody tells you is that at 55 you’re going to feel excellent’](c9ae406d-72cf-498f-928e-1ea0c59b980e.md) · *ft*
+- [Big private equity groups risk harming sector’s standing, warns Neuberger Berman](5a567b28-2404-4beb-b4a2-9eee9d1ae593.md) · *markets*
+- [Abu Dhabi vs Doha: the battle to lure residents beyond Dubai](0e2c7fd0-0cca-434a-99aa-7e74dbb85339.md) · *ft*
 - [Volkswagen revives struggling tech unit crucial to its future](477fb366-ede5-4951-bef7-252c01260820.md) · *technology*
 - [Sportswear’s perpetual also-ran Puma deserves a second shot](aeb17ab6-fc86-4c78-8d65-d5cc7635ebde.md) · *lex*
+- [UK retailers set to escape top business rate tax band](bb92cadf-2274-4de4-a579-cbeee3c0df92.md) · *ft*
+- [Russian missile upgrade outpaces Ukraine’s Patriot defences](078b8e70-a58c-47cc-b573-598850dd5685.md) · *ft*
+- [Postcard from France: Oxford’s Alpine outpost](abad6572-c69f-4b47-99a5-89625bfed7f3.md) · *ft*
+- [Trump’s lifeline won’t stop Argentina’s president repeating old mistakes](6ed386e3-642a-4564-bfdd-3db3470656e7.md) · *ft*
+- [Why Japan resents its tourism boom](dbd20e5d-5a7d-4c0c-8f83-fb54c5aca9cb.md) · *ft*
+- [Egon Durban’s $55bn buyout bet raises stakes for Silver Lake](df28c965-adb6-4ac8-82ce-e52bc682e4fc.md) · *markets*
 - [Music labels close to landmark AI licensing deals](1a1ae15b-af1a-4daf-8d1f-4c8a7db77865.md) · *technology*
+- [Think twice before rushing to fix the UK’s broken property taxes](e587fec2-3a3a-4d2b-8dc8-2cd765ec28ce.md) · *ft*
+- [UK business secretary approved £1.5bn JLR loan guarantee despite civil service concerns](33d91816-514f-4da1-b6dd-abedbc21df61.md) · *ft*
+- [Rachel Reeves braced for huge hole in UK public finances after productivity downgrade](efed5b1f-0a3c-4f94-9d7c-64c57445f4ad.md) · *ft*
+- [Transcript: Nigeria’s pivot to solar power](3d88ab1b-c98d-4b94-b880-c43a8e4d1627.md) · *ft*
+- [‘No winners here’: US politicians in blame game over shutdown](93b8bf3c-acfc-4b17-abbf-5e2436ace245.md) · *ft*
+- [Transcript: How to get immigration right. With Adam Ozimek](d76dbf6d-7fb5-4fd3-9acb-9e23169625d7.md) · *ft*
+- [Transcript: The largest leveraged buyout in history?](0640aa3a-6e06-4019-8879-87bc69fd8f66.md) · *ft*
 - [SK Hynix and Samsung shares leap after OpenAI deal](52193ddd-bb37-427a-94b2-197af50d1ee4.md) · *technology*
 - [The curious death of manufacturing productivity](4efed04a-0871-491e-b0ee-2665b418e5d3.md) · *alphaville*
+- [Ask an Expert: Can the global economy withstand new shocks? You asked, we answered](b3554f7c-05b7-4d14-95cb-d7a4ae241b20.md) · *ft*
 - [Why the EU failed to make headway on its €140bn loan to Ukraine](214dc782-8900-4531-87ac-3f01e7221849.md) · *equities*
 - [Shadow banks are not outside the banking system](7c707670-ec41-4ae4-9b61-c60d77b89544.md) · *unhedged*
 - [OpenAI overtakes SpaceX after hitting $500bn valuation](f6befd14-6e8e-497d-98c9-6894b4cca7e4.md) · *technology*
 - [China’s overseas EV shifts and a Tenstorrent exclusive](8720ad95-5aac-415a-8055-c1de6f38281a.md) · *technology*
 - [FTAV’s further reading](3bb249ac-9458-4250-b546-5824539fc039.md) · *alphaville*
+- [China asks S&P’s mainland ratings group to ‘rectify’ operations](a42745f4-4c22-4387-821f-3d0188745fe0.md) · *markets*
+- [Kemi Badenoch’s climate gamble doesn’t add up](11542369-31b4-474a-9f34-67c1b4cfadf7.md) · *ft*
+- [Lloyds and Schroders to abandon UK wealth joint venture](19cf36e4-ae0f-4779-9325-98bdc29ecdf2.md) · *ft*
+- [Denmark loses £1.4bn London tax fraud case](aeac7139-e4f2-48d8-a486-1b233893266a.md) · *ft*
 - [Japan days away from running out of Asahi Super Dry after cyber attack](bb86349f-0ad8-432b-a62a-fdd63b3b76ab.md) · *technology*
+- [Two killed in attack at Manchester synagogue](37796141-ac7b-44ed-a40a-88b857d62868.md) · *ft*
+- [Why 94 is the new 54 for moguls](99984892-60ec-4d59-8c14-b20439f9e1c0.md) · *ft*
+- [Can Paris and Berlin rescue their joint fighter jet project?](5a5c214a-dd43-431f-b971-fa220089f27e.md) · *ft*
 - [Is the iPhone 17 Pro Max worth the upgrade?](70c4525e-8f31-49cb-9f46-83ac7f0ff910.md) · *technology*
 - [France detains captain of oil tanker after Denmark drone incursions](575db002-5cb0-42cf-b116-8688558cc81f.md) · *technology*
+- [Bank of England swaps business data after publication, casting doubt on figures](077fe315-3516-40e8-9241-51a13605cd21.md) · *ft*
+- [Beauty and Bahrain: inside the home of pearling scion Faten Mattar](8832e4df-313c-4af9-8d2a-0e2e4a791b6b.md) · *ft*
+- [Can Japan pull its offshore wind industry out of crisis?](2926a63a-8f58-47c1-a2a3-818ad463fd18.md) · *ft*
 - [Preparing for politicised dollar liquidity](36cf1869-7416-4768-8084-d650caf218bf.md) · *alphaville*
+- [The high cost of breaking Labour’s promises](0a007a67-6bfc-499b-aa3b-96384f156e55.md) · *ft*
+- [Europe’s junk borrowers flock to Nordic bond market](fdab925f-9792-4143-b949-fc8c79f489fa.md) · *markets*
+- [A rent freeze is not the answer to New York’s housing crisis](50ca59a9-4618-45b8-b96a-d46d983312f3.md) · *ft*
+- [Shadow Ticket — all the colours of the Pynchon rainbow](9808726a-253d-4eb4-8fec-31528c3290e4.md) · *ft*
+- [Daniel Křetínský exits Thyssenkrupp to make way for Naveen Jindal](256226a1-29e0-401c-a9eb-075ba9342b03.md) · *ft*
 - [Walmart steps up automation with labour-saving sensors](3bc2afe8-aaed-4224-a0b9-7a0e2e5dd603.md) · *technology*
+- [Who has the upper hand in US government shutdown talks?](566581c5-be09-4f40-a415-7e1bd62008cb.md) · *martin-wolf*
+- [Tesla sales hit record as US buyers rush to beat end of tax credits](e1ee7a39-d70b-4d0b-a7ad-1c9865224647.md) · *ft*
+- [US labour market indicator suggests little weakening in September](8728c1b8-0923-4b1a-9f08-204717c8ada5.md) · *ft*
 - [Drone attacks threaten us all](e6da1a56-060b-441b-9bea-893efde96234.md) · *technology*
 - [New approach to credit scoring data could reshape US home lending](16b1f2b3-a992-4d17-a10e-4841d08bdb0d.md) · *equities*
 - [AstraZeneca’s US listing to leave £200mn UK stamp duty hole](43360b38-a4c2-4aeb-84e0-0fb2e43b4d17.md) · *equities*
 - [America risks a dangerous dependence on Chinese chips](8ee64d45-c1f6-408f-a1b6-bcd4dfed0a32.md) · *technology*
+- [Urchin film review — Harris Dickinson’s tender tale of homelessness and addiction](848f5fde-e8b6-43f6-984b-5fc10411fbcc.md) · *ft*
+- [Mr Blake at Your Service! film review — John Malkovich brings weirdness to a French comedy](e14e211f-3250-4f48-a9e9-5f4c07e7062d.md) · *ft*
+- [Young Moroccans join wave of anti-government protests](c8c58481-e82d-4448-9e90-0d06856642fc.md) · *ft*
 - [How Coty ended up as Big Beauty’s ugly duckling](def53ae9-87d5-4631-8116-81af05c4be29.md) · *lex*
 - [AI comes to the video wars](8d2dde0c-d69d-4d05-bbe2-fd6357609f9c.md) · *technology*
 - [America’s senseless government shutdown](9e8f0576-5f6e-4b0a-9238-56b4e1d5a0f4.md) · *ft-view*
 - [Buffett faces off against himself in Occidental carve-up](5dc1337b-870e-4813-8ee9-88b809ef289f.md) · *lex*
 - [Risk of AI bioweapons laid bare by flaw in security software, scientists warn](fe224712-9c9a-4a56-8f5b-70aa66aaf1fd.md) · *technology*
+- [FT quiz: the week in news](567787d3-689e-450d-8bfe-c423c6c168b2.md) · *ft*
+- [Australia rolls out ‘ghost bats and sharks’ in defence spree](9223e4d7-f069-43d0-b01f-d2cb55662fad.md) · *ft*
+- [Italy’s deficit will fall to 3% this year, predicts government](95a7ce9b-936c-4a98-bcf9-16cccd67a927.md) · *ft*
 - [Convicted moguls Sean Combs and Miles Guo ponder AI platform after jail](1ef89fb5-c243-46fe-8edd-423400bd3bc8.md) · *technology*
+- [FT Crossword: Number 18,177](20bbb6da-80fd-4217-a8be-aff5676d4e91.md) · *ft*
+- [US government shutdown leaves traders ‘flying blind’ on jobs data](3d7067f4-6eb2-43cc-bdbd-1fd116cfc805.md) · *ft*

@@ -1,14 +1,16 @@
 # 2025-06-09
 
-76 articles · [June 2025](../README.md)
+103 articles · [June 2025](../README.md)
 
 - [Hong Kong rate slump is a warning light for global markets](6393d83d-67cb-4c79-9fbb-9d30d587ee9f.md) · *markets*
+- [Harvard in talks with universities to host students hit by Donald Trump’s visa clampdown](65b48cd9-f1c0-42b3-8a46-8d91dba56f24.md) · *ft*
 - [Letter: Tax and interest rates require central authority](91df4092-8447-425b-be41-e8c085d843a2.md) · *ft*
 - [Letter: Section 899 was designed to boost tax sovereignty](f7c013a2-d75a-4a14-81bb-c88b148c8827.md) · *ft*
 - [Letter: Biology and AI converge to create a revolution](6e575444-15ef-4b03-8980-0a5f715ed145.md) · *ft*
 - [Letter: US budget bill really could be beautiful — for Europe](a37fa369-f991-401e-b5ac-fdb8c0597a56.md) · *gillian-tett*
 - [Letter: Canada should stay out of Golden Dome arms race](56aca5a4-a54c-4882-9501-106861430530.md) · *ft*
 - [Letter: It’s time forever chemicals were consigned to history](5ae75e0b-3fa5-4651-805f-cec0ad6f33fe.md) · *ft*
+- [Letter: Swiss labour market rules underpin strong economy](9e5732b7-fd40-471b-86c4-89f37b77380b.md) · *ft*
 - [Letter: Questions need to be asked about the Federal Reserve’s losses](e1263626-c59c-4787-9479-2fe2b9fdf6a3.md) · *ft*
 - [This AI is amazing and there’s only a few embarrassing, critical errors](fee7dba9-2f5c-4f82-b91a-08c77811bf9b.md) · *technology*
 - [Disrupted or displaced? How AI is shaking up jobs](5009fd1e-85db-433f-aa2b-55d9b88b6481.md) · *technology*
@@ -25,39 +27,58 @@
 - [Syria to reconnect to global economy after 14 years as pariah state](75a1148f-81d0-4736-b156-888f6cf0db2f.md) · *markets*
 - [Surviving Syria’s Prisons BBC2 review — a former prisoner returns to detention sites in hard-hitting documentary](9263193c-3571-4511-b047-8a7869798a51.md) · *ft*
 - [Norway’s oil fund calls for urgent reform of European capital markets](4ad33d63-c518-4d1b-9c67-7bf4e45b45cf.md) · *equities*
+- [John Kerry: Our oceans are in crisis — this is the chance for the world to act](83427cfc-e422-4dae-b3dd-0b823a299742.md) · *ft*
 - [The high risk adventure playground that awaits pension investors](e67a26d6-5b7b-430d-8c95-93f592c8a9c9.md) · *markets*
 - [Can Japan hold on to its ‘indispensable’ companies?](e3e9e2f7-5ff1-4526-add4-f21dbc19bc03.md) · *technology*
+- [Old Kiln by Jia Pingwa — fighting for position in China’s cultural revolution](28b867e6-ad5e-408b-b68c-fe1b450a90db.md) · *ft*
+- [Seaweed conservation ‘inadequate’ to fight alarming loss, report finds](b815adea-2967-482f-b0ad-5b5091a96ff7.md) · *ft*
 - [Hedge funds circle distressed French private equity-owned companies](8aa9af37-0e56-4e99-a2ce-663f30c9953a.md) · *markets*
 - [Could ex-reality star Rylan be the next great celebrity interviewer?](d978d12d-7621-4d99-98dd-db0007aeb59c.md) · *ft*
+- [Who comes after MBS in Saudi Arabia?](b69284fa-c72c-4c6d-9f03-981489dfd5e2.md) · *ft*
+- [How blue bonds could give a boost to ocean finance](7d369493-f1af-4955-b29e-1f0d23bc514b.md) · *markets*
+- [Transcript: Who gets to be Italian?](a7e64e43-788d-474e-af5b-7cfaf3b7f76c.md) · *ft*
 - [Why are the UK’s industrial electricity prices so high?](f3bcd4a4-0a5f-4fc1-ad8a-cf2530e6001a.md) · *ft*
+- [Shipping lines go cool on Arctic Ocean route](90c5257c-4358-471f-9acc-01a2901c2828.md) · *ft*
+- [In pictures: cyanotypes shed light on clothing waste at sea](4127bf88-fff8-4b8f-b1ed-03662d3fefcc.md) · *ft*
 - [Château de Beaucastel’s new £15mn ‘wine chapel’](14f7c57c-8da0-4679-bff3-68f89f40f6f5.md) · *ft*
 - [A first look at Somerset’s magical ‘Osip 2.0’ restaurant — now with rooms](c0874ec9-1091-46e2-9d27-5b4329190525.md) · *ft*
 - [The two brothers battling to run media empire Bertelsmann](80027e45-5f3e-44be-bc9b-70c4b580fc0c.md) · *ft*
+- [Reform UK gains support in areas with high child poverty](f0fc0553-7a4e-463c-b269-da0d0b40860b.md) · *ft*
 - [Donald Trump tests limits of presidential authority by sending troops into Los Angeles](4f521401-0181-4a83-8c56-590a5f7a9ce2.md) · *ft*
 - [How we made it: What are ‘zombie fires’?](bb642860-e3ad-4409-9ef2-3ffbb09799c8.md) · *ft*
 - [How Russia’s grinding advance complicates Ukraine peace push](1f6f1b42-f3ed-46f9-8bc8-a5072c2e72e6.md) · *ft*
 - [Oh no they’ve posted about quantitative tightening again](6eb96f64-9b3f-40b1-9105-5ef082700356.md) · *alphaville*
+- [Asset Management: Big investors shift away from US markets](2e33c8e9-2447-40f5-98ab-4de6911d772c.md) · *markets*
 - [FTAV’s further reading](98aa2694-22ac-438b-919a-466da20d7a8e.md) · *alphaville*
 - [Tesla after Trump](15f54ac7-1ac3-4b0c-9067-2335b5950fec.md) · *unhedged*
+- [WPP chief steps down as advertising group struggles with rise of AI](789d3da2-6c75-4ada-ba57-35631876c7d0.md) · *ft*
 - [Jimmy Lai’s son accuses UK of ‘weakness’ on his father’s detention in Hong Kong](718e6087-bbe9-4fc5-83cd-2ebad8522768.md) · *ft*
 - [Israeli navy intercepts Gaza aid boat and detains Greta Thunberg](16a400e0-7ff1-476e-a7d2-e69fd29f7a05.md) · *ft*
+- [US chipmaker Qualcomm agrees to buy UK’s Alphawave in $2.4bn deal](7809d815-0a7f-4c79-8026-18a1ccdf2d2a.md) · *technology*
+- [US quantum computing company IonQ to buy Oxford university start-up](dde7bac2-cacb-4deb-9223-5bcfe285db15.md) · *technology*
 - [Political will is missing link in Labour’s child poverty promise](13136ff5-3ed8-4abd-be86-0b34fbe5508c.md) · *ft*
 - [Starbucks to cut prices in China](8b2ea9e2-3299-49c6-8b09-6deeaf878f58.md) · *ft*
 - [From finance minister to fugitive: the targets of Ghana’s anti-corruption drive](01a7b7f4-b697-407f-bd64-6694f23a4168.md) · *ft*
+- [Gay’s The Word: the proudest bookseller in Britain](e4f62b0b-4934-4e01-bebe-9351d9bfe244.md) · *ft*
 - [How Kelly Ortberg is piloting Boeing from crisis to cash](dbb134f6-3f7a-468f-a8fc-3c36fe429ff1.md) · *ft*
 - [Les Trois Rois: Basel’s only five-star relaunches with a Herzog & de Meuron twist](10469cd8-fb05-4817-8559-551efc8501f2.md) · *ft*
 - [The UK Aids quilt is more relevant than ever](22c2699d-64c3-451c-b35e-bccac4046fc6.md) · *ft*
 - [Japanese hotel group plans to buy $5bn of bitcoin](9114a31b-4d64-498a-b4fb-fbd23422dbdb.md) · *equities*
+- [Renault asked by French government to make drones in Ukraine](51039f62-8acd-4444-9d4e-c6ddb0c9df8b.md) · *technology*
 - [‘Light, androgynous and chic in the heat’ — in praise of waistcoats](608cab92-2ba3-41b0-96b1-51c879b1060b.md) · *ft*
 - [UN development chief on the ‘life-threatening consequences’ of foreign aid cuts](8230ac2b-9d3d-4d35-9c78-db9665b74236.md) · *ft*
 - [Rachel Reeves to restore UK winter fuel payments to most pensioners](bdf3b3f6-b1aa-43b1-bb5c-e5e89809075f.md) · *ft*
 - [Nvidia chief says UK lacks digital infrastructure as Keir Starmer pledges £1bn for AI](cc04adfb-81b2-477f-b85c-ce042e8f83a8.md) · *technology*
+- [Donald Trump’s tariff calamities are the least of it](7536335f-fe02-4ac3-afd7-3efe88a69444.md) · *ft*
 - [What Musk can learn from Ma and Khodorkovsky](2626decd-00ce-45cd-bff9-8fb72cee2a35.md) · *ft*
+- [Miss Myrtle’s Garden brings a tender touch to thorny subjects — theatre review](bef3ea06-1c94-4300-9920-b0a7a7e02c3b.md) · *ft*
+- [Warner Bros Discovery to split its TV and streaming businesses](2e04531d-2306-4df8-945f-926c448c219a.md) · *technology*
 - [And the FTAV chart quiz winner is . . .](f4f0641e-71f5-48d0-95aa-9b1da2416dc0.md) · *alphaville*
 - [Advent swoops for London-listed Spectris in £4.4bn deal](44a2aa92-521f-4684-a0f7-6ca1ecb97b66.md) · *markets* (technology)
 - [Ken Moelis to step down as chief executive of Moelis](9ebc9321-dbf5-4c71-90c4-4f16a2e07d88.md) · *ft*
 - [The lesson for America from ‘Spiderweb’ and the drone wars](e5418bff-ae29-4335-9f69-1c90d598d54a.md) · *ft*
 - [Spies, spinners, solicitors: Builder.ai’s ‘perfectly normal’ creditor list in full](16ee837a-1d89-448b-8a33-9741025334d6.md) · *alphaville*
+- [BBC World Service faces Foreign Office funding cut](eb141afe-1f86-4d43-95d2-82030efaeb39.md) · *ft*
 - [Chess: Carlsen scrapes home in Stavanger as he ‘no longer enjoys’ classical chess](50a9d9a9-81a0-4120-b7a0-b445517e12dc.md) · *ft*
 - [Italy’s citizenship referendum fails after voters heed Giorgia Meloni call for boycott](434eadd2-21bc-4ca2-9b04-a246fc229d6b.md) · *ft*
 - [Trump is provoking LA to fire up his base](b68cdc78-1243-4906-bfec-3fd1e87735cc.md) · *ft*
@@ -68,13 +89,19 @@
 - [Spain’s attorney-general targeted by judge in media leak probe](d51c1ca6-8e35-4eda-8949-af38c2f8b5ff.md) · *ft*
 - [Trump administration to deploy hundreds of Marines in Los Angeles](48c14c03-56ae-4aed-b825-3684e7eb4db9.md) · *ft*
 - [Trump’s show of force in Los Angeles](4166c03f-ade1-4345-a695-6f5ad3261587.md) · *ft-view*
+- [Trump eyes easing US chip export restrictions to secure Chinese rare earths](8e2850c5-e23b-45fe-9e6b-d15d94638a22.md) · *markets* (technology)
 - [Britain could have its own committee to save the world if it wanted](d7d40359-9ddd-4533-9530-044522b4a26d.md) · *ft*
+- [Yvette Cooper told to find savings elsewhere to protect spending on police](bb7e4ef0-7420-48ad-935b-bb6c739c1ffe.md) · *ft*
 - [Main distributor to Amazon’s Whole Foods hit by cyber attack](5b11eb25-b50f-4de7-af89-a14ea3625982.md) · *technology*
 - [Thames Water bosses were set for £18.5mn before outcry over bonuses](5034c5ea-8550-4cc1-98ef-d399d8e6c6c1.md) · *ft*
 - [Apple to give app developers access to its artificial intelligence models](eaeb13ef-a3ba-440d-b1e4-ab07639d0777.md) · *technology*
 - [US accuses Russian crypto entrepreneur of money laundering and sanctions evasion](8c2a251b-64e8-48ba-a000-356486490ecf.md) · *markets* (technology)
 - [OpenAI expects subscription revenue to nearly double to $10bn](1ffc5fe7-6872-42a0-8b98-dc685f9c33c6.md) · *technology*
+- [BlackRock seeks dismissal of Texas antitrust case over coal production](a7a27217-8605-40bd-932a-0853c3fd49cc.md) · *markets*
+- [Rachel Reeves plans ‘housing bank’ to deliver cheaper financing for builders](5a833f1b-c77f-4abb-a0b2-4d9f81e4f1e4.md) · *ft*
 - [Robert Kennedy fires members of panel overseeing US vaccine policy](ac991d13-a3c5-4cc3-b66f-1a848b52ac0d.md) · *equities*
 - [FirstFT: Trump administration to send 700 marines to Los Angeles](2820a035-3a13-4071-8267-78dd42177eba.md) · *ft*
+- [FT Crossword: Number 18,077](44902fc8-ed10-4326-bb84-69a9d5fc89c7.md) · *ft*
 - [Eurostar plans Frankfurt and Geneva services to tap demand for greener travel](55a631f2-a54a-412f-b4ac-eb924f586b4f.md) · *ft*
+- [UK pledges £11.5bn of new state funding for Sizewell C nuclear plant](e017efeb-0a9c-4d30-894f-86037a096984.md) · *ft*
 - [UK retail sales growth slowed in May, casting doubt on consumer resilience](efdadd0d-f34f-41b1-a7f3-9ae79d6c0bbf.md) · *ft*

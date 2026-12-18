@@ -1,6 +1,6 @@
 # 2025-05-30
 
-113 articles · [May 2025](../README.md)
+120 articles · [May 2025](../README.md)
 
 - [Letter: Brexit referendum redux](a6947c05-e7bd-4b00-ab51-65db808419b8.md) · *ft*
 - [Letter: Sexy Lexy!](8e0fc570-e6b8-40ca-873a-4e1416f63465.md) · *ft*
@@ -12,6 +12,7 @@
 - [Letter: Washington defence policy puts too much faith in tech](b866d9c4-8c3d-441c-921f-be34679e6a53.md) · *ft*
 - [Letter: Mann on Russia: ‘A nation that has time and can wait’](00331c63-678b-4e17-b6ba-11089376adbe.md) · *ft*
 - [Letter: US health reforms must avoid partisan division](bbee4703-2a90-4efd-ada9-b99ec48d5ee6.md) · *ft*
+- [Thames Water fined £122.7mn in river pollution and dividend payment ruling](2360bd76-dace-449b-9411-a2de892c8725.md) · *ft*
 - [Chinese tech groups prepare for AI future without Nvidia](bb1315e8-27df-4a93-a4dc-11e2883fdde3.md) · *technology*
 - [India’s Ola Electric has a rough ride](c9cd433b-cf8e-4bcb-ba47-8cf52bfd97d7.md) · *ft*
 - [Trump’s tariffs in legal limbo](3b80fb9d-3bf7-4eec-ac7e-c826a4d7b684.md) · *technology*
@@ -23,6 +24,7 @@
 - [New Stellantis CEO: the water-polo player charged with keeping Fiat and Jeep afloat](d99b56dd-f26c-42f0-b485-4b7993e1c9fe.md) · *ft*
 - [There’s a ticking time bomb in Trump’s ‘big, beautiful bill’](96e9d529-32d0-424e-8024-d62235df0efd.md) · *gillian-tett*
 - [Poppyland — DJ Taylor’s wistful short stories of lives lived in the margins](ec1dba74-9ca7-401a-9897-f2a558b0468f.md) · *ft*
+- [EU to launch age-check app as pressure builds on Big Tech](6b672468-a085-47dc-b195-daa98d6a591b.md) · *technology*
 - [Transcript: Trump’s tariffs in legal limbo](f73cc688-8719-4aba-8593-a48a20870fee.md) · *ft*
 - [Investment managers accused of misleading market over ‘active’ ETFs](1b4c6b2c-a08d-4d38-b356-6abae01fb085.md) · *equities*
 - [Inside the battle to save patients in Gaza’s last hospitals](a0bebb6a-fc2e-40bb-bec9-18287b8cdaaf.md) · *ft*
@@ -34,12 +36,14 @@
 - [How rich is rich, anyway?](ae100606-5dd0-45bc-bed9-4323fa90b05b.md) · *ft*
 - [The pitch for growth: will football help regenerate England’s cities?](b49e569a-179f-4c8f-a2d7-f759c821c436.md) · *ft*
 - [Bank of England policymaker plays down inflation risk in call for rate cuts](565e116e-7150-4d9a-a85d-9e025ce5fabd.md) · *martin-wolf*
+- [Drinks groups mount fightback as alcohol faces ‘tobacco moment’](7694549e-08e5-434e-b331-03b1327304dd.md) · *ft*
 - [Pirated football streams amount to ‘industrial scale theft’, report finds](755c9f71-4f10-4a18-a481-692cb4b250eb.md) · *technology*
 - [Scorched ceramics and suspended snow: the Loewe Foundation Craft Prize opens in Madrid](8340746d-8803-4be2-b0da-1cbffaac2c4c.md) · *ft*
 - [Miley Cyrus: Something Beautiful album review — an exercise in slickness and versatility](a03b1741-b09c-4028-9d22-afe10c1d63cf.md) · *ft*
 - [Budget cuts threaten UK soft power, warns government adviser](2981be3a-5f01-424b-bc19-de2bedc6ac17.md) · *ft*
 - [17 jolly things to do in June](a0ad3fe2-3f5c-4d35-8a48-592d57c7fe82.md) · *ft*
 - [UK fuel payment U-turn risks turning £1.5bn cut into net cost, analysts warn](54fffe68-2300-4631-bff9-a4ff97024d76.md) · *ft*
+- [University places for science and engineering fail to keep pace with UK demand](f1c77532-d2e5-45c1-922e-1ab53bc28520.md) · *ft*
 - [Nigeria cracks down on ‘spraying’ money at parties to defend currency](22a7ac11-a41b-4864-bcf6-183c4bfb7237.md) · *markets*
 - [McKinsey & Co runs the consultancy playbook on itself](da57d309-4e79-4f7b-a7a4-2702bcb2201b.md) · *lex*
 - [Trump tariffs take Detroit and Windsor from ‘best friends’ to verge of break-up](32ea54bf-a732-4664-8ac2-502389bdb99d.md) · *ft*
@@ -67,6 +71,7 @@
 - [Mini Crossword Number 60](a6cd56e7-13f9-4656-af86-4e8591f9d1b6.md) · *ft*
 - [Binary Puzzle Number 60](5a3efa6f-7f6a-4efe-890c-ad3f8cbce2dc.md) · *ft*
 - [Word Circle Number 60](971ab175-8885-401b-962d-0c8315232ad4.md) · *ft*
+- [Saudi Arabia: A Modern History — tradition versus modernity](8c4c9672-8cfb-4dfc-b840-6de0af864dd8.md) · *ft*
 - [OpenAI risks being undercut by cheaper rivals, says star investor Mary Meeker](1870c6ba-6d8c-441b-b335-cb29055337f1.md) · *technology*
 - [The opportunity in China’s solar ‘overcapacity’](9e155f33-caef-4431-affa-1fe8b678dd3c.md) · *ft*
 - [Could AI make a Scorsese movie? Demis Hassabis and Darren Aronofsky discuss](2fff10ea-f87e-4aaa-ae0e-50d17022dfa3.md) · *technology*
@@ -90,6 +95,7 @@
 - [200-year-old newspaper fights decline of UK local media](4f7c7f91-29a0-4c29-9b46-323238904c69.md) · *ft*
 - [Nissan’s big problem is not profitability — it’s BYD](bb80c9aa-aef3-49f7-8e62-52c2c8a90bdb.md) · *lex*
 - [US goods imports tumble 20% in April as Donald Trump’s tariffs disrupt trade](e5184049-62a4-4ee0-8919-5d06c4e9c70c.md) · *ft*
+- [PCE inflation ticks down close to target, but Fed will remain cautious](cbf9b1d6-6db0-4dae-866e-8bc9eda16c16.md) · *ft*
 - [Reform UK starts accepting donations in crypto](76958f18-b079-4625-a407-476191630d8f.md) · *markets*
 - [Reader callout: would younger UK employees benefit by working on continent?](fda5cdab-0ca3-4804-9b50-ee44ad2d2d7c.md) · *ft*
 - [Europe has a weaker hand than it thinks on Ukraine](677e1326-50ff-4a97-8e90-d8ff2af72b9c.md) · *ft*
@@ -99,6 +105,7 @@
 - [America’s courts versus Donald Trump](4e7d214c-4b3e-40d4-a81c-a61a31d4ba83.md) · *ft-view*
 - [NatWest returns to full private ownership 17 years after £46bn UK bailout](ede5be67-7623-448a-8f4e-ca8bde6aed95.md) · *ft*
 - [Emmanuel Macron calls for European and Asian ‘coalition’ during US-China tension](291eaf47-b291-4fc3-897b-b6619ec335bf.md) · *ft*
+- [Directors’ Deals: Vodafone’s Mucic bets on German rebound](f5263b57-295a-4192-8cb6-862620b09206.md) · *ft*
 - [Why doesn’t government work in the US?](44a69ce3-7398-40f4-9fff-5c89e04b6d38.md) · *ft*
 - [US stock rally faces some stiff tests](4ececb7a-8dde-4fbb-b51e-c2c99219ad7e.md) · *equities*
 - [Investors’ Chronicle: C&C, Pets at Home, British Land](d34bf687-2543-4514-aed0-20c27a0fa903.md) · *ft*

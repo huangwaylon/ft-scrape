@@ -1,15 +1,77 @@
 # 2025-08-20
 
-11 articles · [August 2025](../README.md)
+73 articles · [August 2025](../README.md)
 
+- [BHP and Rio Tinto lobby Donald Trump over US copper mine after new delay](f01a2a75-ee6e-4078-9e5f-3fafdb6b806f.md) · *markets*
+- [Letter: Merit-based hiring? I don’t see it in the White House](12621e97-a2b9-4531-aa37-155bde2311ec.md) · *ft*
+- [Palantir’s relentless rise](33e43b0b-c004-4ed2-b2db-8874b41ac275.md) · *technology*
+- [The Japanese city betting on immigrants to breathe life into its economy](a47b8cc7-bceb-4f8a-8d57-1c4c36754894.md) · *ft*
+- [Off the Rails — was HS2 doomed from the start?](e971521b-2cd1-4dcd-8f39-517ed07733bd.md) · *ft*
+- [The Iranian connection: how China is importing oil from Russia](19cebbc7-c6d7-4050-b80c-0b9f8d334d7a.md) · *markets*
+- [From beauty store to boot camp: Poles sign up for summer soldiering](44826768-36da-4d5d-a477-2adb840a0503.md) · *ft*
+- [Can Laopu become the Cartier of China?](4a064021-281a-431e-87e2-0dfb6ed1b284.md) · *ft*
+- [Coco Capitán: ‘You’ll never see me on my laptop in bed’](eacc6274-7da0-4a94-82c6-01f6ac9c0038.md) · *ft*
+- [Inside Syria’s battle to dismantle Assad’s narco-state](d81e3c6c-c157-4281-92ec-135d70b497cb.md) · *ft*
+- [How we made it: southern Europe’s wild summer](f2eb4aa3-9776-4b85-86f0-681a062dd8c3.md) · *ft*
+- [Thoma Bravo secures leeway to hand slice of private equity deals to other investors](9b14663f-7ee9-4705-ac78-a1e9eb3322a7.md) · *markets*
+- [Manchester United ‘trading off its history’ as commercial growth engine falters](3a6e8b11-5d50-4036-8174-4f3754fdd523.md) · *ft*
+- [Investors warn of ‘new era of fiscal dominance’ in global markets](8478aaac-0d16-4c52-8d8c-caad02785d20.md) · *markets*
+- [Retail investors should stay away from private funds](3a42bba3-4db1-4327-ad5d-fcf75055eb58.md) · *markets*
+- [How the Fed should deal with US stagflation risks](31f050c9-98bf-420a-a750-b508a7afa1d0.md) · *ft*
 - [Why UK property taxes should be overhauled](7ac808e7-637f-472a-9fd0-b96fffe6e7e0.md) · *lex*
 - [Bank rally puts Shawbrook’s IPO ambitions in reach](a9002595-fa50-48c7-9109-6c5269f5698d.md) · *equities*
+- [Spacs are back: no crying at the casino](f49376e0-80a7-4793-976d-f25f9bba5b39.md) · *ft*
+- [Transcript: Is the market too concentrated?](2652beb6-c6b8-488e-b189-c1ec926d584b.md) · *ft*
+- [Is Laura Loomer the Maga world’s Trump-whisperer?](0cab22ae-0b2b-4306-a3dd-8dea7ba2cedc.md) · *ft*
+- [Letter: Did Methodism soften Welsh ethnonationalism?](daec4ad7-a04d-442c-8fc9-e17dd2616f7d.md) · *ft*
+- [Letter: Why employers push back against hybrid working](166fa97b-f9a2-47a1-9585-89a0fe867751.md) · *ft*
+- [Letter: France’s fortified village can inspire English new towns](bae596fe-ac42-414a-82eb-ec0d46e13c0b.md) · *ft*
+- [Letter: Condemnatory rhetoric unlikely to cut it with Israel](cc5e805c-ed46-4626-be77-a20e08302fab.md) · *ft*
+- [Letter: Let’s bill fossil fuel groups for the damage they cause](1ace9b96-4aff-4194-9cf8-10a87fb07ece.md) · *ft*
+- [Letter: Ireland — where bitter foes are learning to get along](190f5947-9f0f-4dbf-92b9-dc8e868a8f5c.md) · *ft*
+- [Transcript: Palantir’s relentless rise](510a2fab-887c-4e16-84d6-fa88540205a8.md) · *ft*
 - [Why every Nik-Nak gets taxed, but Takis Fuego pays low](bc900ef7-2307-4b27-83a4-456b52ef21e2.md) · *alphaville*
+- [Letter: Europe is wrong to pursue a Rwanda-style refugee solution](8c4476e0-625f-4000-b790-6ac9ca55fea6.md) · *ft*
+- [Transcript: What to expect from Jay Powell’s Jackson Hole speech](85cd1d98-5a8f-4c03-b1f3-658587a400fd.md) · *ft*
 - [FTAV’s further reading](cd839879-d969-499c-ad0f-3315a598329d.md) · *alphaville*
 - [The signal from semiconductors](af278419-787d-4234-869f-0c4303202fb3.md) · *unhedged*
+- [New Zealand dollar slumps on outlook for further interest rate cuts](16e0cb5b-2992-4f6d-bc1e-ba65bb2ff79d.md) · *markets*
+- [Correction: Sven Mücklich’s job title](ea6ad295-271a-4966-8353-6729214e6f77.md) · *ft*
+- [UK inflation rises more than expected to 3.8% in July](7a75942f-9b40-4c49-b87f-e0ed3bed83f8.md) · *ft*
+- [Firm UK inflation in July piles pressure on Bank of England](d5d1ff18-e626-4dda-8762-4b6dc3b55bc0.md) · *ft*
+- [Badenoch calls on Tory councils to take legal action against asylum hotels](bbb18ba7-9f06-4952-8fc6-ac96dc8aa942.md) · *ft*
+- [China military parade to show off hypersonic missiles and autonomous weapons](30feb466-c974-4eee-a805-8135468faff5.md) · *technology*
+- [Figma rival Canva valued at $42bn as IPO rumours swirl](fbf2c84c-81bd-4349-88ca-efbff5fb3c89.md) · *markets* (technology)
+- [Strategy on school sites must look beyond today’s baby bust](5ac00c33-e1df-46c0-92ae-1fc055cd5148.md) · *ft*
+- [Bridge: when dummy’s trumps offer salvation, preserve them carefully](05a6bf76-e03b-451e-8904-1bd0018122ae.md) · *ft*
+- [JPMorgan and MUFG near $22bn data centre financing deal in Texas](00261ab8-64d8-43a4-99d9-35a2017dbe2b.md) · *markets* (technology)
+- [Medical research is creating new risks for the plastics sector](0d444747-5b0f-4680-9962-6db8e7b69716.md) · *ft*
 - [Earnings season roundups are stupid](bef00e74-d96c-4f19-91ca-36979ccd0550.md) · *alphaville*
+- [North Sea operator calls for overhaul of UK windfall tax as oil prices slide](b9d999ab-fa43-44c9-9880-092b380a0567.md) · *markets*
+- [Airbus UK workers vote to strike over pay](cbd9b3bf-1f7d-43ed-84c7-058670baf91a.md) · *ft*
+- [Trump’s ambiguity is the worst of all worlds](8bd4ccbe-fd88-4070-bfe9-4c24b9fab54f.md) · *ft*
+- [Let’s not forget the young people without GCSEs](97da37ee-2c26-41a8-b746-959b35aaddc5.md) · *ft*
+- [UK house price inflation accelerates following rate cuts](7c036f7a-66a5-4e4b-9be4-d86a2cdc307c.md) · *ft*
+- [Beware America’s AI colonialism](80bc0d67-faaf-4373-ad18-db15da721054.md) · *technology*
 - [Tech stocks slip as investors rotate towards defensive sectors](b6c96fc7-ab27-42f1-a8f3-aae7937dc939.md) · *equities*
 - [UK flight inflation may have caught a break (in the wrong way)](692d2b9b-844d-4157-99bd-bd89ae07f791.md) · *alphaville*
+- [The mess, the flaws and the rocky love life of the great James Baldwin](512b7dd0-0a2f-4325-b792-7f097cd1b3e3.md) · *ft*
+- [UK ready to oversee insolvency of crucial part of Gupta’s Liberty Steel empire](af4a16c8-e7ce-4e22-ab60-476c2075e9f8.md) · *markets*
 - [TV mergers find friendlier audience in Donald Trump’s America](82abeb78-d079-4a9d-af7e-fde4326e22fe.md) · *lex*
+- [Russia says it must be included in any Ukraine security guarantees](3851eefa-48f7-4bd0-8ac1-6ef241c38714.md) · *ft*
+- [Living in remote areas shouldn’t be a death sentence](61d0e373-529a-4d50-b437-9cde267dd828.md) · *technology*
 - [A super-precise forecast — about the future no less](c0478990-8df2-485c-bebc-14f70d3ce6b7.md) · *alphaville*
+- [Ixta Belfrage’s Brazilian burgers, and other recipes to love](3d5b6407-246c-4c00-a107-2ef9721b43c6.md) · *ft*
+- [The demise of the US bankruptcy lawyer](dd6d9fa1-1a61-478c-9b4f-0725a0564133.md) · *markets*
+- [Meta inflated ad performance and bypassed Apple’s privacy rules, tribunal hears](be6a99d2-22de-48ec-9afa-1d2e2f709afc.md) · *technology*
+- [What are Rachel Reeves’ options for raising property taxes?](7cc6840c-3233-4042-b5f4-0a711f0c8928.md) · *ft*
+- [Hizbollah is not the IRA](306ae5f6-f952-45f9-9c1b-a13275ff23d6.md) · *ft*
 - [What central bankers must tackle at Jackson Hole](ef14953b-53a2-44a8-a35f-715c338bac3a.md) · *ft-view*
+- [Why Trump is really targeting India](dfba92c3-523a-41b2-b940-d10c2ccb340e.md) · *markets*
+- [Gap between UK and Eurozone inflation at widest in nearly two years](25d080e1-ca2b-4c4f-8d9e-b36ba42ce7f9.md) · *ft*
+- [Federal Reserve minutes highlight split over effects of Trump’s tariffs on inflation](8506ffb4-db4b-4b7a-aca6-b6739dd0cc9f.md) · *ft*
+- [Hawkish Fed minutes suggest rate-setters feared tariff inflation more than a slowdown](5ddadacf-6ecd-4d30-b449-ac552d5d2988.md) · *ft*
+- [Citi backs wealth head after hiring law firm to probe bullying allegations](52d796bc-f636-4692-94f0-7b78ba4506b7.md) · *ft*
+- [Valentino appoints fashion veteran Riccardo Bellini as CEO](485e6694-0622-47b6-8b70-a8c2c46a8751.md) · *ft*
+- [FirstFT: China to restrict Nvidia AI chip sales after Lutnick’s ‘insulting’ remarks](b0c932d2-b555-4f9c-bac7-9b83d4eaaecf.md) · *ft*
+- [FT Crossword: Number 18,139](9235b29b-afed-4cc5-a2e0-1832eaab7120.md) · *ft*

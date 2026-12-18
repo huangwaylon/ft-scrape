@@ -1,6 +1,6 @@
 # 2025-05-01
 
-109 articles · [May 2025](../README.md)
+112 articles · [May 2025](../README.md)
 
 - [Letter: Climate change is mission critical not ‘mission creep’](69b859ef-e0d0-46bb-9085-60b9bd992ff9.md) · *ft*
 - [Apple referred to criminal prosecutor for ‘thwarting’ order to change App Store](1ac69bc1-6269-4a18-9757-2528bc1e2673.md) · *technology*
@@ -18,6 +18,7 @@
 - [When does punk protest become hate speech? Irish rappers Kneecap are testing the limits](2a228472-da0f-4d7f-81f3-dbbbf23455ae.md) · *ft*
 - [The Book of Records — Madeleine Thien’s dazzling, time-travelling feat of imagination](ab049199-5922-4730-84fb-4ac6d9a78a8e.md) · *ft*
 - [Clothes fit for an Edwardian](0c12381d-b850-4fde-9ed4-94064cc4eebe.md) · *ft*
+- [Goldman’s Waldron says early US trade deals could set investor views on tariffs](13546a6a-56cb-41c6-b134-84d6c641b98e.md) · *markets*
 - [Foreign companies flock to ‘panda bond’ market in hunt for China hedge](af4ed068-ef31-45a3-a462-3db25b55ce76.md) · *markets*
 - [Norway’s oil fund targets $400mn trading cost savings using AI](6cda7685-40f7-493a-9d24-8355083c8ecd.md) · *equities*
 - [Transcript: Honey, I shrunk the economy](ef6e5271-5c2a-47bf-afd3-b9c2f2d57bce.md) · *ft*
@@ -36,6 +37,7 @@
 - [Letter: How keeping up with the Joneses is costing the earth](dcb4754a-3262-423c-a684-7fb429889f95.md) · *ft*
 - [Letter: A case of ‘bring back the wireless, all is forgiven’](2bf1f015-f476-42e1-bfa1-b622c3c4a4b1.md) · *ft*
 - [Letter: Europe must invest in mobile infrastructure as US has done](aa428f97-2856-4181-908d-3838dd56bd01.md) · *martin-wolf*
+- [Bank of Japan slashes growth forecasts on tariff fears](20911649-d649-49b4-847d-5bb8b692e53c.md) · *ft*
 - [FTAV’s further reading](7b352dec-8395-4b91-a744-3021709ed780.md) · *alphaville*
 - [The UK is exposed to ruptures in global trade even if it is insulated from Trump’s tariffs](a7424a1f-6c62-4d9d-aeae-0ff93ac46f93.md) · *ft*
 - [The US economy: standing strong at the precipice](4260e158-628e-49c4-ac70-9ad022e0ff76.md) · *unhedged*
@@ -45,6 +47,7 @@
 - [The Four Seasons TV review — Tina Fey turns marital malaise into a breezy Netflix comedy](01a76d51-8b13-4fd2-90dd-f2de3f534e2e.md) · *ft*
 - [Tariffs push Apple closer to Asia and Alibaba challenges DeepSeek](9b4dc691-ed86-4d13-8026-321433f76091.md) · *technology*
 - [Local elections 2025: What to look out for](6f6b69b9-cf85-48e7-b4e8-b1fe43114032.md) · *ft*
+- [Rio Tinto shareholders reject activist proposal for review of London listing](2827af46-f208-4c08-a201-2f2db8568cd6.md) · *ft*
 - [Janet Yellen warns Trump tariffs will have ‘tremendously adverse’ impact](800ee820-4a9b-480a-afac-3321bcbdbd62.md) · *ft*
 - [South Korea turmoil deepens as acting leader and replacement both resign](ae3bf1d5-8650-4091-8075-05c91a908f36.md) · *ft*
 - [Starbucks’ turnaround loses some of its froth](f0265093-de72-4c8c-88e5-737dcb4f544d.md) · *lex*

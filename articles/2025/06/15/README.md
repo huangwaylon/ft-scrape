@@ -1,12 +1,14 @@
 # 2025-06-15
 
-82 articles · [June 2025](../README.md)
+110 articles · [June 2025](../README.md)
 
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](02a884b6-6934-461b-b920-72fd28f6e14e.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](05f9e95c-2f12-4566-a2f1-afbdc3f7c9ac.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](0676497b-a477-44ac-9418-27e6550a5d84.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](08f644d8-c431-4d2c-b25a-85cdf3b48de9.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](09765aa3-b233-48f8-82e6-36b0ed45efb5.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](220833d9-91ab-464f-a07c-5e8bc5a79fa7.md) · *ft*
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](2a1e018e-865f-48be-8a14-888869262308.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](2c51bfda-39e7-480f-b0c2-e63567ceaa21.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](30a3fb33-38d7-4f68-ae16-04a2c4ac3bdf.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](32b57704-1b16-4e69-b6ed-9beed4b81810.md) · *ft*
@@ -14,31 +16,46 @@
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](352dfd5e-74f7-44b8-8255-e9b5b8f37ad0.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](357a2df4-4a17-4454-980d-6a01d8bb51ff.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](38120092-77b8-4de7-855e-d6f848073c3e.md) · *ft*
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](44f4556c-6b68-46ab-beb1-794f704e80eb.md) · *ft*
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](56e544fd-572f-4af7-90ca-003f77a8f2af.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](5d960434-f70c-4ab3-8dce-8c14b18cd3f8.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](625a60dd-63b3-4e40-807e-05c04277299e.md) · *ft*
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](66b14a15-54f9-4221-9bb2-75f3392fac51.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](66ffae45-25f6-4642-8626-9af0025350b1.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](6a76564f-ae3e-450f-9e64-7d6c1d507d23.md) · *ft*
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](7262c7e5-969c-4476-8b76-a9c55656560d.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](7451723e-abee-4783-93e4-ff851657bfaf.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](779091a5-6992-460a-b0ea-d86da7406ec5.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](7e1c694d-88ce-4de6-928c-4bbaebf9b1f6.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](8af57cdd-4e6b-4b8d-9024-b44260b2905f.md) · *ft*
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](97667b54-219d-454e-a245-00b5d4b1d7c7.md) · *ft*
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](9abc19ba-6ade-4649-8394-b94e03997700.md) · *ft*
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](a226ae5b-ebba-4e55-a843-c0da1a7f49b6.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](a4bc34a2-8e9d-4ca4-ac20-a108b556cd72.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](a5a05d56-fef6-49a3-8866-09afa53d6029.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](a911c080-9ef1-4b26-8fe0-67aeb64c84a1.md) · *ft*
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](aa2616b0-4fc7-4dd4-802a-1393780eeb99.md) · *ft*
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](ad76267b-9651-4099-a557-b2bc12ffe93b.md) · *ft*
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](b337af45-6943-4fe5-94ef-662c27e29fa5.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](b59f56f5-7fff-41dd-bc9c-b27907b9f665.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](b9613460-ef5f-4621-9ab4-cf7b9ad55ac6.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](bccfe150-4ff6-4317-a698-340236513b4e.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](bf8a5dcc-3d9e-4bfa-9ab9-d2461cb307ec.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](c16ec9b5-61dc-417d-aed0-9e7416be9830.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](c36f258f-247a-4062-bfe6-7f490144e462.md) · *ft*
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](c47a8a29-3f8b-41fa-ac7d-5321bf8b14b2.md) · *ft*
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](c67b2d6b-f328-4046-af86-0d79aae50e68.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](c8a139b0-f7b7-4fef-86f5-31c782aa5f17.md) · *ft*
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](cc143e83-7eba-4c17-9ea4-7c3970f19d2a.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](d0eeb957-b55d-4f9e-870e-7452abb563c1.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](d7d6b6e1-ce65-40cd-aa80-5b0d90b6717b.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](d9733137-c9da-4a72-a98f-9cd01dadb1b1.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](d98a2edf-1da2-47e6-8d20-9ef5c00d17f7.md) · *ft*
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](dbaa99e2-0b9b-421e-84a9-159b320f0c4b.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](dec283a3-b572-488d-8886-4dea53e36fd8.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](df907ce3-0085-43e6-a73c-903419945c19.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](e14fddf2-1204-438b-bce0-8f9f8e7eec83.md) · *ft*
+- [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](e5043641-2f65-43e1-bb0b-af6af691ba1e.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](e63acca8-0ce0-43d3-8f2b-80286cde9b83.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](e7a074ba-b426-4f43-8c23-185b3d488bd0.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](e8b66447-c685-4065-a4e0-4fb2f6ab51b9.md) · *ft*
@@ -48,6 +65,7 @@
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](f7546703-76ed-407d-8500-28aa607a2fec.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](f944a387-1620-423d-9379-1a0ae7f18198.md) · *ft*
 - [Israel-Iran day 3 as it happened: Attacks and threats escalate; Trump says rivals may have to ‘fight it out’](f9cd690a-2346-4ff0-8305-b96aa2aa0063.md) · *ft*
+- [Carmakers battle to find supplies of rare earths as China tightens its grip](b9596651-ccf5-4477-8bc8-256c460b7920.md) · *markets*
 - [StubHub threatens UK exit if government imposes reseller ticket price caps](7cbab211-fac6-43b4-aa74-d60577c3d70b.md) · *ft*
 - [Corporate bond defaults disappear from China’s onshore market](0675ccd9-df5c-440b-baa2-65333196d7bb.md) · *markets*
 - [Wall Street juniors should enjoy their moment in the sun](548343cf-822b-463e-be31-b5f9d6c9fbc0.md) · *markets* (lex, technology)
@@ -56,6 +74,8 @@
 - [Glasses designer Mika Matikainen’s paint box house in Helsinki](456d473b-e11f-496e-b7be-067c2ce655b4.md) · *ft*
 - [Does Singburi 2.0 recapture the magic?](f4697baf-27e0-4512-833c-c624f0250653.md) · *ft*
 - [The sports helping executives stay at the top of their game](272d0c05-c69c-4982-9903-f65becfda3f9.md) · *ft*
+- [Gavin Newsom, California’s resister-in-chief](38c855d7-a76d-4436-b9a1-438e8ea1eaba.md) · *ft*
+- [Australian pension fund Aware Super cites ‘significant’ opportunities in Europe](ee20de60-4787-4a93-afc6-3e2caecdb81a.md) · *ft*
 - [Israeli attacks revive bitter Iranian memories of 1980s Iraq war](61588a30-6dbe-4dc2-8ef3-2200c9a9c929.md) · *ft*
 - [Why cigarette cases are smoking hot](b3329d8b-8dda-4313-b0a4-f63897bf53c9.md) · *ft*
 - [‘Amazon of Africa’ Jumia fights to rebuild investor trust](4279b7c6-624a-4e8b-81ee-1707d8566eff.md) · *ft*
@@ -65,7 +85,9 @@
 - [Russia air attack damaged Boeing offices in Ukraine](c3207934-930b-4769-940c-3e098338a0a8.md) · *ft*
 - [The fallout from Israel’s strikes on Iranian energy sites](7824c70d-0b47-48b8-832a-b8210543ee9d.md) · *markets*
 - [Will Jay Powell resist pressure from Donald Trump to cut US interest rates?](91861e15-7d3b-497d-9e02-c42e9a113885.md) · *markets*
+- [The rising resistance to creative destruction](4c1abb2a-f710-4aa3-80ac-d8811abad84f.md) · *ft*
 - [Israel is achieving its goals in Iran — so far](45bf1ab3-f3e2-4a46-80aa-6a75164d0a97.md) · *ft*
+- [Business school professors’ picks](ea0ba187-08ae-4b26-8f7d-0990199809b3.md) · *ft*
 - [Remittance crackdown is a tax on the poor](fe31c1d1-e686-4617-9cf2-d4f7f154b2dd.md) · *ft-view*
 - [Authorities detain suspect in killing of Minnesota lawmaker](c2d2323f-eb52-4c00-9648-2bd0ed67d5fe.md) · *ft*
 - [Private equity outpaces banks in scramble for graduate talent](14ff3a7f-5822-43b5-abb9-b45d6e490d88.md) · *markets*
@@ -73,13 +95,19 @@
 - [Training minds for turbulence: business schools rethink risk](071f0f62-c6f8-4802-b534-40fd23d4d438.md) · *ft*
 - [Carbon reporting urgently needs fixing — here’s how to do it](75cf8850-cb6d-4c43-8b93-8a5da9e0c700.md) · *ft*
 - [Tomorrow’s financiers are learning to think like machines](071dc338-b267-466c-836a-f559609fffd5.md) · *markets* (technology)
+- [Finance masters shift from idealism to pragmatism on under fire ESG](11d7856b-8928-461b-a70b-87e9950ef447.md) · *markets*
+- [European schools perform strongly in ranking of masters in finance courses](33c26203-621a-43c5-9b45-b9ad96f62e5a.md) · *ft*
 - [Israel-Iran conflict heightens importance of G7 gathering](c1129ec7-850a-4beb-bcf6-d23d532bc0ef.md) · *ft*
 - [Mark Carney’s trial by G7 summit as ‘Godzilla’ comes to Canada](2e1a5932-a5f5-43b0-9794-a886f9aa82d4.md) · *ft*
+- [Benjamin Netanyahu says ‘we’ll do what we need to do’ with Iran’s leader](9e20b4b4-08c5-4d70-8d75-cb303191a35e.md) · *ft*
 - [US sends a shot across the bows of its allies over submarine deal](c1c7aa2e-9b2e-4138-a88e-d185835c12f5.md) · *ft*
 - [Renault shares slide as chief executive Luca de Meo quits to lead Kering](fd135021-3ec4-4038-8351-12a22980065d.md) · *ft*
+- [Britain’s MI6 spy agency promotes ‘Q’ to be first female head](b12e7a28-7693-4173-a8d4-ee0e2203b558.md) · *ft*
 - [Schools geography class: Why Israel chose to strike Iran now](5fd92ee6-e7bf-45e6-917e-7e193b1ee69c.md) · *ft*
 - [FirstFT: Israel-Iran conflict enters fourth day, roiling markets](33b7e51f-9933-46f0-b883-046c8bab17ef.md) · *gillian-tett*
+- [FT Crossword: Number 18,082](410e4449-5a1b-4e93-b3c8-0e6316881be8.md) · *ft*
 - [UK property asking prices post unusual fall in June](b300aeab-cc85-4917-bbd5-a5cbf47e4c9d.md) · *ft*
+- [UK water industry needs ‘root and branch reform’, MPs say](2b61626b-6d5f-4629-9e04-bbd4cd0f96e7.md) · *ft*
 - [Rachel Reeves to set out 10-year UK infrastructure plan](44215067-43e8-40d8-9029-1be213254dac.md) · *ft*
 - [US no longer a top growth region for UK manufacturers, survey finds](72047083-8894-4312-b677-4f02d01f1ee1.md) · *ft*
 - [UK patients to gain direct access to clinical trials, says Wes Streeting](8cab1ae3-ec97-4681-bd6c-6660f4c0be44.md) · *ft*

@@ -1,16 +1,88 @@
 # 2025-09-25
 
-12 articles · [September 2025](../README.md)
+84 articles · [September 2025](../README.md)
 
+- [Apple demands EU scrap landmark digital rules](882322ef-a734-4fea-83d7-f112dc4c8eac.md) · *technology*
+- [HSBC claims quantum trading breakthrough](d9d40c18-0fb6-4b7f-aa92-00aed1900859.md) · *markets* (technology)
+- [Transcript: How to fix America](a0baf639-8e42-4def-bdd7-25d014cec07b.md) · *ft*
+- [Alarm bells over US lending standards](05f77558-7978-4d54-a638-4e8e433ed012.md) · *markets*
+- [US philanthropists bring big-money giving habit to UK institutions](0bc19150-86f0-4511-a99e-bc4230e9a9ea.md) · *ft*
+- [Inside the billion-dollar quest to live beyond 100](16d6269f-aedd-4779-86c4-13365e4f7ed9.md) · *ft*
+- [What’s behind Singapore’s world-high property transaction costs?](bb712435-4f38-476f-bee5-21b3ac0bba1a.md) · *ft*
+- [Trump’s port fees will weaken China’s shipbuilding dominance, says shipping boss](4000f841-58cd-4006-9b68-1d71bf5c0afd.md) · *ft*
+- [Military advertises its bigger role as Prabowo reshapes Indonesia](5c78fb2f-2dd9-48a2-a697-f8326806a729.md) · *ft*
+- [Is a one-room stylist the solution for interior design overwhelm?](0bd7bb2e-66ae-425b-a165-3b0834b6f956.md) · *ft*
+- [Why do bad guys look so good?](9a8f0345-d798-4962-970a-40ab4db1bd91.md) · *ft*
 - [Shadow banking’s real danger: death by a thousand paper cuts](ba2d00f4-e2bb-4e51-892b-de94356de5cb.md) · *lex*
 - [How independent is the Fed anyway?](7b79c40b-47d4-489a-ad34-abdead76506c.md) · *alphaville*
+- [UK visa costs already near Trump-like levels, advisers say](33ce6a88-8bbf-4568-a9e6-f90a1a37d83d.md) · *ft*
+- [The wrong kind of maths](29259300-e318-462b-9518-1b7e8849fbb3.md) · *ft*
+- [Stablecoin issuer Circle examines ‘reversible’ transactions in departure for crypto](5b00127e-1f26-4b36-9b19-d20b38392e8c.md) · *markets*
+- [Ed Zitron is mad as hell](4c8d6420-d088-4660-8973-c4996cd990fb.md) · *technology*
+- [Keir Starmer has no plans to attend COP30 climate summit in Brazil](5f8f840c-0daf-4b21-b1fb-7ce68ecda122.md) · *ft*
+- [Richard Desmond alleges regulator bias over Boris Johnson photo in Lottery bid](a189742a-ebfd-4d1a-b766-974a15c01042.md) · *ft*
+- [The twin crises roiling credit markets](6eb1b695-9524-4449-bf79-fda4ee0ba2de.md) · *markets*
+- [What superstition tells us about humanity](ffa159c2-33f0-49f8-ad69-e78893d7f377.md) · *ft*
+- [European officials fear Donald Trump is preparing to blame them for Ukraine failure](66308c61-9296-47ac-b4a8-fca894abfd25.md) · *ft*
+- [Reform UK must ‘get rid of virtually’ all regulators, says Nigel Farage ally](76a45b1f-1aa6-41b8-8b75-517513a06599.md) · *ft*
+- [Looming end of US-Africa trade deal set to hit continent’s exporters](8e9c3c8f-c396-4f1b-a9db-b62e098f7528.md) · *ft*
+- [Activist investor moves to rustle up takeover interest in Upper Crust owner](857cd614-0f73-4c51-9d05-0361b194d642.md) · *markets*
+- [Transcript: Alarm bells over US lending standards](f58876ef-97a1-4d2d-8d03-2e2cc80f8ce1.md) · *ft*
+- [Home Economics](a23d3512-6539-4642-9e03-fdf6476e4a68.md) · *ft*
+- [Letter: Can basmati’s poetic origins help settle a trade dispute?](1b896d77-d3af-48c8-a689-03acab5ef853.md) · *ft*
 - [FTAV’s further reading](30c7a901-3083-4e52-9e27-a8b3a4a8fa49.md) · *alphaville*
 - [How Ukraine could close its $23bn funding gap](79c9c5ee-15dd-44be-b3df-21c58a80420d.md) · *equities*
+- [Letter: Bank of England doubling down on crypto regulation](6ee5252c-7885-452d-9253-06d50675c184.md) · *ft*
 - [Stephen Miran on interest rates](16412ff7-bb96-40c8-b94a-5e422dc57a90.md) · *unhedged*
+- [Letter: Secretary-general deserves support in tackling the UN’s crisis](87452aed-cbdb-45ae-ae6c-bef8927d35ca.md) · *ft*
+- [Drones seen at 4 more Danish airports in ‘systematic’ attack](a38025d0-34b5-4963-9bff-7cb0b6c176f7.md) · *technology*
+- [Goldman Sachs’ Petershill to delist from London stock market](fd5a64bf-ca6e-456e-bbee-c50d8a913c2e.md) · *markets*
+- [House of Guinness, Netflix review — Dublin-set brewing drama takes time to settle](68da3cfa-5a67-4ec7-9eb0-dea246cf0f74.md) · *ft*
+- [Co-op takes £206mn revenue hit from cyber attack](82d4d4f8-1671-4830-9949-75304cf10e07.md) · *technology*
+- [Starmer’s fragile position is not yet endangered by rivals](02a510ce-1822-4121-840d-4564588c83eb.md) · *ft*
+- [Ticketmaster must make pricing clearer after probe over Oasis sale](941c490b-043e-4a93-9169-c32f605c9113.md) · *ft*
+- [Food costs jump by a third for Eurozone households since 2019, says ECB](8c18aec8-26cc-456b-a60a-d57c610d4431.md) · *ft*
+- [H&M boosts profits by 40% as recovery efforts pay off](0fbabee5-ff8b-4e46-8a99-1a9f43b11c1b.md) · *ft*
+- [France’s Total cuts buybacks in fresh sign of oil price pressures](31f3aea3-4c23-4ba1-99f2-049982b9d41e.md) · *markets*
+- [Can a US bailout save Argentina’s Javier Milei?](792c1bc0-b983-4da5-90a5-745d9f714ea9.md) · *ft*
+- [Can Israel go it alone?](07f2af01-f35b-46c2-ae08-412ee5c4140b.md) · *ft*
+- [Starmer can’t afford to wait for reckless Reform to implode](e8959ee0-8ccc-4227-9c14-a3f79551af44.md) · *ft*
 - [Saudi shares jump on hope of foreigner ownership change](79e25468-8ea0-4e0b-978f-a86793b06934.md) · *equities*
+- [Bank of Japan to raise rates once more in 2025](458ddb09-a69f-45a3-b6db-82100e19d38a.md) · *ft*
+- [Bacchae — a whirling, messy opening to the National Theatre’s new era](687de5a7-1124-4f19-b65e-c8f81cc36079.md) · *ft*
+- [Reform UK presses Bank of England governor over balance sheet losses](76e10b39-b588-4c26-be08-e95e5620f307.md) · *ft*
+- [Brunello Cucinelli shares sink as short seller makes new Russia allegations](6339f2aa-4283-41dd-a298-faf6f4d8eaec.md) · *ft*
+- [US economic growth rate beats estimate](2d0e5f7c-5dc7-4d65-a823-e3e8cbd1c49a.md) · *ft*
+- [Trump presents new Gaza peace plan to Arab and Muslim leaders](22f56c5c-09fb-4b15-8f21-b9a280fd39fb.md) · *ft*
 - [A new financial impetus for peace in Ukraine](3aacc930-9f5e-4558-90f1-62bf47a31cd5.md) · *equities*
+- [Germany’s Merz backs using frozen Russian assets for Ukraine](3ac05cd3-483b-4106-9c2c-4f05e4ba744a.md) · *ft*
 - [‘AI’s not a bubble but if it were, here’s how it might pop’](65a14f89-6728-43bf-8c4e-b1a75023501a.md) · *alphaville*
 - [Pension funds should have 20% of equities invested in UK, says think-tank](e2e0f872-4526-481f-aa52-1b1122e35241.md) · *equities*
+- [Keir Starmer set to announce digital ID cards for all UK adults](27113ae5-94f2-45b5-a8d7-0f977833d694.md) · *ft*
+- [Amazon agrees largest ever civil penalty in $2.5bn settlement with US regulators](69df3776-3286-40ea-8a9e-8f08a1314aa8.md) · *technology*
+- [Vaccination and the price of forgetting](0feb1f55-4644-4ecb-9ea8-cab185413df7.md) · *ft*
+- [New England Patriots valued at $9bn as sport deal flurry continues](77d3360d-ab9e-4299-860f-252cf9a9acda.md) · *markets*
+- [The meaning of ‘Made in Italy’ now](b17f1ec4-c3f7-4cc6-9132-3bcdf312973d.md) · *ft*
+- [US strikes deal with Elon Musk’s xAI in sign of rapprochement with Donald Trump](6f5c3a6b-b871-4f7e-ab97-86c812d1d743.md) · *technology*
+- [What does the afterlife look like?](adf412cc-596d-4dbd-b599-cd4eee5ba76f.md) · *ft*
+- [All of You film review — Imogen Poots and Brett Goldstein star in a story of science and romance](4bb82f2d-74e7-4008-bfee-4fcfc2e6769f.md) · *ft*
+- [The Librarians film review — when school staff fought back against book bans](3bd3358e-a2ff-4285-989f-7fdc19e129bd.md) · *ft*
+- [Dead of Winter film review — Emma Thompson is the ace in the pack in this action thriller](1b9f8f60-fa98-4e4a-9556-61d8f42e576e.md) · *ft*
+- [Irvine Welsh: Reality Is Not Enough film review — portrait of the patron saint of British counterculture](e019dad0-3196-4839-9294-7a5fdb221840.md) · *ft*
+- [Google DeepMind unveils new robotics AI model that can sort laundry](7843dfdb-7c60-46e7-a90a-dd54b7703f4a.md) · *technology*
+- [The blockages to attracting highly skilled workers to the UK](c62abfc1-2fc0-46c6-857c-4000064d7365.md) · *ft*
+- [Ex-Fed chiefs urge Supreme Court to deny Donald Trump’s bid to remove Lisa Cook](0d8ec8e2-283e-459f-8a2a-0ca915cb3f90.md) · *ft*
 - [Is nitrous oxide food?](e100694f-39ea-4fbe-a256-6abc90b7615b.md) · *alphaville*
+- [OpenAI is upping the ante massively](1f3e5472-f438-4f28-8b4f-4eefb1870790.md) · *technology*
+- [AI companions are not your child’s friend](686eaf73-a574-47db-afcb-7989d66783f5.md) · *technology*
+- [Saudi Arabia freezes Riyadh rents for five years as property costs soar](80f1c208-34bb-4a67-aca7-04329a413b63.md) · *ft*
 - [Japan needs a vision, not just a leader](cf9e7d18-cbac-4e28-910e-522926146136.md) · *ft-view*
 - [Citigroup shapes up for race its rivals are already winning](bf4bdcf4-9999-4b38-9d4c-58561ab4663c.md) · *lex*
+- [AI coding start-ups reap $7.5bn wave of investment](b73ea5a0-4bfe-498f-9d61-514d75941638.md) · *technology*
+- [FT quiz: the week in news](c56382b9-75e8-4ed7-b2a5-095555c5f1c0.md) · *ft*
+- [UK ministers examine plans to overhaul or scrap two-child benefit cap](f1f30a3e-6729-4e26-acf7-8714a90b8c88.md) · *ft*
+- [TikTok US to be valued at $14bn after Trump’s deal, White House says](d4f10a38-2c0b-47db-ab81-b4e0fe12a1a1.md) · *technology*
+- [FT Crossword: Number 18,171](61eb835a-e450-45de-a8d4-78db231bd078.md) · *ft*
+- [Inside China’s mega iPhone factory: long hours, discrimination and delayed pay](41f72a09-a129-44a6-ada4-74f3f6db80f9.md) · *technology*
+- [US charges ex-FBI chief James Comey who investigated Donald Trump’s alleged Russia ties](dded6ac1-505c-4994-8e89-5feeb421c625.md) · *ft*
+- [Donald Trump announces 100% tariffs on branded pharmaceutical products](dd6d5fd0-0faa-4a55-84ce-58c4d00d531c.md) · *ft*

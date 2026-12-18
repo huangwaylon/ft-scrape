@@ -1,16 +1,31 @@
 # 2025-10-20
 
-17 articles · [October 2025](../README.md)
+37 articles · [October 2025](../README.md)
 
+- [Letter: Here’s a suggestion for the FT’s Africa Summit](8b131140-2533-4583-bf4c-453c8a3369f8.md) · *ft*
+- [KKR heads worker ownership push in Japan](5dd43f56-328c-4eec-857c-102fa92aa171.md) · *markets*
+- [Centrist Rodrigo Paz wins Bolivia’s presidential election](8de358d3-b7f4-485b-bf1a-f2641fead69c.md) · *ft*
+- [ECB faces lawsuit from staff union over ‘intimidation’ allegations](8c8f0722-c7d4-4de2-a915-c2e4cf6fa8ce.md) · *ft*
+- [Kering agrees €4bn sale of beauty division to L’Oréal](09aa9118-3618-4c1f-987e-f2eb09a4bc1a.md) · *ft*
 - [Hedge funds return to Hong Kong listings](930be952-f929-4e40-b589-f1778f2b909e.md) · *equities*
+- [Why gold and stocks are partying together](f54be5f0-7d6b-43b5-8aad-a4b9d7e3cae5.md) · *markets*
+- [How Portland became ground zero in Trump’s battle with Democratic cities](167f7b2f-7eb3-4c56-9cf4-5e50f664ec66.md) · *ft*
+- [Inside Emanuel Ungaro’s treasure-filled Provençal hideaway](ed48cafd-3c97-40ec-a10f-27c71ce8b6ea.md) · *ft*
 - [UK brain monitoring start-up goes from teenage idea to $100mn funding](1f41a613-c97a-4725-8715-5dd3090f5287.md) · *technology*
+- [Fela Kuti: Fear No Man podcast review — epic portrait of the Afrobeat pioneer](2737c238-9bea-4e2e-a4e1-7d8f943ebd99.md) · *ft*
 - [Luxury goods and investing in the K-shaped world](07239c11-b7cd-49d7-9262-a7fbcb8771d0.md) · *unhedged*
+- [B&M shares sink as finance chief quits after accounting error](2705cd18-897c-48d2-a7c1-a3f22cfe9fa8.md) · *ft*
 - [FTAV’s further reading](3210d06b-61bc-458f-965a-5eb3e623699e.md) · *alphaville*
+- [Labour sheds support from impatient Britons](e984b28b-038d-4545-b21b-4316d5ac5c75.md) · *ft*
 - [Checking in on the UK’s gilt-ridden finances](cc1d41cb-a64a-4cc6-8c62-6850fb05a27b.md) · *alphaville*
 - [Amazon says cloud services recovering from widespread outage](f9d13a0e-9378-429c-9be0-5f15f649cc3f.md) · *technology*
 - [Nexperia’s China unit says staff can ignore orders from Dutch headquarters](20a41258-48ff-4d18-bf04-e45c8238229e.md) · *technology*
+- [BNP Paribas shares slump after Sudan court ruling](40b268f5-2bb4-4ef5-bb6d-2a645b33e2d5.md) · *ft*
+- [Who pays for Nato?](aa4d5bad-235c-4c94-b73e-dfe4e53241d4.md) · *ft*
 - [Scientists invent eye implant to help blind patients see again](c2e8cb34-7d09-4360-9647-b7cbb09f0a5d.md) · *technology*
+- [Steve Witkoff and Jared Kushner arrive in Israel to shore up Gaza ceasefire](7e92be22-7681-4a13-9ecd-c4d0adbfcb08.md) · *ft*
 - [Vietnamese stocks fall sharply after regulator points to violations in credit market](44e504e3-d4ed-4851-b25f-a47a785c5fdc.md) · *equities*
+- [Europe needs its own channels to the Kremlin](882c10b0-97bd-41be-bfe6-efb2656ca8e9.md) · *ft*
 - [Claude enters the lab: Anthropic bets big on life sciences](b9c6b9d0-c418-45b1-a266-72605ccc8aaa.md) · *technology*
 - [The manosphere is going into business](7508a2a4-d5ad-461e-ad52-bb48445a9ae6.md) · *technology*
 - [Trump’s Argentine gamble benefits almost no one](d4c71e63-778a-49ea-8fee-62fd9f8a5796.md) · *lex*
@@ -19,3 +34,8 @@
 - [Amazon’s cloud outage may focus minds and broaden budgets](2712823d-270e-4822-8bb3-7a332c8353e9.md) · *lex*
 - [The boardroom bet on Trump’s industrial policy](59368796-5a1c-460e-b6b1-bb431e62275d.md) · *ft-view*
 - [Netherlands curtails intelligence-sharing with US over ‘human rights’](af8042f0-5de9-4509-bcb2-2d98d26a3d21.md) · *technology*
+- [Kardashian endorsement of skincare gadget creates K-beauty champion](6a0f7e2c-f3b9-4eb6-961c-d69af28f7183.md) · *ft*
+- [FirstFT: US army in $150bn revamp talks](d90b77eb-2e9d-43e7-a91f-db6b36cfc3cf.md) · *ft*
+- [FT Crossword: Number 18,192](29eb7da7-22ea-419f-bf2a-ea79ed42607e.md) · *ft*
+- [Reeves launches ‘blitz’ on red tape in bid to save £6bn a year for UK business](cffa3bf8-1576-4148-9535-c104c83838ab.md) · *ft*
+- [Napoleon jewels stolen in daytime Louvre robbery](4444e801-28c9-4d0a-bc5e-fe0121278c73.md) · *ft*

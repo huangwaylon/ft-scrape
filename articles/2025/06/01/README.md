@@ -1,6 +1,6 @@
 # 2025-06-01
 
-57 articles · [June 2025](../README.md)
+60 articles · [June 2025](../README.md)
 
 - [‘Nobody is safe’ from Bukele crackdown in El Salvador, rights group says](1bb51f41-ea37-43ae-ad21-aad1f69845b4.md) · *ft*
 - [Poland votes in tight presidential election](cc2e79b0-f490-4f37-ad80-7bef67d71fd9.md) · *ft*
@@ -32,6 +32,7 @@
 - [Britain’s golden chance to attract top US talent](8e2fcfef-e6da-45ec-88a2-638a648538f0.md) · *ft-view*
 - [Keir Starmer refuses to commit to precise date for 3% defence spending target](26e35da5-ef2b-4df7-92e5-cda7adacc3a0.md) · *ft*
 - [Is the ECB certain to cut interest rates on Thursday?](3228f1b2-45d8-4ddd-9134-9e1a9819a503.md) · *ft*
+- [Corporate tax returns don’t need 985 boxes](9a951527-12bb-4c1d-a303-ad3448310eaf.md) · *ft*
 - [The UK doesn’t have a productivity puzzle](583a30e1-f411-40b2-bf60-8102634a6a3c.md) · *ft*
 - [Influential economist Stanley Fischer dies](71cf5371-46c3-4214-95d2-e6c5ce11ecf0.md) · *ft*
 - [AstraZeneca unveils drug to treat mutating breast cancer before it starts to grow](9c3b90ba-862e-4249-b07d-d63838956fda.md) · *ft*
@@ -51,11 +52,13 @@
 - [Business schools race to keep abreast of developments in AI](d5175011-d32c-48b2-8c20-bb8048537c95.md) · *technology*
 - [Executive-focused coaching grows in popularity](7070f506-b42f-4a1b-9ff4-18c5cf2f7f8a.md) · *ft*
 - [Why nature loss matters to companies — and what they can do](c325ac02-9bc5-407b-9f0d-2f65b676f624.md) · *markets*
+- [Retreat of DEI has not changed priorities of executive education](443db2f7-edc8-4274-b7d6-e4df40ff145c.md) · *markets*
 - [UK backs Morocco’s ‘autonomy plan’ for Western Sahara](34da997f-c4aa-4b4f-a266-65e9c35a2fe6.md) · *ft*
 - [South Korea elects a president as EU rules on Bulgarian euro entry](514d48a7-d876-476c-ab3c-9ac2e7d201fb.md) · *ft*
 - [Bidders for BP’s Castrol weigh offers below expected $8bn valuation](a8f5937f-1820-47fb-b726-39b3ce64ef74.md) · *markets*
 - [Nationalist candidate Nawrocki wins Polish presidential election](9f2b5100-7fe0-4788-a938-f5ca039a2fb4.md) · *ft*
 - [FirstFT: Trump tariffs halt global dealmaking recovery](e8f9d449-78fe-4efe-8bc7-12a951e37758.md) · *ft*
 - [FT Crossword: Number 18,070](6ca9a440-ed28-4895-aa09-a883ef7a4a1f.md) · *ft*
+- [UK industrial strategy must deal with high energy costs, business warns](c041db90-7c19-4651-a46c-63e189266a35.md) · *ft*
 - [Six people hurt in attack at Colorado demonstration for Israeli hostages](8943f5f2-2549-40af-9467-e33ec337626d.md) · *ft*
 - [‘Ambitious reform’ needed to ease UK higher education cash crunch, report says](32a16c10-25d6-484d-a1e9-9fbf8fc8cb1f.md) · *ft*

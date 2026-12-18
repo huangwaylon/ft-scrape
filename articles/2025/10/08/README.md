@@ -1,30 +1,101 @@
 # 2025-10-08
 
-26 articles · [October 2025](../README.md)
+97 articles · [October 2025](../README.md)
 
 - [Japanese stocks blossom ahead of time](ab7bb263-ad0d-4577-8f73-b93276656c15.md) · *equities*
+- [Nobel Prize in physics won by researchers into quantum mechanics](2af9a3ec-f81b-4bda-96d1-52c2714136dc.md) · *ft*
+- [Letter: How to avoid the looming AI energy bottleneck](d12fe083-df48-43d0-808e-978ecdd36eaf.md) · *ft*
+- [Letter: Ignore what actuaries say on climate at your peril](8026e5c4-b384-45df-aeef-0570b93606b8.md) · *ft*
+- [Letter: Britain’s best option is to phase in a land value tax](3f4f9dda-c769-4f44-b3ca-8aede7b26e4f.md) · *ft*
+- [Letter: Russia fits most definitions of a predatory superpower](316a3cfd-9661-4e3d-8b03-3d0858d38c4b.md) · *martin-wolf*
+- [Letter: A remarkable City career](1ca75249-d310-4482-949b-13e6074bbe90.md) · *ft*
 - [Vietnam upgraded to emerging market status by FTSE Russell](692704cc-a25b-455f-9ccc-9bde02da3c51.md) · *equities*
+- [Transcript: Gold now! Gold forever! Only gold! Gold! Gold!](48cda0f9-0422-4091-8f90-7f2810319920.md) · *ft*
+- [Gold price tops $4,000 for first time](ed7f86e8-d12a-4c0a-a7d6-8400bfde6140.md) · *markets*
+- [Letter: Accountants have defied the doomsters before](09e99aeb-4715-478e-9cae-6d1c441c4f47.md) · *ft*
+- [Letter: A troubling truth about education investment](760a0d51-193f-4c77-9cd4-4fe4df6ddb3f.md) · *ft*
+- [Sports stars tackle new challenges at business school](0fcd4e34-a9af-43ef-a78a-20417fc72851.md) · *ft*
+- [Transcript: Carmakers are falling back in love with petrol](4e10923b-c5d4-438e-bf9c-a24d529dae14.md) · *ft*
+- [Transcript: Mission to Mars — Elon Musk’s ‘Starship’ Enterprise](5cddfef1-3773-4506-b978-f133be0d14cc.md) · *ft*
+- [Introducing Untold: Toxic Legacy](073e3907-f179-4fef-aa54-495e9384bda1.md) · *ft*
+- [Carmakers are falling back in love with petrol](5543a32c-7054-4cb8-a04e-0b949d67a02a.md) · *ft*
+- [The economics of birth control. With Martha Bailey](abd2577b-260f-44c5-82c6-c08a8ece20a1.md) · *ft*
 - [Mission to Mars: Elon Musk's 'Starship' Enterprise](ec0a9776-8035-4863-9144-b08eb035337b.md) · *technology*
+- [Why carmakers are falling back in love with petrol](a0cf0792-bfb7-427c-b13a-b59166deb1c4.md) · *ft*
 - [Insurers balk at multibillion-dollar claims faced by OpenAI and Anthropic](0211e603-7da6-45a7-909a-96ec28bf6c5a.md) · *technology*
 - [Global investors stage cautious return to Chinese start-ups](c753e570-78ef-4a6a-9cdd-bdb7efa5ad50.md) · *technology*
+- [NWSL’s Jessica Berman: ‘Women’s football is a movement, not a moment’](36da4420-fb34-48be-9fa2-48c96740a84b.md) · *ft*
+- [Jane Birkin: the original It Girl](5f9dec4f-52c0-493d-a2f9-d902a1735546.md) · *ft*
+- [Hot property: five homes for sale in Cape Town](648ef59a-b03a-463f-8cb1-7a0fb94a36dd.md) · *ft*
+- [A first look at India Mahdavi’s home in Arles](e838b9eb-e34f-4219-aee1-3b14b6d0edcf.md) · *ft*
+- [Tastes of history: the best of Istanbul’s Ottoman palace restaurants](b9cbf15a-466c-4204-9345-3688c61d5d21.md) · *ft*
+- [St James’s Place unveils low-cost funds after sweeping overhaul of fees](1725c72a-a7ef-4a81-bb9c-c4a1db7b2dda.md) · *markets*
+- [Recipe: Ginger pork that’s ready in 10 minutes](5392c4a6-8ee4-46dd-a710-cd39048aa532.md) · *ft*
+- [US aid cuts were ‘long overdue’, Zambia’s president says](6878c3b9-195d-4c0a-808f-bbfa17c12161.md) · *ft*
+- [I need to make staff redundant — how can I do it fairly?](0d19f6ac-4796-464e-af73-8e498ef96b42.md) · *ft*
 - [European satellite group Iceye weighs new funding at $2.5bn valuation](08883786-3e75-4a44-b7cc-451704ebcf87.md) · *technology*
+- [Western arts institutions embrace Saudi Arabia’s riches](8b044ad3-221b-4682-a117-cc2f7a3d8d00.md) · *ft*
+- [First tracks in the forests of Kazakhstan](4d0bfe15-9c8b-4cfb-b95c-c514090c80bf.md) · *ft*
+- [Will the British Museum’s £2,000-a-head ball become a fundraising fixture?](43869d54-9630-48bd-b16a-6ac0c908faa0.md) · *ft*
+- [The populist shadow hanging over central banks and QE](055fc5ae-9ecd-48b3-a36d-fd3cb7fcc68e.md) · *ft*
+- [The Royal Society should be protecting science, not Musk](d4eb987a-a3df-4c81-8675-d4005bd6c1b7.md) · *ft*
 - [Give Britain a break: its economy is dull, not disastrous](9ce79821-8510-4704-9389-0648d71092de.md) · *lex*
+- [Peter Hargreaves to step down from Hargreaves Lansdown board](9411b56c-9988-4476-96a3-b83504e70b25.md) · *markets*
 - [Brace for a market melt-up](306f371a-5e2b-4a4e-999c-ed483ca33203.md) · *equities*
 - [EU pressure builds on Belgium to allow use of Russia’s frozen assets](6c2dace9-a3be-485a-bf79-59e361709764.md) · *equities*
+- [Transcript: Elon Musk and the end of a telecom tycoon’s dream](1a7af4eb-17c3-4256-b056-5c2d7901a4bf.md) · *ft*
+- [Indonesia’s financial buffers under pressure from Prabowo Subianto’s spending plans](41e95ca8-7ddd-4b62-8342-e6e7d1a49f59.md) · *ft*
 - [FTAV’s further reading](0f79d0ea-e784-492c-b3a2-fe2b3f0498f8.md) · *alphaville*
+- [EU seeks to weld itself to the US with anti-China steel measures](1acdeca5-77b9-4c2d-8ebc-d64f4b91f866.md) · *markets*
 - [Get ready for another round of regulatory shadow boxing](7c3af446-0a29-4567-9221-5c49d2c1efdf.md) · *alphaville*
+- [‘You cannot be what you cannot see’: Japan hails first female leader as turning point for society](c95cedd5-0264-451a-8f4f-97d1b9242136.md) · *ft*
 - [On FT pessimism](ce4fcc6d-fb50-48d3-af42-984a931678d6.md) · *unhedged*
+- [Glencore secures $394mn from Australia to keep copper smelter operational](2e958f67-8488-4749-8a71-709b875a135d.md) · *markets*
+- [ONS revises down UK government borrowing by £2bn after VAT error](b4ef2dbc-71f6-40b0-b479-90709b2c6905.md) · *ft*
+- [Anglo American defends due diligence on $50bn merger as Teck cuts copper forecasts](8d6f42e9-a69d-4741-9fd8-ed2943a5d72f.md) · *markets*
 - [SoftBank to buy ABB’s robotics unit in $5.4bn deal](4080ecae-0654-4597-9596-025c373874c3.md) · *technology*
 - [Verisure shares jump 21% on debut after raising €3.2bn in listing](8d8ba743-bf9c-4ce2-b2b1-b1f3d85b07d9.md) · *technology*
+- [French PM sees ‘convergence’ in last-ditch budget talks](856dabef-e9eb-4200-a31f-c9f871c892ab.md) · *ft*
+- [Thank the Tories for keeping Robert Jenrick out of high office](f58858fe-22fe-4e86-a820-eebaffac342e.md) · *ft*
+- [Leonard Blavatnik injects another $587mn into DAZN as losses narrow](ab6e47ae-7f91-41c7-9206-a44da4653aa7.md) · *ft*
+- [Slowing wage growth in Japan supports case for slower rate rises](410dc55e-1cc5-4c1f-9c8d-0d6790efe9b3.md) · *ft*
+- [Donald Trump says Israel and Hamas have agreed first phase of Gaza peace plan](2bb3275c-6844-4505-9fc2-2942c2203777.md) · *ft*
 - [So you want to talk about gold](ea7ddfae-c3d4-4b17-912a-f5e140335feb.md) · *alphaville*
+- [German industrial output falls to 2005 levels as auto sector craters](745fff84-2cbf-491c-b70c-e39bc8edaa39.md) · *ft*
+- [US demands EU dismantle green regulations in threat to trade deal](678f7c25-2eff-4e98-9c7c-e0772fa69236.md) · *markets*
 - [IMF and BoE warn AI boom risks ‘abrupt’ stock market correction](fe474cff-564c-41d2-aaf7-313636a83e5b.md) · *equities*
+- [Who wants a piece of the vintage puzzle market?](e6f860da-cc20-45be-8cdd-9af694306a53.md) · *ft*
+- [Chemistry Nobel Prize awarded for advances tackling carbon and ‘forever chemicals’](16084be0-cd89-4f2a-9b0b-29472020d3eb.md) · *ft*
 - [Meta and Apple close to settling EU cases](74a31a0f-d4d2-4681-9ce8-3a1b5a7632dc.md) · *technology*
+- [Carmakers demand EU eases ‘rigid’ 2035 petrol car ban](5ab71958-f587-4022-ad28-0d98c4de4a1b.md) · *ft*
 - [Can man land, and live, on Mars?](6c3c0272-74c1-4efd-afc5-d6b90f13d8fd.md) · *technology*
+- [Lessons for the Fed from my time at the helm of Argentina’s central bank](9cdbc04f-6396-4a65-a983-cd497d77b927.md) · *ft*
+- [Máret Ánne Sara: ‘I was told not to speak Sámi — I should shut up or speak Norwegian’](e7e41bd4-2e16-4747-a9dd-5f8947eed432.md) · *ft*
+- [Why pension funds are still pushing for climate action](fd810878-4370-4424-8a98-385367028c40.md) · *markets*
+- [UK government prepared to pay more for drugs bought by NHS](dd11cc82-a558-4012-9f33-ea5bf8e250ce.md) · *ft*
+- [Jefferies reveals $715mn fund exposure to First Brands invoices](8d474079-657c-4baa-b69e-f2d80f7d9fc9.md) · *ft*
+- [Donald Trump looms large over Nobel Peace Prize](df530fcf-917d-44af-981b-021f99ff2ee6.md) · *ft*
+- [Adrian Lester revels in swordplay and wordplay as Cyrano de Bergerac — review](89780e1d-81b7-42b0-872e-7ade7b97917a.md) · *ft*
 - [US tariffs are still *checks notes* around 10 per cent](c8f0bc1d-33e0-4960-b60e-bb978db9d5c0.md) · *alphaville*
+- [Ari Emanuel bets AI will boost leisure time with three-day working week](44b9bbc2-2bb0-4b7a-8361-83eb94f134f8.md) · *ft*
+- [Narendra Modi opens Gautam Adani’s $2bn Mumbai airport in sign of Indian tycoon’s rehabilitation](5def2900-1736-4b4a-b96b-78c5480dab8b.md) · *ft*
 - [Youths arrested over Kido hack linked to attack on hospital and food supplier](3aa27e59-7b18-46b9-86f8-f93d81a7ff7a.md) · *technology*
+- [Collapse of China spy case shows ‘UK can be bullied’, says trial witness](9dc8a998-5eca-4eb6-9e97-63d18db65371.md) · *ft*
 - [The flawed Silicon Valley consensus on AI](34748e3e-92d1-4b42-9528-f98cf6b9f2f2.md) · *technology*
+- [James Comey pleads not guilty to charge of lying to US Congress](e7537d10-ce94-4cc9-82f3-8b80b53315ae.md) · *ft*
+- [Discord at the Venice opera house](1cd3c924-15d5-4e95-b659-38d8c303abfc.md) · *ft*
+- [Match your accessories for a more curated look](3a2afc11-cff7-437e-b362-1a0aed36f459.md) · *ft*
+- [Are you a lost leader?](04b78216-c7ae-462b-a4d2-b5babb7c628a.md) · *ft*
 - [Paying off angry investors is becoming a profitable trade](6c0c1f7c-d23c-4c38-82c2-8fd29d5acb8d.md) · *lex*
+- [Permira and Blackstone tap banks for IPO of €10bn Mobile.de business](25e9a6fe-a734-43d3-b670-45c69e58c948.md) · *markets*
 - [Merger-shy US regional banks are finally taking plunge](9855ed0a-f313-4aae-a204-093d295fdf90.md) · *lex*
 - [The Conservatives’ long road back to credibility](e6635f3c-42d7-428c-a021-ef7cb634ecaf.md) · *ft-view*
 - [Elon Musk settles former Twitter executives’ lawsuit over severance pay](1ade0d43-ac3d-4768-8c8c-fc14c73cf4a6.md) · *technology*
+- [Fed officials were cautious about inflation as they agreed rate cuts](2379592b-ad44-4030-8ae9-e6e8200cad6a.md) · *ft*
+- [Emmanuel Macron to name new French prime minister by Friday](209a36cc-1097-447c-94a6-e9f693cb84a6.md) · *ft*
 - [India’s digital ID a ‘massive success’, says Keir Starmer](ce22e78c-4a0c-49ca-a658-f2167df7f31d.md) · *technology*
+- [Italian MPs from Meloni’s party call for ban on Islamic face coverings](d9a0f6f5-d882-48b4-92af-9cf7a20ae1a0.md) · *ft*
+- [FT Crossword: Number 18,182](a0628c76-2039-4240-bbdb-f518228efb85.md) · *ft*
+- [Victoria Beckham TV review — joyless Netflix portrait needs more spice](ead5515d-0f19-45b7-9651-3493a583ae48.md) · *ft*
+- [UK sales and rental listings fall as uncertainty grows over Budget](5846bfe7-ae4c-4cc6-85b6-4c1e88b665c3.md) · *ft*
+- [What is antifa, the ‘terrorist’ group targeted by Donald Trump?](133b829c-346d-4261-97fb-ff466899306f.md) · *ft*

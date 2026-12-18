@@ -1,12 +1,17 @@
 # 2025-07-19
 
-25 articles · [July 2025](../README.md)
+42 articles · [July 2025](../README.md)
 
+- [Japan tells its companies in Taiwan ‘you’re on your own’ if China invades](04626778-0753-4fa5-a735-f1a5613b3293.md) · *ft*
 - [Is Zohran Mamdani the future of the Democratic party?](2a6048f4-07b2-474f-b4f1-a8417ae9191c.md) · *ft*
 - [Tania León: Horizons, Raíces (Origins), Stride, Pasajes album review — orchestral dazzle](3028a832-cb9d-402a-ac28-5ef48a01830d.md) · *ft*
 - [The Mission: The CIA in the 21st Century — intelligence in an age of evolving tech](4e644805-9437-49a2-acad-13e02a9af419.md) · *ft*
 - [‘Trump disgusts me’: pianist András Schiff on why he won’t perform in America](017b5fe6-3676-47a3-8aa3-b6e3c9e198c3.md) · *ft*
 - [Jasper Høiby & Fellow Creatures: We Must Fight album review — focused musicianship](eee6f18a-a783-468b-abfe-130e2c64f862.md) · *ft*
+- [Is it still worth owning a property abroad?](a6e31f19-01df-4b28-a397-5db3011f496f.md) · *ft*
+- [Wolfgang Tillmans at the Pompidou is the best show of his career](5398d3bf-8ff9-4271-b726-fccff22b9102.md) · *ft*
+- [The internet has broken our idea of beauty — but maybe that’s a good thing](b602c340-6a83-4d37-8762-443f1d4e5799.md) · *technology*
+- [How to make the perfect ice cube](eb2d49cb-47f9-4e45-8509-57d88907a9c3.md) · *ft*
 - [Treasure island: exploring the riches of southern Greenland](b1b9ce94-1ade-4d1e-b60e-f434e60c20b0.md) · *ft*
 - [‘Too beguiling for snark’ — Jay Rayner reviews Moss ahead of the Edinburgh Festival](6a7f3736-628c-4996-9fea-a473cb5648b6.md) · *ft*
 - [The breakfast buffet is back with a vengeance](b2aa1344-5158-45b9-9177-147dc915cc1c.md) · *ft*
@@ -16,14 +21,26 @@
 - [Still looking for Luigi](4b0998e7-24c8-4f02-bef9-e63fa434d51b.md) · *ft*
 - [Have you heard about Australian wine?](29ee6444-123e-4aba-bcd5-da786b134bf8.md) · *ft*
 - [A shelter for Shanghai’s homeless](c8c4398c-34d6-42e7-81d9-f3cae24a9ca8.md) · *ft*
+- [The rise and fall of Fred Goodwin](b46b92c8-7416-4369-a4df-086e58ba2790.md) · *ft*
 - [Inside India’s powerful Hindu-nationalist movement](da3bcde0-635f-4c33-b206-e6a496acae5d.md) · *ft*
+- [James Leprino, Mr Mozzarella, 1937-2025](ee6dabfb-45e6-47c6-a365-17579e480fc1.md) · *ft*
 - [UK investors still face a gap between 1990s nostalgia and reality](461c548d-ca3d-4003-8888-297a623ee7f6.md) · *equities*
+- [Did UK military data rules make a leak more likely?](8cac7eb5-3011-43b9-98d9-a3a45e9e30da.md) · *technology*
 - [Get Britain investing? An ad campaign is not going to cut it](97556f77-b47e-4512-8028-170deb126fc6.md) · *equities*
 - [English county cricket clubs pin hopes on cash windfall](c0b34a8d-510d-4908-8a28-261af6e0e623.md) · *ft*
+- [The irresistible rise of the ‘quitfluencer’](38fe3f18-272b-4a42-89f3-73fe0cc90066.md) · *ft*
+- [Young doctors should demand more than a pay rise — they need a life](0c5e422c-cf9c-4141-89bb-09464df124de.md) · *ft*
+- [The unspoken truth about the baby bust](5c5e8a56-e557-4741-a94e-c6e06cc1108b.md) · *ft*
+- [Corruption probe shakes Milan’s skyscraper city](95c2d686-42aa-4922-bef6-5e5c1c925e47.md) · *ft*
 - [EU’s extra free cabin bag will weigh on airline passengers](a2814bcf-9ec7-44cd-8343-da2f83fcb4c6.md) · *lex*
+- [Transcript: Is Zohran Mamdani the future of the Democratic party](f467cde0-dee5-4056-81ec-a92405f963a9.md) · *ft*
 - [What happens once we spot the asteroid that will hit Earth?](7a629f0c-6a62-47d6-831a-48a492a49acb.md) · *ft*
+- [HSBC renews search for chair after struggling to find suitable candidates](f2aa59bb-e956-4165-99b3-19a04dbdd8a5.md) · *ft*
 - [Apollo vs Ares: investor rivalry enters sporting arena](ac4aefb2-9870-4d8e-81db-a6416ff36ae5.md) · *ft*
 - [Donald Trump’s lawsuit against Rupert Murdoch ruptures bond that has shaped the US right](9cbc70f4-bd31-4049-a5b1-9e670a48a5ec.md) · *ft*
+- [Open to ideas for clues? Iron out your cryptic skills](99d9ba37-dba5-4e06-a2b5-be00e74325ff.md) · *ft*
+- [Dollar gets reprieve as US economy shrugs off tariffs](7202a1f1-f468-4e14-8d63-82df7640619b.md) · *markets*
 - [India pushes arms exports after Pakistan clash showcases weaponry](4a06249f-f511-45c8-85c0-a86dc8a8f8d3.md) · *ft*
 - [CVC Capital Partners explores refinancing of its sporting portfolio](1d745a3c-7ef3-483a-bf89-996acc047464.md) · *markets*
+- [Bedouin fighters withdraw from Syrian province hit by violence](d9fe8aad-8ecd-439f-b04e-ecde1b4f167a.md) · *ft*
 - [Sunday Number 102: US Puzzle](47e0f3d3-8e6f-4fd6-9b7c-874c1d74a2d1.md) · *ft*

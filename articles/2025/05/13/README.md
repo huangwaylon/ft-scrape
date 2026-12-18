@@ -1,6 +1,6 @@
 # 2025-05-13
 
-109 articles · [May 2025](../README.md)
+113 articles · [May 2025](../README.md)
 
 - [Letter: The ‘tell’ was the patch on Buzz Aldrin’s spacesuit](ccda45ca-8c30-4c0a-9a21-3a69737d6292.md) · *ft*
 - [Trump climbs down as US-China tariffs slashed](db121f92-e530-4e75-8d98-677b2417d105.md) · *ft*
@@ -16,6 +16,7 @@
 - [Italian train operator calls for European co-operation to create cross-border ‘metro service’](faacc34a-d579-4282-8779-aec41213c5b6.md) · *ft*
 - [Macquarie asked Ares to take full writedown on Southern Water debt](e87d3b98-6cef-4416-a03c-c462421ed558.md) · *markets*
 - [Kim Kardashian testifies about trauma of being robbed in Paris](c67d0daf-e6d0-475d-8023-13bcb64ecc36.md) · *ft*
+- [Growing role of health coaches sparks both hope and concern](81b5b042-dfc6-493b-92f3-95d0035f763f.md) · *ft*
 - [Surge in Chinese listings drives boom for US small-cap IPO market](bed8b6d5-8ed8-4bd6-8cd9-e61f2e740644.md) · *equities*
 - [Energy groups scrap Texas-backed projects as costs rise](19a52438-b529-43a8-9a83-b2d680f3d7e3.md) · *markets*
 - [UK clinics band together on geriatric care to ease strain](21f68bf3-c56e-4910-9e94-7cd3cd707519.md) · *ft*
@@ -86,6 +87,7 @@
 - [US targets Britain’s pork, poultry and seafood markets](1a329f0c-c606-4e89-acc1-0207aaffbe52.md) · *ft*
 - [Jaguar Land Rover profits defy vexed rebrand](435117fd-255c-45b6-b112-e6f20e563dc2.md) · *ft*
 - [Donald Trump lauds Saudi Arabia as he unveils AI and defence deals](5302d5d2-d375-4327-905c-7b1ad5173105.md) · *technology*
+- [Lower than expected CPI will not move the Fed](fd04cd62-3c90-4876-8d63-0a71c8809fd2.md) · *ft*
 - [Rachel Reeves is picking a needless fight over pension mandates](5054509e-0c23-46ae-9339-a37c1277db46.md) · *lex*
 - [Bizet’s Mélodies captured on record for the first time — album review](3d4a98ee-eb52-49cb-a5bb-010d761beca5.md) · *ft*
 - [S&P 500 wipes out 2025 losses as stocks extend rally](fcf87e4e-c129-4f9b-b6b7-fc291d7e0c45.md) · *equities*
@@ -94,11 +96,13 @@
 - [Almost 60% of UK women complain of financial ‘mansplaining’, survey finds](01d89bb0-bf71-4ab3-90b8-838878cd7752.md) · *ft*
 - [Seven scents that smell like warm sand](904d90ca-2afc-42ba-a57e-8648f0c8391e.md) · *ft*
 - [Hampstead Theatre’s House of Games can’t quite pull off the hustle](4bc66af2-2910-42bc-a1fb-8292fdda1cfe.md) · *ft*
+- [Zelenskyy to travel to Turkey for peace talks regardless of Putin’s plans](a43c7876-7d7b-4d1c-96fd-98b60a1c6223.md) · *ft*
 - [Donald Trump holds warm meeting with ‘tough guy’ Syrian leader](23afa500-cfd8-4fb7-b950-57be74714172.md) · *ft*
 - [Microsoft to axe 3% of workforce in latest round of job cuts](f453e330-1e56-4b45-9889-382098025415.md) · *technology*
 - [Adidas chair in re-election fight as investors plot revolt](eed9617e-5d72-4671-b74b-ee6683724a7e.md) · *ft*
 - [Keir Starmer’s tough talk on immigration](92070e36-921a-458d-ab37-6c682b9da645.md) · *ft-view*
 - [Volkswagen finance chief warns historic restructuring is not enough](30a49ded-4c38-4bb8-a7f7-b5cdf5225440.md) · *ft*
+- [US puts sanctions on companies alleged to be shipping Iranian oil to China](eab41f56-d123-4d6e-817a-73704c488681.md) · *markets*
 - [Scottish parliament passes first stage of assisted dying bill](c9542ccf-031e-457d-b753-53610b26fab5.md) · *ft*
 - [Not-so-bad news is the new good news](f632e558-5ecb-4a16-adae-e840eade4ac4.md) · *markets*
 - [China criticises UK trade deal with US](52f7be1c-e708-4b01-b486-7f189a52c842.md) · *ft*

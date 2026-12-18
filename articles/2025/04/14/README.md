@@ -1,6 +1,6 @@
 # 2025-04-14
 
-137 articles · [April 2025](../README.md)
+138 articles · [April 2025](../README.md)
 
 - [Correction: Xiaomi revenue](bcc19e29-e040-4f40-90e8-2f20087236f4.md) · *ft*
 - [Letter: Older adults are key if we want economic growth](64e26394-9a4d-4592-a837-58ba536f5816.md) · *ft*
@@ -24,6 +24,7 @@
 - [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](6a6906e5-e4d2-424d-88c3-ac0dfa1ecbea.md) · *ft*
 - [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](7595224c-7dbb-4874-b9ce-c99af2ece095.md) · *ft*
 - [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](84cbbc46-6ef7-4a5b-a88a-446a89b7c96a.md) · *ft*
+- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](9208166b-4fa7-4d96-9c94-ec1740931cf7.md) · *ft*
 - [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](964cf74c-3b6f-44bf-bfd8-706ca08d7743.md) · *ft*
 - [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](98dd986f-ec4c-411a-bd4a-71cb180b1ec9.md) · *ft*
 - [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](9a989a6e-c4e3-457f-8bbb-2fb2337abc2d.md) · *ft*

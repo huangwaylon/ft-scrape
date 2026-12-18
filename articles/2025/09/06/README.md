@@ -1,0 +1,45 @@
+# 2025-09-06
+
+41 articles · [September 2025](../README.md)
+
+- [Rural Poland’s Catholic fervour enshrined in giant monument to Mary](7bd11ccd-6725-4bcb-997e-68fbe0c1ddd3.md) · *ft*
+- [How do you turn a 1970s ‘Bond-style’ Mallorcan lair into a family home?](7dda414c-3d14-4755-80b0-243ec7668dbc.md) · *ft*
+- [Artist Chris Wolston’s guide to Medellín](25994edb-b8ef-43d3-b56b-31b213453886.md) · *ft*
+- [The enduring appeal of Jane Austen, 250 years after her birth](8c5c6859-653d-4679-a2bd-b23477d3ba17.md) · *ft*
+- [Don’t believe in ghosts? These artists might make you think again](669e269b-75be-4b64-a2c1-df4772d51184.md) · *ft*
+- [How rising bond yields are boosting annuity buyers](b9768aff-b6b6-45a7-8ec7-017684a4f14a.md) · *markets*
+- [What’s on at LDF 2025](045e4d0a-205b-4bcf-a226-032a6ebcd5f7.md) · *ft*
+- [The reshaping of Salvino Marsura, Italy’s alchemist of wrought iron](fc81e2ee-9c5d-4691-8d45-f4950dc1605f.md) · *ft*
+- [Meeting England’s 3,000-year-old horse — and the people who care for it](32d576b3-d576-40d5-aa6f-38c7ee743746.md) · *ft*
+- [Alicia Vikander on her stage debut: ‘I still don’t know how this play ends’](0094da40-507f-4fc4-aa9c-11bd32805520.md) · *ft*
+- [The age of the distracted mother](a2483d75-d4c6-4df6-9d45-ccc454650581.md) · *ft*
+- [Are we spoiling the kids?](a3330603-24f8-40ae-9c74-8dbefefbe170.md) · *ft*
+- [How to bring a family domaine to life](6e33a460-5b00-46fa-995a-16fe1d53acab.md) · *ft*
+- [Trainer Nicky Henderson: ‘My father thought horseracing was a road to financial ruin’](f28d81b2-6d5b-45d8-81b6-28ca59a6da21.md) · *ft*
+- [Alison Balsom on hanging up the trumpet: ‘I feel less need to prove myself to the world’](8e1c5450-77f2-432d-a67e-e7ea6bd18c72.md) · *ft*
+- [Why can’t I quit Pret A Manger?](4b760e8e-a29d-4ccd-8463-08065f709cd5.md) · *ft*
+- [Sins against food — Jay Rayner reviews Mr Porter, Mayfair](cf3d4ffe-bd05-4060-9f4d-9e011d251df8.md) · *ft*
+- [How Tokyo became an unexpected haven for China’s middle class](ab9b38a7-7c7f-4177-808a-45b4d2b2aceb.md) · *ft*
+- [Jonas Kaufmann’s Schwanengesang — a dramatic but imperfect take on Schubert’s last songs](75c4f8c0-8e2f-45ab-8058-3b900212d81a.md) · *ft*
+- [Centre for Political Beauty: the artists pranking Germany’s far right](0db02321-7442-4588-b516-092c21039e96.md) · *ft*
+- [Reform UK think-tank plans Trump-style constitutional changes](22602040-6e49-49db-8625-9858457aea40.md) · *ft*
+- [Vogue, the court of Condé Nast and the future of the glossy magazine](d4d53f6f-211d-4759-8e58-5c017b19a705.md) · *ft*
+- [Art can change how we understand the world](176643ca-91e5-4742-b80a-34f1c1853043.md) · *ft*
+- [Lea Ypi: How to think about surveillance](9e7372b7-002e-41db-823c-7a70ab8d888d.md) · *ft*
+- [How to make a town](f53bcb6c-f954-4a38-8014-454259616ad7.md) · *ft*
+- [ID cards are an idea whose time has finally come](d97e6df5-7fc7-4b2d-9283-95e8dbe070d8.md) · *ft*
+- [Lenders lift mortgage rates as worries mount over public finances](1b9b2c98-f0c7-456a-ad4f-e9bd46cc53e9.md) · *ft*
+- [The rise and rise of Reform](bced0542-d5a0-4c43-a0e8-1efaa2e61696.md) · *ft*
+- [Deutsche Bank in talks to become Revolut’s Canary Wharf neighbour](633388ef-aacb-4c01-86f8-a2677921add9.md) · *ft*
+- [Transcript: Can we keep trusting US economic data?](aba7a8f0-65de-465c-a8b8-0c1a43efddf6.md) · *ft*
+- [F1 races to riches as McLaren’s value tops £3bn](437b8cac-7e0f-4943-8c53-126418af0bb9.md) · *ft*
+- [Permira seeks $4bn for sale of contract drugmaker Cambrex](9395570c-da42-4b89-84fb-7a28a76b247c.md) · *markets*
+- [France’s curse and Bayrou’s political suicide](e8c48c32-ae34-4a12-92a6-63b6596a16a1.md) · *ft*
+- [HTSI editor’s letter: Adwoa Aboah, the benefits of stress and a tribute to Armani](4ed0df18-0527-4d5e-8300-f8ade38efca3.md) · *ft*
+- [US housing agency rehires sacked staff ahead of Fannie and Freddie IPO](af4e199a-3c6f-4197-ae18-f1063abbcad5.md) · *ft*
+- [Yvette Cooper: the Labour stalwart tasked with boosting Britain’s global standing](88c42468-c414-486a-95a1-57ce14ce49f9.md) · *ft*
+- [Jubilant Reform supporters make hay at Birmingham conference](2cdd8293-ab70-42ed-8b4b-475b7442453a.md) · *ft*
+- [UK should stop investing in carbon capture for power, government adviser says](559531ef-110b-4aa6-b1cb-87d98cbf618e.md) · *markets*
+- [Peter Mandelson warns US and UK must unite to halt Chinese tech supremacy](d1bda4b0-e6d2-4bba-a776-52856cd30c90.md) · *ft*
+- [Business hopes grow Starmer will dilute workers’ rights bill](181698ab-f723-47d1-89ca-5a8635b4ae4e.md) · *ft*
+- [Sunday Number 109: World Puzzle](43c45cdb-acc4-4d9b-a598-cac62bec888c.md) · *ft*

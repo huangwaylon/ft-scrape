@@ -1,27 +1,98 @@
 # 2025-10-06
 
-23 articles · [October 2025](../README.md)
+94 articles · [October 2025](../README.md)
 
+- [Don’t panic: home security is booming](c690865b-4ed6-4da6-915c-f3893d26bac3.md) · *ft*
 - [Japanese stocks soar and yen tumbles after Sanae Takaichi wins ruling party leadership](5eeae552-223e-4167-b399-d1cbcdac994a.md) · *equities*
+- [The make-believe backstories CEOs spin](da0af504-6d4c-4087-a5fa-95e8a304e3c1.md) · *ft*
 - [‘We were getting second league picks’: global tech firms seek to benefit from US visa clampdown](f658cf19-fae2-40e1-b88d-7dbf68ea18ba.md) · *technology*
+- [Letter: Chemicals industry rarely overestimates the risks](558c10d1-af06-4d63-90a6-77aad8c56e7c.md) · *ft*
+- [Letter: TikTok deal shows White House should not try to be a PE firm](cbbc9c91-ac30-46e5-bbaa-16cf3fe9d4ce.md) · *ft*
+- [The executive MBA in charts](368688fa-b864-4428-be42-cf64a7c1c230.md) · *ft*
+- [Transcript: Will Japan’s next PM revive Abenomics?](84c6d470-b4e6-4167-8d86-a75f73832bc8.md) · *ft*
+- [Will Japan’s next PM revive Abenomics?](fcfe15bf-a23f-48a1-98ac-30e218693848.md) · *ft*
+- [Fire risk rises up the agenda for owners and tenants](0fa55007-d5e0-4cc8-b06f-58459fbd2be0.md) · *ft*
+- [Office owners contend with falling demand and rising costs](9b696d24-da71-4fdf-8738-feb792e83781.md) · *ft*
+- [Lenders ‘extend and pretend’ as commercial property values drop](5ae0d85b-c4da-4af2-80c0-33c7609a18ed.md) · *ft*
+- [Can nuclear fusion save the planet?](eac809b2-bb90-42a1-a465-73655aafba43.md) · *ft*
+- [Property market faces green transition challenge](6a1bcc02-4511-4235-bdbd-25e0e086b181.md) · *ft*
 - [Building owners face up to growing cyber threat](16a98b06-4f50-4fb7-abca-4cee7d73569f.md) · *technology*
+- [An ode to simit, Istanbul’s chewy, timeless superfood](d41376e9-0dda-4f00-a188-6c9272abbb96.md) · *ft*
+- [In Jane Austen’s ‘Mansfield Park’, the real romance is with the house](6c145caa-1991-43e1-906f-37c5ab3a6852.md) · *ft*
+- [Why aircraft contrails are as bad for the climate as their CO₂ emissions](199bccec-27f7-435c-be3b-736a899904f3.md) · *ft*
+- [How growing rice differently could ease climate change](53f1a080-5dbb-499e-a6d1-5f39e1ff49c7.md) · *markets*
+- [Arthur Jafa: ‘I was battle tested — I was reduced to almost nothing’](02bb38a0-ac17-41a4-a7aa-312bf2cdba83.md) · *ft*
+- [Brothers in arms: Spanish defence merger raises conflict questions](da972793-65e9-4407-b81c-f9ec6407aa04.md) · *ft*
+- [‘Enormous fear’: Trump’s threats against George Soros chill US non-profits](68bf4bc8-02de-47fb-b05c-4295f3f3b10f.md) · *ft*
 - [How next-gen solar panels could go on lampposts, cars and even windows](a5095373-1762-41cd-a078-af533e2644fc.md) · *technology*
+- [Louis Vuitton revives its cult-classic Monterey](9a5b5371-351a-492e-86d3-d1c1423b307d.md) · *ft*
+- [Sculpture goes underground in Philadelphia’s Calder Gardens](569999ab-c909-478e-a7b5-7e746abd801f.md) · *ft*
+- [UK train operators need more drivers to beat shortages, rail minister warns](3dbb1ab3-c1a9-4002-9de0-489c7810f668.md) · *ft*
 - [Europe cannot rely on Elon Musk’s SpaceX, top investor warns](ebd8ac78-e0b7-438e-bdd1-83c223aab870.md) · *technology*
 - [European private capital firms target €17bn in data centre deals](48a39d2c-f5ac-470e-b2ac-93cdc5eb4be7.md) · *technology*
+- [China reroutes clothes exports to Europe after US tariffs upset trade](245ff63f-42ec-433c-8c1d-068eb469843f.md) · *ft*
+- [From a bookseller’s breakdown to a Christian communist sect — the best new debut novels](422cd045-8862-4064-bb72-8d52313f5589.md) · *ft*
 - [America is now one big bet on AI](6cc87bd9-cb2f-4f82-99c5-c38748986a2e.md) · *technology*
+- [Kremlin-backed crypto coin moves $6bn despite US sanctions](5eff10ae-aa4c-4756-a807-6635a4762166.md) · *markets*
+- [Help FT Weekend crown the best business lunch restaurant in London](00f33149-23f9-4c3c-846d-2fbf17c600ae.md) · *ft*
+- [EU watchdog prepares to expand oversight of crypto and exchanges](36bd279c-215e-4582-90ff-7efd6bfa54ea.md) · *markets*
+- [Dirty tricks claims by BBVA mar end of Spanish banking’s takeover battle](9c9f3068-97ac-4a48-ad74-9523e56e1d6b.md) · *ft*
+- [Coining It is a gripping new podcast about a crypto Robin Hood — review](8a203a39-b1e2-4bab-970b-e8292fc8a5e9.md) · *ft*
+- [FCA’s multibillion car loan redress estimate is too high, say lenders](3d9af3d7-2af6-4a4e-8712-5998eea47828.md) · *markets*
+- [Europe’s greatest asset is Europe — let’s use it](22f23015-5bb2-4aa4-8d92-6a74d6946c9f.md) · *ft*
+- [How Trump cornered Netanyahu into signing up for peace](6a62d210-bb8b-49f2-a796-48bb7db0d75d.md) · *ft*
 - [What Sweden can teach the world about stock market success](5114db60-4891-4c21-926e-317f892a5f07.md) · *equities*
+- [US inflation being driven higher by core goods and services](4544929e-212d-43a0-ad19-20b8a010616e.md) · *ft*
 - [Ukraine asks for flexibility in spending €140bn Russian asset loan](d6391320-0bf7-4346-b7cc-2bc49b7b5f51.md) · *equities*
+- [Asset Management: Jim Chanos sounds alarm over private debt boom](84858397-ba24-4d8c-801a-cfe517f61198.md) · *ft*
 - [FTAV’s further reading](ecd064e3-3fd1-4b40-8d50-0304c7fc1c37.md) · *alphaville*
 - [Making do without public data](37ed584e-2fd7-421c-afc1-d6f0b40cd658.md) · *unhedged*
+- [Asahi restarts Super Dry factories as brewer races to avoid beer shortages](6b965dab-b6d2-4c19-8075-41e3e7a739cf.md) · *ft*
+- [France in fresh political and market turmoil after prime minister resigns](d2d740f4-a185-4a98-8035-75f18dad47c6.md) · *ft*
+- [Shawbrook to float in London in boost to struggling market](5625ec4e-cfca-4c47-93e7-3650ad2fdf56.md) · *markets*
+- [Tory make-believe offers an uncomfortable lesson for Labour](6fde0b56-6c1b-4c83-994f-4f815612ca04.md) · *ft*
 - [IMF vs SRT: Let’s get systemic](a41f60d2-1137-4f5c-8a48-afbb9117b6fb.md) · *alphaville*
+- [Trump tariffs push up prices for Americans’ favourite seafood](3cf34904-5345-4764-80e9-806fc3a1e601.md) · *markets*
 - [AstraZeneca signs $555mn AI deal to identify immunology targets](c4b5153f-be07-454d-911f-31bb011f09ae.md) · *technology*
+- [Dark chocolate is being rebranded – but is bitter really better?](a06e547a-17bc-4c11-bf7d-e0978f2653af.md) · *ft*
+- [‘I won’t fight’: Venezuela’s call to arms falls flat](56462284-c282-47df-a037-024b4dad15b9.md) · *ft*
 - [Software group Qualtrics to buy health-tech company Press Ganey Forsta for $6.7bn](44c9959f-a3e2-41a6-941b-c4ddaf731067.md) · *technology*
+- [Bangladesh’s exiled opposition leader plots return for election](3c657f03-2c5b-4d7e-bae6-82e86ef34a88.md) · *ft*
+- [EU backs Italy in Trump’s pasta tariff war](8281d97a-5254-43ad-ae6c-bc5c23c05125.md) · *ft*
 - [OpenAI targets 10% AMD stake via multibillion-dollar chip deal](bfafd06e-0a92-4add-9ae5-622e3c2c8f29.md) · *technology*
+- [Carlyle nears €7bn deal for BASF unit](326462cc-a28f-4f65-8729-0f0b56c6c45a.md) · *markets*
 - [Nobel Prize in medicine awarded for immune system breakthroughs](b4428ec4-168e-476f-b6db-0ba20df2bf96.md) · *technology*
+- [Don’t expect a farmers’ revolt to moderate Trump’s tariff campaign](62f148cb-9db9-41bc-93ea-c73c856b80ef.md) · *ft*
+- [US regional bank Fifth Third strikes $11bn deal to buy Comerica](81374e65-dc8a-4934-a535-9198c590f07f.md) · *ft*
+- [The dangers of war in the grey zone](06637760-1509-4359-9673-9319604dca4f.md) · *ft*
+- [Viennese Fledermaus is lavish and breathtaking but with too many gags — review](4fb272e1-3d43-45df-af85-8b2889cab2f4.md) · *ft*
+- [Opec+ steadies crude market with cautious turn as oil glut looms](f87ecc83-62e9-422c-93c6-3380287ac3f7.md) · *markets*
 - [The damaging twilight of the Macron presidency](508154a9-ca08-480e-a589-2828df78bc66.md) · *ft-view*
 - [Deloitte issues refund for error-ridden Australian government report that used AI](934cc94b-32c4-497e-9718-d87d6a7835ca.md) · *technology*
+- [Healthcare, inflation and the government shutdown](df984384-9683-45e9-b098-f54e1f0e0be9.md) · *martin-wolf*
+- [Vaping fuelling a new wave of nicotine addiction, UN agency says](63d9b683-f825-438e-aa34-f85eca2de4ed.md) · *ft*
+- [Coming soon from Tech Tonic: Mission to Mars](24e4a24a-4c53-4e6f-aba8-5513169a4064.md) · *ft*
+- [Bari Weiss becomes CBS News editor-in-chief as Paramount buys her start-up](0d979c8a-a343-4c9d-8161-56e230b59458.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](55a5188d-39f0-46b1-94d3-b16de26d69d2.md) · *alphaville*
+- [Verizon appoints former PayPal boss Dan Schulman as new chief](22508362-418a-4d43-8af8-9781968a668b.md) · *ft*
+- [JPMorgan replaces European banking boss who was doing job from New York](c43553f7-b5d1-47ff-93f4-dd6666821ad2.md) · *ft*
+- [Coming soon from Tech Tonic: Mission to Mars](52a13bb4-1dc8-4022-99b8-04c7f0be3628.md) · *ft*
+- [Troilus and Cressida theatre review — topical tapestry of war, tattered myths and inadequate leaders](0f16d3da-f02a-4787-9bef-b97ef863cde8.md) · *ft*
+- [Design has gone a bit Dalí – again](016955de-bfa7-4270-afde-57e933b9a638.md) · *ft*
 - [Rachel Reeves steps up efforts to secure more company listings for the UK](ba0f5899-fb80-4ec4-84f0-a53d19102118.md) · *technology*
 - [Sam Altman has a new project: building AI Inc](9bfe8410-a984-406c-a8ef-b0814a6c1647.md) · *lex*
+- [Royal Ballet and English National Ballet’s season openers come crowded with incident](96b00ef9-27b2-430b-b558-c37b03c99df0.md) · *ft*
+- [Lawyer revolt disrupts multibillion-pound diesel lawsuit in London](6e00b51b-79e8-4250-9d3c-8e2029fcd7a3.md) · *ft*
+- [Coming soon from Tech Tonic: Mission to Mars](fe6cfad4-9207-4f2f-a09d-61ff712af60c.md) · *ft*
 - [Private credit scepticism leaves rainmakers feeling blue](b68131d3-ff0a-4072-976d-a812647d0d86.md) · *lex*
+- [Turkey’s Halkbank faces criminal charges after US Supreme Court rejects appeal](74f1536f-c89f-4eaa-bfa4-0a2a2d933c48.md) · *markets*
+- [‘Sparse’: Reality of election defeat hits home at Tory conference](5a73b0ec-ba2b-474a-8bc8-5c0b0c6f90a5.md) · *ft*
+- [UK steel industry warns of ‘biggest crisis’ due to new EU tariffs](86626bff-6eb6-4486-9ddd-9f24f7d0991b.md) · *markets*
+- [US Treasury names Frank Bisignano as chief of IRS](01b3ec78-9f7a-483c-85cd-21514832c341.md) · *ft*
+- [Donald Trump says US truck imports to face 25% tariff from November 1](db9c7d0e-f950-4761-86c4-96aa41044d16.md) · *ft*
 - [Aston Martin will keep paying you to take their cars away](8012aa40-c5a1-4807-aaa9-2a5e3727d60b.md) · *alphaville*
+- [FirstFT: How do we use AI?](ccb3df6e-043e-44c3-be3c-1fdbf15fc1bb.md) · *ft*
+- [Donald Trump threatens to invoke 200-year-old Insurrection Act to deploy troops](ee3c2f14-7726-47bb-805e-32e1f311e7a1.md) · *ft*
+- [FT Crossword: Number 18,180](f8adff53-ff09-4256-bac6-48962a1556b8.md) · *ft*
+- [Letter: Misdiagnosing the dearth of initial public offerings](fcbc78cf-9b7b-49ce-9d70-79dedf40b7e2.md) · *ft*
+- [Letter: There are better uses for AI developers’ time](2646f720-2ae4-49ce-a391-16135cfecb4a.md) · *ft*

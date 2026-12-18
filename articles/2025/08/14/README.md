@@ -1,13 +1,100 @@
 # 2025-08-14
 
-9 articles · [August 2025](../README.md)
+96 articles · [August 2025](../README.md)
 
+- [Britons urged people to save water by deleting emails and photos](c03f1b02-0f3e-44c9-961b-6d9fd9a7be05.md) · *ft*
+- [Letter: Look! A Mr Collins chatbot](5ebe14ff-db6a-4c48-b4d9-98e5eaf04240.md) · *ft*
+- [Letter: Will Teesworks data centre avoid Whitehall tug of war?](eceb1a69-fa35-4bd8-a9fd-4e0be95bd60b.md) · *ft*
+- [Letter: Ban on upward-only rent reviews was tried before](d6b5a902-e7d1-43dc-9bfd-b0d26051e436.md) · *ft*
+- [Letter: China’s Communist party is real Nvidia deal beneficiary](b8b00d19-63b7-42d1-b23a-4cb235bccc21.md) · *ft*
+- [Letter: Why train commuters now shun the season ticket](86c42328-5c3d-41f7-a845-e7079a6b0147.md) · *ft*
+- [Peru’s Martín Vizcarra becomes fourth former president behind bars](98d5d164-f3b9-467d-8154-ce2329e56a0f.md) · *ft*
+- [‘If in doubt, do nothing’: how the Wellcome Trust’s investments outshone its peers](ac8f4216-39ea-477f-8082-5c70ad2256ab.md) · *markets*
+- [What next for India as Trump-Modi friendship sours?](ab6af773-6ca1-468c-9a79-e41482c5457e.md) · *ft*
+- [Opec pops US shale’s balloon](e561c647-5176-4162-b502-0c05cd4bc48a.md) · *markets*
+- [French borrowing costs close in on Italy’s as investors fret over debts](6ab601d3-af8e-4950-b50a-6750cadb0b35.md) · *markets*
+- [Would you want to live in a doll’s house?](52640a30-9676-4b5d-a13a-b8f95b6c8c30.md) · *ft*
+- [How dogs replaced children in Italy](1309e2e9-2bd0-4310-af38-acdc1ae3b75e.md) · *ft*
+- [The gold market is too important to be left to private clubs](3c72a964-01c7-4e89-b5d0-ca8276d3224e.md) · *markets*
+- [More than 100 big supermarkets at risk of closure from UK business rates rise](d843191e-fe1b-490d-bc77-c0851e377875.md) · *ft*
+- [The ‘only country’ never to play an international football match prepares for kick-off](f47affc7-ea46-4613-87e0-f4e385696abc.md) · *ft*
+- [The art of persuasion: how top AI chatbots can change your mind](31e528b3-9800-4743-af0a-f5c3b80032d0.md) · *technology*
+- [Zelenskyy faces his ‘moment of maximum pressure’](6f40b8f5-32d2-4ed8-b43e-bcb055df6309.md) · *ft*
+- [Has the EU lost its appetite for regulating fashion?](ce40f549-b692-4f65-a3a8-a1b216960536.md) · *ft*
+- [‘Absolutely immense’: the companies on the hook for the $3tn AI building boom](efe1e350-62c6-4aa0-a833-f6da01265473.md) · *technology*
+- [DeepSeek’s next AI model delayed by attempt to use Chinese chips](eb984646-6320-4bfe-a78d-a1da2274b092.md) · *technology*
+- [Just 1% of Hiroshima and Nagasaki survivors died from radiation cancers, study finds](1b398769-2784-45f2-997c-03c4b923eb29.md) · *ft*
+- [What I witnessed at the battle of Orgreave](4d43552f-bda0-4a2e-aa1a-2218913d9553.md) · *ft*
+- [‘Showtime’s not here yet’: Cincinnati consumers shrug off Donald Trump’s tariffs](8530905e-a4ef-47bf-8639-f2dcb0e8b79e.md) · *ft*
+- [UBS set to miss job cutting target after Credit Suisse takeover](05ad8fc7-a1fb-49a7-ae74-3efdb725431f.md) · *ft*
+- [Four BCG staff quit Gaza aid project over early concerns](b99a92e4-e69a-42a8-8454-b8767d3943ad.md) · *ft*
 - [Ad agencies are down but not yet out](f720e516-d10b-4d52-94f1-d4c5e2054bb3.md) · *lex*
+- [Introducing Larder, the kitchen you can carry on a Lime Bike](5f69d8f0-907e-4e22-9393-f02908da6eb8.md) · *ft*
+- [Fake diploma scandal rattles faith in Turkish state](b4223d22-0b74-4614-a64a-c532d0e1ffb8.md) · *ft*
+- [Windblown — the story of a 200-year-old palm tree becomes an Edinburgh Fringe standout](f129d4aa-c402-4785-833b-6199b9e29eac.md) · *ft*
+- [Tax data allays fears of non-dom exodus from UK](14420f4a-06e0-40f6-b5b1-c4e0a36565f0.md) · *ft*
+- [Japan’s pacifist self-image is under attack from realpolitik](12f5d4bb-e4a7-4744-8329-ea1c5906309f.md) · *ft*
+- [The moneymen funding Big Tech’s AI dreams](cf7cf196-9b83-409c-92c9-ecd1f4d83253.md) · *markets* (technology)
+- [Transcript: Opec pops US shale’s balloon](6413e220-1ecc-40ee-905a-90e41d246808.md) · *ft*
+- [Transcript: What next for India as Trump-Modi friendship sours?](7bbc8de3-19c3-43f5-ae3a-a0b5751db4ed.md) · *ft*
+- [Scott Bessent says Japan is ‘behind the curve’ on interest rates](5fa8c360-dcb3-4cb2-a2ef-14898131fb4c.md) · *markets*
 - [A boring answer to the UK meal deal VAT question](2735657d-8cb4-47c3-8b4c-8d07e48d3020.md) · *alphaville*
 - [FTAV’s further reading](9edff127-52b7-4a16-891f-6449c9b90926.md) · *alphaville*
 - [The bond market stand-off](977cd2b8-f757-46d1-8af9-3077a255cf6a.md) · *unhedged*
+- [UK economic growth slows to 0.3% in second quarter](4cc19d3c-9ae1-4671-aefd-84355f1950ec.md) · *ft*
+- [Donald Trump’s firing of US stats chief doesn’t add up](6d3d2375-ccf9-4f55-bcb6-0f790224ef71.md) · *ft*
+- [TikTok Shop in Japan and Danang’s hub dreams](0c2b4658-4292-437e-87fb-0213745bb7f9.md) · *technology*
+- [UK universities boost domestic intake as maths remains most popular A-level](9f5ebae5-53e0-413c-903e-c9f433a73a7e.md) · *ft*
+- [UK GDP weaker in the second quarter as front loading unwinds](bcef96bc-df50-418f-be9b-38dd6c5128ec.md) · *ft*
+- [Bitcoin slips after hitting record high](45aa1ec5-844c-43c0-a74c-036fc15b6fcd.md) · *markets*
+- [Avoidance is an ideological choice by politicians](0ed7341d-0f6a-4427-ad4a-04b4b5268984.md) · *ft*
+- [Price increases drive Aviva shares to highest level since financial crisis](0b800e0f-c7e3-46d5-a1fd-b5b4135a6c0a.md) · *ft*
+- [Unite agrees to buy rival student landlord Empiric in £723mn deal](ba610b8f-b35c-42a9-b6d8-074f8c5d3c1c.md) · *ft*
+- [AI boom helps Apple’s biggest supplier earn more from servers than smartphones](4568284d-1808-4868-85f7-651398cdea99.md) · *technology*
+- [Putin hails Trump’s ‘energetic and sincere’ efforts to end Ukraine war](5031b199-344c-4fb0-8ce8-6f62165a0aa8.md) · *ft*
+- [Chief executives can just be ‘good enough’](4d278895-0dd4-4638-834d-c988fc22c01e.md) · *ft*
+- [Boat shoes are back – get on board](8342b0d3-d9f0-4a38-9725-aa11e77afadf.md) · *ft*
+- [How to break out of a summer reading slump](5fab59ff-b8ee-4a82-a1fc-f87574af7d34.md) · *ft*
+- [Far-right Israeli minister vows settlement push to ‘bury’ Palestinian state](7a2c37ae-93e6-4203-b835-9f2a28321579.md) · *ft*
+- [Opec oil ‘price war’ will halt shale boom, say US producers](e3bc8d6b-0b07-4416-bbe1-52704ae0e07b.md) · *markets*
+- [Swallows by Natsuo Kirino — womb for hire](a2fbe3db-2253-43bf-9cf2-cb5a2e00cb2c.md) · *ft*
+- [Rich Brian: Where Is My Head? album review — flashes of brilliance from the Indonesian rapper](4d9500bc-297a-4810-be1d-55970d0ac107.md) · *ft*
+- [EG Group to sell Australian business for £530mn in debt-reduction drive](97a2fab8-d8ec-4e76-bc2a-7ab4f070efee.md) · *ft*
 - [Rating and slating all the Fed chair candidates](07e92a4b-f4ef-40b5-8172-eebc983f532f.md) · *alphaville*
+- [Thyssenkrupp cuts outlook as trade turmoil dents sales](c7b22329-f756-47eb-a2c8-6f2c17bcdab2.md) · *markets*
+- [UN plastics treaty talks in disarray after petrostates block progress](c109c199-c774-4157-9011-74f51b6ba61a.md) · *ft*
+- [Aon sued for alleged fraud linked to credit insurance for start-ups](88914043-4067-4227-ac77-d66a65c4df69.md) · *technology*
+- [Serbia protests turn violent as president clings to power](719c6426-2ed0-4958-989c-44c8b1e59cd4.md) · *ft*
+- [Eli Lilly raises UK price of obesity drug by up to 170% after Trump ‘freeloading’ gripe](b71a1c59-2735-4ec8-b895-59c562edeeac.md) · *ft*
+- [US wholesale prices jump 3.3% as Trump trade war hits economy](8af56329-6dbe-4f64-a21e-34c2144d10be.md) · *ft*
+- [Immersive art is much more than a digital light show](5e3d986e-afc5-49d6-b783-489b94351a76.md) · *technology*
+- [Donald Trump allays some European fears ahead of summit with Vladimir Putin](21047a85-23de-443c-8268-8281a5a9d535.md) · *ft*
+- [Panama ports deal will not close this year, warns CK Hutchison](8d5badf4-7b54-4094-8c26-ace5e9aca8f2.md) · *ft*
+- [Klarna’s loss widens as fintech readies another shot at New York listing](f83d5e2d-9c80-408b-9018-9f74ca440123.md) · *markets*
+- [Daniel Loeb wins shareholder vote on plan to convert London vehicle into Cayman insurer](6bd5c9be-bbb0-4d00-8b30-9f4f9e4596b3.md) · *ft*
+- [AI start-up Cohere raises $500mn as it challenges OpenAI for business clients](a54fdc4e-dab1-4b50-bcf5-db949c680265.md) · *technology*
+- [Syrian sectarian violence may have included war crimes, says UN](764b4ed7-0f11-4e4f-b9e1-0c306216cf51.md) · *ft*
+- [Gatwick growth held back because it is already ‘very full’, says airport boss](df102dea-61f9-49c3-a07c-a482605ca54a.md) · *ft*
+- [Scientists develop brain implant capable of decoding inner speech](6bf4ef14-932b-4b2b-8d64-fac10fbfd43c.md) · *technology*
+- [Scottish salmon exports surge on demand from US and China](5c23792b-6b0d-4ea2-91ac-218733011fd7.md) · *ft*
+- [Trump could transform Caucasus with Armenia-Azerbaijan peace](427934ae-792a-48f1-bca8-92daa9418ee4.md) · *ft*
 - [Why investors are losing their appetite for salad bowl chains](9eb3c18a-81c5-4494-b252-ce443833c8ca.md) · *lex*
+- [In charts: UK private schools lose ground to state rivals in A-level results race](7ba6e169-fe9a-4dca-841e-25784e75a00d.md) · *ft*
+- [FT quiz: the week in news](4e0c6ee6-f702-41ff-aa89-9a6384e98291.md) · *ft*
+- [Motherboard film review — the 20-year story of a boy growing up](71feddbc-6119-4e56-9562-0d0f2c34f46f.md) · *ft*
+- [Nobody 2 film review — National Lampoon’s Vacation with added ultra-violence](a6ea97bf-90bf-434c-8488-4eaa73d9ab50.md) · *ft*
+- [Ohio theatre review — a story of love, faith and hearing loss](3346f451-d10c-489c-b0b0-955080ae1edb.md) · *ft*
+- [Together film review — what if David Cronenberg had made a millennial romcom?](b4d61a14-0e7e-4560-934a-6f242145a7e7.md) · *ft*
+- [The Twisted Tale of Amanda Knox TV review — an uncomfortably lurid dramatisation](2f0f91e4-d8d4-4718-b3db-0e86cb085969.md) · *ft*
+- [Frankly — Nicola Sturgeon’s memoir of Scottish politics vs personal life](98ad53fe-6eae-4ae1-9d97-906054faeff1.md) · *ft*
+- [Inside Apple’s legal black box](aa0af817-5dc4-4b7f-b91e-ccd0ca3eeadc.md) · *technology*
 - [Student digs merger gets a pass mark](03fa0fca-b81b-44d6-af52-2126103cb3fc.md) · *lex*
+- [Westminster forgets that inflation matters](d21cb836-c8a6-4bd8-98c4-cfb5ededfd33.md) · *ft*
 - [Big Pharma is falling out of love with Britain](2566360d-f451-4f72-89b6-2290a7bf140d.md) · *ft-view*
+- [AI is having some relationship issues](b627e24b-dc5d-4109-9ffb-f2d2f97e550d.md) · *technology*
+- [Will markets ever care about anything?](7c986805-080b-4b4a-a665-fbc0c916f34c.md) · *ft*
+- [BlackRock strikes $11bn Saudi Arabian natural gas deal](2c5dc219-1d86-4d14-8102-2093edc4a4fe.md) · *markets*
 - [Warren Buffett’s Berkshire Hathaway offloaded Apple shares again in second quarter](8c4d4941-4d10-4ade-af1c-7ef419e6f61c.md) · *equities*
+- [FirstFT: Putin summit puts Trump the ‘dealmaker’ to the test](65685b7d-a8c6-4b40-a1b8-506d87d4c0e2.md) · *ft*
+- [Intel shares rise on possible US government investment](758a26d9-7b00-42d4-9fe7-e848e83076f5.md) · *technology*
+- [FT Crossword: Number 18,134](d798a497-72c7-4eef-8b76-30d145c57e5b.md) · *ft*

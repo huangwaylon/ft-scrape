@@ -1,6 +1,6 @@
 # 2025-05-24
 
-58 articles · [May 2025](../README.md)
+60 articles · [May 2025](../README.md)
 
 - [Letter: The cryptic X-word used to be highlight of my week](d95ab1d0-e422-4c3d-99d6-6227bdc6c2a9.md) · *ft*
 - [Letter: Danish painter piece raises not just a question of dates](63d271d5-a728-4975-b13b-f831221984b2.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Begum has been punished enough for her mistakes](7d2c53ae-240c-4a44-b07c-5ccf25c58517.md) · *ft*
 - [Letter: Finders keepers — the debate over India’s Buddhist relics](0db5fc71-36b7-4bb1-8227-10c45db24a96.md) · *ft*
 - [Letter: The irony is it takes two Frenchmen to explain Maga](a21d7f0e-a86d-425d-ba75-91e87b1d4782.md) · *ft*
+- [Letter: Armchair traveller recalls Glubb Pasha camping tip](671d0fe2-bde5-413d-8c30-b2b7af0bb3f4.md) · *ft*
 - [Letter: How gentrification became bane of the ‘bargain basement’](5943806e-41ce-4657-b41c-f91b4ee52a6a.md) · *ft*
 - [Trump’s next 100 days](60a89a3e-bbd4-4e14-8bc1-3cb6ab682b28.md) · *ft*
 - [Swamp Notes: Trump’s next 100 days](ccee5b62-27d4-4d9d-afc3-a21ac9c51768.md) · *ft*
@@ -30,6 +31,7 @@
 - [Three unusual, authentic ragù recipes, including a summer special](cf962461-9f06-484a-9e77-eb0b1dcf7171.md) · *ft*
 - [In search of utopia on Denmark’s sunshine island](4edfcf52-6808-46ed-b5a7-4291682df660.md) · *ft*
 - [A war too well remembered](8e86c342-75d5-43e3-a4db-8d7224781993.md) · *ft*
+- [The Fed’s not making a profit](b80f4607-e4d3-479c-af6b-f2b2599d7650.md) · *markets*
 - [Victoria’s Secret shows poison pills aren’t always toxic](b2bc0ba5-0ad5-4788-911e-8d189ee9b6ed.md) · *lex*
 - [Donald Trump and the tortured history of South Africa’s land](d1ff616e-c417-48ff-bedc-7ba894ab4517.md) · *ft*
 - [Semicolons bring the drama; that’s why I love them](80c39c74-8753-44bf-aeb0-cf6701a64f02.md) · *ft*

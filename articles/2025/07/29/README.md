@@ -1,35 +1,104 @@
 # 2025-07-29
 
-31 articles · [July 2025](../README.md)
+100 articles · [July 2025](../README.md)
 
+- [Letter: British understatement](683f9433-0020-4667-9197-c0a33aea2a2a.md) · *ft*
+- [Dutch pension giant pledges $650mn to Octopus Australia](1095aeb9-30c5-443f-804b-e90ee9dee76d.md) · *markets*
 - [Gunman kills 4 in shooting at New York tower housing National Football League](dd8291ea-c897-4689-8737-06cc2a16ca4f.md) · *ft*
+- [Letter: How easily AI governance becomes box-ticking](916ecd39-fc22-4e18-aea8-c1d9ff3a3ecd.md) · *ft*
+- [Letter: Insurers and their role in the next financial crisis](05317d2f-fefd-49ab-aa06-b4bead984a8c.md) · *ft*
 - [Letter: China’s textbook approach to the tariff talks with the US](c31283e3-d648-478f-949c-6172b95744f2.md) · *ft*
 - [Tom Lehrer, musical satirist and mathematician, dies](9d5b33de-26ba-46b5-952f-2ca50090aeb2.md) · *ft*
+- [Clorox sues Cognizant as troubles mount in India’s tech sector](1ada20fd-a1ac-42b0-b577-2991095c2bbf.md) · *technology*
+- [Colombia’s ex-president Álvaro Uribe found guilty of bribery and witness tampering](77a1bb40-a061-486f-bf2d-c46b13866a20.md) · *ft*
+- [At least 30 killed as storms lash Beijing](12bc69c7-55e3-4d63-95ad-ea3988cdffee.md) · *ft*
+- [EU politicians bristle at US trade deal](f552076e-9f36-481a-816e-8af460b87385.md) · *ft*
+- [Can language ever be objective?](bf6f34fa-e9fd-4aef-85dd-23171929289f.md) · *ft*
 - [Industry conferences are not dull — at least for those who organise them](ceddccbe-3106-4b87-b453-5e58b908b1de.md) · *lex*
 - [Business school teaching case study: How does a multinational become a B Corp?](6df1fe0f-010a-41d9-b5a9-64ca53e44ee5.md) · *markets*
+- [Europe’s roads and rail unfit for war with Russia, EU transport chief warns](d77d4c1d-da26-4624-8b77-2178d4ac1125.md) · *ft*
 - [Global AI rivalry is a dangerous game](9f5cbee8-b09c-4274-bda9-7245ca97352e.md) · *technology*
 - [The five buzziest beauty treatments](5fce741e-ba34-4c38-90eb-9e29d33654b9.md) · *ft*
+- [Can Botswana take control of diamond giant De Beers?](2deba8cb-d005-4a50-9d9e-1e9e9bec01ad.md) · *ft*
 - [Where to eat in Singapore: top tips from Dave Pynt of Michelin-starred Burnt Ends](0b4f5c30-98fd-4126-8314-e3a3b1285798.md) · *ft*
+- [China struggles to break its addiction to manufacturing](f7979a8f-874a-4b47-8304-d93d30171980.md) · *ft*
+- [Short cuts: the Swedish church on the move, and railway woes for Belmond](f6e3e1f4-1c61-448e-acfe-4e51c5515a4f.md) · *ft*
 - [Rachel Reeves and Andrew Bailey clash over Revolut meeting](6677d91a-ee1f-483b-b09d-5aada80f43cc.md) · *markets*
+- [Rachel Reeves faces calls to increase taxes on £15bn gambling industry](4d206b3b-9c64-47d7-92cc-04e1e5ffd681.md) · *ft*
+- [Oh, deer! Can we keep these elegant but pesky creatures from gardens?](60b50bf0-c54e-40e8-82fc-e774c481f715.md) · *ft*
 - [It is not too late for investors to ride the European stock rally](9b799e6c-7799-4035-8289-afa50a95a61c.md) · *equities*
+- [Donald Trump’s tariff blitz brings US levies to highest levels since 1930s](50f85d9b-cea8-407f-bde7-d543c7bf869a.md) · *ft*
 - [The Sensodyne formula for marketing to the world](8cc018c9-8293-4794-9105-f095b5396121.md) · *ft*
+- [The Bitter Water of the Lake — coming of age on the edges of Italian society](a2580f28-6960-47a2-948d-7840dae1c374.md) · *ft*
 - [Bain & Co shuts South Africa consulting business after corruption scandal](cdbd0e05-e5d8-4178-850e-22efc0aa8406.md) · *ft*
+- [Ex-Apple engineer brings Silicon Valley tactics to European defence tech](9edc099b-509c-4640-8eb8-d28a80e7c882.md) · *technology*
+- [ECB staff accuse Christine Lagarde of running ‘unaccountable legal fortress’](67a8bbe2-91b8-46b0-b4cd-07a60402b613.md) · *ft*
 - [UBS orders bankers to scale back sale of complex currency products](5b55bdc1-1b6c-44e1-a621-2df9686f9004.md) · *ft*
+- [Lionesses’ Euro 2025 win sparks investment hope for women’s football](a2bdcc2c-2c2b-4872-9d4e-e47088d49a30.md) · *ft*
+- [Take the money and run](5f641780-698f-4b31-ae96-a851726530a6.md) · *markets*
+- [Transcript: EU politicians bristle at US trade deal](ae9346a7-3428-4abe-a8a6-f1d6837fea77.md) · *ft*
+- [Bank of Japan to hold rates on Thursday](d837b579-0c6d-4811-9e98-a42283d83c6c.md) · *ft*
+- [Tata Sons fends off central bank IPO order as deadline looms](30438b34-5143-482a-8b6b-ad8efbc85cdf.md) · *markets*
 - [The market is looking through the tariffs](2fdfd736-80dc-47d0-9c5e-874d3b66d3f1.md) · *unhedged*
+- [Barclays shares hit highest level since 2008](7f68792c-9c70-4a2f-8f1e-07038bc1e67c.md) · *ft*
+- [AstraZeneca reports higher sales on record US growth](336ffbeb-8c4f-4cc4-905d-61285024b848.md) · *ft*
 - [UK to recognise Palestinian state unless Israel ends Gaza crisis](c3af0971-a672-48c1-b680-5c5a1bf7942f.md) · *ft*
 - [FTAV’s further reading](ade8ba51-06a4-4db3-832f-e09d3bc71568.md) · *alphaville*
+- [UK has ‘not reached peak Greggs’, says chief](6f909a87-d86e-4351-8837-885b2c0a3bb3.md) · *ft*
 - [Are consultants really utterly pointless?](bacf891f-0398-4f4d-bc54-6773743afa34.md) · *alphaville*
+- [Donald Trump says UK taxes on North Sea oil ‘make no sense’](4b8bb597-39f5-4bf4-91fd-3f5629eda42f.md) · *markets*
+- [Games Workshop reassures on Trump tariffs but reveals bat problem](a3908341-7174-40dc-a206-0c6b8c49e68a.md) · *ft*
+- [Keir Starmer weighs timing of UK recognition of Palestinian statehood](1dcc9d6b-4470-4eac-ab30-d1581ffee223.md) · *ft*
 - [Oil tycoon Eugene Shvidler fails to overturn UK sanctions](977d9bd5-1ce3-4b0c-ade2-a928dd7d1e2b.md) · *ft*
+- [Vitol staff handed record $10.6bn payout](899cf83f-495b-49fb-b9f4-2cba56fcd479.md) · *markets*
+- [UK rail regulator approves new ‘open-access’ passenger services](d0e1b049-3a18-4a95-8e63-76b9fb4189be.md) · *ft*
+- [Trump turns peacekeeping efforts to Sudan as Ukraine and Gaza talks stall](0330c1dc-4817-4fae-bb04-78040317451a.md) · *ft*
+- [The South African winemakers working miracles on old forgotten plots](b6bd6d53-46d0-4914-a5d9-f6f7309125a7.md) · *ft*
 - [Behold the first AI-native investment bank](9daf5c7e-e301-4b7d-809a-ff9fb336bdbc.md) · *alphaville*
+- [Minister accuses Nigel Farage of siding with late paedophile Jimmy Savile in online safety row](0359d361-b4ab-4ec9-ae3e-025e98037c0b.md) · *technology*
 - [UK food inflation rises for sixth month running, industry data shows](4e3de92f-ce13-4512-b32c-6335ace7e3df.md) · *ft*
+- [Merck hit by sharp decline in HPV vaccine sales in China](744816a0-c112-47c1-9e08-bd6b617af540.md) · *ft*
+- [North Korea says relations with Donald Trump are ‘not bad’](bc45a63a-be4b-472f-8663-453b01ff9b55.md) · *ft*
+- [West risks losing credibility over Gaza, says Norway](a6c144f5-0b15-4c5b-9559-33344bed2c9d.md) · *ft*
+- [The RSC’s ‘The Winter’s Tale’ digs deep into the drama’s mythic roots — review](96302942-1d91-48e0-bfea-1d7302865353.md) · *ft*
 - [The Thai-Cambodian clash is a systemic failure for the region](54542ad5-6eb9-4580-b62f-8d91e0070af7.md) · *ft*
 - [How Trump muddles the stock market](01867873-d328-40d9-85c5-9a5db992354e.md) · *equities*
+- [India says it has killed perpetrators of Kashmir terror attack](38dd1bf8-390d-4a53-9a80-47984c4cae4a.md) · *ft*
+- [The race for the future of cross-border payments](44d973d6-1c38-4eaf-a943-6aa6367177f6.md) · *markets*
+- [Union Pacific and Norfolk Southern to create $250bn US rail giant in biggest deal of the year](e40855bf-6023-40ef-9446-b985122a39ff.md) · *ft*
+- [Novo Nordisk shares plunge after profit warning over US weight-loss copycats](2acf90c7-6b6a-4fd1-87af-63d6a4d64814.md) · *ft*
+- [‘Worst-case scenario’ of famine unfolding in Gaza, says global hunger monitor](bedd53ba-c7dd-4de9-a2c0-de72d8579bc4.md) · *ft*
+- [Procter & Gamble to increase US prices to counter $1bn tariff costs](5f7338a9-17ba-4f86-a5c7-25b7a1c3954c.md) · *ft*
+- [Spotify ‘moving too slowly’ on advertising, says chief](0074b91e-752f-4624-b202-c9aca5f925e4.md) · *technology*
+- [UnitedHealth says it faces $1.6bn in potential settlement costs](32e0d144-9459-4cba-9a27-21b5c6a8b48c.md) · *ft*
 - [Boeing recovery ‘ahead’ of schedule, says chief Kelly Ortberg](ad9afd93-8e30-4e60-99c1-5e429f650a97.md) · *ft*
+- [UK households save more in bank accounts as tax fears loom](a3cd1879-4d54-495a-a71e-0251c00c1f6a.md) · *ft*
+- [NHS England chief urges clampdown on doctors profiting from strikes](02d9803e-03ff-4111-8b11-6056ca7b8868.md) · *ft*
+- [Donald Trump’s tariff deals stack up, threatening to redraw global trade](169698bf-5a6d-4b01-b53d-8b1294767c1f.md) · *ft*
+- [IMF upgrades global growth forecast as weaker dollar aids world economy](a92ec981-8a89-4caf-878d-6278186c9e31.md) · *markets*
+- [French seek US tariff exemption for champagne and other drinks](33f131e9-f9fd-4956-bf59-c1ba789b74c5.md) · *ft*
 - [Salzburg Festival’s One Morning Turns into an Eternity — terrific music, terrible staging](0a8d21c8-73a8-4c43-8d02-35de920559d4.md) · *ft*
 - [Volodymyr Zelenskyy’s unforced error](3bfaae8f-8803-4371-a891-fa9813e2bcbb.md) · *ft-view*
 - [Stellantis bets on petrol cars to cash in on Trump’s anti-EV campaign](99044c71-49da-46d7-8919-752d98883761.md) · *ft*
+- [Job openings continue to show US labour market in good shape](95850515-a180-4071-babb-4de43a418042.md) · *ft*
 - [Ivory Coast leader seeks fourth term after rivals sidelined](d3f687f5-1611-48ff-9927-266cfec75d49.md) · *ft*
+- [Albert Hall heads for trial with private seat owners over access to performances](a5f8df20-29de-4971-8952-708fbb37c0fc.md) · *ft*
 - [Gucci sales plunge as Kering woes persist](e9b046cb-89e5-4d6c-963d-4b41ee57f911.md) · *ft*
+- [Iconiq set to lead $5bn funding round for AI start-up Anthropic](8b8248ec-e93f-40d5-b2cd-1b4c90335341.md) · *technology*
+- [Renault set to name procurement head François Provost as chief](d13c9250-f520-4dfc-bec0-7e089c83cdfe.md) · *ft*
+- [The science of starvation](fb0a5096-d24d-4dce-9e98-8ec1406b64ba.md) · *ft*
 - [US companies use hot markets to slash borrowing costs on risky loans](b8efeeee-6fb3-4a35-a332-ff42510ec45b.md) · *markets*
 - [There is a data deal to be done by banking incumbents and upstarts](98d6dfbd-27ca-41c0-b4bf-2db18d8c9dab.md) · *lex*
+- [US says extended trade war truce with China hinges on Donald Trump’s approval](163bfaaa-4daa-43de-a238-8b8486b28294.md) · *ft*
+- [Trump administration moves to scrap Obama-era rule on CO₂ pollution](16fb8b68-d5f1-434c-82fb-e549ed9f5f25.md) · *ft*
+- [US companies move to tighten security after fatal shooting in New York](ba72d4f4-8f1a-44fa-aae9-95d0c6426cb3.md) · *ft*
+- [Republicans seek to defund the OECD](e8e7e072-77b1-444d-ac0a-05520fd94785.md) · *ft*
+- [The EU folds on tariffs](8bbb3b33-64b9-4065-9491-5282cf8afe64.md) · *ft*
+- [Starbucks profits plunge as turnaround costs add up](670ee6ae-0025-4784-9c5d-64069177865b.md) · *ft*
+- [‘Pervasive sense of fear’: China steps up exit bans as US tensions flare](69183dd8-1216-4ae2-9a07-9b5104a3c5d7.md) · *ft*
 - [Wall Street gears up for ‘pivotal’ three days for US markets](afcafdf5-5d86-4530-bce2-98e2a77dc1b1.md) · *equities*
+- [FirstFT: US markets face ‘pivotal’ 3 days of economic data and corporate results](79bb2596-346a-436b-a29d-56b95f3641ff.md) · *ft*
+- [Starmer finally sets out his stance on Palestinian statehood](6c206786-8048-4ccc-b1b8-632e176f6c42.md) · *ft*
+- [FT Crossword: Number 18,120](12e5dc93-853a-4225-bee8-d2165355ac97.md) · *ft*
+- [‘Millionaires’ Factory’ Macquarie faces Aussie pay test](eb847c15-3ffc-48a4-8b98-428f5e0bc8d0.md) · *ft*
+- [YouTube pulls ahead of ITV as second-most watched UK channel](3d3d2769-ea15-4454-91b2-b43a00cc4fe9.md) · *technology*

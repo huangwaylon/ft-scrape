@@ -1,6 +1,6 @@
 # 2025-05-09
 
-124 articles · [May 2025](../README.md)
+126 articles · [May 2025](../README.md)
 
 - [Letter: Employers can’t object if job applicants also use AI](0b6a5e8a-4507-4592-9b6f-9d9732843155.md) · *ft*
 - [Letter: No good bringing a wet noodle to a knife fight](d7885573-e93d-41fc-b214-87a2819bc58a.md) · *ft*
@@ -80,6 +80,7 @@
 - [Mini Crossword Number 57](70afd91e-bbe9-494e-bca2-fc17abaac1d6.md) · *ft*
 - [CoreWeave seeks new $1.5bn debt deal after downsized IPO](453c47ae-997a-458d-9343-aa84370a2925.md) · *markets* (technology)
 - [A New New Me by Helen Oyeyemi — no safety in numbers](24fc1515-c529-4d84-a41e-a226bc0b0e2e.md) · *ft*
+- [Word Circle Number 57](1f99cf60-e5ce-4a6e-ba85-6dbcca4453b6.md) · *ft*
 - [Profit vs humanity: AI’s corporate governance debate](78139990-33f3-428b-a07c-422e3dd1b702.md) · *technology*
 - [The rural estates harnessing the wellbeing pound — and paying it forward](ba2c3d35-7428-4e3b-9630-468498cdbbca.md) · *ft*
 - [Sweden’s national security adviser resigns after hours on the job](a8d40b98-0ee5-45b0-9982-0865671daeda.md) · *ft*
@@ -109,6 +110,7 @@
 - [Entrepreneurs left in limbo by UK-US trade deal](35e0eea8-7224-4253-93c1-39779264f987.md) · *ft*
 - [David Souter, former US Supreme Court justice, dies aged 85](e4b065c1-bc49-4779-994c-493f7cbe330e.md) · *ft*
 - [Eight must-book tickets for the 2025 BBC Proms](04eba1ce-7720-41e3-b889-d5fc6eebc0c7.md) · *ft*
+- [Rubens reimagined: painter’s 17th-century garden is brought back to life](c4498d38-4032-4bb8-b92a-7fdfb061df67.md) · *ft*
 - [Formaje, the chicest cheese shop in the world](a68fe2ca-509d-492b-ac54-de512aacdc73.md) · *ft*
 - [Brace for disorder as the great power shifts begin](e45091ae-31c7-46b2-95bb-b8197655cd33.md) · *ft*
 - [It was remarkably resilient repo wot won it](75b698bf-31ee-42af-8347-0a74b774e72c.md) · *alphaville*

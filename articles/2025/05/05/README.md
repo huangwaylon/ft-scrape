@@ -1,9 +1,10 @@
 # 2025-05-05
 
-89 articles · [May 2025](../README.md)
+92 articles · [May 2025](../README.md)
 
 - [Letter: Capitol Hill has had a love affair with the dollar](c573cf32-9d91-4f4e-8e3d-dd1bfa055a15.md) · *ft*
 - [Letter: Opposing world views writ large for all to see](50b4b7d3-49c6-447d-aa55-1c34513deb90.md) · *ft*
+- [Letter: Ukraine has capacity to mount an insurgency](22d9b36d-7406-4c05-8aec-f323f1e1cd9f.md) · *ft*
 - [Letter: Gen Z lays new ground rules for life in the office](4594d974-2085-4ac3-9802-55e020186d6c.md) · *ft*
 - [Letter: We will pay dearly for inaction on climate issues](b6d8414c-5f2b-4035-ae69-dff7f1824d75.md) · *ft*
 - [Donald Trump says he will impose 100% tariff on movies made abroad](76cd7c19-9e2e-45ce-ab77-1e3dfeea3821.md) · *ft*
@@ -30,9 +31,11 @@
 - [The garden designers’ guide to outdoor furniture](19b43150-fb6b-4399-9cb0-7e9c0dec00bc.md) · *ft*
 - [Saudi companies retrench after fall in oil prices](1a3a2bb6-2761-451a-a81d-0699d75c7110.md) · *ft*
 - [Private equity’s best days are over, says Egyptian billionaire Nassef Sawiris](cb3eb78e-8412-4af3-a29e-2200f9816ae5.md) · *markets*
+- [Need a haircut? A guide to barbershop culture in New York City](1e329966-a798-4e21-ab25-4525bac3e7b4.md) · *ft*
 - [Trump has created a chance for the euro to rival the dollar](c02cdfac-8c46-4b67-9a3b-2aa4312852b9.md) · *markets*
 - [‘Feed the gorilla’: How corporate America fought Trump’s tariffs threat](26c793df-5d74-4423-aa9b-45f35d0cb942.md) · *ft*
 - [An end to sandwiches and protests? The rise of the virtual AGM](7941a89b-a165-4106-900c-51e495a905a7.md) · *ft*
+- [Despelote gaming review — when football is all that matters](e84039b0-2984-463b-a157-8a3bb447356c.md) · *ft*
 - [Phoebe English, Britain’s quiet fashion warrior](437ae69f-7a58-444e-8c3f-1f169b4daa5b.md) · *ft*
 - [Maker of AI ‘vibe coding’ app Cursor hits $9bn valuation](a7b34d53-a844-4e69-a55c-b9dee9a97dd2.md) · *technology*
 - [Ministers look at trimming back home insulation pledge](cc438467-4ea5-4675-9387-c1d516c40276.md) · *ft*

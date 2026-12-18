@@ -1,16 +1,46 @@
 # 2025-08-09
 
-12 articles · [August 2025](../README.md)
+42 articles · [August 2025](../README.md)
 
 - [China reopens Covid toolbox in battle against Chikungunya virus](25d57195-619e-4406-9b3f-c3566cf1747c.md) · *ft*
+- [The real cost of gutting USAID](ed548c2d-e586-4a79-bee5-150c88b619f2.md) · *ft*
 - [Can a garage-find Aston Martin win the Pebble Beach Concours d’Elegance?](2809cad4-1635-4f50-bcd4-d679bb363ec3.md) · *ft*
+- [Filmmaker Humphrey Jennings: a visionary of canvas and camera](b1590706-138f-4fc3-9816-f44345425e99.md) · *ft*
+- [The rise of the dupes](e4ae2458-d04c-400c-8d2d-5fd445d4a715.md) · *ft*
+- [Tierra del Fuego: the wild archipelago at the end of the Earth](99199022-d717-401d-84c6-56e411cb37f9.md) · *ft*
+- [Where Is My Mind? — Pixies’ trippy 1988 classic was inspired by a scuba diving experience](592e9376-0c48-4fe1-b8a8-51c32aeac756.md) · *ft*
 - [Ethel Cain: Willoughby Tucker, I’ll Always Love You album review — ambient American gothic](99810d26-0ec9-4dc3-bab0-eb64af85da1e.md) · *ft*
+- [Triathlon gets F1-style makeover as endurance sports boom](6a1ffb4d-14e0-4aa4-98a9-5ca126e3aebc.md) · *ft*
+- [‘When I fled Russia, I knew it was one-way’ — director Kirill Serebrennikov on exile, uncertainty and Josef Mengele](5420514a-3c48-4a19-bfd6-adbc3c77083a.md) · *ft*
+- [‘It’s your garden now’ — a new era for Helmingham Hall](298248d2-148b-4042-9fc6-a4a544221fdf.md) · *ft*
+- [Punk philosopher Paul B Preciado on the true meaning of ‘dysphoria’](6ede26d2-bfa9-4287-910c-4b2b054b084e.md) · *ft*
+- [What do chefs actually eat on the job?](2a8425b3-128c-4b9c-8ad9-0ad9dce985de.md) · *ft*
 - [Your Greek island holiday, in sunny South Ken – Jay Rayner reviews Myrtos](4d776ab7-70d9-4d0e-aaf4-af38a0187da6.md) · *ft*
+- [The rise of the micropub](63e9bc47-4869-4303-a500-6750b6a96864.md) · *ft*
 - [The problem with Sydney Sweeney is you](03bb18f3-48ec-4cd9-acbb-cea9adbaaf6c.md) · *ft*
 - [What second-tier football clubs and small-cap stocks have in common](b35b0b23-6670-4615-a751-60763cbe52ad.md) · *lex*
+- [History under fire along the Sudanese Nile](0d6602f4-1252-42ec-bed6-4ec044add62f.md) · *ft*
+- [A grand new government quarter glimpsed through the Delhi haze](41c81a99-7388-4e48-be23-8e9e0d9b5444.md) · *ft*
 - [Suri toothbrush co-founder: ‘I’d rather take shares than a big salary’](380d9839-e3dc-4058-84b7-43a683cc1239.md) · *ft*
+- [Behind the scenes at the Awards Awards](3ad2a841-0021-4941-817a-db1812277c50.md) · *ft*
+- [Is there a case for climate optimism?](6852f778-16d3-439c-b3d9-9d7f1d800aa0.md) · *ft*
+- [Benjamin Netanyahu’s Gaza occupation plan opens rift with IDF](a868b744-d79f-43dc-9975-54c5c557c2aa.md) · *ft*
+- [Stella Rimington, spy, 1935-2025](25c50f39-281f-473c-b77f-236f58ac9d59.md) · *ft*
+- [The importance of slowing down](d7c98cb2-5a0e-44eb-82a5-ce212144c3e1.md) · *ft*
 - [The futile loneliness of a crypto short](d06f66c0-aaf0-42b3-89ad-7db0d0e73946.md) · *markets*
+- [Flip-flops, fruit and the new rat pack: hot takes from Copenhagen Fashion Week SS26](6063b85d-042c-4854-8ed1-33777c52a101.md) · *ft*
 - [Swiss watches keep ticking despite tariff challenges](42811789-d51f-42b3-82c7-c30c7e5978d5.md) · *lex*
+- [St James’s Place under renewed fire over exit fees](1dd60f1d-d35c-452c-a027-cfc23f0d9732.md) · *ft*
 - [Don’t mourn the golden age of TV](2ba3f87f-b575-45c4-a5bb-e00d063d4bda.md) · *ft*
+- [Reader callout: Do you worry you’re spoiling your children?](49976261-0074-4ad7-8a65-aaa1e80281ea.md) · *ft*
 - [The great tax panic](e3ff59da-d3ee-4a02-9f40-8a9a4fa5e4c0.md) · *ft*
+- [Transcript: The real cost of gutting USAID](74f90fd5-6b8b-41cb-adfb-e690f10adb0f.md) · *ft*
+- [Football’s most exciting league](137b9b05-b513-4869-b9ee-7fdb09fc9a21.md) · *ft*
+- [European allies back Ukraine’s borders after Donald Trump floats land swap with Russia](69ab6ad3-826e-4bda-a512-250992d09cae.md) · *ft*
+- [Romania’s Dan offers centrists hope but the populists wait in the wings](aaba4ca0-2e2e-4032-9e5b-4e106f7da7e5.md) · *ft*
+- [Brazil fears extra US tariffs over Russian diesel purchases](96928b37-4b5c-401e-b189-a4deee30816b.md) · *markets*
+- [Swiss gold industry in crosshairs after US tariff debacle](5653fa35-67cd-4ead-9926-97d2ad4e762a.md) · *markets*
+- [Restaurant chains feel the pinch as US consumers tighten their belts](94aeee54-a0b6-4088-a3ff-57477d44a259.md) · *ft*
+- [Lula partially vetoes Brazil’s contentious environmental bill](0915b0a1-4094-4514-b41a-691479bc83cd.md) · *ft*
 - [Hundreds of Palestine Action supporters arrested under UK anti-terror law](d52ab490-dceb-4e67-b245-59283a02cc7b.md) · *ft*
+- [Sunday Number 105: Numbers Puzzle](868228c8-8b2b-4af0-9a4b-1b995c7d6e43.md) · *ft*

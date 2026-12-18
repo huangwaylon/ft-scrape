@@ -1,48 +1,65 @@
 # 2025-06-25
 
-124 articles · [June 2025](../README.md)
+177 articles · [June 2025](../README.md)
 
+- [Letter: Renault boss is an inspired pick by Gucci owner](2321ba3b-66ee-401b-b4c5-707b218d8b18.md) · *ft*
 - [Letter: Rate-setters divided? Just calculate the median](b4b407b3-cf20-4740-97e3-9473dd394526.md) · *ft*
 - [Letter: A pension tweak to give product providers a scare](689e3ab5-4478-4d99-88a9-503f42fd3b4f.md) · *martin-wolf*
 - [Letter: Haste of assisted dying bill remains cause for concern](c143d0ab-61be-43bf-9bed-0c38ad1254f0.md) · *ft*
 - [Letter: Talent could be a fourth tailwind for Europe](2fb98ed9-25bc-4609-8c4c-3f41fc760c56.md) · *ft*
 - [Letter: Lobbying on definition of ‘forever chemicals’ is toxic](b21ecec7-56ec-4a82-8bae-69ea6641b8ea.md) · *ft*
 - [Letter: Copyright legislation will always be a balancing act](282503f7-f036-41ac-bcd5-bb35bf3d03e4.md) · *martin-wolf*
+- [Letter: Vietnam reforms must go deeper to boost entrepreneurs](a9fd2f5d-427f-4275-9c09-d7bbe32e3e34.md) · *ft*
 - [Israel-Iran ceasefire in doubt](5153742f-f890-4edb-bebe-7c13b62ad421.md) · *ft*
 - [Air India crash tests Narendra Modi’s ambition to get his country flying](bcf77cb5-b467-4a21-bbbb-5df715c45310.md) · *ft*
 - [Trump chaos breeds opportunity for lawyers](6f47f4ec-cb4d-4fd8-9033-83aeb20f3ca2.md) · *ft*
 - [Insiders and outsiders who have reshaped legal work](b4b3c071-d028-412c-a044-8b91c21120e9.md) · *technology*
 - [Soaring pay rates fuel the rise of the superstar lawyer](cb127da7-9654-4ebd-9b31-4cc8ebd0d879.md) · *ft*
 - [Law firm leaders who flexed persuasive skills to drive change](350aa638-7b1c-4a10-85ad-f992346c8912.md) · *ft*
+- [Skills to future-proof a legal career](5b00b6b1-96cf-4426-af8b-1411049e9604.md) · *technology*
+- [Legal practitioners who practise what they preach](6be3d4ac-1bac-40a9-a3bf-29e243885d17.md) · *ft*
 - [Space law and tariffs lure lawyers seeking stardom](11e02503-c611-4711-9e90-7bcc4f0b5920.md) · *ft*
 - [Gender gap in law at risk of widening amid diversity pullback](3a47bb96-f899-4628-af1f-e92a2f18562f.md) · *ft*
+- [Why law firms should widen their search for leaders](532bfd2a-be26-43e4-adf4-3fc1e47bcdd0.md) · *ft*
 - [AI’s seismic effect changes client expectations of law firms](fd3ee392-0dcc-48b1-a0e8-95241b8a9175.md) · *technology*
+- [Business risks push legal team leaders to the centre stage](36aa1589-509b-4fcd-82c8-d9f5d93af27c.md) · *ft*
 - [Savvy law firm ‘fee-burners’ reveal their value](eb1e0855-0aff-49fc-a95c-1db93a5542ec.md) · *ft*
+- [Legal sector’s adaptability proves the key to success](6df512fe-c1a7-4ed1-be3d-d3dc5e5b2944.md) · *ft*
 - [Zohran Mamdani stuns Democratic establishment in New York mayor race](e4b862cf-2c62-42a4-9d70-724f8ed66d64.md) · *ft*
 - [Transcript: Who wants to be a Fed chair?](bb84afa8-b499-4981-8eef-a805614bddf7.md) · *ft*
 - [Transcript: Iran’s path forward](47ae935d-4176-4c71-9237-48666375875c.md) · *ft*
+- [Iran's path forward](1392fb5a-1022-4588-ad81-47aacc27c508.md) · *ft*
+- [The end of the UK’s ‘bailout era’](557d0680-12f4-46bc-a72a-1d8d5c5f28e6.md) · *ft*
 - [Carmakers push back against Apple’s takeover of the dashboard](cdd7c98a-10a7-437c-a85a-68f7f9be2b0b.md) · *technology*
 - [The best barefoot shoes for running](27d887af-c0d9-4516-b1a5-a9fe8c8cad1a.md) · *ft*
+- [Crypto coin for Russian shadow payments moves $9bn](1c71cac0-b86b-4361-8f54-ee5d3bb5a489.md) · *markets*
 - [The Original — a captivating pastiche of the Victorian suspense novel](084c1c73-aedd-4de7-ad60-8c599f69240c.md) · *ft*
 - [Strings attached: a Q&A with Wimbledon’s premier tennis racket shop](295a98ca-0317-4ebc-b96f-e327ac4897d2.md) · *ft*
+- [Singapore crypto crackdown set to spark moves to Hong Kong and Dubai](8741b9bf-c7a8-42f2-8921-e0d0798fe44c.md) · *markets*
 - [In pictures: St Paul’s marks 350th anniversary with rare glimpse of its inner sanctum](4d19db61-89be-4c4a-a6db-00cdca5c0d06.md) · *ft*
+- [The gardens that AI grew](8a7831a5-657a-4b26-9929-c593104597e8.md) · *technology*
 - [Can HSBC cut its way to growth?](61e8d4e1-e49b-4048-9998-d33ac5f87d8e.md) · *ft*
 - [Liverpool’s former data guru on signing Salah and Man Utd’s struggles](c8b3bba3-6051-43eb-b176-6cefa4d9b9f5.md) · *technology*
+- [Israeli stocks surge to record highs during war with Iran](bb360da9-bf7e-44a9-baec-f41039123bae.md) · *ft*
+- [What has happened to Ukraine’s refugees?](9a2084ca-ff4f-41a8-a794-ee3405e68a08.md) · *ft*
 - [Inject equity in green industry not subsidies, EU tells capitals](f957bdf2-3624-441d-991c-368922549603.md) · *ft*
 - [US liability insurance on verge of ‘breakdown’ from tide of claims](5ff149b1-47bd-44b0-89a9-e1a9aee142a5.md) · *ft*
 - [The primal pleasure of survival games](7826ef20-f9d1-4a0d-bba6-7edf40659185.md) · *ft*
 - [Can I pass down crypto through my will?](3a85cfb5-8d53-4583-8fe8-a90e828ddf1f.md) · *markets*
+- [Deal hunger stirs among US banks](8a6a41f8-e40d-45d8-8b20-203039f9181f.md) · *markets*
 - [Business school teaching case study: what’s in a label?](c57cf9b0-72f7-4f40-854d-f6362aade817.md) · *markets*
 - [A room at Dishoom: the cult restaurant opens a tiny hotel](b81423ae-1a37-4b13-9057-924d61b45b9f.md) · *ft*
 - [Wealth managers gear up to put UK savings into private assets](7b5db7b1-db7d-40c5-a6ac-c584e6028aaa.md) · *markets*
 - [Donald Trump with Nato ‘all the way’ after questioning mutual defence pact](e55f27db-3ebe-44fd-b621-228238ca04ef.md) · *ft*
 - [EDF chief weighs asset sales as Paris pushes for new nuclear focus](e2c4ba72-b40a-4d7b-a820-70957b06958e.md) · *ft*
 - [Donald Trump, Benjamin Netanyahu and the new Middle East](e099bd03-758b-46e9-88c7-4e82f8a39c66.md) · *ft*
+- [How oil traders called the Middle East conflict](611fb4d1-1939-4401-85b7-1ba5d4455619.md) · *markets*
 - [Creativity is one industry where the UK really could work magic](0ba29af4-9ff9-433f-9cbd-0c63b746df9b.md) · *lex*
 - [Why art dealers are up in arms at the EU’s new anti-terror legislation](33de5bee-2424-4be9-a549-ae4d39455131.md) · *ft*
 - [Is HSBC too big to manage?](651dc92e-d878-4021-b2a3-62e1bdb60214.md) · *ft*
 - [Transcript: The Wolf-Krugman Exchange: AI hype vs reality](a8875a4c-759d-4ac3-bdbb-c48c7f7be73f.md) · *martin-wolf*
 - [Transcript: The end of the UK’s ‘bailout era’](f7f793c0-3f5f-4308-a7aa-4cf1ed7bf66d.md) · *ft*
+- [Bank of Japan rate increase this year is more likely than not](ad88bc7c-1494-4d65-9b9c-a1394c81344b.md) · *ft*
 - [Why Nato fears the worst as Trump decides on US support for Europe](c28de198-f4fb-4934-8d26-3faa043ba122.md) · *ft*
 - [Deposit tokens are not a payments breakthrough](db096e7b-2692-4425-a576-2e91d730cda1.md) · *unhedged*
 - [China’s premier vows to ‘open its doors wider’ to trade and tech industry](5d516c2d-257e-4b8b-b5b8-2522de50bf70.md) · *ft*
@@ -53,54 +70,83 @@
 - [Italy’s Monte dei Paschi says ECB has approved Mediobanca takeover](a0bc32a6-1df4-486d-b6cd-0cf2fae7d0f9.md) · *markets*
 - [UK ministers line up £500mn transport package for Universal theme park](7f355b2a-9860-4721-8eef-3100f260acc5.md) · *ft*
 - [Elizabeth Warren demands information on PE firms’ lobbying efforts for tax breaks](c6b84b0d-2c85-4966-855b-6ff4bf6b0767.md) · *markets*
+- [Vaccines may offer double protection against dementia, study suggests](4843b63d-d777-40e4-a9df-427b8c16d57b.md) · *ft*
+- [Donald Trump says US will speak to Iran next week and ‘may’ sign a nuclear deal](500be251-485e-43d5-bbaf-2e2308d016e2.md) · *ft*
 - [Keir Starmer’s malfunctioning political machine](0832076b-ba7b-4bb7-a6a1-f557bdd0378a.md) · *ft*
+- [Brussels set to disregard ECB warnings over stablecoin rules](97c78ba5-225a-439c-8d10-bc82c2d934d1.md) · *markets*
 - [Ukraine to set up war tribunal with Council of Europe](61e42c2d-1ad0-4d8f-a86b-9845b848a753.md) · *ft*
 - [How to throw a dinner party on a boat — with recipes from Mitch Tonks](5fd5b2af-84ac-45b3-91e7-e63410b07d6e.md) · *ft*
+- [20 joyful things to do in July](807e2443-2642-446c-99e5-3ebc9993ac58.md) · *ft*
 - [Iran’s parliament votes to halt co-operation with nuclear watchdog](b822152b-d0a4-4bff-83d5-a79afd88314e.md) · *ft*
 - [Private credit thrives in darkness](df90eb28-b890-4687-8cac-358b1d6776f1.md) · *alphaville*
 - [Tesla’s European sales fall for fifth consecutive month](3750701c-b609-4aef-8b2e-3cc01d8a72ee.md) · *technology*
 - [Hercules struggles with task of turning Disney animation into strong theatre — review](2c619ad5-32ac-45da-812c-290d4c6522e9.md) · *ft*
+- [Seven ways to negotiate on property like a buying agent](df4dcf03-5880-4e1b-b178-6300e86e6241.md) · *ft*
 - [Bruce Springsteen’s Tracks II: The Lost Albums review — the Boss’s unreleased music is finally heard](d1fa0c57-8a8f-40ce-90cf-8a30f91b417d.md) · *ft*
+- [The return of China’s ‘Little Africa’](af1bbe12-ae95-4bfe-a604-7c59daa64155.md) · *ft*
 - [Eurostar cross-channel rail services delayed and cancelled after cable theft](939174e4-fb37-4ae6-bc41-e67f4791beea.md) · *ft*
+- [QIA and Fiera Capital strike deal to invest in Qatari equities](75de30b1-2f50-4ac2-ab61-49649df4f8c8.md) · *ft*
 - [Drug ad ban could leave US pharma with a bad case of withdrawal](1f8fb1fe-585f-4437-94c5-64ea61f4851f.md) · *lex*
 - [Builder.ai ‘Chief Wizard’ Sachin Dev Duggal made $20mn in share sales](3af93a7f-af21-46cd-9990-62bf93cbd0ab.md) · *technology*
 - [Tehran comes back to life after Iran-Israel war](527c83e7-d2b6-4319-b52e-5ff6712cb686.md) · *ft*
 - [The US’s clean tech finance advantage is looking vulnerable](263d4a8e-2043-410d-9a01-8a87a35cc37c.md) · *ft*
 - [America’s retreat from the world stalls again](3e22ec65-7ea7-43b8-9a9a-b82070cbff5f.md) · *ft*
 - [Keir Starmer bats away welfare rebellion threat as ‘noises off’](e9d6a25b-1a9e-4901-b16b-0125b344a638.md) · *ft*
+- [Russia no longer needs Iran’s help to sustain the war in Ukraine](ac24e38c-d679-44e5-8d29-ef2f0f815873.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](06cdbe47-b57b-4054-b4b1-5d0857877d01.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](06f93ffc-12e4-4b9f-83c2-7106fde85aa1.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](11805851-6923-42a0-9137-ab91b92f27e5.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](16e35474-2277-4e72-a9e0-230d8ca86d2d.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](1b080560-46f9-473f-9774-440c193c6dd0.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](1c12b0cb-3a45-4e1b-ae16-be370435fb7a.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](2227a770-72c9-4627-9b94-2723ebcfac20.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](23701d6e-53a7-4a5e-b662-94fd0559716e.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](2b8fa590-0355-4b8b-8f53-3a6fc0779e43.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](2ea1a383-beb1-4a6f-81b8-7c1fa86e825d.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](350c1a63-abb0-4f1f-b1a6-1e3101f153ba.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](37b1b233-21b5-4c6a-8dc1-f333f8d76001.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](3a6f4b7f-bcf7-446b-b69d-e72f20ab15b2.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](44632f80-b1ca-4368-9e22-a4734721800d.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](45f91d00-e371-4466-b74c-450d96db144a.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](51cd84ad-51b0-4f51-bc44-0393db505de0.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](52cdf830-4340-4892-ad8e-66d12ed71dee.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](54f2ac3c-5d70-4766-9407-9af8ed8bb469.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](59c68a67-211d-4adb-a575-3bdf8b017291.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](6475d66c-a21d-4899-a41e-2096d30437a4.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](653fb381-3dad-4666-9411-11ccf8c04e8e.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](6f1cc0b9-2aec-4bf2-b937-d0c7e7b52ece.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](6f6a8bc1-09a5-4dc6-b9e2-4b8bf3783cc8.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](6f6b1007-bec4-41bf-b591-77771eb954e9.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](7e261715-120e-44b4-a6d0-624ad45f0df3.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](814f2918-3f3a-4ee4-8770-a5e70d412ca2.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](8a78eb6a-5bae-451e-86ef-9bd70d95a8d9.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](8c0160c3-846c-4d28-9be6-b2c4cc7ec409.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](903e5710-782f-4d06-842c-899bbb15dbd0.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](91219b34-d17b-4bcc-9429-aff168606203.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](9132b777-1de9-4631-b9b0-5bc13d27be8e.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](9b3f4d47-88df-4fd3-a217-06a59682a4a4.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](9c832ab8-f2b3-4d24-8607-b77b9141aa92.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](9ed7f030-9757-442a-a555-1940f8fc0ff1.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](a2069647-7146-4dcb-b18a-48bb622c620b.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](a9dc127f-553c-4756-bfd8-c6ec69f34db5.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](b0f6f661-10fc-43c9-8865-eaf28a7c1443.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](b6e9d66b-be75-467a-b635-081053f84ab0.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](c115a633-23ba-4762-8071-51499edcf933.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](c36af322-1f9c-440b-8c3b-fe175407e45c.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](c52449b1-f910-4109-aa3c-dccfcd64d8ae.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](c5268048-7914-4ae2-84a7-d56bc6a5307c.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](c732eda5-d7b4-44fd-94a5-3c132ca72b25.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](ced0418b-4305-4027-99b2-f1146cb50d61.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](d456499f-112e-4b8e-a545-6dd431785356.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](d5388547-3cc5-4381-b4b5-b514993b3bd2.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](e2727492-7bb5-48d6-aaa2-9b795c22bb7b.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](e9af57ac-18c4-48e0-9b0c-60fec15b32ea.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](eb7f4da8-dec2-4315-94da-929cae2a3ac2.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](f298f30b-7304-4813-809a-69b9807afd9b.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](faaa73e2-c997-4877-9d33-97a7960c04ba.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](fc3a658d-473e-41df-ba10-bd372d138340.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](fdf50406-a8a0-43c3-9cb3-922df2383177.md) · *ft*
+- [NHS cyber attack led to patient death](773c031b-a4e9-4120-bea6-d3d4c3eecdc4.md) · *technology*
 - [Thatcher’s legacy endures in Labour’s industrial strategy](dc9c5fed-2c99-4676-a175-1ff9fd975844.md) · *ft*
 - [Who wants to buy a crypto basis-trade backed synthetic stablecoin?](f79657a6-9e78-43ba-abaf-6cd27dc66330.md) · *alphaville*
 - [The race for better batteries could charge up an unloved metal](babd683d-5a74-4076-82a4-9db304f45f73.md) · *lex*
@@ -110,15 +156,22 @@
 - [Big Four firms fined in new exam cheating scandal](aa27c970-94c4-463b-a7af-18cacd7cf5e3.md) · *markets*
 - [Czech arms maker slashes interest costs as investors pile into defence sector](1ab4d2d4-74a2-42b5-a7f8-fba529b21b6a.md) · *markets*
 - [White House insists Trump’s ‘big, beautiful’ bill will help slash US debt](b53e9390-b2fd-4341-a768-771c6e7114ec.md) · *ft*
+- [M3gan 2.0 film review — AI horror doll gets a witty upgrade and a lethal foil](7de35f9a-000d-465e-ba8d-90892ab8639a.md) · *technology*
 - [Marcus du Sautoy and David Darling on maths, music and great art](26ac89e7-815f-48c2-9b43-a285a5dc9cac.md) · *ft*
+- [Bank of England more likely to accelerate rate cuts](95973343-a48c-4a26-be7b-1e6e60632b76.md) · *ft*
+- [Why workplace anger is misunderstood](baa81820-6eba-411c-8d65-405b20510c5f.md) · *ft*
+- [Eight people killed in Kenya in rallies to mark anniversary of tax protests](62a0e542-9d07-435c-9a77-cb64c1bb1ca9.md) · *ft*
 - [Donald Trump changes tune on Volodymyr Zelenskyy and Vladimir Putin](59713110-f652-4312-aa83-783b86274c44.md) · *ft*
 - [A fragile truce in the Middle East](0ba1c62e-40c6-4d3b-81a7-da85c13693e4.md) · *ft-view*
 - [Cutifani steps down as chair of Vale’s base metals business after two years](7d7319d6-45b5-409e-ac2b-f0e02a97526d.md) · *ft*
+- [Shell denies takeover talks with UK rival BP](0729b458-fb8c-471b-a404-504ae2d7dcad.md) · *markets*
 - [UK to focus new trade strategy on boosting services exports](849ccb1a-ed2b-4ba6-b78c-72b92dfa95b4.md) · *ft*
+- [Wall Street reels from Zohran Mamdani’s victory in New York mayoral primary](9a9bb34d-d836-4c30-8e40-480adda75766.md) · *ft*
 - [Asda sinks to £600mn loss as it struggles to regain ground](b10ee68d-e4f7-4bab-b081-a67557ae4b7c.md) · *ft*
 - [Federal Reserve unveils plans to reduce capital rules imposed after 2008 crisis](4c347075-242b-42c4-b27e-81c287d13a8d.md) · *markets*
 - [Nato promises historic rearmament shift in bid to win over Donald Trump](b9109961-a05c-4052-9d6e-63b320e802a0.md) · *ft*
 - [Nvidia shares hit record high on renewed AI optimism](926f1d7b-48d8-46ac-aca7-9acb81e02c13.md) · *equities*
+- [Donald Trump brands Zohran Mamdani a ‘100% Communist Lunatic’](c6acafe8-c58d-49e4-a033-a337fe0a3fb2.md) · *ft*
 - [Morgan McSweeney: Labour’s election fixer under fire as welfare rebellion looms](fee4fe50-a4ba-47a7-8bb8-11ee892b0249.md) · *ft*
 - [FirstFT: Investors flee US long-term bonds at swiftest rate since Covid-19](cc6d3a66-f87e-4d22-ba07-5a8bd3fabc12.md) · *ft*
 - [US imposes sanctions on three Mexican finance firms over China fentanyl trade](a18a2c88-59c8-4c45-8cda-af45a2019625.md) · *ft*

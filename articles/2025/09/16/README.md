@@ -1,14 +1,92 @@
 # 2025-09-16
 
-10 articles · [September 2025](../README.md)
+88 articles · [September 2025](../README.md)
 
+- [Top sensor maker Hesai warns world not ready for fully driverless cars](1cea9526-17a8-4554-a660-1c1e6d69676b.md) · *technology*
+- [Will the US and China make a trade deal?](3510822c-e9de-4873-adf2-6a2052c7f24b.md) · *ft*
+- [Switzerland’s US tech ‘whale’](60a9898b-9bb5-4349-a5c9-0ed7e0d55a77.md) · *markets* (technology)
+- [How to find the best home for spare cash](5a94dc4c-3600-4cdc-8496-0aa9b51cb2d5.md) · *markets*
+- [How to buy a financial umbrella](841f7062-ff1e-43b5-840f-e219dc85116d.md) · *ft*
+- [The smart way to manage a savings account](e8a75da5-8e88-4984-96d5-2db041dee510.md) · *ft*
+- [The first steps to starting up your own business](e987101c-db46-4a2f-bf07-4208880a2c85.md) · *ft*
+- [How to deal with finance on socials](9d64c18d-9516-4438-a9ed-8de9432f2c68.md) · *technology*
+- [Speaking My Mind by Leo Varadkar — a political leader’s exercise in catharsis](5cbbbdfa-cc0b-4d4e-92a9-e8803b14a56d.md) · *ft*
+- [Could my British teeth be killing me?](a125aa8b-7f8b-4366-81f6-806e4e935447.md) · *ft*
+- [Space start-ups jostle for Nato billions](22c249e3-e249-4635-bb85-8668ecba61de.md) · *technology*
+- [Five New England homes for fall splendour](2a0e3ef4-7238-49f4-881c-e27430ddece5.md) · *ft*
+- [Can Ireland’s ‘Sláintecare’ be a model for community care in the UK?](403673a2-a2c8-46ca-ae1a-ee670857859b.md) · *ft*
+- [Anglo American’s $50bn Teck deal sparks Canadian unease](e2800b4f-b6ea-41c5-a80d-a3b7ce2422b2.md) · *ft*
 - [Nothing is certain except death, taxes and Argos](8cf220e6-9911-4ef2-8f3f-c1192a62f46a.md) · *lex*
+- [UK smartphone maker Nothing raises $200mn to take on Apple and Samsung](2abe33fc-88c5-45b2-8cca-1146d4c5aee3.md) · *technology*
+- [How do I pass wealth down to my children without them wasting it?](7f66ea9f-c8c3-4d07-8c6d-b9ecadd2f3df.md) · *ft*
+- [Moscow holds Ukrainian children at hundreds of sites across Russia](f6de4e80-5200-4ad9-86df-73fcdab01e03.md) · *technology*
+- [What’s in a popular first name? Let this Sarah tell you . . .](f929f291-c8c1-4a0c-877e-f35ee4a2a011.md) · *ft*
+- [Transcript: Will the US and China make a trade deal?](1abd2c91-b347-448c-9b83-091de7c08c66.md) · *ft*
+- [Donald Trump accuses Colombia of failing to co-operate on drugs crackdown](4135f426-9cda-4bd3-945c-b27cfb10fafd.md) · *ft*
+- [Donald Trump files $15bn defamation lawsuit against New York Times](57daa035-b3c8-46e9-8e9e-6e271dfe6903.md) · *ft*
 - [The coming wave of debt servicing costs](91535897-7bb8-4372-8415-49a4982a7be3.md) · *alphaville*
+- [Why Lecornu is taking his time to assemble France’s next government](73b05e22-2a60-4007-995a-deb7e1b1507a.md) · *ft*
+- [Tencent starts bond sale as China tech groups race to fund AI growth](9f24e245-f672-45cd-bb16-9cf9e4ef6ec8.md) · *markets* (technology)
 - [FTAV’s further reading](1d40fd83-b519-4ea7-beec-b793addffc65.md) · *alphaville*
 - [What the Fed should do](f4fb70b3-fe79-4449-9c05-16748bee4ebf.md) · *unhedged*
+- [Israel launches ground invasion of Gaza City](a5da16ed-dcda-42c3-ae69-f2c24ad0f0c9.md) · *ft*
+- [UK wage growth signals inflation-busting increase in state pension](5abc2f28-4775-4b49-90ca-c7e5024e03f8.md) · *ft*
+- [UK labour market continued to loosen in August](40832575-b251-4b6c-be94-84f8f986c486.md) · *ft*
+- [Jupiter poaches Royal London’s investment head as part of overhaul](214dec5b-5d21-4fd9-bbe9-9e5014ff5025.md) · *markets*
+- [EU economy falls behind global rivals due to ‘complacency’, warns Mario Draghi](a7c2d0fc-6e32-4a19-8cb3-e16f81d2d1eb.md) · *ft*
 - [Why quarterly earnings will go the way of the dinosaurs](de527ea7-04c1-4b82-af14-517d96ad1e36.md) · *lex*
+- [Sky to cut hundreds of jobs in UK as broadcaster shifts to streaming era](402f5cfb-c27a-4210-81c1-c2760c45ebaf.md) · *technology*
+- [Is your watch fighting fit?](6fcdd749-c1d2-4e85-afdb-f12c70ba93c0.md) · *ft*
 - [Debunking the ‘Persistence Scorecard’ debunking](e5bba46f-2a56-4026-9bfa-ee8de719d3e5.md) · *alphaville*
+- [Former Tory health minister Maria Caulfield defects to Reform UK](a3ca3070-2139-4ee0-b92f-9319f82f803a.md) · *ft*
+- [Trump and the limits to British flattery](37b4d51b-abe3-4667-8ee6-835fd0c01bff.md) · *ft*
+- [London Symphony Orchestra launches its new season with American fervour — review](8707ea8f-ae27-4979-ab7b-e43f55fd9195.md) · *ft*
+- [Billionaire Carlos Slim’s growing presence in Mexico’s energy sector](429d1a81-9ebe-4f58-9bef-2f73ce3dd094.md) · *markets*
+- [As it happened: Donald Trump arrives in UK for second state visit](07fcbc11-55a8-411f-9ce9-89a5f0843d56.md) · *ft*
+- [As it happened: Donald Trump arrives in UK for second state visit](11b419d5-5c8f-4216-8b4b-7517eebf7e37.md) · *ft*
+- [As it happened: Donald Trump arrives in UK for second state visit](13ee6b6d-ec33-4262-8766-f805c320ae88.md) · *ft*
+- [As it happened: Donald Trump arrives in UK for second state visit](37482aa9-48d6-4c14-b2c2-2ab40e52cfa7.md) · *ft*
+- [As it happened: Donald Trump arrives in UK for second state visit](4ace25ed-a973-4c85-813a-2093ae420a21.md) · *ft*
+- [As it happened: Donald Trump arrives in UK for second state visit](4ae6c7ab-db51-4a73-b37c-d660e61f610c.md) · *ft*
+- [As it happened: Donald Trump arrives in UK for second state visit](57733d89-9ca9-44a2-931d-9db88a7104c1.md) · *ft*
+- [As it happened: Donald Trump arrives in UK for second state visit](5818ce84-73fb-4ad2-84aa-2ccd29a2a9af.md) · *ft*
+- [As it happened: Donald Trump arrives in UK for second state visit](5c25793d-3a23-4f11-98cc-fed3bdef59b8.md) · *ft*
+- [As it happened: Donald Trump arrives in UK for second state visit](7bef068e-5c0f-4244-9503-b56fc56b8d9d.md) · *ft*
+- [As it happened: Donald Trump arrives in UK for second state visit](835bd0d9-2df8-4808-8449-d5cadba7e588.md) · *ft*
+- [As it happened: Donald Trump arrives in UK for second state visit](89805441-5289-4393-8185-34f9bed8f3e3.md) · *ft*
+- [As it happened: Donald Trump arrives in UK for second state visit](d21781d2-5fcf-4f8a-925e-7f7f2fdca651.md) · *ft*
+- [As it happened: Donald Trump arrives in UK for second state visit](fef36990-9986-42e4-8178-9c69c0f47505.md) · *ft*
+- [Under-fire Javier Milei appeals for weary Argentines’ patience](91796e46-75de-478c-acf7-4fb2c41fdcd2.md) · *ft*
+- [Patrick Drahi set to restart sale of stake in €10bn French broadband business](adfc363d-a787-4891-a07b-ff7ad549b75d.md) · *ft*
 - [A weak dollar threatens the Fed’s rate-cut magic](c090ba75-bf80-44dc-9ef5-6d0f90bacc56.md) · *lex*
+- [Court rules Lisa Cook can remain a Fed governor for now](0a80437e-2b5b-49f1-9714-20b9b88be53e.md) · *ft*
+- [Chess: draw king Giri wins in Samarkand with final round grind](2445bb53-d6c4-4174-bd0b-120ff4c59e87.md) · *ft*
+- [The UK is squandering its AI talent](a4f13a6c-2f5f-439f-9034-3ae2597d94ab.md) · *technology*
+- [Romania charges Russia-linked far-right candidate with plotting ‘coup’](5248339f-3dcc-4ee3-b2b3-7b54e4ecf0bc.md) · *ft*
+- [US car safety regulators launch Tesla Model Y door handle investigation](82690713-2029-4a59-9653-d5ec2ad3087e.md) · *ft*
+- [Disney, Universal and Warner launch copyright lawsuit against Chinese AI company](58466941-47ac-4ef1-a7f7-bc0779ec983c.md) · *technology*
+- [Judge dismisses state terrorism charges against Luigi Mangione](1fb41957-26cb-49b2-820c-b16941a280c9.md) · *ft*
+- [Israel’s invasion of Gaza City: in images and maps](054fd8e1-d1e1-4ca2-8769-817405f4d64a.md) · *ft*
+- [UK watchdog to downgrade productivity forecast, deepening fiscal gap](3d0b218e-1cd8-4f2d-8552-090993584bd1.md) · *ft*
+- [UK pauses push for 0% tariff on steel exports to US](91923a49-fa0e-4e16-85ef-5e1def4db138.md) · *ft*
+- [Monetary Policy Radar preview: Bank of Japan’s September meeting](18484056-7398-4c7c-9a59-4d5ae255cf9c.md) · *ft*
 - [Meanwhile, in the LSEG comms department…](9d7e197d-857f-4cfa-a29a-12c500788ac9.md) · *alphaville*
+- [Not Your Superwoman theatre review — two women embark on a journey loaded with baggage](c8d8acdc-908c-4c76-9194-c256831eaa2d.md) · *ft*
+- [EU and Indonesia agree trade deal](5f18311e-6ae3-454c-b8da-093a8cb63513.md) · *markets*
+- [Thyssenkrupp’s struggling steel unit receives surprise bid from Indian billionaire](38cb7e83-14c6-4969-aede-75b9735c9488.md) · *markets*
 - [Replacing Starmer is not in Labour’s interest](3f1b54c2-2682-481a-a42f-68fef15ae1aa.md) · *ft-view*
+- [Former Freshfields partner loses appeal against conviction for tax offences](226734df-16f7-41bd-878d-fba191a87f23.md) · *ft*
+- [Mandelson not given security vetting before appointment as UK ambassador to US](9c9bef76-e93b-4d71-83c5-386663dc61c2.md) · *ft*
+- [Nestlé chair to step down weeks after dismissal of CEO](8e5d0e47-c2f5-4b6e-8baf-11b766897a0f.md) · *ft*
+- [BlackRock expands leadership bench in reorganisation of top talent](5a0577a8-9281-4a6d-b876-35e1c79efef4.md) · *markets*
+- [Utah charges suspect in Charlie Kirk shooting with aggravated murder](b1b486e5-e73c-4b4f-b80b-af096d84382f.md) · *ft*
+- [Private equity’s public reckoning](7ac0d461-1c70-48f7-bcac-a27df736748e.md) · *markets*
+- [UK hopes pomp and ceremony of Trump’s state visit will distract from tricky questions](a0fe4b19-e690-4ae3-bf29-cb3b6a834152.md) · *ft*
+- [Court halts UK deportation of Eritrean man to France under ‘one in, one out’ deal](119ba19d-d75b-4f1f-80fc-44b5636ef13c.md) · *ft*
+- [US tech giants pledge billions for UK AI infrastructure during Trump visit](5b760b6c-3e8b-4853-8aaa-754343b98858.md) · *technology*
+- [Fired labour statistics chief calls Donald Trump’s attack on US data agency a ‘dangerous step’](dc6be071-ebd5-4b73-82a0-62435cedea26.md) · *ft*
+- [Senior UK official asks whether pause in pharma sector spending is ‘co-ordinated’](847be024-f7dc-440a-b0b5-72d1f0f1051c.md) · *ft*
+- [Robert Redford, American actor, director and environmentalist, 1936-2025](7fd24ab0-38b7-4565-a6dc-1b8521f6bddc.md) · *ft*
+- [Half a million sales collapse a year due to ‘antiquated’ homebuying process](2d5fbe64-8962-45d7-8a3d-5604959228f9.md) · *ft*
 - [ETFs are overwhelmingly a young man’s game, study finds](f5aee160-bcc6-44b6-b05d-7d72b596869f.md) · *equities*
+- [US lawmakers release more Jeffrey Epstein files amid scrutiny over Donald Trump links](849f5e20-35e0-465f-ad18-a48bd014d474.md) · *ft*

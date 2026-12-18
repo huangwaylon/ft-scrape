@@ -1,6 +1,6 @@
 # 2025-05-12
 
-150 articles · [May 2025](../README.md)
+152 articles · [May 2025](../README.md)
 
 - [Letter: Brainwashed for life by university? Not in my case](b0ce254f-817e-4d25-9ef4-5de12e333cb2.md) · *ft*
 - [Letter: System set up to manage the water sector is creaking](6d55e56a-dc8b-4463-8d4b-2e0acf53fe96.md) · *ft*
@@ -97,6 +97,7 @@
 - [Transcript: Bill Gates — how international development can survive Trump’s presidency](f853bc15-0381-4b60-b4d5-f84ed18cbccb.md) · *martin-wolf*
 - [FTAV’s further reading](cb66d765-23ee-4910-8ee8-fbaff9adaef3.md) · *alphaville*
 - [China and US agree to slash tariffs](92887b83-1b99-4d69-ba70-6bc812e23dbe.md) · *ft*
+- [Kurdish militant group PKK says it will disband and end Turkey conflict](6d6a5912-15f8-4e20-a734-18713755a5c5.md) · *ft*
 - [Andrea Orcel says UniCredit will not complete deals unless they boost value](3e1acc5b-4e25-4b8e-bcd2-bf1207ce0db5.md) · *ft*
 - [Cobalt Holdings plans London IPO with Glencore taking 10% stake](82568685-6515-46dd-a40f-ece01a58b4a9.md) · *markets*
 - [Keir Starmer faces business backlash over UK migration curbs](55bcac8b-6430-4040-b005-6cc24325dc71.md) · *ft*
@@ -137,6 +138,7 @@
 - [White South Africans arrive in US under Trump refugee scheme](621ab72f-f865-496f-af37-7ac434402bc4.md) · *ft*
 - [Trump could join Russia-Ukraine peace talks in Turkey](703c225f-8890-4512-99b3-cdeb603d975a.md) · *ft*
 - [Migration cuts are a luxury the UK cannot afford](1f7e5cf8-b813-4f82-a2b2-0871e21f7a0d.md) · *ft*
+- [Crypto miner backed by Trump sons to list on Nasdaq](5a765f06-539f-477d-91d4-5e978d24ded3.md) · *markets*
 - [Murderbot review — Alexander Skarsgård is a soap-opera-watching android in offbeat Apple TV+ sci-fi](3ca12849-705a-46c2-8d9b-749406ee08d2.md) · *ft*
 - [An uneasy US-China détente on tariffs](f72b7f2f-ef27-49f0-958b-37413dca8641.md) · *ft-view*
 - [Starmer seeks to cut UK migration and refocus it on graduate work](9b916a14-95b3-435f-a79e-de1331153297.md) · *ft*
