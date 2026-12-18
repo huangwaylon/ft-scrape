@@ -1,6 +1,6 @@
 # 2024-05-20
 
-244 articles · [May 2024](../README.md)
+245 articles · [May 2024](../README.md)
 
 - [Letter: Academia cannot operate in a moral vacuum](123a8902-d981-4775-9102-cb50edbcdd2a.md) · *ft*
 - [Letter: Optimism over Japanese pension funds not justified](155342e1-9089-4c12-87d5-08a6551940ef.md) · *ft*
@@ -211,6 +211,7 @@
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](361767fc-536f-4060-8bc1-cf478797f7cd.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](3dbae3e0-aff2-4546-bcc5-78f668ba01ca.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](44c67bd3-e066-4d16-b448-ba7efb770192.md) · *ft*
+- [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](4cdeda99-8f4c-4def-bed6-5aa39bee65f7.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](5322d87f-8864-4689-b700-97fd636c987c.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](5b38a85a-7389-41b4-9508-bf96aaa5360e.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](669b5bf6-7711-4ad8-a23c-f0276f07a773.md) · *ft*

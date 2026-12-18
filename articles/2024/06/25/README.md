@@ -1,10 +1,14 @@
 # 2024-06-25
 
-86 articles · [June 2024](../README.md)
+137 articles · [June 2024](../README.md)
 
+- [Letter: Here’s the first question moderators should ask](4ccf3073-6b2c-453f-9fa3-17ff13918e89.md) · *ft*
 - [Letter: Positives of having a lower birth rate are rarely cited](91f82dbe-22ed-4c97-9d3f-4a8509a981c5.md) · *ft*
+- [Letter: Presidential debate is a high-risk gamble for Biden](38d7ab63-8955-4576-8bb5-5b4441a0c879.md) · *ft*
 - [Letter: Are there no limits to Farage’s chutzpah?](b6126b5d-2968-4395-81e8-f0f81421ab94.md) · *ft*
+- [Business school teaching case study: can the fashion industry be more sustainable?](bb1c4c8c-142a-478e-8b60-04e7178e9c4d.md) · *ft*
 - [2024’s best sunscreens](bca0d266-b29b-48ae-90b7-2fffbc87fa65.md) · *ft*
+- [What will the UK election mean for your money?](24503e42-faec-4dd4-a4eb-7d9d238af77c.md) · *ft*
 - [Debt market boom delays Europe’s real estate bust](1c55ee7c-d939-4139-9143-1587b77b8920.md) · *lex*
 - [BlackRock launches five climate transition ETFs in Europe](b7908395-8b54-4bbc-938f-e9472f6c5606.md) · *markets*
 - [Lula’s spending plans turn heat on Brazilian markets](2538f75c-535e-44a8-8c81-3c8feef08473.md) · *markets*
@@ -12,40 +16,62 @@
 - [Ukraine starts EU accession talks](43c26415-5efa-440a-b338-36aed2739b87.md) · *ft*
 - [Global tax truce frays over fears of US Senate deadlock](b8822d55-5eec-48a8-bbad-89f667928a9a.md) · *ft*
 - [Kenya’s Ruto warns of ‘attack on democracy’ after protesters storm parliament](eadf0d8a-730c-4934-8c10-8edd075982ff.md) · *ft*
+- [Iran in charts: The ‘coffin’ car and other signs of economic pain as vote looms](8631dfdd-873a-4b1b-a0ba-24c4c56aeedc.md) · *markets*
 - [Biden may have a petrol problem](91f2fbeb-5d7e-4615-89ee-3355c3d2621f.md) · *markets*
 - [Privacy fears sap potential of female fertility tech start-ups](56585c50-7608-49f3-998d-a7e100e0ddc7.md) · *technology*
 - [Allez les Jeux! A sporting tour of Paris](84534653-b82e-4e3c-8ef5-a777c8f1cc3e.md) · *ft*
 - [US defence industry faces uncertainty despite production ‘boomlet’](dc127392-2d98-4571-8ec9-2ed82b510b46.md) · *ft*
+- [Transcript: UK’s wealthy foreigners look for the exits](08b9de2c-0ac1-4bd7-a0c6-b73f24bdbc24.md) · *ft*
+- [No One Left by Paul Morland — why demography is still destiny](67993c97-a675-4023-8f54-7d369ddf3cfe.md) · *ft*
+- [European banking’s biggest takeover battle enters uncharted territory](3f31154e-97cc-42a9-8466-0f7fe44bfa30.md) · *ft*
+- [EU seeks to insulate itself from Viktor Orbán’s vetoes](dd8bf887-cc60-4a2a-8ae6-9c56eb8f5285.md) · *ft*
 - [English farmers rethink Tory allegiance over ‘botched’ Brexit](fefc333b-b1e7-4b47-ac90-864adf6f82a4.md) · *ft*
 - [The giant Exxon project that could create the world’s last petrostate](2e4b2015-27e6-4b26-a02f-0040a71c6852.md) · *markets*
+- [An electoral battle for the supply side](0f3b073c-335c-42f7-8882-6926fe28849c.md) · *ft*
 - [Boswells, Oxford’s 280-year-old department store, is reborn as a hotel](7ce622f3-d270-4cbf-adc0-da96aa848f72.md) · *ft*
 - [Political deepfakes top list of malicious AI use, DeepMind finds](8d5bc867-c69d-44df-839f-d43c92785435.md) · *technology*
+- [Labour diverts activists away from Lib Dem target seats](f60a0cfb-d2e2-4faa-83b2-977839056c95.md) · *ft*
 - [Meet Goldman’s newest board member](ff1c1334-7ad1-4c4d-a4c5-7c95b3f4d3f8.md) · *ft*
 - [Co-operation with oil industry ‘critical’ for uptake of sustainable jet fuel](e8a3744e-f661-42ea-932b-95537052b12e.md) · *markets*
+- [Meloni and Orbán display united front ahead of EU leaders’ summit](902ae8f6-5494-4b80-ae95-5ab9f983a6cc.md) · *ft*
 - [FTAV’s further reading](dbfbfe21-7385-4614-a54f-94afb110b796.md) · *alphaville*
 - [The US housing market is awful](81035b28-400a-4fb7-be9e-2a8753b72238.md) · *unhedged*
 - [China dismisses western complaints over exports](7e8d69d0-968b-4dec-bd5e-670e63916c4b.md) · *ft*
+- [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](08a3b829-bf3f-418d-8c40-d97ba3eb331e.md) · *ft*
 - [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](25e5194a-6264-4fd6-902a-c5e8a0d49b40.md) · *ft*
 - [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](2ab53a26-4045-4174-a3b4-133455ce69cb.md) · *ft*
+- [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](2f9c6d4c-e8d3-4e9d-9525-58bf033eb671.md) · *ft*
 - [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](380d33d1-6323-4bff-99cc-e4358a19b902.md) · *ft*
 - [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](49d03c2e-3c0c-4e69-afa9-f5d689f96ebb.md) · *ft*
+- [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](4a037059-3349-4596-887d-84572f6ed5b1.md) · *ft*
+- [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](5dc865ee-57ff-4a55-8bd2-3625b132a718.md) · *ft*
 - [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](76b3446d-d649-4932-a60f-6ddcb6accd04.md) · *ft*
 - [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](7c6bd404-8122-404f-afe0-b1578895f40d.md) · *ft*
 - [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](86ee808f-b9bf-4fca-af88-95dc6a403ac4.md) · *ft*
 - [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](9060d943-1148-407f-aa09-38d9917e4e8b.md) · *ft*
 - [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](9ebaa3bc-5a14-42b7-83c2-b5fb3db53e07.md) · *ft*
 - [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](ce9ff4db-a972-454c-a1ab-b375230f7f37.md) · *ft*
+- [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](d16ae93d-7718-42a6-ac29-ec4d648b5820.md) · *ft*
+- [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](d82f0dab-3b39-4866-b1d8-790c383d671e.md) · *ft*
 - [UK election latest: Welsh Conservative becomes fifth party member under investigation by Gambling Commission](f16e785f-0c56-4125-bd08-671a83c444e4.md) · *ft*
+- [English winemaker Chapel Down considers sale](e8c2ce6f-bf61-440b-afd4-5e10b9acad79.md) · *ft*
+- [Airbus shares fall more than 10% as plane maker cuts profit forecast](15e750f3-481e-4488-9e26-fde851b7781c.md) · *ft*
 - [Blackstone draws €1bn into European private credit fund](47f74d62-10b3-46b9-b93e-691f5fc0b1ec.md) · *markets*
+- [Rishi Sunak’s campaign is doomed but these voter groups could shift things slightly](835995e8-d42f-4583-b8c9-3e101961b6bc.md) · *martin-wolf*
 - [EU charges Microsoft with antitrust violations over Teams](eb83bb45-84b3-4c58-9589-684029d23243.md) · *technology*
 - [UK election betting scandal deepens as Labour suspends candidate](b533f886-54da-41d2-8ed7-855bc56d389d.md) · *ft*
+- [Phoam Labs’ floral revolution](08be7d79-573c-48f0-b820-2e282b0c6cb2.md) · *ft*
 - [Ultraorthodox Israelis must serve in army, court rules](91580cdf-30a1-4c28-9962-a024ed2ecf8a.md) · *ft*
+- [Europe boldly redefines security for a new age of threats](862fea8c-77a6-4478-9023-aeb170d5348b.md) · *technology*
 - [Central banks urged to keep pace with ‘game changer’ AI](ccecf5e1-4e49-4110-93d5-bcb627c59562.md) · *technology*
+- [Will Mexico’s president-elect meet the nation’s renewable targets?](921e2266-6ab9-4793-9af0-13a9443797e4.md) · *ft*
 - [Top Federal Reserve official warns US central bank may need to raise interest rates again](63e76b93-7b48-4a79-91fb-7b894968c3bb.md) · *ft*
 - [Britain’s big election will be the one after this](79f36254-64dd-411c-b793-327648a536fa.md) · *ft*
 - [Was QE worth it?](0582ad32-6617-4d76-abae-e682561f0ed5.md) · *ft*
 - [Rachel Reeves draws unlikely inspiration from George Osborne and David Cameron’s partnership](2852aac3-b10e-4f3f-a99a-d58d61e1cfeb.md) · *ft*
 - [China is an open goal for Novo Nordisk’s obesity drug](c6c9a82f-48d6-4e67-8efd-0b660c6f22c0.md) · *lex*
+- [Stellantis threatens to halt UK production over EV targets](e8b0451f-e544-48ab-a40c-d890b6bcd205.md) · *ft*
+- [How Australia lobbied for Julian Assange’s release](609b25e5-df39-4588-a4c0-228f8c0a0a49.md) · *ft*
 - [ICC issues arrest warrants for Russia’s Sergei Shoigu and Valery Gerasimov](e84b5260-0242-46ba-b401-66be64373202.md) · *ft*
 - [US gets help from group that supports elections in fragile democracies](9c705186-4ebb-440a-8ccd-db21a5a6c8e1.md) · *ft*
 - [Chapel Down’s sale would reflect British wine going global](53c9308e-f7f2-48b2-896a-b5566673635e.md) · *lex*
@@ -53,7 +79,9 @@
 - [LVMH’s Bernard Arnault emerges as personal stakeholder in Richemont](eb9a7ae9-0dee-4c52-8542-f4f890e459dd.md) · *ft*
 - [Airbus shows the limits of duopoly power](52500925-8c95-493a-8f22-59b3a31ce1cc.md) · *lex*
 - [Dries Van Noten celebrates dreamlike last show at Paris men’s fashion week](e3941803-ee71-4390-bdd7-d5f0ff84325a.md) · *ft*
+- [Pots to give your plants a pick-me-up](03309318-ce08-41c9-a313-4667183d51a1.md) · *ft*
 - [Final call for entries: FT Reinvention Champions 2024](6abf7d09-347b-44ee-b5d0-54882b3160c3.md) · *technology*
+- [Lufthansa to impose green surcharge in bid to pass on sustainable fuel costs](0e646727-c470-478d-95f1-56f638d1bde3.md) · *ft*
 - [The folly of the pro-Trump plutocrats](4f4a779d-a12b-45ba-bd2c-f4a8ce9aea1f.md) · *martin-wolf*
 - [Washington Post publisher Will Lewis spikes newsletter after sponsor break](8646d8ee-b64c-46a6-9c23-f2be104711fa.md) · *ft*
 - [Dip in US consumer confidence not enough to put a July cut in play](57e317df-ee13-420b-909c-1c06151140e4.md) · *ft*
@@ -68,23 +96,46 @@
 - [US warns of Hizbollah ‘provocations’ as diplomats try to avert Israel-Lebanon war](9119efdf-9771-48d0-8a51-99c72eed46a3.md) · *ft*
 - [The tax system’s baffling complexity holds Britain back](61dc1ad5-6b58-4713-ae42-641c6c20c72e.md) · *ft*
 - [WikiLeaks gadfly: the Julian Assange saga](67bdf84e-492d-4b63-98b5-2ef84e9158f9.md) · *ft*
+- [Campaign catch-up: Why this UK election result could be the most distorted ever](64fdbe1d-37cc-4c45-97b3-83fcfd6802f0.md) · *ft*
 - [Donald Trump’s gag order partly lifted days before presidential debate](2b0c4716-e346-427a-a425-33b1ffb44ce8.md) · *ft*
 - [Are we all protectionists now?](0f095cc6-ad0a-4ec4-8193-304215e22412.md) · *martin-wolf*
+- [Rivian shares soar on Volkswagen plan to invest up to $5bn](e465b45f-5d6d-4903-8c36-216c1b453581.md) · *ft*
+- [Transcript: Campaign catch-up — Why this UK election result could be the most distorted ever](fe31b08f-2796-4e8f-b396-c33a2c84a0d5.md) · *ft*
 - [FirstFT: Volkswagen and Rivian agree joint venture](38b92d1b-1da0-456b-86e4-2c38277331bb.md) · *martin-wolf*
+- [Can AI really do creative work?](61c97d82-0dae-4a3c-a9f2-84d31007f687.md) · *ft*
+- [Transcript: Are we all protectionists now?](2c051078-8240-41d7-94b8-ecf5106993df.md) · *martin-wolf*
+- [Correction: Jeremy Hosk­ing](22c745e7-6529-458b-8718-20fa258ca5a1.md) · *ft*
 - [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](0350644b-341b-41f9-b270-b1183555ce5f.md) · *ft*
 - [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](0ca04306-5bcd-4308-8cd9-52e50696d13e.md) · *ft*
+- [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](29ce7635-a8de-41a7-bdf4-c6b7b102599e.md) · *ft*
 - [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](3c455d61-a4b1-4778-a441-e30bfb0ac11f.md) · *ft*
+- [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](421b8488-d42c-4449-a08a-dd3b836d373e.md) · *ft*
+- [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](42c53823-d67e-466e-a89c-1f00c536e2ca.md) · *ft*
 - [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](4357da5d-48e0-4005-8c0c-6ecd9663c961.md) · *ft*
 - [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](4a3386ee-a027-48fd-8464-4137af326aa8.md) · *ft*
 - [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](56776760-712d-41a7-acd8-35bec3823997.md) · *ft*
+- [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](61bdf9e3-3f5e-4cdb-8e37-05525fb5cebf.md) · *ft*
 - [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](75504d01-3abb-4501-9403-0cf2c83e8b3b.md) · *ft*
+- [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](79fc3983-ddaa-4e52-bd0d-705d769154b3.md) · *ft*
 - [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](884daaa8-4b8e-48e8-b637-c2aac64c3c3b.md) · *ft*
 - [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](8a3fc87f-a57c-47ce-bf2a-7a3a693afb39.md) · *ft*
 - [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](93827d5f-b0e7-47ac-b91d-f5dac2ebba0a.md) · *ft*
 - [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](9f6b0eea-a6fd-4617-adc3-844056624f22.md) · *ft*
+- [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](a96fdfdf-059b-4a5b-a908-103c08b97163.md) · *ft*
+- [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](ac55271e-bb37-474f-a1a4-48cecbdd445f.md) · *ft*
+- [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](b032947d-1749-4ba5-ace7-29319f8f2a7a.md) · *ft*
 - [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](b07f36aa-24c2-404d-ab05-3c391bbef0d1.md) · *ft*
 - [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](c8c1d2a2-f5ed-4cb0-b73d-089729f7d2d9.md) · *ft*
+- [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](d76ec383-c735-4811-b26c-1c63ca1cb8e5.md) · *ft*
 - [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](dbc521ca-4d83-4560-9b02-f7c50ef930b7.md) · *ft*
+- [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](dc01e0ff-639a-4668-9ba0-985d8a906a72.md) · *ft*
+- [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](e0cf8a68-dab2-46b0-a287-202dcf659786.md) · *ft*
+- [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](e78dd13a-111a-430a-bd31-c5ece45d286f.md) · *ft*
+- [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](ef45101a-3709-48f2-a525-5694bb2e51a8.md) · *ft*
+- [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](f16b0698-0623-4367-96d3-087a761bc7a4.md) · *ft*
+- [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](f2c62056-d5be-4a3f-b0b4-6b165575f9be.md) · *ft*
 - [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](f5138715-d12c-47fc-9ab8-ccf68322a101.md) · *ft*
 - [News updates from June 26: Mark Rutte appointed Nato secretary-general; Yen drops to lowest level since 1986](f7ca1bfc-da35-4ccc-ae6c-26805b0ad120.md) · *ft*
+- [FT Crossword: Number 17,772](ecbda857-c74b-43fa-99d5-88b7b93359ba.md) · *ft*
+- [China’s big housing correction is not over](38f32adf-fc91-4f3c-a5df-69c676da646e.md) · *ft*
 - [Key Fujitsu engineer gives evidence at Post Office Horizon inquiry](af02bd2a-54a4-4132-a3fb-c63f033790df.md) · *ft*

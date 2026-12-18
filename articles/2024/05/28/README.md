@@ -1,6 +1,6 @@
 # 2024-05-28
 
-203 articles · [May 2024](../README.md)
+204 articles · [May 2024](../README.md)
 
 - [Tories announce plans for national service in election salvo](1182147a-745c-4d2d-b609-6efd9593ebcc.md) · *ft*
 - [Letter: Prison edu­ca­tion should focus more on beha­viour](00c12fbf-3655-46e7-971b-32b611415bbc.md) · *ft*
@@ -87,6 +87,7 @@
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](53ea15d5-00fd-46ac-8271-94ff65621332.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](5f861308-bc17-4d8c-8b30-075b10b83774.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](6607b030-4b56-444b-ae63-7cc2cf6239c8.md) · *ft*
+- [UK election latest: Day 6 of UK electoral campaign: as it happened](74af9f32-ac03-4cdb-871a-85228dd94c9f.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](89d6a122-e458-4356-ad36-62660cff2e2a.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](8cc2337a-4d80-4665-8d8c-b5d7d1f88696.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](90b117c6-f1e7-425c-bfae-040f07188291.md) · *ft*

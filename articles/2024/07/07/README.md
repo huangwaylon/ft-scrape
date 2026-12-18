@@ -1,7 +1,8 @@
 # 2024-07-07
 
-36 articles · [July 2024](../README.md)
+57 articles · [July 2024](../README.md)
 
+- [The workplace under Labour: employers braced for biggest shake-up in a generation](0a6a665f-ce5f-4d70-8302-001e6646db91.md) · *ft*
 - [Battery maker SK On declares ‘emergency’ as EV sales disappoint](5affede6-1f1d-458e-b4d0-e2e7e902dcca.md) · *ft*
 - [Eric Trump says he is pursuing more Gulf deals as his father seeks re-election](6005d855-4c4e-4846-ad33-ed76d61ecc77.md) · *ft*
 - [The new normal of office life](14622fe2-181a-4b7a-afcc-3c466bfdf88c.md) · *ft*
@@ -17,24 +18,44 @@
 - [British Airways under pressure to improve as cancellations soar](877851e3-1f12-4d85-8e54-7a5488541600.md) · *ft*
 - [The City of London’s wish list for the new Labour government](3da2f17a-b14f-4679-ba6b-5c2664459cea.md) · *markets*
 - [Cohabitation or grand coalition: France frets over next political chapter](a7c5fc5a-b73f-4e3e-ac95-db833526a063.md) · *ft*
+- [Netanyahu insists any hostage deal must allow Israel to resume fighting](58dcbaeb-bf55-44d8-b11c-7f763fac5ac5.md) · *ft*
 - [Keir Starmer begins tour of UK nations to ‘reset’ relations](a17f24f7-1870-4d73-8027-bc0e8b57d1f9.md) · *ft*
+- [French voters flock to polls in high-stakes run-off](6e5a967c-f239-41f8-8d9c-907f5271a470.md) · *ft*
+- [Europe needs a bolder plan for capital markets](b49c5b74-6ee5-4dc9-96d7-1808c12a3062.md) · *markets*
+- [Labour to seek ‘job guarantees’ in Tata Steel negotiations](7125d49b-e07d-40f2-a8ca-7e2f959a4ac5.md) · *markets*
 - [The new volatility in British politics](6533de73-1d38-4dc3-b2a1-b8d0c0b6eaac.md) · *ft*
 - [Keir Starmer tells Benjamin Netanyahu of ‘clear and urgent’ need for Gaza ceasefire](765d20f4-690b-489d-bbcc-aacf20bdb07e.md) · *ft*
 - [A reformist wins the presidency in Iran](c2187210-f514-40fd-aa9f-ba6c6dc3528c.md) · *ft-view*
 - [French election as it happened: Second round results in hung parliament](0db7fb54-56d3-4373-a8df-30910589830d.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](0e65842e-e11a-49c6-9d96-1bdd6249e0fe.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](197270eb-59ff-4aa4-8d39-8d7fd78402af.md) · *ft*
+- [French election as it happened: Second round results in hung parliament](1c8a26da-8869-441a-85e7-abe8778fa2ad.md) · *ft*
+- [French election as it happened: Second round results in hung parliament](2038ee13-6890-41b5-9fc5-6feaa37a7f51.md) · *ft*
+- [French election as it happened: Second round results in hung parliament](2b1f5cf0-0757-401f-a9fc-b24596a955aa.md) · *ft*
+- [French election as it happened: Second round results in hung parliament](3336d3b6-a4c6-4b7b-ba40-c4b2e3ab1c64.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](487f1a13-9578-4f52-81dd-8b8428760c15.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](60c8f909-b0e6-45f3-9928-accf80873501.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](71b2b4dd-fd6d-46db-aa99-752a3117e20f.md) · *ft*
+- [French election as it happened: Second round results in hung parliament](7e8d5005-1c69-4ae6-b064-029b7c72da11.md) · *ft*
+- [French election as it happened: Second round results in hung parliament](81293d39-e8ac-442e-b8c5-5d3a597be2e1.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](8df52a74-4c51-4232-b58f-3d654b669f10.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](9181c07a-7ef0-4387-9bed-38f0fc4a952d.md) · *ft*
+- [French election as it happened: Second round results in hung parliament](91987087-1030-400c-8774-6081a7bca40a.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](929eea91-b469-44e3-ba78-915ffe2599d2.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](960ff98e-e630-412e-b091-02e0625d5393.md) · *ft*
+- [French election as it happened: Second round results in hung parliament](9906e518-6791-43e1-a541-66f2540f8be0.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](9a6d93dd-9141-49c4-a41e-c21b7911f69c.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](a6d7e2b1-e093-48da-a015-311c35954d87.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](a7d4bd40-4f4f-41b7-bd96-4ef4a530972d.md) · *ft*
+- [French election as it happened: Second round results in hung parliament](b963847b-fa0a-484d-b24c-05391ea678b3.md) · *ft*
+- [French election as it happened: Second round results in hung parliament](d1200d9d-5d6e-4839-abc1-3c2fa7ae57ba.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](dd3242d5-9d8d-4666-81b3-d6bd53f2f55e.md) · *ft*
+- [French election as it happened: Second round results in hung parliament](de67de77-bdb3-4207-9692-c4f065c2a75c.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](dedcc368-9bd8-48dd-ac2b-924e5444cae7.md) · *ft*
 - [French election as it happened: Second round results in hung parliament](ecffbb97-b54f-4538-b1e3-0d8f47cd8f9e.md) · *ft*
+- [Leftwing surge thwarts far right in French election](7f23bd87-ced0-4f7a-9167-c470beeb3c1a.md) · *ft*
+- [Dealmaking revival expected to boost results for Wall Street banks](62f3ab5a-e636-480a-9c74-c30faf07b406.md) · *markets*
+- [FT Crossword: Number 17,782](1505ee3c-390e-4b9e-aa69-b1d9e3b0998a.md) · *ft*
+- [Cut from a different cloth: the future of Hong Kong’s ‘24-hour’ suit](28faed69-f931-4a7e-9308-76da51fe67d3.md) · *ft*
 - [UK consultant numbers shrink as companies cut back on external advice](c9289b3c-d2ee-4962-809b-bf9a3c0046ff.md) · *ft*
+- [Paramount agrees Skydance merger in end to Redstone era](ebbde074-967a-4d6b-8f08-a67058ce9d0f.md) · *ft*

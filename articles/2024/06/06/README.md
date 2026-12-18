@@ -1,6 +1,6 @@
 # 2024-06-06
 
-153 articles · [June 2024](../README.md)
+165 articles · [June 2024](../README.md)
 
 - [Letter: AI tools will transform classrooms in the future](603eb05f-8d67-4b5c-a2ec-be4ffc5bd169.md) · *ft*
 - [Letter: Groups need hand-holding to meet their green goals](3c0f9bc5-9d06-4822-9f66-be4368840815.md) · *ft*
@@ -12,6 +12,7 @@
 - [GB Energy: can Labour’s plan to become a ‘superpower’ pay off?](e4f9abe1-2f21-43e4-8a04-e8894877ec1b.md) · *ft*
 - [Generative AI’s challenge to legal sector’s alternative providers](dca849c0-09c5-4f73-9950-2c8bbd9d5759.md) · *technology*
 - [So you want to own a racehorse?](e36a3827-6367-4f40-9fbc-ab69e3544562.md) · *ft*
+- [Transcript: The split road for South Africa](34a5e931-f8a9-4842-8556-008d4cc47e28.md) · *ft*
 - [The next UK government must make it easier for businesses to invest](b9e2b893-8f15-490c-948e-c8f7c6137fc6.md) · *ft*
 - [OmniRetail holistic approach takes prize for Nigeria](12b7c5f8-73fc-4c66-87be-67a42335ca3d.md) · *ft*
 - [Mill Media to target London as Evening Standard closes daily editions](e66f4d2b-dba4-4746-b517-8bcc5c1997de.md) · *ft*
@@ -23,6 +24,7 @@
 - [Sotheby’s and Christie’s cut jobs in weak art market](3d9b5daf-254b-477e-b18e-c9e33a3d299d.md) · *ft*
 - [Satisfaction with UK public services sees sharp drop since 2021](7eb75107-c195-40d1-9f78-893d1c7c28b0.md) · *ft*
 - [Beware the Bank of Mum and Dad’s grey areas](5bf66274-f783-480e-8cb3-256b47420079.md) · *ft*
+- [Fund managers give cool reception to prospect of Shein London IPO](8bf1bb4d-2080-4ae3-87a9-c39408b1e851.md) · *markets* (equities)
 - [Housebuilders call for new limits on local politicians blocking developments in England and Wales](3eeb47f7-9648-49d0-9f27-2dd92a159926.md) · *ft*
 - [‘Most exciting moment’ since birth of WiFi: chipmakers hail arrival of AI PCs](6a546ad6-ae03-4c2d-92f5-c8efdd4bba3b.md) · *technology*
 - [Africa healthcare start-ups focus on sight and sound](9e3d3b63-8bf4-40e7-bc66-2edc847df12b.md) · *technology*
@@ -31,7 +33,9 @@
 - [The takeaway from BHP’s bid for Anglo: more mining investment is needed](3adb8f00-01a0-44d4-8e56-cedc1aa9054a.md) · *markets*
 - [The judge behind the drive to bury Latin America’s biggest corruption probe](f94f1279-b011-441d-9c9b-2841bab1714f.md) · *ft*
 - [2x ether ETF debuts in US before plain vanilla spot rivals](a73b7ffb-8454-4aea-82e4-de006b5fb560.md) · *markets*
+- [Why the hurricane season matters for the Federal Reserve](9d4e5437-6049-47ed-b852-8faf3ac34138.md) · *markets*
 - [The robots preparing to get their hands on your lunch](e8337611-171d-4c31-9b1c-5a299ac98b24.md) · *technology*
+- [Asset managers assess Africa's best investments](97c6b105-07d6-412e-83e9-85e7c06ed543.md) · *ft*
 - [TymeBank expands digital footprint as South Africa’s online-only lender](5c4413aa-8be7-4dfb-8f9c-aff82bc6abab.md) · *markets*
 - [Activist Elliott goes after SoftBank](1ced45d8-51b5-4fb1-a6d4-7a99eec184d7.md) · *technology*
 - [Why British trade policy needs to stand still](550f9c97-3831-45f7-a327-2a5018f9d824.md) · *ft*
@@ -44,6 +48,7 @@
 - [Conflict and climate shocks fuel food poverty crises](ef0107a1-626e-438a-a6dd-cdbda6e4fb32.md) · *ft*
 - [Infrastructure fund Antin backs French high-speed rail challenger](bc099648-b084-4a4e-be37-5c4fadb8bb0c.md) · *ft*
 - [How could the European elections change the face of the EU?](5fe505be-62db-40fa-b723-223b19ecb8da.md) · *ft*
+- [Big Tech’s AI dealmaking needs ‘urgent’ scrutiny, says US antitrust enforcer](97b45759-36e0-4f5b-9c6a-ae0580f9a29b.md) · *technology*
 - [Higher margins are a mixed blessing](5decd9aa-e1af-4ceb-8125-b63ef47b3462.md) · *unhedged* (markets, equities)
 - [FTAV’s further reading](dd8005dc-88ba-4740-98d9-a02b3a70b7d8.md) · *alphaville*
 - [Transcript: China’s great power strategy](bcc32b19-2eac-434a-af2c-82f58903eead.md) · *ft*
@@ -70,7 +75,9 @@
 - [Fuel oil stocks throw up warning for Asia’s summer](5ddb0317-fd9e-46d1-b240-0499331e6b46.md) · *lex*
 - [Labour drops legal case against former Jeremy Corbyn aides](b0746348-1341-4c57-abf5-89df244a5703.md) · *ft*
 - [Dozens killed in Israeli strike on UN school in Gaza](bb17ecbf-8f47-4168-940f-51b754598c88.md) · *ft*
+- [Germany to deport Afghans and Syrians convicted of serious crimes](8dce1e89-9fad-45d9-84a3-f92c0c4eb38f.md) · *ft*
 - [Artist Rita Ackermann checks into Cy Twombly’s retreat](c0413e8b-dd29-4f3f-8441-b376fab51931.md) · *ft*
+- [Texan stock exchange start-up draws sceptical industry response](9fd35368-08c1-4920-b280-e3d7c9ea3140.md) · *markets* (equities)
 - [Aspiration isn’t just for Tories](6d1779c2-f3e3-467d-b49e-133220c51ec6.md) · *ft*
 - [The LA lawyer taking on one of Europe’s biggest drugmakers](e99dbc4b-5539-491b-9c4e-6c7bc6367c4d.md) · *ft*
 - [Two restaurants that changed my mind about Devon](0a21be04-9abc-4094-9c19-63dadf7cebea.md) · *ft*
@@ -82,7 +89,9 @@
 - [Why Paris property is a tale of ‘deux villes’](0a5cd9a9-6f4a-4eb5-a090-cdf8a93ff05e.md) · *ft*
 - [US newsrooms are in trouble: are these British journalists the answer?](226af97d-aefe-4d1f-80b4-d211375a2845.md) · *ft*
 - [BoE survey provides ammunition for hawks to vote against a June rate cut](1663f3f0-31d7-432b-8dce-d552ef9733bf.md) · *ft*
+- [European Central Bank cuts interest rates for first time in 5 years](97543fe0-32cb-4427-a1d2-aac2ea5180fc.md) · *ft*
 - [AI is a green curse as well as a blessing](61c05fec-0542-4dcf-979e-46b4826614d7.md) · *technology*
+- [The endpoint of QT](2f547cb8-7693-4970-8612-ffb0b16339f6.md) · *markets*
 - [UK stats gangbustersgate: We’re all trying to find the guy who did this](2a01f946-30a7-405c-b9fa-71df7eaaaeb9.md) · *alphaville*
 - [What’s the economic impact of restricting US immigration?](e37ec2fb-bbc6-42ba-8db5-76e433a18b46.md) · *martin-wolf*
 - [ECB delivers hawkish rate cut](8be0bf76-4bc2-4a7e-bd9f-cfed2aa66f4a.md) · *ft*
@@ -126,7 +135,9 @@
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](3167386e-706e-45f4-9cf1-64cfbb4cb562.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](31a0a165-2ed8-4dbf-beef-904bbfa0c7d0.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](33db49ac-51cf-48c1-92dd-6eb6b3a9ad43.md) · *ft*
+- [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](4c3e5b27-b09f-4f3a-8a93-d88b2c9ec978.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](5a2dc375-7ec1-42e2-b160-8e1b6a97ce32.md) · *ft*
+- [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](5da165af-331f-4c05-aaa8-93d1a8e832f3.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](6254e3bf-c600-4833-bf1e-6274c2383547.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](64dfc89e-d0c5-477a-97b0-7195b4a28c45.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](861a3f85-5f6d-4513-97f3-d8ec8aaee39a.md) · *ft*
@@ -151,6 +162,7 @@
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](f48ecdcf-beb7-4054-ad11-9ed88116f345.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](f4b083a3-ad71-4dcf-bf27-1a07e99720f1.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](f555946c-21cc-465a-ae49-fe90009dc7db.md) · *ft*
+- [South Africa’s ANC seeks ‘government of national unity’](1dbafbb6-c132-49e7-8289-e05f5994383a.md) · *ft*
 - [FT Crossword: Number 17,756](95241491-efc5-449d-b825-9ebea98e7cae.md) · *ft*
 - [English councils face £6.2bn funding ‘chasm’, sector warns](459839fe-3c5b-4302-91c5-2d6d12bd1073.md) · *ft*
 - [UK rental growth drops back in spite of strong demand from tenants](a7da3848-648e-4567-9714-62a844160fc0.md) · *ft*

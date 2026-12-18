@@ -1,8 +1,11 @@
 # 2024-06-23
 
-28 articles · [June 2024](../README.md)
+43 articles · [June 2024](../README.md)
 
 - [Martin Wolf and Fiona Hill on democracy’s year of peril](f357daf7-7690-4f9b-b4f1-33b0a351eb91.md) · *ft*
+- [HTSI’s favourite shops in the world](1611be66-f925-4c7f-b831-4f835f9c5ddf.md) · *ft*
+- [Viktor Orbán’s ‘Cardinal Richelieu’ takes hit from premier’s new rival](1a4cc862-2a33-45e8-a23b-36e60938d525.md) · *ft*
+- [Best summer books of 2024: Politics](28a9cdab-38c4-479c-82c0-6baef2ee7cd8.md) · *ft*
 - [Forget privacy, young internet users want to be tracked](8cde8937-9110-4263-bad3-0c57cfa326ad.md) · *technology*
 - [Lamps with a light touch](e2e2c219-7b88-4bb9-aa88-b22dd28f0c59.md) · *ft*
 - [The Squad vs AIPAC: Gaza war hangs over New York Democratic primary](af536368-3299-4e69-bd2e-f69856d02cb9.md) · *ft*
@@ -10,12 +13,18 @@
 - [US millionaires support Joe Biden’s plan to tax super-wealthy, poll shows](bdc5fcf7-6c6c-4bb6-b371-6d52ba0d801e.md) · *ft*
 - [Hitting defence targets is not as simple as money](823d6fad-2776-4b00-9068-adde591b505d.md) · *lex*
 - [Cut-price anti-drone weapon could be ready next year](3675f8ad-0a9c-45e4-9454-fc1212a1b487.md) · *technology*
+- [LinkedIn’s makeover lacks one thing: humour](21949d13-3167-4313-a99a-e0fd4c09657b.md) · *technology*
 - [Rahm Emanuel calls on US and Japan to accelerate missile production](d9a83bc7-d730-42a8-ae2c-20d4e4e06c5c.md) · *ft*
+- [Labour faces £7bn bill to fund public sector pay deals if it wins election](bee669ca-5e7f-40a3-b593-93ed22ba8a2c.md) · *ft*
+- [French trust Marine Le Pen’s RN most on economy, FT poll suggests](0aadcd8a-bbeb-4003-8ed1-a4750a9a1604.md) · *ft*
 - [Visions of sanctuary, in life and art](9d8135be-70f3-4a9a-94b8-9fd4df323a97.md) · *ft*
 - [Beyond imitation: how designers are reimagining China’s cars](2741e83d-b8ae-4894-9dac-99339a90628d.md) · *ft*
 - [Fourth Tory under investigation over alleged gambling on election timing](7750ff02-2dd6-4f2c-81b6-4e37053f12a0.md) · *ft*
+- [Larry Ellison’s ‘extreme sailing’ returns to New York as it plots expansion](15d889d5-fdb5-4b98-838b-ee359bdfc67d.md) · *ft*
 - [Landscape designer Catherine FitzGerald: ‘I’m always searching for something wild’](be412376-e69a-4c1f-8fb7-85f32fbc94a5.md) · *ft*
+- [Property group boss likens UK office values to ‘melting ice cubes’](7cefa95c-186d-4c3f-a52e-962499725596.md) · *ft*
 - [Transcript: Martin Wolf and Fiona Hill on Democracy’s Year of Peril](48256249-bdaf-4358-8ada-f2594fab7a58.md) · *martin-wolf*
+- [Don’t cut Turkey out of European defence efforts because of Erdoğan](47a1df2e-e6d0-4c2c-b966-393f3a432618.md) · *ft*
 - [Abu Dhabi’s Masdar seeks European acquisitions](42b3737f-e252-41bf-8028-24d00ca32d48.md) · *ft*
 - [Will US inflation continue to ease?](a9733026-9f33-4e02-8c92-33f87980aeb0.md) · *markets*
 - [Ukraine needs sizeable private debt forgiveness](2fe87f1c-aa11-48e7-8efa-d5d1088fd1da.md) · *ft-view*
@@ -25,8 +34,14 @@
 - [Reality is forcing a shift in America’s tax and spend debate](9c176e17-1279-4f76-948c-97b7a884df76.md) · *ft*
 - [Joe Biden’s flagship hydrogen project faces growing opposition](bcc3ed71-4f67-4fb1-956b-6fa8d7c9b8d5.md) · *markets*
 - [Week Ahead: Round one for Biden vs Trump and France’s snap election](0568a4ce-1984-43f5-a1dd-53f48d2a9421.md) · *ft*
+- [MoD accused of wasting £174mn on advice for army’s new battlefield radio](28fd7066-9e86-4675-8fe7-c1abc2028d55.md) · *technology*
 - [Conservatives shed 32% of voters since January, FT polls finds](77dfbecf-2035-4f81-a91a-f8a01e31f948.md) · *ft*
+- [TikTok advertisers prepare contingency plans as US ban looms](058cab39-7de4-451b-942b-5fb27521d328.md) · *technology*
 - [Extreme heat at hajj pilgrimage blamed for 1,300 deaths](c860efb0-af9d-46ee-8041-13ac8b436ddd.md) · *ft*
 - [Netanyahu says end of intense phase of Gaza war very close](045560be-02e6-41fc-908b-e8ce670a0d84.md) · *ft*
+- [Politics class: Joe Biden opens green card path to undocumented immigrant spouses of US citizens](d43dd7e2-dcad-4f32-b8c9-da235fdc3d84.md) · *ft*
 - [Geography class: A pre-election journey across Britain’s neglected north](b991cbe6-5501-456a-a1f3-fd6e4ab176cd.md) · *ft*
+- [FirstFT: Prosecutors urge DoJ to charge Boeing](c137d70c-3259-43b9-96bf-d7332467c381.md) · *martin-wolf*
 - [Correction: Carlyle](f70de0ca-0618-4689-b213-68f8a1154835.md) · *ft*
+- [New climate coalition urges stronger targets as ‘greenlash’ fears mount](8540ac9a-5d36-45f7-bcc3-8459f86d3f14.md) · *ft*
+- [At least $10tn of insurance cover needed to reach net zero, report says](27939536-eff5-4f64-9d5a-7c4154b19944.md) · *ft*

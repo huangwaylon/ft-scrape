@@ -1,26 +1,76 @@
 # 2024-06-30
 
-23 articles · [June 2024](../README.md)
+73 articles · [June 2024](../README.md)
 
 - [Martin Wolf on democracy’s year of peril](acfe91e1-e769-44db-af5c-16a5d7e19701.md) · *martin-wolf*
+- [Philippines courts investors for ‘China-free’ nickel supply chain](1e68b64d-c80e-44b0-86be-7310869fc001.md) · *markets*
+- [At the Edge of Empire by Edward Wong — from patriotic idealism to disillusionment](ff64bc47-2db5-4734-93ea-0d22ed805076.md) · *ft*
+- [Europe’s newest rocket puts bloc’s space ambitions to the test](f4f65270-3d27-4ec6-8179-af82e1b4e836.md) · *ft*
 - [Financial services shun AI over job and regulatory fears](0675e4d9-62a1-4d6c-9098-a8cb0d1e32ed.md) · *markets* (technology)
+- [‘You have to be around for the moment they speak to you’: how teens affect working parents](f7b23eec-da38-44f9-aa3f-ac5e05755504.md) · *ft*
+- [UK-US CEO pay gap widens as FTSE bosses’ remuneration stagnates](8faeda2e-9a6a-49c1-8708-4ce13af344cd.md) · *ft*
+- [Nigeria’s food delivery industry whets investors’ appetite](edf551aa-be00-43f5-868b-3751b9292f1b.md) · *technology*
+- [Graciela Iturbide’s surrealist take on Mexico](13075a15-66c8-45a1-af40-43ed5df3f871.md) · *ft*
 - [Europe’s cordon sanitaire against the far right may not work](30cb3fc8-b4d5-4e31-a2a4-9d47bab7b5ee.md) · *ft*
 - [Swiss buyout firm Partners Group lands deal for stake in €900mn biotech firm](64222209-976e-4130-a61c-52090571d550.md) · *markets*
+- [Investors shy away from China’s ‘Taiwan Town’ as tensions rise](1f307944-d787-4f81-a081-f4a3427a74f2.md) · *ft*
 - [Bain’s new boss says consultancy pulling back from work in China](6d7c40af-6a87-49e8-b886-55e16257a438.md) · *ft*
+- [‘We didn’t think it would last a month’: the story of the Shell Line](72539b37-1d64-479b-854b-930ac5d960b0.md) · *ft*
+- [Germany’s AfD hopes for far-right victory in France](278c0309-5e3a-4cb9-9728-1ad322a62fd8.md) · *ft*
+- [The productivity hack that really does boost careers](448ca895-8626-4287-bf13-9f66f036bd71.md) · *ft*
+- [Losing my religion: confessions of a lapsed Catholic](c47a99cf-2484-4ad8-9ecc-77a9507c7bd1.md) · *ft*
+- [What are Labour’s options for boosting trade with Europe?](b8b16695-e332-46da-a2bc-0c24e5d84417.md) · *ft*
+- [How to spend it in July](a849d6a0-9e74-4e2a-8bf0-0a53ccb57b75.md) · *ft*
+- [Poverty, apathy, despair: the bellwether Midlands seat where the UK election could be decided](b96972f0-8041-4ef7-aee3-6225a06b7f3f.md) · *ft*
+- [Dealmaker Steven Klinsky quietly hits home runs away from ’80s limelight](1a522ad5-3e0b-4a5c-968d-8bfd4b203a06.md) · *markets*
+- [Betting scandal puts Gambling Commission in spotlight](5b5a7b08-a18a-4eda-b242-a50653f24c2f.md) · *ft*
+- [Central banks should set a ‘high bar’ for interest rate cuts, BIS warns](cef32cf8-d10c-4f09-8e1b-eeec9ca12733.md) · *ft*
 - [Pipeline battle shows how legal strife is clogging US energy development](d8cfd017-b563-4898-b769-c40f3f3df859.md) · *markets*
+- [Will the US jobs market begin to cool?](efe8378e-601f-4b1a-97e6-be47b68006aa.md) · *ft*
+- [Boots chief to depart after sale process stalls](81c8d8e1-86f4-4fdc-ac51-f3bb16c86363.md) · *ft*
+- [French turn out in droves in high-stakes snap elections](645a559e-17ce-435d-920a-905b2c709fe8.md) · *ft*
+- [Rishi Sunak says UK a better place to live after 14 years of Tory rule](bf6f7e43-525f-4675-92c3-9ca7f9871da4.md) · *ft*
+- [TDR Capital pursues City training business sale](14218ab4-39ef-4f86-924d-80dc3078dba9.md) · *markets*
+- [Crypto lobbyists are polluting the US election](798112b3-f02e-49dc-af09-4dc6057477b3.md) · *markets*
 - [Cyril Ramaphosa unveils new South African cabinet after coalition breakthrough](1c9628b0-d19f-45e0-918b-8fdf7399fd17.md) · *ft*
 - [Hungary to join new far-right group in European parliament](e0e21cd7-75a3-4bb0-a92c-17a7928ebd31.md) · *ft*
 - [Glastonbury Festival 2024 review — a K-pop first, no-limits London rap and feelgoodism from Coldplay](436e0623-2e90-4da8-8279-3523dfc0c9de.md) · *ft*
+- [All the ex-president’s men: Trump aides in legal peril](28e731a7-7eda-4741-8a3a-87351d7d68cb.md) · *ft*
+- [Voter expectations at odds with Labour investment plans, polling data suggests](3a669167-b6d3-49fb-8a12-a1e40caf4f27.md) · *ft*
 - [Joe Biden’s debate performance jolts Europe’s anxiety over Donald Trump](a881d29c-99cc-43a8-bda8-ecd9a665f7d4.md) · *ft*
 - [Britain needs a fresh start](2290c1f7-a4cb-4fe1-9b69-b0c8ca17f070.md) · *ft-view*
+- [Democrats line up to defend Biden as poll shows rising unease over fitness](8d19f50c-5da2-4091-a086-37b75a172931.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](03258a4c-ebf6-49d5-ab69-257f49adc167.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](0d5ab188-c693-4f35-b0b3-116e1932fe93.md) · *ft*
 - [French election as it happened: Far-right dominates first round of voting](0e5c91c5-6892-4cda-9cf4-5f1db1f6b992.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](111326d5-e918-4276-8161-12e3866bbf08.md) · *ft*
 - [French election as it happened: Far-right dominates first round of voting](1f19a179-051c-4eea-adeb-465aa1decdca.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](249b151b-b7f1-4af2-aa83-3077996daad1.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](5f60300f-7d3e-4f7f-843a-39ead91c1cda.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](6894a796-3f23-4f85-be6d-d020f2cf51ee.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](771f0ccd-fb87-4221-9034-88c684d580f0.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](77a9df88-5ca1-4677-ad43-943614a2988c.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](7bb2f0b8-c7fb-4050-9469-f624c64c362c.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](82b60feb-b486-4173-ba00-6f64d42a015b.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](8d081c2d-3d43-4e22-8f8f-3381295c689c.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](8e352f56-8081-4634-af71-1e5ee14fa8b9.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](941ea72c-1e8e-4cdf-87ad-6158145aa0bd.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](947df11d-dc1e-4c59-b887-9f64fbb25e93.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](a36f27f0-fc78-40ca-9c04-bed3dda5c76a.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](c19be5dd-576f-4e16-a6f3-d371052353cb.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](c9c1d87d-2e48-4666-a15c-027287496ac2.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](ca526b0c-5e4e-4f0e-a29e-47f2cce0f7df.md) · *ft*
+- [French election as it happened: Far-right dominates first round of voting](d1d87c7b-666d-4102-a344-53a7591b1c37.md) · *ft*
 - [French election as it happened: Far-right dominates first round of voting](d86be038-9ae7-4905-a147-0e75f6faa043.md) · *ft*
 - [French election as it happened: Far-right dominates first round of voting](e72eeffb-a5bf-4896-9e60-34f539eca37c.md) · *ft*
 - [French election as it happened: Far-right dominates first round of voting](f033d524-91e0-4d7e-a62f-a7f7c670c563.md) · *ft*
+- [UK voters go to polls and EY’s new boss starts](ec3f63e5-8b79-4506-9225-075a91e94ba7.md) · *ft*
 - [Far right wins first round of France’s snap election](581cde6f-fc6d-4618-a505-8070c699edc0.md) · *ft*
 - [BlackRock to acquire UK data group Preqin for £2.55bn](2a05d54b-8ac5-471c-88ed-c941e5199e99.md) · *markets*
+- [US High School Economics class: Denmark to charge farmers €100 a cow in first carbon tax on agriculture](92cd7ad4-38e6-4b5a-9864-c4d9315774bb.md) · *ft*
 - [Politics class: Brace for the most distorted election result in British history](bbb0d68c-608c-4d95-85fb-a67da1826dfc.md) · *ft*
+- [Business class: Linda Yaccarino shakes up X amid pressure from Elon Musk over costs](b1a56044-b30a-4924-a7c4-7a5c98bc3f89.md) · *ft*
+- [Economics class. Podcast: does pay transparency work?](418b8979-91a5-4e35-8b4d-348bb08126e6.md) · *ft*
 - [FirstFT: Investors predict a hung parliament in France, after RN wins first-round vote](faa650cd-42b1-4a2b-ab25-a6163236183d.md) · *ft*
 - [Boeing agrees to buy Spirit AeroSystems in $4.7bn deal](c35beaff-03d3-4a55-89ff-8adce4e064ac.md) · *ft*
 - [Correction: Euan Jenner](7a2cedfa-c2af-4f58-904c-3798b330c2f3.md) · *ft*

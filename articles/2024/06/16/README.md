@@ -1,6 +1,6 @@
 # 2024-06-16
 
-46 articles · [June 2024](../README.md)
+59 articles · [June 2024](../README.md)
 
 - [Martin Wolf and Raghuram Rajan on democracy’s year of peril](7706ced0-8270-4616-9c6c-20ad4ccad6e6.md) · *martin-wolf*
 - [World’s biggest copper miner insists it can reverse production slump](7fb661ea-848d-49ee-b761-75bb15739bc9.md) · *markets*
@@ -13,12 +13,16 @@
 - [Chef Cristina Bowerman’s perfect day in Rome](d2bf4cb9-5369-4111-9e74-536cf40af186.md) · *ft*
 - [Early repayments shrink China’s mortgage-backed securities market by 65%](49497186-b53b-42a4-b092-4bda8633d70f.md) · *markets*
 - [‘Insane’ pay rises for junior London lawyers raise concerns over culture](281e00d0-c716-4120-b6a6-9105d7bbc53f.md) · *ft*
+- [Ikea examines US production boost amid global trade disruption](8e79bd7a-6af1-4aa4-9c20-9a4610d18db4.md) · *ft*
 - [Russia overtook US as gas supplier to Europe in May](15e7b892-c4f3-45b8-b375-80ef52e4b83c.md) · *ft*
 - [Serbia set to give green light to Rio Tinto lithium mine](2bd0d74e-ff22-442e-8be1-1250fe4bf826.md) · *markets*
 - [Why tackling accent bias matters at work](48cc3ec2-9989-4bcc-8e0c-0cddc61e53a3.md) · *ft*
 - [Public anger over sewage boosts Lib Dems’ chances in key Tory battlegrounds](0d3b538c-003d-40a0-9d02-a42426b05c5f.md) · *ft*
+- [How should migration be managed?](fe0159c3-51f9-41eb-aead-cb39ea1dd3e1.md) · *ft*
 - [Nadine Ghosn’s totally Crayola jewels](5f5b846b-e18d-4ade-8bab-d73d9168419e.md) · *ft*
 - [Election exposes paradoxical reactions to open EU borders](8e5e9d1e-34df-4de9-811c-1911132109f2.md) · *ft*
+- [Will House of the Dragon catch fire like Game of Thrones?](5b9ab8e7-41ff-4fba-83d2-02bab8401ef4.md) · *ft*
+- [Adidas investigates bribery allegations in China](d24727d9-83ea-4c4f-bd0d-fdbb7b635d72.md) · *ft*
 - [RwandAir says Qatar Airways closing in on acquiring stake](8b271a70-2386-45cd-b203-6fd79be00258.md) · *ft*
 - [As Cindy Sherman heads to Athens, ancient Greek women go to New York](0ca500aa-9183-4d59-80dc-cf4d4bdea517.md) · *ft*
 - [How artists saved New York](a8e101a9-9634-405f-b9c6-7a67905798d0.md) · *ft*
@@ -27,24 +31,33 @@
 - [Transcript: Martin Wolf and Raghuram Rajan on democracy’s year of peril](929f6def-0e2d-4f10-95a2-d9dc0de41592.md) · *martin-wolf*
 - [US executive pay rises at fastest rate in 14 years](a0179a0a-80bf-4bfc-8dea-1a29e6c7d10c.md) · *markets*
 - [Wes Streeting urges doctors to call off strikes ahead of UK election](d6cbf397-e613-4868-b3d2-0fe74c066ca3.md) · *ft*
+- [Europe must work out what role China will play in its decarbonisation agenda](1a717eff-daca-43c7-a406-ae91219cb4de.md) · *ft*
 - [Will the Bank of England signal rate cuts are close?](7da5edf8-7c82-4373-92f5-0b80479c5140.md) · *ft*
 - [Benjamin Netanyahu denounces Israel military’s ‘tactical pause’ plan](faed2a73-1cef-437c-9596-eb816d0b8dc5.md) · *ft*
+- [French leftists move to shore up alliance ahead of snap elections](eefc9166-ce31-49ee-9226-35b26ee1ed26.md) · *ft*
 - [Campaigning parties should tell the truth about debt servicing](481586e1-2343-457b-99b3-e8a847fc22b1.md) · *markets*
 - [Elon Musk defies gravity](b8367078-91a5-40cb-bc96-db96fa778752.md) · *ft-view*
+- [Summit backs Ukraine on territory, but some nations abstain](d4cbc3f4-61a8-4fae-b9c7-0d1bd437fa78.md) · *ft*
 - [Auditor refuses to sign off accounts of Lycamobile UK](6f458850-e46e-4635-9d53-1a803df553ec.md) · *ft*
 - [Gen Z candidates lead revival in finance masters courses](f20ea75a-c22d-407c-95b5-00488ce33515.md) · *ft*
 - [Salaries for masters graduates in finance sector power ahead](15e026db-528b-4244-bcd8-13484c96578d.md) · *ft*
+- [The growing case to embed climate risk in finance teaching](e016aa35-bec1-4618-b397-6ab96417e968.md) · *markets*
 - [Business school teaching case study: executive pay and shareholder democracy](d28b925c-f959-4b97-9cea-bc5686ca6730.md) · *ft*
+- [AI in finance is like ‘moving from typewriters to word processors’](c35ce925-d7b3-4920-a431-c4ca1aa33503.md) · *technology*
 - [Li Qiang in Canberra and druids at Stonehenge](434d6867-00b1-4cef-8d9a-1239a3fa4bcf.md) · *ft*
+- [Rachel Reeves to seek ‘improved’ UK-EU trade terms if Labour wins election](d0a1f720-24a7-4cbb-80ce-da9e96c592f8.md) · *ft*
 - [A dash for growth: the shadow chancellor prepares for government](d92d34eb-7ac9-4a8f-a287-9e499d710c4c.md) · *ft*
+- [Billionaire under sanctions could get $300mn in controversial US-Congo deal](d55f9e63-a49d-47f5-967c-6a5730c67ded.md) · *ft*
 - [Global defence groups hiring at fastest rate in decades amid record orders](9625dbaa-5d36-4bee-8610-f16ab7ad6b1d.md) · *ft*
 - [Economics class: ‘Insane’ pay rises for junior London lawyers raise concerns over culture](aacfed4f-10ae-4af3-903b-78b53bdb15f0.md) · *ft*
 - [Politics class: Keir Starmer sets out plans to raise £8.6bn in tax at Labour manifesto launch](f92012d1-51f7-4e6e-8654-9644cdb926d2.md) · *ft*
 - [Australia’s trade with China surges to record level after tariffs lifted](cbdb6a02-6391-4a18-8d32-60fd9e988644.md) · *ft*
 - [IB Geography class. Less meat on menus and fewer new venues: how the Olympics is trying to go green](fc4389f8-1f6e-4995-9b4b-c826c845e7df.md) · *ft*
+- [Business class: Woman sues Netflix for $170mn over ‘Baby Reindeer’ link](577e4d2f-3066-4a70-bbfc-7f3278132268.md) · *ft*
 - [FirstFT: Defence groups rush to hire new staff](30d0cba6-6d9f-4eb9-a13c-597ee6d94bb0.md) · *ft*
 - [US High School Economics class: US Fed will cut interest rates just once this year, say economists](de221855-cf8c-4e12-964e-eda5eb04bdbf.md) · *ft*
 - [US High School Economics class: The hidden cost of your supermarket salmon](c77b8ce0-b055-48af-b7b8-ca8f9af9d4fb.md) · *ft*
 - [US High School Economics class: EU to hit Chinese electric cars with tariffs of up to 48%](ebe97c3b-7700-46bc-b172-5beb6be1a1d5.md) · *ft*
 - [FT Crossword: Number 17,764](6966ce72-428d-4b54-ad8e-a62660bfa484.md) · *ft*
 - [Renminbi likely to draw fire as trade tensions mount](5df20d96-f03d-4078-9509-9115e13466a3.md) · *markets*
+- [Apple supplier TDK claims solid-state battery breakthrough](e33cb565-6d44-4f9a-9105-f3afc03aa732.md) · *technology*

@@ -1,12 +1,136 @@
 # 2024-07-29
 
-8 articles · [July 2024](../README.md)
+132 articles · [July 2024](../README.md)
 
+- [Letter: Tax should be lower if PE bosses put own cash at risk](5f413041-9c5e-4e58-9f34-1a3a14cf100e.md) · *ft*
+- [Letter: The UK is a good place for peaceful protest](1aff19d6-0812-4f0b-9928-b6d2b394208b.md) · *ft*
+- [Letter: Contrasting deficit debate: America and India](7ad344f3-dbbd-42a3-9b21-8dbbcdf910ab.md) · *ft*
+- [News updates from July 29: McDonald’s suffers first global sales drop since 2020; Ethiopia to float currency as it seeks bailout](36124b5f-08e1-4bf0-b0c3-6c2a764d64ae.md) · *ft*
+- [News updates from July 29: McDonald’s suffers first global sales drop since 2020; Ethiopia to float currency as it seeks bailout](49d02647-5ec8-43b3-97a3-8fd81a2408d6.md) · *ft*
+- [News updates from July 29: McDonald’s suffers first global sales drop since 2020; Ethiopia to float currency as it seeks bailout](6bfee970-909b-4007-9fac-3038180d9f09.md) · *ft*
+- [News updates from July 29: McDonald’s suffers first global sales drop since 2020; Ethiopia to float currency as it seeks bailout](70959cbf-c6f9-4fdf-a267-887e7b5629dc.md) · *ft*
+- [News updates from July 29: McDonald’s suffers first global sales drop since 2020; Ethiopia to float currency as it seeks bailout](7b39618d-bd10-479f-b5c1-0875dfd35138.md) · *ft*
+- [News updates from July 29: McDonald’s suffers first global sales drop since 2020; Ethiopia to float currency as it seeks bailout](81f7afa8-b74e-493a-853a-7782e36e2baf.md) · *ft*
+- [News updates from July 29: McDonald’s suffers first global sales drop since 2020; Ethiopia to float currency as it seeks bailout](83ebf5f8-224d-4b9d-9566-e3ce910c32fe.md) · *ft*
+- [News updates from July 29: McDonald’s suffers first global sales drop since 2020; Ethiopia to float currency as it seeks bailout](a5a7a7e7-5a5d-4922-a5f2-1e70b668f74f.md) · *ft*
+- [News updates from July 29: McDonald’s suffers first global sales drop since 2020; Ethiopia to float currency as it seeks bailout](b5bfb00f-c9eb-438d-bdaf-708871d985d5.md) · *ft*
+- [News updates from July 29: McDonald’s suffers first global sales drop since 2020; Ethiopia to float currency as it seeks bailout](bd04c102-bea4-4439-acec-0e64b138d702.md) · *ft*
+- [News updates from July 29: McDonald’s suffers first global sales drop since 2020; Ethiopia to float currency as it seeks bailout](bf4fe9ac-2683-4b20-af91-335a8b73a4b3.md) · *ft*
+- [News updates from July 29: McDonald’s suffers first global sales drop since 2020; Ethiopia to float currency as it seeks bailout](c25ebc52-3623-4122-b442-d3dfcce1a89c.md) · *ft*
+- [News updates from July 29: McDonald’s suffers first global sales drop since 2020; Ethiopia to float currency as it seeks bailout](e372adfd-36d3-4d5a-abca-31b002e0cb65.md) · *ft*
+- [Shouldn’t we be doing something with AI?](505ad7ad-81e5-44e8-9c77-e52bd9669ff8.md) · *technology*
+- [Whistleblowing cases on the rise in UK’s employment tribunal system](893ab034-033c-4728-ad96-7a98725df2be.md) · *ft*
+- [Big Tech’s Big Stumble](26534ab1-4b40-46d3-94b4-ada99f41c2bd.md) · *technology*
+- [Designer Riccardo Tisci: ‘I’m ready to start a new chapter’](734c797f-d244-4535-9e92-918184e5fbbe.md) · *ft*
 - [Euronext ‘ready to strike’ with further acquisitions](1a318354-a292-4ed8-bf14-d27fcc9fddcb.md) · *equities*
+- [Federal Reserve expected to keep interest rates steady but to tee up September cut](5cda73be-e155-40ea-8b5c-c4dabd8b9c1e.md) · *ft*
+- [Brains and brawn rule the Marvel universe — the best new sci-fi books](37d9d95f-e8de-44b9-a73b-b99755b53fac.md) · *ft*
+- [First Solar searches for breakthrough to cut China’s clean energy lead](cda2ba95-5c55-461c-b886-5dffaf241563.md) · *ft*
+- [Is Trump the king of deregulation?](41b45215-87e6-44ee-9f1c-a03d1a9d4c4c.md) · *ft*
+- [Space industry calls for bolder bets in UK funding strategy](83a20852-e2a1-4167-bb12-b50ea598408f.md) · *technology*
+- [BlackRock’s Larry Fink won’t be rushed in the search for his successors](fd5eee7b-5a5a-4c50-be7b-94edd4db26ee.md) · *ft*
+- [Transcript: Big Tech’s Big Stumble](d60686d6-7dcd-4e7a-a15a-e4cb9c20977b.md) · *ft*
+- [The West Bank has so much cash its lenders are worried](5336c502-6ac2-42a8-a13e-912610b30ab8.md) · *ft*
+- [Transcript: How to stop worrying about the ‘right’ way to travel](d77597fa-127f-49e0-8e15-3e9caf99bb7e.md) · *ft*
+- [Bill Ackman’s four unfortunate IPO snafus](a002dabe-da54-4cae-acb9-92ae42533c98.md) · *alphaville* (markets)
 - [FTAV’s further reading](e07684d8-4a40-4fb2-bb42-915585c06bbb.md) · *alphaville*
 - [Falling inflation, sturdy economy, happy Fed](7b8fd9b0-2b69-43f5-9d55-1d42776432cd.md) · *unhedged*
+- [UK targets Gulf and India for international trade deals](09f33781-2292-49db-9913-2bb8f0e37563.md) · *ft*
+- [Suella Braverman was sure to be skipped in first stage of Tory leadership battle](22141c89-7247-45fe-a33e-858a68a6e90d.md) · *ft*
+- [Monetary Policy Radar preview: Fed July meeting](eb6483ee-af7e-4a43-ac48-7ea8ac59f430.md) · *ft*
+- [Reckitt shares hit lowest in over a decade after Abbott ruling](a5fbe580-00c8-4cbd-bd3a-355e074deddc.md) · *ft*
+- [Kamala Harris backs Joe Biden’s call for Supreme Court reform](e84a7837-a75e-446f-b2ee-0738aa89aa5a.md) · *ft*
+- [Ethiopia floats currency as it seeks to secure IMF deal](b944449d-eb70-4292-bea9-87c051f099ae.md) · *markets*
+- [Bayreuth festival sticks to strengths as pressure to change mounts](db89b7c3-da9a-4e1f-8407-a98a8b6ed244.md) · *ft*
 - [Pharma’s ‘also-rans’ will struggle to stand out](99fac46b-a5dc-42ed-93a7-ea54368a82a8.md) · *lex*
 - [Short sellers’ place in markets will be tested by Andrew Left charges](65c324ef-1715-49e4-bc82-0d292273000e.md) · *equities*
+- [Endowments and foundations question ultra-long-term investing](a4946f3d-df6f-4324-aee8-ae6637b2edf6.md) · *ft*
+- [French far-left groups suspected of being behind Olympics sabotage](9efa3343-e97e-40ed-b7d7-e2b6a6a589f8.md) · *ft*
+- [McDonald’s hit by first global sales drop since 2020](f79bbcd4-856e-49ea-8659-e067c67e0109.md) · *ft*
 - [And the winner (barely) isn’t…](eebe2029-d306-432d-ad41-15a4d099219d.md) · *alphaville*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](032c3e4b-8ee1-41c1-9007-8071cf42b73c.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](3cb4a4bd-3321-4580-8889-5f57889ae207.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](42392112-faaa-426f-8033-f3e522994b8d.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](4258d172-3b4c-4834-8352-8f3fb8c8ae1e.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](4bd4dba5-bfb1-43ed-a598-40976fdfec42.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](630ec37b-df54-4633-afbb-47d451f5e8d1.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](71321e4e-b88a-4541-b380-1f68fe64c7e1.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](8142c2c3-6c61-462c-8cf6-618f2c1c444c.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](94dd5c80-8ca2-4a74-8b4c-166154033740.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](9898aedf-7e94-4138-8706-9ee82709acfa.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](b0f3ba09-804e-4c14-a286-f2297e7cb4ae.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](c85909f1-74e5-4e84-bec8-0189b07041e3.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](cdf33427-b981-4cc8-85ed-7e9e3f4da99d.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](d35ad1a1-54ce-4443-b4ac-fa3d0123045b.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](d93b683e-9363-4711-85c8-d873946f13c3.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](e54b0eda-0983-4663-91aa-805a6fcfb620.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](e97f9169-6ed1-45cb-90e5-707e8f66cb81.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](ef52d6f9-92f9-49f8-8d13-43f37c96a369.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](f29fb574-4a71-46b3-bfc9-b8bfee979489.md) · *ft*
+- [Chancellor Reeves sets out state of UK public finances - as it happened](f3314efc-8b69-45ee-a159-fdc809006791.md) · *ft*
+- [Russia’s Wagner Group sustains losses in ‘fierce’ Mali fighting](d285b823-b187-4662-9788-502b7433f4d8.md) · *ft*
+- [Edna O’Brien, Irish writer, 1930-2024](1f6b3956-e4cf-4c31-8715-6565067e4868.md) · *ft*
+- [Labour reaches 22% pay deal with junior doctors’ union](723a6a99-6259-4c63-a6df-3ed0439fc651.md) · *ft*
+- [Can Kamala Harris strike the right balance on foreign policy?](c1f1dac1-6478-4ec7-97f1-0f83dfb40dd0.md) · *gillian-tett*
+- [NHS watchdog blocks AstraZeneca breast cancer drug](d831c865-ae82-40f3-86a3-de43b53d25f0.md) · *ft*
+- [Vive le French decor, from Cocteau to the Côte d’Azur](d70bd72f-a6c8-44dc-b17d-05b2b0064a47.md) · *ft*
 - [Congrats Spotify! You are profitable. Now can you keep it up?](fa61c22a-c401-4b00-a761-e74ce53dd30b.md) · *lex*
+- [Maduro’s flawed victory won’t solve his problems](1b257db8-da4e-4331-b1db-3cade486550a.md) · *ft*
+- [Olympic swimming in river Seine postponed over bacteria in water](c1d51c75-5e83-4368-9296-eb8a6d159f7c.md) · *ft*
+- [HS2 cancellation cost UK taxpayers £2bn, report finds](9a19b892-79dc-4977-b21a-ac55bd88fde4.md) · *ft*
+- [33% chance of creating second overtrick must be undertaken](253f5fa7-02e7-4192-a959-633852ba5469.md) · *ft*
+- [US and Germany call on citizens to leave Lebanon amid fears of war](e12d7285-5411-424e-8e21-0d68511ec17c.md) · *ft*
+- [Rachel Reeves unveils ‘incredibly tough choices’ to plug £22bn fiscal hole](a15c1840-7ff7-46d4-9836-a4567c6a1f14.md) · *ft*
+- [Former BBC presenter Huw Edwards charged with making indecent images of children](745798dc-74ba-4057-be1f-af539e3e0293.md) · *ft*
+- [Thank Goodness You’re Here! game review — surreal take on post-industrial decay](1eacc054-a6bf-4001-b63b-f356b17249ee.md) · *ft*
+- [UK regulator considers rolling back insurance rules for big business](612931e3-fdf4-48d6-af98-2234284e0db5.md) · *markets*
+- [UK fiscal loosening unlikely to sway votes in Thursday’s BoE decision](0c682b22-b8aa-435c-8978-a8d831e3c2b8.md) · *ft*
+- [UK private schools face VAT charge from January 2025](452e7d35-bedf-4309-81ee-9ee3bdc45f24.md) · *ft*
 - [Britain’s tough fiscal choices](61bcf03d-c3a1-49fd-9d40-c6a525297e5e.md) · *ft-view*
+- [Who are the Druze? Community reels after bloody attack](37ea6d0c-2561-41d0-842a-86e4a68c46b3.md) · *ft*
+- [Chancellor’s task of stabilising the public finances has only just begun](3fafd0ba-2fb4-4a61-9094-c8bd29092499.md) · *ft*
+- [‘Fiscal hole’ identified by Reeves includes £9.4bn in pay awards](f5d5069e-f5f0-467f-b5eb-af03594b5ac2.md) · *ft*
+- [FirstFT: Venezuelans protest disputed election result](1f2a8332-55a6-451a-b96f-78f1bd8856ff.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](07ee9dea-cc53-4fa6-9e32-48ffcf367cb4.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](08922fbf-90c2-4625-812b-1dbed0c8b152.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](0b5c5356-41ca-4f0e-9393-a81d85cb20d3.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](0d72a98e-019f-4190-9f6f-bb14d709eb1b.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](12462263-c582-4205-b688-172cb02863e2.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](166cb174-fb90-4285-831c-4428d4562801.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](1c570d3e-536b-48a9-acc9-1f06b43c6614.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](2296dd30-9005-4918-972c-5629c8b3518e.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](36dbebfb-4cde-4cae-854e-edab42dc78f1.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](37d31106-d0af-44ec-89a9-4d0c8ff999ed.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](3a4f14d1-3e70-42bf-8220-ab96e22a550e.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](3e9ec99a-d364-4446-879c-df19cdd7de43.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](4866f643-bfce-4f0f-b0d3-7ff2c1c76f2b.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](4bf4d0e6-5f9d-4a23-8855-8a3a87082a80.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](53b165f4-f647-4628-8755-b4a008b057d2.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](53ec6d3e-207b-4ee1-a2a0-8488d5eab664.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](6012cde8-9264-4829-bf5a-a2ca5824d62a.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](61c724d2-f092-49a4-8aa4-57142ae2dda3.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](65369554-e72c-4af1-94fa-40d511606ea9.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](6ae98522-d313-4476-b1be-eb0eb4199449.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](6df94190-9475-4afe-99ef-8fae8b62ea3d.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](715157ee-6d81-4802-8861-5076d38756e9.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](7265d7ae-0698-43c4-a5bf-fffe94cfd18e.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](75940eec-6cc3-432d-8a88-bc0bc310a92b.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](8025065b-05b4-4bae-89b5-45d66ecb6a4f.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](933e5a21-e97b-436a-989c-68076578c2ef.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](9c1aceb9-1250-4727-8ae0-17a3e0ac862f.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](a0d6887a-2808-4e1a-ae65-0ef75712c423.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](c0e1aaff-2461-4524-9a19-1687542751a2.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](c605ac7d-8529-4eb2-9895-22414988eae4.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](d3095bb6-d423-4b46-b624-62d8b82497db.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](d3887ed4-a437-4411-a21e-7b32a4d5e220.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](d744c3ca-09d6-4f57-84bf-5c8e8f5a01cb.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](db55a262-5db4-47f2-9c14-904018a00e51.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](db88382e-38e8-456a-b8df-60b3e6ac27af.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](dcce63ef-7397-4047-a61d-9d5182496947.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](e736012e-86c3-481d-8786-5ae31c1e204f.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](ea00b3bb-af5e-40c5-ad33-f2379f4a5b11.md) · *ft*
+- [News updates from July 30: Microsoft’s cloud growth misses expectations; Israel targets Hizbollah commander in Beirut area strike](f2ef9f48-ea59-4c5b-a910-3b976e8c4de5.md) · *ft*
+- [Cost of Miami office space hits record high](00d9ffb4-d9b7-4705-ada3-980c2aef0f1c.md) · *ft*
+- [WPP names former BT boss Philip Jansen as new chair](a7c3c271-c82d-4de7-a719-60a31a026ef5.md) · *ft*
+- [FT Crossword: Number 17,801](261f39ad-78c3-4e2c-a42e-23368df611c8.md) · *ft*
+- [A guide to Tokyo’s vegan revolution](d91de516-a06c-4c77-8aee-44d5890de03d.md) · *ft*

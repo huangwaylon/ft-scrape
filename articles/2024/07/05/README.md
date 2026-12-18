@@ -1,43 +1,109 @@
 # 2024-07-05
 
-39 articles · [July 2024](../README.md)
+105 articles · [July 2024](../README.md)
 
+- [Letter: Case for neighbourhood EV charging infrastructure](7140ddd0-77e9-4f6d-a81f-67b06d80f4c8.md) · *ft*
 - [Letter: Refreshing read on region too often in news for coups](3a6cd950-4c6c-4be9-9598-9e1a3a01aa47.md) · *ft*
+- [Letter: A sceptical take on London lawyers’ eye-watering pay](f1b7539d-83ff-4364-ab32-97d7406ccd2b.md) · *ft*
+- [Letter: Why people hate inflation even if salaries keep pace](7f05c4bd-f3d0-48b8-8155-aac8d0b40c9c.md) · *gillian-tett*
+- [Letter: Investment trusts deserve same fate as the phone box](0840d862-9537-4207-8cde-808880abdf40.md) · *ft*
 - [Letter: Biden should heed advice of a onetime heavyweight](ecf1ddbf-554f-4d56-80ad-c99c47848709.md) · *ft*
+- [Letter: Voluntary carbon markets will not solve the energy transition](d9cc8bc2-ee7c-426b-a0cd-4defea6b2270.md) · *ft*
+- [How time caught up with Britain’s Conservatives](de2aa98c-e657-4491-b629-bdff50afcb0a.md) · *ft*
 - [Liberal Democrats return record number of MPs after Tory rout](aba43deb-f8ef-489a-804f-041252e07a70.md) · *ft*
 - [‘Hard to imagine a worse outcome’: Tory collapse sparks blame game](f4254c0c-716c-4875-8e33-99d34f293088.md) · *ft*
 - [Samsung expects profits to surge on demand for AI chips](8a7c86fe-f271-44ea-96e1-730f56493f39.md) · *technology*
+- [Labour wins UK election by a landslide](dba4ea01-ae9b-41dd-9a77-663f76d94612.md) · *ft*
+- [Which high-profile MPs have lost their seats?](2f85c1eb-650d-4ebe-8381-8f3169b5e0d7.md) · *ft*
 - [Frontier emerging markets stocks soar as investors cheer reforms](d77efd31-d08e-4c4f-b6dc-0c0eda59bb2a.md) · *equities*
+- [Should you put your state pension into a Sipp?](60dbc77e-283d-4c74-a4d3-22e939f29348.md) · *ft*
+- [Why the global cycling industry is struggling to regain speed](a78cc945-6f5d-47c2-92ed-2487187d15b2.md) · *ft*
+- [How Abercrombie & Fitch turned from teen castoff to market trend](7625b35b-55f6-4d00-9542-c7586ceae7f1.md) · *ft*
+- [The optimal portfolio for the next decade](d99c0688-3b6a-46c3-9b2b-0f14f37e8952.md) · *markets*
+- [The battle to control Africa’s national parks](851f96d4-1c3d-45b8-9502-a0f8fed5f719.md) · *ft*
+- [Marine Le Pen’s party in talks to join Viktor Orbán’s group in European parliament](40595c42-7942-40e6-a381-bcbc1119b7b6.md) · *ft*
 - [What hard-edged Cézanne and soft-focus Renoir had in common](a0502dcf-b3bf-4c8b-9fd6-21d775fad5b7.md) · *ft*
 - [UK holiday let owners move to business rates system as council tax soars](45a95113-ad84-4bc0-9b30-9f59025b64bf.md) · *ft*
+- [PE firm to launch private members’ club in Milan](da5d7b22-6ada-42a1-a834-ab12114ef6f8.md) · *markets*
+- [AI has all the answers. Even the wrong ones](7cb55561-8315-487a-a904-d5a92f37551d.md) · *technology*
+- [US intervened in Congo mine sale to Chinese arms group](4c5faaa4-d041-4f58-b9ef-ca84f074009d.md) · *markets*
+- [A Cage Went in Search of a Bird — the meaning of Kafkaesque in today’s world](8c756a58-b406-4ec4-807a-d0b42176cb34.md) · *ft*
+- [How the investment world is trying to navigate geopolitics](23ce295d-bf65-47fd-bebd-808b5a7bcab5.md) · *markets*
+- [28 buys for that festival vibe](7644c6fb-d711-4c5b-95d7-2acace161648.md) · *ft*
+- [Step into the Venetian gardens planting hope](a7070849-bd06-41e8-b379-96d16f7b26b0.md) · *ft*
+- [Milan’s new members club hoping to attract the rich fleeing London](733072e9-e2fa-4f7b-a4fd-bf0d677c773a.md) · *markets*
+- [Ireland’s central bank chief warns Dublin against pre-election giveaways](fbaee8b9-96e3-415a-8bb5-d75014c53627.md) · *ft*
+- [A relaunch for the Seiko that secretly went into space](c1dd95fe-2a78-4693-9e0f-ac93418719b8.md) · *ft*
+- [Why the EU is outraged over Orbán’s trip to see Putin](c11b7198-8881-4713-b077-32b9b5f98626.md) · *markets*
+- [Historic wins and crushing losses: what happened in the UK general election?](7e191d0a-94d9-413d-9024-296cf0b69722.md) · *ft*
 - [Keir Starmer, the steely incoming Labour prime minister](d7b4e312-631f-4d53-a525-31b2830d2e55.md) · *ft*
 - [Labour loses seats over Gaza stance](35d8ec99-5a02-45c8-b902-4fbfcab95dee.md) · *ft*
 - [UK stands out for its stability after election landslide, say investors](07287c5b-8d3e-498e-bb1b-480342d95f17.md) · *equities*
+- [Greens secure four seats in best-ever UK result](8969ab49-0a29-4b23-968e-5eaccb7099da.md) · *ft*
+- [DUP loses seats as unionist vote splinters](1c20ef4a-4a44-4ca1-8b9a-59917b47d623.md) · *ft*
 - [FTAV’s further reading](405f72c2-00b6-449d-901b-b7196a1d8db3.md) · *alphaville*
+- [Historic UK election hauls reveal bigger voter trends](57640e21-9a1c-43e6-8ed1-707b6f206cbc.md) · *ft*
 - [UK housebuilder stocks rally after Labour election landslide](19e717c5-eceb-44b1-87a1-aee089039346.md) · *equities*
+- [Fiona Golfar and Skye Gyngell cook up a lazy afternoon lunch in London](f955ada6-c446-4a37-8491-ba074f55dab4.md) · *ft*
+- [Rose Chalalai Singh and Samyukta Nair put together a personalised spread in Paris](b4719af4-20e9-4b9b-bb93-8703483fd962.md) · *ft*
+- [A pilgrimage to The Exvotos](10d62f24-8af4-4f2e-b740-e9cc7f6c2240.md) · *ft*
 - [The Rita’s duo stage a southern-style cook out in Soho](cb641574-4db1-457f-8b36-d3aa3bcb36f8.md) · *ft*
 - [Restaurateur Aditi Dugar reimagines Indian classics for a gorgeous garden party](3220a654-5971-4162-83bc-5f8daccb1a83.md) · *ft*
+- [Amber Guinness hosts an Italian banquet on blankets at her family home](d8c35ba8-5db4-41bc-a427-86ac6d099d9b.md) · *ft*
 - [The UK’s new electoral map in charts](4f2b5f11-3672-4042-ab87-6b6855113cce.md) · *ft*
 - [Europe’s airlines need Lufthansa-Ita to beget more deals](61edf4cf-1de1-4312-956c-b865e7c3fbfa.md) · *lex*
+- [Five stars for Kim Brandstrup’s Echo and Narcissus — myth magically brought to life in dance](db7cebd9-bae9-4a71-ade7-9980cc5b6149.md) · *ft*
 - [Proxy season results show support for ESG efforts continues to ebb](1089ff59-47b9-41a2-83b1-98a205587b23.md) · *markets*
 - [Botched coup attempt in Bolivia highlights deepening political dysfunction](9914da71-55f0-4bf9-b702-1e4d9bb489a6.md) · *ft*
+- [Ask Shrimsley: is wild hair the sign of a bad politician?](b3996347-1284-4198-b5a7-07f442900b92.md) · *ft*
 - [Eden Revisited novelist Umberto Pasti talks taste](9e8ab17a-3e61-45d9-b5b0-70d5933a3059.md) · *ft*
+- [Rediscovering Geoffrey Bennison: pioneer of the quirky British interior](855b28d3-ab62-4056-a1af-e60a00753ff2.md) · *ft*
+- [Shell expects hit of up to $1bn on stalled biofuel plant](76d68829-8351-474b-8ee2-5f0166b78cbc.md) · *markets*
+- [Will Labour be able to maintain its coalition of contradictions?](74108618-1638-421a-9a08-dc3073c277fa.md) · *ft*
+- [What Starmer’s clean energy strategy means for investors](9f6c1dc9-7e8c-41a9-ab0a-61d2bf119121.md) · *ft*
+- [‘Ineffectual’ and ‘snippy’: the rapid rise and stunning fall of Rishi Sunak](29f0368f-bd4a-48fe-b6e8-627681605fc4.md) · *ft*
 - [FTAV’s Friday chart quiz](2315a09a-747f-4f83-a57a-c9101501da37.md) · *alphaville*
 - [Inside the mind of a Nimby](8ca34d7e-e536-4323-af21-bf277c54ffef.md) · *ft*
+- [BBVA investors back €10bn share issue for lender’s hostile bid for Sabadell](3cc62465-8122-49fb-af7f-bf9972bfcd7a.md) · *ft*
 - [Artist Michael Craig-Martin: ‘My big moment is now’](339e19b2-1839-44c2-8767-bf2a5c455184.md) · *ft*
 - [Ex-directors allege fraud at Tether-backed crypto group Northern Data](18cf9179-b7e1-49cd-badf-da7848147244.md) · *alphaville*
 - [Gulf oil producers go global in pursuit of natural gas](d3b856bc-6c5e-4ce2-99f5-7bb4b7837396.md) · *lex*
 - [Traders look to crypto Trump trade to lift flagging bitcoin price](5ee798a2-bd4f-488b-87b5-35730dec5275.md) · *markets*
+- [FT Weekend Quiz: Greek mythology, ‘The Garden of Earthly Delights’ and the tallest mountain in Japan](f68f23af-cbe8-47c1-a248-bc2bfc322c8a.md) · *ft*
+- [FT Weekend Magazine Crossword Number 698](c9cd5595-0298-4407-a003-829550e97e3f.md) · *ft*
+- [Elliott-owned Avant Homes makes all-share approach to Crest Nicholson](1c9f0d90-ede6-49d1-a0cd-7b1b46ef42c0.md) · *ft*
+- [US economy adds 206,000 jobs but unemployment rises](0c25b7ab-55ca-4250-bafa-81bdf63d81d3.md) · *ft*
+- [You Tell Us: Voters chose Labour. Now what?](ed01d86a-a543-44d3-895e-82b2f5273f42.md) · *ft*
 - [Glacial labour market cooling gives Fed no urgency to ease](fb2c2af7-67b5-459e-8cac-21666e4d59fa.md) · *ft*
+- [Alma Mater, Almeida Theatre review — culture wars flare up in college harassment drama](71969739-3dc6-4a68-80f4-e99e598e986e.md) · *ft*
 - [Britain is now a beacon of stability — in five charts](be183823-736f-4fac-830d-01075cfb1c85.md) · *alphaville*
 - [Starmer’s next challenge? Bending Whitehall to his will](8a6854df-36c9-4da2-b4f9-8c2c612d8199.md) · *ft*
+- [Gluck’s Iphigénie operas, Aix-en-Provence review — double bill almost as long as the Trojan war](82051c9b-b22b-4518-aaf9-d13b710aeaaf.md) · *ft*
+- [Property tycoon Jamie Ritblat and EY settle tax dispute with HMRC](81582e77-2ffd-48fe-899e-ece500dea572.md) · *ft*
 - [New podcast series: China’s race to tech supremacy](535b3bd4-349d-45d2-8673-eeceefe3bb51.md) · *technology*
+- [How Donald Trump helped improve my garden](0726d779-c470-4cdf-ac37-3e05d5bc2fbc.md) · *ft*
+- [Election special: Starmer moves into Number 10](0964a775-5825-4136-bc68-6d064e01a2e1.md) · *ft*
+- [Directors’ Deals: YouGov bosses buy in after disastrous second half](a89cebf5-bb0b-4d98-bff2-4757bc331b8e.md) · *ft*
 - [Investors welcome more ‘boring’ UK after landslide win](8a1e3092-dd58-40d4-ae01-a574edd9fcc0.md) · *equities*
+- [Stockpickers: Currys’ long game in the Nordics finally pays off](7e0a1075-ee20-4df8-b11d-1e74255ab4f3.md) · *ft*
 - [How Starmer can succeed](b1cc26e5-e78d-486f-b458-a68039f86652.md) · *ft*
+- [Labour to set out details of planning system overhaul within days](4b017b51-20b5-49ed-9613-88aac90ee66c.md) · *ft*
+- [Starmer readies for government after historic Labour win](52b7edfd-9dfc-439b-bfbc-54ec1d83b098.md) · *ft*
+- [The fight for the UK right has begun](10ada17c-6c60-42b6-b472-84babcd5460a.md) · *ft*
 - [Joe Biden rejects calls to quit presidential race as clamour grows for his exit](fdab4c38-b9c9-4ca5-ba19-a8566e8714b8.md) · *ft*
 - [Amid the Trump-Biden chaos, Americans should not forget their history](1d12e8bd-7bbc-4bac-92a6-f36037093563.md) · *ft*
+- [French far right lead narrows ahead of Sunday vote, poll shows](f480c0da-2f58-4376-9da4-db06d99c63be.md) · *ft*
 - [Who will replace Sunak as Tory leader?](d3521929-7187-46d2-8390-92982f341f28.md) · *ft*
 - [Reeves faces daunting fiscal choices at helm of ‘pro-growth’ Treasury](dcb882a9-2a28-40ae-bb6c-8593b6dfab47.md) · *ft*
+- [Letter: A weighty matter for the books editor](70ecc476-ba72-4378-abc2-210ce42c3fd3.md) · *ft*
 - [Letter: Where neither men nor women do domestic chores](d70016b3-6b60-4fc2-a9ba-564900d96486.md) · *ft*
 - [Letter: By that count, Niger would be world’s richest country](54e095b2-adac-4f97-9cfe-77d50c06996c.md) · *ft*
+- [Letter: How Macron forgot the first rule of marketing](ec963916-6add-4b40-b770-f0571fc899a5.md) · *ft*
+- [Letter: Is ignorance still bliss for Spain’s British expats?](f052bc77-088f-4dac-95f7-1e0127d6b162.md) · *ft*
+- [Letter: Think of open kitchens as the ‘last mile’ of every dish](960c0dc9-935b-402b-8f39-077c82027623.md) · *ft*
+- [Letter: Lord Carrington’s quaint Falkands resignation](fae547fb-e24f-416a-b089-f8a2dd7c2db4.md) · *ft*
 - [Letter: A pram in the hall is no longer the enemy of the female artist](c4880ebd-fd8f-4eb9-b7be-dd6746514a00.md) · *ft*
+- [Clash of clans: can the Democrats stay united if Joe Biden is toppled?](dd58a66a-6bd5-4228-b43f-ad687fd475d3.md) · *ft*
+- [Transcript: Election special — Starmer moves into Number 10](0686d37c-c35a-48ac-aeea-b3025a2d8af6.md) · *ft*
+- [FT Crossword: Number 17,781](8f8c1d96-645d-448d-81eb-614d083a0f29.md) · *ft*
+- [FT Crossword: Polymath number 1,290](ba9ea9bd-70ab-414a-b9c8-b055f42d6c6c.md) · *ft*

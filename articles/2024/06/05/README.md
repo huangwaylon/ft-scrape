@@ -1,6 +1,6 @@
 # 2024-06-05
 
-151 articles · [June 2024](../README.md)
+155 articles · [June 2024](../README.md)
 
 - [Letter: Defend­ing the free world is a hard sell for Biden](e5578b4c-0d11-486f-ade2-43b91d973533.md) · *ft*
 - [Letter: It’s wrong to look at FX hedging as a cost](aef17a70-3c64-4677-9962-856454c91a6f.md) · *ft*
@@ -64,6 +64,8 @@
 - [Day 14 of the UK electoral campaign: as it happened](a5b46385-12f1-4c92-8186-f905dcfa40c9.md) · *ft*
 - [Day 14 of the UK electoral campaign: as it happened](a8bef575-03d8-4651-be3d-4aab75cf74a7.md) · *ft*
 - [Day 14 of the UK electoral campaign: as it happened](cb820fc5-c0ad-4151-83c2-3f8bdd3f576c.md) · *ft*
+- [Day 14 of the UK electoral campaign: as it happened](cffcc8b0-36d0-4bd4-b3a9-c7bba4c047bd.md) · *ft*
+- [Day 14 of the UK electoral campaign: as it happened](d483eff3-d686-4de5-9549-10e00713c01c.md) · *ft*
 - [Day 14 of the UK electoral campaign: as it happened](d6a278c9-9ca3-427e-9582-af4e7931208c.md) · *ft*
 - [A trillion-pound black hole: Tory vs Labour claims](6ad534a8-fe93-4737-9706-edb5be7c2390.md) · *ft*
 - [Intel’s private capital tie-up with Apollo raises questions for investors](601491ea-6815-4ea6-a7a6-4ad614710439.md) · *lex* (technology)
@@ -117,7 +119,9 @@
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](13b31d91-baf9-40e7-b196-d30e25c40788.md) · *ft*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](1a98ca02-ebf9-4f65-a90f-90208eb504eb.md) · *ft*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](1b916d4d-dfd7-4037-b86c-1b52f3c982a0.md) · *ft*
+- [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](1d8a4355-c8bf-4ea3-acb9-922b97468930.md) · *ft*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](1e4fe840-cc14-4390-b594-7156c7aaeb13.md) · *ft*
+- [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](2019aa34-6f12-4a15-8148-b9b3a274ac41.md) · *ft*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](2840178a-95cf-403c-9188-d98cd6885a23.md) · *ft*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](3e028744-8419-4fe0-8193-aa123569265f.md) · *ft*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](4ef2a672-85bc-4113-a26e-d726802a3a9f.md) · *ft*

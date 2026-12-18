@@ -1,6 +1,6 @@
 # 2024-05-24
 
-153 articles · [May 2024](../README.md)
+154 articles · [May 2024](../README.md)
 
 - [Letter: The ageing ‘problem’ has a climate change upside](c22d3e58-a070-4ef0-af59-367cf363627c.md) · *martin-wolf*
 - [Letter: Risk aversion checklist for any incoming government](85a30538-8a7b-4385-88ec-f1f7bf3c88ce.md) · *ft*
@@ -114,6 +114,7 @@
 - [London’s junior lawyers deserve their £150,000 pay](4079e175-ed53-44ac-a715-cf376ac2e293.md) · *ft*
 - [British-Chinese bitcoin money launderer jailed for over 6 years](45071887-c9ab-483b-b63d-c2f41711cd5a.md) · *markets*
 - [Taking the temperature of your green portfolio](80856366-772b-43b1-a4af-66c4738e680b.md) · *markets*
+- [US tech entrepreneur puts Crystal Palace stake up for sale](1c0c9140-c858-4e4e-b3c4-4026765e576c.md) · *ft*
 - [Pentagon chief seeks to woo Cambodia from China with Phnom Penh visit](428ca6d5-65b0-457f-aa32-fb75c4033de8.md) · *ft*
 - [Abrdn needs fresh thinking to stand a chance at revival](07d347f8-baf8-447f-b220-a3d7c2e23fed.md) · *markets* (lex)
 - [Most UK-focused pension funds lag behind index tracker](699de0aa-1deb-47da-8e20-f36c3ba03d84.md) · *markets*

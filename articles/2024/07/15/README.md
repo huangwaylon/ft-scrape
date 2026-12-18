@@ -1,34 +1,125 @@
 # 2024-07-15
 
-30 articles · [July 2024](../README.md)
+121 articles · [July 2024](../README.md)
 
+- [Letter: Russia dealmaking is best left to N Korea not Nato](b62c8612-6f04-4c6b-9a26-772471fa5f1c.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](15868861-ac0a-4a43-bf40-82a791c68db3.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](1b0d8171-5f2b-408c-83a8-ee2c27c5cec1.md) · *ft*
 - [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](1f8d39d3-67bb-431c-9572-5c2207b949a1.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](32f48e9a-5b61-4051-b15b-1add44eaa6a2.md) · *ft*
 - [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](4892fb61-5650-447d-a6d9-a17baf352f2f.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](4e5ee308-ce72-49f9-a181-684618d78b12.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](703f0311-9c76-41e7-a48a-b15f9405194c.md) · *ft*
 - [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](72472ece-ffd5-4d47-9b7f-700079dcb8ff.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](74af0015-f6ca-4036-8f01-e8d0ae78439d.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](7ea317b1-ac42-4d38-994f-3186a8a5f112.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](81bf8601-95af-433f-9df6-38088e12dc8b.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](90c95d9f-1ffa-40b4-8505-1c6488baafce.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](93e83156-52f0-42fc-a017-bb49a2edad66.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](9690101a-2bf5-476f-a292-ba581c1e1ec9.md) · *ft*
 - [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](97336099-f670-4df4-901f-abb24f224794.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](98a497aa-3c29-47e6-92e6-e21595255411.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](ace9de0c-fc29-4551-81ca-d7f4c7ac3f83.md) · *ft*
 - [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](ae8e0f52-c6d5-4fd7-a09e-22683c8c61d6.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](b3a0bb0a-ae8d-4a1d-aaf1-e4c6ae57ee4a.md) · *ft*
 - [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](b3a8f2b5-2f9d-46c7-8432-ce30f52101ba.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](b8a8ddbb-7d03-474d-b63f-bfa4e1a1f154.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](c724b700-5de0-4274-92f4-0e1815e6e093.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](d2cd84eb-a506-4d26-bcb9-17430ad76b96.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](ded0ec14-1cd1-47b0-8161-c176fe0cd704.md) · *ft*
 - [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](e387e051-bde6-471d-a979-5d2c98c9a8eb.md) · *ft*
 - [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](eee460dd-3271-4332-89e1-bfc4c67fc539.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](f059ef96-0f8e-463d-8fdc-acb996715039.md) · *ft*
+- [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](f2a03dd2-e03d-44eb-991b-cc79523ea3d7.md) · *ft*
 - [News updates from July 15: Trump picks JD Vance as running mate; Goldman Sachs profits more than double](f524527b-e14a-43fc-a939-7149d28c5d32.md) · *ft*
+- [Malaysia’s king bids to revive Chinese-backed ‘dream paradise’](3926fa09-3e9f-41ed-ad69-ebf13cb38e81.md) · *ft*
+- [Can Xi keep a lid on China’s mounting social strains?](b86d84ef-219a-4ce5-9c88-d7b32979006a.md) · *ft*
+- [US High School Economics class: Soaring olive oil prices hurt sales of ‘liquid gold’ in Mediterranean heartland](dfd2af23-d286-4703-8bc2-98764634fc8d.md) · *ft*
 - [China’s economic growth slows in second quarter](d39f93d9-34b2-4710-9bc7-730c2c4c466d.md) · *ft*
+- [Mayor of Amsterdam: ‘In time, drug legalisation is inevitable’](f38209ad-b518-4411-9f73-705154ff53a1.md) · *ft*
+- [Politics class: The new volatility in British politics](a6b1715d-f6be-4743-9d5a-8e5d4b73561f.md) · *ft*
+- [Letter: Ceding land to secure peace won’t deter Putin](b2910c51-294a-452c-8052-8bd27a8e3f9e.md) · *ft*
 - [State of Play podcast review — hard facts about the Olympics](61019016-ab00-458d-9436-62b593c4331c.md) · *ft*
 - [Investment bosses call for ‘radical’ Isa overhaul to boost UK equities](917dcb4a-d9be-4785-adf5-eff4eeee87b8.md) · *equities*
+- [The shoes that chefs wear](6d6230cc-296a-4d43-9350-2f41b502c04f.md) · *ft*
 - [Private equity firms slash use of risky debt tactic to fund payouts](a1c57e7e-ce6a-45ba-b0d7-3442d42b4a91.md) · *markets*
+- [Private equity has become hazardous terrain for investors](b5ab26ad-fe3e-483d-89b7-03edb06662fe.md) · *markets*
+- [BlackRock’s private market ETF ambitions draw scepticism](7513a40a-91fe-4f61-a44c-cab7a4f278ba.md) · *markets*
 - [Greensill investors challenge UBS redress offer over missing documents](bea20756-e011-4287-ab73-ee1445b99eb6.md) · *markets*
 - [Housebuilders warn construction lag threatens Labour plan to ‘get Britain building’](0cdf8ff8-3c38-419d-ba02-fbbcc74a0247.md) · *ft*
+- [European cannabis companies start IPO planning as US considers looser rules](e5e099b5-d7c9-4281-b370-79cb437459e6.md) · *markets*
+- [Easy rider: exploring central Switzerland by e-bike from Zürich](2d5359d3-0dfe-4c54-8661-98289fdd68e0.md) · *ft*
+- [Lloyds cuts back on taxis and business class flights to save costs](42c8a535-9009-4a48-82ec-1be163c711ec.md) · *ft*
+- [What’s next after Trump assassination attempt](96d81eed-51fc-488a-b97b-ebbb2f26cd71.md) · *ft*
+- [Have we reached the limits of monetary policy? With Hyun Song Shin](cce8d828-9b8e-461b-9026-83a10065309a.md) · *ft*
+- [Why men’s fashion is skimpier and more queer](a2df3ba6-2818-4488-93dd-ad0167c99495.md) · *ft*
+- [Copa América football final marred by crowd chaos in Miami](de74dcc0-54c7-4428-8aed-1ae96fd928a8.md) · *ft*
+- [Europe’s unsettling lessons from the Trump assassination attempt](12239686-cf34-44f8-b17c-8316b2cda222.md) · *ft*
 - [FTAV’s further reading](237c68c0-7fc4-435d-b0a1-dd8a8ba0ed35.md) · *alphaville*
 - [The increasing complexity of the ETF universe](484a4b30-2fc5-41bc-b820-3b47423f88a1.md) · *alphaville*
 - [Why the Conservatives are in no rush to find a new leader](0a937883-1302-4063-adbd-75bb6ed44f7e.md) · *ft*
+- [Bitcoin surges as traders bet on Donald Trump election win after shooting](971096c2-deb9-412f-b63b-f7736dcc61f0.md) · *markets*
 - [Société Générale’s historic birthday is no cause for celebration](770eb020-3d91-443a-81a8-74ce4540ca5a.md) · *equities*
+- [Boutique bank founded by Goldman dealmakers aims for UK expansion](ab2ce663-14ae-4025-ad06-690c0c931150.md) · *ft*
+- [French fiscal doubts strengthen ECB reluctance to repeat rate cut signal](67632420-d254-47c3-bce6-0fff3c3e8c12.md) · *ft*
+- [The 2024 presidential election is not over yet](b3998d94-7459-4d5f-b1be-4bc10ec00297.md) · *ft*
 - [Inside billionaire investor Vinod Khosla’s high-risk green tech strategy](843dd19f-6761-4407-a229-2fcd56153af4.md) · *technology*
+- [US voters think they will be better off financially under Donald Trump](7aa63450-5ff2-4ea3-b639-1a21db372527.md) · *ft*
+- [Five stars for an ageless and often wordless Kylie at BST Hyde Park, London](c854de21-348e-4cf0-b917-dc4328ffa304.md) · *ft*
+- [Goldman Sachs’ profits more than double to $3bn as deals rebound](824693a4-ca55-4cb4-87cd-be825672e6a3.md) · *ft*
+- [The ‘eminently predictable’ attempt to kill Donald Trump](e854cb4d-a824-4ded-98ae-a5f796447f0a.md) · *ft*
+- [Starmer has a golden opportunity to reset relations with Europe](71d20269-cf50-47f9-9ae4-edb891defddf.md) · *ft*
+- [What’s next for the US presidential race after the assassination attempt on Donald Trump?](16013deb-68b5-409c-80c6-ce899293fe6c.md) · *ft*
 - [Judge dismisses classified documents case against Donald Trump](b1b47009-6606-40ed-a370-a21a861aee3a.md) · *ft*
+- [French football league agrees last-minute broadcast deal](6b89cd5d-369b-4f75-b0ce-368b81afab89.md) · *ft*
+- [New Burberry chief executive faces a daunting checklist](88497a2a-9894-49b0-b805-7e7f8769af1a.md) · *lex*
 - [Airbus and Thales explore space tie-up](3026109d-b81b-4073-a0e4-c2508e2fc871.md) · *ft*
+- [What the revived World Islands tell us about a fast-transforming Dubai](5a4cbb04-b449-4748-a9c3-025f5ae5e4fa.md) · *ft*
+- [Monetary Policy Radar preview: ECB July meeting](a1bce44c-f674-4ed9-ab99-1fbf6e6f250d.md) · *ft*
+- [Rebuilding confidence in the Swiss financial system](725b8fcc-3b38-47cd-b898-ac6d0f277ed6.md) · *markets* (ft-view)
 - [And the winner is…](192ee241-66e4-4b5a-92ae-f94a8f2abb08.md) · *alphaville*
+- [China’s leaders under pressure over economy](9677e3ab-9d76-4703-a746-28ea583308c9.md) · *ft*
 - [Goldman Sachs results were good, but not 1999 good](cc0e189f-8f2d-4d20-ab64-86454dfd1573.md) · *lex*
+- [Jay Powell signals growing confidence that US inflation is moving towards 2% target](7c34caa9-4664-4515-b743-49c16ed274ac.md) · *ft*
+- [Early prisoner release scheme for England and Wales faces ‘challenge’, warns watchdog](00f0b484-3c23-4daf-9e18-6349fd5f2268.md) · *ft*
+- [Donald Trump picks Ohio senator JD Vance as 2024 running mate](aef1a7cf-13ee-4c8a-9509-e7218aa2429a.md) · *ft*
+- [Ken Griffin gives over $20mn to US Republican fundraising committees](fa4880bb-10a0-40c1-841a-e8787cf96fa4.md) · *ft*
 - [Paul Kagame cements hold on Rwanda after election walkover](491cd50b-07fe-4969-ae5f-76d411d74144.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](02de2615-bc67-4d03-bd71-8d526a64c0dd.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](053cf71e-9bf2-47e1-a555-edeba8d8b321.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](0c23e812-2195-41e1-bb47-5f24179b384d.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](0f986bb2-93fd-4818-b2df-a05e8ba68460.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](15c80d8d-0564-4e50-9441-30c20780bce1.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](16886998-a0ff-47d4-af94-b71275ab7865.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](21f635e8-0a66-4d51-8e10-9a2535fbb67c.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](245522f3-bc0a-41bc-a3fd-b62beb434da0.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](2981afde-7f41-4e71-a611-ebc439dd91fa.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](2d3f7c04-a1e9-43cd-82c5-33d1da84b434.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](2f1bbd87-65c2-43b9-b062-67b2218b5cd6.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](307fed30-c885-4f0a-a85f-11c6118b649d.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](42602d08-7345-4178-b681-b2d661d5e30a.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](4a8bf7da-7810-4d45-8001-29e6f8a440a3.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](511ac624-ba17-4f9a-85c9-cdaaf925411b.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](60b0abf0-cf2b-43e6-95a8-c81c3f640b5c.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](65e8fa52-bc28-4cca-b532-841ece864cb4.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](79079de4-2329-45fb-938d-84d35214c08f.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](855c930b-2c30-4405-b7ed-5cc8c469ee0a.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](9a27bf7a-79a9-48a5-8f46-a2c8b50027f9.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](b3ed1b55-bd99-4236-8126-0b4529624379.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](b98593ce-5d81-46ae-9f73-ca8224d68a06.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](c47fc7a3-993e-43ad-b923-14ac60122620.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](c66b9fe6-f543-45ea-8ca2-1f58bd079dba.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](d39e083a-66b9-49ef-b4dd-25d5bb57103f.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](edcf6e82-e614-440f-b091-8ba2b800f4aa.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](effa6750-cc39-4519-b193-30218d7f2420.md) · *ft*
 - [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](f59b76b8-f4b9-41d0-8ca9-3eea24f46303.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](fb5972b1-56c6-4794-bd4d-fd71e5409654.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](fe4c885c-c47c-4b52-8de9-a9e1932e8e60.md) · *ft*
+- [News updates from July 16: Musk to move SpaceX HQ to Texas from California; Morgan Stanley profits by 40%](fff93a9a-ebf2-4859-9592-e7b92bfb7bad.md) · *ft*
+- [Letter: Reform to listing rules can help boost British equities](aac65299-011e-472a-8e64-bbb0b891b4e4.md) · *ft*
+- [FT Crossword: Number 17,789](2b0c4cea-c68e-486c-89df-1164bd11cf23.md) · *ft*
+- [China poses ‘deadly’ threat to UK, says former Nato boss](57333df7-dceb-4eab-a39a-971dfc112b6b.md) · *ft*
+- [UK green taxes on electricity bills deter EV take-up, say energy suppliers](9092d563-320f-4dd2-b283-e8eb4a2a9298.md) · *ft*
+- [Letter: Why policies fail? There’s no need to overcomplicate](ce790f0c-a385-4d4c-a628-763cc3e0d715.md) · *ft*
+- [Letter: Starmer’s net zero plan must not leave heating out in the cold](dee6fa93-faa4-49bc-94a3-4c7b2de67e40.md) · *ft*
+- [England team return to UK without Euro 2024 trophy](2ce0e0b9-21ee-47df-8590-7e4e3c18a867.md) · *ft*

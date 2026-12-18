@@ -1,29 +1,46 @@
 # 2024-06-22
 
-25 articles · [June 2024](../README.md)
+42 articles · [June 2024](../README.md)
 
+- [Investors wary on Mexico following peso rout](073fedff-935d-459b-9d77-380f425752f0.md) · *markets*
+- [Swamp Notes: Biden’s climate agenda runs out of steam](f5fb6828-20b2-4ddf-a2ce-df9374d5e91c.md) · *ft*
 - [Why billionaires support Trump](73746d40-ea22-40d3-a5aa-3ec6fc897387.md) · *ft*
 - [🎧Podcasts for the weekend](db84cee3-448d-4e8b-aa0c-b63bc32c0cb1.md) · *ft*
 - [How to fail with grace, the ekiden way](0e8bf6bc-d16c-41c1-9490-989a538ae428.md) · *ft*
 - [Roula Khalaf, Stephen Bush and other FT journalists pick their favourite book of 2024 so far](469f2aac-c465-4737-9fb3-19a28ac7b1cd.md) · *gillian-tett*
 - [UK companies stumping up the goods out of the limelight](b13c6b62-2223-43b1-8c1e-d1b2a0497ae8.md) · *ft*
+- [London’s summer art scene 2024](fdc06776-66e2-4ea7-b13f-209fa86aa623.md) · *ft*
 - [The search for Claire Clairmont](d1499a26-25f6-4bf5-bf45-cd4121d0ca6a.md) · *ft*
+- [Artist Rebecca Salter: ‘I’m quite happy with disruption’](4126043b-075b-443a-8bf0-87e4c86994db.md) · *ft*
 - [London’s art market thrives as a centre for Old Master drawings](fa36a6d1-3cb9-44bc-815f-276208b3262f.md) · *ft*
+- [A job too far? The problem of the multi-gig professional](29b07235-b2e2-4685-9a6a-6377c22acbc3.md) · *ft*
 - [A ring to propose to him](5533d093-f56f-4595-b36e-de8c6a622280.md) · *ft*
+- [A pre-election journey across Britain’s neglected north](4c9efaa7-c06b-45e3-9566-eca0f40eb326.md) · *ft*
+- [Low traffic neighbourhood schemes drive wedge between communities across UK](a1a59bab-25aa-45f1-82cb-3e01ae3e800f.md) · *ft*
 - [House museums #73: 14 Henrietta Street, Dublin](73f12c9b-2618-45f8-9fac-3b1d4407f63d.md) · *ft*
 - [Treasure House Fair returns to London for a second year](eb56b878-5a02-4d2b-9e93-6b3ad6e0525d.md) · *ft*
 - [Private equity roll-ups bet energy transition will go slow](a67d5fd1-cc9d-4187-9b2a-3851b7cf8944.md) · *lex*
 - [Gallerist Sylvia Kouvali: ‘The market moved to safer artists, with a more conservative approach’](19f60172-21a6-4044-a79b-f9a34518f8e7.md) · *ft*
+- [Gay old time: inside the UK’s first LGBT+ retirement home](fd98bb06-7522-479c-9f0b-ce3a52cf89cc.md) · *ft*
+- [The best books to read this summer](de289c66-255c-40b0-820c-31e02c48ef36.md) · *ft*
 - [Impressionists beyond France attract attention in movement’s 150th anniversary year](b3a87737-b6ca-430b-a753-ad71d4e78ed8.md) · *ft*
 - [Will France fall to populism?](58e546b4-476f-4441-b64f-8bac4b964775.md) · *ft*
 - [New York or London — what’s your table talk style?](f8996348-a703-45b1-bfb5-042250100865.md) · *gillian-tett*
 - [The luxury jeweller with the secret high life](92b1b998-af2e-45ba-a4e1-b7e410436aa9.md) · *ft*
+- [Why our love for ancient food and drink has no sell-by date](22f1736b-0d1e-4139-b787-381326b803e0.md) · *ft*
+- [Jeremy O Harris on Slave Play: ‘It’s about the impossibility of loving blind of history’](392eabd0-0f41-482e-87cb-43baf17c045a.md) · *ft*
 - [Collector Christian Levett on opening a museum devoted to female artists](7da4dba5-9884-45c7-926a-049ec90026ea.md) · *ft*
+- [What to drink this summer: rosé and red wine](7acb05fc-2c77-467a-89b6-a42c6447dc2b.md) · *ft*
 - [Sleepy, sublimely unspoilt Folegandros gets a dramatic new place to stay](7208dfb1-c2f0-4f2f-bf3a-a4b8697a42cc.md) · *ft*
 - [The ‘one’ way for Wall Street banks](d0af56e7-4e7f-49b1-b805-de2e6b8953d4.md) · *ft*
 - [What’s the point of an impossible recipe?](9386e17c-7325-4242-b64d-95544ea7c07d.md) · *ft*
+- [US shoppers tighten their belts in a most unlikely place: the grocery store](62a5eeb4-912b-4748-8ba8-88eb68799b4b.md) · *ft*
+- [Climate graphic of the week: US and Mexico face ‘heat emergency’](b4cae3f4-7550-4cb8-b894-a7b2fba20b17.md) · *ft*
 - [The house on the hill overlooking Brunelleschi’s dome](87d3f01f-fbad-4d74-9b9a-8aae2b6828d4.md) · *ft*
 - [France’s political extremes exploit Macron’s weakness](9802f82b-69c4-4469-b1a2-6b79754211da.md) · *ft*
 - [Le pari de la dissolution se retourne contre Emmanuel Macron](560fd993-6ced-4070-bbdc-c3ba657668a9.md) · *ft*
+- [Emerging market currencies suffer worst start to year since 2020](000bfcb5-b1c6-4287-88de-f1e2b7b268ec.md) · *markets*
+- [Serbia turns blind eye to its ammunition ending up in Ukraine](136ed721-fd50-4815-8314-d9df8dc67fd6.md) · *ft*
 - [Howard Bernstein, Manchester’s champion, 1953-2024](f8145f15-beb5-403e-b2d7-5312a134a3d4.md) · *ft*
 - [China agrees to talks with EU over EV tariffs](9902c9f2-3664-4a23-a5a5-77bca4979d96.md) · *ft*
+- [Trump claims Christianity under threat in US in pitch to evangelical voters](23d4aac7-7f04-486e-8e8c-041b216e9292.md) · *ft*

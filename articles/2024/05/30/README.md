@@ -1,6 +1,6 @@
 # 2024-05-30
 
-136 articles · [May 2024](../README.md)
+159 articles · [May 2024](../README.md)
 
 - [Let go of your passion if you want to get ahead financially](f7de6e42-ac93-41c4-9c1d-58738c1f6f0b.md) · *ft*
 - [Labour to snub Sadiq Khan’s suburban London rail proposal](1ef9421f-bb9b-4af3-9edb-0ec47df8d467.md) · *ft*
@@ -13,15 +13,20 @@
 - [Can WeWork’s new owner succeed where Adam Neumann failed?](06eb3a4d-883d-46bc-bd84-8b3d9af6f55d.md) · *technology*
 - [Investors widen focus to business models in assessing ESG impact](1a9e92d5-e573-42d8-ae3f-54802f45ffa0.md) · *markets*
 - [The Road to the Country by Chigozie Obioma — the brutal reality of war](929ccf20-af31-40ec-9ca1-203d5a591980.md) · *ft*
+- [US close to deal to bankroll Moderna bird flu vaccine trial](fad59eb1-2f34-47eb-b938-49ed12f12c45.md) · *ft*
 - [Markets cannot keep ignoring Trump’s bid for re-election](08a857cd-a44a-4407-a54d-004467f300c4.md) · *markets*
 - [Impact investing vs ESG: which produces the better results?](ab57ab8a-e1d6-4a71-baf8-431e0a25b682.md) · *markets*
 - [‘Knives and Kalashnikovs’: violent drug gangs torment French city of Marseille](11c65285-57dd-49f6-aaeb-82cd94221936.md) · *ft*
+- [China’s army tests gun-toting version of robot dog](3b2a2d35-49a2-4a75-be2c-2ded6b284966.md) · *technology*
 - [India’s venture capitalists seek to verify the impact they make](aaf750c7-4348-435f-b138-a23d67e478b7.md) · *ft*
 - [Composer Judith Weir: ‘To have kept working for 50 years — that has taken some doing’](8dde0e59-0b22-4cf0-85bc-8e449fa492bd.md) · *ft*
 - [Heineken’s India unit says raids and red tape hurt business](e401d2a3-7fd4-4aa9-a454-f49ec2b66be4.md) · *ft*
 - [Sustainability-linked bonds falter amid credibility concerns](1150763c-dbea-4650-8a54-32f893025c57.md) · *markets*
+- [Should I write my own will or get legal advice?](53ae42c1-6da3-4991-be10-00e2899902a6.md) · *ft*
+- [The other 96 per cent: how to put more charitable assets to work](76621405-9d39-45e3-906e-794a77667725.md) · *markets*
 - [Russia sources ammunition faster than west, says Prague](028c4115-4f7e-4663-949a-7cd7ffa7fa56.md) · *ft*
 - [‘They gave me $40 and a bus ticket’ — founder of platform helping former prison inmates](ad436216-34c0-45f4-9f3b-9fd20ba7e523.md) · *technology*
+- [The UAE’s rising influence in Africa](388e1690-223f-41a8-a5f2-0c971dbfe6f0.md) · *markets*
 - [How Stone Island reset the fashion compass](8c4b09aa-7be0-41ab-94a8-08293367b3e1.md) · *ft*
 - [BHP’s £39bn bid for Anglo comes to nought](0694b10c-8dc1-4f7f-90bf-df8261b164e8.md) · *ft*
 - [The secret history of the red book of Hamlet](21773626-3d2f-4598-ada0-2b264bcda1da.md) · *ft*
@@ -34,17 +39,21 @@
 - [Sunak makes election pledge to scrap ‘Mickey Mouse degrees’](f44630ab-4935-4306-8f7a-188841c33c0c.md) · *ft*
 - [FirstFT: Nato has just 5% of air defences needed to protect eastern flank](2ccee809-20c8-4372-ab71-89337902be89.md) · *ft*
 - [Mexico wraps up presidential election campaign marked by violence](76cafde6-5535-4e05-aab2-1171238bf70b.md) · *ft*
+- [Transcript: How much power can far-right parties win in Europe?](57f57bc7-ef2f-472f-92f6-70127321c381.md) · *ft*
 - [Why Nato is divided over the future of military aid to Ukraine](01f7ffff-dffc-4415-a8eb-0ab6fd10a83e.md) · *ft*
 - [Let there be gamma](0b8fdbc1-b467-4c62-af2d-4cdaacb096c7.md) · *alphaville*
 - [Delhi suffers record heatwave as temperatures soar near 50C](312258d4-c7ae-4683-8ba1-af78e792c0e1.md) · *ft*
 - [FTAV’s further reading](cb817ca3-229b-4bc6-a39c-9cd0b781bffd.md) · *alphaville*
 - [The CRE non-crisis rolls on](e0bf00fd-6ee9-4ed1-a456-7c7445bbee45.md) · *unhedged*
+- [Exodus of US law firms from Shanghai accelerates](8a94e7a8-7a6a-4318-876d-9dab0076576c.md) · *ft*
 - [BHP investors support decision to walk away from Anglo American deal](ab8db2f6-e30e-480d-8f2a-40c812c3df91.md) · *ft*
 - [European bitcoin ETPs suffer mounting outflows](ff885cb7-bebe-47a6-84b6-0875ea661424.md) · *markets*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](0695124d-f8b9-4af9-9313-b475a9bff593.md) · *ft*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](0f8d22d4-2262-45fd-91e7-fa8f21d0854d.md) · *ft*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](2040be2f-3c69-424f-a6ba-9a5342a14bcd.md) · *ft*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](25f62a54-6132-4770-9989-601706c79ff2.md) · *ft*
+- [UK election latest: Day 8 of the UK electoral campaign: as it happened](362626eb-af41-43db-b6bd-15083ef080cc.md) · *ft*
+- [UK election latest: Day 8 of the UK electoral campaign: as it happened](3792bd84-72ae-4fca-b465-f572e09c6fdd.md) · *ft*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](39d07c69-a595-4465-aa8f-bca6084b63c9.md) · *ft*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](3b0d99a5-4553-465c-9fb0-ce394c48918c.md) · *ft*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](3d27c5ea-42b4-4a72-b31a-56997681e940.md) · *ft*
@@ -65,9 +74,13 @@
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](ca995c8f-d0d2-4251-a7c4-ce436a640017.md) · *ft*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](cddcefff-9241-4560-8bd2-34e9227fe5f4.md) · *ft*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](e60458be-c5f7-4b01-a832-9220f23c084a.md) · *ft*
+- [UK election latest: Day 8 of the UK electoral campaign: as it happened](fc643f99-03b3-4b75-aaa5-641c509be113.md) · *ft*
+- [Pressure mounts on Beijing to allow renminbi to weaken](38581427-efe3-4261-b51a-32c521ee6355.md) · *markets*
 - [The ‘Confucian’ edge in chipmaking and North Korea’s shadow animators](36e90eb9-42f8-451b-ba55-4834806bd744.md) · *technology*
 - [Vietnam seeks power savings in heatwave as manufacturers pivot from China](261bd603-e112-44dc-b2e1-f97a7db54353.md) · *ft*
 - [UBS shakes up executive board with eye on CEO succession](16774aef-12a8-40f0-9ced-c0d1282e4e83.md) · *ft*
+- [ANC on course to lose majority after ‘watershed’ South African election](44c84613-0614-4c87-80e2-d6d48484c202.md) · *ft*
+- [Italian luxury group Golden Goose announces plan to float](3de05a3d-dbfb-486b-8c16-16dd39c67521.md) · *markets*
 - [Diane Abbott row spotlights Labour’s grubby pre-election tradition](f7a0bf90-63f6-49c2-a3e8-e763d7a862f4.md) · *ft*
 - [Investor TCV raises $3bn to back growth-stage start-ups](ae0012cc-e912-4c93-920f-4ad050923edc.md) · *markets* (technology)
 - [Red Bull adds to its sport portfolio with minority stake in Leeds United](600f03b1-0320-4aa1-80f3-72a9a23e30b6.md) · *ft*
@@ -92,13 +105,17 @@
 - [Where the crunch on property funds could be felt in Europe](1fb823e4-2191-419b-8336-81c782626799.md) · *markets* (lex)
 - [Are you renting your soul to Airbnb?](459138d0-2f86-4867-8bbb-3cd20afa221d.md) · *ft*
 - [Germany to scrap gas levy over neighbours’ threats to boost Russian imports](9d32bd6b-9401-48df-baf8-09dabf50a9c9.md) · *ft*
+- [A House in Jerusalem review — gentle Palestinian film is haunted by Middle East history](6137a1c3-b9be-45d1-bf17-0c0168682874.md) · *ft*
 - [Gasoline Rainbow film review — freewheeling road trip to ‘a place for weirdos’](20b86690-2d3e-43a0-bf2b-8fdfd1fede0f.md) · *ft*
 - [The Beast film review — Léa Seydoux lights up daring and epoch-straddling sci-fi](315b6502-5784-4201-9f72-a0677724aa69.md) · *ft*
 - [UK mortgage holders hardest hit by rising prices, data shows](b80762d3-dfdf-4899-9c97-41146640808f.md) · *ft*
+- [France leads initiative on sending military trainers to Ukraine](37ed6927-c1e2-4ed3-be2a-871e03fd9ebb.md) · *ft*
 - [US seeks to choke off supplies via China for Russia’s war machine](e4e79fd4-64da-44ff-917e-053ac20b467f.md) · *ft*
 - [Deal to restore Northern Ireland’s executive oversold, says DUP leader](31168fb3-3317-4901-ac98-f2eeb2ec6903.md) · *ft*
 - [How to ship sunlight and deliver green energy](e7baef52-eeba-40f0-95fd-2b898f039c45.md) · *ft*
 - [Young Woman and the Sea film review — Daisy Ridley swims the Channel in buoyant tale of underdog pluck](3f527f35-570a-4f69-ac04-a70ea7c39df0.md) · *ft*
+- [Donald Trump’s fate in ‘hush money’ trial in the hands of 12 New Yorkers](844c5753-e47d-4eb5-8803-9e2378d420cd.md) · *ft*
+- [US to offer Ukraine security pact as tensions rise between allies](96697013-abe9-4873-84fa-fabe59775aff.md) · *ft*
 - [Saudi Arabia to sell $12bn worth of Saudi Aramco shares](e11fd8b3-ed17-40d9-9ee8-e171df9be558.md) · *markets*
 - [The era of ANC dominance in South Africa is over](1666408f-5ca1-446e-9650-672dc52f6409.md) · *ft*
 - [Special treatment for Thames Water is unlikely to wash](d8c7b3ad-eab6-482a-baa4-da637577f1e4.md) · *lex*
@@ -107,7 +124,10 @@
 - [Trump trial attracts a whirl of New York City madness as verdict looms](51696005-24e6-498a-b9ba-88538d1a8112.md) · *ft*
 - [FirstFT quiz: the week in news](79502364-1fd9-4bdb-a53d-db117744a301.md) · *ft*
 - [Power for Sale: inside Europe’s Qatargate scandal](b78b65df-f4b0-4651-88af-67eff371afb9.md) · *ft*
+- [Brookfield in talks to buy France’s Neoen for €6.1bn](954ed85c-b56a-48fb-be3d-41292a79ba88.md) · *ft*
 - [Biden camp hits out at Elon Musk and ‘sucker’ Donald Trump](43eeaae2-cf51-4e38-9976-40b7b9624edc.md) · *technology*
+- [Feed your candy crush](7af79081-e2fe-4891-a167-3f980d107e6d.md) · *ft*
+- [Fixing Whitehall comes second to big, brave decisions needed to fix Britain](762e2303-7ade-4210-be44-222b1e58ba0d.md) · *ft*
 - [The joys of jamming with nightingales](0ab394e9-7f8a-4e7b-bdcc-aab36c4cbe5b.md) · *ft*
 - [Sweden accuses Iran of using criminal gangs to target Tehran’s enemies](179646b1-66aa-4b69-9e4f-0ed7a112eac7.md) · *ft*
 - [US expansion pushes up credit losses at Klarna](ceaa1da7-c088-4eaf-9f52-e9e033374832.md) · *markets*
@@ -115,8 +135,10 @@
 - [Networks linked to Russia and China use OpenAI tools to spread disinformation](40e39936-651b-442a-8df8-46cf6b7aed77.md) · *technology*
 - [EU prepares tariffs on Russian goods exempt from sanctions](b79a1c1a-5923-4b19-bf34-9cd9cce892a3.md) · *ft*
 - [A billion dollars is probably the wrong price for Queen’s songbook](2ae933b7-c085-44c9-ade0-d42c8406d1e8.md) · *alphaville*
+- [Baillie Gifford and Edinburgh Book Festival end partnership after activist pressure](3cde1efe-1c3c-42fe-bfc0-df78cded8216.md) · *ft*
 - [Nursing vacancies in England fall to record low](f8139c3e-8c02-424c-8479-4b4e33221cc3.md) · *ft*
 - [AI should not be a black box](9378339f-a0aa-434a-a687-5dd9a13df5fe.md) · *ft-view* (technology)
+- [Hedge fund billionaire Bill Ackman likely to back Donald Trump](f85801ff-3de4-4c56-a729-6f585c08ef1d.md) · *ft*
 - [Salesforce spins itself as an AI revolution winner as Wall Street grows dizzy](1f8fecc8-4a90-4296-9421-e3a373578424.md) · *lex*
 - [Market maker Citadel Securities lures Goldman Sachs veteran Jim Esposito to its ranks](31841026-a572-4119-837d-f08f5db84500.md) · *markets*
 - [Conservative MP Mark Logan defects to Labour in fresh blow to Sunak](ede7636b-0a00-4962-a0b6-e008c9f3ba95.md) · *ft*
@@ -127,6 +149,7 @@
 - [Boeing vows to improve training and eliminate defects in FAA plan](1ec59cc2-4002-4dc8-9a19-665e8ee4cf11.md) · *ft*
 - [Donald Trump found guilty on all counts in ‘hush money’ trial](fce3443a-289a-4672-846e-7d7a7232d2f1.md) · *ft*
 - [Transcript: The billionaires’ tax](cb06cdc3-0a1e-4aa2-b96b-6d0aa3901f88.md) · *ft*
+- [Subway sandwich chain raises largest bond of its kind](90dea4a4-eafd-41cd-86e0-7a87ff0e2b2f.md) · *markets*
 - [FirstFT: Donald Trump found guilty in ‘hush money’ trial](46847416-9dc0-42da-a874-d9ff8bcda4c4.md) · *gillian-tett*
 - [Joe Biden allows Ukraine to use US weapons to hit targets in Russia](cae8f22b-4b12-4bcd-acc8-31deeff7cc42.md) · *ft*
 - [Autonomy’s Mike Lynch plays down knowledge of alleged fraud ahead of HP sale](370e7db1-12bd-426e-873a-cbc8e1cbb1d6.md) · *technology*

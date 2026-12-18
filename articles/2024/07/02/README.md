@@ -1,66 +1,149 @@
 # 2024-07-02
 
-62 articles · [July 2024](../README.md)
+145 articles · [July 2024](../README.md)
 
+- [Supreme Court rules ex-president Trump has partial immunity from prosecution](007a9826-782a-47aa-bc35-14ef9e6550c9.md) · *ft*
 - [The relationship between states and banks that shaped modern finance](d1280333-c487-4a7d-87ac-e3f036eb5054.md) · *ft*
+- [Can wealth buy good health?](65bf560b-48bf-401e-82e9-b215f7aa2edd.md) · *ft*
 - [Indian regulators allege Hindenburg’s Adani report ‘indulged in unfair trade practices’](ae104fce-0576-4ff0-a7ec-a0eed7849e97.md) · *ft*
 - [Transcript: Does the economy still matter for elections? With John Burn-Murdoch](338dafec-45c5-48aa-9143-05955350e96d.md) · *ft*
+- [Isolated Macron struggles to know what happens next](33f07e00-eb00-4c6e-9dc2-31884ba77924.md) · *ft*
+- [Rishi Sunak’s focus on Labour ‘supermajority’ fails to move most Tory voters](25aafcff-a49f-4816-939b-52f85051ef08.md) · *ft*
 - [Eclectic rightwing government takes office in the Netherlands](a2d4d634-5fbb-4458-a242-04d4ec64c2ce.md) · *ft*
+- [UK film tech group DNEG valued at $2bn after Abu Dhabi fundraising](49efdfb8-e656-4ed0-a0f8-04ff3aa53849.md) · *technology*
+- [Amazon’s international unit on track to swing into annual profit](6259721a-f011-4eb9-aa45-ec5f83054eae.md) · *technology*
+- [China ETF assets register ‘explosive’ growth](9835f991-db5c-4f04-9b9b-913e26596b95.md) · *markets*
+- [Emerging markets are losing their attraction for family offices](6388c8e8-d2c4-49ef-8e07-3230a609cff3.md) · *ft*
+- [M&A and the cosy ties between boards and their advisers](ab97777b-7ca3-4aea-875c-a93fdef40929.md) · *ft*
 - [Labour considers tightening Whitehall control of NHS](f1221e7b-758c-43c8-98b9-18f5351a737f.md) · *ft*
 - [Iran would use ‘all means’ to back Hizbollah if Israel launches full-blown war, official says](64507ebb-bbb6-4c67-a954-b63e1aa49b77.md) · *ft*
 - [Men’s swimwear to hit the water in](07539c40-97d8-46ce-8849-32cf94de4801.md) · *ft*
+- [Labour deploys activists to shore up vote in Muslim areas](11b72eb2-6ccc-41a1-ba87-387f2929ba9d.md) · *ft*
+- [Spies, secrets and sleaze — seven gripping new thrillers](bdbddde7-da99-44d8-84bd-185deac3d3e7.md) · *ft*
 - [Forget radical honesty — Big Tech revisits its corporate culture](2035339f-739c-4e1d-80c4-7900bb317517.md) · *technology*
+- [Reform UK bailed out by cross-party group run by Richard Tice in 2020](935f9884-55b5-4147-90ae-0a7d16a4d16b.md) · *ft*
 - [Siemens Energy plans 10,000 hires as it earmarks €1.2bn to boost electricity grid unit](3ef339ba-d82b-459d-98ba-c571d242745c.md) · *ft*
+- [Boeing’s $4.7bn Spirit deal sparks fears over future of Belfast jobs](6ab533f8-9115-4048-90eb-a1618971ea5e.md) · *ft*
 - [Transcript: Unpacking the US Supreme Court Trump immunity ruling](bdd38783-e168-4852-9b1a-a9ea47216bb2.md) · *ft*
 - [Chinese exporters raise fears of Christmas freight crisis](555d5820-b8d5-4798-921e-0138930c9b88.md) · *ft*
+- [How a London fund with a thorny history in Russia won global influence](a74fb9a7-88a1-4322-b98a-7775a124beb9.md) · *ft*
+- [Supreme Court gives Donald Trump’s White House bid another shot of momentum](990a4be3-44c9-4789-a3e8-b059089a353e.md) · *ft*
+- [Sunak, Disraeli and why pride in UK diversity isn’t enough](ffd9c365-42a7-4637-bd84-3385d11f41ae.md) · *ft*
+- [Bankers wary despite jump in US corporate fundraising](5678e73f-840a-4210-afa6-2059c95a6d81.md) · *markets*
 - [Financial regrets? Comedian Lucy Porter’s had a few](9bd94f20-3e90-4156-8adb-f65cc27be3da.md) · *ft*
+- [Unpacking the US Supreme Court Trump immunity ruling](3aa6b227-1890-4d47-aaae-b9f028b0da84.md) · *ft*
+- [Global investment banks cut jobs in China retreat](d2a4e808-a091-4a05-b14d-fe710decf30e.md) · *ft*
+- [Financial regrets? Comedian Lucy Porter’s had a few](0cdc7823-1e2c-41b4-885c-eb4f54410141.md) · *ft*
 - [How the EU far right could soon have the power to bring Brussels to a halt](c8205483-c79c-4cea-afc1-db6a78d78ce9.md) · *ft*
 - [The Trump trade](f7ac076b-b3e9-43d3-b4b2-690f718381cd.md) · *unhedged*
 - [Revolut chair welcomes London listing overhaul as fintech reports record profits](d994db14-4ea3-4208-9a0c-97059d7d03a3.md) · *markets*
+- [City of London delays decision on new tallest building](533a4dd2-8143-4f39-b59d-af8e2e30394d.md) · *ft*
 - [FTAV’s further reading](61ae27c8-81cc-48f1-b145-b2b2eb7a3b11.md) · *alphaville*
 - [UK election updates from July 2: Starmer defends taking freebies](0c0d0cfb-f4bb-4358-9be9-4f2b323946b3.md) · *ft*
+- [UK election updates from July 2: Starmer defends taking freebies](0da10a67-55c4-4d37-948a-3235b3455902.md) · *ft*
+- [UK election updates from July 2: Starmer defends taking freebies](12926436-4cd0-47e0-afc6-59071bb8d6fb.md) · *ft*
 - [UK election updates from July 2: Starmer defends taking freebies](178f5990-f558-4d41-996a-68fe88c74098.md) · *ft*
+- [UK election updates from July 2: Starmer defends taking freebies](1d7b4907-25d6-4306-a16e-524cbc60102d.md) · *ft*
 - [UK election updates from July 2: Starmer defends taking freebies](3c2fc4c2-c357-4b3c-9153-88fd33556dbc.md) · *ft*
+- [UK election updates from July 2: Starmer defends taking freebies](48e3f3e7-b9cf-4bfe-a283-81f8d74edfaa.md) · *ft*
+- [UK election updates from July 2: Starmer defends taking freebies](5f848dd9-41f0-4a9b-8f56-0f9af77ce87e.md) · *ft*
 - [UK election updates from July 2: Starmer defends taking freebies](79a3b37b-f899-4e8a-afb7-ee4a0b0e02c8.md) · *ft*
+- [UK election updates from July 2: Starmer defends taking freebies](83024659-9249-492d-bc03-a2ea676cf1d4.md) · *ft*
+- [UK election updates from July 2: Starmer defends taking freebies](85844f99-bfae-4b14-9f12-9c15af52092f.md) · *ft*
 - [UK election updates from July 2: Starmer defends taking freebies](b6cabf71-d759-4547-902d-9a0ea1c8faf1.md) · *ft*
+- [UK election updates from July 2: Starmer defends taking freebies](c735d604-ac21-4831-894e-b928d45f31d2.md) · *ft*
 - [UK election updates from July 2: Starmer defends taking freebies](d9d8be35-8dbd-4c21-856c-8ead79e4187e.md) · *ft*
+- [UK election updates from July 2: Starmer defends taking freebies](f8e58318-bc54-4442-9e41-c5480820a5ab.md) · *ft*
 - [Richemont taps Vacheron Constantin head to lead Cartier brand](f5b9e720-87c5-45aa-ab9c-67c4c026b6ec.md) · *ft*
 - [Caption competition: PM visits Ocado](aee84399-3209-43b2-b075-b990a46d73b3.md) · *alphaville*
+- [The new Lotus Emeya “Hyper-GT” is fast and fun but…](5ca94cb1-99ac-4a5a-baf2-639dc69b82c3.md) · *ft*
+- [Door on July rate cut closed, Lagarde tells Sintra](8700f5f5-972c-4345-b3df-fef704d78cc0.md) · *ft*
 - [Shell pauses construction at one of Europe’s biggest biofuels plants](1230623b-7a3f-4111-8c2b-4fbcd76b361b.md) · *markets*
+- [Does Jeremy Corbyn stand a chance at being re-elected?](d1a4486b-606f-4536-b255-44395102cf7a.md) · *ft*
 - [Old-style pensions are fixed. Now for their poorly funded successors](3d1aa54d-e54f-46dc-b142-acbb9f174c11.md) · *lex*
+- [Donald Trump claims big cash advantage over Joe Biden in second quarter](ac0dc426-b75a-4855-9f79-f82bfdcb3205.md) · *ft*
 - [Eurozone inflation slows to 2.5%](aa04e28e-4744-46b6-adf3-02ca3c71ccac.md) · *ft*
 - [How the ‘strong’ US economy feels for poorer Americans, in five charts](7755c27e-40be-431d-b912-111f93a15da5.md) · *alphaville*
+- [Hedge fund giants Citadel and Millennium post strong first-half gains](98c2deff-b3e2-4486-86b9-9e5511adca24.md) · *markets*
 - [Britain could make so much more of its creative industries](a74a1e70-c2e8-43f7-82a0-d4f3381c7137.md) · *ft*
 - [Donald Trump is threat to US economy and democracy, Kenneth Frazier says](a6eaa1ae-3456-4b82-b168-4cfdbadb0636.md) · *ft*
+- [French left and centrists pull candidates from run-off vote in attempt to block far right](e409e56d-4eac-4567-a60f-b756b1c3dc42.md) · *ft*
+- [Setback on Eurozone prices in June](d9f96000-186c-4bf5-a197-d3519eca0fd3.md) · *ft*
 - [Northvolt considers cutting back aggressive expansion plans](d8589d1f-d305-4143-a3bb-4032770dfa3d.md) · *ft*
+- [Joe Biden and the tragedy of liberal denialism](d431b97f-7431-4066-bd80-9dab3b215fea.md) · *ft*
+- [Are Chinese green tech manufacturers ‘Europeanising’ their products?](a21e8406-2482-4948-b5a6-214f74fbca82.md) · *ft*
+- [Reform UK candidate defects to Conservatives over racist remarks](35ef8484-87f2-442f-9280-a8f424b0dab5.md) · *ft*
+- [Moderna wins US funding for bird flu vaccine as animal infections grow](69eb0a05-7a8f-4e9c-8c1c-c13b21817a49.md) · *ft*
 - [Rebooting Britain’s capital markets](bd843235-bf49-4910-85e2-e027d9f8155a.md) · *ft*
 - [Were central bankers lucky or smart in reducing inflation?](bd22ac3c-4cf9-4eed-b8d8-ec20103dfb8f.md) · *ft*
+- [BlackRock navigates climate proposals with new voting policy](44827021-6f86-4370-9e87-7cc3e782e360.md) · *markets*
+- [Water companies face legal challenges after landmark UK pollution ruling](9e7e840e-6d16-47ee-8ac1-9586a3de1495.md) · *ft*
 - [How to (maybe) solve the UK’s quantitative tightening puzzle](bcbe594b-b392-4223-a486-74b0edf41a1a.md) · *alphaville*
 - [Five stars for 1000xResist — indie game tackles pandemic, revolution and heartbreak](7ca1ee1e-61cb-46fc-9755-b6779c30be79.md) · *ft*
 - [As Tesla slows, the bigger threat to BYD is homegrown](d96dff28-01f3-4acc-833e-b572779dc89d.md) · *lex*
+- [French election choice is as stark as Brexit, warns centre-left politician](74251144-db4d-4b0f-9136-f07032917db2.md) · *ft*
+- [Reynaldo Rivera, MoMA PS1 review — sordid glamour from a 1980s LA photographer](8076dbfa-3f13-4cdf-a84b-26f155eac314.md) · *ft*
+- [Tesla deliveries fall 5% but slightly exceed market expectations](84eb72e4-1a70-4e89-935d-a3e6905e5e3b.md) · *ft*
+- [The Secret Garden, Regent’s Park Open Air Theatre review — adaptation of classic novel blooms outdoors](a5a469da-7c27-4383-9482-8f6ae5cb06f1.md) · *ft*
 - [The biofuels growth engine has stalled](9404f143-55ef-4655-9dd9-bc9eda2b40d1.md) · *lex*
 - [Moderna secures partial victory in Covid vaccine legal fight](c57bc08f-50b3-42ef-ad44-4d592b189ce7.md) · *ft*
+- [Keir Starmer to signal Britain is ‘back’ on the world stage](ab8842f1-9a7a-4840-8f4f-4fd3f37e3c44.md) · *ft*
 - [It’s squeaky.bum.time for what3words](966bf457-83f9-419b-aac5-a65ef0bf1689.md) · *alphaville*
 - [Market forces are not enough to halt climate change](b2b6fb7a-9477-4485-a9e3-435b5e9c987e.md) · *martin-wolf*
+- [Powell says US inflation back on track as labour market stays strong in May](079dcece-89a5-437b-bd6f-32756f9c0d0c.md) · *ft*
 - [Eco eyewear for the conscious consumer](b7897fba-1223-42a4-acfc-4f26c59a27ef.md) · *ft*
+- [Google emissions jump nearly 50% over five years as AI use surges](383719aa-df38-4ae3-ab0e-6279a897915e.md) · *technology*
 - [More than 100 die in stampede at Indian religious event](29ca09cb-da55-49ef-b988-c6ff2f62d714.md) · *ft*
+- [Sprint TV review — Netflix warms up for Olympics with dashing docu-series](8890db54-80b1-4e46-9830-f0806e03f401.md) · *ft*
+- [Donald Trump’s ‘hush money’ sentencing pushed back to September](1758be30-879b-4523-841e-da4fad5eecfe.md) · *ft*
 - [Hipgnosis founder Merck Mercuriadis to step down after Blackstone deal](6ca175c9-aa4f-42e1-ae07-7ff9d32b94ef.md) · *markets*
 - [Turkey detains hundreds after violence erupts against Syrians](ec7cca39-33b6-4f88-a3a9-ff0387f5862f.md) · *ft*
 - [Rishi Sunak tries to revive Tory spirits as campaign nears its end](c30e0885-b536-4d49-aefc-5a60b2226fe4.md) · *ft*
 - [Scottish voters left ‘disenfranchised’ after postal delays, says John Swinney](3344a77b-bddc-4653-b2ad-cf06312ce2d6.md) · *ft*
+- [Keir Starmer defends accepting freebies on security grounds](25d000df-bd63-49c0-bc10-aa263e29d98b.md) · *ft*
 - [The Supreme Court has undermined US democracy](df8efa5f-4a7d-4432-b002-6be7f243d7f7.md) · *ft-view*
+- [Joe Biden under new pressure to quit race as Democratic disquiet spreads](dcd8c99f-6d2c-4807-a951-8d532b9f320a.md) · *ft*
+- [Jay Powell says US needs to cut deficit ‘sooner rather than later’](bb4fb36e-9669-408f-8b73-7091fbb6fae0.md) · *ft*
+- [Head of group overseeing corporate climate targets quits after backlash](e28a5f33-d59e-47a0-b411-c0e2d11a7776.md) · *ft*
 - [China confiscates Taiwanese fishing vessel, Taipei says](e24fdad4-4b8e-4543-8ba2-7699bb3fbf17.md) · *ft*
 - [Eli Lilly wins US approval for early-stage Alzheimer’s treatment](05fa6b43-ad9f-4b9b-a198-9a38d835ee31.md) · *ft*
+- [Wealthy sell UK assets amid fears Labour would raise capital gains tax](34d72fa2-d3b8-439a-886f-f4968c82762a.md) · *ft*
+- [FirstFT: Governors meet Biden to discuss candidacy](21852c52-73fd-47ac-b237-755f5cf03ee0.md) · *martin-wolf*
+- [How to know when it’s time to quit](245e72a2-c908-419f-94b8-628f761cff7a.md) · *ft*
+- [Beijing and Manila hold talks to defuse South China Sea tensions](d6be81dd-0ad1-4fd4-8d7c-dfda75a64db0.md) · *ft*
 - [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](0d2ee707-6cda-4915-afbc-339b58dd3691.md) · *ft*
 - [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](1495f928-8cda-44ae-8ec0-ce25204c2217.md) · *ft*
 - [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](14e2b6f0-ba36-4360-9fef-b429567ef632.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](1b7b7e5f-4a07-4f1c-bc45-f61ed5fdf133.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](2059315a-a9d7-4189-b80d-0d85be35380c.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](27a88fdc-ac20-4845-be52-e7502c119d56.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](299e5aed-cecf-48f9-8d61-356e98832b72.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](2ec53a3c-f6d3-46db-91c0-088d6f8e0335.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](3ba72285-c11c-4942-9e21-2171435a8b9e.md) · *ft*
 - [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](3d282ce6-d702-44a6-a6de-a2edb611535d.md) · *ft*
 - [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](407f2b3d-6408-47df-83b3-623c31538a6c.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](46a54b0e-22c3-4ae8-9fa5-3a2128afa1c6.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](73cb7a80-b1b1-4547-b513-335819fa4bd3.md) · *ft*
 - [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](7623a370-a2da-4e6e-ab87-0f88881676f0.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](823faa24-4d5c-40dd-bda6-39f8c3d77833.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](90fb509c-ddf0-47f7-8712-ba5c723f9fe1.md) · *ft*
 - [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](aab40d9f-00b6-40a9-bb0d-d464fe2676a0.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](b229abbb-73b1-4130-82d2-1bc97b8a87af.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](b873fc64-ba1f-46ee-8fa8-06f50982cf74.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](ce129649-4569-464e-87b3-99e332dad841.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](d1b44133-7b59-427e-a85d-14adec06f524.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](e6ede389-ec98-4a41-851d-dd59586796de.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](ec7ba8f1-f738-4478-8675-f018f334ccb1.md) · *ft*
 - [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](f11ce475-2213-42fc-a3c1-d41714cf7a64.md) · *ft*
+- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](fd1e3a09-63e0-40c7-b625-7461fc509991.md) · *ft*
 - [Boris Johnson urges wavering Tory voters to stick with the party](1abc506e-4eb5-4903-b38a-eb0ac3ef041b.md) · *ft*
+- [FT Crossword: Number 17,778](25fa05da-0e5d-476f-b338-a5f13aa36507.md) · *ft*
+- [Letter: No debate, Biden has to go](efacdc0e-a10b-4b81-a24d-c469f629d716.md) · *ft*
+- [Letter: Comac gains altitude as US aviation struggles](529421eb-fe14-4d98-b870-7e705117f750.md) · *ft*
+- [Letter: Party manifestos paper over digital voting benefits](bb085705-4b55-4811-9b8a-871f91b5990e.md) · *ft*
 - [Beverly Hills Cop: Axel F film review — Eddie Murphy returns in nostalgic knockabout sequel](8172368d-910d-491c-a324-0a5d67ff45cf.md) · *ft*
 - [UK property rents on the rise again](58c7e2bc-3586-43d9-9829-6c77417ef6fd.md) · *ft*
+- [Being a director in China has just become much tougher](d4dc619b-3011-4cb7-964c-57f110d1d1bf.md) · *ft*
 - [Letter: Taiwan may hold key to U-turn on China dispute](c5076168-4766-4236-a787-e3c62e096363.md) · *ft*
+- [Transcript: How to know when it’s time to quit](588b3019-329c-4f1e-9b8b-f3fc76843181.md) · *ft*
 - [Paramount and Skydance renew merger talks with sweetened offer](318152da-2dfb-4cf2-aa78-82a3c838ce68.md) · *ft*

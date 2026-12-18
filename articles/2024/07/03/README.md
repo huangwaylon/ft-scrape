@@ -1,36 +1,100 @@
 # 2024-07-03
 
-32 articles · [July 2024](../README.md)
+96 articles · [July 2024](../README.md)
 
+- [UK general election polling day approaches](2519f3f8-a4d7-4d0e-8333-b5c31218179c.md) · *ft*
+- [Letter: MPs take the blame](55a8ad63-14a4-4b0a-b826-f2be9431a5cb.md) · *ft*
+- [Letter: Further evidence that ESG is not just a passing trend](98280875-14d1-4511-b412-4bdcf7260c5e.md) · *ft*
+- [Letter: Good design can mitigate effects of city hotspots](9ec9eb3a-aa6e-4c91-8354-1415a72ade0b.md) · *ft*
+- [Can AI outperform a wealth manager at picking investments?](3b443015-25e1-4a13-b68f-ec769934ec75.md) · *technology*
+- [Hyundai and LG Energy open Indonesia’s first battery cell factory](b9ecf63a-596b-4dda-9445-c21669734d7c.md) · *ft*
+- [High culture meets hedonism on Hydra](0882d59b-1afe-46f8-a74e-4445e3e7d633.md) · *ft*
+- [Denmark’s cow tax is more than just hot air](eb366392-8023-4ab2-8326-52ebb5b7313a.md) · *ft*
 - [Investment bankers are more overpaid than usual](b1109d61-f258-4963-9556-ef6441b1f268.md) · *lex*
 - [Letter: Proposals for taxing billionaires face hurdles](3fa0221f-f0de-4d5a-b877-435f4d133b1f.md) · *ft*
+- [Blackstone snaps up ‘circular’ private equity credit risk](334fca10-f99d-4798-970a-6c160f5bf36c.md) · *markets*
+- [How 120 knife-edge seats may tip the Tories from defeat to wipeout](113029ff-f2da-4337-9d54-a8ce1bccda26.md) · *ft*
 - [Is McKinsey really a partnership?](f8008bb7-56ac-4393-9e37-01ab981096d5.md) · *ft*
 - [The risk of a replay of the lost decade in US stocks](a3b2789b-66bb-41a1-b9b5-a1eba0b1a2cf.md) · *equities*
+- [Hawksmoor restaurant chain up for sale](467b9a9f-77ab-4801-94d0-083f141d1f78.md) · *markets*
+- [The ‘data nerd’ driving Labour’s ruthless election campaign](9b8e07b2-ff88-4fc0-a82e-4ddc99623560.md) · *ft*
+- [Transcript: Denmark’s cow tax is more than just hot air](3970fa89-b5a0-4698-b448-378e077b3cf3.md) · *ft*
+- [Wirecard’s former CFO claims limited dealings with business after 2017](49f77532-0288-40d2-9a5e-ec821745f363.md) · *ft*
+- [Imbibe la France! Five Paris cocktail bars putting spirits from the regions in the spotlight](8ff80cc6-58d0-43d0-a254-bf053efe73aa.md) · *ft*
 - [The amazing double life of Lhakpa Sherpa: Everest record breaker — and Connecticut house cleaner](d592212a-4bf9-450d-bc90-0271e9d95a6d.md) · *ft*
+- [Unit X — what Silicon Valley taught the American military](8d1233f0-9509-43db-b368-72b37f82ec2e.md) · *technology*
+- [Supreme Court ruling is bad news for science — and the public](aa853601-2560-4aeb-8be6-90a73dab99e1.md) · *ft*
+- [Stone Ridge aims at retirement market with ‘longevity income’ ETFs](8f37c472-7a01-4f40-9011-8a7ee9fbc28b.md) · *markets*
+- [Prisons face ‘breaking point’ within days of UK election, says governors’ union](36dfa261-e5fa-4d7e-ac3e-5bede9dce72a.md) · *ft*
+- [What the UK can learn from Canada on pension funds](93caa28b-f058-4356-845f-49110f6784f3.md) · *markets*
+- [Hurricane Beryl goes into record books as earliest category five storm](de03e6fe-cb77-4fe2-b00a-ad2ae790824b.md) · *ft*
 - [Climate change is pushing up food prices — and worrying central banks](125e89c0-308a-492f-ae8e-6834847d1186.md) · *ft*
+- [EU takes aim at China’s Temu and Shein with proposed import duty](1c4c0bee-f67e-404b-877d-e0cb38faf2d6.md) · *ft*
 - [Deutsche Bahn struggles to shake off ‘travel hell’ reputation](f3af1c0c-311b-4f2f-9469-8756faed382a.md) · *ft*
+- [Best Of: BlackRock goes all in on infrastructure](134ee3a3-5e5a-4d3b-9c74-f9cdfa854f17.md) · *ft*
+- [Letter: Duty rise on the spirits sector is hard to swallow](9e9ed86a-4856-4797-a9d4-f7861c4a1194.md) · *ft*
 - [Letter: Scotland just wants to be the master of its own destiny](82431290-3d95-4004-a196-eacf9a09c121.md) · *ft*
 - [The triumph of big boring stocks](6f8338a1-b000-494a-9d9d-6c9072b46f8a.md) · *unhedged*
 - [The mystery of the £39 orange](b3344d4b-65a2-4ab1-9f6c-46006400ffb8.md) · *alphaville*
 - [UK general election latest: YouGov poll gives Labour 212-seat majority](1c9706aa-3a50-4e05-89b8-ab01b2eee112.md) · *ft*
+- [UK general election latest: YouGov poll gives Labour 212-seat majority](2492f5e9-e215-4452-8bbb-2e023b7e642a.md) · *ft*
+- [UK general election latest: YouGov poll gives Labour 212-seat majority](413b5a99-46f8-4fc6-ab7b-412d5da0387a.md) · *ft*
+- [UK general election latest: YouGov poll gives Labour 212-seat majority](4346b003-50c0-497f-a257-cc1afb22c8f4.md) · *ft*
+- [UK general election latest: YouGov poll gives Labour 212-seat majority](4350719d-40a4-4eba-b9b9-4df424e054ff.md) · *ft*
+- [UK general election latest: YouGov poll gives Labour 212-seat majority](4ebeb363-c7cc-41e3-8dad-8784734a3f19.md) · *ft*
 - [UK general election latest: YouGov poll gives Labour 212-seat majority](51c9f5d2-3889-4351-889c-e0d3a70cb4ee.md) · *ft*
 - [UK general election latest: YouGov poll gives Labour 212-seat majority](531c678b-f6dc-4e68-aaf4-b47213aa7f31.md) · *ft*
+- [UK general election latest: YouGov poll gives Labour 212-seat majority](5b8d2437-9365-4e6a-b537-798082e4ca2f.md) · *ft*
+- [UK general election latest: YouGov poll gives Labour 212-seat majority](5bf284d1-e837-4129-bb44-2ee20afc9baa.md) · *ft*
+- [UK general election latest: YouGov poll gives Labour 212-seat majority](5e3bf38a-185e-4872-9f61-00d98bf7c94a.md) · *ft*
+- [UK general election latest: YouGov poll gives Labour 212-seat majority](8a2ed154-7e22-409b-aed3-3d9da7ebd5bb.md) · *ft*
+- [UK general election latest: YouGov poll gives Labour 212-seat majority](a2017f03-44a5-4b52-aad3-eaafbc8ab0f9.md) · *ft*
+- [UK general election latest: YouGov poll gives Labour 212-seat majority](dff5db06-6d66-4df2-b5f8-81012264d5b9.md) · *ft*
 - [UK general election latest: YouGov poll gives Labour 212-seat majority](e015d716-d8c8-4b1a-8ee4-dc5b87b2dceb.md) · *ft*
+- [UK general election latest: YouGov poll gives Labour 212-seat majority](f0b5642f-e4f3-4234-bec0-d416202b8c62.md) · *ft*
 - [UK general election latest: YouGov poll gives Labour 212-seat majority](f5064b65-0940-4738-94cb-94c68f0411a8.md) · *ft*
+- [GSK signs €1.4bn mRNA vaccine deal with troubled biotech CureVac](9974696e-ab2c-497b-853a-ee81f949e356.md) · *ft*
 - [FTAV’s further reading](21001fb5-6f11-4ef2-be6d-463f87cf2fb0.md) · *alphaville*
+- [Tories warn of Labour landslide in final day of election campaigning](0c8187b3-aec4-43cd-a434-5c60833dddcd.md) · *ft*
 - [Regulatory wrangling on English and Welsh water will please no one](df1dec38-45c2-4a32-b41e-adace224d9a6.md) · *lex*
+- [‘Smuggled’ food and $64 peppers: Gaza’s grocery stores fight to survive](ff760bed-7dcf-46d8-9efe-b83d728ae673.md) · *ft*
 - [Beware shadow banks gobbling up more risk](17dade11-7600-4ce4-8cda-e770337cb29c.md) · *lex*
+- [Paul Collier: ‘In a healthy system, you learn from failure. Why doesn’t the Treasury?’](4afd0b33-e715-4723-9770-b09f4f1d8373.md) · *ft*
+- [Why more are making the great move north](03ff90b7-0e95-4547-a4b8-7b363cb6fa98.md) · *ft*
+- [Oil prices rally as peak driving season gets under way](67eafb4a-e4e8-442a-a52d-66af77a3baaf.md) · *markets*
 - [Purity — poetry and profanities characterise these brutal tales](fa8d5fa5-1e9f-467d-bc32-a4b7521176d7.md) · *ft*
 - [Sunny, Apple TV+ review — odd-couple dramedy where one half is a robot](cf8dc7fc-1676-4bbf-9eed-8533672505aa.md) · *ft*
+- [The lucrative business of cleaning up ‘forever chemicals’](3e4f7e6f-1d93-4c12-9b8e-38f8f59c1e9d.md) · *ft*
 - [EQT strikes £2.2bn deal for Irish video gaming group Keywords Studios](2e16c739-7414-471f-bccb-0b7e0293bc15.md) · *markets*
 - [A Beautiful Chinese Launderette](419db522-12e9-4237-9437-4d0d9b2f05e6.md) · *alphaville*
+- [Mean Girls, Savoy Theatre review — Tina Fey musical is plastic and a little bit fantastic](ec0b6a95-6c94-475b-8665-180a5a3a284a.md) · *ft*
+- [Insurers braced for losses as Hurricane Beryl breaks records](7aef9cd0-9ec4-4b35-9846-7188b84e0b2e.md) · *ft*
+- [Carlos Acosta’s Carmen wastes Laura Rodríguez’s dazzling footwork](18411251-4aa3-4408-9e81-229616ec61e3.md) · *ft*
+- [Un giorno di regno, Garsington Opera review — Verdi comic rarity gets worthwhile revival](0c89fec1-0d2c-4f63-9c5a-57a8b525cda1.md) · *ft*
+- [Germany vetoes sale of sensitive turbine unit to Chinese group](767d7b21-b6a8-47ac-9a38-819b06c8140f.md) · *ft*
 - [Kolanovic to leave JPMorgan after series of mistimed stock market calls](e7b4b034-b487-452b-b1f7-1c860454580a.md) · *equities*
+- [French election: FT experts answer your questions](164c45de-0cb9-4a27-ad84-916b2edc319f.md) · *ft*
+- [Jeff Bezos to offload $5bn of Amazon stock](f941d98e-5a85-454e-8435-e90a5211d22e.md) · *markets* (equities, technology)
 - [Potent overdose treatment boosts hopes of combating opioid crisis](2dd3abbc-e7e3-4178-8fc0-64094a225111.md) · *ft*
+- [Libraries should be at the heart of public life](9b5f3765-dc64-42ce-b8a2-e70fc909c5f8.md) · *ft*
+- [Jeffrey Katzenberg faces ire of Hollywood donors after Biden debate](a0659c78-1a13-4499-8beb-a41771bbd6f8.md) · *ft*
+- [Jihye Lee Orchestra: Infinite Connections album review — big-band sound with a Korean kick](e6f1daa1-cea5-4e7b-9c76-cab301d076b5.md) · *ft*
+- [Keeping teams calm in turbulent times](19fe78f1-15e1-4bbb-bd2c-72a1617fc174.md) · *ft*
+- [Keir Starmer rules out UK rejoining EU single market in his lifetime](6c12b7cc-d4bd-496d-be86-2584131b4d2f.md) · *ft*
 - [EQT can beat Aim market on a video gaming roll-up](c2ba29f4-026c-4f77-85f5-665447f29637.md) · *lex*
 - [Democratic governors back Joe Biden as crisis deepens](4ade7284-21ea-4535-915c-17abce46e12f.md) · *ft*
+- [Megan Thee Stallion is back on fighting form in new album Megan — review](16409e5d-eb7b-4a44-92d8-c4ba8919b577.md) · *ft*
+- [Meyerbeer’s Le Prophète album review — roller-skating opera gets rare recording](6eef10cf-47b7-4adb-aadf-f90994e24907.md) · *ft*
 - [Kenya’s fraught choices](e2ecc8db-a80c-4e0c-ba34-5e8338165de2.md) · *ft-view*
 - [Can the market fix climate change?](cf45a667-a280-4f45-8464-b4c18c6838a0.md) · *martin-wolf*
+- [Far right to fall short of majority in French parliament, poll says](a655a424-a91b-4796-a5e4-fd851a54bb40.md) · *ft*
 - [The Sun backs Labour as much of Fleet Street swings behind Starmer](1265479d-7706-4669-af6f-198f5f43be4d.md) · *ft*
 - [Conservatives set for historic UK election defeat, polls suggest](986b19e2-3f0a-41b4-8a5a-ff728cb3eb1f.md) · *ft*
+- [Conservative challenge to NYC fossil-fuel divestments thrown out by judge](b01bcf91-dce9-4d3c-a8e0-38b4aac81b91.md) · *markets*
 - [Transcript: Campaign catch-up — election-eve predictions and verdicts](ecca5fac-d3b2-4c36-b1dd-6b096bd1322e.md) · *ft*
+- [Federal Reserve officials wanted ‘greater confidence’ that US inflation was cooling](c06cc458-d866-4776-b676-703e3a2c43cb.md) · *ft*
+- [Boom in active bond ETFs could put total inflows on track for $1tn year](f5a9efdd-85b7-4ce4-a40e-882230e75022.md) · *markets*
+- [FirstFT: Democratic governors back Biden](55400675-d417-48ce-af3b-6b0d9f9e79a5.md) · *ft*
+- [McKinsey prevails in racketeering case brought by turnaround rival Jay Alix](f5dd47a2-f59e-4335-92f4-533db2adbe25.md) · *ft*
 - [FT Crossword: Number 17,779](a81fddc9-2d5c-42d1-915d-2054876436a6.md) · *ft*
+- [Saks owner nears $2.65bn deal for Neiman Marcus in luxury tie-up](49572efc-4cba-4944-974b-aa00063f783d.md) · *ft*

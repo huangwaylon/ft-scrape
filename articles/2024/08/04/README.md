@@ -1,5 +1,60 @@
 # 2024-08-04
 
-1 articles · [August 2024](../README.md)
+56 articles · [August 2024](../README.md)
 
+- [‘Gone are the days of taking a phone call in the open’: why office pods are everywhere](d34f4b8b-e48e-412f-ace4-65460b9e2fb9.md) · *ft*
+- [House museums #79: American poet Robinson Jeffers](756c3d1e-c7c6-408e-8c20-8ef4aa40dc96.md) · *ft*
+- [Legal AI could force a rethink of the billable hour](70697929-4b53-440e-b770-2135e31ae318.md) · *lex* (technology)
+- [Can the Rolls-Royce rally continue?](9ee9ba07-382a-4897-a7d7-7ec4207b256d.md) · *ft*
+- [Lobbyists offer political advisers ‘panic premium’ in tussle with new Labour MPs](7f0ae74c-53b2-4875-a194-b0d2324e2594.md) · *ft*
+- [Four places to get away from it all](3df28105-76e3-4b68-9042-48f4bcd2c283.md) · *ft*
+- [Factory or front line? Ukrainian businesses fight to retain workers](97b06dfd-c2b2-4523-90df-2f2c98f087ba.md) · *ft*
+- [Beware the march of the childless voter](5cbcaca2-ef1d-4a22-978a-c2900e11b34c.md) · *ft*
+- [Nigerian president calls for end to protests](c9acb873-adb3-40c9-aed2-aa5d57acf643.md) · *ft*
+- [A rollercoaster earnings season for tech stocks](d081cd8a-9744-400f-9250-f6e2819e374a.md) · *ft-view* (technology)
+- [Is the rotation into small-cap stocks over?](6f8cf9ce-9b39-47c4-a314-026829b23bf6.md) · *markets* (equities)
+- [Western governments step up calls for citizens to leave Lebanon](f3532b67-bed9-4b8f-aa7c-95621899e974.md) · *ft*
+- [What might a Harris foreign policy look like?](4165b807-ea2c-4877-89e5-80c5b90c41af.md) · *ft*
 - [US stocks finish sharply lower to close out global market rout](ef7198e5-44b4-47a0-86f5-a7bf9a34d76b.md) · *equities*
+- [Why are the far right rioting in England?](10e5356c-5bc7-463f-8401-e3fb314c9625.md) · *ft*
+- [Noah Lyles wins men’s 100-metre Olympic final by razor-thin margin](d4899a82-ad98-481b-b8a3-b7346a377c72.md) · *ft*
+- [FirstFT: Global stock sell-off intensifies after weak US jobs data](90e8d964-9d05-4e8f-a37a-ab0895827024.md) · *ft*
+- [Global stock market rout: As it happened](00a22218-f9f0-47ac-aaaa-4d79779ee29b.md) · *ft*
+- [Global stock market rout: As it happened](04b5be9a-8f25-4f74-9e7e-3e13ad792a97.md) · *ft*
+- [Global stock market rout: As it happened](0669ab00-2b1d-43c9-8e4b-08e5af749cf3.md) · *ft*
+- [Global stock market rout: As it happened](0ce1834b-4b95-4a82-961e-61944a556f78.md) · *ft*
+- [Global stock market rout: As it happened](1dee721a-cfea-457f-b475-e8e6c75bc087.md) · *ft*
+- [Global stock market rout: As it happened](1f22ebf0-f1a9-450e-a1e1-725f5baa81a3.md) · *ft*
+- [Global stock market rout: As it happened](3396f0bb-06e1-48e4-9bcd-7e624801b414.md) · *ft*
+- [Global stock market rout: As it happened](3ac6e641-f6e0-48df-8717-4dbdf1a4e68d.md) · *ft*
+- [Global stock market rout: As it happened](3bbaf610-fe5d-42a2-9689-10b74ed70d8b.md) · *ft*
+- [Global stock market rout: As it happened](3daede5b-29e5-47ab-aae0-54a0713e6a97.md) · *ft*
+- [Global stock market rout: As it happened](42b551e3-787a-468f-8363-a4f65b8d0929.md) · *ft*
+- [Global stock market rout: As it happened](463f8122-8420-4cef-ac62-0f0123bff7bc.md) · *ft*
+- [Global stock market rout: As it happened](480a2210-8003-4a11-94b0-414c2c5ae11e.md) · *ft*
+- [Global stock market rout: As it happened](4aec501d-3b89-4831-9ea8-2c474a089745.md) · *ft*
+- [Global stock market rout: As it happened](551e1c25-d9d5-47fd-a573-5722fe8f9167.md) · *ft*
+- [Global stock market rout: As it happened](613c83c1-f26e-4ca7-9e9f-b0c655a90816.md) · *ft*
+- [Global stock market rout: As it happened](75297716-683f-431c-ae26-2ceeb96ceca6.md) · *ft*
+- [Global stock market rout: As it happened](75c3ce72-374d-428e-8ec9-97f3fd951cdb.md) · *ft*
+- [Global stock market rout: As it happened](7a76c89d-77d4-4e9c-a022-ff5e7efa9f3f.md) · *ft*
+- [Global stock market rout: As it happened](88bd2eaa-5e57-44b7-93df-a5127ebe7fda.md) · *ft*
+- [Global stock market rout: As it happened](8978a02d-0e60-4785-a568-e61134dd3668.md) · *ft*
+- [Global stock market rout: As it happened](8e4fd4af-5966-4dd9-8503-a7534ebc7ad9.md) · *ft*
+- [Global stock market rout: As it happened](a180c986-4131-44a7-a82b-b20f230b1561.md) · *ft*
+- [Global stock market rout: As it happened](a48b3cde-3f36-42ba-9bd9-284409a6a76b.md) · *ft*
+- [Global stock market rout: As it happened](a90b6043-2ca3-42a8-8226-c16dc05efa76.md) · *ft*
+- [Global stock market rout: As it happened](ae1c0f62-6b1e-4dd3-8ae4-d1f631a17573.md) · *ft*
+- [Global stock market rout: As it happened](b14cdeaa-5c58-4172-9c6b-251cf6dfeeb8.md) · *ft*
+- [Global stock market rout: As it happened](b1e7fa26-62e3-4448-b435-11b048891ea6.md) · *ft*
+- [Global stock market rout: As it happened](b5b4588d-e07b-4bdd-9f08-56702f19c50a.md) · *ft*
+- [Global stock market rout: As it happened](cc41c902-6ab6-4ab6-aade-15adaafe23c6.md) · *ft*
+- [Global stock market rout: As it happened](d32f8cbe-39f5-4b4c-80cb-2ef9adf7bae5.md) · *ft*
+- [Global stock market rout: As it happened](d7404d48-d27a-4cbf-9a00-ceb32c95cde1.md) · *ft*
+- [Global stock market rout: As it happened](daa74d5e-0852-4746-bcf9-7b484db38e19.md) · *ft*
+- [Global stock market rout: As it happened](dde5d10c-272c-413f-adf9-9e5861b28fc9.md) · *ft*
+- [Global stock market rout: As it happened](e2915598-058f-41c2-a4d4-186ecf3addea.md) · *ft*
+- [Global stock market rout: As it happened](f6131b8a-8d41-443f-b8ab-673d6fc5dacc.md) · *ft*
+- [Global stock market rout: As it happened](fd3f1fbd-0bc9-448d-b322-0d4b014cbef6.md) · *ft*
+- [UK chancellor to court investors in New York visit](372b7f0b-8199-4bd7-aa73-c1eb4c96318d.md) · *ft*
+- [FT Crossword: Number 17,806](13c5187e-cc34-4178-9a0d-cfed5760b19b.md) · *ft*

@@ -1,12 +1,13 @@
 # 2025-03-18
 
-17 articles · [March 2025](../README.md)
+18 articles · [March 2025](../README.md)
 
 - [Short sellers make $16bn profit from Tesla’s share price plunge](2f48ad1b-627d-4ab0-8358-fb45e642a9fe.md) · *equities*
 - [Gold investors chase the carat, ignore the stick](aee54136-b145-44dd-af3e-d4c1fc486122.md) · *lex*
 - [FTAV’s further reading](97d360ef-9bfd-487a-9057-dda69f9737f5.md) · *alphaville*
 - [Small-cap stocks are not signalling recession](9c543468-1ff6-41d2-ab09-a81111df2501.md) · *unhedged*
 - [Investors slash US equity holdings by most ever, BofA survey shows](e0b8fcfe-77a9-456d-bb6a-d2b8b489577d.md) · *equities*
+- [FT ranking: High-Growth Companies Asia-Pacific 2025](84152d38-923b-487f-9e88-8a3925217400.md) · *markets* (equities, technology)
 - [FT ranking: High-Growth Companies Asia-Pacific 2025](98982fa6-e6cc-4e3d-85b6-fce9adc50252.md) · *equities*
 - [Is credit cruising for a bruising?](823183c2-066b-48ad-8dc0-57537ba50e64.md) · *alphaville*
 - [Just some slides from today’s BoA fund manager survey](d43b2929-74b4-4121-9c58-1eba5be321bc.md) · *alphaville*

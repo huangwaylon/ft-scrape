@@ -1,6 +1,6 @@
 # 2024-05-29
 
-188 articles · [May 2024](../README.md)
+196 articles · [May 2024](../README.md)
 
 - [Letter: HMRC must change way taxpayers use its service](6bf0fcac-5fd1-4019-83d6-3aaa058c37da.md) · *ft*
 - [Letter: When CEO graduate visa warnings ring hollow](541f888d-3e36-455b-b25c-56e146b724b2.md) · *ft*
@@ -151,17 +151,25 @@
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](43b058bf-3953-42b0-a9b4-72d405f3f921.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](4e865849-44ee-4539-9f44-afd0268dc24f.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](5035738a-1db1-4843-a54e-302ca0f105f7.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](51d7cda6-0ced-48f9-af47-7654352c2dca.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](524c28d1-39c2-4502-a6fd-b5a2a90be771.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](574d1e32-b4a4-4dff-91a6-41a3010d1684.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](58abb9ce-ea45-4d24-8ce2-0471820f88c2.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](5fca6061-737b-49bb-b9d1-c6a834ff3a7e.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](65f66d5b-0a39-4159-86ba-a3e98f6b67a1.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](6baea726-fefa-45df-97a9-e6dd32ee706f.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](6caadc2b-d5b6-4bbd-b564-b18c681d9e03.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](6cead7c6-985f-4833-80e3-84618d89aa5b.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](6ec5574b-4c55-460c-9063-9abbb412a779.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](6f120ecb-1f2e-4a6a-a3f8-f6bd234e1adc.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](7064c4b8-31f0-4b39-8a14-e6ac80884fb0.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](7196dd91-607a-4b62-b11c-44f183730fba.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](767cee04-e02c-40ba-ab26-9df3356809b7.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](7c371106-45d9-4895-aa5b-6d277cc00b91.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](8660ebc2-d4be-4893-8da4-f6f2f2bb8720.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](8b8e5b00-6fa9-49f4-ba33-9ae6d84235c8.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](92c011ec-9fa0-413c-b42d-d2cce6314c78.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](9383110e-c3f2-4338-952d-1ac293e58783.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](9976cd61-eb69-4b2c-a933-4a997a3fd35a.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](9f34d6b5-28a0-4f5c-9610-149fabe9bfc3.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](af7e4283-3813-4cb8-b947-4b32c83130c9.md) · *ft*

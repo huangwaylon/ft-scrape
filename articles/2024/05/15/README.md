@@ -1,6 +1,6 @@
 # 2024-05-15
 
-167 articles · [May 2024](../README.md)
+169 articles · [May 2024](../README.md)
 
 - [Letter: Biofuels are good, but green hydrogen is better](3f05e3a0-ec81-4af2-820b-dbee7154d091.md) · *ft*
 - [Letter: Not for universities to take moral or political positions](b69a123b-c157-444e-8054-3934fc53d693.md) · *ft*
@@ -11,6 +11,7 @@
 - [Letter: Remember America’s role in fixing EU gas problem](7d099db3-8361-444c-bf23-a2c7a1a6446c.md) · *ft*
 - [Letter: China’s Latin America stance threatens no one](30ed9cda-cf8c-4fb8-a44f-1e6496d2296a.md) · *ft*
 - [Letter: Central and eastern Europe struggle to achieve convergence](0cd468e1-d458-41a0-84db-96aba48bc9e9.md) · *ft*
+- [Vanguard chooses former BlackRock executive Salim Ramji as CEO](f7c7cfd8-c344-449e-b8fc-32e472bd532e.md) · *markets*
 - [Transcript: How to slow down but achieve more, with Cal Newport](10d2c1b9-92ca-4545-ae19-ec89cb5e9cd8.md) · *ft*
 - [China’s SMIC warns of fiercer price war for less advanced chips](935f2102-60a9-40cd-89e1-dedabafe6191.md) · *technology*
 - [Vietnam pledges more energy supply as chip race heats up](01bd70f7-0821-4719-9b0a-8f11f3466135.md) · *technology*
@@ -116,6 +117,7 @@
 - [Israel’s defence minister lambasts Benjamin Netanyahu over lack of postwar plan](a0d35f2b-dd48-44ff-a2fc-868a49ff068a.md) · *ft*
 - [Ministers split over aid for Titanic shipbuilder Harland & Wolff](eb6aec9c-a8e1-43a0-b289-4e7413ea5ddc.md) · *ft*
 - [Libor convictions reviewed by UK fraud agency in wake of disclosure problems](ac3f79e2-a8e6-4240-8ba2-a2dd0c5a22ff.md) · *markets*
+- [UK migration policy risks undermining university sector, business warns](df8edc01-2baa-473b-9d8f-b1185e0957fb.md) · *ft*
 - [Microsoft’s emissions jump almost 30% as it races to meet AI demand](61bd45d9-2c0f-479a-8b24-605d5e72f1ab.md) · *technology*
 - [FirstFT: Investors pull money from Starwood $10bn property fund](4e2ae6a2-ecd7-4781-8e07-3004c4c680f6.md) · *ft*
 - [The Girl with the Needle — Scandi-noir fairytale lavishes on the gloom](3f26aa23-b2f9-443b-a094-1899d606f0b2.md) · *ft*

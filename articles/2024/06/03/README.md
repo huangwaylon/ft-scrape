@@ -1,6 +1,6 @@
 # 2024-06-03
 
-196 articles · [June 2024](../README.md)
+211 articles · [June 2024](../README.md)
 
 - [Correction: West Street Loan Part­ners V](f7d39949-c57b-4378-9aa0-8be2433611ef.md) · *ft*
 - [Letter: Forget fees, a donation can finesse Labour’s VAT plan](c3127aa7-53be-40c5-8793-921e27d58b7a.md) · *ft*
@@ -48,6 +48,7 @@
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](a7260a4a-9c7b-4abe-af7b-64086859c600.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](cfae6e23-9f20-4bc5-afb5-8d982bfa9d4e.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](d8b82cdf-8005-40b2-9b4e-2a0853d5db76.md) · *ft*
+- [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](e417d0d7-adfa-491c-9a8b-b9d2a6cb67b2.md) · *ft*
 - [News updates from June 3: Netanyahu coalition slides into infighting; Ruling party’s Claudia Sheinbaum wins Mexico presidency by landslide](e65b8237-bd21-4d84-aec9-dd60d0da882a.md) · *ft*
 - [Investors revive enthusiasm for European tech start-ups](ad922bba-78c1-4310-847a-49f344a5ee7f.md) · *technology*
 - [US students face recruitment challenges after Gaza protests](80e87a45-2937-4c04-8a8c-b5528931dd88.md) · *ft*
@@ -59,17 +60,21 @@
 - [Why we love women’s basketball](a2351073-776a-4978-8716-46f890ec6549.md) · *ft*
 - [Electoral Dysfunction podcast review — female politicos get a voice as UK election nears](3e5b093a-235b-480f-9315-3dfb94738743.md) · *ft*
 - [More than 29,000 Covid fines issued in England and Wales](2d17bf50-40b4-416e-bf5e-f5be59608c4a.md) · *ft*
+- [How healthcare spending leaves US job market vulnerable to a Trump victory](db8999cb-166d-4596-911f-b137ae88fb73.md) · *ft*
 - [The challenges of upskilling for marginalised workers](0368c7f6-278b-488d-b502-51301004b211.md) · *technology*
+- [Ireland moves closer to relaxing ETF transparency rules, lawyers say](f779c015-6f5d-4cd9-9e03-ab67ed7d5585.md) · *markets*
 - [Nine Sols game review — ‘taopunk’ twist on classic 2D action-platformer](39fc8bf3-b981-4ef9-b52b-bb0b4c2a479b.md) · *ft*
 - [The many-sided crisis in consulting](84ef55da-d53f-4057-9d39-69d99323ac9b.md) · *ft*
 - [Call for entries: Europe’s Leading Start-Up Hubs 2025](1ca4f7c6-746f-4758-baa8-26442e3a473b.md) · *ft*
 - [Fresh calls for action on IHT breaks after 68 estates shelter £1.8bn in assets](637c1151-04c5-49d6-9d76-ed1f8cdf9435.md) · *markets* (equities)
 - [Blackstone sweetens Hipgnosis offer as part of revised bid for music rights owner](a36e4867-c82a-487a-ac3a-dfbbefe78f43.md) · *ft*
 - [Harley-Davidson sues Next over alleged trademark infringement](97e7cf64-3a21-4ad7-968a-8761cb045e50.md) · *ft*
+- [Will AI revolutionise education for the better?](dd777c4e-31da-47bc-8241-91d39fe8020c.md) · *technology*
 - [Tech and generational changes increase urgency of upskilling](c8d27903-119b-4456-9694-8781fd6fe46f.md) · *technology*
 - [Argentina’s Milei turns to an ‘anti-Milei’ to save his project](f6d55896-c923-4cf2-8d8f-10f36e6144ae.md) · *ft*
 - [Transcript: Are we getting inflation right?](f1ecfb6f-cab5-444a-90f2-f99b67073f3f.md) · *ft*
 - [Transcript: Russia-China pipeline deal stalls](ee1fc0d4-ddc2-4197-8967-83fc8a8fee7e.md) · *ft*
+- [What are organisations doing to ensure staff have the right skills?](e5ae76db-9f71-4b0f-92eb-7c250949a63d.md) · *technology*
 - [Fed official says interest rates should stay on hold for ‘extended’ time](cbb9b949-1262-4d72-9ee7-6035c3e022d2.md) · *ft*
 - [Is the London market regaining its fundraising mojo?](e5bd53c8-90cf-4653-82ed-067daf8d946d.md) · *equities*
 - [Hell yes, sign Labour’s business letter](17aaa01f-3db3-43c7-ab8d-aaeb23545fdb.md) · *ft*
@@ -79,7 +84,10 @@
 - [Cool kit for outdoor dining](4dd53f15-06d9-46c9-8e7a-896b9cd2f7c1.md) · *technology*
 - [Case study: joining up skills and health support in Wales](97d632ed-7f81-4a4e-b6a2-54e0543049e6.md) · *ft*
 - [My perfect Melbourne weekend, by National Gallery of Victoria director Tony Ellwood](94b7a557-9ac3-482a-b5bc-69d08cf905d8.md) · *ft*
+- [Chinese businesses target Vietnam and Mexico as trade tensions with US rise](ede919f5-0d3e-43e5-8ef9-407a17551bb9.md) · *ft*
+- [From the Pleistocene to steampunk — the pick of new science fiction](e90467be-5711-41f7-8b5c-ffa8f20ebb70.md) · *ft*
 - [Process for UK government contracts erodes ‘transparency’, warn experts](9b08f89e-7d37-4ed7-b66a-fdc1687740e2.md) · *ft*
+- [The transformative potential of computerised brain implants](f4cd1130-6adc-4dbd-b74b-9813ae008166.md) · *technology*
 - [Are we getting inflation right? With Neel Kashkari](fb76f4c1-45df-4a9d-8ab2-60c20098da72.md) · *ft*
 - [Why the EU and Japan are uniting against Chinese competition](d4a52137-8e86-444b-a316-317ea170c65e.md) · *ft*
 - [Asset Management: The Baillie Gifford boycott](b8740b5d-c777-4516-8f82-0f04618db4cc.md) · *ft*
@@ -104,10 +112,14 @@
 - [Day 12 of the UK electoral campaign: as it happened](a790c526-0bb1-4d90-a157-b38e7d56263c.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](ad076cec-4115-4295-8c61-1c08cecac6c9.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](b01afab5-0962-42c4-9227-8813ceefedbc.md) · *ft*
+- [Day 12 of the UK electoral campaign: as it happened](c038ee0b-7571-4abe-a24c-cdb6f0a4b975.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](c92a1e85-aa1a-4920-835d-6ce72860e6b7.md) · *ft*
+- [Day 12 of the UK electoral campaign: as it happened](d12ab737-db76-4eaf-9702-8fd8836a53e6.md) · *ft*
+- [Day 12 of the UK electoral campaign: as it happened](d144db48-9a2a-4a19-87e4-93ed2b82bec7.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](d5c74a47-e1e0-40e7-92d0-5cbb310c2d0b.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](d8aa0366-0215-46a8-9fb4-fc333b8291cb.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](e2c7abd5-2897-488c-90ca-7c81f6e01ab7.md) · *ft*
+- [Day 12 of the UK electoral campaign: as it happened](e3b3717e-7111-4b3a-ae8f-8604869b1ca4.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](e6276c1b-c867-4bb5-9000-7dfcb7344563.md) · *ft*
 - [Australia orders Chinese-linked funds to sell rare-earth stakes in ‘national interest’](55cdd514-05c3-41ae-9bca-4f97affa3804.md) · *markets*
 - [La Niña switch expected to fuel extreme weather later this year](4e7359f0-f9bc-4830-bc2f-72955cdef6d7.md) · *ft*
@@ -123,6 +135,7 @@
 - [Who will de-risk US farming’s green tech breakthrough?](f1565ad4-b049-4311-8680-e437b47b98ce.md) · *ft*
 - [Former Melrose executives take major share of £180mn bonus pot](85cfb5ee-f1c6-446c-820e-897488145387.md) · *ft*
 - [Russia’s nuclear threats are losing their power](cd915be3-f065-4513-a549-0fcd03fabddd.md) · *ft*
+- [St Vincent is a commanding and multifaceted presence at the Royal Albert Hall — review](fd56eb73-0cc8-457b-9753-73c696913a16.md) · *ft*
 - [An enchanting night with Myra Melford’s Splash Trio — review](3a088170-0805-4edb-96ac-b20bddd90ee5.md) · *ft*
 - [European gas price jumps 13% after Norwegian outage](0f4efc5c-639f-466a-b1f5-b188040313ca.md) · *markets*
 - [Beijing returns fire against Washington and Brussels](529bb768-6b82-4579-b8ce-f2ca7131d903.md) · *ft*
@@ -136,6 +149,7 @@
 - [Trump’s conviction and the end of American exceptionalism](b24e8f13-7257-4b8c-becf-d5fcba480854.md) · *ft*
 - [Britain’s muddle-along economic model](6b752a4c-c325-4905-9576-046ecfb40716.md) · *ft-view*
 - [Turkish inflation hits 75% but minister says worst is over](74cddf36-36fa-4df9-b720-7b3cafd5e82b.md) · *ft*
+- [Bill Ackman sells 10% stake in Pershing Square for $1.05bn](cd108c48-8c6b-40bc-bde6-3c7e07444b39.md) · *markets*
 - [World Athletics unveils plan for new competition with record $10mn prize pot](c1e785bb-7552-48c0-b1cb-a1d07a88bc37.md) · *ft*
 - [GSK’s old foe, uncertainty, comes back to haunt it](69f3dbd9-8b03-4afc-b335-46626b838ac7.md) · *lex*
 - [M&S chief awarded £4.7mn pay package amid retailer’s turnaround](20185cd5-c1de-46b0-b3dd-ac51260ae38f.md) · *ft*
@@ -155,6 +169,7 @@
 - [Tories promise to introduce an annual cap on migration](61021729-4c9d-4979-ae69-65c4e725540d.md) · *ft*
 - [FirstFT: Biden to unveil tighter border restrictions](71f2709e-b7b7-4585-8f0c-cda858123a66.md) · *ft*
 - [Standard Chartered’s Iran transactions subject of new whistleblower claims](419cb7fa-1959-41fd-ab6c-82640ad45ec7.md) · *ft*
+- [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](02b3320b-283f-4913-948c-e1015d0fd614.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](178ab74c-7bf5-47ff-a4ba-53c350f76299.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](2cd15386-abbe-4bed-819b-fdbb933d3d84.md) · *ft*
 - [News updates from June 4: Modi set to lose majority; Biden tightens US immigration rules](354d0c5c-eecf-4ad3-acac-573856d5197c.md) · *ft*

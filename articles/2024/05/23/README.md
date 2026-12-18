@@ -1,6 +1,6 @@
 # 2024-05-23
 
-203 articles · [May 2024](../README.md)
+215 articles · [May 2024](../README.md)
 
 - [Letter: Casement’s treason trial wasn’t a punctuation issue](abdb8575-eae3-432a-bc3a-ad7126ef521d.md) · *ft*
 - [Letter: A democratic measure of household income growth](6082cbb4-6857-4dc4-9d3e-f5e67e48526d.md) · *ft*
@@ -12,6 +12,7 @@
 - [Letter: University cash cow puts academic standards at risk](5d7f5454-ecd6-4293-9450-d42cfc5f525f.md) · *ft*
 - [Letter: Tory defeat will be result of ‘One Nation fainthearts’](c3bc8671-bab7-48a6-8e1a-1a7a23f2ef47.md) · *ft*
 - [Letter: Biden is overdue a ‘go low’ counteroffensive](dd7e7f1f-cdc9-4a6f-8716-8a262cda348d.md) · *ft*
+- [Rishi Sunak calls UK general election for July 4](256881ac-fe1a-4f60-97e4-e20a931e1cc6.md) · *ft*
 - [US says it is ‘time to break up’ Ticketmaster parent Live Nation](a7268111-bd94-46d4-a499-b6f3e49092e8.md) · *markets*
 - [US ‘feel good’ factor on Kenya’s William Ruto only goes so far](a8460c2d-9a4a-47f5-b6c8-a41dfcd3634e.md) · *ft*
 - [Sunak’s early election gamble](10729aaf-057e-40a2-b652-635a73a4f99f.md) · *ft*
@@ -61,12 +62,16 @@
 - [UK election updates from May 23: Nigel Farage decides not to stand](2426eaa8-921d-4b56-aa97-d380ac42bd8b.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](2945c2a0-bdfe-469f-9ea7-bcbc9de78d58.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](29ac8ee2-1827-4a39-9491-ac0ad3538dc8.md) · *ft*
+- [UK election updates from May 23: Nigel Farage decides not to stand](2b40898c-8fe2-4ebe-9111-35d6583bc89b.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](2e87e616-f0c8-4a80-958d-7e9a46c53e6b.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](2eb7f039-8e97-458c-ab5f-7bcd7765d19d.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](2f1211ff-4fc5-49c2-82bd-7262c1e24350.md) · *ft*
+- [UK election updates from May 23: Nigel Farage decides not to stand](3092d25d-624b-4470-b01a-a4a9d68142f3.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](347a5a77-54f5-405e-b7a8-3900eecc8f9f.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](438cc0ea-2a1f-403d-ab9f-fad4f98c92b8.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](485bd538-e1c1-4d9a-adff-c698d5dfde7f.md) · *ft*
+- [UK election updates from May 23: Nigel Farage decides not to stand](49f07e21-882b-4271-bff7-7f9f586e5951.md) · *ft*
+- [UK election updates from May 23: Nigel Farage decides not to stand](53918465-e101-48ec-bb17-51b58def4a24.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](53bebb27-49b9-43b0-a2c4-47ca462f864b.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](5de04be9-488d-49ce-b73b-1efdd409f3db.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](6129da9e-0b34-487d-a885-68e0a201a97b.md) · *ft*
@@ -96,14 +101,17 @@
 - [UK election updates from May 23: Nigel Farage decides not to stand](f1a0d27f-60d3-4986-8feb-4451853e00de.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](f3e42339-f42c-459f-ad86-2a89128ebf15.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](f5a69cfc-38b9-446f-8e5a-841d9afacce7.md) · *ft*
+- [UK election updates from May 23: Nigel Farage decides not to stand](fcdc33cd-35b6-4adb-bcf7-7c966ac88dc5.md) · *ft*
 - [London office developer GPE ‘calls the bottom’ with £350mn war chest](afabd1ad-bc27-4756-83d7-f4b1a47ffcc7.md) · *ft*
 - [National Grid plans £7bn capital raise to strengthen electricity network](331053b5-3f10-4e35-8aab-7ef7202202d8.md) · *ft*
+- [UK competition regulator launches vet sector probe](5ce86e2c-9f95-4e45-99a7-0fa825828e79.md) · *ft*
 - [Tesla’s latest shift and Thailand’s potential power problems](fc361d7c-f9a2-483d-a590-d03d995dddbb.md) · *technology*
 - [Oaktree’s Inter Milan takeover shows risks of private debt in sport](b2beadc0-95d5-47ce-a34e-7c65f1bb491d.md) · *markets* (lex)
 - [Tale of campaign contrasts as UK parties step out on day one](77acf455-8421-4dd9-a054-dff61d29a41d.md) · *ft*
 - [Activist investor calls for Rio Tinto to abandon primary London listing](1deb8565-faab-469d-a8e7-81021fed00d0.md) · *equities*
 - [Sunak suffers series of setbacks on first day of UK election campaign](35b21a4e-664d-4820-a6b4-439b82013272.md) · *ft*
 - [Joe Biden to upgrade Kenyan ties to counter Russian and Chinese sway in Africa](b8ddf201-bb83-4155-a69e-109dc5470a11.md) · *ft*
+- [Janet Yellen warns Israel not to cancel waiver for Palestinian banks](409f49a5-7c3f-4768-992b-30606d72ae16.md) · *ft*
 - [Nationwide chief defends Virgin Money deal against member protests](2c5b6adb-168d-42dc-b3cd-a087f0739d01.md) · *ft*
 - [Net migration to UK falls 10% to 685,000](67cfd5c4-e79f-4f48-9226-dc592aa6aa74.md) · *ft*
 - [Nigel Farage will not stand as Reform candidate in UK general election](e0724831-23e4-4c58-805c-59f2403c929a.md) · *ft*
@@ -113,12 +121,14 @@
 - [Why I’ve hung up my wellies and given up the country cottage](0119d33a-5165-4c18-93d2-978611b70a25.md) · *ft*
 - [America must face reality and prioritise China over Europe](b423aa65-b9cb-4ba5-9c7d-f67dc289a18f.md) · *ft*
 - [This Strange Eventful History — Claire Messud’s magnificent, multi-layered saga](baf0f506-ba1b-48d9-89d9-0bd1167cabf4.md) · *ft*
+- [The trade dispute dividing the US solar sector](53953041-e839-479f-83ad-4384765f9916.md) · *ft*
 - [Segantii to return capital amid Hong Kong insider dealing probe](6f0a407b-d3dc-4910-93d4-6f6624acf681.md) · *ft*
 - [A sell-side guide to the economically inconsequential UK election](bf9fcc9c-6b19-40fc-9929-0176681062cd.md) · *alphaville*
 - [Slow film review — a tender dancefloor romance from Lithuania](c11e9de1-11b4-4aea-839b-65fb066634bb.md) · *ft*
 - [In Flames film review — a horror story rooted in everyday reality](b0bc9999-a23c-40bd-80b1-d060b1589dfe.md) · *ft*
 - [Hit Man film review — larky charmer about a professor turned pretend assassin](16c2057a-7970-4236-8032-5023ee63bd22.md) · *ft*
 - [Furiosa: A Mad Max Saga film review — Anya Taylor-Joy delights in thrilling prequel](fc29acc1-7bd7-4c7a-837e-b74a9d480b68.md) · *ft*
+- [Jamie Dimon admits to ‘tough’ going for JPMorgan in China](25d17ea1-17e8-4f6a-9da4-9f726970d4e4.md) · *ft*
 - [Scarlett Johansson is right: AI companies must be more transparent](46c13d5a-84db-41b3-afc0-4ea8f1cc4434.md) · *technology*
 - [Russia targets Ukraine’s Kharkiv region in deadly missile attacks](1f422495-848a-4dbb-aa0f-29586f6fe4b8.md) · *ft*
 - [Hargreaves Lansdown could benefit from a spell of private ownership](182eac3f-2ee1-45d6-9866-27c35fb1de98.md) · *lex*
@@ -144,6 +154,7 @@
 - [‘WhaT doeS tHe ElecTIoN meaN for the FTSE?’](1d2dee45-4107-4773-a332-0219bb20b4d1.md) · *alphaville*
 - [How to cook a perfect ratatouille](2affc119-ca3c-4da4-b1f5-1d607b96a6d3.md) · *ft*
 - [Labour can blast Tory chaos but it needs a plan too, not least on universities](35810106-8450-41e8-8d4a-b01f65dc25c1.md) · *ft*
+- [Ebrahim Raisi buried after days of mourning for Iranian president](61c343e7-5ce2-4719-9d99-526ce5c4a7be.md) · *ft*
 - [Mexico’s next leader faces gaping budget hole](6b0450a0-29aa-4388-8931-d3d9486970d4.md) · *ft*
 - [Can the AI boom stop the tech exodus from San Francisco?](6fd65559-f6f2-42bb-bf12-ac9cd35291ba.md) · *technology*
 - [Forget macro and micro, it’s mesoeconomics that matters](79cf81af-5073-4c73-938b-93e8ac08c74d.md) · *gillian-tett*
@@ -160,6 +171,7 @@
 - [Tunisia cracks down on dissent ahead of vote](40ad4072-33e5-42eb-ba9c-d7cd13420d55.md) · *ft*
 - [Democrats open probe into Trump ‘policies-for-money’ deal with oil chiefs](3afb0f07-aade-40a9-8582-5d4ea811135b.md) · *markets*
 - [Argentina’s peso plunges in warning light for Milei](401a85e5-e144-496d-b329-ab9d2eabaecd.md) · *markets*
+- [Where’s the commercial property meltdown?](306e4a9f-64c2-48e7-be3a-b4c399aab05b.md) · *ft*
 - [Mike Lynch tells US jury Autonomy ‘wasn’t perfect’ but denies fraud](93d9482f-6d01-47f7-b81b-483c48d52164.md) · *technology*
 - [Starwood Capital limits redemptions in struggling $10bn property fund](2b375114-049e-49f4-814a-2abce846f99d.md) · *markets*
 - [Probe finds no ‘error’ in hiring Sullivan & Cromwell for FTX bankruptcy](e786aae9-0def-466d-b92d-5cd2dd2b3c67.md) · *ft*

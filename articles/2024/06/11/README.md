@@ -1,27 +1,37 @@
 # 2024-06-11
 
-144 articles · [June 2024](../README.md)
+202 articles · [June 2024](../README.md)
 
 - [Far right make big gains in European elections](676de070-f397-4a47-a433-601df124aee6.md) · *ft*
+- [The Indonesian tycoon and political fixer at heart of Prabowo presidency](6e3070e5-62bb-4e45-b170-d85d97065aad.md) · *ft*
+- [Correction: smartphone sales](94c2f044-ddf0-43a7-add9-af5137781b0c.md) · *ft*
 - [Letter: Bold idea for stable Labour](3bc36800-76cd-4bed-8259-ad3534b90f5d.md) · *ft*
 - [Letter: Unlike pop music, Moz­art never goes out of style](59e1486e-830f-4320-9878-29b027cdf93f.md) · *ft*
+- [Letter: Rein­surers seek to get wind of volat­ile weather](d7573c1c-5661-4217-8524-afe01f22379a.md) · *ft*
 - [Letter: Tar­get­ing bank ‘sub­sidy’ would be an addi­tional tax](960fbdce-8085-4f36-902a-62522f734023.md) · *ft*
 - [Letter: Skills short­age puts Bri­tain’s poten­tial at risk](b4783b9c-d93f-4db1-94cd-422cd6bf9651.md) · *ft*
 - [Mexico’s president-elect vows to press ahead with controversial judicial overhaul](b503f088-cba3-4bc6-ad7e-9b58c22b8813.md) · *ft*
 - [Oil and gas jobs dominate Scotland’s election battle](60a77aff-82cb-42fc-be4b-c3ae3911514a.md) · *markets*
 - [California looks to seize profits from Big Oil in climate change lawsuit](1f742dca-66ea-4eb0-ba6c-36ddb90f60ba.md) · *markets*
+- [Graduate jobseekers navigate AI effect on gender equality](f62d184d-cd19-46bf-9627-ebe0bb792a35.md) · *technology*
 - [‘How I got here’: Southbank Centre’s Elaine Bedell on her career path](405c1b7c-26a6-43c9-85e6-aa0ccfcfbab1.md) · *ft*
 - [My son, my working mother and childcare](9fa8ebcb-040f-4493-97c1-c21cafff1d9f.md) · *ft*
 - [Why cross-company mentoring allows freer discussion](13d21a73-f514-441d-baaa-17aefe9c02f9.md) · *ft*
 - [Tina McKenzie: on a mission to make ‘a real difference’ in Northern Ireland](2e331e55-00a1-4da5-905c-6d7189360f66.md) · *ft*
+- [Female leaders face built-in career blocks from the start](0caa9038-9750-4e87-b845-48b0f3ee8502.md) · *ft*
+- [The US budget is like an aggressive leveraged finance deal](31c4e593-070c-4448-a68b-9dff44686356.md) · *ft*
 - [US equities account for half of hefty global ETF flows in May](bbfb909f-5209-4cb2-9bbc-3db58f5bc2cf.md) · *markets* (equities)
 - [US Fed will cut interest rates just once this year, say economists](644336f8-4b89-4c2f-8cc2-e1efead03824.md) · *ft*
 - [Frontier emerging markets lure investors back with high yields](47cd6c6e-e9aa-41af-abc3-5a7dd44d0be2.md) · *markets*
+- [Data leak at SoftBank joint venture sparks blame game between Japan and South Korea](b4f31495-d391-4265-bc2a-3129cccbf96f.md) · *technology*
 - [Private equity groups poised to own one in three top US accounting firms](965e49a3-3ea7-46f2-9b74-e822788dcf72.md) · *markets*
+- [Right to Buy scheme must be scrapped to ease UK social housing crisis, says JLL](e2381716-4c7a-4d64-9beb-31dd8b5c5255.md) · *ft*
 - [Three female founders’ plans for addressing water challenges](2e9e6a02-fd5a-49f7-9725-4b6dec745024.md) · *ft*
+- [Whistl boss warns Daniel Křetínský of its £600mn Royal Mail legal claim](11bf8c04-79c5-4c43-bb75-dc3505d36f65.md) · *ft*
 - [All the cool kids are playing golf. Are you up to par?](be5b31e6-f74b-40fe-962d-ca62320c9ecc.md) · *ft*
 - [Truss legacy weighs on Tory economic standing, poll shows](8c1a50e2-3aec-4544-b724-7e90040e764c.md) · *ft*
 - [Life is getting tougher for private credit funds](9ecaf5ab-65a7-4966-8225-dcaeb971241e.md) · *lex*
+- [In a year of elections, European bonds still seem a safer bet than US debt](d32d6ee3-808f-427d-86ad-bff1b991c72e.md) · *markets*
 - [Because the night: an illuminating walk through Rome after dark](319d5e1a-fe91-4e62-baf2-9c84172cae69.md) · *ft*
 - [Transcript: Can Apple catch up in the AI race?](c379e056-e734-4c8d-ad4f-7c59b3382b12.md) · *ft*
 - [Presumed Innocent TV review — Jake Gyllenhaal goes darker in legal thriller](7282288a-c30b-4dd7-9cd5-51303def9fe1.md) · *ft*
@@ -30,12 +40,14 @@
 - [Why Emmanuel Macron went all in against Marine Le Pen](47e03216-61df-440b-97d6-45d50236b3b5.md) · *ft*
 - [PFI contract disputes risk disrupting schools and hospitals, warns Labour peer](d94ff449-e81a-4585-a2bb-dc8618b9bfa4.md) · *ft*
 - [Kirkland & Ellis faces off against racketeering lawsuit](c4241667-fd9c-453b-8c38-3b47e1045b76.md) · *ft*
+- [Could a Labour government break Britain’s planning deadlock?](e9d25dbd-acea-4e45-8ab0-4e31b6f8fa78.md) · *ft*
 - [Transcript: The Five Minute Investor from Money Clinic — What is a PE ratio?](e116edf0-4d72-424b-a610-c6bbbe03a826.md) · *ft*
 - [The Five Minute Investor from Money Clinic: What is a PE ratio?](6120636f-e47d-4dd7-bb12-d9a29f86ae0b.md) · *ft*
 - [China's race to tech supremacy: Chatbots & chips](6d8b56f9-6d0a-4758-a60d-899fd07c6e6c.md) · *technology*
 - [Can Apple catch up in the AI race?](6e353945-62d2-41f6-91c3-0bf5896fcbac.md) · *ft*
 - [Hunter Biden trial shows the first family’s agony — and its bond](d590e2c1-c72c-4c98-9e10-db60208d090b.md) · *ft*
 - [Transcript: China’s race to tech supremacy — Chatbots & chips](e840cf25-7cc5-4d4f-9488-5b24e09c8abd.md) · *ft*
+- [Eastern Nato allies discuss barring Hungary from their club](63a5dd97-4a17-4171-932d-1d09366bc2db.md) · *ft*
 - [FTAV’s further reading](0e0c72aa-dfa6-4c4a-8aa0-f77b30384d25.md) · *alphaville*
 - [AI can pick stocks better than you can](a680e7a2-2799-4fc9-ace9-b01770b260df.md) · *unhedged*
 - [UK pay grows 5.9% despite slowing jobs market](c598083b-9b4c-4651-a29f-7ea643d0cd80.md) · *ft*
@@ -47,10 +59,13 @@
 - [UK election latest: Conservative manifesto launch, as it happened](1f9daea4-caae-419a-a591-a83e5d3efa39.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](1ffa4b89-4e49-43c5-b3c6-cce8650d9bda.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](2d0c44b0-511a-4443-8eeb-43c7673d1fd0.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](32bc8857-bfbb-4abc-aba0-081b66a3014c.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](340f7cca-b471-4a35-91bc-0ae599989b64.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](3556a3eb-db9a-46d0-a1c4-5edc93ca8ea6.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](39887d78-2902-4271-b18c-92d8baa07ebb.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](3e7c8c24-0c11-465d-b26d-eb2406676874.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](42d31c6b-aafe-4738-961e-848bc1896eea.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](4570f51e-0f85-4ddf-bd85-25fc28f64ede.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](4eb6a4be-b77d-4da8-ac79-a89ef521539a.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](5327e1cc-71f8-4831-b2a8-533c7f11cd52.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](57b3ff56-cbfc-4ab5-9271-f39b20947a1a.md) · *ft*
@@ -58,27 +73,46 @@
 - [UK election latest: Conservative manifesto launch, as it happened](651087b2-2958-4437-a26c-e655b409e230.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](655cd28a-f11c-42fc-947a-e1db0eabb139.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](6654e19c-a7bd-4181-a94c-1efdb69f490b.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](7a2fd1ae-d046-496c-9ea0-e208692d13da.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](7af1d80a-8aa5-4eb2-8f0d-cd461ce8ee40.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](7e234780-d397-482b-b83b-bef6d754018e.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](86a3c9cc-499e-4cdf-b2a9-952f26fb4af4.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](8cf19413-2eac-4b96-a5ff-e2a3df4ec76f.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](8fb3ab25-e814-4222-a467-0d390cb66fc0.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](9918c994-ce8d-4c30-8db9-29260a16bb47.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](a00af5b0-4041-46a6-a3fb-ab51844bb3a1.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](a149874b-bee8-42bc-a921-d21e84e49158.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](a47803e0-d3e4-48a1-a28e-11dcc3e0818d.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](b1e93119-c64c-48d8-b618-c0083fd53906.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](b4b13ec5-1be4-476c-b989-21db0b5bba8a.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](b6366467-28b9-4ee4-8b72-f850200a2663.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](c475b9b5-18c3-4d45-b4c7-d949b018f5da.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](c9dad6ac-bdf3-41ab-b493-9a09eef74dea.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](cfc0f42e-f9ef-4073-887a-3d31d9cc208d.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](ded16205-100a-4095-9b6f-9d1cbb5dc397.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](e05a9f75-e6af-4d0f-a941-39ee67b987fe.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](e4c4716d-f71f-4edd-a2f5-5716e3e4c957.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](eafc9558-ee99-4741-a78a-0c6d5733e512.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](fb6d6343-8179-481c-897b-45610ed2f03b.md) · *ft*
+- [Encouraging early wage signs, but likely not enough for BoE to cut in June](82d5e099-9ee5-48d3-9760-59412bb91c7a.md) · *ft*
 - [Raspberry Pi shares jump more than a third on first day of trading](6419f805-01e8-4900-9da7-7e4fc8504a81.md) · *markets* (technology)
+- [The Lib Dem strategy to restore their third party status](c123e54f-06a5-4cbb-9fbb-9907d7782308.md) · *ft*
 - [Elliott cannot solve Southwest’s Boeing problem](540e58f9-af63-4fa3-8076-e901b2578a87.md) · *lex*
 - [America: a healthy or healthcare economy?](4a2cfd3b-f692-49df-9857-771e2e39d85b.md) · *alphaville*
 - [Fractured French left seals pact to fight snap elections](27a96f61-0fff-4c24-a34a-8c60ddafed34.md) · *ft*
+- [Four teachers from US college stabbed in China](8164ee3c-40a7-47c8-80ba-2a7274beec1b.md) · *ft*
+- [‘Polysubstance abuse’ a growing threat in Europe, warns drugs agency chief](62a4852c-e5de-4b31-b425-8529363e29d6.md) · *ft*
 - [Javier Milei pitches Argentina as low-regulation AI hub](90090232-7a68-4ef5-9f53-27a6bc1260cc.md) · *technology*
 - [GameStop uses its Roaring Kitty spotlight to build a cash hoard](fb775f4f-0c68-46a5-b8a3-db69cfb0640c.md) · *markets* (technology)
+- [How does ‘cohabitation’ work in French politics?](32418e1e-4377-451d-a52e-89e2b5e14fa8.md) · *ft*
 - [Glyndebourne’s The Merry Widow is a high-octane comedy — review](deebc06c-9aa2-4a88-b3d2-c1631d2945ef.md) · *ft*
+- [The last best hope against populism is to expose it to government](7f9552e3-fba5-4ef9-8858-270a9b976ac5.md) · *ft*
+- [Birdbaths, troughs and fountains — just don’t call it a water feature](033dc34d-6e4c-4704-a7fb-e318354ab72e.md) · *ft*
 - [Daiwa stake in Aozora could help in the battle of Japan’s brokers](1511d8df-658c-4383-85a2-cabe38608e9b.md) · *equities*
+- [Marshall Wace plans to open Abu Dhabi office](f936cd98-b338-4801-b085-c0f9a4261357.md) · *ft*
 - [Clean energy investment: a tale of two halves](a07c11ba-701a-4d2c-8dcc-dadeda15b98b.md) · *markets*
 - [Investors ditch French stocks and bonds amid election nerves](36d0ffcd-a13b-47e1-b48c-577a43c68aca.md) · *ft*
+- [UK mortgages in arrears hit near 8-year high](e30f28b2-6e75-4550-8104-4a45a3427376.md) · *ft*
 - [The cutting cycle begins](44cd92c4-40fe-4999-a234-c954ee1776eb.md) · *ft*
 - [Mercer agrees to buy £50bn pension company Cardano](d42a8016-c4af-4234-95c4-8d14b95df66d.md) · *ft*
 - [Rishi Sunak pledges £17bn in tax cuts to revive Tory election bid](d1e72a18-25d5-4c42-ab5d-4ebb5464f2d0.md) · *ft*
@@ -87,17 +121,25 @@
 - [Mistral secures €600mn funding as valuation soars to almost €6bn](7a70a8a6-4a2a-47c5-8483-d0b829f32ae6.md) · *technology*
 - [Diageo sells majority stake in Guinness Nigeria to Singapore’s Tolaram](58b27268-117b-4cd6-82e1-28fd0506ce70.md) · *ft*
 - [Severn Trent chief’s pay package rises to £3.2mn despite pollution fine](c13b213a-950a-44a6-af65-1f4ba577a6ae.md) · *ft*
+- [France’s conservative leader calls for pact with far right](389eeb19-1abb-4961-91fe-ce1b1631bf3e.md) · *ft*
+- [Why Nikki Haley still looms over the White House race](96849450-c061-4adf-a6c7-fe77e5212178.md) · *martin-wolf*
 - [EU secures 40mn doses of bird flu vaccine as cases rise](467af193-a7f1-4957-9dfd-8e544fc8a05e.md) · *ft*
+- [Harland & Wolff in pay talks with unions after workers vote to strike](309dfaa4-50f3-41ec-97ca-82c4c5a70cd6.md) · *ft*
 - [Israeli cabinet discusses punitive measures against UN agencies](83ae19f1-bcc0-41b2-90b7-0a07e166a485.md) · *ft*
 - [Oil’s exploration comeback means drillers could hit cash](bf0e83ca-fff4-4440-bfb5-786542d26274.md) · *markets* (lex)
 - [Russian navy visits Cuba as cold war allies draw closer](f9462d16-aa19-40ce-9db0-531268f00f1c.md) · *ft*
+- [Ex-NatWest boss Alison Rose joins UK buyout firm Charterhouse](c3d09620-fa23-43b2-93db-d73144a4b7f2.md) · *ft*
 - [Eva Yerbabuena defies gravity in new flamenco show — review](4e145790-b6c0-4a33-8934-c8dad72941ab.md) · *ft*
+- [Photo-sharing app BeReal acquired by Voodoo for €500mn](2c1d3fa8-e3a8-48e3-b252-9b4059876412.md) · *technology*
+- [Hunter Biden convicted on criminal gun charges in US trial](03758e7c-8157-4c8f-b7c7-896470154fa9.md) · *ft*
 - [What to say when you’re asked your view on Bank of England reserve tiering](3f27045f-b3a5-4b47-9b89-f605bc1f0161.md) · *alphaville*
 - [Five stars for Bryn Terfel double bill at Grange Park Opera](1b5d5dbe-eea1-41d6-81cc-9f46b5eb12fb.md) · *ft*
 - [Former BHS directors told to repay at least £18mn to help cover losses](5f80827c-580d-45e6-816e-18fe7ded835d.md) · *ft*
+- [Why the Paloma is the drink of the summer](1be20e7c-236b-4dd1-bde3-701e5523dc90.md) · *ft*
 - [Ukraine pleads for western aid to restore power generation](a3cc326d-04a8-4551-8d43-f097eb0c8c9b.md) · *ft*
 - [Donald Trump and Joe Biden campaigns set for duelling London fundraisers](966dc3d0-ff93-457c-935b-c4949ec52636.md) · *ft*
 - [Tariffs are bad policy, but good politics](497ca6af-1565-443a-ad18-3e9180d04d5e.md) · *martin-wolf*
+- [Invesco shutters UK equities team as customer outflows hit wider sector](5ad7b31f-340b-4d1c-8600-0d55c49a0bcc.md) · *markets*
 - [Campaign catch-up: the Tories’ ‘kitchen sink’ manifesto](597cd6c1-f1a4-43e6-9b46-03d7e9bf698b.md) · *ft*
 - [Rachel Reeves warns against changing how Bank of England pays interest on reserves](11bdb2f6-e478-462f-b205-470f44679c91.md) · *ft*
 - [Europe’s green backlash](eb9ea439-47e0-417d-a035-9a61109d4c44.md) · *ft-view*
@@ -108,7 +150,10 @@
 - [Hamas demands changes to Biden ceasefire plan](84399461-dbf4-4b54-bc77-afe44adcc63c.md) · *ft*
 - [Labour vows to boost UK tech sector by easing planning and procurement processes](0393b91a-a53e-4418-83ec-0f5d7f43b515.md) · *technology*
 - [Elon Musk drops lawsuit against OpenAI and Sam Altman](03b9fb65-5f12-41a8-9d8e-e2243b72466d.md) · *technology*
+- [FirstFT: EU to push ahead with tariffs on Chinese EVs despite German opposition](739f8ce4-935c-492e-8e94-df5613111d60.md) · *martin-wolf*
+- [AI and Work: Can I send a chatbot to that meeting?](dcccd60f-1940-4ad0-ba08-a6c1fa1a6891.md) · *ft*
 - [US unveils tougher Russia sanctions for foreign banks](1ba434bb-e579-4819-977b-cff6b6b98ecc.md) · *ft*
+- [Transcript: Trade like a bot](192bb3a4-b2bc-4fa5-a558-d2793f02f280.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](0b9d3e7c-43c9-42b7-85f4-7d9c507195b7.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](1398de7a-96df-4775-8a9c-e4be270bc298.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](14a69218-d1d2-4601-bcbd-4f4597820516.md) · *ft*
@@ -117,22 +162,30 @@
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](1eb6cfb3-aaca-4482-b3f9-8eb98485fcd5.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](23ebb91d-5843-43ca-8913-743efefb792b.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](35fb7a02-ff6a-4377-b13a-d15b65f1649d.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](3e0372af-93b3-4dd6-8b96-3192e4619471.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](45235748-4e05-4906-b1ea-f227fbb576ef.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](46f7d283-90ba-4cc6-bcfe-5bb9fbe9a6a5.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](4804c4eb-100b-4157-ba81-28d55f0dd509.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](5042862f-c5d6-4c61-8a60-4a80259e9af9.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](532fd120-9c1f-4906-877d-82604fd44c1a.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](59208cb8-c0b7-458d-a1b4-a2f48d6835b8.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](61094b26-9329-481f-bc73-ea91becfe400.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](669954bb-fd48-4181-8f89-950f9f50f332.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](682bf7d8-6b67-4cbb-9e86-e027dec741b1.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](75356047-e2bc-4234-8431-9f7b9d224ede.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](76491366-f0a7-4534-a62b-7fae1ae44285.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](82a7a920-c37c-4a9c-b1a7-c98026580fea.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](838a254e-ba3a-496e-8ac8-4c129588164c.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](89d1b4d8-eb2d-4f57-b6ed-4f11c8ae91fe.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](8b050449-c8ae-468e-b30e-d5fa75bb7a85.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](8bc753b7-4827-43d7-a3b5-f7f9cb4eb655.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](8ef73fec-eb70-4eb1-8851-788b99acf8b0.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](9649ffc7-8b39-454d-bc66-71f202e5d26e.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](9d889e91-d406-41c4-84ab-8bb9d6675702.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](a34481b5-938e-4bb0-a82f-fb274d062eaa.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](a6996965-350e-4151-938f-469c7585a31b.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](a738b28a-d5de-4bd2-bf5c-e3072416ef8e.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](a9c44f12-d2d0-43d0-8a1a-35d98f4ee5a8.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](acee88cd-d52d-4439-a35a-ac9aca236996.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](b28a5b05-c4e4-4bdf-a080-bee7ae1a8465.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](c1573f1a-baaa-4dea-b997-1a28d83c85dc.md) · *ft*
@@ -141,8 +194,13 @@
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](d013b5da-0f09-4d7a-af66-5a0058f15fe0.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](d5151b26-c7b6-4427-8bdd-257573bf3fcb.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](de5b3eea-8b22-4293-9c49-1f8c6a6a0fde.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](e55e629f-baa6-459a-95d2-383f5db066e7.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](eafe24c3-3fe2-4255-8385-bef0474cec54.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](ee028dab-00aa-47ab-9ef0-a8ae32f56465.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](f5318f2d-0c94-4433-8d0f-1cab687311b4.md) · *ft*
 - [FT Crossword: Number 17,760](dbf4cfac-1b05-4f97-a01f-04586513b1d9.md) · *ft*
 - [Transcript: AI and Work — Can I send a chatbot to that meeting?](c8b4a3e7-262b-40ff-acd5-85d1baa9f158.md) · *ft*
 - [Rise of EVs gives Toyota a supply chain quandary](a678f6a9-8446-4f7d-b4ae-f6f2c4cd2f8c.md) · *ft*
+- [UK public trust in government falls to record low](d2b39afb-b15d-4713-b6ea-96d39d123d68.md) · *ft*
+- [US senator urges UK to investigate Shein’s labour practices ahead of IPO](b82ae9e2-0aa8-4e7d-9d7e-3068169830b0.md) · *markets* (technology)
+- [Tories launch general election manifesto](28a2577f-4dcd-4fd5-bad0-18b9ffc77cea.md) · *ft*

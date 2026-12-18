@@ -1,9 +1,78 @@
 # 2024-08-02
 
-5 articles · [August 2024](../README.md)
+74 articles · [August 2024](../README.md)
 
+- [Chinese yields hit record lows as investors defy central bank warnings](96b80c5f-101b-451d-a350-9df942802a94.md) · *markets*
+- [US probes Nvidia’s acquisition of Israeli AI start-up](666ee087-975f-459e-8444-1f9b1d94a008.md) · *technology*
+- [US declares opposition candidate winner of Venezuela’s disputed election](11798bb9-1238-4224-947f-1cc71bf806e1.md) · *ft*
+- [Letter: Revolut’s big win banking licence — the downside](789c5787-6afc-4c69-82bc-bc03786e62a0.md) · *ft*
+- [Culture Chat: The glory and controversy of the Olympics](6d29b7ba-e21d-4078-b4fe-81e3a4e18648.md) · *ft*
+- [Letter: China’s cleantech knowhow has allowed others to follow](1513128e-b912-494b-a0b5-e2de3385fe9d.md) · *ft*
+- [Art collector Batia Ofer talks taste](3bd0fa27-e2bf-43f7-af11-4f7a1568df78.md) · *ft*
+- [Is political prognostication a fool’s game?](32134dd1-8215-43c9-a2db-f37912612393.md) · *ft*
+- [Transcript: A historic prisoner swap](a10da809-9ae4-4982-a9b9-d12b7d540741.md) · *ft*
+- [Last days of the lonely interstellar spacecraft](0f2dce04-ec78-4aeb-808c-cff5b5135699.md) · *ft*
+- [The former boss who won’t go away](a1856be9-174e-4bf4-a5f8-7d7006f1b4ba.md) · *ft*
+- [A US recession is not off the table yet](2047fcd6-485b-4279-adac-2cb785efc5e7.md) · *ft*
+- [EU sets up team to prepare for Donald Trump’s potential return to power](cb4b8094-c6fe-4db9-b249-774f635c1b60.md) · *ft*
+- [How to invest in a classic car (without crashing your finances)](dc8c6cae-baf8-4895-97d3-5d70d25cf058.md) · *ft*
+- [True Love — melancholy and lyricism in England’s north-east](c06d20bf-d89d-4bc2-b935-e0298a85747b.md) · *ft*
+- [Have Israeli assassinations diminished Hamas?](bccf2cdd-48aa-4405-a100-ce72c2ab50b7.md) · *ft*
+- [The private jet, board rights and $26mn of olive oil that bind Howard Schultz to Starbucks](e37d19ef-6507-4695-a83d-e17ede7019ea.md) · *ft*
+- [The behind-the-scenes deal to secure Evan Gershkovich’s freedom](7534a411-13c2-42ba-96d9-a63a49750e47.md) · *ft*
+- [A historic prisoner swap](9fb70aca-2e6a-49e2-aed8-0285fbcdc27c.md) · *ft*
+- [Global stock sell-off deepens after disappointing US jobs data](ad982723-4d08-4f3d-a31a-415786004653.md) · *markets* (equities)
 - [Creditor violence is escalating](b6308996-5850-45ba-a290-1cea0539d0c6.md) · *alphaville*
 - [FTAV’s further reading](6a657e65-9438-4506-8dd9-5a8c7759d338.md) · *alphaville*
+- [RIP semiconductor rally?](2cd63676-af91-4e14-8dd1-d945d8b03b73.md) · *unhedged* (markets, equities, technology)
+- [Transcript: Culture Chat — The glory and controversy of the Olympics](e6d1b90b-4be9-4a4f-b07e-a9a89ff433f4.md) · *ft*
 - [Rolls-Royce to gift every employee more than £700 worth of shares](a6af8de7-4381-485e-8e6d-a3ae2fee34c0.md) · *equities*
+- [Labour’s GP dilemma](ab51e56c-859b-4ed0-8b2e-b6e8b8b5c113.md) · *ft*
+- [Could you love cold soup?](83984d09-13eb-41ae-bb30-58e643e5cf00.md) · *ft*
+- [Jennifer Garner’s mane man? Her hairstylist of course](9e07f4dd-1161-44ee-b4ea-87134365e7cd.md) · *ft*
+- [Intel’s drastic cuts will not fix its fundamental flaws](f18a35c6-8053-4fde-87b8-a0e2a84307c5.md) · *lex* (technology)
+- [Make waves on the beach this summer](9f79dc4a-96ea-4045-8692-8b2f68c31ce3.md) · *ft*
 - [Prada shows how to win in a luxury slump](c68dd647-c3e3-4d55-a8e7-fda30475833b.md) · *lex*
+- [Nigerians take to the streets for second day of nationwide protests](75abed7a-f154-4122-944d-83c247b6f3a9.md) · *ft*
+- [How Bill Ackman’s $25bn IPO dream unravelled](67b61d05-8440-4f0f-8f8d-d41dcb1b5036.md) · *markets*
+- [FTAV’s Friday charts quiz](86a67abe-7f47-40fe-a8ed-55787b989e51.md) · *alphaville*
+- [Hungary rejects Croatian offer for alternative to Russian oil](1c1358db-1781-4aa7-a752-9ec63cd0c3a0.md) · *markets*
+- [ExxonMobil and Chevron deepen rift over lucrative Guyana project](afd5a8f4-092d-466e-93af-c26bf4dd328f.md) · *markets*
+- [Is a $400mn energy transition fund worth celebrating?](d3e70032-451f-4f30-ac5d-d387a247c7e0.md) · *markets*
 - [In praise of investing the old-fashioned way](e1e8b1b0-e401-43d4-9dd4-de2a442dfafc.md) · *equities*
+- [The end of the house party](bd937e7d-abf7-4e17-8069-105dea98bc70.md) · *ft*
+- [Chevron to move headquarters from California to Texas](3899dc78-f596-482a-a433-a8e47c83ed6e.md) · *markets*
+- [Helen Toner on the OpenAI coup: ‘It was about trust and accountability’](9824d8a4-401d-4275-9361-c71dcf58cb1c.md) · *ft*
+- [Top 10 shows to stream over the summer holiday](544c0288-d5cf-46ed-9d52-8e891dfe90cc.md) · *ft*
+- [Le prophète, New York review — rare revival for Meyerbeer’s grand opera of politics and fanaticism](95643296-6dd9-4564-9208-01562fcc727c.md) · *ft*
+- [FT Weekend Magazine Crossword Number 702](814f6182-d497-476a-8e4d-56e131d185bd.md) · *ft*
+- [Rioting breaks out in Sunderland as UK police brace for weekend of unrest](3d8c18d7-a0f8-4aa7-9ad2-4fdc243a7826.md) · *ft*
+- [Succession lessons of the Murdochs’ dynastic drama](45406075-0e94-415b-be93-49eaeb253620.md) · *ft-view*
+- [What the US should do on Iran-Israel — and what it should not](ea60d900-22fe-4f69-a5d3-4e538396fa2d.md) · *ft*
+- [US economy cools more than expected in July with 114,000 jobs added](fcdf997f-5704-4ebb-8b77-a2e85a994e7e.md) · *equities*
+- [Crypto brokers get into prime positions for a rebound](7e23191c-3d56-45db-87a8-6d708a68bee8.md) · *markets*
+- [Owners of flats struggle to step up housing ladder](efb517cc-dee1-478f-a1d2-c42949dd83ea.md) · *ft*
+- [Elliott says Nvidia is in a ‘bubble’ and AI is ‘overhyped’](24a12be1-a973-4efe-ab4f-b981aee0cd0b.md) · *technology*
+- [Kamala Harris clinches Democratic presidential nomination as campaign pulls in $310mn](dfeec747-c63d-448f-931a-f43afe3ad8ce.md) · *ft*
+- [Weak US labour market data triggers recession indicator](9a682923-7dfa-47ba-9094-0f86c3d5a491.md) · *ft*
+- [GB’s Olympians warned of potential French tax shock](6e31919d-b7ab-4482-bee0-6d7745ae69b4.md) · *ft*
+- [Spain’s Iberdrola buys UK’s Electricity North West for €5bn](9578f460-9bf7-4bd8-9552-448d6b5806e6.md) · *ft*
+- [WeightWatchers slumps as it struggles to adapt in anti-obesity jab era](48fd64c7-56a4-4167-8c87-95012f0bd2e6.md) · *ft*
+- [What does it mean to be a building society member?](21279fc0-78e5-4c9c-b10e-7d0b9c2c4059.md) · *ft*
+- [BoE down, Japan up. This week in central banking](325322e6-07ae-4724-a2d6-cd37fb97a393.md) · *ft*
+- [Wild flowers of Georgia on my mind . . .](fb269056-6865-485c-8390-f3f978b3e662.md) · *ft*
+- [Nicolás Maduro, Venezuela’s contested president](cfaa4e0e-47c1-4235-aa0d-405e4370e172.md) · *ft*
+- [Why bond yields matter for equities](669b02c8-62c0-402d-b161-d7fb41dab0ea.md) · *markets* (equities)
+- [How all-out war between Israel and its adversaries might play out](a2673129-3c0c-4cd2-ba74-aacc1f651c17.md) · *technology*
+- [US sues TikTok over ‘widespread violations’ of child privacy law](3aed0f51-e241-405d-940f-4d86f48ca288.md) · *technology*
+- [Russians released in prisoner swap call for others to be freed](587704e2-d827-4633-b4df-afbee42715ca.md) · *ft*
+- [Google hires founders of chatbot start-up Character.AI](9c29c512-a26e-44c0-8caf-fce3aa0dea22.md) · *technology*
+- [Transcript: Is Labour facing a summer of unrest?](2a1af72f-9621-4298-a800-a393d8f420f4.md) · *ft*
+- [Letter: This has been dogging me](63417752-3cbd-4278-98e8-e940200398e9.md) · *ft*
+- [Letter: Pet food carbon paw print](77280354-2648-4e44-bc2e-e90919024e4c.md) · *ft*
+- [Letter: Edinburgh council prefers statues in a virgin state](c85d1ec0-3c3d-4533-9ab8-04f1126dd7c5.md) · *ft*
+- [Letter: Low Victorian cunning?](5408ccd8-6ae5-45c9-a28f-ff2482ed9e91.md) · *ft*
+- [Letter: Starmer’s ‘reset’ must befit UK’s extraordinary history](7ccbbdde-c69a-40e1-90be-d884dfe72c09.md) · *ft*
+- [Letter: Harris, a San Francisco radical? That’s fine by me](86b72cf9-73f1-44d9-afce-1b8329c96753.md) · *ft*
+- [Macron defends creator of Olympics opening ceremony after threats](1d3e7da8-dd1f-435c-aa93-eb614c4d36eb.md) · *ft*
+- [Tesla attempt to save Elon Musk’s $56bn pay package gets sceptical reception](ac1a0f88-d4f4-42e6-ae05-77fb9348792f.md) · *technology*

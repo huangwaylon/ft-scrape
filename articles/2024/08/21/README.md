@@ -1,13 +1,63 @@
 # 2024-08-21
 
-9 articles · [August 2024](../README.md)
+59 articles · [August 2024](../README.md)
 
+- [Transcript: Why working on holiday could make you worse at your job](78f3a156-a27a-4de9-9840-253978e41326.md) · *ft*
+- [Nearly $90bn pours into US money market funds ahead of expected rate cuts](6e8935e3-c1cf-4a53-9be5-fe7b3b55a394.md) · *markets*
+- [Letter: What would father of the modern Games make of it?](76d67e4b-8853-40e2-8ec9-72be6144b81b.md) · *ft*
+- [Transcript: Is business better in Texas?](fd8ca743-4f45-4732-9716-e13f360890b1.md) · *ft*
+- [Is business better in Texas?](ddd44db2-ba4f-4fb3-83d4-293d14cf287e.md) · *ft*
 - [European VCs’ reliance on governments is not all bad](131c424c-1320-449b-adf4-50aa67710b1f.md) · *lex*
+- [Letter: VP’s offer to first-time buyers risks fuelling the housing crisis](8dbb207f-ac5f-4bd2-be88-fa3dd61a226b.md) · *ft*
+- [Water emergency becomes part of Mediterranean summer ritual](e9fbd736-f372-4ac0-84af-1677aea6cc25.md) · *ft*
+- [Post Office warned of Horizon faults as it pursued postmasters in court](edcd12fc-6452-4cac-ae12-e8d220793e58.md) · *ft*
+- [How to grow mushroom pot plants – fungi while they last](4aecb4de-1cea-4039-bc1a-cd2e80a49ed3.md) · *ft*
+- [Poland’s big bet on a new airport](a219f7a1-515a-4bee-abad-29d6bdc3a922.md) · *ft*
+- [Transcript: Saudi Arabia is keeping it in the kingdom](747ebc72-4e50-440a-8221-90317a687998.md) · *ft*
+- [Iranians struggle to access crucial medicines as sanctions hit supplies](012e9dbf-845f-4745-959e-9ac0a8ed8316.md) · *ft*
+- [Mexico’s judges strike over López Obrador’s plan to fire them](0b4c8fbd-f280-4072-b5c2-24677719c983.md) · *ft*
+- [CrowdStrike hits out at rivals’ ‘shady’ attacks after global IT outage](0cd35741-8002-4cb7-9eb2-8e0933b6331a.md) · *technology*
+- [Courrèges spices up the space age](2fc3d5ac-3751-4aa9-9ebc-5aa4ab71ee3c.md) · *ft*
+- [Saudi Arabia is keeping it in the kingdom](c09990f8-b7f1-4464-8ccb-2cb1fe558af0.md) · *ft*
 - [FTAV’s further reading](2fc8f9a8-5640-4adb-9c6f-963d65703055.md) · *alphaville*
 - [*SOLD OUT* The FT Alphaville pub quiz lands in London this September](570fe9df-99c7-42fd-b139-e8ac34523b5c.md) · *alphaville*
 - [Gold goes for it](b111b6ff-679a-4b1f-9c9f-63d511f10bc5.md) · *unhedged*
+- [Tory leadership hopeful Tom Tugendhat looks the part but would he be ready?](eb2d9a29-b911-4980-9243-93cbbd8b17f5.md) · *ft*
+- [Buzz’ Ayaz album review — Nicosia band paints a musical portrait of a divided city](f22d8a12-1244-4870-8ed6-8823ebdc78aa.md) · *ft*
+- [Gaza ceasefire elusive as Antony Blinken leaves Middle East](562532f7-f248-46f7-9606-fea9c4bfff1d.md) · *ft*
+- [Why Walmart’s JD.com investment had waning strategic value](1923b11f-a109-45ab-a234-9c31ca2d45a2.md) · *lex*
+- [Bridge: strong declarer draws winning inferences from auction](f9c59334-0b68-42e2-994e-62b6ee07bedd.md) · *ft*
+- [Boohoo allegations highlight ‘bleak’ outlook on UK supply chain rules](7611710d-846a-4bfc-b762-e5a77074d241.md) · *markets*
+- [The chilling rise and fall of Wagner Group warlord Yevgeny Prigozhin](16ce902c-de41-4fbf-875a-4df42b4f274f.md) · *ft*
+- [European Central Bank set to cut rates in September](94ff2cfb-a417-41a8-a126-04c77e90a0d8.md) · *ft*
+- [UK needs Europe-style private funding for transport projects, review says](6c4b1153-ff4a-40f7-b022-1c1f8c7a57ab.md) · *ft*
+- [How this Yimby was taught a lesson](07d44ed2-838c-4753-80e2-9162abaf462d.md) · *ft*
+- [Waitrose to open first new stores since 2018](24d2804b-271d-4471-b2fa-ec48634912a5.md) · *ft*
+- [Ford cancels electric SUV and warns of $1.9bn writedown](1f6633f2-a813-4e47-9276-ef191af01f05.md) · *ft*
+- [Montana’s second gold rush: homebuyers chase the cowboy dream](577077ef-384a-4eae-b975-06f6903eac6e.md) · *ft*
 - [School’s out if Mobico can deliver on divestment promises](c2b9cbb0-d438-4695-bc58-32fce4003dbb.md) · *lex*
+- [French caretaker PM outlines spending freeze in ‘reversible’ 2025 budget](9b8ec9ec-42fb-452e-b26a-37f232c9a513.md) · *ft*
 - [A sweeter sovereign debt restructuring sweetener](8fc93ad3-6f58-401f-942f-70496ddda1ba.md) · *alphaville*
+- [‘Gaza’ is the word Democrats dare not whisper in Chicago](c430f0b3-97c2-484f-b17f-804c73005d93.md) · *ft*
+- [EU naval mission rescues crew from oil tanker set ablaze in Red Sea](1f27f0be-3ec4-4b2f-bd49-187987950442.md) · *markets*
+- [McDonald’s to open 200 new restaurants in UK and Ireland](72d0f27c-1069-4099-92ec-9cad54abb22e.md) · *ft*
+- [Entain hit with shareholder lawsuit after Turkey bribery probe](28018ff4-cc3d-46c1-a8a3-9cb1e64a7f3f.md) · *ft*
+- [Most US Federal Reserve officials signalled readiness to cut interest rates in September](d9cb9779-b6ec-45be-b363-1ba10e693385.md) · *ft*
+- [Gillian Welch and David Rawlings: Woodland album review — old-time stylings and modern moods](79c297e8-cecf-4375-8b49-4b092b39c403.md) · *ft*
+- [Sephora cuts jobs in China in further sign of softness in beauty sector](63938e25-ddd7-4e92-b9c6-08aaa8b22b02.md) · *ft*
 - [Lessons from the hard-fought battle against inflation](578b0f71-a911-4555-a8f9-b7648ebed7bc.md) · *ft-view*
+- [Pachinko TV review — era-spanning family saga returns for an exquisite second series](bbc75aa9-cee2-4d3a-927d-fdbe0388bf05.md) · *ft*
 - [US coal producers wise to join forces during a moment of strength](d091ec0f-3e50-4d5f-8bc2-292e7a49fa2c.md) · *lex*
+- [Kamala Harris raised four times as much cash as Donald Trump in July](140f4bf8-0701-421b-9360-47fa86cd5353.md) · *ft*
+- [PwC braced for 6-month ban in China over Evergrande audit](6e165676-30b1-4567-8cb1-647c15bb015d.md) · *ft*
+- [Franklin Templeton shares sink after top bond investor takes leave amid probes](39d30d90-e28a-4851-85e2-ab4503f1f015.md) · *markets*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](394c5a43-c2c5-491c-afaa-d1461e42812f.md) · *ft*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](42c22f17-4965-45e7-823d-b217b2fc9787.md) · *ft*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](4cd854bc-b59d-41f9-96b0-e8853c98f92b.md) · *ft*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](4e83a7fd-7735-4e1b-9327-160c6e72d4df.md) · *ft*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](53aa9081-7de0-47cc-9d7d-21dc9e231159.md) · *ft*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](6ce52484-4d67-4bbc-abca-1a88f47ad804.md) · *ft*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](9c6115c6-0499-46b2-80f5-f491940a4e86.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](af2b7204-6b0f-409f-877e-a5e0a9997edf.md) · *equities*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](b5579e40-b76d-4e4f-9bf4-27ac029c2257.md) · *ft*
+- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](c0420713-43a0-4e33-a63a-22f7567a895d.md) · *ft*

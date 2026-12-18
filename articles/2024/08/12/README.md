@@ -1,12 +1,75 @@
 # 2024-08-12
 
-8 articles · [August 2024](../README.md)
+71 articles · [August 2024](../README.md)
 
+- [Letter: Required reading for the Starmer cabinet](7d4512ce-3ac1-43af-b9dc-359720a29d1a.md) · *ft*
+- [News updates from August 12: US says Iran could retaliate against Israel ‘this week’; 12-year-old charged in UK riots](11422c07-0de5-42ca-a87b-f9366e14f756.md) · *ft*
+- [News updates from August 12: US says Iran could retaliate against Israel ‘this week’; 12-year-old charged in UK riots](1a2688ef-328b-43f0-9c78-86e41d264c05.md) · *ft*
+- [News updates from August 12: US says Iran could retaliate against Israel ‘this week’; 12-year-old charged in UK riots](20fc5154-d4c0-4724-94e1-1a52ccc716f1.md) · *ft*
+- [News updates from August 12: US says Iran could retaliate against Israel ‘this week’; 12-year-old charged in UK riots](25c2e8f5-bfe7-4988-a90b-0bcefc6ca2c9.md) · *ft*
+- [News updates from August 12: US says Iran could retaliate against Israel ‘this week’; 12-year-old charged in UK riots](35306fe5-9da9-4844-80e4-d7b990dc421a.md) · *ft*
+- [News updates from August 12: US says Iran could retaliate against Israel ‘this week’; 12-year-old charged in UK riots](4e14b3ba-b845-4e65-9697-17a936e2fc25.md) · *ft*
+- [News updates from August 12: US says Iran could retaliate against Israel ‘this week’; 12-year-old charged in UK riots](623133a3-f2c2-409f-933c-f60246ac688c.md) · *ft*
+- [News updates from August 12: US says Iran could retaliate against Israel ‘this week’; 12-year-old charged in UK riots](9360d3b6-90d8-4a73-9ffd-06326907e86c.md) · *ft*
+- [News updates from August 12: US says Iran could retaliate against Israel ‘this week’; 12-year-old charged in UK riots](b4a5f9f7-7e44-47de-b5c4-96abff676ac3.md) · *ft*
+- [News updates from August 12: US says Iran could retaliate against Israel ‘this week’; 12-year-old charged in UK riots](d3942d4d-7f5e-4437-a185-99e32651faf5.md) · *ft*
+- [News updates from August 12: US says Iran could retaliate against Israel ‘this week’; 12-year-old charged in UK riots](e23e02b9-b047-49bc-8f93-18d496fc0128.md) · *ft*
+- [News updates from August 12: US says Iran could retaliate against Israel ‘this week’; 12-year-old charged in UK riots](f000fe25-3043-49d1-ac9f-3709ef970cb9.md) · *ft*
+- [News updates from August 12: US says Iran could retaliate against Israel ‘this week’; 12-year-old charged in UK riots](f05d3a49-4ae5-4568-8198-4c1f995cf88c.md) · *ft*
+- [Letter: Taylor Swift concerts and the problem with GDP](b6005fee-3f2a-4f38-8f78-6ee2256893f1.md) · *ft*
+- [Letter: Finchley fights fascism but fails to reassure local Jews](5f0a8845-23ca-44ca-946b-fd8d5fc317f5.md) · *ft*
+- [The new maritime statecraft](efcd4b47-3776-44ae-b912-4ec9bb06f705.md) · *ft*
+- [Swiss central bank will struggle to break its interventionist habit](07e752c9-1a4f-4504-9e72-a5e91f9a779d.md) · *markets*
+- [Misleading TikTok alerts include false Taylor Swift claim and old tsunami warning](8f0a08c9-1ba6-4df5-a6bd-ac7d288e5ca2.md) · *technology*
+- [Brian Cox and Owen Wilson star in action-packed fiction podcasts — review](ba0154f9-6f9b-4894-bd41-37ae32c4a5c3.md) · *ft*
+- [Flood plans and flowerbeds: City of London prepares for climate change](eafeddeb-6dca-42d9-9f22-d821d158ec6d.md) · *ft*
 - [ETFs’ huge appetite extends to SMAs](efda160a-be66-4c11-afa5-4bb831282317.md) · *equities*
+- [IM Pei, Hong Kong review — much more than just the Louvre Pyramid](e9eb3198-694c-425e-9499-a3e3f9825c26.md) · *ft*
+- [Pebble Beach revs up to sell the world’s greatest cars](9f88d6df-6808-437e-b1cb-ba96152df2e3.md) · *ft*
+- [Transcript: Western companies hit by Muslim country boycotts](b6dd979c-dd36-4ef7-b475-eaa20f8bad82.md) · *ft*
 - [FTAV’s further reading](0ac63c47-8fd9-49bd-8cf8-982c6728ebbd.md) · *alphaville*
 - [What changed last week](57476620-0784-4afb-95b8-f4749003fe8c.md) · *unhedged*
+- [Transcript: The case for holding rates, with Catherine Mann](7c3cf211-08f3-4ef2-aa63-51f58b0dc54d.md) · *ft*
+- [Indian billionaire to buy 24.5% BT stake from Altice](1b2d4195-8af4-439b-86c5-cc0f2f1f78f5.md) · *ft*
+- [Transcript: Why museums should keep their mummies and shrunken heads](406e8f44-6d0e-464e-84b0-7060210d6363.md) · *ft*
+- [Labour may be swift to charge rioters, but bigger strategy remains unclear](d5053998-4678-428e-b216-fa28961ebc17.md) · *ft*
+- [What are the biggest stock market baggers of all time?](fdaeaccd-a6e0-4c46-84e1-aefc32329028.md) · *alphaville* (markets, equities)
+- [US sends submarine to Middle East as fears grow of reprisal against Israel](4620cdb6-4fc6-4eec-9ff8-638638a634cd.md) · *ft*
 - [UK student housing crisis will play into developers’ hands](d4f896d4-5012-4139-98b0-68720fbfefef.md) · *lex*
 - [And the FTAV charts quiz winner is . . .](c76ed75c-26dc-4083-87c7-47f116706e92.md) · *alphaville*
+- [Chief at Douwe Egberts owner JDE Peet’s steps down after five months](dbe751e4-8be2-409b-a72a-7b88202c6afa.md) · *ft*
 - [BT can ring the changes with Drahi’s exit](318d66b8-142d-4c6c-803e-2865adb1a09b.md) · *lex*
+- [Iran gives few clues as region awaits military response to Israel](386eaa1f-1507-41cd-a52f-13f30d52cafd.md) · *ft*
 - [Wall Street’s ‘fear gauge’ might be lying to you about last week’s market turmoil](b6c2d3ac-f90b-42d1-add0-cc3237e6b4cc.md) · *alphaville*
+- [NHS launches ‘subscription’ scheme for antibiotics with pharma sector](f64170fe-ccd9-4854-b37a-00469c53b996.md) · *ft*
 - [Ukraine’s audacious counter-incursion into Russia](0aa15076-5fca-492c-8714-737dcfa04845.md) · *ft-view*
+- [Pakistan arrests former spy chief](6712b3e4-6959-4a6b-8311-922cf0ed9cca.md) · *ft*
+- [Carlyle explores €3bn sale of Dutch salt and chemicals producer Nobian](6146de18-9e41-4c4d-a0ca-d5fcfb93f458.md) · *markets*
+- [Athens residents evacuated as wildfires spread near capital](e1c2cd10-1a4f-4225-af2d-41f3b7add0ca.md) · *ft*
+- [Janus Henderson expands private credit footprint with stake in $6bn boutique](d921e0e9-ec83-4de7-bda7-5239b89764c6.md) · *markets*
+- [Elon Musk clashes with EU over X ‘disinformation’ ahead of Donald Trump interview](fe5be0e2-3006-4cd9-8876-44b0ebf718ee.md) · *technology*
+- [Rachel Reeves weighs PFI-style deal for £9bn new Thames crossing](7869b99d-b76c-4b84-9dd7-a7d0ee062c7a.md) · *ft*
+- [Iran lashes out at Europeans over call for restraint in attacking Israel](404a3537-ef90-49e7-9fce-2fc621980107.md) · *ft*
+- [UK Treasury questions timetable on contentious fraud compensation plan](dfab371b-17b6-41cf-bc9a-4cbdaed0bfe9.md) · *markets*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](140f2e70-1a99-46c7-942f-60954647c304.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](1619e8b6-03e3-4f1f-a9fd-8c6e0c996942.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](2690db0f-e644-4aca-8fd5-190fed76df53.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](4ca5d1df-e36c-4ca3-8e0d-e474698e8bda.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](5d779bc4-3c75-433b-94f4-55639644872a.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](66024346-3164-46b3-b9fd-70e10f0de243.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](7324052f-930a-4173-8f5b-6a6d3ab7a74f.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](735e2c10-f765-4863-9b53-4ab4692454e2.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](7f515c35-e748-4ce7-9937-bd2bb5898744.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](8268f117-7faf-462b-885c-9a3d3f0cad38.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](9876a91e-c940-4307-b74d-57c7bfe1a1c5.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](a434adf0-34a3-4b63-961f-e90a90b74087.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](a758ee37-e422-445d-b210-bbc6b09f4033.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](c0d0c5f8-b2ba-4725-bf6e-a2881cfa8e8b.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](c7287f08-a392-44b6-a3f5-06c410e2bc9c.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](c7b8f653-9d7e-4e67-b2e3-5a98ea8b23c6.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](d707cef8-eaa2-4ff9-900c-fb179f18d958.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](d7527058-4cfe-4e6a-b83f-724e3e5d0225.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](e0ac80ad-806f-4509-bc13-e08cbadb92a5.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](eab0b508-2652-4164-95d8-a1f1c777dea8.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](ef2d28cd-efd5-4041-bd49-371be6ba9e4a.md) · *ft*
+- [News updates from August 13: Starbucks replaces CEO; US wholesale inflation slows](f249c613-9800-47ef-9d90-c91f1333db95.md) · *ft*

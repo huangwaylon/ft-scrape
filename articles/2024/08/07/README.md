@@ -1,15 +1,78 @@
 # 2024-08-07
 
-11 articles · [August 2024](../README.md)
+74 articles · [August 2024](../README.md)
 
+- [Letter: Is talk of Tory black holes really Labour gaslighting?](da03dc8c-3b1e-413e-b0ea-da1a94695338.md) · *ft*
+- [Letter: Restoring dividend tax relief doesn’t come cheap](1f93ab11-9d2f-48ac-8a0d-c7ece4d6a59d.md) · *ft*
+- [Letter: Opec’s artificially high oil prices aid energy transition](e092889f-1ad6-4e38-a53f-cadc2c1748fb.md) · *ft*
+- [Letter: Democracy in Venezuela has been under siege for far too long](ac467ab3-2c6d-42dd-bc00-da7fb5f393a5.md) · *ft*
 - [Japanese shares jump as BoJ eases rate rise fears](32f14625-56e3-49a3-a47d-e6651aeebcc9.md) · *equities*
+- [Tory rhetoric on migrants created ‘climate’ for far-right riots, say critics](8db720aa-5e52-4f9e-9c7b-750c3f4ff8d8.md) · *ft*
+- [Can athletics vault into profitability?](fa26d8cc-3576-475c-9de4-7daae702da38.md) · *ft*
+- [Roche considers options for $1.9bn cancer data start-up](3f87d26c-c98d-42f4-b460-5011e255aa95.md) · *technology*
+- [Elizabeth Taylor: The Lost Tapes TV review — an intimate portrait of a film star](4bc24a04-6148-409a-bb11-cc28cd9b6af6.md) · *ft*
+- [Holiday car rental firms drive me round the bend](68309b3a-8a09-49bd-a650-bd58fe54a512.md) · *ft*
+- [French grumpiness has given way to Olympic joy](e3bdb700-72a8-41f0-9960-877cf83f57af.md) · *ft*
 - [In charts: the summer storm rocking global financial markets](df66d889-5ac0-4b67-9d57-59967b5cee20.md) · *equities*
 - [Why you should sell shares in your company immediately](19fc4b14-9768-46db-800b-8b43cb30061f.md) · *equities*
+- [Stay cool in white trousers](4e4e321c-e514-446e-a473-a328398c67cc.md) · *ft*
+- [Military briefing: Russia’s advances expose ‘cracks’ in Ukraine’s defences](c716482f-c032-4993-aa12-985a4828ff9d.md) · *ft*
+- [US warns Turkey of ‘consequences’ over military-linked exports to Russia](e7e4e73a-d536-4f91-b04c-ebe024d819e9.md) · *ft*
+- [Fix the NHS to cut sick days, UK business leaders tell Labour](79f58375-8ffe-465f-8607-7f9a51efc636.md) · *ft*
+- [Transcript: Can athletics vault into profitability?](6507a377-dc4e-464b-b764-a9400f7dc678.md) · *ft*
 - [Google as monopolist](1d01b2d1-fc70-4d4a-823a-13fb24c9a7ef.md) · *unhedged*
+- [In celebration of bookshops](71a35e80-d1fe-424a-8fbe-2966fec43f3f.md) · *ft*
+- [Glencore ditches plan to spin off coal business after shareholders object](10522afc-cc13-4b4f-96c8-fc1f915e6fe3.md) · *markets*
+- [WPP downgrades forecasts on global uncertainty despite FGS sale](e46cd7c0-9df9-406e-b184-5a32c1043c08.md) · *ft*
 - [FTAV’s further reading](b5cb5834-68d9-45c3-8ae7-f0aaacdedde1.md) · *alphaville*
 - [Commerzbank targets fresh share buyback despite fall in profits](8cfc051b-6020-4aed-9812-f7b2efd255b5.md) · *equities*
+- [EY fined £250,000 over audit of Russian steel group Evraz](95af8018-a6e0-474d-974f-dd4782e67d58.md) · *ft*
+- [Whose riots are they anyway?](c257e249-c250-4b24-88d0-adf8c970c462.md) · *ft*
+- [Recipe: The flavour of spanakopita, the ease of a pasta salad](ebe4d64f-7229-458d-a2af-3937cf7a211c.md) · *ft*
+- [Is my ex hiding crypto assets from me?](fa3d900a-ef8b-46cb-b59b-a3ddc8368fa8.md) · *markets*
+- [Maersk says companies are bringing orders forward on US-China trade war threat](9b6f0595-f6d5-4629-8a56-db3b0ecca19a.md) · *ft*
+- [Niger joins Mali in severing diplomatic ties with Ukraine](52108d03-fefb-4eec-af3c-7c09c7aae3da.md) · *ft*
 - [Elon Musk can’t force advertisers to spend](12a4e348-021a-4f88-a372-2b83c3cbb869.md) · *lex*
+- [From Labour’s vision for Britain to sewage and struggling prisons](e334928e-c31e-4356-831d-8c452cb2be85.md) · *ft*
+- [Fiddler on the Roof, Open Air Theatre review — exuberant musical of faith, family and marriage](1356d674-aa36-45c4-b86a-1fec0b9195c5.md) · *ft*
+- [Carry trades in requiem](447fbfdc-6cf3-4b92-8767-d2735915e761.md) · *alphaville* (markets)
 - [SoftBank sets out buyback plans after market rout](cdc599be-93a1-4899-8ced-f57b7ed52d1b.md) · *equities*
+- [Cathay Pacific announces $13bn investment to ‘get back to being very best in the world’](277d04d5-8d6e-4474-8950-cea11223d365.md) · *ft*
+- [Unwinding of yen ‘carry trade’ still threatens markets, say analysts](9ec8bb1f-bec6-4e7c-9ecf-1bc817f02112.md) · *markets*
 - [SoftBank’s buyback is just buying time](7a5fc6f4-3288-4d38-84c6-89d8ff6dc610.md) · *equities*
 - [Glencore’s only enduring coal strategy is opportunism](e8886175-1d18-4f31-9565-502c99acd6f4.md) · *lex*
+- [Ukraine presses on with surprise military incursion into Russia](e687e4e1-1bc8-4fde-a324-65ba70287df3.md) · *ft*
+- [Brookfield says it is nearing $1tn assets under management](a0616db5-7554-4d7c-8ebe-2a99987c2974.md) · *markets*
 - [A US soft landing remains in play](d865fed4-6709-4513-b268-2da79c916e03.md) · *ft-view*
+- [Donald Trump vows to fill up US emergency oil stockpile](955195b3-7a3d-4a1f-838d-780a2c8433d7.md) · *markets*
+- [Austria nominates economy minister to head central bank](feac4b7f-c236-41af-b894-6d8442851701.md) · *ft*
+- [How to end a spiralling Middle East crisis](4ab4b093-c675-4b90-b482-7d8a5d87ec36.md) · *ft-view*
+- [Telegram use surged after UK stabbing as rioters turn to chat apps](b76628d7-5acd-439c-849a-f386e2eb5236.md) · *technology*
+- [Chile’s largest steel mill shuts amid surge in Chinese imports](5896ecaa-71af-4fc6-8391-cd40c0d9d8f8.md) · *markets*
+- [Is the Middle East heading for all-out war?](416b8bf2-bffb-48be-9e6a-02fbe9b88fb7.md) · *ft*
+- [UK to introduce bill to regulate ESG rating agencies](128f6f71-62b2-4cea-b0e1-32e38925b2f0.md) · *markets*
+- [Huge UK anti-racist rallies held as far-right protests fail to materialise](07627fe6-3b69-403d-beaa-15ca496aaa54.md) · *ft*
+- [Taylor Swift concerts in Austria cancelled after terror plot uncovered](0d875619-c781-4981-8262-6ca1bc6ce070.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](0a934c78-e623-4f70-bb68-6d41033486a8.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](2072f66d-bd76-4edb-a333-9b50b458f1d7.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](22b57aee-2886-4052-b367-c04d391cc34b.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](24d1cff7-1d48-48a8-a7d3-644f4c89dd5f.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](309814ac-b8b9-40a7-bc9e-60c1bec504e8.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](3c095b51-3415-4022-aa0f-86ce484fc1a0.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](415a0e74-94e1-451c-9cd0-6c3d1e0e133a.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](4acf9000-9f7d-4cf4-85aa-f3706c6c2e9d.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](5b61180a-3d45-41ca-8fce-2be7dfd4c95d.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](6c2bc505-112e-43dd-9aeb-85c658ed2f9e.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](7d49e06f-8469-4124-899e-6eef867d9a19.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](7d6f8e4b-e4c7-40fc-b191-950136e6afc7.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](7d7a6042-3463-4268-aca7-a5464ac33184.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](7ee15e60-8aa7-4c7f-ba20-5a97d4311c5b.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](b586d96b-0503-4c44-95e9-784f65905d7e.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](b971faf9-4823-47c5-aa08-f76929eb4115.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](db156e61-8afb-43f3-8dd0-4438e94e41cf.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](e582f3de-69b2-4ab4-89d4-af6320a15e6d.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](e6ec162c-45e0-47c8-b2aa-2363417b5407.md) · *ft*
+- [News updates from August 8: S&P 500 has best day since 2022 as job market fears ease, UK regulator launches probe into Amazon’s Anthropic deal](f1aa2963-0ac3-4158-8a31-df429c9dbce8.md) · *ft*
+- [FT Crossword: Number 17,809](025acae4-7e06-47f1-99ed-7e4d974091bd.md) · *ft*
+- [NHS in England to roll out £1.7mn Crispr gene editing drug](061c5c18-487d-44aa-89e2-fe692b40c63d.md) · *ft*
+- [UK property market to feel boost from rate cuts, estate agents say](4da5c23b-4c5c-49cd-8b7d-46d35f1ec6df.md) · *ft*

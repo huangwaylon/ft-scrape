@@ -1,10 +1,12 @@
 # 2024-06-21
 
-117 articles · [June 2024](../README.md)
+138 articles · [June 2024](../README.md)
 
 - [Xi’s climate goals boost China’s nuclear industry](af88f874-69b2-478e-9d33-ad3b31468258.md) · *ft*
+- [EU’s carbon border tax plans trigger alarm in India](6f324116-2707-440d-8808-c98749f8bc87.md) · *ft*
 - [South Korea and Japan criticised for approach to climate collaboration](dd8b7c06-9b47-42de-8185-bae8e4338f0a.md) · *markets*
 - [ADB pursues private finance to meet climate goals](67c9fb19-36e4-41dc-a1c7-393b4a1a860f.md) · *ft*
+- [Papua New Guinea seeks to monetise its rainforests as a ‘carbon sink’](8a09df84-e268-4f86-b3a6-e774833e294e.md) · *ft*
 - [EV transition drives Indonesia’s ‘dirty’ nickel boom](149f1153-d745-4b51-ba5e-7c118d30cf23.md) · *markets*
 - [Threat of deposit exodus haunts Japan’s regional banks](0d550c0d-ba97-4b75-9e78-7ba7a7525024.md) · *ft*
 - [Letter: Task of AI reg­u­la­tion is to get the bal­ance right](dfa0f5d7-fbb6-4e1a-a4bd-6de90608860d.md) · *ft*
@@ -23,8 +25,11 @@
 - [In Broken Britain, even the statistics don’t work](69e5e9f8-82bf-4628-aab3-360d4124747c.md) · *ft*
 - [The new Palm Beach, a sun-kissed playground for the social media age](d6766806-6b48-4d7a-9c87-bc6f566a4bdd.md) · *ft*
 - [Brace for the most distorted election result in British history](0afa2c8f-3e4f-4b2c-83be-cda81250dfc6.md) · *ft*
+- [Low pay for UK financial crime prosecutors hits efforts to hire top talent](c45a44ee-f013-43b3-8cc1-4a7c93c11b45.md) · *ft*
 - [Will Les Bleus tackle France’s far right?](ea1ce2fa-b25d-40bf-acf7-6d37443c8017.md) · *ft*
 - [Letter: Brus­sels risks back­lash over Ser­bian lith­ium mine](3f2c5ddc-f0f5-47ac-9b86-ab0a5c32ba4b.md) · *ft*
+- [Transcript: The shifting tectonic plates of UK politics](4d4669ad-3914-4736-8171-840c000ebed2.md) · *ft*
+- [Best summer books of 2024: from our own stable](7e1d6ca8-d43c-44af-aa58-8b5319e9c799.md) · *martin-wolf*
 - [St James’s Place under scrutiny: what do its customers say?](040f1baf-a706-4982-8533-e8322578b2e5.md) · *markets*
 - [Falling euro mortgage rates attract British second home buyers](e7670b02-bba7-4783-8c70-f4a60323cf2c.md) · *ft*
 - [Bermuda cracks down on connected-party investments after 777 saga](e8a382f3-ea5b-4dbe-8859-9021b0c981a5.md) · *markets*
@@ -39,8 +44,11 @@
 - [Iran hardliners pushed to unite as reformist shakes up campaign](b52b672b-2727-499f-b891-519506666532.md) · *ft*
 - [Dan Friedkin, the stunt-pilot billionaire circling Everton FC](cd100e55-4f75-4887-b649-a2f4216d4c90.md) · *ft*
 - [Invesco bucks trend with launch of first European ChiNext 50 ETF](5b14c97f-697a-4f8e-b800-2703f93009db.md) · *equities*
+- [Data Points: the UK general election](1d880558-b121-49c4-bd2d-f07038922ec3.md) · *ft*
 - [Distressed IPOs](c5d06e92-da5c-478a-8ac6-3c1f97e064a4.md) · *ft*
 - [Hackers ‘jailbreak’ powerful AI models in global effort to highlight flaws](14a2c98b-c8d5-4e5b-a7b0-30f0a05ec432.md) · *technology*
+- [China’s 618 online shopping event marks first-ever sales drop](0086c19c-b2d3-4a5f-aea5-5c3096577f10.md) · *ft*
+- [What the Greens want in exchange for backing von der Leyen](0326d022-ff89-4567-bb3f-cc0b052b812d.md) · *ft*
 - [Is economics a losing game for women?](e1d2a4d4-df3e-43ac-ba67-0aaf6b51dc45.md) · *alphaville*
 - [European markets have been on a wild ride](b1aab35c-73bc-4f2c-a112-0039c244a0a7.md) · *unhedged*
 - [SoftBank’s Masayoshi Son says past investments ‘just a warm-up’ for AI bet](08675335-31eb-4b6f-849a-34ae5795f555.md) · *technology*
@@ -60,8 +68,10 @@
 - [UK election updates from June 21: Conservatives lag other parties in large donations](e9602be9-c989-4e7e-9855-eb34f8e535e4.md) · *ft*
 - [South Korea to consider supplying arms to Ukraine after Putin-Kim pact](34439f7d-e546-40eb-92e5-54aa0224ecbe.md) · *ft*
 - [How to pack for a family holiday in North Wales](3c7ab3a4-ff02-4e4d-b22b-c28d53cf64cd.md) · *ft*
+- [How to pack for a trip to south India](20e9b5e0-6010-4eb2-8d7d-2f48422ea6db.md) · *ft*
 - [Four of the best beach clubs](c48028a2-090b-4ec9-801e-449893ab3126.md) · *ft*
 - [When brutalism meets botany](989a1d18-97e9-4065-86fe-f7b2d726bc93.md) · *ft*
+- [How to pack for a French Atlantic escape](f91467bb-662e-4b73-9451-762a0d4b5d09.md) · *ft*
 - [How to pack for summer like a travel editor](f215a8e4-c160-44c5-aaff-ba121b34d72d.md) · *ft*
 - [The HTSI summer packing guide](7054416a-149a-4f33-9448-e445c5a12cd5.md) · *ft*
 - [How to pack for Glastonbury](2ad86d9c-060b-4473-8dce-4ab1f340c3c6.md) · *ft*
@@ -72,6 +82,7 @@
 - [French businesses blame political uncertainty for drop in orders](071f13a2-147a-45db-bae6-566ae93116d0.md) · *ft*
 - [FTAV’s Friday chart quiz](0d29f5a3-fb4c-4df1-bd39-4b55facd521c.md) · *alphaville*
 - [Labour offers £1,000 bonus to hundreds of campaign staff](6c87b108-7a09-443f-ad23-81843622f074.md) · *ft*
+- [Best summer books of 2024: Pop music](e256c060-dcb6-4450-acca-42c0c644a4fc.md) · *ft*
 - [Best summer books of 2024: Young adult](566ca5d8-0fe3-4fb0-abea-9cf9dc36acf9.md) · *ft*
 - [Japanese banks prepare for battle over directors’ climate qualifications](9fbb9e3d-6a02-4dc5-8c8d-66ca3a29c4a0.md) · *markets*
 - [Best summer books of 2024: Crime](bfab580b-7605-4926-8905-c691f0727eed.md) · *ft*
@@ -79,10 +90,13 @@
 - [Is this the Tory death spiral?](b46ea429-a0b7-48f0-b158-100a41dc9031.md) · *ft*
 - [China threatens death penalty for Taiwan ‘separatists’](eac10230-8436-4e7e-9999-816797afbd58.md) · *ft*
 - [Keir Starmer: ‘People need hope, but it needs to be realistic hope’](a2e89da6-8144-4750-a4af-2114c94f9e7f.md) · *ft*
+- [Foo Fighters review — Dave Grohl’s band revel in the power of pure rock and roll](c80013a2-2c6f-401a-b327-a43178f9e94a.md) · *ft*
 - [Czech party deals blow to Emmanuel Macron’s group in EU parliament](75dd8076-464f-4506-87f6-25030a9a6db7.md) · *ft*
+- [FT Weekend Quiz solutions](6c0d8101-466b-45c2-a8c7-58c403380fd7.md) · *ft*
 - [Cryptofinance: Tether’s new take on the gold standard](859e5155-b69c-4037-9f9d-8e902b25cdc6.md) · *markets*
 - [Borrowers kept on hold by Bank rates decision](0d7e9e75-5171-4a6c-811d-7763902f24a6.md) · *ft*
 - [FT Weekend Quiz: game from ancient Greece, Argonauts and Brad Pitt](fb518489-87ff-4522-8129-e10bfe1f75ef.md) · *ft*
+- [FT Weekend Magazine Crossword Number 696](c0c5f65b-aee5-4bd2-a923-7f693ac2b4cb.md) · *ft*
 - [UK train operators review thousands of fare evasion prosecutions](6609dae0-1084-4000-989d-054541969014.md) · *ft*
 - [What’s driving the UK’s wealthy towards the exit?](383587ee-5b31-4549-9392-2f0b4612ef8b.md) · *ft*
 - [The story we’re missing on the Washington Post](1dcce3d9-f667-49e7-ba17-d4f879acd9ca.md) · *martin-wolf*
@@ -95,6 +109,7 @@
 - [How to break out of the climate doom loop](13c889e1-d278-4127-832f-2493ad4fc3b9.md) · *ft*
 - [The Kremlin princelings cementing Putin’s rule](f34d6b64-f802-43d9-b919-33f6bdd3c59c.md) · *ft*
 - [Should you really open the Bank of Mum and Dad?](a6e0cca9-46bb-4005-81a2-e01ce7ade5cc.md) · *ft*
+- [Labour receives 15 times more in large donations than Tories](2801cd9d-14b1-42c0-ba5a-8f795b6b097e.md) · *ft*
 - [OnlyFans executive had bank account frozen over platform’s links to adult content](48e5d1a9-a132-4b11-8be8-47f63903f1c1.md) · *technology*
 - [The rise and rise of the rose](294003e5-d6c0-49e7-b0cd-3e5aff4439a2.md) · *ft*
 - [US unveils draft plan to restrict investment in Chinese technology](700a63a4-d643-4bd3-8333-42dd90c5e26a.md) · *technology*
@@ -113,9 +128,15 @@
 - [BoJ still on course for one more, larger hike in 2024](3355c2be-38e3-4580-8ac0-3f7756dc7f40.md) · *ft*
 - [Ignore the populist noise, Britain’s moderate mould won’t break](06df22e9-ddfc-46cb-9462-0830f844a59b.md) · *ft*
 - [Why corporate bonds are so hot right now](38e07d78-d8c6-4224-8b58-a06558ca75d6.md) · *markets*
+- [Letter: A naming and shaming pressure group’s telling ask](97604dfc-e910-496c-892b-8467dedaa95d.md) · *ft*
+- [Letter: I grew up in the shadow of an English film studio](6ef3dfa1-a243-4e38-a84f-f47db6368053.md) · *ft*
+- [Letter: Your FT lunch guest shows an appetite for risk](95f32463-8827-4eaf-be04-28d4213f283d.md) · *ft*
+- [Letter: How America is sliding towards a Banana Republic](3b1f3b63-9570-49f7-b2b9-4b090d3f08cf.md) · *ft*
 - [Letter: Furnishing the Brownings’ Florence apartment](11b66e10-1ac0-490d-96ae-f42b30e93d7c.md) · *ft*
 - [Letter: UK politics recalls Sicilian novelist’s famous paradox](86a09bc4-1307-46d9-a230-4be82814464c.md) · *ft*
+- [Wealthy foreigners step up plans to leave UK as taxes increase](8bdd74b2-b8f6-4439-897c-58562c8f351a.md) · *ft*
 - [Letter: CGT rate should encourage people to sell not hoard their assets](09c6bdf6-9677-48c7-81ac-f3058541813b.md) · *ft*
 - [Correction: Lina Mendoni](f56235a2-d9ae-485e-a7cf-4a11be6b4473.md) · *ft*
+- [Correction: CBE recipients](29e33e73-8cfd-495f-a6d1-f5cad2943558.md) · *ft*
 - [FT Crossword: Polymath number 1,288](a09c5b24-6a73-480e-8de2-4c068f798199.md) · *ft*
 - [FT Crossword: Number 17,769](3396dd8b-b5dd-489b-9ec6-c02043278fc8.md) · *ft*

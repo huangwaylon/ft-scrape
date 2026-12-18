@@ -1,16 +1,59 @@
 # 2024-07-21
 
-12 articles · [July 2024](../README.md)
+55 articles · [July 2024](../README.md)
 
+- [Veuve Clicquot CEO: ‘Let’s break the chains to consuming champagne’](86702622-e1c1-42fe-91e6-c5a463a4c838.md) · *ft*
+- [The Zawose Queens — Tanzanian musical dynasty on a European tour](668b6b94-3328-4060-bbcb-578288e87f37.md) · *ft*
+- [The retro charm of ‘getting your colours done’](3c7df02e-f4e6-4212-93b4-24aa4ba427f0.md) · *ft*
 - [Google co-founder backs biotech studying psychedelic African shrub](5ed7daee-3d03-45d1-876b-52d81f0e2b68.md) · *technology*
+- [We must not mistake China’s success on green energy for a global one](3043fca2-111c-441f-985b-557aa2efa3a0.md) · *ft*
+- [Azerbaijan hits out at EU for failing to agree long-term gas deals](99772c5e-6506-4331-82f3-90d9b6911ed5.md) · *markets*
+- [Four awesome African escapes](3370c5de-fac4-43cb-8baf-57786d3cc52b.md) · *ft*
+- [BP and Shell among UK companies mounting push to ditch paper shares](0adc39bd-4f41-49d3-9f80-90513484790e.md) · *ft*
+- [Taiwan’s military drills turn serious as China threat escalates](d30d4eb5-5357-420d-b5c7-5a5fcd1dde1c.md) · *ft*
 - [Wine market’s future is far from rosé](7dc2e39a-b28e-472d-8424-97ecf4eb796d.md) · *lex*
 - [Ratcliffe’s race to reboot Man Utd extends beyond the pitch](f7991578-4de3-4533-a071-19915c2c4f07.md) · *ft*
+- [Donald Trump overtakes Joe Biden in campaign fundraising](cc1116c6-a869-43d7-8fad-8432215f651d.md) · *ft*
+- [Boeing crash families tee up fight with US prosecutors over compliance monitor](2977d80d-713d-4412-9dce-a655b65fc633.md) · *ft*
 - [Nippon Steel hires Mike Pompeo in lobbying push for $15bn US Steel bid](3519e48d-07d7-449b-a766-6b3ef74db84a.md) · *ft*
+- [Companies drop DEI targets from bonus plans on pressure from conservatives](63ac21a5-9929-4bc3-9089-03299f023bcd.md) · *markets*
+- [Deadline looms for Warner Bros Discovery with NBA broadcasts on the line](dab70fc0-acf5-45d7-8b7e-8b1e3b7cc330.md) · *technology*
+- [How rich donors are targeting US medical school tuition](798133a3-f9f9-4f39-9cc0-5370ac43350a.md) · *ft*
+- [Bangladesh top court scales back job quotas that sparked violent unrest](cedfd459-6306-416a-ba22-ec126366a71e.md) · *ft*
+- [Rachel Reeves hints at imminent above-inflation pay deals for teachers and nurses](8499200e-da15-40ee-8fc8-243490d189f8.md) · *ft*
+- [NHS hack prompts tougher UK cyber security rules for private providers](2388ff54-2fae-4893-87df-fd3c259bfcf6.md) · *technology*
+- [Is US economic growth slowing?](e88e13c0-5064-4d7d-974b-5df11336428c.md) · *ft*
 - [The lightness of Beijing’s third plenary](e286b893-40f7-410c-ad3d-12e422876799.md) · *ft-view*
+- [Start of the Paris Olympics and Netanyahu goes to Washington](4fc9b9c3-553c-45ea-ad22-686f0d965e26.md) · *ft*
+- [Joe Biden drops out of US election and endorses Kamala Harris](65395be8-2bd6-4f32-8af5-9a4a912e08ad.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](032e4a12-8235-4451-aacc-a23a3464839d.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](09926cd8-06fe-4745-8e50-4d2096324e85.md) · *ft*
 - [Joe Biden’s withdrawal: as it happened](19044205-7456-453b-a70a-b5c172575b83.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](2e011751-8871-43e6-a3a9-7f66730cdf41.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](332fd619-335b-4eb4-b745-dbca7c806f56.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](392b7604-2826-4df2-bcf0-a42d12a1b5b7.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](423f4bb5-cb41-402d-b61e-c2bc68ea72c4.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](495d007c-761d-48f4-80ce-642abf66596a.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](4a6db23a-7c5f-493e-b731-908102319436.md) · *ft*
 - [Joe Biden’s withdrawal: as it happened](530a51c1-0119-4d2a-aa13-ac5cce66d4e6.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](653a6d15-5751-46d9-b49f-22780f9cef78.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](776ced40-0066-49df-84c5-0dfde82784eb.md) · *ft*
 - [Joe Biden’s withdrawal: as it happened](95f4d771-2aaa-4fa0-ad49-ad394e8156ad.md) · *ft*
 - [Joe Biden’s withdrawal: as it happened](97288518-d763-4d1f-be1a-a5c27b4729d8.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](97e8f98c-0f8c-4a1f-8da0-0631560579f8.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](9a791f69-26a6-4ae8-a726-9e243c7ab2e8.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](ac804e4a-1f42-421a-973c-634b0107f40e.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](d7a6bb88-bdd6-420d-8c45-9cd0a9ab2a33.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](dc9c9860-4f92-4cd4-ad56-a9cefca20321.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](e2309e66-8262-4640-adc6-6e038957161d.md) · *ft*
+- [Joe Biden’s withdrawal: as it happened](e34085b0-1a08-441f-929d-ac262abb979d.md) · *ft*
+- [Joe Biden’s historic decision puts Kamala Harris in uncharted territory](a74c1554-31da-4ee4-840b-d483e58f563c.md) · *ft*
 - [IB Geography class: Low traffic neighbourhood schemes drive wedge between communities across UK](56ec541b-1d0d-40ae-965e-348bb6511023.md) · *ft*
+- [IB Geography class: UK becomes first European country to approve lab-grown meat](38db2434-896d-43d1-85cb-86334f9c99f3.md) · *ft*
+- [Business class: UK cycling industry struggles despite road and track success](f26c162e-39a9-4445-834d-bba642a5ee46.md) · *ft*
+- [What Kamala Harris must do to secure the Democratic nomination](46f8cc7b-a05d-4462-a5aa-c1df619e9180.md) · *ft*
+- [Joe Biden’s withdrawal from election marks abrupt end to storied political career](b29133a4-6551-4d8d-8266-a2fff593dc92.md) · *ft*
 - [FirstFT: Joe Biden drops out of US election and endorses Kamala Harris](e47bf89a-ee27-47f2-a2f8-e170d042ce88.md) · *ft*
+- [Leading Democratic donors swing behind Kamala Harris](a2dda12b-17fe-46f7-908c-957ff5f4d642.md) · *ft*
 - [FT Crossword: Number 17,794](b56a1344-0ff8-4d0d-8bd6-76c7b43bccca.md) · *ft*
+- [Northern Rock ‘mortgage prisoners’ sue TSB](51784280-993d-40dd-b5c1-5d226123c57e.md) · *ft*

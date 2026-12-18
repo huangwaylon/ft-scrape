@@ -1,6 +1,6 @@
 # March 2025
 
-289 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
+290 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -17,7 +17,7 @@
 | [2025-03-21](21/) | 16 |
 | [2025-03-20](20/) | 14 |
 | [2025-03-19](19/) | 16 |
-| [2025-03-18](18/) | 17 |
+| [2025-03-18](18/) | 18 |
 | [2025-03-17](17/) | 9 |
 | [2025-03-16](16/) | 2 |
 | [2025-03-15](15/) | 2 |
@@ -36,6 +36,6 @@
 | [2025-03-02](02/) | 1 |
 | [2025-03-01](01/) | 2 |
 
-**By section** (an article can be in several): equities 94 · alphaville 85 · lex 53 · ft-view 24 · unhedged 21 · martin-wolf 7 · gillian-tett 5
+**By section** (an article can be in several): equities 95 · alphaville 85 · lex 53 · ft-view 24 · unhedged 21 · martin-wolf 7 · gillian-tett 5 · markets 1 · technology 1
 
-**By source**: listing 289
+**By source**: listing 289 · sweep 1

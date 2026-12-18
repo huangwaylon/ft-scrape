@@ -1,6 +1,6 @@
 # 2024-06-08
 
-40 articles · [June 2024](../README.md)
+56 articles · [June 2024](../README.md)
 
 - [Scarcity of organic cows puts pressure on UK milk supplies, warn experts](82ff5983-249c-4138-98dc-d4d5faca65b7.md) · *markets*
 - [Nigel Farage banks on older voters in race to become MP for Clacton](45707c71-cd70-4064-a109-1118854c0c16.md) · *ft*
@@ -10,35 +10,51 @@
 - [Art Basel 2024](205590a7-5e8e-4278-823f-6810d0908a83.md) · *ft*
 - [Nora Cortiñas, campaigner for Argentina’s ‘disappeared’, 1930-2024](c5fae7cc-dfb0-48c4-9dad-6bf748efb982.md) · *ft*
 - [The curious case of central bank convergence](8f14e64a-153b-4dbe-99aa-55eb24e80933.md) · *ft*
+- [Food courts and pharmacies are Basel’s hottest new art spaces](dd37ae39-04b6-4719-9611-66b09c8614d0.md) · *ft*
+- [The stories behind 10 classic reggae tracks](325c0728-2e14-4550-b770-d109abcf897a.md) · *ft*
 - [Basel Social Club moves from factory to farm](a9d3bfba-8b2d-4616-9487-7608d713a847.md) · *ft*
 - [House museums #71: Bertolt Brecht](6d2667e0-a62c-4534-8fca-b2b8c30a35f8.md) · *ft*
 - [Beijing’s new world order](050701cd-b5fb-4a4b-8887-97abdff274b8.md) · *ft*
 - [Anna Uddenberg’s sculptures of seduction, submission and control](b5fa0e93-e7df-45f3-ab0a-0483d7b7791a.md) · *ft*
+- [How to make an excellent salad dressing](583109cc-062a-44c0-a6b4-a2cba76567c5.md) · *ft*
+- [Vilhelm Hammershøi, Basel review — powerful emotions behind the stillness and silence](377a8114-818e-4e1a-82e8-70b732c38f2f.md) · *ft*
 - [Arcadia, Bally Foundation review — artists on the quest for an ideal state](da109a33-293a-4199-b711-1d14136b6940.md) · *ft*
 - [EU to target UAE buyer in first anti-subsidy probe](3b824df8-73e9-4ae9-a6bb-fbf00595c454.md) · *ft*
+- [The Fever-Tree founder on a mission to gin up the sherry scene](396355a0-7644-4409-b412-d79e6efa2962.md) · *ft*
 - [What the Trump effect means for TikTok](21c23375-d728-4892-a6a0-c76b51bc4185.md) · *lex*
 - [‘Each show is conceived as a revelation’: Vicente Todoli on the Pirelli HangarBicocca art space](380ea689-ae52-4028-9bf7-ca5554108bb5.md) · *ft*
+- [Way off the beaten track in Brazil’s diamond country](8420f0ab-fbaa-4c5c-812c-292f6ea9a684.md) · *ft*
 - [Art Basel faces volatile economic backdrop and ‘generational shift’ as fair opens](dcd831c5-d4b7-4feb-af57-26dae99b473a.md) · *ft*
+- [The beauty and burdens we carry](9e93a033-7d6c-45c7-8580-64c2b4ba89a6.md) · *ft*
 - [Melissa Thompson’s recipes for a better barbecue](5bd274b5-7d9d-41f8-9393-df40ac6ae3a8.md) · *ft*
 - [Why do so few cities have everything?](f3cbd206-c198-4db7-b621-18238d433b79.md) · *ft*
 - [The immigration mess is a nightmare for both the Tories and Labour](9f14f311-f967-4200-bcd1-d37782d91d33.md) · *ft*
 - [Balkan artists step into the spotlight](9c2e7d22-142a-43fe-b96e-af675717a73b.md) · *ft*
 - [IPO of Bill Ackman’s Pershing Square sets up test for the hedge fund world](4d37de0a-52a3-43a5-be53-47b2c974250d.md) · *markets*
 - [When We See Us, Basel review — a compelling century of Black figurative painting](67d0a36b-8d28-4bf5-b068-411a0b9eab35.md) · *ft*
+- [Betting on general election outcomes](bd66472e-e652-4279-9ea1-f4bc435fa1ac.md) · *ft*
 - [Artist Agnes Denes: ‘When I first started talking about ecological concepts, they were laughing at me’](346ad7e8-9ddf-4802-9658-053d1c5758a8.md) · *ft*
 - [🎧Podcasts for the weekend](ae529ba0-9536-4d20-9cc5-9f36be07ef50.md) · *ft*
+- [The Fendis on family, fragrance and future direction](895ab5a1-37ee-4dc0-8293-5ca50acf7177.md) · *ft*
 - [Collector Haro Cumbusyan: ‘I am drawn to works that are outside of my comfort zone’](1a1723b9-260f-4548-8267-69419316da42.md) · *ft*
+- [Mexico’s elite struggles to comprehend left’s landslide election win](9bf9d829-6fac-4a8c-8abf-6fda171a1ca7.md) · *ft*
 - [Marriage à la Rupert Murdoch](80706acb-86ac-4c42-8479-73414e5c3076.md) · *ft*
 - [The man with the missing heart](56e0f3f7-702f-4f04-acfe-fc9c3f8e0014.md) · *ft*
 - [What happened to liberal conservatism?](21cebba5-8dfd-4cf8-ad3d-ae1f4a81d9cc.md) · *ft*
+- [Transcript: Swamp Notes — Silicon Valley warms to Trump](21128f26-e85d-4712-ac84-9a8b14caeff9.md) · *ft*
 - [Man City legal challenge exposes Premier League splits on spending rules](4c64cfb0-8cb2-4f5a-b64e-550450cd508c.md) · *ft*
 - [How John Henry thinks about sport](15be6dd1-f87a-4002-8158-ca3cb24a4eed.md) · *ft*
+- [Norway’s oil fund to vote against Musk’s $56bn Tesla pay award](cfc9a674-8d7f-4b79-8104-14f7080a1255.md) · *ft*
 - [HTSI editor’s letter: life in the fast lane](689edd55-51b3-4146-a5ad-e3b74e870479.md) · *ft*
 - [A first look at Emily Nixon’s new jewellery for men](413f9500-b2e6-4090-aaba-4350fa803515.md) · *ft*
 - [The EU’s post-elections future](a23b9cc4-04c3-4e34-a155-4c6d101080cc.md) · *martin-wolf*
+- [Manchester Airports Group seeks international expansion](a14fb413-7e51-4cbf-8524-f1d7a0d88604.md) · *ft*
 - [IMF warns US on ballooning fiscal burden](134cc7f3-f2df-43c9-b1b1-e58e6363781a.md) · *ft*
 - [Hedge funds raise bets against European government bonds to two-year high](d9dbfd65-f9c7-4300-8b3c-00577b76a630.md) · *markets*
+- [Israel rescues four hostages in Gaza but scores of Palestinians killed](66a6e1df-c675-4556-a4ac-d85da83e3fd8.md) · *ft*
 - [Labour outspent Tories on early ads after Sunak called snap election](9d57c46e-bdf9-4f27-9cf4-6ae209111922.md) · *ft*
+- [Taylor Swift shakes off cold to electrify crowd of 73,000 in Edinburgh — live review](e77d0ef9-da08-4c74-b12d-81e55866d046.md) · *ft*
 - [Charities create fund to invest in spinal cord injury companies](93234331-688c-4fde-823c-c1a8168011b2.md) · *ft*
 - [Colombia halts coal exports to Israel in protest against war in Gaza](c63d2012-43bc-4924-9158-a72b42918ee3.md) · *ft*
+- [Rishi Sunak vows £12bn in welfare cuts as part of back-to-work ‘moral mission’](2fa592d0-5a05-4484-b365-ba65cdf94c86.md) · *ft*
 - [Sunday Number 45: US Puzzle](fa71a552-00ed-4eb4-9454-fab688be7a59.md) · *ft*

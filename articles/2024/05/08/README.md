@@ -1,6 +1,6 @@
 # 2024-05-08
 
-156 articles · [May 2024](../README.md)
+160 articles · [May 2024](../README.md)
 
 - [Letter: Emerging economies and smart industrial policies](93359b89-fdff-4d7a-81f4-6a583e0a2c85.md) · *gillian-tett*
 - [Letter: Global trade problems — the Swiss current account](ad95f62e-6c27-4574-9315-9cd32eaacf52.md) · *ft*
@@ -76,6 +76,7 @@
 - [Miró Quartet: Home album review — expert performances of two new works](79d76ede-5147-4cc0-9c4c-ae1f841fd339.md) · *ft*
 - [For Putin, Gaza is an endless gift](368207df-f52d-43d1-a9cf-a13121a55574.md) · *ft*
 - [Chess: Magnus Carlsen in action on two fronts simultaneously](92318a16-15c8-49af-b563-624a7b04b601.md) · *ft*
+- [All Fours — Miranda July on a mid-life reawakening](43629720-39e8-42fa-bad1-834ddd48af5a.md) · *ft*
 - [Closure of Beigel Shop leaves a hole in London’s East End](338c54a9-18fe-4919-a569-3cf8b1bc4d20.md) · *ft*
 - [Aston Villa aims to ‘kick the door down’ to the Premier League Big Six](81eb92db-3e7d-4b45-a1a4-89f78530b87e.md) · *ft*
 - [The Tory right has one last job for Rishi Sunak](54781027-8379-4717-8529-500ae81b9347.md) · *ft*
@@ -95,6 +96,7 @@
 - [Volkswagen warns Brussels against raising tariffs on Chinese electric cars](7441f808-8302-4344-a0b9-3f52d86e9d90.md) · *ft*
 - [Fox hopes for US election ad boost after ‘disappointing’ primary](13dc914f-c05a-4ba8-8f3d-b022c0e0dcf7.md) · *ft*
 - [The Cherry Orchard, Donmar Warehouse review — Chekhov’s drama becomes a play for today](5ed2f4ee-ae2b-4f5d-81ad-b4c2cf9f3445.md) · *ft*
+- [Austria’s Raiffeisen scraps Oleg Deripaska asset swap deal](4a3ebb27-2426-4891-917e-0117a628134c.md) · *ft*
 - [Look sharp in the season’s best pointy shoes](54813f8d-6b54-441f-a29a-ef27eae7ffe5.md) · *ft*
 - [Why is CEO-churn on the rise?](227a4a45-2231-4040-b4dd-480b572d7ea6.md) · *ft*
 - [Ron Miles: Old Main Chapel album review — live set pays tribute to the late trumpeter](b0f174c1-1df2-4ccc-8a68-342949631d79.md) · *ft*
@@ -109,6 +111,7 @@
 - [Riksbank rate cut foreshadows June ECB meeting](84509c40-c90d-4cae-a0fe-ee9769ef7027.md) · *markets*
 - [Labour draft angers unions with vow to consult business on workers’ rights](dd620715-78bc-4c82-a562-cb2967ba3069.md) · *ft*
 - [200,000 people in Wales live near land contaminated with heavy metals](7afd4893-b0a3-46e1-af3b-f353c3ea7889.md) · *ft*
+- [Airbnb wary of slowdown after early Easter sparks jump in profits](43dc1c3a-128a-4b79-8ae4-28c7cd787824.md) · *technology*
 - [The great pandemic vaccine bubble, charted](b0074dfc-42ef-40b1-adcc-f5c59e350fd5.md) · *alphaville*
 - [Arm shares drop as revenue forecast falls short despite AI boom](7e4541d1-6736-40cc-a5e9-fb2550894e22.md) · *markets* (equities, technology)
 - [FirstFT: US will stop sending weapons to Israel if it invades Rafah, warns Biden](deafb37c-96a5-4a47-b914-a91da95d2872.md) · *ft*
@@ -123,6 +126,7 @@
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](30635300-fc39-4757-aee1-ce0043db4461.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](30d99ae7-7624-4645-943f-1e6f76b89b40.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](322df624-f80f-4618-a754-efe79c2d5cc0.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](4da5cddc-4f67-4951-bf07-11f991c606f4.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](54acfa06-baaf-46fd-8f86-6ee0e3902584.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](59095508-7fc1-4abd-8b51-a572f9dbcec3.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](5de51c67-ba16-4935-8de1-1fa60af3330c.md) · *ft*

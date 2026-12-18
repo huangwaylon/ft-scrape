@@ -1,16 +1,79 @@
 # 2024-08-08
 
-12 articles · [August 2024](../README.md)
+75 articles · [August 2024](../README.md)
 
 - [The great sell-off and why the Japanese market trades like a penny stock](b1a9bdbc-39ee-45fa-b7d7-6d1f03b9c3b5.md) · *equities*
+- [Letter: Welshman’s observations about the English riots](9b92e8d5-f66e-4254-980b-956f559e38f2.md) · *ft*
+- [Letter: Why women don’t feel medical profession takes them seriously](a1d1b772-b3e3-4282-889f-94b3cf4405a4.md) · *ft*
+- [India’s Bangladesh bet backfires after Sheikh Hasina ousted](6961f171-d433-4fab-90c9-8fca790547d6.md) · *ft*
+- [Transcript: Is the Middle East heading for all-out war?](39148f23-d185-43dd-a7b0-9469f4806c17.md) · *ft*
+- [The Anthropologists — watching the humans](23d5d7a4-714c-4b81-8527-f6890ab4d311.md) · *ft*
+- [The Voyage Home by Pat Barker — a classic tale of revenge](8ad4e69e-0dce-48ec-a72c-2d732c44fea1.md) · *ft*
 - [Pension funds are not winning the argument on costlier, riskier assets](0a78c54d-6acf-407c-a541-2fb8ec49d79a.md) · *lex*
+- [War in Sudan is being fuelled by a web of external actors](92b07d11-625e-4b8c-8260-03407b0d6b51.md) · *ft*
+- [Noah Lyles targets 200 metres victory after Olympic photo finish](b4d928a7-e1e3-4012-b300-f77a375ac1c8.md) · *ft*
 - [ETFs smash previous record for monthly flows in July](b57a26a6-9ecb-4313-adb3-3894735aefeb.md) · *equities*
+- [Google and Meta struck secret ads deal to target teenagers](b3bb80f4-4e01-4ce6-8358-f4f8638790f8.md) · *technology*
+- [Playwright Benedict Lombe: ‘I don’t start with characters, I don’t start with plot, I start with feeling’](bb99ed1c-872f-4d7f-98cb-7dbca214c2f2.md) · *ft*
 - [Funds offering protection from volatility fail to deliver in sell-off](2d2ce18b-f842-4912-babf-f4b8c1190c0d.md) · *equities*
+- [Venezuela ramps up fear campaign after disputed presidential vote](06c558f6-5967-4a91-a358-3ee102147016.md) · *ft*
+- [The Latino swing voters who could decide the US election](a0847d8b-6301-4248-b1cd-e9b79b426552.md) · *ft*
+- [US defence tech start-up Anduril raises $1.5bn at $14bn valuation](0288e293-84a1-4098-b860-43888d673084.md) · *technology*
+- [Transcript: Google and Meta’s secret deal](a89d3f72-54c6-448f-b2a1-dd46730d0e98.md) · *ft*
+- [Skateboarding medals at Paris Olympics](3aa5f210-e1b8-4368-b536-fd32ec15a139.md) · *ft*
 - [The carry trade reconsidered](a94ee269-b921-422f-90e6-0affb7c31683.md) · *unhedged*
+- [HP’s China shift and Infineon in Malaysia](840ba9eb-a2af-4771-a6a8-cde8d0758fe1.md) · *technology*
 - [FTAV’s further reading](267e8469-bb77-45c6-8dab-b62c6600b4e6.md) · *alphaville*
+- [Separatist leader Carles Puigdemont evades arrest in Spain](7435c5a6-a228-4c3d-92be-c1545109e8f1.md) · *ft*
+- [Rheinmetall amasses record orders amid Ukraine and Gaza wars](13245b8e-ced0-4172-ac78-80c38d201c2c.md) · *ft*
+- [Hawkish BoJ summary of opinions points to further hikes](e31b1d38-4b4d-44fe-a464-c3c5c3b0dff6.md) · *markets*
 - [Continental’s split could spark a European auto roll-up](a529539c-c027-44d8-a8ca-0cf4d1a6d446.md) · *lex*
+- [‘Cash is king’: Why Glencore kept faith with coal](558122f6-d78d-4330-874d-64df5770a213.md) · *markets*
+- [I went to Paris, and all I got was this lousy gatekeeping](b97fa7c2-4012-42da-a10e-aa698de75557.md) · *ft*
+- [Don’t bank on a put from Jay Powell’s Federal Reserve](f6918a3e-bfcb-43f7-b697-ab67066844f0.md) · *ft*
+- [Not just a vase – the rise of ceramic furniture](6eaa869c-2d6a-4b64-985e-e91e7318df30.md) · *ft*
 - [Product patriotism isn’t pretty for Asia’s beauty groups](6b101349-55b1-4a72-bb21-0b77bf3c5f03.md) · *lex*
+- [Israel’s allies condemn far-right minister’s Gaza starvation remarks](8885c13c-eada-4bf8-b896-f7a242ade641.md) · *ft*
+- [Bridge: defenders’ blocked suit provides declarer with relaxing time](12d42879-0929-4d7b-abec-9b0e82bb7b9a.md) · *ft*
+- [Slip TV review — larky multiverse dramedy tackles early mid-life ennui](4c566ed5-0f4d-4b1d-ac4a-7a0cfef330f4.md) · *ft*
+- [Mammoth — an uneasy study of alienation](6576949f-ab67-4888-8e58-06a51c23bf79.md) · *ft*
+- [Eli Lilly raises outlook on bumper sales of diabetes and weight loss drugs](0483afac-6a3a-431e-8555-57a7cc382e5f.md) · *ft*
+- [Radical film review — the true story of Mexico’s most inspiring teacher](70526d5d-5279-4ba5-8855-8dfd1db993e3.md) · *ft*
+- [Tuesday film review — Julia Louis-Dreyfus and a parrot star in wrenching tear-jerker](549ad966-e693-470c-8eda-cd7829db6309.md) · *ft*
+- [Kremlin rejects Budweiser owner AB InBev’s plan to exit Russia](a4efecae-1249-4162-8979-933cc7258304.md) · *ft*
+- [Harris and Walz hit the road touting freedom as their message](7dd6c4c8-8b50-4b90-9ea1-ce9e9477b0e5.md) · *ft*
+- [Coutts’ asset management head Mohammad Kamal Syed resigns](ef63e98a-c826-49b6-b25f-2d76ec239f4f.md) · *ft*
 - [Sorry, but it’s time to start caring about Local Government Pension Schemes](8c23da17-36bb-43c0-a1de-f2d56a57aa35.md) · *alphaville*
+- [Entain raises forecasts after boost from Euros football betting](77300a8a-71de-40cb-88d9-44bc62b61a06.md) · *ft*
 - [Europe’s struggling debt collectors just need the credit cycle to sour](0c9d02ac-6e54-4fd6-a244-374a02ba6d87.md) · *lex*
+- [How we generate scenarios](a7173b35-c4a5-4416-9684-76a19933b53e.md) · *ft*
+- [Munich Re chief expects reinsurance prices to stay high](80abe7c0-e722-4224-8bf2-77bacab195f5.md) · *ft*
 - [Market gyrations reflect fears about the unwinding of QE](c6596fdd-d184-4dee-b6ff-f70c7081003a.md) · *equities*
+- [Kamala Harris must face America’s nimbyism head on](19cebcea-9b23-4a6c-a144-8704c72b2a35.md) · *ft*
+- [Apple makes further App Store changes in bid to avoid EU fines](2bbac726-28d3-47bf-8b9a-881611c8a27e.md) · *technology*
+- [Far-right riots centred on England’s deprivation hotspots](c8317b53-ce27-42fc-bd67-59f9ac9267c9.md) · *ft*
+- [The Harris-Walz upswing](8564e980-2749-49ba-ae5a-7f635b65fc40.md) · *ft*
+- [Labour donor gets senior Treasury post under Rachel Reeves](85cb4ace-73f6-45ee-a3be-4e46839eaa12.md) · *ft*
+- [What’s up with Bill Ackman?](e28a007f-5a8e-465c-87b1-6732bd41d854.md) · *ft*
+- [Mexico’s central bank cuts interest rates as economy slows](cb749532-5e10-4b67-912f-0a1263758cd5.md) · *markets*
+- [FirstFT: Wall Street surge powers recovery in global financial markets](6dfe54f7-8244-4d7f-820d-27dc000a176c.md) · *markets*
 - [US stocks end rollercoaster week back where they started](cf098c19-ba4b-40d8-9334-8ee29a07a381.md) · *equities*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](0ab8d4c7-63d6-46da-9cec-fe0a81d15e3d.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](0c37472b-361c-4e7b-a586-90e41f6433e1.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](25eb3268-74ed-4474-937e-f0af09740d5a.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](44d8273b-426d-40da-9f80-931ae6870244.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](4b96c78d-e2a5-4216-82d8-172e6a303f38.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](4f2ebbfb-871f-4697-98a7-ecb09dafe30e.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](5ad36f25-e190-49d8-9a6f-298551f6a5db.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](743e1906-040c-4ab6-8cf3-264571c2ddce.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](79df6dd7-02a4-443e-afac-594b9c993a94.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](7dff2291-d617-4e90-a459-5f9175f06bd7.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](81c3112a-1dcc-4289-b94a-7dcb66e74d66.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](972b488a-f9c9-4177-bb13-8b9d4367f2cd.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](99653e61-c255-41c0-820d-20984ab31ab7.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](bce1f90b-d15d-4889-9637-8cd05c5e352e.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](cd3b0298-8050-4297-81f6-2f4084aff785.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](eaa92ece-58bd-451c-9bba-b54a091173db.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](ed98f953-deda-4e5b-b437-d0a3d4968787.md) · *ft*
+- [News updates from August 9: Brazilian plane crashes near São Paulo; US stocks end wild week back where they started](f33af851-e24b-4beb-b30d-27c1d091c7fb.md) · *ft*
+- [Elon Musk sues advertisers for not advertising on his social media platform](195af2fa-ac3d-4a8e-8484-b2a3e07af325.md) · *ft*

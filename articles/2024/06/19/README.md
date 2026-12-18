@@ -1,9 +1,10 @@
 # 2024-06-19
 
-87 articles · [June 2024](../README.md)
+114 articles · [June 2024](../README.md)
 
 - [Letter: BoE — damned if it does and damned if it doesn’t](f17366a3-8916-4a6d-bc3a-26722b309d1c.md) · *ft*
 - [Letter: Don’t treat building affordable homes as a cost](1c1ffc21-0321-4949-9923-33d8e99e3520.md) · *ft*
+- [Letter: Significance of ANC deal with former racial rivals is profound](2189dda4-cc31-4f39-b67d-256adc8e87ca.md) · *ft*
 - [Letter: Patent lawyers are guilty of disingenuous AI claims](3a790231-2f47-4dc9-b468-0089ffa2cbdd.md) · *ft*
 - [Letter: Did G7 miss a trick in its frozen Russian assets plan?](f16ef634-9ca7-427b-ae11-73763c5344b1.md) · *ft*
 - [Letter: How Europe avoids a ‘Colonial Williamsburg’](7eabb17f-5289-4120-8706-bc1c5c733dee.md) · *ft*
@@ -11,10 +12,14 @@
 - [Elon Musk awards himself $56bn pay cheque](3f82e27b-8a5e-4660-8881-73225e8e2590.md) · *ft*
 - [Chinese copper glut grows in sign of sluggish economy](a5fc14c0-3100-48da-8fb4-3e3a1d2ea098.md) · *markets*
 - [Transcript: Can an ‘AI interviewer’ hire better than a human?](014f5e18-3588-43be-824c-db574878c07c.md) · *ft*
+- [Willie Mays, US baseball star, 1931-2024](90fe6719-dccb-42af-9f55-e536824080cd.md) · *ft*
+- [Nvidia claims top spot](9fb88761-5b63-47da-a55b-d5882716cfde.md) · *ft*
 - [Best summer books of 2024: Science fiction](0737edb8-d51b-4623-94fd-9ac6776537bd.md) · *ft*
+- [Mirror, mirror: the infinite charm of reflecting rooms](7406d215-a1f7-43f1-bb64-64b11ad1fcf3.md) · *ft*
 - [Best summer books of 2024: Environment](22d27758-fc0f-4baf-b7a1-043d2b9d100e.md) · *ft*
 - [Jake Long: City Swamp album review — a dystopian jazz suite with an uplifting vibe](95793694-36ff-450e-9460-a3ba4035b0ef.md) · *ft*
 - [What’s trending in jewellery](0f183d8d-0cd7-406a-a9c9-b90e2fa87c21.md) · *ft*
+- [Credit card debt hits UK mortgage affordability](31da4091-08d8-4fe5-9092-b523cb931f80.md) · *ft*
 - [ETFs could seize half of current US mutual fund assets, says Citi](c096e8b2-f2df-4181-bc22-a882cb87d6c4.md) · *equities*
 - [Havas won’t get attention in an AI ad world](91068465-326f-427b-92c9-e90a487410c1.md) · *lex*
 - [Invested in the WFH argument? Home in on the evidence](1d4bceea-c593-411a-8e37-8e2b92cd293c.md) · *ft*
@@ -29,6 +34,7 @@
 - [Transcript: Nvidia claims top spot](dd5e2436-29de-4e5f-98cf-b66579ebf8ce.md) · *ft*
 - [Fisker’s ride from Apollo deal to bankruptcy](0b07add9-99f4-492f-94fe-681263397531.md) · *ft*
 - [The Singaporean firm betting on Nigeria amid multinationals’ ‘exodus’](84a7ba8a-de53-4d4e-b21a-22042c7b27da.md) · *ft*
+- [Best summer books of 2024: Sport](65c5346c-3d1b-4456-b9d3-3c942d418100.md) · *ft*
 - [Green bond issuance surges as investors hunt for yield](ee5186f4-1ecb-4f5a-93d2-e4f7ab57a35d.md) · *markets*
 - [Wanted: country risk officers to tackle climate threat](f985e17f-5e6f-4dbc-94dd-4d0c03c56de8.md) · *markets*
 - [Most stocks hyped as winners from AI boom have fallen this year](1e02d0d3-3f0b-4bd1-a79c-9fd45d1b6056.md) · *equities*
@@ -36,16 +42,27 @@
 - [Why Americans are not buying more EVs](072d7dc3-c290-47d5-b8f1-7ec5ba2c2629.md) · *ft*
 - [Bankers vs the Fed: ‘Endgame’](dca35571-2deb-4e2e-84fb-eb0bc1c37201.md) · *markets*
 - [Transcript: Bankers vs the Fed: ‘Endgame’](d77ddd78-26f6-4084-9323-d81428bacee3.md) · *ft*
+- [How the French left could derail Macron’s election gamble](49f456a1-90e0-42b1-a744-5176c2503a1d.md) · *ft*
+- [Ecuador suspends visa deal with China as migrants surge](73d74037-a06e-4f8b-8065-d48ee76aa12a.md) · *ft*
 - [UK inflation hits Bank of England’s 2% target in May](87e15930-b81d-4ce5-9e73-33e2b05548cb.md) · *ft*
+- [Canary Wharf chair George Iacobescu to step down](f2dafc45-6168-435f-9a05-eec0bb2c0707.md) · *ft*
 - [FTAV’s further reading](cefab201-b605-4255-88ba-a2818b14d187.md) · *alphaville*
+- [Vladimir Putin seals strategic partnership with North Korea’s Kim Jong Un](338c6b28-dc39-4ce3-baed-9ba978d49c86.md) · *ft*
 - [BoE likely to hold after UK inflation falls to target](84cce8b8-4ba4-4d1a-b3c6-1e5b416d7013.md) · *ft*
 - [UK election updates from June 19: Polls predict heavy defeat for Tories](05491f85-db01-4d88-8128-30fcfedd20ec.md) · *ft*
 - [UK election updates from June 19: Polls predict heavy defeat for Tories](16c69378-3f75-4c5e-b58a-90b150190408.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](428538e3-f837-4d2b-b57d-8f3a36398846.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](43bbc6ef-ff80-4f93-b774-af4d588443cd.md) · *ft*
 - [UK election updates from June 19: Polls predict heavy defeat for Tories](4fc3c986-2982-4dee-a3a5-dc5dbbd9907f.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](5afe25b4-8671-44e8-8dd8-c7ee1a5873be.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](a1faa85f-eb09-49e3-93ba-0973814e0c92.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](a51883dc-f9e4-4962-a060-002d19ec6edf.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](a80ec3f0-9421-4c51-a8e2-4853c09e0b7f.md) · *ft*
 - [UK election updates from June 19: Polls predict heavy defeat for Tories](ac7b1790-30f2-49f8-9ea3-0629b9c6bae1.md) · *ft*
 - [UK election updates from June 19: Polls predict heavy defeat for Tories](b4d6cbbe-903a-474c-8d85-6540ed117513.md) · *ft*
 - [UK election updates from June 19: Polls predict heavy defeat for Tories](b8a4af5a-d682-4a2c-8773-02dc69b32de9.md) · *ft*
 - [UK election updates from June 19: Polls predict heavy defeat for Tories](bbd737b6-57db-4bdd-91fd-cd7b24b032ec.md) · *ft*
+- [UK election updates from June 19: Polls predict heavy defeat for Tories](c2e209c3-5aa4-4413-ad75-1c33a3ffc61b.md) · *ft*
 - [UK election updates from June 19: Polls predict heavy defeat for Tories](c8eed18a-d77c-4fd7-9d43-95961cdbeeea.md) · *ft*
 - [UK election updates from June 19: Polls predict heavy defeat for Tories](ca3a6ff8-b0ee-43b1-a5c5-27127566fd5c.md) · *ft*
 - [UK election updates from June 19: Polls predict heavy defeat for Tories](cd541c9c-1b20-4e9a-b65e-a11e9fca1a6c.md) · *ft*
@@ -54,12 +71,19 @@
 - [UK election updates from June 19: Polls predict heavy defeat for Tories](ec01680f-4472-4608-b799-ba61ed550dbe.md) · *ft*
 - [UK election updates from June 19: Polls predict heavy defeat for Tories](fbc31bfa-6513-4a1a-b49d-d35bb76b8709.md) · *ft*
 - [UK election updates from June 19: Polls predict heavy defeat for Tories](ffa8ddc1-a20d-4c49-ac4b-9db48e6b094d.md) · *ft*
+- [China central bank chief warns of weaker credit growth as property lending declines](a4bca88d-1a2d-49b3-b21b-f9f01c696cdd.md) · *ft*
 - [London housebuilder Berkeley to become a landlord as sales languish](1979a6d5-415a-4f4c-922f-a5f2ddc7539c.md) · *ft*
 - [What would a far-right or leftwing government mean for France’s economy?](cb355b04-fe85-458e-bcfc-898593bd7b90.md) · *ft*
 - [Adobe’s AI-powered future hits a roadblock](0e54f5e6-a0aa-4790-97c3-d0bba38dffbb.md) · *lex*
+- [No, Keir, the real opposition is behind you](8e803797-f5ff-4e80-8a5e-c6ac359f102d.md) · *ft*
+- [Soaring popularity of Guinness helps pub group Young’s to record profit](ef904081-fe22-4654-87ba-114dc14209da.md) · *ft*
 - [Best summer books of 2024: Travel](fecc81f3-e3d7-4e82-85e7-1e076f3a2bba.md) · *ft*
 - [Modernising the locket for a new generation](0efd1cb8-3cb2-4710-af0f-381db6075631.md) · *ft*
+- [Copa 71 TV review — the Women’s World Cup that Fifa refused to sanction](c70f7ce8-ce2e-4303-8573-c1663c869805.md) · *ft*
+- [The mother of all US presidential debates](8853932b-4f81-475d-bff9-86eb3b89a025.md) · *ft*
+- [Telegraph warns £278mn loans to Barclay family companies may never be repaid](8a76440d-e104-4b7a-bf07-82f53e536d42.md) · *ft*
 - [Europe’s carmakers won’t suffer most from tit-for-tat tariffs](64185991-13e5-4bf0-853e-5a0cb5ae7c0b.md) · *lex*
+- [Italy to give regions greater fiscal powers](569a26e3-cc2d-4227-bcc9-578de50c330e.md) · *ft*
 - [Ex-Labour minister to lead advisory group Flint Global](122a5fac-572f-4df1-bb48-9cf79dc75fa2.md) · *ft*
 - [Labour resists calls to close UK tax loophole used by Shein](3ce6f9d6-01bf-4c2a-af0c-2a412378f17c.md) · *markets*
 - [Why can’t my parents see the upsides of downsizing?](a8323b21-f250-4c25-887a-43ffa3ee5aba.md) · *ft*
@@ -79,12 +103,15 @@
 - [JPMorgan follows Goldman in lifting UK bonus cap](0b60b642-51a4-484a-a785-a2f679616a7b.md) · *markets*
 - [Tories are ‘politically scarred’ by Liz Truss, says Jeremy Hunt](017a1d6a-36f0-418f-80d8-bdf1cfafdaf8.md) · *ft*
 - [Chinese spy threat spooks US tech sector](1090bc69-9149-4f2c-b56c-f0766df7e2c6.md) · *martin-wolf*
+- [Hizbollah warns Israel of war ‘without limits’ and threatens Cyprus](78601072-486c-4fe2-8401-3c3a0c2aeb9a.md) · *ft*
 - [Permira’s last-minute decision to kill the Golden Goose IPO](42bf1285-a741-423f-842e-acc20879dbae.md) · *markets*
 - [Business leaders’ myopic reversal on Donald Trump](e6c642bb-350d-47e4-b7e3-290f745eba4c.md) · *ft-view*
 - [Poll predicts Rishi Sunak to lose seat in Tory wipeout](bc0d483d-3320-4b60-991c-05985f31a6e2.md) · *ft*
 - [Officer on Sunak protection detail arrested over alleged bet on timing of UK poll](82c9cd98-5d5b-4d76-91e5-8cb58aa459ab.md) · *ft*
 - [Giorgia Meloni’s hard-right European group claims a top EU job](48c40ca7-c0e1-438b-99a4-dd70884cdbe8.md) · *ft*
+- [FirstFT: OpenAI co-founder launches rival start-up](4b14a5c8-1e3a-44cc-a54c-4080fc44b522.md) · *ft*
 - [FT Crossword: Number 17,767](5eeb3b57-3702-4a7d-8e49-18f857b85d5a.md) · *ft*
+- [Letter: Tech needn’t be cleverer than we are to sup­plant us](1510b8f1-3bf7-4ac1-9f24-ab32510cd8c7.md) · *ft*
 - [Letter: Why US cam­paign fin­ance laws badly require reform](4353ffef-ea68-4dc5-a0f1-d1dbc1ca8fd3.md) · *ft*
 - [Energy emissions hit record high on rising fossil fuel demand, says report](f0e1f4fa-bc5a-45e9-9257-871dae461e5d.md) · *markets*
 - [Letter: A Bric in a de-dol­lar­ised wall or a new archi­tec­ture?](0627f9d4-a451-42cb-8f4b-0bf3fded3dc9.md) · *ft*

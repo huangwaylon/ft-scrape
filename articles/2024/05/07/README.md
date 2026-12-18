@@ -1,6 +1,6 @@
 # 2024-05-07
 
-157 articles · [May 2024](../README.md)
+160 articles · [May 2024](../README.md)
 
 - [Letter: If only politicians grasped public mood on migrants](4c97228c-60e8-4883-ae27-efdc1f4c2d64.md) · *ft*
 - [Letter: Bit of clarity on London super sewer’s finances](aece50e7-b36e-49d5-ad6b-c7447d8b3f5d.md) · *ft*
@@ -112,7 +112,10 @@
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](2f4d588e-cf51-402a-b42d-ec8bfa0fe8e1.md) · *ft*
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](38505549-9a09-46ca-883e-395cdf4df640.md) · *ft*
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](3969c3f3-99d8-4e11-a42c-84df393a4ba2.md) · *ft*
+- [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](3a1c7695-eb8f-4492-bacc-460dfc075253.md) · *ft*
+- [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](3ce194e3-f2f6-457b-bb64-936b8b3626a2.md) · *ft*
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](3e546561-9f22-4278-890d-001bab9b073b.md) · *ft*
+- [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](42246933-fe68-45a2-b890-0b4475f235dd.md) · *ft*
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](555b3675-9aa0-47f6-a2c6-1ef7b1539ea0.md) · *ft*
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](5b512f39-8e18-405a-aa52-7f92eec7bb04.md) · *ft*
 - [News updates from May 8: US pauses weapons shipment to Israel, Uber’s earnings hit by legal costs](61b50d24-39b9-49f8-bb9e-d7336da9adf6.md) · *ft*

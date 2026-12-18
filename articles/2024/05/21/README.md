@@ -1,8 +1,10 @@
 # 2024-05-21
 
-165 articles · [May 2024](../README.md)
+177 articles · [May 2024](../README.md)
 
 - [Scarlett Johansson hits out at ‘eerily similar’ OpenAI chatbot voice](10416e10-3462-45c5-8a8f-c684983b179d.md) · *technology*
+- [Corporate Japan’s $77bn in property gains offer target for activists](9a52b7f1-101f-4e2a-bd92-22d0e65bfe40.md) · *ft*
+- [Labour to outline clampdown on UK ‘dirty money’](826c83d9-0cb0-4dfc-b90e-047a91c42a8b.md) · *ft*
 - [The writers who put their money where their mouth is](baf5cc02-5bc0-4d5e-acf2-7d406c55a447.md) · *ft*
 - [The manicure economy](f3cc3767-b0c3-4dd1-983a-6f158799b6c4.md) · *alphaville* (technology)
 - [This gold rally is made in China](914fae32-914a-49dd-86bc-d7a1eb444765.md) · *markets* (lex)
@@ -17,6 +19,7 @@
 - [Nearly 4,000 convicted of Covid rule breaches in England since curbs ended](84dad3e3-cbe2-4dcb-a318-3456d9d64e3e.md) · *ft*
 - [Ursula von der Leyen backs EU budget links to economic reforms](8de55955-502b-46cd-856d-d8b7498b2436.md) · *ft*
 - [Table for Two — Amor Towles has fun with the follies of American life](7c9554bc-b99e-495a-bcf8-8aea8c25f667.md) · *ft*
+- [Consumer confidence still below pre-pandemic levels despite economic rebound](5f116904-856f-40b1-afac-b44fac30b951.md) · *ft*
 - [Top dealmaker set to leave law firm Skadden Arps as talent war escalates](e71679e6-af19-40af-9640-5b41c1e65e20.md) · *ft*
 - [Activist investor builds stake in Reckitt after baby formula verdict](cd039da0-98cb-4472-bcee-b8f7f42ac2d5.md) · *ft*
 - [Transcript: ICC weighs stepping into Gaza conflict](8e693c54-7a8a-486b-bf8b-d81f38c65bd8.md) · *ft*
@@ -25,6 +28,7 @@
 - [Ask a Stylist: smart shoes for warmer weather](8685803c-c3a7-42b8-85a4-43c469a020d4.md) · *ft*
 - [Public to be liable for Teesworks contamination under proposed deal](7b915bc2-7c29-4c20-94aa-f2cba2d9d6b1.md) · *ft*
 - [Student visa curbs are ‘blunt instrument’, warns St Andrews vice-chancellor](40ecccdf-e617-4aa4-82e0-16eb2283dba9.md) · *ft*
+- [Finfluencers loom large in world of ETFs](473ba74a-0245-4067-b41d-c59af4f13aaa.md) · *markets* (technology)
 - [Mexico’s drug cartels are thriving](fe04c6ed-73f8-4e17-852b-ce16fd6c3515.md) · *ft*
 - [Why are junior ‘magic circle’ lawyers making £150,000?](988cd388-1cf5-400f-8be0-3dcb258a8623.md) · *ft*
 - [What Trump’s carnivalesque rallies tell us about his 2024 campaign](6cb2f9a8-b666-48c7-9d65-51cab7b44712.md) · *ft*
@@ -45,6 +49,7 @@
 - [AstraZeneca to build Chinese supply chain as US-Sino tensions increase](e54ac617-9869-4ba2-8933-8cc91942044e.md) · *ft*
 - [JPMorgan faces an enviable dilemma](cd28d9c2-3a68-43de-8891-dd9548e55736.md) · *markets* (equities, lex)
 - [US commercial real estate a year after the SVBacle](a0f3e28f-aa1c-44ed-8f82-f0028a399c43.md) · *alphaville*
+- [Trial of German plotters lifts curtain on QAnon-style conspiracy](5b7ff1b7-64b2-465a-be09-f34b80f27aff.md) · *ft*
 - [Samsung replaces semiconductor chief as it chases AI chip rivals](75482e5d-a3d5-408b-9430-0af27fa25eba.md) · *technology*
 - [An anatomy of Liberal Democrats’ contested strategy](99bd7562-c444-4aeb-a1fa-2c6352136095.md) · *ft*
 - [Take part in our survey: Best UK Employers 2025](38b570ea-8bdf-4048-9f21-de3c73d511d6.md) · *ft*
@@ -56,12 +61,15 @@
 - [How Edelweiss reinvented the piano for the 21st century](a2f6b15d-940c-42f2-9d32-0781fa521624.md) · *ft*
 - [Nine arrested in Russia-backed sabotage plot, says Polish PM](d6fd3c35-080d-498a-8450-1d7849344c9b.md) · *ft*
 - [IMF warns Jeremy Hunt against UK tax cuts as it flags £30bn funding gap](05ca8d33-d8e0-40a7-a897-326958298014.md) · *ft*
+- [Five stars for beguiling puzzle game Paper Trail — review](64141b29-c83f-40be-8ad2-98ab63a6eee3.md) · *ft*
 - [Italian taxi drivers’ strike raises pressure on Giorgia Meloni government](e809e1cc-3ec5-4c75-be78-3b4870376ebe.md) · *ft*
 - [One dead and dozens injured after London to Singapore flight hit by turbulence](7a8d87b5-45d6-4f29-8eff-cfa2da67bc2f.md) · *ft*
 - [Mining industry sceptical of EU joint purchasing plan for critical minerals](26f25251-0d6b-4a0a-a7b5-2d515242b0f3.md) · *markets*
 - [Climate change criminal claim targets TotalEnergies and investors](5e86e8ef-7a66-41f4-be83-afc78ead2219.md) · *ft*
 - [Anne Brontë — the sister we forgot](9fa25e6f-53ec-4afd-b6b2-e241aabba0ca.md) · *ft*
+- [The lesson of the great American boom](4effcabc-8b5b-4cd4-a3e7-b5a38f487863.md) · *ft*
 - [Ether jumps 16% on US ETF approval speculation](ff8ed8cc-1411-46dd-9627-a8ffd5f37222.md) · *markets*
+- [Measurement matters](942743b1-5949-4823-a42f-a8a9d904c35e.md) · *ft*
 - [Janu — Aman’s new spin-off brand launches in Tokyo](0f9f2f11-3f14-4f9b-a034-60fa782866f9.md) · *ft*
 - [Timely and accurate disclosure: UK PLC edition](eb420083-a21a-41d0-af0b-0e4a7bc4b660.md) · *alphaville*
 - [The race to be China’s Tesla has an unexpected leader](7646332b-a313-4005-bd13-77d16d80b9a7.md) · *lex*
@@ -73,8 +81,10 @@
 - [Gold rally leaves wealth managers wondering if price is still right](74f37c5a-dbc8-426f-a40c-944ab7121e49.md) · *ft*
 - [Biden donors split over US response to Israel-Hamas war](27b718bb-b477-4b9a-9a33-814df21fda58.md) · *ft*
 - [AI plus Big Data means a European real estate frenzy](84964470-a32d-4c2f-b919-f3fb1121ee8b.md) · *lex* (technology)
+- [Amazon changes plans to order Nvidia ‘superchip’ to await updated model](75ac7f61-071a-437c-a35e-09f968c6a568.md) · *technology*
 - [Spain permanently recalls Argentina envoy after Javier Milei remarks](3dfaea14-13bf-4532-88ce-8c70331af28d.md) · *ft*
 - [Labour faces series of crises if elected, internal dossier warns](b95976ff-d861-4baf-a168-fd262b4e2f95.md) · *ft*
+- [Prince Harry fails in attempt to include Rupert Murdoch in phone hacking trial](7a038828-825a-4b37-9ec8-6a82757febc9.md) · *ft*
 - [Emmanuel Macron rushes to riot-hit French territory of New Caledonia](524709df-e976-40b4-9476-3c1feab26430.md) · *ft*
 - [Netanyahu and Khamenei find themselves in a tightening vice](0fed1d8e-e222-48a1-9fe5-36e68512666a.md) · *ft*
 - [Europeans at risk from tropical illnesses due to climate change](b973c8b9-2d5c-48e2-9576-d5dbb55b178b.md) · *ft*
@@ -136,6 +146,7 @@
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](82c1b705-122a-4535-8394-8e39034d5f20.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](85973b0c-55b8-4a84-9e16-04cfc8bdc70a.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](89ed0ace-0a56-4ef7-8bc4-494b8b1c129d.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](8c09be35-826d-4da4-b071-56cbf0217d30.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](8fad8f07-1890-4d6e-82b5-c21024294e51.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](986a6bc0-1c57-4104-89d6-9e898335ff58.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](98b216f8-c519-4120-ac93-53ce7ec37d89.md) · *ft*
@@ -164,6 +175,7 @@
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](f30899de-6d54-41e1-b1c2-eb27352b232f.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](f83149d4-13aa-444f-ba64-d314732a70dd.md) · *ft*
 - [FT Crossword: Number 17,741](08e66092-66ae-4d81-93cd-86dd52c78e82.md) · *ft*
+- [China has a point about Taiwan’s new leader](0e0ed54f-bc40-45b1-ac36-1d8d51035d7d.md) · *ft*
 - [Heavy storms and prolonged rainfall on the rise in UK and Ireland, study shows](4c3938b7-2ff2-40bd-8167-03403606931c.md) · *ft*
 - [Adani suspected of fraud by selling low-grade coal as high-value fuel](7451f2de-91fa-49f3-acb3-e83ab5c00eff.md) · *ft*
 - [US and Saudi Arabia close to defence and civil nuclear deal](1e98c483-415b-4026-9015-570bd5a62566.md) · *ft*

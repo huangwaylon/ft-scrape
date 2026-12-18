@@ -1,6 +1,6 @@
 # 2024-05-14
 
-146 articles · [May 2024](../README.md)
+149 articles · [May 2024](../README.md)
 
 - [Letter: A Canuck’s breakfast blues](efaad52f-6b7f-4046-af7d-51f20d8f0b87.md) · *ft*
 - [Letter: Not quite the end of the road for dirtiest fossil fuel](1dc1d106-bb61-4ff4-b935-9da1c7cae89c.md) · *ft*
@@ -138,11 +138,14 @@
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](c9075c81-b101-45b4-9f94-533389e8d044.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](ca2ce83a-644a-4eb1-b606-1ac8ecffffbd.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](cd8bc4d1-8a51-4b05-a866-85609a2569ea.md) · *ft*
+- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](d1069560-3c40-49b0-9447-49c56cbe8a65.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](d2629754-5ebb-4a51-a10b-e390d47a25bb.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](e06cfadc-a9a5-447d-b066-8e309c00b0be.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](e2c6e301-6594-47e9-961f-df899c637d05.md) · *ft*
+- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](eaf13d34-d574-4151-a370-fa63c6e0e393.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](ed9c5da0-7ee2-4b88-aa64-99484f05e8de.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](f13ea481-129c-454a-ab4f-ab07cbac3fd3.md) · *ft*
+- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](f1cdfa7a-dd68-463b-8259-f69444b3a03e.md) · *ft*
 - [FT Crossword: Number 17,735](93332dae-f29a-48cd-86c3-f4d558c6398a.md) · *ft*
 - [UK lacks skills and capacity for big infrastructure projects, MPs warn](85486b00-7344-4ff5-8f74-f10405667627.md) · *ft*
 - [Taxpayers spent ‘800 years’ on hold to HMRC, says UK spending watchdog](1f9f7b78-8e15-4a07-be00-99275905db71.md) · *ft*

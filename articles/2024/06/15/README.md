@@ -1,10 +1,12 @@
 # 2024-06-15
 
-31 articles · [June 2024](../README.md)
+37 articles · [June 2024](../README.md)
 
+- [Climate graphic of the week: Record rainfall in UK and France batters wheat crops](b942846c-1ed5-4b12-984f-b2eae22bc44d.md) · *markets*
 - [Swamp Notes: Elections across the Atlantic](bab01f89-b961-4544-9796-dcd16cf1831f.md) · *ft*
 - [Central banks woo ‘wider audience’ with economy museums](799b1297-3646-4b65-9f19-7f6fb2b05a5c.md) · *ft*
 - [Plantagenets, Capetians and the deep medieval state](228c6177-9909-434e-948f-bdc0d27976ef.md) · *ft*
+- [What to drink this summer: white and sparkling wines](8257b06a-1a2f-4487-a694-a667f5153de0.md) · *ft*
 - [Why GameStop’s meme mania isn’t catching on](9c363902-b627-4b99-a2d4-b7b403c9d8ea.md) · *equities*
 - [House museums #72: Herman Melville](81482966-7839-4d97-a22a-e7e0251e3dfb.md) · *ft*
 - [🎧Podcasts for the weekend](bd361992-eacd-4e8d-b09b-4367bcbd171c.md) · *ft*
@@ -13,8 +15,10 @@
 - [How real TV scandals and online abuse inspired Douglas Is Cancelled](e933bcb0-0f19-4e46-b001-610bf7dafdae.md) · *ft*
 - [What Frank Lloyd Wright tells us about late bloomers](7219b15b-c614-4a6b-9b5b-6405dc689cbf.md) · *ft*
 - [Will the election leave you better off?](f539dd35-8f89-412b-bf65-13743ffaabbb.md) · *ft*
+- [ESG funds — how to play a diffuse category](9cab7b48-93c9-43fa-8cc9-b4c18e997475.md) · *markets*
 - [Nike faces uphill climb in sneaker wars](8f2bd259-01cb-4545-b060-f6f631083a81.md) · *lex*
 - [Françoise Hardy, French singer-songwriter, 1944-2024](afcf8e08-9d3d-41f1-8d54-eb40017c0ca6.md) · *ft*
+- [British army delays King Charles cap badges over China spying fears](11272883-8a52-4730-9842-666c886ba8b8.md) · *ft*
 - [Photographer LaToya Ruby Frazier’s lesser-known history of America](90a34619-0959-4b61-bf6f-1ccb7308aef2.md) · *ft*
 - [Europe’s real tourist trap](4e7a2cac-2531-4e9a-bd24-93b9baaadb37.md) · *ft*
 - [Why democratic societies are having trust issues](70d5dcfe-85b5-4e5b-8472-360caee5e079.md) · *ft*
@@ -30,6 +34,8 @@
 - [Broadband groups Netomnia and Brsk agree tie-up as ‘altnet’ M&A continues](9c679b17-668f-4b15-8e8b-65ca72409f66.md) · *ft*
 - [Renewables chief says Joe Biden’s China tariffs risk slowing green transition](bff43ef5-1336-4593-9e68-2ea234e8bf30.md) · *ft*
 - [Hargreaves Lansdown co-founder says price ‘not main consideration’ for selling business](fdb48c99-3ab4-4301-bbe4-33e57d175b2d.md) · *markets*
+- [Bank of New York rebranding cuts ties to a fading Wall Street era](ffbfbb8a-e278-413d-b11c-a547b5df1c36.md) · *ft*
 - [France’s new leftwing bloc begins to crack ahead of snap elections](3afda33f-54ef-48dd-852a-21b8320df762.md) · *ft*
 - [Joe Biden hits Democratic fundraising record with star-studded $28mn LA event](63dbe496-591a-4d3c-81bd-4f6d8fb13630.md) · *ft*
+- [Xi Jinping claimed US wants China to attack Taiwan](7d6ca06c-d098-4a48-818e-112b97a9497a.md) · *ft*
 - [Sunday Number 46: Numbers Puzzle](48e3f7c1-db31-49e1-9cd7-a9d69140c9b0.md) · *ft*

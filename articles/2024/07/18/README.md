@@ -1,32 +1,127 @@
 # 2024-07-18
 
-28 articles · [July 2024](../README.md)
+123 articles · [July 2024](../README.md)
 
+- [Letter: Water crisis is a chance to reset business norms](7a1eb885-1de3-4a35-9e05-440f56d90e6e.md) · *ft*
 - [Letter: UK universities could learn from India’s example](5458dc4c-7411-417b-a021-1a4c2e2a5d5d.md) · *ft*
+- [Letter: What official’s truancy teaches us about policy](f85894da-2787-470e-8897-c2a2e6bc81c5.md) · *ft*
+- [Letter: History offers little solace on political violence](ff900f0c-3c4c-413b-b39f-7f4a89aefc3b.md) · *ft*
 - [Taiwan targets North Korean oil smuggling](16a592f9-bd69-442e-9715-3e6c5fe20dd4.md) · *markets*
 - [Bosera launches China state-owned enterprise ETF in Hong Kong](dce70d21-4839-46f1-b41b-81c504518ec4.md) · *equities*
+- [A neon gem shines with a new urgency](6805ecb4-db5b-4b61-8a77-32973a4bc19d.md) · *ft*
+- [The food I bring home from my holidays](9b55a6f6-74f7-4dec-a9ae-51b146126d71.md) · *ft*
 - [The Virtues of Underwear by Nina Edwards — a rifle through the pants drawer of history](6e4dc3ea-8f63-482c-a608-e032cfecebc1.md) · *ft*
+- [The five bottles you should bring back from holiday](6c38457f-1f6b-4aef-a4c0-0ff43f94c7d3.md) · *ft*
+- [Venezuelan migrants build a life in Brazil and dream of home](e70f5b2d-1686-4e59-acd4-b67ccf304d0b.md) · *ft*
 - [Is ‘birdnesting’ the answer for divorcing parents?](3edfe4c0-df3e-4848-baa1-490a4f8e740a.md) · *ft*
+- [Grant Thornton explores three-way merger](e407eabf-6674-4a2e-94ee-affb4e2c739d.md) · *markets*
 - [The young investors gambling on Indian stocks](398fde10-6e63-4b01-b834-1897d6265dcd.md) · *equities*
 - [Trader in Morgan Stanley case says he is target of ‘smear campaign’](37811f5e-a9ac-406d-8baa-1025dc4fa4e3.md) · *markets*
+- [What makes Donald Trump irresistible](563a6c72-d754-44aa-a35d-cb6ad6275b64.md) · *ft*
+- [There is no need for investors to panic over government debt](3f40c12f-b0d9-43c8-af02-851914ce3ea2.md) · *markets*
+- [Labour’s homebuilding plans at risk from skills shortage, industry says](f90053f9-b460-475c-b2be-d29541ac2799.md) · *ft*
+- [Mexico challenges ‘neoliberal privatisation’](390b64d0-77fc-452c-b41a-0105f006f61c.md) · *ft*
+- [Red states will suffer from homeowners’ insurance woes](5ed9c676-350a-4183-9c70-2d7d9c5d4e40.md) · *lex*
+- [The daunting job for HSBC’s new chief Georges Elhedery](a81281eb-97f4-4f3e-b170-feb9ef50ef18.md) · *ft*
 - [Warner Bros Discovery drafts break-up plan](be716ec2-1c02-467c-94af-7c8ef9ae1963.md) · *ft*
+- [Transcript: Drama in the US presidential race](b4e87ad5-8789-4c92-a630-05714be0cdfc.md) · *ft*
+- [Publicis raises guidance as tech client spending picks up](65ddc8e5-c55f-459c-9821-b62c8dedde4a.md) · *technology*
 - [Canary Wharf plans to take chunks out of HSBC tower in office overhaul](6358bfe9-fcbe-4777-9e09-0c4c00f537c8.md) · *ft*
 - [FTAV’s further reading](c642e7ca-4378-4568-9cc1-4a8b67386afc.md) · *alphaville*
+- [Hell Jumper review — volunteer who rescued hundreds of Ukrainians remembered in stirring BBC doc](6eb64750-1033-4400-a568-e0fc140c9c59.md) · *ft*
+- [Can partisanship warp real economic data?](e9eb3601-8e2d-4566-a73d-14279bbf6cec.md) · *alphaville*
+- [Labour’s King’s Speech plans face threats](50bd8701-a5ce-4143-9577-f28c4ba88281.md) · *ft*
+- [This punishment market will be hard on Europe’s earnings slip-ups](53d4b48f-f0f6-41de-8c9d-ddc9d2d4822d.md) · *markets* (equities, lex)
 - [Frasers chief says appetite for luxury goods will ‘come back strong’](1abefb6d-f52d-479a-b2de-3ccce7bfe0a4.md) · *ft*
+- [Crossing film review — vivid Istanbul drama sends odd couple on a mission](485d0a1f-0e64-4f89-991d-0601ba299471.md) · *ft*
+- [Thelma film review — heat-packing nonagenarian takes no nonsense](71a9fa89-b3ef-4348-8a53-587de59bebaa.md) · *ft*
+- [Why I love ‘brute force’ food](4a812299-8c69-439b-a2a3-a627fb1e4a8f.md) · *ft*
+- [TSMC raises hopes of a prolonged AI boom](24c8ec54-5a9d-4e0a-b7c7-6f01fa53d049.md) · *technology*
 - [Chip growth isn’t enough to protect TSMC](2d464117-1aed-4918-8ce6-db341a59735a.md) · *lex*
+- [Russian censors itch to trap zombie mice](d2b937bf-e402-4db5-ba6c-abb4acebb9eb.md) · *ft*
 - [UK ‘failed’ citizens in planning for wrong pandemic, Covid inquiry says](3fda9ad2-16cd-4646-bf74-7f920d6ec652.md) · *ft*
 - [Timelines for new US mines among longest in the world](ac19970a-3ceb-49e8-8de5-3648fa6fe289.md) · *markets*
+- [The Echoes by Evie Wyld — ghosts of family trauma](9649a030-6934-4e94-9f8c-90bb9c1112fd.md) · *ft*
+- [Investors revive ‘Trump trade’ in bet on US bonds](f2e97440-6bdb-449d-8403-030450b60125.md) · *markets*
 - [Where will private equity aim its $9tn money hose?](85def23b-a21f-45f3-9ca0-9076babe6cae.md) · *alphaville*
 - [Can the returns from Big Tech’s staggering capex live up to the hype?](ca3c727c-ec10-4334-a3c5-fadd0d4ec9c0.md) · *equities*
+- [Do not penalise politicians, UK regulator tells banks](1151722c-ff8d-486d-ab4e-872fdec6157f.md) · *markets*
+- [A new Republican future is emerging — the return of actual conservatism](c445a2ec-a607-4a25-9daf-11af0ba44a52.md) · *ft*
+- [Titanic maker Harland & Wolff seeks fresh loan as it fights for survival](3d3796ed-85af-4d39-aa1f-ad58327e6e30.md) · *ft*
+- [Novartis warns prostate cancer drug price will remain high](1a1910e5-fd95-45f9-b8fd-adc4d7b3c8e7.md) · *ft*
+- [William Christie and Justin Taylor battle harpsichords in Conversation — album review](c2feda13-8165-42e4-a253-54334204fb1c.md) · *ft*
+- [Banks risk coming late to the private credit party](bbfd09b9-bb2c-4bb5-811b-48001e111e59.md) · *markets* (lex)
+- [Alternative data: Can superforecasters beat the market?](4dedd574-517f-4f19-b972-ab1ca0275b32.md) · *ft*
 - [Warner Bros Discovery’s problem is mismanagement, not structure](a40d87bf-1665-41dc-aabf-90486f1541d3.md) · *lex*
 - [Chinese electric vehicles are more of an opportunity than a threat](ca0def39-06ad-48c4-9ca9-0fae2905d2eb.md) · *ft-view*
+- [Keir Starmer opens door to processing asylum claims outside UK](4566173e-e99d-4a3e-8394-163d796b262e.md) · *ft*
 - [Barack Obama and Nancy Pelosi add to doubts over Joe Biden amid new calls to quit race](fbb27bfb-dabb-45d0-aa0e-d776bfa69f3c.md) · *ft*
+- [Will a major revision of listing rules in the UK work?](4ce282ed-13fd-4f8d-a40e-58fa2501478d.md) · *ft*
+- [Netflix earnings surge on boost from ‘Baby Reindeer’ and ‘Bridgerton’](f151d1fe-64ad-4342-a548-98b94c107be3.md) · *technology*
+- [Transcript: Will a major revision of listing rules in the UK work?](9fa34991-efc4-4267-988c-65a591ef3fb2.md) · *ft*
+- [UK targets more Russian-linked oil tankers with sanctions](9016682b-ef2c-4b54-b8f5-d330703abfb1.md) · *markets*
 - [FirstFT quiz: the week in news](7561fb21-3189-41a0-865f-6214cf77af5b.md) · *markets*
 - [Hello, Dolly! theatre review — Imelda Staunton delights in an old-fashioned extravaganza](6ffaa9da-1b48-4a88-ba4a-534f525f1e5e.md) · *ft*
+- [FirstFT: Global IT outage hits businesses across the world](e252f978-f11b-4856-9ad1-99a937f88a9c.md) · *ft*
 - [OpenAI and Broadcom in talks about developing new AI chip](496a0c33-1af3-4dbf-977f-04d6804a8d28.md) · *technology*
+- [The global IT outage: As it happened](00cf13f6-3fb9-497a-a4b2-fedb86f67ab2.md) · *ft*
+- [The global IT outage: As it happened](010f0606-bc57-4d25-a0c8-c42f41ef6503.md) · *ft*
+- [The global IT outage: As it happened](02ace109-67e0-4fdb-9a35-4925c23e8bf4.md) · *ft*
+- [The global IT outage: As it happened](09bf9f19-dd92-426b-93e1-f7202ef84af1.md) · *ft*
+- [The global IT outage: As it happened](18093c6d-f19f-41b6-aeb5-5a94951da083.md) · *ft*
+- [The global IT outage: As it happened](18d3bee7-b653-430c-94d8-9f7f5a91af35.md) · *ft*
+- [The global IT outage: As it happened](1b1ff44d-8ff1-4e98-b83c-193a0579a58c.md) · *ft*
+- [The global IT outage: As it happened](1c11956d-c193-40d4-8216-3967cc23df2a.md) · *ft*
+- [The global IT outage: As it happened](23ac3e30-bd9d-49b0-8904-666d75d60995.md) · *ft*
+- [The global IT outage: As it happened](23b93707-a498-4d31-8c62-4717449a10d6.md) · *ft*
+- [The global IT outage: As it happened](2498ec51-3ad8-4448-a8fd-1291d7c76b47.md) · *ft*
+- [The global IT outage: As it happened](282c3323-4cbd-4134-b665-9faf6e1ff59e.md) · *ft*
+- [The global IT outage: As it happened](32f9eb80-706e-47dc-bec5-e1d2f8b97392.md) · *ft*
 - [The global IT outage: As it happened](43d5fdc4-4914-4aa3-a807-cb1f8e40352e.md) · *ft*
+- [The global IT outage: As it happened](45c3ea39-0cda-4407-b903-c2ad629b5ebe.md) · *ft*
+- [The global IT outage: As it happened](46241a9b-d486-4c5f-9607-90c7a1e46acc.md) · *ft*
+- [The global IT outage: As it happened](4aa94cd8-9634-4082-9090-e1b0252a34c2.md) · *ft*
+- [The global IT outage: As it happened](4c487fcb-d341-4c02-8a7e-4ac482fe3648.md) · *ft*
+- [The global IT outage: As it happened](58834186-3cdb-4357-85aa-d95349d4fc09.md) · *ft*
+- [The global IT outage: As it happened](59251db5-44cb-48ae-8990-e5fe4b5173d6.md) · *ft*
+- [The global IT outage: As it happened](5bd7ae9a-1354-405c-8d26-c4d0da23ae85.md) · *ft*
+- [The global IT outage: As it happened](5bf3b893-e4b5-4909-94fb-3c9b0a2bbbb9.md) · *ft*
+- [The global IT outage: As it happened](5f194e31-a1cc-4504-a246-8c1f2aff1d66.md) · *ft*
 - [The global IT outage: As it happened](652840e5-5b71-4de6-8119-7487ffb74bc6.md) · *ft*
+- [The global IT outage: As it happened](66387c76-3449-4998-8f41-ef0f62c429f9.md) · *ft*
+- [The global IT outage: As it happened](68cb899b-a63f-4ba9-9543-3c6af6fecb4e.md) · *ft*
+- [The global IT outage: As it happened](6edaffd3-5675-4b6d-9c6b-b04aa4f03d5f.md) · *ft*
+- [The global IT outage: As it happened](78691706-9289-4113-8c1c-bbe72055ef34.md) · *ft*
+- [The global IT outage: As it happened](79a43566-bdd4-418a-b9b4-9de042869d38.md) · *ft*
+- [The global IT outage: As it happened](7ab25089-a1bb-452a-96cc-f07e00b9b0c5.md) · *ft*
+- [The global IT outage: As it happened](7fac97fb-5f77-478b-b499-ca7bddfb443d.md) · *ft*
+- [The global IT outage: As it happened](819821c2-8539-49be-833f-08ec412c9aff.md) · *ft*
 - [The global IT outage: As it happened](902c50c0-1e43-4200-86e5-33de56abf824.md) · *ft*
 - [The global IT outage: As it happened](925b3714-7844-4acb-9a1c-c0b867ea9dcb.md) · *ft*
 - [The global IT outage: As it happened](9457f44b-7b6e-473e-bbb6-8b1f381d458b.md) · *ft*
+- [The global IT outage: As it happened](967d5ee0-94df-4333-91b9-609ab39f654b.md) · *ft*
+- [The global IT outage: As it happened](9be7ab2f-8d4d-4f49-aed5-8b936f505ba8.md) · *ft*
+- [The global IT outage: As it happened](9d30ff8d-d988-4726-a99b-c4db86cfbdab.md) · *ft*
+- [The global IT outage: As it happened](a7ac9ad8-fbc7-48bc-a52b-dde51ccb452e.md) · *ft*
+- [The global IT outage: As it happened](aba352b1-93c1-461b-b2e5-031757e2e58d.md) · *ft*
+- [The global IT outage: As it happened](adceb80d-9099-446e-9d7b-c418108177f5.md) · *ft*
+- [The global IT outage: As it happened](ae4cf294-120e-4dfa-9188-5dbb14f3efe8.md) · *ft*
+- [The global IT outage: As it happened](b55fe894-b6ea-4077-a0bd-b667ce4125f4.md) · *ft*
+- [The global IT outage: As it happened](c8bad0de-0a23-4d66-afd7-e87c3eed6735.md) · *ft*
 - [The global IT outage: As it happened](d11d6159-cacc-41c7-975b-2ad188aeadc9.md) · *ft*
+- [The global IT outage: As it happened](d2ac3f9a-a848-45a4-8aa4-dbd067955871.md) · *ft*
+- [The global IT outage: As it happened](d2b8d918-0e27-42f1-987b-a29802eb6d73.md) · *ft*
+- [The global IT outage: As it happened](d3b92733-ebe5-4ef4-9e5e-f937dee9fa20.md) · *ft*
+- [The global IT outage: As it happened](db02c10b-d3a0-44eb-bc1d-848273c96bbc.md) · *ft*
+- [The global IT outage: As it happened](e1d53482-f691-454e-b1cc-92be0e0d71e1.md) · *ft*
+- [The global IT outage: As it happened](e5aaac38-ec8a-4172-8003-3f001688da6a.md) · *ft*
+- [The global IT outage: As it happened](e6652c60-ff96-4aa6-ba4b-f8a485d751ee.md) · *ft*
+- [The global IT outage: As it happened](e6c5024b-0515-4049-9c8c-3f3d39f34b8e.md) · *ft*
+- [The global IT outage: As it happened](eac2be38-1831-4efb-84ad-2c410442e814.md) · *ft*
+- [The global IT outage: As it happened](eb347d8f-13de-400c-9e1d-f743d2556574.md) · *ft*
+- [The global IT outage: As it happened](f4037920-ee2f-4c2c-8655-61cc219e866c.md) · *ft*
+- [The global IT outage: As it happened](fb4542d1-3181-4633-bc96-fa0b2d576f40.md) · *ft*
+- [US regulators serve up a shot aimed at Serena Williams-backed venture](a1324e23-b21a-4bd5-add0-a34a67f54e92.md) · *markets* (technology)
+- [Top Democratic donors and operatives say Joe Biden is near exit](674a8d02-00d0-43a1-9c67-9f14aab3b850.md) · *ft*
+- [FT Crossword: Number 17,792](204c98b8-9f0e-4157-9cc3-566af3017768.md) · *ft*
+- [Distressed crypto investor ordered to repay $1.9mn taken from failed company](7ecef1f9-527d-4f04-8afc-d903c4c3b6e8.md) · *markets*

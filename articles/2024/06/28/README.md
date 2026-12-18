@@ -1,65 +1,131 @@
 # 2024-06-28
 
-61 articles · [June 2024](../README.md)
+127 articles · [June 2024](../README.md)
 
 - [Sunak and Starmer go head to head for last time in TV clash](76563bf2-1ac5-46f4-8677-3630304c6736.md) · *ft*
+- [Letter: UK parties stick to Alice in Wonderland banalities](868c93fe-4cb9-4799-a74b-86fbcb4cac5c.md) · *martin-wolf*
+- [Letter: Having the world’s reserve currency comes at a price](506b717d-7888-4594-bead-d9de8577f539.md) · *ft*
+- [Democrats panic as Biden stumbles in bad-tempered debate with Trump](4e2e18b0-4206-4738-8ef0-8a9e80f6d255.md) · *ft*
 - [Letter: French and Italian debt levels are no joking matter](50ad36f8-8cb9-4ec6-a2d6-73366bff1ff1.md) · *ft*
 - [Letter: London market rebound needs more than one IPO](f27e33a7-8fca-4aed-aab8-e9c21e0b38c6.md) · *ft*
 - [T+1 to increase costs and volumes in ETF securities lending](02b1567b-6b9b-412b-b819-c87c3dc7bfe7.md) · *markets*
+- [Letter: Biden must talk up the consumer benefits of his energy policy](dfe7a12b-0dd5-444a-92fa-aa495d7acb3a.md) · *ft*
 - [The US economy is benefiting from the higher-pressure effect](59ef05e1-c711-4a34-a5c8-ea5e94789eb2.md) · *markets*
 - [‘Cash for gold medals’ call prompts debate on Olympian scale](79c7c20e-43bf-410f-b75e-45ff2da5f938.md) · *ft*
 - [Wall Street’s last remaining bears struggle to convince optimistic clients](7af702c8-a299-493b-8611-3b1d96341ad5.md) · *equities*
 - [Olympic Qualifying Series highlights effort to skew young](74ae8244-0b04-4dd5-93db-ba9173e61e16.md) · *ft*
+- [What Paris should learn from London 2012 Olympic legacy](ad1e3bd7-369e-430f-9c12-7dd1f257e3a3.md) · *ft*
 - [IOC needs a Parisian spectacular . . . (amid nostalgia for 1900)](6fc911ac-8399-4b14-90d1-aadcd70b727d.md) · *technology*
 - [Hip-Hop Is History — sharp insights about the art of rap](9d2debb1-e54b-42bc-918a-129a2dbd4308.md) · *ft*
+- [How to fix the UK? Let me count the ways](a29e1422-a303-49ce-9b68-88956d53bcf6.md) · *ft*
+- [Thames Water warns ageing assets pose ‘risk to public safety’](a3a68af3-3b3b-419e-a1cf-931ddd2652d9.md) · *ft*
 - [The SNP loses its grip on Scottish politics](8d5d1fef-7682-41a5-aed7-a2cb18052832.md) · *ft*
+- [Labour campaign data reveals ambition for record majority](b780f9b7-9d2d-464c-ace2-f15a87b1fd8e.md) · *ft*
 - [KKR’s PR move could strain WPP’s media conglomerate model](5c8b5d35-de73-439f-a6e9-76d6061d1de7.md) · *lex*
+- [How the Conservatives came to the brink of wipeout](d30bba0c-2105-42ef-b6e9-beade9a554e5.md) · *ft*
+- [Wimbledon serves up luxury hospitality deal with Le Gavroche revival](97bac8ec-773f-4144-a460-729a2638ad13.md) · *ft*
+- [Infrastructure plus pragmatism is the recipe for G7 growth](1be2aba3-0089-4745-aed3-c4f22707bf43.md) · *ft*
+- [Middle aged and forever renting: developers’ new target market](93fd5258-8648-49ed-b76f-44dace53df0d.md) · *ft*
 - [Purdue: the ‘chaos’ coming for bankruptcy](1fe8afd5-f289-4f13-bbb9-f179ce784405.md) · *markets*
+- [Latin America was famed for coups, but Bolivia shows how it has changed](a77f3783-3bde-413a-ad75-cd89800df922.md) · *ft*
+- [The AI we could have had](c63dae2b-b0d5-4b27-a718-2cce165097b9.md) · *technology*
+- [Football fans and Swifties rattle inflation-wary central bankers](a1914bad-b6a0-4191-bdce-45910e2c1c15.md) · *ft*
 - [Are younger Americans rejecting the homeowning dream?](139bb46f-1d6c-4727-a95b-8d1d23726f28.md) · *ft*
+- [France Inc rallies to 2024 Olympic sponsorship banner](a46f9e73-15a9-46d6-b6b5-807329b6b4cf.md) · *ft*
+- [The dazzling rise and fall of Macronism](93319f6d-9837-429c-9cb3-07361ca4c106.md) · *ft*
 - [Russian oligarch shifted ownership of Sardinia resort day after Ukraine invasion](35d05c0c-de34-4918-b19f-d8ae8c067919.md) · *ft*
+- [Édouard Carmignac says markets will keep French far right on ‘tight leash’](75f09256-f802-44a9-ab81-5c56ef2f8b9f.md) · *ft*
+- [Paris haute couture offers escapism during election fever](af8f9bf5-773a-4765-8991-2f26fd933b04.md) · *ft*
 - [Labour may face a tug of war between European trade and US security](a8e13b85-f70a-419b-9fd3-48d1c4ad5b5e.md) · *ft*
+- [Eco-friendly cement features on Paris menu for a greener Olympics](6d946213-ec50-4c4d-afa4-98b28ed6dadc.md) · *ft*
 - [The chicest pop-ups of summer 2024](70353cb2-7ed7-4708-9d6e-87fbe51d9004.md) · *ft*
 - [Culture Chat: ‘Kinds of Kindness’ is a movie so cruel it’s funny](2096680b-4916-42d9-b7a7-e4cf326d8c57.md) · *ft*
+- [US invites Arab and Israeli ministers to Nato anniversary summit](5e8cc1ed-21df-480d-aeca-467fb11e22ff.md) · *ft*
+- [Transcript: A final goodbye to EY’s Project Everest?](3c9c6ce1-22c0-4bb2-95d1-6dbd95614894.md) · *ft*
+- [It is not too late for Joe Biden to go](b28034a1-69dd-4b04-ae55-89907845d550.md) · *ft*
 - [Our kinky curve](678c3e92-da68-4411-b207-225e3bfd3c30.md) · *alphaville*
 - [The political cost of Meloni snubbing von der Leyen](f5ccb63d-ab34-49f7-a084-116c5f4ee78c.md) · *ft*
 - [FTAV’s further reading](26363aab-dbbb-4268-910e-82870f3b9c42.md) · *alphaville*
 - [Construction may be the weakest link](5674143d-3528-4598-b0f2-34d3c26a5fa8.md) · *unhedged*
 - [The big moments from the Biden-Trump debate](2cf929fa-b008-4a32-afd9-15240ae87360.md) · *ft*
 - [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](0bfd1910-4325-4d2d-9b99-be77674ef0d4.md) · *ft*
+- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](2d20b251-8a74-493b-a542-4ab9ce13afb6.md) · *ft*
 - [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](45d7b3e7-2c43-4d2f-a16f-19c578c9b428.md) · *ft*
+- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](585f382f-c5e1-4554-8fb5-e514dae3a8ff.md) · *ft*
+- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](6324574b-d3fa-499a-8f6f-34684b5ede92.md) · *ft*
+- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](800f3d13-670e-47a0-9205-88bc1c2b2322.md) · *ft*
 - [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](96f59294-d121-4fa6-9f40-739bc8417b5d.md) · *ft*
+- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](9c5ac1ba-c7e7-45ab-842e-6d9c4bdde7b2.md) · *ft*
 - [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](a8f77007-1da9-4d8f-8207-d25616cb66e1.md) · *ft*
+- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](e504eee5-e686-4ef2-9e48-e027c1921209.md) · *ft*
 - [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](f59b6de4-7191-4f8b-a2fe-d0d9b549b51f.md) · *ft*
 - [UK economy grew faster than initially estimated in first quarter of 2024](aa543177-c46f-4717-84ab-08b1612af2ee.md) · *ft*
 - [The world’s greatest angling adventures](aa0a98de-4c3a-493b-af72-e1ad183c1863.md) · *ft*
+- [HTSI’s favourite hardware stores](f6ad9d8c-703a-41dc-b709-c79ce91f828a.md) · *ft*
 - [Reform’s bruising week and why postal voting matters for party strategy](28ecc68e-f27d-4dda-8a13-af93926ddb27.md) · *ft*
+- [EQT moves towards £2.1bn takeover of UK-listed Keywords Studios](f2031452-1675-4dda-99eb-af3635d400ad.md) · *technology*
 - [What the French election means for the ECB](8033c204-3cf7-45d4-acd2-33ebaa441e8b.md) · *ft*
 - [Ask Shrimsley: should I charge my children rent?](9334af86-47df-40a0-998b-c7d68591e942.md) · *ft*
+- [What a child’s toy can tell us about how we want to live](785c90a0-51f3-4a1c-8907-282c43d5a86a.md) · *ft*
 - [Now everyone is worried about France, is it time to buy European stocks?](f32a77f3-d46a-45c7-b869-fec66a53bd7d.md) · *equities*
 - [FTAV’s Friday charts quiz](1f19e605-80b9-44fe-b906-c0e1975a1398.md) · *alphaville*
 - [Oil spill highlights risks of Singapore’s marine ambitions](fcadc79b-21ab-4264-829f-ec781a6fb517.md) · *markets*
 - [Trailblazer — an overdue tribute to an unsung feminist pioneer](131c5997-4f73-4662-8cdf-d91e65d8a3dc.md) · *ft*
+- [BBVA’s hostile bid for Sabadell is ‘unstoppable’, claims chair](542e3e7c-a9ed-43cb-b35d-11f4bf5f699a.md) · *ft*
+- [Starmer admits to ‘old fashioned mistake’ on pension tax policy](a3ae8763-07bb-4fd1-b2dc-cec5fc056cea.md) · *ft*
+- [Psychiatrist Bessel van der Kolk: ‘When trauma becomes your identity, that’s a dangerous thing’](9ab76454-f2d5-44b7-9a7a-0b342cd4ae93.md) · *ft*
 - [Small caps need special attention in UK market overhaul](604a7160-5254-46f6-9ccc-05231709334c.md) · *equities*
+- [FT Weekend Quiz solutions](ff7ac5d2-a207-4fc4-9219-4a325b8d0efb.md) · *ft*
 - [EU prepares for crypto leap of faith](46bd8a05-78d5-43b6-a87b-e92b47d2eb26.md) · *markets*
+- [FT Weekend Magazine Crossword Number 697](569ee472-ead0-493a-842f-e314361ec422.md) · *ft*
+- [FT Weekend Quiz: ‘Much Ado About Nothing’, Artful Dodger and Star Wars](b7a6c559-7d92-4e68-bd31-74eed775891b.md) · *ft*
 - [UK General Election 2024: How do you feel about the key proposals?](671ce814-08c1-4c9b-9549-e75c22ceb64c.md) · *ft*
 - [Private clients return to ESG funds with new ways to tackle returns](48897f9d-ba89-48c3-abd2-de598db263f1.md) · *markets*
 - [H&M will struggle to stand out from the crowd](bbb1fecb-86fc-47dd-986b-e0c556610f55.md) · *lex*
+- [Labour set to reap benefits of nascent UK consumer recovery](cfb36304-6db0-40b2-bfe9-0762751e66cb.md) · *ft*
+- [Federal Reserve’s preferred inflation metric edges down to 2.6%](300324e2-ad23-4677-908e-dafd95f23868.md) · *ft*
 - [Why the Fed must change how it targets inflation](c9cba47f-5902-4c2e-93de-b1bd113a91db.md) · *alphaville*
 - [‘You see it in people’s faces’: out on the doorsteps with a Tory candidate](80650fc4-5d36-4ee0-ad94-53731616f96d.md) · *ft*
+- [America’s no-good Tai-Lighthizer consensus](0515cdc5-6164-4af6-8b64-71b8be55a8d3.md) · *martin-wolf*
+- [French stocks and bonds sink ahead of election](9ea05372-97b3-4ccb-808f-686673684ef6.md) · *markets*
 - [Fed set for September cut after soft US inflation](c6c8e128-94f6-4a96-9400-af526d640ed1.md) · *ft*
 - [Israel approves legalisation of five West Bank outposts, says Bezalel Smotrich](1632d96c-9b4d-4012-830b-1fe70c932168.md) · *ft*
+- [Will FOMC meeting minutes bolster hopes of two rate cuts this year?](98611beb-f469-4b58-be13-51a5b4817257.md) · *ft*
 - [Labour confident of ending doctors’ strikes after secret talks](2206974b-7315-4ff9-b50d-97edc9811a0e.md) · *ft*
+- [Why no one trusts politicians any more](25aa771c-b3da-49e0-adc0-d750a917045e.md) · *ft*
+- [US Supreme Court deals blow to agencies’ rulemaking authority](a83967b6-4716-41c7-a138-9630028f6d2b.md) · *ft*
+- [Joe Biden vows to stay in fight with Trump as pressure to quit mounts](e3498742-ca89-40cb-8fd5-2bc10ed60197.md) · *ft*
 - [Wealthy French make post-election contingency plans](a61b6b66-1048-410f-8d76-eb121b4fcb1e.md) · *ft*
+- [Soaring olive oil prices hurt sales of ‘liquid gold’ in Mediterranean heartland](9b284294-1c76-46a0-9fe7-97ea94542c68.md) · *markets*
+- [Could the election results still surprise us?](55532283-bee5-4c9a-9a98-fb2ceb1af6b7.md) · *ft*
 - [Donors desert Tory party as election campaign struggles](1b50bbd5-eac9-4766-9bdf-80e3d1d59c38.md) · *ft*
+- [Meeting my floral foster family, 60 years on](896e7e96-9c7e-40e1-b7f6-7a2b150bbacf.md) · *ft*
 - [Labour plans to force tech giants to compensate online fraud victims](16232add-cf64-44c1-bf04-635fd730b8e9.md) · *technology*
+- [US Supreme Court narrows law used in hundreds of January 6 cases](99dc5a87-b1d9-4713-87eb-2b89e23de584.md) · *ft*
+- [Who could replace Joe Biden? The Democratic contenders](dc926ca5-ce06-4234-9caf-87236aa2ccf2.md) · *ft*
 - [Shein keeps option of Hong Kong IPO as back-up plan](3f926433-2e00-4e5e-842b-136250920f6b.md) · *markets*
+- [Business and buy-to-let owners act on CGT fears](c5c8a6c7-1c2f-45d3-b58f-4b6976cefc74.md) · *ft*
+- [Dress, nails, spray tan, helicopter: have school proms gone too far?](9331aeb8-bb5b-4497-9fc0-17a2da05da81.md) · *ft*
 - [Directors’ Deals: Investec directors cash in](025580f8-f1d3-4844-b71f-ed0a0e379a0c.md) · *ft*
+- [Stockpickers: Tide turning over attitudes to cruise group Carnival’s debts](cc37400d-856c-4c3c-acf3-8ce5fb6a8685.md) · *ft*
+- [How not to blow up your bond market](710436f5-5a83-461a-89cb-da604ad83a8a.md) · *markets* (gillian-tett)
 - [US inflation edges down as Democrats fret over Biden](3e1406f4-b765-4cb1-815c-8cda87c17d58.md) · *gillian-tett*
 - [An alarming moment for US democracy](ad9965b7-1de4-4f9b-b2d7-69b5c94416dc.md) · *ft-view*
+- [How English wine came of age](f81b74c2-4e56-4df5-95ff-12a61d282884.md) · *ft*
 - [UK general election 2024: everything you need to know](da9b1a5f-6411-4f99-a735-db2ec4e076de.md) · *ft*
 - [Letter: Fishing with a fly on the Junction Pool sir, surely?](8376d95a-66d8-446c-8ecc-3edabc961a2c.md) · *ft*
 - [Letter: Clean up the beaches and tackle the climate crisis too](43a08728-d36e-4df1-9a04-a1cb6fd999d7.md) · *ft*
+- [Letter: Aspiration, the Danish model — Starmer take note](bf15746c-3e8c-490e-b0c6-1b3034f92aa5.md) · *ft*
+- [Letter: Critique of book festival protests missed the point](85b2462b-0b81-401b-8d20-cb4a6673c7e6.md) · *ft*
 - [Letter: China and the UK — two accounts of capital flight](17473aee-08f3-4804-8021-d127da367c07.md) · *ft*
 - [Letter: India’s Modi now faces the new challenge of coalition](fd52998b-ffd1-4e9d-a17b-f6a5f7a6233e.md) · *ft*
+- [Letter: Trump’s trial — a clear case of life imitating art](a223f887-9154-400b-a774-79f46a94e588.md) · *ft*
+- [Letter: Willie Mays’ greatness, one promise the rich did keep](7d20422b-252b-4a93-bbd1-fdff7b4fa1d1.md) · *ft*
+- [Letter: Shareholder litigations only have one winner — the law firms](16be35d2-cfed-4918-844a-d95e581edb64.md) · *ft*
+- [Boaz Weinstein’s campaign to seize BlackRock funds falls short](a700588d-3a0c-4834-b124-ea5d018f0a3d.md) · *markets*
 - [Five stocks power US markets to 14% gain for first half of 2024](194b4ad0-a388-48d9-9ee5-c28aaedc0439.md) · *equities*
+- [Oliver Blume, VW and Porsche boss steering an EV strategy shift](b184eb85-ac85-461e-aefc-05ebe12343df.md) · *ft*
+- [Warren Buffett to bequeath vast wealth to new foundation upon death](b3f6a9d5-99f1-4881-861c-65c56ee5b836.md) · *ft*
 - [US banks announce dividend payouts after passing Fed’s ‘stress tests’](dc3386cd-3b1f-474b-a68a-12c4b1d5cd3d.md) · *equities*
+- [Nvidia partner Lambda Labs seeks $800mn as AI computing demand soars](26b69bb9-97d7-46de-8950-264f1bcc0f4f.md) · *markets* (technology)
+- [FT Crossword: Polymath number 1,289](9e358f3e-f749-4f5d-abd1-5e231694e88a.md) · *ft*

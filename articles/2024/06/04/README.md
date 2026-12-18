@@ -1,9 +1,11 @@
 # 2024-06-04
 
-192 articles · [June 2024](../README.md)
+204 articles · [June 2024](../README.md)
 
+- [Britain has big infrastructure plans. But where are the workers?](d0f12c74-a01e-4157-980a-c3fb3c52565c.md) · *ft*
 - [Rishi Sunak and Keir Starmer to clash in first UK election leaders’ debate](7eb4dfbe-8420-4060-aca5-90f94337df30.md) · *ft*
 - [First review: the Rolls-Royce Cullinan Series II](6720162c-905e-43db-af68-268c977277bc.md) · *ft*
+- [Investors to delivery apps: where’s my profit?](d1d29d84-0720-49eb-958d-863534d2697e.md) · *ft*
 - [Global X slashes fees on European crypto ETPs to zero](cec1d4f6-03cb-4cd7-9206-299a996499aa.md) · *markets*
 - [How the ANC can save South Africa](a6724135-37f2-40aa-bbd1-574d34a79eed.md) · *ft*
 - [Peter Orszag wants to reimagine Lazard. Will his bankers let him?](cc892654-6d14-4036-8474-a1cbbfba532a.md) · *ft*
@@ -82,19 +84,24 @@
 - [The Sunak vs Starmer debate: as it happened](9e1a8640-2d99-40a7-8ec8-3fdfd5349789.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](a5605261-d75a-44c3-bdca-450b263643e8.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](a6e00926-8d7e-4057-a262-ac6628952d8e.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](ac9d86ab-40f2-440a-84ae-99d24d0c9a0e.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](b177696a-4b55-41fc-a7a8-0745cfa7f36c.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](b297cc73-8e87-4816-b74e-9f235ed053d3.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](bd0e96dc-6630-479f-bf4f-2b573aecd963.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](be60b30d-cb0e-4cb9-a547-14009bccaedf.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](c0ab1892-46de-424b-af29-84f7f84a3700.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](c17bddab-2463-43fd-8431-e36ad64b672e.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](c704cbc2-4309-405e-afd2-937ae481db6f.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](c9731029-8695-4206-aa67-c40200fdd5fc.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](cce974bd-1352-4bfe-999b-957dc1a792df.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](cd064817-cbfa-4edc-b081-33ef795f9af9.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](d1145832-ccb7-4d3d-bade-a6e6d83eda14.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](d5136c7d-b3f8-45ad-8c68-691b603a55b8.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](d5e56fae-9216-457c-9a6b-648fa3b949fb.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](d7a21b47-87eb-4ba0-9d38-faf5c680b251.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](d9156000-57db-4bbd-99f9-09c52c8a3575.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](df5cad4d-33ad-4fd0-bf68-88ba63a9af34.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](e39cd9ac-70be-46d5-a722-30a7f030de3e.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](e8f1f2dc-e517-4f77-87cc-df2c9a18985a.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](e976c3d9-660a-468d-8ef6-bf5da77220cb.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](ebde2e4f-c802-4412-b2de-9b9fd534c38d.md) · *ft*
@@ -102,6 +109,7 @@
 - [The Sunak vs Starmer debate: as it happened](f0daa1e2-b4de-446f-b152-a45f9f2f4561.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](f14945be-43ef-4767-956a-353b99454337.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](f260e29b-8313-416c-aae2-ecb3b626d553.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](f3180848-1fb4-4904-9a3c-10f1d64a9c20.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](f69715c8-36e6-465c-99fa-93473b32a3fc.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](f870c633-fcec-45d1-97c5-2421dbcfc846.md) · *ft*
 - [Blackstone in UK rental housing push with £580mn Vistry deal](6bb51849-1bdd-4315-a0e8-9d1de8c5c918.md) · *ft*
@@ -118,6 +126,7 @@
 - [What do novelists have to say about election fever?](356150d3-2626-40fe-b34d-a26efa050fb2.md) · *ft*
 - [What’s next for Petrobras after latest turmoil?](186b496a-cb0d-4e2c-bd31-66d610bab0f4.md) · *markets*
 - [South Africa’s MultiChoice supports $2.9bn offer from France’s Canal+](62071de0-e323-4672-8821-eae4f9b9c06e.md) · *markets*
+- [No, Starmer should not be bolder](d17e5a66-b792-45a3-a1ff-8966219c75d1.md) · *ft*
 - [Matt Moulding’s recursive activism](d747ccf8-2f70-4c80-b80a-bd0e18f4d5aa.md) · *alphaville*
 - [Inflation ain’t behaving](cd48d8a1-59b0-47be-a2b4-50ec4e80cd29.md) · *martin-wolf* (gillian-tett)
 - [Don’t write off BBVA’s chances in its Sabadell takeover](4b94032a-161f-4567-b90e-282fe2c9d5ac.md) · *lex*
@@ -128,6 +137,8 @@
 - [Adani stocks crash as India election results show weaker Modi mandate](62d83124-f22f-4f00-bf74-32f36bc15a78.md) · *ft*
 - [Italian regulator fines Dutch high-speed traders over short selling Saipem](a430a54c-761b-4e94-83da-c2a05cadf7d8.md) · *equities*
 - [London hospitals declare critical incident after cyber attack](64ac2bd3-7bff-4323-9263-c70fa0b6ca51.md) · *technology*
+- [ANC internal document advises coalition deal with centrist Democratic Alliance](ec2de91c-fba7-493b-9ee9-8840bb8413da.md) · *ft*
+- [Transcript: Campaign catch-up — Farage is back!](ede85c64-9e5d-44b7-8766-f4ce8e316735.md) · *ft*
 - [Senua’s Saga: Hellblade II game review — so cinematic that it forgets to be a game](03ae9c35-a500-44ac-960d-ebfc8f133085.md) · *ft*
 - [Viola’s Room by Punchdrunk, review — a Gothic bedtime story](0c36b039-74e8-4693-b88c-b4ca9e884452.md) · *ft*
 - [BBVA raises fresh capital after prosecutor pushes for spying trial](ed3406e3-395a-43c8-a5bc-55ca1ddf8396.md) · *ft*
@@ -187,6 +198,7 @@
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](ace4c2ee-0008-48e6-bc55-b2e4acc140fd.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](b2fd0d37-28bb-4320-ae57-30143af90538.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](d3b72274-051f-49ff-978c-9a90e2a2be2b.md) · *ft*
+- [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](d45754a2-f23e-4ead-b90d-65a70ba7c223.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](dcd576ab-add3-461f-b864-8bd98597905c.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](e3397bd4-3de3-4eaa-88e7-d53cc1aa47a8.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](f649aa38-f441-4520-80a1-bf8afc31fa13.md) · *ft*

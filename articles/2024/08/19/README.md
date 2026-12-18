@@ -1,18 +1,70 @@
 # 2024-08-19
 
-14 articles · [August 2024](../README.md)
+66 articles · [August 2024](../README.md)
 
+- [Letter: Question for the professor](daf32fa6-8766-4337-8a5a-35ac01979cac.md) · *ft*
+- [Letter: Housebuilder ‘oligopsony’](61e75e4d-f8f0-4029-9cfa-faab32d26875.md) · *ft*
+- [Letter: Prices in my health food store are now ridiculous](6bd4ce8b-91d6-4abd-9934-ebadcad8d03e.md) · *ft*
+- [Letter: Risk of chronic deflation in China has global impact](507ef078-2d52-4dfe-9db7-8ad90640a2e6.md) · *ft*
+- [Letter: P5 plus the Vatican — now that would be real reform](16afec80-4420-4a2a-9c99-ed9402de9f5f.md) · *ft*
+- [European fund performance significantly lags behind US peers after T+1](47b75ff1-a6a6-4f26-ba86-943298236523.md) · *markets*
+- [Start-up failures rise 60% as founders face hangover from boom years](2808ad4c-783f-4475-bcda-bddc0299095e.md) · *technology*
+- [Why Hungary’s lavish family subsidies failed to spur a baby boom](3ea257fd-e8ef-4f05-9b89-c9a03ea72af5.md) · *ft*
+- [Coming rate cuts shouldn’t overshadow Fed’s strategic review](d777c241-be32-4aca-9c6c-47162d16ab1c.md) · *ft*
+- [Shadow banking drives a rural Kentucky lender to the brink](eae4b603-e4c0-429c-94c3-5fb8fa034eb3.md) · *markets*
+- [The hunt for the best harissa](26bcbf52-06a2-47fe-90d5-cc639293421a.md) · *ft*
+- [China-US tensions erode co-operation on science and tech](68ab4ed3-2f9a-4d0d-a23e-59db2555e1b0.md) · *technology*
+- [Italy’s Olympic gold in volleyball sparks nationality row](fd00486a-072e-4c67-bf67-f30e6e43f582.md) · *ft*
+- [Western airlines slash flights to China](9156b23b-c74d-4daf-bfb2-c8ed61aebd7a.md) · *ft*
+- [Intelligence report: Edinburgh through the eyes of a spy novelist](222c3786-9126-44d1-987b-677656a16685.md) · *ft*
+- [The postwar housing experiment influencing contemporary design](e6f51aa6-fe10-42df-a40b-a74bdd0a0524.md) · *ft*
+- [How Walmart became an advertising powerhouse](1e2a5338-f1ae-41ee-bc08-4c86f2eb5a58.md) · *technology*
+- [How much cash would it take to quit your job? With Pilita Clark and Mouhcine Guettabi](ca001a77-702d-4580-9faa-10128d0c744d.md) · *ft*
+- [The Democratic convention kicks off in Chicago](c7a5018f-ab7d-4ea4-9285-c3c389375f7c.md) · *ft*
 - [When will UK rental inflation slow down?](23ca2108-84ee-49e1-800c-ac69c0f1b1d5.md) · *alphaville*
 - [FTAV’s further reading](42e0d330-fabb-48c1-8b7c-6133b92ea7bc.md) · *alphaville*
 - [What makes a great stock?](87239ce3-0a2c-4c03-b1ae-4dcf41696c3e.md) · *unhedged*
+- [Transcript: How much cash would it take to quit your job? With Pilita Clark and Mouhcine Guettabi](574adb61-2a35-4fc4-82ff-97dfc727238e.md) · *ft*
+- [Dustborn game review — snappy dialogue drives heartfelt crime caper](b3f690e9-a821-4d54-b5be-fd935049c601.md) · *ft*
+- [Benjamin Netanyahu backs ceasefire compromise proposal, says Antony Blinken](30bcc096-fb68-4c59-8681-cff779243e1c.md) · *ft*
+- [What to wear in the fall](67edf68c-ee70-459f-b60c-5d52935e2bdd.md) · *ft*
 - [The Institute of Economic Affairs wants to ‘engage’ with the BoE](1836a2ae-57d0-473e-9605-ee82ca09d572.md) · *alphaville*
 - [Copycat weight-loss drugs are becoming big business](c1f620a3-c1cf-4283-b02d-b20fbc8f983f.md) · *lex*
+- [Transcript: ‘The menswear guy’ on why clothing matters](40ff2bc8-3b71-40b6-adb3-b1d70f329913.md) · *ft*
+- [AMD signs $4.9bn deal to challenge Nvidia’s AI infrastructure lead](f00c0e11-b0dd-419a-a11a-f2cc586bba08.md) · *technology*
 - [Can a streaming underdog succeed against ESPN, Fox and Warner Bros?](3a53fcfb-ce33-4f53-b9ba-b5b3173824e7.md) · *lex*
 - [And the FTAV charts quiz winner is…](e556007d-ec43-40c0-aef0-68eb75c7d26c.md) · *alphaville*
+- [Pressure to ban mobile phones in America’s schools intensifies](02e0f64c-08da-49ef-b3f6-f5673bdceb22.md) · *technology*
+- [German finance minister under fire for Ukraine aid veto](35913185-0bb7-4a5c-84ee-756623743d37.md) · *ft*
+- [Estée Lauder issues gloomy outlook as chief Fabrizio Freda announces retirement](59cb5445-76d3-4d78-8ef2-1fd02874734c.md) · *ft*
 - [Beijing restricts trading data as foreign investors flee Chinese stocks](6e7a4129-d365-4905-8d9b-cc3f5ada5187.md) · *equities*
+- [Sinquefield Cup starts with elite field, but Carlsen missing again](53818491-a694-4a12-876c-755f476f5c97.md) · *ft*
+- [India’s broadcasting bill is an exercise in state control](cb8590f8-7314-4d6d-ab1b-d9de9b29b771.md) · *technology*
+- [Peanut Butter & Blueberries, Kiln Theatre review — odd-couple romance with a twist](00daa7e5-d42c-4a68-949b-b98203ba9346.md) · *ft*
+- [Antonio Pappano leads intense War Requiem — BBC Proms review](770b279b-a5d6-436c-8e8b-7624b976df23.md) · *ft*
 - [Why is New York shrinking?](6c490381-d2f0-4691-a65f-219fab2a2202.md) · *alphaville*
+- [Carl Icahn hit by SEC disclosure charges after short seller attack](17e0e646-2b0c-4666-890f-8c9bd06aa908.md) · *markets*
 - [Financial bookie Plus500 continues to dole out the cash](11aa8695-8cef-497d-9485-7e1dffa44476.md) · *equities*
 - [The SEC dings Carl Icahn over disclosures](1a25114a-9d2e-46d3-a968-2b7ae8849ec3.md) · *alphaville*
 - [The yenmageddon short squeeze](4d9e55ef-bc49-4401-97b8-3f66af42617e.md) · *alphaville*
+- [Investors pile back into equities amid ‘full recovery’ in market confidence](399dd476-ef79-496f-a94d-b189d4ff5dd3.md) · *markets* (equities)
 - [Defence stocks’ wobble just a blip on the radar](fccfc33c-39ff-47cf-a7f9-f7eb0d8ee614.md) · *lex*
+- [Implants reduce Parkinson’s symptoms by reading brain activity](c63fdec7-8b19-4a77-9b71-9d84705cfc86.md) · *technology*
 - [Employers and the ‘right to disconnect’](74534d37-cae5-44f9-8c73-5e74667877b9.md) · *ft-view*
+- [FirstFT: Harris’s economic plans under scrutiny against Democratic convention backdrop](dbb93786-fd63-4437-bc8b-3588e2ef8b65.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](29733cc1-c426-4fd7-98f7-a2213c4ecf47.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](2f035cea-b396-4e22-9d7f-ef4ea942c6cd.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](7103c4c6-f1a2-4d53-a3e6-9e9ceb8da434.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](73c8ef88-b739-4033-b93c-d9967101925a.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](79cca052-84c0-4870-81d3-46c7ebd5a135.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](7d831265-4ef4-4c6e-b652-ede922c8e0a3.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](98d9640a-b58a-4996-963b-53ae6fcc0d43.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](a7013011-5e89-4fb3-a5f1-9d555c2d801a.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](a985e7e3-d056-4b30-8137-96235cfce863.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](aa4c3368-6529-4d35-a78f-3f8a0fec66e2.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](ccea827e-25b6-48df-b994-1286c5cf79a8.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](de544dd8-af2a-4412-9b63-8e2d0a1f378e.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](e173b7d2-a13e-4e43-9126-5a83f7d30ae2.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](ee8917ab-e59a-479e-a592-36652d124b9e.md) · *ft*
+- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](f675fbae-84b4-439c-b50d-c32a6d22eca3.md) · *ft*
+- [What Australia tells us about rising biosecurity risk for companies](2c56cb79-fb3e-4958-8480-ded1943809ec.md) · *ft*

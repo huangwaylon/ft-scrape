@@ -1,16 +1,54 @@
 # 2024-08-22
 
-12 articles · [August 2024](../README.md)
+50 articles · [August 2024](../README.md)
 
+- [Letter: The ‘silver dividend’ in pensioners](159c8aa9-1f2f-44bf-a545-6f476b8e7459.md) · *ft*
+- [Letter: VP’s inflation proposal has Diocletian echoes](570aa2ce-a1d0-4948-957e-ef19354ee789.md) · *ft*
+- [Kamala Harris’s running mate Tim Walz calls on voters to ‘turn the page’ on Donald Trump](407fedd7-8fd7-4605-b1f4-623e3473a243.md) · *ft*
+- [Water companies seeking rising charges](244af98b-2edd-4e72-9d30-b3aa2e699719.md) · *ft*
+- [Thailand’s Shinawatra clan is back in power but for how long?](5319e72d-c4a5-4bf6-a437-988899046b6b.md) · *ft*
+- [UK ports group warns of ‘regulatory drag’ on new green infrastructure](ad94f856-a507-4190-b89e-0071f13faf86.md) · *ft*
+- [Why we’re giddy for the scent of saddle leather](f11b73d3-a83b-4808-b16f-6bf196413cc7.md) · *ft*
+- [Are luxury loyalty schemes worth it?](09dfb4c9-0a45-43dd-80f0-48b86a031f41.md) · *ft*
+- [After 7-Eleven, Japan’s M&A scene may never be the same again](a03b1f65-a84f-4d4a-b78e-1a15ad06f76c.md) · *ft*
+- [Philip Gordon, the foreign policy pragmatist with Kamala Harris’s ear](a15640d4-0fa7-4124-b760-6eef7f35928b.md) · *ft*
+- [Germany’s far-left disrupter claims credit for limiting aid to Ukraine](08897b03-54f3-4559-92d1-15de0b4b7973.md) · *ft*
 - [The ‘altnet’ threat to BT is overdone](8e0c00d3-823d-4888-aced-f15e01f4e0f6.md) · *lex*
+- [The new $50K perk for junior lawyers](75607895-005b-4142-ab97-8d864eea3649.md) · *ft*
 - [MSCI axes dozens more Chinese stocks from global indices](849bd1e6-3adc-4867-b417-ca52dc64520c.md) · *equities*
+- [Robot sex, murder and inspiring interiors: the dystopian allure of TV’s Sunny](e0035edc-17e2-4676-a85f-6bf8aee8f207.md) · *ft*
 - [If populations are declining — how can investors make the most of it?](11d4665b-5476-40b4-ba6f-be243f3fb441.md) · *equities*
+- [Transcript: Ukraine wrongfoots Russia in Kursk](2145cf0b-7137-46c8-b401-22726b67f038.md) · *ft*
+- [Ukraine wrongfoots Russia in Kursk](3767e0c4-8ced-4ec0-a94c-c28e557b933b.md) · *ft*
 - [FTAV’s further reading](8e2cfdb7-b591-4d58-999f-7a4d6456f125.md) · *alphaville*
 - [Gold as hedge](3e7f2ecb-7cac-44ae-b050-e14ca9107713.md) · *unhedged*
+- [China becomes a player in console games](54e8f139-9244-4e19-8652-2b574738a728.md) · *technology*
 - [Hedge funds are consciously uncoupling from the Mag7](7d48e551-73d3-4b89-ba24-4d9119df87d0.md) · *alphaville*
+- [The world’s best shops for creatives](67ede7d9-1e31-4592-869e-d46dd313ea8c.md) · *ft*
+- [Labour disputes threaten ‘earthquake’ disruption in US supply chains](53b52808-a03d-48ec-b053-e45c031aba64.md) · *ft*
+- [Rishi Sunak’s government ramped up returns of migrants in final year](826440d2-bd3f-4272-8424-53711b1f3b44.md) · *ft*
+- [What an epic 18th-century scientific row teaches us today](401878ee-3ceb-4554-997d-7f860091e51e.md) · *technology*
 - [Do not blame the proxy advisers for bust-ups over executive pay](d05675b8-93c9-4aa4-8aae-f124f82b7dd9.md) · *lex*
+- [Travelodge hit by rail strikes, bad weather and fewer events in London](36977c87-cc2c-4974-bfd4-3c9174bb1295.md) · *ft*
+- [Minutes leave ECB on course for a September rate cut](ffb78221-41c8-4acd-be3b-56dd89dcd420.md) · *ft*
 - [BT still has a big pension problem](92ef1798-e79d-45c8-acfa-958b7962dab1.md) · *alphaville*
+- [JD Sports sales jump after strong growth in US](39b0bdec-2ab4-4f72-9a67-b81600e7565d.md) · *ft*
+- [Blink Twice film review — Channing Tatum convinces as a super-rich sex offender](1b7a9178-5c2d-4786-bfe5-51a36caf0765.md) · *ft*
+- [Cuckoo film review — glossy hotel horror gives The Shining a bizarre Bavarian twist](f2328ddc-c77d-4960-bbd0-1b4b40fb468b.md) · *ft*
+- [Between the Temples film review — odd-couple comedy plays like loose Jewish jazz](db7b02ee-bb51-4e0d-aec3-d723c5f13e9a.md) · *ft*
+- [Taiwan’s top security officials make secret trip to US for talks](c4c5f7b3-9506-422b-a892-7b89e90a1631.md) · *ft*
+- [German cruise ship builder Meyer Werft nears government rescue](02adf521-06c4-4555-b87d-8e0d5c2f22b7.md) · *ft*
 - [Establishment ‘lawfare’ is holding back Thailand’s economy](3df078d7-f105-4a77-9626-93a7488ea276.md) · *ft-view*
+- [Nestlé chief executive Mark Schneider to step down](b2bfa1d7-e34b-46d6-bbeb-42bb6ea28720.md) · *ft*
 - [The American dream needs an update](8c5b8156-1351-48ba-8d90-b2209a48fc8f.md) · *gillian-tett*
 - [BLS BLS BLS](11545cf6-f2ee-4e3a-90e7-fc8b1962073c.md) · *alphaville*
 - [TD Bank stumbles as it accrues $3bn in charges over alleged compliance failures](6fc90de3-2d4c-41c9-b0bd-2677fc51ac5d.md) · *lex*
+- [AstraZeneca threatens to move UK vaccine manufacturing to US](5fb1a49d-5946-404f-9019-859ca031cd09.md) · *ft*
+- [FirstFT: Kamala Harris lays out positions on China, Ukraine and Gaza](9fb1124a-66b6-4861-9aaa-2adf95aa173d.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](12f70cba-5079-4b53-8fe2-75c3e69685fa.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](30948ca7-25b6-471f-a4b8-0f22fd1c3081.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](372942b2-cc9f-45e4-bc9a-dfe3e5cd8bf9.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](98381044-8ed5-4469-856c-547e9c0b867a.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](9db1bdb4-6dfc-4496-9852-47acd6183398.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](f74a6cdd-cc11-4b8f-8e3b-cd1078b5f772.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](f84f4eff-0ab3-4e6e-b28b-35564e0c0ebd.md) · *ft*

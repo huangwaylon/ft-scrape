@@ -1,18 +1,110 @@
 # 2024-07-25
 
-14 articles · [July 2024](../README.md)
+106 articles · [July 2024](../README.md)
 
+- [Macau’s Portuguese strive to preserve their cultural heritage](06acb500-ec09-4fba-a1d4-c0f258c15226.md) · *ft*
+- [Letter: Britain’s climate activist sentencing casts a pall](dbe5d766-cb73-418d-82c7-d880fc57c332.md) · *ft*
+- [Businesses are counting the likely cost of ‘heatflation’](23f5b929-2952-41ad-8633-69da603611ab.md) · *ft*
+- [Letter: Commendable first step on skills from Labour](dafea7cc-6f1c-4151-95fa-98b12587fa94.md) · *ft*
+- [Letter: Funding the NHS must better align with GDP](a5690113-c519-43a4-86ab-01a6b9f6784d.md) · *martin-wolf*
+- [Kamala Harris campaign raises over $100mn following exit of Joe Biden](fe2e7813-1135-4b07-a52f-44b614bff5f2.md) · *ft*
+- [‘A Moncler winter jacket has become like a school uniform’: children’s luxury booms in South Korea](b648cf2c-8cad-4ffd-8105-44c2c6395982.md) · *ft*
+- [Are Indian investors sitting on a bubble?](8287edeb-e777-4a76-9c1f-35f1640b4678.md) · *ft*
+- [Eight smart buys to snap up this summer](9e93a1ae-f792-48f3-b65e-57990ea37eb0.md) · *ft*
+- [Postcard from London: the built-for-Insta Paradox Museum](d65ed83f-794d-4090-95fc-135633700fa2.md) · *ft*
+- [Edinburgh pubs: a connoisseur’s selection](71e5167c-7579-4c98-af15-15c4366a0f88.md) · *ft*
+- [JD Vance and Kamala Harris scramble US dealmakers’ election strategies](6be260f4-daeb-441c-97c3-67be65242797.md) · *markets*
+- [Will US companies keep faith in the ‘Texas miracle’?](ccb78b87-e572-4420-b432-3a7726e1aed8.md) · *ft*
+- [Investors should beware the unwinding of Biden’s economic legacy](88ab2335-383d-499c-b549-7ba263e65d9a.md) · *markets*
+- [How Citi’s error-riddled loan reports led to a $136mn fine](7f9d7dba-9c87-48c7-9b15-40a4b4c15692.md) · *markets*
+- [How Bidenomics will survive Biden’s departure](f22ff7bc-c279-4d16-949c-d18a16a7178b.md) · *ft*
+- [‘Small is cool’: a clarion call for our materialistic age](33156f1d-5c82-4cd0-87c3-469da517bbcb.md) · *ft*
+- [Funding surge for blank cheque companies points to Spac bounceback](f6838c6f-e7de-4e69-914b-fbdbc1cbd298.md) · *markets*
+- [Rachel Reeves to pave way for UK Budget tax rises in ‘spending audit’](41963e35-0a3f-4d4d-afec-4f873dee7237.md) · *ft*
+- [It’s time to resist the tyranny of Instagram interiors](f82c1714-a430-4376-a96f-a9ba948b124e.md) · *technology*
+- [What’s the future of Canary Wharf?](39590cbc-f96f-4d58-bcda-d58aa718debb.md) · *ft*
 - [Wall Street extends tech rout for third day](c42f5767-4d75-4334-a99a-fcea644d55f9.md) · *equities*
+- [Why Brussels is wary of backing Hungary in fight for Russian oil](ea9ce543-5aca-4b63-a1e3-b12bc0ccc9c1.md) · *markets*
 - [FTAV’s further reading](c6911723-e1e7-45d7-9574-cc72bd01c010.md) · *alphaville*
 - [Inflation, stock prices, and french fries](8ee8dae9-2f75-4cc1-821e-6473ed96787c.md) · *unhedged*
+- [ANZ fires staff as it investigates alleged bond trading irregularities](87518347-2ed5-4fc3-a353-b0dc18890f11.md) · *ft*
+- [Revolut secures UK banking licence after three-year battle](424c1323-d296-4f7b-8d5e-8b0dc6a5828a.md) · *markets*
+- [Chip chemicals and cyber crime crackdowns](00b01430-2504-48a1-b8dc-ec41ee959804.md) · *technology*
+- [Anglo American takes fresh $1.6bn writedown on Yorkshire fertiliser mine](5e4ae237-1d6a-4aa3-89d0-10b761276198.md) · *ft*
+- [AstraZeneca calls on UK to change rules on innovative drug pricing](466a4d1d-e559-4695-ba77-92364c6b3447.md) · *ft*
+- [UK science minister pledges cyber security boost for crucial data troves](c383219c-05de-4ef1-9150-affd4abe3d50.md) · *technology*
+- [Julius Baer profits drop as Signa clean-up continues](9bdf2bd9-66e0-45d7-b0ce-658b818113a1.md) · *ft*
+- [Expect a Tory leadership race mired in bitter and personal fights](80447f87-03b0-4a45-b9af-5f84b52f48cd.md) · *ft*
 - [An ill wind blows for China’s renewable groups](3c47c243-e7fe-4331-bc83-fc4cf91cbb12.md) · *lex*
+- [Stellantis and Nissan deepen fears over auto industry downturn](d5e5a8aa-d5d3-411f-bcda-0981770439ca.md) · *ft*
+- [Lloyds chief says steep mortgage rate rises are over](5f1575aa-5626-4641-bee7-c80280dd8b1b.md) · *ft*
+- [For AI policy, boring is good](77c6aeae-ae48-40ca-ab68-189fb9d83947.md) · *technology*
+- [Venezuela’s opposition bets Maduro has miscalculated this time](6e451827-bf89-4a01-a2ae-ea44177af0bf.md) · *ft*
+- [Russia and China fly joint air patrols near US for first time](b2ef8e97-55b1-474b-acbf-a44f55892a1e.md) · *technology*
+- [Centrica shares tumble as buyback disappoints](f815d1c3-87fc-45f7-9d40-1cff6776a60f.md) · *ft*
 - [I’m a commodities sceptic, but even I see an opportunity in the green transition](815d3c46-2874-41dd-9402-0b627225ff07.md) · *equities*
+- [California’s anti-AI bill undermines the sector’s achievements](0eb0527b-cca5-46ca-91e0-1240ce89ae3c.md) · *technology*
 - [Investor appetite returns to Britain](b4ca2c51-1899-49be-a1a5-4fe38477a845.md) · *equities*
+- [The Material — wisecracks from the edge](a6a99753-3003-48da-840c-156715020a4c.md) · *ft*
+- [The Echo film review — mountainous Mexican documentary with a dash of fantasy](18bbd074-a176-4055-b0da-4d5da51588e2.md) · *ft*
+- [About Dry Grasses film review — chilly beauty in epic Turkish fable](a1b20b83-b7e9-4a70-ab4b-03e5a6a1abcc.md) · *ft*
+- [In Pursuit of Repetitive Beats is a thrilling VR immersion in acid-house culture](1fcfa4f4-65e2-4b40-a16e-c771533fc48d.md) · *technology*
 - [The yen’s short-smashing, carry-crunching Trump jump](972b0aee-2141-41be-9649-5bb2226a9591.md) · *alphaville*
+- [Coinbase fined £3.5mn by UK regulator over ‘high-risk’ customers](b604e692-9992-408e-9831-2d371d0a2797.md) · *markets*
+- [Start-ups like Wiz will have to learn the art of living longer](64655a10-0bdc-4219-b471-a86267e35190.md) · *technology*
+- [Climate activists step up direct action at European airports](110f488d-b83d-4f73-adc9-2188c50b2b03.md) · *markets*
+- [USS warns on future investments after Thames Water loss](e2e459ab-8eb7-4390-8584-eed07e936ee1.md) · *ft*
 - [Is the yen behind the tech sell-off?](99a01538-f944-4a55-9853-bec5a0ec142d.md) · *equities*
+- [Kamala Harris channels Beyoncé to counter Trump’s ‘radical’ attack](cf730038-dc9b-4b75-8f17-e279df397171.md) · *technology*
+- [Four big UK high street banks broke rules, says competition watchdog](c2a1a5fc-60c8-4636-be3b-dee702a663d9.md) · *markets*
+- [Prison conditions worsen sharply in England and Wales](f677a448-4fd1-4612-8f96-0faaa4c52542.md) · *ft*
+- [NHS warns England has fewer than two days’ supply of vital O-negative blood](05c0a891-f6dc-42dd-9a1c-007c2f99ea91.md) · *ft*
+- [Youth groups urge Kamala Harris to hold the line on climate change policy](bf789d64-3227-4b34-b243-3edb17fce39b.md) · *ft*
 - [Carmakers face a painful hit from this consumer crash](2fbfb7bc-e6c3-4f66-a22c-0c566767969e.md) · *equities*
+- [House museums #78: Dr Johnson’s house](59ea7e61-5a45-42c4-a01e-1bf8066a9a0b.md) · *ft*
 - [Revolut’s banking licence won’t silence doubters](23e045e6-b04c-4581-b4c3-333949a21921.md) · *lex*
 - [How to read the US economic growth data with scepticism](8509eb67-f779-4691-8f8c-739b253be195.md) · *alphaville*
+- [Universal Music shares slump 20% after streaming revenue growth slows](9283a740-8c47-4b2d-9e81-ea8341964c8a.md) · *technology*
+- [Shingles vaccine ‘may prevent dementia’, research finds](d0aaf521-8f24-444d-86b7-c260ae7909a6.md) · *ft*
 - [Pershing Square USA to investors: please ignore Bill Ackman](84d3aa7a-92a4-410a-af6e-5d98bb7ad6ef.md) · *alphaville*
 - [Why breaking the rules is easy for Trump](2f7b53e2-4db2-48bc-974a-c0e2d5f57c19.md) · *gillian-tett*
+- [AI is approaching an open-source inflection point](2968d132-e2b1-490a-9022-3cfe0e1dc0d8.md) · *technology*
+- [GB Energy tie-up with Crown Estate raises questions about future of UK wind sector](8e88b0da-ffaf-440f-a162-bda7cff1de77.md) · *ft*
+- [Workers in Europe and central Asia suffer jump in heat-related stress](f5deaa2d-3ad1-4087-8b1b-0a16445bbca4.md) · *ft*
 - [Strong debut for cold storage company could signal recovery for US IPOs](f444cc23-6c4d-424b-8b60-cbf3e93043e9.md) · *equities*
+- [Hermès sales defy luxury slowdown](457116db-2b47-4b63-9954-9419dc8a84da.md) · *ft*
+- [OpenAI to launch ‘SearchGPT’ in challenge to Google](16c56117-a4f4-45d6-8c7b-3ef80d17d254.md) · *technology*
+- [Uber and Lyft score victory in California gig economy case](634bdb6e-8f5f-4914-bc70-fb2b6f6a49c3.md) · *technology*
+- [Younger Chinese fume at call to raise retirement age](df10563e-55fa-4510-9c77-212c9a234e92.md) · *ft*
+- [Murdochs split as legal battle looms over control of family trust](8e847d22-589e-4c97-9ac0-067a36a8f2c6.md) · *ft*
+- [Israeli military seizes plot in ancient West Bank ruin](412aaea4-d25b-465c-83b4-36df4295e184.md) · *ft*
+- [Transcript: How to manipulate the US dollar](1e54d9f7-d2ea-4abe-b4b2-beb2faca59bc.md) · *ft*
+- [FirstFT: Top Mexican cartel operatives arrested](b87cab25-97d2-4bf7-ae47-43531b3a50e0.md) · *ft*
+- [David Rubenstein’s daughter resigns from Alaska fund post after cronyism claims](39435836-0242-4aa2-ad50-b532e26bc5b4.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](06e1328f-e28f-4b49-8261-af7144f4c031.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](0f4cbd34-d338-4b40-91dd-aa497cc90a19.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](197934be-4328-4d72-8d50-e73374bcd79e.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](1bbc0f0f-d12d-42af-b2dd-c8fa6fb9504b.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](2aed46c8-c6a0-419d-b87b-53a858a372f1.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](2bbf55d5-4468-4f7f-8943-f44fd791195d.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](2e0d89d9-b945-4036-94c8-853bf0e7d36a.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](399f5c4b-07ad-4242-8edf-cd87bc139408.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](3ef4dc38-e8e9-4420-a944-946bfa3a51ba.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](46b0ecd8-1c0e-418d-ae00-992145153f4a.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](51c093e6-8062-42a1-86a1-f9e8e7a953e2.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](6f1504a5-4456-4f3a-891f-ea4a94c42551.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](72943af9-128e-4e3d-b32a-1b91f437ce2d.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](73a81291-4bc6-4290-a7bb-b42e3878d1d0.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](741f28f0-47da-4e31-b328-0ab9256af3ed.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](759ab58f-8ffe-4e3e-bd6e-3de23eb1ddcb.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](783a7996-212a-421a-9c20-3550dd7350d8.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](8f63100a-b1f2-4958-b5b8-519ee545e48c.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](9bdd6b31-fcf2-4841-84a6-1ce06a313a9f.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](a5d3e95e-54fd-42b1-88fc-54309943f5ea.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](b108addc-01af-435e-9dd2-417318972326.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](b8e0b326-c731-4808-8c0f-90895863cf37.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](c17784df-5374-4157-b1c5-f4fa21a26ef4.md) · *ft*
+- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](f07bd994-eaa4-4cdb-9784-f56fcecc973c.md) · *ft*
+- [FT Crossword: Number 17,798](8ba4225b-9052-4ce4-be39-3dfb1ba19c8c.md) · *ft*
+- [Letter: Computer-made data is no substitute for the real thing](a14c1938-96ed-4f89-8e5e-26a64100ffaa.md) · *ft*
+- [NHS safety regulator found to have ‘significant internal failings’](e97ca876-44d4-4dce-aaaa-978884ba7222.md) · *ft*
