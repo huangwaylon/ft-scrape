@@ -1,8 +1,9 @@
 # 2024-01-29
 
-122 articles · [January 2024](../README.md)
+135 articles · [January 2024](../README.md)
 
 - [Letter: For­get tax cuts, pub­lic invest­ment is the pri­or­ity](78dc0a68-b6f8-4a05-ac53-3ce47990fa86.md) · *ft*
+- [Letter: Demo­cracy would not be the cap­it­al­ist’s first choice](ab8e3c2f-3faf-4ea1-a46b-6caa262349e4.md) · *ft*
 - [Letter: Vowel-less in Aber­deen](beef161b-a7df-482f-91c6-cee13e4549dc.md) · *ft*
 - [Letter: Pre­dict­ive power of AI has big implic­a­tions for soci­ety](0380a963-9c19-473a-b049-5452dddb82fe.md) · *ft*
 - [Letter: Here’s how the UK can con­trib­ute to global health](97e213fe-ba0d-4aa3-814c-bb7e384dba03.md) · *ft*
@@ -10,16 +11,20 @@
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](0d90d629-87a8-449b-973f-a564a3c7c7ca.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](2e1ede52-2c60-42bb-b14f-a4caacb62f31.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](393961e1-2eea-402a-9295-6af2eedd5408.md) · *ft*
+- [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](3be29dae-c42d-40c2-9b37-c581544e7006.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](4f4bf8cc-1549-4489-ac74-99713e801152.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](59ee8e97-a29b-4e5a-ad4c-d361d1e4935e.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](5a9fdf70-b9fd-4b54-b07e-15a3ec8498f2.md) · *ft*
+- [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](5d060d43-7694-433e-beb4-861552547d8c.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](61f9361b-df3c-4e84-bc2e-8855057eb597.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](6907b50b-0f0e-48a3-b557-6b5cf3d971cf.md) · *ft*
+- [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](6d3556b3-9b98-47b3-afef-a2dde3e59ba5.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](6fcdc3c5-0dfc-48ae-833b-71bddbe8f154.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](8006adf0-0722-4e14-9ba8-d2f2af36517e.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](831f3db4-93b3-4ac7-bd95-6dd5ee2d1127.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](8975b495-7ed4-46bb-9637-b0c931fd144d.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](94ba1a85-2185-4e7a-941d-bc676ae8a8a5.md) · *ft*
+- [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](b6d0df6a-6861-46c0-9f36-87945e7d4550.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](b72f7c56-8892-447a-8876-6703ff9c00b9.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](c60301df-cd4b-487a-b798-d126eba3bb93.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](c9a82831-aa46-4d7a-84eb-902cb036b124.md) · *ft*
@@ -28,11 +33,13 @@
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](f410f98f-1770-4268-8714-8c999e94426e.md) · *ft*
 - [News updates from January 29: US mistook enemy drone as its own in Middle East attack, Evergrande ordered to liquidate](fa403851-3cc0-42c0-9e6f-2dc6c11ca987.md) · *ft*
 - [Geography class: UK measles outbreak reveals need to boost child vaccine uptake](2ad7d218-1afe-4a1e-bdda-22b7b285311a.md) · *ft*
+- [Politics class: Donald Trump’s big New Hampshire win hides White House electability issues](936d15f3-4ddc-4229-8b54-20fa5aec85df.md) · *ft*
 - [Psychology class: AI-designed drug to enter human clinical trial for first time](49549d7f-3446-44d6-8bc2-acc2bd2a61aa.md) · *ft*
 - [US High School Economics class: Are economists selfish? Not according to Monopoly](9d4bfe35-27d0-463c-9ce7-2973a2007b53.md) · *ft*
 - [Pakistan battles rising terror threat in Afghan border regions](f739d848-5061-412e-b55a-027502925a64.md) · *ft*
 - [Chinese developer Evergrande ordered to be wound up by Hong Kong court](d7b61c43-be36-49da-894e-cac68fefbc81.md) · *ft*
 - [Bank of England set to hold rates despite improving inflation backdrop](babd2267-1c89-4378-a9fe-78d8beebfadb.md) · *ft*
+- [London Business School calls ‘peak MBA’ as visa reforms hit student demand](786bfece-5b6b-482b-abd1-76a72a568280.md) · *ft*
 - [New Brexit border rules will hit UK supply chains, food industry warns](6d83c96b-109f-4d6c-a7f9-57626a135bd8.md) · *ft*
 - [India tells tech giants to police deepfakes under ‘explicit’ rules](fc600196-f821-4397-92fc-364ed8d2608a.md) · *technology*
 - [The conflicting forces at work in the global economy](ba7b07c2-ec3c-4e9d-87fb-ac82ccec6dfa.md) · *markets*
@@ -40,10 +47,13 @@
 - [Texas is throwing down a legal challenge to Delaware](a02b96df-9ee1-4b3b-a31e-087b734840a1.md) · *ft*
 - [Collector Claudia Quentin: ‘I want to understand everything about a sculpture’](2344da52-70c9-4b1c-9e32-a52c7cef0337.md) · *ft*
 - [EY starts monitoring UK staff office attendance with turnstile data](95ee76b8-f886-4334-9e98-32ec98985c50.md) · *ft*
+- [Podcast review — Exposed: The Ashley Madison Hack is the story of a dating website’s shocking affair](3cfc759c-d0ff-4495-85db-fb4d052726c1.md) · *ft*
 - [Facts or feelings? Managers need both](81656cf9-c916-42a6-89d8-aed7910a7ebb.md) · *ft*
 - [EU climate chief rebuts business fears that green policies hit competitiveness](a5c5b266-788a-4f2f-a5b2-5e27e54e3855.md) · *ft*
 - [The women getting into modelling in their 50s and 60s](d030825a-0d0c-4b29-b725-e21c50536a7f.md) · *ft*
 - [Tim Hayward’s case for gluttony](a73c1043-dedf-4cf0-87c2-02684144f5e2.md) · *ft*
+- [The challenges to a ceasefire in Gaza](3e9ee2ea-168c-430f-9488-1b8841754e64.md) · *ft*
+- [Transcript: Tim Hayward’s case for gluttony](3af8adbe-40cd-4807-84fa-64e9f75b9725.md) · *ft*
 - [Transcript: The challenges to a ceasefire in Gaza](66b08209-da48-4154-addb-d64adfacfecb.md) · *ft*
 - [Slash and brn](77cff583-bfb1-4a26-a537-54399fd4bcb1.md) · *markets*
 - [Ryanair offers to take Boeing 737 Max craft if US airlines pull orders](782c3899-3005-4de4-a408-a09b09bfda43.md) · *ft*
@@ -57,7 +67,9 @@
 - [How to make green incentives pay](6528d452-1082-4e4d-8729-132a5c9a425c.md) · *markets*
 - [How Brussels can precision-tune its instruments of trade conflict](12acbefd-ad62-4a2f-a14c-53a00002efb0.md) · *ft*
 - [What’s ticking at LVMH Watch Week?](72b2beb1-93e8-4864-8eee-8c6cf3042a26.md) · *ft*
+- [Europe is too shy about using its economic power](c228222e-551e-4996-bfed-16235e53fe48.md) · *ft*
 - [Three reasons why we may be about to see a Biden bump](5d2e80b8-9321-4ef9-a8fb-c9c06e03e911.md) · *ft*
+- [Top Goldman Sachs executive Jim Esposito to depart](bea2acd7-dfd3-4cbe-875a-7edcbafb7c0e.md) · *ft*
 - [Israeli intelligence accused UN staff of kidnap and seizing body](bb8fc310-d359-4a31-b8e3-11a433b935f5.md) · *ft*
 - [Berlin’s KaDeWe store files for insolvency as Signa empire crumbles](830ca0df-b3a8-4a67-afa0-35818e818ec9.md) · *ft*
 - [Alzheimer’s was passed between humans in now-banned procedure, study finds](745aa1e2-54fb-483b-9527-4c132f9a6aef.md) · *technology*
@@ -70,6 +82,7 @@
 - [Michael Tilson Thomas conducts the San Francisco Symphony in a moving Mahler No 5 — review](41968c89-c677-407a-98fd-9756a33ec6ec.md) · *ft*
 - [2024 set to be crucial year for global semiconductor industry](478570fa-3536-495e-9848-526c85bcfe1e.md) · *technology*
 - [The many cautionary tales in China Evergrande’s demise](aff2f3ca-fbee-46f8-93ef-34ae1b330eb9.md) · *ft-view*
+- [Ex-minister blames mortgage rise for his quitting UK government post](8fd52932-b5b6-42eb-a251-b9d1e2187ded.md) · *ft*
 - [Albanian top court approves migrant deal with Italy](3a0b7eca-482f-4b71-b629-d23d921714e2.md) · *ft*
 - [Holcim US spin-off attempts to lay foundation for boosting valuation](71293bea-9b46-40ce-af1f-ba45e3d9066b.md) · *lex*
 - [Radical food system overhaul would raise costs but deliver $10tn a year benefit, report says](e8ddbfe3-6036-4151-88da-431442c181a9.md) · *ft*

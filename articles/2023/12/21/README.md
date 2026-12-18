@@ -1,6 +1,6 @@
 # 2023-12-21
 
-125 articles · [December 2023](../README.md)
+133 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,606](66e5e5da-3f99-46d7-af4d-f62c8d730354.md) · *ft*
 - [Letter: No long-term get-out for bad short-term policies](4ea11246-a5fc-407a-a7af-8a5cf0042846.md) · *ft*
@@ -21,7 +21,10 @@
 - [Russia battles to curb inflation ahead of Putin’s re-election bid](b3206a9f-e667-4e53-8a16-a8096188d4ae.md) · *ft*
 - [Belgium suspected China spy but was unable to prosecute](b855b255-551a-4415-9ff4-9ae28764dfdf.md) · *ft*
 - [A Ghost Story for Christmas: Lot No 249 review — Kit Harington and Freddie Fox furnish festive fear](60e7c522-a35f-4015-b66b-82b6c55fb246.md) · *ft*
+- [Transatlantic resilience brings peak oil within sight](5b873a69-2e6b-4eff-98e5-9b99073b4705.md) · *markets*
+- [Ferrari film review — Michael Mann’s Enzo biopic asks what drove the motor mogul](28a70457-4d8e-453e-8245-82c207dbd5dc.md) · *ft*
 - [The taste of Christmas](7de97fac-5d73-47d6-953a-3d7f8e109596.md) · *ft*
+- [From Alabama to Wyoming: how I joined America’s 50-state club](65acfd24-48d2-4b9c-872c-4e78c4bb99c4.md) · *ft*
 - [EU chief von der Leyen backs proposal to reintroduce wolf hunting](7494d61c-89aa-48d4-b712-8c30e2214f33.md) · *ft*
 - [Investors may still be underestimating how inflation is cooling](7f5fadaa-5789-449f-b3cd-fc7628da7e92.md) · *markets*
 - [Law to tackle legacy of Northern Ireland Troubles can work despite legal challenges, says senior judge](0771d2f3-f61c-493d-b74b-c70da1924f13.md) · *ft*
@@ -38,8 +41,10 @@
 - [China’s renminbi pips Japanese yen to rank fourth in global payments](de6e45d8-e39b-4af6-afd5-44e949cceb2c.md) · *markets*
 - [Mark Liu to retire from TSMC and adjustments hit the display industry](f8cb1939-9907-4488-bbac-bd8e8d08ffe7.md) · *technology*
 - [Barclays agrees deal to stay at London’s Canary Wharf until 2039](fb22d19e-19fa-45e5-9f55-23bd0d4518af.md) · *ft*
+- [Sunak faces uphill battle as he falls short on pledges](3a38fbc6-82bf-4f31-86e6-74040dfa8cde.md) · *ft*
 - [Co-op Bank enters exclusive merger talks with Coventry Building Society](cee13985-7dad-4710-b9a2-49f0e9258134.md) · *markets*
 - [Uefa and Fifa lose Super League football case](13206805-93fd-4a39-9195-e5180f0871bf.md) · *ft*
+- [FTAV’s further reading](4e3134f6-1dae-4ba3-aa30-a9e53f8d00f2.md) · *alphaville*
 - [Hipgnosis warns investors on asset value](7179823f-37cb-4231-aea0-90a43bb260e2.md) · *markets*
 - [What if Russia wins?](a788b749-c94c-4d9e-99e4-47300b0c6ea8.md) · *ft*
 - [A new start for Europe’s stability and growth pact](f5c5296a-d3b6-40ff-bf9c-92ec8bb361e9.md) · *ft*
@@ -48,6 +53,7 @@
 - [The best Christmas recipes from our archives](10267102-a016-4781-8ab9-553a519b7990.md) · *ft*
 - [Destroying historical wills is foolhardy and short-sighted](f0efcce4-2c77-4e16-98d9-a0f879cbbb4b.md) · *ft*
 - [Biden puts energy wins at the centre of re-election bid](fe011805-1ad5-4a75-8187-33f33a5cacca.md) · *ft*
+- [One weird-looking bull market](440cdf6a-5f64-4f56-ace7-82db3e8f9059.md) · *alphaville* (markets, equities)
 - [Push payment fraud victims to get most of their money back](1d1805f1-cfaa-49d3-8056-04e14e349ae9.md) · *technology*
 - [Allen & Overy rolls out AI contract negotiation tool in challenge to legal industry](f1aff4d0-b2c5-4266-aa0a-604ef14894bb.md) · *technology*
 - [Taiwan/China: trade tiff targets island’s presidential election](569d3215-7132-40d3-af02-c22e34176f84.md) · *lex* (technology)
@@ -88,6 +94,7 @@
 - [Vattenfall sells North Sea wind developments to RWE in £1bn deal](d0ce2fd7-28d3-44e7-9d4c-fc492459b6b6.md) · *ft*
 - [FirstFT: Morgan Stanley chief predicts markets will ‘take off’ when Fed begins rate cuts](006c2d55-1623-4018-8df6-28ce8421ad27.md) · *gillian-tett*
 - [Joe Biden orders top aides to Mexico for border talks amid migrant crisis](3301dfa4-d83a-4cb0-8d04-fb800912438a.md) · *ft*
+- [Joe Biden calls for investigation of Nippon Steel takeover bid for US Steel](17a40a68-b068-45a8-9586-4d68575fb86f.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](144d5a4c-e947-4187-9790-8ebc59973604.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](146ad007-73b7-4fee-af1e-609ac88af219.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](1aea7be4-b98c-4993-8af1-7eebf24489d7.md) · *ft*
@@ -120,6 +127,7 @@
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](c8a0187d-cc40-4c81-97ec-037255b1acb3.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](cf930e2a-0892-49ce-b955-3adc02210476.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](d68fb8cc-4f65-4b18-8e2f-679ec17237b6.md) · *ft*
+- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](dabe94e2-51e6-480e-a1bb-cb719a6c135b.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](db415e79-bfee-4ea9-bc89-2fb2dc152cc6.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](e2e87f0f-3a00-4753-8e78-f8ff424129ab.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](e95ec3ad-aae2-4cf7-853b-4d90e29b0b79.md) · *ft*

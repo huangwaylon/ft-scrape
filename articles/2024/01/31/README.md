@@ -1,11 +1,12 @@
 # 2024-01-31
 
-171 articles · [January 2024](../README.md)
+185 articles · [January 2024](../README.md)
 
 - [Letter: Paean for immig­ra­tion ignores the evid­ence](02cbe304-098f-4ac5-85ad-3cb89bf1f864.md) · *ft*
 - [FT Crossword: Number 17,643](54059904-bea0-424f-b6d5-d60323ca33e7.md) · *ft*
 - [Letter: Drop ‘One China’ policy and recog­nise Taiwan](67c0593d-1587-4515-b7c5-4673436af6e3.md) · *ft*
 - [Letter: Soci­et­ies bene­fit if urban poor are more resi­li­ent](7df6abd7-a372-4d36-874d-482e79280577.md) · *ft*
+- [Letter: New chal­lenge for Klopp?](b728e6e5-0377-47af-a0f3-68cd52be3010.md) · *ft*
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](0102372d-41af-42c9-a920-eb4d1cfbfda9.md) · *ft*
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](05125012-c61c-4b54-ae4d-dac2b3eaeb26.md) · *ft*
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](06bcd4e1-9f38-4873-a143-f8049b271baa.md) · *ft*
@@ -30,14 +31,18 @@
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](8727931e-1f3a-466f-bd21-88573c446e2c.md) · *ft*
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](8ddcaec7-fc08-4daf-ad49-f27ed97de556.md) · *ft*
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](8dff1813-2c93-4fc6-b13f-97349dcd6ddb.md) · *ft*
+- [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](8e2b1d6e-ceec-4f14-82e2-902bfed96c09.md) · *ft*
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](8f2e828f-a6b3-4419-878f-67f96e7381ed.md) · *ft*
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](902ace76-1c23-4f3e-9d5c-fc0e3c488fc8.md) · *ft*
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](9669ce3e-8207-417a-b197-b1e60bababbe.md) · *ft*
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](9c608657-a96d-4e5f-bad5-56b91c7d0ad5.md) · *ft*
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](a043dbe4-618d-438f-b0fd-6d0182b42755.md) · *ft*
+- [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](af358972-f7c5-425b-9e6f-595fe7387b39.md) · *ft*
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](b4e8d712-4326-4751-925f-f48cee36adfc.md) · *ft*
+- [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](bef2be90-44e0-4333-94a4-3e2c24f800f0.md) · *ft*
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](c3afce50-e83a-4968-ab30-cc3fda5f1e6f.md) · *ft*
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](c40cb7ae-4233-49ec-b69a-b1fae3ca3c38.md) · *ft*
+- [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](c8f3c8ed-aad6-4ca8-b78b-ea86c4fed10d.md) · *ft*
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](cc339374-4730-4772-9a95-5caa83393535.md) · *ft*
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](d164a720-1d76-4c50-898e-5780546f6162.md) · *ft*
 - [News updates from January 31: Federal Reserve holds interest rates, EU commits €21bn in Ukraine military aid](d4c2fda8-e705-42d0-94da-ea0b72c52dfd.md) · *ft*
@@ -62,10 +67,12 @@
 - [Letter: Call for a collective effort to arm Ukraine for the long term](0d24aade-7701-4298-89ff-2843a47466c5.md) · *ft*
 - [Stock markets are in a sweet spot](7d80ecf0-6736-426d-91b6-560bcd9a8e47.md) · *equities*
 - [Less stress — an Amy Hwang cartoon](62dde50f-b000-445b-8c1c-5d74b5159088.md) · *ft*
+- [BondBloxx launches triple B rated corporate bond ETFs](98739a92-f364-4164-bb91-82abcfddc5ae.md) · *markets*
 - [Paris seeks UK loan guarantee after Hinkley Point nuclear plant costs soar](c1e3bd19-763b-4ea1-b188-d2872cc36bb8.md) · *ft*
 - [The EU risks losing out on farming’s genomic reboot](10a7cd0c-78f0-409a-9808-a71a11e7b46a.md) · *ft*
 - [EU shifts spending focus from climate to defence](c777a195-ccd5-43a3-95c4-18b05e1ef643.md) · *ft*
 - [Should savers worry about compensation after HSBC fine?](7c3fe0cf-4d90-4f80-a353-b7c4687eb18c.md) · *markets*
+- [A UN agency in Gaza is in crisis. Palestinians may pay the price](bd8c3786-496a-41d2-b001-3b67cd7fe020.md) · *ft*
 - [The British Library cyber breach was an attack on the world’s knowledge](102df01d-9fb4-49e9-b644-6038a7d668fc.md) · *ft*
 - [French label APC brings an understated approach to beauty](57b228aa-bd6c-4d23-b514-15ca26c3a65c.md) · *ft*
 - [Erik Brynjolfsson: ‘This could be the best decade in history — or the worst’](b71759fe-397b-4688-bc81-b082edb25f31.md) · *technology*
@@ -95,12 +102,15 @@
 - [EU extends olive branch to Viktor Orbán to unlock Ukraine aid](3fb4bb89-4cf4-45df-8d45-43fd60d4cbeb.md) · *ft*
 - [Rishi Sunak’s ‘Italian Job’ moment](ed960d70-6248-4254-b688-76275c5324b2.md) · *ft*
 - [Curb Your Enthusiasm season 12 review — Larry David’s magnificent misanthrope begins his farewell](8b0181b8-7d88-44da-8c54-36473cbcf018.md) · *ft*
+- [German derivatives exchange Eurex appoints ABN Amro’s Booij as chief](ab7c085a-6e75-4463-8a7d-a8bdee4b60aa.md) · *markets*
 - [Profitability worries for world’s largest EV battery maker are overdone](6f8ad022-14e9-4f84-b57c-631c9105fac1.md) · *lex*
 - [It’s OK to be complacent about Red Sea economic risks](b1f97f5e-3fa4-47d3-baea-7532c687d02a.md) · *markets*
 - [Sinn Féin hails historic shift as Stormont looks set to reconvene](c4c0afd9-1f9d-42fa-8cba-fc28e7dde92f.md) · *ft*
 - [Boeing postpones annual guidance amid 737 Max crisis](542a310f-bac3-499d-8b23-0ce054f33bdc.md) · *ft*
 - [Ancient body unearthed in a Northern Irish bog sparks modern pain](5c717946-dbd4-4849-8100-c5261e56ac94.md) · *ft*
 - [Kosovo defies western pressure that it delay Serbian currency ban](0ef46a35-7230-4577-a77d-9f2511102b39.md) · *ft*
+- [AstraZeneca wrongfully dismissed senior scientist, tribunal finds](dc71612d-3408-4de8-b8f0-6b117c792f28.md) · *ft*
+- [Germany’s moderate middle is back in a volatile political age](a45e4a8d-9d0c-4cd0-958a-f844d87961b1.md) · *ft*
 - [Northanger Abbey at the Orange Tree, Richmond — a sweet, smart response to Jane Austen](14b04afa-f956-4401-b64b-48d68ad96f02.md) · *ft*
 - [Othello at the Sam Wanamaker Playhouse, London — crackling with danger](c202ccae-b02a-46c2-8dfd-70f9add0fb8e.md) · *ft*
 - [Nicola Sturgeon denies using pandemic to boost Scottish independence](64722454-327d-49ac-8fa6-2ba86c5aa1ca.md) · *ft*
@@ -115,6 +125,7 @@
 - [More money, more problems?](82b676be-65e4-4eba-9967-5c68940d2480.md) · *alphaville*
 - [Time is not on Vodafone’s side in Italian M&A punch-up](031c22d1-bcbc-41be-9f38-0d576dbc786c.md) · *lex*
 - [The big questions for Keir Starmer’s Labour](3829cf60-d899-4e93-be29-eb2c817ed698.md) · *ft-view*
+- [Stéphane Mandelbaum, Drawing Center review — disturbingly seductive survey of works meant to shock](bc37995a-62c2-46e2-9d4b-b60cf6345a4f.md) · *ft*
 - [Falling inflation boosts hope of early ECB rate cut](62120777-6722-46ec-818e-41fbcf7c01c5.md) · *ft*
 - [Former German spy chief investigated for rightwing extremism](e67e8084-78c5-4ed6-b3f4-22cbec8efdfd.md) · *ft*
 - [Informa employee snubbed Israeli tech firm citing company policy](5dd7b6a0-670a-4164-a309-d8e07f242609.md) · *ft*
@@ -146,6 +157,7 @@
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](47667c4f-a90a-4442-8e30-809eb9bf8139.md) · *ft*
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](4c0a2bce-bb18-4a4e-8073-38b205cd7314.md) · *ft*
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](4deb303e-0570-4b9d-9973-659fc8b63eb6.md) · *ft*
+- [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](4dfc2b10-0523-41ee-9bbb-428b72fb6757.md) · *ft*
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](542b3c40-e307-4ce6-a7a5-0fd539650ba7.md) · *ft*
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](5966388e-9cd5-4468-803a-25e57efc24de.md) · *ft*
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](5c73cc35-695a-4c9b-be76-dae2e301f3bb.md) · *ft*
@@ -158,6 +170,8 @@
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](8d34cfd9-3f25-4519-b229-2648029f3344.md) · *ft*
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](9180b73d-b532-40bc-8b55-98b9322889c4.md) · *ft*
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](96bb79f1-2a49-4bfd-af33-a4213bad9dd0.md) · *ft*
+- [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](9e6dfe4e-c609-4aa8-938b-8bdf64834e39.md) · *ft*
+- [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](a36f8f68-3715-4520-80b1-c41d470ce0ad.md) · *ft*
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](a693880a-1310-47e6-a67e-4681f2f2eb17.md) · *ft*
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](adb77616-6e88-4b2e-af1a-1447b691afac.md) · *ft*
 - [News updates from February 1: Meta announces first ever dividend, Bank of England holds interest rates](b1e362fd-a684-4180-a320-2eda96531f76.md) · *ft*

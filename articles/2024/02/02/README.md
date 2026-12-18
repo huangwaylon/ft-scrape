@@ -1,6 +1,6 @@
 # 2024-02-02
 
-96 articles · [February 2024](../README.md)
+101 articles · [February 2024](../README.md)
 
 - [Letter: Let’s end the lais­sez-faire hir­ing of IT pro­fes­sion­als](ae0dde8c-be13-4b28-aef2-a0c0d7e7fb29.md) · *ft*
 - [Letter: Why rely­ing on robots can be a dan­ger­ous notion](44751d9b-4e07-48a4-b284-2e73c993d8c6.md) · *ft*
@@ -32,6 +32,7 @@
 - [Transcript: Big tech continues to rock](7b56982a-719a-4102-82ec-b3e7b26350f6.md) · *ft*
 - [Earwigging for Michael Gambon](65073415-6f97-47f5-9c2b-569a2b59f235.md) · *ft*
 - [Elon Musk gets squeezed in Delaware](243dc314-979c-4443-92fe-f0194e3e8343.md) · *ft*
+- [Portrait photographer Pieter Hugo talks taste](1f80e0ca-40c4-4ee5-ba92-6c71ae086b95.md) · *ft*
 - [Pension planning: annuities back on the table](cc24d548-6812-4b73-b30d-175a4ee45dfc.md) · *ft*
 - [How Life Works — why there’s more to it all than DNA](c5dbb092-c8cb-47c7-a6d6-e52604780c5a.md) · *ft*
 - [The cycle vs the trend: investors need to prepare for secular change](a4942729-431a-4d71-b710-04c1620d9a59.md) · *equities*
@@ -40,6 +41,7 @@
 - [Activist shareholders target Samsung to unlock value](9a9072a6-5abd-4e4f-a71f-1a531d2a60c0.md) · *markets* (equities)
 - [Michelle Mone would rather you did not see this £75mn restraint order](016a7137-7c9d-4304-848a-346d8b456536.md) · *alphaville*
 - [How Ukraine will finally get its €50bn from Brussels](02bde72e-3a3d-49fc-85e8-6bc9136edaa5.md) · *technology*
+- [Transcript: Culture chat — Is ‘Poor Things’ a feminist film?](1f148006-29fe-4027-802a-53d2ff3081fe.md) · *ft*
 - [FTAV’s further reading](fe416c2a-1aa4-4363-99f9-0293322b876d.md) · *alphaville*
 - [Dick Bove: ‘Research is dead’](992c19f6-5df6-41fa-b535-8c2aad1873f3.md) · *unhedged* (markets)
 - [Bain-led consortium takes over Australian winemaker behind Hardys](b41d89bf-7816-4d4b-b030-ae93279a66cb.md) · *ft*
@@ -47,6 +49,7 @@
 - [Emma Corrin is doing things their way](bcbcf4c8-74f8-42bd-8b08-0bbf63321491.md) · *ft*
 - [Jason Reynolds on the power of belonging](3e537d9e-7e48-4202-8311-1011fcf7f8d3.md) · *ft*
 - [Coco Capitán wants to connect](b97f5638-97b5-4f5b-aa4c-8c09d4abe070.md) · *ft*
+- [The shared passions of Lapo Elkann and Simon de Pury](35dd5c3f-c871-4ff3-8155-623e55b405ae.md) · *ft*
 - [A cunning plan to save the planet and museums all at once](24b9c1f7-04a3-44d1-8f69-d6361540dd76.md) · *ft*
 - [Tesla’s board took a holiday from managing Elon Musk](9aa4529c-36cb-4939-9ca5-5d2f721346ef.md) · *technology*
 - [ExxonMobil and Chevron notch second-biggest annual profits in decade](9a4f4609-1299-496b-8360-bb37b3480bc4.md) · *markets*
@@ -77,10 +80,12 @@
 - [The Lex Newsletter: China’s golden rule](0244c2a3-974e-415e-ac65-ae6ef722a657.md) · *lex*
 - [Deepfakes and disinformation](391e9fc6-9dbd-4eb0-992e-6582d886fa23.md) · *ft-view* (technology)
 - [Northern Ireland revisits the success of ‘constructive ambiguity’](e9eec48c-22e2-4ff9-98ef-76f2d90af88c.md) · *ft*
+- [Directors’ Deals: Fever-Tree chair buys as input prices fall](2e382a3f-2ad7-4094-9c3c-a12536bcb371.md) · *ft*
 - [Lack of logistic support for carriers lays bare state of British navy](ac26be66-7b85-40a3-b2b6-900256866fd9.md) · *ft*
 - [Transcript: Who still votes Conservative?](5e322c62-42dc-4744-b688-830fd29c0fc9.md) · *ft*
 - [Meta’s ad rebound may depend too much on China](454ec355-a4b8-4270-b116-52d85d6a10bd.md) · *lex* (technology)
 - [Zurich accuses Greensill and Gupta groups of conspiracy to deceive its underwriters](822c7c11-5e0f-494f-a343-d5bba4639829.md) · *ft*
+- [Investors’ Chronicle: GSK, NWF, ITM Power](341b7e84-4019-4ebd-9c89-321ad8e46d25.md) · *ft*
 - [Panama presidential frontrunner ‘barred’ over money laundering case](1cf3aabd-be32-4612-88f2-477626f72251.md) · *ft*
 - [The surprising resilience of the Russian economy](d304a182-997d-4dae-98a1-aa7c691526db.md) · *ft*
 - [Shari Redstone and David Ellison plot complex finale to Paramount family drama](2f4c349b-058b-4c45-8d27-0a06845657f9.md) · *ft*

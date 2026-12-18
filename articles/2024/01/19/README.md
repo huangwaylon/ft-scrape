@@ -1,10 +1,13 @@
 # 2024-01-19
 
-113 articles · [January 2024](../README.md)
+128 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,633](518adc5c-57ed-4cba-8dad-ec3c1a1ab1a2.md) · *ft*
+- [Letter: Economists — parochial as Ninth Avenue New Yorkers](91cfef82-83e1-4f5f-9607-5991be78aa1d.md) · *ft*
+- [Letter: Animal communication — Tories should take note](74a7aaea-35fc-41cb-a468-d3469f73b87a.md) · *ft*
 - [Letter: ‘Advocating independence for Taiwan is irresponsible’](5bd3511c-d2b4-458a-80a9-730f24110f8d.md) · *ft*
 - [Letter: Blam­ing plan­ning and Nimbys misses the point](b2fcdca8-87e7-49d1-a2f0-8730567ab35d.md) · *ft*
+- [Letter: What a new temple tells us about a ‘sec­u­lar’ India](f1d8c051-cbea-4d44-88b1-4c4ed8637986.md) · *ft*
 - [Letter: The productivity growth challenge is not unique to Africa](43ff5e4d-b60f-42a5-862f-6c1f347baa30.md) · *ft*
 - [Deep snow across Europe and US](ce5519d9-c99f-4b50-850a-07ef9f0756f0.md) · *ft*
 - [Sony’s fraught $10bn deal reveals Hollywood’s struggle to crack India](4b15f625-2108-4f74-ab6f-e4f9b4d8109e.md) · *ft*
@@ -22,17 +25,20 @@
 - [Papers give voice to the women in Jeffrey Epstein’s sordid world](034451f6-90b8-4c08-9aa4-b908fc49bc77.md) · *ft*
 - [Private equity predicts deal rebound as sellers capitulate on prices](abea759d-3556-43f1-905f-26aeb30c18dc.md) · *markets*
 - [UK banks prepare for deepfake fraud wave](515e344d-9ec1-4c3e-888f-10ff57712412.md) · *technology*
+- [Ghana’s masked man reveals tactics behind unorthodox presidential bid](c18ba3a8-3b9c-4653-9856-498f9b0f058f.md) · *ft*
 - [Investors’ timeframe falls short of long-term climate challenge](df7fcdd8-cbd3-4c89-8e23-89bfb0328105.md) · *ft*
 - [Capitalism and Crises: How to Fix Them — a plea for radical change](3d777e9a-023a-40cf-8653-e90914db74b7.md) · *ft*
 - [Trump is back — how much of a problem is that for the Fed?](574ed86c-5da0-4948-894a-d0402533f55e.md) · *ft*
 - [Olivier Rousteing talks glamour and gold at Balmain menswear](7899b963-350d-4a1d-837b-4841dc5dee12.md) · *ft*
 - [‘Active defence’: how Ukraine plans to survive 2024](d2f3b209-22a1-4fb1-bdfe-0ccf7fb0e5fa.md) · *ft*
 - [Why do we think we can beat the market?](3246e36c-76bb-42b4-8445-8817939319df.md) · *markets*
+- [AI heralds the next generation of financial scams](beea7f8a-2fa9-4b63-a542-88be231b0266.md) · *markets* (technology)
 - [Cohere in talks to raise as much as $1bn as AI arms race heats up](631e91f6-4b24-4d4f-80cc-503be97a79c8.md) · *technology*
 - [African criticism of credit ratings is a red herring](b87c0f83-0fdb-4386-bbea-49e9a00a4231.md) · *markets*
 - [Transcript: What if AI knows your death date?](d853b003-8805-4c63-bcd3-76d74c2c994b.md) · *ft*
 - [Cognac houses put their faith in reputation as they navigate headwinds](158bea2c-d51a-47ca-a9fb-f190261729f4.md) · *ft*
 - [How Turkish barbers took over the British high street](bb9f61a7-5b40-467c-8cab-c1599a225f91.md) · *ft*
+- [Why burr wood furniture has its groove back](c7cc2e45-df7d-4f70-8ea0-cc6ec8d49bbf.md) · *ft*
 - [In the mountains of eastern Turkey, Don McCullin seeks the solace of stone](79b1828c-0ed3-4e7f-abb8-d0805c9437d7.md) · *ft*
 - [Backgammon, wine and AI: DD’s dispatch from Davos](9356075b-db36-40fc-b3f8-9d9f6d4eaba3.md) · *ft*
 - [What if AI knows your death date?](14371a88-1151-482e-8689-e92a743aa707.md) · *ft*
@@ -41,10 +47,14 @@
 - [Walkers’ Sensations Poppadoms vs HMRC: Crunch time](a6a54008-6059-4052-99ae-282f148f24e0.md) · *alphaville*
 - [FTAV’s Friday reading](ba575210-bcb8-446d-9fbc-5d201eeefe93.md) · *alphaville*
 - [What Big Tech antitrust gets wrong](4eec8bc3-c892-4704-ae66-a4432c6d4fd7.md) · *unhedged* (markets, technology)
+- [British retail sales fell more than expected in run-up to Christmas](72081dd0-9202-4765-b7d3-cd4f1896d474.md) · *ft*
 - [China vows to rein in capacity in electric vehicle industry](bf4aa7c8-5eb9-4927-909f-b37d18674988.md) · *ft*
 - [Amid dire polling, Tories turn to tax cuts for survival](9d13ec3e-3035-47c2-a22d-d37ef8b3a704.md) · *ft*
+- [Ready for the one-mile race?](637a8ab3-a85e-4dd7-95f2-b91fcac924d4.md) · *ft*
 - [The IMF’s fave pupil gets another gold star](8ddedec6-6cc9-4872-bdff-981f30c1c5b6.md) · *alphaville*
 - [ABB accused of failing to address ‘alarming’ security vulnerability in China-made cranes](e4ece02c-3de3-4629-b216-c17f2f4dddd3.md) · *ft*
+- [Green Day revive rock-and-roll stupidity in Saviors — album review](af7208ae-bba4-44b1-8787-3f35e1bbdaab.md) · *ft*
+- [China pushes for safety of Red Sea shipping as threat to its economy grows](fb2af70b-5971-4166-9eeb-df680590e710.md) · *ft*
 - [Ekkstacy conveys a charming form of anguish in his self-titled album — review](17705b6c-fa9e-462d-a8ae-c53a530079fb.md) · *ft*
 - [Abdullah Ibrahim: 3 review — trio jazz album captures the South African pianist at his best](8df74f76-07ca-4d55-a6e4-9ada041c7680.md) · *ft*
 - [The Rebel’s Clinic — should Frantz Fanon inspire us?](8e94438a-c89c-495a-9123-9eb860123fa6.md) · *ft*
@@ -87,9 +97,13 @@
 - [Stellantis warns of EV ‘bloodbath’ as Ford cuts F-150 Lightning output](a6b40484-7774-4aad-91a4-4e9115006b60.md) · *ft*
 - [Berries bring colour to a wet winter](5e586864-60b4-417b-b3e0-92eacd12e344.md) · *ft*
 - [German chemicals sector suffers from weak Chinese demand](049db87a-732a-4ae7-8cc7-247d13e977ac.md) · *lex*
+- [Finance industry attacks Rome’s late additions to markets reform plan](7541e0ff-4744-441a-bc92-2480bffb4b02.md) · *markets* (equities)
 - [UK judge rules against FCA manager who wanted to work from home](2de9d78f-888c-4d3b-817a-9c5a9033db88.md) · *ft*
+- [Baku backtracks after backlash over all-male UN COP29 committee](b707134a-6aff-4a86-9181-e24ef610887e.md) · *ft*
+- [Investors’ Chronicle: Safestore, Flutter Entertainment, Gateley](f6a28580-1bf8-4c37-9c30-c45a76db6d1c.md) · *ft*
 - [It’s time to be honest about the challenge of immigration](889e1f88-0b8c-430f-85e4-cc8bd072a326.md) · *ft*
 - [Charismatic leaders plus hollowed-out parties are a bad recipe for democracy](9016754a-317a-4371-b3a1-c25165ca6400.md) · *ft*
+- [Directors’ Deals: Loungers’ chief banks gains](d30ceae3-aa07-4f9b-8562-9d2fde459c5b.md) · *ft*
 - [MPs and tax experts call for justice for HMRC loan charge victims](4487f5e8-410f-4aa2-97af-599140be0d18.md) · *ft*
 - [Japanese spacecraft lands on the Moon](9ebcedf5-5b82-4d43-9f1a-2557a23b663f.md) · *ft*
 - [The spectre of Trump hangs over Davos](6ded38c3-5fb3-43da-9196-f0ee6c453d83.md) · *ft-view*
@@ -103,6 +117,7 @@
 - [Letter: Really? You put cream in Carbonara?](4ae58ba0-e33c-46ae-9aef-d18ee7c71460.md) · *ft*
 - [Letter: It was irony — only the poor need fear the law](e165c4f0-e286-4dc4-b2d2-ea4665eec617.md) · *ft*
 - [Letter: As the Festival of Britain lifted postwar spirits . . .](ccf5ad36-37a0-4744-bc16-6be466befa9c.md) · *ft*
+- [Letter: Carnegie’s philanthropy was born of nobler ideals](b917a461-6883-4137-b1b1-0ccb2468946e.md) · *ft*
 - [Letter: How British Olympic skier kept tabs on the Red Army](1d21dc50-ec58-4a7f-8e5c-0965688536aa.md) · *ft*
 - [Letter: Maslow’s hierarchy of needs hides housing horror](3b8719f6-d8e9-4997-b9b5-7dd7ba96fc08.md) · *ft*
 - [Letter: Glimpsing your partner in work mode can boost the libido](2e2d7299-5e66-4729-b736-3e60d4153306.md) · *ft*

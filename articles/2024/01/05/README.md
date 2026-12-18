@@ -1,8 +1,9 @@
 # 2024-01-05
 
-156 articles · [January 2024](../README.md)
+162 articles · [January 2024](../README.md)
 
 - [Letter: HK stock exchange boss exit is a cautionary tale](f0dc7030-be98-4177-ba4e-d233b7dafce0.md) · *ft*
+- [Letter: Time to take next step and confiscate Russia’s billions](678759c8-2c0e-4a94-8775-6d1d209cd6d4.md) · *ft*
 - [Letter: How effective altruism puts cart before the horse](cc85be50-1b9c-4a3f-9bd3-f00f08a61dd3.md) · *ft*
 - [Letter: More to Austen than bonnet-laden romance](76c9599f-c951-48dc-8310-361982e4a9de.md) · *ft*
 - [Letter: Scottish and N Irish courts face risk of Slapp tourists](7b434785-93e1-481c-a6cc-18e807915adf.md) · *ft*
@@ -22,6 +23,10 @@
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](28894009-30d6-44db-aa62-79e01609eae4.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](4369a411-df6e-42d7-b376-dae9f19d81ab.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](4a2b67a0-2875-49ae-be64-87ccddf3f3b1.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](4d5e5d0c-86cb-4545-a76d-3751ca2c0c95.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](59174f55-a3ba-4dca-bc3c-3bba2ca90c56.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](5a20d2ef-c825-494a-b44d-d59b72a5629b.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](5c235bbd-e7f1-4c59-8df4-42104c455d8c.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](5ca75e7a-585c-41b4-9529-32fef7c1c216.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](5e22ad76-9e63-47e5-929a-823c7032fcc1.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](670e95a8-425c-4da5-9007-9b29c2f313f3.md) · *ft*
@@ -52,6 +57,7 @@
 - [Culture Chat: ‘The Boy and the Heron’, and Miyazaki’s legacy](6d62ae98-5ecd-42fd-bcb6-016035ba1f4d.md) · *ft*
 - [Le Concert Spirituel sounds first-rate in Charpentier: Médée — album review](acbaa68e-e31b-4d4c-b131-9178ef2e9059.md) · *ft*
 - [Disney needs new ideas from its cast of in-activist investors](ae69c0c2-7b4f-4d8f-b19b-6ea8781ec047.md) · *lex*
+- [US healthcare bankruptcies soar as costs mount](65dfbc81-2641-48fa-a40a-647076943194.md) · *ft*
 - [Pension scam victims fear a new tax hit](455f121f-311f-43d3-95cf-68c1446bdb4d.md) · *ft*
 - [Are credit card points ever worthwhile?](b8d7743f-0c81-4406-ad2d-0f84a2cc78a5.md) · *ft*
 - [EU drop in Russian gas imports raises hopes of energy independence](46d2f5a7-37ab-4196-bd00-754b9dfe7fb0.md) · *markets*

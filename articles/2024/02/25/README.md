@@ -1,22 +1,50 @@
 # 2024-02-25
 
-18 articles · [February 2024](../README.md)
+46 articles · [February 2024](../README.md)
 
 - [Malaysia’s prime minister decries ‘China-phobia’ among US and western allies](929541ce-32fc-4f5f-9b9e-714b62f6e712.md) · *ft*
+- [Why is Nikki Haley still running?](2e081afe-4cf8-43e8-b759-6cea94c99f90.md) · *ft*
+- [Controlled Belarus elections set to cement Lukashenko’s grip on power](651c1766-7237-4e3d-ab3c-6f1f7c76cc92.md) · *ft*
+- [The Collect craft fair 2024: from the surreal to the ephemeral](61964b05-0409-4c00-9708-74a286d4bab8.md) · *ft*
+- [Fewer trips, fewer planes: business travellers rethink old habits](d70aa063-d7d0-4e6c-a2ee-e52bb46dcce3.md) · *ft*
+- [Six cool California hotels to book now](2480d587-6d9d-4ca1-a11c-bf6240ecfdba.md) · *ft*
+- [Indonesia to wipe out global nickel rivals, warns French miner Eramet chief](ae2366b7-ea34-4e24-b4a7-f695eeaa580c.md) · *markets*
 - [How Germany’s steelmakers plan to go green](8bf86419-e749-46d1-9cd9-5a72bc306fdc.md) · *markets*
 - [AI boom sparks concern over Big Tech’s water consumption](6544119e-a511-4cfa-9243-13b8cf855c13.md) · *technology*
+- [Asset managers’ green U-turn exposes energy transition cakeism](ab26da45-9e7b-41d7-9c73-e7db726b9a69.md) · *markets* (lex)
+- [Jim Ratcliffe warns EU bureaucracy will drive away industry’s investments](9632e746-a706-44eb-96db-19aeb2bd83bc.md) · *ft*
 - [Brazil rolls out dengue vaccines as cases rise sharply](bb78b972-83d9-4809-9fd2-84c6af42904a.md) · *ft*
 - [UK Conservatives battle to retain ‘true blue’ rural heartlands](cd094057-cb63-4341-b5a2-11b53faeca03.md) · *ft*
+- [Lack of internal auditors at water companies a ‘significant weakness’](2ea738cc-91ae-4e31-be8b-a62abf8fe678.md) · *ft*
+- [Despite existential crisis, new media start-ups keep coming](083a4eb6-76a9-4ce1-ae32-7dd3ba18ed18.md) · *technology*
+- [Goldman insider-trading conviction shows UK watchdog sharpening its teeth](c31a63e5-c5aa-4f5a-9a44-23f863c315f3.md) · *markets*
 - [European football needs innovation and drama, says Real Madrid and FC Barcelona investor](ef557feb-8839-417a-99e8-564e063d5f6b.md) · *ft*
+- [Transcript: Swamp Notes — Trump’s legal troubles](c0601cda-30ff-46c8-96b3-e12413ded7ea.md) · *ft*
+- [The forgotten war](2c02cb6a-552b-478a-9b66-0d0bd5fe92d5.md) · *ft-view*
+- [Glitch leaves US university students in the dark about cost of studies](be80dc02-a439-4f5e-99e7-0dafe384b813.md) · *ft*
 - [The global trade system is in desperate need of an overhaul](416671be-4d0d-4a43-8119-b3638589c6b9.md) · *ft*
+- [Will eurozone inflation continue to drop?](c7f89c65-4efd-498d-9217-798e8fdfda73.md) · *ft*
+- [UK deputy PM declines to say if Lee Anderson comments over Sadiq Khan were racist](8d915476-4254-49a6-a4da-9e8849da9a50.md) · *ft*
+- [Citizens’ assemblies could help repair our toxic political culture](6de680af-834e-4a14-a3f3-38b277b5d472.md) · *ft*
 - [Qatar to increase LNG export capacity in bet on Asian demand](dee71c1d-cb62-4fa0-909d-c59814e54f9d.md) · *markets*
+- [Global house prices rebound as economists predict turning point](b6d89def-aea4-4790-9ff5-cddf32f3b36c.md) · *ft*
+- [Trump pivots to race against Biden after crushing Haley in South Carolina](4ea6b447-691a-4acb-a89a-99e32ef12856.md) · *ft*
+- [US hopeful of Gaza ceasefire and hostage deal in ‘coming days’](6d7a2dda-1c03-483f-986d-ba9238ceb39c.md) · *ft*
+- [US aid package needed within a month, says Volodymyr Zelenskyy](1b7ea0f8-2b1c-4818-99f5-b9039c4646d6.md) · *ft*
 - [A run of elections while the WTO gathers in Abu Dhabi](3003dd9e-326b-4d2c-8330-bf1961e9bf8d.md) · *ft*
+- [FirstFT: Koch-backed group drops funding for Nikki Haley](e8bb9b02-551c-4f94-ba98-882f0dab81af.md) · *ft*
 - [News updates from February 27: Hungary backs Sweden’s Nato bid, FTC sues to block Kroger-Albertsons merger](13eec152-3108-4da2-8ffa-511e4e405f57.md) · *ft*
+- [News updates from February 27: Hungary backs Sweden’s Nato bid, FTC sues to block Kroger-Albertsons merger](1c33cf2a-7dcf-419e-baea-4c5400f3ca4d.md) · *ft*
+- [News updates from February 27: Hungary backs Sweden’s Nato bid, FTC sues to block Kroger-Albertsons merger](484c7449-6391-48c3-92f1-7d8a04e2f4af.md) · *ft*
 - [News updates from February 27: Hungary backs Sweden’s Nato bid, FTC sues to block Kroger-Albertsons merger](509e418b-61ce-41c0-9f41-a3437d99e445.md) · *ft*
+- [News updates from February 27: Hungary backs Sweden’s Nato bid, FTC sues to block Kroger-Albertsons merger](6c41a3cd-f500-422f-a8d1-e6d42a98d124.md) · *ft*
 - [News updates from February 27: Hungary backs Sweden’s Nato bid, FTC sues to block Kroger-Albertsons merger](8e154f82-b237-4963-9656-3276616df3d4.md) · *ft*
+- [News updates from February 27: Hungary backs Sweden’s Nato bid, FTC sues to block Kroger-Albertsons merger](8ee2cce4-4574-4bd1-be80-ad2c244a136d.md) · *ft*
 - [News updates from February 27: Hungary backs Sweden’s Nato bid, FTC sues to block Kroger-Albertsons merger](9707b295-c245-41b2-b465-01a965697437.md) · *ft*
 - [News updates from February 27: Hungary backs Sweden’s Nato bid, FTC sues to block Kroger-Albertsons merger](bff60a89-4c10-4e62-8813-e0348ba8490f.md) · *ft*
 - [News updates from February 27: Hungary backs Sweden’s Nato bid, FTC sues to block Kroger-Albertsons merger](caaa2cbb-718e-4303-9fae-38d9d954c454.md) · *ft*
 - [News updates from February 27: Hungary backs Sweden’s Nato bid, FTC sues to block Kroger-Albertsons merger](cc7632fa-6459-45d9-a292-e1e781cca653.md) · *ft*
+- [News updates from February 27: Hungary backs Sweden’s Nato bid, FTC sues to block Kroger-Albertsons merger](ce2ff7ad-7286-4050-835f-0e91b2c99660.md) · *ft*
 - [News updates from February 27: Hungary backs Sweden’s Nato bid, FTC sues to block Kroger-Albertsons merger](d61366e7-a687-43ce-a7ae-9eafed788470.md) · *ft*
 - [News updates from February 27: Hungary backs Sweden’s Nato bid, FTC sues to block Kroger-Albertsons merger](ecdca413-e1d4-4000-b52f-da8c62fd416a.md) · *ft*
+- [News updates from February 27: Hungary backs Sweden’s Nato bid, FTC sues to block Kroger-Albertsons merger](fb53e2f8-8c1c-4bb6-8fdd-09f10e620454.md) · *ft*

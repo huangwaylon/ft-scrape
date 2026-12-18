@@ -1,6 +1,6 @@
 # 2023-12-28
 
-65 articles · [December 2023](../README.md)
+68 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,613](3c700e52-c1d0-40b9-b0c3-bda437077595.md) · *ft*
 - [Letter: Maths is foundational to understanding the world](39e9d5bb-2b96-47cc-bf87-4cde35b07eef.md) · *ft*
@@ -21,10 +21,12 @@
 - [How cities made us — and shape our future](767d23c0-5f71-4292-996f-d12330f9fead.md) · *ft*
 - [Cheat’s Pulao — an easy party recipe for family gatherings, by Honey & Co](89cd2a2e-cfcb-4c6f-8156-195304583d41.md) · *ft*
 - [LinkedIn ad prices rise as advertisers leave Elon Musk’s X](bd56a91a-9c99-4184-b230-9b7c3de19f79.md) · *technology*
+- [German budget woes trigger disaster warnings for restaurants](c2f2044e-dd07-4b9a-839b-6b1415b999aa.md) · *ft*
 - [Rates, regulators and investment banking: Ted Pick’s in-tray at Morgan Stanley](871e53ac-968f-4606-a5b0-e469e9b10587.md) · *ft*
 - [Central banks rethink forecasting after failures on inflation](5d7851f3-ef7c-4599-8a5c-c34cecb83511.md) · *ft*
 - [Foreign investors unwind $33bn bet on China growth rebound](b71094b0-d974-47fb-83f2-652dd4c0d4c5.md) · *markets* (equities)
 - [You only live once, so I need two mortgages](a0023a9e-97c9-4020-b33e-e65fafcb1f2b.md) · *ft*
+- [Washington puts forward G7 plan to confiscate $300bn in Russian assets](d206baa8-3ec9-42f0-b103-2c098d0486d9.md) · *markets* (equities)
 - [‘Shakeout has begun’ after $5bn streaming loss for Netflix rivals](ec0f7996-fae9-4e80-baa9-020ad470c25a.md) · *technology*
 - [Legal & General faces pivotal moment under new boss](435754ba-fcef-40dc-84f7-ecff51d983eb.md) · *ft*
 - [New York’s best new restaurants of 2023](cb83b12f-7869-46dc-a330-350725dcc8cd.md) · *gillian-tett*
@@ -35,6 +37,7 @@
 - [UK should not be ‘incubator economy’ for US, says British Business Bank](d6e5eb56-e3a5-4542-bf53-19f2b8af401e.md) · *ft*
 - [Superintelligent AI: can chatbots think?](662dc600-87dd-4d2b-a1d0-288984e1c638.md) · *ft*
 - [Political Fix presents: How to survive the office Christmas party](8740aaa0-1209-4689-8175-de0b116989e5.md) · *ft*
+- [China removes 3 defence company bosses from top political body](d5c72f83-f632-4cc1-a889-74b3a81aa610.md) · *ft*
 - [Israel’s Benny Gantz threatens to intensify military action against Hizbollah](dd48d1c3-da86-4e52-a934-c76fc31e63e1.md) · *ft*
 - [Jacques Delors, European statesman, 1925-2023](5078ae83-ff7c-432f-9d4f-54e658586fd1.md) · *ft*
 - [Predictions: China’s record-low births will leave a global mark](8053cc43-049b-45b1-ab4b-aef01eac41ce.md) · *lex*

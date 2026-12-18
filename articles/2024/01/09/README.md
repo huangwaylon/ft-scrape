@@ -1,6 +1,6 @@
 # 2024-01-09
 
-102 articles · [January 2024](../README.md)
+107 articles · [January 2024](../README.md)
 
 - [Letter: How funds perform is also worth reporting, surely?](518f160a-5921-471e-ac1b-a279e919b6f9.md) · *ft*
 - [FT Crossword: Number 17,624](5fcf6974-1d23-4cf5-a14a-30776518de8d.md) · *ft*
@@ -47,7 +47,9 @@
 - [Sony ready to abandon $10bn Zee deal that would create Indian media powerhouse](df0420d1-2f14-480c-ab8d-87daf6b07528.md) · *ft*
 - [Transcript: Investment masterclass — The psychology of money](76ac294c-4950-4c6e-ae89-010ead95d1f5.md) · *ft*
 - [EU Liberals head warns of a return to the 1930s in upcoming elections](94754325-9635-49d6-a836-40513acc105c.md) · *ft*
+- [‘Green prosperity plan’ will be ringfenced, says senior Labour MP](fccf1bd7-e09a-4db0-9f53-953725e3c22c.md) · *ft*
 - [A value stock comeback, maybe](ab4297e8-7e99-443b-b839-e55fbf8914db.md) · *unhedged* (markets, equities)
+- [Can private equity and public investors reconcile?](badfa4a6-92a6-49cc-a351-1eafbafe277b.md) · *alphaville* (markets, equities)
 - [FTAV’s further reading](66d219b9-8fb9-466d-aaeb-7511b3926269.md) · *alphaville*
 - [Taiwan presidential candidate accuses China of election interference](22ec5d6f-0650-4207-8948-875b8477289f.md) · *ft*
 - [Hays shares tumble on warning over hit to profits amid hiring slowdown](32d385e5-799c-4500-9386-33f1bd1d1b3d.md) · *ft*
@@ -67,6 +69,7 @@
 - [What happens after Europe’s energy crisis?](4f5f4d80-ebdc-4fd2-9e75-07e3ebb0068b.md) · *markets*
 - [A jittery Fed meets serene markets](7bb8d9ba-1b4f-40a7-b34d-44c743b7699a.md) · *ft*
 - [EU examines Microsoft’s ties to OpenAI](27f641cd-eefd-4486-8005-d7e388f4a616.md) · *technology*
+- [US developer scraps plans for London Sphere](ed5788a0-1fa1-4cc9-ae2e-f013f91fbf99.md) · *ft*
 - [Eurozone unemployment returns to record low of 6.4%](2c66254f-54e7-46d2-8c7b-fcd9862f9cf4.md) · *ft*
 - [Judgement at Tokyo — what is justice for war crimes?](534daad6-f534-4990-8790-05bea81b2a7e.md) · *ft*
 - [Ryanair can ride out Boeing’s mid-flight drama](4193c93b-165c-4b0d-9610-190eb23c58cd.md) · *lex*
@@ -81,6 +84,7 @@
 - [Volkswagen fails to win ground in China](1386906c-5dd1-4167-bc96-72940fc473bf.md) · *ft*
 - [Barclays and Santander announce cuts to UK mortgage rates](f8d3677e-622b-4db4-ae84-19abd05ea87f.md) · *ft*
 - [Bridge: aggressive, effective competition purloins contract — and all the match-points](2069de19-2689-40a0-b50d-c063759ddaaf.md) · *ft*
+- [Violence rocks Ecuador after drug lord’s disappearance from jail](b40305cd-099b-42f4-a244-1ac16b8e9dd5.md) · *ft*
 - [Week 2: Quiz questions](54bd7561-b733-41e3-afd7-5fe54e4707d4.md) · *ft*
 - [Kagami review — a virtual Ryuichi Sakamoto performs in transfixing spectacle](6c132e5a-cb9f-49e5-a360-70ba3046c004.md) · *ft*
 - [Sort Your Financial Life Out with Claer Barrett](7d30e3aa-5e22-464d-995e-36c4b65c3a28.md) · *ft*
@@ -88,6 +92,7 @@
 - [The revival of the defence industry](8d21287f-d4cc-4b72-9872-9e3d766d56de.md) · *ft-view*
 - [Blackstone’s private asset funds are tricky fit for retail investors](18e8952f-a4d1-424e-b30b-45817efb4752.md) · *markets* (lex)
 - [BlackRock cuts 600 staff as asset managers defend profit margins](82ef05a4-77ee-485f-8cae-b8778143ae1b.md) · *markets*
+- [US oil production forecast to reach new heights despite drilling slowdown](d3c0ae65-3c86-4b30-9cb9-760935c7935a.md) · *markets*
 - [What went wrong with Boeing’s 737 Max jets?](f29c3ab1-c559-4f45-9d72-61736a40b032.md) · *ft*
 - [Meta staffer claims to be under investigation after alleging ‘censorship’ of pro-Palestinian views](a4381d91-2fec-4422-b04b-75a06b643a05.md) · *technology*
 - [Hospitalisation of US defence chief Lloyd Austin came after cancer surgery complications](722b05fa-d95d-4367-9553-8485abb7780f.md) · *ft*

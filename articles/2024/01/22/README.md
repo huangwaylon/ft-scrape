@@ -1,7 +1,8 @@
 # 2024-01-22
 
-129 articles · [January 2024](../README.md)
+169 articles · [January 2024](../README.md)
 
+- [FT Crossword: Number 17,635](6bb07f89-8e26-446b-b4c6-dbc337982761.md) · *ft*
 - [Letter: EU taxonomy misleads investors on what is ‘green’](3d47fa29-72c1-4b52-8674-856cc1154da1.md) · *ft*
 - [Letter: Only NHS investment can drive productivity gains](75a75b1a-ef26-4e5e-9ad8-6bc2b6ae2b7d.md) · *ft*
 - [UK businesses to offload record £60bn of pension obligations](43607f5f-bf7c-4bf2-8b0e-ca9cc072f95a.md) · *ft*
@@ -17,16 +18,22 @@
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](495e547f-9437-42ae-bd4f-b46c0ada301e.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](66a6a36b-bc50-4ed0-a8a6-87951cfc9a05.md) · *equities*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](67281985-85d2-4ffc-83b3-8f6247d7b770.md) · *ft*
+- [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](6a5b70a7-d5ac-4dbf-84ec-4921327dd667.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](7266e08f-5885-43d1-9b7f-e30bf4909dda.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](75a70cd5-2b96-4524-b8a9-6e8428bc4369.md) · *ft*
+- [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](7a613f95-282a-4e2c-9e61-c5d485cf28b6.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](83cf9d80-7352-480f-ab80-295f405a9e80.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](87b13e77-5504-45be-b1eb-76f92988dd55.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](885ac99c-6bdc-4cc7-a100-c66582e07de9.md) · *ft*
+- [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](8cd6b62c-2473-4620-9d03-57a2049ea97c.md) · *ft*
+- [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](8ea45aef-622a-438c-975e-04df99754927.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](9741467c-0ca0-4f8b-8165-de659e83069d.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](9c15b828-69f7-40d6-967b-3c7229a3a0ab.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](9cd25b3f-0802-4e4e-b01e-61e8eee6d423.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](9d3f8c84-b6d3-4c31-abd5-bccbe64f7a80.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](a8e08970-1bdf-4fd4-b81d-d0098364e7a6.md) · *ft*
+- [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](ac084cb7-df3b-4eca-bfc8-33956480c26c.md) · *ft*
+- [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](b4ff2ba6-42c4-4b81-84d4-756d5dc54158.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](b77d1829-5db9-402d-b64d-f116a571f10e.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](bcdfbd16-788f-4b8e-8c67-7751c0d9a327.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](c1b148c9-9df8-46f5-8778-bfb32cd6a921.md) · *ft*
@@ -34,6 +41,7 @@
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](d93caed7-6246-4642-adc7-f0b5b5dc2d4d.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](e599ebec-86e1-4f5e-9c72-eea961b75e1c.md) · *ft*
 - [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](f097a695-6015-460a-b463-1b43930d21b5.md) · *ft*
+- [News updates from January 22: US and UK launch new strikes at Houthis, Arnault to tap sons to LVMH board](fe3d6db7-f40c-4284-bd6a-fbb2ef289afc.md) · *ft*
 - [All parts of UK hit by economic stagnation since 2010, says think-tank](884f307b-0807-4c8b-8656-43fd33443ab4.md) · *ft*
 - [Ministers set to toughen BBC rules over impartiality and complaints](5e82263d-cdd1-479e-a901-4b38fe202256.md) · *ft*
 - [Geography class: China hopes for ‘dragon babies’ as population decline gathers pace](8d5b6c4a-17ce-40fb-9304-3aed3cbf29ad.md) · *ft*
@@ -42,55 +50,83 @@
 - [Letter: Withering assessment of the Boeing chief executive](ba770f07-026f-4f66-8870-5951462efa22.md) · *ft*
 - [Avatars, robots and AI: Japan turns to innovation to tackle labour crisis](ad850ad2-6752-4ca7-99f6-4b947d0b741e.md) · *technology*
 - [Politics class: Rwanda bill rebellion takes heavy toll on Rishi Sunak](65e6bbf4-4299-4c49-8185-abb74216a541.md) · *ft*
+- [Psychology class: World heading for hot 2024 after records ‘shattered’ in 2023, says WMO](5ebf2280-c238-425b-82a3-337ea4daf7a8.md) · *ft*
+- [Philosophy class: What to do about disinformation](872e1f85-b87e-486b-bc7f-33574d93b2d4.md) · *ft*
 - [Woolworths’ decision to shun Australia Day inflames culture war](8e057289-2aa9-49b1-a1cf-e1de85c769a8.md) · *ft*
+- [US High School Economics class: How political bias colours our economic outlook](9ad2f6b3-709e-48d4-9f0d-4f57dd9f5ed5.md) · *ft*
 - [Letter: This is how America’s grid deadlock will be resolved](be83bb79-eecb-4369-b585-cfa1f408d546.md) · *ft*
 - [Letter: If Wittgenstein’s lion talked we wouldn’t understand](f6bf6f13-2d90-4cca-ae8c-0701cc07b3be.md) · *ft*
 - [Letter: Cyber defence does not cost billions if you’re a small company](c08c0b95-0e26-41b1-8f48-f43a464b48d2.md) · *ft*
+- [Never miss an opportunity to do down a competitor](db130de8-df87-4d93-bca6-6fc8b19043ba.md) · *ft*
 - [How the British Library’s Roly Keating managed a major cyber attack](58407594-601a-401f-be4e-f612d772110e.md) · *ft*
 - [How to enjoy more by doing less](74059db6-b307-4111-a0a3-b510aac66ae0.md) · *ft*
 - [What’s next for Bitcoin ETFs?](b2602635-3d65-48c5-b6e1-c1a19bcbf6d6.md) · *markets*
 - [Business is starting to think more about ROI than DEI](7572fdf1-944a-4cf9-b1a8-ed74bd0f8ff0.md) · *ft*
 - [Investors to look for AI-powered gains during Big Tech earnings season](87149ee5-aba5-4b2b-b8a5-3918ee681a0b.md) · *technology*
+- [Donald Trump moves closer to Republican coronation after Ron DeSantis ‘kisses the ring’](ea369222-9790-433b-a0f0-e68a1efc585c.md) · *ft*
 - [The bitter lessons of Brexit](717c3c59-795b-4620-ad9b-a44a359077ca.md) · *martin-wolf*
 - [BlackRock shake-up aims to meet investor demand for new funds](a8a5e057-dfff-4382-be2e-7345a1ef1843.md) · *markets*
 - [Europe over-reliant on Chinese EV batteries, warns South Korea’s SK On](1bfa3e86-c3b8-4fec-a383-0bceb8dbc820.md) · *ft*
 - [Crime fiction round-up — a modern riff on famous sleuths](b08f458a-d13c-4f1f-8717-23c88e7028c5.md) · *ft*
 - [Companies’ reluctance to roll back price rises poses US inflation risk](5876932e-ddf6-468e-b652-1f05edcb89bb.md) · *ft*
+- [The US plan to break Russia’s grip on nuclear fuel](a6d584ea-e31a-4a8a-b1a3-9ce36466ba0f.md) · *ft*
 - [German far-right leader hails Brexit as ‘model for Germany’](5050571e-79f9-4cb7-991c-093702ec8833.md) · *ft*
 - [Poland secures EU concession to limit food exports from Ukraine](3fcc5b32-cdd3-49a5-a0f4-5af80af7288f.md) · *ft*
+- [Starmer sets February 8 deadline to finalise draft Labour manifesto](96f97332-36dd-44e5-8a24-9592965ca4f9.md) · *ft*
 - [Energy costs have Britons borrowing to keep the lights on](80becc50-6799-4f30-ab32-a497ca0dc5de.md) · *ft*
 - [Stand out with a statement sleeve](170c9766-d86f-46b8-948b-2d4454079d85.md) · *ft*
 - [Griselda TV review — Sofía Vergara brings badass brio as a ruthless drug lord](5412e28d-876b-46e3-85a7-34a9b86b99bb.md) · *ft*
 - [Snowscaping: the best day skiing from Zürich](94b9304e-0194-40f1-9f3e-a06dfa966a61.md) · *ft*
 - [Transcript: How to enjoy more by doing less](051cb371-3ed1-4bc9-b5a6-e631df9ffcd8.md) · *ft*
+- [First mass malaria vaccination campaign begins in Africa](b6f03756-86ab-4912-aad0-9384198673ad.md) · *ft*
 - [What’s next for bitcoin ETFs?](4a25213b-a97e-42f1-856c-3cdcef48b118.md) · *ft*
+- [Sony calls off $10bn Zee merger in India after two years of talks](e2506d8b-d901-401e-af87-6c87b8d7057f.md) · *ft*
 - [Insurers in talks to overhaul net-zero group after member exodus](07cf8294-7be8-427e-a60e-fa672852e38b.md) · *ft*
 - [FTAV’s further reading](9969d687-cf3a-4c13-a275-efe4a4d21013.md) · *alphaville*
 - [What should the EU’s role be in the Red Sea’s conflicted waters?](1e985e20-637e-4684-a6db-841888022810.md) · *martin-wolf*
 - [Seduction of a fund manager](3d873d5a-b034-4e9a-a378-2e8a3bd07084.md) · *ft*
+- [Is the rally over?](cc607276-9525-4102-b51d-8fcbcb1eea48.md) · *unhedged* (markets, equities)
 - [FRC imposes extra duties on UK company directors](5b3ac602-507f-49b9-bf08-0ccac760999d.md) · *markets*
+- [Crédit Agricole takes 7% stake in payments group Worldline](e0ec482b-c938-48a9-be55-33e8923a9ed8.md) · *ft*
 - [Company behind Terra crypto collapse files for US bankruptcy protection](d2a16df4-948e-4d2a-af6a-2da7c5b8d50b.md) · *markets*
 - [Commodity trader ADM probes accounts and puts finance chief on leave](d4c49f83-a3c2-4b18-9702-11a22aa116b2.md) · *markets*
+- [India’s Narendra Modi rides Hindu nationalism wave in Ayodhya temple opening](77258247-4db0-45d8-acae-5c6644f46c78.md) · *ft*
 - [UAE energy group Adnoc to lift spending on decarbonisation projects](0abc5980-d4f9-4ea8-842a-81b1f2502b94.md) · *markets*
 - [Turbocharge your spring cleaning](4ffeff3c-2e96-4e55-ac92-9d631ca15dfe.md) · *technology*
+- [Inside the Ecuadorean port city fighting a drug-driven crime wave](d9d4e523-c2dd-4b1b-9a8b-31f89301982e.md) · *ft*
+- [And the winner isn’t…](9d03771a-0e8f-49ab-8a43-57e9596c2f71.md) · *alphaville*
 - [Retail investors are in no rush to join the latest stock market rally](9b960495-b993-4d2f-9e6f-61c3a7228243.md) · *markets* (equities, lex)
+- [Israeli hostage relatives storm parliament as Benjamin Netanyahu rejects Gaza truce](f59b908f-9d5b-473b-a0c7-9800811aabbf.md) · *ft*
+- [In praise of mass immigration](08f5cc4f-3caa-4c96-8f12-00b012f6285a.md) · *ft*
+- [UK rail and air passengers suffer travel disruption in wake of Storm Isha](d66ae6f5-4c71-46b9-a9ed-10fbdf43724f.md) · *ft*
+- [Française des Jeux buys Sweden-listed betting group Kindred](c5539112-2358-4c85-b5b7-453dbbf3c042.md) · *ft*
+- [US regulator hits back at banks over criticism of tougher capital rules](1049a135-1ea5-4ae5-97ef-95f06a0315c9.md) · *markets*
 - [Can blue bonds hold water in the sustainable debt market?](4b4c3025-9302-4b16-b50a-6455fcfca1d4.md) · *markets*
 - [Investors want US banks’ bonds](682b3ac5-a985-42b3-905c-d8eceb09d081.md) · *alphaville* (markets)
 - [US aviation regulator calls for checks on older Boeing 737 jets](6855cd24-75f8-4a3a-a8e3-b66274e6f58d.md) · *ft*
 - [Poland’s PM pledges full support for Ukraine](31bed649-0f49-4b1c-87de-3bbabda39bc9.md) · *ft*
 - [China shifts Latin America investment to compete with west](5858a9e9-b063-40f6-afd6-e35f1ceeb6d1.md) · *ft*
+- [Emission impossible and the trade conundrum of calculating carbon](0bf3e95d-4f76-4f25-9188-bce064cded6a.md) · *ft*
 - [Ivory Coast prepares to end Africa’s debt drought with dollar bond sale](97d89a01-46d2-4cc6-8e63-8a50e281616a.md) · *markets*
 - [Who should be Trump’s No. 2?](73ec0671-a4e8-418a-b5dd-6b3744a434b1.md) · *ft*
+- [French farmer protests pose early test for Macron’s new government](811d483a-8901-4663-8dde-fd1447cf2316.md) · *ft*
+- [Shorter hours for men add to strains on UK labour market](ab6096f3-1bbe-4c5f-9812-3c5687e5929c.md) · *ft*
+- [Das Rheingold at Walt Disney Concert Hall — singers and set are the stars of Wagner’s opera](64c0ca83-e436-44fe-b044-b29809a69b84.md) · *ft*
 - [Electric vehicle batteries will not deliver new supercycle for miners](8e6951a0-b0ec-4c15-9f12-78ca4d56f156.md) · *markets* (lex)
+- [Blood test boosts hopes of early Alzheimer’s diagnosis](92e081d0-d47b-4036-aac5-20b103b4729a.md) · *ft*
 - [A utility room is useful — but can it be beautiful too?](7185f271-ecdb-432c-a2e9-a3305624ae2c.md) · *ft*
 - [When dealing with the past, we don’t always have to stick to the detail](20c34fca-81ee-4b7b-a4cb-4d33810bbd3b.md) · *ft*
 - [ECB staff say Christine Lagarde doing poor job as president, union survey finds](2a9aeda6-7726-4070-bf06-ec93a1a1b1a4.md) · *ft*
 - [ADM accounting investigation thrusts agricultural trader into the spotlight](77d22610-3c55-4f6f-8676-d5d6101739a9.md) · *markets* (lex)
+- [Storm clouds gather across Europe](6b985704-fc5c-4cf8-b7df-9a2719a63bc5.md) · *martin-wolf*
+- [Bernard Arnault to nominate two more sons to LVMH board](f2e39e43-cc0c-414f-8e9a-ce554ec891dc.md) · *ft*
 - [World Bank’s strategy on gender-based violence must include NGOs](827e1954-e294-4163-a6ff-c7dd6ab70442.md) · *ft*
 - [Grant Thornton elects Malcolm Gomersall as new UK chief](636328d4-7df9-4e1f-ba17-77e852fed8e4.md) · *ft*
 - [EU diplomats blame possible UK spring election for summit delay](f234e290-2fb4-4af6-be0f-d35d33bedae0.md) · *ft*
 - [Ending the cycles of violence in the Middle East](7ea3ed03-1d84-4fd0-b9be-142d7f036964.md) · *ft-view*
+- [Apple pays $12mn antitrust fine into Russia’s state budget](e3e60ffa-5288-4d9c-aa7d-d5296bd5a8fc.md) · *technology*
 - [Nikki Haley lashes out at Donald Trump’s ‘lies’ in last-gasp bid to win primary](ca982b8c-f223-4316-ba15-ffe1ae02d900.md) · *ft*
+- [Voter ID rules could be seen to benefit Tories, says UK elections watchdog](7db6f3f7-d1e7-4c2d-871b-b93e14abf0dd.md) · *ft*
 - [Rishi Sunak’s Rwanda asylum plan suffers setback in House of Lords](1d13b708-243c-4d8b-816d-abacc05d16f8.md) · *ft*
 - [UK train drivers call off extra walkouts as threat to use anti-strike law dropped](dccc9775-c23e-4ad9-8e40-d39f4538b851.md) · *ft*
 - [Former Fed officials’ trades gave ‘appearance of conflict’ but did not break rules](68971b1d-37d3-45ae-a7d7-c4f03189e416.md) · *markets*
@@ -102,6 +138,7 @@
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](0e419449-0517-4761-946f-6ad7e88ca562.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](10a60abf-40ce-42cf-a711-9957173b508b.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](1562b378-130e-4e7a-96c8-37f3e7ff6885.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](2ecdcc63-c06f-451e-8e37-3e80b8f7584f.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](3495c262-fda8-4be1-9d85-578b96318b17.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](424a16c4-6e46-46ec-a8b4-d60def752dd2.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](56bfcb67-c7ed-443d-b5f0-2942be7f98f3.md) · *ft*
@@ -111,10 +148,13 @@
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](6055aa6b-6c10-4bed-838b-d12319c72139.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](68064db3-0cc0-44d6-b8d5-e3642e6ae0eb.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](6cc6ab2a-13be-4fd2-b0c1-68111c330933.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](6f28d0c7-29d9-40dd-b94a-eaacd07d97e5.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](7605ec06-f2b0-4912-a6d5-393420ad8851.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](7c44fd12-3aed-4b22-8aac-1cbde39ffcb5.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](7f4d3a4f-cc06-4e30-aa6b-4442cfaa0d6b.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](824eec60-b3e0-4db7-90a5-01edbf2d1729.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](83c76092-eede-4f92-8041-71af0c1575cc.md) · *ft*
+- [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](89e89c15-15c0-4237-8cbb-93f75e5b02c0.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](8a27c475-f849-4e76-abe3-445ce204addf.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](8b3b8011-8ad8-43a3-9cf4-8a3d3b8527bf.md) · *ft*
 - [News updates from January 23: Turkey votes for Sweden’s Nato bid, Netflix adds 13mn new subscribers](93e34742-d30c-40ce-9c32-dfcc5b12ffef.md) · *ft*

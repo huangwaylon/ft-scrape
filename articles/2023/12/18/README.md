@@ -1,6 +1,6 @@
 # 2023-12-18
 
-144 articles · [December 2023](../README.md)
+145 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,603](cf680df4-6495-4f4f-b967-6659f7c52633.md) · *ft*
 - [UK’s biggest companies failing to close pay gap, says report](ce0fa1d4-9883-4252-a79e-96548c3cecef.md) · *ft*
@@ -23,6 +23,7 @@
 - [Politics class: Rishi Sunak secures win in Rwanda asylum vote](e2ee6bd5-8c2f-4405-b77c-9c528d583d88.md) · *ft*
 - [Our 2024 cultural predictions: short movies, glitter chaos, cabbage](7c9fe07f-98a9-41e7-94b0-668133370e64.md) · *ft*
 - [Bankruptcies soar as high rates and end of Covid aid hit businesses hard](a02cb631-8ae4-4ac2-be45-edfa776ed75f.md) · *ft*
+- [UK hunts for elusive growth after lost year for the economy](9511762f-635a-4f28-8d7f-95848d1f9219.md) · *ft*
 - [Luxury skiwear storms the slopes](731bfd12-87b9-4787-b73a-29e62f775b8f.md) · *ft*
 - [Weight of US passive money seen as magnet for listings](662af281-b3c0-4556-81dc-eaeb8610593f.md) · *markets* (equities)
 - [Heavyweight — the big-hearted podcast that’s looking for a home](f514f1b9-a7a4-4281-a238-62e2004897b5.md) · *ft*

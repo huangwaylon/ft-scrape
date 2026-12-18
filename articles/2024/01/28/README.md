@@ -1,6 +1,6 @@
 # 2024-01-28
 
-33 articles · [January 2024](../README.md)
+34 articles · [January 2024](../README.md)
 
 - [Sunday Number 30: News Puzzle](451e8ae1-5310-4a3b-8dcc-aaf5fb660846.md) · *ft*
 - [Job cuts and consolidation dent ‘altnet’ ambitions](cff33bea-cac2-4afb-8af4-a01d6c4b5321.md) · *ft*
@@ -29,6 +29,7 @@
 - [Kemi Badenoch tells Tory plotters to back Rishi Sunak](d3cbe52f-a0c2-47bf-94a8-3c3a168e6854.md) · *ft*
 - [Joe Biden says Iran-backed militants killed 3 US troops in drone attack](0b8c0038-b15e-4874-8ced-260ce2cbd733.md) · *ft*
 - [Western nations need a plan for when China floods the chip market](2bd1c1a3-931a-4e95-9ea2-e1e8c635ff50.md) · *technology*
+- [Channel 4 cuts almost fifth of staff and lines up London office sale](7b277d0a-08f0-4451-87e3-c4ccd882696a.md) · *technology*
 - [Alex Stubb and Pekka Haavisto reach run-off to lead newest Nato member Finland](17338d32-990d-4eae-8701-476e6cb9438e.md) · *ft*
 - [German far right defeated in regional election](1a6a1e20-e789-4b53-823e-e579697008c7.md) · *ft*
 - [Labour suspends MP over citing Gaza conflict as example of genocide](bfc141cc-773a-42c6-a46d-565ded2ce459.md) · *ft*

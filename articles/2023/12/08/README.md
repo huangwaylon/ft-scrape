@@ -1,6 +1,6 @@
 # 2023-12-08
 
-135 articles · [December 2023](../README.md)
+136 articles · [December 2023](../README.md)
 
 - [Sunak seeks to challenge international law with new Rwanda plan](ee22d2a5-3dab-4acd-9ce7-e8aa0fd524bd.md) · *ft*
 - [FT Crossword: Number 17,595](64b52a5c-a913-4c4f-a8ca-414282370d70.md) · *ft*
@@ -53,6 +53,7 @@
 - [FTAV’s further reading: charity special](ae00bc9c-fee1-4675-ac7c-f1e5a7e856d4.md) · *alphaville*
 - [Claudia Sahm: it’s clear now who was right](33f9dbb0-c620-4cd7-a7dc-02e47fe28c11.md) · *unhedged* (markets)
 - [Marex files for US listing in blow to London stock market](3f07e35d-9f1d-4736-b0f3-d3114fe9693f.md) · *markets*
+- [Western business, the Kremlin and the war](bbabbff9-8c66-4a55-8e91-86b4f36f77a6.md) · *ft*
 - [Anglo American shares suffer biggest one-day fall since financial crisis](9e794642-f7f3-497a-ac02-e02b63cb96aa.md) · *markets*
 - [Rishi Sunak told new Rwanda plan has ‘50% chance at best’ of working](776fabe0-ac55-4a2b-b411-b85a503cf86b.md) · *ft*
 - [Indonesia hopes global investors will follow the carmakers](69831b49-13e0-422e-9cb6-a1a0517f670d.md) · *ft*

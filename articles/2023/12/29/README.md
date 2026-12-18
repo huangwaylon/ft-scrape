@@ -1,6 +1,6 @@
 # 2023-12-29
 
-69 articles · [December 2023](../README.md)
+77 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,614](d9aee1f3-3720-4f63-8b79-665a7d7cd299.md) · *ft*
 - [Blair government considered detaining asylum seekers on Scottish island](36a26f5e-87b8-49ba-b134-496054648577.md) · *ft*
@@ -17,6 +17,7 @@
 - [From “What Next”: Wait, China’s Taking Our Pandas Back?](b6dd004e-b78c-4493-b46e-c1a4c6efb654.md) · *ft*
 - [Year in a word: Barbenheimer](3c10fe55-4398-43bb-8099-be3a8717ff8a.md) · *ft*
 - [Five stars for Jean-Efflam Bavouzet’s Haydn: Complete Piano Sonatas — a labour of love](0bd83297-215e-460c-9620-60fba46c3e47.md) · *ft*
+- [EU competition chief defends Artificial Intelligence Act after Macron’s attack](2b18b3e7-5b92-4577-9c8e-6db2bdd016d8.md) · *technology*
 - [Are you paying attention? Try these hacks to stop distraction](8556dcff-becd-4db2-8b18-71b08841ca48.md) · *ft*
 - [Perfecting the prawn cocktail](c454a8ce-7fff-4c91-b75b-52aae7be307d.md) · *ft*
 - [What 2024 has in store for luxury](9ef8b2f6-1797-4dfd-81a6-c5eb01c3dbe8.md) · *ft*
@@ -26,6 +27,7 @@
 - [Men Up, BBC1 review — Viagra drama rises to the occasion](07898e28-3441-42b1-9290-7c17f4acbd27.md) · *ft*
 - [How AI-created fakes are taking business from online influencers](e1f83331-ac65-4395-a542-651b7df0d454.md) · *technology*
 - [The Furrow Collective: We Know By the Moon album review — spectral songs for winter](8c39140d-6623-44b0-8e7f-dd8dda099a6f.md) · *ft*
+- [European rappers to listen out for](4e540a1d-2961-4f97-8035-d2bb2973abe4.md) · *ft*
 - [Europe’s biggest renewables group shores up dams against extreme weather](f117ccca-4b8f-49a4-8b02-00d2d7cbe02d.md) · *ft*
 - [Yoasobi: The Book 3 album review — frantic hits from Google’s most wanted](251c2654-4c6d-4795-999f-77e6b7177176.md) · *ft*
 - [Remembering London’s Scala cinema — the closest filmgoing ever got to clubbing](4b717b72-4d32-4bec-bcf9-97aab56301f9.md) · *ft*
@@ -33,8 +35,11 @@
 - [Brazil to launch regulated carbon market](0a7b017a-c54e-48e8-8c86-0654ed63979b.md) · *ft*
 - [ECB to start cutting interest rates in second quarter of 2024, economists predict](3bdd81a0-e9d8-4f54-9ac5-8530d3fed1ad.md) · *ft*
 - [Pomegranates: the story of a middle-class staple](3d797e67-1f4c-4524-97a3-93ad4118549a.md) · *ft*
+- [Vintage champagne: market bubbles may have popped — for now](7b516413-6932-4007-ba3c-f941842d26bf.md) · *ft*
 - [ETFs from largest US issuers will largely escape capital gains](93624791-fc82-4196-ae0e-2a4b9fd5d059.md) · *markets*
+- [UK house prices predicted to fall again in 2024](6733af88-b312-450d-a1ae-6de1402e0784.md) · *ft*
 - [China’s Huawei claims to have broken ‘the siege’ with strong sales](71afafe9-2d2d-4b8b-a200-d98bf6142f12.md) · *technology*
+- [Inside 15 extraordinary homes](53c5be5d-e83c-4ad4-96fc-662aa6223ecf.md) · *ft*
 - [Max Jones and the call of the culinary wild](f36f7306-2d81-4137-a9c4-cf582584fe02.md) · *ft*
 - [How to be beautiful 2024](2d8f691e-c7c3-4733-a514-1495ffb2703f.md) · *ft*
 - [Why I don’t miss alcohol](4c54f0c7-4a49-4f15-8f6b-33fd5ec170a4.md) · *ft*
@@ -60,6 +65,8 @@
 - [Letter: The vinyl word — how the web ruined it for collectors](224a2508-6905-4ccb-ba59-3d52d546d6bf.md) · *ft*
 - [Letter: A farmer makes the case for teaching Pythagoras](64d635bb-0689-4a1d-9e46-00e4cd1cbdf7.md) · *ft*
 - [Letter: What Mark Twain said about property’s appeal](950ad0f9-744a-4538-9d78-b2a5c650e4c7.md) · *ft*
+- [Letter: Try curiosity — it’s the natural antidote to ennui](5f2361d0-772a-4efb-8528-8c849f8393e9.md) · *ft*
+- [Letter: A philanthropy minefield, for universities everywhere](0e2027b6-02a2-4271-bd58-e0a87d9f070f.md) · *ft*
 - [Letter: Two ways to cut digital platforms down to size](76590137-6ad2-4e6d-bd73-749de37afcb1.md) · *ft*
 - [Letter: Vienna’s housing model is part of the city’s success](e040fa23-4b61-48a0-93b7-2b76a9e7e0d6.md) · *ft*
 - [Letter: Last rites for zero-star reviews are premature](05d3cfa0-4cbd-42c8-9628-de7732888972.md) · *ft*
@@ -70,4 +77,5 @@
 - [Was this the year of peak woke?](6ed60144-85d5-4f06-9f65-b85e8aa403ee.md) · *ft*
 - [Wine, women & exercise: my dad, the unlikely longevity guru](280ed6b8-a7ce-46ce-abd4-62df8cf0339b.md) · *ft*
 - [Restoring UK public sector will take 2 parliamentary terms, warns think-tank](22ca5950-791e-4d8b-b531-0d733b4c4c78.md) · *technology*
+- [Liz Truss sends 3 allies to House of Lords in resignation honours list](020bc191-dff9-4af7-abfb-ff2d5325ddd8.md) · *ft*
 - [Former chancellor Sajid Javid knighted in New Year honours](da3330b7-1f05-41da-ad31-177c07affbdd.md) · *gillian-tett*

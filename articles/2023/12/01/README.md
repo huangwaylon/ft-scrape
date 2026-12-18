@@ -1,6 +1,6 @@
 # 2023-12-01
 
-177 articles · [December 2023](../README.md)
+182 articles · [December 2023](../README.md)
 
 - [Letter: Harsh words for the PM’s foreign investor fandango](605c8fe0-aba0-48c7-938d-516a0287c24c.md) · *martin-wolf*
 - [Letter: Slap­ping a green label on mort­gages ‘won’t cut it’](50e13af8-fc04-42c9-b2b7-9095023afea1.md) · *ft*
@@ -49,6 +49,7 @@
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](ecec9ae5-695e-430a-89fb-997a74838528.md) · *ft*
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](f262ab2d-ceac-4511-ac10-5ab3f7faee75.md) · *ft*
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](f7bb65f3-3351-4e8a-b1cf-289acd4a3ea7.md) · *ft*
+- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](feef1f87-28eb-40d4-874b-3515d6971688.md) · *ft*
 - [JAB’s Panera Brands files confidential IPO paperwork](77dceb43-e5f7-40ae-bb33-f15ea1b58386.md) · *markets*
 - [US judge blocks first-ever state ban on TikTok](0d394d9e-52a1-4b91-8f0a-8547d44e59f7.md) · *technology*
 - [Henry Kissinger lauded as ‘old friend’ in Beijing but White House more muted](11df5934-dc3c-4fa9-9214-36d0b0346bf8.md) · *ft*
@@ -78,6 +79,7 @@
 - [Transcript: Why markets had a stellar November](3ac9be16-2b8c-4e48-b9eb-505d8889a0dd.md) · *ft*
 - [Switzerland’s wildest ski tour](461692d3-658d-4854-9e80-767c5bd47acb.md) · *ft*
 - [The UK economy no longer looks like an outlier to investors](34a0be58-fab7-4574-bd53-241322bda360.md) · *ft*
+- [Peter Gabriel: I/O review — an extravagant feast of an album](ed753080-5946-409f-b7e8-7152411dca16.md) · *ft*
 - [Divorce: do the numbers still add up?](45cae205-0f70-42db-8935-9cbc58010da8.md) · *ft*
 - [Booker Prize winner Paul Lynch: ‘Civilisation is a thin veneer. It’s so easily lost’](e4f0b6d6-b2cc-4974-a766-f4a266e0b361.md) · *ft*
 - [Restructure or liquidate? Deadline looms for China’s Evergrande](afcd14d7-4461-4bd7-8b1f-b42dc4748bbf.md) · *ft*
@@ -109,6 +111,7 @@
 - [How to design a home for entertaining](15059b82-3992-439c-9fc4-838895585df0.md) · *ft*
 - [Israel plans for ‘long war’ and aims to kill top three Hamas leaders](c0baa718-e1a6-4e1e-a198-cda9a252b3ac.md) · *ft*
 - [FTAV’s Friday charts quiz](cbef7fc8-90fc-4dca-a5d5-ff9726dfa283.md) · *alphaville*
+- [FT Weekend Quiz solutions](0b6a1ab7-2b58-46f3-8e47-3fe51aad92fb.md) · *ft*
 - [New climate cash pledges from rich nations fall short](8172a4bd-08be-47ab-96b5-93b235a44b1b.md) · *gillian-tett*
 - [FT Weekend Quiz: Europe Day, Oxford marmalade and the Kardashian/Jenner sisters](b2be96fc-3dd1-448c-a3a5-73f5affefbc8.md) · *ft*
 - [FT Weekend Magazine Crossword Number 668](60d44fee-5385-4eea-8237-1b333c7d556f.md) · *ft*
@@ -139,6 +142,7 @@
 - [The Lex Newsletter: Charlie Munger nailed why US capitalism flourishes](7551ba67-0082-4faf-9aa0-0a650e83db32.md) · *lex*
 - [Rishi Sunak’s big fat Greek row](0b060295-4aa1-4571-b5d2-5ddbd5efb6cd.md) · *ft*
 - [Traders boost US rate cut bets despite pushback from Fed’s Jay Powell](3060dce5-ad19-47ec-93e9-fa83799b1814.md) · *ft*
+- [James Dyson loses libel case against Daily Mirror](0cde470a-b89b-4265-859e-64980de68f39.md) · *ft*
 - [‘The costs are rising inexorably’: children’s services hit by council funding crisis](d98b8008-5d75-4562-9c12-f88809b70088.md) · *ft*
 - [US House expels George Santos after report alleged ‘web of unlawful activity’](eb894e46-2218-48ea-a5c5-0bd19e4b84e6.md) · *ft*
 - [British tech tycoon sentenced to 15 years in prison for sex crimes](8f086b05-7189-4dc6-936d-af8dc0912411.md) · *ft*
@@ -146,6 +150,7 @@
 - [A magnolia for every garden](0eb8def5-9bef-40f4-80ff-bd9a4827f0da.md) · *ft*
 - [Signa sold prized KaDeWe property at cut price](24ad543f-247e-4bf7-80e5-74dc9d77728e.md) · *ft*
 - [Sandra Day O'Connor, US Supreme Court justice, 1930-2023](416dd133-986f-4b67-97f5-5eea5ae9b504.md) · *ft*
+- [Volodymyr Zelenskyy pushes to ‘accelerate’ defences on Ukraine frontline](f79901e9-f88d-4171-8725-cf297f9b76c8.md) · *ft*
 - [Charlie Munger and the Magnificent Seven](89af115c-d9d6-4814-99e5-267f269f7481.md) · *markets* (equities, ft-view, technology)
 - [Investors’ Chronicle: Renew Holdings, Focusrite, Pennon](bdc9b76e-78d1-4733-8e4d-1e89754c759a.md) · *ft*
 - [Nvidia played its way to the domination of AI](22c2aab0-74ed-4a36-933a-b30245275dea.md) · *technology*

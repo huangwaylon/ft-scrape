@@ -1,6 +1,6 @@
 # 2023-12-13
 
-174 articles · [December 2023](../README.md)
+179 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,599](e68b9502-dba6-47cb-a5d1-98a658d1eeb1.md) · *ft*
 - [Dai-ichi Life’s unsolicited bid marks milestone for Japan M&A](da857ce7-ee93-4a0c-80b9-1bd595e0af0b.md) · *ft*
@@ -50,6 +50,7 @@
 - [FTAV’s further reading](8a35fce2-b723-4626-b5e4-8f93e3929ca2.md) · *alphaville*
 - [Inflation’s bumpy descent](f14850ac-83c9-470f-8854-91cb79bc1a5d.md) · *unhedged* (markets, equities)
 - [How the loss of entire families is ravaging the social fabric of Gaza](c09cc412-ae5c-423e-8e1d-b888d9f65598.md) · *ft*
+- [UK economy shrinks unexpectedly in October](631e9c37-1be8-4340-8a5e-c8e304b7c0d3.md) · *ft*
 - [Gambling group Entain’s chief steps down](46d91c5d-bf59-4f8d-ac5b-7aeb00490473.md) · *ft*
 - [Zara owner Inditex reports slowdown in sales growth](1a5a107e-97f5-4f56-87a1-b87551bd0d3f.md) · *ft*
 - [UK watchdog proposes cap on card fees in blow to Visa and Mastercard](41d0ed2e-043a-4c61-913b-af12672626fb.md) · *markets*
@@ -64,6 +65,7 @@
 - [EU agrees ‘gig economy’ rules to boost workers’ rights](f59a7820-a399-42e8-8131-38ff0b434e72.md) · *technology*
 - [Airbnb to pay €576mn settlement in end to tax dispute in Italy](6bb671df-bcbf-454b-9068-f1df064f8673.md) · *technology*
 - [No more videos please Sunak](8e7ae233-697f-42c5-9d6c-e5f281f4f327.md) · *alphaville*
+- [Renzo Piano’s Istanbul Modern: the glories and contradictions of Turkey](5c03a0dd-90f4-45d7-ba85-4da5c26a589f.md) · *ft*
 - [Sunak’s Rwanda fight is really a battle for control of the Conservatives](c7e62373-c216-4c46-b8f2-bc2b39d1e33b.md) · *ft*
 - [Putin’s good friends in America](2ad14344-6587-4eb4-b93d-35dc23ae2bbe.md) · *ft*
 - [Paris Opera Ballet soars with Jiří Kylián but stumbles over The Nutcracker](35cd6255-c526-4a7e-b5a5-0f1e7eca88c3.md) · *ft*
@@ -86,6 +88,7 @@
 - [SEC votes to expand central clearing in overhaul of $26tn Treasury market](948bd246-7e05-4b52-8865-a680f107319e.md) · *markets*
 - [Joe Biden’s criticism of Israel highlights mounting unease over Gaza war](200189b0-caa0-4f0c-839e-6e850d852c18.md) · *ft*
 - [Why? The Purpose of the Universe — our place in a cosmic consciousness](1daeba53-aa02-46f5-93a9-45d6ca120f27.md) · *ft*
+- [Entain: interim chief wagers that the worst turbulence has passed](46bd40b6-19e0-4132-b303-a23a63d7cd1a.md) · *lex*
 - [Brussels setting rules for AI isn’t pretty, but someone’s got to do it](cc467369-abd2-4194-b708-938c87f0bc33.md) · *markets* (technology)
 - [Former BP boss Bernard Looney to forfeit up to £32.4mn after ‘serious misconduct’](726fae11-bb59-4595-a5e0-846160bde3d7.md) · *markets*
 - [How workplaces become inhumane](14272cb1-2f55-45cd-9371-aab8b91180e5.md) · *ft*
@@ -93,6 +96,7 @@
 - [US Supreme Court to hear case on abortion pill access](b5786606-518d-4950-961d-6291ebc1e426.md) · *ft*
 - [US House of Representatives votes to approve impeachment inquiry into Joe Biden](d5b52669-141b-45d0-94b5-6145cfb4c58c.md) · *ft*
 - [UK settlements: London should not waste time to T-off](762dd7a9-708d-4f81-a8fd-33292a4e6c3c.md) · *markets* (lex)
+- [Argentina’s left vows resistance as Javier Milei sets out sharp budget cuts](5178b17c-da6a-468c-ad0a-a8683b42c5b2.md) · *ft*
 - [Staff rebel at consultancy behind VW review of Xinjiang rights abuse](46b37a15-054e-4d40-b42b-f31a0e3a07c3.md) · *ft*
 - [EU and US at loggerheads over plans to launch new carbon credit market](c544a92d-143d-4f71-a581-e34212bbd099.md) · *ft*
 - [Countries strike a ‘historic’ deal at COP28](a16e4665-d230-44a5-8254-e8bfa32ec160.md) · *martin-wolf*
@@ -101,6 +105,7 @@
 - [European banks: record returns fail to inspire shareholder revival](74f67d68-8648-4f66-a918-aa4040ea1a0d.md) · *markets* (equities, lex)
 - [Big oil welcomes COP28 call to move away from fossil fuels in ‘orderly’ way](6034f475-e1d5-47e1-9456-afb540bd9702.md) · *markets*
 - [A series of rubbish charts about Netflix’s rubbish viewing data](5a51d262-2a14-4f36-b17a-696d45086ac5.md) · *alphaville* (technology)
+- [New BBC chair criticises Gary Lineker’s social media posts about Tory MPs](59979e49-3660-43e2-a28d-d54b62955fce.md) · *ft*
 - [How the COP28 deal was won but the battle for 1.5C may be lost](91941c3e-5016-47dc-8068-3e66f42b6f65.md) · *markets*
 - [There’s a serious rally in Treasuries](8df9cb6e-c727-4a8c-bdbc-4e83a0785ef3.md) · *alphaville* (markets)
 - [Rishi Sunak’s popularity sinks to new low as he battles MPs on Rwanda policy](70ce0a71-3382-42ce-bdcd-a73faf5d0e4a.md) · *ft*

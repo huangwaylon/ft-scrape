@@ -1,6 +1,6 @@
 # 2023-12-20
 
-137 articles · [December 2023](../README.md)
+142 articles · [December 2023](../README.md)
 
 - [Letter: Ofgem’s nudge eco­nom­ics](0451ede6-191a-42f7-88c3-12dd33edbb9d.md) · *ft*
 - [Letter: Small fam­il­ies and sav­ings growth — Africa lacks both](046f09b7-1db4-4d92-9afa-d3068714e578.md) · *ft*
@@ -17,6 +17,7 @@
 - [Anthropic/AI: safety first mandate does not eclipse unusual set-up](9c169e74-4563-43f9-8fb7-309a418d1bf0.md) · *lex* (technology)
 - [Supply squeeze helps copper prices buck tough year for base metals](b701b1cb-728d-4968-a86e-6ebc9e7ae96d.md) · *markets*
 - [Letter: Spo­tify sub­scrip­tion fee rise is music to my ears](c883492c-8f1b-4ff1-85bf-9762c161a601.md) · *ft*
+- [Letter: Par­lia­ment­ary rail­way timetable explainer](fbcfed20-7cdc-4ce7-b90a-0214948a4f7c.md) · *ft*
 - [Author Amy Edmondson on ‘intelligent failure’](57a827b9-dbc9-46c0-bb40-d395ac7a6e34.md) · *ft*
 - [India’s digital transformation](d738c855-4cd3-4ab8-9745-41076baa7c92.md) · *ft*
 - [How will professional services handle the Great Stagnation?](ad1ef23c-7103-4996-a5d8-c545d905fcb8.md) · *ft*
@@ -105,12 +106,16 @@
 - [Transcript: ‘Stop doing stupid things’ — Martin Wolf on the UK](0241c057-0a9a-4d83-8543-294235cdba43.md) · *martin-wolf*
 - [Warner Bros Discovery and Paramount CEOs hold exploratory merger talks](9bdbc5d0-fd74-4277-ba01-998a8250c46c.md) · *technology*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](05da2349-882f-448b-bf2e-70e8f20ec361.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](07a3b802-2e5a-45de-9886-0357ef9a143b.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](0d3e2344-694c-435b-87eb-30c114973d92.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](3ba2c0a0-a4db-47ee-a4fa-048bb63b2959.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](429ececd-ec0c-4d76-94c1-2451afabb364.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](43980013-0089-4581-b341-93b6e1d99f3e.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](4938c67c-352b-400e-a346-6402195cbfee.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](4bd7cb1f-07a5-4384-95ad-4b3c27c970d6.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](4da2ae1d-9640-482a-ab03-7c1c8e58c80f.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](4ee24d96-9967-4267-9a8e-d1cff2932108.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](50de8a5f-56fb-4ed8-8398-d12ddadbc730.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](54715edf-6672-47e2-ab13-178ca3ce80f2.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](586e190f-6c27-455f-8c67-b9c0b3163d72.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](5ba180d0-28e6-40a2-a026-d8758084abe3.md) · *ft*

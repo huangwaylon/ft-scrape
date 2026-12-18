@@ -1,6 +1,6 @@
 # 2023-12-06
 
-157 articles · [December 2023](../README.md)
+162 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,593](45825276-29fb-4de2-b896-7390a1939b2b.md) · *ft*
 - [Letter: Kyiv will be keeping a close eye on US elections](cc883d66-ab3f-4f61-b67b-1630a3ed65ef.md) · *ft*
@@ -12,6 +12,7 @@
 - [Against the odds, China’s push to internationalise its currency is making gains](1f30622d-03da-4d65-89ce-186cc73bb77c.md) · *markets*
 - [Letter: AI in the workplace needs a global code of ethics](4854aa3e-66c6-409d-a42e-82f0a61d1894.md) · *ft*
 - [Letter: Swindon must be freed from state straitjacket](44a241c7-2cdd-441b-a07c-1b931663a7c2.md) · *ft*
+- [UK manufacturers face EU trading hurdles 3 years after Brexit](32101fa1-9cb7-48a0-ac25-9c399fc806c6.md) · *ft*
 - [Nearly one in five English councils at risk of bankruptcy, says LGA](82a841b1-fec7-4ed9-bfae-cfbb537c6b38.md) · *ft*
 - [Letter: ‘Red list’ work­ers boost the NHS and their nat­ive coun­tries](94cd30e0-0e64-428c-a1da-7470825bdf52.md) · *ft*
 - [Joe Biden ‘not sure’ he would seek re-election if Trump were not running](a0514ea5-46b7-437f-870f-f8601c7d7a43.md) · *ft*
@@ -26,6 +27,7 @@
 - [Strategic lay-offs — an Amy Hwang cartoon](174e6df1-7d74-4d26-95a3-6005e9e2b46a.md) · *ft*
 - [COP’s love-hate relationship with business](0f22aac6-2907-420a-abaf-6b85da5f40bf.md) · *ft*
 - [Is radical transparency the best weapon in companies’ cyber war?](5af437ad-b241-4e46-904b-ba14f941e12c.md) · *technology*
+- [Women and small businesses face hardest hit from new UK migrant rules, say experts](49c80f03-9506-4671-ac7d-2ce4e69e5cc3.md) · *ft*
 - [Brazil’s Natura explored offloading cosmetics group Avon International](6f935161-4c80-4d5d-925c-9efc96487db7.md) · *ft*
 - [What to wear when you’re throwing a party](db2cb13a-18b2-4787-bd14-5228057ded2c.md) · *ft*
 - [No 1 Poultry lender Bank of Ireland faces loss on home of Coq d’Argent](87e3f9e4-e816-4e77-9ca2-447075f16333.md) · *ft*
@@ -41,6 +43,7 @@
 - [Military briefing: the Israeli bombs raining on Gaza](7b407c2e-8149-4d83-be01-72dcae8aee7b.md) · *technology*
 - [The looming land grab in Africa for carbon credits](f9bead69-7401-44fe-8db9-1c4063ae958c.md) · *ft*
 - [How much money can I give my grandchildren?](da6e12d7-21c7-48c5-9d3e-740aabde93c3.md) · *ft*
+- [Why investors failed to embrace Jeff Ubben’s Inclusive Capital](349bdf63-cd38-4328-890a-e94c9fe4849e.md) · *markets*
 - [A failed property empire sheds its party planners and jet crew](7ad1fbd7-4ef2-41d7-9d38-b82f3fa1aa5c.md) · *ft*
 - [Transcript: Could COP28 catapult the carbon credit market?](8f21ce65-8410-4806-aa50-88113a51146d.md) · *ft*
 - [Transcript: The crackdown on Ukraine’s oligarchs](af18e077-347a-47e7-8709-02a3a6a2d009.md) · *ft*
@@ -70,6 +73,7 @@
 - [UK watchdog bans adverts by 3 airlines over ‘misleading’ green claims](b014f348-2572-4ea4-b06f-cf49c6b1e106.md) · *ft*
 - [A new calendar hopes to revive the real spirit of advent](faa05818-a55f-4317-a74b-637bae73004d.md) · *ft*
 - [COP28 negotiators have big gaps to bridge](1cb2617f-6ae2-4b02-ac6a-dca097befbab.md) · *ft*
+- [The world cannot hedge against Donald Trump](4953c927-758b-4498-9562-3858aa5e2d62.md) · *ft*
 - [Italy formally pulls out of China’s Belt and Road Initiative](946636dc-2fa1-4b2b-a83b-84478f804a83.md) · *ft*
 - [EU offers battery makers €3bn to jump start electric vehicle industry](7afd030d-5097-445e-b111-bf78763f57c8.md) · *ft*
 - [Hedge fund trader at heart of cum-ex scandal extradited to Denmark](6af6ef80-5104-48b3-862e-2097115727d2.md) · *ft*
@@ -159,3 +163,4 @@
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](f5a05bef-3645-4bd5-844f-f59f96a34563.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](f9a37a22-30d6-4cdb-b16b-0da0b846edeb.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](fb408251-88e0-4dc8-93a4-8b4f53906b4a.md) · *ft*
+- [KPMG plans merger of UK and Swiss businesses](30bff45d-643e-4eb7-8852-96c79de0ca92.md) · *ft*

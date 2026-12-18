@@ -1,6 +1,6 @@
 # 2024-01-26
 
-96 articles · [January 2024](../README.md)
+100 articles · [January 2024](../README.md)
 
 - [Letter: Stor­ing car­bon in soil is not a cli­mate pan­acea](88db37f1-6e15-4852-8c49-dc494692b3d1.md) · *ft*
 - [FT Crossword: Number 17,639](c0b3bb2b-152d-4fad-a127-01b05e418c5f.md) · *ft*
@@ -43,12 +43,14 @@
 - [Britain’s infrastructure impasse](b395ba69-f3f1-48e4-a896-64e95d52b8d2.md) · *markets*
 - [FTAV’s further reading](4c0d881b-bfff-4ebd-95d0-8760cbc30fca.md) · *alphaville*
 - [South Korean first lady’s $2,000 Dior handbag triggers graft accusations](0514da85-52f7-497a-b6ff-4fc97932c566.md) · *ft*
+- [Why the EU parliament’s new liberal leader believes she can beat the far right](e9084e2d-1567-43a5-8150-8bcf6372c1bc.md) · *ft*
 - [UK neobanks need to show sterling qualities, not just fintech growth](dc80b04d-1279-4883-b78b-77deaa4e3e2f.md) · *alphaville* (markets)
 - [Rob Arnott: the ‘big market delusion’ in AI stocks](83430b79-5849-4bd1-8fc0-e8331b3fca14.md) · *unhedged* (markets, equities)
 - [Silver linings – the shiniest, sexiest interiors trend](2480e1c9-19ca-4fbd-b453-93b07d85bab3.md) · *ft*
 - [The rise of the super e-scooter](76c5058f-04a2-4b5a-a586-859f388fa6f2.md) · *technology*
 - [Victoria Beckham, in profit, in control and in a league of her own](3490334b-3aa1-4f5a-8ba1-0c308434468d.md) · *ft*
 - [Elon Musk’s AI start-up seeks to raise $6bn from investors to challenge OpenAI](28983bdc-2a38-4103-beae-08d9542ab69d.md) · *technology*
+- [Cabane: Brûlée review — a curious little gem of an album](f1c55bb8-3cbb-4581-bc2b-1a7eefba66ca.md) · *ft*
 - [Chinese stocks snap rally as investors turn sceptical over state support](fbc83095-e31b-440b-8d17-1a953d7641e6.md) · *equities*
 - [40 per cent price rise? That’s our policy!](97633d22-57e5-44d9-af1d-dda3d4d0490e.md) · *ft*
 - [Bryce Dallas Howard talks taste](ba5893d1-d6aa-4281-94f5-35782997e2bb.md) · *ft*
@@ -64,8 +66,10 @@
 - [Boeing chief Dave Calhoun’s leadership under scrutiny after 737 Max crisis](bafc0c62-3af3-4322-aa1d-6f545eb2e3d3.md) · *ft*
 - [The bitcoin ETF market’s single point of failure](9e9fafd8-c86d-4889-897a-690380cdb5bc.md) · *markets*
 - [Stanley tumbler’s viral success will not leave Yeti in the cold](870e70a1-474a-44bf-b199-0baf9dc7788a.md) · *lex*
+- [UK halts talks with Canada on post-Brexit trade deal](edfb3af5-a32a-4800-8494-1913709be295.md) · *ft*
 - [Jürgen Klopp calls time on Liverpool FC saying he has ‘run out of energy’](9b1fceca-40e7-4c17-a6bd-c22c4efef91d.md) · *ft*
 - [A Balkanisation threat for the Muskonomy](e4175a9d-2bc9-4942-b8b3-643bc5f57542.md) · *alphaville* (technology)
+- [Who’s behind the Tory plots?](eb2e4617-a587-4827-b082-1b2724c1b39c.md) · *ft*
 - [Need to Know: Am I eligible for car finance compensation?](05cac754-aa38-4e7a-ac93-34ef2911e6f3.md) · *markets*
 - [World Bank and Citi launch $100mn plastic credits bond](c010dfc3-1304-43ba-92b2-594fa8f473ba.md) · *markets*
 - [Vladivostok Circus — of human distance and balancing acts](4c793429-9bb5-4df8-8b59-95eb287aa36d.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-01-04
 
-110 articles · [January 2024](../README.md)
+115 articles · [January 2024](../README.md)
 
 - [Letter: A case of penny wise?](fff8cbad-a39a-4237-849c-6ef7f687a752.md) · *ft*
 - [Letter: Why Houthi piracy in the Red Sea is so disorienting](a50e5124-a45a-4ac6-96c0-f92899093786.md) · *ft*
@@ -34,6 +34,7 @@
 - [Boost from Red Sea disruption will only carry shipping lines so far](49a6046b-824f-4ab9-b410-54428942686e.md) · *lex*
 - [Japan’s development bank makes first UK life sciences investment](d9943221-c357-4f08-a698-fdc3a04240ec.md) · *ft*
 - [Back to business — an Amy Hwang cartoon](7c1fc183-9c09-41a0-87d4-ccd17bd747a5.md) · *ft*
+- [Brâncuși in Romania: homecoming for a pioneer of Modernism](4c808b27-0164-432c-9552-136f7898e439.md) · *ft*
 - [Wang Chuanfu, the driving force behind BYD’s rise](22527628-733e-4188-9678-ab3210fdb1ba.md) · *ft*
 - [The west would harm itself with rash seizures of frozen Russian assets](2c917ef5-60bd-4825-89e4-8b88dc9080a8.md) · *ft*
 - [Postcard from Ascension Island: breaking down at the world’s most remote airport](5a315ffa-9b0f-41f1-94d5-f7e78c9ac95f.md) · *ft*
@@ -61,6 +62,7 @@
 - [Dispatch from a restaurant writer in hibernation](af1036d2-857e-4ffc-a446-1625202f0a32.md) · *ft*
 - [Luisa Beccaria talks taste](5ffb1e57-e045-4d52-ba9f-9a2fdc49efbf.md) · *ft*
 - [Russian central bank reserves: the numbers](9529da2e-963e-4b46-956f-3d78548fa3be.md) · *markets* (equities)
+- [Keir Starmer says Labour may borrow less for ‘green prosperity plan’](4d2d9ba0-7c5f-4eeb-bb7a-6df16612117e.md) · *ft*
 - [Five trends that will dominate the energy sector this year](1af195c8-badb-4132-acc9-3ca5a38fc16e.md) · *markets*
 - [Israel is pushing Palestinian governance to ‘edge of the edge’, PM warns](dc9a9d80-7b71-4ece-b9c7-68ef968daf3b.md) · *ft*
 - [UK government sets out bigger post-Brexit subsidies for farmers](5e86b52a-0bb0-4404-ab82-bfcdf258411b.md) · *ft*
@@ -84,6 +86,7 @@
 - [Hot uranium threatens a meltdown for Western energy security](7364ddc4-1621-4906-b9e8-de5dcc5f3d8b.md) · *alphaville* (markets)
 - [Magus — how magic made the Renaissance](da4daca9-4869-4d85-9df9-f569b8cb8f3d.md) · *ft*
 - [What western allies must do for Ukraine — and for themselves](5583c70d-64f3-4b8c-9da0-c921dbfc1310.md) · *ft*
+- [FirstFT quiz: the week in news](25b7107e-b278-4606-a20b-54f6017d3cde.md) · *ft*
 - [Novo Nordisk signs deals worth up to $1bn with US biotechs in race for obesity drugs](ee322048-a7f1-4762-8533-a700262c8409.md) · *ft*
 - [It’s time to start using cash incentives to boost vaccine take-up](5acb85b9-7115-4274-9c8d-07f7e409d49d.md) · *ft*
 - [Deutsche hires former Citi banker Alison Harding-Jones as global M&A head](fe321ec1-fcea-4135-b3a7-3f00b3424183.md) · *ft*
@@ -96,7 +99,9 @@
 - [Spending on affordable housing in England to be slashed in 2024](11e09c45-dec4-485e-9576-221859509e30.md) · *ft*
 - [The Magnificent Seven is not the only concentration America should worry about](35ea40d1-3c83-4e9b-b202-f648a5192866.md) · *markets* (equities, gillian-tett)
 - [You Dreamed of Empires — a colonial encounter reimagined](96764e1f-b89c-43c1-a0a0-d9f6b58685f9.md) · *ft*
+- [Why business shouldn’t expect Keir Starmer to come to the rescue on Brexit](07bf0b3c-6d67-48e0-82c0-1759ef43eca4.md) · *ft*
 - [Might we, in fact, gotta hand it to Cathie Wood?](1a11457e-1f67-4c73-b1f5-278876cf3b37.md) · *alphaville*
+- [Wilson and Arc’teryx owner Amer Sports files for New York IPO](32c54359-b63c-4074-8886-8a802c96ed24.md) · *markets* (equities)
 - [Tui board recommends delisting from London Stock Exchange](22956709-98d8-464f-835b-0fd3695157bb.md) · *markets* (equities)
 - [China’s striking advances in green technology](d90f4b4e-0ca7-49d2-8437-7d567f6edabf.md) · *ft-view*
 - [Houthi rebels defy US warning with new Red Sea explosion](433a1327-1ad1-466e-a8ba-451a2e3f5bc1.md) · *ft*

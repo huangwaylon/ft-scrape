@@ -1,6 +1,6 @@
 # 2024-01-03
 
-138 articles · [January 2024](../README.md)
+150 articles · [January 2024](../README.md)
 
 - [Letter: Community policing of social media won’t work](43847a18-c82f-4fb1-84cc-ff03d8393ab0.md) · *ft*
 - [Letter: For millennials, sustainable investing is the sweet spot](6a293912-8dbd-41e6-8b39-5fe553db90e4.md) · *ft*
@@ -21,6 +21,7 @@
 - [Labour quadruples use of consultants in run-up to UK election](b7b48c83-3f53-4efc-9df5-6495cdb372af.md) · *ft*
 - [Listener mailbag with Martin Wolf & more](b30f4af4-e07d-4304-9dc9-bc720b5f3795.md) · *markets* (martin-wolf)
 - [BlackRock and Vanguard duke it out over ETF market](855aa30b-93c5-4dd8-81f8-fa406b4cdbee.md) · *markets*
+- [The new star wars over satellites](04ea48db-2505-4c12-bbac-dcab02d02922.md) · *technology*
 - [Buckle up — the inflation battle is entering a new phase](ed27477e-ba20-4bd4-a88e-0c8986f9cfcf.md) · *ft*
 - [EU regulators to probe links between banks and non-banks](c7239712-fc92-48ec-8438-dafd108bbb44.md) · *markets*
 - [SoftBank’s Gen Z social media bust: was IRL the next Facebook or a fraud?](fd80266f-ec78-4ab0-9876-324402ac335f.md) · *technology*
@@ -41,6 +42,7 @@
 - [The second coming of the shag-pile carpet](4744a3ce-2896-4d6d-9721-627fb3f22a8c.md) · *ft*
 - [Fee war takes off in US spot bitcoin ETF applications](a46d51e6-3878-4ab4-a2ec-969aa2492bf2.md) · *markets*
 - [Bijoy Jain, Fondation Cartier review — disassembled architecture reassembled as art](540ad58f-0bd7-45cb-bd3c-f9a8e51e9483.md) · *ft*
+- [Put your own probate to the test](eb85b153-d560-4e1b-ba88-ddceab09502a.md) · *ft*
 - [Listener mailbag with Martin Wolf and more](fb5be8a1-6f0a-4083-ba9a-e3c814db342f.md) · *martin-wolf*
 - [FTAV’s further reading](22934853-4337-4228-8e8d-cd1fb47c5ce6.md) · *alphaville*
 - [The questions that matter to markets in ‘24](45e53b9f-2ca0-405c-a992-7a50cbff32a3.md) · *unhedged* (markets, equities)
@@ -101,16 +103,26 @@
 - [Donald Trump asks US Supreme Court to overturn Colorado ballot ruling](b0471e8d-b592-477e-a0f3-e71701c243e0.md) · *ft*
 - [Correction: Global IPO pro­ceeds](c0ccc667-5af0-4117-b20d-f671f572cfae.md) · *ft*
 - [Correction: UK float­ing wind auc­tion](b444ed7b-6c01-4fb0-a83d-c0613b4b5a8e.md) · *ft*
+- [Starmer issues call to arms to Labour ahead of UK general election](e6c8de7e-6d71-4488-9d14-ee90448e0bf0.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](0c4a00f2-c3c8-4f40-90e1-cfa68f8a1e57.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](0fa2f4e0-1be1-4100-aa65-4922169737ac.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](0feca597-0ec2-4878-8c2c-6f7fe2588c1f.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](1f9f5070-1730-4514-94b9-649553b93060.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](24b6f046-1a27-492d-9a8e-b10b0ec7971b.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](24e9ac73-5d01-491e-b562-b1a7ee53e270.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](2aa5fb10-ca32-46e9-87aa-b10f02862261.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](2cb2de7c-31ca-4a8b-bc0a-984f81f394bb.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3129d97b-0f22-4a99-9e31-8ad3ada69596.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](338e1a72-ef6d-48fe-8b4a-62e67cca8a61.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](35829397-b808-4aff-bd2a-f61fde4b5323.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3af8b94b-4948-4c5d-be43-8efbfa8a693f.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3e553396-3720-4d7c-9aa9-61b6c669eedd.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3f384501-ac92-437c-a511-dffbab4a6e8c.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3f7947db-8342-4c61-867c-22fee9bda4a9.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](40bd0df4-4009-4015-b9fa-31f7cd0b7bd8.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](4bd8c067-2f79-4a45-a872-6576eff13c5f.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](4c45ad93-924a-4a93-b769-ea8208a95400.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](4ce02540-23d0-409c-9955-315c793e8003.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](4e1b2520-6d97-47db-9992-aeb587b8bebc.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](5056f0c2-0ade-4380-810e-d5bd473cf2df.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](5103635c-cc24-423a-89e0-436e27d0ad02.md) · *ft*

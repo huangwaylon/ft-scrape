@@ -1,10 +1,11 @@
 # 2024-02-17
 
-20 articles · [February 2024](../README.md)
+21 articles · [February 2024](../README.md)
 
 - [FT Crossword: Polymath number 1,270](26797ccd-f5c2-490c-9642-664e468512ee.md) · *ft*
 - [Tories reel from by-election blows](f7129df7-d110-461d-976a-c381b05f7de3.md) · *ft*
 - [Ukraine’s top general orders retreat from Avdiivka](91658d54-dcce-4eec-82e2-acd4e790b185.md) · *ft*
+- [Hollowed-out department stores offer an opportunity for the high street](74c247fe-21b0-44eb-9623-d2f73b533ed2.md) · *ft*
 - [Sarah J Maas: the ‘romantasy’ writer who could save publishing](50a4f410-37bd-4d21-8562-d4fd0048966f.md) · *ft*
 - [Why having a Gen Z child means parenting an adult](3c820604-5153-4f24-8645-179371eca039.md) · *ft*
 - [Robert Badinter, French lawyer and justice minister, 1928-2024](53c1cee9-a829-4d57-97f1-9bf260f9ded3.md) · *ft*

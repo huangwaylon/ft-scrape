@@ -1,6 +1,6 @@
 # 2024-02-01
 
-127 articles · [February 2024](../README.md)
+130 articles · [February 2024](../README.md)
 
 - [Power-sharing restored in Northern Ireland](945c0f59-8e8c-4ab0-be58-ba6fae913bb6.md) · *ft*
 - [FT Crossword: Number 17,644](7eb23954-c910-4b86-a1ec-91007af45d1a.md) · *ft*
@@ -43,6 +43,7 @@
 - [Shell raises dividend after second-highest cash flow in its history](6318b455-499c-4b1e-97a1-aa60e48c8e7a.md) · *markets* (equities)
 - [Julius Baer’s profits tumble 52% as Signa hit triggers CEO exit](7f779977-186c-4868-9a0b-44aed802b605.md) · *ft*
 - [China chases AI memory and cooling tech heats up](28255b3f-8884-449a-90f0-fc0106cf774e.md) · *technology*
+- [Jeremy Hunt plays down prospect of UK tax cuts](aa17eb1c-9414-4e00-bf22-8fcca1256fcb.md) · *ft*
 - [Tories remain restless for excitement as the nation loses trust in their delivery](31c31d92-6c04-4a4f-848a-365015a12c02.md) · *ft*
 - [Frozen Russian assets yielded €4.4bn in 2023, says Euroclear](f4c21b08-5f89-4abb-b72c-6f4b110c790b.md) · *ft*
 - [BT reports rising earnings as Allison Kirkby takes helm](fb72f813-2938-4e5e-ba6c-01ac65b589b1.md) · *ft*
@@ -88,6 +89,7 @@
 - [US to impose sanctions on Israeli settlers responsible for West Bank violence](60bef982-1e5e-4e3c-a068-687294554365.md) · *ft*
 - [Central bankers gear up for interest rate cuts](36024d6c-1a5e-4fe0-9394-e409dfaf305b.md) · *ft-view*
 - [NYCB shows why US regional banks are not trouble-free yet](85fc36e2-35a2-481a-9163-d814c63406a1.md) · *lex*
+- [Coinbase exchange slashes fees for high-volume traders](94b04716-27a0-44d3-a86e-a382dacff6e9.md) · *markets*
 - [German liberals pull plug on EU law to prevent supply chain abuses](298882d9-9e5d-4f93-9832-ecb3e463bd56.md) · *ft*
 - [IMF ‘very close’ to fresh Egypt loan deal, Kristalina Georgieva says](a80efad8-ce4d-473d-b656-7538e7389312.md) · *ft*
 - [Formula One’s Lewis Hamilton to join Ferrari from Mercedes](b6c42a25-b658-4973-886b-42f84d7921a2.md) · *ft*
@@ -116,6 +118,7 @@
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](86d6b170-551f-4db3-8e32-5125308242d9.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](8aa591e9-9fb3-45dc-89cc-38fb2f9b8cee.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](8cf6c4cf-9a09-456f-9036-fdc0cb4e5c11.md) · *ft*
+- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](90f7911d-2449-42e8-a8b4-75b4fe1a959b.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](92ac4aea-640f-45aa-8f99-b6a5c1bf0d1b.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](a05954ed-d144-40b8-9ac7-eb331f018654.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](a06e38cd-72ee-40a5-951c-35810f1522d8.md) · *ft*

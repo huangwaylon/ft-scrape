@@ -1,6 +1,6 @@
 # 2023-12-05
 
-192 articles · [December 2023](../README.md)
+198 articles · [December 2023](../README.md)
 
 - [Letter: Haley’s nomination plans could be helped by Trump](7857de48-bfdc-4305-9767-cea450bf56ae.md) · *ft*
 - [FT Crossword: Number 17,592](08f0e3ce-939e-4dce-94e4-ebeb9af10e0b.md) · *ft*
@@ -15,6 +15,7 @@
 - [Sir Keir Starmer invokes Thatcher in interview](4e26e805-3e04-4fab-b8ff-06f16bfdaed1.md) · *ft*
 - [China tries to bridge economic policy ‘credibility gap’](21255a46-6a6e-4bba-b5b2-df72cf1dc969.md) · *ft*
 - [Quantum computing: IBM timeline could power up funding](4128ba69-a30f-4ec7-b7c6-0c6184896cc0.md) · *lex* (technology)
+- [Myanmar’s shadow government says ‘military is ready to collapse’](6a7fc0c4-11d7-4cc1-8991-4b783f6cf687.md) · *ft*
 - [UK’s nascent green hydrogen sector faces ‘defining moment’](51526d23-f87d-4a55-a5e4-4b57c802148c.md) · *ft*
 - [Men’s jewellery gets romantic](a12e4f55-dc1c-4cd1-be27-cf7c94172024.md) · *ft*
 - [Transcript: Episode 1 - Murder brokers](73c3c811-ccbd-4ad8-9fa2-6574648ea44b.md) · *ft*
@@ -66,6 +67,7 @@
 - [Tesla battle with Swedish unions spreads to Denmark](4143c3ca-e2fd-48bb-b9b7-715454f1d28f.md) · *ft*
 - [James Cleverly signs new Rwanda treaty in effort to revive UK asylum plan](d403be00-730f-4627-ad5f-33e38a9de127.md) · *ft*
 - [Thames Water to be investigated over financial stability and dividends](d6438dac-847a-4842-aa07-637ae049f141.md) · *ft*
+- [FTAV’s further reading](6c3e8719-2df0-4737-9042-9634af97dd1c.md) · *alphaville*
 - [Investors ask if the price is right for buying into India’s growth story](2563da99-a170-482a-825d-1f14efabd8ac.md) · *ft*
 - [Moody’s cuts China’s credit outlook to negative](13d8b396-04bb-41cf-a7d0-196a6c47a776.md) · *markets*
 - [Contaminated blood bill of up to £10bn heaps pressure on pre-election spending promises](97eaefac-f361-4475-9d33-b0415a5b13bb.md) · *ft*
@@ -145,11 +147,15 @@
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](1dcbc1db-67af-4abf-a4fc-2031579f9f7e.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](1ff79790-b745-45b2-86a2-c60e814b7cc5.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](204909c0-80c6-43ff-a5f2-dbc7a2c578a5.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](205b485e-b09d-43e3-895e-e4be478ac211.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](21af89f6-2745-45af-992f-0d20d8820873.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](22a43df1-11ed-47d9-a629-c6e75d49bd76.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](2359bad9-0620-463c-8bb1-9660c8ef952a.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](2408b702-6a00-43b5-8903-817fad6a417b.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](2c9de054-7de4-4c5b-84d5-1f8c2b90124f.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](3d1d3f6d-ae72-475e-803a-13588c417f85.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](4a278121-54be-48d6-a46d-f35fe7f6584e.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](4afcf5cb-3678-4d73-8863-d5e9af7cdc61.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](4b640bd6-a4e9-4256-8eee-5935ab71a72c.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](4daf0c2f-4759-41ed-bfb4-7825c013732e.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](522f5c64-9b2e-4a07-8b22-e04ca6fe4c2a.md) · *ft*

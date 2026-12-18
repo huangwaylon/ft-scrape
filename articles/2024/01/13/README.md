@@ -1,13 +1,18 @@
 # 2024-01-13
 
-25 articles · [January 2024](../README.md)
+31 articles · [January 2024](../README.md)
 
+- [FT Crossword: Number 17,628](3edec93b-35ff-42d3-b3c2-b21c1d2a5975.md) · *ft*
 - [Taiwan’s ruling party secures presidency as voters defy China](bc1b9521-8381-4fb8-aebd-80846a18085d.md) · *ft*
 - [Isaac Levido: the man charged with delivering an unlikely Tory election win](c05a6bf2-aa3c-4912-b025-2cb65127eacd.md) · *ft*
+- [Fresh spotlight on Post Office scandal reopens old wounds for its victims](59b0ca4b-b0fd-492d-bb99-040ba7be1a4c.md) · *ft*
 - [Italian social media star faces sticky questions over charity cake fraud](bd79dc79-e331-4b3e-b17e-925f1f94aaa3.md) · *technology*
 - [US carries out second strike against Houthis](8a986103-be12-49b7-aea5-2792caf97223.md) · *ft*
 - [Patrick Grant says goodbye to synthetic sports wear](c51be1b6-87f6-4b00-bc86-4869691edc41.md) · *ft*
 - [Listeners tune out US radio in latest debt-fuelled crisis](9a9ed304-0d45-45fb-b391-174f2ffeb67e.md) · *lex*
+- [The housing crisis is still being underplayed](f21642d8-da2d-4e75-886e-2b7c1645f063.md) · *ft*
+- [Emma Stone, an actor long drawn to the curious](b7d0ef17-3f6b-4c73-8890-a0f93ac410bb.md) · *ft*
+- [Finer dining: colourful tableware](92e10261-ca6f-4654-b320-38fc2283b4c9.md) · *ft*
 - [Wine was my poison. Now it’s my sober passion](e830b9d6-1cdc-4cc9-aa0f-ed77578851db.md) · *ft*
 - [Nike races to keep from losing ground to more nimble rivals](e83d7cf5-5752-469e-bdf2-659bc5c92c1c.md) · *ft*
 - [What can the National Gallery offer Britain as it turns 200?](958d399f-57a5-4db5-9ba3-72de072d7af2.md) · *ft*
@@ -21,6 +26,7 @@
 - [Roger Federer’s lesson for Tiger Woods](81a3b205-5900-45f9-9ad7-487374a65d8b.md) · *ft*
 - [Military briefing: can the US and its allies stop the Houthis?](c09a1244-b4af-4fc0-8dad-e4e724988716.md) · *ft*
 - [Why is the EU soft on Serbia?](77900656-0a52-4e1f-8d88-8ed2d7ab7264.md) · *ft*
+- [South African opposition seeks to build on Cape Town success](7acd9224-c5b1-4024-bc21-b3cc22b522c5.md) · *ft*
 - [Japanese stocks rally as investors’ rate rise fears wane](ca767c9e-624d-4b9e-81e6-85e8fc031011.md) · *markets* (equities)
 - [ITV’s Post Office scandal drama shows power of terrestrial TV](d1bd1208-67b2-4857-bdc3-31758f0c6a87.md) · *ft*
 - [Liberty bets on own-brand goods to drive growth](27394b9c-892b-4a28-a349-d53c13f84d6e.md) · *ft*

@@ -1,10 +1,11 @@
 # 2024-01-21
 
-32 articles · [January 2024](../README.md)
+38 articles · [January 2024](../README.md)
 
 - [Sunday Number 29: US Puzzle](81ea5090-6674-4f1c-8af9-9c42f0445ba8.md) · *ft*
 - [Pakistan’s economy cannot afford another election delay, warns Zardari](a401be87-9a27-4bb7-a4c3-479b4d953f1c.md) · *ft*
 - [New jobs, green jobs: planet-friendly roles dominate hiring](f403788e-b761-4ae8-bf2d-9cef5db00bf2.md) · *ft*
+- [‘Expectations will shift dramatically’: tech jobs move from science fiction to fact](f8a730ad-cecb-4a8f-8bfe-007c6f316e6a.md) · *technology*
 - [‘We’ve all lost weight’: the desperate struggle to find food in Gaza](e8b98b73-e8c5-4543-82a5-362a93c6cec1.md) · *ft*
 - [Recruiter slump points to jobs market stasis, not crash](8127ef9d-4173-43e3-a703-f4850b4e8feb.md) · *lex*
 - [Five chic city hotels in the Low Countries](40435966-f9f1-45b6-8144-e33d7cc1efc1.md) · *ft*
@@ -15,17 +16,22 @@
 - [Donald Trump draws on arsenal of slurs to attack rivals for Republican nomination](6a91f457-90b1-4ea7-9613-544bc39bc8b0.md) · *ft*
 - [Gas networks face uncertain future as Britain charts course for net zero](c21c283e-647c-4d63-895d-c2a9148d9244.md) · *markets*
 - [The Islamist insurgents threatening west Africa](f9c0ca66-8c32-4906-9e22-f2d3fc0e8c67.md) · *ft*
+- [Europe urged to deepen co-operation in space to counter global rivals](731d9507-5925-43ac-9f0e-5caa03f314d4.md) · *ft*
 - [Kaspi looks beyond London listing to brighter lights of New York](f9422d0c-9157-49ce-99c4-df69b947dadf.md) · *markets* (equities)
 - [German car suppliers struggle to adjust to EV shift](40585c6c-741c-4450-8f06-8d367839594c.md) · *ft*
 - [UK Post Office scandal exposes risks of Fujitsu’s hands-off approach](4d16d56b-1cdb-4215-a132-b6f13f63eab0.md) · *technology*
 - [Kyrylo Budanov: the Ukrainian military spy chief who ‘likes the darkness’](98c005cd-7def-44b5-a938-5243c77520a9.md) · *ft*
 - [Shocking, Heartbreaking, Transformative — new podcast dissects documentary-making](0b3ac903-3b82-4111-b318-4bd01c2c57cd.md) · *ft*
+- [European manufacturers and retailers face ‘chaotic’ period after Red Sea attacks](18de9fc5-0599-4ae8-96fe-2feb2d5d1c92.md) · *ft*
 - [Steel and GDP figures fuel scepticism over China’s data](828303c4-cf7e-4a30-a508-1c02eedd7cf1.md) · *ft*
 - [Transferring frozen Russian reserves to Ukraine is elegant justice](7fc0334e-4c06-444d-9c90-01cb9e449f43.md) · *markets*
 - [Jobs of the future](937dabc4-9f4a-4a55-b91f-fcf2d43dd5a3.md) · *technology*
 - [Companies rush to bond market in record $150bn debt splurge](20041cec-a83f-4f41-8cf3-b40d3464c922.md) · *markets*
 - [Russian operator blames ‘external action’ for fire at Baltic gas terminal](c7a59b45-20af-4c5a-868e-21ff0c630301.md) · *markets*
 - [Britain’s universities are on an unsustainable path](1cd058ce-43f3-468e-8416-9331edec7cdb.md) · *ft-view*
+- [Bob Sternfels faces opposition to re-election as head of McKinsey](5bb9673f-a672-4fec-adc3-acd277782e46.md) · *ft*
+- [What will the ECB say about the timing of interest rate cuts?](5a1d2c03-e84d-431c-b488-2a5036ee8fcf.md) · *ft*
+- [The Gorman prophecy: why European banks might just bounce back](69ffbe2b-05a4-4468-9879-e241564e4b75.md) · *markets* (equities)
 - [Large protests in Germany against far-right political party](6bcdb4ac-4c55-4e0b-80ab-5c278fcec120.md) · *ft*
 - [Taking Trump off air is not the answer](7358f177-9f93-4e51-9349-22b0c36c0c09.md) · *ft*
 - [EU seeks ‘consequences’ for Israel over opposition to Palestinian statehood](6b39f7cf-f6d6-4344-b1e8-a505616423ef.md) · *ft*

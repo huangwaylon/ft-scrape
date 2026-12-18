@@ -1,16 +1,24 @@
 # 2024-01-17
 
-119 articles · [January 2024](../README.md)
+146 articles · [January 2024](../README.md)
 
+- [Letter: Professional upskilling is challenge, not joblessness](1bc26d10-fb0b-4dae-9aeb-bb252b87b48c.md) · *ft*
+- [FT Crossword: Number 17,631](4eed0ba9-87b7-4e00-a723-f5d443d5a641.md) · *ft*
 - [Letter: A thought-provoking stat on our survival prospects](662eb3b1-7382-4766-a359-0ab4de84825a.md) · *ft*
+- [Sport and the city: a fitness guide to Hong Kong](ad4c03d9-ecc3-4828-a52d-22a6750ba437.md) · *ft*
 - [Letter: Rural politicians place too much value on Nimby vote](7c6bfe4d-7490-4a4e-a676-192db04e3b43.md) · *ft*
 - [Letter: Evid­ence that Covid affects life expect­ancy is unclear](bf812d17-86dd-445f-a4c1-00ea59687dd8.md) · *ft*
+- [Letter: Brexit boosterism seems at odds with other data](4ec71b3e-2113-4c3f-a47d-7fa639237156.md) · *ft*
+- [Letter: Legal case has lessons for publishers and Big Tech](2f6fd0e5-4ff8-425e-af54-1cfd5ae949e3.md) · *ft*
 - [London and other UK cities unprepared for effects of climate change](093e77d5-8301-4109-8739-00f822ab15e9.md) · *ft*
 - [UK warns of growing risk to global supply chains](3fa84e23-a63f-426b-9bb2-a7fd25bb8aef.md) · *ft*
+- [Letter: Whitehall needs informed dialogue, not new letterheads](c37928aa-a90e-4107-8e38-1e7e5707beb9.md) · *ft*
 - [China’s population decline accelerates as economy reaches low growth target](d9cf3643-566e-461f-a865-f9e215459cc7.md) · *ft*
+- [Disney criticises Nelson Peltz as it rejects activist board nominees](b70b4ae5-b22e-4962-aef5-404a004b4bb8.md) · *ft*
 - [Youth development initiative inspires new generation of Nigerians](5b0b9fa8-e99b-48dd-8ad9-4d35078f3387.md) · *ft*
 - [High-spending tourists turn to European neighbours after UK axes tax-free shopping](d645f184-dbbc-460f-aa66-8784a87c80fb.md) · *ft*
 - [Bubble fears siphon ETF flows away from Magnificent Seven](19cd9d7d-ffb9-47ee-bc5e-1313a643c709.md) · *markets* (equities)
+- [An IPO drought pushes investors to a murky marketplace](24ce42a3-5e20-49a2-a29a-f02a22c3fb63.md) · *ft*
 - [The uphill battle to beat Trump](28727870-8b1f-4bdb-91a5-44f809519233.md) · *ft*
 - [Spain’s amnesty for separatists sparks investor backlash](bcf55b6b-5531-4c2a-9df8-dea6b6f200a4.md) · *ft*
 - [In remembrance of Davos times past](4435eedb-af7a-4665-92ec-4c3dd231f764.md) · *ft*
@@ -18,6 +26,8 @@
 - [Latin America has its best chance for a generation](dfb43a51-009b-445c-ba47-b8caa25fc1da.md) · *ft*
 - [The risk of premature central bank celebrations on inflation](509fee87-3c4b-46c1-9765-c0e0a5e2b0da.md) · *markets*
 - [Letter from the editor: a testing year for democracy](19e1aea2-27c0-47e6-a278-5ae2ead6d5ea.md) · *ft*
+- [Wage growth slows in world’s major economies](98e8021c-5849-4367-887d-4050de1746c3.md) · *ft*
+- [American style and what it says about class](0cdb2dfb-94f8-48c5-b14d-da416363b09c.md) · *ft*
 - [Investors raise billions to buy discounted stakes in start-ups](72ef0c38-c2c1-44cd-89a4-18d2ee585a3f.md) · *equities*
 - [‘Making rich people look richer’ at Milan men’s fashion week](06a232ce-c300-452e-9a00-df00ae2fc87f.md) · *ft*
 - [Pepsi vs Carrefour: a battle inflamed by French retail rules](752e1aa1-6818-4402-aa8f-ed01ea9ad7eb.md) · *ft*
@@ -25,18 +35,21 @@
 - [What the west forgot about democracy](f5fc04dd-6885-4835-8d5a-b07a344d51ee.md) · *ft*
 - [Terence Blanchard and Kasi Lemmons on making movie – and music – magic](4e8f9926-57ff-484e-bc5c-0cba5fec9142.md) · *ft*
 - [US bitcoin ETFs pull in $871mn in first three days of trading](07ae8c61-4ba0-4364-b6be-2765f007a093.md) · *markets*
+- [Milei’s ‘all-or-nothing’ stance faces crunch time in Argentina’s congress](94fad567-d313-476e-af4f-edd10057e0a1.md) · *ft*
 - [Ola Electric heads for two-wheeler IPO in India’s first EV listing](59d54ef1-dc97-426e-9dfe-d296a717625a.md) · *technology*
 - [Bob Diamond’s mid-market adventure](5b5dbc49-edcd-4847-ae55-44f123233968.md) · *ft*
 - [How can I maximise my charity donation?](ff67ef3d-d7ef-4a11-a7fd-56ec7221449f.md) · *ft*
 - [A new galactic superstructure could undo science’s theory of the universe](128ea9a2-5544-4e3c-b23b-874d5a9190b0.md) · *ft*
 - [PwC drops some US diversity goals to meet changed legal landscape](20d1646d-2039-40de-abe1-f2270830b01f.md) · *ft*
 - [The Hindu temple central to Narendra Modi’s vision for India](de699b3e-1e47-4248-a036-ad744af0f0b1.md) · *ft*
+- [Ex-Rolls-Royce boss East joins carbon capture group as chair](97f4def2-1385-4304-9944-12e84ff63cf6.md) · *ft*
 - [Democracy under threat in the ‘year of elections’](e072949e-858c-4a10-ac00-cc6ba9a2ef45.md) · *ft*
 - [Transcript: The uphill battle to beat Trump](bbfe035c-902f-4198-a0ba-20bff203e4e4.md) · *ft*
 - [Transcript: An IPO drought pushes investors to a murky marketplace](2efa6658-7cbd-4770-98bc-51e6bc068f27.md) · *ft*
 - [Von der Leyen’s backers push for a rubber stamp on her second term](e704d0e6-3a92-4794-a155-6057d9a81173.md) · *ft*
 - [FTAV’s further reading](327bdd28-d1fc-4b2c-a280-d79e016d06fa.md) · *alphaville*
 - [Choose your inflation carefully](defacf22-21ef-421e-8e57-4419b380c75d.md) · *unhedged* (markets, equities)
+- [Day to night outfit — an Amy Hwang cartoon](b1a38062-c507-449c-8418-cadc2260f956.md) · *ft*
 - [UK inflation unexpectedly increased to 4% in December](42c4bece-abd9-4e02-a403-66f1a29647b4.md) · *ft*
 - [Murray Auchincloss: BP turns to the continuity candidate](7ecf525c-06d6-434a-a161-697398dcbbe7.md) · *markets*
 - [US rates still looking recession-ish](5d274aec-332b-4ed4-910a-87cd84fbb38e.md) · *alphaville*
@@ -53,6 +66,7 @@
 - [UK house prices fall at fastest pace in more than a decade](d4e9537f-a486-4b8a-bead-e51a4bc68921.md) · *ft*
 - [What’s next on John Kerry’s green agenda?](277686bb-5303-4629-a8a6-2122cb59ec04.md) · *gillian-tett*
 - [A Jeremy Lee dinner party menu — pheasant pie, anchovy crostini and a big pudding](caaa7b6f-8652-49fd-b5d8-bc40fedfe3e4.md) · *ft*
+- [Iran attacks jihadi group in Pakistan](5612db59-500a-49b0-9db2-eb7e1be2459d.md) · *ft*
 - [Saudi Aramco beefs up venture capital arm to diversify from oil](5e9e55a1-be8a-4c9d-ac29-c0d1de1b8da6.md) · *markets*
 - [Joe Biden’s invisible Palestinians](90fb3df1-521d-45e8-b130-2a7efc8611ff.md) · *ft*
 - [Atri Banerjee: ‘The great joy of theatre is, it’s the most political of art forms’](08d4441f-266b-41df-a67d-fda4b5adf04e.md) · *ft*
@@ -64,15 +78,18 @@
 - [How serious is the UK’s inflation setback?](1d7ef98b-c937-446d-b735-4076329d89ed.md) · *ft*
 - [Continuity need not mean stagnation for newest BP chief](156d2b8d-d676-4bd5-90ee-f6018d9f13a8.md) · *markets* (lex)
 - [Is deflation really China’s next big export?](ccb13d73-f875-43a8-89c7-9d4a611588cb.md) · *alphaville*
+- [The lengths Berlin renters will go to in order to find a home](83316182-2f25-4006-99e6-b567fd94e5fd.md) · *ft*
 - [Revolut calls on High Court to throw out lawsuit over account closure](8763fa89-4269-4286-91d1-678cb71cde12.md) · *technology*
 - [Immigrant stories make visually stunning theatre in Kin — review](0308b915-64ad-4370-a056-83e1b81d6379.md) · *ft*
 - [DeepMind approaches gold standard in complex maths in latest AI breakthrough](c4153a8e-8eeb-4000-b16e-fa09c828bd72.md) · *technology*
+- [Moody’s points to further pain after surge in corporate defaults](6550842b-1225-4cd2-96ef-dbc97ea60a9a.md) · *ft*
 - [An annotated BP share-price-to-bid-speculation chart](84a72d40-0b0b-49ce-b764-2c4c25b5127d.md) · *alphaville* (markets)
 - [Amazon expands US sports footprint with Diamond streaming deal](3fc0ae6f-8558-4378-8e1d-45ab99ed17a9.md) · *ft*
 - [How to master conflict at work](2ea371dd-45d8-485d-ae48-45f6623db5ea.md) · *ft*
 - [BlackRock is betting that governments will blink first on infrastructure](fb9bf87e-3587-43cc-9897-e8fa39c7b8d4.md) · *markets*
 - [Rwanda bill rebellion takes heavy toll on Rishi Sunak](e5ac577b-bf1d-4ef3-b17f-6c2091bf9437.md) · *ft*
 - [Hedge funds crash and burn in JetBlue/Spirit fiasco](2f897255-6bf0-4456-a4bf-47f116a968fa.md) · *lex*
+- [Wellness by Nathan Hill — a bewitching journey into America’s heartland](768f7b1c-dc84-4b69-b85d-bf9ecddfa5fc.md) · *ft*
 - [Samsung turns to artificial intelligence to revive stagnant smartphone market](7183be5a-dd2b-44bb-a544-f0f217f6e3a1.md) · *technology*
 - [China reveals a double dose of disappointing data](a8595b86-6273-4209-8eea-c283670e1318.md) · *ft*
 - [US Supreme Court reconsiders longstanding doctrine on agency power](1e619fb8-46bf-4dd8-b8fc-4b6121825ce7.md) · *markets*
@@ -81,9 +98,11 @@
 - [UK financial regulator to probe firms on sexual misconduct and bullying claims](51a1e0d0-de3c-48ed-8053-501bab56e480.md) · *markets*
 - [Workers at Welsh steel plant braced for widespread job losses](8886ae57-ab49-4edb-8e37-70eb9f6ff4e2.md) · *markets*
 - [There are far too many avoidable deaths in childbirth](35ce3cff-7579-4784-8af6-16ba7fd54d14.md) · *ft*
+- [US Treasury team set for Beijing talks on economic co-operation](a0b9145b-f82d-470e-b2a2-3d35b9ee9b05.md) · *ft*
 - [Apple Watch sales ban can resume, US appeals court rules](ba86db2c-3bb6-4427-aa98-5fac1b62deeb.md) · *technology*
 - [FirstFT: China steps up military exercises around Taiwan](36b6cf89-0b37-482d-9de1-0f269a01ed6b.md) · *ft*
 - [Don’t stop now on climate policy, scientists tell EU ahead of elections](dc39ae88-76e6-47a4-abf6-04278fed6eaf.md) · *ft*
+- [Correction: Neri Oxman](844bfe58-0165-4bf5-8138-fe3e0cbc5b06.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](09869201-127d-45c8-b41e-3d27931614a7.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](0feba942-8d8c-4d87-8358-190cc4d353c6.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](12492d1f-97f0-44a5-9e66-52245d940238.md) · *ft*
@@ -103,21 +122,29 @@
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](72c11ffd-0a3b-4ee7-9e54-9835e229aae5.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](77a18ee8-60aa-4d78-9f45-9764d42b6824.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](7e0e8b1d-c038-481d-a17d-aef0bfb115b0.md) · *ft*
+- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](8461984f-60c1-45b3-a6e6-5a091d822a5e.md) · *ft*
+- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](8c522018-5ded-4100-82c2-ae5a32b514f7.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](900cffff-df18-435a-8cd6-179bf2e08a72.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](92c369f2-ff34-493d-bc52-109d4111ea2e.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](96e61734-339b-43b3-a488-bff69254110c.md) · *ft*
+- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](9bbfb06b-f4b9-405e-a2cf-3d2837bea0cc.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](9c43a930-dcf7-4def-ae31-6d9e250c8434.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](9c8b08c9-dc4b-430b-aee8-2649e9fce3dd.md) · *ft*
+- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](9d9466c4-508a-4f4f-b9ba-ad67e5c93034.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](a1a254d5-559b-48f6-873b-ba0cd6276e56.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](a3062f44-aef9-4d00-bbd0-928ae9638a8a.md) · *ft*
+- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](a3981c62-3c14-48bf-a2a2-d5f6d1704b13.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](a95e144c-9d1d-4808-b113-536584b13597.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](ac2dca79-1b54-41f3-b0c7-b9f4708d86a3.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](afbf87fb-ee6f-4338-bf5d-8e31fff7d669.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](b8162738-3aae-43a5-a0c1-87b0ef03568a.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](bbf2c1e2-743c-4319-887e-a4919ca00421.md) · *ft*
+- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](bf8e49d9-591e-4c4b-9c41-2aaaa74dde04.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](cc7ad221-0c9a-4e8b-bae5-1fb5091b3eac.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](cd718885-374a-49aa-a185-c8685c847986.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](d8571c23-bc24-4ca0-a720-f36645b24366.md) · *ft*
+- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](da81fd24-f66a-4fd7-a879-d2e3e5d63579.md) · *ft*
+- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](e52ab69e-b0d3-4e7f-a5b9-4af77cfc863b.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](ea3142f0-6578-44c5-b294-e1c9dd753251.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](ec59fda7-db78-4bc9-9bc2-a42d2ed0a5da.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](ec740794-fad5-4328-ac2b-ef4f384e6cfb.md) · *ft*

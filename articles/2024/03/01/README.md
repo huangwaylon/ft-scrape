@@ -1,35 +1,84 @@
 # 2024-03-01
 
-31 articles · [March 2024](../README.md)
+80 articles · [March 2024](../README.md)
 
+- [FT Crossword: Number 17,669](45af44b7-0ee0-4263-ac1d-5938e1a35571.md) · *ft*
+- [Letter: Mondelez indifference on Russia is tin-eared](2c73b8f2-95c3-4e75-a46d-93316b4ab4bf.md) · *ft*
+- [Letter: A false dichotomy: trade unions versus productivity](4e4d9aca-736a-4c66-be34-c73ee2dd19e5.md) · *ft*
+- [England’s regional divides widening despite ‘levelling up’, study finds](ccf132b5-8a7b-426b-a7f3-3e1ee8b8f6f1.md) · *ft*
+- [Letter: Human resources is like a snake that eats its own tail](ee6fdc58-9d49-45b6-8ca6-c62f349482a5.md) · *ft*
 - [Letter: Where the European Investment Bank is on the defensive](860a6f9b-c821-45a5-b893-a6ec38d4d273.md) · *ft*
+- [Joe Biden and Donald Trump berate each other over border in rival Texas visits](b2865dac-1e0d-4ef4-ba42-2bbb41abd23f.md) · *ft*
+- [George Galloway wins divisive Rochdale by-election](5c0b4fdb-c93d-4182-9b6a-3d4ce930ae41.md) · *ft*
 - [ETF industry observers advise caution when adjusting portfolios](cf32dd2d-aa9b-4122-906c-e760cae6d25c.md) · *markets* (equities)
 - [Louise Trotter turns the page at French fashion house Carven](82e6f4d9-2b26-4465-a33c-4d6c9c3d4d8d.md) · *ft*
+- [A mid-life inheritance: handling a painful windfall](e58e3732-50c0-43b2-83b8-ddd4beb927c2.md) · *ft*
+- [World-first carbon border tax shows teething problems](92b56c0b-663e-4820-90b1-533f1f36f08b.md) · *ft*
 - [People aren’t going to the movies. Can Dune sequel change that?](d9046ed1-cdcf-445d-893b-e53c66e18238.md) · *technology*
+- [Zara returns to Ukraine following 2-year closure](197e3b4c-f5c3-4e9e-8caa-8b3818121176.md) · *ft*
 - [Beware the home removals scammers and cowboys](d88038f0-e090-4017-9f8d-909af1db34d8.md) · *ft*
+- [Giving away more than money: the donors ceding their decision-making](43990286-46b5-4839-a1df-026be817c215.md) · *ft*
+- [Merits and demerits of stock pundits](eee00b21-84d4-443d-ac82-13b22fadb7c0.md) · *ft*
 - [Poor Things co-production designer Shona Heath talks taste](ad1c9eed-a205-43e8-91c1-7ce44eabc122.md) · *ft*
+- [Cobalt market stung by record oversupply](e6f131c8-4945-45f9-84ad-18eec58df0d9.md) · *markets*
+- [Apple faces the most disruptive threat it has seen in the iPhone era](e5936e3d-49b6-4b3c-a5fb-27f3371c5934.md) · *technology*
+- [Smackdown vs raw honey: a sticky situation](c3c59e65-8f0a-4416-9dd4-fb0ff5ada59c.md) · *alphaville*
 - [Adam Posen: ‘We overlooked how resilient people are’](ef923a9b-a71a-4d26-b519-836b332b2ab3.md) · *unhedged*
+- [UK house prices post first annual increase in more than a year](dd1579f4-409d-4cba-bc61-4c9468158da4.md) · *ft*
+- [Australia threatens action against Meta after Facebook news payments axed](4ae8b51e-311b-4a6f-b569-107ca3650262.md) · *technology*
+- [Transcript: Culture chat — ‘The Taste of Things’, starring Juliette Binoche](11bd5a3d-80f9-464e-aebb-953886e9b477.md) · *ft*
+- [ITV sells stake in US streaming service to BBC Studios in £235mn deal](78cc56e0-f27d-441e-ab63-8f776effeed5.md) · *ft*
 - [For the Brandolini dynasty, beauty begins with their nonna](c8d09172-a067-438a-8681-2885864a19b8.md) · *ft*
+- [Elon Musk sues OpenAI and Sam Altman for breach of contract](6a4cfcd6-b39d-46bb-b40a-2ace23682996.md) · *technology*
 - [Eurozone inflation slows to 2.6% in February](25958fcd-14ed-4aa3-8931-5773871fcff8.md) · *ft*
+- [Thousands defy Kremlin to show up at Alexei Navalny’s funeral](9f46ccf7-792f-4f61-84f8-35bc6d0b9b34.md) · *ft*
 - [FTAV’s Friday charts quiz](eef58147-a4f0-4c56-9515-a3d9bee487c8.md) · *alphaville*
+- [Maurice and Maralyn — a quirky love story with the adrenaline kick of ‘Jaws’](2b12a673-c5c2-472b-9d8a-848a2408fec3.md) · *ft*
 - [Violence and data leaks mar start of Mexico presidential campaign](dda7946d-ca93-4924-92fc-b107df5b51b8.md) · *ft*
 - [Long-standing Swiss central bank chief Thomas Jordan resigns](f79ba4fc-1586-479c-bbe8-de045dcf3768.md) · *ft*
 - [M&S wins legal challenge against government over Oxford Street store](d91f34f8-50bb-47d4-a4bc-ffe1835b8e69.md) · *ft*
+- [Actor Ray Winstone: ‘My whole career is down to getting expelled’](40f2794c-cb00-4df5-b2a4-4b76ca82eb80.md) · *ft*
+- [FT Weekend Quiz: Queen of Carthage, ‘The Importance of Being Earnest’ and Sacré-Coeur](b6653dae-9248-44fe-afc4-c8ccde1dd2c0.md) · *ft*
+- [FT Weekend Magazine Crossword Number 680](21f1d7df-4ff7-4be3-905a-d077b92d8f13.md) · *ft*
 - [Why Tokyo’s record property prices are not just another real estate bubble](40ce3cdc-5bc3-486f-b9e9-700af1087a65.md) · *equities*
 - [Berlin and Paris join outcry over Israel’s role in Gaza aid convoy deaths](cff17860-86fa-416b-85b7-2861ea83249e.md) · *ft*
 - [Former Credit Suisse wealth head leaves UBS](1b643bbe-248e-4559-ae6c-e6bd17a19d94.md) · *ft*
 - [Bitcoin is back with one eye on record high](252d2318-1add-4284-ad7c-e0c3162d7a87.md) · *markets*
 - [Norway wealth fund sells Jardine stake over Indonesia gold mine worries](480ccd42-0641-4e3a-9d5a-8f9e03fe07b7.md) · *ft*
+- [Dimitris Papaioannou, Sadler’s Wells review — little dance but octopuses and nudity to spare](b2e43c0e-5110-472b-a508-3d83ba55daca.md) · *ft*
+- [Bryn Terfel’s Flying Dutchman is a character of tragic dimensions — review](1ee2bd56-815d-4ff7-bc02-b0f660270cd6.md) · *ft*
+- [Red Bull turmoil is ‘damaging’ F1, says boss of governing body](53efb813-affc-4ccc-8c33-b1ffdc08b496.md) · *ft*
+- [Why bitcoin’s price could still tumble](434cde20-820c-4001-83d0-c7ea802cc45c.md) · *markets* (lex)
+- [Carbon markets: not for the faint-hearted](b2ac25f4-1366-4904-9366-81d9c5b06d4b.md) · *markets*
+- [Let’s not overdo the McConnell farewell](a9ce40f3-ef8a-43de-a41b-78ae633e9e23.md) · *ft*
 - [Wirecard fugitive Jan Marsalek recruited by Russian intelligence in 2014, says report](f15610a0-e94d-4672-bc73-f2e5e364f2d1.md) · *ft*
+- [Blackstone’s property fund meets redemptions for first time in over a year](4085981c-07d9-4d41-84cb-7d559fafb55e.md) · *markets*
+- [Could Altice USA’s change-of-control covenants stop a deal?](b24b076e-eee8-4741-9ccb-d8f3cc5fbb2f.md) · *alphaville* (markets)
+- [The JPMorgan banker tasked with reviving Citi’s investment bank](ac417654-5672-4aaf-bd72-33bd5fe65bcd.md) · *ft*
+- [The Lex Newsletter: Taking stock in UK audit](caa4a837-6ace-4555-ad14-5cb613c14ec8.md) · *lex*
 - [Labour’s worst nightmare?](fcd4881e-c30e-4fc1-87ac-b3d308055d6b.md) · *ft*
+- [Bring your dinner to boiling point](8a67a183-5344-449f-9285-7e49fe487c08.md) · *ft*
 - [Famine was stalking Gaza — then an aid convoy turned to deadly chaos](0cdf345a-0966-4be0-9d90-17ca38aa512f.md) · *ft*
+- [It’s not too late to reverse America’s political decay](2b204c19-4050-4316-852c-9b0dbfdf23a1.md) · *ft*
+- [Investors’ Chronicle: Kitwave, Aston Martin Lagonda, Taylor Wimpey](c6366579-582e-4dbb-bae1-6eec018383d4.md) · *ft*
 - [Directors’ Deals: BT’s new chief builds stake](6dc91334-f696-4f1d-8069-28af7011a8bd.md) · *ft*
+- [Ben and Imo review — Mark Ravenhill’s play brings together two musical geniuses](a1f75a62-2542-4753-b10e-684233f24c0f.md) · *ft*
+- [Rishi Sunak could use Budget to call snap May UK election, warns Labour](21bf5bcb-ab23-43b7-ba10-1501e414543c.md) · *ft*
+- [Why the cost of chocolate will keep rising](4ea3116d-6a55-4d14-8a47-8988209dc1e5.md) · *markets*
 - [Sunak takes aim at extremism ‘at home trying to tear us apart’](e90f4b74-58ab-4f4d-935a-06d578b4e39c.md) · *ft*
 - [Here’s your chance to not buy a painting](c6ca10ee-72cc-4f2d-8a89-09167f79b83d.md) · *alphaville*
+- [Letter: Some coded humour in the fashion spread, surely?](0377e3d1-8451-4e16-941f-cb9aca602052.md) · *ft*
+- [Letter: Exemplary ruthlessness was the making of a poet](e3c3bf71-9ffa-443a-9b63-e1b86f876cf8.md) · *ft*
+- [Letter: Biscoff — another regrettable Belgian product rebrand](b2f03a75-8d3c-45d9-a162-9e6e30473226.md) · *ft*
+- [Letter: Misleading claims get a Brummie’s blood boiling](49da6aeb-ad2e-48fe-9dcf-ca1d683a441a.md) · *ft*
+- [Letter: Labour’s divisive red meat policy on private schools](65e53066-d6f7-41df-a43f-c154d89e8672.md) · *ft*
+- [Letter: Ineos boss may find Premier League success elusive](75cd02f5-7efb-4af8-8791-e49d5f9d06aa.md) · *ft*
 - [Correction: Jeff Greene](f85e8b34-8763-4d48-9646-15b5a3776cb9.md) · *ft*
 - [Stephen Schwarzman given honorary British knighthood](882aee55-a7c7-4aca-9446-b9738eb52b4e.md) · *ft*
 - [Is it right to publish Gabriel García Márquez’s last novel?](bc9051c2-6c46-4db2-940c-e89555341b53.md) · *ft*
 - [Help, I’m addicted to wealth porn](1869e1e6-89b7-4edc-9362-9ff59dfc3d7d.md) · *ft*
 - [Climbing can tell us much about stock market peaks](55409548-ff25-46f2-b72c-78384bd8501b.md) · *equities*
 - [WTO agrees to extend ecommerce tariff exemption for 2 more years](72ddf2e7-f467-473d-8ec2-07f09a7862d9.md) · *ft*
+- [Reddit targets valuation as high as $6.5bn in IPO](76eb0e7f-92a7-4d0c-b425-ac2c4ab26e6f.md) · *markets* (technology)
+- [Transcript: Labour’s worst nightmare?](d833a803-797f-4b35-8ed6-739d69f220d2.md) · *ft*
 - [Sustainable and UK funds fare badly in rankings](ce94d042-1a11-42a3-b58a-38376b2aa735.md) · *markets* (equities)

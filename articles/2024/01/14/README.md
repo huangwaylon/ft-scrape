@@ -1,27 +1,38 @@
 # 2024-01-14
 
-53 articles · [January 2024](../README.md)
+71 articles · [January 2024](../README.md)
 
+- [The City grandees who let the Post Office fight to the bitter end](43b6006e-cf0c-4333-a78f-cd0837b71067.md) · *ft*
+- [Short cuts: Paris hikes its tourist tax and BA returns to Stansted](b8ef3c23-be8b-4e99-a916-1d0e0b65ff34.md) · *ft*
 - [Five blissful European hotel spas](263b0305-7b8b-4cf0-a0de-6160ef53f2a6.md) · *ft*
 - [Chinese carmaker BYD held talks with lithium producer in Brazil](3c55d69b-6932-4255-ad79-daeced372129.md) · *markets*
 - [Reinsurers pull back from Israel and Middle East risks](2e7f89af-a3bb-46e6-b083-17f2199b632f.md) · *ft*
 - [Competent jerks have a shelf life in the office](812878c5-1fc0-4510-adb7-1d837bdc2e97.md) · *ft*
 - [Missiles from Iran and North Korea boost Russia’s onslaught on Ukraine](1d1eb1dd-4fa0-4693-9512-23a219de5d77.md) · *ft*
+- [SoftBank’s Masayoshi Son piles debt on to Silicon Valley mansion](1ea9c819-3019-47f6-b768-c92a0d06ecdf.md) · *technology*
 - [Enterprise Ireland hunts for hidden unicorns](92285ac7-7956-403c-a45f-23915cd14f70.md) · *ft*
 - [German insolvencies set to rise as Covid aid ends and economy stagnates](b81fff40-eee3-481c-9cde-f39282070c0e.md) · *ft*
 - [A grand bargain on the next EU budget is possible](e5b86c66-bc4f-4ea1-a02c-ccfd69488909.md) · *ft*
 - [US election 2024: can any Republican hope to defeat Donald Trump?](30e759e8-e2c9-41ff-a9ba-0ff401a04107.md) · *ft*
+- [Turkey tightens internet censorship ahead of elections](c042a067-3cb2-48fe-90f8-e61ee6824b5e.md) · *technology*
+- [Guatemala’s new president to take office against the odds](9cb507a8-d6c6-4ea9-8557-7d2907f99107.md) · *ft*
 - [Private equity has to make returns the hard way, says Goldman Sachs executive](508534b8-830a-496c-aef8-73ad07e5d654.md) · *markets*
 - [Electric vehicle charging crisis is overdone](70449749-c54f-4a37-8033-efd567d868e6.md) · *lex*
 - [What Taiwanese voters’ defiance means for China](9cc5924a-883c-4b7c-87be-ca7f3e0b7420.md) · *ft*
 - [US delegation heads to Taiwan after voters defy China](1c56b7a8-16f5-4339-8381-206de5b25670.md) · *ft*
 - [Netanyahu says ‘nobody’ will stop Israel including Hague court](77aaf251-df7d-44f8-bf4f-96acff64b6dd.md) · *ft*
 - [Immigration crackdowns are good politics but bad economics](c975fc2c-e6b9-402d-baa6-d87f036fc1d3.md) · *ft*
+- [Biden, Attal, Pitt the Younger — what is the right age for a politician?](0a67b5ea-b4e6-4a95-9fe8-e8ca64e92ac7.md) · *ft*
+- [McKinsey’s revenue from prime US government contracts falls to 9-year low](d17b114c-fdbe-433f-902e-5043ec51cb5a.md) · *ft*
 - [How Adebayo Ogunlesi’s contrarian bet led to $12.5bn BlackRock tie-up](d1c65335-8e9a-44a0-b122-220a18dcc937.md) · *ft*
 - [Atlanta Fed boss warns US progress on inflation is likely to slow](e49e06a8-d087-4beb-98b1-9b774c09f50a.md) · *ft*
 - [How fast is China’s economy growing?](ae01e589-4a0e-4d17-9c88-cce10c253caa.md) · *ft*
+- [Five migrants die in icy waters as English Channel crossings resume](c5d2d43e-d6f4-4efe-96fd-49dcd0b5041d.md) · *ft*
+- [Labour’s John Hutton to chair new PFI liaison body](bf347370-315b-49f0-abc7-087d2d7c4746.md) · *ft*
 - [The delicate geopolitical balance around Taiwan](38f7e857-0b5f-44cb-9300-d1052554fc1c.md) · *ft-view*
+- [Police and army free staff taken hostage at Ecuador’s prisons](f8cdcb97-310c-48a1-8282-9733b4a33c91.md) · *ft*
 - [UK officials tried to block Fujitsu from government contracts in 2010s](0b5c9a75-72e7-45bc-a202-7172d35e9f54.md) · *ft*
+- [Internal review backs Business Insider reporting of Oxman plagiarism claims](9bc0cfac-d59d-414f-aaf8-743f6d7b7c7a.md) · *ft*
 - [Banks say US consumers in good shape but poll shows Biden gets no credit](532749bd-286b-4de2-97dd-cf5292b205e5.md) · *ft*
 - [Ukraine promotes peace plan at Davos meeting for 83 countries](f18aa35d-6f07-4274-9f46-8583c9d6e82a.md) · *ft*
 - [Victims are getting lost in the justice system — IDs could help](de4dd120-1c67-4f58-9ab9-deecded78b29.md) · *technology*
@@ -31,8 +42,10 @@
 - [FirstFT: Iowa caucuses in the cold](f49de3e3-a798-4bc1-9f7d-b98e039e3bf1.md) · *ft*
 - [Economics class: Barclays and Santander announce cuts to UK mortgage rates](0c843ab7-f825-418b-b5d1-e85f0ac13682.md) · *ft*
 - [Politics class. US election 2024: who are the Republican presidential candidates?](585f1f40-c53b-4be7-9715-f59b17bc0bfc.md) · *ft*
+- [Psychology class: Behold the Ozempic effect on business](561d401f-cdcd-4f56-9b89-17fc78f9b6fb.md) · *ft*
 - [Economics class: Chile](96fe32d0-ac95-4812-b84c-cac7d1dcfdfd.md) · *ft*
 - [Geography class: UK life expectancy falls to 2010 levels](8e6f6df1-2d4d-4c0a-8d6b-38d34ae281dc.md) · *ft*
+- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](00d51d52-39d7-47d9-b415-6a248ca01f98.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](05119e00-472a-4f6a-9d6a-d567c6a49443.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](0dcac7b7-eaa2-46f7-b6a7-aeee600838ad.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](1c99b8d1-b9ca-4900-a963-3c161d5c0543.md) · *ft*
@@ -40,12 +53,16 @@
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](1f26cdc9-3da2-4fcf-bf00-c508d22df9ae.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](374af3b7-ca95-45b5-b94a-f8dbba0f69f8.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](378451cb-d9bd-44c3-8ba2-c252cff82b76.md) · *ft*
+- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](3c6f6ad4-c17a-4760-a25a-5b4aec81e7cb.md) · *ft*
+- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](4984a707-0c22-4e1c-8485-07d8643d5539.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](4dfab1e3-af9e-4c02-9be8-929e6ca01a01.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](4eb9e129-c607-4018-8e8a-d3afb8aac0e2.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](51412b5c-c8af-4b24-baaa-87b8292e2ef9.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](5c6fc5b1-bf8a-42e3-bff8-16a23ff40237.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](609290f2-cf7c-4cce-ac88-c37b289f4267.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](679478ff-cecb-4555-ad77-f4326dc6ec00.md) · *ft*
+- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](6834a018-4df1-4cca-be25-05f594d4ecff.md) · *ft*
+- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](7f04864a-f5b3-48bd-93a1-e075370075e7.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](a55436ee-fec0-45d3-b831-3fa6e354c60b.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](a69a042a-9f92-4121-9a80-d2be62dde2a0.md) · *equities*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](a9ca5b47-033f-4495-9703-04d9d4f237c3.md) · *ft*
@@ -54,4 +71,5 @@
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](bf7b3151-846a-46f1-92d2-57e80c186b30.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](d822ab80-f4e3-4ee8-923b-99c706678096.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](ecc501a9-7dbb-49bf-bb98-7e8cf0093aee.md) · *ft*
+- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](f1b4608d-7e82-4ec1-9e15-21a7212cecc7.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](fa260442-dafc-4b5b-b21f-20d5204befe4.md) · *ft*

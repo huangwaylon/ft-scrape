@@ -1,11 +1,13 @@
 # 2024-01-18
 
-114 articles · [January 2024](../README.md)
+148 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,632](1dde92f2-4aab-48aa-9c60-03a8265fff22.md) · *ft*
 - [Letter: US may rule the waves, but who’s really bene­fit­ing?](a9c21d41-920f-49ea-a95b-02c49b0a8983.md) · *ft*
 - [Tory rebels seek to block international law to push through Rwanda scheme](785a0474-c7ca-4666-bc2f-4383192e62e6.md) · *ft*
 - [Letter: Post Office scandal exposes board structure limitations](ba1469e4-b61f-49a9-aaaa-ee9e6e8df076.md) · *ft*
+- [Letter: What economics needs is more diversity of ideas](2a5d6a41-e5c3-428c-bc09-1f9fb5aef1ee.md) · *ft*
+- [Letter: Shipping lives with arcane world of geopolitics](c649b5c6-952c-489b-b5d3-cfccf4847599.md) · *ft*
 - [Sheryl Sandberg to leave Meta’s board of directors](270225f0-edb1-481f-ac31-696bfcdb1114.md) · *technology*
 - [Will China let Japan forget its 1980s bubble?](f9b2d14f-b352-4b4c-99a6-812a3a37bdf6.md) · *markets* (equities)
 - [India’s brewing coffee battle pits Starbucks against Pret for share of growing market](a8acb67b-34aa-49eb-a310-2af0c2b3b52f.md) · *ft*
@@ -16,19 +18,31 @@
 - [Putin’s nemesis in the west](5edd7f93-d376-45ea-94f9-324fdf6903ca.md) · *ft*
 - [Bond giant Pimco says Turkey on track for investment grade rating](d8ff8504-9493-4977-a5bf-06f067630c02.md) · *markets*
 - [Zara billionaire grabs chance to buy up discounted real estate](ac7e5b0e-bde3-4d1b-8cd2-d89918e4c4b8.md) · *ft*
+- [Fractious German coalition lurches from crisis to crisis](2ca79669-b7f2-4067-a4bf-0d85e74dde98.md) · *ft*
+- [The latest AI gadget frenzy wants to do away with phones](bd36da71-c4cf-4ad1-a511-13abacbd93fd.md) · *lex* (technology)
+- [US lawmakers set for Taipei visits in show of support for Taiwan](291c6a85-2b63-401a-8eff-feffffe837d2.md) · *ft*
+- [Boeing’s financial targets must ‘take a back seat’ in focus on safety, says big customer](0fb3db38-8bd7-4167-a8ed-3d98df87acdc.md) · *ft*
 - [Firms pitch inverse cryptocurrency funds after SEC’s bitcoin ETF approval](06a64bd6-a893-4783-8827-9743722684b6.md) · *markets*
 - [IMF warns central banks against fuelling market hopes of rapid rate cuts](356c25de-f691-4c47-ada5-0ee996ad7776.md) · *ft*
 - [Expulsion from Pakistan makes Afghan refugees a political football once more](f382c168-ae25-4300-91fd-ef744a58522e.md) · *ft*
 - [Transcript: Putin’s nemesis in the west](12b6c460-c189-4bca-9544-f57eee65b629.md) · *ft*
 - [Go East: Singapore in the spotlight](e1680168-7638-46d4-ae8c-f0dab97e5e9a.md) · *ft*
+- [Hold the line — the reality of HMRC’s self-assessment helpline](ca5716f5-a449-4561-b1d6-d5b9e4dd441d.md) · *ft*
+- [Morgan Stanley market cap premium shrinks against rival Goldman Sachs](2336b9cf-a9b1-459a-87cc-46209c5dcb42.md) · *ft*
 - [The world cannot depend on the US to keep trade peace](c5c39ef1-f706-4ea5-bdbd-dbf880589e8d.md) · *ft*
 - [Rome moves to take control of ailing steel plant from ArcelorMittal](2f1fc302-4be3-491a-9544-86ef518f55e1.md) · *markets*
+- [The ballad of Lars and Bruno](ba70c927-ff16-4977-942f-897cfd1349af.md) · *ft*
+- [My Heavenly Favourite — inside the mind of a monster](7960719e-022c-4c5c-9057-770ab185c3a8.md) · *ft*
 - [Incense, but make it modern](606945bb-a61a-49d3-935e-7651a8c637f1.md) · *ft*
+- [Vanguard has no plans to join spot bitcoin ETF fray](a45fdbf1-2c7c-4a17-b781-d7d3052cab38.md) · *markets*
 - [Prince of Persia: The Lost Crown review — platform franchise returns with a remix of past and present](43c37018-dc70-4b9b-85b5-f4642117e84a.md) · *ft*
+- [Basel chair backs stringent US proposals on bank capital](dafc7d80-b052-40f2-b1a5-54f103608a48.md) · *markets*
 - [Streaming model for music set for a streamlining](78a7b1b8-20ae-4800-8a08-af2b5fc35d7b.md) · *technology*
 - [Billionaire Nikki Haley donor says further support depends on New Hampshire vote](4c474184-3806-4d7c-8c46-6090901c5253.md) · *ft*
 - [Bobby Jain’s hedge fund launch falls short of $8bn-$10bn target](6762785a-202f-4e2e-acae-1a5e44a6fd06.md) · *markets*
 - [Fraud rocks global recycling and metals industry](9d8f3d01-d447-42bd-8ba0-4e6c91501849.md) · *ft*
+- [Can Tokyo’s rental market be made friendlier to foreigners?](e6647f1b-482c-486a-a9a2-fe2a881cf35e.md) · *ft*
+- [The biggest hedge fund launch ever falls short](0e503e4c-970f-4e08-a28f-ac63821cdf05.md) · *ft*
 - [Ukrainian media targeted by pro-Zelenskyy ‘info army’](ab63a4d1-8a30-44c3-990a-02abe4884238.md) · *ft*
 - [China is not out of the woods yet](9b534965-cbfb-442b-b763-6a52c53a56a6.md) · *ft*
 - [Why Europe’s socialists fear austerity will only help the far right](81409b21-2789-4e05-be79-026251c660fe.md) · *ft*
@@ -50,12 +64,14 @@
 - [What the Watches of Switzerland warning says about Rolex demand](0fc667c3-719a-4b5b-b1c3-b07d45fa804f.md) · *alphaville*
 - [Arab nations develop plan to end Israel-Hamas war and create Palestinian state](11890426-0250-4a3c-ba48-d8523924eb9c.md) · *ft*
 - [Introducing the Sunak survivability statistic](b5f09c36-52af-4c22-9142-ffb175084fdb.md) · *ft*
+- [Jay Chou is a megastar in Asia and fills arenas in Europe — so who is he?](cf432446-538b-4554-9836-1a869ecc48ad.md) · *ft*
 - [How Biden’s climate law spurred a tax credit revolution](636232e0-91c3-480f-9abb-3b68edfab1d2.md) · *ft*
 - [Teddy Boys by Max Décharné — brutality and Brylcreem](63a9dfd2-b15d-48a8-b63a-a1e0443e1829.md) · *ft*
 - [IEA signals ‘substantial surplus’ of oil this year as demand growth slows](072dba5a-f553-4ffe-8c92-def8f92fe826.md) · *markets*
 - [Public BDCs fight against the private tide](9fa4f4ad-07bd-4178-aa3f-ab97539327bb.md) · *alphaville*
 - [The Holdovers film review — Paul Giamatti lights up a 1970s-set winter warmer](ca1c19d1-a3fc-47ed-ae75-edc0e214e4ff.md) · *ft*
 - [Martin Wolf: the world economy’s story remains one of integration](e167eca5-e1e7-4927-abb5-d87dfb699cf3.md) · *martin-wolf*
+- [BlackRock stresses financial strength over ESG in company calls](b7c04084-68ee-4512-833b-0bba4f608a36.md) · *markets*
 - [Artist Su Hui-Yu at Singapore Art Week: ‘I started to realise that the body is political’](44e8ba27-77b6-4f1d-b439-2fc26b3134a8.md) · *ft*
 - [China’s BYD to build electric vehicle plant in Indonesia](219eaeba-4eb2-4041-ac4c-725b6eab9fdb.md) · *ft*
 - [UK’s environmental ambitions ‘largely off track’, says watchdog](5b55686a-86ea-4008-8ae4-7386af832ae3.md) · *ft*
@@ -70,10 +86,12 @@
 - [Thousands strike in Northern Ireland as anger grows over Stormont paralysis](19a4f1c5-73af-4058-b96c-eaca5a7d92b0.md) · *ft*
 - [Mean Girls film review — musical numbers zing in song-and-dance reboot](0a1c8cb7-c64f-462a-80bc-cb5918eb8c82.md) · *ft*
 - [The End We Start From film review — smart eco-thriller has mainstream oomph](f674cc16-27cf-4b61-93fd-ca3bb402b5e5.md) · *ft*
+- [Werner Herzog: Radical Dreamer film review — demystifying study of a strange and varied career](465eda8b-5b4c-42e4-9e56-297f76e0fc8c.md) · *ft*
 - [FirstFT quiz: the week in news](c909e453-ec59-4c5c-b392-41dbe757b106.md) · *ft*
 - [UK train drivers plan new industrial action over use of anti-strike law](42df5ad6-8efc-4e55-94d0-bdb25f9a44b3.md) · *ft*
 - [Jeremy Hunt summons UK banks to discuss poor valuations](b35e0516-765b-4c7c-a72b-f4cef9f7dea2.md) · *markets* (equities)
 - [Top Polish court rules Donald Tusk’s media overhaul is unconstitutional](90a9a1f1-6ad8-45bd-ad0d-77a6f2c3108d.md) · *ft*
+- [BP hopes ‘safe pair of hands’ chief can help oil major catch up with rivals](ae01882d-f727-4744-86a4-456dc61e64ae.md) · *markets*
 - [ECB concerned market bets on rate cuts risk derailing disinflation](7324688d-606f-41cc-b2e3-5b2db92fd56a.md) · *ft*
 - [For all our fear of AI dystopia, it may help to level up society](8f7b9b52-9243-4c34-af80-223522273ab4.md) · *gillian-tett* (technology)
 - [If spot bitcoin ETFs are so great, why’s the bitcoin price down?](add2ad9f-f3b5-42b4-98e7-13b556b4aeb9.md) · *alphaville* (markets)
@@ -81,15 +99,20 @@
 - [EU lawmakers agree deal to curb diesel truck pollution](fc41a17d-322b-4162-9537-d47350ba3db6.md) · *ft*
 - [German car parts suppliers plan job cuts amid costly EV transition](ceefa6bb-a7db-4f36-ae1e-04a5c4f6cb09.md) · *ft*
 - [Rishi Sunak vows ‘more to come’ on pre-election tax cuts](6b165677-a991-4f0b-8dea-018cc1a35379.md) · *ft*
+- [Tata Steel to lay off 2,800 workers in major UK restructuring](99cedcf7-94b8-44d3-b9d5-e0700f719bd8.md) · *markets*
 - [UK prepares to extend subsidy for Drax biomass power station](f0f28bf9-22c7-4a97-8e99-5f1a81ba6713.md) · *ft*
 - [This Japanese buyer is paying up to find a US home for growth](9dca1eac-ee9a-4f19-87d0-9f3540054af1.md) · *lex*
 - [The world’s cities are not ready for climate change](ddcb224f-2f1e-45ad-8fac-159d9c951074.md) · *ft-view*
 - [Blood protein changes offer clue to solving long Covid riddle](e6d476cb-4b60-4265-8c38-a9a2192ef181.md) · *ft*
 - [US Congress passes spending bill to avert government shutdown](924912fc-2491-4288-8fea-f7f5bdb2888b.md) · *ft*
+- [German union pay demand of 21% raises inflation fears](9e8a9f5d-7c62-4c01-a210-4e0321d021a1.md) · *ft*
 - [Passive eclipses active in US fund market as assets swell to $13.3tn](faf74f66-c4d6-45aa-bb30-0e73d523c547.md) · *markets* (equities)
+- [Is America overpriced?](34d35c40-6e5d-4c09-a996-5cc12632276f.md) · *ft*
 - [Transcript: Is America overpriced?](5ad23170-1610-4931-a70d-b7e8f6b095fd.md) · *ft*
+- [FirstFT: Davos dealmakers predict sharp rise in takeover activity](e7089b5d-b33a-4e14-95a5-ecb2e141b8eb.md) · *ft*
 - [Endeavour to strip former CEO of remuneration worth $29.1mn](08d73637-1b94-4735-83a2-e977a42c646c.md) · *ft*
 - [JPMorgan paid chief Jamie Dimon $36mn in 2023](3648e5e2-b114-4687-99f6-38e1f40072f6.md) · *ft*
+- [UK faces post-Brexit border disruption at end of January, Labour says](3188a79b-9252-4ad3-99c8-21b24d6ba654.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](045ca77f-ed4f-476b-9208-183fc411615a.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](28166f60-bd61-476f-a8a6-04f6f4dfc551.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](2b05ed23-cdfd-4f4a-86bd-d51ef4f2a23b.md) · *ft*
@@ -99,20 +122,31 @@
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](47bdb1f3-bbe9-4ac5-bf8f-db50c57788be.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](56e49d0b-f563-412a-8a05-7dd18b187ed6.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](634b4c58-1c5a-42fb-ae2f-3aae2a639c2e.md) · *ft*
+- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](66d6d803-f2b3-4819-b7fa-a75cd52ee0e7.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](77d89ccd-9049-48b0-94ac-d525d92ba57d.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](7f091959-6150-462c-97cf-80352b04e4ea.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](81198451-d020-452d-a904-b97d3ced4896.md) · *ft*
+- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](81feffb8-1e83-4698-91cb-2a73d7ac868b.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](8545206f-8bbd-4b61-9438-58bed1b277f9.md) · *ft*
+- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](858ad957-8b53-4a9a-8f70-a3cc98368b19.md) · *ft*
+- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](8802a985-0924-48e9-a41f-bda2f1655ff3.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](8bc191a5-f826-4f24-92d7-067eb2937fd7.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](8c2b4665-4471-4b03-8dcb-9ab7666d1404.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](968a1a52-0663-473d-a3fb-c465bbdf0112.md) · *ft*
+- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](a10cac78-9099-41c5-a97f-83eaabad0ae7.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](a454b829-870e-4bf8-ab82-e5851348c808.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](a677983c-9948-42b1-b8a1-a26cc12d8807.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](a8095330-52e5-4c62-a441-7d33200a3a0b.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](ab690766-cfdb-4849-8fcd-bba7cb36bf25.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](ad6e8408-91ce-4163-bd4e-b834246cf5f3.md) · *ft*
+- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](b2e30123-6189-49d2-8cb2-425733bfee96.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](c90af7f8-ee5e-461e-a952-257742ab4ebd.md) · *ft*
+- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](ca32c835-8961-44bc-a8fa-960c232e53fd.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](d0404f72-fa78-4675-bc25-d192ab379227.md) · *ft*
+- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](d8d6f591-ba4a-4824-94da-d6f276691d0c.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](dac99822-7a83-4903-b2d4-24d594cab1d0.md) · *ft*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](db96eadd-45df-4467-81f3-49f47fe3dfc9.md) · *equities*
 - [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](de9642be-bebe-4ac4-b7eb-2932cee2fe42.md) · *ft*
+- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](f4954473-aa57-430f-ac41-0183f5d1a68d.md) · *ft*
+- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](f6816f59-8d65-4d88-8466-509f8c5f0cb8.md) · *ft*
+- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](f8e6cee4-1f1c-4e76-8f7c-5a3da8ebe52c.md) · *ft*

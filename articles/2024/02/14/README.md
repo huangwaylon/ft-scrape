@@ -1,16 +1,20 @@
 # 2024-02-14
 
-83 articles · [February 2024](../README.md)
+110 articles · [February 2024](../README.md)
 
 - [Letter: How much more can Rus­sian civil soci­ety take?](a5714b28-0ab5-444c-a6f5-f401806a8861.md) · *ft*
 - [Letter: Don’t ask Ukraine to give up ‘civil­isa­tional think­ing’](3b719a43-5fb5-4c7b-8598-61c62c0e869b.md) · *ft*
 - [Letter: Higher tax tackles investor ‘dry powder’ and inequal­ity](ff573ea2-2143-44ae-b20f-dc914015062c.md) · *ft*
 - [FT Crossword: Number 17,655](b43cca97-20cb-49a0-b8ba-f32e3b39721f.md) · *ft*
+- [Letter: When FT risks wad­ing into edit­or­ial quick­sand](793aafea-43f3-44f0-9f63-081742ae2b0e.md) · *ft*
 - [Letter: Urb­an­isa­tion — part of the solu­tion, not the prob­lem](dce8a945-e816-41b5-a179-65c3e1a19b43.md) · *ft*
+- [Letter: Being pro-busi­ness should not be a polit­ical han­di­cap](26a1216b-cb36-4187-8414-18a89a410614.md) · *ft*
 - [Letter: Media and poli­cy­makers must up their game on private equity](de49267a-6a1d-4d9d-a5b6-c92e6af07638.md) · *ft*
 - [Lyft shares go on wild ride after earnings release error](e3d640bc-b8ed-4efa-8318-3f4110e7193a.md) · *technology*
+- [Toyota Industries investor blames group’s ‘broken culture’ for data scandals](0ac4fe56-0343-482a-90bd-e8b74024adf2.md) · *ft*
 - [India opposition alliance fractures as support for Narendra Modi soars](890aec31-fa87-405c-a5d4-d9f10687dac8.md) · *ft*
 - [Business books: what to read this month](3dd23af8-d926-4a0c-b755-f9c525009d7c.md) · *ft*
+- [Michael Gove’s push to convert shops risks surge of poor quality homes, experts say](81e8cccc-80bb-488c-8b22-6747abd69681.md) · *ft*
 - [Alibaba gives way to China ecommerce rivals on Jack Ma Boulevard](45c43257-243c-4313-909f-ac9db0dd7f84.md) · *technology*
 - [Democrats recapture US House seat vacated by George Santos](454627ca-bfe1-41d1-b907-216fefdea33c.md) · *ft*
 - [Transcript: The Retreat — Episode 4, Another death](0e4a50d4-c52c-49b1-a70c-40ace4f51bd3.md) · *ft*
@@ -26,24 +30,32 @@
 - [Why desperately needed aid is failing to reach the people of Gaza](d7bbd8c3-6c44-4687-a93e-48969d37373d.md) · *ft*
 - [Permian Basin deal wave heralds new phase in shale oil revolution](6ab6cdba-7f56-4803-a4f7-d30fc5b322cc.md) · *markets*
 - [Epicurean escapes: Alain Ducasse and Daniel Humm’s transatlantic adventure](99faf65a-505d-4576-b57f-d590bded2c76.md) · *ft*
+- [How to do climate policy in the age of the green backlash](2819b9f3-bec0-4537-b3e5-d28fcfb080f5.md) · *ft*
+- [Venezuela troop build-up breaches international law, warns Guyana](293236b9-8ba1-4c61-9c12-83a3fa8baaf5.md) · *markets*
+- [Europe’s most famed private equity dealmaker steps down](2c46416b-db95-4c82-b4e9-145aed350672.md) · *ft*
 - [AI hype has echoes of the telecoms boom and bust](dc47c5f3-9bd4-4da0-a5cb-c795efd14c9c.md) · *technology*
 - [The Retreat: Another Death](b90ef7dc-d078-4e64-a9e0-63d8457bac09.md) · *ft*
 - [Transcript: Why Elon Musk is breaking up with Delaware](818a35fb-3965-4501-934a-dc22cb717a4f.md) · *ft*
 - [Why more defence spending protects Europe from Russia — and Trump](0b3cebba-0f90-4d2b-996a-d4ea5b22b377.md) · *ft*
+- [Why Jane Street wins and keeps winning over and over again](c14f93dd-cdc1-4bb5-9cb0-4b8da60e0e4a.md) · *alphaville* (markets)
 - [FTAV’s further reading](deeae80c-a320-45b2-8bd2-0270a02333ae.md) · *alphaville*
 - [Everyone calm down about CPI](3833798a-ceb1-4ffc-a669-bd4eccacc482.md) · *unhedged* (markets)
 - [UK inflation holds steady at 4%](e7d96712-8b72-44f7-9854-7a8775acf599.md) · *ft*
 - [Heineken says high prices have cut sales](b10cb8f4-6da5-418d-93da-76605521a474.md) · *ft*
 - [‘Clash of Clans’ maker to ‘take more risks’ in search of billion-dollar hit](b1b28655-2a9f-4bda-b00d-4d61d856b1e2.md) · *technology*
+- [No speedy solution for UK’s choked-up rail line](566c1b01-0b74-4400-8fe9-3ecb8d1aac68.md) · *ft*
 - [The New Look TV review — the rise of Christian Dior and the fall of Coco Chanel](1d183dc7-5c52-4a73-967d-ceaa8a120ec0.md) · *ft*
+- [Skull and Bones review — highs and lows of a storm-tossed pirate game](489c0231-f7b7-4acc-9051-081e79ce4a72.md) · *ft*
 - [Oxtail and chickpea stew — a Honey & Co recipe](a7010b92-e939-44a0-90cf-b69dd050dc6f.md) · *ft*
 - [Bridge: at duplicate, the contract is usually not the target: maximum tricks is](64f5fc88-9bdd-429a-96ce-d9768d3051cd.md) · *ft*
+- [The romance of rose-scented drinks](3848ef30-0903-40c1-b80d-5335e301defa.md) · *ft*
 - [A flawed vote in Pakistan](e55c636e-1428-4eda-86d7-c3e78b4fd225.md) · *ft-view*
 - [Uber debuts $7bn share buyback as tech groups step up capital returns](d3e62140-9163-4246-bd00-833879548170.md) · *equities*
 - [Thyssenkrupp cuts full-year sales and profit guidance](683af48a-f9a4-478d-8327-e380b69dc33a.md) · *markets*
 - [Lessons from last autumn’s CCP ‘fire drill’](a6f6c622-6bce-4357-8082-d7ef41c8451e.md) · *alphaville* (markets)
 - [The grip of America’s geriatrics](ffde3ae6-b2f0-4041-94b4-c29dcab0b987.md) · *ft*
 - [Wiping out bad data will not solve China’s economic woes](4f25f36e-1234-41e3-9d34-a488f8ff631b.md) · *ft*
+- [‘Tumbleweed’ Tory campaign leaves Labour hopeful of victory in Midlands by-election](4ece02cc-f58c-4b67-80de-5ed453eb5429.md) · *ft*
 - [Standard Chartered needs drastic action, not diplomatic polish](50fbadd5-9b13-4f8c-b433-a7b17fa056a7.md) · *lex*
 - [UK house prices fall for sixth month in a row, ONS data shows](9a2305df-1f18-4dcd-ad89-bd9407ac51c8.md) · *ft*
 - [Israeli military starts evacuation of Gaza’s last big hospital](d7edae7e-a433-4afa-89c9-d97bfb12d038.md) · *ft*
@@ -52,6 +64,7 @@
 - [Caution: Lyft out of order](6f1d2323-4b18-44b6-b13c-7eab43f4ff83.md) · *alphaville*
 - [Brussels open to telecoms mergers to support investment](4f9d7709-a9ab-4118-80fa-4ba0243fa1a1.md) · *technology*
 - [Vijay Iyer: Compassion album review — from the left-field of contemporary jazz](6247f3dd-baf9-4d22-b689-e5d99ad27921.md) · *ft*
+- [Julian Perkins: From Handel’s Home: the Keyboards of Handel Hendrix House album review — original instruments for 18th-century music](316c75cf-f6a2-446f-a9ff-44449f0bc68e.md) · *ft*
 - [Hydrogen is starting to navigate the hype cycle](6bce7caa-79fa-442b-b218-11a9dfe30ab2.md) · *lex*
 - [The Lex Newsletter: Let’s make a deal](c3c95778-a4c5-4202-9cde-f4be93826b76.md) · *lex*
 - [Metamorphosis theatre review — Frantic Assembly bring rich physicality to Kafka’s story](7b14e23a-4029-4d91-b672-3014487b1776.md) · *ft*
@@ -59,6 +72,7 @@
 - [The Fed is needlessly delaying rate cuts](51415fa1-b0c5-4bca-9c05-9fe79d05ccb9.md) · *ft*
 - [US Porsche, Bentley and Audi imports held up over banned Chinese part](ab63cc9b-1c57-43d0-89c2-8f63e5c06eba.md) · *ft*
 - [Palestinian Authority runs low on funds as Israel withholds cash](dbee2202-8064-48b9-991f-35b15eedbec4.md) · *ft*
+- [Lebanese and Israelis killed in cross-border fire](c9d4a868-9214-4d67-ada7-8667770459ff.md) · *ft*
 - [Even 50 basis points counts as progress for beleaguered Lyft](709bf1ae-cade-4a7c-adc9-624c06ee4ac7.md) · *lex* (technology)
 - [Hot property: five homes for sale in Lisbon](7664da9d-408b-4714-a963-5227e80528d0.md) · *ft*
 - [NatWest poised to confirm Paul Thwaite as chief executive](e0a738b9-4908-4211-bcd1-4e9097379ba6.md) · *ft*
@@ -66,22 +80,35 @@
 - [BoE cuts work to support UK government’s green agenda](292e7954-19f2-4907-9625-e6e0cf90c5a5.md) · *ft*
 - [Weak UK growth a potential pre-election boon for Labour](32149d15-793c-4a0c-8ebc-862ca7f0a3c8.md) · *ft*
 - [Hunt explores fresh squeeze on public spending to fund tax cuts](2853910d-f654-4344-b4a0-948d8564e1a9.md) · *ft*
+- [FirstFT: Investment chief of Calstrs says private equity must ‘share the wealth’](fd2c1c9d-74bf-45c6-86c7-f0361ed01e35.md) · *ft*
 - [Vladimir Putin says he prefers Joe Biden over Donald Trump in US election](a92a4bda-331b-4d53-94dc-4368c4a6f557.md) · *ft*
+- [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](2030a69e-bcc7-4161-9cf0-19a552e425a7.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](228fdf6e-8405-4bad-be7c-8136a81bd515.md) · *ft*
+- [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](2fba2a48-2787-4938-9088-4f00b5f4fb4f.md) · *ft*
+- [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](32f06204-62df-44f5-95f5-423855562dfc.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](36d2d330-6714-4d3e-aed7-24842d926807.md) · *ft*
+- [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](39f25467-2d30-4016-84aa-d7c163640721.md) · *ft*
+- [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](3ad1b51a-cffb-4860-9fca-b0e84e360317.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](3b769c65-815d-476f-9733-86d7b053764f.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](3d5b6846-c01e-4929-8665-63a5bcecf698.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](43f8db96-11fc-4446-8838-9521941c1143.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](4a9f12e8-785a-4c16-a31c-376dfdcd8be2.md) · *ft*
+- [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](5b0c2c9e-cd57-4ee6-9a99-7beea168d858.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](5c72900a-85e1-4ebf-b7db-b54bd516ab49.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](6849c221-ac3f-4f28-b20b-1887e5c1b73f.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](6e0a3a94-60c5-4faf-9645-e16c915d0285.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](78661f8e-70c0-46e7-8f7d-e54a57b621ad.md) · *ft*
+- [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](79034400-b3a3-4beb-aa95-d72f3ee5a5bc.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](8b91b1d6-cf8a-43ba-9291-f316cb01d9a7.md) · *ft*
+- [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](8dd8ef7e-ba3e-454a-a934-5faba23a7611.md) · *ft*
+- [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](a58de260-c045-4f65-b0c2-a0f0b23307ef.md) · *ft*
+- [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](a89884df-551b-46c3-b949-c4fc9683ead7.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](b65985d8-9e55-4264-a654-5cb15fadb0c2.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](c3be4535-2f6b-4e9c-b04b-8b4cfe5e11ab.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](ce4ef7db-e12e-4196-8d6d-0f33e9f8fc13.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](cfe04249-a3bf-4716-b7e8-bd360bad0e10.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](e2251128-dcb3-4c38-980e-35bdce37e998.md) · *ft*
 - [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](fa80e5c4-0bab-4260-bcc1-d08b7028781d.md) · *ft*
+- [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](fa8b0758-49ac-4b64-8dac-d707cf994119.md) · *ft*
+- [News updates from February 15: White House discloses Russian ‘anti-satellite capability’, UK GDP contracts by more than expected](fb131d8f-343d-4e09-bf95-c8c20d943671.md) · *ft*
 - [Warren Buffett’s Berkshire Hathaway pares its stake in Apple](780409aa-8285-4c58-bb1e-97c6f69a87b9.md) · *markets* (equities)

@@ -1,6 +1,6 @@
 # 2024-01-01
 
-71 articles · [January 2024](../README.md)
+72 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,617](bd49827b-b91d-43e9-b84b-6f018d68fc61.md) · *ft*
 - [Merck bid for Japanese chip materials maker triggers state-backed fund deal](14a563a2-5169-4b35-af19-1490b4270315.md) · *technology*
@@ -73,3 +73,4 @@
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](e80ff91e-543e-42b7-a92a-ea5478cdab96.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](f330820c-19d7-473d-a4c0-c87e1e7d5a6f.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](f97d0656-cbe4-4ec7-83fa-889cc99add7d.md) · *ft*
+- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](fc1c162e-f4bb-458c-acb8-9d573c4fdf2e.md) · *ft*

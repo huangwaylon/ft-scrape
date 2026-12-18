@@ -1,34 +1,91 @@
 # 2024-03-04
 
-30 articles · [March 2024](../README.md)
+87 articles · [March 2024](../README.md)
 
+- [Chinese whisky distilleries give western brands a wee dram of local flavour](05171a21-ba79-49c4-8e0f-1e8e6c91548e.md) · *ft*
 - [Letter: Why choice of top science quango boss matters](fb4b371b-2a19-4f6c-9d4d-842b5801a9d9.md) · *ft*
+- [Letter: Up periscope! But Aukus must avoid a western cabal](8cfc32ff-cd4f-4f6d-827f-e52454e42df7.md) · *ft*
+- [Letter: Troubles-era commission offers point of clarification](38ee3a50-5973-4076-b618-8a2fe95cae3c.md) · *ft*
+- [Xi Jinping to resist market pressure to step up China stimulus efforts](2d5817fa-00c7-40d1-bf76-0c5fbdfb23be.md) · *ft*
+- [Politics class: Citizens’ assemblies could help repair our toxic political culture](4c086f22-70b0-446a-976b-bcfb70044f55.md) · *ft*
+- [Letter: Reverberations of Japan’s workplace language debate](6410239d-58bd-4900-9096-86e811a70b60.md) · *ft*
+- [Letter: Uber buyback reflects a confidence its best days are yet to come](80f28363-800f-4b4f-a177-b425df1e9991.md) · *ft*
 - [Addison Lee flags drop in bookings from UK financial sector](e08ac020-018f-4ac8-8f2d-2eb9e83dbd30.md) · *ft*
+- [Jeremy Hunt struggles to include big giveaways in his Budget](9e30bb38-1752-498b-9820-8292c8d9559c.md) · *ft*
 - [Lloyds backs fund for local non-profit lenders](b0540a97-7c63-42ed-9dda-8143dd186109.md) · *ft*
+- [Oscars 2024: vote on your favourites](56724d37-7670-42fb-98e0-00ea4a5d7aeb.md) · *ft*
+- [Bayer turns to state lobbying in battle over Roundup weedkiller](37658602-dd17-4411-a451-cbb3de1b06e5.md) · *ft*
 - [China offers AI computing ‘vouchers’ to its underpowered start-ups](9d67cda3-b157-47a0-98cb-e8e9842b2c90.md) · *technology*
+- [US political ‘chaos’ shuts Pentagon contractors out of military stocks boom](3255cde3-3d5e-42f0-b069-47edea1ce816.md) · *ft*
 - [What’s on in Rome: FT Globetrotter’s month-by-month guide to 2024](c347dde3-a241-46bc-8f6b-6e7e4080ce9e.md) · *ft*
+- [A fit and proper test for finance professionals found wanting](61365d6f-5857-4da8-aaa9-ae0529718b3c.md) · *markets*
 - [Webull’s $7bn listing deal shows Spac madness is not entirely over](57af3092-29e5-4bf4-8a78-7b9a8db46769.md) · *lex*
+- [The Rise and Fall of Boris Johnson Channel 4 — from Eton origin story to ‘hasta la vista’](72621b83-a643-4372-8a26-d8ca28d9dfc6.md) · *ft*
+- [Forget stealth wealth. Big-money style is back!](01489434-f952-4c92-93ab-bb339125d470.md) · *ft*
+- [How Makiko Ono became one of Japan’s few female CEOs](f8dd3372-8ef2-41ce-a98a-a66655d17feb.md) · *ft*
+- [Why app developers think the EU’s first ever Apple fine is ‘a joke’](55505db4-2542-4662-8a20-797ba1474982.md) · *technology*
+- [Farewell, Jacob Rothschild](fb7cd17f-0db4-4b63-a949-b7a69daecf35.md) · *ft*
 - [FTAV’s further reading](963a9fb5-c920-48d4-8000-6d270eb54f72.md) · *alphaville*
+- [China ‘national team’ ETF buying reaches $57bn this year, says UBS](e0f33d9f-4733-4341-8a84-8b106d8e55b2.md) · *markets*
 - [KPMG fined £1.5mn over audit of M&C Saatchi](e0380587-0bf7-4c3c-86cd-dfd690a61ef2.md) · *markets*
+- [Aviva returns to Lloyd’s of London for first time in two decades](3c1c3d89-0137-490e-b45d-3be9d3122142.md) · *ft*
+- [Rishi Sunak on extremism: a painful attempt to draw a dividing line that doesn’t exist](2c6840f1-3845-4f95-a06e-f3cb6e34e5d3.md) · *ft*
+- [CVC-owned beauty retailer Douglas plans Frankfurt listing](40e2bab5-bf39-4564-b480-f9cbc068b4ec.md) · *markets* (equities)
 - [The US equity market is one of the least concentrated in the world](2da121bc-8146-47e8-b18c-09a8484166e4.md) · *alphaville*
 - [John Kerry to keep working on climate finance after White House exit](28e8d071-578a-44be-8490-5ffa45daa347.md) · *ft*
+- [Interwar: British Architecture 1919-39 — modern love](0d8973cd-c67a-4a00-bfe9-1ee5109f91bf.md) · *ft*
+- [California primary race reveals splits among Democrats](4d68e0c9-4752-443d-bdac-6a3cbf932fb7.md) · *ft*
+- [Apple stand-off tests investor concern over workers’ rights](7b161f44-d1ac-4d7a-95e8-bd8ab5459534.md) · *technology*
+- [Germany, France and how not to do deterrence](54b1d958-e111-4f8a-9983-f9f79d997ec6.md) · *ft*
 - [Chess: Oxford vs Cambridge almost level after 151 years](f6f4bd63-bd33-4bb6-bb42-881b03fee550.md) · *ft*
 - [Hard –> soft –> refuelling landing](0d58cb77-c771-4b05-8e7b-fca2a53e4912.md) · *alphaville*
+- [France becomes first nation in world to add abortion rights to constitution](753249b7-0d9e-4203-85f5-1b5d3b6c4c31.md) · *ft*
+- [What to watch on Super Tuesday](039b54a0-9d31-40d5-ba1b-374cb83ffcdc.md) · *ft*
+- [What voters think about Joe Biden and the age issue](e1a5caaa-1a35-4c63-8ded-e6d559423e76.md) · *ft*
 - [US Supreme Court rules Donald Trump can remain on Colorado ballot](c90cfe99-a1bc-4dbc-9350-53aab0b66387.md) · *ft*
+- [Are things going backwards for women on Wall Street?](da7ed598-daa1-4d62-92f7-6582d1c12d7a.md) · *ft*
 - [US officials say Houthi bombing campaign hindered by intel gaps](d0ded9ad-6cda-4a0c-8e07-cd3ea6d489d7.md) · *ft*
+- [Jeremy Hunt and the fiscal headroom fallacy](661aa9b4-0b53-4b02-a1d7-76c373c2817b.md) · *ft*
 - [Organoids grown from late-stage foetuses offer boost for prenatal medicine](ddfd64d4-5fba-460c-bade-d93e0f098107.md) · *ft*
+- [CVC’s beauty IPO shows private equity must pretty up sales for success](7410c11c-cefe-498a-a3b1-46ce2395c156.md) · *markets* (lex)
+- [Argentina’s neighbours come to its defence in fight over $16bn US judgment](50ec930a-a868-4eea-8eb9-df04ad4fea61.md) · *ft*
+- [Game designer Lucas Pope on bringing aliens to the table in Mars After Midnight](3bf66fb4-ab36-456f-a400-972fbc302a0e.md) · *technology*
+- [Former DPP criticised by Whitehall appointments watchdog](ce56d9e4-85de-4598-9c62-5b013c02b779.md) · *ft*
 - [Re-merger of Boeing and Spirit AeroSystems pits quality control against value creation](11e6d7f1-47a0-48e8-955b-49dc332463c2.md) · *lex*
 - [Jeremy Hunt’s Budget bind](376fbdf8-705e-45ac-8581-4b8a99dea80f.md) · *ft-view*
+- [UN finds ‘grounds to believe’ Hamas committed sexual violence on October 7](420fbea6-cf90-41f7-986e-0e7162aef436.md) · *ft*
 - [Former Twitter executives sue Elon Musk in $128mn severance dispute](8d8d1872-c866-405d-9858-b072c2c7f84c.md) · *technology*
+- [Nikki Haley blames ‘unhinged’ Donald Trump for blocking bipartisan US border deal](542dfc8b-9368-4b3e-9961-ba254244ebae.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](04eb7540-5b65-4c44-84e2-cdc896cefaec.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](05b34f2a-67ff-4f18-bbe1-4719eb866bee.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](09042349-7453-46c7-acec-bf5849058256.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](0ab452c9-8740-4319-a78f-a6ea4335ed7b.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](0eff3359-623e-40cc-9cdb-885ffb465ea6.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](132988e0-bb5e-46ac-a8ba-549a44a6e57e.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](141f8d75-b527-4dda-9d55-514a690440f9.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](17eccd8f-ebd6-40a2-8c8f-183b59ebcea9.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](1f77e98d-caaa-4b6a-8eed-ca8a1fa1e2b8.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](34b85a14-9145-4903-b1c0-4a49847b85ba.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](364bb604-a294-455c-acf6-df2744cdd5e3.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](42815159-32ee-4920-b939-ae38b1f8438a.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](42aa57f3-fd4a-4505-8598-832f2c118334.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](469c11a7-df33-4a45-9544-3b3b31873de6.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](4be452b4-b0eb-4bff-b0af-b43655d3a8aa.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](60164873-6590-4f5e-a0d8-8ba091e7579e.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](62ebd0b0-6b00-4626-aa9c-7f0606f0ff20.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](65a09711-601b-44c7-a5b7-1a1862f41a67.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](6f708a7a-4430-4c46-a541-c480ea5cf60f.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](701fbc30-f289-4ef9-8e7f-40895dffde5a.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](7681518b-33b9-4831-bab2-9175ae914c41.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](781f7dae-4b3c-4cda-b488-29b1fdce545c.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](783afb8d-3981-41e0-927f-2c9963b2d84b.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](81c664f7-30ae-4604-b61e-c5e8906c1f9e.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](93eaf234-09b9-47e5-b70f-f4dff06984bb.md) · *ft*
+- [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](adc7550a-b002-4e8f-a1c2-1a0804ed086e.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](cb229099-0cf3-4645-8455-8b485177a7e1.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](da6d253d-f000-420d-88a8-ed363fa9555e.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](db57d624-12b2-4a2e-bde5-b1f0af33a9aa.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](eda711bb-2780-493f-a21d-01eb60914e6d.md) · *ft*
 - [News updates from March 5: China targets 5% GDP growth in 2024, Gold and Bitcoin hit record highs](f80c1d62-c076-411d-bb08-d95b0cad6225.md) · *ft*
+- [MAGA supporters create AI deepfake images of Trump with Black voters](19a2eb65-e261-4199-a3e9-51d8fbbdb2d8.md) · *ft*
+- [‘Disastrous’: Justice system leaders warn Jeremy Hunt against further austerity](d8551dd7-8e89-4908-81bb-3e6f025b86e2.md) · *ft*

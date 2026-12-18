@@ -1,6 +1,6 @@
 # 2024-01-11
 
-157 articles · [January 2024](../README.md)
+162 articles · [January 2024](../README.md)
 
 - [Letter: Meloni government swims against the tide of history](82d4558a-1cac-49b5-bed8-4715361c988d.md) · *ft*
 - [Letter: FT lunch article is just the cure for my writer’s block](ac6a3bb2-2292-4129-8734-2a1fb89f536b.md) · *ft*
@@ -14,6 +14,7 @@
 - [Letter: The tricks Nixon tried to get re-elected!](71d92159-182c-4e59-8655-633eb65ccf0f.md) · *ft*
 - [Letter: Europe must back UN moves for fairer international tax rules](a88c7e10-5a27-48d3-887b-9ce240512227.md) · *ft*
 - [IMF to release $4.7bn to Argentina as Javier Milei pursues austerity](796a25f4-8b69-4a3b-9718-f562f98651d6.md) · *ft*
+- [EU scientists claim 2023 hottest year yet](f60cce7a-878f-4c83-8052-93bc18e2ce76.md) · *ft*
 - [Nikki Haley and Ron DeSantis clash in bitter debate as Donald Trump holds town hall](a1c88b24-0708-432d-b942-4d635c5c491d.md) · *ft*
 - [Sci-fi books are taking off again](8ec390a8-739c-46d4-9dac-dc0bcf0e0285.md) · *ft*
 - [University of York lowers bar for overseas students after ‘financial challenges’](089832f5-c9a5-4e61-9d08-980427aae80f.md) · *ft*
@@ -78,6 +79,7 @@
 - [UK Treasury spares banks from pre-funding deposit guarantee scheme](bc3867b5-3031-4ec6-bd41-1f265a5c7553.md) · *markets*
 - [The Boys in the Boat film review — George Clooney’s rowing drama fails to make waves](e85f2547-f17d-48e4-bcf5-86045281da3b.md) · *ft*
 - [The Kitchen film review — visually sharp dystopian drama lacks dramatic edge](f3891a51-5da0-4a05-8fec-6c8d67d968a7.md) · *ft*
+- [The Disappearance of Shere Hite film review — portrait of a sex researcher who alarmed America](d5785468-7bfc-43c6-a762-61fe07c12fd3.md) · *ft*
 - [More: A Memoir of Open Marriage — the joy of extramarital sex](9b1cd29b-e373-4aa9-a7a4-54f290acad17.md) · *ft*
 - [UK life expectancy falls to 2010 levels](665d7d0e-148d-493a-a7b3-4dfff158364b.md) · *ft*
 - [Bank of England fines former chief of Wyelands Bank for ‘multiple’ failings](18798ff5-35a5-43fd-9fd7-742320fb7a53.md) · *markets*
@@ -144,10 +146,13 @@
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](a863712d-7197-4b5a-a007-082939dddb2d.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](a93eda0b-5e8e-45e7-b2be-12e5033036d3.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](ae641cf6-76c8-42ba-aba1-8ae9e601037d.md) · *ft*
+- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](b4a16170-32d3-452b-b4ca-e50c2ec5b85e.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](b93accf3-9f91-4c3a-80f1-95032ffe3aa9.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](b97717ab-d5a7-4cac-9f0c-2b61c49ac2e2.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](ba1df04d-9108-4c64-b2f7-d9ab666974e3.md) · *ft*
+- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](baef8f78-4d1c-46eb-892d-fed41e7cde85.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](c863c632-1baf-414f-b43a-5d9c10baf4df.md) · *ft*
+- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](c9d1944e-3171-457a-8bc4-4280f5c0b412.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](ce809b5b-d4cb-4270-815a-a097f7bf11f2.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](d0726b82-a96b-4c68-a275-336d303c3dd6.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](d3d4ba2d-61ac-4d9a-ab9c-84264c519137.md) · *ft*

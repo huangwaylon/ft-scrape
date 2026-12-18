@@ -1,6 +1,6 @@
 # 2024-02-07
 
-110 articles · [February 2024](../README.md)
+127 articles · [February 2024](../README.md)
 
 - [Cern aims to build new €20bn particle collider](013385b4-2448-4190-aac3-1e012ca9b173.md) · *ft*
 - [FT Crossword: Number 17,649](b7fc820f-4c23-480b-95c0-5fd2308f4782.md) · *ft*
@@ -12,6 +12,7 @@
 - [Nvidia chip prices soar in Asia as US export curbs and AI boom drive demand](f6ec6fa8-04fa-4c80-862c-f5a491ac04f8.md) · *technology*
 - [UK’s HS2 railway offers ‘very poor value’ for money, MPs warn](b315eb21-f451-4bdf-8fea-19e023d13f98.md) · *ft*
 - [Ads from BMW, MG and Transport for London banned by UK watchdog over green claims](93cd9979-3725-44e0-a96f-5af5de4a3b8b.md) · *ft*
+- [UK may have slipped into recession in late 2023, think-tank estimates](94ecda75-35de-4d09-bda6-f3a7c71dc3c6.md) · *ft*
 - [UK government announces cash boost for dentists in England](c75dd8e3-1112-47af-a95e-3cd490d4abff.md) · *ft*
 - [MPs sound alarm over fiscal cost of unwinding quantitative easing](ca3fd251-6755-49c2-ab06-44fc500d83b6.md) · *ft*
 - [Letter: Recall­ing ‘Rod­dick’s MBA’](b3865224-1e9d-4625-be7a-bf823f90a52a.md) · *ft*
@@ -19,6 +20,7 @@
 - [Letter: The unin­ten­ded con­sequences of Rus­sian sanc­tions](9194f57d-d053-4fac-b43f-46f2342d7b9f.md) · *ft*
 - [New York Community Bank seeks to reassure investors after Moody’s downgrade](d3cfed23-d297-42ea-a458-8c0f41939da5.md) · *ft*
 - [Woodside and Santos call off merger talks to create Australian LNG giant](0a4aa77e-a0f4-406d-8daf-78e6f7079335.md) · *markets*
+- [Bukele’s authoritarianism in El Salvador may prove contagious](57ada708-5571-4ac6-95ba-da85fa2bb7ea.md) · *ft*
 - [Petrobras plans $100bn in spending to persist through ‘fade-out of oil’](73de1470-3e52-49b8-b1b1-1157191569db.md) · *markets*
 - [Near-disaster shows EU air traffic control is nowhere near good enough](4a07770b-0ddf-4f3c-b752-4564794a1e9e.md) · *ft*
 - [Donald Trump gives US Supreme Court its biggest election test since Bush vs Gore](10e54882-57c6-4458-8944-097668e0cbd0.md) · *ft*
@@ -48,18 +50,24 @@
 - [UK house prices rise for fourth consecutive month, says Halifax](f085fc13-fdd4-4b83-b458-5115ff4e81a4.md) · *ft*
 - [FTAV’s further reading](d5c28722-c733-4f71-8cbb-c48289216683.md) · *alphaville*
 - [Warren Buffett-backed Mitsubishi’s shares surge to record high on ‘monster’ buyback](520b7faa-4705-428a-9c7e-42edc63bed82.md) · *equities*
+- [Sainsbury’s to cut costs by £1bn and launch share buyback](e8882b37-1bb6-4b0a-98ae-b4a66b9a03ee.md) · *ft*
 - [Monte dei Paschi to pay its first dividend in 13 years](cb1a691b-f9ca-48da-a4ec-2d2803e7e458.md) · *ft*
 - [Turkey’s sovereign wealth fund draws strong demand at debut bond sale](54c4823d-b5cd-4917-8c1b-fe7fc774f506.md) · *markets*
+- [Why ETFs work better in illiquid markets](878c3b5c-6c15-40c7-a3ca-4a51cd408b26.md) · *alphaville* (markets)
 - [Trainee nurses in England forced to quit over spiralling childcare costs](f0806330-48c9-4980-b85a-27617b129b4f.md) · *ft*
 - [Viral TikTok fashion trends pose new threat to fast fashion’s leaders](3c9e0158-6fc5-49e3-9a80-c0f9dbeda808.md) · *lex*
 - [Carlyle sets new profit and growth targets as private equity firm woos investors](515e79b8-c40c-4ded-9de5-e2fa46dedea6.md) · *markets*
 - [Week 6: Quiz questions](db763ba8-5167-4c44-b1c9-81678f98d6c9.md) · *ft*
+- [America’s ‘do-harm’ Congress](86ee5942-2ff5-47a6-a509-b74b854b0477.md) · *ft*
+- [Uber records first annual profit as market value approaches $150bn](7a333873-b860-4139-82db-4517eb7ddcd2.md) · *technology*
 - [An unwanted windfall](23f62cb4-a0a7-462d-8a26-a2996630a7a9.md) · *markets*
+- [Bosch warns government cuts and populism are threat to plans to decarbonise](bf717346-426f-453f-a615-d49268ccf291.md) · *ft*
 - [Mandates are overrated — Keir Starmer just needs the win](b02f1e55-9a63-4eed-b95c-ab624adee186.md) · *ft*
 - [Carlsberg warns of further price rises as inflation continues to bite](2fd1156e-be61-4dd5-b2cc-5eef2020f9ee.md) · *ft*
 - [UK retail investors rush back into global equities](56b38d94-95fd-430a-9a6f-978b182ae445.md) · *equities*
 - [Hamas proposes lengthy ceasefire as part of Israel hostage deal](e123e4b2-41ae-4900-add7-606070112a23.md) · *ft*
 - [China stock trading surges after Beijing unveils more state-led buying](c164a9f9-39fd-4570-88ae-80d4ea79cd81.md) · *equities*
+- [Packaging group Smurfit Kappa expects summer Olympics spending boost](e40179ff-6ce4-4ad9-90d1-18705b7d3f0a.md) · *ft*
 - [China removes head of market regulator as it battles stock meltdown](d4b5d691-8a45-4545-9b31-86e1bccbe116.md) · *equities*
 - [Kodo drummers leave heads spinning with Warabe — review](35922e31-8d90-4480-860f-aa73dd24f27a.md) · *ft*
 - [Who invented butter chicken? Too many cooks spark Delhi dispute](bd236e97-6ee4-4f52-a02b-47a78e4e4ba2.md) · *ft*
@@ -73,6 +81,7 @@
 - [UK fiscal policy discourse (a story for children)](0e589f82-230c-44b6-af57-af5bf1afe547.md) · *alphaville*
 - [The Lex Newsletter: everybody drink](dfbfbe63-1461-4001-8921-28b014b00b1c.md) · *lex*
 - [Commercial radio stations try to stop new BBC music spin-offs](17fe2066-2c79-44b1-b246-293cb01234f2.md) · *ft*
+- [Brunswick hires Lincoln Center boss to spearhead global expansion](91b7d3f9-9014-4b0c-bef0-94448791f984.md) · *ft*
 - [Bank of England’s quantitative tightening is a leap in the dark](d65ccaa7-e12b-4d9a-a132-11180d39f891.md) · *ft*
 - [How to listen to colleagues — even when you disagree](f2f75434-0dda-4429-aed3-7247d8a6e260.md) · *ft*
 - [Paintings’ forgotten Black faces step back into history in Unnamed Figures — exhibition review](ac7dd36e-b544-4f9d-8b85-c1b95b1598ea.md) · *ft*
@@ -84,9 +93,12 @@
 - [Benjamin Netanyahu rejects ‘delusional’ Hamas terms for hostage deal](316fb086-d9c5-4923-9ffb-6004ea4fd356.md) · *ft*
 - [Saudi Arabia stresses link between Israel deal and Palestinian statehood](b544d9fd-aa1e-4381-a440-068b5973c590.md) · *ft*
 - [UK developers weather property downturn](afeee310-217a-4302-9ff6-a0329855c2f7.md) · *markets*
+- [The US Supreme Court’s weighty ruling](de3509cf-0986-4813-b9d8-563a0df135cf.md) · *ft-view*
 - [Crédit Agricole backs away from Atos refinancing as lenders fracture](b2a55283-fa4f-4092-a607-f80996ee66d9.md) · *markets*
+- [Rishi Sunak criticised for trans jibe in Commons](ea015bd4-fa36-4cec-ac01-9aeee25b7be0.md) · *ft*
 - [US deficit to soar to $2.6tn in 10 years, says congressional watchdog](b6693fee-cd97-4ea9-895d-036aae6eefaf.md) · *ft*
 - [Labour set to ditch £28bn-a-year green investment target](abb231af-bb95-4264-9209-3864fac0e464.md) · *ft*
+- [Walt Disney unveils $3bn buyback and lifts dividend ahead of activist battles](a66780ea-2cb5-4d1e-a45a-7b9af1d978c6.md) · *ft*
 - [Arm shares soar almost 50% as AI demand boosts revenues](f70c0629-4bb0-48ff-8ea5-9658495cb1f8.md) · *technology*
 - [US drone strike in Iraq kills commander of Iran-backed militia](818077d6-9366-4f71-bf3e-086791156214.md) · *technology*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](016f2769-9c16-4db5-b207-021ee4c5c44e.md) · *ft*
@@ -104,11 +116,16 @@
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](78c8ef5b-d26d-46c9-97ed-0e032f786035.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](9977f8f0-6e68-449f-80b2-dfb9bc1d972a.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](a1617d57-8d68-4abe-8f8c-e3bc5ef8f5ba.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](a69cc5ac-e649-484b-8bac-7eaf2bfc2468.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](a9e3f891-59da-4765-b8a8-ea5e82b86c40.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](b355a6e6-0a35-438a-a32f-3aaa0188731e.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](c5f09d5c-579e-46ab-bfc6-1c797d94c06f.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](cb8ff8ad-7ae4-4144-8e98-23d3311ecb2a.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](cce5e94a-33d3-4f32-93ae-caa005b1773a.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](d4335cd8-2fa1-43d8-a5ad-aa38e50ceb9d.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](dad55076-b005-4aa6-a42c-db66e8cbe829.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](e04ece4f-57dd-4111-8a12-7e082dc71b0b.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](e87fd093-c13c-426b-aad7-7d318e7b09c8.md) · *ft*
 - [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](ecedabc5-e638-4ac2-85d7-5b17acf2b054.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](f99edc7d-78a5-4fd9-927d-7b2c145b8142.md) · *ft*
+- [News updates from February 8: S&P 500 breaks through 5,000, Zelenskyy appoints new top general](fb6618a5-751e-4b6b-ab83-e5c1ea250ab1.md) · *ft*

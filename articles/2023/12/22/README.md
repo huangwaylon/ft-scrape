@@ -1,10 +1,11 @@
 # 2023-12-22
 
-98 articles · [December 2023](../README.md)
+102 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,607](01163580-1f04-4cb7-aed2-27c0dfb98b5d.md) · *ft*
 - [Letter: Where was Taylor Swift in Women of 2023 spread?](9e31c20b-e67d-4787-93fc-9273c2ef034a.md) · *ft*
 - [Letter: Why a car­bon cred­its mar­ket is no cli­mate cure](8a59ccb6-37df-41b5-be36-5b8ead2d906c.md) · *ft*
+- [Letter: Round robins take sting out of ter­rible situ­ations](cb39a367-28ee-4508-b587-1b0338daa2c2.md) · *ft*
 - [Nike shares sink after announcing $2bn cost savings plan amid softer demand](3002519b-c492-416d-b9db-5b397fb29592.md) · *ft*
 - [How a JPMorgan star faded at Hong Kong stock exchange](8df4fe94-7b32-41e7-a263-4035f9ce5206.md) · *equities*
 - [Law firm Paul Weiss signs biggest US office lease of 2023 in Manhattan](f2849309-f490-47e8-abe6-2aa6bfcc69fc.md) · *ft*
@@ -36,12 +37,14 @@
 - [What next for Northern Ireland’s paralysed executive?](3e25820b-7dde-41d2-bb9c-40cf1c5afde4.md) · *ft*
 - [From the archive: I trained with the Tatenokai](a6bb2c14-4e3b-4faf-86df-2b092eb652b0.md) · *ft*
 - [My University Challenge debut was a heady festive cocktail](89da97ab-35ff-42dc-9a68-c670328ca753.md) · *ft*
+- [Baby formula oligopoly draws the attention of regulators](9ac543d0-2fd9-4eca-8dad-1a4ef5e42ed1.md) · *ft*
 - [Letter: Schools need to restore the awe and won­der of sci­ence](062cc685-ae92-4a16-9695-c7fdddd063a1.md) · *ft*
 - [From Cher to Gregory Porter — best of the new Christmas albums](0254ae5b-932a-4239-be47-e876a948bcce.md) · *ft*
 - [Year in a word: The Roman empire](f29a6882-9c1e-4907-97be-be8374f1c600.md) · *ft*
 - [Europe must not be caught short if Trump wins again](c8e21011-a2a7-49dd-bae6-1c569bd0d197.md) · *ft*
 - [KPMG Dubai partners raised concerns about Freshfields review](22542bb2-1d60-444e-b622-c2670caa3633.md) · *ft*
 - [An effective altruist’s guide to Christmas](a14c700e-a8d2-4b7b-b2cc-4219c2502b53.md) · *ft*
+- [Tim Harford answers more of your crazy economics questions](d39468ca-fd56-43d0-ab41-43e64d83af10.md) · *markets*
 - [Five gold rings? I’d rather have silver](aa1ddb84-67cf-4272-b864-5a06040a5f9a.md) · *markets*
 - [Biden’s troubled Gaza strategy: ‘the US looks feckless’](edebf6ef-155e-4aad-a41b-7e31016cad96.md) · *ft*
 - [Is your coat fashionably long enough?](b9bbbc16-e09a-4feb-8dc3-fd1ab15587d1.md) · *ft*
@@ -96,6 +99,7 @@
 - [Simon Robey scores £20mn payday as Robey Warshaw profits climb](b968886c-1801-48e3-9f69-62956e51cb6d.md) · *ft*
 - [US Supreme Court will not fast-track Donald Trump presidential immunity appeal](fc2389af-bcf0-43f8-b257-2fd33c55cc7c.md) · *ft*
 - [Is the tide finally turning for unloved UK stocks?](eceb77d7-c12e-4d6b-97ad-693a0a4c1f2f.md) · *markets* (equities)
+- [Tony Blair think-tank revenues hit $140mn as governments pay for advice](bcf1f1f5-a38f-4078-98f8-ab1ff7378895.md) · *ft*
 - [2023: the FT’s year in review](6b619fad-ea29-4845-806f-3ee635cc97e3.md) · *markets*
 - [US says Iran ‘deeply involved’ in Houthi Red Sea shipping attacks](87325ffa-e1a7-4480-804b-a1cc42f8f141.md) · *ft*
 - [Joseph and the value of ordinary lives](070e8233-28f8-4be0-b22a-f51ab24b978a.md) · *ft*

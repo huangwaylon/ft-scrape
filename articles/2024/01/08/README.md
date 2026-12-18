@@ -1,6 +1,6 @@
 # 2024-01-08
 
-138 articles · [January 2024](../README.md)
+148 articles · [January 2024](../README.md)
 
 - [Letter: Here’s a challenge from a professor of econometrics](ef2e9241-c3a5-44e1-b530-37f9732178b9.md) · *ft*
 - [FT Crossword: Number 17,623](3338dad3-b4ff-44ea-8018-b856db24afcf.md) · *ft*
@@ -69,8 +69,11 @@
 - [Chess: Hastings plans to revive its vintage years](ad537434-e474-4cf8-a99d-a2c20eb08620.md) · *ft*
 - [Berkshire Hathaway settles dispute over value of Pilot Travel Centers](1c2d7a5a-6e42-4a74-b7ff-61cfba2643f5.md) · *ft*
 - [The migrants who are pawns in the politics of US immigration](dfa1ca2e-4b62-46cf-8bb7-65d5f400defc.md) · *ft*
+- [It’s time for Chris Christie to drop out](89eeeef7-11da-408c-9fc7-fbe9cb8834a7.md) · *martin-wolf*
+- [French Prime Minister Élisabeth Borne resigns](97d5c99d-9de7-45cc-a24e-0a5fb2975be5.md) · *ft*
 - [Rishi Sunak backs calls for review of former Post Office chief’s CBE](07972f06-5845-4e9c-81f9-0cf93f5387d2.md) · *ft*
 - [Silver balls, rippling water and sniggers in The Timeless Moment at the Staatsoper Berlin — review](8705d107-679b-4d26-ba76-fc31e12f7763.md) · *ft*
+- [ECM Series opens with free-form electronica and a trumpet-piano duo](7cd3cd66-4e9f-4e46-be0b-c9112113ce68.md) · *ft*
 - [Dennis Bovell pays ground-shaking tribute to dub reggae pioneer King Tubby in London](88869bc2-782b-4152-97bf-42a8638147be.md) · *ft*
 - [Blackstone forges ahead with retail private equity fund](3b567d41-e940-4524-8277-8e3ac14edc31.md) · *markets*
 - [EU approves €902mn in German state aid for battery maker Northvolt](36d4d041-8b57-4018-b9c1-729c0c71f3e2.md) · *ft*
@@ -80,15 +83,19 @@
 - [Bill Ackman or American Psycho? Take the quiz](f1c31251-4c06-47e6-8495-106c2e4a6118.md) · *alphaville*
 - [Germany lifts objection to sending Eurofighter jets to Saudi Arabia](be8b6c4e-01c1-4fe6-9844-23e36bf715f8.md) · *ft*
 - [Why Shell’s downstream weakness bodes ill for the global economy](a5a4a9d0-61e8-482e-8f98-094d3705fce1.md) · *markets* (lex)
+- [Winter candles to warm the senses](ada478cb-d596-4c3a-ac26-0a87bbc69332.md) · *ft*
 - [Lula and Bolsonaro trade jibes over rioting that shook Brazil](d8c926b9-c871-4994-bee2-52299c08e77d.md) · *ft*
 - [Oil drops sharply as Saudi price cuts overshadow Middle East tensions](44f94e0f-1e85-4ef3-a078-9b59b5bec26d.md) · *markets*
 - [Joe Biden stands by Lloyd Austin despite lack of hospitalisation disclosure](53ed1873-6786-4310-8a78-f80c9acffc95.md) · *ft*
 - [The EU’s new fiscal rules are not fit for purpose](2ce3860e-b2c9-4579-9600-8b424b014f94.md) · *ft*
 - [UK charities warn against scrapping mortality data for the homeless](fe9cc6f3-4d21-45ca-b3b2-99676adc9eb0.md) · *ft*
+- [Oil and gas executives leaned on to support controversial UK North Sea oil bill](894aaa14-6fbe-4d88-8345-43f9f18c4b3b.md) · *markets*
 - [Apple to sell Vision Pro in US next month](082af38f-48c8-490e-8c90-7691f8722552.md) · *technology*
+- [US banks in spotlight over bad loans](a236daf3-d2b9-4c62-ba3f-ee6cc73c13ee.md) · *martin-wolf*
 - [UK seafood industry cracks down on exploitation of overseas crew](4b53d445-da20-492b-8ce8-a1f74fae54cd.md) · *ft*
 - [Boeing Max 9 accident sends its reputation into a tailspin](7ad5beac-1f07-457a-b429-678bfe16fd53.md) · *lex*
 - [Tiger Woods and Nike end partnership after 27 years](3f25fe8f-5486-43d8-b4f5-59f7d2cac7d7.md) · *ft*
+- [Boost for Eurosceptic Slovak leader as ally signals presidential bid](cde9bed8-d204-4c61-8748-9004d3b409b9.md) · *ft*
 - [Boeing’s mid-flight drama is a severe blow to a troubled company](9bcc0db3-b92c-4fac-bc85-b3a04124549b.md) · *ft*
 - [How to put right a grave British miscarriage of justice](a624baed-cd36-4c69-8516-4d8ca0c864bd.md) · *ft-view*
 - [Boeing’s Alaska Airlines mid-air blowout puts focus on Spirit AeroSystems](8edfe845-99f1-431a-9bfd-073309d9ebf0.md) · *ft*
@@ -135,7 +142,10 @@
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](b1b4f5e6-bf41-422a-a5d7-771d2dd2001f.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](b9fa032b-c085-4a01-b800-4eacf77270f5.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](bec1f415-4ee5-4b7d-85b2-a523b5227b70.md) · *ft*
+- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](c18bb158-b86e-4be2-986d-1b0ef7dc11f4.md) · *ft*
+- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](c5f98251-a60e-4478-8c82-bb6a378b647f.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](c82e124f-d9b0-4518-8cc3-ed323c00e3ad.md) · *ft*
+- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](d26d9f4b-2ea5-43ee-a833-9dbc68495397.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](d38a8def-9e98-4bcc-913f-7f3808e2866d.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](d504d8f4-702b-475a-a894-4aa22199b602.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](f15dd7f0-bc82-46ba-90cb-d264bbc8a547.md) · *ft*

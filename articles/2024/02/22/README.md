@@ -1,46 +1,72 @@
 # 2024-02-22
 
-65 articles · [February 2024](../README.md)
+97 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,662](ed76cfbf-bdc4-4835-8201-62f3e2195448.md) · *ft*
 - [Letter: How insur­ance has role in con­vert­ing cli­mate scep­tics](dc659031-70d0-4d91-9e0a-5f7e7289338d.md) · *ft*
 - [UK risks missing out on ‘golden age’ of drug discovery, cancer charity warns](1d60f7de-9b10-4f6f-a9ba-93055cd2bbc9.md) · *ft*
+- [Letter: A venomous toad caught in the cat flap](a3991fcc-5e0b-4bd6-934e-3af3f09be37a.md) · *ft*
 - [Letter: Euroclear should welcome action on transferring Russian assets](ba6211ac-c666-4a22-ba44-ab6945ad7725.md) · *ft*
 - [Top Goldman Sachs investment bankers threaten to quit over committee snub](9b10307b-b53b-41c5-8182-2ad3a3bece2d.md) · *ft*
 - [Good luck catching up to Nvidia](1a6dc679-0a8e-4317-9ab8-cfd0677b0bd9.md) · *lex* (technology)
+- [How ‘dodgy’ jobs data hit the UK’s battle against inflation](322363b2-ff90-4740-940f-10a4c6abdb28.md) · *ft*
 - [Hedge funds bet against German lender over US real estate exposure](b17d0f8e-05f0-497f-a12a-f22a9872a296.md) · *ft*
+- [Russia’s threat to Europe](c83bca88-5efd-4e84-96c7-17fa7e9649b3.md) · *ft*
 - [Pirates targeting ships diverted from Red Sea, warns UN shipping chief](a4abcbac-a608-4450-908b-a8d903c8d884.md) · *ft*
 - [FTAV’s further reading](43d1912a-a055-4809-88e9-12bf45344dc1.md) · *alphaville*
 - [Dawn of the credit card war? Capital One’s $35bn deal takes aim at Visa and Mastercard](99f3e5e1-c7e6-498e-99d2-9f0309404b5e.md) · *markets*
+- [The problem with Europe’s ageing wind farms](7f742d23-673b-47d3-9ce9-64fa5d322abe.md) · *ft*
+- [Online art fairs prove their renewed value for small galleries](6cacb9cd-29bf-4598-9cab-e32e70cd1131.md) · *ft*
 - [Jeremy Hunt draws up plans for 99% mortgage scheme](ce643bfa-d4a9-4d85-b28c-6cc0fceba62f.md) · *ft*
 - [EU’s Russia sanctions trade-off has stored up problems](0df913c7-aec2-471f-82e8-8d1398f7ab9f.md) · *markets*
+- [‘They are among us’: Russia’s terrifyingly effective poisoning operation](46753c29-78f9-485f-8f02-8b203557c40e.md) · *ft*
 - [Fee pressure intensifies in the US ETF market](84ca9fbe-a9ce-4d61-b6d9-424031a25278.md) · *equities*
 - [Uncertainty dogs the global digital market](d3bd680c-7cec-4c9f-8644-7a5968e0f763.md) · *technology*
 - [Bitcoin ETF boost cuts two ways for Coinbase](751539a6-5723-4518-ad47-f0cd9af25cee.md) · *lex*
 - [Transcript: HSBC profits nosedive](f0931df6-9988-4c39-879b-b189f11288a7.md) · *ft*
 - [Japan’s stock market is back after 34 years but the country is deeply changed](1539d638-7499-4dc9-af4f-8a8f2a06ec9b.md) · *ft*
+- [A window of opportunity for Western companies to quit Xinjiang](02b0d782-4393-4926-9fb3-14f45f03ad2c.md) · *ft*
 - [Vauxhall owner Stellantis to make electric vans at Luton plant](ba7aaa16-7ab7-41ed-ae98-1180c1ccf936.md) · *ft*
+- [Why von der Leyen is focusing on security ahead of EU elections](1e99d128-1be0-4c59-8140-4f4e2d720645.md) · *ft*
 - [If a services export collapses in the woods, and nobody hears it for ages, does it make a discourse?](dd30169a-14e9-4849-b306-6b21fff8c7e8.md) · *alphaville*
 - [The Fed probably won’t raise rates](08954ee6-f506-4553-97cf-1dad76f73541.md) · *unhedged* (markets)
+- [Nestlé sales miss forecasts as higher prices hit demand](0bc5b039-c059-4544-bdcf-6c7c2434e37b.md) · *ft*
 - [Lloyds takes £450mn provision for car financing probe](2bcf29d6-2f47-4bd0-b7fe-58b4b7ee43bb.md) · *ft*
+- [Japan’s chip supplier surprise and Vietnam’s educational returns](adea1a6d-2982-4c8c-be91-85e3aabaae94.md) · *technology*
+- [Rolls-Royce profits double as turnaround gathers pace](848d4ae7-dada-4e2e-aed0-99662823ed89.md) · *ft*
 - [Danone lifts dividend as turnaround starts to pay off](a740dab8-d76b-4fef-ace9-55c83846556f.md) · *ft*
 - [Indivior aims to move primary listing from London to New York](0feaa62e-f574-43dc-adcc-8863861aa606.md) · *equities*
+- [Hargreaves Lansdown profits drop on staff and technology costs](52ed3c11-cd72-4999-85be-79a06e81297d.md) · *ft*
+- [Everything about Cambridge is booming — except housing supply](4a486e67-2c02-4990-b34b-cad2df424643.md) · *ft*
 - [Samara Joy is bringing jazz to Gen Z](646f6ca6-36af-4b3a-97f7-1b5dbcb21a1f.md) · *ft*
 - [WPP sales slow as US clients cut ad spending](ba51c6d2-ed8b-4928-b1dc-2a2b22fe257d.md) · *ft*
+- [Eurozone downturn eases despite German factory decline, survey finds](9087238e-cb0c-4db3-9f9a-42aaf0c48d56.md) · *ft*
+- [Nvidia share surge powers global stock markets to new records](1daf94ba-20dc-4372-b07a-022302c90060.md) · *markets* (equities, technology)
+- [ECB makes first loss since 2004 due to higher interest costs](735ec122-15f6-4ccc-9ec2-c2d93a8f95bf.md) · *ft*
 - [UK business activity beats expectations in February](ea22b246-83ad-4b0f-bb78-b6f6519ae355.md) · *ft*
 - [Biden’s clean energy conundrums](d3709d5f-0e11-4243-96e2-29e76c564b40.md) · *markets*
+- [Kyiv has right to strike Russian targets ‘outside Ukraine’, says Nato chief](175bd28f-1eb8-4f57-9cf4-110cca055747.md) · *ft*
+- [Pacific Drive review — a game of survival in a shadowy exclusion zone](3bf9a295-b208-4767-a9a0-598c451618f4.md) · *ft*
 - [Reform the WTO to make it fit for the 21st century](3357cc3b-8997-4a72-896d-f73f92597dc3.md) · *ft*
 - [X protests against Indian government censorship orders](b068e8f8-cda1-4328-8580-708069408352.md) · *technology*
 - [Will a second inflation wave turn the AI boom into a winter of discontent?](a7a4f13f-fa1f-4609-9861-98a6efacf7a9.md) · *alphaville* (markets, equities)
 - [IAG takeover of Air Europa faces fresh challenges in Brussels](6a5d76bc-5b3c-4b00-98ee-787aa5a0dfb7.md) · *ft*
+- [UK government sets out plans to exonerate Post Office scandal victims](780d1a6f-9c12-477a-bf26-a9f775d8ce11.md) · *ft*
+- [Tesla forced back to drawing board over German expansion plans](27800c63-5f54-4dbe-9855-d058917284e0.md) · *ft*
 - [The SEC approved Bitcoin ETFs. The European Central Bank is not happy](c02ca603-af64-4613-8d5b-0a6c02143f1f.md) · *alphaville*
+- [EU imposes sanctions on Russia-linked entities accused of destabilising Moldova](460a1ee0-0e82-451f-a75d-bbf380f425c7.md) · *ft*
+- [Brazil’s Lula ‘persona non grata’ in Israel as Gaza war angers developing world](7e447eed-e4cd-4647-a044-e2808956bba3.md) · *ft*
 - [Nothing would satisfy Morgan Stanley, Mike Ashley tells court](b1a18d0f-3b85-435d-b820-a532d5c4fd79.md) · *ft*
+- [Educating Ukraine’s children is critical to its future](7af8a288-2762-4846-a021-8ba161e003cd.md) · *ft*
+- [Hot property: five homes for sale in Geneva](76a5511d-8444-4134-84bd-7458d61e7553.md) · *ft*
 - [Shoshana film review — a prettified prehistory of current Middle East conflict](59ec50cd-9147-40f5-84c2-e1c4c6fb5c2b.md) · *ft*
 - [Jessica Chastain and Peter Sarsgaard mesmerise in pensive film Memory — review](3cdb95f1-4dbe-49c3-b9a6-29f48937b5da.md) · *ft*
 - [Wicked Little Letters film review — Jessie Buckley and Olivia Colman star in a very English comedy](cb7dba0e-6f4b-49bd-933f-bf766e4baee1.md) · *ft*
+- [Perfect Days film review — Wim Wenders finds joy in Tokyo toilet attendant tale](7269cafe-328a-4641-9bda-f05f7bb9b9dd.md) · *ft*
 - [Security can be the starting point for deepening the post-Brexit UK-EU relationship](463d2ee5-aa71-406b-9b22-55bdb10da10c.md) · *ft*
 - [Make sure your brain has a diverse portfolio too](e8a77da0-65fa-48b2-984f-15558a8e8700.md) · *gillian-tett*
 - [Leak shows China uses private company to hack citizens and foreign states](aac3886d-1800-4e62-aa05-e8d4c774541f.md) · *technology*
+- [EU quartet warns German gas transit costs will fuel need for Russian imports](7e427aa9-68f1-4068-a95d-dac59aa35c29.md) · *markets*
 - [Kremlin threatens to let Navalny’s body rot unless he is buried in secret, says family](1d7046ac-dd07-40a8-b591-28ea796cfc00.md) · *ft*
 - [FirstFT quiz: the week in news](832a66e6-231e-449a-9a2b-52bdac2748d3.md) · *ft*
 - [Hedge funds and private equity firms could be kindred spirits](a4c0934b-dcf5-480b-9ae4-4a99c637fa5f.md) · *lex*
@@ -50,19 +76,25 @@
 - [WeWork rework](c8a761d2-80f8-4a60-b942-acf364796e80.md) · *ft*
 - [Transcript: WeWork rework](2c8d2d4e-6dc4-4f65-bbf0-f0864685f163.md) · *ft*
 - [Backing for wider police powers to protect MPs amid fears of political violence](e27b679a-9152-4aac-8a69-74e8cc56e8be.md) · *ft*
+- [Booking faces almost €500mn fine in Spain over competition practices](03e5eb20-ec91-485e-b0e4-ed49b4dc2848.md) · *technology*
 - [Reddit plans share sales to platform’s users as it moves ahead with IPO](aec5e0b1-0e9c-4952-9f70-37bb4033c0a9.md) · *markets* (equities, technology)
 - [CRE is the key to regional banks’ bond spreads](380c5f16-e986-4ce4-93f7-339fcf6eb01d.md) · *alphaville*
 - [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](00ae3e53-7f67-40ce-8333-88c74755799a.md) · *ft*
 - [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](06a1b5ed-66c7-4613-a4ad-65474691e6d8.md) · *ft*
 - [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](086a0fc8-4bca-47be-9e10-3412281d8262.md) · *ft*
+- [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](210e2db1-ee74-42b7-8a76-bf6190ede814.md) · *ft*
 - [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](4d764ab9-fd6f-40b0-a560-54b96c070891.md) · *ft*
 - [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](79024b91-2ecf-42ae-932f-8187c2631450.md) · *ft*
 - [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](7e5ade33-5ed8-45fd-9824-d2117faa39ed.md) · *ft*
+- [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](aa66a32a-3296-4646-b255-a7adf246c38f.md) · *ft*
 - [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](b1e4dd9c-4aac-4da3-a477-93e773cb57fa.md) · *ft*
 - [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](b33cef1b-ea6a-41bb-8d24-32d3e7da605b.md) · *ft*
 - [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](bc424698-7251-4f95-a2e9-e2fdd19f17a6.md) · *ft*
 - [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](cb469bf0-7818-4f0c-82c1-5d6c92de3423.md) · *ft*
+- [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](d0d712f0-6edc-4ff7-9cd7-023a25717987.md) · *ft*
 - [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](dc33b586-17a4-4f5a-aa7c-5b1ddb966c1c.md) · *ft*
+- [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](deb7853f-6c2b-49e3-94f1-d2481cac4ff3.md) · *ft*
+- [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](e50fbcc8-d95a-433e-9b34-7983072b16d2.md) · *ft*
 - [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](ea6f4c6e-e0bf-410d-aebc-4b597f645a16.md) · *ft*
 - [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](ef708c42-313a-4f4a-9961-5cd2c8cd2eb4.md) · *ft*
 - [News updates from February 23: Nvidia market value briefly tops $2tn, Navalny’s mother refuses Russian ultimatum](efd17b53-9354-4209-be13-d577ef8b4593.md) · *ft*

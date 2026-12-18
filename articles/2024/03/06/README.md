@@ -1,30 +1,70 @@
 # 2024-03-06
 
-26 articles · [March 2024](../README.md)
+66 articles · [March 2024](../README.md)
 
+- [FT Crossword: Number 17,673](af417e1e-baa2-4714-afeb-eb2288c23b57.md) · *ft*
 - [Letter: Here’s one tax loophole English councils must close](020e2473-a083-43a0-8856-3cfebb4f70b5.md) · *ft*
 - [China hopes for a big economic rebound](12cd5533-467b-4900-b136-d915a61fc711.md) · *ft*
+- [BBC Studios hunts for next Bluey in big investment drive](bb73ee7c-564d-4bd3-8a12-bc9813abffb4.md) · *technology*
+- [Franklin Templeton plans to take top-performing turnaround fund to new markets](d38df0a3-794c-48b3-b7a6-ed67859276a6.md) · *markets*
 - [Big Oil’s success in Namibia will push others to drill for growth](2fa2a737-b079-4f1b-911b-28eb57d86133.md) · *lex*
+- [New York moves to rewrite law on sovereign debt default recovery](3c4f3323-d9bb-4399-94fb-0bd4abd67b2a.md) · *markets*
+- [FirstFT: Trump and Biden close in on rematch with Super Tuesday wins](881dfd11-80e4-4a03-9099-99d5b53dcc5b.md) · *martin-wolf*
 - [The increasingly silly search for Europe’s (less) Magnificent Seven](669a53be-c27b-41e3-adad-8a1852fb7a6b.md) · *alphaville*
 - [NYCB won’t be the last rates accident](00a0ed91-13bd-40b5-81e1-e852d6b2e4ce.md) · *unhedged*
 - [Budget 2024: As it happened](020b4076-ffc8-40bd-ba28-b03d2e2752ac.md) · *ft*
 - [Budget 2024: As it happened](08a8ee4b-855a-4315-8657-228bdec2a02a.md) · *ft*
 - [Budget 2024: As it happened](0ac3ab4d-939d-4728-a4f4-9bc866bbf266.md) · *ft*
+- [Budget 2024: As it happened](0ac93bd8-69ad-4860-af5d-489555630f3d.md) · *ft*
 - [Budget 2024: As it happened](14cc6d59-834e-4d87-997d-09891f2142a7.md) · *ft*
 - [Budget 2024: As it happened](1583449c-8406-4ce4-a9cd-583b96c01aa2.md) · *ft*
 - [Budget 2024: As it happened](19179901-2d8a-4d88-bccc-cd09b66b013d.md) · *ft*
+- [Budget 2024: As it happened](1c549bb6-72f6-42cb-9d89-f7017bccb5b4.md) · *ft*
 - [Budget 2024: As it happened](1ce50b9c-b92c-4dd4-ac74-2408e877e5da.md) · *ft*
 - [Budget 2024: As it happened](1e6e2af1-d060-4a36-a5f8-7eb7ca879236.md) · *ft*
 - [Budget 2024: As it happened](1ec4f4fc-a00f-42b7-9912-8002c7cd6a11.md) · *ft*
+- [Budget 2024: As it happened](1ed08f6b-b02d-4eac-8350-b037b7278d30.md) · *ft*
+- [Budget 2024: As it happened](253b59b2-962d-4378-b9ea-35d803fa575e.md) · *ft*
+- [Budget 2024: As it happened](3e8974c9-0e78-4eec-a027-470449e8dfb6.md) · *ft*
+- [Budget 2024: As it happened](3fa80da5-4933-4fb9-b016-02045fcdd64f.md) · *ft*
+- [Budget 2024: As it happened](4005d59a-dbcb-4e3c-af8d-270a4dae08f9.md) · *ft*
+- [Budget 2024: As it happened](6e1a6954-edb8-452a-a7f9-eef1bbd1b0f0.md) · *ft*
+- [Budget 2024: As it happened](76f2d32a-33a3-465b-94f3-6dbea2abfc5f.md) · *ft*
+- [Budget 2024: As it happened](86337010-6743-45d1-8b94-9204a113a536.md) · *ft*
+- [Budget 2024: As it happened](8c038943-6d0d-4ed8-8e93-bd0314098800.md) · *ft*
+- [Budget 2024: As it happened](8e1b69ad-0ecc-44b2-a584-ebc224f3677c.md) · *ft*
+- [Budget 2024: As it happened](92e6601b-1504-40c9-b1cc-f59bc12d6621.md) · *ft*
+- [Budget 2024: As it happened](abc0bb5b-6102-4ac5-b641-1a3cc9572d7f.md) · *ft*
+- [Budget 2024: As it happened](ba72605a-96fc-4cd7-95a3-2eefe2578383.md) · *ft*
+- [Budget 2024: As it happened](c06ac5f8-867d-4209-a7ed-6e1645d77a9a.md) · *ft*
+- [France overshoots deficit target and plans more spending cuts](1f0315f1-ef47-47a5-acc6-d7c2dc6e69f4.md) · *ft*
 - [Gold is flying but miners are left in the dirt](c18e53b3-2a42-41a9-b8b1-09087ee8ddea.md) · *lex*
+- [China’s invisible women deserve a political voice](a4cee0a7-d4d6-46ba-b61e-129dfd766b6a.md) · *ft*
 - [Nikki Haley ends White House bid but does not endorse Donald Trump](21ed040f-d791-40ca-a66b-a45561118ed6.md) · *ft*
 - [Spain blocks Sam Altman’s eyeball-scanning venture Worldcoin](204c1c81-7a6f-4a6a-907e-8782b9d1bed2.md) · *markets* (technology)
+- [Fed likely to make ‘material’ changes to controversial bank capital proposals, Jay Powell says](1c91413c-ba74-4793-a10b-695f1a80ea9e.md) · *ft*
+- [What the Budget means for your money](1e64bc89-7c51-4d5f-a5ce-adb7fd5106cb.md) · *ft*
 - [News updates from March 6: Nikki Haley ends White House run; NYCB to raise more than $1bn in deal lead by Steven Mnuchin’s firm](426f22bd-4f8c-40f6-af2c-bbc3a844f0af.md) · *equities*
+- [News updates from March 6: Nikki Haley ends White House run; NYCB to raise more than $1bn in deal lead by Steven Mnuchin’s firm](65241a3c-6b6c-4af2-beaf-c653351cd5f0.md) · *ft*
+- [News updates from March 6: Nikki Haley ends White House run; NYCB to raise more than $1bn in deal lead by Steven Mnuchin’s firm](c12a6011-cea3-495b-aae4-eb6b592d52cd.md) · *ft*
 - [The UK ISA announcement: pretty much meaningless](0b63d59f-1352-4118-ba08-e98037c0eb6f.md) · *alphaville*
 - [Galderma’s float will test Europe’s IPO market](0dde3aa7-26cc-4e76-a02f-3ab51610952b.md) · *lex*
 - [On Teflon bonds](d29158c5-4658-4adf-8f18-43c2cd572c61.md) · *alphaville*
+- [The Gentlemen TV review — Netflix’s Guy Ritchie spin-off offers light lads-and-dads entertainment](2a621563-594a-431f-aa55-f48ac4af2950.md) · *ft*
+- [Chancellor sets out £3.4bn plan to boost NHS productivity](9cc24222-1340-490f-bd79-fc8d6c26695a.md) · *ft*
 - [An empty Budget for the City](4afbfbb5-84ee-4ca1-9324-ad6e47084061.md) · *alphaville*
+- [Three killed in Houthi attack on cargo ship off Yemeni coast](7968438c-ec7c-424d-aaed-42d99e2a51a7.md) · *ft*
 - [‘British Isa’ aims to boost ailing equities](9c007c21-839b-4a0e-9f55-ba0fe415cd00.md) · *equities*
 - [Hunt aims to restore Tory fortunes with £10bn tax cut](0f7f388b-2482-47f9-bcd3-92563d9535ea.md) · *ft*
+- [Child benefit reforms are a well-earned tax cut for parents](8be6487f-8d77-4247-9b04-26ddd8751ff2.md) · *ft*
 - [Britain’s electioneering Budget](ac39f70e-2a91-4b80-8c49-3aeef8b5c15b.md) · *ft-view*
+- [UK taxpayer footed £15,000 bill in science secretary’s extremism libel case](72e22eff-2fbc-4a6b-88b8-0fb744e18b94.md) · *ft*
 - [Britain needs more than fiscal games](dab5f449-4cfa-4c42-9270-b211f8b5d7fa.md) · *martin-wolf*
+- [News updates from March 7: Sweden joins Nato; Powell says Fed ‘not far’ from having confidence to cut rates](2b02efe4-feb7-4142-b0d8-3aa4300a6599.md) · *ft*
+- [News updates from March 7: Sweden joins Nato; Powell says Fed ‘not far’ from having confidence to cut rates](57293ebd-ddde-463d-8ef8-f6a2dcd0ad7e.md) · *ft*
+- [News updates from March 7: Sweden joins Nato; Powell says Fed ‘not far’ from having confidence to cut rates](74a1072b-2379-484a-b4ff-638d9b908c23.md) · *ft*
+- [News updates from March 7: Sweden joins Nato; Powell says Fed ‘not far’ from having confidence to cut rates](7c7bec1d-2037-402a-8d8a-c8b52a5ef1d3.md) · *ft*
+- [News updates from March 7: Sweden joins Nato; Powell says Fed ‘not far’ from having confidence to cut rates](99b131fb-7838-4c58-8b67-39a3fad6ba4c.md) · *ft*
+- [News updates from March 7: Sweden joins Nato; Powell says Fed ‘not far’ from having confidence to cut rates](afba6e41-465c-4d17-94e2-2009cf297cf2.md) · *ft*
+- [News updates from March 7: Sweden joins Nato; Powell says Fed ‘not far’ from having confidence to cut rates](b6534ad3-a8a8-40a2-a0fb-006ea7d8fc9f.md) · *ft*
+- [News updates from March 7: Sweden joins Nato; Powell says Fed ‘not far’ from having confidence to cut rates](c061fddd-6011-4cca-89b1-8f11960437c2.md) · *ft*

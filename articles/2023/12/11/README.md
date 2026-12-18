@@ -1,6 +1,6 @@
 # 2023-12-11
 
-149 articles · [December 2023](../README.md)
+152 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,597](cdfafc3c-64af-4622-86ab-9caf8ac17d6f.md) · *ft*
 - [European mortgage market set for lowest growth in a decade](c585cc68-880c-44af-95e4-8be50676b095.md) · *ft*
@@ -114,7 +114,10 @@
 - [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](2b12a2d4-92ec-4dfd-9db8-434c26259c18.md) · *ft*
 - [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](2c0a893d-337f-4adc-b9d8-584379ab74dc.md) · *ft*
 - [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](30bea2a3-cc59-4d7a-a751-bfa7dfb0dab7.md) · *ft*
+- [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](3104859b-fa90-46ab-a6c1-07947bb8a6a8.md) · *ft*
+- [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](39d19f7b-d187-412e-b27d-47b4010ced14.md) · *ft*
 - [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](4689c671-1ad8-4ca5-80c6-7fdbf7374b82.md) · *ft*
+- [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](4aa5fbd2-4293-4813-9592-349769081501.md) · *ft*
 - [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](59cb6f9d-b8ac-4801-ac13-186003c65bea.md) · *ft*
 - [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](5f1dec8c-9ba2-4d59-99a7-6f6172ce01af.md) · *ft*
 - [News updates from December 12: Biden warns Netanyahu to change tack or risk losing global support, Sunak wins Rwanda asylum vote](6f981335-06a9-4b69-ae3a-2dd23cd8d4bc.md) · *ft*
