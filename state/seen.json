@@ -2827,5 +2827,29 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "19e602c3-bd41-4c7c-9541-901cce97d725": {
+    "firstSeen": "2026-12-18T19:15:23.242Z",
+    "feed": "home",
+    "title": "Robinhood users trading with Grok AI can opt out of human controls",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "4d6cc14b-3eec-4c1e-98d9-62803029e600": {
+    "firstSeen": "2026-12-18T19:15:23.242Z",
+    "feed": "world",
+    "title": "Burnham’s backward-looking plan for Britain",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "78e73d8c-1ef8-4301-9bc1-616503642dfa": {
+    "firstSeen": "2026-12-18T19:15:23.242Z",
+    "feed": "world",
+    "title": "It is back to basics for investors",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

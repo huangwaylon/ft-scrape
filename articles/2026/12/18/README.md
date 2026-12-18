@@ -1,6 +1,6 @@
 # 2026-12-18
 
-69 articles · [December 2026](../README.md)
+72 articles · [December 2026](../README.md)
 
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
 - [Trump’s allies turn on each other as president’s grip on Washington slips](21a741bb-3548-47b0-8753-bcb5710b305b.md) · *home*
@@ -71,3 +71,6 @@
 - [Santa pause](08b3fc4b-b991-4a73-a9a0-557fa26510a3.md) · *world*
 - [Today in market democratisation: uninhibited Grok day-trading](b80438e8-2eab-4164-b85b-d9b5fb0b4fa6.md) · *technology*
 - [Germany’s MTU considers counter-offer for UK aerospace group Melrose](666cbe51-a150-4f6d-ba28-e54ff9235e17.md) · *companies*
+- [It is back to basics for investors](78e73d8c-1ef8-4301-9bc1-616503642dfa.md) · *world*
+- [Burnham’s backward-looking plan for Britain](4d6cc14b-3eec-4c1e-98d9-62803029e600.md) · *world*
+- [Robinhood users trading with Grok AI can opt out of human controls](19e602c3-bd41-4c7c-9541-901cce97d725.md) · *home*
