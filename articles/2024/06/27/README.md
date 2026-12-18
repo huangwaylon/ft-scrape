@@ -1,6 +1,6 @@
 # 2024-06-27
 
-293 articles · [June 2024](../README.md)
+350 articles · [June 2024](../README.md)
 
 - [Letter: Cautionary tale of dating in a digital-first environment](0e3ef82e-19d9-4a93-b8d2-327603ec6d91.md) · *ft*
 - [Zhang Hongjiang, founder of BAAI: ‘AI systems should never be able to deceive humans’](bec98c98-53aa-4c17-9adf-0c3729087556.md) · *technology*
@@ -9,6 +9,7 @@
 - [Letter: Liberal landslide of 1906 may be a better parallel than 1997](fb2cf089-9410-4428-a223-034077b3e6aa.md) · *ft*
 - [Thousands of Chinese tech workers fail to get Indian visas, industry says](eafd8547-b7d8-4dee-990c-e8ceaf8edcb3.md) · *technology*
 - [Heatwave strikes UK](247989e6-04c2-46b0-ad64-2a2681c771b4.md) · *ft*
+- [India set for billions of dollars of inflows as bonds join JPMorgan index](8fc18089-3d1a-44a0-a588-3af3ff2bd606.md) · *markets*
 - [Japan’s new banknotes might have come too late](005829f7-f168-4e8d-85eb-1f9f722c61b3.md) · *ft*
 - [TDK chief fast-forwards from cassettes to AI and solid-state batteries](64bf7165-9745-41b5-9f60-934b456a1e4b.md) · *technology*
 - [The return of the budgie-smuggler](8d4deed6-da73-409c-9f1e-927da3cc69e9.md) · *ft*
@@ -16,6 +17,7 @@
 - [At 54, where do I start looking for a new job?](dbceaf62-de46-422a-9ab8-530d1cba266c.md) · *ft*
 - [Reform UK’s campaign: bootstrap funding, rogue candidates and a ‘weary’ Nigel Farage](1bcbb4d0-80f5-4994-8e20-ab4252b23ca4.md) · *ft*
 - [Europe’s largest renewable producer scales back plans for wind and solar plants](f4086927-ebf2-414c-849d-9da36e757b30.md) · *markets*
+- [EU to reimpose tariffs on Ukrainian eggs and sugar](6bb5a482-ec2c-427d-973e-2a8941af5513.md) · *ft*
 - [The great wealth transfer is coming (but are advisers prepared?)](00d4ad2a-e41d-4c6e-92fd-e5cfce6cd7a4.md) · *ft*
 - [Top-rated European commercial mortgage bonds set for first losses since credit crisis](50f3a047-f607-467f-ad1a-117e8a310aed.md) · *markets*
 - [How the wealthy use collectibles as loan collateral](7ad63ab4-f22d-4c53-881a-0ba9ceb78e27.md) · *ft*
@@ -26,14 +28,17 @@
 - [Five flashpoints to watch for in Joe Biden-Donald Trump presidential debate](e0d6674f-e9dd-4c11-b61a-b1c47ee2a7f9.md) · *ft*
 - [Rosarita — Anita Desai’s tantalising tale of memory, family and fantasy](c8ccf8b6-7544-42c6-97b8-2adffed31511.md) · *ft*
 - [Business leaders back Labour plans to overhaul apprenticeship levy](c7760d6f-500d-4459-b7b3-8bb99bf994e6.md) · *ft*
+- [The new money laundering network fuelling the fentanyl crisis](acaf6a57-4c3b-4f1c-89c4-c70d683a6619.md) · *ft*
 - [Sotheby’s sale underwhelms in quiet summer season](5a512fe6-9113-4cf8-a774-692bfc230128.md) · *ft*
 - [Israel’s push to create a ‘dead zone’ in Lebanon](9b4c3cab-13b6-4195-a496-555c7a1db15b.md) · *ft*
 - [AI-focused ETF to be first European fund launched on Goldman platform](4c791ede-85bc-400e-bf60-0f6cb8c0ed2d.md) · *equities*
 - [Venezuela business hopes rest on shaky foundations](55b53520-c8cf-4568-9729-97a23bd237ea.md) · *markets*
+- [How has private equity shaped the UK economy?](e74d6a4d-9e88-41db-8c25-13e55602a7dc.md) · *markets*
 - [Wanted: AI prompt engineer for the in-house legal team](f1a4a048-8540-4c6f-825c-3bec7d4798cc.md) · *technology*
 - [How private equity shapes the UK](63b584b5-071b-4653-b91a-06ecff49c4a1.md) · *markets*
 - [UK parties must step up innovation pledge to drive growth, science leaders warn](1e0700af-e654-4b96-9135-a5aa3f73a9f4.md) · *technology*
 - [US foreign policy under Trump 2.0](bc179a51-5266-458d-bcb1-e881077c0622.md) · *ft*
+- [US drives rebound in global M&A deals](60762c47-f6f5-4355-b232-bd1b42e77773.md) · *ft*
 - [Webtoon Entertainment to debut on Nasdaq as latest Korean cultural export success](e362807c-701a-4bc2-9918-58d3bb940e05.md) · *markets* (technology)
 - [Did the ECB ease too early?](a5deb248-7b8a-43ee-a44a-d435df66eb11.md) · *alphaville*
 - [Will Meloni crash von der Leyen’s reappointment party?](5515b864-b6e6-43c0-961c-73a4102becc0.md) · *ft*
@@ -52,11 +57,17 @@
 - [UK election updates from June 27: Farage disowns Clacton campaigners after racist and homophobic remarks](7054969f-70da-434f-9824-e1e0dc25a0ed.md) · *ft*
 - [UK election updates from June 27: Farage disowns Clacton campaigners after racist and homophobic remarks](7ca2a1ff-5e86-44e2-8a4e-cd13a4a9d436.md) · *ft*
 - [UK election updates from June 27: Farage disowns Clacton campaigners after racist and homophobic remarks](82c1ece2-20c7-4beb-83a6-2ec98ef9c0b0.md) · *ft*
+- [UK election updates from June 27: Farage disowns Clacton campaigners after racist and homophobic remarks](87ff6ce0-76d1-4ffd-a097-8bb1e371d82c.md) · *ft*
+- [UK election updates from June 27: Farage disowns Clacton campaigners after racist and homophobic remarks](8955405b-6c3f-43d4-ac32-caff8b60c665.md) · *ft*
 - [UK election updates from June 27: Farage disowns Clacton campaigners after racist and homophobic remarks](8fd8c4e8-72ea-4e91-921f-fa534f0d4725.md) · *ft*
+- [UK election updates from June 27: Farage disowns Clacton campaigners after racist and homophobic remarks](98982970-5dbe-488f-8c91-9a66c7a81ccc.md) · *ft*
+- [UK election updates from June 27: Farage disowns Clacton campaigners after racist and homophobic remarks](9edd94f4-8f71-43fb-9c2f-236ab6636b72.md) · *ft*
 - [UK election updates from June 27: Farage disowns Clacton campaigners after racist and homophobic remarks](d798af5a-3488-4d31-8230-1b250969425c.md) · *ft*
+- [UK election updates from June 27: Farage disowns Clacton campaigners after racist and homophobic remarks](fb33ae7b-14e1-48e2-8d3d-bfe477cd0fca.md) · *ft*
 - [Amazon set to take on Temu and Shein with new discount section](40a393db-dfd6-4482-a494-0434721a20e3.md) · *technology*
 - [H&M chief backs business model despite sales drop and online rivals’ threat](d4dd52d1-02b2-4d02-ae10-1af6a35e570a.md) · *ft*
 - [China’s subsea strategy and a new data centre for Singapore](30a96bd7-1807-45d0-9f76-7f481523a599.md) · *technology*
+- [Rishi Sunak fails to find the game-changer he needs in final debate](ba5f6e46-4498-4c6d-99d4-76975a832f27.md) · *ft*
 - [A cooler uranium market means dealmaking for miners](39edf6a1-3686-4885-9342-3305599c307f.md) · *lex*
 - [ETF debuts surge as actively managed offerings gain traction](59b9af3b-9486-4632-b6a6-c44e72fc0a55.md) · *markets*
 - [This Citigroup turnaround still has a way to go](24e1e9cb-3634-45bc-8794-cd3bbc06747f.md) · *lex*
@@ -68,6 +79,7 @@
 - [Macron’s presidency — a tragedy in four acts](1c6de947-683f-4d71-b041-ac2e2aa16e39.md) · *ft*
 - [FT readers respond: Wealthy non-doms plan to leave UK](7905a029-838f-4fff-86e9-e9bf912276aa.md) · *ft*
 - [How to tax the ultra-rich the same as you and me](40d6d30a-1568-4b3f-bcb3-f64e37d2ec9f.md) · *ft*
+- [UBS shakes up wealth business to align more closely with investment bank](a8bc9e97-84d2-476b-87e8-9d93a9f39642.md) · *ft*
 - [‘He’s shot himself in the foot’: Tory gambling scandal throws open Welsh race](b09ad1d3-2737-45df-899c-796cf23c776f.md) · *ft*
 - [Economic strengths and weaknesses facing next UK government — in charts](3f5e04e0-beac-4807-8f6f-9b302493fca9.md) · *ft*
 - [Julio Torres, the wildly original new voice of film and TV comedy](9c918fe7-aa9e-4670-aa12-70422e4946d1.md) · *ft*
@@ -101,10 +113,16 @@
 - [Horizon: An American Saga, Chapter One film review — Kevin Costner’s epic Western is only just beginning](1e18d314-5e3b-42f8-80d1-7883470fd788.md) · *ft*
 - [Bye Bye Tiberias film review — from Palestine to ‘Succession’ and back](0b17e29e-1ab8-4391-a0e3-8f2c7d431cc8.md) · *ft*
 - [A safe space at the eye of the storm: onboard Rishi Sunak’s battle bus](282da995-d771-49c0-9eda-b07fca412c7f.md) · *ft*
+- [A Quiet Place: Day One film review — silence is golden as murderous aliens wreak havoc](689944d9-6741-4fbf-8d5e-6f12cd64d944.md) · *ft*
+- [‘Let’s not go overboard’ on worries about AI energy use, Bill Gates says](68495f0d-4d35-4270-a33d-02e9e537460f.md) · *technology*
+- [Family Affair film review — Nicole Kidman seduces Zac Efron in insipid age-gap comedy](d2716fe1-0d66-422b-8eab-0c478135e32e.md) · *ft*
+- [Kinds of Kindness film review — Yorgos Lanthimos’s tricksy triptych is anything but tender](17831bce-d4cf-4464-b4a2-d98f12ed217d.md) · *ft*
 - [Così fan tutte, Royal Opera review — effervescent Mozart with exceptional cast](732629f0-c494-46c4-bc19-7b9398eed232.md) · *ft*
 - [Big Tech investors should be paying more attention to EU’s regulatory strikes](eccf2464-9d9e-4beb-a0ff-f7ab72f02d5a.md) · *technology*
 - [The rough road ahead for coalition politics in South Africa](000c83f7-ffd9-44d2-965c-9bfc37d4231a.md) · *ft-view*
 - [Kamala Harris vs Donald Trump: tracking the 2024 US presidential advertising battle](d82000ee-b141-48ec-8af0-b06802c08f88.md) · *ft*
+- [Walgreens shares plummet as discounts and thefts cut into profits](08231247-4bd7-43d3-b3c2-1d9aca834803.md) · *ft*
+- [Saudi Arabia star designer Mohammed Ashi takes to the skies](dcc98f78-9e70-4e62-93ae-9ba920ac5a8a.md) · *ft*
 - [US in talks to send Israel’s Patriot systems to Ukraine](1c938d86-ab11-4d75-b005-1e02bf9b4dda.md) · *ft*
 - [Biden and Trump launch rival advertising blitzes ahead of presidential debate](ccf96b43-9e49-47c0-b742-be056267b0c4.md) · *ft*
 - [Cocoa prices tumble as African crop fears ease](4761a028-c77a-4663-a451-c7e8fefd2b5f.md) · *markets*
@@ -118,7 +136,9 @@
 - [The Trump-Biden debate as it happened](05deb97b-e76b-4600-886e-1fae55493e8b.md) · *ft*
 - [The Trump-Biden debate as it happened](0875a7e2-4a7f-417c-918e-7b10ac93ead5.md) · *ft*
 - [The Trump-Biden debate as it happened](095765ce-6838-4b56-a768-f81d9dd7fa83.md) · *ft*
+- [The Trump-Biden debate as it happened](09c42cd1-2e8d-44ba-b07b-bc52dff165e0.md) · *ft*
 - [The Trump-Biden debate as it happened](0ab88487-1d0c-4cb1-b7a7-971a3541bd17.md) · *ft*
+- [The Trump-Biden debate as it happened](0c8a49c9-5a90-4a06-ad97-ac70f22c8ac2.md) · *ft*
 - [The Trump-Biden debate as it happened](0e81af2b-503c-451c-942a-5281a56d171f.md) · *ft*
 - [The Trump-Biden debate as it happened](12acf0ca-c932-410d-93cf-ca88233e02eb.md) · *ft*
 - [The Trump-Biden debate as it happened](130652fa-9349-423f-9506-da5207acdad5.md) · *ft*
@@ -138,9 +158,11 @@
 - [The Trump-Biden debate as it happened](2742d04a-715e-4c52-a820-f5126a156e20.md) · *ft*
 - [The Trump-Biden debate as it happened](27c4ed05-fa54-4cdf-af35-b757b6dfaaee.md) · *ft*
 - [The Trump-Biden debate as it happened](28fa8d3e-4068-42da-b35e-78b10b4e1ff3.md) · *ft*
+- [The Trump-Biden debate as it happened](323858c9-546c-4312-9048-b071611b6093.md) · *ft*
 - [The Trump-Biden debate as it happened](33872dbf-921b-4f2d-82f4-fdca8472c343.md) · *ft*
 - [The Trump-Biden debate as it happened](35c07064-0a5f-48d3-9ed9-7af6312f3bd6.md) · *ft*
 - [The Trump-Biden debate as it happened](36488907-0cde-40ce-b242-2d5ee0a336dc.md) · *ft*
+- [The Trump-Biden debate as it happened](38476831-7ed7-46fc-8b43-0233334a75b3.md) · *ft*
 - [The Trump-Biden debate as it happened](39789946-e938-4cf3-8407-4fb08c560fd6.md) · *ft*
 - [The Trump-Biden debate as it happened](3d55076d-f372-4ebc-9dad-6b8c3f920d79.md) · *ft*
 - [The Trump-Biden debate as it happened](3e1c3017-f76f-418e-b9ec-9ce014f84a02.md) · *ft*
@@ -184,12 +206,17 @@
 - [The Trump-Biden debate as it happened](7ceeaccb-eb0b-4e42-92c8-36e891d912d8.md) · *ft*
 - [The Trump-Biden debate as it happened](7edb4c1c-edc4-43e9-a161-9210e908b10a.md) · *ft*
 - [The Trump-Biden debate as it happened](7f451e85-d69f-468c-bd2c-b59d8e655f66.md) · *ft*
+- [The Trump-Biden debate as it happened](83252342-24ba-421f-afc4-7815e45e2700.md) · *ft*
 - [The Trump-Biden debate as it happened](84b12c19-d908-4e05-b07d-2ea3cddb957b.md) · *ft*
+- [The Trump-Biden debate as it happened](84f5fa0b-5602-4ece-a9e2-f32d758e0496.md) · *ft*
 - [The Trump-Biden debate as it happened](85387d23-e086-4245-8f95-2870b1b98137.md) · *ft*
 - [The Trump-Biden debate as it happened](87ac0ff3-9db2-4abe-9418-2ee9368a8f2a.md) · *ft*
 - [The Trump-Biden debate as it happened](8af00642-cd04-4f92-9009-aec70be3e58d.md) · *ft*
 - [The Trump-Biden debate as it happened](8b0ed992-3408-4a0c-842f-61236f68d6ab.md) · *ft*
+- [The Trump-Biden debate as it happened](8d269b71-c572-40ba-af37-aff89a4c3fed.md) · *ft*
+- [The Trump-Biden debate as it happened](8e5474f9-6625-4a93-a439-6cdcc4a3c6d9.md) · *ft*
 - [The Trump-Biden debate as it happened](8e6423c3-ae3d-4c12-a113-7bb4e5541748.md) · *ft*
+- [The Trump-Biden debate as it happened](8edac89b-6c7d-48eb-9208-82963a9f700c.md) · *ft*
 - [The Trump-Biden debate as it happened](8fbce75a-f28e-4a09-bf16-7a9e900937e1.md) · *ft*
 - [The Trump-Biden debate as it happened](8fdb7e9d-4a38-4f6b-9e50-247db6613f0b.md) · *ft*
 - [The Trump-Biden debate as it happened](95235048-9284-4bc2-a9e8-19c8d20fb64f.md) · *ft*
@@ -199,6 +226,7 @@
 - [The Trump-Biden debate as it happened](973a0284-202f-4283-baf4-101a587ab0ba.md) · *ft*
 - [The Trump-Biden debate as it happened](97d370d9-62d5-439c-9496-cc3b746dcf56.md) · *ft*
 - [The Trump-Biden debate as it happened](98eca250-1b66-44e2-87d2-624babb5b458.md) · *ft*
+- [The Trump-Biden debate as it happened](99b58f08-36db-4023-8181-df969127eac1.md) · *ft*
 - [The Trump-Biden debate as it happened](99c62ef2-320d-427f-b96a-a1d5f2209d47.md) · *ft*
 - [The Trump-Biden debate as it happened](9b620ee5-3dc6-4681-af98-25f90d58d52e.md) · *ft*
 - [The Trump-Biden debate as it happened](9d8cc7b1-ee08-41d5-8e35-3316877c16ac.md) · *ft*
@@ -227,37 +255,61 @@
 - [The Trump-Biden debate as it happened](b92df469-178c-48b4-8f5c-1dcd6a27391f.md) · *ft*
 - [The Trump-Biden debate as it happened](c00e1743-2749-41cd-8368-563faf12bcab.md) · *ft*
 - [The Trump-Biden debate as it happened](c28ac0e3-c839-4733-8bf9-db38b4cbd0a6.md) · *ft*
+- [The Trump-Biden debate as it happened](c419098a-de3e-4e50-bcc8-f8653d3af7fe.md) · *ft*
+- [The Trump-Biden debate as it happened](c4baa5aa-d889-4e79-a184-6f29ac485114.md) · *ft*
+- [The Trump-Biden debate as it happened](c6e7bbd4-a51c-422f-ae7e-59255ff39821.md) · *ft*
+- [The Trump-Biden debate as it happened](c74cc1f5-6f6c-4d48-a684-e9d0f77264ad.md) · *ft*
 - [The Trump-Biden debate as it happened](c757d570-11f6-4b2c-9b31-0dc4849b769a.md) · *ft*
 - [The Trump-Biden debate as it happened](c9dcb5ae-18c3-48bf-9c46-c36f981ae596.md) · *ft*
 - [The Trump-Biden debate as it happened](ca0c8e71-bf46-454b-9890-1822a2793a1e.md) · *ft*
 - [The Trump-Biden debate as it happened](cc0857a5-27f6-42a2-b445-7e6775c71596.md) · *ft*
 - [The Trump-Biden debate as it happened](cf689fc4-f068-42c8-b116-398a59f78c15.md) · *ft*
+- [The Trump-Biden debate as it happened](d123fda8-4f46-4e4a-98b3-f0a9bdf8938c.md) · *ft*
 - [The Trump-Biden debate as it happened](d15d51da-d520-4e93-9f61-749951de6ebd.md) · *ft*
 - [The Trump-Biden debate as it happened](d1b53fa1-e52b-439a-ad09-776a4baadf53.md) · *ft*
+- [The Trump-Biden debate as it happened](d22afe20-fbc3-4e19-8983-fe0508708711.md) · *ft*
+- [The Trump-Biden debate as it happened](d2c0b78b-58ef-42fc-a670-1ccc3e0e3397.md) · *ft*
 - [The Trump-Biden debate as it happened](d33f63c2-e3ff-4a98-9af7-ae94adeda4e7.md) · *ft*
 - [The Trump-Biden debate as it happened](d3c30df7-fb46-42eb-b5bc-f3c11562c219.md) · *ft*
+- [The Trump-Biden debate as it happened](d5ebb484-2f01-4759-85a9-eb7465d94af0.md) · *ft*
 - [The Trump-Biden debate as it happened](d742a309-75f4-448a-9a42-c280ae595286.md) · *ft*
 - [The Trump-Biden debate as it happened](d77098a0-453b-4157-9397-dedae10d4dc3.md) · *ft*
+- [The Trump-Biden debate as it happened](d8764ccd-731d-47d8-868e-a6293a480e7b.md) · *ft*
+- [The Trump-Biden debate as it happened](d8a7f5da-32a2-4333-b3c1-6b456d6d443b.md) · *ft*
 - [The Trump-Biden debate as it happened](d97b7d62-4d0f-4edd-ad8c-034a38bc69cc.md) · *ft*
+- [The Trump-Biden debate as it happened](d9a5cd57-65d5-46a7-96ca-e6a588e55b3e.md) · *ft*
 - [The Trump-Biden debate as it happened](db5cd47b-d038-4b01-93f0-0b266c4d254a.md) · *ft*
+- [The Trump-Biden debate as it happened](dc7364e4-8edb-44b7-82fd-00eb4c1f7357.md) · *ft*
 - [The Trump-Biden debate as it happened](e79a201c-9683-439c-bc21-51a42b0df9cb.md) · *ft*
+- [The Trump-Biden debate as it happened](e9af5e93-d875-4f57-92be-c79bac4f1370.md) · *ft*
+- [The Trump-Biden debate as it happened](eae99b27-5114-4722-9f8f-f666eaa4b3ec.md) · *ft*
 - [The Trump-Biden debate as it happened](eb5b5e33-8737-4024-99ae-0842306324ac.md) · *ft*
+- [The Trump-Biden debate as it happened](ed1a4f3d-e172-4678-84bb-b3c6aa46334f.md) · *ft*
+- [The Trump-Biden debate as it happened](ed65bb63-ea07-44e5-bd96-903e34f19cac.md) · *ft*
+- [The Trump-Biden debate as it happened](eeb2c66d-6f38-4c74-bf36-6d74e191ab67.md) · *ft*
 - [The Trump-Biden debate as it happened](eeb4868e-a4ec-4494-8c5d-c9c758574e77.md) · *ft*
+- [The Trump-Biden debate as it happened](ef3ab364-512f-4288-818c-c1dd08d9ee0a.md) · *ft*
+- [The Trump-Biden debate as it happened](ef5e3022-815f-4636-ba1c-6bfa8f02d625.md) · *ft*
 - [The Trump-Biden debate as it happened](f01a3ffc-c053-4fd4-8f39-e75c187360ed.md) · *ft*
+- [The Trump-Biden debate as it happened](f032e883-4174-4628-8d0a-4bd359936045.md) · *ft*
 - [The Trump-Biden debate as it happened](f11a1a38-4da9-4d57-af6f-dde49f2f90e0.md) · *ft*
 - [The Trump-Biden debate as it happened](f163ab24-28c0-449c-9b17-e64796dd04ac.md) · *ft*
 - [The Trump-Biden debate as it happened](f28a4517-7bb0-453c-be9e-e774b24b7200.md) · *ft*
 - [The Trump-Biden debate as it happened](f35a958b-53ba-4c43-b8ea-dc977c52fd1b.md) · *ft*
+- [The Trump-Biden debate as it happened](f7618956-4ecd-4312-8d8e-1da2dec442b5.md) · *ft*
 - [The Trump-Biden debate as it happened](fc8001e5-d1d4-4d61-bc3d-698d49323786.md) · *ft*
 - [The Trump-Biden debate as it happened](fd247d74-3cc5-4c6e-bd3b-a535e33ada82.md) · *ft*
 - [Tata Steel threatens to shut Port Talbot blast furnaces early over strikes](f91ee33b-aaba-4838-a050-3fea5dd6e46b.md) · *markets*
 - [NFL hit with $4.7bn antitrust verdict over ‘Sunday Ticket’ game package](8834dfbb-5233-4931-b331-8c93c5f0a723.md) · *ft*
 - [Transcript: Can Morgan Stanley’s CEO build a better bank?](5174424f-b83e-4b44-965d-b778c95230a9.md) · *ft*
 - [EU leaders endorse second term for Ursula von der Leyen as bloc’s top official](aa091b62-705d-470f-bf8e-a0daa9135adc.md) · *ft*
+- [FirstFT: Democrats panic as Biden stumbles in debate with Trump](1196467f-dc89-42fd-a8c2-ec00d8b0d631.md) · *ft*
 - [Sunak criticises Reform activist after racist outburst](837dadb7-47b5-4c9c-94bc-6263fab28f99.md) · *ft*
+- [IMF warns US must ‘urgently’ address debt burden](7f6e1199-7a3e-402c-9375-6cbe9783178f.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](02ef4aad-4cc2-4d42-9689-a69d36e85b57.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](1f33f4cb-755a-4a49-af0e-14c7f9c77eaf.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](21980c2b-ff19-4c81-a655-ce9a193ae572.md) · *ft*
+- [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](27975dd6-85a0-4960-a238-6f8644c081a2.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](29f4c513-2b9a-4bfb-bf3a-2b5038f17864.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](302d54fb-4200-4a70-8363-b5b1daf60bf3.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](31807114-96c7-4941-b2ff-56e9b9212860.md) · *ft*
@@ -273,6 +325,7 @@
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](7878d467-95d4-469d-b13b-44e1f3d049e2.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](7d8be746-2bde-449e-8e5d-56e98683ae74.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](82f96ceb-39be-44c3-bb8b-d7d7f6312102.md) · *ft*
+- [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](861d2006-3fcc-4238-b632-56d459822bfc.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](8b920f47-9c25-469e-b782-3f6fc2e7fd82.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](988356dd-1ac1-4e6b-80d5-5d0546209336.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](9ee3cb56-97c7-40b4-a6ee-58ecbb77b139.md) · *ft*
@@ -282,7 +335,11 @@
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](b48f5684-a4e1-4d02-be84-b97dfcdf16e9.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](b73b0ef4-3e1f-4bf7-90dd-6c1774277665.md) · *equities*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](c4d483c3-5d07-4178-b881-0aacdce7bc14.md) · *ft*
+- [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](c9f57dda-9786-40a3-991b-3088bb8b9178.md) · *ft*
+- [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](cdf6d1ee-f9b9-4679-aa60-ee58e33b96e9.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](d112c2e7-11b0-4601-bbf4-4313cd1a2fa7.md) · *ft*
+- [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](d3b02b54-553c-4a80-bf6d-9d5728b3850d.md) · *ft*
+- [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](e7324eb8-2e2d-473e-af56-eda2e55cc82a.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](e84554f1-2879-48bd-a83e-b05f616da938.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](ec5a9503-7ff2-4a61-802f-9a73002f7116.md) · *ft*
 - [News updates from June 28: Biden vows to stay in presidential race; US PCE inflation falls to 2.6%](f0b03af9-b93b-48f8-9390-ace2ce241f0e.md) · *ft*

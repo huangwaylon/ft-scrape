@@ -1,15 +1,69 @@
 # 2024-10-04
 
-11 articles · [October 2024](../README.md)
+65 articles · [October 2024](../README.md)
 
+- [Letter: Biomass-derived plastics are double-edged sword](fd472f32-e250-43e1-9ef9-aec635a6b012.md) · *ft*
+- [Letter: Austerity redux?](f9719bc1-30ee-4a87-a462-de15d8d8dec2.md) · *ft*
+- [Letter: Consumer laws are driver for innovation in Europe](c99c55fb-087b-42b2-82d8-8f0520d953d9.md) · *ft*
+- [Letter: FPÖ victory and Austria’s myth of victimhood](132653a0-1312-45fd-b797-64bf1fcf087d.md) · *ft*
+- [Post-Brexit red tape proves a tangle for UK jewellery exhibitors](2d63aa89-d5f6-46a4-bc75-1d49652dcdf4.md) · *ft*
+- [Jewellers carry on the Silk Road’s precious stone traditions](ea8206a1-45ad-4a7c-94d0-c3fb669c2bc9.md) · *ft*
+- [Lyon & Turnbull auction house moves into vintage watch market](6b82cacf-5ff4-4ee5-8020-ced1f2630ba6.md) · *ft*
+- [How Singapore became a magnet for independent jewellers](42a6bf1b-0326-44d3-aec0-ae3926a225b9.md) · *ft*
+- [Luxury brands’ cultural ties strike a chord with Chinese buyers](f028df02-0c0d-4188-b460-2a5d6df9f22b.md) · *ft*
+- [Travelling watch forum props up key collector markets](7de8f5c5-5b2e-4782-8b39-66b099637a61.md) · *ft*
+- [Deconstructed watch: Bovet Récital 28 Prowess 1](3b58aa66-993c-4ef3-88eb-22323db1b444.md) · *ft*
 - [Robinhood to launch margin trading in UK expansion drive](8d68a874-f646-44f5-b456-d1d7defc563e.md) · *equities*
+- [Monsteras, Inc: artist Jonas Wood’s pot plant obsession](8bb8bc5f-28ed-489b-9d8b-1b990ade9cec.md) · *ft*
+- [UK prosecutors invite pleas from suspects in Entain bribery probe](30088b98-fef2-48e4-a394-0aa593834680.md) · *ft*
+- [Has Sinn Féin missed its chance to govern Ireland?](214e7c91-d67e-47b8-923f-c961eb2b0fd2.md) · *ft*
+- [Pension tax breaks: what’s in the Budget line of fire?](fa887b29-10bb-4f6d-adef-c8829e536c7d.md) · *ft*
+- [We may have passed peak obesity](21bd0b9c-a3c4-4c7c-bc6e-7bb6c3556a56.md) · *ft*
+- [Transcript: Markets keep calm despite global tensions](a74966ed-6d46-427d-8a7c-2519fe12fe59.md) · *ft*
 - [Why are the British so reluctant to invest?](72e98c74-9cb4-4369-87c8-2db4db13779a.md) · *equities*
+- [The Art of Uncertainty by David Spiegelhalter — the role luck plays in our lives](d257c91f-7641-49d8-ac1d-4839fa5929d5.md) · *ft*
+- [How climate risk will complicate central bankers’ jobs](8c411ba9-5684-4f14-a8af-649ee03ee930.md) · *ft*
+- [The ransomware battle is shifting — so should our response](3b172a2a-4be5-4ef4-87cb-7fdcdee2ad99.md) · *technology*
+- [Are you protected by the UK’s new fraud rules?](cc1bf03a-7a7b-4977-b74a-c97f54ee8601.md) · *ft*
+- [Markets keep calm despite global tensions](27264711-5a88-4975-9259-e2c44a6c1b90.md) · *markets*
 - [Private credit’s latest contraption](ca1b67a0-c95f-40f3-8dd1-ca6a583a14c6.md) · *unhedged*
 - [FTAV’s further reading](d414295a-b354-4d82-a3c1-7b17b65e065c.md) · *alphaville*
+- [How Noritsugu Oda found himself sitting on 1,400 chairs](a6797563-6d06-41bd-8790-7a9198613a90.md) · *ft*
+- [John and Bob Crowley, brothers in arts](d23e9bad-d72e-4e95-a71d-5f5927dbd410.md) · *ft*
 - [ETFs keep coming for private markets](711b9ef6-877f-4c85-83b2-d582fec097bf.md) · *alphaville*
+- [Japan’s new prime minister pledges to tackle deflation in first policy speech](1b92d616-4268-49dd-9bc0-ec3d01c89eb3.md) · *ft*
+- [Chagos Islands, British treatment and Tory rivalries](ee637c3a-42f4-418d-a8f6-753f77128ec8.md) · *ft*
+- [EU member states agree to impose tariffs on Chinese electric vehicles](05dd39b0-5097-4958-be7c-f41ef4075d93.md) · *ft*
 - [Battery storage funds have gone flat for investors](7e88413f-e4ba-41af-93d7-fc9c5018662b.md) · *lex*
+- [Javier Milei goes to war with Argentina’s airline unions](f1145ea5-e1db-4ce5-93cc-bb262ad7a32d.md) · *ft*
 - [FTAV’s Friday chart quiz](aa3078c3-ee5b-4351-b0c5-6bf1ec71e45d.md) · *alphaville*
+- [Singapore charges billionaire in gifts scandal involving ex-transport minister](c59028c7-9f2f-41c8-b525-d45adb7c5880.md) · *ft*
 - [Stopping the great AI energy squeeze will need more than data centres](4fd66b27-f51b-4029-af3a-f5521368046f.md) · *gillian-tett*
+- [Objectify me: furniture, fetish and feminism](bb27a523-2064-4056-8c24-85c0b36ff4a9.md) · *ft*
 - [Springer Nature shares surge 8% on first trading day in Germany](6905d256-787b-433b-9272-fd1100b05fbc.md) · *equities*
+- [Fifa rules on player transfers break EU law, says top court](53356e64-65c6-4cdc-a311-d665d7bf5d9c.md) · *ft*
 - [Saga is still battling its private equity legacy, a decade on](54e39aea-e72a-4bbf-8782-40a178911393.md) · *lex*
+- [FT Weekend Quiz solutions](287e9c62-1914-4be6-9649-8a390a27ff34.md) · *ft*
+- [Inside the Beirut suburb emptied by Israeli strikes](3862fa99-d9f2-4832-859a-91319719ec7f.md) · *ft*
+- [Meta debuts AI filmmaker in challenge to OpenAI’s Sora](00c9ce12-68f7-4fdd-a35f-8a66cc63420d.md) · *technology*
+- [Strong US payrolls bolster case for gradual easing](8b4cdb49-f838-4e8d-9a6c-470eb4e5111a.md) · *ft*
+- [In British politics, the centre no longer holds](41199cae-7405-40b0-9085-c16a5aaf3efa.md) · *ft*
+- [‘Let’s be more normal’ – and rival Tory strategies](fed7b4b5-dc19-482a-ae76-cbf5e67db89a.md) · *ft*
+- [GB News faces ‘significant’ fine from Ofcom after UK court ruling](5b390911-5e6f-422d-931f-ac0ec16fc78b.md) · *ft*
+- [Is the Middle East on the brink of an ‘oil war’?](3f415426-24a3-4013-9558-e4b6cf8d0575.md) · *markets*
+- [Shein’s elusive founder holds pre-IPO investor meetings in London](df70de35-1b35-4659-9862-584bfc921dfa.md) · *markets*
+- [Thames Water risks falling behind on crucial equity raise, potential investors warn](bb189dd8-fe9e-42ff-9b30-7b4afab4ee8a.md) · *ft*
+- [The UK marketing exec who turned bedtime stories into a cartoon world](3510b211-b39b-499f-a390-b9dd1275391e.md) · *ft*
+- [Directors’ Deals: Adderley family cuts Dunelm stake](946047e7-409c-4e42-b980-00815a0b3b71.md) · *ft*
 - [A year of war in the Middle East](5d35e43c-be8a-476e-962b-2922ac255b09.md) · *ft-view*
+- [EY ‘failed to access key register’ at failed NMC, $2.7bn legal claim says](ddbc0282-6aec-4bb5-bdb6-167564d3d532.md) · *ft*
+- [How Netanyahu is ‘running rings’ around Biden](547c2d73-18f8-4af7-b49c-c916b7a9e12c.md) · *ft*
+- [Letter: More than a great perfume](06c24fc2-913d-4b68-9bd7-21ec8941bb64.md) · *ft*
+- [Letter: Hats off to your Paris fashion correspondent](391782b4-3393-413d-ae29-fbeb07c42b33.md) · *ft*
+- [Letter: Business of war in the age of AI was depressing read](69cec38d-e5e7-4198-a384-1dbd4b66a850.md) · *ft*
+- [Letter: Hotly contested](39c4510a-e355-44ba-9104-451591e85200.md) · *ft*
+- [Letter: Riding two horses — they manage it in the circus](38faf8a7-aed0-4121-9a12-d7240e4a91db.md) · *ft*
+- [Letter: Rauschenberg and Bell Labs had meeting of minds](9d74ce94-d7bb-4546-9fbb-b947c9e84cee.md) · *ft*
+- [Letter: Debt creativity can dig UK out of its public finance black hole](71a85ac5-0dc2-4cc2-aff8-f9f34efc1d27.md) · *ft*
+- [FT Crossword: Polymath number 1,303](d7f1defa-6a92-4770-b5ff-e2d10e67356c.md) · *ft*
+- [FT Crossword: Number 17,860](c58def80-1093-4f54-a023-d67a652c3ec8.md) · *ft*

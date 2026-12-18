@@ -1,6 +1,6 @@
 # 2024-06-07
 
-179 articles · [June 2024](../README.md)
+191 articles · [June 2024](../README.md)
 
 - [The Indian ‘kingmakers’ set to prop up Narendra Modi](b57cbb44-b769-4c2c-a2d9-383fbc819c82.md) · *ft*
 - [Letter: Another scenario in the ‘Putin goes nuclear’ analysis](930f1d47-c8b0-4b67-84d3-c34487b237c0.md) · *ft*
@@ -19,6 +19,7 @@
 - [What zebras can teach us about international trade](e355a827-61b0-4399-a612-61f1ead88dde.md) · *ft*
 - [US tech sector pressures Chinese venture capital to divest](4fb99b07-159f-4539-8e50-e85d66c585e6.md) · *technology*
 - [There are risks lurking in the world of private capital](9883114d-553c-451a-9af9-a2686ff2a822.md) · *markets* (gillian-tett)
+- [The latest concert must-have? Stylish earplugs](caa1c68e-cc5f-4ca9-83de-4c8d0e922cba.md) · *technology*
 - [US lobby group PPHC acquires UK communications firm Pagefield](6d470720-e5b9-463b-a5cf-312bf14ec313.md) · *ft*
 - [When is it OK for economists to experiment on people?](df7c0a50-dcc6-4b3a-b3dc-22f742125421.md) · *ft*
 - [Kaytranada’s Timeless album review — meticulous but middling](4f1dbb72-a998-473a-a1a7-38c1677da224.md) · *ft*
@@ -28,6 +29,7 @@
 - [Are investment trusts the new Japanese equities?](ccfc988b-8b2c-423c-95f7-6e60f971d8f2.md) · *markets*
 - [The luxury ‘store wars’ cleaning up the Champs-Élysées](52a26c9c-0e93-484b-8263-cae8ba46a57c.md) · *ft*
 - [South Africa opposition group claims Russia is funding Jacob Zuma’s party](4b88d21b-a882-43ef-846d-fc13870faee9.md) · *ft*
+- [Ukraine ready for EU membership talks, Brussels says](a3b02cd2-267f-4633-80a7-c88f2bb2fa87.md) · *ft*
 - [How to wear denim for work](d914ea3a-84ce-46c9-b7eb-8dd1d86a736d.md) · *ft*
 - [Silicon Valley in uproar over Californian AI safety bill](eee08381-962f-4bdf-b000-eeff42234ee0.md) · *technology*
 - [Weight-loss ETFs demand some heavy thinking](f1609e9b-75fe-4f7e-bb6b-b66a4eacc530.md) · *markets*
@@ -38,6 +40,7 @@
 - [Jane Hartley, US ambassador to the UK: ‘I call it the essential relationship’](48d71366-564e-42c0-a4f9-840e71398e38.md) · *gillian-tett*
 - [How Liverpool and Red Sox owner John Henry won it all](919b2e46-0c2d-4eca-ac7f-0507d86dc0b5.md) · *ft*
 - [Woman sues Netflix for $170mn over ‘Baby Reindeer’ link](cba8ee53-0d56-45e6-886b-31751317898d.md) · *technology*
+- [Why the EU parliament vote is just the first stage in a political shake-up](cff15498-8c86-4631-8aca-e3e428d3a035.md) · *ft*
 - [Here’s your critique of our attempt to make the ‘perfect sellside note’](3ff81dad-2d4b-4b87-a7b3-fa43b988f31f.md) · *alphaville*
 - [Musk’s $56bn is not the problem](2d01db00-e120-4b9f-9d48-75bc5a438e1a.md) · *unhedged* (markets)
 - [China’s exports surged in May](1d236b46-1a65-48b7-b3d6-faa0849d3d3f.md) · *ft*
@@ -76,6 +79,8 @@
 - [BBC 7-party election debate: As it happened](9f6b5814-5145-4eab-accc-964bce51102a.md) · *ft*
 - [BBC 7-party election debate: As it happened](9fb3cfa4-d4da-4030-8b31-99530de8f0f8.md) · *ft*
 - [BBC 7-party election debate: As it happened](a2511fd6-af6a-4541-81b8-92f3fac64dbe.md) · *ft*
+- [BBC 7-party election debate: As it happened](a3dd5166-ede4-428a-b48f-571b6baa507c.md) · *ft*
+- [BBC 7-party election debate: As it happened](a412631d-3c65-4c88-b3e2-4891b7885d36.md) · *ft*
 - [BBC 7-party election debate: As it happened](a77ba6c8-12a2-4741-8cd3-eae186f00765.md) · *ft*
 - [BBC 7-party election debate: As it happened](a95f50ff-4b87-4d88-a127-bf746cd85e20.md) · *ft*
 - [BBC 7-party election debate: As it happened](ad09a93d-84a5-498c-b3af-864fa1d45e4d.md) · *ft*
@@ -88,6 +93,7 @@
 - [BBC 7-party election debate: As it happened](c9bd5601-bfdd-4b98-9e92-bcb4ce0192e4.md) · *ft*
 - [BBC 7-party election debate: As it happened](cf5a11fb-a935-451c-90fc-21d1a9efa7ea.md) · *ft*
 - [BBC 7-party election debate: As it happened](d1b2a231-0465-4f8e-bc3f-3e1312e5f434.md) · *ft*
+- [BBC 7-party election debate: As it happened](d649d331-88cc-44d1-850d-54a04624042e.md) · *ft*
 - [BBC 7-party election debate: As it happened](d7e39f51-9cee-4377-9e63-26733682337f.md) · *ft*
 - [BBC 7-party election debate: As it happened](e4a7548b-f44b-4e79-82ac-d5d2e15ea860.md) · *ft*
 - [BBC 7-party election debate: As it happened](e5084ba6-68d2-4edd-9252-7552be0bafb7.md) · *ft*
@@ -117,6 +123,7 @@
 - [Amazon breached UK’s Russia sanctions, claims ex-employee at tribunal](f28377a1-432b-4f29-8544-e5ec7ac1cab9.md) · *technology*
 - [Shock Values — how inflation shaped American democracy](803809f4-775e-4524-986f-f32eb2bb73e9.md) · *ft*
 - [Real-world prices catch up with Chelsea’s houseboat community](0f61258d-dc85-4729-8c57-d5f0cd25e0de.md) · *ft*
+- [First Solar is the clean tech sector’s meme stock bet](d44bfb4f-4455-4462-b4a0-c8edde87267c.md) · *markets*
 - [You can’t call a company Scorpio Bastardo](0d32f45c-93c3-4841-9f82-75f76981a1b3.md) · *alphaville*
 - [Imperial leads the triumph of technology universities](05c9d910-1f74-4d0a-884f-246bed831068.md) · *technology*
 - [European Central Bank policymakers warn against ‘autopilot’ approach to more rate cuts](8f3dc687-ba67-454a-857c-35e446702c72.md) · *ft*
@@ -129,8 +136,10 @@
 - [FT Weekend Magazine Crossword Number 694](84893ab6-96f9-4c28-89bd-29dc772ef692.md) · *ft*
 - [TDR to acquire majority stake in Asda as Issa brothers split empire](748d864e-41c2-4faf-bd61-7ae49c9f1a9b.md) · *markets*
 - [Serco faces landmark shareholder lawsuit over mischarging scandal](4ec51149-7d62-44d5-b9d5-2f65245eacee.md) · *ft*
+- [US labour market powers past expectations with 272,000 jobs added in May](d5f312eb-e07a-44a2-a7eb-8b369c029071.md) · *ft*
 - [The seeds of the Tory collapse were sown in 2019](e09c3a03-2cd8-47de-9c9a-7e9726fbb1e3.md) · *ft*
 - [Cannabis stocks have failed to produce an investment high](de36eb98-f28d-4594-9ae6-624d25802777.md) · *lex*
+- [As goes India, so goes . . .?](a80118ac-a233-4502-a9af-6b5613887333.md) · *ft*
 - [Tory morale plunges](55d33182-822e-4af0-85f4-08c6cece878c.md) · *ft*
 - [GameStop stock drops on share sale plan and Roaring Kitty livestream](c2293c65-5aba-43ea-b7dd-21190baa94fc.md) · *equities*
 - [Singapore secures last conviction in $2bn money laundering case](28e9115d-6ab4-4a9a-b57d-defd4968f736.md) · *ft*
@@ -138,6 +147,7 @@
 - [Strong payrolls challenge Fed labour market narrative](8890a7cd-f04c-46e7-bfba-3ae985c67e22.md) · *ft*
 - [The next UK government faces tough choices on green energy](e08e1768-4414-41fc-8cc1-8a42c414d6bf.md) · *markets*
 - [Former BP boss calls for end to new North Sea drilling licences](f5f2d5be-f522-4215-9d94-6c666c514b8a.md) · *markets*
+- [Should you rent or buy a home?](b723852f-a5da-4083-ac05-c3d4a4399539.md) · *ft*
 - [Italy’s Meloni government sparks outrage with stamp of fascist figure](5b3e0e2b-eff9-45d3-a654-d93d3d958761.md) · *ft*
 - [Tesla looks to cut award for lawyers in Elon Musk pay lawsuit from $5.2bn to $13.6mn](2a9bec67-c7aa-42ff-b14b-428785a89741.md) · *technology*
 - [Traders place record bets ahead of UK election on carbon credits price jump](bdbd165c-c830-43a6-89c1-3ce2bec08b51.md) · *ft*
@@ -167,6 +177,7 @@
 - [Lead fund manager in Allianz fraud case pleads guilty](5db296c3-b5bf-47f1-8521-047dc17432d2.md) · *markets*
 - [Letter: LA Phil had me guessing](7e955ec5-30bb-4c65-a027-fdbd618f7dd2.md) · *ft*
 - [Letter: Sunak-Starmer clash and that nursery rhyme redux](b4ed500d-b934-4505-a82c-2a9d468880d1.md) · *ft*
+- [Letter: Aviation community has been asleep at the joystick](b26151d3-c15a-4ace-ad43-f965ab590ee3.md) · *ft*
 - [Letter: How Bee Gees anthem lives up to its name](2cfb04ec-3b68-46ff-8b18-6635aaea96f1.md) · *ft*
 - [Letter: Selling chickens at that price is just not sustainable](ad73b75c-0fe0-46b3-b90e-7ba5269cfbae.md) · *ft*
 - [Letter: Why Texas gas boss dances on graves of my ancestors](399ed6f0-a96c-41b5-a71d-80c886ca1af6.md) · *ft*
@@ -174,6 +185,7 @@
 - [Letter: Conformist or risk-taker — Peter Brook’s view is clear](ea348c79-ff31-4bf5-871a-41d8fd7bcdbc.md) · *ft*
 - [Letter: A cricket class act? Fiery Fred vs the future bishop](d24f4905-0beb-4d96-a47e-950ad02cfc10.md) · *ft*
 - [Letter: What about an article on the digital frustrations of oldies?](a1fe6331-e94f-47dd-b18b-42c3388f2516.md) · *ft*
+- [PwC asks for silence from departing staff in programme of UK job cuts](c1c1eaab-0eda-46da-b530-cf3d42c351eb.md) · *ft*
 - [Correction: David KE Bruce](0a7b81d6-9d44-4287-a119-988f82fe72f1.md) · *ft*
 - [Danish prime minister assaulted in central Copenhagen square](bb27c8d8-8eff-4bb9-be50-98d07c55ca7c.md) · *ft*
 - [Penny Mordaunt concedes Tories have overseen record tax rises](66262b4b-aa18-4d62-bf58-775f289dfe13.md) · *ft*

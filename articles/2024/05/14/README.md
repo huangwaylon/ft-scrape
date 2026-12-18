@@ -1,6 +1,6 @@
 # 2024-05-14
 
-149 articles · [May 2024](../README.md)
+150 articles · [May 2024](../README.md)
 
 - [Letter: A Canuck’s breakfast blues](efaad52f-6b7f-4046-af7d-51f20d8f0b87.md) · *ft*
 - [Letter: Not quite the end of the road for dirtiest fossil fuel](1dc1d106-bb61-4ff4-b935-9da1c7cae89c.md) · *ft*
@@ -146,6 +146,7 @@
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](ed9c5da0-7ee2-4b88-aa64-99484f05e8de.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](f13ea481-129c-454a-ab4f-ab07cbac3fd3.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](f1cdfa7a-dd68-463b-8259-f69444b3a03e.md) · *ft*
+- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](f8aa0772-701d-4e95-bb8a-a41585c72de6.md) · *ft*
 - [FT Crossword: Number 17,735](93332dae-f29a-48cd-86c3-f4d558c6398a.md) · *ft*
 - [UK lacks skills and capacity for big infrastructure projects, MPs warn](85486b00-7344-4ff5-8f74-f10405667627.md) · *ft*
 - [Taxpayers spent ‘800 years’ on hold to HMRC, says UK spending watchdog](1f9f7b78-8e15-4a07-be00-99275905db71.md) · *ft*

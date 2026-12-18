@@ -1,15 +1,129 @@
 # 2024-09-30
 
-11 articles · [September 2024](../README.md)
+125 articles · [September 2024](../README.md)
 
+- [Letter: How fitting. A Big Tech ad on ‘Talk Like a Pirate’ day](d68ac70e-972a-42c0-9eaf-0893add42102.md) · *ft*
+- [Letter: Child benefit — raise it and make it universal again](c4feccdd-bcab-4e9b-a13b-0b4af0242df9.md) · *ft*
+- [Letter: Have Uefa and Fifa not heard of the climate crisis?](f3f40e1f-2d0e-4341-b894-0f532018620e.md) · *ft*
+- [Letter: Wellbeing requires a shift in how success is defined](8c484e09-6d13-4b32-939a-6428d2a81194.md) · *ft*
+- [Letter: EU focus on protecting the consumer is stifling innovation](b74e10ff-76f9-4bb8-baa8-0ce8a04aca10.md) · *martin-wolf*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](02693cd0-9bf1-4544-9e5e-088efce6c4da.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](0cd1ed85-202d-4176-9ef3-7b8ae53c7e94.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](1c8f98b5-ba46-4e72-8a9a-b270fc340da6.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](3709e2b5-3def-4ce9-b662-e3b8d2aee8fa.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](4295bfcf-3cb0-4b27-b96d-a16225eff75d.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](43d1fc39-28f7-4c9a-b1e7-311926a9f96b.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](44c926b3-286f-4ee0-bbc7-77afedf31b72.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](4527fd3e-b4a5-4120-a150-94a11280604b.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](48d9d18c-be7b-4324-af58-6c3be50b1ce3.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](5897c309-3f9c-425f-9ee0-2b16c70ce538.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](59756cf6-1c2a-48e9-8d04-d84e1501badc.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](5e4ef34e-200e-43f6-bd5c-9511d12edab7.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](6179f73d-5b85-48f3-8ecc-95544497caf0.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](6231a457-c041-4792-a760-b3446d920c35.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](6b6a6465-03e7-4ea0-8f2d-985f1747c1c3.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](6c4679c6-0177-4501-b94f-ba5ef40d8a57.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](74f63657-3502-453b-9539-e44249f3bdef.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](79b335fd-a29b-481c-b0af-4f0ea3aeb7f0.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](7c282d66-c37f-4b29-9522-688af1e6f638.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](830bc4b5-f6cb-4ea1-bc68-75ae48150a36.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](86be8635-af32-4b0f-9cbb-ae8f723403a7.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](a0c54779-318a-43d7-835a-b501f4156fbb.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](c59761d4-7534-4313-b356-c51f4c2eb71d.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](c6593181-e1c7-4741-868a-34e0081b12e3.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](cf50fdb9-9dac-4abc-b8cd-e9f5031b964e.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](d70ec15d-54e7-4584-b910-f58a015ee975.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](d90c05ee-de88-445e-9a48-73ecec8f2f77.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](ddaf8abc-414a-49c7-95d3-1cbb6ab4de7b.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](de3d9787-d81f-4dd1-b8e6-07b6d9f2f27a.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](e14cbec9-9a3e-4ea5-8294-eb5c723afc86.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](e68cd136-4e95-421c-98db-dd2334dedaf0.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](f2a7c161-e39c-4d69-8fe8-d7d2f468c955.md) · *ft*
+- [News updates from September 30: Israel poised to launch ground operation in Lebanon; Powell signals November quarter-point rate cut](f527f3a7-0671-4665-a592-f652e57a7768.md) · *ft*
+- [Transcript: Swamp Notes — Harris and Trump pitch their economic visions](d5a408ec-2ff9-47e8-b7e9-ff39b727a6af.md) · *ft*
+- [Octopus Energy CEO: ‘Most entrepreneurs are not lovers of risk. They’re lovers of control’](eead7c2f-83fa-4165-848d-d73b24a17e65.md) · *ft*
 - [Japan’s incoming PM Shigeru Ishiba calls snap October election as shares sink](d21b769c-a6b2-488b-9b11-8e698404c619.md) · *equities*
+- [AP Møller Holding throws weight behind cutting fossil fuel plastic production](e9407b6f-eee0-4c98-880d-fd12f0a48aff.md) · *ft*
+- [UK banks divided over charging scam victims £100 for reimbursement](4553e1d7-2d68-46f6-9971-6d278ecede49.md) · *ft*
 - [Beijing pledges further boosts to ETF industry](9c6e65bf-cf16-411c-a0a3-29fc0c1a35a2.md) · *equities*
+- [Private equity’s ‘layered leverage’ needs more scrutiny, says PGIM chief](54b21fc2-96b7-43de-b98a-594d96a04af3.md) · *markets*
+- [Investors pounce on ‘once in a decade’ trade in European property bonds](d78648ea-6c7f-4ab6-b2bf-04520ee43664.md) · *markets*
+- [Fossil fuel projects face higher bar in UK as legal challenges mount](0fd9b263-91c6-4804-913e-2f594f1b2bb8.md) · *markets*
+- [EU joint gas-buying effort fails to ignite market](59068634-636b-4ddf-b37a-0007067c85cf.md) · *markets*
+- [Want to shop smarter? There’s an app for that](2a18aae5-f09a-4dea-8c0c-cfa581cf5439.md) · *technology*
+- [London’s bistro boom](b8689a26-7c04-4cd2-98c5-e16be96e0c86.md) · *ft*
+- [The Wonder of Stevie podcast review — unabashed celebration of a musical colossus](f8ed3f43-5313-40f6-bc6b-77d7a71f027c.md) · *ft*
 - [Reeves struggles to escape from self-imposed restraints](58edcb35-e329-4a8c-9956-39167c305564.md) · *martin-wolf*
+- [Japan’s biggest pension fund faces more pressure to deliver](63aa94db-99f7-4507-b70f-5b2c67531088.md) · *markets*
+- [The return of fiscal risks](62f70e50-4ee4-4c2f-9aa2-f3046bbe7bf1.md) · *ft*
+- [Geography class: Keir Starmer to ban TV junk food ads before 9pm in UK public health drive](4b50f765-143d-41a1-9e3b-0fee0bad1c68.md) · *ft*
+- [IB Geography class: AC Milan in talks to promote war-torn DRC as tourist destination](ec5574bd-2d25-42ca-9455-39396efbb39d.md) · *ft*
+- [Politics class: Can you mastermind a US presidential campaign?](1e994ec7-d869-4fc4-ad0a-b5d708a9f650.md) · *ft*
+- [Transcript: How to cut government debt, with Robin Wigglesworth](9de4c1eb-793c-4ba9-98e5-2b820388222c.md) · *ft*
+- [EU ministers scramble to find a response to Middle East carnage](b4557e03-af8d-4bf2-a890-9fd6718637ad.md) · *ft*
 - [How to measure liquidity](3c5cc389-a563-4413-ae83-8c7a0a6a1b97.md) · *unhedged*
 - [What does Trump’s $100k watch tell us about the future of luxury goods?](dc255217-dd18-4331-bf4d-347bd1776d29.md) · *alphaville*
 - [FTAV’s further reading](3af5e4ed-bb2b-4cad-8e08-68136c9757bb.md) · *alphaville*
+- [Stellantis and Aston Martin shares fall sharply on profit warnings](4814507e-3c2b-470d-a88a-ce47e0ee9e54.md) · *ft*
+- [This Tory conference reads like a familiar story, risking a longer spell in opposition](78e4918f-41b3-4a8d-89df-d12856b10cbf.md) · *ft*
 - [And the winner isn’t . . .](b1d8bf3e-d0c6-4428-9fc0-57e4bae4e959.md) · *alphaville*
 - [Chinese stocks surge 8.5% in best day since 2008](2e3b583f-a7f7-4aa1-9b69-da6c8ff6e0e1.md) · *equities*
+- [Ukrainian energy minister censured over response to power grid attacks](69b56215-c373-45a6-b52e-c1ab403565d5.md) · *ft*
+- [Austrian parties start coalition talks after far right win](b93b125e-946e-4daf-b74a-678630f6c4de.md) · *ft*
+- [The Peepshow — a remarkable new look at the Rillington Place murders](473ab533-c6bc-4b11-b4e8-fac4e01c183e.md) · *ft*
+- [Have CEOs really gone quiet on climate change?](df7310c8-3e17-4eaf-bcf2-207865f45c01.md) · *markets*
+- [Frasers Group makes £83mn offer for Mulberry](e111f568-d806-4bdc-bf5e-a8860cba44e4.md) · *ft*
 - [Is Harris vs Trump impacting the economy?](f864f439-9630-42e8-9582-bed0b144694c.md) · *alphaville*
+- [Kemi Badenoch says UK minimum wage is harming businesses](fec4256c-56b5-4b45-aaa1-e22643cb0706.md) · *ft*
+- [Chess: Carlsen and the elite in London for Global Chess League](b0fcd299-609b-42fe-bc49-32834310ca14.md) · *ft*
+- [What swing states want](ce52e234-87b9-42ba-b3bf-fcd1029ac7f2.md) · *ft*
+- [Vodafone and Three offer UK regulator new concessions on £16.5bn merger](14496d6d-37b3-4b5b-93ee-70c0ef0baddc.md) · *markets*
+- [Janet Jackson sticks to the script in London show after unwise Kamala Harris comments](bf7abbb2-2c90-4021-a69a-930fadf95e8b.md) · *ft*
+- [Roche plans to launch drugs and slash development costs](a6bf0e1b-278d-42c0-8888-06a3d9da8933.md) · *ft*
+- [CME expands lithium futures battle with LME as battery demand soars](105683ee-23d9-4657-b509-9b6eb27bcfd3.md) · *markets*
+- [New challenges put the Bretton Woods institutions at a crossroads](aac498ea-eaa3-40d9-8886-2b700254f984.md) · *ft*
+- [Simon Case steps down as UK cabinet secretary](1541727a-fada-4446-b3a2-126b56ef6401.md) · *ft*
+- [Russian defence spending to rise by a quarter in 2025](c91e1341-ea48-46e0-b87d-353ae113e5b9.md) · *ft*
+- [Israel poised to launch ground operation in Lebanon, US officials believe](61379bd8-58be-4c43-8593-9057896158a7.md) · *ft*
+- [Why China needs a ‘Three Arrows’ strategy](e6e1d130-5f2e-446a-9120-16e98dd9a8a8.md) · *markets* (equities)
+- [TPG takes on pay-TV bondholders to ride to Ergen’s rescue](eabf9a49-e246-48b1-b29b-0582f83be889.md) · *lex*
 - [Deadlines, schmeadlines](e4bcc407-53b4-4d72-91b1-9781a34081ca.md) · *alphaville*
 - [Israel’s hammer blow to Hizbollah](0a89e6c9-d902-437e-92fd-1aa4a5a974d9.md) · *ft-view*
+- [US gunmaker touts Trump-themed ‘MAGA Patriot’ AR-15 assault rifles](a2a4ce3a-a59f-43b4-822a-e056aa0c52d6.md) · *ft*
+- [US group plans one of Europe’s biggest deals between buyout firms](bc53a7e4-b73a-4ecb-8c15-33ac4e41d3ad.md) · *markets*
+- [LVMH sells Off-White streetwear brand founded by Virgil Abloh](449425d1-43cd-4edc-943f-baea0fd47863.md) · *ft*
+- [Joe Biden accuses Donald Trump of ‘lying’ over White House response to Hurricane Helene](2d826593-7156-4066-8409-a98f12ec6f10.md) · *ft*
+- [FirstFT: Israel launches Lebanon invasion](12c6957c-e8e6-488f-8545-d34c8ab9c3c9.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](0264d849-af5a-4130-b50a-366e79bc956b.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](148611e7-dd32-46ed-9d89-8d6a27f2ed9a.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](1652edc3-cc0b-4520-9750-2f7e3edea0e4.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](2400b177-59e6-4d5b-bc69-cbe401d3013a.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](2824248e-80e0-4e4b-8bd3-2525ccbcb1fd.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](345869a7-e133-4c05-abff-695b5e3aa111.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](4c474b95-2640-4d9e-bcfd-1e7f9736c7cc.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](50407c23-852f-4092-b8d1-8b796bd4f789.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](59ba46ce-8923-403c-ac62-621a5505aa50.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](626bd851-9802-4290-b684-b753175f0c3b.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](63b708a8-6bdf-4159-83be-3cc6c9d75846.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](6e19a20e-7f22-411a-9a4d-f6d4854f3e59.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](6f445bbb-ed27-45ce-a4f1-9f0e62f35530.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](728c5e33-3f7e-4e7e-a579-cf4ec23c465f.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](782d431e-544b-45d1-855d-db704b0a0c40.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](7daf9651-3e89-46d9-b3a0-acf2984c000c.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](85dc447e-9ff0-435e-afd7-ea72cc6b2c43.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](8ec5f2b2-3f3b-4df8-8cc9-db587ad31281.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](ab9e462f-4bad-4ad6-86e0-360872d72ee0.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](b745edfb-8dcc-4c32-a46d-4e2ceda96aa6.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](b7ca36e2-e54e-4cee-8420-237211703eaa.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](bc1acb25-48ce-497b-b744-d1c7f2150027.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](be8bef4e-6ad1-401b-aa50-96ab42e2ce44.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](cf3036c4-1cea-40a7-8863-801598236a0c.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](d2d3ab47-396e-44d7-a47c-e13a6e9f6cf9.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](de0851eb-e180-4234-a29c-1efc38f0e514.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](de27a85a-9972-44d5-bc00-cd070776a207.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](ea9bb826-ef8e-4901-ac6a-a02fb2f30e20.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](ee0d629a-5542-4b20-ab3b-067e1b405b08.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](f92d1a12-50eb-4e06-9515-6c47253e757e.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](fa3bc38f-5bd8-42ba-9063-b68b8a078d6d.md) · *ft*
+- [News updates from October 1: Iran launches missile attack against Israel; Netanyahu says Iran ‘will pay’ for attack](fa995366-743c-4e5f-a7ba-9a87a43be520.md) · *ft*
+- [FT Crossword: Number 17,856](4f0a53f3-c546-405c-bd3d-88613bcbb615.md) · *ft*

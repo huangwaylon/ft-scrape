@@ -1,19 +1,68 @@
 # 2024-09-13
 
-15 articles · [September 2024](../README.md)
+64 articles · [September 2024](../README.md)
 
+- [Letter: Regulator puts us at risk of weaker scam protections](ba8c09f3-dfb9-4f4c-b452-8f69709aa47a.md) · *ft*
+- [Letter: Brussels ‘pearl clutchers’ must back Draghi report](96c24150-2ca4-45a5-893c-b30faa6669e3.md) · *ft*
+- [Letter: China’s low-carbon steel ambitions have way to go](1a2491dc-0b7b-4488-a1ed-fc9dc4c922d8.md) · *ft*
+- [Rise of the Indian tourist: travel industry pivots to next big market](8cfcaf31-e5d6-48a3-897e-c7e1b220d60d.md) · *ft*
+- [AI moves along ‘hype cycle’ to make its mark on legal profession](8dbeecee-c242-4b22-987b-96b492f27d1e.md) · *technology*
+- [In-house legal teams start to see AI gains](285f1c78-6deb-47ac-b5d3-1b59b78e15c1.md) · *technology*
+- [How Gabon’s debt-for-nature swap survived a palace coup](89e75a94-297d-47f1-b97e-5ab7750cce4b.md) · *markets*
+- [Lawyers usher in City of London’s new dawn](a16511d6-64df-483e-b608-12a5137fea7b.md) · *markets*
+- [Jazz at Lincoln Center Orchestra with Wynton Marsalis celebrates Max Roach centennial — album review](dcf7b287-8a31-4dbe-979f-50aa1013b934.md) · *ft*
 - [Stockpickers: Gamma could be one of many to exit Aim amid rules threat](c2e5cff5-497f-4520-9963-2324bf3f2ade.md) · *equities*
 - [Investors pile into Coca-Cola and Colgate as recession fears grow](c77e94a9-2dc0-4dad-bb1c-8db957f88640.md) · *equities*
+- [Why Grenada is the Caribbean island to visit this winter](90263c4e-d156-4aca-924d-1272b9de0fae.md) · *ft*
 - [How SEC mobile phones can signal an imminent stock price drop](d4f725ee-9923-4e37-bbfc-b040f519476c.md) · *equities*
+- [What the struggles of dollar stores reveal about low-income America](4fd6ae31-520e-4e2b-ae06-4f45218c4fdf.md) · *ft*
+- [Abu Dhabi bids for Germany’s industrial jewel](dcf27baa-7b4f-4e57-92ba-54467dba96bc.md) · *ft*
+- [Business of law: best examples in legal work](7a478e58-6c96-45fd-a23f-18075be3f8ea.md) · *ft*
 - [High pressure, long days, crushing workloads: why is investment banking like this?](b1161581-e623-4d06-92fa-49106fd6c1b8.md) · *alphaville*
+- [Practice of law: best examples in legal work](20c965ed-3072-4447-8004-915db1713b18.md) · *ft*
+- [Adrian Cheng: Hong Kong’s third-generation property scion under pressure](ec0b9ff7-330b-45ed-8cc4-5ac8c2e87877.md) · *ft*
+- [How do we know the money we give to charity will be well spent?](27fc0351-d687-4f26-9b9c-f90ebe8f2c45.md) · *ft*
+- [Russian attacks are breaking EU electricity market, Greece warns](eeb2b9c2-448c-4254-8ffe-7b6a433d45d6.md) · *ft*
 - [Why EU support to Ukraine once again hinges on Hungary](0791ddb3-33ec-4863-8983-6908a706d573.md) · *equities*
 - [FTAV’s further reading](576222c8-a76b-4130-8f48-735574c3b346.md) · *alphaville*
 - [Alan S Blinder: ‘The stars look like they’re aligning for a soft landing’](7aab21f6-3d92-4103-90ac-a179872c1c6b.md) · *unhedged*
+- [UK regulator demands changes to £16.5bn Vodafone-Three merger](32f835ac-05ab-48d1-8f56-11abf1e51122.md) · *ft*
+- [Pink Floyd in talks with Sony over music rights sale](fa50be3f-45a1-4943-8c01-f9d4092da1e6.md) · *technology*
+- [Grace Coddington’s guide to the Hamptons](9c068ad6-0ecb-401b-b5a3-4378a9735fd0.md) · *ft*
+- [China to raise retirement age for first time since 1978](56d8151e-8373-469a-bea7-11c00eb3ed16.md) · *ft*
+- [Pravin Gordhan dies after life fighting apartheid and corruption](5b19bac5-bdeb-4199-aca3-34b5357f949b.md) · *ft*
 - [How modern dating exacerbates inequality](6d1fb11b-2c98-4a2b-b031-23f093c955d2.md) · *alphaville*
+- [Ask Shrimsley: do I have to sing the national anthem?](6fa7e63f-d74d-4335-93d4-4614bc65d0b1.md) · *ft*
+- [UK court quashes Cumbrian coal mine plan](e22294f4-2881-4615-96df-d6790e28be37.md) · *ft*
+- [Fed mulls a 0.5 percentage point interest rate cut](827d02e3-955c-4342-80f3-80e32654231a.md) · *ft*
+- [Meditations for Mortals by Oliver Burkeman — time to embrace our imperfections?](3a086858-4e38-479e-ac2e-705dcbab6f3f.md) · *ft*
+- [Why Elsa Morante’s work still resonates today](0cd36f96-4405-4940-8a39-1520001d4cdf.md) · *ft*
+- [Painting the Moon: ‘It felt as exciting as exploring a foreign country’](bff8e3e8-57e0-4f82-98e5-50b7e48a2d3a.md) · *ft*
+- [Exxon chief executive keeps door open to future shareholder litigation](0d8f7314-f160-461e-9f76-10dca67c0be1.md) · *ft*
+- [FT Weekend Quiz: viper deaths, e=mc2 and British public schools](5eab14b6-3f50-40fb-81c8-5ab25051a293.md) · *ft*
 - [Can I buy emerging stocks without touching Asia?](b141a2f9-74de-42f9-9397-f3806f229bf9.md) · *equities*
 - [The rise of tourist taxes](e35fb03f-7599-4a47-84af-95a75600a181.md) · *ft-view*
+- [FT Weekend Quiz solutions](491c0259-2d8f-4752-8ce5-4a190a9b4bff.md) · *ft*
+- [FT Weekend Magazine Crossword Number 708](b9a67566-a3c4-46a7-8eac-6375be5734b8.md) · *ft*
 - [Is the surge in US auto loan defaults to 15-year highs a reason to panic?](c3dd7d47-eabb-4b5d-b5ae-b3831deb5ef5.md) · *alphaville*
+- [Harris vs Trump: who will win the 2024 presidential election?](fb75eab5-e230-43c3-9082-25e888faa83f.md) · *ft*
+- [It’s still the economy, stupid, for Kamala Harris](5e52fb76-14d1-4bff-a524-fae1e5976dd3.md) · *ft*
+- [Reader callout: Have you taken out insurance you regret?](05cbe79a-6335-470e-8dc2-9ea7f302a1d2.md) · *ft*
 - [FTAV’s Friday charts quiz](c03672f9-57f7-47d2-9c64-652efee3da34.md) · *alphaville*
 - [AI will help Sony expand Japanese anime’s growing fan base](763ed378-ed24-49cd-ac5c-f2b8bde883ca.md) · *lex*
+- [Abu Dhabi’s Mubadala takes stake in Revolut](c718dcac-f3d4-4507-b4af-4cebfcfc0a05.md) · *markets* (technology)
+- [Germany should listen to Draghi](ac71e27d-d70b-48c2-8a04-21576bfac372.md) · *ft*
+- [London City Ballet rises again with Resurgence — review](ca2b9789-716b-47ea-b6fc-03fd08d0b03d.md) · *ft*
+- [Bed time for badger-proof bulbs](d69c2a0f-9119-4165-9c7e-2c149dbb6446.md) · *ft*
 - [China out in the cold for foreign investors](18666712-24af-450b-84a7-4258e71b685d.md) · *equities*
+- [Donald Trump re-election bid being derailed by far-right influencers, allies fear](4da6a546-6d4b-472f-87d8-0ba9c353f68e.md) · *ft*
+- [Why the battle for the post-debate narrative matters so much](330e2f67-111f-41f2-89d2-0f04639e4cd4.md) · *ft*
+- [Soaring coffee prices have Italians ‘afraid and panicking’](ccd7ef60-cef2-4b03-b4a4-63fa328546fd.md) · *markets*
 - [Trump Media shares jump as ex-president says he will keep his stake](10f421dc-76c5-40a4-bc63-4e1df3af6781.md) · *equities*
+- [Transcript: A terminal diagnosis for the NHS?](d67d526e-26de-4e96-8f0b-9093a73eba21.md) · *ft*
+- [Letter: Is dynamic pricing ban curtains for the exchange?](0dc74b9c-1cdc-4284-a932-1e4c78904081.md) · *ft*
+- [Letter: Middlebrow I may be, but ‘trapped’? Certainly not](a055ddca-87c0-41b5-848d-8a89a12eada1.md) · *ft*
+- [Letter: Wasteful methods can’t be brushed under the carpet](b59e1c41-e6f3-41cf-9331-d7fc1ef07b16.md) · *ft*
+- [Letter: Direction of travel](6ed977be-828a-4de4-82fc-2942ffe0b9f1.md) · *ft*
+- [Letter: Tate gallery membership and that Serota-Sewell spat](82239361-2e53-4877-b420-728b62f9a6bc.md) · *ft*
+- [Sam Bankman-Fried targets Sullivan & Cromwell in appeal against conviction](89e3d859-3a27-4d76-8b54-1e872b615f5f.md) · *markets*

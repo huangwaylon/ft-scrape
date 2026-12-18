@@ -1,7 +1,8 @@
 # 2024-06-24
 
-189 articles · [June 2024](../README.md)
+207 articles · [June 2024](../README.md)
 
+- [Letter: No easy far right answers](07c02dae-f09c-410c-8830-e31d3ee01c8f.md) · *ft*
 - [Letter: Why the EU should not support Serb lithium mine](8218037a-737b-44be-870c-f699ee71e87e.md) · *ft*
 - [Letter: Johnson’s memoirs will give librarians a headache](cde3c160-09b0-41fb-9fc1-8cc322f462e9.md) · *ft*
 - [Letter: Strikingly informative — but oh so depressing](4da6bd9b-a963-4465-b3d9-c358a1297ed3.md) · *martin-wolf*
@@ -24,6 +25,8 @@
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](5a2d8319-8687-4308-8149-6df733c7e9a9.md) · *ft*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](5c15a22c-9982-4fd0-8544-948c86eaaaca.md) · *ft*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](60ac3f62-ea49-4d10-9a58-c9edfd5445cb.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](62400b58-44bf-480c-8044-ec264b1e11ae.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](6d3431b1-4f0e-4621-bad9-def07bbd3ad2.md) · *ft*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](768481a1-60a9-45a3-87fb-8ea652d3469a.md) · *equities*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](807eb258-39f5-4025-9f48-e183bbee1b8e.md) · *ft*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](81cffb38-6a39-4940-8885-e43be8e1f6f0.md) · *ft*
@@ -43,6 +46,7 @@
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](cef2227f-acfd-4d7b-bad0-8c651a0c4407.md) · *ft*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](d0d8ac9c-978b-4e76-9a27-c0cf2a8ff739.md) · *ft*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](d3aae183-d303-41b3-b6a0-365b69c36f20.md) · *ft*
+- [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](db2d7030-8d3a-48fc-b4c1-1192f1775b32.md) · *ft*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](e3e18fc3-3890-47e5-a2f8-89e3e1940b99.md) · *ft*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](f76dd5ef-9a59-4bfc-a8fb-5a1a67161849.md) · *ft*
 - [News updates from June 24: Nvidia erases more than $550bn in market value; Zelenskyy sacks senior commander](faf7ee38-f86b-44d5-b854-1aa9b8664064.md) · *ft*
@@ -71,6 +75,7 @@
 - [What do women runners want? Pockets to put things in](0b4ccfda-4305-4338-9f43-335fb6760eb1.md) · *ft*
 - [Labour’s budget hopes rest on overly optimistic UK forecasts, say economists](5f8f9e45-0309-4433-b814-9806bd7b867a.md) · *ft*
 - [HPS amasses $21bn private credit fund as it plots expansion](a9370c47-d737-44f8-85a7-e513609075d9.md) · *markets*
+- [Transcript: Swamp Notes — Biden’s climate agenda runs out of steam](7e4791ae-c6df-4c90-b417-794c26dad8ea.md) · *ft*
 - [AI industry races to adapt chatbots to India’s many languages](0acc6e82-bf34-4122-91b5-15cd50c4ddd8.md) · *technology*
 - [Transcript: Books that help with election anxiety](7cfe6742-b1c3-4a05-b98d-df59d26a7cca.md) · *ft*
 - [Brussels rolls out its newest weapon against Big Tech](a3f0c372-a978-44a1-a0f0-948a00ad4eb3.md) · *technology*
@@ -104,6 +109,7 @@
 - [Blue Wall vulnerable to tactical voting as natural Conservatives turn against party](6d88c42a-8714-416f-9d7f-b52645f5c42f.md) · *ft*
 - [Mission to support fragile democracies steps up US election monitoring](70efc1c9-4299-49f1-9b35-d18ffbca17b3.md) · *ft*
 - [Attacks in Russia’s Dagestan region kill 19](d3cabea0-ba2a-4078-898e-1b8297425fe8.md) · *ft*
+- [Pringles packaging maker buys Eviosys for $4bn in rare buyout windfall](84e1a383-fb6f-4bda-b8b2-cd276772b468.md) · *markets*
 - [Green Day, Manchester live review — punk-pop intense with urgency and rage](910d02cd-b50d-4f92-9936-f8a3043bc845.md) · *ft*
 - [Prosus is earning its billing as the other SoftBank](fb3cab0e-c5c3-4df9-a39c-7ba5d9e17426.md) · *lex*
 - [And the FTAV chart quiz winner is . . .](1eef28e7-6aec-4a23-b8b9-c5b976d9b362.md) · *alphaville*
@@ -119,12 +125,14 @@
 - [Adnoc nears €14.4bn takeover of Covestro](36ddb9e6-d342-4dd9-9855-6b3e70dcd044.md) · *markets*
 - [Big business tries a dangerous dalliance with populist protectionists](84a7cba2-db0f-4cd2-a7c0-e3bf91a43da7.md) · *ft*
 - [Former EIB president Werner Hoyer under EU corruption investigation](9b531104-3e84-4158-a410-6921b4b0ef07.md) · *ft*
+- [Eurofins shares sink after Muddy Waters discloses short-selling position](9c79f813-6a83-4f28-a0db-0e686ecdc521.md) · *ft*
 - [Getir set for break-up and Mubadala cash injection](975ed36e-ee8b-44ee-a6f6-bb921a57c176.md) · *technology*
 - [Chess: Experience beats youth in English Championships](58e43982-c8d8-45ef-8f53-048386140f29.md) · *ft*
 - [What happened to the peace dividend?](60882680-5af6-41d1-9f2e-4b5e150f3f62.md) · *ft*
 - [Fire at South Korean lithium battery plant kills 22](c4c93131-e8da-46bb-aae8-36e16c0e295e.md) · *ft*
 - [UK parties’ plans to improve public services ‘essentially unfunded’, says IFS](e529148e-01b4-4fe9-af43-c8c54807c58b.md) · *ft*
 - [Ulysses Quartet live review — Beethoven performance shines in New York catacombs](07593eb7-9872-4185-9426-54fd370ce336.md) · *ft*
+- [Motorola sues UK government over unpaid bill for emergency services](4edc0988-e5fb-4a80-98c7-a0559fa7ae86.md) · *ft*
 - [Benjamin Netanyahu lays out plans for a summer of conflict](9381ffc4-6b48-4793-a97e-c48ca1f9f42a.md) · *ft*
 - [Wayne McGregor’s Deepstaria dance review — extreme feats in unfathomable darkness](89b82440-7634-43c4-89a4-7c9dc923cd83.md) · *ft*
 - [Rishi Sunak defends handling of election-betting scandal](fb45c282-3b9b-4b15-b198-773f6fa38ba3.md) · *ft*
@@ -134,20 +142,26 @@
 - [Building blocks are laid for Detroit’s architectural renaissance](fda70bb9-ba83-43f7-8907-406a533e9719.md) · *ft*
 - [France’s far-right chief pledges to clean up public finances](12bfebd8-a069-4169-8900-1955b5d93053.md) · *ft*
 - [Ketamine tablets help reduce side-effects in depression sufferers](2946bae6-c536-4a11-b50c-3f62d83d24a1.md) · *ft*
+- [City financier Jeremy Hosking donates £125,000 to Reform UK](62c491d2-552e-43b9-a4c1-4335683b3d82.md) · *ft*
 - [Labour does not want to nationalise Thames Water, says shadow minister](fb43156e-a038-4d1a-9a3e-82e1981fab96.md) · *ft*
 - [Moelis banker recorded in punching incident leaves firm](ff8155b8-9891-4d67-ad96-f8231355e1db.md) · *ft*
 - [Barclays cuts mortgage rates with other UK lenders expected to follow](cbd4714a-b25e-4f71-b3b8-5358b1100287.md) · *ft*
+- [Shein files confidential paperwork ahead of possible London listing](62e677a0-4aa8-42c6-89a8-57e7b8548b1f.md) · *markets*
 - [Nvidia share slide erases more than $550bn in market value](7332b1f8-cf7c-4bfa-82f4-88d0deb23f98.md) · *equities*
 - [Brussels turns up the heat on Big Tech](e08a2238-b6dc-44db-83d7-d82d0c996eae.md) · *martin-wolf* (technology)
 - [French parliamentary election tracker 2024](2307e263-6cbb-4529-bf2c-0bb089f6c99b.md) · *ft*
 - [Edinburgh halts deal with Taiwanese city over fears of China backlash](1a8d9654-a14d-4239-b3e3-5a2fd53b9c0d.md) · *ft*
+- [Adnoc’s long Covestro chase set to achieve Europe’s largest takeover of year](d784a372-1582-4734-a97b-577174e41447.md) · *markets*
 - [The trust deficit in Britain’s damaged politics](9b2e8df1-d18d-4b61-a553-045c7f6489c6.md) · *ft-view*
 - [South Africa’s coalition government hits early hurdle](6164736f-7548-4564-b991-cd1760551ec8.md) · *ft*
 - [Novo Nordisk invests $4bn to expand weight loss drug production in US](4ace1c9f-819c-49e3-bd7f-eba03c0f2242.md) · *ft*
+- [Man accused of directing savers to UK ‘Ponzi scheme’ hit by asset freezing order](9f181ad3-402a-463f-8421-3bb6cce1763a.md) · *ft*
 - [Haiti receives first Kenyan officers to battle gang violence](60faef4f-38e6-48c7-bb19-bbfeef3b1c71.md) · *ft*
 - [Goldman Sachs names Hess chief to its board as it guides oil company sale](aa5f63bc-f505-46bd-a2ae-035f48385758.md) · *markets*
 - [Senior Ukrainian military leader sacked by Volodymyr Zelenskyy](ef2dce27-b009-43ea-b709-d79fec848aa4.md) · *ft*
 - [San Francisco Fed president says tech founders can help city avoid ‘doom loop’](d9e11c5d-c944-46df-a5d1-8cd137cf2992.md) · *technology*
+- [FirstFT: WikiLeaks founder Julian Assange leaves UK after striking plea deal](f2a00922-d1b5-4b95-bae2-6a3600d84ac6.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](0066303e-ec28-4951-9a06-bdb9c2e85427.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](0131df38-82c5-48bf-bfb2-2584baebe28d.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](06adeeda-fac0-4926-bb9d-26d29aaf3172.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](0ea6ef01-a6c6-4aaa-8420-64d31ab6d20d.md) · *ft*
@@ -157,11 +171,14 @@
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](3486692e-5f23-4237-8490-42f5a0954c55.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](36ffb1f5-c817-43aa-a565-13a20d0f0d74.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](39fcdf24-706a-4e29-b745-a0be16ba6eeb.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](3a63f62f-463a-4b02-92d8-b4b20998f695.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](5761067a-14f2-4c29-b0a5-729eae0d899f.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](5fe2f517-69a4-4420-a304-f9e461be4d99.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](606bc746-2102-4b95-9605-0ba3e25044de.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](6314b65f-499b-489d-8328-d93a54d1fbd1.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](684c8ec4-4cce-4f4b-a4c9-ac6929b5151a.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](7015f64c-c338-4e03-bc98-14b48b52587d.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](772657e3-1595-403e-9f8f-f7da7a7329da.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](7ea2e9b8-e89d-4429-b326-91c03d4221f5.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](8637a1f3-900a-4e20-81ef-e69d57a877aa.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](865f66c2-66a5-4888-bd03-2227e33b9e33.md) · *ft*
@@ -182,6 +199,7 @@
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](cfb787b9-f7e6-4710-8d5f-d749c6e4f9b6.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](dd97d44f-f6a5-47b5-8ff6-702b20cd6572.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](f293d5b9-c476-4059-9ac9-ef814b965a7d.md) · *ft*
+- [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](f3ed2ff3-1ef5-45d1-bdc6-03592f1c1629.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](f5799a22-b8d9-4490-ade2-a26f92d8acf6.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](f7ccc1cf-7493-410d-b0fd-0b68ba338267.md) · *ft*
 - [News updates from June 25: Eu charges Microsoft with antitrust violations; Fed official warns of another rate rise](fac7bd2e-7edc-4e0e-976b-f8e3527c7fda.md) · *ft*

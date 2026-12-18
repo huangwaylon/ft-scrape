@@ -1,6 +1,6 @@
 # 2024-07-09
 
-98 articles · [July 2024](../README.md)
+131 articles · [July 2024](../README.md)
 
 - [China’s plenum must offer action not rote slogans](8b4f3e87-8999-4767-b79c-698c1d4d8800.md) · *ft*
 - [Letter: Rascals got just deserts](b8299a27-af69-48e5-add1-943254d9f022.md) · *ft*
@@ -9,14 +9,18 @@
 - [Letter: Wise words from heroic figures of US history](5524c9dd-14ff-4e55-9cf1-bb04284bd0fc.md) · *ft*
 - [Letter: Boardrooms should pay less attention to ‘unreal’ pay levels](06025d52-6e8c-43b5-978c-03fc80954e02.md) · *ft*
 - [Correction: Yvette Cooper](e901b98a-d592-4a84-a2a3-0fcc82f7af80.md) · *ft*
+- [Narendra Modi and Vladimir Putin to boost trade despite Ukraine war](d70e7367-0113-49c4-81be-0c5c3edcbffe.md) · *ft*
+- [Gridlock in China: huge spending on network in shift to green energy](2c0fa0d1-2902-440e-8677-d9f087c2e943.md) · *ft*
 - [Even Wall Street bankers’ kids need lessons in financial literacy](d401ccb0-3760-42fc-8a71-e5225be052d8.md) · *ft*
 - [BlackRock among blue-chip investors as Melrose corporate raiders return](df38b829-dae0-443f-a415-4061151ca612.md) · *markets*
 - [Are you an Ōura Bore?](c1d5e8d1-0f34-49ec-ae66-fbac889584f3.md) · *ft*
 - [Can Labour revive Northern Ireland’s economy?](ea5077aa-b9ae-4692-afa3-439a3b250953.md) · *ft*
+- [Nike’s new chief runs into trouble as turnaround efforts falter](4fdc1b22-246c-402b-abaf-f56e5d591cdc.md) · *ft*
 - [Polish ambassadors in limbo as Donald Tusk and Andrzej Duda tussle over policy](e0d675fd-fc86-4037-8db8-ffd188c74bbd.md) · *ft*
 - [Photographer Jamie Hawkesworth finds beauty in ‘awkward’ moments](9d43a8a0-2f93-4979-81e3-441612f28b4a.md) · *ft*
 - [Pirates or princesses, the adventures we read as children shape us for life](cdbcc59d-cf94-46b8-b4ea-0b75d9905253.md) · *ft*
 - [UK hotel dealmaking hits highest level in almost a decade](5e1b16dd-233e-4142-b9a0-38aca9dbab28.md) · *ft*
+- [The French left needs to urgently learn the art of compromise](74895ea0-b314-4b65-858f-6a6c7fca5510.md) · *ft*
 - [Low valuations for clean energy groups are hampering green transition, says ReNew boss](a7664693-8cf8-4742-9768-c51b3c991625.md) · *equities*
 - [Corporate France bids adieu to Emmanuel Macron’s pro-business agenda](12ee041b-b6ab-41be-bb79-61bd4f57a7d1.md) · *ft*
 - [Why Spain is Nato’s laggard on defence spending](5803ccb4-5d49-4331-bdbf-100d15cd6526.md) · *ft*
@@ -24,9 +28,13 @@
 - [Recovery in dealmaking will fuel an activist comeback](07538f35-b52e-4282-a059-3edfd43bc4b7.md) · *lex*
 - [UK pension plans overpay £1.5bn in fees to fund managers](211337ca-c31c-4eea-898a-12192490151c.md) · *markets*
 - [The European country playing off the US, Russia, China and Europe](00f2269b-4a9e-468b-a777-12341817fde9.md) · *ft*
+- [The Biden debacle must spell the end of short-termist politics](4d4f2fb7-0a68-44e0-adff-5c257244ecc4.md) · *ft*
 - [Why did the pollsters overestimate Labour’s vote?](ed2513a0-435d-4e44-a912-9fd15b94ab7a.md) · *ft*
+- [David Ellison says Paramount will become a ‘media and tech’ company](9d03dc94-c2a2-4654-86d2-55a41055c5d4.md) · *technology*
 - [Can Labour lift UK business investment from the bottom of the league?](050466ee-3973-4ce1-85b7-494aaed324ad.md) · *ft*
+- [Boeing guilty plea to fraud unlikely to hit shares or credit rating, say analysts](540e8523-7e24-4725-be5a-873bd01579aa.md) · *ft*
 - [Labour’s new blood: the class of ’24](cbff653e-964c-42f2-82f2-7d75073a9eb0.md) · *ft*
+- [World’s largest oil company bets on the enduring power of petrol](a3019ce4-be91-4dc8-83c5-489f18bf56cf.md) · *markets*
 - [Transcript: Nike’s new game plan](564aa783-bcf6-4e6c-817a-fe830979c45d.md) · *ft*
 - [Do sneakers deserve a place in your investment portfolio?](56f74c6b-eec2-430c-b6f5-6a6be101ea3f.md) · *markets* (technology)
 - [Nike’s new game plan](68f18e47-8608-40ae-9e45-66d61e786353.md) · *ft*
@@ -41,21 +49,30 @@
 - [BP warns profits likely to be lower than expected](189dc9c3-ab2e-446e-abc2-1b0362b3a978.md) · *markets*
 - [Suella Braverman’s Tory leadership bid flounders](efe83404-632e-426c-8c79-79c516cec827.md) · *ft*
 - [Singapore port congestion threatens to gum up global trade](e2392e81-5b79-4655-a68d-44c246671c86.md) · *lex*
+- [OECD urges governments to cushion green shift for low-skilled workers](a7daf32e-a614-4066-9640-e70a5a0c0f81.md) · *ft*
 - [Smart tractors can’t steer out of this agricultural slump](b415629e-e7d4-4a11-a5b6-6f40e3f1e289.md) · *lex*
 - [15 buys for football fans](05ecf492-426c-4707-9368-c31e7f4f1250.md) · *ft*
 - [Partner pay nears £2mn at Linklaters](33100799-14a8-4ec4-83e6-8df419f9d87d.md) · *ft*
+- [The weird resilience of Nato and the EU](b283584f-360c-4dd8-800d-847ffc30eb58.md) · *ft*
+- [Labour must be ‘belligerent’ on affordable homes, housebuilder warns](8ac79aff-11fc-4bb5-88a3-5836543aba97.md) · *ft*
 - [New York’s lost landmarks live again in an engaging museum show](9118145d-a17c-4d17-a32b-4cafbecd2438.md) · *ft*
+- [Northvolt slips at ‘critical’ moment for European battery industry](857521ef-f974-4cd2-bfb5-5333fa95b1d6.md) · *markets*
 - [PageGroup warns on profits amid continued hiring slowdown](d510d5c4-73cf-4dd6-bdd9-415aad5f4774.md) · *ft*
 - [Dyson to cut a quarter of UK workforce](d861e223-4f90-4a1e-97a8-eef51c265d66.md) · *ft*
 - [When inflation models go wrong](008981d6-0478-41e5-839f-d1f09a75fd50.md) · *ft*
+- [Microsoft and Occidental sign carbon credit deal to help offset AI energy surge](9e19353c-22ec-4790-b7b7-b5121c5a6258.md) · *technology*
 - [Tax paid by UK non-doms rose to £8.9bn in 2022-23](7c36e942-b59b-492b-a64b-6ca331e7a960.md) · *ft*
+- [Recriminations fly in Marine Le Pen’s party over French election result](94ea4445-9e60-4d84-9160-c6cd4d700cbc.md) · *ft*
 - [Joe Biden fights for his political future](739372b0-53e8-4607-b84f-8b2f8f783371.md) · *ft*
+- [The Great Yes, The Great No review — William Kentridge’s operatic tale of fleeing intellectuals](7b7d9d8c-691c-4de8-bbd7-f60e1c080120.md) · *ft*
 - [US Federal Reserve chair Jay Powell hails ‘considerable progress’ in tackling inflation](07905699-f937-4400-9d8c-fdb2e83890d1.md) · *markets*
 - [Keir Starmer enters his imperial phase](475de9ef-12e6-4dec-871f-3bcf3cdbb584.md) · *ft*
 - [Hot property: five mid-century modern homes for sale in the US](22d8df56-e686-4a09-829d-16ed8e339608.md) · *ft*
 - [BP’s hit shows European refining remains a miserable business](bba7e5f6-124f-4f50-b9b9-853f679b1868.md) · *lex*
+- [New £7bn National Wealth Fund to start green investment ‘immediately’](f9134dde-3b10-4022-8899-b012f3b15cbd.md) · *ft*
 - [Shein to launch €200mn fund to tackle fashion waste as it awaits IPO approval](de96ce29-dceb-40a5-9253-e53a736886bb.md) · *markets*
 - [Coffee prices set to rise even higher, warns Italian roaster Lavazza](f9f54ec9-8129-45bb-b9d2-9aacda1278bf.md) · *markets*
+- [Powell lays groundwork for a September rate cut in testimony to Congress](5becbb90-eaa0-4df0-82d9-0a12efc338da.md) · *ft*
 - [Joe Biden holds on to key Democrats despite tense talks over candidacy](e06f5881-0734-4a8e-81af-8afa3cc0e31a.md) · *ft*
 - [Human rights lawyer, Israel critic: Meet England’s new attorney-general](c7fe9736-c301-46e2-9213-cb873aa68ae4.md) · *ft*
 - [Why India will become a superpower](7ebec65b-79fb-4366-8d55-bc817c8606ac.md) · *martin-wolf*
@@ -63,12 +80,22 @@
 - [Mulberry names ex-Ganni boss Andrea Baldo as new chief executive](52ae1fab-7f35-406e-8210-09ad6612bc9a.md) · *ft*
 - [England’s mayors draw up local strategies for economic growth](d4b456cc-49a3-4ef1-a339-92f4df9e0d0e.md) · *ft*
 - [Moscow court orders arrest of Alexei Navalny’s widow](c2fcacad-5696-45c8-939d-d11acd5f6197.md) · *ft*
+- [Bridge: Following bad trump break, good technique can still ensure contract](f8db1bf6-4a55-4e2a-9ce3-52680fd41a91.md) · *ft*
+- [Rising stress at ECB puts almost 40% of staff at risk of burnout, survey finds](63702857-bfdd-4fec-afc3-2170a1c1134f.md) · *ft*
 - [How Labour can boost British investment](da14dd89-51d9-4b42-9599-ae82e3cd1670.md) · *ft-view*
 - [Transcript: Keir Starmer enters his imperial phase](d1a7be91-32e4-4ee9-ab4e-a71d280a398a.md) · *ft*
 - [Veteran Tory MP Bob Blackman elected chair of 1922 committee](14aa527b-7c44-48cd-8ee3-0a5767affebb.md) · *ft*
 - [What elections in France and the UK mean for markets](4ab32f2e-b3c2-4c7c-9060-a0bb540ac551.md) · *ft*
+- [Europeans use Nato summit to build contacts with affiliates of Donald Trump](931b893b-eec0-4263-95f8-09dd17ae80ef.md) · *ft*
+- [Keir Starmer plans ‘road map’ for UK to hit higher defence spending goal](cdaaab5e-eead-47ce-890c-cf66473b7a82.md) · *ft*
 - [Europe’s newest rocket launches into space](2abdea1a-d985-4f25-90ee-af74524b736f.md) · *ft*
+- [How to make your mark as a new leader](6d8754e1-76ad-44df-9e67-4619e3acb82f.md) · *ft*
+- [FirstFT: Western parts used in type of Russian missile that hit Kyiv children’s hospital](d2ed0281-205f-4021-bd4d-45931f9c9f7a.md) · *martin-wolf*
+- [Transcript: What elections in France and the UK mean for markets](4ba6f09f-39c8-41c3-a8be-83aed384c040.md) · *ft*
+- [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](090c3bfe-713c-4a23-8062-db8ad21b788f.md) · *ft*
+- [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](0a44763e-6a50-4797-bfce-99d6d7838730.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](0dde4748-d492-48a2-ac6c-cb560c3ce410.md) · *ft*
+- [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](13712529-eceb-499f-9f62-10364586449c.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](17769fc1-bcd2-49bc-a21c-3b38058bcfb5.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](19000a6e-fa09-4bf1-9fd5-f9912f885601.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](1a83a46e-6ba9-430d-a30f-25e177bfa082.md) · *ft*
@@ -83,6 +110,7 @@
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](5b849a76-054e-4ee9-9952-fa4980b2c7fb.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](63cf604d-c220-467c-ac00-40455f731b9b.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](66897497-0b0f-4a08-a5b1-9e1af59a8600.md) · *ft*
+- [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](68c7e2d2-1d77-464a-842b-b32c75efa7d5.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](6d985fbb-11be-4e4a-a18e-f5464ae75001.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](70ab16e4-0bdd-40a4-804f-34d161d73fa1.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](8a819218-1a26-4768-b90c-16fe9b6f79ea.md) · *ft*
@@ -94,9 +122,14 @@
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](b794eca0-699f-435f-9c59-98a9a87d4138.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](bd5eb1cc-539a-4050-962f-03538b9ce23f.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](c4d68761-06a9-4b50-9114-8b963437dda7.md) · *ft*
+- [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](c8c2c4af-c529-4862-b9f2-ec442a1a24cc.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](d54a1436-1973-4682-9a57-4574c26d510d.md) · *ft*
+- [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](e749d0af-8f0f-4e5e-9506-451fc43de108.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](e8c9bc31-acda-47bf-80ff-280f6c0c6dd3.md) · *ft*
+- [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](ede98ea6-087c-4ebc-b74d-554b8d30b871.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](ee1bbd20-33b9-4564-933c-ff178032be03.md) · *ft*
 - [News updates from July 10: Nato demands China stop support for Russia’s war; Bill Hwang convicted over Archegos collapse](ee8dcb5f-55e0-40b1-b739-474a0abd48db.md) · *ft*
+- [Donors and Democrats despair as push to sideline Joe Biden fizzles](1f62309d-9a8e-4246-beb2-b22378e8681b.md) · *ft*
 - [US to send another Patriot air defence missile battery to Ukraine](16440664-b9b4-488e-a62a-3fda2717ae67.md) · *ft*
+- [FT Crossword: Number 17,784](9e63ab78-9836-4c16-a4f0-8c9f5a40988d.md) · *ft*
 - [Thames Water running out of cash](bdf80755-5b3e-4a2e-8554-82b1748c3f7a.md) · *ft*

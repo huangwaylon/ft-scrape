@@ -1,17 +1,59 @@
 # 2024-10-08
 
-13 articles · [October 2024](../README.md)
+55 articles · [October 2024](../README.md)
 
+- [Nobel Prize in medicine awarded to discoverers of micro RNA](b102a5b6-3b1d-487f-b11d-6d2a6d006a46.md) · *ft*
+- [Kamala Harris rules out bilateral talks with Vladimir Putin on ending war in Ukraine](b5570512-dc07-481b-a6c2-74e9adbb7ec4.md) · *ft*
 - [Chinese stock rally cools after Beijing holds off on fiscal stimulus](b38e6102-8e0f-4a4c-a73c-ea62ad7cda50.md) · *equities*
 - [How luxury priced itself out of the market](0dc38eb3-7649-4468-a8d6-5187de37fa69.md) · *lex*
+- [Top US banks brace for lowest lending incomes in almost 2 years](dfb7732a-213b-4755-a017-e0f0d5f4b9f7.md) · *ft*
 - [Are these the sellside’s best-ever puns?](341264fb-3944-417e-8f9c-dc88781b5eab.md) · *alphaville*
 - [$300bn in ETFs affected by S&P indices reshuffle](a623a38b-1383-4dae-97a2-f5aeb4fdc627.md) · *equities*
+- [‘You only go to the party if everyone is going’: finance bosses to skip COP29](f88b53be-0a2a-4dbe-a4a8-f8870ba928a7.md) · *ft*
+- [Hallucinogens, hexes and healing — inside the witch’s garden](c9bf49ec-74f9-4414-b8fb-a4b79d6c6126.md) · *ft*
+- [Princeton reverses ban on fossil fuel companies funding research](6aeabbf1-bfbe-4dbe-86be-ccc476578add.md) · *markets*
+- [Top Fed official says US economy ‘well positioned’ for soft landing](ea0b03d3-47c6-4b33-a6a7-770f5898f24e.md) · *ft*
+- [The world according to Kamala Harris](a169daf0-5bc2-449e-9081-9764e3689a22.md) · *ft*
+- [I tried the Apple Vision Pro headset. Did I see the future?](387f3293-01f1-4e95-b226-2db93c00b52d.md) · *technology*
+- [How the EU mainstream shifted to the right on outsourcing migration](5f22e746-0fb3-40b4-9bd6-d2a4e1c5d800.md) · *ft*
 - [FTAV’s further reading](7f291337-d5e3-46cc-8e7d-fc966f9e9885.md) · *alphaville*
 - [Overreaction watch, no-landing edition](afc9f567-4313-423b-bfe0-585de7a17ca6.md) · *unhedged*
+- [Nvidia supplier Foxconn to make Blackwell AI servers in Mexico](dded14c5-673f-430e-819b-0e8780541a82.md) · *technology*
+- [Why Pfizer sorely needs the activist treatment](9ec2c720-6d41-49ab-b81f-46890ac3e08d.md) · *lex*
+- [Kamala Harris struggles to say how she would differ from Joe Biden](7085cb60-6b19-49f6-821b-2fde19f980a6.md) · *ft*
 - [LG Energy flashes another warning light on EV sales](57414b7b-7af6-4681-953f-31f3e231b289.md) · *lex*
+- [Beam me up! Take your lamps to a new dimension](56c5ca93-a0f6-481d-bd00-b4c83e451e6e.md) · *ft*
 - [The limits of bond market electronification](76c40338-4417-4f6f-98f9-c914a53bdd43.md) · *alphaville*
+- [Channel 4 makes loss after worst advertising fall since 2008 financial crash](b43db42f-1907-4d7a-9f8e-5f4715a16eb7.md) · *ft*
+- [Russia steps up Ukraine attacks with strike on ship in Odesa port](241de013-2398-43f5-863c-d3352de004a8.md) · *ft*
+- [How Russia’s LNG ‘dark fleet’ disguises its activity](f17ba404-fc02-4cfc-80a6-86f4ebdec4ad.md) · *markets*
+- [America’s hurricane wreck of an election](ceff5048-4b32-4f71-9f96-976ac662374f.md) · *ft*
+- [Artificial intelligence innovators win Nobel Prize for physics](f7b0acff-1410-419f-880b-8d78eee713dc.md) · *technology*
 - [Vistry’s profit warning exposes faultlines in its partnership model](cd9216d4-8425-4394-8360-92667a7556c1.md) · *lex*
+- [James Cleverly takes lead in Tory leadership race as Tom Tugendhat is knocked out](397ff102-a857-40a6-95b3-ceb1e5d41ec8.md) · *ft*
 - [Private equity’s latest source of leveraged buyout funding is US farmers](3c49ba08-2628-4e41-91b8-eaf98c4a0e53.md) · *lex*
 - [Trump’s trade policies would hurt the world](92a2e8b9-198e-4e92-8a57-5043bfd1eedf.md) · *martin-wolf*
 - [Can a crypto ETF die of apathy?](e3eafbe7-39b7-4e4c-8e1d-a07cb0051385.md) · *alphaville*
 - [The world’s renewable energy potential is gridlocked](6a46a593-5e41-4b91-a72c-bbc1314ea0a8.md) · *ft-view*
+- [Mexico’s new president announces security plan amid wave of violence](f35a0040-3dc2-4f71-9710-3f3428585268.md) · *ft*
+- [Transcript: Markets send mixed signals](7bb446c7-51ad-411f-9a38-0e23fae3d319.md) · *ft*
+- [Europastry’s ‘frozen croissant’ IPO delayed a second time](4589c3f3-2035-4304-9f9b-4b1e46049ca6.md) · *markets*
+- [How to survive a corporate shake-up](b0e2c84d-c37c-49ea-adc4-c4fc5aa7700a.md) · *ft*
+- [Correction: Boe­ing](086e10d7-74ec-4cac-b6de-192d4fc9ce97.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](0c500fae-8f03-4213-bf22-522efa7f93b3.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](0f946904-c0be-4c50-ad74-98575d0a268f.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](2561fe09-854a-4e4c-8ba4-bda1fdaa93f7.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](2b88420a-b8ef-4290-b668-01a024b29e0b.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](3297b799-e804-4528-bb86-2408ce0fbc6e.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](3bb1ade7-c475-46c9-a24b-9e5d5b2ae856.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](428bf22c-d08f-4624-b402-3146c4661f97.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](43389f4c-0e02-4fda-9628-5de172a41d39.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](60e8dd61-fd58-4799-9e3b-745698658d78.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](71596431-3679-45cd-9c94-cf5bc26c78ce.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](a33c233b-f405-487b-9f53-1542b298f2d8.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](ab16856d-42c4-4a5c-8867-5f6791457ca8.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](b7fa2aac-1c26-4e5b-ab74-09607cfbdd11.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](bb46c016-ff1d-402e-b4fc-a2f9662ddf5f.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](c18cca77-04e2-4444-a1f7-76fe8ffab32d.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](c3939b79-44d0-4baf-9629-d8bdd4cdbc86.md) · *ft*
+- [News updates from October 9: S&P 500 closes at record high; Biden urges Netanyahu to find diplomatic solution to conflict in Lebanon](eaf21e3f-7b3f-4dd6-b3ee-1228ae07eaab.md) · *ft*

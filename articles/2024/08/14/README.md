@@ -1,78 +1,150 @@
 # 2024-08-14
 
-74 articles · [August 2024](../README.md)
+146 articles · [August 2024](../README.md)
 
+- [Letter: Canada pensions may not be best model for Britain](67ba1871-3a60-4d9c-b8b0-d7845d88ceec.md) · *ft*
 - [Letter: Critical thinking’s antidote to Orwellian newspeak](0c17e1d4-186b-40fc-9c01-00f04ac19699.md) · *ft*
+- [Letter: A brilliant whistle-stop tour of the climate crisis](654a2739-36a1-48da-ad12-eec513959ecc.md) · *martin-wolf*
 - [Letter: Japan policy is hardly loose, let alone ultra-loose](4dc91bbc-b24d-4db4-a76d-9b00900aeacf.md) · *ft*
 - [Letter: India’s claim to Koh-i-noor](f0129042-a23b-401d-b87b-e5fd95a34e82.md) · *ft*
 - [Letter: The astonishing story of Ethiopia’s Abebe Bikila](845e945d-dba4-4037-a12e-adf344a5cbc4.md) · *ft*
+- [Letter: Fed cannot afford to indulge its wait and see approach to rates](627b3fd2-68be-46bb-b4bf-85bff7e44ea3.md) · *ft*
 - [Elon Musk interviews Donald Trump on X](330221cf-c2e3-40c2-a7f6-feb281b28012.md) · *ft*
 - [Indonesia hits fresh setbacks over planned $30bn jungle capital](f6aa4a2c-42fe-459f-922e-dfb2b0d2e24a.md) · *ft*
+- [Japanese prime minister Fumio Kishida to step down](d849f91c-e0ea-457f-886a-8ae6e1c5ce17.md) · *ft*
 - [An insider’s guide to Corsica](d83da28c-f6fe-4c1e-82e6-454a983659cd.md) · *ft*
+- [Is there a bubble waiting to burst in India?](056561e5-9bf1-431a-a113-e81ca522f095.md) · *markets*
+- [Are companies bailing on fossil fuels or doubling down?](096527c0-982d-4b6a-b086-cdf10c58c19e.md) · *ft*
 - [Can I pay our nanny through my business?](aad99d8d-57ba-4725-a5d0-1e6ec6635d23.md) · *ft*
 - [Value investing is due for a big comeback](ce40c466-c26b-4703-8c9a-e6e0c9bd98c8.md) · *equities*
+- [AstraZeneca vaccine project in doubt as UK Treasury seeks to cut state aid](633f1f30-b7f0-4257-9bcd-e3951c50e498.md) · *ft*
 - [Iran’s Olympic daughters highlight the dilemma of the young](69e44627-c391-45a9-95f5-2e19c183fe84.md) · *ft*
+- [JPMorgan reshuffle erodes power base of top deputy to Jamie Dimon](5c5f1a55-5eee-42f6-806c-9c07b55aca4b.md) · *ft*
 - [Big Tech’s talent raids on AI start-ups sideline early investors](95eca7ee-41e7-4106-a746-34f8383b7d71.md) · *technology*
+- [Demand for fixed income products drives July European ETF sales](0d3e0d48-ceda-4df0-975f-a38d0352fdc4.md) · *markets*
+- [Ukraine prepares for Trump trade with Russian land grab](f35edae0-22ac-4400-8ed4-21d0f886d2a7.md) · *ft*
 - [Water on Mars presents scientists with an unearthly challenge](97f28b37-4ced-46ad-867f-b8108484d0c4.md) · *ft*
 - [New UK MPs to get lessons on managing staff and office budgets](b6d84832-c088-4f98-b1c1-e01a99d1b98c.md) · *ft*
 - [Europe ramps up its battle with Elon Musk](640c68b0-4d3d-4c00-a474-004f58ff98ed.md) · *technology*
 - [Martin Gilbert attempts to woo investors for AssetCo plan](63b0a312-af80-4ee6-a40d-21255023dc3b.md) · *markets*
 - [Downing Street fights charge Sue Gray is creating ‘bottleneck’](70044bcb-3468-4192-8e70-e90221c6b1b5.md) · *ft*
+- [Gas and grain ships shun Panama Canal after drought disruption](15ed10db-71d2-45ed-bd69-6f584b97b623.md) · *markets*
 - [Starbucks hopes new CEO will bring ingredients of Chipotle’s success](de4d0753-f753-483a-b993-1ee92d63c21b.md) · *ft*
+- [Eurozone rate cut questioned as German wages soar](66f2a6e6-900a-4e07-bca8-868980d6293a.md) · *ft*
+- [Big Tech’s bid to rewrite the rules on net zero](2d6fc319-2165-42fb-8de1-0edf1d765be3.md) · *technology*
 - [Peggy — a novel that gives the Guggenheim legend her voice](59b336da-c07f-489d-877b-7e233d346812.md) · *ft*
+- [False information cases in wake of riots test UK’s online safety law](39d93099-e27c-4b86-bd37-d49e61ed70d8.md) · *ft*
 - [Transcript: Is there a bubble waiting to burst in India?](4af2f982-b16d-472c-ac56-cb9275438bc5.md) · *ft*
+- [Mars strikes $36bn deal to buy Pringles maker Kellanova](d285bbd7-3aaa-411f-960b-dc9f7a5c4c30.md) · *ft*
 - [Bill Ackman’s ties to the new Starbucks chief](55f715b4-dfb8-4be5-bf10-924583760bb8.md) · *markets*
+- [UBS beats expectations with $1.1bn net profit in second quarter](3f565ef2-734a-42e7-aa3c-832e2ab533de.md) · *ft*
 - [FTAV’s further reading](3cfeea9c-38cc-46c7-b095-eef23ad7b6f5.md) · *alphaville*
 - [How many lattes is a CEO worth?](80df4c1c-50a4-4d60-adc8-6a50d5f5dbbc.md) · *unhedged*
+- [Australian regulator sues stock exchange over botched blockchain upgrade](73bb10b2-0039-4326-a811-45b554219582.md) · *markets*
 - [Hong Kong investor buys UK wind farms for £350mn](cfbafe31-dc96-4615-92ae-bad89a32b676.md) · *markets*
 - [UK inflation rises less than expected to 2.2% in July](28a7e7f9-6f9f-48ad-9e17-640a14ce70b9.md) · *ft*
+- [UK inflation in July shows broad disinflationary progress](9127fa7f-c774-4269-a3ed-5a3d5bb2a36e.md) · *ft*
+- [Aviva chief says home insurance prices will go higher still](63d32bcd-2a48-482a-ae3f-c4260ec835a9.md) · *ft*
+- [Germany issues arrest warrant for Ukrainian over Nord Stream gas pipeline attacks](b427976c-f059-466c-9c85-65bdeb45c755.md) · *ft*
 - [Art Basel Paris director Clément Delépine’s favourite museums in the City of Light . . .](078b69dd-a8ff-41c3-9386-b6671be043b6.md) · *ft*
 - [Why the battles for select committee chair are worth watching](2a4cf885-652f-4d84-91d8-20deed03eb36.md) · *ft*
 - [Pricier home insurance leaves some investors reaping the gains](476f8fde-49b3-45fe-a756-0f0d5c4ca9d3.md) · *lex*
+- [Recipe: Pork, pistachios and the perfect high summer peach](208a7b7d-849d-4ca6-86a9-bb6a4427767b.md) · *ft*
 - [FT series: the Uninsurable World](11ef021c-d95b-44d4-b8f8-e9b2624d3ff7.md) · *ft*
+- [FT series: the Uninsurable World](7991ebfc-b776-414d-8765-f9e35e86bb5c.md) · *ft*
+- [Hedge fund Caxton makes $270mn in market turmoil](bcf71461-3a38-4e50-8de4-69c7f532cc79.md) · *markets*
+- [Ukraine launches war’s ‘largest’ drone attack on Russian airfields](0c98c8b1-0f1e-49f6-8152-7aed007e3166.md) · *ft*
+- [UK needs no lessons from apologists for rioters](c3dd8dbd-e203-45af-b5b3-36c993900d2a.md) · *ft*
+- [Watch now: FT journalists on where markets go after recent turmoil](140ba704-2309-41d5-95b7-d98c2da74780.md) · *ft*
 - [Cocoa costs barely affect what you pay for a Freddo. For that, be glad](964d175f-b108-4b24-a414-db161a782b7a.md) · *alphaville*
+- [EU banks warn about ‘protectionist’ UK plans to cap payments fees](63601ff8-8fb8-4e92-b41f-2f593e99c55c.md) · *markets*
 - [Bridge: in a successful system, every bid should expand your hand description](092440f9-45cc-43a9-bcbe-998c527294ec.md) · *ft*
+- [Home Is Where We Start — the realities of growing up in a commune](afe2be36-a092-4778-a2c0-6268ac5651fb.md) · *ft*
 - [How US homeowners are using Joe Biden’s climate law](4a2db9c2-bfbe-41af-87c2-890171674dea.md) · *ft*
+- [UK rental price growth close to record high after decline stalls](70a9eb59-1ef1-4469-af89-c47a9bdfa027.md) · *ft*
 - [US banks may (or may not) be bracing for a hard landing](a10723c0-2dac-4b5d-8c09-0e6abbfb6ee2.md) · *alphaville*
+- [Thai court removes prime minister over cabinet appointment](1f3e3341-7326-418b-94a8-610431630dc3.md) · *ft*
+- [Elon Musk’s xAI launches Grok-2 in race to catch ChatGPT](547f9a3a-1399-4623-86e0-6764b873b9f1.md) · *technology*
+- [Les Contes d’Hoffmann, Salzburg Festival opera review — fantastical tales given compelling staging](cf22af45-8d74-45f3-a238-f9284fe625ef.md) · *ft*
+- [Top steelmaker Baowu warns Chinese producers face severe crisis](41c9fa0d-9b3e-48d4-b4b4-bb8f8863c0e0.md) · *markets*
+- [Extremist surge in eastern Germany threatens a political earthquake](e6a13e40-7130-4010-aa5c-8a52bdf9aab4.md) · *ft*
 - [US inflation falls to 2.9% in July](bd0f8f51-84bb-453d-a8c1-2473b2c8caa9.md) · *ft*
+- [Tui targets more holidays outside Europe as long-haul demand booms](2fd23bfd-bf2c-4c36-836f-93976ae969b5.md) · *ft*
+- [Russians fleeing Ukraine’s incursion say Putin has abandoned them](c7c40edb-9eba-41c3-916d-566b6b036c29.md) · *ft*
+- [German police sealed off air base over sabotage fears](8541ecff-c583-46e5-9c6a-3838451f6bc1.md) · *ft*
+- [Flutter in talks to buy Playtech’s Italian business for £2bn](d1a6d6c5-9c6a-44b9-b865-4cd25e568922.md) · *technology*
+- [Scotland’s net fiscal deficit widens to £22.7bn](c15bf358-5d99-443b-9403-ce3330141035.md) · *ft*
 - [UBS risks becoming a victim of its own success](1e50d4fc-c959-4043-8ed4-adbb84933a82.md) · *lex*
 - [Wayne Shorter: Celebration, Volume 1 album review — five stars for a master bandleader](c2943998-f325-466f-86dd-5feb7a1f948f.md) · *ft*
+- [Anna Clyne: Shorthand album review — moving music for string orchestra](4e922d5c-c791-4d54-8c32-780bd8c0ab4f.md) · *ft*
 - [Mirror, mirror: we all need a bit more self-reflection](acebf5ec-2578-45d6-b560-bc733dfb2204.md) · *ft*
 - [Stonehenge rock was shifted 400 miles from Scotland, scientists find](5e6caddf-292b-4ed7-a0fa-f811a8331de2.md) · *ft*
+- [Radical Ventures raises nearly $800mn to focus on AI](2b3e5dbe-4462-48c4-b14f-306fe252accf.md) · *technology*
 - [Hizbollah closes ranks as US scrambles to avert regional war](593ba783-be26-4830-82a1-6d483c6d3b56.md) · *ft*
 - [The fall of society and also salty snack prices](e9984f49-c3f7-40ae-87fd-94206aaada73.md) · *alphaville*
+- [The most glamorous garden furniture](4b174a63-81ef-4ef5-980d-a58c7aae1fc2.md) · *ft*
 - [How to rein in the new media moguls](4e75c7c1-2c63-4b4a-b3db-5ccd58908e7b.md) · *ft-view*
+- [Klitschko: More Than a Fight TV review — in the ring with Kyiv’s wartime mayor](805dc357-d40a-40b9-b7cd-977f4a5df510.md) · *ft*
+- [How Gen X mentors help Gen Z staff to thrive](6c561e78-99a3-4d7a-bd75-bb811e5706eb.md) · *ft*
+- [Rosie Lowe: Lover, Other album review — audacious and sophisticated](4cf793f8-9fe6-4d1e-86c2-ddeac0261f75.md) · *ft*
 - [Hamish Hawk: A Firmer Hand album review — evocative lyrics and erotic power games](26049ecd-0254-4813-b031-a786640a9e90.md) · *ft*
 - [Never a zealot, Fumio Kishida showed a surprising fearlessness](5dfd1e40-ef29-4b5a-ac5f-6837c95694a2.md) · *ft*
 - [Business groups urge caution on UK government’s worker rights plans](09378f44-dba5-4b91-8b8f-0450cac51f82.md) · *ft*
+- [The competing theories of the Nord Stream explosions](120d3b78-68b4-4b42-9e65-c55e8fd77fd0.md) · *ft*
 - [Mars defensive move in snacking isn’t a light bite](c1996e04-e95e-47b3-9018-17aeb51ddb51.md) · *lex*
 - [International students to return in smaller numbers to UK universities](e6ca7f7b-872d-4be8-8693-03bdc85e6a8a.md) · *ft*
 - [Lower than expected inflation fuels case for rate cuts](fcd352a0-affe-4255-b42b-65853d978302.md) · *ft*
+- [Rail strikes in England near end after unions and UK government reach deal](880389d4-083c-40b0-9810-cdf029828f3c.md) · *ft*
+- [Apple to open up tap-to-pay technology to other developers](1a5e0141-41e8-4239-b2ec-64fec51b7b59.md) · *technology*
 - [WHO declares mpox public health emergency as cases surge in Africa](27415e74-9ec3-44f7-a629-69e616c959b6.md) · *ft*
 - [Alien: Romulus film review — in space, no one can hear you yawn](64b378f9-f227-4870-a7eb-b47187c4b530.md) · *ft*
+- [Barclays planned to shun Israeli bond sale under activist pressure](4ffa7745-b765-4efb-b180-035aff3a3432.md) · *markets*
 - [Dozens of financial groups to pay nearly $400mn in SEC texting probe](c045e218-dc90-4835-a822-0d2e0cae8b78.md) · *markets*
+- [Shareholders’ lawyers in $1bn Dell case clinch $267mn fee award](13f9c087-0c51-4cec-8468-66e78288d167.md) · *ft*
+- [FirstFT: SoftBank discussed AI chip tie-up with Intel to challenge Nvidia](4db0c297-2900-4943-b75f-0f4e1cc05923.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](044c6c8b-cb44-4b6f-a7c7-dd19886b516a.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](0b5e480a-14ea-4022-859a-8ad5ba68473b.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](11a4699c-6023-4369-b1de-f03ce4d100b8.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](2746ceef-e137-4181-b0ed-72072e135cd8.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](2785ffbb-875a-4526-8610-3fdfa126c192.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](2abddbe2-c022-4ab7-8065-460ae2dabace.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](2cecc923-11bf-4b2e-a4db-ce65b2d7f8b4.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](361aa43d-1c76-4626-8bca-339f032e8897.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](41a40acc-56f2-416b-ac39-4adf183628b4.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](45132c39-1d85-479f-b961-5a67d8cae24d.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](45204214-22f5-4ea0-8fd9-a70e3facce44.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](4a7c4f48-2af5-4d1c-abcb-79865e352b7c.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](4ad4e95e-ea43-4b84-b0c4-e2fad6bdedd0.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](5cebcc60-7b15-4017-9b1a-726420b143c3.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](5d0e75d8-37dc-4fbf-9409-2c3d93ef3ae5.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](5e362027-f71d-4010-b24b-751a745db8b7.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](5ea608d7-6258-4cd3-8f9f-da2129917251.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](5ed6e6fe-df2d-40b5-aa1d-3cdb0d84d0b7.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](66809894-8f28-45ba-8c4a-030683c886eb.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](71447726-7b3f-469b-8989-904c8d8daa31.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](721724fd-df3e-40bf-8f68-f3cda100d53e.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](734ae900-b85b-4b58-8c79-2d05b3023a4b.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](7ce38012-e9bf-4525-91b7-4e74e19b8b27.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](814df31f-b67d-4a36-95f5-4cad97444ec9.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](82787470-9a9a-4baa-9e7e-a18435c75e29.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](82a8cb31-948d-40c5-bf8a-bebddb5d8007.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](9ed5cf72-0988-42dd-8a88-3e50b198c9ff.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](a1c478c4-5a40-414b-8e53-50b92a32032d.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](a87c5c80-d1fb-4876-a303-e787610b4021.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](aa26a46a-5c0a-493a-8938-61d1c51d3d61.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](b1942536-bfe7-40e9-8070-55e8549bce0d.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](c0364c55-79eb-4f32-ac0e-e16fe2037359.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](c6a81fa6-b026-4e05-a68b-720c66208c48.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](c9547d09-326c-4fbb-b9e5-8605366b6a73.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](cb3c9b43-c93a-45b8-a9db-6657d5892a70.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](d9131c13-a6e9-42a2-8ca8-1b04e842ad52.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](ddc1d7fe-120d-43e2-8d4f-6d36b6a0b1f7.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](e13663a9-7005-4090-8224-678ab08935a9.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](e1b0f19e-5052-4a11-9033-7483f1579870.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](ed28d00c-31bf-4a59-bbfb-b2b0721426e2.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](f155f084-e240-4681-ad5d-001bbde02230.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](f7b95535-f145-47c3-9fe0-f9b9cdfa2c83.md) · *ft*
+- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](f8ddcb48-d150-4e9f-83ad-6f2655a708a9.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](fffd604a-9d29-4bfe-8585-af500d497fb7.md) · *ft*
 - [FT Crossword: Number 17,815](8c93bd15-c8f4-4cc2-9313-b355c0bd7ab5.md) · *ft*
+- [Athens suburbs evacuated as wildfires burn in Greece](d9354e25-2848-4b3f-bd32-865da0c01a2d.md) · *ft*

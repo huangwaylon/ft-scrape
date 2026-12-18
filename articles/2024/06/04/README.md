@@ -1,6 +1,6 @@
 # 2024-06-04
 
-204 articles · [June 2024](../README.md)
+209 articles · [June 2024](../README.md)
 
 - [Britain has big infrastructure plans. But where are the workers?](d0f12c74-a01e-4157-980a-c3fb3c52565c.md) · *ft*
 - [Rishi Sunak and Keir Starmer to clash in first UK election leaders’ debate](7eb4dfbe-8420-4060-aca5-90f94337df30.md) · *ft*
@@ -112,6 +112,8 @@
 - [The Sunak vs Starmer debate: as it happened](f3180848-1fb4-4904-9a3c-10f1d64a9c20.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](f69715c8-36e6-465c-99fa-93473b32a3fc.md) · *ft*
 - [The Sunak vs Starmer debate: as it happened](f870c633-fcec-45d1-97c5-2421dbcfc846.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](fd0d9e71-cf95-4b35-a168-08e83f224468.md) · *ft*
+- [The Sunak vs Starmer debate: as it happened](fd9fd9d1-369c-4808-a0b3-a5376abd1c60.md) · *ft*
 - [Blackstone in UK rental housing push with £580mn Vistry deal](6bb51849-1bdd-4315-a0e8-9d1de8c5c918.md) · *ft*
 - [BuzzFeed faces dual buzz saw of Vivek Ramaswamy and debt](c780ccf9-57e4-43bd-bee7-7e4891e7be49.md) · *lex*
 - [Why Nigel Farage’s comeback matters as Tories stare into heavy defeat](4e3904ba-6de0-441d-93f4-628104cb733e.md) · *ft*
@@ -119,6 +121,7 @@
 - [Rishi Sunak faces Tory backlash over proposal to toughen ECHR stance](04a23dab-35b9-466f-b9e7-c1fc629050dc.md) · *ft*
 - [Christmas shipments rush risks deepening supply chain crisis, warns Maersk boss](68713d24-09bf-409a-8a69-43e74f10c8b9.md) · *ft*
 - [Germany leads rebellion against EU foreign influence law](2a1e35b6-54b7-4601-a62d-78e16af88838.md) · *ft*
+- [Bridgerton star Victor Alli takes us to his Hackney manor](f98c8f3b-d499-4350-8e39-b2d0877602d1.md) · *ft*
 - [Italy to send second air defence system to Ukraine](bfeb2702-10b6-438d-9435-6a6d10e3585e.md) · *ft*
 - [Nick Train paid £14mn dividend despite underperformance](a6e69f72-c8e8-4665-ab41-5df2c54701a0.md) · *equities*
 - [Biden has put his credibility on the line with the Gaza plan](a2a2d119-4fe0-4619-9626-9d1ab4d647b3.md) · *ft*
@@ -158,6 +161,7 @@
 - [Joe Biden accuses Benjamin Netanyahu of prolonging Gaza conflict](1831cfdc-4e96-42ae-ad0f-ebba6592f6f7.md) · *ft*
 - [Recep Tayyip Erdoğan’s authority to fire Turkey’s central bankers ruled unconstitutional](f290bbaf-0d12-4480-bef0-4baca576e6b7.md) · *ft*
 - [Mexico’s finance minister tries to reassure jittery investors](e143a9f7-3ac6-497e-b4a7-ea73fa676f2e.md) · *ft*
+- [Pedro Sánchez defiant as wife is placed under formal investigation](fb4a3118-be38-4fdc-a928-24fb8b62ba41.md) · *ft*
 - [Hunter Biden’s drug abuse in focus as prosecutors open firearm trial](36ccbed8-1cf7-4dcd-b362-e118f7df1948.md) · *ft*
 - [What elections mean for markets this year](9ce3545b-a53c-41bd-920c-f5ffcac3677b.md) · *ft*
 - [More than half of British universities slip down global rankings](a0c20f86-1e7b-4c28-bbb0-b73594d1ed0f.md) · *ft*
@@ -201,6 +205,7 @@
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](d45754a2-f23e-4ead-b90d-65a70ba7c223.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](dcd576ab-add3-461f-b864-8bd98597905c.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](e3397bd4-3de3-4eaa-88e7-d53cc1aa47a8.md) · *ft*
+- [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](ea7c6796-3d46-4907-b03e-4ab735d12c59.md) · *ft*
 - [News updates from June 5: Canada becomes first G7 central bank to cut interest rates this cycle; Nvidia’s market value crosses $3tn](f649aa38-f441-4520-80a1-bf8afc31fa13.md) · *ft*
 - [Panel advising US regulator rejects MDMA as treatment for post-traumatic stress disorder](70ea9c45-ef00-48f9-a85a-0761314449d9.md) · *ft*
 - [FT Crossword: Number 17,754](004b497e-0fa5-4920-9dc7-ca9fda8c8657.md) · *ft*

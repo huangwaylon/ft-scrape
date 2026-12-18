@@ -1,6 +1,6 @@
 # 2024-05-20
 
-245 articles · [May 2024](../README.md)
+248 articles · [May 2024](../README.md)
 
 - [Letter: Academia cannot operate in a moral vacuum](123a8902-d981-4775-9102-cb50edbcdd2a.md) · *ft*
 - [Letter: Optimism over Japanese pension funds not justified](155342e1-9089-4c12-87d5-08a6551940ef.md) · *ft*
@@ -150,6 +150,7 @@
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](dbc09c3e-2b16-404c-9779-2a3d81d97ff5.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](dccb69e3-e7d8-4372-b426-5387139381e2.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](de7e67f0-a293-4153-bf1c-0595ed09bdaf.md) · *ft*
+- [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](e1ccc5ad-d374-43e3-9140-0615caa9d1f6.md) · *ft*
 - [News updates on the ICC seeking arrest warrants for Israeli and Hamas leaders](f8377706-4383-400e-a442-7cd971b0d829.md) · *ft*
 - [Bank of England could be close to cutting rates as inflation eases says deputy governor](1f272ed0-6fb9-4bc4-9061-e2ecdcc22bda.md) · *ft*
 - [Why we support ICC prosecutions for crimes in Israel and Gaza](aa2089c5-6388-437d-bf5c-9268f3a788ce.md) · *ft*
@@ -188,12 +189,14 @@
 - [Why is the ICC seeking arrest warrants against the leaders of Israel and Hamas?](b67c24ec-9940-475f-87da-edf6fc15fa1f.md) · *ft*
 - [Gucci focused on building ‘sound foundations’, says Kering executive](086edec3-3a39-4205-91e6-16066381f6af.md) · *ft*
 - [Labour backs ICC independence over Gaza in split with Tories](230b8bdb-c98c-489e-be64-728083c9d970.md) · *ft*
+- [The Apprentice is a powerful portrait of Donald Trump’s beginnings — Cannes film review](df4ae834-28cb-463e-96c9-da98a395f204.md) · *ft*
 - [Calpers to vote against Exxon board and CEO over ‘reckless’ lawsuit](291df564-6936-46a0-a07b-fd9bf5d5eaf1.md) · *markets*
 - [Democratic donors warn Joe Biden that Gaza stance threatens re-election bid](88753ace-fa5a-4ed3-ba56-61b370688265.md) · *ft*
 - [Sports Illustrated fight shows pitfalls in monetising brands](c3cf2b74-0ffb-45d4-81f0-bb40bb58a7e3.md) · *lex*
 - [New York lawmakers push to block funds’ sovereign bond litigation](fba31511-d684-4efb-872e-05635196f2b8.md) · *markets*
 - [Australia unleashes rent and energy relief as inflation bites voters](4d61b020-4603-4fd0-ad21-e018b4cf79cf.md) · *ft*
 - [FDIC chair Martin Gruenberg to quit following workplace harassment probe](cb19be7e-c18a-4d9d-97ad-93f3c4ade387.md) · *markets*
+- [Jamie Dimon says JPMorgan will pick a new chief executive within 5 years](fd224270-d80f-435b-82b1-c2a057b128d0.md) · *ft*
 - [FirstFT: ICC’s move against Netanyahu puts Biden in diplomatic and political bind](40a09967-c11b-44a5-85a0-dc91e83414e8.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](053e3f19-4f80-415f-996f-b359295f8332.md) · *ft*
 - [News updates from May 21: US to consider ICC sanctions; BoE expects sharp drop in April inflation](09ae9241-542c-488c-94e5-873d1276d155.md) · *ft*

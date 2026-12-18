@@ -1,6 +1,6 @@
 # 2024-06-16
 
-59 articles · [June 2024](../README.md)
+65 articles · [June 2024](../README.md)
 
 - [Martin Wolf and Raghuram Rajan on democracy’s year of peril](7706ced0-8270-4616-9c6c-20ad4ccad6e6.md) · *martin-wolf*
 - [World’s biggest copper miner insists it can reverse production slump](7fb661ea-848d-49ee-b761-75bb15739bc9.md) · *markets*
@@ -9,11 +9,13 @@
 - [Less meat on menus and fewer new venues: how the Olympics is trying to go green](5147ad91-bbe0-4c00-abfa-020239453d26.md) · *ft*
 - [Claim the floral high ground](d7a14bfc-a303-401d-bc3f-d354fc1bf1d1.md) · *ft*
 - [Beware the Texas advance on Wall Street](191394f1-ef8e-423e-b2b3-b8db6b620d05.md) · *markets* (lex)
+- [Four great escapes by the water](131e8054-170e-439b-9921-c2e8d9d539c9.md) · *ft*
 - [Pakistan rice exports hit record following Indian sales ban](88281d0b-4d68-4f96-b499-2d006732b7c7.md) · *markets*
 - [Chef Cristina Bowerman’s perfect day in Rome](d2bf4cb9-5369-4111-9e74-536cf40af186.md) · *ft*
 - [Early repayments shrink China’s mortgage-backed securities market by 65%](49497186-b53b-42a4-b092-4bda8633d70f.md) · *markets*
 - [‘Insane’ pay rises for junior London lawyers raise concerns over culture](281e00d0-c716-4120-b6a6-9105d7bbc53f.md) · *ft*
 - [Ikea examines US production boost amid global trade disruption](8e79bd7a-6af1-4aa4-9c20-9a4610d18db4.md) · *ft*
+- [Janus Henderson’s Ali Dibadj: ‘You’ve just got to roll with the punches’](bdf56dd3-d07a-46a0-98ca-356620c323a9.md) · *markets*
 - [Russia overtook US as gas supplier to Europe in May](15e7b892-c4f3-45b8-b375-80ef52e4b83c.md) · *ft*
 - [Serbia set to give green light to Rio Tinto lithium mine](2bd0d74e-ff22-442e-8be1-1250fe4bf826.md) · *markets*
 - [Why tackling accent bias matters at work](48cc3ec2-9989-4bcc-8e0c-0cddc61e53a3.md) · *ft*
@@ -35,11 +37,13 @@
 - [Will the Bank of England signal rate cuts are close?](7da5edf8-7c82-4373-92f5-0b80479c5140.md) · *ft*
 - [Benjamin Netanyahu denounces Israel military’s ‘tactical pause’ plan](faed2a73-1cef-437c-9596-eb816d0b8dc5.md) · *ft*
 - [French leftists move to shore up alliance ahead of snap elections](eefc9166-ce31-49ee-9226-35b26ee1ed26.md) · *ft*
+- [Belgium will not charge Moroccan suspects in Qatargate probe](b7dbd3f7-9848-42c3-af82-0cf283cc0c11.md) · *ft*
 - [Campaigning parties should tell the truth about debt servicing](481586e1-2343-457b-99b3-e8a847fc22b1.md) · *markets*
 - [Elon Musk defies gravity](b8367078-91a5-40cb-bc96-db96fa778752.md) · *ft-view*
 - [Summit backs Ukraine on territory, but some nations abstain](d4cbc3f4-61a8-4fae-b9c7-0d1bd437fa78.md) · *ft*
 - [Auditor refuses to sign off accounts of Lycamobile UK](6f458850-e46e-4635-9d53-1a803df553ec.md) · *ft*
 - [Gen Z candidates lead revival in finance masters courses](f20ea75a-c22d-407c-95b5-00488ce33515.md) · *ft*
+- [The new business school curriculum: spreadsheets and humility](ed3fb3f2-abb4-43fc-8031-843152dcfc4b.md) · *ft*
 - [Salaries for masters graduates in finance sector power ahead](15e026db-528b-4244-bcd8-13484c96578d.md) · *ft*
 - [The growing case to embed climate risk in finance teaching](e016aa35-bec1-4618-b397-6ab96417e968.md) · *markets*
 - [Business school teaching case study: executive pay and shareholder democracy](d28b925c-f959-4b97-9cea-bc5686ca6730.md) · *ft*
@@ -54,10 +58,12 @@
 - [Australia’s trade with China surges to record level after tariffs lifted](cbdb6a02-6391-4a18-8d32-60fd9e988644.md) · *ft*
 - [IB Geography class. Less meat on menus and fewer new venues: how the Olympics is trying to go green](fc4389f8-1f6e-4995-9b4b-c826c845e7df.md) · *ft*
 - [Business class: Woman sues Netflix for $170mn over ‘Baby Reindeer’ link](577e4d2f-3066-4a70-bbfc-7f3278132268.md) · *ft*
+- [Business class: Tesco boss says he is ‘well paid’ as investors back £10mn package](c35231f5-a1f4-458a-9b81-3494c522b4ad.md) · *ft*
 - [FirstFT: Defence groups rush to hire new staff](30d0cba6-6d9f-4eb9-a13c-597ee6d94bb0.md) · *ft*
 - [US High School Economics class: US Fed will cut interest rates just once this year, say economists](de221855-cf8c-4e12-964e-eda5eb04bdbf.md) · *ft*
 - [US High School Economics class: The hidden cost of your supermarket salmon](c77b8ce0-b055-48af-b7b8-ca8f9af9d4fb.md) · *ft*
 - [US High School Economics class: EU to hit Chinese electric cars with tariffs of up to 48%](ebe97c3b-7700-46bc-b172-5beb6be1a1d5.md) · *ft*
+- [IB TOK class: Could sartorial competence help win the election?](bc558cef-5525-4603-b366-0c75707063ec.md) · *ft*
 - [FT Crossword: Number 17,764](6966ce72-428d-4b54-ad8e-a62660bfa484.md) · *ft*
 - [Renminbi likely to draw fire as trade tensions mount](5df20d96-f03d-4078-9509-9115e13466a3.md) · *markets*
 - [Apple supplier TDK claims solid-state battery breakthrough](e33cb565-6d44-4f9a-9105-f3afc03aa732.md) · *technology*

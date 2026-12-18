@@ -1,12 +1,70 @@
 # 2024-10-02
 
-8 articles · [October 2024](../README.md)
+66 articles · [October 2024](../README.md)
 
+- [Letter: How to avoid a flood of claims from renters’ bill](80b99ab8-5c4e-450c-8db9-e340a1126fae.md) · *ft*
+- [Letter: Such state largesse!](6f407a3b-b4bb-4853-bb2f-ab16a671e9fa.md) · *ft*
+- [Letter: Comparing tax to Mafia ‘pizzu’ was inappropriate](884591e7-4e22-4bc8-b3e1-caf2f3f7843a.md) · *ft*
+- [Letter: Farmers’ climate insights deserve more attention](de1b87ff-cfbc-454c-bc68-5fcf1c381acf.md) · *ft*
+- [Is this ‘the most complete Ferrari Gran Turismo ever’?](8d0ab885-f7dd-49a0-a246-e2be0db9d240.md) · *ft*
 - [AI may regret aping Wall Street’s regulatory resistance](cffd24e9-713a-424f-8fc0-0e421e78e5c9.md) · *lex*
+- [ETF flows smash record in third quarter](e781de9d-595d-4412-9fe9-021c99f0acd6.md) · *markets*
+- [Anatomy of a trade: how UniCredit built its Commerzbank stake](65d85df6-aace-488b-ab17-c5ffa6842d5e.md) · *ft*
+- [Raspberry Pi has charmed its way to a UK computer revival](e85faf3b-5923-4671-8b27-d69ea924e7e4.md) · *technology*
+- [Stolen Pride by Arlie Russell Hochschild — being the butt of a national joke](382223fb-0a92-435e-951c-4cbe9035554c.md) · *ft*
+- [European carmakers brace for a deeper and longer downturn](7e0ca35e-d6a8-48b7-b657-cf547f3994cb.md) · *ft*
+- [How can I best divorce my abusive husband?](2c0e953c-4107-4e69-8e33-8269876d5c21.md) · *ft*
+- [The trust deficit that leads to workplace dysfunction](1c6b32f5-394b-4aeb-af19-69c53009637f.md) · *ft*
+- [Ben Wallace to join defence-focused investment firm](35658fbe-1f7f-4034-881d-b49dfe1590ed.md) · *technology*
+- [China’s foreign investors hope stimulus will end ‘deep winter’](f19e0d25-6ce1-41fe-a3b8-1b772ca1f93e.md) · *markets* (equities)
+- [Hungarian investors accuse Spain of breaking EU law over rail deal veto](e3074c51-7de1-4ed4-aafd-e3c20d9be0ef.md) · *ft*
+- [Luxe suites and salted ducks: can posh gifts buy foreign influence in America?](4686ec48-e13c-425b-9e78-6852b93166e9.md) · *ft*
 - [Cut a figure (while stirring emotions) in our new ‘Outsize Cut’ shirt](54f8e510-debd-4f32-8996-dd5fdc976724.md) · *alphaville*
 - [The trouble with pinning down the neutral rate](300a8f3e-b524-4d90-8e05-253564c2ba57.md) · *unhedged*
 - [FTAV’s further reading](3c81d954-8667-4a3c-8a74-2814513dc6dc.md) · *alphaville*
+- [Israel steps up offensive against Hizbollah as region braces for retaliation](fca63432-cbdf-4fe7-a810-e8adfbe05231.md) · *ft*
+- [Transcript: Is the China stimulus package enough?](49fc113d-457e-40e6-a462-20c488b24a53.md) · *ft*
+- [Transcript: How Netflix is upending Hollywood](ec93d0dd-d70a-4da3-897f-adcba4bca2b8.md) · *ft*
+- [Meta expands data accord with UK banks in push to cut online fraud](ff5ed0ed-170d-4439-a789-d658936fd5f5.md) · *technology*
 - [Smart people prefer passive](919f121c-b52a-4d09-80e4-e32a30b037be.md) · *alphaville*
+- [Starling Bank fined £29mn over ‘shockingly lax’ crime controls](a19b4073-8de1-4dbb-9df7-092a6db9025e.md) · *markets*
 - [Starling: a bank built on ‘shockingly lax’ customer checks](962772d4-e738-4575-af59-f25483ae8581.md) · *alphaville*
+- [Entitlement by Rumaan Alam — the dark side of the American dream](2f95f7d6-5f59-4480-a6b0-b5d9effb5863.md) · *ft*
+- [Recipe: An extra juicy, very fancy lamb gratin you can make in advance](8e170d2d-b5c3-4bea-a222-17b37933d58e.md) · *ft*
+- [The China challenge isn’t bringing Americans together](42ffc59e-5d4f-43f1-80d1-e0a326272e43.md) · *ft*
+- [Matthew Freud records £40mn dividend as PR boss moves into hotels and start-ups](3eccf073-4ca5-41c7-92b9-741c91c161b7.md) · *ft*
+- [Iran’s hardliners prevail as regime gambles on Israel attack](59eefe41-4174-4000-96c5-de5bb9a4937b.md) · *ft*
+- [Character.ai abandons making AI models after $2.7bn Google deal](f2a9b5d4-05fe-4134-b4fe-c24727b85bba.md) · *technology*
+- [Tories embrace life in opposition at party conference](0606e34f-b1ce-44ae-a8e9-4cae211e528a.md) · *ft*
+- [EU moves to delay anti-deforestation rules](63bb23a1-7b33-4c81-8f03-a43a116b0b60.md) · *markets*
+- [Toyota to invest $500mn in flying taxi start-up Joby](390cb9e1-dd8e-4622-886e-d4efa38a9542.md) · *ft*
+- [Map of adult insect’s brain offers clues on neurological diseases](4e041fd1-7633-44ab-9afd-72cbdfe4e295.md) · *technology*
 - [Stellantis is skidding into unknown territory](a7b30616-da23-464e-ac3a-da67ee1d5cd9.md) · *lex*
+- [Is Balatro the most addictive game ever created?](5c2a453a-3c91-4e7a-a610-34e458d28bf0.md) · *technology*
+- [The market reaction to global tensions might not follow the old script](2e1dab61-0f1a-4e11-abfa-3dc2cb070500.md) · *markets*
+- [Amazon to increase number of advertisements on Prime Video](f8112991-820c-4e09-bcf4-23b5e0f190a5.md) · *technology*
 - [California’s AI bill was well-meaning but flawed](6e460960-9530-40ac-8346-cd25b94f8f32.md) · *ft-view*
+- [Stay local to find your new workers](c8fdf538-27bb-4cea-877f-d7831808230d.md) · *ft*
+- [Central banks must stay on inflation alert in era of volatility, says BIS](f2960b91-c4c8-4cae-b39b-eb848e3c06ca.md) · *markets*
+- [Labour donor expects honour after backing party, wife claims](54e32635-1600-4f4f-8d70-52b7c9b71447.md) · *ft*
+- [FirstFT: DoJ accuses Trump of ‘private criminal effort’ to overturn 2020 election result](b1de4624-266c-40c3-a8b4-ade9053e521c.md) · *ft*
+- [DoJ accuses Donald Trump of ‘private criminal effort’ to overturn 2020 election result](aed2a333-5314-41a3-85db-09da79277ccc.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](27a4a83b-9d99-4215-b738-b5519a498029.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](434c1944-89d8-4b6e-86b3-33ca7a8ba88b.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](4c6aa448-cf28-48d3-bae4-070c4b335fc1.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](6496d28a-343c-42af-adbe-93ea87eab621.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](6a7b2443-ca02-4a66-9552-3b9b2f380584.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](74f8a34f-446b-4fac-9234-b7408d03199b.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](80e8b8f8-f164-47d9-936d-2054aa0dc155.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](b7ea3aa4-e10a-478b-94af-ea435ad7e4c5.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](b9b465bf-675d-4e05-b4f0-5c250b78e240.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](beb812f2-8513-4f04-9a5c-5430e7808321.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](cb860140-ddbb-4bdb-9e63-42877e3c2ef6.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](cc820a5c-ffd7-49b0-9950-be73ffb62734.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](cf674bea-4921-4349-86cc-ca0a7f9e9ab3.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](d2a3d086-b250-4e62-b877-5e1c2dfb3e82.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](e2f8b3db-d0d3-4dca-a650-f0a7e117fd25.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](fe7641f8-41c4-4640-944e-2b58908ff5b1.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](feddff24-a9c7-4bd0-8bcf-5873d03ae527.md) · *ft*
+- [UK house sales rise at fastest pace in three years, data shows](ebdaa20f-9df2-4ece-b47c-1d7a116d3c18.md) · *ft*
+- [Death toll tops 225 in US states hit by Hurricane Helene](1c9e36ba-be4e-4418-b949-b0288273e9bd.md) · *ft*

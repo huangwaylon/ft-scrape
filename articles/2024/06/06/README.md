@@ -1,6 +1,6 @@
 # 2024-06-06
 
-165 articles · [June 2024](../README.md)
+170 articles · [June 2024](../README.md)
 
 - [Letter: AI tools will transform classrooms in the future](603eb05f-8d67-4b5c-a2ec-be4ffc5bd169.md) · *ft*
 - [Letter: Groups need hand-holding to meet their green goals](3c0f9bc5-9d06-4822-9f66-be4368840815.md) · *ft*
@@ -54,6 +54,7 @@
 - [Transcript: China’s great power strategy](bcc32b19-2eac-434a-af2c-82f58903eead.md) · *ft*
 - [Trafigura profits slide more than 70% in sign that market volatility is ending](d379177c-4e63-4897-80bf-6ab13c5aa31f.md) · *markets*
 - [Day 15 of the UK electoral campaign: as it happened](00e09480-c960-4f9b-b0ce-67c26ec48e7e.md) · *ft*
+- [Day 15 of the UK electoral campaign: as it happened](0f89a626-c905-4641-8b4c-548e8934b88b.md) · *ft*
 - [Day 15 of the UK electoral campaign: as it happened](1e221d93-f43e-4781-946f-b9c3d964b7b8.md) · *ft*
 - [Day 15 of the UK electoral campaign: as it happened](3cee19d4-13d2-4c6a-a3b5-c17bf4023f97.md) · *ft*
 - [Day 15 of the UK electoral campaign: as it happened](44b8385c-902e-4379-8c8d-4705406e90f3.md) · *ft*
@@ -149,12 +150,16 @@
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](a18ef961-50c4-4f2b-939a-d2ea745b9e76.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](a825ab89-49a6-4f6a-9595-223c3248bf71.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](a84efd3e-434d-47bb-82db-c089a0cc7673.md) · *ft*
+- [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](aed1b99c-1523-4fd6-a90f-1643c3af586f.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](b3c5e7f8-af71-4828-8c8f-58043bce4d2a.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](b811d567-5ed9-4d25-8e32-113bc4aaae9f.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](b9416675-0b4b-4fdc-a7bb-8ec8e524dfd6.md) · *equities*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](be62dc3a-a656-4535-a584-6b7f36bf3bfb.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](c041b615-2194-48f8-bb44-8c76f44ac476.md) · *ft*
+- [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](c2fdc1f3-cad8-4e0b-be0a-a274319c2325.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](c512110f-341f-4ef4-b47e-992634dd2c47.md) · *ft*
+- [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](cc1b3949-afc4-49a9-9cc4-0266a1c4430c.md) · *ft*
+- [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](cead6879-33e3-4363-8335-ef622d803d81.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](d2b5a100-6920-4079-8068-e1748bd1c85d.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](d6d96812-587f-4a64-9291-cd22e852019e.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](eba5277f-99aa-4952-a5c4-3093e0876ad8.md) · *ft*

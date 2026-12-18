@@ -1,10 +1,13 @@
 # 2024-08-01
 
-97 articles · [August 2024](../README.md)
+143 articles · [August 2024](../README.md)
 
 - [Letter: Apply­ing Muslim folk­lore logic to Ukraine’s Nato bid](a01301f1-c34f-4349-8985-2f2e14701b76.md) · *ft*
+- [Letter: Who do you think had the biggest US bond expos­ure?](a0fdfbee-171c-4588-8f8f-34af5e6ad79d.md) · *ft*
 - [Letter: A land value tax would be borne by wealthy minor­ity](7f466a1c-b1d6-465e-a627-f7d6a2c0e4ba.md) · *ft*
 - [Letter: No Rwandan would fail to see what Kagame’s com­ments meant](db24f6f9-8c8c-42ea-a4b7-4b45a9994bc5.md) · *ft*
+- [Transcript: Tensions escalate between Iran and Israel](4548d5e4-bd55-464d-ab0d-34a0e11d9e24.md) · *ft*
+- [Renate Reinsve’s insider guide to Oslo](5b17d784-3913-45cd-9290-e723a2ab4bec.md) · *ft*
 - [The warlord, the runaway wife and the fight for Russia’s ecommerce crown](b2332f6e-df84-4fa4-a590-5fab3590c397.md) · *ft*
 - [Henry Steiner — the graphic designer behind ‘brand Hong Kong’](db142753-8e81-4e77-b38d-c816343ca8ab.md) · *ft*
 - [Spiritual struggle or military tourism?](ad3d7d4b-e13f-404e-8c7a-fae1d10791b7.md) · *ft*
@@ -12,62 +15,94 @@
 - [Inside America’s small, perfectly formed ‘tourist cabins’](2992243d-d21f-4309-b247-9fe749417ab2.md) · *ft*
 - [UN scientist vying to oversee deep-sea mining insists on environment safeguards](8e6cc47d-8b2e-4791-a118-a54393849036.md) · *ft*
 - [ADHD cases in women hit record level as TikTok videos raise awareness](98340a65-5438-44eb-8462-7ce15212ded2.md) · *ft*
+- [Giorgia Meloni sours on Brussels](fa5feafb-c0ed-4408-8903-60f0e2eee2fe.md) · *ft*
 - [UK ministries should get five-year budgets to ensure stability, think-tank says](cc741293-0c9d-4fab-885e-afad5e057782.md) · *ft*
 - [Gunvor steps up biofuel bet as it uses record profits to diversify](16aeafa5-6ac4-426d-a096-1be49e48fdf0.md) · *markets*
 - [Britain’s property obsession should not come at the expense of pensions](66377a49-3fd3-4e38-949e-4f59e0635f47.md) · *ft*
 - [Southern Spain to crack down on Airbnb-style holiday rentals](d39ad979-f97c-4dc2-8ed8-94a12a3e75a8.md) · *technology*
 - [The yen is everything to Japan’s economy](07276a3f-7ba8-45b2-8017-a886faf1fb71.md) · *markets*
 - [Bill Ackman wanted $25bn. He got zero](6f7c2434-089c-4a44-87fa-4ce2d0fa928a.md) · *markets*
+- [Can athletics win a big audience outside the Olympics?](bea292f5-302a-444f-bb69-b2ca9cd682f4.md) · *ft*
 - [Are travellers’ credit cards worth it?](68d98fcd-f839-44c0-a42d-ba10bea737d7.md) · *ft*
+- [BASF’s Joerg Wuttke: ‘The essence of China is this warrior’](479cf011-8996-4272-9c7c-3592acb37e4a.md) · *ft*
+- [Can Kelly Ortberg turn Boeing around?](9fe340ea-91ec-4c8b-80ec-26bde3c94e99.md) · *ft*
 - [Big Law rallies around Kamala Harris’s presidential campaign](7e855187-8bcb-4fe0-b9cb-7784f5860173.md) · *ft*
+- [Israel’s spies take their revenge](f2d43ee7-1584-4a0a-8148-99d395ae8ad2.md) · *ft*
 - [EU issues UK with list of demands if it wants better relationship](43593399-6e31-4b9f-81ec-a06851938706.md) · *ft*
+- [Take our survey, win a prize!](3c142a9d-3d9b-4f35-9b48-135dabb7900c.md) · *ft*
+- [Can the Olympics cure France’s malaise?](b17cebba-68b3-4f04-8982-401b55b4183e.md) · *ft*
 - [Tensions escalate between Iran and Israel](862b68e9-5e0d-4d3c-893a-61bf2e0aff19.md) · *ft*
 - [Transcript: Can the Olympics cure France’s malaise?](6b894cb2-318b-4ae7-bf56-2291aa0d87e8.md) · *ft*
 - [FTAV’s further reading](ab63b665-9e56-47a9-b5bc-13000cce43e2.md) · *alphaville*
 - [The Fed does right, by doing nothing](675b6d4e-0f4e-4953-8743-761eb1751f5b.md) · *unhedged*
+- [Number of US households that own mutual funds jumps](d8a22915-2510-4764-983b-5060bd61a59c.md) · *markets*
 - [Ackman’s quixotic IPO is over – for now](3c3b927e-9335-46d3-b864-f09d2130b536.md) · *alphaville*
 - [Rolls-Royce shares surge to record high as dividend reinstated](9a176f1d-b30e-4fde-a05c-6f4cd62e1b0b.md) · *ft*
+- [China ecommerce shifts gear and TSMC heads to Europe](6b70c5a5-c924-48aa-b306-70b556852ce7.md) · *technology*
 - [Japanese stocks fall as investors fear effects of stronger yen](e6addb97-c2ee-4076-8aa3-c0a3dfe2cc9c.md) · *equities*
 - [SocGen retail bank gloom overshadows equities trading bonanza](47239b5f-6add-42aa-a3d8-71006861c082.md) · *ft*
+- [Tories face up to why they lost their way in office](af35d333-bad9-4639-b1f5-b541723a0da9.md) · *ft*
 - [Barclays lifts outlook as windfall from high interest rates endures](3cdf0ffa-b46e-459b-b11e-1ccd47c97f11.md) · *ft*
 - [Israel says it killed Hamas military commander Mohammed Deif](93c51627-e87f-470c-a00b-f7f5c51f158f.md) · *ft*
+- [Some UK banks fully refund fraud losses in less than 10% of cases, says regulator](5d3c23d4-b772-4f0e-af91-2d8632784af6.md) · *markets*
+- [Wildfire intensity rises across northern hemisphere](8a63bec7-048c-40fb-b3ae-717419f4469f.md) · *ft*
 - [Meta is making AI pay — in advertising](7f21a69d-6e31-4a5c-871e-92eab62820fd.md) · *lex*
 - [Nissan and Honda to roll out new EV by 2030](75a542a9-2631-401e-a884-9ed87eb004f2.md) · *ft*
+- [Spice things up with a peppery perfume](076b11fb-215f-42c2-a650-1270c879003e.md) · *ft*
 - [Are restaurants . . . camp?](c4a2818b-89e5-4acc-aeee-ea7805ab6417.md) · *ft*
 - [No time to give up on Russia sanctions](1c24b837-a1ca-48ee-affd-db9473e5085a.md) · *ft*
+- [Wizz Air shares drop as plane groundings hit profits](d7d42c24-1d69-41f0-b7be-e4826e7ca702.md) · *ft*
 - [Keir Starmer announces new violent disorder unit as police brace for more riots](dbd5e67c-44c3-4b33-841b-2e96023f7313.md) · *ft*
 - [GPs in England to cap appointments in latest industrial action](19b731eb-703d-4afe-9dd8-c493eb56982e.md) · *ft*
+- [Reeves has more legacy junk to ditch as the Treasury sorts out its finances](58996df2-70f0-4249-ab76-83c79f439e34.md) · *ft*
 - [Titanic maker Harland & Wolff secures lifeline loan](d712de6c-791e-472b-8f77-12c0da0c87ec.md) · *ft*
 - [Paul Marshall in advanced talks for Spectator magazine](a1b62d54-7402-4adf-9347-098e641634df.md) · *ft*
 - [Europe’s energy crisis is over, signals Shell boss](85eee3eb-6ee7-404b-b89d-778631426f06.md) · *markets*
+- [UK house prices rise more than expected in July](bf8122b8-b2e7-48e7-b64a-c3ebaea5f589.md) · *ft*
 - [Bank of England lowers rates to 5% in first cut since 2020](6c0d1fe5-ee7e-412e-a72d-49c1ba05d883.md) · *ft*
+- [Dìdi film review — home truths hurt in bittersweet take on teen angst](992b73c2-0504-4c30-916f-cab912e0b03e.md) · *ft*
 - [Mountain Queen film review — the woman who rules Everest](2c4ba105-a369-4a4f-b967-f9e55fa76d0f.md) · *ft*
+- [Kensuke’s Kingdom film review — animated nautical adventure dives deep](871adc67-c725-4ea8-b2c8-fe7698264dd3.md) · *ft*
+- [There Are Rivers in the Sky by Elif Shafak — a fascinating stream of storytelling](5e09476b-3c29-41b4-bc2e-37ac225a9777.md) · *ft*
 - [Can the US outpace China on solar technology?](49a13337-6914-40c6-8610-2968721e218a.md) · *ft*
+- [A Story of Bones film review — documentary unearths brutal realities of the slave trade](5dd83b19-e7e3-4662-8eb5-9d6c582590ee.md) · *ft*
 - [VW and BMW chiefs warn on EU’s China EV tariffs amid falling profits](10bb1b56-00b2-4834-96fd-514ea7be7a9d.md) · *ft*
 - [AI can learn a lot from its biological predecessors](e0c0f3df-1251-4474-afff-7f38a700af3f.md) · *technology*
+- [BoE takes cautious step towards lower rates](110b0905-2be4-459a-9696-7306b6e5cf0d.md) · *ft*
 - [Toyota’s yen downdraft shows challenges for Japan’s exporters](c26ff182-3483-4662-94d8-a8f9116d9e11.md) · *lex*
 - [Call my buying agent!](e56e9377-1f11-42a7-bb1a-954bc2111672.md) · *ft*
 - [The Big Question: who should Kamala Harris choose as her running mate?](892ed49a-768f-421a-9d32-4320339cfe77.md) · *ft*
 - [How Kamala Harris has revitalised the Democratic campaign](c55f6ff5-a3d1-4cad-bfe2-8da2ae287454.md) · *martin-wolf*
+- [Commodity bulls’ dash for the exit sends prices tumbling](c2d6b497-24d5-479e-bd41-7438a0859012.md) · *markets*
 - [The Bank of England’s Catch-22](b33c1d51-beb1-4d17-81ed-5ab407629b1b.md) · *alphaville*
 - [UK’s AI bill to focus on ChatGPT-style models](ce53d233-073e-4b95-8579-e80d960377a4.md) · *technology*
 - [Maersk raises guidance for the third time since May on the back of Red Sea disruption](e4e03c97-1155-476e-9e60-9c2f3fa505f4.md) · *ft*
 - [UK property market buoyed by interest rate cut](18100d16-a004-4aa1-8e56-517d8208cfc1.md) · *ft*
+- [Brussels tells Hungary and Slovakia to wean themselves off Russian oil](ef84b2c9-c7b8-45f5-9a30-970c4ce0b0c5.md) · *markets*
+- [Rolls-Royce’s extraordinary recovery has further to go](afcddfb5-91b2-417a-9cb0-b30fc2e79b8d.md) · *lex*
+- [Journalist Evan Gershkovich returns to US in Russia prisoner swap](d94b62cd-593a-4b12-b9eb-e36a562d8554.md) · *ft*
+- [UK charges Glencore’s billionaire ex-head of oil over corrupt payments](27b66a9f-b1e6-4c49-83a7-f7896539ad2e.md) · *markets*
 - [A momentous week for central banks](967e3e62-e8b2-42b4-b3ad-5e83709f0b15.md) · *ft-view*
+- [FirstFT quiz: the week in news](71a87022-5bae-4817-b311-e396474964cc.md) · *ft*
 - [One of these employment measures is wrong](e0232831-c028-4d6f-a9a6-f9591f2c67d8.md) · *alphaville*
 - [Thames Water has breached its licence to operate. So now what?](43c0d2dc-c571-4dd5-93f9-1ec828a15153.md) · *lex*
+- [Labour must not eschew big investments in the name of ‘tough choices’](a6f27166-6922-4fcd-9ac1-c9bdcc350847.md) · *ft*
 - [Tech sell-off leads US stocks lower and 10-year yield sinks](64037880-ea61-4008-9673-3aaff95fd136.md) · *equities*
 - [Former CNN anchor Don Lemon sues Elon Musk and X over cancelled show](c7b9e659-0fd8-4c7d-992d-29bae5fccd68.md) · *technology*
 - [Iran and Israel’s choreography of death must stop](3a73aaba-cd0a-4511-809e-4818dd7cf382.md) · *ft*
 - [BoE’s split between doves and hawks leaves rate trajectory uncertain](c0ef82d7-f836-42b6-b544-774753d31701.md) · *ft*
 - [Finance should pay much more attention to undersea cables risk](ab0e00b3-ce0a-4b44-a694-d398d67f64cc.md) · *gillian-tett*
+- [Media groups seek a new profit model with AI](d267665e-abfa-477c-85d8-7ca43e82b652.md) · *technology*
 - [BA owner IAG restores dividend for first time since pandemic after beating forecasts](07679a1d-8119-4ffb-9d61-77ee09558b38.md) · *ft*
 - [Apollo profits take a hit from derivatives to guard rate risk](5bc8c316-05a6-4093-9c40-b9778d98482e.md) · *ft*
 - [BNP Paribas in talks to buy Axa’s asset management arm for €5.1bn](3a7bbbbd-e8e8-4e5f-a2fd-8ce12fc69e7a.md) · *markets*
 - [The case for Tesla](ff6bcb0c-61a9-4e4b-b6b3-24ac436dc5ca.md) · *ft*
 - [Amazon earnings jump on cloud computing strength but margins narrow](57d9bbed-e2ce-4be7-a6df-074e8f1dbc9c.md) · *technology*
+- [Apple revenues rise on strong services business and iPad sales](db0b3798-5c5d-4279-9f26-38b0e23136b1.md) · *technology*
+- [Intel shares fall 26% on plans to cut 15,000 jobs](166d25c5-5d26-4a3e-bd37-d4394306b596.md) · *technology*
 - [Transcript: The case for Tesla](fb43bfc3-384b-4c18-a428-7119d193065e.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](07be65d0-58fa-45a6-a018-cd84f1f51f8e.md) · *ft*
+- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](1229bb68-5d7b-48f2-9881-08c599072e83.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](2b846619-2c1e-4ec8-b40e-a17a5e1347b9.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](2f29ac11-f9a7-494c-a975-66f54742d541.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](2fa247ac-7a30-44ac-9ca4-79d8a3073536.md) · *ft*
@@ -75,21 +110,31 @@
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](316941f7-a237-4951-a33a-b6b1378b28ee.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](356bab20-af72-4704-abd0-e92da7ea3226.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](373ae47c-18db-42b5-8f31-0b5cb382e2e2.md) · *ft*
+- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](38afb112-2009-42cb-b250-87ae44ea483f.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](3b372c76-7d79-435f-ab41-afa207ff47a7.md) · *ft*
+- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](538fdbd9-643f-4b2a-af2f-58956d68fc09.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](6415f373-5fc8-49f3-ada9-2abf4cb251d8.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](6740a4ba-4492-4871-b164-ceb955cf37a8.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](8441be08-a103-43dd-83ab-aa23b3bd5bad.md) · *ft*
+- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](8c294acb-7836-4742-be8b-251fcb051856.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](94223fb4-7e7d-455a-b779-ac8db798de99.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](996704a5-0dce-4827-9a60-a847ff75ed76.md) · *ft*
+- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](ad131ac1-2489-4ccd-b4b7-0fb947ace2ef.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](ade78ef3-9ee9-4c45-afc1-8f14cf024079.md) · *ft*
+- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](b621272c-5461-46ca-9955-28be434570d0.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](bcc6245b-d41f-495b-aa1d-6e0c72518ec5.md) · *ft*
+- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](bccefcd4-51ed-4450-aba1-0649a1c2cdef.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](d0c0c672-0fd2-4cd6-9c4a-5f53a68faddb.md) · *ft*
+- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](dc454e99-03c4-4500-8972-4ba1af6e44d1.md) · *ft*
+- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](dd217f81-74ab-45a8-b83d-77fb52356ecf.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](debadf5c-ec76-4ef8-a3d1-c731e4f4dde3.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](e56b4a48-e86d-4738-9b98-f78640fa15c1.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](ece8061a-5bed-4da3-bcad-5817b45538f3.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](f4a2750a-05e6-4869-b601-7603f8ea4624.md) · *ft*
+- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](f6666d76-f92f-41e8-be14-4670487f1107.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](f667aa3b-3703-4f30-97b8-d1207450a8df.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](f72201d8-0130-4079-b58e-f176f7993d0b.md) · *ft*
+- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](fbf845db-af63-4573-b98b-ef83d9012279.md) · *ft*
 - [FirstFT: Global stock sell-off hits Asia and Europe](e7dd04b0-c91b-41a7-85a6-837560fe3f50.md) · *ft*
 - [Olympics chiefs blame ‘misleading information’ for women’s boxing row](a7066d5d-23fb-4abd-8ca5-03704f6ca3e2.md) · *ft*
 - [Correction: Mike Carr](f804b919-81d6-4dc2-a5f4-2471b5571f41.md) · *ft*
@@ -97,5 +142,6 @@
 - [Letter: Why EU-UK co-operation now has a compelling logic](e45277d2-1de5-400b-921f-5ee2b26bfa42.md) · *ft*
 - [Correction: Ethiopian birr](d60f3c0e-4aa7-4478-9ce7-af375ae6e9bc.md) · *ft*
 - [Letter: Puzzling omission in FAO letter on fighting hunger](e08490b1-b4cd-40b6-bdb4-f113b5b88b75.md) · *ft*
+- [FT Crossword: Number 17,804](92ef457b-a956-4fe8-b29f-1da78504646d.md) · *ft*
 - [Letter: As with Blair, long-term care is in ‘too difficult’ box](ee797412-ff24-4122-b3f7-e97ef07b7257.md) · *ft*
 - [Five stars for The Years, Almeida Theatre — Annie Ernaux’s book takes on a visceral new life](b201f825-53a8-4ced-9bef-166a7e6f834f.md) · *ft*

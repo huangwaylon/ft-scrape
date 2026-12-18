@@ -1,6 +1,6 @@
 # 2024-07-05
 
-105 articles · [July 2024](../README.md)
+121 articles · [July 2024](../README.md)
 
 - [Letter: Case for neighbourhood EV charging infrastructure](7140ddd0-77e9-4f6d-a81f-67b06d80f4c8.md) · *ft*
 - [Letter: Refreshing read on region too often in news for coups](3a6cd950-4c6c-4be9-9598-9e1a3a01aa47.md) · *ft*
@@ -9,16 +9,21 @@
 - [Letter: Investment trusts deserve same fate as the phone box](0840d862-9537-4207-8cde-808880abdf40.md) · *ft*
 - [Letter: Biden should heed advice of a onetime heavyweight](ecf1ddbf-554f-4d56-80ad-c99c47848709.md) · *ft*
 - [Letter: Voluntary carbon markets will not solve the energy transition](d9cc8bc2-ee7c-426b-a0cd-4defea6b2270.md) · *ft*
+- [British voters decide future political landscape](78522f69-c810-4286-afb2-7eed9b7a2813.md) · *ft*
 - [How time caught up with Britain’s Conservatives](de2aa98c-e657-4491-b629-bdff50afcb0a.md) · *ft*
 - [Liberal Democrats return record number of MPs after Tory rout](aba43deb-f8ef-489a-804f-041252e07a70.md) · *ft*
+- [Labour activists buoyed by return to government after years in wilderness](5ac37e28-3054-4f40-901f-280fb8738f44.md) · *ft*
+- [Nigel Farage’s Reform wins 5 seats as it eats into Tory vote](69552cbb-9168-42ca-a28d-44259aa335f9.md) · *ft*
 - [‘Hard to imagine a worse outcome’: Tory collapse sparks blame game](f4254c0c-716c-4875-8e33-99d34f293088.md) · *ft*
 - [Samsung expects profits to surge on demand for AI chips](8a7c86fe-f271-44ea-96e1-730f56493f39.md) · *technology*
 - [Labour wins UK election by a landslide](dba4ea01-ae9b-41dd-9a77-663f76d94612.md) · *ft*
 - [Which high-profile MPs have lost their seats?](2f85c1eb-650d-4ebe-8381-8f3169b5e0d7.md) · *ft*
+- [Culture Chat: Does 'The Bear' still cook?](7254c46a-6f11-4faf-8719-568d94a59ace.md) · *ft*
 - [Frontier emerging markets stocks soar as investors cheer reforms](d77efd31-d08e-4c4f-b6dc-0c0eda59bb2a.md) · *equities*
 - [Should you put your state pension into a Sipp?](60dbc77e-283d-4c74-a4d3-22e939f29348.md) · *ft*
 - [Why the global cycling industry is struggling to regain speed](a78cc945-6f5d-47c2-92ed-2487187d15b2.md) · *ft*
 - [How Abercrombie & Fitch turned from teen castoff to market trend](7625b35b-55f6-4d00-9542-c7586ceae7f1.md) · *ft*
+- [France’s Muslim and Jewish voters fear rising extremism](55740b08-dd73-4ac5-a8be-9a20b5dfeb56.md) · *ft*
 - [The optimal portfolio for the next decade](d99c0688-3b6a-46c3-9b2b-0f14f37e8952.md) · *markets*
 - [The battle to control Africa’s national parks](851f96d4-1c3d-45b8-9502-a0f8fed5f719.md) · *ft*
 - [Marine Le Pen’s party in talks to join Viktor Orbán’s group in European parliament](40595c42-7942-40e6-a381-bcbc1119b7b6.md) · *ft*
@@ -37,6 +42,7 @@
 - [Why the EU is outraged over Orbán’s trip to see Putin](c11b7198-8881-4713-b077-32b9b5f98626.md) · *markets*
 - [Historic wins and crushing losses: what happened in the UK general election?](7e191d0a-94d9-413d-9024-296cf0b69722.md) · *ft*
 - [Keir Starmer, the steely incoming Labour prime minister](d7b4e312-631f-4d53-a525-31b2830d2e55.md) · *ft*
+- [Transcript: Labour wins UK election by a landslide](f487e43c-b988-41e7-a992-18ae6f2d875e.md) · *ft*
 - [Labour loses seats over Gaza stance](35d8ec99-5a02-45c8-b902-4fbfcab95dee.md) · *ft*
 - [UK stands out for its stability after election landslide, say investors](07287c5b-8d3e-498e-bb1b-480342d95f17.md) · *equities*
 - [Greens secure four seats in best-ever UK result](8969ab49-0a29-4b23-968e-5eaccb7099da.md) · *ft*
@@ -44,6 +50,7 @@
 - [FTAV’s further reading](405f72c2-00b6-449d-901b-b7196a1d8db3.md) · *alphaville*
 - [Historic UK election hauls reveal bigger voter trends](57640e21-9a1c-43e6-8ed1-707b6f206cbc.md) · *ft*
 - [UK housebuilder stocks rally after Labour election landslide](19e717c5-eceb-44b1-87a1-aee089039346.md) · *equities*
+- [How to host a summer picnic](73751963-089d-40b7-91d5-88b50b5674b9.md) · *ft*
 - [Fiona Golfar and Skye Gyngell cook up a lazy afternoon lunch in London](f955ada6-c446-4a37-8491-ba074f55dab4.md) · *ft*
 - [Rose Chalalai Singh and Samyukta Nair put together a personalised spread in Paris](b4719af4-20e9-4b9b-bb93-8703483fd962.md) · *ft*
 - [A pilgrimage to The Exvotos](10d62f24-8af4-4f2e-b740-e9cc7f6c2240.md) · *ft*
@@ -68,6 +75,8 @@
 - [Artist Michael Craig-Martin: ‘My big moment is now’](339e19b2-1839-44c2-8767-bf2a5c455184.md) · *ft*
 - [Ex-directors allege fraud at Tether-backed crypto group Northern Data](18cf9179-b7e1-49cd-badf-da7848147244.md) · *alphaville*
 - [Gulf oil producers go global in pursuit of natural gas](d3b856bc-6c5e-4ce2-99f5-7bb4b7837396.md) · *lex*
+- [Novo Nordisk reprimanded over undisclosed payments](a185191d-9fa2-4cca-b596-1955e94ef9ce.md) · *ft*
+- [FT Weekend Quiz solutions](cdc83b65-2c88-4305-bab8-239a03949665.md) · *ft*
 - [Traders look to crypto Trump trade to lift flagging bitcoin price](5ee798a2-bd4f-488b-87b5-35730dec5275.md) · *markets*
 - [FT Weekend Quiz: Greek mythology, ‘The Garden of Earthly Delights’ and the tallest mountain in Japan](f68f23af-cbe8-47c1-a248-bc2bfc322c8a.md) · *ft*
 - [FT Weekend Magazine Crossword Number 698](c9cd5595-0298-4407-a003-829550e97e3f.md) · *ft*
@@ -75,6 +84,8 @@
 - [US economy adds 206,000 jobs but unemployment rises](0c25b7ab-55ca-4250-bafa-81bdf63d81d3.md) · *ft*
 - [You Tell Us: Voters chose Labour. Now what?](ed01d86a-a543-44d3-895e-82b2f5273f42.md) · *ft*
 - [Glacial labour market cooling gives Fed no urgency to ease](fb2c2af7-67b5-459e-8cac-21666e4d59fa.md) · *ft*
+- [Will US CPI soften further this month? This week in central banking](ce6fde51-b79c-41f3-934f-b5d181b6f354.md) · *ft*
+- [Amadou & Mariam, Gothenburg gig review — Malian duo inspire love and frenzy](fbbccdc6-0dd9-4e5e-b88b-0546c35923b4.md) · *ft*
 - [Alma Mater, Almeida Theatre review — culture wars flare up in college harassment drama](71969739-3dc6-4a68-80f4-e99e598e986e.md) · *ft*
 - [Britain is now a beacon of stability — in five charts](be183823-736f-4fac-830d-01075cfb1c85.md) · *alphaville*
 - [Starmer’s next challenge? Bending Whitehall to his will](8a6854df-36c9-4da2-b4f9-8c2c612d8199.md) · *ft*
@@ -82,6 +93,7 @@
 - [Property tycoon Jamie Ritblat and EY settle tax dispute with HMRC](81582e77-2ffd-48fe-899e-ece500dea572.md) · *ft*
 - [New podcast series: China’s race to tech supremacy](535b3bd4-349d-45d2-8673-eeceefe3bb51.md) · *technology*
 - [How Donald Trump helped improve my garden](0726d779-c470-4cdf-ac37-3e05d5bc2fbc.md) · *ft*
+- [Britain’s opportunity](6803eb32-1efe-479c-b6ff-4bc4c3bf1b34.md) · *ft-view*
 - [Election special: Starmer moves into Number 10](0964a775-5825-4136-bc68-6d064e01a2e1.md) · *ft*
 - [Directors’ Deals: YouGov bosses buy in after disastrous second half](a89cebf5-bb0b-4d98-bff2-4757bc331b8e.md) · *ft*
 - [Investors welcome more ‘boring’ UK after landslide win](8a1e3092-dd58-40d4-ae01-a574edd9fcc0.md) · *equities*
@@ -91,10 +103,14 @@
 - [Starmer readies for government after historic Labour win](52b7edfd-9dfc-439b-bfbc-54ec1d83b098.md) · *ft*
 - [The fight for the UK right has begun](10ada17c-6c60-42b6-b472-84babcd5460a.md) · *ft*
 - [Joe Biden rejects calls to quit presidential race as clamour grows for his exit](fdab4c38-b9c9-4ca5-ba19-a8566e8714b8.md) · *ft*
+- [Starmer’s top team: key figures with influence in cabinet and behind the scenes](9d428e1b-6ed1-4bb9-b889-8f3ffd36e656.md) · *ft*
 - [Amid the Trump-Biden chaos, Americans should not forget their history](1d12e8bd-7bbc-4bac-92a6-f36037093563.md) · *ft*
 - [French far right lead narrows ahead of Sunday vote, poll shows](f480c0da-2f58-4376-9da4-db06d99c63be.md) · *ft*
 - [Who will replace Sunak as Tory leader?](d3521929-7187-46d2-8390-92982f341f28.md) · *ft*
 - [Reeves faces daunting fiscal choices at helm of ‘pro-growth’ Treasury](dcb882a9-2a28-40ae-bb6c-8593b6dfab47.md) · *ft*
+- [Donald Trump distances himself from right-wing ‘Project 2025’ policy blueprint](08fd4b82-144d-485d-8374-663741bf871e.md) · *ft*
+- [Letter: The value of money](35e3eb93-e2ab-478d-a096-5e8cc8d7fd7b.md) · *ft*
+- [Letter: Starmer and Trump share short sleeper syndrome](57316fa8-f4c7-44a4-8ef2-d48a3bd65e72.md) · *ft*
 - [Letter: A weighty matter for the books editor](70ecc476-ba72-4378-abc2-210ce42c3fd3.md) · *ft*
 - [Letter: Where neither men nor women do domestic chores](d70016b3-6b60-4fc2-a9ba-564900d96486.md) · *ft*
 - [Letter: By that count, Niger would be world’s richest country](54e095b2-adac-4f97-9cfe-77d50c06996c.md) · *ft*

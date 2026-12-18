@@ -1,10 +1,74 @@
 # 2024-10-03
 
-6 articles · [October 2024](../README.md)
+70 articles · [October 2024](../README.md)
 
+- [Letter: Story that speaks to lack of co-ordination at the UN](d11e97fd-6a18-4222-993a-214e0a0fd179.md) · *ft*
+- [Letter: Parental rights ought to be motherhood and apple pie](921c75ae-f4e2-4561-b5ed-9016c649335d.md) · *ft*
+- [Letter: Sri Lankans have some reasons to be cheerful](7d505e33-79ad-46df-844c-adb1c9ff2dd1.md) · *ft*
+- [Seven ways to give this autumn](4439bf71-c4c3-4f0b-a4a7-1a80b3fabbdf.md) · *ft*
+- [Displacement pushes Lebanon to the brink](65faf321-2d28-4fcc-9f4d-2ca02c10758d.md) · *ft*
+- [US union members and leaders are not always on the same political page](8d09dee7-a508-43da-b37d-1b8a7b9008f3.md) · *ft*
+- [How virtual reality can help make us more human](b70e2fea-ca27-487e-bfcb-7c77ce05c0bb.md) · *technology*
+- [Sizewell C nuclear project hit by fresh delays as investment talks drag on](2a5d9462-b921-4577-82c1-4eb508775624.md) · *ft*
+- [We need a plan to revive Canary Wharf](3f8e5eab-0ba8-4b89-9ca0-b10909c733af.md) · *ft*
+- [At the Almeida, theatre’s angry young men still hit a nerve](6c14a9e3-7648-48b4-9961-40a82783b73e.md) · *ft*
+- [The Petalon florists: ‘the front door is a border between the unpredictable and the serene’](57039cef-6ce8-4460-b08e-0ef9da1cad3c.md) · *ft*
+- [Met police use of facial recognition in London surges](c33322a7-eba7-4299-8172-4ce1d4e88908.md) · *technology*
+- [OpenAI: it’s us or them](0bc8182c-89eb-43ef-bf2b-1b0994c3707b.md) · *ft*
+- [Transcript: Displacement pushes Lebanon to the brink](edc8ac3f-5295-4802-8248-0548cd0c99e7.md) · *ft*
 - [OpenAI poses new investors an intelligence test](55fac2af-8eac-4214-ae15-f5ce349c1a9e.md) · *lex*
+- [What we mean by ‘recession’ matters](b0a7019a-00d1-4c48-a8cf-8c007da6358b.md) · *unhedged* (markets, equities, martin-wolf)
 - [FTAV’s further reading](867c4df4-c76c-4fbf-9541-1889ae6f8c3a.md) · *alphaville*
 - [Retail investors can sustain China’s market bounce](c3e7967f-e007-496e-94d8-c29788e26347.md) · *equities*
+- [Conservatives should pick James Cleverly. Here’s why they won’t](be609006-6283-4976-ab94-908cbfeeb541.md) · *ft*
+- [China’s WuXi explores sale of pharma units as US restrictions loom](540412cb-7273-4ae4-a890-9d432db8e0be.md) · *ft*
+- [Sterling slides after Bailey says BoE could be ‘a bit more aggressive’ on rates](4e877da2-d1c9-40f0-9c02-87f0f78c6d41.md) · *markets*
+- [Meet Machado-Muñoz – Madrid’s hottest new design duo](6834f589-904a-40b7-8896-370505ccb68c.md) · *ft*
+- [It feels nothing like ‘fine dining’, but Copenhagen’s Kadeau is a true gift](fb483193-6c14-4518-a945-d6f3564d0f35.md) · *ft*
+- [How to fragment the global economy](524f4d20-9b87-47ac-b1c2-d128e8581320.md) · *ft*
+- [Why I stopped making election forecasts](74278fa4-c41f-4b9d-9ea7-9ef50f966552.md) · *ft*
+- [Should banks make money from your financial data?](baea1f27-681d-4738-9fcd-47b854df60e3.md) · *markets* (technology)
+- [Listed landlords gaining upper hand over private equity, says British Land boss](32311aa9-8367-4fd0-b149-e41405240291.md) · *markets*
+- [The Baton and the Cross — Putin’s cynical co-opting of Russia’s church](afda9cd3-b735-46e9-8922-25f105465f7f.md) · *ft*
 - [Why selling gilts on the blockchain is just a token gesture](58ee04f3-f961-4a6e-8c83-ea81e62c2b21.md) · *lex*
+- [What a Middle East oil price shock could mean for US consumers](f5a09e73-f986-4039-9ca0-055c5e9d8a33.md) · *markets*
+- [The price of private equity may be too high for Asda](d9017314-1385-47b1-8659-4bfd9c80c082.md) · *markets*
+- [UK pledges £22bn in funding for carbon capture and storage projects](9bc55eda-3351-4edf-b92b-be37a917ad0e.md) · *ft*
+- [Kamala Harris campaigns with Liz Cheney to woo anti-Trump Republican voters](4e9e6c8a-e922-4565-8e40-0ad0cdde3169.md) · *ft*
+- [Turkish inflation falls below 50% in boon to Erdoğan](3ca2bfcb-156d-4f73-bf58-e8ea60f8cbc2.md) · *ft*
+- [The new Conservative class war](918306b9-575a-4f3b-9efb-082d8162a1b7.md) · *ft*
+- [Ghana to exit default after two years with debt restructuring](23950989-3d90-4114-8273-32d450fd3945.md) · *markets*
+- [Top block trader Andrew Liebeskind exits LMR hedge fund after 10 months](8cdaacd7-931c-4781-b5e3-fb1e261f79f7.md) · *ft*
+- [Is this creative audacity or comic trolling? — Joker: Folie à Deux film review](cdee0704-e8f1-404c-a8af-3af7814f11d0.md) · *ft*
 - [A break-up will not improve CVS’s health](6e92e6c4-281b-4b12-a434-e408e623778b.md) · *lex*
+- [Can transition finance get us to a greener future?](f2a6149f-4bdc-43c3-80ae-c9d46b9b4486.md) · *ft*
+- [Tech to unleash your imaginative powers](70a44d58-c11b-4269-b00c-07e556282ecd.md) · *technology*
+- [Small but important steps in EU-UK relations](18d72b3f-d7c6-4184-bf27-3fe3c64abed1.md) · *ft*
+- [FirstFT quiz: the week in news](8936abe0-d897-4e0c-ba18-bf4368ebc159.md) · *ft*
+- [The Battle for Laikipia film review — when Kenyan herders and white landowners clash](55c49ef0-009e-4daa-a505-ab0975bfec4f.md) · *ft*
+- [My Old Ass film review — Aubrey Plaza meets her younger self in slyly charming comedy](9e3926f7-f698-4a75-91ec-c2309ce5f13e.md) · *ft*
 - [Britain’s farewell to the power of King Coal](64b33148-0ae6-442d-8cc5-8467a944b347.md) · *ft-view*
+- [Italy seeks to raise more windfall taxes from companies](3e5c6fc2-60fb-4e91-b5f4-1a6dcb9d4ec9.md) · *ft*
+- [Warning over tax self-assessment ‘time bomb’](4d7253a8-b4a4-4086-bf5e-b0c64c897227.md) · *ft*
+- [Blackstone says property rebound will not save over-indebted office owners](158fa618-6fb7-4d7f-b19c-7c8fd1a19241.md) · *ft*
+- [Transcript: Markets and the Middle East](531d902b-fcea-42c6-b279-2b428138d010.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](012168de-b2d9-4ad6-a065-9a0044fc9407.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](1d4b8039-0671-49bb-993e-e279c98b2a16.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](256daf18-4bac-46db-a1ee-447f2193e088.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](3261fc5f-c38d-4320-a0d7-addad7c9d758.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](36246d82-9a0e-43f9-aabb-f48556b3305b.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](3c86ae06-85df-496b-88cd-e615ca837a76.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](3f9265e0-f0e4-44dc-93ea-48827921cb3c.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](45e58adf-d0c2-4c14-81e8-0b2856713e31.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](48ed2fc5-16fe-4e1a-b8ac-7e3ef40ba3b0.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](61b0bf8f-2f65-4627-9f40-5820e20c9340.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](631373c8-316e-4dcd-a42d-a94ed5dbf248.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](65d32fd9-13c7-44db-98f5-5aece58a0590.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](6b98ba0d-0158-41b6-ba50-695127833109.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](85da1e83-c30b-4c7c-b44c-d9b5bee4bdcc.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](8d9d85e9-89af-4d08-b74c-5cc0027e99a2.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](bd50378c-7058-4c00-a7a8-d559c90204b1.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](cf86e72e-b53f-48d0-94f1-736675c8f095.md) · *ft*
+- [UK drivers have ‘no fiscal incentive’ to buy EVs, warn carmakers](8a1544b3-dd04-42af-a3d0-ba40a08ce1ee.md) · *ft*
+- [Rachel Reeves raises hopes of investment surge as she attacks Tory plans](e35e02ff-7588-42d0-9745-4d2f9957c7fa.md) · *ft*
+- [FT Crossword: Number 17,859](473fb30e-8875-41fc-b988-d0cc09f23b18.md) · *ft*

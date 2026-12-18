@@ -1,22 +1,77 @@
 # 2024-08-27
 
-18 articles · [August 2024](../README.md)
+73 articles · [August 2024](../README.md)
 
 - [Warsaw stock market aims for revival after ‘lost’ years](d0ecd8d4-9673-40d9-b965-45862ca97bb1.md) · *equities*
+- [How do the one per cent spend their holidays?](c516cabf-9aa1-4d95-ae1e-16c47ee56c57.md) · *ft*
 - [BHP warns of ‘uneven recovery’ in China](a3fed889-5517-4b5f-acee-283e6f03ba3c.md) · *markets*
+- [“How not to lose a million dollars”](3e163b65-2dac-4b58-bbb9-7a23b8d698f1.md) · *ft*
+- [Rise of active ETFs highlights looming prospect of dwindling fees](8bda85cf-59a0-4398-9c3d-bc170fe4593f.md) · *markets*
+- [Israel and Hizbollah juggle internal pressures over confrontation](cb50c788-58c7-4562-9ad7-ef12a592698b.md) · *ft*
 - [The drawbacks of politicians’ immigration balancing act](4d1d5f0f-d8c6-4910-84f0-defbcc0fe9b1.md) · *ft*
+- [Spanish environmentalist poised to take charge of EU’s green agenda](20d0c2bc-90cf-4f9b-800f-2347252789aa.md) · *ft*
+- [The Midwest cities in search of new migrants](bcc2c135-897a-4660-a3aa-9ef74110039d.md) · *ft*
+- [Turkey’s expanding leverage in Africa](6149698f-8192-425e-a6bc-07d1677b6029.md) · *ft*
+- [Using fear to sell AI is a bad idea](bffafbf1-79f7-4048-9875-ce211af7fd59.md) · *technology*
 - [In Mark Cavendish’s tyre tracks on the Isle of Man](d44962b6-d8af-496e-9a39-e2b9fa9310d5.md) · *ft*
+- [Is China’s private equity ‘gold rush’ over?](e6b9fb72-8ca2-433b-98f7-a96ecf6afe25.md) · *markets*
+- [Telegram CEO arrest reignites free speech debate](35dea8f5-d7b4-4796-bfb1-d5e1d51e1b8b.md) · *ft*
+- [Transcript: How not to lose a million dollars](6fd60bd5-a9d5-4c18-8057-918fd34c68d7.md) · *ft*
 - [Greedflation and groceries](35c48b17-bc44-4aa1-9489-fc261feac3db.md) · *unhedged*
+- [Chinese retailer PDD takes $55bn share hit after warning of ‘inevitable’ profit decline](cf644af6-b57e-42f6-8684-3b99ae8f24bf.md) · *technology*
 - [FTAV’s further reading](a6259640-8437-49cb-b0aa-9acbf00d4b9c.md) · *alphaville*
 - [Temu’s global expansion now looks fraught with difficulty](ea2bf29b-dae9-4509-bf62-08805dc4560e.md) · *lex*
 - [The krone conundrum](23a44478-352e-4b73-88a6-6cc12a8f6946.md) · *alphaville*
+- [Volodymyr Zelenskyy urges west to lift curbs on Ukraine weapons use in Russia](1f0d2c76-845d-4b68-b135-a3d7fc9f11fb.md) · *ft*
 - [Curbs on tech exports are not all they are cracked up to be](a08a3504-9828-4684-a936-0b02293e63b9.md) · *lex* (technology)
+- [Australia to cut foreign student numbers in migration crackdown](f93b251d-e282-47a8-8fa5-72d707ecda7f.md) · *ft*
+- [Is this the best falafel in Europe?](a322bd7d-71ae-4613-a8f9-37386b214bba.md) · *ft*
+- [Sterling hits two-year high as rate cut hopes cool](47933c9c-2778-425b-ba7b-a295b4e59c10.md) · *markets*
 - [The latest US recession indicator just dropped — and it’s a banger](325487cd-d771-451e-9e8e-93a6176d93d9.md) · *alphaville*
+- [Gas industry group says energy demand not reflected in climate planning](5951ab71-c7d7-4a43-b6fc-92c8b47922f7.md) · *ft*
+- [French authorities extend custody of Telegram chief to legal limit](6053c380-690b-4687-8e76-89211d1e9e8a.md) · *technology*
+- [Sky in a Small Cage, Copenhagen review — Rumi’s life and poetry become florid oratorio](0796ec0b-c433-4db9-acc5-8a0210588878.md) · *ft*
+- [Campaigning on patriotic vibes, Harris touts $540mn fundraising haul](148bb7b8-6948-42f2-90e2-7d0b711ae764.md) · *ft*
 - [Brace yourself for an ‘avalanche’ of dollar selling?](b9203476-cf6b-4f41-abed-b2e475ca9662.md) · *alphaville*
+- [Burkina Faso nationalises two gold mines mired in legal dispute](c677935b-ab2b-4cc4-914f-6b67f2c24183.md) · *markets*
+- [Klarna aims to halve workforce with AI-driven gains](bfd9af3d-d607-4877-9571-078ab82a837e.md) · *markets* (technology)
+- [Israeli hostage taken by Hamas rescued from Gaza](bab088db-bd3a-4608-8f28-d998bd324f40.md) · *ft*
+- [Keir Starmer defends government against charges of cronyism](ba9dc2e1-4f7b-48b3-9877-57ddc9648ddf.md) · *ft*
 - [Next store staff win six-year equal pay fight](f1755de1-7df1-47c0-9988-28aed90872a4.md) · *ft*
+- [A big obsession with all things teeny-tiny](ffa7d6d5-b1c3-48b7-b87c-5c95369b82e8.md) · *ft*
 - [Hindenburg hits Super Micro](40cca67a-1116-4b27-9794-b1d221452d5c.md) · *alphaville*
+- [7-Eleven’s Japanese owner explores protected status to thwart foreign bid](be604c62-c691-44d6-9a0e-8ce7cfde9608.md) · *ft*
+- [Donald Trump appoints Robert Kennedy Jr to presidential transition team](f665d930-4bc8-48b2-b3aa-7bb3da85a7b9.md) · *ft*
 - [Ungovernable France needs to learn culture of compromise](06bbbf3a-986e-4b0e-8b39-f37a8dc9a8fe.md) · *ft-view*
+- [Leading lawyer indicted in Chile on charges including fraud and bribery](e5d372d3-7538-4c97-adb9-b8423c862c11.md) · *ft*
+- [Wealthy households and businesses brace for tax rises after Starmer speech](24203f5c-01be-4c2f-9f65-86a0d9c8018b.md) · *ft*
 - [Gunvor reports 50% fall in earnings as energy market volatility declines](47d0ccd8-457c-4c04-8174-9af178a3c032.md) · *markets*
 - [Kroger-Albertsons’ merger trial raises questions over US shopping habits](773808d2-028b-4dfe-a309-8c23a1f18c71.md) · *lex*
+- [The gold rally](9de86c7c-06fd-4e9f-8adc-bec3463c3c37.md) · *markets*
 - [Klarna weighs removal of co-founder’s key ally from board](df8da565-ec87-4fa0-b2a8-bf1671998c3f.md) · *markets*
+- [National Football League to allow private equity investment for first time](ebb8a067-fa18-415a-a7b6-d1c07f7ca154.md) · *markets*
+- [FirstFT: US prosecutors file revised charges against Donald Trump in 2020 election case](0ca8c99c-681c-415d-8969-3a6d6da2f306.md) · *martin-wolf*
+- [Transcript: The gold rally](ea844ebd-1238-4463-ad8a-4b87e7cb0d60.md) · *ft*
+- [What managers get wrong about Gen Z](af3ff8f7-db88-4230-81f0-af5b426a4596.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](0d47630f-5c56-4653-a74f-1a073a38dd96.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](1bc32b79-a3cf-4d49-a8b8-ab1d055d7498.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](1bd7321a-2fa1-4ec6-b0e9-9b61fd312784.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](1d7b3e78-e23d-49ad-8b06-7d6c971604df.md) · *ft*
 - [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](25333c86-6bce-4b4c-8535-f359278f03a6.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](4bf348b7-d4a4-4eec-8e8f-b1244e0b87ff.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](511a43bd-5450-469a-82b5-faeae38a059f.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](69e97512-bdbb-4205-8636-a4db1d8ebf81.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](7205e2f7-358b-4971-a72c-153c2fc7dabc.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](75ca50a7-5c64-4331-9e83-5ba7360dbe05.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](8b720efd-8b0f-45de-97a7-6ae50d8a0e50.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](8d58bcdc-5e29-4887-9ba7-0ce2f9d74081.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](90fc64e6-d07c-44e2-b570-c9ae5d17a604.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](a8db52cc-288a-42bb-91ea-d071db6a1c99.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](bc13166a-24e8-468f-8b97-3667f920fc1f.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](c1364ef1-9ef3-4007-ae9f-967854c729de.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](d4466d3f-45c6-46f9-b8dd-5f79cbbf1973.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](d4ba2320-2636-4a03-8650-03f77684bda4.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](e43fb2ae-68b2-40e1-8d02-03c1e74acf7b.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](e86a4fdc-5b51-4a2e-9d6e-e9fbeb2e457b.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](f581567b-8799-4f85-8ca7-e7ebf3ba5866.md) · *ft*
+- [News updates from August 28: Nvidia shares fall even as revenue more than doubles; French authorities charge Telegram CEO](f9a44171-a3c1-42fa-86af-07d10b4913ec.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-05-28
 
-204 articles · [May 2024](../README.md)
+217 articles · [May 2024](../README.md)
 
 - [Tories announce plans for national service in election salvo](1182147a-745c-4d2d-b609-6efd9593ebcc.md) · *ft*
 - [Letter: Prison edu­ca­tion should focus more on beha­viour](00c12fbf-3655-46e7-971b-32b611415bbc.md) · *ft*
@@ -31,6 +31,7 @@
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](74670533-126b-4d99-a03b-1e1a7a65dcc0.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](757812ad-8509-42a3-808e-6764d96c0a32.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](80188d86-05c1-46e9-936d-4b6cd38d8448.md) · *ft*
+- [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](97274d32-59e2-4915-8ade-a17311aa94ff.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](9d37465d-fdf1-4901-83f3-8dbdeba96b5a.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](9e6068b5-1cea-4e2e-b1f1-7708b5210412.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](a320f1e3-4eb3-484a-bcf1-95baf6a983fa.md) · *ft*
@@ -49,11 +50,13 @@
 - [New generation of entrepreneurs fuels boom in Australian family offices](117181ad-a9e6-44cc-bbe0-03b28c053355.md) · *ft*
 - [Essex university’s success story stymied by politics of immigration](2cddada0-5d1a-4543-8cfe-c9c2c0569c4b.md) · *ft*
 - [The Five-Minute Investor from Money Clinic: What is a yield?](e8068ad2-ebfe-4317-99b7-f8c97b8e6c3e.md) · *ft*
+- [Western businesses backtrack on their Russia exit plans](88b047e9-8cad-426a-b649-265ff6582db0.md) · *ft*
 - [The Bank of England is accruing too much political interest](91b65707-9ffc-4dee-8439-e5a4f3cca35c.md) · *ft*
 - [Spain’s dysfunctional housing market finally offers some opportunity](d764f36a-74c9-48b6-bb7f-e110497a0f3b.md) · *lex*
 - [Uniqlo confronts China’s newly thrifty middle class](fa13a345-4b9d-4c26-aa97-82f943a50c24.md) · *ft*
 - [UBS AM was Europe’s worst-selling fund house in April](c2729328-9c26-49e6-8a64-e62eef90e311.md) · *markets*
 - [Persuading Europeans to work more hours misses the point](2a6c183f-b659-404d-9dec-136fb39e8434.md) · *ft*
+- [US and EU ‘too soft’ on Serbia, Kosovo PM says](78d449d3-4c7e-4bc0-afb9-b448cab23115.md) · *ft*
 - [London Gallery Weekend flies the flag for art in the capital](dd4af11b-f4f7-4b3f-a30b-3d12214bc0b6.md) · *ft*
 - [Royal Mail and Anglo bids face double deadline as UK M&A hits heights](e46ba243-1e57-4c16-97eb-1323e8e909fb.md) · *ft*
 - [DD readers weigh in on junior lawyers’ big paydays](6ac681f6-c379-4855-8b17-3138b46e7f47.md) · *ft*
@@ -64,6 +67,7 @@
 - [The mounting strains on global shipping](a03da8f6-b468-4a86-8db5-83838f7d6409.md) · *ft*
 - [South African business grows hopeful of smooth election outcome](3c73e79d-e5a5-4a25-9a66-6cb5d9618063.md) · *ft*
 - [Why has perfume become so expensive?](28b78daa-8f3d-4545-8661-40ec862f7ee3.md) · *ft*
+- [Transcript: Behind the Money — Berkshire after Buffett](9af99ce5-8d23-48db-bc33-096d92a7a799.md) · *ft*
 - [China's race to tech supremacy: Embracing Africa](973b25a1-5d1c-42fc-8f7a-7d9e6827b0a1.md) · *technology*
 - [Behind the Money: Berkshire after Buffett](d1b80b6a-86db-4a59-a96f-3e5c4b8f3937.md) · *ft*
 - [Transcript: The Five-Minute Investor from Money Clinic — What is a yield?](577d160a-b862-4ffa-ade0-ae85fd467565.md) · *ft*
@@ -71,6 +75,7 @@
 - [Politics class: A last gamble for a UK prime minister who has run out of road](6c17ef74-7038-40dd-b2a0-2703cdd8d762.md) · *ft*
 - [Politics class: US Supreme Court rejects challenge to top consumer finance agency](b099af82-52fe-478a-9877-9434001b6f69.md) · *ft*
 - [US High School Economics class: US sharply raises tariffs on Chinese EVs and semiconductor imports](dc80e167-7e61-4a13-b995-5052afefbfca.md) · *ft*
+- [Why Meloni is keeping Europe guessing over her post-election allies](8b79176a-31c1-4bdf-9116-39313ce4d1dc.md) · *ft*
 - [No, trade surpluses aren’t caused by comparative advantage](8e24a163-161b-44e4-8071-b16d4732d892.md) · *alphaville*
 - [FTAV’s further reading](c980ccf1-13c3-4024-ab78-f69fc0123163.md) · *alphaville*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](031f2fcc-be18-4016-9e29-da70a603e4a9.md) · *ft*
@@ -88,6 +93,7 @@
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](5f861308-bc17-4d8c-8b30-075b10b83774.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](6607b030-4b56-444b-ae63-7cc2cf6239c8.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](74af9f32-ac03-4cdb-871a-85228dd94c9f.md) · *ft*
+- [UK election latest: Day 6 of UK electoral campaign: as it happened](7c96a07e-ebf9-4433-bb06-2e220bee8037.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](89d6a122-e458-4356-ad36-62660cff2e2a.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](8cc2337a-4d80-4665-8d8c-b5d7d1f88696.md) · *ft*
 - [UK election latest: Day 6 of UK electoral campaign: as it happened](90b117c6-f1e7-425c-bfae-040f07188291.md) · *ft*
@@ -115,6 +121,7 @@
 - [And the winner is…](8f18fa63-7b97-4458-a1e1-37ba29488427.md) · *alphaville*
 - [ExxonMobil chief says Calpers is neglecting members’ interests in AGM vote](cd6d220e-ee3a-4cc0-9a28-299a88ab8e87.md) · *markets*
 - [Exxon vs Calpers: Inside the clash over shareholder rights and fiduciary duty](dacbe89a-7d02-4712-9902-a4b0d49cc70c.md) · *markets*
+- [Rachel Reeves rules out surprise UK tax rises](7749757c-a00f-4e34-b15c-f5bb33e5ee85.md) · *ft*
 - [OpenAI begins training next AI model as it battles safety concerns](34a7a082-e685-4e02-bca7-61ff89d99ed2.md) · *technology*
 - [Zambia to exit sovereign default as bondholders back restructuring](bfa3c2f7-c3d5-4f4e-aca9-12a8c7594fcd.md) · *markets*
 - [The perils of data dependence](5f5ba4e3-25e3-46c2-a4dd-6421a7958d0c.md) · *ft*
@@ -123,6 +130,7 @@
 - [Fintech N26 says regulatory action cost it ‘billions’ in lost growth](dc580781-4c5b-4f8e-a632-65f6721d2ab8.md) · *markets*
 - [The In-Between — Christos Tsiolkas’s tender story of mid-life gay love](adea12e2-d7c2-4a57-ba51-96e37cbccee4.md) · *ft*
 - [Your chance to enter the Winton British Solving Championship](94716d59-7042-49b2-b804-51d210ec08b9.md) · *ft*
+- [Trade must transform its role in the social contract](91f22f38-6595-4b08-bebe-948c628fa736.md) · *ft*
 - [Where Donald Trump is winning over former critics](00f7569e-89ca-4d5d-a75d-2cdd570bc445.md) · *ft*
 - [Sabadell woos crucial retail investors in BBVA takeover battle](7847d97b-333d-40b1-9004-67dc9919ec44.md) · *ft*
 - [The US consumer squeeze has not hit $18 salads yet](7344f661-91bb-49f3-9e2e-49e6172c8e21.md) · *lex*
@@ -138,6 +146,7 @@
 - [ECB policymakers signal pause in July after June cut](8ddf1793-c6ba-40f0-b609-ee07b3872251.md) · *ft*
 - [From the baby boom to the baby bust](ab4ce770-18cf-4025-8714-186f16a4f145.md) · *martin-wolf*
 - [Federal Reserve policymaker views](02fd5408-6f9c-4058-9c07-458bfff91bf9.md) · *ft*
+- [Xi Jinping calls for quality jobs for youth instead of ‘bitterness’](8bea6c96-21a6-4d91-909e-d75b69af0c90.md) · *ft*
 - [Lady Macbeth of Mtsensk, Oper Leipzig review — sonic sex and violence at full blast](0e2ade18-c18b-4c0f-a24c-5dc2320ded39.md) · *ft*
 - [Boohoo cancels bonuses worth £3mn for top executives amid widening losses](1ebf30a0-db7a-4fce-ad35-292f2642ddce.md) · *ft*
 - [Marianela Núñez’s Paris Opera debut is a Giselle for the ages — review](8d46978f-d689-42b2-a19d-65fcef2ff9de.md) · *ft*
@@ -149,6 +158,7 @@
 - [St James’s Place expected to drop out of FTSE 100](215838c1-358d-46d5-8807-011604c3dde8.md) · *ft*
 - [Former FTX executive Ryan Salame sentenced to more than 7 years in prison](d4e8f728-5eb7-4dbf-8d8c-94bccb7d62ec.md) · *markets*
 - [ExxonMobil’s scorched earth lawfare is tempting fate](9245366f-bf19-48bf-8205-184f498b26c1.md) · *lex*
+- [Ex-Pioneer CEO says he was ‘scapegoated’ in Opec collusion case](78bfb9e4-86bd-46d6-91e9-f4d43c2da2a6.md) · *ft*
 - [UK election set to delay critical regional legislation](c073564d-eddb-46a2-9910-fcb1589906b2.md) · *ft*
 - [Rachel Reeves walks UK tax tightrope](13a337ea-b356-4aa6-bdc8-a64d13f18901.md) · *ft*
 - [Chevron deal clears hurdle as Hess investors back $53bn takeover](ed1a65fe-324b-42b7-ad93-813d78c739bc.md) · *markets*
@@ -168,6 +178,7 @@
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](22ad3c9a-e752-4cc7-b2ea-09ccebc83467.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](29057342-154d-4716-b265-1ed9bb9b2e43.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](2ddbc483-07d3-42ec-bb4b-bdc5c1040151.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](3cfec83b-fed7-40c1-8199-a3a5d67969aa.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](3fbb2ec8-9846-4d98-9fac-446b6502fb6d.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](4503893d-2950-4c1d-afa1-33d4f540d5da.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](451fd402-6662-45f7-9833-887bc71b5a4e.md) · *ft*
@@ -178,6 +189,8 @@
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](5bb6a688-7ebd-4a98-9751-3e1db8cb370b.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](5f087b0e-334a-4212-baca-03137975280d.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](663d8455-ecd9-4b62-9021-55e2a4f85d00.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](7a650533-e5ee-4852-a68e-418a5a13db0b.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](7e522d40-1233-4de7-998c-689683cfd3e1.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](88f765b4-742a-484a-883c-e061772f0c39.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](92175cf7-d1c0-4577-8128-97fe6965f65a.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](a2316a03-cf50-49e0-97b5-968c2eeef3be.md) · *ft*

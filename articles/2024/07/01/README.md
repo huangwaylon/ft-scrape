@@ -1,6 +1,6 @@
 # 2024-07-01
 
-176 articles · [July 2024](../README.md)
+185 articles · [July 2024](../README.md)
 
 - [Letter: What geoen­gin­eer­ing can learn from nuc­lear test­ing](c259b7bd-1908-4f13-83a4-a7708daa9121.md) · *ft*
 - [Letter: A well tar­geted indus­trial strategy just isn’t enough](826220a7-1dde-425e-bf45-6e6023389b6b.md) · *ft*
@@ -37,6 +37,7 @@
 - [Why the far right’s win plunges France into deep uncertainty](2e6806c5-606e-4be4-89b6-2bc16ab34690.md) · *ft*
 - [The ‘parallel universe’ between UK start-ups and pensions](5198c756-8da5-41f1-a39a-3b123f26a186.md) · *markets*
 - [How Apple became an AI stock](b10ffb53-6961-4844-ab5a-6a070e26f8d8.md) · *unhedged*
+- [Brussels follows up Apple charges with Meta ‘pay or consent’ case](5cc390b0-2d0c-43ba-812d-d3050a58b152.md) · *technology*
 - [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](016584f9-6212-42a9-96ca-34a5844d2eab.md) · *ft*
 - [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](021c509e-332b-498d-9030-1984a3155624.md) · *ft*
 - [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](02a4b0b5-1514-458d-90b5-64281eaec98f.md) · *ft*
@@ -94,6 +95,7 @@
 - [Le Pen brings protectionism home to the French border](0ccd2e2c-04e1-4acd-89b9-f62d0738d95a.md) · *ft*
 - [What a Labour government would mean for the Bank of England](57dfc118-b576-4980-8839-c4fcf0325d0b.md) · *ft*
 - [Norway blocks sale of last private property on Arctic archipelago](35b7ef53-9b27-4f88-b3c9-627ab912f261.md) · *ft*
+- [European groups urge action to stop threat of cheap Chinese imports](571ec25b-c74e-4b23-80e0-67431db40692.md) · *ft*
 - [Chess: Shreyas Royal, 15, on brink of grandmaster title](1d77d064-c691-49ec-b156-5f21647d6cc6.md) · *ft*
 - [Glastonbury Festival, Sunday review — from Mdou Moctar’s sizzling desert rock to SZA’s damp squib](cdf49ec6-0ac0-41d4-85bc-c1886274ef8e.md) · *ft*
 - [Le Pen, Trump and liberal panic](d3f2877a-e96d-457d-af53-78c1f2809e99.md) · *ft*
@@ -125,6 +127,7 @@
 - [BlackRock’s pricey bet on data and private markets is a tough sell](85234a66-7b46-49ae-a6f1-e371f0689f98.md) · *lex*
 - [The far-right surge in France](51823a9b-aef3-41d1-a4c5-bfd841d15d79.md) · *ft-view*
 - [Ikea to set up on Fifth Avenue as investment arm takes stake in Manhattan tower](a0494b18-0269-4278-ae27-7025b31095cd.md) · *ft*
+- [Catalan fugitive denied amnesty promised by Spanish PM](e38cdef2-a189-4216-b03b-d9f27a47b695.md) · *ft*
 - [Keir Starmer accepted £76,000 of freebies including tickets to over 20 football games](0c99a9b0-59c6-49be-9faf-194bd981b62c.md) · *ft*
 - [US Supreme Court provides new reason to fear a Trumpian return](2e93e123-e5ba-4940-b3fe-03f2124bbdd0.md) · *ft*
 - [NBA champion Boston Celtics to be put up for sale by ownership group](31f7205e-e0af-4c9c-b600-9a28af3e1bfe.md) · *ft*
@@ -157,21 +160,27 @@
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](75365851-4f8e-4ea2-a7a2-09a2c6d7901a.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](7cf55335-d004-418e-922c-be7c99534f3a.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](82cf7aaa-b290-4052-ba35-7222555784e3.md) · *ft*
+- [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](8a0f4da8-5de5-4cf2-a903-c539da2bc6d4.md) · *ft*
+- [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](9687a85c-e036-4825-9ea5-8c76a7ada5ee.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](9d723710-7a3b-4e1b-aacc-19b2413c5976.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](ad45e227-bcc1-425f-80d0-40706ec0e2bc.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](af242cff-88e1-4b4d-8e65-3f3a60856b5c.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](b40e9f78-0d23-46df-9233-a8602b13a39f.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](c43fd022-d6ec-44a1-884e-3fdcf1a2b9e1.md) · *ft*
+- [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](cd714d39-12be-4b96-a27c-618f67b6887b.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](dab976af-fff2-44e5-bc85-8b92837f29f7.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](dd774044-c45f-482a-98be-1b7c6949cac0.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](e4b20a58-03a0-47c7-bdab-cdbf88b600e7.md) · *ft*
+- [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](e9a6059e-36ff-4ae6-909b-f6f3173fc8a0.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](ec40e3bb-c2b3-4904-8c66-bf71d9c82c91.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](efb982d0-30f3-4955-86cb-7ba5256f0082.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](f11f2690-2a23-42b1-9f4e-6644d46d8750.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](f599d432-2b98-421a-8c3c-aa0d904dfa68.md) · *ft*
+- [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](f75dda1a-6e49-4d8a-b7d0-4fc1c2602ec6.md) · *ft*
 - [Anger mounts at Joe Biden’s inner circle after debate debacle](b411ba0e-62f0-4152-8f61-9a1506f4ac5f.md) · *ft*
 - [Letter: Farming lobby wields too much power over tariffs](4ee8ab76-9eaa-4a44-8d0a-6515b168b8f0.md) · *ft*
 - [FT Crossword: Number 17,777](bab53baa-592c-4000-8f04-563fe3218ade.md) · *ft*
+- [Correction: Fis­sion Uranium’s Pat­ter­son Lake South](985d5aff-4192-47f2-a4af-742ee4a09dd1.md) · *ft*
 - [Letter: Bardella’s Algerian roots are an unspoken taboo](28f2075b-1d9c-4aef-9811-8436d423a640.md) · *ft*
 - [Rupert Murdoch’s Fox to launch free streamer Tubi in UK](5b0dbae7-afb1-4521-b1cd-9ec697025133.md) · *technology*
 - [UK shop prices fall in June as cost of living crisis eases](89e67071-05ec-4af2-a95a-029cad8873c1.md) · *ft*

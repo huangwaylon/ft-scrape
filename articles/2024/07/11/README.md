@@ -1,12 +1,13 @@
 # 2024-07-11
 
-109 articles · [July 2024](../README.md)
+130 articles · [July 2024](../README.md)
 
 - [France counts the costs of recent parliamentary election](81496642-a95d-4a3e-9ae4-54de85a09d23.md) · *ft*
 - [Letter: Starmer’s luck holds](a8981e08-7806-4876-a7f9-16cc4f899136.md) · *ft*
 - [Letter: UK should consider taking sovereign shareholdings](66748d7b-c654-47a8-9a6d-20716251f15f.md) · *ft*
 - [Letter: Regulation of harmful industries would help NHS](4052b30b-4569-4944-b091-b30020b525a0.md) · *martin-wolf*
 - [Letter: Risk of palm oil in aviation biofuel is not a flight of fancy](e0bd5f55-b2b2-4d4b-990f-8c43a9a46c62.md) · *ft*
+- [Joe Biden tells Keir Starmer UK is ‘knot tying transatlantic alliance together’](4f760b29-b8e5-4d88-a026-4140cd0f4663.md) · *ft*
 - [Have it your way: how luxury brands embraced personalisation](8a2f5a4d-4bb3-48fb-98f7-1895c47beb06.md) · *ft*
 - [‘Wake up!’ – Eddie Abbew is no ordinary food guru](f84a0bd9-f1f0-4647-a278-590f33ab093c.md) · *ft*
 - [Transcript: Investors serve, can women’s tennis volley?](0dff7c0d-a4b5-44f3-af55-017528e40c7d.md) · *ft*
@@ -15,10 +16,16 @@
 - [Investors shun riskier junk bonds as bankruptcy filings jump](b3d8f5dc-462d-4c1b-873b-9ed9be14b4c3.md) · *equities*
 - [Harland & Wolff crisis is first test of Labour’s industrial policy](c6899332-6d64-4954-b7b0-4b3b9cbdfe35.md) · *ft*
 - [US businesses may soon find that deregulation comes with risks](ba173f0a-f8e9-40f9-a4c6-489fb00bfbc6.md) · *markets*
+- [The immigration dilemma Labour hopes will go away](a0e9fe66-5ca1-4fbc-af7a-6cbbe4f1da1d.md) · *ft*
 - [PwC’s ‘challenging’ year hits pay and spoils summer Fridays](8f51073a-3d81-4222-a496-16d04c517df6.md) · *ft*
 - [Brompton boss says decision to shun private equity helped weather downturn](7c1b8cd8-2e57-4242-bb20-2b2dd5545830.md) · *markets*
+- [Viktor Orbán’s trip to Moscow in breach of EU treaties, legal service says](81b1ccc4-e1af-4e34-a551-a05faad1f6e1.md) · *ft*
+- [Paris defies large fall in global auction sales](8a403d01-8857-4404-90d5-8a5be61b57a0.md) · *ft*
+- [Ukraine bolsters its army ranks with convicts](bc75d09b-798c-43a3-a5f4-75829d99b23c.md) · *ft*
+- [Why backing superyachts might be a good idea for Italy](ff2c8cee-3361-4053-8c65-a1a9632c07d7.md) · *ft*
 - [Tinariwen’s desert blues: ‘It’s become an important cultural statement of identity’](e15a0eba-86a6-47aa-ba5b-fc132fe8b44b.md) · *ft*
 - [Europe braced for a weakened Emmanuel Macron](5f613658-ca1c-453a-9bdf-688315ab4122.md) · *ft*
+- [Schloss Fuschl: a castle hotel fit for a von Trapp](c1a4d41b-4bd6-4abf-8d19-7baa1e4d73dc.md) · *ft*
 - [The Palestinian Authority’s shrinking influence in the West Bank](e9b65a59-8346-419e-b004-715e236e3d9d.md) · *ft*
 - [Recipe: Ratatouille reimagined as an extravagant vegan main](86802c7b-ded4-400f-a6e7-e2bd0f5323fd.md) · *ft*
 - [Britain’s role in a changing Europe](f902e588-91ed-401b-bf5f-b199a59102f6.md) · *ft*
@@ -39,29 +46,38 @@
 - [Blair is a model for Starmer’s Labour](a5f9da61-1ba4-466d-8bd7-18b468a49d78.md) · *ft*
 - [Central banks warn over surge in global sovereign debt levels](adb432d1-df3a-49d1-8aca-bc43dd7b22b7.md) · *markets*
 - [Labour’s ‘seatslide’: when a landslide is not a mandate](e22a7455-c6a3-4b3e-bdaf-fee5e33c9106.md) · *ft*
+- [Morchella, London: ‘Worthy of an inspiring space’ — restaurant review](9b29921c-74b7-446f-a857-e5d71a0dc199.md) · *ft*
 - [Uniqlo can capitalise on Europe’s fast-fashion weakness](bb65892a-1905-4089-99e9-36a1718d8b2f.md) · *lex*
 - [French central bank chief warns of political uncertainty ‘shock’](d895e5e6-e921-4c47-98f4-b907ce91c4d7.md) · *ft*
 - [We need a plan to revolutionise the planning system](a89c78ac-f977-4a33-b307-1758ce85fa8d.md) · *ft*
+- [Slouch — office workers, sit up and take note](a14d3db3-5ed8-4bbd-9c88-bd3d12d8d7cc.md) · *ft*
 - [Deadpool & Wolverine director Shawn Levy on making a Marvel blockbuster: ‘Our movie is viewed as messianic’](52fca39f-e0c3-4f7b-9294-fb89ee7ebaf1.md) · *ft*
+- [Nuclear revival ushers in a ‘new era’ for uranium](ec4d3ce5-feec-4441-b66e-6213ebd2d3f8.md) · *markets*
 - [France’s football league in last-ditch talks over TV deal](622a0e7b-d8ba-4233-800a-b06e4460dc8e.md) · *ft*
 - [Eno film review — nimble portrait of Brian Eno, tireless musical innovator](76243f00-dc16-469a-bddc-ebfa603d2d84.md) · *ft*
 - [Pfizer pins hopes on daily pill to crack market for weight-loss drugs](865f8432-6c88-40ca-a48e-06b30a81f176.md) · *ft*
 - [Artist Landon Metz: ‘It’s hard to imagine living in a normal home’](d99d09ef-8501-4cdf-a9c1-dc0cbabb3f9f.md) · *ft*
+- [UK accounting watchdog bans Autonomy CFO jailed over fraud](bfe54b2d-301a-4b00-9b69-e5771a642f79.md) · *markets*
 - [US inflation falls to 3% in June](696eb6b8-9002-4d07-816a-9642cd1634d4.md) · *ft*
 - [The future of the UK water sector should be listed](f60ab13a-df5d-4636-915e-f93177b451e7.md) · *equities*
 - [Democratic donors warn money ‘drying up’ as Biden digs in](a1c822a5-c16d-4d4b-b06d-bb95348cb812.md) · *ft*
 - [Li Ka-shing’s CK Infrastructure considers secondary listing in London](959f0dd7-0971-4352-be9d-6494b77a5bf3.md) · *equities*
 - [Taylor Swift boost fails to allay discounting fears at Delta](7b2d4340-e658-4c24-8b74-613d4b384844.md) · *ft*
+- [Germany orders ban on Chinese companies from its 5G network](aacd77a2-048a-489e-98f8-b9f436e448b6.md) · *technology*
 - [Ambani’s big rich Indian wedding brings global elite to Mumbai](60c10847-1915-479f-903d-ec4543997ee8.md) · *ft*
+- [Milei and the IMF need to tackle Argentina’s new Achilles heel](e047de2e-2015-4864-9ae5-e9edc9ce4f62.md) · *markets*
 - [AI hype is not a replay of the dotcom bubble, but it’s a remix](000b082c-6f1e-4b8d-b9e7-3108a549c151.md) · *alphaville*
 - [Daily Mail owner hits out at law change after admitting Telegraph defeat](913712eb-2262-43b8-b343-f196c3aeda45.md) · *ft*
 - [Tech billionaire Mark Pincus joins donor push to force out Joe Biden](f17af1ae-b6a4-47b0-a5c4-2659ec2fab86.md) · *ft*
 - [The Commandant’s Shadow film review — Auschwitz revisited in startling documentary](4dea68dc-ca0e-488d-99d5-7928fc8d4d94.md) · *ft*
 - [Longlegs film review — shivery horror of parents and children from son of Psycho star](13cfb72f-456f-4472-b174-799acb43508d.md) · *ft*
+- [Labour considers ban on new North Sea licences in pipeline](af2c1ba0-4ca3-436f-960a-f223619e6a22.md) · *markets*
 - [FirstFT quiz: the week in news](757c9d89-e373-414e-8912-59fc94fcf7f2.md) · *ft*
+- [The best jelly shoes – for all budgets](2cd95a3f-efef-4f3b-9bed-9c982242c93a.md) · *ft*
 - [Labour’s about to find out that alignment is not the same as agreement](055119bf-5a83-4997-b8a3-496e4d4d5ea0.md) · *ft*
 - [Why AOC and other ‘Squad’ members are now defending Joe Biden](8f457242-3173-4fe5-bade-53fe2216644c.md) · *ft*
 - [Nigel Farage set to return to GB News](59ff7bdf-2040-40eb-9b2b-eafc906f510a.md) · *ft*
+- [Tories released 10,000 prisoners early, new figures show](02ffc485-d99e-4010-af20-6a5313379f28.md) · *ft*
 - [Global population to shrink this century as birth rates fall](2d37dc16-5c73-4f2a-92a5-a78326f9dc3d.md) · *ft*
 - [Israel’s military admits it delayed entering kibbutz as Hamas attacked](e5217beb-803c-4b3e-97ad-16310fac92e9.md) · *ft*
 - [Kenyan president fires most of cabinet after mass protests](d8ae8f43-9d17-4766-86c2-489c79008c4c.md) · *ft*
@@ -81,18 +97,23 @@
 - [Historic Nato summit overshadowed by questions about Biden](498af092-0c81-4cbc-aa09-6e7d7b5f69f3.md) · *ft*
 - [US says it will not reopen makeshift aid pier to Gaza](8c04fa6c-4ea9-4b3d-b734-49b0b2dc2db3.md) · *ft*
 - [Citigroup’s new head of banking granted $40mn in stock](62f1f2cc-1e9e-4eb2-b28f-2a4064f47572.md) · *ft*
+- [FirstFT: Mixed performance from Biden at Nato news conference fails to quell Democrat rebellion](d1619233-a287-48d2-925a-bc376cd665b6.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](0074bb37-20a6-4e4c-9899-bcb285d944ed.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](01950db1-df32-42d9-a6e1-d6c809ae72b9.md) · *ft*
+- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](05252f40-8f54-4315-bf8b-8fc63ce754d9.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](0d91d78e-d236-4068-988d-052ab49e3daa.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](0db2e8ee-ca17-4c84-8044-0724c069b60a.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](1b25d2a0-e9d3-4a07-88f0-1397ba8ce70d.md) · *ft*
+- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](22fdf67b-ecd2-46a1-b749-89e66450ecef.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](3ae96ff8-ceab-4d2a-933d-cb2e895a92dd.md) · *ft*
+- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](4610e82b-29cb-49d3-96d4-5c552d82523f.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](53417ccf-0f69-4999-9d3c-51818220c0c4.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](54231c8c-c370-48b0-a4e9-4c285d0b691d.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](55464bf3-c5f9-41ef-ab20-8a14b53608ac.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](6eb3155e-b584-4a5c-ac72-7853d643b1a2.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](88c6d39a-8b37-409e-933a-65a1d2d5e185.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](93f06c51-2a01-4f07-856c-f28ccfca3779.md) · *ft*
+- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](af19738f-fa83-4e76-8ff7-47aaf57fc807.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](b2d59be1-7b38-4641-bbe7-49e516853cb1.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](b56336bc-aa63-4777-b909-b69f0d4b5918.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](b8fefcbc-07b6-4a43-a5b7-92eeb1cd3c86.md) · *ft*

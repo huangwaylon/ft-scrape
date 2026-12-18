@@ -1,6 +1,6 @@
 # 2024-06-21
 
-138 articles · [June 2024](../README.md)
+158 articles · [June 2024](../README.md)
 
 - [Xi’s climate goals boost China’s nuclear industry](af88f874-69b2-478e-9d33-ad3b31468258.md) · *ft*
 - [EU’s carbon border tax plans trigger alarm in India](6f324116-2707-440d-8808-c98749f8bc87.md) · *ft*
@@ -9,6 +9,7 @@
 - [Papua New Guinea seeks to monetise its rainforests as a ‘carbon sink’](8a09df84-e268-4f86-b3a6-e774833e294e.md) · *ft*
 - [EV transition drives Indonesia’s ‘dirty’ nickel boom](149f1153-d745-4b51-ba5e-7c118d30cf23.md) · *markets*
 - [Threat of deposit exodus haunts Japan’s regional banks](0d550c0d-ba97-4b75-9e78-7ba7a7525024.md) · *ft*
+- [US banking heir gave Trump campaign fund $50mn after ex-president’s conviction](a085a5b0-e49d-4cb9-8e2e-80859fdae14d.md) · *ft*
 - [Letter: Task of AI reg­u­la­tion is to get the bal­ance right](dfa0f5d7-fbb6-4e1a-a4bd-6de90608860d.md) · *ft*
 - [Letter: Arti­fi­cial intel­li­gence aids innov­at­ors not incum­bents](0eff977d-bf8d-4d21-96f6-b2e3da2a956b.md) · *ft*
 - [Reform UK had £7mn ‘black hole’ in 2019 election accounts](ed7b2b5b-4ee6-4acd-851a-0bbe6eaf0a08.md) · *ft*
@@ -19,6 +20,7 @@
 - [Best summer books of 2024: History](cf049da8-f522-4e95-8dc6-aa6b39827be6.md) · *ft*
 - [Postcard from London: in search of ‘lucid dreams’ at a Bloomsbury hotel](28337d90-89a0-4e8c-9b3d-668b48edc872.md) · *ft*
 - [A coffee house crawl through Vienna](215528c2-1b34-4ce0-81fe-24a3dcc7b4dc.md) · *ft*
+- [Dainty jewelled watches for men? Their time has come](f0118315-6cf5-431b-b7b1-ea80d3f6576c.md) · *ft*
 - [Tooth gems and grills go mainstream](c30d7871-2460-425e-8add-6dd6e867562a.md) · *ft*
 - [Rating agencies give high marks to bonds financing defaulted properties](f9e6164f-f552-49a2-9d1e-f7023ac54207.md) · *markets*
 - [French voters juggle democratic duty and summer getaways](d55b5d80-b1ee-4b68-8946-92a973c54c15.md) · *ft*
@@ -44,11 +46,14 @@
 - [Iran hardliners pushed to unite as reformist shakes up campaign](b52b672b-2727-499f-b891-519506666532.md) · *ft*
 - [Dan Friedkin, the stunt-pilot billionaire circling Everton FC](cd100e55-4f75-4887-b649-a2f4216d4c90.md) · *ft*
 - [Invesco bucks trend with launch of first European ChiNext 50 ETF](5b14c97f-697a-4f8e-b800-2703f93009db.md) · *equities*
+- [The shifting tectonic plates of UK politics](492903e7-46a7-4a14-ae1d-d18f6e8cc8f5.md) · *ft*
+- [Joe Biden’s moment: could presidential debate shift momentum in election campaign?](fd0cbc4c-a003-4c8e-a9e6-1efa0e287b91.md) · *ft*
 - [Data Points: the UK general election](1d880558-b121-49c4-bd2d-f07038922ec3.md) · *ft*
 - [Distressed IPOs](c5d06e92-da5c-478a-8ac6-3c1f97e064a4.md) · *ft*
 - [Hackers ‘jailbreak’ powerful AI models in global effort to highlight flaws](14a2c98b-c8d5-4e5b-a7b0-30f0a05ec432.md) · *technology*
 - [China’s 618 online shopping event marks first-ever sales drop](0086c19c-b2d3-4a5f-aea5-5c3096577f10.md) · *ft*
 - [What the Greens want in exchange for backing von der Leyen](0326d022-ff89-4567-bb3f-cc0b052b812d.md) · *ft*
+- [Transcript: Roger Federer is too nice for documentaries](f31f19b9-5ed4-4b9e-b9ec-32ed36b38bb3.md) · *ft*
 - [Is economics a losing game for women?](e1d2a4d4-df3e-43ac-ba67-0aaf6b51dc45.md) · *alphaville*
 - [European markets have been on a wild ride](b1aab35c-73bc-4f2c-a112-0039c244a0a7.md) · *unhedged*
 - [SoftBank’s Masayoshi Son says past investments ‘just a warm-up’ for AI bet](08675335-31eb-4b6f-849a-34ae5795f555.md) · *technology*
@@ -65,6 +70,7 @@
 - [UK election updates from June 21: Conservatives lag other parties in large donations](6ea4a5dd-258b-4d8b-ab51-b23c652d4277.md) · *ft*
 - [UK election updates from June 21: Conservatives lag other parties in large donations](abc4938c-f877-43b8-8cea-83db8e26cb5d.md) · *ft*
 - [UK election updates from June 21: Conservatives lag other parties in large donations](b84c4040-4e10-4e16-bdb7-db2904cba0bc.md) · *ft*
+- [UK election updates from June 21: Conservatives lag other parties in large donations](cec9f946-f475-4a4a-885d-dbff2eb6fa6e.md) · *ft*
 - [UK election updates from June 21: Conservatives lag other parties in large donations](e9602be9-c989-4e7e-9855-eb34f8e535e4.md) · *ft*
 - [South Korea to consider supplying arms to Ukraine after Putin-Kim pact](34439f7d-e546-40eb-92e5-54aa0224ecbe.md) · *ft*
 - [How to pack for a family holiday in North Wales](3c7ab3a4-ff02-4e4d-b22b-c28d53cf64cd.md) · *ft*
@@ -75,7 +81,11 @@
 - [How to pack for summer like a travel editor](f215a8e4-c160-44c5-aaff-ba121b34d72d.md) · *ft*
 - [The HTSI summer packing guide](7054416a-149a-4f33-9448-e445c5a12cd5.md) · *ft*
 - [How to pack for Glastonbury](2ad86d9c-060b-4473-8dce-4ab1f340c3c6.md) · *ft*
+- [How to pack for a city break in Athens](9d6ca18d-3435-41e7-82a2-d6cab3302299.md) · *ft*
 - [Election-betting scandal further ties the Tories up in knots](e087e708-59a3-4d49-a243-20d17f3caba7.md) · *ft*
+- [Clothes and furniture spending lift British retail sales more than expected](759b2d20-02ad-486c-be6a-32bd3d84869a.md) · *ft*
+- [German exports to China drop as trade tensions rise](f4d83b55-3277-4bf2-8185-9f3d10059c40.md) · *ft*
+- [Macron’s alliance ticks up in polls ahead of snap vote](77554e1f-1fae-42ae-9f24-10c8f568cbe4.md) · *ft*
 - [Do I have to like football now?](935bf0d4-4da0-4645-b903-7cab098d1828.md) · *ft*
 - [The unspoken etiquette and arcane protocol of cushion couture](c7c9546a-3bfc-42ab-bb9c-a436cd263139.md) · *ft*
 - [Inside the underground garden of Baldassare Forestiere](945319ac-cd00-41fd-be3a-5d9e940e6e6d.md) · *ft*
@@ -104,12 +114,17 @@
 - [Robert Winnett withdraws from Washington Post editorship amid newsroom revolt](638ba941-b6fb-4f19-a829-ad17a3a072f5.md) · *ft*
 - [The limits of divestment activism](fcbc3ea1-e168-45d8-b11c-939963b956d8.md) · *ft-view*
 - [Carlsberg serves up a fizz-free cocktail with its Britvic bid](f97e8d0d-c824-45e4-af82-6ccdcd5282e4.md) · *lex*
+- [Airbus and Boeing near deal to carve up aerospace supplier Spirit AeroSystems](a2a86302-1c0b-468b-84bf-0b4d1d17d0b3.md) · *ft*
 - [KKR to buy owner of European music festivals for €1.3bn](3263dcfa-2072-4202-bbb0-0f2c410e3c47.md) · *markets*
 - [America’s dodgy job numbers](f16bd06d-f0f3-47df-94f1-55ec8de3d9eb.md) · *alphaville*
 - [How to break out of the climate doom loop](13c889e1-d278-4127-832f-2493ad4fc3b9.md) · *ft*
 - [The Kremlin princelings cementing Putin’s rule](f34d6b64-f802-43d9-b919-33f6bdd3c59c.md) · *ft*
+- [China’s super-rich are eyeing the exit](ac37bb67-ef99-434a-90cc-94b62ea30299.md) · *ft*
 - [Should you really open the Bank of Mum and Dad?](a6e0cca9-46bb-4005-81a2-e01ce7ade5cc.md) · *ft*
+- [Shareholders turn to lawsuits over soured investments in UK companies](0412acc8-c5d4-4de8-9816-1bdcccdd9b0c.md) · *markets*
 - [Labour receives 15 times more in large donations than Tories](2801cd9d-14b1-42c0-ba5a-8f795b6b097e.md) · *ft*
+- [US Supreme Court upholds gun ban in domestic abuse cases](063d4634-8130-49eb-8bb9-cec1bf9767a2.md) · *ft*
+- [Corporate law changes in Delaware would favour big shareholders](df66ea28-8eed-4771-aac5-0a8e52a83a62.md) · *technology*
 - [OnlyFans executive had bank account frozen over platform’s links to adult content](48e5d1a9-a132-4b11-8be8-47f63903f1c1.md) · *technology*
 - [The rise and rise of the rose](294003e5-d6c0-49e7-b0cd-3e5aff4439a2.md) · *ft*
 - [US unveils draft plan to restrict investment in Chinese technology](700a63a4-d643-4bd3-8333-42dd90c5e26a.md) · *technology*
@@ -118,18 +133,23 @@
 - [Jeff Bezos, relentless innovator turned troubled media baron](830f054d-0744-4efb-94bc-2f5dee2d028c.md) · *ft*
 - [Directors’ Deals: Breedon chair builds stake](e443a7de-177a-4488-8dbd-e7725acb212f.md) · *ft*
 - [Telegraph on the block again as RedBird IMI seeks to recover its £600mn](82d3133a-0175-4f5e-bc4b-e7c82e776da4.md) · *ft*
+- [Hinduja family members sentenced to jail for exploiting domestic staff](edc177b9-d032-45e0-b87d-68ec0d5d2d04.md) · *ft*
 - [Federal Reserve criticises ‘living wills’ of Bank of America, Citi, Goldman and JPMorgan](8f221444-c4cb-4ced-9807-0a13b089f03d.md) · *markets*
 - [Political uncertainty dogs business mood across Europe](2eb5160d-f8e5-4b36-aa2e-a441f4155766.md) · *gillian-tett*
 - [‘Draining away’: mood of grim fatalism settles over Tory ranks](491b53c6-9a6f-4af1-a8e2-9f44852e3155.md) · *ft*
 - [US borrowing binge risks market strains, analysts warn](404d2277-e6d3-4f56-93bb-c40e1ab22e68.md) · *markets*
 - [Labour will allow renters to offer higher prices ‘voluntarily’](84172b27-6263-4202-8e94-a689b1ca99bf.md) · *ft*
 - [Can Nvidia stay at the heart of the new AI economy?](aaf30140-980e-4d63-98f9-5e56e6aea1ba.md) · *technology*
+- [European Central Bank on course for two more cuts in 2024](f9850bdc-c678-44f6-b262-d0a006d24118.md) · *ft*
 - [Bank of England set to cut rates twice in 2024 starting in August meeting](aa02eed7-a08d-4475-8f9e-8d255f847d05.md) · *ft*
+- [Fed on course for two cuts in 2024 starting in September](2d3a14bc-2c99-4799-8620-c7444cec5030.md) · *ft*
 - [BoJ still on course for one more, larger hike in 2024](3355c2be-38e3-4580-8ac0-3f7756dc7f40.md) · *ft*
 - [Ignore the populist noise, Britain’s moderate mould won’t break](06df22e9-ddfc-46cb-9462-0830f844a59b.md) · *ft*
 - [Why corporate bonds are so hot right now](38e07d78-d8c6-4224-8b58-a06558ca75d6.md) · *markets*
+- [Transcript: Is this the Tory death spiral?](9c01eeb3-72a6-4ac0-bc9a-fe54e24d8634.md) · *ft*
 - [Letter: A naming and shaming pressure group’s telling ask](97604dfc-e910-496c-892b-8467dedaa95d.md) · *ft*
 - [Letter: I grew up in the shadow of an English film studio](6ef3dfa1-a243-4e38-a84f-f47db6368053.md) · *ft*
+- [Letter: Brits abroad — Lib Dems make their pitch](0747f724-99c5-4c58-9e6f-f2339aa32ed7.md) · *ft*
 - [Letter: Your FT lunch guest shows an appetite for risk](95f32463-8827-4eaf-be04-28d4213f283d.md) · *ft*
 - [Letter: How America is sliding towards a Banana Republic](3b1f3b63-9570-49f7-b2b9-4b090d3f08cf.md) · *ft*
 - [Letter: Furnishing the Brownings’ Florence apartment](11b66e10-1ac0-490d-96ae-f42b30e93d7c.md) · *ft*

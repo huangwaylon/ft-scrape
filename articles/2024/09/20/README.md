@@ -1,12 +1,89 @@
 # 2024-09-20
 
-8 articles · [September 2024](../README.md)
+85 articles · [September 2024](../README.md)
 
+- [Letter: Here’s a way countries will escape middle-income trap](0b3ede58-4459-4ab0-8886-358d5add5ff6.md) · *martin-wolf*
+- [Letter: Illegal settlements have been encouraged for years](574820ef-8400-4cb8-9263-463e53913171.md) · *ft*
+- [Letter: A reader’s reassurance at sight of Rolls-Royce logo](b8a31387-d1de-426b-89d6-6ec70b1e4700.md) · *ft*
+- [Letter: How the EU can reset foreign policy for the western Balkans](3a26db8d-ca25-4c2c-9537-c3007a46d9c1.md) · *ft*
+- [Record Indian imports help drive gold rally](d32253c9-b455-4452-b046-937f669299d7.md) · *markets*
+- [David Lammy seeks emergency boost to aid cash to offset rising cost of migrant hotels](1834059f-f0fc-412a-b492-f9208d8d817d.md) · *ft*
+- [Transcript: Culture Chat — Is ‘Slow Horses’ losing speed?](a9a51133-e679-4459-b6bc-f5754b33f692.md) · *ft*
+- [Culture Chat: Is ‘Slow Horses’ losing speed?](88e4f182-29c7-480a-8a05-6e9b3f521c45.md) · *ft*
+- [What’s wrong with research about ‘degrowth’?](10fb32c7-67a0-48ff-9fe3-b6e7cd423004.md) · *ft*
+- [Designers take a walk on the wild side at Milan Fashion Week](e3a68305-7b62-482e-b526-ccd9ac2cb4ab.md) · *ft*
+- [Reform MP faces backlash for giving away salary](1524138f-585a-438a-a467-b1cae523f3e1.md) · *ft*
+- [Amazon says workers need to be in the office. Most of Silicon Valley disagrees.](c7b82efc-9174-4fc0-8f06-6c6a884d5105.md) · *technology*
+- [Robert Jenrick accuses UK Treasury of ‘gaslighting’ over benefits of migration](5d2685de-02f2-40a4-9e12-a8a981ddedbb.md) · *ft*
+- [Choreographer Akram Khan is ‘exploring my own language’ through Indian classical dance](1d30e160-8ea3-4949-b4ba-21a2ee8b8bc7.md) · *ft*
+- [Two-year UK mortgage rates fall faster than longer-term deals](9de250b4-a5ff-4e9c-9132-43ec36c77df3.md) · *ft*
+- [The sleazy bar is back — are you naughty enough to go there?](4de2816d-bf36-406e-b1a2-2a8d3f6676ad.md) · *ft*
+- [Why Foxconn’s next bid for growth is a room on wheels](bb6652eb-c05e-40cf-869f-87797b0a8c2a.md) · *lex* (technology)
+- [Is it time to invest in the UK’s green transition again?](b2ef335b-92be-488b-ac9d-f6eb55b09d67.md) · *markets*
+- [Taylor Swift and Oprah: do celebrities matter in the US election?](76f01745-9ce3-45e3-ad02-00e434d5ed4b.md) · *ft*
 - [Three big investment questions I’m asking now — and so should you](0b2c85a5-0d42-4efa-b51a-95ce83a70566.md) · *equities*
+- [Caleb Femi: ‘I just want poetry to be something I can enjoy’](bda910f8-b395-4a7f-bb3f-29cf758fae19.md) · *ft*
+- [My biggest productivity mistake](71dadee2-27e8-4e51-882b-432228534ed0.md) · *ft*
+- [Active ETF launches stagnate in Singapore](adb44b07-c56d-40d2-a718-78e746829fdd.md) · *markets*
+- [Can cricket replicate the success of the Indian Premier League?](5c0f75a2-9182-47e6-a527-194f5eac61b7.md) · *ft*
+- [PE firm’s many roles attract scrutiny as car parts maker seeks bankruptcy](415c292e-d706-46ad-8103-dedff2822094.md) · *markets*
+- [Europe is failing to protect Ukraine’s energy grid, says IEA head](1bb70d54-ff7e-433f-b323-1870a525a3a5.md) · *ft*
+- [FTAV’s further reading](82c35ad5-7a55-4fcc-b3d7-0d125f1b68a1.md) · *alphaville*
 - [Immigration and job creation](724347b0-918a-4c7a-8e5c-946eb27f19a5.md) · *unhedged*
+- [Ursula von der Leyen announces €35bn EU loan to Ukraine](937544f8-f65f-4f94-8a31-c9ae3c040331.md) · *ft*
+- [Everyone, everywhere is wearing Ami Paris. Why?](ae594a8e-135e-4738-bb09-a303e3547072.md) · *ft*
+- [The A to Z of London tailors](5636fac6-a767-4979-8567-fa5575312265.md) · *ft*
+- [Why half of voters think Labour has done a poor job so far](149e49ce-7e0e-43bf-80ce-ea2736a4731f.md) · *ft*
+- [Mercedes-Benz shares fall after profit warning](a5c295ee-786a-4bc3-8b2b-71ff82faee88.md) · *ft*
 - [FTAV’s Friday charts quiz](0b5b130f-53bd-49a7-8527-77dc01ca8a32.md) · *alphaville*
 - [Negative power prices will jolt investors and politicians alike](69057eeb-fa8f-48e4-8f8f-fc57eaaa8301.md) · *lex*
+- [US adopts first guidelines to shore up carbon credit markets](989c395f-3f58-4f35-b91a-1f586cd9e183.md) · *markets*
 - [The private life will not suit US department stores](021cd67f-2fa1-4b25-82b9-4031fb818359.md) · *lex*
 - [The dodgy details of private equity’s ‘dividend recaps’](ff7c0337-f804-4c67-ae9e-fec7d36eedf0.md) · *alphaville*
+- [The Big Question: when should workers gain full employment rights?](713d14d3-8dd3-4768-b778-b7c62919e85d.md) · *ft*
+- [US and Taiwan seek to strengthen drone supply chain to keep out China](ce851c48-6aa5-48d2-b28a-6c806cc10518.md) · *technology*
+- [Ethereum co-founder says partisanship will block Trump crypto plans](7a497898-38b7-4e84-9e8a-c2469ebafdc1.md) · *markets*
+- [Is the party over for Tupperware?](89243e18-c17f-46b2-865d-7267badbf0e2.md) · *ft*
+- [Italian shoemaker Giuseppe Santoni talks taste](c99a870f-bfbb-4e73-9c63-70b35b9cb549.md) · *ft*
+- [Israel’s pager attack has raised the stakes in the Middle East](ff638e9a-0a20-4d56-ae59-128dfaf762a3.md) · *ft*
+- [‘A nightmare on repeat’: Lebanese process sabotaged device attacks](aa3946ae-2286-4671-b1e0-2d5c0609548e.md) · *ft*
+- [Abrdn to drop China from emerging markets fund](4e56e47f-d66d-47ef-be32-74a87c2a4c95.md) · *markets*
+- [Sponge cities: the flood-proof architecture of the future?](1848fdf8-d9b0-4c32-82ee-fc6401b2c8ef.md) · *ft*
+- [Investors pile into OpenAI’s $6bn funding round in unprecedented bet](a8f9bd05-0999-415d-af86-c73e79ad5733.md) · *technology*
+- [China vs the west: The next phase in the hydrogen hype cycle](4b87d5ea-2801-4250-b521-0552b37a03d0.md) · *markets*
+- [FT readers and journalists share their favourite Lunch with the FT](63a9a9c4-334b-44df-b5ab-01329d008152.md) · *ft*
+- [Fee rule changes to boost UK investment trusts](a27ec4cd-9b83-47c6-a351-0413cac7e35d.md) · *markets*
 - [Renaissance’s shrinking hedge funds](0d93cc76-4b1f-4c83-afdf-c940f180db08.md) · *alphaville*
+- [House & Home City Living Special 2024](cb8b22db-dd66-4aee-af8c-4bab87e56fc7.md) · *ft*
+- [International lawmakers call on VW to withdraw from Xinjiang](3f199e44-d388-4761-a4e6-43f40cacecc9.md) · *ft*
+- [Michael Jackson estate says accuser is trying to extract $213mn](d86248a0-8d8f-4269-bc14-b4e330ada268.md) · *ft*
+- [The Middle East threat to Kamala Harris](86b4105d-8fca-45c9-b867-9734b3ee3d1d.md) · *ft*
+- [Nigerian troupe QDance blend street dance and ritual at London’s Southbank Centre — review](b8f9b6ab-b74e-4e79-aefd-0fe45e673ad5.md) · *ft*
+- [India bailout for Maldives lessens default fear](f2a2e04b-daff-4bb7-995f-0f3f18feb656.md) · *markets*
+- [Five stars for new queer-pop figurehead Chappell Roan at Brixton Academy — review](87b87f07-3fd0-4fe5-8497-f177762cd41d.md) · *ft*
+- [Israel challenges ICC prosecutor’s call to arrest its leaders](fbf48bb9-af3b-4f21-9d5c-fa586ad7cb50.md) · *ft*
+- [‘Big Short’ fund manager Steven Eisman put on ‘indefinite leave’ after Gaza comments](13f918e9-c7a4-439e-aa96-ee3403e5c379.md) · *markets*
+- [Israel kills elite Hizbollah commanders in Beirut strike](ac505579-0bb7-469f-a9d7-2da42c6d3090.md) · *ft*
+- [World economy faces pressures similar to 1920s, warns Christine Lagarde](33a44142-3b60-49c5-89d9-2f27b5c30b7f.md) · *ft*
+- [Future-proof spring: what to plant now for a spectacular 2025](7d9de916-7a50-4364-ba44-318eebc311e3.md) · *ft*
+- [UK millionaire exodus: Is the grass really greener abroad?](aff5eb00-e9ed-4c74-b23e-820694269461.md) · *ft*
+- [Microsoft in deal for Three Mile Island nuclear power to meet AI demand](ddcb5ab6-965f-4034-96e1-7f668bad1801.md) · *technology*
 - [The killers of Sander Thoenes have yet to face justice](f71b94a2-27bf-453c-a64c-3fdd98dcf80c.md) · *ft-view*
+- [Genus board goes on buying spree](746ab8cd-b998-42b4-b8e5-21efa2cb738c.md) · *ft*
+- [Stockpickers: Renishaw shows strength in a cyclical sector](d2c4f554-96ca-4d5f-97ce-8348cdacdb0a.md) · *ft*
+- [Donald Trump’s North Carolina protégé under fire over ‘black Nazi’ porn claims](edb1f861-f989-4bd2-ae91-753e97df2160.md) · *ft*
+- [Rupert Murdoch’s REA raises Rightmove bid to nearly £5.9bn](024d309b-3833-4a89-90f8-a03845c1833e.md) · *ft*
+- [At Gucci, making fashion wearable](20c4624a-1e9d-46a4-a4a7-3130f21a3531.md) · *ft*
+- [Climate graphic of the week: Deadly flood losses mount as insurers and governments tally costs](dfaae14d-68f2-41d5-9064-a28721ada310.md) · *ft*
+- [Did central banks get the inflation crisis right?](b003ab08-70d8-4098-b1ec-09fd9af4bf17.md) · *ft*
+- [Tory brand is ‘bust and broken’, Nigel Farage tells Reform conference](3bd83698-8a0a-42e4-a055-b39f27456269.md) · *ft*
+- [Secret Service says US faces heightened threat after Donald Trump assassination attempts](0c71d21c-a1f4-4f65-8912-0c172072c489.md) · *ft*
+- [Can Nike veteran Elliott Hill turn ‘the swoosh’ around?](5de6ce70-2426-4b29-adce-40205d596fb6.md) · *ft*
+- [Letter: Route to redemption that keeps ticket touts at bay](b7cc26e2-9b4f-4538-84d3-12caba33e751.md) · *ft*
+- [Letter: I devour the FT with my lunch almost every day](c6885319-603a-4689-92e5-4b378ea3f73a.md) · *gillian-tett*
+- [Letter: Naturalistic storytelling in a grand sweep of history](b8e50a94-30d4-4eb4-a464-18df3c0af1f0.md) · *ft*
+- [Letter: That was the holiday I was introduced to sailing](668ea787-6f93-4c9d-876f-5187920839a9.md) · *ft*
+- [Letter: Oasis and the irrational hype around their reunion](d637d2ef-917a-4dda-8f70-1486a43ee5d5.md) · *ft*
+- [Letter: Our built environment lacks a collective notion of beauty](61e45c55-9373-461d-a37b-b015069616ea.md) · *ft*
+- [FT Crossword: Polymath number 1,301](d5c00264-c790-44d9-a67a-863576a5028e.md) · *ft*
+- [FT Crossword: Number 17,848](b034809a-7257-419b-9182-91c82dca859f.md) · *ft*

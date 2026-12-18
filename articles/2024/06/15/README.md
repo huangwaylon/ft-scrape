@@ -1,11 +1,12 @@
 # 2024-06-15
 
-37 articles · [June 2024](../README.md)
+40 articles · [June 2024](../README.md)
 
 - [Climate graphic of the week: Record rainfall in UK and France batters wheat crops](b942846c-1ed5-4b12-984f-b2eae22bc44d.md) · *markets*
 - [Swamp Notes: Elections across the Atlantic](bab01f89-b961-4544-9796-dcd16cf1831f.md) · *ft*
 - [Central banks woo ‘wider audience’ with economy museums](799b1297-3646-4b65-9f19-7f6fb2b05a5c.md) · *ft*
 - [Plantagenets, Capetians and the deep medieval state](228c6177-9909-434e-948f-bdc0d27976ef.md) · *ft*
+- [Big helpings of hygge in Scandinavia’s archipelagos](b54bc4b4-2eab-4903-a193-ae94aaf7f1bd.md) · *ft*
 - [What to drink this summer: white and sparkling wines](8257b06a-1a2f-4487-a694-a667f5153de0.md) · *ft*
 - [Why GameStop’s meme mania isn’t catching on](9c363902-b627-4b99-a2d4-b7b403c9d8ea.md) · *equities*
 - [House museums #72: Herman Melville](81482966-7839-4d97-a22a-e7e0251e3dfb.md) · *ft*
@@ -14,6 +15,7 @@
 - [The life, times and clothes of Naomi Campbell](1f3c5c28-9966-4ae3-a70e-2938a5f7a2b6.md) · *ft*
 - [How real TV scandals and online abuse inspired Douglas Is Cancelled](e933bcb0-0f19-4e46-b001-610bf7dafdae.md) · *ft*
 - [What Frank Lloyd Wright tells us about late bloomers](7219b15b-c614-4a6b-9b5b-6405dc689cbf.md) · *ft*
+- [Transcript: Swamp Notes — Elections across the Atlantic](455815ac-d802-4397-bfb4-d9a574891cc2.md) · *ft*
 - [Will the election leave you better off?](f539dd35-8f89-412b-bf65-13743ffaabbb.md) · *ft*
 - [ESG funds — how to play a diffuse category](9cab7b48-93c9-43fa-8cc9-b4c18e997475.md) · *markets*
 - [Nike faces uphill climb in sneaker wars](8f2bd259-01cb-4545-b060-f6f631083a81.md) · *lex*
@@ -29,6 +31,7 @@
 - [Football overload sparks player revolt](4b171b50-29e9-4749-9fa6-78e8f797cf52.md) · *ft*
 - [Hyundai plans to list India business unit in one of country’s biggest IPOs](ee29c0c1-60ab-479f-b55c-67c6162263a2.md) · *markets*
 - [HTSI editor’s letter: make your escape](7129073c-2d2f-4d10-b4ba-ff90c44cfd30.md) · *ft*
+- [Biden’s hopes for G7 foreign policy success undermined by Gaza war](e95b02a8-fe91-460f-b38e-3c6f0d63f5f4.md) · *ft*
 - [The stakes are high in Macron’s gamble](077a3fec-952b-4834-9d28-04a0333f5c50.md) · *ft*
 - [Les enjeux sont élevés dans le pari de Macron](f65d6491-f908-4c3a-8829-c2d1a354344a.md) · *ft*
 - [Broadband groups Netomnia and Brsk agree tie-up as ‘altnet’ M&A continues](9c679b17-668f-4b15-8e8b-65ca72409f66.md) · *ft*

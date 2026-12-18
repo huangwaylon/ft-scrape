@@ -1,24 +1,39 @@
 # 2024-08-15
 
-71 articles · [August 2024](../README.md)
+112 articles · [August 2024](../README.md)
 
 - [Letter: PE chiefs earn income and must be taxed accordingly](8877ea5a-364d-40a6-a0b6-a4fc586e6cd6.md) · *ft*
 - [Letter: A damaging strategy that ignores 120 years of history](cdd4b417-20b8-48fb-85b8-e46f349a35fb.md) · *ft*
+- [Letter: My hope is an economy to lift all, regardless of colour](b174b46f-f1aa-4dad-8126-7158b941128c.md) · *ft*
 - [China industrial output grows at slowest rate in four months](dd6f8df7-5980-4a5e-bf55-7fe76fbd7bd9.md) · *ft*
+- [Do cars really need to roar?](960d7681-8565-46a7-8e8c-e35870d0114a.md) · *ft*
 - [Transcript: US inflation hits lowest rate in three years](ece54aed-676d-4f62-a299-c326bafb6ff3.md) · *ft*
 - [US inflation hits lowest rate in 3 years](e8fadb61-0c1c-44ed-9f9a-f6622d01187f.md) · *ft*
+- [Stags TV review — a high-speed montage of every bachelor party movie ever made](c42dec6f-1521-4a56-b78a-1fec48bafed1.md) · *ft*
 - [Kamala Harris spends 10 times as much as Trump on digital ad blitz](691eda86-0124-44d0-bf5a-cb1b0a3ceb8c.md) · *technology*
 - [Can you afford to take a grown-up gap year?](e76bf32b-1123-4d94-93fa-2e628a042f3c.md) · *ft*
+- [US farmers fear prospect of Trump tariffs will add to sector’s burdens](4d41ff6d-b30b-4c93-a6ac-680281d42ab7.md) · *markets*
+- [Munichs by David Peace — Manchester United’s 1958 tragedy and the aftermath](b19865a0-6a3a-4767-91bd-5d23195d4450.md) · *ft*
+- [If you can’t look after a pot plant — what kind of person are you?](cf0ce560-761e-4897-bad9-01c8eda708b7.md) · *ft*
+- [How Roche passed on a potential $14bn-a-year weight-loss pill](78057a2c-60b8-410f-8731-b7c787991a57.md) · *ft*
 - [DWS bucks trend with launch of Chinese mid-cap ETF](f50fd1c5-9ad4-4f1b-8bcc-c8ef2e39177e.md) · *equities*
 - [Germany’s steelmakers are caught in a tightening trap](1f9e1119-b8c2-40f6-8867-9969e7926113.md) · *lex*
 - [SoftBank discussed AI chips tie-up with Intel to rival Nvidia](6b7fd8a1-7f9c-427b-8467-f911f5f0d520.md) · *technology*
+- [English ChatGPT users flummoxed by language glitch as bot turns Welsh](8ebc9193-7578-40bc-b44a-282df01ae9a3.md) · *technology*
+- [Is Ikea more Dutch than Swedish?](31522f83-0495-477d-ad85-4079378de3ae.md) · *ft*
+- [How Venezuela’s Maduro is clinging on to power](594321c8-fa70-4f4d-ba87-365355d5d1b8.md) · *ft*
 - [Kamala Harris should not cave to overtures from the crypto crowd](40e4e7e8-35da-4df5-b021-12d1a439f46f.md) · *markets*
 - [Revelatory Giacometti show sheds fresh light on the Swiss master](d55c1c6c-9474-4356-a9f0-3f501f4f3e74.md) · *ft*
+- [English council claims Dubai-based businessman misused £150mn](dfc8a6a2-801b-48d8-ba13-34ccf19bc484.md) · *ft*
+- [UK government plans fresh investment in supercomputing despite axing aid](06936a56-7f2b-4519-bdc2-c3b5a212dc83.md) · *technology*
+- [Top Fed official ‘open’ to September rate cut as inflation cools](8f5dbc26-761f-4e9c-a183-620a05001fff.md) · *ft*
 - [Economic reforms are tempting finance back to Ethiopia and Zambia](f5e10999-866f-4c76-96da-ddd8d205554d.md) · *ft*
+- [In charts: Elon Musk’s megaphone reach on X](1843b68e-64cf-479f-b354-a7081257d42e.md) · *technology*
 - [JPMorgan: Wall Street’s ultimate Game of Thrones](673d6402-a5ec-418f-ac43-56662c48a30f.md) · *ft*
 - [FTAV’s further reading](6a5b6147-f3d9-42c3-863b-57492a8a9be5.md) · *alphaville*
 - [CPI clears the way for cuts](bbe4808b-3262-4363-bed9-82943c6d3344.md) · *unhedged*
 - [India’s Narendra Modi condemns ‘atrocities’ against women after doctor’s killing](331655a1-f998-40ad-9b4e-3dc953eeb2e5.md) · *ft*
+- [English women’s football set for boost after major structural overhaul](2c721945-efe4-46f2-bbc5-be2e49220ea5.md) · *ft*
 - [Ørsted scraps flagship European green fuels project](abdd1c41-b6bd-4d15-9aa4-502c9ad70cb3.md) · *ft*
 - [Lower-ranked UK universities fight to fill places after drop in overseas applicants](39c6cc5e-ebb9-4e87-abee-c117862061d3.md) · *ft*
 - [Healthy UK growth rate will not change Bank of England’s plans](2f52076f-6567-4a29-a5f4-b0c934824954.md) · *ft*
@@ -29,36 +44,57 @@
 - [Former Credit Suisse risk chief Lara Warner joins regulatory adviser Starling Trust](e2bcc659-7aa6-4ae2-b228-660d171db227.md) · *markets*
 - [Ukraine and Russia begin talks on exchange of prisoners captured in Kursk](e296128b-9f7b-4af5-9951-719cda4af3ba.md) · *ft*
 - [Scandals plunge Milei’s Peronist rivals into crisis](c48ccaca-d8ee-42e1-af95-83edbe7b12ab.md) · *ft*
+- [Lita, Marylebone: Am I good enough to eat here? — restaurant review](0bdec3b5-d574-49d3-8332-7cdc47069b0a.md) · *ft*
+- [Five undervalued qualities of the Indian economy](3824a4b3-ec2a-4297-8e24-2e7c6fe993bf.md) · *ft*
 - [Florida man accused of running big Ponzi scheme, buying big boat](63941233-e480-4803-b231-9dcb36e7908f.md) · *alphaville*
+- [Jackpot! film review — life’s a lottery in dystopian comedy](e71437a6-1c15-41d5-a59e-310c00027c93.md) · *ft*
 - [Hollywoodgate review — at home with the Taliban after the US left Afghanistan](4115e5c9-80cb-40b1-adde-d7dfe194c728.md) · *ft*
 - [Nigerian jets ordered to be seized in Chinese company dispute](048e5010-8afd-4b14-a971-7dea39d43f16.md) · *ft*
+- [Reeves has the best chance since Lloyd George of reforming property tax](a3ee952d-ff42-47c8-9b34-ee1eed66da3b.md) · *ft*
 - [US stocks rally as strong retail sales raise hopes of ‘soft landing’](448c192c-0487-4747-a552-525639f875e6.md) · *equities*
 - [Joe Biden hails $7.5bn savings after striking Big Pharma drug price deal](718b52e8-9c57-4dcf-b2f4-84cf8d7da21c.md) · *ft*
 - [Six UK train operators wrongfully prosecuted passengers for fare evasion](e67ba1c9-1c79-415a-93c8-efe43d5c39a6.md) · *ft*
 - [The ETF industry’s shark-jumping moment](04de7247-6407-4163-be7f-83fd6e488888.md) · *alphaville*
+- [Vaccine bottlenecks pose risk to mpox response as Sweden reports variant case](47e34535-2fe5-4a87-a255-2a17c1e2e8fd.md) · *ft*
+- [Baker Tilly unit lands FCA’s first auditor censure](1b9ddc0c-0f3a-4204-ac74-480c82b76487.md) · *markets*
 - [Where Kamala Harris has had the biggest impact on polling](f8f83f6c-38fe-477c-832c-338d4f69e67b.md) · *ft*
 - [Dubai’s DP World hit by higher financing costs and Red Sea crisis](c46736e4-4a0f-4469-9603-b28ed533fab9.md) · *ft*
+- [Helping to create a single integrated market across Africa is in the west’s interests](2b867f0f-522e-47e4-b619-aa3b728a7cfd.md) · *ft*
 - [Renewables challenges blow Ørsted’s recovery off course](ce22c837-19fc-4fbe-9c10-7e299f3de816.md) · *lex*
 - [US policymakers should embrace MDMA](96e41113-9367-4175-9015-641b5aa4b4fe.md) · *ft*
+- [A-level analysis shows London taking most top grades](6a711cbc-f8ac-43e9-91c6-0a2363941201.md) · *ft*
 - [How to live the windmill fantasy](f0b70c5c-496f-404d-b80a-766103e9b043.md) · *ft*
 - [FirstFT quiz: the week in news](5f97d857-0eb1-499a-91a2-e266e2c7997b.md) · *ft*
+- [BDO sinks to bottom of US audit quality league table](3457990d-21cc-4051-894f-33891ae01617.md) · *ft*
 - [Victory for sports titans shows the soft hand of US trust-busters](9534e2bd-a28f-4a6e-a643-ff2bf7b2e3c0.md) · *lex*
 - [What Japan needs from its next prime minister](12fbc532-2236-4e36-8991-34d7035e21fe.md) · *ft-view*
+- [Labour must marshal a patchwork of actors to deliver its missions](e3fa6419-e9bd-4484-8676-1a52c03c1295.md) · *ft*
 - [The red state surprise about America’s green transition](3fac8a7d-6928-4a4b-8991-d0ab74c4ad32.md) · *gillian-tett*
 - [Google’s antitrust defeat could shape AI markets](241a4dd6-ad0c-4a5a-a1d7-a8ed8f462fd4.md) · *technology*
 - [Citadel and DE Shaw slashed Nvidia holdings ahead of market rout](29ac2154-94a1-49ca-aeb1-f7299fe062bd.md) · *equities*
+- [Psychedelic medicine pioneer exits MDMA biotech after regulatory blow](fe21d226-6e1d-4d61-89e1-f62837e3d5eb.md) · *ft*
+- [The world’s greatest stocks](687e4873-8e80-4b18-838c-d3bc89c51309.md) · *markets*
+- [Brazil and Colombia call for new elections in Venezuela](4856a544-3d7b-4ec2-a2bb-2058ed5f2ce1.md) · *ft*
 - [US eases tech curbs to boost Aukus security pact with UK and Australia](2dfddc7a-7602-464a-a640-b7bf7f320d00.md) · *technology*
 - [Transcript: The world’s greatest stocks](55ffcbab-3f6a-4521-82e2-8015db0b8380.md) · *ft*
+- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](116b57e8-431a-44f2-9f2b-acb173a09bfc.md) · *ft*
+- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](1546e339-0bd7-43f5-b4d9-5d7958f7e9f8.md) · *ft*
+- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](1768ee8b-3696-46f3-bab0-be4a84651811.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](1f33de3f-1dfb-417b-964f-e5dfea4dde38.md) · *ft*
+- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](284e6815-6e2a-47fc-b2ed-db67cedfd37d.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](305758ce-9e90-457d-bc78-740502efb7c4.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](380cf6bb-1f65-4273-8311-ddd06aa1ffd7.md) · *ft*
+- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](3b9fe7a9-ecb6-4037-ad4a-e6450de401fc.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](43ceb733-7642-486f-8354-33d2fcde27ca.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](4b08a957-98e3-486c-9101-12588e4d6c4b.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](4b99142a-3ab9-4f36-b65d-5f0f0cd0b87c.md) · *ft*
+- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](4ffc7eed-7880-4d02-bc51-141774af2122.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](54a47b71-39be-41bb-803c-0c21fabf2bc5.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](54b00308-97e1-4708-8a09-0b9f623724a9.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](67cbfc77-850e-4c1e-a750-370846d85879.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](72d8a4ee-39db-479a-91d1-12f7968fdb4c.md) · *ft*
+- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](85e83d23-c9a7-4e01-9322-0b75e72344bd.md) · *ft*
+- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](938bb627-a421-4c7b-943f-5d86a1aa5cf0.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](9de88976-12f4-44cc-a44b-1e5d872e4319.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](a6d67c60-55f6-4ccf-99f9-d51e5e4b46af.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](a992e9f3-063d-4e5c-ac9c-72794bf09e3f.md) · *ft*
@@ -66,10 +102,15 @@
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](b6eeb337-9e15-4bc6-8538-70a9ed96268d.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](c065556d-5ff9-4291-a13c-b7c8dabaf626.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](c0d8efac-c728-4913-9207-ae5b80b935de.md) · *ft*
+- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](c6fad315-0043-4cbf-a29c-962f1067c849.md) · *ft*
+- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](ca71d80f-54ed-456e-b655-99d95da341e7.md) · *ft*
+- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](ddcbde0b-51f1-48b5-9378-e5bbcaaae898.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](f12ae956-4388-448a-9304-2f2302d384a5.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](faeb1b72-a999-4f77-b59f-873af7dc0618.md) · *ft*
 - [FT Crossword: Number 17,816](2277be59-5601-441b-a201-0f53e2d5a705.md) · *ft*
 - [Letter: Brussels stance on UK relationship is perverse](3d90cd19-58bc-41a9-8bf6-c835ee5536df.md) · *ft*
 - [Letter: Could this become world’s costliest sticking plaster?](ff43b01f-0fa9-4c12-986f-77ab034ffba0.md) · *ft*
+- [Letter: Trumped by panjandrum](564b06ba-75a0-4caa-9a62-b964416457d1.md) · *ft*
+- [Letter: Case for the Lower Thames Crossing doesn’t stack up](1bf8979e-c15b-4f61-99f9-b6895f9f138a.md) · *ft*
 - [First-time buyers rely more heavily on Bank of Mum and Dad](9d9830cb-aeca-4dd7-aeba-fc9385a4796c.md) · *ft*
 - [UK infected blood victims to receive life-long payments](58100c3e-ac69-49cf-902a-7706f3e1585e.md) · *ft*

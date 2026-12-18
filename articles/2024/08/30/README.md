@@ -1,14 +1,85 @@
 # 2024-08-30
 
-10 articles · [August 2024](../README.md)
+81 articles · [August 2024](../README.md)
 
+- [Letter: Uncomfortable questions about digital infrastructure](eb61e1f5-91e8-4d2a-8eff-6652608c3d45.md) · *ft*
+- [Letter: UK tokenisation leadership requires separate regulator](b14f5e4f-0e01-41cf-a7fe-3bec8a83a629.md) · *ft*
+- [Kamala Harris pitches for centre in first big TV interview as presidential candidate](b5f3cc65-6d88-41e0-9c83-51a31c882cd8.md) · *ft*
+- [Turkey’s blazing stock rally falters with high rates luring savers away](f465340c-694c-4fbe-8ff5-1ffb80d4f859.md) · *markets* (equities)
+- [Chinese offices emptier than during Covid pandemic as slowdown hits](2da0e160-c654-419e-9b38-734f0fe20f6d.md) · *ft*
+- [SNP turns to post mortem in wake of electoral wipeout](93c404f9-3be3-4ccb-ba56-60d6b8a7648e.md) · *ft*
+- [The ABCs of CBDCs](62edfca2-9371-4a0a-9ff8-ec32dfdfe354.md) · *ft*
+- [Culture chat: Watching ‘Emily in Paris’ despite ourselves](5e70d31a-81b2-4723-be03-8bf8a6eba3f4.md) · *ft*
+- [The surprisingly wearable wonder of suede](aebbfe8b-67c9-47be-a552-89af4eea6cb1.md) · *ft*
+- [Doechii is irreverent, raunchy and hilarious on Alligator Bites Never Heal — album review](43bc24a9-3336-4fc3-817b-f6d9aea46a46.md) · *ft*
+- [Perfumer Sarah McCartney is making the arts smell good](dd1e7789-57d8-4442-a0fa-253e343cf44d.md) · *ft*
+- [Merrill Lynch to triple number of active ETFs on its platforms](94413350-3bf3-414c-9eb8-abec4ffc318c.md) · *markets*
+- [Postcard from Italy: the Ferrari you can drink but not drive](d1893f49-f505-45bd-8ca6-72933b4056d2.md) · *ft*
 - [A revamped capital gains levy should not tax illusory gains](a92c2fc7-f06b-42bb-a7a5-7acc0be2d74b.md) · *lex*
+- [Silicon Valley’s elite rattled by prospect of tax on unrealised gains](a074a9c7-a4c1-4f6b-a8fc-bd81fb7ac793.md) · *technology*
+- [The UK nuclear fusion start-up helping the US develop stealth submarines](570267a4-657e-4c6b-805d-7b29a637e546.md) · *ft*
+- [Slow burn: will regulators snuff out growth of heated tobacco?](625eb8ed-3907-49ad-b980-d90dda0b2a5f.md) · *ft*
+- [Why we can’t afford to ignore charities](b0fc8973-4316-4644-92b1-b611ae25a2ce.md) · *ft*
+- [The Writers’ Castle: Reporting History at Nuremberg — the trial’s observers in the spotlight](147075ab-69ec-44f6-9182-c6b2d5cb0d92.md) · *ft*
+- [Why corporate top brass defy neat investment models](65b0976c-3bc9-4305-ba8a-5ab2cec22d62.md) · *ft*
+- [Transcript: The ABCs of CBDCs](f18fd81f-c8ca-4b78-bab1-e8e53e80ab09.md) · *ft*
+- [Telegram’s financial future in doubt as chief faces criminal inquiry](429f9092-5447-4e4c-b3b6-ffa2bc357ca4.md) · *technology*
+- [Volodymyr Zelenskyy faces backlash over Russia’s breach of eastern defences](e63ce931-d3a1-4b4a-8540-e578d87873e5.md) · *ft*
+- [It is time to tilt portfolios more into bonds](fc5cec4d-6c61-4d80-8bea-95447d18318a.md) · *markets*
+- [Bill Ackman gears up for an IPO comeback](2a72e6b5-5d17-4fa7-a7cc-bdf741f62eae.md) · *markets*
+- [Misinformed about misinformation](4b2ee578-0085-465f-b112-e8ad9061f14b.md) · *ft*
+- [Transcript: Culture chat — Watching ‘Emily in Paris’ despite ourselves](5d92321a-8545-43c3-8b3e-e1e5fb6fceb4.md) · *ft*
+- [How EU membership issues soured a relations-reset lunch with Turkey](16de0b2f-6a01-47db-b857-81becafea040.md) · *ft*
 - [We’re officially on slowdown watch](3b714644-ca8e-45fc-b7a1-1bebcadbfd35.md) · *unhedged*
 - [FTAV’s further reading](21cb98f5-f37e-4417-873b-683ad5484774.md) · *alphaville*
+- [UK house prices rise at fastest pace since late 2022](e69a76e0-d65c-4744-b751-ad4d0720a3f2.md) · *ft*
+- [China’s Chery bets on continuing petrol car demand as it enters UK market](dc1d76c3-ea33-425e-b9d3-fd96e1e9070e.md) · *ft*
 - [FTAV’s Friday chart quiz](4c34ebb6-54d0-42c5-9992-386222cd3688.md) · *alphaville*
+- [Kemi Badenoch’s appeal to Tories is a double-edged sword](bed08cc9-6c2a-491c-adf9-da1ebf0f6be0.md) · *ft*
+- [How to spend it in September](3e1b7f64-3f5c-4209-ba14-47fafab48dfa.md) · *ft*
+- [Germany deports Afghans for first time since Taliban’s return to power](ac9ab4a1-ad5c-4f08-b63f-1e9017b86d16.md) · *ft*
+- [Eurozone inflation falls to 2.2% in August](06f2fa8a-2ec7-40ac-8f5b-baf4c6786964.md) · *ft*
 - [Central Bank of Eswatini > SEC](dcc720a3-6ae6-454a-9eab-8ec092079cf3.md) · *alphaville*
+- [Ask Shrimsley: Should I try ‘raw-dogging’?](8f1b2d81-7279-4b7e-919f-0cfd5913992a.md) · *ft*
+- [‘The beef is settled’: the club taking grudge fights off the street](2c940528-8070-4d67-af7f-41a066eb451f.md) · *ft*
+- [Slow pace of Eurozone disinflation will not derail September cut](d774459f-0151-4995-99b0-426f1af78164.md) · *ft*
+- [What’s the chancellor’s next move going to be with my pension?](2e0f3f28-9b78-4a78-94af-42e59d451a7b.md) · *ft*
+- [‘Nuclear revival’ priced into a potential Harris administration](fde6da44-8294-4a94-a9a7-b0dc48b6f586.md) · *markets*
+- [Listed home conundrum? Call in the heritage investigators . . .](bcb89b9f-194f-4afb-8a17-41057b9cbab1.md) · *ft*
+- [Economist Eugene Fama: ‘Efficient markets is a hypothesis. It’s not reality’](ec06fe06-6150-4f39-8175-37b9b61a5520.md) · *ft*
+- [The Spy Who Came in from the Cold theatre review — tense noirish adaptation of John le Carré thriller](1f789aeb-747f-4a32-a980-339d8a12f5f1.md) · *ft*
 - [Ubisoft needs a stellar launch of ‘Star Wars Outlaws’](41c329a6-55fc-49c9-a907-90c5d05652c9.md) · *lex*
+- [Federal Reserve’s preferred inflation measure held steady at 2.5% in July](d349bd2e-c3a9-4d9d-b803-e51af9053b1a.md) · *ft*
+- [Japan woos military recruits with bigger steaks and better beds](2bd2d8ef-0ea3-440f-92e6-b41f3bf3e4a5.md) · *ft*
+- [How to stay happy when you have lost a fortune](412e7e8d-57e5-4fcb-843c-2674135f7a30.md) · *ft*
+- [America’s character transplant since Swift Boat](31e45bf8-d2c2-40d0-93b8-1aac5d78241d.md) · *ft*
+- [Labour’s descent into ‘miserabilism’](11ff14de-f579-4b1f-84ea-e6182b246776.md) · *ft*
+- [Soaring costs squeeze landlords’ margins](d3f5c053-a4b9-45f2-a7fe-08a3570f841b.md) · *ft*
+- [July PCE no barrier to Fed rate cut in September](c72090ae-9477-4369-acbc-02693aec7ddd.md) · *ft*
+- [Rich countries tilt the scales when it comes to aid](847f58de-e468-4452-954b-74777406f737.md) · *ft*
 - [Telegram: a crypto firm with a sideline in messaging](242552a9-4280-46c0-9d61-bcf6ccd14400.md) · *alphaville*
+- [Guidance aplenty. This week in central banking](cc5308b1-b692-4020-827d-0d437258bc12.md) · *ft*
+- [My garden in August has never looked more magnificent](45c19794-ef03-4486-b308-f000b78c1cba.md) · *ft*
+- [Ini Archibong’s guide to the quiet cool of Neuchâtel](82535702-f199-4f8c-b3f3-5574e603f3fa.md) · *ft*
+- [UK’s defence helicopter competition in disarray after two bidders withdraw](91055b24-9718-469c-823e-3b40f3129a20.md) · *ft*
+- [Tory leadership race picks up pace with Priti Patel campaign launch](1103f342-c206-4013-9019-11cf185e910e.md) · *ft*
+- [Directors’ Deals: M&S boss slims down stake](64162740-3763-4625-8bdb-bab1e0b2d863.md) · *ft*
+- [Stockpickers: Ithaca bucks the trend as rivals desert the North Sea](4ee5d847-60a6-4987-805b-b141e0de9573.md) · *ft*
 - [Why a cooling of the Nvidia party might be no bad thing for US stocks](f6bfac21-d867-46e1-9761-a0c0937200a9.md) · *equities*
+- [Pavel Durov, Telegram’s self-mythologising founder](c12b1c74-ebd8-4e5d-90e8-c66892e5d574.md) · *ft*
 - [Is economics in need of trustbusting?](d973dc8c-b1a1-4dd1-bd4e-be6225494ded.md) · *ft-view*
+- [Eton College to pass on full cost of VAT on fees to parents](1f7bb897-02ca-411b-b0a8-1edbc4383ae8.md) · *ft*
+- [Regulator launches probe into Whitehall appointments after Labour cronyism row](b568fcb6-2120-4063-8fce-a4a74218ee00.md) · *ft*
+- [OpenAI weighs changes to corporate structure amid latest funding talks](841f6e58-b1bb-4c8e-bce0-a4c0b46ee2f8.md) · *technology*
+- [BC Partners buys a stake in sports agency GSE Worldwide](d7ec7f40-89d6-4e03-ac07-c0abbe073a80.md) · *markets*
+- [Transcript: Labour’s descent into ‘miserabilism’](ec744b0e-40ef-43a8-88e0-569d6672fb54.md) · *ft*
+- [Letter: Remember, it’s heat not light that insects crave](6631c4c8-d480-42cc-ae62-cd70bf476b4d.md) · *ft*
+- [Letter: Those with the broadest shoulders have niftiest legs](5836482d-60bd-4bf1-a3ad-61a78c1997a9.md) · *ft*
+- [Letter: My advice to the sober curious — don’t look back](d10ba08b-a2b7-42e7-8972-dfe497d6cb15.md) · *ft*
+- [Letter: Data can open up a new frontier in welfare reform](b47bd916-9a72-4274-b1ba-cd3cdc742ccf.md) · *ft*
+- [Sotheby’s earnings plunge as art market catches a chill](89fd2c65-0dfd-4f3b-b357-95d1c83c92c9.md) · *ft*
 - [S&P’s tilt at record high held back by US tech giants](412da434-9d7a-4291-b01b-348551c025bf.md) · *equities*
+- [Goldman Sachs to cut a few hundred staffers in annual performance review cull](117bef61-3903-4e77-b2ef-0126acc663d9.md) · *ft*
+- [FT Crossword: Polymath number 1,298](19c36d7c-1f45-45e0-8d35-66caf75089c6.md) · *ft*
+- [FT Crossword: Number 17,830](b8d95f7f-8d17-4bec-9a25-490ef93ce465.md) · *ft*
+- [EY cuts pay rises and bonuses for UK tax staff after slower year](1751b8e9-ca1e-466e-8ba9-40b1c6050dbb.md) · *ft*

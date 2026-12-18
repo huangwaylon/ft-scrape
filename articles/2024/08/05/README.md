@@ -1,6 +1,6 @@
 # 2024-08-05
 
-98 articles · [August 2024](../README.md)
+150 articles · [August 2024](../README.md)
 
 - [Letter: It’s not just car numbers in China that have multiplied](b1bc81a3-3de5-4280-9ff1-6f3de61efc39.md) · *ft*
 - [Letter: Cancer story — educational but also heart-wrenching](d6cce1ff-971e-4866-8dee-48c740a9c89a.md) · *ft*
@@ -8,18 +8,26 @@
 - [Letter: Gender lens investing is still a work in progress](9afa5b57-6de0-4021-885c-e8d0db9d2370.md) · *ft*
 - [Letter: Little the US can do to counter Venezuela poll](020124a7-1334-4e66-9002-9fb819c262e9.md) · *ft*
 - [Chinese emigration to Malaysia doubles on student and investment surge](0e42e05d-2549-402d-ad76-bfea48dcb29e.md) · *ft*
+- [Rio Tinto-backed start-up seeks funds for lithium breakthrough to cut reliance on China](80844ef7-f53f-4299-b87d-0f36f67b126c.md) · *markets*
 - [‘Some people don’t want to challenge themselves’: Luis Gallego on leading IAG](af2a3f68-b40c-422a-a432-b761664bed5a.md) · *ft*
 - [Widespread boycotts in Muslim countries hammer western brands](a2ee3452-ed34-45a1-8515-a88841c9ed31.md) · *ft*
 - [Letter: Why Trump relishes a sequel to the Plaza Accord](bf04aa16-b423-4708-81df-96d05fc4a1d2.md) · *ft*
 - [Letter: Labour’s faith in private housebuilders is delusional](6f5ead5a-f9db-44e6-8066-7aa753aadf47.md) · *ft*
+- [Letter: Trade and economies work best when they are in balance](7265cc0f-2e7d-4454-a6ba-0990789189dd.md) · *martin-wolf*
 - [Rethinking income inequality, with Chris Giles](505eeecd-40de-4632-a22f-2bb38bd0665f.md) · *ft*
 - [UK leaders court US investors](ca9f8b75-a1ec-4fa1-b5f8-0ac8449a1735.md) · *markets*
+- [How to feel confident in your martini, shaken or stirred](11bfdb33-e9af-48bd-a214-231ce30c9773.md) · *ft*
 - [EU capitals set to back tariffs on Chinese electric cars, trade chief says](e9b32eb9-bee6-49bb-a907-953f3324723a.md) · *ft*
 - [Novo Nordisk spends record amounts on research to fend off weight-loss rivals](2ea93480-f6dc-4714-aeaa-036427eafe53.md) · *ft*
+- [Star-studded basketball becomes the Olympics’ hottest ticket](0e2f6393-f3c9-4650-8ba7-50514396b998.md) · *ft*
 - [What shade of glassware are you?](3c7e3782-fa39-4821-9b7a-8e4d25e0dec2.md) · *ft*
 - [Labour has the UK’s wealthier over-65s in its sights](208e844e-1f47-4848-9530-efd69c36c2f0.md) · *ft*
+- [Lloyds hires Amazon Web Services executive as its new AI chief](a4979794-2f79-48b8-911b-222f335096d8.md) · *technology*
 - [Blessed are the bean counters — except when it comes to growth](2543a652-3313-45f2-81c8-627a31fc3c1a.md) · *ft*
+- [The True Story of the Fake Zombies podcast review — how a band came back to life, twice over](b6e261f1-dc98-43e4-b8ce-d9ceccd5b693.md) · *ft*
 - [UK universities regulator plans for looming insolvencies](8b1bdf4b-9c3c-4205-9a66-20e0ca8ae1ff.md) · *ft*
+- [One of Scandinavia’s buzziest fashion brands is ready to scale](65a5a61a-f855-49dc-876e-c649a202cef0.md) · *ft*
+- [Transcript: UK leaders court US investors](7a496e9c-15bb-435c-b121-03ee4540f363.md) · *ft*
 - [Europe must do more to fight drug traffickers, says Paraguay’s president](9397c68a-b59f-427f-b5df-5cd95286128c.md) · *ft*
 - [Why pension funds should not be patriots](dd2aa88a-0505-4d3c-aeb2-e6c94f409b8b.md) · *ft*
 - [The battle over who makes the rules for US companies](9effb213-6ec7-4f3a-9f81-b235bfc0c108.md) · *ft*
@@ -42,61 +50,105 @@
 - [The Grapes of Wrath, National Theatre review — epic journey to the west from a world in crisis](43d7f535-102b-40df-a181-71c6dbedd406.md) · *ft*
 - [Asia’s ferocious sell-off has its roots in US AI boom](66d8cec8-f950-43f4-888d-075db2df4d56.md) · *equities*
 - [UK engineer Wood’s shares plunge as takeover by Dubai-based group collapses](e6c39858-a5f9-4bb6-bd90-605a95475ca7.md) · *markets*
+- [La Clemenza di Tito, Salzburg Festival review — Cecilia Bartoli star vehicle brings Mozart into 21st century](3a6bd79d-703c-4a41-8b1f-6c3bb1e8c8c1.md) · *ft*
 - [Haleon can shine as investors seek safety in consumer healthcare](bb84d0d5-aa33-4d9e-aaee-67b296d29503.md) · *lex*
 - [Bangladesh prime minister Sheikh Hasina resigns and flees country](fbc835ed-2fe5-4f66-aa57-84dc5fbe98aa.md) · *ft*
 - [Cargo ship spotted at Russian gas terminal under US sanctions](c58d1fe8-aa0f-4ad5-964c-a9bd0040db4d.md) · *markets*
 - [Global sell-off unlikely to prompt rapid reaction from central banks](0590f906-69a3-424e-aeb7-67655e05e994.md) · *markets*
 - [AI chip start-up Groq’s value rises to $2.8bn as it takes on Nvidia](654f44d9-be74-4097-9e9b-77fdef5454bd.md) · *technology*
 - [Time to trim the hedge costs](eba81f44-6a8a-4a87-a993-1ed9f7fbb78f.md) · *markets*
+- [Silicon Valley’s Trump supporters are making a big mistake](14f0a270-5143-4c75-b1d0-fa302467d73f.md) · *technology*
 - [How to drink your way through a US recession](5a27f7b6-bdf9-4c3a-8756-f771bdd54706.md) · *alphaville*
 - [Who could be the next EU trade commissioner?](abbe9ec2-84ff-4b28-8363-628facb10d3d.md) · *ft*
 - [Private equity group Carlyle doubles fundraising to over $12bn](b3025535-6e99-4dc7-9db6-5a373452f843.md) · *markets*
+- [Iran will ‘definitely’ retaliate against Israel for killing of Haniyeh, says new president](25fb225e-8e6d-4777-9ebb-43399fe02b12.md) · *ft*
 - [And the winner is…](642f9d04-33ae-4e7a-b7cc-fae04b547e33.md) · *alphaville*
 - [Europe shouldn’t count on a Harris White House](0a9c5421-8e01-4280-b06a-2e8071c481ef.md) · *ft*
+- [CrowdStrike hits back at Delta Air Lines over ‘threats of litigation’](a330cabc-5e32-4f22-bfc5-4e0813a0b8a5.md) · *technology*
 - [What drove the global stock sell-off?](91050c8c-e2b3-4753-9484-c010037dae9b.md) · *markets* (equities)
 - [What Kamala Harris should do about crypto](3563a562-d19e-49fc-aca4-fc20cf43646b.md) · *markets* (martin-wolf)
 - [Mars in talks to buy $22bn Pringles maker Kellanova](08d5c258-848a-4140-858d-10f43105377a.md) · *ft*
 - [Are we fooling ourselves that owning a dog is good for us?](9e854cf4-98ab-4d72-b161-2321835d5b3a.md) · *ft*
+- [Social media fuelled Southport misinformation, UK home secretary says](6b886570-1b55-4647-8b6a-c4ad4c5b6925.md) · *technology*
+- [Penthesilea, Edinburgh theatre review — unforgettable take on unstageable drama](229fe384-5344-48c9-b6ed-bc9b05e37007.md) · *ft*
+- [Elon Musk files new lawsuit against OpenAI and Sam Altman](bcfc3cc8-6465-4fd3-b44a-bdf22996fc3a.md) · *technology*
 - [The Outrun, Edinburgh theatre review — a mercurial journey through addiction](2d51196f-0952-4188-9c3a-042846aa39ed.md) · *ft*
 - [US power producers’ windfall creates a dilemma for America](a3886f60-af33-45a2-a614-1c51ed244ab3.md) · *lex*
 - [Continental considers floating its core automotive business](c9df1ea3-a190-4a50-a4bf-a7631cf2ab8f.md) · *markets*
+- [Tosca, Verona review — Anna Netrebko seduces and rages as cannon fire](1159c8d5-f325-429d-807e-424e353f72a4.md) · *ft*
+- [Warsaw under fire for failing to secure release of Polish prisoner](c5a6f15a-4dbb-45ae-8052-01b5ca0af8a3.md) · *ft*
 - [Netanyahu is prepared to escalate in the Middle East](9d7bdaf0-cac0-4582-8925-fd92fa64d18d.md) · *ft*
 - [There’s no quick cure for a Japanese momentum trade hangover](60542de9-ba25-4fa1-b624-36eb0b561c44.md) · *alphaville* (markets, equities)
 - [A harder landing means tough times for Europe’s most battered bank](27d3b7d7-da01-4a1d-adde-cb1985fc1fbb.md) · *lex*
 - [Azeri banker’s wife forfeits £14mn Knightsbridge home and golf club](bdcc76c4-1436-4794-a4e6-e0a205a86854.md) · *ft*
 - [A brief note on the fraught legal status of the Pringle crisp](9bff9b67-0725-4d7f-90d2-7d8ce3b31f4c.md) · *alphaville*
 - [Adani power transmission arm raises $1bn in equity placement](d14d60b4-f22e-4b33-94f1-2f85cf1b8dd3.md) · *ft*
+- [Glencore ordered to pay $152mn to resolve Swiss bribery probe](b3f5a10c-d44c-4d00-aff5-3649e15f152b.md) · *markets*
 - [A Chorus Line, Sadler’s Wells review — theatrical magic turns hoofers into stars](7dc6ab6d-d9c9-4d94-801d-55bd85087e8a.md) · *ft*
+- [Five stars for The Idiot, Salzburg Festival — unmissable opera of love and manipulation](42362182-3853-478f-bb0e-9da07405507f.md) · *ft*
 - [Federal Reserve officials move to reassure markets that US is not in recession](91bc0acb-35f5-41cc-ac66-a597b82faad8.md) · *ft*
 - [Production issues threaten to delay next generation of Nvidia AI chips](e0fe42aa-b14c-4cd7-9718-c61da1a46b38.md) · *equities*
+- [US patent laws need updating for today’s budding industries](f7fb9ec2-9cc3-4af3-a10e-3c76a0492e13.md) · *technology*
 - [Britain’s weekend of violence](1bf33d5b-d972-42d5-8cd6-d89099f18e8e.md) · *ft-view*
+- [Market panic risks dragging down global growth, economists warn](07033e8c-25d5-4af6-9c85-ba21d3efe9ac.md) · *markets*
 - [Global markets rocked by sell-off](c456e4e7-5252-45dc-90b3-899580298996.md) · *equities*
 - [Retail brokers hit by outages during US stock sell-off](a0a7317b-3b11-4865-b351-80cb2691b939.md) · *equities*
+- [Benjamin Netanyahu clashes with Israeli security chiefs on Hamas deal](0d53aa6a-2fc5-44f5-a933-49e12d36e8ce.md) · *ft*
 - [China Evergrande liquidators seek $6bn from Hui Ka Yan and colleagues](a0ba6f12-97b6-4e8a-ab7d-b88f2d4e01a8.md) · *ft*
 - [Twickenham to be renamed Allianz Stadium in sponsorship deal](a005ece1-63a3-4d0d-a16d-5fd537ab5f65.md) · *ft*
+- [UK rioters as young as 14 charged as government promises ‘swift justice’](3655a220-a9bd-4080-8ba5-32e9cd3fbf2d.md) · *ft*
 - [Google loses landmark US antitrust case over search dominance](8896a83a-74ac-49e5-9296-3545b1094919.md) · *technology*
+- [UN sacks nine staff over possible role in October 7 Hamas attack on Israel](19cfe181-fbf9-4184-a1c6-3fc8edab7ea7.md) · *ft*
+- [FirstFT: ‘Monopolist’ Google loses landmark antitrust case](139e47a6-e0cd-4b5c-8695-795c84303655.md) · *martin-wolf*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](01fe7231-2842-4d23-ba6f-02379e55a08f.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](04490e16-fe46-4f19-b29a-1b670781fb5b.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](12ebf71e-6293-4252-8c0c-e69e952104dd.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](1323b284-5775-4b2c-b0f1-4a7db2004782.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](14628e9d-26d7-4022-bee7-c27f35e9987f.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](17ca9b2f-550d-4281-b201-d3f986f88dba.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](1866c7d2-69fd-493f-9550-4905149deb5f.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](1c7d9b72-fc9f-4536-a722-0e22c4c4f0d0.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](1cc7fd6c-7d68-4743-bb90-9d46cb7e45aa.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](36671278-9872-4c50-a77a-68abc49fad28.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](3726ddb1-885a-4ed3-9adb-00b15ef11e11.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](3adda4a8-25af-4632-871a-a1ab3ce17a2d.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](4316e07a-af2e-4355-ad58-1a174da05b4b.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](46a67ec9-853a-40aa-98b4-47a2e6944f56.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](4bb5e44d-d57a-4e81-a026-12c019ea41cb.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](4e2908c3-bee3-441d-acc7-4a34712e6288.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](5533f9c3-deff-45dc-9219-34dadd83dd31.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](5a787bf8-8cac-4ee8-9092-0dace5ae4710.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](5f37e7eb-bd6e-4571-a42c-67c16cb187b3.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](68a5fcbf-b2e0-42ab-aafa-9441878e90f6.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](69b7cd8a-2d93-4f23-bbcd-a311e3f90755.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](708ad6da-1c07-4c60-9e7f-c91789c44ac9.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](7945c9cb-5453-49a8-9dff-a567fea03d28.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](7ff35c86-53ff-44c0-bdd1-f4542a1284db.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](8b4a0d03-a725-40b8-b255-cd664b7cd68b.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](8f6f230e-2d64-41df-93f9-37c772556fd9.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](9924612b-a1ef-4d51-bcb0-65fa360af049.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](9d0a2d04-69b8-4300-a8d8-5aa5dd911f02.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](9e0b8e60-1a8c-4750-b7f9-d0737c463d91.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](a174c3aa-4545-4ff8-91e8-121039dada64.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](a338a52c-80dd-4252-bbf2-23f26b519109.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](a447e85b-fafe-425e-ae0f-e67f4326cfd8.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](acbdfd1f-7549-437d-9e64-02b1f40cddc6.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](b22360a4-3b2e-4aa6-a6a9-dfa3a4616384.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](bf71cf75-0174-4a65-95b5-59962ab7593c.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](cc94f2f6-427a-4db0-8f1a-22b87dd9ffc8.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](d6e9e2e6-3f75-43ef-b58a-2c45c2f449c0.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](dac2a285-863b-40cb-a925-5fb89e79dbd1.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](dc373d19-2246-4cd2-98fd-1532ca0bc7b8.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](f2aea44d-a68e-4e18-910f-1356395d4d54.md) · *ft*
+- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](f9cffafd-c28b-4127-9367-c53473ba0cc4.md) · *ft*
 - [FT Crossword: Number 17,807](8cdfdc4f-8326-43f2-a0b9-0ff76deaa800.md) · *ft*
 - [Letter: Here are some of the issues pension reform must solve](fb59379e-207b-4c4e-86b2-edd78f86eaa6.md) · *ft*
 - [Letter: Mogul, magnate or tycoon: what’s the pecking order?](a888c17e-6725-4843-9798-fffb12c1ea30.md) · *ft*
 - [Thailand may tell us a great deal about the future of money](9194ca11-7788-4a1d-a6cc-cffea18d0c9d.md) · *markets*
 - [Rachel Reeves leaves door open to higher borrowing to tackle UK ‘fiscal hole’](bddaab04-5e45-46ee-bba9-85cd2d10960a.md) · *ft*
+- [Letter: Ice cold in Petropavlovsk](f6fc776a-c871-4160-8044-374454163103.md) · *ft*
 - [Letter: Labour should consider return to public-private partnerships](17c00a6c-f054-4fb6-ae1f-dcbb14c29e78.md) · *ft*
 - [Letter: How the advent of drones reframes the carrier debate](cbcd78d7-5fae-4c1d-ba58-4f420d6728f9.md) · *ft*
 - [Spending in UK pubs tripled on day of Euro 2024 final, data shows](c41b2641-bb61-4314-b3ef-2d8a912dd920.md) · *ft*
+- [EV maker Lucid receives further $1.5bn in Saudi funding ahead of SUV launch](49d9cf40-858b-4325-8ccd-97f484bc5924.md) · *ft*
 - [Noah Lyles wins 100-metre sprint in ultra-close photo finish](b58a3982-3862-400d-89c7-c205340414f4.md) · *ft*

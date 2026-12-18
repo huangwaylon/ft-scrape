@@ -1,6 +1,6 @@
 # 2024-06-03
 
-211 articles · [June 2024](../README.md)
+212 articles · [June 2024](../README.md)
 
 - [Correction: West Street Loan Part­ners V](f7d39949-c57b-4378-9aa0-8be2433611ef.md) · *ft*
 - [Letter: Forget fees, a donation can finesse Labour’s VAT plan](c3127aa7-53be-40c5-8793-921e27d58b7a.md) · *ft*
@@ -112,6 +112,7 @@
 - [Day 12 of the UK electoral campaign: as it happened](a790c526-0bb1-4d90-a157-b38e7d56263c.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](ad076cec-4115-4295-8c61-1c08cecac6c9.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](b01afab5-0962-42c4-9227-8813ceefedbc.md) · *ft*
+- [Day 12 of the UK electoral campaign: as it happened](be0b7d24-0664-4752-9af4-1917a88bf38a.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](c038ee0b-7571-4abe-a24c-cdb6f0a4b975.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](c92a1e85-aa1a-4920-835d-6ce72860e6b7.md) · *ft*
 - [Day 12 of the UK electoral campaign: as it happened](d12ab737-db76-4eaf-9702-8fd8836a53e6.md) · *ft*

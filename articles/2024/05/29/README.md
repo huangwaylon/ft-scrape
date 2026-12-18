@@ -1,6 +1,6 @@
 # 2024-05-29
 
-196 articles · [May 2024](../README.md)
+200 articles · [May 2024](../README.md)
 
 - [Letter: HMRC must change way taxpayers use its service](6bf0fcac-5fd1-4019-83d6-3aaa058c37da.md) · *ft*
 - [Letter: When CEO graduate visa warnings ring hollow](541f888d-3e36-455b-b25c-56e146b724b2.md) · *ft*
@@ -12,6 +12,7 @@
 - [Key clients desert PwC China as Big Four rivals circle](23fe520f-7908-49d3-847a-cb1bb7afa354.md) · *ft*
 - [Hong Kong set for verdict in landmark security trial](597bf95b-6506-4838-9af7-268395847ac6.md) · *ft*
 - [Letter: Reason some US students rack up colossal debts](e6ed125f-bbf3-4594-a6f7-d83f5521d53a.md) · *ft*
+- [Letter: Florentine bankers knew all about the pricing of risk](7fc67eda-5aba-4a47-8f3c-f35119dcf9cc.md) · *gillian-tett*
 - [Best Of: Inside a hedge fund disaster](7d251d76-015a-4b52-91e9-d66bab81615b.md) · *ft*
 - [Introducing Untold: Power for Sale](240dec39-148c-439d-a704-8ceab2aa8cc9.md) · *ft*
 - [Power for Sale: 'Bags full of money'](ca9a0d24-40a0-44da-8d78-1bf915dca187.md) · *ft*
@@ -65,6 +66,7 @@
 - [Day 7 of UK electoral campaign: as it happened](4f784a5f-0a6a-4367-8dc8-ad28641c8aa6.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](53cb3fdd-1727-4768-b2a9-535f73921b1e.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](58200493-79de-4b6f-8881-4a4a81bdb799.md) · *ft*
+- [Day 7 of UK electoral campaign: as it happened](5cbe43a3-8b93-4da5-801e-72805d275c13.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](63ece98f-acc7-4f2f-bdc0-35143019c4ba.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](64fa7cff-2b9e-4e91-9802-9bc560c74ab2.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](7611f312-8fb5-4cbd-b70f-df14b2369515.md) · *ft*
@@ -91,6 +93,7 @@
 - [Can country-house antiques work in a sleek, sun-saturated Spanish villa?](ed4113ea-7080-4c67-9e09-72c4498f8015.md) · *ft*
 - [Clifford Chance joins peers in raising pay for junior lawyers to £150,000](f9029929-e921-4816-8de8-9469a3ecc763.md) · *ft*
 - [The Trump train is still on track](e47d0c41-8ce9-4e62-b875-bdf654a79018.md) · *ft*
+- [Will Kenya get a bite of the green tech boom?](851a0cf2-0232-4346-bca0-636c3d060471.md) · *ft*
 - [‘Clash of Clans’ developer releases first title in 5 years despite gaming slowdown](509aa947-6de9-440d-a257-7961daabe155.md) · *technology*
 - [At the Milei show, pressure is building backstage](120205b2-7e61-4afc-bbdd-34fefba68fbd.md) · *ft*
 - [Police raid European parliament staffer’s office in Russian influence probe](23078df8-704e-464b-a6ec-ac5be69cf429.md) · *ft*
@@ -195,6 +198,7 @@
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](ff2a2925-cb58-4485-af2f-baaeee12b613.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](ff41cba0-039e-4e45-8e9c-150ac87b644b.md) · *ft*
 - [FT Crossword: Number 17,749](180e190f-8b04-45c0-a9c5-6667f0e79da6.md) · *ft*
+- [Letter: Cameron-Clegg agreement was like same-sex marriage](7f7149a9-7247-4d16-837a-b6172d0b9a9b.md) · *ft*
 - [Letter: Affordable education is key to the American dream](b7dbbe7e-57c5-4dec-ab4c-bc41db3e16c3.md) · *ft*
 - [Letter: More than one shipping sector investors can watch](2d6a6d80-ceb2-45c5-af81-7eda00969c26.md) · *ft*
 - [Letter: Thank goodness Europe’s leaders have institutional memory](cabc36ce-3491-410b-8fa8-73f13ea2e4fb.md) · *ft*

@@ -1,45 +1,71 @@
 # 2024-07-23
 
-98 articles · [July 2024](../README.md)
+147 articles · [July 2024](../README.md)
 
+- [Letter: Barking up the right tree](e2515630-1640-451f-84a5-41bc78fad227.md) · *ft*
+- [Google abandons plan to remove cookies from Chrome browser](cf56a351-9729-4b4c-8936-c512828186e6.md) · *technology*
 - [Letter: How UK economic tragedy becomes fiscal farce](d3e34ca1-d7f0-448c-b7bb-0ca9000287bf.md) · *ft*
 - [Kamala Harris secures enough delegates for Democratic nomination](2d850355-cdf8-4c5e-b77e-8fc9e0dec4f8.md) · *ft*
+- [Google parent and Wiz end talks on $23bn deal](14553f76-bdfa-4637-bd5d-f3f56a7a4dbc.md) · *technology*
+- [Billionaire founder of Kakao arrested in K-pop stock manipulation case](49141512-96db-4f2b-a776-da350e531aa0.md) · *technology*
 - [Kamala Harris takes the stage](0ceade24-8887-4001-8b92-b67bc0b436ca.md) · *ft*
 - [How can I cut the cost of my insurance cover?](bd07cd80-ac9a-4582-be5d-feb568cf14c0.md) · *ft*
 - [The rage of street photographer Bruce Gilden bubbles in every shot](892bba8f-0374-4c5d-822e-cc61255bc926.md) · *ft*
+- [Risk of lead contamination in UK food chain should be assessed, says senior scientist](90258101-4c13-468a-b0fe-265b97627698.md) · *ft*
 - [UN attacks companies’ reliance on carbon credits to hit climate targets](0a46a3b0-1672-4763-b5a6-868ae1fd63c5.md) · *ft*
 - [Paris’s independent tailors discover a rich seam](539a7a19-78cf-4d20-9900-e5c59f3f5edf.md) · *ft*
+- [Where I write . . . Liz Moore’s cabin in the wilds of the Adirondacks](6e71d203-21b8-4778-bef8-e5b1c2ede698.md) · *ft*
+- [My Top 10: Jackie Wullschläger’s personal pick of the National Galleries Scotland](a4db82d9-255e-4803-a1ab-12d9c07934ec.md) · *ft*
+- [The quiet rise of Nick Pickles: the Yorkshireman gaining power at Elon Musk’s X](366043f8-ba07-4cde-835a-dfaf44753dbf.md) · *technology*
 - [The cost of Europe’s backlash against tourists](de15a5a3-941d-4da0-b928-3da70b6e31ac.md) · *ft*
+- [Joe Biden expected to focus on foreign policy in pursuit of legacy](2ed2f607-ae5a-4f03-a024-c3ae9701d7cb.md) · *ft*
 - [Venezuelans want to throw off the shackles of Maduro’s regime](277e3dcf-b61c-49a4-94f2-1b73c99be7e7.md) · *ft*
 - [Conspiracy theories are being baked into American politics](8e2990e5-e406-4054-84f4-68fe533b0dc2.md) · *ft*
 - [Leverage Shares launches single-stock covered call ETPs in Europe](86d36bb5-5891-43e3-b7e9-8cdf4f8f832d.md) · *equities*
 - [Transcript: Kamala Harris takes the stage](167f7b36-5f26-4039-8488-1b64ec477130.md) · *ft*
 - [How mini make-up became a big deal](63411032-c93e-4b23-a4b1-16658864eec8.md) · *ft*
+- [‘Eat your greens’ politics brings its own dangers](38be49e0-91eb-4c73-97b5-80a8fadb5601.md) · *ft*
 - [The big money backing Kamala](e25b20e6-4e11-4ca8-9d10-f0a6657bf52f.md) · *ft*
 - [Woodside aims to build ‘dream team’ for its global LNG ambitions](5568a3de-6167-4866-a656-da55f144b317.md) · *ft*
 - [China’s Xi Jinping bets on high tech for ‘great rejuvenation’](2e78ddde-0b32-40ca-8dc4-6bee73a1109e.md) · *ft*
+- [EU keeps calm and carries on after Biden withdrawal shakes US](0ecabde3-3ce7-45f9-b873-6d83f33a3f92.md) · *ft*
 - [FTAV’s further reading](8248037f-c20f-4b2a-819d-b6c216687215.md) · *alphaville*
 - [Sizing up the small-caps rally](a85bc2ee-9847-4a35-a318-a577f68e7fb6.md) · *alphaville*
 - [Transcript: How can I cut the cost of my insurance cover?](fac703f1-c7f8-470e-aaae-17c21504d114.md) · *ft*
 - [The end of the Omnitrade](a509ccc1-2165-4cac-8c3b-4e4a8a0ca2dc.md) · *unhedged*
 - [Julius Baer names Goldman Sachs executive Stefan Bollinger as chief](d57630f5-6c9b-4958-8621-9e2801266977.md) · *ft*
+- [Why I am now optimistic that economies can break out of a rut](6687578b-40b1-4026-b9bc-2c5ee4ef81a8.md) · *markets*
 - [Cat bonds offer profit in perils — for now](f20af1b9-f937-482d-8a51-6c83da518fdf.md) · *lex*
 - [The Labour government’s ‘inheritance’ retort will not work on everything](bbb63fa2-1d70-48e8-a139-ee286ed7e608.md) · *ft*
 - [India unveils spending binge to boost Narendra Modi’s allies](ca9349ec-1cd9-4985-aa1f-4e96605f46e7.md) · *ft*
 - [Porsche warns on profits as flooding hits aluminium supplier](8b988cfb-d2b0-47fd-841f-dcc0de437134.md) · *ft*
+- [US remains off track on climate pledge despite Biden green spending push](5e77beae-4538-46a1-8d16-6535790add4f.md) · *ft*
 - [Bridge: Forced optimism required when partner turns out to be minimum](55807efd-fdd9-4062-9d3e-6ee9d359e5c3.md) · *ft*
+- [The Hot Wing King, National Theatre review — spicy drama embraces family, friendship and chicken](9cfd4a75-2033-45dc-b71c-a0e914a223ba.md) · *ft*
+- [France faces glut of unwanted Olympics tickets](de62d280-ab41-439a-84f2-381b654d8ca2.md) · *ft*
 - [The problem with the coronation of Kamala Harris](81b37929-bfa7-4283-9785-d1de21ab0670.md) · *ft*
+- [The lasting legacy of writer James Baldwin](247c90cd-731f-4ae6-b203-d81dbe242d17.md) · *ft*
 - [A cautionary tale from South Africa’s ‘just energy transition’](c0e68f17-7b4d-41dc-85c9-cc40f0eda5f1.md) · *ft*
+- [How will the Fed and ECB change their monetary strategies?](551ec719-cafd-4205-9f19-55000db21dbd.md) · *ft*
 - [Insurers’ losses from global IT outage could reach billions](f65a3309-c9bb-4c30-a7f0-135b9116f61a.md) · *technology*
+- [General Motors indefinitely halts work on its driverless car at Cruise unit](85bfbfd0-1036-44c7-89bb-72d1cd8f8ea2.md) · *ft*
 - [UK ministers set to change environmental rules to boost housebuilding](e34aaaf8-451f-4210-9d77-0d479e9de219.md) · *ft*
+- [Football players and leagues to lodge anti-Fifa complaint with Brussels](d4164c2b-0c4d-4eb0-915d-515be2322c08.md) · *ft*
+- [Spending watchdog questions UK investment in European Space Agency](2a6ea8b5-b61c-4e7b-959e-a6ebeca22fa7.md) · *ft*
+- [BBC plans 500 job cuts in push for more cost savings](22878dc8-2ee9-4499-9299-eeb1356d4ca0.md) · *ft*
 - [Kamala Harris: a Gen X woman with Gen Z appeal](879d1141-da6f-4072-9494-784a901b53f7.md) · *ft*
 - [Does the Bank of England have a plumbing problem?](fa21693c-e077-427b-b712-effeb0e1d931.md) · *alphaville*
 - [Julius Baer’s boss needs serious fizz for wealth manager’s revamp](c84d8ee3-4524-4ca4-84e4-3e487ed30998.md) · *lex*
+- [Transparency rules for US private funds lapse after SEC allows deadline to pass](7e97ecff-406a-4ecf-aab1-c1c55503442d.md) · *markets*
 - [Germany agrees constitutional fixes to protect supreme court](edf420b9-fe2c-4499-a9c4-8f1de64ab743.md) · *ft*
 - [Eni’s clean energy strategy deserves more credit](9c568cf5-3005-47de-9144-8e5253f44ae2.md) · *lex*
 - [NHS may ‘break’ under patient demand, warns spending watchdog](df6a5316-a266-4953-8e0d-7ddc5bf35fc9.md) · *ft*
+- [Labour to stop using Bibby Stockholm barge for asylum seekers](2e4d31d2-8a09-46b6-937d-7f706a9770d6.md) · *ft*
+- [BBC Prom 4 review — Mark Elder steps down from the Hallé with touching Mahler](50d63b35-b4ce-4ff7-9b48-31f990241f84.md) · *ft*
+- [KKR in talks to buy a stake of up to 25% in Eni’s biofuel business](9f54a9c1-9eab-4484-8119-cef9a113c961.md) · *markets*
 - [Shapiro, Kelly and Cooper frontrunners to be Harris’s running mate, say donors](be6fda7e-6ec5-494a-a8ea-fa57a7a1c9f5.md) · *ft*
 - [The ‘bin fires’ setting Labour’s in-tray alight](1f736964-f97d-4adc-b9a7-81072b03da6a.md) · *ft*
+- [Meta warns EU regulatory efforts risk bloc missing out on AI advances](3c9d4172-91c0-417a-b347-00b4a9aee892.md) · *technology*
 - [Informa agrees to buy Cannes Lions owner Ascential for almost £1.2bn](7f361ab5-e1cd-4d6f-9fa6-e672cb00d838.md) · *ft*
 - [Britons may need to be put off taking trains due to HS2 curtailment, watchdog says](ecde4265-0269-4169-ac0e-179938667a21.md) · *ft*
 - [Islamist preacher Anjem Choudary convicted in UK of leading terrorist group](e9a52766-610d-4196-966e-99604d5959f6.md) · *ft*
@@ -50,15 +76,21 @@
 - [Go real (estate) wild with a BREIT summer t-shirt](988cae49-bff9-419e-b222-c09cf197b0b9.md) · *alphaville*
 - [Rolls-Royce boss warns of prolonged supply chain strains](b9c7b25a-42f4-4543-a197-feb475d7a05e.md) · *ft*
 - [Nationwide first big lender to offer sub-4% mortgage deal in months](76344ca4-232a-4d5e-997b-2c926e05ee70.md) · *ft*
+- [WHO warns Gaza at ‘high risk’ of polio outbreak](1924033c-6c64-47cd-aab0-de2559116c23.md) · *ft*
 - [Gen Z can help Amex keep its premium billing](4deb567d-dd07-44d5-b5f1-81ad6f15f1cf.md) · *lex*
+- [LVMH leads sell-off in global luxury shares as downturn fears deepen](bdadd230-8672-4d88-990a-fd573a100570.md) · *ft*
 - [Hot property: five homes in English national parks](b6babc3a-ddd9-4a43-9ec6-bb865bb51849.md) · *ft*
 - [The ICJ’s damning verdict](dbc5901e-e6af-49af-8360-a828ab071827.md) · *ft-view*
 - [FCA takes push for $700mn BlueCrest Capital redress plan to Court of Appeal](a28f50b8-e117-4441-9280-002d37fce17a.md) · *markets*
 - ['Kamala Harris could win — and win big'](1988cc18-a8ea-4e55-8ec8-8e95c82f86cf.md) · *ft*
+- [Italy cracks down on local Amazon unit over tax and labour practices](cddbf159-5daa-474f-bdad-742e4b537e95.md) · *technology*
 - [Lessons from the global IT outage](55a3d575-6591-4f18-baef-b076aa3ab5aa.md) · *ft-view*
 - [Lockheed sees ‘strong demand for deterrence’ from Europe to Asia](72dfac0a-b6c6-4de8-a0b7-83299c1a5ded.md) · *ft*
+- [Transcript: The ‘bin fires’ setting Labour’s in-tray alight](e139c3f2-0dbe-4fe8-9db2-ed4a7c82a7a3.md) · *ft*
+- [The Trump trade](ee520db1-45b7-4c09-9e4b-8a08aab363fd.md) · *markets*
 - [Keir Starmer suspends seven Labour MPs after rebellion over two-child benefit cap](ea921bcd-0b80-414f-86ff-089702d831ea.md) · *ft*
 - [Tesla shares tumble as profits slump and Elon Musk delays ‘robotaxi’ launch](4eacbf5a-9a45-44fa-a568-027a27f84992.md) · *technology*
+- [Singapore’s GIC looks to buy western groups’ China units](0344a8a6-46a3-44f7-8d71-9f33192bc25f.md) · *markets*
 - [Cleverly first to launch campaign for Tory leadership](926595ff-5c34-4f7d-a7fc-b7747c14713e.md) · *ft*
 - [UPS sees consumers trading down as new ecommerce sites hit profits](85e5218f-02f1-4452-aa29-53bb67bdb4a7.md) · *ft*
 - [Transcript: The Trump trade](e986f536-ff57-4992-a3cb-d76f2315f50c.md) · *ft*
@@ -69,24 +101,36 @@
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](16178396-2ee9-44b2-8213-b3119b20d0ee.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](1b28fa89-aa51-4637-95f7-dfcbec06a0e7.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](1db1108c-d266-4593-a07f-39cf3823f23e.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](237e2968-2e25-46fb-ba62-54240c849b61.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](285818fd-8897-4704-be5a-4903b0e538ad.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](2bc3f53b-e446-42e3-b28c-ecf3a8903750.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](2bce3c00-1804-4dce-a03b-16cc7d4aecb5.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](2cc250a1-6a22-413c-8c91-517bcd24e121.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](3188e0de-1ea9-4e53-922d-6ae4135ae39e.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](34048de7-b9ef-4256-b2d8-cb1a53ebb1db.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](3444b160-d0dd-4ffa-9b12-f865b4fc6406.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](39da5b04-0aff-4143-9ca1-6fc8fe93da0b.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](3b28ad02-0cf2-4736-81e8-20a623c116af.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](45b34cfb-e9cc-4e4e-ace7-ea4e80acea30.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](48aeecdf-f047-41c6-b64f-547516f1135b.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](4e9f8b3b-e760-4cef-8886-81a1298a866f.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](5074ad0b-6cff-4f31-8260-9a5a76ccf09c.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](507e0c51-2344-49fd-8dfe-ec19916a6505.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](5522c54a-8eda-4acd-ab6d-39d64fe9d1d5.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](5815e14c-52bd-45ca-961c-b5621a2a37a6.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](5d3eea0d-8a31-4ed1-8b01-2a07b32bfa43.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](5ed7db0a-f239-4b56-9e16-10c8c17daed7.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](6b5dd6c1-2934-4bbb-ac44-ada9765d5e88.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](75bcb488-dd21-4f8d-bf50-559f5e8fd8e2.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](7dc859fe-6a2f-44d7-8963-30420ff5598c.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](85694c9f-6ea7-46ca-9f58-56f1379db558.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](8c438c79-6a6a-449d-a256-72153154af38.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](8cdcc35b-3839-473e-9410-27a18b6dd2c0.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](8e67683d-a37a-4a7c-a062-b890899078c2.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](96758cfa-0525-467e-b5c3-67d90f8733a0.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](96d88557-d089-47be-af39-eda2a85f58d9.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](9a4fcd8c-e0dd-42d4-8ef1-afa0d31421fa.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](9f2c639b-2404-4d25-8fdb-931ec2f5ac8b.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](a2f478f4-7615-4aa3-a17a-6d6cd80a2074.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](aeb133a8-2cff-454b-85e1-754e15bcf578.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](c34ed61b-7062-41ed-b0b4-4f1858548a5b.md) · *ft*
@@ -95,8 +139,13 @@
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](cc8c1aa4-19a0-4a63-a0e0-a82246c13aca.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](cc9922f0-3c02-4a73-9963-4942d5cbc39e.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](d2655ded-c6b2-4a94-bb8a-deee42691b4f.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](d544f701-b1fc-4bb5-9457-7d9e3e60f2da.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](de21b231-cb0a-40fb-a21d-4c477889fea3.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](de80bb96-99ba-4229-8cbc-960a64ce2985.md) · *ft*
 - [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](dec680da-fa45-4249-a6e4-3fb5a7398849.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](e7d6b8e6-db20-4d33-a0f9-2f89046ae57d.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](eac32714-5bcd-4154-94ae-20b960332c84.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](f647f40c-677f-4419-8fdb-0e52bf090631.md) · *ft*
+- [News updates from July 24: US market suffers worst day since 2022; Netanyahu defends Gaza war in Congress](fab4a218-9164-42b7-82b5-f6960b1ce5e0.md) · *ft*
 - [Payments using digital wallets surge in Britain](495e8061-2d89-4d18-a846-63092f1a50b0.md) · *markets* (technology)
 - [Crown Estate profits double to record £1.1bn driven by offshore wind](d2568ae1-24c2-4252-939a-f94fc49db2bf.md) · *ft*

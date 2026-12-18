@@ -1,14 +1,109 @@
 # 2024-09-04
 
-10 articles · [September 2024](../README.md)
+105 articles · [September 2024](../README.md)
 
+- [Letter: Why Swiss citizens face a potential double whammy](843d1a3e-7646-4f73-b5c3-c4eea57b7179.md) · *ft*
+- [Letter: A night in a brothel was not what we had in mind](bd988459-1296-4be7-b51b-31e12e88bb22.md) · *ft*
+- [Letter: What’s missing in M&S’s Oxford Street proposal](12c1e1ff-28b5-4e29-b81a-ca40b320c18a.md) · *ft*
+- [Oasis fans angry over ticket price hikes](d11f375b-5f14-4b03-9c32-8674ba287220.md) · *ft*
+- [Taliban’s closer ties with UAE signal global divide over Afghan regime](b57c4a20-53fc-4978-ad76-4b7c219b3ffb.md) · *ft*
+- [Labour ‘locked in’ to rebalancing transport investment around UK, Nandy says](eab88ac4-1c1a-4dfd-ab33-87fcc6785204.md) · *ft*
+- [Non-doms in London ask: ‘Should I stay or should I go?’](17b4f62b-4c99-4da5-a16e-2333be67ff58.md) · *ft*
+- [Business schools target a fair start for women in start-ups](a6aa1f7c-8cfe-45f5-851d-0e19059ba848.md) · *technology*
+- [Transcript: The glitch in China’s AI plans](999f079c-5c4c-433e-8c59-424ff7d6d598.md) · *ft*
+- [Index rejects find favour with stock market bargain hunters](d2fe84f9-6121-47e0-91e2-4cc0790ce559.md) · *markets* (equities, lex)
+- [Higher UK taxes will deter risk-takers, warn tech groups](2552baa8-11b3-48ff-a410-edbf7fe8cb50.md) · *ft*
+- [Molecular ‘de-extinction’ sparks the imagination](66740e93-f4bd-4809-b5d9-05925b2456ac.md) · *ft*
+- [Business sounds alarm over Mexico’s constitutional shake-up](b620dfbf-759b-4513-8f36-751844e16626.md) · *ft*
+- [Salt of the Earth — ‘an impassioned call to protect the world’s precious salt marshes’](b9cde042-ec32-4a84-b211-422981fb4139.md) · *ft*
+- [Sony chief bets on original content as part of ‘creation shift’](307f7a2e-a755-4f6e-badc-9bc119f185df.md) · *technology*
+- [Goldman Sachs slashes copper forecast as miners’ profit outlook dims](68b7dc87-754f-4ecb-969a-9ee19b184ffb.md) · *markets*
+- [UK’s venture capitalists brace for tax rises](fbffbaf4-24de-4cb0-93b2-3be671810ae8.md) · *ft*
+- [Britain’s reliance on coal-fired power set to end after 140 years](5164185d-b0d6-40d1-99b4-59f8039111c2.md) · *ft*
+- [The Fed needs to avoid becoming passive aggressive](83311384-b48c-4936-b7a2-584ead821855.md) · *ft*
+- [Could video games help shape elections?](4e4d77f2-bcb8-43d0-8905-b3bd9ad4f176.md) · *technology*
+- [EU urged to overhaul €387bn farm subsidies regime](967f6ed7-5690-408c-a840-8c3ec9a7c92c.md) · *ft*
+- [The designers scaling mountains of waste textiles to see a greener future](0040d915-a167-4c9f-957c-3b1d83ec09b5.md) · *ft*
+- [Paris getaway: Dolce by Wyndham Versailles — fine living in a material world](5584b98c-4896-4a2b-be5c-cd7ea48d3701.md) · *ft*
+- [Recep Tayyip Erdoğan’s rhetoric stokes anti-Israel sentiment in Turkey](7b90a0de-d449-4a62-aa78-07281c527341.md) · *ft*
+- [How national security has transformed economic policy](6068310d-4e01-42df-8b10-ef6952804604.md) · *ft*
+- [Best Of: How Dubai is reshaping the global oil trade](ec06e327-54a2-428b-a16f-7874025b49cb.md) · *ft*
+- [The glitch in China’s AI plans](c56c2f74-868c-4149-9834-cec0e7abab42.md) · *ft*
 - [FTAV’s further reading](f3a69ce7-a698-4259-9ed9-2d8a715ac166.md) · *alphaville*
+- [EU should double budget size and cut farming subsidies, experts say](8f6a520a-1690-43bf-9d9e-a5038d0b131e.md) · *ft*
+- [Transcript: Who ate my lunch (hour)?](8f01aa50-ec38-419c-9034-f2377a52d65b.md) · *ft*
+- [Axes of evil, money-on-their-minds edition](ef9957bc-9cc7-4790-8675-d6d66d5298e7.md) · *alphaville* (martin-wolf)
+- [Star manager Rob Arnott launches ETF to buy up index ‘rejects’](ace4e019-7542-47f4-b903-6d5030ac30f7.md) · *markets*
+- [Keir Starmer’s test is whether UK will make genuine progress after Budget pain](1634b331-e109-4970-ad57-67d327b8444a.md) · *ft*
+- [Volkswagen warns staff it has ‘a year, maybe two’ to adapt to lower demand](287a8d64-a5be-4960-86fc-636176b25d9a.md) · *ft*
 - [US manufacturing is not a recession red flag](a9b94e2d-b40b-4a65-af4c-f228f5dfa2fb.md) · *unhedged*
 - [Global stocks slide as fears mount over US growth](0a0bcaaa-0f93-4243-b310-a2b56eec6efa.md) · *equities*
+- [Starwood and Segro agree deals as commercial property heats up](c7403ef6-e92d-4a84-ad4b-be91b7d1e6b7.md) · *ft*
+- [Recipe: The seventies called, and stuffed tomatoes are back](f2b2d024-4315-4cc8-9a10-1a245342f310.md) · *ft*
 - [Roll with it: Ticketmaster’s dynamic pricing is here to stay](ecff7cf9-c6f2-4fb5-a385-087aec08d2c5.md) · *lex*
+- [Chapel Down profits plunge as chief announces departure](a9eb20c5-07dd-4d5a-adaf-2d2e1e4bc84a.md) · *ft*
+- [Does ESG investing count as free speech?](62532834-3924-4125-8ae9-44e2e8405177.md) · *markets*
+- [Investor doubts about Wegovy copycats weigh on health startups](1b9aee6e-6534-4162-8e08-59e38bafe50d.md) · *ft*
+- [The Story of a Heart — Rachel Clarke’s heart-wrenching tale of life after death](599798e6-2d48-4c51-9ca9-f1622b678fe8.md) · *ft*
 - [Greek banks’ comeback could be capped by a legacy of their crisis](a015d542-d62b-4bc9-85a0-f4771d92615e.md) · *equities*
 - [Taylor Swift and/or Scottish hoteliers vs the people](6bc584b4-a781-4cc1-b364-a3833fc8747e.md) · *alphaville*
+- [Volvo Cars ditches pledge to sell only electric cars by 2030](7d4d392c-e676-4eb8-84a6-1665b44d0ec8.md) · *ft*
 - [UK property deals show the market plight of smaller operators](f3d35fe6-6ad5-43b6-a213-d92722fad8b8.md) · *lex*
+- [Dublin Airport chief says ‘outdated’ passenger cap puts 1,000 aviation jobs at risk](3efadf97-400d-4f69-9480-18f912455bbc.md) · *ft*
+- [G, Royal Court Upstairs theatre review — supernatural chiller tackles race and teenage life](bfd4d4c7-e802-45cc-bbe5-9f0011993448.md) · *ft*
+- [Bank of Canada signals further cuts as interest rates fall to 4.25%](e120fa06-87dc-4a90-a769-cca2e56c06a6.md) · *ft*
+- [‘British Isa’ plan scrapped by government](64cd3caf-c36a-4e51-8e19-d430f3324d77.md) · *ft*
+- [‘Incompetence, dishonesty and greed’: Key findings of Grenfell report](2ac45a44-661d-4e3b-829f-c91a4957066e.md) · *ft*
+- [Priti Patel knocked out of Tory leadership contest as Robert Jenrick tops first poll](1152bdff-1446-41ac-95ba-6b58b707a1cb.md) · *ft*
+- [AI breakthrough raises hopes for better cancer diagnosis](0a8f2c61-77f4-43ce-87d2-a7b421bbda85.md) · *technology*
 - [Disney’s latest pay TV bust-up comes at desperate moment](6fd55639-0228-45b0-8882-5ba5fa599f65.md) · *lex*
+- [EU still not ‘fully prepared’ for next health crisis, warns audit body](ca61f33c-8bf8-40d3-90e4-d417b04e224d.md) · *ft*
+- [Netanyahu’s defiance leaves Israel-Hamas deal out of reach](9d4a6fa4-6ab7-4686-a35b-a75fb7719785.md) · *ft*
+- [US Steel warns Pennsylvania jobs ‘at risk’ if Nippon Steel takeover fails](ddb98031-3abf-4703-a188-3149d1555e44.md) · *ft*
+- [OpenAI co-founder Ilya Sutskever’s ‘safe’ AI start-up raises $1bn](2988c7a3-0e70-4c5d-a3f3-665c2d0c37d3.md) · *technology*
+- [US job openings fall to lowest level since 2021](34a62dca-a886-4589-9dd3-11e8a640feb0.md) · *ft*
 - [The Bank of England could cut rates much faster than expected](f7904718-7ef4-415c-a6fc-3686441de3ce.md) · *alphaville*
+- [Ayom: SaLiVa album review — rich songs about spirituality, freedom and courage](5d7ac6df-442b-41e4-8b73-52d447176ccd.md) · *ft*
+- [Why you should journal about your work life](c8ef6d82-1118-47d5-a472-d133eafff284.md) · *ft*
+- [Pack a hat, get into position . . . and go! How to make the most of the FTWeekend Festival](5e9c4379-1ef1-494a-b2b1-1a511f50c70f.md) · *ft*
+- [U-turn on fraud refunds prompts UK payment companies to call for more changes](5a09cf24-2ef2-48ba-9c85-f4c1c2e8598f.md) · *markets*
+- [The Zelensky Story, BBC review — from actor to Ukraine’s war-tested leader](42f9f1ac-1d9c-45db-96cc-42e75c309979.md) · *ft*
+- [Slow Horses season 4 review — Hugo Weaving joins Apple’s slick spy series as a cult leader](940946df-af60-4bf2-bb4a-214388a25b59.md) · *ft*
+- [Oasis blames promoters for ticket fiasco after announcing new dates](e7bfda5d-df36-4bcd-bff1-dd7602960588.md) · *ft*
+- [David Cameron decided not to suspend arms exports to Israel despite advice on humanitarian breaches](45589e78-cccb-4947-a64b-bb2f15d479c6.md) · *ft*
+- [Joe Biden set to block Nippon Steel’s takeover of US Steel](b8427273-7ee7-48de-af1e-3a972e5a0fcf.md) · *ft*
 - [The victims of Grenfell still need justice](eab4e3ad-cb63-4516-bae7-9053900617b5.md) · *ft-view*
+- [Insurance groups urge state support for ‘uninsurable’ cyber risks](c2769c6d-8bec-4167-af5c-53c6cf139851.md) · *technology*
+- [Kamala Harris proposes 28% top capital gains tax rate in softening of Joe Biden’s plan](aa2d4f90-7213-4423-8844-c1cde42e5fce.md) · *ft*
+- [FirstFT: Joe Biden set to block Nippon Steel takeover](da8ef3c4-64ca-4f93-b80e-1b9c196af6c4.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](0191ff75-939b-4a90-b1c2-996f16ac607d.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](1a17a5f7-af46-42d5-9acb-73f62812a633.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](1ee6ac87-a44a-4c63-b2eb-400ba70b1a41.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](304185d5-b03b-42db-9fce-c8178d25bfe5.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](37a823a7-5d36-414c-a018-a1f52798f34f.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](3c6cc44e-35ad-4488-9912-ab794d161912.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](3d54b55a-bc02-4b43-84f7-6fb61494e8d6.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](5638bdf4-50fe-4b0b-b795-fa2228fcddc0.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](667de068-10fa-419d-9023-6b31e74f6132.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](6b53c01c-b97b-4d56-9059-0e5352ba221f.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](6c2bfbce-d705-4b4e-b328-9cd286c2aa77.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](86862412-282d-4c5e-b3b3-33e5a2db41b4.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](89f77322-182f-4576-aee0-0037fb08fa10.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](989c9970-694a-4537-a810-c45ac2ec3104.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](a21db6a3-df3d-47c1-8b9d-1c7d61eb69c7.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](a3c984b8-b8c8-4097-9d79-5990278621ab.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](b152e81d-41ed-4ec0-bee8-141b3e8c311c.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](c7f71221-29c6-426b-9ced-34bb965b7693.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](ca233b6c-45f9-4b17-8f28-c758c523578b.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](ce9380de-0c23-4ee9-9e56-ce58b69c2631.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](db54f5e3-3586-48a9-b523-ce26b434a8a6.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](e435034d-f422-4e5d-b19c-74f957dcb96c.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](e7d89767-1818-43b2-b6be-451adbe1f170.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](ec3d06b2-d2e3-4030-8a02-35a045376d01.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](f6da8535-1bf7-4a25-b792-fd7e91345d16.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](f9ec298e-bf7d-4fbf-ba80-8dab006fad90.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](fd3f2a9f-840a-4552-b471-fff8c88072f2.md) · *ft*
+- [FT Crossword: Number 17,834](7f7a538b-128e-4aa7-bce8-7d9a78917c31.md) · *ft*
+- [Why are suspensions rocketing in English schools?](1bdd5c59-2972-449b-8268-a46bad2e396c.md) · *ft*
+- [Marketers threaten to cut spending on Elon Musk’s X in record numbers](cf023e18-a6c7-4d78-bcb5-f295b5bcb928.md) · *technology*
+- [Republican Liz Cheney endorses Kamala Harris for president](31f85be7-9264-4056-a469-03daae6feaab.md) · *ft*

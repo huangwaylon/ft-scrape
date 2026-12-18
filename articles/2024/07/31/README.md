@@ -1,112 +1,186 @@
 # 2024-07-31
 
-108 articles · [July 2024](../README.md)
+182 articles · [July 2024](../README.md)
 
 - [China’s factory activity falls for third straight month](b8c94ed9-1ae8-4dfd-84bf-d3551d6a4dd6.md) · *ft*
 - [Rio Tinto chief warns over ‘big risk’ of large acquisition](093c4c1b-3f6d-457e-b29d-777008d84d2c.md) · *markets*
 - [Transcript: You messed up at work. What now?](65f73bfb-1cd0-4d3b-8289-03a61e0e0ad7.md) · *ft*
+- [Letter: Microsoft vs Apple Mac: the CrowdStrike effect](c0c47ddd-46d9-47cd-9bb9-8879f83800cc.md) · *ft*
 - [Letter: A Korean’s observations about the war in Ukraine](493733fb-ab5f-40de-9d75-216042f3233c.md) · *ft*
 - [New Dances of the League of David review — Schumann gets a contemporary twist](62ee7813-f6fa-470d-8906-17b281de38cd.md) · *ft*
 - [Investors beef up bets on BoE interest rate cut](fa48f28a-b0de-4627-a76e-9fd9ad985f68.md) · *ft*
 - [Active ETF launches in Europe are sign of BlackRock’s new focus](ecc735f0-ebad-43fd-bfd2-7ef750105e28.md) · *equities*
 - [Top BlackRock executive benefits from unusual ‘points-style’ bonus pay](69921e03-3b86-405d-8ea7-c6da9bc0644f.md) · *markets*
 - [Should I make my husband an employee?](c33b12f1-4a32-4743-b70a-ca584b51e658.md) · *ft*
+- [Brand loyalty ain’t what it used to be](02b19f3e-85dd-47d8-8d71-b57ce33e63a8.md) · *ft*
 - [Pakistan’s banks enjoy soaring profits on interest from mounting government debt](6d28145a-9ead-47c2-aa2a-e32936e8814e.md) · *ft*
 - [London loses its historic grip on global mining sector listings](1fb624db-8804-4ebf-a4e9-37569a435859.md) · *equities*
+- [Labour’s hospital building review risks patient safety, say NHS bosses](9c72a1c7-3a81-4a0b-9bca-4d24c0f1646a.md) · *ft*
 - [Corporate Turkey’s patience in economic reboot wanes](6f8bef63-8170-4a1a-83b2-5a493d5a6f51.md) · *ft*
+- [France’s political impasse threatens a decade of solid economic progress](af2eee2b-9662-4cdf-a9da-771ab77f50ab.md) · *ft*
+- [Catholic group Opus Dei accused of recruiting children](4e9aa330-44c3-4b9b-b5af-32990b80458b.md) · *ft*
+- [Letter: Other regions must study Latin America’s progress on hunger](cc74bf46-f678-435e-bedf-cc619594f94b.md) · *ft*
 - [How shell decor ditched the naff tag](2f4aa9e2-8323-4122-842a-f34e5faf8327.md) · *ft*
 - [A tale of two Tyrols](758e8d33-ef53-47c5-a47d-8ac2df9d7993.md) · *ft*
 - [Fantasmas TV review — Julio Torres’s vision is weird and occasionally wonderful](89cf510b-6834-40d8-87ca-23973b0ec624.md) · *ft*
 - [What Opec’s next big goal should be](6d07d7dc-d4a1-4790-b759-6fd9869aab75.md) · *markets*
 - [Transcript: Miami — a rare bright spot in US office real estate](77c28630-486d-4fc8-b297-3b289524a5b2.md) · *ft*
+- [It pays to be a lazy investor — but for how long?](59398b55-5257-4664-b45c-782b023bb6d0.md) · *markets*
 - [Marriage in a state — women’s stories of divorce](9540ad95-3a68-48ed-b114-b7ab108053a4.md) · *ft*
 - [Why $1tn towards social impact is not enough](d57bce4d-a4a8-447f-96c2-cb822bc9702a.md) · *ft*
+- [EU corruption probe targets Chinese LNG project in Cyprus](7e781ac3-5b3d-4b32-8e5d-17cf60c997fd.md) · *ft*
 - [Why investors fell out of love with Ocado](6b25c4b2-b881-455c-9d78-7699cdc2e3a8.md) · *ft*
+- [The most British punishment returns: the ‘cold shoulder’](b2dd0df2-7790-4403-8260-2103d0f63068.md) · *ft*
 - [Impact investing 2024: interactive listing](b4efbdfd-dfe7-439d-96c5-2ff9ad086035.md) · *ft*
 - [Why executive pay is skyrocketing](d6d16ea1-b5cd-48e0-9377-00a0dee61c0b.md) · *ft*
 - [Miami: a rare bright spot in US office real estate](8a329f9b-f209-4f96-92ea-bd6cba6d942f.md) · *ft*
+- [Iran vows revenge as it accuses Israel of killing of Hamas political leader](4a2e6014-7a53-4138-a04b-1aa0451114b0.md) · *ft*
 - [Bank of Japan raises interest rates to 0.25%](599790b6-abf1-4ca5-a1d9-40ccb352c9e2.md) · *markets*
 - [Outgoing HSBC chief Noel Quinn has ‘no regrets’ as profits rise](a1fa0b4d-52c4-45a5-b6df-246f4beac9c9.md) · *ft*
 - [Labour’s black holes and revelations](a5b19aae-10d4-4ad3-ad3d-4cb5685c621c.md) · *alphaville*
 - [FTAV’s further reading](75454e06-f76c-44b6-9f6a-85dafe081ce8.md) · *alphaville*
 - [Big Tech’s big investments](95065b2b-901d-4f77-aab1-6e489e04d1a3.md) · *unhedged*
 - [Transcript: Why executive pay is skyrocketing](fc588f94-8871-4455-9735-22a7c62dd2e9.md) · *ft*
+- [Hawkish Bank of Japan raises interest rates to 0.25% and promises more to come](1ae242df-f494-4da4-9828-e7ff0316abd5.md) · *ft*
 - [GSK raises outlook despite warning on vaccine sales](99172f0e-06de-4366-a3b9-9088b6a3851a.md) · *ft*
+- [Job, Hayes Theatre review — social-media meltdown turns into therapy drama](e7032c6a-fae6-426e-b942-e333d5ab2c4e.md) · *ft*
 - [Labour’s public sector pay deals were a no-brainer but come with risks](679921ef-5136-4987-a1ab-48eb04804a58.md) · *ft*
+- [Eurozone inflation edges up to 2.6% in July](97418888-cea9-44ce-bfee-1761ccc38e4d.md) · *ft*
 - [Microsoft’s AI spending plans should stack up](1a0da261-8e64-4308-b8d4-844dfb82ff06.md) · *lex*
+- [BoJ provides more fuel for Japan’s dramatic bank rally](3d7c9083-4798-4f47-bd7c-61035d143f80.md) · *lex*
 - [The risk of all-out Middle East war is rising sharply](2242be45-a442-4ea1-869b-58af382c797f.md) · *ft*
+- [Paris Olympic triathletes swim in Seine after bacteria levels subside](f0d01e03-c5fb-4497-8857-006565dc0cd6.md) · *ft*
+- [Phoenix and Schroders team up for private markets venture](bc60e364-5528-4ccb-be4f-93af0773a008.md) · *markets*
+- [Recipe: The smacked cucumber salad chefs are obsessed with](c1a9cba8-7217-4e24-bf8d-3c47f5287b79.md) · *ft*
+- [How to spend it in August](fc64031e-0221-4a52-9f69-c8e80a81b3c9.md) · *ft*
 - [Higher Eurozone inflation in July raises bar for September cut](c40580d8-08dd-4905-bd4a-c086ab50413d.md) · *ft*
 - [Tristan und Isolde, Glyndebourne review — intoxicating vortex of passion](aa5e7b72-8fdb-4b41-82f5-61abd53ce34d.md) · *ft*
 - [Central clearing might not solve US Treasury snafus](57a1184d-de96-4bb5-be62-e39147be1297.md) · *alphaville*
 - [Huw Edwards pleads guilty to accessing indecent images of children](bd9fa2ba-3fe7-49c5-bc72-d81f5f993c27.md) · *ft*
+- [Russia unleashes massive drone attack on Kyiv](dbc720b8-5c64-45ae-b6e6-1a8fadcb1a7f.md) · *ft*
+- [Rachel Reeves and the limits of clever politics](3ff7d561-a974-4884-beb2-51fec3bc2c2b.md) · *ft*
+- [Spanish business school to start awarding US degrees](00f5cc11-5585-4219-9b63-ae68b05522cd.md) · *ft*
 - [Extreme weather has hit the insurance sector. So why are share prices rising?](46981b20-8f6c-4d1f-9493-033c29e6d8ce.md) · *ft*
 - [Well Beings — James Riley’s look back at the evolution of wellness experiments](31c8277a-24e1-4d96-a3a1-b2f40c703858.md) · *ft*
+- [CBiz to buy Spac-focused Marcum in $2.3bn accounting deal](e8b726c2-06f6-475d-8878-8f7162026a08.md) · *ft*
 - [Entain’s American gambling dream is fading fast](fe9f5405-6fec-4234-b346-197d4fa4d6fc.md) · *lex*
 - [Boeing picks Kelly Ortberg to be chief executive as losses widen](cc37fbf7-45dc-49f1-a565-8aabf1f4fd74.md) · *ft*
+- [US emissions of planet-warming gas far exceed estimates, study finds](58e7a24a-2526-4e83-8a6a-ed8ba1f7229b.md) · *markets*
+- [Trump and the politics of bitcoin](3821ff74-e695-4004-b691-a920ee908996.md) · *markets*
 - [France’s ping pong brothers: how sibling rivalries play out in Olympic sport](f68cb94d-f920-47bb-bd40-a2b7f66f4631.md) · *ft*
+- [Ares raises record $34bn private credit fund](894bab54-2df2-4012-9666-2a392d798ff9.md) · *markets*
+- [UK inheritance tax liabilities climb to record levels](ac65b2db-1a0a-4c89-bcb6-c6df8c233bbb.md) · *ft*
+- [Google upgrades search in drive to tackle deepfake porn](a2b4896b-c48c-4b00-ab1a-e8cd7f98b299.md) · *technology*
 - [Bill Ackman’s backers will be stung by his fundraising flop](0899b007-6f06-4e87-9bf4-00bb6eb49884.md) · *lex*
 - [Delta says CrowdStrike IT outage will cost airline $500mn](dba1cb7a-46b1-4f94-b596-432e7d899f8d.md) · *technology*
 - [Is gig worker pay transparency really too much to hope for?](55659b15-d7d6-4dd7-984e-c8a0daf76df7.md) · *alphaville* (technology)
 - [The North Korean refugees forced to study the Bible](69b6337b-d85f-4549-88e3-83ff66d34de6.md) · *ft*
+- [Nvidia and chip shares soar as Microsoft increases AI spending](bad6ca0b-82fb-4ddb-b6b8-bd09dacd47ae.md) · *technology*
 - [Germany blames China for ‘serious’ cyber attack](6be7fcb7-0763-4021-a715-410e306d138f.md) · *technology*
+- [Death of England, Soho Place theatre review — tough monologues test the state of the nation](2d8d8d22-3f3b-4f4c-ac6a-c5dc28995869.md) · *ft*
+- [Iladi by Linda Sikhakhane album review — Coltrane’s spirit haunts South African jazz ceremony](d4d7ba25-0311-42dc-b2e2-ff6f8ba78f96.md) · *ft*
 - [Tehran killing poses severe test for Iran’s new reformist president](5a087be6-56fe-4bf1-832f-fe5298d93b38.md) · *ft*
+- [No More Water by Meshell Ndegeocello album review — a powerful hymn of praise to James Baldwin](d9df194a-aaf0-45fb-98da-90bb23351168.md) · *ft*
+- [The latest takeover bid for Paramount is a little unusual](48d9db6c-b48a-42f0-a6d6-d8ca37a396c9.md) · *alphaville* (markets)
+- [Las Azules TV review — Mexico’s first female police unit battles the bad guys](20662828-e997-45be-a5a1-1ad689cb3cd3.md) · *ft*
 - [Venezuela’s repressive election](c0442e28-1aa0-4d31-be0a-0e5302ab64ae.md) · *ft-view*
 - [Pixey: Million Dollar Baby album review — self-taught singer-songwriter finds her own voice](a77742bf-662c-44a6-99a8-b982d1a699e5.md) · *ft*
+- [Understanding China’s pragmatic AI plan](e76d54e6-607f-4511-a2dc-db030feea0b9.md) · *technology*
 - [How to deal with uncertainty](bba785ef-ffcf-4278-84b6-10086d2802a4.md) · *martin-wolf*
 - [Seth Klarman’s weird Pershing flirtation](557382c9-37b1-4c3f-907c-a2a8b7f19cbf.md) · *alphaville*
 - [Assassinated: the arch-enemies of Israel killed in twin strikes](e39a6693-f381-414e-9b7c-00c50484584b.md) · *ft*
+- [Corridors of Power TV review — what happens when US foreign policy fails](f0e7ac7b-002f-43d7-8605-0b4742253e76.md) · *ft*
 - [Mass-market brands suffer as consumer strength declines](919b80bc-93c4-4e20-915f-18317069f749.md) · *ft*
+- [Thames Water breaches licence conditions with fresh rating downgrade](16640b07-688d-4dff-a870-cb476be470f4.md) · *ft*
 - [Indian IT outsourcer Infosys hit with $4bn tax demand](515a716c-96dc-4a3a-a28f-1a8bf7829c53.md) · *technology*
+- [Federal Reserve says first cut to US interest rates could come in September](d7556373-d423-4160-b864-3d7297fe6ae6.md) · *ft*
 - [Powell says September rate cut ‘on the table’ after Fed notes ‘some further progress’ on inflation](6b420d22-9ba4-4646-8701-95b26a6481fd.md) · *ft*
 - [Bill Ackman abruptly withdraws IPO of Pershing Square US fund](649196a3-ba26-4838-b0ee-c298e64fde0e.md) · *markets*
 - [The IPO window is open! (For some)](cec787b9-3621-4091-8b1b-2469fce27fd4.md) · *alphaville*
 - [Venezuela’s Nicolás Maduro asks government-controlled court to review vote tally](8a33bcfd-eda5-4ece-8101-aeee3ce70541.md) · *ft*
 - [High cholesterol critical factor in development of dementia, study finds](20422086-56cb-4b53-ad36-dbc4797dbf59.md) · *ft*
 - [Meta’s shares soar after revenue growth reassures investors on AI plan](edbe2580-0b64-4339-9be2-4b4fee46211b.md) · *markets* (equities, technology)
+- [Kamala Harris gains endorsement of car workers as union support builds](92d5a31e-145b-433f-9b81-6f5f5634c995.md) · *ft*
 - [EU and US race to prevent Mideast war after Israeli assassinations](5c01ccb9-968f-44a3-8b79-c6b5acc1c679.md) · *ft*
+- [Donald Trump questions Kamala Harris’s racial identity at Black journalist conference](9fe65162-395a-4c45-b5d4-6d1853acdb8e.md) · *ft*
 - [FirstFT: Alleged 9/11 plotter reaches plea deal at Guantánamo](a5909ff1-030b-41e9-abba-c68a037415eb.md) · *ft*
 - [French swimmer Léon Marchand cruises to two Olympic gold medals](75ee6da5-87bf-4b9d-967e-86a3438b5a0f.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](05229e7e-d870-4301-aabb-7c6a0237a609.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](065e05c3-cb10-4e9a-ba31-ad07baecfcd6.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](0cf34125-c974-49a3-8af4-b669a48625c2.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](161e8873-bc20-4bdc-92d5-97b171ac9286.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](1651c4f8-6454-4afe-9df9-ea1019874a89.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](16c3700d-3dc9-4c2e-97cd-4e5f29d1f52d.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](18ae2dad-c68f-4ac7-98e1-63a318219071.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](192d610e-1240-4281-b670-64a577323d89.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](1a1afc09-fe25-4940-a2e4-b7f2a508b38d.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](1bb34f87-5b32-463a-b454-16338bd36ac7.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](21cce994-1b60-46ad-92e3-40b9e8cf77e0.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](273fbabf-a9c3-4618-a5a3-e4b3ad965d01.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](284d4628-b56d-4538-9b7f-556a6d4b9fa5.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](2a9f7fae-9aaa-49ad-b071-2faa2189aecb.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](2afa03e1-9dbb-400a-a036-5caf58b3bd70.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](2b2eba32-4139-4322-82e7-50ba737d1eaa.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](2f7d8571-ab9c-4527-8659-2a6fe9db7ec9.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](3104f11f-94f2-40e2-a97d-dafa661c6a64.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](3109119a-994c-422a-a904-f3da8c0d0a82.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](33c44913-0b55-4b1e-86e7-e9acc65d7082.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](344425ef-3ac3-43ac-811b-e0541f20be67.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](351dc4f1-30d8-4110-844b-49a52c666a04.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](3732c5a7-128d-4689-91c7-c3a245e26fe6.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](387a1684-8f18-4622-b16f-83bb5f8472a4.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](3ba84f24-c6ef-4d8f-a252-adfd997ec764.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](3cb4a7f2-c3b9-4101-b052-51670ddeb2d7.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](3cb64d79-0920-4f23-936c-74497bdf34e6.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](54011822-20f2-4e73-acdd-767ffbb50993.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](5d80f68d-878f-45c6-b0bc-9820a3560a3e.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](5e947509-455a-48fa-ae84-3e78bdefc87c.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](65719eb5-95b2-4618-9f7a-9895b662e6e0.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](689748cd-245e-4815-810a-444d6bddebc1.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](758856ac-e25a-4bf5-8dad-92cd85c2766b.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](7632a4a4-96f4-4e6b-ab7a-36016f013143.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](795b8912-c1d6-4241-a728-48588317c550.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](7e537891-0a85-4218-ba04-121809404fec.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](7ef4f34a-d891-4d3a-93ca-346ad13d78b1.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](7fc44067-1625-44a0-a6a1-cf66315bfabd.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](83b28155-0422-4cb5-9898-5fd0db056057.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](8ff0dfcd-7c91-4390-a6b2-b6c17d32d7db.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](904055f8-b100-47f0-91a7-bf3ba4ec3f22.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](927c94bc-7628-4269-8e1d-1b164c646bed.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](936852f3-6a8b-4ddb-a95d-4aa6c8b7d45f.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](94d99d8b-df6b-4943-b986-8eefd8b463a8.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](9a45da0b-5d70-4b8e-a146-45db6c37dfe4.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](a1ce6455-4f65-4550-8a74-cd69ddb303e8.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](a3848efe-fdda-4baf-a5f0-cce8c1145fc5.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](a3db9f6b-2f0d-477f-9fb1-4c48a046b5d9.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](a9e7916b-9689-4656-82a4-4e4bae5ee2f0.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](ac9d1ee7-346b-4dcb-9474-c267fea23fca.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](ad846bbd-9eab-4113-a0a6-0507f4fc2b2b.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](b0660753-63a4-4b5b-bbb2-3615656dcb77.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](b3b436bf-703e-4aed-a277-35e264f2a15b.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](b8667f19-f366-4394-8974-6f17fb7b1984.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](b8e4a774-98e6-404d-900c-6305d4dc61ba.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](c65c71f4-7336-432e-86b8-54491e7da9d1.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](c9a87461-bb3e-4582-b0ea-88ee7b525ea4.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](ca818f0d-6c08-4cb9-887f-d07662c963e8.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](cde5ca86-0b71-4959-86a2-75d5b29ca693.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](d671cd40-8b10-47c5-afe2-056346001319.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](dc700510-7154-4a77-9c4d-6e9fc189aa6e.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](df0d1d76-c5e3-46d7-9cd0-2bfc65ca7631.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](e26b40a1-85d4-4884-b7ed-c7611074f703.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](e28bfbd7-504f-4a10-8072-7641b5595aa4.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](e788893a-fa88-4f7d-9389-c291aca110c6.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](e7ce0fbf-97e6-4854-8195-cf59ec69ec9a.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](e95a6126-8926-470d-a928-ebe6f8ae3877.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](e9aefd0e-f563-42fe-aede-6413c2b58ea9.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](ea4c7b1e-0cf5-4f28-93d2-9d3de8b4800f.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](ec90a1b0-282c-421d-846c-68ff57198745.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](f4980c2f-6166-41fa-8f15-d3423974175c.md) · *ft*
+- [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](f761992f-9002-458f-bf43-1a6faed1b001.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](f7e16e0e-0be5-4c2d-9aab-1f8795f880bc.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](f8cb44a3-c261-4c8f-9fdb-239bacf4c855.md) · *ft*
 - [News updates from August 1: Apple sales rise with services boost; BoE cuts rates for first time since 2020](f95c315a-b6f9-442f-884e-e240505724af.md) · *ft*
 - [FT Crossword: Number 17,803](4b818be5-7ebd-4464-8d4c-a3c2059cda12.md) · *ft*
+- [Alleged 9/11 mastermind Khaled Sheikh Mohammed reaches US plea deal](08ef7477-0ada-46e8-baaf-3ef037f5cb28.md) · *ft*
 - [Founder of SoftBank-backed app IRL accused of fraud by SEC](896c7310-1d45-400a-95e5-3c26e35dbadb.md) · *technology*
 - [Paris Olympic triathlon delayed after river Seine E. coli alert](9423fd48-9a02-439f-887d-194f8fb1454d.md) · *ft*

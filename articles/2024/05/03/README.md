@@ -1,6 +1,6 @@
 # 2024-05-03
 
-146 articles · [May 2024](../README.md)
+147 articles · [May 2024](../README.md)
 
 - [GIP and CPP near $5bn deal for utility group Allete](f5bcc266-8ee4-4b21-842c-6cc0d2c678e0.md) · *ft*
 - [Swimmers warned not to swim in UK rivers due to sewage discharges](0366ab00-aa5d-4faa-9df2-5197ac5c4af4.md) · *ft*
@@ -74,6 +74,7 @@
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](43b3f83f-1bea-43e5-be45-35e6399541fb.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](5145dabd-780f-4d1a-9109-01cf69391c4d.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](5c122044-9281-4aa7-a27c-ea9f936be205.md) · *ft*
+- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](7179c556-28aa-4931-8a42-317e691086ec.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](971cd4cf-d169-4758-a748-fffb873139ee.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](c0ee9fa7-3aef-48b2-af3d-f4f2620e9cb4.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](c7af4df0-4928-4655-a43d-9312fa5859a9.md) · *ft*

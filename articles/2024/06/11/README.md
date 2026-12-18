@@ -1,6 +1,6 @@
 # 2024-06-11
 
-202 articles · [June 2024](../README.md)
+213 articles · [June 2024](../README.md)
 
 - [Far right make big gains in European elections](676de070-f397-4a47-a433-601df124aee6.md) · *ft*
 - [The Indonesian tycoon and political fixer at heart of Prabowo presidency](6e3070e5-62bb-4e45-b170-d85d97065aad.md) · *ft*
@@ -21,12 +21,15 @@
 - [Female leaders face built-in career blocks from the start](0caa9038-9750-4e87-b845-48b0f3ee8502.md) · *ft*
 - [The US budget is like an aggressive leveraged finance deal](31c4e593-070c-4448-a68b-9dff44686356.md) · *ft*
 - [US equities account for half of hefty global ETF flows in May](bbfb909f-5209-4cb2-9bbc-3db58f5bc2cf.md) · *markets* (equities)
+- [Night Flyer — Harriet Tubman and her place in Black American history](a31a5f80-c5e0-4536-a499-e9d00a2ed973.md) · *ft*
 - [US Fed will cut interest rates just once this year, say economists](644336f8-4b89-4c2f-8cc2-e1efead03824.md) · *ft*
 - [Frontier emerging markets lure investors back with high yields](47cd6c6e-e9aa-41af-abc3-5a7dd44d0be2.md) · *markets*
+- [Group behind Abba Voyage holds talks to resurrect digital Elvis Presley](e0baad98-544b-4d13-8c73-d7d128ff4497.md) · *ft*
 - [Data leak at SoftBank joint venture sparks blame game between Japan and South Korea](b4f31495-d391-4265-bc2a-3129cccbf96f.md) · *technology*
 - [Private equity groups poised to own one in three top US accounting firms](965e49a3-3ea7-46f2-9b74-e822788dcf72.md) · *markets*
 - [Right to Buy scheme must be scrapped to ease UK social housing crisis, says JLL](e2381716-4c7a-4d64-9beb-31dd8b5c5255.md) · *ft*
 - [Three female founders’ plans for addressing water challenges](2e9e6a02-fd5a-49f7-9725-4b6dec745024.md) · *ft*
+- [70 years after Brown, integrating US schools remains a challenge](dc6a56b5-ac2f-4150-b06b-9f952770a910.md) · *ft*
 - [Whistl boss warns Daniel Křetínský of its £600mn Royal Mail legal claim](11bf8c04-79c5-4c43-bb75-dc3505d36f65.md) · *ft*
 - [All the cool kids are playing golf. Are you up to par?](be5b31e6-f74b-40fe-962d-ca62320c9ecc.md) · *ft*
 - [Truss legacy weighs on Tory economic standing, poll shows](8c1a50e2-3aec-4544-b724-7e90040e764c.md) · *ft*
@@ -77,22 +80,27 @@
 - [UK election latest: Conservative manifesto launch, as it happened](7af1d80a-8aa5-4eb2-8f0d-cd461ce8ee40.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](7e234780-d397-482b-b83b-bef6d754018e.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](86a3c9cc-499e-4cdf-b2a9-952f26fb4af4.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](876b9657-95ba-4efb-b4e0-67bf8bf765db.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](8cf19413-2eac-4b96-a5ff-e2a3df4ec76f.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](8fb3ab25-e814-4222-a467-0d390cb66fc0.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](9918c994-ce8d-4c30-8db9-29260a16bb47.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](9f7399a2-1d0b-4eac-9929-a1a0e8946983.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](a00af5b0-4041-46a6-a3fb-ab51844bb3a1.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](a149874b-bee8-42bc-a921-d21e84e49158.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](a47803e0-d3e4-48a1-a28e-11dcc3e0818d.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](b1e93119-c64c-48d8-b618-c0083fd53906.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](b4b13ec5-1be4-476c-b989-21db0b5bba8a.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](b6366467-28b9-4ee4-8b72-f850200a2663.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](b7b8e467-dbeb-44d4-94fd-44ef98f67b59.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](c475b9b5-18c3-4d45-b4c7-d949b018f5da.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](c9dad6ac-bdf3-41ab-b493-9a09eef74dea.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](cbcc9996-28b1-4a61-b091-3889f2a7774e.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](cfc0f42e-f9ef-4073-887a-3d31d9cc208d.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](ded16205-100a-4095-9b6f-9d1cbb5dc397.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](e05a9f75-e6af-4d0f-a941-39ee67b987fe.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](e4c4716d-f71f-4edd-a2f5-5716e3e4c957.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](eafc9558-ee99-4741-a78a-0c6d5733e512.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](ec243530-9592-412b-b0ee-4befe01db3d9.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](fb6d6343-8179-481c-897b-45610ed2f03b.md) · *ft*
 - [Encouraging early wage signs, but likely not enough for BoE to cut in June](82d5e099-9ee5-48d3-9760-59412bb91c7a.md) · *ft*
 - [Raspberry Pi shares jump more than a third on first day of trading](6419f805-01e8-4900-9da7-7e4fc8504a81.md) · *markets* (technology)
@@ -127,6 +135,7 @@
 - [Harland & Wolff in pay talks with unions after workers vote to strike](309dfaa4-50f3-41ec-97ca-82c4c5a70cd6.md) · *ft*
 - [Israeli cabinet discusses punitive measures against UN agencies](83ae19f1-bcc0-41b2-90b7-0a07e166a485.md) · *ft*
 - [Oil’s exploration comeback means drillers could hit cash](bf0e83ca-fff4-4440-bfb5-786542d26274.md) · *markets* (lex)
+- [Sunak’s £17bn tax cut vow based on questionable plans, analysts warn](be04df76-6526-4a24-8584-1042a2b0f0ba.md) · *ft*
 - [Russian navy visits Cuba as cold war allies draw closer](f9462d16-aa19-40ce-9db0-531268f00f1c.md) · *ft*
 - [Ex-NatWest boss Alison Rose joins UK buyout firm Charterhouse](c3d09620-fa23-43b2-93db-d73144a4b7f2.md) · *ft*
 - [Eva Yerbabuena defies gravity in new flamenco show — review](4e145790-b6c0-4a33-8934-c8dad72941ab.md) · *ft*
@@ -148,12 +157,14 @@
 - [Trade like a bot](7fc07703-f819-41c8-8a9f-952d2d1e90d2.md) · *ft*
 - [Shari Redstone ends talks with Skydance Media over deal to control Paramount](58018a69-d7d3-471b-8c69-8a5b4aa0554b.md) · *ft*
 - [Hamas demands changes to Biden ceasefire plan](84399461-dbf4-4b54-bc77-afe44adcc63c.md) · *ft*
+- [Transcript: Campaign catch-up — the Tories’ ‘kitchen sink’ manifesto](c285848a-3fb0-4d82-ba2e-49ce17b9cbf9.md) · *ft*
 - [Labour vows to boost UK tech sector by easing planning and procurement processes](0393b91a-a53e-4418-83ec-0f5d7f43b515.md) · *technology*
 - [Elon Musk drops lawsuit against OpenAI and Sam Altman](03b9fb65-5f12-41a8-9d8e-e2243b72466d.md) · *technology*
 - [FirstFT: EU to push ahead with tariffs on Chinese EVs despite German opposition](739f8ce4-935c-492e-8e94-df5613111d60.md) · *martin-wolf*
 - [AI and Work: Can I send a chatbot to that meeting?](dcccd60f-1940-4ad0-ba08-a6c1fa1a6891.md) · *ft*
 - [US unveils tougher Russia sanctions for foreign banks](1ba434bb-e579-4819-977b-cff6b6b98ecc.md) · *ft*
 - [Transcript: Trade like a bot](192bb3a4-b2bc-4fa5-a558-d2793f02f280.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](0b3f4d8b-ad67-425f-bfd8-dde9f5577fca.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](0b9d3e7c-43c9-42b7-85f4-7d9c507195b7.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](1398de7a-96df-4775-8a9c-e4be270bc298.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](14a69218-d1d2-4601-bcbd-4f4597820516.md) · *ft*

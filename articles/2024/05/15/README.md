@@ -1,6 +1,6 @@
 # 2024-05-15
 
-169 articles · [May 2024](../README.md)
+173 articles · [May 2024](../README.md)
 
 - [Letter: Biofuels are good, but green hydrogen is better](3f05e3a0-ec81-4af2-820b-dbee7154d091.md) · *ft*
 - [Letter: Not for universities to take moral or political positions](b69a123b-c157-444e-8054-3934fc53d693.md) · *ft*
@@ -110,6 +110,7 @@
 - [Eurostar plans up to 50 new trains and more services to tap ‘huge’ demand](97f7a39b-0536-40e2-bbdd-e1d755418804.md) · *ft*
 - [Google turns to AI to protect users from mobile phone thefts](74c4405a-ecba-4dab-82f4-ca5dc098f281.md) · *technology*
 - [Traders examine interest rate bets after inflation updates](d8674b75-c439-4b0d-a9d1-b86528126263.md) · *ft*
+- [UBS chief Sergio Ermotti criticises Swiss regulators over Credit Suisse](fac7b480-b644-4025-810f-48d72dd5ac4f.md) · *markets*
 - [EU under pressure after US levies tariffs on Chinese goods](31575d29-1945-4a90-8640-04967e1d1b2f.md) · *ft*
 - [US Treasury threatens Austria’s Raiffeisen Bank over Russia unit](96824956-8865-4e6a-91a6-866c6b3fc66c.md) · *ft*
 - [Bank of England should hold regular reviews of monetary policy, says Ben Bernanke](91e6c0ca-8d3e-48cd-90a8-1ea44a836261.md) · *ft*
@@ -124,6 +125,7 @@
 - [Berkshire Hathaway reveals secret minority stake in insurer Chubb](301b608d-b9f2-42bb-9e31-3350339ce4a6.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](08dcf9aa-8302-4623-a452-eb3aa81e1865.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](09db47a3-ff93-45c5-9a62-cdc4956b27a7.md) · *ft*
+- [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](0d89254a-dfb9-4b18-8da6-20c83bf7ea3c.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](10ddc870-7397-43ff-95f1-fc8b0cbaef6c.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](1466449b-ad95-4275-86da-508c73111de4.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](18b3ed58-b59c-42e3-bb5e-0d08167a48e2.md) · *ft*
@@ -163,11 +165,13 @@
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](b9a4227f-a569-40c5-a444-fdf272c8b72f.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](c27ae2c3-6d7b-4872-932c-09b46717ff7f.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](c62db580-9742-43ff-a74c-4e40f5922e35.md) · *ft*
+- [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](cb1eff68-6c25-48c1-a30f-bf6f9e0abf03.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](dd5a2309-4e1a-4133-891b-c8ae6d13fbe8.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](df387ed0-ea18-4a63-981e-8e25679fc01f.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](ede00f4d-fa29-4193-b5b3-3ad594322f18.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](ef478024-cc8d-46ae-9894-e9a9d5c9a094.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](f7daca36-5340-41aa-bed6-8a0b375c3778.md) · *ft*
 - [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](fd6d3e7c-4d3b-4f13-8ce0-a18befefce44.md) · *ft*
+- [News updates from May 16: Putin arrives in Beijing; Walmart lifts its full-year outlook](fed87dab-6d26-4ceb-90c6-f2f551a72133.md) · *ft*
 - [FT Crossword: Number 17,736](4b3b8c25-bd0f-4dbb-b654-51234cdc3709.md) · *ft*
 - [Axing northern leg of HS2 will stunt UK growth, says official adviser](fdf4c68d-d5b0-4bba-9827-a7ce6769f7bf.md) · *ft*

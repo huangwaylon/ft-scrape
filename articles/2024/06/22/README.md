@@ -1,9 +1,10 @@
 # 2024-06-22
 
-42 articles · [June 2024](../README.md)
+44 articles · [June 2024](../README.md)
 
 - [Investors wary on Mexico following peso rout](073fedff-935d-459b-9d77-380f425752f0.md) · *markets*
 - [Swamp Notes: Biden’s climate agenda runs out of steam](f5fb6828-20b2-4ddf-a2ce-df9374d5e91c.md) · *ft*
+- [The artist giving portraits their swagger back](2a9790f6-f0a3-448b-8f97-ddbeb056b832.md) · *ft*
 - [Why billionaires support Trump](73746d40-ea22-40d3-a5aa-3ec6fc897387.md) · *ft*
 - [🎧Podcasts for the weekend](db84cee3-448d-4e8b-aa0c-b63bc32c0cb1.md) · *ft*
 - [How to fail with grace, the ekiden way](0e8bf6bc-d16c-41c1-9490-989a538ae428.md) · *ft*
@@ -34,6 +35,7 @@
 - [Sleepy, sublimely unspoilt Folegandros gets a dramatic new place to stay](7208dfb1-c2f0-4f2f-bf3a-a4b8697a42cc.md) · *ft*
 - [The ‘one’ way for Wall Street banks](d0af56e7-4e7f-49b1-b805-de2e6b8953d4.md) · *ft*
 - [What’s the point of an impossible recipe?](9386e17c-7325-4242-b64d-95544ea7c07d.md) · *ft*
+- [The billionaire fighter pilot gunning for Everton](1da2c542-ddfe-4073-883e-2d6089488bf6.md) · *ft*
 - [US shoppers tighten their belts in a most unlikely place: the grocery store](62a5eeb4-912b-4748-8ba8-88eb68799b4b.md) · *ft*
 - [Climate graphic of the week: US and Mexico face ‘heat emergency’](b4cae3f4-7550-4cb8-b894-a7b2fba20b17.md) · *ft*
 - [The house on the hill overlooking Brunelleschi’s dome](87d3f01f-fbad-4d74-9b9a-8aae2b6828d4.md) · *ft*

@@ -1,15 +1,19 @@
 # 2024-07-16
 
-92 articles · [July 2024](../README.md)
+149 articles · [July 2024](../README.md)
 
+- [With Vance, Trump is doubling down on Maga](eaeb2c10-8495-45fb-94c5-396546c638ba.md) · *ft*
 - [More South Koreans want Seoul to have its own nuclear weapons](0a7b8855-5682-4fbf-be42-156811d4d578.md) · *ft*
 - [Luxury brands roll out 50% discounts as Chinese shoppers rein in spending](d304beae-9a75-432c-b3b6-006a70a64b93.md) · *ft*
 - [Future Olympic glory at risk due to lack of investment, warns Team GB head](376895d7-d42b-4d04-8843-a1793a63424c.md) · *ft*
 - [UK private schools warn of ‘race to the bottom’ over VAT policy](85054665-6ad9-469c-9b2f-12faa01468ae.md) · *ft*
+- [Will a shake-up in land values boost Labour’s housebuilding plans?](aaea24cf-c8c8-4569-b209-8a862d4221ef.md) · *ft*
+- [Cotton prices tumble as Brazil’s exports surge](bd31f189-f7c3-4954-9ee8-b7e1b8a7e0af.md) · *markets*
 - [Trump’s JD Vance strategy](1b51c2a1-9404-4eb4-82eb-847987be47a4.md) · *ft*
 - [Investment Masterclass: The hunt for global growth stocks](c4129421-b647-439f-80cf-4db99adb514f.md) · *ft*
 - [Hot property: five English conversions available to buy now](af885c1a-e64d-4ec9-8903-14e9bd6c978a.md) · *ft*
 - [Bill Ackman tells investors his ‘notoriety’ will boost new fund](13277e79-3f89-4294-aee1-f1c2a40afbfb.md) · *markets*
+- [The prison dilemma: why Labour may find it so hard to solve](f2d80bee-ea69-48f7-9bc8-d9a19b940ca8.md) · *ft*
 - [Southern Water pays chief £183,000 bonus after proposing 73% rise in customer bills](05493499-1875-4538-9fde-8fa8f6f69fa5.md) · *ft*
 - [Transcript: Trump’s JD Vance strategy](12afa832-39f0-4f40-b660-b96348139c41.md) · *ft*
 - [Smurfit Westrock targets share price boost from US listing](0afbd948-5598-40e8-b8d3-f70ddee546f8.md) · *ft*
@@ -17,80 +21,133 @@
 - [Investors should focus less on rates and more on the money flows](c122f9ab-4f38-4163-9278-65e6e3cfac2f.md) · *ft*
 - [London’s Freshfields breaks into New York’s legal elite](078858b9-faf7-4cd5-8220-858ef9bb53da.md) · *ft*
 - [France struggles to revive lost art of political compromise](e99d8f75-98c4-4fda-b779-58b69d2292c7.md) · *ft*
+- [Intel venture arm’s China tech stakes raise alarm in Washington](0217cab2-c9a3-4ffa-993a-39874d6d803f.md) · *technology*
+- [The US itself could be the biggest loser in this election](d7b626f8-0834-41e2-917b-f966bcd9b586.md) · *ft*
 - [The Aesthetes’ pick of the best books, podcasts and music for summer](c8a4fff0-a047-43e5-bca0-e1094a79dd18.md) · *ft*
+- [How ‘magic circle’ firm Freshfields won big in the US](d39ce84c-0389-4e1b-bed5-16f24de243a3.md) · *markets*
+- [EU’s use of incorrect deforestation data ‘risks blocking imports’](ab2aabbc-8978-444b-844b-3d0d70553266.md) · *ft*
 - [Greener getaway: chef Simon Rogan’s ‘A Day at Our Farm’](0f3f48b6-a84d-4261-903c-041c2d6e6c14.md) · *ft*
+- [Europe’s rushed attempt to set the rules for AI](6cc7847a-2fc5-4df0-b113-a435d6426c81.md) · *technology*
 - [Can Amazon save luxury US department stores?](07b78ddf-c6b6-4bc8-b7ba-80a93cf551b8.md) · *lex*
+- [Transcript: Investment Masterclass — The hunt for global growth stocks](e9318105-3317-415f-b8d0-3077fcbade9f.md) · *ft*
 - [Why von der Leyen is banking on parliament choosing her over chaos](b7a5e592-8c17-442e-ad96-dc98d3460cc5.md) · *ft*
 - [It’s time to pull the plug at Thames Water](dc46d2e8-8fe1-4a74-97c7-92633c32138b.md) · *alphaville*
+- [FTAV’s further reading](a9644721-a873-4fc9-bcff-34cfaa9faef7.md) · *alphaville*
+- [Silicon Valley’s tech titans line up to donate to Donald Trump](c1aeef78-590f-4f65-97ff-40f96106254a.md) · *technology*
+- [Turkey unveils corporate tax overhaul](adc63fb8-c085-4d51-946d-01d20899f3fe.md) · *ft*
 - [Ofwat expands sewage probe to all water utilities in England and Wales](bc9f886f-f7b3-4ee5-b2b4-7706360577b3.md) · *ft*
 - [Deutsche Bank flouted international accounting rules, says watchdog](0dec1baf-6a44-4bc0-9293-355e29f5256c.md) · *markets*
 - [Ocado shares surge after profit forecast upgrade](ec66cbab-dc35-4065-9e8b-8bf52f69ca71.md) · *technology*
 - [Thailand’s tourism comeback is doing little for its stock market](3cb61eb4-7fff-44df-a031-234f6b587ab0.md) · *equities*
 - [How Labour plans to make jobcentres work](fcbad652-62d1-4fac-8475-18b91e8e6d7d.md) · *ft*
+- [Yandex founder to build AI business in Europe after Russia exit](4cee9d1b-6a9a-4ca8-8cfd-e387e373075e.md) · *technology*
 - [Dreaming of a daybed?](f7c121ee-ae97-4dcf-985a-e666feb7c56c.md) · *ft*
 - [Vaughan Gething to stand down as first minister of Wales](8b65068e-2b68-465e-b6e3-c3ff97315fea.md) · *ft*
+- [‘The election was stolen’: JD Vance in quotes](90ab5a8a-507b-428e-8ea9-c5cd2c62ef96.md) · *ft*
 - [Hurricane Beryl exposes a fragile grid in America’s energy capital](e984ebee-63ab-484d-b147-654ee95a483f.md) · *ft*
+- [Gareth Southgate resigns as England football manager](347f58dd-595a-44ed-8772-ffacb98c6106.md) · *ft*
 - [Europe fears weakened security ties with US as Donald Trump picks JD Vance](563c5005-c099-445f-b0f1-4077b8612de4.md) · *ft*
 - [’Tis the season to be happy (about US inflation)](680a4d35-7877-461c-ab5e-489e903812ce.md) · *ft*
 - [Bank of America profits fall as it pushes up provision for bad loans](de3e99c4-9b1f-4850-aa54-489cb684ac7f.md) · *ft*
+- [Morgan Stanley’s wealth business stumbles even as profits jump](04cf6dc7-66b0-496b-b206-ad2c9760d4fc.md) · *ft*
 - [The doom loop of modern politics](81614cb1-162e-400e-9d7e-f6ee22e3eafc.md) · *ft*
 - [Oh, Mary!, New York theatre review — Lincoln’s first lady gets a bawdy comic makeover](602740b8-622d-44bf-811e-b569121a70a1.md) · *ft*
 - [IMF warns of ‘bumps’ on road to lower inflation](57760c19-c61b-4590-94c8-baf6a433c7b4.md) · *ft*
 - [JD Vance proves divisive as Donald Trump’s pick for vice-president](6bc64e09-e97e-4e79-b393-c8d0e87ff067.md) · *ft*
+- [Microsoft’s hiring of Inflection AI staff probed by UK regulator](26beb467-9eef-41a1-b7c7-fd6c7babff85.md) · *technology*
 - [Water group founded by China’s richest person demands apology from Hong Kong watchdog](602f7bff-c53a-4af3-833d-bcbdf99301e9.md) · *ft*
 - [Eurozone household loan demand rises for first time in two years](42e5d304-d639-44e9-980d-8a6e91ae8a05.md) · *ft*
+- [Ocado’s transformation tale is a leap of faith](ac250c0a-d1f3-400d-950c-5835bdb5cce7.md) · *lex*
 - [Understanding the crisis in global trading](e85235b9-ff42-4b58-b1d6-d5df4d85d9dd.md) · *ft*
 - [UK ministers set to reject £200mn loan backing for Titanic maker Harland & Wolff](d17af7ad-c258-4e0e-b97a-5dfafbb64a83.md) · *ft*
+- [Labour builds bridges with Trump](7f08ff56-db72-42e0-8ae0-f2f3d98b818d.md) · *ft*
 - [Young people today are sad nerds](bd61ee34-90de-4fb3-8a26-e706569e7f5b.md) · *alphaville*
+- [Flock game review — learn to fly and charm rare birds along the way](ea87d41d-e4ef-4761-85e6-6750801bf730.md) · *technology*
 - [US banks get Main Street blues as savers balk at low rates](f879be2d-c508-471e-b88f-50c0f8a2f362.md) · *lex*
 - [Labour to hold majority of UK select committee chair roles](1ced3dde-26f8-407a-9bba-ec5f4d75b59d.md) · *ft*
 - [UK food sector should cover migrant workers’ upfront costs, advisers say](2375f7f9-530f-402b-adf3-a27ecb0983bc.md) · *ft*
 - [Overflow, Afterglow — flamboyant coloration at New York’s Jewish Museum](61a82b97-760c-42ac-bea9-f50fa8909a87.md) · *ft*
+- [Visit from an Unknown Woman review — noirish, elusive and unsettling](94ce8c5d-8c51-470e-ba42-58f0bbb072df.md) · *ft*
 - [Fuerza Bruta’s Aven — dazzling stunts that ask you to be ecstatic](91038bf5-dd66-4d0e-a7db-3168e9ff3667.md) · *ft*
+- [Is Germany the ‘sick man’ of Europe once again?](2135f8c7-dd60-463c-9bd5-5a907d5f8f1e.md) · *martin-wolf*
 - [UK and EU consider first summit to improve post-Brexit relationship](e7e74d11-3b37-469d-a520-3a2ea4f4cfc6.md) · *ft*
 - [Gold price driven to record high by bets on Fed rate cuts and Trump victory](e9231adf-8f08-4dea-824c-b9723dc5d866.md) · *markets*
 - [Shock therapy alone will not cure Nigeria’s economic ills](86fd53bd-9adb-47f4-8e4e-589f80ecf190.md) · *ft-view*
+- [Adidas raises full-year guidance as turnaround plan takes effect](3ca4507f-47ee-4885-816a-d1ec1bd33d05.md) · *ft*
 - [US senator Bob Menendez found guilty in bribery trial](037374cd-bfc0-42be-880d-0c9d2d86de36.md) · *ft*
 - [Secret Service target of misogynistic backlash after Donald Trump assassination attempt](3d032aa6-08ca-462a-9e1d-e7a345de71f6.md) · *ft*
 - [Transcript: Labour builds bridges with Trump](643e1648-9128-46ca-a46a-c09055ab1520.md) · *ft*
 - [UK says it is not about to impose tough tariffs on Chinese EV imports](9acb64e0-43bb-4a04-af0d-c9ce8af40734.md) · *ft*
 - [Investing in green tech](56e4d8f6-fc2a-4448-be9d-b4442ffd4969.md) · *ft*
+- [UK transport minister demands ‘immediate action’ on rail reliability](5cd21c3d-fafa-4744-9387-f231ccacda30.md) · *ft*
+- [Elon Musk says he will move SpaceX and X headquarters to Texas from California](56a1a957-9082-4cba-9bfd-19ef5395d68f.md) · *technology*
+- [Transcript: Investing in green tech](16dfa526-17ae-4ac2-8d68-483560f8f204.md) · *ft*
 - [Donald Trump’s donations surge by $400mn to tighten money race with Joe Biden](df6c5eed-076e-4cd8-8ab5-9c159631a91d.md) · *ft*
+- [Venture capitalists in line for windfalls from Google’s $23bn Wiz deal](a237b07e-aff8-4aa7-8c10-a435b5f9ae67.md) · *technology*
 - [Joe Biden looks for early Democratic nomination to silence critics](7fa57f1a-aa0e-44c5-b77e-39a242364700.md) · *ft*
 - [Chinese businessman Guo Wengui convicted of fraud in US court](082e417f-c907-4e24-a6d7-191b7faed225.md) · *ft*
 - [FirstFT: Trump sends shudders through Taiwan](96c96440-ec8e-4ba9-ac0f-5cc2c8307ae4.md) · *martin-wolf*
 - [Klarna lines up banks for long-planned US listing](3fd4e270-fc6a-436a-aa48-10ed91754a1c.md) · *markets*
+- [How much should a leader know about their team?](470da4a3-339d-445e-b160-e6620aa3fa4b.md) · *ft*
+- [EU hydrogen targets are ‘unrealistic’, says audit body](6ea87a1c-1413-4b08-a953-a33dc729dd3c.md) · *ft*
 - [US warned of Iran threat to Donald Trump ahead of assassination attempt](ba1e02f6-21e9-4ebf-adc8-8765af6eba62.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](0940ac2b-e0d2-4e15-8f35-0711ab6721e3.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](0d579ea2-08c4-44e5-8d95-0be896fda3b6.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](1652b28a-3def-418f-8897-52486e9b5452.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](1a1484ef-fe55-4deb-bcb2-9a7b9ab24eae.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](1bb284cd-af84-460c-b6e4-7b7467f6649d.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](25a1d9c6-2e65-440b-9622-36109fd28067.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](26c7f142-7012-49bc-be6e-61c9a5976d26.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](288bc5b3-bf6e-472e-9445-f7a32f0f6ffe.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](2aeb0865-f066-481a-95c5-9b3d73afd9da.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](2b95aafb-4642-412f-97ce-ed0215a57549.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](32f7e88a-f462-4f3d-8f2e-1e198f44e2e6.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](35aea903-205c-4f9b-aff1-0d363939e27a.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](35c7e0da-a7bf-4467-8b7f-0ee4e52f8f15.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](3f0f3831-09e0-4c87-a93c-b41178e9485e.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](4c20aef2-133e-44f9-9ea3-a1eccd11f931.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](4deebccb-e61a-4509-a6aa-6d6d129ca883.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](54bd9081-41ab-4a33-89f5-6948de69adaf.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](5927ab88-5486-4cf3-bfdf-150a0677fc94.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](606faa71-dc4e-4d31-a558-91cc5374bf6c.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](675af21c-85fa-4c17-93a5-6d4647430782.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](6a6dec76-2951-4c4e-8b4d-599ed20d431e.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](6f8e165c-3f8b-47f4-9e96-114af642dd83.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](7047db17-6ef6-40d5-bff5-bed97939f0ba.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](741525c8-8eb1-449f-8451-6a7f322abbfc.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](746669da-eb55-467e-89f7-d47fe2f82e3c.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](75a122e9-e5df-41ee-9b35-06cdecaa5734.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](77e0ae2f-5826-4979-8406-56d13b454ab5.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](78d0d5a0-3a4e-48e8-a975-17a4bfc29a88.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](78e13bb3-8d88-4d1a-bcb7-2611be8cd30c.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](7fc41aa0-60f6-43c0-ae44-15e8b21347aa.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](81741184-4200-4d35-b501-4944952e0652.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](9126ef5e-f75c-4091-bc6f-87cbb82e6e74.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](9139b338-ee8a-48f2-b1e9-9f838d7c6d32.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](9bed01ac-f262-4283-833c-579b1bf63691.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](9e67e9c6-84ce-45f2-9e63-e7cbec953785.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](a013eb53-df84-4d9b-b8fb-1bec89188cd4.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](c73d5f81-29ea-44b3-ae30-1105bf67e14e.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](cc030da7-cd99-4b5f-b9df-ebedd9833c03.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](cd3e87c6-9013-4fce-9f22-68a04f0a65d2.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](d46f7886-13a8-49b0-ab43-9e5d2955802b.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](d47e62fb-f3b0-4148-a100-36d265c01b42.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](d4a8d7bc-6f5e-4783-9751-81a0160660a8.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](d6cf568d-4499-4ee9-8d11-544e7a474ee4.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](d85537e6-124a-4e10-b407-9f9aeb4f4e67.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](dbf322d1-df1e-43b0-be86-8239e4db2b9a.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](dffb9f3b-6262-42e0-bfdc-102505aac06f.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](e63a5f9d-9c31-4eed-8566-35fbe24601f9.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](eaaad70f-7c2c-4c82-b1ac-e4a9410547fb.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](eb376778-1406-437f-8e7e-3df8fabbae58.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](ec177214-f4bb-4010-b01f-a5d8e90548ed.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](ec238c28-bf0f-41bb-86f6-4a2e3e9930d1.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](f5e0fbfa-e82f-451e-9270-dcbf06fec90a.md) · *ft*
+- [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](fe4b19f5-2cb6-4d1f-acf6-ad66bc2898f8.md) · *ft*
 - [News updates from July 17: Trump comments spark chipmaker sell-off; King’s Speech sets out to ‘take the brakes off Britain’](ffc2a0c2-eee4-4092-8084-f3f10e5e05a8.md) · *ft*
 - [FT Crossword: Number 17,790](92c8b0ec-1389-4ec9-ab9c-2d5feecf5bf2.md) · *ft*
 - [India shifts its strategy on tech](3400d1d3-7fce-4932-b4d3-17a98323f3df.md) · *technology*
+- [Starmer to push legislation aimed at boosting UK growth](17b148c4-c0e6-40a2-8d68-33e43cb81259.md) · *ft*
+- [Protecting London a matter of ‘national security’ if extreme weather hits](ba5f721c-4f9b-48d7-9dd2-d4680c0e6092.md) · *ft*
 - [The Trump family: who is up, who is down and where is Melania?](3fcee9a6-0f24-4637-8d3a-6933cc98151a.md) · *ft*
+- [Former CIA analyst charged with acting as South Korean agent](a57c3dd9-3bbf-48a6-8f31-e41c4531eaab.md) · *ft*

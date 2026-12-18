@@ -1,58 +1,121 @@
 # 2024-08-09
 
-54 articles · [August 2024](../README.md)
+117 articles · [August 2024](../README.md)
 
+- [Letter: Congresswoman’s exit and the limits of Israel dissent](a11815a3-806b-43db-8714-69f24f3e8c0c.md) · *ft*
+- [Letter: You give two meanings for freedom, here is a third](3e39f2bf-2405-4b7f-ae39-80d2ce877778.md) · *ft*
 - [Letter: Central bank digital currencies show clock is ticking for cash](3d535140-2c5d-4b16-bada-81cc0a11f813.md) · *ft*
+- [Letter: Remember, index tracking rests on a simple paradox](b59a6091-4f62-422a-b1d9-f7e86fd93990.md) · *ft*
 - [Letter: Long-term care — my modest proposal](7731588f-2fcf-4810-98bb-55bdf5d86bbd.md) · *ft*
+- [Letter: Why AI workhorse is no high-level decision maker](21d51ca6-b625-4cb6-9af5-640ba742e5d2.md) · *ft*
+- [Letter: Literary riposte to Vance’s ‘childless cat ladies’ smear](74cd99b1-96cd-423e-ba59-a88628821ffc.md) · *ft*
+- [Letter: Fighting plastics pollution — our health depends on it](6a3ee83c-c56b-4d13-8401-ccff3ade5698.md) · *ft*
 - [US, Egypt and Qatar in urgent push to secure Israel-Hamas ceasefire](c6c44c73-ab05-4871-be10-45b75768532b.md) · *ft*
+- [China’s leaders sweat over ‘difficult to heat’ economy](e1a52fe0-8213-4cb5-b8b5-dab0a1b202b0.md) · *ft*
 - [China names and shames buyers of its government bonds](43884c23-5d49-437a-bbfb-fcc4a1a9b7e0.md) · *markets*
+- [UK immigration: why public opinion is at odds with reality](5a00c171-8194-4c54-9ac6-63ca292522e2.md) · *ft*
+- [US consumers start pinching pennies](fcea5010-57db-43ba-830c-2439e4a7c5dc.md) · *ft*
+- [Are stone bricks the eco answer to the UK’s housebuilding targets?](7f7b6e67-c528-406f-94e4-2b00987e6bf9.md) · *ft*
+- [The Paris retail space raising the bar for sportswear shopping](2d262b62-5b93-4c6b-ac6b-3d66943337b2.md) · *ft*
+- [What geeks can learn from sport](93a3cc12-74f6-4136-b0c1-741d92a16d87.md) · *ft*
+- [Is there an investment case for luxury luggage?](6ba79990-6f08-4b71-af01-b634df83e73a.md) · *ft*
+- [Sanford Robertson, tech financier, 1931-2024](22bc8d19-6f32-4e85-b6ee-418d4840766d.md) · *technology*
 - [What burger flipping tells you about the US economy](ce655006-f2dd-4e7a-8c34-b0029a335004.md) · *ft*
 - [The Big Question: is the US heading for a recession?](f6d29aec-4105-4899-93c0-cbb7400b364c.md) · *equities*
+- [Green parties need to decide who and what they are for](5f1f32e8-33cf-4b81-872b-dbed30578ec9.md) · *ft*
 - [Could the US economy end the Harris campaign’s ‘sugar high’?](6c851f7c-df7f-4cb5-98b1-832c5ed7650a.md) · *ft*
 - [The risks of pooled investments](a4bb7877-901c-4a86-bf6a-19e9e109688e.md) · *equities*
 - [What ordinary investors can learn from this week’s market meltdown](1f330a59-e2a2-4fb9-858e-dc301ede7e45.md) · *equities*
 - [Choreographer Crystal Pite: ‘I have to work fast — I don’t have time to overthink’](7a35bea9-e3e3-4d66-ae2f-c7143fa101fe.md) · *ft*
 - [How Microsoft spread its bets beyond OpenAI](7ca3a8a2-7660-4da3-a19e-1003e6cf45db.md) · *technology*
+- [Californian fires burn trees in company carbon schemes](a3eb4cd4-b9df-458a-83c0-9a38d5202a48.md) · *ft*
 - [Perplexity’s popularity surges as AI search start-up takes on Google](87af3340-2611-4650-9ae3-036927e9f65c.md) · *technology*
+- [Landlord sales rise as financial pressures grow](b3bd48f1-3477-4980-8c44-6de4b0ee1fd4.md) · *ft*
+- [Cyclist David Millar’s guide to Girona](7a87f711-4a52-497b-b069-bf9a7e717b72.md) · *ft*
 - [A Seditious and Sinister Tribe — the war-torn history of Crimea’s Tatars](93b50116-0cc5-4a25-a48d-1ab6c58d6307.md) · *ft*
+- [L’Occitane and the trouble with trying to leave Hong Kong](d3de1287-2155-4f7f-a624-75753bd193ee.md) · *markets*
+- [Kill or confine? Italy and Romania wrestle with bear attacks response](bcfc976b-f017-40d6-89f1-713f9f364835.md) · *ft*
+- [Paris holds first ceremonies for Olympians beaten by doping cheats](e6c619ad-e387-4a42-802d-52d7f6cabf85.md) · *ft*
+- [Families advised to get governance right ahead of $83tn wealth transfer](9795d0d1-3986-4119-8b56-2956365b519b.md) · *ft*
+- [How to read a riot](a0a4fb08-40cc-4627-a58f-b3a8d2d0e009.md) · *ft*
+- [Disney to spend $5bn in Europe on making new blockbusters](6434f9d1-87bd-44c4-ab34-ee641399b670.md) · *technology*
+- [Peter Thiel’s defence tech darling](34da84fc-e9b5-409e-8cce-b8f8a39247b9.md) · *technology*
 - [Investors snap up bargains in tech stock carnage](224d049b-5435-4d0b-9a40-e87cb4a8aea0.md) · *equities*
 - [Trucking industry shows signs of life after long downturn in US](7b5e2c83-9d60-42cc-b0a1-79424c4095ee.md) · *ft*
+- [Dinner SOS: What should I cook this summer?](c22f4118-9bae-4950-93bf-f7bf81976bb4.md) · *ft*
+- [China deflation fears ease as consumer prices rise](9282aee6-45f0-49f4-bd82-d026c557bcc5.md) · *ft*
 - [Transcript: US consumers start pinching pennies](6c154f19-b579-4ced-a9e7-9793ae05570e.md) · *ft*
 - [Barry Eichengreen: ‘The Fed is operating in a fog of uncertainty’](54135f98-fa81-4c1f-97ed-6ca0366cb022.md) · *unhedged*
 - [FTAV’s further reading](515addb1-e146-48f1-8ed7-e83da302f89b.md) · *alphaville*
 - [Hargreaves Lansdown agrees £5.4bn takeover](75bff02d-fedc-4ec7-9bfb-1649871e6da5.md) · *markets*
 - [India’s e-scooter maker Ola Electric surges on market debut](93616578-f6c0-456d-8cb7-ef17b3566593.md) · *markets*
 - [Japanese prime minister cancels trip over major earthquake warning](8cec9cf3-c588-4b58-a11b-07784f829add.md) · *ft*
+- [Osip 2.0 – Somerset’s new restaurant for all seasons](cefb0a5d-d4ae-47d2-9de8-7a573f003415.md) · *ft*
+- [Labour’s teachers drive must prioritise retention too](6ae735c3-4110-4f39-a4b1-a498e3778329.md) · *ft*
 - [Mars’ snack attack would double down on our appetite for junk](4d9c0d37-5b84-4cf0-8dd1-ca7f10ce68eb.md) · *lex*
 - [Iranians ramp up cyber attacks linked to US election, warns Microsoft](f62b6ec0-a4be-4332-b85a-511f066af199.md) · *technology*
 - [OK, but why *did* stocks fall this week?](b6e94877-68bf-49c7-b9a3-ca73b363b402.md) · *alphaville*
+- [What would a Harris presidency mean for the Fed?](e9a61c59-3cc0-4fa6-a9eb-263f37f61426.md) · *ft*
+- [Should we bother to sing the correct words to a song?](f82ccd6e-127f-4db0-ae16-51ed4b93427c.md) · *ft*
+- [Israel braces for biggest test of air defences from Iran-led attack](52340ee3-3ad3-4add-8409-a7ad03e766ee.md) · *technology*
+- [Ukraine claims capture of key gas transit point in largest Russia incursion](31413c5f-e364-4f63-b87e-0d552e8cb789.md) · *ft*
+- [Botswana celebrates first ever gold as Tebogo wins Olympic sprint](fb172819-a79f-4861-91e1-1f30b094dcbe.md) · *ft*
 - [Hong Kong’s Olympic success overshadowed by political dispute](b5516248-20bf-4ff6-8c28-1aa914c8a6e8.md) · *ft*
 - [Muhammad Yunus, the Nobel laureate charged with restoring peace in Bangladesh](49804ac1-5b2a-4284-8702-facd63c7250c.md) · *ft*
+- [The Medieval Scriptorium — why scrolling is nothing new](45af29b4-30a9-4c38-9f82-5ae227dfe2de.md) · *ft*
+- [The solar sector vultures circling over SunPower’s remains](a70234a4-881b-463b-b805-657b152d873e.md) · *markets*
+- [Where have all the connoisseur collectors gone?](80db8a22-2661-40c9-a424-aa14dc470a81.md) · *ft*
 - [Did summer holidays make this week’s market turmoil worse?](97e78925-4917-48d5-88d8-c2c4cc246275.md) · *markets* (equities)
 - [Kolanovic redeemed?](7d9db52a-3259-47ea-ae9f-1a0a99a3d7e7.md) · *alphaville*
+- [Carles Puigdemont says he is in Belgium after flight from Spain](ba97c03b-f38d-4dd5-9baf-6314cafd71dd.md) · *ft*
 - [Nigerian entrepreneur Tony Elumelu: ‘America was colonised too and look at where they are’](b4230765-2f3d-4bc8-96fd-7ec9068302c2.md) · *ft*
 - [FT Weekend Quiz: Chuck Berry, Ginger Rogers and trichophobia](b902f855-6517-417d-8fc9-c15a42d010a3.md) · *ft*
+- [FT Weekend Quiz solutions](40315c45-0c58-4133-8008-e6d4fc61d1b2.md) · *ft*
+- [Crypto markets’ rollercoaster week](d8aed6fa-6020-404a-9e31-d46125c7e8cd.md) · *markets*
+- [FT Weekend Magazine Crossword Number 703](cc06f8bc-9fc7-4eb4-89d4-cad30309304a.md) · *ft*
 - [FTAV’s Friday charts quiz](057972a7-1516-4a55-ba94-4d5c77bffde5.md) · *alphaville*
 - [BBC to attempt to claw back salary from Huw Edwards](5608c251-8d63-4319-be19-631c434204bb.md) · *ft*
 - [Did a furniture carver in Crouch End crack the code to early human writing?](e30e0a57-df27-4383-ae97-70313f26583f.md) · *ft*
 - [Hargreaves Lansdown buyout leaves some funds out in the cold](e9c2da7e-bddb-40ca-961f-505f6f7970c8.md) · *lex*
 - [Elon Musk and the danger to democracy](bdd100a8-4817-44f6-9838-bda760aaebf1.md) · *ft*
+- [China challenges Brussels’ electric car tariffs with WTO complaint](917192a2-385a-4121-a9bd-0e92475f044f.md) · *ft*
 - [A joyous celebration of sport](f493f1f8-439d-445d-be03-4ad58fa99dec.md) · *ft-view*
+- [Abu Dhabi’s ADQ buys stake in Sotheby’s](12532986-ee2d-46f0-97e3-67759ec7f7a7.md) · *ft*
+- [Both parties have a chance to appeal to American workers — but will they take it?](75667fb1-1dc4-45de-a23d-4090c8f04b87.md) · *ft*
 - [‘A fractious and divided country’](eccf8944-e2ea-47bd-adf3-a94abda26a01.md) · *ft*
 - [RedBird IMI whittles down shortlist for Telegraph sale](93eaaa71-d792-4c71-8336-e13acad96198.md) · *ft*
+- [UK considers forcing tech firms to remove ‘legal but harmful’ content after riots](d026a8d1-26d1-494d-83dc-5ff0204388e8.md) · *technology*
+- [Free fall](59ce834e-63e3-46a1-b0d1-4df2880e1313.md) · *ft*
+- [UK business leaders set to shun Tory conference after election rout](b34cb470-5d68-421f-9b26-1d8d00f56dca.md) · *ft*
+- [Chocolate lovers given taste of inflation as Freddo frog prices jump](73fa7909-00d8-4f78-bc47-e1669d981c5e.md) · *markets*
+- [Dionysus, dahlias and Olympic derangement](9a101fef-a541-4014-9d6c-f3c00f49de58.md) · *ft*
 - [Sahm alternative measures](53ca6f51-e58f-4b6c-bf28-21baaf966911.md) · *alphaville*
+- [UK to charge two more people in Glencore corruption case](d08a0414-40bc-4189-a2c1-6ca1f1a04e14.md) · *markets*
 - [Will Google be broken up?](8a1a7090-cb8b-444f-a402-66a1582600ac.md) · *technology*
 - [Nicolás Maduro blocks access to X amid feud with Elon Musk](2291d1e3-9059-43ea-a8f0-54e03ecdc5b4.md) · *technology*
+- [Denmark tightens border controls with Sweden after surge in shootings](13aa49bd-cc72-45ce-b808-92fbdf49767a.md) · *ft*
 - [The risks of radical accounting changes](e498256e-7d91-43a6-b84a-9084ce244b2a.md) · *markets*
 - [Stockpickers: Shocked by the US sell-off? Enjoy the UK dividends](336dc53a-a047-4e4b-b42a-286bef4037fb.md) · *ft*
+- [Directors’ Deals: Wetherspoon’s Tim Martin sells £10mn of shares](a96db3a7-c5c1-4a34-a201-b506b73b10cc.md) · *ft*
 - [Hooligans, criminals, children: Who are the UK rioters?](5181d577-8fb9-4ea0-88ff-ab0e4b700e1b.md) · *ft*
 - [Hargreaves Lansdown’s private equity bid could herald fees makeover](cb93c743-8f6a-4556-895f-2734796e8dff.md) · *ft*
+- [Lessons from the market meltdown](d036a716-09d4-4ee2-bb71-e3a0a897e948.md) · *markets*
 - [The meaning of the market sell-off](c57a30c6-42e3-4461-9c82-6deb0786167e.md) · *equities*
 - [When the dust settles after the riots, Britain will need a rethink](f220e697-1c78-44b5-974f-f1bede97260e.md) · *ft*
 - [Letter: Barefoot on the track, so why not in the city too?](36003981-3aee-457d-8091-9af0de92f451.md) · *ft*
+- [Letter: Line of argument ignores central issue — Palestine](e1ecc712-b344-48c8-b292-80c91e3255db.md) · *ft*
 - [Letter: Here’s a better idea than universal basic income](7015cc91-d7ba-4f8f-ad8b-271db77268d0.md) · *ft*
 - [Letter: Cash-using colossus dreads the idea it might disappear](0d9e4fd2-4207-418a-9ceb-aa9bc600ff83.md) · *ft*
+- [Letter: France’s tribute to its first Black African governor](89867697-0ab2-4b96-bfc4-4d66f8534070.md) · *ft*
+- [Letter: Scientific detective story as good as anything I’ve read](90b6aaaa-b192-48d9-bd43-e6f41978ad1c.md) · *ft*
+- [Letter: American racism’s part in German revanchism](2b7087c6-5f6a-467f-ba53-89c67752841e.md) · *ft*
+- [Rachel Reeves pulls plug on plan to junk urinal linked to Churchill](610a7793-2f17-4ea1-9a28-04368e55871d.md) · *ft*
 - [Letter: Novels must grapple with here and now, just as journalists do](50c7dc34-af26-4b5e-a8f4-f22eac173b67.md) · *ft*
 - [Transcript: ‘A fractious and divided country’](6f5cb4d6-6f21-4bc2-a634-d490baddca7d.md) · *ft*
+- [US accuses Israeli far-right minister of ‘misleading’ Gaza ceasefire comments](2b3749b6-d131-407b-9252-9ecaf7a45894.md) · *ft*
 - [Imane Khelif takes boxing gold in wake of gender eligibility dispute](ca6c30ae-8ee4-4c4e-bcdc-e3cf8eaf7cc6.md) · *ft*
+- [US drug regulators reject ecstasy as mental health treatment](520465f3-822a-4608-bcbc-3595e6235493.md) · *ft*
+- [FT Crossword: Number 17,811](b444ea07-181d-4bb7-8f0c-8882257c07d3.md) · *ft*
 - [FT Crossword: Polymath number 1,295](92da6ce9-03b0-4d82-b9a5-88108e909258.md) · *ft*
+- [Widowed pensioners ‘could be owed thousands’ in UK state pension](c9d61b04-a8f2-4953-a22a-87bba54c851a.md) · *ft*
+- [Students take charge of Bangladesh megacity after ousting Sheikh Hasina](5b5f7149-467c-463e-8edc-74f7f8176114.md) · *ft*

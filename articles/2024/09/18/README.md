@@ -1,12 +1,80 @@
 # 2024-09-18
 
-8 articles · [September 2024](../README.md)
+76 articles · [September 2024](../README.md)
 
+- [Letter: Where good data is the investor’s best defence](84b31076-fc7d-41b0-9f7f-ab21437cd7a2.md) · *ft*
+- [Letter: How Nato and the USSR avoided 1980s nuclear war](4672f58e-eba8-43f0-bb00-5b2cf20247ac.md) · *ft*
+- [Letter: Wannabe Goldman interns should be hitting the beach](fc7978a9-9766-4bc3-a19c-1dbb03044d86.md) · *ft*
+- [US delays decision on Nippon Steel’s $15bn takeover of US Steel](b81a74c9-7022-447c-a6fa-622a8ca5f137.md) · *ft*
+- [Child victims of conflict and violence face barriers to learning](b5b319e1-d9f9-4af5-adc3-f80b25bf5dac.md) · *ft*
+- [Tackling period poverty in Lebanon’s refugee camps](69fcd04e-2a76-4484-b723-3a172c76fdb3.md) · *ft*
+- [Chinese solar panel boom threatens Pakistan’s debt-ridden grid](69e4cb33-3615-4424-996d-5aee9d1afe19.md) · *ft*
+- [Switzerland’s SIX explores launching crypto exchange](edcd0f00-71b1-4335-8eba-78c214cbc377.md) · *markets*
+- [Al Gore warns US election outcome will determine pace of climate action](381bb943-d120-4ed5-bb69-3fed798d6460.md) · *ft*
+- [When private equity is the friendly choice](e8fd3861-da36-4bb2-88ff-678fa775c76e.md) · *markets* (martin-wolf)
+- [Tramp revamped: the return of a legendary nightclub](dea5802f-c9ce-4620-9c67-a1444dcd93a2.md) · *ft*
+- [‘Time to do away with the idiot’: Russian opposition split over hammer attack](b89413a2-42a7-4695-8da7-6859ab23411b.md) · *ft*
+- [Ralph Steadman interview: ‘The harshness of my work is the softness in me’](476a3b38-3ffa-4c11-9934-cdaea33b5f7f.md) · *ft*
+- [Virtus and BondBloxx join SSGA in private credit ETF queue](a77e50f0-ac8c-47b6-8f65-9ea7b4e3256e.md) · *markets*
+- [Rachel Reeves orders crackdown on government use of consultants](edc7264c-6c33-4ea8-b476-f2fab7aba03e.md) · *ft*
+- [Russians and Ukrainians help train same side in Sudan’s war](e581fc02-ef80-4a00-bdf1-1be4b5e0a916.md) · *ft*
+- [The fury of the frequent flyer](246e828d-10c8-44c8-9b63-013e4cd0fab2.md) · *ft*
+- [Britain asked to investigate assets linked to ousted Bangladeshi regime](26fa8c8c-c9b5-4803-89d8-107e5c88738a.md) · *ft*
+- [How to make sense of Brussels’ new tangled commission web](8eaefb69-b11e-4fff-92b5-67501473f106.md) · *ft*
 - [FTAV’s further reading](7c8abd7d-9ad8-4fde-89db-7989550fd201.md) · *alphaville*
 - [The market looks ahead to the Fed’s rate cut](eaf22962-3be3-4567-bd04-22625f800b4b.md) · *unhedged*
+- [UK inflation holds steady at 2.2% in August](85d0bd6f-b7ce-4d69-b3af-9bc336b73fc8.md) · *ft*
+- [August inflation data takes BoE September rate cut off the table](171f5f91-51df-46e8-99bd-7e216b19e5cc.md) · *ft*
+- [Asda co-owner Mohsin Issa to step back from running supermarket](e3faa875-f174-40b2-befc-62bbcde3d1b2.md) · *ft*
+- [British Steel reveals losses deepened eightfold](5c64edcc-7def-484e-8cb6-f3f43f4790ea.md) · *markets*
 - [Bloomberg’s scale fail](219839bc-fc19-4738-8801-7b1341c869a7.md) · *alphaville*
+- [Google wins appeal against €1.5bn EU competition fine](f59441ee-e37f-4aa9-92a9-6f321b981e2c.md) · *technology*
+- [IMF scraps mission to Moscow after objections from Kyiv’s allies](8d40607c-2147-4b19-8ad7-a491e5556e92.md) · *ft*
 - [Bank merger crackdown risks missing bigger financial picture](72027699-e95d-47d1-b12b-635771d2f943.md) · *lex*
+- [Private equity suitors line up for Bausch + Lomb eyecare auction](ac60897d-b6cd-4cf2-b6de-5a3cc1bd2f51.md) · *markets*
+- [Solar-panel maker Meyer Burger to cut fifth of its workforce](6e0bbd56-812d-46a5-a56b-a234a3bc44ff.md) · *ft*
+- [Maximilian Davis wants Ferragamo to feel ‘relatable’](84790ac1-6d2b-4887-a2df-1a743f33c3a3.md) · *ft*
+- [Public Service Broadcasting on setting the eventful life of Amelia Earhart to music](823a6394-87d9-423e-9748-9ec2bf8b8ca2.md) · *ft*
+- [Trump, Vance and American blood and soil](c40f5b90-3943-4bf2-91db-ca281d8877ac.md) · *ft*
+- [Scottish Dance Theatre takes flight in gleeful take on bird migration](df11423c-ca3a-4e65-abaa-f0ff5b67e461.md) · *ft*
+- [Where is Sheikh Hasina?](06d1339f-6b8e-414a-bdde-38eb426dc293.md) · *ft*
+- [The inner-city alleys being turned into paradise passages](6a93f565-5264-496e-b8fb-df6c4f6f4a6f.md) · *ft*
+- [Blanked or rejected: is finding a job harder than ever?](1429fcb2-e0ef-4e47-b2b8-8bd225ac2fe2.md) · *ft*
 - [India overtakes China in world’s biggest investable stock benchmark](72864f6a-8b48-4638-84e1-1da5f03d3484.md) · *equities*
+- [Hizbollah reels after mass device detonations](15efdcc8-e98f-473c-a018-c3c7e9e586cf.md) · *ft*
+- [Viva Tu album review — Manu Chao returns with first album in 17 years](f5728c5b-36cc-47d5-92cf-3baa48331760.md) · *ft*
 - [Estée Lauder is in need of a makeover](d3dcaf75-430b-43ea-8cb6-9e91f18e27d2.md) · *lex*
+- [Jamie xx: In Waves album review — big-room club tracks let down by bland beats](14bb9ad4-7aed-4652-9d7e-3b43c6d3988c.md) · *ft*
+- [EU slashes €200mn of budget payments to Hungary](f88dd8c6-6c3e-442b-b1cf-0f392c245c90.md) · *ft*
+- [UK regulator pushes banks to give savers better value even as rates fall](71a758b2-42f2-4b0e-aa0f-a87d2f4293dd.md) · *ft*
+- [Grant Thornton US among shortlist of bidders for UK franchise](abb9be85-7318-460d-a699-07c0a1987ca2.md) · *markets*
+- [La Maison, Apple TV+ review — an haute-couture dynasty unravels in sleek French drama](2eb368a4-540b-45b8-b2d1-65dcdf952f31.md) · *ft*
+- [Israeli and Palestinian survivors share stories in heartbreaking documentaries](30be1030-a078-4341-beb5-d6f9f524da21.md) · *ft*
 - [Israel’s reckless pager attack on Hizbollah](200e48c4-5362-41d6-a48a-1cba4d6e66c4.md) · *ft-view*
+- [SEC cuts tick size for stock market trades to a half penny](8ff79a22-0597-4b32-b73c-5c5fa0e9594d.md) · *markets*
+- [Asda’s woes deepen after co-owner of UK’s third-largest supermarket steps back](2ad24ed0-b7bd-4149-aa3b-5535e12c0fec.md) · *ft*
+- [Federal Reserve cuts rates by half a point and signals era of easing has begun](bff9e6d8-8906-4b3d-9ff3-72b091b6cd9e.md) · *ft*
+- [Fed commences easing with a half-point rate cut](444ebe90-d05d-43fa-9340-abfb2c817a18.md) · *ft*
+- [Rolls-Royce wins pioneering deal to build mini nuclear plants in Czech Republic](aee922e1-a29c-4150-ba6d-efba7a3d7bd5.md) · *ft*
+- [FirstFT: Fed easing cycle begins as focus moves to protecting jobs](8e17f9c4-77cf-4ebd-b484-3d2cc9158e88.md) · *ft*
 - [Federal Reserve’s big rate cut leaves little changed in stock and bond markets](3547485e-f94f-4c2a-a9c9-8085fd8e6924.md) · *equities*
+- [Donald Trump says Fed’s half-point rate cut shows US economy is ‘very bad’](da9347a5-b4db-4987-94c9-2aeb20624726.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](0031303f-b9d2-4a1c-a49f-233bd337f35c.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](069cc7ef-4da4-4731-9639-a9bd36cc3449.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](127c3824-e746-43a8-b924-ce91b9aa4e0a.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](18a60ce1-496f-47fc-a75c-70d9119b9aeb.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](2b407439-9107-4954-a4bb-8401d0242360.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](2cca7045-fd24-4d65-8d71-876b4a1222c0.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](352f6339-269a-4894-b1ad-d3df40d5c8d7.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](4d251be7-7cb3-4660-9b1f-6de1184fee51.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](50103a89-c46a-4f15-bf79-e610d95afb03.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](51cff8b9-a9de-4d29-9d67-0392897100af.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](74dbef3a-174e-45c4-a278-9558d0f94f7d.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](8629d038-89fc-4131-9eb9-063b36043db2.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](99a5fe53-3181-4628-bea7-ff4ddc72ec41.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](9bb426a9-a416-40a1-82af-ff0c287cfdff.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](a741d632-2f13-40be-aa59-2e997abe5ecc.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](ad6c9c0f-e464-4231-b412-3b85842d425c.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](dfcfd8ac-fdd4-4b16-95c2-688a7a816a69.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](f99422a7-75c8-4a17-91ca-cc94ce217749.md) · *ft*
+- [UK’s health-related benefits bill rose to £48bn in 2023-24, research finds](f83d210d-b144-4769-83b3-9f5def82ddba.md) · *ft*

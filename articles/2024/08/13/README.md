@@ -1,23 +1,42 @@
 # 2024-08-13
 
-55 articles · [August 2024](../README.md)
+110 articles · [August 2024](../README.md)
 
+- [‘Dhaka has turned into Gotham’: On patrol with Bangladesh’s vigilantes](e0997f9e-8018-4b4e-b2ca-bfa703183b33.md) · *ft*
+- [Jellyfish Have No Ears — a profound and playful meditation on deafness](741332c0-6c7d-4da9-9b0a-481bd9d2812d.md) · *ft*
 - [German investment in China soars despite Berlin’s diversification drive](339ac2c7-f570-4ec0-8753-54f431c6aa10.md) · *ft*
 - [Investors return to bonds as recession fears stalk markets](076c1d75-a1dc-4c40-99fb-70bc061b5aa3.md) · *markets*
+- [Can active ETFs break out of their niche status in Europe?](0ccb1dd3-3734-407e-87e7-ff203ac80582.md) · *markets*
+- [Digital meatballs and the rise of branded games](66e7c72c-0656-46d9-bfec-a4389c51681c.md) · *technology*
 - [Signs of stability from South Africa’s unity government boost business confidence](0a00817c-4594-451f-a09b-d9a1689cdaa8.md) · *ft*
 - [‘Sometimes reality is not enough’: fashion brands turn to AI](af2752e8-d409-40d4-b415-820df0fbedf9.md) · *technology*
+- [Blackstone sells 3,000 homes worth £405mn to UK’s biggest pension fund](b291f3a7-7c1b-43c8-8283-fef0014876a3.md) · *markets*
 - [The gig economy is staying strong on US love of convenience](136f65e0-78a8-4242-a5a5-0c169b857a0a.md) · *lex*
 - [Transcript: Delays hit Biden’s signature manufacturing laws](070c059d-f0f3-48f6-93b2-529f3800c382.md) · *ft*
+- [Pacita Abad, MoMA PS1 review — the joy of colour and a magpie instinct](2252bc53-64e3-4f9d-bbf9-6f8971001d26.md) · *ft*
+- [UK critical minerals sector warns on banks’ aversion to commodities](9ad0358d-4a92-47b3-be10-7794caff233e.md) · *markets*
+- [EU rules threaten to cut new treatments for rare diseases](c5dbb944-4e7b-4851-ba72-2a07252ec54a.md) · *ft*
+- [UK universities must cut costs to survive, warns Augar](a114b465-e6e3-41d5-b8c6-a8f1431a925d.md) · *ft*
+- [Russian navy trained to target sites inside Europe with nuclear-capable missiles](237e1e55-401d-4eeb-875b-03fe68f81575.md) · *ft*
 - [Jobhunters flood recruiters with AI-generated CVs](30a032dd-bdaa-4aee-bc51-754867abbde0.md) · *technology*
 - [Patrick Drahi’s fire-sale heats up](e460e50d-8871-4277-87ea-589770160f4c.md) · *ft*
 - [Can Sweden deliver its much hyped green energy boom?](c5031202-a458-4118-a02a-93870e32b065.md) · *ft*
+- [Best of Money Clinic: The financial advice we’d give to Barbie](03610c17-e833-42c0-b2fe-af2c06643029.md) · *ft*
+- [Delays hit Biden’s signature manufacturing laws](08fe63e3-2afa-46f1-94cc-a3a7f99a114c.md) · *ft*
+- [Donald Trump lashes out at ‘inside’ enemies in two-hour Elon Musk interview](26cf21b6-4c86-428c-a67d-be497a2f12e2.md) · *technology*
 - [FTAV’s further reading](e3214f7c-f8ea-43eb-8a3e-c4acde6d8393.md) · *alphaville*
+- [Sweating the small stuff](7d4ef683-c40f-4dcf-8e21-76cc996bd497.md) · *alphaville* (markets, equities)
 - [Walmart’s safety premium](52c91bfa-fc7e-447c-9ba7-8218a72f3199.md) · *unhedged*
+- [UK wage growth hits lowest rate in two years](090b1332-2a22-4c47-a929-d13eaf4539a0.md) · *ft*
+- [Bad Monkey, Apple TV+ review — Vince Vaughn charms in comic detective series](f97e6194-6d8b-44d6-91b5-f066c47ef168.md) · *ft*
+- [India withdraws controversial broadcast bill after backlash](ba8fdc6b-bca8-4dce-8a77-db0bd2763b72.md) · *ft*
 - [Nobel winners hit out at removal of fossil fuels from draft UN pact](d9918a86-87ba-4f36-a96f-87619221de51.md) · *ft*
 - [Donald Trump and Elon Musk: a tale of two struggling social media entrepreneurs](2f35cd3d-bf8b-4843-bcec-6e1a43a2f483.md) · *lex*
 - [Just Group raises profit outlook after surge in corporate pension deals](fbaee043-4f0d-4f20-bcba-15d8ab6a97b5.md) · *ft*
 - [Chess: Niemann plays England No 1 in London this week as he targets Carlsen rematch](45fad039-80f8-4cf7-8fb6-a0fbbc978119.md) · *ft*
 - [Cyber insurers are winners from the biggest ever IT outage](3faa79a5-f1a6-4d44-ba92-9b138bae0561.md) · *lex*
+- [Fortnox chief Tommy Eklund quits](622e944c-fd9c-4b75-953d-f618cd90da24.md) · *technology*
+- [How to soothe sensitive skin](a6c1c6a9-b4a7-4970-a173-2b953d080925.md) · *ft*
 - [Home Depot cuts sales outlook as consumer spending weakens](48f24373-aa84-4c1d-9d86-edb17101819e.md) · *ft*
 - [Volkswagen’s Porsche-Piëch family hunts for bargains in deflated market](c554e58b-4d54-4259-b7d1-706ae045cb26.md) · *ft*
 - [How Kamala Harris might still lose](74a9645c-bf47-4c99-8e30-829a93a9f0ba.md) · *ft*
@@ -27,33 +46,69 @@
 - [Are tariffs enough to save Europe’s biofuels sector?](a9962875-54eb-4abb-be35-3afd582d4965.md) · *markets*
 - [Decoding Harris and Trump on inflation](203ba87b-4a62-44f2-b654-a594d4252244.md) · *ft*
 - [Ukrainian forces seek to hold Russian positions after capturing hundreds of troops](ad44e140-d0f8-4b24-b8ae-69866abbfd63.md) · *ft*
+- [Starbucks ousts chief and appoints Chipotle boss after activist pressure](4f9dd365-e20f-4c42-b443-48058990a006.md) · *ft*
+- [Investor expectations plunge in Eurozone](be86a969-adff-4e62-b563-d1ccb3851bd3.md) · *ft*
 - [Crude rally stalls after IEA forecasts oil surplus](2cedc49a-d23d-4d0f-b53d-922989be961c.md) · *markets*
+- [Kamala Harris wins over voters on the economy](861365e3-9275-447c-abeb-a5111fc9b0b9.md) · *ft*
 - [Turkey’s Instagram spat shows the limits of global content governance](35f9eab3-6cf1-49f9-ad36-32af597e9529.md) · *technology*
+- [China’s bond market is sending a signal policymakers can’t ignore](3bc293c7-7f3b-4aed-affe-ae5cca5e496a.md) · *markets*
 - [The Gambler, Salzburg Festival review — flying saucers and screaming singers](e2fc476c-dbfc-492f-9f10-6c5560bc5d4e.md) · *ft*
 - [Brussels slaps down Thierry Breton over ‘harmful content’ letter to Elon Musk](09cf4713-7199-4e47-a373-ed5de61c2afa.md) · *technology*
+- [UK housebuilder Bellway walks away from Crest Nicholson takeover bid](3f29cf88-765e-47f2-a208-322bf3a9d923.md) · *ft*
+- [Johannesburg mayor quits after turbulent 15 months in charge](2e3cf9e8-9bf4-4dfe-b675-da53ce0a7837.md) · *ft*
+- [Urban birds may be spreading drug-resistant ‘superbugs’, research shows](be0553ff-be27-4539-a58d-c9841f4ac121.md) · *ft*
+- [University applications by UK mature students drop for nursing and teaching](ee7e5d59-d893-47fe-99f6-176c2ac65f27.md) · *ft*
 - [The anatomy of a corporate turnaround](aebfb0d6-33ed-40f0-9193-20a183aef9e7.md) · *ft-view*
+- [AstraZeneca hits £200bn valuation](2107bc0c-80e8-4eb0-9fc3-8093970ade4f.md) · *ft*
 - [Starbucks’ new boss should beware its backseat barista](494b174d-4c66-4db3-bbd2-a0f51af7c1da.md) · *lex*
 - [Tom Tugendhat hits out at Starmer’s response to far-right violence](fe924c35-b21b-4303-9381-ea1576d3f265.md) · *ft*
+- [Hipgnosis sues Barry Manilow over bonus payments](48f36737-29f9-412f-b7d8-998c9c197334.md) · *ft*
 - [The insignificant cost of not covering your ass under the SEC’s watch](9b9e9b7b-d829-4211-b0af-5610b27ca5a8.md) · *alphaville*
+- [30 years of bond investment](2cb22df2-8097-4a67-8df1-cfca0cd16afb.md) · *markets*
+- [Transcript: 30 years of bond trading](3c16755a-75ce-4a3d-bdb5-e17702baa966.md) · *ft*
 - [Iran not expected to attack Israel if ceasefire agreed with Hamas, says Joe Biden](272df320-c9be-4b4e-bb88-81af351b8ef6.md) · *ft*
+- [How much ambition is too much? With Lucy Kellaway](b94ba6e6-9a51-4c08-9ae1-1df189e9f0e8.md) · *ft*
+- [FirstFT: Ceasefire expected to prevent Iran attack on Israel, says Biden](65ca007a-a135-4cb0-bf66-73fc87b91096.md) · *ft*
 - [Transcript: How much ambition is too much? With Lucy Kellaway](c4d6839c-e846-4b69-bea5-a74419b7cd5b.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](015a49aa-8e6f-4afc-9dab-81be87b44513.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](0334930b-6c4e-4aef-b9bf-d2207588c692.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](0ecb9a1f-91b6-4340-b52c-98bdb9ab443c.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](287ee413-0c16-4c38-a8ad-d53d96cdeeb5.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](2d4ddaa3-8a94-44c8-b4a1-f552e39553cd.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](2eced726-b983-446f-8bbe-41a5e5e3be38.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](42778300-39bf-431d-bdfc-bf49579502ad.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](46df21b3-89a4-4c10-a220-7d3d0b61c358.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](49a6c42d-2e39-468a-8b62-282faf69bb49.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](4c999833-9644-45b0-96e8-72c562f1086e.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](549f5901-e9fb-495d-a49c-6c2905c081dc.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](69f931d1-de62-4ef3-9905-cdfd5dafd08d.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](743e3277-0128-4b69-ba7c-f7968cdb5916.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](7b932b2e-0526-4ae7-bd67-dc51cc66668b.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](7ca2558a-e636-4c73-9a67-53abba0a4d06.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](80e24aa3-69ae-44b4-b722-ec4502f976ad.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](85f30095-aeb8-42b0-a62c-1f7cef505a4c.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](865b553c-69d6-4c6a-9e93-3e464e6f9ef5.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](a5c0d6bd-fa45-4d9a-b7d0-4f2abb9a79e8.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](b350db9a-57bf-45a2-a0c0-47641a4c82d7.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](b58c4526-57b6-45e6-a453-312d144502f3.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](b7bdd0dc-90c7-4752-b0a2-1090be7bc216.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](bc282e6b-f437-474f-a3dc-acd05fc9827a.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](bdb74e77-0202-4b52-85f7-2fe85fe1472c.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](c196bc5e-78cd-41aa-96fb-06bfd0912675.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](c2d74f93-99b9-40b1-84a7-31556b6ff4ce.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](c33aba5a-dea8-4fc5-b0c9-6e9985b27eff.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](c9271b03-1270-46a5-90ba-fc9547c92a07.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](ccc0f040-3fd5-45e7-9499-b329b6dcf256.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](ced97c8f-ecba-4179-b2a7-f89413cee437.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](d613ce3d-7b69-4e9b-a583-55747c49f8d9.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](d6354480-cfea-43f7-92f2-4e468f84483d.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](ddcee47a-65d8-4c9c-a998-056d811aa82f.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](e3902119-9a75-4962-94e1-410189304315.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](e55c8ea7-bb46-40e3-b8b9-3016f286c10b.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](ece157c1-900b-428a-b0d2-aae340a101af.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](ef7518e0-b99f-4ef3-9ae0-501a58a27002.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](f05d2c67-7bf8-418d-8a68-d7d286c96385.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](f7f1eb9b-12ef-4ed2-819f-990251d5f5dc.md) · *ft*
+- [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](f83da080-d1ae-401f-90b1-a2ee9eaab6e9.md) · *ft*
 - [News updates from August 14: US inflation falls to 2.9%; Japanese PM Kishida stepping down in September](f84a0691-7ff9-4c78-9274-0099daf35fd3.md) · *ft*
+- [FT Crossword: Number 17,814](4b9c6688-09cc-42dd-89e2-b4c0e038039d.md) · *ft*

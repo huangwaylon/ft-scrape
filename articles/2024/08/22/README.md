@@ -1,54 +1,121 @@
 # 2024-08-22
 
-50 articles · [August 2024](../README.md)
+117 articles · [August 2024](../README.md)
 
+- [Letter: Some economic activities are worse than zero sum](754478a9-efb6-41c8-a22e-1dcb754d6b05.md) · *ft*
+- [Letter: How to make the Sum­mer Games more sus­tain­able](63ac40e0-00a3-445b-873d-9be34b921394.md) · *ft*
 - [Letter: The ‘silver dividend’ in pensioners](159c8aa9-1f2f-44bf-a545-6f476b8e7459.md) · *ft*
 - [Letter: VP’s inflation proposal has Diocletian echoes](570aa2ce-a1d0-4948-957e-ef19354ee789.md) · *ft*
 - [Kamala Harris’s running mate Tim Walz calls on voters to ‘turn the page’ on Donald Trump](407fedd7-8fd7-4605-b1f4-623e3473a243.md) · *ft*
 - [Water companies seeking rising charges](244af98b-2edd-4e72-9d30-b3aa2e699719.md) · *ft*
 - [Thailand’s Shinawatra clan is back in power but for how long?](5319e72d-c4a5-4bf6-a437-988899046b6b.md) · *ft*
 - [UK ports group warns of ‘regulatory drag’ on new green infrastructure](ad94f856-a507-4190-b89e-0071f13faf86.md) · *ft*
+- [Home Office spending on consultants rose tenfold during last parliament](bec641bf-6910-42e8-9018-fec685877e06.md) · *ft*
 - [Why we’re giddy for the scent of saddle leather](f11b73d3-a83b-4808-b16f-6bf196413cc7.md) · *ft*
 - [Are luxury loyalty schemes worth it?](09dfb4c9-0a45-43dd-80f0-48b86a031f41.md) · *ft*
 - [After 7-Eleven, Japan’s M&A scene may never be the same again](a03b1f65-a84f-4d4a-b78e-1a15ad06f76c.md) · *ft*
+- [Kamala Harris remembers the consumer cost of worker-centred tariffs](ef9a1221-6ae1-4ea1-9b3c-07cbcbc6c72c.md) · *ft*
 - [Philip Gordon, the foreign policy pragmatist with Kamala Harris’s ear](a15640d4-0fa7-4124-b760-6eef7f35928b.md) · *ft*
+- [Defections leave South Africa’s radical EFF party at risk of ‘imploding’](db231d42-d41a-410e-a1b9-cbda1d887c90.md) · *ft*
+- [How fashion shaped Black diasporic cultures](c3faa68f-0cf4-4988-b5c1-14052ce8999f.md) · *ft*
 - [Germany’s far-left disrupter claims credit for limiting aid to Ukraine](08897b03-54f3-4559-92d1-15de0b4b7973.md) · *ft*
+- [What Jay Powell should say at Jackson Hole](b2941304-c3cd-491b-8fad-94be7296f958.md) · *ft*
+- [Selling financial freedom: a brash breed of influencers appeal to Gen Z investors](f6e24a80-d227-46b5-8794-745ffcc09980.md) · *technology*
 - [The ‘altnet’ threat to BT is overdone](8e0c00d3-823d-4888-aced-f15e01f4e0f6.md) · *lex*
 - [The new $50K perk for junior lawyers](75607895-005b-4142-ab97-8d864eea3649.md) · *ft*
+- [Creation Lake by Rachel Kushner — eco-philosophy and dirty tricks](6af876fe-d3f5-4f34-aae7-a48e34fb49fd.md) · *ft*
+- [Your boss is not your parent](82fa3c11-baf8-4e3c-83bb-8e4b6193c882.md) · *ft*
+- [Scraping soot from palm trees: climate change is shaking up European travel](16abd7a4-3778-4b5b-bb57-8d7991e12952.md) · *ft*
 - [MSCI axes dozens more Chinese stocks from global indices](849bd1e6-3adc-4867-b417-ca52dc64520c.md) · *equities*
 - [Robot sex, murder and inspiring interiors: the dystopian allure of TV’s Sunny](e0035edc-17e2-4676-a85f-6bf8aee8f207.md) · *ft*
 - [If populations are declining — how can investors make the most of it?](11d4665b-5476-40b4-ba6f-be243f3fb441.md) · *equities*
 - [Transcript: Ukraine wrongfoots Russia in Kursk](2145cf0b-7137-46c8-b401-22726b67f038.md) · *ft*
+- [Tech industry taps old power stations to expand AI infrastructure](d2bbcdc9-7282-43ea-84f7-250aab6a8a43.md) · *technology*
+- [Transcript: The trouble with deepfakes — liar’s dividend](7f22ce59-1c6c-4d84-bca8-dc539992e286.md) · *ft*
+- [Japan opens for (foreign) business](70620951-08de-4cea-b617-1e5deecf7c59.md) · *ft*
+- [The trouble with deepfakes: Liar’s dividend](d52fd709-0087-4ded-8554-41dab1160a0b.md) · *technology*
 - [Ukraine wrongfoots Russia in Kursk](3767e0c4-8ced-4ec0-a94c-c28e557b933b.md) · *ft*
+- [Transcript: Japan opens for (foreign) business](59c1ca89-4f80-4fdf-8456-2b4350e7952f.md) · *ft*
 - [FTAV’s further reading](8e2cfdb7-b591-4d58-999f-7a4d6456f125.md) · *alphaville*
 - [Gold as hedge](3e7f2ecb-7cac-44ae-b050-e14ca9107713.md) · *unhedged*
+- [Deutsche Bank settles with 60% of claimants in more than decade-long Postbank case](1fe81c3c-0f10-44bf-97ea-83cf8c872246.md) · *ft*
+- [Samer Iskandar, FT correspondent, 1967-2024](f0b67710-1032-42f4-bb1c-da18eca03957.md) · *ft*
 - [China becomes a player in console games](54e8f139-9244-4e19-8652-2b574738a728.md) · *technology*
+- [Israeli jets strike Lebanon in response to Hizbollah rocket barrage](eb281b2a-196c-4b14-a9ee-d10efa61232a.md) · *ft*
+- [James Cleverly should be Tory party’s obvious pick for leader](e7b09e2b-45a2-4405-b196-93d8c8055c0d.md) · *ft*
+- [Bodies of Mike Lynch and four yacht guests pulled from Bayesian wreck](9f6d3a9a-32a6-4fba-8587-c1bca097957d.md) · *technology*
 - [Hedge funds are consciously uncoupling from the Mag7](7d48e551-73d3-4b89-ba24-4d9119df87d0.md) · *alphaville*
+- [Bank of Japan on course for one more rate rise in 2024](7e0ece83-e680-49c1-a920-3f8f810dbc29.md) · *ft*
+- [Maths and English GCSE failure rates near 40%](7b186efc-744d-4fae-8501-4e90c272529c.md) · *ft*
 - [The world’s best shops for creatives](67ede7d9-1e31-4592-869e-d46dd313ea8c.md) · *ft*
+- [What Kamala Harris can learn from Al Gore](f1f3b1b7-cb7b-4188-aeb4-55becc98e088.md) · *ft*
+- [Mr Hayward’s Manual of Modern Manners](450f1f18-fdba-49c9-b820-b180d901decc.md) · *ft*
 - [Labour disputes threaten ‘earthquake’ disruption in US supply chains](53b52808-a03d-48ec-b053-e45c031aba64.md) · *ft*
+- [Kamala Harris and America’s broken capitalism](41d31b4b-b0bd-4971-9f0f-543990a27103.md) · *ft*
 - [Rishi Sunak’s government ramped up returns of migrants in final year](826440d2-bd3f-4272-8424-53711b1f3b44.md) · *ft*
 - [What an epic 18th-century scientific row teaches us today](401878ee-3ceb-4554-997d-7f860091e51e.md) · *technology*
 - [Do not blame the proxy advisers for bust-ups over executive pay](d05675b8-93c9-4aa4-8aae-f124f82b7dd9.md) · *lex*
+- [Bayesian maker says crew should have had time to rescue passengers](cb83948a-1447-4eb7-8c29-27d1c78b6c23.md) · *ft*
 - [Travelodge hit by rail strikes, bad weather and fewer events in London](36977c87-cc2c-4974-bfd4-3c9174bb1295.md) · *ft*
+- [UK rejects calls for EU youth movement deal](2f20fe68-cd3a-41e9-988a-87befc2cb63c.md) · *ft*
 - [Minutes leave ECB on course for a September rate cut](ffb78221-41c8-4acd-be3b-56dd89dcd420.md) · *ft*
+- [Beyond ‘weird’: Walz intensifies Trump criticism in convention debut](d170bfaf-457a-4a9e-8bdd-d3630dd84e7e.md) · *ft*
 - [BT still has a big pension problem](92ef1798-e79d-45c8-acfa-958b7962dab1.md) · *alphaville*
 - [JD Sports sales jump after strong growth in US](39b0bdec-2ab4-4f72-9a67-b81600e7565d.md) · *ft*
 - [Blink Twice film review — Channing Tatum convinces as a super-rich sex offender](1b7a9178-5c2d-4786-bfe5-51a36caf0765.md) · *ft*
+- [Widow Clicquot film review — champagne brand biopic comes out flat](9011f82b-5e64-44a3-8de0-855c7e7b53ea.md) · *ft*
 - [Cuckoo film review — glossy hotel horror gives The Shining a bizarre Bavarian twist](f2328ddc-c77d-4960-bbd0-1b4b40fb468b.md) · *ft*
 - [Between the Temples film review — odd-couple comedy plays like loose Jewish jazz](db7b02ee-bb51-4e0d-aec3-d723c5f13e9a.md) · *ft*
 - [Taiwan’s top security officials make secret trip to US for talks](c4c5f7b3-9506-422b-a892-7b89e90a1631.md) · *ft*
+- [Labour gives green light to 20mph zones](96c8fc18-99c8-410b-997f-3455aef2b507.md) · *ft*
+- [Jack Lowden is remarkable in dark comedy The Fifth Step — Edinburgh review](f5b4803e-baa9-4817-94eb-ccfbb2d59f34.md) · *ft*
 - [German cruise ship builder Meyer Werft nears government rescue](02adf521-06c4-4555-b87d-8e0d5c2f22b7.md) · *ft*
+- [World’s second-largest diamond found in Botswana](8526290f-59cd-4ab3-a2a1-396bb7f6f3cc.md) · *markets*
+- [Labour must have the courage of its convictions on prisons](93ed5c6e-6d59-416c-b76d-3edf6c8207b7.md) · *ft*
+- [Gatwick airport waits for approval to expand as business booms](fbc44273-c3ab-4ed9-bce3-da404f129e45.md) · *ft*
 - [Establishment ‘lawfare’ is holding back Thailand’s economy](3df078d7-f105-4a77-9626-93a7488ea276.md) · *ft-view*
+- [FirstFT quiz: the week in news](efe346a3-8356-474b-a8cc-47dd08387f71.md) · *ft*
 - [Nestlé chief executive Mark Schneider to step down](b2bfa1d7-e34b-46d6-bbeb-42bb6ea28720.md) · *ft*
 - [The American dream needs an update](8c5b8156-1351-48ba-8d90-b2209a48fc8f.md) · *gillian-tett*
 - [BLS BLS BLS](11545cf6-f2ee-4e3a-90e7-fc8b1962073c.md) · *alphaville*
 - [TD Bank stumbles as it accrues $3bn in charges over alleged compliance failures](6fc90de3-2d4c-41c9-b0bd-2677fc51ac5d.md) · *lex*
+- [We are a long way from truly open-source AI](c7ab2cf3-deaf-4de4-9dc7-46eadc84e2a0.md) · *technology*
+- [Top Fed official warns against ‘self-fulfilling’ pessimism on US economy](262929cf-dd93-4171-aeea-941cbcc24e0b.md) · *ft*
+- [Climate policy success needs mix of three factors, study finds](8095afce-13eb-4b94-8ea7-1fd1a90bd99b.md) · *ft*
+- [Gaza protesters seek to overshadow Kamala Harris’s primetime Chicago speech](886910fc-cba9-4d0c-a0cb-934eda01a1cd.md) · *ft*
+- [What will Jay Powell say at Jackson Hole?](e3e433b7-5ffd-4f63-a44b-4a1ebbf2c907.md) · *markets*
 - [AstraZeneca threatens to move UK vaccine manufacturing to US](5fb1a49d-5946-404f-9019-859ca031cd09.md) · *ft*
+- [Uber partners with GM’s Cruise to offer self-driving car rides](ec2fccc5-2911-4745-a1da-2c94bd9fa472.md) · *technology*
+- [Kamala Harris vows to ‘strengthen, not abdicate’ US global leadership](5d50d474-dc4d-4504-8002-7a81874153a8.md) · *ft*
+- [Transcript: What will Jay Powell say at Jackson Hole?](c65a7f91-cabd-4938-9ec0-1eb88c036fe6.md) · *ft*
 - [FirstFT: Kamala Harris lays out positions on China, Ukraine and Gaza](9fb1124a-66b6-4861-9aaa-2adf95aa173d.md) · *ft*
+- [Mexico’s president slams US ambassador’s ‘disrespectful’ criticism](2adb2ce3-478d-4524-9e41-ee93b5969f79.md) · *ft*
+- [Correction: Angolan rail­way line](31dd3aef-edac-4011-bab8-9e2da8ddbd6b.md) · *ft*
+- [Javier Milei suffers defeat on pension spending in Argentina’s senate](75d061e4-ccea-4bdb-bbbc-5f6982cbd595.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](12f70cba-5079-4b53-8fe2-75c3e69685fa.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](2201514b-70a5-41d2-bbcd-47a345d49787.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](30948ca7-25b6-471f-a4b8-0f22fd1c3081.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](372942b2-cc9f-45e4-bc9a-dfe3e5cd8bf9.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](3768a4e7-01cf-4c98-901a-a1c7800b9eb4.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](39a7fe9e-8b72-4b39-8889-65029fb433e9.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](3bf0a594-ad1b-4de4-8234-9a916e2821f2.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](3fec5d62-16b0-44c4-8916-bb6b06240a11.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](417401ad-a5aa-4c37-8d32-a1584b6d933f.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](439ecece-772d-4b9f-bed2-c70d23acb228.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](4529cce4-c343-4179-a08c-1d9f49fa4701.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](4dc14dc6-48ca-4919-af42-4f189b1e6160.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](4f0730d3-2c36-47cc-8aaf-bfd2385a0b61.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](553152fb-6b80-49aa-8b1d-b2b6aae7f28b.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](5bdf309f-230a-4da6-8376-7f056d35170e.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](72146cc6-f7db-4663-a3f2-20d9a6afce9f.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](98381044-8ed5-4469-856c-547e9c0b867a.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](9db1bdb4-6dfc-4496-9852-47acd6183398.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](aad7cb64-2508-418c-8b4a-fbcbcbe86128.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](b52f33d1-ea74-48cc-8718-bc095dfe960d.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](ba97369b-460c-4c4e-b0c6-6605d7cbfe6e.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](da28eaa5-c1ae-4e0b-a435-e1e32b8967e6.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](e7eeca83-d5d2-4771-9c0d-c79418f22182.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](f652a5de-baea-46a5-8a6a-c01c3f5a57b7.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](f74a6cdd-cc11-4b8f-8e3b-cd1078b5f772.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](f84f4eff-0ab3-4e6e-b28b-35564e0c0ebd.md) · *ft*
+- [FT Crossword: Number 17,822](ce1e227d-9932-4350-b6bf-58088b84f0ba.md) · *ft*

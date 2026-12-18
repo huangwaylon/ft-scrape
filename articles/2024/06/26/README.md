@@ -1,8 +1,9 @@
 # 2024-06-26
 
-178 articles · [June 2024](../README.md)
+213 articles · [June 2024](../README.md)
 
 - [Letter: Delaying deforestation rules is in no one’s interest](99726e1c-6ab4-4508-b633-3e2e6c5d04f9.md) · *ft*
+- [Letter: Taxing foreigners on their global assets has no logic](784336c3-0c23-47f3-8141-0f30bc6f9479.md) · *ft*
 - [Letter: Gross domestic product — per capita or per robot](6775aced-f69e-45a8-b51f-2bae5e7c2fec.md) · *ft*
 - [Letter: Posting on LinkedIn — but where’s the fun in that?](7b7a5536-3b09-459c-ac94-1549f250b27f.md) · *ft*
 - [Letter: America’s C-suite bosses are deluding themselves](6ad079ef-0607-41fc-9756-d9d6680330ed.md) · *ft*
@@ -14,15 +15,18 @@
 - [Democratic ‘Squad’ member loses New York primary on split over Gaza war](c02ab7a9-5826-4ddf-8642-5f3ed6b478ee.md) · *ft*
 - [Julian Assange lands in Australia after walking free from US court](d703dfac-fd3d-4d2f-b88e-8dfc6164c85f.md) · *ft*
 - [London’s Friday travel discount had limited effect on capital’s commuters](ece83f43-f094-4229-9b1c-336a6cf0ce1f.md) · *ft*
+- [GB Energy has opportunity to lead on new tech, says Labour donor](2265be8f-f211-4ca8-b3a9-2478040a15b0.md) · *ft*
 - [Combined support for Labour and Tories hits lowest since 1918](ceb634f5-cf02-47ca-9bc4-77ec672c6d3b.md) · *ft*
 - [The world’s favourite watches](4b0825f5-133c-4a44-8996-a236edb883d8.md) · *ft*
 - [Will Exxon make or break Guyana?](0cd147e8-914e-4103-ba65-22e0ee757eef.md) · *ft*
+- [The Retreat, Ep. 5: The Insiders](ad5c47d8-f9a6-468a-b524-be21c167d423.md) · *ft*
 - [What Shein needs to avoid a London IPO bust](5aa0f10c-6ed9-4a20-a642-cc757934a442.md) · *lex*
 - [Should I pay into a Jisa or a junior Sipp for my grandchildren?](4a21f491-04ee-4f1c-86dc-0841fc57f60a.md) · *ft*
 - [Giorgia Meloni and Emmanuel Macron jostle over influential EU economic job](48540452-38f9-4389-ad9b-f6b2e2662e7d.md) · *ft*
 - [Companies slash borrowing costs on $400bn of US junk loans](866cfe14-0512-4411-b843-7aa0bf8a642a.md) · *markets*
 - [Strategic interests galvanise Gulf’s renewables spending](275ad801-0862-4123-8028-158ec18205f0.md) · *markets*
 - [Collector Hassanein Hiridjee: ‘I’m trying to organise an art scene, practically from zero’](f7ccec95-411d-4755-9839-32c9a23bab4c.md) · *ft*
+- [A legal threat overhanging London market’s revival bid](a106d199-4a72-4b80-ab33-8133fcf5439e.md) · *ft*
 - [Big Oil under pressure to recalibrate green transition goals](7e09562f-01a4-4d67-a76a-425656ee127a.md) · *markets*
 - [Scaffolding — a love letter to Paris, full of passion and ideas](e9c35944-fcbd-4076-97e9-1454030ad9cc.md) · *ft*
 - [Fashion gets fruity](7bd062ea-29da-4172-9512-b6909dc893f2.md) · *ft*
@@ -33,12 +37,16 @@
 - [Heat deaths to mount as world risks warmest summer on record](c030776b-c974-4e3c-b9b5-1f614d23013d.md) · *ft*
 - [Coal focus damps hopes of China’s climate ambition](b0e3c55d-9947-4826-bc1a-32c875368ab5.md) · *ft*
 - [Clean tech investment set to hit $2tn in 2024](b91d8041-6b25-4541-838d-ad408d8f13ce.md) · *ft*
+- [Cities on screen: Melbourne’s starring roles](16cdb036-e34f-4f54-821d-22b587648b1f.md) · *ft*
 - [Transcript: The Retreat — Bonus — The Insiders](0b1e26b4-f6ae-44eb-b3f4-ca66fcba2371.md) · *ft*
 - [Transcript: Will Exxon make or break Guyana?](a96ae9c3-1013-4dbb-b2df-8ae7e9ab03c3.md) · *ft*
 - [World headed for ‘food wars’, warns major commodities trader](64ee15d1-c61e-4f48-b6ce-58956176beb0.md) · *markets*
+- [Paula Modersohn-Becker, Neue Galerie review — revelatory retrospective of an artistic life cut short](1549ee57-29c0-470a-9a9b-03ea76ea2b3a.md) · *ft*
 - [Slovak PM Robert Fico accused of doing Russia’s bidding](a4607c73-7bd3-4ab8-bc56-d1dc92ed6d2b.md) · *ft*
 - [12 start-ups tackling the energy transition](cb95e460-8966-41c6-a33f-0c83340b908c.md) · *ft*
 - [Ex-Segantii trader told Morgan Stanley banker: ‘I know who my daddy is’, court filings claim](60d45471-29a1-4b5a-a465-9655dae6027a.md) · *ft*
+- [SEC’s Gary Gensler on his agenda: ‘If the courts adjust, we adjust’](6da67e76-8586-4e17-8852-3f32941cf51f.md) · *markets*
+- [The mystery trader and the Morgan Stanley probe](98ebefb6-cccd-4162-9c33-823df8e034d9.md) · *ft*
 - [Wanted: new soldiers for Europe’s shrinking armies](f9dc7922-8d5c-4f29-90f3-6a5d27311c1c.md) · *ft*
 - [Albany, London’s island of old-world discretion](ea65869c-6a6e-4776-8858-b97ef3cbaf79.md) · *ft*
 - [Brussels strikes back against Big Tech](25b08e08-9416-4c49-a9d7-cefa1ae7eaf8.md) · *ft*
@@ -47,32 +55,47 @@
 - [FTAV’s further reading](0572cc7b-e86d-4dc5-a8f4-020ae8fce949.md) · *alphaville*
 - [Why don’t homebuilders build more homes?](32620581-b883-49bc-a536-5a6c3af9c94a.md) · *unhedged*
 - [Sunak vs Starmer election debate: as it happened](01c975c8-a631-4818-a618-21c41791376c.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](061b781e-d4ab-4b55-903a-b2eb31138ab4.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](07a347ae-3b38-4ac7-bf1e-d3f51a872af1.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](07f5a594-3c6f-4f60-8763-33da7e7d3275.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](096de323-eb85-472b-85e9-7672c8e2e93c.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](0a421295-4994-4c9f-b2fa-fd3a2848889c.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](0c943f0e-bd36-403f-9909-497127b3becc.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](0e2a642a-a267-4a5a-ab99-cc09b0139c8b.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](0f2f772b-0627-456a-a61a-476e761fabca.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](12db8372-5a62-442e-86fb-1b0977cb5bed.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](14e478a7-329e-40e4-9561-4c9abff00684.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](1a74bbef-9488-48af-923d-76c4e8af3d14.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](1f7cb655-8950-4361-9281-d7aea3d6a06f.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](240768d9-f444-4e61-9d75-9bce23420828.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](35991e9b-4218-46a4-bcf3-abbafb94a3b4.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](492035d0-1b58-48c9-98b0-cd4a96ffdccd.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](526983ba-82de-40e1-a1e6-8cbc557b1b39.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](6003b82e-5a34-4e0f-a7ce-196f627879a5.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](6c69ec60-65ff-489e-97a7-bc2bef83dd57.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](703123ac-8084-443b-b542-42111b785fcb.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](7de16fb1-1d52-4b92-8dbb-3ea839696e93.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](7e035088-e374-466b-b81d-6f3289e0e6e5.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](7efdf4dc-6659-47a8-b53e-de1d451c7c94.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](8529d7c3-0698-4f82-9621-39f6c823a440.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](8829d0bc-27f7-44c4-a747-b9ea9fca8035.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](98288142-f4a4-4ec4-acc7-2405395dfbd5.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](9868d92c-8d5d-4362-b61e-da0766a89008.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](99ac62cd-258f-4e6d-8ecb-66df8bea6374.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](a223ab91-9e45-407b-995c-559f130b158f.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](b00e2352-3d7c-482c-9da5-2a5f4ad00beb.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](b5531b0f-d5e0-47da-b139-3e1ec15eb253.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](be8e8a8c-1cf4-4fbc-8eb8-f3e5bc698887.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](c147a0e0-690f-4d15-9a17-db4b9e3e9b08.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](c430c84b-05d2-4f33-8788-6f80facfc5f6.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](ca0bbf6f-576c-4df2-9139-f8dbe2198539.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](cdb8ff9e-5018-4681-a452-0f5acbbb2982.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](dfbd770e-44d8-4ca1-b050-09c2fc539c4b.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](e4305b0c-83c1-4bae-8dbc-ff0cd49e1fd9.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](e9a9f9f7-c53c-4f1c-8365-98ab9c7bb701.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](ec611273-9c51-44c4-926a-b679697391b1.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](efad8ac2-6d8a-4897-9526-51d3aca34b8d.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](f13d6284-0b54-4bec-a06f-667e47ab0c3a.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](f1f3cde5-f98e-42f5-82cb-6038414049dd.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](f533ac65-f392-4021-a1a9-8a976ac04779.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](fabec5a3-1655-4cae-8ae2-ad6c935a87fe.md) · *ft*
@@ -90,6 +113,7 @@
 - [Bulgaria and Romania fail economic tests to join euro](c38b1284-5bb7-42c0-a1cb-68a9aa1bb718.md) · *markets*
 - [Burkina Faso junta struggles to contain jihadi violence](a5b84721-6024-419b-acec-00109f5ed2fa.md) · *ft*
 - [Why insurance companies want to be your best friends](2820a60d-5e47-4122-89c7-bb0bdac9a8a5.md) · *ft*
+- [Biden and Trump tariffs would push up inflation, warn freight bosses](1b9cd550-c411-44f4-92a7-881ce5e86ad2.md) · *ft*
 - [Hot indie studio A24 scores $3.5bn valuation after Josh Kushner infusion](3808abf2-d96a-4229-9790-2bacce48b790.md) · *ft*
 - [Investors take companies to task over nature risks](2b5e9f6c-1509-4839-9baf-78ae969e6635.md) · *markets*
 - [Two years to ‘skelp’ Scottish nationalism](921107ec-a028-4d46-a86c-ec7a765b3177.md) · *ft*
@@ -101,6 +125,7 @@
 - [The Constituent, Old Vic review — James Corden stars in a riveting and timely political drama](756ee0c4-bb9c-43ee-9090-401d1b55286e.md) · *ft*
 - [Hot property: five homes for sale with tennis courts](21023863-bdcd-4e04-a894-be56979b0653.md) · *ft*
 - [Japanese yen falls to weakest level since 1986](5ec13d57-6bee-4e44-ab34-77370b0ec59c.md) · *markets*
+- [The economic consequences of Mr Trump](0843c60e-161c-4471-a03b-1b3f2f44a87b.md) · *ft*
 - [Alliance Trust and Witan join forces to create £5bn investment trust](40c4051e-b20d-4486-9fa7-a448ac61f581.md) · *markets*
 - [Sri Lanka reaches deal with creditor nations over $5.8bn of debt](e4c3c9bc-ba68-4a46-99a8-4ffb651e0dc7.md) · *markets*
 - [FCA urged to block Shein London listing over forced-labour concerns](4e7d8b28-0fd8-457f-9e96-cc01f0ec10fb.md) · *markets*
@@ -109,10 +134,13 @@
 - [LGIM to sell some Glencore shares on concerns over coal production](411310c0-d319-46b3-ab68-0ad62f882a21.md) · *markets*
 - [US ammunitions battle intensifies as MNC raises bid for Vista Outdoor](141f5c4d-8319-44d5-a7b5-bb09473452ee.md) · *ft*
 - [Kyoto, Stratford-upon-Avon review — RSC makes compelling drama out of climate-change crisis](17eb4760-f659-44eb-bf94-92fcb805913c.md) · *ft*
+- [Giorgia Meloni warns of ‘fragile majority’ for von der Leyen 2.0](02d6ada7-2ec4-4f45-a121-5d987103c674.md) · *ft*
+- [Swastikas and jackboots: an emboldened far right visits Buchenwald](0c2a60fe-9944-4629-ad47-6fe55551370f.md) · *ft*
 - [Haleon to sell non-US nicotine replacement business for £500mn](498a14ce-708a-4f7c-95df-300c73ab3ae9.md) · *ft*
 - [Composer Michael Berkeley is joined by famous friends on ‘Collaborations’ — review](3481abad-27c7-4402-ab2d-b1ae8f14e7c3.md) · *ft*
 - [Supacell TV review — south London superheroes feel the power](a43ae9e8-c5ed-4830-a920-843b65be51cf.md) · *ft*
 - [Volkswagen tries to play catch-up with Rivian deal](c21eb675-28ce-42c8-83e2-0b1265c3f461.md) · *lex*
+- [KKR bids to take control of corporate PR firm from WPP](2c3c6055-f898-4593-b6c6-80174f7876b5.md) · *markets*
 - [The Bounds, Royal Court theatre review — politics and power in Tudor football drama](cde2105b-6a7a-4069-9b6b-645079534430.md) · *ft*
 - [My Father’s Fable, Bush Theatre review — family tensions seethe in sizzling new play](7605c685-98fb-441b-82d4-0834985cd090.md) · *ft*
 - [Hiatus Kaiyote: Love Heart Cheat Code album review — a party soundtrack for hot nights](1d2f9067-7fa9-461a-98fc-3307ef456674.md) · *ft*
@@ -123,9 +151,13 @@
 - [How to stop overreacting at work](2c599de1-00c2-4ecd-b953-c47c559ed720.md) · *ft*
 - [Kenya’s president drops tax rises after deadly protests](0aa8780f-e50d-4238-9fca-431cc4e978eb.md) · *ft*
 - [A hotter world is a negative-sum game](ec475dcc-580f-4594-8491-c0e4b8542508.md) · *ft-view*
+- [NYSE trading glitch costs Interactive Brokers $48mn](acff8085-4c3b-472e-be2c-18bb65b86a35.md) · *markets* (equities)
 - [Business bridles at cost of green transition](f41bd09a-a870-49fa-8a85-6138c6469d56.md) · *ft*
+- [London court to judge good faith of convicted Vatican financier](3095e820-ba1e-4079-921b-4505db962021.md) · *ft*
 - [Net zero target will cost ‘hundreds of billions’, Labour MP says in leaked recording](27c75932-80cd-43af-88fe-b9a77587f3e8.md) · *ft*
+- [Boeing rejects claims Nasa crew ‘stranded’ by spacecraft](0a2ab3bc-03cc-499c-82f8-50cfe1a52103.md) · *ft*
 - [Geordie Greig accuses Daily Mail of giving Conservative party easy coverage](6356c41e-1a12-4f68-9e0e-6bbde7d2aade.md) · *ft*
+- [French far-right leader Jordan Bardella vows ‘cultural battle’ and demands EU rebate](b54d149e-3329-4fbd-97a9-7d5aebb6fbad.md) · *ft*
 - [Honduras’s ex-president sentenced to 45 years in cocaine trafficking case](560306d3-f92a-499d-a961-4337db55d694.md) · *ft*
 - [US Supreme Court error appears to reveal setback for Idaho abortion ban](1084cc43-2e6a-4702-8ed2-7b645309b499.md) · *ft*
 - [Top US banks withstand annual ritual of Federal Reserve ‘stress tests’](ba8980db-2f9e-472f-98b1-37268ac0f652.md) · *markets*
@@ -138,6 +170,7 @@
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](0096033e-3e5d-4d89-b027-6009fa3b77bb.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](09834ab7-d688-4b48-938d-eca8e0e21510.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](0e042bb1-4cdc-482e-a033-30446a822b9b.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](0ee08ff1-630e-4b98-a462-81b5ce7dae38.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](18e0538b-2317-41b9-b202-4e58a13b8f2e.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](1d86461c-d3b0-4799-9075-2905df4efb0b.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](203d5726-87fc-4953-bb5e-c0908398e90d.md) · *ft*
@@ -160,6 +193,7 @@
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](860552dd-6487-41c3-8621-707bdc6b0902.md) · *equities*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](89857f2a-e0b6-4f64-8039-c74da9dc128b.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](8d0a6693-4dc5-4863-918c-e28b6d658ac1.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](8fe7fa7c-71e7-4eb8-b534-5a8f8975a550.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](9495e98b-9a21-4534-bcb4-55001238479e.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](95c549bb-5a81-457a-9d12-c526912a6a00.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](a15d7195-d95d-4ac8-b398-6056ea996dba.md) · *ft*
@@ -178,5 +212,6 @@
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](e6ce3792-2f34-4ff3-a0bb-cad56b337d75.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](f355f59e-2552-402e-8c38-e5da72026677.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](f3e0bb7a-9bcd-4be1-a9a2-69307eb4ab2a.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](f57ea115-bfc6-4e3a-a1f6-baa4b622104f.md) · *ft*
 - [Police take over ‘small number’ of cases in election betting scandal](ec2b7973-9ec3-43a2-9539-87e79acc4dae.md) · *ft*
 - [FT Crossword: Number 17,773](5664128b-2306-40b1-9d09-f8370ab773e8.md) · *ft*

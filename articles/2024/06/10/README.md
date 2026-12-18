@@ -1,6 +1,6 @@
 # 2024-06-10
 
-184 articles · [June 2024](../README.md)
+185 articles · [June 2024](../README.md)
 
 - [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](0eaf3077-9628-4dcf-848a-f0d0a49913dc.md) · *ft*
 - [News updates from June 10: European markets gyrate on election developments; Apple announces OpenAI partnership](19818987-c754-4d6a-b434-8f66c8aef2ff.md) · *ft*
@@ -183,6 +183,7 @@
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](ded47d63-ccca-4d96-a54e-ee03e06bc1a1.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](e18b4502-1fde-4041-a61b-66a1eea8a3e9.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](e3b0dc49-6db1-4ecc-9b73-5e03da2e28a6.md) · *ft*
+- [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](ec1704db-7d44-4909-8514-65175d8b445f.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](fa96e52d-3b1f-4823-a22f-6572a5bb9422.md) · *ft*
 - [News updates from June 11: Hunter Biden convicted on criminal gun charges; Four US college teachers stabbed in China](fb7814fc-429f-4121-b0db-721d55a4653f.md) · *ft*
 - [FT Crossword: Number 17,759](ec427e42-c12d-41a4-b1fb-165cc6360bb2.md) · *ft*

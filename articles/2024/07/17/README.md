@@ -1,31 +1,48 @@
 # 2024-07-17
 
-124 articles · [July 2024](../README.md)
+197 articles · [July 2024](../README.md)
 
 - [Letter: How a box-ticking exercise could solve funding crisis](0598a30a-1440-40fc-b1fe-57ae8b74b8e1.md) · *ft*
 - [Letter: Bosses must be proactive in training staff to use AI](ee8b752a-ba3e-4ecd-9a1f-2964828a73de.md) · *ft*
+- [Letter: Jobcentre reform should move beyond benefits](1e5c88f3-081e-4571-976e-a14a72f7c855.md) · *ft*
 - [Letter: Positives of democracy eclipse its many challenges](fe31e083-6050-45c0-8e6e-950872b809ac.md) · *ft*
 - [Letter: Jitters over ‘shadow banks’ misconstrue stability risk](b5e5a012-d27e-4047-a377-04c8082cc2d2.md) · *ft*
+- [Letter: Ambani wedding frenzy signals India is among elite](99b3a7f5-cc90-4a16-851b-f8b574e48c38.md) · *ft*
 - [Letter: Labour’s vague victory undermines its mandate](4839bdb8-2e60-4a3e-9285-171d3009c65a.md) · *ft*
 - [Letter: Equality funds falter when they lack context](22228c55-bd1a-4654-a9d8-2745c65e901c.md) · *ft*
 - [Correction: Ken Griffin](f1bfe814-f716-4fa7-936c-7ce00b19c942.md) · *ft*
 - [Correction: Quantum­S­cape](9fde7b87-ff32-4ae5-86f4-006bd07e0faf.md) · *ft*
 - [Donald Trump warns US Fed chair not to cut rates before the election](11bc931f-5c5e-4e3c-9ceb-9bdca25430ad.md) · *ft*
 - [Island of riches: Taiwan reaps benefits of AI boom](bfdd0306-1235-4a82-b802-69be03f9d822.md) · *technology*
+- [Transcript: How much should a leader know about their team?](25d88828-d383-46c1-b98b-23d5e5722db4.md) · *ft*
 - [Former rivals back Donald Trump in show of Republican unity](c45ebdaa-10ba-4535-b2c8-48ea8baa3f35.md) · *ft*
 - [UK can adjust public debt rule to ease impact of BoE losses, say investors](04702b00-c6c4-4f49-9f68-c2776e4b8247.md) · *markets*
+- [Investors brace for £10bn of Thames Water debt falling to junk](33bf0dcc-d1c5-4869-ae0e-a709f43075ce.md) · *markets*
 - [What the City of London wants from Labour](28b5095b-0e92-444e-a214-9e12d8d403f5.md) · *ft*
+- [Nigeria gambles with economic shock therapy](e8aa2b9b-74ec-42f1-ab6e-be25497fe165.md) · *ft*
 - [Why do we keep the junk we inherit?](41acfea8-0ffd-4499-aaff-2fecccb7da16.md) · *ft*
 - [Fondation Beyeler’s latest show is conceptual, delightful and never stops changing — review](342eb4b1-2599-4664-89d8-44982c4bd5a5.md) · *ft*
 - [Sales of used electric cars soar in UK as prices tumble](1c0e4528-92c9-4f56-adc9-d7420ae20b67.md) · *ft*
 - [‘Godmother of AI’ Fei-Fei Li builds $1bn start-up in 4 months](0b210299-4659-4055-8d81-5a493e85432f.md) · *technology*
+- [The City’s development needs to heed history](576ab61e-3bf5-4add-bb69-6de738fe7339.md) · *ft*
 - [Fund managers forgo billions in fees in race to the bottom](4d6e0964-1f99-4d5e-9a69-222d75c15874.md) · *markets*
+- [Wall Street reports best quarter for investment banking in 2 years](970d86e0-e728-49e4-b300-670685a479a8.md) · *ft*
 - [Climate tech explained: direct air capture](34666581-5d1c-4171-aac4-6cad19668c09.md) · *ft*
 - [Sceptical investors will decide fate of FTSE overhaul](f947e35e-b18f-47bd-9973-a50d259b712c.md) · *equities*
+- [Struggling bitcoin miners seek deals with AI companies](a3e02262-11ea-4125-a38d-b13dbb86767e.md) · *markets* (technology)
 - [Climate tech explained: methane inhibitors](b8f53d51-967c-442b-a704-9dd395397530.md) · *ft*
 - [Brussels keeps pressure on France to cut spending despite political turmoil](9f2a3fdc-f91e-4e59-a4f1-f9b63f152d2e.md) · *ft*
+- [Bank of Spain vacancy leaves ECB missing a rate-setter](52b838e4-1e0d-466d-b8f2-820137ebeebb.md) · *ft*
+- [Climate tech explained: low-emission steel plants](735d00a8-678f-4e0c-8dcc-9d82518299ed.md) · *markets*
 - [The independence of the Fed is critical for the US](b58963ab-83d0-4685-9708-fb5102ad00e4.md) · *ft*
+- [How can my parents help pay my children’s school fees?](b227e0dd-c9f3-4d7e-9157-7cdd426aff18.md) · *ft*
+- [Lost Decade — how the US fell behind in checking China](221c972b-c220-492d-a9e1-1af6a051c01f.md) · *ft*
+- [Climate tech explained: grid-scale battery storage](7f8a1a4e-e5a9-4f18-9473-9f0c08e3dc76.md) · *ft*
+- [Investors grapple with the Trump trade](743ab0da-9a08-467e-aafd-7582b265e8aa.md) · *markets*
 - [What do we gain from going back to the Moon?](a4613e9e-a89d-43a3-9046-f4f373729f36.md) · *ft*
+- [The virtues of the vegetable cocktail](54bf64eb-2be0-4c43-b9cb-36952fd498c7.md) · *ft*
+- [Bill Ackman’s IPO and X stardom collide](5ecbac4a-ed63-4d95-8895-70ca14178b94.md) · *ft*
+- [Suits or sweater vests? How politicians choose their style](6ec7b16c-3014-4f1b-9a55-8b3c5612c5e4.md) · *ft*
 - [Strict EU sustainable finance rules deter emerging market investment, banks say](8c1657fb-2024-4a3b-bb82-1562fddcdc51.md) · *markets*
 - [PwC loses two-thirds of accounting revenues from clients listed in mainland China](e1664f5b-3987-483c-8620-ef4dca8f3bdd.md) · *ft*
 - [Total hands security contract for $20bn Mozambique gas project to Rwandan state-linked business](d89e861c-3872-4649-afc5-9cb6f53a18d7.md) · *ft*
@@ -33,32 +50,46 @@
 - [Transcript: What the City of London wants from Labour](136c7e48-6ece-4e48-8ba2-d8ebe941603e.md) · *ft*
 - [HSBC promotes Georges Elhedery to chief executive](d929e83b-df6a-4e50-87ed-8445c40fc6b1.md) · *ft*
 - [FTAV’s further reading](73e293ed-c0b4-4d7f-bb44-8cdd00bf775a.md) · *alphaville*
+- [Why a Ukraine vote will test the unity of the EU’s new far-right parties](7710e45c-8d85-4adf-a393-16ea92be7971.md) · *ft*
 - [Passive aggressive: the stockpicking debate that will not die](3d56f2b1-ca59-43f2-a511-e4454aafaeff.md) · *unhedged*
 - [UK becomes first European country to approve lab-grown meat](a9d1390f-93b5-490f-bfd0-af1c73f4d414.md) · *ft*
+- [Pound hits one-year high against dollar after UK inflation holds steady](8e67c1b8-156e-499b-961a-ca6b97dfb955.md) · *ft*
 - [Donald Trump calls for Taiwan to ‘pay’ for its own defence](84f8336e-9b8a-4662-a665-47aa3edb6bc9.md) · *technology*
+- [UN climate chief calls for action after hurricane wrecks his grandmother’s home](663d2788-6572-41d2-a438-43ef5e34ed57.md) · *ft*
 - [UK inflation in June shows lack of progress](1d59ba18-9515-4909-903f-2d892a1755e9.md) · *ft*
+- [Pernod Ricard sells wine brands to focus on premium spirits market](aefeb8d7-ccb5-4b6f-b8e4-48975cb5217d.md) · *ft*
 - [Georges Elhedery: who is HSBC’s new chief executive?](2237db5a-9926-409e-ab7d-6e987e85e7df.md) · *ft*
 - [The fall of Vaughan Gething](030ab763-6548-426b-91b4-05109793620e.md) · *ft*
 - [EssilorLuxottica expands into streetwear with $1.5bn Supreme deal](54d2622a-b778-457e-87ca-9ef61bc83456.md) · *ft*
+- [Brazil to spend record $900mn on local vote as politicians raid budget](d36d2407-15fb-40c6-a63b-307548fbcbd3.md) · *ft*
 - [Isis claims responsibility for deadly attack on mosque in Oman](b7e77703-5fec-4311-82c3-d54240a9e157.md) · *ft*
 - [Putting some flesh on the Hagan-Setser sovereign debt proposal](4efd542e-735f-4352-b5e2-9299463e5206.md) · *alphaville* (markets)
 - [London house prices rise for first time in 12 months](2b1b241d-c9b5-452e-b07a-884980cfdc0e.md) · *ft*
 - [Amazon beats back union bid for UK recognition](ba7ebfe4-0af7-49a7-9b14-d9cf13a0d6bc.md) · *ft*
 - [UK government sets out 40 bills in King’s Speech for ‘decade of national renewal’](63cced06-8f34-4159-807a-c7f9b6e6ac64.md) · *ft*
+- [UK overhauls planning rules in race to build new homes](1cc1d7d0-a0d8-4fbf-9602-dd272090a140.md) · *ft*
 - [King’s Speech: a guide to the UK’s new legislative programme](becaeb4c-1c8a-4f6b-b412-dc93d707cd96.md) · *ft*
 - [Allianz chooses safety in its Asian insurance expansion](b8ac9d0d-3b24-476a-8d5f-f0ad0067ca78.md) · *lex*
 - [My Battle of Hastings — a memoir steeped in English history](79bda590-755e-458f-bfa2-19a428b01627.md) · *ft*
 - [Trump storm batters wind and solar stocks](7c4ac7c1-216c-4d11-855d-2e5edcc90830.md) · *ft*
 - [Sylvain Saudan, ‘skier of the impossible’, 1936-2024](e2631ac4-18ea-46cb-b4a4-ca197dec0854.md) · *ft*
+- [Paris Mayor swims in Seine as city cleans up river for Olympics](db1c7438-f60e-4f2c-8800-02f44dbd120b.md) · *ft*
 - [Prosecutors push for arrest of tech billionaire at centre of K-pop bidding battle](4da75ed8-8a00-4df5-b988-4d2de6506153.md) · *ft*
 - [The seismic small-caps snap-back](6e731ef2-8979-46f8-a4ac-742042d2bab7.md) · *alphaville* (markets, equities)
 - [The best summer hiking gear](c099ee47-0173-47e0-bf8d-7bb738e825b8.md) · *ft*
+- [Italy’s competition watchdog probes Armani and Dior over alleged labour exploitation](f2a0f98b-0f3a-48b6-bcde-cbcff714b959.md) · *ft*
 - [Labour’s UK economic safety net: a new audit regulator and no more bank bailouts](9a2688dc-450b-46d0-817d-bba00e61e2ac.md) · *markets*
 - [Republicans are delighted with Biden](a5dff9e2-a1d7-40f6-9d24-7dce5c1ca92a.md) · *ft*
+- [Brussels concealed Covid vaccine contracts details, court finds](36cc0a5c-6102-4ab5-839d-5dc3fea6ba3c.md) · *ft*
 - [Ministers set out legislation to boost Britons’ retirement savings](c4b9a2a4-1f7a-4e22-b9a8-e9f70d7b31a9.md) · *ft*
 - [How security failings let a would-be assassin shoot Donald Trump](9acf8ed0-9b32-49cc-99e0-dbcab449ad13.md) · *ft*
+- [Labour’s moment to blame, borrow and tax](d45f94b9-5fb5-45f5-8be0-a2ba3fabe69c.md) · *ft*
+- [UAE: A temporary international mission is needed in Gaza](cfef2157-a476-4350-a287-190b25e45159.md) · *ft*
 - [Desperately seeking Swiftflation](85383de4-0b40-41cb-8a51-a3a4c79fc123.md) · *alphaville*
 - [UK’s clean energy sprint will be slow burn for investors](8f5ab834-9b6a-4e35-8021-eec870259337.md) · *lex*
+- [Soft Play: Heavy Jelly album review — rockers return with laughter in the dark](372bc411-5c00-4745-9bc9-d86a62e3da38.md) · *ft*
+- [Al Stewart: Past, Present & Future review — five stars for remastered, decade-hopping album](0eea55ec-c7cf-452c-a642-566fb194d63d.md) · *ft*
+- [Fortescue cuts 700 jobs and drops green hydrogen target](6a3cf923-5948-43bc-9955-47fb45fdabb9.md) · *ft*
 - [How Peter Thiel and Silicon Valley funded the sudden rise of JD Vance](408fb864-5831-4b1d-beef-fd1966b3beed.md) · *technology*
 - [China deploys censors to create socialist AI](10975044-f194-4513-857b-e17491d2a9e9.md) · *technology*
 - [Chip sector caught in battle of AI versus geopolitics](a613d44c-6ea4-4689-a125-c4f1861bc22e.md) · *lex*
@@ -68,6 +99,7 @@
 - [Twisters film review — good-looking stars act up a storm in belated sequel](982a966e-3137-46da-8c99-32d66053f11e.md) · *ft*
 - [Nationwide’s planned £2.9bn Virgin Money takeover boosted by support at AGM](1a22ebd8-3cf9-44d6-b16b-5966bdb5c170.md) · *ft*
 - [Adidas seeking ‘monopoly’ on stripes, New York designer tells London court](a9e2e27b-1ff8-4532-9b59-68e78332e1e0.md) · *ft*
+- [Democracy in Athens — this exhibition is a stress test for our times](86e957db-f5cc-4083-a490-6250af61bfe7.md) · *ft*
 - [Bob Iger and wife Willow Bay strike record deal for US women’s football club](38c33df9-834f-4687-9672-4ff8382d011b.md) · *ft*
 - [Kenya’s populist president has misread the popular mood](3a3d7388-96eb-4aa4-9ab5-4b552f058fbb.md) · *ft*
 - [Bridge: When single suit offers salvation, focus there](9cbebccf-a4a9-44d8-9332-db1cfa7017d9.md) · *ft*
@@ -75,37 +107,65 @@
 - [Fed officials signal cuts ‘getting closer’ as inflation cools](c5546151-7b78-484c-8432-ab35418a0a26.md) · *ft*
 - [Donald Trump Jr plays Republican kingmaker](8e529f88-084d-4929-af1f-0ed3b01fe83b.md) · *ft*
 - [King’s Speech sets out Labour’s plan for growth](1ada5961-6ee5-44f8-962d-006b1a112e65.md) · *martin-wolf*
+- [Can HSBC’s new chief finish what Noel Quinn started?](24cf87a5-f29f-4d90-84f1-01a3f7a07578.md) · *ft*
 - [AI bill and votes at 16 among measures missing from King’s Speech](27bb3936-f2e6-4bb3-89e5-5762e4fbf56c.md) · *technology*
+- [Top Democrats renew push to oust Joe Biden from presidential ticket](6d473b4b-4576-4ce4-9ab7-26d16f2b3b11.md) · *ft*
+- [Fed’s beige book suggests US economy is weakening](8581d62d-209f-4b1c-837a-f46ded15988a.md) · *ft*
 - [Keir Starmer warns Europe needs greater self-reliance on defence](dacd0166-1298-47c8-9ff8-108cc86b1ae2.md) · *ft*
 - [FirstFT: JD Vance lays out protectionist agenda at Republican convention](a5b21211-6460-419b-aa80-545a793f6ed2.md) · *ft*
 - [JD Vance proclaims ‘America first’ as Republicans embrace economic populism](1882d80c-4835-4397-b91f-5218156c3269.md) · *ft*
+- [The Baker’s Wife theatre review — a story of kneading and needing](e47f96b5-4ef5-435e-ab47-508679e38ace.md) · *ft*
+- [What would a Trump-Vance economic agenda look like?](ffbcb42d-476e-4104-939e-97c6b9fa85b3.md) · *ft*
 - [Ken Griffin buys 150mn-year-old stegosaurus for $44.6mn](3766a3d7-0697-4b22-a507-26396438ac01.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](08785c18-eec2-4388-9058-1192d111d114.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](0939494a-7de5-4444-bbf0-d6ab9821de78.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](0a8bd5e6-0c8a-4166-883b-3cd463350aaa.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](139b8d23-4f03-4e9f-85d4-790e2db7b099.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](19a30b9b-9a29-4564-bcf6-2e7a970b7f52.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](1d5c963f-d62a-4b9c-9f9b-d000131b59dd.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](2db3e211-5c1f-4560-98c7-7cfe9790ca1c.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](341f2611-51f0-404c-bb63-bdc737af3411.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](343a0e47-65da-450c-bf7e-fc480016ab7e.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](39dee90a-6d66-4eb2-a08e-9a5f454f636d.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](3a0b6dd1-ad60-4dfa-aa1f-a115ff5b7296.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](3d202910-98e2-4649-baf8-fc0956ceccf7.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](3f170c37-5c6d-497e-b7ac-cafe59a0dff9.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](4045dc25-ceea-455b-ab17-d1a8c8751655.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](42edc95b-2701-4b00-823a-caf7fad7ed8d.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](4308abdc-a220-4ab0-a4a1-b933629feb7b.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](478d49ea-c3a8-453d-9e3e-51dd0da39493.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](4b6029a7-4c82-44bc-8066-098bb0da6760.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](525bb867-8473-4acb-904c-caf852128ed3.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](5480288b-3a98-48b6-85e5-22842c460efe.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](5649515e-8891-4d99-90b2-9bcd1e5c56a4.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](59ab71eb-d901-4fb4-bba4-81bd4c0c31d0.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](60752e6f-9262-4adb-bed5-11397a02ba42.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](62eb4c79-990e-4d3e-a492-26e58c2177f9.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](6389052c-b435-4de1-8f8d-b357cd919d3e.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](657c63a6-1811-4194-ad3d-82acc0484dd7.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](68259c45-3ae8-4f67-a857-2f2c2be227b5.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](69e91dfa-8e5f-4b91-b682-5d074197f85d.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](6a1e1265-f659-43bd-9122-f4f0acc96f6e.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](6e7fd082-4ce3-427f-8fe0-1256becdf17e.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](716ef264-2ae7-494a-b75a-58590db80025.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](7582e945-b141-479f-bb7e-cb4fd140cdb9.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](7745403b-3ee4-4379-954a-452f4083412c.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](7b427a97-9a4f-42ec-9898-2235e1663f9d.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](7e6ce0e6-6d81-4fd4-9fad-e16c0ac43072.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](7e78ca75-0f93-460b-8a55-9a367d88104e.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](7ec4617e-c36a-4b83-a97a-0db7155dc344.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](83219217-345f-4c55-b30d-49685b5263c3.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](85440641-46fc-4f20-afc1-4ea9e04a4bfb.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](85ca983d-ca21-471d-ba40-374b84a447b2.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](85fcc224-fda0-4cb7-8cd3-71ec63f4c669.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](8782b832-54c6-4220-8927-07b90556a550.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](8be339b3-996a-4bfb-a9bd-e95734a18b5c.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](94250166-d47e-4a2c-bf66-a229e74854a0.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](9ecb41fc-b4df-40f7-b085-0bf8ece0703e.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](a27c3760-ab42-4435-91a8-34a752b7e3a6.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](a71d5587-0985-4634-b9fe-226a5aa53268.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](a960be67-cce0-4127-983a-5b3a46e3274e.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](ac73510b-3234-4ff5-ae20-45a16170d4d0.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](ac8cc8d4-ae60-42c3-9da8-e46a3ffd288c.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](ade57bb1-b6b5-45a0-bb10-2664c159e215.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](b05f4960-1900-4672-b46b-b5f4cfb1c09b.md) · *ft*
@@ -113,16 +173,29 @@
 - [Republican Convention as it happened: Trump accepts party nomination](b327be3b-6a23-495d-810e-9431875cbac3.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](b6008d0f-d7d5-4afb-9100-d545ac45a30d.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](b8d5141b-afde-460f-8ea0-2fe6f74acf07.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](bad902cc-e9b2-4e54-942e-be2af4911c41.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](bc2befa8-2d57-4465-90b7-cefac8276210.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](bd66cfe8-fdbf-4909-ad2d-f9842a4fdbd2.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](be784ec3-6dcf-45be-9661-0887ad50a886.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](c0a04a30-9bb2-44a8-848d-8bd988ce97fc.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](c27f9655-7395-43e1-9bf0-42e8d54efc8f.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](cc87c394-b7e0-40ed-9b13-26abb67832ff.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](cdb85da9-b14c-439d-b013-060a7e486554.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](d2177c5f-1a99-4b6e-85b1-4e0720c6de6a.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](d5bc33ef-f0d7-43dc-9892-024751d42e14.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](d5c82ef7-cc23-4b1a-b20f-bf628c17452f.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](da3aaa3b-4e3d-4b99-9aa5-269401070c71.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](dc4dcb9b-7190-4d29-8192-f07f72ce977f.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](e232bb56-9184-49cf-8c79-97074e99a85d.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](e369240c-83fb-4af8-b7c6-984ad7c23af5.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](e3f77071-e2d4-44d1-b538-97bf5a2a11cb.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](ead57f4a-103c-4fee-a6d6-097f38e7117a.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](fa2d7951-832a-452a-bece-db0bc271a8de.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](faeecda9-c7cc-42ab-ab2c-672bf21a7066.md) · *ft*
+- [Republican Convention as it happened: Trump accepts party nomination](fb6c8172-3879-4296-bdf8-d983af0268d3.md) · *ft*
 - [Republican Convention as it happened: Trump accepts party nomination](ffeb1658-fcd5-4915-b8ba-73d357c96fcf.md) · *ft*
+- [Joe Biden cancels campaign event after testing positive for Covid-19](ff9dabe1-3048-4252-9434-f0844c57d422.md) · *ft*
+- [FT Crossword: Number 17,791](97d6670d-92a4-4a5f-b16b-bd912c805c17.md) · *ft*
+- [Rachel Reeves to outline law aimed at preventing another Liz Truss-style Budget](51efed45-bfee-4887-9f64-696bdb086834.md) · *ft*
 - [UK must ‘go much wider’ with climate action, warn advisers](bc20ab6e-dd86-4387-b47c-6f0945694614.md) · *ft*
 - [Ofwat expands investigation into river sewage leaks](eeab6d85-4185-48e0-8e83-2c50082880e3.md) · *ft*

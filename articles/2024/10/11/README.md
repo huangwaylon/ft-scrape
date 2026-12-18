@@ -1,15 +1,46 @@
 # 2024-10-11
 
-11 articles · [October 2024](../README.md)
+42 articles · [October 2024](../README.md)
 
+- [Letter: California legislators not equipped to rework AI law](f63662a5-0f2e-4607-a04f-f4a11c84c40c.md) · *ft*
 - [‘Cutting leeks’: Beijing sparks a retail stock trading frenzy](7e7fbf9e-b787-479e-bfcd-f5d9f3908d29.md) · *equities*
+- [Ukraine warns nuclear plants at risk from Russian missiles](5aebb470-9a6a-4568-8387-e28f44da12cc.md) · *ft*
+- [Shifting the Moon from Its Orbit — malaise, missing marbles and a night at the Acropolis Museum](80cc7c4f-bf2a-42cf-b9b6-7ff617d6f6dd.md) · *ft*
+- [The unravelling of the Gaza ceasefire talks](8c6a338c-990c-439b-ad8b-11d019f79a4f.md) · *ft*
+- [Transcript: Japanese PM’s uphill battle to win back voters](1ef4c046-96f7-48a6-808f-45df321259da.md) · *ft*
+- [The Big Question: should Google be broken up?](4d1eef53-a5f3-4e86-80a0-5ce96a3d684d.md) · *technology*
+- [UN carbon trading expert group agrees deal on market framework](7bc234c5-06ad-4ea3-975b-3c05672feeb4.md) · *ft*
+- [Mutual fund to ETF conversions pose difficulties, Deloitte finds](41b6152a-cbe1-4501-9d7c-a4c70911a2e1.md) · *markets*
+- [Low mortgage rates are no panacea for first-time buyers](6ce8f635-86e7-4751-9ff7-94e23fb3ac84.md) · *ft*
+- [‘You’re on your own’: how rising care costs can wreck your retirement finances](e01724a4-c2ea-4abd-a652-652865e0e1a8.md) · *ft*
+- [How San Francisco’s brutal politics shaped Kamala Harris](1364e8c6-f8db-4fea-8d07-90c160dade83.md) · *ft*
+- [Japanese PM’s uphill battle to win back voters](ee43d70f-87fc-480d-85cb-45d809f5ba15.md) · *ft*
+- [The left is losing its grip on ethnic minority voters](84b81600-d107-4050-80cf-1d1e276ea54d.md) · *ft*
 - [FTAV’s further reading](6247dd85-19c5-4e0e-8b37-604685e1b282.md) · *alphaville*
 - [Disinflation takes time](e83afb26-4bb7-4fb1-9f97-cf94171d52d1.md) · *unhedged*
 - [Elon Musk’s robo-plan is all destination and no road map](f037176f-9601-4e0a-a6ec-a1844ce88eba.md) · *lex*
+- [BP warns of earnings hit from weak refining margins](ce303929-80bb-46ee-aaf0-75c5dbca91e7.md) · *markets*
+- [ECB will pivot to an October cut as economic data deteriorates](7207c4df-abe4-41f4-b1d4-392a7889183d.md) · *ft*
+- [A fiery autumn feast for all the senses](59ba21cf-a9a2-4a2a-9f43-5d028682f253.md) · *ft*
+- [A new chapter for Carlo Scarpa’s mountain masterpiece](2685277d-cb66-45bf-86a1-1c10e7f6359c.md) · *ft*
+- [Will Labour’s troubled start in power end happily?](43fe6f55-c093-4a03-ae28-0609a6b1b57a.md) · *ft*
 - [The Telegraph enters stealth mode](ee7fdd14-117c-4fde-adcb-6832f42ce583.md) · *alphaville*
 - [America’s hurricane crises should not be a surprise](55fdff88-5292-48a5-ad99-565625ec9246.md) · *gillian-tett*
+- [Shares in shipbroker Braemar fall after FT report on Russian ‘shadow fleet’](57b85fab-fa44-4881-b7ed-543116920fa7.md) · *ft*
+- [Ask Shrimsley: Am I a comedy Jew?](f993206d-f2ef-4b4f-ab28-76a9dbd58557.md) · *ft*
+- [Nuclear war, revolution and belonging — Baillie Gifford shortlist offers reading for our time](72b2afae-eab9-4710-ad40-6e51bb15a42a.md) · *ft*
+- [BlackRock’s assets under management surge to record $11.5tn](da00d385-211a-46a3-bfbd-c53b5ba1ebed.md) · *markets*
 - [FTAV’s Friday charts quiz](b664af9d-0fb8-4809-96fd-ce4024e9f59a.md) · *alphaville*
 - [European oil majors will not ape Equinor’s renewables opportunism](a05cbe31-a233-4f09-aaab-a91e8341edd1.md) · *lex*
+- [New titans of Wall Street — an FT series](e86a8960-fd66-494b-9580-a7098d4a40bd.md) · *markets*
+- [FT Weekend Quiz: Publish and be damned, Accra and Stone of Scone](478a4cd3-4dd7-482d-aefd-800b303ac86c.md) · *ft*
+- [Israeli fire injures UN peacekeepers in second day of strikes](4f613cc7-ecbb-46d9-bca8-892214e1734d.md) · *ft*
+- [Emmanuel Macron’s pro-business agenda undercut by French budget plan](f976c1a7-d9ef-49f9-818d-6742685dd683.md) · *ft*
+- [Firming up and shaking down](e98fa683-20a4-448e-ae99-7ab9da169a25.md) · *ft*
+- [Myrtles, lilies and crocuses: plants fit for a palace](6898c92e-a07b-45be-8ed6-01e40f2a066c.md) · *ft*
 - [The British are decent savers, but bad investors](b05edfec-3ac4-4d15-806c-c5c2942634f2.md) · *ft-view*
 - [Man shows car; shares fall](3c71874e-8afb-481e-b4ff-8c8e00a29087.md) · *alphaville*
 - [For Canada’s TD Bank, the US has become more rags than riches](beff24dd-8f87-407d-a795-2b61bce71795.md) · *lex*
+- [It’s about time bankers were cool again](130cf0ea-16a2-4b22-aaa3-84a36b0642c7.md) · *ft*
+- [How a break-up of Google could transform tech](fdb44168-e8cf-442d-bb4b-952e0f7c8578.md) · *technology*
+- [Letter: Reeves should resist the temptation to ditch IFRS](02003c9a-d93c-4573-8473-fb3cb70a5ecb.md) · *ft*

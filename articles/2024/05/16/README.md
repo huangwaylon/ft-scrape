@@ -1,6 +1,6 @@
 # 2024-05-16
 
-159 articles · [May 2024](../README.md)
+167 articles · [May 2024](../README.md)
 
 - [Public rushing to weight loss drugs](d465e953-ed0f-49cd-9547-aec52674e2c4.md) · *ft*
 - [Letter: Every pound on private health is vote for the NHS](e529a41e-c049-4e8d-a827-1d7c550384f5.md) · *ft*
@@ -13,6 +13,7 @@
 - [Vladimir Putin and Xi Jinping vow to co-operate against ‘destructive and hostile’ US](f77028c8-c960-4d10-b0eb-4c511924a4d5.md) · *ft*
 - [Labour and Tories to raise pressure on City watchdog over growth](e22054da-c1b1-4c2e-b782-7d812fde24a5.md) · *markets*
 - [Japan’s economy contracts in first quarter as consumer spending lags](9bc8bc29-064c-4245-94fb-a6065a766132.md) · *ft*
+- [The cult-like appeal of Modi](00cdbb08-3011-4e07-a5f9-a643f54ded66.md) · *ft*
 - [Has the US declared economic war on China?](d2050ffe-a64a-439b-a1b0-e829cb1db857.md) · *ft*
 - [Pfizer offers up to $250mn to settle thousands of Zantac cancer lawsuits](9f59da60-4441-42c4-b84c-6de0c3931d08.md) · *ft*
 - [Brazil supreme court chief hits back at Elon Musk after X rulings](25dce5c6-3c99-4ba6-a5af-d077c185c799.md) · *ft*
@@ -21,21 +22,25 @@
 - [FTAV’s further reading](c14006ab-2189-44e6-9bc0-892fd49586c8.md) · *alphaville*
 - [Data centres have turned Big Tech into big spenders](f8e4dac5-5869-4db9-b4ba-1398408e3962.md) · *lex* (technology)
 - [Companies count the cost of compliance with green regulation](276028dc-a492-44ec-9eee-58d9fb51c159.md) · *ft*
+- [England Is Mine — music, masculinity and online culture](d4edbd7b-1ed7-4efc-9563-33f1810f5a87.md) · *ft*
 - [Christie’s cyber attack fails to derail bellwether sales](64b37c96-27a5-400f-9f2f-646c102b52ed.md) · *ft*
 - [Starwood’s $10bn property fund taps credit line as investors pull money](1b0ce791-e387-4ea4-852a-14d59b3ced1f.md) · *markets*
 - [Cold, still and overcast: can Europe’s renewables cope with Dunkelflaute?](1901de21-af7f-4e5b-bd2c-b6aa5bcd66a7.md) · *ft*
 - [Ruth Tomlinson’s odyssey to uncover Britain’s ‘homegrown gems’](aaacaeba-0c25-424b-98bc-f66989abbb7c.md) · *ft*
 - [Shein switches focus to London after New York IPO stalls](300d0a15-2e4b-44a0-b3c8-5078a9e30ae2.md) · *markets*
 - [Companies turn to space to tackle emissions on Earth](2bf85884-7682-43ff-aac9-89b3d9405c57.md) · *technology*
+- [Vanguard’s new chief plans to lure ‘millions and millions more’ clients](0efc66b3-da99-4189-9544-ad00491155a0.md) · *markets*
 - [AI start-ups take aim at climate change](2385e6ab-26ed-4e98-b70c-1d968246ea69.md) · *technology*
 - [The think-tank laying the groundwork for a Labour government](f71e109a-5e7d-4171-9c66-7d271b3152e8.md) · *ft*
 - [Global fight intensifies against superbug ‘menace’](6249ee67-8c63-46fe-8afa-8493c8788340.md) · *ft*
 - [Too good to be true: the greenwashers’ box of tricks](78b3c741-1ab8-48f5-92a8-4e98dfa230ab.md) · *markets*
 - [Building homes in golf resorts is par for the course](e07605c2-da56-4a95-85dd-bd3cac756935.md) · *ft*
+- [EU faces pressure on Green Deal as elections loom](c8018263-71c0-4065-a923-057df798b5ff.md) · *ft*
 - [Bridgewater founder Ray Dalio warns of danger of US debt to Treasury market](d54e5886-7f9a-49c4-a915-61ca506e4514.md) · *markets*
 - [Will Shein revive London’s stock market?](bd8f79f9-d544-492c-9299-b6113444bdb2.md) · *markets*
 - [Why growing China-Russia military ties worry the west](9ca965a9-2eb2-424b-a836-0224a4c14535.md) · *ft*
 - [The state handouts that get out of control](d3362dee-f9cc-470e-a6c2-8daf72932a72.md) · *ft*
+- [Paramount: the takeover battle that could reshape Hollywood](ead41458-915a-47d0-b49b-be0f4236e303.md) · *ft*
 - [Investors should not tear up their playbooks over geopolitical risks](4fccbc18-f214-4597-8c9c-8d580a0418a1.md) · *markets*
 - [Aviation sector sees greener fuel as crucial to net-zero goals](261dfe0b-d136-480f-b16a-c70bdadb32c1.md) · *technology*
 - [Transcript: The cult-like appeal of Modi](5cffc108-6d7c-4a66-9fd6-c48b30e8c279.md) · *ft*
@@ -84,6 +89,8 @@
 - [BoE needs more evidence of price pressures easing before cutting rates, says policymaker](1e258dd9-79c3-474c-af2f-7d827266d3c8.md) · *ft*
 - [Tiger Stripes film review — an unnerving feminist fable from Malaysia](99d98ec8-789b-461b-b39a-bddccf3537bf.md) · *ft*
 - [IF film review — charming, wistful story of imaginary friends](587bbbc8-6bc7-4b3f-9db2-eb17b6c21fa3.md) · *ft*
+- [Catching Fire: The Story of Anita Pallenberg film review — riveting and sober portrait](cc0af066-a0ae-4718-b172-44e666041278.md) · *ft*
+- [Hoard film review — intergenerational trauma meets punk perversity](dc228b86-78cd-4e5f-b339-9afd774a0b77.md) · *ft*
 - [Dutch far right-led government set for clashes with Brussels](45d0221f-5664-4f73-b0a6-dcb177ff4944.md) · *ft*
 - [St James’s Place: what is your experience?](6b1f425d-9988-41f5-b4e0-d23f45096352.md) · *ft*
 - [There is a new twist in the TikTok tale](658f8856-6a8a-434e-8559-c039fae2d79a.md) · *gillian-tett*
@@ -100,6 +107,7 @@
 - [‘That was a lie’: Trump’s lawyer assails Michael Cohen’s credibility](ddb676a9-4bb2-48aa-9aac-1056d5e500cc.md) · *ft*
 - [How Slovakia’s toxic politics left PM fighting for his life](0f5cd3d2-df07-47ea-8f4a-84a81860ce7c.md) · *ft*
 - [US defence chief Lloyd Austin to meet Chinese counterpart this month](64b5cbf6-82d4-426f-a6a0-cdf5ebc082a7.md) · *ft*
+- [Xi Jinping urged to respond with caution to Joe Biden’s trade tariffs](c8c09e9f-df88-4e19-88a4-539ba97b2cfc.md) · *ft*
 - [US Supreme Court rejects challenge to top consumer finance agency](c6b09f2f-d0b3-4689-8ec4-aeb09afbb720.md) · *markets*
 - [Britain risks throttling a golden goose](9e211b0c-5fb0-4c52-9c16-f2c02d5c809e.md) · *ft-view*
 - [English universities face severe deficits if student numbers fall, says OfS](67f00a0c-5680-4751-8e02-c5b99301131a.md) · *ft*

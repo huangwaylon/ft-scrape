@@ -1,22 +1,29 @@
 # 2024-06-02
 
-42 articles · [June 2024](../README.md)
+55 articles · [June 2024](../README.md)
 
 - [Thai election winner Pita says party ban would ‘turbocharge’ calls for change](45fbbff3-613a-488b-9f87-69904804186d.md) · *ft*
+- [China lands probe to collect first samples from far side of Moon](6fbf530e-24b4-4904-95fc-166a9696f6ff.md) · *ft*
 - [Martin Wolf on democracy’s year of peril: 2024](65bf93c5-cdc3-4694-bd6a-4eed86901e8d.md) · *ft*
+- [Table staples for summer meals](1c02f94c-ea0d-4317-b21a-589407785498.md) · *ft*
 - [Nestlé CEO says feeding ageing populations a priority as birth rates fall](ff3053df-344a-4ba7-b1f3-75b07a780b4f.md) · *ft*
+- [Number of UK grads opting for professional services is policy ‘failure’, says ex-Shell CEO](504c902a-4f87-4095-8019-873a671f93e0.md) · *ft*
 - [Unveiling the benefits of window shutters](ca3b62e7-26ce-4565-97e8-953c8a969408.md) · *ft*
+- [How to avoid being a voice note bore](69586c8b-9923-425b-8918-9d75b21ec0fb.md) · *technology*
 - [Sanofi pushes ahead with €20bn consumer healthcare spin-off](455bf26e-1ad7-4f99-bdfb-11b696227fca.md) · *markets*
 - [The uninsurable world: how the insurance industry fell behind on climate change](b4bf187a-1040-4a28-9f9e-fa8c4603ed1b.md) · *ft*
 - [Brazil already exceeds worst-case forecast for dengue cases this year](b253bc83-03fe-4f58-95c9-e5c805742009.md) · *ft*
 - [Rinsed by Geoff White — how Silicon Valley wizardry helps launder dirty cash](35867bba-65b5-407d-967e-716ef5cfb633.md) · *technology*
+- [How Universal plans to build one of world’s best theme parks in UK](383282af-99a1-44a3-af2b-0bb25cd1e2c6.md) · *ft*
 - [South Korea seeks to join top arms dealers with new fighter jet engine](1e634fd4-d0d3-4b4e-9078-2e197326a896.md) · *ft*
 - [The case for rethinking UK arts funding is getting stronger](8af5ac0c-b550-4f7d-b846-57344ce00963.md) · *lex*
 - [Can Czech billionaire Daniel Křetínský get Royal Mail to deliver?](a2ba075d-7160-4f8a-818b-8dd32f82aa5a.md) · *ft*
 - [Dancer Rocío Molina: ‘I’ve detached from flamenco many times, but I always return more in love’](65a6ea53-1077-443f-8bd2-fe16f42581b8.md) · *ft*
 - [Employers face a rising climate conundrum](810ab310-a6cb-486d-a942-9b103d68fc48.md) · *ft*
+- [Illycaffè’s Cristina Scocchia: ‘I see my role as a doctor’s — once I am done I move on to the next patient’](93a767f8-0bde-49fa-a22a-0a625da18311.md) · *ft*
 - [Chinese trade body seeks drone jammers for Russian buyers](99520f81-b39c-4232-8601-0c7a7214b21e.md) · *technology*
 - [Giorgia Meloni’s coalition bets on German art historian as Florence mayor](9364b9b3-7485-4d27-9a65-57252d095b1a.md) · *ft*
+- [How British politics lost touch with reality](79514511-bc90-4ac8-a838-17e3aef6b5c2.md) · *ft*
 - [Labour’s pledge to hire 300 planning officers fails to make up for staff exits](e4b03281-604c-44d2-8383-5d98a14b69e6.md) · *ft*
 - [Nick Clegg bankrolls Lib Dem fightback in old Sheffield seat](a7f864f5-827e-499c-b2d5-1251a11861f9.md) · *ft*
 - [Big UK pension scheme under pressure over Thames Water stake](9de54303-6cab-4f81-91a6-ff9fe25617f1.md) · *ft*
@@ -24,22 +31,28 @@
 - [How to spend it in June](52d9b573-4419-48d5-9c16-1d5316bced1d.md) · *ft*
 - [China hits out at ‘aggressive’ Taiwan for military build-up](e3a0d125-8f14-4d47-bc22-fc26e7c5ad01.md) · *ft*
 - [US resilience requires high rates for an extended period, says Minneapolis Fed president](997a88f9-dddc-48b3-9025-b17becbcfa9e.md) · *ft*
+- [Mexicans go to the polls after violent presidential campaign](31424f39-d44d-4d54-87c2-dca75a38e78d.md) · *ft*
 - [Volodymyr Zelenskyy says China helping Russia by sabotaging peace summit](6ff9ec1c-9c8a-4873-aa5a-89e7eb4c0982.md) · *ft*
 - [AI is promoted from back-office duties to investment decisions](3d82ea9f-f040-47aa-9b9d-0be9decdbb14.md) · *markets* (technology)
 - [Four escapes for adventurous souls](6dc02613-2499-41ef-9cfb-cb6b63fb6e5d.md) · *ft*
 - [US shale industry’s $200bn dealmaking wave redraws energy landscape](e7f37444-45e4-4b68-a5e0-991c7c9d1151.md) · *markets*
 - [Will the ECB cut rates?](af8a2c85-359c-4201-992b-a3fe607d801b.md) · *markets*
+- [Biden’s challenge runs deeper than ‘bad vibes’](69092724-4bc3-4f60-91cb-1a224fa95ff8.md) · *ft*
 - [We need to put sand in the gears of the Russian war machine](10b45e02-7580-449c-8b70-a5cf2b7d808d.md) · *ft*
 - [Nvidia unveils next generation of AI chips in bid to entrench market lead](be7e7937-7c1f-442e-b0ed-ec630406af0f.md) · *technology*
+- [Rupert Murdoch marries for a fifth time in California ceremony](815a1ee5-be03-4424-91ea-6754afd9d044.md) · *ft*
 - [South Africa on the precipice](dc673f6b-fcc9-4430-8b3b-d65559b70eef.md) · *ft-view*
 - [South Africa’s ‘humbled’ ANC stands by Cyril Ramaphosa](95988c12-75c1-4274-abf7-93be100dfaa6.md) · *ft*
 - [Labour’s pledge to cut work visas worries business](392f1411-6cee-468e-802a-72a5652f9650.md) · *ft*
 - [Opec+ agrees to extend deep production cuts into next year](e7a34800-0548-494b-ab36-043657d29915.md) · *markets*
 - [Labour’s lack of boldness could come back to haunt it](f9945f54-58c5-440d-be30-ae9af8541775.md) · *ft*
 - [India elects, Europeans start voting and old allies remember](26810f5e-df2e-47f4-822b-7e489afa20bb.md) · *ft*
+- [Netanyahu shrinks from ceasefire plan as far-right ministers revolt](55214542-1cc3-4591-b4bf-e335538631fb.md) · *ft*
+- [Diane Abbott says she will stand for Labour after candidacy row](08c77562-cc58-4558-bd10-c658eec64bf6.md) · *ft*
 - [Russia-China gas pipeline deal stalls over Beijing’s price demands](f7a34e3e-bce9-4db9-ac49-a092f382c526.md) · *markets*
 - [Pivotal Tesla retail investors at risk of missing AGM vote](bf90e2ee-3e01-45c0-832a-a16b7e3e7f0f.md) · *ft*
 - [Shein fashion group plans to file for London listing in coming days](f2836789-7610-4801-b836-466e13e8c927.md) · *markets*
+- [Labour to unveil ex-military candidates in security pitch to voters](8259e8bc-528a-45d8-b785-6ca6b04eae45.md) · *ft*
 - [Tories pledge to amend Equality Act to define sex as ‘biological sex’](7ecf04d1-acbb-4427-8aa9-e9416cca0ef9.md) · *ft*
 - [FirstFT: Mexico elects Claudia Sheinbaum as its first female president](7c0ea8d3-6f65-46f6-ab4b-90324c33bb14.md) · *ft*
 - [Transcript: Martin Wolf on democracy’s year of peril — 2024](ea46aab9-b69f-44b2-9475-67e89d013677.md) · *martin-wolf*

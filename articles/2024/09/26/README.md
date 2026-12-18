@@ -1,11 +1,106 @@
 # 2024-09-26
 
-7 articles · [September 2024](../README.md)
+102 articles · [September 2024](../README.md)
 
+- [Arooj Aftab is queen of the night](2d1bf350-8e76-4622-831b-73d6c6b297d5.md) · *ft*
+- [Is a stealth bomber-shaped plane the future of air travel?](1ac5a392-6ac8-4c5a-8cad-f1a858239219.md) · *ft*
+- [Saudi Arabia ready to abandon $100 crude target to take back market share](1d186f62-5941-4f9e-aef1-7d93a8a696cd.md) · *markets*
+- [Belgium calls for EU ban on Russian gas as imports rise](d23591fc-0463-4346-865c-0e851a256ed2.md) · *markets*
+- [Big corporate predators bolster global M&A market](dadf74e1-7934-49e2-919a-f4ef5fbbb8df.md) · *ft*
+- [Iran races to allay Hizbollah fears](708af320-420a-4dad-bbe5-48540b41f329.md) · *ft*
+- [News publishers and broadcasters warn over advertising blacklists](51216ef9-b4b7-43ca-86b6-8da1ff6f65cd.md) · *technology*
+- [The Empusium — Olga Tokarczuk’s carnivalesque homage to Thomas Mann](9860c14b-366f-4168-a7d1-e26c5b6dd92d.md) · *ft*
+- [Developer Rajan Bijlani: bringing Chandigarh to Primrose Hill](708bbb65-f7b5-49ae-add6-e254ca690b49.md) · *ft*
+- [Art Basel, Frieze and Tefaf pledge to halve carbon emissions by 2030](af92810d-2410-413a-bd64-db8cce0a1bec.md) · *ft*
+- [Megalopolis film review — Francis Ford Coppola’s eccentric epic is best when it’s silent](e46e0037-e3aa-4c51-8916-dbc11d4f776d.md) · *ft*
+- [Any setback for Treasuries should be seen as a buying opportunity](3f6d6dda-a9e2-4dfb-a545-f1665313a38c.md) · *markets*
+- [Hermès chief eyes haute couture push as Paris house rides out luxury gloom](9c7e1c09-15d3-4d40-b915-9c5f53b05d41.md) · *ft*
+- [Southern Water makes plans to tanker supplies from Norway’s fjords](67f2383b-9bcd-4afa-a842-27bc5580ecaa.md) · *ft*
+- [How supply chain superheroes have kept world trade flowing](41dbbbd8-d248-4c03-ab14-c17e2dfabb77.md) · *ft*
+- [Transcript: How will Hizbollah respond to Israel’s Lebanon onslaught?](06c0b587-8bb4-48d5-9dd5-18c383378342.md) · *ft*
+- [Banks warm up to nuclear power](d81b4afe-84ff-480d-8c94-8dc0389b1185.md) · *ft*
+- [Employers will have to take active steps to protect staff, says watchdog](43970ad1-0e28-499e-8546-522b2850df61.md) · *ft*
 - [FTAV’s further reading](529ead11-75dc-4b0a-bc76-477e96cce27b.md) · *alphaville*
+- [How EU funds paid for risky African aid projects](2d6103c6-0578-4581-b29b-d3fb52caaafa.md) · *ft*
 - [China’s market stimulus experiment](d8085aae-a8ed-4ff6-886c-aedcd6545830.md) · *unhedged*
+- [Thames Water credit rating slashed as utility races to avoid nationalisation](d552c89a-e82e-4be1-8dd9-6f417d18cb01.md) · *ft*
+- [Inheriting a mess](f4ba2358-d6da-4aa8-972e-b5f620c2e08d.md) · *ft*
+- [Neta founder’s crystal ball and US targets smart auto tech](175d45b8-d01b-486b-aa2b-fc2c0c41a2d3.md) · *technology*
+- [There is no quick recovery from Hong Kong’s property slump](a03c5d51-00af-4aba-a398-604a8e6fb38e.md) · *lex*
+- [Commerzbank to hold first meeting with UniCredit on Friday](3fd7cd39-454b-42f8-87d6-e2b7be88f2df.md) · *ft*
+- [Why Keir Starmer’s freebies have cut through to the public](2e3d62a3-270c-4877-81b4-cf5f102c06a7.md) · *ft*
+- [Rolls-Royce and US rivals enter final stretch to build Britain’s first mini nuclear reactors](c99e4517-7e03-4acc-83f9-fd580004b9e2.md) · *ft*
+- [Netanyahu insists Israel will continue to hit Hizbollah targets](6f800390-0742-4415-a52e-75f98f08a901.md) · *ft*
+- [New World shares soar after Hong Kong property scion Adrian Cheng steps down](0aa4fbcb-eaf9-4f12-85f4-df6b4b1c4b3b.md) · *ft*
+- [Stumbling Stellantis sets up new hurdle with effort to replace CEO Tavares](297f216b-22a6-4f6d-b7b0-9a02f5a06005.md) · *ft*
 - [Private equity just smashed another record](6c3ca595-2006-4333-9d54-fb17b74d0424.md) · *alphaville*
+- [European Central Bank is likely to cut once more in December](28fce746-c8b5-4098-a785-5085d046079e.md) · *ft*
+- [The very still lifes of Poppy and Joseph Jones](968f6bcf-1618-4d87-aff5-a9cefd0b6f38.md) · *ft*
+- [Can machines be more ‘truthful’ than humans?](5cbecda3-f1b5-4b60-9589-c7ef5fdf6696.md) · *technology*
+- [The British state is not fit for Starmer’s purpose](eac1f3e2-8e89-49df-826c-ed458a29b4c2.md) · *ft*
+- [Antimicrobial resistance is dangerous in more ways than one](d2abeb2c-9e3a-4fea-b32f-f0235d5bb5bd.md) · *ft*
+- [The Mighty Red — the bitter taste of failed crops and doomed relationships](459ace38-fdeb-465a-a90a-54f879aa5174.md) · *ft*
+- [Israel’s northern metropolis prepares for war](23bdc6af-fbd7-4182-9ebe-3d5d46ab58dc.md) · *ft*
+- [Monet’s luminous London paintings at the Courtauld are a tonic for grey days](fd041dcd-ad99-4434-bc9e-b6d6f6e78115.md) · *ft*
+- [Top economists downgrade Germany’s growth forecasts](fa38c787-7621-4e2c-a04b-2b347c831015.md) · *ft*
+- [Private schools fill gap for special needs pupils in England](ffed4e97-91ab-462f-9da3-f3907649a4d3.md) · *ft*
+- [Starting out in work? Here’s what you need to know](e419888b-205d-4c92-a9e7-1b54056e64a9.md) · *ft*
 - [Can a revamped Axa breach its valuation frontier?](26aa2974-f78b-4218-b0f4-ba999bf9f337.md) · *lex*
+- [Kamala Harris goes big on business](4bcffe75-78f5-42d6-a07d-0c1cbd155cc2.md) · *ft*
+- [Volodymyr Zelenskyy to meet Donald Trump following Republican backlash over US trip](401e6019-4d52-4af9-919f-c1a133badd3d.md) · *ft*
+- [Stefano Pilati offers a stitch in time to fast fashion](74dcc649-8edd-4b55-9615-72ced84c5f55.md) · *ft*
 - [A crystal ball wouldn’t make most of us rich](fda8069a-055b-4534-9bcf-ff5c90783a2a.md) · *alphaville*
+- [Turkey raises $3.5bn in record international bond sale](f46fa1ce-e9eb-46ff-832d-6c009503ee88.md) · *markets*
+- [No Musk, more sponsors: UK races to finalise investment summit](db810485-65c3-4567-92b6-6c1ab148b0d2.md) · *ft*
 - [Rivals are not the only reason for CME’s lost lustre](20fbdbbb-7ad8-4109-84d9-11960e863c68.md) · *lex*
+- [New York mayor Eric Adams accused of taking bribes and gifts from Turkish sources](1f02f2f1-41b2-4927-b161-f82c20c46aa3.md) · *ft*
+- [Citigroup strikes $25bn deal with Apollo to launch private credit venture](6d32e665-8bd0-4d1c-b41d-d810c45922b1.md) · *markets*
+- [Grounded, Metropolitan Opera review — drone-pilot story has polish but lacks musical drama](2664ef9b-3a97-4ab1-a7e6-f17dd90d0354.md) · *ft*
+- [Six exhibition posters to buy now](959cc56a-4037-4831-a43d-b03265c7f5b0.md) · *ft*
+- [Anglo boss says potential suitors must pay ‘right number’ for group](535762ef-633b-4b9b-ae5e-117adc507c71.md) · *ft*
+- [Wolfs review — George Clooney and Brad Pitt are rival crime cleaners in blackly comic soufflé](95b2b37f-6d41-40dd-8a46-be0a9a809e91.md) · *ft*
+- [Will & Harper film review — Will Ferrell and Harper Steele are two old friends on a road trip](627d2b18-03f5-4127-9746-c4932346162a.md) · *ft*
+- [‘You do just wonder what on earth they were doing’](56a062eb-0061-4722-bccf-327764492936.md) · *ft*
+- [UK accounting watchdog tells audit firms to report approaches from private equity](1be9ff48-4b66-461e-9dc9-a3340731bfba.md) · *markets*
+- [UK chancellor ready to water down planned tax raid on ‘non-doms’](7c0bf2de-fb6c-4e05-a760-d5e8da0152fd.md) · *ft*
+- [Private equity tests markets with a mammoth debt-fuelled dividend](96564204-0705-4ccc-8c8c-3d763bff4e26.md) · *markets*
+- [Palantir defies the doubters on Wall Street](44ab160b-e351-405c-9fb8-a1d24f638e6c.md) · *technology*
+- [Russian businessman loses London lawsuit against sanctioned oligarch Andrey Guryev](fd806981-944d-4fad-85da-eca83cb9f7c2.md) · *ft*
 - [Sri Lanka bets on a leftist outsider](f052633f-aad9-4fd6-ab07-87b045ddce41.md) · *ft-view*
+- [Reeves to tell UK financial watchdog to prove it will support growth](b3876fbc-7bb6-4356-a7d0-667f8880317b.md) · *markets*
+- [Chevron will leave John Hess off its board to win merger approval](58df486d-a4a3-42ff-bff4-99eb6c032d2f.md) · *markets*
+- [Immigration and unemployment](762372f6-e9ce-4442-8569-dd8ff588ab3c.md) · *markets*
+- [Keir Starmer meets Donald Trump in New York](1c44de45-2a8b-4d51-b188-12525bbf8794.md) · *ft*
+- [Japan’s prime minister race goes down to wire](000dc890-f664-430a-a9de-17d9191bd018.md) · *ft*
+- [FirstFT: Hurricane Helene hits Florida](2f0099f5-a4f5-4340-a8c9-ed2789359d4e.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](0490f68f-66c2-4eb2-bcf1-2ba7bbf1d02b.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](0788cafe-41b2-4d95-a927-a70b799d739e.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](0c1dd310-59df-4c59-94a8-3d20ff880008.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](0e70a643-36c9-41a2-866f-af9c057f414c.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](12de1f08-49c1-45b1-8b39-5896ce08e2a4.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](15df9591-e157-4d40-acd6-63865838ac50.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](29b126ee-1b6c-4d26-9656-b2a6f6ec5e97.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](330d546b-ba9d-4680-87bd-cde901d8d884.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](3e36cd9a-276c-4b2b-8936-b44e223bebfe.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](4514e69d-aa4c-427e-a2a7-99600110e35c.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](4834bafb-89b0-4780-8ae0-443bed9c47a8.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](5af79248-2940-4d8a-99fa-84511720d43f.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](615dce6f-f496-454a-a69e-cffabdbce49f.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](6e0f55ea-1a93-429f-a4b2-cf2e888c4a9a.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](762c6199-60a5-48dd-98f0-e4dc3438480b.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](7bb25600-2799-40db-99bf-df66e0e6a27e.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](8c53b0ca-b9f0-4c70-9e47-d454be5ee7e8.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](92d95ba6-a48b-44ea-90dd-7ce9e022789d.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](9cae6a63-1363-42db-bb9a-f5092c15fc14.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](a482a5be-7a69-4b3f-84c4-e5fc0d13387b.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](aae25d09-6718-4667-a263-1ff2654b90a6.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](af02d699-1135-4cda-9fe3-964bb670fc5b.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](ccbef245-59d4-49ae-8af8-68933ac33070.md) · *ft*
+- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](ce723e9d-3b77-43a9-ba94-1a1ae3158b94.md) · *ft*
+- [Letter: The missing tools in the fight against online fraud](e8f402f4-54eb-4786-88de-0ab81d286fa1.md) · *ft*
+- [Letter: That old joke about the two kinds of European](ee82fee9-d21d-4f0a-b7b5-6b4a1a9f4f07.md) · *ft*
+- [FT Crossword: Number 17,853](421e9f79-89cc-469b-b3aa-c1dc60dcb349.md) · *ft*
+- [Letter: From cradle to grave — the transatlantic welfare gap](95086a3b-aea9-40c4-b144-6f736efd1a1f.md) · *ft*
+- [Letter: Striving for a new balance for renters and landlords](486176c0-57c0-4be8-ae04-abca50987bea.md) · *ft*
+- [Correction: Leg­acy Act](91f7125a-ade3-4cd2-9a8d-c425fe603874.md) · *ft*
+- [Highest earners in UK public service take biggest hit to pay](9d4e32af-6e0b-4b44-a43f-f4673d32ed05.md) · *ft*

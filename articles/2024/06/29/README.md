@@ -1,15 +1,18 @@
 # 2024-06-29
 
-38 articles · [June 2024](../README.md)
+43 articles · [June 2024](../README.md)
 
 - [Ultimate Tennis Showdown brings immersive format to younger audience](121cda4c-dfd8-4bfd-a40b-4cc353c24580.md) · *ft*
 - [House museums #74: Auguste Rodin](e407cc76-2674-406b-86cb-8a62c63142d6.md) · *ft*
 - [Vertigo — fashion, fast cars and life in the Weimar whirlwind](ceced1ab-4424-4e43-b269-a8d80f95b9f5.md) · *ft*
 - [Do not write off the Great British pub](c297d50e-3efa-49c2-b242-c0cbcfe4fe24.md) · *lex*
+- [Tennis expands gaming tie-ins to win next generation of fans](86bc6b19-de08-4849-b734-901f91446ad2.md) · *technology*
 - [The Croatian lighthouse — and island — you can have all to yourself](ec24975c-7c2d-44fc-9376-cba4b1ccaaa0.md) · *ft*
 - [Hierarchy of pleasures: Fadi Kattan’s Palestinian food picks](8e4a0b10-e27d-430f-8c71-bcae457bdca5.md) · *ft*
 - [Tackling methane-belching cows is a taxing business](83babc04-d994-4a0f-946e-ea4eb0d9d6ed.md) · *lex*
 - [Will emerging markets step out of the gloom?](483d1218-f421-42e9-8840-249a68794c23.md) · *ft*
+- [Wimbledon seeks advantage in quest to expand prestigious site](b5cfdaab-87bb-4d96-84e5-bc39744446ae.md) · *ft*
+- [Is quick-fire decision-making always best?](ddd96f13-25dc-4e6e-a1d9-b801beb545d2.md) · *ft*
 - [Hong Kong’s exclusive clubs rocked by economic slowdown and expat exodus](c65897d5-10b3-4bb7-bb5c-9506f99b4561.md) · *ft*
 - [Simon Schama’s history of British elections](d9b17296-a7e1-44c1-b233-de51c15ca620.md) · *ft*
 - [Is the era of the mega private equity deal over?](cd29caff-9648-4dda-8a42-f4562fa6721f.md) · *markets*
@@ -25,6 +28,7 @@
 - [Vivid utopias and bitter failure in the Royal Academy’s Ukrainian Modernism show — review](6260341f-b1b7-4192-ae8b-1cdcdf6b6fac.md) · *ft*
 - [Jennifer Roberts, High Court judge in ‘money’ divorce cases, 1953-2024](ca146165-e8f0-4545-b93a-ee10470b42c7.md) · *ft*
 - [Inside America’s least probable prison experiment](dad8db0b-1e3f-4d39-8ccf-3bcd4eafd4ac.md) · *ft*
+- [With Gareth Southgate, we’ve gone from ‘Dear England’ to ‘dear me’](a8e34058-b35c-4c24-a4a0-f58217a97c0e.md) · *ft*
 - [Swamp Notes: After the debate, is this it for Biden?](845fcde5-7c82-4834-aa11-21f5f845a090.md) · *ft*
 - [BlackRock throws support behind effort to move pensions beyond ESG](c8edbf46-5053-49f0-a061-1619d3598c57.md) · *markets*
 - [Iran’s presidential run-off pits reformist against hardliner](a074bc16-3e26-4bdf-883e-7308ee62932d.md) · *ft*
@@ -37,6 +41,7 @@
 - [Milan probes into Dior suppliers’ illegal labour unsettle luxury sector](8f182b91-da7e-4ceb-b7e7-8070f70b4ee4.md) · *ft*
 - [ECB faces speculation over market intervention after French elections](f51c457b-2d3d-4bfa-8860-0a58111492f9.md) · *ft*
 - [Keir Starmer the lawyer: rational, diligent, ruthless](ccbbf678-7319-4c4d-831f-f6441b2fb1ed.md) · *ft*
+- [Target loses cachet with shoppers as inflation and competition bite](6cfe3421-2403-4625-97f8-64d87cc4e0c1.md) · *ft*
 - [Starmer warns Labour not to take election victory for granted](7d1b0674-7df1-4a78-a39e-d9ba9d41cb1b.md) · *ft*
 - [Joe Biden tries to calm nerves of wealthy backers after debate debacle](6ea20937-0b0b-4091-8b5b-711f023d2133.md) · *ft*
 - [Sunday Number 47: News Puzzle](b203c28d-f854-4ec5-a082-14a13d7dd838.md) · *ft*

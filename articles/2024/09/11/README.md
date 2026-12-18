@@ -1,14 +1,87 @@
 # 2024-09-11
 
-10 articles · [September 2024](../README.md)
+83 articles · [September 2024](../README.md)
 
+- [Letter: Nasdaq Europe — blueprint for a capital markets union](b0385db0-5801-482b-8063-f6ba169ddff2.md) · *ft*
+- [Letter: Refreshing change from all that political reporting](f9a3ee32-d3bb-4e36-87c7-f3ccc47208da.md) · *martin-wolf*
+- [Biden administration split over Ukraine’s use of US weapons inside Russia](48289996-e1bf-4c3e-befb-031698e89e1b.md) · *technology*
+- [Letter: Why Long Island lobster eateries are so litigious](8992372b-13d4-4d21-9f08-00d42dc4c5bb.md) · *ft*
+- [Letter: Remember, revaluation of properties is long overdue](2c5bbfc0-6ed0-4cc0-98b7-4351e150be33.md) · *ft*
+- [Transcript: Why you can’t ‘hack’ your way to productivity, with Oliver Burkeman](da4ba99d-7df2-4887-9626-13b23b75a5f4.md) · *ft*
+- [Kamala Harris needles Donald Trump in fiery presidential debate](542eed86-211e-48ad-b8d6-21ab810dfc85.md) · *ft*
+- [Jay Powell – lucky or good?](b0cf5976-8c88-4010-9ad0-8b453851a56b.md) · *ft*
+- [Taylor Swift endorses Kamala Harris as ‘steady-handed’ leader](6b9dbee2-749e-4a5c-8d1a-8ba7f311a8b9.md) · *ft*
 - [Global ETF flows on course to soar past previous records](ce95f1d6-f15c-46e5-93a2-99cc85a0d95c.md) · *equities*
+- [The ECB has no room to cut rates](74c43985-309e-4889-b5f8-5fce56fbdd8d.md) · *ft*
+- [I’m British but I live abroad, so where should I divorce?](8d0102e7-94c4-4b22-8d2b-82a5be60c0b4.md) · *ft*
+- [Abu Dhabi closes in on German group that helped ‘invent chemistry’](56205e10-17d3-4eb4-8470-d49cd8113772.md) · *markets*
+- [A Voyage Around the Queen by Craig Brown: circumnavigating the regal void](1f98aa00-6853-4f59-902e-4a5056061e40.md) · *ft*
+- [Developing economies counter Beijing’s export boom with tariffs](1196fab7-3f7e-469c-83df-f0c51361687c.md) · *ft*
+- [Keir Starmer’s win on winter fuel cut may prove temporary reprieve](280ba5d9-4666-4c0b-981e-b268c653db19.md) · *ft*
+- [Ron Finley’s garden protest: ‘The drive-throughs are killing more people than the drive-bys’](a6b647a0-c93d-4e9a-b009-4604d51e8e01.md) · *ft*
+- [The Middle East plays roulette as everyone gambles for time](3caba732-3a7e-4244-842e-2969ac5c534c.md) · *ft*
+- [The hedge fund boss turned UK media baron](adb333de-f9dc-460d-b345-db1436d0f293.md) · *ft*
+- [The EU’s €13bn bite into Apple](3bb43c36-9253-4e5c-9362-499dc6c2b3af.md) · *ft*
+- [Forming a European Commission runs into delays and roadblocks](c9c660dc-b045-4c85-9ed6-fbf6fa995617.md) · *ft*
 - [Where is the small cap revolution?](a36927a0-c195-456d-8d59-810ae0919330.md) · *unhedged*
 - [People are worried about more ‘Liz Truss moments’](40b6f484-bf20-4b92-a128-fdf0b369dbe8.md) · *alphaville*
+- [Spain’s Pedro Sánchez calls on EU to ‘reconsider’ Chinese EV tariffs](2d071e73-631c-47ad-b1b4-b8e62f05fd4e.md) · *ft*
+- [UniCredit’s Andrea Orcel swoops on Commerzbank](cb169fb9-ed10-4206-9ab0-ee6ed3c43a8e.md) · *ft*
 - [FTAV’s further reading](6206f15d-248e-4ea4-bc20-28f9624bf2ae.md) · *alphaville*
+- [Rentokil shares tumble 20% following profit warning](05a5dc9a-7efa-486f-b0f2-d537d1a918be.md) · *ft*
+- [Mexico’s Senate approves radical plan to elect all judges](368ce00b-ec51-4d2d-a904-16615a9da8d6.md) · *ft*
+- [Tory party conference gives leader candidates chance to upend fight](886417bf-54e1-4ebd-a0f4-3a5c9822bad9.md) · *ft*
+- [Heathrow reports record summer as it considers new push for expansion](e0303b66-c659-42ae-806a-c2d5d9ac3c2e.md) · *ft*
 - [Finra’s enforcements are down, but its new adverts are up](e38bfdde-829d-4165-98da-6c00b249a61c.md) · *alphaville*
+- [Maldives hunts for bailout to avoid first Islamic sovereign debt default](595863b5-7fdc-43de-9e13-224bbf6320e0.md) · *markets*
+- [Recipe: whipped goat’s cheese dip with quick-pickled apples](9ac96f79-8b5c-4bc3-b86a-147571ff3812.md) · *ft*
+- [European fashion pulls out all the stops to woo US](7af2a3af-bef8-4953-8479-7684db915405.md) · *ft*
+- [The unintended consequences of ESG investing — and how to prevent them](831ead3f-85da-47f9-b4f9-e515029fb4b1.md) · *markets*
+- [Artist Anya Gallaccio: ‘Is it decadent to paint a room with chocolate?’](07692bb8-100d-43e8-909e-2324ea7ee8be.md) · *ft*
+- [The fragmentation of carbon markets must be fixed](70cc3e67-30c8-42b1-8012-51b496816e63.md) · *ft*
+- [AI is firing traditional tiles into the future](071941d5-4a22-4c9f-b3c7-05bdab08a48d.md) · *technology*
 - [UK fast fashion cannot match Shein’s style](f2c29c9f-0160-425f-900f-ae2690f00dba.md) · *lex*
+- [Is the US jobs market blue or gold?](937c1536-f22e-4bdc-a77b-5bafa61ce63a.md) · *alphaville*
+- [AC Milan owner says private equity investment has ‘massively inflated’ sports valuations](945f07de-f8c2-4e9c-b474-718e8f6ece49.md) · *markets*
+- [Rising membership and prices lift Gym Group back to profit](40ae47db-d51a-4575-be03-e836166c9ff6.md) · *ft*
 - [UniCredit’s artful pitch to be Europe’s bank consolidator](f55d3645-784c-412b-a33b-6bb41071a38d.md) · *lex*
+- [Ministers unveil plans to reform the UK’s rented property market](edd32a50-e1ac-43ae-ad48-10ddfc178901.md) · *ft*
+- [Germany upsets its neighbours with border clampdown](5c01c3ce-b0a8-4995-ad2f-a4c9681bcb7f.md) · *ft*
+- [Manchester United’s losses rise after tough season and costs of Jim Ratcliffe deal](92c0bb26-a913-43f7-8888-186458bc1365.md) · *ft*
 - [‘Earnings and macro and VIX, oh my’](ccb7b532-6df3-4048-9fbb-cc91b90fa194.md) · *alphaville*
+- [‘Ecocide’ did not kill remote Pacific islanders, DNA analysis finds](3b1f5238-db3f-4926-b5d1-8fd10247e8fe.md) · *ft*
 - [What does Robinhood want to be when it grows up?](4771c200-96fa-49c6-8f32-b3515cee5d55.md) · *lex*
+- [And then there were four: The surviving Tory leadership hopefuls](f31b7ad4-d31d-4242-b019-9a1db8054511.md) · *ft*
+- [Why fashion still bows to Madame Grès](9a86743a-19d5-466b-aeba-5c805b3a980c.md) · *ft*
+- [How to get the long-term sick back to work](2b5d7563-9a06-47e0-9d5d-5ce3f4ffb7b7.md) · *ft*
+- [Cyber threats put pressure on in-house legal chiefs](5ce0a155-ddc2-43e4-a383-c6e78f51f836.md) · *technology*
+- [The FT top 15 in-house legal leaders](e9a36690-fa99-4525-bf68-42132c77e553.md) · *ft*
 - [Kamala Harris has passed a big test](f1a998cc-a5cf-4739-860f-467c7784bb70.md) · *ft-view*
+- [Donald Trump’s camp reels after debate injects new doubt into re-election bid](8265be05-ccc9-43fe-b21c-4e3be4e90cfe.md) · *ft*
+- [US and UK discuss easing restrictions on Ukraine’s use of western weapons](5795fe98-283d-47b0-9c7d-3a729b50500e.md) · *ft*
+- [UK Treasury refuses to disclose key details of £22bn fiscal ‘black hole’](7f686444-7036-4efc-82c5-971b0f3929fa.md) · *ft*
+- [Top Chinese general to visit US as militaries step up engagement](52adec25-51a6-4634-8439-50f1cc13792f.md) · *ft*
+- [US publisher joins pursuit of UK’s Telegraph newspaper](d720e692-725f-448b-b4ad-c4746094ece8.md) · *ft*
+- [England’s NHS in ‘critical condition’, official review finds](a39ad209-8670-4f7c-bb5b-b7b6e0d3d013.md) · *ft*
+- [FirstFT: Trump camp reels after debate](59adf287-0d92-40de-afce-f7ef69d066f7.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](0a63aaee-8df5-4042-98f4-a64d8752cdba.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](0b9c99d4-0c7d-46df-b6f8-d1dae0a78abe.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](140c709a-2674-4123-9166-85243249b2e1.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](175a0e97-fadf-4393-9ed7-27f9f8a73c59.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](44180711-66eb-43a3-894e-b24a95c32c95.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](44e63e85-f4c0-4055-894e-70e39f95edbb.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](47b9a628-272d-404e-9238-caadc2f93df6.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](6dd1ec03-e118-44cd-8c57-036f89ced2b3.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](6eaea09d-3cd1-4e18-a346-1f7b6fe947ad.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](813ed4e8-d008-45a2-a718-8bb05b734a97.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](88fe9fc8-8259-478e-a722-89c5a8123a90.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](90800f93-aca2-42e4-a55a-8c6297a7a3f7.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](a91a0653-b2c2-4eb5-bad6-f33886b4d444.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](b531eaf2-fa78-4084-b00f-c3fb11436679.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](c1c97e00-3b8c-4aed-8b20-d4f142a4450e.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](c8638bbe-d418-41ac-b8c4-69c2ebb83f17.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](ccb527cd-9563-4e7f-a5b8-39184be51a56.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](d7a6f270-995c-4491-a310-d1889b21d83a.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](df795ed6-6897-47fe-aed6-a10efbc03fe2.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](fbce34a9-7194-4d48-9b43-31e3aa1df53a.md) · *ft*
+- [Europe’s privacy watchdog probes Google’s use of data for AI model](9397423a-1737-4ae2-8d8a-3e4301f2c0a5.md) · *technology*

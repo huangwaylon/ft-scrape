@@ -1,16 +1,26 @@
 # 2024-08-06
 
-85 articles · [August 2024](../README.md)
+133 articles · [August 2024](../README.md)
 
 - [Wall Street stages partial rebound after Japanese stocks surge](4afd94b8-5224-48c5-a0b0-65fc52cd238e.md) · *markets* (equities)
+- [‘Skateboarding is the fountain of youth’: Team GB’s 51-year-old rad dad](cebc54a9-114c-428e-95f2-81355304663f.md) · *ft*
+- [Millennials are driving US ETF adoption, SSGA survey finds](61970443-4677-4dc3-bdce-dec8b6093e9f.md) · *markets*
+- [Designer Marc Ange’s perfect day in Paris](2f3ee56b-ba37-46c9-bcd5-689f411cc410.md) · *ft*
+- [Edinburgh Fringe festival shapes up for vintage year](6d3a8ef5-a766-4b10-8272-4011ec4b7cac.md) · *ft*
 - [Paying polluters to stop polluting is sound economic logic](1f7b1f46-c119-4c1d-9aff-06a2241e4acc.md) · *ft*
 - [Global markets throw a ‘tantrum’](4bd0e620-2ff9-4989-a340-36dea23165f3.md) · *equities*
 - [Warner Bros Discovery looks to avoid break-up with smaller asset sales](2ea08a79-b569-4349-8ee8-993ba5599179.md) · *technology*
+- [Ootlin: A Memoir — a shocking true story of childhood in the care system](a7da75d1-138d-42d4-85a6-d8a2168fee5a.md) · *ft*
 - [Mass imprisonment of rioters will ‘destabilise’ England’s jail system, warns prison governors’ group](3ad42541-d3d4-4460-a337-1f361af3b53e.md) · *ft*
 - [The Italian villa fit for an emperor — and now available to rent](a11e5626-5d03-4adc-9206-472a7b48ffc6.md) · *ft*
+- [The IEA’s divisive mission to decide the future of oil](62d21b7a-0520-407c-a0f2-372432b4e3e3.md) · *markets*
 - [EU inches closer to trade deal with South America](cae11511-f279-4466-9267-d978dfde6f6a.md) · *ft*
+- [US nears milestone in race to prevent quantum hacking](f602b685-8226-42b4-9336-e488c63c37bf.md) · *technology*
+- [Carbon ‘insets’ tackle emissions by unleashing the power of capitalism](6820fbaf-83f6-4735-9470-c8a8630b6957.md) · *ft*
 - [Adair Turner: ‘I still think we have a chance of limiting global warming to well below 2C’](e3e4751f-3d38-40e8-8f92-5d695077bf74.md) · *martin-wolf*
+- [Mubadala races to salvage European start-up investments](62032d99-c3c4-43e5-a269-9e2a1a44f58b.md) · *technology*
 - [Fancy a pre-loved Peloton?](0afc00f5-17fc-4e09-9d8f-3443fc9817e0.md) · *ft*
+- [Transcript: Stock indices get a case of the Mondays](3653fe35-a392-425d-929b-c2ff2b0b8f28.md) · *ft*
 - [Should I get a prenup?](72c278c4-492a-40b9-9b5e-37e828d08355.md) · *ft*
 - [Stock indices get a case of the Mondays](bfd4bd70-133b-4498-913c-cf8c47a114ef.md) · *markets*
 - [OpenAI co-founder departs for rival Anthropic](4135d3c0-576a-4964-b79b-4242f8cb2471.md) · *technology*
@@ -35,17 +45,29 @@
 - [Jack White revisits the rough-and-ready style of The White Stripes in No Name — review](160cdb1b-f97a-4c5e-947d-9a8624d60217.md) · *ft*
 - [Uber says consumer spending ‘never been stronger’ as profits jump](22b1b73e-c9df-4318-8cf8-cac92c85f4f5.md) · *technology*
 - [Seven lessons from three central bank meetings](fce77472-de9b-4e29-89e2-4481b24c0785.md) · *ft*
+- [Labour’s Eluned Morgan appointed first minister of Wales](ee2941f0-fa0c-4b65-aed0-fb551b5b9505.md) · *ft*
 - [Two more former Wirecard executives charged in sprawling criminal investigation](312fbdd3-8880-4465-8cd2-8388941cee96.md) · *ft*
 - [Help us round up the greatest financial research puns of all time](d163bf5c-21cf-4bd0-8018-f2fa50a09467.md) · *alphaville*
 - [I’m living the Primrose Hill dream. Err, what’s next?](86691011-9e9e-4fb0-a751-fc5760623548.md) · *ft*
 - [Far-right groups plan to target homes in attack on lawyers, police told](4daf5d4e-cdf9-4175-b101-925573b5f021.md) · *ft*
 - [KKR nears $800mn deal to acquire corporate PR firm from WPP](ebea193b-62e4-44a3-91e9-c7cfa002cbae.md) · *markets*
 - [Kamala Harris chooses Tim Walz as running mate in US presidential election](a87b5e6d-89ab-44be-839b-f373e62fa8e9.md) · *ft*
+- [Tim Walz is the Democratic veepstakes winner](fb1c1ebb-bba2-4048-8b65-dad3f856d8ad.md) · *ft*
+- [Labour to scrap anti-strike laws in new workers’ rights bill](6341567d-7bb6-4d25-a646-df70a555cdc8.md) · *ft*
 - [Private capital groups hit and hope in rush to deploy billions](4f7339e5-7a70-4fce-baed-d00f93df7681.md) · *lex*
+- [For Kamala Harris, it mustn’t be ‘the economy, stupid’](162ddc5a-09f5-4e8c-a56b-6333452ae328.md) · *ft*
+- [John Adams provides a knockout at the BBC Proms — review](b0825be4-a3be-4382-84a4-f6b725031664.md) · *ft*
+- [UK watchdog bans ‘misleading’ Virgin Atlantic ad about sustainable fuel](b14ac2a7-5c1b-4c2d-baa2-d9d00e284219.md) · *ft*
+- [China Evergrande liquidators launch legal action against PwC](a7d8f0d0-fb41-4244-bfbb-0ed15e1c0a87.md) · *ft*
 - [The Federal Reserve will not let markets dictate a rate cut](0fc8ebb4-7e98-4276-940f-34edd4228632.md) · *equities*
 - [Musk’s X sues brands and trade group over advertising boycott](53ae2784-2bb4-4b23-9958-cae10c28edba.md) · *technology*
+- [Lise Davidsen offers Wagnerian fire at Vienna Philharmonic summer concert — album review](5f51a1c4-d91e-40c0-b12c-ac6c419f5dad.md) · *ft*
+- [China imposes restrictions on fentanyl chemicals after pressure from US](9e2bcaaf-6acc-4c64-b8c7-99cf58120f97.md) · *ft*
+- [UK submarines hit by ‘underfunding’, warns former First Sea Lord](935a7ecb-99ef-4e69-9041-c4e502be3d29.md) · *ft*
 - [House of the Dragon’s second series finishes with Westeros on the brink of war — review](97b74a62-a924-4133-aebc-55cfd4ba2623.md) · *ft*
 - [Bridge: Signalling should inform partner, not demand action](16004c12-948b-42d1-993e-cadaaf25342d.md) · *ft*
+- [Chess: Gawain Jones wins British title in Hull as chess survives riots in the streets](dc3e3a74-8170-4869-84be-f345e9a27038.md) · *ft*
+- [Moscow claims Ukraine has launched offensive inside Russia](83ad1e07-19d6-4ae0-b10e-208926fec4eb.md) · *ft*
 - [Bangladesh’s power vacuum](529af3e0-0cf1-4d19-915c-b887108c4e03.md) · *ft-view*
 - [Is the US heading for a recession?](01ca616e-c923-4b5b-8a46-cd3b36439aeb.md) · *ft*
 - [Investors brace for ‘regime shift’ as market volatility returns](aab1d5e1-ad45-4f5e-b3ad-f55d426dc939.md) · *equities*
@@ -54,36 +76,62 @@
 - [Australian hedge fund star among big winners from market turmoil](910647af-73c8-4b71-a86c-d0a23e9751fe.md) · *equities*
 - [Anatomy of a rout](691e14ab-aa47-4688-89c9-8d0411e4ac55.md) · *markets*
 - [UK faces resistance from X over taking down disinformation during riots](31919b4e-4a5a-4eba-ada7-88d3fec455f8.md) · *technology*
+- [Airbnb says cautious US consumers set to weigh on summer bookings](33cd9c4a-d525-4ca1-a5de-cd59a90f4afa.md) · *technology*
+- [SEC investigating Wall Street banks over ‘billions’ in lost interest payments](de751907-c870-4b8c-b86b-317483f7626f.md) · *markets*
+- [Hamas picks Yahya Sinwar as new political leader](24fa6cb0-d5dd-4e6d-b33a-5ab179bbdd2e.md) · *ft*
+- [FirstFT: Harris and Walz champion personal freedoms at Philadelphia rally](ee96143b-0d08-4f04-a503-f8aba9306c6e.md) · *martin-wolf*
 - [Coaching Real Leaders: How can I set the right boundaries in a new job?](7d0ba763-37ac-4780-937e-709a029391b3.md) · *ft*
 - [Transcript: Anatomy of a rout](ebcc3587-1aef-4824-aab8-ce77572433be.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](042f4aea-0d01-4274-b5e0-98741cc70d01.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](046d4d82-1cd3-4ce6-bebc-c272b096ed19.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](05063755-3725-49fb-8e77-c9c90e6cc1c0.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](074e4df9-e67e-47c6-9ce3-541b3d36c14a.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](08911735-8417-4e8a-bd71-60e1e1eebe06.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](10ade753-39c5-4f8d-886d-004252775c88.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](1297c23e-17b9-4123-bb1c-25fe0afd3a47.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](1393ae06-00ea-4059-b25c-62c9a82eb394.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](18fb34f4-c66c-4c6a-b92f-4d290fc3272f.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](1e80b537-871c-4bac-ab18-99301af1d66f.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](22be1f8b-8454-4d22-8d78-abfd80ff96b1.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](2a913ff0-f581-4d02-836d-54589754c6e6.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](2bbcefe6-3f0c-4bc1-98e3-b4dae6ce6fbd.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](2e4c2c6f-56ee-4ff4-b66a-dc9ebd30b7d4.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](337ad069-e41d-4336-86dc-d51cf8a4f90f.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](35da4e1e-7c46-422e-86ca-86928164f80a.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](38d7d498-8007-47b1-a9b3-168ea063ad85.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](3a9b134a-de75-47ee-a28c-ac9ebca8e366.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](42265eb4-3b0e-480b-85fb-fcc8cd35aaec.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](4d271d10-f02f-4dae-bc38-37dace205810.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](5edbd5cb-f3d6-4bc9-ab8e-ea6e1bef817d.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](6e54b704-2d4d-4ca4-b644-fe6231a87adf.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](715f3a24-ccbf-4a61-ba36-7e0526d0595a.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](770cf103-c6cf-46fa-8070-84d4d038608e.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](7acf5f16-f775-45ef-a61d-2b48faaf89e8.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](7da79d3b-93e0-479e-9f8d-3118bcd65315.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](7e3682a8-82ea-4937-b23f-1487563edd44.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](81c6cf4b-2a15-4aab-979d-64f8ebb2cea1.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](8b50e6e2-e520-40ef-88eb-a87d31207ffc.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](9740a98d-3d33-43bb-b3aa-0aaeb8e55e82.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](a1ce4e84-888a-42a4-922e-e95c181f8206.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](a5b6f44a-4dc6-46d3-8e11-e90ce13a1d1f.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](a636ecb6-238a-4dc6-8412-7a1d1b5ded41.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](a6c7c6ea-ce6e-4d0f-920d-5523af7e3894.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](c0b0d622-186f-4e0d-9b27-208d7d983e3e.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](c7df553d-6f97-4a3d-be44-507eadea0129.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](cb6268b6-6061-49c0-afb2-1ac1f275dfb6.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](d6ea25c4-d6c6-4f53-8a56-871accc56284.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](dbd12090-c6b9-464a-9d20-db1c88ebc8eb.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](e7d9868a-df74-4384-af47-de92cdb7ed7a.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](ea73d391-7af6-4937-bb48-53925f5e5874.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](f044370c-588c-408e-9ecc-021897dce24a.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](f47cecbc-82a3-4b39-a378-8e099d645dcd.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](f549bcc3-0fc9-4264-a2f8-603f0061da4f.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](f5938df9-baf6-4a07-a250-cb246bfc61b3.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](f6017109-4f8e-4f6a-9cce-d67327453196.md) · *ft*
 - [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](f8e8d1c0-4377-4625-9612-9b04e83dd572.md) · *ft*
+- [News updates from August 7: Taylor Swift shows cancelled over terror threat; Box office success boosts Disney earnings](fc52af0a-6cfd-44ff-a2ca-9b846e6be239.md) · *ft*
 - [FT Crossword: Number 17,808](bf76ccee-fd79-4155-a49c-ea914ba6c692.md) · *ft*
+- [Stephen Schwarzman runs into newt headache at his £80mn UK estate](a080c618-c250-45cf-9728-8ec8ddd0a56c.md) · *ft*
+- [Rachel Reeves to announce plans to create ‘Canadian-style’ pension model](eab8ba7f-0181-4f04-a18f-a5eee757d0cd.md) · *markets*
+- [US stock market down on employment figures](382b3263-64dc-45a2-8748-852d9a812968.md) · *ft*
 - [Kamala Harris champions personal freedoms at first rally with Tim Walz](01cbb688-6ca3-4033-99c0-71907e56b72a.md) · *ft*

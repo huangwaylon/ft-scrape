@@ -1,6 +1,6 @@
 # 2024-05-24
 
-154 articles · [May 2024](../README.md)
+155 articles · [May 2024](../README.md)
 
 - [Letter: The ageing ‘problem’ has a climate change upside](c22d3e58-a070-4ef0-af59-367cf363627c.md) · *martin-wolf*
 - [Letter: Risk aversion checklist for any incoming government](85a30538-8a7b-4385-88ec-f1f7bf3c88ce.md) · *ft*
@@ -94,6 +94,7 @@
 - [Romeo and Juliet theatre review — Tom Holland is riveting in brutal but tender production](710b0d9d-d24e-4bc3-9c7d-d762df43b276.md) · *ft*
 - [Hungary seeks to ‘redefine’ its Nato membership over Ukraine](08b7a3e1-8ca5-40d7-9cf4-6feed8d6cfd9.md) · *ft*
 - [Opec+ switches to online meeting as market expects cuts to continue](78f3b6f2-d7e1-43df-8649-57e0fa296900.md) · *markets*
+- [Emmanuel Faber is on a mission](2b214790-21dc-40fa-9efe-9c43ed3a758d.md) · *markets*
 - [Which investment platform has the lowest fees?](ae32cf2d-8988-4021-beda-836fbca1782c.md) · *markets*
 - [Farmer Minette Batters: ‘When are we going to take food seriously?’](226c8657-6836-4aff-9d32-8e7886d8e6c9.md) · *ft*
 - [The prisons crisis risks safety and drains funds from the public realm](34a87f02-a66d-433a-8c27-75afdf57f51e.md) · *ft*

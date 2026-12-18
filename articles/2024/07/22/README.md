@@ -1,21 +1,31 @@
 # 2024-07-22
 
-118 articles · [July 2024](../README.md)
+206 articles · [July 2024](../README.md)
 
 - [Letter: Workplaces can lower barriers facing parents](e4a2f9d8-9c91-4879-b5e0-1edda7def684.md) · *ft*
 - [Letter: Turkey’s economy holds clues for return of Trump](6cb83d12-3cca-43d9-9c89-6ce394b784ab.md) · *ft*
+- [Letter: US courts vs agencies is not a left-right problem](81221b86-d566-4903-9be1-16b71cd41226.md) · *ft*
+- [Letter: Taking it easy? It’s just become a little bit harder](4ae38620-bdc8-41fc-81b8-48b66764650b.md) · *ft*
 - [Letter: Smartphone users don’t have to like social media](82b535c1-5861-4978-a344-c178b502eee4.md) · *ft*
 - [Letter: Fixed-term peers could benefit House of Lords](92c61111-1f38-4280-9103-7444cbc9559e.md) · *ft*
+- [Letter: Mining boosts countries when done responsibly](b9072653-23a8-45f7-9332-e34bc16a924b.md) · *ft*
 - [Letter: Reeves should use Liverpool’s revival as a blueprint for growth](0446b703-5d33-49d7-aad4-976bbd4f30c5.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](0244d815-0173-454a-927f-008fc604a869.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](0883c14d-4bb5-4425-bc59-470d2e64789a.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](0cb074d6-1759-4a7d-87f9-fdf63c7f42e1.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](0ce3b159-9dfd-4805-b2b3-0a82f57977fd.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](10c680c6-27e0-4faa-8adf-bd601760523d.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](136dffb6-fbe0-46d3-b355-16fcfc639e0a.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](1613d792-dee3-4fc1-9055-e49487079b47.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](2286a139-3912-45b5-b41a-c6411cc9f757.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](279f6c95-dd9e-4687-84ff-8841752a1598.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](2c95356d-3f67-4b2e-bb86-e665aa87e475.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](2eb84536-454c-4e12-a414-c934687bf416.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](3869b374-d6ed-4397-9024-c1c387ee290e.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](3b93be82-56d0-4307-9b79-24105b57eeec.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](42271422-f21a-47bc-b05e-b3492bf867ff.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](435d84e9-320e-4437-acc9-444500397425.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](476724f0-c113-469e-8548-89a7129c5c9e.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](4936bc22-7238-4b18-abd7-f799b3572561.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](5a3b918f-5686-4aff-acfc-ee8df5c35eea.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](5c10d2c6-2fe5-4d2a-9d68-46148daf7524.md) · *ft*
@@ -25,53 +35,104 @@
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](6a28737f-a766-4b0a-969b-b5d602c33782.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](6fc15a9f-a605-4179-a862-4d74c6279573.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](77314556-2414-44e5-a8cb-ecd7f061868c.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](7fe0a9fa-59fa-43a8-8a95-e43d44835c14.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](8239b8ff-d4b4-47c3-b774-1bf6630ec488.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](844fbb73-c34a-4424-8a09-c77b5e6fc086.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](84e5f70c-f6e9-4845-b64c-727fc42d3457.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](887b862d-025f-48af-8469-58db7300b79d.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](8b581e5d-85bc-4a05-b068-aff616cffe22.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](9e745552-a444-41f9-8c31-e47348e6839c.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](a57b8e6e-89e7-4806-8148-101e06a8cf6a.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](b4e854c7-2ff3-4a0a-855e-5c6ddc449c86.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](b9619986-d8bb-4aa5-995a-8b4171491466.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](bd04bf7d-824c-498f-9319-5764d699bb09.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](c5aacc07-6640-46df-9e5d-839dcc2c42e7.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](c9d457c1-9e26-498f-924c-5469f0e457a9.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](ce1fcb04-6971-4d81-a6cc-d4646c953241.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](d3726faa-b3d0-40fd-8e52-556b7ebcff92.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](d408e369-7f95-4843-a18d-9c16da64f038.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](d6623871-d522-4fb5-a71d-308130eed1b7.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](dbb80cd1-4a60-415b-89c3-4e681a7a65ce.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](e211c36a-46f5-4ad9-9b99-97f9e63108c3.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](e918004e-8ca6-49e8-805d-c942b1a8cb38.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](eb58b25d-824b-4cde-9c1b-0b7fac15643d.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](ec35caea-5a59-4ba4-8361-06fd7efe5d55.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](f44fd28c-f080-42e1-ba45-36ddc83cac8e.md) · *ft*
 - [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](f6063d28-a782-44de-b69e-ea024d9414f0.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](fa7da907-a680-41b3-8856-c162932ba955.md) · *ft*
+- [News updates from July 22: Nancy Pelosi endorses Harris; Whitmer rules out VP role](fe57ca8b-3013-44b5-b55b-4388cbb2e7d0.md) · *ft*
+- [India’s Narendra Modi faces budget demands from ‘kingmaker’ allies](5282c407-1995-4d29-b5cd-176ad84e2a40.md) · *ft*
 - [Kamala Harris makes bid for history as path opens to presidency](de8e77d2-e51a-491b-868e-b119725fa463.md) · *ft*
+- [Woodside buys Tellurian to position itself as ‘global LNG powerhouse’](3ba99dd8-8cef-49fb-ba0f-9a428298edf5.md) · *markets*
 - [Crisis simulations force executives to make better decisions under stress](128ec84f-0758-4018-a29f-d431a13b0c4b.md) · *ft*
+- [Writer Anne Lamott on how to tap into your creativity](d3e2c6dd-74cc-4c1f-a0d6-117a1fb79690.md) · *ft*
 - [Number of Aim-quoted groups drops to 22-year low in blow to London](0c3cfab7-11a4-4f8e-8598-956a6de89c72.md) · *markets* (equities)
 - [Trump 2.0 would not play out like Trump 1.0 in markets](0aca4515-757c-42d4-9e08-a7087d70133f.md) · *equities*
+- [BlackRock forecasts active ETF assets will hit $4tn by 2030](6bccc88a-8ec9-463e-8569-dd74f73493cd.md) · *markets*
+- [The big noise about tiny microphones](e8169501-19ce-4dde-8403-020375379c12.md) · *technology*
+- [Why the Federal Reserve is waiting a bit longer to lower interest rates](b63c352e-6ac7-492f-bf6b-646b3f95406d.md) · *ft*
 - [Vast Olympic security operation descends on central Paris](0324a7ed-0ade-4fb3-a28a-04c8970c8414.md) · *ft*
+- [UK needs ‘significantly higher’ growth to avoid tough Budget measures, IMF warns](7e832c23-b524-4174-ad1d-a3c790eb2f65.md) · *ft*
+- [Mysterious Russia-linked buyers amass LNG ‘dark fleet’](f74756c8-82a5-4977-ac80-7fe6cda630ac.md) · *markets*
+- [Flexing the company card: business dining in Edinburgh](c818d3c8-5e61-4583-9485-f8f52234d7ca.md) · *ft*
 - [Psychotherapist Esther Perel keeps going with new podcast The Arc of Love](84b6f83e-e381-4740-b2ee-9a618328cd84.md) · *ft*
 - [Citizens should be asked to do more in UK politics](40bab0b3-5f19-4ccc-8faa-c33468fc3ac3.md) · *martin-wolf*
 - [Surviving Gaza: ‘We were displaced twice in less than 10 hours’](8a7a1138-ec8f-494b-99fe-d9e548fe4df8.md) · *ft*
 - [Ogilvy launches service to deal with rogue influencers](c8279ee3-28db-4178-9508-e103f9c1f639.md) · *technology*
+- [Former EY Germany boss to appeal against €300,000 fine for Wirecard audits](e9350036-9be1-48fb-b78c-dfdedc874c6e.md) · *ft*
+- [How to tax private equity properly](79be72cc-73e5-4d53-86c7-5f5d75ff6aac.md) · *markets*
+- [Wall Street banks bet sterling will extend winning run](16e93905-8bcb-4155-9211-39a2c8796374.md) · *markets*
+- [Can the solar industry keep the lights on?](9c53f696-6e32-4349-bd18-f4d431e2a577.md) · *ft*
 - [US graduates face cut-throat job market as companies scrap internships](b3684ec2-53ba-4fc3-9f21-c7454c310d3b.md) · *ft*
+- [Isolated Germany fears a second Trump term](8ddc0901-dd80-4c60-bdb3-126d478e4a59.md) · *ft*
 - [UK set to miss 2030 clean power targets, experts warn](a4becd3c-f296-4bd6-a0db-33d681745a58.md) · *ft*
+- [The best new debut novels — from a super-luxe, high-altitude mystery to vivid lives in London](178e356f-ef2a-4ae2-8e82-032313aaee77.md) · *ft*
+- [Conscript review — trench-set game emphasises horror of war over Call of Duty thrills](1d2bf37c-8bf0-4af5-a70e-ec888d1e85c9.md) · *ft*
 - [What does the US get wrong about China? With Adam Posen](30f90c36-6a33-4846-b787-1435d00c38ef.md) · *ft*
+- [Joe Biden drops out of US presidential race](2236c371-5423-48c2-9e16-d04910566720.md) · *ft*
+- [Markets reassess ‘Trump trades’ after Joe Biden withdraws from race](a2f1050b-4f75-4b3e-b5a0-f0055312c10f.md) · *markets*
+- [Transcript: Joe Biden drops out of US presidential race](22b8425f-e395-4685-8c89-7c54da8f0b21.md) · *ft*
+- [Is it time for the EU to rethink its engagement with Syria?](a6375666-6e63-437c-9edb-bf040356ce52.md) · *ft*
 - [The Trump trade](de18165b-085d-4e70-b5b6-8b10d73f37d9.md) · *ft*
+- [Transcript: What does the US get wrong about China? With Adam Posen](dbbaaa6d-ed07-4706-8fce-70d202e15d1f.md) · *ft*
 - [FTAV’s further reading](9681bc35-b8be-4950-b44a-1b62c9f9253f.md) · *alphaville*
 - [After Biden, is there still a Trump trade?](7c1eb818-9314-4244-82e8-f3f947140c03.md) · *unhedged*
+- [Transcript: Writer Anne Lamott on how to tap into your creativity](30031b63-d473-4212-a2ad-629697145d78.md) · *ft*
 - [China cuts interest rates in bid to prop up lagging economic growth](566b7644-fbbf-49a3-9d7e-4d479642939a.md) · *ft*
 - [Ryanair expects airfares to be much lower as profits tumble](3b577503-6a35-4235-a6ea-4bb81209abb7.md) · *ft*
+- [French TV group Canal+ to list in London as part of Vivendi break-up](c73f1add-51f0-4e13-a5a6-caa24b507ac1.md) · *markets*
 - [Vodafone sells further €1.3bn stake in European phone masts business](5891a496-f480-46ef-9711-e2e0cd5fe80a.md) · *ft*
+- [Mubadala buys majority stake in buggy brand Bugaboo](9d556b5b-677b-44ce-a73f-b969a77ea7d8.md) · *markets*
+- [Top financial watchdog says shadow bank vulnerabilities yet to be fixed](82fa6805-aa6c-461a-8874-11883a7d906a.md) · *markets*
 - [LVMH-backed fund buys £1.5bn stake in Bicester Village owner](4c8007a8-4e88-4910-b2ce-96ff782c3d88.md) · *ft*
 - [BT fined £17.5mn for ‘catastrophic’ 999 call failures](d095e7c0-109c-454a-9003-a68b78af2ca3.md) · *ft*
+- [Why Labour’s pledge to fix the Tory mess means tax rises](ae49df37-6186-4e8f-8f7f-6a556d50d7d8.md) · *ft*
 - [Netflix faces tough battle in advertising wars](77d72ba7-5f08-4ba4-b6bd-6c2a94a8a635.md) · *lex* (technology)
+- [Ukraine strikes deal to restructure $20bn of debt](2dcaff38-0fbf-4af2-8252-ee717c7e852e.md) · *markets*
+- [Amazon buys Hammer horror maker Bray Film Studios](a379f414-592f-4469-afeb-dc494709a9f7.md) · *technology*
 - [Entain names industry veteran as new chief executive](8a0a2479-22b2-4421-9a46-50328d0bb255.md) · *ft*
 - [And the winner isn’t . . .](a2dddf39-3469-49c6-b83a-2ffd23fb94c8.md) · *alphaville*
 - [Der Freischütz, Bregenz Festival review — Romantic opera gets satanic overhaul](bff07988-b797-47af-9c24-d0a4464ec50a.md) · *ft*
 - [Trump risk will drive Asia’s battery makers](37792765-a538-4333-9a22-7aa4594437a5.md) · *lex*
+- [Starmer pledges to ‘fire up’ the training of UK workers to boost growth](e91e2eb8-4530-4fb4-8d2d-474c04312722.md) · *ft*
+- [The Boundless River — a deep dive into the Rhine](a78901b9-2b91-44cf-a702-292a6ac4f5db.md) · *ft*
 - [Five stars for Patti Smith, Somerset House — mesmerising set burns with dark, joyful flame](767901c7-246f-4517-9f53-45892276e24d.md) · *ft*
 - [Pension funds pressure private equity over labour risks](297b3260-70ad-4b36-ae57-9a4bd748b11e.md) · *markets*
 - [Consumers can relish Ryanair’s promise of an airline price war](0e1ed82c-b43d-40c3-8d9b-7941b2a24cd1.md) · *lex*
 - [The protectionist president who’s been good for trade — for now](7b6a5792-ad01-48d7-befb-3865e838a585.md) · *ft*
 - [Labour signals ‘open-minded’ approach to Heathrow third runway](ff9c4b0c-5c02-47b0-844d-df32807908bc.md) · *ft*
 - [UK government rules out financial support for Harland & Wolff](8b9555c0-bfbc-4f54-9241-99049720ef9f.md) · *ft*
+- [Trump, Harris and a fear-filled campaign](3c5d8ccf-c0f0-4505-bb22-d81398b67047.md) · *ft*
 - [Pakistan’s latest record-breaking, reality-denying IMF program](cd97e0d7-d93c-4ef5-a8f8-3d1bf2601326.md) · *alphaville*
+- [Why Harris should not just become the heir-apparent](310e81f5-9553-4453-ac26-7d903a5c0af5.md) · *ft*
 - [English cricket calls for outside investment into The Hundred](968fb60c-bc1a-48bd-a9d2-a9d38afc67af.md) · *ft*
+- [What Kamala should do now](e0071097-945f-46e3-afa8-297b283dd836.md) · *ft*
 - [What you need to know about Joe Biden ending his re-election campaign](cb145ba9-04d1-434e-971d-633c2b77bdb6.md) · *ft*
 - [Été lets you paint the town red — and blue — and green](0ca5c733-dbc9-494e-acb7-0da8fde46fe9.md) · *ft*
+- [Nancy Pelosi backs Kamala Harris as Democratic grandees fall into line](cf5e4ee5-b1db-40cc-b7b2-0772a95ee6f4.md) · *ft*
 - [Woodside’s US LNG deal could founder in a capacity bust](28bd4d0a-ca1d-42d7-950c-05081af11a48.md) · *lex*
+- [Kamala Harris can’t count on American labour](2247f279-522e-4c5c-a7e8-6c99aed5d5ef.md) · *ft*
+- [AI helps to produce breakthrough in weather and climate forecasting](78d1314b-2879-40cc-bb87-ffad72c8a0f4.md) · *technology*
 - [Spanish PM Pedro Sánchez called to testify over graft allegations against wife](69191958-7cbc-4692-ad31-527386eec3d8.md) · *ft*
 - [Billionaire trader Alex Gerko loses UK tax appeal](c93f0d47-7ba0-4ad6-92fb-9256598a4082.md) · *ft*
 - [Biden’s late farewell](dcbb7825-e4a1-4794-bca2-6955da62a284.md) · *ft-view*
@@ -84,39 +145,66 @@
 - [What are Kamala Harris’s chances against Donald Trump?](77b32462-3d56-43f9-bb4d-44f8c58edc8a.md) · *ft*
 - [US Secret Service chief says Donald Trump shooting worst ‘failure’ in decades](ce267b56-4e6f-4666-8cc9-29d4c103712f.md) · *ft*
 - [Barclays calls on High Court to block passive funds from investor lawsuit](52edd52c-2a40-4e6f-aa88-ed7ce5ce646a.md) · *ft*
+- [Who are the favourites to become Kamala Harris’s running mate?](e08c6c09-f9ce-45e1-bc81-a23e075ba610.md) · *ft*
 - [AI start-up Cohere raises $500mn as it seeks to take on OpenAI](c5d30c1c-1d9d-4312-b875-eae31a5721ef.md) · *technology*
+- [Keir Starmer raises prospect of scrapping child benefit cap](981624cb-7eba-4d5f-bf2d-2cce3d06bf01.md) · *ft*
+- [Ocean floor metals produce ‘dark oxygen’, research finds](76de610f-74e9-4f42-9b4a-c6c34d3fe89e.md) · *ft*
+- [Conservative party plans to unveil next leader in November](721beaf7-f671-4f46-b4dc-49819b58d5ee.md) · *ft*
 - [Car dealers beef up incentives as US inflation takes bite out of demand](22735e44-cc1d-48e5-ac41-2a0027404a3e.md) · *ft*
 - [Where Kamala Harris stands on five crucial issues](533c4ad7-ff61-4b3b-a8e5-9eda36b2bc02.md) · *ft*
 - [FirstFT: Kamala Harris campaign collects record $81mn in donations in first 24 hours](f1ff7a7e-42ed-45b5-bd20-f534f573e78e.md) · *ft*
 - [Correction: JD Vance](8bd3c8b3-8ee1-4a25-ad6e-b2f784c2c5d6.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](00ec7385-5cee-43a0-b854-430c887b5593.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](0220a2ab-a40f-42b5-9c72-5b750c50e822.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](06aa3092-3387-41a9-bce4-62e00f9c5df6.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](09354a5a-bb95-4572-87f5-19b65a9d026f.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](09cd973a-14bf-45df-896c-34914403b0fb.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](144009a1-2bd2-4554-adc4-62184a7cbe00.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](184c4861-6f82-4c10-a0c9-3649d84871a2.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](1934d7e9-e635-4201-9094-dae3187b1958.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](1a616437-ee05-404d-a2c7-d8d64b9c6458.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](1a9fd832-1878-4b01-b9c1-75380c498320.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](1b675705-7b64-424f-b553-8ae5a6634cb7.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](1c1fe122-7352-433a-af73-beea9fe35d9e.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](21d851bd-2f98-48a8-847d-a860793bd535.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](24cb7d57-2a28-4769-88e0-d027e06149e2.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](24fd9c1e-93b1-4207-92c2-055ec5d797f1.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](26ab2603-8897-446a-b869-25599c6a789f.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](2c9d5575-6acd-4073-820b-b1a4d96b05c1.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](310419c4-45a5-47dc-aa10-8c0a10ca4824.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](32999e4d-2a7a-4b37-aa00-39725de6d6d6.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](37b0dfb2-7ae4-4415-91a8-efbf51d96cbd.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](38780325-9724-4610-b67d-37f3e0938734.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](60649c1b-17d3-45f4-8104-9d813984de8a.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](64b9f212-98ed-48eb-bdab-9b2f31cffcc4.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](69fa741f-6b43-49f1-bf6f-18b206a5ab95.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](72a486e0-3e1d-4d26-8623-e7afbd64bd6c.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](7552b1f6-6e13-4816-80f7-158edd5fc527.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](7be11625-6076-41a0-87ed-2a4168edff5b.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](84983cf3-ce5b-4ff4-b2bf-33e99d2c6a33.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](8c786b4d-4f2f-4555-a44b-ca58b058a53d.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](8fca1d7c-dd73-4911-90d3-da2157f032c5.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](9a8a3ebd-9364-4e84-bb42-c873d0d0e3a1.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](9e5e6b38-55c4-4137-aa12-e069ca7ac8a7.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](b2932c25-4036-4a59-9478-c951e761e523.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](b63a3f3c-a674-4439-ae66-b6ef8b2ff999.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](c04a766f-e053-4763-be29-0e1414da3726.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](c23765b8-110b-43a3-b048-b0ed2452745c.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](c267a2b5-c6be-4a8d-b616-34252cabf5e0.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](c292d3b2-c456-4545-993d-761785869766.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](c93b2685-9d64-4463-b0c0-142cf818aad0.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](cf97b802-b496-4142-802d-38d64386da81.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](dbd81e41-96d2-4237-8bce-20dc9aa8d415.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](dcc25d75-f266-4e06-a4ae-ed549e607ae2.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](dd73b263-d4f3-4087-b960-d9de8d96e5e6.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](e8fc272d-52d8-4360-87eb-7c16646701b4.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](eee58b50-cfb4-4a35-9898-99afc7a11944.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](f053e4cf-47a8-4f21-8d50-f2b9db79afa4.md) · *ft*
 - [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](f314ffce-dc25-4e97-9cb4-6b0f7be5980c.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](f8dc7c31-472c-457d-a039-ac82ad439817.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](fd6845ee-948a-49fb-86fc-6524e5e83203.md) · *ft*
+- [News updates from July 23: Alphabet sales jump 14%; US Secret Service director resigns over Trump assassination attempt](fd8a7b85-8269-4ef8-987d-4e71edda11e8.md) · *ft*
+- [FT Crossword: Number 17,795](a1c5cf4c-ade2-47e7-a2ea-2c10f9d47328.md) · *ft*
 - [UK insurers ‘failing to provide customer service’ as premiums soar](463ccb24-ccec-4b73-acc3-ad081c50b38b.md) · *ft*
 - [SEC approves ether ETFs as crypto moves closer to mainstream](f36d7eeb-03d6-4dab-909a-d5d4524a4edb.md) · *markets*
 - [World recovering from global IT outage](e555cceb-bd6f-4201-a69f-c5aaf8bfb805.md) · *ft*

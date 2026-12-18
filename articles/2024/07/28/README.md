@@ -1,31 +1,50 @@
 # 2024-07-28
 
-27 articles · [July 2024](../README.md)
+46 articles · [July 2024](../README.md)
 
+- [Brave thinking can restore some broken links between the EU and UK](6049ba53-f3e4-4a93-b290-e898de82a281.md) · *ft*
+- [Six must-see summer art installations](7d36d82c-b609-4ca1-986f-a52f550abd71.md) · *ft*
 - [US air taxi developer Joby Aviation scouts for English take-off sites](707dc6e1-2848-41a6-95da-2536a2aa8a88.md) · *ft*
+- [Rogers V. Rogers — a family saga steeped in greed, debauchery, betrayals and vengeance](78944425-77ae-44e6-a348-a413c1b5ef64.md) · *ft*
 - [The hunt for a rare nuclear isotope that could redefine cancer care](6ce668bc-4180-4e84-9feb-f25ac0e83f6f.md) · *ft*
+- [Forensic Architecture’s investigations are both art and evidence](39a9a6b5-74da-48c2-a9b4-f7183bf8bd0a.md) · *ft*
 - [‘A tightening siege’: Brazil police close the net on Jair Bolsonaro](daf3a1f6-6374-4456-b704-b946c9577bae.md) · *ft*
+- [UK Labour’s tax pledge will test plan to cut North Sea emissions, warns Equinor boss](dd0e5468-d007-460f-b756-dea94300dd64.md) · *markets*
 - [A pioneer of small-cap stockpicking steps back after five decades](3b9ac8be-4607-4d34-8c03-02878d042297.md) · *markets*
+- [‘I’m going to get a spicy margarita and I’ll be back’: how executives approach work during holidays](5076b1fa-df54-42c2-b8b5-54ec1b0fdf71.md) · *ft*
+- [How we stopped caring about corporate twaddle](0acf6834-a745-4102-a2f9-e530aeb22ffa.md) · *ft*
+- [Plan to send Azeri gas to Europe may simply disguise Russian fuel, say experts](d826f419-1ee2-4113-b429-68cbb5e64a25.md) · *markets*
 - [Cyber attacks on shipping rise amid geopolitical tensions](c05c9b21-77bd-4ddf-82e1-02356acf0899.md) · *technology*
 - [Arts funding model is ‘utterly broken’, warns Edinburgh festival chief](0382d3e5-3730-46ef-bc57-05584f5d6a54.md) · *ft*
 - [South Korea bets on foreign housekeepers to ease women’s workloads and boost birth rate](20b07600-765e-461b-8439-a0c6e7c7f4da.md) · *ft*
 - [EU diplomats ordered to cancel parties after budget crunch](d4761bdb-db59-450f-9781-d516e017b05f.md) · *ft*
 - [Dealmaking revival hands bumper profits to UK ‘magic circle’ law firms](340242fd-e8bf-4962-b434-045b53d64988.md) · *ft*
+- [Pressure mounts on Venezuela’s Nicolás Maduro over contested presidential vote](dd6f8130-7400-4078-964d-23d9abf12dc6.md) · *ft*
 - [US consumers show signs of flagging, companies and analysts warn](c92a6912-9ac3-410b-908d-8fb1a59d6a10.md) · *equities*
 - [US home insurers suffer worst loss this century](09a37793-7bea-4c90-a47f-4536405458e3.md) · *ft*
 - [Ocado chief plans to retain group’s stake in M&S joint venture](515bec43-b117-40d9-b802-57c5c1ecfb6c.md) · *ft*
 - [Wall Street wants Harris to turn the antitrust tide](54477594-976f-467c-857e-e695f3c7642f.md) · *lex*
+- [Trade links between UK and Germany stage post-Brexit recovery](720b2daa-dc74-47c4-b57f-9aeeff05a5da.md) · *ft*
 - [Kamalanomics: Harris’s economic vision for America’s middle class](949ead2b-68e2-4064-9cfa-187ec629a84b.md) · *ft*
+- [Jupiter Asset Management hunts for acquisitions](c73933c6-ad7e-40f3-8a86-fab917f94fee.md) · *markets*
 - [Italy’s Giorgia Meloni pledges ‘relaunch’ of ties with China](04ec89bb-cfea-4a9b-8217-92c4f9e754fd.md) · *ft*
 - [Netanyahu vows to retaliate against Hizbollah after deadly attack](4f6313ef-9434-4d30-b6b6-6f6620bc05d1.md) · *ft*
+- [US and Japan warn of China threat as they upgrade military alliance](1dd7034c-67a8-4a9c-bc98-ff9509d49154.md) · *ft*
 - [Kemi Badenoch enters Tory race with vow to renew party by 2030](12225bac-91e5-4e6b-8280-d1bd3f21833f.md) · *ft*
 - [Donald Trump versus the Fed](5e93eb6f-faf0-42eb-8407-8a899e73ba38.md) · *ft-view*
 - [Will the Bank of England cut interest rates?](1ce18e24-3e27-4687-9dee-96efba89a805.md) · *ft*
+- [Museums must defend their right to treasures](a6883c92-bb63-485f-bf6f-2806f09f08aa.md) · *ft*
+- [SNCF fixes sabotaged train lines as security at Olympics remains tight](07ab8c56-bfd8-49ea-b944-4a58da5f1693.md) · *ft*
 - [Is there a way back after hitting a colleague? Conductor John Eliot Gardiner hopes so](b9685b15-0f62-4889-a519-a18f52473b28.md) · *ft*
 - [Monetary Policy Radar preview: BoE August meeting](ed6368e5-3f77-4ee3-812e-95a4853e7b94.md) · *ft*
 - [UK ports to demand compensation if post-Brexit trade barriers with EU are lowered](9ffbc826-5612-46dd-9db7-1a3805de4f3d.md) · *ft*
 - [Kamala Harris raises $200mn in first week of presidential campaign](5ad46c5c-6289-4af0-91be-121f2809a9e0.md) · *ft*
+- [Iran’s supreme leader endorses reformist Pezeshkian as president](81b0cf92-cd1a-4712-ba52-f26997e911f6.md) · *ft*
+- [Software crash exposes tensions between security and competition](60dde560-194a-40d1-8c98-1d96d6d019a0.md) · *technology*
 - [Rachel Reeves to accuse Tories of ‘covering up’ true state of public finances](5e90c4ff-a9cb-480d-b6a6-748cbeab0b29.md) · *ft*
 - [Womad 2024: Tanzanian grooves, Malian funk and Vietnamese ska are highlights](8b0cd3ab-25b6-48fe-8228-58bd84816cff.md) · *ft*
+- [Israel meets mediators in drive for ceasefire breakthrough](0d96ed2d-4fcd-4057-babd-f88746ba5dc5.md) · *ft*
+- [Foreign officials race to de-escalate tensions after Golan Heights attack](522c5367-f46d-4a21-b448-669cdda16efe.md) · *ft*
 - [Kamala Harris builds her campaign and Labour reveals all](e1fcb7bd-f235-44c7-930c-0e4d0a56ecfd.md) · *ft*
+- [FirstFT: Joe Biden to call for Supreme Court reform](4838068f-4903-48c8-99b0-8e48599e780c.md) · *ft*
 - [FT Crossword: Number 17,800](447a9d89-3bef-454a-a884-982c5e36de5a.md) · *ft*

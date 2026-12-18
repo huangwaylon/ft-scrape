@@ -1,6 +1,6 @@
 # 2024-05-21
 
-177 articles · [May 2024](../README.md)
+178 articles · [May 2024](../README.md)
 
 - [Scarlett Johansson hits out at ‘eerily similar’ OpenAI chatbot voice](10416e10-3462-45c5-8a8f-c684983b179d.md) · *technology*
 - [Corporate Japan’s $77bn in property gains offer target for activists](9a52b7f1-101f-4e2a-bd92-22d0e65bfe40.md) · *ft*
@@ -177,5 +177,6 @@
 - [FT Crossword: Number 17,741](08e66092-66ae-4d81-93cd-86dd52c78e82.md) · *ft*
 - [China has a point about Taiwan’s new leader](0e0ed54f-bc40-45b1-ac36-1d8d51035d7d.md) · *ft*
 - [Heavy storms and prolonged rainfall on the rise in UK and Ireland, study shows](4c3938b7-2ff2-40bd-8167-03403606931c.md) · *ft*
+- [Government tells Britons to stockpile as part of emergency planning](002490f0-13db-4234-b609-e8a539b28447.md) · *ft*
 - [Adani suspected of fraud by selling low-grade coal as high-value fuel](7451f2de-91fa-49f3-acb3-e83ab5c00eff.md) · *ft*
 - [US and Saudi Arabia close to defence and civil nuclear deal](1e98c483-415b-4026-9015-570bd5a62566.md) · *ft*

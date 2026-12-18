@@ -1,6 +1,6 @@
 # 2024-06-05
 
-155 articles · [June 2024](../README.md)
+166 articles · [June 2024](../README.md)
 
 - [Letter: Defend­ing the free world is a hard sell for Biden](e5578b4c-0d11-486f-ade2-43b91d973533.md) · *ft*
 - [Letter: It’s wrong to look at FX hedging as a cost](aef17a70-3c64-4677-9962-856454c91a6f.md) · *ft*
@@ -34,11 +34,14 @@
 - [Boris Johnson donor John Caudwell warms to bankrolling Labour](344f1545-55f5-4757-858f-0198cff95856.md) · *ft*
 - [Gazprom badly hurt by Ukraine war, says company-commissioned report](21f8f63f-80d6-455f-abf8-fce269d70319.md) · *markets*
 - [Transcript: Opec+’s production conundrum](a62d2a43-17b9-48e1-a660-d6cf3120dd3e.md) · *ft*
+- [Transcript: Power for sale, Episode 3 — Belgiangate](b8bcccf4-6806-46f8-9489-c0d1ce71f6b4.md) · *ft*
 - [Is Lazard’s new boss lonely at the top?](5997d58c-100d-49dc-9722-042ba3e50376.md) · *markets*
 - [Introducing Untold: Power for Sale](e2ecfacc-a9a4-415a-8f2f-271a5c26b7c7.md) · *ft*
 - [Power for Sale: Belgiangate](fffef708-946c-4049-9eb5-dffcb06f2d4d.md) · *ft*
 - [US seeks EU sanctions guarantee to back $50bn Ukraine loan](8654c04d-3516-4d9c-829b-576d976654e9.md) · *ft*
 - [Transcript: Power for sale, Episode 4 — Business as usual](4dcafa17-f5a5-44dc-a901-190dd8a2f995.md) · *ft*
+- [Power for Sale: Business as Usual](dfbe0e70-20b7-4701-9782-d1748738adcc.md) · *ft*
+- [Transcript: Can anyone afford an NBA team?](c0a18a79-6ae0-423b-9b56-a38979d64890.md) · *ft*
 - [Financial data group Preqin exploring a sale](4f9ce7f0-2e4a-4104-a07b-f57471645130.md) · *markets*
 - [Why EU countries are nervous about funding a US loan to Ukraine](4713d2e5-5c0e-4cb0-900e-619895d6bf12.md) · *equities*
 - [Narendra Modi secures allies’ backing for new government after India election setback](b6352233-195c-4e7e-a8a3-892ccc0e1b2e.md) · *ft*
@@ -68,6 +71,8 @@
 - [Day 14 of the UK electoral campaign: as it happened](d483eff3-d686-4de5-9549-10e00713c01c.md) · *ft*
 - [Day 14 of the UK electoral campaign: as it happened](d6a278c9-9ca3-427e-9582-af4e7931208c.md) · *ft*
 - [A trillion-pound black hole: Tory vs Labour claims](6ad534a8-fe93-4737-9706-edb5be7c2390.md) · *ft*
+- [Keir Starmer accuses Rishi Sunak of ‘lying’ over Labour £2,000 tax claim](c987890e-b47d-49e5-8298-d796989797c1.md) · *ft*
+- [TV debates can give parties an edge, but this one is unlikely to shift any ground](cdf9a264-0aeb-4d68-a0cc-1bec60e5d17b.md) · *ft*
 - [Intel’s private capital tie-up with Apollo raises questions for investors](601491ea-6815-4ea6-a7a6-4ad614710439.md) · *lex* (technology)
 - [What The Laundress’s Gwen Whiting did next](51f88f30-ab39-42d8-ac71-b12f281e35fd.md) · *ft*
 - [Green tycoon gives £5mn to Labour party for election war chest](7e80ea33-ba3b-4b6b-9147-96c29c27141f.md) · *ft*
@@ -85,6 +90,7 @@
 - [Cadogan Estates in hotels push to boost returns made in Chelsea](42c92225-a89f-44d8-a9d5-c21fb2e96323.md) · *ft*
 - [Dominic West gives a superb performance in A View from the Bridge — review](bb237da1-a27b-4465-828d-66f8f4e191a0.md) · *ft*
 - [How Indian voters stripped Narendra Modi of his parliamentary majority — in charts](f03ee739-052e-41b0-9252-e8cc2a42af1c.md) · *ft*
+- [Why Italy’s expat tax regime is fomenting social discord in Milan](e0843143-c388-44da-af02-f3556b6b31e9.md) · *ft*
 - [US and allies say China is ‘aggressively recruiting’ their fighter pilots](a080852e-df0b-4959-a1d4-45a30d99f0e9.md) · *ft*
 - [Canada becomes first G7 central bank to cut interest rates this cycle](284dec22-0f84-4d45-9b32-dc4a9ed1d168.md) · *ft*
 - [A ‘rabbit in the headlights’: Keir Starmer slow on stage to reject Tory £2,000 tax claim](ec9a8cf5-544a-4533-ad9b-78fa1d8c756c.md) · *ft*
@@ -94,11 +100,13 @@
 - [The financial data arms race is hotting up](534b3591-4c8b-41ae-b1d3-fd8e9b7318f7.md) · *lex*
 - [A cautious revival of the London IPO market](ab0cfa01-3e67-4d2b-bb1a-67be8c5d37b6.md) · *markets* (equities, ft-view)
 - [Bank of Canada’s rate cut unlikely to reflect Fed thinking](ab48195a-6575-4a06-b656-8cff6dbc8acf.md) · *ft*
+- [Charli XCX: Brat album review — a pop star shows us what she’s made of](071bf8a8-3fef-4f39-af6d-91dc02b6fa8e.md) · *ft*
 - [Wadada Leo Smith and Amina Claudine Myers collaborate for an ode to Central Park — album review](a1579104-94ab-4220-a6ce-5efc765ede4b.md) · *ft*
 - [Scientists look to cancer drug to treat bowel disease](06a8ea18-2c92-4606-9b95-e69f614c5c10.md) · *ft*
 - [ANC considers national unity government in South Africa](7e13ea0c-df85-4232-9880-8f29612b54a6.md) · *ft*
 - [New SEC private fund disclosure rules thrown out by US court](a3138e87-1e8b-494b-80c3-7361c554b379.md) · *markets*
 - [Top lawyer of ex-Wirecard boss walks away after money runs out](9374de04-5907-45ba-9902-1c573a19eb11.md) · *ft*
+- [Why the Trinidad cigar is smoking hot](b3552d75-a201-426e-a3db-7a35aed95229.md) · *ft*
 - [Queenie, Channel 4 review — the Bridget Jones we need now](cfcbed8e-b6c0-4202-ad9a-356a5a1a9286.md) · *ft*
 - [Working late? Don’t bother](923f8d7f-b9f6-49b0-b073-c9a70e997632.md) · *ft*
 - [Hot property: five homes for sale in the Cyclades, Greece](d381e4a8-f1e2-4683-912c-ca5bacdc5d70.md) · *ft*
@@ -115,6 +123,7 @@
 - [Nvidia overtakes Apple as its market capitalisation surpasses $3tn](f5f7bce2-6a97-42a0-80ca-74468cf8c023.md) · *markets* (equities, technology)
 - [FirstFT: ‘Urgent’ scrutiny of AI needed, says US antitrust enforcer](03d820f6-1c38-4da9-8e6d-e9c298bb3de8.md) · *ft*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](0d916af2-51ca-42eb-a548-856d1590967a.md) · *ft*
+- [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](0ed40f96-3cf4-45dc-aa3a-12b1a339e457.md) · *ft*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](1392dbc4-d75f-4883-a3e1-2552cf9ae698.md) · *ft*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](13b31d91-baf9-40e7-b196-d30e25c40788.md) · *ft*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](1a98ca02-ebf9-4f65-a90f-90208eb504eb.md) · *ft*
@@ -149,6 +158,7 @@
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](c8feaf03-8e49-44fb-8660-709c2f893735.md) · *ft*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](c9daa374-23be-4609-914e-5f442d27ef9b.md) · *ft*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](cb296997-9a2d-469f-8f40-234c79e9a3ba.md) · *ft*
+- [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](cbdcf379-acc5-4667-a6fc-7341516b0abc.md) · *ft*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](ce680bc3-51a4-4a78-8bdd-7ce148a103f0.md) · *ft*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](d2911b1b-0be8-4b28-a314-571439307f95.md) · *ft*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](d34df8b3-a035-4017-8ee3-39b9afa07ca4.md) · *ft*
@@ -157,3 +167,4 @@
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](f4029a99-d4df-4a2b-8280-e06e069009dc.md) · *equities*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](f83ef400-f98c-4462-ba9e-51e75e71c2d9.md) · *ft*
 - [News updates from June 6: ECB cuts interest rates for first time in 5 years; Former Autonomy chief Mike Lynch acquitted in US fraud trial](f90aa380-45cb-4a44-a005-4747d98233f0.md) · *ft*
+- [FT Crossword: Number 17,755](11816a70-1237-4877-b55c-c2329da467f7.md) · *ft*

@@ -1,18 +1,73 @@
 # 2024-10-10
 
-14 articles · [October 2024](../README.md)
+69 articles · [October 2024](../README.md)
 
+- [Letter: Why does awareness of flood risk remain so low?](780cdc81-a3e9-4142-90e5-729289c49d0b.md) · *ft*
+- [Ex-PM Johnson’s biography in shops](f908e9a4-cfc2-4d37-b096-c78b8400efb3.md) · *ft*
+- [Letter: Any UK debt rules must ensure ministers are held to account](d5c08499-0408-417b-82f4-d85825cdde95.md) · *ft*
+- [How value chains survived the great inflation without state help](2fc445c8-e226-48d4-8a03-f961ddb60e65.md) · *ft*
+- [HSBC targets senior bankers in cost-cutting plan](9b9701f8-cd2b-42f7-ab0d-6e6e2b146ea8.md) · *ft*
+- [Hurricane Milton to test booming ‘cat bond’ market](355e5bc0-3360-49eb-9e59-36538a4633a1.md) · *markets*
+- [Middle East wars cast dark shadow over Nobel Peace Prize](152a10cb-33cf-4601-9693-b909f356aacf.md) · *ft*
+- [Ski news: Verbier’s ultimate chalet — and the lift pass that can save your life](b282d8c1-41a3-47ea-9850-ac317ae24f0f.md) · *ft*
+- [Steel magnate Sanjeev Gupta prosecuted over failure to file accounts](4406f079-90c8-4e92-81f7-3c53c0545dce.md) · *markets*
 - [China stimulus unleashes ETF buying spree in US and Europe](4ebcd960-87b3-44b8-91fb-1103c29224a8.md) · *equities*
+- [Where I write . . . Mariana Enriquez channels the spirits of Capote and Dalí on the Costa Brava](be5f1497-7974-4eef-b887-fe9b6dd1650b.md) · *ft*
+- [Jumbo, the design duo who’ve turned dumbing down into an art form](8b4c76d5-a765-4670-a514-48007cb5bd61.md) · *ft*
+- [How Russia’s ‘shadow fleet’ gets its ships](b9dee3f3-c2f8-4aa1-b0d9-d207f815b6e5.md) · *markets*
+- [Transcript: Germany’s ‘deplorable’ divide on the Ukraine war](513a751a-a349-4484-9a54-1461948ef819.md) · *ft*
+- [How the EU squandered nearly €11bn of its common budget last year](8ddc547a-49be-48e4-a4ef-6e20e96c9335.md) · *ft*
+- [Chinese stocks inch higher ahead of finance minister’s briefing](8a9a2b9f-91c4-4025-9df5-398781c840a2.md) · *markets* (equities)
 - [FTAV’s further reading](f810d5a2-c453-4341-9575-b5235ffc5462.md) · *alphaville*
 - [Is there an obesity drug bubble?](340b6cba-acb5-4c61-ae0c-65e559aeb8f3.md) · *unhedged*
 - [US exceptionalism is not enough for investors](157a9454-86bf-4066-a4d7-f38734dd8487.md) · *equities*
+- [Brookfield outbids Segro in takeover battle for warehouse owner](c64ef5ce-c995-4eb6-a96a-7d89462fa139.md) · *ft*
+- [This Tory leadership ballot suits nobody, only perhaps Keir Starmer](1f7bc084-4205-4755-a9d7-561b2746175a.md) · *ft*
+- [Liontrust chief warns uncertainty over tax changes in UK Budget hurting investment](4a836af1-06bb-4440-b902-ab26304b2019.md) · *markets*
 - [Hurricane Milton will test Florida’s creaking home insurance system](c77e5686-5833-463b-9d51-a1cb6a0270ad.md) · *lex*
+- [Unilever sells Russian business for €520mn](69253363-c4e1-4c3f-9980-a14b08752776.md) · *ft*
+- [Kamala Harris and Donald Trump race to win over Latino voters as US election nears](5c74994c-c2fa-4c5c-a7f9-d66af5b4a7cf.md) · *ft*
 - [Is a repeat of the 2019 repo crisis brewing?](b7597b71-8764-4093-bf0f-b6df6ad3c307.md) · *alphaville*
 - [Can China create its own Goldman Sachs?](278e83a9-a0a8-4a9f-b72d-53de8269c6d7.md) · *lex*
+- [Political freebies matter immensely](bf4395e2-eb61-4e43-9d9c-fbe37cfd4c03.md) · *ft*
+- [Pioneering fashion for autumn](9b9ae93c-3f52-4fca-9a35-61dc1a698d15.md) · *ft*
+- [Germany’s choice](47cfc02a-1920-4b3e-a9d2-a6603dbefa0c.md) · *ft*
+- [EU pledges €1.8bn for Moldova ahead of membership referendum](38af6617-3064-4e43-8f98-85f6d448c21d.md) · *ft*
+- [We are moving from democracy to ‘emocracy’](f37585fb-264d-496d-9e92-890069deee01.md) · *ft*
+- [The battle of Labour’s three brains](36652cc1-6e99-4838-823d-8688ad8f9461.md) · *ft*
 - [Checking out of Hotel California](3e8af873-9303-489f-8965-95e2e96f21a6.md) · *alphaville*
+- [Peter Schlesinger: ‘It was drug-ridden back then — but a wonderful place’](704ef94d-8f5f-4c58-b8cb-7eef81d1da75.md) · *ft*
+- [Five takeaways from UK employment rights bill](62f09d41-aa86-411d-885c-11590a9a92c3.md) · *ft*
+- [Religious hate crimes hit record high in England and Wales, data shows](b6b64b2e-8931-4f52-994f-379d928bb559.md) · *ft*
+- [ECB minutes reveal rate-setters worried about growth in September](e42e0571-93a6-46d5-9f4e-51c45fb0edfb.md) · *ft*
+- [US inflation fell to 2.4% in September](9f122d16-79f0-4122-a17f-59d1c11c94af.md) · *ft*
 - [GSK’s problem is it has more than one source of pain](ff4e97f8-ba2e-4741-ac4b-f1c62d6dba21.md) · *lex*
+- [Hotter than expected CPI will not stop the Fed from cutting again](5c3bfde1-1ca2-4bb8-bbeb-0f2df7df884e.md) · *ft*
+- [Spanish star Rafael Nadal calls time on glittering tennis career](b2bdfa0e-22a7-4ee0-8c02-650a9e3ea353.md) · *ft*
+- [ECB will need to step up rate cuts if outlook darkens, chief economist said](f8923c06-08a2-4109-871a-f302db5a69f0.md) · *ft*
+- [‘Lighter touch’ process for dismissals planned under UK workers’ bill](02f56220-3853-4c80-877f-0ed8fdc8d567.md) · *ft*
 - [Peel Hunt takes Aim at the IFS](f2b68b47-3f7a-4ac4-b96f-1cce2eb443f5.md) · *alphaville*
+- [Why Kamala Harris chose to appear on the ‘Call Her Daddy’ podcast](c4311707-170b-4ef6-a65c-64d0f4a8a65a.md) · *ft*
+- [Elizabeth Warren criticises accounting watchdog over BDO audit failures](ed27787b-b3df-41cb-8065-35c84074c929.md) · *markets*
+- [Frieze London ‘more buoyant than expected’ in risk-averse climate](59f8cd42-bcec-4502-9fa4-71908ecfa529.md) · *ft*
 - [Why Big Tech makes such a poor babysitter](914c0867-b05c-4559-b81b-d8358eb42f0a.md) · *lex*
+- [Understory: Live at the Village Vanguard album review — twisty quartet jazz](d70bc4bd-ff16-49e7-8a2d-84c234e0fd98.md) · *ft*
+- [Starboard plotted a campaign against Pfizer’s chief. Then a blank email dropped in his inbox](2c9bfa53-9c58-4d29-b98d-73ac636443be.md) · *ft*
 - [Labour must keep listening to business](aa60ebd7-0c1e-49f2-8059-e6f9cef682e5.md) · *ft-view*
+- [Private equity groups’ assets struggling under hefty debt loads, Moody’s says](c32bc4a3-b73b-42ab-a651-5a029d59e41c.md) · *markets*
 - [THG shareholders have to pay for (maybe) getting rid of Ingenuity](1fc504fb-2138-4b1a-9082-e6f871ef74eb.md) · *alphaville*
+- [AMD rolls out new AI chip to rival Nvidia](998e15cc-bf46-46ab-ab04-934286f0923b.md) · *technology*
+- [TD Bank to pay $3bn in US case over money laundering lapses](4bc11e6d-ce71-4c64-af8d-4301c84fe6d1.md) · *markets*
+- [FirstFT: Musk unveils ‘Cybercab’ but no word on budget Tesla](3ba6fdb9-ca46-4eb1-869a-ef3d727417be.md) · *ft*
+- [Transcript: Novo Nordisk, Eli Lilly and the GLP-1 economy](dcdb1169-d020-4e3f-987c-321b5910c1d1.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](0301fec6-f571-44bc-974c-5247e6076387.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](2a792888-53ad-4f26-bf4c-eef205aa3805.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](32add559-06ce-4b02-9bc1-3b64fbd94502.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](3af07aee-4828-4794-b524-022903c2b5c7.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](43d7591d-165b-4e29-b2b3-74ae6ddfbf95.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](44d4b134-f78b-498b-882f-25356dfc9d4a.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](4ffc6626-d127-42c4-9ba6-2d63a22ff17a.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](646c6233-421d-4bab-b6c2-1b5693e93d95.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](df8ec377-acb6-4dfb-9dfa-6bdc5dcfd22a.md) · *ft*
+- [FT Crossword: Number 17,865](65a5defc-4503-4266-bb0c-696f20d4eca3.md) · *ft*
 - [China’s real intent behind its stimulus inflection](008443cd-bb44-4b4f-b60e-17894fdba221.md) · *equities*

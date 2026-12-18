@@ -1,6 +1,63 @@
 # 2024-09-08
 
-2 articles · [September 2024](../README.md)
+59 articles · [September 2024](../README.md)
 
+- [US High School Economics class: Ireland’s luxury problem: what to do with its €8.6bn surplus](1304a213-c058-4814-808f-e6560912b71e.md) · *ft*
+- [Chinese start-up aims for nuclear fusion at half the cost of US rivals](bf012cd9-1624-49c1-8352-5a91fb4d9a21.md) · *technology*
+- [Indonesia warns of ‘chaos’ from EU deforestation law](093ffe34-564d-4ac0-81bb-04977197afb5.md) · *markets*
 - [Betting big on a new boss is not necessarily a mug’s game](239a0c13-a597-47ec-8c63-0d3b2e30bd29.md) · *equities*
+- [‘Balance and diversity was a burning platform’: how Knight Frank is trying to shed its fusty image](85a9602e-bfb1-4559-83fb-4b066ea4ba4c.md) · *ft*
+- [The elegant frontier of biotech design](087b40a9-0ba7-4afd-a9e6-eea78f6d3d9d.md) · *ft*
+- [Rail renationalisation won’t boost UK growth](d3f16f4c-eb15-441f-a88e-0294e28c0300.md) · *ft*
+- [19 buys for action heroes](7af73013-3506-4efd-bcc2-5a0b23a0d043.md) · *ft*
+- [Four hot new city hotels](b648cbe1-bfaf-4aca-b59a-ab2572b5f3e2.md) · *ft*
+- [The untamed nature of Arne Quinze](d3dd2429-9ee3-41f3-8133-88fb85e6846a.md) · *ft*
+- [Deloitte brings back face-to-face UK graduate interviews](65aeba60-f149-4b72-a834-91c63f092a78.md) · *ft*
+- [Bermuda premier defends ‘robust’ insurance sector after 777 Re crisis](e23951ba-aa38-4e4b-8cf3-1c4af4525f8b.md) · *markets*
+- [Google’s $20bn ad tech business to play for at next antitrust showdown](57af8cc1-a39b-495a-a68a-ccfe644a23d7.md) · *technology*
+- [Space engine pioneer seeks up to £20mn to keep hypersonic plans alive](5aff6abc-3575-47ff-9f1c-9d5ec817c58f.md) · *ft*
+- [Oaktree calls out Advent and Silver Lake over collapsed start-up](daf1e098-a4be-4bbb-89d8-7c95f2a66c27.md) · *markets*
 - [The battle to secure economically critical metals](33743ce8-c791-4e85-baa2-ab52307f7918.md) · *ft-view*
+- [Is the ECB about to cut interest rates?](1dab2289-9878-45bd-805f-7d8d78fcd42d.md) · *ft*
+- [Nicolás Maduro’s rival in Venezuela presidential poll flees to Spain](e60e527c-8655-42c8-ab25-bbaef94294d3.md) · *ft*
+- [Three Israelis killed in shooting on West Bank-Jordan border](9fe18880-d0c8-4a4a-a95a-a9eaa7fb88bc.md) · *ft*
+- [Europe won’t achieve its growth aims without more integrated policymaking](932e0f4d-0379-4bbc-a7a6-7bd97fc17d9f.md) · *ft*
+- [Economics class: UK retail sales boosted by warm weather in August](597e4e64-b5c1-4c63-bd66-81acacd76caf.md) · *ft*
+- [Boeing reaches tentative deal with union to avert damaging strike](570a13e6-f82c-476a-9b0b-c9eca435df2e.md) · *ft*
+- [Green party calls for long-term approach to UK’s problems](4b516e7f-61e3-4939-9a01-1bb8272607ee.md) · *ft*
+- [Psychology class: How to read a riot](24bfa33a-f99e-472d-b280-111f2457cbfe.md) · *ft*
+- [European banks set for slowest mortgage lending growth in a decade](b9b1facf-64f4-4304-9554-7027a59cfbe7.md) · *ft*
+- [France asks EU for more time to submit debt plan](3c62964f-d1e0-4004-8486-8e850b94e7ef.md) · *markets*
+- [Why there are reasons to be cheerful in turbulent times](4425a54f-b9aa-4970-9061-a64c8a5cbf5b.md) · *ft*
+- [Masters in management degree extends international reach](244723ff-20da-4db8-b7aa-28addede3c2f.md) · *ft*
+- [Business school teaching case study: Turning off carbon while keeping the lights on](ef682377-dfc1-4568-a857-084023d1d853.md) · *ft*
+- [Masters graduates in finance jobs enjoy sharp rise in pay, FT ranking shows](a1bc4a18-3891-40eb-a619-d70863a9c0d3.md) · *ft*
+- [Business schools’ big plans on campus](1041bbaf-f723-4f7a-b156-4ab200a4e95b.md) · *ft*
+- [Student experience: Game, set and marketing match](bfeea54c-a9ef-409b-af48-5e4fff9b560b.md) · *ft*
+- [Masters in management students and schools in charts](9e5bf54e-3e28-4d75-ab13-0c092b534bd6.md) · *ft*
+- [What masters in management students learnt](4927692b-898b-40c1-9133-5948e140236d.md) · *ft*
+- [Bank of London’s heavyweight board caught unawares by unpaid tax bill](2def9594-2b70-4fbc-be2d-bd6c11141108.md) · *markets*
+- [Iran ships ‘hundreds’ of ballistic missiles to Russia](135732cf-d5b8-4bbe-930d-8b55236f4894.md) · *ft*
+- [Abdelmadjid Tebboune elected for second term as Algeria’s president](d91ef007-67e8-41dd-a8ed-55a34df45ed5.md) · *ft*
+- [China and US push each other on priorities for UN COP29 climate talks](784bb728-a0d7-485a-9ab9-89da0d516f61.md) · *ft*
+- [Geography class: Ukraine’s Kursk offensive has triggered doubts among Russian elite, spy chiefs say](37dba8aa-f271-4f6c-b45f-47e7b15d2b1e.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](0450e8ce-d318-4a72-b19e-944d0c2d0287.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](297e302f-5306-4df1-bf94-9f61de557959.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](2e9f36e6-8e5c-4452-89fb-9d118c5f9d65.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](5f228617-d4e3-4f24-a8ef-68eacb2df47e.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](6c90bfb2-1a4c-4461-8e60-7397daf58641.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](6fa2e912-277d-45a2-be4e-ce04a05f8300.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](7ab00d41-ac16-4ec6-a054-e019fa04f072.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](8fc1b56d-eb99-4e58-86e2-59dbcfb71f61.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](971fb1f4-b94d-4a94-81ed-7ae66b067da2.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](a6b98360-eb12-46f5-98b1-6f4a7e517e38.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](d61c770d-961b-4e21-af67-53b2e689e560.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](d82813fd-e667-4ca1-a78c-c2a6cde592eb.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](e552bcf9-e5d5-4e09-95b8-7e3c7da8570e.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](eeadebee-a80f-4665-87d2-85550775b1fd.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](f720b08b-d75b-4a0c-9d6c-a36abd6088a4.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](f8b896d5-63b0-412d-99cb-bce72bbb10bc.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](fd010afc-83ce-42a4-ba21-42b50a289b2c.md) · *ft*
+- [FT Crossword: Number 17,837](e00b27f6-2645-4a6a-8a47-cfb4085544c8.md) · *ft*
+- [UK councils face £4.3bn ‘black hole’ in financing next year, data shows](76c5fd20-04da-4651-8740-e52d21d04541.md) · *ft*
+- [Small businesses dodge £4.4bn of UK tax each year](37323ee9-16d9-4caf-9eda-120ed39adf89.md) · *ft*
