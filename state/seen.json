@@ -2883,5 +2883,29 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "4f679adc-05fb-4b87-9aa0-c8f300a2cbb9": {
+    "firstSeen": "2026-12-18T21:15:26.630Z",
+    "feed": "home",
+    "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "2c74d4a4-008d-412b-96cf-ba8b365b8aaa": {
+    "firstSeen": "2026-12-18T21:15:26.630Z",
+    "feed": "home",
+    "title": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b48ce165-7fc3-4e72-97a3-64a7bbca7535": {
+    "firstSeen": "2026-12-18T21:15:26.630Z",
+    "feed": "world",
+    "title": "How the cyber hackers stole Australian Christmas",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

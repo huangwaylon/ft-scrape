@@ -1,6 +1,6 @@
 # 2026-12-18
 
-76 articles · [December 2026](../README.md)
+79 articles · [December 2026](../README.md)
 
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
 - [Trump’s allies turn on each other as president’s grip on Washington slips](21a741bb-3548-47b0-8753-bcb5710b305b.md) · *home*
@@ -78,3 +78,6 @@
 - [Burnham’s backward-looking plan for Britain](4d6cc14b-3eec-4c1e-98d9-62803029e600.md) · *world*
 - [Robinhood users trading with Grok AI can opt out of human controls](19e602c3-bd41-4c7c-9541-901cce97d725.md) · *home*
 - [Ukraine’s ambassador to UK resigns from high-profile post](6b29389c-6b87-438e-8912-27717c443319.md) · *home*
+- [Citi duped by staff to take on client owned by sanctioned bank, US alleges](2c74d4a4-008d-412b-96cf-ba8b365b8aaa.md) · *home*
+- [Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street](4f679adc-05fb-4b87-9aa0-c8f300a2cbb9.md) · *home*
+- [How the cyber hackers stole Australian Christmas](b48ce165-7fc3-4e72-97a3-64a7bbca7535.md) · *world*
