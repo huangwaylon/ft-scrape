@@ -1,16 +1,18 @@
 # 2024-06-02
 
-38 articles · [June 2024](../README.md)
+42 articles · [June 2024](../README.md)
 
 - [Thai election winner Pita says party ban would ‘turbocharge’ calls for change](45fbbff3-613a-488b-9f87-69904804186d.md) · *ft*
 - [Martin Wolf on democracy’s year of peril: 2024](65bf93c5-cdc3-4694-bd6a-4eed86901e8d.md) · *ft*
 - [Nestlé CEO says feeding ageing populations a priority as birth rates fall](ff3053df-344a-4ba7-b1f3-75b07a780b4f.md) · *ft*
+- [Unveiling the benefits of window shutters](ca3b62e7-26ce-4565-97e8-953c8a969408.md) · *ft*
 - [Sanofi pushes ahead with €20bn consumer healthcare spin-off](455bf26e-1ad7-4f99-bdfb-11b696227fca.md) · *markets*
 - [The uninsurable world: how the insurance industry fell behind on climate change](b4bf187a-1040-4a28-9f9e-fa8c4603ed1b.md) · *ft*
 - [Brazil already exceeds worst-case forecast for dengue cases this year](b253bc83-03fe-4f58-95c9-e5c805742009.md) · *ft*
 - [Rinsed by Geoff White — how Silicon Valley wizardry helps launder dirty cash](35867bba-65b5-407d-967e-716ef5cfb633.md) · *technology*
 - [South Korea seeks to join top arms dealers with new fighter jet engine](1e634fd4-d0d3-4b4e-9078-2e197326a896.md) · *ft*
 - [The case for rethinking UK arts funding is getting stronger](8af5ac0c-b550-4f7d-b846-57344ce00963.md) · *lex*
+- [Can Czech billionaire Daniel Křetínský get Royal Mail to deliver?](a2ba075d-7160-4f8a-818b-8dd32f82aa5a.md) · *ft*
 - [Dancer Rocío Molina: ‘I’ve detached from flamenco many times, but I always return more in love’](65a6ea53-1077-443f-8bd2-fe16f42581b8.md) · *ft*
 - [Employers face a rising climate conundrum](810ab310-a6cb-486d-a942-9b103d68fc48.md) · *ft*
 - [Chinese trade body seeks drone jammers for Russian buyers](99520f81-b39c-4232-8601-0c7a7214b21e.md) · *technology*
@@ -32,11 +34,13 @@
 - [South Africa on the precipice](dc673f6b-fcc9-4430-8b3b-d65559b70eef.md) · *ft-view*
 - [South Africa’s ‘humbled’ ANC stands by Cyril Ramaphosa](95988c12-75c1-4274-abf7-93be100dfaa6.md) · *ft*
 - [Labour’s pledge to cut work visas worries business](392f1411-6cee-468e-802a-72a5652f9650.md) · *ft*
+- [Opec+ agrees to extend deep production cuts into next year](e7a34800-0548-494b-ab36-043657d29915.md) · *markets*
 - [Labour’s lack of boldness could come back to haunt it](f9945f54-58c5-440d-be30-ae9af8541775.md) · *ft*
 - [India elects, Europeans start voting and old allies remember](26810f5e-df2e-47f4-822b-7e489afa20bb.md) · *ft*
 - [Russia-China gas pipeline deal stalls over Beijing’s price demands](f7a34e3e-bce9-4db9-ac49-a092f382c526.md) · *markets*
 - [Pivotal Tesla retail investors at risk of missing AGM vote](bf90e2ee-3e01-45c0-832a-a16b7e3e7f0f.md) · *ft*
 - [Shein fashion group plans to file for London listing in coming days](f2836789-7610-4801-b836-466e13e8c927.md) · *markets*
 - [Tories pledge to amend Equality Act to define sex as ‘biological sex’](7ecf04d1-acbb-4427-8aa9-e9416cca0ef9.md) · *ft*
+- [FirstFT: Mexico elects Claudia Sheinbaum as its first female president](7c0ea8d3-6f65-46f6-ab4b-90324c33bb14.md) · *ft*
 - [Transcript: Martin Wolf on democracy’s year of peril — 2024](ea46aab9-b69f-44b2-9475-67e89d013677.md) · *martin-wolf*
 - [FT Crossword: Number 17,752](c4554db2-63aa-437c-81da-a7001d3abdb9.md) · *ft*

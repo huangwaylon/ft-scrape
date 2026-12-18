@@ -1,24 +1,29 @@
 # 2024-06-18
 
-80 articles · [June 2024](../README.md)
+99 articles · [June 2024](../README.md)
 
 - [Letter: Where’s the cost benefit analysis on desegregation?](3a6cfc21-bc81-43b9-973f-ebac2922c6c3.md) · *ft*
 - [Can financial therapy change our relationship with money?](098e0c86-87bf-45a3-b860-532bdf1a21fa.md) · *ft*
+- [China's race to tech supremacy: New frontiers](06ea2b1a-799d-40ec-bf9f-df5a625530c8.md) · *technology*
 - [Discounting fails to tempt European consumers as cost of living crisis drags on](647a42b1-7bcd-44e7-b07c-9e76c2e14feb.md) · *ft*
 - [Labour taps veteran Australian strategist for election campaign](cee53954-45d7-465d-9d30-0bda1972881d.md) · *ft*
 - [‘Project A30’: The Lib Dems’ plan to win over the South West](c95b4d4c-16e3-48d9-bdbf-8d5cc6c1c773.md) · *ft*
 - [Will we need to pay tax on gifting our Swiss apartment?](ecc94804-f8b6-47d9-8f24-4bcc55bdffdf.md) · *ft*
+- [Private credit’s ‘damage control’ moment](eed124ff-933c-4efb-a551-3514d7209b9b.md) · *markets*
 - [The race against time to defeat mosquito-borne diseases](816c4a17-b938-49c2-b2c0-28b1497084de.md) · *ft*
 - [Loire Valley Lodges: a ‘treehouse adventure for grown-ups’](a2cbc954-2444-4e5d-950e-3bb273d23f6d.md) · *ft*
+- [Kazakhstan’s Polymetal lives under shadow of sanctions despite Russian asset sales](129049ef-6860-4cc7-a153-98dfc446f920.md) · *markets*
 - [Insurance bosses say London falling behind in market for in-house cover](84620002-c66f-488c-9370-e90c05ec9355.md) · *ft*
 - [EU to delay Basel bank trading reforms as US revisits plans](465d9c7e-0f2f-4ee9-8feb-9a386156e0b5.md) · *markets*
 - [How to eat on the high seas](fd6fdd4a-f176-44ba-8ba0-0e575c69a8f8.md) · *ft*
 - [John Lewis and Waitrose blame shoplifting surge on ‘greed not need’](49bfdb81-b788-4c45-881a-978b19bd24c1.md) · *ft*
 - [Best summer books of 2024: Economics](057e57c5-cc38-4a74-b8c7-2e934d8883b7.md) · *martin-wolf*
+- [Post-election, Britain will once again waive the rules](1610568e-cb04-4e28-b4ad-b000c3e49728.md) · *ft*
 - [Contagion risks scare off investors in French banks](05159c83-bd1a-49d4-ac0d-b210d61f1e13.md) · *equities*
 - [Mr OpenAI goes to Washington](4c443455-b4d5-4976-a9b9-921082960b7c.md) · *ft*
 - [Trump called Milwaukee a ‘horrible city’. Can Biden capitalise in Wisconsin?](4b8421f2-464a-44a6-9e72-6ad69287bb57.md) · *ft*
 - [Narendra Modi’s government will ‘struggle’ to survive, says Indian opposition leader Rahul Gandhi](b46e5f2e-c030-4cbf-b877-3acfdeb13842.md) · *ft*
+- [Transcript: Can financial therapy change our relationship with money?](f7f4207a-9560-4664-a7ff-865f4c147ca7.md) · *ft*
 - [Why EU leaders choked on a dinner deal for the bloc’s top brass](12bd86b5-9aac-4d78-a8fe-235c748c94ca.md) · *ft*
 - [Printer does not go brr any more](f4208699-a3ea-4704-a621-0bbfee73f5f1.md) · *unhedged*
 - [The sellside obviously isn’t talking about a second US Civil War. Should it?](a1c839c8-cc0b-4c33-af4d-840544307d89.md) · *alphaville*
@@ -27,13 +32,18 @@
 - [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](34fee5b0-d089-4803-adbb-6431d4206b25.md) · *ft*
 - [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](3c5d0e8b-02b0-4558-b936-b2061e6c13dd.md) · *ft*
 - [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](409c10d3-7ed2-4eff-abdc-10c18fe0a690.md) · *ft*
+- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](4ff4be5f-0de6-4494-a5aa-fcea6ac8a4d6.md) · *ft*
 - [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](5f7a5421-1d5b-4bb8-b6a1-e0791fc9ac9a.md) · *ft*
 - [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](6a0481bc-064b-4f1e-b942-9b3b42695ece.md) · *ft*
 - [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](8a87acbb-016e-466d-b084-82957b2788aa.md) · *ft*
 - [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](8bda27bc-4359-43c4-a893-9c0d3c0c8a52.md) · *ft*
+- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](8d47e81f-da4b-428f-9a41-df52768c993a.md) · *ft*
 - [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](d739b3f5-33b6-491b-9f82-aff9890c1268.md) · *ft*
 - [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](f5565db2-1d88-4dcf-be24-7c9dd3c12dcd.md) · *ft*
+- [Shell beats Saudi Aramco to Temasek’s LNG business](2a4ffd8f-2453-4f6c-b376-984ef4929f93.md) · *markets*
 - [Why is there a fashion boutique on the Tibetan Plateau?](939170e7-88f0-464d-a57f-4409d8789104.md) · *ft*
+- [US biotech Illumina faces potential $7bn loss from forced Grail sale](3603bef0-0c75-4744-bd83-4602b96c9762.md) · *markets*
+- [Vladimir Putin calls for co-operation with North Korea to resist western sanctions](47ac6553-6bad-4f95-b574-981a4c69b1a0.md) · *ft*
 - [Digital comics are a serious business for private equity](fbf8010a-9c05-4be9-99f3-a329c1e08374.md) · *lex*
 - [Apple to settle ‘tap-and-go’ payments probe with EU](fb939c62-4e24-4ffa-8125-b60120c4776e.md) · *technology*
 - [Jenny Holzer, Guggenheim review — the aphorism queen dethroned](7d1a6de7-0eda-4471-a241-dfd529d1ebad.md) · *ft*
@@ -44,10 +54,14 @@
 - [Electric-car maker Fisker files for bankruptcy](d85c2845-e6de-4ad5-876d-a02c7c361a6e.md) · *ft*
 - [Campaign catch-up: Labour’s dash for growth](3b5462f6-4fcd-48cd-82a8-deb47f79a812.md) · *ft*
 - [Still Wakes the Deep — video game rigged up for horror](e87faa3a-07c8-4112-8bd0-8ad9c7e98a28.md) · *ft*
+- [Joe Biden steps up attacks on Donald Trump in $50mn ad blitz](aef09b0a-dcc2-4e21-ba10-2d26267de2e3.md) · *ft*
+- [Hargreaves Lansdown backs £5.4bn private equity takeover](02e03dda-165c-40ec-89e3-c2ba502fe9b0.md) · *markets*
 - [Philippines says ‘intentional’ ship ramming by China left sailor badly hurt](9799387c-0d09-4dc5-a316-c28c85de12ae.md) · *ft*
 - [Pierre Chen, chair of Yageo: ‘If I still feel excited a week later, then I’ll buy it’](2dbf71d7-7f6b-4eeb-8c09-686e86b280d0.md) · *ft*
 - [Opposition to ‘monster pylons’ puts Scotland’s energy transition at risk](90b39dd6-823c-4471-9e40-965cbc369e56.md) · *ft*
+- [Elon Musk flies to Cannes to win back advertisers](4554c490-6c05-4c91-b889-5a2558426884.md) · *technology*
 - [Giorgia Meloni rejects deal on EU top jobs after talks snub](2afa6c37-3e21-4ff7-bfce-f345fdfdad10.md) · *ft*
+- [Things are not what they seem at Milan Fashion Week Men’s](441a7162-10e4-4aa7-a6e4-bdf5a1eccbe8.md) · *ft*
 - [Olympian Michael Johnson eyes athletics revival with new league](e6153775-58ec-4d55-a9fc-60ce3dafb4c4.md) · *ft*
 - [Nigel Farage threatens legal action against candidate vetting company](a44845fc-4eba-448d-a6c6-6f83ebcab367.md) · *ft*
 - [US judge ends Exxon lawsuit against shareholder over climate activism](45c029dd-f245-4914-9489-066d3b403616.md) · *markets*
@@ -58,6 +72,8 @@
 - [Transcript: Campaign catch-up — Labour’s dash for growth](39d8fc3b-5a48-4947-a30f-ac090df75dee.md) · *ft*
 - [Tories deploy Boris Johnson to try to rejuvenate election campaign](50d7f9d1-eebe-462c-a0ea-833628d20b36.md) · *ft*
 - [Why UK private equity is ‘encouraged’ by Labour’s signals on promised tax crackdown](12732ba7-3d65-4426-8bef-ef90ea5dc731.md) · *markets*
+- [Benjamin Netanyahu slams Joe Biden for withholding large bombs from Israel](fcea49b9-80df-4389-b897-2ee0f90b6a05.md) · *ft*
+- [Mexican avocado and mango exports hit after US agents assaulted](dd8dd2b3-0cc1-4d2e-b1e4-c4eebdf958d8.md) · *ft*
 - [Top Fed official says slowing US retail sales bolster rate cut chances](93caec3b-052a-4358-8b7b-9ab24e28ceae.md) · *ft*
 - [Jeff Bezos supports embattled Washington Post chief in memo to staff](7b8f75c5-d12f-403c-a721-5431ecfabb35.md) · *ft*
 - [Elon Musk’s big payday](b9b52b42-9401-44e9-941b-cd1afca9eb54.md) · *ft*
@@ -67,12 +83,14 @@
 - [Transcript: Elon Musk’s big payday](9c641156-bbee-4a32-8578-c57339d0f7c2.md) · *ft*
 - [Israeli military approves plan for ‘offensive’ in Lebanon](5cc7acfe-4eba-4a49-bf98-d36955e34e7f.md) · *ft*
 - [FirstFT: Nvidia overtakes Apple and Microsoft to become the world’s most valuable company](d9a8ecc8-b170-4c3f-99c0-9070f0590d3c.md) · *martin-wolf*
+- [Can an ‘AI interviewer’ hire better than a human?](bac0115d-c97f-4521-bde0-aa834499de01.md) · *technology*
 - [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](051e3fcd-ea98-4594-8f9e-18805b48ab77.md) · *ft*
 - [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](08fa7362-3cbf-47e5-981b-d30c0b10ff7f.md) · *ft*
 - [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](17b1d73a-8d7c-4c64-a13a-6f32813eacd1.md) · *ft*
 - [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](2df70de7-1eae-4d34-8e75-0d4d8c9bd818.md) · *ft*
 - [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](4b196654-9eb9-4d37-b7d5-980c649eeec9.md) · *ft*
 - [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](4b2066ee-e497-4ab0-9c83-5e7208e2f393.md) · *ft*
+- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](b85c2cdf-1e56-4e99-bdc9-bf15fe9cf7a2.md) · *ft*
 - [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](cd3f2650-889f-4bd6-ad3f-830efbd380dc.md) · *ft*
 - [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](e1b04de9-623e-422f-a590-c97927e1ace9.md) · *ft*
 - [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](e5a0a1ce-1cf4-4509-a576-96b0babc4386.md) · *ft*
@@ -81,4 +99,5 @@
 - [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](f620c03a-e1fc-411c-8309-9e9b1b8876e1.md) · *ft*
 - [Caution kills the Golden Goose IPO](257da692-7576-4913-9b5b-13f060fe4ea4.md) · *alphaville*
 - [FT Crossword: Number 17,766](84b3124c-3cee-4cc2-8c97-3aacdae5d0ac.md) · *ft*
+- [Will Modi 3.0 be good for business?](ebcb0440-1049-4cbd-82a4-7e172750a6ef.md) · *ft*
 - [Correction: Tesla shareholder ballot](72b188c8-3726-4753-aed3-80bb53411771.md) · *ft*

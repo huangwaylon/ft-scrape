@@ -1,17 +1,19 @@
 # 2024-05-23
 
-189 articles · [May 2024](../README.md)
+203 articles · [May 2024](../README.md)
 
 - [Letter: Casement’s treason trial wasn’t a punctuation issue](abdb8575-eae3-432a-bc3a-ad7126ef521d.md) · *ft*
 - [Letter: A democratic measure of household income growth](6082cbb4-6857-4dc4-9d3e-f5e67e48526d.md) · *ft*
 - [Letter: Simplistically applying the theory should be avoided](dd2c03bf-9d97-4d83-896c-0797c39fd19b.md) · *ft*
 - [Letter: We cannot medicate our way out of this problem](4545905a-4350-433c-8372-3ca89cfd6e7c.md) · *ft*
+- [Letter: Failed NHS whistleblower referral: make it an offence](a3268264-a5d6-460b-84d7-96c819bf0e5e.md) · *ft*
 - [Letter: Heinz boss O’Reilly called it his hernia pack](15721fae-c8d9-4217-bb33-7e4972544e43.md) · *ft*
 - [Letter: Housing shortage imperils London’s social cohesion](e7e8d601-daab-4ae7-b386-1f4c271eff06.md) · *ft*
 - [Letter: University cash cow puts academic standards at risk](5d7f5454-ecd6-4293-9450-d42cfc5f525f.md) · *ft*
 - [Letter: Tory defeat will be result of ‘One Nation fainthearts’](c3bc8671-bab7-48a6-8e1a-1a7a23f2ef47.md) · *ft*
 - [Letter: Biden is overdue a ‘go low’ counteroffensive](dd7e7f1f-cdc9-4a6f-8716-8a262cda348d.md) · *ft*
 - [US says it is ‘time to break up’ Ticketmaster parent Live Nation](a7268111-bd94-46d4-a499-b6f3e49092e8.md) · *markets*
+- [US ‘feel good’ factor on Kenya’s William Ruto only goes so far](a8460c2d-9a4a-47f5-b6c8-a41dfcd3634e.md) · *ft*
 - [Sunak’s early election gamble](10729aaf-057e-40a2-b652-635a73a4f99f.md) · *ft*
 - [Ukraine war at a tipping point](c2d776b6-b898-44cb-98f9-95d4dd755fda.md) · *ft*
 - [Djibouti looks to genetically engineered mosquitoes to quell urban malaria wave](b8a1fbef-be76-4ccf-a7b8-68dbcd8fd377.md) · *ft*
@@ -30,7 +32,9 @@
 - [Donald Trump taps Texas oil tycoons in bid to close cash gap with Joe Biden](c89bbfc4-80db-4f3f-8d63-3aeb46ae91a9.md) · *markets*
 - [Cancer vaccines are finally showing promise](d1d3c6b0-307a-485b-a48b-be635cdfd243.md) · *lex*
 - [Japan’s ‘wall of money’ is too big a temptation to resist](f293f4df-c43e-4864-a70f-7895b459576d.md) · *markets*
+- [Most of us have too much in bonds](9b0cd35b-d109-4b71-9603-73d731e78117.md) · *markets*
 - [Jeweller Shaun Leane has gone back to the source](941e67f7-6d9e-437c-94b7-bdc65dc4d01e.md) · *ft*
+- [Bridgewater founder Ray Dalio joins billionaires snapping up Singapore ‘shophouses’](9741784e-f69a-45cf-adf3-cc5b863c873f.md) · *ft*
 - [‘Deny, denounce, delay’: the battle over the risk of ultra-processed foods](0b9ad138-1867-439f-96a5-7986d5aa66ae.md) · *ft*
 - [Builder.ai: The wild ride of a Microsoft-backed tech unicorn](11afc46c-b435-489d-a9f1-134ad0c00d25.md) · *technology*
 - [A note from the food & drink editor](59c1d173-f496-4b16-abe8-6232d6f8b9fb.md) · *ft*
@@ -50,8 +54,10 @@
 - [UK election updates from May 23: Nigel Farage decides not to stand](0ae500bf-6617-4292-ba94-64bd7acc0643.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](100a1ac2-5cb3-4f28-be98-133b89215eac.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](11e93760-6e96-49c2-838d-64e49a7e169c.md) · *ft*
+- [UK election updates from May 23: Nigel Farage decides not to stand](1720f0e9-71f8-4d78-92ba-18a580b8ba1c.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](1ace506b-6154-4e64-a443-14234722ed05.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](1b31a87e-3684-4c6e-8005-9105e78fe3fb.md) · *ft*
+- [UK election updates from May 23: Nigel Farage decides not to stand](20af0199-5f97-49e9-8f50-83a491833e8b.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](2426eaa8-921d-4b56-aa97-d380ac42bd8b.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](2945c2a0-bdfe-469f-9ea7-bcbc9de78d58.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](29ac8ee2-1827-4a39-9491-ac0ad3538dc8.md) · *ft*
@@ -78,6 +84,7 @@
 - [UK election updates from May 23: Nigel Farage decides not to stand](9ed253ae-cdad-4670-a160-9ab75a4f4fa0.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](a35d8a19-b1e2-459f-83cb-94157dd0e200.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](ae1a9740-6e9a-41d9-be4d-6b56f9d5d95d.md) · *ft*
+- [UK election updates from May 23: Nigel Farage decides not to stand](b2d72156-2050-435d-984d-5a2174a01dba.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](c1977e82-9bed-4d5a-9f4c-2ded042c2ba5.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](c1a810a1-f986-4a37-98d6-b17c366486a3.md) · *ft*
 - [UK election updates from May 23: Nigel Farage decides not to stand](cc7a21a0-2c2d-4d2d-80c9-11c20241256e.md) · *ft*
@@ -92,14 +99,17 @@
 - [London office developer GPE ‘calls the bottom’ with £350mn war chest](afabd1ad-bc27-4756-83d7-f4b1a47ffcc7.md) · *ft*
 - [National Grid plans £7bn capital raise to strengthen electricity network](331053b5-3f10-4e35-8aab-7ef7202202d8.md) · *ft*
 - [Tesla’s latest shift and Thailand’s potential power problems](fc361d7c-f9a2-483d-a590-d03d995dddbb.md) · *technology*
+- [Oaktree’s Inter Milan takeover shows risks of private debt in sport](b2beadc0-95d5-47ce-a34e-7c65f1bb491d.md) · *markets* (lex)
 - [Tale of campaign contrasts as UK parties step out on day one](77acf455-8421-4dd9-a054-dff61d29a41d.md) · *ft*
 - [Activist investor calls for Rio Tinto to abandon primary London listing](1deb8565-faab-469d-a8e7-81021fed00d0.md) · *equities*
 - [Sunak suffers series of setbacks on first day of UK election campaign](35b21a4e-664d-4820-a6b4-439b82013272.md) · *ft*
+- [Joe Biden to upgrade Kenyan ties to counter Russian and Chinese sway in Africa](b8ddf201-bb83-4155-a69e-109dc5470a11.md) · *ft*
 - [Nationwide chief defends Virgin Money deal against member protests](2c5b6adb-168d-42dc-b3cd-a087f0739d01.md) · *ft*
 - [Net migration to UK falls 10% to 685,000](67cfd5c4-e79f-4f48-9226-dc592aa6aa74.md) · *ft*
 - [Nigel Farage will not stand as Reform candidate in UK general election](e0724831-23e4-4c58-805c-59f2403c929a.md) · *ft*
 - [What I got wrong about Geert Wilders’ rise](4b946b21-fbed-4c22-85e9-39730487247e.md) · *ft*
 - [The empty threat of dumping western assets](2d33c249-4c00-43d3-b68b-17a9d2c38564.md) · *ft*
+- [General counsel seek clarity on rising geopolitical risks](abf4aa78-e335-4e69-8d59-78a49f8071b9.md) · *ft*
 - [Why I’ve hung up my wellies and given up the country cottage](0119d33a-5165-4c18-93d2-978611b70a25.md) · *ft*
 - [America must face reality and prioritise China over Europe](b423aa65-b9cb-4ba5-9c7d-f67dc289a18f.md) · *ft*
 - [This Strange Eventful History — Claire Messud’s magnificent, multi-layered saga](baf0f506-ba1b-48d9-89d9-0bd1167cabf4.md) · *ft*
@@ -124,6 +134,7 @@
 - [US stocks sink as robust economic data offsets Nvidia cheer](20697f42-83fa-423e-8678-dc1b4191a2fe.md) · *markets* (equities, technology)
 - [Proposed bans on smoking and no-fault evictions dropped ahead of UK election](8f2c0074-769e-4517-aec5-54d0799dd599.md) · *ft*
 - [Fed on course for two cuts in 2024, but may do fewer if data disappoints](42f9008d-296a-40f5-94e7-66a018b25420.md) · *ft*
+- [Hot property: five homes with beach access](b7393451-b67d-4e49-8bf5-8d926ca5ac9c.md) · *ft*
 - [Former Deutsche Bank boss Rolf Breuer dies at 86](cfd3f7f4-d1a5-4c6f-8a79-5c6adebcdacc.md) · *ft*
 - [UK civil servants ‘smashed to pieces’ in pandemic, says top official](fa289324-86bd-41a3-a557-38523863b388.md) · *ft*
 - [Hargreaves Lansdown bid shows wealth managers as private equity target](dd76f92a-19cf-47a1-80d9-8faf8250cf32.md) · *markets* (equities)
@@ -169,6 +180,8 @@
 - [News updates from May 24: Taiwan in political turmoil; Top UN court orders Israel to halt Rafah offensive](5a707a0e-761f-45ae-8922-3decfe93bf22.md) · *ft*
 - [News updates from May 24: Taiwan in political turmoil; Top UN court orders Israel to halt Rafah offensive](6296d31e-d70a-4098-8377-00ab9a45c2e0.md) · *ft*
 - [News updates from May 24: Taiwan in political turmoil; Top UN court orders Israel to halt Rafah offensive](6832dcd4-6b9f-4801-9e21-655e8e973204.md) · *ft*
+- [News updates from May 24: Taiwan in political turmoil; Top UN court orders Israel to halt Rafah offensive](6c2d3eb7-a1b9-4a9d-8a4f-6f3a9056a729.md) · *ft*
+- [News updates from May 24: Taiwan in political turmoil; Top UN court orders Israel to halt Rafah offensive](7703f5ac-23b8-4bef-84f5-05ba8ca0aea5.md) · *ft*
 - [News updates from May 24: Taiwan in political turmoil; Top UN court orders Israel to halt Rafah offensive](77c09561-159a-4fa3-888f-5745a53025a4.md) · *ft*
 - [News updates from May 24: Taiwan in political turmoil; Top UN court orders Israel to halt Rafah offensive](7f01138e-4173-49b9-af3a-563b3a4d0555.md) · *ft*
 - [News updates from May 24: Taiwan in political turmoil; Top UN court orders Israel to halt Rafah offensive](901097c6-6da6-47b2-9ff3-1db586a57ca5.md) · *ft*
@@ -182,6 +195,7 @@
 - [News updates from May 24: Taiwan in political turmoil; Top UN court orders Israel to halt Rafah offensive](d67fc31b-7690-4fd8-a847-1030b7c483e5.md) · *ft*
 - [News updates from May 24: Taiwan in political turmoil; Top UN court orders Israel to halt Rafah offensive](e14380c6-f9c0-47ca-86d8-1bbbcc6ebd64.md) · *ft*
 - [News updates from May 24: Taiwan in political turmoil; Top UN court orders Israel to halt Rafah offensive](e7577c10-41bd-42e6-a000-4113f85f7c9c.md) · *ft*
+- [News updates from May 24: Taiwan in political turmoil; Top UN court orders Israel to halt Rafah offensive](eea71d58-9201-48fb-80c2-655f48129d40.md) · *ft*
 - [News updates from May 24: Taiwan in political turmoil; Top UN court orders Israel to halt Rafah offensive](f16cb532-7377-4f5b-bcef-1657a88ea2d9.md) · *ft*
 - [News updates from May 24: Taiwan in political turmoil; Top UN court orders Israel to halt Rafah offensive](f1dd48ea-d2d3-484b-9692-bc872bcc0760.md) · *ft*
 - [FT Crossword: Number 17,743](826aaabd-1312-4588-b36d-59a1467c08e8.md) · *ft*

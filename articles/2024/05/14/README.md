@@ -1,11 +1,12 @@
 # 2024-05-14
 
-139 articles · [May 2024](../README.md)
+146 articles · [May 2024](../README.md)
 
 - [Letter: A Canuck’s breakfast blues](efaad52f-6b7f-4046-af7d-51f20d8f0b87.md) · *ft*
 - [Letter: Not quite the end of the road for dirtiest fossil fuel](1dc1d106-bb61-4ff4-b935-9da1c7cae89c.md) · *ft*
 - [The Five-Minute Investor from Money Clinic: The power of compounding](88cc77e9-e1e2-48e6-8884-be3ad00c1de7.md) · *ft*
 - [Indonesia’s nickel is a gold mine](9e6f3459-3abf-40b7-91ee-ecad1b57986f.md) · *ft*
+- [China's race to tech supremacy: Shenzhen speed](27b3c52a-a71d-424b-965a-772228c12b2f.md) · *technology*
 - [Danish biotech says companies should tap into China’s ‘impressive innovation’](2f3caeee-ff64-47eb-b00e-6568ad1f1858.md) · *ft*
 - [Berlin explores tax breaks to get Germans working longer hours](deaba04b-89cf-447f-970a-6d732c751b8f.md) · *ft*
 - [Safra private bank assembles new dealmaking team for ultra-rich clients](69a93e39-662d-48e4-aef3-60783c72f592.md) · *ft*
@@ -28,6 +29,7 @@
 - [Vladimir Putin revamps Russia’s creaking war machine](eade30f2-c322-4eca-a9e3-c6108a2063c7.md) · *ft*
 - [Investors place record £300mn bet against BT](b9bcd8d3-73a2-45ba-9e52-1195ae5ef1ed.md) · *ft*
 - [Saudi Arabia scales back flagship projects](f895c60a-8a36-4552-ba76-7a7ca0fec719.md) · *ft*
+- [From ice baths to tropical islands, the swimwear styles around the world](0f920b3f-b0a5-40e2-aefd-1324dd464bdb.md) · *ft*
 - [The hunt for the missing Greensill billions](cfd30683-5008-47f7-8e2a-8a09fbd01bdb.md) · *ft*
 - [Transcript: Indonesia’s nickel is a gold mine](f9e00fb0-c7c1-42c8-b5f2-4c2934b70466.md) · *ft*
 - [Accountant shortage prompts US plan for quicker path to qualification](b6562303-cfda-4c6e-bb7b-8fe6e092bb01.md) · *ft*
@@ -76,6 +78,7 @@
 - [Where does a city begin — and where does it end?](280904c2-2eb1-4171-b3f3-c63a03721972.md) · *ft*
 - [Tesco chief’s pay more than doubles to £10mn](3e9be519-8f8f-4eac-9316-19e23506b84e.md) · *ft*
 - [Investors shun real estate as higher for longer fears bite](2f638b39-bf6e-496c-9b8a-c37f11ee6dcc.md) · *markets*
+- [Xinomavro, the grape of the gods](1810d21a-95c9-4335-b494-0c3a930f2f9c.md) · *ft*
 - [Iran open to ‘serious dialogue’, says UN nuclear chief](d5e07404-2fed-4f60-ba11-59e6734665c2.md) · *ft*
 - [Roaring Kitty’s meme stock investors cannot save AMC](69f1ed58-4654-491d-93ef-e76db0eb9a06.md) · *equities*
 - [Boeing’s 737 Max deliveries slow down after door panel accident](a5425209-a898-447f-91b6-ab4155f8e45c.md) · *ft*
@@ -103,6 +106,7 @@
 - [How to slow down but achieve more, with Cal Newport](3ddbfcbb-7fa5-492c-b7b7-67675be7bd8a.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](062a1f74-31d5-44c8-8322-600d375d1aae.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](0962120a-7e37-4164-95d0-d567dff9798a.md) · *ft*
+- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](0cd981ed-2a1e-430d-88a1-95dfcda62e64.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](13df5690-2281-4af2-b4b9-27167214897d.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](13f9c0e4-41ce-4020-b607-f64bab6b5cb3.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](1407306f-6e45-4d12-b962-c6777b68b419.md) · *ft*
@@ -124,6 +128,7 @@
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](86b0b5d9-218c-4cca-a992-dfaab80e9227.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](a0d1b5f6-6a0c-400d-8579-098d1abaea85.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](a2b9c1a6-23b0-48d8-80d0-2de8d51cc38e.md) · *ft*
+- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](a79a8f27-801e-43da-b988-f2a47410ec37.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](a9303410-2c91-42be-b0bd-0be8bc430268.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](b10c3a31-a65e-4307-b421-984a86be9264.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](b29ce189-95b4-4c28-950a-661efe8ed969.md) · *ft*
@@ -132,6 +137,7 @@
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](c5cc97b0-53f0-4b52-af36-6b3dd53cddd3.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](c9075c81-b101-45b4-9f94-533389e8d044.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](ca2ce83a-644a-4eb1-b606-1ac8ecffffbd.md) · *ft*
+- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](cd8bc4d1-8a51-4b05-a866-85609a2569ea.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](d2629754-5ebb-4a51-a10b-e390d47a25bb.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](e06cfadc-a9a5-447d-b066-8e309c00b0be.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](e2c6e301-6594-47e9-961f-df899c637d05.md) · *ft*
@@ -140,4 +146,5 @@
 - [FT Crossword: Number 17,735](93332dae-f29a-48cd-86c3-f4d558c6398a.md) · *ft*
 - [UK lacks skills and capacity for big infrastructure projects, MPs warn](85486b00-7344-4ff5-8f74-f10405667627.md) · *ft*
 - [Taxpayers spent ‘800 years’ on hold to HMRC, says UK spending watchdog](1f9f7b78-8e15-4a07-be00-99275905db71.md) · *ft*
+- [Rees-Mogg calls on Sunak to make Farage a government minister](0f85a767-e007-449f-950f-9b61674ccf50.md) · *ft*
 - [OpenAI co-founder and chief scientist Ilya Sutskever departs](ca009a44-d115-4e6d-9c0f-b4ec2f006084.md) · *technology*

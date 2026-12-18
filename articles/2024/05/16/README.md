@@ -1,6 +1,6 @@
 # 2024-05-16
 
-151 articles · [May 2024](../README.md)
+159 articles · [May 2024](../README.md)
 
 - [Public rushing to weight loss drugs](d465e953-ed0f-49cd-9547-aec52674e2c4.md) · *ft*
 - [Letter: Every pound on private health is vote for the NHS](e529a41e-c049-4e8d-a827-1d7c550384f5.md) · *ft*
@@ -15,6 +15,7 @@
 - [Japan’s economy contracts in first quarter as consumer spending lags](9bc8bc29-064c-4245-94fb-a6065a766132.md) · *ft*
 - [Has the US declared economic war on China?](d2050ffe-a64a-439b-a1b0-e829cb1db857.md) · *ft*
 - [Pfizer offers up to $250mn to settle thousands of Zantac cancer lawsuits](9f59da60-4441-42c4-b84c-6de0c3931d08.md) · *ft*
+- [Brazil supreme court chief hits back at Elon Musk after X rulings](25dce5c6-3c99-4ba6-a5af-d077c185c799.md) · *ft*
 - [Niwaki, the fashionable gardener’s favourite](5165c831-4263-4bfc-aee2-507fdae333b6.md) · *ft*
 - [Futures exchange CME plans to launch bitcoin trading](bfae5894-8fa7-4131-86ce-7f8614065985.md) · *markets*
 - [FTAV’s further reading](c14006ab-2189-44e6-9bc0-892fd49586c8.md) · *alphaville*
@@ -22,6 +23,7 @@
 - [Companies count the cost of compliance with green regulation](276028dc-a492-44ec-9eee-58d9fb51c159.md) · *ft*
 - [Christie’s cyber attack fails to derail bellwether sales](64b37c96-27a5-400f-9f2f-646c102b52ed.md) · *ft*
 - [Starwood’s $10bn property fund taps credit line as investors pull money](1b0ce791-e387-4ea4-852a-14d59b3ced1f.md) · *markets*
+- [Cold, still and overcast: can Europe’s renewables cope with Dunkelflaute?](1901de21-af7f-4e5b-bd2c-b6aa5bcd66a7.md) · *ft*
 - [Ruth Tomlinson’s odyssey to uncover Britain’s ‘homegrown gems’](aaacaeba-0c25-424b-98bc-f66989abbb7c.md) · *ft*
 - [Shein switches focus to London after New York IPO stalls](300d0a15-2e4b-44a0-b3c8-5078a9e30ae2.md) · *markets*
 - [Companies turn to space to tackle emissions on Earth](2bf85884-7682-43ff-aac9-89b3d9405c57.md) · *technology*
@@ -51,6 +53,7 @@
 - [China revs up on auto chips and HBM shakes up memory](f2c126bc-e9af-45d0-a5cc-165c56affbcb.md) · *technology*
 - [Roche says obesity drug results ‘encouraging’ as competition heats up](ef094c91-4658-4b06-85dc-371bb5f73b18.md) · *ft*
 - [High debt levels put Europe at risk of ‘adverse shocks’, ECB warns](9c2dad74-e3bb-4c8c-b190-41cf2e838dde.md) · *markets*
+- [The story of Labour power, told in pledge cards](f84fcdb7-386b-4e86-a463-44fcad096a8a.md) · *ft*
 - [Joe Biden to raise solar import tariffs in bid to protect US industry](61c3a127-41d9-41d7-9ed9-c62d7846d84f.md) · *ft*
 - [How much would you pay for a Pi?](c57d1829-fb73-43df-81d9-09afe1432bbd.md) · *alphaville*
 - [EU launches probe into Meta over social media addiction in children](3978c96a-21b4-469f-bca9-1b1055bb3a6f.md) · *technology*
@@ -95,6 +98,7 @@
 - [Marc Farrell’s insider’s guide to Trinidad & Tobago](235b6002-6655-468d-b3cf-42758110249d.md) · *ft*
 - [Why we’re relaunching our guide to post-Brexit Britain](7ac769ae-868e-4dd9-9cb9-b5ba0ec02f01.md) · *ft*
 - [‘That was a lie’: Trump’s lawyer assails Michael Cohen’s credibility](ddb676a9-4bb2-48aa-9aac-1056d5e500cc.md) · *ft*
+- [How Slovakia’s toxic politics left PM fighting for his life](0f5cd3d2-df07-47ea-8f4a-84a81860ce7c.md) · *ft*
 - [US defence chief Lloyd Austin to meet Chinese counterpart this month](64b5cbf6-82d4-426f-a6a0-cdf5ebc082a7.md) · *ft*
 - [US Supreme Court rejects challenge to top consumer finance agency](c6b09f2f-d0b3-4689-8ec4-aeb09afbb720.md) · *markets*
 - [Britain risks throttling a golden goose](9e211b0c-5fb0-4c52-9c16-f2c02d5c809e.md) · *ft-view*
@@ -109,6 +113,7 @@
 - [Transcript: Bridgewater’s new boss](d5540845-1a8c-4ea1-8a5f-03090518403c.md) · *ft*
 - [Reddit shares surge as it strikes content deal with OpenAI](2fb9b1d2-e191-4932-9e08-6cc295d94d2b.md) · *technology*
 - [FirstFT: Tesla faces difficult task to win shareholder vote, chair warns](f860d5fb-5073-4b2d-9700-1fc9f062f7e4.md) · *gillian-tett*
+- [Big rise in diseases linked to ageing and lifestyle increases healthcare burden](256d69f3-adcf-4740-aae7-9afa9ee59026.md) · *ft*
 - [Correction: Saudi Arabia](f05ed900-847f-44dc-88bb-5259b408ad99.md) · *ft*
 - [Correction: Raspberry Pi](892a58f0-f3b3-455c-938f-c681cb5118af.md) · *ft*
 - [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](0782fe97-7521-4129-bc79-438bd7dca30d.md) · *ft*
@@ -122,6 +127,7 @@
 - [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](317fe98c-fecf-4922-b2bb-dffe1659330c.md) · *ft*
 - [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](3d9ba114-f2e4-4182-aad0-44c37daaee6c.md) · *ft*
 - [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](3fbfe703-c9af-45b9-9ac9-b00031649c0c.md) · *ft*
+- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](477b3623-ef99-42b2-bce5-ee55db705d10.md) · *ft*
 - [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](486a4914-c44e-434e-a07e-f835b271fca8.md) · *ft*
 - [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](4a073b14-75c0-4f50-96c0-b1ed068d33c4.md) · *ft*
 - [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](4aaded02-5b03-4f61-afbf-1b9bde94e528.md) · *ft*
@@ -149,6 +155,8 @@
 - [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](f517eda7-0ad4-48c6-90a4-3fbac1247da6.md) · *ft*
 - [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](f5e75910-ff46-4a08-9b93-92e4309924bc.md) · *ft*
 - [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](f9285e33-e322-4de1-8853-205e1cbee13f.md) · *ft*
+- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](fbe3295b-0d29-44dd-92cf-29119dc875cd.md) · *ft*
+- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](ffa6ede6-85b5-4263-ac6a-9237ffc75ec2.md) · *ft*
 - [Correction: Harland & Wolff](419322fb-d74d-4e4f-9d40-e6bb1f20f87e.md) · *ft*
 - [FT Crossword: Number 17,737](7ae7bb6d-6603-487d-b259-6cc46eb911f2.md) · *ft*
 - [Arup lost $25mn in Hong Kong deepfake video conference scam](b977e8d4-664c-4ae4-8a8e-eb93bdf785ea.md) · *technology*

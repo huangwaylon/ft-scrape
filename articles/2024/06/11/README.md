@@ -1,18 +1,21 @@
 # 2024-06-11
 
-129 articles · [June 2024](../README.md)
+144 articles · [June 2024](../README.md)
 
+- [Far right make big gains in European elections](676de070-f397-4a47-a433-601df124aee6.md) · *ft*
 - [Letter: Bold idea for stable Labour](3bc36800-76cd-4bed-8259-ad3534b90f5d.md) · *ft*
 - [Letter: Unlike pop music, Moz­art never goes out of style](59e1486e-830f-4320-9878-29b027cdf93f.md) · *ft*
 - [Letter: Tar­get­ing bank ‘sub­sidy’ would be an addi­tional tax](960fbdce-8085-4f36-902a-62522f734023.md) · *ft*
 - [Letter: Skills short­age puts Bri­tain’s poten­tial at risk](b4783b9c-d93f-4db1-94cd-422cd6bf9651.md) · *ft*
 - [Mexico’s president-elect vows to press ahead with controversial judicial overhaul](b503f088-cba3-4bc6-ad7e-9b58c22b8813.md) · *ft*
+- [Oil and gas jobs dominate Scotland’s election battle](60a77aff-82cb-42fc-be4b-c3ae3911514a.md) · *markets*
 - [California looks to seize profits from Big Oil in climate change lawsuit](1f742dca-66ea-4eb0-ba6c-36ddb90f60ba.md) · *markets*
 - [‘How I got here’: Southbank Centre’s Elaine Bedell on her career path](405c1b7c-26a6-43c9-85e6-aa0ccfcfbab1.md) · *ft*
 - [My son, my working mother and childcare](9fa8ebcb-040f-4493-97c1-c21cafff1d9f.md) · *ft*
 - [Why cross-company mentoring allows freer discussion](13d21a73-f514-441d-baaa-17aefe9c02f9.md) · *ft*
 - [Tina McKenzie: on a mission to make ‘a real difference’ in Northern Ireland](2e331e55-00a1-4da5-905c-6d7189360f66.md) · *ft*
 - [US equities account for half of hefty global ETF flows in May](bbfb909f-5209-4cb2-9bbc-3db58f5bc2cf.md) · *markets* (equities)
+- [US Fed will cut interest rates just once this year, say economists](644336f8-4b89-4c2f-8cc2-e1efead03824.md) · *ft*
 - [Frontier emerging markets lure investors back with high yields](47cd6c6e-e9aa-41af-abc3-5a7dd44d0be2.md) · *markets*
 - [Private equity groups poised to own one in three top US accounting firms](965e49a3-3ea7-46f2-9b74-e822788dcf72.md) · *markets*
 - [Three female founders’ plans for addressing water challenges](2e9e6a02-fd5a-49f7-9725-4b6dec745024.md) · *ft*
@@ -29,6 +32,7 @@
 - [Kirkland & Ellis faces off against racketeering lawsuit](c4241667-fd9c-453b-8c38-3b47e1045b76.md) · *ft*
 - [Transcript: The Five Minute Investor from Money Clinic — What is a PE ratio?](e116edf0-4d72-424b-a610-c6bbbe03a826.md) · *ft*
 - [The Five Minute Investor from Money Clinic: What is a PE ratio?](6120636f-e47d-4dd7-bb12-d9a29f86ae0b.md) · *ft*
+- [China's race to tech supremacy: Chatbots & chips](6d8b56f9-6d0a-4758-a60d-899fd07c6e6c.md) · *technology*
 - [Can Apple catch up in the AI race?](6e353945-62d2-41f6-91c3-0bf5896fcbac.md) · *ft*
 - [Hunter Biden trial shows the first family’s agony — and its bond](d590e2c1-c72c-4c98-9e10-db60208d090b.md) · *ft*
 - [Transcript: China’s race to tech supremacy — Chatbots & chips](e840cf25-7cc5-4d4f-9488-5b24e09c8abd.md) · *ft*
@@ -45,6 +49,7 @@
 - [UK election latest: Conservative manifesto launch, as it happened](2d0c44b0-511a-4443-8eeb-43c7673d1fd0.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](340f7cca-b471-4a35-91bc-0ae599989b64.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](3556a3eb-db9a-46d0-a1c4-5edc93ca8ea6.md) · *ft*
+- [UK election latest: Conservative manifesto launch, as it happened](39887d78-2902-4271-b18c-92d8baa07ebb.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](3e7c8c24-0c11-465d-b26d-eb2406676874.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](4eb6a4be-b77d-4da8-ac79-a89ef521539a.md) · *ft*
 - [UK election latest: Conservative manifesto launch, as it happened](5327e1cc-71f8-4831-b2a8-533c7f11cd52.md) · *ft*
@@ -87,6 +92,9 @@
 - [Oil’s exploration comeback means drillers could hit cash](bf0e83ca-fff4-4440-bfb5-786542d26274.md) · *markets* (lex)
 - [Russian navy visits Cuba as cold war allies draw closer](f9462d16-aa19-40ce-9db0-531268f00f1c.md) · *ft*
 - [Eva Yerbabuena defies gravity in new flamenco show — review](4e145790-b6c0-4a33-8934-c8dad72941ab.md) · *ft*
+- [What to say when you’re asked your view on Bank of England reserve tiering](3f27045f-b3a5-4b47-9b89-f605bc1f0161.md) · *alphaville*
+- [Five stars for Bryn Terfel double bill at Grange Park Opera](1b5d5dbe-eea1-41d6-81cc-9f46b5eb12fb.md) · *ft*
+- [Former BHS directors told to repay at least £18mn to help cover losses](5f80827c-580d-45e6-816e-18fe7ded835d.md) · *ft*
 - [Ukraine pleads for western aid to restore power generation](a3cc326d-04a8-4551-8d43-f097eb0c8c9b.md) · *ft*
 - [Donald Trump and Joe Biden campaigns set for duelling London fundraisers](966dc3d0-ff93-457c-935b-c4949ec52636.md) · *ft*
 - [Tariffs are bad policy, but good politics](497ca6af-1565-443a-ad18-3e9180d04d5e.md) · *martin-wolf*
@@ -96,6 +104,7 @@
 - [‘We’ve gambled nothing’: Tory right despondent on Rishi Sunak’s manifesto](789ef15c-6967-4f3b-a18d-edf92cca1d77.md) · *ft*
 - [Senior executive at UK payment company Checkout.com to leave](6c44c198-475f-4894-92dc-9881d068e779.md) · *markets* (technology)
 - [Trade like a bot](7fc07703-f819-41c8-8a9f-952d2d1e90d2.md) · *ft*
+- [Shari Redstone ends talks with Skydance Media over deal to control Paramount](58018a69-d7d3-471b-8c69-8a5b4aa0554b.md) · *ft*
 - [Hamas demands changes to Biden ceasefire plan](84399461-dbf4-4b54-bc77-afe44adcc63c.md) · *ft*
 - [Labour vows to boost UK tech sector by easing planning and procurement processes](0393b91a-a53e-4418-83ec-0f5d7f43b515.md) · *technology*
 - [Elon Musk drops lawsuit against OpenAI and Sam Altman](03b9fb65-5f12-41a8-9d8e-e2243b72466d.md) · *technology*
@@ -111,7 +120,10 @@
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](45235748-4e05-4906-b1ea-f227fbb576ef.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](4804c4eb-100b-4157-ba81-28d55f0dd509.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](5042862f-c5d6-4c61-8a60-4a80259e9af9.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](532fd120-9c1f-4906-877d-82604fd44c1a.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](61094b26-9329-481f-bc73-ea91becfe400.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](669954bb-fd48-4181-8f89-950f9f50f332.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](682bf7d8-6b67-4cbb-9e86-e027dec741b1.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](76491366-f0a7-4534-a62b-7fae1ae44285.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](82a7a920-c37c-4a9c-b1a7-c98026580fea.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](838a254e-ba3a-496e-8ac8-4c129588164c.md) · *ft*
@@ -125,7 +137,10 @@
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](b28a5b05-c4e4-4bdf-a080-bee7ae1a8465.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](c1573f1a-baaa-4dea-b997-1a28d83c85dc.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](c1780b72-94c8-4fea-af15-941cefddc545.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](c7c79d9f-d486-42e6-961d-7a6c04d9096b.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](d013b5da-0f09-4d7a-af66-5a0058f15fe0.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](d5151b26-c7b6-4427-8bdd-257573bf3fcb.md) · *ft*
+- [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](de5b3eea-8b22-4293-9c49-1f8c6a6a0fde.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](ee028dab-00aa-47ab-9ef0-a8ae32f56465.md) · *ft*
 - [News updates from June 12: Fed officials signal one 2024 interest rate cut; US inflation falls to 3.3% in May](f5318f2d-0c94-4433-8d0f-1cab687311b4.md) · *ft*
 - [FT Crossword: Number 17,760](dbf4cfac-1b05-4f97-a01f-04586513b1d9.md) · *ft*

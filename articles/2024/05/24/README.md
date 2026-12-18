@@ -1,6 +1,6 @@
 # 2024-05-24
 
-138 articles · [May 2024](../README.md)
+153 articles · [May 2024](../README.md)
 
 - [Letter: The ageing ‘problem’ has a climate change upside](c22d3e58-a070-4ef0-af59-367cf363627c.md) · *martin-wolf*
 - [Letter: Risk aversion checklist for any incoming government](85a30538-8a7b-4385-88ec-f1f7bf3c88ce.md) · *ft*
@@ -15,11 +15,13 @@
 - [Business school teaching case study: Unilever chief signals rethink on ESG](1d685544-abaf-4b32-9da3-6dbb5ed97d3b.md) · *markets*
 - [Fears on inheritance tax surface among wealthy landowners](910322a5-e219-4b6e-9b44-dde346c75a5c.md) · *ft*
 - [Business seeks clear victor in UK general election](99cec0d4-8c1a-4d1a-8437-34304d0b86c3.md) · *ft*
+- [Agent Zo — a model of resistance](fdd5b0c6-aafb-4447-af8a-f241c70b346f.md) · *ft*
 - [What if the government insured you against a pay cut?](651c615e-4237-4b21-9158-016cb577d0f0.md) · *ft*
 - [Where the value investing strategy still works](57d0b9e8-540b-4c03-bfb4-11882cb1f4c0.md) · *markets* (equities)
 - [The end of US revenge travel has arrived](dc8be116-6cc3-4ac9-b399-408058592462.md) · *lex*
 - [The detours on memory lane](cf6322fa-6fde-41ed-b73c-3fdc6aadb64e.md) · *ft*
 - [Opera singer Bryn Terfel: ‘It’s like Nessun dorma. You can hear a sigh of pleasure in the audience’](5a9e92ba-c568-4859-9d23-d9594dc332dc.md) · *ft*
+- [International Booker winners ‘euphoric’ after defying the odds](5c8ff401-dc8c-4320-acd4-14360367a4bd.md) · *ft*
 - [Janet Yellen says many Americans still struggling with inflation](38935f6b-4f61-4001-84a7-226e52d9a184.md) · *ft*
 - [How red Texas became a model for green energy](ef2f6f8e-60df-4ccd-8c4f-ef5cd0eb3176.md) · *ft*
 - [EU capitals demand crackdown on €14bn food pricing ploy](0ea5410f-da90-42dc-8be4-62bbdbd47762.md) · *ft*
@@ -33,6 +35,7 @@
 - [The dish I can’t quit: Nigella Lawson, Alice Waters and Asma Khan on their favourite old recipes](8c98c6bc-310e-4d69-91a2-19cfb29743fc.md) · *ft*
 - [It’s ‘time to break up’: DoJ sues Live Nation](e0dde4b0-667d-48ea-a743-70929df62ef1.md) · *ft*
 - [Turkish football’s season from hell points to deeper societal malaise](41489e6b-2950-4904-8296-858f9b75c50f.md) · *ft*
+- [Singapore’s shophouses — hotter than Fifth Avenue?](e1a53cb8-5bf0-408a-91a0-bcdd738c0f11.md) · *ft*
 - [Ukraine’s ‘Rosie the Riveter’ moment](d7eb1351-f616-4ee3-9289-12a25266de8a.md) · *ft*
 - [Billie Eilish still doesn’t care, and it’s still working](b4e92704-3bc9-4600-91f2-7b1014c9ca64.md) · *ft*
 - [G7 finance ministers mull plan to issue debt backed by frozen assets](985dda14-6d29-4255-8f6b-534d45283a9c.md) · *markets* (equities)
@@ -48,20 +51,28 @@
 - [Day 2 of UK election campaign: as it happened](701164c0-397f-428f-952e-850bd43d0005.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](768e7743-82bd-4cd9-a8c0-7f805211329c.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](7b17e7a8-2b2e-41bf-a089-15fa679b5cb0.md) · *ft*
+- [Day 2 of UK election campaign: as it happened](7bc02225-9b7d-4ca8-b6bd-bd84ea7344d2.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](7dcd01aa-6b69-40f3-babe-7761fb8914f4.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](84df1871-b707-4e4d-8a43-b24041f31ca4.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](9d8067b9-8c49-4777-b8ba-f5c40ff7f638.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](9df4b3a3-1ac3-4ba1-b657-ee6fea07df88.md) · *ft*
+- [Day 2 of UK election campaign: as it happened](b15e7141-0066-4232-8f1a-f39c3ff9096a.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](b1be806a-4d4e-45d6-951d-b9057baebd23.md) · *ft*
+- [Day 2 of UK election campaign: as it happened](b3de5d78-03d1-4cd9-968b-31d806c5bd5f.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](be307e41-e80c-4580-91da-0718667b8b91.md) · *ft*
+- [Day 2 of UK election campaign: as it happened](bee52c30-7436-49b0-839e-9fe519f77cd7.md) · *ft*
+- [Day 2 of UK election campaign: as it happened](c7c567ed-654e-422c-86ba-18ce74b43896.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](dfedfe72-6b86-4980-977c-83957ddb6eb6.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](e1417722-f6fc-4408-ae58-cebe311d2cd7.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](e79580ac-320a-4806-a7be-1b7131c1dd67.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](ea78a808-9755-4d70-9838-d15bed254a86.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](eafc51ec-65c6-4ba6-9538-10a98152345c.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](ed294291-2997-4c24-a303-cc33fc1c2695.md) · *ft*
+- [Day 2 of UK election campaign: as it happened](eff4255c-b754-439e-93dc-cca194979881.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](f23de795-4f9b-45d2-99ce-b820c2bad836.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](f832a7eb-6b4c-49c5-8f8a-93b8a91c296d.md) · *ft*
+- [Day 2 of UK election campaign: as it happened](fdddbb88-c3d3-46ed-a5c8-97324099f782.md) · *ft*
+- [Day 2 of UK election campaign: as it happened](ff04fd3a-20bb-4e8d-b975-4515da97b300.md) · *ft*
 - [UK household energy price cap to fall 7%](78e8c91d-f252-4bba-b43b-4a52dc1c2f80.md) · *ft*
 - [House of Lords votes through leasehold reform bill without cap on ground rents](054c8029-39cb-49fd-b026-251b742c905d.md) · *ft*
 - [Model, muse and novelist Penelope Tree talks taste](1743b755-de16-4eee-8403-2d196454a5ce.md) · *ft*
@@ -71,6 +82,7 @@
 - [Transcript: Billie Eilish still doesn’t care, and it’s still working](ebfe6a85-a6a0-40a5-b5d4-3ed9f3af9fb6.md) · *ft*
 - [Alibaba raises $5bn for share buybacks as it warns of AI challenges](1c73370c-e3cd-4150-ac62-d362a0e20110.md) · *equities*
 - [Wood Group rejects third offer from Sidara](ae418072-6c14-49da-9665-8ee8e05aaa29.md) · *markets*
+- [Slower Japanese inflation gives BoJ breathing room](f5fce03a-16de-4924-be27-baeb780a1e3b.md) · *ft*
 - [Norway’s oil fund to vote against ExxonMobil in clash over shareholder rights](4af1c28c-1597-41cd-ad3b-92cb6af7ffb2.md) · *markets*
 - [ESG funds are leaking money for the first time](875cd221-0f61-44f9-85e8-463e1156313e.md) · *alphaville*
 - [20 buys for action men and skater boys](9d3c0cec-3e85-4e57-9dca-e9811f120a2d.md) · *ft*
@@ -102,6 +114,7 @@
 - [London’s junior lawyers deserve their £150,000 pay](4079e175-ed53-44ac-a715-cf376ac2e293.md) · *ft*
 - [British-Chinese bitcoin money launderer jailed for over 6 years](45071887-c9ab-483b-b63d-c2f41711cd5a.md) · *markets*
 - [Taking the temperature of your green portfolio](80856366-772b-43b1-a4af-66c4738e680b.md) · *markets*
+- [Pentagon chief seeks to woo Cambodia from China with Phnom Penh visit](428ca6d5-65b0-457f-aa32-fb75c4033de8.md) · *ft*
 - [Abrdn needs fresh thinking to stand a chance at revival](07d347f8-baf8-447f-b220-a3d7c2e23fed.md) · *markets* (lex)
 - [Most UK-focused pension funds lag behind index tracker](699de0aa-1deb-47da-8e20-f36c3ba03d84.md) · *markets*
 - [The champions of the Chelsea Flower Show](158cfe74-0c7c-4e68-ab37-2d758c53e037.md) · *ft*
@@ -111,6 +124,7 @@
 - [Investors’ Chronicle: Bloomsbury, Kingfisher, Kainos Group](6ecce541-fa5f-4461-838e-0d4c2d04f092.md) · *ft*
 - [Directors’ Deals: Balfour Beatty boss cashes in](450921c0-7206-4635-8f3e-505849623e3c.md) · *ft*
 - [Taiwan in political turmoil as China steps up military intimidation](5fdb360d-bdf0-4de0-acf1-c6e17f203cd6.md) · *ft*
+- [Israel remains defiant despite week of diplomatic blows](c993994e-9997-4c06-87cb-b009e3b83cf7.md) · *ft*
 - [Google’s AI search tool tells users to ‘eat rocks’ for your health](13b5b637-f2bb-4208-bed4-2fa760adfb7f.md) · *technology*
 - [KPMG merges UK and Swiss firms to tap into wider market](0790928f-4ed8-463c-8544-7388c924d226.md) · *ft*
 - [Royal Mail owner returns to profit as deadline nears for Křetínský bid](77e6c05f-373a-4477-b238-ab82253ee6ab.md) · *ft*
@@ -133,6 +147,7 @@
 - [Letter: Obsolescence — property’s elephant in the room](bdbe441a-9493-45ce-8655-8b8f05e1192c.md) · *ft*
 - [Letter: Hattersley’s quip about Thatcher and the weather](4c56fff8-3f15-45ff-b520-917625a955df.md) · *ft*
 - [Letter: Paris Olympics aims to attract young fans too](493a9b3e-27b8-42fb-aebc-30fd5f6e238c.md) · *ft*
+- [Meta and Elon Musk’s xAI fight to partner with chatbot group Character.ai](5cf24fdd-30ed-44ec-afe3-aefa6f4ad90e.md) · *technology*
 - [Blackstone chief Stephen Schwarzman backs Donald Trump](c0cab874-2a84-493e-af48-6ec0aec0e560.md) · *ft*
 - [Transcript: Bring it on! Election 2024 kicks off](acc34dd6-e068-4850-b38a-ca764fce3c39.md) · *ft*
 - [Europe’s crackdown on air pollution found to cut heart disease deaths](3503bae3-3cbb-40e5-9497-39ec23599ea5.md) · *ft*

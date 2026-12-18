@@ -1,6 +1,6 @@
 # 2024-04-24
 
-179 articles · [April 2024](../README.md)
+185 articles · [April 2024](../README.md)
 
 - [Transcript: When loyal workers are bad for business](632d2549-5500-4189-b9f4-7f313126d766.md) · *ft*
 - [Correction: Silverstripe](f6a4db42-6480-4b30-b0f1-515ac47aeaa7.md) · *ft*
@@ -17,6 +17,7 @@
 - [When M&A goes wrong](c09b8dc6-1580-4089-aafb-d968ce00ba18.md) · *markets*
 - [Help us compile our ranking of Europe’s Diversity Leaders](bb040d98-b0b9-47c5-8fe8-3816a75e05fa.md) · *ft*
 - [Apollo sells stake in asset-backed lending unit to insurer MassMutual](de752ddd-0086-4a85-8885-65ff42d03e47.md) · *markets*
+- [Why China’s market slump is far from a crisis](399a4f19-5a66-4217-a404-102f2922a7e3.md) · *markets*
 - [FTAV’s further reading](107d0895-a8f5-4b67-9e5d-783f75f9a0be.md) · *alphaville*
 - [What should I do with my father’s shares?](6ec18a6b-9f92-4dd0-9511-acefbde0af25.md) · *ft*
 - [German spycatchers raise game against China and Russia](4ec876e4-95d8-4590-9776-5788f43710f7.md) · *ft*
@@ -53,6 +54,7 @@
 - [Inside House Speaker Mike Johnson’s conversion on aid for Ukraine](842cd90e-ca83-48e3-af8e-1f086d223db1.md) · *ft*
 - [Heineken beer sales beat expectations](b80805f0-3156-4058-a0cd-84be91ddef76.md) · *ft*
 - [Challengers film review — Zendaya breaks hearts and serves in giddily carnal tennis drama](90b75100-b70a-41e9-80a2-490e0f247305.md) · *ft*
+- [Schroders launches search for successor to chief executive Peter Harrison](37c1c3ad-d493-4280-8638-ea1689f4a875.md) · *markets*
 - [US regulator seeks $5bn penalty against Do Kwon and Terraform Labs](84f2dead-fac7-4691-88dc-ef5534f007d3.md) · *markets* (technology)
 - [Sir Jeffrey Donaldson appears in court to face historic sex offence charges](03cd524e-92f3-42e1-9b70-b46098d4946c.md) · *ft*
 - [Heathrow vows ‘robust’ plan as it faces record-breaking passenger numbers and strikes](871181d3-f9fa-4021-989a-07d44b6c12b8.md) · *ft*
@@ -79,6 +81,7 @@
 - [Brain organoids target rare neurological disorder](b9917693-11d1-45bc-bb5b-698e7afea245.md) · *technology*
 - [The Lex Newsletter: Pity the forecasters](99e11297-379d-4d08-b578-58a9391ffbf1.md) · *lex*
 - [Red Eye TV review — ludicrous ITV thriller will leave you looking for an emergency exit](55e6dae7-ddc2-4b6e-89d0-a36dfe880148.md) · *ft*
+- [Germany raises forecasts on boost to outlook for industry and consumers](1a68b80e-b9bf-46f4-ab5a-0fbf266ac4fb.md) · *ft*
 - [A local regulator for local people](2183b1d5-c84d-4734-b884-e9ae4ffa291d.md) · *alphaville*
 - [Employee non-compete ban challenged in court by US business groups](72a91385-0681-4323-884e-2ebb190da236.md) · *ft*
 - [Israel prepares for Rafah evacuation ahead of long-expected assault](9b37abb6-78e5-4865-a76b-0ec978b304b2.md) · *ft*
@@ -86,12 +89,14 @@
 - [Pianist Fred Hersch’s sensitive touch shines on Silent, Listening — album review](545bfa8e-ce00-4c05-aead-f4c188373dcb.md) · *ft*
 - [Yunchan Lim brings emotion and variety to Chopin’s Études — album review](f8fa10b2-1f73-4ab5-aa29-8eeebe78ea8e.md) · *ft*
 - [Insider trading ruling is a warning for executives who get creative](79205883-a612-4e85-af0d-393a4af1f145.md) · *lex*
+- [Pentagon rushes $1bn in weapons to Kyiv after Biden signs aid bill](34ea3db2-3f04-4850-a789-cdb2e27ad1e6.md) · *ft*
 - [Writer Sanaz Toossi on bringing ‘English’ to Britain: ‘It’s a play born of rage’](2e3f9899-ede5-40fc-b269-27231e3949d9.md) · *ft*
 - [India’s central bank bans Kotak Mahindra from signing up digital customers](4d1d94dc-0c0c-4789-9d94-93d30fb3d716.md) · *markets*
 - [How to see past your leadership blind spots](688f930b-12a7-4b45-8643-9290ab82bd51.md) · *ft*
 - [EU votes to leave energy treaty as green rules pushed through](3388a1b1-6243-4ad8-953f-4d88fe4e19c4.md) · *ft*
 - [The ‘gender health gap’ shortens lives and costs billions](031bb23c-5c2d-41be-8f72-570fe94a711b.md) · *ft*
 - [St Vincent balances rawness and artifice on All Born Screaming — album review](19a2eef7-d8ce-4da7-8672-9179bb0c6d62.md) · *ft*
+- [Hot property: five riverside homes for sale in London](1a69fe45-51bc-4f2a-9542-93c63b4326be.md) · *ft*
 - [Wife of Spanish PM investigated for alleged corruption](b756a2a4-8870-42cd-94d3-6c3ffb459f5f.md) · *ft*
 - [Tensions ratchet up between China and the west](d9191c40-be3b-4603-a1b4-5fa9a716de0e.md) · *ft*
 - [Justice embrace smoothness and sinewy rhythms in Hyperdrama — album review](982406ae-11a5-4f58-a494-979dadb71d16.md) · *ft*
@@ -117,6 +122,7 @@
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](15957176-2922-4e34-b324-32df9c067464.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](17930b64-039a-40a3-aa43-1c529d7227cb.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](1d08acc7-8153-4b23-bc19-71f862426dd7.md) · *ft*
+- [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](2ac2472e-3c15-4d1a-9551-6404aa08bd54.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](2ea4811f-7a23-4dbe-8fac-eff29347815c.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](35918790-fde9-4e1c-8882-0358f65d58a9.md) · *ft*
 - [News updates from April 25: US economy grew less than expected in Q1; Microsoft and Alphabet beat Wall Street estimates](35f42914-1fea-40c6-a045-e54629f1daf3.md) · *ft*

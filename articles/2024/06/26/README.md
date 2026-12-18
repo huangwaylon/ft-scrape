@@ -1,56 +1,117 @@
 # 2024-06-26
 
-52 articles · [June 2024](../README.md)
+113 articles · [June 2024](../README.md)
 
+- [Letter: Delaying deforestation rules is in no one’s interest](99726e1c-6ab4-4508-b633-3e2e6c5d04f9.md) · *ft*
+- [Letter: Gross domestic product — per capita or per robot](6775aced-f69e-45a8-b51f-2bae5e7c2fec.md) · *ft*
+- [Letter: America’s C-suite bosses are deluding themselves](6ad079ef-0607-41fc-9756-d9d6680330ed.md) · *ft*
+- [Letter: Tory MPs are the problem, not ordinary members](d4ea841d-bc04-4c3b-8a12-6c5801797aab.md) · *ft*
+- [Letter: Let’s avoid conflagration over specks in the ocean](6e440f79-f3cd-457f-8068-2a43b1b437a9.md) · *ft*
+- [Democratic ‘Squad’ member loses New York primary on split over Gaza war](c02ab7a9-5826-4ddf-8642-5f3ed6b478ee.md) · *ft*
+- [Julian Assange lands in Australia after walking free from US court](d703dfac-fd3d-4d2f-b88e-8dfc6164c85f.md) · *ft*
 - [London’s Friday travel discount had limited effect on capital’s commuters](ece83f43-f094-4229-9b1c-336a6cf0ce1f.md) · *ft*
 - [Combined support for Labour and Tories hits lowest since 1918](ceb634f5-cf02-47ca-9bc4-77ec672c6d3b.md) · *ft*
 - [The world’s favourite watches](4b0825f5-133c-4a44-8996-a236edb883d8.md) · *ft*
 - [Will Exxon make or break Guyana?](0cd147e8-914e-4103-ba65-22e0ee757eef.md) · *ft*
 - [What Shein needs to avoid a London IPO bust](5aa0f10c-6ed9-4a20-a642-cc757934a442.md) · *lex*
+- [Should I pay into a Jisa or a junior Sipp for my grandchildren?](4a21f491-04ee-4f1c-86dc-0841fc57f60a.md) · *ft*
 - [Companies slash borrowing costs on $400bn of US junk loans](866cfe14-0512-4411-b843-7aa0bf8a642a.md) · *markets*
+- [Strategic interests galvanise Gulf’s renewables spending](275ad801-0862-4123-8028-158ec18205f0.md) · *markets*
 - [Fashion gets fruity](7bd062ea-29da-4172-9512-b6909dc893f2.md) · *ft*
 - [What happens if Joe Biden or Donald Trump drops out of the presidential race?](34ce2774-fb61-4bce-bb4c-62c4d557f94e.md) · *ft*
+- [The great geo-engineering gamble](710259b4-6a16-4755-939a-14f05d18c821.md) · *ft*
 - [Heat deaths to mount as world risks warmest summer on record](c030776b-c974-4e3c-b9b5-1f614d23013d.md) · *ft*
+- [Coal focus damps hopes of China’s climate ambition](b0e3c55d-9947-4826-bc1a-32c875368ab5.md) · *ft*
+- [Clean tech investment set to hit $2tn in 2024](b91d8041-6b25-4541-838d-ad408d8f13ce.md) · *ft*
 - [Transcript: Will Exxon make or break Guyana?](a96ae9c3-1013-4dbb-b2df-8ae7e9ab03c3.md) · *ft*
+- [World headed for ‘food wars’, warns major commodities trader](64ee15d1-c61e-4f48-b6ce-58956176beb0.md) · *markets*
+- [Slovak PM Robert Fico accused of doing Russia’s bidding](a4607c73-7bd3-4ab8-bc56-d1dc92ed6d2b.md) · *ft*
+- [Wanted: new soldiers for Europe’s shrinking armies](f9dc7922-8d5c-4f29-90f3-6a5d27311c1c.md) · *ft*
+- [Albany, London’s island of old-world discretion](ea65869c-6a6e-4776-8858-b97ef3cbaf79.md) · *ft*
+- [Brussels strikes back against Big Tech](25b08e08-9416-4c49-a9d7-cefa1ae7eaf8.md) · *ft*
 - [Transcript: Brussels strikes back against Big Tech](f3487293-d07d-4989-a838-43eeaf0e9a23.md) · *ft*
 - [FTAV’s further reading](0572cc7b-e86d-4dc5-a8f4-020ae8fce949.md) · *alphaville*
 - [Why don’t homebuilders build more homes?](32620581-b883-49bc-a536-5a6c3af9c94a.md) · *unhedged*
 - [Sunak vs Starmer election debate: as it happened](0a421295-4994-4c9f-b2fa-fd3a2848889c.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](0e2a642a-a267-4a5a-ab99-cc09b0139c8b.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](0f2f772b-0627-456a-a61a-476e761fabca.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](35991e9b-4218-46a4-bcf3-abbafb94a3b4.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](492035d0-1b58-48c9-98b0-cd4a96ffdccd.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](526983ba-82de-40e1-a1e6-8cbc557b1b39.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](6c69ec60-65ff-489e-97a7-bc2bef83dd57.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](7e035088-e374-466b-b81d-6f3289e0e6e5.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](8529d7c3-0698-4f82-9621-39f6c823a440.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](b00e2352-3d7c-482c-9da5-2a5f4ad00beb.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](b5531b0f-d5e0-47da-b139-3e1ec15eb253.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](ca0bbf6f-576c-4df2-9139-f8dbe2198539.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](ec611273-9c51-44c4-926a-b679697391b1.md) · *ft*
+- [Sunak vs Starmer election debate: as it happened](f1f3cde5-f98e-42f5-82cb-6038414049dd.md) · *ft*
 - [Sunak vs Starmer election debate: as it happened](f533ac65-f392-4021-a1a9-8a976ac04779.md) · *ft*
 - [Macron versus vibes](ca931ab6-a62e-46c6-9607-0208220c6088.md) · *alphaville*
 - [UK general election: Stephen Bush answers readers’ questions](6ed03092-02bc-4e10-aa9b-5df3c5204a27.md) · *ft*
 - [Smurfit looks set for paper success with US listing](489d241b-5f78-4552-8480-9502e3e62440.md) · *lex*
+- [Atos crisis deepens as biggest shareholder ditches rescue plan](9c3667d7-1c79-4e9b-985f-811bbbfcbd66.md) · *technology*
+- [NHS warns of ‘major disruption’ as junior doctors prepare to strike](5349f850-b107-4ce0-a153-3251b8a4ef5f.md) · *ft*
+- [Bulgaria and Romania fail economic tests to join euro](c38b1284-5bb7-42c0-a1cb-68a9aa1bb718.md) · *markets*
 - [Burkina Faso junta struggles to contain jihadi violence](a5b84721-6024-419b-acec-00109f5ed2fa.md) · *ft*
+- [Why insurance companies want to be your best friends](2820a60d-5e47-4122-89c7-bb0bdac9a8a5.md) · *ft*
+- [Hot indie studio A24 scores $3.5bn valuation after Josh Kushner infusion](3808abf2-d96a-4229-9790-2bacce48b790.md) · *ft*
 - [Breaking down the Melrose founders’ last big score](d9937881-a872-4cbd-b8fb-6fb4ac6cd8c5.md) · *alphaville*
 - [Nomura hands British banker record $12mn pay award](78298356-63f3-41ac-97c0-7b965cc6b78c.md) · *ft*
 - [Nomura’s record payday will not change Japan’s pay culture](16480de4-70e7-4677-a81d-ef14fd8d5311.md) · *lex*
 - [Royal Mail takeover delivers £146mn advisory fee bonanza](a0a57ad1-c745-4915-9ce9-e91b99531b4a.md) · *ft*
 - [The Constituent, Old Vic review — James Corden stars in a riveting and timely political drama](756ee0c4-bb9c-43ee-9090-401d1b55286e.md) · *ft*
+- [Hot property: five homes for sale with tennis courts](21023863-bdcd-4e04-a894-be56979b0653.md) · *ft*
 - [Alliance Trust and Witan join forces to create £5bn investment trust](40c4051e-b20d-4486-9fa7-a448ac61f581.md) · *markets*
+- [Sri Lanka reaches deal with creditor nations over $5.8bn of debt](e4c3c9bc-ba68-4a46-99a8-4ffb651e0dc7.md) · *markets*
+- [Deliveroo will stay on food delivery’s deals menu](43adca77-8727-4034-9fbc-4cd8edd5f655.md) · *lex*
 - [YouTube in talks with record labels over AI music deal](e2d9472d-32e0-43f5-8109-efb753fac330.md) · *technology*
 - [LGIM to sell some Glencore shares on concerns over coal production](411310c0-d319-46b3-ab68-0ad62f882a21.md) · *markets*
 - [US ammunitions battle intensifies as MNC raises bid for Vista Outdoor](141f5c4d-8319-44d5-a7b5-bb09473452ee.md) · *ft*
 - [Kyoto, Stratford-upon-Avon review — RSC makes compelling drama out of climate-change crisis](17eb4760-f659-44eb-bf94-92fcb805913c.md) · *ft*
+- [Haleon to sell non-US nicotine replacement business for £500mn](498a14ce-708a-4f7c-95df-300c73ab3ae9.md) · *ft*
+- [Composer Michael Berkeley is joined by famous friends on ‘Collaborations’ — review](3481abad-27c7-4402-ab2d-b1ae8f14e7c3.md) · *ft*
+- [Supacell TV review — south London superheroes feel the power](a43ae9e8-c5ed-4830-a920-843b65be51cf.md) · *ft*
 - [Volkswagen tries to play catch-up with Rivian deal](c21eb675-28ce-42c8-83e2-0b1265c3f461.md) · *lex*
 - [Labour suspends party member in connection with sexting scandal](9cdf6d81-ce0f-477f-9d62-858f4b3da3fe.md) · *technology*
 - [Where to get your matcha fix this summer](683a3828-5bd7-4348-878e-2a27245b4248.md) · *ft*
+- [Mabe Fratti: Sentir Que No Sabes album review — an acoustic experiment from a singular talent](baccef68-5089-459a-a4cb-04399841bd2a.md) · *ft*
+- [How to stop overreacting at work](2c599de1-00c2-4ecd-b953-c47c559ed720.md) · *ft*
 - [A hotter world is a negative-sum game](ec475dcc-580f-4594-8491-c0e4b8542508.md) · *ft-view*
+- [Net zero target will cost ‘hundreds of billions’, Labour MP says in leaked recording](27c75932-80cd-43af-88fe-b9a77587f3e8.md) · *ft*
+- [Geordie Greig accuses Daily Mail of giving Conservative party easy coverage](6356c41e-1a12-4f68-9e0e-6bbde7d2aade.md) · *ft*
+- [Honduras’s ex-president sentenced to 45 years in cocaine trafficking case](560306d3-f92a-499d-a961-4337db55d694.md) · *ft*
+- [US Supreme Court error appears to reveal setback for Idaho abortion ban](1084cc43-2e6a-4702-8ed2-7b645309b499.md) · *ft*
+- [Top US banks withstand annual ritual of Federal Reserve ‘stress tests’](ba8980db-2f9e-472f-98b1-37268ac0f652.md) · *markets*
+- [Rishi Sunak uses TV debate to try to avert Tory electoral meltdown](beee00ab-64e9-48f2-8c5a-36b41f4b1ab1.md) · *ft*
 - [Bolivian general arrested after apparent coup attempt](5ed0088b-7252-4687-b9dd-515360d96e63.md) · *ft*
+- [Two employees leave Adidas after probe of China corruption claims](5ccd1154-f368-4a1c-9499-97faa2547caa.md) · *ft*
+- [EU trade ‘not working’ for UK business, warns lobby group](1ac5dbdf-962a-4513-9c03-18515dcb3d71.md) · *ft*
 - [FirstFT: Attempted coup in Bolivia fails](10f0b8d2-195e-4581-a3cc-ab9562a9f4c0.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](0096033e-3e5d-4d89-b027-6009fa3b77bb.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](09834ab7-d688-4b48-938d-eca8e0e21510.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](203d5726-87fc-4953-bb5e-c0908398e90d.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](243533f8-98bc-4e7a-a2ea-2cb1643764eb.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](2898f792-2b68-4691-af14-d2f32ade1d46.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](291d674e-1e51-4075-a1ba-dd04d25a8b80.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](3c0ab4b1-05f2-41d5-bb96-43fcb56c03ab.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](452ea97b-d5cf-4805-afed-48e4b3cc65a4.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](498703d9-79e9-4fcc-8e56-e05c319a9288.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](658a3a1f-0df1-4e85-99c8-26316ec5393a.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](6f3fa3f6-1a19-48b6-a24e-99d110ceeee3.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](737f9ed9-374a-4878-838f-7ad5315c2e6d.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](860552dd-6487-41c3-8621-707bdc6b0902.md) · *equities*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](89857f2a-e0b6-4f64-8039-c74da9dc128b.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](8d0a6693-4dc5-4863-918c-e28b6d658ac1.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](9495e98b-9a21-4534-bcb4-55001238479e.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](a15d7195-d95d-4ac8-b398-6056ea996dba.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](a8b1969f-c575-4a41-aaba-8fbdb59204d0.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](aa82bda5-4eba-40b8-9e79-905ec3076fb4.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](befda50f-54ac-4e00-9081-c72c66e0383a.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](cd5f7523-fd19-4680-ba3d-81990c77d577.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](e323af7d-92e7-4f3d-a39e-34ac06c7f6b9.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](e40be01d-8187-4f26-99dc-4f60945f59d7.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](e6ce3792-2f34-4ff3-a0bb-cad56b337d75.md) · *ft*
+- [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](f355f59e-2552-402e-8c38-e5da72026677.md) · *ft*
 - [News updates from June 27: EU leaders endorse von der Leyen for second term; IMF urges US to tackle fiscal burden](f3e0bb7a-9bcd-4be1-a9a2-69307eb4ab2a.md) · *ft*
 - [FT Crossword: Number 17,773](5664128b-2306-40b1-9d09-f8370ab773e8.md) · *ft*

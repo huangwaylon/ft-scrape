@@ -1,6 +1,6 @@
 # 2024-05-12
 
-44 articles · [May 2024](../README.md)
+46 articles · [May 2024](../README.md)
 
 - [China’s EV sector to test offshore markets after Zeekr’s strong US IPO](c738e26c-ce5b-409c-86b2-39336f893ddc.md) · *equities*
 - [Transcript: Swamp Notes — The Fed’s political pressures](c8a79c2f-0bbb-4ae3-a52d-c9f8ae40c342.md) · *ft*
@@ -41,8 +41,10 @@
 - [Trump case reaches a climax and strike threats premiere at Cannes](3a5272b5-e6e1-4595-8545-f64e5cdc1903.md) · *ft*
 - [Vladimir Putin replaces Russia’s security chiefs in surprise reshuffle](641cf6f1-69dd-4b0c-af45-0fb2d0f4e80c.md) · *ft*
 - [Takeover interest in UK companies hits highest since 2018](0ca42964-0f22-4db8-b25b-c4dd9f16dc6d.md) · *ft*
+- [China fires starting gun on $140bn debt sale to boost economy](cd393433-6088-48ff-981f-ee5eb516a64b.md) · *markets*
 - [Rishi Sunak to declare Britain ‘at a crossroads’ as he readies Tories for election](ad8e6000-fd67-466d-baec-f411c076b1fe.md) · *ft*
 - [FirstFT: Vladimir Putin replaces defence minister in unexpected shake-up](d63e274c-c66f-466a-a1a5-4c92367a3907.md) · *martin-wolf*
 - [Who is Andrei Belousov, Russia’s new defence minister?](3d23f367-97da-48cf-8a5a-74a3a0a5362f.md) · *ft*
 - [FT Crossword: Number 17,733](be23e964-f1f4-407d-9bd5-aea0da6743cc.md) · *ft*
+- [China accused of ‘transnational repression’ of students](f219a89f-dd11-41a3-bc96-998e2a9deae6.md) · *ft*
 - [Socialist win in Catalonia draws line under separatist turbulence](3a738d6e-f83f-4773-9d95-1153eec6dabd.md) · *ft*

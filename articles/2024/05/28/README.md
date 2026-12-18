@@ -1,6 +1,6 @@
 # 2024-05-28
 
-188 articles · [May 2024](../README.md)
+203 articles · [May 2024](../README.md)
 
 - [Tories announce plans for national service in election salvo](1182147a-745c-4d2d-b609-6efd9593ebcc.md) · *ft*
 - [Letter: Prison edu­ca­tion should focus more on beha­viour](00c12fbf-3655-46e7-971b-32b611415bbc.md) · *ft*
@@ -25,8 +25,11 @@
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](590d9f2a-dce8-47c5-be92-c441f4444c40.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](5c206dec-4377-4e5c-9132-3e00d5422ece.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](5e54ad86-8017-4a76-acc2-4b46820012bd.md) · *ft*
+- [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](64b09ca3-ab8c-45ee-9930-a3d9f1954fa6.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](682e304a-12f4-4699-9af0-1429059aea63.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](6c41f5e0-098a-4a18-8a3e-f9006a6c5bf6.md) · *ft*
+- [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](74670533-126b-4d99-a03b-1e1a7a65dcc0.md) · *ft*
+- [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](757812ad-8509-42a3-808e-6764d96c0a32.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](80188d86-05c1-46e9-936d-4b6cd38d8448.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](9d37465d-fdf1-4901-83f3-8dbdeba96b5a.md) · *ft*
 - [News updates from May 28: Israel steps up Rafah offensive; Trump’s lawyers make closing statement](9e6068b5-1cea-4e2e-b1f1-7708b5210412.md) · *ft*
@@ -53,9 +56,11 @@
 - [Persuading Europeans to work more hours misses the point](2a6c183f-b659-404d-9dec-136fb39e8434.md) · *ft*
 - [London Gallery Weekend flies the flag for art in the capital](dd4af11b-f4f7-4b3f-a30b-3d12214bc0b6.md) · *ft*
 - [Royal Mail and Anglo bids face double deadline as UK M&A hits heights](e46ba243-1e57-4c16-97eb-1323e8e909fb.md) · *ft*
+- [DD readers weigh in on junior lawyers’ big paydays](6ac681f6-c379-4855-8b17-3138b46e7f47.md) · *ft*
 - [How Mexico’s president won over the working class](d7459f6c-aac8-4ec6-a39d-68b9508c830d.md) · *ft*
 - [Keeping it reel: a look behind London’s independent cinema scene](d7cc6f44-680b-4ed1-aa43-df57c93f3d7f.md) · *ft*
 - [Adani plans push into Indian ecommerce and payments](4fe02936-cc61-4c86-8f34-f30bce973153.md) · *technology*
+- [Disasters like Ohio’s ‘burning river’ can spark clean-water revolutions](210d4638-6728-47a4-a5f3-ea81cb8341c0.md) · *ft*
 - [The mounting strains on global shipping](a03da8f6-b468-4a86-8db5-83838f7d6409.md) · *ft*
 - [South African business grows hopeful of smooth election outcome](3c73e79d-e5a5-4a25-9a66-6cb5d9618063.md) · *ft*
 - [Why has perfume become so expensive?](28b78daa-8f3d-4545-8661-40ec862f7ee3.md) · *ft*
@@ -123,6 +128,7 @@
 - [Taiwan’s parliament boosts powers in challenge to president](95f1508d-9d48-4376-bdc9-319b8510ba43.md) · *ft*
 - [Donald Trump’s trial ends with duelling portrayals of star witness Michael Cohen](3be2ebed-7534-4d9c-a824-483ebde63871.md) · *ft*
 - [Eric TV review — Benedict Cumberbatch is upstaged by a 7ft blue monster](e69042e5-c9cb-4092-96f5-63f0b17703b0.md) · *ft*
+- [Israeli tanks enter central Rafah](6f97af16-9dad-48ce-80df-8e24c0338333.md) · *ft*
 - [Democracy is on the ballot in Mexico’s election](d8b896d2-c5ad-4072-988b-4da9b5a49426.md) · *ft-view*
 - [Ursula von der Leyen’s bid for second term in trouble over Giorgia Meloni ties](4f752c07-9738-4fb5-8bbd-2ffb78816513.md) · *ft*
 - [Bluets, Royal Court theatre review — Ben Whishaw in a colourful tale of obsession](d5932167-a165-4b3c-8671-db9fe6865e5b.md) · *ft*
@@ -167,18 +173,26 @@
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](486660f4-415e-42df-a544-c5277ffff34a.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](4c2b40b3-62dc-4037-8cc5-c626740d1f30.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](530a5a21-9486-4b55-928c-828e8916ac8b.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](59ae01bb-f9fd-410c-8219-2c6171ff77d6.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](5bb6a688-7ebd-4a98-9751-3e1db8cb370b.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](5f087b0e-334a-4212-baca-03137975280d.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](663d8455-ecd9-4b62-9021-55e2a4f85d00.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](88f765b4-742a-484a-883c-e061772f0c39.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](92175cf7-d1c0-4577-8128-97fe6965f65a.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](a2316a03-cf50-49e0-97b5-968c2eeef3be.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](a286b854-f4cd-4e54-8bb5-3881a7c0f8e5.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](a33e2685-412e-4447-9bdb-ef7f17f27d6f.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](a5eba45d-8d28-4d2d-ab25-4ab718b96c0c.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](ad9147ac-aef2-450b-ae65-dd8a4961dd50.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](b679a441-216c-49e0-9b68-39e2eaaa7dce.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](b6b3a0a4-85c7-483c-aa50-4d3766827285.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](c594d513-f29f-4cc3-8108-765a238ff494.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](cb90fe6f-f32f-4886-91a0-9c0c85e14e7c.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](cdb55843-07c3-4791-a76a-db3a04202005.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](cf40fe88-1c4b-4505-91fc-bf22038137e8.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](d38b044c-3f1b-43c8-8ed9-a0576e96e866.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](d99bb21a-51dc-4808-a261-a2558fa55930.md) · *ft*
+- [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](d9eec769-638e-4f2b-a281-e3d0a8518c85.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](daeba8bd-e97c-4e9e-93f5-e84655921d9a.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](e6d9f6bf-0aea-4664-8fb4-2147efec08d8.md) · *ft*
 - [News updates from May 29: ConocoPhillips agrees to buy Marathon Oil; Anglo American rejects BHP request to extend takeover talks](e9655852-c100-493f-ad25-51f5be902d72.md) · *ft*
@@ -189,4 +203,5 @@
 - [Chinese chipmakers push to limit foreign suppliers](d9044108-891a-4463-b8a2-88435cbf1565.md) · *technology*
 - [Letter: The more time spent in the workplace the better](eb99e82f-c305-4d71-8b30-ece33fb1aa33.md) · *ft*
 - [FT Crossword: Number 17,748](783ab658-c9df-4fc5-844e-89b64b1a56e0.md) · *ft*
+- [Tesla pushes suppliers to produce parts outside China and Taiwan](6623fbc7-6a67-403d-89b0-0c117b8d2b6b.md) · *ft*
 - [Tories aim pension ‘triple lock plus’ plan at older voters](4b770e08-a69f-42e1-b82b-0ffad2df9073.md) · *ft*

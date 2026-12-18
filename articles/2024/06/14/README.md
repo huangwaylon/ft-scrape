@@ -1,6 +1,6 @@
 # 2024-06-14
 
-81 articles · [June 2024](../README.md)
+94 articles · [June 2024](../README.md)
 
 - [Euro 2024 kicks off in Munich](4ffda688-7323-4018-b0ea-18d0384c4e91.md) · *ft*
 - [Letter: Why development banks need new business model](6e034dd6-095d-4d32-8f48-ae454c4a2e7c.md) · *ft*
@@ -11,14 +11,18 @@
 - [Culture chat: why do we still love Shakespeare?](034132f1-f98d-4d4e-a729-8e94408afccf.md) · *ft*
 - [The pollsters’ conundrum: how big or small a victory could Labour win?](f3a4417b-ea97-4855-a943-fdf6b5f1ed48.md) · *ft*
 - [Record $668mn loan boosts hopes for Miami’s luxury housing boom](16ed06ba-fd1c-41c2-8aa0-2e0b69872850.md) · *ft*
+- [Postcard from Switzerland: an off-piste adventure . . . in June](ba5b2ab9-6c5a-4a0a-90e6-ae837d775b60.md) · *ft*
 - [Is a recession worse than inflation?](38f35dcc-16c9-41bf-8447-2afecd187de2.md) · *ft*
+- [Europe’s superpower is football not politics](c52a3f9f-6fc0-4341-8c5e-28f700898030.md) · *ft*
 - [Who’s responsible for our accountability problem?](2e1042d5-5e89-4fb6-bbee-de605a534172.md) · *ft*
 - [Flora Yukhnovich is reimagining the Rococo at the Wallace Collection](e4c54521-9167-45cb-be23-146c5303f56d.md) · *ft*
 - [AXS files to launch weekly, monthly and quarterly leveraged ETFs](ec588553-1f90-4d5b-8a28-e6128e3543f6.md) · *markets* (equities)
+- [Surf legend and artist Tony Caramanico talks taste](b7c622bc-0066-430a-a00d-49063d3a3735.md) · *ft*
 - [Labour considers largest Whitehall shake-up in decades](790396e2-3601-41ad-ba4b-894047b36d4d.md) · *ft*
 - [Macron’s party at risk of wipeout as left forms unity pact](daca7570-5bcd-40f8-927c-f272e8909973.md) · *ft*
 - [Reparation allows societies to reckon with their past](d15e4f96-41f6-4830-ac1c-355085d78482.md) · *ft*
 - [Transcript: The target painted on Chinese electric vehicles](7bbb03b6-5ba1-474f-8334-9fa00d4e5b48.md) · *ft*
+- [The target painted on Chinese EVs](a8f66e16-728d-401d-8e6a-4c855ce025a8.md) · *ft*
 - [Transcript: ‘Why do we still love Shakespeare?’](8a4e6151-3d1d-4620-b885-b1da2d2d40c4.md) · *ft*
 - [Why an eastern push could speed up the EU top jobs debate](70673b16-feef-4a0e-bf70-76809afe60a1.md) · *ft*
 - [FTAV’s further reading](9e22258f-4d60-48ce-a57c-7a39c0bf8959.md) · *alphaville*
@@ -26,6 +30,7 @@
 - [Bank of Japan to ‘significantly’ scale back bond buying in shift on ultra-loose policy](b7a30ddb-b415-4f49-8803-7d83628511f8.md) · *markets*
 - [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](0019610a-2080-489d-b214-cc02273e2756.md) · *ft*
 - [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](0b272abb-b4f3-4d93-904c-90b575156b8a.md) · *ft*
+- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](4046c95e-b39d-4400-bb45-fbb72922ed96.md) · *ft*
 - [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](498d7c61-6611-45c8-bac0-b9e8afecdfb0.md) · *ft*
 - [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](521cf4fe-b4e0-4cee-9736-a08893fbe0df.md) · *ft*
 - [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](55dbaf34-6f0d-43d9-9b2f-6fce024761f1.md) · *ft*
@@ -36,6 +41,8 @@
 - [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](77b65bbc-b9bd-4eac-93f8-e6abbb4002f6.md) · *ft*
 - [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](88c35ca6-9867-4a3d-b356-2c78eca13222.md) · *ft*
 - [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](ce948d28-2ebf-49db-a6c2-44a1cb05c1a0.md) · *ft*
+- [Rishi Sunak warns voting for Reform will hand ‘blank cheque’ to Labour](a7766442-cc88-41a5-988e-5859c549a920.md) · *ft*
+- [The twin sensibilities of Castello di Reschio](caa99d3a-1a5e-4a87-95c7-6b96123a57ed.md) · *ft*
 - [Reform’s second-place standing in polls underscores potential scale of Tory defeat](78c538de-3342-44fe-b474-e5ea06fe8a0b.md) · *ft*
 - [UBS closes in on sale of Credit Suisse’s China unit to Beijing state-backed fund](caf83f56-7a28-4547-bed1-382ea0fd664d.md) · *ft*
 - [World’s rich channel more wealth into tackling climate change](e0d1bd5b-3a0b-428f-a909-8e7638e26c8e.md) · *ft*
@@ -52,11 +59,15 @@
 - [Follow the salmon: Scotland’s fishing ‘beats’ are prime real estate](49413a5f-4f25-4d9e-a9e8-594c370ee76f.md) · *ft*
 - [Vladimir Putin sets out Ukraine ceasefire conditions](984aee2b-fdca-4c52-8aef-ae3f1cab5898.md) · *ft*
 - [BlackRock, Barclays and L&G cash in on rise of UK residential solar energy](f9ad4a6d-4958-40e4-9afb-80141e45e3d6.md) · *ft*
+- [Labour’s manifesto: where will the money come from?](bd3ef741-52c2-46f1-8cd2-7ce6e38d0654.md) · *ft*
 - [Lloyd’s John Neal: ‘You’ll never find an insurer saying, “I don’t believe in climate change”’](ffd4f1e7-e45e-4cb6-9474-729065720eee.md) · *ft*
 - [G7 to demand wealthy developing nations pay up on climate change](dd936f52-23dd-4b9b-a7b4-add8955a406c.md) · *ft*
 - [UK expats throw shade on the Tories under the Spanish sun](74f01d28-0d23-4ded-bdb2-6c8c9a4ee7ff.md) · *ft*
 - [Mario Draghi says Europe must not be ‘passive’ in face of China import threat](6e548f03-7e6c-4dd6-ad8c-cd8ffa6ea0d8.md) · *ft*
 - [FT Weekend Magazine Crossword Number 695](559f1f5a-d7b0-4b5b-bcf4-ba9005c70601.md) · *ft*
+- [Hollywood on Thames is a prize for the UK economy](9fe67b2c-d9ab-4728-9dee-e738207818de.md) · *ft*
+- [A day in the life of the US ambassador to China](c7f325a3-435c-44b4-83bd-dd04992468e1.md) · *ft*
+- [Superdry shareholders back £10mn lifeline to stave off insolvency](2597391d-50f7-4866-8724-b727b32ad381.md) · *ft*
 - [Does it make more sense to buy or rent a property in the UK?](1c6574e5-4c02-46a5-9d88-a61f66dafb8f.md) · *ft*
 - [Tax anomalies that keep experts awake at night](20af93ed-5beb-42b1-a2d6-9b247b297385.md) · *ft*
 - [Apple set to be first Big Tech group to face charges under EU digital law](31a996d5-b472-4357-953e-ace078494604.md) · *technology*
@@ -68,6 +79,8 @@
 - [Transcript: Labour’s manifesto — where will the money come from?](833f02c2-7f59-412e-9849-b31289e4028f.md) · *ft*
 - [Italian football prosecutor dismisses case over Elliott’s AC Milan sale](f3733e6e-44ea-47a8-ab79-54d2ea88a2c6.md) · *ft*
 - [Tesla shareholders will have no one to blame if things go south](953115fc-243b-4e90-8e40-76d7f5450dbc.md) · *lex* (technology)
+- [Raspberry Pi offers London a morsel of hope](9f88b58a-968c-4091-8240-30c330417e02.md) · *ft*
+- [Boeing and Airbus bought plane sections with falsely certified metal](b3dd4d8e-5c60-4b24-bdd2-b3d07a14ff7a.md) · *ft*
 - [The scarcity value of top-class football](941e2dd1-af51-458d-9e74-9ae9e5964299.md) · *ft-view*
 - [The Barclay heir battling bankruptcy, the Seigneur, and the Sark IPO](2721f9f1-224c-48bd-8327-e1c9844acfc3.md) · *alphaville*
 - [Jeremy Hunt: Economic growth calls for more than stability — it demands ambition](5fff4953-ba97-478b-9a0d-47ab705303dd.md) · *ft*

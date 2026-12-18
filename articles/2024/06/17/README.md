@@ -1,11 +1,13 @@
 # 2024-06-17
 
-100 articles · [June 2024](../README.md)
+117 articles · [June 2024](../README.md)
 
 - [Letter: Why central banks like to see FX reserves grow](2e78674c-7603-4d48-9f9a-dc60dd998322.md) · *ft*
 - [Letter: Forget Adam Smith, this is the new enlightenment](b926ff71-cd69-40dc-ba57-f26d52272674.md) · *ft*
 - [Letter: Rules on emissions data are only going to increase](c48b417a-117a-43ba-a1e1-d21adb9fa1a6.md) · *ft*
+- [Letter: The real miracle about beauty and wellbeing](24030cfb-6df0-401e-9a94-cbc56d1f26fa.md) · *ft*
 - [Letter: Public and private markets differ for a reason](d4486041-fe34-4e1b-b5e2-5a80b54b989d.md) · *gillian-tett*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](00ce2260-2458-4d92-8712-6782e93a3aa6.md) · *ft*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](08307c12-28ee-4a57-9c29-14351815556a.md) · *ft*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](1a4dcba7-fce4-47cc-9039-090e169f162e.md) · *ft*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](1b20bcf9-f4a2-4c63-be4a-0a9ecdd3bacb.md) · *ft*
@@ -24,13 +26,17 @@
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](d0e8feea-e990-40d9-9276-4aefda7b6d44.md) · *ft*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](db4b911e-beee-41c2-b176-64e8c0027848.md) · *ft*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](e517c0c8-36f0-4ed0-af13-77e1fe838753.md) · *ft*
+- [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](f59cb067-ccd9-4c79-9b53-be4f25319789.md) · *ft*
 - [News updates from June 17: Netanyahu dissolves Israel’s war cabinet, Russian billionaire Usmanov sues UBS](f6e7c19d-8b1b-4064-b37d-121651f86bf3.md) · *ft*
+- [Labour to forge closer EU ties on carbon tax](49c25a8e-cc95-4656-a03e-0f47afced24e.md) · *ft*
+- [The Stormtrooper Scandal TV review — the dark side of NFT art exposed](29be1fdb-09ba-461c-acd6-ef67e893bb84.md) · *markets*
 - [Best summer books of 2024: Science](7466ab59-c96f-420d-ba79-e349e75c3cd0.md) · *ft*
 - [Europe’s mutual funds continue to bleed heavily](ccd94c99-56a8-46c1-84f4-38e6149418ba.md) · *markets*
 - [Why markets like to see new political faces](8bb802d4-b380-4f5d-ad2e-946d91fbadaa.md) · *markets*
 - [The Weekly Show with Jon Stewart review — TV satirist gets deadly serious on new political podcast](5cee9319-3e32-4481-8fd4-a7593f5c58dd.md) · *ft*
 - [Ed Clark, Turner Contemporary review — high-energy action paintings from an abstract pioneer](5ce0bdbf-1596-4870-9cb9-8e006c661b8c.md) · *ft*
 - [Joe Biden ready to reopen US oil stockpile if petrol prices surge again](cd56c82b-2652-4eb8-8669-c78b17ebf1ff.md) · *markets*
+- [Best summer books of 2024: Audio books](f47a360b-f804-4eb3-9062-ece8ef7d4195.md) · *ft*
 - [Jean-Luc Mélenchon: the French left’s divisive standard-bearer](3aa30c20-7fb7-4965-b2de-22d47d8740f0.md) · *ft*
 - [Pressure mounts on senior bankers as discontent in junior ranks simmers](7a97d7e1-c1ca-4952-add5-6bdcf0a4fa1c.md) · *ft*
 - [Crime becomes an election issue in Tory heartland of Surrey](b2e60482-7172-481e-a15a-c4c483b02cc1.md) · *ft*
@@ -80,25 +86,36 @@
 - [Nigel Farage’s Reform pledges £88bn in ‘radical’ tax cuts](3ba2547f-b3c2-4d13-be9e-cf35acce631d.md) · *ft*
 - [Business books: what to read this month](320a3b66-1dc7-444c-955d-1e9e1d11b883.md) · *ft*
 - [Stop debating carbon markets and start building them](9db0dafe-73cf-4458-b086-534bad4ed8b1.md) · *ft*
+- [Dead Calm: Killing in the Med? TV review — the migrant boat disaster that became a Greek tragedy](051b1f4d-e31d-404d-953d-ce62cdd854eb.md) · *ft*
+- [IMF warns of massive labour disruption from AI](3d7d48c1-21a6-43dd-b077-1aafe0ca00e2.md) · *technology*
 - [Milan stock exchange workers set to strike over Euronext’s ‘divestments’](427b9864-a0d7-4eff-bd59-4ecb49fc1653.md) · *equities*
 - [The fantasy economics of France’s far right and left](90f12e3a-afff-4d85-87ba-f93d2539e2b8.md) · *ft-view*
 - [Trafigura pays $55mn US fine in case alleging market abuse](d30f7715-0c8a-42fa-a492-4c64800c55bc.md) · *markets*
 - [Longtime New Jersey political boss indicted on racketeering charges](2c18e63e-d5e0-4043-a867-059b7005987c.md) · *ft*
 - [French businesses court Marine Le Pen after taking fright at left’s policies](e28f9753-1770-4c8c-91d8-e7bb7ed44feb.md) · *ft*
 - [FirstFT: Apple retreats from financial services](59663626-2ec4-42ab-92f2-801f3fbb4e8e.md) · *ft*
+- [Rutte clears biggest hurdle for top Nato job after winning Orbán’s backing](44ce139a-0e26-478c-bd6e-2801c464e308.md) · *ft*
 - [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](0f372713-c2f7-478c-92ec-6c737caa020e.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](1854e10d-c8f8-4ad7-aa16-d099a5cae1bf.md) · *ft*
 - [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](2715c286-966e-48ee-bb11-044f353377e9.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](2a71227b-56e4-4b80-b939-6a25568643cb.md) · *ft*
 - [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](2ab99adb-44fd-4b7d-9d6f-5f74ca15f7f9.md) · *ft*
 - [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](3ed38aff-275a-4eb0-a31a-caa36e57080e.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](4fbd6f2b-016b-429d-90c7-460640cbc5f2.md) · *ft*
 - [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](72c56202-ced5-4997-ac6d-5fd21315aa62.md) · *ft*
 - [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](7af72d6f-9af8-4035-b1ce-1c4f3f06d627.md) · *ft*
 - [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](7d645a36-b533-4832-8f5e-6c602d3cb28c.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](8359fa58-bf62-4a74-93f3-91f0f63035ba.md) · *ft*
 - [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](83959f66-35c1-4d2e-9eaa-3b0927956da6.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](89fbb3fc-d872-4886-826c-b21f2f9fe42b.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](b05d120d-ec64-487c-98b2-f9228f2c2d76.md) · *ft*
+- [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](e6dccdb9-458b-4fc4-81f0-fb783d944059.md) · *ft*
 - [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](f43b37af-bc56-4946-8808-cb1b7ca2c141.md) · *ft*
 - [News updates from June 18: Nvidia becomes world’s most valuable company; IDF approves plan for Lebanon ‘offensive’](f842ba43-3112-4368-ad23-6499fb7621e2.md) · *ft*
 - [FT Crossword: Number 17,765](2dfbaf30-baf1-408b-a507-a07357790696.md) · *ft*
 - [Designer destination: The Tokyo Edition, Ginza](7f5ea8c6-9a28-4686-be9f-2a3c35749e62.md) · *ft*
 - [And . . . relax: laid-back luxury at Tokyo’s Trunk(Hotel) Yoyogi Park](5aef913d-e2de-4b1d-b625-edca0f1a2390.md) · *ft*
 - [‘Like flying over Tokyo in a private jet’: Bulgari Hotels lands in Japan](db5802a6-6701-46f7-8036-1897d33370ef.md) · *ft*
+- [Tokyo’s new wave of luxury hotels](e3b39112-5a7f-41ef-8ee7-ea879514dd71.md) · *ft*
 - [The bullish case for TSMC](95dd3eee-4783-4f6d-b317-ad9a50dd871a.md) · *technology*
 - [Labour clean energy plan undermined by inadequate funds, says think-tank](c1fc8870-dae1-4ccf-b262-3cfd3fca70d3.md) · *ft*

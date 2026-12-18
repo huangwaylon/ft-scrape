@@ -1,8 +1,9 @@
 # 2024-06-08
 
-39 articles · [June 2024](../README.md)
+40 articles · [June 2024](../README.md)
 
 - [Scarcity of organic cows puts pressure on UK milk supplies, warn experts](82ff5983-249c-4138-98dc-d4d5faca65b7.md) · *markets*
+- [Nigel Farage banks on older voters in race to become MP for Clacton](45707c71-cd70-4064-a109-1118854c0c16.md) · *ft*
 - [Can Labour raise more money without touching the big taxes?](db497afc-7c8d-476e-a777-33afd1f3582d.md) · *ft*
 - [Retail traders push India stock option volumes above S&P 500](d1daf777-d10c-44d8-b570-462f6c4122eb.md) · *markets* (equities)
 - [Swamp Notes: Silicon Valley warms to Trump](91fc7553-369c-4e4e-8522-c9535ded53c5.md) · *ft*

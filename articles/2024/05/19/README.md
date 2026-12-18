@@ -1,7 +1,8 @@
 # 2024-05-19
 
-51 articles · [May 2024](../README.md)
+56 articles · [May 2024](../README.md)
 
+- [China’s ‘AI-in-a-box’ products threaten Big Tech’s cloud growth strategies](02537db9-8687-48eb-94c8-383f8332b5d6.md) · *technology*
 - [FTNB Live! News Trivia at FT Weekend Fest](27459a42-84da-4a6e-8a18-d26730c3dd90.md) · *ft*
 - [En plein air: outdoor furniture](3403af4f-aa84-4614-adb4-df8c9fb0d12e.md) · *ft*
 - [Real Americans — money, migration and the cost of dreaming](29ff12d0-f300-416d-a870-d12f35bab11f.md) · *ft*
@@ -25,6 +26,7 @@
 - [Anthony O’Reilly, one of Ireland’s leading businessmen, 1936-2024](8c829698-dca4-4818-bcef-3cdbc5d68802.md) · *ft*
 - [New Covid variants stoke fears of a summer surge in cases](1db295dc-a6d6-434f-af4e-ff91352b0f37.md) · *ft*
 - [America’s class of 2024 graduates into an uncertain job market](d0b9efd6-df30-4c22-9e96-386eb53777ae.md) · *ft*
+- [US lab-grown meat bans criticised as culture war ‘own goal’](96bc0649-90b9-434a-8b75-be5b70fb0a64.md) · *ft*
 - [China retaliates against the US and EU with anti-dumping probe](2f2b7a43-620f-47d2-ba9e-a2742b8e5902.md) · *ft*
 - [How fast is UK inflation falling?](b86a69f8-1232-4cba-b60a-85d8ba43604d.md) · *ft*
 - [We are a step closer to taxing the super-rich](1f1160e0-3267-4f5f-94eb-6778c65e65a4.md) · *ft*
@@ -37,10 +39,12 @@
 - [Rivals’ growth and consolidation challenge business schools](404aba24-2107-4297-9ad1-13a591948230.md) · *ft*
 - [Classy rooms: business schools upgrade accommodation](1235713f-edc1-4579-a2f9-7eb86ad782ec.md) · *ft*
 - [FT executive education rankings highlight comeback of online learning](51331d0a-16b7-46d2-a267-ade9ab7d6aa1.md) · *ft*
+- [Canada’s First Nations people and business schools partner on leadership](d44580b1-02eb-4ce3-8dbd-cc6ffc262057.md) · *ft*
 - [Charting the course of executive education](9f236671-06e0-4ce1-911e-5041f76eee2c.md) · *ft*
 - [Thirst for AI knowledge drives growth in executive courses](86b76229-bd48-4c07-8c8f-3b0cbf340a55.md) · *technology*
 - [AI is already changing management — companies must decide how](389e505c-a1cc-4176-a592-dd1d0fa171b8.md) · *technology*
 - [Business school teaching case study: risks of the AI arms race](58df82f3-3b70-44e7-b1a5-fcca592d14dc.md) · *technology*
+- [Learning to mind the gaps in multigenerational workplaces](fa1c2407-86da-4f34-8bfc-1fce2db657d1.md) · *ft*
 - [European utilities cut renewable targets as high costs and low power prices bite](625042f5-131e-434c-9d11-af0d39e8cb60.md) · *markets*
 - [FT Executive Education 2024 Rankings and analysis](e021c848-ba6e-46a9-ba52-2fa18be1dc6e.md) · *ft*
 - [Reckonings for Assange, Trump — and the darkest chapter in NHS history](ed079f28-8b9c-4cc5-b6c1-1b14e2cc4edf.md) · *ft*
@@ -48,6 +52,7 @@
 - [Javier Milei triggers diplomatic row after calling Spanish PM’s wife ‘corrupt’](bf0858c2-9b35-4079-b8ec-1064a16bb0ef.md) · *ft*
 - [Britain’s new food security index is a poor excuse for policy](23b186c9-e7ab-40ed-bdfe-990319166c8d.md) · *ft*
 - [Congolese forces claim to have thwarted coup ‘involving foreign nationals’](9b928e98-3221-4db4-8ad2-56a83280e98a.md) · *ft*
+- [G7 warms to plan for Trump-proofing Ukraine aid](077356ec-43ce-48d2-bb76-7d87bfe3f51d.md) · *ft*
 - [FirstFT: Iran’s president dies in helicopter crash](61f0a2b6-6ef1-4642-8dec-87b058197010.md) · *ft*
 - [US official urges political solution in Gaza in talks with Israel and Saudis](c21a6e23-1425-4b46-a2f9-4a9fa288c4e2.md) · *ft*
 - [FT Crossword: Number 17,739](ed4c1674-a0e8-4117-9da7-e603717ff791.md) · *ft*

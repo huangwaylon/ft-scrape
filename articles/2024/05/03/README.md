@@ -1,6 +1,6 @@
 # 2024-05-03
 
-139 articles · [May 2024](../README.md)
+143 articles · [May 2024](../README.md)
 
 - [GIP and CPP near $5bn deal for utility group Allete](f5bcc266-8ee4-4b21-842c-6cc0d2c678e0.md) · *ft*
 - [Swimmers warned not to swim in UK rivers due to sewage discharges](0366ab00-aa5d-4faa-9df2-5197ac5c4af4.md) · *ft*
@@ -13,6 +13,7 @@
 - [Letter: India is a challenge of a different order for Tesla](dfd49541-6fc0-4ad7-9a9a-610bc2cdfec1.md) · *ft*
 - [The murky moves behind the yen](3596be40-bc52-47b7-be05-611a1f29f6d3.md) · *ft*
 - [The changing picture of disease: living longer may not mean living healthier](18aec512-1036-4a9e-8dcb-605890c6ae2a.md) · *ft*
+- [Letter: Post-Brexit bor­der check costs are no sur­prise](5678f591-680e-4524-8573-73ed473752c1.md) · *ft*
 - [The clash over whether to commandeer Russia’s frozen assets](0d77f54b-af74-4186-9cae-237528ad7d69.md) · *ft*
 - [How a female barber became Dior’s new grooming expert](939c448a-d536-44ee-9d84-3d85061d62b3.md) · *ft*
 - [New medicine could prevent disease before it begins — but at a cost](0df1781d-c224-40d2-9bf1-43bf3d13b2c1.md) · *ft*
@@ -22,6 +23,7 @@
 - [Who wants to be a millionaire?](94be6229-e936-451a-96ec-d70273577524.md) · *ft*
 - [TikTok ban will accelerate the ‘splinternet’](026203d1-7af2-44d0-9812-c5951a86a550.md) · *lex* (technology)
 - [Jump in penalties for late filing of tax returns](9c613311-cfc3-41d3-a4d6-4f0e7bd47d35.md) · *ft*
+- [Cost of bankrupt Birmingham’s equal-pay claim likely far lower than £760mn](753309fd-518b-481b-a542-0f164de1f659.md) · *ft*
 - [Opec collusion claim sends tremor through US shale oil patch](6a22b7e8-f917-43c8-a046-a99da2377817.md) · *markets*
 - [The problem with polling America’s young voters](b21416ae-5bce-4800-afd0-9d555fa43d59.md) · *ft*
 - [Cunning Folk by Tabitha Stanmore — when magic was real](c22864a1-c320-4e5e-8f28-dc8ba9927f0d.md) · *ft*
@@ -99,6 +101,7 @@
 - [Anger over Gaza clouds Labour’s local election wins](32fc13d1-2ae4-45a7-b950-ad2325bcbe14.md) · *ft*
 - [Lockheed Martin could probably use its planes a little more efficiently](57625056-d4e7-454e-a2b5-0cd6cae8ab3f.md) · *alphaville*
 - [Trump’s dot plot for the Fed](5cd3a37b-6961-4f12-8791-4a99e95ddb75.md) · *ft*
+- [South Korea cracks down on ‘shrinkflation’](61c3975d-ca0e-4043-bc47-79120bb19347.md) · *ft*
 - [Tory plot to topple Rishi Sunak fizzles despite crushing election losses](934fde8c-8448-40b7-a6c7-a73ab1462a84.md) · *ft*
 - [Kenya brings in emergency measures to combat ‘unprecedented’ floods](7d37a457-a939-4a14-a340-b9e357347a0d.md) · *ft*
 - [Former Merrill Lynch banker named in Segantii Capital insider dealing case](be4d1b62-68c2-41c0-bb44-5a46dff962a6.md) · *markets*
@@ -130,6 +133,7 @@
 - [Transcript: Election special — local poll results roll in](bfc43ac2-4199-4fbb-a25a-565642def726.md) · *ft*
 - [Letter: When the Starman cometh](bdf57e59-aba0-4f81-ae5c-872bbcd3c9ec.md) · *ft*
 - [Letter: Kindness, an ethical norm](3cb909e3-8938-41e5-9d5d-ad2630bc540a.md) · *ft*
+- [Letter: The thing to remember is Trump was not king](5f04d743-abe6-4ede-abc2-59c8e5733b08.md) · *ft*
 - [Letter: AI spending channels JFK’s space race speech](c199af48-339e-4cfc-aef2-f27c341bacbb.md) · *ft*
 - [Letter: Don’t be fooled by banks’ reported satisfaction levels](487cd608-34db-40fe-ad73-dc146d26e2c7.md) · *ft*
 - [Letter: Customer service — it’s really no laugh-in matter](9ddbd92e-d9d9-44e0-bf04-bbc853f450ba.md) · *ft*

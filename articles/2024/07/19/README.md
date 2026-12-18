@@ -1,20 +1,41 @@
 # 2024-07-19
 
-16 articles · [July 2024](../README.md)
+37 articles · [July 2024](../README.md)
 
+- [Letter: When retiring at 80 is another perk of the job](dc3977bb-6660-466f-83b2-58ce0a8e0a31.md) · *ft*
+- [From palm oil to data: Malaysia builds AI hub on Singapore’s doorstep](4d8ab5e8-a7a6-4850-a631-5e9e2a4c13bb.md) · *technology*
+- [Culture Chat: ‘Sunny’ has its circuits crossed](67984c30-89b1-42b7-b5a3-675499a9c3ea.md) · *ft*
+- [How US law firms shook up the UK’s ‘magic circle’](c238b2a8-7747-4ff5-9b36-c2e913b9bf89.md) · *ft*
 - [iShares move to close last physical frontier ETF marks end of era](f972757d-f5ef-460d-b16c-eabe8accf5e1.md) · *equities*
+- [Record-breaking summer for flights across Atlantic tests demand for travel](fbfa17f7-2dbe-434e-a1e3-d5a4900fbcda.md) · *ft*
+- [Yorkshire Water boss receives £1mn as bonus ban announced](8f7b54e4-c83f-4c3b-a28d-28b1c8c428d5.md) · *ft*
+- [Overhaul of workers’ rights raises alarm among employers](5fcfdd4a-a80f-4824-a1c5-d84c0a89ea29.md) · *ft*
+- [US retail investment under attack from bunk ‘common ownership’ theory](2082cf83-d80d-4ecc-b4cb-60dbfcd71cf2.md) · *markets*
 - [Big Tech shares lose lustre as US market rocked by violent rotation](6983ad77-3e16-42c7-86fc-bf011d2e5b1a.md) · *equities*
+- [What’s driving the car insurance crisis?](6794770b-d3e5-4faf-848c-77ceee2e2dac.md) · *ft*
+- [Lady in the Lake TV review — Natalie Portman excels in dreamlike 1960s thriller](0dbfd8af-8a0f-47fe-a212-3a9baf8df6c7.md) · *ft*
 - [FTAV’s further reading](29b049e0-2fe8-4aba-851f-491745423b12.md) · *alphaville*
+- [Transcript: Trump accepts the Republican nomination](b1de963b-2b44-402f-acc2-1b4a8e5ed0bf.md) · *ft*
 - [It’s time to revisit our financial condition assumptions](43869fb5-b670-4bf8-a413-0eb425245188.md) · *unhedged*
+- [Dozens killed in Bangladesh unrest as protests spread](8d9c0120-11c4-4d07-93af-e2fc7ce15c79.md) · *ft*
+- [Chinese official calls for ‘proactive’ stimulus to distribute growth across economy](7213a24e-e4d7-4e41-ad2d-849ee3eea5c1.md) · *ft*
 - [Hargreaves Lansdown extends £5.4bn takeover offer deadline again](ef8b6bcc-f7ff-4436-b9fd-cdf6bbe10cb2.md) · *equities*
+- [English councils call on Labour to delay cap on social care costs](5fcc6109-5b31-4f7f-b788-b0efec186b60.md) · *ft*
 - [Cold storage isn’t the Reit stuff for an IPO revival](6b6b2776-d23f-4006-bb08-01074cfc96b5.md) · *equities*
 - [FTAV’s Friday charts quiz](d6839427-38e7-4991-a504-000498afc81e.md) · *alphaville*
+- [What caused the huge global IT outage?](f64383d2-89c7-459a-afce-5c659473050f.md) · *technology*
+- [UK mortgage rate cuts gather pace](77a4d6b4-9428-4b75-b0f4-1f922a788bcc.md) · *ft*
 - [UK biotech, what’s in it for retail investors?](48d4b1f3-e1f0-46ac-9aa4-6ad549d75edc.md) · *equities*
 - [It’s not just CrowdStrike - the cyber sector is vulnerable](d2f529fe-3050-4ef5-a8c7-6487d533e57a.md) · *lex*
 - [Trading disrupted as outage hits banks and brokers](48d5564a-8382-4474-96b7-d3e7dace23e0.md) · *equities*
+- [Starmer’s machismo state is preparing for battle](95524892-d590-4747-bfc6-042515fb2e12.md) · *ft*
 - [DJT vs DXY](6ada7717-803a-438d-9839-04a9124633c9.md) · *alphaville*
 - [small caged mammal infinity](74bd84d7-63ad-47ed-a8f5-581feef109c2.md) · *alphaville*
+- [Death of Vietnamese leader Nguyen Phu Trong leaves succession open](e6950d02-06bd-4fa5-b796-b989a7233a3e.md) · *ft*
 - [Donald Trump’s extraordinary week](f4bd8b90-92ce-4713-88b1-0fc358fae7fc.md) · *ft-view*
+- [Galway arts festival serves up a range of classy theatre](f4376625-aea3-4cd2-85e4-337784b64264.md) · *ft*
 - [Directors’ Deals: Elixirr bosses free up shares for staff incentive scheme](c7721813-00ce-4b4a-af27-e9ee43fcc7b7.md) · *equities*
 - [Stockpickers: Can Ocado deliver investor satisfaction?](1f876449-377f-4e4b-8aa7-79ff795f7b4c.md) · *equities*
 - [Curious mix of messes keeps investors on edge](5368df3e-85bc-4613-a993-0f2d6b4d5228.md) · *equities*
+- [Letter: Business survival usually takes priority over ethics](3c9ea132-68cb-4e5f-a11e-3e0b6e843ad5.md) · *ft*
+- [FT Crossword: Polymath number 1,292](fc7399ad-dc28-4394-9027-844b05ef0ee9.md) · *ft*

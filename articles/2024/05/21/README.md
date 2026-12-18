@@ -1,6 +1,6 @@
 # 2024-05-21
 
-153 articles · [May 2024](../README.md)
+165 articles · [May 2024](../README.md)
 
 - [Scarlett Johansson hits out at ‘eerily similar’ OpenAI chatbot voice](10416e10-3462-45c5-8a8f-c684983b179d.md) · *technology*
 - [The writers who put their money where their mouth is](baf5cc02-5bc0-4d5e-acf2-7d406c55a447.md) · *ft*
@@ -32,11 +32,13 @@
 - [Employers urged to look beyond perks to support staff](aacaa7a6-ea43-4fd2-8980-5a77d6d4a0df.md) · *ft*
 - [Nvidia’s rivals take aim at its software dominance](320f35de-9a6c-4dbf-b42f-9cdaf35e45bb.md) · *technology*
 - [How sanctions played havoc with Iran’s ageing helicopters](f5a9be7a-b446-426f-8b04-ee6a340bb781.md) · *ft*
+- [China's race to tech supremacy: Driving into Europe](bfb145d2-55ac-42f7-b443-d6bd508e72a7.md) · *technology*
 - [ICC weighs stepping into Gaza conflict](6fb4b5f9-a22d-4a08-826a-f212fea462a5.md) · *ft*
 - [The Five-Minute Investor from Money Clinic: What’s a bull market?](b3b140ea-d2ec-4787-a8ae-273556a168fe.md) · *ft*
 - [ICC’s move against Benjamin Netanyahu puts Joe Biden in diplomatic and political bind](6b890501-5e0d-43bd-b649-5c0de810a66b.md) · *ft*
 - [Transcript: The Five-Minute Investor from Money Clinic — What’s a bull market?](841de9fe-931c-4264-8a12-ae0855ff4fab.md) · *ft*
 - [Transcript: China’s race to tech supremacy — Driving into Europe](3e80eb1f-e3f1-4646-a3e0-a0ecb9ff9c90.md) · *ft*
+- [Why von der Leyen doesn’t want to join the US in a trade war with China](cdc0d397-1a20-4b57-b5b9-5de57bf0c87b.md) · *ft*
 - [FTAV’s further reading](f6da903a-86e5-4a9b-8038-2b12e5e3e753.md) · *alphaville*
 - [UK grocery inflation falls to ‘more normal levels’, sector data shows](0a81fe79-4fec-4e2b-91e9-d6da3e0c99e1.md) · *ft*
 - [Mastercard and Visa face crackdown by UK watchdog on merchant fees](e3e6a1d6-f412-4ee7-95af-be95db2c0c37.md) · *markets*
@@ -65,6 +67,7 @@
 - [The race to be China’s Tesla has an unexpected leader](7646332b-a313-4005-bd13-77d16d80b9a7.md) · *lex*
 - [THG’s activist investor to vote against chair Charles Allen](d9b2e191-5d08-4c8a-a3d2-79c39cbd1594.md) · *ft*
 - [Leading tech companies sign AI safety pledges](7a7fc048-f7b8-49e7-9dba-11eba5b9adfe.md) · *technology*
+- [Victims of UK infected blood scandal set to receive up to £2.7mn each in compensation](a8b53629-1fb9-4384-87b3-3d3610a47876.md) · *ft*
 - [Tom Hayes to ask UK Supreme Court to consider Libor rigging appeal](b032e101-afa3-458f-a300-f19acc03a5e2.md) · *markets*
 - [Zoe Saldaña and Selena Gomez star in gory narco-musical Emilia Pérez — Cannes film review](68b9e2da-c0e3-464c-b234-9d823decdacf.md) · *ft*
 - [Gold rally leaves wealth managers wondering if price is still right](74f37c5a-dbc8-426f-a40c-944ab7121e49.md) · *ft*
@@ -88,6 +91,7 @@
 - [Biden’s economic messaging is falling flat](a9b82403-f36f-4fc0-882d-5a51cf49d4b7.md) · *ft-view*
 - [EU trade deficit with China shrinks to lowest level since 2021](49ba85b6-c323-4955-ba48-9b1ecdfd3cf8.md) · *ft*
 - [Biden administration signals it will support push to hit ICC with sanctions](6700a246-e0cd-49d8-b5ef-d2379e86290f.md) · *ft*
+- [Rishi Sunak backs away from radical reform of graduate visas](a9f24fb8-a9c6-4161-aaeb-a95e3f7a6938.md) · *ft*
 - [Davos forum founder Klaus Schwab to step down](ac82ea30-8739-4cdd-99cf-cd9376c8bdc0.md) · *ft*
 - [South West Water owner under fire for unveiling dividend after parasitic outbreak](8a8ad32a-d921-46b4-9fcc-34d8fb66c93d.md) · *equities*
 - [Labour sets out ‘securonomics’ vision to avoid inflationary shocks](15d6a761-4efe-4ac8-ba51-4ee2a6095304.md) · *ft*
@@ -112,22 +116,30 @@
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](24b2dca4-12f9-4d31-ac8d-3cdebf2c162e.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](2538ceae-6606-4993-a5ee-51172ddb8c57.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](2c2a5d9d-ebec-49d2-9bb1-0340f017659f.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](2d502d1e-1d4c-460d-9b1d-f34262a45b65.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](30b5f03b-ad4a-454a-8588-27fcd04cf11f.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](3afb7edb-fe50-4811-bb68-0a04913be6c5.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](3ec5eb66-ec2b-4ac8-92b6-cadb4a18a815.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](44f1da19-00d2-4f4b-a901-86298dfed13f.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](4b9d30ad-80e2-410d-a2f9-76567617f769.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](53c4a522-4563-4a70-b356-1dc4ea847bfa.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](5b410d5b-a90d-46dd-b00d-0325dbf5361b.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](625e9253-2691-4772-bc94-f8dc92aa65dd.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](64278d38-7a0c-4dcc-87c5-e12b5c797ebc.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](682e936c-46ae-49f5-a928-ceb6a449ec52.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](6b438f03-fc4c-4f0f-a6dd-25ec2aa884b8.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](6c006efa-c474-43ae-be51-4d59a04b23e9.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](6c7dd868-0478-4ab8-b3da-06916c22aba8.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](7b164330-51ae-4cc7-a08c-aaa8dceebbbd.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](81c11d9f-ba9d-493f-82d2-bf7f37e3626a.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](826f2d94-fc0b-459c-8e9e-d43a710e88cd.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](82c1b705-122a-4535-8394-8e39034d5f20.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](85973b0c-55b8-4a84-9e16-04cfc8bdc70a.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](89ed0ace-0a56-4ef7-8bc4-494b8b1c129d.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](8fad8f07-1890-4d6e-82b5-c21024294e51.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](986a6bc0-1c57-4104-89d6-9e898335ff58.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](98b216f8-c519-4120-ac93-53ce7ec37d89.md) · *ft*
+- [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](9bb4c293-c67e-4271-a982-1be9bba3e5c4.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](a5f95061-daca-4c94-8ccc-820d1bcbbd83.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](ab1977b9-e63f-4f68-b646-4320d95ca88a.md) · *ft*
 - [News updates from May 22: Nvidia beats forecasts and boosts dividend; Sunak calls July 4 UK election](ab2d48c1-0c70-403b-906a-9f3ff02bd8ae.md) · *ft*

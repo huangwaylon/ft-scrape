@@ -1,39 +1,75 @@
 # 2024-07-01
 
-35 articles · [July 2024](../README.md)
+71 articles · [July 2024](../README.md)
 
+- [Letter: A well tar­geted indus­trial strategy just isn’t enough](826220a7-1dde-425e-bf45-6e6023389b6b.md) · *ft*
 - [Letter: Here’s my simple question about Guyana’s oil bonanza](c4f06b34-39f4-45d6-bda4-2c089cb44020.md) · *ft*
 - [The employees promoting their company on social media](8fc3bd99-3c74-4b7e-a2be-83b04b57ffad.md) · *technology*
+- [You’d have to be mad to sponsor an arts festival now](59f5faf4-5ffd-4946-9f68-b330b994e752.md) · *ft*
+- [Can Labour fix the UK asylum system?](482ef398-038c-4ef0-9c36-72cb0c580576.md) · *ft*
 - [Transcript: Martin Wolf on democracy’s year of peril](0a0f9508-626c-4073-be38-517245a029c2.md) · *martin-wolf*
 - [CEOs in the age of anxiety](18e7d294-debf-4662-9a12-63644c1341aa.md) · *ft*
 - [Israel tests Hamas-free ‘bubbles’ plan for postwar Gaza](d6a5d6d6-2df0-45eb-ad95-67b6d159f297.md) · *ft*
+- [EU carbon market expansion to raise diesel prices](d818a16a-9844-4455-a2f0-d1de15de2199.md) · *ft*
 - [US sought Congo mines deal for Swiss trader Mercuria](956661bf-b7d5-4226-9ff1-5d68544d219b.md) · *markets*
 - [The best books to read this summer](ac6b5030-99bc-46aa-b240-b2908ec79fbe.md) · *ft*
+- [Transcript: First round victory for French far-right](a623b41c-1c0d-4796-af00-4c89660e718b.md) · *ft*
 - [RN opponents race against time to keep far right out of power](ba912eca-a85e-4c0f-bc92-52b2ae4b309f.md) · *ft*
+- [Why the far right’s win plunges France into deep uncertainty](2e6806c5-606e-4be4-89b6-2bc16ab34690.md) · *ft*
+- [The ‘parallel universe’ between UK start-ups and pensions](5198c756-8da5-41f1-a39a-3b123f26a186.md) · *markets*
 - [How Apple became an AI stock](b10ffb53-6961-4844-ab5a-6a070e26f8d8.md) · *unhedged*
 - [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](021c509e-332b-498d-9030-1984a3155624.md) · *ft*
+- [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](18c3b39e-abd0-470d-bb74-d0aa2ebecb1f.md) · *ft*
+- [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](26434a79-11b6-45dc-a340-a062a7ee35ab.md) · *ft*
+- [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](2e8f023b-8c04-4d03-8edf-c5327d9c1964.md) · *ft*
+- [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](39c35068-6578-4a9b-8029-91267035fe9f.md) · *ft*
+- [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](3ade1801-4558-4c4d-8f8c-2fef74a71f12.md) · *ft*
+- [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](4e8479e7-20c7-4414-98c3-741384a2e6e1.md) · *ft*
+- [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](5bf5ac46-20bf-4726-a8f8-1509dc671117.md) · *ft*
+- [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](8b872237-a4a9-4eed-be63-b59b17ba3fe8.md) · *ft*
 - [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](9cbe560b-110d-493c-a523-9322a94fb51e.md) · *ft*
+- [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](c3001dfc-383e-47c5-83eb-4cc5e9e2171c.md) · *ft*
 - [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](c4e58679-58d4-4591-8a8e-f8ea146e3410.md) · *ft*
 - [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](d9a323f9-5d35-4783-b01b-01e9e633e232.md) · *ft*
 - [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](e0bb4bc1-9822-45c7-8c6a-150cec013c22.md) · *ft*
 - [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](e69f08fb-b780-4e73-bbf4-ac02b313fd1a.md) · *ft*
+- [News updates from July 1: US Supreme Court says Trump immune for ‘official acts’; Boeing to plead guilty to fraud or face criminal trial](ffbbf941-0aaa-4dc0-a592-817fb7aaf095.md) · *ft*
 - [FTAV’s further reading](1b47acae-e54a-4481-8bc1-9a37551aa91a.md) · *alphaville*
 - [China’s central bank moves to address bond frenzy](e3e1ee2d-dc86-4ac1-a302-b94cb180a267.md) · *markets*
 - [Environmental charges on airline tickets will be the norm](9d7bec70-9584-4069-b841-24f4aa5a6648.md) · *lex*
+- [Could Democrats replace Joe Biden at an ‘open convention’?](827a2963-6a74-4f43-8517-cc854486b04e.md) · *ft*
+- [Harland & Wolff shares suspended after delay to annual results](694c479c-0edc-4ba3-8ee6-13df8af966b8.md) · *ft*
+- [And the winner is…](586b35aa-641e-4265-8710-4d7dd1df38c0.md) · *alphaville*
+- [Does the economy still matter for elections? With John Burn-Murdoch](18bb720b-a5b1-420d-a3f9-bcbec42ecd4b.md) · *ft*
 - [Bundesbank chief calls for German tax cuts to boost investment](9c6a9c57-fcab-4ef4-8b8b-9d57f74238c1.md) · *ft*
 - [Who should be on the Democratic ticket?](fa54cb59-9a45-44a2-8418-5898c9c2d8fd.md) · *ft*
 - [French markets rally may prove rose-tinted](948d37cd-df6d-4e15-810d-def2ba5442f3.md) · *lex*
 - [Banking nerds are required to allocate capital to this Basel III merch](1b3cf1bc-fe97-4af6-93bd-3f2105e35ec3.md) · *alphaville*
+- [Election watchdog warns of ‘pressures’ on UK postal vote system](41543b3f-8e4f-4081-83e1-2a9a23273259.md) · *ft*
 - [Anglo’s mine explosion will fire up bad news bears](9e000ddd-7024-455d-8c98-f3b99f4a55e0.md) · *lex*
+- [US Supreme Court says Donald Trump immune for ‘official acts’ as president](3aee93fb-9bae-4783-be01-d471f99d16a6.md) · *ft*
+- [AI and big data streamline the art of charitable giving](b29a71fe-d10b-43d4-b967-b781c574b376.md) · *ft*
+- [A poor presidential debate unites red and blue swing state voters](473fe0da-4932-4903-a436-894cc696e2f0.md) · *ft*
 - [Markets look for shreds of optimism as French voters face ‘invidious’ choice](a0be976c-f752-4863-aa68-b43e2a28f5de.md) · *ft*
 - [BlackRock’s pricey bet on data and private markets is a tough sell](85234a66-7b46-49ae-a6f1-e371f0689f98.md) · *lex*
 - [The far-right surge in France](51823a9b-aef3-41d1-a4c5-bfd841d15d79.md) · *ft-view*
 - [Ikea to set up on Fifth Avenue as investment arm takes stake in Manhattan tower](a0494b18-0269-4278-ae27-7025b31095cd.md) · *ft*
 - [Keir Starmer accepted £76,000 of freebies including tickets to over 20 football games](0c99a9b0-59c6-49be-9faf-194bd981b62c.md) · *ft*
+- [US Supreme Court provides new reason to fear a Trumpian return](2e93e123-e5ba-4940-b3fe-03f2124bbdd0.md) · *ft*
+- [‘Immune, immune, immune’: Five key points from Donald Trump’s Supreme Court case](5cc175f9-7d9e-495e-8ec8-294243568a11.md) · *ft*
 - [Viktor Orbán meets Volodymyr Zelenskyy on first wartime trip to Ukraine](d89e9103-d4bc-4ab4-b1f0-0e8777f0aebc.md) · *ft*
 - [Panama will close notorious Darién Gap to migrants, president vows](c88f5e50-c458-4e36-b760-0c31919d56af.md) · *ft*
+- [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](17cc7092-f653-4a74-b69e-b8d9a7d4c8bf.md) · *ft*
+- [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](432fdbbd-d548-415f-8f06-bf0e765e884a.md) · *ft*
+- [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](475dfa59-02c7-4a5a-b9fc-b60c1674113f.md) · *ft*
+- [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](62c87760-cf90-45d9-bb00-f8182c6428fa.md) · *ft*
+- [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](6f995550-65b0-4268-9146-4dde68e93b14.md) · *ft*
+- [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](75365851-4f8e-4ea2-a7a2-09a2c6d7901a.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](ad45e227-bcc1-425f-80d0-40706ec0e2bc.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](b40e9f78-0d23-46df-9233-a8602b13a39f.md) · *ft*
+- [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](c43fd022-d6ec-44a1-884e-3fdcf1a2b9e1.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](dd774044-c45f-482a-98be-1b7c6949cac0.md) · *ft*
 - [News updates from July 2: Biden to meet with Democratic governors; Apple to join OpenAI’s board in observer role](ec40e3bb-c2b3-4904-8c66-bf71d9c82c91.md) · *ft*
+- [Anger mounts at Joe Biden’s inner circle after debate debacle](b411ba0e-62f0-4152-8f61-9a1506f4ac5f.md) · *ft*
+- [Letter: Bardella’s Algerian roots are an unspoken taboo](28f2075b-1d9c-4aef-9811-8436d423a640.md) · *ft*
 - [Collapsed FTX-linked lender Silvergate pays $63mn to settle probes](ed5cf02a-c6f4-4a0e-9ebe-7d0739dfdfeb.md) · *markets*

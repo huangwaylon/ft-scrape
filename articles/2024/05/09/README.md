@@ -1,8 +1,10 @@
 # 2024-05-09
 
-142 articles · [May 2024](../README.md)
+147 articles · [May 2024](../README.md)
 
 - [Letter: A 99-year-old recalls when the UK customer was king](8a8aec9b-e9b6-44da-92bb-1bdd0a0510c1.md) · *ft*
+- [Alibaba to build Vietnam data centre to comply with local storage law](3b609f11-7810-4954-82ec-f3bfaed07294.md) · *technology*
+- [Letter: How can economists hope to write like Adam Smith?](2bf00467-2c56-4781-a157-943fb139a471.md) · *ft*
 - [How India’s navy changed tack](466e65a9-6aca-45ec-9e1e-ab53427de96f.md) · *ft*
 - [Letter: Let Africa’s smallholders join climate conversation](bb9bf810-634b-44ff-b368-7449ad522550.md) · *ft*
 - [Letter: EU had no room to give Cameron a break on Brexit](ecb214ff-f7f4-40f3-9530-c3587fe51bc2.md) · *ft*
@@ -50,6 +52,7 @@
 - [Wall Street found a win in the messy FTX bankruptcy](eaac38b5-ddaa-4063-84c8-55184779a18b.md) · *markets* (lex)
 - [Labour defends decision to admit ex-Tory MP Natalie Elphicke](653c18a0-4739-4b03-bcb0-2c94cdc4a9d5.md) · *ft*
 - [Blackstone in pole position over $1.6bn Hipgnosis takeover](33a5cf42-7103-4a09-85d5-04081988e19a.md) · *markets*
+- [Nippon Steel predicts ‘calmer discussions’ with unions after US presidential election](3edf1e17-9bb5-4120-9980-8acc1c224317.md) · *markets*
 - [Introducing the next generation to the legend of Chez Denise](cb990f86-75d0-47bb-b7a6-e543a82265ec.md) · *ft*
 - [Seeing spies everywhere](388e3d42-37c0-48a6-91c1-b9da89aeb0a8.md) · *ft*
 - [A print sale in aid of children’s breakfasts – and other ways to give it this spring](6086bc14-7040-4741-bdd6-fd62b683864a.md) · *ft*
@@ -60,6 +63,7 @@
 - [The solution is simple: just build more homes](e4c93863-479a-4a73-8497-467a820a00ae.md) · *ft*
 - [Bank of England signals summer cut as it holds rates at 5.25%](b8e79700-1892-42c5-85c3-0716200fc035.md) · *ft*
 - [The Ministry of Time — perspectives on love and mortality](d3330941-b2fe-4ef1-acce-94e853997cc2.md) · *ft*
+- [Decline in US wind generation raises bigger concerns than El Niño](33897169-4ca2-49ad-867a-b51dea461d7c.md) · *ft*
 - [Vladimir Putin renews nuclear threats against west](6e58e6d5-6379-4ab7-b69e-64cde7e489f3.md) · *ft*
 - [Five things to do if your investments aren’t working](6e757401-a15f-40ed-b277-87c2d0b4b4d4.md) · *equities*
 - [How would a Labour government tackle irregular migration?](9d1f8570-3ad9-42e7-a82b-dbf027d11bd4.md) · *ft*
@@ -101,6 +105,7 @@
 - [Xi Jinping’s unproductive European tour](e37e7e49-1f1b-4285-9566-efa9215a37bc.md) · *ft-view*
 - [Protests should be banned near UK defence and energy sites, review concludes](bb7a9948-bfec-4878-9e3b-6f128a42286d.md) · *technology*
 - [Xi Jinping upgrades China’s ties with Hungary to ‘all-weather’ partnership](563be6d0-ab62-47cc-9076-5dd20cac8cbd.md) · *ft*
+- [Todd Boehly’s investment house in advanced talks to buy private credit firm](37790b78-4f10-4ee9-b763-0c633c011f77.md) · *markets*
 - [Activist wins three board seats at US railroad Norfolk Southern but fails to oust CEO](e5daf24a-c18f-4f90-b507-b70fc8632676.md) · *ft*
 - [Anglo American’s South Africa investors open to improved BHP bid](4485898b-7c3d-43ad-8752-fee62a4b47f7.md) · *ft*
 - [China tech is seeking growth in the Middle East](ca7d4bcb-1bd0-4fc8-894b-661e300ca915.md) · *lex* (technology)

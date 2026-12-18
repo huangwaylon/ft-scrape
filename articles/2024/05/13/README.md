@@ -1,6 +1,6 @@
 # 2024-05-13
 
-192 articles · [May 2024](../README.md)
+200 articles · [May 2024](../README.md)
 
 - [Letter: Let’s try net zero approach to all our chronic problems](c265dfa9-4d71-44d0-aa08-4c0e79a2a763.md) · *ft*
 - [Letter: Charging ahead on electric vehicle trip round Japan](9ebac6f4-f488-48f2-ba3e-0a0aadad4676.md) · *ft*
@@ -38,9 +38,12 @@
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](b66ceee3-d91f-4aba-97f1-e38613ad3dc3.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](baa87b11-4e07-4b60-a98a-108d9ebdd62b.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](bd708995-1768-4ad4-ae3a-2ee629d311ab.md) · *ft*
+- [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](c7b1a1b1-36a4-4269-821e-240b6f4081f9.md) · *ft*
+- [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](da21f979-7fe6-467f-90d9-23eae1be4e8d.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](dc83c5af-3039-46f6-aca1-832bc2a9f8cb.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](dd33533c-ec49-4f29-a578-1e19aa4ef8a9.md) · *ft*
 - [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](e8a12d33-51f5-402f-a446-113a0648549c.md) · *ft*
+- [News updates from May 13: SoftBank posts $1.5bn quarterly profit; Trump’s ex-fixer Michael Cohen testifies](fb5404c4-4697-4835-a230-51623f8e19e2.md) · *ft*
 - [Raisin turns first profit on surging customer deposits](788014f9-f04e-475e-8e51-e85915869004.md) · *markets*
 - [Tesla’s Technoking gives lessons on performance reviews](4a1a2e3f-a321-4c08-8566-ab6a1dac1a24.md) · *ft*
 - [Scottish port redevelopment under way after £100mn credit injection](516e067b-06e9-4225-809f-6c26fe3056e9.md) · *ft*
@@ -57,6 +60,7 @@
 - [China and ESG ETF closures soar in face of political backlash](2f988ec0-d2b8-4eb0-8cec-71f25a4aa40b.md) · *equities*
 - [A premature ECB rate cut before the Fed has risks](8ab0f01e-2205-457a-a104-005954f16aef.md) · *ft*
 - [Raiffeisen has been a rogue operator in Russia for too long](1d12528b-f264-4b88-baf0-f4b718aa36f7.md) · *ft*
+- [Fur & Loathing podcast probes the mysterious poisoning of people in animal costumes — review](fe9afd8d-6a19-4395-b537-77a0a51e1a95.md) · *ft*
 - [Best new crime books — back to Fjällbacka and Mo Hayder’s final novel](3bf29814-85f2-4b4f-b9f2-3a756bf883f2.md) · *ft*
 - [Big US banks dominated fossil fuel financing in 2023, campaign report says](92e59d2a-1b8d-4e19-a5b6-4278820d0f24.md) · *markets*
 - [Can Europe’s economy ever hope to rival the US again?](93f88255-787b-4c06-849c-f7722c83e8b6.md) · *technology*
@@ -70,11 +74,13 @@
 - [Increased longevity will bring profound social change](a8f33209-3507-4364-98be-61b3bb464fbb.md) · *martin-wolf*
 - [Transcript: Rishi Sunak tries to rally Conservatives](afe17dfe-b1ca-4ac4-9d8f-483d466dcaaf.md) · *ft*
 - [Nigeria returns to ‘orthodox policy’, says new central bank governor](16742f9e-c27e-4fb9-bd9b-b88f76869629.md) · *markets*
+- [Viet Thanh Nguyen on adapting 'The Sympathizer' for TV](c6a0d749-7f03-4f07-ac0f-4de1140e43c8.md) · *ft*
 - [China targets tropical Hainan for world’s biggest duty-free area](8433ac67-1ea9-42ee-b418-c1ca8bb27447.md) · *ft*
 - [Politics class: Are Labour and the Conservatives adopting ‘Heevesian’ economics?](800366cc-537d-4497-8f75-1fc62d70a2d2.md) · *ft*
 - [Economics class: US set to impose 100% tariff on Chinese electric vehicle imports](733f9c0a-dfc9-4a7c-b3e3-7bb976f7acf7.md) · *ft*
 - [FTAV’s further reading](682f6438-0fc4-483a-948c-436eab83dee3.md) · *alphaville*
 - [Dispatch from Beverly Hills](5de12688-9af7-46fa-a678-e02011fca0d2.md) · *ft*
+- [Why Croatia is the EU’s latest member to embrace the far right](f647fba8-c6a9-4013-8a2a-17ca848f965f.md) · *ft*
 - [Is Upstart really an AI play?](c0aa6a34-eec2-486b-a1f4-68590b97bf83.md) · *unhedged*
 - [Transcript: Viet Thanh Nguyen on adapting ‘The Sympathizer’ for TV](a8b6abc6-5664-434d-bfd4-b69f2ec0e962.md) · *ft*
 - [SoftBank posts $1.5bn quarterly profit as it shifts to AI investment](ad3df0f1-770b-400c-8322-82ee138c071b.md) · *technology*
@@ -84,6 +90,7 @@
 - [Conservative MP Nadhim Zahawi appointed chair of The Very Group](4c3e4558-f74f-42cc-87f4-e6bd35221f3a.md) · *ft*
 - [Some gentle inter-institutional investor violence](f7aefff9-914b-4c16-b0d5-2c879ea4f96f.md) · *alphaville*
 - [Double-edged sword of defections underscores wider Labour discontent](e16c154d-d5fa-43b7-a365-cc05a30239f6.md) · *ft*
+- [US and China to hold first talks to reduce risk of AI ‘miscalculation’](e10b034d-ac25-476c-b3a5-c09aae8eb7f9.md) · *technology*
 - [Who is afraid of the SEC? Not Robinhood investors](00f2b5eb-ee14-4d0f-b073-c16efb346683.md) · *markets* (lex)
 - [German court says AfD is ‘suspected extremist’ organisation](25ea42bb-fff6-4f97-84b4-dc1fce4e368d.md) · *ft*
 - [Asda to create new ‘town centre’ and build 1,500 homes in London](6b05cdc3-5e36-404e-a1b4-da445dfe3ba2.md) · *ft*
@@ -146,6 +153,7 @@
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](357aa94f-440f-42a5-9b5b-7b76d0e98f84.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](3e2ad48f-0c1d-400c-867d-efcff06fa68c.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](40018cd7-8633-4e88-a1e1-961de11bd787.md) · *ft*
+- [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](40b5290f-06af-4003-841b-cf52b3dce78d.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](4696659c-6b85-4db8-a050-bb64c005d5c8.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](4e05e18a-cd2c-423a-93c4-535b54512768.md) · *ft*
 - [News updates from May 14: Anglo American to break itself up; Powell hints at rates staying high](54013796-66e3-439f-85f1-1cc6a3a6a7b9.md) · *ft*

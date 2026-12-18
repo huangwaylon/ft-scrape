@@ -1,9 +1,10 @@
 # 2024-05-26
 
-43 articles · [May 2024](../README.md)
+45 articles · [May 2024](../README.md)
 
 - [The difficulty of dealing with death in the workplace](ccfa5c03-9669-4f26-b693-612dcc60cc88.md) · *ft*
 - [How capturing carbon from the air might reshape the green transition](b64ffffa-73d0-4872-8fda-6a89e56f02dd.md) · *lex*
+- [Hedge funds hit by lack of private equity exits](62b1db7b-3e78-47ca-865e-02cc404915f0.md) · *markets*
 - [French space chief calls for end to European agency’s investment model](4d6ec96e-9ce9-4d61-9c84-1a1210dd738a.md) · *ft*
 - [Western companies drive Chinese biotech licensing deal blitz](b5683319-9662-4bc9-95dd-60c9e20788c1.md) · *ft*
 - [Chefs overtake software developers for UK skilled worker visas](0e276992-89a3-4046-b005-e66b4b9147c0.md) · *ft*
@@ -33,6 +34,7 @@
 - [Will Eurozone inflation derail the ECB’s rate cut plans?](1fc187b1-f046-48a6-ad5d-546717edd3dd.md) · *ft*
 - [Burkina Faso junta extends rule to 2029](8e32d16a-1a75-4bc5-9d1a-352f6c73a979.md) · *ft*
 - [China warns South Korea against politicising trade before Japan talks](0488a9a3-3a98-43d8-96ab-b5f35a58c3e7.md) · *ft*
+- [Rishi Sunak’s national service pledge rejected by defence minister days ago](56c7a24f-06b7-472a-921c-248b58cfd1b2.md) · *ft*
 - [Rachel Reeves defends fire and rehire ‘in very limited circumstances’](5518e6d7-3abb-41fd-b8e0-238d66f4cb28.md) · *ft*
 - [The growing isolation of Netanyahu’s Israel](f298f353-57ae-458f-8e47-2d65398e0d48.md) · *ft-view*
 - [Bayer Leverkusen success hailed as chance to boost Bundesliga’s global appeal](d8e72f45-252a-4c5f-a90e-61b401c5ab1d.md) · *ft*

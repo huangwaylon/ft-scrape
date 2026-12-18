@@ -1,21 +1,30 @@
 # 2024-06-06
 
-117 articles · [June 2024](../README.md)
+153 articles · [June 2024](../README.md)
 
 - [Letter: AI tools will transform classrooms in the future](603eb05f-8d67-4b5c-a2ec-be4ffc5bd169.md) · *ft*
 - [Letter: Groups need hand-holding to meet their green goals](3c0f9bc5-9d06-4822-9f66-be4368840815.md) · *ft*
 - [Sunak makes £2000 tax increase claim in TV debate](75f963d1-595b-4fa7-b592-97b77dfe51aa.md) · *ft*
 - [Letter: Time Labour embraced an idea Delors floated in 1988](bf5cc4f7-d113-4993-a2f7-dfa123cb2087.md) · *ft*
+- [Letter: Taking more risks as you age — the counter example](a07c0638-97c2-4835-8a34-745c027ab44a.md) · *ft*
 - [Letter: Keeping shelves stocked through a supply crisis](7b86dd2c-0629-4e29-8a0a-b04e34a959a4.md) · *ft*
+- [Indian election revives Rahul Gandhi’s fortunes](0db80b37-e770-4e4d-95b1-6bb7b7c9d713.md) · *ft*
 - [GB Energy: can Labour’s plan to become a ‘superpower’ pay off?](e4f9abe1-2f21-43e4-8a04-e8894877ec1b.md) · *ft*
 - [Generative AI’s challenge to legal sector’s alternative providers](dca849c0-09c5-4f73-9950-2c8bbd9d5759.md) · *technology*
 - [So you want to own a racehorse?](e36a3827-6367-4f40-9fbc-ab69e3544562.md) · *ft*
+- [The next UK government must make it easier for businesses to invest](b9e2b893-8f15-490c-948e-c8f7c6137fc6.md) · *ft*
 - [OmniRetail holistic approach takes prize for Nigeria](12b7c5f8-73fc-4c66-87be-67a42335ca3d.md) · *ft*
 - [Mill Media to target London as Evening Standard closes daily editions](e66f4d2b-dba4-4746-b517-8bcc5c1997de.md) · *ft*
+- [Morocco start-up founders saw future on sub-Saharan travels](0c805550-8e16-4395-8e9f-518e68cf3981.md) · *markets*
+- [What swing state Michigan’s boom says about the Biden economy](d2a83880-7e2a-4aa6-8535-13088cb55033.md) · *ft*
+- [Nail salons and takeaways replace banks on UK high streets](d6a95e05-145b-4b35-bb9a-79415303f819.md) · *ft*
+- [What to look out for in European parliament elections](7057d3fc-60be-46e2-a0db-5e0665687b92.md) · *ft*
 - [De Beers is very much a diamond in a rough space](a4179be7-911b-426f-8476-5716dca1bf8a.md) · *lex*
 - [Sotheby’s and Christie’s cut jobs in weak art market](3d9b5daf-254b-477e-b18e-c9e33a3d299d.md) · *ft*
 - [Satisfaction with UK public services sees sharp drop since 2021](7eb75107-c195-40d1-9f78-893d1c7c28b0.md) · *ft*
+- [Beware the Bank of Mum and Dad’s grey areas](5bf66274-f783-480e-8cb3-256b47420079.md) · *ft*
 - [Housebuilders call for new limits on local politicians blocking developments in England and Wales](3eeb47f7-9648-49d0-9f27-2dd92a159926.md) · *ft*
+- [‘Most exciting moment’ since birth of WiFi: chipmakers hail arrival of AI PCs](6a546ad6-ae03-4c2d-92f5-c8efdd4bba3b.md) · *technology*
 - [Africa healthcare start-ups focus on sight and sound](9e3d3b63-8bf4-40e7-bc66-2edc847df12b.md) · *technology*
 - [The Playbook by James Shapiro — a jaw-dropping account of the rise and fall of the Federal Theatre](aaa737dc-23da-43e6-be0a-5cf72a8eca28.md) · *ft*
 - [A slow boat through the Camargue](bd7e2fe2-9fa1-4b88-a4d3-ebd8d797e22d.md) · *ft*
@@ -24,36 +33,52 @@
 - [2x ether ETF debuts in US before plain vanilla spot rivals](a73b7ffb-8454-4aea-82e4-de006b5fb560.md) · *markets*
 - [The robots preparing to get their hands on your lunch](e8337611-171d-4c31-9b1c-5a299ac98b24.md) · *technology*
 - [TymeBank expands digital footprint as South Africa’s online-only lender](5c4413aa-8be7-4dfb-8f9c-aff82bc6abab.md) · *markets*
+- [Activist Elliott goes after SoftBank](1ced45d8-51b5-4fb1-a6d4-7a99eec184d7.md) · *technology*
 - [Why British trade policy needs to stand still](550f9c97-3831-45f7-a327-2a5018f9d824.md) · *ft*
 - [The unseen dangers of lead contamination in the UK](5bcc846c-9858-4ae3-ae75-06fc17342d3d.md) · *ft*
 - [Africa businesses struggle to recover from Covid pandemic](6e37dfdc-32a9-40f2-9b9f-4aae81374384.md) · *technology*
 - [The split road for South Africa](6dc3115a-7646-4070-84ab-461e1c1f16fb.md) · *ft*
+- [China’s great power strategy](28bedd47-0f3b-4d1b-99ea-fe33c4373304.md) · *ft*
 - [Kenya’s Quick Mart confronts tough business conditions](37cdde93-8e6e-4678-80d9-1e17dac23753.md) · *ft*
 - [Alvarez & Marsal poaches from Big Four rivals in expansion push](6fa8edc1-bf3b-4753-8b0f-935440188e8e.md) · *ft*
+- [Conflict and climate shocks fuel food poverty crises](ef0107a1-626e-438a-a6dd-cdbda6e4fb32.md) · *ft*
 - [Infrastructure fund Antin backs French high-speed rail challenger](bc099648-b084-4a4e-be37-5c4fadb8bb0c.md) · *ft*
 - [How could the European elections change the face of the EU?](5fe505be-62db-40fa-b723-223b19ecb8da.md) · *ft*
 - [Higher margins are a mixed blessing](5decd9aa-e1af-4ceb-8125-b63ef47b3462.md) · *unhedged* (markets, equities)
+- [FTAV’s further reading](dd8005dc-88ba-4740-98d9-a02b3a70b7d8.md) · *alphaville*
 - [Transcript: China’s great power strategy](bcc32b19-2eac-434a-af2c-82f58903eead.md) · *ft*
 - [Trafigura profits slide more than 70% in sign that market volatility is ending](d379177c-4e63-4897-80bf-6ab13c5aa31f.md) · *markets*
 - [Day 15 of the UK electoral campaign: as it happened](00e09480-c960-4f9b-b0ce-67c26ec48e7e.md) · *ft*
 - [Day 15 of the UK electoral campaign: as it happened](1e221d93-f43e-4781-946f-b9c3d964b7b8.md) · *ft*
 - [Day 15 of the UK electoral campaign: as it happened](3cee19d4-13d2-4c6a-a3b5-c17bf4023f97.md) · *ft*
 - [Day 15 of the UK electoral campaign: as it happened](44b8385c-902e-4379-8c8d-4705406e90f3.md) · *ft*
+- [Day 15 of the UK electoral campaign: as it happened](4671dd9d-74df-4e90-b948-5b064d0b9b76.md) · *ft*
+- [Day 15 of the UK electoral campaign: as it happened](4a147388-d2bb-4c62-9083-1f29fa2c9a32.md) · *ft*
 - [Day 15 of the UK electoral campaign: as it happened](5bb5dc0d-bc00-42c1-9c1d-42644adfefeb.md) · *ft*
 - [Day 15 of the UK electoral campaign: as it happened](79da6465-c052-49cf-8aa7-8c1d6f391c32.md) · *ft*
+- [Day 15 of the UK electoral campaign: as it happened](c9558bac-2094-49ae-9816-244284643145.md) · *ft*
 - [Day 15 of the UK electoral campaign: as it happened](ce17b626-4adb-44eb-8c44-7daf53eb35e5.md) · *ft*
 - [Day 15 of the UK electoral campaign: as it happened](d2133f67-5c45-4a00-9d9e-342c90f756c7.md) · *ft*
+- [Day 15 of the UK electoral campaign: as it happened](d9566264-1ca6-4f07-9285-169d65ed3a43.md) · *ft*
+- [Day 15 of the UK electoral campaign: as it happened](dbec470f-9f93-4322-9e26-ed4fc07ad501.md) · *ft*
+- [Day 15 of the UK electoral campaign: as it happened](f145df8e-0aa5-41d4-b90c-39a975f7a738.md) · *ft*
+- [Bernard Arnault names son Frédéric as head of LVMH family holding group](21bdde5f-bb00-4305-9707-5d2d3e411fcf.md) · *ft*
 - [Taiwan in the spotlight and CATL’s subsidy haul](3cee5ac1-cae3-4337-a0bc-30baf2de82d5.md) · *technology*
 - [Why the £2,000 tax claim aimed at ensnaring Labour proves costlier for the Tories](191c30c6-a577-417a-859c-4edcf3d100b3.md) · *ft*
 - [SNP received no cash donations in 2024, says Electoral Commission](908eff25-065a-45b3-87d3-981cbcb3d6ff.md) · *ft*
 - [Chanel’s creative director Virginie Viard to step down](e5680d23-228e-42b3-947e-b9820e18f924.md) · *ft*
 - [Fuel oil stocks throw up warning for Asia’s summer](5ddb0317-fd9e-46d1-b240-0499331e6b46.md) · *lex*
+- [Labour drops legal case against former Jeremy Corbyn aides](b0746348-1341-4c57-abf5-89df244a5703.md) · *ft*
 - [Dozens killed in Israeli strike on UN school in Gaza](bb17ecbf-8f47-4168-940f-51b754598c88.md) · *ft*
 - [Artist Rita Ackermann checks into Cy Twombly’s retreat](c0413e8b-dd29-4f3f-8441-b376fab51931.md) · *ft*
 - [Aspiration isn’t just for Tories](6d1779c2-f3e3-467d-b49e-133220c51ec6.md) · *ft*
+- [The LA lawyer taking on one of Europe’s biggest drugmakers](e99dbc4b-5539-491b-9c4e-6c7bc6367c4d.md) · *ft*
 - [Two restaurants that changed my mind about Devon](0a21be04-9abc-4094-9c19-63dadf7cebea.md) · *ft*
 - [The economic effects of Europe’s election](2253eb23-0c3e-48ce-9286-1992f209a4ca.md) · *ft*
 - [The Ukrainians making opera in the shadow of war](607b91c4-f058-4594-94c0-841f73a6732c.md) · *ft*
+- [Ghostroots — magic and mayhem on the streets of Lagos](240757b9-988f-4fa3-96e9-c9ca06883fb1.md) · *ft*
+- [Netanyahu is a disaster for Israel](51d866f3-70aa-41e8-aaf9-ede5c997d71b.md) · *ft*
+- [How the US battery boom is shifting the power mix](ac126e7e-6c8d-4ba2-84ea-bcada85e5e8f.md) · *ft*
 - [Why Paris property is a tale of ‘deux villes’](0a5cd9a9-6f4a-4eb5-a090-cdf8a93ff05e.md) · *ft*
 - [US newsrooms are in trouble: are these British journalists the answer?](226af97d-aefe-4d1f-80b4-d211375a2845.md) · *ft*
 - [BoE survey provides ammunition for hawks to vote against a June rate cut](1663f3f0-31d7-432b-8dce-d552ef9733bf.md) · *ft*
@@ -66,23 +91,33 @@
 - [Activists need a better pitch than ditching London listings](342de5db-5915-4a78-bad5-b1748c42372c.md) · *markets* (equities, lex)
 - [Robinhood agrees to buy Bitstamp crypto exchange for $200mn](c427bdfa-61a9-449a-a9ae-b2749b6db8de.md) · *markets*
 - [LSE chief pushes for big screen outside HQ to champion market successes](210b1b07-f3c2-44c3-a9e2-6c1b8211b791.md) · *markets*
+- [An unnecessary banking subsidy whose time is up](2fbe1549-33d4-472a-9cc0-f7791459d3a9.md) · *ft*
 - [Is it art — or is it interior decorating?](ad079b69-1ad0-40c7-824b-a68eb4463742.md) · *ft*
+- [FirstFT quiz: the week in news](c386f97a-ff18-4985-8750-a792c651e828.md) · *ft*
+- [Tussle over Remington ammunition maker heats up as MNC Capital increases offer](18c83122-d447-41bb-95d2-3fa684ba265d.md) · *markets*
 - [SpaceX’s Starship completes fourth test flight despite last-minute hitch](99adba00-bcfd-4b3a-9f5e-91d9b54c4de8.md) · *ft*
 - [US will not ‘walk away’ from Ukraine, Joe Biden says](eff8b709-c2cf-4c0c-b8f1-a178e51b1dc7.md) · *ft*
 - [The Dead Don’t Hurt film review — Vicky Krieps shines in Viggo Mortensen’s stark Western](ef8871ae-d30a-49a1-8cb6-ba28c3dbb50d.md) · *ft*
 - [Bad Boys: Ride or Die film review — Will Smith polishes his image in nostalgic shoot ’em up](bf52536f-6918-468c-93ef-10a368a5243a.md) · *ft*
+- [Food, Inc 2 film review — second helping stirs in UPFs, fake meat and fading optimism](50377523-3f33-4d30-969c-dde6e4e11153.md) · *ft*
+- [Does Britain need an industrial strategy?](8c9fbef4-fb8f-4a93-a3fa-48ea09543ca7.md) · *ft*
+- [22 fabulous Father’s Day gifts](d074cce3-fce6-43a8-9bbd-62e01a7a6077.md) · *ft*
 - [The Watched film review — Ishana Shyamalan’s head-scratching, high-concept debut](b97d4467-cd0b-4867-985d-287bd3ba9c3c.md) · *ft*
 - [In this NBA battle, AT&T can claim victory over Discovery](5c106b43-df73-4af8-b264-186a55991679.md) · *lex*
+- [‘Morale is shot’: Tory campaign mood sapped by candidate row](d34d39f0-dc1b-4e98-9fd3-1b749c2bdf91.md) · *ft*
+- [The next phase of the streaming wars](e77d07d8-2997-40f3-b3ba-3577fb097368.md) · *technology*
 - [Private equity bosses warn of lower returns](a6683915-77e6-404c-bd46-436256cd2363.md) · *markets*
 - [EU countries push to weaken greenwashing rules](768bb565-279b-4e15-b739-b7592eccc146.md) · *ft*
 - [Credit Suisse investors sue Switzerland in New York court](60f0dc76-efb4-4566-95ec-c308d7883439.md) · *markets*
 - [Labour manifesto will avoid scrapping two-child benefit limit](f8e54c59-3f62-40aa-b3df-5c128bd4ad45.md) · *ft*
 - [Former Autonomy chief Mike Lynch acquitted in US fraud trial](62b6af38-ff48-43a9-9403-2a18a1ddca3d.md) · *technology*
 - [Donald Trump adviser Steve Bannon ordered to surrender for prison](d0d3c35a-ed6f-4e98-a96b-0983e2bc6ff6.md) · *ft*
+- [The gamma squeeze](4c41106b-bd0b-422c-a945-358b3a4c55a7.md) · *ft*
 - [Everton’s lenders battle to take control of Premier League club](eb794014-38ad-4405-be03-976193785870.md) · *ft*
 - [France plans to send Mirage fighter jets to Ukraine](dbaa7ee1-f2a9-411a-9f46-a362577f931b.md) · *ft*
 - [Labour woos homebuyers as Tories pledge to help families](c7fa9d7f-8868-41b3-be55-ccc0ad8643d4.md) · *ft*
 - [FirstFT: UK tech pioneer Mike Lynch acquitted in US fraud trial](192c7142-7ddd-45e4-9dc6-ce036cf8a26f.md) · *ft*
+- [Michael Bloomberg joins bid to buy NBA’s Minnesota Timberwolves](aaf81c42-d838-4bce-b7de-54912d441a09.md) · *ft*
 - [Hunter Biden’s ex-lover testifies in gun trial of US president’s son](6c8c1db4-5df3-4ab9-aaef-8cec90c93ef5.md) · *ft*
 - [Transcript: The gamma squeeze](aa916701-b70c-4e59-972f-1a3fb9d88efd.md) · *ft*
 - [News updates from June 7: Danish PM assaulted in Copenhagen; US jobs report outstrips expectations in May](029b57a5-a312-4373-a4b6-0e010a560c22.md) · *ft*
@@ -119,3 +154,4 @@
 - [FT Crossword: Number 17,756](95241491-efc5-449d-b825-9ebea98e7cae.md) · *ft*
 - [English councils face £6.2bn funding ‘chasm’, sector warns](459839fe-3c5b-4302-91c5-2d6d12bd1073.md) · *ft*
 - [UK rental growth drops back in spite of strong demand from tenants](a7da3848-648e-4567-9714-62a844160fc0.md) · *ft*
+- [Last living veterans attend D-Day 80th anniversary in Normandy, France](cba370fb-28ac-482f-b5fb-6be0272e3080.md) · *ft*

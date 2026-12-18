@@ -1,12 +1,13 @@
 # 2024-05-29
 
-150 articles · [May 2024](../README.md)
+188 articles · [May 2024](../README.md)
 
 - [Letter: HMRC must change way taxpayers use its service](6bf0fcac-5fd1-4019-83d6-3aaa058c37da.md) · *ft*
 - [Letter: When CEO graduate visa warnings ring hollow](541f888d-3e36-455b-b25c-56e146b724b2.md) · *ft*
 - [Letter: Politicians want to see the regulators regulated](7a4c2c5a-49d9-4fad-9eec-bb1802f82c62.md) · *ft*
 - [IMF raises China growth forecast but warns on industrial policy](77ff1bdd-aa82-49fe-bd7d-5ec438ec58e7.md) · *ft*
 - [Staff exodus hits UK’s statistics agency](53ed8a37-8203-43fa-9927-7c8a253477e2.md) · *ft*
+- [Hypercars: the potential investment gains are attracting the attention of the super-rich](96791e3c-3a78-4140-9f32-addd545f1b43.md) · *ft*
 - [Transcript: Is ‘personality’ a good enough reason to hire someone?](3a30317f-eb06-4a58-baac-98d7338e032b.md) · *ft*
 - [Key clients desert PwC China as Big Four rivals circle](23fe520f-7908-49d3-847a-cb1bb7afa354.md) · *ft*
 - [Hong Kong set for verdict in landmark security trial](597bf95b-6506-4838-9af7-268395847ac6.md) · *ft*
@@ -20,6 +21,8 @@
 - [AI for Schools: An interactive FT quiz](41557fac-1814-4865-94ba-6c271ca21310.md) · *technology*
 - [Educators warn AI must be a teaching — not a cheating — aid](26ff910a-d19e-444b-9e4c-f06e6d546db3.md) · *technology*
 - [Bank of England bond sales blamed for cash shortage](46e0e773-4a01-4120-9de3-4ffb74733431.md) · *markets*
+- [Food delivery apps rack up $20bn in losses in fierce battle for diners](675f5c8b-6029-4393-8eba-d6f00327e090.md) · *technology*
+- [The FT’s UK general election model explained](9806fecb-ec0a-49e1-9fff-b333845e6518.md) · *ft*
 - [Higher rates have changed the game for private equity](59c74678-4e4e-4bd6-9522-29694e328e21.md) · *markets*
 - [Israel’s ‘trolling’ foreign minister confronts the world](d5908642-68e3-445a-9ec6-a7fcf4ff556c.md) · *ft*
 - [How the far right is winning over young Europeans](e77e1863-5a78-4d16-933c-6a665a66f261.md) · *ft*
@@ -31,8 +34,12 @@
 - [Russia sanctions are ineffective, says Dubai trade hub chief](5183dd85-87f0-4f6f-a655-1abc78f084ad.md) · *ft*
 - [How Boeing’s troubles are affecting its suppliers](4703958f-2ff7-4de8-803e-0f19d3008676.md) · *ft*
 - [Patients in England ration drugs as supply crisis hits](c6931993-260c-4241-b289-f1f1dd49f028.md) · *ft*
+- [In charts: 30 years of ANC rule in South Africa](e3e2dc89-9ff8-44f5-a5e1-6b6495c583da.md) · *ft*
+- [Letter: Cocoa price surges rarely help west Africa’s poor farmers](64af6dbb-5bd3-4836-943f-26516a6ae01d.md) · *ft*
 - [Nicolas Berggruen, the modern-day Medici](44e6da0c-2a51-4198-add5-7aafbc415555.md) · *ft*
 - [AI for Schools: Looking to the jobs of the future](100cf63a-4138-4e16-8958-02154c88b60e.md) · *technology*
+- [Inside the secret gardens of Dorset](c250adbe-bf5b-46ee-94a2-6e0236d08189.md) · *ft*
+- [Invesco launches fixed maturity bond ETFs in Europe](b699a84f-6876-4d7f-b39d-6a3270f30381.md) · *markets*
 - [Schools set boundaries as AI reaches the classroom](e156d5a3-8f1c-4a3e-a7ec-a1e5b0183c28.md) · *technology*
 - [Youth Talks: Students reveal their hopes and fears for AI](4f258140-ec75-411e-9d24-deb2755df13a.md) · *technology*
 - [How politics might help Legal & General’s housebuilding sale](6fb137d4-9eca-4ad7-bbda-73fc2e800edf.md) · *lex*
@@ -42,10 +49,13 @@
 - [Where will the UK election be fought and won?](bb28a0b6-53a2-4183-aaea-631563b3cf33.md) · *ft*
 - [Power for Sale: Ocean’s Eleven](a6d0a024-13ee-4310-a148-bddce37657b8.md) · *ft*
 - [AI for Schools](4d7d968d-8d2d-4a3f-a168-a9dd18f8eac5.md) · *technology*
+- [Why Macron and Scholz’s shift on Ukraine attacking Russia matters](7b17146b-a5e3-484f-a5a6-0425a9bfab58.md) · *technology*
 - [FTAV’s further reading](3b3646dc-bd68-45ee-8e4d-bee077cd71d4.md) · *alphaville*
 - [The valuation mystery: more clues](62c362f2-0c58-42ed-a8ff-19ace3a11821.md) · *unhedged*
 - [Transcript: Power for sale, Episode 2 — Ocean’s Eleven](d993f3a2-553d-45b0-8376-195629665b86.md) · *ft*
 - [ConocoPhillips agrees to buy Marathon Oil in $22.5bn deal](94f8b1be-4ba6-42bb-aabc-7f1c7ca0f36b.md) · *markets*
+- [Czech billionaire Daniel Křetínský agrees to buy Royal Mail owner in £5.3bn deal](6e1b8737-5533-4820-bb3b-17fa1ddc7bb8.md) · *ft*
+- [BHP’s £39bn pursuit of Anglo American collapses](f24b74ea-ff0e-4209-862f-78022614e546.md) · *markets*
 - [Merck signs $3bn deal for Kate Bingham-backed eye disease biotech](3e672f07-35ee-4ece-a8f6-88a52cbc9752.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](0adbd8f1-02e7-4b87-8a95-759c1a7a1502.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](0b427292-5ff4-4c3e-af28-5cd6f5d27491.md) · *ft*
@@ -55,13 +65,19 @@
 - [Day 7 of UK electoral campaign: as it happened](4f784a5f-0a6a-4367-8dc8-ad28641c8aa6.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](53cb3fdd-1727-4768-b2a9-535f73921b1e.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](58200493-79de-4b6f-8881-4a4a81bdb799.md) · *ft*
+- [Day 7 of UK electoral campaign: as it happened](63ece98f-acc7-4f2f-bdc0-35143019c4ba.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](64fa7cff-2b9e-4e91-9802-9bc560c74ab2.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](7611f312-8fb5-4cbd-b70f-df14b2369515.md) · *ft*
+- [Day 7 of UK electoral campaign: as it happened](94f82c39-1d76-4baf-b5e2-3bd8fa210fb0.md) · *ft*
+- [Day 7 of UK electoral campaign: as it happened](9a716ca7-5b9b-4076-84c3-02563ceeefea.md) · *ft*
+- [Day 7 of UK electoral campaign: as it happened](9f89eb24-0637-45dd-80c4-856d8f63fae6.md) · *ft*
+- [Day 7 of UK electoral campaign: as it happened](a92bed2e-ca2f-4181-9808-b9be3814831f.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](b20b3ca9-4bcc-48ab-92f7-429e99a30fc2.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](b30d28ad-69f8-4423-b2f8-6d6f8df744da.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](b59074a4-e166-4a32-b149-d1d15bd7fede.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](bac41d84-aa94-47e4-afd4-f502651155e0.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](d01082da-99fc-4740-884a-e72c0fd6660a.md) · *ft*
+- [Day 7 of UK electoral campaign: as it happened](e2c5c14a-d40c-4b32-8761-59ce646cb37f.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](e5e1fee9-bda2-4837-a046-015fe0dadcb7.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](f2e7b16c-cce7-45d3-9258-0d665dfc769d.md) · *ft*
 - [Day 7 of UK electoral campaign: as it happened](f8318891-6246-42e5-aff7-337a40b02aa8.md) · *ft*
@@ -72,6 +88,7 @@
 - [Bridge: Vulnerable opponents in competitive auction provide option to double and penalise](ac8f6672-f5de-4635-a588-ee0212a4e304.md) · *ft*
 - [Why time may be up for consumer conglomerates](476c0818-018c-4900-9ec2-32fc190fd8f7.md) · *lex*
 - [Should central banks target financial conditions?](06222c70-1e2b-4202-b17e-dfbacf1abe5e.md) · *alphaville*
+- [Can country-house antiques work in a sleek, sun-saturated Spanish villa?](ed4113ea-7080-4c67-9e09-72c4498f8015.md) · *ft*
 - [Clifford Chance joins peers in raising pay for junior lawyers to £150,000](f9029929-e921-4816-8de8-9469a3ecc763.md) · *ft*
 - [The Trump train is still on track](e47d0c41-8ce9-4e62-b875-bdf654a79018.md) · *ft*
 - [‘Clash of Clans’ developer releases first title in 5 years despite gaming slowdown](509aa947-6de9-440d-a257-7961daabe155.md) · *technology*
@@ -79,6 +96,7 @@
 - [Police raid European parliament staffer’s office in Russian influence probe](23078df8-704e-464b-a6ec-ac5be69cf429.md) · *ft*
 - [Seoul says North Korea is dropping balloons filled with ‘filth and garbage’](bec1e2b9-6be2-4dc6-aa48-bf93e81ce90c.md) · *ft*
 - [Rishi Sunak’s spaghetti strategy](3556c86a-dfc5-4a3a-9427-2796a595f57c.md) · *ft*
+- [Sterling climbs to 21-month high against euro as rate cut bets fade](d4815d47-cdc9-455d-b194-2365da5a5117.md) · *markets*
 - [Junior doctors to strike ahead of UK election](9fe58b73-141d-447e-85fe-271b44cf9df3.md) · *ft*
 - [Rich countries met $100bn climate goal two years late, OECD says](b9f24e37-9154-4fc4-b410-25f45782b8ba.md) · *ft*
 - [London’s Evening Standard to go weekly as it struggles with losses](1d55885f-a356-4ec2-b7e8-391c7dfbd8e0.md) · *ft*
@@ -97,10 +115,14 @@
 - [Anglo American must now deliver on restructuring promises](bb37615a-787f-4d79-9db7-782ba268bd69.md) · *lex*
 - [Jurors in Donald Trump ‘hush money’ trial end first day of deliberations](0db07c5b-ebe8-4e35-8642-4c8415d5ec55.md) · *ft*
 - [A radical UK diversity reform just got parked](59ce7610-a088-4ab1-8edd-5bdc7e17699a.md) · *ft*
+- [Exxon prevails over dissident shareholders in board battle](99d1b931-6b9b-4612-9566-1affe31f279d.md) · *markets*
 - [Shared ownership has created new victims of precarious housing](18b931cb-5ab5-43c6-812b-50c57b4c7688.md) · *ft*
 - [Edinburgh council bans SUV and cruise ship ads in climate crackdown](29f3f663-b5e0-438e-883c-b5a6d3443478.md) · *ft*
 - [Goldman Sachs pulls in more than $20bn to invest in private credit](5e759424-a176-4704-b2f6-66fbb4cec478.md) · *markets*
+- [Jim Henson: Idea Man TV review — muppetational tribute to a master puppeteer](839a96b0-f356-47b2-9c96-a644989a6a25.md) · *ft*
+- [Israel expects Gaza war against Hamas to last for seven more months](e540e5aa-b8b5-4f78-8e38-b72862bfa3a5.md) · *ft*
 - [Former Goldman executive appointed next Cleveland Federal Reserve president](0ab71361-d1af-42bb-aa7d-b08c01ca951f.md) · *ft*
+- [D-Day: The Unheard Tapes TV review — postwar interviews brought to life through lip-syncing actors](e64fc7d9-8636-479f-b4b6-e6cb5f89b835.md) · *ft*
 - [Rheinmetall to sponsor Borussia Dortmund in sign of shifting German attitudes to defence](3098807c-4fe4-4e7b-8ad2-22c38be21ec8.md) · *ft*
 - [Megadeals reshape the US oil industry](b37258df-7923-4a61-b3ed-f4f5f4b442a4.md) · *markets*
 - [Stocks slide as bond sell-off fuels jitters](7fe47b5c-c6e5-42f8-8faa-9bc6305027a5.md) · *equities*
@@ -115,40 +137,56 @@
 - [Next UK government must forge better trade relations with EU, says lobby group](93a2c8a9-5c75-404f-86ad-ad88311ddb0e.md) · *ft*
 - [FirstFT: North Korea drops trash-filled balloons into South Korea](dc8bce93-f2e1-4607-821d-e73b0a1760bc.md) · *ft*
 - [Bulk of gold smuggled from Africa exported to UAE, says report](f67a65da-6197-4193-8fe0-e1d90594ab94.md) · *markets*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](085de64f-e983-43e9-9620-fc95e763e49b.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](09845837-aa35-4704-a353-a9ecca00a2bf.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](1079b9e9-17a3-426e-aa73-f6b0092e0e95.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](13085550-7471-428d-ad7b-5a835ef80a7a.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](17f1fa14-b007-41b7-97e2-88a5f12f2ec3.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](18105d7e-2921-4365-ae70-1764e75a66f9.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](1e590bac-2823-4518-92f6-21b245b9d085.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](1f1dd403-9a36-4091-8954-4cb8a4748b16.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](2014f4a1-767b-4c5c-8d1b-7d67e1c2ed20.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](29d15cf0-0231-4e5e-9b33-df2701608172.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](3476fac3-eace-4a7b-bc8f-e193a18cbbdf.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](43b058bf-3953-42b0-a9b4-72d405f3f921.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](4e865849-44ee-4539-9f44-afd0268dc24f.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](5035738a-1db1-4843-a54e-302ca0f105f7.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](574d1e32-b4a4-4dff-91a6-41a3010d1684.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](5fca6061-737b-49bb-b9d1-c6a834ff3a7e.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](6baea726-fefa-45df-97a9-e6dd32ee706f.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](6caadc2b-d5b6-4bbd-b564-b18c681d9e03.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](6cead7c6-985f-4833-80e3-84618d89aa5b.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](6ec5574b-4c55-460c-9063-9abbb412a779.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](6f120ecb-1f2e-4a6a-a3f8-f6bd234e1adc.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](7196dd91-607a-4b62-b11c-44f183730fba.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](767cee04-e02c-40ba-ab26-9df3356809b7.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](8b8e5b00-6fa9-49f4-ba33-9ae6d84235c8.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](92c011ec-9fa0-413c-b42d-d2cce6314c78.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](9976cd61-eb69-4b2c-a933-4a997a3fd35a.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](9f34d6b5-28a0-4f5c-9610-149fabe9bfc3.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](af7e4283-3813-4cb8-b947-4b32c83130c9.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](b0aa484a-9d0b-42fe-bff7-5154847be61e.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](b3e77832-9f96-44a0-8128-8bb05c911bb4.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](bde71cb6-9347-4440-90bd-99240ef4a5f4.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](c58def60-9129-4849-9276-ac1e14236139.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](c67bcd76-309b-47d4-9352-e06f4b92156c.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](c82f65f0-4717-4a32-96b3-a110241280d8.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](c83b818a-c0c6-495f-8619-d9e9dc757cdd.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](cb7e90cf-bf4c-414f-b24b-58950b17deb4.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](cc84b7c9-d2d5-47ee-acb6-ce70508980b8.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](d589cbbd-efd6-43e3-b9a6-efa3e219e801.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](d8744164-16c1-48d6-b812-db269942e20e.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](da3d9627-e8f6-4f6d-a4ba-6935ff5604e1.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](da87395f-9699-47a6-9afa-ae6288dcabba.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](dbc17605-9f59-4e91-ad1b-8d13ebd3975f.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](ddaeacb1-e8a8-437f-900e-45e6fe5ad656.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](edf763bb-ec32-4747-a34c-1145da1c907d.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](f2436bca-bf7b-4afc-8ea8-7db668df5f90.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](f285e14f-ebb9-4f0f-881a-27e2afc188e0.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](fb4e4f8a-88eb-4c8c-adcf-9d34304c89b9.md) · *ft*
+- [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](ff2a2925-cb58-4485-af2f-baaeee12b613.md) · *ft*
 - [News updates from May 30: Trump found guilty in ‘hush money’ case; Biden gives Ukraine limited approval to use US weapons on Russian targets](ff41cba0-039e-4e45-8e9c-150ac87b644b.md) · *ft*
 - [FT Crossword: Number 17,749](180e190f-8b04-45c0-a9c5-6667f0e79da6.md) · *ft*
+- [Letter: Affordable education is key to the American dream](b7dbbe7e-57c5-4dec-ab4c-bc41db3e16c3.md) · *ft*
 - [Letter: More than one shipping sector investors can watch](2d6a6d80-ceb2-45c5-af81-7eda00969c26.md) · *ft*
 - [Letter: Thank goodness Europe’s leaders have institutional memory](cabc36ce-3491-410b-8fa8-73f13ea2e4fb.md) · *ft*

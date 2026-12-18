@@ -1,6 +1,6 @@
 # 2024-04-29
 
-173 articles · [April 2024](../README.md)
+179 articles · [April 2024](../README.md)
 
 - [Letter: Defence spending needs some wartime solutions](7413c8f5-595b-4785-a43a-34b5e4d4ce02.md) · *ft*
 - [Letter: Here’s hoping this might jog memories in the Elysée](bec36a92-6baf-427e-ba8c-b98947c8211a.md) · *ft*
@@ -12,6 +12,7 @@
 - [Letter: Stockholm market’s funding escalator](df6c408d-6d5a-4a15-b029-d037d3bd8083.md) · *ft*
 - [Letter: Keynes foresaw how central banks avoid QE accountability](218f8a6b-3f69-4d0a-b443-b3c7a0a331a1.md) · *ft*
 - [General Atlantic and CVC halt south-east Asia deals as Gaza war boycotts intensify](58062a08-f94b-4c3a-989c-b612a98b874d.md) · *ft*
+- [Narendra Modi increases anti-Muslim rhetoric in India election campaign](43a6d2b1-ccb2-4f68-b6ab-fe634e6ef546.md) · *ft*
 - [‘Everything has changed’: foreign auto groups embrace local technology in China](676941d1-43bd-4f5a-9f01-d3312bfa470d.md) · *technology*
 - [Fintechs lead way on smashing the glass ceiling](058936b9-632c-4c51-ad5d-93d9a3a3001d.md) · *ft*
 - [Pedro Sánchez poised to reveal if he will quit as Spain’s leader](a0b35ce0-4c56-4f6d-88dd-fbabc716368a.md) · *ft*
@@ -36,9 +37,11 @@
 - [‘Death has become normal’: war closes in on Darfur’s besieged capital](c64d91cd-7797-4552-b56f-d42d07899d3f.md) · *ft*
 - [The crippling home insurance crisis hitting America](7745d8ba-d498-4b1c-b877-e42a691b954f.md) · *ft*
 - [How to resolve the debanking debate](e7c28b89-4088-4199-9800-6886c5048074.md) · *ft*
+- [Transcript: Why Olivia Rodrigo might be our last pop superstar](51d57b69-d59a-4b98-991e-384cc3c35ba0.md) · *ft*
 - [Vomiting frogs and other ‘dust’ prove vexing for US bitcoin ETFs](657233b0-c9d3-4d4d-a1ab-d4417d14c61e.md) · *markets*
 - [EU would need 50% tariffs to curb imports of Chinese electric cars](8e4a9eb4-cd88-4625-a21b-6378d24c6dad.md) · *ft*
 - [Eleven countries to breach EU deficit rules](5125db1e-a0c4-4d5e-9960-59ee781ac88f.md) · *ft*
+- [‘Honeypots’ and influence operations: China’s spies turn to Europe](6c115d61-7948-457e-ace9-f65c3cbb6ee9.md) · *technology*
 - [Transcript: Big Tech investors question AI pay-off](42248c29-eb97-4672-b7e8-de19ae752966.md) · *ft*
 - [The parcel war is about to begin](e8d77d73-4d0e-4577-ac53-f88d08379b2d.md) · *alphaville*
 - [Why hard-right EU party leader thinks the Green Deal is ‘crazy’](4e24640e-f0e7-4f82-b609-b32895118cb9.md) · *ft*
@@ -48,6 +51,7 @@
 - [Blackstone strikes $1.6bn deal for Hipgnosis as bidding war escalates](ef14415f-0250-4c82-bbd7-12796d172795.md) · *markets*
 - [Yen rebound signals Japanese government intervention, traders say](455784ec-0465-46ee-8c73-fc5ce3e31c37.md) · *markets*
 - [Humza Yousaf quits as Scotland’s first minister](d11e2dc1-0254-45a4-80f2-69f5fe001474.md) · *ft*
+- [Philips shares surge after $1.1bn settlement over sleep apnoea devices](75feaf3c-5dc8-4f9e-b471-a58a57b9bbf1.md) · *ft*
 - [The Financial Times and OpenAI strike content licensing deal](33328743-ba3b-470f-a2e3-f41c3a366613.md) · *technology*
 - [Podcast review — the Green Wing gang are back together](83bc66fa-7670-4bde-bf2d-001d57e9fdc8.md) · *ft*
 - [Why CVC’s IPO was such a hit](8760996b-b59e-4ecf-8f3d-973100e37b45.md) · *alphaville*
@@ -94,7 +98,9 @@
 - [A carpet runner for your money](7fb86e13-0c99-49ae-8578-0f5575a1eb5f.md) · *ft*
 - [Premier League moves closer towards introducing salary cap](87150b8d-27ad-47d9-a1c4-04b6bd49a2da.md) · *ft*
 - [Foreign companies help Russia maintain stability despite sanctions](f3274236-36e1-4f0d-b6a0-fdc859cf2b87.md) · *martin-wolf*
+- [L’Occitane owner offers to take skincare group private at €6.5bn valuation](7892694f-61a5-4fa7-830e-64aa2e08e070.md) · *ft*
 - [WeWork agrees restructuring deal that shuts out Adam Neumann’s comeback bid](fbfb03c6-c23b-4f42-8ea5-c2c084829827.md) · *markets*
+- [Labour scents opportunity in SNP disarray](830025c8-4211-4768-b7da-4ed7014868c3.md) · *ft*
 - [The unravelling of the Scottish National party](c3443b7a-491e-4f6d-8e56-1d62ede5ad73.md) · *ft-view*
 - [Who are Anglo American’s possible suitors?](884d2bb0-57e8-4d82-b4b3-db314038e2a9.md) · *markets*
 - [G7 countries agree to end use of coal power by 2035, says UK minister](31de5c0d-6a10-4861-b797-94fac00a5f73.md) · *ft*

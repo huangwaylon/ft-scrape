@@ -1,6 +1,6 @@
 # 2024-05-08
 
-153 articles · [May 2024](../README.md)
+156 articles · [May 2024](../README.md)
 
 - [Letter: Emerging economies and smart industrial policies](93359b89-fdff-4d7a-81f4-6a583e0a2c85.md) · *gillian-tett*
 - [Letter: Global trade problems — the Swiss current account](ad95f62e-6c27-4574-9315-9cd32eaacf52.md) · *ft*
@@ -78,6 +78,7 @@
 - [Chess: Magnus Carlsen in action on two fronts simultaneously](92318a16-15c8-49af-b563-624a7b04b601.md) · *ft*
 - [Closure of Beigel Shop leaves a hole in London’s East End](338c54a9-18fe-4919-a569-3cf8b1bc4d20.md) · *ft*
 - [Aston Villa aims to ‘kick the door down’ to the Premier League Big Six](81eb92db-3e7d-4b45-a1a4-89f78530b87e.md) · *ft*
+- [The Tory right has one last job for Rishi Sunak](54781027-8379-4717-8529-500ae81b9347.md) · *ft*
 - [The path to UK-India friendship is littered with obstacles](e5eb28ff-8df1-493e-af5d-19c5dbe01259.md) · *ft*
 - [Record Brazil floods kill 95 and cause $1bn damage](dec816f8-1f53-4c47-939c-874efb8218c6.md) · *ft*
 - [Kate Forbes appointed deputy first minister of Scotland](0ce43d71-a99a-4ee5-8ea8-a625e80014d6.md) · *ft*
@@ -87,6 +88,7 @@
 - [AstraZeneca withdraws Covid-19 vaccine](c1b391c0-bdc7-4b93-884a-8ec4866a7272.md) · *ft*
 - [Israel’s Rafah attack cuts aid for Gaza to a trickle](a9321dfc-dc90-490f-a810-b1d274aac257.md) · *ft*
 - [Burning flag advert divides South Africa ahead of pivotal national vote](c754de6f-0452-426e-920b-99999de5e4ec.md) · *ft*
+- [Hollywood Con Queen, Apple TV+ review — absorbing study of an unapologetic scam artist](5b076008-50aa-4f1e-b03b-f2fcbd89d463.md) · *ft*
 - [Google DeepMind unveils AI model for living cells](77bf38b7-114d-44c8-956e-1e39e39ecb52.md) · *technology*
 - [The Lex Newsletter: Disrupted times](fed5a14b-00ca-48f3-873b-4213b39ee161.md) · *lex*
 - [Hedge fund boss Paul Marshall loses case over silver salvaged from shipwreck](a49a44ca-8a1c-446c-b957-495398d1f348.md) · *ft*
@@ -117,6 +119,7 @@
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](243403bc-4505-4738-b089-14b441016526.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](24838a36-6d89-4641-bf00-a36c02523010.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](249afd9b-6496-42d7-838d-f214261ed850.md) · *ft*
+- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](2971887d-cd02-4388-81f3-3381aadd4288.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](30635300-fc39-4757-aee1-ce0043db4461.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](30d99ae7-7624-4645-943f-1e6f76b89b40.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](322df624-f80f-4618-a754-efe79c2d5cc0.md) · *ft*

@@ -1,12 +1,41 @@
 # 2024-07-12
 
-8 articles · [July 2024](../README.md)
+37 articles · [July 2024](../README.md)
 
+- [Letter: Investment trusts have a role in Treasury’s dilemma](e253ad41-6579-44b3-9676-a831bdd20457.md) · *ft*
+- [Letter: Biden’s legacy could descend into tragedy](ba6067f9-5a5a-4688-9a22-58058d0c3da2.md) · *ft*
+- [Letter: French election left more room for buyer’s remorse](4a3584cd-3c4c-4e22-bfa6-d83397d47df1.md) · *ft*
+- [Letter: No need for markets to be stacked against clean energy](5fdb4680-475d-4c4a-9e6b-912f15428738.md) · *martin-wolf*
+- [Styles for the British seaside](7d5d44f3-f9dd-4e47-9da0-f4c92f72e36f.md) · *ft*
+- [Economists are paying more attention to our inflation fears](67b1d106-14d1-4426-b8a0-befc91b739d0.md) · *ft*
+- [Northern Ireland’s unionists grapple with fragmenting support](3b58e0b7-bc9c-4a91-a068-b891385dbdb1.md) · *ft*
+- [Plaything — a gloriously tense tale of obsession](53c6aa5b-320b-49ab-acb1-847654dea0fc.md) · *ft*
+- [Exhibit by RO Kwon — art meets faith and desire](a5918437-0555-43e8-8804-8f6f55880ca6.md) · *ft*
+- [Ethan Crumbley killed four classmates with a gun. His parents were convicted](71860853-f33c-416d-92dd-074e2881da38.md) · *ft*
+- [Double-edged sword of deregulation](e39224c6-b88d-48a4-8b7f-49aa75119786.md) · *ft*
+- [How a diminished and divided Europe put on a brave face for Nato](77777e97-271f-4496-9d17-adbc056574be.md) · *ft*
 - [FTAV’s further reading](11c52d9a-ece4-456d-9e9a-bb1b1f93de5a.md) · *alphaville*
 - [Private assets create an information void where mischief can thrive](070df4bb-b7b3-4b18-b1c0-914111fd397a.md) · *lex*
 - [Plant closures will not cut it for nickel in this battery metals bust](961e45c6-8be7-4ee4-91b6-47ee486ec060.md) · *lex*
+- [EU accuses Elon Musk’s X of deceptive practices over blue ‘checkmark’](9419e3b1-60ab-4bcb-a1ea-30cca911667a.md) · *technology*
+- [Tree spirit: the extraordinary life and afterlife of a single poplar](399daa30-9922-429b-9f35-6f31572447d9.md) · *ft*
 - [FTAV’s Friday charts quiz: radically Londoncentric, non-chart edition](d6d5c24d-90c1-4472-985e-2d87cc60756e.md) · *alphaville*
+- [Unilever to slash a third of office jobs in Europe](2f6afe99-2dc3-4ae2-81a5-35585deec0e9.md) · *ft*
+- [The audacious rise of the Athens Riviera](d80874a7-0b5f-4ab4-b888-7a77690b737d.md) · *ft*
+- [Writer Donna Leon: ‘I don’t want a Lamborghini. I have an orchestra’](563556f8-c236-44fb-ba39-681f39545c67.md) · *ft*
+- [FT Weekend Magazine Crossword Number 699](b00a1d96-36ba-471c-bfa1-bdecef8e8511.md) · *ft*
 - [Staying upmarket can help avoid the tourist backlash](cd6fd60f-39c5-41bb-9a4a-5c0a40263c79.md) · *lex*
 - [The gravity of US stock leadership](c011e154-1f3a-4f61-8f3b-a35df1d4f63c.md) · *alphaville*
+- [To ease or to hold? This week in central banking](63a9b020-7229-4fde-b13f-eb043f5c5c22.md) · *ft*
+- [Coalition split hampers Tusk’s bid to roll back Polish abortion ban](b434c728-1774-4800-b194-d43466f0914c.md) · *ft*
+- [Five gadgets to turbo-charge your performance](e6308797-8e98-46ce-a5d2-2289e8dc648b.md) · *technology*
+- [Our criminal justice system deserves a damning verdict](3484c09f-e5f8-4d88-826d-b22d8777b0b4.md) · *ft*
 - [Barcelona and the Airbnb backlash](287c1d53-7dd0-410c-88bb-f43277c851b6.md) · *ft-view*
+- [South Africa’s Julius Malema faces new corruption allegations](a4fb50ad-9c08-4267-884b-22b4bd3ffeb2.md) · *ft*
+- [The economic challenge for Labour](c6917052-409f-4b76-8cb3-7ee338404be3.md) · *ft*
+- [Russian assassination plot highlights risks for western arms makers in Ukraine](e28385a9-2c92-4832-84c7-91c057ce153a.md) · *ft*
+- [Letter: Mozambique wildlife park may be model for others](67076965-6a8b-4452-9907-6717cbb24d94.md) · *ft*
+- [Letter: How Dutch far-right leader saw cabinet picks unravel](cc8ca456-f4c2-4a8e-8984-5ccd72a4252f.md) · *ft*
 - [As Japan stocks rise, some investors are wary of history repeating itself](c881089c-1713-4176-a96a-9df4891690e7.md) · *equities*
+- [Meta lifts restrictions on Donald Trump’s Facebook and Instagram accounts](ffd09a73-9edf-4f7a-b719-8a7b0f55989c.md) · *technology*
+- [Amanda Staveley to sell Newcastle United stake to PIF and Reuben Brothers](d4f87d1c-8147-4126-9fc1-e9fc4ff8f3d3.md) · *ft*

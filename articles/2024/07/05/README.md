@@ -1,19 +1,43 @@
 # 2024-07-05
 
-15 articles · [July 2024](../README.md)
+39 articles · [July 2024](../README.md)
 
+- [Letter: Refreshing read on region too often in news for coups](3a6cd950-4c6c-4be9-9598-9e1a3a01aa47.md) · *ft*
+- [Letter: Biden should heed advice of a onetime heavyweight](ecf1ddbf-554f-4d56-80ad-c99c47848709.md) · *ft*
+- [Liberal Democrats return record number of MPs after Tory rout](aba43deb-f8ef-489a-804f-041252e07a70.md) · *ft*
+- [‘Hard to imagine a worse outcome’: Tory collapse sparks blame game](f4254c0c-716c-4875-8e33-99d34f293088.md) · *ft*
+- [Samsung expects profits to surge on demand for AI chips](8a7c86fe-f271-44ea-96e1-730f56493f39.md) · *technology*
 - [Frontier emerging markets stocks soar as investors cheer reforms](d77efd31-d08e-4c4f-b6dc-0c0eda59bb2a.md) · *equities*
+- [What hard-edged Cézanne and soft-focus Renoir had in common](a0502dcf-b3bf-4c8b-9fd6-21d775fad5b7.md) · *ft*
 - [UK holiday let owners move to business rates system as council tax soars](45a95113-ad84-4bc0-9b30-9f59025b64bf.md) · *ft*
+- [Keir Starmer, the steely incoming Labour prime minister](d7b4e312-631f-4d53-a525-31b2830d2e55.md) · *ft*
 - [Labour loses seats over Gaza stance](35d8ec99-5a02-45c8-b902-4fbfcab95dee.md) · *ft*
 - [UK stands out for its stability after election landslide, say investors](07287c5b-8d3e-498e-bb1b-480342d95f17.md) · *equities*
 - [FTAV’s further reading](405f72c2-00b6-449d-901b-b7196a1d8db3.md) · *alphaville*
 - [UK housebuilder stocks rally after Labour election landslide](19e717c5-eceb-44b1-87a1-aee089039346.md) · *equities*
+- [The Rita’s duo stage a southern-style cook out in Soho](cb641574-4db1-457f-8b36-d3aa3bcb36f8.md) · *ft*
 - [Restaurateur Aditi Dugar reimagines Indian classics for a gorgeous garden party](3220a654-5971-4162-83bc-5f8daccb1a83.md) · *ft*
 - [The UK’s new electoral map in charts](4f2b5f11-3672-4042-ab87-6b6855113cce.md) · *ft*
 - [Europe’s airlines need Lufthansa-Ita to beget more deals](61edf4cf-1de1-4312-956c-b865e7c3fbfa.md) · *lex*
+- [Proxy season results show support for ESG efforts continues to ebb](1089ff59-47b9-41a2-83b1-98a205587b23.md) · *markets*
+- [Botched coup attempt in Bolivia highlights deepening political dysfunction](9914da71-55f0-4bf9-b702-1e4d9bb489a6.md) · *ft*
+- [Eden Revisited novelist Umberto Pasti talks taste](9e8ab17a-3e61-45d9-b5b0-70d5933a3059.md) · *ft*
 - [FTAV’s Friday chart quiz](2315a09a-747f-4f83-a57a-c9101501da37.md) · *alphaville*
+- [Inside the mind of a Nimby](8ca34d7e-e536-4323-af21-bf277c54ffef.md) · *ft*
+- [Artist Michael Craig-Martin: ‘My big moment is now’](339e19b2-1839-44c2-8767-bf2a5c455184.md) · *ft*
 - [Ex-directors allege fraud at Tether-backed crypto group Northern Data](18cf9179-b7e1-49cd-badf-da7848147244.md) · *alphaville*
 - [Gulf oil producers go global in pursuit of natural gas](d3b856bc-6c5e-4ce2-99f5-7bb4b7837396.md) · *lex*
+- [Traders look to crypto Trump trade to lift flagging bitcoin price](5ee798a2-bd4f-488b-87b5-35730dec5275.md) · *markets*
+- [Glacial labour market cooling gives Fed no urgency to ease](fb2c2af7-67b5-459e-8cac-21666e4d59fa.md) · *ft*
 - [Britain is now a beacon of stability — in five charts](be183823-736f-4fac-830d-01075cfb1c85.md) · *alphaville*
+- [Starmer’s next challenge? Bending Whitehall to his will](8a6854df-36c9-4da2-b4f9-8c2c612d8199.md) · *ft*
+- [New podcast series: China’s race to tech supremacy](535b3bd4-349d-45d2-8673-eeceefe3bb51.md) · *technology*
 - [Investors welcome more ‘boring’ UK after landslide win](8a1e3092-dd58-40d4-ae01-a574edd9fcc0.md) · *equities*
+- [How Starmer can succeed](b1cc26e5-e78d-486f-b458-a68039f86652.md) · *ft*
+- [Joe Biden rejects calls to quit presidential race as clamour grows for his exit](fdab4c38-b9c9-4ca5-ba19-a8566e8714b8.md) · *ft*
+- [Amid the Trump-Biden chaos, Americans should not forget their history](1d12e8bd-7bbc-4bac-92a6-f36037093563.md) · *ft*
+- [Who will replace Sunak as Tory leader?](d3521929-7187-46d2-8390-92982f341f28.md) · *ft*
+- [Reeves faces daunting fiscal choices at helm of ‘pro-growth’ Treasury](dcb882a9-2a28-40ae-bb6c-8593b6dfab47.md) · *ft*
+- [Letter: Where neither men nor women do domestic chores](d70016b3-6b60-4fc2-a9ba-564900d96486.md) · *ft*
 - [Letter: By that count, Niger would be world’s richest country](54e095b2-adac-4f97-9cfe-77d50c06996c.md) · *ft*
+- [Letter: A pram in the hall is no longer the enemy of the female artist](c4880ebd-fd8f-4eb9-b7be-dd6746514a00.md) · *ft*

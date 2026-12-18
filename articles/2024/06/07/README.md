@@ -1,6 +1,6 @@
 # 2024-06-07
 
-129 articles · [June 2024](../README.md)
+137 articles · [June 2024](../README.md)
 
 - [The Indian ‘kingmakers’ set to prop up Narendra Modi](b57cbb44-b769-4c2c-a2d9-383fbc819c82.md) · *ft*
 - [Letter: How Tory TV debate mud­sling­ing left its mark](f74d2b06-8ab4-4806-98aa-3e32a0d04a2b.md) · *ft*
@@ -21,6 +21,7 @@
 - [Kaytranada’s Timeless album review — meticulous but middling](4f1dbb72-a998-473a-a1a7-38c1677da224.md) · *ft*
 - [The failed startup, the Candy brother and the £100mn lawsuit](9482c792-619a-4fb2-a757-d38f332736e9.md) · *technology*
 - [The hunt for truly alternative investments — from alligators to concrete](a00d8c81-69db-453c-9eca-82ae5a23cc07.md) · *markets*
+- [Are investment trusts the new Japanese equities?](ccfc988b-8b2c-423c-95f7-6e60f971d8f2.md) · *markets*
 - [South Africa opposition group claims Russia is funding Jacob Zuma’s party](4b88d21b-a882-43ef-846d-fc13870faee9.md) · *ft*
 - [How to wear denim for work](d914ea3a-84ce-46c9-b7eb-8dd1d86a736d.md) · *ft*
 - [Silicon Valley in uproar over Californian AI safety bill](eee08381-962f-4bdf-b000-eeff42234ee0.md) · *technology*
@@ -63,6 +64,8 @@
 - [BBC 7-party election debate: As it happened](c9bd5601-bfdd-4b98-9e92-bcb4ce0192e4.md) · *ft*
 - [BBC 7-party election debate: As it happened](cf5a11fb-a935-451c-90fc-21d1a9efa7ea.md) · *ft*
 - [BBC 7-party election debate: As it happened](d1b2a231-0465-4f8e-bc3f-3e1312e5f434.md) · *ft*
+- [BBC 7-party election debate: As it happened](d7e39f51-9cee-4377-9e63-26733682337f.md) · *ft*
+- [BBC 7-party election debate: As it happened](e5084ba6-68d2-4edd-9252-7552be0bafb7.md) · *ft*
 - [BBC 7-party election debate: As it happened](e58a7c81-a65b-443d-9bb3-20681eb9b83c.md) · *ft*
 - [BBC 7-party election debate: As it happened](e9ca1369-12b7-433a-a4bb-7550c6a6cb21.md) · *ft*
 - [BBC 7-party election debate: As it happened](ee511069-a056-46e0-ae33-e781f3f73c89.md) · *ft*
@@ -78,6 +81,7 @@
 - [New York chef and TV host Sophia Roe talks taste](cb1d184d-70e1-4ab7-a754-938e59a031a0.md) · *ft*
 - [Totally Toteme: the Swedish house redefining Scandi style](9a149c45-e3bf-4e69-8044-c5a0b7d8f36e.md) · *ft*
 - [Saudi Aramco prices stock offer at low end of range in $11.2bn sale](7d8ee744-0eeb-46fa-b7b1-82a132c9bd74.md) · *equities*
+- [The still lives and distant voices of old family photographs](f8ad041d-a697-4708-bffb-eb31cfbdea97.md) · *ft*
 - [Employers seek to ease pressure of fertility treatment for staff](84141b05-f787-486f-bbcc-e58e9b66fadd.md) · *ft*
 - [How the Bloomsbury Group broke convention in art, love — and gardens](c1253550-9f80-4bcb-80a4-47a4344d4f13.md) · *ft*
 - [Hope of a commodities boom rests in inflation, not China](51297543-c0c3-48c9-89b7-c9f827c14610.md) · *lex*
@@ -85,6 +89,7 @@
 - [Shock Values — how inflation shaped American democracy](803809f4-775e-4524-986f-f32eb2bb73e9.md) · *ft*
 - [Real-world prices catch up with Chelsea’s houseboat community](0f61258d-dc85-4729-8c57-d5f0cd25e0de.md) · *ft*
 - [You can’t call a company Scorpio Bastardo](0d32f45c-93c3-4841-9f82-75f76981a1b3.md) · *alphaville*
+- [Imperial leads the triumph of technology universities](05c9d910-1f74-4d0a-884f-246bed831068.md) · *technology*
 - [European Central Bank policymakers warn against ‘autopilot’ approach to more rate cuts](8f3dc687-ba67-454a-857c-35e446702c72.md) · *ft*
 - [Hollywood super-agent Bryan Lourd: ‘The entertainment business has thrived on disruption’](d75f098c-aee1-40b1-8a48-09bf8943f8bb.md) · *ft*
 - [Boss of Irish drinks group C&C steps down following accounting errors](016fec54-bc18-445e-8056-499f0bacfeae.md) · *ft*
@@ -101,6 +106,7 @@
 - [Former BP boss calls for end to new North Sea drilling licences](f5f2d5be-f522-4215-9d94-6c666c514b8a.md) · *markets*
 - [Italy’s Meloni government sparks outrage with stamp of fascist figure](5b3e0e2b-eff9-45d3-a654-d93d3d958761.md) · *ft*
 - [Traders place record bets ahead of UK election on carbon credits price jump](bdbd165c-c830-43a6-89c1-3ce2bec08b51.md) · *ft*
+- [South African opposition parties cool on Cyril Ramaphosa’s unity government plan](6f0faf01-3274-489c-ab01-56a75202e8e2.md) · *ft*
 - [LVMH sets up finance chief succession amid wider reshuffle](fa6ccbf7-527f-4c56-918f-92dded502467.md) · *ft*
 - [FTAV’s Friday chart quiz](a84966fe-793c-4df0-940f-cb478082a3a2.md) · *alphaville*
 - [Tories struggle to secure backing of big business as campaign falters](456d4731-8093-4572-bfba-0b4626c1e468.md) · *ft*
@@ -108,6 +114,7 @@
 - [A new era of personalised cancer treatments](db18b12c-7767-43d4-9ac0-5e00b2401697.md) · *ft-view*
 - [We deserve better than this dismal political debate](7eb0263c-39e1-445b-95b5-239fdcbb2414.md) · *ft*
 - [Jensen Huang, Nvidia’s ‘Napoleon’ sees the chip company soar](78dade18-1f0b-4495-ae52-5bf2a23f3fb3.md) · *technology*
+- [Stockpickers: LondonMetric merger is in honeymoon phase](072ba0cd-0810-4e7d-9aa8-fa562a306ab2.md) · *ft*
 - [Directors’ Deals: IWG founder’s sale triggers share slide](8204d32d-d2e6-479d-b153-6658c75ef0e3.md) · *ft*
 - [Hot jobs report suggests US rates could stay higher for longer](1b260bf0-dd4f-4ff2-878e-9ad779232b5f.md) · *ft*
 - [Mike Lynch acquittal turns spotlight on UK-US extradition deal](e82ce830-9b05-404d-b14a-d5138c341880.md) · *ft*
@@ -116,6 +123,7 @@
 - [The humbling of Narendra Modi](a66ffbd9-da95-4828-8baf-057b47357212.md) · *ft*
 - [How Mike Lynch walked free after his decade-long US legal saga](9d92a434-4096-4c59-8874-cc37bcc563f5.md) · *technology*
 - [Key union withholds support for Labour’s election manifesto](8fe9e752-383d-4480-8174-a055c772e7c0.md) · *ft*
+- [Transcript: Tory morale plunges](1f045b71-b8ef-477c-92bd-546e6e593bff.md) · *ft*
 - [Nvidia juggernaut upends markets](5976a7be-c78f-4b5a-bc97-6f61e280e75b.md) · *markets* (equities)
 - [Mexico’s peso hit by election fallout as left-wing party cements its power](fae7eca4-79e1-4c89-92f3-2e56de3188d9.md) · *ft*
 - [Lead fund manager in Allianz fraud case pleads guilty](5db296c3-b5bf-47f1-8521-047dc17432d2.md) · *markets*
