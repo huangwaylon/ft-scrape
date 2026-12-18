@@ -1,17 +1,22 @@
 # 2024-09-04
 
-155 articles · [September 2024](../README.md)
+171 articles · [September 2024](../README.md)
 
 - [Letter: Why Swiss citizens face a potential double whammy](843d1a3e-7646-4f73-b5c3-c4eea57b7179.md) · *ft*
 - [Letter: All Singaporeans benefit from the nation’s progress](d349baf3-c48f-4486-ba66-f4d347e08400.md) · *ft*
+- [Letter: Elephant in the room in the fair taxation debate](b0c761ce-d9de-408b-b6ad-61b4d6d30546.md) · *ft*
 - [Letter: A night in a brothel was not what we had in mind](bd988459-1296-4be7-b51b-31e12e88bb22.md) · *ft*
 - [Letter: What’s missing in M&S’s Oxford Street proposal](12c1e1ff-28b5-4e29-b81a-ca40b320c18a.md) · *ft*
+- [Letter: Africa’s squandering of its oil wealth, the charge sheet](dfede187-c82d-4ab6-8b33-ee174716e2fd.md) · *ft*
+- [Letter: Let’s follow the US example and provide gig workers a pay floor](20c11108-7831-4654-860e-189341659b62.md) · *ft*
 - [Oasis fans angry over ticket price hikes](d11f375b-5f14-4b03-9c32-8674ba287220.md) · *ft*
 - [Taliban’s closer ties with UAE signal global divide over Afghan regime](b57c4a20-53fc-4978-ad76-4b7c219b3ffb.md) · *ft*
 - [Labour ‘locked in’ to rebalancing transport investment around UK, Nandy says](eab88ac4-1c1a-4dfd-ab33-87fcc6785204.md) · *ft*
+- [North Sea oil producer warns windfall tax rise will hit investment at wrong time](eeab8d6c-3cf8-42cc-ba18-2c04aa5d2021.md) · *markets*
 - [Non-doms in London ask: ‘Should I stay or should I go?’](17b4f62b-4c99-4da5-a16e-2333be67ff58.md) · *ft*
 - [The luxury sports car gets an electric makeover](b55cae8f-9fb0-4190-a032-b17e407ccc04.md) · *ft*
 - [Business schools target a fair start for women in start-ups](a6aa1f7c-8cfe-45f5-851d-0e19059ba848.md) · *technology*
+- [Nippon Steel pledges US Steel would be run by Americans](9644bf0b-a084-49a0-a33c-c7a4a67ba39a.md) · *markets*
 - [Transcript: The glitch in China’s AI plans](999f079c-5c4c-433e-8c59-424ff7d6d598.md) · *ft*
 - [Index rejects find favour with stock market bargain hunters](d2fe84f9-6121-47e0-91e2-4cc0790ce559.md) · *markets* (equities, lex)
 - [Higher UK taxes will deter risk-takers, warn tech groups](2552baa8-11b3-48ff-a410-edbf7fe8cb50.md) · *ft*
@@ -20,7 +25,9 @@
 - [Business sounds alarm over Mexico’s constitutional shake-up](b620dfbf-759b-4513-8f36-751844e16626.md) · *ft*
 - [Salt of the Earth — ‘an impassioned call to protect the world’s precious salt marshes’](b9cde042-ec32-4a84-b211-422981fb4139.md) · *ft*
 - [Sony chief bets on original content as part of ‘creation shift’](307f7a2e-a755-4f6e-badc-9bc119f185df.md) · *technology*
+- [Russia built covert trade channel with India, leaks reveal](101afcd6-8e6f-4b5f-89b0-98f48cd5d119.md) · *technology*
 - [Goldman Sachs slashes copper forecast as miners’ profit outlook dims](68b7dc87-754f-4ecb-969a-9ee19b184ffb.md) · *markets*
+- [Am I better off as a landlord or as an Airbnb host?](0656fdef-dec5-4460-9922-43f91e2e2670.md) · *ft*
 - [UK’s venture capitalists brace for tax rises](fbffbaf4-24de-4cb0-93b2-3be671810ae8.md) · *ft*
 - [Britain’s reliance on coal-fired power set to end after 140 years](5164185d-b0d6-40d1-99b4-59f8039111c2.md) · *ft*
 - [The Fed needs to avoid becoming passive aggressive](83311384-b48c-4936-b7a2-584ead821855.md) · *ft*
@@ -49,8 +56,10 @@
 - [Global stocks slide as fears mount over US growth](0a0bcaaa-0f93-4243-b310-a2b56eec6efa.md) · *equities*
 - [Starwood and Segro agree deals as commercial property heats up](c7403ef6-e92d-4a84-ad4b-be91b7d1e6b7.md) · *ft*
 - [Workers lose ground in the global recovery](61d8cc21-6075-49d4-b0f4-89738e96724b.md) · *technology*
+- [Cladding issues will take up to 5 years to fix, says Barratt](b8a3e194-c8ea-49e2-9568-f8a750367363.md) · *ft*
 - [‘Decades of failure’ by UK government led to Grenfell fire, report finds](18b217c4-db74-4b1a-a11e-62889dee8eca.md) · *ft*
 - [Recipe: The seventies called, and stuffed tomatoes are back](f2b2d024-4315-4cc8-9a10-1a245342f310.md) · *ft*
+- [The hard-left Russophiles playing kingmakers in Germany](a4550824-443d-4d37-b923-5e9e24f31717.md) · *ft*
 - [The best new beauty launches for autumn 2024](79ba91be-039d-43c6-bb8a-d5654dff1b8e.md) · *ft*
 - [Roll with it: Ticketmaster’s dynamic pricing is here to stay](ecff7cf9-c6f2-4fb5-a385-087aec08d2c5.md) · *lex*
 - [Chapel Down profits plunge as chief announces departure](a9eb20c5-07dd-4d5a-adaf-2d2e1e4bc84a.md) · *ft*
@@ -74,6 +83,7 @@
 - [‘British Isa’ plan scrapped by government](64cd3caf-c36a-4e51-8e19-d430f3324d77.md) · *ft*
 - [‘Incompetence, dishonesty and greed’: Key findings of Grenfell report](2ac45a44-661d-4e3b-829f-c91a4957066e.md) · *ft*
 - [Priti Patel knocked out of Tory leadership contest as Robert Jenrick tops first poll](1152bdff-1446-41ac-95ba-6b58b707a1cb.md) · *ft*
+- [The Irish schools experiment: a year for students to find themselves](178bf3bb-cd72-4322-bdde-0f0674af2998.md) · *ft*
 - [AI breakthrough raises hopes for better cancer diagnosis](0a8f2c61-77f4-43ce-87d2-a7b421bbda85.md) · *technology*
 - [Disney’s latest pay TV bust-up comes at desperate moment](6fd55639-0228-45b0-8882-5ba5fa599f65.md) · *lex*
 - [EU still not ‘fully prepared’ for next health crisis, warns audit body](ca61f33c-8bf8-40d3-90e4-d417b04e224d.md) · *ft*
@@ -82,9 +92,11 @@
 - [OpenAI co-founder Ilya Sutskever’s ‘safe’ AI start-up raises $1bn](2988c7a3-0e70-4c5d-a3f3-665c2d0c37d3.md) · *technology*
 - [US job openings fall to lowest level since 2021](34a62dca-a886-4589-9dd3-11e8a640feb0.md) · *ft*
 - [Drop in job vacancies shows rapid cooling of US labour market](bce471f8-30e5-470a-b2a4-d3a49eb5ef9a.md) · *ft*
+- [Canada cuts rates again ahead of the Fed](7eeec032-b2c0-4d3c-b7fc-ab835fd5c3aa.md) · *ft*
 - [The Bank of England could cut rates much faster than expected](f7904718-7ef4-415c-a6fc-3686441de3ce.md) · *alphaville*
 - [Ayom: SaLiVa album review — rich songs about spirituality, freedom and courage](5d7ac6df-442b-41e4-8b73-52d447176ccd.md) · *ft*
 - [Mao Fujita: 72 Preludes album review — ambitious project pays off](f08e883a-f7aa-480b-8d6b-e8d85d903860.md) · *ft*
+- [The one piece of clothing I can’t live without...](d532cac3-e803-4b4a-a68a-06ee4aff978e.md) · *ft*
 - [Why you should journal about your work life](c8ef6d82-1118-47d5-a472-d133eafff284.md) · *ft*
 - [Pack a hat, get into position . . . and go! How to make the most of the FTWeekend Festival](5e9c4379-1ef1-494a-b2b1-1a511f50c70f.md) · *ft*
 - [Stories you need to read, chosen by the stars you need to see](affedaae-c965-467a-81e6-c87349e03b00.md) · *ft*
@@ -93,14 +105,17 @@
 - [The Zelensky Story, BBC review — from actor to Ukraine’s war-tested leader](42f9f1ac-1d9c-45db-96cc-42e75c309979.md) · *ft*
 - [Slow Horses season 4 review — Hugo Weaving joins Apple’s slick spy series as a cult leader](940946df-af60-4bf2-bb4a-214388a25b59.md) · *ft*
 - [Oasis blames promoters for ticket fiasco after announcing new dates](e7bfda5d-df36-4bcd-bff1-dd7602960588.md) · *ft*
+- [Reeves plans to ‘fiddle’ fiscal rules to boost borrowing, claim Tories](c243d7c1-1e62-40cd-8e00-317bf5ae786a.md) · *ft*
 - [David Cameron decided not to suspend arms exports to Israel despite advice on humanitarian breaches](45589e78-cccb-4947-a64b-bb2f15d479c6.md) · *ft*
 - [Joe Biden set to block Nippon Steel’s takeover of US Steel](b8427273-7ee7-48de-af1e-3a972e5a0fcf.md) · *ft*
 - [The victims of Grenfell still need justice](eab4e3ad-cb63-4516-bae7-9053900617b5.md) · *ft-view*
+- [Joker: Folie à Deux film review — killer clown turns crooner in sedated sequel](6bb2ca97-720d-4455-8009-264194a6eb27.md) · *ft*
 - [Will Oasis backlash force a reckoning for the ticket industry?](236165fd-7904-465b-bffc-14480188584f.md) · *ft*
 - [Canada’s government under threat as Trudeau parliamentary partner exits](33114c07-2b7f-4946-bf59-d64f5f943a01.md) · *ft*
 - [US seizes websites allegedly used by Russia to spread election disinformation](b9437993-75c2-45f9-95a4-0dc24dd0750a.md) · *technology*
 - [Insurance groups urge state support for ‘uninsurable’ cyber risks](c2769c6d-8bec-4167-af5c-53c6cf139851.md) · *technology*
 - [Kamala Harris proposes 28% top capital gains tax rate in softening of Joe Biden’s plan](aa2d4f90-7213-4423-8844-c1cde42e5fce.md) · *ft*
+- [Water executives to face jail if they obstruct UK investigations](49ad59b4-ffdb-406a-ab18-f1ac3e7133c6.md) · *ft*
 - [FirstFT: Joe Biden set to block Nippon Steel takeover](da8ef3c4-64ca-4f93-b80e-1b9c196af6c4.md) · *ft*
 - [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](0191ff75-939b-4a90-b1c2-996f16ac607d.md) · *ft*
 - [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](04c69738-3404-4c83-b158-003f219ee41e.md) · *ft*
@@ -112,6 +127,7 @@
 - [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](318bf2f8-875f-4bee-aeb7-3f8f2a077273.md) · *ft*
 - [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](3723f9b2-16f1-4182-a0a6-e897abdf65b0.md) · *ft*
 - [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](37a823a7-5d36-414c-a018-a1f52798f34f.md) · *ft*
+- [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](3a6d22ad-e65a-4e97-b430-9d09832e4a80.md) · *ft*
 - [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](3c6cc44e-35ad-4488-9912-ab794d161912.md) · *ft*
 - [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](3d54b55a-bc02-4b43-84f7-6fb61494e8d6.md) · *ft*
 - [News updates from September 5: Michel Barnier named French PM; Trump taps Musk to help on economics](474f1c06-8d81-499d-bd6b-5b99cf2ee1b8.md) · *ft*

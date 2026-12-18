@@ -1,17 +1,21 @@
 # 2024-09-13
 
-133 articles · [September 2024](../README.md)
+152 articles · [September 2024](../README.md)
 
 - [Letter: Regulator puts us at risk of weaker scam protections](ba8c09f3-dfb9-4f4c-b452-8f69709aa47a.md) · *ft*
 - [Letter: Brussels ‘pearl clutchers’ must back Draghi report](96c24150-2ca4-45a5-893c-b30faa6669e3.md) · *ft*
 - [Letter: China’s low-carbon steel ambitions have way to go](1a2491dc-0b7b-4488-a1ed-fc9dc4c922d8.md) · *ft*
+- [Letter: Groundbreaking AI treaty is a welcome development](e14d2519-4dd3-40c6-917b-3ec42ae846f8.md) · *ft*
 - [Letter: Polymath puzzle’s charm](3e0f3496-8cad-485d-8304-847e7714e05f.md) · *ft*
+- [Letter: Let’s draw correct lessons about role of nuclear arms](cdbfc5be-b8d2-4fa3-a6ba-7f0780165cca.md) · *ft*
 - [Letter: How US can be the world’s premier investment destination](b6448cc9-6d2a-4e8c-bd47-c87621bd6d9f.md) · *ft*
 - [Swiss prosecutors freeze $310mn as part of Adani investigation](85a68905-826a-4f9d-b020-bcb202ef6842.md) · *markets*
 - [Rise of the Indian tourist: travel industry pivots to next big market](8cfcaf31-e5d6-48a3-897e-c7e1b220d60d.md) · *ft*
 - [Culture chat: the Oasis reunion explained](d38fe555-354f-49b9-b11c-b0822828b500.md) · *ft*
 - [Abu Dhabi bids for Germany’s industrial jewel](77f57f5a-a1bc-43e9-91ab-53f79f77e5b3.md) · *ft*
+- [Law firms forge new career paths in bid to tackle social mobility](c196e413-4101-4133-afb5-87dcc10781bc.md) · *ft*
 - [AI moves along ‘hype cycle’ to make its mark on legal profession](8dbeecee-c242-4b22-987b-96b492f27d1e.md) · *technology*
+- [Technology takes class-action lawsuits out of the slow lane](8a3fcad2-f70f-4764-8669-acaa4164eee8.md) · *technology*
 - [Jonas Kaufmann duets with star sopranos on new album dedicated to Puccini](958d2fd0-a537-4baa-bbe3-9225a58e60fd.md) · *ft*
 - [In-house legal teams start to see AI gains](285f1c78-6deb-47ac-b5d3-1b59b78e15c1.md) · *technology*
 - [How Gabon’s debt-for-nature swap survived a palace coup](89e75a94-297d-47f1-b97e-5ab7750cce4b.md) · *markets*
@@ -24,7 +28,9 @@
 - [Dressed to the Hilton – why Nicky Hilton Rothschild is designing party frocks](f1ccf822-8c3d-4d5c-afe9-909545d746db.md) · *ft*
 - [Virgin Media O2 to sell stake in mobile towers business](8c9e6400-3042-4387-b7b6-3be2408c88b9.md) · *ft*
 - [Stockpickers: Gamma could be one of many to exit Aim amid rules threat](c2e5cff5-497f-4520-9963-2324bf3f2ade.md) · *equities*
+- [Why is Rachel Reeves considering changes to the UK’s government debt target?](adeb7eb6-2f40-4cf1-b5ff-020129b19304.md) · *markets*
 - [Law firms face disruption from more directions](6cc103ec-b6ed-4145-84f9-cae0c9682098.md) · *technology*
+- [Why are caps now attached to bottles? Blame the EU](e43c7099-6f8e-4196-8a14-ab11a2ed2695.md) · *ft*
 - [In-house lawyers: best examples in legal work](bb811827-2b32-4488-bdae-9e9829de8c9b.md) · *technology*
 - [Oaktree extends an olive branch](3501cc86-dab2-4f78-83b9-bf00cdb3fec3.md) · *ft*
 - [Climate lawsuits harness human rights to press for more action](4c0d5b7f-9f55-4b8a-894b-7ea4c5e6f6b3.md) · *ft*
@@ -34,6 +40,7 @@
 - [Rolls-Royce is on a smoother flight path at last](b8d58df4-596b-4554-8202-925f073161b9.md) · *ft*
 - [How SEC mobile phones can signal an imminent stock price drop](d4f725ee-9923-4e37-bbfc-b040f519476c.md) · *equities*
 - [What the struggles of dollar stores reveal about low-income America](4fd6ae31-520e-4e2b-ae06-4f45218c4fdf.md) · *ft*
+- [Janus Henderson to follow BlackRock and Fidelity into tokenisation](648f2249-5783-4e98-8412-4056f56ad1b0.md) · *markets*
 - [Oil-rich nations ‘pushback’ against fossil fuel phaseout](c1e13d08-9917-44d3-bd63-5916a320e451.md) · *markets*
 - [Abu Dhabi bids for Germany’s industrial jewel](dcf27baa-7b4f-4e57-92ba-54467dba96bc.md) · *ft*
 - [Business of law: best examples in legal work](7a478e58-6c96-45fd-a23f-18075be3f8ea.md) · *ft*
@@ -44,6 +51,7 @@
 - [Van Gogh: Poets and Lovers, National Gallery review — burning visions from beyond reality](6e8b3efc-6e2e-41ac-9648-ab90c86e58bd.md) · *ft*
 - [Lawyers turn to AI to expand pro bono work](6d9a68a9-94db-44b8-9906-b08a461a7c12.md) · *technology*
 - [High pressure, long days, crushing workloads: why is investment banking like this?](b1161581-e623-4d06-92fa-49106fd6c1b8.md) · *alphaville*
+- [Why fiction is no longer interested in financial complexity](df67fb68-5c12-4560-b54c-d59d1b7645be.md) · *ft*
 - [Practice of law: best examples in legal work](20c965ed-3072-4447-8004-915db1713b18.md) · *ft*
 - [How do you fix Schroders?](709913d7-80a1-421d-9e21-e519507914ba.md) · *markets*
 - [Adrian Cheng: Hong Kong’s third-generation property scion under pressure](ec0b9ff7-330b-45ed-8cc4-5ac8c2e87877.md) · *ft*
@@ -62,11 +70,15 @@
 - [North Korea releases first-ever photos of uranium enrichment plant](68f726ab-1fdb-4071-98e4-9485d09cea68.md) · *ft*
 - [Elon Musk blasts Australia as ‘fascists’ over social media disinformation law](99bd4d2d-e902-420f-8789-de69164aa424.md) · *technology*
 - [UK regulator demands changes to £16.5bn Vodafone-Three merger](32f835ac-05ab-48d1-8f56-11abf1e51122.md) · *ft*
+- [Transcript: Culture chat — The Oasis reunion explained](82aa7341-6197-4e01-be53-15f3735e5887.md) · *ft*
 - [Pink Floyd in talks with Sony over music rights sale](fa50be3f-45a1-4943-8c01-f9d4092da1e6.md) · *technology*
 - [Russia expels 6 UK diplomats over spying allegations](828a5a74-eff6-4faa-a810-6b240c9d8981.md) · *ft*
+- [PwC banned for 6 months in China for ‘concealing fraud’ at Evergrande](f4e0a831-d738-4bb1-98f8-6cff6a27a1ed.md) · *ft*
 - [Grace Coddington’s guide to the Hamptons](9c068ad6-0ecb-401b-b5a3-4378a9735fd0.md) · *ft*
+- [New York style legend Anna Sui talks taste](2fa2646a-bb09-4bfc-a2fe-b1f5008a8b64.md) · *ft*
 - [Stephen Jones – the world’s most radical hatter](6b169380-f175-43f3-a993-fc4cdf8ab224.md) · *ft*
 - [Starmer has convinced people of the dire challenge but he must respond with action](c66b310e-3a80-4e1e-9ee3-b22f1d59d3d7.md) · *ft*
+- [DSV buys Deutsche Bahn logistics business in €14.3bn deal](8ae5ab0d-5a28-479d-9ca2-177b10d0eb44.md) · *ft*
 - [China to raise retirement age for first time since 1978](56d8151e-8373-469a-bea7-11c00eb3ed16.md) · *ft*
 - [Higher bank taxes would be an economic own goal](b5d80c0d-7efc-42be-900c-893e4950fb0c.md) · *lex*
 - [Pravin Gordhan dies after life fighting apartheid and corruption](5b19bac5-bdeb-4199-aca3-34b5357f949b.md) · *ft*
@@ -94,15 +106,19 @@
 - [The Bank of London readied wind-down plans](30940b51-35e8-4ba5-918d-8e1580f55504.md) · *markets*
 - [FT Weekend Magazine Crossword Number 708](b9a67566-a3c4-46a7-8eac-6375be5734b8.md) · *ft*
 - [Is the surge in US auto loan defaults to 15-year highs a reason to panic?](c3dd7d47-eabb-4b5d-b5ae-b3831deb5ef5.md) · *alphaville*
+- [Investors raise bets on bumper half-point Fed rate cut](a6e5cafe-01fa-4291-a7ba-f2b132ef6879.md) · *markets*
 - [Ford to restart India car production 3 years after quitting](f40ceff8-36c3-4f99-9d54-00c57a31245c.md) · *ft*
 - [Harris vs Trump: who will win the 2024 presidential election?](fb75eab5-e230-43c3-9082-25e888faa83f.md) · *ft*
 - [It’s still the economy, stupid, for Kamala Harris](5e52fb76-14d1-4bff-a524-fae1e5976dd3.md) · *ft*
 - [A radical simplification of the NHS is now upon us](001a07e4-0a14-42b4-9a4a-7d030b152ed0.md) · *ft*
 - [Reader callout: Have you taken out insurance you regret?](05cbe79a-6335-470e-8dc2-9ea7f302a1d2.md) · *ft*
+- [The rise of frozen democracies is bad news](0ae689a8-cce1-42b3-9ff7-a0ae0bbb5dc4.md) · *ft*
 - [The Hague will become first city to ban fossil fuel ads by law](2ddd3771-aee4-4d75-9458-848057084de2.md) · *markets*
 - [FTAV’s Friday charts quiz](c03672f9-57f7-47d2-9c64-652efee3da34.md) · *alphaville*
 - [AI will help Sony expand Japanese anime’s growing fan base](763ed378-ed24-49cd-ac5c-f2b8bde883ca.md) · *lex*
+- [Europe Innovative Lawyers Awards 2024: the winners](564487a3-bad6-47aa-a432-96db7b060c3d.md) · *ft*
 - [Abu Dhabi’s Mubadala takes stake in Revolut](c718dcac-f3d4-4507-b4af-4cebfcfc0a05.md) · *markets* (technology)
+- [OpenAI acknowledges new models increase risk of misuse to create bioweapons](37ba7236-2a64-4807-b1e1-7e21ee7d0914.md) · *technology*
 - [Why Kyiv wants to use Storm Shadow missiles in Russia](8ff358d5-8ed5-4b22-b45a-ab6117eaee03.md) · *ft*
 - [Germany should listen to Draghi](ac71e27d-d70b-48c2-8a04-21576bfac372.md) · *ft*
 - [US targets trade loophole used by ecommerce groups Temu and Shein](2f07510b-d2c6-4bae-bae3-aa5dfa8bd796.md) · *ft*
@@ -118,6 +134,7 @@
 - [Donald Trump re-election bid being derailed by far-right influencers, allies fear](4da6a546-6d4b-472f-87d8-0ba9c353f68e.md) · *ft*
 - [Biden indicates shift in Ukraine’s deployment of Storm Shadow missiles](ec9d0b96-ee8d-4327-8779-0cd41d939452.md) · *technology*
 - [Titanic shipbuilder Harland & Wolff probes £25mn ‘misapplication’ of funds](86b45dbc-1936-40f3-8e0d-8b14a54f0309.md) · *ft*
+- [Boeing faces cash crunch as machinists’ strike weighs on production](1c22b9b7-7b80-4597-846c-125dbc9fc3ae.md) · *ft*
 - [Why the battle for the post-debate narrative matters so much](330e2f67-111f-41f2-89d2-0f04639e4cd4.md) · *ft*
 - [Soaring coffee prices have Italians ‘afraid and panicking’](ccd7ef60-cef2-4b03-b4a4-63fa328546fd.md) · *markets*
 - [Trump Media shares jump as ex-president says he will keep his stake](10f421dc-76c5-40a4-bc63-4e1df3af6781.md) · *equities*
@@ -130,8 +147,10 @@
 - [Letter: Wasteful methods can’t be brushed under the carpet](b59e1c41-e6f3-41cf-9331-d7fc1ef07b16.md) · *ft*
 - [Letter: Direction of travel](6ed977be-828a-4de4-82fc-2942ffe0b9f1.md) · *ft*
 - [Letter: Elite economics schools are a cosy echo chamber](05c5163a-c87f-4573-9b6c-8f3d2507a5e6.md) · *ft*
+- [Letter: Cricket: a metaphor for life for those who play it](3fd62a84-8ac0-431a-8c75-6789792e6484.md) · *ft*
 - [Letter: Tate gallery membership and that Serota-Sewell spat](82239361-2e53-4877-b420-728b62f9a6bc.md) · *ft*
 - [Letter: Make employers take on the aged — and not just as drivers!](6749cfe4-91ab-43ab-8854-34646f4781f8.md) · *ft*
 - [Sam Bankman-Fried targets Sullivan & Cromwell in appeal against conviction](89e3d859-3a27-4d76-8b54-1e872b615f5f.md) · *markets*
 - [London scraps funding for Euro 2028 stadium upgrade in Northern Ireland](7a8dd869-b6e1-4f1c-bb8c-9ac0b07a4532.md) · *ft*
 - [FT Crossword: Polymath number 1,300](a22e5009-1602-4006-ae06-be2d39cd8de6.md) · *ft*
+- [FT Crossword: Number 17,842](6e9c129a-4dc9-4700-b325-4c1f84499d0f.md) · *ft*

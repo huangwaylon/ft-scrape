@@ -1,134 +1,232 @@
 # 2024-11-06
 
-141 articles · [November 2024](../README.md)
+241 articles · [November 2024](../README.md)
 
+- [FT Crossword: Number 17,887](e983e2e3-70bc-490e-ad9b-dd454a97eb80.md) · *ft*
+- [Letter: Going to hell in a bucket?](b355dcf7-950d-4098-81a1-babc12414e70.md) · *ft*
+- [Letter: PM won’t be forgiven if NHS promises aren’t kept](aad46e66-5a91-44c7-9f9d-d95d9e55086b.md) · *ft*
 - [Letter: UK power ambitions must move beyond the rhetoric](056bfec9-e996-418b-ae8a-d27a00ac55f3.md) · *ft*
+- [Letter: Resolve savings problem and growth will follow](ac6dabc9-641b-4ec4-aab5-ea4e42550e48.md) · *martin-wolf*
+- [UK government pledges better treatment of people with autism and learning disabilities](c250718c-70de-438f-82fe-815fda5a7802.md) · *ft*
 - [Eurostar £39 ticket adverts banned by UK watchdog for second time](24f0e04e-699b-40e7-94d2-e0921f8fcb71.md) · *ft*
+- [UK government launches new AI safety platform for businesses](8a54932d-d9a9-4a69-969d-89d8b2de149f.md) · *technology*
+- [Letter: Reaction Engines’ demise has echoes of past failures](20cfdf1b-8881-4c0e-9886-3a9bcd19a77d.md) · *ft*
 - [Letter: Crowdsourcing won’t help if defence strategy is flawed](056bf5a3-a630-4940-9a3e-29b84acc35f0.md) · *ft*
+- [Letter: The global south’s wish list for an increasingly self-help world](06f12459-27a6-4fb1-a799-819e22d460ef.md) · *ft*
 - [Transcript: How to be a kind manager — without being a pushover](de99373c-954c-46c3-ac25-78c2a2b3165a.md) · *ft*
 - [The Donald Trump-Kamala Harris White House race in pictures](46de2ef1-e496-49a3-aa55-b1713d060b3c.md) · *ft*
+- [Republicans take control of US Senate after flipping three seats](4ef766c8-e9b1-40bd-8820-cf82625c28e5.md) · *ft*
 - [Bitcoin hits record above $75,000 as crypto industry celebrates Trump win](bdc3311d-3a29-4a3a-82e7-d646bc065dce.md) · *markets*
 - [Are you sitting on a Ladybird goldmine?](292f003a-bef3-4611-a88a-915824e2a65e.md) · *ft*
+- [Private equity’s experiment with worker ownership](e2095e0e-6bf4-4433-8a17-43793c588aea.md) · *markets*
+- [How election day unfolded in the US](c0cef181-ead4-4d5a-8477-2971bc677965.md) · *ft*
+- [Can I purchase a property anonymously?](159fb104-734f-4785-99d1-c6d3a77b593f.md) · *ft*
+- [Rejection by Tony Tulathimutte — the struggle for real connection in a hyperconnected world](da4effd5-88cf-415a-b2d4-ba34f14eaa46.md) · *ft*
 - [CME customers criticise futures exchange after it wins approval to also act as broker](ff20e1fd-e778-4491-a340-5afa4c34c968.md) · *markets*
+- [Michel Barnier touches nerve with plan to trim French pensions](69af844a-8f24-485e-8516-f4877f5b92a3.md) · *ft*
 - [Europe’s chocolate groups lead opposition to EU deforestation law delay](289a2265-3e82-4a97-ada2-ffe185cd865c.md) · *markets*
+- [How big is your home?](7192f032-818b-4c18-aea6-baa937345cc0.md) · *ft*
 - [UK motor finance in disarray after court rules against hidden commissions](444c1dac-4e7e-4480-b920-f5689548c0c7.md) · *markets*
 - [Hot property: quintessential English cottages](f2d7926a-b8c3-4159-997c-ca5c23a751fc.md) · *ft*
+- [Lisbon’s Centro de Arte Moderna encapsulates architecture’s inflation problem](f21bc893-f14b-4e87-b0ec-290664fb09a0.md) · *ft*
+- [Primal Scream’s Come Ahead is a rock ‘n’ roll misfire — album review](b4be3774-bcff-4f60-8cb7-34e5095e3aff.md) · *ft*
+- [Trillion-dollar private credit Fomo](a73f1a96-d9a5-4345-887f-df3072e5e8a1.md) · *markets*
 - [The extraordinary life of JP Morgan’s librarian Belle da Costa Greene](973aa2d1-5423-4177-8ff7-59010d00ccf7.md) · *ft*
 - [Thematic funds find fans in tactical and multi-theme approaches](eef24b62-9d4b-4eb9-9819-04bc922fc3fb.md) · *markets*
 - [Big Oil’s dirty legacy in Nigeria](a9850445-50be-41e3-95f9-0238d7a0218b.md) · *markets*
+- [Transcript: Private equity’s experiment with worker ownership](bbf17ba2-dfa3-4380-b649-c8849d4f1420.md) · *ft*
 - [FTAV’s further reading](075ff71c-8914-4548-b776-2587d7ea2226.md) · *alphaville*
 - [Europe takes a deep breath as Trump beats a path back to power](34dd1f1c-d8a0-4669-b63f-71fe31f3157b.md) · *ft*
 - [Transcript: How election day unfolded in the US](3f9b4382-0270-4f7e-a8a0-c01e73c9b98d.md) · *ft*
 - [The winner’s winners](94ffaf62-7646-452d-afe4-aa0a919a4d4c.md) · *unhedged*
 - [US stocks hit record high and investors dump bonds after Donald Trump clinches victory](6804f4d4-3083-47db-a60b-a86f360e9341.md) · *equities*
 - [M&S warns it ‘can’t rule out’ price rises after Budget hit to tax bill](e12c6229-52a0-4767-9566-15ddc01472d4.md) · *ft*
+- [US election results: How Trump won in maps and charts](392e1e79-a8c1-4473-ab51-3267c415b078.md) · *ft*
 - [America wants Trump — no ifs or buts](f4d9cff4-768c-4aad-abcf-ea1afbe3fd09.md) · *ft*
+- [Novo Nordisk maintains booming sales of obesity and diabetes drugs](3f7746d4-238f-434b-8760-dcc37465c7e1.md) · *ft*
+- [UniCredit and Commerzbank report diverging earnings](c1b36004-6012-4c0b-b916-69b08c50d39b.md) · *ft*
+- [China woes weigh on profits at Toyota, Honda and BMW](2a07fe5c-53fd-46ee-ab1e-670ed36ed19e.md) · *ft*
 - [Tesla and US bank stocks jump in post-election trades as renewables slump](6e323b66-a873-439b-9b32-6a869f54d1b1.md) · *equities*
 - [Donald Trump just made UK’s decision-making a whole lot harder](1b1d4d36-a8c1-4587-aa59-5cf6d0edd681.md) · *ft*
 - [European leaders vow to work with Donald Trump despite fears](f28cdb84-652e-40da-a881-24b3bceb6771.md) · *ft*
+- [JD Wetherspoon warns of near-£60mn jump in taxes and costs following UK Budget](56d56d76-b931-43a0-bd94-8e386813f1b7.md) · *ft*
 - [Elon Musk’s gamble on Donald Trump pays off](f1d49ca7-393f-43d6-92aa-3288a31c3e44.md) · *technology*
 - [Quincy Jones, music producer, 1933-2024](c6fb70e8-dcef-4d03-8d13-38c4a28533e8.md) · *ft*
 - [Donald Trump elected US president in historic comeback](2a93ccf7-93b2-47b4-8cd6-1c3fb64a5894.md) · *ft*
+- [Asia braces for steep China tariffs in second Trump term](7597d499-6a16-49dc-8d2f-b05dee7510f5.md) · *ft*
+- [A stylish ramble through Scotland](c0b648e7-971a-4d20-a2bf-26f4bcb4b52d.md) · *ft*
+- [Ukrainians put on brave face after Donald Trump’s victory](6275096d-c3d2-4351-b621-4c51bd713107.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](002fe4ce-14f3-44b5-a617-6015d0c3e11d.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](028153c1-f2a7-4741-b258-fa9004747c5b.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](02bbd85b-51a7-4825-89e0-1640582288ea.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](03a58ef2-4aaa-4e03-b3f7-d859c07a342b.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](0457aabb-01fb-4769-8f9d-72ba4e37365b.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](07184520-8a02-41a2-905c-e5efedff37c7.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](0d5db4dc-acf8-45f4-8c3a-afbb24187955.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](103ba2cb-3985-40d2-855c-4d3772d7b8fa.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](1364b071-f470-4492-9a44-4c70d07047e4.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](142fb1d9-01a8-4caf-8959-d9b1d36b63e1.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](1668d326-4131-4c43-9ad3-85e47dcf94bd.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](18160354-4d8f-42ca-8b73-a6aff7b886ef.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](1db6c270-a420-4655-8752-baab743e8e49.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](1e03ea00-b6e5-418e-843a-87d743ef301a.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](222fd294-1655-4587-a6a1-b99e890404be.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](25b9d91b-a05f-49e3-8cb8-39f27c1e1a0e.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](3373de9c-f2f8-445e-965d-af29f1293f90.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](3f2217fc-914a-41dd-884f-d1980b75752e.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](3fd2ab95-0661-4809-ab39-f0f9d1c443eb.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](4ee52293-dfe1-4010-9c9e-23d9acaa89c7.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](56cb1961-4f51-4e55-b5a8-c48d1a378d9d.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](5a00a415-657b-4384-8231-98edd9304a94.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](7b49ab1d-12c8-4ba2-86e3-6710bf2c1964.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](8448c81f-a78b-483a-be95-b26b23681311.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](8d48a5f7-83cc-4c83-a20b-3221f686d541.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](8fa0ddde-9f83-4beb-b37c-763fdd9c47b5.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](8fceccba-8c13-4bd3-ac74-849cf75a9661.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](91759ab7-5a63-4866-abc9-f732a3005f02.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](91967bf1-8948-4adb-a688-47fcbc8498e8.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](95c1e9e7-93b4-4f34-a53b-97a1463e6fdf.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](a0ae91b9-477d-45e7-a990-1a48e5574085.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](a120255e-90ee-48dc-849b-bd768408d0e8.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](a3e97f13-5073-415b-9655-1c959b7d1b81.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](a7ec0edf-9399-4663-9017-6642c77c14bd.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](ab874da0-1296-46a5-91a0-239077545ae7.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](aca10b9c-a4d1-4f71-9a75-5e0cd581b42c.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](aecb226e-cb58-4555-a22c-65dc070f4fe1.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](af8ca22c-c5af-4c80-a7dc-79497155d78a.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](b311afdf-b648-42a7-ab47-90c80aa24970.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](bafbb87e-454b-49c2-8064-e62858296914.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](bb775512-f343-4e46-8463-9069a89973c6.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](be0b5464-907e-43ac-8230-c1f37f02df57.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](befbe5e8-fa5b-473e-a44f-88d233e63b25.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](bf78207c-87d6-48e9-a676-0b6ecc98937f.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](c1c68712-274f-45b3-82d7-f99f90c29aa6.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](c1f1b95b-d8a3-47cb-9353-32589112f8de.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](c36533d4-c036-463f-a8d3-c6b0d112f92a.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](c5e06735-6ac8-493a-84b8-8a19a4c7d23f.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](d0141668-26a0-4a84-8843-cec5f3528534.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](d038498a-808c-4154-b065-14c79a222278.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](d1eead45-ca15-4823-93ef-e9cbf8c63ef0.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](da56de97-9093-4eb4-b6a2-41deb63a1b1a.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](dd29de10-bfbe-4082-a48d-061407846b30.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](e4040f84-9ef1-48db-bda0-e4a4a6e6a451.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](ea8ee0a1-29df-41dc-bc74-390a4696cdec.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](ecf925c0-2691-440b-9ce3-0f3e1b6fea1e.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](ef7b54e4-4c2b-4f8f-b28c-9faacf00dc92.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](f3892795-b5a2-4972-8f3d-66c69720aa33.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](f5e26c11-6eaa-4c7b-9bb0-e3a56a1ff718.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](fa3fbb68-ee1f-4ea8-bb06-edf85e0b2a16.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](fe4cbe97-abe6-4256-bc89-2d08bdd3ec0c.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](feb3e782-8399-4abe-a9df-8fe09def0ca1.md) · *ft*
 - [Donald Trump unleashed: what a second term will bring](1fb6ab71-0466-4717-aabc-8000cafb13b4.md) · *ft*
+- [Five blunders that marred the Harris campaign](5a4d050f-380b-44b7-a61b-812f6954ede5.md) · *ft*
 - [Who will run Donald Trump’s new administration?](39bfcfaa-210b-45f8-a625-0167abfa9d79.md) · *ft*
+- [‘I’ll have a deal made’: how Donald Trump will handle US foreign policy](b446937d-6ab8-4264-b818-aa30633ca189.md) · *ft*
 - [Hurricane Trump will blow Europe’s wind power recovery off course](b24a1bd3-6e14-4007-ac44-89509608a97a.md) · *lex*
+- [Inside Dutch design duo Kiki and Joost’s new Eindhoven studio-gallery](376470e2-23f1-4f81-9431-234323527e0e.md) · *ft*
 - [Biden’s climate legacy in focus as US prepares for Trump’s return](c5ffc721-0540-42ba-8d88-38c85786256f.md) · *ft*
 - [Donald Trump’s return turns the tables for US health insurers](f5c2c516-cdef-46d8-997e-bf032052090e.md) · *lex*
 - [Trump victory seen as blow to climate action ahead of COP summit](31732d54-0670-4937-ad22-8004cc353d9a.md) · *ft*
 - [Maga and Mar-a-Lago: how Donald Trump’s victory unfolded in Palm Beach](3ff6cb9b-b44b-47a8-ab0d-bb13e4cdb974.md) · *ft*
+- [UK rail minister apologises for response to Euston station criticism](b9ce1567-c03b-4f47-9371-322a49ccacf1.md) · *ft*
 - [US election — the books to read now Trump has won](28ce196e-5bbc-4550-9686-91501b38ed6a.md) · *ft*
 - [Markets called Trump right — but what do they do now?](2e204e7c-6a00-412d-9c59-6bb815f0139a.md) · *markets*
 - [Economists warn Trump’s policies will trigger inflation](97aad07b-1c1f-4ff3-8294-a76f57568f85.md) · *ft*
 - [How to devalue the dollar (a guide for Trump)](e0e4a770-8cf8-4afa-bbac-8e237b274a34.md) · *alphaville*
+- [Lammy seeks to repair Trump relationship after ‘Nazi’ jibe](2f23d94c-43f1-4524-9260-6662f13e7708.md) · *ft*
+- [UK competition regulator drops Unilever investigation into ‘green’ claims](1d7952ec-800b-41fb-8661-f59c03d2633c.md) · *ft*
+- [What does Donald Trump’s victory mean for the Fed?](0b6f229b-825f-489a-9e1d-f3d7b93c0591.md) · *ft*
 - [The Democrats threw away a winnable election](dfdfadb3-c933-4516-a35d-ecb5d6b69c2f.md) · *ft*
+- [You tell us: US voters chose Trump. Now what?](c6857171-eaa5-42c9-8a50-3190cf717c61.md) · *ft*
 - [‘Make IMOEX Great Again’](48125381-a7d2-44db-9186-5937593ff6ca.md) · *alphaville*
 - [Staff suppers: Three easy, crowd-pleasing recipes that fuel a restaurant kitchen](009b8758-8908-482e-b1a1-9b390fc761fc.md) · *ft*
 - [In Donald Trump, Wall Street will get what it wanted — and what it did not](cba9d6dd-33bb-49c4-b5cc-d2571350923e.md) · *lex*
+- [I judged the best teas in the world: these were the winners](e0409dbf-903f-404d-94d5-dda50f20a5ad.md) · *ft*
+- [The Prince of the Pagodas album review — Benjamin Britten’s only full-length ballet score gets brilliant rendition](8fedb5fe-c89b-4127-a60a-1c497d465aaf.md) · *ft*
 - [Xeno & Oaklander: Via Negativa album review — a retro-futuristic ode to analogue synth-pop](f037730c-5215-44bd-8fc2-4d86ff3a9024.md) · *ft*
 - [Keith Jarrett: The Old Country: More From the Deer Head Inn — top-drawer piano-trio jazz](15a89f8e-536a-44f6-bab4-6e2eed7b9122.md) · *ft*
+- [The decline of corporate giving](ac193050-f305-47ed-8e5f-65c2b798f780.md) · *ft*
+- [Brazilian real slump pressures Lula to take action on spending](624db99d-3fb9-49df-bbd4-2d754e2af05c.md) · *markets*
+- [AstraZeneca’s top China executive detained by authorities](230adfdc-223e-4632-b5f8-2b1e9b4ab1c2.md) · *ft*
 - [UK will legislate against AI risks in next year, pledges Kyle](79fedc1c-579d-4b23-8404-e4cb9e7bbae3.md) · *technology*
+- [Global economy prepares for the Trump ‘macro shock’](d7e6b4e9-7901-43ed-8402-02971be0e549.md) · *ft*
+- [Slave: A Question of Freedom theatre review — harrowing play about modern slavery in Sudan and London](fd671b45-5110-4859-b3f4-604084fce6bf.md) · *ft*
+- [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](1d9b6eba-bfba-49d4-a55f-7cc1bb681e0f.md) · *ft*
+- [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](2bd80353-091c-4189-831f-9e296877639c.md) · *ft*
+- [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](32b3fd5c-01bb-4e5e-9159-7b2b7db31669.md) · *ft*
 - [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](39ce98c2-342d-445a-95de-718d5af3295a.md) · *ft*
 - [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](41351327-e09f-482b-b682-63f1e98757a2.md) · *ft*
+- [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](4c40ac65-c034-481d-b563-5f7433657fca.md) · *ft*
+- [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](63e2a0d1-a291-4d10-a0cc-3336e0851547.md) · *ft*
 - [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](7b6b6a72-4267-45e6-beb9-c72e8ea79762.md) · *ft*
 - [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](7dac2900-b30b-441b-ab6f-37019ac38b00.md) · *ft*
+- [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](81a7bcf4-50bb-4ec9-9ba9-63017fec7d31.md) · *ft*
 - [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](8819ec5a-21f5-453a-b67a-d96cd8bf6157.md) · *ft*
+- [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](9c966d35-9eb3-4ad7-a6af-5de2d3d211f7.md) · *ft*
+- [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](b46e94c2-1e6d-47f3-98ce-ec920784b836.md) · *ft*
+- [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](b62ed3ae-3dea-4063-9370-1934ef6f91fc.md) · *ft*
 - [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](b9d1f47e-5677-4df9-974e-7916b25dc116.md) · *ft*
+- [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](ce3ca620-45bc-4776-9f20-7db696d2bcd9.md) · *ft*
 - [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](d3f41e59-ac82-4a9e-bb80-312b99e4f5f8.md) · *ft*
 - [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](d5f46b4d-d4ab-46c7-a5dc-b923c8591c4f.md) · *ft*
 - [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](df4406c0-5f0e-464c-9272-e797e2d74197.md) · *ft*
 - [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](e3be90f2-41a5-420f-843f-bc359380b344.md) · *ft*
 - [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](e6f54534-3363-43f0-907e-3fd2646b971b.md) · *ft*
+- [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](fc7606f4-a302-479b-b95a-63418c6cf0b1.md) · *ft*
 - [Trump’s new world order](4c6adbec-3cbd-4d78-8833-ee865b113269.md) · *ft-view*
 - [Kamala Harris concedes to Donald Trump but urges supporters to ‘never give up’](b0a524ef-d3cb-4213-8d51-9776216ffad6.md) · *ft*
+- [German coalition government collapses as Scholz sacks his finance minister](d19506c2-98f6-4e20-b626-559a22829c9b.md) · *ft*
 - [Silver Lake and Shore Capital deal creates large chain of US petcare clinics](605ad41c-61f3-45ec-a261-7e6903e157f1.md) · *markets*
+- [Irish PM Harris plans to hold general election on November 29](cdcd2acf-7c79-4b93-bde1-da404a37bd98.md) · *ft*
 - [US prosecutors weigh closing federal criminal cases against Donald Trump](f7672b10-09dc-4791-8e10-ee2eb6b654ac.md) · *ft*
 - [Northern Data ex-directors withdraw all allegations and drop wrongful dismissal lawsuit](f0766d99-c14d-4cb8-a2f5-9502d4b55b2d.md) · *alphaville*
+- [Billionaire hedge fund manager lines himself up for Treasury secretary role](298a5fe6-8d4e-4356-86f0-0ea362d6f21f.md) · *ft*
 - [FirstFT: Jockeying to join Trump’s cabinet](46bcdcb8-7311-4460-b579-13e302fbc7e7.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](02777fc0-5d07-4501-8d60-986172f8232b.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](071f7b91-a066-4cb5-a212-e8bb61063a34.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](0819825e-0bd7-46b1-a7af-4d9c4f87f6dd.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](0cb263ac-3843-4a22-976a-fcee9b8ba7de.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](0da8d31c-8f75-45ee-a68d-4bbeb7f7efcc.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](0f2adc21-4373-4668-8f3b-420f61932362.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](10e9ce5a-a2b7-407c-b2b8-596dda48bdb1.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](16f1d230-1ec6-40e9-87f6-ff7f3ac16af3.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](1a5eb99c-4a73-40b0-a927-0145aa4ff11c.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](1e6256a6-a3f4-4383-8d66-9f12549d4128.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](1f336297-785c-4d40-96a4-609b10b1c147.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](20250841-cc41-4d3b-bf01-e8c5f5c19bd0.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](2478c18a-bf0d-4a1b-9837-02c7a86244d2.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](26e281a0-3f74-4ee6-bfee-4f23afb3e6e4.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](31d4a57a-bd08-4053-84e8-7ec8d83dfc0b.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](3281a399-da1e-4493-89dd-6203bea3d01b.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](3c3b0852-91c9-4000-a0d3-c7d0dc939559.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](4028f09b-3751-4f0b-9747-56d99f21001b.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](478eea9f-7139-49ba-9056-98b17cb40cd3.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](4c9e27cf-2e78-48d5-8efa-a347b9cb091f.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](4d109e8e-1239-45d2-bfb7-50979ceb3b4e.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](4d76c162-182e-47d0-9609-dcb6c51c5887.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](51bc0bfe-1127-4556-8aa8-12f711f93414.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](54296492-6b9f-4a39-9665-353a7b31b72c.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](57eecaf9-40f6-4e08-90f2-299b5b37f773.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](5a6b3523-e435-48b8-8a58-59e42c08b01d.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](5ce39e0b-260a-4554-980a-718dd59a868d.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](5e7cad86-5d7f-4f56-a582-7cc646ac3ba2.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](6a20c380-e6b2-4886-a239-1dbc42c8f263.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](6e4b1ac5-5d2f-4bc7-bf80-df8d28c895e1.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](708d9698-d0b7-4b81-b17c-e0689b99b602.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](78648362-773b-4946-a87e-999b59a57cbe.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](7d5fc936-032d-4eb7-a3ab-d93693449e3b.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](8104f4c7-cc62-432a-bad4-dedc3a8a9792.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](86490042-088d-42ca-a305-78bbe8e95e99.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](8847919e-244a-4fee-a395-43ea9d4ccaf9.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](8af26fe7-767b-4d59-8bc8-c999de21b04e.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](8f78afc5-45df-4c96-a43b-a47c3fb8ebed.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](99ae697a-2493-494d-9736-6be5ecd02530.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](ad6f63e6-57c1-41a8-b64c-7d71983f0bf8.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](b08102f1-2c51-49bd-b21d-e9dcdd223c99.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](b139bcf3-1381-48af-9049-e7307a557c2d.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](b3286109-8e9e-43f1-8f3b-7b44d348a011.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](b632a853-1f3f-48cf-8c28-d87207c2ed5a.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](b94ec2c0-a694-4d17-9416-2a3f417a0284.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](b983522e-eaff-4dfa-a782-60039ed7014f.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](bac95448-9ff0-4ffb-8112-adcd85dad7a4.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](bb2390be-0ea2-4def-892f-19e0d966ec4c.md) · *ft*
@@ -137,9 +235,11 @@
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](d92e80ce-e739-425e-a514-025ca59e6865.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](dbe6a1eb-d113-4500-b5e3-4eac7d9db8fb.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](e15d7d93-9982-40ae-a374-0fc3ac85d485.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](e1d9e663-7888-4277-8a4f-54664f877dcd.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](e46f26ed-27d1-4291-9709-e1031ba7e781.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](e6b71b94-84bd-4147-894d-7da9e46b1f09.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](eb969ec3-9ebe-41cd-b5d5-09d6c049cf72.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](ed599064-be3e-48ad-991c-25e056e5be9f.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](ed8cc812-9270-4db7-a1ec-08f5e6cadd00.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](f57e10ea-eb77-4e95-85a6-554d3d2ce924.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](f5b30d33-b27f-48f7-afd4-642cc89505ff.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-08-22
 
-130 articles · [August 2024](../README.md)
+132 articles · [August 2024](../README.md)
 
 - [Letter: Some economic activities are worse than zero sum](754478a9-efb6-41c8-a22e-1dcb754d6b05.md) · *ft*
 - [Letter: How to make the Sum­mer Games more sus­tain­able](63ac40e0-00a3-445b-873d-9be34b921394.md) · *ft*
@@ -66,6 +66,7 @@
 - [Minutes leave ECB on course for a September rate cut](ffb78221-41c8-4acd-be3b-56dd89dcd420.md) · *ft*
 - [Beyond ‘weird’: Walz intensifies Trump criticism in convention debut](d170bfaf-457a-4a9e-8bdd-d3630dd84e7e.md) · *ft*
 - [BT still has a big pension problem](92ef1798-e79d-45c8-acfa-958b7962dab1.md) · *alphaville*
+- [ECB minutes highlight openness to September interest rate cut](ed57acb2-f149-45fa-a2fc-d7168bfbca39.md) · *ft*
 - [Indonesia’s parliament postpones election rule change after protests](269e2ec2-6a0f-4ef0-832b-a60635b3337f.md) · *ft*
 - [JD Sports sales jump after strong growth in US](39b0bdec-2ab4-4f72-9a67-b81600e7565d.md) · *ft*
 - [Blink Twice film review — Channing Tatum convinces as a super-rich sex offender](1b7a9178-5c2d-4786-bfe5-51a36caf0765.md) · *ft*
@@ -117,6 +118,7 @@
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](4f0730d3-2c36-47cc-8aaf-bfd2385a0b61.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](531dc8a6-7998-42f3-a0fc-3ebf353276e0.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](553152fb-6b80-49aa-8b1d-b2b6aae7f28b.md) · *ft*
+- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](5bd56dd0-e966-4891-a8f3-d8f5f273bbc7.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](5bdf309f-230a-4da6-8376-7f056d35170e.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](72146cc6-f7db-4663-a3f2-20d9a6afce9f.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](98381044-8ed5-4469-856c-547e9c0b867a.md) · *ft*

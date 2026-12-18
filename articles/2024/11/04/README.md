@@ -1,9 +1,12 @@
 # 2024-11-04
 
-80 articles · [November 2024](../README.md)
+133 articles · [November 2024](../README.md)
 
+- [FT Crossword: Number 17,885](0b10d17c-fcf9-482b-9a4e-e60489b6b774.md) · *ft*
 - [BBC chair floats permanent charter to prevent government meddling](c24f8f37-2721-4f9d-b7e0-abcc1e702b05.md) · *technology*
+- [England’s dangerous cladding could cost £22bn to rectify, watchdog finds](8a98fc33-ba07-4fa4-9112-273aa5573272.md) · *ft*
 - [Letter: This sounds like a case of trying to prove a negative](a9ff1f0b-19fa-4c5b-8ae5-258a98060a83.md) · *ft*
+- [Letter: Perhaps Africa can be a trade war winner this time](501d4901-a412-4d9b-bb8b-44aba7c79b64.md) · *ft*
 - [Letter: We all need to think twice before scanning a QR code](637fdc7e-8685-4bbf-b805-b783f0f4dd88.md) · *ft*
 - [China’s lawmakers gather to approve long-awaited fiscal stimulus](d82840e4-755b-4ecc-9277-93245cc8c8a9.md) · *ft*
 - [Letter: Flaw in the argument for mindful multitasking](095ef523-edd6-4dab-987e-b8807e4089f5.md) · *ft*
@@ -12,20 +15,35 @@
 - [Letter: Draghi’s vision for space sector requires three steps](f0ca3593-d4ed-4cd5-9f61-ef0219869c28.md) · *ft*
 - [Letter: Long-term stable leadership can often be the key to innovation](acbc38c9-0b16-49a3-a1dc-7bac5db46184.md) · *ft*
 - [Transcript: The $250bn in corporate taxes riding on US election](2d30f7c1-8bf1-4769-921a-f1c732199fcb.md) · *ft*
+- [Pakistan loses its edge in supplying China with sesame seeds](db8a22b4-a3f9-425c-be74-6ba87023823a.md) · *markets*
+- [Mattel CEO: Barbie film was about breaking convention, not ‘selling more toys’](81d94fd8-a897-41d2-a30b-e371e9dc941b.md) · *ft*
 - [Foreign investors fear India’s stock market boom may be over](d7ba1339-5326-4265-a360-04574a9239c0.md) · *markets* (equities)
 - [Australian billionaire Chris Ellison to leave miner over ‘profoundly disappointing’ conduct](575d3302-5c3f-49d7-95b5-d551e8e72268.md) · *ft*
 - [Where to go this autumn? The HTSI travel guide is here to help you make that booking](9f16c3e2-b1dc-486d-947b-a0712b37c8fc.md) · *ft*
 - [UK MPs plan to grill Shein boss over labour practices](1eb758bb-5703-40bc-b820-de5e0d7ee2f9.md) · *ft*
+- [The minister taking a chainsaw to Argentina’s statute book](2e65912b-9e88-4049-a9e1-53500f0c4c14.md) · *ft*
+- [Does Gen Z have it tougher than previous generations?](db076232-b674-485b-8693-a575caae4f06.md) · *ft*
+- [The former PwC partner trying to reinvent the West Midlands](ce52fcd2-aaa5-447e-bf52-7df465670c71.md) · *ft*
 - [Flexibility over electricity use key to UK’s 2030 green power target, says adviser](989d43b8-64f4-47be-9548-fe163dc3d840.md) · *ft*
 - [Rich heritage of ‘poor art’ movement on show in Paris](c0a2e05b-8802-44ff-9c92-a4087af00e0c.md) · *ft*
+- [What is left of Hamas?](5db6bd68-7220-4cfe-8d19-c5eca7141b9d.md) · *ft*
+- [Germany’s top economic panel gripped by strife amid internal lawsuit](2da45c5c-8dc9-484a-b604-80d5c48bc13b.md) · *ft*
 - [From fresh Nordic chills to Rankin’s return — the best new crime books](8b350c0d-01c6-413c-9270-1df9f6c6db62.md) · *ft*
 - [Sabadell trades blows with Cerberus in €365mn lawsuit](70f25e66-1fab-4d29-ac97-5e3884303c74.md) · *markets*
 - [No clear signal in US Treasury sell-off since September](8b4e9df4-6bb1-4493-a0bc-f3f7dff88dd5.md) · *markets*
+- [Ken Griffin’s money machine](b7ae023f-16f2-4602-b3d7-f6f53096a26d.md) · *markets*
+- [Bank of England expected to cut interest rates despite looser fiscal policy](55160c1f-a05c-46a7-aa94-b35087a2d2f0.md) · *ft*
 - [The US economic boom is a mirage](8af2ad3b-dca0-4add-bbc8-55fc28184f34.md) · *ft*
 - [BlackRock becomes latest to file for Vanguard-style share class structure](2eec1457-854d-49d0-b25f-cad23b3b7a06.md) · *markets*
 - [Traders braced for volatility and volume as US election night nears](8fce4fc5-c2e7-474a-9053-55c749aca88a.md) · *equities*
+- [Europe is trapped between technocracy and democracy](6e2729c3-229c-4db0-a7bc-79929e31cc75.md) · *ft*
+- [We Live Here Now podcast review — Trump lovers and haters in search of common ground](e3124506-a47c-4d55-a82d-3390bbd67278.md) · *ft*
+- [Investors should ignore the election noise](d594a4a5-b22d-4dcd-8f49-6f8b2e8cdad0.md) · *markets* (equities)
 - [The dark last days of Donald Trump’s election campaign](04eb7126-1331-447b-b15a-6b316391bce8.md) · *ft*
+- [Transcript: How to tax the top 1%](dad74cca-51c5-4ebe-b8eb-c574050c6f97.md) · *ft*
+- [My top 10: Enuma Okoro’s selection of works by women in Copenhagen’s Hirschsprung Collection](15a4a384-96f5-4582-89c5-3cce2f52006a.md) · *ft*
 - [How to tax the top 1% with Natasha Sarin](4d8740dc-a092-41df-925e-761f6e37d6a3.md) · *ft*
+- [The $250bn in corporate taxes riding on US election](ed5349db-a5ef-46ca-8943-98f850145d34.md) · *ft*
 - [What is the future of photography?](3c2f8f23-6550-4418-abe2-dcebd19337eb.md) · *ft*
 - [Wall Street frenzy creates $11bn debt market for AI groups buying Nvidia chips](41bfacb8-4d1e-4f25-bc60-75bf557f1f21.md) · *technology*
 - [FTAV’s further reading](79cc4726-2b40-4f1c-a8d2-e9b5430b92d0.md) · *alphaville*
@@ -43,42 +61,77 @@
 - [Warren Buffett’s Apple trade exposes Berkshire’s dilemma](4fd6fb2a-9123-4d16-884b-a33f17a4733d.md) · *lex*
 - [Premium EVs should help put Xiaomi on the podium](a51ec040-d1e2-4c36-9d6a-acd91a11eb93.md) · *lex*
 - [Tensions erupt over US audit quality](d3ffb257-4199-4cee-98a3-88ada2683c63.md) · *ft*
+- [Happy 50th, Hello Kitty](69e4e6a1-2784-42e2-ab12-4166d5ceb8cb.md) · *ft*
 - [Meta’s plan for nuclear-powered AI data centre thwarted by rare bees](ed602e09-6c40-4979-aff9-7453ee28406a.md) · *technology*
 - [Chinese warships could use Peru’s big new port, US general warns](f6589d13-6014-47d0-8cc5-e98a0b7ad0bc.md) · *ft*
+- [UK looks at handing asylum seeker housing contracts back to local councils](f2f87984-fab6-4f46-a489-e2b01ea0c63f.md) · *ft*
+- [Quincy Jones, US musician and media mogul, dies aged 91](55430e74-f332-466b-961d-e0a1d1bdc9dd.md) · *ft*
 - [Schneider Electric ousts chief after disagreements over strategy](2f243326-b74d-4927-b220-8f452c262b90.md) · *ft*
+- [Disputing Disaster — the Great War and its lessons for today’s global order](717d0452-0394-4f5d-9330-a06e08573a9d.md) · *ft*
+- [The corporate researchers hoping to help fend off the next pandemic](26917abb-a2d0-43f7-a0b0-5d267bb8cf78.md) · *ft*
+- [House museums #91: Thomas Edison, New Jersey](12004e8e-cab4-4971-9385-dfeacab39761.md) · *ft*
+- [Trump, Harris and peace in our time](189fbe9d-9777-47b9-8fe0-90ad37395cf1.md) · *ft*
 - [Slaying some of the biggest passive investing bogeymen](22663af0-7e17-4477-9dde-71354042b6ef.md) · *alphaville*
 - [France pushes Brussels to delay fines on carmakers](93d40042-e157-4c9c-b8d7-a4e1b951ec9c.md) · *ft*
+- [Iran detains female student for undressing in protest](0e9f8845-597f-49cf-948e-30d3072663de.md) · *ft*
 - [Trump could take US trade policy all over the place](f3c84824-c93a-4c74-a942-0c386d4023fc.md) · *ft*
 - [The ‘mother-in-law’ of German coalitions](51cb7a1b-1df4-45d1-8475-0c201ff3ec0b.md) · *ft*
 - [Chess: Ethan Pang, nine, breaks 2300 age-rating record and targets International Master level](c9f3b468-7443-40fd-9a5a-7a49896bd30b.md) · *ft*
+- [Higher for longer no matter who’s in charge](3d6c7dc3-4e98-4a5d-9ab5-83fb06d0dfe6.md) · *ft*
+- [The Monday Interview with Matthew Garrahan](1ae64973-68c0-4bb8-8397-83b63c5c6f20.md) · *ft*
 - [Monetary Policy Radar preview: BoE November meeting](e15bfc35-8878-404b-a1e5-f48ea9d0bbe1.md) · *ft*
+- [University tuition fees to rise from next year in England](222b38bb-10b0-439d-a300-fcf0c6322d48.md) · *ft*
+- [Without hard thinking on tax and the state, Kemi Badenoch is doomed to fail](a76a226d-8e1d-430e-8c59-a86031e541a5.md) · *ft*
+- [Star pianists Vikingur Ólafsson and Yuja Wang test and delight London audience](c7e03ec9-03fe-4f16-b994-8fcc2e54079a.md) · *ft*
 - [And the FTAV charts quiz winner is…](32591310-8642-4e9c-8f6c-67b636db3fb9.md) · *alphaville*
 - [German vice-chancellor extends olive branch to avert coalition collapse](b1d2784b-0756-4d3c-9faa-7d8a87beb9d8.md) · *ft*
 - [Ryanair’s travel agent war left it wounded but not defeated](8b6764a7-73a8-42d8-941b-f9ffc608217b.md) · *lex*
+- [UK tax plan for wealthy foreigners risks turning London into ‘bigger version of Bahamas’](54ee23f4-c49d-4079-b8f0-8136c2f67521.md) · *ft*
+- [Spain’s political leaders turn on each other over flood catastrophe](0888c558-4a20-4313-8a03-d699cc65646f.md) · *ft*
+- [Donald Trump and Kamala Harris make final push to break US election deadlock](defcece1-8ea5-43e5-8f99-10d08c161195.md) · *ft*
 - [Reader reactions to a potential Trump victory](066bc3fe-5494-406d-8186-2294cce39605.md) · *ft*
+- [Nutcracker in Havana review — Carlos Acosta gives Christmas classic a snazzy Cuban twist](aea90bc2-e007-4fd2-b4da-1cdd7b805ea1.md) · *ft*
+- [Liverpool Street station redevelopment plans scaled back](e288a3fe-1bfe-4353-bb6e-447e3b04f031.md) · *ft*
 - [Mel Stride and Priti Patel join UK shadow cabinet as Kemi Badenoch fills key posts](c7636538-5f95-4302-befc-f55cec665ac6.md) · *ft*
 - [Ukraine says it has attacked North Korean troops in Kursk](529c07e7-83e1-4af0-b094-6229bc5dbae9.md) · *ft*
 - [Spain’s deadly floods](505d62ca-3362-41d5-880f-4d2ae49de053.md) · *ft-view*
+- [How violence became a theme of America’s election](6be0b1dd-559f-4c84-b1f4-dd54700fbae6.md) · *ft*
+- [Franklin Templeton hit by further outflows in wake of Western probe](03de761b-ad37-4ee8-a658-5c17d0ce0d66.md) · *markets*
 - [Elon Musk has parked his Tesla on the White House lawn](380598a1-3e14-439d-a66d-9ca3319351ea.md) · *lex*
 - [What will happen to Donald Trump’s criminal cases now that he has won the election?](3c444390-d516-4211-bb33-565688dc9cb0.md) · *ft*
+- [FirstFT: Decision day in America](ef8a9568-e4ec-49aa-9d36-c8b612440ace.md) · *ft*
+- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](01d185d7-596f-4c5c-b8d1-21cf495b1d15.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](020a03da-9a91-45cc-9ca1-9cf00cb22eba.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](0a16b081-33eb-499a-9a3e-1aae2ceef80d.md) · *ft*
+- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](12806af3-ead4-441f-9f7b-6dd7e17d2c19.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](14b9378d-71a9-4479-810d-155ca1b3e537.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](212ce109-6e07-4530-8a9e-789eb844a77f.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](2b14a024-6950-4d7b-baea-bb9d39055ffb.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](2bc10e30-995a-4ddc-a5cc-efa52a0626b3.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](2f762b3c-ac76-4c04-a134-8f136119a4e1.md) · *ft*
+- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](31607fc9-71f6-43f3-bbc5-b4ab83ec5ee4.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](400cd8fd-f62d-4dae-8c5f-458c65db5681.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](420a57a1-2fcf-4389-a798-5f03835ab977.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](470d686e-ecb5-4672-83f8-281547ab9529.md) · *ft*
+- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](48c8c2d6-6bc9-4915-8a8d-28eb8247193b.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](53e39aa3-c332-4332-986e-d0d1bd187d4f.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](59755650-aea4-4795-b18e-71fa81486525.md) · *ft*
+- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](59ef7c71-b2bc-4a38-8178-5c406a469623.md) · *ft*
+- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](682d6369-3854-4e09-a7b6-e062062cca7b.md) · *ft*
+- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](6b15b21e-cc2f-4c97-9a48-747fa23ce9a4.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](73a2560d-8de5-4644-9483-31393d9e8ffe.md) · *ft*
+- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](789716ae-791a-461b-a835-d3d6fd8b0698.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](79c4ba49-1cdf-4789-b10c-8217e61748e6.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](874bba1c-cd95-4482-bf34-4651022003b9.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](8adb86da-9394-416b-ba85-15964350a149.md) · *ft*
+- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](8b0bef2f-d9a9-4127-a5ba-8c1b5c48bcfa.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](94e4e7e4-d410-446d-ba13-c347764fbde8.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](a8a2bdc2-739b-40eb-aad4-10de8ad200db.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](a8adc0ec-ad67-44f1-bf71-8e506244b47c.md) · *ft*
+- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](aa64f6e1-43c0-483e-acb9-da98973cb873.md) · *ft*
+- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](c3274997-9a11-4f90-9145-707d0158ef24.md) · *ft*
+- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](d47c7517-7ee6-4d96-a595-606cff3ea007.md) · *ft*
+- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](e9eccbf9-99b8-4230-afc7-e989c9b5d854.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](f42eafea-6b70-41ae-9533-c58d2261e688.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](f753d684-b0c4-4c02-ba8b-9576ef0566e6.md) · *ft*
+- [Palantir’s shares jump as ‘unwavering demand’ for AI lifts earnings](b1b1af86-a776-4a3d-a52f-9c566e794535.md) · *technology*

@@ -1,6 +1,6 @@
 # 2024-09-10
 
-276 articles · [September 2024](../README.md)
+295 articles · [September 2024](../README.md)
 
 - [BoE urged to sell more short-dated gilts to boost market liquidity](d91ed972-cdd2-4464-8893-d082096d1336.md) · *markets*
 - [China’s future bankers battle ‘shame’ over derided profession](ed6e9866-ffd7-4a14-bdb0-ccce0a3b81bf.md) · *ft*
@@ -14,6 +14,7 @@
 - [Throwing out things the kids have outgrown should be easy, right?](a63ad612-37c3-42ee-bdce-e34ddbdc8026.md) · *ft*
 - [Javier Milei’s tax amnesty lures Argentines to declare hidden millions](a4726ca8-26b7-4971-845a-cfb1367bad4e.md) · *markets*
 - [World’s largest uranium miner warns Ukraine war makes it harder to supply west](b8b34ec4-20ca-4c00-937b-fc620ae7503e.md) · *markets*
+- [The gold rush in men’s grooming](c818de12-8c5e-4997-945b-66bf065783f5.md) · *ft*
 - [Transcript: France’s looming deadline](65c89d37-2623-4d8e-ac34-3f954e4b8c08.md) · *ft*
 - [Sweden says rooting out gangs will take a decade](0c6d553f-6155-4b17-b277-0051d2c5814f.md) · *ft*
 - [Multi-manager hedge funds suffer outflows as investor frenzy fades](6b419f5c-9e1d-422a-ae71-638c265f85ba.md) · *markets*
@@ -22,6 +23,7 @@
 - [Europe’s first collateralised loan ETF listing overcomes concerns](c6276488-9312-4ec1-b421-70f472889d59.md) · *markets*
 - [Britain is building a new sovereign wealth fund — what can it learn from the others?](2e63dd25-4c7d-4ae3-b40b-b8f7620f760b.md) · *ft*
 - [Not everyone needs to have an opinion on AI](9bf8ffc1-d99d-4d1a-ba6e-1f4d2232e33c.md) · *technology*
+- [Keir Starmer taps New Labour figures in hiring spree](6ae52704-d564-4482-ba25-15641f1a6284.md) · *ft*
 - [Oaktree calls out rivals for $6bn private equity bust-up](12bfcfc5-bb63-43c4-841b-c262946f57ad.md) · *markets*
 - [England spent £40bn less on health assets than peer nations, report to say](a10e76f0-44fe-4d3e-ab14-1d59f865f39a.md) · *ft*
 - [Kamala Harris vs Donald Trump: Five things to watch for in the presidential debate](41367089-0c47-45b0-89a8-0a758b62005b.md) · *ft*
@@ -37,6 +39,9 @@
 - [UK wage growth slows in 3 months to July](af452f0b-ab3b-4aeb-a957-127bfb3f2174.md) · *ft*
 - [FTAV’s further reading](2e940438-fbe8-4839-b6c3-86722739ff64.md) · *alphaville*
 - [Dozens killed and injured in Israeli strikes on Gaza ‘humanitarian’ zone](fc27809b-260e-48f1-935b-e15fe8218ce1.md) · *ft*
+- [UK wage slowdown suggests gradual disinflation is on track](b41d4d68-af98-46b4-8f59-5212593c7d26.md) · *ft*
+- [AngloGold to buy Centamin for £1.9bn in blow to London stock market](7498077b-d71e-4263-b82c-b4fa5aa5ff64.md) · *markets*
+- [Abrdn and Schroders turn to finance chiefs in bid to revive fortunes](2b23e26d-7ac5-469a-9181-b335abe91e94.md) · *markets*
 - [Woman killed in Moscow suburb in Ukrainian drone attack](256828d0-53af-4e62-a942-14e95a96f161.md) · *technology*
 - [Apple must pay €13bn in back taxes, top EU court rules](d6b7d0fd-a41b-45a9-a830-9cacb10c5151.md) · *technology*
 - [Alibaba will get a boost from China’s mainland traders](b1766da3-1a7f-4324-879e-32ac41936401.md) · *markets* (equities, lex, technology)
@@ -93,8 +98,10 @@
 - [The Fed: will it be 25 or 50?](b9694079-2774-42b6-bd02-5b022342ea5b.md) · *ft*
 - [The Harris-Trump debate — as it happened](01da9300-072d-4431-b62b-0c1cd347fc3d.md) · *ft*
 - [The Harris-Trump debate — as it happened](026614e8-6596-4460-8122-e5b14f56826e.md) · *ft*
+- [The Harris-Trump debate — as it happened](03313c4a-6d9c-4c42-b027-0472aef7a027.md) · *ft*
 - [The Harris-Trump debate — as it happened](035044ab-f925-4888-8b84-329f318bf7b1.md) · *ft*
 - [The Harris-Trump debate — as it happened](06f031f4-420d-427f-995d-f67936c2c6e5.md) · *ft*
+- [The Harris-Trump debate — as it happened](0752eaa9-21b9-48f4-bb29-1d5852af93e6.md) · *ft*
 - [The Harris-Trump debate — as it happened](0e062fdf-1bbf-40c3-8034-f1433f3e9525.md) · *ft*
 - [The Harris-Trump debate — as it happened](0e39abdc-35ed-4827-87d3-e5241b8f10c4.md) · *ft*
 - [The Harris-Trump debate — as it happened](11d05c7e-a3b5-4981-afec-7510bb73ecf4.md) · *ft*
@@ -153,6 +160,7 @@
 - [The Harris-Trump debate — as it happened](742b462f-0dc8-4158-a79f-761f565d5235.md) · *ft*
 - [The Harris-Trump debate — as it happened](7486b540-a4f6-4496-a502-8cbfc83c3b70.md) · *ft*
 - [The Harris-Trump debate — as it happened](76e94baa-4c53-47e1-be23-42a25910b872.md) · *ft*
+- [The Harris-Trump debate — as it happened](78ee931d-591b-4401-a0cd-90ee2173bf3c.md) · *ft*
 - [The Harris-Trump debate — as it happened](7aefc7bc-ee5a-4a19-a9fd-04c69e5605f9.md) · *ft*
 - [The Harris-Trump debate — as it happened](7b317b9c-9efc-4e37-a28d-310f6714c980.md) · *ft*
 - [The Harris-Trump debate — as it happened](810e86d0-775e-4c68-bc47-4b7cb0ade162.md) · *ft*
@@ -202,6 +210,7 @@
 - [The Harris-Trump debate — as it happened](c8fbd364-6708-488c-8731-3ac88073dc6a.md) · *ft*
 - [The Harris-Trump debate — as it happened](c92f7070-93a4-4a4e-8d70-d97cea3967bf.md) · *ft*
 - [The Harris-Trump debate — as it happened](c93b7805-2da8-40d5-9d36-59c600b96833.md) · *ft*
+- [The Harris-Trump debate — as it happened](c992188e-f05b-489a-89ed-4a76dca80d0d.md) · *ft*
 - [The Harris-Trump debate — as it happened](ca72dbe2-1405-4106-952c-cd3829b5de44.md) · *ft*
 - [The Harris-Trump debate — as it happened](cab521b1-521c-4c02-beec-c857929b3a4e.md) · *ft*
 - [The Harris-Trump debate — as it happened](cae8d1cf-8fab-4f95-91b6-36b8ebd8d235.md) · *ft*
@@ -217,7 +226,9 @@
 - [The Harris-Trump debate — as it happened](dc7baa83-ad23-42bf-ae40-cf7e2bb0e68d.md) · *ft*
 - [The Harris-Trump debate — as it happened](dd836c18-cb7c-4609-a280-eb594273370a.md) · *ft*
 - [The Harris-Trump debate — as it happened](e2690302-7d08-48e4-93f6-3d73d486ce24.md) · *ft*
+- [The Harris-Trump debate — as it happened](e4434650-704b-48fa-b56d-bc995f20c1ff.md) · *ft*
 - [The Harris-Trump debate — as it happened](e51a537b-63e6-401a-9b40-43e062522987.md) · *ft*
+- [The Harris-Trump debate — as it happened](e61b523e-0e83-4e65-a62d-888ca4f4ef0c.md) · *ft*
 - [The Harris-Trump debate — as it happened](e9104b85-5854-405e-9556-77d3371b78f1.md) · *ft*
 - [The Harris-Trump debate — as it happened](ece10f96-c039-4e06-9133-bcc69f403aa2.md) · *ft*
 - [The Harris-Trump debate — as it happened](ed2818b1-43c5-4f85-9c74-5d4cc67de933.md) · *ft*
@@ -228,8 +239,12 @@
 - [The Harris-Trump debate — as it happened](f1a97805-72fb-4faa-85e2-785a9dc90606.md) · *ft*
 - [The Harris-Trump debate — as it happened](f287bac3-b21b-4543-b997-16b06653df07.md) · *ft*
 - [The Harris-Trump debate — as it happened](f2f7c06b-51e8-4a92-ac9b-a1799b0bb15e.md) · *ft*
+- [The Harris-Trump debate — as it happened](f4569221-dbdb-4afd-80db-e0534d112c8d.md) · *ft*
+- [The Harris-Trump debate — as it happened](f5297812-b90f-4212-b214-0760d3cf988c.md) · *ft*
+- [The Harris-Trump debate — as it happened](f716643d-a5d4-498c-a330-97e33a2c3062.md) · *ft*
 - [The Harris-Trump debate — as it happened](fd1b5fe5-e61e-462b-a7c1-d6938383e007.md) · *ft*
 - [The Harris-Trump debate — as it happened](fd5819a4-a2e4-4629-be86-558722ab0861.md) · *ft*
+- [The Harris-Trump debate — as it happened](fee30c22-d2fe-4a1f-a22a-c9b36de27774.md) · *ft*
 - [Transcript: The Fed — will it be 25 or 50?](d1ed5315-e8ed-455d-990b-832b902a16ed.md) · *ft*
 - [FirstFT: Kamala Harris and Donald Trump clash on abortion and immigration in heated debate](5a20789c-b430-4b14-ad6f-7270de8d35fd.md) · *martin-wolf*
 - [Why you can’t ‘hack’ your way to productivity, with Oliver Burkeman](df2861d3-6d69-45b2-b954-4f36c35d513d.md) · *ft*
@@ -239,6 +254,8 @@
 - [News updates from September 11: Italy’s UniCredit buys 9% of Commerzbank; US inflation falls to 2.5%](1980e9e3-9dfd-408b-a732-4da520b8a0a2.md) · *ft*
 - [News updates from September 11: Italy’s UniCredit buys 9% of Commerzbank; US inflation falls to 2.5%](1e416b61-610d-4e0c-8292-29dba4673997.md) · *ft*
 - [News updates from September 11: Italy’s UniCredit buys 9% of Commerzbank; US inflation falls to 2.5%](2fe53b37-e161-4d59-9fbd-37bbebb8be62.md) · *ft*
+- [News updates from September 11: Italy’s UniCredit buys 9% of Commerzbank; US inflation falls to 2.5%](302d3cd0-1d7c-437f-ba7f-259b334ea0fb.md) · *ft*
+- [News updates from September 11: Italy’s UniCredit buys 9% of Commerzbank; US inflation falls to 2.5%](376e8893-9e48-4672-9429-ac30bd49c71e.md) · *ft*
 - [News updates from September 11: Italy’s UniCredit buys 9% of Commerzbank; US inflation falls to 2.5%](43aeb4ea-6f3a-4341-baae-e5588ba0f7d9.md) · *ft*
 - [News updates from September 11: Italy’s UniCredit buys 9% of Commerzbank; US inflation falls to 2.5%](44475cff-4ab1-4678-a798-dc5117fc07b3.md) · *ft*
 - [News updates from September 11: Italy’s UniCredit buys 9% of Commerzbank; US inflation falls to 2.5%](47de3250-ece4-4e12-a2dc-254db67c7c03.md) · *ft*
@@ -268,10 +285,12 @@
 - [News updates from September 11: Italy’s UniCredit buys 9% of Commerzbank; US inflation falls to 2.5%](d7c8f9eb-674b-46a9-89ae-29e19a4ca245.md) · *ft*
 - [News updates from September 11: Italy’s UniCredit buys 9% of Commerzbank; US inflation falls to 2.5%](d8668e3f-99fd-4669-a015-2a9a8510ec27.md) · *ft*
 - [News updates from September 11: Italy’s UniCredit buys 9% of Commerzbank; US inflation falls to 2.5%](dcddec88-a0c1-4de2-b258-12293e226bb7.md) · *ft*
+- [News updates from September 11: Italy’s UniCredit buys 9% of Commerzbank; US inflation falls to 2.5%](f07d0446-ff8c-41a6-b627-4b07549b3e00.md) · *ft*
 - [News updates from September 11: Italy’s UniCredit buys 9% of Commerzbank; US inflation falls to 2.5%](f523ab95-ab32-44e4-bace-a2c203532349.md) · *ft*
 - [News updates from September 11: Italy’s UniCredit buys 9% of Commerzbank; US inflation falls to 2.5%](f57f18f8-72c0-4b3c-8ae8-fd1c007a9444.md) · *ft*
 - [News updates from September 11: Italy’s UniCredit buys 9% of Commerzbank; US inflation falls to 2.5%](f833078d-cec7-4ac0-ae47-c9de072c7649.md) · *ft*
 - [News updates from September 11: Italy’s UniCredit buys 9% of Commerzbank; US inflation falls to 2.5%](fe6a2e83-ac2e-4f05-951e-b6bcaff83a6c.md) · *ft*
+- [Novo Nordisk claims obesity drug effective for under-12s](83bfafb7-72a4-455f-8def-0caa959def3d.md) · *ft*
 - [New Starbucks chief pledges to end ‘drift’ from its coffee house roots](c920ec4a-cc00-484f-afc4-9131ef0bf764.md) · *ft*
 - [FT Crossword: Number 17,839](62ab948b-51e6-4f41-b38c-80c985959d3d.md) · *ft*
 - [UK sent Kyiv large supplies of old military equipment, watchdog finds](f44bf7d0-0895-4f63-9fce-d3de8e686b57.md) · *ft*

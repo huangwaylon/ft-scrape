@@ -1,6 +1,6 @@
 # 2024-09-03
 
-164 articles · [September 2024](../README.md)
+181 articles · [September 2024](../README.md)
 
 - [Brazilian judges ban X/Twitter](436f4a96-562d-4a72-a663-95c0621c9015.md) · *ft*
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](09bc4f1d-cda2-44ed-920e-13782bb902dc.md) · *ft*
@@ -8,6 +8,7 @@
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](1c73f617-d36e-4cb2-8987-dace38869a0f.md) · *ft*
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](271c6fe6-55a4-40ec-9a0f-482c0104fdb1.md) · *ft*
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](275ad2ea-411d-4d92-a8f8-27ef88d1f969.md) · *ft*
+- [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](2a7f6ea2-b143-4381-83de-3088083885d4.md) · *ft*
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](3290a99b-de8b-4b14-b5ef-6158f850140a.md) · *ft*
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](37e97cce-d428-49df-8931-fcfd21975569.md) · *ft*
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](41ceb048-96b8-4d30-a8df-47f7acf90bbc.md) · *ft*
@@ -18,6 +19,7 @@
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](4e2999a8-04eb-4f8d-9ff4-c7659a1af282.md) · *ft*
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](541f48f6-17e1-4c1c-8e66-91729466fff0.md) · *ft*
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](543a5b69-9e47-4f3b-b395-df90682050c7.md) · *ft*
+- [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](54ba6da6-1c90-41e3-b13c-da7f099e6637.md) · *ft*
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](55f10732-c4a8-4335-8af1-3bd33bf41b42.md) · *ft*
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](6a57fa0c-7ad3-421e-86a1-0a19ba722a64.md) · *ft*
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](6b6f8952-8e09-4fb5-a510-8291d8d6628b.md) · *ft*
@@ -36,6 +38,7 @@
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](c84177ea-cb34-4b6f-b907-095506f80852.md) · *ft*
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](ca80c251-61c5-42bd-9dcf-9044560138ae.md) · *ft*
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](d17bbcab-0976-49ac-84c5-1697c5bffefa.md) · *ft*
+- [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](e32ede83-ed1a-4385-8129-f9023df3e568.md) · *ft*
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](e3fcdf07-c616-49fb-ad3c-86fdd3b85a1e.md) · *ft*
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](e8e9fd62-1670-4953-bad5-c39b75395c15.md) · *ft*
 - [News updates from September 3: Chipmaker sell-off sinks US stocks; Top Ukrainian officials resign](fb5a0bbe-4881-4995-abda-fe80483ea044.md) · *ft*
@@ -49,6 +52,7 @@
 - [How “painful” will the Budget be for your finances?](a16a3adb-7b82-49cd-b97f-083aed56ca93.md) · *ft*
 - [Who audits the auditors?](5aa8eb62-9329-4d7b-ae02-9aae16c7b226.md) · *ft*
 - [Huawei’s bug-ridden software hampers China’s efforts to replace Nvidia in AI](3dab07d3-3d97-4f3b-941b-cc8a21a901d6.md) · *technology*
+- [Concern over housing costs hits record high across rich nations](f206f6f1-1536-4b29-ad8d-2421fadfc64b.md) · *ft*
 - [Japanese trading house chief calls for government help to counter China’s Asian surge](ce8a5bb1-a786-44d2-a22c-0f38f772ba48.md) · *ft*
 - [S Africa signals more support for energy groups after Total exits gas project](8f1d761f-ab6d-4f77-bb0d-94823d49b39b.md) · *markets*
 - [Regulators will always struggle to keep pace with AI development](773eb147-0f38-48f3-a2cc-18166ab8e793.md) · *lex* (technology)
@@ -56,10 +60,13 @@
 - [UK government taps telecoms industry over boosting broadband in blocks of flats](6faa66cc-1871-44f2-8566-49c1ca336e8a.md) · *ft*
 - [Chinese shipyards face quality control concerns over LNG vessels](8a84ceb8-fea1-480b-8620-24b1c3ec0b76.md) · *ft*
 - [The choice facing Germany’s far right: radicalism or power](875bbe1b-2e46-43b6-ba87-ae288eda9392.md) · *ft*
+- [Bad movies prove profit can be a force for good in film](e7544ed2-1b14-45d6-b39d-3b1d31977719.md) · *technology*
 - [Active ETFs set to hit $1tn in assets](2674786a-1673-4cb9-9a1f-05e710a5fa57.md) · *markets* (equities)
 - [The Third Man at 75: still the enigmatic masterpiece of British cinema](e7c59b93-2536-44c8-947b-de6c3e904f88.md) · *ft*
 - [Streets ahead: Zürich’s astonishing public art scene](468ebafb-988b-44fb-aa3e-43464412a137.md) · *ft*
+- [How to keep it safe](e7a167bd-f643-4eeb-a828-921da872b5af.md) · *technology*
 - [Morgan Stanley renews efforts to regain stock trading crown](7bd58769-f3e5-4e3e-9538-e2785d8a215a.md) · *markets* (equities)
+- [Morgan Stanley vs Goldman Sachs: who will win the stock trading crown?](f60d7c67-89c0-4d0d-8b9a-83c17e8aadf3.md) · *ft*
 - [Policies must be justified by their wellbeing-to-cost ratio](ad7b5751-fe86-41bf-9849-1184058feef1.md) · *ft*
 - [The risk of using ‘physician associates’ to take the strain for doctors](5a533507-f11d-42b2-b67e-e10c0d7c9fb8.md) · *ft*
 - [Building more houses is great, but where are the parks to go with them?](4543cf48-fa87-4db8-ac7d-9de5a8e9f3f2.md) · *ft*
@@ -73,10 +80,12 @@
 - [Is Jay Powell lucky or good?](26893b05-d529-4a15-afe7-0f16536dbaa2.md) · *unhedged*
 - [Blackstone set to acquire Australian data centre business AirTrunk](d7399891-15a4-47fb-b8f3-47970e156956.md) · *markets* (technology)
 - [UK secures 131 clean energy projects in state auction](c0ca95ce-ffcf-4c10-b789-174e359e16ef.md) · *ft*
+- [Chelsea FC co-owner Clearlake buys private credit business from Natixis](c252040b-7dff-4304-a2ec-7c0016eb0a32.md) · *markets*
 - [Cabinet secretary bolsters Rachel Reeves’s claims on spending pressures](9279f456-bc17-460a-91af-de9df90b284e.md) · *ft*
 - [Transcript: How ‘painful’ will the Budget be for your finances?](d5f7af47-3f23-4d30-a143-c83085a0900b.md) · *ft*
 - [French finance minister Bruno Le Maire warns of worsening public finances](3489f182-4afc-4492-becb-7753f322dec5.md) · *ft*
 - [Brazilians flock to Bluesky after court bans Elon Musk’s X](c15eef00-4b35-4dd6-83c1-88eea9a46dc4.md) · *technology*
+- [China to launch anti-dumping probe into Canadian canola exports](f46ed28c-decb-4caa-902d-93ded0d1ea3d.md) · *markets*
 - [Benjamin Netanyahu attacks UK decision on arms to Israel as ‘shameful’](34f82c52-0f4c-4833-9655-b57cc457687f.md) · *ft*
 - [My worries about the end of Ofsted’s one-word grading](4d8a61c4-7700-4ec8-8e65-e947f70e7715.md) · *ft*
 - [Hotpot companies are losing steam as China consumers wilt](17d8ab64-3cb6-4b66-8b1a-71772bd51940.md) · *lex*
@@ -85,15 +94,18 @@
 - [Rose Ferguson, the model-turned-nutritionist who tells Kate Moss what to eat](4542203f-a8da-4f60-9b4a-1fa676df82bb.md) · *ft*
 - [SNP unveils £500mn of cuts as it warns of ‘new era of austerity’ for Scotland](2cb444e1-34ee-422e-8aed-8eff561e0669.md) · *ft*
 - [Benjamin Netanyahu doubles down on Gaza strategy as he seeks to ride out latest storm](212f55a4-619c-4fc9-8c0b-07e1c27b09f3.md) · *ft*
+- [Insurers face $151bn in yearly losses from natural disasters, report forecasts](8908a823-58b1-4d1a-9435-5820c54e2c11.md) · *ft*
 - [A Trump loss could stabilise US politics for a generation](b179ee72-f4ba-4287-ab25-5cb6f22debf2.md) · *ft*
 - [The academic tasked with fixing the world’s most indebted oil group](e4689af6-af1f-425a-8f63-f08ae18222e4.md) · *markets*
 - [North Sea oil and gas producers are not bluffing over tax](2740aea3-5a16-485f-a40a-6fab61156f3e.md) · *lex*
+- [Take part in our survey: Europe’s Best Employers 2025](0e6d5104-cfc2-4adb-b542-19da0c5d202a.md) · *ft*
 - [Why Kamala Harris’s price proposals could be damaging for the US economy](63934a18-e71e-457a-be7f-8d93c75f13f2.md) · *ft*
 - [HMRC to allow fractional shares in Isas ahead of rule change](0edd4337-b1e7-48df-8276-bb25d4d7cfa5.md) · *equities*
 - [House museums #83: Edward Hopper](19b0ca4b-16ce-4dcf-b9ae-f6f9a27c4be9.md) · *ft*
 - [Dozens killed in Russian strike on military institute in central Ukraine](c3e2b9a0-104f-4382-8fe8-28f3c5679572.md) · *ft*
 - [Democrats splash out on ads while JD Vance asks Peter Thiel for cash](bf46c86b-acab-49b9-9d59-72d77ee4bb6e.md) · *ft*
 - [Tom Tugendhat kicks off Tory leadership bid with migration pledge](a9add13e-5ea3-4700-be02-7220a217557d.md) · *ft*
+- [France’s Total pursues Adani ties with new solar investment](9c8b9f15-2ef8-40e4-b1f7-571903a48d28.md) · *ft*
 - [Rachel Reeves to lay out ‘tax road map’ for business in UK Budget](0ca63fa4-85c6-4a9a-a19f-f91cdbc975f3.md) · *ft*
 - [Lessons from the great inflation](2ee6364e-3d48-447c-9b37-659d0f36d656.md) · *martin-wolf*
 - [The OBR has given Labour a green light to go for growth](72fd92ca-c719-489b-9d4c-48c2618b534b.md) · *alphaville*
@@ -111,6 +123,7 @@
 - [UK government struggles to appoint new investment minister](4dca424d-8aab-4ccc-b4ed-c4710a3d775d.md) · *ft*
 - [Lebanon’s former central banker detained on corruption allegations](b8e75eb5-4d19-445c-8d00-3845179ae794.md) · *ft*
 - [Former aide to New York Governor Kathy Hochul charged with acting as agent of China](f9c8b096-6240-4fa2-af8a-0c654970479d.md) · *ft*
+- [Crude hits year low on speculation Libyan output will resume](d64869d2-37fb-49c1-883c-cae1bbd10716.md) · *markets*
 - [EY draws up female-dominated shortlist for top UK job](edb26f91-7370-4c17-a5c5-1f9f7d387dee.md) · *ft*
 - [Labour stands on the law to defend UK policy shift on Israel](e5c27d23-abf2-45c7-b385-8d247b73c600.md) · *ft*
 - [Uganda’s Bobi Wine ‘out of danger’ after being injured in police incident](a5bd5d3c-bbd0-49e8-8b8f-6b0b0571d8dd.md) · *ft*
@@ -120,12 +133,14 @@
 - [Kamala Harris makes small business pitch with boost to start-up tax relief](4b0ee008-3dbd-4a13-97ff-cc4f8948c4de.md) · *ft*
 - [Who ate my lunch (hour)?](153a2989-d5a9-48a0-904e-b0da19b6d04b.md) · *ft*
 - [FirstFT: Russia built covert trade channel with India despite US warnings, leaked letters show](e24d325b-b8c4-4424-8898-a4d4ef809b56.md) · *ft*
+- [Mexico’s lower house backs controversial judicial reform](aa11810d-a15d-47f7-948b-eaceee2561f6.md) · *ft*
 - [Transcript: Boring but sexy (stocks)](e2c96896-f41f-40bb-b695-c670d6de0092.md) · *ft*
 - [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](00aa88b5-83a6-49a6-9980-d06176419494.md) · *ft*
 - [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](00eff11a-b0fc-40d8-80da-346657cc9a15.md) · *ft*
 - [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](0ccb3c29-7053-46bd-b5e3-ef1d6107631b.md) · *ft*
 - [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](16e5e612-a856-4467-957c-d2024f8bc5ac.md) · *ft*
 - [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](2a2be2e8-de04-4707-a5a1-cefefd3171e9.md) · *ft*
+- [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](2adc82d5-7f22-4ed4-8704-77da92d33272.md) · *ft*
 - [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](2d120a10-d745-4036-a451-fe73b3334912.md) · *ft*
 - [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](3130680c-4339-4f6a-8b3b-bb23f8c2d60c.md) · *ft*
 - [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](412d36ab-f557-4ac7-bd3f-aa17d933aefb.md) · *ft*
@@ -143,8 +158,10 @@
 - [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](921e39ab-c0c9-40d0-81a0-34d26bcb988c.md) · *ft*
 - [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](923b3293-d016-4460-8a84-0fb2d78efe82.md) · *ft*
 - [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](9780736f-3292-4835-a744-85114added98.md) · *ft*
+- [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](9d6bb457-3ece-4358-95c2-a0b860febbf7.md) · *ft*
 - [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](a0a116d7-6b05-445b-aef0-ba17dd063260.md) · *ft*
 - [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](a17180f6-d9dc-4bf3-baf4-41f6c7dcf0fd.md) · *ft*
+- [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](a1b36973-fc32-45ac-9d70-c591c13886da.md) · *ft*
 - [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](a27f64c5-61ca-409a-9625-652e795e0d75.md) · *ft*
 - [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](ae6422b3-3b1e-42fa-b6e6-fd0c2ab67d11.md) · *ft*
 - [News updates from September 4: Biden set to block Nippon Steel’s takeover of US Steel; US job openings hit 3-year low](af6a3d33-5165-4c14-9b68-3fbdd4812b55.md) · *ft*

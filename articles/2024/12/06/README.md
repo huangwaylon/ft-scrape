@@ -1,18 +1,93 @@
 # 2024-12-06
 
-14 articles · [December 2024](../README.md)
+89 articles · [December 2024](../README.md)
 
+- [Letter: Writing is on the wall for corporate sloganeers](07f37fd4-32ce-4c42-bc3b-690ade59a9b2.md) · *ft*
+- [Letter: While we are on the subject of woolly words . . .](e5d0e665-f607-4aa2-a1a1-159e5cff42aa.md) · *ft*
+- [Letter: Clean tech offers Europe a competitive advantage](7fff5e78-bd28-4418-b1ba-89f8ffa70dbc.md) · *ft*
+- [Letter: No more back­track­ing on green steel prom­ises](fdd11efe-7d8e-49a6-b8ea-c70439cb1610.md) · *ft*
+- [FT Crossword: Number 17,913](4725a9ba-fce5-424a-a5a2-a67185f558c3.md) · *ft*
+- [Letter: Semiconductors must be at heart of industrial plans](77c25524-34d1-4b31-91cc-44f1004d6f15.md) · *ft*
+- [Letter: Shein’s pursuit of London listing shows City’s allure](1a750751-088c-4fa4-9bcf-a1c6dd74f990.md) · *ft*
+- [Letter: Here’s a plug for electric trams and trolley buses in our cities](5fe6e466-8cc8-4d10-9461-e37f63c95f13.md) · *ft*
+- [Bitcoin hits $100,000 on back of Trump re-election](33308f4e-c7f8-470d-8086-0660dfece2a3.md) · *ft*
+- [South Korea’s ruling party warns president could impose martial law again](3c86889a-91a1-41e1-8a9d-566db9d5013c.md) · *ft*
+- [Trump picks Musk ally David Sacks as crypto and AI tsar](f5dc6972-b135-470b-8940-17e28c6ad02e.md) · *markets* (technology)
+- [Australia boosts loan for rare-earths refinery in bid to break China’s dominance](8105da5b-a901-44dd-bb15-d9a94ae403c0.md) · *markets*
+- [‘Crazy ideology’: US companies drop diversity efforts as conservative pressure mounts](e0064038-38cc-45e0-bf55-89f9d2f76f89.md) · *markets*
+- [Donald Trump picks former senator and CEO David Perdue for ambassador to China](1f683a80-3967-45ac-a829-d1e5707b7d3f.md) · *ft*
 - [The never-ending Trump effect on US stocks](11cfaba4-33fe-438c-8b1f-c61f20c91b7e.md) · *equities*
+- [Underused Singapore-China ETF link set for revamp in 2025](c638c635-9ca7-44d9-a368-2d38a2d092ff.md) · *markets*
+- [Trump tariffs a bigger concern than martial law crisis, says Korean central bank chief](f69b13be-6bc5-475e-89cc-5c6ccad5105b.md) · *ft*
+- [Eurotrash — unearthing a family’s collaboration and complacency](8f65e024-1afe-4b28-ab4f-b17d27b9a6cf.md) · *ft*
 - [FTAV’s further reading](bd3c7dfe-faa5-47a1-949a-3e4790a34bb3.md) · *alphaville*
+- [Marine Le Pen’s show of force puts France on notice](2cf7802e-d36d-43fa-bd92-49f422075a23.md) · *ft*
+- [A doughnut-sized ring and orcs teleported from a Kiss concert — 60 years of Tolkien on screen](668af5fb-efa9-44b2-a7be-e7373c0e8b94.md) · *ft*
+- [Germany’s ‘peace chancellor’ spars with rivals over Ukraine](b0e0e040-1edf-4b4a-9c94-9e2f55a75a02.md) · *ft*
 - [Why portfolio rebalancing isn’t zen](6e5a16e3-c35b-48ef-832b-24bfde64105f.md) · *equities*
+- [What Pat Gelsinger’s exit means for Intel and the US Chips Act](b9f847c6-eeb2-40f1-96fa-6ac6e647a7bf.md) · *technology*
+- [Artist Mr Bingo: ‘Nudism is the freest state you can be in’](f8bd9d63-d752-48c7-9485-4d577c74e12b.md) · *ft*
+- [The Big Question: is the US economy exceptional — or overhyped?](cd390f58-3e0e-448e-86e5-1550d4da1184.md) · *martin-wolf*
+- [How the chip war could turn under Trump](44084570-19a1-4049-8306-46a38648a0a4.md) · *technology*
+- [A €19bn masterclass in creative finance](f1ca842d-4273-4367-8b3a-b49c70f685b9.md) · *markets*
+- [UK’s largest estates pay an average of £9mn in inheritance tax](a7e48f1a-0d54-469f-b08a-00db5020eff8.md) · *ft*
+- [Stockpickers: Acquisitive groups such as DiscoverIE reap rewards](dc0faf9d-8028-447f-a2a8-051c57277d09.md) · *ft*
 - [Are ‘hero’ trusts the answer for income-seeking investors?](687a70a9-9fc3-4d62-b867-83ec3ac7b1f9.md) · *equities*
+- [Across Bordeaux in the footsteps of Britain’s wartime saboteurs](f8b6c9f3-765b-40a8-9da5-946660f2bbec.md) · *ft*
+- [What if the UK isn’t actually the sick man of Europe?](1409c952-28c0-4a3f-be90-493234a949b2.md) · *ft*
+- [Our massive holiday gift guide, and tips for a less stressful Christmas](3c667ed2-4ca9-4ed2-81a4-c81ab15eeb98.md) · *ft*
 - [Investors pour $140bn into US stock funds after Trump election victory](359a95ec-72b2-4e83-b16f-4778fc7f2834.md) · *equities*
+- [How South Korea’s army was rattled by president’s martial law order](f67a0208-1b03-4bd2-a5e7-7831f8cde292.md) · *ft*
+- [Why climate change will cause more people to flee to Europe](ded584c8-4d11-44b2-8635-8ff052280e7f.md) · *ft*
+- [The Trump market, a month in](0d9098b7-08e1-4ba9-aa6c-8b9c83d91df1.md) · *unhedged* (markets)
+- [Alternative data: what’s up with US payrolls?](1b0920cf-a182-4f36-93a0-4e01ca870541.md) · *ft*
+- [Housebuilder Berkeley reports fall in profits but signals market recovery](fbf77258-297b-43bb-9a41-085fb5274d06.md) · *ft*
+- [India central bank cuts growth forecast](7ebf0eb2-b41b-44c4-bd43-b15afba38667.md) · *ft*
 - [Vodafone’s black forest addiction](1d7d9c87-bd52-4108-b4be-6fb9bb81b2c2.md) · *alphaville*
+- [Growth in base pay at 32-year high supports Bank of Japan normalisation](bda815f8-067e-4f37-90d1-8e38bee0d05d.md) · *markets*
 - [Rio Tinto won’t easily ditch its dual structure, despite its lack of style](286e118b-598e-41f4-a570-bde195160d2e.md) · *lex*
+- [UnitedHealth shooting stokes mourning and glee on social media](79673e16-254f-4125-938b-b1d28683314f.md) · *technology*
+- [Russia warns citizens they may need to leave Syria](749e369f-aa4e-443c-9880-a0eaa7b4c59c.md) · *ft*
 - [Bears are dropping like flies](ddb483f5-5d7c-464f-86ba-2acabcf23867.md) · *equities*
+- [FT Weekend Quiz solutions](2768f535-58bd-47bd-8906-f4a48bcef644.md) · *ft*
+- [All the trimmings: ruffles and frills are pretty and practical](b57899a2-232e-4309-b612-18a5cdb2dabc.md) · *ft*
+- [Have yourself a (tastefully) tacky Christmas](8e69a754-86ec-41ff-8abf-23e97ab7849f.md) · *ft*
 - [Mainstream memecoins signal changing markets](69b19a05-f5f8-467d-88ec-da94c485643d.md) · *gillian-tett*
+- [The Forbidden Garden of Leningrad — a promise of new life amid war](ffa5f0d3-128a-4aba-b2d4-ccd1a83cc259.md) · *ft*
+- [FT Weekend Magazine Crossword Number 720](949b2e2f-06ad-4ac3-b5a5-08e2857b7ac2.md) · *ft*
+- [OpenAI seeks to unlock investment by ditching ‘AGI’ clause with Microsoft](2c14b89c-f363-4c2a-9dfc-13023b6bce65.md) · *technology*
+- [World Bank reaches $100bn funding target but faces Trump challenge](3b28ffdb-9af1-476c-b924-3b25eaf5ff8a.md) · *ft*
+- [McLaren’s Zak Brown: ‘If you don’t play the game, you get shoved off the track’](58ec49f6-479d-4ef7-801d-ed191a76a63b.md) · *ft*
+- [Hitachi chair warns UK train factory at risk unless HS2 northern leg revived](24f760c2-2f28-4e00-92cb-8185758de8ac.md) · *ft*
+- [EU strikes blockbuster trade deal with Mercosur](c2ab8d71-dac8-4eb8-819b-df561f016754.md) · *ft*
+- [US economy added 227,000 jobs in November](e57d516d-c89f-410f-a217-6e45c2fadd63.md) · *ft*
 - [The ‘year of the stockpicker’ revisited](34b1d212-0577-4c24-80dc-18bb4980c6a0.md) · *alphaville*
+- [Always follow the money with Trump](4d265941-22db-4ec4-8a46-00aa57464584.md) · *ft*
+- [The Devil Wears Prada review — a slim, superficial musical](3e71beb9-515b-4090-bbb8-9541177018b6.md) · *ft*
+- [Romania scraps presidential election after alleged Russian meddling](2248c05d-5536-4525-b0d2-330fc6140401.md) · *ft*
 - [Private credit’s wave of consolidation points to a toppy market](5b75b718-b96c-47bd-a4d7-3f9fced22f14.md) · *lex*
+- [Robust payrolls data reinforces strength of US labour market](e476b90d-f3a8-4f7f-9504-da708edf57eb.md) · *ft*
+- [Jane Street and Millennium settle legal dispute over trading strategy](da6eef56-09fb-4f9d-b8ed-79605ebacf73.md) · *markets*
+- [Trafigura used dozens of ‘high risk’ middlemen, court told in bribery case](8cfdb082-d218-4a3b-a8e2-c86e08bc0694.md) · *markets*
+- [Tory donor Lord Ranger and tech baron Lawrence Jones lose UK honours](3e017b8c-ab60-4106-b397-5fdd7aa8afcb.md) · *ft*
+- [Talking heads](16453deb-62ae-4d9d-8653-750d26530ddc.md) · *ft*
+- [Chinese entities lobby for contested mega embassy in London](7bfaac81-66bd-4e0e-9834-60005a4f73c4.md) · *ft*
 - [MicroStrategy’s secret sauce is volatility, not bitcoin](738546c5-a3f8-4d2a-ad49-ec1627dea1f7.md) · *equities*
+- [Where to buy your Christmas bottles? Head to Mayfair and St James’s](bea643bb-e3ad-4a76-a1f8-35a35b84909c.md) · *ft*
+- [Abu Mohammad al-Jolani, the Syrian rebel leader who overthrew the Assad regime](574cc17a-fa3a-411b-acb0-34fc032c7fe4.md) · *ft*
+- [Viaro Energy boss wins court case over North Sea ‘asset-stripping’ claims](2c234dc7-2680-4788-b374-dc46de52a510.md) · *markets*
+- [Donald Trump’s Middle East envoy met Israel and Qatar PMs to broker ceasefire](06845c2d-a980-41ea-a57f-6fa47d119ddc.md) · *ft*
+- [Dealmaker Ian Hannam sues Barrick Gold over role in Randgold merger](5f600779-150f-4e2e-a08e-34961d284359.md) · *ft*
+- [Iran ramping up highly enriched uranium stockpile, UN warns](aa270f73-b957-455e-bba3-f0238014aac8.md) · *ft*
 - [The use and misuse of the presidential pardon](b60da28d-146c-4bba-b7d9-c17af88c39ed.md) · *ft-view*
+- [Crédit Agricole lifts stake in Italy’s Banco BPM in blow to UniCredit bid](c15faacc-80c0-48e1-8f94-e6b19d65f975.md) · *ft*
+- [Letter: Dante had harsh words for fence-sitting centrists](f7dacac5-e395-4f7d-aca3-d2f8749124d8.md) · *ft*
+- [Letter: Korean cabbage numbers were hard to swallow](d16035f0-5277-48dd-84ae-c3dece9bfd7a.md) · *ft*
+- [Letter: Assisted dying bill is the last straw for government](2a4e8e74-e051-40b3-942b-65ad1008f5dd.md) · *ft*
+- [Letter: British farmers remain in a privileged position](9d135a3d-061b-4f7d-93b5-b9a2b9ae9fe7.md) · *ft*
+- [Letter: Germany must grapple with profound changes](f675279e-b55e-492c-8391-b29777aceffd.md) · *ft*
+- [Letter: Sheinbaum is leading Mexico down path to authoritarianism](dcc5c212-9291-4c39-8c8f-fa9fb75860ae.md) · *ft*
 - [German stock rally counters European gloom](d5990c57-501d-4783-a6f1-98ec20397004.md) · *equities*
+- [Can Donald Trump save TikTok?](50d6e131-188a-4d1d-85b7-a6d29ad56c60.md) · *technology*
+- [Canada bolsters Arctic security to counter Russia-China threat](2e95840e-a92b-4026-9bf6-f0e065ab44cf.md) · *ft*
+- [Suspect in UnitedHealth shooting thought to have left New York](84d34066-1dd9-44a5-a8e0-0a3ab3a55062.md) · *ft*

@@ -1,46 +1,71 @@
 # 2024-10-23
 
-103 articles · [October 2024](../README.md)
+154 articles · [October 2024](../README.md)
 
 - [Letter: Story of Martin Amis’s police escort experience](af427eca-3578-44a8-b9c7-a1a6298b6e2f.md) · *ft*
+- [Letter: Old banking axiom to make Karl Marx smile](fa2c2364-4806-4816-a780-85d19cbdb96a.md) · *ft*
+- [Letter: A plan to end the Iran crisis worthy of Pangloss](0b7f8b54-bc43-44a4-ad51-fc024bb789c5.md) · *ft*
 - [Letter: Truth is, tenants are better off as owner-occupiers](f19907f4-3e43-464e-8814-c5b35aaab2c9.md) · *ft*
+- [Letter: Azerbaijan’s climate role is part of a regional peace bid](476e99f9-ef56-4bd9-be09-d3a1dfa6f99e.md) · *ft*
+- [Letter: Renewables, not fossil fuels, are Africa’s best bet](3932b1d4-1c6f-4814-aee6-481bd14efb99.md) · *ft*
 - [Letter: Even Nobel winners sometimes rely on serendipitous discovery](9341bd38-006a-4b33-b423-1b59265d6248.md) · *ft*
+- [Xi Jinping tightens stranglehold on China’s academia](ec275362-792d-4880-b53f-229040a4f0b4.md) · *ft*
 - [Donald Trump’s ex-chief of staff John Kelly says he is a fascist and would govern as a dictator](bf783ca6-ba1b-42a0-b4fb-61bd2dadece4.md) · *ft*
 - [The tech entrepreneurs translating their business success to philanthropy](cf186d7a-ee0f-4087-b253-7618922c32bb.md) · *technology*
 - [Investors pile into emerging-market funds that cut out China](d0631629-568e-4fe6-adb2-b7b8395c91f4.md) · *equities*
 - [Inter-American Development Bank offloads risk on $1bn of loans](339b8ed2-b201-424b-837d-5b7fc9e74d41.md) · *markets*
+- [Arm cancels Qualcomm’s chip design licence amid legal dispute](9f638080-a406-4f53-a3c6-d5f321c3d042.md) · *technology*
 - [An activist tried to take on Pfizer. Then things got messy](1d61a870-18dd-43c4-9ce9-a312c1ba296f.md) · *ft*
 - [Bringing the fungi kingdom out of the dark](a23e7a35-8d08-4553-a9f0-ca059be5405a.md) · *ft*
+- [Labour to end profit incentive for rail operators in run-up to nationalisation](b07cae60-42dc-49e1-92bd-cecbee60c26d.md) · *ft*
 - [Can you beat 5 per cent with UK dividend shares?](c23e70c4-dc26-4ccd-b861-a5bd3f9643d2.md) · *equities*
 - [Deloitte axes 250 UK employees in performance-related cull](c6c83d6d-505d-4d41-87c7-b41ff21acf84.md) · *ft*
 - [Can I replace the executors of my mother’s estate?](438e8e9e-c04c-4ef2-a75f-ee92fa695544.md) · *ft*
+- [Japan maintains cautious stance on crypto ETFs](499131cf-4a75-48fb-b7d3-1c10cd40311c.md) · *markets*
 - [The visionary architects planting nature into the foundations](482f8beb-aa03-41dd-b33e-759662bfac5d.md) · *ft*
 - [How a Palestinian and an Israeli united to document West Bank demolitions](94ecce61-87fb-49b4-a121-f3f2031a23e3.md) · *ft*
 - [Can the private sector deliver Labour’s housebuilding boom?](e54c01fb-59cb-4064-997f-6c77546543fa.md) · *ft*
+- [Franciacorta uncorked: discovering Italy’s answer to Champagne](e294d041-644f-45e7-b52d-859bd26d8990.md) · *ft*
 - [Russian oligarch still owned Italian resort months after sanctions, filing shows](8123531c-510f-4f49-bcf5-25401c98ab88.md) · *ft*
+- [Policymakers should not exacerbate the risks of deglobalisation](3edb01ba-5e21-41cf-a83d-519f22aeb05e.md) · *markets*
 - [How Picasso’s friend Heinz Berggruen amassed one of the world’s great private art collections](3ef58f2c-094f-473c-a537-4b3c5c4b9d0c.md) · *ft*
 - [‘Everyone will feel some pain’: growth perils of French budget](4146553d-5dea-40fb-ba27-394944489bca.md) · *ft*
+- [HSBC: how simple becomes complicated](62cc315e-a342-4610-9607-bb7badb196a4.md) · *ft*
 - [Aspen, where art, aspiration and altitude collide](3e2515e5-5467-4113-a36f-c7e15318d241.md) · *ft*
 - [My unpatriotic portfolio shame](338eb3d2-ea7d-4a6b-9ab0-91201c9f3997.md) · *equities*
 - [Everything you always wanted to know about bonds (but were afraid to ask)](b226d5e2-d115-4dd7-b74d-a5de42db8515.md) · *alphaville*
+- [The Tour de Parador: exploring Spain’s fabulous historic hotels by bike](fb92f6a8-f66c-4421-9ee7-1e26428f3e8a.md) · *ft*
 - [Radio Free Afghanistan — the Taliban, the tribal warlords and the TV tycoon](c975ac82-dd21-4551-ab15-ce85793d22ed.md) · *ft*
 - [Pressure mounts on VW to finally confront the reality of restructuring](d9c84cad-8023-44a9-b659-0ec5fc14b3a4.md) · *ft*
+- [UK ministers explore using break clauses in asylum housing contracts](27aab256-807f-4a3d-bc54-8f302e468e9a.md) · *ft*
 - [Could anger over abortion rights swing the US election against Trump?](3096515e-4796-4775-8a20-fa5cfe7a7b6c.md) · *ft*
+- [Transcript: An activist tried to take on Pfizer. Then things got messy](d630d8f5-097f-4e7a-b50e-a26e90741fb1.md) · *ft*
 - [Transcript: How to network without being inauthentic](102174b8-488b-47bd-8dd3-4adcf09556fe.md) · *ft*
+- [Transcript: HSBC’s east-west split](ab4c0c11-7c08-47cf-9776-7fa92a12ffc5.md) · *ft*
+- [Why the EU needs to close the gaps in its leaky sanctions regime](8a38d10c-772b-4578-b71c-3de094539043.md) · *ft*
 - [The term premium and the bond vigilantes](79977c39-d03f-4af2-a31e-3f320af69f0a.md) · *unhedged*
+- [How is Javier Milei performing after nearly 11 months in office?](dfd94c80-47d2-4b34-a382-e6fe2c244361.md) · *ft*
+- [The Patagonian shale riches driving Argentina to an energy surplus](437a3a5f-4064-444a-b6da-7bb5aba5956b.md) · *markets*
 - [Salta: the new high-altitude wine frontier](444f13c3-f8e0-4e18-a5b6-c76fd1ba519b.md) · *ft*
 - [Global copper rush draws investors to Argentina’s untapped deposits](e9bb11f0-1203-47f0-97a8-6cfda2f47956.md) · *markets*
+- [Patagonian tourism numbers sparks concerns over sustainability](3ec93e50-5044-4b7b-ab8e-f9a15790ae9c.md) · *ft*
 - [Milei’s pivot from radical outsider to pragmatist](d7e1f9ce-e848-456e-97dd-447cfec4ce9c.md) · *ft*
+- [Argentina’s economy minister strikes defiant note on default risk](ae822056-66d9-43fe-b76f-da8e88780c85.md) · *markets*
 - [The hidden billions Argentines hold outside their financial system](f344b465-9f2a-49f0-bf2a-1ee8cfc17135.md) · *markets*
 - [FTAV’s further reading](be3ba1b0-ad0e-47ce-812e-2299529fbd75.md) · *alphaville*
 - [Deutsche Bank warns of rising bad loan provisions](609cbd3a-12b8-4a5b-9fdb-f01e85524636.md) · *equities*
+- [Lloyds beats earnings forecasts as lending rises](ae54bc84-3656-49fd-8959-e83bc9c6c74b.md) · *ft*
+- [Volvo Cars says it will not support Northvolt as it slashes sales guidance](95163040-43e7-4822-be94-b40baf2bfcdd.md) · *ft*
 - [Heathrow says resumed dividends ‘probable’ as it raises forecasts](a3c20601-f376-47d8-bba8-037b29189548.md) · *ft*
 - [A Trump victory would end ‘normal’ politics between UK and US](820ab317-a479-4c1f-8538-c9b2dc263ef1.md) · *ft*
+- [WPP returns to sales growth but warns over economic uncertainty](3f2ef79d-57bb-4004-b2fe-09cdde2f7d3c.md) · *ft*
 - [Tokyo Metro is not offering a high-speed ride](ccfcfde5-1207-41b6-b478-4359820706d8.md) · *lex*
 - [Open banking challenges America’s cozy lenders’ club](0197a3af-89ae-49b6-9dd4-55e3e5592fa9.md) · *lex*
 - [An artists’ trail around St Ives and Newlyn](6b91657b-8db8-4ccf-ac37-a9e34a920e54.md) · *ft*
 - [Recipe: this Halloween, do better by pumpkin](897286fb-6305-477b-9463-4f765f333e5a.md) · *ft*
 - [US urges Israel to end war in Gaza](c9742722-e02f-4972-9c5f-097997a91b80.md) · *ft*
+- [The Federal Reserve should beware of wishing on an R-star](6a67074f-7576-4735-845d-8f1ac0ace827.md) · *ft*
+- [The tragedy of a 50-50 America](a29d4815-2a77-4acc-9375-c441ed7ca5bb.md) · *ft*
 - [HSBC east-west overhaul reignites break-up debate](6b537be2-629f-4153-bc95-5b3f840fed62.md) · *ft*
 - [Medici reimagined for the 21st century — and beyond](a1ca7793-6b68-45cc-a321-681a66e006d9.md) · *ft*
 - [Five takeaways on the state of biodiversity finance](b9917467-97a3-4e7b-8a7b-ceecc279a5ab.md) · *markets*
@@ -49,35 +74,56 @@
 - [RIP John ‘Mac’ McQuown, the OG quant](652a3456-eb50-4802-a72d-57a0f47c8665.md) · *alphaville*
 - [Nigeria drops money laundering charges against detained Binance executive](21eb837a-e316-4995-a339-d20048d31e88.md) · *markets*
 - [ECB’s October pivot opens the door to faster path of rate adjustment](14768e39-1971-471e-8d14-14710766d3a3.md) · *ft*
+- [Cocaine-related fatalities surge as England and Wales report record drug deaths](9d668480-87e4-4eb9-a095-a8f0a6895eae.md) · *ft*
 - [Germany’s chip ambitions hit after US tech group shelves plant plans](b31d96e7-9c1c-44d9-b358-ebe8ce7842c1.md) · *technology*
 - [‘Thousands’ of North Korean troops to fight in Russia](54431ddb-45b3-4199-a026-021d90e4dccd.md) · *ft*
+- [Bank of Canada resorts to jumbo rate cut as growth falters](cd9ef4da-0d81-40d2-b8cd-7d1fab89c5dc.md) · *ft*
+- [Maurizio and Daniele Pollini’s Schubert album is both a celebration and a farewell](bd1f4dcd-1b24-4962-bd12-8ad963ab1828.md) · *ft*
 - [Deutsche Bank is a long way off playing German consolidator](a5342acb-f91f-40b4-9008-b784a532b20a.md) · *lex*
 - [Addison Lee to be bought by Singapore-listed group in £269mn deal](452db444-8934-40c2-b0d8-2d4eab5967b9.md) · *ft*
 - [Karl Ove Knausgaard’s The Third Realm — flying demons and satanic rock bands](c3bd0401-70b4-4606-8f94-1ec2cc09b6bc.md) · *ft*
 - [Xi Jinping’s meeting with Narendra Modi signals China-India thaw](8e401438-5c6b-401e-b49b-e88dff54e40e.md) · *ft*
+- [Scientists develop DNA technology in data storage breakthrough](d8db5a72-58c0-4757-8db6-7352b785c0e3.md) · *technology*
 - [Governments should crowdsource defence innovation](703e49ee-eb3c-414c-90ca-f3320f869c75.md) · *ft*
+- [Turkey carries out strikes in northern Iraq and Syria after ‘terrorist attack’](87c73485-3505-42cf-9b2c-2d29c7744701.md) · *ft*
+- [US finalises $20bn loan to Ukraine](c1827151-ea92-4a57-854e-c2b0ad8a3958.md) · *ft*
 - [Goldman Sachs and Apple to pay $89mn in US fines over credit card programme](f6961ea0-e33a-4562-b5f1-abd3e7ab76b7.md) · *markets* (technology)
+- [Rachel Reeves wraps up ‘grim’ UK spending talks amid council bankruptcy fears](954d33a0-6291-4dbb-96c6-f19bc93959f2.md) · *ft*
+- [Russian arms group warns it may halt exports as Ukraine war demands surge](b81b340d-3b24-4c90-81d3-e29e281f85f7.md) · *ft*
 - [The Royal Ballet’s Encounters review — fine soloists shine in playful, witty works](06c9be0b-6ef2-4f2d-968b-cd0b8ea91bf1.md) · *ft*
 - [What We Talk About When We Talk About Anne Frank review — darkly comic and riveting](0b4fd407-78d8-42c1-a8c8-ff9454634fdc.md) · *ft*
 - [Keir Starmer rejects calls for slavery reparations ahead of Commonwealth summit](f3c02781-8fcf-41df-acaf-07fd7b9f682b.md) · *ft*
 - [Laura Marling: Patterns in Repeat album review — an intriguing mix of poise and freedom](d8ef77e4-6873-4862-abdd-912c295ec81b.md) · *ft*
+- [Want happy staff? Coach them](3ae8534f-1aff-4142-bf1d-dff1d91c02c7.md) · *technology*
+- [Immanuel Wilkins: Blues Blood album review — kaleidoscope of song, improvised jazz and spoken word](19eb11d9-17a1-4adc-886f-323df8b148e7.md) · *ft*
 - [Kering warns on profit as Gucci sales plunge](724e3bcf-970e-4778-bfcd-6833dfda0269.md) · *ft*
+- [EU unblocks funds for Slovakia after U-turn on fraud sentences](eb9871d5-09bc-49c3-a833-7c95272cfef5.md) · *ft*
 - [When venture capitalism goes wrong](9ec4a461-8f03-42c3-807f-e07774b302a7.md) · *ft-view*
+- [Amyl and the Sniffers: Cartoon Darkness review — Aussie punk rockers make a racket on their latest album](efa68f95-3064-44fd-aa23-22a6bb5e0864.md) · *ft*
 - [Boeing wants to be iconic — but not like before](3a76b9fa-5c43-4e62-89d4-5bae62ca2429.md) · *lex*
+- [IB TOK class: How to read a riot](a126bc0f-de05-4bfb-b80f-9dd38a0ef121.md) · *ft*
 - [Kamala Harris says ‘unhinged’ Donald Trump is a threat to US democracy](b79ac713-7306-41cf-b7ae-f869b2e5147c.md) · *ft*
+- [IB TOK class: Chats with AI bots found to damp conspiracy theory beliefs](b4fbeb91-b094-49db-9af6-1294153d4162.md) · *ft*
 - [Beige book indicates US economy moderating slowly](4a45e778-766b-461c-afed-9cdbc3fe5f4b.md) · *ft*
+- [UK civil servants told to work three days a week in the office](585a4147-9a9f-40a9-8128-8872cf6af483.md) · *ft*
 - [Tesla shares leap 22% after Elon Musk predicts sales rebound](b49d53e4-631a-402f-9dc1-d22f708f97fe.md) · *technology*
+- [UK inflation fading faster than expected, says BoE governor](df2191ce-9a34-4a7b-901c-3513db25d585.md) · *ft*
 - [FirstFT: Trump edges ahead of Harris in FT-Michigan Ross poll on economy](b8e08bf8-a099-4b80-83e7-5dd4c2ae4388.md) · *ft*
 - [Intesa Sanpaolo unveils plans to cut 9,000 jobs](75b3ac76-3014-4194-8d98-a2ace128306a.md) · *ft*
 - [UK amends football regulator bill over concerns of state interference](f31ba345-fea5-47d1-bcbc-467d589514bf.md) · *ft*
+- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](1139c58f-7cda-4176-8a39-a924caf0465d.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](2e859437-13ee-4698-9738-c0d93877518c.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](34b8f0be-c8c0-4cec-9b90-b9954f95a573.md) · *ft*
+- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](35ca698a-5759-4b7a-916c-85076dcac1dd.md) · *ft*
+- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](36a10554-5e00-4a0d-8edd-3f2fc11a8a53.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](3aa8f423-b94e-402c-91f4-eb29e4b8ee48.md) · *ft*
+- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](3e516c27-3418-4a61-ac09-dbdab2f0de86.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](44ec8bdd-7a97-460f-8622-7ed28a0a9388.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](5283f7fc-1986-4357-8f49-bd9a83833968.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](571f1a0a-46bb-411e-b8eb-21993c882dea.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](5a08ba03-d303-47b2-a9e7-20d75573f694.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](5c849eae-175b-4372-8ae8-a224aecff817.md) · *ft*
+- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](5dce1450-98a8-4bc5-bf21-543e9d9ae73e.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](5fe2928f-dc0d-478f-bcbc-9cf34c677133.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](606a3c8e-dd5c-41f0-8e1d-33727c4ad02b.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](7093681d-3a21-4ac1-aa8c-b43d903937f1.md) · *ft*
@@ -85,7 +131,9 @@
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](7d0a4363-0c47-453a-8654-b99a31fc611f.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](7ee3a269-2447-4e61-8b4c-42d20ed02f87.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](8a105515-f2b5-4e74-8527-47b660eb4230.md) · *ft*
+- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](914ac83e-79da-484e-8526-c3add5148397.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](93e439cd-3d01-44fa-a117-ea9306f7dc0d.md) · *ft*
+- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](9c8cd709-b2c2-4ac2-80e4-cbda54bd6391.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](a1acde31-bff0-47e4-bdb0-d0ffa0f9b44b.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](a4d35b2c-1201-4c91-8612-85817abb6f4e.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](aab1e20a-075c-4486-add2-e99be2707629.md) · *ft*
@@ -93,9 +141,11 @@
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](c50ed71d-1c86-4c09-b829-d98f387c963c.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](d625363c-4255-4fd3-badd-b0ccb6b4394d.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](da80ae5e-1ace-4126-87c0-b2a96d8bf5a8.md) · *ft*
+- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](dae667e6-ac6a-4527-8420-4855fe1cdf4f.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](dafd0f1b-e2d1-4bfa-a033-fd5ebd3dd6d7.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](e130be8c-2369-4e38-b8f2-5415c7badb74.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](e8ae8631-78b1-40c4-b587-ae8616e962f4.md) · *ft*
+- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](f3ccb470-62b2-448f-a70d-74408d5c407a.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](f5fb36c9-b85d-404e-acc8-d37c44d76fab.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](f61efbfd-0e83-4bd5-a494-9e7b91456134.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](fa5b3ccd-32d3-45ca-bce8-cf1a42e8c197.md) · *ft*
@@ -104,4 +154,5 @@
 - [FT Crossword: Number 17,876](de974735-b9a1-44bd-aa71-848452ba0b7b.md) · *ft*
 - [‘Misguided fears’ of nanny state to blame for obesity crisis, peers warn](e2168d2b-2282-4eac-84c2-6f9187456b21.md) · *ft*
 - [Japan’s stock market is producing too many ‘punycorns’](48a66925-64b7-429c-a3b2-b5192e07ec7f.md) · *markets* (technology)
+- [Special needs support in England is financially ‘unsustainable’, report finds](d8d9323a-450f-47b5-acf9-105959837259.md) · *ft*
 - [Trump accuses UK Labour Party of interference in US election](f8ee3d0d-8242-409d-9831-baaf7764e61e.md) · *ft*

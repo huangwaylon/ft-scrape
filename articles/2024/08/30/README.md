@@ -1,6 +1,6 @@
 # 2024-08-30
 
-111 articles · [August 2024](../README.md)
+117 articles · [August 2024](../README.md)
 
 - [Letter: Uncomfortable questions about digital infrastructure](eb61e1f5-91e8-4d2a-8eff-6652608c3d45.md) · *ft*
 - [Letter: UK tokenisation leadership requires separate regulator](b14f5e4f-0e01-41cf-a7fe-3bec8a83a629.md) · *ft*
@@ -13,6 +13,7 @@
 - [Letter: Biden’s Afghan withdrawal versus Carter’s Korean exit](ddb2ee8b-0ca0-4b85-acc7-14e5a22ada9b.md) · *ft*
 - [The ABCs of CBDCs](62edfca2-9371-4a0a-9ff8-ec32dfdfe354.md) · *ft*
 - [Culture chat: Watching ‘Emily in Paris’ despite ourselves](5e70d31a-81b2-4723-be03-8bf8a6eba3f4.md) · *ft*
+- [Letter: Why Ukraine’s debt restructuring works and Argentina’s doesn’t](7a5f64f3-b07b-443a-8646-a96ca6af513b.md) · *ft*
 - [The surprisingly wearable wonder of suede](aebbfe8b-67c9-47be-a552-89af4eea6cb1.md) · *ft*
 - [Doechii is irreverent, raunchy and hilarious on Alligator Bites Never Heal — album review](43bc24a9-3336-4fc3-817b-f6d9aea46a46.md) · *ft*
 - [Perfumer Sarah McCartney is making the arts smell good](dd1e7789-57d8-4442-a0fa-253e343cf44d.md) · *ft*
@@ -35,6 +36,7 @@
 - [Macron’s temporising keeps a divided France on edge](3ff150fc-680a-4f86-aba5-bea0e1984272.md) · *ft*
 - [It is time to tilt portfolios more into bonds](fc5cec4d-6c61-4d80-8bea-95447d18318a.md) · *markets*
 - [Bill Ackman gears up for an IPO comeback](2a72e6b5-5d17-4fa7-a7cc-bdf741f62eae.md) · *markets*
+- [Inheritance tax: how to prepare for the Great Wealth Transfer](dc565eac-2b18-47f8-8378-8818ac9c3eae.md) · *ft*
 - [When will emerging stocks finally emerge?](f31058e6-8e0e-41dd-a8e5-cc2dec9b04c0.md) · *ft*
 - [‘It’s not a white cube feeling’: the story behind a Provençal gallery-apartment](3213d14c-9fcd-4871-8950-e1e99136de92.md) · *ft*
 - [Misinformed about misinformation](4b2ee578-0085-465f-b112-e8ad9061f14b.md) · *ft*
@@ -49,6 +51,7 @@
 - [FTAV’s Friday chart quiz](4c34ebb6-54d0-42c5-9992-386222cd3688.md) · *alphaville*
 - [Australian bank weighs ban on office-hours drinking after trader misbehaviour](79488977-c28f-42f6-a988-8f1305c98e5e.md) · *ft*
 - [Kemi Badenoch’s appeal to Tories is a double-edged sword](bed08cc9-6c2a-491c-adf9-da1ebf0f6be0.md) · *ft*
+- [‘I was collateral damage’ – an interview with Evgeny Lebedev](c2872cf7-f887-44a7-8e57-bb66020c0b04.md) · *ft*
 - [How to spend it in September](3e1b7f64-3f5c-4209-ba14-47fafab48dfa.md) · *ft*
 - [Germany deports Afghans for first time since Taliban’s return to power](ac9ab4a1-ad5c-4f08-b63f-1e9017b86d16.md) · *ft*
 - [Eurozone inflation falls to 2.2% in August](06f2fa8a-2ec7-40ac-8f5b-baf4c6786964.md) · *ft*
@@ -58,12 +61,14 @@
 - [‘The beef is settled’: the club taking grudge fights off the street](2c940528-8070-4d67-af7f-41a066eb451f.md) · *ft*
 - [Slow pace of Eurozone disinflation will not derail September cut](d774459f-0151-4995-99b0-426f1af78164.md) · *ft*
 - [What’s the chancellor’s next move going to be with my pension?](2e0f3f28-9b78-4a78-94af-42e59d451a7b.md) · *ft*
+- [Wealthy families see value in drafting agreements to stop inheritance feuds](2c8b2a1a-58bb-4df5-94a2-c41cb485c167.md) · *ft*
 - [A Piece of Work — Simon Russell Beale on a career spent playing Shakespearean roles](d61be278-116b-4e1b-81c2-718b70df0ba0.md) · *ft*
 - [‘Nuclear revival’ priced into a potential Harris administration](fde6da44-8294-4a94-a9a7-b0dc48b6f586.md) · *markets*
 - [Listed home conundrum? Call in the heritage investigators . . .](bcb89b9f-194f-4afb-8a17-41057b9cbab1.md) · *ft*
 - [Economist Eugene Fama: ‘Efficient markets is a hypothesis. It’s not reality’](ec06fe06-6150-4f39-8175-37b9b61a5520.md) · *ft*
 - [The Spy Who Came in from the Cold theatre review — tense noirish adaptation of John le Carré thriller](1f789aeb-747f-4a32-a980-339d8a12f5f1.md) · *ft*
 - [FT Weekend Quiz solutions](da720637-d2db-48b6-ab0e-86be70188969.md) · *ft*
+- [FT Weekend Quiz: the Yihequan, Ballard Berkeley character and a Christmas cocktail](928d99ea-8bcf-43b5-98a7-f527c8d662da.md) · *ft*
 - [FT Weekend Magazine Crossword Number 706](b367f39a-1c19-4bb3-ac06-52b3ad664611.md) · *ft*
 - [Barry Manilow countersues Hipgnosis in bonus dispute](6f61b1e5-bee1-4009-9055-fba146aef95e.md) · *ft*
 - [Ubisoft needs a stellar launch of ‘Star Wars Outlaws’](41c329a6-55fc-49c9-a907-90c5d05652c9.md) · *lex*
@@ -94,6 +99,7 @@
 - [Eton College to pass on full cost of VAT on fees to parents](1f7bb897-02ca-411b-b0a8-1edbc4383ae8.md) · *ft*
 - [Regulator launches probe into Whitehall appointments after Labour cronyism row](b568fcb6-2120-4063-8fce-a4a74218ee00.md) · *ft*
 - [OpenAI weighs changes to corporate structure amid latest funding talks](841f6e58-b1bb-4c8e-bce0-a4c0b46ee2f8.md) · *technology*
+- [Volodymyr Zelenskyy sacks air force chief after top pilot killed in F-16 crash](1a9ed9df-857f-4bc3-a3dd-5d3de176c8e7.md) · *ft*
 - [BC Partners buys a stake in sports agency GSE Worldwide](d7ec7f40-89d6-4e03-ac07-c0abbe073a80.md) · *markets*
 - [Transcript: Labour’s descent into ‘miserabilism’](ec744b0e-40ef-43a8-88e0-569d6672fb54.md) · *ft*
 - [Letter: Remember, it’s heat not light that insects crave](6631c4c8-d480-42cc-ae62-cd70bf476b4d.md) · *ft*

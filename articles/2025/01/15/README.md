@@ -1,16 +1,74 @@
 # 2025-01-15
 
-12 articles · [January 2025](../README.md)
+70 articles · [January 2025](../README.md)
 
+- [Letter: Praise for a columnist who digs behind the headlines](bfa2d9b5-950c-4922-b665-51d9a1a6d631.md) · *ft*
+- [Letter: British business naivety on China is nothing new](a78d6240-89ec-4c7d-9d6c-2a78ffdba59d.md) · *ft*
+- [Letter: School boards exacerbate America’s literacy crisis](b2e2d5f0-5f84-4eac-9c20-d2116d114adb.md) · *ft*
+- [Letter: Singing from same hymn sheet Greenland-style](9d6f3338-f9f6-4f6e-8dfe-c442d07f0c6a.md) · *ft*
+- [Transcript: The science of better workplace conversations](a058df24-22bf-4537-b171-2da604efcdc6.md) · *ft*
+- [Not everyone will win in Trump's M&A revival](7d3ddb3a-af37-4ed4-b1db-c8d2db457a14.md) · *ft*
+- [Pressure mounts on BP chief as investor patience wanes](bb875846-2e3b-478a-bb6c-294b117f55d7.md) · *markets*
+- [Jonathan Ruffer fails to beat cash after bet on US market crash](be93f90e-138e-454c-a0c6-9b8ebc01c072.md) · *markets* (equities)
 - [Investors pour billions into S&P equal weight fund as tech fears rise](47e6a03d-b4b8-4193-9994-da67a0eb75b3.md) · *equities*
+- [British activist investor seeks to disrupt Singapore’s Great Eastern takeover](83234e63-336a-4815-9194-984cec2615dd.md) · *markets*
+- [The Taiwan Story by Kerry Brown — the case for stalemate](f79a3338-2bcf-4331-b3c8-fcd1146fed40.md) · *ft*
 - [The two key risks facing investors](13eb35f1-b82c-41a7-9804-06ec34e34e59.md) · *equities*
+- [Bond vigilantes are overexcited (again)](be25874e-3f86-41a7-84e5-06ea9bb6817e.md) · *markets*
+- [UK property insurance payouts hit highest level since 2007](cbcdff3c-1d5d-43d5-8800-804c0e1d5433.md) · *ft*
 - [Emerging market stocks slide on Trump tariff threats and strong dollar](2670a387-e621-4e8f-9520-479dfc855fe6.md) · *equities*
+- [Saudi Aramco to expand investments in lithium as it diversifies from oil](d34952bc-f103-4f30-bdf9-363a37e5c610.md) · *markets*
+- [Transcript: Not everyone will win in Trump’s M&A revival](08c80bc9-4023-4d8d-b9b2-4bc823d21b5e.md) · *ft*
+- [South Africa arrests over 100 illegal miners after underground rescue](011e30e4-3ed7-41a6-9573-7e331f12460e.md) · *ft*
+- [Thames Water plans to raise bosses’ pay in response to bonus caps](6b6e9b4b-4e22-4f6e-be53-5d945eeec865.md) · *ft*
 - [Small nuclear reactors are coming, but big is still better](55615738-682a-4eec-b9b3-f6b7652b27ce.md) · *lex*
+- [The China commodities supercycle is over. Will there be another?](8ae50718-31ce-4e18-8491-33a600bbd3a5.md) · *markets*
+- [FT readers: your top airport lounges](b7096611-72fe-4776-9ce0-b840a8e44b86.md) · *ft*
 - [FTAV’s further reading](8bd34124-ccde-4250-9c19-6b13a6245e39.md) · *alphaville*
+- [European industry chief warns tariffs should be ‘something of the past’](d9436f17-1e3d-4e55-863d-a2a3e9ac56f3.md) · *ft*
 - [Is the UK cheap?](45c05660-00e9-47e8-bed9-4866daa0a66e.md) · *unhedged*
+- [UK inflation unexpectedly slows to 2.5% in December](7b67c673-03f8-49bf-8430-f283065ed07a.md) · *ft*
+- [Employment, not prices, will shape Bank of England rates as tax rises bite](5572daaa-a540-4b29-a4cd-b55cfa0eb445.md) · *ft*
+- [German economy shrinks for second consecutive year](1c377688-5ddf-4e31-95d9-15de1e5df2af.md) · *ft*
+- [Badenoch’s call for new grooming gangs probe reflects old fixations](73b4ba88-c691-44d2-b86d-4006f0b3fbc3.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](04b8d0b0-6f67-4457-95dc-7dfadd1d0f33.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](11628d92-5f14-4536-99f8-233fe4b2f926.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](2ab6bf62-85c9-468f-a9b8-702bedaa9edc.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](2febf6e4-772d-48b4-9bdd-9ee1d78bc2a7.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](39e2ab82-163f-45cd-9506-87d67752c873.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](58144a4f-f746-47d3-8399-c864bf465042.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](63b01ccd-45f9-45a1-b52b-7ed9ef5703f2.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](915ad5b3-2292-45df-833f-a75f6501a2a7.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](917f1ca3-284a-43ed-8bca-6787ec43d05b.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](97180df9-8b63-4113-8d73-e2ac7d2afec2.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](9e85f230-3d56-48c0-a8ee-ab566ce22d66.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](aa76450a-546a-43b7-85b7-bec209798c29.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](cd4ff294-9030-4753-96e2-97908431b44e.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](d77320b7-dc8c-4ef7-a12f-be0fa03a7266.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](dec05f80-5eef-4d92-880e-6d34a2a82d10.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](e39e2386-4938-4eab-b747-40a54907581f.md) · *ft*
+- [US bank earnings as it happened: Shares jump as investors cheer bumper results](e95a2ece-a182-40fb-8def-1b7ec84fa4c1.md) · *ft*
+- [Recipe Club: how to pull your own biangbiang noodles](b11f610a-e705-4eef-b240-0fc0ebc4e204.md) · *ft*
+- [Indonesia unexpectedly cuts rates and lowers growth forecast](92785b89-e2fa-4fc5-bcb7-bb40332fec93.md) · *markets*
+- [World Bank approves 10-year $20bn Pakistan lending package](6a823c82-9f38-4459-b017-0ca798a2b39c.md) · *ft*
+- [Lloyds to cut 500 jobs and close two offices](a43b7019-f59a-4ea2-acd7-331d826369c7.md) · *ft*
+- [The Lost Music of Auschwitz TV review — haunting story of inmate orchestras](da0ebee1-2fa9-46ab-a750-46e25c3840f8.md) · *ft*
+- [Corinthia Brussels: Belgium’s grandest hotel is back](a2d1950b-9c7f-4855-aa0d-e15c3e2345b4.md) · *ft*
 - [Wall Street stocks post biggest rally since Donald Trump’s election victory](49a782ea-b571-436d-9061-d09967285bae.md) · *equities*
+- [Apollo gives chief Marc Rowan five more years](aec93400-d188-41e9-9ea8-f9a7ae7805f9.md) · *ft*
+- [Airlines face disruption over less durable planes, warns leasing chief](61a6d6c7-e684-4ae5-9f0e-3cbeba8894b3.md) · *ft*
+- [Germany moves towards armed forces shooting down spy drones](9af82084-eb52-4170-8069-8e71dd117f2c.md) · *technology*
+- [Mixed December CPI strengthens case for Fed caution](4cff782a-a9de-40fe-850d-98edd99b75c4.md) · *ft*
 - [While Silicon Valley bows to Trump, Wall Street doesn’t need to](2f95bd23-bc05-4f1b-8f49-d628f483bdb5.md) · *lex*
+- [Rose Gray: Louder, Please album review — the exuberance of being young](2e854873-c860-4e83-b123-af7b1d1c3505.md) · *ft*
+- [How to become a ‘superworker’](5ada5b3b-d10d-4e89-82eb-914fd2411608.md) · *technology*
+- [Gaza ceasefire announced after 15 months of war](e35b08ad-f4a8-4de9-b812-a2c51dab15db.md) · *ft*
 - [Quality control merger fails investor smell test](5399b989-f483-4b80-b0df-84abd711cd70.md) · *lex*
 - [UK investment trusts are bad. What makes Boaz better?](3136abea-6218-4a34-a76e-693741c41a81.md) · *alphaville*
+- [Donald Trump’s policy pledges unleashing ‘animal spirits’, Wall Street bankers say](54f93b51-7769-41ec-8015-52780dba69f1.md) · *ft*
 - [The costly calamity in Los Angeles](1ada4ad5-d992-42a2-89d9-99063883f91d.md) · *ft-view*
 - [Continental Europe avoiding London’s listings ‘exodus’, says Euronext chief](4f075874-6e96-414e-b637-10d27dfd5782.md) · *equities*
+- [Airbus chief urges closer ties between Europe’s rival fighter jet projects](fc50fe7d-4e4f-427c-b1b3-ec9e81e62f10.md) · *ft*
+- [Donald Trump helped secure an Israel-Hamas ceasefire deal. Can it last?](a9a1a6fd-c91c-4dd1-8d09-2bee7486a7ee.md) · *ft*
+- [FirstFT: Benjamin Netanyahu accuses Hamas of backtracking](8503fc8b-bd0b-43cd-890b-eac230ee535b.md) · *ft*
+- [Badenoch to call Labour policies ‘vandalism’ in firebrand speech](409d0ddc-aa52-4c48-add5-76c572e6023d.md) · *ft*

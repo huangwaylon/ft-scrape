@@ -1,17 +1,100 @@
 # 2024-12-17
 
-13 articles · [December 2024](../README.md)
+96 articles · [December 2024](../README.md)
 
+- [Letter: Drugs, yes, education, no](caa40609-b3b4-4c11-932b-ae4582004501.md) · *ft*
+- [Letter: It’s futile to bemoan loss of the rules-based order](d6ed25ef-36f2-4db0-9ab1-7a2d63777bbe.md) · *ft*
+- [Flooding risk will affect 1 in 4 English properties by mid-century, says report](64e788c6-5dd7-472d-ae14-26653de2b847.md) · *ft*
+- [Water customers in England in line for higher compensation payouts](b0ef559c-12fe-4feb-83d7-360166402208.md) · *ft*
+- [Letter: Greece’s economic success story requires further study](35b5ab1c-bf83-4bec-bcb5-7766e475e36b.md) · *ft*
+- [India’s Sebi signals extension of algo trading to retail investors](1bf9c2fd-57db-40f3-9517-8e4866f0f043.md) · *markets* (technology)
 - [AI investors look beyond chips](388ceeb0-6423-4dce-8806-af8477eeae1c.md) · *equities*
+- [EU nears migration deals with Jordan and Morocco](46a250a0-fc28-4c53-a8a7-d4b70cfe3944.md) · *ft*
+- [Blackstone-owned events organiser Clarion plans acquisition spree](9ebb3fc3-11a9-4dc5-a1a3-381c5426f93a.md) · *markets*
+- [Wall Street bets Trump will fuel further dollar gains](894f0918-564b-464d-833d-5cf74c3ba0d2.md) · *markets*
+- [Could a bespoke duvet transform your sleep?](d03e1754-edf2-4b41-a2de-39642773cf9f.md) · *ft*
+- [The gig economy is coming to a shop near you](09987661-4681-4fec-b4e1-e491c0570548.md) · *ft*
 - [Why Costco shares are unlikely to end up in the bargain bin](623ead3d-7122-4ac5-83df-8d9337fac3f2.md) · *lex*
+- [Trafigura under fresh scrutiny after scandals hit profits](36ded489-bafe-42b4-bdbc-9b0ede7a0b66.md) · *markets*
+- [Sweden open to power cable project if Germany reforms, minister says](3c5bc925-0563-4df1-a0ad-13d98791291e.md) · *ft*
 - [FTAV’s further reading](0ade1406-41f1-4580-a191-472492345563.md) · *alphaville*
+- [Tesla’s tax nightmare](151dbf28-234c-4660-8d38-abda067eedc7.md) · *ft*
+- [Warhammer is weird. That’s why it works](369279f5-6f44-4248-a0f1-5347864eacf7.md) · *alphaville*
+- [The best 2024 TV to watch over Christmas](7f6536b4-877f-4ddd-ac74-3e34211a13b2.md) · *ft*
+- [Brazilian fintech Nubank’s $150mn investment to give South Africa’s Tyme unicorn status](9e1bdfe8-15e9-4688-9299-3e99bae0112c.md) · *markets* (technology)
+- [The relentless advance of American asset managers in Europe](bc1b6eaf-dd5f-4e63-b4dc-90a30e9bec58.md) · *markets*
+- [Elon Musk’s attack on F-35s fuels debate over expensive fighter jets](4598afaf-8f1c-45b3-8e69-d4b246ebeb92.md) · *technology*
+- [China expands private pension scheme and adds index funds](6c50c299-f116-41f3-8142-9f2c5aa61460.md) · *markets*
+- [Transcript: Is mass immigration inevitable?](fe3e9f6b-4889-436a-8c87-a0dbaef328b7.md) · *martin-wolf*
 - [Martin Wolf interviews Lant Pritchett: Is mass immigration inevitable?](ba0cea22-e055-4715-9fc8-52fd0e367a66.md) · *martin-wolf*
+- [Maybe UK pension funds should be forced to invest in UK assets](54d16a88-f0bb-412b-a09a-981dd5dfff42.md) · *ft*
 - [Where the US-China trade war meets AI hype](2e02741b-cc63-434d-ad8c-3d0e5c4df59f.md) · *unhedged*
+- [UK wage growth accelerates to 5.2%](80a4e2b5-6008-4974-b92f-ad47b527825a.md) · *ft*
+- [Israel meets Qatar mediators in renewed push for ceasefire with Hamas](d6694ce3-9eb2-41e9-97e1-7e647ca0ed75.md) · *ft*
+- [UK government pays £6bn to end privatisation of military housing](4ba45c51-9f3c-4127-aed2-eed85bd39799.md) · *ft*
+- [Trump’s bonanza of the century](fe4702cc-4643-41d2-9214-63bf3888127f.md) · *markets*
+- [Size matters in English devolution](ca925c34-bf2b-49ac-96ce-075e7b006829.md) · *ft*
 - [Thought ESG was hard to define? Try its antithesis](7346fe04-5d62-406d-8af9-c87ecbaaaad8.md) · *lex*
+- [China tells UK to ‘stop creating trouble’ over alleged spy](ff5f37a9-9047-499f-8bad-b7631d7971c8.md) · *ft*
+- [Land Securities buys Liverpool One shopping centre stake for £490mn](896b0a8a-5f91-4bd7-bf5d-61474ba3eb5f.md) · *ft*
+- [UK looks at forcing greater transparency on AI training models](2ced1e1f-7d14-44d7-b188-464ddd69890d.md) · *technology*
+- [Skilled migrants contribute more to public finances than working Britons, report finds](a9665565-eebd-47cd-bad0-57c61eed9ab3.md) · *ft*
 - [Private companies to skip market abuse rules in share sales, says FCA](9f78e507-ea9c-40e2-97a1-e1dec217ed5e.md) · *equities*
 - [FT Alphaville’s Christmas gift guide for the discerning financier](72b31d96-4474-4748-a5af-989213acd756.md) · *alphaville*
+- [Chess: World champion Gukesh, 18, has a hero’s welcome as new challenges await](5d5a0bee-779a-4ad2-8245-533982f42dff.md) · *ft*
+- [Theatre review: masterful Simon Russell Beale ignites The Invention of Love](e51ef277-56e7-4e7a-b97b-067957196020.md) · *ft*
+- [Chemring shares sink 13% as US plant problems overshadow record order book](f3c72d43-8ee8-4dbb-a406-ac55cd29d118.md) · *ft*
+- [Continued strong wage growth will make BoE more cautious about cutting rates](ff5a7c8f-d225-4a4d-b727-4c65bf2b58b5.md) · *ft*
+- [Taiwan in talks with Amazon’s Kuiper on satellite communications amid China fears](cbbcf94b-d326-4edd-b926-8a91d5297df8.md) · *technology*
+- [Biodiversity hit to economies estimated at up to $25tn a year in landmark report](fed37e59-1f36-453a-a9b1-70f94c8b24f9.md) · *ft*
+- [Post Office scandal spreads as faults suspected in older accounting software](bd1f8dbc-10cd-43fb-974c-294ea4cda106.md) · *ft*
+- [KPMG outpaces Big Four rivals as audit and tax units shine](b122f90c-04f3-4b38-8130-02cf60d26971.md) · *ft*
+- [SoftBank and Big Tech flash corporate dollars at Donald Trump](b592f1e2-02d7-4891-a4a0-c18d72af4d3b.md) · *ft*
+- [Thames Water rival bondholders face off in court hearing](17170612-6899-4aca-b490-f7cfd67342e4.md) · *markets*
 - [Investors are tired of energy transition ‘jam tomorrow’](553a5be4-783e-437f-ae9f-67482e9a383d.md) · *lex*
 - [Insider trading can be legal, FCA says](adf351b0-eb9f-418f-a4c4-85c8eb2dcd51.md) · *alphaville*
+- [Police warn £1bn extra funding not enough to prevent cuts](86599502-62bc-4cac-b4f9-641ba8039715.md) · *ft*
+- [Grace: The Music of Michael Tilson Thomas review — a highly entertaining pick‘n’mix](a84fc1f3-91d0-46f4-a9ec-41273e25e686.md) · *ft*
+- [Jakob Bro: Taking Turns album review — warm landscapes and shifting textures](ea9ab1d9-6dc1-4687-8407-6055dc3fbdb5.md) · *ft*
+- [Scottish government to ban WhatsApp on official devices](00a24f5c-0460-4a80-83b2-4337a1fc502d.md) · *technology*
 - [Defence bounty eludes the UK’s Chemring](bc4b177b-9963-47df-9280-2f806f25cf2e.md) · *lex*
+- [The Syrian neighbourhood at the heart of Assad’s killing machine](da422ebb-44dd-4476-a275-1edbb0a61456.md) · *ft*
 - [The EU must build on past successes](169fec69-3d51-46af-b01a-f1669ecb89e2.md) · *martin-wolf*
+- [Jon Thompson to quit as HS2 chair as price of UK rail project soars](3ebe5a78-4887-42c3-adac-c7e175e60c00.md) · *ft*
+- [Poland auctions butter reserve as soaring prices spread to politics](d1c50820-0d9b-42f2-9b91-c7d28df3f4f2.md) · *ft*
 - [Justice for the victims of Assad’s atrocities in Syria](f1f342b7-9258-4034-af08-6cb20c57e673.md) · *ft-view*
+- [Stellantis vows to invest in Italy as it seeks thaw with Rome](16c0751e-46bd-485a-b075-3094f4daf178.md) · *ft*
+- [Crédit Agricole chooses veteran Olivier Gavalda as next chief executive](68681f1b-616c-4b4b-8fb0-f67c534d735e.md) · *ft*
+- [Nissan and Honda hold merger talks](bb17e194-d518-4f61-8efa-104b2fa0dc81.md) · *ft*
+- [Tech consultant convicted of Cash App founder’s murder](6446b1f3-9abb-4af6-be1d-f276867f4d59.md) · *technology*
+- [Biden administration casts fresh doubt on new US LNG expansion](0f87e87d-8554-4084-be28-f4081db51e66.md) · *markets*
+- [Will IPOs ever come back?](0c6cf76d-48cf-4fe5-99a6-f1312854cba5.md) · *markets*
+- [Luigi Mangione charged with first-degree murder in UnitedHealthcare killing](b0681ebb-1b79-4b91-940d-025c4470251f.md) · *ft*
+- [FirstFT: Microsoft buys twice as many Nvidia AI chips as its rivals in 2024](668883d6-f5ad-4512-874e-2741807caf49.md) · *ft*
+- [Transcript: Will IPOs ever come back?](cd38b4a8-50c1-4abb-a226-c47b56d3b5be.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](0e1f3261-bdaa-4556-8783-85952b4a21cd.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](1cba9d27-7906-4afe-b94a-08fd3025884a.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](2f365780-3829-413f-8635-5087d39eedf9.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](2ffe28f5-4899-4ed2-b39c-07bbf801d5bc.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](4b450ba2-a1ba-4505-8d8a-4fee151ca63c.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](50cb6c7c-a29f-4ccc-a54b-7a25b1073dab.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](5e5937fd-7b18-4904-bcfa-db56c9a9e6aa.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](76f888ee-5154-4b5b-b8d5-c6535209ac62.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](77337da2-86ad-4b7d-bf57-79349198261b.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](82ab3db1-efff-44e0-8dfd-d8f0f3ea4f0e.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](8ce2d8c3-a250-4b24-868f-b6ae5d142cfe.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](90905ab8-27b5-45e5-afd4-da344025d625.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](9c6974db-634c-49b1-992f-546a709d97bc.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](a8cba10b-d13a-478f-a4da-0fa91c32129d.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](ba3d96a9-1415-45ca-8ca7-43db13e9e585.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](c249c223-d38d-4a02-a1c1-c2fecad5406e.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](ceebab13-4285-4dfb-a226-c948ba1f115d.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](e616c3cc-3854-409e-94a3-13c514a3219f.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](ef432829-3944-47e9-b9f5-780bc3400b89.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](ef9d271f-c6da-442d-b634-341faff82dda.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](f9618d9f-8210-4d12-9fff-f5eb6691e1ac.md) · *ft*
+- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](feaa4d27-9e7a-43e7-b0b8-76c0a485d25d.md) · *ft*
+- [Letter: New headline suggestion](a2bb38d2-74ce-4096-8efe-e14947ea84a3.md) · *ft*
+- [Letter: I operate a ‘zero-employee autonomous company’](43855489-9138-4795-8eeb-94930637192b.md) · *ft*
+- [Letter: Lack of policy certainty is an urgent issue for Labour](407e390b-3fe3-4010-ac1c-ad6c751928d2.md) · *ft*
+- [Letter: Plea for crucial context in house of El Husseiny story](d4ec8d56-cf4f-4ce1-8dae-87748401b5be.md) · *ft*

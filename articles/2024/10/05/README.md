@@ -1,22 +1,30 @@
 # 2024-10-05
 
-36 articles · [October 2024](../README.md)
+46 articles · [October 2024](../README.md)
 
 - [US venture capitalist Ben Horowitz to make ‘significant’ donation to Kamala Harris](f0b5e15d-1b65-4924-bea6-a1c3c8870048.md) · *technology*
 - [Partners in life and art for 60 years](b2ab9985-d68e-43ae-93e5-d9c51b91800b.md) · *ft*
+- [Global chipmaking hit as Hurricane Helene disrupts quartz mining](5300b16d-5829-469f-89dd-1180fe404022.md) · *technology*
+- [When one door closes . . .](72dd63a3-4560-4773-b0a5-b2aa82346a71.md) · *ft*
 - [Gallerist Maureen Paley: ‘I want to keep things to a more intimate scale’](cf45e7bd-9ee2-4d74-addc-39fc9cae1d39.md) · *ft*
+- [Sally Rooney and the two sides of fame](b7b823a5-e7d8-4cb9-befd-85344ec8219c.md) · *ft*
 - [Economic and political challenges threaten London’s art market](c9dae07a-11c0-4d89-a613-d9cd71382ace.md) · *ft*
 - [Es Devlin’s next act](403e30a4-c011-45bf-b8e9-c0df147ecf4c.md) · *ft*
 - [India is getting serious about wine. What will that mean?](8f1f1c85-63ab-417e-b618-357202beefb4.md) · *ft*
 - [The search for Japan’s ‘lost’ art](3f5d22cd-08f2-48eb-817c-bae1f58ee3ff.md) · *ft*
 - [Frieze Focus places emerging artists centre stage](4b03ec31-224a-4f33-96c3-542e80aa7698.md) · *ft*
+- [Why it took 25 years to solve the greatest prison break in British history](2c9eec1a-cc41-4d35-9bcd-f2e1997088cd.md) · *ft*
 - [‘Not here to come third’: the world’s senior minigolfers get serious](6ce39c28-0e1f-402a-9b74-7249f8003c27.md) · *ft*
 - [UK workers’ right reforms not expected until 2026](52c537c3-b541-4d44-8101-cb1ba22ee59c.md) · *ft*
 - [Cathedrals of industrial power are ripe for reimagining](9bc64ce0-64cd-480f-8367-3a49afda68e6.md) · *ft*
+- [Why a ‘rural lifestyle’ group rules the retail roost](5137c233-2e66-414a-a1bd-5e35df7d67b6.md) · *lex*
 - [Sketches of the war in Ukraine: dispatch from the Russian border](4d12e011-1763-4703-945c-1112cec2428a.md) · *technology*
+- [Leadership contests are what the Tory party does best](a16a933a-0800-449e-af7d-9165a665e64a.md) · *ft*
+- [Curator Pablo José Ramírez: ‘Art history doesn’t belong exclusively to the western world’](789e02d8-076d-4c0f-812a-3dc4fb6fde6b.md) · *ft*
 - [On the slopes of the world’s biggest indoor ski resort](94c8d4cd-48f6-4e35-86e4-3c3c2dc98196.md) · *ft*
 - [Can liberals be trusted with liberalism?](b82bb503-21bb-4d64-8f72-6c6801f3b196.md) · *ft*
 - [What if marital rage can improve marital bliss?](c69465b9-82c5-4b76-abd3-37c980b9cbe6.md) · *ft*
+- [Kris Kristofferson, singer, songwriter and actor, 1936-2024](9ccabcde-d830-4788-840b-3ddf7c71a7cb.md) · *ft*
 - [Artists Hannah Quinlan and Rosie Hastings: ‘We felt that anything we saw in art history, we could also do’](73a6e5b7-0327-4561-87db-cabfb26cc8c8.md) · *ft*
 - [Collector Kiran Nadar on Indian art and building museums](09d5a41c-0da4-4fdb-a6d0-d235cb13c296.md) · *ft*
 - [The best lamps for dark autumn days](4e3da3f3-fefd-4f50-af15-7fc8eda964ed.md) · *ft*
@@ -29,7 +37,9 @@
 - [Kit yourself up for the America’s Cup](f10a65b9-7d3c-4e12-b2c6-acc2dca9896d.md) · *ft*
 - [Ukraine, Nato membership and the West Germany model](b70972d6-3e7f-4a87-8bc5-ac0699f6e7fc.md) · *ft*
 - [HTSI editor’s letter: have a Skims through this week’s stories](d1bc30f2-84bb-4c4f-b92a-c7aca6133051.md) · *ft*
+- [Lebanon says 50 medics killed in past three days as Israel extends its bombardment](32e979f0-0551-4ad4-955e-abce1528e658.md) · *ft*
 - [Profiteers take over Gaza food trade as UN aid falters](2073f54c-91ae-4d00-99f4-eeabf7bc4917.md) · *ft*
+- [Colombia leader plans to pass budget by decree](6bd8f5f3-11e1-4f6c-9d11-07c82a0bfb96.md) · *ft*
 - [Investors grab European equities to gain cheap US exposure](a2f31f2d-c616-4c1d-be76-89dda5325ca9.md) · *equities*
 - [The swing state battles that will win the US election](993cd0e4-8a56-4e29-9347-a2f205a43ae3.md) · *ft*
 - [IB Geography class: UK gives Chagos Islands to Mauritius to secure military base](04016018-d66c-40e4-a3f0-d53947e894fb.md) · *ft*

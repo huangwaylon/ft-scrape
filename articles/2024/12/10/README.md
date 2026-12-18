@@ -1,19 +1,132 @@
 # 2024-12-10
 
-15 articles · [December 2024](../README.md)
+128 articles · [December 2024](../README.md)
 
+- [FT Crossword: Number 17,916](3f5e462f-3707-48d7-9364-2ed2a9761e98.md) · *ft*
+- [Letter: Budget’s careless oversight](f868a5f2-c24f-4248-923c-70a377a3dd23.md) · *ft*
+- [Students priced out of London as rents rise faster than loans](709ad3e8-0a15-4fe7-9a03-eedd41cacbf9.md) · *ft*
+- [Tariffs are a misunderstood tool](3c95a4cd-2dcb-46d8-8cf6-606ab5e28c51.md) · *ft*
+- [Renewable electricity to overtake fossil fuels in UK this year](28786901-2c68-46ae-be5c-cd7f89acbd9b.md) · *ft*
+- [Hiring falls more sharply in UK than other major economies](ac0f44cf-1c50-478b-bce2-5c64bc8f5f1f.md) · *ft*
+- [Letter: Starmer’s ‘plutocratic’ growth indicator](6b76927a-4459-42f6-8e9c-ad47fd255a62.md) · *ft*
+- [Letter: US living standards are rising, but not for everyone](f715e13c-2161-4184-95a4-3e554f9fadb0.md) · *ft*
+- [China Evergrande liquidators put founder’s private jet up for sale](255d2a4f-f774-4dee-8781-bce00aff1ecd.md) · *ft*
 - [Xi Jinping says China will remain world’s ‘growth engine’](d3a729c0-60e8-49f9-b743-43c3a7fbd1ee.md) · *equities*
+- [Vanguard doubles down on wealth management](e9ac6da6-bac8-471d-aa72-49014d87def2.md) · *technology*
+- [US healthcare deal advisers seek lighter supervision](0b057bc2-a719-4446-8141-794c357b1ff6.md) · *ft*
+- [A new British take on men’s occasionwear](78b61e46-d4ca-458c-a185-aa3115d76061.md) · *ft*
+- [Legal hands pilot launch of green shipping deal](6327642a-d97d-4b68-b3ea-f17a171248d0.md) · *ft*
+- [Lawyers navigate novel AI legal battles](8e02f5e7-a57c-4e99-96de-56c470352eff.md) · *technology*
+- [Wall Street’s complex debt bonanza hits fastest pace since 2007](5219f962-3499-4928-8c73-5610b7a0109e.md) · *markets*
+- [Christie’s has brought the dinosaur auction show to London](ad7a8b43-d2d3-4ce6-a3cd-ae814a9d655a.md) · *ft*
+- [Euston HS2 project costs to hit more than £7.5bn](311ef88b-36d0-45e5-ad07-b76bf62a2ad3.md) · *ft*
+- [Drivers demand Uber loosen UK insurance restrictions after price rises](a020aee3-2fc5-4925-b52b-3505203df055.md) · *technology*
+- [How Benjamin Netanyahu’s corruption interrogation tapes became The Bibi Files](6c4bf0ed-d96c-4831-bc51-544ede08a096.md) · *ft*
+- [US law firms prioritise jobs and safety in AI rollout](afb750bf-ab26-42fd-a802-b788145b8449.md) · *technology*
+- [EU’s new agriculture chief seeks more funds for small farmers](b0393171-0ff0-4880-a9e2-70f62a0e3445.md) · *markets*
+- [Twelve books that help explain what is happening in Syria](d889cf00-89e7-45a5-bb0d-1104f4198ccd.md) · *ft*
+- [Practitioners: ten types of legal pioneer](4e35e161-15e0-4f3c-9d77-6234b44b9a37.md) · *technology*
+- [Pro bono lawyers braced for impact of Trump’s second term](b6ed978e-bbc3-40df-824b-f375da4fd059.md) · *ft*
+- [Intrapreneurs: the insiders on a mission to change law firms](cf319e9a-575a-4c27-bce6-099afd5d7a63.md) · *technology*
+- [Blue-blooded and blackly comic — the Caroline Blackwood revival](b28c48da-ce39-485f-b1b6-c8bdfe781316.md) · *ft*
+- [In-house lawyer role broadens in response to technological change](73e807cb-21fa-47a6-b934-0bb2439133b3.md) · *technology*
+- [AllianceBernstein to sue Switzerland over $17bn Credit Suisse debt wipeout](31801bcd-69e8-43db-a736-b3087ab9627e.md) · *markets*
+- [Law firms adapt to cover expanding legal risk](c716b154-f732-49a4-b206-92cee6a75e52.md) · *technology*
+- [AI adds bespoke features to ready-made tools](376b1be0-f4d2-4a14-ab9a-cc90471cb2ed.md) · *technology*
+- [Ukraine’s patchy fortifications help Russia advance](18dd370b-e2cd-48c5-a182-4c21c5ae8870.md) · *ft*
+- [Practice of law: case studies](c21fb3ef-e733-4528-9704-b8183831109a.md) · *ft*
+- [Law firms lean into the business of prediction](ec87d146-bf3e-4b10-9272-4a322c60c425.md) · *ft*
+- [Are ‘Merger Mondays’ back?](b89fa6d4-d4da-46b3-9736-b05924a0391c.md) · *martin-wolf*
+- [Meet Gen G(ive) – the stars redefining modern philanthropy](ccec815d-bd61-473b-ac92-072a8dfb95df.md) · *ft*
+- [Argentina: has Javier Milei proved his critics wrong?](35b444a1-608c-48b5-a991-01f2ac3362be.md) · *ft*
+- [MPs should quiz ‘finfluencers’, says Treasury select committee chair](0bd12d95-c375-46eb-a2cb-3956b77ea8bd.md) · *markets* (technology)
+- [How to win New York’s festive season](af73bc60-4cb0-4e19-a2e7-1139296081d9.md) · *ft*
+- [McKinsey’s $122mn bribery settlement in South Africa sparks outrage](9c1dd3a8-3cd0-4b97-ac64-c03f32e6609a.md) · *ft*
+- [Transcript: Vanguard doubles down on wealth management](0a3b9ede-eb1d-48d7-9fe7-f3da704a0e9a.md) · *ft*
+- [Israel wants to create ‘sterile’ zone in Syria, says defence minister](9426844d-1890-4ce4-9725-3e38bc43dcf4.md) · *ft*
 - [FTAV’s further reading](28124425-503a-4c4b-b893-abf9c31deaa7.md) · *alphaville*
+- [How a large language model can help parse central bank speeches](fd7ff4a3-fda9-4c94-9848-a29ad33f7aa6.md) · *ft*
 - [Investor sentiment reconsidered](6f9135e1-4bf0-4195-9562-c1b8c7cb8a03.md) · *unhedged*
 - [Ashtead plans to move listing to New York in fresh blow to London](d31710e1-835d-463c-bc6b-3407b39a7993.md) · *equities*
+- [Apollo lends Canary Wharf £610mn in crucial refinancing deal](bb609a49-c273-40fd-a55e-325620ed6489.md) · *markets*
+- [Workers in England more likely to be overqualified than global peers, finds OECD](f7b31c10-d0f3-4af2-a678-0a0bb8e235ab.md) · *ft*
+- [US chipmaking boom in doubt after Biden’s defeat](e478dd6c-6dad-4795-9610-1098c2d33d88.md) · *technology*
+- [Will Trump usher in a new era of protectionism?](66d9bbcf-7248-483e-a34b-ae6b5ed45230.md) · *ft*
+- [US aim to lead on AI threatened by land shortage](18576949-34c5-4822-b237-964debc1b1f4.md) · *technology*
+- [Toyota vows to move ahead with $13.9bn battery plant in North Carolina](508bbf89-5599-4ba1-951d-27184af8b7af.md) · *ft*
+- [Trump’s return casts a shadow over China’s success in US solar sector](09042bf0-1376-4bcc-be75-42e190f36a29.md) · *ft*
+- [18 gifts that give back](4f9f0d20-3ab3-447b-8135-172ec7456893.md) · *ft*
 - [China’s beauty market is a sight for sore eyes](8856c546-4ff3-4430-b479-756a0ae672c1.md) · *lex*
+- [Nippon Life in talks to buy Resolution Life for $8.2bn in jumbo insurance deal](f76ce4ba-c320-408f-a986-0aeea85d1e2a.md) · *ft*
 - [US investors have saved $250bn by investing in ETFs, says BofA](d5e8735d-d6be-4a10-99aa-4b0e76640498.md) · *equities*
+- [Sugarcane TV review — an outstanding documentary on Canada’s brutal treatment of indigenous children](b5599de1-8759-4627-a3d1-09e5963015c5.md) · *ft*
+- [Iran and the onset of a Trumpian world](ca734a4d-07dc-4c10-a3f7-878107662661.md) · *ft*
+- [Domino’s among four bidders circling chicken chain Wingstop’s UK franchise](47636a58-7298-4ece-98f8-7f3fbea926a6.md) · *markets*
+- [Shell and Greenpeace settle ‘Cousin Greg’ lawsuit over protesters boarding vessel](429a50a0-995b-42d6-aa34-a018d7521014.md) · *markets*
+- [EU advises members not to give UK greater access to energy market](a296f5f4-47ca-4cba-a688-9893dfbabd1b.md) · *ft*
+- [UK regulator behaved ‘unfairly’ over mis-selling scandal redress scheme, court told](309db160-7acb-4559-aa6c-b1fa6791cb0d.md) · *markets*
+- [Trump-led trade agenda looks lucrative to Washington law firms](a834af5b-8b1b-48ff-aaa5-208a269e0985.md) · *ft*
 - [Some swift thoughts on the end of Eras](842a4546-9bc4-4405-b8cb-69f34a94eea4.md) · *alphaville*
+- [Property magnate Nick Candy joins Reform UK in latest Tory defection](d71446db-f1dc-4018-ba27-15602114888d.md) · *ft*
+- [Scientists find potential link between ultra-processed foods and cancer](15ff9221-5007-4e0d-85a1-320d3567a601.md) · *ft*
+- [The Assads’ Syrian heartland casts them aside](ae53a950-0d6e-4671-a46c-8ac600f35c0a.md) · *ft*
 - [Thames Water is nearing a market-led solution — but at what cost?](f49f8dff-05df-4160-9321-71c6c8b7fab0.md) · *lex*
 - [A guide to 2025 investment outlooks by someone who hasn’t read them](e4be5eef-34b3-47f9-a6a9-387e4341abf3.md) · *equities*
 - [Nvidia’s profit smorgasbord attracts an ant invasion](60bd9325-9b73-4a07-b705-d2ef33086d61.md) · *lex*
 - [Martin Wolf interviews Larry Summers: Is Trump a threat to the US economy?](76f323ba-faa0-4e86-a94b-897d08f29bc4.md) · *martin-wolf*
 - [Reckoning with an era of slow growth](78df4930-f012-4cbb-92a4-38df79a580e9.md) · *martin-wolf*
+- [The Unthanks: In Winter review — a bleak, lovely Christmas folk album](a2fdff77-2fee-4155-aef4-5a57a4f812ed.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](8f55c8ec-dba3-451d-b412-9e35c7b7d9e2.md) · *alphaville*
+- [Our humdrum A-Z goes back further than we think](8dab22d6-ae5f-4ce9-b8f2-b032afbd8d33.md) · *ft*
+- [La Scala opens opera season with a timely La forza del destino](7ced6c72-e8eb-4a0b-9415-45f45c7a425f.md) · *ft*
+- [North America Innovative Lawyers Awards 2024: the winners](ba265d48-8ea5-48d5-9a1d-d49c428f7c8d.md) · *ft*
+- [Benjamin Netanyahu decries ‘libel and lies’ in first corruption trial testimony](3f7da6a7-5074-43c2-ab2b-ec9ced5173b7.md) · *ft*
 - [Romania’s cancelled presidential election](071c9233-5ede-46bc-99e5-a89b59080b6b.md) · *ft-view*
+- [Barrick CEO denies giving ‘nonsense’ evidence in Hannam court case](1c5735c1-33e0-46e1-a3bd-735dd85da0e1.md) · *ft*
+- [Walgreens Boots in talks over sale to private equity group Sycamore Partners](b0eea062-6ba8-42bf-98ee-482fb731473f.md) · *markets*
 - [Stocks are expensive, and nobody cares](3ef45d04-08fb-4372-8df0-524becd39963.md) · *equities*
+- [UK public sector workers face fresh pay restraint as Treasury takes tough stance](a3f8626e-2578-4874-a45a-0fb38ac2b0f2.md) · *ft*
+- [Remote and offshore work could hurt audit quality, US regulator warns](1a0c21e5-7e2a-4b9a-95b6-8303e9b4fd40.md) · *markets*
+- [Kroger-Albertsons $25bn grocery merger blocked by US judge](075174ee-614a-4911-bd39-286788dc2ab0.md) · *markets*
+- [Geopolitics? What geopolitics?](04db374f-9ce1-45d3-b5b6-575899dd50c9.md) · *markets*
+- [NHS in England ‘confused’ about Starmer’s priorities, health bosses warn](c8e7ef2b-4278-4771-960b-7641439bab18.md) · *ft*
+- [Janet Yellen warns Donald Trump’s sweeping tariffs could ‘derail’ inflation progress](9f2a8d3d-0ec3-49db-8a18-e6ecd5a2a537.md) · *ft*
+- [FirstFT: Qatar’s sovereign fund plans to deploy cash ‘aggressively’](719096eb-6e82-490a-91a4-15e09e042e4f.md) · *martin-wolf*
+- [Transcript: Geopolitics? What geopolitics?](19771e84-b68a-416f-a298-dde55aabdae3.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](06dc384d-96c3-4925-ab67-b2ea6d97cc04.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](08058752-091d-43f4-8f52-37aeab2630c0.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](0eeca3bc-ca00-4643-91f1-b74d14de3c09.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](10a9df76-fa45-41a8-b34f-222667b6bdfe.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](10ed2430-d88e-4543-8c60-dd2e3032003e.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](11435330-4b61-44b2-8483-d9180c183d1b.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](1605510d-bf2a-42ce-a27a-20e33e3db9a1.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](20062c7a-63a4-41a9-8a3e-0a69c15fb1fe.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](207a11e6-6439-4c45-9cd0-f41d7331b888.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](23fa690f-33b2-42f4-bc27-dd1e92c9ef51.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](241e9142-2b81-42b1-848f-9c1d8ea68bc6.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](282d1660-deed-4004-9157-448885deba55.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](292ddb00-628d-465d-9e76-689fada73b93.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](4a8c55d9-1a18-4f54-a6d9-9ebefe5f4724.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](4c71cd18-9126-4888-aebc-2889de558615.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](57604311-28e0-4664-9440-d6249e2b9415.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](5b089a67-7f89-4850-bdb7-27608adcdee5.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](5d0f8051-8bdc-4f74-ba6b-769c7981f99f.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](75fa9b31-a18f-4b3e-bb8e-bc8a3b2538a9.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](791ab943-5295-4961-b733-67ef64d02f7a.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](7d68110c-647a-4188-973d-7d9910d85418.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](82ff81cd-85a5-4e9f-b231-c7fce8c6e1b2.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](83a44acb-c3f2-426b-9b4b-b36a03de360e.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](8988a7e6-6e6a-4e20-8e87-8822ebb0e725.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](8b10aeb9-0a13-4253-aaf0-5e07bf13e807.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](8f24f626-22b5-4c42-900b-0772cf56e71b.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](a6f038df-0a1d-4766-bcaf-76b43ed5234d.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](ac239f4d-507b-41ad-8e83-71967d44a1f4.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](d5c5bdcb-5d9a-41dc-a792-b298ca604c23.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](e32b19a5-c80d-445b-b3ec-d76f33c1fe69.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](e396c8b5-8603-4400-81e0-69c215d1b250.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](ec3eb488-f136-41a9-95d4-d84836eb2518.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](f9432013-040c-449e-beab-806ca325ebf7.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](f98978cd-e17d-46de-b073-c1a34102096f.md) · *ft*
+- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](fc72f2d4-f1a5-4e5f-aaa2-772fc05c5e67.md) · *ft*
+- [Best of: How to survive the office Christmas party](9e210312-71e6-4255-a68d-87ca5caf713e.md) · *ft*
+- [Bausch + Lomb buyout teeters as Blackstone balks at price tag](76830f75-392e-4017-b257-a45951041612.md) · *markets*

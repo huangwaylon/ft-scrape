@@ -1,19 +1,22 @@
 # 2024-09-28
 
-48 articles · [September 2024](../README.md)
+52 articles · [September 2024](../README.md)
 
 - [Kamala Harris vows US border clampdown in attempt to neutralise immigration issue](f9114744-5828-4d49-9b84-909a4297e630.md) · *ft*
 - [Tory conference: Sunak to leave early as leadership race dominates agenda](decf5fd1-8c66-4c35-9e91-8608559acf8b.md) · *ft*
 - [UK banks more likely to pay out fraud compensation than overseas rivals](bbe888ac-8888-40f6-9fb5-d89150025d36.md) · *ft*
 - [Feathers, bones and human hair — the new materials for design](24fa5345-9416-41c0-979b-32cdb1de05ef.md) · *ft*
+- [What to see around London](4e8a1244-947d-4dbe-950a-a78595f257aa.md) · *ft*
 - [Strategies to beat the AI bots](552f5c8d-4777-4965-937b-65df5d13e39b.md) · *equities*
 - [Karla Osorio: ‘I have a young gallery, but one that was started when I was 50’](c99b65c1-3305-4665-a5af-6b4a22366cb1.md) · *ft*
 - [Some Men in London — a magnificent history of postwar gay life and moral panic](f2ae2714-d815-4441-8664-a7a9ac9658f2.md) · *ft*
 - [Art and design in London 2024](28ce1003-88e6-49d0-8a2c-76922eae08f2.md) · *ft*
+- [Mystery Pier Books – where Hollywood gets its literary fix](7fb7f53e-d2d8-48e9-8f8f-c4f91c730e29.md) · *ft*
 - [How a kitchen porter’s zen was ruined by the group chat](753d2af4-90cf-4ce0-ade9-f7edf1bbdeae.md) · *technology*
 - [Are wine clubs worth it?](d1ac06a4-b85a-4cfa-8d7c-7f8c4758b112.md) · *ft*
 - [In-demand hairdressers are downsizing. Good luck getting an appointment](3656e53b-03fc-4366-8943-83a22c4a835a.md) · *ft*
 - [Artist Slawn: ‘You’re buying not just a physical work but a little part of me’](e0d88aad-4e0b-4ac1-a2ca-60a31691ba20.md) · *ft*
+- [Collector Luca Bombassei on his love of the Memphis Group’s Ettore Sottsass](15be7c20-d1eb-4ac4-aa32-345f603bf1a3.md) · *ft*
 - [New towns are back. But can we still build them?](3ae5ce5d-a990-444c-b6f3-05710f27b10e.md) · *ft*
 - [Chungking Mansions, the chaos and glory at the heart of Hong Kong](34b68981-fad4-428a-89d5-c2e61151642c.md) · *ft*
 - [Should London’s tax exiles head for Spain, Italy . . . or Wales?](0f9be78c-66d7-4d66-af87-98031aabbdef.md) · *ft*
@@ -48,5 +51,6 @@
 - [Nasrallah attack is culmination of two-week Israel campaign against Hizbollah](ca7d4a3a-5ae3-42c7-9a12-c93b5fbc528a.md) · *ft*
 - [After Nasrallah’s death, the Middle East braces itself](f78a4277-8f94-40c4-a4d4-6c0bde361ecb.md) · *ft*
 - [Israelis cheer death of arch-enemy Hassan Nasrallah](f3d4c700-1ea8-42b5-9943-4510aee16403.md) · *ft*
+- [‘There were no injuries, just fatalities’: destruction, death and fear engulf Beirut](6ed54018-2dc6-4d90-94be-797ecfcb034f.md) · *ft*
 - [Labour to tighten UK rules on ministers declaring ‘freebies’](62814cca-1af5-4dd2-8e76-92954359dcfc.md) · *ft*
 - [Sunday Number 60: News Puzzle](2ec8eb15-e3ed-47ee-bee9-5431356355cb.md) · *ft*

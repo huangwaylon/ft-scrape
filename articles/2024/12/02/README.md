@@ -1,15 +1,138 @@
 # 2024-12-02
 
-11 articles · [December 2024](../README.md)
+134 articles · [December 2024](../README.md)
 
+- [FT Crossword: Number 17,909](62c243db-1b2a-4706-811b-4b5f143201f8.md) · *ft*
+- [UK government sets new deadline to fix unsafe cladding on residential buildings](0d881854-67c6-49c5-a825-08c3789c56ca.md) · *ft*
+- [Romania’s vote recount confirms pro-Russian presidential bid](08198098-6b08-459d-b9e5-afd6410bc4dd.md) · *ft*
+- [Joe Biden pardons son Hunter over gun and tax charges](615e4db0-0f3d-44fc-8af7-9d7f61c409cb.md) · *ft*
+- [Letter: Just an addition of another layer of bureaucracy](3cd9a4df-99d2-4e36-9d90-50969adf75b6.md) · *ft*
+- [Letter: Trump presidency offers new hope for Britain](71419ec5-292c-4230-9288-59e860028247.md) · *ft*
+- [Letter: ‘Flat rate’ pension tax break would provide relief](ab70d051-bcc3-4453-b42b-3fd2f11987be.md) · *martin-wolf*
+- [Is your boss talking too much? AI can tell them](53d89a24-d0b1-4a95-a2fd-36bcb8463fcb.md) · *technology*
+- [Australian gold miners strike $3.2bn takeover deal](f763d42b-af8a-49a5-b926-24d246d32349.md) · *markets*
+- [‘Family ahead of the country’: Joe Biden’s pardon of son Hunter triggers backlash](d452e135-9781-421a-b66d-34e8f5ea3e3e.md) · *ft*
+- [Transcript: Where does the ceasefire leave Hizbollah?](35fe4b38-a0cf-4dc3-89bc-858969739983.md) · *ft*
+- [Transcript: Filmmaker Richard Linklater on Hit Man and whether people can change](b63874b6-02a7-48fa-84ad-2bc11978c1a5.md) · *ft*
+- [Where does the ceasefire leave Hizbollah?](5a7c492c-5896-4240-ba62-f1ac5797a2ef.md) · *ft*
 - [The mother of all bubbles](49cca8d7-7b6e-47e3-a50c-9557d7c85fc0.md) · *equities*
+- [Looking for a fresh take on women’s suiting?](fa6fd64a-401b-477f-9e21-a0c11aa8ad8f.md) · *ft*
+- [House museums #94: Charles Dickens, London](422d8cf9-3aea-47ce-86d0-c5344197f783.md) · *ft*
+- [Ban on zero-hour contracts for agency staff ‘unworkable’, say UK recruiters](8ebc4d1c-c1a5-4f0d-91cc-cd0ed4a7e8bb.md) · *ft*
+- [Wild West witchcraft meets pulp-fiction heroism](10c919b2-d730-460e-bfe3-53e763f88e6b.md) · *ft*
+- [UK start-up 9fin raises fresh capital for race in credit markets data](4897fc5c-374f-4423-b824-21b317e58c83.md) · *technology*
+- [Advent-backed Polish parcel locker group bets on UK](93a7b9f1-7bde-48b9-90f5-5584c2f92fa1.md) · *ft*
+- [The Rest Is Classified podcast review — another hit series from an ever-expanding brand](342cb919-b6c4-4ba7-a365-3cf29d9f6ade.md) · *ft*
+- [Studio and VC firm backed by Rausing and Dorfman families launches with France’s Omar Sy](3254ce25-916b-4560-a6ae-366da92fdbd7.md) · *ft*
+- [Access all arias: a new era for New York opera?](e4a551db-1c27-43ed-b6dd-09d4aaf1dc0a.md) · *ft*
+- [How to end Europe’s backwater investment status](10858413-b8b1-4121-ad20-c524a464e124.md) · *markets*
+- [Former HSBC CFO Ewen Stevenson joins wealth manager Progeny as chair](ebbdeb73-cdab-44d8-8604-2009321ae140.md) · *markets*
+- [Managers rush to file for ‘risk-averse’ crypto ETFs](e742c054-e5a3-4151-9c59-4670a987f091.md) · *markets*
+- [European Central Bank to abandon crisis-era strategy as inflation falls](ebf156f5-e186-4965-af2c-f4816cec8565.md) · *ft*
+- [EU commissioner pitches ‘Europe first’ in response to Donald Trump](f11247e5-9594-4134-9b79-e008aa4429c6.md) · *ft*
+- [Joe Biden embarks on first and final Africa trip as US president with Angola visit](c2068ee9-bff0-430f-8539-701819994fd3.md) · *ft*
+- [Chinese exporters front-load shipments in bid to dodge Trump tariffs](502afa03-59e3-488c-a676-7919ba450409.md) · *ft*
+- [The risk of Mexico being shut out of North America is rising](ae13ddfd-fe2b-4db3-a2d4-aa1052c070c1.md) · *markets*
+- [Indian steelmaker JSW to launch own EV brand](a730b0b8-b009-4b19-a83c-fc4f54e68f1f.md) · *ft*
 - [Two vital interventions to boost children’s life chances](3398cb20-3e1e-496a-938a-0a470b11cc5d.md) · *ft-view*
+- [Trump is playing high-stakes poker on tariffs](b8f82faf-1499-45bf-9d70-c73b3bff72f0.md) · *ft*
+- [Disney Animation’s new CCO Jared Bush: ‘The goal is to make a timeless film — that’s the bar’](52e2ba62-24ec-48e3-9e5e-5860c2a84134.md) · *ft*
+- [Can England’s new breed of mayors help fix its left-behind regions?](071a6dd2-b9f2-43eb-b3ab-852a8013e9b3.md) · *ft*
+- [Filmmaker Richard Linklater on Hit Man and whether people can change](30dea49e-6d0f-4810-9a02-a5c0a0c4ed84.md) · *ft*
+- [Letter: Corporate Korea’s woes are dynastic in nature](bce09748-be69-4310-9a25-02fa0dd929b0.md) · *ft*
+- [Letter: US oil groups are leading the efforts to cut methane emissions](d1360e56-968a-4b6c-85be-3fdedb2df743.md) · *ft*
 - [FTAV’s further reading](a94266c2-8ff6-4a48-b9e3-9c6c291f2a80.md) · *alphaville*
+- [Scott Bessent’s investment record](b38750e5-67d9-42b0-9550-3c45aec7f7f2.md) · *ft*
 - [The coming clash between Trump and Wall Street](88d98fd3-bcbc-4a89-bd1f-8c30d03aafe7.md) · *unhedged*
+- [Trumponomics 2.0: two scenarios and a warning](18c211dc-94ec-41e3-b3c0-4e1f473495d7.md) · *ft*
+- [UK house prices jump 3.7% in November](a346774f-dffc-4988-a75d-df057e9e7d4a.md) · *ft*
+- [Rassemblement National’s Jordan Bardella threatens to bring down French government](c7e1cfd4-362f-4258-aa72-dcc61d8e3902.md) · *ft*
+- [Fast Retailing shares fall over fears for Uniqlo stores in China](54c5650a-fc6a-4a8d-a20e-110c456d4a8f.md) · *ft*
+- [Renationalising England’s rail may not overcome hard realities](efff137b-9078-444e-a8c7-3e4b800b20db.md) · *ft*
+- [US hits China’s chip industry with new export controls](2334d3d9-d744-4d1f-94cc-e328968b41ce.md) · *technology*
+- [Biden’s economic legacy tied to fate of his industrial policies](c46354fe-c1cc-4e9b-b18b-0c3f7b62c093.md) · *ft*
 - [The FT Alphaville chart art show needs YOU](01d2030a-9571-4a78-af19-fcd3f02b1db1.md) · *alphaville*
+- [Rebel groups attack Kurdish-held areas in north-western Syria](cc36948f-98df-45d6-9b5a-558710bb037d.md) · *ft*
+- [EQT and GIC buy UK’s Calisen at £4bn valuation](35759150-4c6e-4692-bf26-39d12f87d7c2.md) · *markets*
 - [Siemens Energy outrallied Nvidia this year. There is more to come](46996cf4-472b-4729-bcb5-b66e2bbdded1.md) · *lex*
+- [Amos Hochstein: US envoy who forged rare truce in Middle East](399fbec3-061f-475b-9ae8-d8b34e3b8506.md) · *ft*
+- [OpenAI explores advertising as it steps up revenue drive](9350d075-1658-4d3c-8bc9-b9b3dfc29b26.md) · *technology*
+- [Vladimir Putin to reject Donald Trump’s opening peace offer, says Russian tycoon](ac39b604-ef6d-41cb-bb8c-0eb76e002176.md) · *ft*
 - [And the FTAV charts quiz winner is…](c13c1cf7-6c32-46f2-b0a4-e07f94cb2262.md) · *alphaville*
+- [US boardrooms: still a white man’s world?](d91c5d5f-b19a-4d8b-b377-bc3fd5f75079.md) · *ft*
+- [Renaissance: The Blood and the Beauty TV review — stagy docudrama of art, rivalry and obsession](93df788d-1d80-46b2-83c3-4c778a828542.md) · *ft*
+- [Ncuti Gatwa is a flirtatious agent of mischief in The Importance of Being Earnest — theatre review](93c7f58c-8cc0-4c26-8c97-04c50a5efc23.md) · *ft*
+- [Starmer to make household disposable income a key economic target](df8f78a5-940a-4f19-970b-89bf79d33f79.md) · *ft*
+- [Le Shutdown: a budget rejection would hit France’s credibility with investors](9d49184a-1165-4414-b1e9-7d07d7bce994.md) · *markets*
+- [Greatest threat to Trump’s dollar is Trump himself](95d39316-aae9-4576-a5e2-9981d0bd10bd.md) · *ft*
+- [Chess: Ding and Gukesh level at 3-3 as world title match in Singapore stays deadlocked](41102fea-3f1b-4e45-906f-d60cc5c9bf16.md) · *ft*
+- [St James’s Place to cut 500 jobs](336e7376-510a-49b1-936e-7908d591b22e.md) · *ft*
+- [The tainted legacy of the Merkel-Obama years](0a538c85-27fb-400e-ae8b-f13fb6ce4e72.md) · *ft*
+- [Former Yandex AI group raises $700mn from investors including Nvidia](6cedfaf6-b882-44e0-b785-116130ac5b5a.md) · *technology*
+- [Intel chief Pat Gelsinger quits with US chipmaker in crisis](1da33c80-6328-49a7-be8a-e7e1221c43c0.md) · *technology*
+- [Poland’s former spy chief arrested over refusal to testify to parliament](88525828-50fc-4b32-b929-58f742c99d72.md) · *ft*
+- [Michel Barnier faces no-confidence vote over budget measures](71539bd7-1818-4193-8a58-d5a4d914a012.md) · *ft*
+- [Die Frau ohne Schatten at the Metropolitan Opera is a magnificent, must-see event — review](390cd5d2-9264-4d21-b5e1-ee5e3b763458.md) · *ft*
+- [EU digs in on student fees as UK youth mobility talks near](e0fb7870-9f48-465d-a3ac-329f73183e54.md) · *ft*
 - [A driverless Stellantis cannot find a route back to success](fcd049fc-1f82-43aa-8c4b-871724b8cf1e.md) · *lex*
+- [Why Stellantis chief Carlos Tavares was axed](b7d22280-e1d7-4600-9f20-d83ff4953932.md) · *ft*
+- [European AI specialist Helsing unveils attack drone](2328df7f-96fc-49ad-9218-8c7ad686dcc2.md) · *technology*
+- [Mike Ashley takes on HMRC over ‘egregious’ data protection breaches](85a9c69f-adbc-4b09-9b7a-84fe65b71bea.md) · *ft*
+- [Delinking conflicts in the Middle East is the best way to resolve them](b67ad33e-811f-4f11-bd2d-c15b3314b242.md) · *ft*
+- [Superb singing from strong women redeems Paris Opera’s The Rake’s Progress — review](ba3cc811-dfea-4f0e-afb1-b1560ba7d679.md) · *ft*
+- [Israel and Hizbollah exchange fire, putting truce under severe strain](b0aeddc4-8a95-4c31-8ac3-c6fea3befef9.md) · *ft*
+- [Nato chief warns Donald Trump of ‘dire threat’ to US if Ukraine pushed into bad peace deal](8a80fa59-c658-4f83-b133-bb0364ce8913.md) · *ft*
+- [New Yorkers braced for congestion charge](acfc73bd-8daf-45f7-a59b-c4d1d2ad3b32.md) · *ft*
 - [Intel’s next boss faces a leap into the unknown](18413c53-e918-489f-b1dd-1c6ce3e1c8fd.md) · *lex*
 - [How the EU should deal with Trump’s tariff threat](35a5e25f-8ff5-42b2-8f9d-199c4a51343d.md) · *ft-view*
+- [Bulgarian spy ring used video specs to monitor journalists, London court told](6282209a-5f3e-48fe-9242-ad0e6d5eaa68.md) · *ft*
 - [Enron is posting on social media now](92e82ba1-c63b-46ac-8401-59bef24c013b.md) · *alphaville*
+- [Ontario’s ad campaign seeks to counter Trump tariffs threat](4f459a81-e5c0-4a7a-9bc5-306395c5543a.md) · *ft*
+- [Dollar climbs after Donald Trump’s Brics tariff threat and French political woes](c21bf9ec-ecba-4b0c-bb21-e26ab1e25519.md) · *markets*
+- [Top Federal Reserve official warns progress on taming US inflation ‘may be stalling’](0dd27673-ceb2-48f8-8bbb-e7c28d0f02e4.md) · *ft*
+- [Britain need not choose between Donald Trump and EU, Keir Starmer says](59f6ddc7-42cd-44bc-8408-6c89dd0c5c0d.md) · *ft*
+- [England’s environment watchdog told to review risk from lead mines](3169cb41-1526-4281-923c-2319a626f0b6.md) · *ft*
+- [Trump warns of ‘hell to pay’ if Israeli hostages not released by January](3a3046a8-82a2-41ea-bc79-febe986ff62d.md) · *ft*
+- [Tesla loses bid to restore Elon Musk’s record $56bn pay package](9880470f-a3be-4d98-ab36-59604ee9baea.md) · *ft*
+- [FirstFT: Critics see chance to close US accounting regulator](7ff3eacf-1a13-4e2b-bdd2-7800a4a6c5d0.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](015dc24d-1ea6-4b03-a91e-60e464de80d2.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](06265e63-da77-40cc-b78e-77e808ad896b.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](08a94d17-d13b-47de-bf74-8acd36e87eae.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](0f48a853-41cf-46f5-b8b2-14f8a9e7f006.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](10a7542e-bc20-4118-a6a1-9521ecb4470b.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](13739cc4-1316-4759-a1db-ab9f037784cc.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](1781bbc2-f8c0-427e-80ab-571076f225ae.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](1b5bbf53-fa5e-4b8d-a3f1-684ed950009a.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](270c9966-96d4-433d-807f-811ac7afaa54.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](3ba2fcbe-9a8c-4b31-b7c5-c6d0ad84af0e.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](3baa35f0-d088-4d07-b2cd-6e62cf687c12.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](3da8dd79-566d-4bc3-8e90-05bb2878e306.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](4ddac164-39f5-42f6-9ea0-8b77c0055da8.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](4f34ac34-4f3f-4d03-b901-daabf2fe3efa.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](5293e26b-1a1c-4218-8b9a-380779e999c5.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](6fa86ec1-ba05-45ff-8196-60f9927a6da2.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](711cc3a9-d51c-49a2-a057-43ff47c8183e.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](7949b8ee-9662-453b-814b-ce897c001af2.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](7b5bd087-7693-413d-a0b3-9e46f0200bb7.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](7efc1722-e51d-4294-91d0-c88590f5ad3c.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](84f15e7b-6bcd-461c-8d60-2c50e567fc99.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](8c2aeb01-4fca-4a27-918f-820da4c34c35.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](9643ffad-fed1-4d7d-871e-41435258665f.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](9bfaf18d-41f7-44df-bccd-bfa4e480f30e.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](9edc8bcf-7040-4d6f-9611-ecc5bb1a4d57.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](bc1f5c32-e94c-41a6-8efc-4eeb8ff7a43d.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](bc6da0e1-fe80-4e45-b946-befd0adef906.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](be603eee-c870-4f96-a254-70a981298060.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](c82d0901-15b0-4ae6-8e08-f0a0523c0a26.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](d5efe1ee-a828-4ee9-a83d-4ffdc919f686.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](db063527-767f-4c77-8d72-99f23df7cb97.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](df35bb60-ed50-4489-9de7-e7e1637ec77e.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](e951da9b-0967-405d-be88-efd472affa96.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](ea1c7eb0-67c7-4b4d-8316-b496af2b56ca.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](ed88dec7-48a4-4bbf-b0aa-e777136660ba.md) · *ft*
+- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](fb659c14-e1ba-4668-be64-0d20fd2ad048.md) · *ft*
+- [Letter: Cognoscenti should heed public’s common sense](2df4bf69-e758-4fbc-b35c-16d1dcfb5a99.md) · *ft*
+- [Letter: Double standards add insult to depositors’ losses](dc504ff6-95aa-4a09-9f75-4949fdfbd47b.md) · *ft*
+- [Letter: A compromise exists to restrain extreme voices](a48c82b9-5702-400b-8e69-93d3c085d030.md) · *ft*
+- [Letter: Africa’s refugee camps are a hub of entrepreneurial talent](ed3f6a1d-1640-42a3-b464-97655357aeb8.md) · *ft*
+- [Donald Trump picks Arkansas banker Warren Stephens as ambassador to UK](a6bc91a1-e0ac-49bf-b1ec-5562b893c590.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-09-27
 
-122 articles · [September 2024](../README.md)
+128 articles · [September 2024](../README.md)
 
 - [Mark Zuckerberg’s Meta unveils new smart glasses](db873cc5-d254-4101-a02e-a30bef1d5b81.md) · *ft*
 - [Letter: Livery movement’s view on need for prison reform](3c000a0e-e3ab-42b3-8a77-01588ed1d23a.md) · *ft*
@@ -28,6 +28,7 @@
 - [Louis Fratino would like to get intimate](171fc82c-4400-43d8-895b-7e2ab1ddcc03.md) · *ft*
 - [Lucky Loser — behind the myths of Donald Trump’s fortunes](074b8f44-f36d-4a3e-9919-4b8ab16ef8e4.md) · *ft*
 - [Four Points of the Compass — how north, south, east and west defined the world](5d491916-8bd3-428f-957b-d85a095c0701.md) · *ft*
+- [Why is Keir Starmer under pressure over freebies?](00769c5f-96b1-4c23-823a-de07900bcbca.md) · *ft*
 - [Hizbollah’s exploding walkie-talkies probably among many counterfeits, says radio maker](90d4b85f-4a37-4201-a828-c09c22aac99f.md) · *ft*
 - [FTAV’s further reading](b364e0c2-baca-4635-9b97-1b4b3145e25e.md) · *alphaville*
 - [Stockpickers: Phoenix offers a juicy yield well supported by cash streams](51995238-5737-451f-a8bd-3ac4b8499867.md) · *equities*
@@ -63,6 +64,9 @@
 - [Green campaigners lambast UN climate summit hosts for clinging to fossil fuels](a48ad5b1-2175-4062-9caa-697b6541ff56.md) · *ft*
 - [Diary of a garden rescue: Patrick Grant goes on an orchard replanting crusade](07ea0fca-16b0-460c-b03f-694fe9d2d69c.md) · *ft*
 - [Signal’s Meredith Whittaker: ‘I see AI as born out of surveillance’](799b4fcf-2cf7-41d2-81b4-10d9ecdd83f6.md) · *technology*
+- [The Big Question: Is Labour’s economic outlook too gloomy?](5fee1a16-1717-47ed-9ba6-cefa5debaf75.md) · *ft*
+- [Downing Street dysfunction is hobbling the government](54455dbb-9bb4-4f78-bf75-5fffbc31f19c.md) · *ft*
+- [REA makes fourth offer for Rightmove and repeats call for talks with board](cb7af3d2-4616-4fd3-9fd7-8adb6467ae31.md) · *ft*
 - [Belgian PM criticises Pope over cover-up of past sex abuse scandals](6342a8ba-f2d6-428f-9964-9b4ca7b4f99d.md) · *ft*
 - [FT Weekend Quiz: Penguin books, Val Kilmer and James Bond theme songs](64a295f4-d0de-43fa-8181-2008075fddc6.md) · *ft*
 - [FT Weekend Quiz solutions](964c20cd-0efd-4901-9c4b-caf65a0e9aae.md) · *ft*
@@ -84,6 +88,7 @@
 - [General Atlantic nears £800mn deal to buy UK’s Learning Technologies](0eb75223-4133-46ed-9a6e-53559a027734.md) · *markets* (technology)
 - [Food delivery companies’ kinky shift of gear](21138c31-6943-406e-b625-7d6f7d51b947.md) · *alphaville*
 - [Overseas student and worker curbs will cost UK business £40bn, say official estimates](e2df11f7-062f-437c-8ff9-6076ed8262a8.md) · *ft*
+- [WeightWatchers chief quits as company struggles against anti-obesity drugs](688e9009-7fc0-4ee3-bbec-601137063b6c.md) · *ft*
 - [Harlequin review: Lady Gaga returns with surprise Joker album](8441da14-dc35-48b0-b426-b3b9ceda5869.md) · *ft*
 - [The only way is Essex?](99e335d0-8040-4bcf-a8be-d27fabb71de7.md) · *ft*
 - [How to spend it… in October](4eec6edd-7d2c-434f-9f60-6124a2fb6ffb.md) · *ft*
@@ -105,6 +110,7 @@
 - [Volkswagen issues second profit warning in three months on weaker sales](d71b31d7-9971-4cbc-80b4-a7414e944c08.md) · *ft*
 - [Three Iranians charged with hacking Donald Trump’s campaign](07990d92-bdef-45fc-b68f-fe043a4ccc40.md) · *technology*
 - [Federal Reserve should cut US interest rates ‘gradually’, says top official](405d8425-6023-439c-8990-670a1cb56ed6.md) · *ft*
+- [Keir Starmer received a further £16,000 in clothes from Waheed Alli](6a58f7ec-9f06-4647-81f2-1f5155b778a4.md) · *ft*
 - [Letter: Sullivan, not Le Corbusier](663d9056-2718-40aa-a6ba-e4706bdc389c.md) · *ft*
 - [Letter: An inspirational view](fa8b573c-0c11-469f-bf3b-85ea4714b08c.md) · *ft*
 - [Letter: Denarius and the dollar](c18ec7b8-ed16-42d6-a2bd-22f4edbd35a9.md) · *ft*

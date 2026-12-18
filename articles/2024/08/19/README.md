@@ -1,6 +1,6 @@
 # 2024-08-19
 
-126 articles · [August 2024](../README.md)
+127 articles · [August 2024](../README.md)
 
 - [Letter: Question for the professor](daf32fa6-8766-4337-8a5a-35ac01979cac.md) · *ft*
 - [Letter: Housebuilder ‘oligopsony’](61e75e4d-f8f0-4029-9cfa-faab32d26875.md) · *ft*
@@ -21,6 +21,7 @@
 - [Start-up failures rise 60% as founders face hangover from boom years](2808ad4c-783f-4475-bcda-bddc0299095e.md) · *technology*
 - [Why Hungary’s lavish family subsidies failed to spur a baby boom](3ea257fd-e8ef-4f05-9b89-c9a03ea72af5.md) · *ft*
 - [Coming rate cuts shouldn’t overshadow Fed’s strategic review](d777c241-be32-4aca-9c6c-47162d16ab1c.md) · *ft*
+- [Harris-Trump US election clash offers CEOs ‘little upside and a lot of risk’](f8e6c595-aec8-4637-9c6a-8c1c0af85c2d.md) · *ft*
 - [Shadow banking drives a rural Kentucky lender to the brink](eae4b603-e4c0-429c-94c3-5fb8fa034eb3.md) · *markets*
 - [The hunt for the best harissa](26bcbf52-06a2-47fe-90d5-cc639293421a.md) · *ft*
 - [China-US tensions erode co-operation on science and tech](68ab4ed3-2f9a-4d0d-a23e-59db2555e1b0.md) · *technology*

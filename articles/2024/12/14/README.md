@@ -1,7 +1,41 @@
 # 2024-12-14
 
-3 articles · [December 2024](../README.md)
+37 articles · [December 2024](../README.md)
 
+- [FT Crossword: Polymath number 1,313](e25365d3-617f-4e7b-92cd-3744b48682b8.md) · *ft*
+- [TikTok loses bid for emergency halt to looming US ‘divest or ban’ law](ea5668c8-6748-4165-aec6-d799ab139bd2.md) · *technology*
+- [Swamp Notes: Europe in the age of America First](253246ea-a0e1-4f17-8636-13a1fd70823e.md) · *ft*
+- [How To Give It in 2025](7e904751-1dd1-49e7-b369-ed86158e2326.md) · *ft*
+- [‘A WaterAid tap changed my life’](919642d9-adec-4c84-80fb-ebfa67df1eb6.md) · *ft*
+- [The London problem is holding young Brits back](eb0261af-77f2-4f13-94fd-d5be1ee9069a.md) · *ft*
+- [Labour-aligned think-tank urges Keir Starmer to set UK immigration target](0411cf57-0c1b-48aa-bf8f-46c43a6a87b2.md) · *ft*
+- [Why pensions planning can feel like trying to nail jelly to a wall](221a62a0-e073-4744-a113-2081f4e2ee58.md) · *ft*
+- [Assad’s fall brings joy and the call of home](455a26b6-68c1-4e7d-91ff-81c6f0aa99c3.md) · *ft*
+- [Rachel Reeves puts pensions review on hold to avoid extra burden on UK business](d102526a-787a-42cb-b56c-d545d5ea81be.md) · *ft*
+- [The Shakers you didn’t know](68afb34f-5825-4f93-999f-5645475e3662.md) · *ft*
+- [Messages with meaning: the enduring tradition of embroidery](142feb29-be06-42cf-adae-c04bc4ed17bc.md) · *ft*
+- [Giving is good for everyone . . . and not just at Christmas](5f0d852b-d662-4fab-bb0f-71bd15b7dd88.md) · *ft*
 - [Duolingo bucks edtech post-pandemic blues](58d44a1e-205a-4c33-baaa-1e66e6d4f58c.md) · *lex*
+- [Would you bring up your salary on a first date?](595b85d9-c8ca-4559-827f-59ba9eba4b3e.md) · *ft*
+- [How to get from the me to the we society](a2fd1ca2-7545-4504-8952-b572a1f0e30d.md) · *ft*
+- [When church bells stop us in our tracks](994d2d35-eb09-4e31-9c06-afecf50a05bc.md) · *ft*
+- [Transcript: Europe in the age of America First](d31bfb90-9042-4da3-8b0e-8492511a27d5.md) · *ft*
 - [What do investors need to look out for in 2025?](ccb13a16-9820-4fc8-9bca-479e44e91909.md) · *equities*
+- [‘The Return’ and the enduring appeal of Homer’s Odyssey](63ee8834-37b7-4ae2-890d-2a35381eebb7.md) · *ft*
+- [How Saudi Arabia won the World Cup](abfb932a-f688-4970-b160-f07e30bc8918.md) · *ft*
+- [Mary McGee, motorbike racing pioneer, 1936-2024](051247d4-12e9-4224-9aac-bb7a5d5460b0.md) · *ft*
+- [David Sacks, from ‘PayPal mafia’ to Trump’s AI and crypto tsar](82e859c8-ab66-47ad-bea0-11277bcd7a86.md) · *technology*
+- [Jaguar’s rebrand has divided opinion. Is ‘Project Roar’ the road to success?](87b75a03-4fa3-4072-bfd2-0d23733dee8a.md) · *ft*
 - [After Nvidia’s boom, what’s next for AI-related stocks?](b0a0ddda-9b87-4c98-b012-cb3a51dc5e69.md) · *equities*
+- [The best red wines for Christmas 2024](00fa7d3e-2178-4f1c-8d7d-594e31ae96c5.md) · *ft*
+- [Niels Troost has a staggering story to tell about how he got sanctioned](eb3b3ea1-5aaa-4136-8f02-01b76fc8f405.md) · *markets*
+- [South Korean president vows to ‘never give up’ after impeachment vote](12c6cc28-e267-4dc9-ae32-410ed1581f8b.md) · *ft*
+- [Saudi Arabia’s next power play](5a2eb0c9-9718-4f44-a12a-487becb8e101.md) · *ft*
+- [HTSI editor’s letter: How to give it in 2024](86bee48d-2ad4-4b7b-aeb2-b440e2dedcff.md) · *ft*
+- [Moody’s downgrades France’s credit rating over political turmoil](010b5743-b943-482e-a947-e99a83da42c1.md) · *markets*
+- [LNG freight rates plummet as sector grapples with glut of ships](f2487f18-1902-4aaa-afdb-1e44b11c99de.md) · *markets*
+- [Gaza aid close to all-time lows despite US warning to Israel](0291fda4-10f4-4790-92a6-21caf4d9c4da.md) · *ft*
+- [Concern grows over mysterious drone sightings along US east coast](77b0d4b9-da9d-4a7f-ae21-204eb2e7dcde.md) · *technology*
+- [Georgia’s pro-EU president faces day of reckoning](2f47848f-be5f-4bc0-a63d-7edc6bf98cfa.md) · *ft*
+- [Mango founder Isak Andic dies in mountain accident](a16d7c21-1000-4fa9-9474-c7e06d1093ad.md) · *ft*
+- [US in direct contact with Islamist rebels who took over Syria](d2f96434-66ca-4c01-aefc-b0e0475ba5b3.md) · *ft*

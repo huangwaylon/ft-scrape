@@ -1,6 +1,6 @@
 # 2024-10-02
 
-130 articles · [October 2024](../README.md)
+156 articles · [October 2024](../README.md)
 
 - [Letter: Perhaps what the UK needs is a reboot?](fb583400-39d5-48a4-8ef0-2cb56ef0f6c2.md) · *ft*
 - [Letter: How to avoid a flood of claims from renters’ bill](80b99ab8-5c4e-450c-8db9-e340a1126fae.md) · *ft*
@@ -14,9 +14,13 @@
 - [Mexico’s first female president takes power with pledge of continuity](48b39b8d-305a-44d0-ad44-14d8e5b8d985.md) · *ft*
 - [Is this ‘the most complete Ferrari Gran Turismo ever’?](8d0ab885-f7dd-49a0-a246-e2be0db9d240.md) · *ft*
 - [How Tim Walz put Midwest style centre-stage](3bd92525-2c25-4241-8067-55488f4e7804.md) · *ft*
+- [How Netflix is upending Hollywood](83357a33-4cfe-4b5a-a39f-5f9bd25ab81b.md) · *technology*
 - [A day of escalation in the Middle East](cd50b8d3-10c1-4e0f-bb84-17562a678e66.md) · *markets*
+- [Business owners look at leaving UK over prospect of capital gains tax rise](d34b9078-ab4e-4c7a-adf7-a5df81bba975.md) · *ft*
+- [Why small games have a big future](2811551f-74b8-43b4-815b-7d07ae4f6494.md) · *technology*
 - [DeepMind and BioNTech build AI lab assistants for scientific research](64b1bb33-095e-4cc5-a911-50df76fa3d1d.md) · *technology*
 - [AI may regret aping Wall Street’s regulatory resistance](cffd24e9-713a-424f-8fc0-0e421e78e5c9.md) · *lex*
+- [Come, gentle listener, and bathe in Coldplay’s cosmic Moon Music — album review](0b3616a3-1230-4996-9f89-adb718a496a4.md) · *ft*
 - [ETF flows smash record in third quarter](e781de9d-595d-4412-9fe9-021c99f0acd6.md) · *markets*
 - [Anatomy of a trade: how UniCredit built its Commerzbank stake](65d85df6-aace-488b-ab17-c5ffa6842d5e.md) · *ft*
 - [Raspberry Pi has charmed its way to a UK computer revival](e85faf3b-5923-4671-8b27-d69ea924e7e4.md) · *technology*
@@ -24,18 +28,24 @@
 - [Stolen Pride by Arlie Russell Hochschild — being the butt of a national joke](382223fb-0a92-435e-951c-4cbe9035554c.md) · *ft*
 - [UK’s City minister pushes for blockchain gilts despite concerns](3f59cd4d-50fa-4bdb-bdcf-d9979f3502ee.md) · *markets* (technology)
 - [Harold Daggett, US port union boss disrupting global trade](181d2892-4cb5-400b-b6fa-562cf7b3408a.md) · *ft*
+- [Bennett Goodman’s Hunter Point raises debt to distribute cash to investors](694e949e-a6c3-41e2-a2bd-4c4c378a737b.md) · *markets*
 - [European carmakers brace for a deeper and longer downturn](7e0ca35e-d6a8-48b7-b657-cf547f3994cb.md) · *ft*
+- [Seun Kuti and Egypt 80: Heavier Yet album review — the sound of rebellion](3644f2b2-11c0-40f6-94e7-a676c660e564.md) · *ft*
 - [China’s ‘World Bank’ gives backing to wave of renminbi bonds](883faebd-c253-4a34-96ae-a65ed444b879.md) · *markets*
 - [How can I best divorce my abusive husband?](2c0e953c-4107-4e69-8e33-8269876d5c21.md) · *ft*
+- [Is Apollo a friend or foe to banks?](72773bbe-7017-4300-a297-a66b2240812e.md) · *markets*
 - [The trust deficit that leads to workplace dysfunction](1c6b32f5-394b-4aeb-af19-69c53009637f.md) · *ft*
 - [Ben Wallace to join defence-focused investment firm](35658fbe-1f7f-4034-881d-b49dfe1590ed.md) · *technology*
 - [Lessons from America’s first ‘war on rats’ summit](5b071c74-ca39-406a-bbe2-74d3e2d31a8c.md) · *ft*
+- [Transcript: A day of escalation in the Middle East](07595ca0-ea73-470a-b679-b0dc748cbcb6.md) · *ft*
 - [China’s foreign investors hope stimulus will end ‘deep winter’](f19e0d25-6ce1-41fe-a3b8-1b772ca1f93e.md) · *markets* (equities)
 - [Hungarian investors accuse Spain of breaking EU law over rail deal veto](e3074c51-7de1-4ed4-aafd-e3c20d9be0ef.md) · *ft*
 - [Can Eli Lilly become the first $1tn drugmaker?](ed81ca79-1fd6-48ea-8e50-246d0849c3f5.md) · *ft*
 - [Luxe suites and salted ducks: can posh gifts buy foreign influence in America?](4686ec48-e13c-425b-9e78-6852b93166e9.md) · *ft*
 - [Top shale boss says US ‘unusually vulnerable’ to Middle East oil shock](c343e1e0-8120-4809-be92-384fd7f92174.md) · *markets*
+- [Ozempic is transforming your gym](70633f93-fb82-41e3-9aca-6644334a587b.md) · *ft*
 - [‘Evidence banks’ can drive better decisions in public life](cd3dbce8-1c5e-40f2-b371-2649fe709487.md) · *ft*
+- [India’s economic mismatch: not enough jobs and not enough workers](14fc147e-8f11-45d7-9e7f-2ee97f899eea.md) · *ft*
 - [JD Vance won the debate, but it probably will not matter](b2d48244-2f1c-4b5c-9f9f-a2cae17fc4d2.md) · *ft*
 - [Cut a figure (while stirring emotions) in our new ‘Outsize Cut’ shirt](54f8e510-debd-4f32-8996-dd5fdc976724.md) · *alphaville*
 - [Why Brussels is wary of Keir Starmer’s ‘cherry-picking’ tactics](babaed8a-d221-45f6-a906-a6a273dd9cc0.md) · *ft*
@@ -45,6 +55,7 @@
 - [Transcript: Is the China stimulus package enough?](49fc113d-457e-40e6-a462-20c488b24a53.md) · *ft*
 - [Transcript: How Netflix is upending Hollywood](ec93d0dd-d70a-4da3-897f-adcba4bca2b8.md) · *ft*
 - [JD Sports boss says Nike will weather storm as retailer sticks to outlook](b0ca0d92-7353-44a4-bb39-684b733b39ca.md) · *ft*
+- [Transcript: Amazon ends remote work. Will other firms follow?](e1ff2c60-e059-4099-97c0-9f2e51ccdd57.md) · *ft*
 - [Meta expands data accord with UK banks in push to cut online fraud](ff5ed0ed-170d-4439-a789-d658936fd5f5.md) · *technology*
 - [Apollo is ready to dance on banking’s grave](063f960d-2636-4aef-a9ef-f827e808c159.md) · *lex*
 - [Why this Tory beauty pageant shouldn’t bet on a David Cameron-style turnaround](2b0457ae-e242-4fb8-b19d-d1f02e7797f1.md) · *ft*
@@ -60,6 +71,7 @@
 - [Bank of England warns of ‘future stress’ from hedge fund bets against US Treasuries](db4dd67e-acd9-45a3-9c1d-38d5fb123352.md) · *markets*
 - [The China challenge isn’t bringing Americans together](42ffc59e-5d4f-43f1-80d1-e0a326272e43.md) · *ft*
 - [Matthew Freud records £40mn dividend as PR boss moves into hotels and start-ups](3eccf073-4ca5-41c7-92b9-741c91c161b7.md) · *ft*
+- [What is the $100bn Asian Infrastructure Investment Bank funding?](a69fe65e-af78-497e-a58e-d9a4fd427733.md) · *ft*
 - [John Lithgow is sensational as Roald Dahl in antisemitism drama Giant](2fd920d5-ef15-4c06-b54e-e233f613abd1.md) · *ft*
 - [Grotesquerie TV review — Ryan Murphy’s horror series is both engrossing and gross](7cb4d734-7c90-459f-bcee-a0b3abcb0962.md) · *ft*
 - [Iran’s hardliners prevail as regime gambles on Israel attack](59eefe41-4174-4000-96c5-de5bb9a4937b.md) · *ft*
@@ -76,17 +88,21 @@
 - [Sellafield nuclear waste site fined £332,500 for cyber security breaches](02a7bdbf-be59-43ff-b9ef-1ec61563a1e0.md) · *technology*
 - [Map of adult insect’s brain offers clues on neurological diseases](4e041fd1-7633-44ab-9afd-72cbdfe4e295.md) · *technology*
 - [Stellantis is skidding into unknown territory](a7b30616-da23-464e-ac3a-da67ee1d5cd9.md) · *lex*
+- [Five homes for sale that are fun for children](d1c2dae3-a97c-40f5-b7ca-925806cbd1d5.md) · *ft*
 - [Military briefing: How Israel could retaliate against Iran](38afbca2-1c05-43cb-9745-e3325dd54315.md) · *ft*
 - [HTSI special: the art of intimacy](5f5ca86a-2967-43f3-9e12-1f2567b77440.md) · *ft*
 - [Is Balatro the most addictive game ever created?](5c2a453a-3c91-4e7a-a610-34e458d28bf0.md) · *technology*
 - [OpenAI asks investors not to back rival start-ups such as Elon Musk’s xAI](66e0653e-c446-47b2-8a7f-baa54ccbfb9a.md) · *technology*
+- [LVMH strikes sponsorship deal with Formula 1](5bee32c7-3305-474e-a85b-93ff7a5e333f.md) · *ft*
 - [Chanel and Coperni pick landmark locations for Paris Fashion Week](ad792173-f500-4e15-b445-8c6d20ea2d79.md) · *ft*
 - [The market reaction to global tensions might not follow the old script](2e1dab61-0f1a-4e11-abfa-3dc2cb070500.md) · *markets*
+- [Keir Starmer to repay £6,000 for gifts including Taylor Swift tickets](7535cfe3-93a8-45d1-b085-5fdd09c12a67.md) · *ft*
 - [Amazon to increase number of advertisements on Prime Video](f8112991-820c-4e09-bcf4-23b5e0f190a5.md) · *technology*
 - [California’s AI bill was well-meaning but flawed](6e460960-9530-40ac-8346-cd25b94f8f32.md) · *ft-view*
 - [War Game TV review — gripping BBC doc simulates a fictional coup in America](76fc8e96-7a35-4889-bcbc-a81a0adcea96.md) · *ft*
 - [Stay local to find your new workers](c8fdf538-27bb-4cea-877f-d7831808230d.md) · *ft*
 - [Central banks must stay on inflation alert in era of volatility, says BIS](f2960b91-c4c8-4cae-b39b-eb848e3c06ca.md) · *markets*
+- [GB News seeks court injunction to stop watchdog’s sanctions process](024069a2-478d-4fb6-ad8c-d68e6f44d481.md) · *markets*
 - [TotalEnergies warns it will curb UK investment over windfall tax](875ee2b9-b4d3-4c8f-a3b7-85afca08e516.md) · *markets*
 - [Labour donor expects honour after backing party, wife claims](54e32635-1600-4f4f-8d70-52b7c9b71447.md) · *ft*
 - [OpenAI feels competitors breathing down its neck](ceb09314-179c-4208-ab0b-4d24de706716.md) · *technology*
@@ -96,20 +112,26 @@
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](11755fef-6c1a-4c44-b5f8-2521154e67c3.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](2260e003-3cdd-4d82-9a73-3574ce36aa13.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](27a4a83b-9d99-4215-b738-b5519a498029.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](319439d5-e35f-47dd-abd4-641785627861.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](37134dbf-f45f-4a70-a564-d1bde445fcff.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](39b16180-230f-4532-bee7-b66129ee827a.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](4162b743-b940-4304-92fc-c057e8404809.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](434c1944-89d8-4b6e-86b3-33ca7a8ba88b.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](49f90571-ce55-4619-b706-ecd20eac5421.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](4c6aa448-cf28-48d3-bae4-070c4b335fc1.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](58ac7010-a89b-4c2d-8873-2dc38c1a4da6.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](6496d28a-343c-42af-adbe-93ea87eab621.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](6a7b2443-ca02-4a66-9552-3b9b2f380584.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](6b788b42-a50e-4df2-b568-4a48ddfb76b2.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](6e83d053-14f6-4beb-b297-b492ea2e9d72.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](74f8a34f-446b-4fac-9234-b7408d03199b.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](77301a7d-8dbe-4f6a-b71e-8847f63b98db.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](7b753165-c5f1-4da3-ad2d-8da60fc2c5d9.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](80e8b8f8-f164-47d9-936d-2054aa0dc155.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](82cc664a-a978-4f1d-8f6d-50090b101174.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](94d2d548-bbac-4ddb-a8d0-d66256d41225.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](a6a8ce7a-610a-4018-b67d-b429d2068161.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](aed2f6c8-58d6-4b91-a38c-683d9df5df2c.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](b3e418b5-7c41-4af2-ab00-0913393e7f4f.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](b7ea3aa4-e10a-478b-94af-ea435ad7e4c5.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](b9b465bf-675d-4e05-b4f0-5c250b78e240.md) · *ft*
@@ -120,8 +142,12 @@
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](cf674bea-4921-4349-86cc-ca0a7f9e9ab3.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](d2a3d086-b250-4e62-b877-5e1c2dfb3e82.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](d319907b-c7a4-48e1-a9a2-999aebc159c4.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](d76ad60d-4f5e-4dd9-b241-5903c9a5028a.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](dab17e8e-1e7e-4e8c-ac57-564cce2e525c.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](e2f8b3db-d0d3-4dca-a650-f0a7e117fd25.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](e312fda6-4e2f-498f-b791-42bb36e5212c.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](e93d5e19-9657-46c2-acff-4bea86e43bce.md) · *ft*
+- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](ee4d8398-5674-4490-9732-a5bdcbe78705.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](f53c09d2-2ad9-42ab-bb82-78baf4143e5e.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](fdfd09e0-a584-4103-9106-42a50c2bd227.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](fe7641f8-41c4-4640-944e-2b58908ff5b1.md) · *ft*

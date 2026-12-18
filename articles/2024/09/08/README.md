@@ -1,6 +1,6 @@
 # 2024-09-08
 
-95 articles · [September 2024](../README.md)
+97 articles · [September 2024](../README.md)
 
 - [US High School Economics class: How national security has transformed economic policy](70602f0e-7fd8-4406-a654-bfa3d9162312.md) · *ft*
 - [US High School Economics class: Ireland’s luxury problem: what to do with its €8.6bn surplus](1304a213-c058-4814-808f-e6560912b71e.md) · *ft*
@@ -66,6 +66,7 @@
 - [Geography class: Ukraine’s Kursk offensive has triggered doubts among Russian elite, spy chiefs say](37dba8aa-f271-4f6c-b45f-47e7b15d2b1e.md) · *ft*
 - [FirstFT: Conservative activist’s $1bn crusade to ‘crush’ liberal America](0f0cfefe-6816-4933-8b7a-495a50b7e2a9.md) · *ft*
 - [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](0450e8ce-d318-4a72-b19e-944d0c2d0287.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](1772822e-5e67-49e3-b2c1-35ed32c94bd0.md) · *ft*
 - [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](19970daa-c70e-4a74-b212-6b5c282d7a96.md) · *ft*
 - [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](297e302f-5306-4df1-bf94-9f61de557959.md) · *ft*
 - [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](2e9f36e6-8e5c-4452-89fb-9d118c5f9d65.md) · *ft*
@@ -88,6 +89,7 @@
 - [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](d61c770d-961b-4e21-af67-53b2e689e560.md) · *ft*
 - [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](d82813fd-e667-4ca1-a78c-c2a6cde592eb.md) · *ft*
 - [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](e552bcf9-e5d5-4e09-95b8-7e3c7da8570e.md) · *ft*
+- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](e803e6fa-c068-46ec-b992-f4471b993651.md) · *ft*
 - [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](ecaeec42-1317-4ea8-bbf9-a6219e281b8c.md) · *ft*
 - [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](eeadebee-a80f-4665-87d2-85550775b1fd.md) · *ft*
 - [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](f720b08b-d75b-4a0c-9d6c-a36abd6088a4.md) · *ft*

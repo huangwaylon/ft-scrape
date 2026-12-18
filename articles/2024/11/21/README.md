@@ -1,56 +1,153 @@
 # 2024-11-21
 
-52 articles · [November 2024](../README.md)
+149 articles · [November 2024](../README.md)
 
+- [FT Crossword: Number 17,900](8953a846-cfb6-497d-b971-2978a9dcc442.md) · *ft*
+- [Letter: Welby might have an easier life in commercial sector](2f80af7a-5da4-4286-9b00-343a27f4d004.md) · *ft*
+- [UK inflation pushed up by higher energy bills](2eeb4a65-a379-4a60-a9c0-f2261996911c.md) · *ft*
+- [UK cuts fines for boilermakers in climbdown on heat pump sales](5dd46a54-916a-4f84-9a42-59c07c4da3ed.md) · *ft*
 - [Letter: Loans drive progress in India’s caste system](2291e0ef-5995-4c5f-8b3e-c154d89d4507.md) · *ft*
+- [Letter: Waugh’s satire capitalised on small business owners](30376739-9b54-4945-a12f-28d1d8ea6a14.md) · *ft*
+- [Letter: Pundits’ rosy economic statistics increasingly strain credulity](cff4233c-de43-40cd-a8c7-fa2f04baa806.md) · *ft*
+- [Crypto chief buys banana for $6mn at contemporary art auction](c53c1bfc-67cf-4793-915c-6dea2712d6a9.md) · *markets*
+- [Apple proposes Indonesian factory in bid to reverse iPhone 16 ban](5a1140cc-75a3-4202-a413-e443344a1519.md) · *technology*
 - [UK inflation creeps back](1bbf9acf-0876-48f2-95d2-4b95af0bd826.md) · *ft*
+- [What Elon Musk gains from a friend in the White House](49399f51-8cf3-4ce1-95ba-f81fea516cd0.md) · *ft*
 - [HMRC haul from late-filing penalties at a five-year high](f5a4e51b-b7d7-4c35-b073-e189552413d4.md) · *ft*
 - [UK competition regulator to rethink approach after anti-growth criticism](1346c70e-3a0f-471f-adb1-de204a41b89b.md) · *ft*
 - [Chinese managers limited flows to US funds after Trump victory](81003fc5-fd50-47f3-aa21-fd416fcc430c.md) · *equities*
 - [Scottish rent controls spark tensions as developers demand ‘assurances’](1ede67c4-3d48-4394-8908-3e325500f48a.md) · *ft*
 - [Best books of 2024: Fiction](af40fb70-99e4-40dd-b5bf-a85c724b4139.md) · *ft*
+- [Postcard from Rome: the ‘Gladiator guide’ who shows Hollywood stars the secrets of the Eternal City](59c7c2e7-18e5-42cb-8160-e5d82e008b35.md) · *ft*
+- [Matt Clifford: the UK tech adviser whose influence has drawn sceptics](6a30c6af-5f41-46d7-bb21-0dcb5bcfdee4.md) · *technology*
 - [The man who links Donald Trump with war-torn Lebanon](19dec434-1837-4e64-aa88-b7d7864e54b4.md) · *ft*
+- [US fraud charges roil Adani’s empire](dfb0856c-32e1-4875-b54a-ef25bc1e9e0d.md) · *ft*
+- [A taste of Latin-American Miami with chef Michelle Bernstein](f2944501-cfe5-454c-bf1e-2577c7c82487.md) · *ft*
+- [Inside Basa, the LA florist making bouquets for the stars](7ed61451-f636-4139-bae4-5011f965ee24.md) · *ft*
+- [US biotech 23andMe hits new lows as Sequoia Capital sells down stake](7dadba45-674d-4745-b945-e19bff412c4e.md) · *ft*
+- [John Lewis chief criticises UK Budget as ‘two-handed grab’ from business](ed1f22c0-7c39-4e2c-8637-cbb51539a595.md) · *ft*
+- [Japan urgently needs to plug its CFO deficit](7f9dafb6-18e9-4e47-a860-0dd7262a01fb.md) · *ft*
+- [Far right gains traction in EU assembly](58771a68-8177-4818-89ca-7fc8fdcf3a4c.md) · *ft*
+- [Olaf Scholz faces his ‘Biden moment’](4736fe5e-3f6f-40a4-a912-e9e4b01dc3b6.md) · *ft*
 - [The risks of being too gloomy on Trump tariff plans](46ed4b8f-3dd5-4312-85e5-794c397acd1a.md) · *ft*
+- [BofA targets regional banks to expand risk transfer market](11fb7da7-d529-4e4e-a82f-df6ffbc25565.md) · *markets*
+- [‘It takes a particular kind of madness’: new life for Ireland’s Big Houses](d3743bd8-d2fd-4035-81ad-ecb4ec582b68.md) · *ft*
 - [Thrive Capital: the venture firm staking billions on a few big bets](44c4504c-8d79-4b09-bf72-b04cf8082736.md) · *technology*
 - [French asset manager Tikehau considering New York listing](12a5630c-64e5-451e-8f85-3bafc6965bdd.md) · *markets*
 - [Tortoise boss makes last-ditch plea with Observer staff set to strike](b081d41d-9aa7-42dd-887e-56576a3acc85.md) · *ft*
 - [The other side of the UK’s infrastructure problem](6d8573a1-992d-45e0-a9a3-c6ec384734a6.md) · *lex*
+- [Transcript: UK inflation creeps back](c6d041d0-108e-4153-afd8-2ddbedefdacf.md) · *ft*
+- [Transcript: What Elon Musk gains from a friend in the White House](4d9add90-ad90-4981-94c1-4abbf8a629df.md) · *ft*
+- [How the European parliament reached a deal on the new commission](94934caf-2465-4bba-9d0c-6c87db661894.md) · *ft*
 - [Australia introduces bill to ban under-16s from social media](d53efd23-7af7-43c9-9680-7a295f3aba78.md) · *technology*
+- [Chinese satellite company to challenge Elon Musk’s Starlink in Brazil](af680581-9944-40aa-aeeb-30bc6a302aca.md) · *ft*
 - [The three big market uncertainties](ce866f7c-5497-4dec-a488-7b84a0a15948.md) · *unhedged*
 - [FTAV’s further reading](b42126e9-b1d1-4419-9ef0-b97c8491f258.md) · *alphaville*
 - [Former UK deputy prime minister John Prescott dies aged 86](0dc28f8b-35c2-4a66-a108-c6980e529bd1.md) · *ft*
+- [UK government borrowing for October exceeds forecasts at £17.4bn](ed71f7c0-27e0-46b6-99dc-95c15b466798.md) · *ft*
 - [China’s solar stranglehold and Taiwan’s AI aims](fa118345-987a-43b3-8d0c-839acd4f0a8c.md) · *technology*
+- [Oil-producing nations under fire at COP29 over fossil fuels omission](be97032d-af98-4b71-baf5-f44a535e51b9.md) · *ft*
+- [Ofwat says 9 water companies must not pay bonuses out of customer bills](f6821a5a-496c-4581-957e-aa142c479879.md) · *ft*
 - [A Man on the Inside review — Netflix comedy plants a spy in a retirement home](2143dd94-e514-43ac-afd8-be6f232c09d4.md) · *ft*
 - [Royal Mail owner writes down value of business by £134mn due to tax rise](37719992-c24c-4ffe-aee5-d0d63a305fc9.md) · *ft*
+- [Russia fired experimental missile at Ukraine, says Vladimir Putin](34ac518b-e696-4a19-b91a-d9f273083f3d.md) · *ft*
+- [Jimmy Lai case tests red lines of UK-China relations](c7958ea4-9456-42bb-96c0-71947ea2cc12.md) · *ft*
+- [US envoy to meet Israel’s Benjamin Netanyahu in renewed push for Hizbollah ceasefire](d5df3e44-8719-4bd7-906c-918999673ddb.md) · *ft*
+- [US is vulnerable to inflation shocks, top Fed official warns](809a07cc-72c0-492b-a226-77741f790d7b.md) · *ft*
 - [BoE set to cut rates faster than financial markets expect](0180a58f-3c55-4e04-890a-f446cf26ec63.md) · *ft*
+- [Mike Ashley’s Frasers Group escalates row with Boohoo](7c4e1c4b-15bb-4505-a1e6-d758e5ddb13a.md) · *ft*
 - [Energy-hungry Big Tech shrinks from the spotlight at UN climate summit](089b24f7-3d2c-49db-ba49-0989291aa094.md) · *technology*
+- [How to put Europe’s savings to work](f0232e63-c857-4615-a24d-60322131109c.md) · *ft*
+- [Juliet, Stroud: ‘Raise your voices and howl for The Chefs’ — review](437e5d8a-1e5b-4792-8f45-9d63dad291d8.md) · *ft*
 - [Nine Miami hotels for every vibe](0fad7107-9bb3-42c4-8721-2279c5c571d4.md) · *ft*
+- [Will China win the clean-energy era?](525e557d-d571-4581-a0da-5db860a33513.md) · *markets*
+- [Lola Bute and Jazzy de Lisser are making their big fashion Debute](d5348dd9-8762-4581-aae3-30542ee5ce3d.md) · *ft*
 - [How is private credit weathering its first big rate hiking cycle?](91f84874-cc05-4937-8878-0f64723879c9.md) · *alphaville*
+- [Mass X-odus: professionals desert Elon Musk’s network](30510160-88d0-4d5f-9882-b79f131d3ada.md) · *technology*
+- [JD Sports shares drop to 2-year low after weather and US election hurt demand](9114585f-d0ec-46e8-9c04-5d8f756040b0.md) · *ft*
+- [Christopher Kane: ‘To be a designer is to be cultural, not trendy’](67b180ee-729c-4618-9886-9a2553a7284d.md) · *ft*
+- [The global green transition will survive Trump](fba3cce3-e2da-4732-9d54-97d5b5e6a2e5.md) · *ft*
+- [Best books of 2024: History](4ea7be16-dbe8-4c36-b5a1-ece0a7d5646e.md) · *ft*
+- [US clean energy thrown into uncertainty ahead of Trump 2.0](efddcf9a-4414-4eb0-a773-0777898c07c1.md) · *ft*
+- [Power and antiquity collide in the City of London](a1535b26-4b98-4c7b-82b0-5d551fe254a6.md) · *ft*
 - [ICC issues arrest warrant for Israeli PM Benjamin Netanyahu](0b62f17a-97db-4817-90f8-f98adead79f0.md) · *ft*
+- [John Prescott, UK politician, 1938-2024](30543d7b-1b4d-42ec-bb71-763ff70cc1bb.md) · *ft*
+- [Trump may be right about Ukraine’s endgame](92377da7-43ef-4ef5-a4b8-ead502f7e18e.md) · *ft*
+- [‘Numero uno’: US takes aim at Gautam Adani](d9e3f97e-fe76-44e8-a437-9c40cead32bc.md) · *ft*
+- [Crypto king goes bananas for $6.2mn](88701ab7-c478-4d69-93b8-f6efbebeafd0.md) · *ft*
 - [How to (possibly) stop worrying about London rental prices](03bd5ad2-6bd7-4405-922d-aa412808c08d.md) · *alphaville*
 - [Europe Inc needs to scale up or risk becoming a museum](ce079bb8-f59f-43f9-965b-cbcd410cf625.md) · *technology*
 - [Nato right to heed Russian anger over Ukraine accession plan, Angela Merkel says in memoirs](053c369e-0903-4062-a910-20d5dd31827f.md) · *ft*
+- [Donald Trump narrows in on Marc Rowan for Treasury secretary](28a6d4ad-4016-4dc7-b52d-e96e188c5779.md) · *martin-wolf*
 - [UK imposes sanctions on Isabel dos Santos in money laundering crackdown](bbf9c638-63e7-48d1-8b4b-23ce92e9deda.md) · *ft*
+- [Labour’s beef with farmers](2da8afda-988a-478d-8571-adbd9f13492c.md) · *ft*
+- [Best books of 2024: Poetry](5e4cea18-aed8-466d-b843-e0b6fa0a7ed2.md) · *ft*
 - [US hits Russia’s Gazprombank with sanctions](38a6dc16-58b5-4362-b939-3cf56217aa37.md) · *markets*
 - [Google browser break-up is an answer in search of a question](90a1f661-b6ef-46fc-897d-ebb3ff3bc045.md) · *lex*
+- [Temu owner PDD misses sales estimates amid China slowdown](b3a4be64-136d-48b1-937e-76110090f29d.md) · *technology*
+- [Rushed UK leaseholder law contains ‘flaws’, ministers warn](a70b113e-86ee-4fd2-9be4-12548c187a02.md) · *ft*
 - [Can Trump really pay off the US national debt with bitcoin?](248d1374-e949-4ceb-b58b-1bff3be92787.md) · *alphaville*
+- [We must redefine the terms of the devolution revolution](4538d97f-8cea-4e53-9006-f68a7411254f.md) · *ft*
 - [FirstFT quiz: the week in news](2fe89a64-0436-4820-9e06-e26339b43929.md) · *ft*
+- [What next for English National Opera? ‘This was never about shifting the Coliseum to Manchester’](6aaf7983-17f9-474d-8b82-b5b0840bd182.md) · *ft*
 - [Bach: Christmas Oratorio album review — five stars for Monteverdi Choir’s impeccable recording](08687d69-aa56-4259-b127-0e3d4782f373.md) · *ft*
+- [The Piano Lesson film review — superb performances lift August Wilson adaptation](30dd8367-294b-486b-83b9-6150380c981f.md) · *ft*
+- [Buy Now! The Shopping Conspiracy film review — marketing tricks and their effect on the planet exposed](137aa861-f2b1-4fec-a963-1eb7a38fddbf.md) · *ft*
+- [It’s time for the UK to make some radical choices](2fe64257-b3ec-4bc6-98ce-ac94911ff358.md) · *ft*
 - [Mediha film review — Yazidi teenager tells her story in a compelling documentary](37b5f462-d737-4db2-a64d-18cc88c4e2c6.md) · *ft*
+- [Perfect partners – which cheese to eat with which wine](104fb501-6685-4d59-b896-1c243fa23248.md) · *ft*
+- [Thales denies allegations by UK and French agencies over suspected bribery](a4d19331-bcee-48a0-836e-8092d4d94d5b.md) · *ft*
+- [ONS faces fresh scrutiny over flawed UK labour market data](7d3de81f-b845-490b-804f-af0aa4f76fe3.md) · *ft*
 - [Matt Gaetz withdraws as Donald Trump’s nominee for US attorney-general](012ce60b-c4da-42b3-8112-949babdfba36.md) · *ft*
+- [$20bn wiped off Adani corporate empire after bribery charges](e8829b57-ff79-4993-b5ba-0c2f55aa5db5.md) · *ft*
+- [Google vs the DoJ fight will be decided by a political call](ca1058b2-a201-40a5-9cf0-014e1cfd4705.md) · *technology*
+- [Gary Gensler to step down as SEC chair in January](f4eb6306-a310-4ef6-9bac-c26587db2cf9.md) · *markets*
 - [Volkswagen workers in Germany prepare to strike within weeks](0d91eb14-5e51-48e3-99f9-cb2ab9df14ec.md) · *ft*
 - [Battery start-up Northvolt files for bankruptcy protection in US](47b1084f-a423-4c21-bad6-3d666428f5d4.md) · *ft*
 - [A new test of credibility for India’s business establishment](100d2b66-52e0-4e40-b386-5418b9ccc968.md) · *ft-view*
+- [BP greenlights $7bn Indonesia gas project](ac8cdc79-dd83-4801-a738-a6f8eef6cbf7.md) · *markets*
+- [Keir Starmer meets BlackRock boss Larry Fink in Downing Street](b2279b03-320f-4dec-b241-a755d36c7b9e.md) · *ft*
+- [Trump’s tariff plan would put US on path to ‘crony capitalism’, Griffin says](b8ac91c6-50b9-4dfc-b6c1-2b41f9d65b5d.md) · *ft*
 - [Three Bank of America bankers in India depart over alleged client tips](495c6fdd-7a2a-44ae-8e93-debd89f22313.md) · *ft*
 - [Transcript: Labour’s beef with farmers](62628a55-8b7c-4cb1-8aff-667966594249.md) · *ft*
+- [German defence minister clears way for Scholz to lead SPD into elections](fcfce26a-f7f1-47ad-be91-e912c9c0718c.md) · *ft*
+- [Looking at 2025](d25fa5db-327e-4e52-8c2e-25a7942081c8.md) · *markets*
+- [Brazil police call for Jair Bolsonaro to be charged for alleged coup plot](ebef0ed0-8c4d-48ae-83e5-f13a182b7d2d.md) · *ft*
 - [FirstFT: Trump picks Pam Bondi as US attorney-general after Gaetz withdraws](818e056a-3b6b-4acd-a3c2-a785c1f007e0.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](0179adf7-e22e-4969-8143-986517b669d4.md) · *ft*
 - [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](0490287b-0023-452d-bb36-785025f8d001.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](07af486d-2b98-4a1f-93f9-cd73f9746eb8.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](08171920-1b64-4125-94c2-8e63077fab95.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](18fa2595-0dbf-432a-befc-1610501f095b.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](1a1ad52f-b896-42a5-9eff-d8273a571a6c.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](1ef405e1-3895-4ddf-9d19-6aab63f1449c.md) · *ft*
 - [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](2328e0f4-e645-4e18-b959-a2564141c285.md) · *ft*
 - [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](30579db0-fe72-42bc-b80e-bcd5a3cb99db.md) · *ft*
 - [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](307c9edc-1be3-4805-9614-fc5a88ec8c87.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](3e01704d-6974-4dee-b190-8232230127c1.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](434cb425-be7c-483f-8466-77ccb1270e0a.md) · *ft*
 - [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](54a327eb-6a28-4663-99ca-ea07b4330f6a.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](5bcdfaf0-09ac-4fb0-90c6-db17ab2799ef.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](5cdaeb9c-4439-421b-95db-6d4723f7233e.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](6ea920a9-8bac-438d-8f29-c74ba96ca1a6.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](755de4a3-0539-4032-bdb9-a149997ad553.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](7abf9b55-d769-4a8d-987b-1d918c36e5b9.md) · *ft*
 - [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](7ee98192-4a8e-4631-840f-6d25d76870c3.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](82c56fad-ab32-4710-ae03-1d55003ca1f3.md) · *ft*
 - [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](8c917253-e1d5-4325-ac92-68650f98db4c.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](8fc35ff0-1df7-40d2-9afc-4baf6a80ee5d.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](913261e6-9a20-479e-a2e4-a24370cbdf3a.md) · *ft*
 - [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](9d9fa3bb-5bf2-4372-9b77-54bc773ebf67.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](a181a54c-85e6-4469-827a-1eb86c14235e.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](a5ab8acc-8a73-4f89-af33-c24070945791.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](a7759564-79d9-4b2d-a773-c24b72341877.md) · *ft*
 - [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](a8620d3e-766b-44d9-aaca-d26473e1fd20.md) · *ft*
 - [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](a8f0ba40-e9d9-4398-bcc8-087ca474bccf.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](a90ee873-b743-4709-be27-8dc87dfc9ce8.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](a940882f-1881-4420-a08a-cc7fd0820bdb.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](b313d557-cab8-423b-b58f-5e6e0e6760cf.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](beef0ade-cb1e-4756-ab78-2218fddfe8b1.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](c512927b-fe0a-431f-a134-53c50447dc4e.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](e4e21b18-b366-49eb-a34f-f09590d9ca7f.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](ed444cc6-baf1-454d-950b-7e0d24638684.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](eea7ec10-2876-45c4-9d7b-6ae8fbe43e7c.md) · *ft*

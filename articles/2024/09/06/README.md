@@ -1,6 +1,6 @@
 # 2024-09-06
 
-136 articles · [September 2024](../README.md)
+138 articles · [September 2024](../README.md)
 
 - [Letter: Fiscal black hole is half the deficit left by Brexit](2107b9a8-d0cb-49ad-9e3e-3c01c1dc2e53.md) · *ft*
 - [Letter: Bank of England’s bond losses — here’s a solution](8dea0ec2-4fa4-4d71-b708-224c227886d2.md) · *ft*
@@ -123,6 +123,7 @@
 - [Giorgia Meloni loses cabinet minister in scandal over mistress](754c61ee-aa94-40c5-a946-43315382cb5e.md) · *ft*
 - [Transcript: Labour and business — friends or foes?](014ba6d3-3e94-4ff0-b287-5087651edb86.md) · *ft*
 - [Betty Halbreich, personal shopper, 1927-2024](ee864f98-f57b-4959-aa77-c060e650ef86.md) · *ft*
+- [The German far right and the scars of reunification](d128f308-bc1f-4737-a679-43734124e2b6.md) · *ft*
 - [Morgan Stanley settles case tied to trades by First Republic founder](6a4206e4-a36a-4fed-aebf-73e4e24dfd96.md) · *markets*
 - [Government law officer raises ‘concern’ with Lammy over Israel arm sales suspension](f28f0214-f257-48a1-92c6-a1ee622e2aa0.md) · *ft*
 - [Letter: Councillor’s boasts don’t square with my experience](f4331dac-1ac9-44e6-a08f-8e4930bfa14f.md) · *ft*
@@ -138,3 +139,4 @@
 - [Michel Barnier says he will not create ‘government of the right’](7b157092-f29b-4771-8015-ce47c57efad7.md) · *ft*
 - [Keir Starmer to visit White House next week](6543139f-8241-4aeb-bdf0-bb709c04c39d.md) · *ft*
 - [FT Crossword: Number 17,836](ee26856c-e673-4f36-9f92-59f3def07d0d.md) · *ft*
+- [FT Crossword: Polymath number 1,299](c9e0ba52-90cf-4dc1-a8a7-9b26694fe7cb.md) · *ft*

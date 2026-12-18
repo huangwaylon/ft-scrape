@@ -1,17 +1,25 @@
 # 2024-11-08
 
-102 articles · [November 2024](../README.md)
+137 articles · [November 2024](../README.md)
 
+- [Letter: Whingeing and hysteria](19ff86fe-5032-43a3-ac8f-4f1c0b0fb2be.md) · *ft*
 - [Correction: Oracle and Microsoft](001c1df3-1ee4-4104-b875-661f0267f5e8.md) · *ft*
+- [Letter: A different perspective on the threat of cyber crime](7ccb0fc2-663d-4d61-8a78-05b622484aa8.md) · *ft*
+- [Letter: What a grave indictment of UK pension providers](84b5a4ac-65cf-4e10-b411-0e8c262a6d99.md) · *ft*
 - [FT Crossword: Number 17,889](771ebd72-c2d3-4c43-9445-4be296f3fb3d.md) · *ft*
 - [With Donald Trump in power, the dollar is likely to rally but then weaken](315b4054-136a-4e7e-95fc-f7bd22e03b99.md) · *markets*
 - [Japan is having a moment but will it survive Trump?](68f0a81c-e57c-4058-8eb2-c7bb6b8cfcfd.md) · *equities*
+- [US businesses strike China deals in shadow of Trump victory](cb215b5d-5ee7-450a-8e79-b63bbad4c0c0.md) · *ft*
 - [Indonesia’s president seeks closer ties to Xi Jinping and China](d23050e9-70cd-47e9-8203-eae893f7bd19.md) · *ft*
 - [Letter: Phrase that embodies so much more than a slogan](0ce9bdb6-c584-4e45-93e4-854dc448dfbc.md) · *ft*
 - [Letter: Did the Fed play a part in the Republicans’ triumph?](c2c04ae2-6225-4ce8-86aa-fa6e98d6e184.md) · *ft*
 - [Letter: Farmers were not subject to IHT — for good reason](e351fe46-4258-481c-aa7e-ae454addb836.md) · *ft*
 - [Fears of global trade war as Trump threatens tariffs on foreign goods](31307d76-1672-4e9f-a3a4-0af2434d07c5.md) · *ft*
 - [Transcript: Our critics’ best advice for how to discover new music](be24bbad-7249-4de1-a405-3090379cabc8.md) · *ft*
+- [Letter: New town bragging rights](c71b0c92-e51d-4770-a2b4-f4c8afe4f20d.md) · *ft*
+- [The highs and lows of the ‘Trump trade’](77bc535e-6e23-43df-bffe-a6f2ac120f24.md) · *ft*
+- [Our critics’ best advice for how to discover new music](1ddb02f1-5ffd-46d8-9f80-6543015db071.md) · *ft*
+- [Robert Kennedy Jr’s influence over Donald Trump sparks Big Pharma alarm](cdb11bd4-1197-4584-b5bd-83fc4669f038.md) · *ft*
 - [What can we learn from fraud and folly?](6dd8562c-eda6-4c48-ac33-7f2f24099ceb.md) · *ft*
 - [Jared Kushner rules out joining next Trump administration](2512e5cb-603c-4980-98f9-83395c55e37b.md) · *ft*
 - [Euronext plans US-style prospectus to boost corporate fundraisings](2a58faf1-555a-4bcd-b23a-cbe38a702a87.md) · *markets*
@@ -28,13 +36,16 @@
 - [Why it’s way easier to call US elections than pick stocks](0b8f503f-900b-47df-971c-6d0185363fcf.md) · *equities*
 - [Letter: Why EU’s top economy needs a fiscal fire hose](0f5e8eeb-d37c-4c82-83b6-b6e3e19e8a9a.md) · *ft*
 - [How real-world cases work as business school teaching tools](4737a206-5162-4738-a14e-75b75e31fec4.md) · *ft*
+- [Funding mix raises questions over impact of business school research](3f22a27b-89c4-4570-92bd-0cf6a617e18c.md) · *ft*
 - [Bridging the gap between business school research and policymaking](356feb40-af73-49ec-9f17-b50bc011b569.md) · *ft*
 - [Warren Buffett’s Apple share sales and cash pile spark intrigue over motives](4ebb68c0-b568-414e-9c70-89b7cd1508c9.md) · *ft*
 - [Elon Musk might be Wall Street’s great white whale](63f4e391-1fc4-467d-902e-49981926a22d.md) · *lex*
 - [Take one cake... Nigel Slater’s recipe for a festive fragrance](d8169d5d-31ed-4698-8817-cc809f1227dd.md) · *ft*
 - [Puqio: a glamping retreat in Peru’s Colca Canyon](e5f46add-be8e-47e0-8e98-5faa7629d149.md) · *ft*
 - [Deals to watch in the Trump era](74d80da6-8940-4fef-9278-dd66e3ff5c5b.md) · *markets*
+- [Research paper downloads act as proxy for academics’ real-world influence](94a63515-d197-4d88-b176-d177ac1226be.md) · *ft*
 - [Trump should heed Adam Smith’s lesson on markets](25974008-ac91-4dde-bd8c-165b8a08fa4a.md) · *gillian-tett*
+- [Patents signal positive impact of business school insights on innovation](e1461081-ca5f-469a-a1e7-7f560a138ee1.md) · *ft*
 - [What Trump means for your money](26fab58d-ca9d-4808-82e2-60711957ce03.md) · *equities*
 - [New Lord Mayor to push pension funds to invest more in London-listed companies](6870fc5c-2f20-4dea-bcbb-c95f8f3ff378.md) · *ft*
 - [The VW labour boss at war with management over plant closures](3e32fd08-4cb9-43ed-9782-8fbddf0ab7af.md) · *ft*
@@ -42,27 +53,40 @@
 - [Chicago Booth top school for research with most impact on management](36268742-4135-4733-9915-3c97854d5d9b.md) · *ft*
 - [Actor John David Washington on living up to the family name](411c5d95-e59e-428c-9aa6-1b78c12fa120.md) · *ft*
 - [New tools aim for nuanced analysis of academic research citations](7738eee0-7bea-4a01-afb5-286ea09fb0d7.md) · *ft*
+- [UK government explores privately funded Birmingham-Manchester rail link](c456f5f4-8953-46d0-a01e-3cb036689017.md) · *ft*
 - [Francis Fukuyama: what Trump unleashed means for America](f4dbc0df-ab0d-431e-9886-44acd4236922.md) · *ft*
+- [Can Europe’s unity survive as its sense of crisis grows?](3fc627f7-6539-4061-a19a-1657056f3620.md) · *ft*
+- [Business school and the pursuit of rigour, resonance and relevance](7e81e1b6-eb08-43de-ab71-ab6c50181cc3.md) · *ft*
 - [FTAV’s further reading](3c2e9457-07b6-44ce-ab2a-08def94d3fdb.md) · *alphaville*
+- [How Orbán seized the Trump moment to speak for Europe](e7d259ac-5285-4ae6-9628-8b44ba6aa15a.md) · *ft*
 - [The Fed talks about not talking about Trump](faa73998-92c4-4b58-8c6d-02a3c9ae812d.md) · *unhedged*
 - [British Airways owner IAG reports bigger than expected profits](8aa6b1a3-8a72-4d76-a304-cae4f978b2d4.md) · *equities*
 - [Violence against Israeli football fans in Amsterdam sparks diplomatic incident](de9c2ab0-def9-4690-bec6-ff27b061a1a4.md) · *ft*
 - [Cartier-owner Richemont misses sales targets as China demand stalls](e61d84c1-fdf0-4292-bab1-b9a7250b19c8.md) · *ft*
+- [Vistry shares plunge as cost overruns hit profits](975cdbd4-e4ca-440c-ac75-7e9eea1c6fd3.md) · *ft*
+- [China unveils $1.4tn package to shore up economy](b2feba22-5064-4eb1-84b1-3003cac36def.md) · *ft*
 - [Japan’s new kingmaker pushes for income tax threshold rise](4fab08a0-9ad4-4d0a-b5b0-31a4947ffdd9.md) · *ft*
 - [HTSI meets the arts stars of the AW24 season](cbe7893e-7844-4e25-aa6f-22f649ad9cd9.md) · *ft*
 - [This was an election on the US economy. And for many Americans, the economy sucks](b0a60325-4c93-49a0-8dc6-817f0d8281fc.md) · *alphaville*
+- [Serco shares fall on Australian contract loss and changes to UK national insurance](6ff054d2-11b1-4b6f-b104-05be00159502.md) · *ft*
 - [Alice Lascelles serves up 15 gifts for drinks lovers](66f9ae3b-f7a6-4808-8fb8-0d8191c94452.md) · *ft*
 - [The HTSI editor picks 15 festive gifts for fashion lovers](9710f98d-dd6d-4ff9-9aad-ad204e1733ee.md) · *ft*
 - [The HTSI holiday gift guide 2024](b780da0f-6591-4b70-b942-1a65809fb504.md) · *ft*
 - [Laila Gohar on what to give the perfect host](3fe0652f-efd3-472d-ab88-b78f72708ff6.md) · *ft*
+- [17 gifts for design fanatics (and their families)](13da36ba-1acb-4a37-a06f-ad3423d2f992.md) · *ft*
+- [Paulina Olowska – the ‘Slavic goddess’ of Rabka](fd438465-1b92-4075-ac79-e462497c8136.md) · *ft*
 - [17 feelgood buys for stylish guys](95776b4a-be55-4236-a8ef-4da5c61cd192.md) · *ft*
 - [The HTSI house and garden gift edit](c5c7bb16-abc4-4831-9506-cf1ef878ed6a.md) · *ft*
 - [What to give the perfect gentleman? Nick Foulkes has thoughts](35e6dcc9-2750-4788-8415-805692c70c82.md) · *ft*
+- [Ballerina Francesca Hayward talks taste](1e7f6e9c-ca8a-4856-beab-fdcc22bf31da.md) · *ft*
 - [Trump election win spurs US stocks to strongest week in a year](d5ea34d4-77ff-49ac-9112-2eca26f86bfa.md) · *markets* (equities)
 - [Trump talk is enough to fire up a crypto boom](17231484-394d-4e5d-965a-3d24b01f8a1e.md) · *lex*
 - [TSMC to close door on producing advanced AI chips for China from Monday](a736beeb-b38a-484e-bbe9-98e92ecb66d9.md) · *technology*
 - [German Chancellor Olaf Scholz signals concessions on timing of confidence vote](26827c46-b544-4193-b167-2620dca873b4.md) · *ft*
+- [Ask Shrimsley: can you BBC Verify that for me?](9982be7c-16d9-42f7-a25b-1998ec73a4bc.md) · *ft*
+- [British banks face an expensive motor finance crash](29beb2de-9d20-4d15-97da-424707798132.md) · *ft*
 - [From cars to planes: global manufacturers brace for Trump’s tariffs](716b7c10-1bfd-4927-8789-c65bf70afe69.md) · *markets*
+- [Jonathan Powell picked as UK national security adviser](308792af-7fb7-4c83-8667-108edda31106.md) · *ft*
 - [FTAV’s Friday charts quiz](d08a0f42-a29a-4907-891f-9bfcef652d92.md) · *alphaville*
 - [Global food prices reach highest level in 18 months](b7ab3948-9941-4bd6-a648-adbb8fed806b.md) · *ft*
 - [FT Weekend Quiz solutions](f150eb27-eca3-414a-96f7-8b94c1f8abb9.md) · *ft*
@@ -79,10 +103,14 @@
 - [Giorgia Meloni launches renewed effort to detain migrants in Albania](d1202973-6710-400b-b4c3-e18dd75400e6.md) · *ft*
 - [Spanish central banker set to inherit big challenges as next BIS head](a6b06d78-45be-4e9f-b2df-21984958b834.md) · *markets*
 - [Greggs shares fall as analysts predict near-£100mn Budget hit](8f890730-efa9-4a1c-bfab-4045c3bee700.md) · *ft*
+- [FT readers — what is your favourite book of 2024?](ead05d05-e4cc-44f7-aa3b-1714f2028bfd.md) · *ft*
 - [Time to close America’s bureau of wishful thinking](e962e8e7-452c-4d02-bf62-8199cc3f125f.md) · *ft*
 - [The UK in Trump’s world](ff53a1ce-51ed-403c-b9f2-e407bde33881.md) · *ft*
 - [US economy could ‘overheat’ under Donald Trump, warns bond giant Pimco](cc2a0e34-2ee8-4567-945d-7b57bd266844.md) · *markets*
+- [Prudential taps Morgan Stanley’s Chappuis to lead asset management arm](08461d76-ec21-4560-b498-7448384a44de.md) · *ft*
+- [UK employers eye staff pension schemes to cut national insurance bills](a645da27-f1f1-4138-920b-0fcfac901bf7.md) · *ft*
 - [Tiger-backed French fintech Qonto seeks €5bn valuation in share sale](9c5905d8-50de-4e25-85ec-492435c5d09e.md) · *markets* (technology)
+- [Orange man back](a0b62634-8846-487e-b935-6204b405369e.md) · *ft*
 - [Donald Trump asks arch protectionist Robert Lighthizer to run US trade policy](5003b5b9-7d36-49a7-96cc-d5fecc7a0a96.md) · *ft*
 - [Rory McEwen: ‘A lot goes on in a dying leaf’](37db9e69-9ce5-4c66-98a6-725ccafbe840.md) · *ft*
 - [The Tales of Hoffmann opera review — drunken poet’s fantasy has oodles of magical entertainment](ff59d372-a957-4b04-8e53-5769f1c83754.md) · *ft*
@@ -90,17 +118,24 @@
 - [Donald Trump eyes Doug Burgum as new ‘energy tsar’ to slash regulations](6c390cc1-f5b8-4096-a361-c53d8145b85a.md) · *ft*
 - [Directors’ Deals: Morgan Sindall chief executive cuts back](c3411b25-7c76-42a4-b3e1-000ed470d4ff.md) · *equities*
 - [Stockpickers: Why retailers are far from sold on the Budget measures](cfd063a8-c89f-4865-a3a8-b27f8ce77068.md) · *ft*
+- [DoJ investigates potential price-fixing in PVC pipe market](de2ac6e1-c5ef-4b0a-aa70-c936c46fe9f3.md) · *markets*
 - [Verizon-Frontier deal goes to the wire as investors demand higher price](79d633b9-e9b8-451d-bc86-d8d2d658c6aa.md) · *technology*
+- [Rachel Reeves plans to use £350bn council pension pot to boost UK economy](a7a4ee6e-835f-4e0c-9065-56bea4c41d28.md) · *markets*
+- [Flattery, distraction and golf: world leaders dust off their Trump playbooks](868f6701-8487-40ca-95e7-998c9f9ad309.md) · *ft*
 - [The Maga court: inside Donald Trump’s new White House](ccf49df1-9fcb-48ec-a4e8-e8ca5eaafd29.md) · *ft*
 - [What is the point of polling?](0b0d1c2d-6af5-4f45-8170-5af7f282438a.md) · *ft*
 - [Canada braces for second Donald Trump presidency](5b4ef97e-3501-4fca-95be-2e59f22ceaa9.md) · *ft*
+- [Keir Starmer green-lights multibillion-pound fighter jet with Italy and Japan](aab8c68b-eb7e-4305-989c-d107cb931f4b.md) · *ft*
 - [Mozambique leaders accuse protesters of coup attempt as post-poll violence escalates](5ac732b3-e24b-4784-b302-3f119f112d4d.md) · *ft*
 - [Transcript: The UK in Trump’s world](ea6755b4-f19f-4449-9a72-a01939fc7ad1.md) · *ft*
 - [Letter: A full bladder, Enoch said, is good for public speaking](795cdba9-bb95-4c10-86bf-2cb9ca46f798.md) · *ft*
 - [Letter: Many Americans hold this view of England’s civil war](3d32acb7-58e1-47c8-9a34-842177528381.md) · *ft*
+- [Letter: The iconic image of the Mexico Olympics recalled](8a91c872-8d15-4c8f-acf8-3c0f6d8b3afa.md) · *ft*
+- [US alleges Iranian man was hired to plot Donald Trump assassination](5580f4f2-9808-4488-9c0b-da730396d452.md) · *ft*
 - [Letter: Dismay and disbelief at your Opus Dei book review](1c3f2317-91aa-4a26-8ff9-b735658846d5.md) · *ft*
 - [Letter: Fiscal and monetary policy, two sides of the same coin](d7a23964-af9e-42ef-abbb-a06b565cb99c.md) · *ft*
 - [Letter: Graveyard tour of European history](a2fee3b2-233a-4c88-a17a-d13548ed1c8d.md) · *ft*
 - [Letter: Democrats just misread the mood of the electorate](a3cf6d37-6112-4ff5-a627-8a85172836ba.md) · *ft*
 - [Letter: Crushing women’s rights was always leitmotif of Taliban rule](9a3e09c9-7224-4fc1-8cf1-4dd4a396cae8.md) · *ft*
+- [Correction: Percentage of adults who see the US election as a stressor](b1835f21-d604-46ba-96bc-3cf75f8caaac.md) · *ft*
 - [Qatar asks Hamas leaders to leave after US pressure](0d9dc942-96f1-4f37-819f-a9668b3d168c.md) · *ft*

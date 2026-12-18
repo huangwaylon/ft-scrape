@@ -1,12 +1,13 @@
 # 2024-08-16
 
-117 articles · [August 2024](../README.md)
+118 articles · [August 2024](../README.md)
 
 - [Students across UK get their A-level results](bb908b34-53e9-48e0-939e-e3d9f5a995f7.md) · *ft*
 - [Letter: Lessons to learn from IRA and Chips acts delays](c3f04f91-6d84-47fb-9a0e-46dd92b282c7.md) · *ft*
 - [Letter: Microsoft: I used to swear by it, now I only swear at it](70a64511-91d1-40d8-9509-8a11eb487e0a.md) · *ft*
 - [Letter: October 7 showed Israelis containment was a sham](f1c7078b-1084-463f-86d5-a2677a9c8fd7.md) · *ft*
 - [Singapore boosts ‘poisonous shrimp’ defence as US-China tensions rise](a8ff87ff-a99f-4b7b-9ef8-682b287b4b8b.md) · *technology*
+- [Gambling hub Macau takes hard line on unlicensed currency traders](fdd225a0-e7c8-4363-85c9-a67f4e89fb3f.md) · *markets*
 - [Letter: Thanks for the letter. Now I see why Remain side lost](6076574e-d1fe-43eb-8633-38641a9d91f7.md) · *ft*
 - [Letter: Scholz’s China volte-face](98f796e7-51bc-44a5-97c6-b700140e98f0.md) · *ft*
 - [Transcript: Bonds are back, baby!](4c67e991-c4a4-4031-9574-b4ad5a977563.md) · *ft*

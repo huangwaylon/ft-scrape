@@ -1,19 +1,59 @@
 # 2024-11-23
 
-15 articles · [November 2024](../README.md)
+55 articles · [November 2024](../README.md)
 
+- [FT Crossword: Polymath number 1,310](8ee53833-6132-4042-8e3f-80ab07a76de7.md) · *ft*
+- [FT Crossword: Number 17,902](79effa9d-f7ee-4316-8a12-7a3f014456e9.md) · *ft*
+- [‘Sigh of relief’: Wall Street welcomes Donald Trump’s pick of Scott Bessent for Treasury secretary](b1a9516a-bef7-40e1-bc85-588247a1220c.md) · *ft*
+- [Strong dollar set to hit emerging market bonds, warn investors](84110adc-5087-4921-ad08-49baba331fbe.md) · *markets*
+- [Transcript: Anthony Scaramucci unpacks Trump’s cabinet](e5efa1b2-103c-4448-acce-aba6e77ced03.md) · *ft*
+- [Swamp Notes: Anthony Scaramucci unpacks Trump’s cabinet](676200d9-2f8b-496b-8bcb-3c55bf7b795d.md) · *ft*
 - [Italian trader played polo against Prince William while under US sanctions](82f41182-0344-4e17-86ef-a2e61e689edf.md) · *ft*
 - [The age of the partial outsider](ded9a634-64f6-42a7-b081-40448b9e490a.md) · *ft*
 - [The shoes that say: ‘My staggeringly expensive yacht is outside’](26135f01-0676-40f7-ac03-1094977dad9c.md) · *ft*
 - [Annie Leibovitz isn’t ready to relax yet](17e75a93-d9d1-4e83-a3f9-c7df1edaf298.md) · *ft*
+- [Israel fights Hizbollah at Lebanese crusader castle as forces push north](9863f2f2-d731-4c93-b131-977d96f9bd2d.md) · *ft*
+- [Do they know it’s Africa, at all?](8292727b-48a9-489a-8b69-443271ba3957.md) · *ft*
+- [The Great Mughals at the V&A — art, opulence and military power](28e21258-2067-4c4b-bc2d-0645336530fa.md) · *ft*
+- [The delusions behind a bitcoin strategic reserve](73fa6fd9-6f34-4e59-8f0f-04de3be7387a.md) · *markets*
+- [The lure of Lidl’s middle is no riddle](cc429d48-bb7c-46ce-9aac-cff604c72ce3.md) · *ft*
+- [Gisèle Pelicot, the woman at the heart of a trial that has shocked France](0684127a-61de-41f4-af39-d36e0a1ffc5d.md) · *ft*
+- [Confessions of a farmer’s daughter](5d1d1137-c0ae-476e-941e-6811d59cea28.md) · *ft*
 - [Six months with one of the most talented painters of her generation](1a9a2e89-abef-4299-bc9c-3614596d6b22.md) · *ft*
+- [Tove Jansson — more than just the Moomins](a6964236-09d2-42c5-b37e-0fd8b30db7ec.md) · *ft*
+- [How a new 1,000km hiking trail is helping Japan move on from the tsunami](7f5f4dee-02eb-4870-9f92-e1295efb52eb.md) · *ft*
 - [Bitcoin and bananas add a new twist to conspicuous consumption](ecf5bb79-60e7-4778-be5d-24ae92908594.md) · *lex*
+- [Immersive theatre group You Me Bum Bum Train: ‘It’s like an empathy machine’](375154b3-0049-4e36-952f-58452c06f33b.md) · *ft*
 - [Samsung’s princeling heir Lee Jae-yong grapples with corporate crisis](ac17ef21-7a9d-4366-9b9e-343489785f9b.md) · *technology*
+- [Brits retiring abroad could avoid UK inheritance tax under new loophole](91865463-4b93-448c-95bb-8525ccb1016e.md) · *ft*
+- [The tribulations of being an American diner in London](c8396df2-fd20-42ea-953b-67854dce1ce5.md) · *ft*
+- [What Generation Alpha wants to learn about money](3f8fffe7-bd2e-417b-ae8a-51497203d74b.md) · *ft*
 - [Novelist Jennine Capó Crucet’s favourite green spaces in Miami](5f43c144-7779-4c6b-8fe0-d40fd0d537e3.md) · *ft*
+- [Your personal shopper . . . on the other side of the world](81bf4448-2ccb-49dc-b0de-b4fca6b333e9.md) · *ft*
 - [The myths that made Elon Musk](8cc39e9f-d050-4f46-9187-aed5ae32b2cb.md) · *ft*
 - [Wine experts love Alsace Riesling. Why doesn’t everyone else?](50e3a7b6-1451-46ff-bdf9-f290ea6d09bd.md) · *ft*
 - [No mojitos and no lights: Cuba’s tourism industry fights losing battle](75c830f8-0906-4365-88ba-ba7a7fdf0108.md) · *ft*
+- [Thomas Kurtz, mathematician, 1928-2024](c01c74e4-eda0-4752-ac51-cf2c694ab32f.md) · *technology*
+- [Scott Trust to examine investment to secure Observer deal with Tortoise](6045a915-04aa-4576-8cc7-de5a6ec3b05a.md) · *ft*
 - [Bling it on – jumbo jewels are back](7c3939de-5ffc-4882-8480-dc66dd348f1c.md) · *ft*
+- [The mind-bending new science of measuring time](625d2043-a5a4-4d6d-bbe9-42e524a211dd.md) · *ft*
+- [The Landmark Trust unveils its biggest project: a medieval manor with all mod cons](d2ed7629-731f-4681-9e5c-6c6ac8c1061a.md) · *ft*
+- [What the ‘manopause’ tells us about the gender gap](5283f0f0-2eb7-44e2-b477-a9999400065c.md) · *ft*
+- [Best books of 2024: Roula Khalaf, Janan Ganesh and other FT journalists pick their favourites](bddc54ba-3dc1-4a1d-a245-ae8d83ef9573.md) · *gillian-tett*
+- [A knockout win for Netflix](522db079-889a-4456-8b11-2ec86e9d78ce.md) · *ft*
+- [HTSI editor’s letter: to hell with it, let’s party](a9a356c8-6fcc-4acc-bf7e-f711db76fa19.md) · *ft*
 - [Ukraine, the Balkans and the future of EU enlargement](5f7f2df4-641a-4a93-9599-a223a191f6c7.md) · *ft*
+- [Warsaw’s mayor to face rightwing historian in Polish presidential race](db73120d-1291-4252-9500-adf32e3b7f7a.md) · *ft*
+- [Asda replaces chair Stuart Rose with former chief Allan Leighton](3d25a81e-b24e-43d0-8469-33bcc2a8bc4f.md) · *ft*
+- [German bond investors bet on an end to Berlin’s ‘debt brake’](cbc6cbb8-a91c-48b5-922e-ca5246956b2b.md) · *markets*
+- [Meta loses ground to Bluesky as users abandon Elon Musk’s X](e1b52147-c171-4902-8bce-204ba0905912.md) · *technology*
+- [Ukraine-sceptic ‘Trumpist’ gains traction ahead of Romanian vote](d5c90ffd-5388-44ab-936e-6558006c9142.md) · *ft*
+- [‘Wicked’ and ‘Gladiator II’ give Hollywood hope for strong holiday box office](97050b29-02bf-4a2c-8629-9d1c8509dc55.md) · *ft*
+- [Ex-Barclays chief John Varley pulled back into fight to clear bank’s name](ca809d14-5fb1-4586-b1ae-bf8ccae7d300.md) · *markets*
 - [UN climate summit’s $300bn deal slammed as ‘stage-managed’](8c1031b6-2917-4e0f-904a-45f6cd20059e.md) · *markets*
+- [Goldman Sachs takes $900mn hit on Northvolt investment](22df8cf6-d224-4ce8-8d73-a5e3f995fc2c.md) · *markets*
+- [Former UK chancellor Zahawi and billionaire Mansour join bid for Telegraph](e0a50aac-c88e-48fb-aad5-f75f752c64f2.md) · *ft*
 - [Inside the bitter fight to become Donald Trump’s Treasury secretary](1ef2a6ef-a623-484f-9879-8cb3c26f67fb.md) · *ft*
+- [Biden aims to Trump-proof his legacy with policy blitz in final days](31429c63-70ef-4213-9732-f05ef4422dae.md) · *ft*
+- [Covid lockdown sceptic is frontrunner to lead Trump health agency](bec322d1-0d73-4903-8b41-5e6d5d9a358a.md) · *ft*
+- [Kick-start for carbon credit market after loose rules agreed at COP29](cc0cba2f-751a-4909-806d-c975c15feeea.md) · *ft*

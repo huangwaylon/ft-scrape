@@ -1,30 +1,45 @@
 # 2024-11-09
 
-26 articles · [November 2024](../README.md)
+41 articles · [November 2024](../README.md)
 
+- [FT Crossword: Polymath number 1,308](5e789faf-edf0-4b6e-9f39-26bd18283e91.md) · *ft*
 - [FT Crossword: Number 17,890](2ef8258a-9d2f-4add-aa8d-2abb41128105.md) · *ft*
+- [Binance boss hails crypto ‘golden age’ as Trump win fires up industry](b7ee8186-1778-4b16-bee8-279c03923a66.md) · *markets*
 - [Swamp Notes: Trumponomics 2.0](1e894c7b-5b23-4c28-bff7-e60ccfa5ab30.md) · *ft*
 - [How Trump’s policy could boost the LNG supply wave](23834fbf-d4ba-44e3-b6b9-53bbc016acf6.md) · *lex*
+- [Can Australia make Cab Sav cool again?](117f4c2e-4c14-4495-86ed-e906afeea4f1.md) · *ft*
 - [Gen Z lamps to make you lighten up](2eab49b7-db04-43dc-8ac8-f9a5cc2ae93f.md) · *ft*
 - [UK home sales still below pre-pandemic levels](8e332723-8c9a-41dd-9607-e5cbed4844c2.md) · *ft*
 - [Building on the legacy of Carolina Herrera](91efbbc5-27ab-41ad-bff7-7e76885be726.md) · *ft*
+- [The chance to hear a unique Beatles bootleg — for $250,000](f6e19089-1c5d-4c3b-b314-6432fb8caf18.md) · *ft*
 - [UK government looks at ending Gove ban on councils opening new schools](090a743a-08b5-4349-9355-99e431566692.md) · *ft*
 - [Paraguay’s business-friendly leader urged to veto ‘black mark’ law](e7340d7d-2ed0-4b61-b0f3-be88604a13ff.md) · *ft*
+- [Children will read for pleasure if books are a source of joy](e3878e7e-459b-43aa-a663-ef8e407012a3.md) · *ft*
+- [Director Janicza Bravo: ‘I’m into bad vibes, things that are rotting’](24fb0ef3-0e96-4f79-894d-51cff23d7b26.md) · *ft*
+- [The Bridge Between Worlds — stories of connection and division](36221b12-cb59-49d4-a960-e7015c4ea108.md) · *ft*
 - [Money dysmorphia: the high earners convinced they are poor](90d7d4a5-5209-4e49-9018-d3eb33f8552f.md) · *ft*
 - [Peter Hargreaves: ‘I can never see the point of spending money for the sake of it’](b005d23c-8d50-4ce4-bf37-115320b1a88f.md) · *ft*
+- [How to live in a polarised age](2f3e1932-b022-441a-b538-226a73b165de.md) · *ft*
 - [Consuelo Kanaga’s pioneering photography](9aa3b19d-87e9-41e3-9ce0-ebf06c8f407a.md) · *ft*
 - [My quest to visit every 4.8-star bar in Manhattan](ced1a4a2-edda-44ef-aa45-e7e863ba5d8b.md) · *ft*
 - [The reality of Europe’s fears about Trump depends more on us than him](48e18527-b102-4f2c-8684-f690c18cb450.md) · *ft*
 - [Slinging mud at King Felipe leaves no stain](fa296eb9-7f1f-4bdd-bd70-d52d371459b6.md) · *ft*
 - [A Wall Street giddy over Trump should remember history](057072f0-edec-448e-89cc-d6b0bb1f9717.md) · *markets*
+- [Michelangelo, Leonardo, Raphael at the Royal Academy — sketches of freshly acquired mastery](d8b91906-55c2-4d29-8c1d-ff1a39c5995c.md) · *ft*
 - [The making of a modern hit factory](d5424651-da3f-478d-be7f-ffe893a43222.md) · *ft*
 - [Why a nemesis is one of life’s greatest gifts](ef8ffac0-75f8-4b6a-ad15-5f3879764815.md) · *ft*
+- [Transcript: Swamp Notes —Trumponomics 2.0](4413f084-c165-4abc-92a8-c0cda7ad926b.md) · *ft*
 - [Trump’s sporting inner circle](71db0183-3dd1-4c3d-8329-d46d90e37308.md) · *ft*
+- [HTSI editor’s letter: the holiday issue 2024](bf1ce75f-589d-484e-91d7-349c1e5dc8a3.md) · *ft*
 - [The eastern inheritance of united Germany](1aa0c794-2db7-4026-905f-5a395bb25980.md) · *ft*
+- [CVC seeks €700mn for its Italian pharma outsourcer Genetic](da803369-07a4-422e-b97c-2fc9143d2993.md) · *markets*
+- [UK holds talks with China’s Jingye to avert closure of British Steel plants](8f5790dd-5879-4a60-a891-54f574bb01a4.md) · *markets*
 - [Ivy League endowments struggle with private market downturn](3a6a1ce4-a5cc-4180-9f2f-2665a7e08b1f.md) · *markets*
+- [AI groups rush to redesign model testing and create new benchmarks](866ad6e9-f8fe-451f-9b00-cb9f638c7c59.md) · *technology*
 - [Donald Trump warned against meddling with the Federal Reserve’s independence](9ce60c62-b91c-4d9b-8056-76ab523f324b.md) · *ft*
 - [Inflation worries seep back into US bond market](367c2df5-d95e-429c-983a-18ecbdfc122a.md) · *markets*
 - [Cheap tyres and scrap metal: Carl Icahn’s empire shows signs of strain](a8430e58-15a5-4f7d-8ad7-225010bdbc44.md) · *ft*
 - [Donald Trump’s radical second-term agenda set to test Mexico’s fragility](637b9511-6f16-460b-bc09-32e07c064f5a.md) · *ft*
 - [‘They took our vote for granted’: immigrants abandon Kamala Harris in New York](6d0e2f59-8620-4431-a68d-7c5cb4c303e9.md) · *ft*
 - [Poorer voters flocked to Trump — and other data points from the election](6de668c7-64e9-4196-b2c5-9ceca966fe3f.md) · *ft*
+- [Qatar suspends its mediation of Israel-Hamas talks](9f995dd4-4dfc-44f5-af87-15c536ef1dfd.md) · *ft*

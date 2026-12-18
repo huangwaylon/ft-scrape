@@ -1,8 +1,45 @@
 # 2024-11-24
 
-4 articles · [November 2024](../README.md)
+41 articles · [November 2024](../README.md)
 
+- [Sunday Number 68: News Puzzle](761468a1-3fad-4234-a5b0-f3def02866b3.md) · *ft*
 - [US High School Economics class: Why Vietnam risks ending up a big loser from Donald Trump’s tariffs](01b98847-98f1-4b5a-8051-c0df506b5f76.md) · *ft*
+- [US High School Economics class: US seeks Google divestitures including Chrome sale in search monopoly case](4b226471-419d-4a62-9933-18113a086d6e.md) · *ft*
+- [US High School Economics class: AI productivity will be as profound as Adam Smith’s pin factory](538a4a1b-51a5-4465-bab0-d7062474bc7e.md) · *ft*
+- [Politics class: Thousands of farmers protest in London against tax changes](a55c6ce8-e72b-4f66-bca1-7e42bf3cef4f.md) · *ft*
+- [UK wealth managers warn Rachel Reeves over plan to levy inheritance tax on pensions](785c5414-60c7-453d-aa26-e712d8c5ab58.md) · *ft*
+- [Climate COPs and the art of the deal](b3b0ef60-ee1a-4c0b-a0a9-2db1da80d3f4.md) · *ft*
+- [Hospitals should check staff use of WhatsApp to ensure patient safety, UK watchdog says](f428e4ff-4dd9-4613-8485-dfc77fa154ec.md) · *technology*
+- [Fate of Adani alleged bribery case could hang on Trump presidency](23d5cbaa-7467-47d9-b794-75fa44782132.md) · *ft*
 - [The Trump vibe shift was there for all to see](e8d2fa11-e9c3-4509-b922-0a97e540ca1d.md) · *ft*
+- [How John Lewis’s first CEO tackled a crisis](09373987-0118-4168-8aec-48f849003ade.md) · *ft*
+- [Why Maison Rocher is the most talked-about apartment in Paris](c58bf2c0-13ba-401e-9cfa-0e70b98f9382.md) · *ft*
+- [Benjamin Netanyahu’s allies call for purge as Israeli PM’s power grows](e89cffcd-8e86-4db7-9a34-e07dac63ead9.md) · *ft*
+- [German gloom deepens as Trump tariff threat rattles exporters](a99b2223-eb3c-4fe8-bb43-576b2b48af76.md) · *ft*
 - [E-scooter backlash could send fledgling sector off course](afd4ca89-b69d-4ddd-a5a1-4793abce9ed3.md) · *lex*
+- [China’s cash-strapped shoppers drawn to second-hand luxury items](4ba69bac-b314-4b28-a9b1-f566bfacd7a8.md) · *ft*
+- [Jean Boghossian’s insider guide to Brussels](2d39826b-9d50-4915-a550-3e0390b74c09.md) · *ft*
+- [Crime boss takes on Sinn Féin leader and Brussels veteran in Dublin election](7a523d3a-c9be-4fd1-af88-0f40e5e40a12.md) · *ft*
+- [Britain’s political consensus on climate starts to fracture](ab0cb3fc-e45d-454b-83d9-c0284550aafe.md) · *ft*
 - [How Downtown Miami is getting its groove back](cdd51e5c-5815-4ae5-ab32-4d1313dc9302.md) · *ft*
+- [The lust for lustreware, explained](c7b14cf9-9b05-4c2e-a12a-6e73feba19f2.md) · *ft*
+- [Electric Dreams at Tate Modern — when artists embraced the power of technology](4fdf2681-8955-4276-a731-0acbf04f37cf.md) · *technology*
+- [Russia recruits Yemeni mercenaries to fight in Ukraine](da966006-88e5-4c25-9075-7c07c4702e06.md) · *ft*
+- [Foraging’s frontiers: the ceramicists telling stories with ‘wild clay’](31c14c21-0e2d-455f-8bd5-9900c51fa16e.md) · *ft*
+- [Top Biden adviser warns of ‘chaos’ if Trump raises tariffs and guts IRA](182e2ea3-456f-4db8-bb87-38e7880c575a.md) · *ft*
+- [Japan’s $250bn stimulus plan seeks to encourage more work and spending](6c893292-3cbc-4dc1-bdac-c46cddc58c1c.md) · *ft*
+- [Missing Israeli rabbi found dead in UAE](5174e806-725f-4bf3-bf82-a73686e63ebd.md) · *ft*
+- [Donald Trump’s return sends shivers through the anti-misinformation world](bfb404e8-aa7e-4795-a60c-454a310293cc.md) · *technology*
+- [US universities brace for ‘perfect storm’ of pressures under Trump](f7d1330e-9c76-435d-88b5-253befe1e4a9.md) · *ft*
+- [Buyout shops use Trump rally to cut borrowing costs and fund dividends](631f4b95-ad8b-4e9a-bedc-9d697c5dd00f.md) · *markets*
+- [How ‘bumpy’ is US inflation?](919027f1-9f7a-47ec-b77b-2c1f015d3908.md) · *markets*
+- [Starbucks pares hedging programme despite coffee market surge](c3b95891-9214-4754-9e48-58f5f07b3837.md) · *markets*
+- [Climate multilateralism clings on, just](0559f24a-bfc1-4758-9adc-56f78b3639c7.md) · *ft-view*
+- [Climate graphic of the week: US north-east suffers unusual November drought and fires](533b64f3-581b-409a-97b6-6da31542c4e7.md) · *ft*
+- [Assisted dying bill splits UK cabinet ahead of vote](dd06dbc1-2efd-4320-87e1-0bcf3671371a.md) · *ft*
+- [Palace intrigue over nominations grips Trump’s winter White House](adef1508-bcd2-4320-842d-d572a804e231.md) · *ft*
+- [Bernard Looney to chair US start-up as he plans comeback from BP scandal](0a02d925-fe5e-4f3c-86bd-c06808b5adaf.md) · *technology*
+- [Sweating the small stuff could work for Argentina](df263c15-de3d-455c-ad93-041fd1a30852.md) · *ft*
+- [A record Black Friday beckons](13efbc99-aec7-4d5e-8de9-0017ac6aaf8f.md) · *ft*
+- [FirstFT: Huawei fuels China-US tech split with phone launch](0efe617e-9572-46ef-980c-d16586d8f922.md) · *martin-wolf*
+- [Geography class: Britain’s national security demands more than a defence review](7fa2a4fe-653e-4fa9-9671-19bf89161763.md) · *ft*

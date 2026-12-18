@@ -1,6 +1,6 @@
 # 2024-11-10
 
-60 articles · [November 2024](../README.md)
+77 articles · [November 2024](../README.md)
 
 - [Sunday Number 66: Numbers Puzzle](13833d7b-c2b4-4122-90d3-881424951f39.md) · *ft*
 - [Trump rules out jobs for Mike Pompeo and Nikki Haley in administration](a745e736-b9fe-4244-aa17-e577764bcfbd.md) · *ft*
@@ -14,15 +14,22 @@
 - [Henry Keswick, taipan who took Jardine Matheson back to China, 1938-2024](78a26c3d-c991-4fec-940d-ebf4010dbe75.md) · *ft*
 - [When it comes to accessories, go tonal or go home](9ef890da-2db2-4de8-8a7b-92c7cb496477.md) · *ft*
 - [Challenged universities need more than UK’s tuition fee thaw](ddb67b0b-6999-4e1e-aadf-c0cfb6613e50.md) · *lex*
+- [Donald Trump’s victory drives surge in US students seeking courses abroad](79fa1212-9124-44fc-8a3e-3ab4125b71ce.md) · *ft*
 - [Indian investors lukewarm over Swiggy’s $1.3bn listing](431d03f7-cab6-4214-9cc9-6c3a8ef9de96.md) · *technology*
+- [Democrats do not know how to talk to young men — and it cost them](d965bf59-4309-4936-85e6-97aea5b1e267.md) · *ft*
 - [The British homeware designers heading to the US for Tupperware-style trunk shows](005abcb0-4ad8-4a6c-a6e4-dc3c45cd5dc9.md) · *ft*
 - [Donald Tusk’s stance on migration hurts Polish economy, chiefs warn](82383297-9776-4f68-9b64-408b38f9ea7e.md) · *ft*
 - [Out of office and into another](083deb39-91dd-4b2f-b8ce-4cf084688b5f.md) · *ft*
+- [Wanted: more bosses on the shop floor](4b683388-6ec7-40e6-ac47-41adbb60f022.md) · *ft*
 - [Sudan’s lone caretaker protecting ancient treasures from looting](5ea6dc34-271f-41a5-aa5f-6c716f0f91f0.md) · *ft*
 - [Philippines aims to buy US missile launcher in move likely to anger China](efd50e95-6d2e-45ea-97db-66d6b573a19e.md) · *ft*
 - [Inside the murky new AI chip economy](fb996508-c4df-4fc8-b3c0-2a638bb96c19.md) · *ft-view*
+- [Brazil’s growing gambling habit threatens to hit economy](dc09667b-f8cb-4904-b790-a8d6cdf47edd.md) · *ft*
+- [UK chancellor to hail benefits of free trade amid impending US protectionism](547877a1-9383-4bd3-a3d1-786f3132abde.md) · *ft*
 - [Is US inflation on the rise?](1f8e88bf-110f-4c99-85dc-5f74706518ac.md) · *markets*
+- [Mistrust between Russia and the west will outlast the Trump era](dbbdb448-1762-47dc-aa2e-4fc1bf84b0bd.md) · *ft*
 - [US High School Economics class: Australia to ban ‘dodgy’ dynamic pricing after Green Day furore](3948f50c-8692-4950-8cee-c31f5245af97.md) · *ft*
+- [Two Saudi officers killed in Yemen attack](33c70efd-dcdc-440c-9a2c-cc1c654fff70.md) · *ft*
 - [IB Geography class: Spain’s deadly floods](affd2a8e-f129-4b65-8bdf-3fac8a835ec4.md) · *ft*
 - [Hospitality bosses warn Rachel Reeves’ UK tax increases will lead to ‘drastic’ job cuts](1e54abab-346c-4e65-bd24-56db038233d1.md) · *ft*
 - [Politics class: Trump redraws the political map of America](cf0463cb-2778-4a88-8ae3-9827da8eab15.md) · *ft*
@@ -30,6 +37,7 @@
 - [Iran enforces rolling power blackouts as fuel shortages bite](72f15b19-8e22-4392-8f07-e2c17bdd6e6f.md) · *markets*
 - [Economic impact of growing gig economy](f7f0d2f9-06c1-4055-9ccd-eed59f73ff84.md) · *ft*
 - [COP29 begins in Baku, Biden visits Peru and Reeves makes first Mansion House speech](62e2ab6c-d165-4ddc-961c-9a8dbab65720.md) · *ft*
+- [HMRC to hand back £700mn to top UK companies after EU tax ruling](fae47a49-017e-4165-975f-3f79a0719474.md) · *ft*
 - [Benjamin Netanyahu claims his office is target of ‘organised witch-hunt’](039f6a7a-ff8a-42db-9d92-c785d23a4ca0.md) · *ft*
 - [Taiwan considers big US defence purchases as overture to Donald Trump](7b218d0f-31dc-4b74-b993-797388767b85.md) · *ft*
 - [FirstFT: Bitcoin hits a record high](3cc5c046-666e-415b-a412-efc5d3ee1162.md) · *martin-wolf*
@@ -39,11 +47,16 @@
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](0ebbb42d-cc0a-4eb9-aabe-a86e3e932ec3.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](18c0d043-339e-4616-82cc-26f42d2a6386.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](1cab156d-e673-4e33-81e5-2d44503b6dbf.md) · *ft*
+- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](2073e1c1-55a1-4b73-93d3-50e3bce9281a.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](243c95da-6e34-4837-8842-08969bd392e1.md) · *ft*
+- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](34fffdc3-7ff6-4fe8-ba86-31158cbc7761.md) · *ft*
+- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](39f1071a-466b-4b90-9459-ffa8f2a24906.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](3d7fd6ac-ec2a-47c5-8210-048f70b3ac6a.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](4517451b-2d3e-4b61-b587-aebc2d8d1dfb.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](45e69073-2059-4e85-8864-0f3c055c4f66.md) · *ft*
+- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](4770a433-d016-49fb-8cca-9754b5b51b04.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](48097eb1-1881-4fa7-a7cc-621f21c31a7f.md) · *ft*
+- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](4e304f28-4caf-4fbf-987c-17fc6de4fc4a.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](5040e16c-58a6-4514-ae58-832a0fb68373.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](65f201d1-e87e-4bee-af6e-c814fdfb32df.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](750dc538-aa94-4e31-8755-ddcf434a6928.md) · *ft*
@@ -54,11 +67,15 @@
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](b5e77ff8-73d8-4873-8883-0f2ce2537f17.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](baf920a1-6730-45c5-85b4-4aecc8d971a2.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](bbb30e54-2232-4222-b57a-6e8da22b033e.md) · *ft*
+- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](c1ba8b9d-1280-4af6-a3fe-549d706494dc.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](ca6163be-ad93-4a18-825f-076fb827c098.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](df1a53a3-c63e-45ec-be08-fcaf1a4c69ab.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](e52dc395-be73-4843-b692-afdfb7d1ae8b.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](eb5e5fb0-0d91-4f95-8749-81d7647efede.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](edb7f54e-1a57-489e-b647-092038246a80.md) · *ft*
+- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](f027eec9-f2ba-4edd-b8ae-295acb6bc80a.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](f74795ee-8426-42c3-8541-07baee38e2ef.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](f8531c2d-d289-448c-8140-a8d94c38c8a2.md) · *ft*
+- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](fb1fd662-7ffa-48cb-b623-696675f2cbce.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](ffadc5f6-a634-4dcc-85bd-2f01d66d7866.md) · *ft*
+- [Business class: Greggs shares fall as analysts predict near-£100mn Budget hit](8aeef922-f007-4ec8-bf37-a6ee645e1b57.md) · *ft*

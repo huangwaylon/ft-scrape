@@ -1,39 +1,135 @@
 # 2024-11-27
 
-35 articles · [November 2024](../README.md)
+131 articles · [November 2024](../README.md)
 
 - [Letter: Trade protection policies have worked well in Asia](fcfb1b22-5034-478d-96d9-2bea49d517e5.md) · *ft*
+- [Letter: Business schools should offer transition funding](794d7977-5a3d-4868-b152-d9a6d7674c78.md) · *ft*
 - [Letter: Adani indictment raises questions over US bank](766e099d-0e10-4fd8-8186-ea2d1f140bbd.md) · *ft*
+- [Letter: Being selfish on climate finance is no bad thing](993c5874-8441-4d81-894c-75592a9dd74a.md) · *ft*
+- [Letter: Victims of oil pipeline will have their day in court](016ced4c-4061-4af7-b288-fd28102a4b90.md) · *ft*
 - [FT Crossword: Number 17,905](a6185c03-7327-4030-9a36-572a0d6f46ee.md) · *ft*
+- [Five things the market got wrong about China’s stimulus package](a897109d-8af2-480b-9138-4d8592078f2f.md) · *markets*
+- [Donald Trump’s plans threaten the EV transition](e8f623e1-c75a-478e-ad8f-aa5b05ef6aa0.md) · *ft*
+- [Simpson Thacher and HSF target Luxembourg in private equity push](d000752e-9eff-4ed7-93bc-6deeaca8ec7f.md) · *markets*
 - [Car finance complaints more than double at UK ombudsman](4ea33323-0719-4a1f-b221-998ffda141e7.md) · *ft*
+- [Letter: This famous cat might have used up its nine lives](c68d5f9a-2358-4353-8c81-08b58e4fccf4.md) · *ft*
+- [Letter: Jaguar took leap of faith with new ad campaign](2149afbd-be6d-4116-8e6b-260d1d95fc9a.md) · *ft*
+- [Letter: Kennedy not alone in spurning fluoridation](0b9d3c95-6fdd-4ee1-a625-879eeef768a4.md) · *ft*
+- [Letter: Poorer countries deserve an effective sovereign debt system](be4168e5-898c-494e-8226-7261e106fcac.md) · *ft*
 - [China’s defence minister placed under investigation for corruption](641446ed-71b1-42f6-a9d8-3bc4d7b7da23.md) · *ft*
 - [China’s emissions peak in sight as solar and electric cars boom](352c9205-c8d7-46b0-a162-582cb36f241b.md) · *ft*
+- [Donald Trump rounds out economic team after tariff threats](48dc3c6d-77ac-4d3d-96fa-744e74bec903.md) · *ft*
 - [Not planning for death can be an expensive business](bdf402f6-7df9-4136-95c2-f205eceffb48.md) · *ft*
 - [Business schools’ transatlantic divide over ESG](ad8d7119-5c58-4f6a-a35e-af766a8c2ea4.md) · *ft*
+- [Samsung shakes up struggling chip business for second time this year](49d5dff2-dd80-4c0c-b95e-d9407641ec27.md) · *technology*
+- [Ceasefire deal reached in Israel-Lebanon war](77dce5d6-9759-4118-895e-c754aca67061.md) · *ft*
+- [Best of: Berkshire after Warren Buffett](cb972762-d5f0-49d6-9909-934314cba6b5.md) · *ft*
+- [Miami’s private galleries — the great succession question](f2e063ac-536f-40b2-beda-e2aa0f9945e6.md) · *ft*
+- [Infosys chair bets companies will develop their own AI models](c1dd7f62-95a4-42cb-92ca-7a5d1ece6716.md) · *technology*
 - [‘It has been bumpy’: Keir Starmer reckons with plunging approval ratings](543ec79d-38f2-4470-8e9f-c75274c177eb.md) · *ft*
 - [On your marks. Get set. Glow?](9831ad77-ba73-4461-be06-a00f81023b16.md) · *ft*
+- [Marsh accused of deceit as fight over Greensill fallout intensifies](fa1d2e08-8076-4bf6-a8f6-28665c010200.md) · *ft*
+- [Polish bank chief warns capital shortage will affect green transition](4dbbb54b-1529-48f3-bff6-6623780694f6.md) · *ft*
+- [China’s market targets are ‘just psychological’, says former regulator](4029debe-1c8a-406a-86d9-deff6d6b5713.md) · *markets*
+- [Artist Carsten Höller: ‘We have a culture of avoiding being ridiculous’](56402ec1-b6fa-44cc-9325-60ed918521a1.md) · *ft*
+- [On assisted dying, are we really any good at predicting survival?](241ab719-5a47-4076-8531-5d8b16da6b37.md) · *ft*
+- [European parliament approves new von der Leyen commission](67d8663d-4817-4e20-8984-d43e7a1d75b7.md) · *ft*
+- [That Librarian by Amanda Jones — on the frontline of US culture wars](f78f65c2-5041-477b-8fc6-99f72f2f75b8.md) · *ft*
+- [LVMH’s Bernard Arnault summoned to court in trial of France’s former spy chief](51d82ac8-c2ee-4df9-acc4-876e5b34297b.md) · *ft*
+- [Neuberger Berman to close ETF that failed to shine since conversion](7501e702-60ff-4ead-b92d-cab8c8c8778a.md) · *markets*
+- [National World shareholder calls on board to engage with £56mn takeover bid](44a4c39a-2eb1-4245-b35b-542d6f0c21fe.md) · *ft*
+- [It’s bananas to regard art as an investment](daf9da5e-3d76-4e02-bf81-3c68d39c0498.md) · *ft*
 - [Here for the beer – Munich is having a fashion moment](a934e159-3565-4d91-ba62-e397e11bb74f.md) · *ft*
+- [Waste less, earn more: a new market for food byproducts](9da0429b-ab3d-42b0-81de-80659c393f03.md) · *ft*
+- [Elon Musk’s Twitter backers gain windfall from xAI deal](5c9ca1f6-b6fe-4c96-84e2-38e3eee90f3b.md) · *technology*
+- [Transcript: Ceasefire deal reached in Israel-Lebanon war](11c725b7-0824-4d2d-8b12-e62323c22c4c.md) · *ft*
+- [Mexico’s new president digs in with radical ideas as Trump threat looms](94bd9433-908a-437e-a9bc-a74349f4feb7.md) · *ft*
+- [AI and the R&D revolution](648046c1-7fcd-43fb-819b-841f104396d9.md) · *technology*
 - [‘Adios Adani!’ Bribery charges threaten group’s Africa ambitions](3694f5cf-8ad4-4d60-9ebf-f039456a74be.md) · *ft*
 - [A ‘hoodies and hiking boots’ crowd fires up Madeira’s property market](13e4c4e4-8ff6-4a02-896d-66bcb1f2d257.md) · *ft*
+- [UK’s weak private sector labour market challenges BoE hawks](47891b87-d976-4d23-bab4-b3388b63e0f0.md) · *ft*
 - [Why Europe is strapping in for the long haul with support to Kyiv](07be7858-30c4-4338-b8a6-0d5aca9d1acf.md) · *martin-wolf*
 - [FTAV’s further reading](00a3e5e3-52ec-4812-9369-f9865758a178.md) · *alphaville*
+- [SoftBank to boost OpenAI stake with up to $1.5bn investment](1a2a9b25-a7f1-4ce0-b537-e67b3853e5ad.md) · *technology*
 - [Just Eat Takeaway to delist from London Stock Exchange](8952095f-e6de-4b57-a6a4-57a8d853d4c7.md) · *equities*
+- [VW sells plant in Chinese region of Xinjiang](a46e82b0-0dd3-4a51-8eae-bd86791e9113.md) · *ft*
+- [EasyJet bucks budget airline trend with record-breaking summer](c0119c95-b3ce-4d49-9816-360f9675c7c4.md) · *ft*
+- [FCA reworks internal whistleblowing policies after criticism](1da24bb0-2a91-42cf-b789-a39ba67ba813.md) · *markets*
+- [Why Benjamin Netanyahu backed a ceasefire with Hizbollah](d52e39db-724c-488b-803e-bbfc9e0fd518.md) · *ft*
+- [Liberal Democrats hope party’s rising talent will cement gains](f6f70560-4b52-49d7-b174-335740bcc93f.md) · *ft*
+- [Nationwide books £2.3bn gain from Virgin Money takeover](1150b8d0-46ba-40b8-9c58-67ea0d4782e2.md) · *ft*
+- [US farmers protest against climate law loophole subverting green fuel crops](bd8263d3-54f9-40ea-ae57-8a15dbfc90a1.md) · *markets*
+- [Israel-Hizbollah ceasefire holds as thousands seek to return home](5e707455-d745-470e-b3e4-f6275824092c.md) · *ft*
+- [China’s EV price war set to intensify next year as BYD squeezes suppliers](b9a02c1b-383c-48ab-a741-286f668f30df.md) · *ft*
+- [Donald Tusk calls for naval patrols in Baltic Sea to counter Russian sabotage](f0e06907-3ae1-4415-ac2c-fe0be86a23ec.md) · *ft*
 - [Bridge: Artifice, though crude, panics opponent into defensive error](ec7c0ea6-bd58-4e26-a937-961f09eaa258.md) · *ft*
+- [Musk is the right man in the wrong continent](0c8207d7-dc08-42eb-a4dc-7402ae0f7385.md) · *ft*
+- [Scott Bessent’s fund made biggest returns with bet against Fed](254f31e9-3322-4c58-9c01-3431b37ce60f.md) · *ft*
+- [Photographer Anastasia Samoylova: ‘Florida is actually everywhere’](9f6d0f41-812a-4f2a-b885-47f433a94664.md) · *ft*
+- [England’s palliative care ‘postcode lottery’ casts shadow over assisted dying debate](1c495025-b4fc-47c9-bd78-f73503c6d6c2.md) · *ft*
 - [Songbird — the success and sadness of Fleetwood Mac’s Christine McVie](7a5096a6-3728-4588-beca-4fb2d0b11659.md) · *ft*
+- [Margherita Maccapani Missoni: ‘Admit failure and you are free to start over’](1133fc99-03e3-47fc-993e-9c0e65a13539.md) · *ft*
 - [Microsoft bets on artificial intelligence to power a nuclear resurgence — and more AI](ec111b47-faf7-48dc-a16e-f1247dfe65ba.md) · *markets* (martin-wolf)
+- [William Hague wins race to be Oxford university chancellor](b1145397-7bf6-4496-ac7e-0291774d93ac.md) · *ft*
 - [Grifols shares sink after Brookfield walks away from €6.45bn offer](387091da-b5b3-4514-b634-4e94535e9b22.md) · *ft*
+- [All’s Well That Ends Well review — mischief mixed with dark undercurrents](349c2cb8-a484-46c4-985f-04b3f06a0688.md) · *ft*
 - [Ikea warns of potential hit from Donald Trump’s tariffs as earnings halve](406cddd2-fc8c-402f-b32e-a92635aaf6a1.md) · *ft*
 - [French markets hit by threat of government collapse](d056bfb5-81ce-40c2-ac2c-757ccccdb8fe.md) · *markets*
+- [Lebanon braces for power struggle after ceasefire](1f9e8838-f5e4-4879-b055-40b38dd16156.md) · *ft*
 - [Prepare for extra traffic at US ports](9d973a3d-2591-4d5e-9deb-0d58638f586c.md) · *alphaville*
 - [Handbags at dawn: is there life for Capri after Tapestry?](fb49828c-c755-4331-bdf9-4b0b5f86544c.md) · *lex*
+- [Ex-Manchester City striker turned populist picked for Georgia presidency](ee752163-945b-47c9-879e-037903f867f9.md) · *ft*
+- [Poland kicks off presidential campaign with push for second world war exhumations](e522a2c4-98ed-4d6c-a53b-48ca7860602e.md) · *ft*
+- [Business books: What to read this month](0ded053f-614d-4992-985d-28898e7011b3.md) · *ft*
+- [Michael Ellam tapped up to be UK’s next ‘EU sherpa’](07c04a8d-8f39-4251-979f-f518bfab1808.md) · *ft*
+- [The government has no time to lose if it wants to reform social care](f6bf14e9-a08f-4bd6-9afa-d866bf8d4173.md) · *ft*
+- [Italian authorities shut down €3bn-a-year pirate TV ring](48f63457-9c6f-4d5e-adfb-d6d47fb71c66.md) · *technology*
+- [UK watchdog fines former Wizz Air executive for secret share trading](230b7a35-85b3-423f-9f03-1349635f1139.md) · *markets*
+- [US to approve $680mn arms sale to Israel](878aeb76-a9f5-4437-8069-e9dc7fd8b4f9.md) · *ft*
 - [The perils in the search for the perfect GDP alternative](3a03880d-c287-4b1f-9ab9-78a7b05c669f.md) · *ft*
 - [Britain’s biggest export sector is, or possibly isn’t, in trouble](ed848286-c5bd-419b-b7cf-96215325f063.md) · *alphaville*
 - [Europe’s banks need deals to keep pace with a runaway US sector](c06a27d8-0736-4788-95f3-a8b99d62df74.md) · *lex*
+- [James Joyce’s The Dead becomes an infectiously festive promenade piece — review](f95a6212-93f8-4306-a874-56c354aa043e.md) · *ft*
+- [Not your granny’s woollens: why crazy weather calls for a twin set](014c3d75-5908-4ee1-9edf-38909dbfb05a.md) · *ft*
+- [US hits Venezuelan security chiefs with sanctions for ‘electoral fraud’](c521b985-16a0-4c78-a325-9cd602cf958f.md) · *ft*
+- [How to fix charitable giving (in time for Christmas?)](b8a226a5-5c57-4350-83f0-6038bb607426.md) · *ft*
+- [Coffee futures hit 47-year high on global supply and EU law fears](02ed448b-7205-40c9-b4fd-2e56b8b1e4db.md) · *markets*
 - [A much-needed ceasefire in a corner of the Middle East](cc16ccaa-6ece-44ea-a481-dd19cc172681.md) · *ft-view*
+- [Shares of SoftBank-backed Symbotic plunge after accounting errors](659c1b3b-1a7d-4918-a0d3-8f18415e7f2f.md) · *technology*
+- [US tells Ukraine to lower conscription age to 18 to stem manpower shortage](328141b2-fc6e-43a1-aa6b-262358b9ac0e.md) · *ft*
+- [Pensions watchdog in strategic shift following government push for ‘megafunds’](4fa0bd17-878a-40d8-af06-656d393c8287.md) · *markets*
+- [Direct Line shares surge 37% after insurer rejects Aviva bid](9accc00e-f31b-4639-8c66-766118d28ab3.md) · *ft*
+- [Mauritius raises concerns about UK plan to cede sovereignty over Chagos Islands](6af13086-f110-480c-9cae-bdf0390dfec7.md) · *ft*
+- [France may not enforce ICC arrest warrant for Benjamin Netanyahu](6a61504d-2788-41cd-913c-e4546dfc6bcf.md) · *ft*
+- [FirstFT: Europe should co-operate with Trump on tariffs, says Lagarde](c65e604f-98b7-403d-9bbc-d21d691b7402.md) · *ft*
 - [US regulators approve first round-the-clock stock exchange](fc41c6fe-2a34-48fd-ac94-68bd08c5bdff.md) · *equities*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](23350eb9-a5e2-479f-855e-fb787d5e5b9c.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](2974b1fa-9c07-48cc-bd53-748f89df74f8.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](2bdc034b-4c13-4d8e-b859-975d98400de9.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](33a1514a-ba04-4e39-8b7c-671f6b29bc20.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](373d6a1b-523d-41fe-b14b-a2eaed2256c8.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](3b84aac4-d3fb-4f6e-b55d-bd401659515f.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](46d3661c-111b-4a62-80a8-4df1539734e2.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](5751ce7a-7a5a-4671-acda-cee928c82ffd.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](6c192fd3-ddee-4997-b116-9569178a1d08.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](7d277af3-6f98-4988-8b7f-397468477234.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](82dd77b4-2482-4f6e-a5b4-2860b46e1684.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](88162fee-dd32-47bc-b1e3-a8877c5d7150.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](88787e05-d915-4754-bfee-e5e8660ed292.md) · *ft*
 - [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](931e758b-5b45-43a9-ac0a-07aa0c3af4a4.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](96a3d601-2ce0-4b24-bb2b-32f5d3970c98.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](9b36d4f9-4192-48dd-bf0a-7fa6b4fab25a.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](a83cdd48-3575-4c36-b162-7a8aabea4066.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](ae678283-507d-49b3-ba32-f1f2020c1b63.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](b0e36e66-8819-4850-882a-bc42fb7bbba1.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](b6bcc7f6-62e6-44a8-8c0b-a9b2efb13883.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](be6b0977-5165-49c6-ac6a-c5bf3ce7616d.md) · *ft*
 - [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](c0b06ea8-df3b-47c9-aae1-6cca984546a8.md) · *ft*
 - [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](ccf1e0a7-b749-40ff-8858-f0c6c26814c8.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](d509fcf7-465b-4974-8de4-376dfb0db0e3.md) · *ft*
 - [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](d5c87c29-29a7-4cb8-b73d-44162cfd2cc6.md) · *ft*
 - [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](e13b58dc-7d74-419f-a6ed-4a90774ee20f.md) · *ft*
 - [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](e77ac54c-dc7e-420b-a148-b336741d3880.md) · *ft*
+- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](f8d1f170-32a3-49fe-9961-84c0097fe71e.md) · *ft*
+- [Trump promises trade tariffs from day one of his administration](e0556ad4-df56-4131-9600-8577c222f225.md) · *ft*
+- [BlackRock has deal to buy private credit manager HPS](971b12f5-b89f-4aaf-b95e-c8947e689c30.md) · *markets*

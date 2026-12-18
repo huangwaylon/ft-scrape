@@ -1,16 +1,47 @@
 # 2024-11-30
 
-12 articles · [November 2024](../README.md)
+43 articles · [November 2024](../README.md)
 
+- [FT Crossword: Number 17,908](601c16c1-5834-47b1-9b4b-b2e5598e9877.md) · *ft*
+- [FT Crossword: Polymath number 1,311](15ff9f7d-1b1c-4b0b-96ed-199a17e7699e.md) · *ft*
 - [How the Bank of Mum and Dad reshaped the British economy](4b7e81b3-d0c4-4ef5-9686-1ceee63a6c9b.md) · *ft*
+- [23 buys to outshine your Rivals](3399d7dd-6e80-49eb-b479-64b0ba2fcdd0.md) · *ft*
+- [Photographer Dawoud Bey: ‘The ground still holds the memory of the slave trail’](51165175-4d5e-4bc9-af7b-3036e1aa48a9.md) · *ft*
+- [Zero Sum by Charles Hecker — adventures in Russian capitalism](5beb01a6-7d5b-42d4-a5d3-342a06bfbc57.md) · *ft*
+- [Eight rules for better party photos](6e5822f9-92bf-46cb-a023-ad718fbebb2a.md) · *ft*
+- [How do I stop getting annoyed by everything?](b099b836-b821-467d-9c26-89677e64a7c6.md) · *ft*
 - [Merkel, Mescal and the madness of the modern press tour](a0033a07-458f-4436-af87-b6cea00bdf4e.md) · *ft*
+- [My dining table — passed through generations — is the real life and soul of the party](806e3903-4f3b-4ff9-9957-69c672870b05.md) · *ft*
+- [The best fizz for Christmas, from £10 to £370](8933ec17-6e3d-4674-85cf-beaf9e41af11.md) · *ft*
+- [The Miami club that’s democratising collecting](45010021-2d37-405a-8477-5260c052be48.md) · *ft*
+- [Nine must-see shows in Miami](5aad8c92-0067-40d8-b9ff-eb936d8cbb7d.md) · *ft*
 - [Sham urbanity dispatches Smithfield to the knacker’s yard](5d44a14f-6588-4fb9-b831-3b096fd0f2f8.md) · *ft*
+- [Nigella Lawson says relax (and put sherry in your affogato)](b10bddc5-4812-4d24-9ee5-c721d8ce4fb0.md) · *ft*
+- [Anne-Marie Duff: ‘Drama is about a point of crisis’](765e59d1-ae32-4cff-a51f-356ea888bc55.md) · *ft*
+- [Fun and functional: how phone wristlets became a must-have accessory](4f20bada-5af4-45bd-9567-b727dc895d8c.md) · *technology*
+- [We’re all in this together](644c5b9a-d806-4be4-ab5c-738b117fe6de.md) · *ft*
 - [Australia’s social media ban is as big a TikTok threat as US](88a2a616-2370-41c4-9c0d-7c1112236dc8.md) · *lex*
 - [The primal, life-affirming joy of a winter solstice supper](f5e569ae-9aab-43f4-bddc-2352307aa63c.md) · *ft*
+- [Jon M Chu, the ‘Wicked’ director uniting America](7c289a1a-a07b-4558-8cfe-7274377b84e2.md) · *ft*
+- [On the crest of South Korea’s tourism wave](e7be0c0f-d894-4964-b944-fee4c9f53545.md) · *ft*
+- [How Notre-Dame rose from the ashes](5830a6b9-7708-452c-a22a-669c7229ca9d.md) · *ft*
+- [The English winemakers pressed by Budget tax changes](1e3143a5-5616-4bfb-a53e-5395dcdcb852.md) · *ft*
+- [Can Europe build its first trillion-dollar start-up?](e3e23aea-eb4d-42dd-a9ea-9ae267b8f507.md) · *technology*
+- [Barbara Taylor Bradford, novelist, 1933-2024](c06c0f2b-19a5-4653-9f1f-6868fb4cdf24.md) · *ft*
 - [FT Magazine’s Gift Guide 2024](85821996-a56e-402b-9c2e-83ab3e984d06.md) · *ft*
+- [Seize the season: FT Magazine’s advent calendar](7cbdb5bf-c1b6-4d93-ab4a-e3d780b1e83c.md) · *ft*
 - [Caspian Sea on UN climate summit doorstep ebbs towards record low](ceeb966c-f82b-4d79-ac6c-c264eacd19af.md) · *markets*
+- [Syrian rebels sweep into Aleppo after lightning assault](637a7e0a-7fcb-4536-984e-d08a51bd8fa0.md) · *ft*
 - [The Premier League’s chaotic dominance](f3a92635-a818-4629-be90-84ccce189045.md) · *ft*
 - [HTSI editor’s letter: getting leathered in Munich](01685e06-4728-4d2c-bf04-90ef46ef2780.md) · *ft*
+- [Russia’s economy flatters to deceive](b4bc5668-69bc-4842-af2d-bf49756be3c9.md) · *ft*
+- [Reader callout: what was your worst investment?](83bb7f47-760f-4a93-96e9-fdf9478a809d.md) · *ft*
 - [Traders pay record premium for European gas next summer](a288628a-e789-4c6c-bb55-8c86ee0e8404.md) · *markets*
 - [OpenAI targets 1bn users in next phase of growth](e91cb018-873c-4388-84c0-46e9f82146b4.md) · *technology*
+- [Executions and rehab: Saudi Arabia dials up its ‘war on drugs’](7a061c56-dab9-4daa-883b-32e23c33d871.md) · *ft*
+- [Justin Trudeau pays Donald Trump Florida visit in bid to avert North American trade war](bcffa0ed-dd8c-4bc6-8f67-d73d7943960b.md) · *ft*
+- [Georgia’s prime minister and president in stand-off as political crisis deepens](ed3eef47-83da-43fe-98e8-0b07622b571a.md) · *ft*
+- [Gautam Adani says ‘every attack makes us stronger’ as he faces US charges](30852082-e487-42f6-82ce-c61c33bd7c8f.md) · *ft*
 - [Early election tallies suggest Fianna Fáil and Fine Gael set for fresh Irish coalition](95a1e88d-e861-4e28-98fd-975c83c765ff.md) · *ft*
+- [Trump threatens Brics nations with 100% tariffs if they undermine dollar](18b3d51d-1e4b-4189-bae2-c31248b6526b.md) · *markets*
+- [Surge of online spending means more Americans stay home on Black Friday](460748f7-7d9b-41a4-93a6-9372e9bf2f6e.md) · *ft*

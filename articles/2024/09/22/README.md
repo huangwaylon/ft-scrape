@@ -1,10 +1,11 @@
 # 2024-09-22
 
-39 articles · [September 2024](../README.md)
+41 articles · [September 2024](../README.md)
 
 - [Maximus, Michael Caine or French flâneur: what style tribe are you?](b40ec40b-226f-4f2c-97da-e99c53a4486e.md) · *ft*
 - [It is all beer and skittles in the no-alcohol drinks space](92c5fd27-73ff-4c31-8fd1-f69048aeb1b1.md) · *lex*
 - [Starmer and Reeves must articulate the government’s purpose](eddb615c-17ac-4890-9c16-80016c87aa3f.md) · *ft*
+- [China’s BYD raises car export hopes in Pakistan after being spurned by India](bf1e6817-5313-4b6e-8e47-9e2960d30ecc.md) · *ft*
 - [Europe needs to incentivise green pioneers, Maersk boss says](389c2e73-7ba1-4bde-9fe6-6e343097fd0b.md) · *ft*
 - [UK non-doms size up European tax breaks in hunt for fiscal advantage](1fa38b0e-5338-4fd3-b474-ae1e9c23b755.md) · *ft*
 - [The office is not the only solution](007b2df6-83d6-45cf-863b-007a7534a76e.md) · *ft*
@@ -18,6 +19,7 @@
 - [Banks slash loans to UK North Sea oil groups as windfall tax hits industry](8d95e2df-3b2f-47f2-9805-02f02bd663ac.md) · *markets*
 - [The UAE’s growth plan to boost ranks of Emiratis](72b46543-41d7-4442-971e-c32684e36237.md) · *ft*
 - [Election day arrives early for some US voters as states open polls](34b9b82e-e2b1-4abb-96ef-35fc97220432.md) · *ft*
+- [Missy Mazzoli on turning the Hum into an opera with sociopolitical resonance](19d7edd3-247e-4ce5-a9a8-f15b9ef96534.md) · *ft*
 - [UK traders set up own ‘inspection points’ for EU goods to tackle Brexit chaos](5e678d33-de9c-4b56-b509-4b505d0e80ce.md) · *ft*
 - [Neo-Marxist Dissanayake upsets odds to win Sri Lanka presidency](a4d7218c-7760-44e0-9222-5cd72662fe14.md) · *ft*
 - [US warns Israel against full-scale war with Hizbollah](2bb03f05-c3d5-4f3f-99e3-56f541f51769.md) · *ft*

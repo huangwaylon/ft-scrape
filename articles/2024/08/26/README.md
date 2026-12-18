@@ -1,11 +1,12 @@
 # 2024-08-26
 
-142 articles · [August 2024](../README.md)
+149 articles · [August 2024](../README.md)
 
 - [Narendra Modi is becoming an expert in policy U-turns](f4caa4d3-2618-48e2-b1c2-890a08362ac9.md) · *ft*
 - [Letter: Offer some human warmth](a0d9a1a2-7be7-459c-9ee3-5f488b97397c.md) · *ft*
 - [Letter: British employers fall behind on training staff](8cd3b5e0-09b7-4cdf-ba43-78185e968689.md) · *ft*
 - [Letter: Strictures around placebos are hard pills to swallow](1d843882-a59e-4557-b9ed-6e9e3d4441b0.md) · *ft*
+- [Letter: Belief underpins power of the American dream](b3b4d854-e7e6-4ac6-af4a-14f1e88ad60f.md) · *gillian-tett*
 - [Letter: Sustainability strategies have become a necessity](dfa7300d-4034-4a26-891c-7c80a4c3861e.md) · *ft*
 - [Mining bosses issue M&A warning as forecasts of dealmaking boom mount](eaefc7d0-4251-47c9-a807-a96d42842575.md) · *markets*
 - [‘Everybody loves free tickets’: how seasonal leisure businesses attract staff](a109d05e-9150-4220-911e-2b11761d24a8.md) · *ft*
@@ -22,6 +23,7 @@
 - [Mohammed Sami, Blenheim Palace exhibition review — the grief underneath the glamour of war](dac210b1-795e-4ca8-a744-864ef9e9003a.md) · *ft*
 - [Ford shares have stalled: can CEO Jim Farley steer out of its rut?](29431251-bf6e-4e87-84af-ef989be3c205.md) · *ft*
 - [House museums #82: Villa San Michele, Capri](253fe9f6-3ba3-4115-9e94-b0a6f262ab23.md) · *ft*
+- [US election complicates investors’ hunt for infrastructure deals](ac5e59cf-1060-4347-849b-014181a804f4.md) · *markets*
 - [How To Give It in September… with Ai Weiwei, Harland Miller and Faye Toogood](cb3e7b5e-58fd-4404-8642-5c6ea9d810a8.md) · *ft*
 - [Bold gold jewellery is back](2973f287-6ca9-406b-b027-e01f567bae49.md) · *ft*
 - [Complex Russian share swap scheme falls short of targets](3cc7c0f4-987e-4931-aaef-67cd73d850ba.md) · *ft*
@@ -77,7 +79,9 @@
 - [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](9ac1c96f-0997-4150-9234-b2a90f39dc98.md) · *ft*
 - [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](a80fc711-200e-45ce-9150-e21dc6a2d718.md) · *ft*
 - [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](c40bfd7c-1797-45a9-9621-b86996b4a798.md) · *ft*
+- [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](c663038f-af84-468d-851c-dbf633d08f57.md) · *ft*
 - [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](ded01b82-1ffe-4ff4-8d6f-f018145bb6df.md) · *ft*
+- [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](e3fc284f-d1bd-4dcc-a345-e98dd41bf313.md) · *ft*
 - [News updates from August 26: Apple’s CFO to step down; Oil hits 2-week high after Libya halts exports](fc9c8327-141d-4bf9-9adc-333ae5087ffc.md) · *ft*
 - [Football manager Sven-Göran Eriksson dies after battle with cancer](4105f576-329b-489f-bd51-31a34c803cc9.md) · *ft*
 - [UK businesses in the dark over Keir Starmer’s workers’ rights deal](45e2612f-d579-4838-932c-7e0da6cbe842.md) · *ft*
@@ -85,13 +89,16 @@
 - [23andMe hasn’t cracked code on life as a viable public company](f3517587-de66-4a53-8a6e-2cb8b46fe695.md) · *lex*
 - [Only Murders in the Building season four review — delightful crime-podcast caper heads for Hollywood](0c651c5a-eb30-4c18-addf-1e787f87b91e.md) · *ft*
 - [Emmanuel Macron hits back at claims Telegram chief’s arrest is political](dc9bf5c8-96ec-4547-be87-2e49709b9a57.md) · *technology*
+- [Exxon warns of oil shock if suppliers assume demand will fall by 2050](56708ad0-79a2-461b-b9bc-46b179784808.md) · *markets*
 - [Oil prices jump on reports of Libyan production shutdown](332bf068-e62d-4d84-9880-feff38ebc005.md) · *markets*
 - [How will Nasa return two US astronauts stranded in space?](dd3d2ead-bb59-4ff2-8fa1-d7cfb6b1f9ba.md) · *ft*
 - [Mexico’s incoming president Sheinbaum picks academic to run Pemex](63f63733-7783-41a5-90ea-ebc2d01586cd.md) · *markets*
 - [Emmanuel Macron rules out France having a leftwing government](0a644ea2-924c-45a5-be37-c7020a8c16f9.md) · *ft*
+- [UK government to extend hardship fund for struggling households](da1b7880-ebe9-4159-b119-b744fa60f25d.md) · *ft*
 - [Apple’s top finance executive to step down at end of 2024](beedadd9-af8f-47d2-aef4-e4273f5e0c23.md) · *technology*
 - [FirstFT Americas: Mark Zuckerberg says US government pressured Meta over Covid content](877c1e4a-637a-4dc1-870d-7df7f916345d.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](019ac545-7c32-4e47-97b3-c87ee26b1de3.md) · *ft*
+- [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](03a8d6f5-c9fb-4ba6-879f-0dcba10a9bd6.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](0fdb9e72-c7d2-4151-a7a0-2a6e7194c3e7.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](1199e677-b543-463f-acd5-e2b7d451edb4.md) · *ft*
 - [News updates from August 27: Starmer warns autumn Budget will be painful; Trump taps RFK JR to transition team](152912ca-8118-462c-a1b6-c0787bed955e.md) · *ft*

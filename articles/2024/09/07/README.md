@@ -1,6 +1,6 @@
 # 2024-09-07
 
-50 articles · [September 2024](../README.md)
+51 articles · [September 2024](../README.md)
 
 - [Biden administration looking at setting up a US sovereign wealth fund](38bc9cf4-f820-444e-88e3-7b96a20b6591.md) · *ft*
 - [Swamp Notes: How protectionism got trendy](db0ea5cf-f2f6-402d-9474-17a49fb57d62.md) · *ft*
@@ -15,6 +15,7 @@
 - [Are arts memberships worth it?](d43986fa-1b70-41f1-8fdf-edb22a32bb39.md) · *ft*
 - [Lucy Letby: The battle for the truth](6797b800-3fe8-4144-b63d-435ae52ba157.md) · *ft*
 - [FT Magazine: London Design Special](3a3a920e-71c4-4130-bca5-f6c323729df3.md) · *ft*
+- [Jony Ive gets into outerwear](76873310-8e9a-4c9e-90d0-3a35bddde701.md) · *ft*
 - [Where the bison — and tourists — roam free](c34ba2fd-b85c-4c02-9456-9caf4c774b78.md) · *ft*
 - [BT and Aviva back UK plan to report ethnicity pay gap](cab78bac-b859-4dc2-9808-87cb0474fcfa.md) · *ft*
 - [Why did shared parental leave fall flat?](efcd2755-ebc5-4ad6-bce1-5d90c5555ead.md) · *ft*

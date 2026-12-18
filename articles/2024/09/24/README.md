@@ -1,9 +1,10 @@
 # 2024-09-24
 
-166 articles · [September 2024](../README.md)
+175 articles · [September 2024](../README.md)
 
 - [Huawei laptop reveals China’s progress towards tech self-sufficiency](5511d73a-1ada-4884-a559-681502300e4f.md) · *technology*
 - [Flash flood warnings across UK](f695aab7-2263-44cc-a625-883bc3b6dfa7.md) · *ft*
+- [US antitrust lawsuit accuses Visa of using dominance to shut down rivals](59479f79-7f0b-43c2-973c-1578e2999c3c.md) · *technology*
 - [Boeing’s latest offer to striking workers sparks union fury](3c541f69-3875-40b2-b7f9-51bc2f196994.md) · *ft*
 - [How to have better sex](bd84aa95-8479-4e45-9231-0fd3a2ccc820.md) · *ft*
 - [A hostile takeover looms in European banking](add2b5d9-3525-4fd3-b56c-ad5d3d876a23.md) · *ft*
@@ -40,7 +41,9 @@
 - [Legal & General appoints new asset management boss in drive for growth](4ef62c2e-e7c0-4488-ad01-221cd553535a.md) · *markets*
 - [Singapore’s former transport minister pleads guilty to receiving gifts](e829ffc7-9475-4e4c-ba8f-04da0fd015c4.md) · *ft*
 - [Canadian pension fund CDPQ snaps up stake in UK hydropower company](7ac2cdf1-5f31-4073-8bca-76c6bbfaceef.md) · *ft*
+- [Raspberry Pi boosted by higher than expected profits](3cfc7f90-2885-4a9c-bca5-2a2d23d21735.md) · *markets* (technology)
 - [Rachel Reeves sets apart Labour’s fiscal approach from the Tories’ and signals more borrowing](1114d916-24ce-467e-956b-7ca280d6802b.md) · *ft*
+- [Akzo Nobel to cut 2,000 jobs as high costs bite](ab8787c8-eb92-4afd-b9bb-07096bd711e2.md) · *ft*
 - [On China tariffs, Geely goes made in Vietnam](04b75766-160b-4d12-9cc7-d8ebb9840e42.md) · *lex*
 - [My mother, the Persian cook who fed the New York art scene](7ed2c948-2e24-4491-8f51-2dd9c54b3368.md) · *ft*
 - [Yevgeny Prigozhin secretly used JPMorgan and HSBC for Wagner payments](4e6062da-61b6-4f2e-8995-52793225f77e.md) · *ft*
@@ -49,6 +52,7 @@
 - [TotalEnergies to appeal landmark greenwashing ruling in South Africa](16a8fcc0-5e75-4493-b775-9bc4876b72b9.md) · *markets*
 - [Keir Starmer’s speech to Labour conference: as it happened](01bf693a-9973-412b-90cd-9e9b9e96e627.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](2d687a2a-c484-4a81-baa9-5c581ed6f96a.md) · *ft*
+- [Keir Starmer’s speech to Labour conference: as it happened](2e1b454a-af19-41c3-bd59-1c321098de5a.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](333604a3-2d04-4540-9e82-b74fe5121353.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](3357c975-db7f-4a3b-a72a-932f6da96f90.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](3b1fd24e-4338-4a9f-b952-4e5c35bac8fa.md) · *ft*
@@ -56,10 +60,12 @@
 - [Keir Starmer’s speech to Labour conference: as it happened](50cdffe1-5670-4ee8-99a3-d99c986dba18.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](55fa0f36-0a5b-4e05-81a5-fcb5fc3c942e.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](58341fdf-a533-43f4-9c70-f78d246a68cd.md) · *ft*
+- [Keir Starmer’s speech to Labour conference: as it happened](584c856c-cc3f-428a-a0e7-e770abce8965.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](7e335e14-141a-4b99-bc77-603231cfde24.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](7ecbe349-9623-4590-8a6f-b970b5d50647.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](803f9743-eb38-4f8e-8275-c19a5038f19a.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](8102f7dd-4915-4960-bfc3-c5373e050ffd.md) · *ft*
+- [Keir Starmer’s speech to Labour conference: as it happened](82c7329b-58ce-4ccb-b935-0af2998a028e.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](87744f52-8e97-4ce7-ade2-69e202e96575.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](8f1891ea-2b9b-4ad2-90bf-a96f00776a00.md) · *ft*
 - [Keir Starmer’s speech to Labour conference: as it happened](984988b6-126f-4cb5-887e-37b930f53816.md) · *ft*
@@ -117,6 +123,8 @@
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](084558bb-97a2-4615-abb2-21542ff23543.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](147066e3-f968-434d-aecc-36f7491e1a20.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](19e4093b-5728-49ae-9e58-f86d7307c66b.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](1de98837-1bd8-46f0-91aa-5a2dc6f0a038.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](233c8c23-e480-46fc-a514-1cc6ff2718f3.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](3205f82d-5655-405e-a5a4-9c5beac2ac6f.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](33309773-9fd9-429d-90bb-f944327a3ff3.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](3882b0d5-84ca-4813-a04b-9ac1d541459e.md) · *ft*
@@ -127,6 +135,7 @@
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](5467d6dd-364b-405a-9df8-d7a3d0721e42.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](660be11f-1342-4255-9e74-143c36839415.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](766814b6-ee44-4712-a6f5-ee60801323b4.md) · *ft*
+- [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](78adf55a-2712-413b-bbbd-591dbb135d01.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](7b575ac2-379d-4447-9fca-42e31d50bea3.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](7b5c5a16-4666-40d0-bc7a-c7846fb19a31.md) · *ft*
 - [News updates from September 25: Putin would ‘consider’ a nuclear response to attack; OpenAI CTO Murati to leave](7dbb0413-c979-467e-bea9-991e2b218a97.md) · *ft*

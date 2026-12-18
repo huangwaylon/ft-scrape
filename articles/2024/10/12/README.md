@@ -1,9 +1,13 @@
 # 2024-10-12
 
-31 articles · [October 2024](../README.md)
+46 articles · [October 2024](../README.md)
 
+- [What cities owe the provinces](946a4b60-450e-40eb-a81a-3d07dcf3ad3e.md) · *ft*
 - [Bliss was it in that dawn to be in retail](50f7ac9d-a285-4bf5-80be-e2cde82ee9f1.md) · *ft*
+- [Lore Segal, Austrian-American novelist, 1928-2024](74472a7f-bd9c-43e4-9adb-9ba88f257187.md) · *ft*
 - [Isabelle Huppert: ‘Acting is a very simple thing for me’](6aea41ff-d8ad-43f4-ae03-6caaaaa40cc3.md) · *ft*
+- [The couples’ conundrum: joint or separate finances?](1c1f44a5-9cd9-4b29-8afa-6415ab439608.md) · *ft*
+- [Can the French make good wine in California?](d4d46059-1a53-458a-a581-73735cce83c6.md) · *ft*
 - [Silk Roads at the British Museum and Asian Bronze at the Rijksmuseum — rewriting art history](c6597cd1-76e3-4bb9-97eb-323a819be938.md) · *ft*
 - [Leaving Kabul: what happened when the Taliban returned](f203b3b0-ccf6-42ba-8f52-915121757ee2.md) · *ft*
 - [Time to hit the pensions panic button](e735e650-dcca-4913-90de-bae8148d451b.md) · *ft*
@@ -13,19 +17,28 @@
 - [From beans to chips, vertical integration differs from older models](803c0734-a1ad-4a2a-9f4f-f322c8c12a77.md) · *lex*
 - [UK food safety watchdog to probe lead levels near abandoned mines](59b058c0-3f87-45fb-8a8c-f94e08a3bc7b.md) · *ft*
 - [Freebies and turmoil tarnish first 100 days of Starmer’s premiership](cc994bf3-8f51-4095-b750-d5a9bcc21876.md) · *ft*
+- [Transcript: Swamp Notes — Will Republicans take back the Senate?](32f09d8d-6920-471f-8273-beead9689f70.md) · *ft*
 - [Badass. British icon. Colonialist? Inside the battle for Lara Croft’s soul](97d33f08-6882-447d-8cd6-fa62543d9b01.md) · *ft*
+- [The hack for family ski holidays — go in October?](b2ed3f6e-a4a8-4965-8540-6b61b9dda1c8.md) · *ft*
 - [Swamp Notes: Will Republicans take back the Senate?](e590f60a-ca6d-40fc-8916-b249944aa99f.md) · *ft*
 - [Pink Snow 2024: a winter sports special](bc9e16e2-a867-4ed8-9993-122c43913a30.md) · *ft*
+- [China promises to borrow more to shore up economy and boost banks](954f761d-4c4c-4746-ba8d-89d9c67b52da.md) · *ft*
 - [Mike Ashley’s Frasers continues spree despite Mulberry handbagging](008fa4ce-a77f-4c58-93d2-69afccd0e243.md) · *ft*
 - [Sports lawyers only winners in football case](3c8cb9ce-a1cc-4779-9047-a62157e5392e.md) · *ft*
 - [Falling rates and growing confidence in US economy drive a bond revival](bd1b2dd2-1c20-4af2-b60c-7be0834e5cf6.md) · *markets*
+- [HTSI editor’s letter: what does tomorrow look like?](04ef9a04-b387-45d6-aa68-f1e416c886c4.md) · *ft*
 - [Election showdown in Georgia](3a390464-57aa-47f3-b592-9737f7b7c94b.md) · *ft*
 - [How the English courts reached breaking point](e1118f5d-8333-4261-be24-e8372191953e.md) · *ft*
 - [What should it take to convict a criminal?](0051b44a-0782-47f8-bad5-777b8b6b5557.md) · *ft*
+- [Deaths soar in Gaza refugee camp after Israel encircles Jabalia](c4235400-b539-466f-92c4-d5c1de78694b.md) · *ft*
+- [French bond investors on edge after tax-raising budget](e845ffb7-4da2-40bb-865d-b65cf53cd54f.md) · *markets*
+- [Moldova’s wineries shift away from Russian gas](fd9b36b4-6f54-421a-a4b7-4adb42768388.md) · *ft*
 - [Venezuela cancels passports of dozens of activists and journalists](d7a33d3f-e36c-4d4a-b0f7-53ae546681ca.md) · *ft*
 - [Nike tries to get back in the race as sneaker sales gather pace](10733651-a2d5-41c4-86f6-445329deed3f.md) · *ft*
 - [Giant rhubarb tables and Virgil Abloh thrones at Design Miami Paris](2419f5c6-9981-49bf-a6c6-2bdb2ace18c5.md) · *ft*
+- [Nil Yalter: ‘They said my work wasn’t art, it was politics. Now everyone appreciates it’](7fd98a7a-d7df-462a-aed2-7e8fef710954.md) · *ft*
 - [Parisian galleries group together in the 8th arrondissement](93824802-7d6d-4342-bc93-76b9c1ce863b.md) · *ft*
+- [Collectors Jean-Philippe and Françoise Billarant have maxed out on Minimalism](d7e44682-b34d-4768-99ad-67081df5fe6d.md) · *ft*
 - [Art Basel Paris heads to the Grand Palais](20061cfa-25a5-4350-a53a-295767398d72.md) · *ft*
 - [Artists Elmgreen & Dragset: ‘We dress up the white cube in drag’](6a061173-1faf-43df-9f3c-8c1022836b88.md) · *ft*
 - [French-Gabonese artist Myriam Mihindou intertwines the personal and the political](c6b4c5da-07b0-4ea0-975a-27d8a994b4ad.md) · *ft*
@@ -33,3 +46,5 @@
 - [Art Basel Paris 2024](10e67685-4285-4346-b1d7-79c77fa08031.md) · *ft*
 - [Former Scottish first minister Alex Salmond dies aged 69](26a246eb-1fd5-4f59-ac69-bdb96bd70b5f.md) · *ft*
 - [Starmer defuses DP World row in bid to salvage £1bn port deal](02fdaa68-ce6b-4d8b-8489-b063eb71c34b.md) · *ft*
+- [Sunday Number 62: Numbers Puzzle](74018419-2dab-4213-8e66-bdb30971bf2a.md) · *ft*
+- [Microsoft UK chief to head government’s industrial strategy council](38b26727-8d86-4a74-9d91-f02009dba9bb.md) · *ft*

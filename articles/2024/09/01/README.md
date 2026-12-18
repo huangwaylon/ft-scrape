@@ -1,15 +1,18 @@
 # 2024-09-01
 
-39 articles · [September 2024](../README.md)
+43 articles · [September 2024](../README.md)
 
 - [US High School Economics class: China’s leaders sweat over ‘difficult to heat’ economy](22643fea-7987-4a89-9881-5e7851ba3779.md) · *ft*
 - [Best of: Why our fashion editor buys almost nothing new](d0391b3a-d5cb-454f-8c95-8e7074076367.md) · *ft*
 - [Chinese steel exports to reach 8-year high](fa422840-ab55-48d4-9a5b-a8727b59ef77.md) · *markets*
 - [Plug and play nuclear reactors remain a shot in the dark](9ba0bf2a-c51c-4c6c-b67c-269b73838bee.md) · *lex*
+- [Dubai’s ‘co-pilot’ princes step up as emirate prepares for next generation](de552eb4-d93a-45c9-924f-e5b0d68718b6.md) · *ft*
+- [EU set to clash with member states over ‘defining’ budget overhaul](555cd5a4-2ab6-4b9f-be80-8152c92725ae.md) · *ft*
 - [Hotelier behind Hoxton hotels and Gleneagles warns European development ‘challenging’](3e45fd35-e1dd-495c-9b84-6387d82c1e4c.md) · *ft*
 - [Temu owner PDD builds $38bn cash pile as it denies investors payouts](651ea111-4fc2-4e88-a4fa-4dc5fca48c1e.md) · *markets* (equities)
 - [Four ways to brighten your home for autumn](460518e7-c796-4b07-950d-3c21b1644cf2.md) · *ft*
 - [UK councils demand extra cash and end of Right to Buy to boost social housing](6c33b50b-8b3e-468d-a984-21c63b6b9e3a.md) · *ft*
+- [Fund bets happier workers produce healthier returns](c5c72493-4d32-4d65-b49e-1df7b49a14a3.md) · *markets*
 - [Czechs stamp out loan sharks to help tackle inequality](93c1fd48-55e5-4b1a-b9b8-ac0306a985fc.md) · *ft*
 - [The allure of the loud know-nothing](f814f9f4-2312-431a-a4be-75f433fd6fab.md) · *ft*
 - [Etna’s wine scene is erupting...](166bdebe-6503-414d-b0d5-87245dcd6b69.md) · *ft*
@@ -24,6 +27,7 @@
 - [Will US jobs data push the Fed into a deeper rate cut?](a14ba5c1-97d6-49df-9fdc-e6388c528f9a.md) · *equities*
 - [Far-right Alternative for Germany wins first regional election](217b4179-6fda-418b-8517-10fb7c1aae27.md) · *ft*
 - [Landlord Labour MP apologises for state of rental properties](e1ba006c-a4d1-4e13-9851-af1195a15d87.md) · *ft*
+- [G7 leaders are tying themselves in knots over Ukraine loan](2b48f139-7825-4944-8683-dd6efe890162.md) · *ft*
 - [UK government to probe ‘dynamic’ pricing behind Oasis ticket price surge](0c728ded-176a-43b1-9899-086130befd58.md) · *ft*
 - [Russia edges closer to key Donetsk hub of Pokrovsk](5098286c-24a9-45b1-b7c7-6d5f930ad253.md) · *ft*
 - [How to give gig economy workers more rights](b17da54b-5b95-45ee-8852-0141fcf610be.md) · *ft*

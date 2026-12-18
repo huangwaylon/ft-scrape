@@ -1,19 +1,65 @@
 # 2025-01-13
 
-15 articles · [January 2025](../README.md)
+61 articles · [January 2025](../README.md)
 
+- [FT Crossword: Number 17,947](bb546e01-c362-42d6-84db-f82d7821ccc2.md) · *ft*
+- [The delights of Hong Kong’s iconic ‘tea restaurants’](45a3a8d0-37ee-4340-8ad3-0ed2554f6a78.md) · *ft*
+- [Letter: Lucidity and concision, yes. But please, no clichés](2cc4f9fe-e36d-46f4-b0d3-77f6c8cf768d.md) · *ft*
+- [Letter: Hub and (be) spoke](be1b9773-a921-4cf7-9337-d2bc954a34a8.md) · *ft*
+- [Letter: What the City will lose by demolishing CU building](719f362f-6f38-4f0e-bffe-335548cefbe9.md) · *ft*
+- [Letter: How does Big Mac test for belligerents apply to chips?](9c77eb8b-47ae-42fc-b60d-22fe725b7f63.md) · *ft*
 - [Wall Street stocks waver after robust US data puts brake on bets on interest rate cuts](ee08c233-8bdd-47ed-860a-b43c3ab2d623.md) · *equities*
+- [Has corporate purpose lost its purpose?](ed0fb762-5407-4e7f-a1d9-a4ae1d67aa66.md) · *ft*
 - [Asset managers turn to defensive positioning as equity prices soar](1b219cb4-8779-4d4e-bfd8-5f7c6c0116cf.md) · *equities*
 - [FTAV’s further reading](1972dc0c-3ba8-435d-81ca-4bbb2a4be2c4.md) · *alphaville*
+- [True Crime Reports review — do you really have to ‘watch’ a podcast?](2783c6da-d8f6-4f24-a26c-306e826a2c8c.md) · *ft*
+- [UK moves closer to Chagos Islands deal with Mauritius](2a07cfdb-9b1e-4fa6-b312-740fd836ab58.md) · *ft*
+- [Conductor Lidiya Yankovskaya: ‘People’s nature is to blame the largest minority’](32690cff-5978-4402-961a-1e42d35ffd65.md) · *ft*
+- [Israel targets Iran’s ‘last proxy’](1790c238-a094-4a9f-9895-d2613a42bf2a.md) · *ft*
+- [Where voters don’t want to throw the incumbents out — and why](75ece192-7313-4d0c-879a-3b551f4a5d15.md) · *ft*
+- [Syria flooded with Pepsi and Pringles as rulers open economy](a1d032b6-f91b-465f-b3fa-9b46ae072fe5.md) · *ft*
+- [Breakfast and financial education: help us deliver this foundation](7dabe550-b9d8-40f2-8b15-e8f725065cf8.md) · *ft*
 - [Class of 2025? The IPO hopefuls that could revive London](79b6363b-3de0-4712-9107-3b6dcb4d5a37.md) · *equities*
+- [Air India chief hails ‘climb’ phase in carrier’s ‘national mission’ of revival](8ace7407-2e4f-4729-b747-7f21ffe90d85.md) · *ft*
+- [The cravenness of Mark Zuckerberg](682ca921-ccfd-445e-b486-94f4b8542b12.md) · *technology*
+- [Estimated cost of Thames Water renationalisation questioned](7e22ff82-6c13-46ff-96d7-d344e7efbee9.md) · *ft*
 - [Martin Wolf speaks to Andrew J Scott: Can societies age gracefully?](8ce0571d-06f0-40de-8579-4446d1fb07f3.md) · *martin-wolf*
+- [China corporate profits set for third year of declines](58a31cb2-e67c-4f29-8db5-3cff050d45df.md) · *ft*
+- [ECB may be left waiting for the consumer recovery to emerge](64c4f23b-8664-487d-a271-8b3fbd76c392.md) · *ft*
 - [Are offices the new neckties?](3dad95df-0760-4c15-b9a2-c98b6ea1d1df.md) · *alphaville*
 - [The US labour market is not cooling](25a0e22d-ba2e-4fef-b650-5d606d2c8346.md) · *unhedged*
+- [Recruiter PageGroup warns worsening conditions in Europe have hit profits](3efd907e-87c0-4cd8-b8a6-353fc11258f8.md) · *ft*
+- [Porsche China deliveries drop 28% as competition intensifies](90b5e806-e580-4b5c-8020-43e41edd99db.md) · *ft*
+- [China building new mobile piers that could help possible Taiwan invasion](36a00ba4-6178-4267-9786-3e0b59abe67f.md) · *ft*
+- [China’s trade surplus hits annual record of almost $1tn](f71a3570-020f-4c43-a0ab-7143f5f9fd98.md) · *ft*
+- [Could a handstand be your path to joy?](b2e5bf59-e354-47fc-8735-21051e2586ee.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](03af0d4b-e833-406f-978d-698e1d7f8d24.md) · *alphaville*
 - [Activists spy rich pickings in UK investment trusts](61eae131-734c-4dee-8719-cbbfe0e3fd58.md) · *lex*
+- [Trump risks turning the US into a rogue state](39226003-2274-42b1-bae4-1a37d931f6b6.md) · *ft*
+- [Cutting aeroplane contrails is an easy climate win](d0292413-5fcf-4ab9-b738-8da289fd4987.md) · *ft*
 - [TikTok ban could create a valuable prize: users’ brain space](933f2e57-fd35-4b2a-ab47-c74d96e3e284.md) · *lex*
+- [Bill Ackman says he wants to build a ‘modern-day Berkshire Hathaway’](40541f99-d8d9-4c98-a8a7-9a7fe253023d.md) · *ft*
 - [Only one man can save Britain now](cc903646-1104-4d09-b580-8dc931b9332c.md) · *alphaville*
+- [Simon Rattle at 70: few can rival this marvellous maestro — review](d6e38839-8d68-481b-ab74-4ac8453f71bc.md) · *ft*
+- [EU shipyards are fixing Russia’s Arctic LNG tankers](1604de31-5c3e-4d91-9237-7ef63dc887cc.md) · *markets*
 - [Oligarch-linked telecoms group to float Ukraine’s Kyivstar on Nasdaq](0a0626f6-5d79-470f-89c9-eb97fd6e79f3.md) · *equities*
+- [Goldman Sachs to deepen exposure to booming private credit industry](a1a571d3-2de6-4395-8fc1-ff9b978f4453.md) · *markets*
+- [New private parking panel to scrap ‘five-minute payment rule’](0f61409a-b84b-41a2-a8f0-88d663d1fbf5.md) · *ft*
+- [Spain proposes 100% tax on property purchases for non-EU buyers](8e2e9f04-1606-4d2d-8b9c-0094b1cef038.md) · *ft*
+- [Ryanair calls for airport alcohol limit amid jump in in-flight disruptions](6a2c6e47-9024-4ea8-8cda-9ead56437c02.md) · *ft*
+- [Rachel Reeves to remain chancellor until at least next election, says Downing Street](ec69a78f-eaba-4ef2-9650-3eada27cc33c.md) · *ft*
+- [US LNG group Venture Global seeks $110bn valuation in IPO](a261fd59-8581-455c-9f8a-5e9d761751ef.md) · *markets*
 - [Footloose CFOs need not scare off investors](3865e781-18ed-449f-bcd4-a5316a1131d9.md) · *lex*
+- [Israel-Hamas ‘breakthrough’ raises hopes of Gaza ceasefire deal](ebc5d442-c57b-46af-991a-ce99c63db672.md) · *ft*
+- [Cleveland-Cliffs and Nucor plan joint bid for US Steel](c6918663-84c6-421c-9025-f751f9ab2691.md) · *markets*
+- [Artificial intelligence to be regulated differently in Northern Ireland and Britain](e140488a-2a1a-495f-a6b0-0e9e76832eec.md) · *technology*
+- [Nawaf Salam named as Lebanon’s new prime minister](79670dbc-2db6-4bea-99a8-89e5d6566917.md) · *ft*
+- [Moderna shares slide after sales guidance slashed](4bf664da-eff3-4589-956f-ce5489f9a6d2.md) · *ft*
+- [Los Angeles braces for ‘explosive fire growth’ as high winds near](13049fb9-2c4f-4bac-bf0d-61cf52d0adc4.md) · *ft*
 - [Bond vigilantes have the UK in their sights](567a54cf-fffb-4a39-9d40-a75b4f59c5bb.md) · *ft-view*
+- [Aircraft shortages will drag on for years, predict leasing bosses](10b9a040-0ef8-4348-89fc-f5ede131ab6f.md) · *ft*
+- [US and EU companies paid $3.5bn in Russian tax on profits in 2023](5f5869e0-e9fe-492f-87bd-a7ba31a0724a.md) · *ft*
+- [Rachel Reeves steps up pressure on UK regulators to scrap anti-growth rules](8eb45c74-27da-44a0-b010-e5fc6a270a14.md) · *markets*
 - [What’s a “term premium”?](0ab2d358-79ba-462e-bf74-d0755d94ee5c.md) · *alphaville*
+- [Mexico pledges to shrink trade deficit with China in nod to Donald Trump](2956ee32-be39-4544-a9b1-d183b173d809.md) · *ft*
+- [US oil group under pressure to exit Russia after Biden administration widens sanctions](2daa512a-8eeb-43c1-9339-e1b641a073f3.md) · *markets*

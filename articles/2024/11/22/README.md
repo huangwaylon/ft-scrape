@@ -1,34 +1,134 @@
 # 2024-11-22
 
-30 articles · [November 2024](../README.md)
+130 articles · [November 2024](../README.md)
 
 - [Letter: Small tax tweak is big incentive for downsizing](8b5a3cb7-f967-4eb3-8fd0-374612751a09.md) · *ft*
 - [Letter: Why proposed tariffs risk making the US poorer](401d9752-2135-45e1-bb64-3c7d5cfcce09.md) · *martin-wolf*
+- [Letter: EU cannot catch up using mandated tech transfers](cc036598-3a41-4ba0-9ec1-7505ebaec822.md) · *ft*
+- [Letter: A working people’s Budget with diminishing returns](6f8d1397-25d8-446e-96d3-bcf44f87de0e.md) · *ft*
+- [FT Crossword: Number 17,901](7dbf79d5-4972-4f54-9a2f-463d746b2f00.md) · *ft*
+- [Letter: Pledge to boost spinouts demands bold measures](1ce2b586-871d-4f79-95c0-0931a51e27e8.md) · *ft*
+- [UK consumer confidence recovers from pre-Budget dip](b76388a3-0319-4277-ac58-8b04a0ab470e.md) · *ft*
+- [McKinsey nears $600mn settlement with US over opioid claims](354c7d23-0709-4ec0-ac54-070da3698a0e.md) · *ft*
+- [Donald Trump nominates Pam Bondi for US attorney-general after Matt Gaetz drops out](5ad291a2-b768-42d5-a606-a6d37eb700d4.md) · *ft*
+- [Putin lowers threshold for nuclear weapons in wake of US and UK missile attacks](145709c4-1e11-4343-bb04-2fc0e8cb9bbe.md) · *ft*
+- [Transcript: Looking at 2025](5efd4324-635e-450c-a460-4b4970107908.md) · *ft*
+- [US indictment of Gautam Adani puts India Inc’s reputation on trial](3a285234-bada-400c-a119-9393c767181e.md) · *ft*
+- [Oliver Bearman: the new British kid on the grid](36bea92a-5c57-4c08-81f7-ef7df85cc0ed.md) · *ft*
+- [Red Bull’s Christian Horner looks to the future](8f95dc5a-b109-49e9-9110-1172e94d8ada.md) · *ft*
+- [F1 and ESPN open talks over next US media rights deal](9e1411f5-2b0b-43f0-9854-fe4662b3e7b7.md) · *ft*
+- [Life out of the fast lane: Nico Rosberg turns to investing](d04e9a39-9c16-4949-a190-d2d8f07b1e35.md) · *ft*
+- [F1 in push to broaden trackside appeal as racing returns to Vegas](36169453-3bae-4278-996e-fb9f2123bf25.md) · *ft*
+- [AI enters the race to reshape life on and off the track](3586067f-27c3-4f62-946d-670585ae830d.md) · *technology*
+- [Excitement returns to F1 as Verstappen’s rivals turn up the heat](7cd640c3-56be-4104-96bd-d8179b382093.md) · *ft*
+- [Letter: Farmer protests? Spare a thought for steelworkers](8ed2cdce-3d59-4589-9912-72c6ae3df6cc.md) · *ft*
+- [Letter: School inspections used to be in a different class](bf695a7e-95dc-40d1-9fb0-75c60a39f40f.md) · *ft*
 - [US hits Gautam Adani with bribery charges](2e99fa32-155b-40d9-a5c3-115631153cba.md) · *ft*
+- [Culture chat: ‘Wicked’ hits the high notes](aed82961-9fc5-45e4-871f-f37afdd720fb.md) · *ft*
 - [Inside a perfumer’s paradise garden in Regent’s Park](ee411207-b807-46f1-9be0-4302e4962ef6.md) · *ft*
 - [Quick fixes to lower your inheritance tax liability](399fa3ed-2e32-42d5-ab32-95616b08f311.md) · *ft*
+- [Vladimir Putin climbs escalatory ladder with missile experiment](0c5d6307-8cf5-409a-bd25-19ad1b27778d.md) · *ft*
+- [Letter: Pension reforms must show profits will follow](fb5fc6fb-49d9-42bf-a21f-36507a337973.md) · *ft*
+- [Israelis rally around war effort after ICC issues warrant for Benjamin Netanyahu](439d595c-a144-4c14-9ed4-1455d604255e.md) · *ft*
+- [Why I’m sticking to my guns with my portfolio](36dc6603-0f85-4e96-b15f-e38d79ada6fb.md) · *markets*
+- [The Big Question: Should farmers have to pay inheritance tax?](8524b20c-9981-4b18-a2f1-972193da6e58.md) · *ft*
+- [High growth doesn’t tell the story of the US economy](e5c1cc4b-5d8a-4987-862b-737f10a31ebf.md) · *ft*
+- [Microsoft urges Donald Trump to ‘push harder’ against Russia and China hacks](e56329e9-2cf9-4a37-b6c0-f0e0e3695e18.md) · *technology*
+- [The UK’s high-wire act between the US and Europe](7889590f-c287-443b-afbf-f78a19caff57.md) · *ft*
+- [Best books of 2024: Politics](ab87b720-dabf-469b-b4df-97225f1bb670.md) · *ft*
 - [‘Be strong and stand hard’ – CDLP co-founder Christian Larson talks taste](fbbcf14f-597a-4b0c-bf42-50fbbaa25ae4.md) · *ft*
+- [Some UK quangos are ‘a law unto themselves’, Commons committee chair warns](897c7451-b615-4097-8a80-fbae505b529d.md) · *ft*
+- [The 80s: Photographing Britain review — Tate’s stark portrait of Thatcher’s decade](bf6337e4-ca94-426d-8e98-85c77585efd8.md) · *ft*
 - [Britain should not gamble with its car industry again](ce35013b-8225-4132-92c3-ca4f87737a2f.md) · *ft*
 - [The UK’s trustbuster sounds a serious retreat on deal remedies](c39a1eb8-be3c-4164-9446-2cb6445cd029.md) · *lex*
+- [The new rules of the hotel pool](43527e66-2feb-45fc-8e74-0e2112a1fce5.md) · *ft*
+- [Poland urges EU to spend more on eastern defences ahead of Trump’s return](1e255ac2-544f-4764-baf9-f6942a4a1a4c.md) · *ft*
 - [Thrive Capital: the real all-in VC fund](6d04f6ba-6a48-41aa-8a21-52bbba31de3b.md) · *ft*
+- [The ‘linked benefits’ of index investing](652e3689-dfb3-453a-896d-1106f50f9420.md) · *markets*
+- [What’s behind the lesbian pay premium?](ccb4c885-57f3-4008-8359-f4e4fcc24eaa.md) · *ft*
+- [NHS take-up of Palantir data platform rises despite hurdles](9efae6c4-c039-49b9-bbe6-dcac575cb4a5.md) · *technology*
+- [Gaetz failure suggests Senate Republicans may resist Trump extremes](6d9562a3-e6ac-411d-bd1c-dfe785f32c7e.md) · *ft*
+- [Transcript: US hits Gautam Adani with bribery charges](a820cb44-211b-4193-99a1-037e1e16c952.md) · *ft*
+- [Transcript: Culture chat — ‘Wicked’ hits the high notes](6fcaae1b-35e7-494c-be21-4d663719087b.md) · *ft*
+- [Foreigners dump Chinese government bonds as popular trade unwinds](de97f489-f3ab-4148-98c9-3c518b878d35.md) · *markets*
+- [How António Costa plans to shake up EU summits and work with von der Leyen](26c5dc8b-8974-40ab-a250-8d9ac1339e71.md) · *ft*
+- [China ‘willing’ to engage in Trump dialogue as it backs exporters](c98b9d4b-ac76-4931-821c-ddf7a6283180.md) · *markets*
 - [FTAV’s further reading](e8142009-226b-4b30-add9-2cd75ae6d4c8.md) · *alphaville*
 - [Who wants to buy Chrome?](209a43f7-b00f-4e25-9729-1e219d0e3aa8.md) · *unhedged*
+- [Britain’s household energy bills to rise from January](386a57ac-6e00-4fbc-86d1-0ccd2d4b510c.md) · *ft*
+- [UK business activity shrinks for first time in a year as confidence in Labour falls](3565de44-4d91-41aa-b291-1b9bf094cd14.md) · *ft*
+- [Higher underlying inflation strengthens case for Bank of Japan’s December rise](d59daee0-a1ed-4adb-8250-cb557b02a505.md) · *ft*
+- [Spain fines 5 low-cost airlines €179mn for ‘abusive’ practices](d7e6001b-b904-4518-b029-9cda78255386.md) · *ft*
+- [Trade war worries drive euro to two-year low](fa3828c4-e27c-47d9-99c3-37e3f83e333b.md) · *markets*
 - [FTAV’s Friday charts quiz](fbe66cf7-241a-43d9-870c-ce9c14e73722.md) · *alphaville*
+- [Northvolt chief warns of faltering green transition after battery maker’s bankruptcy](773f143b-ea31-42fd-ba4d-e4b20f4050c3.md) · *ft*
+- [Sharp fall in Eurozone activity raises odds of half-point ECB rate cut](9dbbdf04-63e9-428e-848e-ce43dc23b892.md) · *ft*
+- [Alice Moireau serves a colour-coded French country feast](2b36bfbf-5ca1-4d0a-9f51-b248074d8da6.md) · *ft*
+- [Phyllis Ny pays tribute to the African hall party](5e2da0a2-cce7-49e5-914c-132bf4ea46b8.md) · *ft*
+- [Yola Jimenez’s Michelin-starred sobremesa](fcbac0ab-9170-4328-9c3c-44fbadf612cf.md) · *ft*
 - [Fin and Lorcan Spiteri’s takeaway-fuelled Perudo party](880af47f-4b20-4753-9b38-24b1bb97b849.md) · *ft*
+- [Streets are safer but our policing is no better](921e7964-9c6d-4677-8393-4c96e564f373.md) · *ft*
+- [How to host it – a winter feasting special](250d98f2-dd3c-46db-8b65-92e79b488c37.md) · *ft*
+- [Sally Clarke’s Kensington Thanksgiving](94d8b67a-5728-4a0e-85f7-b2970fec68b7.md) · *ft*
 - [Adani scandal will rock Indian market’s coming of age](2ab7f13e-347d-4e7a-b1f3-429c161b3ca8.md) · *equities*
+- [Takeover bid for Yorkshire Post owner sparks dispute with majority shareholder](a862c299-fee9-4730-a07c-5d1fd2c67289.md) · *ft*
+- [Iran activates ‘new advanced centrifuges’ after nuclear watchdog’s rebuke](5a152d5e-a2b2-4d44-9262-e602f3412a80.md) · *ft*
+- [Ask Shrimsley: what’s it like not being on Ozempic?](462859ef-4f00-4b15-a53c-482e89f0004f.md) · *ft*
+- [Why it’s bloom time for botanical jewels](f3255668-c494-415a-83e0-03b83f9a05cb.md) · *ft*
 - [Bank of Japan will proceed cautiously with normalisation in 2025](e805d5fc-9f4d-4d35-93b7-0a513efe58f2.md) · *ft*
+- [FT Weekend Quiz: Michael Flatley, Way Out West and Woodhouse](73a68e9a-fccd-4a80-95ae-bbd73b486eec.md) · *ft*
+- [FT Weekend Quiz solutions](c7cebe29-06cd-4cf4-ab9f-9760c46cf792.md) · *ft*
 - [Best books of 2024: from our own stable](dd67a597-8165-4ae7-a2b4-bf109f34bf87.md) · *ft*
+- [Best books of 2024: Children’s and Young Adult](2153cc70-7cb3-4999-babb-d2fca6c1252b.md) · *ft*
+- [COP29 struggles to break climate finance deadlock](3b4299fc-84cd-4f48-90d1-bbd1a811e07e.md) · *ft*
+- [Mareterra takes Monaco into new waters](8cec850d-df7a-4cc8-8b50-43290443bca6.md) · *ft*
+- [Father John Misty is on particularly extravagant form with Mahashmashana — album review](9f06fec2-aaeb-4b2c-8a8b-94db86a83f1c.md) · *ft*
+- [FT Weekend Magazine Crossword Number 718](d960e974-e154-4c16-8094-943749c29c58.md) · *ft*
 - [Gatwick airport passengers face delays after security scare](8cdab220-8a4a-4f1e-ad90-cd6fc3b1db43.md) · *ft*
 - [Globalisation is not dead — it’s just changed](1cfa6b3e-16c2-41e9-a1f6-fc90afaa7a98.md) · *gillian-tett*
+- [Jaguar boss defends ‘bold’ rebranding after backlash over video](e164df19-54e2-48d8-b07c-50687813bf56.md) · *technology*
 - [A tiny Oklahoma bank failure reveals double standard in depositor bailouts](91c75c9e-4f58-4452-8ed1-3d16322ba02c.md) · *lex*
+- [EU’s top central bankers warn economy at risk from political paralysis](6b16546d-1672-41e1-9de2-bd8f44a8cc64.md) · *ft*
 - [Some more Bridgewater ETF thoughts](e6954e91-bccb-452e-8749-1cae2c781cea.md) · *alphaville*
+- [Stand-off over UN climate summit host country for 2026](e1524b4f-38b0-4dfe-a63f-e1eaefe0c5a9.md) · *ft*
+- [Sainsbury’s shoppers warned to watch out for Nectar points scam](57ad69db-150b-422f-9fbd-aaf5f5788842.md) · *ft*
+- [Will Musk and Trump fall out?](54db3932-0b9e-4908-8214-5923f2942dca.md) · *technology*
 - [What Trump means for Silicon Valley](a3a329ee-8c9a-4abd-add2-eb7d56f4c108.md) · *technology*
+- [The best books of 2024 — picked by FT readers](108aff0e-a72c-443c-ad3a-dc960dec3ce0.md) · *ft*
+- [Poorer nations deride COP29 offer of $250bn to tackle climate change](28d03108-3a3a-44ec-8994-9749ab03ead1.md) · *ft*
+- [Britain’s national security demands more than a defence review](293a5f6a-9cf8-45f7-bf97-bb438140a104.md) · *ft*
+- [Akram Khan’s Gigenis review — a dance of play and power](ce84c5f3-cff2-411c-8060-fc5a9dd4522d.md) · *ft*
+- [Tax rises drive surge in venture capital trust investment](7fed517d-0c66-4f46-8cf9-e306cd536984.md) · *markets*
+- [Weak Eurozone inflation needs to follow PMI decline for a jumbo cut](152ca27a-3b39-4253-afd4-66aed15ec6b8.md) · *ft*
+- [Donald Trump’s ‘hush money’ sentencing indefinitely postponed](a694781f-cf23-4ec5-85fa-7c4df21ad623.md) · *ft*
+- [Designer Thom Browne did not infringe Adidas trademarks, court rules](f59b299f-e3e7-4262-a723-d6d2173362a8.md) · *ft*
 - [UK signals it would arrest Netanyahu if he travelled to the country](78d05cd2-b483-4d89-87d7-b5229cfb24ab.md) · *ft*
+- [Britain is being stalked by the spectre of stagflation](f9eccbf3-0f71-4d7f-ad69-b9181e84cc7e.md) · *ft*
+- [Longwood Gardens’ spectacular reinvention](a56cb058-8722-4c9b-a92e-baf3bff2b978.md) · *ft*
+- [23 ways to dress like Mick Jagger](5ce9435b-c8eb-40d7-8a20-325bb21dc07d.md) · *ft*
 - [Gear shift](8657785f-4555-48ce-9967-5f93bd1ddab8.md) · *ft*
 - [Tina is back: Investors say there is no alternative to US equities](6f1984d1-8d19-43b1-a3cd-0f7ba9cbdd85.md) · *equities*
+- [Stockpickers: Companies can bounce back stronger from adversity](7d31dd99-660e-4770-b3dc-f1c67fad99fd.md) · *ft*
+- [Brookfield commits £900mn to backstop Canary Wharf refinancing](4f750e89-b64b-4aa8-b8b8-de7e37ae2121.md) · *markets*
+- [Mandelson email to voters in Oxford university chancellor contest draws criticism](b2777c36-8046-417a-9951-e21cda3e0afe.md) · *ft*
 - [‘There was so much promise’: How Northvolt tumbled into bankruptcy](09938004-21b9-4750-8fa2-9ed15c566d4e.md) · *ft*
 - [The unravelling of the international legal order](4b8d2b1a-a68b-4505-992f-743fae37e84d.md) · *ft-view*
+- [Directors’ Deals: Hedge fund boss increases Asos stake](c8dbe2cc-c49e-4f9d-9898-4ac916b3b591.md) · *ft*
 - [How long will Trump’s honeymoon with the stock market last?](18761355-0470-43cb-8fe5-312ede861c8c.md) · *equities*
+- [Insurers told to speed up bereavement claims](e4921ad9-7052-495d-9adf-504294aaa056.md) · *markets*
+- [UK ministers accused of £2.7bn ‘backdoor hike’ in business rates](39f460fd-c1d1-409a-91ec-df28df52a00a.md) · *ft*
 - [Banks and private credit: best of frenemies?](0af4f824-8150-4637-a442-d2f26d203d97.md) · *alphaville*
+- [Letter: Don’t meze with my favourite taramasalata](a63e80bd-5aa6-4de1-b776-48ebfba12e5c.md) · *ft*
 - [Letter: Scaremongers are unlikely to learn from election](9742d958-5b1b-480a-9ee4-1b1440fbe9dc.md) · *ft*
+- [Letter: Carbon conundrum over pumps and radiators](a32ddbe4-b562-463a-8ced-a7b8fdcec1a9.md) · *ft*
+- [Letter: ‘Facts’ offer cold comfort to the liberal intelligentsia](3baf8b01-93ae-41cd-8c22-6d7f1749c8fa.md) · *ft*
+- [Letter: Rumi’s ancient verses lead the way on path to love](7dc6078d-ab26-477f-bd64-055e53370c21.md) · *ft*
+- [Letter: Your column missed the funny side of a sad song](a39e1299-28b1-4555-a6f1-3aff3a9da77c.md) · *ft*
+- [Letter: Trump cannot count on US being the ‘indispensable nation’](138c3471-9f53-466b-b978-ac2d39d28676.md) · *ft*
+- [Correction: New Civil Liberties Alliance](08c575b3-ee47-4e3e-b63e-3033681618c7.md) · *ft*
+- [Early Revolut investors cash out at least $300mn in share sale](58b7e26e-5af6-4cef-8999-a520090bebd4.md) · *markets* (technology)
 - [Ripe for a turnaround: Mulberry and Burberry chart a new course](9e51f5d0-2816-4d85-83da-d22214cf0dc3.md) · *ft*
+- [Italian cheesemakers stockpile in US over fear of Trump tariffs](60ef7e50-4a26-46d1-9e95-13d31841880c.md) · *ft*
+- [Leveraged hedge funds magnified August market sell-off, Fed says](b9f86669-9703-427d-8b9c-a00328ec58a6.md) · *markets*
+- [Thames Water faced with £100mn bill from creditors’ advisers](bc6e6165-34e9-4aed-ad96-7bb51cb76fee.md) · *markets*
+- [Donald Trump picks Scott Bessent as Treasury secretary](f2a37821-a373-4ee8-8491-1cb49460f17a.md) · *ft*

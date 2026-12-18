@@ -1,17 +1,73 @@
 # 2025-01-17
 
-13 articles · [January 2025](../README.md)
+69 articles · [January 2025](../README.md)
 
+- [FT Crossword: Number 17,951](8682262c-1778-42e6-88ea-101f2b07266b.md) · *ft*
+- [Letter: Bit of nudge for Germany’s generous sick pay policy](cf752f16-d299-4e2a-a0a1-d2073d6f625b.md) · *ft*
+- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](45c3f4ee-2825-45f3-aa4f-1d3615d06e3e.md) · *ft*
+- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](54dfa119-b1d1-4946-b022-827af2a61f2d.md) · *ft*
+- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](7fa501f3-b214-46f8-9642-89397c89d486.md) · *ft*
+- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](863973c3-78a2-40c1-bc46-7ebbe33eb036.md) · *ft*
+- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](8d1dc85a-d5c4-4e86-91c9-132ce1fec4e9.md) · *ft*
+- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](92e882a9-b3ee-4aef-92f8-87bdc703f6cb.md) · *ft*
+- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](c0dc89d1-f4a6-4925-8d13-54801209dd71.md) · *ft*
+- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](d346bfe1-5198-4e1b-af9e-1776c6048f05.md) · *ft*
+- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](e09aa8b7-332f-4981-ba67-b3f2730eec71.md) · *ft*
+- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](ed0ffef2-9b13-42ba-a287-571c883f3bce.md) · *ft*
+- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](f069fbe0-143f-4b3d-8fd2-8b811bbfc061.md) · *ft*
+- [Our final episode: thank you](2b46a22c-e98c-4967-9db4-c20ceb4492b2.md) · *ft*
+- [Can Hollywood bounce back?](3b7ab6c9-d680-4418-9997-e04d60b87058.md) · *ft*
+- [NHS bosses to face fewer targets under Labour reform drive](ab35852c-eb37-46aa-91a6-06a30f8a988f.md) · *ft*
+- [FTAV’s further reading](5c295947-51fa-4ed7-8f2d-b2d4ee029e69.md) · *alphaville*
+- [Botafogo’s transformation sets bar for Brazilian football investment](163a8f04-75c3-428c-b045-4efd1b715d15.md) · *ft*
+- [Lessons from the inside on a tricky presidential transition](acda6a86-5fae-4a5a-a6b5-d2a1ed4ef275.md) · *ft*
+- [Reinsurers little exposed to LA fires after retreat from disaster risks](51e2f893-6822-4962-9469-112c6b72a3fe.md) · *ft*
+- [EU eyes enlisting Belgian king to help safeguard Russia sanctions](3c99628a-7771-4a14-901c-4f466303e7fb.md) · *ft*
 - [Luxury’s ‘America first’ moment](8e6750e7-b0d5-42bc-9c44-ebc992ebd65d.md) · *lex*
+- [The graffiti artist who went from New York street to high-end boutique](c32d161c-9e91-406e-b41b-cab835f9a134.md) · *ft*
 - [ETF flows obliterate previous full-year record to hit $1.5tn](d997adb6-bda3-41a8-aae1-da8918f27755.md) · *equities*
+- [The Big Question: why are people having fewer babies?](432aa9c5-786f-4e4a-8dd2-88f14b1a265e.md) · *ft*
+- [The value of finding your signature style](b2c3dc4c-5327-4018-af55-e617c71f35f6.md) · *ft*
+- [Want to change? Consider your situation](8cbe867e-e450-4556-b643-c2821a2e8486.md) · *ft*
+- [UK companies outpace US counterparts in share buybacks](30560ebb-da28-4038-8f1d-f6fc6c0b30f5.md) · *markets* (equities)
+- [Is TikTok pushing Taiwan’s young people closer to China?](e25ee12b-3a4a-4a15-bd5e-0f5fb410e856.md) · *technology*
+- [Can sustainable investing survive Trump 2.0?](14ee5968-79de-42bf-80a4-811531e80de7.md) · *markets*
+- [Is it time to short shorts?](a19c9e83-7e3b-459b-a2de-9576d6f9e0e4.md) · *ft*
+- [China’s GDP growth hits 5% target for 2024](f9bc8333-1f88-4a70-addf-ba8ae5f587e5.md) · *ft*
 - [How much has the pound been trashed?](f89e0259-89f3-4ffc-8c7f-8877d740d6f5.md) · *alphaville*
+- [Activist investor urges UK’s Smiths Group to explore break-up](5bea6dcc-6651-4fd1-9259-84f3e3b264d6.md) · *ft*
 - [A deeper look at Trump’s tariff team](9dbfc276-8cbb-4d67-ae42-cc149860d2cc.md) · *unhedged*
+- [Transcript: Our final episode — thank you](8e98f643-acb0-4fdc-86a3-25c520593555.md) · *ft*
+- [Israel’s full cabinet approves ceasefire deal with Hamas](c6f62a56-7255-4938-827e-e5c36d625c3a.md) · *ft*
+- [Octopus overtakes British Gas as Britain’s largest residential energy supplier](5b3c6e89-ddff-4296-9a14-d818bf25161b.md) · *ft*
+- [UK to raise price of travel permits for EU visitors by 60%](de270ae7-3942-418c-a71b-cf8d241f81e6.md) · *ft*
+- [German foreign minister Annalena Baerbock attacks Olaf Scholz over Ukraine aid](1b59680e-50af-4536-9c16-d9d21ce77b30.md) · *ft*
 - [Leave synthetic risk transfers alone!](02904c0f-babe-4630-b536-0c9892a33b61.md) · *alphaville*
+- [David Lynch, American filmmaker, 1946-2025](c48a5533-6a97-461c-b580-dec8dfa5d245.md) · *ft*
+- [Ask Shrimsley: what will be the key trends for 2025?](c9a6686b-b409-400f-9826-5b0e8c5882e9.md) · *technology*
 - [FTAV’s Friday charts quiz](4e38bf3e-6280-4da6-9abd-c02c8a620eda.md) · *alphaville*
 - [The bond markets vs Donald Trump](72019cc6-89f9-453c-9955-4cc26be3de3e.md) · *gillian-tett*
+- [Singapore bets that the carbon credit market isn’t dead yet](e97dd32a-7c46-4d59-bbd5-20ad8bc6571d.md) · *ft*
 - [Public or private, investment banks win either way](83f1c3b1-bd24-4e4e-8ade-8251620c6105.md) · *lex*
+- [Brussels orders X to hand over documents on algorithm](a6dc562c-4fa0-4ec6-9f3a-ad3be594bc7c.md) · *technology*
+- [Doris Kearns Goodwin: ‘The robber barons probably thought they were God too’](2003b748-e76a-486c-bdbb-2c9a4c212db0.md) · *ft*
+- [Chrystia Freeland joins race to replace Justin Trudeau as Canada PM](f34ee5ca-1e66-4b64-8c96-b8c2038bf579.md) · *ft*
+- [Palestinian security forces crack down on West Bank militants](4530e99e-e5ee-491f-b7be-319715340f2d.md) · *ft*
+- [Donald Trump says he discussed TikTok in first call with Xi Jinping since 2021](498536a5-5af1-4ee7-a85c-e1e879bc62e7.md) · *ft*
+- [Goldman Sachs hands chief David Solomon $80mn retention award](81c7cd95-43d7-4118-aa75-909a0744dfc3.md) · *ft*
 - [Reader callout: what’s wrong with the London stock market?](891b91e5-72bf-463c-8207-b861f244b8de.md) · *equities*
 - [Buffett-chasing tycoons will need to prove their own mythology](48fa9c22-942c-43e9-b428-ccb1d9650bd4.md) · *lex*
 - [US stocks post best week since Donald Trump’s election win](3e0d0dff-1170-4c39-af05-da8c7eccacfe.md) · *equities*
 - [Mega-miner fantasy M&A is a resource that never runs dry](7a89010a-66b7-4bd7-b158-a47a73fc64c4.md) · *lex*
+- [AI garden planners are like spades — powerless unless masterfully steered](8fa6632d-bc56-4128-a990-f1884b75f709.md) · *technology*
+- [Directors’ Deals: Canal+ insiders build stake after IPO stumble](d906f4dd-4fcc-41a4-ba98-196fc7792c6a.md) · *markets* (technology)
+- [Investors better hope inflation and intangibles never meet](921e0fb1-9f4b-46eb-81ce-93d03e0d6641.md) · *ft*
+- [Tennessee drops BlackRock ESG suit after asset manager agrees concessions](6dbd5600-820a-4899-8a8b-0b276e634a0a.md) · *markets*
 - [A long overdue ceasefire in Gaza](4403eb43-e0d6-427f-8889-ed406fbe21a8.md) · *ft-view*
+- [Los Angeles after the fires: ‘You can only live in a disaster zone for so long’](ad9a2099-882f-4236-ab61-20fdcb39f023.md) · *ft*
+- [Cold weather forecast prompts Donald Trump to move inauguration indoors](ef1dfb18-b179-446f-8624-727ceb84f1a6.md) · *ft*
+- [Transcript: Reeves vs the markets](89aba785-bc58-4266-ba4c-96d10ace922f.md) · *ft*
+- [Letter: Headline salutation won’t escape German readers](4af3e94f-d5c8-4742-bd9b-b010fd892fbf.md) · *ft*
+- [Best of Letters 2025: To the barricades? No, Thiel runs to a newspaper](21875901-eb30-45cf-8ae4-7619150d90ea.md) · *ft*
+- [Letter: How Hitler’s diaries were found to be pulp fiction](62fe0b1a-b6ba-4fd5-aca6-ef08619aaac0.md) · *ft*
+- [Letter: One purist’s take on the commercialisation of mountaineering](f19d1f62-2f7a-42e3-85f7-41a2ee4cc184.md) · *ft*

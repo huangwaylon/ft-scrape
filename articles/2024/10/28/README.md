@@ -1,19 +1,25 @@
 # 2024-10-28
 
-99 articles · [October 2024](../README.md)
+133 articles · [October 2024](../README.md)
 
 - [Letter: Clear from our polling the balance Reeves must strike](812ee4ec-5054-478d-8ec0-1cc22aa3bd82.md) · *ft*
 - [Letter: What 25 years in an investor group taught me](d07bd5fd-3a69-48a6-9ae5-e8501937265b.md) · *ft*
+- [FT Crossword: Number 17,879](cfb9100b-2061-46f2-81b2-fa088e515bc8.md) · *ft*
+- [HSBC’s overhaul: dramatic, prosaic or prey to geopolitics?](8943fb7f-f13a-44fb-b3de-98de3dce981e.md) · *ft*
 - [Letter: True cost of farming’s labour-saving gadgets](a5916ce0-c3a2-4ebf-bf07-d73426ebbcdd.md) · *ft*
 - [Letter: A voice raised in defence of Big Olive Oil production](0af9def9-e960-44c3-afda-46be712bcfbd.md) · *ft*
+- [Letter: California’s AI bill matters](cf569e11-f126-4689-9850-6cf6323c937f.md) · *ft*
 - [Letter: A sceptic’s take on the Starmer government’s HS2 review](f18f9635-1a20-4f05-9364-f6aba02dae09.md) · *ft*
+- [The Saudi factories powered by women](985eb86c-fad8-4dab-8a8a-b7c3ca93d8d4.md) · *ft*
 - [Transcript: Swamp Notes LIVE: A look back at the economy and the election](05a23565-33be-49e3-a7a5-f92139d12290.md) · *ft*
 - [Donald Trump’s Madison Square Garden rally overshadowed by racism accusations](6329abc8-8d57-4ec2-b451-b369064ade9c.md) · *ft*
 - [Bangladesh central banker accuses tycoons of ‘robbing banks’ of $17bn with spy agency help](0b295e1e-a0bf-40e0-88f2-99c1ace8603d.md) · *ft*
 - [Georgia’s disputed election](548eec01-1b22-4663-ac6e-f32a97697026.md) · *markets*
 - [Franklin Templeton hit by record outflows as clients ditch troubled Western unit](425315cf-d360-4898-863a-fb8a4c4fef42.md) · *markets*
+- [Australian businesses complain they are ‘public enemy number one’](f96a2c40-3f72-438f-903b-471f9cbb26a6.md) · *ft*
 - [WOW factor: can Donald Trump hold on to suburban voters in battleground Wisconsin?](5c14100d-3f79-4dfc-ab7e-b051f92d90bf.md) · *ft*
 - [‘The storm before the storm’: UK lawyers race to deal with deluge of Budget enquiries](d7e0a6d3-de45-4977-9e0d-4b3e27db08b4.md) · *ft*
+- [From intern to CEO: does it pay to be a company lifer?](9389ce06-6b06-4642-881b-9ea5c4cfb337.md) · *ft*
 - [Historian Simon Schama wants to make truth sexy again](ca50fce7-d11e-450f-a9df-40397fcdd692.md) · *ft*
 - [Oil prices tumble after Israel refrains from attacking Iran’s refining facilities](6e8baad9-a897-44a4-87d4-8eef780885eb.md) · *markets*
 - [Transcript: Georgia’s disputed election](cb5099bb-ccc7-4e9b-a56e-741664c47c01.md) · *ft*
@@ -26,8 +32,12 @@
 - [What the world’s best chef serves you for €450](70b6aed5-138e-4abb-ac2b-d2d768d6e43f.md) · *ft*
 - [Crypto exchanges turn to derivatives to lure cautious investors](2c53eed9-c931-4429-b079-c1d1e52a26fa.md) · *markets*
 - [Could you train your labrador to hunt truffles?](e7e80865-6765-4a67-a856-3a0c9fac5963.md) · *ft*
+- [Russia ‘withholding’ vital climate data in the Arctic, warns Nato](b7c143ad-d20e-4057-86cb-7c1a5b0de87f.md) · *ft*
 - [The making of a hit loafer](f2439e1d-64e5-4e09-bc7b-ac6ffee04983.md) · *ft*
+- [The Wallenbergs start succession to sixth generation](0875bc50-2baa-4c1b-b999-bd03eaa81166.md) · *ft*
+- [Donald Trump’s foreign policy plan: embrace unpredictability](f18588c8-a122-4dc2-b095-0f75aeb748bf.md) · *ft*
 - [Keir Starmer and Rachel Reeves embark on Budget week that will define Labour government](29437917-4355-4347-9d6f-267832fc5a56.md) · *ft*
+- [The economics of research and development. With Heidi Williams](4a6e70e1-2e35-4cc7-9a74-6706f798b5d1.md) · *ft*
 - [Transcript: The economics of research and development. With Heidi Williams](d5fe0bfb-4c3f-4aa2-b57f-51295f4a30e2.md) · *ft*
 - [Can things get worse at Boeing?](a3ac86e0-0428-4dd0-aa48-3755b4fceeb7.md) · *unhedged*
 - [Jump Trading, Virtu and the ‘hidden optical fibre cable’ under an Ohio field](099342e4-cae8-4ac7-86bd-a3f2048065e8.md) · *alphaville*
@@ -35,39 +45,59 @@
 - [What should Lebanon’s eurobonds be worth?](b3ab047e-f50d-4ea7-b224-b0eca9622514.md) · *alphaville*
 - [BlackRock changes the subject](f10fe395-0735-4732-aa92-7e5612ecc07a.md) · *markets*
 - [FTAV’s further reading](6c7b031f-2dfb-4114-b0eb-0bf282c5024b.md) · *alphaville*
+- [Olympus chief executive forced to quit over alleged illegal drug purchase](6d36de39-6756-4d13-b6ac-814f37411d3a.md) · *ft*
 - [Wise chief executive fined £350,000 over ‘tax issues’](af3fdc0b-9ce9-4c2d-a0cd-722f46bca449.md) · *markets*
 - [Jeremy Hunt accuses OBR of ‘political intervention’ over spending review](084182d7-2769-41f5-9e5f-0618c3f114c3.md) · *ft*
 - [Bank of Japan likely to slow normalisation after election chaos](49f2f370-6cc3-4bcd-a498-1fb056a90341.md) · *ft*
 - [Three moments where Budgets have gone wrong](a3fccecc-1d42-4e74-b7c7-956a1bb23a44.md) · *ft*
+- [Electrifying the elemental beauty of copper](d553dc8d-41b1-4d3e-aefc-9881dace0db3.md) · *ft*
+- [Apple banned from selling iPhone 16 in Indonesia](d2460dfc-33ac-49a8-9cab-615874d0be21.md) · *technology*
 - [Volkswagen plans to close at least 3 German plants and cut thousands of jobs](a7721c5f-164d-4793-b413-1bd8dd45f1a1.md) · *ft*
+- [Kamala Harris struggles to keep the faith of Arab-Americans in Michigan](9c5ede13-85fb-4a66-8cf4-a905a79aac62.md) · *ft*
 - [New hot spots on the property scene](de7155e3-6aff-479c-ab8a-ed6885c52997.md) · *ft*
 - [Indonesia’s iPhone 16 ban will hurt consumers more than Apple](698d07af-c163-4bc9-9a30-b82ca479e3e8.md) · *lex* (technology)
 - [Beware the tricky business of distressed M&A](0d825ab0-401b-40a5-ae5f-be3af0a77bc2.md) · *lex*
 - [The west underestimates North Korea at its peril](db937f56-a402-46e7-95a4-c3d5a80e324a.md) · *ft*
+- [Boeing’s record $21bn fundraising boosts hopes of avoiding downgrade](f96ba803-5d80-45b1-8057-dd6924805a6b.md) · *ft*
+- [Birth rate drops to record low in England and Wales](03a14332-3048-4bf9-88a8-d965815c34cf.md) · *ft*
 - [Augustus the Strong — artistic maestro and unscrupulous political failure](ea60b824-020c-40e7-96f2-bb73e65f36e4.md) · *ft*
 - [Companies grapple with the ‘nature transition’ — but what does it mean?](b6a9ef7a-f8d2-4c3c-80c1-5ae5bb80b345.md) · *ft*
+- [Nato says North Korean troops in Russia threaten European security](42da197b-e4f5-4e85-8720-5034bc599d13.md) · *technology*
 - [And the FTAV charts quiz winner is…](10b45812-c8a6-41d6-83c3-54cd0015a71e.md) · *alphaville*
 - [Manchester United fires manager Erik ten Hag](613bdca7-7ef6-4767-ba56-e4557c228fc5.md) · *ft*
 - [The risk from talking tough to Trump](7fa5987e-bdd2-434b-9731-77eda2cc9c88.md) · *ft*
+- [Bond market braced for rise in UK debt issuance to £300bn this year](432166d7-d0c4-4410-83cd-5ddc40021c4f.md) · *markets*
 - [M Butterfly opera review — skilful retelling of a remarkable real-life story](01a53620-d366-4d9a-8a56-ee94a2b9b231.md) · *ft*
+- [Military briefing: Where Israel struck Iran](7970fa8a-9bdb-4db4-8221-af3ab34525ae.md) · *ft*
+- [Chess: Caruana wins fourth US crown, targets Fischer record](614fbd5c-20d8-4800-bec1-7ae1aaa3ee67.md) · *ft*
+- [US leads efforts to keep lifeline for West Bank lenders open](44bec4c7-50e5-4333-8503-710cf5faada8.md) · *ft*
+- [Bus fare cap in England rises to £3](fdf761bf-2884-454b-8046-849e1a7ee281.md) · *ft*
 - [Republican Senate candidate’s fire fighting company could go up in smoke](2be8dcec-396e-4bc3-8f27-a7e324cc56c2.md) · *alphaville*
+- [Local government has become a chokehold for Chinese business](256054b0-87e2-4d7e-99a1-5a0da2326bf3.md) · *ft*
 - [Georgian opposition dismayed by western response to ‘stolen’ election](e84b4601-30a6-419e-889e-d936eb21fe71.md) · *ft*
 - [Philadelphia prosecutor sues Elon Musk over $1mn daily giveaway to swing-state voters](b93ef16e-908a-4245-99cd-3986bbcc6071.md) · *ft*
 - [What could stop the global green energy race? A Trump victory](0e4409b8-10f5-4dda-b4e9-b3dad2ef9c5b.md) · *ft*
 - [Hawkish shift unlikely at the BoE after UK Budget](91b735b4-431e-4cf2-af6a-3621cc133512.md) · *ft*
 - [Donald Trump campaign distances itself from controversial New York rally comments](7ff1d48c-2abb-46ab-944e-a80a342b5bb6.md) · *ft*
 - [Two BBC documentaries explore the stark binaries of Trump — TV review](78a33d41-96d8-40f1-b874-81694774d59d.md) · *ft*
+- [Has Aston Martin gone ‘rogue’ with its Vanquish V12?](5492567c-ae3e-4a46-a61e-68f35b08d5d9.md) · *ft*
 - [Invest in UK nurses or risk more strikes, union boss warns ministers](54c8a8e3-95d5-4754-873c-b2628eb00ac5.md) · *ft*
 - [Karma comes for Boeing’s shareholders](ac9da16b-b5b9-4bab-8182-293696eff810.md) · *markets* (equities, lex)
 - [Georgia’s crumbling European dream](3877823f-a4ed-43a2-a6b1-bed895e2ddae.md) · *ft-view*
 - [Chile’s leftwing government hit by rape scandal](b2d94c3e-6905-4024-83ef-d9c3895c4fb4.md) · *ft*
+- [Evan Spiegel battles to revive Snap’s fortunes](49b718f1-75c9-452e-b073-66f04fbbae9d.md) · *technology*
+- [Microsoft accuses Google of ‘shadow campaigns’ to undermine its business](520bf847-7346-442a-8f70-5c4680ae2886.md) · *technology*
 - [FirstFT: Twin scandals hit PwC’s Asia profits](5cf0a11d-8d47-4d25-954c-b68a7e9e9983.md) · *ft*
 - [Israeli parliament passes law banning UN Palestinian refugee agency](c3257444-665e-42bc-adff-1f1c4fa6f9cd.md) · *ft*
+- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](00e8c7ca-fec1-4131-80c5-b5b82ef06e38.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](053357ef-c58d-4076-b25f-ab134f4fc2e6.md) · *ft*
+- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](0b9abdf6-c19d-405d-8de9-663ca51321a4.md) · *ft*
+- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](1e6d7c6c-5190-426d-ac2a-4cf96216d41e.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](20acb77c-403d-4b98-bde5-204fe5cb7ec1.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](24f8e2f3-ef94-4f7b-ba95-7cffc08bf5ce.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](25a9ed99-f783-4844-833a-1cb448aaa57b.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](26a35ebb-415a-4b31-ba79-16678b3c836a.md) · *ft*
+- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](294a36b3-f864-4bcd-9a91-7cab5883c550.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](2a296b1a-e318-4623-9158-e9d622af205a.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](33101754-3a49-4413-8667-99515455b937.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](41842308-28a2-4958-b578-5552297821cb.md) · *ft*
@@ -89,15 +119,19 @@
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](9ac24190-a01f-4c21-a8d3-35861ae2e675.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](a2afcb20-ee62-443c-b456-f60bfa8a6dc7.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](a8c81a10-2698-4fc1-a755-2a2a2f98e75d.md) · *ft*
+- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](b2f55662-e5ca-4d79-bf76-7c39157dfd45.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](c70bfa25-64a4-43d3-a979-fead262de59d.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](ce5b5120-89a3-436a-a654-18615d1fbf97.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](d1ffdeb5-e693-4f89-a055-39dad4a5698d.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](d3fa1169-b83f-4594-91a6-23a6a16ac979.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](dc1eb259-0428-4765-9ca2-26b8919ed0b0.md) · *ft*
+- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](df5b467b-2905-4e81-b8a3-2ab8438702f0.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](e074ae1c-0d72-4823-b6d0-76e424dc8922.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](e24bc83a-fe48-455c-9f45-2d6032e467ee.md) · *ft*
+- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](e5983639-39cf-46d3-a1b1-2f7cf874626b.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](e9e6afad-43a0-4c2e-b37d-2702e5acfe15.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](efd8c9f5-1597-4887-b1c9-9a1c924fbf9d.md) · *ft*
+- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](f1cb1beb-c9d6-4443-9d39-f7b3cf93e41d.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](f4edf8d3-7784-4b96-84ae-95b15cd6eba7.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](f9e3c8f2-e223-480d-9444-3026a09760b9.md) · *ft*
 - [NHS funding in Budget will help ‘turn ship around’, says Wes Streeting](c0dd420c-6bec-475a-8fbb-261f1033c461.md) · *ft*

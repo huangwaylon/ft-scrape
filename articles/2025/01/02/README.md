@@ -1,14 +1,68 @@
 # 2025-01-02
 
-10 articles · [January 2025](../README.md)
+64 articles · [January 2025](../README.md)
 
+- [Letter: What Musk is up to is more than election interference](5182e028-14ad-412a-babd-7e151b0e66fe.md) · *ft*
+- [Letter: Collapse of London flat building ‘virtually assured’](3046be38-110e-4edb-8e79-5600ab8cdf05.md) · *ft*
+- [Letter: Case for the prosecution. What about the defence?](e04082e0-a02d-4f3a-83df-b942e82f4718.md) · *ft*
+- [Letter: Could Trump’s weak dollar policy get the Truss treatment?](610d24b2-4bf9-4ec0-9d5d-98220907a50e.md) · *ft*
+- [Transcript: Business Book of the Year — Author Parmy Olson on the rise and risks of AI](09c435e6-3258-4374-b814-f29949542969.md) · *ft*
 - [South Korean investors pile into US equities as domestic stock market languishes](60d71690-ab99-4ba0-9735-389c71b852b4.md) · *equities*
 - [Activist investors give Japan a wake-up call](393aeba4-4f46-4aa1-8c29-28bbca2e500f.md) · *martin-wolf*
 - [Insurers will not find it easy to share the road with self-driving cars](53aa25aa-ca33-4a67-b315-8802376639ef.md) · *lex*
+- [Boulez vs Shostakovich — discord and harmony at the heart of 20th-century music](075c4362-a6b5-42f3-94ee-0a6b73261591.md) · *ft*
+- [The Erdoğan whisperer behind Turkey’s economic pivot](77df29df-0a3a-4bdd-8837-116f1235cff0.md) · *ft*
+- [The Lady of the Mine — excavating the Soviet past](adba9725-f9cc-4aef-a1a2-f30ee2875a7f.md) · *ft*
+- [The booming business of special needs education in England](fb3dabfc-2ee1-4a76-8082-37fe7d80620c.md) · *ft*
+- [Transcript: Activist investors give Japan a wake-up call](cffd0b4f-577d-4dc7-a021-1ea556f7bf2d.md) · *martin-wolf*
+- [How to invest in a much-changed China](85e009e0-bc2e-42a2-958b-b029b17606ac.md) · *ft*
+- [Why it’s hard to be a friend of America](ddd79f43-b56d-45e0-8282-38b8f0f9feb9.md) · *ft*
+- [Is ‘fridgescaping’ the answer to the post-holiday blues?](daf0cd51-e352-4658-b043-5426b5c9f427.md) · *ft*
+- [Social pressure holds back sales of alcohol-free drinks, research finds](3a3ae0d2-e7d9-49a0-a405-80f0b8586487.md) · *ft*
+- [Donald Trump’s ‘Maganomics’ will damage growth, economists tell FT polls](d6f58952-a0ad-4db2-ac70-2b8f075c7ada.md) · *ft*
+- [Fall in UK university core science courses stokes fears for industrial strategy](563f9820-d9a6-4e97-99e6-9e6c97919ca3.md) · *ft*
+- [Pensions: the industry where women are in charge](347edc71-2f13-43ef-a4f9-6cd8bd69542e.md) · *markets*
+- [Industrial policy must be practical not performative](aac3c1e5-e2fb-4341-89ce-6c4433f8e800.md) · *ft*
+- [Ten things to tick off your financial to-do list](0bc745d5-2fa6-4bf0-89aa-aed216c751aa.md) · *markets*
+- [We don't really know how many homes we're building](59c15d77-29b1-44f0-9eb5-5c09f9955935.md) · *ft*
+- [Gold set to rally further this year, say Wall Street banks](9fa96c1d-03f2-4d25-9644-b29ae19407aa.md) · *markets*
+- [Five big finance questions for 2025](fdc4c8c8-bbb1-4307-810b-0fc244c6e886.md) · *ft*
+- [Ethiopia opens first stock market since Emperor Haile Selassie](e18d17d9-7143-4651-b078-01d036a77f36.md) · *ft*
+- [German solar sector in distress as glut of panels heaps pressure on industry](83b927f7-db90-49de-8f2c-d0fd88631573.md) · *ft*
+- [‘Do 50 press-ups and a daily meditation’ – the 10 wisdoms of Yohji Yamamoto](7d3fdb75-f7e0-45fa-b2d9-12c4643739cf.md) · *ft*
+- [FirstFT: Trump’s protectionist policies will hurt global growth, economists warn](cbdcf6f1-16d5-4ce9-aa94-5d3098cc19b8.md) · *ft*
 - [FTAV’s further reading](032a2ada-38e5-4428-9460-ea22d0a3ea2f.md) · *alphaville*
 - [The source of 2024’s returns](3284dd3c-9c2c-499b-9f2c-c074e1ce9775.md) · *unhedged*
+- [UK house prices rise more than expected in December](1afc58f3-daf8-48e7-9b4c-ecc582e6be1e.md) · *ft*
 - [Hedge funds Citadel and Millennium gain 15% in 2024](d2366f93-cd10-4306-9b03-c6dfc2d12518.md) · *equities*
+- [Jerry Springer: Fights, Camera, Action TV review — a grimly intriguing Netflix documentary](401f839e-443d-486b-80f5-2a6381e5953a.md) · *ft*
+- [Can Labour sell a softer prisons policy?](330de713-1c5e-43df-b723-4f04721e43e4.md) · *ft*
+- [Now this is a really nice rice pudding](a60cd3ef-0285-4b30-b54d-5b8fe2423df4.md) · *ft*
 - [March of the humanoids still has some way to go](1e7f43c4-3e75-4aad-b262-7f0021968f72.md) · *lex*
+- [Recipe: a no-stir mushroom risotto](4e6ed19b-2964-4e50-8a23-825fd312fbe8.md) · *ft*
+- [Retrofitting historic English homes is more difficult than it looks](1b5149b8-a257-4e8d-a77a-707d990706f3.md) · *ft*
+- [Tories seek national probe into child rape gangs as Musk spat with Starmer escalates](948682f5-dc90-4b80-ae54-7ee765aa46dd.md) · *ft*
+- [How to help UK farming waste less food](f74c9ae4-9386-44b2-ab22-aca61f93b3cf.md) · *ft*
+- [Ask a Stylist: how to shop mindfully](d60919d6-e04f-46be-b9c2-42ad7254c55f.md) · *ft*
+- [China’s electric-vehicle leader BYD posts record sales in 2024](b9797e5a-1346-4779-9125-686932c9d8ec.md) · *ft*
+- [UK tech secretary backs away from social media ban for under-16s](22fdf5f1-a259-47df-8b47-3bc20c87ca48.md) · *technology*
+- [Farage and why Badenoch does not have time to ‘watch this space’](10860a6a-9be8-4960-b6fe-28366573aac5.md) · *ft*
+- [Can France become a global AI powerhouse?](11cb5217-9c2a-4128-b257-7cb6a63b2ba1.md) · *technology*
 - [The coming American labour market shock](58160aaf-7890-4c03-bfd2-7396756bfbba.md) · *alphaville*
+- [Glastonbury Festival almost doubles profits](1435048d-0564-4da9-ad69-f818cfb8c148.md) · *ft*
+- [Undersea sabotage response is a dangerous business](b59dc7dd-5d02-491b-9c3d-86c0ca553146.md) · *technology*
+- [Friedrich Merz pushes for EU free trade deal with Donald Trump’s US](ae2f3d15-45b5-4bc0-acd5-75e8227e6c71.md) · *ft*
 - [Carvana has roared away leaving Hertz eating dust](b302eed9-55a4-481b-9c8f-895493e71d5e.md) · *lex*
+- [Tesla’s annual deliveries drop for first time since 2011](f13d799c-a4dc-4619-b876-6ec68b502fec.md) · *ft*
+- [Brompton profits almost wiped out after lower UK and Europe sales](e1e1c380-0659-4a70-9bb5-835fbf2f0cfb.md) · *ft*
 - [Europe needs to tackle its red tape problem](90a4f5f2-af31-46cd-a3f5-0ce42f71dfa7.md) · *ft-view*
+- [WNU, the fashionista’s favourite shirtmaker, now makes blazers, too](5b283623-3cde-490f-b1ec-fd1df8a5a783.md) · *ft*
+- [The tricky year ahead for Labour](5e9a1d4f-4f7b-42f5-a94d-b017ce8f0a68.md) · *ft*
+- [Elon Musk is standing in the way as Jeff Bezos reaches for orbit](70286a82-b46a-4164-9d3a-9fba98501240.md) · *technology*
+- [FirstFT quiz: the week in news](3d79f6f7-1956-47d0-bb52-388aa295acac.md) · *markets*
+- [Reinsurance costs fall as sector deploys record capital](279e0473-5b23-46d7-96f9-1a43aade23e6.md) · *ft*
+- [Former crypto chief Do Kwon brought to New York to face fraud charges](1c2f6295-918a-4d6a-af54-e67525611c56.md) · *markets*
+- [Donald Trump uses New Orleans attack to push security and border agenda](a305dbb2-f922-45eb-8d66-1c9add85af7a.md) · *ft*
+- [Transcript: The listeners have questions](393b703d-9836-4b61-8bfa-2c256dff2727.md) · *ft*
+- [UK heading for tax rises despite return to growth, economists say](aea6ad50-4fa8-48dd-ae1b-200a88d3581d.md) · *ft*
+- [The listeners have questions](8aee1f35-7c0b-43e0-8a03-5d77a5895cee.md) · *markets*

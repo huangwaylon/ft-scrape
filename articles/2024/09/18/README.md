@@ -1,6 +1,6 @@
 # 2024-09-18
 
-134 articles · [September 2024](../README.md)
+148 articles · [September 2024](../README.md)
 
 - [Letter: Where good data is the investor’s best defence](84b31076-fc7d-41b0-9f7f-ab21437cd7a2.md) · *ft*
 - [Letter: Forget industry experience — cyber skills are the key](200d9565-1a0d-48f2-ab7b-3f11e600be0a.md) · *ft*
@@ -25,7 +25,9 @@
 - [Charlie Mullins is back on Pimlico Plumbers’ home turf](a7dcedc7-e43e-4a49-a744-56fa05c4e813.md) · *ft*
 - [Meta faces hefty EU antitrust fine over classified ads practices](6e126355-eef3-46a8-875c-2480861ba38a.md) · *technology*
 - [‘Time to do away with the idiot’: Russian opposition split over hammer attack](b89413a2-42a7-4695-8da7-6859ab23411b.md) · *ft*
+- [The FT foreign correspondents’ guide to business dining around the world](9c4ce941-4dc7-4081-8f3d-db5a74429f10.md) · *ft*
 - [Thoroughly modern Mayfair](82ae9a48-3a84-433f-97ac-056bc8f09426.md) · *ft*
+- [The $8.5bn legal battle shaking the US fashion industry](890a6c9c-1b09-4554-ade5-653037f3558d.md) · *ft*
 - [Ralph Steadman interview: ‘The harshness of my work is the softness in me’](476a3b38-3ffa-4c11-9934-cdaea33b5f7f.md) · *ft*
 - [Virtus and BondBloxx join SSGA in private credit ETF queue](a77e50f0-ac8c-47b6-8f65-9ea7b4e3256e.md) · *markets*
 - [Rachel Reeves orders crackdown on government use of consultants](edc7264c-6c33-4ea8-b476-f2fab7aba03e.md) · *ft*
@@ -33,8 +35,10 @@
 - [Russians and Ukrainians help train same side in Sudan’s war](e581fc02-ef80-4a00-bdf1-1be4b5e0a916.md) · *ft*
 - [The fury of the frequent flyer](246e828d-10c8-44c8-9b63-013e4cd0fab2.md) · *ft*
 - [English village becomes flashpoint for Labour’s data centres push](46ad623d-1f6c-4bf3-a8ba-d4c1555413b9.md) · *technology*
+- [Why Europe will not catch up with the US](298008a0-b75d-4062-9cb1-86b12ac30fbd.md) · *ft*
 - [Britain asked to investigate assets linked to ousted Bangladeshi regime](26fa8c8c-c9b5-4803-89d8-107e5c88738a.md) · *ft*
 - [‘No Man’s Sky’ and ‘Cyberpunk 2077’ show there is life after death for video-game flops](99e44ae1-f580-4a18-8e47-4a743c18e47c.md) · *technology*
+- [Transcript: Solar energy’s moment in the sun](fc09a0aa-d39e-4d21-a9c4-3fd446ac88d6.md) · *ft*
 - [Transcript: How a 7-Eleven takeover could reshape corporate Japan](2791c283-361c-4955-b454-8e1f5276736a.md) · *ft*
 - [How to make sense of Brussels’ new tangled commission web](8eaefb69-b11e-4fff-92b5-67501473f106.md) · *ft*
 - [FTAV’s further reading](7c8abd7d-9ad8-4fde-89db-7989550fd201.md) · *alphaville*
@@ -53,6 +57,7 @@
 - [Bank merger crackdown risks missing bigger financial picture](72027699-e95d-47d1-b12b-635771d2f943.md) · *lex*
 - [Private equity suitors line up for Bausch + Lomb eyecare auction](ac60897d-b6cd-4cf2-b6de-5a3cc1bd2f51.md) · *markets*
 - [Solar-panel maker Meyer Burger to cut fifth of its workforce](6e0bbd56-812d-46a5-a56b-a234a3bc44ff.md) · *ft*
+- [Anne Teresa De Keersmaeker debuts Four Seasons dance after allegations of ‘dictatorial leadership’](891f3626-c6dc-4be7-8a81-d4908edfa8b4.md) · *ft*
 - [Westminster’s big two and the new race for political space](0d7de808-c20e-4d1b-bbb9-66c7e15345df.md) · *ft*
 - [Maximilian Davis wants Ferragamo to feel ‘relatable’](84790ac1-6d2b-4887-a2df-1a743f33c3a3.md) · *ft*
 - [Kingmaker — setting the record straight on the Pamela Harriman story](2d3ff789-3d8a-4035-b570-52e4558fa15b.md) · *ft*
@@ -76,6 +81,7 @@
 - [From Taipei to Budapest: the mysterious trail of exploding pagers](72edfec6-a691-4969-a8e8-45781a227c71.md) · *ft*
 - [Estée Lauder is in need of a makeover](d3dcaf75-430b-43ea-8cb6-9e91f18e27d2.md) · *lex*
 - [Jamie xx: In Waves album review — big-room club tracks let down by bland beats](14bb9ad4-7aed-4652-9d7e-3b43c6d3988c.md) · *ft*
+- [EU weighs expanding sanctions on exports to Russia](4f3d6a54-2f5a-4636-904b-33ed22d7ba63.md) · *ft*
 - [EU slashes €200mn of budget payments to Hungary](f88dd8c6-6c3e-442b-b1cf-0f392c245c90.md) · *ft*
 - [UK regulator pushes banks to give savers better value even as rates fall](71a758b2-42f2-4b0e-aa0f-a87d2f4293dd.md) · *ft*
 - [Grant Thornton US among shortlist of bidders for UK franchise](abb9be85-7318-460d-a699-07c0a1987ca2.md) · *markets*
@@ -90,9 +96,11 @@
 - [A Very Royal Scandal TV review — Prince Andrew’s excruciating interview revisited once more](b561e2aa-9a85-4eff-92de-28d5caeaf282.md) · *ft*
 - [Asda’s woes deepen after co-owner of UK’s third-largest supermarket steps back](2ad24ed0-b7bd-4149-aa3b-5535e12c0fec.md) · *ft*
 - [Federal Reserve cuts rates by half a point and signals era of easing has begun](bff9e6d8-8906-4b3d-9ff3-72b091b6cd9e.md) · *ft*
+- [UK reviews plans for ‘not for EU’ meat and dairy labelling](040eacd9-e331-4be5-b112-8965e1165259.md) · *ft*
 - [Fed commences easing with a half-point rate cut](444ebe90-d05d-43fa-9340-abfb2c817a18.md) · *ft*
 - [Rolls-Royce wins pioneering deal to build mini nuclear plants in Czech Republic](aee922e1-a29c-4150-ba6d-efba7a3d7bd5.md) · *ft*
 - [UK employers to retain right to place new hires on 6-month probation](c399f7e9-7a31-4a3d-b964-8baf7fab596e.md) · *ft*
+- [Teamsters union declines to endorse Harris or Trump for president](d198b47b-f785-49a2-abd2-bab1ebd3fba9.md) · *ft*
 - [FirstFT: Fed easing cycle begins as focus moves to protecting jobs](8e17f9c4-77cf-4ebd-b484-3d2cc9158e88.md) · *ft*
 - [Federal Reserve’s big rate cut leaves little changed in stock and bond markets](3547485e-f94f-4c2a-a9c9-8085fd8e6924.md) · *equities*
 - [Donald Trump says Fed’s half-point rate cut shows US economy is ‘very bad’](da9347a5-b4db-4987-94c9-2aeb20624726.md) · *ft*
@@ -105,16 +113,20 @@
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](2cca7045-fd24-4d65-8d71-876b4a1222c0.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](33f21081-20b2-4ff1-9877-70614ce618ce.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](352f6339-269a-4894-b1ad-d3df40d5c8d7.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](440d46c2-e104-40f3-9e6b-159e3c753769.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](445430d3-ddcb-4579-95ca-a0c67421845e.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](4ab8cace-7963-4953-ad38-86d3d3f7fffb.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](4d251be7-7cb3-4660-9b1f-6de1184fee51.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](50103a89-c46a-4f15-bf79-e610d95afb03.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](51cff8b9-a9de-4d29-9d67-0392897100af.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](5998e94d-31c6-45cb-8a39-147576d9cc53.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](61acd6ed-5197-4c5c-b11a-00da5367f41c.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](6d311f65-87df-4f3c-b68f-805a345223eb.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](74dbef3a-174e-45c4-a278-9558d0f94f7d.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](83218844-6c05-4174-a858-a41cbaa8266f.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](843f28f4-366b-4cb6-afbe-65794a3e55e8.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](8629d038-89fc-4131-9eb9-063b36043db2.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](8a9cca3c-e8f0-4fc0-bca0-729f2437ab27.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](90ae1a71-6fba-4632-a854-6ad2086f5666.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](99a5fe53-3181-4628-bea7-ff4ddc72ec41.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](9bb426a9-a416-40a1-82af-ff0c287cfdff.md) · *ft*
@@ -127,7 +139,9 @@
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](c1308390-2243-4e74-b224-a66735d45323.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](c3a75f61-63b1-4504-8079-11665faaa33e.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](d3e9ed36-6ed2-46ea-899a-e9c84d985b1f.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](d94c1e06-caa3-44d1-86e7-164a22dc9bc9.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](dbe34c10-fcba-4dd6-8520-c67bdd34192c.md) · *ft*
+- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](de650e9e-fea8-4a2f-83e7-326a9908fb80.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](dfcfd8ac-fdd4-4b16-95c2-688a7a816a69.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](e7fac22b-d14a-478f-8f9d-fdfea0d4a04e.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](eea3098d-7c0b-4729-93ad-0c02a4434116.md) · *ft*

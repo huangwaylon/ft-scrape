@@ -1,16 +1,139 @@
 # 2024-12-09
 
-12 articles · [December 2024](../README.md)
+135 articles · [December 2024](../README.md)
 
+- [FT Crossword: Number 17,915](e4c2fb59-1ab2-4f3c-86a2-bcfe84582464.md) · *ft*
+- [Geography class: What is next for Syria after Assad’s fall?](1d85b114-1be2-4671-9ba7-338b91bc00b6.md) · *ft*
+- [Correction: congestion zone fatalities](fac64ec4-d453-4da0-8ed9-ea732a8bdcbe.md) · *ft*
+- [Letter: McMahon’s credibility got in the way of IMF job](b83fcdd5-86a6-4a78-ae5d-c0d6f8241ef9.md) · *ft*
+- [Scandal of attempted murder shakes Nomura’s doorstep sales army](6a35acfa-1626-4047-8b65-f25e2d67cb0a.md) · *ft*
+- [High sea surface temperatures fuel record warm year](54401156-2a87-4397-b9d1-8341cb895855.md) · *ft*
+- [Dana Strong on running Sky after the Murdoch era: ‘I dialled up collaboration’](ecc52e74-cf82-49ac-8aa0-93a6054622e3.md) · *ft*
+- [South Korea bans president from travelling as crisis mounts](1d9231ac-af65-4a5e-a3d8-e65580103835.md) · *ft*
+- [The oldest cuisine in the world](00b64cfd-318c-42e1-b345-0860229187b5.md) · *ft*
+- [Global green subsidy race draws investor attention](852a8031-ed91-49fe-9372-73a57edbd033.md) · *ft*
 - [Active ETFs gain ground on more passive benchmark trackers](2420dd85-015c-4420-b207-342442fba157.md) · *equities*
 - [Rise of tech giants skews active fund portfolios](5d09d6e4-e9a5-46ba-99dc-511a9f4ea00e.md) · *equities*
+- [UK boards’ push to increase diversity has slowed, says headhunter](36e027f9-499a-4aed-9f40-7d95b9f49a5a.md) · *ft*
+- [Operation Gaza: ‘I’m trying to save lives in a war zone’](4941c076-7f6c-4a6a-89e2-baef3480a1c7.md) · *ft*
+- [Asset managers make existential dash into private assets](e10ed4be-facb-4bdd-bd4a-d022d40de1d1.md) · *markets*
+- [Rheinmetall joins forces with US software specialist on combat drone development](e974a211-39e9-4755-86f8-51c6de0d58c3.md) · *technology*
 - [The benefits and limits of privatisation](ec1c26ff-b6fc-4dc0-b0ac-7d26d6179788.md) · *martin-wolf*
+- [Advertising revenues set to hit $1tn in market dominated by technology companies](e9d9befb-d5fd-438e-89d3-47f894c56736.md) · *technology*
+- [Investment sector seeks to put a value on biodiversity](4db45de5-1458-4f89-a124-7f722c177158.md) · *markets*
+- [ESG investors retain a glimmer of hope even after Trump’s victory](a7dd525b-0422-4757-aa56-c6deaa818102.md) · *markets*
+- [Operation Seal Bay is an intriguing new true-crime series — podcast review](32270450-e054-4016-bba1-7fc27fd09cc8.md) · *ft*
+- [Ballet Shoes review — a vivid stage version of Noel Streatfeild’s tale of self-discovery](d402bb0e-6a0d-4d5d-93c7-f1eae28e0257.md) · *ft*
+- [EU tech chief strikes conciliatory tone with Elon Musk](417e9762-c6dc-4523-a061-1b02004d219d.md) · *technology*
+- [Will humanity get lost in translation?](3dffda06-6fc9-4b7e-8f1c-ffdca20917af.md) · *ft*
+- [Transcript: Syrian rebels topple Assad regime](e637f70e-1227-44d4-b759-db22a09f02b8.md) · *ft*
+- [US companies lawyer up in preparation for Donald Trump’s trade wars](de8fd441-20a7-4e3a-a650-70ca1868653a.md) · *ft*
+- [Turkey: will Erdoğan emerge as the big winner of the Syria crisis?](74251ede-5441-4950-abc5-551944f767e0.md) · *ft*
+- [Europeans need to learn some lessons about power — and fast](5984afb1-6f9c-47ad-a398-5821d4648c33.md) · *ft*
+- [New rules sharpen investment focus on modern slavery](fcc1157e-678d-4de4-b100-b194837c5c42.md) · *markets*
+- [My top 10: FT art critic Jackie Wullschläger’s favourite church paintings in Venice](897830c3-cf4e-4e28-8d80-180c1b26f7ee.md) · *ft*
 - [China loosens monetary policy stance for first time in 14 years](7a9c963c-b1af-4c92-860e-f57dc546cf1f.md) · *equities*
+- [Transcript: The oldest cuisine in the world](dc28dd5e-1b7a-4113-a11a-32f55032d35e.md) · *ft*
+- [Europe scrambles to adjust to the fall of Assad’s brutal regime in Syria](207c6cfd-ee54-4c76-9cf1-70bdebd180e7.md) · *ft*
+- [Amundi, Allianz and the vagaries of M&A](6d5ae4e2-2b96-4d71-921b-6196cd50e129.md) · *markets*
 - [When good stocks turn bad](c1c8f731-4699-4900-874b-fb2698a436e3.md) · *unhedged*
 - [FTAV’s further reading](ef3e62a6-3369-49e7-b9be-8d2abdc395b4.md) · *alphaville*
+- [ECB set to continue easing with quarter-point cut this week](c39c6dac-97be-4846-9f50-bae2b66c796b.md) · *ft*
+- [China starts military movements after Taiwan leader’s first foreign trip](0e0a7e9e-8bbf-49e0-aea9-8f7dac958792.md) · *ft*
+- [Israel draws furious reaction from Egypt after taking more Syrian territory](5690c07a-9841-4339-b6ca-b3e98b241f1c.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](0c3841b7-3034-4e94-a321-a40bcf6b8766.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](14166abe-2d5b-44ca-add4-8829cabab49c.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](31ab8f54-a0b6-4444-afac-084ba0d52324.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](336dc1bc-e93d-4959-b429-e7761cef677c.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](6bd2fb3d-6404-4887-b070-de41c4a61745.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](80ab3124-fc06-4285-aed9-3e286f27bbed.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](86f9d8a7-a5d2-49b3-8f08-ba1154fa70f8.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](b9d6ae7c-349c-4ea2-a5f8-5e3a00f7e890.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](c1f5bdcd-59b9-4f70-93ee-0b22e5f2c490.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](c3347b5d-bb35-4842-b914-078bf95c45f1.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](d4523dfe-88cb-4ba9-b6fd-68fd582eb0d8.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](d99054c1-f731-4b63-bbb5-5712038a7208.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](d9c57335-a8f2-4819-8927-9bc25110e71e.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](de597881-e2b0-42c9-a84a-8aed2a15f6ff.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](e29bbc30-61f4-43bb-a91c-85947d718456.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](e4d05f09-9552-44ac-83f6-82a08cff799f.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](ee515668-fbc9-4db7-8144-e09910426c74.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](f3d778ee-527e-429b-913d-b626f1140bca.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](f4d152ec-a6d8-45ee-b7fa-c7c8e09c7148.md) · *ft*
+- [Syria crisis as it happened - Rebels seek to restore order in Damascus; Large blasts heard in capital](fcebe84c-51d7-49af-bebe-dc58d5cc94ee.md) · *ft*
 - [Even slower for even longer](0ae75183-a85f-471c-bdcd-27a6f09976f6.md) · *alphaville*
+- [The west should not succumb to cynical regret over Syria](4e6f6a6d-9e2d-43c2-87db-277f67796664.md) · *ft*
+- [The ‘Anti-Elon Tesla Club’: Musk’s politics gives some owners second thoughts](abdbde99-8981-4323-8ed9-8063d943ce0e.md) · *ft*
+- [El Salvador to scale back bitcoin dreams to seal $1.3bn IMF deal](847cdb57-2d56-4259-ab8e-f95032efa259.md) · *markets*
+- [A closer look at the World Bank’s new $100bn mobilisation target](69b2e5f0-1ecd-4261-8246-84134828e592.md) · *ft*
+- [Elon Musk vs Delaware: why the Tesla CEO might win his pay battle](895a6f16-d74a-4e2c-bec7-71ea8aa53478.md) · *technology*
 - [Tackling the harms of ultra-processed foods](cf42fe94-d3be-46f5-b45e-1eed8b45dba9.md) · *ft-view*
+- [China launches antitrust probe into Nvidia](1b1ed4b3-4ecf-47a1-8a25-fee8391b88b6.md) · *markets* (technology)
+- [German union boss urges Berlin to scrap borrowing cap to safeguard economy](2e34fd28-f806-466c-84eb-19d5effa1d41.md) · *ft*
+- [The endangered Mercosaurus roars back to life](5b8cf042-922a-4583-ac49-103dcdda9666.md) · *ft*
+- [India replaces ‘hawkish’ central banker Shaktikanta Das](c9ef8ea6-4272-41a6-9820-043efc76ff61.md) · *ft*
+- [Reeves calls on EU to give greater access for City of London](1d1792fd-c6a0-48a6-8ec0-d49d6d1b27d2.md) · *ft*
+- [Memories of Distant Mountains by Orhan Pamuk — illustrated fragments from the writer’s life](6d71d6de-ae94-4097-a010-e7e974dd05b0.md) · *ft*
+- [UK should temporarily take over Thames Water, says ex-government adviser](12331776-695c-4e66-9730-4340b3edee5c.md) · *ft*
+- [What will come of the European project in a Trump presidency?](ada40fc6-94b2-4f02-842e-44677575e74f.md) · *ft*
+- [England house prices ‘affordable’ only for richest 10% in 2022-23](535619e8-cb1d-4a2a-9905-9f06b76729bd.md) · *ft*
+- [Activist investors call on Macy’s to hive off real estate properties](73ad326f-0fb4-4d22-9e9a-4e30d618f728.md) · *ft*
+- [Indiana Jones and the Great Circle game review — his best and most daring adventure in decades](6e04bb6f-3cb4-43e9-837d-4f0f0be3f2f8.md) · *ft*
+- [Several EU nations and the UK pause asylum claims from Syrians](be688398-46f7-488b-b389-06f3e18d72c8.md) · *ft*
 - [UK pensions are £283bn worse off than we thought. Time to panic?](b900d3a8-d76f-49ed-b3f7-bb8d092eed48.md) · *alphaville*
+- [American homes get ready for a Christmas light bonanza](b9ee257d-d83d-4684-9565-f3194a684066.md) · *ft*
+- [Vanguard to accelerate wealth management drive in restructuring](c22734c9-85ea-47c7-bc34-2be6457e9e7f.md) · *markets*
+- [Vivendi shareholders approve plan for 4-way split of French media group](736d25fd-22f3-4c95-89d3-e9cafac87b4b.md) · *ft*
+- [Scientific breakthrough gives new hope to building quantum computers](f1d26918-67c5-4b11-b47b-4904606a002f.md) · *technology*
+- [Two dead after huge explosion at Eni fuel depot near Florence](f2bd9139-f054-4ec4-9bb7-213c57137cd5.md) · *ft*
 - [UniCredit will need to pay up for Italy’s BPM](3c0f6205-17fc-42eb-ba26-98ef720c97c5.md) · *lex*
+- [Good ideas know no borders](6fa5d753-2fb1-4c29-a370-44a618005b68.md) · *ft*
+- [Signs of UK insider trading fell to five-year low in 2023, FCA says](be7faf33-6747-48e3-9949-a42f5ea8e0c2.md) · *markets*
+- [How to deliver food in a crisis zone](000b26dd-39f0-4916-9400-9e9402ce9754.md) · *ft*
 - [BP has only scratched the surface in solving its identity crisis](4363b6f4-79c6-42b4-92d7-44e7844b9a32.md) · *lex*
+- [Pimco cuts exposure to long-dated US debt as deficits swell](a70a21f0-c3ec-4f6e-8fd7-d91234feeefd.md) · *markets*
+- [Omnicom aims for a Mad Men comeback with $13bn Interpublic deal](3c709fe3-f9d2-4642-99c5-fa71cbbc1c6e.md) · *technology*
+- [Luigi Mangione charged with murder of US health insurance executive](4682c65f-fbf9-4be4-817d-3c01d4e524a7.md) · *ft*
+- [Bank of England warns that hedge funds bring ‘vulnerabilities’ to gilt market](32a59442-54d0-485f-a0e1-3d341cbeda41.md) · *markets*
 - [Omnicom dusts off an old strategy to face adland’s new problem](e78e128b-6831-4586-842b-6f719b1d9a18.md) · *lex*
+- [Sky withdraws lawsuit against Warner Bros Discovery after Max streaming deal](3bb4b399-10c6-4a66-b71d-b66d3bb545c5.md) · *ft*
+- [Syrian rebels seek to consolidate control](1273c8a3-3044-4595-b5c6-6a15c6eeee34.md) · *ft*
+- [Swiss prosecutors demand 4-year jail sentence for former Trafigura COO](c55f20c4-bf6c-4e53-9333-f5cf5edbd49a.md) · *markets*
+- [‘Merger Monday’ spree signals revival of deals since Trump victory](01eb5105-bf2b-48dc-9aa5-00d470dcf908.md) · *markets*
+- [Bulgarian who spied for Russia in UK discussed sale of drones to Chinese contact, court told](86b29321-8c08-4b76-8b8f-2a0a4a3261cc.md) · *technology*
+- [Chelsea FC’s Todd Boehly enters Telegraph newspaper auction](e9579e3c-7aeb-46cd-946b-384ca8271f7e.md) · *ft*
+- [Labour minister echoes Cummings with call to shake up civil service](d8e8bcf4-8d71-4445-907e-96c99fcb54b4.md) · *ft*
+- [Parmy Olson wins FT and Schroders Business Book of the Year](66753879-fcb9-4baf-a1d7-7790439255f2.md) · *technology*
+- [Rupert Murdoch loses attempt to overhaul family trust in bitter legal dispute](ac8a956c-3a4f-42a9-85cc-718256d19208.md) · *ft*
+- [Benjamin Netanyahu arrives in court to testify in corruption trial](387b3e82-fec3-4e65-bbe9-65e613556e33.md) · *ft*
+- [FirstFT: Man charged with murder of healthcare executive](f197a93d-3c62-42e5-86d5-2997a97869ce.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](0007581a-4c17-41af-afb7-7ff984bdc1a8.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](11ca1d7a-4a0f-4eec-92f7-a5ac396fecbd.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](12aa2d3c-3cd7-4ff3-9ed4-e5b772f371ce.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](153f1cc1-510c-4fe6-bd2f-4b1d397ce46c.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](20bb65cb-1294-4289-bbba-a9d4ffe5a281.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](2f8affe6-013f-41cc-b28d-98393890639b.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](2fd33638-7cd1-4656-92eb-df645e62dbef.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](331fcbf5-e9e5-46d6-9e6e-d163225e22dc.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](43d7ecc2-a519-4845-97fb-96c2cff1153b.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](4ae2949a-c8f2-4ec0-b28d-65c022f3bc9a.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](540aac9b-a4d7-4c3f-b26f-41259b0c0644.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](5aeceb90-f552-4e2f-8101-28cd1fd134cd.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](67b3d99b-2f50-4794-ba37-580b10eb465d.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](69d52bf7-cc0d-4b66-92fa-5cb757b02da1.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](6b256857-aadf-4bd1-833f-fde853213a15.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](6e5684b5-9413-41c0-a2aa-5a90afc2cd63.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](7ae79abb-28c7-4263-af38-f699b26e470f.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](8015f014-5f6b-4d99-8834-6f4761af7092.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](89e4440f-84a6-4d09-9f22-3a9b91a7970c.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](9a43c240-2270-4d9a-b0f3-3686ab96e427.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](9ca04375-2eb4-4044-be95-310a2f406e3a.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](a23a7234-77da-4164-b44a-c2d964859cc1.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](b07b696a-cf41-4ed1-b959-6c60729ac7e3.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](b1b31e03-f8ca-415d-9af8-a6ea881fe771.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](c31acad1-1ec1-4fe1-bb1a-b4c5871edb8a.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](d1fdf229-3705-45c2-bbd9-2c90a0cd70e3.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](dc858cf0-7eb2-46a5-9f9c-6162d2058430.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](f114540f-e207-490b-a569-7d71658b6145.md) · *ft*
+- [News updates from December 10: HTS appoints Idlib leader as Syria’s interim prime minister; China’s CATL expands in Europe with €4.1bn Stellantis partnership](f2754e52-7383-4313-aee3-897d27e868fe.md) · *ft*
+- [Correction: art­icle on salary set­ting](b0691971-09ca-4458-a0db-c05f18708c89.md) · *ft*

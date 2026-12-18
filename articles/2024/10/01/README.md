@@ -1,6 +1,6 @@
 # 2024-10-01
 
-135 articles · [October 2024](../README.md)
+150 articles · [October 2024](../README.md)
 
 - [Letter: EU tech regulation gives Brexit Britain an opening](0dd6e7ee-7781-4f2c-be32-607224b5b6ab.md) · *martin-wolf*
 - [Britain’s last coal-fired plant closes after 142 years](f5221dd0-96df-458b-9d7b-b8c5abc81b2c.md) · *ft*
@@ -9,14 +9,18 @@
 - [Letter: UK’s archaic methods of defence procurement need a shake-up](b352d873-4d71-4397-8c41-cc297c6f5d1e.md) · *ft*
 - [Robert Downey Jr is oddly restrained as an AI-using novelist in Broadway debut McNeal](e569a252-9749-4af3-a9dd-2dac24bf293f.md) · *ft*
 - [Me, my mother and making scents of Myanmar](9c501ffd-555d-4fdc-a90f-0fd3a7bd5342.md) · *ft*
+- [AI start-ups generate revenue at record pace](3a6f3c32-28d8-4ad2-8198-a9379418a6fe.md) · *ft*
 - [Red lines remain as Starmer and von der Leyen attempt to reset UK-EU relations](e315ac2d-8916-4097-9ac8-dd8927798fab.md) · *ft*
 - [SAP chief warns EU against over-regulating artificial intelligence](9db8fe6d-3f8a-4886-a439-c23faf459c23.md) · *technology*
+- [Royal Ballet opens season with richly fruited Alice’s Adventures in Wonderland](429e96af-4cd4-4032-a0b0-b8f06e85f546.md) · *ft*
 - [Private equity puts the L back in LBO](c9fc13f7-d69e-4e5b-89a1-fb0d33fc6858.md) · *lex*
 - [Who will be the next head of the UK civil service?](2458b73f-5d36-4fcc-96bb-d39f16fde728.md) · *ft*
+- [Opus Dei leaders accused over ‘extreme exploitation’ of women in Argentina](0e17910a-8778-4793-b601-4bcffbd86959.md) · *ft*
 - [Aircraft owners prepare for ‘mega trial’ in dispute with insurers over planes stuck in Russia](0409a74e-d2fd-43e1-8a06-548ca924e805.md) · *ft*
 - [UK regulator preparing for ‘strong action’ against tech giants](dde817fb-3ba7-4b16-b735-3ae1ec324c4c.md) · *technology*
 - [An unpredictable America looks more and more like an emerging market](5f83a3fc-74e6-4b00-a3cd-aa9a81bb21a7.md) · *ft*
 - [Swiss authorities target Indonesian president-elect’s family](59a8c534-296d-47e0-86b5-e6a68c85a47e.md) · *ft*
+- [The Conservatives’ biggest problem? Age](b6c94e2f-bee5-41dd-9e25-d057e69aa4ff.md) · *ft*
 - [Jane Street and Citadel: the new trading kings](69d98359-5ab4-4b7c-b671-530cb33fdb22.md) · *markets*
 - [Surge in water bills sparks business backlash](4c254f5d-6f06-4097-a9d8-3cd2701ca3df.md) · *ft*
 - [Ukraine faces its darkest hour](2bb20587-9680-40f0-ac2d-5e7312486c75.md) · *ft*
@@ -29,6 +33,7 @@
 - [Alice Newton-Rex: ‘WhatsApp makes people feel confident to be themselves’](d8571c89-a9ad-4d00-8c5b-5ea4ce15707d.md) · *technology*
 - [US economy faces ‘paralysis’ before election as dockworkers go on strike](abd0072d-d64c-4719-9b9b-a1cd750e155c.md) · *ft*
 - [Stoltenberg steps down after a decisive decade for Nato](e36560eb-5758-4d03-b42d-82e6e6d6b54e.md) · *ft*
+- [The AT&T-DirecTV mistake](5c43fd2e-7d13-4c21-ad30-9084179346f8.md) · *unhedged* (technology)
 - [Jay-Z and Megan Thee Stallion quit BDO after theft allegations](1531593e-4687-488a-accd-b4092c5f9dd7.md) · *ft*
 - [FTAV’s further reading](af3f9344-8554-4429-87c5-86b817fdb7e4.md) · *alphaville*
 - [Walmart’s terrible, horrible, no good, very badly timed JD.com block trade](6a63e926-b6ae-4173-9ad4-cfbfa71a0acb.md) · *alphaville*
@@ -36,7 +41,9 @@
 - [Mulberry rejects £83mn takeover bid from Mike Ashley’s Frasers](9ffdbc9e-2a62-4f0b-a52b-366f2bfef768.md) · *ft*
 - [Bank of Japan worried about more tightening, summary of opinions shows](1a98ac0e-11cd-4369-8042-e303f6e231a9.md) · *ft*
 - [Robert Jenrick likely to be the next Tory leader](87a37648-c082-484f-81bf-e42bb02c8839.md) · *ft*
+- [Eurozone inflation dips below target to 1.8% in September](2adf2149-1d2a-4c57-840a-205bf00eee1c.md) · *ft*
 - [Shhhhh! The stealth-wealth brand Loro Piana is celebrating 100 years](c1ed1fee-5ef7-4055-85b0-a583735ec141.md) · *ft*
+- [Eli Lilly considers testing weight-loss drugs on people who are not overweight](b2da2ca6-822e-4d42-bee4-e500522531e7.md) · *ft*
 - [Labour’s lofty education goals need outside innovators](b3c5afa7-b644-4704-846a-96b3e2f77c79.md) · *ft*
 - [Leigh Bowery’s shock creativity is still influencing fashion](ddb330aa-fc47-4b88-8212-fc79c853ab7a.md) · *ft*
 - [Lebanon’s broken state struggles with 1mn displaced](1cc96dd1-d61d-4e14-b8cd-ae7d6e1bb72c.md) · *ft*
@@ -62,6 +69,7 @@
 - [JD Vance and Tim Walz clash over economy and Trump’s 2020 defeat in VP debate](2705409e-f9bd-425c-a7bc-bf1bbb7a0904.md) · *ft*
 - [US jobs data supports the Fed’s message of solid labour market](7fcf266e-dc8f-4210-b3ac-b990a16fbbd0.md) · *ft*
 - [Greggs blames riots and poor weather for slowing Q3 sales growth](74a22e28-612a-4c29-bae3-9b6a1c1a9261.md) · *ft*
+- [London Philharmonic Orchestra and English Touring Opera launch new seasons with Joyce DiDonato and fairytale opera](fec178f1-1e5a-4c30-afd1-d8f540c46e86.md) · *ft*
 - [London’s K-Music Festival brings traditional Korean sounds with a contemporary twist](844e2ac5-76a6-4697-b11f-3ee98e8a4434.md) · *ft*
 - [English National Opera opens season with stylish La bohème and Suor Angelica](e5196196-c459-4426-a8b3-5b1eb0853b3c.md) · *ft*
 - [In praise of the short wine list](859cdc38-0b9f-47ed-b584-c31b279f0a17.md) · *ft*
@@ -84,11 +92,13 @@
 - [Keir Starmer looks for post-Brexit ‘reset’ in meeting with EU leaders](0e7d4f56-dbf8-4aad-bc6f-6f993598362d.md) · *ft*
 - [Israel and Iran have just delivered the US election’s ‘October surprise’](7bc3be5f-e97c-476d-8c07-e2c25808b921.md) · *ft*
 - [Israel’s twin fears collide on a Jaffa street](41527d20-86db-417a-9e58-8b174eda362a.md) · *ft*
+- [Amazon ends remote work. Will other firms follow?](d1333b96-121c-4266-bf2f-ae0ba6f133e8.md) · *ft*
 - [FirstFT: Middle East braced for Israeli response to Iran’s missile attack](33282d4c-913a-4eb1-8821-6410f1ec16f6.md) · *martin-wolf*
 - [Chinese outbound investment surges to record on clean energy ‘tsunami’](67887a67-f188-459a-b927-147b454fe335.md) · *ft*
 - [Middle East at war: 12 key moments](11f910cc-cb97-4d5a-9acf-d8b3d51059cc.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](0487b6da-ca3a-420a-9c70-4bc961e0692b.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](07145618-7b4c-4f71-84e8-d2fdcc7986ab.md) · *ft*
+- [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](07abf0f0-e554-4470-86a7-6ba0d69f8bff.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](0ea7fe61-0f50-44c4-a3e0-6a6bc342eff7.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](0f4004fa-7974-4a6a-bc34-9e8b526ad560.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](19bcf6b9-fa87-44d9-a5b0-f312887f90ad.md) · *ft*
@@ -109,6 +119,7 @@
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](6d961d0c-1d56-4599-8e2a-5d10067faa29.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](71f06681-90c9-4ab6-9103-17c3fe04dfa3.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](74d5f5f8-1f40-404e-9a62-8ec70397f450.md) · *ft*
+- [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](75eae28f-98c7-4794-a911-d74e77a0e059.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](77da0ef3-e800-4119-81f4-48b76ed70b6b.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](7eafaa52-41c0-407b-a473-59b76a4579fd.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](926fcac6-fde0-45ca-96f9-3f82dca43df5.md) · *ft*
@@ -125,10 +136,14 @@
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](b51f1f95-2bec-4ece-a4bc-d91f615929e4.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](b5ed4c8c-888f-45e3-857b-8e29590f5f00.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](c340f500-4933-429c-8b0f-1e99f0edac49.md) · *ft*
+- [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](c37548b1-8bf3-4858-813e-be3139024cb5.md) · *ft*
+- [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](cb1da0c2-54d7-47e3-bcf5-9f3df4d34d22.md) · *ft*
+- [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](ce153d01-17a4-479c-bfe1-f0da67cf60f8.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](d388e4a6-0140-4db7-bbf0-3b6ebd79dac7.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](d3dede89-adce-4c0a-aa6b-c8bc5f3a5c32.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](d9131e4a-000c-4533-880e-8795dbc2a0cd.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](d9d9484f-f7f4-400d-8a22-7c2e9ad6b763.md) · *ft*
+- [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](e307170a-395e-41dc-907c-d0f4eb593edd.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](ea077135-88ca-49cd-b528-ec29e35b3e7a.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](f18cb0f0-3974-4c41-88ba-38b79ff1d008.md) · *ft*
 - [News updates from October 2: Biden opposes Israeli strikes on Iran’s nuclear sites; OpenAI asks investors not to back rivals](f1d70970-8aaa-4020-9444-910fa46ca303.md) · *ft*

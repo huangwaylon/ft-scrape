@@ -1,46 +1,149 @@
 # 2024-11-26
 
-42 articles · [November 2024](../README.md)
+145 articles · [November 2024](../README.md)
 
+- [Letter: An unsmooth transition?](7bcd711c-e8b0-4869-9a41-57d5ab4faf5a.md) · *ft*
+- [FT Crossword: Number 17,904](22bf220c-a051-47b5-818a-a915c2c497c0.md) · *ft*
+- [Relax Germany’s debt brake, says Angela Merkel](2854eff3-97a3-4f9f-9e5f-1aaf216424d8.md) · *ft*
+- [Starmer ‘youth guarantee’ will not fix fall in apprenticeships, says UK industry body](bab65e52-dd18-4014-8799-83c2ff7e853b.md) · *ft*
+- [Letter: Dickens offers the perfect antidote to the Budget](1c53c1d1-259b-4e1a-824f-3123cea4a45d.md) · *ft*
+- [Letter: Electronic traders have made progress on risks](c8be876f-a80c-4c03-b7a2-ff72d029a741.md) · *ft*
+- [Letter: EU red tape is stifling massive potential of the single market](b90819a4-4b73-4b14-8fbf-f135fb88f0f9.md) · *ft*
 - [Donald Trump says he will hit China, Canada and Mexico with new tariffs](8b986532-df96-41d0-a13b-72fa7987c9d4.md) · *ft*
 - [Russia poised for cyber war in response to attacks by UK-made missiles](a94a7f8c-f7fb-41ea-b491-b8c7872d97d3.md) · *ft*
+- [Walmart to curb diversity efforts in face of pressure campaign](99007418-a0b0-4584-ab55-b37e768868a0.md) · *ft*
+- [US charges against Gautam Adani put loyal Jefferies on the spot](795d9162-4020-4061-b2d5-c4d47708485d.md) · *ft*
+- [New UK non-dom concession ‘accelerates’ wealthy people’s exit plans](694c513c-79f0-43c3-b37f-6c586adb2899.md) · *ft*
 - [Ex-execs go back to university](8ec36eab-f45d-4958-a0d6-b4b0db21bec1.md) · *ft*
+- [How a single capital market would unlock Europe’s potential](00dd2236-0e03-4b0f-a3f7-8afbc8471b47.md) · *ft*
 - [Donald Trump’s tariff pledge hits shares of carmakers](bebadd35-9f77-4e5c-8793-6de12eb496cf.md) · *equities*
 - [Kennedy injects uncertainty into big pharma](c87cdefd-af11-4b5e-b707-e73400c40600.md) · *ft*
+- [Brussels raises stink over Dutch manure protectionism](b9174b2d-6eb6-4131-b8f9-d1706477edf7.md) · *markets*
+- [Apple hits hurdles in China with AI rollout for iPhones](8ce6715a-0614-4c8b-9bc2-5f4174519f9f.md) · *technology*
 - [Scots stand firm on Chinese wind turbine factory despite ‘hostile state’ fears](5ce7959b-a50d-4125-a670-4411cb8a69c0.md) · *ft*
 - [Flows jump after mutual fund-to-ETF conversions, BofA study shows](a4444ec5-4e0f-4028-80ff-502cc0c3d292.md) · *equities*
+- [Canaccord explores options for UK wealth management business](5d114b77-e6e1-4a30-8f19-47875ebd1a81.md) · *ft*
 - [Wall Street banks back UK stocks to outshine Europe under Trump tariffs](ef9b132b-baff-4a38-8671-588f4a1c905b.md) · *equities*
+- [‘Punching above its weight’: professional services drive UK economic growth](c58de967-b5dc-4462-99ea-7ac0ba713df0.md) · *ft*
+- [Keir Starmer to launch online ‘dashboard’ to let public track policy targets](f048e3d1-4626-45b4-96d9-d403c6d72196.md) · *ft*
+- [Andrea Orcel’s journey from foreign predator to domestic consolidator](fe9e4222-264f-4de3-804e-6daec78ca98b.md) · *ft*
 - [Freedom by Angela Merkel — a paean to a bygone halcyon age](c1d40622-0196-46eb-b274-151de1fa34aa.md) · *ft*
 - [Transcript: Kennedy injects uncertainty into big pharma](958c30cf-59b1-4980-9c42-2b30386cd9f4.md) · *ft*
+- [How Shanghai’s ambition to be the ‘future of finance’ fell apart](fee4b7ca-5fee-430c-bccc-f79fd7a697af.md) · *ft*
+- [Citigroup slashes promotions as it seeks to overhaul bank](f5732fa2-4876-4595-b5e8-96d3cd6ef50f.md) · *ft*
+- [Where I write . . . John Banville’s place of ‘happy nothingness’](37104144-8674-4574-a709-bea1dc264435.md) · *ft*
+- [Andrea Orcel resumes M&A offensive](1f61765f-6d26-456b-9cb5-8790f665e2d4.md) · *markets*
 - [Why the public doesn’t buy the idea of a ‘green jobs’ bonanza](2d00d04f-53bf-4057-991d-0adff67d6a18.md) · *ft*
 - [Blackstone pours more than €500mn into southern European hotels](4dbfcbb2-eb51-4060-a61d-314d9d237dd8.md) · *markets*
+- [The British superyacht builder emerging from rough seas](df0e2113-56c4-4e07-894d-ea342b2ca6cc.md) · *ft*
+- [Kendrick Lamar raises the bar again with the dazzlingly pacy GNX — album review](52506d12-418d-4f84-b032-a0b6992a2cf5.md) · *ft*
+- [Nissan seeks anchor investor to help it through make-or-break 12 months](970897c4-6d61-44f8-ae39-327c7c64e2c9.md) · *ft*
 - [Europe’s Mistral expands in Silicon Valley in hunt for AI staff](71e8248d-b473-47fa-979d-172bfa75df3e.md) · *technology*
+- [Could chanting change your life?](b2662964-40d1-41c6-baff-d8b90a7f3bbe.md) · *ft*
+- [The geopolitics of chips: Taiwan’s ‘Silicon Shield’](b200135f-7568-4561-8385-815e309c808a.md) · *technology*
+- [Economics class: German gloom deepens as Trump tariff threat rattles exporters](74d661ed-36af-4a2d-88c8-c26d92da1eb8.md) · *ft*
+- [Transcript: The geopolitics of chips — Taiwan’s ‘silicon shield’](4a10c3e0-4b79-43d5-89be-fc2f22333ef6.md) · *ft*
+- [Why Europe wants Britain back at the EU defence industry party](1dacfec7-ab79-4537-af04-5e82cd8e3349.md) · *ft*
 - [FTAV’s further reading](8c9f9342-1597-47e1-bf2f-41f560870228.md) · *alphaville*
+- [Czech takeover of US ammunition maker Kinetic wins shareholder approval](0d5ac1a3-5d14-4c1e-a0ef-3916b555db56.md) · *ft*
 - [How Trump should impose tariffs](d9509d9d-a869-4ec9-94e7-a96f9b34ddc0.md) · *ft*
 - [Rachel Reeves draws line under tax rises, but will Labour’s other pledges survive?](d97cb4a1-c844-4898-b5ab-ba4e27f9b0ea.md) · *ft*
 - [Who takes charge when Thames Water has no shareholders?](b7c872fa-9738-4a4e-ad39-a42d2a80013b.md) · *alphaville*
 - [An ITV uncoupling is still more hope than reality](38a719d6-d0c4-4c46-b1c1-7f87963227e7.md) · *lex*
+- [Israel pounds Beirut as Benjamin Netanyahu’s security cabinet meets on ceasefire deal](4e43e46b-f6a3-4b24-ab2d-b4aa12196af1.md) · *ft*
+- [Senior UK bankers to receive bonuses faster under new rules](e7e9b561-4dca-42fc-a8c5-01541f57c391.md) · *markets*
+- [Welfare drive undermined by UK worker rights reforms, warns business](7be85044-7ef8-4ace-a969-c3daf2aceecd.md) · *ft*
 - [Japanese prime minister’s portfolio outpaces stock benchmark](8d93f3a8-1b2b-4d42-b8fe-76e4ffa14c29.md) · *equities*
+- [The men’s denim directory 2024](3fe24e43-e3c0-4c89-9429-34fc37290caf.md) · *ft*
+- [UK spending watchdog refuses to sign off government accounts](3b561a45-6866-4372-98b6-ff55ae55d69a.md) · *ft*
+- [Where Trump could surprise on the upside](b6b0e373-a77a-44d8-b8a2-e85af62ba7bd.md) · *ft*
+- [Sri Lanka launches debt swap deal to end sovereign default](a07ca25e-56c8-45a3-9b51-4cd11c675633.md) · *markets*
+- [Paris mayor Anne Hidalgo will not seek another term in 2026](717c0516-9038-4762-8845-5808e96001c9.md) · *ft*
+- [US scrambles to break reliance on Russian nuclear fuel](7ead1252-70a5-4258-8d0c-b01a65bd61f1.md) · *markets*
+- [Banco BPM rejects UniCredit takeover bid](520bcab9-1da7-478c-af15-0e012742c3f5.md) · *ft*
 - [AI stocks: what if this time it really is different?](6e893618-d75e-4e67-9876-249540a27d13.md) · *equities*
+- [Financial markets do not trust the BoE to deliver low inflation](a2c3ee28-8d6a-43fe-9610-1e9c4dfd87de.md) · *ft*
+- [Judges’ role in assisted dying bill criticised as ‘rubber stamping’](185b0696-bea9-4ff8-93df-eee5494ddc0d.md) · *ft*
+- [Joe Biden proposes wide expansion of US weight-loss drug coverage](1a7982f4-a408-4da4-8ef4-67d5ec22f205.md) · *ft*
+- [The Ukrainian makers of Stalker 2: Heart of Chornobyl — ‘Work keeps you from going crazy’](13433b88-7587-4b7e-9f9d-1f48377057b7.md) · *ft*
 - [FISIM (with excitement)](a4312e65-f1f1-4e20-bd29-9f38892bca58.md) · *alphaville*
+- [How Scott Bessent won the Treasury secretary battle](87b30e19-ab57-479a-97c9-ba8508d87a70.md) · *ft*
+- [ArcelorMittal delays green investments in Europe over policy uncertainty](94c174d0-cfde-4ef9-9d92-a16792232fd7.md) · *markets*
+- [How to deal with Donald Trump’s tariff threats](d077ab84-aa15-4b66-a9cc-42e98d2ddc90.md) · *ft*
 - [Mexico hits back as Trump’s tariff threat shakes markets](af59cd39-3e0d-4c0a-b254-2f2ff73a7c1d.md) · *ft*
 - [Imran Khan supporters pour into capital to challenge Pakistan’s government](04f00b8b-e980-437c-ac8b-81df05355f23.md) · *ft*
+- [Poland backs French effort to kill Mercosur trade deal](317d4f99-d5c5-44ce-802e-23d51dab9751.md) · *ft*
+- [Romanian centrists back pro-EU Elena Lasconi ahead of presidential run-off](8e2fb58b-9c5a-4a95-aad0-c0adf058112f.md) · *ft*
+- [That Beautiful Atlantic Waltz — comfort songs](dffa6dd1-592b-4fed-b8d4-114e3d324950.md) · *ft*
+- [Russia expels British diplomat over spying claims](5b2f601f-39cb-4acc-9ccd-eb06740381a0.md) · *ft*
+- [Vauxhall owner Stellantis blames EV rules for plan to close UK van factory](05a86cc8-592e-4803-948a-fa21a6a6fb55.md) · *ft*
+- [City of London votes to close Smithfield meat market](b879ed5f-52b6-4b32-92a7-fc5dee6a5717.md) · *ft*
 - [London’s Groucho Club closes after claims of ‘serious crime’ on premises](f4039213-85a4-41c2-8c37-0d71bf704436.md) · *ft*
 - [In asset management, big is beautiful — but it is not enough](7aa026e1-9632-4a7f-8db1-4a45a4f7580f.md) · *lex*
+- [Magnificent playing from the Royal Concertgebouw Orchestra in Washington DC — review](17cb5d02-67ac-428a-8b32-0214e4fe96ba.md) · *ft*
 - [North Korean casualties in Storm Shadow strike on Kursk, says Kyiv](b6fa9001-632e-449e-9c4f-e74d404e709e.md) · *ft*
 - [Germany stumbles on fiscal rules it championed for EU](84017d43-5111-4b63-bb72-983cd15e7d6e.md) · *ft*
+- [Oil producers warn Trump tariffs on Canada will push up US petrol prices](920fb296-3ffe-4793-a0c6-669da6f1a66e.md) · *markets*
+- [Moana 2 film review — rocky return to Polynesia as new songs lack buoyancy](f3f43d8a-49f7-4f6f-b441-4ccecc1062f6.md) · *ft*
+- [Curry-leaf cocktail? Sri Lanka’s bar scene is on the rise](14babd7f-27f4-45f4-bfbc-db895043ed3e.md) · *ft*
+- [Even central banks are losing faith in CBDCs](e50d0d40-a670-4ee7-b734-5f0ee3375aeb.md) · *markets*
 - [Trump’s tariffs are a reality check for markets](6472e25e-9f39-4ee7-8eb1-0944fbeb277e.md) · *ft-view*
+- [Senna TV review — racing bio-drama brings tyre-burning thrills to Netflix](16c6a571-cc92-4d40-a7e2-5df187e1addc.md) · *ft*
 - [Climate change is a global problem — it requires a global solution](a0cfcf55-6b4d-4aeb-a3ec-b3db33575047.md) · *martin-wolf*
 - [Tariffs sound simple — and that’s what makes them so fiendish](e03ed4cd-5c2b-4e33-ae12-55a4fe2fe01e.md) · *lex*
+- [Rouble slides as new Russian sanctions stifle foreign trade](6189fdb4-d1ef-4e0b-a7f1-e7f9a7286df5.md) · *markets*
 - [Mexico caught cold by threat of Trump trade war](28df63e7-ef70-49ee-bf3c-3111ea2a75e5.md) · *ft*
+- [Ceasefire begins in Israel-Lebanon war](6110671d-143b-40fd-a63d-c500964b6b9d.md) · *ft*
 - [Universal Music caught in rap feud between Drake and Kendrick Lamar](128429fb-fdb8-4610-9b0d-7182a09c529f.md) · *ft*
+- [England’s top judge hits out at government’s refusal to boost court funding](edb76b62-e8f5-4282-8b1f-7d7684823daf.md) · *ft*
+- [Federal Reserve minutes show officials backed gradual pace of rate cuts](d79376f8-4e42-4e03-9fe4-f3686f5eb853.md) · *ft*
+- [Fed minutes shy away from Trump talk but confirm gradual path of cuts](36221636-cefa-499f-ba3e-65fdc4b6758f.md) · *ft*
 - [Australia’s richest woman wins vote for controversial Canadian coal mine](3ad03773-2c03-4606-971f-c405b6c94a6c.md) · *ft*
+- [OpenAI’s text-to-video AI tool Sora leaked in protest by artists](5281eff4-711b-49ac-8227-634dbeed757b.md) · *technology*
+- [How inflationary are tariffs, really?](269a53ee-074d-4a4a-9afa-bf0015a6fcec.md) · *markets*
+- [US trade tariffs would pose risk to economic growth, top BoE official warns](f294334a-b075-4a92-9b37-3442b8faa0b7.md) · *ft*
+- [Transcript: How inflationary are tariffs, really?](d8febe5f-616c-4870-aaee-f694c2c702cd.md) · *ft*
+- [An Israel-Hizbollah ceasefire may not be the end](2e622281-b3e7-475b-b77a-f248bf14f8a8.md) · *ft*
+- [FirstFT: US-brokered Lebanon ceasefire begins](1c81bbb1-40df-45a0-8632-b16d0f487180.md) · *martin-wolf*
+- [Luck makes careers. Here’s how to get more of it.](353f2325-1a0e-425b-a6af-08ebeccc9083.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](076ea820-b27b-4952-87c7-caa46522441d.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](0a7d0454-f8e5-485a-9af9-d80b6c241b28.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](0fa19d4a-ad6f-42d9-a467-bd5106f2ae77.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](17df1132-8a6a-4e86-bb45-2a033870ff42.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](27568276-08de-4297-9000-a329c79e2898.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](2ff47688-0088-4b56-8d41-724eeb24e1fc.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](36d333c1-880b-4c4a-a5e2-8f279b9be888.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](420c05e7-5b51-435e-8c53-5a2d62a4b2dd.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](46740ef1-2c82-4a91-88af-ad9b34714d72.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](4ad279c6-d442-4378-a6f9-15cf2fbc32fa.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](4f12e41b-3660-4ba1-a4da-8922265b892d.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](51613e97-f02a-4926-8d71-42ae99352750.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](521b0811-1204-4ab3-b956-9445ed815934.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](57989693-0609-4862-af82-54356cd90b40.md) · *ft*
 - [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](6576678b-265c-48bb-8496-e8b994eca669.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](67e16696-468b-4b18-adcb-2c71ee0002db.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](71d5462c-6d8d-4b18-a89b-da7443cff458.md) · *ft*
 - [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](724cc2a0-6c24-4cc6-b7d1-e013a7114395.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](737cd64f-1b3a-455e-96ea-96db7a91e025.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](7695f892-fe11-439b-b05b-3a89487741cd.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](7836d561-d940-41fb-b24c-49da40581b9e.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](7f24c3ed-df81-4bca-8d05-5b1f47f6ac7a.md) · *ft*
 - [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](93f4c67d-af0a-4cdc-8640-5c07716a49a5.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](99dc1b2c-d4ca-4c2e-bbef-23d8a5bfd8a0.md) · *ft*
 - [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](ac9b98f0-fa87-4b5a-8a1c-a9a9a0a0826b.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](ba744518-1e7d-4a13-a607-b68d07a3e9d9.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](be16ab30-0cb5-4824-b11f-a54c572e94e7.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](be841061-81c9-493d-bf13-94a3b3267afe.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](c55a1d76-2b76-417f-9a16-6f53c3a436cd.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](c6f7278c-c626-4864-8140-aa1ac998ebea.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](d6e28fe1-95db-4d19-b8a8-a4398dacfb77.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](d9a00948-ffb5-479c-bc7d-59f58c52ac02.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](e40dfeea-0c04-4ced-9a81-45ba65a6fca6.md) · *ft*
 - [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](e5ac97ca-fdf7-4e9b-9f29-66df8e14381b.md) · *ft*
 - [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](e97f764d-3288-42cf-9ad6-c6e514bcc719.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](eb0f68a8-4b4b-42bc-9669-161f3a4ebac0.md) · *ft*
 - [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](ec20989a-6e80-4fe4-a17a-32108c3b389f.md) · *ft*
 - [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](f15e9cec-3dc1-4a71-ba44-996fd823a6c8.md) · *ft*
+- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](f4a4fd64-bd70-4b6b-a756-41dff6141618.md) · *ft*
 - [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](f4fb3c75-8b56-45b7-bd49-728706bee61f.md) · *ft*
+- [Major flooding in wake of storm Bert](5a0e2bcc-0a6c-4f60-8948-e8b11d6a46e9.md) · *ft*

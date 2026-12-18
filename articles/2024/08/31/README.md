@@ -1,6 +1,6 @@
 # 2024-08-31
 
-37 articles · [August 2024](../README.md)
+39 articles · [August 2024](../README.md)
 
 - [Dating apps develop AI ‘wingmen’ to generate better chat-up lines](7df96597-8761-4315-8ac5-0d287c455de4.md) · *technology*
 - [The Revelation of Ireland: 1995-2020 — a tumultuous quarter-century](90830b70-533c-4a6c-a30d-630598d29a8b.md) · *ft*
@@ -9,6 +9,8 @@
 - [Overcoming China’s dominance in gallium will not be easy](20819d8e-5d2b-4a12-9a50-edbfd07336ef.md) · *markets* (lex)
 - [Is central and eastern Europe the next big thing in wine?](7a5efe93-b9bf-42ff-96cd-9a2324264e58.md) · *ft*
 - [Between the Rock and a hard deal](a4f3a6b9-d344-4655-93fe-d11fbb858574.md) · *ft*
+- [Capital gains tax: how does the UK compare with other countries?](0ebe0194-1298-42c5-8079-fcf3db4a83e8.md) · *ft*
+- [Wild nights on tour with the LA Philharmonic](2b216afd-2e91-42ca-8c51-e1a363b89fb1.md) · *ft*
 - [The kleptocrats aren’t just stealing money. They’re stealing democracy](0876ef7a-bf88-463e-b8ca-bd9b4a11665c.md) · *ft*
 - [The great-great-great-great-grandson of France’s last Bourbon king is ready to rule. Seriously](e62979bf-31c7-4ef8-9965-1c8c47e2ad60.md) · *ft*
 - [What does ‘overnight’ really mean in recipes?](f8da19d0-00bf-46f6-9a92-ada7bb10ede0.md) · *ft*

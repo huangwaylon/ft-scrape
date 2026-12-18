@@ -1,25 +1,40 @@
 # 2024-10-22
 
-90 articles · [October 2024](../README.md)
+150 articles · [October 2024](../README.md)
 
 - [Letter: Pushing the boundaries is how to reap benefits of AI](0984fd17-20d6-4b2d-9151-2fe5dd912e97.md) · *ft*
+- [Letter: Perhaps this is why British politicians fear an EU reset](a23f0c8b-3855-4a6f-a8ca-2095f01ccb3a.md) · *ft*
+- [Trump stages day working at McDonald's](aeb19442-a061-448c-b100-12db30855779.md) · *ft*
 - [Letter: Earth can live without us, just as it did for millennia](12bcded7-9559-453b-9e04-d20e68dc35f8.md) · *ft*
+- [Letter: I trust my students heed words of this retired judge](669510a0-13d3-4d99-9ad8-c863640c1486.md) · *ft*
 - [Letter: Labour cannot ignore national security in its pitch to investors](85db099b-9bcd-495b-83a4-5cf503519ced.md) · *ft*
+- [Transcript: What is Kamalanomics? With James Politi](adbd2271-905d-4e14-9d87-10c08aadc6e2.md) · *ft*
+- [How luxury property owners are putting eco concerns at the heart of their dream home](4195a12b-cfe5-46d7-9fbc-3adf73270b63.md) · *ft*
 - [Three big economic ideas that explain the US election](3464c2e9-a9fb-4035-a6a2-0ac1f90c851c.md) · *ft*
 - [Australian ETF assets soar by 50% in a year](ff664c07-cd29-41f9-9a20-abd4ead12204.md) · *markets*
 - [Carbon credit standards body defends policies after former director charged with fraud](ba6acac8-994d-4f63-a95c-8661be9bcdf0.md) · *ft*
 - [The bill is coming for tech’s open source free lunch](0b8c4389-9fde-4d53-a590-3822e2567d23.md) · *lex*
+- [Fewer than a quarter of UK workers want alcohol at social events, study finds](cbfb52ef-d114-446b-8f56-fa2641e1a4aa.md) · *ft*
 - [Transcript: Three big economic ideas that explain the US election](9e84a048-97ba-4e30-9982-c6bd4546b48b.md) · *ft*
+- [Roubles and rollercoasters: how Moscow won over Moldova’s south](8f0adc50-c2b7-4aa7-9943-9308a605a2a0.md) · *ft*
+- [EY fires staff who took multiple online training courses at once](dff2246e-e949-4cfb-833d-a8e38ba1e7da.md) · *ft*
 - [Pakistan’s floods recovery ‘test case’ leaves millions still in tents](5dbcb6d5-d6bf-4549-9aa5-fd964efbc206.md) · *ft*
+- [The human race is suffering from success](e5941ec6-9ea7-49c7-80b9-4e9d36aa79bc.md) · *ft*
 - [Cities on screen: Venice on film](5dc7b22b-ae08-4367-b3b9-8484a05bf540.md) · *ft*
 - [Which luxury train crew are you?](7fbce623-8283-4e78-8dea-1aba498b62d0.md) · *ft*
 - [Why Xi Jinping changed his mind on China’s fiscal stimulus](68bebab0-db45-46b1-973a-3a29f2e59f26.md) · *ft*
 - [Jodie Whittaker stars in an ambitious but muddled The Duchess (of Malfi) — review](6706618a-2566-43e7-8d60-dd8b719216c0.md) · *ft*
+- [Defence groups bet big on drone-destroying laser weapons](c4c90a0e-303a-4445-85f8-54afbfbf23ab.md) · *technology*
 - [PureGym plans US expansion as it pursues Blink Fitness deal](78d45f6d-3ab4-4dfc-a567-ce4fd750eaa5.md) · *ft*
 - [US consumers cut back on spirits as cost of living pressures bite](12b518ee-bcd0-420f-8451-906895d46993.md) · *ft*
+- [Tim Burton should have stayed in the suburbs — interiors is where his power lies](9dc6cd69-c765-4262-9ab6-2641f6ae6da4.md) · *ft*
 - [Neva game review — stunning visuals let down by underbaked allegory](200384f6-2043-452f-a9a0-42c87ca96830.md) · *ft*
+- [Jeremy Hunt warns Rachel Reeves will ‘trash’ economy with business tax rises](a7cb28a1-a228-4263-aca0-f0811b1e40c7.md) · *ft*
 - [Patriot — Alexei Navalny’s fight for a ‘beautiful Russia’, in his own words](7e48c446-a1f3-425b-975a-c328adb86314.md) · *ft*
 - [Mubadala Capital sees chance to buy up large private equity stakes](e6aa7ce7-44d8-40ad-944d-4558961fbe79.md) · *markets*
+- [Bank of England chief economist criticises statistics agency over poor jobs data](f899a598-1b72-4084-a451-297c42dc9a18.md) · *ft*
+- [Who would run Kamala Harris’s economy?](0809d666-d777-4d6b-9688-c1ab9f50005f.md) · *ft*
+- [Private equity’s sore loser syndrome](c8e42a5a-5e32-44bf-b3d6-399545293faf.md) · *markets*
 - [London pushes into a new immersive market](42afab24-0b23-4c2b-b36a-70ec421a3015.md) · *ft*
 - [If you want your company’s stock to go up, hire wonkier IT people](67cf5838-a6b4-4b08-b942-356ac263842f.md) · *alphaville*
 - [HSBC chief Georges Elhedery unveils sweeping overhaul of lender](a15352c6-9ed8-44a5-8c98-b199d461222d.md) · *ft*
@@ -27,17 +42,28 @@
 - [The long end keeps on rising](d1306253-3a5b-4996-8684-63ffcc6ff94e.md) · *unhedged*
 - [FTAV’s further reading](7dca6572-0f76-4d7c-a75f-d657d0efd22f.md) · *alphaville*
 - [UK public borrowing exceeds official forecast in September](adad4ed8-08d3-4540-97d0-c90d28043550.md) · *ft*
+- [Israel says it killed Hizbollah heir apparent in air strike](4a7f34a0-be28-4399-97c1-8e025fcdeef0.md) · *ft*
 - [Japanese property group Tokyo Tatemono targeted by UK activist fund](20d8bd49-0b17-4287-b9d1-94879cceb15b.md) · *ft*
 - [The root of the crisis in special needs education](1e987aab-a49b-4c93-a25b-643f3ba501a7.md) · *ft*
 - [US rolls out ‘open banking’ rules to make sharing financial data easier](fcd6e70f-60e3-40c2-876b-e4a8a90084c2.md) · *markets*
 - [Paper and packaging recycles a cyclical tale of booms and busts](118ab922-df14-4f08-afbb-7c1a04b6e8a8.md) · *lex*
+- [Why fashion designers are curating art](36903dcf-ce10-40b5-8fa7-51d08180bf93.md) · *ft*
+- [Son of Singapore founder Lee Kuan Yew granted UK asylum](8a3562c9-0f8f-4451-b190-a52b487d25e3.md) · *ft*
 - [Bondholder stand-off threatens $23bn bid to build satellite rival to Netflix](f16d57d6-a811-4605-8236-4a140e5598bb.md) · *technology*
 - [Israel launched a dozen attacks on UN troops in Lebanon, says leaked report](151eb482-6415-48a8-bf3f-baed00018c4e.md) · *ft*
+- [The eerie thrill of a haunted hotel](64df4ffe-41e6-4eda-9dc0-bd37f3b8bc3c.md) · *ft*
+- [UK capital gains tax receipts surge ahead of Budget](1f6a6e98-eb3f-4c1b-87c5-d65842015e95.md) · *ft*
+- [The English county facing the biggest financial ‘black hole’](3a42a022-a374-4c6b-8dbf-46db9cb7073f.md) · *ft*
 - [To keep, or not to keep books . . .](0a761d6d-a428-4cdb-8757-3d0ba2b4deca.md) · *ft*
+- [A new hurrah for acanthus leaf decor](aaec08bb-6af5-415b-b387-6b073e39c179.md) · *ft*
 - [US-led Minerals Security Partnership backs new rare earths project in Brazil](8a4d0e7a-d207-4759-908c-66940a100cc3.md) · *markets*
+- [Liz Truss’s mini-Budget: lessons from a moronic episode](ac3a7d47-cf37-4c15-b2b4-7dd7e0866e16.md) · *markets*
+- [AI-powered productivity tools that can make life harder](10489c19-aecc-43e4-947f-bfde497de7b9.md) · *technology*
 - [What Croesus wants from Trump](1698fc6f-fc2d-49d9-afd1-84b33367fc98.md) · *ft*
 - [Walmart and Amazon threaten US drugstores in prescription delivery](a0fb7bee-a8f6-4e33-b07b-e9aa2f43edd7.md) · *ft*
 - [Shake-out for US health insurers looms as government boom ends](5f122ef0-a375-42b2-b0ca-66203e9c386d.md) · *lex*
+- [UK unions could seek bargaining rights with just 2% of workers as members](bb85e4f1-523c-4868-8fd0-06fbe83ddd21.md) · *ft*
+- [TSMC says it alerted US to potential violation of China AI chip controls](af6e1958-c9df-463a-a2b6-4bf2e5b69178.md) · *technology*
 - [IMF upgrades UK growth forecast in boost to Rachel Reeves](95e9864a-d285-4a3b-a656-864ce4fb05c4.md) · *ft*
 - [The global economy has proved surprisingly resilient](73ac85c7-237f-4154-b66e-e463337a617f.md) · *martin-wolf*
 - [Tariff surge would damage global growth, IMF warns](f7c31ee0-8eb3-41a3-98fb-c84a6604deab.md) · *ft*
@@ -47,48 +73,82 @@
 - [Turkey blocks exports of military-linked goods to Russia after US warning](be8f3264-ac16-4fd9-b1ba-4e5e6fba466b.md) · *ft*
 - [IMF warns of ‘round-tripping’ fears](a1745218-5beb-4fd3-81b1-db9c9a0a8e08.md) · *markets*
 - [There are only two asset classes: ownership and debt](15998397-48dc-4afd-acbb-19ff08416e5b.md) · *equities*
+- [Water regulator signals further increase to bills in England](8d4ffc66-e0c8-4c5a-b127-58f55956177f.md) · *ft*
+- [Fed set to cut rates rapidly in 2025 if Harris wins](c6e08056-b4ef-4a89-84d7-d006161d1bc6.md) · *ft*
 - [Kamala Harris to make unexpected campaign stop in Texas](fbffc7be-7f90-4bf8-a022-24b56f8e68d3.md) · *ft*
+- [Anthropic says latest AI model can control users’ computers](f49aff66-79e8-437a-93c2-96f8116c1bc3.md) · *technology*
 - [HSBC’s new CEO has only spring cleaned his supertanker](d51ae204-639f-4b6c-b362-171e72144a02.md) · *lex*
+- [Russia halting strikes on energy targets could lead to peace talks, says Volodymyr Zelenskyy](b3281f4f-731e-434f-89e2-53dec0e8b933.md) · *ft*
 - [Starboard accuses Pfizer management of $20bn value destruction](bb92c82a-8402-46a0-a484-04c7ddafaf89.md) · *ft*
+- [The Forsyte Saga is a triumph for London’s Park Theatre — review](d0da3384-87ca-46bd-a838-dcda5c2b1776.md) · *ft*
 - [Travels with the ‘world’s best sommelier’](38ffb9c8-69ac-4dc2-a562-59acd177c920.md) · *ft*
+- [Private equity management fees fall to lowest level since records began](569bfd98-3525-44c5-a811-4640d3b4740b.md) · *markets*
+- [L’Oréal sales disappoint due to weak Chinese demand](3ae8eacc-d7e2-41ef-a01b-f7241580ccba.md) · *ft*
 - [Björn Ulvaeus and Thom Yorke among 11,000 artists warning of AI threats](c7c0e8bf-9cdd-4a42-8e01-d2a36ba06298.md) · *technology*
 - [Moldova and Georgia should be free to choose their own paths](3337bc41-8aef-463f-a343-ad1fb6023e49.md) · *ft-view*
 - [Senior VW executive deported from China](fa55b90a-496a-421e-90bb-6112c37374b3.md) · *ft*
+- [UK to slash overseas aid in Budget as asylum seeker costs rise](c7d9a3f4-0bdb-4c5f-85e8-9f1ddd7b3ef7.md) · *ft*
+- [Vivienne Westwood’s granddaughter resigns from fashion house](c5f9834e-d4bf-4752-8579-263c2bf1601e.md) · *ft*
+- [The titans of Wall Street](563c49b0-ebdb-4806-a5b9-4c8dc0f08cc4.md) · *markets*
 - [Starbucks scraps 2025 guidance after fall in sales and earnings](a8c2d66d-e322-4506-9edd-a57d30f11acf.md) · *ft*
 - [Donald Trump accuses UK Labour party of interference in White House race](f404c6fc-1ba6-4a4a-bf04-5b05658a2530.md) · *ft*
+- [Transcript: The titans of Wall Street](2e690b6d-e7e6-4ebb-9870-99ad39586f56.md) · *ft*
+- [Rudy Giuliani must turn over New York apartment and watches in defamation case](a2df7a55-391e-4fb8-a57b-827a63600b73.md) · *ft*
+- [Ofwat could be scrapped in sweeping review of failing UK water industry](4dfce43b-2ef0-4938-abc7-24e7bc8665bd.md) · *ft*
 - [Rheinmetall to make gun barrels in the UK as part of new defence pact](19199b16-1418-4a87-8774-689428008244.md) · *ft*
+- [McDonald’s shares drop as Quarter Pounders tied to fatal US E. coli outbreak](e92b9f55-8bfc-4f2d-af4c-48639b4e58b5.md) · *ft*
 - [How to network without being inauthentic](40f3ba81-69c3-49c5-8b58-d7dcac1d2a98.md) · *ft*
 - [FirstFT: Shares in McDonald’s plunge on links to E. coli outbreak](84d9d80e-4936-498c-b73f-33b5cb3d6faf.md) · *martin-wolf*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](0d0790c4-8633-4560-b557-8d64fbb21cfe.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](24887750-e201-4dda-8836-19aa1fa8b9f5.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](2e0297c5-76f5-418f-b43f-8aa5cfe78831.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](309887ab-c277-44dc-9f21-60be81b008d1.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](30dbbfcb-1a9a-4501-923d-205347ac449e.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](44d1abe3-00b7-4bf5-aa54-dee8aa3e6134.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](47d9fb2e-a329-4a64-b64c-71263dee1a2c.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](4bd85492-796a-461b-868f-778b0fe2c3b2.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](4d816ab9-2c9a-4a8b-8cf9-49366ae7c185.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](4f6b8d4a-ca83-4791-a64d-770c8d9ec278.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](5bc1263c-1496-4eea-90a6-075b3d208718.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](6177cf2d-6821-49b2-a754-68fac9866a6a.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](659bfb4e-3fce-443a-bdab-025373290c71.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](6a5429f3-56c1-4eb9-bf96-1c90e3164d36.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](6c914310-f83b-4b39-a26f-9375e3ace7d1.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](73679a87-3d5c-4804-a53f-718879be9329.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](77d0bcd2-b3b2-4189-95dd-66b012908114.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](7cee4f0a-e635-4e8f-b824-d37026bae4d2.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](7d6d4d59-5243-4aef-8dc2-5e4715f896fc.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](7e655ffe-f157-46b3-9993-cff30d4860e5.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](84da70d3-4b0e-40df-bab4-5173217192d1.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](86246f2a-1acb-497d-9386-709314f919a7.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](8d1ba7a8-fbf6-4f92-8a95-8518b5b084cf.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](91339aaa-d3ed-48ea-a23d-c10602f667c3.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](95264cb3-c006-48ba-aebc-be62391143cc.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](9ec5638f-eea1-4b9a-be56-e72cfa06f018.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](9ec898ee-5838-4b02-914e-41e9e236fb2e.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](a69e6f23-cfeb-4980-b74d-f8abbcbf2806.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](a99fe7e0-d6fe-4b47-b7d1-1b7f4d6a8187.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](abd62383-4fa8-488b-afbd-73da33a2bea0.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](b005acf1-33f3-44a3-972c-c775fd12a06d.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](bc7347a2-ee9f-4c87-ba05-a40412bea0c8.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](bf49465b-20bb-4ece-a531-e087b995668d.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](c2bcf912-fafb-404a-aea2-55567f4f483b.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](c43d365a-a70e-4eab-bdf0-3f63f4d5c53c.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](c88f3a9d-99d0-4e9c-8aae-726e21586aec.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](d5e717d4-68c0-432f-b971-3cc9e33f1f25.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](d6d1aad9-dca7-43d4-8c45-4c5daad563b8.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](d8574607-126d-4d0e-9de7-5ed723c21611.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](d9ac3e15-d358-4052-998d-620f22895928.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](dde43063-2771-4737-958f-13918b95d96e.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](e000786f-02d0-4d3a-a27b-e742840936eb.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](e4356b55-408b-43a4-8ecf-651d8fce56ad.md) · *ft*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](e4b82c77-4539-4c14-ba8a-b6f0a236e964.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](eaf2cca9-33ac-415a-ab84-59f8d45bbf23.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](efc7a8c2-5c02-464b-9f12-674d55b12092.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](f019faed-30c7-461c-b724-11e85a617f1d.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](f61dbfcf-4365-45db-a954-cb111e05a377.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](fd859fef-c50d-455c-9cdc-cc6cdc45f0de.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](feed36dc-db60-4348-865b-a92c90a8968e.md) · *ft*
+- [FT Crossword: Number 17,875](4612f2aa-ac2a-467c-abdd-dc7f94dbee98.md) · *ft*
+- [China asks: what is an e-bike?](a8cffaa7-1280-4d91-8544-bcd0f4ee7d6a.md) · *ft*
 - [Swing states dominate US election](5fa205d2-dd1a-431f-a5c9-389e9bd8d6a8.md) · *ft*

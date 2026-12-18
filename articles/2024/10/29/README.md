@@ -1,60 +1,83 @@
 # 2024-10-29
 
-104 articles · [October 2024](../README.md)
+155 articles · [October 2024](../README.md)
 
+- [PwC profits fall in Asia after scandals in China and Australia](8e86e691-5192-4cd8-8ea5-839b4a1c352a.md) · *ft*
 - [Gallerist Atsuko Ninagawa on how to navigate Tokyo’s art scene](7a0b3dd9-bbce-4075-9cf7-122efcfd627c.md) · *ft*
 - [China’s largest coffee chain plans to take on Starbucks in US](19175a16-1a90-466b-9f75-78598e9ccbe5.md) · *ft*
 - [Correction: Northern Ireland block grant](1327fec6-e885-45ff-bb35-06d3a080c191.md) · *ft*
+- [FT Crossword: Number 17,880](e75c9b5a-7ba9-4ff5-af76-8de0c9aa54d6.md) · *ft*
 - [Letter: Gambling tax is justifiable way of ‘boiling the frog’](a2bd83b7-1ab0-4bbd-9d31-1b67cfe4df47.md) · *ft*
 - [Letter: The idea that America is evenly divided is a fallacy](804cd6b8-e486-492c-aed3-6d465d25ca27.md) · *ft*
 - [Letter: Time to remove the blinkers from EU securities regulators](2591df23-4456-4450-8928-c030508f30b1.md) · *ft*
 - [Jeff Bezos defends ‘principled decision’ to block Washington Post endorsement of Kamala Harris](77288b85-8a38-4f62-9717-3eeff5fbaaa7.md) · *ft*
 - [HSBC chief says east-west division will not lead to ‘any split’](a168e5fd-69fc-4cb1-8f4e-d4aefc855aee.md) · *equities*
+- [MPs sponsored parliamentary security passes for working lobbyists](7bc4ecda-980c-4517-86f3-63e1264191c1.md) · *ft*
 - [Germany will play a pivotal role in Ukraine’s future](11d19b19-9236-4ccf-8ee4-c4bcbc30e6fb.md) · *ft*
+- [FT-Statista 2025 Diversity Leaders ranking and methodology](185527ed-dd13-4ee8-9d6c-916e51a57b34.md) · *ft*
 - [UK banks deserve a place in the sun](3f877f18-6a6b-4720-b624-7d4efaf0fc1a.md) · *lex*
 - [Data centres could be source of heat for European cities, says Danfoss boss](a85a32a2-407a-42ec-930f-6809191236dd.md) · *technology*
+- [Poland tells Ukraine to exhume second world war victims despite Russia’s invasion](250d3a55-4cf6-444d-8972-bb28aad687c9.md) · *ft*
 - [Casa Monti: a refuge in Rome’s hipster quarter](b67b30a9-d41d-4327-9950-a6b0bb152be8.md) · *ft*
 - [Nigeria-based fintech Moniepoint gains ‘unicorn’ status](9bc03560-a958-4afa-b535-c2cbc9d58560.md) · *markets* (technology)
 - [How a Maggie’s cancer support centre saved me](f8e4688c-e100-4a85-958c-2b4ec3d8daf7.md) · *ft*
+- [Jean Tinguely exhibition review — artist who created poetry from motion](9d3ec5c5-b2e9-4726-a66a-d804b3e0b0e0.md) · *ft*
 - [Lib Dems lean to the right on tax proposals ahead of Budget](0df0e35d-8e44-4821-a5f2-c4ef4616507b.md) · *ft*
 - [One week to go: what is the state of the US presidential race?](9bb5f649-d54f-42b9-a0ed-cbf89a9b95e1.md) · *ft*
+- [America’s foreign policy has changed — and must remain changed](1c99b858-54d8-4220-983b-3394f120b7fb.md) · *ft*
 - [US realtors should grasp the importance of fee transparency](b19513c3-96df-4c7e-9dd8-ed01974a3956.md) · *ft*
 - [Battleshares ETFs aim to pit innovators against legacy peers](ef873088-3904-4b9d-a6a9-ced57e97617e.md) · *markets*
 - [Carried interest’s day of reckoning](5b4c84c6-750a-4073-8ef1-8221c60a2591.md) · *markets*
 - [Nigeria’s president summons Aliko Dangote over supplies to new oil refinery](9ebadade-cab9-4166-9107-00717caa602d.md) · *markets*
+- [Why Europe’s car crisis is mostly made in China](b95f9a64-c582-4367-9645-6a7106357849.md) · *ft*
 - [Spanish growth soars as Eurozone stumbles](eac9c198-1b33-418d-a239-a05538bd0056.md) · *ft*
+- [Inside the radical Trump-backing group behind Project 2025](8488e9b9-52be-4c0a-8c32-b2e1928de851.md) · *ft*
 - [Private equity eyes a deal with Rachel Reeves on UK carried interest](d8ef8e50-8155-4953-ac3b-c3742959beb8.md) · *markets*
 - [Why do people queue up outside luxury stores?](3e87a7f6-1958-4980-bad4-17b04fb19afe.md) · *ft*
 - [Vote with your ballot, not your life savings](16ba0608-4b96-4ef7-b399-95800306fd69.md) · *markets* (equities)
 - [Boeing races to avoid credit downgrade](5971c8e3-11ca-475a-91ef-2b1433ff9c06.md) · *ft*
+- [Transcript: Boeing races to avoid credit downgrade](bb1ebfef-689c-46bb-9f9d-2e7b6c2962f9.md) · *ft*
 - [The OBR should trust markets on the cost of quantitative tightening](dcea7102-f037-4521-9ce9-514c623f492b.md) · *alphaville*
 - [How contested votes and foreign influence are rocking EU accession](79d21f12-7cc9-47fb-8fb7-a7ac67f2bda0.md) · *ft*
+- [China loses third of its billionaires as economy falters](0895e824-baee-4bcc-bb68-28558050dd48.md) · *ft*
 - [FTAV’s further reading](5feddae1-fc7e-4f2a-b73c-302a8c9bbd26.md) · *alphaville*
 - [The Magnificent 7: place your bets](fb920f18-9251-4994-b71c-0825c602a8b4.md) · *unhedged*
 - [BP reports lowest quarterly profit since pandemic on weak oil prices](8fb34722-8b6d-43a4-aa09-20b743b6c70a.md) · *equities*
 - [Hizbollah appoints new leader after Nasrallah assassination](bac04b71-198e-4c4a-b800-70d4cedc428c.md) · *ft*
+- [Saudi Arabia’s wealth fund pivots from international investments](5004fbc6-23e2-4b9f-9885-14e1ea724ce2.md) · *ft*
 - [Kamala Harris warns of ‘more chaos’ under Donald Trump and vows ‘different path’](c5df0ec4-d55e-425a-bc52-79b2f49dd983.md) · *ft*
 - [Labour doesn’t know who ‘its people’ are](e219cdd5-9765-4575-af7e-b121607747a6.md) · *ft*
+- [How Callaway’s bet on driving range chain Topgolf went off course](d9ab4455-e191-497f-80a7-207a01d80ced.md) · *markets*
 - [Santander delays full UK results as it weighs impact of car finance ruling](d4928612-8c9d-4985-9fee-d693bc32c11e.md) · *ft*
 - [UK urged to send fewer offenders back to jail for minor probation breaches](bb5cf282-abab-4728-9bbc-26a1fba411c3.md) · *ft*
+- [‘Elite units’ or ‘cannon fodder’?: North Korean troops enter Russia’s war against Ukraine](f908deed-7bc5-4e8c-b20f-02d935beaaaf.md) · *ft*
 - [HSBC’s investors should not bank on its latest overhaul](9d7cfd7e-a3eb-4365-9cb3-22022e1f3302.md) · *lex*
 - [What to expect in Rachel Reeves’ first Budget](3ecaf8b4-bf68-4e92-893a-04b725ddc8ec.md) · *ft*
 - [Does Merit’s new moisturiser live up to the hype?](815b5c54-d7f3-4d1e-8dad-9f592f0978c2.md) · *ft*
+- [McDonald’s suffers second straight decline in quarterly sales](29097173-7389-4273-9364-17b140544960.md) · *ft*
+- [JPMorgan discovers 45 million barrels of oil](ce158d9c-64b5-421a-b21c-0b040f1c620c.md) · *alphaville* (markets)
 - [China arrests South Korean chip engineer on espionage charges](f6fc898d-9f3b-4aa5-962e-621ba450ddbe.md) · *ft*
 - [Jeremy Hunt attempts to block watchdog report on £22bn ‘fiscal hole’](3439bb80-3741-4aea-bb35-c12f2cc158eb.md) · *ft*
+- [America isn’t too worried about fascism](10b5a85a-4fab-4f74-9a6b-4f66b5366de5.md) · *ft*
 - [The Elements of Marie Curie by Dava Sobel — the physicist who took on the glass ceiling](02676e68-c8c2-483a-9bfc-8213865007ae.md) · *ft*
 - [House museums #90: Dora Maar](9a7cebfb-a690-4065-abd9-2de1c3454236.md) · *ft*
 - [Pharma and agritech groups push against biodiversity levy at UN summit](eece332f-a71e-4b7f-9a36-743aa041857f.md) · *ft*
+- [Does the EU have a strategy for gas?](880c1f34-022a-48f8-83fd-232a0074a7eb.md) · *markets*
 - [The elusive pivot from monetary to fiscal tightening](85980edd-2d35-4507-8f98-dd87da344aca.md) · *ft*
 - [Adidas receives €100mn boost from Kanye West settlement](f68c5644-2dc5-4269-ba15-607a0d83e56b.md) · *ft*
+- [Lucid introduces electric SUV as start-up seeks to reverse stock slide](67085d28-3cc8-41f4-9b3a-44304e6d2293.md) · *ft*
+- [Inside Donald Trump’s plans for the world](431cd2cc-d240-4494-b8a4-c281880e024c.md) · *ft*
 - [Viktor Orbán defies EU in backing Georgia’s contested election result](408ec9dd-c652-48f0-bd1f-a89b4b39ead3.md) · *ft*
 - [Rolls-Royce sells stake in mini nuclear venture to Czech utility group](8308e85c-96ab-4093-b920-623434289f0d.md) · *ft*
 - [How are investors preparing for the Budget?](ce8430e4-0bb1-4d3f-8703-53cc87369029.md) · *equities*
 - [Everyone hates the SEC’s bank bail-in take](1a2eb1df-a0cb-4f59-a6c9-9d9c4a1b423a.md) · *alphaville*
 - [Adani Enterprises profit rockets on growing airports and green business](c9fe5f16-ee48-46f0-98ea-3c13cc09765f.md) · *ft*
+- [Gaza aid falls to lowest level since start of war despite US warning to Israel](99488ed6-e3e3-4d07-9316-e236b3640ddc.md) · *ft*
+- [Over 100 sentenced for drug-related crimes in Belgium’s largest trial](0824bfcc-b21f-43f2-b252-3c58711ea66b.md) · *ft*
 - [Trump is the man who would be king](ef885f29-96a0-4255-a738-304e452609f1.md) · *martin-wolf*
 - [Mike Ashley’s Frasers goes from cheap stores to cheap valuation](93e2a8a8-ad3a-4e96-849d-76f6a76a9b71.md) · *lex*
 - [The problem with the term ‘global majority’](76acdaa1-5b23-4495-a214-0716027e7007.md) · *ft*
+- [Peter Thiel’s Founders Fund leads $500mn fundraising for AI cloud group Crusoe Energy](dbda689a-d3a7-4441-8dec-93042ca619a9.md) · *technology*
 - [JOLTS data shows continued softening but still robust labour market](d1675853-b4e7-44b8-bb45-a71e055b01fd.md) · *ft*
 - [Does Africa need its own credit rating agency?](1bbf3aa8-04b5-4292-8a64-06c136a22fb8.md) · *ft-view*
 - [Philips’ investors can ill-afford another jolt to their nerves](6b7a02c5-a2ef-405f-ba85-f4ff2f6da5a2.md) · *lex*
@@ -62,15 +85,22 @@
 - [A first taste of Taittinger’s British bubbly](eb70dc36-7c6a-4314-b4d2-fe1ce970bc8f.md) · *ft*
 - [Das Rheingold opera review — Munich staging is rich in detail and fantasy](d3c0df51-1a65-405b-966c-c1c9367ec5d1.md) · *ft*
 - [Metropolitan Opera’s Il Trovatore is cast with young, exciting singers — review](8ed6b76c-3326-400f-aa07-fc8b70734f10.md) · *ft*
+- [Endurance TV review — the story of Ernest Shackleton’s disastrous expedition brought back to life](f6ebdfcc-4fe9-407f-bfcd-145f377aaeb6.md) · *ft*
 - [Former bank boss in Latvia jailed for ordering killing of whistleblower](10139750-92e1-492e-ace2-0db5bc6c1a84.md) · *ft*
+- [Banks warn UK Treasury of risk of sector turmoil after car finance ruling](cba818b5-1e28-416f-a20e-bd8103881c0f.md) · *ft*
 - [Addison Lee executive admits to faking email in tribunal case](d04664d4-7fa4-4ec9-97d4-65af0da20307.md) · *ft*
+- [UK teenager accused of Southport stabbings charged with terrorism offence](365d4ab2-928f-4be4-a7e0-b9ee08af92e5.md) · *ft*
 - [Pfizer CEO defends performance after Starboard activist criticism](deebf979-5b8c-4ac7-9669-926a063fbca3.md) · *ft*
 - [Donald Trump says New York rally marred by racism was ‘absolute lovefest’](c53fa779-bf72-49da-89ff-e58d00897de4.md) · *ft*
 - [Pfizer’s guidance bump will not heal deeper wounds](a89a0ff4-e413-48f3-8fc8-953befd03c2b.md) · *markets* (equities, lex)
 - [US and Taiwan set for talks to end double taxation for companies](9218cfae-af74-4cc0-9b6e-b9017cdb7361.md) · *technology*
 - [Iran’s defence budget set to soar as regional tensions rise](851ffe91-1a60-4b57-a47b-857ca8415a80.md) · *ft*
 - [Can Boeing come back?](91d6fc91-615b-4199-9b71-2821575096ea.md) · *ft*
+- [Google’s strong earnings boosted by cloud computing gains](7f96d467-f59e-4350-8c0b-31011734c24e.md) · *technology*
+- [Ukraine and Russia in talks about halting strikes on energy plants](69a57022-aeed-4bfe-8ada-b2ccd38f162a.md) · *ft*
+- [Transcript: Can Boeing come back?](5d048a42-6300-4f23-b10a-a48627f03019.md) · *ft*
 - [FirstFT: Harris calls on America to ‘turn the page’ on Trump](56860a6f-3a3f-41aa-bb2b-2f90d7a79cb8.md) · *martin-wolf*
+- [Trump rally’s Puerto Rico slur lands with a thud in Pennsylvania](c5ab17e7-1ad4-4ce2-b8aa-10e90b20707c.md) · *ft*
 - [Google and peers weigh an AI prisoner’s dilemma](a1f40a03-64ea-4adc-b791-6a49d498dd29.md) · *lex*
 - [UK borrowing costs hit post-election high on eve of Rachel Reeves’ first Budget](a0a9655b-38e2-4177-95aa-b76710aad13e.md) · *ft*
 - [Correction: Andrew Wis­hart](68a5d0e8-f30d-4d68-b3e7-b45f33abbc38.md) · *ft*
@@ -78,21 +108,37 @@
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](0e4985a1-c81b-473e-a960-5f21ef014671.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](0e88ac65-c811-4339-87bb-1a6418951b21.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](18ed0d75-68d3-49f4-879b-5bc379e94999.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](1d131aa6-80bf-4bcd-971a-3d1d95ccd252.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](1e965d7c-ab2e-4cd2-8339-9463e58ce78b.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](22939153-5c3e-4238-b8c4-9791a9ae1b6b.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](2f6a061e-77ad-453d-9bd3-ebbff22cce92.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](399607ba-de4a-49a8-9d2d-b393aef5def3.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](39afd692-18fe-4268-ae11-b969675104bc.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](3c5d00aa-218e-41d5-aad4-78c9a292faea.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](3d73ea8b-797d-4a39-9705-2c8e94d988bf.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](4058ac3e-753a-4b57-9993-b7fbee668e3e.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](456d4a95-0f31-4998-95f6-0ea19e977199.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](4a64c768-fb0d-4415-954b-b55540086980.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](4d2e1e37-634d-4a91-90f1-5b3626f8ec0f.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](4dcc4bd4-86e0-49d5-a2b6-6da138ceead1.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](54d96a76-7e44-40c8-baf9-cc8cb5b0b03e.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](5c0741ba-558e-4140-8e58-dc2b499e122f.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](6f33b8c2-f0ee-4fb1-a2fa-68097025cc7f.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](731d2680-1e3a-4a6c-9f30-3ea5b88102ff.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](7639e7b5-df11-4846-82b3-15b9e599ce03.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](7768f09c-4db5-43ed-bdf7-2a0b46904f1d.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](7eceb21a-1fe4-4a21-9921-659f68b48f35.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](82511a63-0666-4441-b850-23bb64e57884.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](85f5de0a-5a85-495f-9ed1-4a58f27f950f.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](86836fd0-2767-4cd5-a435-dea052a64c10.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](8978b711-e8cb-4e30-85e3-0e3247245e04.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](8de5dc62-66df-4faf-b082-d566fc6e011a.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](8fe8dcf2-6564-461e-ab71-da93f8464d41.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](9387352c-1bab-4546-a578-b79ebb6d4c07.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](964dc19e-b524-4db5-8d1c-0b6c1147244a.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](99b82f83-f1f6-4625-8231-1a97f6fc06df.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](9a4eee69-31dd-4466-9738-d78931446375.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](9ed20358-47f2-4e5b-a37c-681bb8b7ce6d.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](a76c9a0f-1311-49ef-afa7-11ff670faf01.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](ae74458f-1c88-4ec2-962b-fbe9afa70e67.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](b2c3ce5a-41b9-4e9b-8583-173d9111b341.md) · *ft*
@@ -100,9 +146,14 @@
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](b3c852d5-aa21-4e36-84a2-9b46a892253d.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](b47b08f4-c99a-48a5-a219-362705d4982a.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](bc9a91e0-0108-4f54-b1f5-5b648d9f5223.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](be84dffa-1592-4258-9eed-6d7bd7d1ffad.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](c1f24b00-79a7-4091-b587-6af28dd8a299.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](c57020f4-acab-43a1-90de-77bb89275d35.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](d0720e1e-3bf6-4e19-b1a5-60d249316097.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](e278ea03-8f5b-46ae-85db-b1747d63039f.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](e9984739-804e-4f1f-8daa-395d6af4ef60.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](eabd748d-c8d2-48d5-968c-d3e9efbbe45b.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](f7b2243c-0fdd-4176-9b0a-83f6df309be8.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](f90dfa00-1813-4879-8f66-9ff3380a15c3.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](fdf15345-3509-4c88-a2b6-d476ceb29a06.md) · *ft*
 - [Reddit shares soar 40% as it turns its first profit](aea18498-5464-452c-a993-1173f48dc4b9.md) · *technology*

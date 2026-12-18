@@ -1,7 +1,8 @@
 # 2024-10-03
 
-121 articles · [October 2024](../README.md)
+139 articles · [October 2024](../README.md)
 
+- [Letter: Housing shortage forcing dairy farmers off the land](5a520be5-0357-4e04-97d6-6d17fd5e3f14.md) · *ft*
 - [Letter: Story that speaks to lack of co-ordination at the UN](d11e97fd-6a18-4222-993a-214e0a0fd179.md) · *ft*
 - [Letter: Parental rights ought to be motherhood and apple pie](921c75ae-f4e2-4561-b5ed-9016c649335d.md) · *ft*
 - [Letter: Sri Lankans have some reasons to be cheerful](7d505e33-79ad-46df-844c-adb1c9ff2dd1.md) · *ft*
@@ -13,6 +14,7 @@
 - [How virtual reality can help make us more human](b70e2fea-ca27-487e-bfcb-7c77ce05c0bb.md) · *technology*
 - [Belarus dissident fears ‘torture and death’ if extradited from Serbia](c6abb26d-65e5-4f05-98fa-5b40fc353224.md) · *ft*
 - [Is nuclear energy the zero-carbon answer to powering AI?](477fa0d4-fdea-4235-b8af-9cabd64a81f0.md) · *technology*
+- [Martin Lewis leads call for UK chancellor to prioritise financial inclusion at FCA](7bc0c89b-2f36-4c1e-87ea-7f9e221494cf.md) · *markets*
 - [The tailwinds for a European consumer recovery are building](fa206859-2214-4d07-a0dd-71f3593f8d92.md) · *ft*
 - [Sizewell C nuclear project hit by fresh delays as investment talks drag on](2a5d9462-b921-4577-82c1-4eb508775624.md) · *ft*
 - [We need a plan to revive Canary Wharf](3f8e5eab-0ba8-4b89-9ca0-b10909c733af.md) · *ft*
@@ -28,6 +30,8 @@
 - [OpenAI poses new investors an intelligence test](55fac2af-8eac-4214-ae15-f5ce349c1a9e.md) · *lex*
 - [Can Labour find a way out of its own Budget traps?](10e2a75e-bb25-4b36-834c-08db3c4e8e61.md) · *ft*
 - [Why the US can’t impose its will over global trade in electric cars](6f2ebd4d-b3a7-442c-92cb-6f6307b9499e.md) · *ft*
+- [Transcript: Israel presses its military advantage](3a2abccc-6743-4030-a92d-2b767d517f30.md) · *ft*
+- [Why the EU fears a major war in Lebanon](0fd54080-3806-429e-82d2-67a20a3e5007.md) · *ft*
 - [Former Singapore transport minister sentenced to year in jail over gifts](0becf3a0-af35-44c2-88d6-23f49b167f1e.md) · *ft*
 - [What we mean by ‘recession’ matters](b0a7019a-00d1-4c48-a8cf-8c007da6358b.md) · *unhedged* (markets, equities, martin-wolf)
 - [UK consumers in ‘good shape’ ahead of Christmas, says Tesco boss](6f6a448a-f33e-41bf-9174-f1ea656b7461.md) · *ft*
@@ -50,7 +54,10 @@
 - [The Baton and the Cross — Putin’s cynical co-opting of Russia’s church](afda9cd3-b735-46e9-8922-25f105465f7f.md) · *ft*
 - [Why selling gilts on the blockchain is just a token gesture](58ee04f3-f961-4a6e-8c83-ea81e62c2b21.md) · *lex*
 - [Artists pitch in to raise $1mn for Kamala Harris](1c9889d6-e123-483e-a192-cbf4e6e28a65.md) · *ft*
+- [The conflicted investment case for defence tech](791a26fa-fca1-4293-bf87-787bc62c9f58.md) · *technology*
 - [Upper Crust owner SSP blames Paris Olympics for slower Europe sales](439c134c-2b6e-40f9-a279-225794daa19e.md) · *ft*
+- [Mike Kelley at Tate Modern — a dark answer to Pop Art](52859e46-7cc3-40f0-946a-0b4d630ab216.md) · *ft*
+- [Can London make itself at home on the South Bank?](c2d20258-970e-4065-bb7a-fecfb1465c2b.md) · *ft*
 - [What a Middle East oil price shock could mean for US consumers](f5a09e73-f986-4039-9ca0-055c5e9d8a33.md) · *markets*
 - [UK gives Chagos Islands to Mauritius to secure military base](eb0f14df-0758-48e6-a4d8-9e79f3cffb7c.md) · *ft*
 - [The price of private equity may be too high for Asda](d9017314-1385-47b1-8659-4bfd9c80c082.md) · *markets*
@@ -74,6 +81,7 @@
 - [Small but important steps in EU-UK relations](18d72b3f-d7c6-4184-bf27-3fe3c64abed1.md) · *ft*
 - [Revolut urges Meta to share cost of reimbursing fraud victims](409d08c7-24e2-41ec-a758-44c6d68cddbb.md) · *technology*
 - [Radar shows scale of damage from Israeli strikes on Lebanon](e646b893-e793-4053-81ba-50b6fded62e8.md) · *ft*
+- [Steinhoff’s former finance chief sentenced to prison in South Africa](36f1baa3-5c67-40c7-be93-56472870771b.md) · *ft*
 - [Anglo American chief says not ‘inevitable’ buyer will emerge after group slims down](75977fe1-6e18-427b-8a3e-9e7bac445c12.md) · *markets*
 - [FirstFT quiz: the week in news](8936abe0-d897-4e0c-ba18-bf4368ebc159.md) · *ft*
 - [The Battle for Laikipia film review — when Kenyan herders and white landowners clash](55c49ef0-009e-4daa-a505-ab0975bfec4f.md) · *ft*
@@ -81,6 +89,7 @@
 - [A Different Man review — a bravura tale of boy meets girl meets doppelgänger](93f88419-3592-4285-89c0-c13bfd2c3a6b.md) · *ft*
 - [MPs to get free vote on UK assisted dying bill](c10fd67b-50b6-4943-bd16-fa7d9fa8e878.md) · *ft*
 - [Britain’s farewell to the power of King Coal](64b33148-0ae6-442d-8cc5-8467a944b347.md) · *ft-view*
+- [JD Vance ‘crazy’ for refusing to accept 2020 election result, says Republican Senate candidate](57047d22-0c9c-4ac0-81bb-113b66d8103e.md) · *ft*
 - [Italy seeks to raise more windfall taxes from companies](3e5c6fc2-60fb-4e91-b5f4-1a6dcb9d4ec9.md) · *ft*
 - [F1 tycoon’s ex son-in-law on trial over £200mn money laundering scheme](644bfadb-dc17-4065-afc1-4d3e5b1348d2.md) · *ft*
 - [Warning over tax self-assessment ‘time bomb’](4d7253a8-b4a4-4086-bf5e-b0c64c897227.md) · *ft*
@@ -94,22 +103,31 @@
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](130e0a15-5a52-4b9a-b189-2fe189580ee8.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](1d4b8039-0671-49bb-993e-e279c98b2a16.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](256daf18-4bac-46db-a1ee-447f2193e088.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](2fc61091-f0de-443a-85f5-1d4bd4f40d06.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](3261fc5f-c38d-4320-a0d7-addad7c9d758.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](36246d82-9a0e-43f9-aabb-f48556b3305b.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](3c86ae06-85df-496b-88cd-e615ca837a76.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](3f9265e0-f0e4-44dc-93ea-48827921cb3c.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](417b0412-547c-43dd-bb38-ae4cb7bb171d.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](4333445b-3c11-4367-aa0f-dfa805d8bc24.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](445d2671-8651-4b6d-9817-d6696613fc4d.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](45e58adf-d0c2-4c14-81e8-0b2856713e31.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](48ed2fc5-16fe-4e1a-b8ac-7e3ef40ba3b0.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](4f8f5397-528e-420c-ae27-0b6dccaeb877.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](61b0bf8f-2f65-4627-9f40-5820e20c9340.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](627e0c31-1fff-43de-b2dc-5498975ed5ba.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](631373c8-316e-4dcd-a42d-a94ed5dbf248.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](65d32fd9-13c7-44db-98f5-5aece58a0590.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](6b98ba0d-0158-41b6-ba50-695127833109.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](710cf842-4a66-41d8-8189-3aa3a9f3306f.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](79d5dfc7-ba7f-4334-ab14-9453c112646a.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](7beafb1f-e38d-4fae-a2f3-03509ad7a349.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](85da1e83-c30b-4c7c-b44c-d9b5bee4bdcc.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](8d9d85e9-89af-4d08-b74c-5cc0027e99a2.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](b41e4e95-a07e-414d-970f-62d96ad128bb.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](b45c3e80-7889-4f1a-81e3-3e7532445fd0.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](b6c552e8-7538-4435-a868-1c37e19d3e3a.md) · *ft*
+- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](b87aa340-5f53-4db1-aaab-528e5c662b88.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](bd50378c-7058-4c00-a7a8-d559c90204b1.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](c4bab644-c41e-488d-89f9-9f325230ded5.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](cf86e72e-b53f-48d0-94f1-736675c8f095.md) · *ft*

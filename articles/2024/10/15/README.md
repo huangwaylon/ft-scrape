@@ -1,81 +1,129 @@
 # 2024-10-15
 
-98 articles · [October 2024](../README.md)
+163 articles · [October 2024](../README.md)
 
 - [Letter: A few caveats about ‘new and rare company model’](d020e1ba-db5c-4a31-b918-5158ffb18387.md) · *ft*
 - [Letter: Google should take heart from break-up of AT&T](14d03c77-b0d1-43c8-9c9e-baf0d08e6a9d.md) · *ft*
+- [Letter: Two key questions for this week’s investment summit](0534cfa5-a757-4fc2-abc0-9eef6dc13247.md) · *ft*
 - [Labour’s UK summit aims to attract foreign investors](4357f772-b9b8-4f93-8771-ca715dfe9538.md) · *ft*
+- [Letter: Obsession with pylons shows the UK has its wires crossed](e414a15d-ee6d-4e2c-afcf-2d38760e7046.md) · *ft*
+- [‘800lb gorilla’: luxury brands battle China’s hit grey-market app](4d3e4325-7f80-4768-a2a7-d8a28a795f28.md) · *ft*
 - [Ishiba’s election gamble: Japan’s train-loving PM fights to keep LDP on track](29e50cb9-3d66-4323-acac-83fb52374372.md) · *ft*
+- [Buzzing Milan aims to entice London’s bolting non-doms](d5b92850-fb62-4a42-8d86-ea3f255f0dc1.md) · *ft*
+- [The rich should beware their staff biting back](f0c367c0-fd77-4654-9b0c-8373d67b565d.md) · *ft*
 - [Pressure builds on Beijing to boost economy](1978e478-d851-4432-b8ad-ecd6141681a9.md) · *ft*
 - [JPMorgan rewrites laws of finance — with some help](2bfaf5f3-09ff-4e5b-a985-994454627518.md) · *lex*
+- [Head of Saudi tech institute pledges to limit China AI collaboration](1652e551-dac7-40a5-9621-7453d13af613.md) · *technology*
 - [US election bets surge after court lifts ban](0bfa5288-ecd2-41d1-9c1f-ac84e0c43c65.md) · *markets*
 - [Beijing calls for Pakistan to step up security after attacks on Chinese workers](80618eb8-2de6-4be1-b660-7b8316482b6b.md) · *ft*
+- [Flutter chief warns on US betting tax rises](7f1dc5fa-28da-46ba-b305-36c02f17b160.md) · *ft*
 - [The skincare wisdom of Emma Lewisham](2eba6699-1154-43e6-b340-da89b4cbd849.md) · *ft*
 - [Podcaster Harry Stebbings raises one of Europe’s biggest venture funds](7b553b44-7c92-415c-979e-5b500bb8108f.md) · *technology*
 - [The Scapegoat — a sparkling life of the Duke of Buckingham](ef6ad539-7024-45ae-87d5-899b09f2ce2b.md) · *ft*
 - [Sparking joy: the best fireside accessories](a8027e8e-a0b9-4e92-8794-50b49dcd9d76.md) · *ft*
 - [Rise of Gail’s shows big British appetite for craft bakery](8a68a240-a6bc-4370-8773-dea2063b4e69.md) · *ft*
+- [The sperm donor bros of tech](01d247cc-f74a-4f40-a17b-24ed532c8f81.md) · *ft*
 - [Meet Alex Gerko: ‘king of the geeks’](cfee5069-1259-4752-a4c1-da892c58be31.md) · *markets*
 - [From hairspray to Heineken: the Kremlin ally snapping up western assets](52e5e588-76b7-4d29-b96e-a72aa87f72d7.md) · *ft*
 - [Poland’s Donald Tusk rekindles EU migration debate](b59183cc-1d6e-4459-9910-31b536f1e208.md) · *ft*
+- [Back to the (retro)future: Carlo Scarpa’s Modernist Venice](9e5baff6-6e37-41d4-ba84-6ba560733a5e.md) · *ft*
 - [Georgian president says pro-Russia ruling party ‘rigging’ election](e71b7f6c-3b31-4e02-abd3-3a06a940a6e4.md) · *ft*
 - [Transcript: Pressure builds on Beijing to boost economy](0386e893-2cf0-489b-99af-47592d02fd4e.md) · *ft*
 - [The boom in home schooling](364a65cf-4ec1-4f65-ba17-d7cf7ebb4b1a.md) · *ft*
+- [Call for entries: Asia-Pacific Climate Leaders 2025](6704ae5d-005b-40e4-b3c7-eb0f2ffcb9da.md) · *ft*
 - [Maverick Sabre — singer raised on stories of resistance](3c8cd5cc-9b0c-4368-8e86-9348f9634fc4.md) · *ft*
 - [Labour donor to back Tortoise’s proposed purchase of Observer newspaper](ca602c78-a0d8-4869-82b1-b8cb5fe722a1.md) · *ft*
 - [Israel ‘starting to implement’ north Gaza starvation plan, say rights groups](c0c9e82c-3c83-4bda-a7f9-157ce32d8c12.md) · *ft*
 - [How Kamala Harris makes power dressing modern](7f936c51-ea10-425f-8c93-b577669d2b80.md) · *ft*
+- [Israel races to supply anti-missile shield](5b884be4-c883-421b-89d6-32cf860e97df.md) · *technology*
 - [FTAV’s further reading](83482570-ade5-4556-b211-161fbedf6778.md) · *alphaville*
 - [The great British gilt tilt](71fd3940-9dca-401c-a0f2-d7fe145b93d9.md) · *alphaville*
+- [Finland warns of increasing Ukraine fatigue among distracted west](47055a08-7058-40bc-adfe-facd4371a723.md) · *ft*
 - [Israel assures US that retaliation against Iran will target military](30a8a233-1c72-4d95-8e5e-55f7ae92e7bc.md) · *ft*
+- [EU ministers nod to support for nuclear energy ahead of UN climate summit](9bcc122b-b8b2-4fa1-b7a7-6093aaacfacf.md) · *ft*
 - [UK wage growth falls to 4.9%](a4f5aeed-7b73-46a0-af41-88ede9dfa611.md) · *ft*
 - [Sustainable fund specialist Robeco launches first ETFs](162c0f38-8d7c-4085-b966-c1ff281fcbf7.md) · *equities*
 - [North Korea blows up roads to south as tensions mount](849ba554-b260-4518-b637-402a08587406.md) · *ft*
+- [Jane Street interns make more than Keir Starmer and Jay Powell](216eb75a-f856-496d-8e02-c8cb73269548.md) · *alphaville*
 - [UK labour market smooths path to a rate cut in November](ba538869-5298-4eee-ad8a-e07b622a6306.md) · *ft*
+- [Swiss regulator orders UBS to bolster emergency plans](1ec412ed-7e84-4821-93bc-a1cb9a7b54e8.md) · *markets*
+- [Bellway says Budget ‘mixed messages’ hurting UK property market](b5b01f90-9a6f-41c1-a159-367f1e7c4236.md) · *ft*
+- [Alex Salmond’s death leaves Scottish independence cause further adrift](e2ccaf01-53d5-4b99-b895-300dab5d3a72.md) · *ft*
 - [Uber CEO Dara Khosrowshahi | 5 Questions](404b04a4-b76b-4d57-9396-2902b823c30a.md) · *technology*
+- [$1bn US battery plant plan shows race to reduce reliance on China](2762a7ae-bee5-47bf-92a4-6b40e4898ff6.md) · *ft*
 - [Rachel Reeves should not appease bond market vigilantes](41de7341-b0dd-4456-b83b-b036e76e2e6f.md) · *markets*
 - [European refining adds fuel to oil majors’ fires](ba867b45-90c4-4f3d-8e02-a8b5bde0a4e6.md) · *lex*
 - [The inflation risk for emerging markets](55315ca7-372d-480d-8513-f1501f73207a.md) · *ft*
+- [EU and British energy groups call for rewrite of post-Brexit trading arrangements](84fcf326-28be-49fa-ac47-4e22452918db.md) · *ft*
 - [France calls for tighter monitoring of Russian gas exports to EU](b3d6dc84-b17c-4c2a-a32e-d18d58fcc3fb.md) · *markets*
 - [UK must show ‘swagger’ to attract spending, investment minister says](502b931f-a30a-4d68-a606-47d8a79e80ba.md) · *ft*
 - [Sophie Bille Brahe heads to Murano](44eef9cd-aa2e-47e7-8428-aa7409198cb0.md) · *ft*
 - [Global public debt to pass $100tn this year, says IMF](6833f2ab-1741-441f-affd-ecfbedeae498.md) · *markets*
 - [Is Tesla losing the robotaxi race?](5c6a433b-7aab-47f7-a510-0fe81019b80e.md) · *unhedged*
+- [Giorgia Meloni targets banks and insurers to raise €3.5bn to plug Italian budget](f0f9c0f3-4efe-456d-a8e9-1994cc7dc65e.md) · *ft*
 - [Euro falls to 2-month low as investors price in interest rate cuts](89e7065d-f6e0-4cda-9254-8d69d7257070.md) · *markets*
+- [America’s dead-heat Trump-Harris election](84c32d7a-4beb-44b5-b72a-73924bd69707.md) · *ft*
+- [Hofesh Shechter’s Theatre of Dreams is dazzling but directionless — review](45431664-cf0a-4d91-a162-89f60b47091f.md) · *ft*
 - [Dance with deer at Manhattan game exhibition Group Hug](1b3c4c9b-f553-41d1-bc42-b83dbbe3a810.md) · *technology*
 - [Rivals review — star-studded Jilly Cooper adaptation is puerile, gratuitous and an absolute riot](78eb0412-8adf-4b9c-8784-a1d25259129d.md) · *ft*
+- [Is LNG worse for the climate than coal?](ae59729d-48f8-4b10-be3d-a41f7d13295b.md) · *markets*
 - [‘More Neutra than Neutra’: how to upgrade an architectural gem](79b091b7-4943-4d91-b98c-0205c815c30d.md) · *ft*
 - [The FT Alphaville pub quiz returns to New York City this November](7ae36159-300d-4f4c-87f0-9b9678a5f9d9.md) · *alphaville*
+- [UK to raise bank ringfencing threshold to ‘improve competitiveness’](327ef4f8-9819-4f39-b15b-4c3d5e22c77b.md) · *markets*
 - [Goldman Sachs profits jump 45% to $3bn after trading boost](bd69fd6d-672a-4ed9-aad2-a54b0dfb42d7.md) · *ft*
 - [American interest rates need to rise](fad1e834-0ae4-40ca-9d0f-b395e4d8af2d.md) · *martin-wolf*
 - [Boeing seeks up to $35bn to bolster its balance sheet](bbfb84da-c247-4374-8a2f-d5bb9bbde868.md) · *markets*
+- [Australia to ban ‘dodgy’ dynamic pricing after Green Day furore](4d05d52a-9af5-4d42-9895-a59298f8e47f.md) · *ft*
 - [Hurricane Milton payouts likely to hit $36bn, according to risk modellers](893b7dd1-b3ec-49e9-a293-17c4b8a59798.md) · *ft*
+- [France warns it could block €15.5bn Sanofi consumer health deal](9fc201f7-6416-4015-9eec-6c901ae4a67d.md) · *ft*
 - [Citigroup and BofA join other big US banks in beating gloomy forecasts](4f3e9cd7-d663-4173-9164-186ef382b860.md) · *ft*
+- [‘Chess queen’ stars as world’s best compete in London](30008001-b17d-4bf6-b746-cd1619e3ff84.md) · *ft*
+- [BBC to cut 155 roles from news operation](7a7f0b05-a02e-4ace-ac75-56d9ad781272.md) · *ft*
+- [Inside the multimillion-dollar effort to contest US voting procedures](afed0291-d4b0-4ab6-94d2-39589818b9d3.md) · *ft*
+- [Crude oil tumbles as Middle East fears recede](720bb920-a546-4f5a-b77e-5328419037bf.md) · *markets*
+- [France pushes for ‘flexibility’ on EU car emissions rules](a2385e5d-32b3-468d-9abf-7c2e92983457.md) · *ft*
 - [Mitie boosted by summer UK riot response](a1cfa81b-9ba9-4553-8669-da25b4735ea0.md) · *ft*
 - [Reeves aims to close £40bn funding gap as she plans tax rises in Budget](a209fbc7-1c35-478b-8a87-b8d4070e736a.md) · *ft*
+- [UK tax rises acceptable if part of pro-business Budget, CBI chair says](5a10e8a9-5e6f-4c7d-938f-e07cef31c9ba.md) · *ft*
 - [The Fed should beware declaring the war on inflation over prematurely](7a00f62a-66e0-4af2-b86f-9e888188acf2.md) · *markets*
 - [ASML shares drop sharply after warning on semiconductor recovery](3b11018f-960d-442f-8dc7-ed6b555d87f6.md) · *equities*
+- [UK’s clean power 2030 target unachievable without reform, warns National Grid](6420fe0a-d607-4ae1-a38c-1aab40e20f77.md) · *ft*
 - [This UK recruitment downturn looks set to last](6d31bb16-9149-4da4-8a88-133369eef58d.md) · *lex*
+- [Founder Anne Wojcicki races to rescue 23andMe](7751bc99-132c-407d-ac97-626fbb01855b.md) · *technology*
 - [Israel has ordered evacuation of quarter of Lebanon, UN says](d690f2ab-a725-47ec-ba46-20611113b77e.md) · *ft*
+- [A messy but vibrant show from Ms Lauryn Hill and The Fugees — review](2537717e-4860-49b6-9c55-28528c325f2e.md) · *ft*
+- [Five green gadgets to buy now](6998ed68-4ec7-4b0f-8636-14b58cf0198d.md) · *technology*
 - [LVMH shares down 7% after warning of ‘uncertain’ outlook](e3d4a21c-308e-4dda-b3a6-119e0d2c397c.md) · *ft*
 - [China’s economic ills are serious but not incurable](553b106c-2bba-4f90-86d6-8496fc9cf902.md) · *martin-wolf*
 - [The UK should resist calls for infrastructure public ownership](daafcbfa-583d-4bb7-87e5-445cedbde744.md) · *ft*
+- [UK water companies face struggle to raise equity without bill rises, Moody’s warns](e8f78246-d486-4adb-8a3b-4b011b4bade7.md) · *ft*
 - [The gang Canada claims is linked to Indian officials — and a high-profile murder](1e86ead4-528c-4ef7-be76-65e33d7fe549.md) · *ft*
 - [Elon Musk’s feat of engineering](98671d75-424c-4623-92cf-2029bbd9c95f.md) · *ft-view*
+- [US warns Israel humanitarian crisis in Gaza could threaten military aid](aa5fb16e-a25d-4d05-95ce-670b78d4e2de.md) · *ft*
 - [Are emerging markets back?](2799071d-b44b-42e3-8f2b-7ea16eceb2b2.md) · *ft*
 - [American love of credit cards will blunt instant payment appeal](eb1d1ba3-43fe-42c7-8cbb-e75011316419.md) · *lex*
 - [Kamala Harris targets Black voters in bid to regain momentum against Donald Trump](55c77aba-30f6-4262-88d9-44c1f4a17a5d.md) · *ft*
 - [Transcript: Are emerging markets back?](99922b56-83a9-4403-86a7-b69f71c9b58d.md) · *ft*
 - [Starboard-Pfizer battle strains Guggenheim’s relationship with drugmaker](1546d1e6-3bd6-43d8-b17a-919308096ef0.md) · *ft*
+- [Elizabeth Line wins UK’s Stirling Prize](0fd144d0-5d99-4b42-9671-1a45298a5ea6.md) · *ft*
+- [Donald Trump pledges to impose sweeping tariffs on imported cars](5740e33b-5105-4c2c-ac91-73c4f5b2e8c0.md) · *ft*
 - [FirstFT: Elon Musk backs Donald Trump’s election bid with $75mn donation](811da55a-e67f-4f11-b3e8-68f807f9ca56.md) · *martin-wolf*
 - [Why the pandemic couldn't kill the 100-hour week](f42571ea-d41c-4730-9ad6-b7919c351beb.md) · *ft*
+- [Has Boeing done enough to avoid the credit rating junk yard?](d39c8a8f-9f78-4b65-8344-3b4b7cc4fcb9.md) · *markets*
 - [Mexico’s Claudia Sheinbaum pitches certainty to wary US investors](8c65e3e9-19bf-4f57-bb4c-06721353e251.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](01781c04-9e88-4ddb-ab9d-9fbc05f7ef5d.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](02137f77-db52-456a-b928-71666920af12.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](0543fee2-a5c4-4632-8ff1-ffac07496536.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](18414d0f-5e54-4dfb-8c50-2a9e35873f91.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](1f793455-3a09-46bc-b532-810529c4ceee.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](272c617c-e774-4c30-8fcb-3a293e2e28b5.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](294bc6de-ff98-4b81-9f0b-c4f21f2c07b6.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](2bd1b3fa-0bb4-4844-87e6-2e292b3cdb41.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](346149c0-3269-4f75-bc6d-ba5a67d5548f.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](391f085b-0f29-4f6e-9a23-07d3459e678e.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](3ab0fe8b-af48-46b7-8359-c201fa38ef26.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](3e69eb67-cd11-4f0f-8e99-d11fcd42033e.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](40d3dbbb-9ed1-4cba-b80d-b63847fd62ad.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](4831f757-e09d-4bc7-95d3-e08090d3971e.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](5a1474f4-0f87-432d-9682-7fa7b9d93876.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](5be25ebe-bb00-4425-949c-6422f8ac0e4b.md) · *ft*
@@ -84,18 +132,35 @@
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](79c5383c-755e-41cf-b1f2-8637d3d34bb0.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](816023bb-c2d2-465b-896a-1e83a214308a.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](832824f8-68e4-434a-9b7a-e179ec67a1e1.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](86de4adf-7584-4f1f-b035-26edbdd183d2.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](877c9ee6-395e-4680-a673-99bf65451048.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](892c9aed-b641-4c97-85d0-4800a08fb362.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](8b19561d-9b93-4ee5-97ec-d4440908aa19.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](8c2aa377-e0a2-4b74-b659-8d3be3bebd11.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](8d493b20-5b5a-4707-b1c7-2c5558c22af4.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](91fcc0e0-6a21-41c5-b321-212f25df4f11.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](98636cd3-3f71-4ad5-a4ca-2bd45597216d.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](a726c6ee-9f9a-417e-943e-5132c5ed0cf9.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](aa69abc6-2c85-43e2-9ce1-0202ffd88f26.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](aac64a2a-5d1a-4bc7-8cb8-02874e19e0ba.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](b7e1d815-026d-418c-adbb-3470890064c8.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](be2e7df1-c614-4172-bb2a-4db54d82d4b3.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](c1d65349-e373-4b51-8b68-9233de4e779e.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](c31bcc7c-e09e-49a1-9282-1471fc39037b.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](c4fa71e3-f1fb-4fa9-94a6-2c79ce9a90fe.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](d278c326-54dc-4833-8f63-31d1a4cc75c1.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](e09cbd49-90ce-4fcb-909c-a69eabc4ee63.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](e2e4b699-97f0-4ddc-9ac7-15d7e8e9aea0.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](f739e486-f3d8-44cd-8912-2ca29e36fc5c.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](fa179bb5-b5ea-4c0d-b475-2e9df19ed782.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](fa61d743-3db8-4eb4-b13c-a288951da07b.md) · *ft*
+- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](fd16cbdb-63ef-4ec0-b136-e0c70b08160b.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](fef6a437-c601-4f37-a2ba-b3fc4542b169.md) · *ft*
 - [FT Crossword: Number 17,869](b6053c85-b8f3-4ee7-86cc-a5f0040d42e8.md) · *ft*
+- [Letter: How Labour can rouse Britain’s entrepreneurs](7afe129a-3f47-46ba-bee3-96cb304405e8.md) · *martin-wolf*
+- [Letter: Growth of private credit — we’ve been here before](fd69bf3c-0726-4451-b1a3-3a385e87067f.md) · *ft*
+- [Letter: What about more balance in the FT’s China coverage](ff123297-82d8-4360-a431-91e273710b82.md) · *ft*
+- [Correction: Kirsty McLean](c689887e-e9f8-412e-b456-37fd1ae3f737.md) · *ft*
 - [UK ministers pledge crackdown on rising car insurance costs](1164c540-ac3f-4ae4-b646-6668cbd89e2c.md) · *ft*
 - [Wealthy non-doms lobby UK for Italian-style tax regime](72a27d71-eb56-4c92-b9f0-555a54644a19.md) · *ft*
 - [Letter: If only gilts were as easy to trade as US Treasuries are](b5572a04-317a-473d-bf58-6a6fc4a56e5d.md) · *ft*

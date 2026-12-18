@@ -1,19 +1,29 @@
 # 2024-11-20
 
-81 articles · [November 2024](../README.md)
+169 articles · [November 2024](../README.md)
 
 - [Letter: ‘Comparative advantage’ is an outdated principle](4845674e-5030-4fc7-8381-4e5e48d7e4b9.md) · *ft*
 - [FT Crossword: Number 17,899](0cc453fb-6015-47a8-a6cb-ab5fc647e90c.md) · *ft*
+- [Faulty data overstates surge in UK economic inactivity, finds report](f800bdd1-120d-4fb2-a63c-8aa33c6485d5.md) · *ft*
 - [Letter: Trump will choose pacifist route in the Middle East](0800f04f-1985-4fad-ba54-bc9c314de829.md) · *ft*
 - [Rio Tinto report shows increase in sexual assault](848d008b-9465-4d56-9fb3-242850e8ccfe.md) · *ft*
 - [Milan beats London and New York as home to most expensive shopping street](65a6df6d-8e78-44a9-8690-bf2fa93d7fcc.md) · *ft*
 - [Correction: France’s timely response](e7bc6af5-bdc2-4033-a10e-f0f6e93779d2.md) · *ft*
+- [Correction: Brit­ish prime min­is­ter and Chinese Pres­id­ent Xi Jin­ping](26c7d3d4-d1db-4847-8c1f-df86ae81c12c.md) · *ft*
 - [Correction: US’s trade defi­cit with Viet­nam](120c9448-b19c-4575-bfce-5759980f86ae.md) · *ft*
 - [SpaceX abandons attempt to catch Starship booster as Donald Trump watches](86a649a3-564e-4aa5-b1df-07ee7c4a3952.md) · *technology*
+- [Transcript: How to get the long-term sick back to work](331f7c04-4cee-4599-97e5-6d535fa1fa6e.md) · *ft*
+- [Marc Rowan emerges as a top contender to be Donald Trump’s Treasury secretary](cbe0e1a1-c6fa-49f0-9a8a-47499b9ad0fb.md) · *ft*
 - [Transcript: Disinflation, demographics, Doge](8db48f7e-d74c-4021-855d-218c0b9acd73.md) · *ft*
+- [Comcast to spin off cable TV networks and drive streaming growth](7203c9c3-6260-49b7-9aaf-10171049c04c.md) · *ft*
+- [Gautam Adani takes on plan to redevelop Mumbai’s biggest slum](9bafa390-bf42-4689-ab20-2566f732acef.md) · *ft*
+- [UK adviser reaps rewards in shifting industry landscape](f234b538-67ee-4a2c-bf02-f814c7073427.md) · *ft*
 - [Hong Kong media tycoon Jimmy Lai denies foreign collusion in security trial](b1c079e8-b80d-49af-8c47-fcd4af3d6396.md) · *ft*
 - [Ukraine strikes Russia with US missiles](b06e51bd-1879-4a2b-8ae7-e11524b705db.md) · *ft*
+- [China’s economy braces for Trump](2e184d12-5b2d-4bc4-960e-9bea27483a7d.md) · *ft*
 - [More than ever, Europe needs growth champions](db232c49-0d10-4246-974d-2a2a13238bdc.md) · *technology*
+- [Shapewear is coming for men](0d58b0e3-4cda-422d-ad9e-577d1e772bf7.md) · *ft*
+- [Even brands built to last need a nimble strategy to thrive and endure](58aa9dca-5108-4d0a-9fa9-59c0618f63fb.md) · *ft*
 - [Costco’s Netflix moment: a warning for higher-rated stocks](1baf767e-e4a5-40b8-83a0-fdff8fee0e7b.md) · *equities*
 - [Best books of 2024: Fiction in translation](bbaf95ff-5f37-4924-9add-4699ca7dee8e.md) · *ft*
 - [Zaho de Sagazan, the chic saviour of French chanson](79928b05-1982-4ded-a408-3945c5165738.md) · *ft*
@@ -21,9 +31,12 @@
 - [French tech proves hot ticket for festival operators](2dcb13d6-080f-4eb8-a111-77572a04970a.md) · *technology*
 - [Best books of 2024: Economics](d5fa4853-bd5c-435f-9464-82a2a4dd5232.md) · *martin-wolf*
 - [How oil ‘wildcatters’ ended up in charge of Donald Trump’s energy policy](63e6ef98-363e-435c-9621-c628086300d0.md) · *markets*
+- [Italy puts brakes on ‘reckless’ e-scooter use with new helmet and insurance rules](c5079591-172d-4152-b376-64bae2c444f3.md) · *ft*
 - [My Brilliant Friend Season 4 TV review — richly detailed Elena Ferrante adaptation ends in closure and hope](6c9669ca-4587-479d-ada6-23b5abd75f2b.md) · *ft*
 - [Keir Starmer to visit Saudi Arabia and UAE to try to secure investment](ad068a9d-220d-4500-8c3d-385bff243e58.md) · *ft*
 - [Transcript: Ukraine strikes Russia with US missiles](12ff2995-b661-4fd6-9fe1-aa050281f6d5.md) · *ft*
+- [Canada imports US electricity as droughts curb hydropower](fd1c8647-12fa-49af-904d-d85570b985c7.md) · *ft*
+- [Austria set to open way for Bulgaria and Romania to gain full Schengen access](7805349d-2406-495a-b50b-b2bdaad5c78e.md) · *ft*
 - [Middle East looks to Saudi Arabia to rein in Donald Trump](8f89fd03-d53c-4e06-9531-2048b8a862b5.md) · *ft*
 - [BlackRock and Amundi zero in on concentrated ‘mega-cap’ ETFs](ae6d7cdd-9742-402e-ae66-429eefc8e7f3.md) · *equities*
 - [Palantir becomes a ‘Trump trade’ as investors bet on higher defence spending](f583fa72-858f-418e-b17c-67cad1f2c10a.md) · *equities*
@@ -31,55 +44,130 @@
 - [The new Republican war on science](3226f9d2-6b7a-4441-a9b9-14e0485ffe97.md) · *ft*
 - [‘Trump bump’ makes Paul Taubman Wall Street’s newest billionaire](4887d9bf-d1cc-4109-972f-7bc0c427cd64.md) · *markets*
 - [Germany finds itself in a predicament of its own making](6c06d3ce-83a0-4837-9f6b-6f4464279875.md) · *ft*
+- [Time to plump for a built-in sofa?](a58870d7-b2ec-4a57-ad8f-0667180f60a7.md) · *ft*
 - [Klarna’s US listing is a sad reflection of Europe’s failings](a4488d86-c60d-4236-8531-b47b61135478.md) · *markets* (technology)
 - [Start-up ProRata.ai valued at $130mn after signing up UK publishers](c917a1e1-60a5-42c5-9158-6199f8a1f9ab.md) · *technology*
+- [The holy trinity of Trump stocks](c4e22541-c30d-4d7f-89ea-ca956a6e1e4b.md) · *ft*
 - [From vinegar to pet scans: Italy’s nimble and dynamic family businesses](d0aa3471-8a11-4487-81f1-8b6dfdd0f2d3.md) · *ft*
 - [Investors need to know when to put down the phone](37563989-0e46-4fce-a927-dd8991a120a2.md) · *ft*
+- [Can I avoid disruption to my child’s education?](e868ba9e-6363-4cd1-a9cd-60e40b2ef092.md) · *ft*
 - [Billionaire Poonawalla family buy £42mn Mayfair property despite non-dom fears](7ba96af9-4d33-449b-981a-b32998198cc1.md) · *ft*
 - [Transcript: China’s economy braces for Trump](58556b73-d6f7-46b0-b342-03c8d45bbe41.md) · *ft*
 - [FTAV’s further reading](dd38ab31-8324-40da-913f-cfebbe809b66.md) · *alphaville*
 - [The US consumer is fine (but no better)](cdc653fc-c9a9-419f-a270-ba1c316ff3fa.md) · *unhedged*
+- [UK inflation accelerates sharply to 2.3% in October](5ff4d3ba-f1c9-4f7a-a456-6da2f145c39f.md) · *ft*
 - [Santander sets aside £295mn to cover costs over car finance ruling](88148539-a7de-463c-8d99-933cb2e11d51.md) · *markets*
 - [Tokyo Metro brought in to run London’s Elizabeth Line](83343733-e4eb-48a9-aa85-5ded76dedbe1.md) · *ft*
+- [Outside the box: public art in Miami](041e7ca7-a67a-4a8a-a773-62ed4c5ba0ec.md) · *ft*
+- [ECB warns low growth and high debt risk Eurozone crisis](8f2dac5d-b64a-43dc-8f4b-5e76e1a60a43.md) · *markets*
+- [Farmer uproar a consequence of Labour’s high-risk tax pledges](a4127077-b835-4377-88c6-fc9a89a7f3e9.md) · *ft*
 - [Big Brother in aisle 6: shoplifting in US climbs despite new surveillance](7a7251e1-1938-4a0a-ac10-be576cc99848.md) · *technology*
 - [Sage shares surge 19% as UK software group launches buyback](3cf28736-7255-4675-8e6c-045e5cdd289d.md) · *equities*
+- [US and European embassies in Kyiv shut over threat of ‘significant’ Russian attack](f816192c-fef8-4568-8aee-801e3128c450.md) · *ft*
 - [The enriched uranium market is all at sea](ec09bcff-3771-4679-b0d0-4ec7062b7072.md) · *alphaville*
+- [Uganda targets 2027 start for world’s longest heated oil pipeline](061f0636-c868-4c8e-93f1-89a9e0a8f486.md) · *markets*
 - [Danish jeweller Georg Jensen has taken on a charming new direction](eeb9ef9f-6bfb-4f75-8959-833f1505ccaa.md) · *ft*
 - [Recipe club: Nick Bramham’s perfect vinegar chicken](b64da65a-22b0-446c-9e13-96298d3d5ab8.md) · *ft*
+- [Target chief defends strategy as shares plummet over weak outlook](1a263e8b-c4c7-40bd-aaf3-78845815e180.md) · *ft*
 - [How Britain squandered the best hand in the world](b8bfdc52-482e-49cd-8dfb-02c9443856aa.md) · *ft*
 - [Elliott’s Tokyo Gas property push should not get Lost in Translation](38ca5730-4ff8-4769-8499-a36da0fa74c9.md) · *lex*
+- [How to fight the silent debt crisis engulfing the global south](a784be1b-3307-418f-853c-9a3785345630.md) · *ft*
+- [Best books of 2024 — Food, Drink and Travel](7246b326-8d33-4d4a-bdf7-b111592333c3.md) · *ft*
+- [COP29: The selfish case for climate finance](6019eb37-cc83-4e64-909e-4247dffda6bb.md) · *ft*
+- [Bounceback in negotiated pay unlikely to sway ECB from a December cut](9dee72b0-1967-49f3-9899-982dbab627b6.md) · *ft*
+- [Joe Biden loses to Xi Jinping in battle for Latin America](b9cfdae3-c276-4184-adbb-707c5e460fa7.md) · *ft*
+- [London drives surge in UK rental costs](58036726-e50c-4ab1-bc85-3255f523b2ba.md) · *ft*
+- [Dispute over London depot threatens plans to break Eurostar monopoly](1f5e2148-843d-48d9-b121-0969cd706899.md) · *ft*
 - [Azerbaijan blocks COP29.com in fossil fuel domain name war](acd034cb-5f8f-40fe-9d41-cfa3a9d2ec25.md) · *ft*
+- [ECB will cut rates steadily, keeping the option open to accelerate in 2025](f6fe100b-5d66-4665-b9d3-35ef7d5607f1.md) · *ft*
+- [Minister warns on Labour pledge to build 1.5mn new UK homes](8438c65a-5d4c-4cd3-9990-0f5ebf5341c8.md) · *ft*
 - [Wolves on Road theatre review — timely drama captures the slippery nature of crypto](2c699cfd-bff1-4625-a295-bbe9c1f14aa0.md) · *ft*
+- [Wicked film review — Cynthia Erivo excels and Ariana Grande steals scenes in zesty return to Oz](67a87810-7089-479a-889b-cfb7cd770509.md) · *ft*
+- [Ford to cut 4,000 jobs in Europe](0df4cea9-a2e4-4f29-96d8-8d342825b4f2.md) · *ft*
+- [Eurozone wages rise by 5.4% in third quarter](52054265-45bd-400b-85e0-6b3b2b91b68d.md) · *ft*
+- [Northern Rail to cut Christmas timetable to improve reliability](9b998367-8645-4f60-a3ea-cdf9619ed40f.md) · *ft*
 - [What’s to be done about Delhi’s toxic smog?](99041d6c-c5a3-40ba-9234-6ec0802a86bc.md) · *ft*
+- [How gangsters took over Gaza’s aid routes](6a039600-d4f3-4aaa-ae0f-e4ca72cf2268.md) · *ft*
 - [Best books of 2024: Science fiction](1c7ef50d-0bdd-4ee4-a796-38e17f923f9c.md) · *ft*
+- [Ukraine fires British Storm Shadow missiles into Russia](3ed2033c-64d9-46e6-b5b0-4be7266e29ce.md) · *ft*
 - [Bridgewater’s Bob Prince buys $12mn home in wealthy Hong Kong enclave](05bbd925-df7a-480a-a215-b8b0927506ff.md) · *ft*
 - [Spain’s EU commissioner candidate shifts blame for deadly floods](de66fbc2-db48-42e8-953e-94e1af8dab3b.md) · *ft*
+- [‘Google Maps’ project for cells reveals their role in spread of disease](4dc9a14a-8d65-4718-a899-912780cbe220.md) · *ft*
+- [Bridge: Assume partner is compos mentis when interpreting strange behaviour](9df6ce82-72ad-411e-bca4-fea55663f018.md) · *ft*
 - [Tech has room for the minnows too — as Sage shows](4974b572-c74c-4843-881f-718a0749845d.md) · *lex*
 - [FTX co-founder Gary Wang avoids prison after assisting in Sam Bankman-Fried case](36791a87-3938-4490-b178-9970d53b80fa.md) · *markets* (technology)
+- [Le Pen threatens to bring down French government over budget dispute](7ae9ab5b-a05d-4f4c-ace0-c4358d1bfdbf.md) · *ft*
 - [The push for climate taxes gets real in Baku](e2bb5543-ebfc-4337-b0e7-d379b6cfc90b.md) · *ft*
 - [Peaty blinders – eight great whisky-scented perfumes](260a50be-95db-461e-b5ac-49b1d3e12537.md) · *ft*
+- [How the Orphists found beauty in the chaos of 1910s modernity](cdcc776e-ce4b-4e37-ba72-2060424efd60.md) · *ft*
 - [Michael Kiwanuka: Small Changes album review — a heightened realm of fantasy](6f1fd3a1-3346-46e2-8f8e-9c8f767fc228.md) · *ft*
+- [Miles Davis in France 1963 & 1964 album review — soul-searing performances](3d61a373-4ec6-4f02-ac2b-1136d62bda47.md) · *ft*
+- [Cosmetics maker Elf Beauty falls after Muddy Waters unveils position](927b02c5-865c-44b7-b05f-2b6a7c5c04f8.md) · *ft*
 - [UK military to scrap older warships and helicopters in £500mn savings drive](1bdbb534-a90d-4852-96ce-8213f05d3eca.md) · *ft*
+- [Unilever shelves planned sale of its ice cream business to private equity](ceb989be-f7ef-4b52-8aab-b70f34e9db2a.md) · *markets*
 - [Grant Thornton UK picks private equity over US merger](c54864e1-ea6c-49b5-90e0-2e1530f576da.md) · *markets*
 - [Time to make learning fun again?](b94679a3-ded5-4344-ac56-95671059a2bf.md) · *ft*
 - [Robert Kennedy considers upheaval to US Medicare doctors’ billing system](21fd21cc-29a5-4ada-9fa5-fa45ab43cfac.md) · *ft*
 - [The scourge of corporate secrecy](0bb3ca8c-df74-48f6-9c2f-9e0a9de16bd4.md) · *ft-view*
 - [Target’s frugal customers leave it cheap and cheerless](6aaa48a1-24bd-4b31-8100-56473ab66312.md) · *lex*
 - [US seeks Google divestitures including Chrome sale in search monopoly case](24c04972-ad17-4c3e-837e-b25668339f6e.md) · *technology*
+- [MicroStrategy takes fundraising to $7bn for push into bitcoin](1ac85c5d-51a7-47ed-9c64-2954a5bab901.md) · *markets*
 - [Playing hardball or facing hard times?](8fbdaed9-2ed8-424e-b221-7473adcd8826.md) · *alphaville*
+- [Archegos’s Bill Hwang sentenced to 18 years in prison](913fe92b-56d0-4e51-8044-9f453c3e9183.md) · *ft*
+- [UK ministers resist car industry pressure to ease fines on EV sales targets](805c7b54-8ff5-4840-b90b-ff5fcb2e0ae1.md) · *ft*
+- [New Zealand’s post-Ardern populist pivot angers Maori community](a5fe8400-0a22-4b56-95e0-e35f3150aa09.md) · *ft*
+- [Nvidia’s revenue nearly doubles as AI chip demand remains strong](1465bbdd-62e3-48da-9012-8729263878c7.md) · *technology*
+- [Indian billionaire Gautam Adani charged in US over alleged $250mn bribery scheme](cab2e834-e5fa-4dd0-b757-76c243ac2eeb.md) · *ft*
+- [FirstFT: Russia fires its first intercontinental ballistic missile](b4328681-6ab2-477b-a398-d8edb444c8e9.md) · *martin-wolf*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](04584e7d-f097-4bec-a7ac-3f07376e032c.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](0e65abcc-9000-48a5-a225-ad01d034e29d.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](16a7d07c-7ed5-4e33-9016-c3879c2fd99f.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](1a8b9e56-39d7-4140-bb04-023057405869.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](2a4a8918-ef78-41a0-a4e9-8c5b65832938.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](30e8e37d-6a20-4ee9-aeb4-d67820e6843e.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](33588c26-23e2-4206-af3c-3d510908c255.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](3959a6c7-fca6-4e83-9ad4-fc79ca40069e.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](3abecf55-0804-4a3c-803c-32606a09c66a.md) · *ft*
 - [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](3e33fab5-e448-409a-83fd-20b0db8e97d7.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](400b6da6-c07d-4070-8224-3366db51cff7.md) · *ft*
 - [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](42419954-d0d1-4773-9a9f-782547a7153b.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](441886cf-efa8-490b-87af-7c8aa1754cd3.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](443d2316-3f52-4c40-a384-1781f66de6d5.md) · *ft*
 - [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](47b95ed7-8282-4711-aa8e-dacc00a42cf4.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](47dcb2ce-fd75-41c5-b715-7b7d5d4b37ca.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](5cac6555-561b-41c4-93e8-bd6dbc8ff5bf.md) · *ft*
 - [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](69b8f8b0-c4e5-43ff-aaa6-8ed56be0f5d4.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](6cff224b-00bb-41ec-861d-0d60b45ab10d.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](6e990818-7854-46bc-8fba-17c168d6b04e.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](71c2c9e9-4bcb-43a1-b9bb-68cd8fa4d493.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](75420729-b253-4656-b671-d84b2b0f7602.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](7ab8c527-3142-47d4-a955-e7a4b0ec6a06.md) · *ft*
 - [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](7bda436e-7455-4863-a5ef-bba961c4a988.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](7f9880d6-dca8-4c41-b9d9-bf0ee6b47678.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](80cf2cfb-dc40-4122-bf3b-37b4a3674a0f.md) · *ft*
 - [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](8e75e1c9-61c5-4923-a6ff-1db04c4354e5.md) · *ft*
 - [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](95377b46-b17a-43e6-8567-31a9439740e1.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](a0f7339c-85c9-474d-bf08-b119a294cbcf.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](af690f26-d6ec-4b0b-b2d5-63918a4eaa2b.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](b256f22b-aa0c-4255-a33f-f2a01f70cf65.md) · *ft*
 - [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](b35be7b9-2136-4898-99aa-804aa0de944a.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](b8cdd3ad-3574-4035-8889-dbaee32431ac.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](b9f81dad-c1ee-4a0e-a155-94d4ac885c89.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](c596f206-9e28-4317-99da-17af1e63d5b4.md) · *ft*
 - [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](c61e57aa-3f63-40fa-853a-cfc0eeffc7b0.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](c96b41ee-8774-4886-8efc-f4fe214bb14f.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](cf69566b-e90d-4a9f-966f-3bcbaa036c48.md) · *ft*
 - [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](cfdeab31-43e4-4e11-a350-cdae2c00158d.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](d81b8623-f680-4378-bb47-19f1fcae8984.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](dd5f5c8a-70b6-4e72-9767-de84b43f3dd3.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](ddfd0e26-0ce1-4a50-8cc3-f1fb7b929825.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](dea3d0f1-f830-403b-bc87-1f13f5bad19c.md) · *ft*
 - [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](e0b13178-d3f6-4d72-b7d8-1aaf4028a3f6.md) · *ft*
 - [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](e123fd00-dd1a-4d1b-8b57-cad357cf571b.md) · *ft*
 - [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](e20ca12f-de53-42d7-9048-67491455076f.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](e34e4a4d-fb89-4d9f-b894-ddfce0cf9539.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](f0c3d890-047e-40cd-866f-52125dd57263.md) · *ft*
+- [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](f247eb78-6cd4-4278-a46c-44e67c315ff9.md) · *ft*
 - [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](f2f8534f-ce1c-4de2-8f52-7ac9fbfa0345.md) · *ft*
 - [News updates from November 21: Putin says Moscow fired new hypersonic missile at Ukraine; Gaetz withdraws as attorney-general nominee](ffd22696-02b3-4e41-9ebe-bddf8b8e8199.md) · *ft*
 - [Nvidia’s dizzying growth is now everyone’s business](74eadcfc-a149-43dc-84d6-f5ac01549577.md) · *lex*

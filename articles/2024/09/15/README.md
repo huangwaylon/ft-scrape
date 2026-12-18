@@ -1,6 +1,6 @@
 # 2024-09-15
 
-75 articles · [September 2024](../README.md)
+82 articles · [September 2024](../README.md)
 
 - [More Chinese women graduate but jobs and equal pay still elude them](724b13cb-2b9c-4742-932c-29389767e21f.md) · *ft*
 - [South Korea’s stock exchange chief defends slow start to corporate reform drive](d2c24ffc-aaee-4364-9e49-effd82a18766.md) · *equities*
@@ -8,8 +8,10 @@
 - [IB Geography class: Europe must push for low CO₂ bread, says fertiliser group chief](8186456e-f044-47d0-9036-eaa72273c22c.md) · *ft*
 - [Psychology class: Why are the far right rioting in England?](10bb4d30-a726-4d58-9b8c-00563563593e.md) · *ft*
 - [Psychology class: Rising stress at ECB puts almost 40% of staff at risk of burnout, survey finds](c24d2694-2403-45e3-8690-6501c1b728de.md) · *ft*
+- [Bank of Canada governor raises prospect of big rate cuts](53fe000c-d860-4382-9c09-5e38720f3512.md) · *ft*
 - [European tech investment group targets €600mn for debut fund](00067f1f-1ebd-47f3-8b1a-1a377d29ad94.md) · *markets* (technology)
 - [Saving Grangemouth jobs tests Scotland’s shift to net zero](d7750a4f-117b-4e35-bd4d-c801c42eb11a.md) · *markets*
+- [Rent controls need not deter housing investment, says US mega-landlord](8e6197f8-45f7-402f-a4f2-ccf67fa057ca.md) · *markets*
 - [Employers could sidestep upgrade of UK workers’ rights, government warned](a7826c7e-0a51-469f-be9f-b8239a98a010.md) · *ft*
 - [Governments should not be the cyber insurers of last resort](b119fd0c-f0a4-4221-bb18-4dfc23a6d81c.md) · *lex* (technology)
 - [Insight Partners closes in on $10bn fund as venture deals pick up](566213ea-c445-4b70-b5f2-8451111fcfef.md) · *technology*
@@ -17,6 +19,7 @@
 - [Embarrassment, what is it good for?](5e972192-733f-4fdd-b765-39638e4a5796.md) · *ft*
 - [Interview: Bank of Canada governor on growing downside risks and differences with US](5b188c99-93de-44fb-8cab-e32215ec5208.md) · *ft*
 - [Russian state banks open branches in eastern Ukraine](3b16f988-fa21-4016-9480-8ec17afe4ae1.md) · *ft*
+- [What, me? Retire? Just because I’m 80?](98b71e8e-4c97-4c6c-a70d-b72ecfb655a5.md) · *technology*
 - [European governments offload €16bn of bailed-out bank stocks](3b97ceea-c692-4c72-9fb6-ffc6efcf0afc.md) · *ft*
 - [Munich Re dismisses ‘nonsense’ calls for property reinsurance price cuts](3fea7f25-bbc0-4a39-8a9f-56f5434f16cd.md) · *ft*
 - [Psychology class: Donald Trump injured in attempted assassination at Pennsylvania rally](66c19b70-4640-45c8-878e-d7c678030d5d.md) · *ft*
@@ -31,6 +34,7 @@
 - [Labour denies ‘transparency’ issue after clothing donation to Keir Starmer’s wife](31b8eb75-b869-42d8-9e08-2bb0b1ad8427.md) · *ft*
 - [Higher fuel duty is toxic but necessary](320cc158-88f8-428f-927c-6fb3549c1d6c.md) · *ft*
 - [Jay Powell’s rate cut conundrum](e125eeba-325c-40a1-a59b-831f17c4a9ae.md) · *ft-view*
+- [Last Night of the Proms review — underwhelming concert caps successful season](c086e8e3-6c8c-41ba-903a-66e27d4dd96e.md) · *ft*
 - [Jack White makes rock great again even while suing Donald Trump — live review](b6259323-155e-4b20-aeb8-fdea99933ef2.md) · *ft*
 - [Prosecutors seek 6-year jail sentence for Italy’s Matteo Salvini over migrant ship](1dd553d2-8277-40a7-9ba7-3271911afc77.md) · *ft*
 - [Google, Apple and the antitrust tipping point](6237d8e7-b983-47d1-aeae-ca88f29aba6e.md) · *technology*
@@ -40,6 +44,7 @@
 - [UK spending cuts would damage ‘foundations of the economy’, Reeves told](b0df3109-07e9-4fec-86ba-9285c2b4a1c2.md) · *ft*
 - [Keir Starmer to meet Giorgia Meloni for advice on tackling small-boat migration](1039dc9f-8566-400a-a386-eeb37244ae11.md) · *ft*
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](0503745a-440d-4be5-8f15-5d6b40ec45bb.md) · *ft*
+- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](140a5bc0-3b12-47af-adc7-a0493f272dbf.md) · *ft*
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](17c087e9-6887-4e83-bf80-a622ed55356f.md) · *ft*
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](26cc1718-f3d5-4331-b2f0-ecb2a63c75c3.md) · *ft*
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](2f31203e-f545-4564-a356-38ba374554c9.md) · *ft*
@@ -51,6 +56,7 @@
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](55d21e08-e4f9-454a-9eea-86ccf43bfd42.md) · *ft*
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](55f78215-da25-4592-b4fd-274e7196e309.md) · *ft*
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](5e38efc2-98f5-461d-a607-39ac3472f0fc.md) · *ft*
+- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](69ddc393-b733-445e-a5bc-45e8e529a2c4.md) · *ft*
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](730abd4f-5e83-457a-a0ea-99f49410483b.md) · *ft*
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](7b94a862-ab1e-49c2-af87-b3b8005a4e82.md) · *ft*
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](8397c7af-8e6e-44f1-a4cd-71a6f9017150.md) · *ft*
@@ -62,6 +68,7 @@
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](a9fe85fe-34f4-4488-a3de-da5d6e5f0080.md) · *ft*
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](aa332d27-8e7d-4123-9d64-c3b428704141.md) · *ft*
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](b1cfb944-a313-4c76-b355-25413ac1619c.md) · *ft*
+- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](c3153ebe-94ec-47d9-ab3e-f3a69afdb553.md) · *ft*
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](c4d48261-b7ba-4abe-b0e7-95a36ab9854b.md) · *ft*
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](ca52ea09-aa81-4dcc-a2ac-8435cb21e573.md) · *ft*
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](d8742156-c5b5-425b-93eb-459bb6ecd656.md) · *ft*

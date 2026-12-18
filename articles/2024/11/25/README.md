@@ -1,61 +1,197 @@
 # 2024-11-25
 
-57 articles · [November 2024](../README.md)
+193 articles · [November 2024](../README.md)
 
+- [UK business cutting back growth plans after Budget tax rises, warns CBI](57e2cd0a-8467-4ef9-b9b9-1822c8855605.md) · *ft*
+- [Huawei to launch phone with own software in sign of China-US splintering](cf6bbaed-00f3-4e7c-a932-4a4382e9751e.md) · *technology*
+- [Letter: It’s a push to believe banks are exemplary in ethics](b51064b8-b9ff-471d-8e25-4dfaf9a35eb3.md) · *ft*
+- [Letter: Lü Buwei could offer Musk a masterful lesson](c358351f-9616-44a0-aff5-a15fbb645465.md) · *ft*
+- [Letter: Brexit no doubt played a part in farm levy policy](30a71d4a-7220-4b12-bc38-f99dc6377e26.md) · *ft*
 - [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](04257926-8ff3-47a4-ac27-a49876c982af.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](0771db9f-981a-433c-8760-7bb55ee9e70e.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](1139e273-d87f-4dc7-b232-ea5ae4900b01.md) · *ft*
 - [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](1514c64a-0a16-4db2-bb88-cd9bb0cfaef7.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](28d9e433-acc9-45e5-8f9d-515ea3268100.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](2df7e3a1-3e0b-49db-be43-83689de6119f.md) · *ft*
 - [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](327744eb-931a-41f7-a647-2d374f4a4950.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](3cba61d8-39ba-4607-a257-2d10bd1434e8.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](3ec9e9ba-0316-4a39-9c25-f0a43bd4ecb9.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](435e2bae-66a2-4f26-8ca6-73034b0878ea.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](483d97e9-7012-4615-a95a-0392795169f8.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](52fa8665-9343-4eea-851f-45566e436357.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](570775d7-9d6f-4ddc-9ac5-8e754cdcec3f.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](572b9f49-1c09-4995-adcf-f2eebfba1184.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](606f7c9f-0788-4c88-b060-41fc734d140d.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](64322077-475b-4173-8f95-0c749df91133.md) · *ft*
 - [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](67028937-1cf0-43ca-9c09-28786f56250b.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](7067b9a4-9d60-4fcd-94c0-c526dbd6ece1.md) · *ft*
 - [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](81f71506-56bb-438d-80fd-7714b270f53e.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](85b8ca6b-2503-4938-98bc-d81392717f0c.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](8728e67b-4648-448b-b36c-d572cd8efef7.md) · *ft*
 - [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](89cb875d-4818-4792-a59e-fd082311334c.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](9561660c-3617-4d1c-82d4-fd81e150d488.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](95d801b9-a7a3-4a14-858c-5a6a48157e1a.md) · *ft*
 - [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](9f0ccb85-aae4-41ce-ae35-82833c26f36a.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](a8799f86-0be8-45c4-87df-92b5c89d42a9.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](ad5e2a7a-384d-4d70-842a-f5c0113f6d75.md) · *ft*
 - [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](ad784358-b670-4d7b-8649-3a70b0451331.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](b0a0bf7d-02be-4887-aadd-dfcf4dd38f6f.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](bb6804fe-b185-4417-b717-ff2e3e984f31.md) · *ft*
 - [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](bd47efb8-fc8a-48ac-b030-7d69e476adb1.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](cdd7609d-58b0-41a4-a53b-b6d9da65e6cd.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](d7af66b8-44ca-4208-97e1-38a537e47b60.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](d940aca9-ced1-4240-94e4-75f1643ad5e2.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](ee6ad9bd-de2e-49ae-b8e9-470ab4e655fa.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](f142b058-3181-489c-9c07-333972a04e42.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](f18acd66-675e-4f06-bac0-47edfe5543cd.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](f1fdf92d-d59d-4b03-a98f-639cac8be581.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](f330df36-aa6d-47a6-a47b-1002e22ab261.md) · *ft*
+- [News updates from November 25: Trump says he will hit China, Canada and Mexico with new tariffs, UniCredit makes €10bn offer for Italian rival Banco BPM](fdd409db-a329-481d-9ed0-58beb2eef9ed.md) · *ft*
 - [IB Geography class. No mojitos and no lights: Cuba’s tourism industry fights losing battle](235cd5cf-721b-4a16-b84a-7f5dc8e6e024.md) · *ft*
+- [Countries remain at loggerheads as UN plastics treaty talks resume](7f9b3b55-0090-4d71-a78e-853d30c176fe.md) · *ft*
+- [Regulators tighten rules on ‘forever chemicals’ in drinking water](ced3ae84-aabc-4a21-bd80-2f50294a59e3.md) · *ft*
+- [How harmful are microplastics to human health?](2433de36-778e-4422-9d56-9fc2d4bcd983.md) · *ft*
+- [Bioplastics start-ups gain ground but green credentials face scrutiny](39ec3f72-5840-4127-9c8f-f1f8d5bf036d.md) · *ft*
+- [Plastics become growth driver for oil groups during energy transition](a15fb661-2ad5-4220-b7c2-74f1b3145182.md) · *markets*
+- [Pressure builds to stem flow of plastic waste into the sea](56418e4d-8af9-49ae-9ab8-ae01426321cf.md) · *ft*
 - [Letter: AI offers a valuable tool in trade settlement cases](68b23288-6a60-4dac-b2b1-f2d86616f80e.md) · *ft*
+- [Uruguay elects centre-left former history teacher in presidential run-off](38772277-1a75-454e-81d0-3d65ad194f92.md) · *ft*
 - [Letter: US tax cuts will not help federal budget deficit](490a60ea-7e85-4c98-8a82-6cdb245148d4.md) · *martin-wolf*
+- [Letter: Europe must halt the exodus of tech start-ups to America](61076e9d-d3f7-4502-b1a1-96206e03b5a5.md) · *ft*
 - [It’s better to be on the Trump train than lying down in front of it](516ceed9-a3ca-4349-b72b-30ebc2a30be6.md) · *ft*
+- [Oil dynasty’s family office turns away from London](202c53bb-0fba-4648-ac2f-bb2bb2a4d1d1.md) · *ft*
+- [Political shift weakens business schools’ appeal to overseas students](b9cf8841-35cf-4730-baf8-47a396b37596.md) · *ft*
+- [Why is Britain’s government so inefficient? With Jeremy Hunt](a5274ba5-8ceb-4ba4-abae-f0286898fe04.md) · *ft*
+- [Wall Street’s ‘sigh of relief’ over Trump’s Treasury pick](36b99a70-96c3-4431-be4b-444e62145375.md) · *ft*
+- [Labour’s skills strategy under fire for lack of ‘clout’ and urgency](6cb3f2d0-6e15-4a86-af9e-283e5d5b9cbc.md) · *ft*
+- [Airbnb to extend long-term rental marketplace to UK tenants](f08872d1-ae88-4378-b07a-38ac38250a3c.md) · *ft*
+- [Military juntas in Africa’s ‘coup belt’ fail to contain extremist violence](d0af5533-ecdd-4be0-bbb8-e5b3e4bb11b4.md) · *ft*
+- [Frantic diplomacy rescued fraught UN climate deal from collapse](0cdb0765-251a-4f65-baf0-1b53b47436d9.md) · *ft*
+- [The Land in Winter by Andrew Miller — quiet pleasures of the common cold](6ef2ccb8-632a-4f69-b900-e53ea4ef8759.md) · *ft*
+- [Pru chair Shriti Vadera picked to head UK creative industries council](35193e17-0c06-4379-a1fc-a684875b3d15.md) · *ft*
+- [FT readers respond: VAT on private school fees](d8aabce8-b80b-4852-8f86-b423e48377dc.md) · *ft*
 - [Transcript: Wall Street’s ‘sigh of relief’ over Trump’s Treasury pick](a475dec7-9c26-458d-b25e-0a1c0564ccb0.md) · *ft*
+- [Czech property tycoon braces for hit from €500mn freezing order](48b773ed-3dc8-4200-a5f9-1069bf32df95.md) · *ft*
 - [The end of cult British brand Old Town](5cae3f39-b0df-48fe-b229-3de12c4100ef.md) · *ft*
+- [Winter rain in Gaza threatens deluge of sewage](9e063d8c-6009-42bf-9c15-b4305cce406b.md) · *ft*
 - [Transcript: How Eli Zabar made America more gourmet](41e308a7-d5e7-4727-8fab-92891c839b60.md) · *ft*
+- [The Madman’s Hotel is a disturbing podcast about an Irish asylum — review](0a32cea7-b454-4912-ba73-2421cb0820c7.md) · *ft*
+- [Heathrow’s new biggest shareholder backs airport expansion](f116dadb-9a19-4eee-9dab-8429a0c42616.md) · *markets*
 - [UK property sector hit by fears of resurgent inflation](13b83ee0-7967-4323-8aa7-18ad84dfbdc6.md) · *equities*
+- [It’s prices stupid: how inflation targeting has failed electorates](fb325e0f-f344-4c09-a23b-15cb0de149d1.md) · *markets*
+- [The Northvolt dilemma: can European EVs avoid relying on Asian batteries?](8b2a586e-a774-4f9e-9f1b-473691afcaae.md) · *ft*
 - [Biotechs test IPO market despite concerns over Robert Kennedy’s health role](57f31f4c-462c-46ab-9a6d-6a24b4511c8a.md) · *markets*
 - [US and Europe diverge on monetary policy as Donald Trump scrambles outlook](e10a0a2a-e51c-4ac5-bba9-afea037c791d.md) · *ft*
+- [Geranium: delicate fine-dining, in a football stadium](7425bc60-7829-448c-b8b8-2cb9b0559a90.md) · *ft*
+- [France drops buy-EU demand for Brussels defence fund](f556667f-c2c2-4111-8dda-bc5b6ed9ce10.md) · *ft*
 - [Pensions reform is vital to raise the UK’s dismal savings rate](362ca4cd-a892-4525-bddf-82abe5f339b4.md) · *martin-wolf*
+- [Koan: a thought-provoking addition to Copenhagen fine dining](4b09a9f7-f327-4762-a646-23adda3d2e16.md) · *ft*
 - [I adored Europa, the ‘last human alive’ game that made me sob](d4222b8b-a6c8-469a-ba53-d269b831ada9.md) · *technology*
+- [Can Europe defend itself without America?](6beab2fe-224a-4c6c-afc6-51a10cdfadf4.md) · *ft*
+- [The return of the techno-libertarians](13cc2796-6e91-4002-92e6-3a31cf2dfeb3.md) · *technology*
+- [European active fund flows buck trend to outpace passives](e231597d-ecab-4fa7-a1e4-8679e7529c4d.md) · *markets*
 - [Transcript: Why is Britain’s government so inefficient? With Jeremy Hunt](7c8602ca-d625-4893-a975-ec79a0f9e3cc.md) · *ft*
+- [How Eli Zabar made America more gourmet](1b309618-31a1-415f-8aab-746d2e674ff1.md) · *ft*
+- [UniCredit makes €10bn offer for Italian rival Banco BPM](37eca3f4-ed3d-4ccc-ae71-86312d156f35.md) · *ft*
 - [Goldman’s $900mn hit](b58b6330-d91d-4a43-a901-d53c1cd4ddae.md) · *ft*
 - [The ultimate guide to the UK’s sovereign wine fund](496a5f8c-49df-4714-b6d6-2b9e248ecbbe.md) · *alphaville*
+- [French oil major TotalEnergies suspends fresh investment in Adani joint ventures](e6b2462f-640e-4777-bedd-0373a25b1a6e.md) · *ft*
+- [Pro-Russia hard-right candidate tops Romanian presidential poll](bf290387-5f4e-4afc-ac37-0d1c2827cc47.md) · *ft*
 - [FTAV’s further reading](ce13b45a-4604-4be9-9083-ab8b29a8dd52.md) · *alphaville*
+- [The German election and the ECB](543a372f-d760-45ac-a983-7c65b548c448.md) · *ft*
+- [Barclays fined £40mn after dropping challenge over Qatar fundraising](cda60bab-3da2-481b-bd85-78459c3bec57.md) · *markets*
+- [Anglo American sells remaining coal assets for $3.8bn in first stage of restructuring](de223378-8f7f-40e9-a6a1-6fc3c0558b1d.md) · *markets*
 - [Dollar falls after Donald Trump names Scott Bessent to Treasury role](296efc2c-3843-41c3-b23e-bcb40faa0f41.md) · *markets*
+- [Fraud reshapes UK policy and policing playbook](87721d33-7521-4493-a45d-faf4ee91cd2d.md) · *technology*
+- [Pakistan’s capital under lockdown as protesters call for Imran Khan’s release](3ebc4578-071e-4132-a75c-a7224dc61dba.md) · *ft*
+- [Blackstone strikes $3.5bn financing deal with energy group EQT](9487fa71-93d0-4861-b49d-42b154d8974c.md) · *markets*
 - [Illiberal eastern Europeans look to play their Trump card](99fc2b28-ddea-4a2b-9ff3-d064f472c85f.md) · *ft*
 - [UPS and Northvolt show the public and private market disconnect](33de9bfc-bc03-4d01-8867-6270e95ea49c.md) · *lex*
 - [Barosaurus fined after dropping challenge over tar-pit payments](4c30ff91-c50b-476e-bda4-947ff5b8e0eb.md) · *alphaville*
+- [India’s central bank governor says economy ‘well placed’ to handle shocks](1afb3d71-53a5-4c4a-88af-ffa484cc1d6b.md) · *ft*
+- [Israel will split the western alliance](896dac48-647b-4c53-87f6-bcd49ce6446f.md) · *ft*
+- [UK cannot yet declare victory over inflation, warns BoE deputy governor](233f6f04-c059-4626-a11b-ca2e4045badc.md) · *ft*
 - [The Men Who Killed the News — how media moguls pushed journalism to breaking point](95747c38-055d-4b06-ae02-ebed4ce25e1b.md) · *ft*
+- [‘Incompetent’ UK financial regulator slammed by parliamentarians](bb421a36-d344-46d5-badf-615201b3b759.md) · *markets*
+- [UK air taxi company Vertical Aerospace wins $50mn lifeline from creditor](3b1d8b23-440f-4533-977b-15a3913df3a2.md) · *ft*
+- [UK news coverage at risk of ‘fracturing irreparably’ within 10 years, peers warn](b062ce44-9fbb-4d5c-a8ec-a58ff1bd8654.md) · *technology*
 - [And the FTAV charts quiz winner is…](842fe351-40c6-4340-ae2d-fe2ef42bff94.md) · *alphaville*
 - [The climate cash that’s not going to come](6531f328-3607-4599-9813-68d27bfd1773.md) · *ft*
+- [Fontaines DC review — scuffed-up anthems in a cavernous venue](eac6e5f4-5dd2-4e0f-918c-19984c128b98.md) · *ft*
+- [Macy’s says employee hid more than $132mn in delivery expenses](f0d1bb50-f59e-470f-866e-2e2b69d2addf.md) · *ft*
+- [Israel finalising ceasefire deal with Hizbollah in Lebanon, say officials](6df21354-aa14-425f-8f02-f53c9b129d5c.md) · *ft*
 - [Natixis in talks with Generali over asset management tie-up](766a7ad5-baf4-46fb-aa8f-26c340aae85a.md) · *markets*
+- [How a pro-Putin TikTok star topped Romania’s presidential poll](47b8b7f0-95d6-4fe0-aec9-ae28e3690d19.md) · *ft*
 - [Elon Musk’s vision for a libertarian utopia](bb70a07e-0da6-4faf-b69e-fb47ca27ac43.md) · *ft*
 - [UniCredit’s Orcel is just working the angles on European bank mergers](5bfc98ca-ba34-4d6a-8171-f69c9cd43dc0.md) · *lex*
 - [The US dollar repo Eurotrash trade is back](e85dad2d-d502-473d-b4b6-9f776f1ad77d.md) · *alphaville*
+- [The reunion of BP and Transocean is sending a signal to the oil market](1ddc9e39-c7ba-4003-bf88-fa63197c099d.md) · *markets*
+- [Bluesky breaching rules around disclosure of information, says EU](9083d7f8-d2e6-4e08-a324-8def68258efd.md) · *technology*
+- [BDO bucks gloom with first pay rise for UK partners in three years](22400283-a2b9-4eb6-af34-afb4b3abfa16.md) · *ft*
+- [Volkswagen wrote down majority of its stake in Northvolt over past year](5f5acae6-8c97-499c-a2c3-35671f658f28.md) · *ft*
+- [Kingfisher shares tumble as retailer warns on sales drop and Budget hit](9c151644-bb1a-4893-a5c4-607122c5dbed.md) · *ft*
+- [Why Scott Bessent could be Trump’s James Baker](cf6fdede-2589-481a-87cb-1f7ce2b78dfa.md) · *markets*
+- [US expansion helps Klarna to report third-quarter profit](4ab50934-fc1f-4b3a-98d9-9d031902757d.md) · *markets*
 - [Mubadala Capital agrees C$12.1bn deal for Canadian asset manager CI Financial](278df4b9-767e-41fa-aeee-c51a7c8d3eaa.md) · *markets*
+- [What the US can learn from ‘Wicked’](41eecef6-37b8-445d-99b4-8715c26a31f5.md) · *ft*
+- [Thyssenkrupp to slash 40% of steel jobs in latest blow to German industry](0b398c57-934e-4736-9a4b-10506e70a4bf.md) · *markets*
+- [Stephen Kinnock to lead UK assisted dying strategy if controversial bill passes](09b08b1d-4b99-43a6-8a15-99ad053f870b.md) · *ft*
 - [Starbucks has been outclassed by local rivals in China](5f070e18-3249-4bec-999b-56535cf25fac.md) · *lex*
+- [Fix UK financial services culture before softening regulation](91155ce5-3796-4799-8010-f8bcc1c97f7a.md) · *markets*
+- [Oona Doherty’s ‘Specky Clark’ is a surreal, darkly comic journey — review](80705da5-e8c7-4a7b-9f1b-e954d41f29bd.md) · *ft*
 - [Trump rally carries US small-cap stocks to all-time high](263b54f6-0434-48bc-ab0d-223aa40944c5.md) · *equities*
+- [Beatles ’64 TV review — nostalgic recap of the band’s first US tour is ‘a good laugh’](7e5dedb1-185f-4872-a236-a8a8b1090aed.md) · *ft*
+- [Collectors can’t get enough of Paul Newman’s Rolex](458ec7b7-ec73-4aed-9c10-7b121ee8d696.md) · *ft*
+- [UK assessment of worker rights bill ‘not fit for purpose’, warns watchdog](5360621f-dc54-41e1-82b9-43a157a2011f.md) · *ft*
+- [Chess: Ding stuns Gukesh in game one as world title match starts in Singapore](d8f41125-777d-4687-9d01-b3c5ecda62e1.md) · *ft*
+- [Ex-Brexit negotiator and three Whitehall chiefs on cabinet secretary shortlist](ca3f08d5-68f4-4bfa-a05d-9a2e4922c8bf.md) · *ft*
+- [Pushing UK pensions into private markets would deliver ‘tiny’ gains, forecasts show](ee3a2917-3a25-42ea-ac80-8ae7cbe4f2b4.md) · *ft*
 - [Australia’s under-16 ban puts social media on notice](2f2f3ef1-f18c-4778-9b2b-cc5aba8f49db.md) · *ft-view*
 - [Immigration affects care work, too](f79e6925-e412-41a9-964c-fb865c2ffc71.md) · *alphaville*
+- [US special counsel Jack Smith moves to drop criminal cases against Donald Trump](41b99f89-4f00-41ac-89db-14e6d837ee3c.md) · *ft*
+- [Storm Bert reinforces need to prioritise UK’s flood defences](a12c7d5d-978e-408c-897b-3b6c25c401a1.md) · *ft*
+- [Rachel Reeves reiterates no more tax increases on UK businesses](b1965857-b774-437c-931b-ceb48feac57d.md) · *ft*
+- [GM set to enter Formula One motor racing under its Cadillac brand](f2df25df-70b8-4bbc-abda-402a88b01fa9.md) · *ft*
+- [FirstFT: Trump pledges new tariffs against China, Canada and Mexico](2a8e13ed-beda-4fe4-94fe-de963df3cff9.md) · *ft*
+- [California could leave Tesla out of proposed EV rebate programme](4474c2a2-aa18-4a8e-b461-87961af464db.md) · *ft*
+- [Correction: Ireland](3f777cd6-a50a-489b-9424-93af15f7d911.md) · *ft*
 - [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](0281ba92-9113-4127-a8a3-b2e216e8daf7.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](0c31e9e6-3f77-4c2b-abaa-cfef8b864a24.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](0c7c1c94-72db-4d1a-869e-07066556e036.md) · *ft*
 - [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](14b7f870-5dfd-4e6b-89c4-668b0f034207.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](15109480-4f58-41d3-9ccb-bf6a8ccf5650.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](1cba4b10-d423-4f94-9e80-ef2c849a378d.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](20dcf061-3794-451b-b3bd-253eee595759.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](248b9353-e7f5-49f1-ba8f-c149738b7e4c.md) · *ft*
 - [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](26148d4f-1592-48f7-a7c0-875921a02ebc.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](286bd9ee-5a88-402e-81b1-fe4d3cf0a76d.md) · *ft*
 - [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](4a4591bb-7164-4ac4-a227-124cd6bd93ed.md) · *ft*
 - [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](4c612b5c-d3d6-46d3-9237-2b6d6f158374.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](541cd144-b959-43fd-8a65-08d527356cd5.md) · *ft*
 - [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](570c2a4a-95ec-489b-998f-fb809177058f.md) · *ft*
 - [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](5e36fbad-f28f-410d-be47-1c712f3287c1.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](6f97082b-cdd3-47ef-9ff2-c20b3654aab6.md) · *ft*
 - [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](77eed15b-014f-4125-b747-3933dbb89e97.md) · *ft*
 - [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](8355ebce-7619-495d-b56b-693bee23429c.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](8cfe6eea-dc0f-4174-8142-c838dd37c9ad.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](8f20eb64-c082-4e3e-b07b-8e9ac1d7d296.md) · *ft*
 - [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](9e6b5bd4-30ae-4ff8-b7d1-c822b36fd502.md) · *ft*
 - [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](9eaf577c-92d2-4165-8007-b0d476ab2538.md) · *ft*
 - [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](a4d5abdd-851d-4ddd-b937-e701e3160322.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](a5ecf313-8d92-4698-9def-718c9f4383b0.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](ab6af03c-f4dd-4b3a-886e-d33d10095776.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](b282802f-b8bb-4921-bd1b-10fad1147bc9.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](b9774778-fd77-47cc-b9a9-bcbc27a3a4fe.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](bad01a64-fe34-414b-8f17-e43da0a01cd5.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](c45b7282-5920-403d-8b5f-9f422d3caedf.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](cba50bd8-9b2e-415b-a048-58d69c5161ad.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](ce2e9032-710c-4120-ab86-f47066819657.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](d88616a2-3795-4c3a-8615-d94b793ce9d1.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](e0392a58-31b0-470d-81b0-87ace21f378a.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](e4318087-cc53-4406-99c4-c1c2f238386a.md) · *ft*
+- [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](e5102fb4-0a2d-4ebc-a5a9-ebe6b9dcaaa1.md) · *ft*
 - [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](efe0945a-5e2a-47bc-aeec-52215f16b4d5.md) · *ft*
 - [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](f710eff5-fdcb-4bff-901c-8ca46b3d35ac.md) · *ft*
 - [News updates from November 26: Ceasefire deal reached in Israel-Lebanon war; Mexico hints at retaliation over proposed tariffs](faeca6db-61ee-4af1-94f1-4cd61c9c989a.md) · *ft*
 - [Global rates of HIV infections and deaths fall sharply](a4fb4cb1-6e09-44f2-903b-360535065821.md) · *ft*
+- [Investor Ken Leech charged over alleged $600mn ‘cherry-picking’ scheme](7487d6cc-53d1-410b-993a-d63bbd03bd2f.md) · *markets*

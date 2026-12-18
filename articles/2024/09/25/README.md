@@ -1,11 +1,12 @@
 # 2024-09-25
 
-159 articles · [September 2024](../README.md)
+164 articles · [September 2024](../README.md)
 
 - [Starmer speech](b0e18743-aec5-4430-8be9-7162746e2019.md) · *ft*
 - [Transcript: Working It live — How to get ahead without burning out](c9b3ca1b-11d9-4b34-98d4-06d3aa29b8e0.md) · *ft*
 - [Letter: Tax implications of the PM’s clothes donations](4a73acbc-693c-4285-a6d4-7950a3c42526.md) · *ft*
 - [Letter: Wealth managers need a nudge to avoid this pitfall](bb46e14f-8f35-4c74-a09e-44a4111870d1.md) · *ft*
+- [Letter: Europe’s carmakers must not stall on emissions goal](c58be242-ac26-4ff5-9aa1-57f44b2cc36a.md) · *ft*
 - [Australian IPO market slumps to lowest since global financial crisis](cfc432df-0428-47a4-9144-a6fe315869c3.md) · *equities*
 - [My brilliant sister: an interview with Alice and Alba Rohrwacher](acd8a725-f77d-4db6-98dd-8c6245233e3e.md) · *ft*
 - [Letter: Remembering an architect for his teaching prowess](4a721fd6-3f47-4c37-93e0-c43dca722ad9.md) · *ft*
@@ -21,6 +22,7 @@
 - [European diplomats lobby UK over plans to charge VAT on private education](2f6b5c35-25ba-4d0a-96e1-3ae2c0f11b75.md) · *ft*
 - [The new-gen property developers rethinking London](332454f6-8faa-4ab8-a0d3-9e3001a6ca56.md) · *ft*
 - [The Spac trap has been reset, not eliminated](712cfa06-ff8c-4fea-848c-eaf1c5965458.md) · *markets*
+- [143 album review — Katy Perry harks back to her heyday in ham-fisted comeback](7d54baae-e028-4ae5-911d-1fee8f47f9f7.md) · *ft*
 - [‘Can of Ham’ sale tests demand for City of London skyscrapers](1bbaa4fb-cabf-45e4-98da-a61014ac37ac.md) · *ft*
 - [Uber’s next act: taking on Amazon](7b503c54-ee5b-4413-ad06-580cdab531e5.md) · *technology*
 - [Military briefing: The intelligence driving Israel’s ‘victory doctrine’ against Hizbollah](15b81850-49ff-4ae3-ab2d-b81c0c019bca.md) · *ft*
@@ -54,6 +56,7 @@
 - [Top German investor urges Commerzbank to engage with UniCredit](5563ed5b-48b8-46f8-b5ff-039504e20898.md) · *ft*
 - [Kamala Harris sets out pro-business economic philosophy in swing-state speech](79163805-f61c-4b74-899f-3fe09043556f.md) · *ft*
 - [OECD presses governments on fiscal discipline, ‘but not austerity’](5499fb7b-6657-435b-85b2-254ca9faf47a.md) · *ft*
+- [UK will increase capital spending in the Budget, Starmer signals](9ed9df4c-1c67-41d9-98a6-6e7c84de8429.md) · *ft*
 - [Keir Starmer loses winter fuel vote in Labour conference backlash](c692ca9d-2cd9-4094-87a7-e8c057918fb8.md) · *ft*
 - [Leapmotor jumps into Europe’s troubled auto market](af2c977a-1efd-4e2a-b702-df6efbfe70a6.md) · *lex*
 - [Russia captures more Ukrainian territory as Volodymyr Zelenskyy goes to US](20b6ef74-fb9f-4727-a60c-2dc4a58ffd29.md) · *ft*
@@ -106,6 +109,7 @@
 - [US High School Economics class: Amazon orders staff back to office 5 days a week](cfd1b334-7fbe-44a2-88b1-b9139668f0a0.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](025847b7-1399-49c6-b62c-c97dfa7277b6.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](100a48fb-26a4-4678-bdd9-9e2d215bfcd7.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](15bf649e-190d-4a8b-a86e-010c61fbd77c.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](163b0098-8f26-434f-ab86-7d518fd59075.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](1b0dd37d-f08e-4466-9563-76b957506104.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](202b9dd2-8785-4fdc-a42a-b62ac879368a.md) · *ft*
@@ -139,6 +143,7 @@
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](b196b2ef-09c2-4c1f-bce4-619fe2700048.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](b8cef5c6-0148-413a-a664-a85cd569c3df.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](be37d359-29cc-4f0c-a776-fdd4138a66d4.md) · *ft*
+- [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](bec2ba92-1c4b-406a-9212-0f7c2beee3c8.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](bf081369-78d5-4b33-a457-8c2250e531c6.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](c563306f-9004-4a22-967b-23c1db775dde.md) · *ft*
 - [News updates from September 26: NYC mayor accused of taking bribes from Turkish sources; US economy grows 3% in Q2](c8134449-058e-4a5b-9be0-3d75e6ee69c4.md) · *ft*

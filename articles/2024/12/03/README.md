@@ -1,13 +1,97 @@
 # 2024-12-03
 
-9 articles · [December 2024](../README.md)
+93 articles · [December 2024](../README.md)
 
+- [FT Crossword: Number 17,910](9938f313-56c3-461a-99a0-d20cd9d7f141.md) · *ft*
+- [Larry Ellison tech institute unveils Oxford university tie-up](f949c646-88a3-4c65-9257-98fd6aea0e7b.md) · *technology*
+- [UK facing ‘widening gap’ in ability to fight cyber threats, warns top agency](6603dac2-1c01-41e7-9925-4042500ccc53.md) · *technology*
+- [Joe Biden pardons son Hunter on gun and tax offences](543162a8-07fa-4f66-bd8d-898d307a431c.md) · *ft*
+- [Joe Biden’s decision to pardon his son slammed by senior Democrats](44f8bc57-0f1f-47d5-847e-d5e393a1cd60.md) · *ft*
+- [Hedge funds profit from ‘Trump trades’ around US election](b0121d41-4804-4e6a-ae17-4a6732d708b9.md) · *markets*
+- [Business school teaching case study: can transparency improve pay equality?](0bc0b200-56e2-4d72-919e-db5b78b98312.md) · *ft*
+- [Transcript: OpenAI explores advertising](f67626b4-51c7-420d-bbc1-f2713944f84f.md) · *ft*
+- [OpenAI explores advertising](117513c2-edb8-445e-a48d-b83efe18f439.md) · *ft*
+- [TKO president insists fans want ‘super access’ to sport](af44d190-86b1-46c7-bcce-6c2c231e0cfa.md) · *ft*
+- [More than a quarter of Fashion Pact fail to set basic climate targets](0cebb385-7ce1-48c0-8109-a99429a4f952.md) · *ft*
+- [AI cannot replace the atomic human](6ac0ad1b-29b4-4f43-a4ce-be209649c316.md) · *technology*
 - [UK regulator opens door to Shein London listing](10f4b1ac-bef7-48d5-84db-89b62e8a9681.md) · *equities*
+- [BlackRock launches active short-term money market ETF](fb7034dd-005e-451e-bc5a-c64b618686e8.md) · *markets*
+- [In sport, the race is on to let technology decide who wins](f0235866-d8db-467d-a8b0-ea359401cf8f.md) · *technology*
+- [German job cuts darken mood of election campaign](2ba4ab51-1d58-4f3e-b0c2-cc484ea03d67.md) · *ft*
+- [Investors call for reform of Scotland’s ‘stamp duty’ to boost investment](f28c9cdc-8cbf-4f9e-af8e-b77b93425f50.md) · *ft*
+- [We’re all suffering from qualitynesia now](ebc80373-bd36-4492-b63c-4418177d4081.md) · *technology*
+- [Old convictions are holding too many back](bee32a76-dc18-43bf-8e87-ad4ebd1ba727.md) · *ft*
+- [EU births drop to new low as strains on younger generations mount](1adaa16d-f3f7-4a42-9d1f-c39359167066.md) · *ft*
+- [Postcard from Switzerland: Saas-Fee celebrates 40 years of Wham!’s Last Christmas](70b813e9-941f-4b8d-9c2f-a5b777ce8b13.md) · *ft*
+- [Rebel offensive boosts Turkey’s influence in Syria](6221f4e9-9a7a-4f3f-87c5-9311833f5467.md) · *ft*
+- [How analysing fans’ behaviour helped a marketing agency win big](29bd1b4b-bb7c-4d57-968e-194f2a8f2e9e.md) · *ft*
+- [America’s Cup fights to boost audience while preserving heritage](e6848cc8-0c10-429e-86ec-2ae4bd4e4773.md) · *ft*
+- [Singapore gets tough on commodity trading practices after series of scandals](b10c85a9-98e9-4b5e-9e5a-db044044f6f3.md) · *markets*
+- [UK chemicals sector doubts Keir Starmer’s ‘reset’ will end Brexit blues](401fca38-d156-4128-b46e-7682a30a3d66.md) · *ft*
+- [‘A memory to hold on to’: the new wave of bespoke house portraits](95005e4f-ee7f-408c-8c3d-dd70e1e2ed39.md) · *ft*
+- [An extraordinary global economy will require extraordinary agility](7a2fc524-37f8-46d2-ae2f-480f940e5350.md) · *markets*
+- [The Sticky TV review — maple syrup heist becomes a dark, moreish comedy on Prime Video](3e907045-45f5-4918-beeb-78381484030a.md) · *ft*
+- [Are investment trusts still relevant?](663a98dc-a056-4b79-ac15-02c61d1613bb.md) · *markets*
+- [How an American steel takeover became a political firestorm](c229c11e-13a3-4fec-a2a2-25cd7e3485f1.md) · *ft*
+- [Petrobras must be ‘as big as possible’, says chief of Brazilian oil major](c11ac777-0a5c-493f-bbcb-29395551d983.md) · *markets*
+- [Will 2025 be a ‘generational moment’ for women’s rugby?](776e35e1-1a96-40cc-bdd4-d2db57da1958.md) · *ft*
+- [Intel’s turnaround falters](b2ee9172-46c0-4302-bc8e-53652cd0e8dc.md) · *technology*
+- [Donald Trump’s FBI pick Kash Patel faces rocky path to US Senate approval](b686d7f2-e296-4364-b6ca-b02174080351.md) · *ft*
+- [Why America’s economy is soaring ahead of its rivals](1201f834-6407-4bb5-ac9d-18496ec2948b.md) · *technology*
+- [FT readers: your favourite off-the-beaten-track eateries and bars in Venice](36e06033-d1ee-4ca7-b1cf-97a8b5dc3a06.md) · *ft*
+- [Coventry seeks to break the mould as IOC presidency race heats up](618b18c0-22cb-499b-8701-676ed2ef771e.md) · *ft*
+- [How darts became a global phenomenon](d7318f53-e09d-4dc0-b86f-0c6be3863652.md) · *ft*
+- [The geopolitics of chips: Nvidia and the AI boom](98c6236f-459a-4068-9001-964fa3e5fcc7.md) · *technology*
+- [Transcript: The geopolitics of chips — Nvidia and the AI boom](03f66c13-3531-4ff2-b348-f17dac588c93.md) · *ft*
 - [The ESM ❤️ electronic bond trading](78851a71-c3be-40cb-91ca-95dd9f5a1e0b.md) · *alphaville*
 - [FTAV’s further reading](55bf7ede-2002-479e-ba00-43bf843c6843.md) · *alphaville*
 - [America is one big bubble](26739d63-a521-4f4c-86f8-7a89365eb9ae.md) · *unhedged*
+- [Vietnamese tycoon told to repay billions in fraud case to avoid death penalty](31b8be6f-4b9c-4219-b9e5-df25c36b4ee9.md) · *ft*
+- [Cargill to cut thousands of jobs as part of sweeping restructuring](33b3ec0e-e4d7-4eeb-9c91-b92b8bcf4211.md) · *markets*
+- [China retaliates against latest US chip restrictions](eca9a562-ffc7-4989-bbf6-734997409265.md) · *markets* (technology)
+- [Nomura chief apologises after ex-banker charged with trying to murder clients](544dffc8-7085-437b-bf84-0e6c512c2c06.md) · *ft*
+- [Keir Starmer, the operator, the fixer, not the visionary](f6514565-75e3-4f86-94ba-d094463fc266.md) · *ft*
+- [Moscow approves sale of Carlsberg’s Russian assets for $322mn](a15c9e1e-99a4-44b6-8939-a419d582a85b.md) · *ft*
+- [Emily Brontë is this season’s style icon](a60b1f3c-a5bb-4016-85fe-db34ac666554.md) · *ft*
+- [Critics see chance to close down US audit regulator under Trump](e9a7247f-84fd-4df7-8163-6518954470e9.md) · *markets*
+- [BlackRock agrees to buy investment firm HPS in $12bn deal](70a053d4-5294-4797-ba84-0ffef6bd8b4c.md) · *markets*
+- [Hot property: five Caribbean escapes](2bddb8ca-e7dd-4d7a-8239-740439d8a88a.md) · *ft*
+- [Nigeria’s radical idea for car owners facing soaring petrol prices](eacb8f01-9ed2-439c-88c8-ff8452077126.md) · *ft*
+- [Joe Biden’s selfish parting act](b45e0749-46f3-47ba-a0a8-eaae69a49bcd.md) · *ft*
+- [Restoring Nomura’s credibility will take more than pay cuts](12030a8c-47db-4a7e-86f8-83d1606ecd6d.md) · *lex*
+- [Trafigura loses attempt to have star witness struck from bribery trial](a9760b0a-4d70-4b6a-be43-857901f526c7.md) · *markets*
+- [Europe lacks a monetary response to Trump](f90f4c41-e09e-4c3f-b326-ddbfaea7fe1d.md) · *ft*
+- [Meta’s Mark Zuckerberg seeks ‘active role’ in Donald Trump’s tech policies](69f86be5-ecdd-4222-92aa-3df0a8db213c.md) · *technology*
 - [Toxic shareholder relations are a red flag for company performance](90226577-7f13-4bfc-ac61-f32d9e9d503f.md) · *lex*
+- [Twelfth Night theatre review — a melancholic, musical triumph](3c2b32a4-57f4-4e45-bbba-ad9ccd650e43.md) · *ft*
+- [Funding issues and ‘over-optimism’ behind UK failures on jobs data](e3777dbc-2c68-459f-92dc-3e82ba29d6fe.md) · *ft*
+- [South Korean parliament votes to block martial law](6fefcb5a-98a5-4e60-a989-fcc0d84625f9.md) · *ft*
+- [Can Kash Patel win Senate confirmation to lead the FBI?](0df86728-ef28-4d13-8682-8df1ee89aac3.md) · *ft*
+- [Europe must make a choice on the steel industry](98fd2771-ef07-4f3f-ab0f-e5bb7e52a588.md) · *ft*
+- [Israel says it will hold Lebanon responsible if ceasefire collapses](319d1bc3-1a14-4280-baa7-0cb66da98b0d.md) · *ft*
+- [Greece hopeful of deal on Parthenon Sculptures as Starmer meets Mitsotakis](4a0c2319-6aee-4c82-93ce-caf3b4de2638.md) · *ft*
+- [Utah orders A-Cap insurers to cease new business after 777 debacle](d1b2c472-9687-4506-9998-ece1dc68c5d7.md) · *markets*
 - [What makes the US truly exceptional](a757fb35-889b-46a7-b32c-5e8e254f6450.md) · *martin-wolf*
+- [UK junk food ad ban includes porridge and pitta bread snacks](3e58e5f1-bc8e-40e6-8b98-b7082fed120b.md) · *ft*
+- [30 Birds game review — a gorgeously rendered interactive picture book](5041b881-2179-42cb-a948-661d3037a589.md) · *ft*
+- [Eye spy, tech to help you see more clearly](57f72815-5230-4753-817b-736c364210ce.md) · *technology*
+- [Thames Water creditors veto use of £3bn loan to pay fines](d1b8f3dc-720f-48c3-8bbd-c174864deeba.md) · *ft*
 - [Sovereign investment dispute resolution is broken](4cd78c08-cf41-4d95-9273-eaab5dcc9dc0.md) · *alphaville*
+- [Keir Starmer plans peerage for former chief of staff Sue Gray](c3ef8e05-a3c4-4f29-b811-20f5b4a83e13.md) · *ft*
 - [BlackRock has bought into private capital boom at a steep cost](2cc6e899-2549-4f50-934f-b3c7c920aacf.md) · *lex*
 - [France is on the political brink — again](d47b1949-0cbd-4252-a44d-3fd3e42aa3e2.md) · *ft-view*
+- [England’s chief prosecutor warns lawyers’ pay may be adding to court delays](9d557fe7-4281-4922-8210-0476ac2d2a4d.md) · *ft*
+- [Wall Street’s AI-powered rally risks ‘correction’, Vanguard warns](8b5c4611-0957-4bca-a6e9-ad608c865a64.md) · *markets* (equities, technology)
+- [Syrian rebels reach outskirts of major city of Hama](253898f9-7d13-46ca-beca-e886a9038ae6.md) · *ft*
+- [Italian prosecutors issue arrest warrant for Signa’s René Benko](11bf5ecf-5229-431f-b999-4ff98774d837.md) · *ft*
+- [Bulgarian spy ring targeted Ukrainian soldiers on behalf of Russia, court told](12f3557d-05c8-4a80-adf8-5ed91c9a415f.md) · *technology*
+- [AWS is betting on generative AI as it goes head-to-head with Microsoft](16aa71e1-c11c-428d-8491-ab2fb1c664eb.md) · *technology*
+- [South Korea’s Yoon Suk Yeol lifts martial law order](99191702-78dd-4d06-b4ec-301694e99e83.md) · *ft*
+- [Are US stocks too expensive?](4e82e54e-9bd9-4877-84bd-9037e688afb0.md) · *markets*
+- [Coca-Cola draws fire after watering down environmental targets](75d5fb6d-2bc8-4621-a955-9c70897541cd.md) · *ft*
+- [Celsius founder Alex Mashinsky pleads guilty in fraud case](f53d9f5d-e690-4dce-b816-214a83452647.md) · *markets*
+- [British Steel nationalisation is one rescue option, government admits](88bece03-28bf-484c-a966-77a472446f79.md) · *ft*
+- [Transcript: Are US stocks too expensive?](d57784ea-5fab-41ce-a0ce-83a178dbc635.md) · *ft*
+- [FirstFT: South Korea’s Yoon Suk Yeol faces calls to resign after failed martial law order](4074e382-b7bc-4130-b533-c157183e71df.md) · *martin-wolf*
+- [Mastercard reaches UK agreement to settle claims of overcharging on fees](19c70ff2-3aaa-4e07-96e0-0e657a68920f.md) · *markets*
+- [How can middle-aged women get the most out of work?](6662a41a-e343-4db7-903f-fce47122799c.md) · *ft*

@@ -1,15 +1,76 @@
 # 2025-01-21
 
-11 articles · [January 2025](../README.md)
+72 articles · [January 2025](../README.md)
 
+- [Letter: Too much Musk meddling](b41cbad0-baac-4c36-be2c-32bf1f30db4e.md) · *ft*
+- [Donald and Melania Trump market their own memecoins shortly before inauguration](51505152-9f0b-4bf6-83dd-8dc49bb2f47b.md) · *ft*
+- [Letter: If London’s great fire led to building code changes . . .](ccdad10b-3185-4a71-a5a2-78381256fa12.md) · *ft*
+- [Huawei seeks to grab market share in AI chips from Nvidia in China](f18217d6-3796-4205-bbc5-309b8a526208.md) · *technology*
+- [Few buyers for India’s new electric cars](ff9a765a-fa28-4d2e-b9ff-17fa52139785.md) · *ft*
+- [BHP boosts copper production as miners race to meet growing demand](9d671aab-9751-482f-9c64-039057afb88c.md) · *markets*
 - [US stocks climb as investors parse Donald Trump’s executive orders](7ce120b1-f5d9-4cfd-8729-15db2eedf94e.md) · *equities*
+- [Donald Trump threatens 25% tariff within days for Mexico and Canada](d5141418-6827-4027-92f2-138b43315e31.md) · *ft*
+- [House museums #100: Robert Owen, New Lanark, Scotland](2e74d833-a780-4f17-9f8a-85c8cdf5cb63.md) · *ft*
+- [US share of global foreign direct investment surges to record](38c1687a-dba5-4442-a7e6-5ec0e0b0ac5b.md) · *ft*
+- [Thames Water faces fresh legal challenge over £3bn creditor loan](25b857d2-0650-4f48-8cfa-f63c1096918f.md) · *ft*
+- [‘Housewife of the Year’ challenges Ireland’s progressive self-image](24132c24-8893-4b04-b572-63629d4b9bf6.md) · *ft*
+- [Saudi Arabia set to buy stake in Pakistan copper and gold mining project](6de43b38-d4fe-479a-8aba-55ea994c22d9.md) · *markets*
+- [Year of the snake sees a jewellery trend upscaling](c2cdcde3-a3df-400b-b98a-0cfc563b5ed1.md) · *ft*
+- [Parkrun comes of age: six of its best international 5ks](579adcaf-8e37-4980-9c32-27bdc5440c39.md) · *ft*
 - [Santander could find ditching UK depositors is an uphill struggle](a83243e6-3066-40af-be78-257eda401009.md) · *lex*
+- [The war on drugs needs a new tactic: shame](8ab25029-f9bf-4588-95a8-9e04aaf31931.md) · *ft*
+- [Bridgewater founder Ray Dalio warns of UK ‘debt death spiral’](deabeaac-db7c-46fe-a037-a75698a7e982.md) · *markets*
+- [Anatomy of a jobs promise](2f25065d-3eeb-49f6-a5eb-8d22ed4697a5.md) · *technology*
+- [Legal AI is reaching deep into the workplace](bdc2250f-fbd9-4c4a-98cf-42e389e5b6c0.md) · *technology*
+- [Transcript: Apple is accused of profiting from ‘blood minerals’](ee07a4d3-a44d-4f66-b181-b8417b7ef11e.md) · *ft*
+- [Panama begins audit of Hong Kong company in nod to Donald Trump](da60bd73-db10-49eb-81fd-270308dbe9c0.md) · *ft*
 - [Trump’s trade-offs](6a75ce44-ecd6-41ae-8726-bf611d114111.md) · *unhedged*
+- [Transcript: Tech in 2025 — Trump and the tech bros](fc02cd00-cd70-4be4-8a59-e90b5f75ed09.md) · *ft*
 - [Do androids dream of financial crises?](fe64c3b8-4097-48b5-821d-57040b9ec076.md) · *alphaville*
 - [FTAV’s further reading](f6c8ed46-5d5d-4203-a2c1-79bdea12bd0a.md) · *alphaville*
+- [UK labour market quantities weaker in final months of 2024](4e193048-8081-4462-924a-c1458bfe951a.md) · *ft*
+- [Taiwan lawmakers risk alienating Donald Trump with defence funds freeze](105ed24f-30e3-41ac-b5b1-0efeb4e3a625.md) · *ft*
+- [UK faces terror risk from radicalised ‘loners and misfits’, warns Keir Starmer](c3a92c89-d266-4871-a7b0-aba9dcb8a34c.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](00ceff32-7eb5-48e8-b027-b2fcc98cc70b.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](0b687e1a-fbcb-469a-9228-658ccf2befa6.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](117cbb8c-812c-43ad-9469-d84992a8f982.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](2292a3b7-b10e-40cf-8606-1214ab0568ca.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](2334c380-d6b5-45d8-857f-8c1c0c7c83d1.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](3a33affb-9b6f-43bf-9956-64abc84fef81.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](4709fe61-d527-4151-b8c7-230bfb882b22.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](4ab3c47d-a48d-44e0-bdb6-a8a45d943479.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](54ba1325-5b05-4b65-8b1c-472a0259c509.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](65019957-5cf6-4d8c-853d-009125274c33.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](67e4e067-2389-4dd8-a7c1-8eef1f32ca71.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](70a8bca4-5d0b-4a3c-bd2c-e8ca56ebd772.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](71d606c2-830a-41b8-8e47-d0e988990139.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](7440325f-19bc-4037-89d4-2f27abb174b9.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](899fddc8-2189-4569-a5fc-ccca98e48b1b.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](93d2941d-8f8b-4b00-a66b-4f404806ad59.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](9570e515-f173-479b-9c9a-43fb655d0c23.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](a285e055-5e96-41e8-9d6a-37540189589f.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](a56345d1-9be1-4e22-a7b1-c5c7a0469748.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](a6c4fa7d-8b3b-423e-9381-b0c3df18919f.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](abc8f42a-9580-46e9-95a6-13e00315f035.md) · *ft*
+- [Trump day 2 as it happened: Federal DEI staff to be laid off; China threatened with 10% tariffs](dd6d7313-640e-48a4-8a29-7e6b19b19dbe.md) · *ft*
+- [Axel Rudakubana and the changing face of terrorism](e78330c5-cbe0-47be-a637-66f62fe3189b.md) · *ft*
+- [US banks in ‘go-mode’ under Donald Trump, says JPMorgan executive](2b511026-0dd0-425d-b14c-ba130f0a6f95.md) · *markets*
+- [‘Darkness has nowhere to hide’ with this power torch...](97bf59a2-2ea0-462b-b10b-de0836be5c46.md) · *ft*
+- [Why Mexico’s government is making an electric car](e8e02a49-7bd2-4dd1-a8e4-fe8979c476e2.md) · *markets*
+- [Donald Trump threatens to double tax rates for foreign nationals and companies](44610d06-5e20-4b3a-8faf-4d745770d43f.md) · *ft*
 - [Donald Trump pulls the plug on battery-makers’ EV dream](fa199037-c50d-4474-bc76-23abe2ed43cb.md) · *lex*
+- [At Trump’s inauguration, Melania’s hat steals the show](89ab7aba-a715-49dc-b170-811dbf5336bd.md) · *ft*
 - [A fork in the road for Tesla](f2ba8a34-f101-4e5d-9e64-28cddc79bec4.md) · *alphaville*
+- [Goldman Sachs taps new generation to lead key Wall Street units](d78e6750-fa9f-4c3f-a862-01811c1a08b2.md) · *ft*
+- [The field is now wide open to Trump](a805d20e-1c82-4bd6-b4ea-58049774aa0f.md) · *ft*
+- [Dovish risks growing for the ECB](9f130b10-3e72-4f2f-80a4-dc8abd152c93.md) · *ft*
+- [Israeli military chief resigns](02805084-7ec2-46fb-9ebd-a0c318b43b84.md) · *ft*
 - [Trump’s second coming and the world](86c5adf3-0178-423b-9d00-2af9aaec14a8.md) · *martin-wolf*
+- [‘Will President Trump even notice Europe?’ asks Volodymyr Zelenskyy](5342a7e4-4908-4157-8038-1ee00fcd6fa0.md) · *ft*
+- [Tick-tock: it’s LVMH Watch Week o’clock](7f189dae-28bf-428c-ae93-9f197076f236.md) · *ft*
 - [Banks find new weapon in private markets fight: the org chart](50a7e9cd-f5fa-445c-a5de-4f808e34c0b8.md) · *lex*
 - [Labour needs to compromise on employment rights](1ccfd7a7-d2a4-49d8-96bf-6ae5ba7b912d.md) · *ft-view*
+- [SoftBank and OpenAI back sweeping AI infrastructure project in US](48eb53a1-67ca-4509-8c62-401f0cf8b099.md) · *technology*
 - [Our 2024 stock picks](f6a6acea-e752-4c02-b0e9-4ecf6d076a5c.md) · *equities*
+- [Netflix shares jump as it adds record number of subscribers](5e14ba6e-6fe6-4d0a-bac4-1538e003fda2.md) · *technology*
+- [FirstFT: Trump kicks off big infrastructure shifts with AI project and green rollbacks](4fab8a79-12ca-4d62-8bb2-32dc10499f67.md) · *martin-wolf*

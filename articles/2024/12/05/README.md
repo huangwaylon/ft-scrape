@@ -1,13 +1,119 @@
 # 2024-12-05
 
-9 articles · [December 2024](../README.md)
+115 articles · [December 2024](../README.md)
 
+- [FT Crossword: Number 17,912](d4415c5a-7588-4ffc-b118-821051cf86cc.md) · *ft*
+- [Ireland urged to set aside more of its corporate tax windfall](90be464b-44c9-4223-8690-a7066828177f.md) · *ft*
+- [Letter: Xi benefited most from Shanghai clique’s demise](95615f54-60b1-4f19-8c48-e1f3d75fb094.md) · *ft*
+- [Letter: The term ‘green job’ is not properly understood](0133a917-6343-40a2-81cc-ab6b5d7512aa.md) · *ft*
+- [Letter: Retail faces same quandary textiles and coal did in the 1980s](75aa49e8-1314-4461-bc4f-234c8fb4282a.md) · *ft*
+- [US dealmaker Warren Lichtenstein considers return to a less hostile Japan](a6dbe8b3-9bd2-4deb-bc36-cfe180a174c8.md) · *ft*
+- [Bitcoin hits $100,000 as Trump era hopes grow](f8db431e-57f9-4b43-8873-263101d070a5.md) · *markets*
+- [Vanishing world of European high society is preserved in Tina Barney’s photographs](80042b8e-23fb-4505-941e-327bb6d9dd59.md) · *ft*
+- [Syria caught up in Lebanon fallout](52946dd2-7316-420b-aa0b-2ac13ea5ea68.md) · *ft*
+- [The Many Lives of James Lovelock — contradictions of a maverick scientist](138c6084-ac5e-4d97-9c66-10254cb8e53d.md) · *ft*
+- [Lee Child and Malorie Blackman urge English literature syllabus reform](81c426da-b355-47d2-912f-15757eb30756.md) · *ft*
+- [Athens – the coolest wine scene in Europe?](2890fb29-2a40-4ad3-846f-01e3b3ca100c.md) · *ft*
+- [Troubled Northvolt may struggle to find a buyer](4337340b-7b59-4e2d-8118-7e5d63f147bd.md) · *ft*
+- [‘It’s a bit Hackney-on-sea’: the evolving face of Deal](4713a291-4905-4943-a157-f838f2f7b91c.md) · *ft*
 - [ETF that amplifies bet on US market leaders highlights concerns](9232c0f0-0fc0-4bda-9a7b-3560718f1957.md) · *equities*
+- [Warren Stephens: the Arkansan Spurs fan Trump is sending to London](ec972106-e168-42ee-9805-b9854bb65b82.md) · *ft*
+- [Rome needs a small miracle to pull off the Vatican’s jubilee](41786046-09df-4cff-aeee-d79cf97566e9.md) · *ft*
+- [Tariff Man’s superpowers are weaker than he thinks](c5b44888-090b-4dc6-99c3-ed368cd06a79.md) · *ft*
+- [Cocoa market on the brink of big price surge](d6d5a37c-27cd-4892-8dea-9dae7ec9c9fc.md) · *markets*
+- [Only China can now lead the world on climate](fe397ced-432c-430f-b6e4-336ba5084e5b.md) · *ft*
+- [Rumours film review — absurd G7 comedy stars Cate Blanchett as Merkel-like chancellor](883f66d0-b2d3-4375-a400-06ecc812840c.md) · *ft*
+- [Bundle up: the best accessories to warm your winter wardrobe](edca85b3-466d-4433-89bc-791a7e2fdb29.md) · *ft*
+- [China’s shift to local chips gains momentum from latest US export controls](72f9418e-e611-4bc5-a11b-705de5a81637.md) · *technology*
+- [Is the Joe Biden-era blockade on US bank M&A finally over?](d003cbce-da98-43c0-b3ab-4150738ffd08.md) · *ft*
+- [Anthropic’s Dario Amodei: Democracies must maintain the lead in AI](e75e3388-4700-413d-ab67-778410c2d977.md) · *technology*
+- [Romania’s second revolution](37383ab7-9756-4d24-82b7-132f1aa401df.md) · *ft*
+- [The Maga Medicis](6bd01a8f-7f6d-4f11-99f1-ef1ec6925ce0.md) · *ft*
+- [How the world’s biggest offshore wind company was blown off course](5130251d-06dd-40f5-a5d7-edf24ec1e571.md) · *markets*
 - [FTAV’s further reading](068276ed-60c7-4071-bf4b-98ba940090a1.md) · *alphaville*
+- [Why does the EU’s fraud watchdog still lack access to the European parliament?](f59033a8-72f2-4c0f-b580-e569c545b5c6.md) · *ft*
+- [How South Korea’s president could be removed from office](7024b0f0-b719-4e52-b94d-cafe72aa3b9a.md) · *ft*
 - [Peak US-phoria? Not yet](42bf9bad-4db4-42cd-bfdc-33188f648ab9.md) · *unhedged*
+- [UK regulator approves £16.5bn combination of Vodafone and Three](8e6f874b-58de-4635-aa08-fa7130bd3629.md) · *ft*
 - [Bitcoin hit $100,000. What’s next?](11148764-9692-41a1-bda6-cc47e2c983fa.md) · *alphaville*
+- [Chip clampdowns and Sony-Honda’s upcoming EV](0b00caa5-8389-4262-a590-b422d67bdccc.md) · *technology*
 - [Hodlers: an apology](8533f856-57f1-4765-a3dc-d866543092be.md) · *alphaville*
+- [Mike Ashley’s Frasers blames ‘damaging’ Budget for profit warning](a171851c-58b1-4ab8-9bed-9a46292afef7.md) · *ft*
 - [For Vivendi, this split is better than no split at all](d7f418f9-c534-4e68-a321-e3b581a69c76.md) · *lex*
+- [Starmer, it’s all about delivering on those pledges](0f4cc920-aca1-447a-90d0-1b8ab9911af4.md) · *ft*
+- [Time to jump on the cowboy jewellery trend](a00e99f6-f082-494d-96a1-90fad2d79398.md) · *ft*
+- [Money launderer for Russian spies won deal to help defend Ukraine power plant](57a3fef0-64aa-4dd5-a1dd-6c31c1386de7.md) · *ft*
+- [Ten years of Free Lunch](4ecf6acf-5f0c-4ddf-ba93-69290a7b8c62.md) · *martin-wolf*
+- [Keir Starmer waters down UK clean power target in policy reset](5f02d901-e353-4b8c-ba71-0318ea5d02ec.md) · *ft*
+- [Marc Andreessen helps to recruit staff for Elon Musk’s US cost-cutting body](1f14799f-69a1-41cb-bf7f-6f16f9ad4a8b.md) · *technology*
+- [Yasmeen Lari, the pioneer of ‘barefoot architecture’](2c2c05c7-48bd-473f-9db2-a7ee191963db.md) · *ft*
+- [Pontiac by Jim Schutze — school of hard knocks for a gilded world](f93c9a6c-4b47-4a06-9503-af850370af9c.md) · *ft*
+- [‘Drill, baby, drill’ is not so simple](90468253-0560-4cb2-a302-2e8636234265.md) · *markets*
+- [The future of AI agents: highly lucrative but surprisingly boring](36785ec8-6f9f-455f-ac74-645bcaa9e221.md) · *technology*
 - [GM loses its golden goose in China](f5224f34-a73b-42e9-8fbb-5e589181c646.md) · *lex*
+- [Art fairs cancelled in Hong Kong and India](fda0cabd-2465-420b-8274-a95477f54f4e.md) · *ft*
+- [Large payments did not raise ‘red flags’, says former Trafigura finance chief](bfa4c689-fa2a-4fe7-835b-266544c53b5d.md) · *markets*
+- [Europe races to set up €500bn defence fund](169816b5-39e9-4f05-ae84-43ef8e277c76.md) · *ft*
+- [Safran warns of Trump tariff hit to aerospace sector](764e4cc8-fcf7-4422-8f51-0571a8c4f9a6.md) · *ft*
+- [Public pension plans and wealth funds to invest more in private markets](56444171-5193-467d-accf-f428c23c107b.md) · *markets*
+- [Elon Musk-led effort to cut federal workforce risks stifling labour market](43f582d9-e946-4d95-9c57-b838b7bb3d71.md) · *ft*
+- [Insurance losses from natural catastrophes set to top $135bn](d50ca306-6510-4eae-9ea6-843057c19563.md) · *ft*
+- [Hg evaluates IPO of €19bn software group Visma](74a6b766-2050-4b42-b336-9733be835c0b.md) · *markets*
+- [Opec+ extends oil production cuts in bid to support prices](8b48af39-291a-4bbb-abde-6470a5d57917.md) · *markets*
+- [Royal Ballet’s Cinderella review — Marianela Nuñez leads a ballet for grown-ups](e259211b-0468-4a2c-86bf-75f5bcc9bc9e.md) · *ft*
 - [Equinor and Shell’s neat UK combo offers a step towards an exit](63698a59-e28b-49d1-a163-21f50c105afb.md) · *lex*
+- [UK pensions lifeboat wipes £283bn off defined benefit funding estimates](137f9619-e67b-4639-8386-e1a79da92b59.md) · *ft*
+- [Brazil judge who battled Elon Musk says social media poses risk to democracy](091839c5-41b7-49be-ae35-47f15ce22e5f.md) · *technology*
+- [How the £16.5bn Vodafone-Three UK merger will reshape Britain’s mobile landscape](0c597e35-0d38-4a2a-b840-d47bcbb87db3.md) · *markets*
+- [Nocturnes film review — the unsolved mysteries of the moth](afdf3828-0b25-4009-8f7b-f65aa78f931f.md) · *ft*
+- [Nightbitch film review — Amy Adams is let loose in wry portrait of motherhood](5b6c1ab5-cf50-4eb9-bb7b-8bd5fbb2c60c.md) · *ft*
+- [Gallerist Rosa Park’s insider guide to Bath](0927779b-08da-48ed-87d7-a75ea30b9085.md) · *ft*
+- [What the UK must do to improve EU trade relations](18aa4cf7-0b59-41ff-b94f-cc5463ce1987.md) · *ft*
+- [FirstFT quiz: the week in news](64d399be-bf69-476b-9e8b-1fa082ebea8e.md) · *ft*
+- [Sadiq Khan to be knighted in New Year honours list](71a17832-eaaa-4f72-b96f-de0adac93819.md) · *ft*
+- [Will Starmer’s new milestones become millstones?](f68213f7-1393-43ab-b72a-fdb869c45487.md) · *ft*
+- [Aviva raises offer to buy Direct Line](75da3ab1-eb2a-478f-8ebc-4c37f6126ba7.md) · *ft*
+- [Will Washington need to step up to support Intel?](c0b76557-4200-40f6-8511-56b021e481a8.md) · *technology*
+- [Thames Water receives bid from Covalis and France’s Suez](b9c7dcb3-494b-4ebc-accb-f81be9c7acd0.md) · *ft*
 - [A dangerous stand-off in Georgia](fb2fdafa-6adc-4a30-8ced-1233b5f90622.md) · *ft-view*
+- [Bulgarian accused of spying for Russia paid from Wirecard bank account, court told](2d2511a2-903c-46b1-8a4f-fc1efecf0ac4.md) · *ft*
+- [Boeing’s Max plea deal rejected by court over DEI provision](9c6caeb0-49a6-43aa-a59f-e2dc9dfcad61.md) · *ft*
+- [Mike Johnson and Elon Musk tell US federal staff to get back to the office](6e70ad8d-b8f2-4723-8a6c-e8b2fb3aee95.md) · *ft*
+- [What can Trump do about the price of oil?](0824d939-50da-4ddf-bdfb-b058edc0c2e4.md) · *markets*
+- [Chevron cuts capital budget for first time since Covid-19 oil crash](54c38547-df13-43c6-a6ee-16108b4943e4.md) · *markets*
+- [‘Could this happen to us?’: UnitedHealth shooting prompts corporate security rethink](a0308c37-f722-449d-a517-684fff131d93.md) · *ft*
+- [Transcript: Will Starmer’s new milestones become millstones?](a3fc9023-c508-41cf-9188-67f87044325c.md) · *ft*
+- [FirstFT: US equity funds record $140bn of inflows after Trump’s election win](d520275e-0612-446b-9cd1-0a904def78af.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](00e99923-5b10-47e2-9739-ebf1a8a78517.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](072ee379-0876-417e-8ae8-179c6aab130e.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](0bd87630-bd12-42aa-806f-4f738f498141.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](108ca2ee-5e92-461b-972f-c0d09893c0a0.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](1d9bc8e0-bd29-451a-b0f6-ed442c240753.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](1f2e2330-8570-44ee-a24c-0d8ee8228197.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](223984b8-dc06-4fbf-a14f-608cc5fd1507.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](38ac3c32-f165-4416-9bf9-a854ba0988f7.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](3cec8ee1-4ebd-4a0c-9247-b22f24f388f7.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](44c7689b-b73b-4ff0-bc08-e4c6f3a75465.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](50a94606-8a22-4c4d-907a-7a86ed00d7b9.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](5a8f3042-9ae6-4029-8fcd-4b2f97a6a4e7.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](684c1d71-cac2-4650-ab64-98ba3abe3da3.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](696b25dd-88ae-4de2-9f67-e09a0c6468e3.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](69c49927-901d-4f7f-9739-bd51c557609c.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](6c0d894f-d35b-4f49-a9f8-a91fb118f88d.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](70aeb6e1-4785-4f18-9fb0-ac778ba888c5.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](8a83bdc4-97d7-49f5-9a50-6cfd98213f2f.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](8db24e85-70da-44ee-95ce-30875d55df56.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](9361d3d2-a863-4f94-8e24-32cb10b4dab4.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](a2d1d01f-ba25-4197-8f8a-d38a19a681f1.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](a8d22d73-c52f-4686-9615-5ed86a013035.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](a9b65b8b-3c27-41b4-85d6-01a863c95a82.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](afb3570d-a220-43b1-bebd-97a6c260fe04.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](b0798bc1-6df5-4846-ac2d-5b1c76e0e535.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](b41d83f3-b762-4e99-a467-7b5ded221466.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](bacff321-28f9-43b0-9915-732a82a63cd8.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](bc97c72a-d373-47ef-b8a7-b77d57c5e100.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](cc3a307f-f416-4143-bd31-f5ca0b39ecfd.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](e8269a48-e949-42ae-bdde-40952a12a876.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](eb6b68e1-7af6-4b8d-b2a3-5e343d5b8a31.md) · *ft*
+- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](fe48f9ba-b2f2-48fe-93ad-ee853ff02c58.md) · *ft*
+- [Transcript: What can Trump do about the price of oil?](797adfca-e121-409a-9c3a-cb48bd3d1336.md) · *ft*

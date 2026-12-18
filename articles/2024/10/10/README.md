@@ -1,9 +1,10 @@
 # 2024-10-10
 
-131 articles · [October 2024](../README.md)
+159 articles · [October 2024](../README.md)
 
 - [Letter: Why does awareness of flood risk remain so low?](780cdc81-a3e9-4142-90e5-729289c49d0b.md) · *ft*
 - [Ex-PM Johnson’s biography in shops](f908e9a4-cfc2-4d37-b096-c78b8400efb3.md) · *ft*
+- [Letter: India’s rich are the main beneficiaries of growth](9091d509-c608-4df6-bdcf-b571547a27ae.md) · *ft*
 - [Letter: Israel’s strategic coherence, on display for the first time](be14093b-2f38-4a51-b588-34b3421a1c0d.md) · *ft*
 - [US seeks to sideline Hizbollah in Lebanon](24b9ff5d-9788-455e-91df-720c1e9abcd7.md) · *ft*
 - [Letter: Any UK debt rules must ensure ministers are held to account](d5c08499-0408-417b-82f4-d85825cdde95.md) · *ft*
@@ -35,6 +36,7 @@
 - [Jumbo, the design duo who’ve turned dumbing down into an art form](8b4c76d5-a765-4670-a514-48007cb5bd61.md) · *ft*
 - [How Russia’s ‘shadow fleet’ gets its ships](b9dee3f3-c2f8-4aa1-b0d9-d207f815b6e5.md) · *markets*
 - [Rise of ‘mega trials’ fuels fee bonanza for London’s top lawyers](4015881a-2bd7-4302-b28e-677fb9127704.md) · *ft*
+- [Germany’s ‘deplorable’ divide on the Ukraine war](430b1102-897b-48b1-8cca-3b5412268314.md) · *ft*
 - [Transcript: Germany’s ‘deplorable’ divide on the Ukraine war](513a751a-a349-4484-9a54-1461948ef819.md) · *ft*
 - [How the EU squandered nearly €11bn of its common budget last year](8ddc547a-49be-48e4-a4ef-6e20e96c9335.md) · *ft*
 - [Chinese stocks inch higher ahead of finance minister’s briefing](8a9a2b9f-91c4-4025-9df5-398781c840a2.md) · *markets* (equities)
@@ -42,6 +44,7 @@
 - [Is there an obesity drug bubble?](340b6cba-acb5-4c61-ae0c-65e559aeb8f3.md) · *unhedged*
 - [Taiwan’s president calls on China to ‘live up to’ duty to protect peace](5e42ccd4-ba65-4c1a-ae08-8c8abd5bf5cf.md) · *ft*
 - [US exceptionalism is not enough for investors](157a9454-86bf-4066-a4d7-f38734dd8487.md) · *equities*
+- [An ASML exclusive and Foxconn in Mexico](21c4cff9-219f-41b1-837b-7332bb3e029f.md) · *technology*
 - [Brookfield outbids Segro in takeover battle for warehouse owner](c64ef5ce-c995-4eb6-a96a-7d89462fa139.md) · *ft*
 - [This Tory leadership ballot suits nobody, only perhaps Keir Starmer](1f7bc084-4205-4755-a9d7-561b2746175a.md) · *ft*
 - [Liontrust chief warns uncertainty over tax changes in UK Budget hurting investment](4a836af1-06bb-4440-b902-ab26304b2019.md) · *markets*
@@ -72,25 +75,36 @@
 - [Battle for Latino voters intensifies amid population’s shift right](4cd075aa-1a4b-4f52-979c-e08bfd5a090e.md) · *martin-wolf*
 - [EU to delay new electronic border checks](a0aa76e8-769a-496c-b0b9-b035466bf967.md) · *ft*
 - [Hotter than expected CPI will not stop the Fed from cutting again](5c3bfde1-1ca2-4bb8-bbeb-0f2df7df884e.md) · *ft*
+- [South Korean author Han Kang wins Nobel literature prize](35472761-c33f-4e28-9c46-9e78fe1b7052.md) · *ft*
 - [Spanish star Rafael Nadal calls time on glittering tennis career](b2bdfa0e-22a7-4ee0-8c02-650a9e3ea353.md) · *ft*
+- [Israeli air strikes on central Beirut kill 22](ef8f88c9-f642-4e43-9d23-95b21f9bcdc6.md) · *ft*
 - [ECB will need to step up rate cuts if outlook darkens, chief economist said](f8923c06-08a2-4109-871a-f302db5a69f0.md) · *ft*
 - [No one but Moscow gains from Polish-Ukrainian tensions](4e91e728-5622-422c-9ec6-9df01b57b5dc.md) · *ft*
 - [FirstFT quiz: the week in news](94c40ee3-d621-454f-a64b-486bf8f8b7ca.md) · *ft*
 - [‘Lighter touch’ process for dismissals planned under UK workers’ bill](02f56220-3853-4c80-877f-0ed8fdc8d567.md) · *ft*
+- [EU plywood dumping probe opens new front in China trade dispute](bb02dc50-80b4-4d8d-b1f0-463559becf50.md) · *ft*
 - [Peel Hunt takes Aim at the IFS](f2b68b47-3f7a-4ac4-b96f-1cce2eb443f5.md) · *alphaville*
+- [US committed to G7 loan for Ukraine despite setback](fcf3a62c-1721-4aa5-bbf2-7753b0e9b08d.md) · *ft*
 - [Why Kamala Harris chose to appear on the ‘Call Her Daddy’ podcast](c4311707-170b-4ef6-a65c-64d0f4a8a65a.md) · *ft*
+- [Timestalker film review — oddball comedy of reincarnation from Alice Lowe](2225e37e-a7a1-455e-b43f-67cb100b50d2.md) · *ft*
+- [Salem’s Lot film review — Stephen King chiller is as creaky as a coffin lid but oddly gratifying](59d2284a-8678-42bf-8211-a71494a1e6cf.md) · *ft*
+- [Introducing Ventete, the world’s first inflatable bike helmet](a4e03c0d-dcf4-4acb-8c85-f1c48f704490.md) · *ft*
 - [17 ways to look good with wood](fac45970-d6d1-4426-8a77-1c33a2782fd0.md) · *ft*
 - [Elizabeth Warren criticises accounting watchdog over BDO audit failures](ed27787b-b3df-41cb-8065-35c84074c929.md) · *markets*
 - [A Sudden Glimpse to Deeper Things film review — mesmeric portrait of a singular painter](a7b1ca51-521e-4661-8a44-5845f52d63ad.md) · *ft*
 - [The root cause of Britain’s dental crisis](3ad06d04-9642-4c81-a3c2-deef1f0ef688.md) · *ft*
+- [In Restless Dreams: The Music of Paul Simon — an appraisal of a songwriting titan](24ff3d11-c0f2-454d-b4ed-ee19e27d84be.md) · *ft*
+- [Herman Chinery-Hesse, tech entrepreneur, 1963-2024](1c893cf2-349d-436f-81c1-6c9c2b2b7d63.md) · *ft*
 - [China is not coming to rescue the global economy this time](94c8fef2-427c-4816-b2a6-bfda89370283.md) · *ft*
 - [How to get UK university spinouts out of the ‘valley of death’](4d0dc010-e146-4148-a900-2322e05c5951.md) · *technology*
 - [Frieze London ‘more buoyant than expected’ in risk-averse climate](59f8cd42-bcec-4502-9fa4-71908ecfa529.md) · *ft*
 - [Why Big Tech makes such a poor babysitter](914c0867-b05c-4559-b81b-d8358eb42f0a.md) · *lex*
+- [Tucker Zimmerman: Dance of Love album review — cult folk singer collaborates with Big Thief](b9decb62-d181-4052-9676-7756d25d7e2f.md) · *ft*
 - [Lebanon’s battered bonds defy deepening conflict to stage rally](66d53c75-f9ee-43e0-b269-4f7fd5ce4b2f.md) · *markets*
 - [Understory: Live at the Village Vanguard album review — twisty quartet jazz](d70bc4bd-ff16-49e7-8a2d-84c234e0fd98.md) · *ft*
 - [Florida surveys wreckage left by Hurricane Milton](df240556-a957-4103-9e65-c51d8abf49ca.md) · *ft*
 - [Starboard plotted a campaign against Pfizer’s chief. Then a blank email dropped in his inbox](2c9bfa53-9c58-4d29-b98d-73ac636443be.md) · *ft*
+- [Cheapest UK mortgage deals hit by rise in government borrowing costs](1b78780f-e372-4b59-a1c5-659d5fd9a52a.md) · *ft*
 - [Labour must keep listening to business](aa60ebd7-0c1e-49f2-8059-e6f9cef682e5.md) · *ft-view*
 - [Private equity groups’ assets struggling under hefty debt loads, Moody’s says](c32bc4a3-b73b-42ab-a651-5a029d59e41c.md) · *markets*
 - [Former UBS chief Ralph Hamers joins AI wealth management start-up](d1634797-0b52-4bd5-bf5c-94f8ae9849a1.md) · *markets* (technology)
@@ -99,22 +113,27 @@
 - [AMD rolls out new AI chip to rival Nvidia](998e15cc-bf46-46ab-ab04-934286f0923b.md) · *technology*
 - [French PM Michel Barnier unveils shock therapy in 2025 budget](a280cb66-cd3c-4c6a-8dbe-fa7918eaf961.md) · *ft*
 - [TD Bank to pay $3bn in US case over money laundering lapses](4bc11e6d-ce71-4c64-af8d-4301c84fe6d1.md) · *markets*
+- [Labour’s workers’ rights bill: a ‘sea change’ for UK employment?](74606575-be55-4d6b-810d-c749504f217d.md) · *ft*
+- [Iran warns of potential change in nuclear doctrine if Israel targets facilities](7578c164-eb23-4bb8-af8c-95dcc810a874.md) · *ft*
 - [FirstFT: Musk unveils ‘Cybercab’ but no word on budget Tesla](3ba6fdb9-ca46-4eb1-869a-ef3d727417be.md) · *ft*
 - [CD&R beats rivals in pursuit of €15.5bn Sanofi consumer health unit](7f300ac9-8057-4766-8c46-e64fd04f3864.md) · *markets*
 - [Transcript: Novo Nordisk, Eli Lilly and the GLP-1 economy](dcdb1169-d020-4e3f-987c-321b5910c1d1.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](0301fec6-f571-44bc-974c-5247e6076387.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](09b2e923-4d32-4989-afe2-bbaf10b8965a.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](153ba18d-26d0-489e-9faf-13645e3ecbd5.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](24225081-dbec-42d4-adc8-0c6da2073722.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](287ee20f-b2ac-4489-a5d1-c7e2c2d23006.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](2a792888-53ad-4f26-bf4c-eef205aa3805.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](32add559-06ce-4b02-9bc1-3b64fbd94502.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](37cf48d9-85b0-422f-be33-cbf6bc8d974f.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](3a899612-bdd4-481b-8793-bec0e0dcc4ae.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](3af07aee-4828-4794-b524-022903c2b5c7.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](43d7591d-165b-4e29-b2b3-74ae6ddfbf95.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](4408841a-e85b-480e-8f82-f4e623ee6f05.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](44d4b134-f78b-498b-882f-25356dfc9d4a.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](4b2868a1-a28c-4879-916a-86ee3b67e460.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](4b65bfda-c8a1-4ea1-973f-adfa80c719a3.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](4cd85a2d-d7b5-4909-ab89-e28137973616.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](4ffc6626-d127-42c4-9ba6-2d63a22ff17a.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](59540dbe-0d64-4459-9e7b-6fc17784b789.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](646c6233-421d-4bab-b6c2-1b5693e93d95.md) · *ft*
@@ -124,11 +143,20 @@
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](81b744a9-544d-4fce-9d8e-96ece8f88a28.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](8578c04e-ad2e-4c8b-8906-6ae09c6cade5.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](951e98d2-f9ff-441f-a02a-658c985ef653.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](95e2fd4c-018b-46a9-b4d2-d60d8d17009c.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](9987df67-e0fb-4ee2-9de3-3722ef55c5a0.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](a4507a4d-fa36-4175-891a-757fef0ed042.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](a5802426-6195-4eea-b4ae-14b8ee7c6a11.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](b564c185-7144-4d4a-a64b-12aa20e30956.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](b67834fc-6f59-4a2d-bf77-e59e84858cde.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](b6a1abb4-b676-4e26-8eb3-9be7adad5766.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](b71ea88c-23a7-4bdb-b2e2-846c4495529b.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](c9152fd9-f825-45fc-9987-8a8d7e9e615a.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](cd70bb5c-b357-453a-8665-414a6dc12ed0.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](dc5bdd72-5f16-49d5-9c63-77f01696dd23.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](dd98be77-da98-48e6-bcd7-d07c566e8723.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](df8ec377-acb6-4dfb-9dfa-6bdc5dcfd22a.md) · *ft*
+- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](e5300477-8873-4ad0-811a-15cbddb64787.md) · *ft*
 - [Stellantis announces management shake-up at global car brands](c1c698c4-040f-4059-9a03-1d3ba19fa114.md) · *ft*
 - [FT Crossword: Number 17,865](65a5defc-4503-4266-bb0c-696f20d4eca3.md) · *ft*
 - [China’s real intent behind its stimulus inflection](008443cd-bb44-4b4f-b60e-17894fdba221.md) · *equities*

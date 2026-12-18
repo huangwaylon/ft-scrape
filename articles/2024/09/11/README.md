@@ -1,12 +1,13 @@
 # 2024-09-11
 
-150 articles · [September 2024](../README.md)
+162 articles · [September 2024](../README.md)
 
 - [Letter: Nasdaq Europe — blueprint for a capital markets union](b0385db0-5801-482b-8063-f6ba169ddff2.md) · *ft*
 - [Letter: Refreshing change from all that political reporting](f9a3ee32-d3bb-4e36-87c7-f3ccc47208da.md) · *martin-wolf*
 - [Biden administration split over Ukraine’s use of US weapons inside Russia](48289996-e1bf-4c3e-befb-031698e89e1b.md) · *technology*
 - [Letter: Why Long Island lobster eateries are so litigious](8992372b-13d4-4d21-9f08-00d42dc4c5bb.md) · *ft*
 - [Letter: And another thing on tax](9352e32c-2912-40c2-95a2-7d2580b4b2fb.md) · *ft*
+- [Letter: UK charities need more of the super-rich to step up](907a4e11-b914-4f5d-abda-16a42f1b17b8.md) · *ft*
 - [Letter: Remember, revaluation of properties is long overdue](2c5bbfc0-6ed0-4cc0-98b7-4351e150be33.md) · *ft*
 - [Letter: An effi­cient mar­ket means few are able to out­per­form](94ef34a8-a3b7-4dc7-ba82-2abcb127d62e.md) · *ft*
 - [Letter: How Gorbachev and Reagan agreed the nuclear arms treaty](14d5b872-1b50-4f0d-8054-dc2674fc4b0d.md) · *ft*
@@ -23,9 +24,11 @@
 - [Can Labour revitalise the UK’s creative industries?](101416b4-d62c-43e6-901e-aec0f5754112.md) · *ft*
 - [How Milan became the centre of a new fashion cool](997f8ad1-c04f-48d7-b183-8dd94115dfa4.md) · *ft*
 - [I’m British but I live abroad, so where should I divorce?](8d0102e7-94c4-4b22-8d2b-82a5be60c0b4.md) · *ft*
+- [How Wall Street won ‘capitulation’ from the Federal Reserve on new bank rules](3c6e14c3-9a9a-46c8-8b4f-a10da949fb9e.md) · *markets*
 - [Abu Dhabi closes in on German group that helped ‘invent chemistry’](56205e10-17d3-4eb4-8470-d49cd8113772.md) · *markets*
 - [A Voyage Around the Queen by Craig Brown: circumnavigating the regal void](1f98aa00-6853-4f59-902e-4a5056061e40.md) · *ft*
 - [Transcript: Jay Powell — lucky or good?](4dee928c-f6a6-47c1-b771-7b8640c6cd96.md) · *ft*
+- [Chinese bank was told to wire authorities $11mn after founder disappeared](564a9679-30ea-4228-a101-bbda9a42b842.md) · *technology*
 - [Ian McKellen on actors and critics: ‘They gave me a glass bowl. I use it for making trifles’](bc836442-1be5-44e0-8612-f79ec4c31ae4.md) · *ft*
 - [Developing economies counter Beijing’s export boom with tariffs](1196fab7-3f7e-469c-83df-f0c51361687c.md) · *ft*
 - [Keir Starmer’s win on winter fuel cut may prove temporary reprieve](280ba5d9-4666-4c0b-981e-b268c653db19.md) · *ft*
@@ -42,6 +45,7 @@
 - [Where is the small cap revolution?](a36927a0-c195-456d-8d59-810ae0919330.md) · *unhedged*
 - [People are worried about more ‘Liz Truss moments’](40b6f484-bf20-4b92-a128-fdf0b369dbe8.md) · *alphaville*
 - [Spain’s Pedro Sánchez calls on EU to ‘reconsider’ Chinese EV tariffs](2d071e73-631c-47ad-b1b4-b8e62f05fd4e.md) · *ft*
+- [UK economy stagnated for second consecutive month in July](73ec25b9-12e9-4229-8eb3-805e314db22f.md) · *ft*
 - [UniCredit’s Andrea Orcel swoops on Commerzbank](cb169fb9-ed10-4206-9ab0-ee6ed3c43a8e.md) · *ft*
 - [FTAV’s further reading](6206f15d-248e-4ea4-bc20-28f9624bf2ae.md) · *alphaville*
 - [Rentokil shares tumble 20% following profit warning](05a5dc9a-7efa-486f-b0f2-d537d1a918be.md) · *ft*
@@ -62,6 +66,7 @@
 - [The fragmentation of carbon markets must be fixed](70cc3e67-30c8-42b1-8012-51b496816e63.md) · *ft*
 - [Tata secures £500mn of state aid for UK’s largest steelworks](84fcc769-a179-40d2-af5b-27e503460041.md) · *markets*
 - [New York Fashion Week: grappling with the idea of America](392b92b7-54fa-4838-818e-8f35ba1d011a.md) · *ft*
+- [Canary Wharf credit rating cut deeper into junk by Fitch](446e0906-770d-41d3-947f-a85f83cadd45.md) · *markets*
 - [AI is firing traditional tiles into the future](071941d5-4a22-4c9f-b3c7-05bdab08a48d.md) · *technology*
 - [UK fast fashion cannot match Shein’s style](f2c29c9f-0160-425f-900f-ae2690f00dba.md) · *lex*
 - [US inflation falls to 2.5% in August](66a18979-cd6b-4872-abe7-f4487ea64b15.md) · *ft*
@@ -94,12 +99,15 @@
 - [OpenAI aims to raise at least $5bn at $150bn valuation](dde0855e-4543-4d3a-8ff5-e6fb3c3ff305.md) · *technology*
 - [Top Chinese general to visit US as militaries step up engagement](52adec25-51a6-4634-8439-50f1cc13792f.md) · *ft*
 - [US publisher joins pursuit of UK’s Telegraph newspaper](d720e692-725f-448b-b4ad-c4746094ece8.md) · *ft*
+- [Natural History Museum plans new galleries to attract 1mn more visitors](7828bcbe-07fa-416d-a00b-45894c671a89.md) · *ft*
 - [England’s NHS in ‘critical condition’, official review finds](a39ad209-8670-4f7c-bb5b-b7b6e0d3d013.md) · *ft*
 - [Argentina’s President Javier Milei secures backing to defeat pension rise](38b8dac7-fc74-4240-bccc-33d8bc18f507.md) · *ft*
 - [FirstFT: Trump camp reels after debate](59adf287-0d92-40de-afce-f7ef69d066f7.md) · *ft*
+- [Correction: Volk­swa­gen’s job secur­ity deal](ddbad098-dfce-420b-a293-97dff57af2e3.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](0a63aaee-8df5-4042-98f4-a64d8752cdba.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](0b9c99d4-0c7d-46df-b6f8-d1dae0a78abe.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](0c53d8fd-9aea-4b17-a242-a88e92849254.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](0cefa809-13cc-4639-9ccd-abaf0a6540ee.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](140c709a-2674-4123-9166-85243249b2e1.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](175a0e97-fadf-4393-9ed7-27f9f8a73c59.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](195993ea-c554-4ca0-b335-4c3295e4ae10.md) · *ft*
@@ -112,11 +120,13 @@
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](44e63e85-f4c0-4055-894e-70e39f95edbb.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](47b9a628-272d-404e-9238-caadc2f93df6.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](52d37969-67c9-4530-b687-aec7ada0e762.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](5e43117b-2afd-467b-b6a3-54d856e71c71.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](63f0c5d8-49ca-46ed-b214-57cb2d77a67d.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](641a7fbf-0f05-43d3-bcbe-a2960b233a04.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](66dcb98b-527d-4cc4-ae99-36ca8583c458.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](6dd1ec03-e118-44cd-8c57-036f89ced2b3.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](6eaea09d-3cd1-4e18-a346-1f7b6fe947ad.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](78aa5b0f-1385-48c5-8cd3-837e59109474.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](7cb7dbe3-33da-44bc-9ea7-c4952d16e179.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](813ed4e8-d008-45a2-a718-8bb05b734a97.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](8220589b-3ad0-41ad-a60e-b1a87cf201c9.md) · *ft*
@@ -135,6 +145,7 @@
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](b531eaf2-fa78-4084-b00f-c3fb11436679.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](b59ca9aa-6d46-441d-af1a-150d9cb3015b.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](b8768d6a-ca66-4885-84d9-f02bbea49bf6.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](bc4e3465-7a38-4c34-bb53-53f803cd0f09.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](c1c97e00-3b8c-4aed-8b20-d4f142a4450e.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](c66115e2-6208-4489-84d2-57d9bc16ebf7.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](c8638bbe-d418-41ac-b8c4-69c2ebb83f17.md) · *ft*
@@ -144,6 +155,7 @@
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](d7a6f270-995c-4491-a310-d1889b21d83a.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](df795ed6-6897-47fe-aed6-a10efbc03fe2.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](df7d2d6b-cd79-4ab6-b468-0dec6e26ed81.md) · *ft*
+- [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](f57f03df-958f-4820-a0be-1b196e5b7930.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](f9a47e39-2552-4a42-b5d0-5f7fbe25ddd9.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](fb5bcb4c-ee71-4f14-b672-9f5aa21184b5.md) · *ft*
 - [News updates from September 12: Trump rules out another debate; OpenAI says new models are capable of reasoning](fbce34a9-7194-4d48-9b43-31e3aa1df53a.md) · *ft*

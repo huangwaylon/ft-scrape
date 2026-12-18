@@ -1,6 +1,6 @@
 # 2024-09-14
 
-36 articles · [September 2024](../README.md)
+42 articles · [September 2024](../README.md)
 
 - [Swamp Notes: Harris and Trump meet on the debate stage](7720f06f-1143-4b11-a6ef-ef5a563ac151.md) · *ft*
 - [Arlene Shechet, Storm King review — colourful sculptures both monumental and intimate](023fafef-ce47-4858-bf30-e95f44f2f7e0.md) · *ft*
@@ -16,16 +16,21 @@
 - [Kitsch, pompous and nostalgic: why honorific statues are so bad](8280e7e9-3406-4005-8a97-1e29c4772ea3.md) · *ft*
 - [A president can’t win or lose the culture war](509e0589-e99d-4353-aed8-d3dbad16b9cb.md) · *ft*
 - [What do women really want?](fad2a582-306b-45bc-a609-5f97c42794d2.md) · *ft*
+- [Kazakhstan’s wild west](ccf3ddd7-d569-496c-893e-8c70b56bc166.md) · *ft*
 - [Why GB News is angrier than ever](31600209-c8dc-4cf9-bcf3-9afdc10781ff.md) · *ft*
 - [Wild new ways with wood turning](3dfe0a41-e174-44e7-ab3d-186789b4c7d0.md) · *ft*
 - [Step inside the Rose of Tralee, a beauty pageant like no other](db7df7eb-03de-469a-ba2b-fd4055a19718.md) · *ft*
 - [Basel III: The US has started a race to the bottom](b112fe68-7b86-45f1-a524-768dd418eb12.md) · *markets*
+- [North Sea output to halve by 2030 under Labour tax proposals, warns report](ba6f0830-150b-46bb-bb8c-d90424f3bf04.md) · *markets*
 - [Addison Lee drivers prepare to strike over pay and conditions](8be7a9e4-87cd-4b11-95b9-37aea2c05e3c.md) · *ft*
 - [What Taylor Swift and Oasis can teach us about the economy](5ec68526-7cdc-4449-945d-182e345e1b73.md) · *ft*
 - [Wildfires sweep Amazon as Brazil suffers worst drought on record](bdcdd185-73ba-411b-93f0-1a3b3b879834.md) · *ft*
+- [A visit to Bhutan to taste wine from the country’s first vineyards](47a3f33c-f720-4b99-a5d7-1fd194c123ec.md) · *ft*
 - [Lib Dems raise £1mn from business attendees at annual conference](210d015e-4e27-4c9c-968e-006a6cf307eb.md) · *ft*
+- [China’s economic activity falters as challenges mount](ddf3c2da-d020-4d5c-989b-cec5a06f4b28.md) · *ft*
 - [Deloitte’s revenue growth is weakest in 14 years as demand slows](bd25213f-6734-4b4c-beb1-0ad9d218b2d9.md) · *ft*
 - [Pfizer warns Biden price controls could hurt cancer drugs development](b3ae2a1b-0c83-4535-bb0e-d10fadac1de1.md) · *ft*
+- [Transcript: Swamp Notes — Harris and Trump meet on the debate stage](6c4229e1-d849-4f54-9115-9b20f68de170.md) · *ft*
 - [Will Mario Draghi’s masterplan get the momentum it needs?](a5e1264c-4004-440e-b3d9-2e130a688531.md) · *ft*
 - [HTSI editor’s letter: the big names of the season](e2ceeb30-2c3c-4af0-9e62-053becd0293b.md) · *ft*
 - [F1’s master of aerodynamics Adrian Newey puts his reputation on the line](6055320b-e833-427b-a5b7-23f4b78e8dc5.md) · *ft*
@@ -36,5 +41,6 @@
 - [‘This is not about rooting out a few bad apples’: how bullying became a big issue in film and TV](dd33e36d-2e7c-484c-8780-78f7cc9559a1.md) · *ft*
 - [HTSI autumn fashion special 2024](1f07cbc3-8ff3-45e2-8283-1993a15da592.md) · *ft*
 - [Axel Springer and KKR near deal on €13.5bn break-up](4e49eff2-eeb1-4b82-a5be-d4f76fa74b8b.md) · *markets*
+- [Sunday Number 58: Numbers Puzzle](e6f6fe70-d91e-4612-b996-a95ae2c79a86.md) · *ft*
 - [Labour has no plans to lift ban on prison officers striking](30d4601e-65f5-4b57-8e0b-e9cff4333066.md) · *ft*
 - [US High School Economics class: Why there are reasons to be cheerful in turbulent times](936c1bb1-8dd4-4e08-83f2-70d00f862947.md) · *ft*

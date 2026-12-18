@@ -1,13 +1,61 @@
 # 2025-01-14
 
-9 articles · [January 2025](../README.md)
+57 articles · [January 2025](../README.md)
 
+- [Letter: Singh showed reform was possible without autocracy](5370d610-6c98-4f54-8063-e9ae6b1b585c.md) · *martin-wolf*
+- [FT Crossword: Number 17,948](d14d6df0-1028-4cb0-b860-5dc1b68033a3.md) · *ft*
 - [Pain is coming for emerging markets from a Trump trade war](93741af5-3f31-4136-9e9b-3da34a659db5.md) · *equities*
+- [MI5 pushed to list FBI director J Edgar Hoover as ‘honorary knight’](d046ec74-4b49-4941-b663-a3b184dfac0e.md) · *ft*
+- [Indonesia’s ambition to quit coal hinges on policy reforms](58e46243-7f2f-42f2-be92-5ba3b660c108.md) · *ft*
+- [Tech in 2025: Hi, I’m your AI-powered assistant](30fde64a-d014-4e18-98e7-9275be1f9061.md) · *technology*
+- [A power shift in Lebanon](70979cdc-8539-4e81-9645-60a0175fc377.md) · *ft*
+- [The Maids, Jean Genet’s study of power and fantasy, still shocks — review](6642e07b-470c-4cc2-a4ed-c0adfc408d5c.md) · *ft*
+- [US LNG industry poised to expand as Donald Trump vows to lift restrictions](e3a047f9-01c9-490b-bae8-e90f6ff02fd8.md) · *markets*
+- [Michelangelo Pistoletto on his mission to build a utopian City of Art](19281d44-4cde-47b8-982d-3d1c10dec42f.md) · *ft*
+- [A fabric-fringed design tour of Paris](e02f347c-f3a9-421b-a32d-40a079a230f3.md) · *ft*
+- [Amazon races to transplant Alexa’s ‘brain’ with generative AI](de4c86b8-c744-4051-9255-d34259223160.md) · *technology*
+- [Reversal of fortunes: Europe’s thriving south and stagnant north](3eaa4534-6593-467b-877b-3a18e0a30181.md) · *ft*
+- [Airlines turn to incoming government to resolve Ireland’s airport cap row](f60eecb8-ccad-45a8-84ae-1238118c9497.md) · *ft*
+- [‘Donald of Dubai’: real estate mogul rubbing shoulders with Trump](09d7eae3-9724-4eca-acc2-aa5dbb5627bd.md) · *ft*
+- [Badenoch should learn from the failures of DeSantis and Pécresse](2508c239-081c-44a1-a55b-fb35cabe68c2.md) · *ft*
+- [Bill Ackman’s Berkshire Hathaway fever dream](e6db0df4-dd03-4019-b77f-59f2f6a06885.md) · *ft*
+- [The best vintage and retro shopping in New York](4a7ae293-1327-4b7c-b74f-8cea03e416f6.md) · *ft*
+- [The ‘terrifying’ crackdown on mining companies in Africa’s coup belt](9a0901f1-070f-43e8-9cd3-6bd6ab4f6c4a.md) · *markets*
+- [Donald Trump faced sufficient evidence for conviction in election case, report says](c381fbfa-8e10-4edf-88c7-783152e8c2c0.md) · *ft*
 - [The European (non?) discount](f891a405-f780-4a66-bf7c-a0e182f98f93.md) · *unhedged*
 - [FTAV’s further reading](b0fa5ad9-0056-445d-a57c-915e34a6276e.md) · *alphaville*
+- [BP postpones investor day after chief Murray Auchincloss has ‘medical procedure’](31bb7814-30dd-4dc5-a227-2c09eabff1d5.md) · *markets*
+- [Qantas delays flights to avoid SpaceX rocket parts](23826c13-cd69-458c-81c6-a2711e968776.md) · *ft*
+- [Under the Eye of the Big Bird — extinction rebellion](555dc918-0282-4053-944a-36759bc58340.md) · *ft*
+- [Joe Biden’s tragic curtain call](031af040-e50a-4599-9a09-d9499561613a.md) · *ft*
+- [EU threatens to curb access for makers of Chinese medical devices](83518690-03fe-434a-90d7-c518e504505a.md) · *ft*
+- [UK financial watchdog mistakenly named insurer placed under review](5a925d86-82ba-4cc7-a2ee-142ca7eb06ae.md) · *markets*
+- [Barrick halts Mali mining operations after government seizes gold](68d9c6e3-861d-4d03-a00f-4a2d33cb9516.md) · *ft*
+- [Israel-Hamas ceasefire in Gaza at closest point yet, say officials](6ed236ca-c457-4060-bc16-3a91506c5764.md) · *ft*
+- [JPMorgan reshuffles Jamie Dimon’s top lieutenants](1da26011-d23e-438f-b7af-81b0daac3e06.md) · *ft*
+- [Corporate America embraces a new era of conservatism under Donald Trump](973421a3-c96a-4038-96c6-725af5aa6124.md) · *ft*
+- [US bank watchdog warns of ‘high price’ for slashing regulations](24e6a22f-ca5d-452c-a1e5-e42ab0a978fe.md) · *markets*
+- [Eli Lilly shares fall after revenue miss for blockbuster weight-loss drugs](eae318f3-2b31-43f3-931b-42f06ee84c84.md) · *ft*
+- [How Israel erased a town of 200,000 people](8d0f5f49-9ab1-43b0-be1c-5a077e4e7e29.md) · *ft*
+- [UK City minister Tulip Siddiq resigns](5917e84a-74ea-4936-aa50-6c50e7b9e123.md) · *ft*
+- [New French PM opens door to rolling back Emmanuel Macron’s pensions reform](e00ce29e-47e2-4c04-bb4b-8160d2caca4d.md) · *ft*
 - [Trump’s threat to US liberal democracy](49de4739-6ed8-4b67-a332-1602e89d61a5.md) · *martin-wolf*
 - [Fintech Klarna’s loan sales suggest it is more fin than tech](eaeb36f1-495d-48a1-9d2a-eef87d144670.md) · *lex*
+- [House museums #99: 575 Wandsworth Road, London](4fa97639-cc66-4648-8e2b-7faafe587f18.md) · *ft*
+- [Asura TV review — Hirokazu Kore-eda brings family secrets and subtle storytelling to Netflix](bdd7ee2a-da19-475c-9014-2c7d3c10b49d.md) · *ft*
+- [Trump Pentagon pick Pete Hegseth nears US Senate approval after testy hearing](16b0da9a-f88d-4d11-8d47-1e01e4c05f0c.md) · *ft*
 - [BlackRock’s conscience comes with an ever-higher price tag](f6ff7dd8-ccac-48fd-8d1d-14ca427387c6.md) · *lex*
+- [Manchester City and Superdry reach deal over shirt sponsor trademark dispute](f0d693d4-b34b-4b73-927a-c46a063516db.md) · *ft*
+- [KPMG readies challenge to US law firms](3627c95f-164d-4b3a-b665-967e6dc24b29.md) · *ft*
 - [UK investment trusts deserve a better enemy than Boaz Weinstein](437e6a52-520f-4c1b-9109-587dedbde3c2.md) · *alphaville*
 - [UK has half of what it needs to be an AI hub](657a490c-a044-49ad-851d-e69a4294046f.md) · *lex*
+- [US sues KKR for allegedly shunning antitrust filings requirements](202246f5-912b-47d8-b208-10d166dd0c01.md) · *markets*
 - [The shadowy war on subsea cables and pipelines](b7e6b481-9202-4343-ae03-b563d06433e1.md) · *ft-view*
+- [England’s council debt threatens local government overhaul](f44edf44-43c4-49cc-b6f0-962eda73a0e5.md) · *ft*
+- [‘Dry hurricane’ fans devastating Los Angeles fires](ed22ac7a-c3f4-450d-9850-819a9c71b7df.md) · *ft*
+- [What are UK bonds thinking?](a0c5e572-8aca-4507-9f87-b6ca6322538b.md) · *markets*
+- [Intel to spin off venture capital arm as chipmaker tries to cut costs](6e6fbdeb-cc8c-4f86-9a7b-f9906dfda1fb.md) · *technology*
+- [Raucous reimagined Oliver! is a West End must-see — review](5d090f58-85f0-4c9b-91d6-548211db880c.md) · *ft*
+- [Correction: Brian Thompson](1a66aa56-0978-494d-b71d-530fb5009947.md) · *ft*
+- [Bureau Veritas in talks with rival SGS to create €32bn specialist in testing](46ca8691-88c4-43b5-8a4f-1a732573fe62.md) · *ft*
+- [Correction: UK over-65s](e27399fb-0f67-44be-8705-fbfae4664f7d.md) · *ft*

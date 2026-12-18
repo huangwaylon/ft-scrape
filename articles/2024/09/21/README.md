@@ -1,9 +1,10 @@
 # 2024-09-21
 
-43 articles · [September 2024](../README.md)
+49 articles · [September 2024](../README.md)
 
 - [US High School Economics class: US economy is heading for soft landing, FT survey says](f456dad3-f1c0-444d-b955-b0d6d46e6384.md) · *ft*
 - [Philosophy class: He’s an Oxford-trained philosopher of war. CEOs can’t get enough of him](46a9b5b3-5441-44a1-8604-577b9aacf27e.md) · *ft*
+- [IB Geography class: Malnutrition crisis threatens child health gains, warns Bill Gates](fd89281f-2645-4ffd-8fe4-70fe80bf212e.md) · *ft*
 - [Investors hope US rate cuts will provide lift for emerging market debt](dd73b857-c545-4803-b7cc-314a2834e074.md) · *markets*
 - [UK to resurrect ‘industrial strategy’ in bid for global funds, says Reynolds](a1048a20-1a70-49aa-acf4-67db0d7d9759.md) · *ft*
 - [US High School Economics class: Why are caps now attached to bottles? Blame the EU](4e4244e0-c21d-4d3b-85d8-030f2e467d72.md) · *ft*
@@ -11,19 +12,23 @@
 - [Swamp Notes: Misinformation as a campaign strategy](c7c5dc81-0aed-477d-b5b4-8fa9532b70ea.md) · *ft*
 - [Private equity’s tax tussle needs pragmatism, not intellectual purity](2fe38876-d3c4-484e-95f8-72eff1816f31.md) · *lex*
 - [How fragrances are becoming the mane attraction](e65f64f0-a7c1-4fe3-8f77-5936b5dad76d.md) · *ft*
+- [War in the age of AI demands new weaponry](fe136479-9504-4588-869f-900f2b3452c4.md) · *technology*
 - [Giorgia Meloni bolsters ties with Trump world](7df9fa4f-adf4-4af2-b6f7-a46211df828f.md) · *ft*
 - [Your next business lunch could be in the countryside](3ac273d6-33e3-421e-97a7-92e6041e2cc1.md) · *ft*
 - [Did the 1990s break America’s faith in democracy?](79461012-8bec-43d9-be24-97a6086d736f.md) · *ft*
 - [The maître d’ at the legendary Le Caprice tells all](99eb94a6-671a-4fea-88fd-241a2d7faef7.md) · *ft*
 - [When did we stop drinking at working lunches?](38c1c337-7d91-426c-840e-b607242f1ded.md) · *ft*
 - [Secrets of the ‘set lunch’ success story](503a338b-d492-4880-9570-ac0597dfac50.md) · *ft*
+- [Bali says enough as tourists crowd ‘island of gods’](456d4990-52c8-4b05-9bd3-8934dc6f2370.md) · *ft*
 - [‘I don’t want to scream mid-century’: how to decorate a brutalist flat](201420d5-68ec-4b92-ab12-51b105247f80.md) · *ft*
 - [What is the yield curve really telling us about the odds of recession?](e73831d9-1fdc-407d-ba34-fe46f4db2564.md) · *markets*
 - [Short cuts: a fast-track to Bhutan and skiing comes to Covent Garden](c81a88f6-efa3-4b86-9afa-557e344f5148.md) · *ft*
+- [Container theory: what our Tupperware is telling us](17e7bc7e-1c4a-4b35-80ce-569542452346.md) · *ft*
 - [The history of the power lunch, without men](67bf6d32-dc6e-4066-95ae-3dbcfaf1a0a5.md) · *ft*
 - [Victor Halberstadt, chair of the Bilderberg foundation, 1939-2024](d7a62f66-43d8-48b0-8802-c923d1fe3d07.md) · *ft*
 - [Britain and Germany are failing differently](573eba80-5304-415e-8418-1be9726da683.md) · *ft*
 - [Mont Blanc in a bonnet](be6bc4e4-c180-4e64-8514-7f1684d91cd4.md) · *ft*
+- [How to make better financial decisions](5ba8bf83-84ad-4ff3-85c3-6d6a6cdfc1ba.md) · *markets*
 - [Playwright Alexander Zeldin on reworking Antigone for our times: ‘Art is a moral act — we need it’](c09d7639-075f-4814-b99c-7e8ca53649fc.md) · *ft*
 - [The mystery of Masayoshi Son, SoftBank’s great disrupter](424eb5f8-efb4-4fc8-b86a-0359f6fac9eb.md) · *technology*
 - [The uneasy marriage of art and money](7beeae0d-912d-4e74-8e3f-bd517358d648.md) · *ft*
@@ -40,6 +45,7 @@
 - [Perplexity in talks with top brands on ads model as it challenges Google](ecf299f4-e0a9-468b-af06-8a94e5f0b1f4.md) · *technology*
 - [Nuclear fuel prices surge as west rues shortage of conversion facilities](49b6bdf5-4e64-47e5-83ed-1d0384a76cf4.md) · *ft*
 - [Gordon Brown champions new funding push for global education](9b945a33-cdb1-4b8b-bcb3-02cc9b85ae5b.md) · *ft*
+- [Harland & Wolff races to keep its shipyards alive](2593e29d-87cc-4ddb-b55e-eff3d455c911.md) · *ft*
 - [Qualcomm has approached Intel about takeover bid](c434aa54-d3ef-45d3-a7f4-1d45f43133fc.md) · *technology*
 - [‘Battered and weakened’: Israel deals Hizbollah its worst ever week](b60449ab-d870-4b99-95c5-36b86d13d609.md) · *ft*
 - [French prime minister takes rightward tilt with new government](278f9e38-58e9-476d-b4a4-c56790aac536.md) · *ft*

@@ -1,14 +1,17 @@
 # 2024-10-09
 
-123 articles · [October 2024](../README.md)
+155 articles · [October 2024](../README.md)
 
 - [Letter: Well to recall the allies saw Austrians as Nazi victims](f613d91f-f124-4a55-bd44-386e069d05d8.md) · *ft*
+- [Letter: Reeves has to strike right balance on debt policy](57c999bb-7ad1-46f5-ab1b-9ddc60d8e2c6.md) · *ft*
+- [Letter: China views competition quite differently to the US](78ab8af3-3f22-40eb-8a57-8b7b93ccd0d3.md) · *ft*
 - [Letter: Apprenticeship levy must train the line managers too](0ffb1f89-2cf7-48e4-b428-8e841904f856.md) · *ft*
 - [Letter: Extraterritorial regulation is EU’s looming contagion](287c09c1-0d81-4ee3-9cc6-01fece626a7c.md) · *ft*
 - [Letter: How Victorian largesse hit the descendants of slaves](ec1ff1f0-78de-4097-97f5-bbd68d0a86a0.md) · *ft*
 - [Letter: Germany is wrong to torpedo Schengen to buy off its populists](57bcd4ce-3c40-4784-98f5-07d11b8b68f0.md) · *ft*
 - [New UK climate watchdog chief joins from energy trade group](5f4815e8-7f06-47b7-8550-427a057b9d44.md) · *ft*
 - [Google break-up reads like antitrust fan-fiction](060ca0d5-93da-4c0d-9891-a7ec3810776c.md) · *lex*
+- [Transcript: How to survive a corporate shake-up](b06b7288-2471-4313-812f-9b9b82231f0a.md) · *ft*
 - [Met Police misconduct settlements double to £7.6mn](09e9ab71-3fcf-4f47-9f6f-567af53b7143.md) · *ft*
 - [Seven & i shares jump after Couche-Tard says it is ready to pay $47bn](f0e3b61c-042b-4d1b-9a2b-8e99d2767cda.md) · *ft*
 - [The business case for the planet](1509adce-6733-41b2-9431-7e7de70f0bc4.md) · *ft*
@@ -23,16 +26,26 @@
 - [A chef’s guide to London’s top Sunday lunches](bf7bcb23-239d-4b09-8bda-ec94ad3b9326.md) · *ft*
 - [KPMG US chief calls for urgent reform to halt slide in accounting ranks](3f1db452-afaa-465e-beb0-666045f8e73e.md) · *ft*
 - [China’s AI start-ups race to crack US market](c4acd6f8-f18f-41c7-9d67-b13337df2d0a.md) · *technology*
+- [Wealthy investors turn to hotels as dynamic assets](3ec20c6c-acd9-489b-a2f7-0553400f5b5a.md) · *ft*
+- [‘Highly restrictive’ rates risk hurting Eurozone economy, says Greek central bank chief](6cda8b83-1001-457b-a71a-f5947a3a2a71.md) · *ft*
 - [A Commerzbank takeover? Some Mittelstand executives say why not](80a2c45e-8d71-4123-8264-527eed12bdb7.md) · *ft*
+- [It’s a good thing that European dealmaking is back on the table](059f0a79-bc4e-47be-9a22-8fefa6b2bc1c.md) · *markets*
 - [Will space tourism really lift off?](4ec9715d-c151-4b91-ba1f-5c9bfb3363f7.md) · *ft*
 - [‘This is still the place’: Salt Lake City moves with the times](eae31b74-f744-49dd-b164-b3ce335cf419.md) · *ft*
+- [Boris Johnson’s Unleashed — the hero of his own Homeric tale](8bd8a9c4-a0ed-4bd2-a5ec-6b0994c49713.md) · *ft*
 - [Should we let friends share our nanny?](f44d7dc8-2ff2-42ef-9726-5c6c6ee8a095.md) · *ft*
 - [Why Rachel Reeves is ‘walking a tightrope’ ahead of the Budget](a3ffd8eb-a631-48cf-8da8-43950c11318d.md) · *ft*
 - [Marburg outbreak in Rwanda shows some post-pandemic progress](7ba16fc2-2290-44ca-b1e7-10d5f553bf7e.md) · *ft*
+- [Are there enough buttons on your suit?](f0067362-0203-4e0d-b1fe-9bd2253452e1.md) · *ft*
+- [Private equity: the ‘lazy’ days are over](92dc72a2-1050-4a9f-83ad-b48c32f06a65.md) · *markets*
 - [Costs of the green transition loom large for European companies](fc238c8f-098f-481f-9eb8-7146e23524e9.md) · *ft*
 - [India’s belated oil rush](aadadb31-4727-444d-a635-e3b2718882ae.md) · *markets*
 - [Could Italy’s UniCredit reignite European banking?](fc510e61-e1a6-4a7f-8495-c7ffccca40e5.md) · *ft*
+- [US High School Economics class: Why Europe will not catch up with the US](6f0b4458-29dc-47bf-a362-71a1148156f5.md) · *ft*
+- [Transcript: Could Italy’s UniCredit reignite European banking?](88135f8d-5a7f-4682-899c-9902e41553be.md) · *ft*
+- [Viktor Orbán meets his domestic nemesis in Strasbourg](88fbb1ff-3649-47df-a0bb-c913b357ac22.md) · *ft*
 - [Just how rich are Arab rulers?](cf8b72b1-b3b8-411f-bf28-9ffaa726a300.md) · *alphaville*
+- [Boeing withdraws pay offer to striking factory workers](90c35952-4adf-4b6c-adb0-e51561aadfc8.md) · *ft*
 - [FTAV’s further reading](06cab88b-09a0-473c-a201-f7984945f233.md) · *alphaville*
 - [Inflation and consumer sentiment](e7601340-f329-4e8f-bdce-fd1ed77bf3ae.md) · *unhedged*
 - [As Chinese stocks slide, should investors bet on a Beijing bazooka?](25a9c733-d9f1-4d29-b189-9c899a277a43.md) · *equities*
@@ -43,11 +56,13 @@
 - [Should James Cleverly try to choose his opponent in final round?](a47ce1a6-c376-43a0-9ed5-6493c84ae358.md) · *ft*
 - [Cameroon takes unusual step of insisting its president has not died](f5380785-2551-40b6-b25e-b5b6c1240228.md) · *ft*
 - [Chinese stocks tumble as Beijing tries to shore up confidence in economy](7c106fa8-f450-41a8-91c9-97f055d95b58.md) · *equities*
+- [Heartbreak leave can help employees recover from shattered relationships](ff4abc64-6f8b-4089-b73f-99575561a51e.md) · *ft*
 - [Best contract not always gateway to top score](eebbfee0-f6a6-48c7-8ac7-dc8144c82f3b.md) · *ft*
 - [Recipe: the best thing you could do with bread and mushrooms](c636d422-c43f-4375-ac40-4ccfb9f162c0.md) · *ft*
 - [Designer watch? I’ll keep my £25 Casio, thanks](9a4a7a65-699f-456e-909a-f3dcb44be8d9.md) · *ft*
 - [Ursula von der Leyen lambasts Viktor Orbán over Russia](c7db7292-90b1-42f3-a2cd-c8a67263092c.md) · *ft*
 - [Who and what is driving oil price volatility](056810ef-1b9d-4641-b111-03b33c22a310.md) · *alphaville*
+- [US foreign policy is too volatile to lead the world](243732db-2696-4119-a405-037a39cdc754.md) · *ft*
 - [Disclaimer TV review — Cate Blanchett enlivens Alfonso Cuarón’s psychodrama](ba03d83f-162a-4620-b0f7-41c86a6e265e.md) · *ft*
 - [Form Energy raises $405mn to develop rust-powered batteries](d14ea066-679d-4b26-945d-8ac05d169557.md) · *ft*
 - [Playground by Richard Powers — an ambitious deep dive](e1d6b07f-b818-4459-bbcc-55418b76c998.md) · *ft*
@@ -57,19 +72,28 @@
 - [Google DeepMind duo share Nobel chemistry prize with US biochemist](ba14c3a1-ac8e-42b9-a5ba-9d73cc1fff4c.md) · *technology*
 - [Designer Charles Zana’s regal Art Basel outing](98c1a0b9-0025-41f1-b18b-edd77e353553.md) · *ft*
 - [Why illness in fiction is going viral](7b79ebc3-2867-4fd8-978e-aef5f37a0b08.md) · *ft*
+- [UK companies given greater leeway to award executives big pay rises](f64a8836-c1b5-427a-8028-e3a94a7ba540.md) · *ft*
 - [The Smile: Cutouts album review — Thom Yorke’s side-project gets under the skin](2083ff2f-0cdb-4e70-b24a-96ee5a69c00a.md) · *ft*
 - [The battle to build India’s military jet engines](f007cf0c-1e00-4ddc-bc3c-59aad46728ea.md) · *ft*
 - [Google break-up could turn Big Tech into Medium Tech](d42a15e2-5005-4720-8831-023d8f1878f8.md) · *technology*
 - [Germany expects economy to shrink in 2024 after cutting forecast](04fd5114-976d-4a6f-bf5a-176a0671757b.md) · *ft*
+- [Keir Starmer refuses to rule out raising employer national insurance rate](72a694e7-8c52-4321-b167-52e7e9f4b82d.md) · *ft*
+- [India denounces ‘stifling’ EU carbon tax on imports](40648adc-b621-41a3-958a-dd038c811986.md) · *ft*
 - [The Fed should create a hurricane crisis facility](65e993a9-6e66-41f6-bf01-f835003fdd75.md) · *alphaville*
 - [Rio Tinto is not bagging a bargain with lithium deal](3c1fefb4-ee5d-4ed7-8734-345846db047d.md) · *lex*
+- [Robert Jenrick and Kemi Badenoch to contest Tory leadership after James Cleverly knocked out](47933e97-5e96-4f02-bd39-5c678439f48d.md) · *ft*
 - [Lessons in law and economics from the Next pay gap case](22edbc56-1fa9-495a-9e2b-ab550091ede0.md) · *ft*
 - [Argentina’s Javier Milei says his ‘regime of freedom’ not ready to drop currency controls](dbcc1507-4c1a-49c4-bd26-ba249d9b05b7.md) · *markets*
+- [Labour to soften worker protection plan after business pressure](abb1abad-16a2-474e-942f-5df42f75dd15.md) · *ft*
+- [Mark Rylance’s vaudevillian turn unbalances Juno and the Paycock — theatre review](f1543f8a-85db-4069-a568-602bf5aaaecd.md) · *ft*
+- [Enda Walsh’s powerful Safe House lights up Dublin Theatre Festival — review](8784c449-9095-4c5c-951f-1563ed00cc5a.md) · *ft*
 - [Post Office battling to win trust of staff after IT scandal, admits chief](e23d6371-7d40-4d17-ba89-d4bfbdf6e834.md) · *ft*
+- [Hurricane Milton leaves millions without power after lashing Florida](8d348395-7286-486d-8837-49576c27ec8b.md) · *ft*
 - [My American Story: North review — Daniil Trifonov’s latest album bristles with virtuosity](ec4126a1-e9f1-4a4c-9cda-f4c79eeb0a81.md) · *ft*
 - [The best thing about sci-fi films? The corridors](7482ea40-641f-4967-b222-776f911b356b.md) · *ft*
 - [Italy’s single women fight for the right to IVF](e098946a-e2a9-4871-a97f-897422c64c2c.md) · *ft*
 - [The new recruitment arms race](3350e093-ca45-4aaf-9f52-639fead3a0bc.md) · *technology*
+- [OpenAI pursues public benefit structure to fend off hostile takeovers](5649b66e-fdb3-46d3-84e0-23e33bdaf363.md) · *technology*
 - [Robert Jenrick vs Kemi Badenoch: meet the next Conservative leader](67d4de6f-ba9d-4cbb-be8a-98a686c518d7.md) · *ft*
 - [GSK shares jump after drugmaker reaches $2.2bn Zantac settlement](c8e35f8b-d956-4d54-8cae-58dbf8377ae3.md) · *equities*
 - [Breaking up Google would be misguided](440c4b0c-1d3a-45a5-949d-2ea43afa4495.md) · *ft-view*
@@ -81,8 +105,10 @@
 - [Ratan Tata, leading Indian businessman, 1937-2024](5a405ffe-e9ef-4ebf-9203-ce2283f6d203.md) · *ft*
 - [Private lender HPS exploring $10bn sale to bidders including BlackRock](58550989-56c4-4f87-9dca-6cd98fefa767.md) · *markets*
 - [FirstFT: Milton lashes Florida](0d31765d-0e52-4acf-ae0e-590e8cfeaaa0.md) · *ft*
+- [Donald Trump pledges to end double taxation for expat Americans](e97fbe52-31a7-46f0-9f2a-f80c2a3068cc.md) · *ft*
 - [FBI creates its own crypto token to nab suspects in alleged fraud scheme](fca21775-f94d-4af4-b778-c1b72cc119f4.md) · *markets*
 - [Alexandria Ocasio-Cortez warns of ‘brawl’ if Kamala Harris removes Lina Khan](dc2eb9a0-1cbd-4f39-98af-b4c86673db0b.md) · *markets*
+- [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](05d5add1-40d2-4da9-87c1-24dfc6187b17.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](0a20681d-3c77-4d3b-ac7d-a2b1b20234ca.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](0c5f345f-5217-4470-a24e-f04eceb2d323.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](0e2c69fe-0fe1-4f3e-854b-6548ac5a3f18.md) · *ft*
@@ -96,16 +122,20 @@
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](4a3da3da-b000-4098-a961-66f83b60c368.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](5d15582c-1f56-473b-888e-28bdf89501b5.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](63598e8d-6aec-4dd1-ac8d-cf34243f29ff.md) · *ft*
+- [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](6e071210-1539-400b-b59a-d7f82245b3b0.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](6e2d7441-798f-4af0-9255-b96bf94780e4.md) · *ft*
+- [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](6f396cdc-15b7-49c0-b49a-4ef873d88cab.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](6f5d7697-a508-4926-b989-8ed9d48a5cbc.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](705e0ca8-fb67-4d10-a5b1-0a756df2d7a8.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](7079bd5d-10e3-461d-b6ad-35b51ec550d5.md) · *ft*
+- [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](73035427-6f52-420e-9459-89adc6465387.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](78e688e9-d728-40d7-afa5-a3c87644be4c.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](7b3fbe5b-5d6b-49ba-b910-ca62147b311b.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](865ae1bd-ed2b-4210-b38d-74f1d6df99b2.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](8a8436c0-e60a-4e40-af82-cc980f14c8e5.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](8e211577-7046-4e4d-bd27-4a1d255fb3a0.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](9007d073-428f-467a-9cc3-3cc5ad70f5d8.md) · *ft*
+- [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](90649e3f-e161-434f-8160-429403952935.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](90ce352c-6eab-41c5-8fc6-d71ebd4800cb.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](98e8ee42-c0bc-45c6-9a8d-e06c6c1ac6ed.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](a2a726c2-b31d-47f3-8591-eaad81414412.md) · *ft*
@@ -120,8 +150,10 @@
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](dc50b948-432e-4a54-9872-b20ea5e17123.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](f2b4f6a3-b6a5-457a-b835-051e5d26ccd7.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](f4acb890-a557-48a8-9d68-d82280af6a56.md) · *ft*
+- [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](f5a42e18-80a7-4c0b-afd9-72c417193156.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](f6d29eb5-e2aa-4aa8-9fd1-6802f2a0bfe7.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](f7c5d746-db06-43dd-b6ea-6c27d581537d.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](f8114a88-39b5-4462-aff6-6d1cb8f8459d.md) · *ft*
 - [Reeves must convince on growth to keep bond investors on side](1367033d-9e8f-4203-804a-c19acd9420e7.md) · *ft*
+- [FT Crossword: Number 17,864](0bfa4337-61f2-4f4a-96d8-944d5d90795e.md) · *ft*
 - [UK ministers fire starting gun on landmark worker rights reform](2ce90e04-b846-4ceb-8774-ec48d456088e.md) · *ft*

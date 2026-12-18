@@ -1,6 +1,6 @@
 # 2025
 
-3938 articles · [all years](../README.md)
+5315 articles · [all years](../README.md)
 
 | Month | Articles |
 |---|---|
@@ -15,4 +15,4 @@
 | [April](04/) | 301 |
 | [March](03/) | 290 |
 | [February](02/) | 241 |
-| [January](01/) | 268 |
+| [January](01/) | 1645 |

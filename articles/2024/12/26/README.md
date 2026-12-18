@@ -1,7 +1,44 @@
 # 2024-12-26
 
-3 articles · [December 2024](../README.md)
+40 articles · [December 2024](../README.md)
 
+- [FT Crossword: Number 17,931](860eb54d-52ae-4292-98ca-6acedd3c803b.md) · *ft*
+- [Number of Londoners moving out of UK capital falls to lowest since 2013](ab7ca00f-d8f0-4143-a802-78630090097b.md) · *ft*
+- [How to Make Millions Before Grandma Dies film review — hard-edged but warm-hearted Thai comedy](db2a0144-6c79-44b4-b922-94d6e7d1f46e.md) · *ft*
+- [Better Man film review — Robbie Williams origin story is an audacious coming-of-ape](e9df78eb-a841-4885-b706-490d7fefefc0.md) · *ft*
+- [Savage Theories — love and violence in post-revolutionary Argentina](16b27c30-28e3-4e99-8da3-2cddcb2f4c02.md) · *ft*
+- [Food groups develop a taste for cocoa alternatives](169c9fca-1a7a-4c0f-84e9-398777335629.md) · *markets*
+- [The Order film review — dark tale of white supremacists in 1980s America](d909ee50-38f3-4b92-8b6d-4ff567f4604d.md) · *ft*
+- [Year in a word: War in the Middle East](40d3ecd8-1335-486e-8e08-93aed10d172c.md) · *ft*
+- [Jo Malone plans to open a dozen new stores outside London](d8f2f886-73a3-4722-b022-728161f4127d.md) · *ft*
+- [UK Help to Grow SME productivity scheme hits 10,000 users](6458ae27-f628-488e-a9a6-f4f7332bd177.md) · *ft*
+- [China’s EV sales set to overtake traditional cars years ahead of west](0ebdd69f-68ea-40f2-981b-c583fb1478ef.md) · *ft*
 - [India roars ahead of China to top Asian IPO rankings](24d8bd5a-7003-49c3-90b7-e2c6cda61de3.md) · *equities*
+- [Russians turn to ‘personal shoppers’ to smuggle luxury bags](0c30c5a7-44fb-4be3-af52-553e02bf8adc.md) · *ft*
+- [The South African gold mines taken over by criminal gangs](f9922b1c-bc0c-432d-914c-594aa272f6c0.md) · *ft*
+- [Throwbacks, comebacks and reunions — pop to look forward to in 2025](1e439791-462d-4365-aca0-07e85a40ca89.md) · *ft*
+- [The one book to read to understand your industry](c4a9e2ca-4e20-4a7c-8b8b-c58362bd868a.md) · *ft*
+- [What to expect in 2025](60d563fc-cc24-44c3-bee5-bbf5d1889077.md) · *ft*
+- [Transcript: What to expect in 2025](1e115ec6-1357-4336-9e15-60af71a2308d.md) · *ft*
+- [FirstFT: China’s EV sales zoom past western rivals](f12db2a1-a221-47f0-8d3e-723a8b49f97c.md) · *ft*
+- [World Bank lifts China growth forecast but calls for deeper reforms](0097fd02-99c2-4b99-923b-4b9d08c84470.md) · *ft*
+- [Squid Game Season 2 dials up the psychological warfare — review](479ee063-698d-4f31-a5d5-3b8929541d28.md) · *ft*
+- [Bridge: Queens and jacks good for no-trumps, poor for suit contracts](67ef3d91-c66b-401b-a65e-284d541ac10e.md) · *ft*
+- [Finland seizes Russian shadow fleet oil tanker after cable-cutting incident](0c208ac1-f416-41b2-a373-ec7f90b84ca8.md) · *ft*
+- [South Korean opposition moves to impeach acting president](7892e2b3-7bfb-46f9-8f46-bf4063cf5764.md) · *ft*
+- [HTSI publishing schedule 2025](4cc6d7e1-77f8-4bd4-9c7f-ff111c89c69d.md) · *ft*
 - [US retail’s multibillion-dollar returns problem](0fc7e452-3664-435b-b5d4-68529bce1df3.md) · *lex*
+- [Are we becoming a post-literate society?](e2ddd496-4f07-4dc8-a47c-314354da8d46.md) · *technology*
+- [Farage and Badenoch trade claims of fake party membership figures](f00c5113-4be4-4b08-991f-f2d773bb090c.md) · *ft*
+- [Israel pushes deeper into southern Lebanon despite ceasefire deal](77af861e-9af3-4a32-8fef-b6b4d73d4ca7.md) · *ft*
+- [Russia accused of shooting down Azerbaijan passenger plane](d8acfb6d-6987-4243-8c31-4a81a9a46a41.md) · *ft*
+- [British music’s star still shines amid the economic gloom](5000bfc6-7e11-4cf0-8019-2bf8a93596ea.md) · *ft*
+- [Syrian police killed in violent clashes with Assad loyalists](77159ae3-5bd9-4c2a-bb30-ec777bef2aa9.md) · *ft*
+- [India’s former prime minister Manmohan Singh dies](66ad6592-3764-443e-9298-e3fa30218e2d.md) · *ft*
 - [The reshaping of the Middle East](bda2f30d-f0b3-44d0-9723-7809c936fc26.md) · *ft-view*
+- [Israeli warplanes hit Houthi targets in Yemen](32b5f45d-3363-496d-86e7-01727b6d05ee.md) · *ft*
+- [Transcript: The Bitcoin National Strategic wha?](969b4075-0669-4579-b907-fe8e63835986.md) · *ft*
+- [The Bitcoin National Strategic wha?](3891c65a-7933-4c00-adaf-db6b8e677b7d.md) · *markets*
+- [Manmohan Singh, former Indian prime minister, 1932-2024](0eeb0d5e-3e6b-4f00-ba26-f7b0ac51de2c.md) · *ft*
+- [FirstFT: Russian makers of Oreshnik missile used western technology](adead9c5-88a2-4a34-be9c-f786d156238f.md) · *ft*
+- [Former Citigroup chair Richard Parsons dies](4e889cb3-2b0b-4c44-bcfe-f265a26e722c.md) · *ft*

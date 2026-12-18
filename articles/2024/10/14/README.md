@@ -1,6 +1,6 @@
 # 2024-10-14
 
-103 articles · [October 2024](../README.md)
+143 articles · [October 2024](../README.md)
 
 - [Kill List podcast review — what happens when a hacker uncovers a hitman’s website?](8e8a2ccd-21ff-4b58-b957-ec09c6d06a59.md) · *ft*
 - [Correction: Green­wood Con­sor­tium](de729444-f188-400b-a91e-9f235d23a9ce.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: The finagling involved in academic author inflation](afc55058-8591-4f99-a5f3-eb4ff77394c3.md) · *ft*
 - [Letter: EMBAs are a collaboration of executives and faculty](2c5eb865-613b-424e-9240-17dbb316352a.md) · *ft*
 - [Rapid rise of LNG trucking pushes China to peak diesel](301f0161-e9a2-4b3b-bfdc-d838e765aceb.md) · *markets*
+- [China deploys record number of warplanes in drills around Taiwan](955beff8-579e-4ba5-8d5a-9e762197f672.md) · *ft*
 - [$10mn? $30mn? $100mn? The redefinition of the super-rich](b677d2f1-fe7d-4716-a5ec-b23424331d10.md) · *ft*
 - [Are directors of founder-led companies being set up to fail?](6e04d831-edbc-4615-b3f2-ff966499a078.md) · *ft*
 - [Boeing managers prepare for details of cost-cutting measures](8a35e2db-3d95-4c15-b5a6-c97417fd359f.md) · *ft*
@@ -15,21 +16,32 @@
 - [Letter: Election observers — is it time we sent them to US?](a56469a2-a2e9-41df-92eb-ef2d82ba3f65.md) · *ft*
 - [Letter: A bit of Disraeli’s organised hypocrisy is PM’s best bet](b6710d58-eb27-4e62-a23c-4ebf589e69b1.md) · *ft*
 - [Letter: Zonal power pricing plan sparks industry ire](798f2c30-626a-47fa-a8e3-58f4cfce4641.md) · *ft*
+- [Transcript: Fashion loves Ozempic. Should we talk about it?](378a1177-afed-4ecb-9d70-92ed396fdd88.md) · *ft*
 - [US banks ride ‘soft landing’ high](70213541-8980-4c63-b978-a3429b12c6a9.md) · *ft*
 - [Fashion loves Ozempic. Should we talk about it?](6cc8a951-fb15-413d-ac22-9b6149d21e4e.md) · *ft*
 - [Olive oil heartlands battle over the industry’s future](dddaa80e-7ef3-41b3-b9a7-c5b56770ee04.md) · *markets*
 - [Armenia aims to sign peace deal with Azerbaijan before COP29](b394e7ab-4459-4163-a991-89c9081903f0.md) · *ft*
+- [HTSI autumn design issue 2024](071784ea-5c03-4785-a86d-a961aec710e5.md) · *ft*
+- [Where interest rates are heading](6a655117-09e1-41ae-9b16-fe266bf8a440.md) · *markets*
 - [Polish opposition digs in against Tusk’s ‘iron broom’](e6888290-1b8d-4dfd-bbc1-8bc2f002d559.md) · *ft*
+- [How culpable are external lawyers in corporate wrongdoing?](ae4a6d05-9ca4-42a5-b5b9-9478cdb2fec5.md) · *ft*
 - [Biggest US public pension fund Calpers invests in UK’s Octopus Energy](85c4f33a-993d-4d68-85f4-49855da69316.md) · *ft*
 - [Russia’s shadow fleet grows despite western crackdown](fbad4462-5ed8-4f75-80d7-79459607277c.md) · *markets*
 - [Best new audio books — Rooney, radicalism and rollicking comedy at a country pile](c54d6ffb-ccc1-4b41-a26f-cf7d81e2414c.md) · *ft*
 - [Social media must do more to tackle payment fraud, says UK regulator](1e77ae86-a0c2-47ee-804b-cbe50765a9a8.md) · *markets* (technology)
 - [Business fears big rise in UK national insurance](2cc5771e-d8c3-4713-b675-c4c74600121d.md) · *ft*
+- [Defence companies search for scale in ammunition race for Ukraine](907848e8-57e0-40c4-97b1-e08b6bf1514f.md) · *ft*
+- [Why have Americans been moving closer to climate risk?](08d7c4d6-91e1-4a61-9906-db2005c81bc3.md) · *ft*
+- [Hurricane-themed ETF to be liquidated](82f5bd47-6a8a-4a25-868b-8e9e3bc443be.md) · *markets*
 - [Transcript: US banks ride ‘soft landing’ high](150853d4-dcd7-4ba4-9dc6-df5ab8091d13.md) · *ft*
 - [Mr Loverman TV review — heartfelt Bernardine Evaristo adaptation recounts septuagenarian coming-out story](cb39b782-2141-4e77-bca9-54103a468e49.md) · *ft*
 - [Safet Zec at Venice Biennale — humanity at its most fragile and battered](41023a3a-14f8-443f-9b84-3a39df9feb71.md) · *ft*
 - [‘King of the geeks’: how Alex Gerko built a British trading titan](2948dca2-20f5-4a55-a222-2f1b1505b149.md) · *markets*
 - [UK farmers forced to cut food production to stay viable, warns NFU](c3d10dee-1de4-4f53-9955-ad97ce2d64ed.md) · *ft*
+- [How Trump allies are sowing election doubts](f6980e02-50c8-4a45-9659-d2c5d3afa012.md) · *ft*
+- [Transcript: What’s wrong with effective altruism? With Martin Sandbu](2b0f4bf5-eb1f-492a-85c6-409fe4c56c3d.md) · *ft*
+- [My Venice, by Diane von Furstenberg](be632042-84bd-4cca-ad3c-0cb5631720e9.md) · *ft*
+- [House museums #88: Claude Monet, Giverny](00585a1f-1422-4be1-96ae-d9ede958402d.md) · *ft*
 - [What’s wrong with effective altruism? With Martin Sandbu](59703c7f-3c2c-435f-a618-086139b8a3fb.md) · *ft*
 - [Corporate debts mount as credit funds let borrowers defer payments](8a7d8d6b-4d9b-473e-8c0e-b8aaee61c18e.md) · *markets*
 - [FTAV’s further reading](f714dc18-cee5-43ab-8de5-9f1a07639d48.md) · *alphaville*
@@ -42,11 +54,19 @@
 - [ECB challenges Serbian bank’s takeover bid over money laundering concerns](0fbf2232-c0b1-43b9-af15-a0d1848f894f.md) · *ft*
 - [Gambling stocks hit by fears of UK Budget tax grab](bba95ef0-bd21-4e2e-b5aa-37db853bb00f.md) · *markets* (equities)
 - [How big is the real estate ‘stranded asset’ problem?](199acbae-f7ef-475b-90ad-985eb25fe6f6.md) · *lex*
+- [Why the UK is failing to catch up with fraudsters](7d39ae78-8a9a-4577-87ab-cc77c1c46387.md) · *ft*
 - [EU countries call on Britain to commit to Brussels-led peacekeeping mission](352a769e-0804-4843-9450-b28b01d40b17.md) · *ft*
+- [TPG and Blackstone team up to bid for eyecare group Bausch + Lomb](52aaf972-1f3a-4017-b181-74c3a3c1e6ef.md) · *markets*
 - [Two decades of EM bond history](e7e3062b-a9bb-4f54-b350-733d34f621f9.md) · *alphaville*
+- [Trio of economists wins Nobel Prize for work on wealth of nations](128ef2f6-1343-4e56-be51-8306a44c22c8.md) · *ft*
+- [The search for a sustainable spoon (that doesn’t suck)](1de8a6a0-2654-4398-9c99-36aeb381796b.md) · *ft*
+- [Stellantis boss warns long EV transition poses cost ‘trap’ for carmakers](a4957d47-b5e6-4096-bcc8-74e4bf17cd7c.md) · *ft*
 - [Banks and fund managers call on EU to commit to shorter settlement plan](aaecac93-b36d-4104-80a2-3e0d920b77e8.md) · *markets*
 - [Lenders get creative to finance small businesses in developing markets](cdcc40a6-3314-44bf-80b2-f271c1fa09c2.md) · *gillian-tett*
 - [Farewell, Guinevere: the feted London antiques shop](89f2e727-4eb7-48a9-ab39-7d934b7e8451.md) · *ft*
+- [While Europe frets, India expects](8f7a2f2d-fcf1-42da-b65c-15d80dbad291.md) · *ft*
+- [Bridge: Side-suit length and quality far more valuable than kings](2d60353d-a17d-42b4-b5e3-0e4493ae6772.md) · *ft*
+- [The Place of Tides by James Rebanks — an elegiac tale of the ‘duck women’ of the far north](c5fbdc4d-fa94-47f9-80a6-a0c769bffc02.md) · *ft*
 - [Scandal-hit Sinn Féin on back foot ahead of Irish elections](a77254ef-0c24-4330-9ddf-38a879ffb549.md) · *ft*
 - [Donald Trump’s unimpeded path to trade war](13c18286-a0cc-4b56-b903-3b0b1065ef39.md) · *ft*
 - [Attacking corporate arts sponsorship is pointless](a0802519-6401-4f92-80ed-e8c3d0bdf71c.md) · *ft*
@@ -65,6 +85,7 @@
 - [Rachel Reeves signals UK business taxes will rise in Budget](9f547e73-7371-4f3d-a4a1-7a34fdb58490.md) · *ft*
 - [Why retrofuturism looks so now](20c075c6-270e-46cd-b894-1ef2814cf87e.md) · *ft*
 - [Adrien Brody is spellbinding in death row drama The Fear of 13 — theatre review](3ef2bdbd-0ca7-4143-8f41-0bbd770e6116.md) · *ft*
+- [Canada and India expel diplomats over killing of Sikh activist](7280dc0c-51bf-45cc-a277-7f4a1d87c599.md) · *ft*
 - [Do not bet on a taxing outcome for UK gambling companies](4aa127f0-1788-4515-a4b6-af5a54cc03c1.md) · *lex*
 - [Martin Wolf on the UK economy: ‘Why I’m worried’](0953189a-8ccf-491b-a7d1-0cca7bebc888.md) · *ft*
 - [Portugal’s bold plan to win back youth](2af65838-bbab-47a6-ba70-36c93b089d92.md) · *ft-view*
@@ -75,28 +96,47 @@
 - [Chinese carmakers deny intent to ‘overthrow’ western rivals](f0e8cf38-c5b3-4288-b9b3-4f12132628d3.md) · *ft*
 - [Nvidia shares hit record as US ‘soft landing’ hopes drive tech rebound](aefb2f68-c39d-4274-8c47-6ef1778cc8f9.md) · *equities*
 - [FirstFT: Israel grapples with shortage of air defence missiles](86fa8b4b-b21c-4f99-90a5-f22160f02305.md) · *martin-wolf*
+- [Almost two-thirds of EU water in bad condition, report shows](cf7b8e4e-e950-45ca-8ada-ea7f7d0c0ffd.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](025df06e-8374-4216-b7e3-60753bc4da28.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](02ecacc1-32a0-48dc-a5d0-083eb6831d42.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](04797df7-9c2b-48d3-8c8a-8f43d76e3550.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](0856c3c9-fcb9-4e94-a5ff-edc049ef78d5.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](1a941817-d87a-481a-a918-a83c2d95701e.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](1bd01b7a-c858-4274-ba86-db680d237b57.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](1eb8ef56-6d34-4a90-bc85-68f6888d5a9b.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](340263f9-f25e-45b4-a0a4-ec22048cdc57.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](380ff333-588b-4f46-8bbd-8b94319d1222.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](3aa04421-03d9-4c5e-84c5-de1171b33e38.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](3e2dceb7-5e67-4368-b918-bc92d8b1fb7d.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](3fba66d7-f6d7-4a75-b162-43d1bb84e506.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](426a18c6-ae58-4db2-93d8-f4f7cdd4b60f.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](45a385b2-e8a3-48e5-82b8-2ae56deda209.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](47ed4d47-474d-45a1-bdb7-1682fe589c43.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](4d34ed3c-a960-4a6d-b454-6feb8ff6fcdb.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](4e76cbea-b8dd-4b00-8e44-f4593357c05e.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](52579a1c-e435-449c-b319-ca0e809b4bd6.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](57d694a7-98e9-4e6d-98f3-2d45cde4e2a5.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](5cadddf6-dbba-4bad-a161-dcbaa34f0015.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](61c78622-5fd8-4047-93eb-3e2a6992f73b.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](62a76dc7-6365-4e3d-849f-640a906db1e3.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](665492d2-e3f2-4085-8bd1-dc80bfd83627.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](6f05d024-dc62-4a1f-b52f-8a1fa4b94756.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](71140898-e213-4fd4-adf6-cca63f32685a.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](7f146a22-2abe-4492-9fa7-e1d54854bf1b.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](910108b1-5175-486c-8047-a4809ce96127.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](9505f31c-4844-4e4d-9e32-4eecc1ed3133.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](9b0f413f-bdca-48cf-a107-8ef2b6d54fc1.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](a67589f1-cd9b-4e48-9f9e-5aeff1498501.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](a8638db0-ae28-4163-ac5c-3e77d9a8a158.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](abe026e2-2cf4-4c97-8d61-7ccbb47ecc2f.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](b4a13c45-2985-4a9c-a1b6-7a358644bd5c.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](d6a4ab12-c5e4-469d-b1a4-0111d2443a85.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](dc8c548b-2358-49ee-aeaa-d236c599726d.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](e0ce2588-b606-4c4f-84a4-a9115b260a2e.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](e2d7319c-1c1a-4775-9412-b4efc41f2550.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](e4ffb1a3-a17b-441f-b828-5073a7c042e9.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](eb0e8873-5569-4db9-8160-942841a7c3f3.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](edc51846-5854-4b8c-8ef5-658b18e92269.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](f08593f5-3d29-49ef-8e66-a93f701216bd.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](f0bfc1f4-febf-42e3-8bb6-61be89e70c94.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](f34bd150-402c-47fe-9420-9c0dacc0ac9a.md) · *ft*

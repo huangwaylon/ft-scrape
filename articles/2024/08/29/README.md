@@ -1,9 +1,10 @@
 # 2024-08-29
 
-131 articles · [August 2024](../README.md)
+146 articles · [August 2024](../README.md)
 
 - [Letter: Let’s make the winter fuel payment a taxable benefit](b2c8271d-7300-410f-aca6-5505cc2b0614.md) · *ft*
 - [Letter: EU can do more to blunt Putin’s energy squeeze](e914223e-65fb-4cc8-adee-9e85a68f7187.md) · *ft*
+- [Letter: UN security council veto arrangement works well](9176d235-a9c5-401b-9685-e30540b095ae.md) · *ft*
 - [Letter: A teaching avatar — what’s not to like?](77cd3f83-a8a9-4ba6-b02d-2e16e3b2b1a1.md) · *ft*
 - [Letter: On tax, who does Starmer have in mind? It’s not clear](0000a5f2-7d17-49d6-a527-76123abf62a0.md) · *ft*
 - [Letter: Channel port nostalgia for that day trip to France](859b9d63-6aae-4261-87e3-abae0977aa21.md) · *ft*
@@ -24,6 +25,7 @@
 - [Visual feast: an ode to Zürich’s iconic Kronenhalle restaurant](c50a1782-8c72-4728-9832-83e316185e67.md) · *ft*
 - [Forget the Budget — there’s a more important economic date coming up](2ff9b1c7-aa76-43c4-a7b5-b3efb31d16a9.md) · *ft*
 - [Could T-shirts be the way to industrialise an African nation?](92b4f84d-229d-405b-85ec-7869529b7633.md) · *ft*
+- [Saxophonist Nubya Garcia: ‘Our relationship to music has changed’](3bf1aa50-a95a-4f8d-91ba-d75c004dd611.md) · *ft*
 - [Populists poised for victory in east German polls as Scholz faces rout](6880ccff-b7f1-4e15-a658-aeed4666cb62.md) · *ft*
 - [Eugene Scalia: Big Law’s new superstar](fa0aa9b8-8dcc-4be4-870b-9de07a86f7ce.md) · *markets*
 - [China’s international use of renminbi surges to record highs](ae08b6ed-d323-4a95-a687-0172a98857f4.md) · *markets*
@@ -43,9 +45,12 @@
 - [Transcript: Japan raises its defences](4247bedd-063b-4ec7-9722-e0deb31b4ec9.md) · *ft*
 - [Nvidia brings out the crowd but not the fireworks](5e6dacd0-e55a-4d40-9878-f7a093338359.md) · *lex*
 - [Kaos review — Jeff Goldblum is a tracksuit-wearing Zeus in Netflix’s Greek myth series](9fbfb059-534e-452f-a14d-4c5e2f92a8ae.md) · *ft*
+- [Nvidia faces looming test on use of chips](94650ec1-521e-4e1c-ac3b-f18baa22e766.md) · *technology*
 - [Wealthy Brits could give one-third more to charity, finds survey](e61a6c4c-b039-405e-b3a6-978bbc819eb7.md) · *ft*
+- [India’s iPhone hopes and South Korea’s EV concerns](bbe66489-4e1f-4249-a4ea-4ad45b14e607.md) · *technology*
 - [At least five killed as Israel’s West Bank operation enters second day](53cc3065-c2c0-4df8-bd53-15a26e8f654a.md) · *ft*
 - [Drax sustainability ruling clears path for subsidy extension](21cdb4d8-9118-4865-bdca-7bf9db6369f0.md) · *ft*
+- [Robert Jenrick diagnosed Tory party’s ails, but can he follow through on recovery?](5c70b94b-6181-44aa-8bb8-b00a5920ee5a.md) · *ft*
 - [HSBC head of wealth and personal banking to leave](e18739fd-16b5-436c-9b7f-76026d41b4f2.md) · *ft*
 - [UK government will not challenge legal bid to block Rosebank oilfield](3ea38cbc-62cb-41b6-8c8f-0489073d60f7.md) · *markets*
 - [Falls in German and Spanish inflation boost chances of fresh ECB cuts](fa7fecf2-58dc-461e-a7e2-fc157e112473.md) · *ft*
@@ -59,6 +64,8 @@
 - [China says EU companies dumped brandy but holds off on tariffs](a3fcc562-dea3-47e1-8d04-41600022213c.md) · *ft*
 - [Ukraine’s Kursk invasion ‘devastating’ for Putin, says Sweden](ab384dc0-b837-45ab-98ad-279ee46f4996.md) · *ft*
 - [Nvidia chief vows flagship AI chips each year despite delays](6f33b450-b3ce-417c-a11a-a7f50f8fe1b8.md) · *technology*
+- [Five stars for Black Dog — Chinese fable of isolation, redemption and canine connection](232ed17c-72a9-4bc7-ae8c-519018cab631.md) · *ft*
+- [The Count of Monte Cristo film review — old-fashioned swashbuckler goes from romance to revenge](e3adbe00-df58-4feb-9b7b-f11a08dc98d0.md) · *ft*
 - [Paradise Is Burning film review — Swedish sisters capture spirit of Brat summer](96b28358-c706-4d05-9295-31bd82ceafd1.md) · *ft*
 - [Touch film review — Icelandic weepie drenched in nostalgia and loss](77f35591-ec65-4e46-841d-caeb74a51e43.md) · *ft*
 - [Sing Sing review — prisoners turn actors in jailtime drama](aa21682b-c448-4e1b-b5ae-4ac8e60e4c37.md) · *ft*
@@ -67,6 +74,7 @@
 - [Death of England: Closing Time, Soho Place theatre review — warp-speed conclusion to trilogy on race in the UK](1d428e6c-db5d-46c2-8258-70f038868b71.md) · *ft*
 - [Number of new homes being built in UK drops sharply](b220625c-0bda-40c2-9e07-356a0f5cd020.md) · *ft*
 - [European oil majors face falling profits, says Morgan Stanley](9d507f2c-8202-4517-9dfc-f1e750ca0504.md) · *markets* (equities)
+- [What’s the story? Oasis glory](c9d6f1a5-ba7e-48ce-ada5-385720507520.md) · *ft*
 - [BBC Proms’ celebration of Czech music is sensuous and arresting — review](a5000963-7052-4854-a560-bf04aade9ebe.md) · *ft*
 - [US assures China that Kamala Harris would ‘responsibly manage’ ties](be95e0fa-f9ca-4c42-9dc3-dc57e5a57c56.md) · *ft*
 - [Inside Republicans’ anxiety over Trump](91c9404c-0726-4833-831b-d7b6402d3ddb.md) · *markets*
@@ -74,6 +82,7 @@
 - [Nvidia valuation falls almost $200bn after earnings report](4bd3ab1b-984f-44e7-9b40-43d0802d5672.md) · *markets* (equities, technology)
 - [Dear Dickhead — when rage and vulnerability collide](ef1dbc0c-83a7-4a73-aa15-fc08b8350780.md) · *ft*
 - [How open trade saved us from a global food crisis](fd837dd6-78cb-49bd-87a8-afd108d1c4a6.md) · *markets*
+- [Chinese central bank’s $56bn debt purchase sparks talk of bond market intervention](ba8e3844-ed6a-4689-b9dc-81579c39edcd.md) · *markets*
 - [Water floods the lobby](fb09715f-3f1c-42fb-8129-6ad0f134caef.md) · *alphaville*
 - [Northern Ireland’s once-dominant parties fight to win back voters](9f3a6c89-f6cc-4235-8a25-9e87d210ee7d.md) · *ft*
 - [Southampton university to open campus in India](b9cf76bb-54c7-40f6-ba3f-39a28c355c24.md) · *ft*
@@ -91,16 +100,21 @@
 - [Angelina Jolie makes a glamorous Callas in Pablo Larraín’s Maria — review](9949e7a0-91f5-4f9b-b49a-efce47654751.md) · *ft*
 - [Starmer warned he cannot sidestep Brussels in bid to reset UK-EU relations](12e43d20-613f-42ff-83ac-d0bcd92944dd.md) · *ft*
 - [Thyssenkrupp Steel executives quit amid tension over Křetínský approach](5130ed8b-fa5e-4efa-a94f-1db311ffb3c9.md) · *markets*
+- [Israel defence minister seeks to widen war goals to include the north](4eae6cf0-6543-4bb8-aeaf-f213d5bf1048.md) · *ft*
 - [The ethics of investing for dictators](e1f0e103-e561-4ee4-8660-cdee7271d6b3.md) · *ft*
 - [Ukrainian F-16 crashes during mission to shoot down Russian missiles](f21cb1fa-5054-4b76-834c-56ff962ed6f9.md) · *ft*
 - [California’s divisive AI safety bill sets up tough decision for governor Gavin Newsom](352b9cdb-9ed9-4dc9-94f3-115cab988c21.md) · *technology*
 - [Rail strikes on Britain’s east coast line are called off](4f0b47a0-6ca5-4848-9555-ba9d87c37c3f.md) · *ft*
+- [Israeli air strike on Gaza aid convoy kills at least 4 Palestinians](63102748-a8ec-4b2a-a565-dd2ecdb793a3.md) · *ft*
+- [Vanguard backed no environmental or social measures in 2024 proxy season](c49ec5ed-88d0-491c-963f-5b5c8d12550f.md) · *markets*
 - [FirstFT: JD Vance asks Peter Thiel to fund campaign and wants to break up Google](490ae437-ddb0-4390-ad86-91e7d07fc1f5.md) · *gillian-tett*
 - [Transcript: The ethics of investing for dictators](92302e15-002c-41b4-93cb-7ec07f7ac1ef.md) · *ft*
+- [Hungarian group withdraws Spanish trainmaker bid after Madrid veto](89d66dc4-f79b-49bf-9076-6b3841ed1ceb.md) · *ft*
 - [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](00dbff07-5ff4-4584-91b3-607b3975efdb.md) · *ft*
 - [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](039f9def-fb7b-415f-9f16-5a3d304fc01f.md) · *ft*
 - [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](167de8b8-3ea5-47bd-9ad1-f745955bfec2.md) · *ft*
 - [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](1a52143b-bfe2-449d-9f94-8e27c447b9f0.md) · *ft*
+- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](1de90524-a204-4acb-afe6-8a325a4ccc34.md) · *ft*
 - [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](2285f7ac-d7be-4312-93df-c096ae5b8cd4.md) · *ft*
 - [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](2f74de5c-fcfa-403c-9cd2-26e416f0a4f6.md) · *ft*
 - [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](327282b0-efc8-4e3d-b822-3f5a855d7b88.md) · *ft*
@@ -122,6 +136,7 @@
 - [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](bca2473a-c360-41c3-9807-6d010f2b9b1a.md) · *ft*
 - [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](c5caee2d-491d-40ef-aeb8-7046eaf03678.md) · *ft*
 - [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](c695c232-d50e-4778-90c3-bced2c7a8ac6.md) · *ft*
+- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](c7e1227e-99d7-468b-b4d0-9efe9219bf57.md) · *ft*
 - [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](ccadd15d-263d-4136-916c-d856d261fd0c.md) · *ft*
 - [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](d00ec0da-3e69-404e-896e-1d23a2c2bfcc.md) · *ft*
 - [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](d5d6d2c9-31e2-46b0-9308-0ebf35cc308b.md) · *ft*

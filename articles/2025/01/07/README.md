@@ -1,15 +1,94 @@
 # 2025-01-07
 
-11 articles · [January 2025](../README.md)
+90 articles · [January 2025](../README.md)
 
+- [FT Crossword: Number 17,942](464775b2-eab8-4e1a-b928-13ca4c6e1dfd.md) · *ft*
+- [‘Sandwich carers’ suffer long mental health toll, study finds](cd6221b8-d658-45ea-ab6d-2a4ab28ffd4c.md) · *ft*
+- [Correction: National Grid](f2942c83-a9c6-4021-a975-ca31c4e7e8ba.md) · *ft*
+- [Correction: China’s for­eign min­is­ter Wang Yi](47274f7e-50ea-40e7-aa4f-74a84228bbad.md) · *ft*
+- [Are the new personal data rules workable?](1923efa2-d6b2-4765-bbf3-2711c74ba611.md) · *ft*
 - [Indian investors rush into highly valued defence stocks](d0a168f4-5990-42a6-9958-6209d9e17a76.md) · *equities*
+- [Bitcoin miners stockpile coins to ride out profit squeeze](0cfbe43c-7c2a-40bf-8bb7-92f58a9d2389.md) · *markets* (technology)
+- [Nippon Steel chief warns Trump that tariffs alone will not strengthen US industry](01a9fd91-d277-479c-93de-64f95d856891.md) · *ft*
+- [How much sick pay is too much sick pay?](9f146cfc-7c0f-4200-87f9-c2abc94cfb41.md) · *ft*
+- [EIB fears ‘reputational disaster’ over revised EU green reporting](12399810-a782-465b-8378-5099252306a5.md) · *markets*
+- [Dungeons & Dragons shows that modish guff doesn’t serve diversity and inclusion](113e8f18-6f10-41a7-86f4-8025b81f5c52.md) · *ft*
+- [Western investors ‘stupid’ to shun arms industry, says Nato official](8c351d57-d5b7-4578-bc63-956a690c360f.md) · *markets*
+- [Ethel Cain: Perverts album review — unnerving Lynchian soundscapes](ab96b4da-dbda-414b-9b6a-7ed495f3073c.md) · *ft*
+- [Only 1 in 4 young adults received financial education at school, study shows](41549d70-017b-4621-a5db-6a5e4bf25931.md) · *ft*
+- [Transcript: China’s central bank overhaul](965b6b42-078c-470a-b4ad-db895f8734a9.md) · *ft*
 - [Mom and pop pension savers could benefit from private markets, at the right price](3be4aa0b-3010-4cc2-b0cd-d226492b865c.md) · *lex*
+- [Private equity wants your retirement funds](59e95b7c-bf6c-4086-8c77-5ed020ce7dd4.md) · *markets*
+- [UK financial regulator failed to uphold rules for handling FOI requests, review finds](a2cc8efe-f926-4c9e-ab5d-c47694a9eb32.md) · *markets*
+- [Versailles viewed through a different lens at London’s Science Museum — exhibition review](27e5d742-d0be-482a-995a-a53451923189.md) · *ft*
+- [Feeling bloated? There’s a massage for that](d1c3f9c2-15f1-443c-9a2c-b3e7f8d8ef3f.md) · *ft*
+- [Nigeria’s Seplat moves in to fill gap as foreign oil companies retreat](2faf1aef-3dd2-4b14-8588-e60359271e71.md) · *markets*
+- [The glass block’s super sexy comeback](cbbefe48-d035-497f-8db8-8ffa8cac3646.md) · *ft*
+- [Praised abroad, troubled at home: Canada’s political ‘prince’ bows out](0dbce05b-32ad-4aaa-aef6-db00de497840.md) · *ft*
+- [Mark Carney considers run to replace Canada’s PM Justin Trudeau](6591219d-3781-4785-9eb1-b868ce7dc00e.md) · *ft*
+- [Nvidia chief calls robots ‘multitrillion-dollar’ opportunity](a8ce27a1-bd4c-4bc5-bec6-8dfcdc7d4d31.md) · *technology*
+- [How Nato will hold European capitals to higher defence spending promises](3ce8f225-e83b-4c1a-b4bd-e71192a9a523.md) · *ft*
 - [FTAV’s further reading](dc663c49-6d09-4c5d-8461-78e3ebb238b6.md) · *alphaville*
 - [The Tips trade](e5109354-4565-4260-82a0-8cae7aaf46ee.md) · *unhedged*
+- [Greenland ‘not for sale’, says Danish PM after Donald Trump call for US to buy it](e6c351ab-b41e-4e53-b6db-18d6c3e9ab4c.md) · *ft*
+- [The slow path to reliable data on child sexual abuse](a6bc3358-1738-464e-a96e-cc72fd057c57.md) · *ft*
+- [Eurozone inflation jumps to 2.4% in third consecutive rise](c694e7b9-9c40-482e-b087-c14c8ee8e2e1.md) · *ft*
+- [US regulator warns of oversight ‘gap’ on cryptocurrencies](25d078a1-0a64-4370-bca8-f19a6b5e8255.md) · *markets*
+- [UK long-term borrowing costs hit highest level since 1998](6b9daf91-1968-4d14-8de0-7857229ef688.md) · *markets*
+- [UK minister accuses Musk of endangering her life](0949466b-85a6-4f33-8e5d-5ef3a6c59b9a.md) · *ft*
+- [The best ski resort dining rooms](c323ea54-6bbb-477d-871b-f8fab2219dd7.md) · *ft*
+- [Trump’s second term: what will it mean for America and the world?](4d9396e4-cb4b-4937-baa3-97fce6f5cb94.md) · *ft*
 - [The US stock market has never been more concentrated. Does it matter?](1211fb52-2c80-4d82-ac70-c0761242ff9e.md) · *alphaville*
+- [Tencent and CATL consider legal action over inclusion on Pentagon blacklist](90da783c-15d3-4446-ab8c-981fad469332.md) · *technology*
 - [Why China’s industrial giants won’t be damaged by latest US blacklisting](4af930bd-11f2-489f-b82e-ea785ff6e175.md) · *lex*
+- [China’s biggest football club kicked out of league as financial woes mount](0e686641-8ab5-46ae-9195-d9b93baa2bcd.md) · *ft*
+- [Five questions looming over the energy sector in 2025](da2823b9-6106-4c2d-bcd8-319a5d607acf.md) · *markets*
+- [Jean-Marie Le Pen dies at 96](ccdec7f3-d5d4-4164-bd37-fa88fc8b5033.md) · *ft*
+- [Divergence: the balance sheets edition](939ea03e-c78a-428e-8e26-91cc757060b7.md) · *ft*
+- [Meta ends third-party fact-checking programme](7693fb45-4981-4f00-bfdf-4ce7a93349f7.md) · *technology*
+- [Blackstone joins private equity deal wave in US accounting sector](5e677d35-2171-499c-ba52-abbaa236c3a1.md) · *markets*
+- [US Congress certifies Donald Trump’s victory in shadow of 2021 Capitol attack](15407f07-3d54-4ec6-84fe-13caff45a4f1.md) · *ft*
+- [Severance season 2 review — dystopian office thriller amps up the surreal](8383c071-c044-4cfc-b5b1-82aa586df10f.md) · *ft*
+- [WPP becomes latest global employer to tighten working from home rules](72e7b709-cb2c-4b79-9974-9def26a82759.md) · *ft*
+- [Vaccine makers’ shares jump after bird flu death in US](f26be9fc-4690-40b7-9e1f-c1693e93de51.md) · *ft*
 - [Justin Trudeau’s exit sets glum tone for Canada’s currency in 2025](3b1994c5-d94f-47e8-a2c9-3e13f5b90780.md) · *lex*
 - [Is the US stock market in bubble territory?](0886a8cc-e720-4412-952d-908da9d56f94.md) · *equities*
 - [US stocks slide as strong data sends Treasury yields higher](6ab2a61b-eebd-4d8d-887c-f2dcae937a39.md) · *equities*
+- [Germany pushes for EU to ease sanctions on Syria](661e089a-e3db-4d4d-8fd9-0bb252ba58fc.md) · *ft*
 - [An economically dynamic India is Manmohan Singh’s greatest legacy](263ea342-b4cf-440c-9ebc-07f2a75ead60.md) · *martin-wolf*
+- [Bangladesh requests UK minister’s bank account details in corruption probe](272a6d66-b53c-4244-a143-68c367e2d3ef.md) · *ft*
+- [US accuses Sudan paramilitary force of genocide](f6813600-2d6c-467b-8a45-8a8923718572.md) · *ft*
 - [Will US markets keep rising under Trump?](90e56286-4e23-4a43-8d9d-f32d77660fb2.md) · *equities*
+- [Grooming gangs scandal: what has the UK government done so far?](3c276d59-f6c6-4476-941e-003de72c501d.md) · *ft*
+- [Fujitsu’s UK goodwill wiped out in wake of Post Office scandal](73678067-0c1e-476e-824c-1d6d6e420af9.md) · *technology*
+- [US imposes sanctions on Viktor Orbán’s chief of staff for alleged corruption](d43181bb-ca62-4510-927c-72430b0b0acd.md) · *ft*
+- [AI start-up Anthropic closes in on $60bn valuation](6f786914-734f-4b4e-b757-ab56d0db65b2.md) · *technology*
+- [The year ahead: tariffs, taxes and Trump](42b72bbb-cb0a-47dc-ac59-bcc04a219371.md) · *ft*
+- [Why are some bosses infuriating (and others inspiring)?](e428a881-4991-49b0-9539-668c4e557008.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](37abe95d-d733-4778-bfc7-b31294555d42.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](3b310591-4248-4f13-9227-8207fc1d923c.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](46cdb55a-d248-4d3d-90cf-8f18bd19ee8b.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](62f727c7-0850-4bb3-83bd-c08d74221f1d.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](6e3208ac-4db0-42f5-a7c1-a8d23d9234c7.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](6ecb08f9-bded-49ba-b83e-96b0ece669be.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](7b58baed-f850-434c-8da5-542b8f713ac1.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](7d689915-3d03-4c78-a6d4-45bfc78de792.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](7e485cdf-4221-4708-bbed-d44f85b43d1e.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](91e593c8-1ceb-4730-8d67-a1673c910ffa.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](9686c2f1-8f1c-4481-bb61-271fb797f627.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](97fd1200-1302-4db9-a41e-c7803e5d759f.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](a3aa5782-1f19-45ab-80a4-aa1b8258488f.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](a8838d33-2d0d-4810-bfa7-641da7ee7a4a.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](ad184564-73c8-4309-ab03-ecbc56f92db8.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](afc37aa8-85b0-469f-b545-e4ceb51ea563.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](c3eedced-bfec-4314-90bc-a24a7c008000.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](cbc3e42e-8554-4140-b29f-dbb5e980006a.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](d001ccce-01f2-45a0-8444-b8883e03df22.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](d40cd928-edd9-41c4-904c-9f4511bc9dcf.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](d6229b83-8428-40d6-ad41-061c7f3d6a0a.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](dfd7fafc-0be5-4d64-b38e-36dea340ea45.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](e137d12f-e468-4d5b-948b-3618d1c0e58f.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](e1926f50-01b5-456a-a64b-6b672b9f27aa.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](e7c81c8c-d3c9-4db3-ac40-5681dd584f82.md) · *ft*
+- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](faf2c873-09d6-4d92-8055-90d687a3f9a4.md) · *ft*
+- [Transcript: Why are some bosses infuriating (and others inspiring)?](179f675d-d047-4f37-8b0f-5118430aa1e9.md) · *ft*

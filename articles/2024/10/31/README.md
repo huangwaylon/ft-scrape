@@ -1,26 +1,42 @@
 # 2024-10-31
 
-101 articles · [October 2024](../README.md)
+182 articles · [October 2024](../README.md)
 
 - [Letter: Why NHS corporate turnarounds always fail](57204e27-afd1-42cd-9312-bbfe66c4a018.md) · *ft*
+- [FT Crossword: Number 17,882](22429bd9-fede-4b82-bdea-73b3859d678e.md) · *ft*
 - [Barcelona theatre review — Lily Collins stars in a drama that keeps you guessing](288f713c-0484-45a2-8ae6-ff431a75839b.md) · *ft*
 - [Letter: White House AI directive is significant step forward](c46ecc21-a16b-41a6-9903-efdfa6c5eb90.md) · *ft*
 - [Letter: Orbán-type sweeteners unlikely to lift birth rates](443f1c40-489f-46a5-a5c6-ae26845e7268.md) · *ft*
 - [Letter: Little surprise markets sit tight when the future is so uncertain](f736b6d5-7a14-4afb-9bdc-fe49a5a12e28.md) · *ft*
 - [Asia has ‘enormous’ shortfall of funds to adapt to climate change, warns ADB](980b037b-05ed-44f6-9bd3-8fbe5a216e10.md) · *ft*
 - [Inheritance tax changes in Rachel Reeves’s first Budget](f5183754-680b-41e8-bda8-6fdc8dcec082.md) · *ft*
+- [Chinese sanctions hit US drone maker supplying Ukraine](b1104594-5da7-4b9a-b635-e7a80ab68fad.md) · *technology*
 - [Chinese factory activity expands for first time in six months](69af9641-8edd-48ef-8937-a6cbd03ed873.md) · *ft*
 - [Samsung falls short of expectations as chipmaker fails to reap AI benefits](26fe0fdb-b3d0-42e3-8e39-1fc8758550b4.md) · *technology*
+- [UK Labour’s Budget borrows big, taxes more](0db094e9-edf4-4848-89a3-685462e1f751.md) · *ft*
 - [Key Icahn holding sputters in latest blow to his corporate empire](70582711-c897-48d5-a9a9-5fad22bd178a.md) · *ft*
+- [US inflation is down. Could it still be Kamala Harris’s downfall?](71a69438-c18f-4e06-ab4a-d4091399defa.md) · *ft*
+- [Tea doyenne Henrietta Lovell: ‘I fell in love with Mexico’s colours, light, and people’](7b9d2ee8-b2eb-487d-90dd-fb8c1c4e020d.md) · *ft*
+- [Shattered — Hanif Kureishi’s life-affirming post-paralysis memoir](7c3d4263-5bf8-4b61-8877-a462b6238f7d.md) · *ft*
 - [Volkswagen is in crisis again. Can it be reformed?](a2c7ca01-461c-4dc2-8006-ec1d6b61a066.md) · *ft*
 - [How Miami got Viced](8a9101a5-67ec-41ad-8c90-29b2ba852d50.md) · *ft*
+- [The new face of European illiberalism](78f49467-1e2c-4c4f-9908-897ce8d5319d.md) · *ft*
+- [Halloween festival showcases Londonderry’s cultural reinvention](2e979acd-3a19-4605-8824-85afe4fb3381.md) · *ft*
 - [The internal rivalries that will determine Trump’s policies on trade](87154c8d-d064-48e5-9d8d-d20a77df3bd6.md) · *ft*
+- [Small Things Like These film review — Cillian Murphy is riveting in a tale of Ireland’s Magdalene laundries](07989176-8076-4990-8a9d-c977fa2d084e.md) · *ft*
 - [Transcript: UK Labour’s Budget borrows big, taxes more](83d4216e-7850-418a-bcb7-4312478a3fd2.md) · *ft*
+- [Claer Barrett’s Budget debrief](ffc60277-20a2-44bf-8e18-27058bb34c50.md) · *ft*
+- [America’s gender-gap election has a long history](c3ba6db3-a5e6-4bfd-ac01-c09239d68ed8.md) · *ft*
+- [Private jets, carried interest and non-doms](e5a44c62-8419-4bee-bb74-580c714ab919.md) · *ft*
 - [Did Labour mislead UK public ahead of Budget?](07feaae2-c3e0-4aac-a166-a90b75097f0a.md) · *ft*
+- [How the west should re-engage with the global south](d69a1d3c-3f08-4893-b0a2-56a429ba5032.md) · *ft*
 - [New Hong Kong-focused ETF gains approval in Saudi Arabia](0cd55bb2-3c97-4236-a47b-1fbab252d69a.md) · *equities*
+- [Death in Vienna — the city promotes its ‘special relationship’ with mortality](6708104e-9312-4a54-987b-c2a9837b4fa5.md) · *ft*
 - [Donald Trump and the autocrats' playbook](8070bfb9-7591-4b68-be49-9384029d0da2.md) · *ft*
+- [Bank of Japan holds rates but signals normalisation still on track](0265de1f-de96-41b3-b9fe-ad9342327cee.md) · *ft*
 - [Transcript: Donald Trump and the autocrats’ playbook](d8e0ec98-cb3e-472d-8c7e-dc954734eec5.md) · *ft*
 - [EU considers stepping up engagement with Syria for migrant returns](1d63fcac-746c-439e-9458-723acd07426c.md) · *ft*
+- [BNP Paribas profits rise driven by global markets business](1023a8f9-ecb5-4d28-9396-0d69773b16a8.md) · *ft*
 - [FTAV’s further reading](aa74b48f-a905-422e-b50b-ecfa1e7f8492.md) · *alphaville*
 - [Making sense of sentiment](6ecefd5c-52db-4092-9060-6fa1df1678c5.md) · *unhedged*
 - [North Korea conducts longest-ever intercontinental ballistic missile test](3bcb5ed0-0947-4d38-a3df-7579ca6bf365.md) · *ft*
@@ -28,78 +44,143 @@
 - [Bank of Japan holds rates and delivers cautious guidance](5c609e66-e8e6-4b2d-af0b-3202af50912d.md) · *ft*
 - [TSMC on alert and Singapore on the rise](fb80b67d-87b6-4aec-af1f-e656d71afd28.md) · *technology*
 - [National insurance rise set to hit lower-paid UK jobs hardest](ab31ca99-4c15-4427-999b-2cbefd284b84.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](02c5bf83-4036-48ce-a3e2-02db39f29c6b.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](038a6e50-f401-4654-a0a8-8332840966a4.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](04e70b91-9595-4e91-99c5-29d51792a448.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](1d444b03-eeac-44a5-a541-2cf52ee4bacf.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](2546eba5-1a72-4129-ab41-b3caeb0a8223.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](282edd89-bc2e-4f6f-9b79-d81e39def53a.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](38ef8bd7-c125-4303-bf8d-cc78262529ef.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](3e99bde3-e913-4a68-90ff-71068bf51fd8.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](452228b1-808e-4acd-896c-540f80fd9af7.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](46d7ef03-9c07-4853-88cd-6696779cebf2.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](470516ad-efd7-4b30-aa86-73e074681f20.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](4df6f4a6-2922-4f51-91d6-66d341501d4e.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](4f042425-1c4b-4d98-aa4c-b071b7c67321.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](52af1d7f-4f93-4c18-b77c-d1d4a346269c.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](54edd2e2-e029-47a1-ab31-a4c136e57673.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](5a3be072-38ba-4880-8f32-f06eab775419.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](5e3583c7-7827-4e68-bcdb-5f068c128645.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](6164ce0d-1e98-44d1-a2f9-6ccf15b895d3.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](71416959-8456-41a8-b5be-d2fa7c66d4e3.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](72ddc7c6-ce15-4341-9eb2-a26229a37cc6.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](85ec94f2-9be8-4255-a4b9-2bca6cfe5ecc.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](97bd7d1f-c610-44f1-9d51-85313dbd8539.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](987d648b-b905-4363-b73e-a56185de2fb5.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](9ba29d05-21a3-4249-8982-937abf820141.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](af5f5d35-e49e-4885-9d5b-6c87bdaa77f5.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](b7080f32-0b8d-4803-8b31-91d82dbe2f5d.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](ccae14fb-d67d-417d-9776-c9342c8d94e4.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](cf36b85a-9f11-4632-9acb-d01ddd87a1ff.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](d5da2537-4e77-47f9-a175-2c1781221794.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](d620aeac-0315-4dc8-ac42-7957d2a53764.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](d8b5e252-bb3b-482e-b729-a923561f9a12.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](ea7dd01c-5bef-4a07-9833-3a7243b6035e.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](ff17925b-ad21-4ae9-abfd-9683320d4ca8.md) · *ft*
+- [UK borrowing costs hit highest level this year as gilt sell-off intensifies](483303ca-cd2e-404c-97af-a6f588ab0d4c.md) · *markets*
+- [Société Générale’s Slawomir Krupa shakes up leadership as profits rise](8df6af58-6f4d-4d5a-8ef4-a71a7641312d.md) · *ft*
 - [Rachel Reeves’ budget leaves her little room to manoeuvre](c4198fdd-e4a7-4283-b20b-182a5aa450e7.md) · *martin-wolf*
 - [Elon Musk in funding talks with Middle East investors to value xAI at $45bn](ed5450fe-c529-43e2-a46b-115860ab32c2.md) · *technology*
+- [Mexico’s Supreme Court seeks compromise in clash over elected judges](03647c10-1466-455f-99e8-9db868596b6d.md) · *ft*
 - [Eurozone inflation rises to 2% in October](fd25ce36-5719-42c2-93e6-96b7ffa2c1d9.md) · *ft*
 - [How Carvana turned Apollo’s $1.3bn concession into $50bn](6bdbd28e-2586-46a9-b082-04f5dbeeb637.md) · *lex*
 - [Art-insurance disputes do not make for a pretty picture](92bf01be-934d-41eb-943a-59ebd11a3d41.md) · *ft*
 - [Maersk chief predicts intensifying trade tensions after US elections](0efa0a28-0acf-455d-87d4-3f42cf51696c.md) · *ft*
 - [FT Alphaville’s fave Trump trade is puking](86c9d94e-f1ad-4723-a7fb-82e88809c3af.md) · *alphaville*
 - [Uber shares slide on slowing bookings growth](5d60115d-7f8f-4cd1-954a-db83dd2edbe5.md) · *technology*
+- [How the media is failing us](a65002cf-05c2-43cb-9d71-346cd4ae3eed.md) · *ft*
+- [Oman urges more western pressure on Israel to end Middle East wars](e30f0233-de22-4c18-9547-8a621ed8575e.md) · *ft*
+- [Trivet, London Bridge: ‘Bloody brilliant’ — restaurant review](66d1f9c7-f841-46e4-b7cb-8d670ae9a463.md) · *ft*
+- [Why Kamala Harris will win](47c0283b-cfe6-4383-bbbb-09a617a69a76.md) · *ft*
+- [How to spend it in November](6c1d3e34-4215-4108-9685-561c2ef4791f.md) · *ft*
+- [Western consumer groups unconvinced by China’s economic stimulus efforts](03f8c528-fd3a-4586-8e8f-3aa95cc0652b.md) · *ft*
 - [Eurozone inflation ticks up but December cut still likely](e982bc3a-48e3-4af6-b70f-ec1fba150478.md) · *ft*
+- [GB News fined £100,000 in first financial sanction by Ofcom](7a31cd5a-f030-4b0c-a8a5-e8c2f72dc840.md) · *ft*
+- [Sotheby’s brings more Leonora Carringtons to market](dd1fc2eb-7f7e-40ca-b5ac-aa8ea4eddb65.md) · *ft*
 - [Gustave Caillebotte — a once-in-a-generation show at the Musée d’Orsay](4f55131c-524a-46b3-8178-569f3ff55efe.md) · *ft*
+- [Jonathan Coe’s The Proof of My Innocence — the nation in a state](f3ab17ad-2b6a-4d48-98e1-7a85b824fa24.md) · *ft*
 - [Trump fears overshadow US offshore wind gathering](d0630a85-a4c8-4af7-bc6e-7d2f19ee2c8d.md) · *ft*
 - [There are just a few spaces left at our NYC Pub Quiz. Did we mention the prizes?](1300ae29-3235-4601-b778-ec30f69be4dc.md) · *alphaville*
+- [Democrats braced for jobs report blow ahead of election](9ace4635-d71e-4d19-a385-5bd84dcc30e6.md) · *ft*
 - [Cyber security companies are thriving — even when they fail](db6a3baa-5d0d-4bbd-a23e-7ea5b3c3c5f7.md) · *technology*
 - [EU fines world’s largest generic drugmaker Teva for hindering competition](17da3c62-d901-49b3-bf40-14742177a31f.md) · *ft*
+- [The presidential election could put $250bn at stake for US businesses](182dcc22-342c-4241-963a-b7a00ff2efde.md) · *martin-wolf*
 - [Has China already won the EV race?](faa69e29-bc47-46ae-80c7-8240d0aae9e6.md) · *ft*
 - [A thinning of the big private equity herd is coming](3cee1517-f4f1-4e9f-ad45-3eda5e556084.md) · *lex*
+- [Hong Kong cracks down on how banks and hedge funds discuss block trades](a61073c2-5bc0-42b5-8b09-2086f97b049c.md) · *markets*
+- [Smith & Nephew cuts outlook on China weakness](7af46548-c309-4343-b26f-f2a799f579c3.md) · *ft*
 - [PCE inflation confirms US disinflation on track](43096cec-559a-45d7-8772-ddb67b009e3c.md) · *ft*
 - [The start of a new round of gilt market carnage?](56d119c1-22e5-41fe-8acf-fb12ccaf3aae.md) · *alphaville*
 - [FirstFT quiz: the week in news](3a8af563-cb53-4d53-9c17-0b2b2c40cca9.md) · *ft*
 - [‘Satoshi Nakamoto’ says he also designed the Twitter logo](5e5968fa-48a0-4454-9408-5244869c724a.md) · *alphaville*
 - [The Budget should not be a big deal for interest rates](8120e2f2-d7e8-4c75-bdce-8cef4680ed20.md) · *ft*
+- [How will UK tax rises on private equity’s carried interest work?](46375cc4-bcf5-44b4-b87d-761aaa5676ba.md) · *markets*
 - [Rival creditor group offers Thames Water emergency loan at lower rate](e334a49f-a7ca-42d3-9681-35eb9ad93e62.md) · *markets*
+- [OpenAI brings online search to ChatGPT](ac18a85e-c529-4829-9d99-037957d37cdf.md) · *technology*
+- [Tyler, the Creator: Chromakopia album review — a journey of self-understanding](f389cc84-27d4-4138-9b6d-400a1b72aa5e.md) · *ft*
+- [50 years of Vanderhurd design: from bohemia to Baudelaire](ac65770d-1cfe-4ab9-9d9b-d788781e19c4.md) · *ft*
 - [Heretic review — a freaky-deaky showcase for Hugh Grant](587ef8f1-4130-46f5-b322-447dfa12952c.md) · *ft*
+- [Juror #2 film review — Nicholas Hoult is a tour de force in Clint Eastwood’s courtroom thriller](b6d9760c-074d-4e42-98a2-ce408fc2e800.md) · *ft*
+- [Blitz film review — bravura wartime epic from Steve McQueen](23b0d382-c392-461e-b4bb-e6ee5dc92e89.md) · *ft*
 - [Anora film review — energy fizzes through Sean Baker’s anti-Cinderella story](7b8fa865-a8f8-4c93-b54b-f05947439985.md) · *ft*
 - [Businesses have Budget misgivings](bfda70b8-2ad2-4d76-8464-6db6cd9fc519.md) · *ft*
 - [Israel demands right to enforce any Lebanon ceasefire deal](5a97ce4f-4208-4d61-8fd3-e7d09970ce61.md) · *ft*
 - [British aerospace pioneer Reaction Engines collapses into administration](c7c9e828-2a79-47b3-9a40-93215c39cf7b.md) · *ft*
 - [UK savings plans overhauled with planned pension tax changes](03d3850b-af84-4f59-8678-fdb230b4b789.md) · *ft*
+- [Donald Trump says he will protect women whether they ‘like it or not’](076cef9d-e435-4fe1-88d0-f5ebe8ac77d5.md) · *ft*
 - [Banks’ use of AI could be included in stress tests, says Bank of England deputy governor](d4d212a8-c63a-4b00-9f4c-e06ed59f9279.md) · *technology*
+- [BBC World Service secures Budget bump in government funding](e5495b79-29e7-41f1-80a3-654bb419fc61.md) · *ft*
+- [Losses for owner of Selfridges more than double](765005a4-ed44-411e-978b-06820593fc49.md) · *ft*
+- [Inheritance tax changes sound ‘death knell’ for family businesses, say owners](168524ef-7b29-48cb-850f-b707a9ca089a.md) · *ft*
 - [The perfect storm for European automakers](f066de48-f2b8-4d9c-ac52-faf577027a1e.md) · *ft-view*
+- [Deadly Spanish floods drive home threat of Mediterranean ‘petrol can’](31b728d9-7426-4abb-a995-f2d191f8bf7e.md) · *ft*
+- [Google is winning the AI search wars](fb438142-33a5-4c26-b28b-9254b250e4ff.md) · *technology*
 - [Tech stock sell-off wipes out Wall Street’s October gains](3000d6ae-ee63-451e-9712-f51e839bc01e.md) · *markets* (equities)
 - [Parents to be hit by ‘nanny tax’ after national insurance changes](ac505e71-cce8-4403-8aea-5e35ff83086c.md) · *ft*
 - [Barclays’ chief defends Rachel Reeves as business criticises Budget tax rises](1d423843-a2cc-4618-ae8e-52cbb0042ea0.md) · *ft*
 - [Magnificent 7 report](524d5c90-c4c6-4ff9-9073-c2904b5ff34b.md) · *technology*
+- [Ukraine and US warn Kyiv’s troops could face North Korean forces ‘in days’](9cf42928-f9bd-4f95-b0af-3a1b8cd90fa4.md) · *ft*
 - [AI demand drives growth and higher spending at Amazon’s cloud business](7e41c36c-d21e-4a09-b969-5cf73fde7004.md) · *markets* (equities, technology)
 - [Intel takes $18.7bn in restructuring and impairment charges](25bcdce8-15b9-4116-ab7f-d16a964f01be.md) · *technology*
 - [Transcript: Magnificent 7 report](507cce98-d99b-4bbe-a27c-48a8706472ce.md) · *ft*
+- [FirstFT: Media groups prepare for election night disinformation](2e40f5ec-90cf-4503-85ee-c210921937fc.md) · *ft*
 - [Oil prices rise after Iranian commanders vow response to Israeli attack](3edd0ee7-41c9-4d04-854f-7441cdcd7b57.md) · *markets*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](07c2bc21-06d4-49d9-8a31-3bb6bd1cce2d.md) · *ft*
+- [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](0aa02615-40b0-48ea-b532-92e503761559.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](13020f38-0013-45ba-8f23-accc384be89f.md) · *ft*
+- [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](13d655eb-e914-466d-bb1f-e3540e85fc2f.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](14ff0994-e5b5-4827-9387-cda642b07416.md) · *ft*
+- [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](2fc2b0f8-3eef-488f-ad57-7e94cd3f14e3.md) · *ft*
+- [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](424ef8e3-6057-4821-80f7-33b34a9aed2e.md) · *ft*
+- [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](45ea80f6-d43e-4d48-869c-ce77b27a6ca2.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](48f506d3-5f9d-4017-a4f8-dc126c379f52.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](5a895d22-af6e-4640-8028-9db90b8d834a.md) · *ft*
+- [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](5e667f33-a921-474d-a466-9a8ba2e90703.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](5f7e70c8-d0fa-4dae-a6c3-260362e1c1db.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](6425bd63-0575-43d6-8dd2-d719d22fd267.md) · *ft*
+- [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](78b02e78-ddb9-4d72-913a-cd8e6877ff68.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](7ca960ab-ffe7-4cbf-a089-0cf17bb95501.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](8029fee1-e0b6-4f06-9394-43f42c774286.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](84613dd2-daab-42ad-8698-fb5e779866bc.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](8a95ee02-d168-45c0-864b-55c7e71a8a2f.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](8c591763-a082-450f-8b5d-107b6be40ce8.md) · *ft*
+- [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](8ee795bf-c327-4915-959a-a35707afe18b.md) · *ft*
+- [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](92b66153-0872-4010-ae5d-abef74e149bb.md) · *ft*
+- [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](93ae1989-d80c-4e20-898c-b6319afaddb9.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](97bb6a65-0677-43be-af07-b877d187feb8.md) · *ft*
+- [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](9c15e8cc-1011-4d45-a1d9-6ba787793667.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](a962e5c1-2854-4671-916a-c1fefb960544.md) · *ft*
+- [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](b4d75ce9-7a16-4d6d-b85e-921edd5fe956.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](b5faa14d-a1ae-4a8a-a8a8-751e36a5cff9.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](c2667e2f-69dc-4849-8531-549b33fc01de.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](ccf02225-0ef6-4434-8d3c-9fb2636da019.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](d8a2e026-ac89-498e-8869-61520885e228.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](d9643ff1-1598-45c9-95f9-041065c421a1.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](debeb9b2-f3ba-4f60-b39c-9a7fea5ff47e.md) · *ft*
+- [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](e3d8447a-635b-459e-9e83-1d3c4c33b377.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](e4ecc7bb-c4bc-49e0-b074-273d6db6e391.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](e7ebfce8-1867-4580-b6ad-21fb3952378d.md) · *ft*
+- [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](fae506e4-8ca4-46d5-a912-a218570d53cd.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](fb22b5c3-d667-4653-b147-c0befd46a933.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](fe5722f8-00d8-41bf-912d-cc9adef30e18.md) · *ft*
+- [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](fe94b398-244c-4628-a625-aa7aacf3bf52.md) · *ft*

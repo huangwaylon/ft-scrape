@@ -1,13 +1,60 @@
 # 2024-12-23
 
-9 articles · [December 2024](../README.md)
+56 articles · [December 2024](../README.md)
 
+- [FT Crossword: Number 17,928](029f885c-25c6-44ce-a359-2c80cbbd00fe.md) · *ft*
+- [Agreed UK property sales jump ahead of stamp duty increase](064df010-1c27-46c5-b25d-d0e7c0bd93b4.md) · *ft*
+- [Letter: PM must heed Keynes’s maxim and change course](07b023c0-38c6-4a0a-a875-57d2e8a1f7f6.md) · *ft*
+- [Letter: Bond yields and rents — how they are related](381f603e-425c-43bf-b38e-762ff3485f8b.md) · *ft*
+- [Letter: Pentagon should be target of Musk’s efficiency drive](9f457ddd-0a05-4f4e-a8fd-343180df7ca5.md) · *ft*
+- [Letter: Conservation must create real value for forest communities](3bec19ee-8130-47c7-8fce-2bed4c1b0427.md) · *ft*
+- [News Corp sells Australian pay-TV group Foxtel to streamer DAZN](8ca23bd9-e87a-467e-b9a3-149189d74aa7.md) · *ft*
+- [Young people are rejecting work. Why?](609d3829-30db-4356-bc0e-04ba6ccfa5ed.md) · *ft*
+- [Cultural predictions for 2025: the year we accept the chaos](de745b1e-d959-4da5-aa02-acd7f79a706c.md) · *ft*
+- [Why BlackRock is shelling out $12bn for private credit shop HPS](fb2c9511-0663-43bc-ae4d-a3a4da743111.md) · *markets*
+- [Investor urges inquiry into ‘structural failings’ at UK Takeover Panel](aa40764a-5a11-46b4-9f74-4491901bbde0.md) · *ft*
+- [Russia aims to be global leader in nuclear power plant construction](4e78c20a-dad8-4ce5-b2c9-90106c5bea31.md) · *ft*
 - [The UK government must make sure it isn’t a confidence killer](90ec38f3-7666-424b-b40b-79a98af9603b.md) · *martin-wolf*
+- [What to expect in luxury in 2025](148fe01d-c7fb-44f1-b9ba-cc3c97202707.md) · *ft*
+- [Irish central banker says uncertainty for rate-setters higher now than in lockdown](67770659-32dd-4ba4-bef7-48c18d5d5d69.md) · *ft*
+- [Do your flowers, pickling jars or wrapping paper need a room of their own?](1793709e-6514-43bd-8638-b7df77d22e5b.md) · *ft*
+- [Questions raised over business model of Goldman’s ETF Accelerator](8c73c9f1-5d4b-41da-9958-5e5fc94d3795.md) · *markets*
+- [Year in a word: Memecoin](9c727067-2d01-42d5-8700-182a76472083.md) · *markets*
+- [A Cabinet of Wonders at Palazzo Grimani, Venice — where narwhal tusks sit alongside old masters](3c14a4d4-1756-40bc-9d69-beb0ece7fccc.md) · *ft*
+- [Deloitte targets slashing UK travel and expenses spending by half](45e0fd56-5049-4119-b14f-a12ca4895560.md) · *ft*
+- [From Roger Moore with Love TV review — fittingly slick tribute to the suave Bond star](aea34cd2-568e-4f2c-a549-63011a2dc7a5.md) · *ft*
+- [The disinformation storm is now hitting companies harder](0aa9725d-e423-4a6b-b842-866ad4541dc2.md) · *technology*
+- [How a small Italian city became a model for mental health care](61e29758-eb9d-4399-b1d1-e2f7bf476a41.md) · *ft*
 - [Martin Wolf interviews Christine Lagarde: Whither Europe?](96764d68-d2b2-440a-a3d7-94a72367b932.md) · *martin-wolf*
+- [Transcript: Martin Wolf interviews Christine Lagarde — Whither Europe?](1f0a3c8b-f49b-48e1-a770-c7e430d46ee6.md) · *martin-wolf*
+- [Paris Olympics travel emissions raise concerns for future events](9df58ae7-435f-442a-a669-a11b8019361a.md) · *ft*
 - [The best* of FT Alphaville 2024](7436c44b-88eb-4152-9b39-377712812cf4.md) · *alphaville*
+- [Asset Management: the year that was](e74df6e7-55d3-445c-8672-0bb743f20015.md) · *markets*
+- [Honda and Nissan unveil plan for $58bn merger by 2026](dbad4d4d-effc-4926-b2c7-c573d5d6deca.md) · *ft*
 - [FTAV’s further reading](3a36112d-022e-4679-a057-8f76d4a67f1a.md) · *alphaville*
+- [UK economy unexpectedly failed to grow in third quarter](639b969d-5df5-432b-8503-603b63058ad3.md) · *ft*
+- [Six weirdest moments in UK politics in 2024](83c88a74-4ee4-4159-9498-f3200b2ef472.md) · *ft*
 - [The Year in Charts, quiz edition](1813a352-11a0-480a-bd82-5948a033b3d4.md) · *alphaville*
+- [US launches probe into Chinese semiconductor industry](072d391c-93af-40c6-b020-a4a36d31d4c8.md) · *technology*
+- [This Christmas, humanity needs the audacity of hope](05427b9a-21f9-4e69-822f-da8e43e5b586.md) · *ft-view*
+- [DoJ’s Jonathan Kanter does not see a ‘complete U-turn on antitrust’ under Donald Trump](6cf66449-1d54-45dc-95c8-cf30a8bda51f.md) · *technology*
+- [Why bigger is not always better in biotech](09da57a0-1e00-4657-8dff-78c11cb37b3a.md) · *lex* (technology)
 - [Singapore Post must move swiftly to rebuild credibility](0df2909f-95da-4fff-a569-0684642e81ad.md) · *lex*
+- [The ironies of Trump’s tantrums about the dollar](3b104ff1-3091-4d1e-b147-2de2cf3de0e5.md) · *markets*
+- [The world’s leading democracies are struggling to govern](ea15bed8-bb4d-4e55-880f-a0ed4f2ef8b6.md) · *ft*
+- [EY accused of helping UAE company defraud Spac investors](304e22e2-b980-43f5-b285-eea5695a900c.md) · *ft*
+- [Meta to add display to Ray-Bans as race over smart glasses intensifies](77bd9117-0a2d-4bd7-9248-4dd288f695a4.md) · *technology*
+- [Chess: Carlsen competes on Wall Street as US players target world crowns](3ddf1b8c-fc16-4004-8ba1-e74bb19b3499.md) · *ft*
+- [2,000 jobs set to be lost in Aviva’s £3.7bn takeover of Direct Line](2bbc5cc9-cb24-4c29-ba0a-1d14b910163e.md) · *ft*
+- [Fed to cut only twice in 2025](64854681-2272-4a5e-aede-95468c0ef66e.md) · *ft*
 - [Banks prosper amid best-performing FTSE stocks of 2024](044552d0-46d8-43e3-9831-245e49817d05.md) · *equities*
+- [National Ballet of Ukraine looks to the future with wartime creation The Snow Queen — review](4d5f2be9-077f-4375-a149-10f1e482db9d.md) · *ft*
 - [FedEx looks to deliver value by uncoupling freight trucking division](8983c68d-c857-4d70-85af-ddc4b94d0273.md) · *lex*
 - [The SEC’s distressed debt dragnet](01b2642b-fae0-403c-b737-679331dd0b81.md) · *alphaville*
+- [Davy Graham boxset celebrates one of the great British folk revivalists — review](12c51cbd-e966-44e1-9427-4df0397deea1.md) · *ft*
+- [Bangladesh asks India to return ousted leader Sheikh Hasina](1277b3bb-a299-47e1-8973-e68591e7d982.md) · *ft*
+- [UK Serious Fraud Office spent £16mn on botched Unaoil investigation](facc41fc-1f26-4ee7-a21e-7720be43d2ef.md) · *ft*
+- [France’s new premier selects Eric Lombard as finance minister](84930dc8-b409-41e9-9d95-ddb4d6753f8c.md) · *ft*
+- [Mozambique’s disputed election verdict reignites protests](cc06330b-d361-4255-b2a6-31bbc9f729cf.md) · *ft*
+- [FirstFT: Private equity groups unable to sell or list China-based portfolio companies](95700a1b-7738-4b48-99a9-9df334f7d8fa.md) · *ft*
+- [El Salvador lawmakers overturn mining ban](ce1e23de-de49-4754-9111-e54d5a719403.md) · *markets*

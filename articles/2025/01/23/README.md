@@ -1,15 +1,44 @@
 # 2025-01-23
 
-11 articles · [January 2025](../README.md)
+40 articles · [January 2025](../README.md)
 
+- [Letter: Here’s a different reading of Draghi’s merger views](9fd1912e-fb43-42ff-9b7a-f641abcb2243.md) · *ft*
+- [FT Crossword: Number 17,956](1e0901f4-98de-4b03-906b-97ef2d48f46c.md) · *ft*
 - [Beijing tells insurers to buy more Chinese stocks](ef2019dd-317b-4d59-863a-50cb21e2373d.md) · *equities*
+- [SK Hynix profits beat Samsung’s for first time on AI boom](53dc2cbd-7392-4ac1-b59d-ab29608a752b.md) · *technology*
+- [Finland's president on Europe in a Trumpian world](95277253-49fd-44b1-b76e-b6ec36eddc6c.md) · *ft*
+- [EU plans subsidy for electric vehicle sales to counter China](b950086b-8671-47c2-9f8b-e546debd346b.md) · *ft*
+- [LNG tankers change course to Europe as gas storage levels drop](36707962-a09f-426a-bd56-a18363b35a4b.md) · *markets*
 - [Climate risk is US housing market’s neighbour from hell](08cb8f8b-47b8-44ef-bbad-7ee268a98223.md) · *lex*
+- [Rachel Reeves’ offensive against regulators sparks alarm from consumer groups](98539783-f974-4869-8aa0-73e119e46158.md) · *markets*
 - [European banks to reward investors with bumper €123bn in payouts](cfe4c113-03b5-4cd5-b61f-1c5d7e98e281.md) · *equities*
+- [Simplification, not deregulation, is the EU’s answer to the Trump revolution](144d4f10-1c52-4f11-b5d9-f8ea9da7962a.md) · *ft*
 - [Will Angola’s mystery debt holdout please stand up?](2fa0964d-4b46-4a15-947a-2eb968ff4c1f.md) · *alphaville*
 - [The Magnificent Seven in Trumpland](b0044ca5-a400-4a37-8d74-73e138c486b6.md) · *unhedged*
+- [EQT exits jump to €11bn in sign of private equity recovery](373b0f37-57bf-4a7f-b737-5876688480cd.md) · *markets*
 - [FTAV’s further reading](42e8ffa7-a57f-4882-b62b-57effd84c001.md) · *alphaville*
+- [Los Angeles firefighters battle new blaze north-west of city](565e1927-ae76-4e04-bd51-fa2ab6cfd8a4.md) · *ft*
+- [Record number of US companies weigh China exit as Trump tensions rise](a9d620da-652e-483a-8023-d1b75c6ea71e.md) · *ft*
+- [Japan’s biggest banks hit valuation landmark as BoJ weighs rate rise](03434d53-f6b6-4db6-9c96-8cbbbd009d29.md) · *ft*
+- [Property tycoon René Benko arrested in Austria](361b3461-a621-4b99-9d4c-940d340d85ba.md) · *ft*
+- [Apple and Google investigated by UK regulator over mobile platforms](1b8f94a2-0468-408f-9b91-75472b5ce557.md) · *technology*
+- [The incredible, meal-ruining potential of a rough ceramic plate](d4014c8e-b595-49b7-be55-2700e1cb16dc.md) · *ft*
+- [What is genocide?](94660a5c-031a-4397-b5ee-fc335493ad39.md) · *ft*
 - [China may finally put a lid on coal](43db94f8-c09b-4163-9c7d-e8855cdb46a8.md) · *lex*
+- [The Secret Painter — Eric Tucker, the unknown artist compared to Lowry](6ddd8c8d-1252-4349-9d22-6c8e33daeede.md) · *ft*
+- [Murdoch’s money protects him even from princes](c7c82231-d26d-44ae-90d6-1e5109099d2b.md) · *ft*
 - [Is Wall Street going MAGA? Not when its ideology is ROI](5af14b8f-6971-406d-bed8-7259ac2b33fd.md) · *alphaville*
+- [Crypto executive freed after kidnap in France](09ff42ca-925d-49f3-8abc-24581b0b85f9.md) · *markets*
+- [UK launches review into loan charge policy](274afe7a-c5aa-409b-89e3-4b2c81f5317b.md) · *ft*
+- [GE Aerospace forecasts double-digit profit growth for 2025](5794ff37-ea38-48d7-ad65-2545c7437c47.md) · *ft*
+- [Donald Trump to put Steve Witkoff in charge of Iran file, officials say](62e44630-6dd3-41b7-8b7c-1807a8593dde.md) · *ft*
+- [UK competition regulator to cut staff after ‘budgeting error’](2d6b74e6-f5dd-4aaa-af19-91225272c423.md) · *ft*
 - [Regional US bank stocks are still in the doghouse](1f0b2ba2-8e56-485b-8b3c-f8f1babc34f4.md) · *lex*
+- [Southport killer sentenced to at least 52 years in prison](667cd691-79ee-45aa-8002-1ab88cc428ec.md) · *ft*
 - [There’s still time to sign up for our Washington DC pub quiz!](b539939a-44e1-4b79-bb9d-0aabb825638e.md) · *alphaville*
+- [How you can help the humanitarian effort in Gaza](69ae9988-928c-46fa-8808-623d4cbafa07.md) · *ft*
 - [When peak Chinese oil demand meets ‘drill, baby, drill’](4581f40a-aeb5-4be0-a218-b853082fbbff.md) · *ft-view*
+- [Judge halts Donald Trump’s effort to end US citizenship at birth](98681156-9d52-4221-9342-f0c37329e790.md) · *ft*
+- [Boeing books charges and warns on revenue and profit](85261228-d603-4fa4-a5c1-b9f9a0324b95.md) · *ft*
+- [Correction: Opinion column](429722f9-cb96-47e1-a061-71797b8531b3.md) · *ft*
+- [JPMorgan lifts chief executive Jamie Dimon’s pay by 8% to $39mn](1ca58a13-35fc-4a59-bf67-3fe1107f9ae2.md) · *ft*

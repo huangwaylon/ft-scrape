@@ -1,6 +1,6 @@
 # 2024-09-05
 
-158 articles · [September 2024](../README.md)
+162 articles · [September 2024](../README.md)
 
 - [Letter: Enthusiasm gives human teachers the edge over AI](f6cddd42-90c6-4da9-ad5c-14df1cef011b.md) · *ft*
 - [Letter: Don’t let Big Tech distract attention from its climate inaction](4702c221-63a3-4806-89fc-91bf8f50ac5e.md) · *ft*
@@ -12,7 +12,9 @@
 - [Digital ratings aim to speed up purchase of legal services](fb036ea5-36fb-4411-b23c-ba0cdca0a531.md) · *technology*
 - [Building belief in business education](5c52a0ab-4e45-4458-9aa4-ca5d1cbab908.md) · *ft*
 - [China’s Xi Jinping courts African leaders to ward off geopolitical rivals](3ea5eead-4335-46b2-b437-3c1b9d2dcd6a.md) · *ft*
+- [The truth behind QAnon’s lies](d476b8f5-ca87-42cd-9d9d-738c6c31515f.md) · *ft*
 - [A ramp-up in nuclear weapons is not always a bad thing](3ad88a65-cada-4f8a-a28a-70ad80f037e6.md) · *ft*
+- [Tell Me Everything by Elizabeth Strout — a small-town story with a big heart](14daae98-bda3-49b4-977b-efd452a85ac0.md) · *ft*
 - [Old Masters glorify Paris mansion at reopened Musée Jacquemart-André](13d8021b-1f9b-49a8-a31f-bb5396953a04.md) · *ft*
 - [Tory HQ becomes ‘ghost ship’ after wave of senior staff exits](3355b5b7-890d-4926-8173-ad48da8340c8.md) · *ft*
 - [Big deals and Hollywood: where fashion marketing is headed next](bafaad54-88b3-4ca2-a9ac-1bcc564a8878.md) · *ft*
@@ -60,6 +62,7 @@
 - [Does the US have anything to learn from Europe?](440dc8ad-b5cf-4bd3-893d-6191cf58e939.md) · *ft*
 - [Why khaki should be your new neutral](a14a514e-2f10-47ae-af5a-ca62f9796741.md) · *ft*
 - [How the Olympics changed Paris](9d00b033-3f0f-47e0-9ce5-0176790c1118.md) · *ft*
+- [Kamala Harris steps up campaign in make-or-break Pennsylvania](f2e49233-3e89-4d43-a6fd-29d83c17f57e.md) · *ft*
 - [Bridge: fine slam threatened by destructive lead and bad trump break](717330b5-b555-4295-afa5-1df157404dae.md) · *ft*
 - [Putin thinks he can still win a war of attrition in Ukraine](b24dac21-b9b7-4d47-bff0-89b366fcdce9.md) · *ft*
 - [Volodymyr Zelenskyy seeks ‘new energy’ with Ukraine’s biggest wartime cabinet reshuffle](55e1148e-3ddf-47ae-b82e-418b4c271da8.md) · *ft*
@@ -91,6 +94,7 @@
 - [Ticketmaster’s sale of Oasis tickets probed by UK competition watchdog](820dc102-6993-47b9-b35a-672ee524868d.md) · *ft*
 - [Cheapest 5-year mortgage rate dips to lowest level since Liz Truss’s ‘mini’ Budget](09f07f17-d61c-431a-bc4e-1eac103edb58.md) · *ft*
 - [Asos sells majority stake in Topshop and Topman to Danish retail billionaire](33c4332d-90ba-47be-9cca-30f9341c3593.md) · *ft*
+- [Molchat Doma: Belaya Polosa album review — Belarus post-punk with a psychedelic twist](b1a07e79-6d83-4322-a385-eb769b016439.md) · *ft*
 - [David Gilmour: Luck and Strange — age and mortality on rare album from Pink Floyd guitarist](507afb2f-1fd4-4dc6-ae81-0d9bca3863ea.md) · *ft*
 - [Pernod Ricard ditches Paris Saint-Germain deal after Marseille backlash](3f39ee78-1792-4eb1-ab77-756a0581e3e4.md) · *ft*
 - [PwC tells UK staff it will monitor office attendance](11ccedba-f120-4dd2-a98f-19e8b59d7764.md) · *ft*

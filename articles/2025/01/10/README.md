@@ -1,18 +1,100 @@
 # 2025-01-10
 
-14 articles · [January 2025](../README.md)
+96 articles · [January 2025](../README.md)
 
+- [Letter: Singh’s record does not fit easy left-right pigeonholing](6eb92930-2095-47ae-8b8c-cba1a57b72d2.md) · *martin-wolf*
+- [Letter: ECB is right to take heart from recent inflation data](634955f2-d219-43fa-8ece-85af719e9976.md) · *ft*
+- [Letter: In Gaza, it takes only one side to end the conflict](e95f2393-9326-4cab-a2d2-50e7da36147f.md) · *ft*
+- [FT Crossword: Number 17,945](35da245a-c040-4abb-b0db-355b9f7093cb.md) · *ft*
+- [Resold tickets prices set to be capped under UK tout crackdown](7db73d65-a3cd-4a8a-8aa6-457436c4f85f.md) · *ft*
+- [Letter: Presenteeism is the hidden cost of employee sickness](4c14b2db-4508-41db-9390-cd4cf86dba04.md) · *ft*
+- [Letter: Recalling Tsar Alexander’s quip on Russia’s vastness](b3e03233-e3d2-4774-9f2c-690b330cfcf0.md) · *ft*
+- [Letter: One former PM will be enjoying this moment!](eb925718-e69a-4ff5-891b-17529985e648.md) · *ft*
+- [Letter: China is ill-equipped to fight a tariff war](935882b4-bc24-4594-819b-96012ec38c47.md) · *ft*
+- [US Supreme Court declines to halt Donald Trump’s ‘hush money’ sentencing](6d3163c5-ef63-45fe-b8c0-bc8860aeae46.md) · *ft*
+- [Nadella’s micro gift to India](42f2aed8-1a0b-46c5-ba83-a14e010cd2be.md) · *martin-wolf* (technology)
+- [Falling Chinese bond yields signal concern with deflation](6fe07039-eb7d-47d9-8e97-e933bab0085a.md) · *markets*
+- [Toyota rethinks its bet on hydrogen](69422656-7a25-4bc7-b626-1e69d4da953c.md) · *ft*
+- [World breaches 1.5C global warming target for first time in 2024](fd914266-71bf-4317-9fdc-44b55acb52f6.md) · *ft*
+- [China’s Zijin in takeover talks for lithium miner](6d1fae01-95e9-420e-a4d4-780fc4bc9600.md) · *markets*
+- [Silicon Valley’s largest start-ups to shun IPOs in 2025](b9d7b633-c611-4c09-b02e-5855dfaa0dfb.md) · *markets* (technology)
 - [Who is right about ‘Maganomics’: bearish economists or bullish investors?](76ee5977-1f16-470b-86a5-400209aad5a3.md) · *equities*
+- [UK debt market sell-off threatens mortgage pain for households](9f2ac95e-2235-4ecd-8fcf-3f0558a5b792.md) · *markets*
+- [Andersen Consulting brand set for resurrection](215149ad-f4d6-4212-9324-58b9a12b758d.md) · *ft*
+- [Do you want the good feedback, or the bad feedback?](e7a80ee0-d4da-425a-ab06-e63fe25459cf.md) · *ft*
+- [The uncomfortable truth about social media networks](c0ef7252-8f49-4059-a440-856941d815bf.md) · *technology*
+- [Whitehall braced for spending cuts after UK hit by bond market turmoil](8bf3f02e-4efe-4691-bd82-3111b5728790.md) · *markets*
+- [Confessions of a CD and DVD hoarder](036ab18d-84ce-45a2-8c1e-d0d5ba2d73a0.md) · *ft*
+- [Dozens more investors sue over €17bn Credit Suisse debt wipeout](3ddb1baf-3fc6-4287-b132-97892fa58a82.md) · *ft*
+- [Dolce & Gabbana turns the Grand Palais into a pleasure palace](74e7722f-5fec-4d3a-8a70-911cf2b3c2bc.md) · *ft*
+- [Italy’s luxury wineries rely on illegal migrant workers](8dba3cea-5a84-4530-b848-35c6e239bdf1.md) · *ft*
+- [Quarter of Britons in relationships hide savings from their partners, survey reveals](6ad0b28f-0619-4f57-a321-4ba9f2c1df62.md) · *ft*
+- [Elon Musk ally leads attempt to seize control of psychedelic biotech Lykos](ae447a7f-4252-4150-9eee-6bba7ce99905.md) · *ft*
+- [Aunt of UK’s anti-corruption minister denied Malta passport on corruption fears](7b4e7e4e-c47a-412c-a8e1-c7dfc60a0f18.md) · *ft*
+- [AirPods as hearing aids? The smartest assistive tech](83b7416d-9f5b-471e-b402-15f1ce57fa25.md) · *technology*
+- [Brioni wants to train the next generation of tailors](e0f6ce1b-0205-4ba0-b983-821a29525f40.md) · *ft*
+- [The Big Question: how much sick pay should companies offer?](97447aeb-1ff3-4f28-b296-aa1ff6dc96de.md) · *ft*
+- [Dark Brilliance — what the modern era owes to the ‘Age of Reason’](777b5a67-b658-47c1-ae27-64804da5d9e9.md) · *ft*
+- [Liberal Americans consider moving to UK after Trump win, lawyers say](3e0d4948-c9fd-4013-b7b0-8a9689b25d7a.md) · *ft*
+- [On the hunt for the UK’s ‘worker bee’ stocks](0686ed16-fd0f-4921-8599-8fbe7e99b6c7.md) · *ft*
+- [BlackRock filing for hedge fund strategy ETF underlines new tilt](ad98ff4f-360f-4318-817b-aacf53e39d05.md) · *markets*
+- [Transcript: Bond vigilantes target government spending](df8c383a-f110-4b02-8cf3-ee94416a257b.md) · *ft*
+- [BlackRock’s private equity pain](00b45c09-ab16-43c9-9b50-1209c155978f.md) · *markets*
+- [Hungarian energy bid under review over Russia concerns, says Romanian minister](45ce68f0-a3b8-4819-820c-8046def88cda.md) · *ft*
+- [Zelenskyy in final pitch for US weapons before Trump enters White House](e97c41df-04b4-4468-8426-f2c79f37843a.md) · *ft*
 - [Narcissist CEOs like risky insider trading and are bad at it: study](6377974b-e9c6-4908-910f-53411176eb12.md) · *alphaville*
 - [FTAV’s further reading](d095080f-d4ee-4530-b71c-20e30bc4d9de.md) · *alphaville*
 - [A market in suspense](9d28a28a-064c-44b7-bfd6-f11e2e78df0d.md) · *unhedged*
 - [Chinese developer Sunac’s shares tumble 26% after liquidation petition](047f1239-af48-4ef3-a17b-d46ac6d6bfdc.md) · *equities*
+- [‘Fight until the end’: Yoon Suk Yeol’s defiance deepens South Korea divide](3f58de8c-829b-4e11-807b-a1c03db5349c.md) · *ft*
+- [UK government borrowing costs stabilise near 16-year high](ac555b53-c9ce-464c-924d-0078c682b706.md) · *markets*
+- [Your ultimate guide to all-weather gear](15666788-0243-43e5-a84e-e9ab2a8757aa.md) · *ft*
+- [Labour’s economic reality check approaches](5f469219-13c1-4df7-a19b-74d2bb083d51.md) · *ft*
+- [The sharpest, chicest gym kit for 2025](d3078dd2-2538-4d9d-bcc7-bd0320430c2a.md) · *ft*
+- [The world’s best food markets: the readers’ choices](de311665-7b28-4e37-b2be-28ec9b91e9f1.md) · *ft*
+- [Top skiwear for kids](2e055558-7742-4057-aff1-10b34eeb6d5b.md) · *ft*
+- [Ask Shrimsley: Should I dance at the boss’s party?](72bfbd90-d7ac-426b-8d1f-29c4e84f7fec.md) · *ft*
 - [Chinese toymaker taps ‘kidult’ craze as shares soar on Hong Kong debut](ee9ff1a7-4bf1-4036-9601-af8fbf02c2e5.md) · *equities*
 - [FTAV’s Friday charts quiz](a1af155b-019b-468c-a9cb-55bb34a2688f.md) · *alphaville*
+- [Delta expects profit boost from growing travel demand](52ea9bf2-413c-4731-b88a-55e51be8069c.md) · *ft*
+- [Dollar dominance means tariffs are not the only game in town](762c39ba-9cd2-4d97-af32-8f6f9f3bafae.md) · *markets* (gillian-tett)
+- [UK ‘well placed’ to obtain enough gas this winter, says biggest network operator](cbd527c8-2834-4968-806c-c70907116e7b.md) · *markets*
+- [FT Weekend Quiz: US Treasury, Bianca Jagger and Barbie Girl](d1e4c602-cd93-4a00-975d-60cdffa727e7.md) · *ft*
+- [How California wildfires are hitting the state’s housing market](4774a61a-dc93-473c-9327-383a44785b6d.md) · *ft*
+- [The international schools adding heat to the property map](fc2b9ae6-ea04-40c4-a081-8490015b2dff.md) · *ft*
 - [Devastation and subrogation](d0c58ae7-d505-48cb-a496-18ee36ad5219.md) · *alphaville*
+- [Vladimir Putin is ready for summit with Donald Trump, says Kremlin](f85a62b5-3627-44f5-9368-ef5ad779a44a.md) · *ft*
+- [Lazarus Man — Richard Price’s slow-burn thriller has existential overtones](5267ab96-13a4-4a70-a82d-24ad8fe50704.md) · *ft*
+- [Nicola Sturgeon: ‘The independence movement has proven itself resilient’](2f91806f-40e2-4c9f-bc38-6a3aeff512f4.md) · *ft*
+- [Constellation Energy to buy Calpine in $27bn deal as AI fuels power demand](7fe3ae45-d5a5-4355-876f-1aa66d931ef6.md) · *ft*
+- [The iconic Los Angeles neighbourhoods reduced to ashes](940000cd-f748-4383-bb24-2f9c32192cdc.md) · *ft*
+- [‘Anybody can be a victim’: what do UK grooming gangs look like today?](c379bdb3-25fa-4554-b045-51ef3e53abae.md) · *technology*
 - [Treasury yields jump after US jobs report smashes expectations](3a376297-118f-4dd0-9633-893f183c508c.md) · *equities*
+- [US regulator plans to toughen customer protection on crypto accounts](ca6fd444-8c84-4c9e-b681-b01096c3ad97.md) · *markets* (technology)
+- [Trump, Greenland and the rebirth of the Monroe Doctrine](9bbba76a-6b12-4e31-b93e-89cfc3b2e06a.md) · *martin-wolf*
+- [Strong payrolls bolster case for extended Fed pause](fe5efe71-abcb-4809-8e3c-14fc75596546.md) · *ft*
+- [Memories of rosy Christmas fade as UK retailers brace for tough 2025](c619c6a5-c636-4e57-86ba-94b49e9c1db0.md) · *ft*
 - [The Lamentation of David Einhorn](260079a7-9b08-4dbd-909f-08c2407d1912.md) · *alphaville*
+- [Andrew Slade, FT journalist, 1963-2025](76e8213e-3de6-46e2-9ab1-970324c8e7dc.md) · *ft*
+- [Donald Trump receives no prison time in New York ‘hush money’ case](5bcd439e-d8a6-4073-8ad5-e3b685a1ebc7.md) · *ft*
 - [China’s solar sector could be on course for a glow-up](16781614-cc27-44e5-901a-7544f8f6358c.md) · *lex*
+- [US imposes wide-ranging sanctions on Russian oil sector](7c0981bb-9b7a-4737-8f3f-65325a1d768a.md) · *markets*
 - [Putting some perspective on Britain’s bad markets week](7c41dc11-8227-404d-8629-ae7dca82d0b8.md) · *alphaville*
+- [Nat Rothschild commits to Windhorst ‘partnership’ despite lawsuit](d7469cfa-3dd7-4123-ab70-6ce265d622e2.md) · *ft*
+- [Helicopter group Leonardo sued for £2.2bn over Thai billionaire’s death](7fd57a89-73a7-46f6-9465-5708a4f8d8ac.md) · *ft*
+- [Titanique theatre review — a deliriously silly musical spoof](830ada62-4b39-4921-83c2-6823c6cbc492.md) · *ft*
+- [Playing Nice TV review — James Norton stars in baby-swap melodrama](b7a2eaf6-f647-41d4-ace4-ff14a77adca1.md) · *ft*
+- [Stockpickers: Greggs’ snacks provide sustenance for investors too](c7a320c6-2f97-449d-b5b4-9b89c96dd319.md) · *ft*
+- [For richer, for poorer: the changing finances of divorce](57a69d2f-0c87-4704-a23d-ecc1dc75d268.md) · *ft*
 - [The rising cost of a caffeine fix](255b3819-152e-4cb9-8a02-0b6148751bcc.md) · *ft-view*
 - [Stars align for Constellation’s AI-fuelled power bet](7ccc4f8f-365e-45bf-bb5f-8f40f3f0bb4e.md) · *lex*
+- [What does the gilt sell-off mean for your money?](4bcdd3b0-9572-4863-9d1b-54352d8fc68d.md) · *markets*
+- [Keir Starmer met ousted Awami League figure last month](0c792052-2501-441c-b965-f7cfe77d911b.md) · *ft*
+- [The art of dealing with Donald Trump](81dfaf4b-0f5d-43c4-b64c-a99ca4da7cb4.md) · *ft*
+- [Letter: Remember, Mother Nature can be a ruthless creditor](ea28a0c2-2ec0-4aa1-9856-8f3debd23dba.md) · *gillian-tett*
+- [Best of Letters 2025: Saecula saeculorum . . .](48a99e9b-d295-41ee-9aca-623b9b6591eb.md) · *ft*
+- [Letter: Why the West End still plays the role of Broadway’s understudy](b3f8ac1e-a886-444a-b5e3-32e9a1726cbe.md) · *ft*
+- [Russian court approves scandal-hit Wildberries merger](f1f60640-53f1-4bcb-b3f5-f8777fe61b5b.md) · *technology*
+- [AI-powered devices dominate Consumer Electronics Show](cb4dde5b-29a5-43c8-a801-b6ff9ee7a220.md) · *technology*
+- [Rich opt out of English courts for private divorces](c97bf9aa-eddb-4a6d-b78d-9f1840136faf.md) · *ft*
+- [Threat of Trump tariffs adds to global economic uncertainty, IMF warns](814ed6f3-6020-49ed-8b00-eaee818e5931.md) · *ft*

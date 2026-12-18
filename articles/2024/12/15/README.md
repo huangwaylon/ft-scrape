@@ -1,8 +1,76 @@
 # 2024-12-15
 
-4 articles · [December 2024](../README.md)
+72 articles · [December 2024](../README.md)
 
+- [Sunday Number 71: World Puzzle](907c2217-5897-4e2e-a399-6e6e63126688.md) · *ft*
+- [ABC News to pay $15mn to settle defamation suit with Donald Trump](e4c53b2c-a06e-4b62-81b2-e422c2efcb66.md) · *ft*
+- [Foreign investment panel split on Nippon’s bid for US Steel](7679811f-f46c-4113-b9a2-d43b86a5123c.md) · *ft*
+- [Big Chinese naval exercise leaves Taiwan and US struggling for response](025a81f1-2cb2-459d-8427-46fd44b1b2c3.md) · *ft*
+- [Donald Trump names ally Richard Grenell as envoy for special missions](e1f7fbd2-e901-48d3-8923-7d16d86fa5f1.md) · *ft*
+- [Britain becomes first European nation to join Pacific trade bloc](32deca66-e33f-403a-b26e-cc31c922a034.md) · *ft*
+- [Giorgia Meloni races to finalise budget to affirm markets’ faith in Italy](d54e6a7d-891e-404b-a755-ba87193b7a4b.md) · *markets*
+- [Robotaxi start-up Pony.ai expects cheaper driverless cars on more roads in China in 2025](b0f2c167-0ef1-4733-9b0c-5da1e8c73d85.md) · *technology*
 - [Bluesky: the tech hotshot that’s old, new, borrowed and blue](024adfff-bebd-4026-ae98-11b815eba0c7.md) · *lex*
+- [How does your garden glow?](72254518-db78-40c3-b14a-6bee23d93e0e.md) · *ft*
 - [Peter Hargreaves’ Blue Whale sells major tech stocks over AI concerns](3781f366-1501-4440-b4c7-feb7e24ea921.md) · *equities*
+- [China’s ecommerce merchants set up shop in Russia’s online marketplaces](e16fad4d-06d7-49c2-af8e-e61111f59ff7.md) · *ft*
+- [Veterans of Arab uprisings warn Syrians of perils ahead](667c8e08-50ce-425c-a478-85973c439d80.md) · *ft*
+- [EV charging operators warn shifting rule changes put UK investment at risk](6c608da4-a11b-4413-bea2-c022143d4e14.md) · *ft*
+- [China’s ‘loyal wingman’ drones open new front in military competition with US](5687a223-6115-4cbc-86d2-2e17aaa54dc1.md) · *technology*
+- [Prison operators offer ex-convicts jobs to tackle ‘revolving door’ of reoffending](fe9d5bac-1414-4997-98b1-8b3c511494c6.md) · *ft*
+- [Relax Syria sanctions to bring in western oil operators, Gulfsands boss says](b486b140-f39c-4b21-8979-90897723d9d7.md) · *markets*
+- [Why the UK plans to water down electric vehicle rules](18c6640d-f99f-416d-a7d7-e6b9d367ca4b.md) · *ft*
+- [Restitution, wrangling and renewal in Benin](af133939-e6da-411b-9404-217d2a6ae6a2.md) · *ft*
+- [Colombia seeks renegotiation of investment treaty with the UK](6aba7afd-2e7b-4751-ae7a-19bf4f8ea3f2.md) · *ft*
+- [Tony’s Chocolonely boss tells opinionated CEOs to ‘stay in your lane’](00936eab-291d-4bae-95b1-cbac761a5cd3.md) · *ft*
+- [Sam Altman reckons with a growing threat to OpenAI: Elon Musk](61a5f0b0-2633-4e27-813a-ac1a8ad29599.md) · *markets* (technology)
 - [London Stock Exchange suffers biggest exodus since financial crisis](aef053ce-c94d-4a72-8dce-bdbf56dd67e1.md) · *equities*
+- [Podcasts, politics and the craving for imperfection](75a98530-95a0-41dd-81d0-4b26fdc46479.md) · *technology*
+- [Trump’s recruitment of watchdog chiefs impeded by talk of regulatory cuts](124b4af8-35ac-4ac3-b060-9713ca71b9bc.md) · *markets*
+- [‘No political authority’: South Korea’s interim leader faces daunting task](787bffb8-bf67-4eb0-a7af-4892de6bc0d2.md) · *ft*
 - [Why Britain needs a digital ID system](4d71d781-45f9-4c1a-816d-c3a1dd73f53e.md) · *ft-view*
+- [The ECB cannot pretend any technocratic purity](ef815310-1ccf-4737-bdc9-ae00f94b18af.md) · *ft*
+- [NHS targets reveal the limits of pressure from the top](07375135-e4ba-4818-9a8a-ec46d3bc0b0c.md) · *ft*
+- [UK minister defends talks with Beijing despite China spy claims](b91c0eb5-8137-474c-aad3-8eb1d265445f.md) · *ft*
+- [Syria is not interested in conflict with Israel, rebel leader suggests](052ff79a-50a5-4e24-81df-384927961749.md) · *ft*
+- [US High School Economics class: Bitcoin hits $100,000 as Trump era hopes grow](d7a85e86-88fa-4d46-b8af-030d5136864f.md) · *ft*
+- [Assad dispatched $250mn of Syria’s cash to Moscow](84ef8bdd-d070-431d-90f6-332937911096.md) · *ft*
+- [Politics class: Property magnate Nick Candy joins Reform UK in latest Tory defection](d11aa402-e91c-4700-8619-e057f23ba92a.md) · *ft*
+- [Scholz hopes to lose confidence vote while Putin spins in annual phone-in](c64443ef-5619-4fc9-9c3b-067de382e8b5.md) · *ft*
+- [Russia pulls hundreds of troops out of Damascus](6782dbd1-39cb-48b4-8b94-92925dbd60d5.md) · *ft*
+- [Storm-hit Russian petroleum tankers trigger fears of fuel spills in Black Sea](93865998-e04a-468e-9adc-101674448577.md) · *markets*
+- [Economists trim Fed rate cut estimates on fear of Trump inflation surge](50ec8049-58ca-4a8f-abe5-9036a0cb0317.md) · *ft*
+- [FT Crossword: Number 17,921](91265202-03ed-4f7a-9a59-ae3ddbbecdc4.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](02de0828-0c15-4d63-b14f-95805c8eff7f.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](088986b6-234e-4516-9090-5fe917629322.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](09708113-4132-4cfa-a6fe-808c8cb3e6ec.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](1216a50c-639f-446b-96de-55dcfdb66a14.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](12fb939d-a2d0-4996-9ac9-d22ec7950ee2.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](154d5ece-5764-498c-ba16-7653ca153b37.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](285d667e-03fd-42c2-803e-8fc06735e288.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](2b33f1ae-1f9f-4ae0-a38a-5a88f4041905.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](2cf8477b-ad76-422e-a0f9-929c2a6f5614.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](2ff90b1e-7c4d-486b-89ef-803dfa29e05b.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](3594fca6-28a8-4004-b31f-b0fe1f268a47.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](37254786-46fc-4f5e-a489-f3941eaf16d5.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](3a227bcc-eb63-455a-8bd7-087d691e18e7.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](3ba03628-18d9-4f9b-b5a2-cd6cdaeac0b7.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](54a62072-9192-43d5-86fc-077bd617b794.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](59bb718e-9e11-4df3-a3de-2c0a3c90893e.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](5dcc46f4-48e8-44df-9acc-f9ea735fd819.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](6978e705-24ca-4868-bbe6-9687057aa574.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](6e1ea18e-17df-490b-8c65-aeec4cf85b4a.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](761d5162-32a0-4749-b94d-be83063c19e6.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](7d2bbd97-fad1-4aea-9b59-514aa499b720.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](8caaa20b-033a-4081-8a99-d8f20d1d94b4.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](9b6d823e-e2bf-4192-ae42-d3aba000d210.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](a9ebd4da-653c-4bc7-8e83-056e7256ac86.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](b2d6d64d-00dc-4eb3-8932-182fc93033e4.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](b4657c29-e523-4c84-82a8-f1e1ba6668d4.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](b9dda90d-1f01-4eb7-8422-a6a2e9450534.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](cdd9f143-f9f2-44ec-b9a3-f06ffff06eba.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](d7585545-99c9-446f-9047-e530784b609f.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](d7e7ee57-b833-48dc-8d02-98bd4813b265.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](e8e9f7ec-8cfd-414d-a844-3d4a87396977.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](f27895c5-b5d4-437b-ba45-af73570879cf.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](fd1dcc1a-ee94-4737-ab16-27fa9f888992.md) · *ft*
