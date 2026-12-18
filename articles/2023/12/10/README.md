@@ -1,6 +1,6 @@
 # 2023-12-10
 
-97 articles · [December 2023](../README.md)
+98 articles · [December 2023](../README.md)
 
 - [Sunday Number 24: World Puzzle](24aa3dc8-0fec-4aee-890b-03a8e521d40a.md) · *ft*
 - [Millions drop out of China’s state health insurance system](0ef68e30-bbe7-4b6e-8d17-479a552be994.md) · *ft*
@@ -81,6 +81,7 @@
 - [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](82c5b1b4-2f4b-41de-97c4-3bff24df0120.md) · *ft*
 - [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](8caea110-0f6d-49f3-a8c5-33ceb329b356.md) · *ft*
 - [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](9476a5ba-6c21-4394-968f-cf2edf24219a.md) · *ft*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](964e5001-3c8d-434d-9446-5a074046154e.md) · *ft*
 - [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](9ea83321-66f4-4353-877f-67e150dd3a40.md) · *ft*
 - [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](a41e641a-32c0-4305-b676-6ee10dbf452c.md) · *ft*
 - [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](a4394b40-0acc-4b6a-82ad-487860ff650d.md) · *ft*

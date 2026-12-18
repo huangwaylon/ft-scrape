@@ -1,6 +1,6 @@
 # 2024-01-25
 
-99 articles · [January 2024](../README.md)
+117 articles · [January 2024](../README.md)
 
 - [Letter: Labour peers are naive to think Tories will play ball](986c3cc3-97ae-4e5d-b9b8-72d7bb4e8530.md) · *ft*
 - [FT Crossword: Number 17,638](74e9db2b-5dd2-4c82-96f5-559076d4081f.md) · *ft*
@@ -10,6 +10,7 @@
 - [Letter: Bank valu­ations would bene­fit from cuts in red tape](0549c77a-d7d7-4bb6-9087-dd87378aaefe.md) · *ft*
 - [In South Korea, a quiet debate over conscription is heating up](c09a0a99-82d3-462d-a333-222dc98c6ebe.md) · *ft*
 - [UK updates water company insolvency laws amid fears over sector’s finances](378dcb3e-4559-489d-b4f1-f959bd3de920.md) · *ft*
+- [Lithium price plunges on slowing Chinese demand for electric vehicles](0fb27a1a-d149-4d66-87cf-a1e3feecb5e5.md) · *markets*
 - [There’s active interest in passive funds](a6fa1847-9557-4751-94f3-37b1ace7ac39.md) · *ft*
 - [The battle for the control of Poland’s institutions](bcad30ad-3297-4879-b4ab-e9efea82d395.md) · *ft*
 - [Scotch whisky producers toast wealthy drinkers in Asia for defying luxury gloom](cef14007-23d4-447d-97bc-67fdfc92a1f8.md) · *ft*
@@ -28,14 +29,20 @@
 - [BofA’s Orwellian return to office tactics](55f81938-c29a-4067-9b9e-ca9c82e2f9b6.md) · *ft*
 - [Transcript: The battle for the control of Poland’s institutions](c3caf7c2-69b2-4363-b9d4-9f4c264d150d.md) · *ft*
 - [Empireworld — how badly did the British empire behave?](5b2dc64c-adf5-4711-995a-114c269805e6.md) · *ft*
+- [Should I be clothes shopping in the sales?](04512c6c-6e91-4efd-b2e9-1ddfbdad573a.md) · *ft*
+- [Brussels struggles to placate farmers as far right stokes protests](302c4a17-a91b-4ea2-a33d-ed563da8900d.md) · *ft*
 - [Birmingham pays the price for UK’s infrastructure gap](b9372dd0-be20-400c-8b0a-f3f99c4f44d8.md) · *ft*
 - [Aliko Dangote faces toughest political challenge despite opening Nigeria refinery](cd6c0dfa-eafc-4ff2-bcb9-772a6a11be5d.md) · *ft*
+- [Donald Trump warns Nikki Haley’s billionaire backers to halt support](4c5daf6e-f642-4abe-9e0e-8d4ef3121706.md) · *ft*
+- [Transcript: There’s active interest in passive funds](3b785ceb-daa2-4396-9861-abc0026bb5d4.md) · *ft*
 - [FTAV’s further reading](7f7769b5-5843-4901-a88f-ad495ea1c3b4.md) · *alphaville*
 - [Inside the dissent roiling Lagarde’s unhappy ECB](bf2463a0-59cf-4d69-aa54-3ea23b3c7120.md) · *ft*
 - [Publicis plans €300mn AI investment after exceeding growth targets](6cf203e3-2b5a-4740-8571-f57067f55f83.md) · *technology*
 - [Are deals back?](f92d5488-3a0c-401f-bb5c-70cc89aeb46d.md) · *unhedged* (markets)
 - [AI at Davos and Samsung’s new ring](8715306b-4f0d-4f57-bd50-91347bbc3629.md) · *technology*
+- [Foxtons upbeat on home sales](269c9fd7-67f0-4c6f-960c-dd8c366ceaa6.md) · *ft*
 - [If team transitory was right, the Fed can cut rates whenever it wants](8642804b-04bd-40b5-a1ba-b75d83e2a057.md) · *alphaville*
+- [Haleon sells ChapStick lip balm brand for $430mn](3a27551b-dbae-414f-8281-ea00147b3591.md) · *markets*
 - [Net inflows plummet at St James’s Place](f70b402e-4d9d-42ef-8659-4ec43ddf9327.md) · *ft*
 - [Lies, damned lies, and year-on-year inflation rates](13b28a87-4a1d-4a36-b90c-fcbdefc29f48.md) · *ft*
 - [Cafe Kitty, London: ‘Theatrical in all senses’](a196d7d2-5309-41e9-808c-08aaf4bc6b98.md) · *ft*
@@ -45,6 +52,7 @@
 - [Rwanda plan threatens to put UK in breach of legal obligations, says ECHR](94b66dd9-cd9c-4710-aacc-5ea4fa7a9a28.md) · *ft*
 - [Soaring power demand from AI and crypto pose threat to grid](58e3a4f2-fe0a-4930-b01d-0822e80c4f83.md) · *ft*
 - [Blackstone plans deal spree to pre-empt market revival](cdc22d98-cb68-4fc3-bd9d-0f86ab6a602e.md) · *markets*
+- [Turkey raises rates to 45% but signals end to monetary tightening](01d18b02-1f4a-4242-9387-4ab8a1b937a2.md) · *ft*
 - [The unending fever dream of GDP linkers](7b3d87c9-3797-4632-a8cd-5915dea4a045.md) · *alphaville* (markets)
 - [New York-based PR firms plan merger under WPP overhaul](173f2df1-845b-47ee-bbcf-f550e0565510.md) · *ft*
 - [UK says UAE group’s stake in Vodafone is national security risk](cbbfc2bc-7034-4be3-92f0-edc2f14adf14.md) · *ft*
@@ -55,6 +63,7 @@
 - [Renewables posterchild Ørsted will struggle to restore its battered reputation](f87eb243-3600-4535-b888-bd9c40225b2a.md) · *lex*
 - [Britain needs to get better at measuring growth](5160efba-1a09-49fe-b87c-aeef85240210.md) · *ft*
 - [Liontrust kicks off hunt for new chair](65770e8a-ef74-4ffa-9775-ad433dd9e9f2.md) · *ft*
+- [Breaking Through: My Life in Science by Katalin Karikó — from ‘crazy mRNA lady’ to Nobel laureate](37edfe5f-1a29-4bba-88aa-ba464a163f49.md) · *ft*
 - [Just what is Vistra Energy up to in its TRA buyout?](4f9fb446-19c9-4ed6-8df5-b7f2e39eb6f0.md) · *alphaville* (markets)
 - [Padre Pio film review — Shia LaBeouf gets godly in Abel Ferrara’s unholy mess](bfe6d0f6-c03f-4ef7-9e50-58932c7cdaf7.md) · *ft*
 - [The Color Purple film review — musical adaptation of Alice Walker’s novel has pop and crackle](0c2dbf02-a7c6-4b40-a7c5-fb45e4b54c9d.md) · *ft*
@@ -63,7 +72,9 @@
 - [Will politics or economics win out in 2024?](c5a3b5e9-1898-4194-9ba2-794f7d1aa5b1.md) · *gillian-tett*
 - [FirstFT quiz: the week in news](858997c8-2f3f-4c46-910c-8a2450686e54.md) · *ft*
 - [Bespoke dog clothes and diamond-studded glasses at Paris couture week](474649cf-cef5-4983-a92d-8f8d8b588df8.md) · *ft*
+- [The faltering German economy](f93777ac-7a33-4451-bdb5-255760994892.md) · *ft-view*
 - [French constitutional court rejects parts of Macron’s immigration law](1240bc9d-1e6f-4432-ae91-f8752d95be05.md) · *ft*
+- [Blackstone’s soothsayers must confront questions of its own maturity](268053d4-7932-4d03-ad0f-03f00676c9c8.md) · *markets* (lex)
 - [Big Tech’s AI partnerships draw inquiry from FTC](6046292f-1c6d-499b-8ed5-7e7c337c5bbd.md) · *technology*
 - [EU digital rules will worsen iPhone user experience, claims Apple App Store boss](a0672ed0-7b3d-4957-ab46-c2003edc923b.md) · *technology*
 - [Israel asks embassies if they are equipped for ‘security escalation’](88f76de9-4f56-4362-83fc-4d514588ab46.md) · *ft*
@@ -72,14 +83,20 @@
 - [Is the worst over for Bitcoin?](f95a648e-3116-4652-bfc8-34624cce3a6d.md) · *alphaville*
 - [Michelle Mone hit by court order on £75mn of assets in NCA fraud probe](e7ef0631-cf37-4051-b7ff-7b6e7bcce55a.md) · *ft*
 - [Transcript: Boardroom games](5671f97b-3f12-4da6-9fb8-9c9b3a895fee.md) · *ft*
+- [FirstFT: Jamie Dimon reshuffles top executives at JPMorgan](1ac0de66-31b6-43bb-b13c-09332a9ccc6f.md) · *gillian-tett*
+- [Jeremy Hunt’s UK tax cut hopes dented by new Treasury analysis](f98ddf07-b0f4-47ba-905d-7309c20e3ee0.md) · *ft*
 - [GM’s driverless car unit Cruise probed over dragging incident](78fac08f-5747-428e-845f-138c6d7900e6.md) · *ft*
 - [JPMorgan’s leadership shuffle positions potential Dimon successors](345a19f3-9670-4638-bdbe-fba9ad306538.md) · *ft*
 - [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](01017ed3-d0ee-4963-9678-f06c741fde8e.md) · *ft*
+- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](0f02ca61-ce24-4a0b-a719-f6ec01ec426e.md) · *ft*
 - [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](141df9cc-17fc-420e-a84c-e1dbf7981f8c.md) · *ft*
 - [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](1639605a-aad7-4bd4-9c69-54a8af1033e8.md) · *ft*
 - [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](168ca07f-5c92-4b5f-8785-a72cc1e0f5ca.md) · *ft*
 - [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](2104da93-1fbf-4677-8c51-b012b2bdda90.md) · *ft*
+- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](3804abd9-8ded-40e4-89a1-6658f270a717.md) · *ft*
 - [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](3cac0516-e58c-423d-87a9-9d627120841f.md) · *ft*
+- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](3d53a290-c6a8-4183-97c5-0889806fbd06.md) · *ft*
+- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](4732eaf9-fc0d-41ca-920e-7f62e4a16687.md) · *ft*
 - [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](5dee806a-175e-4553-bfca-d8cb717c3579.md) · *ft*
 - [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](6060dd48-64e1-4d7c-8f83-317257714176.md) · *ft*
 - [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](668edb10-c64a-4263-949c-c9226a66fbee.md) · *ft*
@@ -87,6 +104,7 @@
 - [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](8797e7a2-108d-4afa-b154-a71b6b8acc69.md) · *ft*
 - [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](989308e7-0409-46f7-a6be-16b7664cbc6d.md) · *ft*
 - [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](9a45a7ba-d381-460c-9b20-124cdc359328.md) · *ft*
+- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](9c4faca5-7c1f-4f29-b1d8-d0451688a99b.md) · *ft*
 - [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](a85a0ffd-d4f1-40d1-b359-ca77f303b9cc.md) · *ft*
 - [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](ab7d4cfa-ec9b-4f3f-9bca-01b4325f4190.md) · *ft*
 - [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](ae84682d-28d1-48bd-997b-f7271fa5c488.md) · *ft*

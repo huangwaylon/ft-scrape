@@ -1,6 +1,6 @@
 # 2024-01-12
 
-108 articles · [January 2024](../README.md)
+118 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,627](2b3d162a-7516-41cc-ae27-d9c736bee1e4.md) · *ft*
 - [Letter: When Boeing tied hands of its door panel supplier](344de88d-ec99-4e8a-b12e-531b9b845d5f.md) · *ft*
@@ -12,6 +12,7 @@
 - [Letter: Amer­ic­ans should be more phleg­matic about Trump](7faefb69-ef15-4dd5-b8a3-94c07932a76d.md) · *ft*
 - [Letter: Two bond market stories provide contrarian insights](111d4e6c-cddd-4a96-888d-3ace337d5055.md) · *ft*
 - [Letter: How gov­ern­ment provided cover for the Post Office and Fujitsu](415a8a97-f4e4-4508-a6b1-0abed6285716.md) · *ft*
+- [Hongkongers fall for China’s big box stores](c270dacc-4890-4421-8c36-b6881d049ddf.md) · *ft*
 - [China’s consumer prices fall for third month as economic recovery lags](41290183-d491-4450-9765-1b001e07ba78.md) · *ft*
 - [Turmoil at South Korean builder revives risk fear after Legoland credit crunch](a4e7119c-8b03-45e0-8f9b-cfb19059e8ff.md) · *ft*
 - [Transcript: The world’s biggest mining project finally gets off the ground](5c84f9e4-2e7e-49ac-958b-171aec58a62a.md) · *ft*
@@ -25,9 +26,12 @@
 - [An intrepid explorer finds the exotic in a nondescript corner of England](0e9b2d08-c0a7-4c0d-8033-2385799ad3e7.md) · *ft*
 - [Chamber Choir Ireland and Esposito Quartet: Folks’ Music review — sparing and serene](f1ced48a-7370-4889-be8e-c37d58739bb6.md) · *ft*
 - [Say it with clay](b220302e-3b32-4c35-9341-fee36b3c29b5.md) · *ft*
+- [The never-ending Manchester United deal saga](bfc71d9c-9f09-4b65-ae75-48bb7967f6e8.md) · *ft*
 - [Aron And The Jeri Jeri Band: Dama Bëgga Ñibi review — electronica meets Senegalese percussion](56ef3fc5-8f07-4e13-ae34-402604e2d534.md) · *ft*
+- [Here’s how to stimulate UK growth: give away power](b8aa5229-a333-43e4-86b5-19f289fdf89c.md) · *ft*
 - [Stephanie Pope faces turbulent start as Boeing’s new co-pilot](21a04371-7f40-4afe-ad5f-3e3af633ae8d.md) · *ft*
 - [Could inflation turn from a problem to a solution?](03b58833-48b6-452e-9fd3-5a3209ba2f2b.md) · *markets* (equities)
+- [The planet’s got 99 problems, but exponential growth isn’t one](ba6c010e-b8b4-4225-a024-03cc886eaa4d.md) · *ft*
 - [UK universities risk falling into deficit as foreign student numbers fall](71b4c6e0-aad9-4e07-9859-152ca7f2dae2.md) · *ft*
 - [Bonus season: Are you headed for a payout or a doughnut?](6f199392-b68b-4a8f-a54e-61c21f5793d8.md) · *ft*
 - [Make investing simpler and easier in 2024](3604ff34-a189-4866-8499-a0b9ec100a21.md) · *markets*
@@ -47,14 +51,17 @@
 - [Kazakh carrier Air Astana plans London listing](e549d659-eecb-45f7-9554-2a1d120d4ce8.md) · *markets*
 - [Burberry issues profit warning on luxury slowdown](cff43769-0c01-4871-9b3b-5ed3e22feaa7.md) · *ft*
 - [Global minimum tax will put the squeeze on investors’ returns](53d7140a-88e4-4c70-8a55-1649d3d629c3.md) · *lex*
+- [Caviar for pudding?](c3e5298b-dbf8-4158-a982-c9f0c287762d.md) · *ft*
 - [Six standout smart bikes](048b4a77-81ab-4a06-b6da-88937ee384fe.md) · *technology*
 - [Geopolitical shocks test Tories and throw uncertainty on their fortunes](535c1bfc-21b4-4c01-a7ba-fd27b97fe990.md) · *ft*
 - [Oil tops $80 a barrel after Houthi threat diverts tankers from Red Sea](97f31f14-0697-4fa9-bff0-64c23799651f.md) · *markets*
 - [Kali Uchis switches to Spanish in Orquídeas — album review](0491c4e2-f114-4db1-9518-eb8624429181.md) · *ft*
 - [Talk to your kids about their spot bitcoin ETF use](cd2dbf1e-4e0e-418a-9f18-ac237d8fefc5.md) · *alphaville* (markets)
 - [Whooping cough: my suitably Dickensian Christmas present](a25bbf59-aa24-4313-a731-ef53976d1933.md) · *ft*
+- [BlackRock to buy Global Infrastructure Partners for $12.5bn](a0901489-6caa-42b8-ac55-1a09e64ef927.md) · *markets*
 - [Shippers turn to air freight to alleviate Red Sea crisis](e08309e7-fadb-4c7f-affb-b87a4fed72e4.md) · *ft*
 - [Vienna’s co-housing model offers a key to keeping families in the city](79726eaf-e4dd-4432-8254-a69fdc6af6e2.md) · *ft*
+- [House museums #50: Oscar Wilde](a5f472ae-bff0-46df-9403-84b2d5792785.md) · *ft*
 - [Time to take stock of a garden’s ‘big picture’](5e3cd041-dd36-420e-b0c3-e911acbe5f39.md) · *ft*
 - [True Detective: Night Country TV review — unnerving anthology series returns to form](638aeb6b-2271-4218-a0ea-e99b78d42dd1.md) · *ft*
 - [A ‘catastrophic’ decline in support for shareholder activism](a54eef2c-337b-4758-a279-c737c89ffed9.md) · *markets*
@@ -90,13 +97,16 @@
 - [Poland puts forward justice reform needed to unfreeze EU funds](a13c8db3-c5c7-4f3a-8b1a-0246394aa579.md) · *ft*
 - [Transcript: The Post Office scandal — who foots the bill?](2cdd2a9d-b4fe-4b26-8e32-b8bb33a9193a.md) · *ft*
 - [Why it pays to be picky about mortgage brokers](8d6fe926-5127-4626-ae5f-5aeaf89331dd.md) · *ft*
+- [Boeing is not responding to its 737 Max change of course](abd523b0-2e4a-4fd1-aadf-a0af59db296e.md) · *ft*
 - [Investors’ Chronicle: Shoe Zone, Games Workshop, Taylor Wimpey](a930aaed-b8cf-4cf5-a0bb-465e32de0338.md) · *ft*
+- [Red Sea crisis raises fears for global trade](bea402db-da76-4fa0-ace5-e056c2fedaa9.md) · *ft*
 - [RedBird IMI boss flies in for talks with regulator over Telegraph deal](270f8751-cdc3-4ba1-bc62-3aa26e28bb88.md) · *ft*
 - [How Ecuador became mired in a ‘state of war’ with drug gangs](be768a0f-4509-4966-b436-35a7975e2a2c.md) · *ft*
 - [The appeal of cash is being tested](13857ff3-6416-456e-b02c-de08f9ad4d15.md) · *markets*
 - [Italy’s Meloni faces friendly fire from Salvini ahead of EU elections](19c91874-2cff-494a-9582-2b415e6d88c6.md) · *ft*
 - [Letter: Philanthropy or giving — the wealth of difference](4cfe9bc5-9026-4d9e-a858-d9d62d09f512.md) · *ft*
 - [Letter: Imagine Anatole France’s take on effective altruism](912910c9-a159-465e-a570-c0849ca7322a.md) · *ft*
+- [Letter: Pettifogging book titles](e7d0c465-c5cc-443e-aa5e-5336c4d407cb.md) · *ft*
 - [Letter: Better coke than the Mafia was his tragic pop epitaph](87f7604c-8280-4647-aae2-fcc0f6dd007c.md) · *ft*
 - [Letter: Charities should get their own house in order first](6f139241-9682-4eae-9c0b-d896c04a8ff6.md) · *ft*
 - [Letter: Dictatorship to democracy — Taiwan shows the way](9b9dfccf-90c0-4764-80f6-8494ff8af81b.md) · *ft*

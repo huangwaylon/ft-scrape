@@ -1,14 +1,17 @@
 # 2024-01-04
 
-99 articles · [January 2024](../README.md)
+110 articles · [January 2024](../README.md)
 
 - [Letter: A case of penny wise?](fff8cbad-a39a-4237-849c-6ef7f687a752.md) · *ft*
 - [Letter: Why Houthi piracy in the Red Sea is so disorienting](a50e5124-a45a-4ac6-96c0-f92899093786.md) · *ft*
 - [Letter: Home almost had the last laugh in the 1964 election](8a8da037-dbe5-4879-a25e-8d7aec19a2d5.md) · *ft*
 - [FT Crossword: Number 17,620](f16f3ca1-b4e0-4bc5-bc12-0846a4c76523.md) · *ft*
 - [Letter: China will never match the US for one simple reason](0d170349-9996-4ca1-95a0-cbbb0e43d197.md) · *ft*
+- [Letter: How the UN sustainable development goals work](39812c1f-3791-4b29-8724-853a89b832df.md) · *ft*
+- [Letter: It was all Greek to your columnist — apparently](297e8dae-68e4-49c5-97bf-6f33c177a527.md) · *ft*
 - [Letter: Zweig’s ‘The World of Yesterday’ is so today!](3894310e-1000-48ac-a035-1b10fe7bfd1f.md) · *ft*
 - [Letter: Cyprus model: Ukraine is partitioned, but in the EU](f27c4b99-2033-4f4e-8fdb-4e9b1a7f25eb.md) · *ft*
+- [Letter: Central bank failures go way beyond forecasting errors](37bc0a3a-3d7e-43b8-a176-c0f34ea87f82.md) · *ft*
 - [Chinese carmaker Chery eyes UK factory this decade](f136bd23-1aa7-4e14-a7cb-3c5ff1375b40.md) · *ft*
 - [China steps up aid for regional banks as economic risks mount](808a5593-5262-4006-bba8-820e148b69cd.md) · *ft*
 - [Unsealed documents shed light on Jeffrey Epstein’s lurid world](0640e1a1-c9d3-45b0-b38f-09ab944a1d52.md) · *ft*
@@ -31,6 +34,8 @@
 - [Boost from Red Sea disruption will only carry shipping lines so far](49a6046b-824f-4ab9-b410-54428942686e.md) · *lex*
 - [Japan’s development bank makes first UK life sciences investment](d9943221-c357-4f08-a698-fdc3a04240ec.md) · *ft*
 - [Back to business — an Amy Hwang cartoon](7c1fc183-9c09-41a0-87d4-ccd17bd747a5.md) · *ft*
+- [Wang Chuanfu, the driving force behind BYD’s rise](22527628-733e-4188-9678-ab3210fdb1ba.md) · *ft*
+- [The west would harm itself with rash seizures of frozen Russian assets](2c917ef5-60bd-4825-89e4-8b88dc9080a8.md) · *ft*
 - [Postcard from Ascension Island: breaking down at the world’s most remote airport](5a315ffa-9b0f-41f1-94d5-f7e78c9ac95f.md) · *ft*
 - [Cristiano Amon: generative AI is ‘evolving very, very fast’ into mobile devices](dbc0984b-4801-4aeb-bcab-480704c34161.md) · *technology*
 - [Ruchir Sharma: top 10 trends for 2024](9edcf793-aaf7-42e2-97d0-dd58e9fab8ea.md) · *markets* (equities, technology)
@@ -71,6 +76,7 @@
 - [Bargain-basement Chinese stocks still aren’t cheap enough](c41dd4c1-c3a9-468b-8684-105d75d03134.md) · *markets* (equities, lex)
 - [German emissions fall by a fifth amid stagnant industrial output](c9aa5a8e-cd6d-4583-b0af-131c8c448913.md) · *ft*
 - [Mobileye shares plunge on profit warning](0dca91eb-7a78-49eb-ae63-3b427e5104fa.md) · *technology*
+- [How to design a UK wealth fund is baffling both Labour and the Tories](1437a2df-d41e-4a99-aa2a-9619961bfb10.md) · *markets*
 - [Hot property: homes designed by notable architects](40cc1246-10fa-4797-a144-a40486606ff9.md) · *ft*
 - [US air strike kills commander of Iran-backed militia in Baghdad](6c70205d-e2b0-4f1a-bb19-835f7aa2b268.md) · *ft*
 - [Offshore wind should recover from its annus horribilis](5f17fc3f-d380-4479-8e9c-33546e3f85c5.md) · *markets* (lex)
@@ -87,13 +93,18 @@
 - [My instinctive dislike of the new Olympic sports](8ca3dc27-9dec-423e-8d8a-59fc1a45ce8e.md) · *ft*
 - [The greatest footballers are masters of space](1204ff88-c44a-4a0f-956b-e8418abbb8fa.md) · *ft*
 - [The Body, a photography special](254919d1-6c49-4bfd-aae4-c7aa6856f3ab.md) · *ft*
+- [Spending on affordable housing in England to be slashed in 2024](11e09c45-dec4-485e-9576-221859509e30.md) · *ft*
+- [The Magnificent Seven is not the only concentration America should worry about](35ea40d1-3c83-4e9b-b202-f648a5192866.md) · *markets* (equities, gillian-tett)
 - [You Dreamed of Empires — a colonial encounter reimagined](96764e1f-b89c-43c1-a0a0-d9f6b58685f9.md) · *ft*
+- [Might we, in fact, gotta hand it to Cathie Wood?](1a11457e-1f67-4c73-b1f5-278876cf3b37.md) · *alphaville*
 - [Tui board recommends delisting from London Stock Exchange](22956709-98d8-464f-835b-0fd3695157bb.md) · *markets* (equities)
 - [China’s striking advances in green technology](d90f4b4e-0ca7-49d2-8437-7d567f6edabf.md) · *ft-view*
 - [Houthi rebels defy US warning with new Red Sea explosion](433a1327-1ad1-466e-a8ba-451a2e3f5bc1.md) · *ft*
 - [Isis claims responsibility for deadly blasts in Iran](8aaabbc9-7b54-4070-8acc-ba9d75dcfcf1.md) · *ft*
+- [Mobileye stumble suggests auto supply chain reckoning will be costly](4036cf53-f2f5-4849-bccf-1f983ee664fe.md) · *lex* (technology)
 - [Citadel and Millennium outpace smaller hedge fund rivals](b1461e18-f96a-4ba7-9123-1b3580a6407c.md) · *markets*
 - [JD Sports wrongfooted as trainer market weakens](31314602-e2c6-408b-9696-0b2b79d40951.md) · *ft*
+- [A freightful time for container ships](0dda1cb4-0400-447e-a260-97d90cbfa41d.md) · *alphaville*
 - [Citigroup plans launch of China-based investment bank](994e592c-adcc-4c6b-b45a-18056cb548c0.md) · *ft*
 - [Cool markets, hot takes](160bb48b-b939-467c-8c46-50207246ca8c.md) · *ft*
 - [Boss of top gold producer dismissed over $5.9mn ‘irregular payment’](ede4ad77-4118-4055-954c-649be23313a7.md) · *markets*

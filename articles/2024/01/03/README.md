@@ -1,6 +1,6 @@
 # 2024-01-03
 
-134 articles · [January 2024](../README.md)
+138 articles · [January 2024](../README.md)
 
 - [Letter: Community policing of social media won’t work](43847a18-c82f-4fb1-84cc-ff03d8393ab0.md) · *ft*
 - [Letter: For millennials, sustainable investing is the sweet spot](6a293912-8dbd-41e6-8b39-5fe553db90e4.md) · *ft*
@@ -15,6 +15,7 @@
 - [Airbus confirms offer worth up to €1.8bn for Atos cyber security unit](b133de48-ccd7-4a06-adcd-2fbda05c2fc4.md) · *technology*
 - [China’s sluggish approval of data exports leaves companies struggling](d38b46be-7184-468f-b0ea-1f143fcf1164.md) · *technology*
 - [Welsh economy minister defends Labour plans to shake up council tax](e225e167-f396-470f-9839-def00a1546db.md) · *ft*
+- [Two-thirds of £4.2bn UK housebuilding fund unspent despite homes crisis](19774a27-8964-4a5f-a705-05c91cb70e4c.md) · *ft*
 - [Rightwing Reform UK seeks to wreck Tory election hopes](b37fdbc8-8f63-4739-b57f-4f5909c72139.md) · *ft*
 - [Britain turns to floating turbines to tap into ‘remarkable’ wind speeds](6097e183-d3b4-45dd-8de8-9a91556cd3b1.md) · *ft*
 - [Labour quadruples use of consultants in run-up to UK election](b7b48c83-3f53-4efc-9df5-6495cdb372af.md) · *ft*
@@ -22,7 +23,9 @@
 - [BlackRock and Vanguard duke it out over ETF market](855aa30b-93c5-4dd8-81f8-fa406b4cdbee.md) · *markets*
 - [Buckle up — the inflation battle is entering a new phase](ed27477e-ba20-4bd4-a88e-0c8986f9cfcf.md) · *ft*
 - [EU regulators to probe links between banks and non-banks](c7239712-fc92-48ec-8438-dafd108bbb44.md) · *markets*
+- [SoftBank’s Gen Z social media bust: was IRL the next Facebook or a fraud?](fd80266f-ec78-4ab0-9876-324402ac335f.md) · *technology*
 - [The Russian murderers sent home as free men after fighting in Ukraine](9fdb5668-7e55-4b09-a6ca-6ba77999530b.md) · *ft*
+- [Israel pledges to protect tech start-ups from effects of Hamas war](f0c0d781-c170-4ff4-a058-9ac2e91d04ea.md) · *technology*
 - [London should aim to be ‘Bermuda-on-Thames’](8a98d474-6a38-487b-898f-053d48c6fa65.md) · *markets*
 - [My weekend as a monk: a Scottish spiritual retreat](a8d5e35a-8916-4513-962a-ec9b5c27c400.md) · *ft*
 - [Six of the best sandwich shops in the City of London](4841c6c9-8f5b-4fd1-a537-7f8385832f84.md) · *ft*
@@ -103,6 +106,7 @@
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](24b6f046-1a27-492d-9a8e-b10b0ec7971b.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](2aa5fb10-ca32-46e9-87aa-b10f02862261.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3129d97b-0f22-4a99-9e31-8ad3ada69596.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](338e1a72-ef6d-48fe-8b4a-62e67cca8a61.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](35829397-b808-4aff-bd2a-f61fde4b5323.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3e553396-3720-4d7c-9aa9-61b6c669eedd.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3f384501-ac92-437c-a511-dffbab4a6e8c.md) · *ft*

@@ -1,22 +1,94 @@
 # 2024-02-09
 
-18 articles · [February 2024](../README.md)
+90 articles · [February 2024](../README.md)
 
+- [Letter: Just look at Labour’s housebuilding in London](cfe3a18c-fc4c-4be8-b6f4-7399829dd2b0.md) · *ft*
+- [Letter: Something to listen to while cooking breakfast?](9ff20a08-435d-486b-b52f-6c357930841d.md) · *ft*
+- [Correction: Derivatives trades](beeb5cd0-4ab6-43fb-943b-7e6ef94582fa.md) · *ft*
 - [FT Crossword: Number 17,651](e630f8c0-268a-41d4-9e73-d6f21d0c3d69.md) · *ft*
+- [Legal aid cuts risk shifting costs to other public services, says UK watchdog](31bebd57-51bd-4097-a749-e9862fda3bf6.md) · *ft*
+- [Letter: Pakistan’s double-dealing in the Afghan war lives on](4a6ae569-2fab-4ebd-85f5-62c9988f46e1.md) · *ft*
+- [Letter: West Africa should protect its fisheries from foreign fleets](5ffdf85b-a25d-4ff2-b55e-1af0184c50fc.md) · *ft*
+- [Climate scientist wins $1mn in defamation case against rightwing bloggers](37fc9007-45b7-492d-ab02-50aea3de9dbf.md) · *ft*
+- [Ministers cut performance targets for biggest UK rail franchise](16011adf-94a6-415b-8d3a-78f4cbbddc58.md) · *ft*
+- [Philip Hammond had contacts with Treasury about crypto firm he later chaired](cfe191c8-fc88-4455-aa1c-27e14e749c11.md) · *ft*
+- [‘My memory is fine’: Joe Biden rages as age question resurfaces](5b8f70aa-55b1-421b-8436-96c5492c2637.md) · *ft*
 - [Japan’s Nikkei hits 34-year high on weak yen](24f8b5d8-7015-4547-8e6e-7d3ca54fc5d6.md) · *equities*
+- [Imran Khan loyalists win shock victory in Pakistan election](35a6dd5b-2924-40ad-a650-004ec6379e00.md) · *ft*
+- [Why PayPal needs to fix its Gen Z problem](6525467a-9cf7-4258-ae0c-499420f4a280.md) · *markets* (lex, technology)
+- [What the birth of the spreadsheet can teach us about generative AI](c5f7909f-0bac-40fa-b5a8-ff34c38b89a9.md) · *technology*
+- [Is recent emerging market success down to effort or luck?](3c321f16-91e2-4d86-90b2-22b16352428d.md) · *markets*
+- [Ukraine faces ‘gap in the hose’ as western ammunition dries up](6594e548-8b2e-4c95-a589-7d9e358062d2.md) · *ft*
+- [HKMA head rejects calls to prop up sinking Hong Kong stock market](571b5486-3bf5-4b8b-a5ae-5b3602cdf43b.md) · *markets*
+- [Greece set to defy Orthodox tradition and legalise gay marriage](6fddfacf-5eca-4a5c-95fb-b49f08d3ceb2.md) · *ft*
 - [The Fed put is back — and in a stronger, more flexible form](fa1d25a5-e796-4910-87b2-d736e8ece592.md) · *ft*
+- [The Norwegian sovereign wealth fund’s $92mn Excel error](db864323-5b68-402b-8aa5-5c53a309acf1.md) · *alphaville*
+- [Why are young people deserting conservatism in Britain but nowhere else?](165f9aee-1180-4be8-903b-b166dc4e4fa1.md) · *ft*
+- [‘Bed and Isa’ requests soar as CGT and dividend allowance cuts loom](6637934a-e3f7-423e-971c-ad9fb31c6f25.md) · *ft*
+- [Customer boycotts leave bitter taste for Starbucks and McDonald’s](d3995b6e-3b63-4f7b-958e-17f990975b20.md) · *ft*
+- [Smoke and Ashes review — Amitav Ghosh on the opium trade](294f8796-d121-4da8-b553-68410a8a2c12.md) · *ft*
+- [The puzzling afterlife of Britain’s last executioner](754d511d-2c08-437d-b3a9-c09e2c69533d.md) · *ft*
+- [Transcript: Chill out. Netflix is winning the streaming wars](7b82e83e-fd7f-4d67-9dcf-032f079bb8a6.md) · *ft*
+- [S&P exceptionalism versus ‘expensiveism’](fa37057a-f835-4af2-ae42-cca1c554c250.md) · *markets* (equities)
+- [OpenAI on track to hit $2bn revenue milestone as growth rockets](81ac0e78-5b9b-43c2-b135-d11c47480119.md) · *technology*
+- [Soho House: short sellers are knocking](06bdfe27-a543-401a-a52a-53c3a6e2db60.md) · *ft*
+- [What’s on in Milan: FT Globetrotter’s month-by-month guide to 2024](e147c74f-7ffd-44f6-b164-b9b92b2c4d84.md) · *ft*
+- [Culture Chat: What makes the Super Bowl so super?](d713cf22-3ace-46ab-82ab-eefe8e2cf14f.md) · *ft*
+- [Transcript: Culture Chat — What makes the Super Bowl so super?](2586764b-c55d-4ce9-a04b-014d880add94.md) · *ft*
+- [Dani Rodrik: doing industrial policy right](34872d9a-3587-4b27-a01d-2905f8e23408.md) · *unhedged* (markets)
+- [Barclays to buy most of Tesco’s banking business for £600mn](65c35b44-6386-4cdd-a066-ed27b24b4187.md) · *ft*
 - [FTAV’s further reading](56e38e88-83a4-41f6-9807-9bb6511ef63b.md) · *alphaville*
 - [How the Mary Jane went major](499c074f-18a5-48e9-9d99-72c652ecf89c.md) · *ft*
+- [When the gym is your catwalk](89b507fd-0dac-4ee8-8b9a-f63209d35ed4.md) · *ft*
 - [Tatler Asia says it will partially refund Hong Kong tickets after Lionel Messi backlash](02c035dc-4f8a-4e78-a86e-7811835a9dab.md) · *ft*
+- [21 spring buys that do the rounds](e0129715-5909-41ac-bf91-ab4b9d2bd1cd.md) · *ft*
+- [The joy of germination](43b2564e-1cbf-420e-b347-be9dedbd7488.md) · *ft*
+- [For furniture designers in LA, ‘Life is too short for a beige sofa’](e463ddde-5543-4489-a15f-5a4e250ee846.md) · *ft*
+- [SEC tussles with shadow trades in the US Treasury market](d2f00d80-cd44-4096-9394-22e6045eb6b0.md) · *markets* (lex)
+- [Have you taken out a long-term fixed rate mortgage?](49a52831-871e-44f4-b77c-5b7b0171a102.md) · *ft*
+- [Benjamin Netanyahu dismisses US and UN pleas for Israel not to attack Rafah](83ec1189-567c-4eed-bfc8-9c1a7095a9bc.md) · *ft*
+- [The Space Shuttle That Fell to Earth review — BBC documentary examines Nasa’s shortcomings](ef54695f-e38f-4635-8155-c1ec58eeff68.md) · *ft*
+- [FT Weekend Quiz: Jeff Koons statue, Tony Blair and ‘Desert Island Discs’](54d49816-a6dd-4320-8c74-4e0dd8bdcc63.md) · *ft*
+- [FT Weekend Magazine Crossword Number 677](15bace52-9467-4c32-8b48-05370a7ebf10.md) · *ft*
+- [Ivory Coast’s football ‘Zombies’ eye improbable Afcon victory](3939399b-ca6a-41f4-8253-ccf0a28b288e.md) · *ft*
 - [Handbags carry Hermès to strong growth to defy luxury slump](e845c2e0-9e24-4028-811c-92eae226b7c0.md) · *ft*
+- [Canary Wharf’s George Iacobescu: ‘We didn’t build buildings. We built a city’](5381cdf8-b0ca-44ac-8194-c413820ecb89.md) · *ft*
+- [Binance delisting sparks privacy concerns](971ac694-f250-412c-9fe0-f956378a751a.md) · *markets* (technology)
 - [Russia could attack a Nato country within 3 to 5 years, Denmark warns](b3101099-9516-4b0b-92c6-179997d7e4cf.md) · *ft*
+- [FTAV’s Friday chart quiz](4fad284d-d39e-479d-9f32-10c136f23d89.md) · *alphaville*
+- [Will Labour’s green U-turn weaken Starmer?](ceae5785-2897-4fd5-b5ae-1b70027bc173.md) · *ft*
+- [The risks of US-China decoupling](6072fef7-f32d-491a-84b8-c1c25c1f828a.md) · *technology*
+- [Why we need Cern’s €16bn atom smasher](4b3d1a11-3fb7-4516-9dbf-f6ed2bf79abf.md) · *ft-view*
+- [FCA clamps down on providers of add-on car insurance in UK](3b9ad258-b288-4fdc-a433-39f1a5f3191a.md) · *markets*
 - [Could change of control covenants put a drag on M&A?](cf8966ac-a3b8-4282-8046-a74b6bb03376.md) · *alphaville*
 - [MPs call for strengthening of UK takeover screening powers](ad955fc0-b8a3-461d-9df4-31f727edee41.md) · *ft*
+- [Carlyle to sell UK video games maker Jagex for £910mn](f1daa558-c8fe-4ef8-a3d8-6f4202e721c2.md) · *markets* (technology)
 - [Joe Biden’s allies defend president as Democrats reel from DoJ report](a6bbb8af-97c6-4449-8491-6414119723c2.md) · *ft*
+- [BASF to sell holdings in two Xinjiang chemical plants](42d2a2c0-8429-4e0e-b7e1-ace54177a1f1.md) · *ft*
 - [Owners consider taking Soho House private after short seller report](7863ed09-8d3a-495a-a940-63feda422edd.md) · *ft*
 - [Cocoa prices soar to record high as El Niño batters West African growers](c163633a-cd9e-4962-8b7f-3d6c44463405.md) · *markets*
 - [How Citizens of Humanity cottoned on to green jeans](8aad3fa1-4829-4cf8-99c2-3b7aa3a3287e.md) · *ft*
+- [Abrdn looks to scale back Bloomberg terminal access in cost-cutting drive](630034a2-1d24-4aec-b89b-c7bb49edf329.md) · *ft*
+- [How to choose a colour scheme for your garden](4c919b1a-51ea-448d-ab27-b7a4aa6f6a52.md) · *ft*
+- [Rare stumble has investors wondering if L’Oréal still worth it](4c6cef11-8538-4bc4-98f9-cc59b381fab3.md) · *lex*
+- [Democrats need to face the unavoidable truth about Biden](fc9f8b4c-52de-4834-83b9-7efb146ec7be.md) · *ft*
 - [Transcript: Will Labour’s green U-turn weaken Starmer?](f156f951-cad6-4b48-ad83-c734140766cd.md) · *ft*
+- [Belfast-based band mounts legal challenge after UK government blocks grant](75129c99-10e9-4480-acd7-124d8e925910.md) · *ft*
+- [Pepsi revenue slows after US consumers flinch at higher prices](f9e45b5b-e25a-48da-84f6-a11479a8ae20.md) · *ft*
+- [The forces pushing back against the green transition](de8fcdc9-929a-4bc3-ac23-b14d193ce0f4.md) · *ft*
+- [Could the Democrats replace Joe Biden?](bfd4c9fe-3350-497f-99f9-59462ac055be.md) · *ft*
+- [Rishi Sunak made £1.8mn in capital gains last year, tax summary shows](418a4f75-8e7f-4964-b2fd-82aefe5aca5a.md) · *ft*
+- [The political love-in with business is long overdue](83b5bced-fa8b-4624-ba4a-82aaee7420dd.md) · *ft*
 - [The power of Europe’s rebellious farmers](c642343b-589e-4347-9a7f-ff04b83728ff.md) · *ft*
+- [Rates rethink rekindles property stress worries](e0f66ca3-aac3-4775-b3ad-f0c8a71d08e6.md) · *markets*
+- [Letter: Talk of Russian drink puns, I’ll have a ‘Eugene one gin’](0c71e4cb-a82d-4ba4-a642-6a14e88479dc.md) · *ft*
+- [Letter: Delightful account of two months at the Prado](d51cf03a-901f-455e-bf64-0f17a16da1e5.md) · *ft*
 - [Letter: One man, his dog and an abandoned Range Rover](52191745-18b5-4fca-9711-d5d24a0e6cb7.md) · *ft*
+- [Letter: Memo to JLR boss: the public purse isn’t an ATM](57bd98a4-829a-4c16-b4f5-7f210041d842.md) · *ft*
+- [Letter: Literacy for ancient world is like the internet for us](883a3087-4486-4825-a43d-2eec403ddc4a.md) · *ft*
+- [Letter: A US politician driven by ambition and tribalism](55923556-d557-4071-9d98-d784b639cc84.md) · *ft*
+- [Letter: Rude waiters are signature dish for Chinatown eatery](5a6f42f8-32e8-41b4-97f2-ca8665b28989.md) · *ft*
+- [Cometh the hour . . . cometh Queen Camilla](22e9ed4c-3e36-4986-89cc-786dd90ddaf8.md) · *ft*
+- [The rise of the political casual](da898e13-6814-435d-82d2-228c9ff5852a.md) · *ft*
+- [Ministers reject judiciary plan for alternative to mass exoneration of Post Office victims](b90c66f0-33d4-49c0-9cf6-53736d592bbb.md) · *ft*
 - [Elon Musk shifts Neuralink’s incorporation to Nevada](a312cf73-9e67-4878-a532-b0098b64e8ae.md) · *technology*

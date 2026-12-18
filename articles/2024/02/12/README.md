@@ -1,33 +1,72 @@
 # 2024-02-12
 
-29 articles · [February 2024](../README.md)
+68 articles · [February 2024](../README.md)
 
 - [It pains me to say Hong Kong is over](27a2c28e-d28b-444c-97fd-4616ed32c675.md) · *equities*
 - [Rwanda bill flouts UK’s human rights’ obligations, MPs warn](9baecf78-39a4-4460-a466-413c27a5839f.md) · *ft*
+- [Letter: Malware is bad, but it may be your brain hacked next](5b1d3945-05dc-46b4-aa45-8d6333474acb.md) · *ft*
 - [Qatar releases eight Indians sentenced to death for spying for Israel](18a264f6-2205-47fa-88f3-4f351edfc01e.md) · *ft*
+- [Letter: Governments ignore costs of transition at their peril](9d6114ec-c7b6-4e66-947d-861d8b37d423.md) · *ft*
 - [RSM and Quantuma staff alleged to have received UK insolvency agency tip-offs](7bbe63e6-8a12-4652-aee7-26f8fe71d948.md) · *ft*
+- [A chatbot that imitates the dead. Is it a good idea?](fc099a19-edde-44b7-97d7-e58ca43131f2.md) · *technology*
+- [The Gatekeepers podcast review — BBC series puts social media under scrutiny](910b1e5d-7ee8-41ed-80e3-19bdcbf8b21b.md) · *technology*
+- [Do independent advisers help or hinder IPOs?](37ece691-7a89-4694-8939-127cc1631436.md) · *alphaville* (markets)
+- [10 brilliant exhibitions, books and tables to beat the February blues](be158726-6e5a-46cd-bd33-3d42244d5ea4.md) · *ft*
+- [Novo to use Ozempic and Wegovy windfall to invest $7bn a year by 2030](efd96612-3762-4110-a35b-c3ddfc698813.md) · *ft*
+- [US senator vows to fight on against Saudi influence over golf](f5d754e3-e8f2-428a-8cb1-b4b62a0ce17d.md) · *ft*
 - [Total boss warns governments risk mis-selling energy transition](5a76f345-5e28-4f72-9246-6569c4ffe3d9.md) · *markets*
+- [Private equity chiefs enjoy $40bn gain in share value as assets surge](df1d02be-bdff-4f63-a8a4-57680c429fd5.md) · *markets*
 - [Brazilian football: the next frontier in global sport?](eea1962a-ae17-4d92-9fe8-d5407c17f2a6.md) · *ft*
+- [Economics class: America should not allow its trade programme with Africa to die](c966b7d1-d919-4beb-838c-67b790e5a5ad.md) · *ft*
 - [Why Trump’s Nato rhetoric is already making Europe less safe](6f4c48df-5023-496a-9595-62bb04284998.md) · *ft*
+- [FTAV’s further reading](8c3b0878-8f3e-4e2f-bf2b-0c85a427ed32.md) · *alphaville*
+- [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](01260255-92f0-4039-abb9-b2a7c8af7ec7.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](22ccac3a-797d-4886-ba68-83e057e88635.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](31a1e391-ceb8-4137-882a-2121110bb542.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](727aedad-29a5-4b23-bc56-87b674ec2af1.md) · *ft*
 - [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](750f8c7b-17ad-400b-8fcb-91094bae0e52.md) · *ft*
+- [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](d7d0cd5a-9454-434a-b412-03df7834aa28.md) · *ft*
+- [News updates from February 12: Israel rescues 2 hostages, Diamondback Energy to buy Endeavor](def6800c-c8ee-4315-baf3-c4608e5896e7.md) · *ft*
 - [Making plans with one eye on Nigel Farage](d3197bd0-bcb9-4c17-b84c-9810e6f33314.md) · *ft*
+- [FT Europe Innovative Lawyers 2024 open for submissions](343be4ab-ce3f-4bb4-9d6c-f3f4b0cd65e5.md) · *ft*
+- [Glencore to sell stake in lossmaking New Caledonia nickel operations](1fced996-0d15-413c-b28b-baafc6be9a07.md) · *markets*
+- [US biotech fundraising boom ends 2-year deal drought](5c45f23b-9b43-4a95-8dcc-44587317b0dd.md) · *markets* (equities)
+- [‘Hedge fund nirvana’](f4738f1f-ba61-438f-88b3-95af4900606e.md) · *alphaville* (markets, equities)
 - [The west has not gone far enough in sanctioning Russia](a51632b3-6a5e-420f-8044-866b11daca15.md) · *ft*
+- [US allies condemn Donald Trump’s ‘dangerous’ remarks on Russia](5e859788-7d75-4194-a848-6afb75ae29e8.md) · *ft*
 - [Left brain, right brain](93bc5f0d-8c5a-4163-b2b2-eec172d024d9.md) · *ft*
+- [Investors pay higher hedge fund fees for first time in a decade](0e82ad86-5967-4034-ad9b-a00c4db8708f.md) · *markets*
 - [São Paulo Dance Company at Sadler’s Wells — athletic solos and tight-knit ensembles](21f8fedb-831f-479c-8c5b-56171b3ff12d.md) · *ft*
 - [Fixing apprenticeships would be a vote-winner](4e2025a1-0a72-4bdc-b56a-13c89faf08da.md) · *ft*
 - [Blood protein test offers ‘reliable’ Alzheimer’s warning 15 years early](8b2ca925-96ae-46b0-9767-2bc1d3841f07.md) · *ft*
 - [Tod’s owner bid hardly looks luxurious for minority investors](27058f81-e194-44f4-853e-22c4e4670cf2.md) · *lex*
+- [Eurozone lenders must prepare for ‘unexpected’ risks, says top supervisor](5e411032-ba82-4bbb-ac95-6ab42c2e5e1c.md) · *ft*
 - [For sale: a treasure trove of rare British textiles](63ad440c-5781-4c9d-a5c5-08aa2ed3fd30.md) · *ft*
 - [French music label Believe’s buyout will leave some fans unhappy](ffe3cc85-be93-4329-a059-f303e20b3a09.md) · *lex*
 - [Europe can no longer count on America’s security umbrella](171e136f-a5f2-47d8-8f3c-0eae3a8dbd74.md) · *ft-view*
+- [EU prepares sanctions on Chinese and Indian companies over Russia links](183af737-ef65-4cea-9b27-06c384a5accd.md) · *ft*
 - [Ships avoid Suez Canal as fear of Houthi attacks lingers](b21c92dc-aa71-48ca-a0e3-23387736c7b5.md) · *ft*
+- [CIA and Mossad chiefs to hold talks on Hamas hostage deal](73435c80-93e1-4e60-90b8-348e56058a31.md) · *ft*
 - [Diamondback/Endeavor deal puts pressure on US shale consolidators](48298d91-6360-4f19-907c-ac59ae66b8d4.md) · *lex*
 - [Labour drops support for by-election candidate after Israel-Hamas claims](73e64287-e84e-4933-ae88-12fcdcc5be35.md) · *ft*
+- [FirstFT: Senate poised to approve Ukraine aid bill amid Trump’s foreign policy disruption](59a57a03-e0b7-420b-a478-4743ae5ea74a.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](317dcba1-2261-4e5c-b8f2-dfae368bf7a0.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](3204f538-1dfb-48bc-94c0-adfa407855b6.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](34a8fd1f-e705-4a06-9d20-3ab90781925e.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](44f3768a-cd4b-44e2-893c-3939027318fb.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](516a36c5-3e29-4d88-94a7-c5a09c56e24c.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](590ad038-a0ae-47f0-aa57-637d023a4e07.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](62023325-cf76-4c46-a8fa-cc6ec2447c82.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](6727229a-f2e1-4ee7-9900-d7f0d3516fee.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](6e0a5f30-d98f-44a5-bbdf-0e977af7ca86.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](76826d2b-87b5-48b9-b5be-6d689f3904b2.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](817ca10d-7692-42f1-8815-121d6b236ee5.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](9dcd88b4-95bf-4d9e-98a9-92ac27a5f5ac.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](9f6b832c-78fd-4d67-8a4f-33a853d2bba4.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](a56b0093-3956-4dd4-9b6f-2f6104e42f37.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](a97b4c9f-9cfd-4c51-884d-8cb0110c0e83.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](b4eaa4e5-578a-4f65-8896-47368a5e091d.md) · *ft*
 - [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](c0dce096-a622-4ffb-991c-f37b653b43c2.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](c8a1be0e-a66f-4377-abde-19558afa321a.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](ca188785-fe32-4a16-b1af-ce30ecc8ee6a.md) · *ft*
+- [News updates from February 13: US inflation slows to 3.1%, Gazans flee Rafah ahead of expected invasion](efb6cadd-3d3f-4d85-9410-9a3c06efc013.md) · *ft*

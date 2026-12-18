@@ -1,12 +1,13 @@
 # 2024-01-17
 
-114 articles · [January 2024](../README.md)
+119 articles · [January 2024](../README.md)
 
 - [Letter: A thought-provoking stat on our survival prospects](662eb3b1-7382-4766-a359-0ab4de84825a.md) · *ft*
 - [Letter: Rural politicians place too much value on Nimby vote](7c6bfe4d-7490-4a4e-a676-192db04e3b43.md) · *ft*
 - [Letter: Evid­ence that Covid affects life expect­ancy is unclear](bf812d17-86dd-445f-a4c1-00ea59687dd8.md) · *ft*
 - [London and other UK cities unprepared for effects of climate change](093e77d5-8301-4109-8739-00f822ab15e9.md) · *ft*
 - [UK warns of growing risk to global supply chains](3fa84e23-a63f-426b-9bb2-a7fd25bb8aef.md) · *ft*
+- [China’s population decline accelerates as economy reaches low growth target](d9cf3643-566e-461f-a865-f9e215459cc7.md) · *ft*
 - [Youth development initiative inspires new generation of Nigerians](5b0b9fa8-e99b-48dd-8ad9-4d35078f3387.md) · *ft*
 - [High-spending tourists turn to European neighbours after UK axes tax-free shopping](d645f184-dbbc-460f-aa66-8784a87c80fb.md) · *ft*
 - [Bubble fears siphon ETF flows away from Magnificent Seven](19cd9d7d-ffb9-47ee-bc5e-1313a643c709.md) · *markets* (equities)
@@ -30,6 +31,7 @@
 - [A new galactic superstructure could undo science’s theory of the universe](128ea9a2-5544-4e3c-b23b-874d5a9190b0.md) · *ft*
 - [PwC drops some US diversity goals to meet changed legal landscape](20d1646d-2039-40de-abe1-f2270830b01f.md) · *ft*
 - [The Hindu temple central to Narendra Modi’s vision for India](de699b3e-1e47-4248-a036-ad744af0f0b1.md) · *ft*
+- [Democracy under threat in the ‘year of elections’](e072949e-858c-4a10-ac00-cc6ba9a2ef45.md) · *ft*
 - [Transcript: The uphill battle to beat Trump](bbfe035c-902f-4198-a0ba-20bff203e4e4.md) · *ft*
 - [Transcript: An IPO drought pushes investors to a murky marketplace](2efa6658-7cbd-4770-98bc-51e6bc068f27.md) · *ft*
 - [Von der Leyen’s backers push for a rubber stamp on her second term](e704d0e6-3a92-4794-a155-6057d9a81173.md) · *ft*
@@ -57,6 +59,7 @@
 - [EU lawmakers revolt against Brussels caving into Viktor Orbán’s ‘blackmail’](673c617d-b50e-4c5b-941f-a6118717985f.md) · *ft*
 - [Politics is failing Britain’s universities](4fa23203-22f0-4b95-b7a6-5cdbd3bdb7e5.md) · *ft*
 - [JPMorgan suffers wave of cyber attacks as fraudsters get ‘more devious’](cd287352-cb3b-48d8-a85b-668713b80962.md) · *technology*
+- [Manchester United cuts profit forecast after Champions League ejection](e75a6aab-7fdc-4772-801e-ae775ba2ab98.md) · *ft*
 - [Bob Diamond and Rich Ricci are banking on a City revival](c0f59f3a-2c0f-4e09-a31c-cdcb37584026.md) · *ft*
 - [How serious is the UK’s inflation setback?](1d7ef98b-c937-446d-b735-4076329d89ed.md) · *ft*
 - [Continuity need not mean stagnation for newest BP chief](156d2b8d-d676-4bd5-90ee-f6018d9f13a8.md) · *markets* (lex)
@@ -68,6 +71,7 @@
 - [Amazon expands US sports footprint with Diamond streaming deal](3fc0ae6f-8558-4378-8e1d-45ab99ed17a9.md) · *ft*
 - [How to master conflict at work](2ea371dd-45d8-485d-ae48-45f6623db5ea.md) · *ft*
 - [BlackRock is betting that governments will blink first on infrastructure](fb9bf87e-3587-43cc-9897-e8fa39c7b8d4.md) · *markets*
+- [Rwanda bill rebellion takes heavy toll on Rishi Sunak](e5ac577b-bf1d-4ef3-b17f-6c2091bf9437.md) · *ft*
 - [Hedge funds crash and burn in JetBlue/Spirit fiasco](2f897255-6bf0-4456-a4bf-47f116a968fa.md) · *lex*
 - [Samsung turns to artificial intelligence to revive stagnant smartphone market](7183be5a-dd2b-44bb-a544-f0f217f6e3a1.md) · *technology*
 - [China reveals a double dose of disappointing data](a8595b86-6273-4209-8eea-c283670e1318.md) · *ft*
@@ -110,6 +114,7 @@
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](ac2dca79-1b54-41f3-b0c7-b9f4708d86a3.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](afbf87fb-ee6f-4338-bf5d-8e31fff7d669.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](b8162738-3aae-43a5-a0c1-87b0ef03568a.md) · *ft*
+- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](bbf2c1e2-743c-4319-887e-a4919ca00421.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](cc7ad221-0c9a-4e8b-bae5-1fb5091b3eac.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](cd718885-374a-49aa-a185-c8685c847986.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](d8571c23-bc24-4ca0-a720-f36645b24366.md) · *ft*

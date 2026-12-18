@@ -1,6 +1,6 @@
 # 2024-01-08
 
-137 articles · [January 2024](../README.md)
+138 articles · [January 2024](../README.md)
 
 - [Letter: Here’s a challenge from a professor of econometrics](ef2e9241-c3a5-44e1-b530-37f9732178b9.md) · *ft*
 - [FT Crossword: Number 17,623](3338dad3-b4ff-44ea-8018-b856db24afcf.md) · *ft*
@@ -27,6 +27,7 @@
 - [Remarkable testimony in the podcast June: Voice of a Silent Twin — review](1455f544-ce80-41ac-a3c4-c4f51d067ee2.md) · *ft*
 - [Brazil warns dengue cases could hit 5mn as extreme weather takes toll](2f3b9b80-7b9a-42d4-bf7f-ea8492a8da24.md) · *ft*
 - [The US shale magnate trying to sell oil and gas jobs to Generation Z](3b532ba4-7d10-44fe-8d08-eaceb952d2e7.md) · *markets*
+- [UN space tsar calls for increase in junk clean-up efforts](4704c6db-f7ab-4f45-8fea-73617a9cd95f.md) · *technology*
 - [Orbex names tech entrepreneur and ex-space agency chief to lead next stage for start-up](e0969502-c246-4b3c-9193-5b4196c1dbd5.md) · *technology*
 - [Thai worker describes ordeal as Gaza captive](525afd6f-01bd-4afe-b724-057eed8df7aa.md) · *ft*
 - [ETF investors jumped into a host of lossmaking trades in 2023](8a81a19e-0e69-4cb2-8768-89117bd67c8f.md) · *markets* (equities)

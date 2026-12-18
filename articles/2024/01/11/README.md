@@ -1,6 +1,6 @@
 # 2024-01-11
 
-148 articles · [January 2024](../README.md)
+157 articles · [January 2024](../README.md)
 
 - [Letter: Meloni government swims against the tide of history](82d4558a-1cac-49b5-bed8-4715361c988d.md) · *ft*
 - [Letter: FT lunch article is just the cure for my writer’s block](ac6a3bb2-2292-4129-8734-2a1fb89f536b.md) · *ft*
@@ -10,6 +10,7 @@
 - [UK and EDF ‘on track’ to raise £20bn for Sizewell C funding by end of year](91e5fb35-2cbe-4856-a3bb-dc5b0294cafa.md) · *ft*
 - [Virulent strain of avian flu detected in seals in Antarctic region](a4cc006a-836d-43fd-814a-bdb65bfe30a7.md) · *ft*
 - [Genome sequencing to yield new cancer treatments, UK study finds](e5981f66-784e-46b8-b75e-05117f9c956e.md) · *technology*
+- [Letter: Myan­mar’s expat­ri­ate levy helps other pariah regimes](c727c749-dbc6-46e4-900b-7027d9505a2e.md) · *ft*
 - [Letter: The tricks Nixon tried to get re-elected!](71d92159-182c-4e59-8655-633eb65ccf0f.md) · *ft*
 - [Letter: Europe must back UN moves for fairer international tax rules](a88c7e10-5a27-48d3-887b-9ce240512227.md) · *ft*
 - [IMF to release $4.7bn to Argentina as Javier Milei pursues austerity](796a25f4-8b69-4a3b-9718-f562f98651d6.md) · *ft*
@@ -26,6 +27,7 @@
 - [Hedge funds take on private equity in battle for distressed companies](a221f675-f64a-424f-a356-882e5d594c20.md) · *markets*
 - [Japan’s market rally lacks solid backing](41ee338c-d4e6-4fe4-8946-5a541c226f60.md) · *markets* (equities, lex)
 - [Hague court begins hearing case alleging Israeli genocide in Gaza](63a829c9-befc-4647-bdcd-a59bb683652c.md) · *ft*
+- [Mr Bates vs The Post Office and TV that jolts viewers and governments into action](ec943b01-95b5-41de-b935-78650d11b3d4.md) · *ft*
 - [Zuckerberg: King of the Metaverse TV review — the story of an elusive, divisive billionaire](a81a1418-a996-43af-91f6-d3e0f605e12f.md) · *ft*
 - [US companies and Chinese experts engaged in secret diplomacy on AI safety](f87b693f-9ba3-4929-8b95-a296b0278021.md) · *technology*
 - [KKR dragged into another Bill Ackman drama](4262ea2c-34ad-4bc4-9c92-fd100cac7490.md) · *markets*
@@ -45,6 +47,7 @@
 - [Why the EU cares about Poland’s constitutional confrontation](263af875-ec67-4fdd-8daf-18803ebd1dbe.md) · *ft*
 - [Citadel Securities bids for Credit Suisse’s China business](90ad73fd-fc24-4c5e-a8c5-1e1e4dbefa4e.md) · *ft*
 - [Investing after easy money](aeb95fcb-126c-4c28-8743-8400806ec8a9.md) · *unhedged* (markets)
+- [FTAV’s further reading](bebd9b4e-1bc0-4d27-8a20-e1c5afbf623a.md) · *alphaville*
 - [UK aviation industry calls for more state help to switch to greener fuel](1b5f9171-449c-48fc-88b0-0353cc022229.md) · *ft*
 - [Taiwan opposition presidential candidate rules out unification talks with China](961ed6d2-fa97-4aa2-b88a-f9cf93e09f70.md) · *ft*
 - [Tesco and M&S emerge as winners from Christmas trading](d593a043-cf79-4fc9-b96c-c0a4f2039ec7.md) · *ft*
@@ -63,6 +66,7 @@
 - [The scramble to find CFOs as departures hit decade high](979af923-99f0-4e66-82e2-fea1f0433c43.md) · *ft*
 - [Somalia calls on Ethiopia to tear up deal with breakaway Somaliland](f1a7ffa3-03d8-46e4-a009-3710b4abc27d.md) · *ft*
 - [Super-rich shake up Aspen’s ‘curated snow dome’](f0895c9d-0968-4b07-b9c3-b75cf7346f79.md) · *ft*
+- [What it will take to reach the COP28 clean energy target](f723874d-11c7-40af-9875-5f96f30e3c7f.md) · *ft*
 - [Who Owns This Sentence? — an attack on copyright](bd02cd36-c3b7-4050-9d95-1a392f3d20fe.md) · *ft*
 - [Wild Houses — the wild, wild west](6a3872bc-2edd-4e34-ad1b-5701d4524d5d.md) · *ft*
 - [Asia’s electric vehicle battery makers come with added Trump risk](507e96e7-bdc3-4319-9f04-5199d00ba9eb.md) · *lex*
@@ -104,10 +108,12 @@
 - [Exit of Donald Trump critic Chris Christie shakes up Republican primary race](fbdf3d0b-a472-4cce-85e3-c5784ee6b14c.md) · *ft*
 - [US aviation regulator launches formal probe into Boeing’s mid-air blowout](5c2d4a69-c2d6-4013-9c12-bc738377abe1.md) · *ft*
 - [Spanish watchdog opens mis-selling proceedings against Deutsche Bank](f75bb0c2-58f3-47c0-9f8c-0b9f8fe1bd5c.md) · *markets*
+- [Argentina’s annual inflation tops 200% as Javier Milei confronts crisis](dbdba9df-546f-4738-8488-7945bff4e715.md) · *ft*
 - [France’s new prime minister to lead cabinet of veterans](2668c6d1-c7ab-43bc-b420-69cd281ee4ed.md) · *ft*
 - [Today's inflation numbers](99f3684e-fe63-4f03-bbb5-2c6d1d49c60f.md) · *ft*
 - [Calstrs investment chief Christopher Ailman to retire after 20 years](7a000d1b-5c95-4105-a0a9-31e046ea0cb7.md) · *markets*
 - [FirstFT: US and UK launch military strikes against Houthi rebels](a4d1918b-4331-41d6-8e8a-9b7d955f1587.md) · *gillian-tett*
+- [Transcript: Today’s inflation numbers](b434fa49-1d2c-4bcb-a69c-6a293e064391.md) · *ft*
 - [Lagarde says Trump represents ‘a threat’ to Europe](a092a2c7-bc36-407b-81a4-907532b6617d.md) · *ft*
 - [Correction: Richard Armit­age](51714348-ba13-40ea-85f2-45e1d77b0305.md) · *ft*
 - [Ex-Post Office boss Paula Vennells gives up CBE in wake of Horizon scandal](6066446f-cee8-4796-91f5-a3bfffb39545.md) · *ft*
@@ -139,8 +145,11 @@
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](a93eda0b-5e8e-45e7-b2be-12e5033036d3.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](ae641cf6-76c8-42ba-aba1-8ae9e601037d.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](b93accf3-9f91-4c3a-80f1-95032ffe3aa9.md) · *ft*
+- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](b97717ab-d5a7-4cac-9f0c-2b61c49ac2e2.md) · *ft*
+- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](ba1df04d-9108-4c64-b2f7-d9ab666974e3.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](c863c632-1baf-414f-b43a-5d9c10baf4df.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](ce809b5b-d4cb-4270-815a-a097f7bf11f2.md) · *ft*
+- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](d0726b82-a96b-4c68-a275-336d303c3dd6.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](d3d4ba2d-61ac-4d9a-ab9c-84264c519137.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](dd48073c-bafa-405a-8e65-a8db7aea422b.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](dfa91ea9-4662-4f7f-b087-31d5746e942e.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-01-02
 
-107 articles · [January 2024](../README.md)
+108 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,618](09de6a58-d72c-4967-9791-cd40286c7cc4.md) · *ft*
 - [China’s ‘dinosaur’ state-owned enterprises make a green pivot](7c9dcd6c-79dc-48da-9255-c40b15b48af8.md) · *technology*
@@ -107,5 +107,6 @@
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](cc68ebcf-f45d-4045-ae84-5523bc970b39.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](d8557a88-931f-44e2-8d25-6affc1bac482.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](db91a4a9-035e-4829-9087-0c6b31fc18d7.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](fc322216-cc5f-4200-9c55-f5f8d2936d18.md) · *ft*
 - [Transcript: Best of — How to be more productive at work](9e752da9-e65a-4af7-995b-2ea707433c87.md) · *ft*
 - [US prosecutors allege senator Bob Menendez took bribes to help Qatar](cb69c9b1-774d-442c-97a1-00057f4e98a9.md) · *ft*

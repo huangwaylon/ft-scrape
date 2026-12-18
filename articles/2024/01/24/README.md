@@ -1,6 +1,6 @@
 # 2024-01-24
 
-107 articles · [January 2024](../README.md)
+120 articles · [January 2024](../README.md)
 
 - [Letter: Beijing mis­rep­res­ents the Taiwan situ­ation](afaf09de-d3a6-4169-b824-c8fd086a45c2.md) · *ft*
 - [Letter: Skilled editorial judgment or mere happenstance?](4d06ed0b-9f8b-4768-becd-e1b8bccd1151.md) · *gillian-tett*
@@ -14,12 +14,15 @@
 - [Donald Trump wins New Hampshire primary but Nikki Haley vows to fight on](de864afd-03c6-41a4-9d05-c32eef96598b.md) · *ft*
 - [How Donald Trump is steamrolling through the Republican primaries](254c8dbf-56d4-4667-9034-2c374d9bfe0f.md) · *ft*
 - [After Widodo: Indonesia votes on president for next chapter of nickel boom](affa34ec-41ac-4b43-be4d-87ac9f5ae4f9.md) · *markets*
+- [Joe Biden is getting the opponent he wants. Is he wrong?](c361b14b-0f5e-4ac2-8e27-e9d69b0ef3d1.md) · *ft*
 - [Euro 2028 stadium revamp brings Northern Ireland divisions to surface](4ad0b9c4-975e-4987-8ac5-d8d2c2a432da.md) · *ft*
+- [UK government faces calls to drop attempt to revive anti-strike law](5b6a6b30-bded-411c-8f69-5bbfac9db58a.md) · *ft*
 - [Haley’s New Hampshire loss tightens Trump’s grip on Republican nomination](6b7ba585-a4c4-40f6-a06e-807774b1bdc5.md) · *ft*
 - [BlackRock goes all in on infrastructure](ac9bbc9d-5421-4bc7-92ff-a4e396148e8d.md) · *markets*
 - [US urges China to help curb Red Sea attacks by Iran-backed Houthis](bba68661-6c9b-41b5-ab74-d573b3a27c54.md) · *ft*
 - [HMRC set to receive windfall from late-payment tax penalties](838e7343-db97-4de8-937a-fa4756863970.md) · *ft*
 - [Performance and pedigree are a drag on London’s IPO market](7b58cfbb-fbb5-478a-adc7-0ac116f12960.md) · *markets* (equities, lex)
+- [AI to drastically cut time to develop new battery materials, say executives](62b42579-f3c1-471d-9dab-8bb95ac218c8.md) · *technology*
 - [Transcript: Resuscitating Hong Kong’s stock exchange](f59f6cb9-f59e-4d98-94e2-1dfa5b2014db.md) · *ft*
 - [Apple boosts plans to bring generative AI to iPhones](52839eb2-6641-42a6-acd7-5d41e809c97a.md) · *technology*
 - [The late-bloom success of Lorna Robertson and Andrew Cranston](5ae5f869-0f38-47a8-b966-4cae0a6383c4.md) · *ft*
@@ -27,6 +30,7 @@
 - [Annual reward — an Amy Hwang cartoon](ce098112-3667-44c1-9674-7cadea681927.md) · *ft*
 - [Designer Serafina Sama: ‘I’d love us to be small and personal and secret’](f64f63f6-a1d6-4209-b182-ebe67cd46276.md) · *ft*
 - [China tightens access to offshore investment funds as domestic market founders](0617fa69-0029-4ac5-b2bf-c174daa7d6c2.md) · *equities*
+- [India equity ETF set to debut on Abu Dhabi bourse](6c4cb359-8280-4252-adc7-161301e6bb3e.md) · *markets*
 - [The Post Office scandal shines an unforgiving light on NDA abuse](7bc55ace-34da-4291-9aeb-86fe78aa7ef5.md) · *ft*
 - [Why are sales dragging in swanky Knightsbridge?](3037575d-ac63-454c-b8b6-2a86e0a2a922.md) · *ft*
 - [FT readers: your favourite independent hotels in the world’s great cities](4fc1c9ff-2e42-46f1-b578-eae6d5e3891f.md) · *ft*
@@ -37,6 +41,8 @@
 - [Royal Mail could cut deliveries to 3 days a week, says Ofcom](ee0c621f-f4c3-4292-9d8a-07af6dcf9416.md) · *ft*
 - [Bill Ackman and wife Neri Oxman buy stake in Tel Aviv Stock Exchange](4eb0438d-1ff2-43f7-a851-354dc07136ac.md) · *ft*
 - [Iran’s leading moderate banned from body that picks supreme leader](2d3944c4-45e3-43c2-9bb6-cc380ede1644.md) · *ft*
+- [EasyJet forecasts shrinking losses despite £40mn hit from Middle East conflict](e4646ca0-0cdc-4b8c-bb2f-f68e991602b2.md) · *ft*
+- [Unrealistic call to replace Rishi Sunak reveals a bigger blow to his election campaign](eac5a1e9-e97c-41a6-9b40-56d95034e96a.md) · *ft*
 - [Bank of America warns return-to-office laggards with ‘letters of education’](e02748eb-ef80-491e-abd7-7822fdc85374.md) · *ft*
 - [Populism rears its head once more in central Europe](d2a32886-c442-4504-863f-735ec951b43f.md) · *ft*
 - [EU readies more Russia sanctions ahead of Ukraine war anniversary](f76573b4-db17-49b4-94d3-64dcef55b91e.md) · *ft*
@@ -52,6 +58,7 @@
 - [China cuts bank reserve ratio to boost growth as sentiment sours](f61644b1-84c1-4bc0-bb98-6ab1178c35bc.md) · *ft*
 - [Warning signs flash for steel’s traditional business model](c882fe91-8ed4-47ed-a219-b6328036c20c.md) · *markets*
 - [Was Jane Austen telling the truth about love?](eb03a7f7-30cc-40fa-b41f-76d886c091a4.md) · *ft*
+- [Wall Street’s bargain with Trump](8fbf3a47-f622-46cc-ac06-17732cecc313.md) · *ft*
 - [SNP’s new strategy exposes nationalists’ desperation](c4620e0a-7756-4f5b-9227-ac2a3a45b67e.md) · *ft*
 - [UK cannot prove sustainability of biomass power plants, warns watchdog](adee9de4-c36f-435c-8551-f28b77737246.md) · *ft*
 - [Slovakia’s prime minister U-turns on Ukraine support during visit](d033d429-d6d5-4c45-ae17-8169356d51dc.md) · *ft*
@@ -61,6 +68,7 @@
 - [HMRC vs action figures: the face off](5af5b182-349a-4a25-b4fb-4551908f2b3f.md) · *alphaville*
 - [EU scales back China investment screening plans to avoid ‘turf war’](5baeab2d-6ef6-4882-80b7-9c2e4e186f35.md) · *technology*
 - [EDF’s UK nuclear woes may prove timely for Drax](3d058af4-a068-4ab8-ae3b-4ce5a138cf3b.md) · *lex*
+- [‘Cowbois’ has fun subverting the machismo of Hollywood Westerns](f5d2c79e-812b-4ef1-8d66-a1d869d0e228.md) · *ft*
 - [UK billionaire Joe Lewis pleads guilty in US insider trading case](38095abb-f83d-41ff-a461-5f47e6d3c0fc.md) · *markets*
 - [Feud between Poland’s Donald Tusk and Andrzej Duda intensifies over presidential pardon](59576dc9-2cbd-426f-b4c3-bcb616f95fe0.md) · *ft*
 - [Savers at risk from UK’s pension ‘pot for life’ plan, industry leaders warn](2e40d372-f92a-4c45-a8b7-4766e1dd7e7e.md) · *ft*
@@ -69,6 +77,7 @@
 - [The bar snack just got serious](1ffe682c-f334-46a9-93a8-3c1dd64fdfa2.md) · *ft*
 - [‘Wintering’ is the work trend to watch](eca6ea17-73e6-483b-9ca3-038b2e357d64.md) · *ft*
 - [Strong demand at ASML points to the coming chip upswing](e0997b05-6cb4-4680-9116-c8e2b9b11d5f.md) · *lex*
+- [UK auto lenders could face £13bn bill after FCA probe into commissions](96559959-0931-43d9-ad71-e0f14149af44.md) · *markets*
 - [Viktor Orbán says Hungary will approve Sweden’s Nato bid](57db9de5-b473-4ee7-8c55-b435e6345fba.md) · *ft*
 - [Testing times for nuclear power](b88d9c3c-24ca-42ab-8d69-d6d70b2dd5c0.md) · *ft*
 - [Multinationals urge Janet Yellen not to let politics stop US Steel deal](ce6ab440-48d5-46db-8fae-81b2ef3938f8.md) · *ft*
@@ -80,7 +89,10 @@
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](127fad28-84e7-47e2-968b-45bebb9ed598.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](2838d6ae-3927-450d-85cb-19183f118424.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](287e92cf-64f1-4723-af4b-121c7d8021c8.md) · *ft*
+- [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](2a77e65a-a7cb-4986-aa76-5c80ba1da318.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](2d4fd677-ffb6-496c-b5db-0da5bea1af03.md) · *ft*
+- [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](3cfe412f-bbd1-402a-bb2e-95179dca2c6c.md) · *ft*
+- [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](3dc81dea-b33f-4cc3-b43b-a7ea9a3ce2ea.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](5562a757-b99c-474e-9cae-8181b667dce0.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](55b84a5d-e7a5-4067-b8b5-7559f748c8a2.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](5d7250f7-230d-4684-865c-81bd8026c0af.md) · *ft*
@@ -88,6 +100,7 @@
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](5f863ad7-62c0-4d13-a539-85f65b611d81.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](6636e3df-1a88-497a-9a49-dcc4678d5c40.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](6c52583e-d253-4676-ae71-0f6b3000d831.md) · *ft*
+- [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](86f29977-a9c2-4633-9ea6-efc0de852804.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](8f21ca6c-1f70-4849-a4aa-1e7b80763ffd.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](951f0423-bc2d-43b8-af6e-f52762c8656d.md) · *ft*
 - [News updates from January 25: US economy grows 3.3% in fourth quarter, ECB keeps interest rate at 4%](95c76552-d083-45c7-aec1-42628a703adf.md) · *ft*

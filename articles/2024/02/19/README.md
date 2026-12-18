@@ -1,18 +1,57 @@
 # 2024-02-19
 
-14 articles · [February 2024](../README.md)
+53 articles · [February 2024](../README.md)
 
 - [Government to outline new curbs on short-term lets in England](67e1d19d-5a70-4f99-b9d9-541fc5316a46.md) · *ft*
+- [Letter: Why Latin American corruption is so pervasive](939c1d7d-f4d1-4091-a599-f463b4621405.md) · *ft*
+- [Philosophy class: We need to act on online disinformation now](f9f0d695-5982-419a-8f94-4bdf22944c7a.md) · *ft*
+- [Letter: US policies drive Hong Kong stock market fall](1d1ce070-874f-49cd-b043-497cd4300262.md) · *ft*
 - [Psychology class. Multi-tasking: how to survive in the 21st century](57226f96-16ec-465a-8028-a42b59c1f37d.md) · *ft*
+- [Letter: Biden must tell Israel to stop the war and let aid in](5e31757b-369a-4438-9683-3e5c6d833365.md) · *ft*
 - [Psychology class: America’s childcare system is broken](6f84d20f-cce9-4988-857a-4e1aa48cee68.md) · *ft*
+- [Psychology class. The bottle and the blues: how different generations respond to stress](c185a9b8-b300-49eb-923d-83e58311cbd7.md) · *ft*
+- [Psychology class: Swiss bank regulator steps down citing toll from ‘permanent stress’](54dc5ed0-dba9-4b8b-8c6c-a071de6ea2eb.md) · *ft*
+- [Psychology class: Ecuador arrests 6,000 people in month-long gang crackdown](78338b13-a51b-460a-bef6-6193309a2705.md) · *ft*
+- [Ten reasons why a mass-market sale of NatWest stock is now a bad idea](93189b3d-391c-4539-9a07-afde8b2b8ea3.md) · *ft*
+- [Gazprom grapples with collapse in sales to Europe](e1b65044-1a97-429a-b1e2-c337a343ec2a.md) · *markets*
+- [The new realism in venture capital is healthy](f0a5e8fa-4313-4de5-9c2c-ae2957191a65.md) · *markets*
+- [Michael Stipe on beards, ballet shoes and Brâncuși](749d971a-7bf8-4375-be57-ff6bfc642675.md) · *ft*
+- [Active ETF market share surges as growth accelerates](d67b47af-73eb-4be2-963d-217ae8ee4f94.md) · *markets* (equities)
 - [Investors shun riskiest US corporate bonds on default fears](ea3c6f61-51bd-4730-a13e-8e322136fbec.md) · *markets*
+- [Europe must ask: what if Biden wins in November?](5b2a82e0-fb81-4a41-b3e5-5cb0ab899b4d.md) · *ft*
+- [Polymetal secures $3.7bn deal to exit from Russian business](36fd8512-2371-40c0-b9a0-90695990fe84.md) · *ft*
 - [How technology is changing our bodies](a4965385-9253-4de2-aa94-5e39aef6f8ef.md) · *ft*
 - [What next for Russia after Navalny?](1e17202c-8920-4b3b-b7bc-1f39c6d7e33d.md) · *markets*
+- [Transcript: How technology is changing our bodies](c340c64e-0638-443d-85ef-ef40577e802a.md) · *ft*
 - [FTAV’s further reading](a147ceb8-53ee-4040-b5a4-f44cb1fd2600.md) · *alphaville*
+- [Asset Management: Private equity backlash](6dd85e6a-cd85-4fc7-bc27-f82692f80ca4.md) · *markets* (gillian-tett)
+- [Transcript: What next for Russia after Navalny?](d9140217-b8d4-4095-9a5e-fdc7e2ab8f14.md) · *ft*
+- [Spending a lot of time on RuneScape](c49749e7-54fb-46fb-b508-a4964e61e07f.md) · *alphaville* (markets, technology)
+- [Anglo American Platinum to cut jobs in South Africa as metals prices slide](a95f8484-369b-4e07-96c1-11a1b7641041.md) · *markets*
+- [Foreign direct investment in China falls to lowest level in decades](bcb1d331-5d8e-4cac-811e-eac7d9448486.md) · *ft*
+- [Alexei Navalny’s team accuses Kremlin of hiding activist’s body](7a594f66-2bea-477d-88bc-c65cba1e3b4c.md) · *ft*
 - [‘Strings attached’: Saudi Arabia steps up demands in tech deals with China](21f9ca35-7170-4eab-bf0b-2f3d0df9bad1.md) · *technology*
 - [China’s new year splurge could give luxury a fresh start](1492c7d3-999f-4bbe-b8b7-7a2284831638.md) · *lex*
+- [France tightens budget as economic growth slows](02e6cca7-6cdd-44e3-9d1e-71ea9883f4b2.md) · *ft*
+- [Contemporary design can have as much soul as antiques](b3d20e7f-d150-4d89-8e89-c5bb0963db16.md) · *ft*
 - [The strange loyalty of Putin’s global fan club](e801a8e4-8a17-4e56-b06a-7fef9e311d7a.md) · *ft*
+- [Róisín Murphy brings meticulously conceived extravaganza to Alexandra Palace — review](03d5c37d-3062-4ab2-87f9-594084c72b51.md) · *ft*
+- [Pianist Gwilym Simcock brings an unusual, uplifting trio to Kings Place — review](e39c233d-015e-4389-ad34-819c05f64410.md) · *ft*
+- [London Capital & Finance ran ‘Ponzi’ scheme, court told](43df6551-f6ba-4b4d-aa8c-bd76bc12b737.md) · *markets*
+- [Sinking skyscrapers, new beaches: Chicago faces the climate crisis](5eaba8d7-949f-4d71-9512-102f1bcfef82.md) · *ft*
 - [JD Vance: Europe must stand on its own two feet on defence](3c87ef13-122f-4e78-a7af-54c75c30a91d.md) · *ft*
+- [Defendant had ‘no idea’ bitcoin funds were proceeds of alleged £5bn fraud, UK court told](16e7be6f-875c-4f2f-856f-441d155b4894.md) · *markets*
+- [Bayer slashes dividend by 95% as it steps up effort to cut debt](b2e13fc7-020f-49a3-95d4-05d7d26ec7fa.md) · *ft*
+- [UN court begins hearings on Israel’s occupation of Palestinian territories](5e75ef72-c639-4025-a27f-2c470a4777c1.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](08dd69f6-cf91-44ab-aacc-ab613f49b30f.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](1a561b65-d506-4b83-9ac7-55fd2485fdfd.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](1af63f58-2545-4e4e-9c11-8e8ad89eb12d.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](7f92d119-04cb-4c8a-b2e2-2f1b104ab452.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](97de9b0d-25c7-462a-a845-0c014f52c0e2.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](97eea662-5f2a-4572-b879-7015823b17c4.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](a927650a-8b15-4ff4-89e0-94a1c3174e97.md) · *ft*
 - [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](a9660ca5-ff24-4467-b5bc-f55ac89b2e8a.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](abf8f4c3-134c-4b26-8a3c-9812ef0cedc9.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](b78960f2-d462-4400-b9e6-0505be2ffc7e.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](ca734f35-80af-43fd-88d8-017ff7ff61f5.md) · *ft*
+- [News updates from February 20: Walmart flags sales slowdown; China cuts mortgage lending rate](d3d73041-8145-4aaf-9bac-b4c65099657c.md) · *ft*

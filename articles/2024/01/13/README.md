@@ -1,6 +1,6 @@
 # 2024-01-13
 
-24 articles · [January 2024](../README.md)
+25 articles · [January 2024](../README.md)
 
 - [Taiwan’s ruling party secures presidency as voters defy China](bc1b9521-8381-4fb8-aebd-80846a18085d.md) · *ft*
 - [Isaac Levido: the man charged with delivering an unlikely Tory election win](c05a6bf2-aa3c-4912-b025-2cb65127eacd.md) · *ft*
@@ -24,5 +24,6 @@
 - [Japanese stocks rally as investors’ rate rise fears wane](ca767c9e-624d-4b9e-81e6-85e8fc031011.md) · *markets* (equities)
 - [ITV’s Post Office scandal drama shows power of terrestrial TV](d1bd1208-67b2-4857-bdc3-31758f0c6a87.md) · *ft*
 - [Liberty bets on own-brand goods to drive growth](27394b9c-892b-4a28-a349-d53c13f84d6e.md) · *ft*
+- [Endeavour used Linklaters for CEO probe despite independence concerns](811aff86-bd71-4d5b-84ec-c58635cf3de7.md) · *ft*
 - [John Kerry to retire as top US climate negotiator](9109d10a-9906-4175-9882-6c6d979af631.md) · *ft*
 - [Iowa poll shows Trump far ahead of rivals in Republican race](186a2dd7-a64b-4a0f-b97d-7b2cb8941739.md) · *ft*

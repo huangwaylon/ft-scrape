@@ -1,12 +1,13 @@
 # 2024-01-30
 
-81 articles · [January 2024](../README.md)
+94 articles · [January 2024](../README.md)
 
 - [Letter: Brit­ish nuc­lear timeline — world leader to also-ran](7ae89068-e005-4f05-99b8-62c331106028.md) · *ft*
 - [Letter: How fin­an­cial ser­vices can stop deep­fake fraud scams](847456db-3040-470f-a02f-e95d4eadc499.md) · *ft*
 - [FT Crossword: Number 17,642](cca19761-a472-43b1-9bdd-df85c4521214.md) · *ft*
 - [Letter: Surely one Amer­ican party must be pro-enter­prise?](4e22d63e-1b42-4f3d-b4b6-54795e6f98ce.md) · *ft*
 - [Surge in number of overseas graduates working in UK care sector](0927ea95-ac1a-4e1f-a13d-c37d1d4f5655.md) · *ft*
+- [Climate change protester throws soup at Mona Lisa](a63bc6fb-f41a-4a0c-9ec6-8ee6f58880a0.md) · *ft*
 - [Letter: EU par­lia­ment has more clout than West­min­ster](9b575c39-7b90-420b-bf49-d1799fb53f8d.md) · *ft*
 - [Letter: French farm­ers ‘don’t give a mon­key’s about far right’](6c454ccc-561a-4c20-8bf5-1cff6c69dd01.md) · *ft*
 - [China’s slump pushes smaller companies overseas for growth](37384212-7181-455d-8a78-cad1b7aa0198.md) · *ft*
@@ -18,6 +19,7 @@
 - [Germany needs to get tougher on Israel, says former Merkel adviser](e415c935-690f-4340-91ee-0d0bfedef7b2.md) · *ft*
 - [The Turkish terminal helping disguised Russian oil reach Europe](e5be1cac-3901-4066-a036-f78546b55eaf.md) · *markets*
 - [Bulk commodities vessel owners face pressure to travel through Red Sea](8527cb03-e487-4da2-946a-638dce9d6036.md) · *ft*
+- [Should I protect my finances ahead of US and UK elections?](a16c5df5-f9db-40c9-92c9-03c0a97c750e.md) · *ft*
 - [Can the UK afford to build better infrastructure?](9cc19ce5-fbdb-4285-80ac-498f01f97dfd.md) · *ft*
 - [Through the Lens — Latif Al Ani’s peerless photographs of ancient Iraq](8db181c2-a5a4-4995-8bdf-ce88f15b4367.md) · *ft*
 - [On, the sports shoe disrupter hotfooting it towards leisure](71936f89-433d-478a-9d04-157cb7a1a755.md) · *ft*
@@ -28,6 +30,7 @@
 - [Silicon Valley investors build $300bn cash pile in start-up funding crunch](eb2e085a-ef5a-4e91-8634-747e2a602fbe.md) · *markets* (technology)
 - [How do I prepare for the future workplace?](992f648a-cf24-49b5-8240-92d4ef72d605.md) · *technology*
 - [The Trump-Biden consensus on the economy is bad for business](3cb2c4fd-58eb-4e25-9750-99c5566d0fdf.md) · *ft*
+- [Brazil’s imports of Russian oil products soar](7ebb679e-099e-49ac-a750-73ca46538dee.md) · *markets*
 - [Joe Biden factors domestic energy costs into decision to pause LNG permits](cf2ad4c7-a041-4f26-b0f2-e7715be2db2d.md) · *markets*
 - [The Light of Asia — how eastern thinking made the west](9848f206-934b-47a6-aa62-2aa9ffdef2c4.md) · *ft*
 - [Goldman’s succession tea leaves](5328704e-0052-40bd-86c0-723968642910.md) · *ft*
@@ -37,16 +40,24 @@
 - [David Cameron pushes for ‘irreversible progress’ towards two-state solution](1c4aa838-29d2-4fe0-8005-d5eb5e78ee4b.md) · *ft*
 - [FTAV’s further reading](537acfd1-b8dc-46ff-8f34-5ac331ceffff.md) · *alphaville*
 - [The Magnificent 7 value trade](f9ea1055-da25-44b5-bb4d-3fc5447fcb0c.md) · *unhedged*
+- [Hong Kong to bring in new security law to follow China’s crackdown](948432d9-3ef6-452a-9f5e-7bc47ba0d116.md) · *ft*
+- [Beware the private capital climate-fund gold rush](a28e216d-74c2-4f1a-ba27-dc3817907b87.md) · *alphaville*
 - [WPP says ‘too early’ to know whether AI overhaul will hit advertising jobs](f649b685-bb09-4784-acfd-760ffbc53172.md) · *technology*
 - [Bank of England fines HSBC £57mn over deposit protection failings](5f3d89a1-34bf-4589-959d-ec4ad04025b1.md) · *markets*
+- [Toyota chair apologises for faulty data scandals and promises action](8eff37e4-433c-4ab8-85e3-5be70a165588.md) · *ft*
 - [Saudi Arabia ditches plan to raise oil production](136f89a8-f8d2-427e-a633-377104c837ea.md) · *markets*
+- [Eurozone economy flatlines in fourth quarter](7642f107-d8d2-45f1-835e-7535368df0c2.md) · *ft*
 - [Boeing withdraws request to expedite approval of 737 Max 7 jet](fcccafe5-f0ec-4b23-a796-25343f04114e.md) · *ft*
 - [Diageo profits hit by ‘perfect storm’ in Latin America](bc1ce71a-642c-439f-b248-ef6e29bed151.md) · *ft*
 - [DUP deal to restore power-sharing still faces threats](c82a98af-bc18-4cdd-b0b9-b713d8a2208b.md) · *ft*
+- [German debt brake ‘too rigid’, say government advisers](6dd23543-6d31-45c7-823f-5f784f5e0f18.md) · *ft*
+- [Is your mutual fund looking limp? Blame the Mag7](90ca3df1-c5de-4262-8288-2b12e9363111.md) · *alphaville* (markets, equities)
+- [From strip club to luxury towers: the property developer looking to transform Miami](a2315775-fead-4fd7-bb0a-5e3c97cb74af.md) · *ft*
 - [Can Israel achieve its war goals in Gaza?](282ffdcd-70c0-4da5-9a7e-5a31d7677fe5.md) · *ft*
 - [Zurich’s sale of $20bn life insurance book to PE-backed group collapses](8593fb2a-50a8-444e-8929-617d60e44259.md) · *markets*
 - [Transcript: Investment Masterclass — An insider’s view of the City of London](1e58c93b-d538-4c8b-89c8-36143fc10f46.md) · *ft*
 - [Mexico’s US natural gas dependency tested in election year](37d2f10f-8479-43d9-b862-7f11f5b0565c.md) · *markets*
+- [The days of $100 oil prices are over](57f1ad77-119f-42df-a1ff-3d57df70ba80.md) · *markets* (lex)
 - [Putin vs the West: At War TV review— world leaders offer candid reflections in BBC documentary](38c4928b-3d46-4240-ac42-ddd56145ae92.md) · *ft*
 - [Welcome to the era of the non-state actor](16ec4c4c-b5d6-4198-89be-d825f8d2efaf.md) · *ft*
 - [The Fed’s battle against inflation is almost complete](b821d365-2f3e-458a-ab0f-60f71feafb1c.md) · *ft*
@@ -75,8 +86,10 @@
 - [How to deal with the EU’s Orbán problem](3d32fdab-e0fe-45c9-8005-fa9744b6b295.md) · *ft-view*
 - [CD&R’s Morrisons sells petrol forecourts to sister company MFG for £2.5bn](10e54c35-e2cd-426e-9460-e5d3f091c978.md) · *markets*
 - [Iran calls in UK ambassador over ‘murder for hire’ sanctions](718f4611-bd8e-47b6-8fd3-55afcc182042.md) · *ft*
+- [UPS’s results don’t offer canary in the coal mine hint for US economy](9a501773-7849-4a2b-8302-b01c82fc73e5.md) · *lex*
 - [Rachel Reeves says Labour would not restore cap on bankers’ bonuses](e998703a-4285-4a3a-9c43-2f4bc16644e1.md) · *ft*
 - [Can Biden respond to Iran-backed attack without escalating the war?](a5b3ded7-6c10-4586-a263-d884c78ef592.md) · *ft*
+- [Can China rebound in 2024?](995f7fd2-74ac-4bee-9d60-df00d7a442cc.md) · *ft*
 - [The “beach effect” and the benchmark](6ec06d80-c59b-40e9-b2c4-567b9cbc393a.md) · *alphaville*
 - [FirstFT: Judge blocks Elon Musk’s $55bn pay award](4dbfc3c2-39d5-464b-82a1-fb4c9975d569.md) · *martin-wolf*
 - [Alphabet’s advertising growth falls short of Wall Street expectations](df2b7d62-39cd-461e-ac4f-b6ded31a6687.md) · *technology*

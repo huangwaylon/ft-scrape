@@ -1,28 +1,37 @@
 # 2024-02-02
 
-78 articles · [February 2024](../README.md)
+96 articles · [February 2024](../README.md)
 
 - [Letter: Let’s end the lais­sez-faire hir­ing of IT pro­fes­sion­als](ae0dde8c-be13-4b28-aef2-a0c0d7e7fb29.md) · *ft*
 - [Letter: Why rely­ing on robots can be a dan­ger­ous notion](44751d9b-4e07-48a4-b284-2e73c993d8c6.md) · *ft*
 - [FT Crossword: Number 17,645](5c95c57d-c3ac-431b-bc1b-e92eb3845b5a.md) · *ft*
 - [Letter: No burn­ing tyres in Bri­tain is good news for Brex­iters](b002118b-2d68-4fdd-9873-6d832d2be45d.md) · *ft*
 - [Letter: In China trade war, beware those geo­pol­it­ical grinches](51f0845d-b90d-4806-be14-69cd91804792.md) · *ft*
+- [Advances in UK cancer survival fall sharply](35b78fcd-843b-42d5-ba39-44c344010cc2.md) · *ft*
 - [Water bills in England and Wales to rise by 6% from April](fecb1ad7-7781-48e6-a682-0a81299e3171.md) · *ft*
 - [Letter: Will Musk’s pay set­back dis­cour­age other IPOs?](8702ce1a-5f35-418a-8084-60630952b948.md) · *ft*
 - [Letter: One expat’s cri­tique of Ger­man defence policy](a35f4e8d-3e4e-4b39-9ec6-2e151dcc127d.md) · *ft*
 - [Letter: Fly dur­ing the day and you’ll have no jet lag](8337a6f1-3a3f-4f4d-ab25-498ea237fcc1.md) · *ft*
+- [McKinsey partners re-elect Bob Sternfels after leadership challenge](4a9b4199-440b-41f9-b419-8f8ac20b20d1.md) · *ft*
+- [China’s start-ups take on big global beauty brands](4bc1fd90-c863-4b2a-825f-e10f6cac34cd.md) · *ft*
 - [India’s stock market rally fuels rush of IPOs](b3afc973-65b5-48b3-a046-37ebcd60899d.md) · *markets* (equities)
 - [Teesworks inquiry raises questions on governance in England’s devolved regions](840bbed3-fb56-4c63-8f7d-0794db458736.md) · *ft*
 - [Shein battles counterfeiting lawsuits as online retailer pursues US IPO](d2c21dfc-822c-4482-92f4-c2a8e06a2dd6.md) · *equities*
 - [ETFs barred from new UK sustainable investing regime](301d3268-67ef-4126-a855-c84309db88f3.md) · *equities*
 - [UK carbon price falls to record low](959d9551-1191-4ea7-acd2-93a00ed60d87.md) · *ft*
 - [Independent record labels push back on Apple’s pay plans](dc5a6ef2-acc6-456f-830a-84baad7c3db0.md) · *technology*
+- [House museums #53: James Joyce’s Martello tower](5b5ffd95-2833-47e3-8766-ebea2e185ccb.md) · *ft*
+- [Clarke Peters: the actor on truth and the ‘timelessness’ of the Fool in ‘King Lear’](59f78daa-78ca-4400-aebc-fd1239324823.md) · *ft*
 - [‘Traitors’ teaches us that there is such a thing as too much trust](9d9a38e9-c8cb-4fe4-af87-2d083704dbc0.md) · *ft*
+- [Of top-notch algorithms and zoned-out humans](2a3e05a3-c50c-4193-8a3d-4fac79183b22.md) · *technology*
 - [In the Long Run — Jonathan White on how democracies are losing faith in the future](a6f375ff-a7c3-485a-996c-8f86759c680a.md) · *ft*
 - [Why Hipgnosis investors can’t agree on the price of a song](9280ff3a-1ff6-4f0d-8efd-1f4c753e517c.md) · *lex*
+- [Sotheby’s, the Russian billionaire — and the art of the deal](4d5bacda-44d4-4bbf-b955-aeb7b9ec0b6c.md) · *ft*
 - [How Meta got over Silicon Valley’s disdain for dividends](80ca3bcd-e819-4002-90b3-3584239180aa.md) · *markets* (equities, technology)
 - [New Holcim boss faces long road to decarbonisation](9c5fa466-e450-42d3-bbc0-93e49858d197.md) · *ft*
 - [Transcript: Big tech continues to rock](7b56982a-719a-4102-82ec-b3e7b26350f6.md) · *ft*
+- [Earwigging for Michael Gambon](65073415-6f97-47f5-9c2b-569a2b59f235.md) · *ft*
+- [Elon Musk gets squeezed in Delaware](243dc314-979c-4443-92fe-f0194e3e8343.md) · *ft*
 - [Pension planning: annuities back on the table](cc24d548-6812-4b73-b30d-175a4ee45dfc.md) · *ft*
 - [How Life Works — why there’s more to it all than DNA](c5dbb092-c8cb-47c7-a6d6-e52604780c5a.md) · *ft*
 - [The cycle vs the trend: investors need to prepare for secular change](a4942729-431a-4d71-b710-04c1620d9a59.md) · *equities*
@@ -43,6 +52,8 @@
 - [ExxonMobil and Chevron notch second-biggest annual profits in decade](9a4f4609-1299-496b-8360-bb37b3480bc4.md) · *markets*
 - [BAE Systems buys UK drone specialist Malloy Aeronautics](d7ca328e-a336-4444-bb78-867c9db1a6f0.md) · *technology*
 - [Publicis to pay $350mn to settle US opioid crisis case](3df20203-eeed-4f61-a887-f3478f707c79.md) · *ft*
+- [Superdry co-founder weighs taking retailer private as shares soar 90%](5c207ec6-f6d1-4a7e-9a1d-402d07e6057f.md) · *ft*
+- [FT Weekend Quiz solutions](0d23f999-ab43-416f-ad57-2bd3e67be64c.md) · *ft*
 - [AI: Good news for monkeys](bddce737-a13b-4521-b431-85e8bcce2b14.md) · *technology*
 - [FT Weekend Quiz: a Bob Dylan album, EM Forster’s last novel and a ‘Sesame Street’ parody](d7e1886b-f75e-4f09-8cd5-5d2cba29f1f4.md) · *ft*
 - [FT Weekend Magazine Crossword Number 676](6ed2f163-e510-45d9-b6b7-37d099eb378e.md) · *ft*
@@ -52,8 +63,13 @@
 - [FTAV’s Friday charts quiz](fce7fe6c-1dfb-4c0a-8481-4f4b217fa3cd.md) · *alphaville*
 - [Iranian military adviser killed in suspected Israeli air strike in Syria](e8af9461-33f1-438a-a233-072658d1ca19.md) · *ft*
 - [Investors pull ExxonMobil climate motion after oil supermajor sues](016389b9-8463-4f96-b1a8-0bb811e61e8a.md) · *markets*
+- [‘Stunning’ US jobs growth of 353,000 far outstrips estimates](34bd389f-f44d-42d8-b5d6-31fe34ea30c6.md) · *ft*
+- [Biden’s dilemma over Iran’s skilled game of chicken](6417b53a-22c0-4a50-aacd-9b25beb6a328.md) · *ft*
+- [Meta value soars by $197bn as Big Tech stocks rally](335184c7-4fa4-47b1-9778-d8331eca31c1.md) · *markets* (equities, technology)
+- [The home-working revolution is harming younger workers](1a91e90c-24f4-4cc6-a31d-911ebcfa6b9d.md) · *ft*
 - [Range Rover boss calls for more police ahead of tax cuts after spate of car thefts](4850be9b-0432-4453-8ded-8923ac4e43b9.md) · *ft*
 - [Tesla must fix software in more than 2mn US vehicles after safety ruling](fbce99c8-629d-4638-9a11-ff65e26a37ae.md) · *technology*
+- [Turn frozen Russian funds into Ukrainian war bonds](26f7d8e3-1e2a-49ae-9e02-38200cf513f6.md) · *alphaville*
 - [Slovakia’s Robert Fico under pressure to ditch plan to close anti-corruption office](ffcf64bb-0b28-4514-87b1-d70b8601ae8c.md) · *ft*
 - [Paula Vennells to face grilling at next stage of Post Office inquiry](cbacd28a-4e03-4016-b72d-93df9bbee9ae.md) · *ft*
 - [How Julius Baer’s golden opportunity unravelled](9fb68e90-a355-4f05-aa2f-4929d6a6d2e6.md) · *ft*
@@ -63,7 +79,9 @@
 - [Northern Ireland revisits the success of ‘constructive ambiguity’](e9eec48c-22e2-4ff9-98ef-76f2d90af88c.md) · *ft*
 - [Lack of logistic support for carriers lays bare state of British navy](ac26be66-7b85-40a3-b2b6-900256866fd9.md) · *ft*
 - [Transcript: Who still votes Conservative?](5e322c62-42dc-4744-b688-830fd29c0fc9.md) · *ft*
+- [Meta’s ad rebound may depend too much on China](454ec355-a4b8-4270-b116-52d85d6a10bd.md) · *lex* (technology)
 - [Zurich accuses Greensill and Gupta groups of conspiracy to deceive its underwriters](822c7c11-5e0f-494f-a343-d5bba4639829.md) · *ft*
+- [Panama presidential frontrunner ‘barred’ over money laundering case](1cf3aabd-be32-4612-88f2-477626f72251.md) · *ft*
 - [The surprising resilience of the Russian economy](d304a182-997d-4dae-98a1-aa7c691526db.md) · *ft*
 - [Shari Redstone and David Ellison plot complex finale to Paramount family drama](2f4c349b-058b-4c45-8d27-0a06845657f9.md) · *ft*
 - [The Trump factor is looming over China’s markets](1ef9aac2-a1e4-4f1f-a69c-00eeb734f10e.md) · *equities*

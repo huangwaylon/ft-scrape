@@ -1,12 +1,13 @@
 # 2024-01-10
 
-175 articles · [January 2024](../README.md)
+183 articles · [January 2024](../README.md)
 
 - [Letter: Too early to celebrate freedom from Russian gas](72fd4552-fd17-48f9-9f6a-eecbd120a3fe.md) · *ft*
 - [Letter: Why hired guns in US and British legal systems differ](74f799b8-442f-4d56-a0b8-8aa33f538327.md) · *ft*
 - [Letter: Obesity pre­ven­tion — that’s human­ity’s big pay­out](df4498ca-05a4-4c4a-98df-127ffcddd94f.md) · *ft*
 - [Letter: The UK’s basic problem — people don’t save enough](93daf3de-c7a4-4ccb-a8d1-60d2a9911b5e.md) · *ft*
 - [FT Crossword: Number 17,625](d912fbad-7045-4575-81f0-aac6d75cef3f.md) · *ft*
+- [Letter: Blair is correct that he is less of Labour hate figure](ed361e47-5a24-4c58-9115-50d7241e79dd.md) · *ft*
 - [Sub-postmasters seek justice in computer glitch scandal](e031aac0-1462-48ed-aad2-4a50a741577c.md) · *ft*
 - [Letter: Defining democracy as ‘western’ is problematic](12d055e2-011e-4e1b-b4a3-a7f8e2c60005.md) · *ft*
 - [News updates from January 10: SEC approves first spot bitcoin ETFs, Japan’s Topix hits 34-year high](0cbe22d0-b0f2-4bec-a525-10c805590dbe.md) · *ft*
@@ -55,6 +56,7 @@
 - [Ozempic’s unconventional origins](1107bca8-5e17-4a20-9d0b-a985574d454e.md) · *ft*
 - [Sport and the city: where to run, cycle, swim — and more — in London](3f7e7028-d36c-4180-94ef-c2d02e022dfc.md) · *ft*
 - [Newton’s cradle — an Amy Hwang cartoon](cd7bb9b8-bc6c-44b0-9415-00b6f8c5a25b.md) · *ft*
+- [Chinese companies resort to repurposing Nvidia gaming chips for AI](eeea7c4d-71f0-454f-bd16-b2445cb3bbb0.md) · *technology*
 - [What happens if the trustbusters win?](58db8a2f-3dc1-46f7-9adf-db076fe2c93d.md) · *technology*
 - [The dangerous art of the freedive](51b4821e-cc7d-4649-a583-77d45512dcd3.md) · *ft*
 - [Terry Smith and Nick Train suffer £2.2bn in outflows](66ecde85-576c-4e19-93a8-cd864b084cc6.md) · *markets*
@@ -65,6 +67,7 @@
 - [US used electric vehicle values fall almost a third in 2023](d8ffbdd9-3aa0-4048-b23a-f22095083714.md) · *ft*
 - [The tech unicorn engulfed in a trading scandal](5c4a894f-aa5d-48ea-844f-5382124ab2e4.md) · *markets* (technology)
 - [How Abercrombie got its style back — and not just as a meme stock](6b4efb68-0ac5-4874-b1ca-35c34d946970.md) · *lex*
+- [Grace Wales Bonner at MoMA — art through the eye of a designer](e7d3ce61-acae-4c04-bf2d-419ee2d9f3fb.md) · *ft*
 - [How online shoppers fell back in love with the high street](15a0711c-2d68-45be-8b73-84257b925329.md) · *ft*
 - [Can I challenge my partner’s will?](58945932-bd00-41a0-b3f3-ac13d9b31fec.md) · *ft*
 - [Red Sea security fears cut container shipments through Suez Canal](007e8ec6-7124-4e11-b40f-9863bf64df0c.md) · *ft*
@@ -79,6 +82,7 @@
 - [Transcript: The scramble for a new EU leader](1d1cc5dd-941c-4ded-800b-c37127f4b988.md) · *ft*
 - [Transcript: Ozempic’s unconventional origins](bf1958b8-a0f5-461e-b445-cc9160c6a610.md) · *ft*
 - [Why EU efforts to use Russia’s frozen assets are progressing at a snail’s pace](445a4b7f-a773-4ae6-af0d-355e73b5e7ae.md) · *equities*
+- [Where are the cheap stocks?](d104c77b-753c-46e1-9505-47d78ead1dc6.md) · *unhedged* (markets, equities)
 - [Sainsbury’s shares slide as general merchandise sales disappoint](28257e67-490a-4091-81f8-d937a49ee8ce.md) · *markets* (equities)
 - [Persimmon sells more homes than expected as mortgage rates ease](ff887bc2-f91e-4e0e-a666-ec9ffa6a94ad.md) · *ft*
 - [FTAV’s further reading](ca729b16-cbc8-489c-88cc-1c495432edf3.md) · *alphaville*
@@ -88,6 +92,7 @@
 - [Greggs shares jump after bumper year for sales](f74a3133-d658-41f4-a45b-d1f6adc9a067.md) · *ft*
 - [Pennon buys SES Water in £380mn deal](50fc9841-8ade-4b06-8646-1f3f90a25272.md) · *ft*
 - [‘C’è Ancora Domani’ touches a nerve in Italy’s macho culture](c88f9757-5b64-4e4d-b1f2-dc5d6e527a2e.md) · *ft*
+- [Carrefour beware: big brands beat retailers in the hearts of consumers](ceb47310-c6a1-47d7-aa77-0c5b215b3ed9.md) · *lex*
 - [‘All parties had a role to play’: Britain’s MPs admit failure over Post Office scandal](4b04b827-e8b2-4bbf-bd18-4a89bcc5a9b0.md) · *ft*
 - [Why Starmer will not tread lightly on voters’ lives](f977f5df-4125-48d5-aa07-cdd21267663d.md) · *ft*
 - [Portugal’s Galp asks regulators to join complaint against LNG exporter](e223a260-9920-48d0-9997-9d02323ec390.md) · *markets*
@@ -174,6 +179,9 @@
 - [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](d1257b87-de51-4b41-8c3c-c589f6968ca6.md) · *ft*
 - [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](d4bf70b3-0988-4b00-bf43-2082aa18a420.md) · *ft*
 - [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](d5e56b67-cddc-4831-8527-13e48376cccd.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](df78c0ec-fb7f-466a-b04c-7cc9a05fb063.md) · *ft*
 - [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](dff3744d-715e-4fd1-bf0c-20caf39a8b71.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](e725be57-107e-4926-bd7f-575d68749cf7.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](e9b7d1c6-665a-48fd-b2a6-f62f4b8fba29.md) · *ft*
 - [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](ee8f39b7-88b3-409c-9d0d-e75fbd12e928.md) · *ft*
 - [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](eea15811-1c2c-47f8-b118-484ba3428186.md) · *ft*
