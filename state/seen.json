@@ -2803,5 +2803,29 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "08b3fc4b-b991-4a73-a9a0-557fa26510a3": {
+    "firstSeen": "2026-12-18T18:15:03.239Z",
+    "feed": "world",
+    "title": "Santa pause",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "666cbe51-a150-4f6d-ba28-e54ff9235e17": {
+    "firstSeen": "2026-12-18T18:15:03.239Z",
+    "feed": "companies",
+    "title": "Germany’s MTU considers counter-offer for UK aerospace group Melrose",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b80438e8-2eab-4164-b85b-d9b5fb0b4fa6": {
+    "firstSeen": "2026-12-18T18:15:03.239Z",
+    "feed": "technology",
+    "title": "Today in market democratisation: uninhibited Grok day-trading",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

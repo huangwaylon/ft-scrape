@@ -1,6 +1,6 @@
 # 2026-12-18
 
-66 articles · [December 2026](../README.md)
+69 articles · [December 2026](../README.md)
 
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
 - [Trump’s allies turn on each other as president’s grip on Washington slips](21a741bb-3548-47b0-8753-bcb5710b305b.md) · *home*
@@ -68,3 +68,6 @@
 - [Power 105.1 gets Yassified](6267afdf-f98c-45cc-9e6f-adc6c2bf4bd6.md) · *world*
 - [Burnham has a plan — but can he pay for it?](3d725a0a-d45a-47e2-9c94-12a4058461e1.md) · *world*
 - [The twisted victory of globalisation](36faf739-3143-48fd-ab30-90eb2e0bc630.md) · *world*
+- [Santa pause](08b3fc4b-b991-4a73-a9a0-557fa26510a3.md) · *world*
+- [Today in market democratisation: uninhibited Grok day-trading](b80438e8-2eab-4164-b85b-d9b5fb0b4fa6.md) · *technology*
+- [Germany’s MTU considers counter-offer for UK aerospace group Melrose](666cbe51-a150-4f6d-ba28-e54ff9235e17.md) · *companies*
