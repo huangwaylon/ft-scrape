@@ -1,16 +1,18 @@
 # 2024-10-29
 
-155 articles · [October 2024](../README.md)
+161 articles · [October 2024](../README.md)
 
 - [PwC profits fall in Asia after scandals in China and Australia](8e86e691-5192-4cd8-8ea5-839b4a1c352a.md) · *ft*
 - [Gallerist Atsuko Ninagawa on how to navigate Tokyo’s art scene](7a0b3dd9-bbce-4075-9cf7-122efcfd627c.md) · *ft*
 - [China’s largest coffee chain plans to take on Starbucks in US](19175a16-1a90-466b-9f75-78598e9ccbe5.md) · *ft*
+- [Letter: Behind every special needs statistic is a real person](33ea9184-c164-4589-9f98-39e27a3aafaf.md) · *ft*
 - [Correction: Northern Ireland block grant](1327fec6-e885-45ff-bb35-06d3a080c191.md) · *ft*
 - [FT Crossword: Number 17,880](e75c9b5a-7ba9-4ff5-af76-8de0c9aa54d6.md) · *ft*
 - [Letter: Gambling tax is justifiable way of ‘boiling the frog’](a2bd83b7-1ab0-4bbd-9d31-1b67cfe4df47.md) · *ft*
 - [Letter: The idea that America is evenly divided is a fallacy](804cd6b8-e486-492c-aed3-6d465d25ca27.md) · *ft*
 - [Letter: Time to remove the blinkers from EU securities regulators](2591df23-4456-4450-8928-c030508f30b1.md) · *ft*
 - [Jeff Bezos defends ‘principled decision’ to block Washington Post endorsement of Kamala Harris](77288b85-8a38-4f62-9717-3eeff5fbaaa7.md) · *ft*
+- [Reeves’ Budget measures risk hitting ‘working people’, analysts say](4085c958-5687-4f48-8cbd-1cc40b991b1a.md) · *ft*
 - [HSBC chief says east-west division will not lead to ‘any split’](a168e5fd-69fc-4cb1-8f4e-d4aefc855aee.md) · *equities*
 - [MPs sponsored parliamentary security passes for working lobbyists](7bc4ecda-980c-4517-86f3-63e1264191c1.md) · *ft*
 - [Germany will play a pivotal role in Ukraine’s future](11d19b19-9236-4ccf-8ee4-c4bcbc30e6fb.md) · *ft*
@@ -19,6 +21,7 @@
 - [Data centres could be source of heat for European cities, says Danfoss boss](a85a32a2-407a-42ec-930f-6809191236dd.md) · *technology*
 - [Poland tells Ukraine to exhume second world war victims despite Russia’s invasion](250d3a55-4cf6-444d-8972-bb28aad687c9.md) · *ft*
 - [Casa Monti: a refuge in Rome’s hipster quarter](b67b30a9-d41d-4327-9950-a6b0bb152be8.md) · *ft*
+- [From fantasy to Freud, Bloomsbury’s independence has worked](a1ae8211-45a8-4b25-ad95-fdf1e4e15ed9.md) · *ft*
 - [Nigeria-based fintech Moniepoint gains ‘unicorn’ status](9bc03560-a958-4afa-b535-c2cbc9d58560.md) · *markets* (technology)
 - [How a Maggie’s cancer support centre saved me](f8e4688c-e100-4a85-958c-2b4ec3d8daf7.md) · *ft*
 - [Jean Tinguely exhibition review — artist who created poetry from motion](9d3ec5c5-b2e9-4726-a66a-d804b3e0b0e0.md) · *ft*
@@ -72,6 +75,7 @@
 - [How are investors preparing for the Budget?](ce8430e4-0bb1-4d3f-8703-53cc87369029.md) · *equities*
 - [Everyone hates the SEC’s bank bail-in take](1a2eb1df-a0cb-4f59-a6c9-9d9c4a1b423a.md) · *alphaville*
 - [Adani Enterprises profit rockets on growing airports and green business](c9fe5f16-ee48-46f0-98ea-3c13cc09765f.md) · *ft*
+- [UK minimum wage to rise to £12.21](1b892263-7843-49ea-8e20-06093121eb00.md) · *ft*
 - [Gaza aid falls to lowest level since start of war despite US warning to Israel](99488ed6-e3e3-4d07-9316-e236b3640ddc.md) · *ft*
 - [Over 100 sentenced for drug-related crimes in Belgium’s largest trial](0824bfcc-b21f-43f2-b252-3c58711ea66b.md) · *ft*
 - [Trump is the man who would be king](ef885f29-96a0-4255-a738-304e452609f1.md) · *martin-wolf*
@@ -95,6 +99,7 @@
 - [Pfizer’s guidance bump will not heal deeper wounds](a89a0ff4-e413-48f3-8fc8-953befd03c2b.md) · *markets* (equities, lex)
 - [US and Taiwan set for talks to end double taxation for companies](9218cfae-af74-4cc0-9b6e-b9017cdb7361.md) · *technology*
 - [Iran’s defence budget set to soar as regional tensions rise](851ffe91-1a60-4b57-a47b-857ca8415a80.md) · *ft*
+- [S&P downgrades Thames Water debt further into ‘junk’ territory](4c55608a-bfe2-4761-95e6-e8e57e4fdc94.md) · *markets*
 - [Can Boeing come back?](91d6fc91-615b-4199-9b71-2821575096ea.md) · *ft*
 - [Google’s strong earnings boosted by cloud computing gains](7f96d467-f59e-4350-8c0b-31011734c24e.md) · *technology*
 - [Ukraine and Russia in talks about halting strikes on energy plants](69a57022-aeed-4bfe-8ada-b2ccd38f162a.md) · *ft*
@@ -121,6 +126,7 @@
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](4a64c768-fb0d-4415-954b-b55540086980.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](4d2e1e37-634d-4a91-90f1-5b3626f8ec0f.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](4dcc4bd4-86e0-49d5-a2b6-6da138ceead1.md) · *ft*
+- [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](53f1bb29-2ddc-4dd5-915f-b3971efb4821.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](54d96a76-7e44-40c8-baf9-cc8cb5b0b03e.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](5c0741ba-558e-4140-8e58-dc2b499e122f.md) · *ft*
 - [News updates from October 30: Rachel Reeves announces £40bn tax increase; Microsoft and Meta top earnings estimates](6f33b8c2-f0ee-4fb1-a2fa-68097025cc7f.md) · *ft*

@@ -1,6 +1,49 @@
 # 2025-02-01
 
-2 articles · [February 2025](../README.md)
+45 articles · [February 2025](../README.md)
 
+- [FT Crossword: Number 17,964](b0bd1eef-f0b8-4243-8744-31e5231cc212.md) · *ft*
+- [UK pensions tax changes to bring in ‘more than £40bn’ before 2045](6608ece0-7522-4f36-b1f0-d1ff66c269c3.md) · *ft*
 - [DeepSeek will not derail Wall Street’s tech rally, say fund managers](265ac5a6-531f-4647-be62-8b9c3d74ca54.md) · *equities*
+- [Swamp Notes: Trump redefines America’s global role](e8562c5c-2035-433e-9be6-d54da124df1d.md) · *ft*
+- [Maps distort reality while revealing the eternal truth about politics](68d3ba97-18d2-4f4c-8d6b-305040b31c5b.md) · *ft*
+- [Gauri Gill’s photographs of the Indian farmers’ protests](c2dfb9fc-b2cb-4e37-85d4-13bf77658a3f.md) · *ft*
+- [Playwright Mike Bartlett: ‘You realise how much shame we carry about sex’](a2898c08-ab36-4296-812c-10db7027a331.md) · *ft*
+- [Bimla Bissell, ambassadors’ aide and socialite, 1932-2025](e1ade26f-bd0e-4c28-b6bf-15316319c634.md) · *ft*
+- [Stockholm Design Week: tales of the unexpected](53c29c24-f02b-48bf-856d-9bc742437fe3.md) · *ft*
 - [China is stealing the scene in Japan’s TV market](94af18db-0ae4-46f8-acc8-7107445d451b.md) · *lex*
+- [Striding out with the new breed of Gen-Z walking groups](57e944be-a071-437f-8785-80b8d8c8ee3c.md) · *ft*
+- [Insider’s Notebook: when did British tourists become such adventurous eaters?](515d080d-8b45-4bc5-8a0b-8716ebbe1ab9.md) · *ft*
+- [At the pub with novelist Eimear McBride](82c1ddd9-c998-4014-8bc7-7ec72a2ad1c3.md) · *ft*
+- [Will you spend your pension before Rachel Reeves does?](0093bbce-ea65-4488-9b0c-9f79836ac08e.md) · *ft*
+- [Trump’s MEGA effect on European markets](29bed87f-dd02-457d-8568-8d60f90136fc.md) · *markets* (equities)
+- [Alphonse Mucha — far more than a poster artist](6b943009-b8e7-45e1-b966-240d8eb95e9a.md) · *ft*
+- [Starmer refuses to tear up workers’ rights bill as compromises loom](4eb5e8ca-aba5-4426-8dce-4410dd313330.md) · *ft*
+- [Itsu vs Pret: sushi chain takes aim at sandwich shop in lunch break battle](eea006f3-9d5c-4678-b82b-fdfed973489e.md) · *ft*
+- [Javier Milei pins dream of privatising Argentine football on one club](0a33d005-315c-44cc-9b42-386b50ae0bae.md) · *ft*
+- [Trump wants to make architecture beautiful again — there’s just one problem](880e26c9-5bc3-4601-9240-2be4e86e5562.md) · *ft*
+- [First, there was Malbec — but Argentine wine has so much more to offer](49e45e2a-ac03-460d-9feb-e9c8188e88ca.md) · *ft*
+- [Confessions of the world’s most elite sober coach](edeb157b-f543-4af4-8532-4bd30f249dac.md) · *ft*
+- [In search of life’s compass](c6c9baa2-c8eb-42ce-a536-79dc68667bbd.md) · *ft*
+- [The revenge of the Mediterranean](7613b33f-f09e-4fad-a8c1-39dd11b662a9.md) · *ft*
+- [Defined benefit pension reform ‘unlikely to be silver bullet’ say trustees](c4df1f70-dd8d-4876-aa35-5d189657be66.md) · *ft*
+- [Transcript: Swamp Notes — Trump redefines America’s global role](da789366-aef4-433b-9436-3bb442475dc8.md) · *ft*
+- [Donald Trump’s China claims roil Panama as Marco Rubio visits](e4e3f8ea-f5de-4225-bfe1-fa1fae48f9c9.md) · *ft*
+- [Where ‘woke’ went wrong](5ba3c3a8-8ccb-414e-b299-41f5b0e29021.md) · *ft*
+- [Hamas frees three Israeli hostages in Gaza as fragile ceasefire holds](364fcc22-f92e-4b3d-ba54-ce85f4c90fb0.md) · *ft*
+- [The Ambanis sweep into English cricket](268dffa4-5345-4cd1-877e-dd9cdc2292ac.md) · *ft*
+- [Narendra Modi’s government rolls out tax cuts to stimulate slowing growth](1d76cc7f-0f84-4dbb-9c17-0ecd29eb6340.md) · *ft*
+- [HTSI editor’s letter: are you ready for love?](87a4d5df-5674-48ad-9fba-ac36bd0bec7a.md) · *ft*
+- [Ukraine peace hopes rest on fragile foundations](9d3497eb-ca0e-4abd-b4d2-41b1732998ab.md) · *ft*
+- [UK to rely on skewed US trade figures to skirt Trump tariffs](b7c434eb-e634-44a7-9997-4781196f6638.md) · *ft*
+- [Private equity group CVC overhauls US unit after underperforming deals](edd50270-cc4d-4a6a-955c-c8c3b3bfe654.md) · *markets*
+- [Syria’s new Islamist president consolidates power](ab8c8732-a213-4613-aab7-c704aae94a91.md) · *ft*
+- [IB Geography class. The baby gap: why governments can’t pay their way to higher birth rates](095fa578-38ad-4b83-849a-41071dcd376d.md) · *ft*
+- [Economics class: Rice price rise pushes Japan to tap strategic reserves](b948ff09-53d4-494d-8419-cdf854443f00.md) · *ft*
+- [Economics class: The rising cost of a caffeine fix](32633b51-2889-4f43-9aaa-4e099eaf815b.md) · *ft*
+- [Economics class: Falling birth rates raise prospect of sharp decline in living standards](3bdae7d0-1712-4746-97f6-58ceb42914c8.md) · *ft*
+- [Psychology class: New UK children’s hospital seeks to combat stigma around mental illness](071a5838-93af-483b-b6f0-a9a48e184dae.md) · *ft*
+- [US High School Economics class: Gold stockpiling in New York leads to London shortage](7a2e5d5b-ac1c-458e-9f26-5d670f1bfbe9.md) · *ft*
+- [US High School Economics class: Tech stocks slump as China’s DeepSeek stokes fears over AI spending](ef913645-3474-419f-92b4-cec5f14567c3.md) · *ft*
+- [Donald Trump hits Canada, Mexico and China with steep tariffs](b9101226-edc1-4cde-93ec-186bc95021d7.md) · *ft*
+- [‘A trade war on steroids’: Donald Trump ushers in new age of US protectionism](32bedf88-cf5d-494e-ae45-4f94a3cec6f9.md) · *ft*

@@ -1,32 +1,46 @@
 # 2024-12-11
 
-120 articles · [December 2024](../README.md)
+156 articles · [December 2024](../README.md)
 
 - [Letter: South Korea’s leader and lesson learnt from Blighty](bd067989-485a-467f-aadb-64fe43035453.md) · *ft*
 - [FT Crossword: Number 17,917](392605bd-13dc-4b4d-8f21-e6b7494511ff.md) · *ft*
 - [Letter: Thames Water dividends may complicate the rescue](8e730324-7712-4c76-8f8c-936474af21fb.md) · *ft*
 - [Letter: Loopholes, level playing fields and that roses quote](7043d1e8-37d4-42ff-9e33-b7b3e22aa3fd.md) · *ft*
+- [Google announces new ‘breakthrough’ quantum chip](6ff3cfe3-b636-46dd-9605-cb42b3c97c44.md) · *ft*
 - [Letter: Why a CFA qualification remains the gold standard](23f78f04-49bd-4ff5-a5c8-17ce567efdc7.md) · *ft*
+- [Letter: COP29 defeatism only adds to the Herculean task](16e1a922-dc9c-4e06-a320-d7b337382fc2.md) · *martin-wolf*
+- [Letter: Backing climate adaptation is far from just a moral act](4a9e7c89-9b75-41e7-89e3-c2759529851f.md) · *ft*
 - [Letter: Will France turn the tables on Britain, water-wise?](b06cf4f1-6fb9-4357-ad44-6bbb52ddc62c.md) · *ft*
+- [Letter: Mayor updates the adage Rome wasn’t built in a day](c81b6ce0-9892-463f-821a-29ce4f51bac3.md) · *ft*
 - [Letter: ArcelorMittal’s emissions backtracking damages EU steel](c0cd0f6d-e0e3-4a2e-b073-6b5d4de63412.md) · *ft*
+- [SpaceX’s valuation soars to $350bn in employee share deal](6aa90bf6-e3a2-4677-bfa9-296922a62ab1.md) · *technology*
 - [Can big oil escape the ‘valley of death’?](546490db-a151-4414-a115-650a879eb6ff.md) · *markets*
+- [What Trump’s presidency means for banking](5831249a-1322-4436-8189-5c163e16ee04.md) · *ft*
 - [MoMA uses abstraction to politicise the past in Vital Signs](466dde06-2e7a-489d-b7f8-3d05de45c602.md) · *ft*
 - [The Producers theatre review — a gleeful, dialled-up-to-the-max musical](c800b4fb-d3c2-4725-8401-a6489048ab96.md) · *ft*
 - [Accurately predicting the next crash is impossible](2cb927eb-b458-4512-8332-e64255f46db0.md) · *equities*
 - [Who should foot the bill for cyber scams?](577dff0d-b7a0-4bc3-a1b1-3ca828e5ba18.md) · *ft*
 - [Darkenbloom — a reckoning with Austria’s 20th-century history](f28814ea-f0a9-4f55-9386-0cb19744cbe1.md) · *ft*
 - [New eras, same bubbles: the forgotten lessons of history](abec3526-32ae-493e-bf59-2d30ccb4e50f.md) · *equities*
+- [Are boxy jackets the new blazers?](1d7cb725-4c41-4cda-9ebc-0937a5342633.md) · *ft*
 - [BlackRock’s billionaire bonanza](f3124868-0628-43fe-99dd-1de7816f0568.md) · *markets*
 - [US equities provide rocket fuel for record ETF flows in November](d312e5e6-e988-4125-9607-ca34e1bbcde6.md) · *equities*
 - [Pay UK bosses like football stars, says Lord Spencer](e9eaaa1d-1b98-4a86-ac8c-ea4ea9ce89d2.md) · *equities*
+- [Qatar’s $500bn wealth fund targets bigger deals as LNG windfall looms](463cc5cf-e991-4eec-9fce-6994190e375d.md) · *ft*
 - [US stocks rally set to slow as investor ‘euphoria’ fades, say big banks](8cc8fa3f-ce2c-463a-90a0-6cc4bb02c091.md) · *equities*
 - [The department of flags: Syrian rebels lay bare Assad’s corrupt state](7efc20db-6da9-47d0-96e3-94b0f230134c.md) · *ft*
 - [How can I ensure my business runs smoothly after my death?](3dcf87c0-04a7-41ef-8c39-90f19fbd2291.md) · *ft*
+- [Corporate France faces up to new era of political dysfunction](7480a80a-f23e-4203-a92a-35837ab04887.md) · *ft*
+- [BlackRock opens up private markets products to wealthy Europeans](b2640883-aba0-44cb-bdcf-1de8bd0065fc.md) · *markets*
+- [Naoto Fukasawa: the ‘super normal’ hero’s new design show](68f407b8-25f8-490e-8fe6-bcedbc40450b.md) · *ft*
 - [Microsoft’s Mustafa Suleyman hires ex-DeepMind staff for AI health unit](c41b9dec-d823-466f-a880-d223e3c34e19.md) · *technology*
 - [BP and Shell rein in electricity ambitions to escape ‘valley of death’](318e9615-e69c-4556-a961-51b52a4d9afe.md) · *markets*
+- [Mitch McConnell: ‘We’re in a very, very dangerous world right now’](11d29c2f-4575-4f33-9419-b7abca1dbf39.md) · *ft*
+- [Iran’s president urged to scrap stricter hijab law](52340451-2fa8-4b1f-9412-3159aef1c195.md) · *ft*
 - [The criminal’s ‘go-to cryptocurrency’ has a new friend in the White House](b3c5b67d-1df8-4417-8dd5-2c86d76d6392.md) · *markets*
 - [Julius Malema slams ‘back-stabbing’ Jacob Zuma as South African left reshapes](3070a75a-a579-497e-8d7a-acc50e2dc46e.md) · *ft*
 - [Mellody Hobson: ‘Most parents would rather talk about a condom than a credit card’](c09c3b2a-26fe-4cd4-951f-eef329cc776a.md) · *ft*
+- [The Wagner-style mercenaries plotting unrest in Romania](cb3e97fc-78aa-4aca-8138-f894f54e7212.md) · *ft*
 - [Obsessed with: Vancouver’s top-quality — and inexpensive — sushi](e5434fa2-23c8-4219-be72-93c0218fcbb7.md) · *ft*
 - [Transcript: Can Big Oil escape the ‘valley of death’?](1e491bd5-2b9e-4263-a90c-34757bb7bb69.md) · *ft*
 - [Chicken wing and Shakira-backed debt floods Wall Street](6a728858-df95-46cd-8748-04797f8c276c.md) · *martin-wolf*
@@ -36,15 +50,19 @@
 - [Transcript: What Trump’s presidency means for banking](ab906354-66f5-4c3f-8693-a83b79238059.md) · *ft*
 - [Everyone hates duration](270d38a3-a659-46b3-8070-39c15a5fdca5.md) · *unhedged*
 - [Clive Cowdery backs Labour’s growth policies after $10.6bn sale of Resolution Life](728b783e-aa50-4a40-a458-bf55ac89e132.md) · *markets*
+- [Klarna fined $50mn and reprimanded by Swedish regulator](b4526b6a-12aa-4270-a937-e367061eaf5f.md) · *markets*
 - [Court blocks The Onion’s attempt to acquire Infowars](8309b739-6ba4-44f0-89df-ac84f214eff4.md) · *ft*
 - [FTAV’s further reading](7872d61e-7c7e-4e05-9f9f-48802b4e83f5.md) · *alphaville*
 - [North Korea condemns ‘chaos’ over Yoon’s martial law bid in Seoul](58135798-2b39-4fe9-8ddd-9702238252cc.md) · *ft*
+- [Bain launches $4.3bn counterbid against KKR for Japan’s Fuji Soft](5a08d587-f0a3-4a87-8371-a7fd8cb7c2c4.md) · *markets*
 - [India’s second-largest renewables company plans Nasdaq delisting](68a10e10-b241-4089-923c-0f01d41e3245.md) · *ft*
 - [Winners and losers of Labour spending review](fed910d5-b76d-411c-855f-70f5f7ad5210.md) · *ft*
 - [Overseas expansion gives Japanese insurers a new lease of life](c2e672fe-7a84-4ddd-a69e-da409c4a9758.md) · *lex*
 - [Joe Biden to hit Chinese cleantech imports with more tariffs](4c5a4858-b47b-4535-bb4b-99738c50abda.md) · *ft*
+- [‘Race against time’: US struggles to respond to Syria turmoil during presidential transition](2b502d7e-4b01-4bb9-9155-485624aa195f.md) · *ft*
 - [Transcript: Martin Wolf interviews Larry Summers — Is Trump a threat to the US economy?](d5a18471-13cb-487f-a014-6061a96c0d7c.md) · *martin-wolf*
 - [Happy 400th birthday to the world’s oldest bond](5122706e-39ca-4bbc-95cc-373188a9b1c9.md) · *alphaville*
+- [Farmers gather in Whitehall in latest protest against UK Budget tax changes](14799367-7fc7-4be5-bdb4-0f30b55fbcf4.md) · *ft*
 - [Inditex pins hopes on Trump dollar rally as sales disappoint](30e9ddd0-efdc-4ce8-83bc-3f6222210b49.md) · *markets*
 - [St Pancras owner lays out plan to boost Channel passenger numbers](af50be9e-2a94-49a1-87ed-0f4b2f081b88.md) · *ft*
 - [Recipe Club: Bob Bob Ricard’s chicken and champagne pie](1677704b-4374-43f5-a994-69704f7bcedd.md) · *ft*
@@ -53,6 +71,7 @@
 - [Bank shares jump after UK court agrees to hear car loans appeal](a2e0becb-0280-444e-9d36-77b5e2d9f620.md) · *ft*
 - [The western myth of the ‘guy we can do business with’](f35b9bad-cf5e-4127-a2b4-a7b108d62fd9.md) · *ft*
 - [Fifa confirms Saudi Arabia as host of 2034 World Cup](fcc69d86-967d-43bd-ab8c-e8fc3da15198.md) · *ft*
+- [Winner Parmy Olson on AI: ‘It’s not uncontrollable’](c19b3120-aae5-443a-a594-48d7543daa6b.md) · *technology*
 - [Experts raise alarm over carbon credit risks](93e4cb37-911f-48b8-acc7-d308d2edab3a.md) · *markets*
 - [Hackers take a bite out of Krispy Kreme](7732e6ed-c07e-4520-833e-b858ba9bd432.md) · *technology*
 - [New prisons not enough to solve overcrowding, warns UK justice secretary](1b0828e2-5280-484a-ae58-4b591dbefcc1.md) · *ft*
@@ -62,6 +81,7 @@
 - [Macron eyes political truce to calm turmoil in France](edabd39a-fdc6-4609-a34e-252af1c7fbc6.md) · *ft*
 - [Exxon cranks up oil output despite fears of supply glut](bcc540dd-a022-4a08-83fe-a5459c432b36.md) · *markets*
 - [US inflation rose to 2.7% in November](aa6c0013-dbde-4fdc-a673-55e4f2ea76e0.md) · *ft*
+- [Macy’s cuts profit outlook after employee hid $150mn in expenses](1974b9ff-76fb-4496-bd07-b7e31c7ec98a.md) · *ft*
 - [Albertsons sues Kroger after calling off $25bn supermarket merger](0bac41ee-a0c7-41b6-945f-98d2924d8fbd.md) · *ft*
 - [The astonishing success of Eurozone bailouts](9ae38922-bb81-459f-83f9-2eaa4cb38fcf.md) · *markets*
 - [US CPI uptick not enough to derail a December cut](530189a2-a020-46b7-a034-d4edbd6869f8.md) · *ft*
@@ -70,8 +90,11 @@
 - [The Legends of Them theatre review, Royal Court — a personal, political meditation](559b15bc-fafc-4c4c-8816-a9bbd1e6dd9f.md) · *ft*
 - [Google races to bring AI-powered ‘agents’ to consumers](96ba29e6-cbc2-4da0-917b-8a2545c1cd00.md) · *technology*
 - [Sam Fender gives a tender and punchy performance at London’s O2 Arena](ca905c7a-ce6c-42dc-a9be-4e0c85b784fc.md) · *ft*
+- [Two shareholder advisers side with Boohoo in Mike Ashley row](6c2944d9-a4c9-4d6a-ac8f-6a49598b078e.md) · *ft*
 - [Business leaders warn Reeves about the impact of her Budget tax rises](19dfff61-8a5f-400b-a5a7-17d82c84c331.md) · *ft*
 - [Bank of England plans tougher liquidity rules for insurers following ‘critical gaps’](631105ed-a9ab-43f9-b733-9cbc513799b4.md) · *markets*
+- [Adidas headquarters raided for second day in €1bn tax evasion probe](429014fa-8e17-45ff-9744-a125afde3710.md) · *ft*
+- [New magnetic flow has potential to revolutionise electronic devices](29d07e5c-123a-49d2-ae12-79dda9395a78.md) · *technology*
 - [The case for a global defence bank](064b0685-9003-446d-806a-15015978dfed.md) · *ft*
 - [Ayatollah Khamenei defiant even as Iran evacuates thousands from Syria](e0c2ff31-3952-4d59-9d9f-5eb15968cb98.md) · *ft*
 - [Will Trump pull America back from the world?](ffe79bf7-3602-4ffb-a0cc-60787b3f4afd.md) · *ft*
@@ -83,17 +106,23 @@
 - [In defence of the office Christmas party](02e97859-a10a-440d-b103-9c5ad6a00966.md) · *ft*
 - [Biden administration split over US Steel deal](c86cebe1-6ece-42cc-9d89-65d96bbd69c6.md) · *ft*
 - [Warsaw’s QueerMuzeum defies anti-gay hostility in Poland](493017a7-a34a-479d-b943-827b33955048.md) · *ft*
+- [The AI agents are coming](a0e54dd5-b270-42cc-8c4c-18a0b8b3e6cc.md) · *technology*
+- [David Bonderman, private equity pioneer and TPG co-founder, dies](6b8b4c91-c464-4cf4-bb91-f7beb530156f.md) · *markets*
 - [Private equity firms Ares and Arctos buy NFL team stakes](40b83924-e331-4283-9e5c-7658eeac00ad.md) · *markets*
+- [More than 10,000 UK civil service jobs to be cut](3da3f025-e702-4e3a-9d02-ce092ad1a73a.md) · *ft*
 - [The Walmart Recession Signal is probably not a recession signal](9fb94dc2-16bd-4297-a0d0-0bd00ad40e89.md) · *alphaville*
 - [Going private will not cure Walgreens’ ailments](61921fa9-ad4b-4f44-8bec-f7dfdaa87052.md) · *lex*
 - [An EU-Mercosur deal worth ratifying](e4e514f4-dea6-43a5-aeb3-83956b563169.md) · *ft-view*
 - [Luxury real estate brokers charged with sex trafficking](a31f1edc-9fb9-4bae-b8ed-3c3282f4a825.md) · *ft*
+- [FBI director Christopher Wray to step down before Trump takes office](f14f0bb7-1d9d-497a-8931-b93aebdef9ba.md) · *ft*
 - [FirstFT: Nato’s European members discuss raising defence spending targets](fee60b50-bee9-4c22-9f42-dca74e93e5a9.md) · *ft*
 - [GM’s robotaxi dream has been prematurely clamped](7e819e60-a3dc-40aa-a36d-9f82043da8e4.md) · *lex*
 - [FCA looks to fill advice gap on pensions](ce980b58-8911-4dea-bead-1e8889676263.md) · *markets*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](031e1308-d005-406f-995f-c451fc027a1f.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](032eb330-bc75-44e5-a332-7106e4c6e8cd.md) · *ft*
+- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](10fb0304-698e-4144-881d-5624881f54ca.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](1a751060-6c34-4c89-96da-81f418771682.md) · *ft*
+- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](31ce9443-ca1a-4011-9e7e-498061409246.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](36cfc4a0-4bdd-4379-b65a-91073328cfb3.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](42e816cb-7f51-4ec6-8133-28e21c97ce51.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](4525c0e0-7e8c-4fab-bffa-556352171253.md) · *ft*
@@ -101,7 +130,9 @@
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](5afe129c-806a-403a-9a95-37e63168cabf.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](65dad660-3cf5-4d6f-9a19-1ec35fe26df5.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](682faaa8-817b-4b4f-9da7-c163237d08af.md) · *ft*
+- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](8249fc24-9fc9-4e1d-a179-ecda80626447.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](8aff1453-655b-42c0-b790-281b99f86d0e.md) · *ft*
+- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](94bcae6e-f3dc-4c20-89bc-b74c79bea184.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](96078a2a-eb6c-47b4-ade8-a5f8fde0c053.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](974b52e2-ee62-429c-9332-490769058c05.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](9848b7e9-cbfe-4261-82b7-f9eedb5da745.md) · *ft*
@@ -111,14 +142,19 @@
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](ad1c482c-911b-449a-ac05-3f71bd8068a7.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](ae3fd7b9-d64f-47f3-937c-7c5f561654dc.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](b05d689a-8c1d-4de7-aaae-71631c3c2f51.md) · *ft*
+- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](b1991346-aa01-4e78-809a-6373cae87bca.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](b827d58b-7918-4e58-9902-16dc5f373403.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](bd231a87-2aef-49fe-9eb6-0080185aef80.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](c10a145e-6962-44c6-a136-f449fef79d7f.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](c2ca9cf6-a5ed-4e63-8fca-636a9c9a2755.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](c980cba1-0962-4c71-b73a-637fd56e6a5f.md) · *ft*
+- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](d0b10c91-bc92-463a-9c05-cd3c26a9dbd7.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](d904c6e8-c9eb-4f09-b706-dd383087806c.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](e0319afd-82e2-45bd-b49d-327a7e5c4bf4.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](e70818a1-46e0-4a6d-8d42-d1cd14b29050.md) · *ft*
+- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](ebba499f-24d6-44ff-b110-9ca92f6ee9ae.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](ebd30f9e-5485-4196-b07d-20587bd7c117.md) · *ft*
+- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](f51731a7-2821-4434-b772-feab45796c20.md) · *ft*
+- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](f5a90ab5-8c8b-4be7-9167-2757c1f45624.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](f82a8530-b032-4e5b-9d63-9bbdc6d57e76.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](fda9762e-ca67-4c0a-8a93-2f06b98210cb.md) · *ft*

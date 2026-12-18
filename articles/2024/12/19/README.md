@@ -1,27 +1,42 @@
 # 2024-12-19
 
-100 articles · [December 2024](../README.md)
+146 articles · [December 2024](../README.md)
 
+- [Trump threatening more tariffs](340e4573-010b-4f12-b24d-ddd94d70a764.md) · *ft*
 - [Donald Trump’s tariff threat adds to fears over China growth](5e5aaef6-1f40-40ea-9cc9-1a4d0088101a.md) · *ft*
 - [FT Crossword: Number 17,924](4b83f29f-0fd1-416d-87a4-3d2ebd4f6fec.md) · *ft*
 - [Letter: One way Reeves can ease the burden on business](5ad2c8f1-0fd7-4485-b2db-c470f544db32.md) · *ft*
 - [Letter: Farmers gnash teeth while PE firms rub their hands](fea7c50a-58df-4b81-8f2d-03a443534203.md) · *ft*
+- [Letter: For MPs, getting re-elected is surely incentive enough?](2a386892-6ae6-47d5-a8aa-7f99ad0414d0.md) · *ft*
 - [Letter: Cash is still king. Assad took note — quite literally!](19edec1f-a241-4794-a02c-8fc4ac786460.md) · *ft*
+- [Letter: Fight to end cyber fraud needs more than a blame game](c1f35843-5fcc-45b9-9e81-ea77488f4729.md) · *ft*
+- [Corporate Japan is steeling itself for hostile interest](cc098eca-f63f-4576-87c2-530bc5214ddc.md) · *ft*
+- [Yen sinks after BoJ holds rates amid caution over Donald Trump’s impact](7e6ecad7-5e7f-4db2-ad93-f8c0c79114f1.md) · *markets*
+- [What 2024 taught central bankers](dc12ce5c-cea3-4650-b405-4623f4d6bf77.md) · *ft*
+- [Fear and euphoria in Damascus](d532a380-1773-4bf6-aebc-81b248da5e7c.md) · *ft*
 - [Israeli curbs on Gaza water supplies are ‘acts of genocide’, rights agency says](b6372031-2bdd-4182-8666-388e7a87906e.md) · *ft*
 - [FTAV’s further reading](011ed964-d406-472f-a5c5-ea25ee6ba11c.md) · *alphaville*
 - [A new year’s resolution for central bankers](c8592569-2b1b-47b7-a7e2-5b93536ecaa9.md) · *ft*
 - [US Homeland Security chief warns EU over effort to police AI](22fc36b8-5707-460c-9591-02f7b6f68d65.md) · *technology*
 - [EY wins first Dax audit client since Wirecard scandal](24631a52-717a-4cea-b96b-f345cd3bef32.md) · *ft*
 - [Italy’s Azimut and China Universal team up on Abu Dhabi ETF link](74532832-9d96-4a15-8648-3debdac8c6e3.md) · *markets*
+- [UK employers eye ‘competitive advantage’ in hiring neurodivergent workers](e692c571-b56b-425a-a7a0-3d8ae617080b.md) · *ft*
 - [The great Guinness shortage has lessons for Diageo](1cd9c09c-7dc5-486a-8aca-88f0d55fdc0d.md) · *ft*
 - [Show me your cat: why pets are community heroes](e8f85c25-da51-486b-8e4e-cb357390fd8f.md) · *ft*
 - [Viktor Orbán and the rebuilding of Budapest](f26dc2fd-31eb-4e6e-aeb0-aae59cb868b0.md) · *ft*
 - [A big, broad view of British tax](c4eb42a3-4d94-432d-a7fc-675b1556894f.md) · *alphaville*
 - [Stop pushing Zelenskyy into peace talks, warns EU’s top diplomat](6231f02b-9f6e-4054-a461-4c99e8e16f94.md) · *ft*
+- [The best films of 2024 to stream over Christmas](a54dcc3a-3117-4efc-a84b-7664b47a085e.md) · *ft*
 - [Ottimo raises $140mn in pursuit of ‘$100bn market’ for new cancer drugs](42c64dd3-1e99-44c3-8ee9-32628c01433b.md) · *ft*
 - [US fights Isis resurgence in Syria as jihadis try to regroup](320351e3-7dd2-4297-913b-81733513981c.md) · *ft*
+- [Why Van Cleef & Arpels’ Alhambra is Richemont’s lucky charm](ef77051e-a1f8-4ac0-a08a-0a457590eb2e.md) · *ft*
+- [UK military budget must rise by 56%, Ministry of Defence calculations say](42912734-5688-41ea-9194-d759c321da52.md) · *ft*
 - [Honda and Nissan’s drive to survive](57cd75a4-e087-4a66-9ecc-03de544d7424.md) · *ft*
+- [Lars Windhorst apologises to H2O investors for losses](b3aba38a-1128-4bd0-b21c-447721d4b13c.md) · *markets*
+- [FT Person of the Year: Donald Trump](553a1655-36c5-48ad-9d1e-fffd28bd1756.md) · *ft*
 - [The wondrous gift of open trade is given](727bc256-58a6-4674-93c5-c4970c3ae152.md) · *markets*
+- [Transcript: What 2024 taught central bankers](f6d3e227-ace1-430d-bc68-8d981e4aa692.md) · *ft*
+- [Donald Trump’s pledges seep into Federal Reserve’s outlook](4a3bcfac-f095-4ca9-9002-e0a5b3618dcf.md) · *ft*
 - [Dealmakers bet that Donald Trump will fuel rebound in megadeals](ad93c014-e083-488e-905e-f8f0076011d6.md) · *ft*
 - [A proper breakfast will get children back in schools — and learning](f587b776-f09c-4fa9-b723-323594d6eb73.md) · *ft*
 - [Draw your own chart game: how well do you know the jobs market?](543ca889-f8d3-4d88-a6b5-7eb5dd3f8d7f.md) · *ft*
@@ -35,70 +50,101 @@
 - [Bank of Japan holds rates and shifts to cautious tone as economic risks rise](9352dbb3-5a66-4673-b574-efafc786101b.md) · *ft*
 - [Huawei’s five-year fight and Kioxia’s long-awaited listing](041adb5f-b07b-403b-a387-acecba199996.md) · *technology*
 - [Spain’s Navantia to buy Harland & Wolff](189017f4-c7cd-424b-8e5c-bd3a58a25339.md) · *ft*
+- [Israel hits Yemen capital Sana’a in strikes against Houthi militants](be978549-0775-45c2-b75b-ca326c03f05b.md) · *ft*
 - [Dominique Pelicot to be jailed for 20 years in French rape trial](d8e52b2c-5117-4a76-b22b-bf42a805259b.md) · *ft*
+- [What I got wrong in 2024: part two](fefe5ccb-e089-4781-9725-919045a3c3f1.md) · *ft*
+- [Joe Biden makes final climate push to show Americans ‘still care’ about planet](bbdcf57b-7a9c-4308-9d1f-550f74ef7b7b.md) · *ft*
 - [Activist Palliser seeks to force Rio Tinto into reviewing London listing](e21c1a7c-e030-4364-a9b0-17b1da00b537.md) · *equities*
 - [Russian election meddling ‘nearly impossible’ to prove, says Romania’s president](743ad422-385a-4bcc-8325-e573bee042c7.md) · *ft*
 - [Trullo, London: ‘they deserve a properly raucous party’](f9488d2f-ab30-4c36-b597-b421393cc7b7.md) · *ft*
 - [The writer who gave us the bigger picture](9523881c-fd98-4bf4-bb8e-538100d1fd4e.md) · *ft*
+- [A Copernican revolution in EU economic thinking?](d29ceec0-f0a8-4ce0-81f2-1e1cb915e675.md) · *ft*
 - [10 great finds for all-year gifting](13c5400c-d9e7-436b-bf82-2a96a836fb10.md) · *ft*
 - [Investors only have themselves to blame as Jay Powell steals Christmas](24cf9b95-05ff-4d22-a284-6406c740f45e.md) · *equities*
 - [Bank of England keeps rates on hold as growth prospects dim](201b1486-1509-4b25-8284-13024fe80e9a.md) · *ft*
 - [The trends that defined the energy sector in 2024](554ebc54-2100-4df6-9308-f1fdd67e5648.md) · *markets*
+- [America needs an infrastructure revolution](72c7d2d4-fd11-48dc-b1d5-2d6765cd0467.md) · *ft*
 - [Time for Keir Starmer to remember he is first lord of the Treasury](365c3081-fd40-4be9-bc9d-e44438a1b6e9.md) · *ft*
 - [UK’s FCA to simplify disclosure rules for investment products](cbdba61d-e1c2-492f-82fe-de7603f557cc.md) · *markets*
 - [UK considers sending troops to Ukraine to train military](9731e5fa-a6f4-41f8-a971-5a381e883c94.md) · *ft*
 - [IMF 1 - El Bitcoin 0](1fb36fa6-e5f2-4072-92dc-f89fca49bedd.md) · *alphaville*
 - [Dovish divide at Bank of England as it holds rates](f6a65cfb-f68e-4409-b97a-5d02677bf797.md) · *ft*
 - [BT fights off £1.3bn UK class-action lawsuit](1a948d8b-3cb7-4237-90cb-d9f0c95d1bd1.md) · *ft*
+- [Candidates to lead Olympics body call for a shake-up of its business model](c58173c9-8a13-4889-aefa-bbbb239cdb3c.md) · *ft*
 - [North Korea stole $1.3bn through crypto hacks in 2024](4ed7ce45-a653-496e-99a6-ade9c21f9908.md) · *markets* (technology)
 - [London’s loss of stock market lustre is a question of liquidity](4f556f92-5099-4c0c-9b78-df5434e65f4e.md) · *equities*
 - [Keir Starmer’s aides held talks with Donald Trump’s team on US trip](a3e2c1c1-f34f-4880-ab20-0fd1baeccf14.md) · *ft*
 - [At 82, Paul McCartney still commands the stage](20db727e-3efd-4c08-af8e-236e31f0a0dd.md) · *ft*
 - [Donald Trump’s presidency looms over the Federal Reserve](65ac3baf-b585-430f-83d9-c7c2fa6b7a0b.md) · *ft*
+- [Smart ring start-up Ōura raises $200mn as valuation leaps to $5.2bn](48a9d56d-73e5-448a-8254-8aaa02954270.md) · *technology*
 - [Alas, Blackstone has made another fun-washing Christmas video](20eff4f5-9556-4b83-b079-c893ce1eb831.md) · *alphaville*
+- [What are the bumps in the road to a Honda-Nissan merger?](8ef0398f-e261-48d3-be04-5af48e0e1f54.md) · *ft*
 - [Vladimir Putin denies Russia was defeated in Syria](21ef79ab-e546-4968-85dd-b4c668afb467.md) · *ft*
 - [City minister Tulip Siddiq named in Bangladesh corruption claim](bcc8d624-3234-47f8-b386-56de1e41a612.md) · *ft*
 - [England’s water wars hose just about everybody](36376863-efb2-435a-a468-4b8d5daf96c3.md) · *lex*
+- [Jim Ratcliffe’s Ineos invests $100mn in Manchester United](032e887e-4ea1-4841-826b-1487e05010ae.md) · *ft*
 - [Quizmas special: Political Fix’s nerd out!](cf545764-493e-4735-aad0-249282d70e1a.md) · *ft*
 - [Security guarantees without US not ‘sufficient’ for Ukraine, says Volodymyr Zelenskyy](6b46bac8-fabc-4f83-93d2-2d0607357da8.md) · *ft*
+- [Soho House shares surge on offer to take it private](c2bc3b5a-446e-41b6-a21a-aa493e26c18f.md) · *ft*
+- [Trump prosecutor disqualified from Georgia election case](8515d439-1034-476d-bf7a-c0ceabbf6d70.md) · *ft*
+- [Syria’s largest refinery stops operating as Iran oil flow ceases](9d65fb40-a389-42ad-b9c5-42533a276dde.md) · *markets*
+- [The wonderful, horrible, madcap world of the Christmas movie](be159fb5-7552-4601-a7e6-678fc3717acb.md) · *ft*
+- [What to watch, listen to and play this Christmas](ff3d5892-f69b-4dd4-b904-e426c762bb50.md) · *ft*
 - [FCA apologises for delay in shutting fraudulent peer-to-peer lender](bca438f4-23fb-46c4-b7b3-e7c9999792ed.md) · *markets*
 - [Charities are often overlooked when it comes to Budget impacts](d3625dbc-78de-4ed1-bbd9-cedf10815924.md) · *ft*
+- [South Africa’s Eskom faces ‘existential problem’ as local councils fail to pay their bills](a2ebf9f5-705f-497a-b2b8-e0a861cb4938.md) · *ft*
 - [FirstFT quiz: the week in news](16be637a-4e8e-48bf-a6db-88c0035dc68f.md) · *ft*
+- [Big bets on AI point to venture capital industry’s shift](509feb0e-1fe3-4838-818c-cb33b49008bc.md) · *markets* (technology)
 - [Why UK water regulator’s decision on bills is set to stoke turmoil](921610e9-0604-4ab4-9ac3-cc8ee9292789.md) · *ft*
 - [Sudan’s unfolding humanitarian crisis](dedeedba-9a56-463d-a998-b853f928abfd.md) · *ft-view*
 - [Thérèse Coffey and Rachel Maclean in line for peerages](b5a19dab-be1d-4037-b586-bdae592c6876.md) · *ft*
 - [US government shutdown looms after House rejects Donald Trump-backed funding bill](c42ec427-307a-4fe2-a4b7-9a1fce2de30a.md) · *ft*
 - [Renewed inflation fears stalk central bankers as markets shudder](d59cef91-b3a8-49fe-ab89-51e213fa0cd8.md) · *ft*
+- [US diplomats meet Syrian rebel leader in Damascus](f150e757-75ed-4846-898c-898e4865d54a.md) · *ft*
+- [Northern Ireland politicians object to an EU law applying in the region](3ec072d9-06e1-4070-9d6b-ebc897951f50.md) · *ft*
 - [Lord Peter Mandelson to be UK’s next ambassador to US](c71d46e4-20b6-4c0d-8051-4480982c21c2.md) · *ft*
+- [Rate drop, market drop](c8ba34a6-aca5-4da8-a71b-bd89cb3bee4f.md) · *markets*
 - [Walmart pushes back climate change targets](6e736f15-e1c6-4e29-ad4c-1f7b3d68258a.md) · *ft*
+- [FirstFT: US government on brink of shutdown](ed6ccd63-ee2c-4df3-b683-4651f1a93140.md) · *gillian-tett*
+- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](03cca11a-f110-47ad-b879-886474f31236.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](078b41f3-8c8c-4036-94fe-828cf1162550.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](0bc4866f-1dd3-4908-a372-4f8b82df9b80.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](11035373-8274-44ef-b8c4-200251973a84.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](13f57620-92d9-40bf-b6fd-851618058e9e.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](204f3f35-dc89-4978-a9d2-e3b78aa0eb64.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](20563faa-dda7-4014-9b2e-f756a82d312d.md) · *ft*
+- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](2270df7f-7f56-41ee-b8a7-da70e1fcd86a.md) · *ft*
+- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](28d4c2d4-6bbd-4002-a7ca-0e17fcdd23a0.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](42f52d6e-81a7-4e71-b658-a2532fe94480.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](4aae44eb-70ad-455f-a5f2-712d38aac646.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](51e2cafa-407b-4118-a17e-97ad6d2af228.md) · *ft*
+- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](52cf7106-d83f-431b-abf8-d98759464c53.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](54e03093-89a0-4af6-afd3-e143712890bb.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](56bd74a4-a1ed-48e2-ac95-290dcf3e0f0b.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](5d9e1e49-e13f-4b85-9a69-9d870bb10ea6.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](61e38d70-d344-4f19-b966-6427d135bb05.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](6ab525cb-bcbe-492c-904b-1591caa77682.md) · *ft*
+- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](6b333323-886b-4ace-a585-dd9d0ff62254.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](75a66b23-1281-4eaa-9881-2038e3e7b8f8.md) · *ft*
+- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](794f58f5-ff3e-42e6-9ff9-a409363399eb.md) · *ft*
+- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](7bc93c69-bea1-421b-b351-cc64d3af6ba5.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](86b9ca0d-d810-458f-8e21-4b2d92ffadfe.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](89a1e74b-59a2-4404-aa05-5e02ef1fecb6.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](9988364f-5507-4206-a82f-7b146e573f6f.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](a278c727-1353-4566-87e2-84bea27c3fa6.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](a813baf3-74f6-4da9-8335-7abef1c7a833.md) · *ft*
+- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](b6c20aa6-f6b0-462c-bdc6-b798ec57346c.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](bc2f65cd-0dca-4128-909b-07f1b408733e.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](be9ca78a-8c3f-4681-9787-457f2be11b54.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](c287dfd7-b517-4335-b487-a6ff41d5f2c1.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](ce6a31b1-c653-4b65-b4ad-e2f3a03a6976.md) · *ft*
+- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](cfe95733-76ee-429a-bc34-30fa6b7bb206.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](d4cb2e2e-bede-4b64-beb5-0a53d6ac3ad0.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](d998fb22-b65d-4498-9833-c41544827a04.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](edc1676c-0964-4430-95d7-23d04bc12b20.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](ee836102-929a-49ac-aedb-8e58b34ac232.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](f9eb6ed7-55bb-45c0-9e1d-6ed284198150.md) · *ft*
+- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](fa073773-f951-4dc2-8881-e9284dd26f5e.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](fd72ba17-27fd-4fba-9166-3d07e09d716e.md) · *ft*
 - [Transcript: Rate drop, market drop](a7519d59-1ad1-47d7-be9b-b786672b3dc8.md) · *ft*
+- [Sigourney Weaver stars in a bleakly spectacular The Tempest — review](00e3e54e-ba2f-4413-9c52-fbe1da1c81d4.md) · *ft*

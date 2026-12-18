@@ -1,6 +1,6 @@
 # 2024-10-10
 
-159 articles · [October 2024](../README.md)
+162 articles · [October 2024](../README.md)
 
 - [Letter: Why does awareness of flood risk remain so low?](780cdc81-a3e9-4142-90e5-729289c49d0b.md) · *ft*
 - [Ex-PM Johnson’s biography in shops](f908e9a4-cfc2-4d37-b096-c78b8400efb3.md) · *ft*
@@ -33,6 +33,7 @@
 - [China stimulus unleashes ETF buying spree in US and Europe](4ebcd960-87b3-44b8-91fb-1103c29224a8.md) · *equities*
 - [Would you trust a self-hypnosis app?](9aac22f6-aa24-4577-96b1-9f154ea964d1.md) · *ft*
 - [Where I write . . . Mariana Enriquez channels the spirits of Capote and Dalí on the Costa Brava](be5f1497-7974-4eef-b887-fe9b6dd1650b.md) · *ft*
+- [How long will Israel’s war in Lebanon last?](3f7a928a-31a9-4d14-bd4c-4128d9ce2a35.md) · *ft*
 - [Jumbo, the design duo who’ve turned dumbing down into an art form](8b4c76d5-a765-4670-a514-48007cb5bd61.md) · *ft*
 - [How Russia’s ‘shadow fleet’ gets its ships](b9dee3f3-c2f8-4aa1-b0d9-d207f815b6e5.md) · *markets*
 - [Rise of ‘mega trials’ fuels fee bonanza for London’s top lawyers](4015881a-2bd7-4302-b28e-677fb9127704.md) · *ft*
@@ -105,6 +106,7 @@
 - [Florida surveys wreckage left by Hurricane Milton](df240556-a957-4103-9e65-c51d8abf49ca.md) · *ft*
 - [Starboard plotted a campaign against Pfizer’s chief. Then a blank email dropped in his inbox](2c9bfa53-9c58-4d29-b98d-73ac636443be.md) · *ft*
 - [Cheapest UK mortgage deals hit by rise in government borrowing costs](1b78780f-e372-4b59-a1c5-659d5fd9a52a.md) · *ft*
+- [Ex-Darktrace head Poppy Gustafsson named UK investment minister](a08b1b32-4bc9-44ce-b7af-b70dda0e187f.md) · *ft*
 - [Labour must keep listening to business](aa60ebd7-0c1e-49f2-8059-e6f9cef682e5.md) · *ft-view*
 - [Private equity groups’ assets struggling under hefty debt loads, Moody’s says](c32bc4a3-b73b-42ab-a651-5a029d59e41c.md) · *markets*
 - [Former UBS chief Ralph Hamers joins AI wealth management start-up](d1634797-0b52-4bd5-bf5c-94f8ae9849a1.md) · *markets* (technology)
@@ -115,6 +117,7 @@
 - [TD Bank to pay $3bn in US case over money laundering lapses](4bc11e6d-ce71-4c64-af8d-4301c84fe6d1.md) · *markets*
 - [Labour’s workers’ rights bill: a ‘sea change’ for UK employment?](74606575-be55-4d6b-810d-c749504f217d.md) · *ft*
 - [Iran warns of potential change in nuclear doctrine if Israel targets facilities](7578c164-eb23-4bb8-af8c-95dcc810a874.md) · *ft*
+- [Novo Nordisk, Eli Lilly and the GLP-1 economy](34c281a4-30a7-4c1a-8b26-6f5a31beeb5c.md) · *markets*
 - [FirstFT: Musk unveils ‘Cybercab’ but no word on budget Tesla](3ba6fdb9-ca46-4eb1-869a-ef3d727417be.md) · *ft*
 - [CD&R beats rivals in pursuit of €15.5bn Sanofi consumer health unit](7f300ac9-8057-4766-8c46-e64fd04f3864.md) · *markets*
 - [Transcript: Novo Nordisk, Eli Lilly and the GLP-1 economy](dcdb1169-d020-4e3f-987c-321b5910c1d1.md) · *ft*

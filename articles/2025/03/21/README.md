@@ -1,20 +1,87 @@
 # 2025-03-21
 
-16 articles · [March 2025](../README.md)
+83 articles · [March 2025](../README.md)
 
+- [7-Eleven and Circle K owners line up US stores carve-out as part of $47bn takeover bid](2d0cef06-9406-4be3-8003-b9c46dbce6a8.md) · *ft*
+- [Transcript: Dour Fed, cheery market](ff5075d8-4b25-4331-b3cc-b6730c67e178.md) · *ft*
+- [Letter: Can Reeves break out of Treasury tax straitjacket?](a03557bf-1ff3-4fc2-87bf-4d02979881a9.md) · *martin-wolf*
+- [Letter: How Indonesia’s textile and rubber exporters feel tariff turmoil](93ed1780-d077-42d1-9c3b-4655d1f685d2.md) · *ft*
+- [Big Tech under pressure to act on data centres’ thirst for water](65fff689-bd47-4c15-bdb8-083e5ccd84dc.md) · *technology*
+- [Winners and losers emerge in Australian water rights system](d0736633-2b28-4ba8-8585-6f81b6f54326.md) · *ft*
+- [How a glass of recycled sewage helps on water shortages](031ae380-22d2-4f16-b8f4-db4893940b0f.md) · *ft*
+- [Mismanagement turns up pressure on South Africa’s water system](ce99564d-f787-46c6-a6f8-f5e72c7882a5.md) · *ft*
 - [Tin hats on, investors — and consider the cockroach stocks](74fb6fdb-f94e-488e-897c-0e5b34f038a4.md) · *equities*
+- [How the UK beat the US at restaurant tipping — Marina O’Loughlin’s new column](33d60b47-9f78-47ba-83b4-d5684fcb4d81.md) · *ft*
 - [Nvidia joins the league of extraordinary spenders](6cadd239-047d-4035-89db-9187dab3c49e.md) · *lex*
+- [Transcript: UK races to avoid Trump tariffs](71366f64-1e1e-4944-924d-b63f9c47fb9a.md) · *ft*
+- [Supercharging Finland’s lighting heritage](cd5c47e8-b7e5-4bd7-b0e9-5e8cd426ff56.md) · *ft*
+- [Polish wine is often excellent. Why is it so hard to find?](d3e29548-2316-49ec-9ec5-8e17a37421f3.md) · *ft*
+- [How restaurant hype happens: a tale told through booking data](7b63e375-4ecd-4d2b-aef4-ca5156f338e4.md) · *ft*
 - [Why a weight-loss drug could become a geopolitical bargaining chip](27611730-af18-4540-92de-acef2b3209d9.md) · *gillian-tett*
+- [‘Snow White’ remake drags Walt Disney back into the culture wars](5c5c775a-7720-46bd-ae04-63825193b480.md) · *ft*
+- [Do you speak modern emoji?](624cf0bf-d46f-4762-841f-594dc6201dbe.md) · *ft*
 - [Dollar slump magnifies stock market pain for foreign investors](e2ae5b64-4705-408f-a012-5cbcae0027c7.md) · *equities*
+- [Spring food & drink special: the experts are here](502338fe-a5c2-4deb-adb8-ac60bef4ebb4.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](02f02666-7253-4b08-b97a-dbd3859d768d.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](11fb80eb-3016-4390-9c76-8b068988b8f1.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](179e3463-40ec-44ef-831c-5da8b4f1bf37.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](17b6916e-f5b0-41d4-8381-27501294ad04.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](2a193548-9f94-428d-afac-7f4e02a7d318.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](2a445620-aecf-410a-a0ae-60d7165957cf.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](2cb68518-f3f0-47c6-819b-18e27f4f8a37.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](2ed0673f-d0c6-4b74-a396-8ac6cd9ce504.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](40d234df-a290-4075-bca6-21b900824c54.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](419a0adb-923d-46bc-8c4b-81a6f189d959.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](4e81d64b-b51c-433f-8dfc-7e5f12ba2987.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](5866a5b1-3f17-4fb9-95a2-38830b2b108f.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](5993e197-d11b-46d3-8e56-2ea85e03acfc.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](62ad1176-7876-4711-ad79-5811560ef598.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](773eb536-9e0b-4576-a844-ac1a0603b15d.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](7d4c11e4-6816-42e4-8b0f-d0a161b213ec.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](8a222938-3c4d-46cb-ae4a-62170582d623.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](a3fb1c5a-a945-4ced-a962-46f4860b5408.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](a836b1fd-3167-4c59-899b-9359a59cecdb.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](ac1d642b-d045-4d6e-9e2a-f4676f62ed7b.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](ac4423de-d22c-443b-b80f-0160c1e3c35f.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](b071b778-2357-44bc-b199-5c58d994eab3.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](be089703-772e-4a1b-9660-ed8aa2240dfc.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](c7999204-4d66-4099-84a6-81ce89b7905d.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](ce13be96-19f1-4579-a868-701365f48617.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](d261ad02-e488-4c86-8fea-361e7727004c.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](e1e32703-1d61-409e-8e52-c5b59d0a4be3.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](ecbc204c-337f-4752-ad10-0d8908473db6.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](ee4303fd-c0e8-4bcf-923f-5f41fe81bbfd.md) · *ft*
+- [Heathrow closure as it happened: Airport closed after nearby fire causes power outage; Travellers face further disruption even after site reopens](f7b0b11d-81f1-47f4-b110-7f5fc2b06c29.md) · *ft*
+- [Demands for EU joint debt as leaders seek even more cash for arms](410b4699-b0fb-4a8e-9213-4ffccad2271c.md) · *ft*
 - [Danke memes: have Eurostonks finally found their rizz?](999998f6-c71e-4cdf-980b-53381b6e235b.md) · *alphaville*
 - [FTAV’s further reading](a32329ae-0149-4611-8c2b-5f86918cba9e.md) · *alphaville*
 - [Bessent’s debt dilemma](ec80497d-d7ff-4866-8d5c-26dc8bec8d39.md) · *unhedged*
+- [South Korea’s biggest defence group plans $2.5bn share sale to expand overseas](994a0a80-414f-442f-bf41-f2dbde5a04ca.md) · *ft*
+- [Douglas warning on weak demand fuels 22% plunge in beauty retailer’s shares](6e580b42-ca5f-43cf-8f88-556d981a9147.md) · *ft*
+- [Spring Statement will lay bare impending policy trade-offs](f63c7eab-9ce3-453d-a086-362879c35756.md) · *ft*
 - [FTAV’s Friday charts quiz](ab08193d-16f0-4a43-843d-29882f4c6fdf.md) · *alphaville*
+- [CoreWeave tests investor risk appetite with $7.5bn in looming debt repayments](163c6927-2032-4346-857e-8e3787e4babc.md) · *markets* (technology)
 - [Recession watch 2025](688ef7d6-3979-49f0-ad5e-d6746dd48e8a.md) · *alphaville*
+- [AstraZeneca to invest $2.5bn in China after scandal](3f1a9c29-2f69-4490-94d1-a990605a7b41.md) · *ft*
+- [‘I don’t want to shower with Nazis’: FC Bundestag in crisis over AfD players](0d43970a-e3a6-4871-820a-18e5736f5572.md) · *ft*
+- [FT Weekend Quiz: Walt Disney, Stephen Fry and John Keats](68986dd4-e241-4562-945c-d571f65ccd7c.md) · *ft*
+- [Binary Puzzle Number 50](a774c0d9-8f00-45e2-8213-0fb8fa853b38.md) · *ft*
+- [Postcard from Zurich: all aboard for the floating cabaret](7c5bad41-b135-4dd6-bbdc-b8f9204ba09d.md) · *ft*
+- [Is selling the family home worth the heartache?](8b884b04-ee01-43cb-a4b1-d048ce8cd2f3.md) · *ft*
+- [UK should ‘ideally’ not have ‘any’ troops in Ukraine, says Kemi Badenoch](fac609fc-f1fc-4e26-ad92-84cf23a234f4.md) · *ft*
 - [Saylor’s Strategy, and the trouble with Strife](20984de7-4a63-4919-979f-04245de33592.md) · *alphaville*
 - [S&P 500 snaps four-week losing streak](0fa35047-d707-412a-a05f-a62d3eb18bc7.md) · *equities*
+- [Trump drops Paul Weiss order after law firm pledges $40mn of pro bono support](22bafadb-4ee1-46fa-bbbd-5414cb6d484c.md) · *ft*
 - [The dizzying shifts in the global economic narrative](a97dc91c-d5be-4f4d-b9e9-bf984735421b.md) · *equities*
+- [JPMorgan changes DEI to DOI as companies respond to Trump assault on ‘equity’](63e9b613-a317-473e-9edf-9c2830f2c5f3.md) · *ft*
+- [French government ousts head of nuclear power group EDF](c822f4e4-c15a-4038-aad4-a7151629277d.md) · *ft*
 - [Mexican stocks deflect Donald Trump’s trade blows](9019198f-a48e-4b17-8989-d5d0a47bf927.md) · *lex*
+- [US to probe Chinese telecom groups it suspects of posing security risk](6a8a681a-f86a-483b-8e75-fd773376c2c3.md) · *ft*
+- [The non-dom brain drain is starting to hit the UK](1e4e4fb6-a0ee-4764-9197-e982c4c212a4.md) · *ft*
 - [Elon Musk urges Tesla employees to ‘hang on’ to their shares](12da5460-3837-4f09-9cf3-b6656afa7b0e.md) · *equities*
+- [Boeing wins contract to build next-generation US fighter jet](a656cc97-0522-4b7c-89e8-cd48a1663624.md) · *ft*
+- [Why we should all be Marxists](29989c1c-ae15-4ac7-b105-12f5b6b8e4ad.md) · *ft*
 - [Europe still needs to earn the confidence of investors](4594970a-443d-4810-a27b-7ae6083cacc9.md) · *equities*
+- [Transcript: Austerity redux? Spring Statement lookahead](142efaa8-8ec7-4d41-9c3a-e3f97436d710.md) · *ft*
 - [StubHub plans IPO in new test of Wall Street appetite for tech stocks](564579ba-1c1f-4df7-ae04-82861eb3de74.md) · *equities*
+- [US bars former president of Argentina from entering the country](5d082147-6961-43c8-9204-4194643d9c37.md) · *ft*

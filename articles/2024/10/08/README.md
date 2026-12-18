@@ -1,6 +1,6 @@
 # 2024-10-08
 
-153 articles · [October 2024](../README.md)
+154 articles · [October 2024](../README.md)
 
 - [Nobel Prize in medicine awarded to discoverers of micro RNA](b102a5b6-3b1d-487f-b11d-6d2a6d006a46.md) · *ft*
 - [Kamala Harris rules out bilateral talks with Vladimir Putin on ending war in Ukraine](b5570512-dc07-481b-a6c2-74e9adbb7ec4.md) · *ft*
@@ -92,6 +92,7 @@
 - [Pension funds call for UK fiscal rule change to spur investment](fa692bf4-509d-4e84-a502-f2b1cd0cc3e4.md) · *ft*
 - [Chevron in talks to sell Texas gas assets to Tokyo Gas for up to $1bn](1181b6f0-10a9-4905-b6d0-4a4c110492ef.md) · *markets*
 - [Activist Elliott says its long-term view on Anglo American is ‘very much intact’](628f0b58-20a7-438b-95a6-d04982cfb403.md) · *ft*
+- [Abu Dhabi writes off 9.9% stake in Thames Water](6a86cacd-f0f6-484f-b820-1e10d5d2dc4a.md) · *ft*
 - [Mexico’s new president announces security plan amid wave of violence](f35a0040-3dc2-4f71-9710-3f3428585268.md) · *ft*
 - [A conscious way to shop for beauty](de19a8b2-0b6f-41cb-865f-a8ece70a751d.md) · *ft*
 - [Markets send mixed signals](cef68526-1d81-4fad-b9ca-81da7f5bb8b7.md) · *markets*

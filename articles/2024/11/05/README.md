@@ -1,6 +1,6 @@
 # 2024-11-05
 
-314 articles · [November 2024](../README.md)
+320 articles · [November 2024](../README.md)
 
 - [FT Crossword: Number 17,886](3f670d8a-9adb-492a-b663-b33593af4c67.md) · *ft*
 - [Letter: America decides — and your columnist is on the money](152874bb-0c30-4c81-a37d-cd40a92c6ee5.md) · *ft*
@@ -52,6 +52,7 @@
 - [Six of the hottest tickets for the EFG London Jazz Festival](a31b4747-1651-4dc6-afee-796bf835ec17.md) · *ft*
 - [Budget to benefit less affluent shoppers despite hit to business, says Primark owner](0ea18cda-db5b-4823-90d8-4f7eb159b61b.md) · *ft*
 - [State Street says it is ‘shopping’ for a private credit manager](4eb93b34-6eb1-4e4a-a3c6-92357524a92b.md) · *markets*
+- [Timeline: the twists and turns of the US presidential election 2024](1010cf62-932e-4a19-9510-f5033c1c7fa5.md) · *ft*
 - [Dealmakers will celebrate demise of Biden’s bold experiment](2919d92f-dca3-4e6b-8812-34ab5c6900b6.md) · *lex*
 - [German gas importer Uniper starts repaying €13.5bn bailout](cd52041e-b900-4147-9a4c-a5a2ad1cb55a.md) · *ft*
 - [China’s premier defends free trade on eve of US presidential election](a15ff02d-26a3-4544-826a-bc01492925f5.md) · *ft*
@@ -148,6 +149,7 @@
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](5785647f-ae6d-49fa-984f-4d88acc03659.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](57e28ec2-6d51-4886-9f08-04b1c10f7d69.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](598695b2-4542-4d85-a5cb-218fb54ad343.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](5992ae81-81e4-46c3-b93e-bd787fbf559e.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](59e3cbc3-f7cc-45a8-af65-bc2cdf5fca6a.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](5ab183be-a5a6-471f-8a6e-607689d324d9.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](5baf7dd3-a5ce-4010-bc82-f0b22b94015b.md) · *ft*
@@ -211,6 +213,7 @@
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](aef14667-e286-485c-8be4-e36f40fd74d3.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](af494afe-b425-4c3a-8f25-c3bb588cf501.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](b015e894-566b-4a95-a73d-2a364eea3d96.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](b01fb4a2-e8d8-4d5c-8d59-5847eabf7b78.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](b03a50b6-fdc4-4e7e-bea8-5c0552e60d36.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](b08def28-bfa6-4a66-8b8f-eeaf621242c7.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](b1f42791-2de8-4940-a3b8-5e3c0d3bc28b.md) · *ft*
@@ -242,9 +245,11 @@
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](cfd2eb18-73f5-479a-94ad-08c5e39755e4.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](cfd5cf18-78b0-4b94-80e9-9668346b3e7e.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](d2c8f91f-3f5b-472f-a4a9-a08306b8334e.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](d417a17b-04e9-476c-ab18-e537cd346a8c.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](d4660cbb-d9c2-462d-bda9-75424347aab2.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](d4de4547-5c25-455d-a0a7-11bc77c51047.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](d5b7fe78-6dbe-4282-abda-793fdd80944c.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](d68824ac-a6a7-456e-8c4e-8e8c2fdd5ba0.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](d6d4ad68-83b1-4f10-b0df-f55936fdcc3a.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](d723b761-8ecc-4059-abc5-89a904e1fd07.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](d8e90c85-ed73-47ad-baf6-5fc50565f8a8.md) · *ft*
@@ -273,6 +278,7 @@
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](f61fd0ef-6e39-447b-8c39-4bfdea56095d.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](f7172c7a-2743-4f2a-ad34-5995e98329a6.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](f83fcbba-0db3-4127-a698-ec680339d9f6.md) · *ft*
+- [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](f9074580-e018-4855-92a8-4114f1b8e200.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](fbb97f19-7edd-47e3-9cd0-c108828af986.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](fbd20260-492b-4d15-bb70-3382bd3ac010.md) · *ft*
 - [US election 2024 as it happened: Trump returns to presidency in historic victory over Harris](fbd93cdc-a2ac-4d53-a837-915b8405d73c.md) · *ft*

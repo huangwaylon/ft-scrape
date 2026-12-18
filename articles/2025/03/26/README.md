@@ -1,16 +1,59 @@
 # 2025-03-26
 
-12 articles · [March 2025](../README.md)
+55 articles · [March 2025](../README.md)
 
+- [Letter: BII’s investments are a key part of the British aid effort](af1adfff-6e2e-495c-9752-51cda537e9ba.md) · *ft*
 - [Spring Statement highlights tough UK economy](6ac99946-50c6-4f0d-86ff-6e78feeeef26.md) · *equities*
+- [Earrings a drag? Stylish hoops that aren’t a stretch](d020377d-d4cb-43d5-9e56-73baaeb63105.md) · *ft*
+- [Italy’s Pirelli pushes Chinese owner to cut stake amid fears of Trump freeze-out](2a07ecb8-dc9e-4cc4-ad40-1b3fb5ac9a6b.md) · *technology*
+- [Inside Russia’s Gazprom: can the ailing energy giant be revived?](5da44f55-d28a-4965-b7a5-bf014d685036.md) · *markets*
+- [Tokyo frets about durability of US alliance ahead of visit by Pete Hegseth](9a06e9d8-ca9a-40da-a173-62beffbc444f.md) · *ft*
 - [FTAV’s further reading](2bd2daaa-43cd-41b6-8f30-cb768153201d.md) · *alphaville*
 - [There is no Bessent put in the Treasury market](9bae4b4a-c8e6-4d32-8f87-a55a582e0919.md) · *unhedged*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](00af9f4a-88dd-4b19-9957-ebf3138e4977.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](30932bbd-dd97-45a8-856c-410d347f1ccb.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](38d4bc80-74e0-4eb5-8da3-831edd308f58.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](40ef38c5-6616-47c1-979c-72b39d53f486.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](4336301e-cb3d-4100-a513-85eaca73d84b.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](50cad537-7d92-43d7-bcdf-14a213a984d8.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](531b5b9e-1b28-4b87-8fdb-4b5d6b59b33d.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](6703b534-36f3-442c-9934-0d9c3661182f.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](689969c6-6a6f-40c9-a957-acf352749228.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](6f57b0f6-9afb-4441-857f-828e65aa570d.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](762e6eff-90a0-49d7-b059-7d20377406ae.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](89bf10ee-ab36-4181-8b6d-747ce65586da.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](951067e0-3fb4-4dae-8d18-eda4786871f3.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](9840c702-988a-4a67-823b-cec59fca37dd.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](9de98961-2ced-4c8b-a03e-d277b34ebbe7.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](a65af4f2-5df9-4d7f-ad5d-29e54971384f.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](b3841aed-c3d1-42ba-98eb-969687e66d72.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](bc12dc47-e830-42cb-8742-31fc149e720b.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](c122b75c-6ad6-4784-bc1e-c44453be6ad4.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](c2272227-48c4-42de-9651-c2e9041f3420.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](de881fdb-ad50-43e6-881f-3ac00081c634.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](e1e6fd5e-f4d1-4fd0-baa3-f63116021053.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](f8b020f4-8da3-4e7d-9629-271395952549.md) · *ft*
+- [Spring Statement as it happened: Reeves announces £14bn plan to fix Britain’s strained public finances](f95f7876-de53-4e59-b3fc-badb076aa19a.md) · *ft*
+- [The global leaders rising in the polls as they battle Donald Trump](c02aecc2-7a47-4272-b6da-7baca0005ae2.md) · *ft*
 - [China’s developers start to climb out of their self-dug hole](c5eed831-0a68-430e-98fe-8f55703b906a.md) · *lex*
+- [Porsche family vehicle eyes defence shareholding as third ‘core investment’](886132e9-d78d-414a-8242-db14c6159bcf.md) · *ft*
+- [Axel Springer board member resigns after accusing Politico of leftwing bias](d681fff2-2352-482f-b604-de9e335d4325.md) · *ft*
+- [Commodity traders complain about cost of Trump ‘tweet-driven’ uncertainty](6271d951-d9ed-4a48-8c14-e69905481185.md) · *markets*
+- [US discount retailer Dollar Tree to sell Family Dollar chain for $1bn](d6590563-0077-43f8-80a6-9ae305158772.md) · *markets*
 - [Do we even need bond term premia models?](602e7e6b-fd0f-4095-a6dc-67a2a7367e63.md) · *alphaville*
 - [The OBR stays average](b84b6fbc-9f52-4926-ae67-0c178c3d9f94.md) · *alphaville*
+- [Reeves’ repair job avoids tax increases — for now](cc19dfbf-8216-4a42-a26b-9236147d3d65.md) · *ft*
+- [Insider’s notebook: What’s it like working in a ghost kitchen?](73b27df8-07a7-4050-beff-b88a787ad485.md) · *ft*
 - [Japan plays host to a clash of capital and culture](ec04c487-1e67-4a3b-9c39-cc6c94d401e1.md) · *equities*
+- [Brazil’s Bolsonaro to stand trial over alleged coup plot](b89aefb6-4fab-4186-88d9-26db91b688c0.md) · *ft*
 - [US tech stocks drop as fresh jolt of volatility hits Wall Street](3c84e9d0-6414-4bd4-be0f-d3bdc4acd006.md) · *equities*
+- [Subsea sabotage puts European power at risk](6c5c1c02-06b1-4ce7-a7e8-24ed5b2ac171.md) · *ft*
 - [Rachel Reeves can still raise UK business spirits — on a shoestring](0d0decb0-c345-4aa2-ae43-7f589042d32f.md) · *lex*
+- [Should Brits brace for tax rises in the Autumn Budget?](c237297d-966f-4e28-a259-648155a526ff.md) · *ft*
+- [Gazans protest in rare display of dissent against Hamas](c0c2fd46-4221-4a84-bb0f-3d0f834c1911.md) · *ft*
 - [The UK chancellor’s fiscal holding operation](d9d2f261-db46-4ff9-af35-93c44bcb89b3.md) · *ft-view*
+- [Russia detains billionaire Vadim Moshkovich](68d6f198-77b5-499d-81d9-df41971774e9.md) · *ft*
 - [Rates, credit, and the ‘How Screwed Are You’ diagram](231fe5d5-01fc-48d1-aeed-27106b078a1a.md) · *alphaville*
+- [Jefferies results miss estimates in sign dealmaking remains subdued](5ae1ca1b-e098-4638-8e40-cb4c4cca5a49.md) · *ft*
 - [Jefferies kicks off Wall Street’s surprisingly sombre spring](614afed7-0c94-4b06-bdc5-d73bf0bceae1.md) · *lex*
+- [Funding cuts threaten ‘success story’ of efforts to combat HIV/Aids](240a4a30-5ea7-4a48-b009-f3c2fd8a6b4a.md) · *ft*

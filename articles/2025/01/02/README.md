@@ -1,7 +1,8 @@
 # 2025-01-02
 
-64 articles · [January 2025](../README.md)
+86 articles · [January 2025](../README.md)
 
+- [Letter: Plain language plea](0f4146ac-79ef-49aa-ac41-734557ab3eb9.md) · *ft*
 - [Letter: What Musk is up to is more than election interference](5182e028-14ad-412a-babd-7e151b0e66fe.md) · *ft*
 - [Letter: Collapse of London flat building ‘virtually assured’](3046be38-110e-4edb-8e79-5600ab8cdf05.md) · *ft*
 - [Letter: Case for the prosecution. What about the defence?](e04082e0-a02d-4f3a-83df-b942e82f4718.md) · *ft*
@@ -9,6 +10,8 @@
 - [Transcript: Business Book of the Year — Author Parmy Olson on the rise and risks of AI](09c435e6-3258-4374-b814-f29949542969.md) · *ft*
 - [South Korean investors pile into US equities as domestic stock market languishes](60d71690-ab99-4ba0-9735-389c71b852b4.md) · *equities*
 - [Activist investors give Japan a wake-up call](393aeba4-4f46-4aa1-8c29-28bbca2e500f.md) · *martin-wolf*
+- [Job losses at Europe’s car parts suppliers soar as vehicle market slows](1ab11a12-7f6e-469c-87a4-ded95f7d5026.md) · *ft*
+- [Will 2025 be the year for plain vanilla ETFs or private assets?](421a008f-a31b-4479-bea0-8d29350eeb0a.md) · *markets*
 - [Insurers will not find it easy to share the road with self-driving cars](53aa25aa-ca33-4a67-b315-8802376639ef.md) · *lex*
 - [Boulez vs Shostakovich — discord and harmony at the heart of 20th-century music](075c4362-a6b5-42f3-94ee-0a6b73261591.md) · *ft*
 - [The Erdoğan whisperer behind Turkey’s economic pivot](77df29df-0a3a-4bdd-8837-116f1235cff0.md) · *ft*
@@ -17,6 +20,7 @@
 - [Transcript: Activist investors give Japan a wake-up call](cffd0b4f-577d-4dc7-a021-1ea556f7bf2d.md) · *martin-wolf*
 - [How to invest in a much-changed China](85e009e0-bc2e-42a2-958b-b029b17606ac.md) · *ft*
 - [Why it’s hard to be a friend of America](ddd79f43-b56d-45e0-8282-38b8f0f9feb9.md) · *ft*
+- [Problems with UK economy data could be widespread, warns lawmaker](cd743e73-5cd0-4e1c-a8bf-90fea79fd98a.md) · *ft*
 - [Is ‘fridgescaping’ the answer to the post-holiday blues?](daf0cd51-e352-4658-b043-5426b5c9f427.md) · *ft*
 - [Social pressure holds back sales of alcohol-free drinks, research finds](3a3ae0d2-e7d9-49a0-a405-80f0b8586487.md) · *ft*
 - [Donald Trump’s ‘Maganomics’ will damage growth, economists tell FT polls](d6f58952-a0ad-4db2-ac70-2b8f075c7ada.md) · *ft*
@@ -28,41 +32,59 @@
 - [Gold set to rally further this year, say Wall Street banks](9fa96c1d-03f2-4d25-9644-b29ae19407aa.md) · *markets*
 - [Five big finance questions for 2025](fdc4c8c8-bbb1-4307-810b-0fc244c6e886.md) · *ft*
 - [Ethiopia opens first stock market since Emperor Haile Selassie](e18d17d9-7143-4651-b078-01d036a77f36.md) · *ft*
+- [AI-generated phishing scams target corporate executives](d60fb4fb-cb85-4df7-b246-ec3d08260e6f.md) · *technology*
+- [Shipowners switch to smaller vessels as world trade reroutes from China](6bf382ee-ee83-4310-b3bc-a487a14cebb7.md) · *ft*
 - [German solar sector in distress as glut of panels heaps pressure on industry](83b927f7-db90-49de-8f2c-d0fd88631573.md) · *ft*
+- [Crypto industry dreams of a golden era under Trump](af23fffc-e560-42eb-84a0-f25ca8d693c0.md) · *markets*
 - [‘Do 50 press-ups and a daily meditation’ – the 10 wisdoms of Yohji Yamamoto](7d3fdb75-f7e0-45fa-b2d9-12c4643739cf.md) · *ft*
 - [FirstFT: Trump’s protectionist policies will hurt global growth, economists warn](cbdcf6f1-16d5-4ce9-aa94-5d3098cc19b8.md) · *ft*
 - [FTAV’s further reading](032a2ada-38e5-4428-9460-ea22d0a3ea2f.md) · *alphaville*
 - [The source of 2024’s returns](3284dd3c-9c2c-499b-9f2c-c074e1ce9775.md) · *unhedged*
+- [Alibaba sells stake in Chinese hypermarket operator at steep discount](a01e369b-0054-4491-841b-47229a86acdc.md) · *ft*
 - [UK house prices rise more than expected in December](1afc58f3-daf8-48e7-9b4c-ecc582e6be1e.md) · *ft*
 - [Hedge funds Citadel and Millennium gain 15% in 2024](d2366f93-cd10-4306-9b03-c6dfc2d12518.md) · *equities*
 - [Jerry Springer: Fights, Camera, Action TV review — a grimly intriguing Netflix documentary](401f839e-443d-486b-80f5-2a6381e5953a.md) · *ft*
 - [Can Labour sell a softer prisons policy?](330de713-1c5e-43df-b723-4f04721e43e4.md) · *ft*
+- [Syrian delegation visits Saudi Arabia for first foreign trip since ousting of Bashar al-Assad](67f6c4e1-d607-407d-9748-bfdf18d979cb.md) · *ft*
+- [Nickel Boys film review — dazzling reform-school drama is already among best of 2025](ab069b6a-b4dc-48b2-9f24-1e5a917a22a2.md) · *ft*
+- [Fonda, London: rejoice! A Santiago Lastra restaurant I can get a seat at](2e1f7543-8d35-44f9-999e-7464b2fd14e0.md) · *ft*
 - [Now this is a really nice rice pudding](a60cd3ef-0285-4b30-b54d-5b8fe2423df4.md) · *ft*
 - [March of the humanoids still has some way to go](1e7f43c4-3e75-4aad-b262-7f0021968f72.md) · *lex*
 - [Recipe: a no-stir mushroom risotto](4e6ed19b-2964-4e50-8a23-825fd312fbe8.md) · *ft*
+- [Why goats are replacing cows in southern Africa](5ee8646c-268d-4761-99e6-0880536dbbf8.md) · *ft*
 - [Retrofitting historic English homes is more difficult than it looks](1b5149b8-a257-4e8d-a77a-707d990706f3.md) · *ft*
 - [Tories seek national probe into child rape gangs as Musk spat with Starmer escalates](948682f5-dc90-4b80-ae54-7ee765aa46dd.md) · *ft*
 - [How to help UK farming waste less food](f74c9ae4-9386-44b2-ab22-aca61f93b3cf.md) · *ft*
+- [The Hedgehog’s Dilemma — a woodland reflection on the perils of overthinking](c34eb791-355d-4cba-b8d2-06a0f8b7ef9b.md) · *ft*
 - [Ask a Stylist: how to shop mindfully](d60919d6-e04f-46be-b9c2-42ad7254c55f.md) · *ft*
 - [China’s electric-vehicle leader BYD posts record sales in 2024](b9797e5a-1346-4779-9125-686932c9d8ec.md) · *ft*
 - [UK tech secretary backs away from social media ban for under-16s](22fdf5f1-a259-47df-8b47-3bc20c87ca48.md) · *technology*
 - [Farage and why Badenoch does not have time to ‘watch this space’](10860a6a-9be8-4960-b6fe-28366573aac5.md) · *ft*
 - [Can France become a global AI powerhouse?](11cb5217-9c2a-4128-b257-7cb6a63b2ba1.md) · *technology*
 - [The coming American labour market shock](58160aaf-7890-4c03-bfd2-7396756bfbba.md) · *alphaville*
+- [Al Jazeera says Palestinian Authority is trying to ‘hide the truth’ with ban](e16454c5-f2b5-478a-96ed-3cd98eb0afdd.md) · *ft*
 - [Glastonbury Festival almost doubles profits](1435048d-0564-4da9-ad69-f818cfb8c148.md) · *ft*
 - [Undersea sabotage response is a dangerous business](b59dc7dd-5d02-491b-9c3d-86c0ca553146.md) · *technology*
 - [Friedrich Merz pushes for EU free trade deal with Donald Trump’s US](ae2f3d15-45b5-4bc0-acd5-75e8227e6c71.md) · *ft*
 - [Carvana has roared away leaving Hertz eating dust](b302eed9-55a4-481b-9c8f-895493e71d5e.md) · *lex*
 - [Tesla’s annual deliveries drop for first time since 2011](f13d799c-a4dc-4619-b876-6ec68b502fec.md) · *ft*
 - [Brompton profits almost wiped out after lower UK and Europe sales](e1e1c380-0659-4a70-9bb5-835fbf2f0cfb.md) · *ft*
+- [We Live in Time film review — British romcom plays like lightly scrambled Richard Curtis](45a7e1a1-a998-403e-8acc-be08d00719aa.md) · *ft*
+- [2073 film review — sombre collage looks back to a present heading for catastrophe](ba5e01ed-d52d-4c60-8013-d7d843049ecc.md) · *ft*
 - [Europe needs to tackle its red tape problem](90a4f5f2-af31-46cd-a3f5-0ce42f71dfa7.md) · *ft-view*
 - [WNU, the fashionista’s favourite shirtmaker, now makes blazers, too](5b283623-3cde-490f-b1ec-fd1df8a5a783.md) · *ft*
 - [The tricky year ahead for Labour](5e9a1d4f-4f7b-42f5-a94d-b017ce8f0a68.md) · *ft*
 - [Elon Musk is standing in the way as Jeff Bezos reaches for orbit](70286a82-b46a-4164-9d3a-9fba98501240.md) · *technology*
 - [FirstFT quiz: the week in news](3d79f6f7-1956-47d0-bb52-388aa295acac.md) · *markets*
+- [Dollar surges against euro and sterling](e572d9c2-547a-4736-b482-78e2a29450fb.md) · *markets*
+- [New Orleans terror attack unrelated to Tesla blast, says FBI](8708c998-843c-4ef8-acc9-fcab7fce3eb3.md) · *ft*
 - [Reinsurance costs fall as sector deploys record capital](279e0473-5b23-46d7-96f9-1a43aade23e6.md) · *ft*
 - [Former crypto chief Do Kwon brought to New York to face fraud charges](1c2f6295-918a-4d6a-af54-e67525611c56.md) · *markets*
+- [Meta global affairs chief Nick Clegg to be replaced by Republican Joel Kaplan](e5fea06b-8cd9-45ba-86d9-31ea698e1890.md) · *technology*
 - [Donald Trump uses New Orleans attack to push security and border agenda](a305dbb2-f922-45eb-8d66-1c9add85af7a.md) · *ft*
 - [Transcript: The listeners have questions](393b703d-9836-4b61-8bfa-2c256dff2727.md) · *ft*
 - [UK heading for tax rises despite return to growth, economists say](aea6ad50-4fa8-48dd-ae1b-200a88d3581d.md) · *ft*
+- [What economists say about the UK’s outlook for 2025](2a53391c-2db3-413f-a5ee-2add76fd0966.md) · *ft*
 - [The listeners have questions](8aee1f35-7c0b-43e0-8a03-5d77a5895cee.md) · *markets*
+- [FirstFT: China’s central bank prepares for historic monetary policy shift](928b35e2-c30e-434b-bdf9-1e6aa7969566.md) · *ft*
+- [South Korean officials abandon bid to arrest impeached president after stand-off](fd87d24c-d13a-4d64-90be-0cc23c47be13.md) · *ft*

@@ -1,7 +1,9 @@
 # 2024-12-13
 
-103 articles · [December 2024](../README.md)
+137 articles · [December 2024](../README.md)
 
+- [FT Crossword: Number 17,919](f4e6f959-4054-45cc-bc1a-0ebbbe259c18.md) · *ft*
+- [Retro sofas were in and Christmas cards out in 2024, says John Lewis](ecc26446-5647-41b7-9662-fcbe175d68a4.md) · *ft*
 - [Letter: Job of ministers is to take decisions — so stop faffing](89fbbb2e-94fd-4a7e-8074-3865104d18bb.md) · *ft*
 - [Letter: When the politicians are away, investors make hay](c9826b41-e1d6-4725-9c7d-7a500b88a8c9.md) · *ft*
 - [Ministers consider weakening rights of communities to block clean-power projects](8ef35139-e991-4b47-9f14-06181e24b5c6.md) · *ft*
@@ -9,9 +11,14 @@
 - [Letter: Here’s an innov­at­ive idea to fight cor­por­ate secrecy](7d70bd38-8517-4b32-a661-a9149f945b27.md) · *ft*
 - [Letter: De Gaulle, the Common Market and UK economy](d6caa69d-cf07-4e9d-a211-5558e62e06a9.md) · *martin-wolf*
 - [Letter: Optimistic readout on electric vehicle take-up](37bb9104-7b01-4b56-a954-906aafd7f439.md) · *ft*
+- [Letter: Two reas­ons why Bri­tain’s privat­isa­tions have failed](812a1799-4d1d-4c39-8bc3-3fad4680eeac.md) · *martin-wolf*
 - [Letter: Many Scots see High­lands as a plu­to­crats’ play­ground](4f801bb9-5d9c-4fb3-acd6-90b858e1ee87.md) · *ft*
+- [Letter: Reeves’ con­tra­dict­ory approach to reg­u­la­tion](efd312a0-aa2c-4b48-bba0-8cfa5a7fb1a0.md) · *ft*
+- [Correction: large surplus on capital account](0525140d-b2e9-467d-95d1-314fb2196707.md) · *ft*
 - [Company or country: Corporate India’s conundrum](d549a844-95e2-4993-bdd5-052f5645f8d0.md) · *ft*
+- [Amazon is the latest Big Tech company to donate $1mn to Trump fund](edf123e3-47b0-41ee-a497-23bdb1a35a34.md) · *technology*
 - [Rupert Murdoch loses legal battle to secure his succession](372eee94-0c51-4706-9a5e-1a758da9c47c.md) · *ft*
+- [Books books books! Our top picks from 2024](dd70d9dc-39fd-49a6-ac21-bf50b0dd47e6.md) · *ft*
 - [The dangers of investor groupthink](446d71eb-ecea-4d64-ac51-a7a7f9a0e9e0.md) · *markets*
 - [Childish Literature — reflections on the joys and fears of parenting](7acbd035-139b-4456-8ea7-95ce346d92fd.md) · *ft*
 - [Trump is the poster child of DEI](2e2603bf-a297-445f-bbad-20a619af7688.md) · *ft*
@@ -28,13 +35,19 @@
 - [What led to the fall of the house of El Husseiny](96f7ac72-8f26-44b5-ace4-1f34c0716c78.md) · *ft*
 - [The crypto crown princes who could ‘win, win, win’ under Trump](d46b23fa-4114-46b4-94a9-26199b5bb95e.md) · *markets*
 - [Transcript: The dangers of investor groupthink](79b4b9ed-66d5-4c2b-bdcc-a0d5f146f850.md) · *ft*
+- [China’s Trump cards in the coming trade war escalation](bd3a0377-58a9-4283-b9c4-d7445b7d3df8.md) · *ft*
 - [Reeves dismisses calls for HS2-style Birmingham to Manchester line](4d61552e-b097-40c6-8bbe-3a74cf06b7c1.md) · *ft*
+- [Tokyo plans 4-day working week to boost births](7cc71f62-0a89-4a85-95f9-6ff7577810b4.md) · *ft*
 - [Ken Moelis predicts the demise of the M&A banker](7d0632fb-fd7a-43be-a1d0-7a4faebb38c1.md) · *ft*
 - [From vineyards in the Andes to rhinos in Zimbabwe: travel writers’ discoveries of 2024](5e323ca5-6f31-4f09-9ca6-09e919bd59f3.md) · *ft*
 - [Does the UK have enough workers to ‘get Britain building’?](ca441a61-6feb-4d94-970a-b83b75b8dcd0.md) · *ft*
 - [Inside Maurice Saatchi’s mansion: ‘Look how perfect it all is. Even the log pile’](e1514304-c229-4674-a431-598accb7a2e3.md) · *ft*
 - [Pedro Sánchez gears up for Spanish budget battle as political tensions mount](ceb55ec7-cda0-4cdf-b460-b05b6ea0f324.md) · *ft*
+- [A kidney could be the perfect Christmas gift](d0e82d4e-98bb-4f40-93f5-5b57cd11700b.md) · *ft*
+- [It’s time for a shift in approach to carbon credits](969b487f-9534-44b6-a47d-ce7519667884.md) · *ft*
+- [Transcript: Books books books! Our top picks from 2024](b2c58841-c7af-4212-aaf4-0dc3f16d0a59.md) · *martin-wolf*
 - [Albert Edwards’ favourite ‘bonkers-on-stilts’ chart of the year](cc39d35f-bbf7-4acd-ba94-44998c292f5c.md) · *alphaville*
+- [Why Meloni’s annual far-right festival is becoming mainstream](aad04bd0-756b-4654-affd-b6f548f7ddb3.md) · *ft*
 - [What high stock prices do](fadbf303-6c63-4223-a50e-a9321c97a4bd.md) · *unhedged*
 - [Fracking expertise has potential to unlock geothermal energy, says IEA](95012f1f-8650-483a-bc3f-6cd146318a45.md) · *ft*
 - [Slower path of rate changes should ease yen carry trade fears](217e8c94-54ec-43a6-950e-b30fda5c1f90.md) · *markets*
@@ -44,8 +57,11 @@
 - [Xi Jinping prioritises consumers over chips as concerns over growth mount](0577ca97-ccdf-47ae-9524-6d40fd6e4ba9.md) · *ft*
 - [Save our skills: an HTSI craft special](f5051555-c191-4825-98b2-df2a1e12000f.md) · *ft*
 - [Chanel’s royal society of hatmakers](4fbb3277-b272-48f3-a4cb-aaa654625653.md) · *ft*
+- [The silversmiths strike back](ecc34ffd-91e7-4f18-acfe-95726ed8071e.md) · *ft*
+- [Kemi Badenoch, sandwiches and appealing to UK voters](20421916-578e-4bcc-9744-5cd3238f26be.md) · *ft*
 - [‘My plan to save the Potteries – one tile at a time’](2d488062-1a1f-428b-a2d0-2de5cde4bef3.md) · *ft*
 - [The modern retirement home: not for retiring types](8e12f392-f37a-4e09-b940-6075de474403.md) · *ft*
+- [Ofcom fines UK’s Royal Mail £10.5mn for poor performance](765f3fa9-1bbe-4985-b536-9a5ac613d6e4.md) · *ft*
 - [Why UK private sector train operators are in no hurry to step down from driver’s cab](b2c45e4e-82d9-45a9-baf9-5e5a4efa3d2f.md) · *lex*
 - [Democrats failed to address voters’ ‘despair’, says top Biden official](ea735709-3d2a-4d68-831b-f1eed2d639b1.md) · *ft*
 - [Bundesbank slashes growth forecast and sounds alarm over trade war](31f49c12-84ec-4f42-81ec-a1161073db48.md) · *ft*
@@ -54,7 +70,9 @@
 - [UK government’s NatWest stake falls below 10%](07c3dbe4-346d-4aee-9f58-f3dc35976b2f.md) · *ft*
 - [Hedge fund Citadel poaches second Elliott portfolio manager in London](4a036dae-8791-4d11-94d7-ce97759c6bf3.md) · *markets*
 - [HTSI picks the best shops for gentlemen](39e46ab7-172e-4cdf-b82e-09c9bce70be7.md) · *ft*
+- [The Highland country tailor with a royal warrant](47e539b8-6fe7-48d4-8f24-bb21746fc3b6.md) · *ft*
 - [Ask Shrimsley: should I make rules for my house guests?](e7ae4827-32b1-47a0-8c1d-b93963c39b2e.md) · *ft*
+- [Let’s put financial literacy on the breakfast menu](c960d291-81aa-4975-bec5-dc20fc9dced3.md) · *ft*
 - [‘Massive’ Russian air attack targets Ukraine’s battered energy grid](4f096be9-8dac-4deb-ac01-139327889bcd.md) · *ft*
 - [Manchester City books further profits despite issues on and off pitch](489556d1-2e3a-41e5-9235-b11497a5d1e5.md) · *ft*
 - [The chain of contradictions in Trump’s economic policy](79708cf0-687d-4134-8cd5-ed99a75f07b2.md) · *gillian-tett*
@@ -62,12 +80,14 @@
 - [François Bayrou appointed French prime minister](66af79cd-2cb2-460e-b365-6475c67cbc0b.md) · *ft*
 - [Consider the Turkey — Peter Singer brings a meaty argument to the Christmas table](0fa66c5e-3e74-4011-8227-ea58deeb0a81.md) · *ft*
 - [FT Weekend Quiz: Firth of Clyde, Cadbury Heroes and Sophie Ellis-Bextor](6a0f5b18-01a1-4ba5-a82b-c5ce67c3feaa.md) · *ft*
+- [FT Weekend Quiz solutions](0f831c53-d785-4c07-9f8f-0900542fa776.md) · *ft*
 - [Luigi Mangione and the new era of villainy](db99fa3c-937b-446e-a7a4-4cd57dac6969.md) · *ft*
 - [Super-prime London’s cut-price property deals](4ca6e9c1-f58a-4bb6-b031-b28d6a5fff96.md) · *ft*
 - [African electricity debate pits speed against scale](86e3116b-e397-4b97-bb30-5180cc821979.md) · *markets*
 - [FT Weekend Magazine Crossword Number 721](3b2ec1df-f051-4e87-a895-a14c78ef8d9d.md) · *ft*
 - [Indonesia’s Prabowo suggests scrapping ‘expensive’ elections for regional leaders](d88e161a-22e2-4e8a-a9db-d54e9161ea07.md) · *ft*
 - [Activists go shopping at Macy’s (again)](698ede31-dfbd-4154-87d0-a254e4681959.md) · *lex*
+- [South African politician Helen Zille: ‘The ANC has to come apart’](3d13a703-c0bb-4402-8643-38e8e9b05833.md) · *ft*
 - [Israel instructs army to bolster its position inside Syria](0e85b41d-699b-43fd-9ef9-366fc41b9c3b.md) · *ft*
 - [Chinese bond yields at widest gap with US in more than a decade](aa3cc5d9-e749-4113-a832-e356cf9a6acd.md) · *markets*
 - [City of London gives permission for tallest tower](f3609d63-3bfd-4924-b0c4-fc36c421a605.md) · *ft*
@@ -76,21 +96,35 @@
 - [Sixth Street pact hands Affirm firepower for $20bn in new consumer loans](2aaee222-f396-4155-b90d-67d2a371a78c.md) · *markets*
 - [What death of UnitedHealthcare’s CEO tells us about America](ec633d5d-f867-4419-b9e6-e986c1e1a6d0.md) · *ft*
 - [Farage: more popular than the PM](cb923ef0-0428-435c-a90e-018a39cadf07.md) · *ft*
+- [Chinese tech group Hikvision ditches Xinjiang surveillance projects](de051c05-3c6c-40fb-a51d-27f4c7dc6be5.md) · *technology*
 - [Broadcom soars past $1tn as chipmaker projects ‘massive’ AI growth](77895378-3dbf-4dbb-93e0-6fc6c0b2c959.md) · *equities*
 - [UK middle and higher earners face increasing tax burden](c7a8540e-1c98-42a0-8d8d-3a21fea07b96.md) · *ft*
 - [Sudan war pushing country towards partition, US envoy says](7a61ef54-c821-48d6-993e-cefcdfe46797.md) · *ft*
 - [Prosecutors label $650mn McKinsey opioid pact a warning to consultants](18abc4a2-cd13-4b3f-92fe-276c349d9b17.md) · *ft*
 - [Will Bank of Japan raise rates in December?](d8465e59-1f52-4416-9952-bc275b6f2383.md) · *ft*
 - [English National Ballet delivers a vibrant new Nutcracker](140544be-958a-4d7a-b951-cc9d61a4e9b4.md) · *ft*
+- [Anne-Marie Duff’s sly turn rescues The Little Foxes — theatre review](aa17c285-e51e-4b2f-8cf6-553126b4f442.md) · *ft*
 - [Italy’s Bardonecchia ski resort ‘best value’ in Europe](f9c07502-8d5b-434c-b6c7-58aeffa7bee5.md) · *ft*
+- [Team spirit is essential to the corporate turnaround](9d6b8402-5d97-4a63-8891-a7565785af17.md) · *ft*
+- [Russia appears to pull back its forces in Syria](1758cb11-c14e-4806-9449-08ed80e68893.md) · *ft*
 - [Labour’s push for growth hit by latest fall in UK output](7bda24b5-0e73-4e0b-8ea4-2166679131d6.md) · *ft*
 - [Climate Tracker: keeping watch on extreme events around the world](e15b170b-6483-4835-a277-5e9f53cef494.md) · *ft*
+- [Five winter-flowering plants to bring joy to the world](c4c1c79e-e9c8-45bc-a083-f6c34030a142.md) · *ft*
+- [Hotelier Carmen Atiyah de Baets’s guide to Amsterdam](5469e971-509b-4956-aa79-7eb9a5553b96.md) · *ft*
+- [Cutting to the chase](617b2fa2-4107-4bd5-b692-5b69020e391b.md) · *ft*
+- [Mike Ashley nears final showdown in Boohoo bust-up](6e259a14-4f6c-4bfc-b32a-040a4899cce4.md) · *ft*
 - [Stockpickers: China remains the watchword for luxury goods](427e357b-b0ec-4074-ae96-8ea97630704c.md) · *ft*
 - [Trump’s tricky dollar problem](2e48cc8b-56f1-4a0a-a73e-c22f0cf5b7f3.md) · *markets*
 - [Directors’ Deals: Auction Technology Group finance chief offloads £1.2mn worth of shares](796ad52d-d745-4916-815f-68350c4542cf.md) · *equities*
 - [Migrants ‘drugged and beaten’ at privately run Italian detention centres](5e99498c-47e0-461e-8b4a-e0727c461ef6.md) · *ft*
+- [Thames Water warns that rival bondholders’ plan risks nationalisation](12328df1-af66-406d-8e1f-49e03c308f17.md) · *markets*
 - [Hertz and the Big Rig](12c984b4-d67a-4a12-90d0-91ae325d5a59.md) · *alphaville*
 - [The mysterious promise of the quantum future](7ce2f04a-f8e2-4e3d-8602-776647c520c9.md) · *ft-view*
+- [Gwynne Shotwell, the woman making SpaceX’s moonshot a reality](da156e2e-50eb-4e3b-ba7c-f88281f30890.md) · *ft*
+- [Transcript: Farage — more popular than the PM](950c4258-7374-40d4-b37a-78e75cd74da0.md) · *ft*
+- [‘The original centrist’: France’s new prime minister seizes his moment](7d2786c0-8782-4886-a99b-8c45671830e2.md) · *ft*
+- [Operators of London Capital & Finance’s Ponzi scheme liable for £180mn](92833e4a-e6fd-44c8-95d4-f3dc5a9fb1c5.md) · *ft*
+- [Can victorious rebels rebuild a shattered Syria?](36e42001-4f3b-499d-ae4b-d9f8d2d68a3b.md) · *ft*
 - [Charles Handy, management thinker and author, 1932-2024](5e33cc48-7792-42e5-bc8a-86dcb1f52dc0.md) · *ft*
 - [District councils face scrapping in major overhaul of English local government](0df9676c-8e4d-4a7b-a333-984ed65f78ca.md) · *ft*
 - [Letter: Trollope’s dystopian novel](2e601008-20e0-4c58-953b-9f3ed2ca5123.md) · *ft*

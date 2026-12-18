@@ -1,6 +1,6 @@
 # April 2025
 
-301 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
+383 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -31,10 +31,10 @@
 | [2025-04-06](06/) | 7 |
 | [2025-04-05](05/) | 2 |
 | [2025-04-04](04/) | 16 |
-| [2025-04-03](03/) | 18 |
-| [2025-04-02](02/) | 13 |
-| [2025-04-01](01/) | 11 |
+| [2025-04-03](03/) | 44 |
+| [2025-04-02](02/) | 55 |
+| [2025-04-01](01/) | 25 |
 
-**By section** (an article can be in several): alphaville 94 · equities 85 · lex 59 · ft-view 24 · unhedged 21 · martin-wolf 11 · gillian-tett 7
+**By section** (an article can be in several): alphaville 94 · equities 85 · (none) 76 · lex 59 · ft-view 24 · unhedged 21 · martin-wolf 11 · gillian-tett 7 · technology 3 · markets 3
 
-**By source**: listing 301
+**By source**: listing 301 · sweep 82

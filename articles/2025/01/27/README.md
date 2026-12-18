@@ -1,32 +1,143 @@
 # 2025-01-27
 
-28 articles · [January 2025](../README.md)
+139 articles · [January 2025](../README.md)
 
+- [Correction: Don Demp­sey](ad3585e7-942e-4e6e-8c89-ca89fb6b12d1.md) · *ft*
+- [Letter: War zone veteran approval](99bfa4ff-58df-4197-bb36-d63b250cb3f6.md) · *ft*
+- [Meet three of Hong Kong’s top female chefs](83fe291f-ac05-4c71-875c-e60d2a882490.md) · *ft*
 - [Letter: SMEs are key to artificial intelligence revolution](8ed08281-bcda-46b5-bfc6-8dfca8b35c0d.md) · *ft*
+- [Letter: A military mnemonic](d25d140b-8d92-4845-9d9b-314ec7ea8f73.md) · *ft*
+- [One in five UK-listed companies warned on profits in 2024 as costs rise](baef306a-be98-4426-aece-1d60aab78646.md) · *ft*
+- [UK Budget fallout adds to Bank of England dilemma on interest rates](b18013b1-b5d3-4f20-8148-24d1fb68577e.md) · *ft*
+- [UK revives plan for Oxford-Cambridge Arc](57286a31-9a56-4a1c-a253-2a3ea7178519.md) · *ft*
+- [School geography class: Wild January weather assails the US](f798c437-709b-4138-a156-5290fbb9b567.md) · *ft*
+- [India voices alarm over China’s plans to build world’s largest dam in Tibet](3d1a4333-57e9-4e04-b144-882ca3e7fab7.md) · *ft*
+- [Letter: Human in the loop keeps AI decision-making honest](ab673fe9-4913-4c0a-abb4-dfc22b038b4e.md) · *ft*
+- [Letter: Sustaining such negativity may well put readers off](c45cb0b0-174e-48f0-add5-ea52104ba82f.md) · *martin-wolf*
+- [US agents begin arresting undocumented migrants in Chicago](eedd75e9-db50-405f-a373-3a50194e3d47.md) · *ft*
 - [Hong Kong prepares for influx of listings from mainland China](ef6e0d1d-2b00-4134-be2f-e9b09ad932e1.md) · *equities*
+- [Taiwan blacklists Chinese-owned ‘shadow fleet’ ships](bb6b6a16-bbeb-4b04-9445-7f47fc78663b.md) · *ft*
+- [Letter: Relax, the US president is having a laugh, Gaelic-style](caae6026-1f05-40fe-935d-24598b7fd26f.md) · *ft*
+- [Letter: Spain’s housing crisis is the bull that needs to be poked](644b7c72-dd90-4055-b71c-14a740f95342.md) · *ft*
+- [Letter: Europe’s stock market exodus is more than a British problem](bcddb9be-36ac-49df-a6b9-2dca17c200fe.md) · *ft*
+- [Serco workers plan to strike over UK navy contract negotiations](e7b0be30-eba7-432d-b3b8-d1a5b59b04c2.md) · *ft*
+- [Supermarkets cash in with in-store radio, even as shoppers tune out](4f2e13f3-a4a9-4ba6-b1f3-24acb0d1de17.md) · *ft*
 - [Czech coal and gas investor Pavel Tykač sees vindication in Trump’s White House return](a97f6c46-1836-4221-b549-dfa933dd60b6.md) · *ft*
+- [Dana Perino: the Fox News host ready for Trump 2.0](3e2ab3ad-bc9c-46d5-b360-4876c10feeb9.md) · *ft*
+- [China’s manufacturing activity contracts for first time since September](48c27da5-6d54-48d8-a302-2fe8a976cba3.md) · *ft*
+- [Can US oil afford to ‘drill, baby, drill’?](51e56430-119e-4cd6-914c-6fad397a871b.md) · *markets*
 - [Martin Wolf talks to Arvind Subramanian: India, the next economic superpower?](5e01746d-cc1e-4436-a5cc-7c4a12706906.md) · *martin-wolf*
+- [From love obsessions to fantasy crime — our pick of the best new debut fiction](dde86665-a8d6-425a-9d20-8b33ac1f06bb.md) · *ft*
+- [UK-listed lobby group strikes US deal in consolidation play](27369021-10c1-4707-88fd-875e734fd590.md) · *ft*
 - [FTAV’s further reading](3b8b83da-5675-49ac-a2f4-aff18e91ab16.md) · *alphaville*
+- [‘Barbell’ effect helps fixed income newcomers usurp traditional bond funds](f8e94752-0a09-413c-ab4b-9f8be9e79894.md) · *markets*
+- [Fixed income investors seek ways to navigate a Trump presidency](0e1df0c7-c431-42e6-8e02-79dfaeb31c56.md) · *markets*
+- [Move fast on planning to restore ‘animal spirits’, US investor tells Keir Starmer](26edcee4-55e5-46b9-ac22-49d47b653399.md) · *ft*
+- [Does lower inflation make bonds an appealing option for portfolios?](515ed6b0-e45d-4c64-b109-f6869525e719.md) · *markets*
+- [Zhan Ketuan: Chinese crypto and AI mogul becomes US target](46c48898-c468-45e8-bbaf-b655939c941a.md) · *technology*
+- [Fund managers remain bullish on outlook for US high-yield bonds](feaca67b-3f55-408c-9aff-929751f0b99b.md) · *markets*
+- [Lithuania and Estonia pledge to meet Donald Trump’s 5% target on defence spending](a999f239-3104-419a-95dc-bf9c04242b2f.md) · *ft*
+- [Climate catastrophes call for state intervention on insurance](cad09f5a-6386-4233-b963-a38f8148d566.md) · *ft*
+- [Global investors unfazed by PBoC’s warnings on Chinese bonds](800b57e0-d730-44eb-aacf-6bac15799f4d.md) · *markets*
+- [Virtually Parkinson brings back the late chat-show host — podcast review](feea7f14-4594-482d-8ce9-4172effdf7ff.md) · *ft*
 - [How low will UK interest rates go?](11492c24-7af8-4e70-b0ee-fd3af93ac68e.md) · *markets*
 - [UK banks clash with Bank of England over rules on loss-absorbing debt](9cc7788b-151d-4649-b73a-30baf63166d1.md) · *markets*
 - [Nigeria’s plan to boost delta drilling sparks anger](39ef75ff-8abd-4bbd-935d-e3e7afb008b1.md) · *markets*
+- [Wall Street bets Tesla’s 2025 sales will miss Elon Musk’s target](027aa119-3427-4dac-a36a-1752bd423470.md) · *ft*
+- [Can Samuel Ross bring the zeitgeist to Zara?](fb6c2a3d-8e57-4db1-aacc-45e216cec2a7.md) · *ft*
+- [The blue states vs Donald Trump](11ce0088-7863-4113-b90f-61d438d026bd.md) · *ft*
+- [China’s onetime ‘solar king’ struggles in US electric bus market](775744e5-5fc9-4d7e-a117-ff37de65ff65.md) · *ft*
+- [The battle against infrastructure delays is far from won](ffa937b3-acff-4faa-b24f-ffaf4bf99682.md) · *ft*
+- [FT core inflation for the UK looks benign](0a1b2a16-dfc9-4ba2-9c43-e6295ec41c89.md) · *ft*
+- [Why the billable hour is still king in the legal world](7750aff2-0677-4ba9-b571-4e02cf83950d.md) · *ft*
+- [Spain warns far right is exploiting anger over climate disasters](55991101-9501-4c20-bf2a-5404bcb67e35.md) · *ft*
+- [Investors offloaded record volume of private equity stakes in 2024](e8bbc1b8-93fb-4f0f-9c95-65341c299f30.md) · *markets*
+- [Transcript: Can US oil afford to ‘drill, baby, drill’?](4ff79be9-dc72-4980-9827-ef9f79bf7675.md) · *ft*
 - [Streetwear brands get kicked to the kerb](f41253c2-f1c9-4666-8faf-b2db4b9be8c4.md) · *lex*
 - [What it would take for America to deport 11mn immigrants](59232a13-f7e2-40cd-af73-4035037cb3b3.md) · *ft*
+- [Volkswagen open to Chinese rivals taking over excess production lines in Europe](87ac3c34-905d-4379-a108-366a5fd20e0c.md) · *ft*
+- [UK’s booming fried chicken market can grow further, says Popeyes boss](75ae65db-2040-41a1-8328-0529ce513ca3.md) · *ft*
 - [Tech stocks slump as China’s DeepSeek stokes fears over AI spending](e670a4ea-05ad-4419-b72a-7727e8a6d471.md) · *equities*
+- [EU aims to agree ‘staged approach’ to ease Syria sanctions](5c6d5e21-9ce9-4314-93b1-6fa5036a9b23.md) · *ft*
+- [Davos Man collides with Trump 2.0](64bb4c09-1f9f-4448-8ed4-754c5ccd0572.md) · *markets*
+- [China investigates generic drugs over safety concerns](e613e042-874d-4864-9108-bcbd26a1a39e.md) · *ft*
 - [Immigration and growth](bd486fef-f62c-494e-a45c-9af964881e4d.md) · *unhedged*
+- [Ryanair blames Boeing delay as it cuts passenger forecast](801dfd2c-16f3-4957-88c0-d485563c3127.md) · *ft*
+- [SGS and Veritas end talks to create €30bn testing specialist](c06faabb-84ac-4eee-8466-9f05c14e0410.md) · *ft*
+- [Julius Baer chair to step down in latest shake-up](3c479791-d6e3-4bc1-a726-ee20619ca53c.md) · *ft*
+- [Kemi Badenoch’s post-Southport argument is worrying](1e8a149b-dc0d-4ca1-a69f-07fb74ab2040.md) · *ft*
 - [Here’s what the sellside is saying about DeepSeek](c82933fe-be28-463b-8336-d71a2ff5bbbf.md) · *alphaville*
+- [Starbucks cracks down on freeloaders to reverse sales decline](a4386eeb-84a2-4011-9d5d-c441e69ddb3f.md) · *ft*
 - [Tesla sues EU over tariffs on electric vehicles from China](178adfba-f197-4f66-a9cd-f0c04ae400b4.md) · *ft*
+- [UK on course to miss 2030 clean power targets, says report](5d1451ac-ec64-4616-8ac9-36acd26f8939.md) · *ft*
+- [Donald Trump sparks race for trade deals to counter US tariffs](f33f3d35-3f49-4a48-97dd-fcddd3b02e32.md) · *ft*
+- [How the Ford Mustang muscled its way to the top](7f09af1e-d7b0-4d59-b0b7-d769671a7e7d.md) · *ft*
+- [EU renews Russia sanctions after Hungary drops veto threat](56e350e1-3d09-492a-b3c8-7fb82c441313.md) · *ft*
+- [What the global south gets wrong about Trump](51e4c1a6-ef17-4e14-bea3-645e611008a3.md) · *ft*
+- [Top Fuji TV bosses resign after investors attack handling of sexual misconduct case](ff0146f2-4326-4e74-92ce-956faaa1392f.md) · *technology*
 - [Venture Global’s IPO stumble shows the limits of gassing up a valuation](4c962eba-56fc-49c7-a7ed-bed7a5d7dd04.md) · *alphaville*
+- [A farcical Colombian chapter in Trump’s trade war](92405f12-6f1c-4435-a1da-135584fdb187.md) · *ft*
 - [DeepSeek sell-off shows the risks of a concentrated US stock market](dc193d22-3221-4945-b0b1-430a12966d2f.md) · *equities*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](026855f5-eb90-4402-ac16-40c299be1af4.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](0c5de611-b308-41b0-80ca-3e3d1a9b2992.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](1618343c-941e-43b5-8283-db7cc47643ea.md) · *ft*
 - [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](16fe4abc-8387-4e87-a96b-e9d59cd1bb8e.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](18ab87c2-39d0-4876-83e9-49af251c2686.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](1c402e68-9f76-49be-96d4-baaea7788d3c.md) · *ft*
 - [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](1dd4a559-9a66-47fb-89b5-90f4d910e61d.md) · *ft*
 - [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](1f9d9d8c-3415-4c43-af07-b2fc694b52b3.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](2612d9cf-8eb8-4d72-a26f-51ae88a10916.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](267b7530-8c26-4697-b151-517e9c914e0e.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](2e6664b4-1d4f-494b-9cc5-bae53eb467a6.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](325e9b10-5345-4fbd-beb3-fef3fb9a5993.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](37a3826f-0ec7-4d54-8226-620e1c774fbc.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](3b4b5f8d-e28e-4af5-a5ed-4d1ae1b5f2ab.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](3c0b805a-0952-4afd-9ff5-1f0b8061af30.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](436547da-1a90-45e5-80f8-ac58b586f488.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](491f7348-87b7-4430-bdd6-f647e7b13cf3.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](4f82c36a-5c4e-4879-8f87-e39e6cfcf649.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](51522076-8b62-4a9c-bdda-78ac3d08846b.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](61f1e091-cc31-4fd2-a65f-e5f9d1874e1d.md) · *ft*
 - [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](674758d7-ffdf-4b88-bb73-f539b56ac4b1.md) · *equities*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](8052bc3f-332f-4bb4-81b8-46e4da78e954.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](81eb7aaa-f95b-4873-a208-a135d8fd7bd0.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](8d5669e5-9e06-4720-808c-b4b5bff804b3.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](921e8ed3-d4b9-425a-8885-7edc4ed167f0.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](97eb4bbb-e251-4476-bc48-1c2863e8331e.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](9a98303b-3e86-4e3a-a707-40ea91314d47.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](a5aabf10-c346-43fd-a8fa-5a49ecd3d9a4.md) · *ft*
 - [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](a6bed6ff-afa5-403e-8ff9-26ad5a800bec.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](ac23c606-ab4a-456b-befc-59633673b984.md) · *ft*
 - [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](b0c5f5be-4b65-4f3e-9728-ed5eaa9852de.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](b937040f-627a-4320-9e24-b0072f6229b8.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](c0daab5b-6017-420b-a268-7ad82c5dcb22.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](caa4607e-6111-43ef-a9d1-892a44f0fa64.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](cb9c74fd-fa08-4529-b6a4-99e678de490b.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](cd29c762-e02f-4e5f-965b-25d767f96444.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](ce4e42b8-d126-4c16-9435-3ec97819b5b7.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](cf035338-7d14-4817-8c60-732fe326a681.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](d8ade4ea-2728-4d76-9bdb-4716780a8665.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](dd5feaf0-55cf-443c-beb1-78445a2d75a5.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](f0bc5c91-c726-4046-9617-814e61762927.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](f417d1a5-1497-4f0d-9eff-b656ca63009a.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](ffabbe66-1277-4199-81a8-a1b15e856645.md) · *ft*
+- [DR Congo accuses Rwanda of ‘declaration of war’ after rebels enter key city](aa4334bc-2e3c-483c-ab3e-911c3853a874.md) · *ft*
 - [Chineke! at 10 review — conjures an oasis of deep feeling](243153c7-7872-47ed-a190-037d0bc8364b.md) · *ft*
+- [The winners and losers of Trump 2.0](c122bd9b-e933-417f-97c3-67d766610f9a.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](19ab3df5-6326-441c-a515-c8fd3cc29a85.md) · *alphaville*
 - [Venture Global saga undermines IPO recovery hopes](3bc9b965-106f-47e1-956c-f59f8085e7aa.md) · *lex*
+- [The coming great global land reshuffle](28449034-331d-4384-b17b-05bab2daab81.md) · *ft*
 - [DeepSeek changes rules of AI’s great game](9ace44ca-18c2-498b-bb37-d376b976105b.md) · *lex*
+- [Climate change increases threat of heat deaths in European cities](3ecf6c02-1edf-402d-b015-daa32a87d68e.md) · *ft*
+- [Monetary Policy Radar preview: Federal Reserve’s January meeting](d967023e-b574-4aec-9e45-e0be4822b05e.md) · *ft*
+- [Citigroup loses head of private banking unit](5485355c-ab49-4961-87fd-15f3a33a417b.md) · *ft*
+- [In Paris, Louis Vuitton and Hermès make history a selling point](d12d8b25-758a-4bd1-86e4-310de6f66180.md) · *ft*
+- [Gukesh leads like a world champion at the Wimbledon of chess](335a158e-e28e-4cf6-a236-f57abfc261b5.md) · *ft*
+- [In pictures: Gazans march north after Israel-Hamas ceasefire](b95f0e3b-9ac1-4efd-b067-6cdfbd69e62a.md) · *ft*
 - [DeepSeek defies America’s AI supremacy](cd1a6482-37e4-475b-8ef6-59d0340fcc41.md) · *ft-view*
+- [‘Back to 1897’: Latin America scrambles to respond to Donald Trump’s aggression](feaa544c-ca50-46f1-aeb0-770d190fdf14.md) · *ft*
+- [Robert Kennedy allies fear he is losing US Senate support](d1128fd7-f5f0-45b0-9a05-1b7c63cdb1a4.md) · *ft*
+- [FirstFT: OpenAI’s Sam Altman scrambles to respond to DeepSeek threat](fb2e3fb0-5d7d-43f4-a14a-2c96849c91ce.md) · *ft*
+- [Argentina loses last-ditch US battle to block $300mn seizure](1df1f09d-1223-438d-b991-6cbd3c7b0931.md) · *markets*
 - [Judgment Day for the AI rally](8e354379-3ab8-423d-b689-264628beb564.md) · *alphaville*
+- [Scott Bessent pushes gradual 2.5% universal US tariffs plan](7fb420b9-1bd1-4c68-8575-94e99315051c.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-10-17
 
-146 articles · [October 2024](../README.md)
+152 articles · [October 2024](../README.md)
 
 - [Gambling hub Macau rolls dice on new China-backed leader](56cb5ba8-68c7-4fa2-af71-ad6a0eaf37e2.md) · *ft*
 - [Meta fires staff for abusing $25 meal credits](7d1a2738-2518-4ddb-811b-8abf9a745590.md) · *technology*
@@ -12,6 +12,7 @@
 - [Donald Trump has a new crypto venture. The industry is not impressed](ab91cae1-0fdb-4363-b53c-a3a5be6dffd7.md) · *markets*
 - [UK should use private capital to rebuild NHS, say health leaders](6ea7c0c1-64d0-4c3f-b535-22fa6a5c9a26.md) · *ft*
 - [English National Opera’s The Turn of the Screw weaves a spooky spell — review](71868278-c6b5-4c57-89f2-428f859a4e71.md) · *ft*
+- [Bank of England watchdog to signal more rules can be eased to support growth](fde57e5f-895c-4690-a54d-efbf3374d2bc.md) · *markets*
 - [Edoardo Mapelli Mozzi: ‘There’s so much creative talent in the UK’](b6928ace-b6ba-4ebf-acb6-072f945fe87f.md) · *ft*
 - [How Europe’s battery champion descended into crisis](1e7ab9cc-bedd-4c59-bd02-31530e7c1002.md) · *technology*
 - [Elliott podcasts its way through a corporate war](dce6c800-d1c7-40d7-965d-b1dca9e5dbad.md) · *markets*
@@ -81,12 +82,14 @@
 - [FirstFT quiz: the week in news](c2210b49-c3d2-4743-b2aa-25e926aebd57.md) · *ft*
 - [US Secret Service needs new leadership after attempt on Donald Trump’s life, review finds](98a47ce6-3ba7-482d-b266-9e4dcfbe853f.md) · *ft*
 - [UK cracks down on Russia’s ‘shadow fleet’](93b09649-a2c5-41e2-84ff-89bd01ff6cb1.md) · *markets*
+- [The Crime Is Mine film review — stagy French soufflé with a postmodern glaze](75e1145c-0388-4784-a00f-4f0c1cf9d78e.md) · *ft*
 - [The Wild Robot film review — animated fable of character, texture and heart](fb6e19f9-7dff-4ca1-a688-b67ca24f5cf4.md) · *ft*
 - [Art Basel Paris lights up Grand Palais with works by Picasso, Richter and Leonor Fini](d594c32f-4829-42d4-b714-c67025b558db.md) · *ft*
 - [Industrial designer Nifemi Marcus-Bello wants to show you what Lagos is made of](ca195c74-b36b-4e7f-9717-76b2faa6e68d.md) · *ft*
 - [Woman of the Hour film review — when a TV dating show hosted a serial killer](1fd660e5-63b7-463f-ba5e-7ad505a27819.md) · *ft*
 - [How the UK can improve its ‘offer’ to the world](2a10699d-9b13-46d7-9db5-5cc431f552e8.md) · *martin-wolf*
 - [Iran’s foreign minister visits Egypt as leaders try to contain regional war](f6ffa8c9-229a-4d9a-a54b-52397edac8ab.md) · *ft*
+- [Royal Liverpool Philharmonic Orchestra: Music from the Americas 1: Venezuela! album review — irresistible alegría](18b4047b-06e2-4a6b-ac89-9b24088ec0fd.md) · *ft*
 - [Gold: ‘the ultimate perceived safe haven asset’?](05f6f476-04b9-4c5f-bc1c-e7ffb9214333.md) · *alphaville*
 - [El Salvador gets $1bn US-backed loan from JPMorgan to refinance debt](5b958256-c11c-4c6d-a4bf-4feda52f33fa.md) · *markets*
 - [UK explores plans for new rail line as alternative to axed HS2 northern leg](896d40a0-6090-4686-858c-31e85f0f0ff6.md) · *ft*
@@ -113,6 +116,7 @@
 - [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](261e88e3-8544-45e4-8fcb-36f2ef282a16.md) · *ft*
 - [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](28aa0e5a-1166-4f4a-bd00-f85a8ae8271b.md) · *ft*
 - [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](32786532-5ba3-448b-b300-83c0e4afa420.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](354a955c-1cbd-4e4a-914e-4d74178321b0.md) · *ft*
 - [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](36c7d0a4-71af-4aae-9769-595f1251400e.md) · *ft*
 - [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](3a5c50c8-2ac0-4138-8a1f-fc4ddcdf6f94.md) · *ft*
 - [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](3b9e61d7-8779-40e5-8a7a-1633cdf19933.md) · *ft*
@@ -132,9 +136,11 @@
 - [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](93c318f7-5b82-4058-8088-646a8eed051c.md) · *ft*
 - [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](a3570a99-45a5-4e1e-8a5e-b5b411594b6c.md) · *ft*
 - [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](a7aad240-ff98-4977-831c-f23b116db516.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](ad403c6d-55ff-4ed4-a449-d6ac35a1a561.md) · *ft*
 - [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](b4942914-bed4-499e-b131-d2e390686270.md) · *ft*
 - [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](ba490f9e-cfb9-40ae-9beb-a6be284494a8.md) · *ft*
 - [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](ccd283f3-025b-4527-b8b4-15c0b6109752.md) · *ft*
+- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](ce05db2d-da67-441d-9afd-46b49ea739e7.md) · *ft*
 - [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](db321d42-cc1c-46b0-aadb-1e6bf4aac2c1.md) · *ft*
 - [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](ee5cd255-8cd2-44bf-9263-49d1cc741a3e.md) · *ft*
 - [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](fd9bf6d1-416b-409d-9091-d0316b1d530b.md) · *ft*

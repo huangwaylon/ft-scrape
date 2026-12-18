@@ -1,6 +1,6 @@
 # 2024-10-25
 
-124 articles · [October 2024](../README.md)
+128 articles · [October 2024](../README.md)
 
 - [Grupo Televisa’s chair Emilio Azcárraga steps down amid Fifa probe](6648b530-9a40-47b5-ab7f-a84802bb1ff4.md) · *technology*
 - [Correction: Hamp­shire county coun­cil cab­inet meet­ing](9ac685f6-9a90-49ae-96f1-c5ef3d55ae95.md) · *ft*
@@ -59,11 +59,13 @@
 - [Q&A: Experts answer your Budget questions](42edd43d-3b8a-483d-859b-5c9579e3ed97.md) · *ft*
 - [Thames Water seeks up to £3bn in emergency loans from creditors](42383f0e-3462-4653-9619-4393e2700feb.md) · *ft*
 - [FTAV’s Friday charts quiz](99c8a4e0-30db-4702-868b-9073925cbabc.md) · *alphaville*
+- [Ask Shrimsley: Can I call you Rob?](8f7f948b-4691-4ea9-8899-d8ca7c7b61ac.md) · *ft*
 - [Pro-Russia parties gain ground in Bulgaria ahead of elections](c001b515-499a-4657-854c-f92bb224e088.md) · *ft*
 - [Treasuries sell-off reverberates through global markets](d1452378-2980-42a4-877c-6a84b7ed6fcd.md) · *markets* (equities)
 - [The downsizing shake-up](701605ba-e770-4346-96bd-b88758ef2c0d.md) · *ft*
 - [The Catchers — in search of songs in the American South](66d9f2c8-dc56-4c71-b302-a09090f4b173.md) · *ft*
 - [Microsoft bets on latest ‘Call of Duty’ to power up video games strategy](0b226cad-116d-4125-baf9-fe9295a6e503.md) · *technology*
+- [Nuclear power and coral reefs: World Bank explores expanding its remit](55ee1274-f100-4a80-b2dd-b503c8c465d8.md) · *ft*
 - [Radhi Devlukia’s Diwali rituals](5bd20386-dee4-4a2b-81ba-96bc8051ad39.md) · *ft*
 - [The Impossible Man — the heavy price of life as a physics genius](b50fefee-2f05-48aa-8fcf-805f1634878b.md) · *ft*
 - [Pharma’s race for obesity drugs is still hotting up](33b46f0a-4d77-406d-b95e-6cb5853c794f.md) · *lex*
@@ -114,6 +116,7 @@
 - [Letter: Something scientists and historians have in common](775f5962-8227-4978-ad7a-af96b4fc2d42.md) · *ft*
 - [Letter: Looking at society through left-right lens is outdated](b692bde6-d89c-4a8b-b1d3-041775db526b.md) · *ft*
 - [Letter: Should England expect similar magic with HS2?](07e02731-53ed-4166-9809-9afe8a55467b.md) · *ft*
+- [Letter: AI is no more than a lucrative investment trend](8feacbff-0f56-436b-bada-57cfec2a76f9.md) · *gillian-tett*
 - [Letter: Forget the Treasury, UK needs a growth ministry](10b5517c-a975-4738-b18e-93d9a46227c2.md) · *ft*
 - [Letter: Cooper’s bonkbusters leave us with a nagging question](f1a9474e-481a-4b15-a248-f3980e0a6fff.md) · *ft*
 - [Letter: Not all Japanese, it seems, are ready to bite the bullet](35fefa27-0b5d-4565-a07c-2de9a0084de1.md) · *ft*
@@ -121,6 +124,7 @@
 - [FBI investigates claims China tried to hack Donald Trump’s phone](1002ebb9-f589-497b-aab9-689afa4cad7e.md) · *technology*
 - [Mexico’s ruling party moves to limit power of judiciary](2ad43a8b-d774-490e-8870-9998b842d208.md) · *ft*
 - [FT Crossword: Number 17,878](141b1315-5077-4016-9769-6871890851c2.md) · *ft*
+- [FT Crossword: Polymath number 1,306](1ca3418e-bd7a-4cbe-b173-3773aacb5761.md) · *ft*
 - [Treasury confirms plans for inflation-busting rise in UK social housing rents](68112ad2-f70f-4512-967d-dd7137a0e2ff.md) · *ft*
 - [Rachel Reeves aims to raise up to £20bn from national insurance rise](46c4fa0d-4c2b-4005-a78c-9bf100612de1.md) · *ft*
 - [Japan’s elder election: senior voters set to dominate snap poll](42a5811e-c368-479a-9f2a-1782b7d92f7d.md) · *ft*

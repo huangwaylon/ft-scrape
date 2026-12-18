@@ -1,16 +1,117 @@
 # 2025-03-07
 
-12 articles · [March 2025](../README.md)
+113 articles · [March 2025](../README.md)
 
+- [Correction: extreme poverty](239e6a34-2c70-48a4-8c07-f79dfee9a191.md) · *ft*
+- [Letter: Silly me, I was blaming the climate crisis on politicians](ad6804a4-e890-4bbf-bec6-e2a7827c77b0.md) · *ft*
+- [Letter: Social benefits of studying Stem subjects are in retreat](8a8cf900-7cc8-44e6-bd1a-4ad731456530.md) · *ft*
+- [Letter: Brussels can’t give ground on vehicle safety standards](33e4f171-02cc-47a1-afad-d632c5563f10.md) · *ft*
+- [Trump poised to grab Ukraine minerals](c317b0ee-f328-4088-b396-3713a6509f61.md) · *ft*
+- [Chaos: The Manson Murders film review — documentary aims to shed new light on an American horror story](7d3a527f-db74-43a2-8642-d3edce921178.md) · *ft*
+- [Letter: China is turning the tables on Tesla and other brands](a9431e44-37aa-4c1c-b6dd-241e871df149.md) · *ft*
+- [Letter: Why City regulation needs more Meg Hilliers](83ff8199-fbd1-49e6-9174-08c20386d33f.md) · *ft*
 - [Broadcom thumbs nose at mighty Nvidia](c7b22d6c-c845-4df5-b83d-84a94884ac56.md) · *lex*
+- [Cristina Junqueira: the Brazil fintech leader shaking up banking](0f3d79a2-c6bb-4ac4-813c-a21c38ca9340.md) · *markets*
+- [Why having a baby remains a career obstacle for women](254582f8-6253-4cb3-9bd0-f6ae82ac0125.md) · *ft*
+- [Wanted: more female voices in venture finance](078ace68-bf1e-4ad7-b15b-7ac15339262a.md) · *ft*
+- [Home front: making the struggle to juggle fairer](59e17f6b-28ef-4acf-b686-e1400048a9b5.md) · *ft*
+- [Working women in the US and the new corporate culture](922a8052-f0a6-4a5f-898e-7c3939e735ec.md) · *ft*
 - [Tariff uncertainty continues market volatility](dd859665-5c12-4c42-b0e6-2c95cb750928.md) · *equities*
+- [Why the right love to wear a pocket square](dc6f74f9-d009-4209-8928-c85a94146f1e.md) · *ft*
+- [Life lessons from Donald ‘Shoup Dogg’ Shoup](cd0b8178-5517-400b-a519-ad7e852cd31e.md) · *ft*
+- [Dubai property rally closes in on pre-2008 record](84ea61c4-4c7c-48bc-bec0-d966a80a880e.md) · *ft*
+- [Paint by house numbers: when your home becomes an artist’s canvas](c519e3b6-97f5-489e-8b85-38142f88b355.md) · *ft*
+- [Aim Isas’ fading appeal may actually help UK private businesses](1a65ef38-606b-4e31-8b84-173774c9f179.md) · *ft*
+- [UK Treasury eyes spending cuts at GB Energy in blow to Ed Miliband](8379627b-036f-4ad2-ae5c-a1fe16c9c144.md) · *ft*
+- [The secret to a strong economy is women](026084c6-da2a-4540-94c2-1becc136e713.md) · *ft*
+- [Meta accelerates voice-powered AI push](a1014427-c2ce-4204-b41a-001277309cea.md) · *technology*
+- [Donald Trump’s crypto project netted $350mn from presidential memecoin](cb1def8f-53a6-478e-9b3e-33c383b29629.md) · *markets*
 - [I told you last summer European stocks were a good idea](2909686c-fd33-4235-bdc6-b43e5626a11f.md) · *equities*
 - [What a Mar-a-Lago accord could look like](fba87dd3-514a-41c2-b2b9-ea597ffbdfbf.md) · *gillian-tett*
+- [The ‘Reeves effect’ turbo charges Isa season](73409e91-0e56-4d49-8da3-90cfb5841d6d.md) · *ft*
+- [Greek premier faces no-confidence vote as rail disaster fallout deepens](dc51fee9-e148-4a00-86aa-0460123fa247.md) · *ft*
+- [Editor and stylist Mel Ottenberg: ‘I don’t look good in fashion’](b6e48c7a-fda7-436c-b4d5-7ff542c2970b.md) · *ft*
+- [Lloyds shifts skilled IT jobs from UK to India](a304cf5a-5d91-4d4d-a41f-16651b59e758.md) · *ft*
+- [An insider’s guide to collecting antiquities (and dodging knock-offs)](cfc9a048-528f-43de-8f51-aca34356c583.md) · *ft*
+- [Britain is throwing too much green energy to the wind](26765b45-ca67-495a-b82d-c2a435773280.md) · *lex*
+- [‘It’s like a whipsaw’: Donald Trump’s tariff U-turns unnerve businesses and investors](fbc5c28b-e5a2-41c1-9c3e-84f0104ace32.md) · *ft*
+- [Troubled ex-spyware fund braces for €125mn hit from soured Romanian deal](c595709d-2b2d-4dc0-9726-5a606a9ebc34.md) · *markets*
+- [Transcript: Tariff uncertainty continues market volatility](871f0166-c5d0-48be-ac09-78eb5b652a00.md) · *ft*
+- [EU tiptoes around Trump as it scales up its homegrown defence](478e6524-2e62-40c4-8cc6-0c56a1eef3e3.md) · *ft*
 - [Markets might not have a hold on Trump](18a04b4c-e1ca-4038-aa32-aad4ae9dedaa.md) · *unhedged*
+- [The long walk: towards gender equality in politics](2423b86c-b5e3-4259-a8e0-899bdb271cf6.md) · *ft*
 - [FTAV’s further reading](6aefb9b0-7e23-46a2-9279-96e898b48eaa.md) · *alphaville*
+- [Eurostar trains from Paris cancelled after WW2 bomb found near tracks](3cffe32f-59c1-4c8e-a251-1fe6eb9cd097.md) · *ft*
+- [Luca Faloni’s insider guide to Turin](6cc11237-213a-47d6-bf50-a8222fbafcd8.md) · *ft*
+- [The best shirtmakers in the world](ac9b6aaf-1d50-45bb-be04-7769ba921bac.md) · *ft*
+- [Willy Chavarria wants to sell you political luxury](a55218f9-8c2a-4fef-b367-044bcc355bc8.md) · *ft*
+- [Scores killed as Assad loyalists clash with Syrian security forces](10ded81b-4518-425e-9dbe-709057f64e3e.md) · *ft*
+- [Abundance — Ezra Klein and Derek Thompson’s vision of a post-neoliberal America](bfe6b797-24fc-4f06-b251-a9928927c3ff.md) · *ft*
+- [Will Starmer sink or swim in Trump’s world?](9cfcb3ad-cc65-4ce5-8e8b-9eb187b7b26d.md) · *ft*
+- [‘Druckonomics’: Wall St veteran poised to shape the new US economic order](33ea21f2-e14f-4817-b204-fa2ef9233d6c.md) · *ft*
+- [Ask Shrimsley: Am I English?](6992a4fa-7992-4b2c-a1b6-8365e9f2b1c5.md) · *ft*
+- [The ultimate Scotch — all yours for £50k](a666d573-7507-47bf-83c4-e6adc8e7b8a9.md) · *ft*
+- [Just Stop Oil activists’ sentences reduced in Court of Appeal](74cd5684-eb15-45bc-840e-11ea2169ae44.md) · *ft*
+- [Cate Blanchett soars in an all-star and ingenious staging of The Seagull — review](a8632218-b183-4610-bec3-e1c18b777543.md) · *ft*
+- [Hot property: five homes in Rome](2b50c5ee-86a1-4b57-ae4d-67438d1cb655.md) · *ft*
+- [The OBR has been a victim of its own success](d01b4c9b-9c52-46c6-bc91-55f6d4e75f37.md) · *ft*
+- [Mini Crossword Number 48](43420a59-7ddd-49b8-a447-06f64f1ea31b.md) · *ft*
+- [FT Weekend Quiz: Chateau Marmont, hypertrichosis and The Sicilian Defence](80288dec-e671-4114-afc0-fef33b85bc50.md) · *ft*
+- [Binary Puzzle Number 48](59a972cd-f340-484b-aecb-6288b55faa1a.md) · *ft*
+- [African modernists have been unjustly overlooked — until now](2d514c47-0849-4eb5-b3e2-9bde78f92b25.md) · *ft*
+- [How much longer will the good times roll for fossil fuel companies?](47461362-1e18-4f2b-9336-142faf53b311.md) · *markets*
 - [Crypto Strategic Reserves may look larger in the rear-view mirror than they are](022fb464-e4f1-43d2-a436-10efcd825025.md) · *alphaville*
+- [Hedge fund manager Boaz Weinstein: ‘I love punching a bully in the nose’](c158a176-abf8-4d52-8fb7-f2254d492953.md) · *ft*
+- [Donald Trump, tariffs and wars drain funds from climate action, warns Brazil](6a5b1892-55c3-42b7-a275-53dd0b9fa9f5.md) · *ft*
+- [Maxed-out Junior Isas up nearly 50% in a year](71fbafa2-2576-4b7e-bcf4-6facf1a80fbe.md) · *markets*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](04b75fd8-18e4-4e0e-9d57-26482c5900ec.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](0d6060a9-d6f7-47a3-aec3-3d43230e5f68.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](18c09b20-fa7e-4016-8a06-84ec6fc9920d.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](244f4bfd-b4cb-4f3b-b831-1ea93f3ba45a.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](24c21eb7-6ab5-4683-be1d-a81e214b27a7.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](3993678b-d533-435c-8267-7f3a5ea33529.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](4a76886e-ce72-4c27-bb12-e61e6ff2d64a.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](57a094a6-10df-451a-adef-d58bb9093544.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](688e0b54-2ce8-4dd0-9bcd-fbd4982f4737.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](691c1b29-163f-4a7b-adb7-a2f8ed41f5fe.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](6d7b63f8-f059-4666-a555-343415af75d7.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](7630cdeb-e2e2-439d-97c8-f78515126dd2.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](7a384ee2-679b-44b7-90c0-ee58c01aaf79.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](c70e45dc-ac3b-443d-8027-8b00aeddc4e1.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](cb5af0c4-fb8a-47e4-85cb-69f204529798.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](ce74bb9a-84f2-4023-ac21-51aa9be68fbe.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](d01d9164-52ab-480f-bf40-4b57debe58a7.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](d6b26481-a916-4f6b-8958-f7857bbf2663.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](f99565f7-0579-4bf7-bc49-eefbbf1b17b0.md) · *ft*
+- [UK foreign secretary backs multilateral defence funding for Europe](99a1c8e9-ab3b-4773-94fd-98f81c5adf2b.md) · *ft*
+- [Robust US employment keeps the Fed on hold](f304ca27-1f94-4cc4-b6a6-c96f7967b71a.md) · *ft*
 - [Nasdaq joins in race to offer 24-hour equity trading](282cf8d7-0f7a-44a7-a134-bc36ef36113d.md) · *equities*
+- [Donald Trump threatens Russia with additional sanctions and tariffs](ec99b3c2-9f4d-4f34-9a01-f97d981313bf.md) · *ft*
+- [Three Bulgarians linked to Wirecard’s Jan Marsalek found guilty of spying for Russia](a3be7f26-f452-4585-9389-c6dc5c4b4978.md) · *technology*
 - [The welcome return of the vowel](847e410d-03dc-4bcb-9965-cba77f722d48.md) · *ft-view*
+- [The recipe for art auction success? Surrealism — and Instagram-friendly painting](311fa5b0-d56d-4c60-abe6-b2117f887c9a.md) · *ft*
+- [Brazil to scrap import tariffs on basic foods](7605b78d-610e-4dea-b253-e75a3d816cde.md) · *markets*
+- [Donald Trump ‘confident’ China will not invade Taiwan during his presidency, Scott Bessent says](3f9bdf10-27a2-4274-89dc-f5832016f588.md) · *ft*
 - [FTAV’s Friday chart quiz](e835f88a-4826-42d3-a9f9-e07a339d0442.md) · *alphaville*
+- [Europe races to find Starlink alternatives for Ukraine](80197b97-c9a0-4dd2-ba26-2a43116e9228.md) · *technology*
+- [Cause and effect](2d0f413c-5d9e-4cf0-bdb1-5d9752638d38.md) · *ft*
+- [These basketball-inspired buys are a slam dunk](e6150c27-39c2-4988-bd9a-12c1a77138e0.md) · *ft*
 - [Tarriffic job, everyone](04fb1971-a101-44f6-863b-abdded0b4f31.md) · *alphaville*
+- [Revolut and Visa file legal challenges against UK payments regulator](ce16121f-e041-4002-b209-234182d7eab2.md) · *markets*
+- [Transcript: Will Starmer sink or swim in Trump’s world?](b422c9df-5903-481b-8b7a-65f09eee717e.md) · *ft*
 - [Boots owner needs innovative therapy from its would-be buyer](b1b0ece4-cff5-42e9-9ed7-8641f75725f2.md) · *lex*
+- [France’s former spy chief who worked for LVMH convicted in influence peddling case](13dd13d4-7de2-47e8-8c36-20e60d1dea3c.md) · *ft*
+- [Directors’ Deals: B&M chair eyes discount](965bec3c-41ec-4103-9cb9-8bdeb1b86cac.md) · *ft*
+- [Stockpickers: Check the numbers, data analytics is a UK success story](bbbea364-a2c4-49a0-97b7-96c7790e6d09.md) · *technology*
+- [Isa Guide 2025](4173fae7-e9fa-4256-be40-0a1b7b24b458.md) · *ft*
+- [Oil prices rebound on hopes of Opec+ U-turn on production](f2a3fc47-03ed-4f09-8700-2f7ba021a8ce.md) · *markets*
+- [Federal Reserve chief Jay Powell plays down growth worries after jobs report disappoints](a2e9eee6-e52d-4d3f-8984-fda8e935cd11.md) · *ft*
+- [JPMorgan suspected Staley of involvement related to Epstein convictions, court hears](8ef8dec5-b3ea-4618-83ec-9cd181ae2371.md) · *markets*
+- [PwC and Saudi Arabia’s sovereign wealth fund clash over hiring of executive](62d820b1-14c3-4f1d-8ba7-503fe3e1a3fa.md) · *ft*
+- [Powell offers message of confidence in US economic strength](c0c3c8cc-6678-4b3a-88f4-1f4a459fd590.md) · *ft*
+- [Letter: Delight at the makeover for a Cairo landmark](536bf00b-b4dc-43c9-9f6e-1bba8ac3ba1b.md) · *ft*
+- [Letter: Misleading claims about who pays inheritance tax](67995a08-5adc-4cc2-9a23-712e9cab03d0.md) · *ft*
+- [Letter: Musk’s bullet points](951fcd8c-aaea-423a-b611-7d41ac9c7909.md) · *ft*
+- [Letter: A defence job you’d think MoD would be keen to fill](61c3b9bc-56ec-428a-bf56-85cea5eccea2.md) · *ft*
+- [Letter: Bond departure leaves this reader shaken and stirred](2ab6a4d3-70f3-4e1d-beb4-f8d68f799fce.md) · *ft*
+- [Columbia University loses $400mn in US government grants](64addb39-7b6b-45e4-8e20-576a0a314a71.md) · *ft*

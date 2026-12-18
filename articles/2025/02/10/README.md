@@ -1,12 +1,93 @@
 # 2025-02-10
 
-8 articles · [February 2025](../README.md)
+89 articles · [February 2025](../README.md)
 
+- [FT Crossword: Number 17,971](a7c99046-2977-4f26-9502-896217f088f8.md) · *ft*
+- [Ministers claim success in crackdown on illegal working in Britain](67c40f6c-aa1e-4710-b29d-a945c0cc5653.md) · *ft*
+- [UK recruiters highlight toughest conditions in jobs market since Covid](a1b92253-5abc-424f-a53a-eb0f5a070e42.md) · *ft*
+- [Poor customer service hitting trust in UK tax authority](93d55bfd-263f-4f73-ae9c-c68258cca2f4.md) · *ft*
+- [Letter: Smart regulation should follow what has worked](f488adfc-679b-4c51-ab4e-3ad5bd72197e.md) · *ft*
+- [Letter: Don’t be fooled by EU’s simplification revolution](83a1d846-ee2e-4208-b079-c01f0aeaed95.md) · *ft*
+- [Letter: Big Oil footing climate bill is no longer a pipe dream](6c124e4b-8b56-49a8-9e76-71a2399ed7b9.md) · *ft*
+- [Letter: Questions for Reeves on her third runway plans](d9d4682d-a0ae-4b7f-87d1-a50a54be0530.md) · *ft*
+- [Colombian president calls on cabinet members to resign](237d5e66-da6a-42ff-9d68-067a868fb790.md) · *ft*
+- [Singapore’s DBS reports record profits as long-serving chief bows out](c26a254f-9f74-4a84-ac4a-e858c6487198.md) · *ft*
+- [Letter: Both Swiss and US spend more on R&D than Britain](b3c5723c-5bbf-490e-b6ae-20a6952ec9c3.md) · *ft*
+- [Letter: Shakespeare history play recast as Mar-a-Lago](8710abef-cd5d-4ef1-b4bb-c9a24acb2846.md) · *ft*
+- [Letter: Bioen­ergy is high risk, unproven and extremely land-hungry](17a3d001-d6c1-4180-9591-5622e1ac5967.md) · *ft*
+- [Ditch diversity if you want but don’t be the poster child for mean bosses](1a58211e-87ca-4c78-874f-063b4506b126.md) · *ft*
+- [Arm’s CEO on the future of AI and why he does not fear DeepSeek](794d62b6-30c9-47d3-9d17-80f5e86c867f.md) · *technology*
+- [US business schools brace for the second Trump term](7f42157b-60ef-4c50-b9d5-eec4b838f1e9.md) · *ft*
+- [Is innovation slowing down? With Matt Clancy](341245fb-ea33-406b-8f6c-131bcfa45c9f.md) · *ft*
+- [US dealmaking slides in 2025](b58b8798-f15e-4b87-aba0-b44a862378d2.md) · *markets*
+- [Cook Islands’ ‘strategic’ deal with China angers New Zealand](c74fb66e-b9e7-4063-91d3-d4795a6d6187.md) · *ft*
+- [The carnivore strikes back](3b6d91e6-e409-4ed7-b4ae-a523986b119a.md) · *ft*
+- [Tokyo Metro chief signals more fare increases after 28-year freeze](868409aa-c85f-4c35-a949-2a4abd1df25b.md) · *ft*
 - [Why speculators are still running wild when money is no longer free](ec452f8e-f2ad-4c98-a150-9eff84b0c692.md) · *equities*
+- [Fake furs that are plastic-free](c338663a-5bf3-44d8-aa9c-eccf64d95fe0.md) · *ft*
+- [Russia’s fears over ex-Soviet nations laid bare in leaked paper](2bb87769-805a-4270-bab2-2382e0b84cec.md) · *ft*
+- [BMW bets on petrol cars as it warns of US ‘rollercoaster’ EV transition](b7c66816-d1c5-4da3-9fa0-6c59cccac081.md) · *ft*
+- [Chinese chip champion’s ‘snowballing’ growth threatens Korean dominance](b6f89d2b-5fe2-4a8f-a7cc-c75989e27544.md) · *technology*
+- [Photographer Arlene Gottfried: moments that reveal the life of a city](f9ce74d0-c15a-4aec-b537-d0d6060942ee.md) · *ft*
+- [UK lacks coherent rural policy, says environment committee chair](a753d6c4-939e-4995-950c-07eb7a80f88f.md) · *ft*
+- [EU watchdog warns of resistance to Brussels’ bid to slash red tape](e9af68f2-2981-47a2-808d-49edf46e2db0.md) · *markets*
+- [BCG expands London office in bet on in-person working](6a591aa7-f1c7-4ed0-8e8a-62df9360fbcc.md) · *ft*
+- [Kering investors brace for more bad news after Gucci creative chief’s exit](6e10aa60-467f-4044-8073-b787d615a179.md) · *ft*
+- [The courts stand between Musk and a Treasury takeover](f89aa067-0988-4b12-a66a-a1b192e0b207.md) · *technology*
+- [The Copernic Affair podcast review — in search of the truth behind a Paris bombing](a94343fd-a06c-4459-9fcd-5b1fd359a1b0.md) · *ft*
+- [Can the nuclear industry find a better way to build?](5e563e3f-575d-4a90-bd46-4d0a3083f707.md) · *ft*
+- [Russell Vought: the man on a ‘divine mission’ to traumatise US bureaucrats](2a41b1bd-dd63-4c48-933f-b3000e30e17a.md) · *ft*
+- [Miami’s omakase revolution](89645faa-874e-4740-906b-19328b50ea35.md) · *ft*
+- [Transcript: Is innovation slowing down? With Matt Clancy](f40e5cac-7f2d-40e3-b8b5-a9bfdccbfcad.md) · *ft*
+- [Ecuador’s presidential election projected to go to April run-off](616f9f08-3ac4-4e98-82fc-95df1035bea1.md) · *ft*
 - [FTAV’s further reading](1b789d03-afb7-4c4c-8544-de163f307691.md) · *alphaville*
+- [Brussels becoming more supportive of Big Tech, says Booking CEO](14184c45-64b9-4caa-9177-926c253db320.md) · *technology*
+- [Trading the trade war](c9100514-6adc-407d-91f8-306bc4bf7c41.md) · *markets*
 - [Trump’s tariffs don’t scare stocks](9c37558f-0ab6-4a2a-924a-e629ea871df5.md) · *unhedged*
+- [New Zealand loosens ‘golden visa’ rules to attract investors](a288ca6c-1deb-4cc3-9faf-27ede80b8f2d.md) · *ft*
+- [Reform Isas to boost UK economic growth](81e8046f-a904-4786-909a-76f9975e8fdb.md) · *ft*
+- [Nokia replaces chief executive as it struggles to lift sales and share price](a98a0ef0-f977-4e58-9332-fd99e722a1a4.md) · *ft*
+- [Investors warn BP will face radical changes after Elliott takes stake](b8edd2ee-1fa9-423c-877a-d49e86c1b156.md) · *markets*
+- [Drax UK power station to receive more government subsidies](8a4e8011-51de-4024-86ce-13498bb987c7.md) · *ft*
+- [AI can help fix potholes, but we need to get basics right first](7e9d8e22-f0a9-4346-a6c8-ec9d0af3c652.md) · *technology*
+- [Volkswagen’s fading EV dreams raise uncertainty among German workers](f0da1425-4fb2-46d5-9ae5-adedef1a7c68.md) · *ft*
+- [On the slopes with the ski patrol – Chamonix’s first responders](17bb6b44-a287-4195-ab8e-b1d4f4ab72d8.md) · *ft*
+- [The AI investment frenzy, charted](573cb3d1-219a-4ff4-9d67-524914e0e323.md) · *alphaville* (technology)
+- [European gas prices hit two-year high as cold weather boosts demand](0d474498-4d9b-4c1b-8502-71248c720c04.md) · *markets*
+- [Diary of a garden rescue: Patrick Grant builds the Rolls-Royce of bird boxes](ae56feec-cde1-4936-82cb-b592298407ba.md) · *ft*
+- [A case study in the rollercoaster trajectory of clean tech](4c7fc708-73f0-476d-827d-d6276a0ca6ff.md) · *markets*
 - [And the FTAV watch-chart quiz winner is . . .](21db2c56-6b4b-4c3c-94a4-36896609de32.md) · *alphaville*
+- [Iran’s president calls for unity against Donald Trump](9880e80b-e18b-4f5a-a85a-5f7960ccface.md) · *ft*
+- [What happened when Donald Trump imposed steel tariffs in 2018](c41c54d0-f2b1-4450-9b94-b6a3db8e6cc9.md) · *markets*
+- [Marsalek confidant describes friendship with ‘socially awkward’ Wirecard executive](6bb550d0-5345-4399-aecc-3e4965059da4.md) · *ft*
+- [Is this the best dance piece on the planet?](bf577eaa-7de9-41ad-9111-90cfc5e8dd61.md) · *ft*
+- [UK banks to detail IT failures after Barclays outage](17a7ee17-3e72-46e1-8930-6f11fdc3558f.md) · *ft*
+- [Romanian President Klaus Iohannis resigns ahead of election rerun](37049b6d-06d5-40a5-b7e7-734d0664cf47.md) · *ft*
+- [Deutsche Bank fined €10mn by Spanish regulator over forex mis-selling](ec6833b1-ae87-47ff-9ffe-e5cc3dbc293f.md) · *markets*
+- [The strange political philosophy motivating Musk](02217acf-ac64-49c2-acd5-ef4f107f014c.md) · *ft*
 - [Excel and PowerPoint workers for hire at $55,555 an hour](4fb20b1b-2377-4380-9767-e914f1482306.md) · *alphaville*
+- [Kosovo’s leader faces hunt for coalition partners after election](7f8f65e3-f85e-4410-b63b-f977c00ce423.md) · *ft*
+- [NHS productivity plunged after the pandemic, data shows](7c03473b-3fe7-4c98-a323-3346457aa408.md) · *ft*
+- [Chinese EV leader BYD to offer ‘God’s Eye’ self-driving system on all models](ef36aff7-6be4-4cb5-9928-33beabf6c443.md) · *technology*
+- [A new curriculum is needed for a new age](4a626c0d-a791-47c6-8283-86443089f41d.md) · *ft*
+- [UK plays down threat of Donald Trump’s steel and aluminium tariffs](cc9149ee-330c-4cb5-8bf0-af18eed150b4.md) · *markets*
 - [Why bank investors are standing up to ‘knockout’ bids](eedf70ac-fa30-494e-8ff0-13e15480c3c2.md) · *lex*
+- [Iceland bid to join EU should not be driven by Donald Trump fears, says PM](a39b613b-4dbc-4a96-997a-89ca160a183b.md) · *ft*
+- [US metals prices soar to big premiums ahead of Donald Trump’s tariffs](9d48a9d1-d699-4dbb-9978-77b81157db20.md) · *markets*
+- [Fox in deal to buy podcast producer Red Seat](4b985553-cca9-450f-8902-5a42c168d404.md) · *ft*
+- [The growing problem of child homelessness in the US](c95893f4-1d7c-473a-a5fe-17b49acd56f1.md) · *ft*
+- [Risk the era of 1.5C of global warming is here sooner than expected, studies find](240a0043-343f-46bb-85ad-d24b44d54db4.md) · *ft*
+- [The assault on USAID is a wake-up call for the rest of the world](ed29f87a-91c2-49a0-a69b-942821bd178b.md) · *ft*
+- [Second Labour MP suspended from party over WhatsApp messages](17459aff-5bd6-4c40-a8c9-2bfdf8c062de.md) · *ft*
+- [Billionaire’s daughter can hand back £33mn moth-infested mansion, High Court rules](a27fa7f1-374d-4e49-9b86-e0b9964c39e5.md) · *ft*
+- [Failed fintech Stenn took millions from Serbian groups aping blue-chips](8d14d923-708e-4495-9982-e3c63fb615dd.md) · *markets* (technology)
+- [Labour peer calls for UK attorney-general Hermer to quit](1032d709-9f10-42cc-8c33-75358d7423de.md) · *ft*
 - [Why McDonald’s has missed out on the Trump bump](a36f40d5-dab4-4286-b8bd-6b6069fd5a91.md) · *lex*
 - [Elon Musk’s assault on the US federal bureaucracy](f7665ee1-dcda-4c35-9209-735094054482.md) · *ft-view*
+- [Donald Trump’s administration ordered to lift block on payments to health agency](77d71132-fed1-4ea6-bbce-f3adf60a1966.md) · *ft*
+- [Asil Nadir, Polly Peck founder and fraudster, 1941-2025](62dc0756-30a6-4c7e-8a2b-caa96e435680.md) · *ft*
+- [Christie’s plan for AI art auction sparks backlash from artists](e8c7b729-f87a-408c-a2be-76f8da489ba2.md) · *technology*
+- [Kemi Badenoch has until May 2026 to revive Tory fortunes, say her frontbenchers](617888cf-878c-41fa-889f-e19704ffb5b2.md) · *ft*
+- [FirstFT: Trump orders pause on enforcing ban against bribing foreign officials](8b403f22-76a0-4e5a-a02a-91930a791ec2.md) · *ft*
+- [Correction: Canada-US trade](5f6114f4-c87c-4e5d-acb6-b15027a130d5.md) · *ft*
+- [Correction: January temperature](a2afe8b0-7f75-4e6b-a67a-0a15e4d09659.md) · *ft*

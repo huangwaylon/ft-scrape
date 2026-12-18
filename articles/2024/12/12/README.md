@@ -1,6 +1,6 @@
 # 2024-12-12
 
-107 articles · [December 2024](../README.md)
+146 articles · [December 2024](../README.md)
 
 - [FT Crossword: Number 17,918](45120bf7-7075-46f9-864a-52592e9821c8.md) · *ft*
 - [Letter: Green guilt breeds work colleague intransigence](91c7d1b6-feb7-4ba2-bb0b-ad16c4b47e51.md) · *ft*
@@ -10,13 +10,20 @@
 - [Demand for UK rented properties falls for first time since pandemic](b6145887-bce2-40aa-a384-cd734a21279c.md) · *ft*
 - [Letter: How Nike’s 10 principles can get lost in translation](78eb8615-aebc-451a-b2ec-6078b405e088.md) · *ft*
 - [Letter: Unclean! Unclean!](b810f9b8-03fa-4933-83dc-4382815faa35.md) · *ft*
+- [Letter: Let’s keep artificial intelligence out of the office meeting](d36e711c-d798-423e-9cae-78aa26f5bece.md) · *ft*
+- [Macron invites party leaders for talks on forming new government](8ee5a792-3e8a-4070-b1d1-a676aeeccf68.md) · *ft*
 - [Nasdaq’s board diversity rules struck down by US court](a6c066fc-1c8d-4b62-9db9-4a98b5729b74.md) · *ft*
 - [South Korean president vows to ‘fight to the end’](f5f482f5-2947-43f4-950d-4bb3a5fad794.md) · *ft*
 - [Australia uses ‘rugby diplomacy’ to counter China influence in Indo-Pacific](ff81cb47-4fd3-47c3-a8be-7676de572527.md) · *ft*
+- [Microsoft bets on AI healthcare](c507db43-a926-4d04-be0a-1560be44e4ef.md) · *markets*
+- [Indonesia’s plan for wealth fund controlled by president stirs concern](42fb76f5-1217-4ecc-8a6b-b2ba6044da99.md) · *ft*
 - [Murder at the Castle — Miss Merkel finds her freedom](66e482f1-e572-41f9-8322-ee272e10714c.md) · *ft*
 - [Murdoch family feud left hanging over media empire’s future](c7e03db6-7808-4afa-9966-69ec0e911eb1.md) · *ft*
+- [Nato’s European members discuss 3% target for defence spending](c4942166-c61b-46ec-832f-1671aecf1b02.md) · *ft*
 - [Trump has options to mitigate the rising US budget deficit](f6a88c38-1635-40cc-953d-f813389b12f6.md) · *ft*
 - [UK ministers consider biggest ever renewable subsidy auction](4f165ac3-a587-45cb-85f8-b5c0a674c7f9.md) · *ft*
+- [Selfridges’ Thai co-owner says it overpaid for luxury store portfolio](c40712ee-0ef4-4423-b146-330eca87b71c.md) · *ft*
+- [‘She’s our guiding light’: Sheila Scott’s many ways of giving](ae126db5-4581-4639-b6ec-a4d0cbd48f1f.md) · *ft*
 - [Can Nigel Farage turn Reform into a serious contender for government?](324fc197-279e-43ce-a729-5f89cc6cd539.md) · *ft*
 - [Why business should not ape football when it comes to pay](df3566d9-a597-4756-aefb-82bd2b2dd2ab.md) · *lex*
 - [‘We need time’: Syrians in Europe resist calls to return home](99041cd9-a515-4774-a9d3-e0f889075927.md) · *ft*
@@ -25,34 +32,55 @@
 - [The state intervention that’s not destroying trade](529e6556-0ba5-45e6-a5b2-32ff745ed67b.md) · *ft*
 - [James Dyson is right to fight for British strawberries](21293859-14b0-4d00-9f6c-b0001d2d98f4.md) · *ft*
 - [Thames Water creditors head for courtroom showdown over £3bn emergency loan](2b77b43a-1ba8-4107-a104-8f6a4c8e334e.md) · *ft*
+- [Romania’s cancelled election is a lesson in social media manipulation](2855bf6f-4b40-412d-8249-64c90370bbd2.md) · *technology*
+- [Dollar’s surge sparks biggest fall in emerging market currencies in 2 years](2cf6e79c-8512-47cc-ab0b-beddc36fa109.md) · *markets*
 - [Can you ever really know someone until you’ve been to their house?](f2fa7aca-46b7-439f-ab58-23740e40bc2d.md) · *ft*
+- [Philippines considers new UN case against Beijing over South China Sea activity](d16f314b-a602-44ce-a304-83f850a50d81.md) · *ft*
 - [Private equity’s renaissance man](6eaffd67-cb5f-40a0-86c6-4326201af7bf.md) · *markets*
+- [Pat Boonnitipat expected to lose money on his debut film. It’s become an Asian cultural supernova](392a3ba8-9727-4075-8236-a65380571fc1.md) · *ft*
+- [Could weight-loss drugs treat other chronic diseases?](0d947b51-b46d-4482-a6fe-6c1ccf9388e0.md) · *ft*
 - [Transcript: Microsoft bets on AI healthcare](97762508-4070-4e4f-9e72-5e4cc34de60c.md) · *ft*
+- [Transcript: Will Trump pull America back from the world?](5a2c7e45-cb4d-4ced-935b-f167020e92a8.md) · *ft*
 - [Asian stocks rise after US inflation data clears way for rate cut](f5bd0368-fcd3-4cdb-9aa2-1470674ff841.md) · *equities*
 - [Why the EU debate on outsourcing solutions for migration is not going away](a72642d8-1c91-4325-9b5c-66fa46f3ed38.md) · *ft*
+- [Meta donates $1mn to Donald Trump’s inauguration fund](d4c10a1b-425b-4245-ab5a-b396de8232c7.md) · *technology*
 - [Not too hot is a weak justification for a cut](69a80f9f-80d9-449c-bf14-5bb389e96c39.md) · *unhedged*
 - [Australia to introduce ‘news tax’ on tech companies](d975e8fc-9b9c-4dcf-a280-2e55d29c2501.md) · *technology*
 - [FTAV’s further reading](5375466b-1222-45d5-9db6-022a56b8e00b.md) · *alphaville*
 - [True Potential takes on £1bn in debt for push into financial advice market](b8de41cb-ef64-4116-b8b0-f047d4ba0b55.md) · *markets*
+- [No Good Deed TV review — Lisa Kudrow and Ray Romano fail to sell real estate comedy](1324e9b0-23c7-4867-a9ca-efe12196a8e2.md) · *ft*
 - [Nissan’s wrong turn and Indonesia in the spotlight](147b9d32-95bb-4375-b6e1-4c65c49af770.md) · *technology*
+- [Former BP chief Bernard Looney joins board of Abu Dhabi energy group XRG](b9ba77b5-f028-4585-ad6d-0ee03c5e63a5.md) · *markets*
+- [Farage may disrupt the story of UK elections, but not its usual ending](d4479299-f5f6-4fa0-bb76-64a9ee2f9221.md) · *ft*
+- [Norway campaigns to cut energy links to Europe as power prices soar](f0b621a1-54f2-49fc-acc1-a660e9131740.md) · *ft*
 - [Turkey says Ethiopia and Somalia to negotiate Horn of Africa deal](e4e5a53e-4905-4e6c-ae2d-0f47909a4e32.md) · *ft*
 - [Jury trials could be rolled back after England’s court backlog doubles in 5 years](82c7d8f1-ba72-4ad7-8b00-d38c11f1d1f9.md) · *ft*
 - [A UK housebuilding recovery will not be built in a day](f6f282f2-1e17-4aad-b7ee-a7e644eb1327.md) · *lex*
+- [City should be more supportive of UK defence sector, says minister](1c34bdc2-9128-4eeb-977d-6c0778c2bbce.md) · *markets*
 - [Recruiters’ shares fall on SThree jobs warning](cd7171de-a99f-4cdd-9c8d-57ba12ffe539.md) · *ft*
 - [Ken Moelis, Unplugged in New York](d8f42dd4-ad27-452b-833a-439ab16da0c2.md) · *alphaville*
+- [Dongnae, Bristol: ‘So good I considered giving up cleaning my teeth’ — review](3e3025b9-ed6c-483e-a528-23dad93f0a3f.md) · *ft*
 - [Trump is a test for the ‘Great Man theory’](ce9ac582-b644-4d71-a097-9afe4634364e.md) · *ft*
 - [It’s high time to make Russia pay](5533ac17-cda3-494c-9b30-af6c23d33543.md) · *equities*
 - [50 watches we loved this year](2cd2bbf2-2ccf-419d-8273-b9882851ad18.md) · *ft*
 - [Syria’s acting finance minister pushes plan to revive war-torn economy](f4cb91ee-1b51-432f-a8c0-710b239f17c4.md) · *markets*
 - [NHS warns of flu ‘tidal wave’ hitting hospitals in England](f5c429fa-edae-4f2b-9891-735e32b0ba18.md) · *ft*
+- [Keir Starmer and the Cummings consensus](71efe96b-d3b8-4820-8e42-053b4ef7c7bf.md) · *ft*
 - [The Years of Theory — an examination of postwar French thought](08139cab-6655-4643-96c2-d8efaf0097b8.md) · *ft*
 - [Resource nationalism on the rise amid geopolitical tensions](14dad9e1-bfda-4c00-b1b6-9dd41842650a.md) · *markets*
 - [Cabinet Office to cut 400 jobs in effort to streamline department](b981ddd8-cb42-4be2-932d-89d9e34b3201.md) · *ft*
 - [Joe Biden grants clemency to almost 1,500 people](2cf72564-cfeb-4a27-ad28-df67ff3b7cf9.md) · *ft*
 - [Bridge: Seek alternative to ruffing in long trump holding](4afc1c40-ddd2-46d6-a00d-db4391e95291.md) · *ft*
+- [AI is the frenemy of freedom](733f040e-3e44-4cd7-b719-bf6f1f4cc27b.md) · *technology*
+- [Sterling hovers near highest level against euro since Brexit vote](8154f09c-eb3c-4c20-9d1f-7fc6fd1f4187.md) · *markets*
+- [US media groups warn UK over AI content-scraping rules](25650c27-7723-4aa8-8c29-6bc5af47cf3b.md) · *technology*
 - [Targets for affordable housing on greenbelt weakened in English planning reform](09da506f-7feb-45e3-bc29-8b17432cbc50.md) · *ft*
+- [ECB lowers rates to 3% and paves way for more cuts](655cc50d-e23c-46bb-b19d-aaa48d22bc25.md) · *ft*
 - [Elon Musk should keep his hands off the CFPB](83f8bf05-33d8-47f8-8e18-83bae9fb78c7.md) · *markets*
+- [ECB delivers regular-sized rate cut with dovish guidance](d51ad0d2-715b-487b-98d2-4d02a9d9eef0.md) · *ft*
+- [Rio Tinto to invest $2.5bn in latest commitment to lithium](e3c2293e-0ec1-4572-9834-34eb328c6e5d.md) · *markets*
 - [IMF faces internal attack over flaws in biggest bailouts](c5d7ec69-7c4a-48f5-ba29-c651e52240cd.md) · *ft*
+- [Howard Lutnick: Tether’s friend in the White House](a4a36384-63d0-4929-8959-64d45a8d1dd6.md) · *markets*
 - [Erdoğan sees nothing but opportunity in Syria](d1e7fb40-5497-475a-b47b-4f5d9e3ff437.md) · *ft*
 - [Global ETF assets soar to $15tn as shift from mutual funds gathers pace](03abd839-ea0d-4493-9710-475c16415f3b.md) · *markets*
 - [Vanguard overhauls fees for UK investors](2ff7acb9-a94a-4fb4-8866-ab94b65656ec.md) · *markets*
@@ -61,27 +89,33 @@
 - [China bond yields hit record low after Beijing vows ‘vigorous’ effort to boost consumption](a8488e3c-087d-4790-b435-acc26c949b7b.md) · *ft*
 - [Scores of English council accounts to be published without auditor approval](e466ec7f-cb61-47ce-86d5-b02ec6685f67.md) · *ft*
 - [Lessons from a shocking CEO murder](0a531f2a-700f-4d8f-90d9-1c6c2cb43766.md) · *ft-view*
+- [Gukesh Dommaraju becomes youngest world chess champion at 18](f026e2f4-e86a-4ba9-a401-f2031aae95d1.md) · *ft*
 - [You beta watch out, you beta not cry](fb8022d3-bf32-493f-9b3b-afdf7f35c069.md) · *alphaville*
 - [Google plans new smart glasses and VR headsets in Samsung partnership](b3dd0823-04e9-41c6-aae2-2fa6baae5167.md) · *technology*
 - [British hedge fund trader jailed in Denmark over ‘cum-ex’ tax fraud](fa9ff38b-f6af-4b82-be92-a6069ec047cb.md) · *ft*
 - [The Bibi Files film review — Benjamin Netanyahu exposed in riveting documentary](3f6c94d3-fd46-455a-b4ad-b519557ac2f8.md) · *ft*
 - [The Universal Theory film review — a visually dazzling Alpine sci-fi noir](bff22f43-3c7d-4901-85b6-428145cf7c18.md) · *ft*
 - [The five best Martini glasses](afb3d188-c681-46d0-89a3-5b78b7b60e3e.md) · *ft*
+- [Queer film review — Daniel Craig is mesmerising in a swooning hymn to beauty](c754698c-6a23-407e-8d34-c7dd965784be.md) · *ft*
 - [The Lord of the Rings: The War of the Rohirrim film review — Tolkien reimagined as lumbering anime](fb965807-befb-44cb-8009-920b532b269b.md) · *ft*
 - [It’s time for the UK to be brave in talks with the EU](cc70d299-2f1f-470f-bc39-dbb656856fc5.md) · *ft*
 - [Deutsche Bank chief risk officer to leave after just three years](6793a077-136e-49d6-ae90-337e1cc7a9da.md) · *ft*
 - [HBO parent Warner Bros to split TV and streaming into two units](b7ef8c3d-5b00-43d5-ad60-844565d4d828.md) · *technology*
 - [HSBC reviews retail banking outside UK and Hong Kong](0de7a8d2-6258-47e2-a09a-fb5ab6819cbb.md) · *ft*
+- [Chanel names Bottega Veneta’s Matthieu Blazy as new creative head](bc05b83c-0584-4e21-b22f-0bfc403e30d8.md) · *ft*
 - [Private equity group EQT backs new football competition](f4bc88d4-7762-4b07-a6bf-6f0c697d3a77.md) · *ft*
 - [De La Rue in talks over stake with Edi Truell-backed investors](b8123162-990f-4eb8-93d8-1c7c9913e366.md) · *ft*
 - [FirstFT quiz: the week in news](53d89e1f-70ac-444a-94c1-500a8293044f.md) · *ft*
+- [Israeli strikes on Lebanon must be ‘investigated as war crimes’, says Amnesty](f838c2fc-e8e8-4ee0-b83c-1bdcefb2e6ee.md) · *ft*
 - [Why the broken telecoms sector could be upwardly mobile](31b4e463-7a30-4a7e-83d0-0bfb9c37b4a8.md) · *lex*
 - [Fallout from breakdown of UK labour force survey spreads](197bb24b-01fd-44b1-9ac7-f70ccf987825.md) · *ft*
 - [Synthetic ‘mirror’ microbes pose unprecedented threat to life, scientists warn](af39c5f1-3c7c-4097-897b-6793cddf658d.md) · *ft*
 - [Is M&A back?](8a240d6f-1c82-4a50-8829-bdf3bc34bd8f.md) · *markets*
 - [FirstFT: Trading frenzy boosts brokerages and Wall Street banks](b8234d24-b329-41f8-be14-125b879aa5d9.md) · *ft*
 - [Transcript: Is M&A back?](2f6bd2a2-fc65-4874-afa8-a80a1e124def.md) · *ft*
+- [Alleged Chinese spy linked to Prince Andrew excluded from the UK](c05642ae-5756-49e8-9eb4-c50d95e4eec0.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](0156f1f6-0d14-4585-8a29-9deba70c088e.md) · *ft*
+- [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](0dcd6a5d-6b80-4f1d-ab79-63061f49a87e.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](12a197fb-5771-4075-b687-58e053944669.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](1aa03e59-003a-4787-8fbc-636020e152e2.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](1d0a3251-1b25-4bb6-a9b7-fcc3904256a4.md) · *ft*
@@ -91,12 +125,17 @@
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](3ea5f618-279e-432a-8446-c69a36236654.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](40dd6b44-f3ff-4772-ac90-94d96e104138.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](415768e7-90b5-460e-a3f9-5857f8e1e16b.md) · *ft*
+- [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](4f11c7d3-1bb7-4cf3-b655-b71d5121b0dc.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](520ac39c-5559-40c6-9503-6370c30e2043.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](6cd72930-a71b-43d8-a3c4-efddfe40ab9a.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](718ff716-7132-48cc-a730-6fa31f2df4cc.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](897932b0-7ee1-4c0c-b958-9b64586df47e.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](8ca1da72-5794-46c7-bdda-6fa5cb90d7a5.md) · *ft*
+- [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](9147c682-5239-4bde-bfac-825f013935b7.md) · *ft*
+- [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](96970fcd-545e-41fd-8bb9-b5099298feb3.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](9bb90ded-652a-4a4b-a0ad-1ec918bbc1ad.md) · *ft*
+- [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](b1b18f9c-697b-466b-8578-0dcf45958e64.md) · *ft*
+- [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](b6a94549-c758-41da-a986-2851a9c72d17.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](b88a42a2-39b6-4ada-a0f0-772832a85299.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](b91e200a-c2c3-4621-9d5a-abe088b411e6.md) · *ft*
 - [News updates from December 13: François Bayrou appointed French PM; McKinsey agrees to pay $650mn to settle opioid investigation](be69f564-778e-427a-826a-19cc48970718.md) · *ft*

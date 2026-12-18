@@ -1,6 +1,6 @@
 # 2024-10-27
 
-91 articles · [October 2024](../README.md)
+97 articles · [October 2024](../README.md)
 
 - [Sunday Number 64: News Puzzle](647cf00b-2bd4-4cb1-a3a5-17ea345126d3.md) · *ft*
 - [Japan plunged into political turmoil after voters punish ruling LDP](d6df1b34-2ac7-4f3c-b251-f97ef5a9c10d.md) · *ft*
@@ -18,6 +18,7 @@
 - [Can the hard man of Brexit fix corporate groupthink?](f993e4f0-0414-4cd5-91d9-6505f21f143f.md) · *ft*
 - [Thales and Airbus space deal would create European monopoly, warns rival](650d5e2a-65c4-4c72-bf66-92ccdf25f5f7.md) · *ft*
 - [Former Tory treasurer Malik Karim dispels corporate fears over Labour](92ce1c18-fcd7-46e5-bbb2-5a2c06fca5b5.md) · *ft*
+- [European gas industry abandons deal to retrain workers for low carbon economy](98e2007a-c0a3-4756-8079-ab5a49b4ccaf.md) · *markets*
 - [BT explores sale of Radianz unit as part of overhaul](6fe5e337-18dc-4a32-8e6e-e759a977b490.md) · *ft*
 - [US and European hydrogen stock prices collapse as prospects deflate](4590e0b1-73f3-4f93-8c91-9c1a0cd13a97.md) · *equities*
 - [Carried interest: private equity’s tax break](711f21e3-3c2a-4e12-8647-625d0925887d.md) · *markets*
@@ -48,11 +49,14 @@
 - [EssilorLuxottica backs Del Vecchio as hacking probe escalates](1279071a-0993-45f8-90d1-465829fda2ff.md) · *technology*
 - [Israel bill to restrict UN relief for Palestinians sparks ‘grave concern’](1ddfa440-c238-43cd-b541-67df4297f7ad.md) · *ft*
 - [Policymakers warn protectionism threatens global economic recovery](b3620eb7-3bb7-43fd-a330-7aea80f65353.md) · *ft*
+- [European package breaks go deluxe as popularity of top-end resorts grows](8eb5b205-c239-4873-aa3d-694dc4d7779f.md) · *ft*
 - [UK’s long-awaited Budget Day arrives](6c05fff3-42be-4f3a-aef3-eaefcd9c893f.md) · *ft*
 - [Labour MP suspended after footage appears to show him punching man](43f018a7-a9eb-4af0-8c5e-ede627e57ab5.md) · *ft*
+- [Bulgarian politics remains deadlocked after election](b2b29bd4-947e-4edd-8238-c3489bacec3b.md) · *ft*
 - [France and Germany attack UK plan to levy VAT on international school fees](597606b5-c64c-4a10-b874-56d3490404e2.md) · *ft*
 - [FirstFT: Japan plunges into political chaos](2010d8c5-5923-418d-acb7-7b5a370fc7b6.md) · *ft*
 - [Starmer to pledge to ‘embrace fiscal reality’ in the Budget](f8e948f6-4f5c-49f7-95e4-469e8b215552.md) · *ft*
+- [São Paulo loss caps dismal local elections for Brazil’s Lula](450cd4a6-b234-4e7f-b1e8-0d2f27bcea32.md) · *ft*
 - [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](04071083-27e7-4a19-bb22-f6f52d65c884.md) · *ft*
 - [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](044f9ea7-c956-4f86-93a4-2e1076c82ec7.md) · *ft*
 - [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](06d36188-46d1-4164-aa98-9076e7c732ea.md) · *ft*
@@ -83,6 +87,8 @@
 - [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](a83789bd-164d-492b-b15c-68774996ed33.md) · *ft*
 - [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](a84c035e-39de-42df-a8fc-1b5b3e73897b.md) · *ft*
 - [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](ba4ae2fb-db11-4ac4-93d6-0f281675a87c.md) · *ft*
+- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](bd498dfe-3422-4b2e-afb5-0f072a4590a0.md) · *ft*
+- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](c3eeb0fb-ec65-4895-acf9-c42794a9c090.md) · *ft*
 - [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](cf7277bf-f701-4f8c-8745-4d1b763b41b3.md) · *ft*
 - [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](d6be5f88-1f9d-4550-8f75-198fab3f2123.md) · *ft*
 - [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](d7da619d-e3bd-49cb-bf14-b82dffe4b096.md) · *ft*

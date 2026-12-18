@@ -1,10 +1,110 @@
 # 2025-02-11
 
-6 articles · [February 2025](../README.md)
+106 articles · [February 2025](../README.md)
 
+- [Letter: Should I pack T-shirts or thick Arctic woolies?](750ecd59-459e-4e71-be75-0502947a19b2.md) · *ft*
+- [Trump lashes out with new tariffs on aluminium and steel](1182ff61-598c-4e9d-8767-976f2a361f18.md) · *ft*
+- [FT Crossword: Number 17,972](2a626484-275c-481d-bd5f-8575c8ec753d.md) · *ft*
+- [Care workers routinely mistreated despite UK government efforts to tackle abuses, report finds](703f6e77-27c7-4ad2-952a-6e3bfbc0016e.md) · *ft*
+- [UK apprentices will not need maths or English qualifications](65ba7b06-90a8-42be-85a4-a2cbaf419f31.md) · *ft*
+- [NHS leaders call for use of private finance to build hospitals](8ce96c7a-d312-4d5f-9bf6-4e745c235e41.md) · *ft*
+- [UK inflation threat receding, says BoE rate-setter who voted for big cut](b2496ab1-a07f-447d-9675-32f14fe4f1fe.md) · *ft*
+- [Letter: Oxbridge planes not trains](4f6cb40c-4b0e-4212-9d7d-ec40964069bc.md) · *ft*
+- [Letter: This is what happens if Tories ape Farage’s policies](5b7ed4f7-5957-453d-986e-68ed2f1eb99e.md) · *ft*
+- [Letter: Why the Abraham Accords may not be good template for peace](e06b9ef0-6723-4ca8-b02f-c7d3641fb30c.md) · *ft*
+- [Transcript of FT interview with Catherine Mann](bf01b24d-8331-4c1e-bca1-801caf093564.md) · *ft*
+- [India’s stock market has an influencer problem](3be3c45b-6a05-4d1c-bf21-42d0d980d22c.md) · *ft*
+- [Taiwan and TSMC rush to head off Donald Trump’s tariff threat](07aaca14-46a2-48f0-b427-aa9ed44da90b.md) · *technology*
+- [Low-rise Sydney plans on density to tackle housing squeeze](415f098c-126a-4e48-8e86-60692ed27a4e.md) · *ft*
+- [Business school teaching case study: how should solar-panel makers respond to falling prices?](5a49c5dc-0d65-45d1-ab9a-66d8a7e71b56.md) · *ft*
+- [Thwarted ambition triggers dissent among Africa’s urban young](9cc23bc3-32e6-48f6-9675-1335209d6961.md) · *ft*
+- [Cities harness nature in the fight against flooding](2e1c89f2-e993-490d-981d-bbca83dd99da.md) · *ft*
+- [Global cities grapple with how to cool ‘urban heat islands’](e598e669-046e-4fb4-87a3-cf7f69f6c7e3.md) · *ft*
+- [Urban congregations put their faith in development projects](f32f7a96-da6e-4192-9b4b-182eb82c86d7.md) · *ft*
+- [Making money from AI: Searching for a ‘killer app’](05dfd0cb-da79-4558-86fb-8bc373118bf9.md) · *technology*
+- [Hizbollah’s murky path forward](2b20971b-845b-45a2-87d2-4e1aa8685156.md) · *ft*
+- [Sudan army nears biggest victory of civil war with assault on capital](d17251fe-9d2e-466f-8320-cd42b8c5f9ce.md) · *ft*
+- [PwC sheds 66 partners after China audit ban](e42b4266-c1ae-44a6-9614-71239e00126a.md) · *ft*
+- [Die Liebe der Danae, Munich review — a breathtaking soprano swoops in to save the day](ae38c9b2-2450-439e-8e7a-c85c660e39e9.md) · *ft*
+- [German city scarred by Nazi past grapples with rise of far right](83073df6-3d89-497e-b2c5-7a766213543d.md) · *ft*
+- [Should weight-loss drugs be given to children?](8370db31-e9d8-4aa8-ae00-8c1a716b4b6c.md) · *ft*
 - [What next for the private equity minnow?](d27895b7-7229-49ca-a1fc-99d2b691278b.md) · *lex*
+- [The start-ups seeking to challenge China’s stranglehold on rare minerals](dd540dc0-1ac2-43d4-90a6-59fcbbd2d946.md) · *markets*
+- [Waste Wars: the dark side of the global ‘recycling’ economy](6545b937-3600-4674-a7e3-6bc60aff2c4d.md) · *ft*
+- [What the UK’s largest freezer tells us about future of food](88ae1410-2acc-48f2-8584-b247061ed9d4.md) · *ft*
+- [EU plans radical budget overhaul handing more power to capitals](17567fa9-aa33-4cca-bc7a-1b0a66555fc6.md) · *ft*
+- [Michelin looks at accelerating US investments to counter tariff threat](0060b5b4-f7e7-41a4-991b-d10a3c215c89.md) · *ft*
+- [FCA to delete most emails after 12 months](2dc3250e-1006-4608-bac3-6696b618fc2e.md) · *markets* (technology)
+- [Love is... Valentine’s Day gifts without the cliché](3ad1f6fc-e16d-4eca-8d27-03ff26b037b3.md) · *ft*
+- [Ceramicist Francesca Anfossi’s Japanese Iroko escape in Camden](870a5f7b-e100-4eaf-accf-446c82f07c6b.md) · *ft*
+- [Musk vs Altman: conflict secured](ddc9f95d-5393-422e-8f83-ae0b4257c4bc.md) · *technology*
+- [Transcript: Making money from AI — Searching for a ‘killer app’](258bfa07-f43c-459c-82f1-ea61235d73bb.md) · *ft*
+- [Transcript: Hizbollah’s murky path forward](9a486731-23dc-4a82-ba84-93464074647c.md) · *ft*
+- [FTAV’s further reading](eb4ba5f4-0488-43c0-8eae-68a91f763593.md) · *alphaville* (technology)
+- [Why US tariffs only compound the EU steel industry’s existential woes](73c355f2-de22-4d20-aedc-4c3c4d56d6f8.md) · *ft*
 - [Fast food and the K-shaped economy](7a181f47-9761-40ca-9411-77e696d633ae.md) · *unhedged*
+- [Kering sales plunge as Gucci turnaround stalls](68f8b081-cec1-4c61-b451-cd69d8b6db25.md) · *ft*
+- [Entain chief steps down after 5 months in role](c8896757-e7eb-424d-a544-0484f9101238.md) · *ft*
+- [EU to retaliate against US steel and aluminium tariffs](262cfde9-bf03-4b93-b51a-940c1414b04b.md) · *markets*
+- [Kemi Badenoch and Keir Starmer’s battle of weaknesses](e2f6d2ea-d27a-4d4e-b0c7-be19d28195f2.md) · *ft*
+- [Deloitte asks consultants to US government to remove gender pronouns from emails](1230c47d-6b93-4b8d-8f2a-175b7e01c31e.md) · *ft*
+- [‘Clash of Clans’ creator attacks rivals for focus on deals over new games](f00f2c36-d38e-4a48-b16a-e5c278562678.md) · *technology*
+- [Elon Musk gatecrashes OpenAI restructuring](0491811a-4884-48f0-bd1e-255aaf5e9332.md) · *lex* (technology)
+- [Central African Republic’s Trump-style memecoin crashes after launch](d36700a4-023a-493e-85cf-2840d8b3ff78.md) · *markets*
+- [Novartis agrees $3bn deal to buy heart drug biotech from Blackstone](6d2458c4-9c0b-4548-a387-c229dba73e26.md) · *ft*
+- [Has meme-stock kid Robinhood finally come of age?](72c164f8-2c25-4499-9bc2-81053278084e.md) · *markets*
+- [Can this golf simulator turn a novice into Tiger Woods?](93603807-ef70-45eb-8ec9-d1c15412fec6.md) · *technology*
+- [Trump is forcing Europe to a reckoning on Ukraine](e159d707-98c2-4bfa-ab85-52b695d77737.md) · *ft*
 - [US banks ❤️ private capital](dfd07a3f-c178-4021-b24d-3805cf6c4ee4.md) · *alphaville*
+- [Carlyle’s fee-earning assets drop amid turnaround effort](f54fd8e6-44a3-48e0-af43-f0f4e30ee811.md) · *markets*
+- [Chair of UK’s financial ombudsman to step down](5cfba457-6d09-446d-9129-f64841009bad.md) · *markets*
+- [Former Shell, Anglo bosses back conflict resolution group](456ecbd0-dd6a-4f60-9ff6-4dcca2dbd15d.md) · *markets*
+- [Jordan’s king to meet Donald Trump in push against Gaza takeover plan](670d77ae-5a67-4f8c-a204-f755a6ce7840.md) · *ft*
+- [Chess: Freestyle and Fide battle offboard as Carlsen reaches semi-finals](2a77d33a-3e23-4dd4-bc50-a01bc88daa6e.md) · *ft*
+- [What if Donald Trump calls the courts’ bluff?](8e52b5ae-56b4-4571-ba09-103d5799ce9a.md) · *ft*
+- [How low can European rates go?](777dfde3-5cde-4142-9f3e-1d5dad9f47e1.md) · *ft*
+- [US and UK refuse to sign summit declaration on AI](a6b5426d-645f-433b-8090-a2a26a3deec6.md) · *technology*
+- [‘Trump trades’ start to misfire as dollar weakens](d79cffed-d68f-4f4a-9a8c-31dcd60d5a5b.md) · *markets*
 - [JPMorgan and bank capital requirements: the long-short story](c2b252dc-d691-4df8-8e12-e2b2b54df2f7.md) · *alphaville*
+- [Tui shares drop 10% as bookings slow](0a81b569-c635-4eea-ad6a-0aea4bae1573.md) · *ft*
+- [Donald Trump widens his attack on global trade with steel and aluminium tariffs](467e6c73-e673-442b-8296-5592a1afdfaf.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](01541188-fda0-48fb-8561-354a09a234be.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](044dd3f4-ff59-4214-bc31-debd6217eef0.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](15cecf10-f73c-4522-9822-1cfa27ae8983.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](243f5737-02b0-4c3b-b354-116ccabb7950.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](490864be-03cd-4bd6-b2d4-e090c224f9ce.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](4e6bb97d-1ec0-405f-bb06-c516071aa66f.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](5155b725-23e6-46f3-9dfc-3d62694acc39.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](54d3d11f-6c7e-4d85-b22e-8255e9353953.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](5d137949-32a9-4f60-91e0-e3115583dc82.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](62d9179a-7cd8-4b87-b587-c22fa0b2288b.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](63b88b3a-874b-45fe-afc1-08dc1c90e1c9.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](80b96585-cfdd-49ac-a8af-83a546d29272.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](81b059de-bd79-4e7b-a483-4ab0ab095037.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](8fce564d-7d22-4643-989b-6fdaac40b91c.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](9b0d854e-a744-4cf5-8f04-af2dbcd0614f.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](afb77321-6acf-4492-b0a6-fac81e770b7f.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](b06a3d06-5640-4963-97ba-43d1a026b37d.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](b47ea607-419e-4ef4-9655-551c7b58b3c3.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](b6572f2b-33fc-40d0-b37e-80b8c2483e3b.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](d444b3d2-fcb9-42a0-8fa8-a8b043797eac.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](d97941e6-541f-41ae-9697-996f00d7fa0e.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](eb04a451-f498-4915-a716-89ca2c881055.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](f40e4ac9-44ee-4f49-8f6c-1c9bb884dbf5.md) · *ft*
+- [Italy carries out biggest crackdown against Sicilian mafia in decades](a449280b-dfb2-4083-866d-7107768aa9b2.md) · *ft*
+- [China’s carmakers shift up a gear](609288b6-6ec2-4087-a341-d026d4dce3e9.md) · *lex*
+- [Greenpeace sues US energy group in test of new EU freedom of speech rules](b0c1fcfa-558f-45ff-aa59-ba2df42a1f7d.md) · *markets*
+- [The White Lotus season 3 is as lavish and savage as ever — review](39d6a352-ca33-424b-9a14-7de565b96e20.md) · *ft*
 - [World’s largest EV battery maker CATL files for Hong Kong listing](ed88ae58-274c-4d06-a93d-15c93ee550a3.md) · *equities*
+- [UK diverges from EU on US tariffs and artificial intelligence safety](5cb480f1-caeb-4fcf-b598-bc9e6518ebb5.md) · *technology*
+- [New Zealand Rugby sues Ineos over sponsorship spat](c10acc3d-193a-4175-ac63-26fb8892d716.md) · *ft*
+- [Do not strip judges out of assisted dying decisions, warns Lady Hale](e3549a9f-1022-4dbc-9304-a492340fb370.md) · *ft*
 - [UK interest rates are too restrictive](a69b017b-b908-4096-a175-bf9352779409.md) · *ft-view*
+- [The case for persisting with foreign aid](3e470e39-ba59-443f-a717-78debb5edca2.md) · *martin-wolf*
+- [Israel threatens to resume war against Hamas if it fails to release hostages by Saturday](5bcdf067-4981-4aed-bbea-e23d453cd351.md) · *ft*
+- [Hacks series 3 TV review — combustible comedy double act reaches new heights](5b4593b3-da90-4c64-a857-2890c01de675.md) · *ft*
+- [Johnson & Johnson puts stroke care business up for sale](b2a52b96-121e-469e-b4a3-5b6c3ab2994b.md) · *technology*
+- [Walt Disney cuts diversity category from executive pay scheme](158edbd0-cada-4af2-b1ed-94fb7bb32ebe.md) · *ft*
+- [Why is gold buggin’?](d97e56d2-6aba-4cb5-bc50-1ccffd08347c.md) · *markets*
+- [Rachel Reeves faces cutting spending or raising taxes as UK growth disappoints](78d6efae-ced3-4945-86e7-b284c5c32529.md) · *ft*
+- [Transcript: Why is gold buggin’?](6daca6ee-1033-4da5-8dc7-f936a16682c3.md) · *gillian-tett*

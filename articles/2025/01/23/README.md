@@ -1,44 +1,113 @@
 # 2025-01-23
 
-40 articles · [January 2025](../README.md)
+109 articles · [January 2025](../README.md)
 
 - [Letter: Here’s a different reading of Draghi’s merger views](9fd1912e-fb43-42ff-9b7a-f641abcb2243.md) · *ft*
 - [FT Crossword: Number 17,956](1e0901f4-98de-4b03-906b-97ef2d48f46c.md) · *ft*
+- [Hydrogen still holds promise as a fuel](21bb34b5-d6cc-4c83-81d5-8bfaee2bd18c.md) · *ft*
+- [Letter: Don’t forget Ireland has had two female presidents](ba4d4093-d2a7-408d-942b-d8bdf2b3541c.md) · *ft*
+- [Letter: Control of AI data must remain in British hands](e593721e-ba35-4856-a5e3-2ba8c5d225f7.md) · *ft*
 - [Beijing tells insurers to buy more Chinese stocks](ef2019dd-317b-4d59-863a-50cb21e2373d.md) · *equities*
 - [SK Hynix profits beat Samsung’s for first time on AI boom](53dc2cbd-7392-4ac1-b59d-ab29608a752b.md) · *technology*
 - [Finland's president on Europe in a Trumpian world](95277253-49fd-44b1-b76e-b6ec36eddc6c.md) · *ft*
+- [Trump halts $300bn in clean energy loans](cde32fff-a448-4996-a030-37d41c34cbfc.md) · *ft*
+- [Musician Leon Bridges: ‘There’s a specific Texas pride in Fort Worth’](63076689-7ddc-4eaa-84e4-b37eb6689457.md) · *ft*
 - [EU plans subsidy for electric vehicle sales to counter China](b950086b-8671-47c2-9f8b-e546debd346b.md) · *ft*
 - [LNG tankers change course to Europe as gas storage levels drop](36707962-a09f-426a-bd56-a18363b35a4b.md) · *markets*
+- [Davos hits ‘peak pessimism’ on Europe as US exuberance rises](7071e5cb-b9ad-490e-8702-44e9434aab1f.md) · *ft*
+- [WPP goes for US expansion having ‘looked at’ New York listing](e7e20d9b-caf2-453e-8a9c-89f245ce57ca.md) · *ft*
+- [Federal Reserve to keep rates on hold for ‘foreseeable future’, Pimco says](740b34da-a02c-4b63-9b3a-1b4069bf6ab2.md) · *markets*
+- [‘You can’t be lethargic against this guy’: Rahm Emanuel on Donald Trump’s return](c816f07e-55cf-4e95-91af-ac2fde908c9b.md) · *ft*
+- [Joan Plowright — a revolutionary force in British theatre](ef5b5adc-9be5-4b41-90d9-09bdb0f3665a.md) · *ft*
+- [Louvre unveils first fashion exhibition — sans brand sponsors](d2c55e8a-0995-4393-8597-485f4e3a8667.md) · *ft*
+- [BP is a victim of wishful thinking on fossil fuels](788dad65-b79d-4c1e-8181-435374339ae3.md) · *markets*
+- [Investors lose their appetite for the obesity trade](963e548e-2bfe-43ef-b891-0ed6213630ae.md) · *ft*
+- [Waste Land — Robert D Kaplan’s bleak diagnosis of a world in crisis](fc1362cb-884a-46a0-b712-0a49292a1405.md) · *ft*
+- [Business books: what to read this month](7dd97ef6-0b72-4bf8-b0c2-1a2cb0da4c39.md) · *ft*
 - [Climate risk is US housing market’s neighbour from hell](08cb8f8b-47b8-44ef-bbad-7ee268a98223.md) · *lex*
 - [Rachel Reeves’ offensive against regulators sparks alarm from consumer groups](98539783-f974-4869-8aa0-73e119e46158.md) · *markets*
 - [European banks to reward investors with bumper €123bn in payouts](cfe4c113-03b5-4cd5-b61f-1c5d7e98e281.md) · *equities*
+- [Donald Trump’s Mexico tariffs would shift plants to Asia, warns car parts maker](e10058e3-ffbb-4a24-9201-63e1c239ac7a.md) · *ft*
+- [Eagles, flags and a thumbs-up: what Trump’s White House website tells us](e9220dae-f39d-4da9-a194-6856569d7373.md) · *ft*
+- [How to stop Donald Trump exporting trade wars](f05d8f52-7131-4cc8-bd8e-9b875b04a14f.md) · *ft*
+- [Perella Weinberg’s blood feud goes to court](41d3cfe5-bc5d-41d9-ae2d-6fe2d992fe5a.md) · *ft*
+- [An e-bike adventure through Armenia](b1ba77bd-829a-44f5-a210-bd44214a8f34.md) · *ft*
+- [Transcript: Finland's president on Europe in a Trumpian world](ae4987e4-3a58-4269-90f0-e98115a7bd0c.md) · *ft*
+- [Letter: Competition is for consumers, not well-connected businesses](a1b97334-a6d0-4941-964a-ccb03b46d7c0.md) · *ft*
+- [Transcript: Trump halts $300bn in clean energy loans](9ee4d323-d4d2-44f7-a6f7-36e082a802fc.md) · *ft*
+- [Daniel Ek’s Neko raises $260mn in push to be Apple of healthcare](c870d156-4f0c-4aa3-813e-87811718e04a.md) · *technology*
 - [Simplification, not deregulation, is the EU’s answer to the Trump revolution](144d4f10-1c52-4f11-b5d9-f8ea9da7962a.md) · *ft*
 - [Will Angola’s mystery debt holdout please stand up?](2fa0964d-4b46-4a15-947a-2eb968ff4c1f.md) · *alphaville*
 - [The Magnificent Seven in Trumpland](b0044ca5-a400-4a37-8d74-73e138c486b6.md) · *unhedged*
 - [EQT exits jump to €11bn in sign of private equity recovery](373b0f37-57bf-4a7f-b737-5876688480cd.md) · *markets*
+- [Primark cuts sales outlook after struggles in UK market](8abb32da-f0c0-43eb-9a95-7428d809a08e.md) · *ft*
 - [FTAV’s further reading](42e8ffa7-a57f-4882-b62b-57effd84c001.md) · *alphaville*
 - [Los Angeles firefighters battle new blaze north-west of city](565e1927-ae76-4e04-bd51-fa2ab6cfd8a4.md) · *ft*
+- [Trump 2.0 and tremors in Taiwan](bbfbe492-bccd-4c17-ba92-1136240705d1.md) · *technology*
+- [Puma shares plunge after sportswear group misses profit target](9c627069-8748-4620-8cab-b84216283711.md) · *ft*
 - [Record number of US companies weigh China exit as Trump tensions rise](a9d620da-652e-483a-8023-d1b75c6ea71e.md) · *ft*
 - [Japan’s biggest banks hit valuation landmark as BoJ weighs rate rise](03434d53-f6b6-4db6-9c96-8cbbbd009d29.md) · *ft*
+- [Pressures at home and away add strain on UK finances](f40ee93f-d63f-4f8c-9c6d-d09f8b91f3f4.md) · *ft*
+- [Saudi Arabia aims to invest $600bn in US, crown prince tells Donald Trump](cf49bdec-7e54-46ab-a707-f788d5dfd7c7.md) · *ft*
 - [Property tycoon René Benko arrested in Austria](361b3461-a621-4b99-9d4c-940d340d85ba.md) · *ft*
+- [Donald Trump to tap health industry executive for top White House budget job](a0993441-da1b-41b2-819f-4d1c383b5034.md) · *ft*
 - [Apple and Google investigated by UK regulator over mobile platforms](1b8f94a2-0468-408f-9b91-75472b5ce557.md) · *technology*
+- [Ministers weigh signing up UK to Europe customs scheme](ae70737d-3e41-4ead-9679-d96b8f089612.md) · *ft*
+- [How we can use AI to create a better society](33ed8ad0-f8ad-42ed-983a-54d5b9eb2d27.md) · *technology*
 - [The incredible, meal-ruining potential of a rough ceramic plate](d4014c8e-b595-49b7-be55-2700e1cb16dc.md) · *ft*
 - [What is genocide?](94660a5c-031a-4397-b5ee-fc335493ad39.md) · *ft*
+- [Make mine a Stinger… why cognac cocktails are trending](a8fb1c8f-eeb2-4c4a-8c16-6fe4b6963b97.md) · *ft*
+- [The black swans of Trumponomics](d1653d21-49b0-466e-b905-8ed09c83fc98.md) · *ft*
+- [Sainsbury’s to cut 3,000 jobs as rising costs hit business](b3217267-f314-42c3-894e-86ae49d0003b.md) · *ft*
 - [China may finally put a lid on coal](43db94f8-c09b-4163-9c7d-e8855cdb46a8.md) · *lex*
+- [HSBC shuts payments app Zing a year after launch](b184d9f9-eacb-4f70-b85d-b87ea4bcc694.md) · *markets*
+- [Sam Altman-backed Retro Biosciences to raise $1bn for project to extend human life](25a473ea-9f87-474a-8729-bc5287df853a.md) · *technology*
+- [‘Gas is back in vogue’ as Trump embraces fossil fuels](6f566697-a07d-441b-b993-4b27018ce956.md) · *markets*
+- [The Land Gardeners break new ground with a radical Somerset House show](848cc3a9-8455-4eb3-8d60-1d4d96f76cab.md) · *ft*
 - [The Secret Painter — Eric Tucker, the unknown artist compared to Lowry](6ddd8c8d-1252-4349-9d22-6c8e33daeede.md) · *ft*
 - [Murdoch’s money protects him even from princes](c7c82231-d26d-44ae-90d6-1e5109099d2b.md) · *ft*
+- [Fuji Media in crisis as advertisers flee over TV star scandal](07f620d6-60f8-4e05-98d6-8b81c36d7f54.md) · *technology*
+- [Fed will remain cautious, with two cuts still pencilled in for 2025](521492cc-366a-486e-8bff-8d8611b8fc3f.md) · *ft*
+- [Rachel Reeves to soften UK non-dom tax reforms](d0799d9b-a6fe-4c24-a0a1-f9c9df428269.md) · *ft*
+- [American Airlines shares erase 2025 gains on weaker guidance than rivals](05fb4f12-a2f8-431f-b7e4-8f4ff4ecf7be.md) · *ft*
+- [The Brutalist film review — Oscar frontrunner is a flawed paean to perfectionism](ba3a6e13-9139-4afe-8e15-1b9abbc6ed64.md) · *ft*
+- [Hungary will welcome Benjamin Netanyahu despite ICC warrant, minister says](2bff4493-e8b1-46fc-afd7-8af360ae6a16.md) · *ft*
+- [Will Trump’s fight against the ‘deep state’ upend government?](b19db761-b85f-43c9-8486-ef7eccac5b79.md) · *martin-wolf*
 - [Is Wall Street going MAGA? Not when its ideology is ROI](5af14b8f-6971-406d-bed8-7259ac2b33fd.md) · *alphaville*
 - [Crypto executive freed after kidnap in France](09ff42ca-925d-49f3-8abc-24581b0b85f9.md) · *markets*
 - [UK launches review into loan charge policy](274afe7a-c5aa-409b-89e3-4b2c81f5317b.md) · *ft*
+- [Saudi Arabia aims to rebuild Lebanon ties with foreign minister’s visit](cf7eb661-667b-46fe-9fb5-652cc843a5dd.md) · *ft*
+- [Europe at a crossroads: can the EU meet its challenges?](4f7ad9dc-bef4-4799-9995-189aa0ecaf4a.md) · *ft*
 - [GE Aerospace forecasts double-digit profit growth for 2025](5794ff37-ea38-48d7-ad65-2545c7437c47.md) · *ft*
+- [Irish PM finally appointed after day of parliamentary chaos](a2755159-8662-4dec-bb08-5db2d96d81de.md) · *ft*
 - [Donald Trump to put Steve Witkoff in charge of Iran file, officials say](62e44630-6dd3-41b7-8b7c-1807a8593dde.md) · *ft*
 - [UK competition regulator to cut staff after ‘budgeting error’](2d6b74e6-f5dd-4aaa-af19-91225272c423.md) · *ft*
+- [US export controls have forced Chinese tech companies to be more innovative](c99d86f0-2d17-49d0-8dc6-9662ed34c831.md) · *technology*
+- [Oscar nominations 2025: cartel musical Emilia Pérez on song with 13](40a03407-9bff-440c-ba47-5b16880e6816.md) · *ft*
+- [Trump’s Panama Canal threat revives memories of 1989 US invasion](949b8d11-d2e9-464a-a5e8-be17677b6fd9.md) · *ft*
+- [Donald Trump calls on Opec to push down global oil prices](af9a3a17-cf32-4d4c-b2e1-97ea7c5e2bb1.md) · *markets*
+- [CNN to lay off hundreds as TV group faces ‘profound’ shift in news habits](e1368295-b24e-4295-8ff8-7015714286fe.md) · *technology*
+- [The UK begins to shift the narrative on growth](5c67d8ef-7723-4d29-be57-88aed2c5a996.md) · *ft*
 - [Regional US bank stocks are still in the doghouse](1f0b2ba2-8e56-485b-8b3c-f8f1babc34f4.md) · *lex*
+- [FirstFT quiz: the week in news](2f8abca8-cbaa-4a4c-870e-6b8ee292bea5.md) · *ft*
+- [Trump and the troublesome priest](6860dbe6-d56a-4d64-9c8a-53c03d414525.md) · *ft*
 - [Southport killer sentenced to at least 52 years in prison](667cd691-79ee-45aa-8002-1ab88cc428ec.md) · *ft*
+- [Presence film review — Steven Soderbergh goes supernatural with teen chiller](4466c3f1-40cd-452d-a303-49e57e2aa502.md) · *ft*
+- [Can San Francisco’s new mayor turn around the city for business?](967d10a2-2fca-4b60-9794-2bf41a374f07.md) · *ft*
 - [There’s still time to sign up for our Washington DC pub quiz!](b539939a-44e1-4b79-bb9d-0aabb825638e.md) · *alphaville*
+- [Purdue and Sackler family agree to $7.4bn opioid settlement with US states](aefb2258-7871-439e-b23f-03d2753be7b2.md) · *ft*
 - [How you can help the humanitarian effort in Gaza](69ae9988-928c-46fa-8808-623d4cbafa07.md) · *ft*
+- [Israel and Lebanon in talks to extend Hizbollah ceasefire](2059612d-3eac-4d1f-bfb2-64b9ab750acd.md) · *ft*
+- [Barclays plans overhaul of CEO CS Venkatakrishnan’s pay](ca73d1c7-cef7-44aa-8670-29f12ef2e755.md) · *ft*
+- [UK approaches potential administrators for Thames Water](23bd3059-c569-4d05-9f1e-32cebbd03fa6.md) · *ft*
 - [When peak Chinese oil demand meets ‘drill, baby, drill’](4581f40a-aeb5-4be0-a218-b853082fbbff.md) · *ft-view*
 - [Judge halts Donald Trump’s effort to end US citizenship at birth](98681156-9d52-4221-9342-f0c37329e790.md) · *ft*
+- [‘Right thinking but a difficult position’: global investors’ verdict on Rachel Reeves at Davos](23d2d067-d00d-42d9-b5ef-f46586d87bf2.md) · *markets*
+- [Ed Miliband says he will not resign over Heathrow’s third runway](fb8cea6e-60ee-4683-9320-e81016d59be8.md) · *ft*
+- [FirstFT: US oil output growth to slow despite Trump’s ‘drill, baby, drill’ plan](05cf69f5-0105-482d-aa93-19fab086559a.md) · *ft*
 - [Boeing books charges and warns on revenue and profit](85261228-d603-4fa4-a5c1-b9f9a0324b95.md) · *ft*
+- [Transcript: Decoding Trumponomics](df65b3ad-c590-49d4-a0e9-ccb08791de31.md) · *ft*
+- [Flight Risk film review — ambassador Mel Gibson pilots rickety action thriller](88c8f8d0-e5f1-431a-a607-d1ece47579c0.md) · *ft*
 - [Correction: Opinion column](429722f9-cb96-47e1-a061-71797b8531b3.md) · *ft*
 - [JPMorgan lifts chief executive Jamie Dimon’s pay by 8% to $39mn](1ca58a13-35fc-4a59-bf67-3fe1107f9ae2.md) · *ft*
+- [Donald Trump piles pressure on Federal Reserve chair Jay Powell to cut interest rates](8b80a0fd-d0a7-4cae-9f7a-f006928f790a.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-11-15
 
-139 articles · [November 2024](../README.md)
+143 articles · [November 2024](../README.md)
 
 - [Letter: Stranded gentry](ef63b614-09b9-4692-a4bc-68ff76ba0051.md) · *ft*
 - [Letter: Counterfactual — what if Fed had curbed inflation?](787a5b19-391c-40aa-ac28-3e0e0e8ec7ef.md) · *ft*
@@ -10,6 +10,7 @@
 - [England’s universities regulator warns of worsening financial outlook](0be3074d-71b7-4821-82ea-ff1aa71f02a0.md) · *ft*
 - [Letter: Budget is opportunity to put NHS back on track](d80adab9-6c1d-4622-92a3-9a4e8279e868.md) · *ft*
 - [Letter: Cash for the vulnerable in affected regions is one idea](0580e7c3-8469-42f9-b48a-4f76980ab315.md) · *ft*
+- [Letter: Beware pitfalls on the road towards automated driving](090bff29-b6b2-4c5f-8ce0-6d12a0359ba5.md) · *ft*
 - [Letter: Last word to chemist who warned of threat to ozone](b880bc7f-252f-4d05-8d4c-20354cce8286.md) · *ft*
 - [Zhuhai reels after China’s biggest mass killing in a decade](74547922-2c26-4996-8a99-e1836e396d93.md) · *ft*
 - [Transcript: Live from Kilkenomics — anger and economics](56886fc6-84f6-43a1-a33a-9e0b260f0b63.md) · *ft*
@@ -98,12 +99,14 @@
 - [Valuations at Elon Musk’s SpaceX and xAI set to soar in new deals](342e304b-4c09-4951-8bba-bc9a27ddb726.md) · *technology*
 - [London’s snaring of France’s Canal+ to revive moribund listing market](0a89cdbf-e441-4223-8b80-6d13dcebb155.md) · *markets*
 - [EU judges grill Ursula von der Leyen’s lawyers over missing text messages](72f0cb12-3753-42a9-aba4-7b3fb596e1cd.md) · *ft*
+- [Israeli strike flattens Beirut building as Lebanon bombardment intensifies](6d489f29-83f2-4d64-b97f-9e25a2dbec24.md) · *ft*
 - [Israeli police question Benjamin Netanyahu aide over alleged October 7 call tampering](45ddfc02-6cfd-4392-9845-766e8a86e28a.md) · *ft*
 - [Rachel Reeves’ plans to reform Britain’s pensions industry](b515d06b-85d5-4d26-b02c-106d5dccb3eb.md) · *ft*
 - [Friedrich Merz, the man who would be Germany’s next chancellor](a799ed96-9b2c-49d9-93df-72e913fe9f01.md) · *ft*
 - [Rupert Murdoch’s UK news group settles with almost 40 claimants over alleged phone hacking](ca809ac7-7af5-4884-97d2-2f75cc69d382.md) · *ft*
 - [Man investigated after calling German vice-chancellor ‘idiot’](27626fa8-3379-4b69-891d-379401675942.md) · *technology*
 - [Trump’s climate fix: colonise Mars](278d5e13-cec2-4630-aedc-fa7307005908.md) · *martin-wolf*
+- [Laurie Anderson’s ARK: United States V review — an artistic voyage hits turbulence](37292bde-aaba-453c-8750-201685c72315.md) · *ft*
 - [Vaccine stocks hit by Robert Kennedy Jr nomination](401e8947-bd02-4ac8-9fb2-eab01977eb4c.md) · *equities*
 - [German leader Olaf Scholz speaks to Vladimir Putin for first time in 2 years](f0ee8249-efa3-4221-ab9d-47fd779ecb51.md) · *ft*
 - [Spanish official blames flood alert failure on Madrid, not his long lunch](5f5025bd-f887-44a7-b682-9f1d128160cd.md) · *ft*
@@ -129,6 +132,7 @@
 - [Donald Trump’s cabinet picks: key players in the president-elect’s administration](206b7a4a-5aa8-4f68-91c4-1dee12d17a97.md) · *ft*
 - [Sex party planner Killing Kittens raising money to take events global](04216921-36d7-48b1-9d3e-ec69f85cf886.md) · *ft*
 - [Oil boss Chris Wright named as Donald Trump’s energy secretary](9da874eb-c8b0-4759-b6bd-37d77394408c.md) · *markets*
+- [Letter: Deft or daft — a judge’s antitrust handbag ruling](680c697e-de62-414d-9fe9-9d11b6030ba8.md) · *ft*
 - [Letter: Audiobook pros and cons](4ddcac1b-0bed-433a-9f8a-73c9cb6d0962.md) · *ft*
 - [Letter: Chopsticks at dawn!](4d75b32d-2661-4201-969a-232cf382a055.md) · *ft*
 - [Letter: Important distinction that is not just semantics](9b1243ed-2288-44cc-b54b-5b22f07a038c.md) · *ft*

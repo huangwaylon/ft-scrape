@@ -1,6 +1,6 @@
 # 2024-11-11
 
-184 articles · [November 2024](../README.md)
+187 articles · [November 2024](../README.md)
 
 - [Letter: Tic-tac](34d32bf0-b2e0-4bdf-8eee-b9d13f6ed47b.md) · *ft*
 - [Letter: The policy contradictions at the heart of Xi’s China](6c997ace-f19d-4a12-9577-899e0ce4c836.md) · *ft*
@@ -90,6 +90,7 @@
 - [Gladiator II film review — more pulpy, loopy and fun than the original](16429442-4bed-43fb-9fb7-2374bdaac2a7.md) · *ft*
 - [Why Kamala Harris lost](f9da45f4-93e3-4c49-b47c-b874064e40b5.md) · *ft*
 - [Nick Cave and the Bad Seeds bring songs of love and loss to London’s O2 Arena — review](7480379d-2790-4f0c-aa87-df8281bb4bed.md) · *ft*
+- [Fathers more likely than mothers to work from home, UK data shows](3c34967e-803d-4af5-9726-8827a1fd01b2.md) · *ft*
 - [Chess: India’s Erigaisi challenges for number two as Singapore world title match nears](928a861c-46ae-49f2-8702-2f18c9f1f0bd.md) · *ft*
 - [AbbVie shares tumble after schizophrenia drug disappoints](d5179b74-014b-4d5a-b7dc-f3ddd075e720.md) · *ft*
 - [Donald Trump picks New York congresswoman Elise Stefanik as US ambassador to UN](70837d14-177f-43b5-b85c-6068c366f12d.md) · *ft*
@@ -118,6 +119,7 @@
 - [IAC explores Angi spin-off as Barry Diller media group slims down](16e75ee0-9216-4f75-a03e-141955be223b.md) · *technology*
 - [Herbert Smith Freehills to merge with US-based law firm Kramer Levin](6263304f-5fb7-4aff-a0ca-22ec41db28b2.md) · *ft*
 - [UK assisted dying bill offers ‘strictest safeguards’ say supporters](1c1e27a2-e026-445e-81fc-b0e31dff016c.md) · *ft*
+- [FirstFT: Meet Trump’s hawkish foreign policy team](bf6b64e7-a596-469e-a2c0-f6b96c19cc70.md) · *ft*
 - [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](02c9af0d-5dbc-44f9-a677-92249e20a9a5.md) · *ft*
 - [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](09a1e92b-0923-4597-b2a5-1a60cbdd2025.md) · *ft*
 - [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](0ac3a49b-a694-4464-9013-2e1257609937.md) · *ft*
@@ -146,6 +148,7 @@
 - [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](7ccd4716-c484-4169-902e-45d29c5589a6.md) · *ft*
 - [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](7eac5970-700c-47ca-b93a-ff41b0f45bf6.md) · *ft*
 - [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](8066e8ea-4685-4374-9bba-ff895c0b6060.md) · *ft*
+- [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](87bc6304-4daa-4ce6-af52-8c0d2887a148.md) · *ft*
 - [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](87f711eb-17b3-478e-a533-2d1c753ca8a1.md) · *ft*
 - [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](88c30be2-3925-4847-842f-b8217a331ea0.md) · *ft*
 - [News updates from November 12: US dollar hits highest in 6 months; Trump names Witkoff as special envoy to Middle East](8e6d17bf-c54d-4b95-a697-64209f8bfbbb.md) · *ft*

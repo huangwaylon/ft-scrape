@@ -1,12 +1,74 @@
 # 2025-02-17
 
-8 articles · [February 2025](../README.md)
+70 articles · [February 2025](../README.md)
 
+- [Letter: That joke about Onassis and Mrs Khrushchev](bc854a9e-2627-4d85-ad89-05f99779094f.md) · *ft*
+- [Letter: You have all my sympathy, Zuck](1d0db955-2676-49fd-9c54-a97aa7492d28.md) · *ft*
+- [Letter: How English councils fill those proverbial potholes](1b1d96ad-0594-4b6e-9d77-d7f61517597f.md) · *ft*
+- [Quarter of UK employers plan to cut jobs before tax rises bite, survey finds](95b33f6b-9e5f-41fe-9dcc-bb43ecab6107.md) · *ft*
+- [Australian regulator warns private funds not to resist new oversight powers](45821f55-8013-43bc-a963-9b5204371da4.md) · *markets*
+- [School economics class: How boxed in is Rachel Reeves by UK’s fiscal outlook?](722e5b99-14e4-4263-a30a-3b3e3c5ef357.md) · *ft*
+- [School politics class: What if Donald Trump calls the courts’ bluff?](90f79aa5-4b23-415a-9241-9332f143fad6.md) · *ft*
+- [School philosophy class: The lawyer at the heart of the ferocious debate over assisted dying](f602043e-132b-49e2-8ab8-4b046f122289.md) · *ft*
+- [Letter: EU must not buy into this false fertiliser narrative](47e0711e-b04d-4c0f-ae61-a3bb7da0a370.md) · *ft*
+- [Letter: Trump ‘simply said what everyone has long known’](e7c9b5c2-3b43-4e3c-bc26-78d06d7fd02f.md) · *ft*
+- [School IB Geography class: Cities harness nature in the fight against flooding](aeb652a4-9e9a-44fa-9d67-5df33f655ba3.md) · *ft*
+- [Xi Jinping meets China’s business titans including Alibaba’s Jack Ma](ac8da614-6bd4-4328-a522-a1712986d73f.md) · *technology*
+- [Transcript: Say hello to the Magnificent 47](9cef893c-f306-40b2-afe1-6fa5110e1935.md) · *ft*
+- [Say hello to the Magnificent 47](2a05ef81-e6df-44ef-98b7-39f688f2e5ee.md) · *ft*
+- [Trade isn’t all about Trump](5b50af30-ff54-47bf-a2f9-c8f118361fcd.md) · *ft*
+- [Why Is Amy in the Bath? — podcast about Amy Adams goes improbably deep](6c687752-2db0-4e5d-ab70-a31e282f7762.md) · *ft*
+- [António Costa says Europe needs to negotiate ‘new security architecture’ with Russia](9fb2c865-8183-4b2c-86a0-bd55e86728da.md) · *ft*
+- [JPMorgan’s ‘huge mistake’: ill-fated purchase of Frank heads to court](39c3fef9-edd0-42b6-b136-d9dbea5828d5.md) · *ft*
+- [Hollywood on defensive as Donald Trump’s anti-DEI crusade targets creatives](0411d5ba-eeee-41be-a902-685264808d05.md) · *ft*
+- [Rockets, drones and flying taxis: brace for a ‘Wild West’ in the skies](a2e8e48d-9eaa-4f4a-9d16-e6853aaff0e8.md) · *technology*
+- [‘Own your audience’: new streamer’s pitch to filmmakers](36fedc83-1fda-4f09-94d6-16a274e9e7bc.md) · *technology*
 - [We must fund oppositions properly to save democracy](698778ba-fc0a-422b-82ee-b5be22a4eee1.md) · *martin-wolf*
+- [Maths qualifications need ‘urgent reform’, says exam board](85f7ece7-9431-414a-8415-91c66a2d8a03.md) · *ft*
+- [‘Out on a limb’: UK fiscal watchdog’s productivity forecasts under fire](78411bc5-7d90-41c0-91d5-c8f449f52c00.md) · *ft*
+- [From nuclear power revival to a cleaner China — notable new books on the environment](577b891d-8a58-4568-9888-1e38e28c90d1.md) · *ft*
+- [Gen Z has turned against taking middle management roles](4fc00d4f-06bf-4b3e-95a3-41db3e9001fd.md) · *ft*
+- [Before we build 1.5mn homes, we need to take a long hard look at what we already have](a01ca2e7-fe93-43b0-9c8f-f268804a1ee7.md) · *ft*
+- [Ethiopia bond investors accuse IMF over debt relief](40c35ffd-fa86-445f-9c4c-dc434b61de25.md) · *markets*
+- [Confessions of the Slutty Cheff](a972f0dd-9195-4455-8cce-d392f87bcbc3.md) · *ft*
+- [Treasury seeks clarity on cost of Thames Water renationalisation](669d941e-7de2-4086-b2aa-c441adcc906d.md) · *ft*
+- [US and European energy groups at risk from uranium supply crunch](d0faf091-50b4-4878-ae08-ea6dc07db993.md) · *markets*
+- [Obsessed with: offal — five London restaurants that get to the heart of it](c47ad7e2-562b-4d26-93e8-5ce5e2ba3600.md) · *ft*
+- [Finnish president warns Europe faces new Yalta or Helsinki moment](306303a0-6a1a-4ec2-859d-a94b130e74eb.md) · *martin-wolf*
+- [Inside Elliott’s latest campaign](cb232974-4d03-4db3-b482-ff3c9f437afb.md) · *markets*
 - [FTAV’s further reading](6264b005-0b53-462b-a0a5-192b63c0ee19.md) · *alphaville*
 - [European defence shares surge as investors bet on higher spending](df8096b2-755e-4e91-a81b-35f87bd5ab78.md) · *equities*
+- [Buyout firm EQT names Per Franzén chief executive](f31cf93e-3f01-461b-9195-a57c9fa4d214.md) · *markets*
+- [Keir Starmer’s most consequential moves yet](52a6a76f-89d0-4bce-bece-0be1bc32d3bf.md) · *ft*
 - [Meta’s brave new horizons](df26fc4c-5488-4994-b2b8-be4bfbda2724.md) · *alphaville*
+- [Majority of Americans believe foreign aid ‘wasted on corruption’, survey finds](c92c76d1-02cc-45fb-99a0-9935ae04046a.md) · *ft*
+- [US companies falling behind on loans at fastest pace in almost a decade](3a9f63e8-82e7-4a68-8146-c35fff1bce7d.md) · *markets*
+- [Which Chinese EV should you buy?](f63ae0c7-4cde-4139-bcfa-20bceb956558.md) · *technology*
+- [UniCredit threatens to walk away from Banco BPM deal](bfbbb381-1274-47dd-85be-0667446cef53.md) · *ft*
+- [US judges are the last line of resistance against Donald Trump](339418e7-405a-4028-a998-4faa622d6b23.md) · *ft*
+- [How Trump’s war on DEI is changing corporate culture](f4615bfd-b3dd-4d12-9e5c-55bbd8bc6bd9.md) · *ft*
+- [Vance’s real warning to Europe](11f121f9-391c-4597-93f7-f12894e1b79d.md) · *ft*
 - [Foxconn buckles up for the electric vehicle great race](5d271df4-08fd-4fde-8319-42e58a7b54b1.md) · *lex*
+- [Stephen Mangan and Nicola Walker open up their marriage in polyamory play Unicorn](fd791d5c-ff72-489a-8be5-91956845f6b3.md) · *ft*
+- [Trump’s risible ‘reciprocal’ tariffs](dff04f67-f959-4c7a-bfcd-58fbb54bfbee.md) · *ft*
+- [Financial literacy class. No degree, no problem: US employers look beyond college credentials](11fe9b05-57e2-4c91-97ed-bccdc3d9188b.md) · *ft*
+- [Financial literacy class: Business schools incubate a generation of ethical entrepreneurs](12149150-c7db-417a-a9e1-9b2b416c30fa.md) · *ft*
+- [Financial literacy class: How much money buys you happiness in retirement?](f15fbeff-4071-468a-9ea6-ea28fc135aa1.md) · *ft*
+- [Show me the evidence that City deregulation will help growth](57c14cfd-641f-4edf-9c57-9715a99e6dea.md) · *markets*
 - [The checkout button wars have come for PayPal](ac4bb911-b470-46db-bb17-3c3c8e49ad4f.md) · *lex*
+- [US High School Economics class: US economy created 143,000 jobs in January](50b935ab-bd96-454d-9ebc-e4cb3ebed319.md) · *ft*
+- [Will crypto trigger the next financial meltdown?](252dc1a9-1ea6-420d-ad19-db7a15c85564.md) · *ft*
+- [Saudi Arabia strikes $1bn deal with Leonard Blavatnik’s sports streaming business](8a2cb0fc-84a5-4d42-9f85-73226ef4bf2d.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](c08e0f0b-3fbd-4e05-aa3b-039072444ac3.md) · *alphaville*
+- [Israeli troops to keep control of 5 ‘strategic’ locations inside Lebanon](0d02a3b8-561b-4b83-b3fd-96cc61f66da4.md) · *ft*
+- [European countries clash over sending troops to Ukraine](0deac72a-b6bb-40be-baf6-6eee081cf18e.md) · *ft*
+- [Chase UK tops latest banking customer satisfaction survey](bd7d806c-5028-4a93-a04b-81c72af6bb95.md) · *markets*
+- [Pina Bausch’s ‘Vollmond’ has the recipe for a terrific show: just add water](bee60132-362f-47be-bfa6-5eda0fc36a97.md) · *ft*
 - [Trump’s reckless experiment with financial deregulation](f2a27405-d177-4140-ad2c-e91d61c393fd.md) · *ft-view*
+- [Delaware lawmakers propose new bill to stem corporate defections](82e970d5-ea60-4932-81b5-2b6d5c28b86b.md) · *ft*
+- [Keir Starmer vows to ‘spend more’ on UK defence but other areas face cuts](461193e6-38d5-49a2-a89c-bb979dd98d32.md) · *ft*
+- [Memecoin scandal rocks Argentina’s Javier Milei](27bcc19e-d422-4fac-ac08-5b76c1095e52.md) · *markets*
+- [All 80 on board safe after Delta plane flips over on landing at Toronto](855bdcb2-aca4-4e4e-8285-0bcb657b72c0.md) · *ft*
+- [FirstFT: US and Russia hold talks to end Ukraine war](37a0938f-8912-4067-9a7f-2c0aa835a164.md) · *ft*
+- [Top Federal Reserve official plays down inflation risks from Trump tariffs](95e1b7d1-a5fb-4751-b842-cb8a84aa2361.md) · *ft*
+- [Defence spending expected to reach upwards of 2.5% of GDP](8c45fbb9-3c43-4df0-9772-f98301d24071.md) · *ft*

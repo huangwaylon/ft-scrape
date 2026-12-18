@@ -1,23 +1,41 @@
 # 2025-01-18
 
-20 articles · [January 2025](../README.md)
+38 articles · [January 2025](../README.md)
 
+- [FT Crossword: Polymath number 1,318](5795e9e2-e4b2-4799-8e14-da7ca861410e.md) · *ft*
 - [The president-elect of the US is promoting a shitcoin?](5fb10ac4-b39e-48b7-a38b-6c71da2e555e.md) · *alphaville*
+- [Swamp Notes: Corporate America goes Maga](030eb20e-ce9b-4b1c-81d5-d2140a0a74da.md) · *ft*
 - [When poetry heralds a new presidential era](be56c7d0-74d6-4e8e-8653-1ec6ba211d2b.md) · *ft*
 - [Oliviero Toscani, photographer, 1942-2025](bf03ab6d-76b5-409f-bf7a-f6d3a2c765ac.md) · *ft*
+- [Liberalism’s quiet victories](b52670a8-0cfd-4e16-a416-b8ab94d39897.md) · *ft*
 - [Britain needs to rediscover its economic spirit of adventure](06363b83-3f17-48aa-b111-19851ed227b8.md) · *ft*
 - [Brady Corbet on his Oscar-tipped film The Brutalist: ‘I don’t really belong to anywhere’](5f68933d-50bc-4dbf-a929-706f7fb260f0.md) · *ft*
 - [John Banville on the enduring mystery of ‘Las Meninas’](7b6fc0fb-35c7-4af6-9b21-96f1848f4966.md) · *ft*
 - [Investment trusts under fire again — are they finally listening?](3a31a9c7-0f88-456a-80db-1ae94c6ef35a.md) · *markets*
+- [Young people are hanging out less — it may be harming their mental health](23053544-fede-4c0d-8cda-174e9bdce348.md) · *technology*
 - [Feeling blue? It’s OK not to be OK](e80e9d4b-34b6-4a2c-b918-a39f740af2d8.md) · *ft*
 - [£100 Hawaiian pizza is a good old-fashioned PR stunt](833a5b78-381a-49ed-8be2-7224c7d28d9b.md) · *ft*
+- [Art to order? How the V&A East Storehouse is building a new future for museums](da8c0aeb-a618-413b-8dad-d9f69ab6f7ee.md) · *ft*
+- [Insider’s notebook: what the world gets wrong about British cuisine](4987f65f-c404-43eb-84a6-33a195631789.md) · *ft*
 - [From Mexico to Mongolia: the up-and-coming wine regions of 2025](b6d04881-0f6d-4826-be19-f0de1275d162.md) · *ft*
+- [England’s last lacemakers are in a race against time](43c72f7e-472a-4e7a-b2e8-e26f1d901270.md) · *ft*
+- [Do we need more ‘masculine energy’ at work?](ebcbbf9e-8299-4a26-904d-b4c2fb6fea21.md) · *ft*
+- [Why Ed Sheeran went back to school](ae4451cd-0ee4-45cb-971a-3bd61f7cd9f2.md) · *ft*
+- [Bond wobble underscores allure of cash](88e6f9d6-8702-431d-ae52-77eda7e141fb.md) · *markets*
+- [How a stylish crowd celebrates Lunar New Year](82b5547b-63ac-4480-b68f-0f4705802b1d.md) · *ft*
+- [Canada, Trump and the new world order](b8b59846-730a-4a29-a2e3-d0dda791c06b.md) · *ft*
 - [Transcript: Swamp Notes — Corporate America goes Maga](13c6ab49-161b-431a-824c-759315b3082f.md) · *ft*
 - [The fugitive prince](51f88322-c9e2-4045-8ea8-862288fb1d6f.md) · *ft*
 - [Haaland nets win for Premier League](02aba972-804f-4511-9dce-c104636c4084.md) · *ft*
+- [Billionaires and their cash roll in to Washington for Donald Trump’s inauguration](c0ac0736-0c7a-4b6a-8747-851b262f0d16.md) · *ft*
+- [Erdoğan turns a page in Turkey](60b69174-5b36-43fe-8fe6-93ff42648c5b.md) · *ft*
 - [Q&A: FT experts answer readers’ questions on Donald Trump’s return](344c0297-073a-4766-9b76-150795694132.md) · *ft*
+- [UK considers higher cap on foreign state ownership of British media](51909404-e0ec-4266-bdc1-cf34281bd40b.md) · *ft*
 - [Lofty expectations pose tough earnings test for Wall Street](f50aa75f-1555-43bc-b1d1-378fdee620db.md) · *equities*
+- [My Arctic adventure aboard the ‘Northern Lights Express’](5e7b333f-53a1-46e8-aff8-6af82b136550.md) · *ft*
+- [US consumers ‘resilient and strong’ in face of high prices and interest rates](2bd73cfe-9723-44af-a8c3-52e726747139.md) · *ft*
 - [Mexico races to prepare dozens of shelters for Trump mass deportations](514f773d-e806-484d-a014-6aea0b73dd7f.md) · *ft*
+- [Commerzbank explores thousands of job cuts in answer to Andrea Orcel](55735b1a-4488-40c8-92e5-be6b977e982e.md) · *ft*
 - [Trump says he will ‘most likely’ give TikTok extension to avoid ban](acd9fa8c-5ff8-4418-9d21-fa4012012883.md) · *technology*
 - [Santander considers UK exit amid frustrations with high street banking](52f65106-6def-4855-b7a0-ae2b7f3200f6.md) · *ft*
 - [Ben-Gvir to quit Israeli coalition after it endorses Gaza ceasefire deal](234ecbe6-cda8-4ce2-bb12-dff9305552a4.md) · *ft*

@@ -1,26 +1,42 @@
 # 2025-01-11
 
-22 articles · [January 2025](../README.md)
+38 articles · [January 2025](../README.md)
 
+- [FT Crossword: Number 17,946](d2fb5cf5-4ae6-4a72-a28b-24f91f6b0284.md) · *ft*
+- [FT Crossword: Polymath number 1,317](e676a32c-aa9b-4ff6-8c32-f6582840329e.md) · *ft*
+- [Rachel Reeves seeks to revive City of London links with China](324849ff-31ce-4d3b-a6fd-39781f461d77.md) · *ft*
+- [Australia appoints first rabbit tsar to combat invasive species](fb0c4c61-6541-485e-8034-12e115100338.md) · *ft*
 - [Swamp Notes: Greenland, USA](0aae790e-b68e-4d16-bba3-4911504be9a6.md) · *ft*
 - [Even oversupply can’t burst the Burgundy bubble](92105944-affd-4989-bd3b-38781fbcbaac.md) · *ft*
 - [‘Nosferatu invented horror films, so I am in conversation with cinema history’ – Robert Eggers](641263f1-4eef-42f9-bb29-3458e6d4d5aa.md) · *ft*
 - [A joyous new outing for Peter Shire’s extraordinary ceramic teapots](3a87d6a3-a491-4830-8c3e-fc0b1fb04e01.md) · *ft*
+- [The benefits of an evening beauty routine](adc925da-e6e0-4f9f-88ce-97b7913d2ee4.md) · *ft*
 - [Don’t be fooled by Demi Moore’s Golden Globes success](160685ee-46a7-49e9-a773-6775784f429b.md) · *ft*
 - [How a touch of Ancient Greece can refresh your home](5c222450-04d7-4499-a53b-f9e5069ab65f.md) · *ft*
 - [Caryl Phillips: ‘Reading is an act of empathy’](1ce71c6d-f4b8-446c-a1f8-7d95888bc910.md) · *ft*
+- [Franz steps out of the shadow of his ‘Kafkaesque’ world](052d0dfa-f574-4c3c-ad49-fe2d01f30803.md) · *ft*
+- [The poem: ‘The Young Comedian Enrols at Clown School’ by Rebecca Watts](426fdb9d-9058-4b1c-9c48-0e732286a934.md) · *ft*
 - [The strange world of the Euro-Gulf](ac4aee11-538b-4508-b4e0-c1eb7c7e4e5b.md) · *ft*
+- [Wall Street regulation needs a rethink under Donald Trump](5d050c76-db89-48f4-a311-a71b3686f3f3.md) · *markets*
+- [James Turrell’s quest to build the most ambitious artwork of our time](a038a4f5-74ce-49ae-ab86-579ea259a536.md) · *ft*
 - [Fintech IPOs return with precious little credit in the bank](7a379bc8-b1a3-479d-ab64-462efbeb913d.md) · *lex*
 - [Starmer’s attempt to ‘do a Blair’ on the NHS](729a2ac7-4f66-4a98-b6e0-caac589eedc8.md) · *ft*
 - [Can erotic films move beyond pornography?](e0b11157-8ded-4fe3-b207-8942f2ea8a20.md) · *ft*
 - [The utterly plausible case that climate change makes London much colder](7711109e-0338-43ad-aada-853f058a24f1.md) · *ft*
+- [Herbert Kickl, Austria’s far-right leader eyeing the chancellorship](ec695f80-6cf5-4430-896e-7ace3b8e779d.md) · *ft*
 - [The coming battle between social media and the state](917c9535-1cdb-4f6a-9a15-1a0c83663bfd.md) · *technology*
 - [My year as a conscript in the Egyptian army](b92a4c37-a9a9-4f78-94ec-df56457e3fb5.md) · *ft*
 - [How to climb Everest in a week](0f0d1c49-61fa-4a8f-a2a2-9e4c3c3db5be.md) · *ft*
 - [Piers Morgan: ‘Everyone now gets the power of YouTube’](898baf7f-4ade-4c0e-8157-e3e19b5a3a2e.md) · *ft*
+- [The relationship recession is going global](43e2b4f6-5ab7-4c47-b9fd-d611c36dad74.md) · *ft*
+- [Transcript: Swamp Notes — Greenland, USA](c919fcd1-83c8-4444-8875-98f508fc5d5e.md) · *ft*
 - [The race to stop ‘predatory marriage’ in old age](51ee56a1-bbec-4fdd-90d9-693442aaa09c.md) · *ft*
 - [The last days of Walter Benjamin](fe8d0d96-ccbf-4410-8955-306987aea3b5.md) · *ft*
 - [David Lodge, novelist and academic, 1935-2025](4fcc5902-a085-45e0-bf21-72e0628ad914.md) · *ft*
+- [50 holidays to take in 2025](d13bbab2-4896-4631-8f82-2c552bf59f92.md) · *ft*
+- [Tiger and Rory reinvent golf](70832ab3-4d25-4d98-b563-6e5347f8f505.md) · *ft*
 - [Reeves insists she will act to meet ‘non-negotiable’ fiscal rules](ef1baafc-6374-476f-b9e9-caa7ec037534.md) · *ft*
 - [Uranium prices hit record as thirsty AI data centres add to market squeeze](8182ae01-c512-451d-b9a6-64023cac7467.md) · *markets*
 - [Co-leader of Germany’s far-right AfD calls for mass deportations](c6dcf0a5-82ca-4bf1-a233-e36f7a5b4741.md) · *ft*
+- [Fires threaten more neighbourhoods as LA death toll rises to 16](8286c956-fe5e-4c2f-bbfd-d5d3adaae784.md) · *ft*
+- [Prosecutor who led charges against Trump resigns from US justice department](2ca9dc56-58db-4c3c-b4c8-b418467f96ce.md) · *ft*

@@ -1,8 +1,9 @@
 # 2024-12-01
 
-90 articles · [December 2024](../README.md)
+102 articles · [December 2024](../README.md)
 
 - [Sunday Number 69: US Puzzle](f291c37a-7d1d-49ff-87dd-bc7a1f81c595.md) · *ft*
+- [Trump picks hardline ‘deep state’ critic Kash Patel as new FBI head](445035de-e872-4c9d-b0f8-0bb8038e4718.md) · *ft*
 - [The Economics Show: Would Trump’s tariffs really be that bad?](344da4bb-a550-499b-983a-cd94871f4ffe.md) · *ft*
 - [Why airlines’ best growth engines are not really about planes](4e7c3674-8d14-4762-b7b4-e6613c9917f6.md) · *lex*
 - [The grim ghost of crypto future](d56802aa-fa82-40f4-9cc6-36bbb8d2b35e.md) · *markets*
@@ -12,6 +13,7 @@
 - [The battle around ‘around’ and other awful woolly words](b589ad3d-4fb8-4011-83f4-fa1fedc44f98.md) · *ft*
 - [Elon Musk is attacking Britain. Former PMs are building ties](987f70fd-c718-4998-a097-f4a8f4a462b7.md) · *technology*
 - [Have a right-bulb moment this winter](0e724122-62f4-40e3-8d6b-896b5ae3c628.md) · *ft*
+- [How the Israel-Hizbollah war changed Beirut](b07407c8-3b7d-4ad6-9e20-aa0d5536aba7.md) · *ft*
 - [‘Nothing can be built’: Northern Ireland sewage crisis hits housing construction](652b8de8-cad3-4005-9e2b-b9f01dd8f2ab.md) · *ft*
 - [World’s largest caterer Compass chases further deals in Europe](2eecc247-8072-4bc7-835f-3f85f0c66bc8.md) · *ft*
 - [Russia restrictions boost case for restarting UK uranium conversion, says Cameco](b2256649-038e-42db-aff9-a923f6e789ba.md) · *ft*
@@ -27,6 +29,7 @@
 - [Could a small group of Republican senators block Donald Trump’s agenda?](07d02d36-d5fd-402b-aa39-493f47b387f8.md) · *ft*
 - [What Britain can learn from France about growth](802d5f3f-7d12-4e5f-aa93-958cd50fe8bc.md) · *ft*
 - [Will the US jobs market rebound?](aa748e9d-3fc9-481a-897b-6107a4d353aa.md) · *markets*
+- [Cabinet minister denies Keir Starmer’s ‘plan for change’ is a reset](b59b752a-f345-4e46-93e9-d1a9120b2d11.md) · *ft*
 - [France riled by Trump pick of Charles Kushner as Paris envoy](adb5f89b-9f0c-4431-9ee2-62823f681444.md) · *ft*
 - [EU’s outgoing energy chief warns against masking Russian gas imports](a761a71c-f9c2-4a45-a594-8624dfe964da.md) · *markets*
 - [Man arrested on suspicion of rape at London’s Groucho Club](dadd2d2c-f93d-4e68-ad51-766fa654167d.md) · *ft*
@@ -34,6 +37,7 @@
 - [Donald Trump selects in-laws for key foreign policy posts](34f399f9-b680-47fb-aacd-b4de3a213954.md) · *ft*
 - [TikTok layoff videos pose risks for posters and employers](ad52fba2-536d-4211-b08d-2f6b2a8cb7a3.md) · *technology*
 - [Cultural differences: where to study business in Europe](8f32b4ca-2c87-4e8f-bf6f-079f293a9fee.md) · *ft*
+- [US government lawyers seek corporate jobs as Trump threatens layoffs](96b47589-2867-494e-a225-f8cde00463ed.md) · *ft*
 - [How an internationally minded MBA led to a bold move](9f515761-e80d-4983-a2e3-8deabc7ae24e.md) · *ft*
 - [Insead tops FT European Business Schools Ranking for the first time](5b38851e-c23a-47c0-a9b9-90e4ff524e8e.md) · *ft*
 - [How a cousin’s disability inspired an inclusive housing organisation](f5676f27-6f98-4151-90d4-8325661100f9.md) · *ft*
@@ -41,6 +45,8 @@
 - [Ireland election puts big-spending parties on track to retain power](4015f127-5c7e-4f93-8378-cc49a01d5965.md) · *ft*
 - [Syria’s Assad trapped by rebel advance and refusal to compromise](b62e834d-e8fe-45a7-be18-3221b3d05515.md) · *ft*
 - [Stellantis shares slide after chief executive Carlos Tavares resigns](ffb12eca-ff44-48fd-b712-85c2db779396.md) · *ft*
+- [UN plastics treaty talks fail after oil producers block output limits](737b609d-d660-4f91-a016-740d9c476642.md) · *ft*
+- [Geography class: How the Bank of Mum and Dad reshaped the British economy](0ea1887b-829b-4d16-aa82-a6d87adfe5a0.md) · *ft*
 - [Economics class: Can nationalisation fix England’s rail network?](5ed833a4-59bf-4e7c-bb67-b53efbebe46c.md) · *ft*
 - [FirstFT: Joe Biden pardons son Hunter](62e584f9-3093-4081-83d7-adb3a79a6dc1.md) · *ft*
 - [Politics class: UK MPs back bill to legalise assisted dying](383c73f2-1959-4968-a8c9-57564f4914a6.md) · *ft*
@@ -50,10 +56,14 @@
 - [Financial literacy class. Selling financial freedom: a brash breed of influencers appeal to Gen Z investors](75fd30a2-acc4-487f-ba22-7f844eeeee23.md) · *ft*
 - [Financial literacy class: Even Wall Street bankers’ kids need lessons in financial literacy](c97e7355-77bf-4556-9962-bbb46870a1aa.md) · *ft*
 - [Financial literacy class: The best investment tip of all? Start when you’re young](5caa155c-8f1b-4cef-a393-ca024fd7585f.md) · *ft*
+- [Financial literacy class: Why are the British so reluctant to invest?](fb0a7d95-4ed1-4618-b263-483534c92f25.md) · *ft*
 - [Financial literacy class. Money dysmorphia: the high earners convinced they are poor](a9a5e7a4-2b40-4f23-b0fd-d8e2ca43570a.md) · *ft*
 - [Financial literacy class: A dating app with credit scores: what’s not to love?](13b6e892-2297-42c0-a5f9-cf04be011369.md) · *ft*
 - [Financial literacy class: America’s torrid affair with credit cards](50b1d332-05b2-4d12-8261-12d18239cfc4.md) · *ft*
+- [Financial literacy class: Nintendo and Sony head into ‘grim’ holiday season with old consoles and no big releases](3a3fcbfb-0bf7-4bfb-8765-e1cf815bbd2b.md) · *ft*
+- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](06738bc9-7be2-4959-b1b8-574acb3dd4c2.md) · *ft*
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](08493766-9f35-4cca-b7dc-ba10833acac9.md) · *ft*
+- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](09752445-e157-4397-b318-06a1823d4e1a.md) · *ft*
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](0cf98447-4d46-4ef4-837b-600f47c17de4.md) · *ft*
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](1bc5e615-7922-43d1-9dba-55cbdded41db.md) · *ft*
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](1e834f9f-b370-432c-bbb1-7f3f2df30965.md) · *ft*
@@ -79,12 +89,14 @@
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](8ed79bff-c238-47e4-9075-ffa6c4ca45f9.md) · *ft*
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](8f75275f-acb2-488a-8ab6-2c1af32e2c0d.md) · *ft*
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](922fc795-e617-4a63-af6e-083f64dbde01.md) · *ft*
+- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](94cc3099-6fb1-4bb3-9564-83c2eaf3fb88.md) · *ft*
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](96676847-a1ca-4799-bd58-df0a685e7920.md) · *ft*
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](9c4ab5ae-fe66-4537-99a3-447b43e8490d.md) · *ft*
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](bcb71b3f-31bc-486c-8140-9a541f1b3f1b.md) · *ft*
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](bd6ae1d5-d0c4-4ae5-87dd-802e76ed1f1f.md) · *ft*
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](be975cb8-2f33-4e7b-aee0-27972633071e.md) · *ft*
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](c19a9573-c925-4697-a532-aa388e00f69c.md) · *ft*
+- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](d124f346-e81a-40af-8b01-5236f579256c.md) · *ft*
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](d28ed5f1-005c-4ca1-ba3b-dac8a574bbd7.md) · *ft*
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](d990930d-3779-47d1-b4b2-7a23330f667c.md) · *ft*
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](e0d9a9c2-f75e-4da9-abbf-0104fc869e38.md) · *ft*

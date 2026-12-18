@@ -1,6 +1,6 @@
 # 2024-12-08
 
-111 articles · [December 2024](../README.md)
+136 articles · [December 2024](../README.md)
 
 - [Sunday Number 70: Numbers Puzzle](58dee0ba-9684-48a5-8d33-9eb0a13ac246.md) · *ft*
 - [Assad flees Syria as rebels seize Damascus](a953b073-6694-4f1e-aa82-441be747dff3.md) · *ft*
@@ -15,6 +15,7 @@
 - [UK regulators urged to make City firms report data on ‘class ceiling’](2e001145-3bbf-4ed9-97b5-b10a1869c22e.md) · *markets*
 - [German Greens leader cosies up to conservatives](5a6206e4-6032-4e3b-90f7-edacd3bc2961.md) · *ft*
 - [Democrats must not abandon their morals](dc8e7e08-1913-4f5a-be57-1c3c62f46d41.md) · *ft*
+- [The stars of Putin’s ‘elite’ management school: soldiers accused of war crimes](09f0a5bf-abfa-4603-94a6-3505890c1dfe.md) · *ft*
 - [Trade war fallout could trigger deep Eurozone rate cuts, Pimco warns](08c155fa-fd5d-480a-8ad5-82d1588ad932.md) · *markets*
 - [How to futureproof your castle](d0b83cf2-172a-434e-95c3-402e08f786b7.md) · *ft*
 - [St James’s Place ditches glitzy get-togethers in bid to improve image](73f25c4e-4ab1-409a-8e0f-2e6de339ef18.md) · *ft*
@@ -24,11 +25,13 @@
 - [South Korean president faces treason probe after failed martial law gambit](e8beebda-aced-430e-848c-f7806a50f9ff.md) · *ft*
 - [What is next for Syria after Assad’s fall?](3f7892da-bcbc-47fb-9ef3-f63abcbc1564.md) · *ft*
 - [Donald Trump’s first 100 days: what are his top five priorities?](0d8d887d-751f-45f9-8a92-b6f110385c2f.md) · *ft*
+- [As South Korean investment grows, so do ‘Koreatowns’](d03d7de9-9b79-4c87-91f7-faab9ba3a245.md) · *ft*
 - [Syrian crisis - as it happened](02f6eb32-daef-411d-9a93-7198c34e4ca8.md) · *ft*
 - [Syrian crisis - as it happened](034f1585-b6de-4f01-97ab-cb9e818fde91.md) · *ft*
 - [Syrian crisis - as it happened](04e1bc37-4fc8-4c14-80fe-2971b295b446.md) · *ft*
 - [Syrian crisis - as it happened](0770abb0-d942-46fa-8cd9-5e2cbb8bdbf7.md) · *ft*
 - [Syrian crisis - as it happened](0fd85fa3-a87d-476a-8366-33b49b88b1db.md) · *ft*
+- [Syrian crisis - as it happened](163e4162-7221-4aad-8c46-d127cf70d673.md) · *ft*
 - [Syrian crisis - as it happened](25edc857-e06c-4ba2-a9b2-233bf54ea24c.md) · *ft*
 - [Syrian crisis - as it happened](2b143550-3809-49a1-b909-c05b6aa70216.md) · *ft*
 - [Syrian crisis - as it happened](2d6a4d12-5935-40c1-97e5-2a5c98ff1c80.md) · *ft*
@@ -51,13 +54,16 @@
 - [Syrian crisis - as it happened](9eb515ab-75e3-448c-bf48-4e65f62f6a3e.md) · *ft*
 - [Syrian crisis - as it happened](9f2bebc2-ab10-498a-840e-660146e76c6c.md) · *ft*
 - [Syrian crisis - as it happened](a207f721-5afd-4de0-88a7-a08cee1ab364.md) · *ft*
+- [Syrian crisis - as it happened](a34a3c2f-9550-4d49-9b52-3eb87f64b16d.md) · *ft*
 - [Syrian crisis - as it happened](ada8b786-0fef-43f3-ba36-714782a0b167.md) · *ft*
 - [Syrian crisis - as it happened](b0ab3547-0197-4142-a267-1586899f701d.md) · *ft*
 - [Syrian crisis - as it happened](b59498c8-ca88-49fa-8c63-e3371ce4690d.md) · *ft*
+- [Syrian crisis - as it happened](b83ae86f-3a71-4dc5-baaa-4db34ad68d6a.md) · *ft*
 - [Syrian crisis - as it happened](bc51f137-21bb-4c17-9b9d-019d620fb8ca.md) · *ft*
 - [Syrian crisis - as it happened](bf899f49-64cb-4636-9700-8f9d4879e7ca.md) · *ft*
 - [Syrian crisis - as it happened](cfa40ebc-de26-4bef-965b-784a24734456.md) · *ft*
 - [Syrian crisis - as it happened](d2f5c8bb-65ad-4928-93a0-59596a8dd2d9.md) · *ft*
+- [Syrian crisis - as it happened](d587da9a-893e-4ef9-923d-1aca9ffee88d.md) · *ft*
 - [Syrian crisis - as it happened](dbfed69a-ff7f-48cd-b83c-cf027c9743af.md) · *ft*
 - [Syrian crisis - as it happened](df253b04-b368-4cc0-9789-46bc77215a93.md) · *ft*
 - [Syrian crisis - as it happened](ea9f4bcc-5c65-4c50-b0e9-09431bb2a5f3.md) · *ft*
@@ -65,6 +71,8 @@
 - [Syrian crisis - as it happened](f649217a-c142-4f03-9523-af5fd5658e50.md) · *ft*
 - [Syrian crisis - as it happened](f7705342-ad4e-47b4-95f5-12beca0709b4.md) · *ft*
 - [Syrian crisis - as it happened](f995bd03-4bbe-49da-915f-d6c880e52632.md) · *ft*
+- [Syrian crisis - as it happened](fe570b7e-a9ec-4955-ac0c-6d30be38a651.md) · *ft*
+- [Three blissful beachside escapes](7d824054-423f-4103-a800-ac06ef26e803.md) · *ft*
 - [How fast will the ECB lower interest rates?](113899ba-7184-4fff-9719-b7de0d735366.md) · *ft*
 - [Mastercard settlement puts UK class action lawsuits on trial](29e744bd-7fc9-4f38-9155-2e3a98c82720.md) · *ft*
 - [The 7 days that ended 50 years of Assad rule — in maps](8ad60eca-b745-407e-a7a8-cca8745fa159.md) · *ft*
@@ -73,23 +81,34 @@
 - [Opposition leader wins Ghana election as vice-president concedes](6aa9b22b-958b-4a27-9be4-b2131124b37f.md) · *ft*
 - [Romania arrests armed men headed for Bucharest after cancelled vote](7e97eaf2-deac-4f6b-a699-5ec03fef6186.md) · *ft*
 - [A welcome end to a brutal Middle East dynasty](0fa347da-2204-49f2-b1aa-ba7d94fcfc2d.md) · *ft-view*
+- [Now Syria can dream of a future again](f79231d9-eb5d-418b-8705-aa42b6d5b723.md) · *ft*
 - [Billionaires plan overhaul of US news groups as media confronts trust issue](349c135d-9ec8-475c-b617-6308ede5092f.md) · *technology*
+- [A short guide to Syria’s long war](22a4c5fb-bb1d-4716-b348-d8bb1f90a06c.md) · *ft*
+- [Mike Ashley urges Boohoo to avoid ‘fire sale’ of assets](7f0289b8-6c9d-4824-881b-fe2eba012b9f.md) · *ft*
 - [Trump says he will not remove Jay Powell from Fed before term ends](545e6b10-7860-401b-8573-fd27fd67078a.md) · *ft*
 - [Iran ‘lost faith’ in Assad before his ousting](0311cae9-f35b-4e7a-952b-e26aba870549.md) · *ft*
 - [How the Assad family built an empire of fear in Syria](35855345-05b5-4e4f-a978-2754cd8b31ab.md) · *ft*
 - [Reeves hobnobs in Brussels and bitcoin fans head to Abu Dhabi](85f52735-635e-47e1-89eb-1ff1c132000c.md) · *ft*
 - [Assad flees Syria for Moscow as rebels seize Damascus](76ac32e1-8cfa-4d3b-b88e-e98908b5b7a0.md) · *ft*
+- [Omnicom and Interpublic in merger talks to become largest advertising group](a0ea86f4-e7fa-4823-bcfa-878c89ef6bd8.md) · *technology*
 - [FirstFT: Rebels assert control after Assad regime collapse](829baac6-f89b-4042-b7a6-8888f815dd71.md) · *martin-wolf*
+- [How we can all tackle climate change](18120967-5639-41d8-8dd0-31e735648661.md) · *ft*
+- [US High School Economics class: I’ve had my fill of Black Friday bargains](e472da3b-d2e3-4f46-a9f2-f9810df2cc8a.md) · *ft*
 - [Economics class: Number of people caught in 60% ‘tax trap’ up 45% in two years](cb4dcf8d-2894-4be6-bd65-25420793912a.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](02db06ab-ee62-4d84-989b-a9ea42459d8e.md) · *ft*
+- [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](03823bd5-bfbd-4bf4-9910-50e75e535c80.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](11ebd3d9-476f-4363-bb28-e07644300725.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](1336d18d-01e4-4623-943d-f5a2a4e00fa7.md) · *ft*
+- [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](19e3edd8-1f6d-432d-8eb4-cb209f4c5533.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](1c15ad48-52de-479e-9c37-92d1d9ae6cf7.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](2523f74a-ee3a-4890-9b37-fbe129d5bdfc.md) · *ft*
+- [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](259e127a-bba8-451e-a36d-495a8b7f0e7a.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](3004f341-4b10-476e-b058-516e4299f9a0.md) · *ft*
+- [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](3261725c-0ad6-4845-a9dd-ebb472087920.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](38a38bab-0850-4719-afb0-8f7566e9bdf1.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](3ca41a3a-feda-4441-83ad-54f4ef71d12a.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](4a3e5ad9-58ae-4240-9b8e-a215aefb8986.md) · *ft*
+- [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](579d50d4-c53f-442c-9612-f0c7fefc92f6.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](5967f291-c9ac-438e-8561-e39659f25a78.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](5b988409-7d52-41fa-a2e7-bcc91da1eaff.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](7793bc28-7041-4984-af5c-e403c98c0f0b.md) · *ft*
@@ -99,16 +118,22 @@
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](83c1b0da-10c0-483a-b164-1f419f0ed23c.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](85561682-4ede-465b-a8ed-65d5c222dfd2.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](860480dd-9c90-496a-92c5-d232f7b4d023.md) · *ft*
+- [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](86511dab-22be-4fc8-9dca-7280ba679b59.md) · *ft*
+- [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](87fc6a37-5516-41fd-b8a3-36b0d235ed52.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](8b7fba05-4356-4d7e-876c-a0038143ad18.md) · *ft*
+- [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](8cd5bfaa-0704-4b01-ac73-af041303cf24.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](8cff1f26-986c-4955-91b1-f62ddb9665ec.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](8f493aff-9e6d-4162-9bd1-9bd748444f69.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](94aadcb6-6943-403f-8382-c816bd216795.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](b31422cb-c49c-486b-99da-14fbf253a0b0.md) · *ft*
+- [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](b64732e3-817d-4ccb-bd40-24dbdd2679ab.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](c114583d-730a-434f-8adb-65afad0d240e.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](c44d47f3-1a81-4d18-aa22-936226a3a98d.md) · *ft*
+- [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](cfb94274-4089-4c00-8c6c-e87e89f4a67b.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](d18e7f37-6ce9-47e6-a0b4-a10246f5dbd7.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](d2770e6f-4e95-4b07-8431-9f0981506db1.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](e1cb5977-bd89-4fe5-863e-3d5f4a31be79.md) · *ft*
+- [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](e873893b-e25b-415b-a2a8-054c03ae1a3f.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](f5fba66e-2aa8-4aa7-a49e-3a31405657c2.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](f78c4b10-377f-46e5-9ff1-8b4e8781e1e4.md) · *ft*
 - [News updates from December 9: Chinese stocks rise after Beijing embraces looser monetary policy stance; Omnicom to buy Interpublic in $13bn deal](fd68a319-7453-49b1-a9d7-9f4a29de781a.md) · *ft*

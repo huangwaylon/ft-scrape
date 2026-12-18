@@ -1,11 +1,14 @@
 # 2024-12-31
 
-40 articles · [December 2024](../README.md)
+55 articles · [December 2024](../README.md)
 
 - [FT Crossword: Number 17,936](b957bb29-e0de-4ef5-a387-fdda9d41682a.md) · *ft*
 - [Cabinet warned Tony Blair against free movement of new EU citizens from Poland](2bb1963b-c293-416c-9158-7df1e9fdc36d.md) · *ft*
 - [UK questioned US ‘control’ over its Iraq tactics one year into invasion](dad07139-f5b9-41a4-ae4c-2e85843aee3e.md) · *ft*
 - [UK government lobbied Libya for arms deal with BAE Systems](0706a11c-1702-430a-963e-8b59b00b5507.md) · *ft*
+- [Taylor Swift leads the way in record-breaking year for female music artists](b25fe1f1-6d94-4419-9010-4e56e364d5c8.md) · *ft*
+- [Three dates in 2025 that’ll set the tone for India](7dce8a38-2dd1-49de-8dcb-3902d6a29286.md) · *ft*
+- [Philippines wrestles with how to face down China while policing 7,000 islands](db313f2e-1bfb-43b9-8833-9f1cef5b6894.md) · *ft*
 - [South Korea issues arrest warrant for impeached President Yoon Suk Yeol](7aae5937-c10d-4e7e-a447-73c7f25afd63.md) · *ft*
 - [Defence industry set for deal surge as companies look to expand in AI and space](24a2731d-4136-414a-bc6b-b7fc6ea833bf.md) · *technology*
 - [Activists push Japan Inc to its ‘great tipping point’, says Suntory head](5340b11e-dbe9-49f9-8ea8-8fe9d635b3a5.md) · *ft*
@@ -14,18 +17,25 @@
 - [Letter: Voting Sinn Féin is sometimes down to age](0ba85717-d650-4a88-839f-159f1774dc91.md) · *ft*
 - [Letter: History quote top marks](8a4ae25e-174b-4ca6-96b2-fc807e13d87b.md) · *ft*
 - [Letter: Netanyahu ‘carefully weighed risk, reward and reputation’](d90161a3-4fdb-4c4a-9659-40c1aea15c99.md) · *ft*
+- [Biden’s departing gift to Ukraine](5bc04434-b3af-44a6-bc5b-9836b5c43628.md) · *markets*
+- [Seven great travel destinations for 2025](e8cefb6b-d3a4-410e-a3b1-7b268debcf7a.md) · *ft*
 - [Japan active funds, like global peers, underperform passive rivals](42a88f5b-1e23-4bb7-9dd1-a93031443a48.md) · *markets*
 - [Could 2025 be the year when Europe surprises investors positively?](ca5f3234-110c-4d75-bc0a-800ec9312d3b.md) · *markets*
 - [Year in a word: Tariff](eb5b121f-c9a5-41a3-bf37-49f6dd298eaa.md) · *ft*
 - [Who killed the rave? Late-night dancing falls into global decline](2138e940-0c81-44b0-87a7-325f278413e1.md) · *ft*
 - [Eurozone growth threatened by global trade war, economists warn](99cd4b17-3a2c-4eb2-a245-f313e0cb6ec5.md) · *ft*
+- [German childcare crisis leaves parents and businesses in lurch](c9fded74-9849-4a12-a9ab-48f11380549f.md) · *ft*
 - [Pressure is ratcheting up on US banks over debanking](a44b3d36-65c9-4186-9fd3-b1595261aa42.md) · *markets*
 - [Moonchild Sanelly’s Full Moon album review — independence, pleasure and ribaldry](bae9485e-d26c-4bcd-95e4-2b93b8f61c39.md) · *ft*
 - [Blue plaque thinking: memorialisation on the move in the London scheme](371f62ae-3f75-452b-a1d4-20bd753e8b65.md) · *ft*
+- [Beyond Machu Picchu — exploring the real last city of the Incas](9d895ff0-099b-438c-a2a9-da38dd0a2bc7.md) · *ft*
 - [Hungary loses EU funds as economic slump deepens](fe893219-7ac3-4ff4-a01f-5cfc3e99be7c.md) · *ft*
+- [Lies and Sorcery by Elsa Morante — an exquisite new translation](d09a2431-dc79-496e-a9d8-ca792be6c6e3.md) · *ft*
+- [Russia trained officers for attacks on Japan and South Korea](d345a6e7-2d72-4dcb-9c12-76d571ba75eb.md) · *ft*
 - [Forecasting the world in 2025](ac44e3a5-36ee-4cf8-af57-06a1ba51baa4.md) · *martin-wolf* (gillian-tett)
 - [‘Most important man in accounting’ warns against lowering standards](033792af-18e4-4d69-92f9-5b78b01f2012.md) · *markets*
 - [Nosferatu film review — inventive horror a little scared of its own shadow](e25c8b39-1482-4c2b-82fa-6a1040879fed.md) · *ft*
+- [The FT’s Political Fix Quiz of 2024](c9b47f46-12ab-4b97-ade6-4998c6185f88.md) · *ft*
 - [Transcript: Biden’s departing gift to Ukraine](760c6ba0-75ee-4cce-bea8-69964e1276ad.md) · *ft*
 - [The best tacos in London? Make for a small yet storied local eatery](bc85dbfc-c64d-4410-a0d5-1049d567a6c9.md) · *ft*
 - [How climate change is redrawing Europe’s wine map](1c94c23a-90f1-465f-99c0-0c83f9b20b49.md) · *ft*
@@ -35,10 +45,15 @@
 - [Belgium bans disposable vapes as concern grows over e-cigarettes](4d9ff52b-04fd-4645-9ae1-e49d887547c8.md) · *ft*
 - [Central bank digital currencies: where we are and what’s next](fe8c77e2-aab6-4cbd-90a6-9f4e11413773.md) · *markets*
 - [My New Year’s resolution: make reading fun again](a43c6687-90a7-4ccb-bafd-bce77a0acfb4.md) · *ft*
+- [Rising concerns about economic prospects for 2025](53941f30-c5d2-494a-9c41-7f0666905dd8.md) · *ft*
 - [Xi Jinping signals growth is priority in speech acknowledging China’s strains](f3f4327d-7733-4e84-b88d-9fa34ac8e163.md) · *ft*
 - [Banks on course for blockbuster 2024 trading revenues](b2870701-aba1-4782-8aea-375170f2a062.md) · *ft*
 - [Elon Musk’s unexpected new allies in Washington](aa443d4e-0305-4365-8a14-64c230c6d99b.md) · *ft*
 - [Russian gas stops flowing through Ukraine](260e1050-097d-42c6-98c3-f4454b148c3c.md) · *markets*
 - [UK studies pricing plan for selling NHS patient data](9ec787a8-60d5-4899-8223-81335dfa919b.md) · *technology*
+- [US appeals court rejects controversial debt restructuring manoeuvre](226a8bd9-f52a-4b59-a622-33fc2d558951.md) · *ft*
+- [Emmanuel Macron issues mea culpa over French legislative elections](55aae3ae-d321-4cc7-8d90-964e0d657069.md) · *ft*
 - [British Airways passenger loyalty programme shake-up sparks backlash](e62a19e3-2642-4f6e-8737-abcb31d6d786.md) · *ft*
 - [US stocks soar more than 20% for second year in a row](b4136bc5-1f54-4cc8-82c9-0f4b33405a89.md) · *equities*
+- [Keir Starmer promises year of ‘rebuilding’ for UK in 2025](f7492d79-3acf-46dc-bb0c-437a67b5c64f.md) · *ft*
+- [Citi and BofA exit UN-backed global climate alliance for banks](acaeff4c-175c-41a0-806b-e870f1f1f53d.md) · *ft*

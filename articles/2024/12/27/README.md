@@ -1,14 +1,17 @@
 # 2024-12-27
 
-49 articles · [December 2024](../README.md)
+71 articles · [December 2024](../README.md)
 
 - [Letter: A despicable nomination](901737ae-d9a9-44fc-b0ac-d2d4e6833302.md) · *ft*
 - [Letter: One public policy where UK experience is salutary](7f123aec-ef32-4437-8388-e3ff5c3b9524.md) · *ft*
+- [Letter: US approach to disaster recovery is best avoided](a9490374-4e49-4fe7-959f-75b23e311210.md) · *ft*
+- [Letter: Ostrich attitude of the state on problem it created](e4d75042-3f21-4e1a-82c5-c5bcbc1195f9.md) · *ft*
 - [Letter: Investors should stick to proven energy technology](38965bf6-2472-47fb-8014-a592e7e1dcae.md) · *ft*
 - [FT Crossword: Number 17,932](35327796-0c02-4e61-b87e-5130cee9fb25.md) · *ft*
 - [Letter: Business leadership is key to advance climate agenda](6e980431-abfb-42a6-a0fd-5c22546c7e9d.md) · *ft*
 - [Letter: More devolution powers no substitute for funding](e29fb26c-5031-4528-87c2-bac2bcb31c19.md) · *ft*
 - [Letter: Maritime imbroglio](9a416d06-ceba-436c-89e1-67058b230a49.md) · *ft*
+- [Letter: Safe, simple, efficient — the case for cash is clear](1b9e95ca-a7b3-4d20-a21f-709fffaeb094.md) · *ft*
 - [How a Mao-era system creates second-class citizens in modern China](a2fa8e3f-da7b-4525-93f5-790fa5423ebc.md) · *ft*
 - [Singapore’s stock exchange hits 20-year low in listed companies](bd40562e-1414-485e-9a3a-b2980d7a3d4e.md) · *equities*
 - [‘Russian nesting doll’ of problems tops worst US ETF list](ba85df0c-eb95-4f12-a811-1f99d1810315.md) · *markets*
@@ -16,38 +19,57 @@
 - [US law firms hand junior lawyers ‘special’ bonuses after dealmaking revival](1732ab57-ef24-4f41-8c68-c9cb2754be79.md) · *ft*
 - [1925 and all that — fictional modernism 100 years on](4731f6b1-e8ac-4bf6-97d0-4793efbe65a3.md) · *ft*
 - [2025’s most anticipated hot tickets](0389572c-d8f6-49c0-93ba-151463d83c41.md) · *ft*
+- [How to say thank you](38500343-2421-4d68-9ca9-f84db9ccc376.md) · *ft*
 - [My Top 10: FT critics’ favourite artworks](5161d541-073f-4038-bc08-171142fe3422.md) · *ft*
 - [My answers to your most popular questions this year](63253e2a-a976-4314-8f07-26ce2c47989f.md) · *ft*
 - [Lawyers question Starmer’s ‘misleading’ £3mn farm tax claim](f3c4d938-cee2-4d9c-8f5c-9e040a58103a.md) · *ft*
 - [Russian producers of Oreshnik supermissile used western tools](990bbc2f-6b6f-4990-b022-3bf4cd090686.md) · *technology*
 - [Boeing battles brain drain as engineers chase the allure of space](5dea45ef-25c7-4b5c-ad8a-9984ec66bf53.md) · *ft*
 - [What gaming really tells us about the human condition](5e8e8bf2-66a5-417f-b6f9-2b65df80b0b1.md) · *technology*
+- [Insurers offer pension schemes discounts to meet buyout targets](957862e8-94f2-4262-9b2d-7530f025ebca.md) · *ft*
 - [Ireland’s vineyards win global recognition](bab38b17-a822-47cc-b71b-4c3b9a25f14d.md) · *ft*
 - [From fuzzy mohair to ruche tulle, texture rules in fashion](9f1d60f7-5062-4171-843d-510f1aa7fac8.md) · *ft*
 - [Donald Trump’s crypto embrace overshadows new EU digital assets rules](ad8f30ff-50fb-4a5f-a193-baa279e9f0cd.md) · *markets*
 - [Fears over defence industry skills as UK waits for new Typhoon orders](d30676e4-6e5e-4e29-9855-08a537e321a9.md) · *ft*
 - [The junk food crisis harming Britain’s children](b5035c40-a6ed-4a88-8b8e-1e245f1473e9.md) · *ft*
+- [Year in a word: Brat](19826101-98b9-44aa-ac6a-c64b6110bd3d.md) · *ft*
+- [Joe Biden rushes to issue cleantech loans in bid to secure legacy](551e9769-0636-4c51-b706-0e2510db5623.md) · *ft*
+- [What’s the biggest financial mistake you’ve ever made?](88bd49fb-9a0a-4377-88a9-057feccb8baf.md) · *markets* (gillian-tett)
 - [Four AI predictions for 2025](9978baaf-1f48-4e2c-bcfc-dc34d48e6e4c.md) · *technology*
+- [The hot hotel openings of 2025](a6d35e1e-fd1c-43a1-89ba-40c65ae6c931.md) · *ft*
 - [Macau’s big money days are behind it](92172bb8-2326-42ec-b88a-fe971396d6e4.md) · *lex*
 - [London hit by record downturn in affordable housing](68ba72e3-08fa-465e-ab61-cfa94a58382c.md) · *ft*
 - [The best TV series to look forward to in 2025](762ab07f-837f-4072-b50a-a29601c787bf.md) · *ft*
+- [BYD fires subcontractor building Brazil EV factory after forced labour claims](972b4547-391b-4110-b781-317e3fb6ced3.md) · *ft*
+- [Bank of England likely to be more dovish than it is signalling in 2025](01a514fe-192a-49c5-bf5f-0266d0544ca0.md) · *ft*
 - [Japan’s Nikkei index heads for best year-end close since 1989](1a377056-0866-4da7-99cc-7a45bd0f77e9.md) · *equities*
 - [South Korea impeaches acting president as political turmoil deepens](df95ba86-c2c6-4700-9e55-4784167b0df7.md) · *ft*
+- [Israel’s attorney-general orders probe into Sara Netanyahu](c2862689-2e08-4bc6-9665-e88e13df76ae.md) · *ft*
+- [China launches biggest amphibious assault ship in projection of military power](147f4b4b-4bcf-41d5-85dc-cca16c4883ec.md) · *ft*
 - [Northern Ireland braced for more Brexit turbulence](eecc68cc-06de-4705-9f00-a5269f4386c3.md) · *ft*
 - [Where to get some last-minute winter sun](92b9ef59-ab6a-42f8-a88a-adbc0e21b9ea.md) · *ft*
+- [How to spend it in January](9f9574d6-e52e-4d7c-a872-f1b73d3860b8.md) · *ft*
+- [BoJ’s summary of minutes reveals calls for faster pace of tightening](9161ffad-fc6c-42c3-9ad4-817b3b8ef7e5.md) · *ft*
 - [The great wealth transfer](0512915b-92f5-4edb-bfa7-c5e61756260a.md) · *ft-view*
+- [Argentina’s world-beating currency rally puts pressure on Javier Milei](cdcdbf7b-6c88-4ca7-94c0-3628e3ac7e56.md) · *markets*
 - [Wealth of US private capital chiefs boosted by $56bn](ffe46f2a-6152-48b3-8a2b-f2e45915c795.md) · *equities*
 - [US finds ‘early indications’ of Russian involvement in Azerbaijani jet crash](c6b98c15-9c91-4f74-a494-ffea4f3fdab4.md) · *ft*
 - [Percussionist Evelyn Glennie: ‘Listening is tolerance’](3c0ac5fb-1192-4631-b094-98ff1817f834.md) · *ft*
+- [‘Dangerous precedent’: Romania split over election rerun](74f6623b-8ed1-4b6e-a037-1516ae84283e.md) · *ft*
 - [Ukraine receives first US gas shipments via Greece](a769f6a0-00af-4e20-8b6d-16177ee72c96.md) · *markets*
 - [Lineage investors throw cold water on chilled storage](bd0ca8d2-1420-4b44-877d-50502440c25e.md) · *markets* (lex)
+- [How we were deepfaked by election deepfakes](62d81e6c-eec0-4d09-a71f-6aba579912dd.md) · *technology*
 - [Nigel Farage threatens action against Tory leader in row over membership numbers](14b46091-2b9f-48f1-a2d9-1f3c41742644.md) · *ft*
 - [Italian journalist arrested in Iran and held in notorious Evin prison](b714d05b-26c3-451d-af2c-0211621c3749.md) · *ft*
+- [Actor Filippo Scotti’s insider guide to Naples](2bb0b65d-44a4-4f59-91e4-a2dd00ffa3c0.md) · *ft*
 - [We need to think again about what the ‘A’ in AI signifies](0926b62e-a67e-4d3a-a86c-6acebd9cc349.md) · *gillian-tett*
 - [Small-boat crossings to UK rise by fifth but remain below European peers](7873f568-9336-4972-a63b-0ce7527691ab.md) · *ft*
 - [Tech pullback drags Wall Street stocks lower](5e7e124f-d481-428d-81a1-117c1a734a6f.md) · *equities*
 - [Crypto boom draws in Wall Street banks](488d7e8b-767f-4088-a259-fdff41c0398a.md) · *markets*
+- [Modern life is drowning in a sea of verbiage](d5341162-32e8-4b0f-9aac-0b0bc0b8dd04.md) · *ft*
 - [How America First will transform the world in 2025](d11fa816-0c8f-4c79-abb0-8523dd2ecfe4.md) · *ft*
 - [Helmut Schlesinger, former Bundesbank president, 1924-2024](f56fe64d-03d7-415f-849b-08746f473d73.md) · *ft*
+- [Elon Musk’s fight with Maga reveals split on immigration within Trump’s circle](0531a4ab-e587-421c-8326-91e0e128ec34.md) · *technology*
+- [Global corporate borrowing climbs to record $8tn in 2024](3bb5df0d-f5d6-4360-9a6a-d27dabb3e5a2.md) · *markets*
 - [Vanguard strikes deal with FDIC over huge holdings in US banks](06f8b82b-1eac-4744-a01c-35c5598980c0.md) · *markets*
 - [Donald Trump asks Supreme Court to delay TikTok ban to enable ‘political solution’](d02e7f1f-9fa3-4a3f-8c80-ae3ba81310df.md) · *technology*

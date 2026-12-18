@@ -1,6 +1,6 @@
 # 2024-10-22
 
-150 articles · [October 2024](../README.md)
+154 articles · [October 2024](../README.md)
 
 - [Letter: Pushing the boundaries is how to reap benefits of AI](0984fd17-20d6-4b2d-9151-2fe5dd912e97.md) · *ft*
 - [Letter: Perhaps this is why British politicians fear an EU reset](a23f0c8b-3855-4a6f-a8ca-2095f01ccb3a.md) · *ft*
@@ -37,6 +37,7 @@
 - [Private equity’s sore loser syndrome](c8e42a5a-5e32-44bf-b3d6-399545293faf.md) · *markets*
 - [London pushes into a new immersive market](42afab24-0b23-4c2b-b36a-70ec421a3015.md) · *ft*
 - [If you want your company’s stock to go up, hire wonkier IT people](67cf5838-a6b4-4b08-b942-356ac263842f.md) · *alphaville*
+- [What Germany’s new naval base means for Baltic security](b8d53705-6091-4f09-839c-fe17979b70d6.md) · *ft*
 - [HSBC chief Georges Elhedery unveils sweeping overhaul of lender](a15352c6-9ed8-44a5-8c98-b199d461222d.md) · *ft*
 - [Tokyo Metro rises 45% on debut in Japan’s biggest IPO since 2018](af95c5fd-8d1a-430c-b67e-76023ab074c0.md) · *equities*
 - [The long end keeps on rising](d1306253-3a5b-4996-8684-63ffcc6ff94e.md) · *unhedged*
@@ -86,6 +87,7 @@
 - [L’Oréal sales disappoint due to weak Chinese demand](3ae8eacc-d7e2-41ef-a01b-f7241580ccba.md) · *ft*
 - [Björn Ulvaeus and Thom Yorke among 11,000 artists warning of AI threats](c7c0e8bf-9cdd-4a42-8e01-d2a36ba06298.md) · *technology*
 - [Moldova and Georgia should be free to choose their own paths](3337bc41-8aef-463f-a343-ad1fb6023e49.md) · *ft-view*
+- [Former Abercrombie & Fitch chief Mike Jeffries charged with sex trafficking](e4c37bb9-35b4-4612-97fa-200998136e5f.md) · *ft*
 - [Senior VW executive deported from China](fa55b90a-496a-421e-90bb-6112c37374b3.md) · *ft*
 - [UK to slash overseas aid in Budget as asylum seeker costs rise](c7d9a3f4-0bdb-4c5f-85e8-9f1ddd7b3ef7.md) · *ft*
 - [Vivienne Westwood’s granddaughter resigns from fashion house](c5f9834e-d4bf-4752-8579-263c2bf1601e.md) · *ft*
@@ -99,6 +101,7 @@
 - [McDonald’s shares drop as Quarter Pounders tied to fatal US E. coli outbreak](e92b9f55-8bfc-4f2d-af4c-48639b4e58b5.md) · *ft*
 - [How to network without being inauthentic](40f3ba81-69c3-49c5-8b58-d7dcac1d2a98.md) · *ft*
 - [FirstFT: Shares in McDonald’s plunge on links to E. coli outbreak](84d9d80e-4936-498c-b73f-33b5cb3d6faf.md) · *martin-wolf*
+- [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](05e702c5-4d96-42e5-87de-470ca1e47b72.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](0d0790c4-8633-4560-b557-8d64fbb21cfe.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](24887750-e201-4dda-8836-19aa1fa8b9f5.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](2e0297c5-76f5-418f-b43f-8aa5cfe78831.md) · *ft*
@@ -150,5 +153,6 @@
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](fd859fef-c50d-455c-9cdc-cc6cdc45f0de.md) · *ft*
 - [News updates from October 23: North Korean troops deployed to Russia; Tesla profits top Wall Street expectations](feed36dc-db60-4348-865b-a92c90a8968e.md) · *ft*
 - [FT Crossword: Number 17,875](4612f2aa-ac2a-467c-abdd-dc7f94dbee98.md) · *ft*
+- [Strong US economy and ‘Trump trade’ drive dollar rally](5f545c98-cfd2-432a-97b4-288d8f4cebb7.md) · *markets*
 - [China asks: what is an e-bike?](a8cffaa7-1280-4d91-8544-bcd0f4ee7d6a.md) · *ft*
 - [Swing states dominate US election](5fa205d2-dd1a-431f-a5c9-389e9bd8d6a8.md) · *ft*

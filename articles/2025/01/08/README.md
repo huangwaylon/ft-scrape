@@ -1,18 +1,22 @@
 # 2025-01-08
 
-110 articles · [January 2025](../README.md)
+147 articles · [January 2025](../README.md)
 
 - [Letter: Why do you see so few American cars in Europe?](daf001d5-1414-42f8-83f8-1c22a76793b2.md) · *ft*
 - [FT Crossword: Number 17,943](9a3a5d86-b2a9-49ca-bbf0-03c94e083e59.md) · *ft*
 - [Letter: Luck is random, career success is not](00211879-dab6-46d3-bd84-476961976c9d.md) · *ft*
+- [Letter: It is wrong to see Ukraine and Taiwan as linked](bf723c7d-2a2d-4160-9161-4f33d4bdc9ae.md) · *ft*
 - [Letter: The boomer transfer — we’ve been here before](f0bdce38-a07d-4610-b731-7403feee114d.md) · *ft*
 - [Letter: Debunking the idea that reunification will be costly](8d1f5e44-2745-49c7-a1b7-c8e8562410b3.md) · *ft*
+- [Letter: Amphibious assault ships are ‘light aircraft carriers’](192f6f14-398e-4b73-bdff-b337dc651e59.md) · *ft*
 - [UK school budgets eroded by spiralling special needs costs, report shows](956da0d5-3ece-4b5a-b90a-f3a9f355adfa.md) · *ft*
 - [UK watchdog bans adverts featuring burning dollars](cd1c9a2e-4af9-4bed-8721-851a2d7e4788.md) · *ft*
 - [Letter: Attitudes to Irish unity recall St Augustine’s quip](f2e56ba4-07fd-4960-b0ed-44e35caccfd9.md) · *ft*
 - [Letter: The City’s ecclesiastical gems: a unique collection](046fe959-c3b3-4186-a1a0-2a0e4897bf23.md) · *ft*
+- [Letter: Carter should also be remembered for his stance on corruption](a8acc37a-cf95-4df4-bf0b-9b8c6fd9cdc6.md) · *ft*
 - [Plan to ease overcrowding by sending offenders to open prisons](522d5fd3-c873-422b-98ee-99b5b2fa99c1.md) · *ft*
 - [LA residents flee as fire engulfs wealthy Palisades enclave](961772ad-1f95-4253-af41-40ea91f3a535.md) · *ft*
+- [Indonesia places a $28bn bet on free school meals](69209b1a-37b1-437e-83b5-b52d9194d74e.md) · *ft*
 - [Samsung’s profit estimates disappoint as it fights for Nvidia’s AI business](30b74b44-f2ed-460e-a165-4a919e5f5236.md) · *technology*
 - [Canadian politics post-Trudeau](5ce0e93e-09f9-431f-b722-e499e36bf641.md) · *markets*
 - [What crypto wants from Trump](e3e0bbf7-2fd0-4af4-969e-abacc4205ad8.md) · *markets*
@@ -22,6 +26,8 @@
 - [New neutron science could explain our cosmic leftover status](c897f16d-05a1-4007-9483-2b1eb12492d1.md) · *ft*
 - [Diary of a garden rescue: Patrick Grant puts ‘a bit of Gertrude back’ into his rose beds](99a08639-5538-429d-802c-053ae664371c.md) · *ft*
 - [Chinese airlines rush into Europe as western carriers retreat](a3eeb268-5daa-4525-858b-eab93b28d3c7.md) · *ft*
+- [Europe can still win in AI despite US dominance, says Skype co-founder](89d32399-f773-4bf9-bdaf-e1548aa4acb9.md) · *technology*
+- [Hyve aims to double in size as business conferences boom](0451a6cc-f29e-4407-8791-2d45bcfaf1ae.md) · *ft*
 - [Houston, we have a problem](3f6ba8ef-1311-4f56-a0a5-67dfbd1f26a0.md) · *markets*
 - [Wall Street doubts Citi chief Jane Fraser can hit crucial target](eb633a7e-57aa-45ac-acad-ea520ba6de7b.md) · *ft*
 - [Universities need new ways to make their research pay](a824d650-af6b-4cb3-91fe-f6870b448429.md) · *ft*
@@ -31,13 +37,19 @@
 - [The laws turning Arab-Israelis into ‘second-class citizens’](3d57cf7c-a097-4e86-8f39-0f7720508123.md) · *ft*
 - [Transcript: Canadian politics post-Trudeau](56ae003a-edff-41c7-8ac1-77d85cc8250c.md) · *ft*
 - [Dhaka police ‘raided lawyer’s home’ after journalists asked Tulip Siddiq about his plight](4f5b0589-1076-4a8c-8f7c-c6caf284ed01.md) · *ft*
+- [Car companies have an infuriating software problem](b231210a-79a8-4500-ba47-eaec9a029dc9.md) · *technology*
+- [Amundi to shut its original ‘multi’ smart beta ETF](dd930f9e-ec4e-4394-826f-558a7a802133.md) · *markets*
 - [Britain’s retail ‘boomer’ chains are making a comeback](27ef9e41-8ffe-4459-98b1-5729a12d7455.md) · *lex*
 - [Venezuela’s military could desert Maduro after Syrian ally’s fall, opposition leader says](8f99a1c9-826c-4065-bc6e-d3bd82215440.md) · *ft*
 - [House of Huawei — inside China’s ‘most powerful company’](12ab5104-2407-42ef-a9f3-f3a67d270d65.md) · *technology*
 - [The fight over robots threatening American jobs](eb11f69c-e45c-4f23-8793-0ca5866b4b67.md) · *technology*
+- [Nippon Steel bets on Trump to salvage $15bn US deal](38d57ed4-b4f4-4b27-b978-fbe33f638b68.md) · *ft*
+- [Pentagon blacklisting of China’s EV battery maker puts US banks in bind](3ed51022-9d22-407a-a965-27a6d3b25582.md) · *markets*
 - [Transcript: What crypto wants from Trump](88e1142e-5285-49be-9089-3dbb91c3c2a5.md) · *ft*
 - [China’s currency hits 16-month low on Trump tariff fears](db4739f2-9be3-403e-855e-382f684275fb.md) · *markets*
+- [Can Brussels stop Elon Musk’s political meddling in Europe?](d0693909-bc22-4736-93e3-f6d507b37a34.md) · *technology*
 - [Glorify fatherhood to make more babies, suggests Nobel laureate](dab50a47-af20-40fa-9d5c-76a8349fcbc0.md) · *alphaville*
+- [China to subsidise rice cookers and microwaves to boost consumption](2fc33585-0a51-4101-a483-728aeafad925.md) · *ft*
 - [The AI arms race costs money](3183d1bc-371a-4589-a266-da8c632dd01b.md) · *unhedged*
 - [FTAV’s further reading](4d0de232-9927-4e3a-8ce4-68b383d10df0.md) · *alphaville*
 - [Shell flags weaker gas production](ba39478f-02ab-4d03-a219-088a398be7df.md) · *markets*
@@ -45,6 +57,7 @@
 - [Schools bill risks harming decades of progress in England](221aef6d-2aa6-4058-a6f4-026fafb10471.md) · *ft*
 - [Is Millennium morphing into a fund of funds?](f71333cb-c8f0-4db5-90aa-60cfb1b10a9e.md) · *alphaville*
 - [UK delays gene editing plans in push for Brexit reset](90f7bf48-1e90-47f4-8bd8-422904b23fa6.md) · *ft*
+- [Recipe: dhal with citrus slaw is your hearty, healthy January saviour](52959696-2ba6-423d-b279-d9219010ec6d.md) · *ft*
 - [Meloni’s European moment risks falling flat](54e188ec-7fb3-455f-8a70-fe4e5a2f12c1.md) · *ft*
 - [Samsung’s revival still hangs on winning Nvidia’s AI custom](0afed136-31d6-4d91-984e-7fc4e7de5ae8.md) · *lex*
 - [Indonesia says $1bn offer from Apple not enough to lift iPhone 16 ban](4baf0619-7e7b-44f2-b784-20a556f5d3bd.md) · *technology*
@@ -53,12 +66,15 @@
 - [Bank of England to relax rules for banks and insurers](c449642b-0106-46e4-9165-976128eb698c.md) · *markets*
 - [UK 10-year borrowing costs hit highest level since 2008](d18cce1d-11ee-4c9d-85f3-d4c4f0eb8308.md) · *markets*
 - [UK offers to frontload payments in Chagos Islands talks](f4d70560-5ae6-4450-8e2d-dab5bb1b3487.md) · *ft*
+- [Pity the middle-sized nations of the world](7560dab0-dcc8-4e29-bb98-81390c3ed7ee.md) · *ft*
 - [The FT Alphaville Pub Quiz arrives in Washington DC on 6 February](a3fafae2-9f0b-4781-88a8-f0ceae09dc70.md) · *alphaville*
 - [Green venture finance weathers the storm](accc21b7-082a-41c9-b243-a25e5f2598ea.md) · *markets*
 - [Piers Morgan targets US after YouTube venture buyout from Rupert Murdoch’s News UK](d7fc2804-53c6-4e26-8002-53efc12cd8cc.md) · *technology*
 - [How a handful of X accounts took Elon Musk ‘down the rabbit hole’ on UK politics](8e915955-e9f6-49ec-bcce-e702e0842b97.md) · *ft*
 - [Bridge: Defensive laziness likely to aid declarer, but deductive solution is available](c07e9f1b-0c1e-479b-981a-b3211934b669.md) · *ft*
 - [UK special forces had ‘golden pass’ to carry out killings in Afghanistan, inquiry hears](2292d762-4053-4354-bc54-ba14498b68d8.md) · *ft*
+- [Good Girl — a young woman’s longing for escape](b7905729-2b2e-43d6-922c-0da4e2f9b17e.md) · *ft*
+- [Lloyd’s of London chief John Neal to move to Aon](69a8dbc6-837c-486a-8c16-aed830f5f8ee.md) · *ft*
 - [GSK nears $1bn deal for biotech developing drug for rare tumour](fe25ff13-aa55-4090-aae5-8c9f96239fd8.md) · *ft*
 - [Scotland to host 3 biggest battery energy storage systems in Europe](faf72eca-f1cd-49a9-be86-aedf3b437c13.md) · *ft*
 - [Forget 2 per cent — there is a better way to measure global security contributions](3ac6d1d5-49f1-4bdd-837e-b8dfc03d563f.md) · *ft*
@@ -69,25 +85,35 @@
 - [Quarter of freshwater species face extinction risk, research finds](2de7e5de-b677-441f-b91c-97014e940684.md) · *ft*
 - [Lambrini Girls: Who Let the Dogs Out — striking debut from furious punk rock duo](72ce5acc-2670-4808-9361-da1c8ae5a9c2.md) · *ft*
 - [Choreographer Sean Bankhead’s A-Z of Atlanta](42623535-8aa7-4f5c-89cd-a33ba673a505.md) · *ft*
+- [Bridget Hayden and the Apparitions: Cold Blows the Rain album review — ghostly, nocturnal folk songs](45922c33-8dcd-46e8-885a-e74d4556c355.md) · *ft*
+- [Babygirl film review — Nicole Kidman ignites flammable cocktail of sex, power and submission](8ff68dd1-363e-42ac-8fc5-8979e60cca82.md) · *ft*
 - [Francesco Scarlatti: Il Daniele nel lago de’leoni album review — quick in imagination and elegant](d3db7a34-82e3-42e8-b293-52982cd3897f.md) · *ft*
 - [The 2025 work trends to watch](3595f121-24da-41ff-b810-29edb9228aa9.md) · *ft*
 - [Los Angeles wildfires rage out of control leaving at least 5 dead](2fc610b7-d8dd-445b-a163-b6dbfe0951e6.md) · *ft*
 - [Patrick Grant’s diary of a garden rescue](b8ccc613-1230-4bbc-b395-fd78179ae29d.md) · *ft*
 - [Biggest shipping nations back flat tax on emissions](db5b6f52-8f10-40e1-b61b-28a32c439d7b.md) · *ft*
+- [Mexico’s president calls for parts of US to be renamed ‘Mexican America’](c8702574-fd47-4cfb-b047-63e76786ff48.md) · *ft*
 - [Disney’s Fubo settlement shows digital content is a contact sport](5ea0e202-7fca-4c8b-b6eb-7c561fe10574.md) · *lex*
 - [Alphaville LLC issues new research report on Greenland](f6f9ac64-c3cd-42be-ab2e-c0a833787a30.md) · *alphaville*
 - [Constellation Energy in talks to buy Calpine in near-$30bn US power sector deal](1b86e7c5-8c2e-40d7-aa11-cd406feef4b5.md) · *ft*
 - [The Musk threat to European democracy](f1de2d4f-a927-4d74-a667-4946b8d5298e.md) · *ft-view*
+- [Has the bond market turned against Rachel Reeves?](ca4cab92-2596-49a4-9f73-f1f6d10a041e.md) · *markets*
+- [Federal Reserve officials saw need for ‘careful approach’ to future rate cuts](d4d2ee21-f124-48bb-ae38-983ac159b470.md) · *ft*
+- [Leon Black in talks about backing Dovid Efune’s Telegraph bid](5a0e013e-3c57-4729-85a0-d8126b2c1590.md) · *ft*
+- [Fed minutes confirm prospective Trump policies behind December’s hawkish pivot](4a2eae8a-3e99-4625-816a-e8826ee40248.md) · *ft*
 - [Lloyds Banking Group’s branch shake-up fuels concern over closures and job cuts](7ba2b82e-f063-4ede-8562-9716bc2ae156.md) · *ft*
+- [Whitehall estimates child sexual abuse compensation could hit £10bn](cef1aaa6-31b4-4fe4-87e8-8765590c1693.md) · *ft*
 - [Wait, how many banks were run in 2023?](a92f7c86-a309-40bc-802d-053f610e1c57.md) · *alphaville*
 - [FirstFT: Elon Musk moves against Keir Starmer](9ce6c180-9ce0-4d84-94d0-48e01af89cdd.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](0bd1edf2-9470-4079-96e0-b7c4199ad5f2.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](116609c5-0fd8-4582-ba0a-15eab26430f9.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](143ffb64-f1c7-4a9c-9492-138bc59136f6.md) · *ft*
+- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](14c44528-b541-45d6-b45a-c484cef5c952.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](157ed7c6-6f6f-49ec-85fd-9f2841347ea6.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](1bd0c32f-0ae6-4ef4-bcb3-1adbe397aab5.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](1f2d4ae5-543e-4183-a810-a737cbfe511e.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](23daa2d7-de8c-4d5d-82d5-e5689ff7af5a.md) · *ft*
+- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](27b28ac4-e5db-4195-ad0b-1f482efbd15b.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](36c4ae6b-71da-4599-967e-4c4ac1d8f752.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](38c9089e-3275-4a9e-b279-79aea0760c05.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](3a967741-8fbc-48db-b5e1-023d65b39c37.md) · *ft*
@@ -95,20 +121,31 @@
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](500b0ebc-c627-4027-860d-b23f72a0f096.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](50623357-ec10-4746-8a0c-d003b1f3ece7.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](5b7b5ac7-b0f2-4726-a551-b228a7baa304.md) · *ft*
+- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](69f18c70-9779-469f-be2c-1c48ab96140c.md) · *ft*
+- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](6b8e891b-078b-471e-bdb9-dc4b755d9d46.md) · *ft*
+- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](6d43ee79-5202-4036-a1b1-4e0fd7fbe80f.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](7727be3e-5643-45ba-bb5c-294a7807d33d.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](7b4d7d6d-0f1f-4a8f-97de-1e9fe64a50c5.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](7ed7d057-88b7-4a99-8085-8ca56a0024f4.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](82a9d60b-b80e-4ba5-ae88-91801ab0e649.md) · *ft*
+- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](86e4d59b-8136-48dc-b87b-01ee77083fc3.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](89c5d0f6-0ade-48f2-b625-cfd4fd5ddd46.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](89d957e6-45ad-49f3-a355-d4f9712eb2a3.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](937ce93c-7bfc-48f5-a189-62f812c382de.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](9cd240f4-a837-41fb-add3-3f0db067dec3.md) · *ft*
+- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](a1d4a04b-93f3-4696-8dc7-a5653eadd0be.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](b21b806b-ca22-49b2-840c-ed8e3be03fce.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](b997353d-213e-4c05-a00f-eb7670ad88c5.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](bd52619e-b191-49a7-bb48-eb42a344099c.md) · *ft*
+- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](c44d8b28-e787-48f6-9b9d-7b1415c17db8.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](c4adb2c5-c02e-4373-9aa2-4c71aa922aa5.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](c9e8141e-e877-45c6-a3da-10c3a09942ed.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](cc6210bd-e96b-464c-a387-8f957b920679.md) · *ft*
+- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](cea8271d-a76a-40d3-b9c6-6bc13f87cda6.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](d33341c7-cb41-4faa-ae36-75ad96d64859.md) · *ft*
+- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](dd21eeb9-7ffc-4d27-b161-620eacae6238.md) · *ft*
+- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](e394fb71-1409-454b-8eff-50719d03a730.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](e78efc1a-7eae-40f7-8909-9d2c24181856.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](e9041f5d-8708-48d6-94bf-ed2e53ce834a.md) · *ft*
+- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](ee78a689-8226-4f12-9e6c-f18ebf4098af.md) · *ft*
+- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](f8f88af8-f568-4e19-9257-98d1a064b2b6.md) · *ft*

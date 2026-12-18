@@ -1,6 +1,6 @@
 # 2024-11-03
 
-82 articles · [November 2024](../README.md)
+84 articles · [November 2024](../README.md)
 
 - [Sunday Number 65: US Puzzle](1bff30aa-375d-49b1-80be-0ac991ccc5d7.md) · *ft*
 - [Kamala Harris takes unexpected poll lead over Donald Trump in Republican-leaning Iowa](7ccf5b1a-cb1c-4445-a9e8-6d193626c4b0.md) · *ft*
@@ -31,6 +31,7 @@
 - [The west must outdo rival efforts to build an alternative financial system](53451801-f3e3-4c30-bc3a-c123c1d8581a.md) · *markets*
 - [The Conservatives’ deepening turn to the right](853c1662-bcf6-4bed-8e4a-53f5186f03c0.md) · *ft-view*
 - [Rachel Reeves suggests UK businesses can ‘absorb’ national insurance rise](5bff1274-c542-4893-bc32-2dbde20be4a4.md) · *ft*
+- [Whoever wins, America will still need to turn itself around](fadb39bc-1d38-46e6-ae67-97c4669b1c75.md) · *ft*
 - [Donald Trump lashes out as race with Kamala Harris goes down to the wire](1fa618b8-b2ec-4b8c-8f4f-7073fd083499.md) · *ft*
 - [US clean energy industry’s future hangs in balance on election day](2a5580d6-3a83-467e-a4b0-efc1b1c52759.md) · *ft*
 - [Politics class: Goodbye to low-tax Britain](874c7db2-9720-4bd7-8ca0-f9c460bb45a6.md) · *ft*
@@ -44,6 +45,7 @@
 - [News updates from November 4: Ukraine attacks North Korean troops in Kursk; Dollar weakens as investors curb bets on Trump victory](0c720c01-fa33-4369-9132-41fe791ca858.md) · *ft*
 - [News updates from November 4: Ukraine attacks North Korean troops in Kursk; Dollar weakens as investors curb bets on Trump victory](155909d2-1fda-4c13-9134-4f8a86517195.md) · *ft*
 - [News updates from November 4: Ukraine attacks North Korean troops in Kursk; Dollar weakens as investors curb bets on Trump victory](1bd9b021-a608-43f3-a0cc-30fa36637e67.md) · *ft*
+- [News updates from November 4: Ukraine attacks North Korean troops in Kursk; Dollar weakens as investors curb bets on Trump victory](1ea2d0cb-58d3-4993-8561-759ccb20440a.md) · *ft*
 - [News updates from November 4: Ukraine attacks North Korean troops in Kursk; Dollar weakens as investors curb bets on Trump victory](274a1ef4-974e-44ae-bdf3-e9f322f75aa2.md) · *ft*
 - [News updates from November 4: Ukraine attacks North Korean troops in Kursk; Dollar weakens as investors curb bets on Trump victory](3564e7ae-b033-42c9-bea4-722eae57e7f3.md) · *ft*
 - [News updates from November 4: Ukraine attacks North Korean troops in Kursk; Dollar weakens as investors curb bets on Trump victory](3ccb1b4d-1331-42ff-a44f-7fcdc77dcdb1.md) · *ft*

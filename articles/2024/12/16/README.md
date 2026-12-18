@@ -1,22 +1,31 @@
 # 2024-12-16
 
-95 articles · [December 2024](../README.md)
+144 articles · [December 2024](../README.md)
 
 - [Letter: Labour protestations at courts backlog ring hollow](9a009c15-fb26-47b8-bd6d-34e5c421b3c2.md) · *ft*
 - [UK manufacturing confidence slumps after Rachel Reeves’ Budget](b04024bd-57ff-45cd-8afe-75b6f1a8828d.md) · *ft*
+- [Letter: When governments start to believe their own lies](f0e7bebb-0f0d-41e0-acc4-df6000885f3a.md) · *ft*
+- [Letter: Don’t put all your eggs in the central bank basket](ee0c24c1-9df3-4650-b541-c6f1567b13c0.md) · *ft*
 - [Letter: Let’s put politicians on performance-related pay](97ef4ca9-3290-4d3c-8396-582fe21f86fe.md) · *ft*
 - [Daniel Křetínský’s £5.3bn bid for Royal Mail owner approved by UK government](cecec030-10e0-4ec5-979a-6c4defa89874.md) · *ft*
+- [Letter: Winners and losers in the age of slow growth](3e97a1e3-03f5-48a4-b982-c04551d6dfed.md) · *martin-wolf*
 - [Letter: Tariffs act as a tax on an economy’s production](b4a2b488-ae54-4410-a316-13622c7dd8db.md) · *ft*
 - [Letter: A strong dollar is the key to trading in Trump era](77ab378f-1123-4a3c-bcce-fff11950364a.md) · *gillian-tett*
+- [Australia lowers tax revenue forecast on weak Chinese economy](98c3ab5b-924b-40c1-8cd6-63acc8ba4cb7.md) · *markets*
 - [Letter: A bit of drone history](40042de9-f925-49f6-a49c-6275cf84e74b.md) · *ft*
+- [Letter: Bessent’s Treasury role model is Rubin, not Baker](93c41f1d-d8ea-4b4e-a653-8edd9a43ec8f.md) · *ft*
 - [Letter: Putin takes out foreign investors with impunity](d42a8e7a-7074-4442-a30e-5257e9b33aff.md) · *ft*
+- [Weak China retail sales add to pressure on Beijing to lift economy](a1c39f1b-bf6c-4845-839c-81be269c4468.md) · *ft*
 - [UK creative sector seeks copyright protection from AI companies](c697f9be-57ac-43e4-a351-4b096e2136d0.md) · *technology*
 - [Bosses struggle to police workers’ use of AI](cd08b45d-12dc-447e-bd59-1c366a7e6396.md) · *technology*
+- [Arm and Qualcomm head to court](9feca240-7085-481e-afa7-681d48d42dda.md) · *technology*
 - [Pakistan’s military struggles to solve ‘Imran Khan problem’](93c8105b-26e6-4c53-8368-79460eb02e13.md) · *ft*
 - [Hot property: five European castles](38c37faa-7126-4fd3-9fbd-0bc25d09c3a2.md) · *ft*
+- [ETF savings plans look set to take Europe by storm](9f0a142e-faae-48f0-ab5c-bb4211237018.md) · *markets*
 - [Crypto regulation needs a thoughtful rethink under Trump](161580fa-d759-44e8-99a5-90348573d74b.md) · *markets* (technology)
 - [Chip groups Arm and Qualcomm square off in high-stakes US trial](fa569924-bbde-4c59-b8da-8dbab782a60a.md) · *technology*
 - [The secret to a great Irish coffee](7641f61d-1339-4fe2-9a14-0ab3a2cebebe.md) · *ft*
+- [Olaf Scholz faces confidence vote — and hopes to lose it](cbff5965-69e3-4d61-8190-b20fcecb74a9.md) · *ft*
 - [Orcel vs Caltagirone: a Machiavellian fight for the future of Italian finance](bf8e456f-47a2-40f4-b4ad-b838b10519ae.md) · *ft*
 - [EU presses for new powers to combat threat of Chinese import surge](2ca1158f-c14e-48ee-986d-5d797daa48fb.md) · *ft*
 - [UK motor insurers to rebound from their worst year on record, EY says](218b61b2-a82c-4469-9832-7ea9e2f0f217.md) · *ft*
@@ -24,27 +33,38 @@
 - [UK to compensate developers if £8bn gas plant project is blocked by court](9273672b-6132-437b-9ab5-d20767bad59d.md) · *markets*
 - [Hot in Hollywood — the fashion designers signing with top talent agencies](170df499-9ae7-426b-b7d4-03deda908940.md) · *ft*
 - [Global mental health crisis hits workplaces](81eedab5-3dd0-41cb-802b-2390f9aa6f4e.md) · *ft*
+- [The Spy Who podcast review — Ian Fleming, a Christmas tree and a wartime mission](2e2de628-10e1-4619-8c20-aa4de5fb7a4a.md) · *ft*
 - [Revolut backers offload almost $1bn of stock](80004a1c-c898-4ab0-90a3-d5c8919a199f.md) · *markets* (technology)
 - [FTAV’s further reading](b92c0da3-4e1d-487f-aab0-d4b4287eff8f.md) · *alphaville*
 - [Tesla fights to avoid the steep cost of scrapping Elon Musk’s pay package](ce288133-9dd0-4ae4-8766-c5335700d89c.md) · *technology*
 - [Treasury rules out emergency Budget as Rachel Reeves sets March date for statement](e7e8a8da-8655-4f64-8c26-055498f9f534.md) · *ft*
+- [Forbes to open first private members’ club in Madrid](48478a5a-d94a-40b7-b9ea-0b05f8b69fe6.md) · *ft*
 - [How ‘the mother of all bubbles’ will pop](9a0da0d6-92b4-4034-ac25-7b4abcbb0bbe.md) · *equities*
+- [Transcript: Arm and Qualcomm head to court](f9e3b29a-341f-412d-9f25-281606158163.md) · *ft*
 - [What Trump’s industrial policy will look like](2184e3e6-83c4-41d7-a350-7210679f1c1f.md) · *ft*
+- [Fed charts more cautious path for rates as high prices persist](7b2fef06-1f80-4ccb-b8c7-66acbff44bbb.md) · *ft*
 - [A walk through the light and dark of Edinburgh history](35b2f8a8-6ae1-4b1d-bf86-61a260bf7412.md) · *ft*
 - [Novelist Elif Shafak: ‘Writers are the memory keepers’](516585b2-1a08-4519-a96f-35dcf7b61bf6.md) · *ft*
 - [HSBC sued over scam failures by Australian regulator](4b9ea716-4516-4283-8cd7-828b620361f7.md) · *markets*
+- [IMF warns EU against state aid glut and ‘unilateral industrial policies’](9f892f0e-7615-4ace-8aee-2b255ecd71af.md) · *ft*
 - [BlackRock’s billionaire bonanza](0b2f7424-8aad-4f33-ac6a-39492bf42cfc.md) · *markets*
 - [When good stocks go bad (part 2)](cdf3de33-9a63-468f-bbca-3dfdf3db4c6b.md) · *unhedged*
+- [Monetary Policy Radar preview: Federal Reserve’s December meeting](4ea1ecc3-5194-485e-aa1d-19e5bd0ebdbc.md) · *ft*
+- [Ladbrokes owner sued over anti-money laundering breaches by Australian watchdog](f4711029-a970-486a-9458-fc057ede04df.md) · *markets*
 - [Transcript: Novelist Elif Shafak — ‘Writers are the memory keepers’](80cb3a4a-2942-418f-9e09-86cdb45cb457.md) · *ft*
 - [Canal+ shares slump a fifth on disappointing London debut](50f07e99-a373-4a0b-b094-7511bb68e7b2.md) · *equities*
 - [ECB’s Christine Lagarde says ‘darkest days’ of high inflation are behind Eurozone](c713c385-2638-44c3-9278-90df4635f025.md) · *ft*
 - [Why numeric migration caps fail](622d6311-e231-4b98-8d7d-cca5a842055b.md) · *ft*
 - [UK private sector employment shrinks at fastest pace since 2021](8dcadbd2-57a1-4fff-b2e2-9ff2704fe209.md) · *ft*
+- [VistaJet’s Thomas Flohr accused of fraud in high court hearing](8fb80b5d-d4f8-41c5-94a2-db9721325c7d.md) · *ft*
 - [French bonds under pressure following Moody’s downgrade](733d1ea5-18f4-48fd-bee0-4c8a2d703548.md) · *equities*
+- [Goldman Sachs’ investment arm agrees €2bn deal for drugmaker Synthon](8d01e20d-ecff-4611-9730-45a0038845ce.md) · *markets*
 - [Europe signs €10.6bn Iris² satellite deal in bid to rival Elon Musk’s Starlink](8e75ed31-0c72-4160-b406-1ca6aa36a84f.md) · *technology*
 - [Iran imposes city shutdowns over smog and energy shortages](d90b7165-e067-4395-91f2-c0cef2851279.md) · *ft*
 - [Climate tech can still save planet — but not by itself](670e4626-953b-4974-975c-208c15a03fb6.md) · *lex*
 - [Netanyahu and Erdoğan compete to be the Middle East’s strongman](7cee48db-40bb-48c9-ac41-b771f6249444.md) · *ft*
+- [Race is on to beat Musk to develop thought-controlled devices](67187e59-a708-45e4-9112-7fd4e9b68e63.md) · *technology*
+- [How opaque seafood supply chains could threaten up to $3tn](852ba351-a13b-4848-a3a9-1575f266663b.md) · *ft*
 - [Slowdown in Eurozone wages in line with ECB’s expectations](dd01250c-3703-49c1-993b-f504f6ca2b18.md) · *ft*
 - [The national security nasties Biden will leave behind](0c1915f5-1f28-40de-b3fd-578cbcaa6914.md) · *ft*
 - [Examining the LSExodus](73c3b11d-f78e-4a0f-a2fa-428a6dc7fc58.md) · *alphaville*
@@ -56,14 +76,20 @@
 - [Trump may not spare Big Tech after all](92d90ed2-b151-408c-9bc5-5444f8db8a73.md) · *technology*
 - [Bashar al-Assad denies planning exit from Syria](5a9f75de-33e5-4986-83b5-9da15a44eca7.md) · *ft*
 - [Court names alleged Chinese spy linked to Prince Andrew](797ff0e0-0e47-4e11-87c1-933af0259857.md) · *ft*
+- [Vladimir Putin threatens to lift missile restraints in warning to west](a28d5c39-25f3-4303-9e45-e54532c6c70d.md) · *ft*
+- [Activist investor Bluebell closes hedge fund](7ddf3407-8511-4fd0-bbce-e32f79d54e7d.md) · *ft*
 - [AI admin tools pose a threat to national security](09319d20-8484-440c-a535-90bb5a1f4094.md) · *technology*
+- [Barrick Gold threatens to suspend Mali operations in stand-off with government](d94b37ff-419e-4e65-ae1f-8c7b0ab26865.md) · *ft*
 - [Canada’s finance minister Chrystia Freeland resigns in blow to Justin Trudeau](06a51169-79f5-42b4-8117-4a483b8efe24.md) · *ft*
 - [Embers of the Hands by Eleanor Barraclough — bogged down in Norse culture](05d9ed35-c6a7-432e-b23c-dea312bf8e88.md) · *ft*
 - [Germany headed for early elections after Olaf Scholz loses confidence vote](39d8e496-ddd2-486d-9306-da699687ee9a.md) · *ft*
 - [Disney drama falls foul of Troubles families](765e19ce-341c-41d7-8d1f-b6d822ff8e9c.md) · *ft*
+- [Japan’s SoftBank pledges $100bn investment in US](db252b41-e092-4eda-b669-fe12783e9d39.md) · *technology*
+- [Economic unfairness threatens to undermine democracy in South Korea](62ccd0f5-4ddf-45cb-acc8-fa137271f5ea.md) · *ft*
 - [Europe agrees insurance crackdown on Russia’s ‘dark fleet’](8a485a6b-477e-4087-83f4-eca357082d71.md) · *markets*
 - [The case for school uniforms is compelling](1e46b1a1-406b-49f4-9e50-351b51a90699.md) · *ft*
 - [WH Lung strike a consistently rhapsodic note in Every Inch of Earth Pulsates — album review](79ffdb77-5eb9-4ad3-b576-c780ae10e32f.md) · *ft*
+- [US industrial group Honeywell explores splitting off aerospace unit](a8a29c0f-1871-4abc-a0a6-f042a9245a82.md) · *ft*
 - [Golden shares may be tarnished but a comeback beckons](fb7bbc0a-5b52-4ace-8880-d8f01aa39531.md) · *lex*
 - [EU imposes sanctions on oil trader Niels Troost over alleged Russian involvement](aaedd988-6a43-46c5-b45e-eb09d25d523f.md) · *markets*
 - [London’s shrinking stock market](ac733942-6abd-4951-b478-8f921f66f13e.md) · *ft-view*
@@ -71,28 +97,51 @@
 - [Starbucks boosts parental leave as it faces union-organising push](03fd1a1c-4c40-49ba-b803-f96f528ff64b.md) · *ft*
 - [Křetínský is set to walk a tightrope as he tries to transform Royal Mail](bac10c52-16b6-4542-82f9-f5371915a1ed.md) · *ft*
 - [North Korean troops take heavy casualties fighting Ukrainian forces, says US](57e78ceb-5c99-4c60-a81a-c9ab1537f687.md) · *ft*
+- [‘Monetising data’: how Hitachi has soared with bets on AI future](56eb8539-ed4d-45ce-bcc2-6774354091d2.md) · *technology*
 - [Donald Trump says Turkey was behind Islamist groups that toppled Assad in Syria](2f3b6f08-d295-4fde-9a85-22d4d1a74e8e.md) · *ft*
 - [Cost of HS2 could hit £66bn, according to management estimate](6ac54b08-530c-441c-a64e-68826df05cce.md) · *ft*
+- [Argentina’s economy exits recession in milestone for Javier Milei](c92c1c71-99e7-49c1-b885-253033e26ea5.md) · *ft*
 - [FirstFT: Dollar set to extend Trump rally, says Wall Street](0e427c88-db80-4a87-870a-a8a3c4dd6dc4.md) · *martin-wolf*
 - [‘Libel warfare’: ABC’s payout to Donald Trump sends a chill across US media](130ad58d-4b26-4a5d-86da-17a17de19709.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](03daccfe-590a-48f1-a109-5db9e4428565.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](04df7bf1-d8b1-482f-aa29-94d2578f2cdd.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](1785f5b6-b42b-4d73-9ab8-41fac12a0cc9.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](17ac2574-3273-4b12-b034-2643a68787df.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](2eb26a47-858e-41a1-a3ac-c963beb4afe0.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](2fbd16b0-1b5f-478e-bf49-0d06c3893f41.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](3e576151-0a28-48c6-8eea-31957cfd5e2b.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](40ac7f60-9e68-43d4-8a08-1715605a7da6.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](41fd1958-fd3f-469a-94c8-23346b81c5c3.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](518016bc-b5a6-489a-b5b4-1cf1f60863cd.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](5a4a549a-633b-4c4b-9e67-912c0c52e3b8.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](5d8f5749-b13b-4a2e-ae76-a8856e584e0a.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](6641ccdf-7702-49db-aa83-cd38732d0483.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](700b65ac-43d4-4f59-b9f2-f45c0e14796c.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](7134aa71-2b01-447c-b8f5-6b372aa8482f.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](7174d342-d208-4e9a-8c6d-fc7e84059422.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](7763a2f2-297e-4210-98ff-00c08e5e1126.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](795fc9c8-5ee5-4aca-b1f8-5a0d347ccf2a.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](7eeba732-6edc-4fb6-b4c8-10a41a686105.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](7f1e827d-fa75-4efa-92ef-c96e3a88affb.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](856fec26-b5b1-4354-9088-e2946a8c2be2.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](89985876-c3e4-42c0-bb0b-07efe6bd10ad.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](8f609faa-95cd-4ea0-80c7-0cd3520e9526.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](94a95ea4-5dc4-41e0-b2a6-2ec20bf78344.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](9f6d2f34-827a-41ca-82dd-13df8c1ef368.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](a24005bf-a786-465f-a886-d2f24424031d.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](aa1db6d0-169f-4792-af7a-e696f66a8f92.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](aacce63d-f55f-4235-abbf-1fbe7b514def.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](b4a4a2a3-eaae-42eb-aa73-d908ee6d134c.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](b92d4a15-e3ce-448f-8794-93bfdfe2a89b.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](bb51ac73-31ba-4d0f-8ad6-b04fd84fd7a6.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](c342fa6e-99f9-408b-b047-3369823b3b75.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](c5607ac8-1073-48c9-a6e6-90d52ef27fd9.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](c6fcf824-a840-4f47-b815-75b68eede66b.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](c84bd66c-332d-4dc3-b531-7d16aed30834.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](ca35c360-26c7-45e0-a8b1-6109b7300089.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](d076475b-9024-46fe-9fdd-2c99db481608.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](e1ec8851-f296-4d22-81a5-d78ab3e930c4.md) · *ft*
+- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](e3971986-ce14-4076-be92-782537b1e069.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](ee32a639-e302-4618-8332-318141b50aa0.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](f41d2f86-ceda-4166-b150-534e1882de80.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](f851b6a6-015b-49d6-b04f-b12f07fd364b.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-11-16
 
-51 articles · [November 2024](../README.md)
+52 articles · [November 2024](../README.md)
 
 - [FT Crossword: Polymath number 1,309](e0c7c1b8-c99f-4cfa-b2e2-bd60de471e91.md) · *ft*
 - [FT Crossword: Number 17,896](d0c3e262-a7de-48e2-8dc6-1e0de3a6469c.md) · *ft*
@@ -37,6 +37,7 @@
 - [The lawyer at the heart of the ferocious debate over assisted dying](d09bc3a8-a04e-4398-851d-dfcc7221b402.md) · *ft*
 - [Pop Forever, Tom Wesselmann at Fondation Louis Vuitton — the American nude via Matisse](1cf21ca6-3a74-4614-b726-eb46f2f62f1e.md) · *ft*
 - [Tech investor Klaus Hommels targets defence start-ups in Europe](e9be4fb7-d1d4-416f-9fb3-fce1c509b3b0.md) · *ft*
+- [Trump’s victory will change America. But Europe can have a different future](4195aea4-872c-4205-a330-460435e174e1.md) · *ft*
 - [A deep dive into the Yucatán](26a89dd3-b11e-45a5-a5dd-ea097d4e217b.md) · *ft*
 - [Formula One’s next chapter](4140c19c-d5d5-409e-8215-ccd982b4edaa.md) · *ft*
 - [Trump team aims to bankrupt Iran with new ‘maximum pressure’ plan](3710bf14-010e-412d-83c7-b07773d6a45f.md) · *ft*

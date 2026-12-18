@@ -1,83 +1,165 @@
 # 2025-01-20
 
-124 articles · [January 2025](../README.md)
+238 articles · [January 2025](../README.md)
 
+- [FT Cryptic Crossword: Number 17,953](bdc92d75-62b2-4cb1-86e1-d6f848413357.md) · *ft*
 - [Faster UK growth tied to boosting export services in South East, data shows](46839ef4-d621-4330-8150-d1ba9cee5808.md) · *ft*
 - [Peers blame rising cost of UK health benefits on welfare system flaws](6de11897-08a9-4a3f-b5bf-9122e2067879.md) · *ft*
 - [UK’s ‘Office for Value for Money’ may not actually save cash, MPs warn](577e7e28-5865-445b-aab8-ea87205c9bec.md) · *ft*
+- [Hedge fund managers pocket almost half of investment gains as fees](d66e183c-6d0d-455c-b605-82610a1a4562.md) · *markets*
+- [Correction: China’s BAIC](5743839b-5a63-4af2-a011-de072053e9ef.md) · *ft*
 - [Correction: Waymo](a28e2e59-b54d-4d55-a10d-a5ce9c604d1f.md) · *ft*
 - [Letter: End box-tick regulation and tokenistic compliance](d2e3295a-ceec-43e6-b6a5-a7c60141e8da.md) · *ft*
+- [Letter: Some reasons law firms are attracting outside investors](f3ed6580-3cf2-4c5f-aa85-a7db42037e87.md) · *ft*
+- [Letter: Austria’s far-right leader is not one to duck a challenge](29854bcc-413a-4e9e-a614-4cbeac859305.md) · *ft*
+- [Letter: How corruption dogged Singh’s second term as PM](0a8d31bc-6e77-4935-884b-90f508dc791c.md) · *martin-wolf*
 - [Letter: What if Trudeau . . .](6a7e17df-b6e6-49ff-a15d-27ab3b4bc9bb.md) · *ft*
+- [Letter: Principles from Thirty Years’ war now at risk](47ddaf7b-c2c3-43b4-a4d0-d77f48ab1e70.md) · *ft*
+- [Letter: An economist recalls his time taking the kindergarten class](80d5d155-3743-4ea9-9723-d83c782942ff.md) · *ft*
 - [The climate has changed on green virtue signalling](3668a0b8-48a8-4405-a35a-1762e186f683.md) · *markets*
+- [Roche descendant André Hoffmann on pharma, feuds and family business](fcee3acd-2122-4451-b33d-955330e4a244.md) · *ft*
 - [Trump returns to the White House](e6f62e3b-99ac-48f1-b776-a16c9fb70e3b.md) · *equities*
+- [Big Four accounting firms set to miss female partner targets for 2025](aecaf91e-2c3f-439b-b2bc-0902b1eae9ec.md) · *ft*
 - [Davos agenda turns to dealmaking and growth as Trump takes office](bd3bcca3-a935-4e17-b28d-2644cbb57353.md) · *ft*
 - [Global trade will survive ‘initial shock’ of Donald Trump’s rule, says Malaysia PM](1870c45d-aeb8-418c-bfa5-8b2a6becbd7d.md) · *ft*
+- [European carmakers braced for tough 2025 despite ‘firework’ of launches](c6423ebf-3b26-4445-aef0-1ed9d25ddb99.md) · *ft*
+- [High Potential TV review — Kaitlin Olson shines as an affable crime-solver in breezy Disney+ procedural](926b315a-bb7a-4666-93ce-bcf1123ba7fc.md) · *ft*
 - [International hedge funds and private equity pump more money into Lloyd’s vehicle](5b6c73cd-a2ce-4a2d-a875-99fe62a714b4.md) · *ft*
 - [UK’s labour market tsar calls for crackdown on bogus self-employment](48104149-ba7f-4793-a721-6fb070e66202.md) · *ft*
+- [Prince Harry to fight Murdoch’s media empire in High Court trial](1011e02b-040a-48e0-bca9-662f7c5bf975.md) · *ft*
+- [Investors in clean energy funds backtrack as rates and Donald Trump cloud outlook](2c8258ba-f7ab-4bd1-8c0c-e25b871812f4.md) · *markets*
+- [Vanguard triumphs over rivals in 2024 Australia ETF sales](69d9a3d4-6c35-4877-8d8b-67b90f66f53c.md) · *markets*
+- [Trump’s trade challenge](ffc372e5-3ec5-4c4b-9f60-c4c8f6129fa0.md) · *ft*
+- [The Con: Kaitlyn’s Baby is a shocking podcast about deception — review](d346d6b5-cdc5-41ce-b392-63e994fb4cb3.md) · *ft*
+- [Transcript: Trump returns to the White House](aa8b6d70-297f-47a1-bf8c-05adc9406a8a.md) · *ft*
 - [Britain’s situation remains fragile](2890d3db-8bd1-4115-ba8a-612286123130.md) · *martin-wolf*
 - [Donald Trump needs to mind the gaps](9fcf7dcb-2fad-4dfd-941e-7d6c94d3090d.md) · *markets*
 - [Bank of Japan looks to raise rates in shadow of Donald Trump’s inauguration](c6f46a30-b108-4b9c-93ed-2bbe5f3f2d2f.md) · *ft*
+- [‘We’ve impeded China’: departing official defends US export controls](8ba7df25-1d91-46f9-a1f7-6814343c7884.md) · *technology*
 - [Why I’ll always be mad about the Mazda](0bfa9be1-8bfd-4146-959a-c350838a72a4.md) · *ft*
+- [Can Trump handle the new Republican factions?](6c2f4485-b4ac-4cb0-b3f7-dac55b04d685.md) · *ft*
+- [Europol chief says Big Tech has ‘responsibility’ to unlock encrypted messages](1e6a600d-8620-4ed6-a4cd-5c454d6247ba.md) · *technology*
 - [Turow’s courtrooms, Philby’s murky mystery — cracking new crime fiction](bd61d326-3a06-4b41-b076-5814b8b1fc2d.md) · *ft*
 - [Why Europe will struggle to buy more US gas](e33d9eec-b34c-4afc-8948-dda91ccbb70d.md) · *markets*
 - [JLL can keep managing Evergrande-linked London flats, court rules](512efb7a-60a9-4a3e-af97-cc592978660d.md) · *ft*
 - [Gen Z and the rebirth of the London supper club](2cfea851-33a6-490c-a7f7-c6dbeb03a654.md) · *ft*
 - [Transcript: Tariffs past, present and future. With Doug Irwin](58ecd053-125f-43f9-9b12-010612764879.md) · *ft*
+- [EU gears up for tariffs and Ukraine peace plans on Trump’s first day](6b2f8e3d-f700-4664-85a3-f40a8ce9ee87.md) · *ft*
+- [Hedge funds: compensation scheme or asset class?](822e42dd-3c5d-473a-9a4b-bfcac3966c46.md) · *markets*
 - [KPMG probed by UK accounting watchdog over Entain audit](07a2d773-da69-4d39-bcd3-af90dbe7ede2.md) · *ft*
 - [FTAV’s further reading](739556ae-adfe-4ecb-bcfd-c51cae94eb09.md) · *alphaville*
+- [Elon Musk complains about China ban on X as Donald Trump prepares TikTok reprieve](3390a4c6-2252-4fcf-9472-29ed2ed027f7.md) · *technology*
 - [Donald Trump turbulence will test Labour](538e16e5-5223-4458-89ff-ae7499c41c0d.md) · *ft*
 - [Mid-market delusion grips UK wealth managers](8f497591-5238-41aa-8f39-18f3a913e9f0.md) · *lex*
 - [Have you joined the queue for croissant butter?](ca534f98-eb61-4dbb-bc12-80e3422abcab.md) · *ft*
+- [On the Transmigration of Souls review — John Adams’s 9/11 tribute remains painfully relevant](743e1cd5-3268-44f8-9b17-06abbac5d374.md) · *ft*
 - [Weak UK demand for electric vehicle charging sparks investor alarm](1de60a98-565f-4e45-aba4-894fb0d2e0f5.md) · *ft*
 - [Trump and the contest between two visions of democracy](4ba6a193-0619-41e3-a37f-4ef3978e80a9.md) · *ft*
+- [Teenager pleads guilty to murder of 3 girls in Southport stabbing attack](31b09602-63f2-49e1-b14c-7d5707da9a75.md) · *ft*
+- [Trump and the history of tariffs. With Doug Irwin](4109536a-4c9a-4d8c-b7d8-c6a826b4d12b.md) · *ft*
 - [England’s housing ombudsman calls for survey of lead in properties](39080988-ffb9-4bfb-b182-b080d4c00f70.md) · *ft*
 - [Donald Trump return casts shadow over Davos climate talk](4ea41c1d-3e0f-4d00-9205-26d757b40318.md) · *gillian-tett*
 - [Shifting from street protests to comedy to win support on climate change](8159186c-12bb-411b-a158-a19877856e46.md) · *ft*
+- [BBC attacked over news app promotions](0ca0ec6f-8a7e-4949-ba0d-ab1a4aa9a733.md) · *technology*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](0154c1b8-2bf2-41a2-9c89-525ca05bdbf6.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](01cc66c8-0cee-411a-a729-6fead9a087f0.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](02dbb2e1-202e-4912-bfcc-1a199a970e0d.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](04835296-3346-4c51-895f-56574886bb5e.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](05967e7c-9aae-48b0-958e-2dcfe7750d50.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](08cc32b6-a17f-40b6-bbf5-f375c01fe5ff.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](0b65b52b-471c-42f4-92f4-8e8068427a16.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](0d597b33-70ba-402e-82ea-46f92d38b97c.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](0ddbabfb-f9b7-4d57-81c0-db32db0c9e14.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](11848b8c-99d7-4712-b0c0-51661afededd.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](135ab47c-e852-4a07-b28b-00313e106f35.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](1481d491-435a-418f-8161-ebc471245cf5.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](18747fb1-ba22-4541-8d6e-f7126c482d0f.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](1960d832-adf3-497c-8853-d6024d66d4a5.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](1a890aff-a3d9-40c1-8291-ba1ec01fd055.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](2024bf31-d38c-4dc7-a8d1-fa5f02bdb710.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](204ff793-76f0-465b-9ce3-b4892768ffd4.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](234c3ecf-d550-4276-9b01-71c2784b0db9.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](2571b0b8-6b11-4ab0-8a6c-b9a457a4450b.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](25b9ebf2-fe32-4aa0-b4b8-c6e9df6d5983.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](284ac643-363b-4b18-bc37-84271374afdd.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](28c810f9-7d95-41b5-9f00-bca76813705f.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](2aff8bf3-0a2b-4cbe-8b00-6ad7f55d9d00.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](2dcd7ceb-982d-4c39-94b2-d73c1daf9430.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](2e93f157-e348-48c5-a0e0-c018a1c47e9a.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](2eccdc1c-c2e8-4caf-b0d5-4762ed2f48b5.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](361bc7e9-1fdf-420c-91b4-8f56c1a538f5.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](38b84417-045d-47d4-9270-f798bb5bfcad.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](39ed1d8d-2fe9-4034-a465-4ec6f85945bb.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](3ad8b02c-8845-4c23-95e0-dc4a876ec435.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](3b0f0e2b-8fad-400c-89f7-0185e379e910.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](3ca97e90-a833-47a2-8fb9-54f662040823.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](3d635602-04d1-4f35-9528-c6a7d83317ad.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](40075958-c775-40dc-9b60-7d92fa67a456.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](423a9721-9052-4b08-8de0-65f7f68fe1b0.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](424f093c-f108-44c7-8252-cf2522408661.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](42fd39fb-e3b0-49a1-b227-d77c32a9f00d.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](46daa95f-b7c5-4214-8fc0-b5def288b2b2.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](474c8783-037c-4abb-b54d-3ef1f3e16edb.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](4d920e23-3ced-4b3c-b2de-41362c688bbc.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](51f0a9e8-654b-41c0-8f30-2015eb28f2fb.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](5650830c-b8d0-497c-a1f6-96b221cf030d.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](56eb0df4-f993-43f6-a0bd-b0a9868591ec.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](57bbda67-6149-4d92-80c4-4a4d6795caf5.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](5ac827ad-583b-4abe-8613-41873ee85354.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](5ce66a21-628e-4e5e-a22e-07785951f850.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](5dd2c80a-66b4-4433-ad6a-7a9de96a07c0.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](5ebcc107-2a24-4e78-9228-3aa1bfa070cf.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](5fbb86ea-32ff-4a50-bf49-44c7d42e5707.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](60304bee-391e-45e4-9375-7a90a635f10e.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](60d7eab8-7908-46a3-8cf7-66832e5f0d5d.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](6247f5ee-6621-4173-a92c-a68a5679f403.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](673dc0a0-4f3a-4489-9c19-f1316e749579.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](67c806a1-1738-4ae9-9cf7-843a4cb9284a.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](6959246d-fb76-43f9-bcb0-f94eafa1d355.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](696c2157-27fd-486a-b560-5f72a8ebdd54.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](6a4d1ba2-2af5-4e92-bb84-8001ef1e5bf0.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](74db1921-5631-4f33-bb7f-708cc1d895c9.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](75237350-0c1d-4d96-88e0-62dc65aac38b.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](777c1a38-8354-45cd-8b65-66c09cdaeb7e.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](7dc43a6c-3a8f-4160-a1c8-ce0d2599c681.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](7f2661b5-fd45-45c8-998d-903afc26ed2f.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](80e1df40-a2c3-4e9f-a0dc-c63da58d2bcb.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](81956475-b1e7-4658-aeb4-608d4775e5f5.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](81ed9976-87f7-4644-ad3c-f71f331eb963.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](838f3a63-a598-4548-9374-abd94a2e2858.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](8591b303-ed24-4bb6-9d59-5e78c910495f.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](86fb764b-44dd-4171-afa2-99325dbc12ae.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](87e86438-50ce-41a8-abfb-f3adf252bd2f.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](8b720a68-3105-4c8b-bff1-0862dfc79d3a.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](8ce8ae41-8634-48d4-b52d-92a6196c436b.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](8d27a046-0969-4db6-9d9c-6da89eb5bfb4.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](8d78e03a-fef6-4c8f-899c-83399771bd11.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](96d59874-d096-4825-b809-a8d9ee5c3f0d.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](96e015b7-3abc-40a8-a471-7dcf44a4d153.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](9723d0f0-62c3-4aef-ad9e-a2313bc9744d.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](99bb4deb-78af-44fe-b6eb-ebf34fe14340.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](9bd5ba10-46b4-468c-99b3-5c7292299320.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](9d8a992f-7853-40f3-92c0-bdc4eb36519d.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](a20f5ef8-6e18-4da5-8b39-7a82578e079a.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](a329e573-46cd-4188-b090-44e00664b4d9.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](a4982962-2ad1-4b09-8f0d-3715cf4ee398.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](a5b865f8-d96a-468a-b2ab-604672812b16.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](a5e396fe-57f2-4dc5-aa46-5119a098bac6.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](a65c8a1b-8be8-4751-b842-4df5b78112fc.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](a6ced7bd-3942-4ab9-a8c1-9e19e0809153.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](ab62d992-e1fb-4530-9803-250c339d7b34.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](ac4402ed-4caa-4972-837d-9936571b7adb.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](af9cd38c-5183-417c-83c5-c918f7e2612e.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](afb2882c-62f8-4079-9db4-370c55c57edd.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](b13338b1-2a4c-4b46-99e7-8bdbd75387fa.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](b582dc59-dcd5-4ca0-ba57-8a57eeb1f85f.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](b5b3056d-7790-47d3-b1e0-17a0173e2287.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](b77b7d95-2b4a-4629-bf47-6727130b33ad.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](b86ded07-651b-4841-9c28-2cbdc8e17712.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](b9dd0c03-0d4b-40e6-a76c-4799e1f95c83.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](ba8703b0-6ade-4607-84a0-e43cff1c1822.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](bbc89b00-ddb8-487d-ace1-b51aba4e5d4d.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](bc3b96ad-9cd3-4e28-8869-85d71f802971.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](bd56c372-1b56-4e40-9c9a-7665f2cb1062.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](bdc2ff5e-86a2-4f18-a0be-0c5a0362b987.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](bea6c7e7-3a11-498b-8c1e-29b7b6fd2fbe.md) · *ft*
@@ -85,44 +167,76 @@
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](c0edc878-91d8-464a-944b-5c5a7e35393b.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](c19df41a-5ecf-4868-93d9-c9f2b00ef948.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](c27ddd45-eb67-4452-b6bb-81d7af7fe5a1.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](c2fd6030-f6ed-4684-8c53-e2a15f1a05da.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](c34ab998-c890-4c10-b458-0f5ce84ec76b.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](c419e5b5-69fb-4dd8-baf5-16ed87b489c2.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](c541a42d-08ff-4282-b5cd-99e19e680c7e.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](c745aa20-b9cb-4512-b272-6a4cf9d1bedc.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](c94b828c-0ce5-4701-88ea-5f57389fb334.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](c98a9696-1794-48a3-a72a-97b2c1e51be4.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](ccc6fc4a-05ec-4a94-a8bc-8de8249fa593.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](cd9c3c2a-5cd1-492e-8c39-39c49bda79b5.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](ce0c9887-f914-4232-9c36-9e228b4741af.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](d0b10bdb-5403-4fa5-905c-80a6861b6a1e.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](d2a0cfd7-8291-46ea-bdb3-83123c959a7a.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](d2e6f9f9-d87d-47b6-8a9d-a571f9a54852.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](d4de5480-978c-40fd-8b49-43f684b7b025.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](d5e7f7c3-0af6-45b8-b226-30762948bd66.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](d9408ebd-9ebf-4a73-9de7-5de1fb374704.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](daa00fe1-71bd-4936-8815-bd64b655a7d4.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](db7e0aff-2c48-4194-b6b2-e204eb840b34.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](dc623e17-64ef-45f6-be2e-3f9ed3d71531.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](dd911a6e-0c4b-48b2-a93c-74b4a6dc6a38.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](e370f14c-7e3b-4eca-a882-7a903bc1b91b.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](e5088d2e-4d6e-45a8-98fd-b99b012f4a9a.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](e53b958e-9451-40d2-a261-76f14320b8d4.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](e6de501a-f146-4f87-9498-ed92ae9f90af.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](e8021927-e54d-4586-b2c6-3b828ac0bcfc.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](ea17c68f-c1ac-458f-8446-9111de78c82e.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](ea6a1253-296e-4a98-8a6f-9fac6809d9f9.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](ea8a2c72-09ff-410f-a4e9-3ffcae4390c9.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](edcf1ea0-a632-4b5b-94cc-37dd4177a114.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](ee1b52dd-c34c-4b99-95ad-73c0a8b771ee.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](f1b5de91-0c21-45e0-bc17-7be93addb088.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](f9f6aeb8-6dc2-422d-95ce-9e14387c0d11.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](fbfeb21e-464e-42db-ad52-99af0fa4a095.md) · *ft*
 - [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](fd075bac-08ea-4d6b-92b9-6db25d1290f7.md) · *ft*
+- [Trump inauguration as it happened: New president sworn in and signs barrage of executive orders](ff089fa2-f516-40c9-9512-bbc189198d48.md) · *ft*
+- [Richard Nixon’s third term on trade starts today](007a65cd-f27f-4fe0-b518-daa7cb499c01.md) · *ft*
 - [Joe Biden pardons Anthony Fauci, Liz Cheney and Mark Milley](5947c98c-0fe3-4ba9-acae-7d06cd0a8a99.md) · *ft*
 - [Boris Johnson failed to provide citation for Evgeny Lebedev peerage](735ff38d-a2ca-442a-a6c0-84afe7339b1f.md) · *ft*
 - [WG Sebald’s Silent Catastrophes — literary essays on Austrian writers](fdf38a65-9458-4ef4-8631-4fb0a93afbcb.md) · *ft*
+- [A Good House review — an excruciatingly funny satire on race, class and house prices](33c9ad84-9cec-494b-8f4d-3781813c85e3.md) · *ft*
 - [Quantum Blockchain mines bitcoin with AI and we have more questions](5acb33a2-4690-4f56-add3-7e2b01530a21.md) · *alphaville*
+- [Optimism but not confidence as Trump takes control](428fc33f-1d9f-4ad7-8ca7-32baaefa6d7e.md) · *ft*
 - [IPO hopeful eToro grabs market bull by the horns](d438376f-a6a3-4c94-968a-8933b2c98b53.md) · *lex*
 - [Chess: Gukesh wins first game as world champion from the brink of defeat](38ad673d-2806-44f4-acf6-613fe9d4274a.md) · *ft*
+- [Bank of England proposes ‘concierge’ service to welcome foreign firms](b8acf82c-d97d-4205-8062-7914d9175259.md) · *ft*
+- [Five predictions for Trump’s first 100 days](67c8f174-38e4-478e-a114-97421f816f3f.md) · *ft*
 - [What’s the value of Trump’s new memecoin?](d9e383a5-b13c-47bf-9f90-e15be797e926.md) · *lex*
 - [Houthis to limit attacks on international shipping off Yemen](e38d111d-e97e-4838-9742-ca3c37fb200c.md) · *ft*
 - [Apple hit by Belgian probe over ‘blood minerals’ from Congo](bf4dafef-a61f-442b-9c4d-d87abdea86e3.md) · *technology*
+- [UK government rejects attempt to block EU law in Northern Ireland](4f6bf246-2167-4786-ab72-1dd54308ef70.md) · *ft*
+- [Weight-loss drugs reduce risk of Alzheimer’s, large study shows](015e989d-75ca-4cbe-b315-13f910e35b62.md) · *ft*
+- [Companies should step off the quarterly report treadmill](a26e4424-df9b-48ec-aaa1-29fbcedc8d4e.md) · *ft*
 - [Dollar slides as Donald Trump shies away from immediate trade tariffs](70a8d5d0-b4ca-4993-8c66-3fcdcd22500c.md) · *markets* (equities)
+- [Multimedia opera lights up New York’s Prototype Festival — review](f60a7919-7c28-4883-8874-332f7d80372b.md) · *ft*
 - [Trump-backed crypto venture to extend token sales after raising $1bn](eda5c422-992d-4879-a376-141c68851aef.md) · *markets*
 - [Donald Trump says he will withdraw US from Paris climate accord](cc7f60ea-6f42-49d0-8fde-5151e170c780.md) · *ft*
 - [Falstaff, La Scala review — a balmy, burnished revival of Verdi’s comic masterpiece](afe28168-5409-4e82-bbf6-0c2719ce5170.md) · *ft*
 - [Donald Trump vows new ‘golden age’ for US as he moves to unwind Joe Biden era](8e507320-d381-41b0-9513-cc97e2e9d4e9.md) · *ft*
+- [Plans to fit out 40 hospitals in England will run into next decade](872cbb04-e152-4edb-93c3-672c7709f766.md) · *ft*
 - [Rachel Reeves backs plans for looser limits on mortgage lending](8356a66d-b1ad-4a67-8c7d-e97f4acc0098.md) · *ft*
+- [Trump’s inaugural regime change](e5acf9fc-05de-4486-8f80-8783b6466422.md) · *ft*
 - [America enters the second age of Trump](8f83d780-a36c-4c37-a742-a15e8f8f0cf5.md) · *ft-view*
 - [‘He is power’: billionaires line up for Donald Trump’s inauguration](52ca150d-35c9-4a73-a366-f5b323fcf2a4.md) · *ft*
 - [And the winner isn’t . . .](2efb82ac-e856-4d84-b208-9863438a8e71.md) · *alphaville*
 - [Shares in world’s biggest offshore wind developer tumble as US woes deepen](eb76f15f-ef22-4b93-b5ea-329679e96a66.md) · *ft*
+- [Donald Trump delays tariffs but warns against ‘corrupt establishment’ in first address](9a78898f-6939-471a-9752-470f6b1ca41e.md) · *ft*
 - [UK ministers poised to approve expansion of Gatwick airport](215573e1-241e-429e-8289-c00d78b9123b.md) · *ft*
 - [Raiffeisen liable for €2bn charge after ruling from Russian court](063dce32-e973-4f39-a8fa-2c5a8eeb6b6a.md) · *ft*
+- [FirstFT: Trump renews tariff threats sending shockwaves through global markets](660b35f7-32f5-4998-b473-1589dfba4fbc.md) · *martin-wolf*
 - [Ursula von der Leyen warns on ‘fracturing’ global economy after Trump tariff threat](0d3be29f-db87-4496-9501-686f1a10f515.md) · *ft*
 - [Rachel Reeves intervenes in UK car finance mis-selling case to protect lenders](fcba5c39-b696-4e22-9f20-9654f2f40170.md) · *ft*
+- [Trump’s 2025 inauguration: the President’s speech in full](ec641ea8-43db-46c7-bdfa-c31d79a40984.md) · *ft*
 - [Correction: hedge fund gains](689cdbc2-e867-40db-a7b5-5bb3f7489104.md) · *ft*

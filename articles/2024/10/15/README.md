@@ -1,6 +1,6 @@
 # 2024-10-15
 
-163 articles · [October 2024](../README.md)
+165 articles · [October 2024](../README.md)
 
 - [Letter: A few caveats about ‘new and rare company model’](d020e1ba-db5c-4a31-b918-5158ffb18387.md) · *ft*
 - [Letter: Google should take heart from break-up of AT&T](14d03c77-b0d1-43c8-9c9e-baf0d08e6a9d.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Obsession with pylons shows the UK has its wires crossed](e414a15d-ee6d-4e2c-afcf-2d38760e7046.md) · *ft*
 - [‘800lb gorilla’: luxury brands battle China’s hit grey-market app](4d3e4325-7f80-4768-a2a7-d8a28a795f28.md) · *ft*
 - [Ishiba’s election gamble: Japan’s train-loving PM fights to keep LDP on track](29e50cb9-3d66-4323-acac-83fb52374372.md) · *ft*
+- [Insurers embrace climate change investments as catastrophe costs mount](28bbd550-76f2-4207-8d25-91f8be26972d.md) · *markets*
 - [Buzzing Milan aims to entice London’s bolting non-doms](d5b92850-fb62-4a42-8d86-ea3f255f0dc1.md) · *ft*
 - [The rich should beware their staff biting back](f0c367c0-fd77-4654-9b0c-8373d67b565d.md) · *ft*
 - [Pressure builds on Beijing to boost economy](1978e478-d851-4432-b8ad-ecd6141681a9.md) · *ft*
@@ -164,4 +165,5 @@
 - [UK ministers pledge crackdown on rising car insurance costs](1164c540-ac3f-4ae4-b646-6668cbd89e2c.md) · *ft*
 - [Wealthy non-doms lobby UK for Italian-style tax regime](72a27d71-eb56-4c92-b9f0-555a54644a19.md) · *ft*
 - [Letter: If only gilts were as easy to trade as US Treasuries are](b5572a04-317a-473d-bf58-6a6fc4a56e5d.md) · *ft*
+- [Investors should be wary of Tesla’s robotaxi hype](85cf9283-faa6-4409-ad33-0ebbc1b87da5.md) · *technology*
 - [General Sir Mike Jackson, 1944-2024](dc4e2b30-08ca-4bfe-b37f-dda1b5b75ee2.md) · *ft*

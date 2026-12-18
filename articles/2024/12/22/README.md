@@ -1,6 +1,6 @@
 # 2024-12-22
 
-53 articles · [December 2024](../README.md)
+68 articles · [December 2024](../README.md)
 
 - [Sunday Number 72: News Puzzle](cb95ea28-09d1-4d4c-8016-4f9e194f32d3.md) · *ft*
 - [Australia’s social media ban for under-16s faces fake ID problems](d9ec13e2-4501-40ec-99fc-994ea07684ca.md) · *technology*
@@ -16,6 +16,7 @@
 - [Trump and the power of Mar-a-Lago](b7f29a6e-4db8-4e08-a1a5-092ffb2fec37.md) · *ft*
 - [Donald Trump’s transition team seeks to pull US out of WHO ‘on day one’](e6061ed5-2703-4b8a-9948-a557aaaf52c2.md) · *ft*
 - [Lessons from a cultish London bakery](73682eef-dd4e-4131-91b8-7a8c18b1d599.md) · *ft*
+- [Accounting firms fear discrimination claims under US licence reform plan](fe2b6605-798f-4720-85b1-930d70acaa72.md) · *ft*
 - [How the US can overcome China’s gallium ban](85c875f7-f7c7-41d6-b635-fd7a51074a34.md) · *lex*
 - [Google’s push to re-establish lead in AI boosts investor confidence](3a3f8c9f-90fd-4e2f-94c4-b9977438e911.md) · *technology*
 - [We Three Kings — popular carol has been subject to mischievous variations](e7a31a82-6507-48b2-9a8e-812435851845.md) · *ft*
@@ -26,11 +27,14 @@
 - [How 2024 reordered the Middle East](b1d663ec-058f-4f3c-83be-eb8131069416.md) · *ft*
 - [Germany set to investigate warnings over Magdeburg attacker](df017b42-22f9-4db8-b51c-7b087863a943.md) · *ft*
 - [Palantir and Anduril join forces with tech groups to bid for Pentagon contracts](6cfdfe2b-6872-4963-bde8-dc6c43be5093.md) · *technology*
+- [Harland & Wolff sale will mean losses for creditors and suppliers, interim chair says](66860727-e8a4-4380-92e4-50e3750a25ba.md) · *ft*
 - [Donald Trump names critic of Federal Reserve chair Jay Powell to top economic job](1f17dd93-3a99-4bba-92f0-cebf888424dd.md) · *ft*
 - [Elections and inflation loom over holiday season](fe33c5f5-67d9-4262-b950-f44f080e5e38.md) · *ft*
 - [Putin meets Slovakia’s Fico in rare visit by an EU leader since Ukraine invasion](df17f533-e7ee-43d6-bde3-d131b6d7bf5a.md) · *ft*
+- [New blow to official UK data with fall in responses to GDP and inflation survey](e28f7adf-929e-45e9-ac37-0fbce678e52b.md) · *ft*
 - [Spotify executives cash in as streaming service stock price soars](d7ecd25a-e827-49b0-b19a-fed96fe7e0b3.md) · *technology*
 - [Nick Candy vows to help Reform disrupt British politics ‘like we have never seen’](9a983fe5-ae56-4fe3-aeff-746cf0a455ce.md) · *ft*
+- [Syria’s new government ready to run Isis detainee camps, Turkish minister says](0eca1ff2-c4d1-4cb3-8076-6622795a32f3.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](0bab8f96-f31c-4d53-9e83-569f3b8dc042.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](0c0cade3-1a42-4424-8b81-653e8bf726f3.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](186472a8-c6f5-45c2-8c3f-aa9bccced851.md) · *ft*
@@ -39,19 +43,30 @@
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](27e4b539-94a4-49ba-a438-ea5240c95fe4.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](29b5162d-ad43-4120-ba19-814518a0944e.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](3202959e-6339-4991-a425-279f0270fd64.md) · *ft*
+- [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](328e978c-53ba-4394-83d5-542ac7dc1692.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](50fc2d98-d5b3-475e-a613-90975603a9d4.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](5e84d571-ed6a-4534-b414-04931b147d1e.md) · *ft*
+- [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](6b984294-d1cd-4952-b0c3-b6c2c32367eb.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](7756a674-35a3-4825-9323-27f8e4782b33.md) · *ft*
+- [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](77f6bafc-4868-41ed-98e0-591968627d66.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](838370e0-3ec6-43f8-9939-e36062f0276e.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](8c223115-0edd-4960-8a9a-5db905ace57b.md) · *ft*
+- [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](8fad981d-c7f2-416b-955a-6ed5317f199e.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](91ac195b-11d0-4faf-ac52-ac00723a9719.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](960c2cef-233b-40ff-b6ca-c6c4eab2c2b0.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](97a9c8e9-524c-4c81-85cc-75203740382e.md) · *ft*
+- [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](9a92aeb1-15ce-4f75-a837-d63f4433a6bb.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](9e269241-0371-4e3f-9058-5872acbcf239.md) · *ft*
+- [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](a4d83a19-1fdd-4aa9-9d23-44581b474d6c.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](b1f967c3-e3e9-42e5-97fa-1c758645cbb6.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](b769b602-dc61-4d38-9eca-e5bc3f16a040.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](b7cb24d5-fa27-4e2b-aafe-9eff36a91acd.md) · *ft*
+- [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](bdeedf81-1fa5-4197-81a5-cea21db96c56.md) · *ft*
+- [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](c89a66fc-fd33-490e-9701-a1e0a3a43d5f.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](f1a9fef0-f533-4a6b-96df-a477038b801f.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](f3e0e256-ed93-498f-b9a0-8613bf576431.md) · *ft*
+- [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](f47121c1-df61-4b6b-9536-4f29d6c6d32a.md) · *ft*
+- [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](f56aeda9-d18a-468e-b3d0-acb416b20c4b.md) · *ft*
 - [News updates from December 23: Matt Gaetz accused of paying for sex and using drugs; France’s new premier taps Lombard as finance minister](f65ac35f-6364-4ed2-8032-fa45db7036c7.md) · *ft*
+- [Starmer must agree youth mobility pact with EU, says business group](0e1bd2e0-bdfe-4dc0-a1ac-229fda3e88a9.md) · *ft*
 - [FirstFT: Honda and Nissan outline plan for $54bn merger](f02949c7-691a-4e58-be99-776d50cebce4.md) · *martin-wolf*

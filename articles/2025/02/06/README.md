@@ -1,17 +1,156 @@
 # 2025-02-06
 
-13 articles · [February 2025](../README.md)
+152 articles · [February 2025](../README.md)
 
+- [Letter: Weather report](14dd8db9-f4c8-41a1-abbc-1a0ce653cebf.md) · *ft*
+- [Letter: Why bankers disqualify themselves from CEO roles](9ff3f298-b531-4814-9647-abb8c46e8c4f.md) · *ft*
+- [FT Crossword: Number 17,968](40bf3463-cbec-445d-90cf-1dd48795dd24.md) · *ft*
+- [Letter: Fallacy at the heart of America’s tariffs strategy](ca2a8559-c283-43df-9d92-95ffa27dcecf.md) · *ft*
+- [UK peers decry ‘abject failure’ in FCA’s plan to name and shame more firms](bdbeee55-1ef8-4967-98eb-cb2667e2baba.md) · *markets*
+- [Keir Starmer pledges planning reforms to boost UK nuclear power](8931c051-8f64-4253-902d-015c62e408c1.md) · *ft*
+- [Tesla vs Hyundai: why investors should look more at the Korean company](9974cda4-4e30-43bf-be49-25246a512712.md) · *technology*
+- [Letter: Imagine your pension pot was underwriting HS2](e54f9045-980a-446f-9ddd-07fd6f676796.md) · *ft*
+- [Letter: The City is uniquely placed to help poor nations in debt distress](ed381c2f-0ad0-426e-83db-e28ff6a025e9.md) · *ft*
+- [The pastor and the president: the religious hardliner backing South Korea’s Yoon](b26ac806-08e2-4224-a6ea-5e702f4147fa.md) · *ft*
+- [Trump tariffs will lead to US brand boycotts, Jim Beam owner warns](058b8e6c-7cd0-49be-9bd1-9a4388cbf971.md) · *ft*
+- [Hottest January on record shocks scientists](b5d18aa4-92b0-45a5-8c31-4ec2646ff700.md) · *ft*
 - [Does the Waffle House Index work for more than storms?](9674a599-37df-4b36-add9-14f72021b2ce.md) · *alphaville*
+- [EU pushes ahead with sprawling AI regulation](6c16cf33-c17f-4475-b4cb-39a5d807e2cd.md) · *technology*
+- [Trump sets his sights on Gaza property deal](9a5cb7c7-45b3-4f87-91d9-84c60adbb70a.md) · *ft*
+- [Russian billionaires Fridman and Aven sell Alfa-Bank stakes in bid to overturn sanctions](9aa2025e-0976-4624-bd80-9c5e7e76482f.md) · *ft*
+- [Trump tariff tracker: US trade, markets and the economy](1902feb4-9c1c-4c90-ba6b-235e89fda784.md) · *ft*
+- [Trump tariff tracker: US trade, markets and the economy](2c473393-35fb-479d-8bba-236a1a98087c.md) · *ft*
+- [Trump tariff tracker: US trade, markets and the economy](b76db3c7-ba1b-4097-ba0f-9b7fec46a12c.md) · *ft*
+- [Can Elon Musk Rule the World? charts the rise of Trump’s ‘first buddy’ — TV review](999441c7-9e35-40f0-80fe-abf93d215c10.md) · *ft*
+- [The zippy genius of Ellen Hodakova Larsson](bbdf6226-b2e1-46f6-af26-53c32fc900e6.md) · *ft*
+- [US scientists must resist Trump’s efforts to tear down research](60673cbf-99d2-4428-8218-a75d2263cf5f.md) · *ft*
+- [Hands off our cash Isas: consumers push back against City firms’ proposals](3cfd8c5e-98fd-487e-9a19-49e0d6caf2bb.md) · *ft*
+- [M&G buys majority stake in European private credit firm](501c71c9-fdae-41cf-b972-366538e792e4.md) · *markets*
+- [Transcript: EU pushes ahead with sprawling AI regulation](7016b162-7983-4b3c-8167-232f27d47616.md) · *ft*
+- [Daniel Brix Hesselager: ‘I loved bringing something so historic back to life’](167bbecf-c265-45cc-9760-8ce02ce1cdd1.md) · *ft*
+- [Trump’s trade war adds to ‘clear decoupling’ on central bank rate cuts](674b751e-120e-4f0f-85ec-8ffdfcdd22e3.md) · *ft*
+- [The CMA should be nudged on antitrust, not bullied](b19f056f-0def-49de-a5ac-bdeeec5b2e58.md) · *markets*
+- [The world’s exporters search for new customers if Trump cuts off trade](465c62e3-0013-4b69-81e0-c7523ef5309c.md) · *ft*
+- [Twitter debt: the new Trump trade](6d1925d2-6057-4451-b3e9-c365ac710f1e.md) · *technology*
+- [Rapid trials prompt deals rush for Chinese ‘super me-too’ drugs](f76c2e6b-dcc4-4e2c-a007-b53330226a5f.md) · *ft*
+- [Javier Milei’s quest to defuse Argentina’s currency control bomb](34a051e3-fd97-4bd0-b3ac-d2fb613b663e.md) · *markets*
+- [How Greenland got caught in a clash of superpowers](3471657b-e143-439b-a445-5ab87e3a5c2a.md) · *ft*
+- [Russian role in buying software for EU border system probed](15412552-32e3-4ec5-afc3-074cfeac20cb.md) · *technology*
+- [Peter Mandelson’s back: the Prince of Darkness returns](085e20be-0e98-4c9b-8db7-ed52ea279575.md) · *ft*
 - [BP’s best hope might be to attract a suitor](dc868f19-5f72-4c8d-a06e-8a9a02c5f1ba.md) · *lex*
 - [How to trade the trade war](d5dfc114-ac9a-4452-ac22-3fcb61ab208f.md) · *equities*
+- [How the other half fly: inside Heathrow’s revamped VIP lounge](387933bc-f922-4f7c-b0e3-369f9d483bc1.md) · *ft*
 - [Running a deficit? Want a sovereign wealth fund? No problem!](e99b5a68-904c-49ee-8214-cf130b7a9293.md) · *alphaville*
+- [Why the EU’s deportation plans risk ‘serious’ human rights violations](22e870f7-b235-4fc4-b260-fc8f901c0008.md) · *ft*
 - [FTAV’s further reading](bd430b92-113c-437d-8569-18102ad8a4e7.md) · *alphaville*
 - [In private credit, liquidity is bad](eba10b39-843f-4bc4-9ebc-982cba06fbf3.md) · *unhedged*
+- [AstraZeneca sales jump despite troubles in China](97846d5a-ed8a-4398-a5ed-fabeaf70bb39.md) · *ft*
+- [Anglo American expects to write down value of De Beers again](813fda52-2dfd-4752-a526-6cb235682bfb.md) · *ft*
+- [Société Générale profits double after riding Trump trading boom](ea124e2e-edd7-4ae5-92e8-9ade9ed83d65.md) · *ft*
+- [Australia ‘losing on every front’ to Donald Trump’s US, warns Woodside chief](a471c4bd-0d6b-4dfb-95b1-bbda8d1227b0.md) · *markets*
+- [Kering parts with Gucci design chief after 2 years](4cc0e0d4-b460-40ba-8c79-8c1fb018d3b4.md) · *ft*
+- [Maersk chief expects no ‘massive impact’ from tariffs and forecasts trade growth](ec3a50a9-1818-497c-aed6-c4587325e92e.md) · *ft*
+- [China’s ‘lifeline’ labs and rich Asians’ crypto craze](4a4cbade-2b5a-4b3c-a90b-e09587bbc292.md) · *markets* (technology)
+- [Nissan searches for new partner as $58bn Honda merger talks collapse](75ba40d6-2e97-40d2-8d3e-df0d950178cb.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](07abff61-9485-4fa9-8a91-20bd36fcc185.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](0c3af207-c2db-4cda-87fe-5de2bdd5da5f.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](1080509f-eac1-4519-99ae-940407a084fa.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](18b599b0-9884-476c-aa46-ec5998ad0c1a.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](1fb2dcae-ae6a-4dbe-a048-e63a94cc8f48.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](26acdac1-768b-4181-b108-7e859acc0d80.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](270c2016-34c2-4a0e-a04f-9ea01be6cf28.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](2bfd16d6-2d54-46be-8936-c9e14d7948e5.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](2d2ad006-524b-443d-8654-43cd6f1e41cd.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](2e7b3fad-305b-4f44-bd7b-73c17338b0de.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](33ce5641-8dcd-4163-87e3-105c9bd03e99.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](348c5f25-98a6-4507-b2cf-c573f35994c7.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](38413087-59a3-4272-8a68-2f5fb2de0ac4.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](3a1b03cb-4807-45a4-8148-7a89e0abb3cc.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](3c9ebe65-62d7-4ec2-95f4-f67518d4f100.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](3ca85544-dff3-4243-b2b8-c1e672f8d88d.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](43b5d5fe-9563-4046-8456-6a3d77f06194.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](50884055-08c6-4a6d-84a4-bd8dbc4d4b14.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](5525e98d-a6f1-48d0-9d01-a0a22836534f.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](66bf8f0d-a30b-4400-95fc-155924c53904.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](72331263-0ce6-49bd-bc66-993530d5f432.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](73fe9014-e1ed-4dfd-851a-75e611e68c63.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](770ede73-9ea4-4506-8da2-7253ffe2850f.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](7a373317-efaa-450a-bf48-4c1a38bc033c.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](7cbcb09b-3ba4-4789-8718-c52c109e4272.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](7e249e02-c476-4f94-a443-8e9c4b4e6278.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](871d2d37-394e-4040-9472-e6ebceaf98eb.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](8a78de54-23a8-44a8-8b72-9ae9491d00a0.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](8abf8bc0-7e4f-4974-a041-c3dd9f91b43e.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](947a1ede-69cb-449b-8147-e471107aae28.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](9bbc3031-ea4b-47ad-a582-acf863a1e0b5.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](9d973746-9a44-4cf6-8e1d-c0b4d21299f9.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](9deebd97-f743-4154-9261-3a3c7f8ce093.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](9e9e04d3-9afc-4d60-9375-0ed736718309.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](9ef712d6-90e9-407e-a676-def8ff1a31c0.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](a0eb0bd1-1b29-42c0-8d29-a8aaee539e38.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](b318719b-cd03-48fc-9b17-9d9c5c581bb2.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](bce0424a-2e4c-408c-8ba7-6d377cb5f2c8.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](c027be0d-61de-47de-9852-4afbb9370fc3.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](c513259c-4d71-474c-97c7-fc55b424b562.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](c565d1bf-2418-4557-9a36-d64c0b8872b5.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](c6f198ca-d09c-438c-b8df-b4e2900e6619.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](cb9f9058-022d-4b28-87d5-890717db2d22.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](ebc86480-b792-48ee-91cb-6dc22a960e5c.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](eeb744e7-0f1b-4e60-ba01-9dc129fe6832.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](f5c8a77d-30b6-4107-9dec-424b4d4e7d2b.md) · *ft*
+- [Bank of England cuts interest rate as it happened: Base rate falls to 4.5%; economic growth forecast also reduced](fe2aa31e-07bf-47a0-81a0-d0e65e93f449.md) · *ft*
+- [Is Nigel Farage’s Reform hype outpacing reality?](faa5c4b3-116f-4f8b-ac3e-1f7d966c5fc1.md) · *ft*
+- [Tesla’s sales plummet across Europe](ea2329e4-b4bc-4e2d-be34-e9a8ea31129c.md) · *ft*
+- [Brussels to exempt most EU companies from carbon border tax](c6102135-eefa-488f-81c2-4aa8eaf95644.md) · *ft*
+- [Tories vow to ban permanent residence for migrants on benefits](66f690b0-e565-43fe-ab04-5b8e7b48f8db.md) · *ft*
+- [Pernod Ricard cuts sales outlook on tariff uncertainty](3aa077ac-3947-4e50-a753-d0890dc5f133.md) · *ft*
 - [Trumpian uncertainty: the calm before the storm?](502f45d1-d34a-45d0-bbae-b3b2a746010c.md) · *alphaville*
+- [Marco Rubio shuns G20 meeting in South Africa over ‘equality’ drive](fad1d92b-1ec5-4128-b129-91f4687bf548.md) · *ft*
+- [Palestinians fear their Donald Trump nightmare has begun](473a32b1-57c4-4224-bc74-beef04b05424.md) · *ft*
+- [Long Friday: Chez Panisse-level genius, in Newcastle — restaurant review](a2c219aa-c8d7-408c-9fcb-1658c0827980.md) · *ft*
+- [Could the world decouple from US trade?](4fd61434-01a5-448d-b3b8-2857c059e698.md) · *martin-wolf*
+- [‘Neutral’ rate not driving monetary policy, say ECB officials](2e49c08c-e5c9-485a-a793-a70358e09f2a.md) · *ft*
+- [America the apex predator sharpens its teeth](1a6929fa-f674-4915-996b-e0728203674a.md) · *ft*
+- [Transcript of FT interview with Olli Rehn](43bce770-aaa5-49a2-ad10-bb62e81bcd0b.md) · *ft*
+- [Trump amplifies the transatlantic economic divergence](d8aaf83b-f307-4efe-b564-9309fe8ecf21.md) · *ft*
+- [China appoints ‘wolf warrior’ ambassador to manage affairs with Europe](3b608fa8-1af7-41a2-bd71-31c2eda33dbf.md) · *ft*
+- [Looking at Women Looking at War — a chronicle cut short by Putin’s invasion](bf5b22f7-917e-4ee5-aabe-93e47154db04.md) · *ft*
+- [‘Self-inflicted wound’: Trump’s tariff chaos threatens US energy ambitions](f4353f06-472c-4fd1-8001-f0db1e9adebd.md) · *markets*
+- [Dovish BoE officials cut rates in the face of hawkish forecasts](1e4ea6a4-fbc8-4fd1-a9fd-7571eb8c0aea.md) · *ft*
 - [Tonight we’re going to stonk-punt like it’s 2021](14135d5e-6b50-4767-a9dd-781c268e8366.md) · *alphaville*
+- [Overstretched healthcare should welcome the rise of the AI body scan](97d947de-17ff-4ddb-846c-233b2ee58e11.md) · *technology*
+- [September 5 film review — retelling of 1972 Munich Olympics massacre raises urgent ethical questions](656b2738-eedf-4060-b8e7-b781eb54570e.md) · *ft*
+- [Labour cannot afford to look like the status quo party](6b68dd38-0cfa-4504-83dd-c56b28c764f3.md) · *ft*
+- [Canada’s Bombardier delays forecasts as tariff threat looms](9c265922-d8cc-49ec-8119-238ebc7d1c1e.md) · *ft*
+- [Evelyn de Rothschild left bank after sexual misconduct complaint](6f8883f3-e298-4a89-9e62-30f838fb97f1.md) · *ft*
+- [Donald Trump’s proposal to take over Gaza threatens decades of US policy](3e6e3bfd-9175-44a8-af41-bbf76b987f8d.md) · *martin-wolf*
+- [Bank of England halves growth forecast and cuts rates to 4.5%](84ad6c85-2cae-4509-928b-c7ff2514238f.md) · *ft*
 - [Back to the Future: NIRP edition](6c0a289d-3213-4e9a-9e14-6e6897a51119.md) · *alphaville*
+- [Eli Lilly expects to beat profit forecasts on obesity drug demand](10ecd0d6-7dda-43f9-aded-fb860b2355ed.md) · *ft*
 - [GSK is emerging from its long convalescence](8efdb1c4-d558-4753-b224-70b1f3d4322b.md) · *lex*
+- [UK film and TV production jumps as Hollywood bounces back from strikes](662e931b-c5c1-4837-ab4c-8422952e6fdd.md) · *ft*
+- [Head of UK financial ombudsman quits unexpectedly](4d36ac2a-beef-4505-94c1-97f907a257e3.md) · *markets*
 - [Temu’s business model is here to stay](515ccb21-723f-4e77-b8cc-5c604ef74310.md) · *lex*
+- [Elon Musk barred from accessing US Treasury payments data](097b286f-376e-40eb-8804-69a6d217803d.md) · *technology*
+- [HSBC in £15mn pay package talks with CEO Georges Elhedery](b7b070f8-b418-4616-baab-590df8b0a2b2.md) · *ft*
+- [Strongmen celebrate as Trump aid freeze hits media](10b6a51f-35d4-4f17-86ff-15bc9751f73d.md) · *ft*
+- [Marks and Spencer appoints former Boohoo head to run clothing division](f8575bbd-1be6-4caa-af3c-6a0a4ba1430b.md) · *ft*
+- [The Seed of the Sacred Fig film review — indictment of Iran’s regime dressed as crackling domestic thriller](7fc3fc8e-b786-45a0-8b56-cf5412f19a5d.md) · *ft*
+- [The Parisian vintage emporium that dresses Rihanna and Zendaya](41f46407-06fb-40ec-b2a6-3de219c1643d.md) · *ft*
+- [The Fire Inside film review — ferocious boxing drama subverts the sports biopic](b00cdc0d-1823-4e2b-8e90-d4508a4b7849.md) · *ft*
+- [Ideas on how to tackle the staggering rise in the UK benefits bill](2ea29e77-3347-47d8-88fa-b2d1ddc57270.md) · *ft*
+- [Republican attorneys-general say Wall Street firms underplay China risk](14a93b43-219f-4128-ba95-68ee0efc10d2.md) · *markets*
+- [Saudi Arabia’s high-wire act wobbles amid Trump’s Gaza gambit](a6d68bbf-6907-4840-b7b9-1271c462de54.md) · *ft*
+- [L’Oréal boss says it is ‘crunch time’ for Europe to boost its competitiveness](33b307b8-2d72-482a-83d8-a3371db7d3c7.md) · *ft*
+- [FT quiz: the week in news](4d3990fa-83fe-4842-8de7-655ad4094555.md) · *ft*
+- [Quantum computing is overshadowed by rapid advances in AI](e3e2b721-9971-47b1-aa86-f210804ebc3e.md) · *technology*
+- [Serco wins recruitment contract for UK armed forces worth up to £1.5bn](95a53d45-b5ff-4aae-b376-abcd4d4be679.md) · *ft*
 - [Britain should be bolder with its EU reset](7865baeb-772f-42e9-b6f3-aace2afe0964.md) · *ft-view*
+- [Bank of England’s grim economic outlook highlights scale of challenge for Rachel Reeves](8d3c8f8b-ea5b-46a9-b0d6-4f119081e506.md) · *ft*
+- [Making sense of Trump's tariffs. With Dani Rodrik](9f2a45ac-7a89-4094-8932-e8459c9bbfe9.md) · *ft*
+- [Citigroup hands out 8,500 year-end promotions](e76fa73f-db61-412b-85b3-6a99d2a389e2.md) · *ft*
 - [Will Trump’s tariffs make Europe great again?](58d16cb7-2646-47d4-b309-8477e6d1897b.md) · *equities*
+- [Amazon to spend $100bn this year in AI drive](e5536a67-ed2d-4dfd-94a7-e9a518f4a73c.md) · *technology*
+- [Transcript: Will Trump’s tariffs make Europe great again?](ea32a35d-da29-407e-a60d-30b9e04dea1a.md) · *ft*
+- [FirstFT: Big Tech lines up $300bn of AI spending](f52c659b-296d-4c5f-b92c-392f552574e2.md) · *gillian-tett*
+- [Donald Trump seeks to close tax loophole enjoyed by private equity groups](3487e2b5-d18e-4f49-b45f-44eede3dd4c9.md) · *markets*

@@ -1,20 +1,46 @@
 # 2025-04-03
 
-18 articles · [April 2025](../README.md)
+44 articles · [April 2025](../README.md)
 
+- [Apple and other US tech groups hit as Donald Trump targets suppliers](638ea01a-1d4c-4c60-9b68-0d9ee2c836fc.md) · *ft*
 - [Reciprocal tariffs: you won’t believe how they came up with the numbers](e025d7e6-512d-4e82-9c25-7900b94ac153.md) · *alphaville*
+- [China in the age of Trump 2.0](02a025e6-cc99-4c76-91f2-9c2912e858e1.md) · *ft*
+- [The Yale Center for British Art remains as fiercely contemporary as ever](4e249a2d-24e1-4f5b-ad35-7df8e6386de6.md) · *ft*
 - [In shaky times, investors should hold their nerve](7f38e24b-4947-4806-a88b-51aa0ae231b3.md) · *equities*
+- [38 Londres Street — in pursuit of Pinochet and a Nazi war criminal](701376df-6959-4aaa-aa53-f02b0fcf41c0.md) · *ft*
+- [Donald Trump erects a protectionist barrier around America](311cb6fd-b6bb-42cf-a19f-d9bf2e89d9a6.md) · *ft*
 - [If times feel uncertain, it’s because they are](8c12b567-9ec7-4988-8c9a-b192b6f5daeb.md) · *alphaville*
+- [Transcript: China in the age of Trump 2.0](1dacd561-7fc7-4c26-972f-4f780774d64c.md) · *ft*
 - [Trump goes for shock therapy](ff14c367-f9f9-433c-bc4a-dd80a2d204ac.md) · *unhedged*
 - [FTAV’s further reading](f171905c-9035-4fe0-8253-2afeea9445dd.md) · *alphaville*
 - [The stupidest chart you’ll see today](c4f9c7f6-0753-4458-840e-bcde1b74ae7e.md) · *alphaville*
 - [Wall Street analysts anguish over ‘Liberation Day’](f5df7652-c3db-4332-8b29-7037d9f74180.md) · *alphaville*
 - [Dollar drops as Donald Trump’s tariffs stoke economic fears](331399ce-fae8-4c92-a8c5-8cc805341baf.md) · *equities*
+- [Hungary to leave ICC as Benjamin Netanyahu meets Viktor Orbán in Budapest](06530b01-4e95-4841-a99a-31eff3b00972.md) · *ft*
+- [Welcome to Litchfield Hills, the smart set’s anti-Hamptons](74af0cc1-f6de-4fe7-a15e-0d9ee8b5de31.md) · *ft*
 - [Trump’s new rules (of origin)](3a5170a8-7cae-4d8d-88f7-97c817f3aa57.md) · *alphaville*
 - [‘Beware a dollar confidence crisis’ — DB](7664bc1e-9551-430d-b64b-ccae1b7d1916.md) · *alphaville*
+- [Trump tariffs day 2 as it happened: US stocks fall the most since pandemic; S&P 500 sheds $2.5tn in historic market cap wipeout](05ceaa89-06fe-463e-8a73-53280007d4bd.md) · *ft*
+- [Trump tariffs day 2 as it happened: US stocks fall the most since pandemic; S&P 500 sheds $2.5tn in historic market cap wipeout](1708144a-e5ea-46a7-b4c5-35a89c52e943.md) · *ft*
+- [Trump tariffs day 2 as it happened: US stocks fall the most since pandemic; S&P 500 sheds $2.5tn in historic market cap wipeout](1715cf78-6b52-46c1-9b6d-f677928eded2.md) · *ft*
+- [Trump tariffs day 2 as it happened: US stocks fall the most since pandemic; S&P 500 sheds $2.5tn in historic market cap wipeout](48715461-8f86-48af-9256-7e83c3b8675a.md) · *ft*
+- [Trump tariffs day 2 as it happened: US stocks fall the most since pandemic; S&P 500 sheds $2.5tn in historic market cap wipeout](4b138f75-7728-4e30-adf9-55230f63d221.md) · *ft*
+- [Trump tariffs day 2 as it happened: US stocks fall the most since pandemic; S&P 500 sheds $2.5tn in historic market cap wipeout](4eef38d7-d439-40a4-85f5-382b7916952f.md) · *ft*
+- [Trump tariffs day 2 as it happened: US stocks fall the most since pandemic; S&P 500 sheds $2.5tn in historic market cap wipeout](50178c62-d4a2-4afd-8537-9d5e47f934c5.md) · *ft*
+- [Trump tariffs day 2 as it happened: US stocks fall the most since pandemic; S&P 500 sheds $2.5tn in historic market cap wipeout](59a2a9f9-9d7e-4ef2-8596-f2238b8f94e6.md) · *ft*
+- [Trump tariffs day 2 as it happened: US stocks fall the most since pandemic; S&P 500 sheds $2.5tn in historic market cap wipeout](59c6dccb-4f93-452b-9b7a-2bbc8d98886d.md) · *ft*
+- [Trump tariffs day 2 as it happened: US stocks fall the most since pandemic; S&P 500 sheds $2.5tn in historic market cap wipeout](614921f5-1228-4189-ad24-25419b54d261.md) · *ft*
+- [Trump tariffs day 2 as it happened: US stocks fall the most since pandemic; S&P 500 sheds $2.5tn in historic market cap wipeout](8a72c62c-20fc-43cb-8000-f062b323d3cd.md) · *ft*
+- [Trump tariffs day 2 as it happened: US stocks fall the most since pandemic; S&P 500 sheds $2.5tn in historic market cap wipeout](8d224074-f7b2-46a9-a8e6-60ac0ce4ba8d.md) · *ft*
+- [Nato chief says any US pivot from Europe would be ‘co-ordinated’](22f2fb8e-44ba-4c5c-9b9a-999854e5f221.md) · *ft*
+- [US tariff shock underscores the instability of a shifting world](70faaac9-a9c5-4654-87fd-8b52792d486f.md) · *markets*
+- [McLaren to merge with British EV start-up Forseven in radical makeover](263f469b-c113-4631-b974-1968323469ce.md) · *ft*
 - [Queasy Irish banks are opportunities for strong-stomached investors](58a68e1b-3ac7-4d90-bc3c-141040320507.md) · *equities*
 - [Why does Trump’s tariff explainer reference a paper it doesn't cite?](bbaa8daf-b7b0-4dca-bc23-c2e8eee6835d.md) · *alphaville*
+- [Puma replaces CEO with ex-Adidas sales head](1d67d34e-3e0a-485d-8dfb-0e2006d63289.md) · *ft*
+- [UK cuts portion of foreign aid budget spent on asylum seekers in Britain](3b4af602-b103-4f15-a949-01a3500bb301.md) · *ft*
 - [O dirang, Donald?](069d0a5b-af56-41bc-8c4c-f554ad735366.md) · *alphaville*
+- [Jeep and Chrysler maker Stellantis to furlough 900 US workers](2a6e388e-d4b6-4774-8c47-76dcb13e14b9.md) · *ft*
 - [America’s astonishing act of self-harm](21454c08-8e1c-4335-84f9-ef2d0e1aeb14.md) · *ft-view*
 - [How to sift through Trump’s retail discount rack](28ca2070-e4dd-4d20-a1c6-bdc66e71d035.md) · *lex*
 - [The American consumer’s identity crisis](c3459e20-93d4-4e7b-b005-b9d2595100b6.md) · *alphaville*

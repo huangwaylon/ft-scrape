@@ -1,6 +1,6 @@
 # 2024-11-29
 
-125 articles · [November 2024](../README.md)
+145 articles · [November 2024](../README.md)
 
 - [Letter: Musk’s bizarre role recalls time of UK clean-up tsar](9445b723-ac68-4200-b492-c71fda15541d.md) · *ft*
 - [Letter: India’s toxic smog problem has some clear solutions](fecabb76-8e6c-4751-b1ed-cc249a093449.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: Even bulls may go cold on bitcoin in a nuclear winter](42f8a050-02e3-493e-b2ad-3b1915fadc1d.md) · *ft*
 - [FT Crossword: Number 17,907](6e29aec1-5e21-45d1-b95d-4922c7e18401.md) · *ft*
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](05a53fa3-bc63-4238-81e3-8688f0464f23.md) · *ft*
+- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](14252d27-9191-4ff6-83b7-c77cffcde71b.md) · *ft*
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](1e52e675-e9da-42fc-846b-fb90d371fc5c.md) · *ft*
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](2183abfd-0cea-47ef-8412-3be96451a2d1.md) · *ft*
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](24618fd0-8d10-4d35-9c64-d77b2f69f492.md) · *ft*
@@ -19,6 +20,7 @@
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](4c7edc01-11ac-4568-a409-15f6f4cd9531.md) · *ft*
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](4dd13088-5e70-42ad-85db-f93810599e74.md) · *ft*
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](50b1a466-436f-4659-80b1-9005f463d373.md) · *ft*
+- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](5bb97422-8f2c-41f3-b873-43b3d1c7d85c.md) · *ft*
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](6b12875d-63e5-409a-ae61-2180b46ff43f.md) · *ft*
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](73bbeac6-390e-44b9-881d-0004ddb5179e.md) · *ft*
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](7eb2af7c-c435-4b05-9381-48219c57f87f.md) · *ft*
@@ -28,6 +30,7 @@
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](ae70f677-3001-4da0-8a35-08c5e8b38b8b.md) · *ft*
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](c2f96f13-1ba5-4f4a-9c6b-47d99262264d.md) · *ft*
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](cd9e8823-c5bd-43fc-b9d9-645af59a9a8f.md) · *ft*
+- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](d4184b7d-fb99-477f-8e17-a62345b88b43.md) · *ft*
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](dc34b02c-9bf6-434f-b773-3c75fbe98505.md) · *ft*
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](e191de34-98c0-4463-8d4a-af461f693d6c.md) · *ft*
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](f1288dab-46bb-4aed-9238-be00add55a19.md) · *ft*
@@ -35,9 +38,15 @@
 - [Letter: African start-up hurdles dwarf Europe’s complaints](b4cc7a32-7b3e-4fcb-b501-898be9b5cb11.md) · *ft*
 - [Letter: Rightwing attacks on BlackRock are a red flag](b351a9f2-da0d-4145-ba65-0dbc61b8151d.md) · *ft*
 - [MPs begin debating assisted dying ahead of landmark vote](b958ede4-cea9-4a46-b10d-804adcc8acd1.md) · *ft*
+- [Letter: Practical must not trump principle in assisted dying](5dc5a3a1-7f80-4160-814f-2afb80c6e234.md) · *ft*
+- [Letter: Public grants to fill climate finance gap are overdue](015092f9-1db5-4d90-8046-8f0bb3a02d56.md) · *ft*
 - [France’s bond market sell-off](5f295473-77ba-4b08-a423-84bad3d31ed3.md) · *markets*
+- [Is there such a thing as too much parental leave?](2f469825-5d9d-47be-94d9-2483464a0f55.md) · *ft*
 - [Rise of ‘kidults’ means toys are no longer just child’s play](3ec941ae-58cc-43bd-94e7-7358a88bc678.md) · *lex*
+- [Chinese bond market grapples with ‘Japanification’](d299727e-41a1-480b-a44d-780b290bc3c0.md) · *markets*
 - [Wise rebuked by European watchdog over money laundering controls](db1fa3d5-ebe7-4612-b8b2-d4ea3f1e1027.md) · *markets*
+- [The Big Question: who will be hurt the most by Trump’s tariffs?](89868b02-c71e-4cb2-be06-f39231a19afe.md) · *ft*
+- [BHP’s need for copper prompts speculation of fresh Anglo bid](5b44bf5f-c8c7-4e2c-8fbc-f727ea442e81.md) · *markets*
 - [Slow Horses, Black Doves and the long shadow of le Carré](1de9b832-3b17-419d-bd4b-ca1aaa2ec4cc.md) · *ft*
 - [Strive Asset Management expands into anti-ESG direct indexing](53c5cc45-b961-4425-92fb-902729ac2f1f.md) · *markets*
 - [Donald Trump’s corporate picks raise conflict of interest fears](be99aeda-24f1-4b3f-9eaa-c62b7025773c.md) · *markets*
@@ -47,14 +56,17 @@
 - [Japan’s pub king turns to fast food as customers ditch boozy nights out](fcb6f95a-f24b-40fb-937b-82f83387c14f.md) · *ft*
 - [How to Feed the World — environmental food for thought](1f89c6af-abd4-4874-81d1-fae9d3a92a11.md) · *ft*
 - [France should heed the ‘grumpy mum’ warnings on debt](a617ea88-c6bd-4ed6-afae-7a5ae476d7d9.md) · *markets*
+- [Zambian-Welsh filmmaker Rungano Nyoni on tackling taboos on screen](722fca1e-b6bb-4045-8053-606da19fa2de.md) · *ft*
 - [Death threat deepens rift between Marcos and Duterte dynasties](f9b37976-c82a-46f9-9b31-59f1755f83a8.md) · *ft*
 - [Can Slaughter and May fend off the Americans?](fad54d66-32fa-4d1f-8e57-5233ed9a2df3.md) · *ft*
 - [Fox News reaps benefits of Donald Trump victory](d441c2a8-ba3f-4534-bd0f-30bc1f4ae044.md) · *ft*
 - [The opera cloak gets a stylish update](cfee44e2-152f-4476-9a12-5fcb9d0c4156.md) · *ft*
 - [Smithfield: last orders for London’s historic meat market](67e02eb0-e6b8-45b2-b23a-4585330ea7d2.md) · *ft*
+- [Letter: Google’s antitrust case raises searching questions for Chrome](afb621af-c318-4450-b599-e15e91e0555c.md) · *ft*
 - [Ireland heads to the polls as Trump’s tax threat looms](322c32f6-1bc6-4197-819e-f940d8d424cc.md) · *ft*
 - [Keep vaccines out of politics](513171a3-c809-4773-b8cc-a3b3ed1a5cf5.md) · *ft*
 - [Prius-style hybrids could be sold after 2030 in loosening of UK’s EV rules](dbbeb784-bc1a-4a38-b075-9da2109ec51a.md) · *ft*
+- [Joan Snyder: ‘I started to believe that there is a female sensibility’](5dfe546d-f6ac-4c09-9aa0-8fde5ee98e15.md) · *ft*
 - [‘I look like a design serial killer’: Queer Eye’s Jeremiah Brent talks taste](dafd229f-92f6-4e33-b262-0fdf3f5fc6fc.md) · *ft*
 - [Elon Musk: the ‘wild card’ in Trump’s dealings with China](e2ecd4fa-d41b-4563-b747-c3de8ec48c30.md) · *technology*
 - [‘We are striving to recreate pub utopia’ — the rise of the backyard boozer](a1dbb84e-2002-4abd-ba26-31c558fd4230.md) · *ft*
@@ -81,24 +93,29 @@
 - [Talabat raises $2bn in Dubai IPO as Gulf flotations shine](75dbb660-473b-4a87-96b0-1055ce314068.md) · *markets*
 - [UK mortgage market perks up as refinancing burden eases](8c37be18-791e-46fa-a06d-19cdfd15ff0f.md) · *ft*
 - [I’ve had my fill of Black Friday bargains](b6794a3f-2e4e-4b70-a889-c870d7cbca64.md) · *technology*
+- [Trump-linked crypto founder eats $6mn banana on stage](76289406-300d-4e6c-8401-aa30d4a8f4c7.md) · *markets*
 - [FTAV’s Friday charts quiz: nightmare edition](553bedd1-2db8-4c88-9c3c-205947acbebb.md) · *alphaville*
 - [FT Weekend Quiz solutions](1ba1af98-39d9-4f20-aa01-2517cef64b00.md) · *ft*
 - [FT Weekend Quiz: Friends, Andrew Lloyd Webber and JM Barrie](4a222faa-2d71-4144-87eb-240171ae7e48.md) · *ft*
 - [Relocation nation: the Americans moving to more politically aligned states](6d6fabe3-6b2a-4d46-b192-052749f9075f.md) · *ft*
 - [What Trump’s energy department has in store for investors](6ef3e0cc-bfef-4c6a-aea6-68136ea33e22.md) · *markets*
 - [FT Weekend Magazine Crossword Number 719](013804c4-9ff5-41c7-aa34-f94a3e757e8c.md) · *ft*
+- [London funding shortfall puts 2,700 Met Police jobs at risk](771b3f87-6166-4a43-9804-9eed39b305d0.md) · *ft*
 - [Jacqueline Lamba: the forgotten Surrealist](1fa9ef94-5aca-43e4-bfb1-73a381535e2e.md) · *ft*
 - [Ukraine’s Dmytro Kuleba: ‘If it continues like this, we will lose the war’](6137b633-c3b9-4703-8840-6191388e4092.md) · *ft*
 - [Russian victory in Ukraine would ‘embolden’ Moscow’s allies, says UK spy chief](ad00a9dd-0292-4603-b816-8b0abdbc9419.md) · *ft*
 - [UK M&A activity sweeps market with £5.3bn of deals](29fcb26f-abd1-47eb-8566-8009df9bd37f.md) · *equities*
 - [The epic spectacle that is the bitcoin juggernaut MicroStrategy](45d7c547-f686-4162-bfc3-56d609003bbb.md) · *equities*
 - [Syrian rebels launch strikes on Aleppo](6d1bc655-94f7-4e89-9bf5-5b02ce51e424.md) · *ft*
+- [How the car industry is exposed to Donald Trump’s tariffs](3d21261d-6c58-4487-9191-1c848df9fde9.md) · *ft*
 - [Rap group Kneecap win legal battle against UK government](c54616b6-30c0-4fa9-b02c-fb312c465e0e.md) · *ft*
 - [German liberals in turmoil over ‘D-Day’ plot to end Scholz’s coalition](bfd2126c-4384-4311-abbf-6b2d1df1de12.md) · *ft*
+- [Europe’s centre right pushes to reverse 2035 ban on petrol cars](61a769cc-478e-4935-9c22-10600710afd1.md) · *ft*
 - [Charli XCX celebrates the spirit of ‘brat’ with a superb London show — review](399a5ed4-899e-4b84-a8ea-b81981445043.md) · *ft*
 - [UK MPs back bill to legalise assisted dying](724d0dfc-2ea5-4085-be24-67ad69ed9176.md) · *ft*
 - [Keir Starmer to meet Greek PM amid hope of progress on Parthenon Sculptures](e1333f50-54b6-4139-acd7-850d6274935a.md) · *ft*
 - [Lebanon’s displaced return to find ‘scorched earth’ after Israeli offensive](80d18e3b-8a7a-4f4d-8125-fed20790bb7d.md) · *ft*
+- [Romania starts vote recount after reports of irregularities and ‘cyber attacks’](86bc1dc6-6fd0-4f7c-bbb6-9299c70411a7.md) · *ft*
 - [Markets will have to get used to Trump’s mercantilist mindset](6c95004a-a569-4633-9eab-88479bcbc086.md) · *gillian-tett*
 - [Bessent descent](5c400887-b6e4-4f0a-832d-85108fd49185.md) · *ft*
 - [Rome rules out decree to counter UniCredit takeover bid for BPM](fe9049d9-613c-48de-9316-d9d7bbdda11e.md) · *ft*
@@ -107,6 +124,7 @@
 - [Laila Gohar wraps up the food of love](20139660-31af-4a3d-bd83-30e5392da888.md) · *ft*
 - [Petersham warns it may close Covent Garden outposts over rent dispute](f040ea0d-c350-438f-ae44-9491ab7e2103.md) · *ft*
 - [Fuzzy job numbers need fixing](40580c20-6622-4e23-b830-4d0286472f00.md) · *ft-view*
+- [‘I completely changed my mind’: How UK MPs backed assisted dying bill](ef659e76-388c-4bb2-9de0-6d7be5666b1c.md) · *ft*
 - [Trump offers Britain a challenge on security](88ad6c9a-2ec1-4d4a-99b4-09c9f2975b27.md) · *ft*
 - [Stand by for financial instability](3963b783-00da-44df-a45b-39b54b9f7c78.md) · *markets*
 - [Stockpickers: Airlines fly higher as consumers get the desire for travel again](b0652ba7-01a4-4357-ae0d-83d9dcf02a65.md) · *ft*
@@ -116,6 +134,7 @@
 - [What can convince more consumers to buy EVs?](806a46a6-443b-4381-a14b-6ccd910672ee.md) · *ft*
 - [Letter: New York newsstand has me tickled pink on price](85fbade6-b1c0-4a73-aee1-4071386d8a28.md) · *ft*
 - [Letter: Wave a wand to really get the party started](b6998db5-7cee-42a9-bc9b-a6bb91ebbd25.md) · *ft*
+- [Letter: Thatcher’s energy policy underpinned her success](95065e26-4de5-44dd-853c-8a88ff7b0578.md) · *ft*
 - [Letter: Diversity and inclusion rule in the natural world](bb12978f-b1cb-4d86-a6c5-ed1340f9bee4.md) · *ft*
 - [Manchester United hope Ruben Amorim is final piece in football jigsaw](7d73aaa2-f37f-42f4-8735-b1bd5bc667d4.md) · *ft*
 - [Letter: Heat pumps are more ubiquitous than you think](c5af82e3-3d2d-48b2-bcca-a255eca5cb14.md) · *ft*
@@ -123,6 +142,7 @@
 - [Letter: Jaguar has kept pace with German rivals on quality](2863e33f-023e-4905-96f2-524b53bd0410.md) · *ft*
 - [Letter: Retirees save government money on social services](bf95ece9-c7f1-412a-a981-7cdc0043ad9e.md) · *ft*
 - [Letter: Gaye gave the US national anthem a unique spin](8881eed1-6391-4a2e-ba3a-a9478a4be635.md) · *ft*
+- [Letter: Merkel was a beacon to all freedom-loving citizens](42f7b99f-3319-47a4-b194-ec41227c0774.md) · *ft*
 - [Letter: Roosevelt’s memory may oil cogs of conservation](3fedc8d1-a2c3-41bb-a715-b5ae2837292a.md) · *ft*
 - [Letter: Bus crash model points to bigger failings in public services](979d9300-bec2-4ad7-b068-3b1162bac064.md) · *ft*
 - [Sinn Féin takes narrow lead in Ireland general election exit poll](5f0a593f-b42f-4b21-b890-ec5d52538638.md) · *ft*

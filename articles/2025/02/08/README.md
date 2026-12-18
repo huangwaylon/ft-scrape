@@ -1,5 +1,46 @@
 # 2025-02-08
 
-1 articles · [February 2025](../README.md)
+42 articles · [February 2025](../README.md)
 
+- [FT Crossword: Polymath number 1,321](504c5225-422c-4c02-855d-9cfd1d9b3d36.md) · *ft*
+- [FT Crossword: Number 17,970](6a07652b-bbce-4a39-89fa-59ac480fc3ce.md) · *ft*
+- [Donald Trump revokes Joe Biden’s security clearance](9860cba8-f018-452f-9181-6e37695dba50.md) · *ft*
+- [Swamp Notes: How far can Doge go?](f2c34614-f3f8-4c34-8a85-7773737a5f27.md) · *ft*
+- [The HTSI SS25 style special](e6b50ab2-4a32-4299-9086-54aa29c5cb64.md) · *ft*
+- [Tech vs finance: the social wars](caee37a1-cc84-408e-bfa7-b4f30790a29d.md) · *technology*
+- [Scottish cat flap pits SNP against pet power](bf06ca6c-4909-4db2-b735-5e140fec2fbf.md) · *ft*
+- [Mexico tries to tame ‘monster’ cartels to please Donald Trump](ad53b687-f344-4240-b669-5bc249821553.md) · *ft*
+- [Europe’s biggest vet group considers London listing](e362b07c-7f48-44bd-beb0-ad20fdee2338.md) · *markets*
+- [The perils of running a cute Italian restaurant on Valentine’s Day](bda5cb4e-51d0-4a3c-aaed-821257aa83d5.md) · *ft*
+- [From the rugby field to the boardroom](2675d4ce-6112-469c-85e3-0f3afba48ef8.md) · *ft*
+- [Surge in advisers buying UK government bonds for clients](005522c9-aa35-4048-b2b6-fdc3f552a311.md) · *markets*
+- [How will a weakened Iran navigate the turbulent future?](6d6a4c63-9da7-4019-9805-f52d6532a117.md) · *ft*
+- [What is to become of the Great British Garden Centre?](4986c7f3-8999-4456-a8d8-04aae1ca913e.md) · *ft*
+- [Why Noah Davis is the greatest American figurative painter of his generation](7b966254-652d-48ce-822b-7f0dfb056a02.md) · *ft*
+- [The Aga Khan IV, spiritual leader and entrepreneur, 1936-2025](56d5e4a2-d115-4f74-96e1-cc4170827b50.md) · *ft*
+- [The real threat to American prosperity](4e3f1731-3d63-4b31-88ce-c3f5157d8170.md) · *ft*
+- [Oscar nominees Fernanda Torres and Walter Salles on Brazil’s 1970s junta and ‘resistance through affection’](e202043c-c8e6-40e7-bfe3-2aa618de64fe.md) · *ft*
+- [Arctic Supremacy](d2e507d5-638e-46a3-9977-f87f6d71b125.md) · *ft*
+- [In search of the spirit bear](16e2fb9a-3aa6-448d-accb-ecee70d25fd5.md) · *ft*
+- [Eye-opening Italian white wine in Alto Adige](d21f2924-fabc-49de-9cf5-f42e8b01fc63.md) · *ft*
+- [Bridget Jones — the ‘frazzled Englishwoman’ look is back](dbb49315-799c-454e-b3f2-76d2feeb6782.md) · *ft*
+- [The subversive power of joy](7a3ec7a9-0162-4d70-9379-d0892a01aa54.md) · *ft*
+- [The secrets of mastering opera’s most demanding role](83ca3225-1f20-4799-b06d-a4426e6db2a8.md) · *ft*
+- [Now more than ever, AI needs a governance framework](3861a30a-50fc-41c9-9780-b16626a0d2e8.md) · *technology*
+- [Trump should not take bond investors for granted](5d697901-af9e-43da-909c-6f9e0f963bcf.md) · *markets*
 - [House of Gucci needs a spring clean](e37639f8-e3d1-43f8-881f-0c49fe05d185.md) · *lex*
+- [The tyranny of ‘teenage wellness’](94967c67-d4b5-4787-a0ec-83cff7ee069a.md) · *ft*
+- [10 days with the US Coast Guard on the new Arctic front lines](3dac20ca-a42e-4da9-97ae-32555581fa06.md) · *ft*
+- [Donald Trump pauses tariffs on low-cost parcels in US-China trade reprieve](70c9e877-6e4e-47fc-a36e-a074fa92b82b.md) · *ft*
+- [Is the NBA facing its LIV moment?](1afe78e4-9333-4a64-849b-e8e8f0f39a38.md) · *ft*
+- [Three hostages and over 100 prisoners released in latest ceasefire deal](05e34d31-3890-40eb-858d-5cd82ec10970.md) · *ft*
+- [HTSI editor’s letter: introducing fashion’s vanguard](42ec3053-7399-4106-8dd9-228faf931ab2.md) · *ft*
+- [Flirting with the far right](4aae97d9-13e4-4b9c-8c59-089ee261da10.md) · *ft*
+- [Narendra Modi’s BJP wins in Delhi polls for first time in almost 3 decades](33f4e738-b336-4835-8426-f203ef06f002.md) · *ft*
+- [Mobile operators look to satellite technology to end ‘not spot’ plague](50a57312-77c9-4210-87b1-fc47adc66b91.md) · *technology*
+- [Federal judge blocks Elon Musk’s access to US Treasury data](33fc209e-761a-42b5-99ac-b6ed131452c5.md) · *technology*
+- [Europe’s emboldened far right lauds Trump at Madrid rally](ffb098ed-60da-4015-b58d-543941c30e1b.md) · *ft*
+- [Canada’s trade minister visits Brussels in bid to boost mutual commerce](bcf6153b-e5e8-4180-b338-793e13520a60.md) · *ft*
+- [Trump has not decided whether to back UK’s Chagos Islands deal](b865a55c-3ced-4c01-a3da-751b0f7a4ced.md) · *ft*
+- [Activist hedge fund Elliott builds stake in struggling BP](0fe68734-0a90-4824-ba84-8a3cd39a0bc3.md) · *markets*
+- [Scientists warn Trump’s $4bn funding cuts will harm US medical research](028b2df3-2120-490c-a6a4-8af571305507.md) · *ft*

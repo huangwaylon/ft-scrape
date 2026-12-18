@@ -1,84 +1,151 @@
 # 2025-01-16
 
-80 articles · [January 2025](../README.md)
+147 articles · [January 2025](../README.md)
 
 - [Letter: ‘Otiose’ letter that perfectly makes the professor’s point](d2633352-181c-46eb-bed4-af7fe51746bb.md) · *ft*
+- [FT Crossword: Number 17,950](be60825e-31a4-4383-8724-3c16087c1566.md) · *ft*
+- [Letter: Infectious pathogens need beefed up biosurveillance](44fb00f9-1385-45cd-9086-8a646de62c99.md) · *ft*
+- [Mistral signs AFP deal for fact-based chatbot in riposte to ‘free speech’ rivals](9200122d-bb4d-4f13-b9db-4991815026b4.md) · *technology*
 - [UK house prices and property sales to rise in 2025, estate agents say](a3685bae-87df-4dcd-9777-780824c06804.md) · *ft*
+- [Letter: Case for a wealth fund to pool offshore wind receipts](1b4f1515-9aed-494e-adc6-1140e715a4c9.md) · *ft*
 - [Letter: X is already a big enough platform for Thiel, surely?](b3634f43-6c18-442c-b4bc-a3a968ba398b.md) · *ft*
+- [Nato announces mission to protect undersea cables in Baltic Sea](a07778e8-0101-4951-9347-3cd6bff7a775.md) · *ft*
 - [An anti-Japan tirade takes the US back in time](43c8832c-8200-4264-bc87-af4477131dbc.md) · *ft*
 - [Joe Biden says ‘oligarchy’ emerging in US in final White House address](262f2980-a380-45b0-bcaf-1d7d68918831.md) · *technology*
 - [Rio Tinto sees signs of stabilisation in Chinese property](c0cb0171-be13-41c2-9a7d-fa1681d87635.md) · *ft*
 - [Goldman Sachs chief David Solomon questions start-ups’ need to list](4f20fbb9-a10f-4a08-9a13-efa1b55dd38a.md) · *markets* (technology)
+- [US targets China’s answer to OpenAI with trade blacklisting](c61b361e-d6fd-407a-8737-55a341b9fa4d.md) · *technology*
+- [Transcript: Israel and Hamas agree ceasefire](6b0b683e-5c12-44c1-a808-e106ccbbb200.md) · *ft*
+- [Does the Trump administration pose an existential threat to Canada?](81b741cd-750f-4ee6-a6ac-9090ab077f39.md) · *ft*
 - [Israel and Hamas agree to ceasefire](8570acfc-6d4e-4c67-9ffc-b0d045cd11e3.md) · *ft*
 - [Citigroup racks up £1bn bill for Canary Wharf tower refit](89737101-d2de-4c56-9340-e0ee8297cd34.md) · *ft*
+- [Ardian raises largest fund to take advantage of PE exit drought](915e5503-546c-4689-9241-33b4a3f5912c.md) · *markets*
+- [What Asia’s top art collectors are buying — and why](6fb7f921-db5c-4990-89f8-3789a3f7e324.md) · *ft*
 - [Keir Starmer says UK will play ‘full part’ in guaranteeing Ukrainian security](3fc6a380-962e-4958-a185-4749597a998a.md) · *ft*
 - [Governments are changing in Serco’s key markets. So is its CEO](55289c1e-ea2a-4f26-b405-1e0bf8ffe4ab.md) · *ft*
 - [Guy Taplin: ‘I never think of myself as an artist. I just make these wooden birds’](1e2d06fe-1d55-400f-87f6-783866c08d5f.md) · *ft*
 - [Five great fitness gadgets for 2025](a41d418b-8906-4363-a4a3-09c5eb773faa.md) · *technology*
+- [Has China already reached peak oil?](341f0aaa-7173-454c-89fd-103287625d38.md) · *markets*
+- [TikTok’s rivals can expect revenue and user gains if US bans app](82ad95cb-6b7b-454d-abde-e594ae4924bb.md) · *technology*
+- [How Germany declined under Olaf Scholz — in charts](be1460c6-7d10-4518-8cc3-82bda78ab179.md) · *ft*
+- [The art of cross-border deals under Donald Trump](1fcfdfdf-1552-4b56-8205-4ae3a52e544f.md) · *ft*
 - [Managers roll out record number of defence funds in Asia-Pacific](e5f0effa-b05e-499c-9092-255772b3545a.md) · *markets*
+- [Pension funds dabble in crypto after massive bitcoin rally](4146fbca-2930-41ef-965d-9cc8ea1d9aaf.md) · *markets*
+- [US defence industry braced for tech shake-up under Trump](2a8a0211-fb00-4946-b83a-e5385c2abb88.md) · *technology*
 - [House-hunters in search of ‘the real Jersey’ are spoilt for choice](f0934cb4-ba02-4dcb-a7ac-4651bc09af53.md) · *ft*
+- [Europe’s ‘super-regulator’ role is under threat](ce0d64b5-192e-48ae-a219-041874b580f2.md) · *technology*
+- [UK councils say government ‘can’t have it both ways’ on pension reform](f268173f-1bfd-4a68-abb4-42ae33311d2a.md) · *markets*
+- [Chinese citizens’ doubts grow over official economic growth claims](f9870c2a-a4cf-4875-b224-b3ebdd592a0c.md) · *ft*
+- [The cold reality of developing Greenland](6039c95e-889e-4f35-907a-2f217fafb8ea.md) · *markets*
+- [Listen to the barbarian at the UK investment trust gate](ee46a849-1eb2-49a3-a28f-fbf526e740b9.md) · *markets*
 - [Dealmakers fear cross-border M&A will be hostage to Trump diplomacy](09ecebb7-7b41-4341-b9bf-4f2bbb81e179.md) · *ft*
 - [Do Indians work too much?](96aefd59-e079-40ae-a334-03c53d02d6a0.md) · *ft*
 - [A Complete Unknown film review — Timothée Chalamet shines as a brusque and brattish Bob Dylan](8bfa0c0c-8ac3-42f0-97ea-e5f6a4281058.md) · *ft*
 - [First US congestion pricing scheme brings dramatic drop in NY traffic](c229b603-3c6e-4a1c-bede-67df2d10d59f.md) · *ft*
 - [Transcript: Does the Trump administration pose an existential threat to Canada?](ec972fb6-0c66-4fbe-bbaa-e79df0ea2d3c.md) · *ft*
 - [FTAV’s further reading](8ce03c10-ec2e-43fa-99f3-b4dfb852dc47.md) · *alphaville*
+- [How Trump’s presidency could spur migration to Europe](2287720e-355f-42d5-b30c-b531c6f29a28.md) · *ft*
 - [Inflation: still quite annoying](f45359b2-e6d7-4de6-94e0-397e02b38e17.md) · *unhedged*
 - [UK economy’s 0.1% growth fails to hit forecasts](901894ad-7a07-4002-a413-98fb490742d0.md) · *ft*
+- [Cartier-owner Richemont beats expectations as jewellery sales boom](35db99d0-76c8-4367-a533-8798713decdb.md) · *ft*
 - [Jeff Bezos steps up challenge to Elon Musk’s SpaceX with New Glenn’s maiden launch](07d118dc-0a73-4ea2-b023-1999cb6b18a4.md) · *ft*
+- [Apple loses smartphone crown in China as Vivo and Huawei outsell iPhone](f934f79c-5239-4713-a5b5-15f4e7ac225d.md) · *technology*
 - [China’s memory breakthrough and Apple’s first US chips](c6db1de0-e1b5-407d-bbd3-5a453c4ccc3f.md) · *technology*
 - [Israeli cabinet to meet Friday on Gaza ceasefire deal](5dc922d6-5a5d-4d5e-a536-f6ece5164290.md) · *ft*
 - [Lib Dems chart a distinctive pro-European course](d886f7f5-ec39-4645-a574-1d042dc5dd89.md) · *ft*
 - [TSMC cuts profitability target as cost of diversifying supply chains bites](c02fbf55-ae33-427b-8302-56529f9d5719.md) · *technology*
+- [UK gives green light to German start-up for vertical rocket launch](a5d4e308-556a-41d2-9af3-874e1e40de27.md) · *ft*
 - [Poland ‘most attacked’ online by Russia, says minister](e0e1a016-e4e0-4628-a0ac-c4a6e9d15db6.md) · *technology*
 - [Travel group HBX to test Europe’s IPO market with Spanish listing](b619c322-054d-4a41-907c-61b2cc747156.md) · *markets*
+- [UK ministers signal support for China mega-embassy in London](8ce42840-8d8d-4c2f-b242-e3e803eee64d.md) · *ft*
+- [UK media watchdog imposes robust age checks on porn sites](74181f71-a13f-4446-9e32-0a3d8293c270.md) · *technology*
 - [The LA fires: four ways to help](af92842a-24f9-4e9f-8332-ee0c17be5a01.md) · *ft*
+- [Will the Democrats overcorrect on US economic policy?](a9546fb4-1eae-4a07-bbf5-f96d7b51fdc3.md) · *ft*
+- [The triumph and tragedy of malaria prevention](2951de64-bd78-4a0b-b3ca-2b9f0f31c246.md) · *ft*
 - [What I’ve learnt from a decade ‘reviewing’ McDonald’s](16cc73bc-2931-4567-b98a-2a96de6608c8.md) · *ft*
 - [Top financial watchdog warns climate change set to trigger market panics](c907d5f7-1a85-4527-8970-d0e157138f7e.md) · *markets*
+- [UK MP Mike Amesbury pleads guilty to assault](4680e9c6-0d4a-4314-98ce-01f91325b98c.md) · *ft*
 - [The alarming contradictions awaiting Donald Trump’s dollar](1c767bed-a647-4ca1-87f9-2ade27a05891.md) · *markets*
 - [BP axes 4,700 jobs in cost-cutting drive](22454606-5b1b-492d-bb9d-e1bbb5d0043a.md) · *markets*
 - [Luxury goods groups drive European stocks to highest level in a month](abddd2a5-8496-471e-a8c8-b90e46e1a217.md) · *equities*
 - [The ‘grossly overvalued’ American dollar](b66b4de0-44c8-441d-ac2f-9d94170c5c40.md) · *alphaville*
 - [English councils face tripling of audit fees to clear backlog](57c51c95-7c89-4fce-a387-30d7ab0f0035.md) · *ft*
 - [How wildfires increase financial risk for utility companies](6d0b7edd-300d-4e66-9132-b6cf1b3c17c6.md) · *ft*
+- [What is the future of the corporate HQ?](3db51ec0-4c69-4bff-ae23-33e932deee86.md) · *ft*
 - [What do bond yields mean for equity investors?](86385452-6aab-4dcc-b2a5-46af2b9df582.md) · *equities*
 - [The Hohenzollerns and the Nazis — how Germany’s royal family collaborated with the Third Reich](285cc20d-e5a9-4722-b8f0-bc10b35c9e5f.md) · *ft*
 - [Retail trading platform eToro files for US IPO and chases $5bn valuation](0c492c61-a2ba-4314-b970-8753e34647bb.md) · *markets*
+- [Ask not what your government can do for you](ecf1786a-a2ec-46a8-a221-ee5635fb7b4e.md) · *ft*
 - [TSMC can weather geopolitical tensions](1fbd32ab-f90d-4604-9568-48afc87a8271.md) · *lex*
+- [European carmakers call for ‘grand bargain’ with Donald Trump to avoid trade war](21efa5f7-3bbf-4620-9fa0-d415b7217711.md) · *ft*
+- [‘Better than lying on the floor at home’: how corridor care became the norm in the NHS](96855c87-bf93-4753-8b9e-05ecd0dbb385.md) · *ft*
 - [Hot property: five homes in the Laurentian mountains, Canada](901e526e-8565-4c01-80c9-644d9a42ceec.md) · *ft*
 - [Morgan Stanley earnings jump on trading and dealmaking boom](7d8a6574-c1de-415d-af0c-ef1a289745ca.md) · *ft*
+- [A lesson for oligarchs: politics can be deadly](503ceb0b-651d-491c-b54e-6a0ecbb3bb09.md) · *ft*
+- [What the Israel-Hamas ceasefire means for the world](70dfffbb-579f-42e7-bd56-e0f9af98b8f1.md) · *ft*
+- [Erina Takahashi is heart-rending in English National Ballet’s Giselle — review](3003ea2b-99e4-435b-b88b-526955100cea.md) · *ft*
+- [Trump and Biden both claim diplomatic win in Gaza ceasefire deal](fb93b457-71f9-4db8-b197-b8da5148d785.md) · *martin-wolf*
 - [ECB minutes show little appetite for larger cuts at December meeting](bbc80d43-46cb-4306-afac-79d373018c2d.md) · *ft*
+- [Retail investors flock to gilts in first two weeks of 2025](77f7bce0-e418-4c88-956d-3bd26053e852.md) · *markets*
 - [Bulgarian pro-Russia party joins coalition government](82358d2c-b984-4eb8-b23c-bd346d71c064.md) · *ft*
+- [Ransomware costs at NHS provider Synnovis far outstrip profits](d2be7c65-bf44-4a7d-9791-6deafe66659f.md) · *technology*
 - [The Weather Station: Humanhood album review — subtle music charts the stages of a breakdown](82fd36a0-50e2-4447-83cc-ab46149d4448.md) · *ft*
+- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](0c705827-1062-43ac-92a0-990232375f9c.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](0e999053-6755-4711-94e8-6537a9e95f8a.md) · *ft*
+- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](101aa9b0-7792-4f60-a2f2-37fa9daa9384.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](1326b967-4227-4de3-b7a5-640c2462f544.md) · *ft*
+- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](148bb42f-fc27-480b-ba9f-a9c53f22129c.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](20e2351a-a7ef-47ad-89fd-b7652f2bfb58.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](25c94540-114e-4c1b-8d92-4c0cc4e6ef6d.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](2ea49a71-aea2-456f-93f8-b0d5f18dbb7d.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](3edacea8-fde4-498f-bf96-725f6d2ee5cc.md) · *ft*
+- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](41ca86cf-23f4-4c8f-81ef-697e16ff6b3d.md) · *ft*
+- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](4ad54f60-bdd0-40f9-9583-0ab27a33ac1a.md) · *ft*
+- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](529479c2-da0b-46c5-996d-f1785d57aa2d.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](5e1ce731-22eb-4f69-ada7-237d1451f974.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](669d6443-45c9-420c-9b6f-e6bd7872f0bd.md) · *ft*
+- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](7de9f241-6cf1-40f1-aa55-0be1e4a745eb.md) · *ft*
+- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](82693214-02f0-4918-9a86-0f6e1140ace7.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](a03f8f5e-fba9-4ac5-91d9-9dfc6e8b3020.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](a24724e3-100c-4756-9aad-0761a4bd2b5b.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](a489ff71-ef35-4fb4-8f82-d886e574f90e.md) · *ft*
+- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](ab4e0030-78b4-455f-b431-26af6dc5e9b2.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](ca3ef8e8-3737-446d-b4a4-8fc561bae835.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](d0526882-7792-4f14-a68e-cdda5ea01806.md) · *ft*
+- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](d22ff208-4afa-4d2b-9200-1e73ee1526cb.md) · *ft*
+- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](d5321d3e-a527-4554-ba2b-8b76ccb07b9f.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](e0695c64-c3ef-4f57-8979-421712e24d86.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](ecfe051f-4e26-4c33-9c43-627552430249.md) · *ft*
+- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](ff687e84-4d0a-4b10-afb8-cde84334e6ed.md) · *ft*
+- [Five stars for the Royal Opera’s Jenůfa — a pressure cooker of emotion](ecb5f2e3-7eb5-4c04-8eed-919f61d6fd69.md) · *ft*
+- [UK to launch local grooming gang inquiries](dfef8a9b-0575-42df-9af3-ca78e521ce96.md) · *ft*
 - [How Donald Trump swung the Gaza ceasefire deal](4c401fea-c2f3-4c41-b959-9e0d9aaf93dd.md) · *ft*
 - [Natixis and Generali poised to announce asset management tie-up](ae786579-c98f-4b49-9696-481363c0f169.md) · *ft*
 - [Bureau Veritas ditched talks with UK’s Intertek to seek €31bn Swiss deal](2a729200-318c-4d6a-8177-041ce54c1ac9.md) · *ft*
+- [‘A new bleeding will begin’: Gazans prepare for life after Israel-Hamas war](7ea39d10-ef0d-4691-852c-03b83d63fc1d.md) · *ft*
+- [Emmanuelle film review — randy old chestnut updated with metronomic nookie](6614f30c-c511-491a-bd0e-0ecbc08c1bce.md) · *ft*
 - [Credit scores are hazardous to your financial health](f6f71a95-9e43-41c3-9a53-f577d31832a4.md) · *ft*
+- [Vermiglio film review — rural Italian family drama of phenomenal visual beauty](9df8ff7d-efce-4eba-89ba-bbfab0a5313f.md) · *ft*
+- [Here film review — folksy Tom Hanks history lesson is no Forrest Gump](ba1a04fe-a78f-4d7a-a69a-75fff8aa462a.md) · *ft*
+- [Waymo’s journey shows the path ahead for AI agents](4f129ffb-5599-4dc8-bab5-b30ba5657ef7.md) · *technology*
 - [Starmer must be braver when it comes to growth](6f2b2dd7-1b30-4c8d-b36a-f60c2c1acba6.md) · *ft*
+- [UK housebuilders forecast growth after Labour planning reforms](0a6f0695-60f6-45b0-894e-138f90bff471.md) · *ft*
 - [Nate Anderson, finfluencer](4671d9e3-17c4-4ff0-84ac-6a1112f193e2.md) · *alphaville*
 - [Bank of America still paying the price for being too careful](02e531e6-bbf0-455e-a34a-5fc3fbe8834e.md) · *lex*
 - [FirstFT quiz: the week in news](b9cdf80f-d01c-499b-a71f-ca2e4fd651f3.md) · *ft*
+- [Apple CFO denies company enjoys 75% margin on its App Store](85c580f8-9663-4b76-b7f8-fd6820697726.md) · *markets* (technology)
+- [UK watchdog scrutinises investment trusts’ battle with US hedge fund](b8b61f8e-df24-4293-9722-dabec09ab504.md) · *markets*
+- [Trump’s ‘energy tsar’ says US will lose ‘AI arms race’ without fossil fuels](a030c7a5-39d3-4d0d-8633-354c47949ffd.md) · *markets* (technology)
 - [AI’s “relentless thirst for power”](852bc3e2-d7fb-467b-9651-077a7d09a0ce.md) · *alphaville*
 - [Britain’s imperfect deal over the Chagos Islands](2f6032c4-4c53-4b7c-97bc-46a93a3c0bd5.md) · *ft-view*
+- [American Express to pay $230mn to resolve deceptive marketing allegations](d5e9eec5-e2ec-4d47-8f9c-d3077d4258e4.md) · *markets*
 - [UK officials raise hopes of reviving Edinburgh’s supercomputer dreams](3d94234c-d911-4cab-99a2-0b5d870e1f15.md) · *technology*
 - [Neurotechnology study delivers ‘another level’ of touch to bionic hands](47b9a447-ea01-4559-a826-51f54816f577.md) · *technology*
 - [Donald Trump’s Treasury pick says unwinding tax cuts would spark ‘economic calamity’](545a0902-e76f-4f88-be4d-032b6a2c0e54.md) · *markets*
+- [Far-right minister threatens to quit Israeli government over Gaza ceasefire deal](42646652-33bc-4cb4-aaa0-fdca2bdc08ff.md) · *ft*
+- [Will US inflation ever go below 3%?](ece1a3b2-2092-441a-a6e2-e5292b167eb0.md) · *markets*
 - [Transcript: Will US inflation ever go below 3%?](05c73e9c-1cfd-4e13-99fe-be46316086e7.md) · *ft*
 - [FirstFT: US officials race to avert TikTok ban](46705db3-ffcd-4b40-b87d-116d04833e6a.md) · *ft*
 - [Mark Carney launches bid to replace Justin Trudeau as Canada’s prime minister](342e3831-d65b-4d89-a2c6-892c8f6f6b02.md) · *ft*
 - [Rio Tinto and Glencore held talks about combining their businesses](afd654e5-cb6e-4a43-adaa-488c504aa7dc.md) · *ft*
+- [Starbucks director Hobson to leave board after two-decade tenure](56e3cb7e-a241-41ac-83b9-090da96fc16a.md) · *ft*

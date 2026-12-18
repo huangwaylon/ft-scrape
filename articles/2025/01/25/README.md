@@ -1,16 +1,54 @@
 # 2025-01-25
 
-12 articles · [January 2025](../README.md)
+50 articles · [January 2025](../README.md)
 
+- [Idris Elba: Our Knife Crime Crisis TV review — BBC doc examines youth violence in the UK](ca9d9525-9593-43e3-9c20-b69c83987d8d.md) · *ft*
+- [FT Crossword: Polymath number 1,319](ac480551-ea2c-4985-9b48-8202e9b4f0cd.md) · *ft*
+- [3.4mn tax returns still to be filed as deadline looms](43e33c48-f401-4480-8003-31c661b11cda.md) · *ft*
+- [Pete Hegseth narrowly confirmed as Trump’s defence secretary](207424ee-2c60-422f-97e1-6b99ca1b5b2e.md) · *ft*
+- [Swamp Notes: Donald Trump’s ‘vendetta agenda’](7e0c3c4d-4b22-43a5-82ca-3bb2fee60610.md) · *ft*
+- [Reform UK woos former Tory donors with Mayfair fundraising dinner](084e8b7e-5b4e-4ca5-916c-63952c3c0bd1.md) · *ft*
+- [Private chef’s notebook: how to dodge the chaos of client kitchens](b076b820-9201-428d-a2fc-2c641876d57d.md) · *ft*
+- [Donald Trump’s exit from Paris climate accord has ‘huge impact’, says Brazil’s COP30 chief](3a2b087d-0e54-414b-aa3a-0f23b15eeabe.md) · *ft*
+- [Most Gen Z say Bank of Mum and Dad gifts come ‘with strings attached’](62e82137-a382-4ea1-bf57-92411ac6ff8a.md) · *ft*
+- [Bereaved people in England face long waits for counselling](9428817f-6efd-41d9-befe-cacd8eb2adb5.md) · *ft*
 - [Supercomputers: the new superpower status symbol](651339b1-bb08-4710-8fe5-7a68452ee3b1.md) · *lex*
 - [From Love Island to the outback: Australians cash in on shortage of electricians](0bef16b6-f8ab-48e6-9978-6c496ff2f19f.md) · *ft*
+- [Transcript: Swamp Notes — Donald Trump’s ‘vendetta agenda’](144d515c-b62a-4a8d-9059-6070375d519a.md) · *ft*
 - [Who’s afraid of Melania Trump?](dac5e30c-1043-4f88-9c66-8a59ecbd9b74.md) · *ft*
+- [Does a 50-something need to be brand aware?](2676fdca-931f-4b89-b6cb-2a3a5f970f79.md) · *ft*
+- [No soup thrown: meet the rebel clowns reinventing protest](4ec7af9b-e93b-4d14-876c-1b15963e05a1.md) · *ft*
+- [Cecile Richards, reproductive rights activist, 1957-2025](ebe2b217-926d-420c-b171-9ceb93001683.md) · *ft*
+- [Is private equity behind the surging cost of veterinary care?](c72d6e5b-f47a-4a99-8a6a-2390a5f42b30.md) · *markets*
+- [Couture newcomer Miss Sohee is one to watch](a060c8a6-8487-4c99-98a2-f936d55c281d.md) · *ft*
+- [The podcast bros who helped put Trump back in the White House](9f2be125-ba1b-4062-ab2d-4b2977db20b0.md) · *ft*
 - [The murderer and the journalist](ef6bd767-718e-4c60-87f2-60148e14ac15.md) · *ft*
+- [‘Explosions every day’: Israeli troops entrench in southern Lebanon](da19b07e-6be6-4afd-b700-12cab3899435.md) · *ft*
+- [Crypto is celebrating but Trump’s boosterism could end badly](8d302c79-8912-4f8e-bb1a-eea77ea0d99e.md) · *markets*
 - [The rise of plant poaching: how a craze for succulents is driving a new illegal trade](13af6c1a-9854-4420-9c15-673895c2ded3.md) · *ft*
+- [Left-wing, angry, and fictitious: Fake harassment claim shakes German Greens](724de31e-69ce-4807-aae1-1a4564c95c92.md) · *ft*
+- [The anti-Shein manifesto — my quest to buy better, buy less](aff9cb4b-dc28-44ad-b192-4f5acde03cd6.md) · *ft*
 - [The Southport case puts our definition of terrorism on trial](91fc342d-7ccb-4613-b786-90bb4e20484e.md) · *ft*
+- [The waning of active funds is drying up the IPO market](99d4c530-3223-4407-b9dd-22e64d02cb54.md) · *markets* (equities)
+- [Living the New York dream?](b76cd423-0925-4616-91c5-adc61671283d.md) · *ft*
 - [Chimney sweeps and mouse men should stigmatise the rest of us](59c79772-d956-4fc7-a0a0-1b16273188b5.md) · *ft*
 - [Introducing the wine professionals who will help rebuild Ukraine](a705d8e7-91b9-4b83-b0d8-8e71303b3ad7.md) · *ft*
+- [Bafta-nominated actor Marianne Jean-Baptiste: ‘I prefer the roles out on the margins’](135e8e14-97f3-4202-9290-1da15e1a24af.md) · *ft*
 - [The ‘secret’ back door to the world’s biggest ski area](30cd57dc-9367-4538-b317-79a553801771.md) · *ft*
 - [John McAslan’s house of two halves](25a6aafa-9d69-43b8-b431-db2eab307346.md) · *ft*
+- [The revolt against over-management](d3a4f5ac-3385-4dfc-9862-0cf264a0645f.md) · *ft*
+- [BHP puts takeover plans for rival miner Anglo American on ice](3268df66-7ad7-4d54-aca0-c470b111ef9a.md) · *ft*
+- [Revenue still rules in football](4e7c080a-ef97-46bf-a2d4-fb7e2690dca7.md) · *ft*
+- [Hamas releases four female Israeli soldiers as 200 Palestinians set free](a69a327a-7c34-45da-a7aa-a3c070ef5b9f.md) · *ft*
+- [‘Leveraged to the hilt’: PE-backed firms hit by wave of bankruptcies](e83e9bd0-399f-4b46-a980-c9b73f8eb59b.md) · *markets*
+- [HTSI editor’s letter: farewell to dry January](0a3bb3e9-6831-44a1-8a17-9d707d8343de.md) · *ft*
+- [Mistrust, grumpiness and political deadlock in France](0a87bcb2-6f65-4bc6-8172-febf9f4c205f.md) · *ft*
+- [WHSmith in talks to sell its UK high street shops](77b74660-8862-4886-9bec-919221262c01.md) · *ft*
+- [US officials push to exempt Ukraine from Rubio’s foreign aid freeze](e122fb95-ae23-4c82-80c8-c8904724131e.md) · *ft*
 - [IB TOK class. Inner worlds: a journey through the work of 13 photographers](411901ca-9735-402c-bcaa-db41bddd4569.md) · *ft*
+- [Politics class: America enters the second age of Trump](c979fbee-af1f-4d7f-987d-5f2ff0348113.md) · *ft*
+- [IB Geography class: Britain boosts electricity exports to France because of high winds](d0c97a4b-4617-44be-95e5-6e2c1cbb8fdc.md) · *ft*
+- [US High School Economics class: TikTok begins restoring US service after Trump vows to delay ban](8b0afe9a-10bc-4378-9556-c76b35f9c359.md) · *ft*
+- [CIA says Covid-19 probably leaked from Chinese laboratory](9880273c-8517-4502-abf0-e667319ea6bd.md) · *ft*
 - [Geography class: Greenland plunged into geopolitical storm](04563dc2-eb41-4f86-a934-d8d9a264b25f.md) · *ft*
+- [Geography class: China’s emissions peak in sight as solar and electric cars boom](a0dbc662-695f-4e20-be58-b8451dded516.md) · *ft*

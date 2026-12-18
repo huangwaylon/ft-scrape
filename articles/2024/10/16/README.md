@@ -1,6 +1,6 @@
 # 2024-10-16
 
-155 articles · [October 2024](../README.md)
+157 articles · [October 2024](../README.md)
 
 - [Transcript: Why the pandemic couldn’t kill the 100-hour week](ad39e933-c8ff-404f-8093-3d5ada98f2ad.md) · *ft*
 - [Elon Musk gives $75mn boost to Donald Trump’s presidential run](5c6db362-80c2-41c0-b15c-a9dd57e6ab0d.md) · *ft*
@@ -88,6 +88,7 @@
 - [ASML pours vinegar on investors’ chips banquet](a1cc449a-0454-43d5-a678-1251b5535d3d.md) · *lex*
 - [BHP chief sparks fresh Anglo bid speculation after South Africa trip](88b88ac1-4ebc-41d5-9df8-a683ed19df4e.md) · *ft*
 - [Keir Starmer and Rachel Reeves face down cabinet revolt over spending cuts](8f788cdd-d1e4-468c-a3d2-fcd9a2e0a844.md) · *martin-wolf*
+- [Prada launches into spacesuit design](da9fc2d8-97cb-48be-af38-53435de02e96.md) · *ft*
 - [General Motors increases investment in lithium mine to nearly $1bn](ebeeca69-a560-45e9-a4c9-7204bdd82e11.md) · *markets*
 - [UK counterterror police probe whether Russia planted parcel bomb](6c57e5b6-6084-4fdc-a7fd-7653a1c9d1ba.md) · *ft*
 - [Trump and Harris campaign donations: four key takeaways](4018b10d-210a-4d15-961c-4aadfcac70a4.md) · *ft*
@@ -156,4 +157,5 @@
 - [Letter: Challenge facing younger workers is surmountable](6176b492-40f8-4c40-9311-92e0142239f5.md) · *ft*
 - [Letter: Tariffs for Trump are the solution to every problem](69bc9ed7-f80e-4ea4-8fb7-db974f63e5a0.md) · *ft*
 - [Letter: Ukraine mustn’t mistreat Poland, its best friend and advocate](467527b6-956c-449c-98c7-4d0bb4ad09b6.md) · *ft*
+- [Rachel Reeves expected to target rise in capital gains tax on share sales](ce7e0abf-7db1-4451-84ae-b88d3d84c8ef.md) · *ft*
 - [Kamala Harris pledges break from Joe Biden in combative Fox News interview](cc0c8720-1481-4065-9bfb-f7cb5fdd796e.md) · *ft*

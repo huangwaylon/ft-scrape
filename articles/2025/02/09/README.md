@@ -1,6 +1,47 @@
 # 2025-02-09
 
-2 articles · [February 2025](../README.md)
+43 articles · [February 2025](../README.md)
 
+- [Sunday Number 79: US Puzzle](42b242e8-c87b-4385-a830-2c2ed8a9cb54.md) · *ft*
+- [Austrian prosecutors accuse René Benko of embezzling tens of millions](e4e00c9b-4a64-4f3d-a55e-1b8979f817ba.md) · *ft*
+- [This season, let your silhouette speak for you](d5d2e994-28a0-4a59-9924-6194e745e04a.md) · *ft*
+- [Reeves urged to resist City pressure to curb UK tax breaks for cash Isas](1dd9cf0b-f3dd-4df6-a5f1-a844f2ffa3b3.md) · *ft*
+- [Post Office tussles with UK government over ‘drip feed’ funding](e756be82-41c9-4518-bb70-83fc88d486ba.md) · *ft*
+- [ITV investors back a potential deal involving UK broadcaster’s studio arm](d13184db-9fd5-43d0-8883-1bbe8c7305ed.md) · *technology*
+- [UK property yields little cheer for landlords](5062594a-9f9f-462e-a1e4-d1fe448a7ae4.md) · *lex*
+- [US and China teeter on edge of trade war as tariff deadline looms](23ed9a9d-5902-4eac-b9af-ebc88dab9563.md) · *ft*
+- [The baffling WFH puzzle](6955033b-0ca8-49f8-857a-539e32d732ea.md) · *ft*
+- [Gulf states turn to metal trading to tap into growing demand](a6e15eef-54cc-4b80-8af9-a9e82a11158b.md) · *markets*
+- [Trump’s Gaza proposal dashes shipping industry’s Red Sea hopes](dd3d3f55-0119-46fb-93b6-418e696ab893.md) · *ft*
+- [‘What’s high tech about clothing?’ Life on the margins of China’s economic reboot](325a134b-0ca5-43a8-86ef-3a86307f8d25.md) · *ft*
+- [TotalEnergies urges Europe to seek LNG deal with Trump](50eb389a-fc0a-4178-a543-d2971b3757fc.md) · *markets*
+- [‘At risk of extinction’: South Korea’s second city fears demographic disaster](1a8920e7-6851-4f96-91bc-4327a3f0dddd.md) · *ft*
+- [Japan’s borrowing costs soar to 14-year high](59249b1f-510e-42f2-ad7e-c7c994c529f5.md) · *markets*
+- [European companies warn of uncertainty from Donald Trump’s tariff threats](61a344d0-4f45-4e16-b652-58ebca7b299d.md) · *markets*
+- [Morgan Stanley cedes title of chief Goldman Sachs rival](83ba0d71-388d-41e3-bec4-232e4368f7d0.md) · *ft*
+- [China’s inflation accelerates after rise in lunar new year demand](517fee86-195e-43f8-bed6-12d3fd3fc7b8.md) · *ft*
 - [India needs an ambitious agenda for higher growth](a0fb6ad1-4e1f-4fc8-9706-f1eb408ad443.md) · *ft-view*
+- [Is US inflation on the way down?](2d74eadc-7fef-4a2f-8564-bd673f3f1737.md) · *ft*
+- [The EU needs the courage to imagine a different digital economy](fce3f663-c6fd-4cc6-90db-ea764da2262b.md) · *technology*
+- [Germany’s weak economy has strong foundations](f9298742-4fe5-43e7-9d0d-640fb530182e.md) · *ft*
+- [Italian tycoons targeted by fake defence minister in suspected AI scam](8e911f1e-6eb7-4e8e-b4e0-3aba62575f23.md) · *technology*
+- [Advisers urge wealthy Britons to consider life assurance to reduce IHT](b7f1a198-9346-403d-8db6-26357e0a483e.md) · *ft*
+- [Donald Trump’s FBI nominee Kash Patel under fire over Shein stake](c6cda679-0bd6-47dd-a5cd-d6d7c2a5c172.md) · *ft*
+- [London to recreate South by Southwest festival in Shoreditch](8e406052-ce8f-43f8-9dbd-e09c780c29c8.md) · *technology*
+- [Namibia’s ‘founding father’ Sam Nujoma dies at 95](ade01d33-6d36-4729-8b47-d45d19dbb8ef.md) · *ft*
+- [Lessons from the US on combating mass incarceration](098315bd-2205-46f8-8c40-73c79f1978e1.md) · *ft*
+- [Donald Trump vows to cut billions of dollars from US defence spending](5800607b-f1fd-48a6-b90c-c79b25552e75.md) · *ft*
+- [China’s US tariffs become a reality](207ededc-2e7f-42aa-9ca6-327be560632e.md) · *ft*
+- [Business school professors’ picks](420846e5-a000-4e3c-9e74-90b93274b7ec.md) · *ft*
+- [Economics class: UK plans possible retaliation if Trump puts tariffs on British goods](d13e3268-4249-4f4c-8a13-4d14a9c40e61.md) · *ft*
+- [China imposes retaliatory tariffs on $14bn worth of US goods](5260a94a-df1e-4c4c-8fa9-afc80506b360.md) · *ft*
+- [Donald Trump to impose 25% tariffs on steel and aluminium imports](54810a2c-1db7-488b-ab38-7d00c2dcf016.md) · *markets*
+- [FirstFT: Trump to impose metals tariffs and new retaliatory levies](f5b39ea3-7663-4354-93bd-cb4569d17389.md) · *ft*
+- [IB Geography class: How Greenland got caught in a clash of superpowers](0fdf6252-18a0-4a55-90f1-2e734e70a3c2.md) · *ft*
+- [US High School Economics class: Javier Milei’s quest to defuse Argentina’s currency control bomb](64a654fc-daab-4327-b27c-0d3d0a23b8dc.md) · *ft*
+- [Macron unveils plans for €109bn of AI investment in France](fc6a2d7a-5ed6-436e-84a5-dda86fc258d3.md) · *technology*
+- [US High School Economics class: ‘Neutral’ rate not driving monetary policy, say ECB officials](a63e34eb-1490-4aca-947f-9a7e549ef6c0.md) · *ft*
+- [US High School Economics class: Trump’s trade war adds to ‘clear decoupling’ on central bank rate cuts](5d65af78-1a78-41e2-9b72-da04b5356661.md) · *ft*
+- [US High School Economics class: Donald Trump pulls US back from brink of trade war with Mexico and Canada](2a2fe507-a02d-4c94-9ff8-ade4028d6bed.md) · *ft*
 - [Trump’s ‘interesting problem’ with Treasuries](7757e480-6aae-4a61-986e-52a2c2690f91.md) · *alphaville*
+- [Friedrich Merz signals he is open to reforming Germany’s strict borrowing rules](1601aaa7-dcbc-4a16-ad11-4a0400f031f0.md) · *ft*

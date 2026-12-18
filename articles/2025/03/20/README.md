@@ -1,18 +1,56 @@
 # 2025-03-20
 
-14 articles · [March 2025](../README.md)
+52 articles · [March 2025](../README.md)
 
+- [Prudential says profit growth hit by Chinese bond yields](a6e4cfad-f363-4c44-8cba-470046d52ae0.md) · *ft*
+- [UK cyber security watchdog warns on future risk of quantum computer hacking](5f1659e0-e57f-49a6-ac94-cd50f6688a1d.md) · *technology*
+- [Trump releases files on John F Kennedy assasination](e5e88631-7583-4bb1-80fd-f6e0763e32a8.md) · *ft*
+- [Letter: If done right, Pisces can catalyse growth in UK private markets](594401d1-0fbd-4c5f-97c5-2432270895ac.md) · *ft*
+- [SoftBank expands AI portfolio with $6.5bn Ampere deal](235a02b0-bbb1-4f2e-a181-57a3907f36e3.md) · *technology*
+- [Copper price hits $10,000 on US tariff fears](c6eb77e4-252e-424c-8708-909be483e138.md) · *markets*
+- [UK universities face rising risk of bankruptcy, says regulator](b51294e2-bcc3-4ec7-b9f5-3c82ca76b3df.md) · *ft*
 - [Don’t call European stocks ‘exceptional’](95a4a8f5-05c1-4cd5-9923-d2efe2a34581.md) · *equities*
+- [How to raise a happy dog](4ae9d433-adab-47c5-b8f7-f7b9e978b42e.md) · *ft*
+- [‘The caterpillar’: British banks’ £50bn answer to falling rates](d58a24f7-016a-47d9-bbc7-6c62a2409db9.md) · *ft*
+- [ETF dual share class applications are top priority, says SEC chief](380cd0db-2eda-4fad-9b65-05c994a8a217.md) · *markets*
+- [Poland and UK discuss defence spending as Europe moves to re-arm](ca7e977d-b916-4720-93ab-18b5c314ff1e.md) · *ft*
+- [What will be in Rachel Reeves’ Spring Statement?](c1028069-73b7-4e79-aa46-9e2f997539f5.md) · *ft*
+- [Europe tries to fix its plumbing — and leave Starlink behind](86345e81-81c5-4906-bf57-f061a6dd14ef.md) · *technology*
 - [Retail investors take on hedge funds in Europe’s answer to ‘meme stock’ mania](82090fcb-7e59-44e0-9723-27ece61257e2.md) · *equities*
+- [Smarter rules will unlock the funds needed to pay for Europe’s security](36e3c75b-a76e-4797-b633-524f8bf2df63.md) · *markets*
 - [Is this the start of a period of European exceptionalism in markets?](012a0231-27ba-4b68-b0d4-38c6eacd7192.md) · *equities*
 - [It’s time for yet another UK fiscal event. Will the OBR fix its BoE bond-sale projections?](d5937432-ac2b-4124-b745-203aff936711.md) · *alphaville*
 - [FTAV’s further reading](787813ab-94f8-45a3-a37d-9d712b358a93.md) · *alphaville*
 - [The Fed’s uncertainty doesn’t scare markets](3458c503-6ddb-4688-a20e-4676e0b6af3d.md) · *unhedged*
 - [Cantor family values](a729ff70-316b-4477-9338-c4e9f2bce526.md) · *alphaville*
 - [Retail traders are BTFD in Tesla](cc2eda00-074e-4c9b-a807-1184b5b53a37.md) · *alphaville*
+- [‘Fiscal rules’ has become a stock phrase](d2823df6-0a07-46b6-b8f9-49dd115dcabf.md) · *ft*
+- [Herbert Smith Freehills fined £465,000 over Russia sanctions breaches](b086119d-7c0e-4532-9a77-0cf36fbf2f45.md) · *ft*
+- [London Metal Exchange fined by UK regulator over 2022 chaos in nickel market](8b1caa13-d116-4bf2-a622-bde7e7fe14de.md) · *markets*
 - [Europe is about to make its biggest strategic mistake](3cab7892-24b0-465e-a657-37aace8a1d2e.md) · *equities*
+- [Growth of women’s football held back by poor pitches](8a3746a0-5fbb-4f4f-a838-b9aad363c371.md) · *ft*
+- [How has William Morris, who abhorred kitsch, come to embody it?](47961b62-7152-492e-86d9-c2f6d17d5a6f.md) · *ft*
+- [Let Only Red Flowers Bloom — Emily Feng on what it is to be Chinese](0900e151-402f-4b4d-a0b9-911748d0304b.md) · *ft*
+- [How US energy executives are navigating Trump’s America](1ff7e6aa-984e-45f3-9885-5b197d545149.md) · *markets*
+- [Bank of England holds rates at 4.5%](6b9eddf9-662b-4b87-86bd-733a352998f9.md) · *ft*
+- [iPhone supplier Foxconn close to breakthrough deal to build EVs for Mitsubishi](b4b3e04c-a31b-4a2b-b776-b5e22bfb4b0a.md) · *ft*
+- [New flight patterns mean Gatwick will not pass 2019 peak this year](5c1175b9-affe-4a0d-88c2-a04cc2d42c07.md) · *ft*
+- [Donald Trump finds making peace is easier said than done](ad7383dc-ded1-410b-93ff-db3a1b8a8a2a.md) · *ft*
+- [Accenture warns Elon Musk’s Doge-led spending crackdown is hitting revenues](9fadd805-e572-4d36-a5df-0e142a3c6e78.md) · *ft*
 - [Japan is out of the chip race but still in the game](2b26db14-c677-42c1-808d-5366d0de751b.md) · *lex*
+- [UK accounting watchdog to review how it investigates misconduct](801cbd42-ce18-45aa-9ed7-07557dbbc6a8.md) · *ft*
+- [Hamas fires first rockets at Israel as IDF strikes reignite conflict](25ec054f-9e9a-4842-b077-c193c87cec21.md) · *ft*
 - [Yields up, (long-dated) borrowing down?](7dc191ba-2c88-4199-a5fc-8ca8762fc918.md) · *alphaville*
+- [Apprenticeships can help fix the UK’s growth problem](25c99cb3-358b-46d4-a072-918c8d6de1a9.md) · *ft*
+- [Donald Trump imposes sanctions on Chinese companies over Iranian oil shipments](2f53be14-75b3-483c-8cc4-afcc1c153f47.md) · *markets*
+- [Relaxing regulations on banks comes with risk](a318c7a7-3949-47b6-bac6-f1a5784a24a0.md) · *markets*
+- [Tesla recalls more than 46,000 Cybertrucks over safety issue](860e564b-68c6-4f81-9243-0aae2b83dd1c.md) · *technology*
 - [The Gaza ceasefire must be restored](97cf0ae7-1499-4291-94c1-6b6735961378.md) · *ft-view*
 - [The Age of Net Errors and Omissions is over. The time of Statistical Discrepancy has come](0b615f18-fcd1-447a-9ee1-2391287c9037.md) · *alphaville*
+- [America needs what Canada sells](36af242d-feca-4457-b67d-5c94b9d3c87f.md) · *ft*
+- [UK Treasury plans to monitor departments’ spending in real time](6095036b-943c-4aae-bf1e-5e913e46c56c.md) · *ft*
 - [Roofing merger shows the perks of playing hard to get](8843077e-c60f-49ae-b534-a69a27624fe9.md) · *lex*
+- [Tesla’s staff at German plant demand better working conditions](992be10f-180d-484d-8035-d692a9993b64.md) · *ft*
+- [‘Extermination camp’ discovery horrifies Mexico](ab0ea2c8-45c3-48b9-90f6-1cc9ad762963.md) · *ft*
+- [Big Four accountants attack IRS over ‘capricious’ US tax treatment of Coca-Cola](2e3070a5-ad8d-4962-9811-e257cd94911e.md) · *ft*
+- [Donald Trump invokes wartime powers to increase US minerals production](57fa8b75-6455-4c99-88f8-617b9d76b768.md) · *markets*

@@ -1,18 +1,99 @@
 # 2025-03-06
 
-14 articles · [March 2025](../README.md)
+95 articles · [March 2025](../README.md)
 
+- [FT Crossword: Number 17,992](0a5ea9fc-9b4a-4875-8f44-6f009eaebf2b.md) · *ft*
+- [Freezing health benefit would save UK £1bn a year by 2029, says think-tank](6e8561b4-1591-4b45-b945-dffbf75b2d47.md) · *ft*
+- [Global warming streak brings extreme weather from cyclones to polar freeze](e389bd1f-a0c1-4f90-adba-cf5833140877.md) · *ft*
+- [Letter: Federal VAT could cut the deficits better than tariffs](5b8a032b-2f86-466e-a9bc-d410cb2fbfa4.md) · *ft*
+- [Letter: Issuing long-dated securities is the way to fund EU rearmament](b2890a83-825d-4feb-9dc0-37a6610ba808.md) · *ft*
+- [Global bond sell-off deepens as Germany jolts markets](06fa0c14-2deb-4aee-9189-1323beb1846e.md) · *markets*
+- [A once-in-a-generation chance to see the world’s most beautiful book](8e524c94-26b6-4039-8720-8cb9175990e8.md) · *ft*
+- [Singapore’s DBS courts rich Chinese with wealth manager hiring spree](7e437ece-7c59-4ab2-ab07-ee94a52cb1cf.md) · *ft*
 - [Renault is unlikely role model for European autos](dedff337-a275-442a-82e6-e531de82468c.md) · *lex*
+- [Heroism and collaboration — two novels set in the dying days of the second world war](d6713e0e-28b1-4fb6-a1f1-ea0988c1860f.md) · *ft*
+- [Are Lisas fit for purpose for homebuyers?](6af890d5-e1db-4ce0-a92e-e9b1ccf7a748.md) · *ft*
+- [Trump administration to expand blitz against spending on consultants](8d28ac77-c0c8-494e-a07a-77c6b1de31b2.md) · *ft*
+- [Restricting power across US-Canada border risks grid stability, watchdog warns](c653751b-dab2-41f8-814e-ec4fce24b473.md) · *markets*
+- [Drop in planning permissions in England threatens Labour housebuilding target](646149e3-f551-41f8-bc73-50da3f172e2a.md) · *ft*
+- [South Africa’s government locked in budget stand-off](d6584cbf-c1fe-4ef9-b31a-cf2281ace41b.md) · *ft*
 - [US stocks struggle as ‘America First’ bets backfire](2e8109e6-d56b-4c3f-824d-2933eaff1242.md) · *equities*
 - [European investors dump US equity ETFs in February unlike US peers](d5bd3163-fee5-4924-87f1-902169ffde90.md) · *equities*
+- [A frenzy of overvaluations is undermining the property market](0f1842a6-eabd-4630-9cc5-d693a9d15fb1.md) · *ft*
+- [Billionaires race to seal a $23bn coup](50717603-5d55-4d54-b28b-939b42f07984.md) · *ft*
+- [The ex-spymaster shaping Turkey’s rise](b0d1d1ba-7689-4b65-8a54-613c0d30d4e7.md) · *ft*
+- [Microsoft drops some CoreWeave services ahead of $35bn IPO](f3d9d339-42ef-4979-bf52-89ecd699dea2.md) · *technology*
+- [Yachting the easy way: a flotilla tour of the Ionian Islands](9c892441-25b9-4d33-8cc5-1e515dabf807.md) · *ft*
+- [Transcript: The Trump bump on Canadian politics](4603ff9a-28bc-497d-98ba-502017aeebaf.md) · *ft*
+- [Why Germany’s defence splurge pushes EU allies to follow suit](3c85186e-ec34-4aee-ad3a-9f3797ba103d.md) · *ft*
 - [The UK’s inflationary basket case](259a6bd2-a416-4f71-b19b-19a5252a0d6e.md) · *alphaville*
 - [The Trump put is bad](24ac0b09-9bb2-4d40-aba4-5fb283a0336a.md) · *unhedged*
 - [FTAV’s further reading](dd666391-d56b-4699-a05d-79f34db8715c.md) · *alphaville*
+- [Seven & i set to list North American 7-Eleven store business](aa51ddce-3930-49ae-9f99-e6e629ada7ec.md) · *markets*
 - [FX traders find silver lining in geopolitical grey clouds](6df625c1-9122-4407-8d96-bdae935d9c4b.md) · *lex*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](02caf509-ae9e-4065-b01f-619810d45589.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](0d637130-eaec-4c4a-9233-d734d20dcc98.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](0ede2e02-d0ac-4dea-90d2-05b122a8a886.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](1cccf513-f636-44ee-bf86-0bc059d42723.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](26c739ef-c1d6-47a6-b410-2c04e533ee82.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](2e9a2ac6-1b7c-4eef-a481-f2a24dcecbaa.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](3b40ceba-22e0-435d-a953-1da232451806.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](47d77735-8172-4a64-b55c-ba1be6046a83.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](68413d9b-0682-4d95-b2b9-50705f9c4c56.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](6e1de653-b8f1-4f2c-8c43-512f688e0063.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](7ab9172b-fb8d-4b55-837e-3e1bf964377c.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](accd348a-ebdc-41c3-bea8-c1372d266304.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](ae26c042-7696-41a1-8348-bbe366c45208.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](b5816507-3863-45a3-a26b-624099a7db41.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](c4441cef-5966-4a8e-87f4-3d38d4d179e5.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](d4cbd99a-79e0-40b6-9541-b36244ac8431.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](d52944d2-6d48-45a2-9966-36cf0fd33254.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](e59f83b4-3c0c-49f4-9021-e2f7bd8f4055.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](faa7406f-0e2c-47d6-99cc-8e9a0f2297e2.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](fb701079-78dd-4d0d-a16b-22203aeb329e.md) · *ft*
+- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](fd1ab46c-c4c2-4478-9431-921a230431b3.md) · *ft*
+- [UK construction activity falls at fastest pace since 2020](af921f96-aabf-4cc7-8b1d-10292fb6d7d2.md) · *ft*
+- [Benjamin Netanyahu’s government seeks to remove Israel’s attorney-general](b1bbedea-f793-4dc6-a5c1-906f4a687492.md) · *ft*
+- [BP chief paid £2.4mn less last year after failure to meet targets](4cc986e5-369d-4df1-add0-f600b6f93e37.md) · *markets*
+- [Making Europe’s defence spending great again](4c15d3b7-cb0c-44bd-aa70-57672c38da31.md) · *ft*
+- [Lord Lee: ‘cut cash Isa allowance in half’](0334ad8e-a45b-4424-88d6-a2ca1bfc02de.md) · *ft*
+- [Admiral delivers record annual results as UK motor insurance profits surge](a36ee8f8-190b-470a-9584-0dfa7436fd07.md) · *ft*
+- [Swiss industrial giant says Trump tariffs will create ‘inflationary environment’](159d7cc4-f682-4603-864d-cfd3c9a1ee14.md) · *markets*
+- [Why the art trade should learn to love forensics](4c58fa73-9d47-46a6-8b03-a1aae54a7236.md) · *ft*
+- [Zelenskyy fashion designer: ‘In wartime, politicians don’t need suits’](7d9c568d-eee5-4aee-a8af-ea0b06e7eefe.md) · *ft*
+- [Poundland up for sale as owner seeks to change focus](4a343977-0705-4bdb-87fc-ecea8ffd7cdd.md) · *ft*
+- [TSMC is ‘not afraid’ of losing US chip subsidies](dd6d466d-dd2a-4345-879b-c9af7f7d47d2.md) · *technology*
+- [Melrose Industries shares slide despite rise in profits](38deced7-ab66-44f6-ae7d-7fa191e3439c.md) · *ft*
+- [British politics has yet to catch up with Trump’s new order](fc7ab685-a632-4e35-a0d8-4c9ab7c6da67.md) · *ft*
+- [Romania arrests 6 over ‘Vlad the Impaler’ pro-Russia treason plot](414d9140-05e1-4f80-83de-4d7421134f57.md) · *ft*
+- [US grain prices fall as trade war sparks fears of glut](f425b80f-e86c-4ab5-8f32-b208865acca6.md) · *markets*
+- [Turkey cuts interest rates to 42.5% after inflation falls to 2-year low](12717d17-99a4-43ff-b80b-0dd8ac04cc59.md) · *ft*
+- [ECB cuts rates and revises down growth forecasts](e4055899-0c9a-44b0-9b1a-606ef68dec4d.md) · *ft*
+- [TSMC plays its hand in Donald Trump’s tariff war](ebaa52de-028c-44fa-a6c9-dd7023979054.md) · *technology*
+- [NHS leaders warned of ‘fundamental reset’ to their financial regimes](1aa1ecba-45dd-483c-a1b1-2d2a34911217.md) · *ft*
+- [Tom Ford’s new era begins](004a1e5c-2c68-4782-ac83-8a80dc109961.md) · *ft*
+- [Euro has ‘clear path’ towards greater reserve currency use, says Eurogroup president](70565fda-ae7d-4c06-80ee-b460dc8de43e.md) · *markets*
+- [It’s in the interest of US business to stand up for the rule of law](7b88d132-756f-4e5c-ab6e-204c1b82232a.md) · *ft*
 - [US stocks sink on tech sell-off and tariff worries](eb63e440-b690-476e-a544-ee27524e90d3.md) · *equities*
+- [What corporate credit spreads are signalling on returns](ce5db4f5-de5b-4439-bd17-7f3fb51f9053.md) · *markets*
+- [US pulls out of flagship $45bn global climate finance coalition](e8b7f9cf-063b-45bc-a861-6d46047738d7.md) · *ft*
+- [Trump’s oil sanctions to hurt Venezuela’s ‘elite repression forces’, says opposition](62559668-0ada-408d-8606-a186877e51ec.md) · *ft*
+- [UK lifts restrictions on Syria’s central bank](9c777c38-b2a3-4dd5-a3b6-a3ca2b5e3e15.md) · *ft*
 - [BYD’s share sale spotlights Hong Kong’s revival](947f4f2c-da62-407e-8d02-f845986692a9.md) · *lex*
+- [FT quiz: the week in news](d3be3f89-f2ed-4d02-ae6e-53d472f218a4.md) · *ft*
+- [One of Them Days film review — SZA sizzles as a goofy dreamer in movie debut](8394f0c9-7a89-4f8f-9d8f-74efa59336ea.md) · *ft*
+- [Cutting FE college funding is not how you tackle the skills shortage](45e18081-69a2-4b0b-95e7-867456a5d068.md) · *ft*
 - [Melrose sets investors yet another non-cash conundrum](62c267ea-d494-4ccd-9d0e-5ed6233c7ba7.md) · *alphaville*
+- [Ukraine to start negotiations with US](42682d64-68a3-46c6-a543-6425be2142fd.md) · *ft*
+- [Jonathan Reynolds vows to ‘stand up’ for British steel as US tariffs loom](d610530d-d974-4c8d-9462-cfb2ef2428fe.md) · *ft*
+- [Former Wall Street rainmaker leads purge of US chips subsidies agency](21ad2223-2a7f-44d4-8004-38956597bb9d.md) · *technology*
 - [Trump has undermined US economic exceptionalism](47792d8e-33e0-4e8a-9ef1-1acc1e572d5d.md) · *ft-view*
 - [America’s big, beautiful . . . liability management exercise?](895e1b92-1de0-4ec1-b5c5-115219dbf0a0.md) · *alphaville*
 - [What’s going into your stocks-and-shares Isa this year?](a7b30418-abf2-4f7e-8908-f68ed5d0557f.md) · *equities*
+- [Ministers plan to shelve VAT tax hit on UK investment funds](8f133290-7584-4269-b2bb-0b7338190bc5.md) · *markets*
+- [Transcript: Trump dump?](d4453010-d8e1-4606-a4b7-d20588ea724c.md) · *ft*
+- [Private equity group Sycamore to take Walgreens private in up to $24bn deal](722dfbf1-82a1-435d-9f6f-8586c4f0f038.md) · *markets*
+- [Lady Gaga fails to follow her own mantra in the risk-averse Mayhem — album review](da92cd3f-43b4-41a6-bb69-5ef808de2a2f.md) · *ft*
 - [Investors push money market assets over $7tn as US equities wobble](570fc5d0-5394-40dc-ac9e-abce04bdcc4d.md) · *equities*
+- [Drax ‘misled government’ over sourcing of wood for biomass, says ex-lobbyist](b8d64846-d890-4b1e-b49d-12495f7c35e5.md) · *ft*
+- [Broadcom shares surge on strong revenue and AI outlook](d9c002df-1ca0-426f-a250-1335929a757b.md) · *technology*

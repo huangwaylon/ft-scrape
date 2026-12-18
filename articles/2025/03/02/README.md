@@ -1,5 +1,63 @@
 # 2025-03-02
 
-1 articles · [March 2025](../README.md)
+59 articles · [March 2025](../README.md)
 
+- [Sunday Number 82: News Puzzle](93626d32-5a10-49a0-9fb7-04d45ee5c5b3.md) · *ft*
+- [IB Geography class: Are you up to the 2-minute shower challenge?](085bc5ad-c50c-46cd-9914-2d32200e1b0b.md) · *ft*
+- [US High School Economics class: The jobs AI can do — and those it shouldn’t](1a47debf-6138-40cd-ac6e-05cbd53df1f3.md) · *ft*
+- [School geography class: The US is now the enemy of the west](595f9934-d6d1-47b5-a70b-f1e3e2ce66dd.md) · *ft*
+- [China’s small exporters look for plan B as Trump quashes trade loophole](3b4eb6d8-8a55-416d-8950-813288f29711.md) · *ft*
+- [Adani revives US investment plans as Trump moves fuel hopes](42ae477e-6a14-41ff-bcc4-1e61cdc23e3d.md) · *ft*
+- [Tui seeks ‘low-risk’ model through selling seats on other airlines’ flights](a44cd23d-18a9-4a99-bac2-25067b57ee12.md) · *ft*
+- [Im Nin’Alu — how Israeli singer Ofra Haza brought a Hebrew poem to a global audience](e67e2964-035e-4d1f-8bc4-b0a3272e6d7b.md) · *ft*
+- [Syrian businesses left with unwanted goods as economy stalls](5384fc95-54ed-4052-8e5c-94a79fd62090.md) · *ft*
+- [UK needs to tackle ‘unaffordable’ benefits system, says minister](9f4f8fe8-4bc0-4866-a7a0-41bc84b25438.md) · *ft*
+- [South Africa’s central bank governor sounds alarm on ‘rightwing populism’](cc67e791-286d-465b-abce-fa38ef1a4ba9.md) · *ft*
+- [Food to go? The question facing Unilever’s new ‘human tornado’ chief](a9dbb0c4-492c-4f46-b625-22e60c2a9480.md) · *ft*
+- [Cobalt prices lean into their ‘blue period’](3f227508-ba5e-48d1-af6f-167608ef55f5.md) · *markets*
+- [The one thing you needed to do last week](0f56c799-d1fa-49fa-9a23-b87b9b88cd9f.md) · *ft*
+- [Can Alternative for Germany be stopped?](68f14f5b-57ae-49b0-a709-128c678a9255.md) · *ft*
+- [They set out to document a ‘perfect’ marriage. The results were complicated](ab08503e-9b72-41aa-98a9-5fd481e141ed.md) · *ft*
+- [Donald Trump’s directives deal fatal blow to America’s offshore wind energy industry](50ed179d-a311-4ec9-a013-0a29ebee10f8.md) · *ft*
+- [Putin ally pushes deal to restart Nord Stream 2 with US backing](dc9c51ab-03cb-47ba-ad0a-09c4deed9b50.md) · *markets*
+- [NHS leaders explore private finance for crumbling estate](1947cf55-490e-43f1-a664-184a9bb81b43.md) · *ft*
+- [AI companies race to use ‘distillation’ to produce cheaper models](c117e853-d2a6-4e7c-aea9-e88c7226c31f.md) · *technology*
+- [Four great African adventures](c6a55b64-6fca-42ce-829f-9994c2b77c1f.md) · *ft*
+- [Israel halts aid to Gaza as Hamas rejects revised ceasefire proposal](7f4e9314-67a0-4721-9a11-58a6dbdb9df1.md) · *ft*
+- [UK and France to work with Ukraine on peace plan](1370b3e8-c3b5-4733-8a15-4b397d483e45.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](09b85282-0501-4089-8dd0-a522df4f1d67.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](13364521-f7f6-4b10-8cf7-25c0484b679c.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](143df877-508c-4686-9ec2-c9260cf1501e.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](16883d6c-440d-4bce-9ede-4dad2fb6056f.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](2b8e8f98-2433-43b3-b263-da93bd35455d.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](304b5212-ba85-42da-8e64-c2463b18589f.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](343c7379-3b3c-4afd-80d5-fb1060c50a66.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](3c2fc1f3-9b5c-490b-bf9f-da45551e8431.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](52d741cb-ab6a-4147-a8ca-dd9dc773c137.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](5ab06d67-556b-4063-aaec-92a9515d41c6.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](7c44bc68-427b-49c2-a620-dd468975c27e.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](907879e2-4ba6-4833-9c94-3e69edbfbac7.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](98640778-5e39-4445-be59-06187f6cb920.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](b3c780ce-84d1-4d1a-9981-663b08b1bca1.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](b8ab12c6-443d-4a7c-a1de-96c675b8c142.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](b99af8f7-5a6d-4f2e-a143-bfebd9d1d9ee.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](bff8263a-0fbc-4661-ae0d-45159bfcb38f.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](cf054c62-f62d-4f92-a2f0-58d3c4c679c8.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](d7aa24ba-a050-4783-a681-4a7f2e3125ba.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](e45fbad8-11ac-484d-bd06-fc33757e8cc0.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](e8840707-c4c9-4f4e-9d30-cf05da054fe6.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](f569239c-081a-4f25-94a1-633f4442cb22.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](ff3bd795-b5d9-4d36-aabd-4f8909dd8c7a.md) · *ft*
+- [How fast will the ECB cut interest rates?](83c9a18d-7c49-41f3-b380-f1436991801a.md) · *ft*
+- [Americans delay home improvements in latest blow to US housing market](24959793-7828-4ddc-9379-376d3590c718.md) · *ft*
 - [The US Congress is missing in action](843b18e3-7f37-4a82-8c5c-c2875a49c2c8.md) · *ft-view*
+- [Business school professors’ picks](a85e2ed9-fa20-4d4b-a1cb-bdbbfe889b71.md) · *ft*
+- [Crypto prices jump as Donald Trump names tokens included in strategic reserve](9c18e66d-6ab4-45b2-9d86-51909de2db92.md) · *markets*
+- [Arrival of US tariffs set to embolden Canada’s new leader](467a377b-be4c-4675-b04b-e634eb19b33d.md) · *ft*
+- [UK and France aim for new Ukraine peace deal as Macron pushes for initial 1-month truce](603ba62c-73b2-4e14-846d-e3825c79bf56.md) · *ft*
+- [Europe’s rescue mission on Ukraine: keep Trump engaged](40f6291c-83e1-4f0d-996f-34ed09eca175.md) · *ft*
+- [Prada edges closer to buying Versace for about €1.5bn](9a9c7b44-60f5-4db3-9667-08f3db94bec4.md) · *ft*
+- [FirstFT: Ukraine truce proposal divides European allies](44a192a9-33b8-46f1-8932-06dd57e1740a.md) · *ft*
+- [Clearlake to buy majority stake in ModMed that values it at $5.3bn](f79eccfb-b799-4b47-accd-8eb44371f57d.md) · *markets*
+- [Volodymyr Zelenskyy rejects calls for immediate Ukraine-Russia ceasefire](24357fd3-a839-4865-847f-c258933b159f.md) · *ft*
+- [School economics class. Our workless young: a scandal we cannot ignore](c1a22865-b9f4-4ff4-8167-cda4703eb05a.md) · *ft*

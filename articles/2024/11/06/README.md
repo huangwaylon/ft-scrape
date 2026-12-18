@@ -1,6 +1,6 @@
 # 2024-11-06
 
-241 articles · [November 2024](../README.md)
+252 articles · [November 2024](../README.md)
 
 - [FT Crossword: Number 17,887](e983e2e3-70bc-490e-ad9b-dd454a97eb80.md) · *ft*
 - [Letter: Going to hell in a bucket?](b355dcf7-950d-4098-81a1-babc12414e70.md) · *ft*
@@ -17,6 +17,7 @@
 - [The Donald Trump-Kamala Harris White House race in pictures](46de2ef1-e496-49a3-aa55-b1713d060b3c.md) · *ft*
 - [Republicans take control of US Senate after flipping three seats](4ef766c8-e9b1-40bd-8820-cf82625c28e5.md) · *ft*
 - [Bitcoin hits record above $75,000 as crypto industry celebrates Trump win](bdc3311d-3a29-4a3a-82e7-d646bc065dce.md) · *markets*
+- [Transcript: Do the markets even care about the US election?](71487095-f41c-43c7-936e-9fb652b0217b.md) · *ft*
 - [Are you sitting on a Ladybird goldmine?](292f003a-bef3-4611-a88a-915824e2a65e.md) · *ft*
 - [Private equity’s experiment with worker ownership](e2095e0e-6bf4-4433-8a17-43793c588aea.md) · *markets*
 - [How election day unfolded in the US](c0cef181-ead4-4d5a-8477-2971bc677965.md) · *ft*
@@ -78,6 +79,7 @@
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](4ee52293-dfe1-4010-9c9e-23d9acaa89c7.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](56cb1961-4f51-4e55-b5a8-c48d1a378d9d.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](5a00a415-657b-4384-8231-98edd9304a94.md) · *ft*
+- [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](63129cfb-bbe1-46ce-a5ed-6326b6523983.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](7b49ab1d-12c8-4ba2-86e3-6710bf2c1964.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](8448c81f-a78b-483a-be95-b26b23681311.md) · *ft*
 - [US election 2024 as it happened: World leaders congratulate Trump, Republicans’ control of Senate swells](8d48a5f7-83cc-4c83-a20b-3221f686d541.md) · *ft*
@@ -138,6 +140,7 @@
 - [What does Donald Trump’s victory mean for the Fed?](0b6f229b-825f-489a-9e1d-f3d7b93c0591.md) · *ft*
 - [The Democrats threw away a winnable election](dfdfadb3-c933-4516-a35d-ecb5d6b69c2f.md) · *ft*
 - [You tell us: US voters chose Trump. Now what?](c6857171-eaa5-42c9-8a50-3190cf717c61.md) · *ft*
+- [America elects Donald Trump in a rightward lurch](04dfd7c7-db53-4c64-881c-057b4300a83c.md) · *ft*
 - [‘Make IMOEX Great Again’](48125381-a7d2-44db-9186-5937593ff6ca.md) · *alphaville*
 - [Staff suppers: Three easy, crowd-pleasing recipes that fuel a restaurant kitchen](009b8758-8908-482e-b1a1-9b390fc761fc.md) · *ft*
 - [In Donald Trump, Wall Street will get what it wanted — and what it did not](cba9d6dd-33bb-49c4-b5cc-d2571350923e.md) · *lex*
@@ -175,6 +178,7 @@
 - [US election 2024 as it happened: Harris says she will ‘not concede the fight that fuelled this campaign’](fc7606f4-a302-479b-b95a-63418c6cf0b1.md) · *ft*
 - [Trump’s new world order](4c6adbec-3cbd-4d78-8833-ee865b113269.md) · *ft-view*
 - [Kamala Harris concedes to Donald Trump but urges supporters to ‘never give up’](b0a524ef-d3cb-4213-8d51-9776216ffad6.md) · *ft*
+- [Reeves insists she will not be ‘coming back with more tax increases’](fd33b7e8-f720-4358-bac1-8b363679adf6.md) · *ft*
 - [German coalition government collapses as Scholz sacks his finance minister](d19506c2-98f6-4e20-b626-559a22829c9b.md) · *ft*
 - [Silver Lake and Shore Capital deal creates large chain of US petcare clinics](605ad41c-61f3-45ec-a261-7e6903e157f1.md) · *markets*
 - [Irish PM Harris plans to hold general election on November 29](cdcd2acf-7c79-4b93-bde1-da404a37bd98.md) · *ft*
@@ -194,6 +198,7 @@
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](1e6256a6-a3f4-4383-8d66-9f12549d4128.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](1f336297-785c-4d40-96a4-609b10b1c147.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](20250841-cc41-4d3b-bf01-e8c5f5c19bd0.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](22aa84e4-7d9c-4fa5-aa28-7ec544d757db.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](2478c18a-bf0d-4a1b-9837-02c7a86244d2.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](26e281a0-3f74-4ee6-bfee-4f23afb3e6e4.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](31d4a57a-bd08-4053-84e8-7ec8d83dfc0b.md) · *ft*
@@ -207,9 +212,11 @@
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](51bc0bfe-1127-4556-8aa8-12f711f93414.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](54296492-6b9f-4a39-9665-353a7b31b72c.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](57eecaf9-40f6-4e08-90f2-299b5b37f773.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](59d1c42d-c037-4cb6-814b-39ba6499f15b.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](5a6b3523-e435-48b8-8a58-59e42c08b01d.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](5ce39e0b-260a-4554-980a-718dd59a868d.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](5e7cad86-5d7f-4f56-a582-7cc646ac3ba2.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](63117691-9ede-4f96-b370-b59a52f73ed2.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](6a20c380-e6b2-4886-a239-1dbc42c8f263.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](6e4b1ac5-5d2f-4bc7-bf80-df8d28c895e1.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](708d9698-d0b7-4b81-b17c-e0689b99b602.md) · *ft*
@@ -220,7 +227,10 @@
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](8847919e-244a-4fee-a395-43ea9d4ccaf9.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](8af26fe7-767b-4d59-8bc8-c999de21b04e.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](8f78afc5-45df-4c96-a43b-a47c3fb8ebed.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](939510c4-2454-4208-a113-71e9ff9211c1.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](94c705be-e4b4-4767-8f10-695c0d8ca2f2.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](99ae697a-2493-494d-9736-6be5ecd02530.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](a029569a-b327-4b90-a6dc-41e80cbae9dc.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](ad6f63e6-57c1-41a8-b64c-7d71983f0bf8.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](b08102f1-2c51-49bd-b21d-e9dcdd223c99.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](b139bcf3-1381-48af-9049-e7307a557c2d.md) · *ft*
@@ -243,3 +253,4 @@
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](ed8cc812-9270-4db7-a1ec-08f5e6cadd00.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](f57e10ea-eb77-4e95-85a6-554d3d2ce924.md) · *ft*
 - [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](f5b30d33-b27f-48f7-afd4-642cc89505ff.md) · *ft*
+- [News updates from November 7: Fed cuts rates by a quarter point; Biden urges Americans to bring down ‘temperature’ in politics](f8c86ff6-b531-4f98-be8b-19449377125c.md) · *ft*

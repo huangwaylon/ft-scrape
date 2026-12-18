@@ -1,9 +1,11 @@
 # 2024-10-24
 
-167 articles · [October 2024](../README.md)
+178 articles · [October 2024](../README.md)
 
+- [Letter: Blink and you’ll miss it — the UK’s tech vision](c061f64a-7b9c-4a41-9543-5378287ed33c.md) · *ft*
 - [Letter: The obvious solution confronting the chancellor](14005a67-cc05-49e6-ab6d-a883799e49ec.md) · *ft*
 - [Letter: Prisoners’ dilemma](9184cfb6-ef28-4c60-8fdc-c2a650988903.md) · *ft*
+- [Letter: Starmer displays ignorance of Australia’s constitution](90fd1ddc-1c44-49e2-921c-cd9a2d8a5dd1.md) · *ft*
 - [Letter: Tackling fraud must start with the social media platforms](a04a6f99-64fa-4ded-b423-71bffc927e71.md) · *ft*
 - [Elon Musk’s $1mn-a-day voter giveaway could violate US law, DoJ warns](ef4f10c7-8430-4f4d-8e90-8c8b97cc9de0.md) · *ft*
 - [Chinese EV and self-driving tech companies turn to IPOs for cash](8d49ddd9-5c9a-4f44-a3b7-a90517540ff7.md) · *equities*
@@ -25,6 +27,7 @@
 - [How FT readers are faring in the Budget Game](5ccb736f-3e09-4f20-8c5d-51fc47f65069.md) · *ft*
 - [The Party — Tessa Hadley’s glimmering tale of two sisters cutting loose](9b4d032a-04ec-4133-b33e-aba17e1857e0.md) · *ft*
 - [How I got here: developing clean energy in India](77b7a9f5-410a-4d27-b1d6-4809863849d1.md) · *ft*
+- [The west only listens to what it wants to hear from Moscow](d6df79f6-1df4-45f3-8030-e562cb793f33.md) · *ft*
 - [When public speaking goes wrong: lessons from the frontline of comedy](4342c680-e8c8-408f-a59d-128370e0c873.md) · *ft*
 - [Commercial property’s moment of truth](1a78d9d9-3056-49cc-a9e0-75e88a562df4.md) · *ft*
 - [Investment funds circle visual effects group Technicolor](95fcf822-e754-4372-8d73-16dc25112b05.md) · *technology*
@@ -60,6 +63,7 @@
 - [Celebrate spooky season in style with our horrifying* new merch](3470d3fa-f637-4dc0-9eac-bd3a47f5593d.md) · *alphaville*
 - [Police reform has become a forgotten issue](b2a208b6-2122-41df-9e3e-69603486e352.md) · *ft*
 - [Head of Australia’s largest listed tech group quits after reports on private life](dbb13dae-8cf4-4d83-a5c1-52a76288dc51.md) · *technology*
+- [Wealthy spent 32% less on art in 2023, survey finds](1c4966e1-8d32-4ec1-a7c4-e52fe0c24d2c.md) · *ft*
 - [Disposable vapes to be banned in England and Wales](5569ed1e-c812-44ee-a62f-10249c91b76c.md) · *ft*
 - [Eni to sell 25% stake in biofuel unit to KKR](caaaf9d6-fc92-4b1f-9171-7bfb29d4a4cf.md) · *markets*
 - [Trump II: the military threat to Europe](5a1fb3f7-10e6-451d-b632-f9839ddb41da.md) · *ft*
@@ -99,6 +103,7 @@
 - [UK growth hit by freeze on tax thresholds, says BoE rate-setter](248030c5-fec2-43ba-86e0-d4cadf8b6919.md) · *ft*
 - [US issues new rules on use of AI by security establishment](f2cafc14-ddc6-4d8c-8456-2e6710ba01da.md) · *technology*
 - [Dahomey film review — searching meditation on the return of looted art to Benin](e131885c-9bca-4eab-af39-3388eca2e8ab.md) · *ft*
+- [Black Box Diaries film review — how one woman brought seismic change to Japan’s rape laws](55423fd3-d9c1-47a7-ae9c-96935cc412d3.md) · *ft*
 - [Emilia Pérez film review — narco thriller that breaks into song](7abb9bca-7b4b-4270-b661-bf59aca070ca.md) · *ft*
 - [Go long on Bermuda shorts](7f05cd95-03a9-4af2-917e-d52383702fee.md) · *ft*
 - [Britain’s period of ‘National Reviewal’](d9b62c7c-abd4-4d4a-9e86-d6f585493590.md) · *ft*
@@ -109,11 +114,13 @@
 - [Germany’s five-year tax haul to fall nearly €60bn short of forecast](58064cc5-4368-4dc8-9ea0-0d5cd416378a.md) · *ft*
 - [Trudeau to slash Canada’s migrant numbers in bid to shore up his government](95be655b-22e5-408f-8c5b-a99a888401f2.md) · *ft*
 - [Kering and Hermès tell tale of luxury inequality](894aba60-de05-46b7-a8a8-9fd405c16889.md) · *lex*
+- [Heineken liable for competition violations by Greek unit, Dutch court rules](68c0b8d2-92d6-4785-b5bf-7af7d76618b1.md) · *ft*
 - [US approves lithium project in push to break China’s grip on EV minerals](a34fda1e-a11c-4444-a101-c331b8eaab53.md) · *markets*
 - [The mystery of Tesla’s series x](eca36502-7060-4441-a831-a719f0cc5c0d.md) · *alphaville*
 - [Mozambique ruling party wins election condemned as ‘rigged’](4809bf19-dbae-411d-a19f-9fb9377bf33d.md) · *ft*
 - [Partner pay at top US law firms jumps to record $1.4mn](c6e6fc14-3897-4057-b17d-62ef5e216c82.md) · *ft*
 - [US and Israel to hold Gaza peace talks in Doha](a322083a-74c8-4da0-a20c-a17ddf6b5cc5.md) · *ft*
+- [BlackRock leads opposition to new US limits on bank ownership](2201dc05-f7d0-4756-a71f-f01107320e2a.md) · *markets*
 - [What do bond markets know about the election?](b182955a-9ce7-4883-8944-e386bb3c8b1a.md) · *markets*
 - [Vladimir Putin signals North Korean troops are in Russia](89f35fd1-d883-412e-8912-af0c0376081e.md) · *ft*
 - [Keir Starmer claims people with shares do not count as ‘working people’](d486c19f-4f1c-49d0-9df3-0c710b6ef24b.md) · *ft*
@@ -122,6 +129,7 @@
 - [Morgan Stanley grants post-employment perks to former CEO James Gorman](74ade636-baa1-4480-b301-aeecbef00025.md) · *ft*
 - [Transcript: What do bond markets know about the election?](68de4e60-a66d-4efc-9795-57cbd163cada.md) · *ft*
 - [Michael Kors owner Capri’s shares crater after $8.5bn merger blocked](a56e981f-e3e8-473f-9eea-2251b64c6e4f.md) · *ft*
+- [US High School Economics class: Cuba plunged into crisis by long power blackouts](6a7c72f1-c4f7-4b1f-8c7e-9d7c98be4881.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](09996356-3724-4f2d-9d77-70ab7d063c34.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](0a7bac8f-89b1-42c4-a952-99f053671784.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](0f2eb54b-1a44-47b2-89bd-cd73002993a9.md) · *ft*
@@ -138,6 +146,7 @@
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](42509c6f-98fe-4a0e-96de-aba6141fcc37.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](497a2d20-5ea1-43fc-816f-9c45b4796b8f.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](4d98caa6-4711-4a0f-a456-159c28dc7282.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](5f3a9563-14ce-4593-bbec-0c926d1df599.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](61fccf09-df8d-49a1-95e4-de9e0c208761.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](6b4531ac-dc0f-4725-9942-800bf6bf0152.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](6b5cae32-ed61-4a5e-9769-ed4434d010cc.md) · *ft*
@@ -146,6 +155,7 @@
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](894e0963-d1b6-480e-bb0c-36f16af2c8a5.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](8a6a939e-b48c-4392-9ffa-c90d7e13d7bb.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](901af8ed-db9f-4f3d-b9ac-aeacc44cbe89.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](9d78986f-8546-4cc3-b246-18c2558eff54.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](a087b7dd-17fd-4a2f-a771-342fbbeb7b47.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](a93b898e-f91b-406b-82de-b1913f8644a2.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](abf58a6e-8e34-4701-af15-c50c949eff0d.md) · *ft*
@@ -156,6 +166,7 @@
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](ca657277-8e13-4915-916a-74bc07e532bd.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](caab45a0-80e4-47d7-9202-4ecfa3c07bf1.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](d297e01b-ddf0-4deb-8c03-2236d3764fa7.md) · *ft*
+- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](d6c5b999-a50d-4506-b975-53bfca05d0cc.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](dfebdcc8-492f-48e6-8b96-e792977dcb07.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](e347709e-021c-43dc-99f3-bc41ef9bbddd.md) · *ft*
 - [Letter: The ironclad commitment to Israel hurts US interests](0a92f7ed-c8f3-4f6d-9447-81838c763881.md) · *ft*

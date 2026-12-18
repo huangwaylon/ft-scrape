@@ -1,14 +1,17 @@
 # 2025-01-09
 
-115 articles · [January 2025](../README.md)
+154 articles · [January 2025](../README.md)
 
+- [Letter: State has a legitimate role in public sector pensions](78fd22f1-d3f9-462d-a748-ff163f675abd.md) · *ft*
 - [Letter: Pensioner special pleading on stamp duty? Sorry, no!](ec697234-03f0-40fb-924d-503e71a60724.md) · *ft*
 - [FT Crossword: Number 17,944](99b72d71-a1a1-4bac-970a-264466731836.md) · *ft*
 - [One fix for the EV battery fire problem](f417beb9-3d36-4aa4-85c4-5c78271e346f.md) · *ft*
 - [UK recruiters report fresh slowdown in hiring as planned tax rises bite](cc1719a8-2ad4-41fb-bfd0-46dc6171aba2.md) · *ft*
 - [Letter: An apt choice of headline](6cc4ecc6-c38f-488a-965e-61ddc3dc618d.md) · *ft*
+- [Letter: Would Baltic armies follow orders of a Polish general?](32d0a18c-447b-4edc-ac98-fb807d3d10e2.md) · *ft*
 - [Letter: Case for protecting UK trusts from foreign hedge fund attack](91d2120e-af55-4475-86fd-d070312c3fd6.md) · *ft*
 - [Mark Zuckerberg terminates Meta’s fact-checking programme](35ee783d-a6dc-48c8-bd7a-78ac8a72da03.md) · *ft*
+- [Chinese consumer prices barely rise as deflationary pressure weighs](5b4c8f34-2a12-49a0-8613-29077ccd500a.md) · *ft*
 - [BlackRock private equity fund takes more than $600mn hit on investment](26148be7-38de-40ea-8432-84bf947c1ba3.md) · *markets*
 - [Crunch time for Citi](1430b47e-f030-44c4-9fc9-329e24da8aaa.md) · *ft*
 - [South Korea’s real-life political drama](16e817ca-0e92-428a-b16f-46682885e140.md) · *ft*
@@ -16,17 +19,24 @@
 - [Prysmian plans New York listing and more acquisitions in US](3509fb95-3744-43fa-90a8-b4a133fb4719.md) · *ft*
 - [London’s airports test Labour with plans for rapid growth](feb173fa-6831-4577-8ace-334d5c384187.md) · *ft*
 - [Trump has limited powers to fight an economic cold war](49022edb-8ea6-42b5-878f-309a74d0af19.md) · *ft*
+- [Why Donald Trump wants Greenland](26b2c424-b163-447b-94a7-ffe5a21f3807.md) · *ft*
 - [Transcript: Crunch time for Citi](ed272c46-51a6-4c54-bcf4-83653c25f469.md) · *ft*
+- [The rise of nuclear-powered batteries](a4c98cb2-797a-4943-9643-2fd75accfd59.md) · *ft*
 - [Trump will struggle to drive down oil prices](fa77d230-f96c-4896-9034-c353147afdf7.md) · *markets*
+- [Civil servant long-term sickness hits post-pandemic high in UK](19f1db45-823e-4cf9-880f-4c4586803ad9.md) · *ft*
 - [Should I sign a cohabitation agreement?](7729c196-2cd9-4316-ab74-3e34de6f7dbc.md) · *ft*
 - [The secret to meeting in Brussels](22dc60c3-6166-4ee1-8df0-341452e6b607.md) · *ft*
 - [The silent business of digital identity has remade Relx](4c206920-405f-430b-87f2-dde0f68bfccb.md) · *markets* (technology)
 - [Why Milan looks like an art capital of the future](cd73d9e9-eeb2-4264-afd9-b09d13fb20b3.md) · *ft*
 - [How the small print of the Kyoto Protocol became a gripping piece of theatre](161d369d-5059-4073-b08e-d912663fac1c.md) · *ft*
 - [The race to claim the Moon’s airwaves](4de3dce6-f94e-4b1b-b4a0-380386b5836c.md) · *ft*
+- [How car loans became Britain’s latest consumer finance scandal](9d7b4807-958c-48cb-b8e9-d6b50d65e84e.md) · *markets*
 - [Listed UK water utility dividends exceed private peers’ payouts for first time since Thatcher](b641eeb1-6d19-420a-8628-ebf9fe3abfde.md) · *equities*
 - [Fund managers to warn FCA over US activist’s plans to shake up UK trusts](511534b1-fd95-4185-afa0-d64c6132a6b7.md) · *markets*
 - [Nvidia could get a bionic boost from the rise of the robots](5b5b72ce-0236-4eba-9c51-480f6a6ed8c3.md) · *lex*
+- [The marvel of mixed marbles](13833084-6d4c-4bf7-b1e4-f033e2d9db36.md) · *ft*
+- [The forces driving Turkey’s resurgence](ad931583-b2a2-4ecb-bc44-0e291ad54d5e.md) · *ft*
+- [Bond market ‘police’ are back as investors patrol spending plans](2d92cc96-474e-453b-9121-fbfbb4f749d6.md) · *markets*
 - [Poland rethinks offer to repatriate relatives of Soviet era deportees](2f5222b3-5fda-41c2-b5e6-cd11f5a7fa59.md) · *ft*
 - [Vanguard wins US 2024 ETF flows crown](9dfe2b66-1c6f-4cb2-8eaf-e9052321f7f9.md) · *markets*
 - [Musk examines how to oust Starmer as UK prime minister before next election](dd4b066c-30a1-4ce4-a95e-82c334a740cf.md) · *ft*
@@ -34,19 +44,25 @@
 - [Criminologist Yvonne Jewkes: ‘Confinement comes in many guises’](28830948-b0ed-43bb-83d2-22d009cb75cf.md) · *ft*
 - [Playing the M&A Trump card](66debf64-6bcd-40dd-b2d8-057e10c40c06.md) · *ft*
 - [Corporate borrowers kick off 2025 with record-setting $83bn bond bonanza](84ca561a-187a-4c40-883e-969fbafd973a.md) · *markets*
+- [Australian casino group Star faces cash crunch as shares tumble 28%](19597657-b616-4f01-b460-07f576bd94e1.md) · *ft*
 - [Germany’s second-biggest fintech shuns IPO](48fefcd1-7735-4573-bbbb-99d8691f387d.md) · *markets*
 - [Transcript: South Korea’s real-life political drama](345fc16b-7589-4460-ad02-8dacec72c9bc.md) · *ft*
 - [Would Trump really go to war with Europe for Greenland?](f68ae798-c6e7-4498-b4f5-8549d86cd727.md) · *ft*
 - [FTAV’s further reading](a6a16535-4352-4e1d-a521-8b6e2ca6113b.md) · *alphaville*
 - [The future of QT](16eda031-7d55-40c0-82bf-82c66aa899e4.md) · *unhedged*
 - [General Atlantic-backed biotech start-up secures $410mn in initial funding round](f2da1a5d-6cfb-4f36-8d4c-57e75357f1e2.md) · *ft*
+- [Nvidia’s AI PC gambit and China’s flying car flex](85403cfa-b342-475a-a8fa-e7422f02b20c.md) · *technology*
 - [Hyundai pours $16.7bn into EV development at home as it braces for Trump tariffs](37a1b7c5-2546-4c74-9f06-fae204e7cd0d.md) · *ft*
 - [Tesco and M&S warn of rising costs but pledge to minimise price increases](d8c52558-db2d-41e8-a4dc-4a89323ce3f5.md) · *ft*
 - [UK government seeks to soothe bond market nerves after borrowing costs soar](7ac3e465-3e68-4012-a3f9-bc6955f87a31.md) · *markets*
+- [China steps up defence of renminbi against Wall Street bets](215e505e-3e46-4fbc-9cf6-a9ba0a95afeb.md) · *markets*
 - [Catastrophes cost world $320bn in 2024, reinsurer reports](76d1e4b6-ac70-47c0-82c0-76faca1c22e7.md) · *ft*
 - [American Primeval review — Old West saga is a darker alternative to Yellowstone](81a3c20d-d86e-4cb6-b391-769ae48a2c59.md) · *ft*
 - [KKR grandee donates to Friedrich Merz’s CDU ahead of German polls](5ebe9ab7-1bc1-41d1-b76c-82fa64652c45.md) · *ft*
 - [Attack on Chad presidential palace kills 19 after China minister visits](f45fe726-ced0-4d5a-85ec-54494f7852a4.md) · *ft*
+- [Greggs shares drop on sales slowdown](0d5c8955-4d77-45bd-be2c-ac05aba6422b.md) · *ft*
+- [Japan wage growth ticks up but BoJ still likely to hold rates in January](7df7ee1f-2c49-49dd-b13b-4872de549b01.md) · *ft*
+- [UK Home Office hands Fujitsu contracts worth £25mn](566976e4-de40-486d-a324-4ddff4446516.md) · *ft*
 - [Thirty years after my first day at the FT, what’s changed?](a628707a-2cb8-4ba3-8335-8163b6d3ac3b.md) · *ft*
 - [Six ways to have a great hair day](3e2ca534-064f-410f-b9ea-149c884600bd.md) · *ft*
 - [Permit Room, Dishoom and why it doesn’t serve to be snobby about chains](4f7b2d44-4ae0-40dd-8601-ee2bb7dbf13a.md) · *ft*
@@ -55,9 +71,12 @@
 - [How much money buys you happiness in retirement?](d3772bec-3996-4074-b439-e056718d919c.md) · *ft*
 - [Could 2025 be the year to invest in private markets?](ca399e0a-bbd2-4714-8d11-f49719fe8422.md) · *markets*
 - [The delights of the ancient world should be available for all](8b931d91-8fde-4ee7-a943-006efe0e65e4.md) · *ft*
+- [Dana White, the UFC boss and Trump ally now fighting for Zuckerberg](4e5fa26f-56c7-45de-8016-b39cf2733ebe.md) · *technology*
 - [Exiled Mozambique leader returns after months of violence in bid for power](ece9753c-9454-409e-9804-d2d4132cf335.md) · *ft*
+- [Musk’s grooming onslaught shows politics needs a new playbook](be1fb3e5-91c0-479a-b68a-5206bd24f4cd.md) · *ft*
 - [New year, new mandates: European aviation industry forced to buy greener fuels](19e2ebe3-b62c-4031-b87b-afd3a233addb.md) · *markets*
 - [Mothers and Sons by Adam Haslett — the ties that bind us](b80258fb-2410-4840-b633-001861e88a1a.md) · *ft*
+- [The underwear brand that’s neither Victoria’s Secret nor ‘Bridget Jones granny pants’](925a13ac-69ed-4b8b-86b1-23720d6cc25a.md) · *ft*
 - [‘It’s the only way I can honour her’: Joshua Hopkins on singing for his murdered sister](b6624247-f8fb-4d86-87c0-b710ae119cdc.md) · *ft*
 - [Smith dumps Diageo stake over impact of weight-loss drugs on alcohol demand](b4d4fa25-907b-4732-843d-1e0363f3cfa0.md) · *equities*
 - [Flu cases in England’s hospitals soar after season starts early](9f230274-01d5-4dc5-9007-48bb77624c9d.md) · *ft*
@@ -66,24 +85,35 @@
 - [The sterling sell-off will continue until morale improves](c0bfd6dd-ab9e-481c-ac55-9dccf7e01d08.md) · *alphaville*
 - [English counties weigh election delay to pursue devolution plan](ada5f870-a278-4d46-bbbc-098f4f46c1e7.md) · *ft*
 - [China’s bond market is screaming deflation](b0ec93c0-06ae-4fd5-8f8a-a36fbe1a6314.md) · *alphaville*
+- [Donald Trump’s territorial wishlist](45b57d27-a8c7-471c-a278-de70da2ad2f7.md) · *ft*
 - [‘Superintelligence’ will take time to generate super returns](557479b5-2513-441d-85c4-8acbc398e4b4.md) · *technology*
 - [UK presses ahead with gene editing plans despite EU warnings](32c085d6-0170-462d-86d6-a6a35d071ec1.md) · *ft*
+- [Donald Tusk says Poland will shield Netanyahu from arrest at Auschwitz](7f9f852a-30e9-4ffb-8ddf-b050dd6c3f2e.md) · *ft*
+- [US dock strike deal wipes $5bn off three biggest listed shipping groups](f5826488-fd43-44dc-9607-b49c8409c134.md) · *ft*
 - [Winds add new threat as deaths from LA fires reach 10](d1257db5-d85b-4c8f-bc1f-4d535cf851ff.md) · *ft*
 - [What’s up with bond yields?](03975602-54ce-469a-9dbf-760ea30e3017.md) · *alphaville*
 - [The 1990s are back in fashion — happily for Tesco](b628ec28-0e5b-4957-879f-ed0aad084bc0.md) · *lex*
+- [Tax lessons for governments from Henry George](bd4e8222-0927-413b-abd9-f71a6306cba0.md) · *ft*
+- [FirstFT quiz: the week in news](e9e56162-ee97-48d6-9bb9-2fc8496c626a.md) · *ft*
 - [The Chairman’s Lounge — Joe Aston on the downfall of Qantas](c51986cc-a6ce-4fba-93f7-b44f6177ae9f.md) · *ft*
 - [Architecton film review — documentary where rock is the star](6efd4a95-96d4-4a26-871b-d819da3ddced.md) · *ft*
 - [Maria film review — Angelina Jolie is a magnetic Maria Callas in bruised biopic](12917c71-703c-4ed1-9f4f-3037131f6a4e.md) · *ft*
 - [A Real Pain film review — a deft mix of odd-couple comedy and Holocaust history](59d4d475-2cd6-4d9d-b2c6-01667369e0e3.md) · *ft*
+- [The Girl with the Needle film review — a grim chapter in Danish history made fine cinema](a184dcb8-553f-477f-84b7-1e55f113a4b6.md) · *ft*
+- [The hole in Keir Starmer’s plan for the NHS](52aebdf5-0403-4034-83b3-916c5668f1f2.md) · *ft*
 - [Meloni says Italy’s military has ‘no public alternative’ to Musk’s Starlink](397f5ab3-e09f-474a-b961-646a95e31596.md) · *ft*
 - [Argentina pays bondholders $4.3bn in key test for Javier Milei](b4f255cd-f55f-4090-a4ea-c124762f8c29.md) · *markets*
+- [Andy Burnham backs ‘limited’ national inquiry into UK grooming scandal](9c0c055e-7ae2-48b0-81ec-9d5620d5100c.md) · *ft*
+- [UK charity that raised funds for Israeli soldier given warning](3749d62c-2d4a-483d-aedd-f84becdbae30.md) · *ft*
 - [Elon Musk calls on California and Delaware to force auction of OpenAI stake](596dddb3-0607-44b9-b565-9c0d62e49b9f.md) · *technology*
 - [Smithfield relisting serves up IPO risk with a side of bacon](de1c8480-c9b2-4d89-89e7-9abf27671172.md) · *lex*
 - [Keir Starmer aide to receive dividends from corporate advisory firm Hakluyt](fff538af-237b-4547-be55-4aac4b87cb59.md) · *ft*
 - [Gilt sell-off reflects glumness as usual for UK finance groups](b5f42880-f755-4da2-ad59-58755f18e3f2.md) · *lex*
 - [Donald Trump’s careless talk](5bc730e5-2ed5-4698-8418-4800a7e8eda9.md) · *ft-view*
+- [Top Federal Reserve official says central bank is ‘pretty close’ to meeting twin targets](deccd26d-98a3-484d-84f1-25724a22ff50.md) · *ft*
 - [America bids farewell to Carter — and remembers an era before Trump](be38a16e-3ec3-4235-9cd0-fba56a2d3502.md) · *ft*
 - [Airbus comes close to 2024 delivery target after year-end sprint](c4c75ce7-4601-4f90-bc75-8b98630ed159.md) · *ft*
+- [Nathaniel Rothschild files lawsuit against Lars Windhorst](3769ec4a-635f-487c-9ee4-710cdb85b167.md) · *ft*
 - [Why so many bankruptcies?](d2c3d228-d27c-477f-991e-75e7e7bee0ff.md) · *markets*
 - [Elon Musk lavishes praise on Germany’s far right co-leader](9bc3126f-4f22-4a86-ae16-d0017d7598cf.md) · *ft*
 - [Transcript: Why so many bankruptcies?](e20654cb-f77d-4f55-9d61-ba1eede68761.md) · *ft*
@@ -94,25 +124,34 @@
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](02f0725d-a8d9-4b78-80be-d63dd74fbb73.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](09e34a42-eae2-4502-8892-460d5d4deaa9.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](0ed49233-30eb-4b9a-97cd-ec9a7a51155e.md) · *ft*
+- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](109b10d7-f8a5-4c80-8cd7-18fca9f1a8c3.md) · *ft*
+- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](10e444bd-7e69-47bd-8899-7d8ad97b87ae.md) · *ft*
+- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](119225d3-96e8-4e82-8634-482e00e06626.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](171b1a6a-2469-421d-9e5b-dbc1812c06fe.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](1720d376-126b-486e-98a9-e5b67e4dd689.md) · *ft*
+- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](26c8c50e-879b-475b-8f0b-1ecfaa3fba05.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](298b7971-ab03-4b07-ab54-063a0b6b1d4a.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](2cceb0d6-5b4e-480b-b6a2-17f2545e2e4b.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](34abda46-a372-428b-9801-12dc92c22cc8.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](395d96cb-e5d5-4c15-b048-05ddc5abeb54.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](4303b7ab-efa9-418a-9a5b-32b33c6f2292.md) · *ft*
+- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](4bfb963b-b72a-4958-b7f1-3245ad659509.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](4ed120d0-b627-43a6-90c2-75c48ee23425.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](4f34ff8c-15ab-4216-9d18-7492f8e7d9f9.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](5600a04a-3ba0-4ea9-8d77-f2a65c287ebb.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](56b0ab21-bd17-43bb-9d82-7bce884ee102.md) · *ft*
+- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](7625cbad-43d3-4cd0-9a36-477c8efea0c2.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](78a5ed70-e9c2-4391-a16c-8c83f90c2512.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](835456e7-ca3f-4e0e-b9f3-224662fecc23.md) · *ft*
+- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](8854b848-0afa-41cd-b2d2-20885d865e9d.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](8be6e68e-8071-453f-a0c7-ba3b54a15415.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](911c25c2-709f-4ad9-8f76-741e687d68a5.md) · *ft*
+- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](96365ea6-5d1f-4b37-9a5a-ab352de5821d.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](97f6dd4f-5ebf-456e-9de4-3041d0631dd2.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](b5039a7d-0ece-4ecd-8e04-edd312ed2f84.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](c99c677a-5ea4-48dd-8281-0c41406b41bf.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](d5e2f7e2-1c06-4610-a08f-21753805a30b.md) · *ft*
+- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](e06dd578-fa4c-4c05-af4f-321fcaf7c270.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](e1cdb3db-7a2b-4550-a72b-3c586971b8df.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](ef932272-a4c2-4c92-94bd-46e649ed7555.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](fa933b6f-b0b0-4137-ab16-f14d115874b2.md) · *ft*

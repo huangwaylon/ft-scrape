@@ -1,20 +1,32 @@
 # 2024-12-23
 
-56 articles · [December 2024](../README.md)
+79 articles · [December 2024](../README.md)
 
 - [FT Crossword: Number 17,928](029f885c-25c6-44ce-a359-2c80cbbd00fe.md) · *ft*
 - [Agreed UK property sales jump ahead of stamp duty increase](064df010-1c27-46c5-b25d-d0e7c0bd93b4.md) · *ft*
+- [Letter: T-shirt slogans](bf5f5887-2427-4502-9c36-c05e8aaf448b.md) · *ft*
+- [Letter: UK productivity picture is worth a thousand words](8dd65d1e-3a70-4294-b57d-f2bd4fbe516c.md) · *ft*
+- [Letter: If NHS chiefs are confused they’re not up to the job](1721c55d-16e0-4ccf-b3af-04d8c6fc825b.md) · *ft*
+- [Letter: Canada’s cabinet crisis follows a familiar pattern](8b9c4143-0838-4e74-b41b-554d3ae5cc3f.md) · *ft*
+- [Letter: Let the cash-rich AI sector sort out US electricity grid](98da71cd-317e-4c0d-9b84-86d2bf7c0d64.md) · *ft*
 - [Letter: PM must heed Keynes’s maxim and change course](07b023c0-38c6-4a0a-a875-57d2e8a1f7f6.md) · *ft*
 - [Letter: Bond yields and rents — how they are related](381f603e-425c-43bf-b38e-762ff3485f8b.md) · *ft*
 - [Letter: Pentagon should be target of Musk’s efficiency drive](9f457ddd-0a05-4f4e-a8fd-343180df7ca5.md) · *ft*
 - [Letter: Conservation must create real value for forest communities](3bec19ee-8130-47c7-8fce-2bed4c1b0427.md) · *ft*
+- [Tycoon threatens international legal action against Bangladesh over ‘destroyed’ investments](e91042bf-70e9-4f25-b30b-2e5fff44fc06.md) · *ft*
+- [Donald Trump and Panama trade blows over control of canal](51a368ef-00d9-44f5-a2f7-2508a68e5ce2.md) · *ft*
 - [News Corp sells Australian pay-TV group Foxtel to streamer DAZN](8ca23bd9-e87a-467e-b9a3-149189d74aa7.md) · *ft*
 - [Young people are rejecting work. Why?](609d3829-30db-4356-bc0e-04ba6ccfa5ed.md) · *ft*
+- [The darker side of Guy Hands’ legacy](20bdb8e2-59bc-44f3-aef3-6564856c09ff.md) · *markets*
 - [Cultural predictions for 2025: the year we accept the chaos](de745b1e-d959-4da5-aa02-acd7f79a706c.md) · *ft*
+- [Bradley’s Railway Guide — privatised, nationalised and environment saviour](64aa6b77-a481-42f6-ab9d-dab225c0ef41.md) · *ft*
 - [Why BlackRock is shelling out $12bn for private credit shop HPS](fb2c9511-0663-43bc-ae4d-a3a4da743111.md) · *markets*
 - [Investor urges inquiry into ‘structural failings’ at UK Takeover Panel](aa40764a-5a11-46b4-9f74-4491901bbde0.md) · *ft*
 - [Russia aims to be global leader in nuclear power plant construction](4e78c20a-dad8-4ce5-b2c9-90106c5bea31.md) · *ft*
+- [Dozens of UK Amazon workers suffer serious injuries leading to union anger](0623cb1a-2514-4f14-bc20-75a7c3a312ee.md) · *technology*
+- [What luxury is telling us](a98befd3-2b9f-4639-9de4-02186264aaf2.md) · *ft*
 - [The UK government must make sure it isn’t a confidence killer](90ec38f3-7666-424b-b40b-79a98af9603b.md) · *martin-wolf*
+- [Federal Reserve’s flip-flops risk undermining US exceptionalism](136ba1a1-a84a-49a2-ac5c-32d692eb47dd.md) · *ft*
 - [What to expect in luxury in 2025](148fe01d-c7fb-44f1-b9ba-cc3c97202707.md) · *ft*
 - [Irish central banker says uncertainty for rate-setters higher now than in lockdown](67770659-32dd-4ba4-bef7-48c18d5d5d69.md) · *ft*
 - [Do your flowers, pickling jars or wrapping paper need a room of their own?](1793709e-6514-43bd-8638-b7df77d22e5b.md) · *ft*
@@ -24,27 +36,35 @@
 - [Deloitte targets slashing UK travel and expenses spending by half](45e0fd56-5049-4119-b14f-a12ca4895560.md) · *ft*
 - [From Roger Moore with Love TV review — fittingly slick tribute to the suave Bond star](aea34cd2-568e-4f2c-a549-63011a2dc7a5.md) · *ft*
 - [The disinformation storm is now hitting companies harder](0aa9725d-e423-4a6b-b842-866ad4541dc2.md) · *technology*
+- [How to do Hogmanay in Edinburgh](9d267a92-4553-4b34-99ce-093049e82616.md) · *ft*
+- [Methane pollution at US’s biggest oilfield plunges after Biden crackdown](b097d8da-846e-4e23-a3a6-89d1a6ccc2fd.md) · *markets*
 - [How a small Italian city became a model for mental health care](61e29758-eb9d-4399-b1d1-e2f7bf476a41.md) · *ft*
 - [Martin Wolf interviews Christine Lagarde: Whither Europe?](96764d68-d2b2-440a-a3d7-94a72367b932.md) · *martin-wolf*
 - [Transcript: Martin Wolf interviews Christine Lagarde — Whither Europe?](1f0a3c8b-f49b-48e1-a770-c7e430d46ee6.md) · *martin-wolf*
 - [Paris Olympics travel emissions raise concerns for future events](9df58ae7-435f-442a-a669-a11b8019361a.md) · *ft*
+- [Transcript: Cultural predictions for 2025 — the year we accept the chaos](8f7067d0-107b-4e6e-930f-b5bc916f59ba.md) · *ft*
 - [The best* of FT Alphaville 2024](7436c44b-88eb-4152-9b39-377712812cf4.md) · *alphaville*
 - [Asset Management: the year that was](e74df6e7-55d3-445c-8672-0bb743f20015.md) · *markets*
 - [Honda and Nissan unveil plan for $58bn merger by 2026](dbad4d4d-effc-4926-b2c7-c573d5d6deca.md) · *ft*
 - [FTAV’s further reading](3a36112d-022e-4679-a057-8f76d4a67f1a.md) · *alphaville*
 - [UK economy unexpectedly failed to grow in third quarter](639b969d-5df5-432b-8503-603b63058ad3.md) · *ft*
 - [Six weirdest moments in UK politics in 2024](83c88a74-4ee4-4159-9498-f3200b2ef472.md) · *ft*
+- [Donation by Elon Musk to Reform UK would be ‘counterproductive’, says Tory leader](8332514c-2fdb-4daf-90c3-0a2f8652d6d2.md) · *ft*
 - [The Year in Charts, quiz edition](1813a352-11a0-480a-bd82-5948a033b3d4.md) · *alphaville*
 - [US launches probe into Chinese semiconductor industry](072d391c-93af-40c6-b020-a4a36d31d4c8.md) · *technology*
 - [This Christmas, humanity needs the audacity of hope](05427b9a-21f9-4e69-822f-da8e43e5b586.md) · *ft-view*
 - [DoJ’s Jonathan Kanter does not see a ‘complete U-turn on antitrust’ under Donald Trump](6cf66449-1d54-45dc-95c8-cf30a8bda51f.md) · *technology*
+- [The simple secret behind the UK’s best performing council pension fund](073e016e-125f-4287-b327-39e62ab92ecb.md) · *markets*
 - [Why bigger is not always better in biotech](09da57a0-1e00-4657-8dff-78c11cb37b3a.md) · *lex* (technology)
 - [Singapore Post must move swiftly to rebuild credibility](0df2909f-95da-4fff-a569-0684642e81ad.md) · *lex*
+- [Wallace & Gromit: Vengeance Most Fowl TV review — busybody robot and villainous penguin wreak havoc in Christmas special](ec4d22bc-342e-4ba5-a8a4-89d43faba1ef.md) · *ft*
 - [The ironies of Trump’s tantrums about the dollar](3b104ff1-3091-4d1e-b147-2de2cf3de0e5.md) · *markets*
 - [The world’s leading democracies are struggling to govern](ea15bed8-bb4d-4e55-880f-a0ed4f2ef8b6.md) · *ft*
 - [EY accused of helping UAE company defraud Spac investors](304e22e2-b980-43f5-b285-eea5695a900c.md) · *ft*
 - [Meta to add display to Ray-Bans as race over smart glasses intensifies](77bd9117-0a2d-4bd7-9248-4dd288f695a4.md) · *technology*
 - [Chess: Carlsen competes on Wall Street as US players target world crowns](3ddf1b8c-fc16-4004-8ba1-e74bb19b3499.md) · *ft*
+- [US banking giants capture biggest share of industry profits since 2015](66290217-47cf-4424-90a9-fbe9b1422367.md) · *markets*
+- [Romania parties field joint candidate in new vote after Russian meddling claims](b89de066-0be6-49e4-a284-184fd5ca9f93.md) · *ft*
 - [2,000 jobs set to be lost in Aviva’s £3.7bn takeover of Direct Line](2bbc5cc9-cb24-4c29-ba0a-1d14b910163e.md) · *ft*
 - [Fed to cut only twice in 2025](64854681-2272-4a5e-aede-95468c0ef66e.md) · *ft*
 - [Banks prosper amid best-performing FTSE stocks of 2024](044552d0-46d8-43e3-9831-245e49817d05.md) · *equities*
@@ -54,7 +74,10 @@
 - [Davy Graham boxset celebrates one of the great British folk revivalists — review](12c51cbd-e966-44e1-9427-4df0397deea1.md) · *ft*
 - [Bangladesh asks India to return ousted leader Sheikh Hasina](1277b3bb-a299-47e1-8973-e68591e7d982.md) · *ft*
 - [UK Serious Fraud Office spent £16mn on botched Unaoil investigation](facc41fc-1f26-4ee7-a21e-7720be43d2ef.md) · *ft*
+- [Matt Gaetz accused of paying for sex and using drugs by US congressional panel](0ccd5910-113e-4b42-88e3-7eb8cdd8e23a.md) · *ft*
 - [France’s new premier selects Eric Lombard as finance minister](84930dc8-b409-41e9-9d95-ddb4d6753f8c.md) · *ft*
 - [Mozambique’s disputed election verdict reignites protests](cc06330b-d361-4255-b2a6-31bbc9f729cf.md) · *ft*
+- [Airlines set for busiest Christmas season on record](26f91bd5-862a-4e5f-a9d7-3daa93cfc26a.md) · *ft*
 - [FirstFT: Private equity groups unable to sell or list China-based portfolio companies](95700a1b-7738-4b48-99a9-9df334f7d8fa.md) · *ft*
 - [El Salvador lawmakers overturn mining ban](ce1e23de-de49-4754-9111-e54d5a719403.md) · *markets*
+- [Fed says it is weighing changes to bank tests for systemic risk](84ea6b3e-c5d9-4456-bc98-907a5e30962c.md) · *markets*

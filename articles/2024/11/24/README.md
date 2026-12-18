@@ -1,6 +1,6 @@
 # 2024-11-24
 
-41 articles · [November 2024](../README.md)
+45 articles · [November 2024](../README.md)
 
 - [Sunday Number 68: News Puzzle](761468a1-3fad-4234-a5b0-f3def02866b3.md) · *ft*
 - [US High School Economics class: Why Vietnam risks ending up a big loser from Donald Trump’s tariffs](01b98847-98f1-4b5a-8051-c0df506b5f76.md) · *ft*
@@ -26,7 +26,9 @@
 - [Electric Dreams at Tate Modern — when artists embraced the power of technology](4fdf2681-8955-4276-a731-0acbf04f37cf.md) · *technology*
 - [Russia recruits Yemeni mercenaries to fight in Ukraine](da966006-88e5-4c25-9075-7c07c4702e06.md) · *ft*
 - [Foraging’s frontiers: the ceramicists telling stories with ‘wild clay’](31c14c21-0e2d-455f-8bd5-9900c51fa16e.md) · *ft*
+- [The Economics Show: What does a Trump presidency mean for immigration?](ca7b1b19-244e-4f55-bee1-d76139578466.md) · *ft*
 - [Top Biden adviser warns of ‘chaos’ if Trump raises tariffs and guts IRA](182e2ea3-456f-4db8-bb87-38e7880c575a.md) · *ft*
+- [Western miner Eramet sees no profits in nickel processing without Chinese partners](e42d5e3e-30ff-4698-8348-d0e6731f2271.md) · *markets*
 - [Japan’s $250bn stimulus plan seeks to encourage more work and spending](6c893292-3cbc-4dc1-bdac-c46cddc58c1c.md) · *ft*
 - [Missing Israeli rabbi found dead in UAE](5174e806-725f-4bf3-bf82-a73686e63ebd.md) · *ft*
 - [Donald Trump’s return sends shivers through the anti-misinformation world](bfb404e8-aa7e-4795-a60c-454a310293cc.md) · *technology*
@@ -35,11 +37,13 @@
 - [How ‘bumpy’ is US inflation?](919027f1-9f7a-47ec-b77b-2c1f015d3908.md) · *markets*
 - [Starbucks pares hedging programme despite coffee market surge](c3b95891-9214-4754-9e48-58f5f07b3837.md) · *markets*
 - [Climate multilateralism clings on, just](0559f24a-bfc1-4758-9adc-56f78b3639c7.md) · *ft-view*
+- [Ukraine war pushes Europe into a race to build up its defence base](3c96bd9e-6c3e-4a5a-9513-39dbc01b4c8d.md) · *ft*
 - [Climate graphic of the week: US north-east suffers unusual November drought and fires](533b64f3-581b-409a-97b6-6da31542c4e7.md) · *ft*
 - [Assisted dying bill splits UK cabinet ahead of vote](dd06dbc1-2efd-4320-87e1-0bcf3671371a.md) · *ft*
 - [Palace intrigue over nominations grips Trump’s winter White House](adef1508-bcd2-4320-842d-d572a804e231.md) · *ft*
 - [Bernard Looney to chair US start-up as he plans comeback from BP scandal](0a02d925-fe5e-4f3c-86bd-c06808b5adaf.md) · *technology*
 - [Sweating the small stuff could work for Argentina](df263c15-de3d-455c-ad93-041fd1a30852.md) · *ft*
 - [A record Black Friday beckons](13efbc99-aec7-4d5e-8de9-0017ac6aaf8f.md) · *ft*
+- [US retailers stretch out Black Friday deals to lure flagging shoppers](2dc40ef5-c053-4d14-a693-a00b0982c887.md) · *ft*
 - [FirstFT: Huawei fuels China-US tech split with phone launch](0efe617e-9572-46ef-980c-d16586d8f922.md) · *martin-wolf*
 - [Geography class: Britain’s national security demands more than a defence review](7fa2a4fe-653e-4fa9-9671-19bf89161763.md) · *ft*

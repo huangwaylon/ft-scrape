@@ -1,17 +1,115 @@
 # 2025-03-04
 
-13 articles · [March 2025](../README.md)
+111 articles · [March 2025](../README.md)
 
+- [UK rental prices rise at slowest pace in over 3 years, data shows](eb798021-f9a5-4f2b-87bf-94b1ba91c367.md) · *ft*
+- [UK food inflation hits five-month high, industry data shows](bac67469-1ee7-4e4d-831d-6acdd76e2ec9.md) · *ft*
+- [Farage may have a Trump problem](39dbed05-e71e-471a-936c-5671095666f7.md) · *ft*
+- [Car finance complaints rise to record level at UK ombudsman](9724b6d8-ad3e-4619-a6e2-784b110c1114.md) · *markets*
+- [Letter: If Churchill’s bust could talk](88f30941-19a6-4a15-baf5-1689e7a03e8a.md) · *ft*
+- [UK’s Royal Society ‘makes case for science’ after facing calls to expel Elon Musk](abd8d8a7-189e-4ad9-a977-68dc418c4438.md) · *ft*
+- [India's three trade deals in the offing](6411d48f-80bf-4a6a-8156-db87d34cbf8d.md) · *ft*
 - [Beijing retaliates after Donald Trump imposes tariffs on top US trade partners](7f794cf9-ed9d-408a-8925-806896a3f58d.md) · *equities*
 - [CoreWeave IPO puts a new twist on Big Tech’s ‘power law’](9a0c9928-a5bc-4894-aff2-27b0312b3843.md) · *lex*
+- [Australia’s opposition vows work from home crackdown](25eb89e3-868b-439e-858e-157c348bc202.md) · *ft*
+- [Investment Clinic: the high earner taking stock tips from ChatGPT](93475727-2aaa-4b8e-91bd-95e8d2a3ec93.md) · *ft*
+- [US defence stocks get left behind](cf593372-816c-447b-b196-9b784918ca2d.md) · *ft*
+- [BP to hire two more directors as it pivots back to oil and gas](2e3f4250-644b-41d5-9a7b-82b31a48f0ce.md) · *markets*
+- [Polish far right starts to ride Donald Trump wave](e00d84ec-5f9d-4bac-a46c-1ad57e19c912.md) · *ft*
+- [Creative chaos unleashed in a Madrid palace](80e824da-7109-4291-89fc-ea37c1aac2dc.md) · *ft*
+- [Where to go in Soho, by bar maestro Max Venning](80ac70a1-250e-40e2-8200-612798b7e7ea.md) · *ft*
+- [Global government borrowing set to hit record $12.3tn](951828dd-9d5e-434e-9a47-4f0272941a60.md) · *markets*
+- [US advertising group Stagwell plans M&A drive](39a0aa43-29e6-4be1-b32f-fae436fc8db7.md) · *ft*
+- [Tariffs are not going to solve America’s ills](ae84d7fc-5eac-4c97-b213-eab985db827a.md) · *ft*
 - [Doge snaps at the ankles of government consultants](00fe576c-1830-47f0-b00a-c1426b682564.md) · *lex*
+- [Delaware braced for change after attacks from Elon Musk and others](ec6d8ad9-46cf-4347-8e43-c8d02882ff00.md) · *markets*
+- [Students must learn to be more than mindless ‘machine-minders’](82d59679-0985-4c07-9416-06a0bec6e16a.md) · *technology*
+- [Brian Cox is a magnetic JS Bach in courtly drama The Score — review](7806e3f2-1361-4cd9-bf04-75dbaf0f9039.md) · *ft*
+- [UBS curator Mary Rozell: ‘People might not think I’m a scavenger’](9db40857-d75b-4c31-8285-ddd5bdce3f26.md) · *ft*
+- [Science must shed elitist image, urges UK research chief](2ef32b20-4b61-432a-a6bf-2c61b29e3ff7.md) · *ft*
 - [Euronext plan to consolidate ETF trading venues sparks scepticism](dd60a918-b8e9-4cf0-afc2-ab8697259d2a.md) · *equities*
+- [Copper smelting industry reels from threat of tariffs and China rivals](a4631d66-0d73-42fc-9e76-dfc6172c97d9.md) · *markets*
+- [‘Trump is kicking ass’: supporters cheer president’s frenzied first weeks](cea4cb0c-95b0-48b7-bcc3-e219f3714196.md) · *ft*
+- [Can international aid survive in a crumbling world order?](b3667445-a242-46fb-bcb3-0a21386ce355.md) · *ft*
+- [EU to propose new common fundraising to fuel defence splurge](ae569283-47a1-4c85-b810-0904c6d2a608.md) · *ft*
 - [Purported pro-natalists penalise parents](f9180666-2cba-42fe-8e98-8eec4bf40688.md) · *alphaville*
 - [Tariff Tuesday: into the unknown](c8a999cd-afa0-4fb1-a7d1-5d0d11d1155a.md) · *unhedged*
 - [For some bankers, the Trump-Vance showdown had a familiar ring](0805b9b4-8d54-442e-9070-1c1f8223409f.md) · *alphaville*
 - [Chinese EV maker BYD raises $5.6bn in share sale to drive overseas expansion](474b6fcf-3080-4f50-9204-ac34657af45c.md) · *equities*
 - [FTAV’s further reading](2f87e003-66d7-42c2-b8b0-802e6dc739cf.md) · *alphaville*
+- [Canal+ boss has no regrets over London listing](d31aa4ab-0764-4c96-b7bd-4b9c69cddb17.md) · *ft*
+- [UK asset manager Abrdn renames itself Aberdeen](06b01a4d-ffc2-4f08-bc43-eeffd94e4d18.md) · *markets*
+- [Ukraine and Donald Trump will define Keir Starmer’s legacy](71f2bf60-4055-4f84-a3e0-7e85d3bb35ce.md) · *ft*
+- [Chinese reflation is a distant threat to global price stability](22d485e3-5ab1-4eef-973c-9952645f940e.md) · *ft*
+- [Greggs warns of ‘tough’ year as sales growth slows](0660b22f-fb8d-412b-adec-a430690b1878.md) · *ft*
+- [Neutral Ireland insists it will ‘not be found wanting’ on Ukraine peacekeeping](324bf36c-b898-4e3e-b2f6-c7835f68a0ae.md) · *ft*
+- [HSBC to replace UK bank chief in latest reshuffle of senior ranks](b3586a53-8a9d-40c4-aa23-d023d6c5d1ff.md) · *ft*
+- [Worker protections to be toughened in UK employment bill](836ab4a7-fbbc-4116-b4e3-6cdcaac24842.md) · *ft*
+- [Thales challenges European governments on defence pledges](2d54c26e-a6d3-428a-9311-56f2f3770d52.md) · *ft*
+- [Germany’s Friedrich Merz plans ‘double bazooka’ for defence and infrastructure](1996c71b-f591-4bfd-b9ad-4d5671a2963a.md) · *ft*
+- [Ceramicist Elizabeth Fritsch: clay, but make it jazz](8cf52c4c-48fd-4b07-ae64-bb45393f8b2c.md) · *ft*
+- [Foreign investors in Peru’s state oil company risk nation’s turbulent politics](b88e6ec0-8a9d-4414-be06-d6251c7941cb.md) · *markets*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](0cb37b2e-859d-4ec3-8666-7af6596671cd.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](0dc69bff-b93d-4e93-9b4f-68bff5e7ba31.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](116f5e83-a136-44ea-90a5-fa5455b569e5.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](1a7bedac-6818-4d6c-b7ab-f4d47dc9180b.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](264470cf-d257-49b9-a9b5-254a4240d77e.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](329845c7-86a5-426a-8d47-33e9bea3f9ed.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](33cd743c-095b-4767-89be-3ff416b2607c.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](37bcaadc-67e3-46b6-8aee-553162454c7a.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](3905d47c-2448-497e-8186-47f251610a3e.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](40ef911a-edc6-4578-954f-939d9719a428.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](473f201f-e96e-497a-9174-7c5a2f952cb5.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](4ed230d7-deab-4522-a5b4-881213ae3097.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](5b8b92bd-4beb-42ca-9d4a-0b92fc528ce7.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](5e391816-b5ad-4881-956e-58a089d8e60b.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](600a4b6f-ba97-4b93-b84e-3aa15bafcfb5.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](6d32977f-55b1-4149-a066-37156bff62ef.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](7ac3d708-088b-44c8-8cce-ad51632b909f.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](7af8270a-c1ed-4713-8d69-fd8a83f7e571.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](7ef269c3-f63c-402a-bbd3-c315924a32f1.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](843afb1b-72dc-486c-8c84-0eb195b2ab28.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](87a16c60-1cbd-4e34-809d-5465eafc13ec.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](87d8a9bf-74b9-4cbb-b79e-c64be2811334.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](88b460f6-9410-4514-bd68-d75d1a78381a.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](8e8472cb-28e0-4758-85cc-bbb554f2f044.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](924b4210-9867-4216-b2a2-9d5f87124a44.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](9b08fd5a-c4b6-4c6e-b12a-513abafac836.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](a7903346-7017-4a44-aa01-dc5c36f84285.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](abe545ba-c5c7-46fc-9709-a6702f67435d.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](acc9ea33-10d0-4628-9340-6fe9e955e570.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](affa110d-4992-4025-92ee-fd18e2b209ab.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](b1d05967-0327-421f-9d90-52740e42bfb2.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](c82f285e-07ea-42cd-8f21-e7466d6e7fb2.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](cd333db6-065d-4281-b513-69d3dd475e66.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](d3ec2538-da77-4bcd-82d8-ac76e40da501.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](db2fc8ff-badf-46a3-8e31-607fa25a9ac2.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](e3a732a1-d53a-4538-ab36-db31dbe7d8cc.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](ed5b5516-4a45-447a-b941-a423cd2e776f.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](eedbae7e-55d6-49f1-92aa-c96db7911ffa.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](fa3dffa4-3edf-4ef1-aa05-823833ee2453.md) · *ft*
+- [Socialite James Stunt cleared in UK money-laundering case](a7d9d712-d73a-4ea9-adad-15d694a7a37c.md) · *ft*
+- [EDF considers plans to revive ‘fish disco’ at Hinkley Point plant](b282d3f9-22f3-4075-9fce-6458a6c053af.md) · *ft*
+- [Start-up says its ‘woolly mice’ bring mammoth revival closer](2992c711-44e2-49ac-a84a-46dbdf035d30.md) · *technology*
+- [Trump’s heist in broad daylight](afe77c07-3f71-4b96-8c46-9cb4dc0b3fad.md) · *markets*
 - [Waiting for a large new tax cut? GLWT](7f6afb08-6336-405a-8cfe-20e0a89bbdea.md) · *alphaville*
+- [Donald Trump digs in against Volodymyr Zelenskyy with suspension of military aid to Ukraine](356fe85e-8f6e-49e1-8f3e-ece478f0c1b7.md) · *ft*
+- [Hong Kong targets creation of rival to Euroclear](0ecc09d2-4dc4-4ba3-b5d7-adc6d2aa9d2b.md) · *markets*
+- [Three in hospital after protest in Serbian parliament](b81e9b75-df93-44f3-9134-dcf4f6f7871b.md) · *ft*
+- [Investors dare to imagine a world beyond the dollar](4ba5c22a-4cf7-4ece-9bbd-4f8df6bb0071.md) · *markets*
+- [Israel threatens to cut water and electricity in renewed Gaza siege](272f9dd0-ace2-473d-9d05-db36b015b95f.md) · *ft*
 - [Fund manager Aberdeen’s rebrand could put it back on the map](d46e90ae-3b95-431b-b927-d5938741a969.md) · *lex*
+- [UK watchdog bans ex-Credit Suisse bankers over tuna bond bribes](351bd042-df58-4104-9dfa-39504e637089.md) · *markets*
+- [The Leopard TV review — Netflix update overdoes the gloss and lacks the fading grandeur](8bd04b22-18a6-487f-afd9-9707b8794f93.md) · *ft*
 - [AI copyright wars need a market solution](304d660f-6cac-4e38-a6d5-d8d98f5770fb.md) · *ft-view*
+- [Four chopping boards you never knew you needed](b5f6b583-227d-4bea-b17d-468166910f35.md) · *ft*
+- [New Year album review — Tippett’s otherworldly opera receives a fine first recording](2ea911e2-a57e-48e9-b98b-583fda8ef1ce.md) · *ft*
+- [Rizwan-Muazzam Qawwali: At the Feet of the Beloved album review — a traditional Qawwal party](550f2ef3-6103-4f86-ab80-dd8681b77582.md) · *ft*
+- [Apple launches legal challenge to UK ‘back door’ order](3d8fe709-f17a-44a6-97ae-f1bbe6d0dccd.md) · *technology*
+- [BaFin fines Deutsche Bank €23mn for string of regulatory lapses](aa2114ec-dcf9-4f5b-8df5-8a54e84381e5.md) · *markets*
+- [The economic costs of Trump’s assault on the global order](2389b7f1-e38e-43d9-ba95-b39b5ea7d5e6.md) · *martin-wolf*
 - [US stocks erase post-election gains on Trump tariff fears](029e4d9e-cdac-41ce-abbe-fc741890d44a.md) · *equities*
+- [Germany’s Friedrich Merz strikes ‘game-changing’ deal to boost defence spending](316ef73e-cf54-4d38-af5b-7166c684a13a.md) · *ft*
+- [Companies brace for price pressures as Trump tariffs start to bite](c9cfe670-f08e-49ad-84dd-b8bdccc876ab.md) · *markets*
+- [FirstFT: Trump declares ‘we are just getting started’ in longest address to Congress in modern times](9c7354ec-fd63-43d1-8c24-394c52c48c27.md) · *martin-wolf*
+- [Transcript: Can the Fed stay independent?](4f38bd2f-877c-473e-b9ba-e26fb7f9c3c3.md) · *ft*

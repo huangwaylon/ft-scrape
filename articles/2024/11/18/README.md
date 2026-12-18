@@ -1,6 +1,6 @@
 # 2024-11-18
 
-167 articles · [November 2024](../README.md)
+182 articles · [November 2024](../README.md)
 
 - [Letter: Debate creates a paradigm shift in medical ethics](0ca16b78-c096-4dbe-b208-04bd7afabc8d.md) · *ft*
 - [Letter: The limits non-execs face with a charismatic founder](78d37dbf-715a-4d66-8676-20e30cadcac8.md) · *ft*
@@ -26,6 +26,7 @@
 - [News updates from November 18: Biden authorises US-made long-range missiles for Ukraine; Supply disruption pushes up oil prices](636f869e-6452-4120-a255-e3f67ea346f1.md) · *ft*
 - [News updates from November 18: Biden authorises US-made long-range missiles for Ukraine; Supply disruption pushes up oil prices](72fd1081-b9b9-4862-9fa5-053da71f2402.md) · *ft*
 - [News updates from November 18: Biden authorises US-made long-range missiles for Ukraine; Supply disruption pushes up oil prices](796db402-ec4f-4f25-ab98-bc22995db716.md) · *ft*
+- [News updates from November 18: Biden authorises US-made long-range missiles for Ukraine; Supply disruption pushes up oil prices](7e57b5ff-832d-4682-b7e3-67f800cfb81b.md) · *ft*
 - [News updates from November 18: Biden authorises US-made long-range missiles for Ukraine; Supply disruption pushes up oil prices](8148414c-73f8-4d2b-8265-c65f4da93048.md) · *ft*
 - [News updates from November 18: Biden authorises US-made long-range missiles for Ukraine; Supply disruption pushes up oil prices](835edca6-9df3-4089-9b66-d734c0964df5.md) · *ft*
 - [News updates from November 18: Biden authorises US-made long-range missiles for Ukraine; Supply disruption pushes up oil prices](83dd2095-725e-4d38-bfe9-1071bb96fbfd.md) · *ft*
@@ -34,6 +35,7 @@
 - [News updates from November 18: Biden authorises US-made long-range missiles for Ukraine; Supply disruption pushes up oil prices](94151ceb-a31e-4371-aac0-b17e94d571de.md) · *ft*
 - [News updates from November 18: Biden authorises US-made long-range missiles for Ukraine; Supply disruption pushes up oil prices](986892c4-67c9-49b3-971a-6734a3001297.md) · *ft*
 - [News updates from November 18: Biden authorises US-made long-range missiles for Ukraine; Supply disruption pushes up oil prices](9c586e9f-28ef-4700-8ede-fe41c0553541.md) · *ft*
+- [News updates from November 18: Biden authorises US-made long-range missiles for Ukraine; Supply disruption pushes up oil prices](9cd98e71-2618-4f96-b6b3-4ab72fb1bc2f.md) · *ft*
 - [News updates from November 18: Biden authorises US-made long-range missiles for Ukraine; Supply disruption pushes up oil prices](a8f7aa54-341e-4ff9-8ee6-9120a461d7c4.md) · *ft*
 - [News updates from November 18: Biden authorises US-made long-range missiles for Ukraine; Supply disruption pushes up oil prices](ab518f26-1071-4b6c-8960-440b0b61ec3a.md) · *ft*
 - [News updates from November 18: Biden authorises US-made long-range missiles for Ukraine; Supply disruption pushes up oil prices](b06db9a2-6b1e-4e9e-a29c-80a217e54460.md) · *ft*
@@ -74,10 +76,12 @@
 - [Top UK government lawyer calls for ‘revolving door’ with industry as pay gap widens](f3631640-666f-44a4-815a-445d61c36dca.md) · *ft*
 - [UK MPs call for transparency to help tackle tax evasion in overseas territories](67eb0ce8-b83a-4e0c-a64a-dab23df2693d.md) · *ft*
 - [If China’s statistics can’t be scrutinised, doubts about the economy will only grow](de9af759-2b94-4b7e-98e4-42698900efeb.md) · *ft*
+- [German election 2025: Who’s ahead in the polls?](56632685-5306-4d2e-b1b2-58b939207350.md) · *ft*
 - [The Good Whale podcast review — an orca’s life after ‘Free Willy’](c683d958-c82a-4a40-afbb-fdb9038bbd52.md) · *ft*
 - [Best books of 2024: Audio books](368346db-3525-42e5-b036-381d272fcc8f.md) · *martin-wolf*
 - [Offshore oil is back. At what cost?](5c49e3f6-474d-4fae-bcf4-7562e127e911.md) · *markets*
 - [Rolls-Royce sets sights on providing nuclear power to space missions](50ccf53b-132e-46d3-86eb-83abd33264b0.md) · *ft*
+- [Government could force pension funds to invest more in UK assets](b92011cf-5c81-494a-a999-baba0a5a5fb7.md) · *markets*
 - [Transcript: Would Trump’s tariffs really be that bad?](48f55ab9-6f3a-45d7-bcd0-3d526973fde9.md) · *ft*
 - [Miami, showcase of the starchitects](b8eb3af5-2b78-43cd-8810-fee6e529fed4.md) · *ft*
 - [Trump’s victory represents a historic protest vote, no more and no less](738cced3-35ee-45ef-b751-03d52bbaf35a.md) · *ft*
@@ -85,6 +89,7 @@
 - [Australian gold miner to pay Mali $160mn over tax dispute](342067bc-a820-4301-9dad-182aeffa1476.md) · *ft*
 - [Samsung shares rise on ‘desperate’ buyback plan](82f661c5-370d-4ea6-8654-353331769369.md) · *equities*
 - [Why the G20 is a harbinger of the EU’s brave new diplomatic world](1da295ef-8faa-4cd6-a535-6e6675808406.md) · *ft*
+- [Inside the world of activist short sellers](0059a560-9784-4706-b7ab-ea640daef361.md) · *markets*
 - [Disney strikes back](a3055e32-c2b5-481f-90b1-d2468274cdde.md) · *unhedged*
 - [FTAV’s further reading](e97dbb44-8d30-4288-9de6-1153850b8aa3.md) · *alphaville*
 - [Ministers land in Baku to help break finance stalemate at COP29](ccdb666f-f057-41c7-867a-6265d9a2406e.md) · *ft*
@@ -124,9 +129,12 @@
 - [Welfare state at risk unless Europe halts decline in growth, says Lagarde](a16868a8-44cc-4fe8-a51c-c079fb20ccda.md) · *ft*
 - [Germany and Finland ‘deeply concerned’ about severed undersea cable](a160dccd-a946-4238-aba5-e6649a587296.md) · *ft*
 - [Keir Starmer declines to rule out allowing Ukraine to use Storm Shadow missiles in Russia](ee5b0bcc-f4c2-427f-98ef-8e3ee6c43ffa.md) · *ft*
+- [Donald Trump’s social media group in talks to buy crypto trading venue](d7f921d5-3668-4b6b-a98d-2681ad73610f.md) · *markets*
 - [Israeli strikes hit ‘specific component’ in Iran’s nuclear programme in October](fba93ba6-c192-4213-903b-fc6c85fb72fd.md) · *ft*
 - [Chinese tech groups build AI teams in Silicon Valley](da8c29b0-0a90-4d2a-8535-c8459ccc7bb4.md) · *technology*
+- [US warns Turkey on hosting Hamas leadership](66a2d810-51c6-4fd9-a0d5-a0f2eb74b56e.md) · *ft*
 - [Nippon Steel flies to Pittsburgh in race to get US Steel deal cleared](c0549c37-142f-462a-ae2b-55215ea77419.md) · *ft*
+- [FirstFT: Chinese tech groups expand AI teams in Silicon Valley](a24d41a1-cc71-4646-a319-fbcc6f1028e6.md) · *technology*
 - [British Airways flights hit by fresh round of IT problems](77c6d0ec-5d4c-4641-9ca6-608f7fd31c3f.md) · *technology*
 - [UK ‘exposed’ in event of global trade war, warns business secretary](5e94aee8-0f57-43b2-8778-7ae3e231d535.md) · *ft*
 - [Lutnick and Bessent’s battle for Treasury secretary turns bitter as Trump expands field](7402c0da-9eb9-4452-8bc7-164c121966e4.md) · *ft*
@@ -135,6 +143,7 @@
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](1055bd59-c852-4479-b8ac-472b5150c0a8.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](14228d15-4499-4d8a-856e-c5611d957650.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](1809df89-3a37-49c0-9a7c-c0350a6ca0fb.md) · *ft*
+- [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](27ce6658-7148-460f-86c3-412629e21b31.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](357f70c2-7b66-4ab3-bce4-5b1723a06f21.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](371eb626-de44-411f-96bd-ff558a9801eb.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](3f5eb040-25f1-4df5-a9de-e5641c0f5c4e.md) · *ft*
@@ -143,6 +152,8 @@
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](46ecc9cd-6792-4c00-bbf1-2708fc7cf4b3.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](47a11828-117c-44e9-86b2-0f705139e0fc.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](55eed93a-9849-4037-b0fc-c279eb7241cb.md) · *ft*
+- [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](6079fd7a-e2ac-46aa-9d63-7a7e57ce764e.md) · *ft*
+- [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](612c0ea0-9035-4024-89a2-ada36eb04d19.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](64bf74d7-c055-4a2b-bb58-d9bba2947b4a.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](68da0046-78b1-42cd-847d-eacb116e637c.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](70310a8e-a424-4433-b2b2-4e5c76ef8899.md) · *ft*
@@ -161,11 +172,15 @@
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](bf462cca-10fa-4d4e-b325-a219f4996e59.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](c681340a-6acb-4593-90eb-b10fa5031388.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](c85e2507-a593-4b7d-9508-1ceea166ee65.md) · *ft*
+- [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](d03a29e0-b6e7-499a-986a-f658ee5b32e3.md) · *ft*
+- [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](d09a675e-de25-4526-93c4-a09a45d00b71.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](d9503299-0d0e-4e69-9a44-99766830ae6c.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](dc367c4e-0b06-48b8-9e20-913c59be4416.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](e3470e17-601b-4198-a507-362e512f087c.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](e3d01bb6-a90d-4a21-95cf-5d5f048a129f.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](e58970b4-ecf1-46c7-96d0-1a2b2b69730b.md) · *ft*
+- [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](e9a9c49f-d34d-4c8f-b42d-fbe0a35a888a.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](f61f32b0-839e-4e78-a765-8df03b7483e9.md) · *ft*
+- [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](f641b942-b0c2-447f-b65c-d67f91088fd5.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](f6b39182-3a0f-4e64-96d5-0484ae92644b.md) · *ft*
 - [News updates from November 19: Trump picks Lutnick to run commerce department; Ukraine strikes Russia with US-made Atacms missiles](fdf5a7ee-828e-4818-832e-7cd6e087f761.md) · *ft*

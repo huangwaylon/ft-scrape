@@ -1,10 +1,12 @@
 # 2025-01-06
 
-101 articles · [January 2025](../README.md)
+130 articles · [January 2025](../README.md)
 
 - [FT Crossword: Number 17,941](78c4b0e6-12f2-4a1e-b9ab-4c4507374d65.md) · *ft*
 - [Letter: Memorable defence of long-winded letter writing](d00dafa4-684d-4a7f-adaf-6563285e4549.md) · *ft*
+- [Letter: Selecting councillors by lot has obvious drawbacks](6bf7a5f2-765d-4eb3-961b-b65c06c182dd.md) · *ft*
 - [Letter: Let’s also celebrate the progress in field of genetics](4cebd1ff-9ce2-4069-8055-d1a6e117237c.md) · *ft*
+- [Letter: HS2 and tunnel vision](84076439-b390-43cf-b4f5-bd7eb0f238ea.md) · *ft*
 - [Letter: Putin will only come to the table if he is facing defeat](c43acf18-e654-45c0-a080-a3245ea33618.md) · *ft*
 - [Letter: Shinto religion, washing machines and AI threats](34e00b9f-abf7-4696-816a-1714779f68ed.md) · *gillian-tett*
 - [China’s drive to give Taiwanese visitors local IDs alarms Taipei](14e718e0-b5f2-4b80-a34c-18c6b4493d27.md) · *ft*
@@ -13,6 +15,7 @@
 - [Letter: America should follow Palmerston’s example](48eb8cd4-9b62-4a19-8eee-a1db6874c1f3.md) · *ft*
 - [A new year’s message from the king of the mountain](8f3344c6-7eff-43f7-bece-734e004cf0c3.md) · *ft*
 - [What’s next for US Steel?](aae755f6-6ef1-4bf0-ad4c-898512f947f1.md) · *ft*
+- [Franz Ferdinand: The Human Fear album review — vintage glam pop and flashes of audacity](10cc24c2-77c4-410f-8eff-5654f287525a.md) · *ft*
 - [Maga vs the billionaires](b7694d70-2c5a-4531-b8d0-446ee12a489a.md) · *ft*
 - [The Gen Z problem for audit firms](3a98089b-977a-4c52-ab4f-656556dc2d6a.md) · *ft*
 - [Nan Goldin as she was meant to be seen](6d11b6a9-8fcd-4416-9f0c-248ea5ea69b7.md) · *ft*
@@ -23,6 +26,7 @@
 - [World Cup award adds pressure to Saudi Arabia’s construction challenge](90eed648-a204-4058-b201-ff7a1bf7bb44.md) · *ft*
 - [Chinese venture capitalists force failed founders on to debtor blacklist](38f1e51b-83b8-45cb-9cbf-2bc63f18e6ce.md) · *technology*
 - [James Daunt plots next chapter for Barnes & Noble and Waterstones](b719ade0-6b33-47c1-b35e-8b5c5422c6a2.md) · *markets*
+- [Which gym tribe are you?](adabbed2-54ad-4756-be5a-2e8715a650a2.md) · *ft*
 - [Is creative destruction on the decline?](93f0fc4a-eab5-4364-835a-15530379436f.md) · *ft*
 - [Why people are rejecting shoelaces](a2f6007f-c344-4ae3-afc8-1a974d43ee39.md) · *ft*
 - [Transcript: What’s next for US Steel?](96d04001-0729-466c-bb09-e6381f3714db.md) · *ft*
@@ -39,21 +43,27 @@
 - [Axes of evil: love’s uncharted waters](717a8641-ac8d-4c5d-9733-e9bb861dfa62.md) · *alphaville*
 - [How Austria’s embrace of the far right could fracture the EU centre](d16ec598-3358-40a3-ac61-276a8d49aedb.md) · *ft*
 - [China rushes to reassure investors as equities and renminbi fall](87d95035-f123-455a-bb28-9a062b2de084.md) · *equities*
+- [South Korea crisis mounts as clock ticks on arrest warrant for president](371e174a-93d3-4d6e-bd06-71191efee54e.md) · *ft*
 - [FTAV’s further reading](6948e065-3f13-4b1f-a0f1-6a07e98e2f21.md) · *alphaville*
 - [Can margins expand even more?](e4f65f35-bb10-4abf-96a0-ba9d7a11bb39.md) · *unhedged* (markets, equities)
 - [Investment trusts hit back against activist Boaz Weinstein](4d81faa6-a333-43f8-928a-6c7a43f85b34.md) · *markets*
 - [Keir Starmer launches private sector push to cut NHS waiting lists in England](a62a9715-30f4-4bbf-9f9b-d450690e244d.md) · *ft*
 - [The economic impact of US abortion bans](00ba70f5-a4e5-4fda-984b-cafc8cc0bbba.md) · *alphaville*
 - [Elon Musk and the red lines of rightwing politics](b6eff880-5ef0-402e-992b-ecbe2d4ce212.md) · *ft*
+- [UK high-speed rail line told to cut charges](11ffa3d9-f006-423c-b5b7-e9bd538053df.md) · *ft*
 - [Keir Starmer hits back at Elon Musk over comments on historic sex abuse cases](4ddd1d32-8eac-4e19-999c-298b158e3b7c.md) · *ft*
 - [How the cape went casual](10f5d815-2899-4f81-a511-6e72c259024d.md) · *ft*
 - [Alternative data: 2024 highlights and what’s in store this year](32693040-cf3f-4e23-8836-cb74e2359438.md) · *ft*
 - [Tulip Siddiq refers herself to government adviser on ministerial standards](5c14d727-b2ea-4412-b51b-6713bd0f29fa.md) · *ft*
 - [Chess: Carlsen signs up with Saudis and Freestyle — then marries](c6e43aba-1431-4576-ba8b-044276b5562b.md) · *ft*
+- [Podcast review — Sergei & the Westminster Spy Ring investigates a ‘hostile influence campaign’](5990fd02-5541-48f2-88f7-45235bacfbde.md) · *ft*
 - [Tesla, BYD, and a two-speed global transition](517a09d8-386e-4ac2-9eae-bd4e85405094.md) · *ft*
 - [The day friendshoring died](86dbf507-fed8-40e5-9d7c-4dddf55f19bd.md) · *ft*
 - [Nippon Steel and US Steel sue after Joe Biden blocks $15bn deal](f811670e-e75d-4f18-bab4-ce146105e6fd.md) · *ft*
+- [France signals fewer spending cuts and tax rises ahead of budget talks](4808af45-7f5d-4d62-9889-089272137187.md) · *ft*
+- [Putin plus Trump spells trouble for European security](d56835f4-beb8-42e6-85d2-054cf7f3e36c.md) · *ft*
 - [If bitcoin is the future, what explains MicroStrategy’s need for speed?](e25e9938-7bb3-4ec7-8c51-ce9177f71996.md) · *alphaville*
+- [Joe Biden bans new offshore oil and gas drilling along most of US coastline](36da5d39-c66d-4515-b39d-d8a2b68fb715.md) · *markets*
 - [KKR urges Fuji Soft to take legal action against Bain in $4bn takeover fight](a08dabd0-842f-482d-89c7-52f77855507f.md) · *markets* (technology)
 - [The battle for working people](846a5c37-0dcf-4711-a084-a99f889b9b36.md) · *technology*
 - [Dollar drops over report Donald Trump considering scaling back tariff plans](84af6524-8b57-46c1-b2d4-57f47d47e28d.md) · *markets*
@@ -62,11 +72,15 @@
 - [Shawbrook owners target £2bn valuation as they weigh sale or IPO](e50f5269-8707-4d22-8366-57353130e3b1.md) · *markets*
 - [Electricity co-operation post-Brexit has far more positives than negatives](d1d30271-bf8d-4419-86ec-741f39156915.md) · *lex*
 - [Iran doubles number of military drills as it prepares for Donald Trump](a027684f-50cf-454f-af8d-97c092cc886d.md) · *ft*
+- [Michael Barr to step down as Federal Reserve’s top Wall Street regulator](2207659a-5294-424a-a581-e097f78d5750.md) · *markets*
 - [Health warnings on alcohol are an alert to investors too](b17e30aa-6597-4242-bea2-34d02c131d56.md) · *lex*
 - [‘Evolution not revolution’: Can the private sector help cut NHS waiting lists?](2c50e709-7baa-49d9-8d19-6cdc22507e46.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](245591a8-096a-4e86-8803-50f0d3bc9d40.md) · *alphaville*
 - [The CDC should be treated with a scalpel not an axe](cabb1e14-45c7-42bc-8266-a96e7e1e6d70.md) · *ft*
+- [Moldova blames Russia for energy crisis in breakaway region](935a6903-4459-4145-8449-51b2cbd92ac2.md) · *markets*
+- [Bet365 boss Denise Coates’ pay nearly halved to £150mn last year](4fed0cae-35fe-4442-8bec-5b1af11848d5.md) · *ft*
 - [Maduro’s illegitimate third term in Venezuela](c9c6e6f6-1cc6-404b-b599-2fcc441091b0.md) · *ft-view*
+- [US Congress certifies Donald Trump’s 2024 electoral win](4fc135f7-004e-4a15-99dd-b2093ed9049e.md) · *ft*
 - [US adds Tencent and CATL to blacklist of companies working with China’s military](27abe77e-af9d-4c61-abbf-22964de7b0bb.md) · *technology*
 - [FirstFT: US corporate bankruptcies hit 14-year high](4c32b6bc-019d-4b96-ab7d-c83ea0c34d66.md) · *ft*
 - [Martial arts head and Trump ally Dana White joins Meta board](6bf9eb72-2f35-4ab3-be64-fa9427007628.md) · *technology*
@@ -75,31 +89,46 @@
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](19a9332c-4e69-4dc6-b526-d1b8ff355856.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](21e1029b-6298-4f13-8f70-2dd162d8988b.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](285c7154-2d84-4639-8ab8-7cf61aeb9bc5.md) · *ft*
+- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](3d1460bf-3cbf-4689-a560-9d9507fed461.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](3fbb8a1f-e88f-4b54-a586-3e2e4f75e3b4.md) · *ft*
+- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](47db3948-998b-4244-968f-a8e2fadc3fbf.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](49961b94-9942-4c87-82fb-c18d4a36098f.md) · *ft*
+- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](5126025b-6803-4f1a-99b3-679eafa296df.md) · *ft*
+- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](517183b3-7c91-40a4-bacd-528eed7ff2e6.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](51ae299a-6546-4a29-9b45-d96167b5b7d4.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](52be82b9-377e-4e6e-9dbb-de6acf4d5566.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](5da1312e-219c-4e17-9fa9-c56ca5fa6300.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](5dba5278-e047-45c4-8e52-16a5be368939.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](6645e75d-4def-49a9-8874-2fea40277ea3.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](72d96a31-6941-477f-9683-8b6e8241c219.md) · *ft*
+- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](7e69942b-6cc8-4c40-b493-2786aea91068.md) · *ft*
+- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](85732844-d86f-40ae-ba85-84c25797912e.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](8700bc54-affe-484b-916b-8f9f22be051e.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](8868848a-3112-4038-99a3-0c54c74d7675.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](8a073bcb-86ef-4cf2-80c7-a88a4c043d64.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](8c4d6e65-7dc2-48fb-afb0-ce171eeaf21a.md) · *ft*
+- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](8ed10487-3e69-439c-a7b0-98d3432038ca.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](8f45348b-f666-49c2-8eae-7f786966b21a.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](95da9fa3-e56d-4f21-92de-723dfb778940.md) · *ft*
+- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](9a21f888-b629-47f8-af3a-c2de5b101e0a.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](9cc88425-a132-41e0-a3d0-c865e89e4f47.md) · *ft*
+- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](a1b29c97-ed3f-4590-b73e-dab640dc1290.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](a1caf89d-7a61-4c46-b91f-9f4cde8e0fd4.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](bbde7615-2931-4479-aac8-69f6201e271d.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](c19c2e21-f121-4a61-8b9e-1f140c147caa.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](c58d00ff-bb6b-4b87-a8be-c83fa48b6f9d.md) · *ft*
+- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](ca97f096-5ed5-4b6a-bb43-cb9f4e7c4721.md) · *ft*
+- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](ce73a121-bc7b-46a4-8e65-5a0474072977.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](ce8120a3-5f90-4254-9bad-8d0ef7fda375.md) · *ft*
+- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](d4b97f51-7198-45e5-b881-02af6d83342c.md) · *ft*
+- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](d57c826d-cc3f-4628-a551-d01543d8f934.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](d65fd0b2-dd77-4a7a-9527-69c18520754c.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](dbc825bc-4eac-4e9f-b07c-03e5c273289c.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](e65a1faa-8e62-4804-8be8-0c6517ce9fbb.md) · *ft*
+- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](ea61b00e-5452-4b84-a987-4032e9245b66.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](ef04235c-dbb5-4a00-a4e1-e6b020a43461.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](f25a6dad-91f4-4046-8a26-d26900b804ab.md) · *ft*
 - [Letter: Imagine if retirees were exempt from stamp duty](9c4a0d7d-b127-4377-a1af-6a4f53b294e6.md) · *ft*
 - [Letter: Pay care workers enough and you solve the crisis](e3954b54-1da0-4733-9e0c-6e2aa99690a6.md) · *ft*
+- [Letter: Estuary English](06e193aa-b48b-45cd-ab6a-147485fb8ff8.md) · *ft*
 - [Letter: How empires end](eb86f087-e1cc-4d98-98fa-3552f9b53b2e.md) · *ft*

@@ -1,9 +1,11 @@
 # 2024-10-14
 
-143 articles · [October 2024](../README.md)
+147 articles · [October 2024](../README.md)
 
 - [Kill List podcast review — what happens when a hacker uncovers a hitman’s website?](8e8a2ccd-21ff-4b58-b957-ec09c6d06a59.md) · *ft*
 - [Correction: Green­wood Con­sor­tium](de729444-f188-400b-a91e-9f235d23a9ce.md) · *ft*
+- [Letter: A troubling statistic](6e53d74d-bd16-4c36-9aec-36d986f0ad1e.md) · *ft*
+- [Letter: UK means-testing debate feels almost Dickensian](a9baaab8-08b6-4b6f-9fa0-9491eac10d47.md) · *ft*
 - [Letter: Why China may object to N Korea’s Ukraine gambit](916ef737-92bb-417c-a64b-e79b6aea9a06.md) · *ft*
 - [Letter: The finagling involved in academic author inflation](afc55058-8591-4f99-a5f3-eb4ff77394c3.md) · *ft*
 - [Letter: EMBAs are a collaboration of executives and faculty](2c5eb865-613b-424e-9240-17dbb316352a.md) · *ft*
@@ -126,6 +128,7 @@
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](910108b1-5175-486c-8047-a4809ce96127.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](9505f31c-4844-4e4d-9e32-4eecc1ed3133.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](9b0f413f-bdca-48cf-a107-8ef2b6d54fc1.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](9bb4adda-c701-4685-bc9c-2c2d9c3e0dad.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](a67589f1-cd9b-4e48-9f9e-5aeff1498501.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](a8638db0-ae28-4163-ac5c-3e77d9a8a158.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](abe026e2-2cf4-4c97-8d61-7ccbb47ecc2f.md) · *ft*
@@ -134,6 +137,7 @@
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](dc8c548b-2358-49ee-aeaa-d236c599726d.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](e0ce2588-b606-4c4f-84a4-a9115b260a2e.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](e2d7319c-1c1a-4775-9412-b4efc41f2550.md) · *ft*
+- [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](e4442518-48e4-4342-8cb1-9d3d8a9bc0a7.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](e4ffb1a3-a17b-441f-b828-5073a7c042e9.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](eb0e8873-5569-4db9-8160-942841a7c3f3.md) · *ft*
 - [News updates from October 15: ASML warning on ‘customer cautiousness’ knocks chip stocks; Boeing plans $25bn fundraise](edc51846-5854-4b8c-8ef5-658b18e92269.md) · *ft*

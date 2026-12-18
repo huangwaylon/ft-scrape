@@ -1,6 +1,6 @@
 # 2024-10-09
 
-155 articles · [October 2024](../README.md)
+158 articles · [October 2024](../README.md)
 
 - [Letter: Well to recall the allies saw Austrians as Nazi victims](f613d91f-f124-4a55-bd44-386e069d05d8.md) · *ft*
 - [Letter: Reeves has to strike right balance on debt policy](57c999bb-7ad1-46f5-ab1b-9ddc60d8e2c6.md) · *ft*
@@ -88,6 +88,7 @@
 - [Mark Rylance’s vaudevillian turn unbalances Juno and the Paycock — theatre review](f1543f8a-85db-4069-a568-602bf5aaaecd.md) · *ft*
 - [Enda Walsh’s powerful Safe House lights up Dublin Theatre Festival — review](8784c449-9095-4c5c-951f-1563ed00cc5a.md) · *ft*
 - [Post Office battling to win trust of staff after IT scandal, admits chief](e23d6371-7d40-4d17-ba89-d4bfbdf6e834.md) · *ft*
+- [Wimbledon line judges to be replaced with Hawk-Eye technology](ccaabb64-599e-49f9-ac95-04ae3a26a407.md) · *technology*
 - [Hurricane Milton leaves millions without power after lashing Florida](8d348395-7286-486d-8837-49576c27ec8b.md) · *ft*
 - [My American Story: North review — Daniil Trifonov’s latest album bristles with virtuosity](ec4126a1-e9f1-4a4c-9cda-f4c79eeb0a81.md) · *ft*
 - [The best thing about sci-fi films? The corridors](7482ea40-641f-4967-b222-776f911b356b.md) · *ft*
@@ -98,6 +99,7 @@
 - [GSK shares jump after drugmaker reaches $2.2bn Zantac settlement](c8e35f8b-d956-4d54-8cae-58dbf8377ae3.md) · *equities*
 - [Breaking up Google would be misguided](440c4b0c-1d3a-45a5-949d-2ea43afa4495.md) · *ft-view*
 - [Boeing strike woes ripple through aerospace supply chain](84e29507-fd30-428c-8b73-22a3a830296d.md) · *ft*
+- [EU countries back €35bn loan to Ukraine](c873dda6-23f5-4479-bf98-dfdebabffac7.md) · *ft*
 - [Rachel Reeves rules out ‘exit tax’ for wealthy people leaving UK](6a52e390-9754-4044-b349-da101206731e.md) · *ft*
 - [Federal Reserve officials were divided over September’s big rate cut](f7cd43f4-9b20-4036-8e77-3d1411d528fd.md) · *ft*
 - [Bernard Arnault partners with Red Bull to buy Paris FC in latest move into sport](6ce0b60e-470e-4b0b-855b-a605c3f0a1a5.md) · *ft*
@@ -143,6 +145,7 @@
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](ad39f17c-1ff9-41e3-b4d2-e07e548fbc5f.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](b38d4db9-3018-4283-8b9f-333972b6537f.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](c47e30aa-cc1d-4e0a-87e2-5f117bf0ce9a.md) · *ft*
+- [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](c63f6bd4-82da-4729-ba47-b03c40bb7be5.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](ce6920ee-08e0-4f03-a0b2-458e25b7d011.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](d5ca5908-d628-4533-92b6-d40df00ce33e.md) · *ft*
 - [News updates from October 10: US inflation fell to 2.4% in September; TD Bank to pay $3bn to US over money-laundering lapses](d5fdc4c6-cc65-4e6e-984e-41744ac88b13.md) · *ft*

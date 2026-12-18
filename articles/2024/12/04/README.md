@@ -1,22 +1,33 @@
 # 2024-12-04
 
-126 articles · [December 2024](../README.md)
+208 articles · [December 2024](../README.md)
 
 - [Letter: Japanese groups will not be saved by foreign CFOs](bef7b32d-1f35-482b-922e-d494e514eaa9.md) · *ft*
+- [FT Crossword: Number 17,911](ffa6cb83-cf1e-4412-a3f7-1630199d59d3.md) · *ft*
+- [Letter: Time to end the cycle of grievance with FCA](878d0490-17d5-4527-82ed-bff8ca6a3d03.md) · *ft*
 - [Letter: Looks like we have bitten off more than we can chew](6a72c98d-692b-4357-9ef4-084abb6577bb.md) · *ft*
+- [Letter: A grim reality](21cde1c6-be40-40e1-a9a4-ff6778beac9c.md) · *ft*
 - [Letter: All shades of capitalism are on display in the UK](4f068906-cbe3-4d2d-ac86-667f5e5b8eab.md) · *gillian-tett*
+- [Western businesses in China hold on to hopes for Trump 2.0](111f0eda-2b45-44a0-af2b-144f4750ddc8.md) · *ft*
 - [EDF to keep 4 UK nuclear power stations open longer than planned](77cf3ac9-de0a-4dbf-aa28-8b6ffcd3ebe2.md) · *ft*
+- [Letter: High energy costs are hindering growth agenda](3399928a-2b65-447f-9308-f5a982f21b54.md) · *ft*
 - [Letter: Despicable behaviour has undermined globalisation](8480a800-e7ec-459c-94ea-e2e7752f20a7.md) · *ft*
 - [Letter: Skills levy should be raised to halt decline of apprenticeships](7f223046-1d2f-4c62-81ca-92a3d78c581a.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](05c3db71-9e91-4756-b334-343c9db17a79.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](07c30ab9-d3d5-4634-8f43-b72bc397ea44.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](2b54202b-5024-4281-a45d-5a0a3cfeff12.md) · *ft*
+- [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](2ed400fd-7c93-4b42-9a82-e65b3c012548.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](3b19f831-03ee-4f06-a21e-1e12ed51fec8.md) · *ft*
+- [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](4671b639-ed75-4680-9a24-7af8c0f1d1dc.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](4ca279ad-d086-491f-bd0a-1708bb8469ce.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](4e9bf710-597b-454d-b0db-2069d94d92bf.md) · *ft*
+- [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](5374af09-efda-4b40-9183-0b5ab357891d.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](5a4f4eda-3463-431f-aa64-bbcfcc12ccfb.md) · *ft*
+- [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](5bc8bdef-4434-4ec0-8bb2-71bf847ddd48.md) · *ft*
+- [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](62204c1f-1cac-4e77-b943-d876e3c6d9d9.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](6bc24ae7-1f5a-437a-9905-a5fd89a92909.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](6d5cb2cc-1c73-48eb-aa75-3c3d7da9fa60.md) · *ft*
+- [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](6ebcb3bd-ead6-4047-ac41-e744707a8898.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](7a3bcd6a-5b7f-4a0e-8efd-40d5a4d2a69d.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](87f6943e-2c98-46c3-b7a8-0f3a3ea034a1.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](8a94f58e-717e-4a7b-a4aa-f0ce868bfad6.md) · *ft*
@@ -24,17 +35,24 @@
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](a87a6c9d-2b91-472d-a781-4ef0169ed23c.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](b81e47cd-7461-4e3b-811b-56a0a0be1026.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](baf01cfa-8850-4777-8eed-e1d3c88c94c4.md) · *ft*
+- [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](be382c36-a087-43dd-88b4-e4c794ffc17e.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](c7fe3763-62f2-4279-915d-3ca75fbdc569.md) · *ft*
+- [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](c8a7e1fb-fa92-49a8-b209-a99bfa01f1a6.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](d610ac18-fc57-4757-9008-5a6c50c32720.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](d9f22ed5-875f-4b68-828b-a96ccd7f721f.md) · *ft*
 - [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](ddec8e8c-e6e5-470b-b2df-86052c039976.md) · *ft*
+- [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](deb422cf-d1c2-44ce-99a6-9db0035a3dbc.md) · *ft*
+- [South Korea crisis as it happened: Opposition parties move to impeach president as thousands protest](f65f935b-9254-493a-914f-ab47e368ec00.md) · *ft*
 - [Typhoo bought out of administration by vape company Supreme](0230c093-1b49-4832-b5f0-e3619e7c0a12.md) · *ft*
 - [Transcript: How to get the most out of older women at work](190d1bba-8ef1-4453-9771-bfaf12cee897.md) · *ft*
+- [China’s ties with Saudi Arabia buoyed by green tech](f0babafc-57e6-434f-9d94-013c312dc0f9.md) · *markets*
 - [Meritocracy enters the aristocracy](ae412397-8d97-4a80-9feb-8a65a533b72d.md) · *ft*
 - [Billion dollar squirrel: Trump effect fuels crypto’s ‘memecoin’ boom](66fe7655-704a-407f-8f20-a3f081296a36.md) · *markets*
 - [High-profile South Korean cabinet ministers offer to resign](a13a7978-6fbe-4f44-9c78-1fc066d8a88b.md) · *ft*
+- [Transcript: French prime minister faces no-confidence vote](8cad16cb-b957-4775-872a-df8f977f3070.md) · *ft*
 - [Why Northvolt failed to become Europe’s battery champion](c0917ee7-317b-4b93-a802-dfbd2d892c63.md) · *ft*
 - [French prime minister faces no-confidence vote](1e66775e-d426-4e46-9086-d2ad07c4dba2.md) · *ft*
+- [Invisible Nation review — a tour de force documentary about Taiwan](30adb225-8698-4924-9072-fefe25d3bd67.md) · *ft*
 - [Sage Toda-Nation: ‘Be with people you love and eat loads of good food’](351e9a0c-3a53-41d6-a15e-ad4d5677e684.md) · *ft*
 - [A deep dive into the story behind Handel’s ‘Messiah’](94570b3a-25b0-43a8-b244-a3f14b23bb47.md) · *ft*
 - [The dos and don’ts at top London hotels](0fde5ec7-a7b6-403b-bd70-fde537ea76a0.md) · *ft*
@@ -43,18 +61,25 @@
 - [Make-up artist Lisa Eldridge on how to gift beauty products](89adee00-2823-486e-b8a9-3e9a9896d274.md) · *ft*
 - [UK medicines regulator needs more resources, drugmakers say](808b6d62-472a-40c7-8238-6a6dba4e7bbe.md) · *ft*
 - [Alvaro Barrington: ‘So much of living is about an experience’](8230af46-fd1f-4b61-9215-f7f76dda131d.md) · *ft*
+- [Inside Aleppo: the Syrian city captured by rebels](76f9c99b-a52a-420e-bfe0-49c6d0f76efe.md) · *ft*
 - [Will my loved ones have to pay tax on my pension when I die?](86e47564-7310-41a9-b7ca-29d579ab68e7.md) · *ft*
 - [Activist investor targets HarbourVest investment trust’s 45% discount](6ff9656c-4b6f-4086-a7e5-a848055012fe.md) · *markets*
+- [Claridge’s owner to triple its number of hotels as luxury travel booms](7a208f4b-2704-4c6d-a8a5-5e1b308d8c30.md) · *ft*
 - [Susan Caplan: ‘I love gifts with a bit of history and a story’](ea500af9-e825-45aa-921c-a9731aafd743.md) · *ft*
+- [Olympian Dina Asher-Smith on gifts for relaxation and recovery](317374c2-77d9-4815-b6af-819d9f81cd8a.md) · *ft*
 - [The world’s best food markets](f9ff214f-7a91-4e1f-b89b-c0102801c725.md) · *ft*
 - [Blame AI for your gruelling job interview](afeaab73-94c3-4698-84df-6557ab1f3c71.md) · *technology*
 - [The Romanian liberal battling pro-Putin candidate for presidency](051fb9c2-a965-40b7-b539-5bf0656f6649.md) · *ft*
+- [Growth of player power spurs four-way football agency merger](da0d969b-2d22-42d8-811b-9770d9dee8fb.md) · *ft*
 - [Japan’s audacious bid to become a semiconductor superpower](3037a7fa-6260-4435-a58d-89aa12cf474f.md) · *technology*
 - [Nine gifts for nature lovers](a71d1205-8757-4772-a8be-5df503a67dd0.md) · *ft*
 - [Julien Sebban: ‘I have a gift cupboard at home’](3e29592d-98ba-4c84-b428-a694468747ca.md) · *ft*
 - [Bundesbank chief calls for softer debt brake to increase investment](702d21e5-63d7-44c8-8fc2-e52d050146c7.md) · *ft*
 - [Activist shareholder intensifies campaign for Rio to quit London](f66b3564-6809-4bba-b11c-cdef6a38de47.md) · *equities*
 - [Russia uses civilians as ‘target practice’ for killer drones](31b630b3-2639-456c-ba50-3caea7a9b2b5.md) · *technology*
+- [A turning point for the dollar is coming](7b97f48b-87e2-4cb3-bd3c-4e963356f109.md) · *markets*
+- [Larry Fink’s billionaire factory](3be1b17b-4eb2-4e91-8d74-e242e0cb82bb.md) · *ft*
+- [Holiday gift guide 2024](730d22be-3837-41e2-82b5-c68bc132b5ef.md) · *ft*
 - [Weak Australian economic growth hits dollar](313e7188-14c3-4097-ac2a-6a568e01d9af.md) · *markets*
 - [Transcript: Why Northvolt failed to become Europe’s battery champion](4f7dcd81-5bbb-4893-ad20-da73793fe9ec.md) · *ft*
 - [Abba’s Björn Ulvaeus warns of AI threat to musicians’ revenues](40b28a25-eddc-4ac5-82f3-dac0128a187f.md) · *technology*
@@ -63,68 +88,125 @@
 - [South Korea vows market support in wake of turmoil](c80fb7d1-bd94-40e4-8848-eff7c1bb9d66.md) · *equities*
 - [What makes a bubble a bubble](c49e5394-5798-4e51-ab0a-d1517b89d741.md) · *unhedged*
 - [City’s new bonus rules will be better for bankers than banks](d08451b8-d350-49ed-911d-a714e45b260e.md) · *alphaville*
+- [‘Revenge cycle’: South Korean crisis highlights deep political divide](29cfbd33-0b1c-4f1a-9800-7ff95e19496d.md) · *ft*
 - [Campari names Simon Hunt as chief executive](a3f3044a-3df5-4784-8aa3-d21eb6e4f115.md) · *ft*
 - [BoE governor expects four UK rate cuts next year as inflation eases](800198bf-afc6-4bf3-9053-81c0e07cc50a.md) · *ft*
 - [Central banks should tread cautiously with interest rate cuts, says OECD](3e84ce4b-d0f5-4e2e-98ca-608fcb361c20.md) · *ft*
+- [Bailey confirms ‘gradual’ means four rate cuts in 2025](def26ab5-3796-48ba-aeca-e3b6bbd8f3f5.md) · *ft*
 - [Nobody wants to be short this market: “equity repo” edition](dd359460-13c7-4a81-b59d-00bd91e3cbf7.md) · *alphaville*
+- [Wales the happy hunting ground for Reform](ef0cd1ed-3bdf-46e4-a8b4-6aaeb0b305b8.md) · *ft*
+- [EU set to crack down on Asian online retailers Temu and Shein](88086165-d74a-42b7-a2d2-79b6a97820e9.md) · *technology*
 - [Ultra-processed foods fatten muscles even if not eaten in large amounts, study finds](cf5a2dbe-84b1-4479-b772-f2951d7cb28d.md) · *ft*
 - [South Korea’s political shock will reverberate for markets](41a58c53-52b8-4848-b2bc-15ce928d0350.md) · *equities*
+- [Deutsche Bank chief calls for relief on regulation and ‘rethink’ on tax](3e79e083-a1d9-49a5-a170-1ec8a2a28249.md) · *ft*
+- [Sarah Banbery’s fantastical stationery](6a238a14-8074-4c9f-ab7f-4d5b21c1ce7d.md) · *ft*
+- [How to get more impact into investing](d6c7ef2d-4744-4db0-913e-f6ff59d075b9.md) · *markets*
+- [Lloyds boss warns of UK ‘investability problem’ after motor finance ruling](1ecdaceb-63e8-4fe6-be29-50441c31ee60.md) · *markets*
+- [South Korea’s tumult is a symptom of China-US strife](448a73e2-6cc8-43bd-a3c6-88b2a4ccb208.md) · *ft*
+- [Emmanuel Macron calls on lawmakers to vote for Michel Barnier](b1f1a07a-b75c-473b-ae53-971c56d65f7e.md) · *ft*
+- [America’s nightmare is two feral parties](b9a7d5a5-f4f2-4a2c-bb15-476121d5dec9.md) · *ft*
+- [GM takes more than $5bn charge against China businesses](58ded7a9-ed83-4b6d-9948-7dac7bc42172.md) · *ft*
 - [Black Doves TV review — Keira Knightley and Ben Whishaw delight as undercover spies in new Netflix thriller](60564faa-2b40-4d8b-8c62-3ad02b077c5d.md) · *ft*
 - [Messiaen: Turangalîla-Symphonie album review — joyous rhythms and glinting clarity](0404d1b8-0a16-4c70-a722-8539e83e75b4.md) · *ft*
 - [She’s Always Hungry by Eliza Clark — dark fun with unlikeable people](ab2a2ba6-ae79-4dbb-988c-c8b62a4bc075.md) · *ft*
 - [Present perfect: 2024’s best garden and interiors books](ebca3700-fefa-4b3f-b6ea-3d65fa687192.md) · *ft*
+- [What does the EU’s rightward shift mean for green policy?](322204cb-608e-47c0-98cc-5c15c29dd733.md) · *ft*
 - [Polish billionaire seeks support for ‘deepfake’ scams lawsuit against Meta](f390bf57-d3bd-4462-a722-cd1b755589a3.md) · *technology*
 - [Lift-off beckons for drone start-ups](ef4feab1-cb26-4631-b59d-e22e778b025c.md) · *lex*
 - [Canary Wharf bondholders sign off on £610mn refinancing](b0517c19-0a84-425a-a050-83df3147928e.md) · *markets*
+- [Expendable is a kitchen sink drama for today — review](fc5795e8-b858-48a5-9e04-205d8247f9ba.md) · *ft*
 - [Sadiq Khan warns UK leaders not to be ‘sycophantic’ towards Donald Trump](c7cb852f-83be-4960-b0cc-35bef8264e51.md) · *ft*
+- [Opec expected to extend oil output cuts as it waits on Trump](6e1a2bbb-09a5-405f-81c6-5f8c64315fd1.md) · *markets*
+- [How Warhammer maker Games Workshop made it to the FTSE 100](55208539-6010-4a2a-9462-4e795e26b704.md) · *technology*
+- [Rebel advances in Syria spell danger for Russia’s Middle Eastern ambitions](612359a0-c478-4e00-b9b2-a79e493c58b0.md) · *ft*
 - [The positive flipside of rampant inflation](2988f124-f1ec-4977-9856-8eb88a805cea.md) · *alphaville* (markets)
 - [Investors signal a return to UK equities](84544d70-746f-490c-a043-86182236d9d8.md) · *equities*
+- [UnitedHealth executive shot dead in ‘targeted’ attack in New York](1830b2d7-ce27-4f63-a35c-9d4677c7f9a7.md) · *ft*
+- [Former EU justice commissioner Didier Reynders investigated for money laundering](814a798f-3dc6-4597-b679-476b4c67dfd9.md) · *ft*
+- [Bridge: Declarer’s strong hand ravaged by ruthless defence](492c3507-4b4a-451c-9021-04051dd0f4d8.md) · *ft*
+- [Orbex suspends Scottish spaceport in blow to Highlands ambitions](a00f194c-12ad-4672-916d-db8736523d4a.md) · *ft*
 - [Donald Trump in talks to replace defence nominee Pete Hegseth](ec08c06c-7a6b-467c-a25d-3be16e59e92d.md) · *ft*
+- [Mexico makes largest fentanyl bust as Donald Trump’s tariff threat looms](e589d61b-eba2-483d-b88c-718d9da3a8ab.md) · *ft*
+- [UK uncovers vast crypto laundering scheme for gangsters and Russian spies](31b9053f-343e-4c47-ace9-2b0080ec8799.md) · *markets*
 - [DAZN agrees $1bn deal with Fifa to show inaugural Club World Cup next year](392978eb-4542-47e1-ac3b-dacab6fe14e9.md) · *ft*
+- [Tata Steel UK losses jump fourfold](3bb955cc-079c-4545-9d10-ca3a187529a9.md) · *markets*
 - [Scottish government vows to scrap two-child benefit cap](2aa89deb-e54a-4d91-b67e-316cebda8c6e.md) · *ft*
 - [Ex-Trafigura COO ‘forgot’ about compliance committee, court hears](e2546c41-a365-4828-8cb1-8454c5af3010.md) · *markets*
+- [Google DeepMind hits new milestone in AI weather forecasting](4a2f0a5c-d23d-4f6a-9c89-32c1d76be19e.md) · *technology*
 - [Stellantis chief’s exit pay deal to be less than last year’s €36.5mn package](07372719-72a9-44d5-bd82-98b22be717aa.md) · *ft*
+- [Mozambique’s auction of ‘tuna bonds’ fleet fails to attract single bid](f878edf9-2534-4f8c-8202-d0659231ec01.md) · *ft*
 - [Starmer refuses to repeat Labour’s G7 growth pledge](5cc18d4c-52a6-4a28-9ea9-7e1714b3fe03.md) · *ft*
 - [Top Direct Line shareholders hold out for higher Aviva bid](248ddf43-793a-47e0-a4cd-6a7d564b2075.md) · *ft*
 - [Private equity group Cerberus ordered to pay Sabadell €400mn](4cd6dcd9-f6a6-4782-8f3b-0193b5eea6c8.md) · *markets*
+- [Out of/Into: Motion 1 album review — energetic new album spotlights Blue Note stars](50f8f71a-2988-4086-b38f-ff2840b4b4e1.md) · *ft*
 - [Mina: Gassa d’Amante album review — Italian pop diva displays her undiminished power](2476d625-36f7-4375-be63-367af119541d.md) · *ft*
+- [Lucinda Williams Sings The Beatles from Abbey Road review — world-weary vocals and fierce solos](1c50de27-ab3e-4239-90e0-2ea5dbe13f18.md) · *ft*
 - [Women of a certain age: can they solve the talent shortage?](8de1f7a6-cdc9-4ce5-8055-fa26504ca3dd.md) · *ft*
+- [Donald Trump nominates Peter Navarro as senior economic adviser](25afde65-fa9b-4055-aa86-676828a22d22.md) · *ft*
 - [Memecoins will go away once we stop paying attention to them](3903dff6-a0d4-4fd2-9666-219d9b149b29.md) · *alphaville*
 - [Nato’s Rutte says Russia supporting North Korean nuclear programme](b32143c5-d11c-431b-bb98-add5b6f15015.md) · *ft*
 - [Need Christmas gifts for the finance nerd in your life? We’ve got you covered](36672d94-bed8-43da-aabb-19386788239d.md) · *alphaville*
+- [AstraZeneca appoints new China head after long-standing executive detained](392ebeec-fd1f-49fe-ac3c-9df1744a9d97.md) · *ft*
 - [Shell signals no new offshore wind projects](721c8c1c-9e27-4b32-af16-03d759b1d1a5.md) · *markets*
 - [A stress test for South Korea’s democracy](e7d199dc-7ca7-4a41-ba17-eaeb76e2f64a.md) · *ft-view*
+- [Crypto advocate Paul Atkins picked as SEC chair by Donald Trump](1965788b-3d29-418a-92fe-41eb6a0d7450.md) · *markets*
 - [Delaware struggles with Tesla investors’ disregard for governance](b741b967-42c4-4078-9992-4dcea91cb4cc.md) · *lex*
+- [Romania blames Russia for election meddling](2a5e9357-21e6-4701-b411-3c33b4e6c5b7.md) · *technology*
 - [Police investigate Boohoo claims of stalking](15c1e97b-912f-4d51-9964-324597271375.md) · *ft*
+- [French parliament votes to oust Michel Barnier’s government](8fdb5367-1de2-4959-885c-c96b408a28ad.md) · *ft*
 - [Elon Musk plans to expand Colossus AI supercomputer tenfold](9c0516cf-dd12-4665-aa22-712de854fe2f.md) · *technology*
 - [Jay Powell ‘not concerned’ over risks Donald Trump will stifle Fed independence](3883dbfa-5bf0-47b4-addb-2d37b8d5276b.md) · *ft*
 - [Jay Powell and beige book underline US economy’s strength](8516f2f1-00b6-4cc4-875d-4e130c6a4b14.md) · *ft*
+- [City minister warns FCA on ‘name and shame’ plans](69e3af6e-f3cd-4357-8f4e-bf1b70e04bf4.md) · *markets*
 - [‘Finish line in sight’ for EU-Mercosur trade deal, says Ursula von der Leyen](cd13453a-fa0c-489f-a3a5-ae016cae1d2f.md) · *ft*
 - [FirstFT: Bitcoin hits $100,000 on back of Trump support](ff16f5e5-c61f-42bd-b59a-af67e2a6fa10.md) · *ft*
 - [Keir Starmer to take aim at Whitehall with new UK ‘mission’ targets](de4c006b-db51-47e6-8e0f-88be647519be.md) · *ft*
+- [World entering third nuclear age with few guardrails, UK military chief says](c8c3c09f-a596-4c0f-9ba2-3b9b851e6be3.md) · *ft*
+- [Colombia finance minister resigns amid corruption probe](7fd86ed7-d58f-44bd-ad65-66b3afabd455.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](019da532-0f0d-40cc-b20e-f7af85f6afdc.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](041717f8-78f5-4d65-b386-35643ef854f1.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](17f35ff2-67b4-4871-b9fc-e18a5c39fa3f.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](1dcc39f0-a57c-4b4b-94b9-f9a77c61106f.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](232bd49d-f3dc-4f95-82c7-0da8bbb8af7b.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](24b8ca5f-6e35-469d-9a4e-756d07dab9e7.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](328deb53-9d98-4ff7-aa25-a1f8b4035aa2.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](33d7cf07-f851-4ff3-a540-e3a05a5ff0ac.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](363018d8-b48d-4bd7-9ac1-b16863d3c6cf.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](3d5507c1-0024-4c90-86be-fb93986b18d2.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](454eb0ff-c384-4f64-a3c5-00a8ef3eb376.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](4581a130-81d8-4882-8654-e3eb3363e255.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](464e1c95-ac34-4198-bf59-0e7f6cc6b404.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](4aa3bcf6-bd54-4208-b171-7bd69ed8dd3b.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](54ceedb4-9969-4957-b36c-4654954adeb9.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](72cc744c-910b-4753-acbe-a338b9eb5800.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](7e03d883-7959-4fa2-ad91-c461284f88e6.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](7e5e82a8-f6f7-417b-b030-9079e580fa01.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](832cd594-a264-4526-b42d-e7e34fbd6389.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](88e010b5-dcd9-4deb-ac89-1f9c40a68c77.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](95c4ed8b-73a7-4c6b-be59-7a367f88368f.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](9f481125-7130-41e4-b51f-29f9c2363ff5.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](a400741d-1b19-4e74-b9d1-03270d341f95.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](ba0f4efe-fbf4-470c-8866-048830d5ead2.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](bfe3b482-a8cf-4cf8-9494-dbf518df8e65.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](c047f8dc-b7cc-48cb-850b-dfc02fca2abb.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](c2e02915-9ad7-4ca8-9afa-80dd4fe508fd.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](c603bd62-3367-47aa-ab56-fea7a3c2be72.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](c668d4d8-2268-4a55-9d8e-40bdb0e83e88.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](c7328b00-dd56-43e2-9f7f-68b2bbf4672d.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](d1a9e1be-e0f1-496c-a57a-5f41f751e2a1.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](d2a22984-2036-4938-a26b-85fca52d6e24.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](d4744eb4-cee2-4499-bf4b-e9cad9421130.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](d5386422-c626-40a9-8170-7f8da50ba910.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](d601fac0-d284-4867-aaf0-304345240ad9.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](d6df32e9-78f5-4d9e-80ef-6e6437aacde5.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](d6e833c1-2961-4254-aeb6-fecf191f6f26.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](dafd503c-7201-4fc2-8424-aae2690f41d2.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](db2bffce-09d6-4b11-ab09-648335855cd0.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](e8e2908e-c109-4dbe-971c-7753ed186004.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](eba0d7ea-d97d-4cc0-bfb5-48519e83f690.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](ec643e4e-1a9a-4019-8888-f215509b3d55.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](f0aedede-ad3e-4311-8d64-e501f1da3410.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](f6a9ae14-7b28-4697-b16e-6e9cfdc9f5f5.md) · *ft*
+- [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](fb558497-e540-4461-b273-f3d6818d2947.md) · *ft*
 - [News updates from December 5: US judge rejects Boeing’s guilty plea deal; Mike Johnson and Elon Musk tell US federal staff to get back to office](fb696583-f66d-4324-b08f-25869b037fa3.md) · *ft*
 - [Emmanuel Macron faced with difficult choices after French government falls](707f5507-117e-4229-8823-f82103445213.md) · *ft*

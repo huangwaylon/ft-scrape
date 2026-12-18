@@ -1,33 +1,51 @@
 # 2024-12-18
 
-93 articles · [December 2024](../README.md)
+140 articles · [December 2024](../README.md)
 
 - [Brexit hit to UK trade less than predicted, says study](2a5e02bf-0f06-4fd8-abd7-742257c0acde.md) · *ft*
 - [Letter: Why should public sector enjoy unfunded pensions?](3ba90b54-3c13-4236-b1b5-199bf9f2d188.md) · *ft*
 - [FT Crossword: Number 17,923](f7666828-524d-41a6-bec4-d0d437541e4a.md) · *ft*
 - [Divorce law in England and Wales ‘promotes dispute’, report finds](5422853e-e06a-4870-8c26-fffd98710fd4.md) · *ft*
 - [Letter: Tokyo long weekend plan won’t end population woes](00b1a955-e0b4-4995-a447-f6984e2ab61c.md) · *ft*
+- [Letter: We’re ready to act on ultra-processed foods if causality is proven](f3bcc428-b92e-48a5-b913-0d8a20782740.md) · *ft*
+- [Correction: Andrew Wis­hart](91c2cc83-ef1a-4038-b22f-f766f36b1b4b.md) · *ft*
 - [EU should force customers to buy less polluting products, companies say](3db4ee9b-ab5e-489e-8137-3701207f7eb3.md) · *markets*
 - [Correction: GSK sub­si­di­ary ViiV Health­care and Colom­bian reg­u­lat­ors](82889550-f37d-411f-bd21-a04c00ace08e.md) · *ft*
 - [Chinese businessman with links to Prince Andrew accused of spying](7991776e-52bc-4ef8-ba86-e7901682d1a1.md) · *ft*
 - [The leftwing firebrand who could be South Korea’s next leader](125f5537-3d46-41e5-81e9-26b8fc4968eb.md) · *ft*
+- [‘A different animal’: inside Huawei’s nascent EV business](9760cd8e-b6ea-4dcd-96fa-e80432c3c8b0.md) · *technology*
 - [Chipmaker Kioxia rises on debut at the end of Bain’s long road to IPO](72ee21bf-2063-45ce-bfba-d9432a3d865c.md) · *markets* (technology)
+- [Transcript: How to get ahead (without getting promoted)](29e1ce6b-9f90-49aa-af07-c5b3a69d4e03.md) · *ft*
+- [Javier Milei scores Argentina economy win](b43ae344-f85e-46d8-af8e-11006cdf117c.md) · *ft*
 - [How the AI boom is reviving Three Mile Island](74c1de02-e9cb-4f12-a4d1-59ef6b4b3b36.md) · *technology*
+- [New Jersey’s Hoboken beckons with brownstones, a boho vibe — and baseball](7a342b25-fafd-4a91-8a32-888dd8c195fa.md) · *ft*
+- [David Bonderman, 1942-2024, private equity’s globetrotting rock star](82af78a8-d5c7-4f32-b95f-0e7b53b810dc.md) · *markets*
+- [Brazil currency sell-off piles fiscal reform pressure on Lula](1c67dc52-4791-4c33-9412-6462b81b8078.md) · *markets*
 - [Postcard from London: a Christmas sleepover at the zoo](d9e1e70a-8177-400c-8165-f0a52056dae2.md) · *ft*
+- [Climate politics could be about to go into reverse](1f7f9379-f2b0-4c98-8fa6-d0ae1d49c76b.md) · *ft*
 - [Transcript: Javier Milei scores Argentina economy win](d32312e4-2c9e-4e7c-9ed2-0e8e7377d2cc.md) · *ft*
 - [The best 2024 albums to listen to over Christmas](e5e92018-f91e-4e69-aefb-45ef227295a6.md) · *ft*
 - [‘What choice do they have?’: America’s CEOs bend the knee to Donald Trump](8236545b-4ec7-4e0d-8d53-d9ef5d3f0882.md) · *markets* (technology)
 - [University tuition fees in England set to climb above £10,000](7ead544d-2dee-4250-91e3-ff60ce53f571.md) · *ft*
+- [Transcript: How the AI boom is reviving Three Mile Island](ac9e76cf-4363-4b39-89f6-cd71908329da.md) · *ft*
 - [Liquidity risks in markets are not intractable](91e7cd14-cf92-4537-b9f9-6f0b887b8842.md) · *markets*
 - [What to wear this party season](980de002-1d25-442c-9f34-52d593760e66.md) · *ft*
+- [Natasha, Pierre & The Great Comet of 1812 review — War and Peace musical succeeds against all odds](994f845d-3fd9-4c03-9107-e7661c0cfb0f.md) · *ft*
 - [Gloves come off in fiery start to German election campaign](0ee47bce-a82d-4c51-807c-5ef49c9f97ef.md) · *ft*
+- [Denmark to revamp defence plan agreed just 8 months ago](9744ac4f-57a7-4934-b85e-004fbfda2e38.md) · *ft*
 - [AstraZeneca insiders expect sales dip in China after arrest of local boss](0dc1972a-50ec-415c-8cc1-7b381de2e7b0.md) · *ft*
 - [Microsoft acquires twice as many Nvidia AI chips as tech rivals](e85e43d1-5ce4-4531-94f1-9e9c1c5b4ff1.md) · *technology*
+- [How to wear romantic shirts](a30eff34-72b5-4cac-a664-ebebc46e4b96.md) · *ft*
+- [The man who wants to be private capital’s kingmaker](fd60bbab-b3dd-40ef-ac02-835c077fe4a1.md) · *ft*
 - [Lessons from an unusual corporate succession plan](93153761-bf10-4b12-b566-b8ed1e73c399.md) · *ft*
+- [Ineos Energy chief warns ‘punitive’ UK taxes make North Sea uninvestable](8000aaf1-6571-4b71-ba66-820dc4472472.md) · *markets*
 - [The new tech treatments that could improve mental health](134bddde-23fe-4214-a3ee-ff0e131a5f71.md) · *ft*
+- [Lars Windhorst and H2O: scandal, spies and the superyacht | FT Film](c6ac8856-6423-4081-8eda-7c8f6d07efe2.md) · *ft*
+- [China’s ‘magic weapon’ helping Beijing wield influence in the UK](85a307e8-da2b-494d-9324-d30181a3ba9a.md) · *ft*
 - [Best of Further Reading 2024: FT journalists pick their favourite non-FT articles of the year](7849a447-7336-4e13-8578-794a35505a77.md) · *alphaville*
 - [Why enlargement will overshadow the EU-western Balkan summit](4c30bca2-59e3-43d6-aa00-33778ea2bf70.md) · *martin-wolf*
 - [Which sector will lead the market in 2025?](77081dd8-5d84-432e-97e6-a019870ff688.md) · *unhedged*
+- [UK inflation rises to 2.6% in November](06d172a6-5583-49f1-a2a3-76fb65091b4d.md) · *ft*
 - [FTAV’s further reading](09618171-53c4-4f9c-8f95-9eb69c3bc27d.md) · *alphaville*
 - [UniCredit lifts Commerzbank exposure to 28%](7110942a-3d8a-4717-ade4-1c7136a4b2da.md) · *ft*
 - [Moscow arrests suspect in general’s killing](b3a24ce6-5d1a-4773-b6eb-96f5cf676a6b.md) · *ft*
@@ -35,39 +53,63 @@
 - [Never ever make predictions](3e928a47-a6f0-4e0a-9bb4-3e7dbc749ece.md) · *alphaville*
 - [What I got wrong in 2024](809cc569-e68a-42a2-b4ee-a57f25b60da3.md) · *ft*
 - [Far-right Israeli minister attacks Gaza ceasefire proposal as ‘surrender deal’](db4598b7-5220-4b8b-b765-5021d33d89e2.md) · *ft*
+- [Starmer deal over Chagos Islands in turmoil after Mauritius reopens talks](3d5b0bb8-063a-4dd5-bde2-b6443d8bbe74.md) · *ft*
 - [Land Securities’ latest shopping centre bet is not an obvious bargain](90daa221-aabf-4a73-bd3f-dfd444a648bb.md) · *lex*
 - [Recipe: Classic madeleines from The French House](d9e2e114-8a3e-4f9c-993b-08653830a0f7.md) · *ft*
 - [The ultimate Muji experience – across seven floors](671c21a1-700d-47fa-81de-e2a1670b973b.md) · *ft*
+- [The vast spy agency behind Russian general’s death](4cdeb538-ba49-42bf-a670-5b149fbc9ceb.md) · *ft*
 - [UK electricity networks plan ‘unprecedented’ £77bn investment in clean power push](80109d5f-641b-46e2-8966-d611f794bfdb.md) · *ft*
+- [Consolidate to survive: what the Nissan-Honda merger talks mean for Japan Inc](696b4d53-1415-47ae-a832-b2a6ceb4cc77.md) · *ft*
+- [BHP faces class action over sex harassment and discrimination](b09156c9-6e9e-4a9c-ad9a-8a0d7d6ad220.md) · *ft*
 - [Economics can’t explain all the anger of voters](29b5279a-6210-4488-8a20-1a1fc2c0cf61.md) · *ft*
 - [Parisian trio Juniore intoxicate in Sixties throwback Trois, Deux, Un — album review](f2e6be25-4ffc-4102-8748-9afbe4534a20.md) · *ft*
 - [Sam Altman-led nuclear start-up signs major AI power supply deal](137ff7ad-bc84-421d-bd8c-f7264adfe6e4.md) · *technology*
 - [Trump can bend Biden’s industrial policy to suit him](848d6471-baf1-4b6b-8034-75ff48a819a4.md) · *ft*
+- [A moment of truth for green financial alliances](befade97-bbe0-4f1d-af9e-ae2981fcfbdb.md) · *ft*
 - [Fewer people are finding jobs](a5bf1b9e-6f9f-4905-8fb3-5d1da404daef.md) · *alphaville*
+- [Unfree movement — why can’t Africans travel around Africa?](3685de67-c99f-4904-871d-4522478589b3.md) · *ft*
+- [Tortoise Media closes deal to buy Observer](66cebe16-fdc8-41a8-8756-1ac2aae29d78.md) · *ft*
 - [London rents rise at record 11.6%](fa6fdb8e-c36e-4854-8b3a-1552ab41f217.md) · *ft*
+- [Porsche-Piëch family pushes for Volkswagen plant closures](c96180ff-4b23-4044-83e7-e44b8f2064a0.md) · *ft*
 - [Cat on a Hot Tin Roof review — a bruising, claustrophobic drama](49a948d9-eb75-42bf-af10-fd5188ec6c1f.md) · *ft*
+- [Microsoft’s Sarah Bird: Core pieces are still missing from artificial general intelligence](aac74337-cb3f-43e7-894a-d85afedd3610.md) · *technology*
 - [The food fight over Lamb Weston will be messy](e0e12931-a252-4f06-815c-a002fef1b520.md) · *lex*
+- [Norway is assessing its EU options as a second Trump term looms](dbd32579-7cfa-4e01-b7fd-35f1ff721203.md) · *ft*
 - [Boaz Weinstein takes aim at seven UK investment trusts](d29b1256-9ed0-49bb-b84b-335da701688f.md) · *markets*
+- [Holyhead port closure risks ‘shortages’ in Ireland, hauliers warn](d519fb25-2b5a-42b3-844d-8b571bda9c93.md) · *ft*
 - [EU watchdogs call for disaster-relief fund in wake of Valencia floods](8a817c1e-dca4-4784-aba3-8cb414e23977.md) · *markets*
+- [China is rapidly expanding nuclear forces, says Pentagon](5290c045-09d1-4da1-844b-166bf227584b.md) · *ft*
 - [Start-up Vultr hits $3.5bn valuation in funding frenzy for AI cloud groups](946069f6-e03b-44ff-816a-5e2c778c67db.md) · *technology*
+- [There’s an opportunity for the UK in semiconductors](84b55ef2-cc66-4a5f-a90b-e2537290413a.md) · *technology*
 - [UK borrowing costs climb as ‘stagflation’ fear stalks gilt market](2386999f-6f7e-4647-903f-9b2a088e89af.md) · *markets*
 - [Honda and Nissan need off-road thinking to solve EV challenge](98f0de67-4dc3-4861-9511-678ad4b98d60.md) · *lex*
 - [London’s Groucho Club given permission to reopen](b4b29bf0-78e6-4f34-85ca-0a9cec6376b1.md) · *ft*
+- [Political donations: can Elon Musk become a major backer of Farage’s Reform UK?](f77dffef-310b-4d41-8adc-2d114a125ba6.md) · *ft*
 - [US Supreme Court will review TikTok divest-or-ban law](d4d76892-558e-4bdc-87f4-5f0c71fcc06e.md) · *technology*
 - [Lean on me: why leaders need more support](ca28a8c3-d7a0-4891-a391-eb919968feeb.md) · *ft*
 - [Canada’s political turmoil](96de94b5-239b-4919-96cc-1f1abfc8f732.md) · *ft-view*
+- [Reeves to take UK bankers to China as she seeks closer business ties](8fb9dc26-1035-4d80-8450-c18ab1a40dc5.md) · *markets*
+- [UK footwear chain Shoe Zone blames Budget for shop closures](68ee79da-50e4-4ee4-b3ae-3035b89253a0.md) · *ft*
 - [WealthTek boss charged with £64mn fraud to fund ‘lavish lifestyle’](9839d83b-bbc4-4fcd-9a01-d22a29c659b5.md) · *markets*
 - [Federal Reserve cuts rates but ‘hawkish’ forecast hits stocks and sends dollar jumping](500f561c-09f1-4e7e-a63c-b2a082ef8b55.md) · *markets*
 - [Federal Reserve delivers cut but foresees restrictive stance for longer](3cb02fcf-8f20-4f78-9ceb-b7ad08e5d34e.md) · *ft*
+- [Senior Tory urges Elon Musk not to back Reform UK](e0b871f8-b3ca-4bf3-944b-ec3f4367b89c.md) · *ft*
 - [FirstFT: Trump 2.0 looms large over Federal Reserve’s 2025 outlook](b5f478f6-4e2c-4bca-b06a-dbd4f282b568.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](08acbe12-4d11-473e-b7f4-023549b750a4.md) · *ft*
+- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](142cba2a-d062-426c-b7f5-8ba517ddc870.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](196e2f63-ee6d-4628-9dd4-367653bc8d9c.md) · *ft*
+- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](1f37744c-990b-4e9c-9f21-70da5be837ab.md) · *ft*
+- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](24fda665-3997-431f-9cac-8e384c4d5b48.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](258095e1-9c66-48ab-bfbe-d15edad6107e.md) · *ft*
+- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](28722ba0-b8dd-4dde-80f3-35a3085e2870.md) · *ft*
+- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](28c906a4-21a4-45d0-9a53-cb1c6e23f43e.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](29711e04-82fe-4e5b-baad-65eb3780dc6e.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](2d30a1a4-c9d9-4e37-9090-8e53ffee5696.md) · *ft*
+- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](2d72489b-b358-4593-8eb9-7c46bc2731f0.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](2f654c09-dbdc-457f-9c8f-722567d67602.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](36983445-7ac3-42af-a47f-5008488f1bca.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](3b44985f-0df2-444a-b136-03dcd545dd4d.md) · *ft*
+- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](4472b1c2-20bc-4b89-8775-782e4a41eb31.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](4972a9b8-2e74-45e1-b5d4-5274a4828452.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](51272270-d632-47d1-a1f1-a238ad3c0b91.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](52479dad-4e9c-40bf-8467-f51c59635105.md) · *ft*
@@ -78,6 +120,7 @@
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](76eee65b-02a0-4088-bc54-acde609dfb4a.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](79c2917c-caf8-438b-98d6-9f4f88d31c96.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](7a18423a-d4c2-4fa8-96ad-bb069e886ec5.md) · *ft*
+- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](86b6b8cc-5bec-44d5-95d9-1e15a6c9ae58.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](8d03fa1b-268e-4009-9e0e-ad2b55a1adf0.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](90942fab-f639-4976-a6e0-975cf41c23ae.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](912e4aaa-ab1f-4b4b-bba2-294d18da539a.md) · *ft*
@@ -85,10 +128,14 @@
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](94a2e8cd-c69b-4ff1-b803-6be964e6c4f2.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](94e2d645-d3dc-47d2-aeaa-bc5af682c888.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](9f828328-ce9d-4dde-a579-3b797ae4d04f.md) · *ft*
+- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](a004e997-0cd5-4ede-9b2d-91684de13d68.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](a8226a84-4cf6-4dcb-947e-150d5bda760c.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](b731d591-44f5-46c0-876d-067fd76fdc48.md) · *ft*
+- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](bc16929b-289a-4486-afec-191185474398.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](d357e524-bb97-4d2c-bd11-c6409079ea4d.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](d42b8a2a-1704-4105-94cd-cab344fef18a.md) · *ft*
+- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](d84c615f-4846-4c9e-9743-6e9a888b1673.md) · *ft*
+- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](e21898ae-43f2-4ea1-9c50-b154cfa93abb.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](e299436c-3eaf-42f9-9dbf-12bd8ec3ecb9.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](ea7d95d6-52da-4842-bd32-748bbd86bbb3.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](f9d06364-ecbb-4fce-b3c1-c774e08b60e6.md) · *ft*

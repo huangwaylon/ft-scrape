@@ -1,6 +1,6 @@
 # 2024-11-13
 
-160 articles · [November 2024](../README.md)
+168 articles · [November 2024](../README.md)
 
 - [Letter: A simpler explanation for postwar drift to the left](b37a2680-f07a-4104-b104-8feeb280118d.md) · *ft*
 - [Letter: Vienna was not only city to commemorate the plague](3e4eafd1-2809-4956-8391-0aeba4716f0a.md) · *ft*
@@ -32,6 +32,7 @@
 - [TISE finds best place to capitalise on private assets](12cb67b4-d86c-4a75-8887-e0b41271279c.md) · *markets*
 - [Games that offer good clean fun](225d70ec-e6ec-43fb-bbbe-3ecc7b2b0104.md) · *ft*
 - [Tyrol chic can have a playful appeal beyond the Alps](9692579d-f4d3-472d-8da8-d299905220d4.md) · *ft*
+- [TeleTracking proves that efficiency is the best medicine](0d6188d8-9238-4276-92b1-33b65ac64577.md) · *technology*
 - [‘Winning The Apprentice was great. But I’d like to go solo now’](60c4fbef-d5cc-4737-b823-fea9e99624da.md) · *ft*
 - [Mali’s junta escalates fight with mining groups over profit share](da63f749-1ebe-42f7-b43e-b832962d5c49.md) · *ft*
 - [Cepsa rebrands as Moeve to mark shift away from fossil fuels](09fe6127-b97d-4144-8f9d-ccdc6f7a0ef5.md) · *markets*
@@ -45,6 +46,7 @@
 - [Transcript: Wall Street, tech and energy during Trump’s second term](52d50764-0a33-43c6-a07b-62e8b88988d0.md) · *ft*
 - [Do I have to pay a year’s rent up front?](3be54b3b-566e-43fa-afc5-933ec0e215b9.md) · *ft*
 - [UK construction executive sues Saudi-owned developer for $100mn](beed76da-1509-4c60-9e7d-1a8e9ddf8d17.md) · *ft*
+- [Will a Republican Congress give Donald Trump everything he wants?](00d48186-589b-4a06-ae3a-2f5956a9f1af.md) · *ft*
 - [FTAV’s further reading](bd504cba-0a70-40b0-8107-397aeea4c8e5.md) · *alphaville*
 - [Donald Trump’s mixed signals for gas market](0e86360a-f138-4cb8-83c2-30ba09f9cec0.md) · *markets*
 - [Transcript: Ukraine’s plan to win over Trump](852d4c2c-8f17-4c5a-a30e-fca727133a7a.md) · *ft*
@@ -58,15 +60,18 @@
 - [Ukraine and Russia fight for advantage ahead of Donald Trump’s return](adbef9e8-43a5-4da6-b9fd-a193bd5cb10c.md) · *ft*
 - [US-China relations will depend on which Trump shows up](50d776c7-d5d9-4b76-b11a-abefd2eef5af.md) · *ft*
 - [How the FT’s Reinvention Champions adapted to a changing world](3cf3130f-ab4c-498f-82d2-2d87e9132b5c.md) · *ft*
+- [Brazil’s global balancing act is trickier than ever](9dc17aa0-5967-4c56-927f-efe14367c820.md) · *ft*
 - [‘The most badass airline on the planet’: Lebanon’s carrier flies through war](67ce8585-d59a-40a4-9e89-efd2005f69d5.md) · *ft*
 - [Lights fantastic: chasing New York’s vanishing neon dream](cd89237d-2a51-4a2e-b01f-75010bef6c0e.md) · *ft*
 - [Mean reversion: has AI abolished gravity for share prices?](61fbb28b-93d1-48f3-93dc-7669b6a62e69.md) · *equities*
 - [Why Scholz caved on an early high-stakes German election](8803c0b7-3912-4a01-ac19-62719d4df24f.md) · *ft*
+- [Thames Water wins bondholder approval for £3bn emergency loan](b3f00942-4559-4348-bfa5-ec55415c0b28.md) · *ft*
 - [7-Eleven starts talks with ACT on $47bn takeover bid as ‘white knight’ emerges](0dfd4ecd-a8af-48bb-9c25-b0d4042a7952.md) · *ft*
 - [Fintech Klarna files for IPO in US](f0dc6df6-41b2-46ba-889f-385f2ca080c4.md) · *markets*
 - [Bad Sisters series 2 TV review — Sharon Horgan’s tragicomedy wades deeper into murky moral waters](af15e31d-7db8-4b26-a921-dda56f27ff02.md) · *ft*
 - [FCA to give car finance sector more time to handle surging complaints](8b1d5929-5da7-4d5c-93f5-2d9544f171b1.md) · *markets*
 - [Siemens Energy posts €1.3bn profit as turbine crisis eases](3e797ebc-b650-41ff-a153-e51290911122.md) · *ft*
+- [Just Eat Takeaway sells Grubhub at steep loss](d167ea29-733d-4557-8578-42b3ec5aaa52.md) · *technology*
 - [SSE chief to step down after 11 years](c0577e09-bff8-449f-8291-d9463bc8069a.md) · *ft*
 - [P&O Ferries turns to Dubai owner for hundreds of millions in loans](59229fcf-b8ec-4ce6-9f89-6686acc3defd.md) · *ft*
 - [RWE scales back €55bn renewables bet after Trump win](77475a4e-b7c4-454d-89a2-66492e472bcd.md) · *equities*
@@ -107,6 +112,7 @@
 - [Bridge: Resist the automatic, and think deeply about your plan](0392f6d0-9904-4ef7-9147-6946988029bc.md) · *ft*
 - [John Thune elected Senate majority leader in rebuke to Donald Trump’s allies](bbd9d071-b8cc-41a7-b2b7-0ce9de7ad4ed.md) · *ft*
 - [How to manage workplace division in the Trump 2.0 era](846e0216-1532-4a83-8339-fbf658024438.md) · *ft*
+- [Brands told to rein in ‘aggressive’ trademarks after UK court ruling against Sky](d03071c6-23c1-40fe-918e-ec859497b704.md) · *ft*
 - [Kamala Harris ditched Joe Rogan podcast interview over progressive backlash fears](9292db59-8291-4507-8d86-f8d4788da467.md) · *ft*
 - [The Trump challenge for Europe](7e09b1c4-db5f-4cc0-ac59-c2bae2997687.md) · *ft-view*
 - [Conservative US legal titan Ted Olson dies aged 84](f298f960-9662-4570-a8c3-922ea24b8f5d.md) · *ft*
@@ -136,12 +142,14 @@
 - [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](93ad5ddb-9a3e-44f7-9d5d-71bef8e81f99.md) · *ft*
 - [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](95d28d9e-1dd9-4ad1-8594-d21a4b4b430a.md) · *ft*
 - [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](99614e95-d11b-47e6-9df2-c0410f1b878e.md) · *ft*
+- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](9df1049a-25a3-440a-903c-6b8ac604bbed.md) · *ft*
 - [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](9ed92b82-1736-42c4-8710-2836781f0b42.md) · *ft*
 - [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](9f029d89-19e0-47be-834b-c9ef83be19b7.md) · *ft*
 - [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](a4d8b2ed-01c6-4e76-a7de-d002c0da6cf5.md) · *ft*
 - [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](a5765650-11ca-4f21-97b1-6b7aa7974dda.md) · *ft*
 - [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](ad1ad4c6-efe5-4e12-943b-ad76d809fd16.md) · *ft*
 - [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](ae0c487a-9ad9-4456-b4fc-cb966ae2e83c.md) · *ft*
+- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](ae37bdac-af3b-4ebd-a3fb-6e4df2adbea0.md) · *ft*
 - [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](b138ac02-6dbb-4485-9e34-7b3cdd5abe4a.md) · *ft*
 - [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](b4c4963a-f897-46fe-bafd-88e9913fe571.md) · *ft*
 - [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](b77d0710-6c02-4219-8f6b-99b60047ee67.md) · *ft*

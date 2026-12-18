@@ -1,16 +1,115 @@
 # 2025-02-13
 
-12 articles · [February 2025](../README.md)
+111 articles · [February 2025](../README.md)
 
+- [UK may need fewer regulators, business secretary suggests](7d202dfe-a90c-4789-b68d-24569d7da65f.md) · *ft*
+- [Letter: Canada has a poison pill defence for a US takeover](9de684a9-b61f-4a47-a5a1-fda4ddd43fee.md) · *ft*
+- [China’s construction of coal-fired power plants reaches highest in a decade](4658e336-930f-49db-abc9-0036ee0ea777.md) · *ft*
+- [New UK property listings bounce back as mortgage rates fall](fb998c49-ae56-4e33-94dc-3f9b40d1a6e6.md) · *ft*
+- [Trump signs executive order to bring back plastic straws](2317d506-ee3c-409b-b14c-b5bad7359ef6.md) · *ft*
+- [Shareholder capitalism, the Japanese way](3a4f7d46-7ca9-4145-b29c-a0c7bc6a7245.md) · *ft*
+- [Narendra Modi seeks to bolster ties with US via trade and energy deals](1d084bf7-dc97-4524-a9b4-dacb8c662d90.md) · *ft*
+- [US private equity-backed data centres fuel growth of TikTok’s Chinese owner](18b01821-846c-41fe-ba0b-befc2bdf109e.md) · *markets* (technology)
+- [‘The Opec of nickel’: Indonesia’s control of a critical metal](0bbbe7c7-12a1-43ba-8bef-c5c546367a0e.md) · *markets*
+- [Making MBA alumni networking work better for women](e6beba18-c2f4-4655-b12c-0ea835e90d68.md) · *ft*
+- [Trump excludes Europe from Ukraine peace talks](83cf8517-6915-4a59-94f3-c659483647ee.md) · *technology*
+- [US systems unravel under Trump](de0a3a63-8b7c-4ce0-aeaa-ae8ffa555fdd.md) · *ft*
+- [I Want to Talk to You by Diana Evans — perceptive and empathetic](6321bb0f-e148-4699-80a6-0b7d2433550e.md) · *ft*
+- [Most of Thames Water’s sewage plants unable to cope with demand](21ec8e46-5864-42cf-9840-7fdd36f810ce.md) · *ft*
+- [Drax’s power is not really green — but Britain needs it](6c9e5d0e-4e7a-4e9d-bae7-11069a6bd238.md) · *ft*
+- [Magnificent 7? Try the Magnificent 47 for size](8ed18703-1036-4863-9864-918c1e1e33e4.md) · *markets* (equities, lex)
+- [Two key steps the UK could take on fiscal pressures and growth](28635b5c-06d4-4bce-a717-7d9ae373e235.md) · *markets*
+- [Ask a Stylist: how to dress for a more senior role](687bce4f-802d-4c1e-b293-bbc894dc6363.md) · *ft*
+- [How boxed in is Rachel Reeves by UK’s fiscal outlook?](0a69d71f-9893-463d-a284-8f8d69f5a05e.md) · *ft*
+- [South Africa has been blindsided by Donald Trump](ef60e887-09d6-499e-88cc-4c020e555010.md) · *ft*
+- [Lita Albuquerque subverted land art’s boys club — she’s finally getting her due](b3e3f6e0-5aab-4366-8904-93e213da0edb.md) · *ft*
+- [Trump effect tests resolve of traditional ETF investors](1942e614-79e4-4c12-be58-852415465c36.md) · *markets*
+- [US insurers face billions in losses from Los Angeles wildfires](74bfb48f-1650-4805-95a5-060ec133fdd0.md) · *ft*
+- [Cornwall’s mystical far west — in the footsteps of Ithell Colquhoun](fd2d1785-ee36-4b88-a8ec-5a33d969f254.md) · *ft*
+- [ByteDance’s Nvidia chip arbitrage](3d7352ec-adfc-4274-bf73-6d6549369e67.md) · *technology*
+- [Trump is taking a sledgehammer to the anti-corruption cause](f9d168c9-9f31-44df-b955-53cec5257038.md) · *ft*
+- [Europe reels after Donald Trump announces US-Russia talks on Ukraine](f7271853-48a0-4865-ac23-0cc4d87c9fb3.md) · *ft*
+- [Trump fought the trade law, and Trump won](41ad4149-46dc-4985-b873-126c2ac16fcc.md) · *ft*
+- [Long-term investors split with asset managers over climate risk](0a703624-37ba-4d87-af67-3d7d15caf306.md) · *markets*
+- [What will Elon Musk’s businesses gain from his proximity to Donald Trump?](78928872-918b-4ce6-87c7-c6545c9467f8.md) · *technology*
+- [Buyout group Thoma Bravo set for $4bn windfall after SailPoint IPO](4ee89450-84a1-422d-ab16-ec3852ff415c.md) · *markets* (technology)
+- [Transcript: US systems unravel under Trump](f91f37f5-be2d-4e15-8b81-81d848ef5cc7.md) · *ft*
 - [FTAV’s further reading](77b3dcf6-3497-496c-b86f-75d26510b098.md) · *alphaville*
+- [Why Europe fears a Trump-Putin peace deal in Ukraine](52cc090f-d7e1-426a-9f4b-3d4d3072be70.md) · *ft*
 - [Inflation is back on the agenda](1a455f94-8121-4398-8bb5-956798399b7c.md) · *unhedged*
+- [Honda rules out hostile bid for Nissan after merger talks collapse](12f032b8-7171-4430-bae5-a8b96f1c04a9.md) · *ft*
+- [Unilever chooses Amsterdam for primary listing of ice-cream business](6bc6e11e-6b56-4864-be7b-ec772e52683e.md) · *markets*
+- [Barclays reveals FCA money-laundering probe and tax fight](cba6b050-f7d3-443b-84e5-adf0386f09f5.md) · *ft*
+- [Commerzbank promises profit surge as it fends off bid interest from UniCredit](c504a9b1-4dd2-43b8-8261-f46fdf37271d.md) · *ft*
 - [European stocks rise after Donald Trump signals Ukraine peace talks](c2b509b1-79d3-4666-b8a2-e8116a0e7847.md) · *equities*
 - [A golden opportunity to reduce US government debt?](6516d473-9dd5-4b1b-a032-42cb7d37c4a8.md) · *alphaville*
+- [Donald Trump will force a fiscal reckoning on Labour](50267c7c-b0d5-4ec4-a87d-0f05f92e5de3.md) · *ft*
+- [Adani Group pulls out of $440mn wind power projects in Sri Lanka](0542fb79-6f4a-43f4-b08a-77b08340839a.md) · *ft*
 - [The Economic Consequences of the (Ukraine) Peace](e4b37a6e-140b-4d21-89f1-69abd2842e7a.md) · *alphaville*
+- [Thyssenkrupp warns US tariffs could prompt more cheap Chinese steel exports to Europe](055a5773-7568-44c6-9ab0-2256c2f69e38.md) · *markets*
+- [Hamas says it will continue releasing Israeli hostages](1c8e61be-0e17-4860-b8ed-34078b73b910.md) · *ft*
+- [European defence industry’s search for scale](f2d9046e-670a-45b2-bb06-6ca9feb4b809.md) · *ft*
+- [Snobby’s, Bristol: ‘It proved me wrong’ — restaurant review](753de084-3ab5-4621-a9ca-e07951b27a1c.md) · *ft*
+- [Two die after Afghan man drives car into Munich protest](dda31232-be53-4921-8b94-61f62c0506f1.md) · *ft*
+- [NHS may need private funding to fix buildings, says head of England’s health service](a445293c-2d83-4702-8a64-9e69b2e628ce.md) · *ft*
 - [Travel group HBX’s shares sink after IPO](1874ec7c-11bd-4eab-9723-e2a761e1ebb1.md) · *equities*
+- [Dream State — playing happy families](ba98aafb-62a0-4f43-828e-4aac625237f1.md) · *ft*
+- [Ukraine hits ex-president Poroshenko and other oligarchs with sanctions](0f28f5c5-faa0-42ef-ab67-5454a88df324.md) · *ft*
+- [How does an artist recover from the loss of their studio?](da2d8613-8502-4dd9-9416-427492e6bc43.md) · *ft*
+- [Real men wear girly watches](650bb759-2fc0-4aa4-862a-33c492288e9f.md) · *ft*
+- [Will Trump unleash Alaska’s oil and gas?](5999b945-020c-464d-a979-5e6e94b69881.md) · *markets*
+- [Britain will not thrive in a might is right world](eadeb257-de36-4748-a6ea-1bd76806b8a0.md) · *ft*
 - [AI is evolving so quickly that bank analysts are becoming self-aware](4346e0e9-d9f3-4652-9da9-954f03dfa3da.md) · *alphaville*
+- [Captain America: Brave New World review — even hulking Harrison Ford can’t save it](9b8c8293-4cdb-4ce7-935b-a97469e837bf.md) · *ft*
+- [BAT shares fall sharply after £6.2bn provision for Canadian litigation](80471a56-3a9f-4011-b09b-60a90285edfc.md) · *ft*
+- [Donald Trump opens the door to Vladimir Putin’s grandest ambitions](2bf263a0-9768-4049-8f7d-239940a49efb.md) · *ft*
+- [Donald Trump says he’ll meet Vladimir Putin in Saudi Arabia for Ukraine war negotiations](17fc3fff-8046-453e-8130-4451c6b9f92b.md) · *ft*
 - [Nikola could be the shiniest wreck in the EV scrapheap](c546c4cc-0fa5-4e68-91d3-b6a48a2b55c4.md) · *lex*
+- [Theory & Practice — a powerful new novel by Michelle de Kretser](710f3540-5936-4be7-8972-d8a3a7d2cc94.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](03b24bd8-3ea7-43de-a9bb-9d75eff49ccf.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](0d683b73-0fe5-4d89-9438-af4346f27c69.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](0fae69fe-8b74-456d-a1b9-f04358399846.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](10df2599-e8dd-446a-8f40-eb20f09b89c5.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](12d1a098-fd34-4200-98d3-f3a856664bd4.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](1f82b9a6-2d2d-45be-b766-6da1aadde3a7.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](310095a0-7d89-4203-b645-556b51671a68.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](31e7501e-3a03-4838-bd61-df8cc230bb79.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](3ffba67b-a7d7-48b9-a11d-0823a5e7a993.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](5212434c-8536-4430-8d49-f88b79d33bb7.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](52de46e1-ce1e-4cff-96e8-1889afa2d938.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](81606729-1b87-4e3a-b902-974e68f9734c.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](8c765ebf-39da-4f8d-97b1-53461def0546.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](8f30d34d-09d2-43ad-b426-ba1f4dbe22a1.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](95116b6d-abad-4789-aa32-24d7820c2b8a.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](a1903efa-30fe-47f1-8459-fc6dbf57dce8.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](a1b7dfa0-9608-4b68-8b89-ab3787ae2491.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](a2d6074d-073e-484b-8b71-92eaf193fab2.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](a4f6de58-a377-413d-a0f2-e46ab38a8307.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](a742080c-089f-41b4-a4e5-b54c5a0664db.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](abc04080-bb48-4780-82b5-afe3dc8a4cf8.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](af9b5197-682a-4251-8ede-5412fd7e6dfc.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](bcc61d3b-bdc6-4f19-be1b-944e0be213c1.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](c16d5fca-bde1-4e38-a01c-54ad7b2c5c0b.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](c2a1fa31-ff10-4598-97b9-3fced67cc591.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](cc0ee5df-6230-4b06-8fea-2e26ad5fa354.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](ccc9cb51-d998-4b4e-a20f-fbe02d2ff66f.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](cfd57ac2-9090-4a89-97f1-0289def9908b.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](db860f04-0fbd-4afe-8394-ae68def715b5.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](dc2303f2-bb1b-40cc-8ae7-e64ec2fca798.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](e4127fb9-29ab-4fdf-9969-039e34a5e5a9.md) · *ft*
+- [Trade - as it happened: Donald Trump plans reciprocal tariffs on US trading partners; Narendra Modi and Trump discuss oil and weapons deal to boost US-India trade](ff5c14b6-7106-4dbf-8007-7771063e7919.md) · *ft*
+- [To a Land Unknown film review — nerve-racking portrait of Palestinian displacement](4dafd0ef-9d57-4d88-8426-a339a7d6416d.md) · *ft*
+- [The Gorge film review — Anya Taylor-Joy in misfiring sniper thriller](afc007af-b741-4db3-b006-0ebbe5a22b70.md) · *ft*
+- [Labour needs a growth plan for the north](50678f05-02d8-4b99-9e8d-4ee0fc24e735.md) · *ft*
 - [Satellite telephony launches into low-earning orbit](257e533c-2612-450d-855f-90bcc74e3d4f.md) · *lex*
+- [Porsche to cut 1,900 jobs in Germany as weak EV demand bites](33d4c99c-6f50-4a54-b48c-302619b3b248.md) · *ft*
 - [Trump’s dangerous approach to peace in Ukraine](5aa1721a-6ec3-4c78-9cab-9c58b21442df.md) · *ft-view*
+- [Reeves was subject of expenses probe while bank executive, investigation finds](3049480e-6a2d-4652-b105-3fb8697ef795.md) · *ft*
+- [Santander explored sale of UK business with NatWest](5868abdb-0f46-4c56-a342-49763a55cdb8.md) · *ft*
 - [Cage rattler Elliott may spy big value in a smaller BP](3f964d76-a2a4-4f67-8b28-e5efbf0c45cf.md) · *lex*
 - [Euronext chief calls Donald Trump’s economic barrage a ‘wake-up call’ to Europe](2a3ea95b-d7a9-4f4f-b545-cff0129e1244.md) · *equities*
+- [US prosecutor in New York resigns after order to drop Eric Adams case](a1cc9410-02d5-43de-af40-2aecdef376e7.md) · *ft*
+- [The other side of trade](89092277-aa31-43c5-8bee-ee0a258cd8a2.md) · *markets*
+- [China military exercises near Taiwan could be used to conceal attack, US says](3a31c037-f74c-4e33-9720-0fdc32f5133b.md) · *technology*
+- [FirstFT: Trump ‘electroshock’ offers chance for revival, says Macron](3c810270-9b04-4b46-ae20-bfd70a7e1606.md) · *ft*
+- [Transcript: The other side of trade](d543f061-ba4e-4cd8-9fff-f5ee37522027.md) · *ft*

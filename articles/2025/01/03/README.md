@@ -1,33 +1,44 @@
 # 2025-01-03
 
-75 articles · [January 2025](../README.md)
+96 articles · [January 2025](../README.md)
 
 - [Letter: Micromanaging the climate crisis is a mistake](6cc91ca8-a1d0-45ea-9dac-1a574635e96c.md) · *ft*
 - [Letter: Two other areas of scientific ‘breakthrough’](e131d7b5-5556-493c-a8f4-190088b1c995.md) · *ft*
 - [FT Crossword: Number 17,939](3f0b5bf4-2596-447d-b7bb-8307cb81fd73.md) · *ft*
+- [Letter: How diversity is an antidote to groupthink](365eadfd-3610-4127-96eb-cf644a208917.md) · *ft*
 - [Letter: Active portfolio managers can’t just be stock pickers](5474fc05-5e5a-417b-a25b-02c1f438263b.md) · *ft*
 - [Wes Streeting denies government is delaying tackling UK social care crisis](dee96ea8-e76e-4ce8-9914-13d1f365f36e.md) · *ft*
 - [China’s central bank plans policy overhaul as pressure mounts on economy](794577b2-6bdd-4a03-bfab-19463543048a.md) · *ft*
 - [Letter: The younger generation’s new attitude to sobriety](affc671d-9737-4ff3-b396-1b0c85fba744.md) · *ft*
 - [India’s next digital payments boom](978a7a66-0850-498b-add5-2c9333e7c9a3.md) · *ft*
 - [Magic monkey tale inspires China’s gaming industry to seek blockbuster success](24d330fe-6f82-4571-85ec-8e1d429d6da1.md) · *technology*
+- [Letter: If Musk is now the face of conservatism, count me in](f791cf5c-5edf-47bc-9e81-4535970ccef8.md) · *ft*
 - [Letter: Carter suffered from a condescending media](4ce37511-1437-44cc-a9fd-339e10596b83.md) · *ft*
+- [Climate change is coming for your Bordeaux](b4aa089b-19ba-4721-9dda-b42fac326f1a.md) · *ft*
 - [The new anoraks combine staying dry with 90s-inspired cool](a762ec8b-02cf-48fd-a5f6-65bdebdd88ef.md) · *ft*
 - [Letter: Americans still see Nato as vital to US security](fc6a7cf2-dd55-458c-aa27-3ddceb6e29b0.md) · *ft*
 - [Dan Martensen and Clare Richardson: ‘We were living a twilight zone version of “The Bear”’](b4e95e88-43e4-44dd-914b-0aa04d917d32.md) · *ft*
 - [Germany’s Hensoldt urges EU to follow US on local arms procurement](790bd6a3-d204-46c5-9c06-4a944435514d.md) · *ft*
+- [Real Madrid’s concert dreams put on hold by ‘noisy neighbour’ complaints](eb97d71c-b91e-4b2d-8463-1818552c772f.md) · *ft*
 - [UK businesses issued with record fines for filing accounts late](1d6a7d0b-1761-49c8-8c90-ef6bd4d3ef4d.md) · *ft*
+- [French red wine in sharp decline as tastes change among young drinkers](5b8b5c5e-3120-4e1a-8dc7-c3acada3666b.md) · *ft*
 - [US energy markets on edge as ‘polar vortex’ set to deliver deep freeze](3a1934c3-cece-4114-aa97-37b6541258d8.md) · *markets*
 - [Syrians accuse rulers of imposing Islamist agenda in new curriculum](57160cbe-6cf6-4d60-b83b-aecf058f3698.md) · *ft*
 - [Online traders warned to check tax return status](6b1f1c0c-64c1-47d5-9fde-16149ae92293.md) · *technology*
+- [The looming battle over Britain’s wind farms](c4cedc55-f654-4abf-8f1f-5231b3abef20.md) · *ft*
 - [Couples Therapy’s Orna Guralnik: ‘Love your partner for who they are, not who you want them to be’](fe5d350e-3000-4f06-8368-3c49f28ccbc9.md) · *ft*
 - [A Quiet Evening: Travels of Norman Lewis — revealing the world in all its soiled beauty](e93f5a17-38c0-4680-a1f6-e4527016105d.md) · *ft*
+- [Fee change on investment trusts could badly hit manager revenues](2024bd55-a9a5-4f1a-abd0-7b269b5259f4.md) · *markets*
+- [YouTube chief Neal Mohan bets on AI and ‘creators’ to supercharge growth](35c5c3cd-bc68-4a82-91a1-1150def97825.md) · *technology*
 - [Transcript: Climate change is coming for your Bordeaux](bd94d5fc-c0d6-4d07-be82-03a61a2e0a53.md) · *ft*
+- [EU’s energy fixation has left water crisis unchecked, top official warns](6960192a-8de1-4050-94ca-f6c36186b8c3.md) · *ft*
+- [A new Monroe doctrine is unlikely to work for the US in South America](d2e9255d-21e2-48a8-8c13-01a5899559e2.md) · *ft*
 - [Germany’s biggest companies top 25% female leadership for first time](041af5e3-ec2e-4204-beaf-101642f07ba4.md) · *ft*
 - [Inequality hasn’t risen. Here’s why it feels like it has](b325af8f-1864-448e-9b3e-bd1a18333a08.md) · *ft*
 - [Labour’s pension reforms are based on flawed analysis](3e67c281-1756-4b84-ab81-80a68648fd4b.md) · *equities*
 - [Forecast mostly gloomy, but that’s a good thing](ad6ba0c5-9937-41db-8dd9-b98323acdca9.md) · *ft*
 - [Will a weakened Hollywood embrace Trump 2.0?](52cd293b-98b5-47a3-921c-4cd01d897d73.md) · *ft*
+- [Budget gyms aim to bulk up in smaller UK centres](7cdfbdce-0d0a-4918-af1e-c9cf5a9995cf.md) · *ft*
 - [Donald Trump ally Mike Johnson re-elected US House Speaker](c9b8ad16-6fa4-4c41-9cb3-4db14dfbf7cb.md) · *ft*
 - [FTAV’s further reading](f056b286-3016-4fd6-9bfc-b6276dfe9d3a.md) · *alphaville*
 - [Are we slowing down yet?](fb91e161-5288-455d-80d1-259281a00be8.md) · *unhedged*
@@ -39,6 +50,8 @@
 - [How Otegha Uwagba switched off in Koh Samui](4219c580-4307-413a-9d8a-d8741839288c.md) · *ft*
 - [Meet Ross J Barr, London’s most popular acupuncturist](3b4931f5-fcba-483a-9c50-51ceb763005e.md) · *ft*
 - [10 adventures to tackle at 50](2e33d881-f72c-4921-9168-f502d0f6c94a.md) · *ft*
+- [High-stakes tests and threats to watch as UK politics heats up](dc2b3824-6ec3-4a2a-aa68-67dce3f847c8.md) · *ft*
+- [UK mortgage approvals fall in November](b3c1d7b9-ece1-42a6-9b29-cfb23624ef4f.md) · *ft*
 - [Helping boomers spend their retirement funds is harder than it sounds](f5feb275-a219-44a2-81ca-e5772df37ed0.md) · *lex*
 - [Is it time for a ‘reset’?](8297b251-2ff4-4a27-a6fb-76ffd9d6f5a3.md) · *ft*
 - [Can the creative industries add stardust to UK’s stalling economy?](df9433d0-17e8-4d3f-ac8c-cf6c876a7658.md) · *ft*
@@ -50,12 +63,16 @@
 - [FT Weekend Magazine Crossword Number 723](12292cb7-a21f-4338-9747-1c91f5df0a6c.md) · *ft*
 - [Britons have ‘lowest appetite’ for stock market investing in the G7](5a8e6064-907a-46e9-b310-ae640c75edaa.md) · *markets*
 - [This will be the year of investing dangerously](12475330-4e8c-48ce-9ff2-c67c438ea065.md) · *equities*
+- [Antony Blinken: ‘China has been trying to have it both ways’](25798b9f-1ad9-4f7f-ab9e-d6f36bbe3edf.md) · *ft*
 - [Flu season ‘one of the worst’ on record as cases jump in England](4afaebe3-298d-4023-b322-00163d6b0944.md) · *ft*
+- [Donald Trump attacks UK’s North Sea policy as ‘very big mistake’](db14493f-ad54-4139-bf79-0c6d4db59d2f.md) · *markets*
+- [Joe Biden blocks Nippon Steel’s $15bn takeover of US Steel](cdb7d2b5-0c80-4dce-83a8-ba9022ab920c.md) · *ft*
 - [US relaxes green hydrogen rules in race to boost sector](38c519c3-1fe9-4d2c-9d8c-6dd158ab35aa.md) · *ft*
 - [What the New Orleans attack portends for 2025](e9f16efe-136d-4f5b-9c2a-c3131223cd03.md) · *ft*
 - [US Steel’s tortuous un-merger is a deal for the ages](14dad07a-d7be-4e30-b65b-ac4d8ce39ecf.md) · *lex*
 - [2025: Labour’s year of pain?](32ed0696-66e8-425a-8921-b4205a9c0740.md) · *ft*
 - [Tulip Siddiq was given London flat by developer with links to ousted Bangladeshi government](88ee7558-de23-4f99-bf7f-dda2fd9f1d1f.md) · *ft*
+- [Stellantis Italian production plunges 40% to lowest level since 1950s](481677dc-08cc-48f3-80b7-7f9527280724.md) · *ft*
 - [Germany debates menace of ‘firework bombs’ after New Year’s violence](9eaebd08-b00d-49ff-a773-46c5d2080366.md) · *ft*
 - [2025 will test the ageing warhorses of the Middle East](0ef081e4-5f3b-4eb4-82d0-3e2c49e71478.md) · *ft*
 - [Britain’s economic gloom is overdone](f7f4362f-f8d6-428b-8e63-97e30ab48473.md) · *ft-view*
@@ -65,6 +82,7 @@
 - [Chic dreams: only the best bedclothes will do](a8a9fb70-4e36-4def-a3ea-6b8c4bd9dd87.md) · *ft*
 - [24 yoga buys to elevate your practice](6ff4c70b-8d51-4a52-b3e7-b3b78b86ebea.md) · *ft*
 - [Chelsea FC co-owner pays £56mn for London penthouse](c3e3193d-e2a0-446d-9161-d2ddca840420.md) · *ft*
+- [Top Federal Reserve official warns of US inflation risk after Donald Trump takes power](6def2fda-4284-4981-a8db-616b4f0db50b.md) · *ft*
 - [Recovery in US car sales eases fear of economic malaise settling in](00420e5d-ae16-4507-9454-069ef060d770.md) · *ft*
 - [The West End is enjoying a theatre revival. Can Broadway keep up?](aadca358-75a4-47aa-ab7d-fe46608285df.md) · *ft*
 - [Transcript: 2025 — Labour’s year of pain?](812cf44b-e256-4a32-aaf1-87cb8efaab72.md) · *ft*
@@ -73,7 +91,10 @@
 - [Letter: Indicators of longevity](9ede0a86-f49c-4b51-88c4-317882592442.md) · *ft*
 - [Letter: Intergenerational shift in wealth has an upside](da600a27-869f-42a5-911d-d80997e2643c.md) · *ft*
 - [Letter: Being concise has little value in the GenAI world](d173be59-2354-4b9e-8b2b-08918a2716ad.md) · *ft*
+- [Letter: Big Tech breaks the law — that’s usually how it starts](97d11333-4041-444a-afb4-0c6870b58383.md) · *ft*
+- [Letter: Berlin’s artists don’t need any more feather-bedding](969320c8-ac5f-45ba-8c48-095321b05107.md) · *ft*
 - [Letter: Liberal Europe’s lessons from Peloponnesian war](3e2f5979-5523-4b9c-a1de-bf0fd4ee8e0d.md) · *ft*
 - [Letter: Social capital can change lives, but not from a desk in Whitehall](b697861d-a364-4baf-a4cd-cb4c6501c637.md) · *ft*
 - [Donald Trump’s ‘hush money’ sentencing set for January 10 but jail time unlikely](0896e964-dcd2-4cfc-be8f-c04ceac53ea2.md) · *ft*
 - [US stocks rally to shake off new year jitters amid light trading](aef0c524-01c1-44b0-acbd-affb531ce12b.md) · *markets* (equities, technology)
+- [FT Crossword: Polymath number 1,316](6105a4ba-fc02-43dc-b8a2-e070d59eb8cc.md) · *ft*

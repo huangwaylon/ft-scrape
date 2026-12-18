@@ -1,19 +1,25 @@
 # 2025-01-01
 
-32 articles · [January 2025](../README.md)
+41 articles · [January 2025](../README.md)
 
+- [FT Crossword: Number 17,937](08da95f8-9f23-4acc-9565-c8f9b4ff5c59.md) · *ft*
 - [China steps up drive to break Boeing and Airbus grip on plane market](7510f691-d9f6-4f07-86ad-8ba3b91517d3.md) · *ft*
 - [Business Book of the Year: Author Parmy Olson on the rise and risks of AI](4f859d45-4eb9-4364-9646-3001fd36a99a.md) · *ft*
 - [Choir of Clare College, Cambridge: Palestrina Revealed album review — lithe and balanced](a941b691-5956-497b-a0cd-c2cc54b875ea.md) · *ft*
 - [In charts: has the ‘India trade’ run out of steam?](b667ccd3-b066-4308-8d6f-8ee0a08f635e.md) · *ft*
+- [Jazz boxset captures the legacy of V-Discs and the music that boosted wartime morale — review](3776856f-628e-44de-91ee-07da5054f441.md) · *ft*
 - [Should trusts be included in our divorce settlement?](8652fddb-f920-4c74-9391-ffa084cf86e9.md) · *ft*
 - [Telecoms groups forecast to reap $10bn windfall from recycled copper](2e1cbcf8-67c3-48b1-94bf-66c344b155b8.md) · *markets*
 - [Jemima Kelly tries to tap her way to happiness](4d5ba4d7-609a-409c-b7c7-caf1bf29512d.md) · *ft*
+- [Deutsche Bank targets US fixed income for investment banking growth](6e5e9ba9-76c1-44e5-b1dd-da8e2a34554c.md) · *ft*
+- [Postcard from Kyrgyzstan: where the ski lifts have four feet](7496aaf9-17f8-46a0-85de-d3a5375e1a73.md) · *ft*
 - [US investors in China venture funds race to comply with new tech rules](0aa30b1e-94f0-4361-9069-5ca3d9bb3ae5.md) · *technology*
 - [Can you buy rest in a jar?](c4229ae3-82dd-4807-91e7-0aef9b2f440e.md) · *ft*
 - [The UK office landlords selling yoga and pot plants as well as space](840e2973-92d5-4016-8b9d-3eeb52fd7dc4.md) · *ft*
 - [The Brothers Grimm: A Biography — the truth behind the fairy tales](3ea04c2a-79e0-42e6-b746-96ba70d87eab.md) · *ft*
 - [Secrets of an airline points millionaire](db7a028e-7097-46b6-9a6b-0abc38d220b9.md) · *ft*
+- [Business trends, risks and companies to watch in 2025](6ff3a3e2-0dc6-4d0b-b9e5-a0a74fc02e3e.md) · *markets* (technology)
+- [NHS, education, housebuilding . . . Labour’s progress so far and its plans for 2025](b147a070-2bb1-4efa-a4aa-640f6e458b05.md) · *ft*
 - [Infinity Nikki and the rise of playing dress-up](85cff419-52d5-4ce1-a98d-92c3de29198d.md) · *ft*
 - [Mining start-up backed by Bill Gates and Jeff Bezos valued at $2.96bn](9602467d-f5d7-40eb-af5a-f1fbf1ccfcd7.md) · *markets* (technology)
 - [Half of banned UK crypto adverts remain online](4137480d-dfa0-46f7-b970-882c536bbc3a.md) · *markets*
@@ -26,6 +32,8 @@
 - [UK to target people smugglers with travel bans and social media curbs](8f9d45c4-1f4d-4260-af63-033c37ead1bf.md) · *ft*
 - [Bridge: swashbuckling bidding leads to fabulous contract](e6edbd8f-35fb-49f0-8d13-2c315d05e9ae.md) · *ft*
 - [One hundred million fans cannot make you famous](f4e3f7ec-4388-4184-8607-bcd8eaac5e08.md) · *ft*
+- [FBI investigating ‘act of terrorism’ after at least 15 people killed in New Orleans](243398a7-65d3-4fb0-b9f9-1854844f2bbd.md) · *ft*
+- [Ivory Coast announces withdrawal of French troops](26da497a-d6c9-40f1-9a86-e89a67cc0413.md) · *ft*
 - [Things have to get worse to get better](c9a8d92a-0c1d-424e-83be-c3469c370c19.md) · *ft*
 - [Why returns have been slow to follow investment in digital health](221cdff1-d6bd-46d9-a826-553b849dfe74.md) · *lex*
 - [Number of US venture capital firms falls as cash flows to tech’s top investors](7a787423-9466-4e55-8c0e-8811cfe44dd3.md) · *technology*
@@ -33,4 +41,5 @@
 - [Iran’s brain drain is happening at an alarming rate](bb3f456c-2fa5-438a-a758-4c152012d134.md) · *ft*
 - [Nvidia invested $1bn in AI deals in 2024](f8acce90-9c4d-4433-b189-e79cad29f74e.md) · *technology*
 - [Private credit may end up looking a bit more like a bank](c8aae039-1add-4680-995e-289b9c515b6b.md) · *lex*
+- [Scientists aim for ‘Darwinian evolution’ with artificial life project](26ac437d-0307-44aa-923c-23b62a6721b0.md) · *ft*
 - [Six all-action adventure holidays for 2025](99b37bc3-527a-49d7-8359-7865b6cbcdf4.md) · *ft*

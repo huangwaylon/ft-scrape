@@ -1,10 +1,11 @@
 # 2024-11-30
 
-43 articles · [November 2024](../README.md)
+48 articles · [November 2024](../README.md)
 
 - [FT Crossword: Number 17,908](601c16c1-5834-47b1-9b4b-b2e5598e9877.md) · *ft*
 - [FT Crossword: Polymath number 1,311](15ff9f7d-1b1c-4b0b-96ed-199a17e7699e.md) · *ft*
 - [How the Bank of Mum and Dad reshaped the British economy](4b7e81b3-d0c4-4ef5-9686-1ceee63a6c9b.md) · *ft*
+- [Frank Auerbach and the unexamined life](967be403-2752-4931-a9a0-978292b7b853.md) · *ft*
 - [23 buys to outshine your Rivals](3399d7dd-6e80-49eb-b479-64b0ba2fcdd0.md) · *ft*
 - [Photographer Dawoud Bey: ‘The ground still holds the memory of the slave trail’](51165175-4d5e-4bc9-af7b-3036e1aa48a9.md) · *ft*
 - [Zero Sum by Charles Hecker — adventures in Russian capitalism](5beb01a6-7d5b-42d4-a5d3-342a06bfbc57.md) · *ft*
@@ -24,6 +25,8 @@
 - [The primal, life-affirming joy of a winter solstice supper](f5e569ae-9aab-43f4-bddc-2352307aa63c.md) · *ft*
 - [Jon M Chu, the ‘Wicked’ director uniting America](7c289a1a-a07b-4558-8cfe-7274377b84e2.md) · *ft*
 - [On the crest of South Korea’s tourism wave](e7be0c0f-d894-4964-b944-fee4c9f53545.md) · *ft*
+- [How to build a better cheese board](3aa97520-6441-4305-b6fe-57ea43aaee2a.md) · *ft*
+- [The Swan Lake that changed dance for ever](44cd8109-742c-4bd4-8b62-4d28902a303c.md) · *ft*
 - [How Notre-Dame rose from the ashes](5830a6b9-7708-452c-a22a-669c7229ca9d.md) · *ft*
 - [The English winemakers pressed by Budget tax changes](1e3143a5-5616-4bfb-a53e-5395dcdcb852.md) · *ft*
 - [Can Europe build its first trillion-dollar start-up?](e3e23aea-eb4d-42dd-a9ea-9ae267b8f507.md) · *technology*
@@ -40,8 +43,10 @@
 - [OpenAI targets 1bn users in next phase of growth](e91cb018-873c-4388-84c0-46e9f82146b4.md) · *technology*
 - [Executions and rehab: Saudi Arabia dials up its ‘war on drugs’](7a061c56-dab9-4daa-883b-32e23c33d871.md) · *ft*
 - [Justin Trudeau pays Donald Trump Florida visit in bid to avert North American trade war](bcffa0ed-dd8c-4bc6-8f67-d73d7943960b.md) · *ft*
+- [Directors’ Deals: Metro Bank bosses buy shares as profits return](d3dea694-b191-4a0d-ab8f-171fc1b45710.md) · *ft*
 - [Georgia’s prime minister and president in stand-off as political crisis deepens](ed3eef47-83da-43fe-98e8-0b07622b571a.md) · *ft*
 - [Gautam Adani says ‘every attack makes us stronger’ as he faces US charges](30852082-e487-42f6-82ce-c61c33bd7c8f.md) · *ft*
 - [Early election tallies suggest Fianna Fáil and Fine Gael set for fresh Irish coalition](95a1e88d-e861-4e28-98fd-975c83c765ff.md) · *ft*
 - [Trump threatens Brics nations with 100% tariffs if they undermine dollar](18b3d51d-1e4b-4189-bae2-c31248b6526b.md) · *markets*
 - [Surge of online spending means more Americans stay home on Black Friday](460748f7-7d9b-41a4-93a6-9372e9bf2f6e.md) · *ft*
+- [Syrian rebels’ advance breaks war’s fragile stalemate](9449eedf-2b34-4bd6-a693-93a9d65e8725.md) · *ft*

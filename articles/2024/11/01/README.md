@@ -1,6 +1,6 @@
 # 2024-11-01
 
-114 articles · [November 2024](../README.md)
+115 articles · [November 2024](../README.md)
 
 - [Letter: Some tax clarification](7080d838-4a38-49c4-8f5c-41303828eea2.md) · *ft*
 - [Letter: It’s a troubled picture for start-up founders](a9df5ab7-0cfc-4b7c-b246-433406eed538.md) · *ft*
@@ -97,6 +97,7 @@
 - [Why are autumn colours more vibrant in the US than in Britain?](385fb4ee-ae03-482a-92c6-f195676bf785.md) · *ft*
 - [Mining eats into more of the world’s forests](e350a40b-01ea-4342-af02-120467406486.md) · *ft*
 - [Live Budget special: How will the UK secure growth?](7bf65dd0-bf6e-4302-8be3-050f0e2e773e.md) · *ft*
+- [Stockpickers: Does YouGov have the information to power a recovery?](fe1077c0-cb45-4dbc-96a6-f6c2af906787.md) · *markets*
 - [Europe can learn fiscal lessons from the UK on how to achieve its goals](85c5a072-d154-4172-8968-f26e0bf434d3.md) · *ft*
 - [Directors’ Deals: Company chiefs rush to sell shares](3333d990-d07d-494c-88ce-70360e433837.md) · *ft*
 - [Mubadala and KKR among groups that have held talks with UK data firm 9fin](7579bad3-7fe2-425d-ab67-c68313e40d74.md) · *markets*

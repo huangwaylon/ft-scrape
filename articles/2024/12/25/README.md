@@ -1,14 +1,21 @@
 # 2024-12-25
 
-18 articles · [December 2024](../README.md)
+25 articles · [December 2024](../README.md)
 
+- [FT Crossword: Number 17,930](84974cd7-09e0-4104-ab93-fb8f480b69f2.md) · *ft*
 - [12 Days of Stories to Share](f347d363-613b-4601-a4dc-643cb17f0c84.md) · *martin-wolf*
+- [Eni fires up €100mn supercomputer in race to find oil and gas reservoirs](4d8f9ce3-4fb2-4560-bbf3-7ac0d3fb2872.md) · *markets* (technology)
+- [Chess champion Magnus Carlsen leads gambit to capture ancient game](716b311e-8b84-4720-9d8e-c290d5455656.md) · *technology*
+- [The Rest is Silence — standing the test of time](b2df8c6b-43b0-4e35-b861-da689b1ec7f5.md) · *ft*
 - [The paradox of Christmas is what makes it so compelling](a5adce8a-5f7e-499d-8f10-9b4d34b73a69.md) · *ft*
 - [Fine wine market in the red as Chinese demand dries up](23768d19-66fc-4252-9dd9-14f64ee82bbe.md) · *markets*
 - [US drugstores vanish as pressures mount on business model](713d7e69-b83e-4cb1-b628-0b053c91f142.md) · *ft*
 - [China steps up campaign for single people to date, marry and give birth](5fdf42e1-2975-4c99-9031-a9f73c2251be.md) · *ft*
+- [Giotto’s genius blooms afresh in Padua](76028a88-98ee-4c52-b254-0c57dec7ef28.md) · *ft*
+- [Berlin cries Kulturkrise as cuts hit arts scene](37e19262-ccba-4d87-b825-929c998f5872.md) · *ft*
 - [Private equity payouts fell 50% short in 2024](fefc0f14-5b7b-4eca-aa29-6156e3c4b72e.md) · *markets*
 - [Jeremy Hunt warns Reeves against ‘declinism’ on UK’s prospects](20c4114d-5335-440e-9d0c-1bf7a74f632d.md) · *ft*
+- [Births, deaths and piano recitals — classical music to look forward to in 2025](ffb6aae4-48a7-4bfd-b7b1-ff6f2de529a9.md) · *ft*
 - [Year in a word: Bro-caster](a942fa6a-36d6-47be-a449-9359cdfcccfa.md) · *technology*
 - [Games console makers will get a power up in a slower market](6fac7a51-bf02-47da-b0a9-f7256aa82545.md) · *lex*
 - [De Beers amasses biggest diamond stockpile since 2008 financial crisis](ab237eeb-1404-4fc9-af2a-6e0470406505.md) · *ft*

@@ -1,27 +1,48 @@
 # 2025-01-19
 
-23 articles · [January 2025](../README.md)
+44 articles · [January 2025](../README.md)
 
 - [Sunday Number 76: US Puzzle](3dc64af2-84e5-4526-8f3d-64113f136288.md) · *ft*
+- [Yoon Suk Yeol supporters storm Seoul courthouse after judge extends detention](ab2a046d-caaf-403a-8f55-14b83bf3c44e.md) · *ft*
+- [Citigroup faces €59mn lawsuit over abandoned property IPO](59d91633-eac1-4b75-bfe2-2f1024386edc.md) · *markets*
 - [Riyadh’s property boom puts home ownership beyond reach of many Saudis](4cc29603-ec42-4a09-84e0-cc2b1a9aaf7b.md) · *ft*
+- [Kiss — how Prince gave his 1986 hit away](0d8b5f80-4654-4a1c-b3fc-abb67d7a4932.md) · *ft*
 - [EU should welcome Chinese car factories, says Mercedes chief](60a95d12-4c1f-4e21-97cb-10705338207f.md) · *ft*
+- [Will Labour’s schools overhaul imperil UK’s education success story?](76e15eeb-c057-4c5b-b441-088626d1ab8c.md) · *ft*
 - [America’s new ‘wolf warrior’ diplomacy could cause lasting damage](f0226f61-f243-4326-ae64-9965ee9908c2.md) · *ft*
+- [Independent secures funding from Bill Gates’ foundation](8d5d2eee-1e39-418e-871e-18edb99ca7f6.md) · *ft*
 - [Global asset managers gear up for active ETF boom in Europe](d02c7445-22f2-401e-957e-1e24bd658ead.md) · *markets*
 - [Cash-toting expats take the rap for unaffordable housing](6d882222-5f9e-4e38-a61a-7abffd8b64bd.md) · *lex*
+- [Danish and US power loom over Greenland’s Arctic ghost towns](efad14fd-3d08-4882-b153-aff5ac4f5bb8.md) · *ft*
+- [The consensus on a strong dollar may be too complacent](24dca960-9d41-4f50-8fab-c42666b50d4e.md) · *markets*
+- [The thing about rich bosses](05e150f1-cb18-4be9-b90f-1ca1a1b086ed.md) · *ft*
 - [Severance spending at top UK universities surges](77f7f221-3c3b-4e02-b6fd-d4f764698e30.md) · *ft*
+- [Broadcom chief eyes AI opportunity after confronting VMware backlash](8567815a-cc7e-4339-a635-c4f5af9da50d.md) · *technology*
+- [Europe’s banks rethink climate collaboration as alliances struggle ahead of Davos](affbf968-b194-43c6-aa83-a2af4e6e27fe.md) · *ft*
+- [Martial law and Trump: political shocks add to South Korea’s economic woes](0a9e432c-5b57-4aaf-83aa-7329c5905a3d.md) · *ft*
+- [Ecuador’s vice-president accuses head of state of ‘taking power by force’](e8b469f5-c426-4030-bf07-9f918c75c50a.md) · *ft*
+- [Three Israeli hostages freed by Hamas as ceasefire begins](beee9b07-cf2d-4d76-b823-345a6be9f6d8.md) · *ft*
+- [Telefónica ousts chair after Saudi stake prompts shake-up](c4f02588-de24-4ed5-a8cc-f9170128bf19.md) · *ft*
 - [Medical device makers’ IPO plans signal upturn in flat listings market](bdafc17c-62a1-40b8-aae8-3d940b78d132.md) · *markets* (technology)
+- [‘Not where you go to laugh’: LinkedIn turns to comedy](fa269927-a19c-42af-859d-b2b6b678e5fd.md) · *technology*
 - [Has business activity picked up in Europe?](055a173c-3dee-491c-b518-91dc7d403cfd.md) · *markets*
 - [How Europe can lift ‘Von der Leyen’s curse’](593face9-a195-45fa-804a-c8f69235eed1.md) · *ft*
 - [China can outfox Trump’s tariffs](38997f3b-d1f1-46dd-a173-c19b63304f12.md) · *ft*
+- [UK ministers seek compromises on workers’ rights bill amid business concerns](7330cdd9-7dd8-4f35-8993-0445fcb288a4.md) · *ft*
+- [Donald Trump unlikely to impose trade tariffs on UK, says Treasury minister](910025c9-da76-4b25-a03b-f8260d39afae.md) · *ft*
 - [Austria is breaching the far right firewall, again](ddac909f-6ced-44ef-a082-a494142f445b.md) · *ft-view*
 - [Donald and Melania Trump launch rival memecoins as crypto industry hopes rise](1acbe335-3e5c-46c8-b7d9-b6a505285dab.md) · *markets*
+- [The UK should take a leaf from France’s book to boost arts funding](7e9b0eac-149b-4586-9804-bf6712ef57ea.md) · *ft*
 - [TikTok begins restoring US service after Trump vows to delay ban](e4ea75d8-bc77-4b5f-9848-46e3147f109f.md) · *ft*
 - [Trump’s second act creates several firsts](c4a08128-dffb-4b87-a450-a9f7eadb45ae.md) · *ft*
 - [Donald Trump’s inauguration: what to expect as the new US president is sworn in](f9ddda04-5796-4197-8819-9f52274395c5.md) · *ft*
 - [Israel’s hostage relief laced with dread](81875e7f-99a5-4f81-b430-24904ec40ef1.md) · *ft*
+- [Donald Trump plans blitz of executive orders for first days in White House](79e9ae9f-66c6-481e-a412-4c6475785109.md) · *ft*
 - [FirstFT: Donald Trump prepares to sign dozens of executive orders](bc4de45d-667d-40a9-8234-2148ef873216.md) · *martin-wolf*
 - [Politics class: UK City minister Tulip Siddiq resigns](a7154321-fd90-4b1b-80c5-155e0eb2b2d2.md) · *ft*
 - [Politics class: Joe Biden’s tragic curtain call](a94d361e-feb4-4e95-9245-144be27bc003.md) · *ft*
+- [Financial literacy class: Who should foot the bill for cyber scams?](0a608cc9-f8f8-44fe-9270-8204c70a5513.md) · *ft*
 - [Financial literacy class: How to make better financial decisions](cff32529-acb0-4203-b619-e6f55d64920d.md) · *ft*
+- [Economics class: UK economy’s 0.1% growth fails to hit forecasts](f4b985f7-2ac2-4436-b8bd-affc02e26c3b.md) · *ft*
 - [IB Geography class: Falling birth rates raise prospect of sharp decline in living standards](87b9342e-9af9-4244-8b0b-9e2e6a1035bf.md) · *ft*
 - [Donald Trump vows to end ‘American decline’ at inauguration eve rally](71b1dbc3-d1ea-48f9-b8f6-323bae3aa0e8.md) · *ft*

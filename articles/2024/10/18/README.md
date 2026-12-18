@@ -1,6 +1,6 @@
 # 2024-10-18
 
-116 articles · [October 2024](../README.md)
+119 articles · [October 2024](../README.md)
 
 - [Trump treats MAGA crowd to impromptu dance routine for 38 minutes](e2bb49ed-6863-45ed-b259-80b0e49d0f97.md) · *ft*
 - [China’s economy grows 4.6% in third quarter](679f650d-119a-42f8-a1b8-e86df887c375.md) · *ft*
@@ -61,6 +61,7 @@
 - [The sun is setting on traditional retirement](19286bbf-d98e-4852-bfe9-e18ce4d64af2.md) · *ft*
 - [Djinns by Fatma Aydemir — strangers in a strange land](37972f02-1dfa-4d43-a084-12414fb14e5c.md) · *ft*
 - [20 great green design buys](25e5bbd4-4b0a-4d70-857d-7c1d1670d497.md) · *ft*
+- [Ask Shrimsley: were the ’80s as much fun as Jilly Cooper says?](481a3010-4a1d-4459-a035-ff010bdf3ba3.md) · *ft*
 - [Investing in Ukraine’s homegrown defence industry could help the west](32387621-dbb3-4c56-b2a0-05fc2911a0fd.md) · *gillian-tett*
 - [FTAV’s Friday charts quiz](f7fca942-d95a-42a3-8238-dd743607fbb1.md) · *alphaville*
 - [Lin-Manuel Miranda and Eisa Davis: Warriors — star-studded concept album for a girl-gang musical](94dc0cc7-b638-45a4-8065-4dd820a5b804.md) · *ft*
@@ -77,6 +78,7 @@
 - [German president urges US to remember its ‘indispensable’ alliance with Europe](91a8de30-765b-4e65-978c-8b3163eedcd6.md) · *ft*
 - [America must relearn diplomacy — the Eizenstat way](22e0823b-5c79-45b3-8001-8c77f4993485.md) · *ft*
 - [Fintechs are literally passing the buck to private credit](206e07f4-5ac1-4027-bdf3-a973f20d65b0.md) · *lex*
+- [Burst of trades inflates Trump’s margin in election prediction markets](11ac92f4-02e4-4313-99b8-264182b74b4b.md) · *ft*
 - [‘Soft landing’ bets push US corporate spreads to lowest in almost 20 years](fa4dcf5d-cc6a-499d-8261-6a0bd94d535e.md) · *markets*
 - [Cabinet fightback: the revolt over spending](25187ae9-521c-4132-8956-527c610f489f.md) · *ft*
 - [Rachel Reeves looks to keep ‘stealth tax’ freeze on thresholds](13acecf9-ed5b-4fb7-8df3-d21be0f0f6e0.md) · *ft*
@@ -89,6 +91,7 @@
 - [How can Rachel Reeves fill the UK’s £40bn Budget gap?](1a3f84cc-8ed5-40f8-9cb8-765aa439e587.md) · *ft*
 - [On track](992937a8-1253-48dd-bbba-99e20b591444.md) · *ft*
 - [Nigel Farage raises stake in GB News as ex-Parler boss handed shares](80179a6e-7c8d-45ca-b08e-39bc2b28a69e.md) · *ft*
+- [Italian court rejects Meloni plan to hold asylum-seekers in Albania](93d680ad-0656-451c-8620-453a0e55697b.md) · *ft*
 - [The who’s who of restaurant loos](551af215-5d13-44ee-add1-629e605a1eb5.md) · *ft*
 - [Are tulips just too much trouble?](3f141678-881c-4023-b313-86c6cb3e0f0d.md) · *ft*
 - [Investing in America Series: Houston diversifies its economy to come out on top](6c101dcc-6b75-454e-8091-8dd2f52d4ec2.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-10-21
 
-152 articles · [October 2024](../README.md)
+156 articles · [October 2024](../README.md)
 
 - [Economics class: How can Rachel Reeves fill the UK’s £40bn Budget gap?](ec8f3aef-3741-4280-928e-36d38da7f0ba.md) · *ft*
 - [Correction: DSV](b566cfa0-3e45-4cd6-9385-782b7f01df50.md) · *ft*
@@ -36,8 +36,10 @@
 - [The Tree Hunters — the intrepid explorers who went out on a limb](a415e0ed-0817-4ace-9535-f93bde817c6e.md) · *ft*
 - [Buy now, pain later — the looming risks of BNPL](5bffe8b2-0d6e-4f42-9dd9-b5ba70a2a22f.md) · *ft*
 - [The wild catamarans of Gdańsk](de276276-6da6-40bf-ad6a-046447c16725.md) · *ft*
+- [How Susquehanna’s Jeff Yass mastered the options game](88ba9e42-09c2-480a-8b21-43051707f84d.md) · *markets*
 - [Investors turn to data centres to capitalise on AI boom](ea44f639-74d3-454c-b9e1-4a5211e3db34.md) · *technology*
 - [The new corporate green goal: being ‘nature positive’](4d12f8d1-c0df-4ab6-b374-741e9517448b.md) · *markets*
+- [Chef Victoria Blamey is giving the tasting menu new life](72712442-58bd-4912-8441-872055887b2b.md) · *ft*
 - [Transcript: Uber’s drive for ‘super app’ status](8a997ca5-4dca-4c4b-9fc9-16a9ff141893.md) · *ft*
 - [Why Giorgia Meloni’s Albania migrant scheme needs its own rescue boat](83cc1e08-9a97-4ca6-abe0-40bd2aeedb1e.md) · *ft*
 - [The Nobel for Econsplaining](1e2584d6-65ef-46de-bfb2-28811be65600.md) · *alphaville*
@@ -115,6 +117,7 @@
 - [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](2b7ac775-9f82-41ae-bcff-f014f02023c0.md) · *ft*
 - [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](2bf92bbc-6a5f-4fef-8978-de41ec493d1d.md) · *ft*
 - [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](2e2947f7-c8bc-4cd8-9d22-3c05a7c903e8.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](2fbe05d5-4043-4867-bef7-e59134032327.md) · *ft*
 - [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](31c91ac7-717b-4df1-a795-0f67cbd15276.md) · *ft*
 - [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](34fddf21-b40d-4125-85e7-b69ff88ddfca.md) · *ft*
 - [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](39b5a0fc-780f-430f-921c-bd33aefe8b0d.md) · *ft*
@@ -148,6 +151,7 @@
 - [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](e3850777-be5a-4dcf-8ec5-3a872b00c9e4.md) · *ft*
 - [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](e470bb0c-b0e7-479e-ba2a-d28db2a12686.md) · *ft*
 - [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](e6b03076-42f0-4848-ab86-bc549470a32a.md) · *ft*
+- [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](e78544f9-6dd3-42a6-8556-bf048f975d29.md) · *ft*
 - [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](f445740c-e931-41a8-b448-f9a844d1eeac.md) · *ft*
 - [News updates from October 22: Starbucks scraps 2025 guidance on weak earnings; SAP becomes Europe’s most valuable tech company](fdd2ab40-8c1c-4f26-b094-bd3dfa206201.md) · *ft*
 - [FT Crossword: Number 17,874](cf748ae9-1209-4bf0-9571-d7ab1f104ff1.md) · *ft*

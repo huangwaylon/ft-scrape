@@ -1,6 +1,6 @@
 # 2024-11-28
 
-105 articles · [November 2024](../README.md)
+116 articles · [November 2024](../README.md)
 
 - [FT Crossword: Number 17,906](44da3e51-3c33-49a2-85d0-75e1084e8dfb.md) · *ft*
 - [Regulation and ‘poor alignment’ are stymying health innovation, says report](b4dd8b0a-5328-454b-8657-769b02852dee.md) · *technology*
@@ -16,6 +16,7 @@
 - [Bermuda watchdog poised to demand more transparency from insurers](737b228a-17ef-4581-99bc-eda1de7f3e41.md) · *markets*
 - [Kit McMahon, central banker, 1927-2024](73772e89-3edf-48af-952d-ee230bc565d9.md) · *ft*
 - [UK property worth £6bn bought using suspicious funds](7fcd0f7a-d034-427f-81c0-9df8955e3d08.md) · *ft*
+- [Nvidia and the AI boom face a scaling problem](f24ba8d5-4c33-47ef-a91e-8f76340b08c4.md) · *technology*
 - [Inside Robert Kennedy Jr’s fractious battle to fix America’s health](06f68990-fcde-44cf-a7f9-eea4c8c7423a.md) · *ft*
 - [The gloom about the London market is overdone](e1c4e384-728b-4845-bbb2-acaf41d75a0c.md) · *equities*
 - [Can nationalisation fix England’s rail network?](56341d9e-f173-4795-aeab-ef110df05a7c.md) · *ft*
@@ -25,6 +26,7 @@
 - [Buy American to avoid Trump trade war, says Christine Lagarde](24d5d526-b970-4e53-a262-9a678319ce23.md) · *ft*
 - [Merkel’s memoir reveals her blind spots on Russia](e82af5d9-32ea-444e-93e2-9e457d6a6796.md) · *ft*
 - [Falling US fuel and food prices bring relief to Thanksgiving shoppers](894cd503-e04d-4102-b810-fe1f6e64729a.md) · *ft*
+- [Tehran’s luxury glass apartments reveal a changing Iran](1f2e68a9-303b-4a3e-b06f-4daa1e1203d1.md) · *ft*
 - [The legal battle against explicit AI deepfakes](e2fa34b2-6987-494d-a81a-1bdb6693671f.md) · *technology*
 - [Tech sector boosts thematic ETFs, but all narratives need scrutiny](307924d1-e50b-4e39-a672-568265c0df10.md) · *equities*
 - [Daniel Křetínský’s power plants in England enjoy surging profits](d4aa1980-c1df-4eb4-b111-22f46d6cb1d0.md) · *ft*
@@ -39,6 +41,7 @@
 - [Fear stalks northern Israel despite ceasefire](c37b1f17-225c-4bb0-8c44-53175381c1ad.md) · *ft*
 - [Keir Starmer to be invited to meet EU leaders to discuss European defence](b082e39e-08b7-4d14-8b2c-ac60573cb7b7.md) · *ft*
 - [A stately hideaway on the edge of Edinburgh](2a024319-edce-403d-b942-cfdbee6ae259.md) · *ft*
+- [Scott Bessent’s ultimate Trump trade](e0158e31-2d0b-4217-a0cf-840fcf3de935.md) · *ft*
 - [Christine Lagarde interview](c4ddf3ab-94c6-41b3-95c1-1afd38d23704.md) · *ft*
 - [Bureau zone: how to navigate French workplace culture](28a365fb-daa9-467f-944c-ac12dd90b5fd.md) · *ft*
 - [Canal+’s blockbuster London listing](26307e3e-9ad5-4042-9a0b-8006c72622db.md) · *ft*
@@ -46,12 +49,14 @@
 - [Transcript: What’s wrong with Britain’s economy?](858a16ce-8d94-4378-8ae0-b16ccdc9596a.md) · *ft*
 - [Transcript: Can Britain’s ties with the US survive a second Trump presidency?](f2bc6e40-5d09-4080-8e3a-0bfea700d84d.md) · *ft*
 - [Donald Trump describes ‘wonderful’ conversation with Mexico’s leader](d6cb4ac1-5765-46af-817f-36e8761c5906.md) · *ft*
+- [Why von der Leyen’s deregulation drive has Brussels confused](0ee6c8d0-975c-4009-89a1-331f66a37de8.md) · *markets*
 - [FTAV’s further reading](0d5f7e26-b2f7-4734-8b59-63fe0ec94f7b.md) · *alphaville*
 - [Why Tiffany is still banking on its bird](a7e12f4b-75e5-4ca2-a05e-cb57e38af82d.md) · *ft*
 - [South Korea lowers interest rates over Trump fears](034a063b-7328-482d-a769-ebe66ed5f625.md) · *ft*
 - [Indonesia wrangles with Apple and suppliers brace for tariffs](4c51ef0c-dabd-4e57-8fea-e15103919605.md) · *technology*
 - [French bond yields surpass Greece’s for first time as budget worries swirl](b7d0280e-1f1f-479f-8f11-372ebf33abbe.md) · *markets*
 - [Net migration to the UK hit record 900,000 in 2023](63992af1-650c-4ae2-8795-36e7c83576bc.md) · *ft*
+- [Venture Global launches new LNG plant ahead of IPO](d1372413-604d-46c0-83a2-0da651a6aafb.md) · *markets*
 - [What Kemi Badenoch gets wrong about opposition strategy](457188f6-c573-486c-9688-a2a289dc0997.md) · *ft*
 - [Lebanon alleges ceasefire violations as Israeli strikes persist](a1b60922-edb4-4cde-a870-95010be89f5e.md) · *ft*
 - [Vladimir Putin threatens to turn Kyiv targets ‘to dust’](ef0ae22e-d171-4d28-aaad-887cd54949c3.md) · *ft*
@@ -59,12 +64,14 @@
 - [Dr Martens boosted by good start to Christmas trading](6678d508-26a1-4296-a6b9-f05a9561526e.md) · *ft*
 - [Europe’s fear of the outsider](49af4164-3ab2-42e0-a422-f6a050f2f002.md) · *ft*
 - [FCA to raise bar for when it ‘names and shames’ companies](6a4e0298-b869-4994-bfe2-b2f214b17f7c.md) · *markets*
+- [At Messermacher, knife-making is an art](a5275feb-26c6-4ff5-9d1e-5455b891019c.md) · *ft*
 - [Donald Trump, accidental master of game theory](66a13524-6d4b-4927-b9fb-b97ded2aefbb.md) · *ft*
 - [Flurry of takeover activity sweeps UK market](b6f255d5-c24b-4648-8e0f-1cc3a9d0464d.md) · *ft*
 - [St James’s Place closes £1.8bn property funds and exits market](5d0662ed-6eca-4d69-81bf-1aa94ddcfca4.md) · *markets*
 - [Brett Dean: Viola and Cello Concertos album review — uneasy moods and nocturnal landscapes](263c47ab-6f56-464d-85e5-4b29ffab034f.md) · *ft*
 - [Opeth: The Last Will and Testament review — family secrets are spilled in growling concept album](839dd6c1-55c9-4a8e-875e-bf1c035dbd3f.md) · *ft*
 - [Mary Coughlan: Repeat Rewind album review — fleeting encounters and irresistible hooks](e9abf5cf-3beb-4e76-aa6d-01d21373c597.md) · *ft*
+- [Trump’s return jeopardises global fight against plastic pollution](58dbfaa3-21c2-41ed-b955-7f03f088bae5.md) · *markets*
 - [London should take a chance on Shein’s fast-fashion IPO](2d3423af-d578-43ab-99ce-8af6234edcc2.md) · *ft*
 - [Jesse Lee: ‘People were posting selfies of themselves in the mirror. Now they post the mirror’](d846b29d-027b-4073-99e6-0c070c122621.md) · *ft*
 - [Don’t Be a Stranger — affairs of the heart and mind](4d6d99e4-3185-4988-89aa-50edf427704e.md) · *ft*
@@ -74,12 +81,16 @@
 - [Bernanke Review: No fan](98294faf-6de5-41a7-8dea-237c91a358f2.md) · *alphaville*
 - [China probes top officer discipline ‘violations’](abbfbabe-7502-4fda-aaed-239c027d9a13.md) · *ft*
 - [Silicon Valley billionaires remain in thrall to the cult of the geek](6c8ac173-2344-4ca0-8613-ae980b0390ce.md) · *technology*
+- [Extra safeguards on Post Office-style private prosecutions to be drawn up](a637fff0-8b23-4b1b-a5ae-0117bc884333.md) · *ft*
+- [Pensions savings confidence hits seven-year low, says BlackRock](b080df3a-05f9-4d9c-9ccc-7fbbd6b88bef.md) · *ft*
 - [Syrian rebels launch major offensive against Bashar al-Assad’s regime](b32bb0ab-539f-4b29-8330-c76683b0c9e6.md) · *ft*
 - [What’s next for Hizbollah?](bd55d8eb-6353-4383-8c1d-d97819a432b9.md) · *ft*
 - [The path to ‘Made in India’](1acd08b1-7e78-477f-8bca-412037a2db6e.md) · *ft*
 - [Spain approves Saudi Arabia’s stakebuilding in Telefónica](3cadcc2f-89ec-4b40-bc12-59751929f420.md) · *ft*
 - [Opec+ delays key decision on production cuts](40c81d88-c200-4f10-88a9-cd08afdd1562.md) · *markets*
 - [Romania’s top court orders recount of presidential votes](8c6a1900-74db-4551-a3c5-3aa670f4d638.md) · *ft*
+- [Australia increases pressure on multinationals with strict tax disclosure law](915cdd62-38fd-4148-a607-0f2b428e04dc.md) · *ft*
+- [Bulgarians plead guilty to involvement in Jan Marsalek spy ring](37d50ea7-5ae6-4691-864a-6abb578349fe.md) · *ft*
 - [China hails US release of citizen convicted over child pornography](3378545d-d1bc-4fe6-880c-69ff5c649a05.md) · *ft*
 - [Direct Line playing hardball with Aviva bid](5bf1a906-9b94-4af1-ac61-1283c4932cd8.md) · *lex*
 - [How tariffs will disrupt the drinks trade](eabbaf00-fed4-416e-b86c-9b5f86fbed50.md) · *lex*

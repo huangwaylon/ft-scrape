@@ -1,6 +1,6 @@
 # 2024-10-23
 
-154 articles · [October 2024](../README.md)
+158 articles · [October 2024](../README.md)
 
 - [Letter: Story of Martin Amis’s police escort experience](af427eca-3578-44a8-b9c7-a1a6298b6e2f.md) · *ft*
 - [Letter: Old banking axiom to make Karl Marx smile](fa2c2364-4806-4816-a780-85d19cbdb96a.md) · *ft*
@@ -16,6 +16,7 @@
 - [Inter-American Development Bank offloads risk on $1bn of loans](339b8ed2-b201-424b-837d-5b7fc9e74d41.md) · *markets*
 - [Arm cancels Qualcomm’s chip design licence amid legal dispute](9f638080-a406-4f53-a3c6-d5f321c3d042.md) · *technology*
 - [An activist tried to take on Pfizer. Then things got messy](1d61a870-18dd-43c4-9ce9-a312c1ba296f.md) · *ft*
+- [HSBC’s east-west split](49537389-d4c3-45cc-9cb4-1f93e21d8855.md) · *ft*
 - [Bringing the fungi kingdom out of the dark](a23e7a35-8d08-4553-a9f0-ca059be5405a.md) · *ft*
 - [Labour to end profit incentive for rail operators in run-up to nationalisation](b07cae60-42dc-49e1-92bd-cecbee60c26d.md) · *ft*
 - [Can you beat 5 per cent with UK dividend shares?](c23e70c4-dc26-4ccd-b861-a5bd3f9643d2.md) · *equities*
@@ -76,6 +77,7 @@
 - [ECB’s October pivot opens the door to faster path of rate adjustment](14768e39-1971-471e-8d14-14710766d3a3.md) · *ft*
 - [Cocaine-related fatalities surge as England and Wales report record drug deaths](9d668480-87e4-4eb9-a095-a8f0a6895eae.md) · *ft*
 - [Germany’s chip ambitions hit after US tech group shelves plant plans](b31d96e7-9c1c-44d9-b358-ebe8ce7842c1.md) · *technology*
+- [Labour paid for top Starmer aide to attend Democratic National Convention](3d16f2fe-c833-44c1-b99f-1b542cef2750.md) · *ft*
 - [‘Thousands’ of North Korean troops to fight in Russia](54431ddb-45b3-4199-a026-021d90e4dccd.md) · *ft*
 - [Bank of Canada resorts to jumbo rate cut as growth falters](cd9ef4da-0d81-40d2-b8cd-7d1fab89c5dc.md) · *ft*
 - [Maurizio and Daniele Pollini’s Schubert album is both a celebration and a farewell](bd1f4dcd-1b24-4962-bd12-8ad963ab1828.md) · *ft*
@@ -96,6 +98,7 @@
 - [Laura Marling: Patterns in Repeat album review — an intriguing mix of poise and freedom](d8ef77e4-6873-4862-abdd-912c295ec81b.md) · *ft*
 - [Want happy staff? Coach them](3ae8534f-1aff-4142-bf1d-dff1d91c02c7.md) · *technology*
 - [Immanuel Wilkins: Blues Blood album review — kaleidoscope of song, improvised jazz and spoken word](19eb11d9-17a1-4adc-886f-323df8b148e7.md) · *ft*
+- [Eight watches for time travellers](0cc533d8-e359-45f3-bab1-c2a836596aa5.md) · *ft*
 - [Kering warns on profit as Gucci sales plunge](724e3bcf-970e-4778-bfcd-6833dfda0269.md) · *ft*
 - [EU unblocks funds for Slovakia after U-turn on fraud sentences](eb9871d5-09bc-49c3-a833-7c95272cfef5.md) · *ft*
 - [When venture capitalism goes wrong](9ec4a461-8f03-42c3-807f-e07774b302a7.md) · *ft-view*
@@ -150,6 +153,7 @@
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](f61efbfd-0e83-4bd5-a494-9e7b91456134.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](fa5b3ccd-32d3-45ca-bce8-cf1a42e8c197.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](fc450b1c-d832-4d56-8b06-8fee363d99ed.md) · *ft*
+- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](fee933e4-6f82-44c2-b274-6f29f254cc8c.md) · *ft*
 - [UK competition regulator to probe investment barriers](64aa5116-53f2-4d28-8304-e47b0671f316.md) · *ft*
 - [FT Crossword: Number 17,876](de974735-b9a1-44bd-aa71-848452ba0b7b.md) · *ft*
 - [‘Misguided fears’ of nanny state to blame for obesity crisis, peers warn](e2168d2b-2282-4eac-84c2-6f9187456b21.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-01-05
 
-64 articles · [January 2025](../README.md)
+86 articles · [January 2025](../README.md)
 
 - [Sunday Number 74: World Puzzle](2dda1935-f9bd-4124-a3a6-b3071249e837.md) · *ft*
 - [Tech groups to pay premium for energy for Malaysia data centres, says minister](14d77d11-847e-4950-ab67-67a02e5324db.md) · *technology*
@@ -9,32 +9,45 @@
 - [Seven wellness journeys to help you find your feelgood](438ffd06-d597-4adb-a6af-b66923ef99f2.md) · *ft*
 - [UK faces ‘significant risk’ from procurement collusion, CMA warns](02eebde2-5628-44f3-b0bc-93aee3b3ba0f.md) · *technology*
 - [Duolingo’s nagging owl leaves us with nowhere to hide](3a9d6a6c-3681-4c93-9b8f-e6e41bea30dc.md) · *ft*
+- [Canada aims to become world’s biggest uranium producer as demand soars](3bd80044-1b75-42d0-8f15-707eaeefba17.md) · *markets*
+- [Oil tanker boss says UN maritime body ‘sleeping’ over dark fleet threat](4cd90c84-9fd2-47e8-a035-9b7bf1a21445.md) · *markets*
+- [FirstGroup to add bus and open access rail routes amid Labour nationalisation](13e8ecc0-cb7a-4986-86be-6a38155a800a.md) · *ft*
+- [Healthcare turns to AI for medical note-taking ‘scribes’](5c356658-6db4-47c1-940b-b2e3cf3a51f3.md) · *technology*
 - [China’s box office takings drop by a quarter as viewers turn to streaming](e2c04590-cb4f-43cc-85dc-786377fb5cb2.md) · *ft*
 - [Is it time for HRT? Facing facts at a menopause MOT](d215c661-f181-4240-97bc-ffb53ebf9ae7.md) · *ft*
 - [Uniper strives to protect LNG fleet from risk of Russian seizure](30b32880-f1a0-4198-b277-244fb22b7397.md) · *ft*
 - [Perimeter security broken at dozens of prisons in England and Wales, warn governors](b52aef71-064b-4013-9f1f-55affce1f51a.md) · *ft*
+- [Four restorative retreats for mind and spirit](0186a278-2370-4cce-aa38-e52e9744aa5f.md) · *ft*
 - [F1’s growing young audience attracts array of consumer brand sponsors](43a953ec-a1ce-45f3-8d18-6476f59127d1.md) · *ft*
 - [CrowdStrike bounces back after triggering largest IT outage in history](e98e0d35-38f4-476e-bd22-7f74162df5b4.md) · *technology*
 - [Neko’s full-body scan costs £300 and has a 100K waiting list. Is it worth it?](eeef140c-fc5b-4135-a8b2-0c6c04b25288.md) · *ft*
+- [Steep costs of Irish reunification deter Dublin despite tax windfall](d8001323-2809-4f90-b59b-d9ad89e746d1.md) · *ft*
 - [Polish wealth managers warn against tax changes for family foundations](dda76de1-7b00-4726-86d8-184094dae279.md) · *ft*
 - [US set for IPO comeback as private equity firms seek to offload holdings](5dcf3d4e-8e16-470b-b33d-fc73d3043f58.md) · *equities*
+- [UK altnets count cost of ‘gold rush’ end after collective losses surpass £1bn](f9503078-59af-44e6-8284-fa64bb3a4cad.md) · *ft*
 - [Should the UK really look to Canada’s pension system as its model?](79388c63-25b7-4640-8d88-ee4e821b3d65.md) · *markets*
+- [Faith and fashion: Iranian women revamp hijab rules](cf1887d2-356d-4e45-bcd2-57782f5ba70d.md) · *ft*
 - [ECB has been too slow to cut rates, Eurozone economists warn](42109576-4295-4531-9740-a722c180af81.md) · *ft*
 - [It is misleading to tar all Europe’s ‘new right’ parties with one brush](dbd88075-b241-4a4b-8573-99f539b4bcad.md) · *ft*
+- [Gardening losses? Be brave and replant immediately](6545376c-b228-4382-a9d9-c3514c367225.md) · *ft*
 - [Is liquid air the new gold in energy storage?](0eb40a87-6ce8-448f-a6f9-869a26adc06f.md) · *lex*
 - [Taiwan asks South Korea for help over Chinese ship after subsea cable damaged](be994bfb-7299-4334-829d-230dddbc7e25.md) · *ft*
 - [Giorgia Meloni visits Donald Trump at Mar-a-Lago](959e7958-744e-4fb9-81e2-a27b9d6d2626.md) · *ft*
 - [Accounting firms try to block new US disclosure rules about auditors](3822e193-a8c6-4a36-b1f7-a3fb9e84880d.md) · *markets*
 - [How to secure an acceptable deal for Ukraine](fd1bc082-af08-453b-932b-b2ca38c62963.md) · *ft-view*
+- [Did the US jobs market hold up?](9ff1cd3c-a7a7-4f25-b6c8-9dab4a0efa8e.md) · *ft*
 - [Europe is not a business backwater](c53a24e7-8c72-4ae4-a61a-35b0873ce061.md) · *markets* (equities)
 - [Elon Musk calls for Nigel Farage to be replaced as Reform party leader](7f4272c1-9c43-499d-9e0c-10dec5d15ff4.md) · *ft*
+- [Austria’s new centre-right leader open to coalition with far right](8ced9456-eef9-4682-962f-44b94107120a.md) · *ft*
 - [Northern Ireland should make the most of its proximity to the EU](98392fc2-1b51-4c9f-b634-236c9695f277.md) · *ft*
 - [Amazon’s satellite project pushes ahead with UK broadband plans](35abc4d6-6b69-4892-9399-0c0d6562e362.md) · *technology*
 - [Ukraine renews offensive inside Russia](c4c9b94d-45c7-46f3-a5ad-83be8d2e9296.md) · *ft*
 - [New York becomes first US city to introduce congestion charging](b6ff3ad4-8965-4764-b6fd-504e2c8b5898.md) · *ft*
 - [Israel warns troops off social media after Brazil seeks soldier over Gaza](b2eaef83-86ff-49ea-b852-db1626357c01.md) · *ft*
 - [Joe Biden prepares to bow out](8440cb9f-f390-410a-b8bf-dad25ecff388.md) · *ft*
+- [Tulip Siddiq under rising pressure to resign over UK property scandal](e6e32d5b-084d-4936-9306-138a33c879d2.md) · *ft*
 - [US High School Economics class: The EU’s impossible choice on trade and tariffs](8d0a14e5-d1c1-4119-839d-cadaa8efe367.md) · *ft*
+- [US High School Economics class: Shipowners switch to smaller vessels as world trade reroutes from China](626ff049-19dd-4863-8c69-8fba2e2a2c3b.md) · *ft*
 - [US High School Economics class: Brompton profits almost wiped out after lower UK and Europe sales](f02cf0b8-9b21-4c67-bcb0-217c2be11ed1.md) · *ft*
 - [US High School Economics class: Young people are rejecting work. Why?](1e55ec31-b54d-41c7-a930-867bf34b84e4.md) · *ft*
 - [US High School Economics class: UK house prices rise more than expected in December](90b59655-5463-462d-aebf-e42bd84d8e5b.md) · *ft*
@@ -44,25 +57,34 @@
 - [FirstFT: Private equity to lobby Trump as industry seeks to tap retirement funds](602bf3aa-1b55-474e-8bf7-13e160fe3ab0.md) · *ft*
 - [UK businesses plan price increases as Budget drives up costs](a291bc1f-b288-486e-8301-8464bfe20fa5.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](02d9cbb9-cae2-41fa-916f-de7d31709932.md) · *ft*
+- [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](04addbde-906a-4396-b4e5-ababfdb58d68.md) · *ft*
+- [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](14b63667-1f07-45b5-9c2c-da9b18339eb4.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](22c35687-d1f3-45c6-a462-d3b484c88288.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](23d0e61b-39f5-42dd-9142-c6ec1919ddef.md) · *ft*
+- [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](255a4664-206f-4cea-9ea4-86be04c972e3.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](3d91869b-a8a8-441d-86b8-c9c6ea972f33.md) · *ft*
+- [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](4a5a81ff-0055-476f-bce2-129990c0732a.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](4df8aea7-3282-4e51-a720-112b71343845.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](4dfd3926-ab9f-4769-b404-0fbb459ff909.md) · *ft*
+- [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](4ecc228b-62c0-49f6-825d-8b3fdd9f921e.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](5079839e-0a55-47f0-8fcd-f6e6ccc9900b.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](562cb1f2-88ce-41fa-9ab8-7db5789c5d0c.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](77b03f85-65f8-4dea-bdb8-df0b72e56809.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](7a003ed5-f979-48cd-9c4d-4b8b2cb95101.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](7f311147-6000-4dd3-a29b-a405933b7719.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](815f7fcc-f538-4b8c-ba71-4b59c36b8e02.md) · *ft*
+- [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](87ba6ce5-f123-41c0-b7fd-bb55d1a3e47b.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](89850cc9-b061-49e1-8409-4680ac2c7842.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](a163eb8a-d0a4-4180-a5f7-49e575285b13.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](a3eee085-3a93-453a-b137-1d356c57f839.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](a3f16cdf-7f45-42c3-807b-c73c3b5d99be.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](a5adfcb2-217d-4b8f-a651-afa13cc0bc54.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](a993f1a9-ab5b-4468-b11d-2466633969a8.md) · *ft*
+- [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](b3ba906a-a9ee-443c-b465-40bfb150cae3.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](bff927c6-442e-452e-bef3-003657ec3ee5.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](c8c89352-af7c-47e2-a36f-8561d7f36de7.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](cd2553d7-9deb-40aa-b322-01e0f7f97a36.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](cf69449c-5a5d-473c-aa79-2f60e2a31b9e.md) · *ft*
 - [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](d4ace34b-42ee-4008-ae47-8438eded1a6d.md) · *ft*
+- [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](ede677ef-5733-4854-b205-9c618410d303.md) · *ft*
+- [News updates from January 6: Canadian PM Trudeau announces resignation; Keir Starmer hits back at Musk](f9f2b13b-94c5-4e63-b057-4dd782deefcc.md) · *ft*

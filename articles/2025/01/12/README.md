@@ -1,32 +1,58 @@
 # 2025-01-12
 
-28 articles · [January 2025](../README.md)
+54 articles · [January 2025](../README.md)
 
+- [Sunday Number 75: Numbers Puzzle](6c6af14c-4df9-44e7-81f1-9536b2785dc7.md) · *ft*
+- [Malaysia expects surge of Chinese investment, economy minister says](ac3354cd-bff0-4081-91a5-7afc3cf066c0.md) · *technology*
 - [Australia’s Applied EV develops robot vehicles for ‘crappy jobs’](7784bac2-a8cc-4e8a-b2c7-131f6f34a0ee.md) · *technology*
 - [Baby boomers and ‘Ozempic face’ drive injectables craze](a20c6ab0-e697-438e-9db7-ec40993d0a93.md) · *ft*
 - [AI is taking the US in a strange new direction](32853b94-c210-421f-9c90-1d7eda6895d8.md) · *technology*
 - [Big Ski risks taking the fun out of a day on the slopes](66ad8ebc-e3c8-4967-945f-2dedd0f8dfe3.md) · *lex*
 - [Death threats by WhatsApp: extortion drains Peruvians’ cash](a8de251c-3137-4da4-8a00-6d709600e729.md) · *technology*
+- [More UK mines needed to secure critical minerals, warns watchdog](b1393700-8218-44e4-b432-7dd3073a6bce.md) · *ft*
+- [Trump’s second term threatens US leadership on global health](0362f2dc-75f5-4f33-aba3-1080be05d541.md) · *ft*
 - [Donald Trump’s return raises prospect of global tax war](c734c79a-3d83-4f0a-824a-029808b8c9cd.md) · *ft*
 - [What US workers can expect from Trump’s second term](a6e85ab4-b7bf-4b86-b843-a80f436e9b7a.md) · *ft*
+- [Private security groups to work alongside police in UK crime crackdown](bc2ad88a-6714-48a7-9877-3dafaeeb3cb1.md) · *ft*
 - [Poland backs Donald Trump on raising Nato spending to 5% of GDP](afe229e2-8717-4380-a943-3f13995918c8.md) · *ft*
 - [Logistics groups move Chinese staff to help companies tackle Sino-US trade tensions](4b8ab37f-d1e8-4377-a14d-1ab082905df6.md) · *ft*
+- [All Night Long — Curtis R Lewis’s song explores unrequited love, with a twist](bcf35afa-0ae9-4ce5-bb2c-b7adb6808159.md) · *ft*
+- [Polish chemicals company Grupa Azoty explores sale of German fertiliser business](c69c8243-3b04-45d4-8408-dfaaff82e8f2.md) · *ft*
+- [‘We have the momentum’: Reform’s pitch to disaffected Scottish voters](bb41b97a-aaf5-47c3-be0b-993b3f34dfbc.md) · *ft*
 - [Meta’s ‘free speech’ overhaul sparks advertisers’ concern](9b33c935-1da6-4c81-ab0b-cba8c781c702.md) · *technology*
 - [Apple £1.5bn class action case kicks off in UK courts](4781c5b9-c6cb-4c94-8e35-1a5676c0c660.md) · *technology*
+- [New UK children’s hospital seeks to combat stigma around mental illness](6ec52382-2094-4b8b-8c6d-ef2514acbadb.md) · *ft*
+- [Gymshark falls out with influencer over promotion of competitor](f95f4e53-f965-4d1f-88e4-ee89c9b565b6.md) · *ft*
+- [US activist Boaz Weinstein wants to be ‘white knight’ of UK stock market](bcf0aeaa-1306-42bf-baae-cba4ddafaac5.md) · *markets*
+- [Private equity targets Europe for big buyout deals](ec9aa2ae-f56a-4373-8c4b-88effc01a25d.md) · *markets*
 - [The truth about green business](a01ec273-8b22-41f5-b770-5b0e23681b21.md) · *ft*
+- [Climate lessons from a royal garden in Addis Ababa](14bcbd6f-2ec4-4c50-92cb-5915b4fd708e.md) · *ft*
 - [‘You don’t just go and buy a country’: Greenland plunged into geopolitical storm](2e2bb7c0-9561-41d1-bc0d-548f37c8c79a.md) · *ft*
+- [Pierre Poilievre moves closer to realising his populist vision for Canada](27bd5554-c0f3-4c9f-9682-9c903f38a075.md) · *ft*
 - [Is US inflation set to rise further?](e6b742b1-ee38-4015-b46d-e0d68965ad54.md) · *markets*
+- [Debunking American exceptionalism](fd8cd955-e03c-4d5c-8031-c9f836356a07.md) · *ft*
+- [Healthcare executives weigh policy unknowns at San Francisco gathering](be3b4e10-8310-4274-a8e2-a177ad9545bf.md) · *ft*
 - [Tulip Siddiq faces calls to resign after Bangladesh leader’s remarks](f9ca033f-482d-49f7-a5b0-1763952ca55d.md) · *ft*
 - [China is winning the race for green supremacy](d3650b44-0313-44c9-a7aa-495549b158b5.md) · *ft-view*
 - [Russia’s war economy is a house of cards](61adaed4-ac9a-4891-afb6-b3ad648c58ad.md) · *ft*
 - [Russian forces advance towards Ukraine’s Dnipro region](94fb0853-dd40-489d-a184-95af7fa13b5e.md) · *ft*
 - [Billionaire Issa brothers’ EG Group readies $13bn US IPO](8d2ad7ec-1487-4287-89e9-999f6a6a8389.md) · *markets*
 - [California fires could be costliest disaster in US history, says governor](fac1415c-b88c-41c2-8932-23c4e4b37a11.md) · *ft*
+- [Italy frees Iranian wanted by US for alleged illegal drone tech exports to Tehran](1aa31069-1609-46dd-a503-b658d00bf2af.md) · *ft*
+- [Economics class: China to subsidise rice cookers and microwaves to boost consumption](b11e52f6-2ad8-4504-8323-8a2b43b909ef.md) · *ft*
 - [Sudan’s last hope lies in external actors ending the war](e120da84-eea3-4db0-a793-cbd580e40ff6.md) · *ft*
+- [TikTok’s last dance in the US](40072910-e246-4769-8d9e-ab34fb270a07.md) · *ft*
 - [Economics class: How much sick pay is too much sick pay?](280555d7-c392-4a69-b756-cb801fda84ba.md) · *ft*
+- [British Steel blunder forced Scunthorpe blast furnace closure](6987b57b-2193-4c9e-9f77-643ba5963e25.md) · *markets*
+- [US High School Economics class: How much sick pay is too much sick pay?](54999c4b-f04d-40c5-a332-09ebbe1714f1.md) · *ft*
+- [US High School Economics class: Mexico left with 500mn-litre tequila lake after demand slows](e6e641a6-cc6f-43f4-b43a-029a704eaff2.md) · *ft*
+- [Donald Trump to urge Zelenskyy to lower Ukraine’s conscription age to 18](9fa3b0ac-e33d-4784-8222-6b745aba3004.md) · *ft*
+- [US High School Economics class: Javier Milei’s next economic mission: affordable air fryers](0d1acf1f-64bb-4c52-a0fb-e4076cb0b4c6.md) · *ft*
+- [US High School Economics class: China’s central bank plans policy overhaul as pressure mounts on economy](1d10b35f-2f6e-442f-9cf8-483ffd5b9677.md) · *ft*
 - [US High School Economics class: US stocks soar more than 20% for second year in a row](650802f5-487d-4cb1-a8c3-d95a012aa392.md) · *ft*
 - [Alice Weidel: the former Goldman analyst leading Germany’s far-right](221911c1-bca0-4bfe-aa99-5950033bd31c.md) · *ft*
 - [US High School Economics class: The iconic Los Angeles neighbourhoods reduced to ashes](a63ca9c4-90d1-46b8-9679-931364c02afe.md) · *ft*
 - [Politics class: US Congress certifies Donald Trump’s 2024 electoral win](04139552-32ad-44ff-903e-db3b80232456.md) · *ft*
+- [IB Geography class: New jets help passengers avoid congestion at hub airports](71ae4a3e-931e-446f-87a2-670a85a86a09.md) · *ft*
 - [FirstFT: Dollar hits 2-year high as interest rate assumptions change](500adf46-8800-4a7d-8c01-3310ee1268d2.md) · *ft*
 - [UK pledges huge increase in computing capacity to build AI industry](3df56e38-357c-495f-b81b-d11dcfe3055f.md) · *technology*

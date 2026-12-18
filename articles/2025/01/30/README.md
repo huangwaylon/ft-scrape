@@ -1,13 +1,111 @@
 # 2025-01-30
 
-9 articles · [January 2025](../README.md)
+107 articles · [January 2025](../README.md)
 
+- [Letter: Hanoverian not Victorian](ae430415-9553-4dda-b744-aec7cacb826a.md) · *ft*
+- [Letter: FT paperweight](4064e706-66e3-4253-93b3-d7f119c93258.md) · *martin-wolf*
+- [FT Crossword: Number 17,962](7cfe2c39-952a-4265-b84d-6a3b9cdc610c.md) · *ft*
+- [Investors choose flats and hotels over offices as property deals return](5c5c59ba-434f-469a-9e1f-f35660e7a07d.md) · *ft*
+- [German companies are risking a ‘lose-lose’ decoupling with China](f61d6b7b-0250-4edf-aac1-ba0ca18545cd.md) · *ft*
+- [Household water bills in England and Wales to rise by average of 26% this year](f2495ee8-8c7c-4d51-bfab-5068b263de88.md) · *ft*
+- [Car production at UK plants falls below 1mn vehicles](262056ee-2c44-42c3-890b-c0354149aa8d.md) · *ft*
+- [Letter: In Trump era, politics is a game two can play](1fe759ee-8d9e-46bf-bb28-6fc6ec3bb03d.md) · *ft*
+- [Letter: A song to please everyone](053ecfa3-4053-4be8-b984-cbbf5d944a6a.md) · *ft*
+- [Letter: How is selling the company to pay a tax bill a good idea?](bd0865fc-93c0-4bed-bbf0-d3316d9494a3.md) · *ft*
+- [Chancellor Rachel Reeves pledges to ‘fight for growth’](83536b30-31fd-44f6-9180-8b33e8a60ea1.md) · *ft*
+- [DeepSeek hints that China has mastered the art of ‘kaizen’ — the west should be worried](f5bbb712-ac6d-4c0f-9136-e4304461d905.md) · *technology*
+- [SoftBank in talks to invest up to $25bn in OpenAI](6a482d4f-0c90-47bf-a4c2-67a2f1b743b1.md) · *technology*
+- [Microsoft sheds $200bn in market value after cloud sales disappoint](5d044add-d6cd-4681-9c5f-d0278f52a476.md) · *technology*
+- [Meta sticks with big bet on AI even after DeepSeek shook markets](9b317713-c7c9-4f19-954f-f5e17ce1514d.md) · *technology*
+- [India’s Narendra Modi faces tough budget challenge as economy slows](47fb4c5e-718c-403a-908c-bb490d1516ce.md) · *ft*
+- [Tesla results disappoint but Musk touts coming robots and ‘cybercabs’](bd9bf576-73bd-470b-acf2-87100e48ece9.md) · *technology*
+- [Bangladesh students win a chance for change](46c77787-6f22-4625-bf62-1df5d1f7e122.md) · *ft*
+- [The Fed ignores Trump’s calls to cut rates](815aa6c1-78b0-42b3-8157-3dc93e746fb9.md) · *ft*
+- [Donald Trump wiped out dozens of Joe Biden’s climate initiatives in first-week blitz](c76943c6-38e5-46e7-9a8b-58ab638ed04f.md) · *markets*
+- [Louis Vuitton chief on F1 tie-up: ‘Sport is part of the culture, the life of young people’](80a4eaff-1ccf-4c0f-9104-655060cb0f69.md) · *ft*
+- [Robot beauticians touch down in California](f98d6b2a-a804-4f89-96d8-90a1533cda1d.md) · *technology*
+- [TotalEnergies failed to convince Joe Biden’s team to back $20bn African project](025849c8-a928-4dbc-9f25-b5c8c9caf1cd.md) · *ft*
+- [EU debates return to Russian gas as part of Ukraine peace deal](a19aa690-fb54-41ea-9885-10972b11ab24.md) · *markets*
+- [Donald Trump’s plan for space lasers to destroy nuclear weapons](62c01967-0100-46ee-9f4f-e9af467d7604.md) · *technology*
+- [Inside Trump’s first strikes at Biden’s climate legacy](2fd3279a-eed7-4a31-9942-19051a98fb68.md) · *ft*
+- [Has Europe’s great hope for AI missed its moment?](fa8bad75-dc55-47d9-9eb4-79ac94e54d82.md) · *technology*
+- [On board Nanusa, a design jewel on the Nile](3b5efc85-e981-4dfa-8423-a71adeaf0592.md) · *ft*
+- [Friedrich Merz’s flirtation with German far right condemned by Angela Merkel](58e77cd4-58ef-4230-8309-c9fe888f84c9.md) · *ft*
+- [Chinese managers to cut QDII fund fees for domestic investors](ff25978d-0d89-4b07-b8b9-4bbe92458ead.md) · *markets*
+- [Transcript: Bangladesh students win a chance for change](3bf8d32d-ae53-4e8f-a997-27abcb388e12.md) · *ft*
+- [David Lynch’s interiors will haunt us forever](5b27a235-af19-4784-bd36-34ad1f8152c2.md) · *ft*
+- [Lessons from my investing career](715edd5c-1b95-4e5d-9919-11c0e16536ce.md) · *markets*
+- [Hedge funds take Miami Beach](3d29eae7-dbd9-40c4-b799-5e98a3c9971f.md) · *ft*
+- [Why the EU’s competitiveness plan is still a work in progress](f66bb7f8-aed4-4686-a269-a473fcfa7fc7.md) · *ft*
 - [Monetary policy is a sideshow now](9eba03c5-ee95-43c3-9ea1-749b6153dff2.md) · *unhedged*
+- [DeepSeek’s deep impact and Australia’s mineral conundrum](53341925-b8a8-4ef9-be5e-4dbf06f341c0.md) · *markets* (technology)
+- [Deutsche Bank chief says ‘nothing is off limits’ as profits plunge](ef25b018-c2d5-470c-a7af-1d5e2bea5407.md) · *ft*
+- [Hamas frees 3 Israelis and 5 Thais in largest hostage release](5fb87520-47e1-4e3f-a66e-d7b8550b8fd1.md) · *ft*
+- [UK regulator proposes easing obligations on Royal Mail](faad4e8f-ce14-4960-9f2c-ef69fd268fc9.md) · *ft*
+- [Mo season 2 review — Palestinian’s perilous search for US asylum fuels Netflix comedy](455b1202-660d-47ff-87a1-275d5585de27.md) · *ft*
 - [FTAV’s further reading](d877d2b0-ad2e-4f3b-a063-6e12cd7b704d.md) · *alphaville*
+- [St James’s Place hits record £190bn in assets](822abff3-30b4-436f-bed9-145e4888a8cf.md) · *ft*
+- [Wizz Air issues second profit warning in six months as plane grounding costs soar](eac45b14-5a24-4e54-9d35-4acdfcadd3c7.md) · *ft*
+- [Thales Alenia Space wins €862mn deal for Europe’s first lunar cargo vehicle](3963920e-afd7-407b-93e7-7a682917a234.md) · *ft*
+- [Heathrow third runway flights will take off ‘within a decade’, says Rachel Reeves](32356295-7218-4f4c-b535-169e6f4785f2.md) · *ft*
+- [Rachel Reeves draws battle lines with her bets to fix low growth](dcf6c1ae-0033-47ea-bebf-ec11b291ca58.md) · *ft*
+- [Press platforms to promote trusted content or risk ‘American news swamp’, says Channel 4 boss](48f492df-428f-4501-a4db-04fec67cdb53.md) · *technology*
+- [Transcript: The Fed ignores Trump’s calls to cut rates](12063300-88d5-4638-b023-fc6d014dc406.md) · *ft*
+- [Shell boss vows to take Jackdaw gasfield battle to UK’s highest court](d0891b58-71d9-4d6d-8541-09d35b416e70.md) · *markets*
+- [Eurozone economy unexpectedly flatlines in fourth quarter](62394b5b-d5e7-46ff-a0d3-971ccb9b4620.md) · *ft*
+- [Stagnant Eurozone GDP adds to ECB pressure on rates](fe11bfa3-9b63-49ac-b318-c07e9564c76e.md) · *ft*
+- [Donald Trump’s foreign aid freeze sparks global funding crisis](59e008d2-ca81-4a31-9e4a-fa10f7497797.md) · *ft*
+- [The Meteorites by Helen Gordon — to catch a falling star](cfc0e3a6-bcea-4663-a377-39064730a96f.md) · *ft*
+- [Ambassadors Clubhouse, Mayfair: ‘A phenomenal evening’ — review](b11115d0-0528-432a-a92c-5c166ac95af6.md) · *ft*
+- [8 tinted balms for more kissable lips](53fb501d-023b-4cb3-8c0a-6db94a36b497.md) · *ft*
+- [The political cult of the entrepreneur](bcb6adce-ac7a-4494-a837-d367ea873ccc.md) · *ft*
+- [Donald Trump’s administrative self-coup](a221a10a-5ac2-47b6-ba8b-30e18553c181.md) · *ft*
+- [The threat to Aids sufferers shows how far the Republicans have fallen](88b3b032-26b2-40a2-b892-89ab7fadfc01.md) · *ft*
+- [Vibrant vintage bathrooms: the comeback](59678a19-afc6-4ef4-8945-41d0064c0652.md) · *ft*
+- [Blackstone defends $80bn data centre investment as DeepSeek shakes market](d35ef452-c09d-401c-83fe-63be7e1d4733.md) · *ft*
+- [Hard Truths film review — Marianne Jean-Baptiste excels in precise portrait of anguish](829f29da-3693-4f02-9098-06f723d61eae.md) · *ft*
+- [With DeepSeek, China innovates and the US imitates](d72e0750-6a8b-4ef4-b9e1-6d35fd2a69b8.md) · *technology*
 - [Deutsche Bank has published a bunch of memes about DeepSeek](4b39c2d8-56d0-439f-9eb5-0b16b31bd301.md) · *alphaville*
+- [The ‘conservative international’ battle with Britain](e58d02fe-31ed-4a82-b9e3-d2c631d6074f.md) · *ft*
+- [ECB warns of ‘headwinds’ to Eurozone economy as it cuts rate to 2.75%](f07bc0bb-e413-498d-a55a-b15ad6b5ec1b.md) · *ft*
+- [FT charity appeal with Magic Breakfast doubles money raised](16956c2b-c438-4478-90a5-f0eff6ef8499.md) · *ft*
+- [US economy grew at 2.3% rate in fourth quarter](77a8ec37-501f-4467-ae97-f0aa1e8492d1.md) · *ft*
+- [Norway’s government collapses over EU energy dispute](c03f53e4-c373-413f-8211-85f52f12468b.md) · *ft*
 - [Deutsche Bank needs more than one ‘year of reckoning’](eefc38e3-3dee-4617-b765-e94b34d732ee.md) · *lex*
 - [Tesla’s departure from reality, in one chart](86386740-6087-45d2-9a5a-7a65bb4b7a64.md) · *alphaville*
+- [US central bankers resist pressure from Donald Trump to cut interest rates](b5a32a95-d1c4-44d3-895a-ce9b4027c26c.md) · *ft*
+- [What will be named the world’s best new dance production?](3494739d-25a7-41fc-8561-8eee6d11ceae.md) · *ft*
+- [South Africa warns Rwanda of ‘declaration of war’ after assault in DRC](d415907d-a9ff-4fe5-9009-ea07204a12b0.md) · *ft*
+- [Strong consumption drives US GDP growth in fourth quarter](e9fc43f3-7969-47ac-9ec5-f3b80ca63c4d.md) · *ft*
+- [ECB delivers quarter-point cut and little change in tone](7244105e-dfd9-497b-a4c8-177f3c409f99.md) · *ft*
+- [McKinsey considers sale of in-house asset manager after years of controversy](8050dc39-8444-4811-be37-8750141b4d46.md) · *markets*
+- [Fearless and Free by Josephine Baker — dancer, actor, singer, spy](ebcc5f68-dbd5-40be-9ff4-e132db9117e3.md) · *ft*
 - [Old-style pensions ‘gold’ isn’t easily mined. Starmer is right to try](fcc3ba2e-7c5d-4c22-8d79-e601dd003e02.md) · *lex*
+- [Sweden probes ‘foreign power’ link in death of anti-Islam activist](f1a36c36-3d22-4208-bb34-3b141fa9ac9e.md) · *ft*
+- [FT quiz: the week in news](894c43cf-225b-4cfc-9acb-2396ab7325e5.md) · *ft*
+- [Companion film review — sex-bot turns on male owner in visceral comedy](e63cbed7-4110-43af-ad0f-17d54fee7d91.md) · *ft*
+- [The Dreamery, where grape meets gelato](8caf3cb4-9962-4d1f-bd40-b216ead59113.md) · *ft*
+- [You’re Cordially Invited film review — Will Ferrell and Reese Witherspoon spar in wedding disaster comedy](365d0b3d-180d-42e1-ba32-07fdf2788ae8.md) · *ft*
+- [The contradictions at the heart of Rachel Reeves’ growth plan](72c1cf51-3c27-4f00-840b-1734c00316ff.md) · *ft*
+- [Tiffany releases its ‘gravity defying’ diamond](bcb3ebf6-1051-4e25-88ee-7f95f2faf398.md) · *ft*
+- [Trump should call on Opec in his bid to negotiate with Putin](6f1d118e-4211-4be9-b295-13f88a8fbaaa.md) · *markets*
 - [Rwanda’s stealth occupation of eastern Congo](5374349d-3a33-4325-8d03-f4d3aefb1c29.md) · *ft-view*
+- [Hedge fund Elliott warns White House is inflating crypto bubble that ‘could wreak havoc’](5fe69580-7f01-4215-98bb-b6ec5f7cd833.md) · *markets*
+- [Ambanis triumph in bid battle for Oval Invincibles cricket team](8f942383-0c6b-48ec-ab00-10eaca956897.md) · *ft*
+- [Gold price hits record high on looming US tariff fears](0958e402-b4f4-4920-8108-bf24bc13e5b4.md) · *markets*
+- [Daily Mail owner to merge print and online teams to meet digital ‘challenges’](7aa5a52a-c45e-46a7-9aa5-043050e10841.md) · *technology*
+- [UK forecasts small role for green airline fuel by 2040 despite Reeves’ claims](78c3705d-d484-48ce-adfb-ffc827fc0646.md) · *ft*
+- [NHS mental health and dementia targets axed in planned overhaul](9642e988-686f-494d-8244-e6fb2cf0ae5d.md) · *ft*
+- [Donald Trump blames Democrats and DEI for fatal Washington mid-air collision](81aa4527-743f-4c1d-a207-624ef3a143a0.md) · *ft*
+- [Staley discussed Madoff with Epstein, FCA alleges](b6dd266b-4cf4-431e-8562-ff211096ff95.md) · *markets*
+- [Tulsi Gabbard grilled over Assad, Snowden and Russia at hearing for spy job](eb8e7078-9788-4f09-952d-fa9f4cf8872f.md) · *ft*
 - [Picking stocks for 2025](9df2ef57-9ed6-4f75-a5a1-b4735d5ac6e2.md) · *equities*
+- [OpenAI targets $300bn valuation in SoftBank-led funding round](2c697ff8-dfe9-4c42-a328-d21216293aa3.md) · *technology*
+- [China builds huge wartime military command centre in Beijing](f3763e51-8607-42b9-9ef9-5789d5bf353d.md) · *technology*
+- [Apple profits beat forecasts despite China competition denting iPhone sales](049330d3-e4ad-44e4-8079-2fe8b84852f9.md) · *technology*
+- [New UK asylum bill to criminalise those who seek to prevent small boat rescues](b6837899-dd2e-48f9-8173-6b907e42082c.md) · *ft*
+- [FirstFT: China’s military builds massive wartime command centre](710a86de-7b72-4afc-972c-eacdc6f25a97.md) · *ft*
+- [Transcript: Picking stocks for 2025](2de8e220-a5be-4e09-b382-2adb375f8b56.md) · *ft*
+- [Intel sales slide as chipmaker pursues turnaround strategy](4068080e-da88-4da3-af75-26174770a409.md) · *technology*
+- [Donald Trump says he might exclude oil from tariffs on Canada and Mexico](98fad080-9740-4e3a-b932-c6a6b78d8a30.md) · *markets*
 - [Apple and Meta battle for hearts, minds, thumbs and eyes](51e15c47-f72e-4b99-830d-bf20646adad2.md) · *lex*

@@ -1,17 +1,117 @@
 # 2025-02-24
 
-13 articles · [February 2025](../README.md)
+113 articles · [February 2025](../README.md)
 
+- [FT Crossword: Number 17,983](de2e8127-8bb7-4bc5-83b3-6e0b3f23d315.md) · *ft*
+- [Letter: EU rules for tech firms are like a suffocating pastry](47637241-2cf9-4695-95e7-8faa40ceb974.md) · *ft*
+- [Letter: Europe could be an innovation Petri dish](585f2403-6205-456e-b2ba-a02f170857ca.md) · *ft*
+- [Letter: Disappointing letter](d72011cb-001a-4163-9509-87b1388155a3.md) · *ft*
+- [Letter: Macron’s AI summit excelled in one respect](186c5d88-6729-450a-a225-03afcc52a058.md) · *ft*
+- [Letter: A true story that is better than the apocryphal one](aa9ab23d-d44a-4abc-93fa-80c8fca42d8d.md) · *ft*
+- [WiseTech shares plunge after majority of board quits](05b928f4-a076-41ff-86f9-fa671880e05c.md) · *technology*
 - [German voters shift to the right in Sunday’s elections](6601f91c-6858-44c0-a042-f4ea7ab35956.md) · *equities*
+- [Indian carmakers count on SUV sales to ride out slowdown](f02f7de2-7574-4c0f-870a-126c114d5500.md) · *ft*
+- [Irish citizenship applications from Britain hit post-Brexit peak](870c382c-00ed-4f7b-9b5f-3a2df60d4461.md) · *ft*
+- [Emirates boss warns against forcing airlines to finance Heathrow’s third runway](d1d27b31-76a9-43e5-826f-64b207e870f8.md) · *ft*
+- [Spain calls for EU to forge China policy without US](65abc8b2-d290-490c-b143-3f98e116124e.md) · *ft*
 - [Is China investable again?](e526fb77-6d94-4968-83fc-ba51d6dcbc3d.md) · *equities*
+- [The best of London’s Collect craft fair](7e7eec41-d4da-417c-9afc-1153c7c3cf61.md) · *ft*
+- [Apple’s diversity policies and OpenAI deal targeted by shareholders](7fa6081c-98da-4103-bc23-0597bea2acda.md) · *technology*
 - [FTAV’s further reading](039fab5f-d8c4-4f00-9de3-30dc961e80a0.md) · *alphaville*
+- [Amundi CIO says Donald Trump’s move to rein in regulators is a ‘big mistake’](31c91c97-fc6f-4007-b50e-929f222d6e2c.md) · *markets*
+- [I’m telling Trump on you, is now Big Tech’s euro strategy](88181f94-2ba3-4a3a-9516-a0d90e162f0c.md) · *technology*
+- [Commercial lawsuits launched in England’s High Court reach 6-year low](6807c50f-6bf6-4c64-80a9-4b3667e85449.md) · *ft*
+- [Now is the time for Europe really to step up on Ukraine](30d4f37c-fa79-4623-8670-ac8ef836e573.md) · *ft*
+- [Transcript: German voters shift to the right in Sunday’s elections](a9bad4ab-d81f-4ec5-b7f6-c502a11b87d3.md) · *ft*
+- [Dancing with Shadows podcast review — rare portrait of a closed world](aae8ad68-e0eb-416a-ad3d-3e549733c89e.md) · *ft*
+- [UBS vs the Swiss regulation drive](1c317c9e-3da8-4b63-8543-3db4b49425d2.md) · *markets*
+- [Banks downgrade top sustainability roles](f70876d6-b8f9-49b4-a6c3-206dfac9a210.md) · *ft*
+- [Can Syria’s new rulers sustain its fragile peace?](680a41d1-acdd-4d56-a79d-93ae65bfee8f.md) · *ft*
+- [Doge versus business](63a413b7-1d02-4865-917e-1a99bbb0e135.md) · *technology*
+- [Erdoğan crackdown spans Turkey’s mayors and an astrologer](e0540e34-cb9e-4eb9-8135-9b83632aa978.md) · *ft*
+- [The border where Starmer is targeting people-smuggling gangs](c3f99e58-12b2-476c-bf3e-24d4804fd456.md) · *ft*
+- [Transcript: Why are birth rates falling? With Alice Evans](cef1c8b4-b278-425a-88b4-99d37bd4439b.md) · *martin-wolf*
+- [London’s natural wine scene: expert Mark Gurney’s insider guide](84fb6c4e-38c0-4e02-8f60-a92a87db2704.md) · *ft*
+- [FTI Consulting reels from staff exodus after rainmaker launches rival](aff9b298-7c3e-43bc-a8d5-d84ed17e11c1.md) · *ft*
+- [Doge could make funds vulnerable to front-running, Democrats warn](fdba4e2a-cbdd-4fc8-804e-dba9b100f058.md) · *markets*
+- [What the German election result means for Europe](2e6783bc-aa49-406c-b609-00270c555db3.md) · *ft*
+- [The queen of Wall Street](85fabefc-5ff2-4968-8624-4654f573d607.md) · *markets*
+- [Prosus to acquire Just Eat Takeaway in €4bn deal](9b3af18a-e499-4baf-92d8-930ad39f26b9.md) · *technology*
 - [Sentiment and stagflation](5f2b98b9-dca9-4983-a1e6-f535db8bc223.md) · *unhedged*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](1f47fef3-db17-4d70-aa57-6f21b709c86e.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](2633c768-8291-4f43-880c-e19498866c4f.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](293b583b-6c74-490d-8470-f511aac5cd66.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](3867e38b-7c6a-4bcf-ab47-8cd62b3fe896.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](48498301-839a-4d46-9d97-ecfed65503e6.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](4babb430-8433-40e0-886d-f084008a3b25.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](4ce57240-5ae3-402f-9e84-7094c5732a21.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](517418d8-4aab-446c-ac5c-4cbfefafc344.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](5183a2fc-1e07-45ef-aad2-7eb91a35e69d.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](5eeb6033-6465-4fa5-8fe4-e1c521f337d3.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](94a5426e-f486-45b0-b9f9-bccf17dc0f51.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](c4f66a3b-902b-420e-ae78-2f33700cc1c6.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](caef8a5f-5ba3-452a-acd8-548a5491b865.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](d6f06f37-9b70-4872-93e5-2551069091ce.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](d9414fe9-a3c2-4a72-a76e-6ce4bbe2585d.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](de25a050-5e69-4ffc-b811-5b2a9cde6430.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](dfb610df-e903-43ff-b1d8-ab295378ea89.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](e2349a5b-082e-492e-a16a-067341f73b1e.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](e5153784-48a0-40a3-9c4b-1962b8f91df7.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](ed404461-38b2-4a2c-a5a2-40b872db0a37.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](f07a6747-296f-4008-b333-fed8ba424de8.md) · *ft*
 - [Someone forgot to search-replace an M&A announcement again](0f62a366-7943-47d7-ab20-cc7030a96b00.md) · *alphaville*
+- [Brookfield buys National Grid’s renewables business in US for $1.7bn](d317c34f-bcf5-4e54-a056-be785fde7363.md) · *ft*
+- [Qatar uses sovereign wealth to entice venture capital to Doha](78956360-bd22-499c-a6e5-b21066a2db54.md) · *ft*
 - [Pre-product AI ‘company’ now valued at $30bn](70310b03-6bd6-46e2-b842-8db474ff02a5.md) · *alphaville*
+- [Democrats demand Donald Trump nominee commit to Fed’s independence](e03709dd-7d8b-4340-b9b1-a5bc3b975d0e.md) · *ft*
+- [Donald Trump picks rightwing podcaster as FBI’s second-in-command](510e512b-6798-4bbc-a6e1-166c94192587.md) · *ft*
+- [Wes Streeting to ask employers to pay for more staff medical checks](8acda424-8124-4ce4-ae66-484cb0695050.md) · *ft*
+- [Apple announces plans to create 20,000 US jobs in pitch to Donald Trump](833efdde-a4da-4349-92f8-b09a1d0f69ae.md) · *technology*
+- [Trump wants a world safe for autocracy](452d7f83-fcce-424a-9d6d-4493b0112ec8.md) · *ft*
+- [Can UK banks stay the course on their climate pledges?](513489c2-61d5-4857-bbd5-9228da6619db.md) · *ft*
+- [Europe and US clash over Ukraine in G7 and UN](6d78e821-1e53-492e-9018-b4e85410ccd1.md) · *ft*
+- [MP Mike Amesbury jailed for 10 weeks after assault](c220d52e-6515-4b9b-931f-17aae0087879.md) · *ft*
+- [Chess: England’s Matthew Wadsworth edges closer to grandmaster title](c70a572a-a704-4b85-8586-263cdc4f070c.md) · *ft*
+- [Embattled Wood Group enters takeover talks with UAE’s Sidara](e95b2a80-dd85-4163-bd76-3b316670d981.md) · *markets*
 - [And the FTAV charts quiz winner is…](1e022eb1-c18e-40f4-ac1f-2399b89b514b.md) · *alphaville*
+- [Starbucks asks office workers to stay at home as it announces 1,100 job cuts](6203d69f-65e1-48ca-bc72-e39c60b4584d.md) · *ft*
+- [Apollo to buy Bridge Investment as it accelerates drive into real estate](456d0451-d6a8-40de-b742-540901b357ab.md) · *markets*
+- [Reject the quiet life — there is no growth without competition](037a0d89-c473-4357-93e0-f227fbcb45a7.md) · *ft*
+- [EY finds accounting weaknesses at body overseeing UK regeneration project](f98f0206-4e62-4a41-a504-0925125dcc33.md) · *ft*
 - [Germany’s election leaves its industrial champions dangling](813ff613-51a3-466c-be36-2ae84d3b3274.md) · *equities*
+- [Lady Macbeth von Mzensk review — orchestra and singers bring out the opera’s strengths](08dbe3e9-4631-4b2f-a0fd-ab6446092fef.md) · *ft*
+- [German election winner to welcome Benjamin Netanyahu despite ICC arrest warrant](99ab4637-4b7d-4945-b2a0-985fc60dbd5e.md) · *ft*
 - [Trump trade overhaul clouds China’s shipping forecast](ce9e7e59-015e-4d29-9402-fa15930460a9.md) · *lex*
+- [Ex-leader of Reform in Wales accused of taking bribes for pro-Russia messages](1ad56993-6b33-4355-8c9a-3a92b783985b.md) · *ft*
+- [At TEDxTehran, young Iranians reimagine their future](0c47d6f1-a319-4005-85ce-1b4c1a06c28a.md) · *ft*
+- [Friedrich Merz examines using outgoing parliament to loosen debt brake](33b4fcfd-803f-4b39-9778-6126196736c8.md) · *ft*
 - [RIP American shareholder capitalism](85eccee4-3890-4c25-bd89-eb522b95efb9.md) · *alphaville*
+- [US hedge fund takes on Indian billionaires in Austrian debt battle](e18aa9fe-c5a6-4160-bdce-9ff6bb14c3fb.md) · *ft*
 - [Martin Wolf talks to Richard Baldwin: What’s the future of global trade?](07acaf4b-19e5-4d96-8ea7-2d7acc7940ce.md) · *martin-wolf*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](032359c6-df5b-40bd-8611-07a5db2513b2.md) · *ft*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](0bbd37b1-9253-4bf3-842c-794a00c99126.md) · *ft*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](0d51cb27-c699-47ee-862c-681dc6b27d9a.md) · *ft*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](48aa29e2-0088-465b-9dea-684f9c4061a9.md) · *ft*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](49db0252-978c-441e-970d-5d177f6722f1.md) · *ft*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](5ce4b0bc-8ad6-4ba7-9538-f2a1914f0be9.md) · *ft*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](67ad2603-9328-4f03-b275-3f766e05f76f.md) · *ft*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](6e7a2df8-94eb-4fe6-8204-110fcd65fba0.md) · *ft*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](8fba86df-c872-4ba3-ae49-681baec449a3.md) · *ft*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](9028aa66-f6e1-46ec-bfcf-7be004c5a6be.md) · *ft*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](a10f6c45-4d28-4e9d-8bae-686c21e53b08.md) · *ft*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](a45f8310-77c9-4406-b802-bf7893101345.md) · *ft*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](c10a3643-1f88-41e8-80ca-f401888dc858.md) · *ft*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](d1ae03c4-a0b4-4564-9a39-166f0e99f467.md) · *ft*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](dd935227-8a44-40e9-8bf9-f4e0de96b25f.md) · *ft*
+- [JPMorgan Chase sets aside $50bn for direct lending in private credit push](4b8b1863-9def-4673-a3c5-9b41fe885ef2.md) · *markets*
+- [Backstroke review — Celia Imrie and Tamsin Greig shine in mother-daughter drama](e28bbb3c-2f62-475f-9269-4f93f61dd7ed.md) · *ft*
+- [Birmingham Royal Ballet’s Cinderella is sumptuous and warm — review](09d3f414-31a2-4bfe-9244-ceefd0982555.md) · *ft*
+- [No free lunch at Manchester United as Jim Ratcliffe puts squeeze on spending](2f998a36-f570-400b-b93c-17f7fbe835fe.md) · *ft*
 - [Europe needs Friedrich Merz to succeed](61eef114-b42d-4532-ac74-d13eeaa01ea8.md) · *ft-view*
 - [Just Eat deal delivers a fresh playbook for Prosus](88a0f40c-6656-4298-841e-ee8b957a6769.md) · *lex*
+- [Trump changed conversation on Ukraine ‘for the better’, says UK](a923c9f9-51a0-4fab-88fd-97b66e1c16d1.md) · *ft*
+- [DR Congo stops cobalt exports in attempt to halt sliding prices](1d4f5517-545c-47cb-b9f4-f7c48607919a.md) · *markets*
+- [EU and UK in talks about Europe-wide defence funding amid fear of US pullback](1a828a79-2bf1-4e3d-9136-83f110315645.md) · *ft*
+- [Judiciary in England and Wales facing ‘recruitment crisis’, study finds](aa6df719-7d4b-47ca-a530-e9d64a7dea64.md) · *ft*
+- [Milei pledges antitrust probe after Telefónica sells Argentina unit](eb0cd3a8-c09b-4cd0-89f4-633e73c728e1.md) · *ft*
+- [FirstFT: US drives UN resolution on Ukraine war with Russian backing](fceee741-c3f1-46c9-8797-211dfa4ab073.md) · *martin-wolf*

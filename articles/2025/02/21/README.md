@@ -1,16 +1,82 @@
 # 2025-02-21
 
-12 articles · [February 2025](../README.md)
+78 articles · [February 2025](../README.md)
 
+- [Letter: The relative contentedness of mid-table Europeans](4a245a5c-9e73-4e66-8736-464a6917b86f.md) · *ft*
+- [Letter: Couching maths education in financial terms may help](2a53be22-180e-44b5-a5b5-9e2c29497b97.md) · *ft*
+- [FT Crossword: Number 17,981](4ee93f04-c8b3-4cb9-8bb4-c5541a62837c.md) · *ft*
+- [Letter: Succinct summation of current US foreign policy](3e50de07-a228-48a9-9851-1f920f2ec19c.md) · *ft*
+- [Letter: Economists fail to see cause of disaster insurance costs](610ecc70-1b20-469c-b198-7352035772ca.md) · *ft*
+- [Letter: Chester Crocker and Namibia’s first president](73fff404-fbb8-49cc-87ab-529b635088e2.md) · *ft*
+- [Regulation risks stifling UK push for clean energy, warns infrastructure adviser](933c2696-17ff-4cd4-8abc-0e2f4ad15982.md) · *ft*
+- [Letter: English councils — where community matters more than party](dbc126c2-968c-4b3b-afc7-0e666feee8b4.md) · *martin-wolf*
+- [Elon Musk sets up clash with Republican deficit hawks over ‘Doge dividend cheques’](2a1b5dce-c35d-4006-8ce0-530052abb787.md) · *ft*
+- [China’s record-breaking blockbuster buoyed by patriotic viewers](50c253f1-094e-4a77-af82-a11e888c81a9.md) · *ft*
+- [Statement nails aren’t just for the red carpet](73493797-4115-4ed0-a4cf-ddd5072cd7ca.md) · *ft*
+- [Europe seeks to replace imported Russian fertilisers with local manure](691a94be-ab82-43e6-b14c-9e96913db8ec.md) · *markets*
+- [Precarious Lease — an experiment in utopian living](4c27ebd2-3efd-4b17-9328-a108863d83d3.md) · *ft*
+- [VistaJet cash reserves drop as super-rich cut travel plans](ac35b360-1770-4bd4-a57e-e0f76ddf7a57.md) · *ft*
+- [Investors call for shake-up of Europe’s ‘failed’ securitisation market](1cae9905-cd47-4b5e-b655-fb31aa603619.md) · *markets*
+- [Dope Girls TV review — a heady descent into Soho’s murky underworld](02a46e39-fcd3-41f4-bbef-98f3f6944170.md) · *ft*
 - [The UK is snipping — rather than shredding — red tape](926eb25a-4aef-446b-80d4-c1104c799984.md) · *lex*
+- [Leigh Bowery defied the art world — now he’s its darling](bed4e934-af0a-4459-8e07-753c5f1d8b32.md) · *ft*
 - [Hargreaves Lansdown chief warns against scrapping UK cash Isa](c6ab1477-c6ae-4b37-9ddd-9f084751f58b.md) · *equities*
+- [Time for the SEC to get serious on crypto](96c3a8da-e3c5-4b19-a848-08995cda91a4.md) · *markets*
+- [Europe’s Moon plans at risk as Trump team reviews Nasa’s Artemis project](e14e3a07-3b5f-447e-a190-04955bb71dae.md) · *ft*
+- [Eight investment rules to live and die by](a5207c66-1cf6-40e5-b3bc-8ab25a0ec998.md) · *ft*
+- [How high-end City offices smashed through the £100 sq ft ceiling](7707ca2a-11a0-4a4a-ab82-b331f7004fa0.md) · *ft*
+- [Meta’s ‘free speech’ revamp divides oversight board](64f7a0d8-1b9c-456d-890e-f39a2278a95a.md) · *technology*
+- [Ministers ignored evidence of farm animals poisoned by lead, experts say](4c455dc9-238d-49d2-a5e6-d638c0a611b1.md) · *ft*
+- [Top London restaurants adopt minimum spend to deter bots and influencers](2d396c1a-1c6a-43bb-bec3-3f034cead2ad.md) · *ft*
+- [Samba queen Sabrina Sato: ‘Heaven must be similar to Carnival’](7d03b9be-2306-41bf-8010-6b6155797bf3.md) · *ft*
+- [Transcript: Defending Europe without the US](dd649bd7-14a8-4fe0-abd9-4d139a1d1bbb.md) · *ft*
+- [The German billionaire who wants the Wall Street Journal](28cc90c0-f4e6-4a18-aba9-ba07c83b5440.md) · *ft*
+- [What an idle copper mine in Panama says about the green transition](19346af7-f272-41c9-9e3a-2ebd9fad6209.md) · *ft*
+- [Can Europe afford to defend itself without the US?](f810f585-b4ef-409e-a30a-f206909689a1.md) · *ft*
 - [The small caps disappoint](0256197f-b15e-4b33-8758-5c3880453304.md) · *unhedged*
+- [Australia warns airlines over Chinese live-fire exercises](07b8f79a-6b93-4f3f-a528-59e9d45b91ff.md) · *ft*
+- [Amundi lists 11 ETFs in London](5a54fe52-ac56-4c31-88af-d5c17c327931.md) · *markets*
+- [UK budget surplus for January falls short of expectations](e75c640f-4c69-41b3-9853-167266b40e16.md) · *ft*
 - [FTAV’s further reading](49efdae1-03ee-471a-ae95-2bc43df261aa.md) · *alphaville*
+- [Why are birth rates falling? With Alice Evans](5b2c0df4-6515-4678-a650-74f2f3f77d60.md) · *ft*
+- [Reform reformed](f5518a26-b67d-446c-aa4d-331b3f28417f.md) · *ft*
+- [Why do artists wear masks?](ab48a4be-92bf-49e0-986f-b2f44eff4046.md) · *ft*
+- [What happens at Chateau Marmont…](442d3108-e7bb-4c76-8388-cdd6433d0227.md) · *ft*
 - [Hedge funds are feeling their oats](19bcdd11-9f2e-48fc-b469-0182edb0be54.md) · *alphaville*
+- [Can Cherry World become the next cult streetwear label?](8668232d-a96c-4598-bfb3-08b9043d35b6.md) · *ft*
+- [Ask Shrimsley: do I have to ditch my Tesla now?](5461a1d2-6841-4a93-9ddf-8927c5b2dbfc.md) · *ft*
+- [The Big Question: What is behind the UK productivity gap?](19ba3947-3f50-405a-8dc1-137e6a9d843a.md) · *ft*
+- [Investor Tom Steyer extols ‘great opportunity’ in climate tech amid market upheaval](868c9eb5-bcd2-4949-b028-d3145e4fc73d.md) · *markets*
+- [Why would anyone want a humanoid robot?](0c57e8b7-68d5-44ec-91ee-142c7b8fdcd5.md) · *technology*
+- [Word Circle Number 46](01e05ad9-5213-4c4b-8094-0f26a14c05af.md) · *ft*
+- [Cairo cool: the renaissance of Downtown](f5b6c9fd-64bc-44cc-8c08-2dfb190359df.md) · *ft*
+- [Is it any wonder more Europeans don't buy American cars?](cd49e95f-0b95-47cd-acab-a32269b61b5f.md) · *ft*
 - [Singapore regulator to inject $4bn into stock market to boost listings](b39961a2-b6ac-4a96-96b6-90b3855ce002.md) · *equities*
+- [Belgium’s ex-PM Alexander De Croo: ‘There’s a risk that Europe is being redrawn’](ade67dda-0d23-4475-9321-e559e9ca2943.md) · *ft*
 - [FTAV’s Friday charts quiz](99d40b39-769a-4ed6-b96c-9f65088135c9.md) · *alphaville*
+- [Starmer warns cabinet about Blairism — while bringing in New Labour era staff](15f7ee33-0540-414c-99dc-6e5467608833.md) · *ft*
+- [The name’s Bezos, Jeff Bezos: what will Amazon do to James Bond?](abfb808b-1e9e-4b0c-80d4-38fba216b23f.md) · *ft*
+- [Italy’s Giorgia Meloni torn between supporting Ukraine and pleasing Donald Trump](8f0cc1ab-861f-4124-a9d3-af64c5b176d6.md) · *ft*
+- [‘America is now an adversary’](d0eaeca9-d4c1-44a8-a5f5-2492360ff596.md) · *ft*
+- [Downing Street rejects plan for legal migration cap](6a6bbb0b-5c7f-4974-807d-7875ba235cb3.md) · *ft*
+- [Germany’s Friedrich Merz says Europe can no longer rely on US protection](8be43051-bfcf-4664-9143-f9fe582c2f3a.md) · *ft*
+- [Hawk talk](07cbd7a9-0633-40c9-8b14-57e81d611afd.md) · *ft*
+- [William Morris, Islamic art and a reason to fall in love with the ‘enamelled lawn’ again](56b5d226-2f79-408d-bcab-9c1dcbedbb1e.md) · *ft*
+- [Vatican ‘let down’ by financier in London property deal, High Court says](3ef3f3fc-cd0b-4e09-be5f-2b9939a7b8ba.md) · *ft*
 - [About all this ‘Mar-a-Lago Accord’ chatter](1e19165e-1096-4aad-bf08-42132f7a3239.md) · *alphaville*
 - [America has turned on its friends](1511aa42-a9ad-4952-99c8-98bea07d0414.md) · *ft-view*
 - [Europe’s tricky double transition should pay dividends](663d9973-6e3b-4658-8261-434e6fcb5ad9.md) · *lex*
+- [Denise Cheung, the US prosecutor resisting Trump](356d4ebe-ad37-42ed-849c-b91fdfb156ae.md) · *ft*
 - [Geopolitical rupture sparks quiet market rebellion](1cce829b-bc56-4609-8fc6-82ebece8b8d5.md) · *equities*
+- [Directors’ Deals: Jadestone shareholder increases stake as production jumps](ed39a107-3b4e-48db-88ef-d904e4eec76d.md) · *markets*
+- [Stockpickers: Copper demand soars but volatility is never far away](b836f0e1-f031-4321-8cb6-5d7b9cf746ef.md) · *ft*
+- [Global Counsel cleared of failing to disclose Qatari work](9f67bbba-e935-4a76-9c4c-96e8d3d96c45.md) · *ft*
+- [Companies fail to stop furlough funds being deducted from pandemic payouts](19985ecb-09d1-4762-a8ca-78481cd870c7.md) · *ft*
+- [Transcript: ‘America is now an adversary’](077ec72b-e992-4efa-ad2d-299150d9a067.md) · *ft*
+- [Letter: Oh for a return of the entertainment budget](4abf15d7-a6a9-4fda-b47f-f180c60fe9f7.md) · *ft*
+- [Letter: Michelin stars and Gallico’s midnight visitor](d2a4a828-8e2f-444e-afe6-2cd58d5c4392.md) · *ft*
+- [Letter: Interpreter or translator? They’re not the same](d56b3fc9-b2ff-47e9-a272-728e49042a80.md) · *ft*
+- [Best of Letters 2025: Nothing like a cabriole leg to lift the Polly Peck mood](50adb34d-c6da-4390-8f08-8a2bc745b032.md) · *ft*
+- [Letter: UK must avoid tampering with its tax-free investment wrapper](a78c8cb6-c973-4ed0-b555-3ac9344f0b88.md) · *ft*
 - [US stocks post worst slide in two months on gloomy economic data](2dfe3eb9-4805-454a-90db-be01c3c23672.md) · *equities*
+- [Correction: Paul Facey-Hunter](d2b03c33-b0ab-49be-8fea-226974ce7a54.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-11-12
 
-150 articles · [November 2024](../README.md)
+151 articles · [November 2024](../README.md)
 
 - [FT Crossword: Number 17,892](c30a8de6-0e5a-480e-a5c9-68a1a9b70769.md) · *ft*
 - [Letter: Young Palestinians burnish their problem-solving skills](fc149b61-05fc-4daf-8481-4ec6f8bc16f9.md) · *ft*
@@ -23,6 +23,7 @@
 - [LNG exports could prove crucial bargaining chip in US-EU trade talks](e84b242a-6d60-4c3b-aa19-e7246fb48792.md) · *markets*
 - [I’m living out Hollywood fantasy lives via TikTok estate sales](19db74ce-fa2b-45f9-b7ee-aa7519acde1e.md) · *ft*
 - [Germany’s Olaf Scholz defies odds as party swings behind re-election bid](04170a5c-30eb-4373-bc03-55b452c7abb7.md) · *ft*
+- [Ukraine seeks to win over Trump with natural resources and troop proposals](623c197f-6952-4229-bfbc-0a96e43d6f2d.md) · *ft*
 - [Citadel poaches Elliott’s golden boy](53025234-e0a7-4bae-b6de-72497ae2fa99.md) · *ft*
 - [ETF flows smash full year record](46528a78-fe59-4f14-9909-59001cf45fb2.md) · *equities*
 - [My top 10: Ariella Budick’s guide to New York’s Frick Collection](cc5f960c-ecd7-4d5d-91c1-8e674b09a798.md) · *ft*

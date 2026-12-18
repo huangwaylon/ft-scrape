@@ -1,9 +1,47 @@
 # 2025-02-02
 
-5 articles · [February 2025](../README.md)
+43 articles · [February 2025](../README.md)
 
+- [Trump tariffs spark panic and anger in Canada and Mexico](4a09c580-055b-4252-9994-8961bcba53e9.md) · *ft*
+- [‘This Town Ain’t Big Enough for Both of Us’ — the 1974 track that turned Sparks into a sensation](f9b91d01-3740-4209-ac9c-b8c86806dc97.md) · *ft*
 - [Sonos sounds warning note over software-isation of everything](18359d8d-654a-453c-b8c7-60323dc85226.md) · *lex*
+- [DeepSeek’s success will undermine the US-China tech war](3549cc33-e04d-41da-8c58-525d5bb2ba4c.md) · *technology*
+- [Sanctioned Russian billionaire files London bankruptcy petition against former associate](206b8fd5-6613-4180-b050-27b0784020ab.md) · *ft*
+- [China’s migrant dorm entrepreneur bets on demand for cheaper housing](47b4e2af-e1f9-442c-b811-937446231602.md) · *ft*
+- [Mining CEO Jonathan Price: ‘It takes a lot to knock me off course’](e5276cc0-110c-4a9a-add9-bbd4a2d3f9d0.md) · *markets*
+- [HSBC app was missing targets before bank ditched it](d89030ac-4006-4f98-9b37-8ca976ea82cf.md) · *markets* (technology)
+- [The ‘Bibi sandwich’: Will Benjamin Netanyahu really end the war in Gaza?](fbea8f70-0ed9-4aa7-8116-28fa1d4caca3.md) · *ft*
+- [Sotheby’s axes mainland China ecommerce business over weak demand](fc1c08ff-5a03-4fac-9688-35176ec3b132.md) · *ft*
+- [Ammunition for Ukraine at risk as former Czech PM Babiš eyes comeback](9431c30e-6d34-44a7-801c-70c662acbefb.md) · *ft*
+- [The ‘David and Goliath’ fight over China’s London mega-embassy](5445c6b2-39e7-4668-ba42-58d1923ba869.md) · *ft*
+- [The modern tapestries weaving new worlds](b8b05174-f5b3-4dcf-8401-69f551d53f49.md) · *ft*
+- [Latin America’s biggest airline targets lift from region’s growth](1f7697f4-8b77-493c-a6a4-64c797977b39.md) · *ft*
 - [India set for blockbuster IPO year despite slowing economic growth](a5ee412f-34ca-430b-b294-39afb8ffba12.md) · *equities*
+- [The Baby Gap](a74d6ad0-a78b-4e2d-aeae-d1f4454a7392.md) · *ft*
+- [Welcome to the ‘mask-off’ era](7c825624-8afc-4581-85d9-4f524fcb047a.md) · *ft*
+- [Kenya — a window into Africa’s demographic future](2aa180b1-3bcc-4ba1-91b6-0de9db269028.md) · *ft*
+- [EU fertiliser companies push for steeper tariffs on Russian imports](4506b379-4590-44a0-b27b-82eccf72cae7.md) · *ft*
+- [Diageo sales hangover leaves investors with a headache](b301db78-8710-4ef8-9f5f-f2484b5ebc42.md) · *ft*
+- [The office sycophant will always be with us](3539ddb8-1e1c-4519-bb20-438153ca940e.md) · *ft*
+- [China threatens countermeasures to combat Trump tariffs](eb169eab-dde1-4f1b-a6dd-76d83c31b0c1.md) · *ft*
+- [Bankruptcy adviser Jay Alix ends long lobbying crusade against McKinsey](9912d235-68b6-4c30-aed3-91a15de77df6.md) · *ft*
 - [What does Taiwan have to do with US mortgage rates?](df22b05f-2139-44ce-8077-68097df896f3.md) · *alphaville*
+- [Four design-forward hotels to book now, from sunny Brera to gothic Savannah](9e7ada36-f9da-4ad2-a18c-dd1c3c960f5d.md) · *ft*
+- [Is the US jobs market still looking solid?](c7d6901f-bff3-4ba1-9183-d63d31afbff8.md) · *ft*
+- [The source of middle class anxiety](44736470-62b7-46ad-9d02-76614549b6a4.md) · *ft*
+- [Europe’s perfect storm](7e37b937-9ccd-44fd-bcbf-156b27fa90ec.md) · *ft*
+- [Syria’s new leader visits Saudi Arabia in sign of regional power shift](1b83ed26-0a85-4c87-a5c8-b834b22c3c2d.md) · *ft*
+- [EU to ‘respond firmly’ if Trump imposes tariffs](71f21eec-1687-4336-91c7-10ad7056b0da.md) · *ft*
+- [Oil demand to remain at current levels until at least 2040, Vitol says](17a0149a-542a-4e6d-8e40-e1b2b798e301.md) · *markets*
 - [The absurdity of Donald Trump’s trade war](069a3af8-261b-4848-b19b-4fe82d324c64.md) · *ft-view*
+- [Elon Musk vows to cancel grants after gaining access to US Treasury payment system](27ba0a6a-0d9b-4e08-8329-730b581c0481.md) · *ft*
+- [White House and EU talk peace and defence](0e815005-271a-48d2-8b90-2b60aa14d54c.md) · *ft*
+- [Secretary of state Marco Rubio becomes acting director of US aid agency](e95a1a1b-32f1-430c-89eb-799f9fd05af0.md) · *ft*
+- [‘Enough is enough’: Trump tariff threat inspires economic patriotism in Canada](3f8985c4-fbad-42f4-b91b-2ddb12c6c54d.md) · *ft*
+- [EU opens door to UK and Norway for defence ‘coalition of the willing’](303ad7b1-ec66-44f7-9fa5-897641c7ec51.md) · *ft*
+- [School geography class: Net migration to the UK hit record 900,000 in 2023](582d233e-4548-41b5-b423-20bc39ca0b54.md) · *ft*
+- [US demands Panama reduce Chinese influence over canal or face action](b34809e3-3f59-4b05-9caf-27e2f781e7b8.md) · *ft*
+- [School economics class: Heathrow expansion can support growth — with a long runway](52a4ac90-5a97-4efb-8822-294516b78088.md) · *ft*
+- [FirstFT: Trump’s trade war rocks global markets](cd22119b-39be-4c5e-a8d0-1884818d6b9f.md) · *ft*
 - [Stocks recoup heavy losses after delay to US tariffs on Mexico and Canada](33ffe193-df55-4fc9-849b-96ccb0d50aaf.md) · *equities*
+- [Business school professors’ picks](c56e7677-5576-4110-a016-b78088e71e11.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-11-14
 
-165 articles · [November 2024](../README.md)
+168 articles · [November 2024](../README.md)
 
 - [FT Crossword: Number 17,894](0674a0dc-0897-409e-9989-81147e0b8470.md) · *ft*
 - [Letter: Recalling an earlier bid to farm Canada’s Clay Belt](5441422e-392b-4989-9783-111744c89809.md) · *ft*
@@ -59,6 +59,7 @@
 - [France shuns COP29 but oil and gas industry shows up as climate summit divisions deepen](b06ee7d7-bfd2-4fbf-8867-922d87ca49a0.md) · *markets*
 - [Endgame for Endgame?](899f499e-2249-40f8-9d0c-fa72ffb98869.md) · *alphaville*
 - [Moody’s downgrade pushes Southern Water closer to default](8b56376d-7c1b-4aa9-bf9e-63e6a45c3ede.md) · *ft*
+- [TSMC clamps down and CATL goes for distance](fa08537b-5c5a-4f94-b06a-a50d611663dd.md) · *technology*
 - [Burberry jumps after chief vows to ‘act with urgency’ following loss](d2c5d710-bc89-405b-8ec6-4d48c5277eda.md) · *ft*
 - [Italy sells almost all its stake in world’s oldest bank](65fe3cc4-c8e7-4337-aae8-11ee602e5a60.md) · *ft*
 - [GSK hails progress for withdrawn blood cancer drug](dfce8d97-6fac-47e2-b265-a1be2a79a823.md) · *ft*
@@ -120,6 +121,7 @@
 - [Live from Kilkenomics: anger and economics](fb917303-5681-4206-9935-6b98d8a75571.md) · *ft*
 - [Donald Trump picks Robert Kennedy Jr to run US health department](04465c09-8100-4cb9-a604-172cf65edf5f.md) · *ft*
 - [FirstFT: US companies rush to cash in on Trump market rally](4af3a215-33cf-40eb-8b41-a5a8864a7303.md) · *ft*
+- [Liberty’s John Malone calls for media merger wave under Donald Trump](a442e07d-1fd0-4ce4-b918-7bc0803c1b91.md) · *ft*
 - [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](00331996-f064-4792-8e4e-6181369c1d9f.md) · *ft*
 - [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](07dc2264-fbb8-42eb-829c-8184efc98e72.md) · *ft*
 - [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](09179c10-4fe6-46a7-b075-2bb217d738d4.md) · *ft*
@@ -134,6 +136,7 @@
 - [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](232a274f-b559-44fc-b015-3d7ec8a8c17e.md) · *ft*
 - [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](28ddd480-6b8c-4f7f-ad13-ecff1c2e1c84.md) · *ft*
 - [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](29c663ac-5dce-4302-a8c0-499d903b3c69.md) · *ft*
+- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](2a13dbe8-fb0a-471e-a6ed-2623dfded182.md) · *ft*
 - [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](2e1417fe-8582-4869-993a-b39e9228a5d0.md) · *ft*
 - [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](34ff2746-1c10-4e24-a906-6e119366079d.md) · *ft*
 - [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](40bf9dec-80e6-4838-ba7d-5492868deb78.md) · *ft*

@@ -1,9 +1,10 @@
 # 2024-11-07
 
-169 articles · [November 2024](../README.md)
+179 articles · [November 2024](../README.md)
 
 - [Letter: Here are the questions we should ask about pensions](1b0637de-25e8-4544-8dec-921ae3fe04c5.md) · *ft*
 - [FT Crossword: Number 17,888](0aa1b5e5-5e72-44a1-aefa-ebcf0ac335a6.md) · *ft*
+- [Letter: A simple-to-implement plan to cut the trade deficit](2d31cff7-c6ac-43a1-b542-1f6da706196a.md) · *ft*
 - [Letter: Let’s admit it, Gen Z is facing unique challenges](47b65543-6dab-4b43-8ed4-a5fc5b3d44f9.md) · *ft*
 - [Letter: Farmers’ tax break merely pushed up UK land prices](ab358521-8d7e-424a-92c7-349155b08e79.md) · *ft*
 - [UK Christmas advertising attracts record spending but brands shun television](27862c0b-c1a6-4bb0-8c6f-f59a67f6c49f.md) · *ft*
@@ -26,12 +27,14 @@
 - [Split-screen America: disbelief and delight after Donald Trump’s triumph](aee58000-26b1-4ae7-a3f3-4dfee6cd09b3.md) · *ft*
 - [The best medicine: could a shift to prevention help save the NHS?](099ee1e9-c09c-4d5a-84a3-7eec34ef65f6.md) · *ft*
 - [Why it is too soon to call the hype on AI’s productivity promise](04260e91-37e6-4e7b-95ec-2ddfe48f24d7.md) · *technology*
+- [Donald Trump is back: how a written-off felon returned to rule America](25ace354-197e-4e6a-990c-6348ddeccb0b.md) · *ft*
 - [Invesco launches ETFs focusing on AI, cyber security and defence](476d3e81-cbd2-4484-8fb5-4a074dcaa97c.md) · *markets* (technology)
 - [Trump’s tariff obsession is worse than before](af788efd-93de-4446-bc8b-abe5a8055136.md) · *ft*
 - [Trump 2.0: winners, losers and Elon](0751fc05-7214-4a61-9200-eaddee86e9b3.md) · *markets*
 - [‘The best travel guide in the world’ celebrates its 100th year](5f97a737-5613-4071-b370-78066595076e.md) · *ft*
 - [Trump redraws the political map of America](42cd0c17-c7a0-4ff5-af8e-0f1e29829544.md) · *ft*
 - [The doctors pioneering the use of AI to improve outcomes for patients](2fd63023-ec0a-421c-9abb-b6c8000b3b51.md) · *technology*
+- [Chrome Hearts bets on life-long collaborations](67340966-520c-4b9f-bf74-b876f2398034.md) · *ft*
 - [Europe’s winter gas supplies at risk from market disruptions](1bf29f6e-fcdf-462a-b257-d1690ff53825.md) · *markets*
 - [Employers look to AI tools to plug skills gap and retain staff](9cf58a76-5245-4cdf-9449-239e90077eb5.md) · *technology*
 - [Democrats join 2024’s graveyard of incumbents](e8ac09ea-c300-4249-af7d-109003afb893.md) · *ft*
@@ -51,6 +54,7 @@
 - [What are Europe’s biggest weak spots for a Trump presidency?](f7ac6374-58b4-4e5a-9a93-4cee1c79a027.md) · *ft*
 - [Trump’s fat tails](eb39a2f6-d258-49ef-afb8-e0210f02158c.md) · *unhedged*
 - [Apple’s AI server hopes and TSMC’s extreme machines](054657ee-f156-45b5-9f46-a3d1f4116774.md) · *technology*
+- [Japanese official warns on ‘excess moves’ in yen after Trump win boosts dollar](8aecd4a8-5f24-4899-999b-8e93ac2f67b6.md) · *markets*
 - [Transcript: What will Donald Trump’s second term in office look like?](3686960c-8704-457c-a1cf-695e5e2665d8.md) · *ft*
 - [German opposition leader Friedrich Merz calls for snap elections](c04f5dc1-e971-4421-9993-ac11c6231dd5.md) · *ft*
 - [Nissan cuts 9,000 jobs and halves CEO’s pay as it sinks to a loss](dad04e10-c634-4d1e-9d4d-fb44ce7cf46b.md) · *ft*
@@ -69,6 +73,7 @@
 - [Asia will get rough end of the Trump trade](2ab20010-ded0-403a-9982-8ec20e1fc881.md) · *lex*
 - [Anger is the defining energy of western politics](3ec62f11-0021-4574-8acc-5a4edd67a0b9.md) · *ft*
 - [11 Advent calendars worth getting out of bed for](54a9b656-b9d6-4715-b70c-5ddffc4148f2.md) · *ft*
+- [How western sanctions are squeezing Russia](da2979b7-4f38-456c-8de1-2e2b5e4ded53.md) · *ft*
 - [The Lego Mini Chef restaurant, Denmark — review](2c96ade3-81eb-4b93-af93-5b4ad7a5f449.md) · *ft*
 - [We are a bit Neanderthal](e663210d-0f20-458d-b1d1-44e3e9b242fb.md) · *ft*
 - [Israel readies plans to expand Lebanon offensive](d3c5d819-6ab8-4ef7-a6c4-eecdc8c0974a.md) · *ft*
@@ -86,6 +91,7 @@
 - [Trump and the lure of strongman leadership](60083bb0-3c10-48fd-8397-67ef2af9d9e7.md) · *ft*
 - [Dovish BoE expects to cut rates faster than financial markets think](c3fe9dec-bd45-4bc2-be7f-bbb87151f425.md) · *ft*
 - [EU leaders strain for unity after Donald Trump win and German crisis](61970b07-ff49-4fae-ac37-428dcc8900de.md) · *ft*
+- [John Wood shares slump 60% after announcing review of write-offs](45b79283-07eb-4e53-bff3-b23531e93d20.md) · *ft*
 - [Deep fissures are laid bare in the US](df50f43e-9d6a-420f-81f9-6b211561a308.md) · *ft*
 - [A Russian reprieve for JPMorgan?](5a9357ed-a4c9-4723-b398-4fabc32c5e26.md) · *alphaville* (markets, equities)
 - [Goldman Sachs names biggest partner class since 2010](27086150-5834-4273-afa2-5de785c1cb35.md) · *ft*
@@ -95,6 +101,7 @@
 - [China fright ups the stakes for AstraZeneca](ad1fdb64-57f4-4507-8302-9250335cbc03.md) · *lex*
 - [US trade partners brace for tougher tariffs in Trump’s second term](c58e1b09-87cb-4ec0-827d-2bb3bea2855c.md) · *ft*
 - [Joe Biden urges reconciliation as Democrats begin blame game](f01dc281-987a-4a09-9934-f2aa95797cda.md) · *ft*
+- [FirstFT quiz: the week in news](c15471c8-b73e-4e5c-825e-035e7a781a01.md) · *ft*
 - [Private jet emissions soar almost 50% in four years](13a89ac6-6fa8-4e17-9ef2-698d20b657a7.md) · *ft*
 - [Five ways to stay warm this winter](1b669ca0-54a1-40d7-b8c4-495318aae80f.md) · *ft*
 - [European defence bosses expect Trump to demand more Nato contributions](37771d00-e0b8-4089-9955-d4c824c3c72c.md) · *ft*
@@ -135,7 +142,9 @@
 - [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](2eca9104-33bd-45f9-97c8-fac7f8019d8c.md) · *ft*
 - [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](39aa2d28-05ff-4f30-8251-2f2ef1e57ec4.md) · *ft*
 - [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](3fa87c88-0133-4570-982d-902e91aca790.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](40895375-8fef-47ce-acf3-70a723e37a32.md) · *ft*
 - [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](40c1ad35-2051-455b-957b-b23978d774d2.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](426239ab-99ea-4241-b730-76c8047d2222.md) · *ft*
 - [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](44d778d6-e501-4dd8-8495-eeffa6d2f619.md) · *ft*
 - [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](4a7b4c76-6053-4bfc-8200-9c17a15081bd.md) · *ft*
 - [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](4d2c65f5-b6e6-4232-a3d0-462c67036c72.md) · *ft*
@@ -152,6 +161,7 @@
 - [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](8d380daa-9751-46ca-b8c7-707c11bf54aa.md) · *ft*
 - [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](97501755-4cbe-4ce8-8b05-b0e10cbbb866.md) · *ft*
 - [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](9fc72873-c399-4c15-a5f2-dc4aaade5f78.md) · *ft*
+- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](a82b0b22-1bfd-4c5a-8f54-8fc9884284f7.md) · *ft*
 - [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](b60b5e31-6aad-4be1-a574-f222d038d804.md) · *ft*
 - [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](b62a9892-5652-4e12-8f7a-2bd65765ad50.md) · *ft*
 - [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](be1a605c-4226-4f10-a1f2-95e9b5a8109f.md) · *ft*

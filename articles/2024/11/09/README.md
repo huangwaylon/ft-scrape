@@ -1,6 +1,6 @@
 # 2024-11-09
 
-41 articles · [November 2024](../README.md)
+43 articles · [November 2024](../README.md)
 
 - [FT Crossword: Polymath number 1,308](5e789faf-edf0-4b6e-9f39-26bd18283e91.md) · *ft*
 - [FT Crossword: Number 17,890](2ef8258a-9d2f-4add-aa8d-2abb41128105.md) · *ft*
@@ -12,6 +12,8 @@
 - [UK home sales still below pre-pandemic levels](8e332723-8c9a-41dd-9607-e5cbed4844c2.md) · *ft*
 - [Building on the legacy of Carolina Herrera](91efbbc5-27ab-41ad-bff7-7e76885be726.md) · *ft*
 - [The chance to hear a unique Beatles bootleg — for $250,000](f6e19089-1c5d-4c3b-b314-6432fb8caf18.md) · *ft*
+- [UK landed estates warn Budget tax changes will ‘kill off’ business](f62a41f5-2668-4419-b7e9-6caf698786ef.md) · *ft*
+- [Why it’s often luck, not talent, that takes us to the top](26bd9638-e5ba-47b0-9e18-f1853df5a17c.md) · *ft*
 - [UK government looks at ending Gove ban on councils opening new schools](090a743a-08b5-4349-9355-99e431566692.md) · *ft*
 - [Paraguay’s business-friendly leader urged to veto ‘black mark’ law](e7340d7d-2ed0-4b61-b0f3-be88604a13ff.md) · *ft*
 - [Children will read for pleasure if books are a source of joy](e3878e7e-459b-43aa-a663-ef8e407012a3.md) · *ft*

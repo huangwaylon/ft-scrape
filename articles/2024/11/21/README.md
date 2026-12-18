@@ -1,6 +1,6 @@
 # 2024-11-21
 
-149 articles · [November 2024](../README.md)
+151 articles · [November 2024](../README.md)
 
 - [FT Crossword: Number 17,900](8953a846-cfb6-497d-b971-2978a9dcc442.md) · *ft*
 - [Letter: Welby might have an easier life in commercial sector](2f80af7a-5da4-4286-9b00-343a27f4d004.md) · *ft*
@@ -36,6 +36,7 @@
 - [French asset manager Tikehau considering New York listing](12a5630c-64e5-451e-8f85-3bafc6965bdd.md) · *markets*
 - [Tortoise boss makes last-ditch plea with Observer staff set to strike](b081d41d-9aa7-42dd-887e-56576a3acc85.md) · *ft*
 - [The other side of the UK’s infrastructure problem](6d8573a1-992d-45e0-a9a3-c6ec384734a6.md) · *lex*
+- [Otter.ai’s Sam Liang: We can unlock valuable data from meetings and conversations](1f076273-c595-4834-b96c-abc72c9e082c.md) · *technology*
 - [Transcript: UK inflation creeps back](c6d041d0-108e-4153-afd8-2ddbedefdacf.md) · *ft*
 - [Transcript: What Elon Musk gains from a friend in the White House](4d9add90-ad90-4981-94c1-4abbf8a629df.md) · *ft*
 - [How the European parliament reached a deal on the new commission](94934caf-2465-4bba-9d0c-6c87db661894.md) · *ft*
@@ -146,6 +147,7 @@
 - [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](a90ee873-b743-4709-be27-8dc87dfc9ce8.md) · *ft*
 - [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](a940882f-1881-4420-a08a-cc7fd0820bdb.md) · *ft*
 - [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](b313d557-cab8-423b-b58f-5e6e0e6760cf.md) · *ft*
+- [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](b8fb8421-0be0-480f-980f-f20469a8bbcf.md) · *ft*
 - [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](beef0ade-cb1e-4756-ab78-2218fddfe8b1.md) · *ft*
 - [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](c512927b-fe0a-431f-a134-53c50447dc4e.md) · *ft*
 - [News updates from November 22: Trump expected to pick Bessent as Treasury secretary; UK business activity slumps to 13-month low](e4e21b18-b366-49eb-a34f-f09590d9ca7f.md) · *ft*

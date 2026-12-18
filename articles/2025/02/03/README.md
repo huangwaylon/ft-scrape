@@ -1,16 +1,163 @@
 # 2025-02-03
 
-12 articles · [February 2025](../README.md)
+159 articles · [February 2025](../README.md)
 
+- [FT Crossword: Number 17,965](c3286540-fa29-4e23-bfe0-9f94379f5ecd.md) · *ft*
+- [UK foreign ministry to unveil £100mn development finance drive](a3f90d6a-58d2-49af-8148-ad3717e88e9f.md) · *ft*
+- [Letter: In heyday of the railways, engineers were real thing](b231574c-6ea3-4cd9-ba8b-f258f5f8b4e9.md) · *ft*
+- [Letter: UK is ill-equipped to deal with dangerous misfits](01ea21dd-e491-44fb-bb45-33d0bb7b7659.md) · *ft*
+- [Letter: Why it’s vital that Labour press on with audit reform](4466f3eb-b059-4bdb-b06f-cdc47b322ca1.md) · *ft*
+- [Letter: Our food system must be resilient and equitable](ed08e0db-fef5-4c45-970d-e95b93dc1c08.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](058e585c-7118-4420-bc16-48fe3d647003.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](066f9ff2-b33f-4f5d-a4ae-e3a7eca5b877.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](0780e464-294f-44e2-a018-1bfe13a56c93.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](09cf9ec4-d748-4220-a649-10e63a68dd94.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](0ae88bb0-f315-4489-8234-3fc835522db9.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](0d661d4d-bec1-409d-a9f6-262b8f7c97ad.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](0e074514-445a-4276-bfd4-b8af77373117.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](10d13ff0-1323-4ca9-9a97-5e77ae9c5f61.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](14e79e82-30b2-4f16-8322-f0b25f894ff2.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](1692efdc-a3cf-40cd-9385-b3a489345358.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](16d81ff7-b4d3-47cf-bd48-d448e5cbe2ed.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](18f77a93-ced9-4f9f-adf6-529808e52ec1.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](195a429f-3055-4dd6-95c5-c098681372a0.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](1d6d5e90-dd79-4225-99a8-64eea874ba7d.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](20649927-36ca-4796-b048-7b4351a1ba64.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](20c0f971-8a54-4005-a3cd-8540e001fa2c.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](20ed1f0d-2bf2-475c-a80f-ead9c2d79778.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](268366f1-eecf-4d6e-b2e3-18c4bbc6633c.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](2b434366-08ab-4de4-8c9c-eac07d5ac339.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](30b553e9-2d62-4113-9ec6-59239aec5022.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](33e7fbf6-8911-49f4-9d64-1a6910048930.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](36badfd3-7246-41a3-a644-0385cf99d1cc.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](3a454a8a-f228-4904-bad5-1be6cf2e68e8.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](42589e64-31e2-447f-aa63-a965e31e73a8.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](4567db0f-c43e-4766-9849-fc6ea7003265.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](46c69391-90e1-4856-85fa-c5532605413a.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](4a358662-3689-449b-bb95-f8a631edea72.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](4a63417f-4b5b-4762-b2e4-93ad64553ae5.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](4a65c92a-6a94-4ea3-901f-eb7c6418baef.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](4e6b25c6-bce8-430e-89b2-6aea84fa487a.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](4f2285e2-3b18-4133-a41c-a696fe271b7d.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](5520e4bc-919f-4c35-b598-62ce58d76e1f.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](5a996200-e9fa-4949-95dd-1180622f1b75.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](5bd518b2-c9c5-463a-9bbe-38bfb88b4f59.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](628f137c-f950-4731-8764-ba1fed2e4a9e.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](6e6986f5-65cf-4963-8108-2926ffca5e34.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](7c7621c1-ed48-4a77-837c-3007af451cb2.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](81615385-b879-4151-955c-77693e96e95e.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](81fd8ec8-fa07-4e58-a8f1-96a24264abaf.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](82830031-a606-478f-b0e2-520b56704208.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](82a6dff9-3d48-44a0-87e1-9d623ed58121.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](87147f52-42d0-4545-97ec-d5cfa9075dbf.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](87313a2b-122f-4758-a858-5973afffbfde.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](87d778cd-c8b5-4950-b1da-2f04a606f515.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](89260c6c-c5f4-4f2c-9d43-1fae88af5354.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](931f2585-56ae-4ac7-a223-823b5f0b0f2e.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](965a32e2-5a46-4029-bf2e-4c84cc87bd8a.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](9774e658-ab18-4d87-8255-104ae86748d7.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](9b6c9efd-72b9-479f-b520-93a9af3cf688.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](9ee7f63f-465a-486d-a6fb-138b3db6d014.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](a1d3390a-caf7-41be-9f11-10ec2efa383a.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](a2335423-d5af-4eb2-a217-dea98b1f9d7d.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](a2e39aaa-ed42-48fd-86b9-f3b1ad2a17ac.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](a92af36b-ba78-4b48-bae2-d79f697b21c7.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](a97821fe-f131-42ff-bb0a-61344d62a559.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](abe7aa27-ff8a-4828-af96-7866f7a014f4.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](b19ea1ae-b1c1-4141-bfd2-5d4c9429b669.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](b5f17725-2797-4735-852a-f1c73f65d671.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](b64c58ca-06d8-4f80-a773-36650bf8ea62.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](b88fb1ee-5211-45f6-bb71-2f393f4a2fc0.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](c4e09360-27ab-48c7-8e20-f6d629860393.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](c5e51635-7a62-456c-8fcc-d441831bd6ed.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](cf933ebf-8e60-4a59-8926-03dae00d7f44.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](d006b283-5235-46fb-8ffc-df119f9e70e6.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](db0b6884-94dd-4772-a66d-3f7d2c685f10.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](dba82889-0042-41d3-bad7-b4848512589f.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](dbe7ad8f-8833-4a65-81f4-98ade490fd96.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](dc626724-7eae-4023-9476-7c64deb41e82.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](de84cb57-44a4-4265-94e6-ed7bf88e7722.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](e3aedfc9-8cf3-400b-8666-3ce99172d0cc.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](ea67eea9-0b6f-449f-bd14-bbf2be876a37.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](f2a855e5-2453-47dc-8e83-2aa954ea7317.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](f2b6fdd0-248e-4d3a-a242-a355e99f5573.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](fa709757-2b5e-4d0b-9c11-b8e9100d282c.md) · *ft*
+- [Trump tariffs reaction as it happened: US delays 25% tariffs on Canada and Mexico but keeps 10% levy on China](fd4f7a3e-fd88-4af4-91c5-2b52bb8ba5b6.md) · *ft*
+- [Donald Trump pledges to stop US assistance to South Africa over land law](685c95df-9ccc-4b14-91ef-9f69f586f11f.md) · *ft*
+- [Letter: Central banks shouldn’t chase speculative returns](d34ca5f9-0c3e-40fc-8d92-9d96e1ec942c.md) · *ft*
+- [Letter: DeepSeek is artificial intelligence’s Toyota moment](7ccda5ca-5d4e-47d8-b358-1f7ce59c8652.md) · *ft*
+- [The DEI backlash: employers ‘reframing not retreating’](8e01f7fd-71a2-42ff-b166-5bf9f6177b73.md) · *ft*
+- [Can the WTO stay relevant? With Ngozi Okonjo-Iweala](6a366607-470a-483b-90ee-50ba3fca8367.md) · *ft*
+- [The Trump trade war begins](72ece01e-992a-4288-bf22-3f0e785be6f4.md) · *ft*
+- [End of Ukraine war could trigger cross-border crime, warns Polish president](6d3b06f8-f5d4-4870-9b33-43bf4a651849.md) · *ft*
+- [England’s councils expected to cut contributions to staff pensions](32d53486-cbaf-4895-ac66-2b946324a000.md) · *ft*
+- [Why AT1s should be phased out](a8e2d1e9-75b7-4844-a41f-74735f170d95.md) · *markets*
+- [AstraZeneca rejected close to £80mn in state support for cancelled Speke factory](c38f3342-7842-4c3a-876a-3a4403bed1a2.md) · *ft*
+- [Lull in wind power becalms subsea cable industry](1a6019b2-0d13-483f-b699-63ca95141b0d.md) · *lex*
+- [The future of international economic institutions is up for grabs](124de8d7-b5df-4648-9e62-72d16a014074.md) · *ft*
+- [Does Labour have a plan for regional growth?](ff863b12-97b2-4c91-997c-3c61bb6dc06b.md) · *ft*
+- [Geopolitical tensions fuel ‘pretty crazy’ demand for Greenland’s miners](efe3f385-7c7a-4a75-8dd3-ee245019d794.md) · *ft*
+- [Sundance Film Festival delivers black humour, authenticity and hard-hitting documentary](18145284-6124-49fa-b7f0-87b944110bd0.md) · *ft*
+- [Scotland’s offshore wind risks ‘stalling of momentum’, warns minister](b884a920-7441-495c-bd6f-63cffa78bd5a.md) · *ft*
+- [Bank of England expected to cut interest rates again as UK economy stagnates](a8ec0c9c-e3f2-48e3-b499-779385a687bd.md) · *ft*
+- [The tomato tariff? US consumers set to pay price of Donald Trump’s trade war](cf478656-e1c6-43e7-8b2d-e18e2161f160.md) · *ft*
+- [Transcript: The Trump trade war begins](cedcf673-8be1-4ad1-bc48-8a26fbc366ec.md) · *ft*
+- [Transcript: Can the WTO stay relevant? With Ngozi Okonjo-Iweala](9c99e5b1-a4e8-41b2-8a26-ec1409280f27.md) · *ft*
 - [The long hard slog to reach the goal of faster growth](14880485-e59c-4e18-9047-e547b80b799a.md) · *martin-wolf*
+- [Meta’s investment in VR and smart glasses on track to top $100bn](c513949e-3fc1-43a2-9358-363dff823bc1.md) · *technology*
+- [What Jared Kushner did next](da95388e-324f-449f-9f1e-3fd6289ed649.md) · *ft*
+- [BT braces for two-day strategy meeting with billionaire investor Mittal](b19d93cd-43ca-41bd-9794-1518cd3a4c6a.md) · *ft*
+- [Ozempic has curbed the obesity crisis. Has it killed the joy of food?](6eab6399-80f9-4fa0-9eb4-6ea8c5401ba7.md) · *ft*
+- [From a humanoid mosquito to a cannibals’ idyll — the best new sci-fi](acac1be5-d86f-4164-86f2-cf05bc91a0bb.md) · *ft*
 - [Self-styled ‘Tariff Man’ shocks Wall Street with tariffs](ae3c89a8-bf12-4df9-9464-07186e662957.md) · *alphaville*
+- [Trump Media’s ETF ambitions could push into Strive’s space](7ba8e90b-07bc-48ad-a3c5-ba456597abcb.md) · *markets*
+- [Why the EU needs a little help from its friends on defence and security](aaf779ec-dab6-4a27-aa13-412533265cc3.md) · *ft*
 - [Top investors warn on AI wake-up call](877fbcc8-ff92-40aa-862b-73718cf7b48f.md) · *equities*
 - [FTAV’s further reading](2784c734-cc7b-4e95-b96c-7829d268296b.md) · *alphaville*
 - [The tariff trouble starts with oil](31523876-e8b2-45d3-b477-5a5db72860cc.md) · *unhedged*
+- [Resolute Mining chief Terry Holohan resigns following Mali detention](a92e089f-beb4-4677-9537-f564bff06715.md) · *ft*
+- [SNP pivot pays off in Scotland as Labour support sinks](294d8a46-108d-4666-956c-7b8f1939a154.md) · *ft*
+- [Samsung chair cleared of fraud and stock manipulation](5e7f1d8c-0eb4-4098-b248-fcd88bbf1835.md) · *technology*
+- [Why Madison Avenue is the new ‘it’ jewellery destination in New York](982ade35-f568-4059-a7ce-06ed25cc07a3.md) · *ft*
+- [Beyoncé finally wins Album of the Year at the Grammys](9fbd0583-70c0-4cd7-b67d-9cc52c2ce382.md) · *ft*
+- [Starboard Value pushes medical device maker Becton Dickinson to spin off unit](69c614b4-1b52-43f0-ba8a-a3d8283cb576.md) · *ft*
+- [Trump is sowing the seeds of an anti-American alliance](ba1c81a2-0b5e-4a40-a9f6-35228d958b19.md) · *ft*
+- [Eurozone flash inflation hotter than expected in January](a41128d3-e6b5-4e1b-8f71-e7a70f8c870f.md) · *ft*
 - [What we can learn from a lousy bonus season](68e10948-edd0-4ed9-90f2-f3d41370071d.md) · *alphaville*
+- [Investors risk overlooking Japan’s green investment opportunities](3cd9e83f-166f-49c7-8a97-aa6d09504471.md) · *markets*
+- [Mussolini: Son of the Century TV review — daring series warns how quickly democracy is dismantled](24eec7b2-7540-4ec8-826f-9070463ce429.md) · *ft*
+- [‘People had nowhere to go’: the innovators rebuilding Ukraine’s 2mn war-damaged homes](7683df1a-8836-4745-bf7f-2951ff726778.md) · *ft*
 - [Carmakers’ shares pare losses as US tariffs on Mexican goods paused by a month](eff34d0e-a6fa-48f3-bd28-da97e44ceea2.md) · *equities*
+- [Trump’s cataclysmic damage is going way beyond tariffs](c26b417d-549e-49f1-9478-7c381b4ad226.md) · *ft*
+- [100 years of Pierre Boulez — an AI homage to the firebrand composer](5849485a-67dc-4508-b442-52de925d1348.md) · *ft*
+- [What we have learned from Donald Trump’s first constitutional crisis](37a7a038-bbc5-400d-acf7-33da789346ee.md) · *ft*
+- [Vanguard puts pressure on rivals with large round of fee cuts](5517f10e-6131-4052-a9d2-e0d81ff4da38.md) · *markets*
+- [Teaching specialists to intervene at failing English schools](48691205-83c7-4c56-a7b5-a4dfaddc9deb.md) · *ft*
+- [Swiss watchdog starts enforcement action against Julius Baer](26597293-bf26-49c6-8554-1f39d86bffc9.md) · *markets*
+- [Ontario to cancel $100mn contract with Elon Musk’s Starlink](0f8ea270-1807-407c-bc04-6bb9fe6e5478.md) · *ft*
+- [Greenland plans to ban foreign political donations after Donald Trump’s threats](1e872f5c-7502-4638-b41a-d177987a18c8.md) · *ft*
+- [Regulation must not hold back football clubs that dare to dream](58fc8a75-8c95-4cfa-b143-e71e198cb575.md) · *ft*
 - [Stock vigilantes might have to work harder to tame Trump](1a00dd98-b4f8-4861-8833-db8d989cf9c0.md) · *equities*
+- [Freshfields breaks £2bn revenue barrier as US investment pays off](d6eea80d-ea3b-46db-9c91-6649ae804e0d.md) · *ft*
+- [Crypto prices slide as US tariff threat undercuts boost from Donald Trump](f3c1dc34-1ac4-4a79-8415-4747d27a634c.md) · *markets*
 - [Italy makes a meal of bank takeovers](76793794-0d1a-42df-b917-52ac85535c77.md) · *lex*
+- [Study points to increasing build-up of microplastics in brains](8c967c65-aa78-4d21-bdd0-2c561d693c04.md) · *ft*
+- [Anthropic makes ‘jailbreak’ advance to stop AI models producing harmful results](cf11ebd8-aa0b-4ed4-945b-a5d4401d186e.md) · *technology*
+- [How will central banks react to Trump’s tariffs?](b8934fef-9c23-4d44-992a-053000f7c193.md) · *ft*
 - [Has Michael Saylor’s ‘infinite money glitch’ run into a hitch?](b783ddd9-b8f2-4ac0-874c-89e0153ca6c3.md) · *alphaville*
+- [The Pitcairn Trials podcast review — grim true-crime story told with utmost sensitivity](920b4079-22d0-41ee-b9fb-959a858d8604.md) · *ft*
+- [Walking Europe’s Last Wilderness — the beauty and bitter history of the Carpathians](8156f481-75e3-4f4a-add6-db1ab03f5d3b.md) · *ft*
+- [Opec drops US Energy Information Administration as data monitor](e6bf6489-608a-4dc6-982c-df248835dd5b.md) · *markets*
 - [Tariffs don’t scare investors, but maybe they should](495437d1-6cd9-4431-891d-3e9077a2fc9f.md) · *equities*
+- [Keir Starmer urges EU to re-engage with UK at leaders’ meeting](9b124ec8-93c3-452d-954b-0e7b7fe5d434.md) · *ft*
 - [Friedrich Merz’s misguided flirtation with Germany’s far right](b2665d93-aa09-4169-b7bf-df9287e9a5b3.md) · *ft-view*
+- [Activist Elliott built stake in Smiths Group ahead of break-up announcement](e6aca421-6653-4f0f-83e1-87c5d563813e.md) · *ft*
+- [Anglo American chief warns Trump tariffs will push up cost of mining for years](a55fbf80-bfd5-4cf2-bad7-77a568d733a9.md) · *markets*
+- [And the FTAV charts quiz winner is . . .](127b4adb-8c86-4f74-9952-f2960321c5c2.md) · *alphaville*
+- [Nigel Farage’s Reform UK overtakes Labour in new opinion poll](2a22b915-1a19-48a0-a533-2b8cf1ded1ad.md) · *ft*
+- [Donald Trump wants Ukrainian rare earths deal in return for US military support](94efcd8a-93ce-4ca6-bd07-061bfed1fdbf.md) · *markets*
+- [Cor­rec­tion: Ger­many’s CDU party](bc8cb5be-10b2-40c8-8096-0ab5a2d691a9.md) · *ft*
+- [Letter: Globalisation revisited](97273c72-53d6-47fa-b980-94bafd54083d.md) · *gillian-tett*
+- [Letter: Something of Shakespeare in Trump’s lawyers purge?](eb431b3c-a6b9-4974-9a6e-6b2240d62638.md) · *ft*
+- [Letter: With a better social safety net, birth rates will pick up](2b409df7-8f4f-44be-b93a-30c2ab9f1fa8.md) · *ft*
+- [Letter: Brussels should resist US calls to roll back green agenda](72233895-e3e2-47c7-b058-a9a4c06c37c9.md) · *ft*

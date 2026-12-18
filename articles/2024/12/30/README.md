@@ -1,11 +1,16 @@
 # 2024-12-30
 
-58 articles · [December 2024](../README.md)
+72 articles · [December 2024](../README.md)
 
 - [FT Crossword: Number 17,935](28c9a9ae-eaee-49a3-9c0c-84fc33b44688.md) · *ft*
 - [Letter: Debate could do with less of a myopic focus on GDP](85259f81-e927-48b2-9eef-953e0cf6f27b.md) · *ft*
+- [Letter: How to stop AI curi­os­ity killing the intel­lec­tual cat](b21aa480-7d7d-415e-a499-d6523f41e41a.md) · *ft*
 - [Letter: Self-destruct­ive gas policy](6c7649b7-fcfb-4015-81fa-32f23cf12a01.md) · *ft*
+- [Letter: Unless you’re a day trader, you can ignore memecoins](1f7647b6-b5e6-42f3-8cf5-fb4ee4f9ff50.md) · *gillian-tett*
+- [Letter: Private firms won’t deliver infra­struc­ture revolu­tion](18db6efb-5cd9-4a6d-9b3c-9988035f9db5.md) · *ft*
+- [Letter: You can’t trace fish without chips](4afa202f-fd6c-4a57-ace5-772baf6f35f4.md) · *ft*
 - [Letter: The mad­den­ing charm of Rome’s res­tor­a­tion signs](e7b8fac3-ed9b-4fd0-b781-1f7f3c864d40.md) · *ft*
+- [Letter: Musk cam­paign fin­an­cing in 2024 was just first act](0216d143-52dc-4146-9f6a-7aebc39d614f.md) · *ft*
 - [Letter: Poland’s pro­ductiv­ity is key to its eco­nomic con­ver­gence](9507d189-808f-4e5b-852e-18d87f4e5644.md) · *ft*
 - [Pakistan scraps plan for tax on banks’ bumper profits](907787d6-151c-433d-8a2f-317239aa1f7b.md) · *ft*
 - [Women shouldn’t face a penalty for promoting themselves](d7247e15-2af1-4b8b-81cf-de9ee326e3b5.md) · *ft*
@@ -15,7 +20,9 @@
 - [UK admissions of overseas tax evasion jump 22%](9f4dc0fb-a9a4-4ced-842b-54ffd00aecd7.md) · *ft*
 - [SSGA launches Saudi Arabia sovereign bond ETF in Europe](b7be3a4b-d753-42e9-be9a-35ddda8d4045.md) · *markets*
 - [It’s time for Europe’s magical thinking on defence to end](d8e4fc3c-a652-449e-bf92-276f2de4830d.md) · *ft*
+- [It’s not just tax. Private school fees are rising in a facilities ‘arms race’](852bf8c5-302b-44ba-a022-79b8ac4fcb42.md) · *ft*
 - [House museums #97: William Morris’s Red House](bcea43fa-a72f-4eda-96fe-9d438a7436cf.md) · *ft*
+- [Russian smugglers import luxury cars from Europe despite sanctions](d5ab4158-b9fd-4fbb-a301-090c83785ed5.md) · *ft*
 - [The Lex 2024 hits and misses: Stellantis’s fender bender](841738dc-c38c-473f-b8e3-c9698a4e26fa.md) · *lex*
 - [Fight over ‘forum shopping’ heads for US Supreme Court](f3111dc3-435c-4578-84f2-642ef30234e1.md) · *markets*
 - [The systemic financial risk at the heart of Trump Mk II](d23f3861-9659-4d02-b220-4e9db8059703.md) · *markets*
@@ -25,6 +32,9 @@
 - [Takashi Murakami has a plan to end fashion collaboration fatigue](808dc13d-7032-4325-bb10-93f2f09bd913.md) · *ft*
 - [Eurozone bank shares poised for best year-end since 2010](ee4ceaf4-02c3-4afc-989f-681babc1cc31.md) · *equities*
 - [AI does not mean the robots are coming](84414ad5-6157-4f36-a27a-1366868a25ca.md) · *technology*
+- [Best of Banx 2024](ecec389f-4b58-487c-9982-89e1fc337bec.md) · *ft*
+- [London’s best new restaurants of 2024](138b69ec-846a-4d94-8846-1c50028d1bcc.md) · *ft*
+- [Undefeatable — joy and humour amid war in Ukraine](84ab5579-c7f4-40a6-8313-dc6cc23437f9.md) · *ft*
 - [What the ‘year of democracy’ taught us, in 6 charts](350ba985-bb07-4aa3-aa5e-38eda7c525dd.md) · *ft*
 - [London lawyer hiring frenzy hits record as pay wars rage](bbb4c172-a998-4c6c-8f74-21237b8b8abe.md) · *ft*
 - [The priceless Lebanon heritage sites destroyed by Israeli bombing](2715cb60-25e4-49eb-8707-38f70ddaee40.md) · *ft*
@@ -37,9 +47,11 @@
 - [Britain’s blind spot in MPs’ financial disclosures](78e5bc24-a41f-44ec-937c-6bbf88ffd352.md) · *ft*
 - [The Lex 2024 hits and misses: slick on oil, blown off course on wind](67f31c8f-e9af-4f02-9fb6-59eb26e0d5fe.md) · *lex*
 - [Top Democrats warm to Elon Musk’s US government cost-cutting mission](2933caa4-f505-4a01-ab0c-9aab4270fe03.md) · *ft*
+- [Johannesburg bears brunt of South Africa’s water crisis](a4ff34ce-117e-424e-ba9f-543307e6c387.md) · *ft*
 - [Novelist Megan Nolan on sobriety, self-revelation and SoulCycle](d3274aba-7ed2-4c07-a76f-95a6441a4cd2.md) · *ft*
 - [A year of scientific breakthroughs](4f8c2bec-0884-43ab-a593-2eaa8eba9dc0.md) · *ft-view*
 - [Chess: Carlsen shares World Blitz crown as Russia scores Wall Street double](1f0da4fa-0350-4974-86c2-5ad14e048293.md) · *ft*
+- [Why Generation Z loves Dostoyevsky](62039c7e-634a-432c-b3a4-e89165cb87d2.md) · *ft*
 - [Weathering the blustery trade winds of 2024](6f98972b-7385-412f-b3eb-c3e42eac94cf.md) · *ft*
 - [Vanmakers call for ‘moratorium’ on EV fines as UK electric sales flatline](f11f61a6-fa5b-46cb-8b87-5351546750c3.md) · *ft*
 - [Adani Group to divest $2bn stake in Wilmar joint venture](7a3edf8a-f8ea-46f7-8264-c023f8f9158f.md) · *ft*
@@ -52,9 +64,11 @@
 - [Visionary behind London’s Square Mile steps down after 44 years](6e1ed2c2-c349-4148-8792-7a7a921ccfb6.md) · *ft*
 - [US House Speaker Mike Johnson clinches Donald Trump’s endorsement](9a2dbfae-6f69-45ca-ae10-5233b620a0a1.md) · *ft*
 - [Ukraine seeks closer ties with Syria under new regime](6cf7734f-a8d4-48a4-bfcc-c6d92a27cb77.md) · *ft*
+- [Special London dining experiences to book in 2025](fefa9092-8a73-4b72-8aca-a564f036777f.md) · *ft*
 - [Lockerbie: A Search for Truth TV review — Colin Firth searches for justice in heartbreaking drama](20c9db5f-3a86-4b85-8612-955fd872db23.md) · *ft*
 - [Tortoise Media records almost £3mn loss ahead of Observer takeover](f45349c6-8bac-489c-a2f2-97702872b7f2.md) · *ft*
 - [Trinidad and Tobago declares state of emergency over surging violence](70442416-d1ff-4acc-afa3-46be57f33c3d.md) · *ft*
+- [Turkey bets on jailed Kurdish militant to revive peace process](9253e8e3-df38-4958-9f73-16abee0a7b47.md) · *ft*
 - [Stockpicking funds suffer record $450bn of outflows](80d34a78-da8d-44f4-b8dd-2162c3890ac1.md) · *equities*
 - [FirstFT: $450bn flows out of active funds](55d15b0f-d0fc-43d2-bd89-f78ec3f4b113.md) · *ft*
 - [BlackRock and FDIC on course for early 2025 clash over bank stakes](1d559e21-66b6-4a50-8177-6b0daefaf7a1.md) · *markets*

@@ -1,6 +1,6 @@
 # 2024-11-22
 
-130 articles · [November 2024](../README.md)
+137 articles · [November 2024](../README.md)
 
 - [Letter: Small tax tweak is big incentive for downsizing](8b5a3cb7-f967-4eb3-8fd0-374612751a09.md) · *ft*
 - [Letter: Why proposed tariffs risk making the US poorer](401d9752-2135-45e1-bb64-3c7d5cfcce09.md) · *martin-wolf*
@@ -31,6 +31,7 @@
 - [Letter: Pension reforms must show profits will follow](fb5fc6fb-49d9-42bf-a21f-36507a337973.md) · *ft*
 - [Israelis rally around war effort after ICC issues warrant for Benjamin Netanyahu](439d595c-a144-4c14-9ed4-1455d604255e.md) · *ft*
 - [Why I’m sticking to my guns with my portfolio](36dc6603-0f85-4e96-b15f-e38d79ada6fb.md) · *markets*
+- [EU shift to electric cars still riddled with obstacles](ae4b5261-91ff-4b41-aa27-0ae4b9791b5a.md) · *ft*
 - [The Big Question: Should farmers have to pay inheritance tax?](8524b20c-9981-4b18-a2f1-972193da6e58.md) · *ft*
 - [High growth doesn’t tell the story of the US economy](e5c1cc4b-5d8a-4987-862b-737f10a31ebf.md) · *ft*
 - [Microsoft urges Donald Trump to ‘push harder’ against Russia and China hacks](e56329e9-2cf9-4a37-b6c0-f0e0e3695e18.md) · *technology*
@@ -41,10 +42,12 @@
 - [The 80s: Photographing Britain review — Tate’s stark portrait of Thatcher’s decade](bf6337e4-ca94-426d-8e98-85c77585efd8.md) · *ft*
 - [Britain should not gamble with its car industry again](ce35013b-8225-4132-92c3-ca4f87737a2f.md) · *ft*
 - [The UK’s trustbuster sounds a serious retreat on deal remedies](c39a1eb8-be3c-4164-9446-2cb6445cd029.md) · *lex*
+- [António Costa: ‘Why would Trump want a trade war with Europe?’](5397c8a9-f9b3-40e6-b4f2-fa224e2b96a1.md) · *ft*
 - [The new rules of the hotel pool](43527e66-2feb-45fc-8e74-0e2112a1fce5.md) · *ft*
 - [Poland urges EU to spend more on eastern defences ahead of Trump’s return](1e255ac2-544f-4764-baf9-f6942a4a1a4c.md) · *ft*
 - [Thrive Capital: the real all-in VC fund](6d04f6ba-6a48-41aa-8a21-52bbba31de3b.md) · *ft*
 - [The ‘linked benefits’ of index investing](652e3689-dfb3-453a-896d-1106f50f9420.md) · *markets*
+- [What are banks doing with your financial data?](754e598e-e96d-4a32-b4d2-a949f762b537.md) · *markets* (technology)
 - [What’s behind the lesbian pay premium?](ccb4c885-57f3-4008-8359-f4e4fcc24eaa.md) · *ft*
 - [NHS take-up of Palantir data platform rises despite hurdles](9efae6c4-c039-49b9-bbe6-dcac575cb4a5.md) · *technology*
 - [Gaetz failure suggests Senate Republicans may resist Trump extremes](6d9562a3-e6ac-411d-bd1c-dfe785f32c7e.md) · *ft*
@@ -96,7 +99,9 @@
 - [What Trump means for Silicon Valley](a3a329ee-8c9a-4abd-add2-eb7d56f4c108.md) · *technology*
 - [The best books of 2024 — picked by FT readers](108aff0e-a72c-443c-ad3a-dc960dec3ce0.md) · *ft*
 - [Poorer nations deride COP29 offer of $250bn to tackle climate change](28d03108-3a3a-44ec-8994-9749ab03ead1.md) · *ft*
+- [Amazon pumps another $4bn into AI start-up Anthropic](01da4ed8-0371-44b0-a07d-63e07f32939e.md) · *technology*
 - [Britain’s national security demands more than a defence review](293a5f6a-9cf8-45f7-bf97-bb438140a104.md) · *ft*
+- [Unilever will slim down but not spin off food business, says chief](739bed04-fce1-4429-bbfd-64979e6bf395.md) · *markets*
 - [Akram Khan’s Gigenis review — a dance of play and power](ce84c5f3-cff2-411c-8060-fc5a9dd4522d.md) · *ft*
 - [Tax rises drive surge in venture capital trust investment](7fed517d-0c66-4f46-8cf9-e306cd536984.md) · *markets*
 - [Weak Eurozone inflation needs to follow PMI decline for a jumbo cut](152ca27a-3b39-4253-afd4-66aed15ec6b8.md) · *ft*
@@ -120,12 +125,14 @@
 - [Banks and private credit: best of frenemies?](0af4f824-8150-4637-a442-d2f26d203d97.md) · *alphaville*
 - [Letter: Don’t meze with my favourite taramasalata](a63e80bd-5aa6-4de1-b776-48ebfba12e5c.md) · *ft*
 - [Letter: Scaremongers are unlikely to learn from election](9742d958-5b1b-480a-9ee4-1b1440fbe9dc.md) · *ft*
+- [Letter: We’ll be in hot water if we neglect our bathhouses](0daa6101-b914-4318-bb09-58bbdc3a9780.md) · *ft*
 - [Letter: Carbon conundrum over pumps and radiators](a32ddbe4-b562-463a-8ced-a7b8fdcec1a9.md) · *ft*
 - [Letter: ‘Facts’ offer cold comfort to the liberal intelligentsia](3baf8b01-93ae-41cd-8c22-6d7f1749c8fa.md) · *ft*
 - [Letter: Rumi’s ancient verses lead the way on path to love](7dc6078d-ab26-477f-bd64-055e53370c21.md) · *ft*
 - [Letter: Your column missed the funny side of a sad song](a39e1299-28b1-4555-a6f1-3aff3a9da77c.md) · *ft*
 - [Letter: Trump cannot count on US being the ‘indispensable nation’](138c3471-9f53-466b-b978-ac2d39d28676.md) · *ft*
 - [Correction: New Civil Liberties Alliance](08c575b3-ee47-4e3e-b63e-3033681618c7.md) · *ft*
+- [French fight tests limits of football’s hottest investment trend](3bdec4c6-62b7-4d28-a125-412c3cd7b006.md) · *ft*
 - [Early Revolut investors cash out at least $300mn in share sale](58b7e26e-5af6-4cef-8999-a520090bebd4.md) · *markets* (technology)
 - [Ripe for a turnaround: Mulberry and Burberry chart a new course](9e51f5d0-2816-4d85-83da-d22214cf0dc3.md) · *ft*
 - [Italian cheesemakers stockpile in US over fear of Trump tariffs](60ef7e50-4a26-46d1-9e95-13d31841880c.md) · *ft*

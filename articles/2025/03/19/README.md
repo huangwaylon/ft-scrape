@@ -1,20 +1,73 @@
 # 2025-03-19
 
-16 articles · [March 2025](../README.md)
+69 articles · [March 2025](../README.md)
 
 - [Chip sector supplier raises $3bn in Japan’s biggest IPO since 2018](913bd22c-6e79-4433-9b56-fbaf16598a28.md) · *equities*
+- [Trump tariff uncertainty pushes Bank of Japan to hold interest rates](79f17527-7f56-4030-8f51-1abd0f7718d3.md) · *ft*
 - [Rio Tinto dismisses proxy advisers’ support for review of UK listing](fd11bdc3-0436-4c45-b548-7d8afd2b1748.md) · *equities*
+- [Letter: Pilate asked the same question 2,000 years ago](d62ce418-aa53-470d-8289-ba03c698e2e4.md) · *ft*
+- [How high gold prices are fueling a chocolate shortage](bb6339ad-fcaa-4be8-8b90-e931329895a8.md) · *markets*
+- [Call for Entries: Europe’s Long-Term Growth Champions 2026](87675734-94b5-4878-8704-e8389f8054f8.md) · *ft*
+- [‘ABCD’ agricultural traders struggle to escape boom-bust cycle](e8d6be6e-c7a9-496f-b4e2-d9916b9d80dc.md) · *markets*
+- [How Picasso became the ultimate prize for China’s new collectors](21a0353b-d591-4465-99dc-fcb4760dbf94.md) · *ft*
 - [‘Stock vigilantes’ are more myth than reality](0ba1d479-ab3d-4e1b-887f-09cde0a44fb0.md) · *equities*
+- [Warsaw’s Museum of Modern Art: a gleaming white shell in the shadow of Stalin’s palace](acce45ee-4df7-4fe1-b781-5102be66e3f8.md) · *ft*
 - [Investors pump $22bn into short-term US debt to ride out market ‘storm’](63137f43-7e14-4fc0-84d6-ed595d6dca80.md) · *equities*
+- [Why is top-tier renting on the rise in London?](481e49c5-5e04-45cf-8f73-abd40c043d41.md) · *ft*
+- [The country that kicked out USAID](cc9ddf8b-e363-46dc-8403-0f835c3a7645.md) · *ft*
 - [Vanguard plugs ‘transformational’ idea for Europe ETF trading venue](7b53deae-274a-40a1-b4e7-7bfb4eea6577.md) · *equities*
+- [Lammy urged to impose sanctions on Dubai officials over UK businessman’s detention](fa4aff46-a564-4c4f-8ed2-d2aaa953df01.md) · *ft*
+- [Gas, not net zero, has driven up UK power bills](2f254529-e03e-46a2-a7ec-4a2e86c96cac.md) · *markets*
+- [Swedish driverless truck start-up Einride in talks with banks for US IPO](39fa6662-e9fb-4551-88a9-e9c2fe0786a9.md) · *markets* (technology)
+- [Adrenaline, avalanches and Olympic ambitions: freeride skiing reaches for the big time](12416581-458e-4ade-8c5f-9c1895b9def8.md) · *ft*
+- [How Donald Trump’s peacemaking ambitions unravelled](7180bf6a-4e12-424f-a591-0853875f6734.md) · *ft*
+- [Letter: Recalling the realism of the Phillips Machine leak](79c4f38f-29b3-4cae-b4d7-4d6e40257b88.md) · *ft*
+- [Letter: Thousands can be detained but millions can’t be suppressed](473456ff-56a0-40d9-ba12-0540d9d63fe5.md) · *ft*
+- [Samsung promises to pursue deals in ‘do or die’ bid to revive growth](a99b4330-f979-400a-a9c2-3134c05f0a88.md) · *technology*
+- [Is it the end of the road for the American consumer?](dd197636-840c-4a8e-b472-22aa84229270.md) · *ft*
 - [Was Catherine Mann right to pivot? With charts and historical enquiry, we fail to answer that question](8f71251a-7bb3-4f92-b8f6-57fa35e39a6f.md) · *alphaville*
+- [Why Putin’s ceasefire demands are a test case for Europe’s resolve](b7e3d258-1e28-4684-ac76-f872c9917f91.md) · *ft*
+- [Turkish police detain Recep Tayyip Erdoğan’s main political rival](c1a2b2fb-aede-42dc-8776-69446c242c0a.md) · *ft*
 - [FTAV’s further reading](ac7c8dd0-1dc2-41ba-a24f-b89cf026dc9b.md) · *alphaville*
 - [Clarity on tariffs can’t come soon enough](f8ee3ba9-b4d7-4cfa-8111-fb806fbc3566.md) · *unhedged*
+- [China’s Hesai denies short-seller claims on revenues and military ties](f775fcd7-72f7-43a6-ac5e-39b7cd21ce69.md) · *technology*
+- [No one knows why UK benefit claims have outpaced peer countries](1e3866f0-b89e-4a97-bb4c-8421c4339dfb.md) · *ft*
+- [Thames Water’s 6 bidders include Stonepeak and distressed specialist FitzWalter](4af22992-e144-460c-baa9-28d2ac77bab2.md) · *markets*
+- [British Library to expand after £1.1bn investment from Japan’s Mitsui Fudosan](4e096990-603c-4017-a219-500bd4f37bb6.md) · *ft*
+- [Eurozone labour costs decelerate, as expected by policymakers](0568cb79-0316-486a-ba17-04c2bbc8159e.md) · *ft*
 - [$1.4bn is a lot to fall through the cracks, even for Tesla](62df8d8d-31f2-445e-bfa2-c171ac43db6e.md) · *alphaville*
+- [Europe is only half-awake from its long sleep](e9682878-6dfc-4d97-a6c2-1bdc4e32b040.md) · *ft*
 - [Tech groups boost IPO revival hopes despite market tumult](363440aa-7f52-4fb6-89fb-62cfaae6a81b.md) · *equities*
+- [Apollo to buy UK energy services group OEG as investors bet on demand for power](85a7c41c-f243-40ad-b461-b3a1ed7e9b3d.md) · *ft*
+- [EU revives capital markets union plan to unlock trillions in savings](a0f85177-562c-4a92-b2d6-c4b7da45ce8a.md) · *markets*
+- [UK races to avoid worst of Trump tariffs with talks on tech tax](9f8aa6df-a677-4c47-8f2f-9922c6051d55.md) · *ft*
+- [Brussels takes action against Google and Apple despite Trump threat](a9d0bde3-f10e-4113-b21c-cb02bf31a8f2.md) · *technology*
 - [Zara does not belong on the sales rack](8e943cf2-5937-4fd0-9a8e-d0fd3538a2df.md) · *lex*
+- [The war on encryption is dangerous](a934150f-e0f5-4e75-a2d1-a3671ea52ca0.md) · *technology*
+- [EY cuts jobs in pullback from UK legal sector](e9fda6d8-9aa2-4a7a-ba4a-6afa6c120107.md) · *ft*
+- [The Alto Knights film review — two Robert De Niros haunted by ghosts of gangsters past](1619b25f-cbf8-4599-96db-4a6b800286ad.md) · *ft*
+- [Dear England theatre review — updated state-of-the-nation drama feels more vital than ever](7b46e2a1-73ef-473f-86dd-fc1a392825e1.md) · *ft*
+- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](08130708-e8fb-4f48-a79d-9f499127beb5.md) · *ft*
+- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](1f43a804-448b-4a14-ae4b-d3aace529762.md) · *ft*
+- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](3443c314-a1b1-4e5e-805f-9743dbfba556.md) · *ft*
+- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](3552ec3d-f990-407d-80c1-70367e4be3b2.md) · *ft*
+- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](38a0bf7c-6639-48df-820b-c73ab73ef297.md) · *ft*
+- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](84ab3573-a31b-4c9f-b6ea-6feb893c8722.md) · *ft*
+- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](8520c20b-003b-4230-8300-7ab4b1753e8e.md) · *ft*
+- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](8a092aaf-594d-4581-b691-39321f6557d5.md) · *ft*
+- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](8f5a7212-3269-4cba-a363-7c4d65680aaa.md) · *ft*
+- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](c2f30753-9e97-4f1e-8fda-df7ddc4ae45f.md) · *ft*
+- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](df21fed1-c8d7-4c1d-885c-2d71a08c34ad.md) · *ft*
+- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](eb8de9ab-bddd-42e9-a1eb-0ad9af21084b.md) · *ft*
+- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](fa574f33-2fe6-429c-a7d8-b6cd7076f9a8.md) · *ft*
+- [Ari Emanuel’s Endeavor pays Sportradar $225mn to offload data business](3d3bfa30-6e41-43ff-bccb-c4c5f7f34847.md) · *ft*
 - [Elon Musk’s X is a lesson in ebitda and ebit-don’ts](7dd4029d-2c1e-4370-972e-3e46ed85a268.md) · *equities*
 - [Turkish assets take a confidence hit](016cc43e-12da-4970-8f27-a693d8910ac1.md) · *lex*
 - [The alarming detention of the Turkish president’s rival](ee3d8d91-1573-4236-9f41-749ced732732.md) · *ft-view*
+- [‘Like a frog getting boiled’: Labour MPs feel the heat over £5bn welfare cuts](38f2fcc0-a94c-42e4-bb6e-47bf251506e4.md) · *ft*
+- [Colombia government chaos deepens as finance minister quits](28b9598b-74a2-4903-a726-25a70ca1e115.md) · *ft*
+- [Fed holds rates and shifts forecasts towards stagflation](cf8c3d03-6d90-4f46-80b0-453f43cede1f.md) · *ft*
 - [Federal Reserve cuts US growth forecast as Trump’s policies weigh on outlook](a8510da8-1743-412d-b849-12888b1e1e3e.md) · *equities*
+- [FirstFT: Nvidia to spend billions in US as it shifts chip supply chain from Asia](ccca80da-e32f-4c48-84e3-a29ed6ad2f18.md) · *ft*
+- [UK must be more ambitious in rebuilding EU relations, says business group](e2eee384-eb7c-463f-b061-290d53753655.md) · *ft*
 - [CoreWeave looks to raise up to $2.7bn in IPO](fcd64fbf-6397-4768-87f4-21f1e191b46b.md) · *equities*

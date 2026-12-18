@@ -1,6 +1,6 @@
 # 2024-12-15
 
-72 articles · [December 2024](../README.md)
+89 articles · [December 2024](../README.md)
 
 - [Sunday Number 71: World Puzzle](907c2217-5897-4e2e-a399-6e6e63126688.md) · *ft*
 - [ABC News to pay $15mn to settle defamation suit with Donald Trump](e4c53b2c-a06e-4b62-81b2-e422c2efcb66.md) · *ft*
@@ -19,6 +19,7 @@
 - [China’s ‘loyal wingman’ drones open new front in military competition with US](5687a223-6115-4cbc-86d2-2e17aaa54dc1.md) · *technology*
 - [Prison operators offer ex-convicts jobs to tackle ‘revolving door’ of reoffending](fe9d5bac-1414-4997-98b1-8b3c511494c6.md) · *ft*
 - [Relax Syria sanctions to bring in western oil operators, Gulfsands boss says](b486b140-f39c-4b21-8979-90897723d9d7.md) · *markets*
+- [The power of praise](a9755621-8549-462d-a784-243f6beaf7e2.md) · *ft*
 - [Why the UK plans to water down electric vehicle rules](18c6640d-f99f-416d-a7d7-e6b9d367ca4b.md) · *ft*
 - [Restitution, wrangling and renewal in Benin](af133939-e6da-411b-9404-217d2a6ae6a2.md) · *ft*
 - [Colombia seeks renegotiation of investment treaty with the UK](6aba7afd-2e7b-4751-ae7a-19bf4f8ea3f2.md) · *ft*
@@ -26,20 +27,28 @@
 - [Sam Altman reckons with a growing threat to OpenAI: Elon Musk](61a5f0b0-2633-4e27-813a-ac1a8ad29599.md) · *markets* (technology)
 - [London Stock Exchange suffers biggest exodus since financial crisis](aef053ce-c94d-4a72-8dce-bdbf56dd67e1.md) · *equities*
 - [Podcasts, politics and the craving for imperfection](75a98530-95a0-41dd-81d0-4b26fdc46479.md) · *technology*
+- [Brazil’s left forced to consider post-Lula future](9f5a27a2-a94d-4b4b-b0bd-1c2395f7c6b1.md) · *ft*
 - [Trump’s recruitment of watchdog chiefs impeded by talk of regulatory cuts](124b4af8-35ac-4ac3-b060-9713ca71b9bc.md) · *markets*
 - [‘No political authority’: South Korea’s interim leader faces daunting task](787bffb8-bf67-4eb0-a7af-4892de6bc0d2.md) · *ft*
 - [Why Britain needs a digital ID system](4d71d781-45f9-4c1a-816d-c3a1dd73f53e.md) · *ft-view*
 - [The ECB cannot pretend any technocratic purity](ef815310-1ccf-4737-bdc9-ae00f94b18af.md) · *ft*
+- [Will the Federal Reserve signal pause in interest rate cuts?](98faa626-0076-4bc2-8628-972595fa55c7.md) · *ft*
+- [Saudi-hosted UN summit fails to agree on how to tackle drought](6aca26ff-c39f-48bd-8c23-0a8595c402ca.md) · *ft*
+- [Endemic discontent leaves little sympathy for US health insurers](563c0055-022e-4986-b3d4-b0e303c72dfb.md) · *ft*
+- [Religious films are saving grace in tough year for Hollywood](2184eb30-776c-4f21-bd79-5de3be29c707.md) · *ft*
 - [NHS targets reveal the limits of pressure from the top](07375135-e4ba-4818-9a8a-ec46d3bc0b0c.md) · *ft*
 - [UK minister defends talks with Beijing despite China spy claims](b91c0eb5-8137-474c-aad3-8eb1d265445f.md) · *ft*
 - [Syria is not interested in conflict with Israel, rebel leader suggests](052ff79a-50a5-4e24-81df-384927961749.md) · *ft*
 - [US High School Economics class: Bitcoin hits $100,000 as Trump era hopes grow](d7a85e86-88fa-4d46-b8af-030d5136864f.md) · *ft*
 - [Assad dispatched $250mn of Syria’s cash to Moscow](84ef8bdd-d070-431d-90f6-332937911096.md) · *ft*
+- [US High School Economics class. Argentina: has Javier Milei proved his critics wrong?](db6bbc5f-089b-4c06-8dfc-2b61fd29ee39.md) · *ft*
 - [Politics class: Property magnate Nick Candy joins Reform UK in latest Tory defection](d11aa402-e91c-4700-8619-e057f23ba92a.md) · *ft*
 - [Scholz hopes to lose confidence vote while Putin spins in annual phone-in](c64443ef-5619-4fc9-9c3b-067de382e8b5.md) · *ft*
 - [Russia pulls hundreds of troops out of Damascus](6782dbd1-39cb-48b4-8b94-92925dbd60d5.md) · *ft*
 - [Storm-hit Russian petroleum tankers trigger fears of fuel spills in Black Sea](93865998-e04a-468e-9adc-101674448577.md) · *markets*
 - [Economists trim Fed rate cut estimates on fear of Trump inflation surge](50ec8049-58ca-4a8f-abe5-9036a0cb0317.md) · *ft*
+- [FirstFT: Economists expect a more cautious approach from Fed](46f5b8bb-cfa8-42d8-b130-8bbce0b42888.md) · *ft*
+- [Economics class: Britain becomes first European nation to join Pacific trade bloc](c7c4aea8-f6f7-4288-9bb5-76d9884f4dcc.md) · *ft*
 - [FT Crossword: Number 17,921](91265202-03ed-4f7a-9a59-ae3ddbbecdc4.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](02de0828-0c15-4d63-b14f-95805c8eff7f.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](088986b6-234e-4516-9090-5fe917629322.md) · *ft*
@@ -48,18 +57,22 @@
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](12fb939d-a2d0-4996-9ac9-d22ec7950ee2.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](154d5ece-5764-498c-ba16-7653ca153b37.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](285d667e-03fd-42c2-803e-8fc06735e288.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](2a8b91a7-e39b-434a-b988-b80234987ddc.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](2b33f1ae-1f9f-4ae0-a38a-5a88f4041905.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](2cf8477b-ad76-422e-a0f9-929c2a6f5614.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](2ff90b1e-7c4d-486b-89ef-803dfa29e05b.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](3594fca6-28a8-4004-b31f-b0fe1f268a47.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](37254786-46fc-4f5e-a489-f3941eaf16d5.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](3a227bcc-eb63-455a-8bd7-087d691e18e7.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](3a4470b8-97bc-4731-b75d-1ad72782e1a1.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](3ba03628-18d9-4f9b-b5a2-cd6cdaeac0b7.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](54a62072-9192-43d5-86fc-077bd617b794.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](55a06728-2f5e-4d47-aff7-580d00244cf8.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](59bb718e-9e11-4df3-a3de-2c0a3c90893e.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](5dcc46f4-48e8-44df-9acc-f9ea735fd819.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](6978e705-24ca-4868-bbe6-9687057aa574.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](6e1ea18e-17df-490b-8c65-aeec4cf85b4a.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](71623eec-d7a6-49b8-90dd-e3a6f6f7eed5.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](761d5162-32a0-4749-b94d-be83063c19e6.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](7d2bbd97-fad1-4aea-9b59-514aa499b720.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](8caaa20b-033a-4081-8a99-d8f20d1d94b4.md) · *ft*
@@ -67,10 +80,14 @@
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](a9ebd4da-653c-4bc7-8e83-056e7256ac86.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](b2d6d64d-00dc-4eb3-8932-182fc93033e4.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](b4657c29-e523-4c84-82a8-f1e1ba6668d4.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](b6a6b8d5-5d1b-4700-9a63-2dab900ede5b.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](b9dda90d-1f01-4eb7-8422-a6a2e9450534.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](bdc4cd2c-6502-4383-bc49-919de1535151.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](bfcd0b84-e2b9-46dd-b042-a60e7b296e43.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](cdd9f143-f9f2-44ec-b9a3-f06ffff06eba.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](d7585545-99c9-446f-9047-e530784b609f.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](d7e7ee57-b833-48dc-8d02-98bd4813b265.md) · *ft*
+- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](d891c03a-22ff-46a5-880b-36a8996ee43a.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](e8e9f7ec-8cfd-414d-a844-3d4a87396977.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](f27895c5-b5d4-437b-ba45-af73570879cf.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](fd1dcc1a-ee94-4737-ab16-27fa9f888992.md) · *ft*

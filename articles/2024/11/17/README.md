@@ -1,9 +1,10 @@
 # 2024-11-17
 
-46 articles · [November 2024](../README.md)
+48 articles · [November 2024](../README.md)
 
 - [Sunday Number 67: World Puzzle](f2832a10-1c69-43b3-bcda-0c149484da86.md) · *ft*
 - [Behind the Money: Wall Street, tech and energy during Trump’s second term](0e663e47-26c1-459c-8c1f-eb2754e999ee.md) · *ft*
+- [Short cuts: Orient Express takes to the seas, Bluey goes to Brisbane](80ea1687-e027-4479-a26c-78fa48a77f71.md) · *ft*
 - [Strike threat puts focus on Northern Ireland’s ailing health system](5daa6f0d-38b1-4af7-8016-1a97d8c0231a.md) · *ft*
 - [Car transporters face big costs and fines from German safety standards](9b5ea7fd-d8a1-4cb9-add1-3c9392c9c921.md) · *ft*
 - [Trading assets at US banks cross $1tn for first time since financial crisis](d91b3a6a-583e-486e-af03-8b977449f118.md) · *markets*
@@ -22,6 +23,7 @@
 - [Novo Nordisk readies trial results for next-generation weight-loss drug](9d11fc71-6604-4924-a817-fa792ca0534d.md) · *ft*
 - [Air freight groups and airlines rush to increase flights out of China](4fd43f86-a143-409f-912b-eb1038736aef.md) · *ft*
 - [High-style hotel restaurants for holiday feasting](42308597-5c5b-4132-9645-4cf9d48eb114.md) · *ft*
+- [‘They don’t understand business’: corporate Britain cools on Labour](c592200a-772f-4c47-902c-b13f4753852e.md) · *ft*
 - [Dangote seeks billions to boost crude supplies at new Nigerian refinery](27ccee49-490c-4657-a700-8ebc4fd8d45e.md) · *markets*
 - [Restart of Three Mile Island tests US appetite for nuclear revival](b90f6e21-bb8d-4606-9e5e-c4acb56b86ce.md) · *ft*
 - [The peacekeepers under attack in the Israel-Hizbollah war](cf9eaffa-15d2-417c-b815-61c92d094c8f.md) · *ft*

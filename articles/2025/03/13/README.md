@@ -1,10 +1,65 @@
 # 2025-03-13
 
-6 articles · [March 2025](../README.md)
+61 articles · [March 2025](../README.md)
 
+- [Letter: Cuts to energy projects would be shortsighted](22e90afa-43e9-4c11-a4a4-accd3075423c.md) · *ft*
+- [Nvidia’s rise in the age of AI | FT Film](a7a1a488-3bcf-4f25-83ec-01e541a22ca1.md) · *ft*
+- [Germany’s stagnant economy dents investment in consumer start-ups](b5b2dc5e-156f-429c-bea3-215afc6eb93d.md) · *technology*
+- [Theft — Abdulrazak Gurnah’s story of lives entwined and divided by love](d3027400-64d4-464d-85bf-ed962d184690.md) · *ft*
+- [China’s obesity crisis is big business](8f05d97a-acfd-4514-84d4-07f03ffc9eeb.md) · *lex*
+- [Who needs revenue when you’re a multibillion-dollar AI start-up?](12216b80-2f99-44b3-9898-a099e4b0d991.md) · *technology*
+- [New Zealand modern: architecture connecting with the landscape](c33e9a41-c6ea-4037-a304-5ec68e24dfd2.md) · *ft*
+- [Big budget Saudi TV series stirs controversy in Middle East](abf5fbfc-7b9c-4e5d-b2d6-e6cccc78539a.md) · *ft*
+- [Boss of bankrupt Northvolt urges Europe to invest in homegrown battery sector](0d999693-c6a1-441b-8718-6eff07b9cab6.md) · *ft*
+- [Industrial strategy turns from green to battleship grey](e40a6309-9691-456c-bb57-d9774dd7c336.md) · *ft*
+- [Beware America’s fake fiscal conservatives](6ee0fcad-9933-4e10-aefc-29f231110d95.md) · *ft*
+- [US junk bonds slide as Donald Trump’s tariffs spark economic worries](5d95d3d4-188e-48a0-8555-c61b1e04a14f.md) · *markets*
+- [Founders Factory: helping connect start-ups with the right investors](eedcf2a6-dd8e-4eee-84a9-f34e420bd3d0.md) · *technology*
+- [JR is a street art sensation — but his market value remains an enigma](3dcc69dd-8ae3-4c11-960c-433867805b1e.md) · *ft*
+- [Would $50 oil really be good for the US?](95ea3a44-ae18-4763-b45d-47f113c9a549.md) · *markets*
+- [What if Ukraine decides to fight on without America?](4238154a-41a9-4063-ae56-72996cce412c.md) · *ft*
+- [The best men’s bags, shoes and kit](c45f4464-aa3a-45b6-8bdf-c76239a1e3dc.md) · *ft*
+- [Consultants warned Aberdeen boss against Abrdn rebrand](6fe7c477-c66c-48d6-be45-4485977b9d9a.md) · *markets*
+- [What Japan can teach the US in an age of boycotts](a9d45e75-9d49-4a58-8eac-0be2b5676531.md) · *ft*
+- [Trump policies a ‘welcome’ wake-up call for European climate tech](ff393104-e4c9-46e0-9e82-760dd3eb5061.md) · *technology*
+- [BAE in early talks with Japanese groups to collaborate on drones for fighter jets](17510dfb-137a-4ca7-ad60-426e2714cf19.md) · *technology*
 - [Inflation: don’t cheer yet](00643d3e-de31-47d4-9561-81373a5f0eca.md) · *unhedged*
+- [Transcript: Europe’s response to the threat from Trump](e50c7347-f42f-44fd-a739-d4a9ff91532c.md) · *ft*
 - [FTAV’s further reading](86912a1f-6195-4400-92b7-77bd1107a204.md) · *alphaville*
+- [Nato’s Rutte meets Trump with Europe’s security on the line](63dbd391-fff1-4653-8fc0-a96c6afadbc5.md) · *ft*
 - [small caged mammal confessions](f1cb96b2-00db-4baf-bec5-14b8e2765053.md) · *alphaville*
+- [The argument would-be reformers haven’t yet made on cash Isas](90e27f6f-a957-4b01-a89f-424bc0041ea3.md) · *ft*
+- [Russia says its forces have retaken key Kursk town of Sudzha](5eb0534f-b691-4e3c-bbf1-21632db6e504.md) · *ft*
+- [The hidden alpha of corporate websites](6774c20c-aadd-4b3b-b90c-088c1341aa81.md) · *alphaville* (markets, technology)
+- [Tips from the top: Iré Hassan- Odukale’s favourite Lagos eateries](552a5bd6-4570-492d-aaff-7471d88aa004.md) · *ft*
+- [Europe must be stronger together](45083bd7-6bd4-4d54-826e-dcc5901c3962.md) · *ft*
+- [Keir Starmer to abolish NHS England](b95d07eb-f77c-4c42-aee6-c6757214897e.md) · *ft*
+- [Bridge: having counted tricks, focus on means to enjoy your establishment work](4c39df51-3845-4be9-8684-88578693ab98.md) · *ft*
+- [Trump backlash offers Starmer a mainstream moment](96d11073-7bcd-4b37-9daf-09988c9a3580.md) · *ft*
+- [Inside the world of turbocharged turnkey homes](6a06d614-8dc3-42fb-84b1-434730270eab.md) · *ft*
+- [Adolescence TV review — bruising child murder drama bristles with outstanding acting](4d734171-9812-4133-b2ec-3900478c3dab.md) · *ft*
+- [Taiwan’s president seeks to bring back military courts](e127fcd3-0a7e-4cdc-8b15-78df77d9abbc.md) · *ft*
+- [Black Bag film review — Michael Fassbender and Cate Blanchett spy suavely in hyper-polished thriller](08ff56c1-a7ea-4b65-94a1-c95a6c95aa32.md) · *ft*
+- [Since Trump’s victory, SpaceX is either up 50% or little changed](14fa4216-a5e7-45ab-bbc6-f49123825bca.md) · *alphaville* (markets)
+- [It’s time for Europe’s deep tech companies to go big](942d37f4-9d34-47e7-86a1-6925cfbbf9f8.md) · *technology*
+- [Brussels proposes collective arms purchases for EU member states](29145854-13e8-42a6-b2e0-eeb786c8b55e.md) · *ft*
+- [Western unity is still on display in Bosnia — but for how long?](a2966bc5-fc46-42c5-b07a-381de62624eb.md) · *ft*
+- [Russian captain held by UK police for longer over North Sea crash](dc7ba3bf-906e-4b2f-a8a6-292b87c6a720.md) · *ft*
+- [Donatella Versace steps down as creative director of namesake fashion house](a672dd8d-f654-4e28-b924-3c507b672cca.md) · *ft*
+- [Five ways Europe can boost growth — fast](15316303-9031-450b-81e0-364a567aa655.md) · *ft*
+- [UK statistics agency delays release of trade data after finding error](61679d49-2b87-45ef-8fa2-1b76e393aed4.md) · *ft*
+- [Sir Keir Starmer suffers cabinet uprising over UK spending cuts](7a5c1d18-e23b-4ed9-b94f-84ab4f9aedc3.md) · *ft*
+- [White House withdraws nomination of vaccine-sceptic pick to head health agency](583a6b15-d8cb-4537-b3bc-c4c4ac14737e.md) · *ft*
+- [Opus film review — John Malkovich turns mysterious pop star in hip horror](73991dc6-ea2b-4c71-8988-50d3f5d5216e.md) · *ft*
+- [Sister Midnight film review — singular and stylised story of Indian self-liberation](991c62b9-2d36-48cf-a8ca-20e8d85de40c.md) · *ft*
+- [Central bankers vs robots](1cd36240-425a-4ba7-b660-de0ac707f626.md) · *alphaville* (technology)
 - [Wall Street’s S&P 500 tumbles into ‘correction’ on fresh Donald Trump tariff threats](86602382-6f6d-4d60-86f4-9558f8b75e22.md) · *equities*
+- [From daring invasion to rapid retreat: the end of Ukraine’s Kursk gambit](f3b3d3f9-2c55-45f4-a11d-2e12feeb1018.md) · *ft*
 - [Romania’s contentious ban on a far-right candidate](117ba35d-676d-4050-8af3-7717496031dd.md) · *ft-view*
+- [Tulip Siddiq used fake signature to transfer flat to sister, Bangladeshi prosecutor alleges](d6f60fd3-ba80-48d3-b053-21b0eef7904c.md) · *ft*
 - [Drugmaker merger turns the page on a dark chapter of US history](8d4265f3-9a30-4b52-ba0f-6eafd366b55e.md) · *lex*
+- [Tesla warns Trump administration it is ‘exposed’ to retaliatory tariffs](605295c5-dc8f-4247-ba35-8036b5058915.md) · *ft*
+- [Make America Gyrate Again](6a0a142b-520c-4b70-98c1-1a01f972cc0b.md) · *ft*
+- [Donald Trump’s son talks golf not politics in meeting with Scotland’s first minister](9641c5f5-3369-469f-9f7e-5e17ab34ebc2.md) · *ft*
+- [Judges order US government to rehire thousands of workers](594a4cc3-e7bb-43a3-8430-7fd6b80cd0f6.md) · *ft*
+- [FirstFT: Vladimir Putin pushes maximalist demands in Ukraine talks](7fb0716b-840b-4f3e-abff-ce54590cf9db.md) · *gillian-tett*

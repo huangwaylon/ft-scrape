@@ -1,10 +1,11 @@
 # 2024-10-20
 
-78 articles · [October 2024](../README.md)
+79 articles · [October 2024](../README.md)
 
 - [Former general Prabowo takes helm in Indonesia](659720d6-e2f9-4322-8825-7980ef1a167c.md) · *ft*
 - [PwC offers ‘managing director’ title to retain staff who will not be partner](c5d22b8b-2d1a-4b33-95c6-6e673e215f68.md) · *ft*
 - [Home insurance premiums to keep rising in ‘difficult year’](cd7ae470-6c9f-4cb2-a1df-2992b1c557f0.md) · *ft*
+- [Nikon seeks to diversify beyond cameras and chips amid geopolitical tensions](57ee8ad8-0610-45c8-ad9d-216e94ae2f9b.md) · *technology*
 - [Collapse of construction group ISG halts urgent work on UK prisons](da53ade2-1a2d-4111-8feb-f87cd4fbb273.md) · *ft*
 - [15 woolly buys to welcome in winter](6688ff12-29aa-4691-bffd-36f3d44f9032.md) · *ft*
 - [If you cough, you’re off](d79cac3a-799a-4983-93ea-6ad167a8eaf9.md) · *ft*

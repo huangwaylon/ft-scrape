@@ -1,6 +1,6 @@
 # 2024-10-31
 
-182 articles · [October 2024](../README.md)
+188 articles · [October 2024](../README.md)
 
 - [Letter: Why NHS corporate turnarounds always fail](57204e27-afd1-42cd-9312-bbfe66c4a018.md) · *ft*
 - [FT Crossword: Number 17,882](22429bd9-fede-4b82-bdea-73b3859d678e.md) · *ft*
@@ -41,12 +41,14 @@
 - [Making sense of sentiment](6ecefd5c-52db-4092-9060-6fa1df1678c5.md) · *unhedged*
 - [North Korea conducts longest-ever intercontinental ballistic missile test](3bcb5ed0-0947-4d38-a3df-7579ca6bf365.md) · *ft*
 - [Shell is delivering on promise of ‘consistent’ returns, says chief executive](358728ad-f69b-48f0-99f7-bb5943314110.md) · *equities*
+- [Stellantis hit by sales slide in US and Europe](d7983afb-b88e-46c9-a15a-9af125b35e5f.md) · *ft*
 - [Bank of Japan holds rates and delivers cautious guidance](5c609e66-e8e6-4b2d-af0b-3202af50912d.md) · *ft*
 - [TSMC on alert and Singapore on the rise](fb80b67d-87b6-4aec-af1f-e656d71afd28.md) · *technology*
 - [National insurance rise set to hit lower-paid UK jobs hardest](ab31ca99-4c15-4427-999b-2cbefd284b84.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](02c5bf83-4036-48ce-a3e2-02db39f29c6b.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](038a6e50-f401-4654-a0a8-8332840966a4.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](04e70b91-9595-4e91-99c5-29d51792a448.md) · *ft*
+- [Budget reaction wrap: a day of fallout after Reeves’ speech](0e340c5e-4eb8-41eb-bff5-888935562fe1.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](1d444b03-eeac-44a5-a541-2cf52ee4bacf.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](2546eba5-1a72-4129-ab41-b3caeb0a8223.md) · *ft*
 - [Budget reaction wrap: a day of fallout after Reeves’ speech](282edd89-bc2e-4f6f-9b79-d81e39def53a.md) · *ft*
@@ -101,6 +103,7 @@
 - [Jonathan Coe’s The Proof of My Innocence — the nation in a state](f3ab17ad-2b6a-4d48-98e1-7a85b824fa24.md) · *ft*
 - [Trump fears overshadow US offshore wind gathering](d0630a85-a4c8-4af7-bc6e-7d2f19ee2c8d.md) · *ft*
 - [There are just a few spaces left at our NYC Pub Quiz. Did we mention the prizes?](1300ae29-3235-4601-b778-ec30f69be4dc.md) · *alphaville*
+- [Estée Lauder shares plunge as China sales slump prompts dividend cut](044e6925-0a31-4f97-9bbc-9176554e64b6.md) · *ft*
 - [Democrats braced for jobs report blow ahead of election](9ace4635-d71e-4d19-a385-5bd84dcc30e6.md) · *ft*
 - [Cyber security companies are thriving — even when they fail](db6a3baa-5d0d-4bbd-a23e-7ea5b3c3c5f7.md) · *technology*
 - [EU fines world’s largest generic drugmaker Teva for hindering competition](17da3c62-d901-49b3-bf40-14742177a31f.md) · *ft*
@@ -110,6 +113,7 @@
 - [Hong Kong cracks down on how banks and hedge funds discuss block trades](a61073c2-5bc0-42b5-8b09-2086f97b049c.md) · *markets*
 - [Smith & Nephew cuts outlook on China weakness](7af46548-c309-4343-b26f-f2a799f579c3.md) · *ft*
 - [PCE inflation confirms US disinflation on track](43096cec-559a-45d7-8772-ddb67b009e3c.md) · *ft*
+- [US High School Economics class: Elon Musk unveils Tesla’s ‘Cybercab’ robotaxis](360b68c7-a94b-452a-837f-df0e4d83ed62.md) · *ft*
 - [The start of a new round of gilt market carnage?](56d119c1-22e5-41fe-8acf-fb12ccaf3aae.md) · *alphaville*
 - [FirstFT quiz: the week in news](3a8af563-cb53-4d53-9c17-0b2b2c40cca9.md) · *ft*
 - [‘Satoshi Nakamoto’ says he also designed the Twitter logo](5e5968fa-48a0-4454-9408-5244869c724a.md) · *alphaville*
@@ -141,6 +145,7 @@
 - [Magnificent 7 report](524d5c90-c4c6-4ff9-9073-c2904b5ff34b.md) · *technology*
 - [Ukraine and US warn Kyiv’s troops could face North Korean forces ‘in days’](9cf42928-f9bd-4f95-b0af-3a1b8cd90fa4.md) · *ft*
 - [AI demand drives growth and higher spending at Amazon’s cloud business](7e41c36c-d21e-4a09-b969-5cf73fde7004.md) · *markets* (equities, technology)
+- [Apple cautious on holiday outlook as it starts AI rollout](0afc54e1-7431-466a-a242-81117f1675ba.md) · *technology*
 - [Intel takes $18.7bn in restructuring and impairment charges](25bcdce8-15b9-4116-ab7f-d16a964f01be.md) · *technology*
 - [Transcript: Magnificent 7 report](507cce98-d99b-4bbe-a27c-48a8706472ce.md) · *ft*
 - [FirstFT: Media groups prepare for election night disinformation](2e40f5ec-90cf-4503-85ee-c210921937fc.md) · *ft*
@@ -151,6 +156,7 @@
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](13d655eb-e914-466d-bb1f-e3540e85fc2f.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](14ff0994-e5b5-4827-9387-cda642b07416.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](2fc2b0f8-3eef-488f-ad57-7e94cd3f14e3.md) · *ft*
+- [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](33cb9172-cba8-4091-873f-a689672e232d.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](424ef8e3-6057-4821-80f7-33b34a9aed2e.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](45ea80f6-d43e-4d48-869c-ce77b27a6ca2.md) · *ft*
 - [News updates from November 1: US says Russian actors are behind election video hoax; Moody’s says Budget creates challenges](48f506d3-5f9d-4017-a4f8-dc126c379f52.md) · *ft*

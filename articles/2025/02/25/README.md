@@ -1,19 +1,84 @@
 # 2025-02-25
 
-15 articles · [February 2025](../README.md)
+80 articles · [February 2025](../README.md)
 
+- [FT Crossword: Number 17,984](dcf1e87e-2f6a-4212-a237-83596d63decd.md) · *ft*
+- [Creative industries protest against UK plan about AI and copyright](38585a82-cffd-4144-9969-82e94cbb2168.md) · *technology*
+- [UK to name and shame social media groups in online misogyny crackdown](f7dd40ea-7556-42ab-aea3-855ba112a2cc.md) · *technology*
+- [Letter: Trains offer cold comfort](843c8c8b-6233-439c-b9b8-6863bb859ab2.md) · *ft*
+- [Letter: Citizens’ assemblies have been a disappointment](f584edf3-d41c-49ab-ae16-cffabcbb7707.md) · *martin-wolf*
+- [Letter: Refugee plight requires greater sympathy from all](127be76e-ff4a-4941-9456-cfa8aa3476b2.md) · *ft*
+- [Letter: Time to rid Washington of the deep-state scourge](ee88029c-6631-4db7-888b-2c7edfeb1780.md) · *martin-wolf*
+- [Letter: As easy as printing money](f2bcec0b-fa92-44a9-9cc5-cf018c73ecab.md) · *ft*
+- [Letter: Religious values won’t generate more babies](753a7489-d6dd-4a22-8c27-41152a038a77.md) · *ft*
+- [Germany’s debt brake problem](fced1ef3-bfd5-4eed-8038-4b53e3debdf5.md) · *ft*
+- [Correction: Gor­don Brown](a96517cf-49c4-436d-93a6-a1d93c94088d.md) · *ft*
+- [Musk emails federal employees to justify their workloads](c1a381e5-032d-4e3e-8ab3-31258f22e49b.md) · *ft*
+- [Huawei improves AI chip production in boost for China’s tech goals](f46b7f6d-62ed-4b64-8ad7-2417e5ab34f6.md) · *technology*
 - [Japanese trading house shares surge after latest Warren Buffett endorsement](431a648e-851e-49f7-a37b-e862f4c19474.md) · *equities*
+- [The twisty tale of India’s Religare](03a9973d-0a9d-45cd-abec-a21a636a607f.md) · *ft*
+- [Transcript: Germany’s debt brake problem](d6de0a1b-60ea-4f9b-80d7-6ab8c53d7ffb.md) · *ft*
+- [Europe must cut electricity taxes, warn Iberdrola and EDP bosses](820543cf-a41f-4fbb-a887-0330f07d1b8f.md) · *ft*
+- [Captain America: not so brave new world](73abda2a-8998-44b9-a1f9-0010fa16bd9c.md) · *ft*
+- [Transport for London calls for new cash to replace 50-year-old trains](7397b9d8-4677-497c-a10a-2ba10f1e489f.md) · *ft*
+- [Those Passions by TJ Clark — exhilarating essays on painting and politics](e1ec246e-f97a-46eb-aded-f67c0261a7a5.md) · *ft*
 - [The London Stock Exchange has been left behind by its parent](39655c62-b87d-4a7c-8e8b-ae617218ff9d.md) · *equities*
+- [How we made it: Glaciers shrinking](f84a740a-2cd2-4477-8586-f0a762d10b48.md) · *ft*
 - [FTAV’s further reading](5b115845-3075-4ce5-92dd-1e5ac934997f.md) · *alphaville*
+- [Israel and the Palestinians: The Road to 7th October TV review — the path to peace not taken](2691dde4-c84b-4237-a90e-84d099a39e6e.md) · *ft*
+- [Saudi Arabia quietly steps up releases of political prisoners](96e9b7df-5bd9-44ac-9436-6aa8aca6d922.md) · *ft*
+- [Whatever happened to the great truck driver shortage?](f3202bc8-d53f-42a9-b434-2e6ca7be2d69.md) · *ft*
+- [How will Germany’s Friedrich Merz build his coalition government?](fb8917eb-6610-4904-bb78-6d5b0898d333.md) · *ft*
 - [D1 Capital’s bet on European turnarounds aids its own recovery](df70e7b5-f4ac-4ec7-b466-8b7950801ee9.md) · *equities*
+- [Thoma Bravo targets European software bargains with new €1.8bn fund](e83e6313-548a-4b02-ae8d-41dba8701419.md) · *markets* (technology)
+- [Producers braced for glut of palm oil after Indonesia curbs exports](6e545a85-6c69-4e02-8775-eba5c19c9f36.md) · *markets*
+- [US defence groups miss out on global stock rally amid Trump’s Pentagon cuts](1ea4a5d6-c8a9-4a87-8e3a-9a7c084d1a77.md) · *ft*
+- [Ghana’s new president seeks to overhaul $3bn IMF deal](82209d29-f2e6-4cba-8568-0597abec9744.md) · *ft*
+- [BP to abandon pledge to cut oil and gas output as chief fights for group’s survival](881b330f-2564-4a5d-b115-45555ac8c8e4.md) · *markets*
+- [Top London-listed groups plan US-style CEO pay](ef5c0907-6a01-41bc-ba04-1547fc093037.md) · *ft*
+- [The Russian over-50s fighting and dying in Ukraine](fd2f5c67-9705-495a-8a30-622dc8f55143.md) · *ft*
+- [Transcript: Martin Wolf talks to Richard Baldwin — What’s the future of global trade?](1b83b8e0-4831-45c6-826d-34fcb18fb267.md) · *martin-wolf*
 - [Bain Capital, Chemring and the big-bang theory of M&A leaks](6683d493-e7b3-41db-a8fe-7db1e03a63ce.md) · *alphaville*
 - [Investor sentiment vs consumer sentiment](9734000e-b63f-4729-85f3-49561cba0801.md) · *unhedged*
+- [Police to crack down on theft with help from ‘find my phone’ apps](d3c7a022-3fdc-4087-a399-ba1d8cfc0c4f.md) · *ft*
+- [Britain’s household energy bills to rise from April](93d15fe3-c174-469a-9008-57908973ce6e.md) · *ft*
+- [Unilever ousts chief Hein Schumacher after less than two years](9e20fe8f-129d-4f41-b7ed-abf963dc6ba1.md) · *ft*
+- [New Tips ETF aims to solve the funds’ Achilles heel](da956b7d-b492-469b-8609-fde1d07cbc14.md) · *markets*
 - [Apple succumbs to Silicon Valley’s numeric affliction](844f6429-d68f-4d50-8b57-59acbb09c67d.md) · *lex*
+- [Tanya Ling goes wild with Feldspar ceramics’ blue line](bbc26454-effa-4a46-abdd-19c003e3567e.md) · *ft*
+- [NHS chief Amanda Pritchard resigns](7137e62c-e4fa-4353-92a9-9ddb16a9e405.md) · *ft*
+- [David Lammy hosts UK-Japanese private business roundtable](00e67673-0f6c-4ae4-b20e-b1ad657b16bc.md) · *ft*
 - [Will a ‘user fee’ on US Treasuries actually work?](71fbd39e-dab4-471b-917d-c524e4ee3cef.md) · *alphaville*
+- [UK firms must ‘get on with’ investing abroad, says City of London mayor](14ee5544-5f02-47b5-bacb-45ce31572f18.md) · *ft*
+- [Slowdown in Eurozone negotiated pay expected to continue in 2025](d35d2490-3f4c-4523-8eb5-8c3e4b03a087.md) · *ft*
 - [Why are all my cryptos down?](c3259063-8b35-4a04-b571-0eaf78146830.md) · *alphaville*
+- [Hot Property: five homes owned by film stars](9f732059-2f78-4944-964c-68315c19c240.md) · *ft*
+- [Battery storage: a ‘quiet revolution’ in the energy industry](204d7aad-3cfd-44b2-9b27-fa7b60743b35.md) · *markets*
+- [Chegg sues Google over claims AI search tool blocks user traffic](a5cf261b-0158-443f-8504-7a6b2264ea5d.md) · *technology*
+- [UK’s Best Employers 2025: interactive ranking](644e1c4f-372b-46e9-93cd-5b44a3910575.md) · *ft*
+- [Joachim Nagel calls for reforms as Bundesbank suffers €19bn loss](35f3afc4-d3f8-499e-84af-50cee095d39b.md) · *ft*
+- [LNG demand to jump 60% by 2040, Shell forecasts](40b73699-236d-430c-b329-8121ff6d356e.md) · *markets*
+- [How to kill the Fed’s independence](28d01c79-7d49-46ff-b666-9b6e0bdaa716.md) · *ft*
+- [US bond yield slide hits dollar](3e3b0ebb-e91c-4609-83a0-c9ba4a9ef74b.md) · *markets*
+- [Germany’s AfD brings ‘friendly face of National Socialism’ into fold](81b967f0-997a-416d-aabc-a17e85c521d0.md) · *ft*
+- [US breaks with UN and G7 allies over Ukraine war measures](b7787a31-b6a2-4b9f-ab39-76e27022daf2.md) · *ft*
+- [Emmanuel Macron ‘turning point’ on Ukraine lacks Donald Trump commitments](983becc0-4604-4f0a-82de-10746af8d51a.md) · *ft*
 - [Unilever’s abrupt CEO switch exposes risks of short tenures](725f9e7f-7a20-4c6a-97b1-3b318684c1e6.md) · *lex*
 - [Chinese tech firms take two steps forward, one step back](fa701d85-ecea-44c6-90b0-3d7ce1dc6ddb.md) · *equities*
+- [Blackstone and Omers look to offload healthcare groups in multibillion-dollar deals](d3f54b68-b609-42e3-b7ec-a104c7b26f75.md) · *markets*
+- [White House official pushes to axe Canada from Five Eyes intelligence group](2dfa3c11-64a7-49f6-83df-939b8d1cfb8e.md) · *ft*
 - [US stocks fall as consumer confidence sinks most in four years](b505f510-c902-480f-84c9-f38a58937a3c.md) · *equities*
+- [‘Everything has changed’: UK embarks on biggest arms drive since cold war](9d8c761f-c4c2-483e-b6e3-82ed6f0bc561.md) · *ft*
+- [The Almeida’s Otherland asks what it is to be a woman](f22a57d6-9733-428e-8ad6-a006d553800d.md) · *ft*
+- [Iechyd da (cheers) to the Welsh distillery scene](0a2e5daf-caa3-461d-bc6c-7465887a0ebb.md) · *ft*
 - [The US is now the enemy of the west](b46e2e24-ca71-4269-a7ca-3344e6215ae3.md) · *martin-wolf*
 - [Encryption ‘back doors’ are a bad idea](186a9bb6-9e62-47ce-b974-ce52a2d73e9f.md) · *ft-view*
+- [Ukraine agrees minerals deal with US](1890d104-1395-4393-a71d-d299aed448e6.md) · *ft*
+- [NHS chief’s shock resignation puts focus on Streeting’s vision for health service](860de59f-2268-4674-b64b-5c32ff4aa00f.md) · *ft*
 - [Vibrational movements in the market](3bb0c220-0968-4760-a6b2-933b5cfdf901.md) · *equities*
+- [UK suspends aid to Rwanda over eastern DR Congo conflict](9b5abdb9-54b0-41b4-ab13-d3a714cff7d5.md) · *ft*
+- [US orders probe into copper dumping, opening door to new tariffs](fd1f5a11-4e67-4fd5-9e08-da997a2efcde.md) · *markets*
+- [White House to choose which reporters get close access to Donald Trump](30e66873-312a-4a02-8fc4-991451ba2021.md) · *ft*
+- [FirstFT: Ukraine agrees minerals deal in bid to improve US ties](b9b8c3aa-8009-4833-9bba-3a1efc074994.md) · *martin-wolf*
+- [Transcript: Vibrational movements in the market](2ff7203c-ffac-4123-9aa0-b6ae18c193d7.md) · *ft*
+- [Argentina’s Javier Milei to bypass senate to name supreme court judges by decree](d5a3c81a-a6a9-416d-8a69-29f45e43cb2f.md) · *ft*

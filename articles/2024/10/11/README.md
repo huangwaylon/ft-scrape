@@ -1,6 +1,6 @@
 # 2024-10-11
 
-117 articles · [October 2024](../README.md)
+118 articles · [October 2024](../README.md)
 
 - [Letter: Ministers have to mitigate effects of renters’ rights bill](c466bcbd-8984-4ed9-8228-2cb937b02617.md) · *ft*
 - [Letter: Part of VP’s path to victory requires non-voters to vote](0c8f510b-11cd-47b9-a45e-9a9bc137c21e.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: California legislators not equipped to rework AI law](f63662a5-0f2e-4607-a04f-f4a11c84c40c.md) · *ft*
 - [Letter: Indian’s mocking quip on that imperial sunset clause](c87bfc49-8bf1-48f1-a09c-b29c5773c0b9.md) · *ft*
 - [Letter: Ordering foreign books in Japan is a postcode lottery](2c3b6788-e434-4eb2-9504-e2d7c153c819.md) · *ft*
+- [Letter: Let’s make the Bretton Woods insti­tu­tions fit for pur­pose](47a10e62-6939-4632-bac8-ca6fccb883ef.md) · *ft*
 - [Barack Obama says Black men’s support for Trump is ‘not acceptable’](a588ae5f-76a7-456e-bd46-649a402eef59.md) · *ft*
 - [‘Cutting leeks’: Beijing sparks a retail stock trading frenzy](7e7fbf9e-b787-479e-bfcd-f5d9f3908d29.md) · *equities*
 - [Debt investors resigned to backing private equity dividend recaps](24a47b4b-760a-4882-b1d8-92e5fbcd855a.md) · *markets*

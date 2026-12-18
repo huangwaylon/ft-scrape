@@ -1,16 +1,213 @@
 # 2025-01-29
 
-12 articles · [January 2025](../README.md)
+209 articles · [January 2025](../README.md)
 
+- [FT Crossword: Number 17,961](5f6fcc79-b347-4064-9b72-0d27c793ea4f.md) · *ft*
+- [Overnight sensation DeepSeek challenges US AI](9ae05f36-0326-4403-b8ef-f0d306d9bc93.md) · *ft*
+- [Transcript: Finale — How work has changed since we started this show](0c573f81-f1a8-4c86-baff-ed3875c316e6.md) · *ft*
+- [Letter: ‘And where they make a desert they call it peace’](45526a8a-fcf1-40c3-9269-e0426ae7a664.md) · *ft*
+- [Letter: Why an NGO’s admonition of Israel is unjustified](4d6fb4b9-46d2-478f-a8e9-6a5eeeca3b64.md) · *ft*
+- [Letter: With grief, the hardest decision is when to let go](9697fff9-1759-4783-ae5c-8c4c5deaaa9b.md) · *ft*
+- [Letter: Food’s long, hard journey to the supermarket shelf](d037cab9-2c01-45ad-a1b4-636c23ab28fe.md) · *ft*
+- [Letter: UK pharma groups try to have their cake and eat it](876658f2-02a0-4b89-adec-5659c8f48911.md) · *ft*
+- [Letter: No easy, quick fix to problem of world hunger](cb019a0e-faa5-41df-ad58-79c6ed4a35d3.md) · *ft*
+- [Letter: Time for the style guide to bin the phrase ‘non-lawyer’](8652471a-d1df-41fc-aa97-983306138c92.md) · *ft*
+- [Sony announces new CEO in leadership overhaul](2a80623f-803d-424c-9c72-7b31b198266d.md) · *technology*
+- [OpenAI says it has evidence China’s DeepSeek used its model to train competitor](a0dfedd1-5255-4fa9-8ccc-1fe01de87ea6.md) · *technology*
+- [Police say 30 killed in stampede at Indian religious festival](c892844c-2902-4644-8e2d-8a7e9c11faa5.md) · *ft*
+- [Mexico faces a deficit – and Donald Trump](dac87ec4-0efb-4ca4-8e1b-3fc3cc6e3ec7.md) · *ft*
+- [Duping is the sincerest form of flattery for Charlotte Tilbury](609a28c2-2d74-4368-a1cc-952003e699a9.md) · *ft*
+- [Build a global genetic database — ‘stolen’ children deserve it](40ab4ba8-d57b-4eed-b71c-81a54346926a.md) · *ft*
+- [Donald Trump’s commerce nominee Howard Lutnick accused of conflict of interest](25f79264-0557-49c3-bf8b-a645f63482d0.md) · *ft*
+- [DeepSeek threat exposes guesswork on AI power demand, says IEA](0cc897c2-e12d-4143-81ff-e56c5381a5a1.md) · *technology*
+- [Hot Property: five homes in New Mexico](89dbb79d-aac6-4bcc-b421-9c0ee667030f.md) · *ft*
+- [‘Anti-woke’ vs industrial push: Australian voters face stark choice](888bc0a9-7129-4950-8acc-d1412d230aec.md) · *ft*
+- [The baby gap: why governments can’t pay their way to higher birth rates](2f4e8e43-ab36-4703-b168-0ab56a0a32bc.md) · *ft*
+- [The lucrative business of airline loyalty schemes](85ddff1e-9552-4ff9-ae59-b688e2984d20.md) · *ft*
+- [The return of the (original) celebrity philosophers](7db1137d-a13d-4c35-aaaa-5c5666b3a1e8.md) · *ft*
 - [Tokyo stock exchange looks to protect small investors as buyouts surge](d0cdec16-b031-4e9e-8538-600d667e4e4c.md) · *equities*
+- [HSBC admits defeat](fd9dc167-d021-495b-96ee-3ddd73d1bbe3.md) · *markets*
+- [Can I continue to invest in my future wife’s company?](9acb65eb-ba7f-405e-b517-980a5c62cc8f.md) · *ft*
+- [Dismay at plan to cut back A-level maths support programme](aca9722c-27f7-44f6-9c67-81a33629a481.md) · *ft*
+- [Can Rachel Reeves boost the UK’s weak economic growth?](54529cc8-7bf6-425c-8741-042d4eb08af0.md) · *ft*
+- [UK hopes of security deal with EU hit by fishing dispute](3fb38bd6-c1a3-4ba7-80d7-290d4bea06fb.md) · *ft*
+- [Czech central bank head wants it to buy billions of euros in bitcoin](a3c06f8f-34ad-4065-bcf4-97670230824f.md) · *markets*
+- [Record number of CEOs leave roles amid activist pressure, research shows](60035617-51fc-4f27-a8b7-7feca39c9262.md) · *ft*
+- [‘Outdated straitjacket’: German debt brake dilemma to haunt next government](2e53e157-c766-4fc7-ac84-d06b58233346.md) · *ft*
+- [An insider guide to Miami’s craft cocktail scene](86c7c07d-3da5-49c0-913e-72eb8fca3152.md) · *ft*
+- [Transcript: Inside the Trump tariff debate](b05cb0d3-e7bb-4de8-9804-ae12b51e4d24.md) · *ft*
+- [UK ministers plan to subsidise EV loans to drive sales](6381ffbe-3d4b-4fdb-9a56-cf929b58cbfd.md) · *ft*
+- [Shell dominates carbon credit market as clean energy spending scaled back](b604eb15-56bf-4b03-b098-65a0e7bdbb9e.md) · *markets*
+- [Central Cee: Can’t Rush Greatness album review — is this UK rap’s best chance at global success?](75fdd63a-56ea-4924-bae8-15edb22389ae.md) · *ft*
+- [DeepSeek’s ‘aha moment’ creates new way to build powerful AI with less money](ea803121-196f-4c61-ab70-93b38043836e.md) · *technology*
 - [FTAV’s further reading](d61ba5cf-c20d-4256-a038-ec74e121a71a.md) · *alphaville*
+- [Why theatre director Eline Arbo has a fear of ‘vanilla’](e82cc609-8c06-4c64-8d2e-78061c052368.md) · *ft*
+- [Do investment trust discounts even matter?](2daa481c-ac3e-466e-b1fa-624a3dca5dbb.md) · *markets*
+- [Mass court appeal puts UK climate activism clampdown in spotlight](08b8a4d2-b395-4a81-b4e8-97749bc9fab2.md) · *ft*
+- [Federal Reserve set to repel Donald Trump’s calls for deep rate cuts](692aba10-5e1c-43ea-801a-e1d697aaef42.md) · *ft*
+- [Transcript: Mexico faces a deficit — and Donald Trump](1d9e8337-9159-4ef2-8a03-b66167ed4270.md) · *ft*
+- [Is big business hijacking the EU’s campaign against red tape?](598bd657-45af-4b2b-93b1-f9ffd6f0e0bb.md) · *ft*
 - [Big bailouts, bigger problems](221c34ab-079a-4198-b871-e02c64b9d445.md) · *alphaville*
 - [The AI ecosystem after DeepSeek](5b82cd02-983c-4bce-b1b4-3137d7897c3b.md) · *unhedged*
+- [Meta’s Mark Zuckerberg explores purchase of Washington, DC, property](93109ba4-b779-46dc-8370-0dd871fac82a.md) · *technology*
+- [ASML shares bounce as orders signal demand for AI equipment](a3a34274-f924-4199-a8bc-b3aa32c97f2a.md) · *technology*
+- [Nvidia shares resume fall despite gains in European chip stocks](68912f4f-c3a6-4ef7-9ca9-4f92a92600a3.md) · *markets* (equities, technology)
+- [Sales drop at WHSmith’s high street stores as it looks for buyer](a8e84cf6-b766-4116-9fc4-ecd2a4697ddb.md) · *ft*
+- [UK car parts group Dowlais agrees £1.2bn US takeover](1e5350a7-798b-4a17-9055-cc417af2b225.md) · *ft*
+- [Donald Trump to host Israeli leader Benjamin Netanyahu](f623c076-0623-460d-ab04-9d31fef817f8.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](1095a3b6-faaa-48e1-bd72-3d9cafbb115c.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](112d0a5d-9188-4057-914a-814956499b52.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](16b2a731-120b-4820-a49c-736cd80b432f.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](1c995640-c406-4714-acbc-32848193bfbb.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](22ef7df4-df2a-49b5-8725-7400e3776d8f.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](256295d8-60ff-4326-98af-4563220f59c0.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](29aa7727-8711-47ba-8ef8-cdf79c82bcfb.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](2f2a1b7c-2501-430d-b8eb-e9397a423039.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](34e50911-b61d-4cc6-af12-2bd703af2fcc.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](3adee402-1137-4e1b-8eda-38c2b1e0338a.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](4115df5a-c920-4d71-8a22-617afb96b2e7.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](480f4ce3-864a-4f70-a5e6-4ddd62504109.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](522457d5-90ad-4852-8e68-b23fd0c36196.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](5935bda8-6913-4f83-9c64-fc6ae9d153a5.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](5afd7deb-f590-4c9a-bed7-69056e3b485e.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](6024b35c-b096-4d46-a89d-faa1847514b8.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](60463d32-5a4e-4912-80d4-7e750685af55.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](6cfef56b-8ac4-4149-b353-cae10fcdadb8.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](6ddcc96e-c422-4807-bcd7-717b97806537.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](6e348ffe-63ca-4cb6-9705-5e58b8f3ad8c.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](737c6d71-3969-44a5-a607-fcf175ca3265.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](738fc759-d94f-4d3c-a157-550468df588a.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](824d03a9-b236-4737-a453-184eaa1cc5f0.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](9125386a-8a35-4821-8170-01c3a7e49f54.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](9bdee226-66d3-4929-8752-43ff0c717e7c.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](9bfccec8-ccd1-4d83-9f5a-dc1d869a6cda.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](a17a86cd-7661-4577-acf5-cbd6965398d6.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](a2265d00-e510-4245-9608-83c62ee7d789.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](a72c7fb0-c6b7-435c-a843-73cc2466fe97.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](a79c0c90-4020-4879-b33c-709563dd4f0a.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](a7d78f8f-b765-4dbb-9b60-2f16d4551ac6.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](a916af4b-ffa3-439e-8516-06afc354566b.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](b6f53f81-8e0f-4beb-bb79-2791d0a36784.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](bace1326-6497-4dfe-a31b-ff379aaa8a03.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](bbc5381f-5064-4f8d-9dbc-1e67436b7ccc.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](bff4ea66-b8ac-4ef0-8af2-fa88f9d1191f.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](c7005595-655d-4f6f-8dc0-9d39692a4424.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](c97c67cb-2a93-4d98-bb47-d264b21fa2ea.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](d220c172-b743-4849-bc33-e163e3025fae.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](d2535e26-d10d-437d-826e-d4d30bf34d3c.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](d5fb0ca0-127b-41d0-91ba-74e92b5c7a47.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](d6e5865d-b5c6-43ae-a11e-10d1b718f16a.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](e0a256e9-3532-47c9-a342-ae603c8744ca.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](e2fd4b6d-da0d-4934-bc71-b5f9138c70f1.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](f4a22a78-389b-4dca-b843-b19d622ca45f.md) · *ft*
+- [Reeves’ speech as it happened: Tories say plans will ‘destroy’ growth; Chancellor backs Heathrow expansion](fdb09a5c-afc3-4e27-a363-3067bd5e463e.md) · *ft*
+- [Changing UK’s counterterror strategy comes with trade-offs and benefits](584df0ac-7eb1-4f31-8aa3-79e9ff00aea0.md) · *ft*
+- [The Café With No Name by Robert Seethaler — a fable-like story of an ordinary man](6645aa24-81e7-468d-902e-d1ccec8cb7b2.md) · *ft*
+- [Recipe Club: Slow-cooked beef with blood orange is your end-of-January treat](a7ee630e-7fee-4125-8683-43f6d1ca6dbf.md) · *ft*
+- [Bridge: Imperfect bidding and lax defence combine to score unlikely game](73ba9eb2-cc1a-42bf-bef7-741cfd8f370a.md) · *ft*
+- [Syria asks Russia for reparations](0fe18a07-2e10-456f-98f2-2d3624b83c75.md) · *ft*
+- [Are you a champion stockpicker?](e9bbd688-5a3d-48fa-b0a9-268c9050c556.md) · *ft*
+- [Virgin Money chatbot scolds customer who typed ‘virgin’](670f5896-1fe5-4a31-b41f-ad4f5b91202f.md) · *technology*
+- [Germany’s omerta on the debt brake is costing it dearly](ea4ba027-92e5-4744-9327-0de15fe7706c.md) · *ft*
 - [Blackstone’s BREIT hole keeps growing](1d654920-734b-4bf0-b2d7-f9b4315d9fbb.md) · *alphaville*
+- [Rachel Reeves urges Heathrow airport to fast-track third runway](a48ef610-49e5-44f7-9a68-64f7d3edd920.md) · *ft*
+- [Lloyds Bank to shut another 136 branches across UK](d41e7dc9-90e4-4247-a70e-fc1ae1fd4c72.md) · *ft*
 - [Heathrow expansion can support growth — with a long runway](a71dc3c4-7139-4843-b0fc-2ff1cbf012f8.md) · *lex*
+- [KPMG UK partners enjoy record payday](52357a92-8335-4459-87dc-bc5925dbe633.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](00e4f439-9504-4355-aaaa-3fa9db76fdce.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](0292a96c-0e63-4703-8fd9-4dc9d70d8813.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](077f0516-dbe2-4953-89cd-fa70025f748d.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](0b492e50-9f40-4b75-b6e9-ffdedd6eb811.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](0e6dfc12-bed2-47fb-b590-010f6e36088f.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](121401a3-5ff4-42a2-8f2c-e34df56ac5e9.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](15c678cc-3a23-4774-ba72-9f7d8c580e3a.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](2836cd35-05af-45b4-981c-d1ccece77777.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](36dd5cd0-26f9-40b3-b5e4-a88aeaeec3f3.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](3717fcf7-3791-49f8-94f0-43f6f079446e.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](4216bffe-6818-416b-8776-72d0c7069af1.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](5204f2fd-68e8-4eea-be43-65c8268c651b.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](53e855a1-6570-4fdf-b385-d0e1adaa1a21.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](5f3cf39c-c544-481f-ad42-a7db9eb4067e.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](62a32bf7-87fe-4feb-8511-f040e5915aaf.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](6562b789-7c87-4822-a548-405bcb69a60f.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](6ce13461-56ae-47a2-9818-f757f3e03e48.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](83129ba5-82de-4356-a5cc-e79fefa1c697.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](8c1636ca-57ed-46ab-a4ad-48fdfcc8f789.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](a058c553-b783-4b24-a5da-7b127aa77288.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](a52b7fe3-02a5-468e-9210-3e423918fded.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](ac5007db-ded0-4a8f-ba98-b6dd19a81937.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](b351314e-5f38-4e2c-8090-10c543514d4f.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](cdad79ac-5b96-408b-81b5-829a53c75129.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](e4f0f675-b9db-416c-b6d0-ff769660579b.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](e5e58ab7-665c-4ee9-aca2-8a318014962d.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](eb3973dc-e859-4a00-8ebf-e10089b0ccd5.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](eb9807b3-6d7f-465c-b50d-e3c9477425a1.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](ec89c73b-0d76-4834-a5e6-d967d6c82e6b.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](fa474a24-77f3-4977-88d9-f75159c68dd4.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](fbba2f58-648b-48a5-a753-e01ea25ac50a.md) · *ft*
+- [Central bank decisions — as they happened: Powell says no rush to adjust Fed policy stance; Canada cuts rates for sixth consecutive meeting](ff4ce16f-d179-42e5-8d2d-3c2d52e9b329.md) · *ft*
+- [Gold stockpiling in New York leads to London shortage](86a5fafd-603e-4ee1-9620-39b5f4465f53.md) · *markets*
+- [Trump Media targets crypto investments with push into financial services](ee0edda4-fca6-4c1e-bc66-d21ec7302690.md) · *markets*
+- [Lion — Sonya Walger’s complex story of memory, lies and parenthood](53c738fe-48a4-4391-89bc-061a16f0ea54.md) · *ft*
 - [Retail investors pour $900mn into Nvidia as they chase ‘buying opportunity’](d546de81-f489-4a9d-8ec6-57bdc97f578d.md) · *equities*
 - [DeepSeek is a ‘wake up call’ to buy more stocks, says Goldman Sachs](8e49dedf-1e14-4ad7-a066-73c963a31a4f.md) · *alphaville*
+- [Does DeepSeek offer Apple’s faltering AI strategy a lifeline?](3b932083-e459-4db6-a8da-7e636b159412.md) · *technology*
+- [Asteroid samples rich in building blocks of life, scientists say](229359cb-91ce-4784-a5df-4698417dbb6c.md) · *ft*
 - [Game developers face next-level profit challenge](eb79079a-3ef7-448b-9000-382f956e6642.md) · *lex*
+- [A totalitarian reimagining of Aida gets to the heart of Verdi’s opera](4e9f1f5d-ecb2-473c-be55-92268b959aac.md) · *ft*
+- [A polished and expressive triple bill from Northern Ballet — review](cfae5bc0-d8bf-40fd-b5b8-ae2f075e35e1.md) · *ft*
+- [Scientists use stem cells to develop muscle patches for unhealthy hearts](5234d311-4671-4e02-a770-f2195e19b37e.md) · *ft*
+- [Renault urges Nissan to secure higher premium from Honda](595b6f0f-726b-48ac-ac0b-fa7ffe31518c.md) · *ft*
+- [Can you avoid going over budget on your home renovation?](91601487-72f0-4ce1-b049-82bbc3e13749.md) · *ft*
+- [Jean-Yves Thibaudet’s Khachaturian: Piano Concerto album review — tremendous panache](7cb60dc3-6a8e-420a-a006-d48397fb842f.md) · *ft*
+- [When it comes to shopping, we’re easily suede](3769b47f-975b-4037-a2a7-378902dfd408.md) · *ft*
+- [Reform UK’s Mayfair fundraiser attracts ‘disgruntled’ ex-Tory donors](35e60e71-9031-495f-bed4-476885cece57.md) · *ft*
+- [Reeves’ growth strategy depends on selling positive changes](26f8a8c1-aabc-4513-8137-ff1144db0f74.md) · *ft*
+- [Bosses need to go ‘back to basics’ with digital skills training](bc6f56b6-2085-4ee0-bdc2-fc885772e621.md) · *technology*
+- [Ambrose Akinmusire: Honey From a Winter Stone album review — freewheeling soundscapes](2cb19e47-7ec1-4957-a7ad-8384b9503e23.md) · *ft*
 - [DeepSeek sticks a fork in utility investors’ socket](b9461632-3282-4980-a6b1-31449430bad5.md) · *lex*
+- [Former SAP executive makes payment to end sexual harassment probe](b06eee4f-beda-42f8-a936-4a58cbd1f499.md) · *technology*
+- [UK-based spy ring had links to top Bulgarian politicians, court told](0c18388c-f4a6-4c07-9a73-0cc866367067.md) · *ft*
 - [Labour is facing two ways on growth](70bb9d44-49f0-4ec6-9e6a-ecca8397e770.md) · *ft-view*
+- [Donald Trump scraps plan to freeze federal loans and grants after backlash](62f9f242-b514-493d-b894-0210c722695b.md) · *ft*
+- [Robert Kennedy beats back anti-vax label in testy US Senate hearing](d2300063-ae5d-42f4-b209-115743f5d9eb.md) · *ft*
+- [‘The only winners are lawyers’: Heathrow braces for long journey to third runway](a16706ea-9d64-4840-a0fc-4a7c922d3840.md) · *ft*
+- [Harland & Wolff’s new owner pledges £100mn to revive UK shipbuilder](6116548a-4fba-44b1-b5b3-8f751293ceaa.md) · *ft*
+- [Bank of England warns of risks in relaxing mortgage limits](25e466a2-3316-4724-9220-c3311ec015ed.md) · *markets*
+- [Barclays tightens working-from-home rules](1a0102cc-c968-4080-a07a-5cf92d811173.md) · *ft*
+- [Fed holds benchmark rate at 4.25-4.5 per cent](cc779dd9-7377-4c18-8b71-287b7af3b736.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](083eb447-407d-4ac0-b0c3-81e5a6150388.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](21637257-9568-4fd4-ac6b-b114d0b4a50d.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](2707d784-ae6a-44dd-a641-a77d2dbd01ae.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](3385e05e-8005-4b36-a259-a39d58a815bb.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](399daba8-810d-4aa2-ae04-eb69fa83c6cb.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](4b6dead2-3e0e-4e8d-b1b9-1095655ac5b8.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](52073c08-3938-4b8c-bc3b-5f7acb73ad6d.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](5d96950c-e625-4b0b-b97c-172d14d0b979.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](5ee33a2a-828e-4ec3-9231-8591abeafcd0.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](65162435-234d-4581-9779-ec7c2a0373ff.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](6ad3564e-1ffd-4f16-9d40-e1478679068e.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](74736ad2-805b-4bb8-ad08-ab03e09eed32.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](7daa5e8f-aeae-41fd-a8c3-0e9f678aa7f0.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](8787fc69-2128-45a4-b67c-e8030b97948b.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](8d79f944-59c9-401b-a631-de6d6ef45fde.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](8da5002e-088a-4603-b94d-f5b9a03666e6.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](8ebca359-bc9d-45c1-925c-0e6d5b7da4ee.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](8f472135-9566-4182-8bc6-b71b2717a8d4.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](9a43908d-aa6f-49f8-8713-069e956228d7.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](a1b8bf49-286a-46a6-b89f-b2a231b8572d.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](a9d62cfe-1ee6-47be-ae1d-5b78eb3cb931.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](bab37d5d-757a-4a41-9463-8b762324574c.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](bc27870e-c9c8-47d7-b3f3-28dbe1b7a273.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](c51b70e9-ef0b-4ded-8177-c2b374ec6f21.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](ce1715c5-1a4a-45a3-a5fe-29a914359383.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](f25ec2f4-dbd4-4ba3-b67f-fa6f02ff6f6f.md) · *ft*
+- [Tech results - as it happened: Microsoft shares slide after cloud growth disappoints; Zuckerberg promises ‘intense’ year for Meta](ff63aef0-829e-4ffe-9686-3995d85c822a.md) · *ft*
+- [Donald Trump lashes out after Federal Reserve keeps interest rates steady](5632daa5-2908-4d21-8090-54a0d2232c3a.md) · *ft*
+- [Inside No 9’s brilliant blend of macabre comedy comes to the West End in Stage/Fright — review](a41d94a6-9dff-44ce-9cfe-9b49356abe26.md) · *ft*
+- [Brian and Maggie TV review — the interview that pierced the Iron Lady’s armour](22d5a43b-6437-4576-a707-c94cb3296e7c.md) · *ft*
+- [FirstFT: Rescuers search for survivors in the Potomac River](e4974e47-baa2-4fd6-bfe0-f974afc96bfe.md) · *technology*
+- [Donald Trump says US will send some immigrants to Guantánamo](62ce0749-c00a-4c8a-8332-c25e0860ade1.md) · *ft*
 - [Beware tech bosses bearing dusty economic paradoxes](dd6c11c0-a7bd-44e6-8b2b-bdaf0cf93448.md) · *lex*
+- [Former US senator Bob Menendez sentenced to 11 years in prison](315aaa4f-5344-47e7-b031-b357a8050b3a.md) · *ft*
+- [Chile approves major pension reform after decade of deadlock](9e3ab931-eb05-4616-b8b7-0825cf9a690c.md) · *ft*

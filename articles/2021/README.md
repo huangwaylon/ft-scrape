@@ -1,6 +1,6 @@
 # 2021
 
-3286 articles · [all years](../README.md)
+3287 articles · [all years](../README.md)
 
 | Month | Articles |
 |---|---|
@@ -8,4 +8,4 @@
 | [November](11/) | 41 |
 | [October](10/) | 2 |
 | [May](05/) | 1 |
-| [March](03/) | 1 |
+| [March](03/) | 2 |

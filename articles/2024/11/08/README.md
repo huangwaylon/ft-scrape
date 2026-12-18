@@ -1,6 +1,6 @@
 # 2024-11-08
 
-137 articles · [November 2024](../README.md)
+145 articles · [November 2024](../README.md)
 
 - [Letter: Whingeing and hysteria](19ff86fe-5032-43a3-ac8f-4f1c0b0fb2be.md) · *ft*
 - [Correction: Oracle and Microsoft](001c1df3-1ee4-4104-b875-661f0267f5e8.md) · *ft*
@@ -16,6 +16,7 @@
 - [Letter: Farmers were not subject to IHT — for good reason](e351fe46-4258-481c-aa7e-ae454addb836.md) · *ft*
 - [Fears of global trade war as Trump threatens tariffs on foreign goods](31307d76-1672-4e9f-a3a4-0af2434d07c5.md) · *ft*
 - [Transcript: Our critics’ best advice for how to discover new music](be24bbad-7249-4de1-a405-3090379cabc8.md) · *ft*
+- [Letter: Lucid analysis recalls HL Mencken’s biting comment](0583f39d-e21b-48be-bb72-c8b60964f0af.md) · *ft*
 - [Letter: New town bragging rights](c71b0c92-e51d-4770-a2b4-f4c8afe4f20d.md) · *ft*
 - [The highs and lows of the ‘Trump trade’](77bc535e-6e23-43df-bffe-a6f2ac120f24.md) · *ft*
 - [Our critics’ best advice for how to discover new music](1ddb02f1-5ffd-46d8-9f80-6543015db071.md) · *ft*
@@ -52,6 +53,7 @@
 - [Feeling fine: the rise of ‘wellness real estate’](170c6e25-dfdb-488f-9f28-398bb9bc28f6.md) · *ft*
 - [Chicago Booth top school for research with most impact on management](36268742-4135-4733-9915-3c97854d5d9b.md) · *ft*
 - [Actor John David Washington on living up to the family name](411c5d95-e59e-428c-9aa6-1b78c12fa120.md) · *ft*
+- [Transcript: The highs and lows of the ‘Trump trade’](9a4f5c0f-ace2-46cd-b4cd-307bc9338c83.md) · *ft*
 - [New tools aim for nuanced analysis of academic research citations](7738eee0-7bea-4a01-afb5-286ea09fb0d7.md) · *ft*
 - [UK government explores privately funded Birmingham-Manchester rail link](c456f5f4-8953-46d0-a01e-3cb036689017.md) · *ft*
 - [Francis Fukuyama: what Trump unleashed means for America](f4dbc0df-ab0d-431e-9886-44acd4236922.md) · *ft*
@@ -72,13 +74,17 @@
 - [Alice Lascelles serves up 15 gifts for drinks lovers](66f9ae3b-f7a6-4808-8fb8-0d8191c94452.md) · *ft*
 - [The HTSI editor picks 15 festive gifts for fashion lovers](9710f98d-dd6d-4ff9-9aad-ad204e1733ee.md) · *ft*
 - [The HTSI holiday gift guide 2024](b780da0f-6591-4b70-b942-1a65809fb504.md) · *ft*
+- [Ajesh Patalay’s hamper full of foodie gift ideas](59b20824-3db7-42d7-a85a-c4850b49172d.md) · *ft*
 - [Laila Gohar on what to give the perfect host](3fe0652f-efd3-472d-ab88-b78f72708ff6.md) · *ft*
+- [What to gift an outgoing adventurer](628c97bd-2210-4be6-9386-c5a7b0e00f3d.md) · *ft*
 - [17 gifts for design fanatics (and their families)](13da36ba-1acb-4a37-a06f-ad3423d2f992.md) · *ft*
 - [Paulina Olowska – the ‘Slavic goddess’ of Rabka](fd438465-1b92-4075-ac79-e462497c8136.md) · *ft*
 - [17 feelgood buys for stylish guys](95776b4a-be55-4236-a8ef-4da5c61cd192.md) · *ft*
 - [The HTSI house and garden gift edit](c5c7bb16-abc4-4831-9506-cf1ef878ed6a.md) · *ft*
 - [What to give the perfect gentleman? Nick Foulkes has thoughts](35e6dcc9-2750-4788-8415-805692c70c82.md) · *ft*
 - [Ballerina Francesca Hayward talks taste](1e7f6e9c-ca8a-4856-beab-fdcc22bf31da.md) · *ft*
+- [Rhodri Marsden picks 16 gifts for tech experts](9e231433-cf76-4e9b-8089-13442b4a15c0.md) · *technology*
+- [Decarbonisation, downsized: what became of Labour’s Green Prosperity Plan](6c0f13ec-ec01-4778-b975-d582acb6083f.md) · *ft*
 - [Trump election win spurs US stocks to strongest week in a year](d5ea34d4-77ff-49ac-9112-2eca26f86bfa.md) · *markets* (equities)
 - [Trump talk is enough to fire up a crypto boom](17231484-394d-4e5d-965a-3d24b01f8a1e.md) · *lex*
 - [TSMC to close door on producing advanced AI chips for China from Monday](a736beeb-b38a-484e-bbe9-98e92ecb66d9.md) · *technology*
@@ -106,6 +112,7 @@
 - [FT readers — what is your favourite book of 2024?](ead05d05-e4cc-44f7-aa3b-1714f2028bfd.md) · *ft*
 - [Time to close America’s bureau of wishful thinking](e962e8e7-452c-4d02-bf62-8199cc3f125f.md) · *ft*
 - [The UK in Trump’s world](ff53a1ce-51ed-403c-b9f2-e407bde33881.md) · *ft*
+- [City of London pauses plan to move famed Smithfield and Billingsgate markets](93803751-b291-47b3-8a0f-5e2b7a5f839a.md) · *ft*
 - [US economy could ‘overheat’ under Donald Trump, warns bond giant Pimco](cc2a0e34-2ee8-4567-945d-7b57bd266844.md) · *markets*
 - [Prudential taps Morgan Stanley’s Chappuis to lead asset management arm](08461d76-ec21-4560-b498-7448384a44de.md) · *ft*
 - [UK employers eye staff pension schemes to cut national insurance bills](a645da27-f1f1-4138-920b-0fcfac901bf7.md) · *ft*
@@ -118,6 +125,7 @@
 - [Donald Trump eyes Doug Burgum as new ‘energy tsar’ to slash regulations](6c390cc1-f5b8-4096-a361-c53d8145b85a.md) · *ft*
 - [Directors’ Deals: Morgan Sindall chief executive cuts back](c3411b25-7c76-42a4-b3e1-000ed470d4ff.md) · *equities*
 - [Stockpickers: Why retailers are far from sold on the Budget measures](cfd063a8-c89f-4865-a3a8-b27f8ce77068.md) · *ft*
+- [Trump victory kicks off the battle for the right’s future](42c723a0-9ff3-437c-83ee-cae17c5cdb68.md) · *ft*
 - [DoJ investigates potential price-fixing in PVC pipe market](de2ac6e1-c5ef-4b0a-aa70-c936c46fe9f3.md) · *markets*
 - [Verizon-Frontier deal goes to the wire as investors demand higher price](79d633b9-e9b8-451d-bc86-d8d2d658c6aa.md) · *technology*
 - [Rachel Reeves plans to use £350bn council pension pot to boost UK economy](a7a4ee6e-835f-4e0c-9065-56bea4c41d28.md) · *markets*

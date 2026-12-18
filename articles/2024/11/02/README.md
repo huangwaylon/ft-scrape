@@ -1,6 +1,6 @@
 # 2024-11-02
 
-49 articles · [November 2024](../README.md)
+50 articles · [November 2024](../README.md)
 
 - [FT Crossword: Polymath number 1,307](b1b874b3-5c07-463f-a6fd-4db7c2d2f6aa.md) · *ft*
 - [FT Crossword: Number 17,884](dfedfda8-c22d-4985-98c9-a0a73794d7bf.md) · *ft*
@@ -49,5 +49,6 @@
 - [Warren Buffett slashes Apple stake as he boosts cash to record high](61a7e376-5ad4-4d58-bbbb-1b443ab69591.md) · *markets* (equities)
 - [Kemi Badenoch, the culture warrior on a mission to rebuild a battered Tory party](10f21ae6-4a12-4c0e-b8e9-fab0e64da30d.md) · *ft*
 - [Iran threatens ‘crushing response’ to Israel’s October air strikes](c4bf436a-f052-468c-bdab-b643a6fccb20.md) · *ft*
+- [Spain deploys 5,000 more troops to boost flood rescue effort](5cb141d7-9c11-44bd-a8d1-c8d731662890.md) · *ft*
 - [US business leaders must voice their fears about Trump](16a30bcf-255c-4548-bcc2-db9efb59eede.md) · *ft*
 - [UN summit agrees deal on genetic data but fails on wider finance to protect nature](c6c1f14a-f7a8-4ad0-89e3-9e3a32fdabc2.md) · *ft*
